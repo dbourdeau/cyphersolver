@@ -7,7 +7,7 @@ Travail : transcription de FORMES de signes, ligne par ligne, en étiquettes ASC
   transcription/v_pass1.txt, transcription/dev_f151r_*.txt, ni les fichiers des autres transcripteurs (*_pass*.txt
   sauf le tien). Pas de navigateur, mail, compte, push, PR, rm. Pas d'API Anthropic.
 - Écriture : UNIQUEMENT le fichier de sortie indiqué dans ta mission, sous
-  /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/matignon-1584-f151/transcription/.
+  $WORK/matignon-1584-f151/transcription/.
 - Ne rien écrire sur le disque interne (il est plein) ; ne pas créer d'images.
 
 ## Étalonnage (OBLIGATOIRE avant de commencer)

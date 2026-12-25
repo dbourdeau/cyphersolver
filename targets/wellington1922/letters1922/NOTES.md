@@ -4,6 +4,10 @@ Status: read in part (Andrew Beling, with AI agents, 25-27 Nov 2026). AI agents 
 25 Nov 2026 (file time 21:34 EST) and revised it on 27 Nov 2026. No person has checked any of it; every "check" below is a
 model's.
 
+**Update, 22 Dec 2026: a third letter.** DCXXI.5.442.1 (Cortés, 7 Apr 1922), one of the four misses below, is now read
+here (56 of 57 words) with the same key, but with the cycle restarting at every word (WAINUT's sanchez1922 rule), not
+running on through each run; see the section "DCXXI.5.442.1, read on 22 Dec 2026".
+
 **An addition to wellington1922, not a new target.** These letters use the same key as the parent, Narváez's 313,
 with the same rule: the cycle runs on through each run. Under the one-key-per-target rule they belong there.
 targets/sanchez1922 also uses 313, but there the cycle restarts at every word. The maintainers said on PR #941 that
@@ -29,6 +33,8 @@ Counts (strict: a word with any changed, supplied, dropped or doubtful letter is
 - DCXXI.8.731.1: **76 clean words of 86 word places (0.884)**. 14 runs, 493 cipher letters.
 - Together: 487 clean of an estimated 602 word places (0.809); 576 places (0.845) if each unread stretch counts as
   one word.
+- DCXXI.5.442.1 (added 22 Dec 2026, after its registered miss; see the section on it): **56 clean words of 57
+  (0.982)**. With it, the three letters: 543 clean of an estimated 659 word places (0.824).
 - TOPETE (L2.048) was first counted a hole as unattested; the clear text of the same letter names Topete (image .0003),
   so under the plan's own rule it is clean (changed on 27 Nov 2026 after the cold check: 411 to 412).
 - CASTILLO (L2.036) is counted a hole because the AI reading review of 27 Nov 2026 could not settle its Ñ bars
@@ -146,6 +152,8 @@ read the same top layer.
 - L2.129 sign 2 - read: P; checked: image, transcription, decode (looked at only after the sign was settled); P and D superimposed (both passes). HOMBRES is a hole.
 - L2.130 signs 2-4 - read: JJJ; checked: image, transcription, decode (looked at only after the sign was settled); T1 had two J, T2 and the image three. The run gives no words.
 - L2.145 sign 15 - read: M; checked: image, transcription, decode (looked at only after the sign was settled); dark M over another sign (T2), H or M (T1). Inside a stretch with no words.
+- L1.03 sign 20 (DCXXI.5.442.1, image .0001) - read: G; checked: image, transcription (both passes and the independent checker), decode; G typed over a narrower sign (C?), G the top layer; gives the first letter of DISCIPLINADOS.
+- L1.13 last sign (DCXXI.5.442.1, image .0002) - read: V; checked: image, decode, transcription; a clear V on the typescript (MOVIMIENTS); R is due for MOVIMIENTO. Kept as typed; the word is a hole.
 - L2.094/095 - read: page order JFPHSDÑCULHDGJHU, then FPURÑHÑ; checked: image, transcription, decode (looked at only after the sign was settled); T1 had them swapped.
 
 ## Reading
@@ -201,9 +209,63 @@ Found after the registered run, by the main agent, while marking; none of it is 
 - The SEÑPR group: with the cycle restarted at its sixth sign it gives CORONA (SEÑ{P/O}R CORONA); a period pencil
   "Corona" stands over one of them (L2.011).
 - L2.006: with one dropped letter it gives JUNTA LOCAL DENOM(I)NADA JUNTA REVOLUCI(P)NARIA DE ORIENTE.
-- DCXXI.5.442.1 (missed): its mechanical decryption has whole words in many runs (MEXICO, FERROCARRILERO, QUINCE MIL
-  HOMBRES, LANDEROS, LAZCANO, MIXTECA, BRIGADAS) and its signature run gives CORTES; the plan's coverage mark was not
-  met, so it is not read. DCXXI.6.576.1 begins "Desde mi última carta de 7 de abril", the date of DCXXI.5.442.1.
+- DCXXI.5.442.1 (missed on 25 Nov): its mechanical decryption has whole words in many runs (MEXICO, FERROCARRILERO,
+  QUINCE MIL HOMBRES, LANDEROS, LAZCANO, MIXTECA, BRIGADAS) and its signature run gives CORTES. Read on 22 Dec 2026 with
+  the cycle restarting at each word (WAINUT's sanchez1922 rule): see the section below.
+
+## DCXXI.5.442.1, read on 22 Dec 2026 (after the registered miss of 25 Nov)
+
+**An earlier reader.** Someone read at least part of this letter before us. A pencil hand on the typescript wrote:
+- over the first run (L1.01), the cycle digits 3133133, and under it "Dn. Mateo";
+- under the second run (L1.02), a row of 1s and 3s, partly faint;
+- over L1.12, "mejico";
+- under the signature run, "Cortez".
+
+So the pencil reader knew key 313 and read at least three runs: the name, MEXICO and the signature. That reader is
+unidentified. The CEHM catalogue's "firmado por Cortez" probably comes from the last note (inference). Our reading was
+made from the key and was compared with the pencil only afterwards. The pencil stands on the same images we read the
+runs from, so that order rests on our own account only.
+
+**The registered miss stands.** The registered test of 25 Nov 2026 missed this letter on word coverage (0.383 against
+0.50), although key 313 ranked first of 19,683 shift triples. The miss stands as recorded; this reading is later work
+and is not a registered pass.
+
+**What was wrong.** These were not slips. The writer restarts the 3-1-3 cycle at the first letter of every word. This is
+the rule WAINUT used in `../../sanchez1922/` (pull request #512). In the Wellington letter Narváez himself restarts the
+cycle once, in PARTIDA A (his footnote 20; see the section on the plan above), and the post hoc restarts of `../NOTES.md`
+show the same habit.
+- Wherever the words before happen to total a multiple of three letters, the restart coincides with the running cycle,
+  so long stretches decode either way (QUINCE MIL HOMBRES, FERROCARRILERO).
+- Elsewhere the variant-A output breaks at a word start (MILES|DC..., ARMADOS|RC..., ESTADO DE|PSGBJC).
+- The pencil digits 3133133 follow the unbroken cycle, which gives DNMYVEN. The pencil name "Dn. Mateo" needs the
+  restart after DN: period support for the division.
+
+**Rule, then division.**
+- A rule was written and hashed before it was run (contributor's record): key 313 unchanged, the cycle restarting at
+  each word, words found by a dynamic program over the test313 word list.
+- That segmentation mis-divided runs whose words the 19th-century Santander list lacks: MEXICO, which it spells Méjico;
+  BRIGADAS; ORGANIZADOS.
+- The division used here was therefore made by hand. Each word decodes from its own first letter with nothing changed.
+- The division is in `division_DCXXI.5.442.1.tsv`. `scripts/decrypt_restart.py` writes `decryption_DCXXI.5.442.1.txt`
+  from it, and `--check` compares.
+- An independent checker allowed any division at all, with a word list that included every word of this reading. Then
+  28 of 28 runs divide wholly into listed words. For 500 shuffles at most 2 do; for the other 19,682 shift triples at
+  most 5. The other complete divisions only cut words into scraps, or give JEFES DEL Y MIXTECA and GAUDENCIO DEL Y
+  LLAVE. None changes the sense.
+
+**Control.** The test313 word list and the es16 letters, with longer words favoured, segment the runs. Under the restart
+rule, 0.667 of the letter's 342 cipher letters fall in listed words of 4+ letters. For 200 shuffles of the same letters
+the median is 0.023 and the maximum 0.070.
+
+**Count.** 57 cipher words, 56 clean (0.982), over the read bar, so this document counts as read. The folder stays read
+in part (543 of 659). The one hole is MOVIMIENT{S/O} (L1.13). The image (.0002) shows the final V as typed, where R,
+the cipher of O, is due: a typing slip, or MOVIMIENTOS with its O dropped.
+
+**Other support.**
+- The names fit this network. Lazcano's case and Landeros are in DCXXI.6.576.1. Gaudencio de la Llave and Pimentel
+  are not checked here.
+- DCXXI.6.576.1 begins "Desde mi última carta de 7 de abril", the date of this letter.
+- The place of writing, Puebla, is inference ("esta Ciudad"; the junta and brigades of the State of Puebla).
 
 ## Later-hand glosses and catalogue (compared only after decoding; "fits" is not proof)
 
@@ -248,6 +310,7 @@ The hand of the glosses is not dated; "later hand" means only that it is not the
 - Unattested names ([?MOLLANO], [?MOROPEZA], [?OLOARTE], [?TERRER], [?MAMEL], [?YNURRETA], [?GMMYOR]) - blocker: too-short; one occurrence each in the cipher, no clear-text witness.
 - Doubtful signs (L2.011, .012, .031, .036, .048, .124, .129) - blocker: illegible; overtyped or barred signs.
 - PRESIDENTE DE [?JAJSNTY] (L6.14) - blocker: too-short.
+- MOVIMIENT{S/O} (DCXXI.5.442.1, L1.13) - blocker: illegible; the typescript itself has V where R is due (checked on the image); no second copy.
 
 ## AI reading review (27 Nov 2026)
 
@@ -307,6 +370,9 @@ No image is in this folder; the images are linked.
 
 Roberto Narváez (key 313 and the system, 2015, 2019); CEHM-Carso, Fundación Carlos Slim (images and catalogue);
 Andrew Beling (transcription, decryption, reading, translation by AI agents, Claude Opus 5.5; no person has checked them).
+DCXXI.5.442.1: an unidentified earlier reader in pencil (3133133 and "Dn. Mateo" on L1.01, digits under L1.02, "mejico",
+"Cortez") read at least three runs; read in full on 22 Dec 2026 by AI agents for Andrew Beling with Roberto Narváez's key
+313 and the per-word restart that WAINUT applied in sanchez1922 (PR #512).
 
 ## Files
 
@@ -317,6 +383,8 @@ Andrew Beling (transcription, decryption, reading, translation by AI agents, Cla
 `test313/` (mechanical decryptions of all six letters, both variants, and results JSON), `control_c1.txt`,
 `control_c1b.txt`, `diagnostics_output.txt`, `scripts/f313.py`, `scripts/decrypt.py`, `scripts/count_words.py`,
 `scripts/test313.py`, `scripts/control_c1.py`, `scripts/control_c1b.py`, `scripts/diagnostics.py`, `profile.json`.
+DCXXI.5.442.1 (22 Dec 2026): `transcription_DCXXI.5.442.1.txt`, `division_DCXXI.5.442.1.tsv`,
+`scripts/decrypt_restart.py`, `decryption_DCXXI.5.442.1.txt`, `reading_DCXXI.5.442.1.md`, `translation_DCXXI.5.442.1.md`.
 `.gitattributes` keeps the files byte for byte so that the plan's SHA-256 holds on any checkout.
 Commands: `python3 -I scripts/decrypt.py`; `python3 -I scripts/count_words.py`; `python3 -I scripts/test313.py
 test313_transcription.tsv <archivosantander14bogo_djvu.txt> test313`; `python3 -I scripts/control_c1.py`;

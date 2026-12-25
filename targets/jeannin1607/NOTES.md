@@ -1,6 +1,6 @@
 # Villeroy; Henri IV → Pierre Jeannin and fellow envoys, 1607, BnF Français 3516 — Villeroy / royal cipher
 
-Status: in progress (ff87v-88r, ff112v-116v still to transcribe and decipher with Lasry's 110-symbol key)
+Status: in progress (all pages now transcribed; ff. 87v-88r and 112v-116v added 22 Dec 2026 in `rest/`, one reader; a second blind reading is open; a second AI reading of all 15 pages with English translations is in `attempt_fauxnatty/`, with the translation of the eleven pages of `rest/` as one file and the list of sign differences from `rest/signs.txt`; four selected signs compared by the contributor)
 
 **24 Oct 2026, DECODE check** (Claude Opus 5.5): George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 3516 — Villeroy / royal cipher): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.
 
@@ -93,7 +93,9 @@ Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of row
 ## Remaining gaps
 
 - ff86r-87r, f112r: 10 unread groups, 3 doubtful words (1,099 of 1,145 elements identified) - blocker: no-key-material; interlinear plaintext only at ff86r-86v and 112r.
-- ff87v-88r, ff112v-116v: not transcribed or deciphered in his report (11 of 15 pages) - blocker: not-attempted; his 110-symbol key exists, so these pages can be transcribed and deciphered here.
+- ff87v-88r, ff112v-116v: transcribed and read on 22 Dec 2026 (see below); 11 words with letters supplied, 25 slips of the cipher clerk, 5 signs not read, 24 key values seen once - blocker: workable; a second blind reader is needed, and ff86r-87r, f112r have not been re-read with the longer key.
+- Second reading of all 15 pages (`attempt_fauxnatty/`, 22 Dec 2026; ff. 86r-87r and 112r re-read there with a longer key), values seen once and signs with no value - blocker: open-codes. Another letter in System A could settle them (`attempt_fauxnatty/attestations.tsv`, `holes.tsv`).
+- Second reading, signs in doubt (gutter, paper patch, blot, cramped line ends) - blocker: illegible. See Transcription doubts below. Clerk's slips stay holes.
 
 ## Escalation
 
@@ -109,3 +111,48 @@ Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of row
 A sign-by-sign collation of selected passages adds six corroborated values to Lasry’s chart. On f. 87r the cipher and contemporary gloss preserve a negative omitted by the 1656, 1819 and 1875 editions. On f. 116v the cipher gives *leurs navires* where the checked editions print *les navires*. The proposed value of barred 90 remains provisional. The sampled wording on f. 113r matches the 1875 text. Contemporary glosses are also visible beyond the leaves identified in the original report.
 
 See the [contribution note](CONTRIBUTION_NOTE.md), [cipher transcription](TRANSCRIPTION.txt), [French readings, alignments and English translations](PLAINTEXT.md), [key additions](key_additions.md), [source locations](SOURCES.md) and [Python verifier](verify.py). This evidence covers the listed passages and comparisons. The original report’s document-level coverage figures still refer to Lasry’s work.
+
+## Ff. 87v-88r and 112v-116v (22 Dec 2026)
+
+Brice Dudout, with a Claude agent (Claude Opus 5.6). The eleven pages left open are transcribed (5,184 signs) and read in [`rest/`](rest/REST.md). **The text was already known**: the period decipherment stands between the lines, and both letters are in print. New here: the signs, a longer key and the variants of this witness.
+
+- Test on f. 115r, kept out until the key was frozen: 0.928 agreement with the period gloss, best of 200 shuffled keys 0.290.
+- 1,855 cipher words, 1,793 given whole by the key (96.7 %). One reader, so not claimed as read.
+- 60 key entries beyond Lasry's chart and `key_additions.md`, 24 of them seen once. They include a cancel sign, a pair of signs around a cancelled passage, a second repeat sign and nulls.
+- Main variant: on f. 114r the cipher has *cinq cens mil livres* where the print has *quinze cent mille écus*; a darker hand made that correction on the gloss.
+
+## Whole-letter translation and second sign transcription (22 Dec 2026)
+
+[The complete French texts, English translations, key, signs and replay](attempt_fauxnatty/NOTES.md) cover Villeroy (15 June, ff. 86r–88r) and Henri IV (8 July, ff. 112r–116v). This adds to [#3255](https://github.com/dbourdeau/cyphersolver/pull/3255), which first provided sign transcriptions of ff. 87v–88r and 112v–116v. It adds the four earlier pages, an English translation of each letter, and the comparison with the 1656 edition and the page images of 1875. The second full sign transcription permits replay of both letters. The contemporary gloss was visible to both AI transcribers; shared mistakes are possible. The contributor has checked four selected glyphs against clear manuscript examples; the rest of the transcription remains AI-checked.
+
+| Letter | Repository read share | Strict reading |
+|---|---:|---:|
+| Villeroy | 0.949 (779/821) | 737/780 (94.5%) |
+| Henri IV | 0.951 (1,596/1,679) | 1,483/1,566 (94.7%) |
+
+Both readings are partial. A separate count implementation reproduces the original count (737/780 and 1,489/1,566) under its original alternate-value rule. The AI review marked four newly doubtful words and four *commun(e)* words requiring the secondary reading of `gComma` (primary mechanical decode *comme*). The contributor’s four-glyph comparison restored two of the doubtful words and corrected one sign, leaving the affected word a hole. The fourth mark remains uncertain. The 95% threshold is measured on each complete letter. Brice's earlier counts and test remain in `rest/REST.md` unchanged.
+
+The 20 randomly chosen cipher rows comprise 419 reference signs. On a further AI image pass, there were no confirmed errors in the existing transcription that changed a word. The later targeted human comparison resolved three glyphs, correcting U2 to nSingle at 197.22.4. Unresolved shapes and outcomes of the earlier doubts are listed below. [Print differences](attempt_fauxnatty/print_differences.md) notes the manuscript variants, including those also identified by Brice. For source and reuse conditions see the attempt notes.
+
+**23 Dec 2026, two files asked for in the thread of #3255.** [The English of ff. 87v-88r and 112v-116v in one file](attempt_fauxnatty/translation_ff87v-88r_112v-116v.md) is cut from the two whole-letter translations, which now carry page marks; it covers the pages of `rest/` and lists the five places where the two French readings differ in sense. Ff. 86r-87r and 112r are in the whole-letter files. [The sign differences from `rest/signs.txt`](attempt_fauxnatty/differences_from_rest.md) number 22 in about 5,190 signs. Looked at again on the image with an AI assistant: six support a change in `rest/signs.txt` (87v.06.14, 87v.17.12, 87v.20.17, 113v.26.17, 114r.03.12, 114r.10.23), six show `rest/signs.txt` right or safer, three are in doubt both ways, and seven signs that only the second list has change no word. `rest/` itself is left as it was.
+
+## Transcription doubts
+
+References include clear-text groups when numbering signs. Each entry gives the current reading and its evidence. The gloss was visible in the AI image checks.
+
+- `yFour?` (148.10.4) - read: p/de doubtful; checked: image, decode; the tail is joined but the value is a single occurrence of the chart shape, so *trop* remains a hole.
+- `rFoot?` (149.02.27) - read: uncertain r; checked: image, decode; clipped at leaf edge, word remains a hole.
+- `fComma?` (149.17.8) - read: uncertain *ce*; checked: image, decode; patch obscures the sign and possible comma.
+- `cFlag` (151.19.21) - read: l; checked: image, decode; contributor selected B (cFlag) against the gamma example on 22 Dec 2026. *l'avoir* restored.
+- plain c / gamma (151.21.14) - read: doubtful f; checked: image, decode; arc is similar to both exemplars, *offencive* remains a hole.
+- gutter signs (193.05.25, 193.07.24, 193.11.26, 193.13.27) - read: unresolved; checked: image, decode, transcription; cut off or obscured, words remain holes.
+- `eq?` (193.18.26) - read: probable s; checked: image, decode, transcription; left strokes at the gutter only. Contributor could not tell in the four-glyph comparison; *desdites* remains a hole.
+- `[?]` (193.19.25) - read: stray mark or clipped sign; checked: image, decode, transcription; isolated edge speck with no securely assignable word.
+- `ro` (194.10.24) - read: r; checked: image, decode; contributor selected B (ro) against the nn example on 22 Dec 2026. *restablir* restored.
+- `fStraight?` (195.22.1) - read: se/n doubtful; checked: image, decode, transcription; faint curved head and crossbar; *representees* was already a hole.
+- `de?` (196.22.15) - read: doubtful et; checked: image, decode, transcription; thick overlaid blot, word remains a hole.
+- `89^?` (197.08.14) - read: probable barred 89; checked: image, decode, transcription; bold overmark, cancelled, no word impact.
+- `77^?` (197.14.22) - read: mon/me doubtful; checked: image, decode, transcription; second digit looks like 7 but short head, word already a hole.
+- `nSingle` (197.22.4) - read: z; checked: image, decode; contributor selected B (nSingle), the two bare minims, against the U2 example on 22 Dec 2026. The literal replay is *iazrai*, so *j'auray* stays a hole. The existing two supporting z attestations are retained.
+- `dagger?` (199.22.18) - read: probable n; checked: image, decode, transcription; near-straight crossed stem, word already a hole.
+- dotted 11 (eight occurrences) - read: separated strokes for king, joined for Spaniards; checked: image, decode, transcription; the morphology is distinct but the gloss disagrees with the 199.16.2 value and a human reading is pending.

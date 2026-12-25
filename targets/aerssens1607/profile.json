@@ -124,7 +124,7 @@
    "A Claude model by API (one run): independent proposals for the rare nomenclator codes and the two-series structure, not read by a person (dudout/nomenclator_model_proposals.tsv)"
   ],
   "first_date": "2026-12-07",
-  "last_date": "2026-12-07"
+  "last_date": "2026-12-20"
  },
  "solution": [
   {
@@ -199,18 +199,142 @@
    ],
    "what": "First eight cipher rows (r01-r08) compared with a112.tsv, the decode table and decryption_v4.txt: the eight literal rows reproduced here; his shape remarks (b/h at r03, the open sign at r05, h at r06, the divider at r08) and the 304-entry count not checked; no change (issue #2371, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Gallica (gallica.bnf.fr IIIF and openapi.bnf.fr) refused from this cloud session (proxy: host not allowed / tunnel closed); no Claude in Chrome here. The page images of views 112-118 could not be opened, so nothing below was checked on the image.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "statistics",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Every two-digit code of the six views listed with the 1607 gloss words above it and its decoded context (dudout/scripts/code_occurrences.py -> dudout/code_occurrences.tsv, 602 code tokens). Both series ordered by initial letter only: overlined D (~05 des, ~07 du), I (~16-~19), L (~21-~27), M (~30-~33), N (~35-~39), O (~40-~42), P (~45-~53), Q (~54, ~55), R (~58), S (~60-~63), T (~64-~68), V (~71); bare names 13-41, then A (59-66), B (69, 70), C (73-78), D (83-87), E (90-96), F (98).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Rare-code settlement under a rule written in NOTES.md before it was applied: a code is given a value when (a) the 1607 gloss above it gives that word at one place at least, (b) its initial letter fits the order of its series between its neighbours, (c) every attestation gives sense with it (R2); a bare number in the secretary's hand stands for either series and is read where one value is the gloss's word there and the other gives no sense (R3). 31 mon, 25 luy, 55/~55 qui, 71/~71 vous (not -ray), ~39 non, ~17 ie, ~19 iour, ~30 mois, ~32 moy, ~42/42 on, ~49 plus, ~50 passage, 62/~62 sans, ~63 somme, ~27 leuee, 27 les Estats, 23 Archiducs, 40 Espagne, 36 Buzanval, 59 armes, 66 avec (not Espagnol), 69 bon, 76 car, 78 ceux, 85 des, 87 du, 95 ennemys, 98 fortresse; 21 and 37 in the secretary's hand read by R3. Refused by the rule: 38 (glossed une at 112 r12), 61 (gloss aydes at 117 r01), 77 bare (118 r09), ~48 (118 r17), 96 (gloss above is affirmant), 24 at 113 r21, 31 at 113 r27 (gloss mesme), 47, 11. key.tsv updated. These values are set after the held-out test of view 117 and are not covered by it; no new passage is left to test them on.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "what": "Readings re-marked from the settlement, every change listed in dudout/holes_ledger_2026-12-20.tsv: 9 March, 36 probable words now plain (holes 68 -> 32 of 812 cipher words, read share 0.916 -> 0.961); 13 March, 42 probable and 2 restored words now plain (holes 86 -> 42 of 473, 0.818 -> 0.911); both letters 1131 -> 1211 of 1285 sure (0.880 -> 0.942). Cross-check with a mark counter over the Reading sections (clear italics removed): 70 -> 34 holes of 858 words and 88 -> 43 of 486.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Crossed-q inventory, decode-based (dudout/scripts/crossed_q_inventory.py -> dudout/crossed_q_inventory_2026-12-20.tsv): of 255 signs transcribed q on views 112-114, 45 give the longer match with the gloss as m, 139 as a, 71 undecided. The reading normalises the m cases; the image check of each listed sign (crossed or not) needs the Gallica images, not reachable from this session.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "what": "Print: archive.org metadata search found Vreede's Lettres et negociations de Buzanval et d'Aerssen (1846; ends 1606, already checked empty) and Van Deventer's Gedenkstukken van Johan van Oldenbarnevelt (vol. 3, 1604-1609; archive.org gedenkstukkenva00devegoog, gedenkstukkenva00unkngoog). Their full texts could not be fetched (archive.org data nodes refused by the session proxy); Delpher, DBNL and DECODE refused too. Not searched, not closed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "what": "Maintainer decisions of 20 Dec 2026 (delegated by Daniel Bourdeau, no one contacted): (1) the secretary's bare 21 and 37 count as read where the 1607 gloss gives le or nous; (2) no m given unmarked where the key gives another letter: 57 words of the 9 March reading marked {m} and counted as holes until checked on the image. Strict count: 9 March 723 of 812 (0.890; 0.961 before the marks), 13 March 431 of 473 (0.911), both 1154 of 1285 (0.898). The 9 March letter is under 95% on this count.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "what": "Van Deventer, Gedenkstukken van Johan van Oldenbarnevelt (archive.org gedenkstukkenva00devegoog and gedenkstukkenva00unkngoog, full-text OCR fetched by curl) searched for Villeroy, Aerssen, Cordelier, 'huict mois' and March 1607: it prints Aerssen's letters to Oldenbarnevelt, Neyen's to Oldenbarnevelt and Cornelis Aerssen, and Maurice to Henri IV (nos. CXC-CXCVI) on the 1607 truce, but no letter of Aerssen to Villeroy. The 9 and 13 March 1607 letters are not printed there (as far as the OCR shows).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Gallica images of fr. 15952 reachable from a local session by curl through openapi.bnf.fr IIIF (view 112 fetched at 200 px; gallica.bnf.fr itself answers 403). The crossed-q image check was not run in this session.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Retry of the 131 holes against the 1607 gloss, the initial-letter order of both nomenclator series and the sibling targets aerssen1601, jeannin1607, berny1607: no further word sure. The non-{m} holes are refused codes (38, 61, 77, ~48, 96, 47, 41, 11 and four single misfits, already ruled on by the settlement rule) or letter runs with rare signs or garbles (e.g. 'u[longs]srain', '[pound]lausi[sz]le', 'queulons [k]esaere'), which the gloss names but the key does not give; the siblings use other systems. Strict count unchanged: 1154 of 1285.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "what": "Section 4a review of the page against NOTES and profile: outcome.class changed from 'already solved' to 'read in part' (the class is the state of the text; 'already solved' made the site show extent 'complete' at 0.898; the 1607 decipherment stays in conditions.prior_solution); fraction_read 0.9 -> 0.898; target placed in the 'read in part, open avenues' tier (89.8% of 1285 words, 89.0% and 91.1% per letter, key evidence from the held-out page).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Image check of the transcription doubts on the openapi.bnf.fr scans of views 112-114 and 118 (half resolution, crops at the transcription's x/y centres): contact sheets of the 45 q that match the gloss as m and 25 of the 139 that match as a show a stroke across the tail on nearly all of the first and a plain tail on most of the second, so qbar and q can be told apart on the scan (not applied word by word; the 71 undecided not looked at). 82 (113 r20), 27 (112 r32), 28 (113 r35) are written with letter spacing under obtenir / aussi tost / -rte que: letters, as read. 'fa lle' (112 r28) and 'eaages' (118 r16): signs as transcribed, still unresolved. By a Claude agent, not checked by a person.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "112 r31: the run transcribed as the letters 4 6 2 8 (decoded 'detb') is on the scan a digit group spaced like the codes 37 and 31 after it: codes 46 par (bare, secretary's hand, rule R3) and 28 le prince Maurice, both sure in key.tsv, under the gloss 'par M. le prince Maurice'. Read; 'oe' before it (gloss 'ou') stays probable. 9 March 723 -> 724 of 812 (0.892), both 1154 -> 1155 of 1285 (0.899). a112.tsv and decryption_v4.txt not changed; key.tsv notes and the hole ledger updated.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "Crossed-q image check, round 1: the 69 signs under the 68 {m} marks of the 9 March reading located by aligning the reading with the key output sign by sign, cut from the full-resolution openapi.bnf.fr scans of views 112-114 (tiles stitched) as enlarged crops with no overlay, shuffled under random ids with 14 q signs the key reads as a (inventory rows matching the gloss as a) and 10 m signs that are not targets (qbar of 112 r22 and 113 r25, the q of 'Mais' at 113 r06, qbar of Aerssen's hand on views 116-117), and judged crossed / plain / cannot tell before the key was opened. Controls: a 12 plain, 2 cannot tell; m 10 crossed. Targets: 61 crossed, 4 cannot tell, 4 crops centred one sign left of the q (the transcription's x runs short there). By a Claude agent, not checked by a person.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "Crossed-q image check, round 2 (blind again, new ids): the 4 mis-centred targets re-cut one sign to the right, the 5 targets still in doubt re-cut larger, with 7 new a-controls and 5 new m-controls (qbar of Aerssen's hand, views 116 and 118). Controls: a 7 plain; m 4 crossed, 1 cannot tell. Targets: 3 of the 4 re-cut crossed, 1 cannot tell; the 4 others still cannot tell (gloss ink over the tail). Totals: controls 33 of 36 right, none wrong (passed); targets 64 crossed, 5 cannot tell, none plain. dudout/crossed_q_check_2026-12-20.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Applied the crossed-q check: 52 of the 57 {m} words have every {m} sign crossed on the scan and are read (marks removed in reading_1607-03-09.md, hole ledger updated); consentement, the second secretement, immediatement, the first mesmes and ma keep {m} (illegible on the scan). Found on the way: 8 signs transcribed 9, [9/q] or koppa are crossed q; a plain q missing from a112.tsv at the start of 112 r22 gives the a of matiere; 112 r36 has two crossed q (conformmement, normalised). Transcription files not changed. 9 March 724 -> 776 of 812 (0.956), both 1155 -> 1207 of 1285 (0.939); 13 March unchanged at 0.911. Class stays read in part (open avenues). An AI check of the image, not a person's.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "already solved",
+  "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Every cipher line carries the decipherment of 1607 above it. The letter values and the frequent codes were aligned from five of the six views and validated by one pre-registered measurement on the sixth (0.887 against 0.554 for the best of 200 permuted tables).",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "key extended or corrected",
+   "key recovered",
+   "transcription"
   ],
-  "fraction_read": 0.88,
+  "fraction_read": 0.939,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
@@ -241,16 +365,18 @@
     "contemporary": "dudout/gloss/gloss_text_fr.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.916,
+    "read_share": 0.956,
     "reading_review": {
      "grade": "B",
      "by": "Claude agent (session of 7 Dec 2026, the session that wrote the reading)",
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-07",
-     "note": "Read as sentences against the line-by-line decryption and the period gloss. Coherent from end to end; the key's systematic slips (q for m in the secretary's hand, ce for che, eu for hu) are normalised in the reading, hence B. Of 812 cipher words: 744 sure, 63 probable {…}, 2 restored from the gloss […], 3 unresolved ‹…›; read_share counts sure words only (0.916; 0.994 with probable). No person has read it; the reviewer should record their own grade."
+     "note": "Read as sentences against the line-by-line decryption and the period gloss. Coherent from end to end, hence B. Of 812 cipher words: 724 sure on the strict count of 20 Dec 2026 (744 before the rare-code settlement, 780 after it with the m of the secretary's hand unmarked; one unresolved run of 112 r31 read on the scan as codes 46 and 28 the same day); holes: 27 probable {…}, 2 restored […], 2 unresolved ‹…›, and 57 words whose m the key does not give, marked {m} by maintainer decision until checked on the image. No person has read it. Later on 20 Dec 2026 every {m} sign was checked on the scan, blind, with controls, by a Claude agent (not a person): 52 words read, 5 keep {m}; 776 of 812 sure."
     },
-    "summary": "Aerssen reports the debates in the States after Henri IV's refusal to continue his aid, the Archdukes' secret envoy (the commissary general of the Franciscans) bringing an act that treats the States as sovereign, and the draft of an eight-month truce; he has written a discourse against trusting Spain, says Prince Maurice now opposes the truce, and asks that Buzanval be told nothing."
+    "summary": "Aerssen reports the debates in the States after Henri IV's refusal to continue his aid, the Archdukes' secret envoy (the commissary general of the Franciscans) bringing an act that treats the States as sovereign, and the draft of an eight-month truce; he has written a discourse against trusting Spain, says Prince Maurice now opposes the truce, and asks that Buzanval be told nothing.",
+    "cipher_words": 812,
+    "holes": 36
    },
    {
     "doc": "bnf-fr15952-v116-118",
@@ -266,16 +392,18 @@
     "contemporary": "dudout/gloss/gloss_text_fr.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.818,
+    "read_share": 0.911,
     "reading_review": {
      "grade": "B",
      "by": "Claude agent (session of 7 Dec 2026, the session that wrote the reading)",
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-07",
-     "note": "Read as sentences against the decryption and the period gloss; clear passages (about half the letter) are given in italics and not counted. Of 473 cipher words: 387 sure, 77 probable {…}, 7 restored […], 2 unresolved ‹…›; read_share counts sure words only (0.818; 0.981 with probable). Many probable words are rare codes valued by the model run and the gloss. No person has read it; the reviewer should record their own grade."
+     "note": "Read as sentences against the decryption and the period gloss; clear passages (about half the letter) are given in italics and not counted. Of 473 cipher words: 431 sure after the rare-code settlement of 20 Dec 2026 (387 before), 35 probable {…}, 5 restored […], 2 unresolved ‹…›. Most remaining holes are words spelled with rare letter signs (k, globe, longs, sz, pound, yogh) or garbled letters, which need the image. No person has read it."
     },
-    "summary": "Written by Aerssen himself: the Archdukes' offer to treat with the States as sovereign has won over many; a truce of eight months is drafted; Prince Maurice alone opposes it and Aerssen writes with his secret consent; only a generous subsidy from Henri IV this year can stop the truce."
+    "summary": "Written by Aerssen himself: the Archdukes' offer to treat with the States as sovereign has won over many; a truce of eight months is drafted; Prince Maurice alone opposes it and Aerssen writes with his secret consent; only a generous subsidy from Henri IV this year can stop the truce.",
+    "cipher_words": 473,
+    "holes": 42
    }
   ],
   "key_file": "key.tsv",
@@ -326,18 +454,27 @@
   ],
   "gaps": [
    {
-    "item": "Rare codes (one to three attestations: 25, 27, 31, 38, 41, 47, 55, 59, 61, 62, 66, 69, 70, 71, 76-78, 85, 87, 95, 96, 98 and several overlined) are valued by context, the gloss and the model run's alphabetical-order argument, not by the measurement",
+    "item": "Codes refused by the settlement rule or still without a value: 38/~38 (nostre/nos, glossed 'une' once), 61 (agens / gloss 'aydes'), 77 bare at 118 r09, ~48 at 118 r17, 96, 47 (112 r15), 41 bare (117 r06, restored [Archiducs]), 11 (two minims), and single misfits (24 at 113 r21, 31 at 113 r27, 37 at 113 r03, 28 at 113 r35): 12 cipher words",
     "blocker": "open-codes"
    },
    {
-    "item": "In the secretary's hand (views 112-114) the crossed q (m) was transcribed as plain q in many places; the reading normalises it, the transcription is not yet recoded",
-    "blocker": "not-attempted"
+    "item": "Five {m} words of the 9 March letter (consentement 112 r17, secretement 113 r07, immediatement 113 r21, mesmes 113 r27, ma 114 r01): one sign of each cannot be told crossed or plain on the full-resolution scan, because the tail runs into the gloss line below and the stroke across it may be a gloss letter's (image check of 20 Dec 2026, dudout/crossed_q_check_2026-12-20.tsv; the other 52 {m} words were read on the scan)",
+    "blocker": "illegible"
    },
    {
-    "item": "Two other letters in this key are not known; view 117 was the only page kept out of the key",
+    "item": "Rare letter signs with one to three attestations (k, globe, longs, sz, pound, yogh, 4bar, ~k, ~7, chi, eszett) and garbled letter runs: most of the 13 March holes (prennent un train, differemment, apparente, plausible, souverains, communication, esperer ...); need the enlarged image of each sign",
+    "blocker": "workable"
+   },
+   {
+    "item": "No other letter in this key is known; view 117 was the only page kept out of the key, and the codes settled on 20 Dec 2026 are not covered by its test",
     "blocker": "no-key-material"
    }
   ],
-  "notes": "No image or derivative in the repository; Gallica images are linked. Key licence CC BY 4.0."
+  "notes": "No image or derivative in the repository; Gallica images are linked. Key licence CC BY 4.0.",
+  "key_evidence": "Pre-registered single measurement on view 117 (13 Mar 1607), a page kept out of the key: score 0.887 against 0.554 for the best of 200 permuted tables (DigiCert RFC 3161 stamp of the note before the run). It covers the table frozen on 7 Dec 2026, not the rare codes settled on 20 Dec 2026 from the gloss and the order of the nomenclator.",
+  "codes_open": {
+   "open": 9,
+   "tokens_open": 12
+  }
  }
 }

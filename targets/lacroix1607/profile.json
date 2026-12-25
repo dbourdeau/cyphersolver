@@ -15,13 +15,13 @@
       "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
-          "none"
+          "separate folio"
         ],
-        "source": "No contemporary decipherment of this passage located."
+        "source": "Clear copy of the passage on f. 62 of the same volume (Gallica views 486 and 485), found on 23 Dec 2026 after the reading of 11 Dec 2026 (verification_kubafracek/slip_f62.txt). It paraphrases in places."
       },
       "length": {
-        "tokens": 662,
-        "distinct": 137,
+        "tokens": 661,
+        "distinct": 134,
         "unit": "symbols",
         "measured": true,
         "file": "transcription.tsv"
@@ -59,9 +59,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "where": "No earlier decipherment of these cipher passages located in the searches described in NOTES.md."
+      "exists": "in archive",
+      "found": "after reading",
+      "used": true,
+      "where": "Clear copy on f. 62 of BnF Francais 16913, found on 23 Dec 2026 by KubaFracek. The reading of 11 Dec 2026 (85 of 171 groups) was made without it. In the main reading of 24 Dec 2026, 150 of 170 groups are spelled by the clerk's glosses alone and 14 need a value from the clear copy; the new gloss values were not written down before the copy was seen. No printed decipherment located in the searches described in NOTES.md."
     },
     "inputs": [
       "images",
@@ -105,13 +106,13 @@
       "result": "partial"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-24",
       "kind": "verification",
       "technique": [
         "statistical test",
         "language-model scoring"
       ],
-      "what": "Statistical validation (docs/_validate.py): 236 tokens, 56 types, fr-1600-letters order 4: reading -1.933 per letter; random keys -3.763 (z 6.9); key annealed onto shuffled ciphertext best -2.119 (mean -2.18, z 6.3); annealer on the real text -2.064. Verdict: pass.",
+      "what": "Statistical validation (docs/_validate.py): 386 tokens, 72 types, fr-1600-letters order 4: reading -1.94 per letter; random keys -3.598 (z 7.7); key annealed onto shuffled ciphertext best -2.239 (mean -2.28, z 10.9); annealer on the real text -2.159. Verdict: pass.",
       "result": "worked"
     },
     {
@@ -140,38 +141,57 @@
       "kind": "access",
       "what": "Write-up pass: fetched canvas 536 from the BnF IIIF service (openapi.bnf.fr) and cut the lower part of the recto, the cipher lines B05 to B11, as the page's cipher snip (docs/lacroix1607_cipher.jpg). No sign was re-transcribed. The NOTES sections Transcription doubts, Remaining gaps and Escalation were put into the checker's format without changing their content; no new escalation work was done.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Blind copy of both cipher pages by shape, compared with transcription.tsv (420 of 446 signs equal after mapping the labels; 24 places settled on the image or left open), and a new reading of the clerk's glosses for signs without a value. A clear copy of this passage was then found on f. 62 of the same volume (Gallica views 486 and 485). Of 170 groups, 150 are spelled by gloss values, 14 need a value from the clear slip and 6 are not read. Four of the 85 strict readings change (B02.08 and B11.08 forces, B08.04 frere, M02.05 pays). The blind order rests on the contributor's own record, and the slip is not a blind test of the gloss values. The main files and fraction_read are unchanged. By Jakub Frackiewicz (KubaFracek) with Claude (Anthropic) through Claude Code, on the work of Craig Vander Galien. See verification_kubafracek/ and the last section of NOTES.md.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching",
+        "key matching"
+      ],
+      "what": "Main files moved to the reading of 23 Dec 2026, at the maintainers' request (PR 3440): corrected signs, gloss values and leaf values in transcription.tsv, glosses.tsv, key.tsv and decryption.tsv; replay and pairs file rebuilt. 150 of 170 groups come from gloss values alone, 164 of 170 with the clear leaf f. 62, 6 are not read. Leaf values are marked in key.tsv (grade 'clear leaf f. 62 only') and are left out of validation.tsv. The files of 11 Dec 2026 are kept in main_20261211/. By Jakub Frackiewicz (KubaFracek) with Claude (Anthropic) through Claude Code, on the transcription, key and gloss table directed by Craig Vander Galien, whose solution it stays.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "validation": {
-      "date": "2026-12-11",
+      "date": "2026-12-24",
       "model": "fr-1600-letters",
       "file": "validation.tsv",
-      "tokens": 236,
-      "types": 56,
-      "tokens_per_type": 4.21,
-      "score": -1.933,
+      "tokens": 386,
+      "types": 72,
+      "tokens_per_type": 5.36,
+      "score": -1.94,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -3.763,
-          "sd": 0.267,
-          "max": -3.126,
-          "z": 6.9,
+          "mean": -3.598,
+          "sd": 0.216,
+          "max": -3.15,
+          "z": 7.7,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -2.18,
-          "sd": 0.039,
-          "max": -2.119,
-          "z": 6.3,
+          "mean": -2.28,
+          "sd": 0.031,
+          "max": -2.239,
+          "z": 10.9,
           "p": 0.1429
         }
       },
-      "power": -2.064,
+      "power": -2.159,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -1.933; polyphony 0.0; 231 unread tokens left out; annealer on the real text from random keys reached -2.064"
+      "notes": "claimed per-occurrence score -1.946; polyphony 0.003; 80 unread tokens left out; annealer on the real text from random keys reached -2.159"
     },
     "class": "read in part",
     "key": "partial",
@@ -193,6 +213,13 @@
         "date": "2026-12-11",
         "source": "https://gallica.bnf.fr/ark:/12148/btv1b90573494/f536.item",
         "note": "Craig Vander Galien directed the work and is responsible for the submission."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-23",
+        "source": "https://gallica.bnf.fr/ark:/12148/btv1b90573494/f486.item",
+        "note": "AI-assisted (Claude, Anthropic, through Claude Code): blind copy, new gloss values and the clear slip on f. 62. No palaeographer has checked it."
       }
     ],
     "key_file": "key.tsv",
@@ -205,41 +232,30 @@
         "decryption": "decryption.tsv",
         "reading": "reading_fr.md",
         "translation": "translation_en.md",
-        "summary": "The closing passage refers to a design concerning Geneva and to the Marquis of Castillon in a marriage discussion.",
+        "summary": "Fuentes does not disarm, and there is talk that this is for the design on Geneva; then on the election to the Empire and the Archduke Leopold, the peace of Italy, the burden on Milan, and marriages of the daughters of the Duke of Savoy.",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #1865 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-11",
+          "by": "PR review of #3519 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "independent": true,
-          "note": "Strict items read as French (l'attribue au dessein de Genève; la paix de Italie n'est si tost; Léopold du mariage duquel on parle; marquis de Castillon ha parlé pour); English faithful and marks every gap; text is fragments, clean share 0.31, read share 49.7%."
+          "date": "2026-12-24",
+          "note": "Read as French against the English: a continuous passage now, with six groups open and 14 words in braces that rest on the clear leaf f. 62. 150 of 170 groups from the glosses alone. The recto was looked at on the image (Gallica view 536): the words fagara, poiste and anauu are there as corrected; the signs were not checked one by one. Two unread groups (M04.04, M11.06) were translated without a mark; marked at this review."
         }
       }
     ],
-    "fraction_read": 0.49707602339181284,
-    "fraction_read_unit": "tokens",
+    "fraction_read": 0.8823529411764706,
+    "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "decryption.tsv counts 85 strict groups among 171 cipher groups. Some groups represent part of a word. Clear script is excluded.",
+    "fraction_read_source": "decryption.tsv: 150 strict groups among 170 cipher groups (88.2%), spelled by values from the clerk's glosses alone. With the clear leaf f. 62 it is 164 of 170 (96.5%); the 14 groups that need the leaf have the status leaf and are not in fraction_read. A group is a word, part of a word or a phrase, so the unit is given as words. By signs, validation.tsv has 386 of 466 (82.8%) in the 150 groups. Clear script is excluded.",
     "gaps": [
       {
-        "item": "Groups with no key value (50: 25 single codes or signs and 25 letter groups with at least one unvalued sign)",
-        "blocker": "no-key-material",
-        "detail": "No key or glossed passage gives these signs a value; the only key in the volume is Gueffier's of 1610, which is not La Croix's."
-      },
-      {
-        "item": "Jargon words esabelle (twice) and ocara (once)",
-        "blocker": "no-key-material",
-        "detail": "The clerk glosses esabelle both as Espagne and as Espagnols, ocara is not glossed, and no list of La Croix's jargon is known."
-      },
-      {
-        "item": "Groups with key values that are not credited (33)",
+        "item": "B04.03 (N K A), B04.10 (LL Y Iplus N 15), M02.08 (Iplus C H F E), M04.04 (BigE Iplus A), M11.06 (BigE R LLx H Eplus)",
         "blocker": "too-short",
-        "detail": "Short words standing between unread groups, so there is no sentence to check them in; they will be credited only when their neighbours are read."
+        "detail": "The gloss values spell ncy, main + 15, iuprs, siy and semps, and the clear leaf has elles(?), amoindrist, fort, six and temps at these places. Each group occurs once, so a slip of the writer and a wrong sign cannot be told apart. The value of 15 is not settled."
       },
       {
-        "item": "Cover names in ordinary script (le mousquet, plombier, la plate forme, de la poste, three months, l'aulne)",
-        "blocker": "no-key-material",
-        "detail": "Not glossed in the 11 May or 13 May letters or in the glossed passages of 7 June; no key or deciphered copy of La Croix's jargon is known."
+        "item": "M03.11 (marks at the end of the line)",
+        "blocker": "illegible",
+        "detail": "Unread marks before the angular b; perhaps a filler. The clear leaf has nothing that must stand there."
       }
     ]
   }

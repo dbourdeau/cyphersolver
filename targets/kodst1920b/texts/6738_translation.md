@@ -1,0 +1,3 @@
+# Translation: NDWP Division II to Polish Military Attaché in Budapest, 9 January 1920: 4-digit Kod St I cipher telegram Ew/3 No. 1005/II instructing talks via Col. Lehár to gain contact and intelligence on Ukrainian unit formations (CAW-WBH I.301.8.652/1 pp. 61-62, catalogue 6738)
+
+In reply to No. [...]/[...] of 25/[10] [1919], you are informed [...] negotiations should be [...] through Colonel Lehá[...] with War[...]oda in order to [...] contact with him and [...] [...] over to our side. One should [...] at [...] [...] relations with Wa[...], [...] it may be [...] to obtain from [...] needed intelligence on the aims, organization, and exact course of [...]ation of Ukrainian units. Maintain [...] [...]. Do not [...] anything [...].

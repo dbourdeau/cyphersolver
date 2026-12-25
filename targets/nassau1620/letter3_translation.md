@@ -1,4 +1,4 @@
-# English translation — Letter 3, fols. 41r-41v: Willem Lodewijk of Nassau to Johann VII, [spring 1620]
+# English translation — Letter 3, fols. 41r-41v: Willem Lodewijk of Nassau to Johann VII, [received 30 September, year 1619 inferred]
 
 Working translation, close to the text; […] = unresolved word; nomenclator signs stay in brackets.
 

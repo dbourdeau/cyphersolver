@@ -1,0 +1,8 @@
+# parser check: figures per blind line vs the reader's own count; our figures per record
+MISMATCH R8130 P line 06: parsed 34, reader count 35 (symbols: )
+MISMATCH R8137 P line 09: parsed 23, reader count 24 (symbols: )
+MISMATCH R8137 P line 12: parsed 30, reader count 31 (symbols: )
+MISMATCH R8140 P1 line 06: parsed 25, reader count 26 (symbols: )
+R8130: ours 603 figures, blind 602 figures, alignment per page
+R8137: ours 353 figures, blind 353 figures, alignment per page
+R8140: ours 407 figures, blind 408 figures, alignment whole record (ours one stream naming P1,P2; blind P1,P2)

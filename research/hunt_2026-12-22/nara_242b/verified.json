@@ -1,0 +1,23 @@
+[
+ {
+  "n": 1,
+  "title": "Funkspruch 1942/97 not deciphered at Bergen and Stavanger, Küstenkurzwelle Westnorwegen, 23 March 1941 (Enigma, key day 23 March 1941)",
+  "verdict": "corrected",
+  "changes": "Independent re-check (the earlier second reader was the lane writer of nara_242c). '1942/97' is a time group with serial (f. 616 'Uhrzeitgruppe 2048/98'), not a Leitnummer; variant cigp removed (f. 617 has ciqp in both copies); status adds Kristiansand and Lister; DECODE/Tomokiyo/Lasry lines replaced by the group-pair search actually run; the lane's group web search marked not checked; 'HW 18 / DEFE 3' and M4 lines marked as memory or removed; known.py rerun.",
+  "evidence": "f. 617 image: all 49 groups agree, repeat gdxw ciqp; f. 616 image: report of 22 Apr 1941, 'nicht entschlüsselt', falscher Spruchschlüssel assumed; pairs.py and known.py output."
+ },
+ {
+  "n": 2,
+  "title": "U-Jäger 171, two Enigma messages of 16 February 1941, the first sent with the book instead of the enciphered indicator groups, Küstenkurzwelle Westnorwegen (key day 16 February 1941, 2 messages)",
+  "verdict": "corrected",
+  "changes": "Found on f. 668 and missed by both earlier readers: group 18 of FT 1340 was asked for and repeated as cdbz (stored trdp); text changed to cdbz with a note. 'Presumably readable after the correction' marked as inference. Search lines rerun or marked not checked.",
+  "evidence": "ff. 667-668 images: 31 and 24 groups agree; 'w 18 cdbc..... cdbz w 18 cdbz'; 'w1 zchl w31 ...tolt' confirmed."
+ },
+ {
+  "n": 3,
+  "title": "Chef des Admiralstabs to General Ludendorff, partly coded telegram on the eastern armistice terms, 17 December 1917",
+  "verdict": "corrected",
+  "changes": "Groups compared on ff. 788-789: those compared agree. WWI Repository line now says no request was made; search lines rerun (known.py, pairs.py) or marked not traced.",
+  "evidence": "ff. 788-789 images: handwritten draft on the 'Noch heute! Telegramm an:' form, 'V.A. Ch. zum Numerieren und Chiffrieren', B. 43721 B IV, K.Z. 75811, 17/12 1917; f. 789 right half is the Fremde Heere report No 26 of 1 Jan 1918, not a clear copy. No reading seen on the two pages."
+ }
+]

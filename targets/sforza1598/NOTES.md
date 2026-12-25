@@ -36,7 +36,7 @@ Top 3-4 lines of every letter rendered at 110 dpi (`strips.py`, sheets `strips/f
 | 2642 | O | 5524, 5529 | V, hash, 8, barred p |
 | 2643 | P | 5521, 5542 | to, delta, 3n, qo |
 | 2644 | Q | 5482, 5485 | code: capital + superscript number |
-| 2645 | Z | 38 singletons | unmatched hands, many with clear context |
+| 2645 | Z | 38 singletons (three of them, R5544, R5547 and R5549, were deciphered on 23 Dec 2026: savona1478, fregoso1478) | unmatched hands, many with clear context |
 
 Clear or nearly clear leaves, left out: R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578. Families are by eye on strips, a proxy for keys; they may merge or split once key sheets are compared. The first split attempt was written into the stale shared checkout (ids 2464-2481) and reverted before commit; the committed ids come from origin/main (a second clash on push moved them from 2575-2592 to 2628-2645).
 

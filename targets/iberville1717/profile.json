@@ -1,0 +1,351 @@
+{
+ "schema_version": 1,
+ "target": "iberville1717",
+ "title": "Louis XV to d'Iberville, Paris, April 1717 (BL Add MS 61574, DECODE R8071-R8073): three letters known from the decipherment of the time; a partial table of the King's numerical cipher rebuilt from it (contributed by Brice Dudout)",
+ "documents": [
+  {
+   "id": "R8071",
+   "read": "read",
+   "shelfmark": "British Library, Add MS 61574 (Blenheim Papers), DECODE R8071",
+   "date": "1717-04-09",
+   "year": 1717,
+   "country": "France",
+   "route": "Louis XV (King's chancery), Paris -> d'Iberville, French envoy, London",
+   "places": {
+    "from": "Paris",
+    "to": "London"
+   },
+   "language": "French",
+   "pages": 20,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary decipherment written between the lines of cipher on the copy; docketed 'all Cypher ... Decyphered'.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2553,
+    "distinct": 437,
+    "unit": "code groups",
+    "measured": true,
+    "file": "dudout/ciphertext/R8071_numbers.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE images of BL Add MS 61574, viewed locally; not reproduced",
+    "image_quality": "fair",
+    "notes": "Claude Sonnet readers. Page P10 is very blurred. A second AI reading of the doubtful positions is kept apart and not applied."
+   }
+  },
+  {
+   "id": "R8072",
+   "read": "read",
+   "shelfmark": "British Library, Add MS 61574 (Blenheim Papers), DECODE R8072",
+   "date": "1717-04-23",
+   "year": 1717,
+   "country": "France",
+   "route": "Louis XV (King's chancery), Paris -> d'Iberville, French envoy, London",
+   "places": {
+    "from": "Paris",
+    "to": "London"
+   },
+   "language": "French",
+   "pages": 19,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary decipherment written between the lines of cipher on the copy; docketed 'all Cypher ... Decyphered'.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2348,
+    "distinct": 424,
+    "unit": "code groups",
+    "measured": true,
+    "file": "dudout/ciphertext/R8072_numbers.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE images of BL Add MS 61574, viewed locally; not reproduced",
+    "image_quality": "good",
+    "notes": "Claude Sonnet readers. A second AI reading of the doubtful positions is kept apart and not applied."
+   }
+  },
+  {
+   "id": "R8073",
+   "read": "read",
+   "shelfmark": "British Library, Add MS 61574 (Blenheim Papers), DECODE R8073",
+   "date": "1717-04-23",
+   "year": 1717,
+   "country": "France",
+   "route": "Louis XV (King's chancery), Paris -> d'Iberville, French envoy, London",
+   "places": {
+    "from": "Paris",
+    "to": "London"
+   },
+   "language": "French",
+   "pages": 6,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary decipherment written between the lines of cipher on the copy. The letter begins in clear (images P4, P5 and the top of P1); those pages are not a copy of the ciphered part.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 388,
+    "distinct": 200,
+    "unit": "code groups",
+    "measured": true,
+    "file": "dudout/ciphertext/R8073_numbers.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE images of BL Add MS 61574, viewed locally; not reproduced",
+    "image_quality": "good",
+    "notes": "Claude Sonnet reader, one pass; the interlinear words read a second time at the images (not blind). The word-to-number column is by position, approximate, and was not used."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "Numbers of one to three figures standing for words and parts of words or letters, with several numbers for common words and a set of declared nulls; only a partial table is known.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 601,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "unread_groups": 538
+  },
+  "nulls": {
+   "present": true,
+   "count": 12
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "notes": "distinct_symbols and unread_groups count the different numbers of the three transcriptions, misreadings included. The table is supported on R8071 and R8072; R8073 (9 percent of its groups covered) may use another table."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The plaintext was written between the lines at the time (all three records). No printed edition found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the lead, gave access to the images and set the rules. No person has checked the numbers against the images.",
+  "tools": [
+   "dudout/measure/prep_paris.py, build_paris.py, measure_paris.py (Python standard library)"
+  ],
+  "models": [
+   "claude sonnet (transcribers and second reader; exact version not recorded)",
+   "claude opus (coordinating agent; exact version not recorded)",
+   "claude-sonnet-5-6"
+  ],
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "what": "Catalogue, leads, targets, open pull requests and a web search: no key or edition of this cipher found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "R8073 transcribed (numbers and interlinear plaintext).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "R8071 and R8072 transcribed (numbers and interlinear plaintext, not paired); R8072 redated to 23 April from its heading and docket.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "what": "Table of 63 values from the 411 training lines: word that accompanies each number in the plaintext of the line or its neighbours (at least 3 lines, 80 percent, binomial 0.001).",
+   "result": "partial",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "One measurement on 103 held-out lines: 245 of 269 predictions in the window (0.9108) against 0.3606 for the best of 200 and of 2,000 permuted tables. Protocol hashed on the machine only: indicative.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "Comparison with a table of Chateauneuf's cipher from the same volume: 5 common numbers, none with the same word.",
+   "result": "ruled out",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Blind second AI reading of 353 positions: 238 agree, 90 disagree. Not applied to the frozen files.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "After the measurement, coverage by record: 30.6 percent (R8071), 31.1 (R8072), 9.0 (R8073). The table is not supported on R8073.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3022, AI agent review): the reproduction script gives the same result (245 of 269 predictions within one line, 0.9108; best permuted table 0.3606) and the coverage was recounted (1546 of 5289 groups). The images were not opened (DECODE login). The text of the three letters is known from the decipherment of 1717; the class changes to already solved once reading files and English translations are made.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Reading files from the decipherment of 1717 (pages put in text order by sentences and catchwords) and English translations of the three letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "R8073 images P4 and P5 opened: they are the clear beginning of the letter, not a clear copy of the ciphered part, contrary to the earlier record. Interlinear words of R8073 and of the blurred page R8071 P10 read again at the images; doubtful words counted as not read.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Table rebuilt from the decipherment written between the lines of the same letters; no despatch without a decipherment has been read with it.",
+  "key_evidence": "Contemporary plaintext on lines held out from the table: 245 of 269 predictions within one line (0.9108), best permuted table 0.3606. Lax window, five values make 34.9 percent of the predictions, freeze local only: indicative.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.994,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "The decipherment of 1717 between the lines: 22 of 3669 words of the reading files are unread or doubtful. This is not a share deciphered by the key: the partial table gives a word to 1546 of 5289 cipher groups (0.292, dudout/decode/), and nothing is counted as read from it.",
+  "codes_open": {
+   "open": 538,
+   "total": 601,
+   "tokens_open": 3743
+  },
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "key only: transcriptions, partial table and its test: Brice Dudout with Claude agents",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the decipherment written between the lines of the King's letters; every value is drawn from it",
+    "date": "1717"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue lead 11327 (Add MS 61574, DECODE residue sweep)",
+    "date": "2026-12-18"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R8071",
+    "label": "DECODE R8071",
+    "transcription": "dudout/transcription/R8071.txt",
+    "decryption": "dudout/decode/R8071_decode.txt",
+    "language": "fr",
+    "state": "read",
+    "summary": "Instructions of the King to d'Iberville answering letters of March 1717, on relations between Great Britain and Sweden. Text from the decipherment of the time.",
+    "reading": "reading/R8071.md",
+    "translation": "reading/R8071_en.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3120 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the French, which is the decipherment written between the lines in 1717, against the English: it construes throughout; eleven words doubtful or not read, most on the blurred page P10. This judges the text of the time, not a decipherment with the partial table. The DECODE images were not opened."},
+    "read_share": 0.993,
+    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. No person has checked it. read_share: words neither unread nor doubtful (11 of 1776 are)."
+   },
+   {
+    "doc": "R8072",
+    "label": "DECODE R8072",
+    "transcription": "dudout/transcription/R8072.txt",
+    "decryption": "dudout/decode/R8072_decode.txt",
+    "language": "fr",
+    "state": "read",
+    "summary": "The King to d'Iberville on Bernstorff's account of Prussia, on Stanhope and on Sweden. Text from the decipherment of the time.",
+    "reading": "reading/R8072.md",
+    "translation": "reading/R8072_en.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3120 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the French, which is the decipherment written between the lines in 1717, against the English: it construes, except the passage on the change of ministry, where words are missing. This judges the text of the time, not a decipherment with the partial table. The DECODE images were not opened."},
+    "read_share": 0.993,
+    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. No person has checked it. read_share: words neither unread nor doubtful (11 of 1626 are)."
+   },
+   {
+    "doc": "R8073",
+    "label": "DECODE R8073",
+    "transcription": "dudout/transcription/R8073.txt",
+    "decryption": "dudout/decode/R8073_decode.txt",
+    "language": "fr",
+    "state": "read",
+    "summary": "The King to d'Iberville on a convention with Great Britain and the States General. Text from the decipherment of the time; the table covers little of it.",
+    "reading": "reading/R8073.md",
+    "translation": "reading/R8073_en.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3120 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the French, which is the decipherment written between the lines in 1717, against the English: the ciphered part construes throughout. This judges the text of the time, not a decipherment with the partial table. The DECODE images were not opened."},
+    "read_share": 1.0,
+    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. No person has checked it. read_share: words neither unread nor doubtful (0 of 267 are)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "538 of 601 numbers have no value; R8073 is not supported by the table",
+    "blocker": "workable",
+    "detail": "most numbers occur on too few lines (NOTES.md, Remaining gaps)"
+   },
+   {
+    "item": "reading files rest on AI readings of the decipherment of 1717; the blurred page R8071 P10 and R8073 were read a second time, not blind; no person has checked them",
+    "blocker": "workable",
+    "detail": "a person at the images"
+   }
+  ],
+  "key_file": "dudout/key/table-paris.tsv",
+  "fraction_read_unit": "words"
+ }
+}

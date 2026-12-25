@@ -33,7 +33,8 @@ What this means for the entry:
   in print for most items, and the work left is transcription and applying the published keys.
 - Catalogue 840 (EST,LEG,1380,151-154, PARES 3567239, memorandum to Eraso, 21 Jan 1549) is in Tomokiyo's list for
   the Imperial Cipher of 1544-1554 too.
-- Tomokiyo dates 1367,56-57 to 2 Jul 1534; the frame check of 2 Nov 2026 read "Genoa 1535" on the leaf. Not settled.
+- Tomokiyo dates 1367,56-57 to 2 Jul 1534; the frame check of 2 Nov 2026 read "Genoa 1535" on the leaf. Settled on 22 Dec 2026: the
+  leaf has "ij de Jullio MDxxxiiij" and the endorsement "1534".
 
 Caveat as first written: Tomokiyo's page was read through WebFetch (a page-to-text reader), not as raw HTML.
 That check has since been made (next section).
@@ -100,7 +101,7 @@ family too; whether they should join that folder when read is left open (this fo
 
 ## Remaining gaps
 
-- **All 20 letters: no image, no transcription.** Blocker: access. PARES refused this session's machine on
+- **All 20 letters: no image, no transcription** (state of 11 Nov 2026; six have since been transcribed, see the sections below). Blocker: access. PARES refused this session's machine on
   11 Nov 2026 (connection reset on `catalogo/description/<id>` and `catalogo/show/<id>`, HTTP 429 on the home page;
   four requests in all, then stopped). Earlier sessions reached PARES only through a Spanish exit
   (`research/vetting_2026-10/BRIEF.md`). Claude in Chrome was not available in this session.
@@ -255,3 +256,23 @@ Against the first state: unread words 1,156 of 4,954 (1,419 of 4,821); sure only
 
 Doubts kept: 351-353 img05 l. 1 "asentarse" (sure) has the "yr" form on its second sign by one sub-agent ("probable"); the reading is kept, not counted as changed. Same letter img05 l. 32, "se" became the "yr" form: the word is now an unread passage (perhaps "suplico", not read).
 
+## 1367,56-57 (2 July 1534): read with the published simple-cipher key (22 Dec 2026, Brice Dudout with Claude)
+
+**Earlier work.** Satoshi Tomokiyo published the key of this cipher (`spanish2.htm`, `CharlesV1534.jpg`) and used this very letter
+to build it. shimakaze-maker reported 39 of 45 words of it in issue #2194 (14 Dec 2026); that reading is in a zip we have not opened,
+so the two texts have not been compared. No claim of priority is made here, and the cipher is not new.
+
+**Reading** (`readings/1367_56-57_reading.txt`, translation beside it): *Después de escripta la que va con esta, llegó en esta ciudad
+el cavallerizo Andalot, y con él recebí la carta* de V. Mad. de xiij de junio. *Y después de aver hablado con el príncipe lo que
+convenía, se partió para {Milán}, y yo me partiré esta tarde por la posta.* 45 cipher words, 44 sure, 1 probable: the first sign of
+*Milán* lies under the heavy cancelling stroke. "The prince" is not named; Andrea Doria, prince of Melfi, is our guess.
+
+**Checks** (`validation/letter1534/`). Transcription, key and protocol were frozen before Tomokiyo's image and the issue were opened.
+A blind second transcription agrees on 182 of 183 signs. Of 25 letter signs, 23 have the same value in Tomokiyo's key and in
+shimakaze-maker's key for the letter of 6 September 1534; `HB` = t (*escripta*) and `F-` = o (*hablado*) are in neither and occur once.
+The three dotted signs are nulls in Tomokiyo's chart too. No shuffled key of 5,000 comes near, a weak control because the key was made on this
+text. The letter is too short for a held-out portion. It is filed as read (44 of 45 words, 97.8%) since the review of PR #3267, by an AI model.
+
+**Not opened for this letter:** its companion ("la que va con esta") and the Emperor's letter of 13 June 1534.
+
+Origen de los datos: Ministerio de Cultura (PARES, 3548085). No image is included.

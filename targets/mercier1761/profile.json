@@ -72,6 +72,41 @@
         "from": "Martinique",
         "to": "Versailles"
       }
+    },
+    {
+      "id": "C8A62-0345",
+      "shelfmark": "Archives nationales d'outre-mer, COL C8 A 62 f° 192 (image 0345)",
+      "date": "2 Oct 1759",
+      "year": 1759,
+      "country": "France",
+      "route": "Martinique -> Versailles",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary decipherment written above each of the eight code lines, in a second hand."
+      },
+      "length": {
+        "tokens": "unknown",
+        "distinct": "unknown",
+        "unit": "code groups",
+        "measured": false,
+        "file": "sibling1759_pairs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "ANOM IIIF image server FRANOM23_C8A_062_0345 (found 24 Dec 2026 in this project's script sweep, anom_sweep_2026-12-24.txt)",
+        "image_quality": "good",
+        "notes": "Beauharnais to the minister; second sibling used as key source and held-out check; 9 gloss|code pairs. The verso (image 0346) carries more code lines but is not served to scripts."
+      },
+      "read": "not applicable",
+      "places": {
+        "from": "Martinique",
+        "to": "Versailles"
+      }
     }
   ],
   "system": {
@@ -121,9 +156,9 @@
     "models": [
       "claude-opus-5-5"
     ],
-    "sessions": 2,
+    "sessions": 4,
     "first_date": "2026-10-26",
-    "last_date": "2026-10-27"
+    "last_date": "2026-12-24"
   },
   "solution": [
     {
@@ -294,6 +329,60 @@
       "kind": "verification",
       "what": "Brice Dudout (issue #2512): recount of the 818 groups by the source of each key value: sure (gloss of the time) 494/818 = 0.604; with context-only values of grade A 0.749, grade B 0.878, grade C 0.943 (= valued); 415/818 = 0.507 if two attestations are required; 208 sure words = 0.493 by his segmentation (indicative). Five values (438, 496, 541, 125, 514) and one occurrence of 553 rest less firmly on the sibling than their grade. No change to the reading; not a measurement. Recorded in NOTES; read_share 0.922 (read as sense) kept pending a maintainer decision.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "what": "Escalation pass by this project. Strict word recount with strict_count.py (new): the key applied to transcription.txt in group order, its letters aligned with the cipher words of decipherment.txt by difflib (clear text left out); a word is read only when every group under it is A/B from the sibling's interlinear decipherment and nothing is marked. 409 cipher words: 186 sure (0.455); 115 rest on a context-only value (cumulative 0.736); 37 C-grade or [?] (0.826); 29 with a supplied or corrected letter (0.897); 42 with an unvalued group. Agrees with Brice Dudout's indicative 208 sure words (0.493), which counted C and marked words less strictly. fraction_read and read_share set to 0.455 (was 0.922 tokens read as sense).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "sibling key",
+      "what": "Looked for new key material: (1) every key table in the repository (all targets' .tsv and key .json files, including champigny1744's 1744 Windward Islands Navy code, kerlerec1759, tremais1759, vaudreuil1760, montcalm1757w/1758b/1758i, d'Ennery 1765) compared with the 97 sibling-attested values: best agreement 2 of 20 (chance); no repository key is this code. (2) sibling178_pairs.txt rechecked: no context-only group occurs in the sibling, so it gives nothing more. (3) ANOM/FranceArchives for the image sweep of C8 A 63-64: hosts francearchives.gouv.fr, recherche-anom.culture.gouv.fr, anom.archivesnationales.culture.gouv.fr and www.siv.archives-nationales.culture.gouv.fr refused by this environment's network allowlist; DECODE (de-crypt.org) redirects to its records list (login); Gallica 403. research known.py on Martinique and C8 A: no other glossed 1755-1765 letter in catalogue or leads.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "hypothesis",
+      "what": "Retry of the open single-use groups in context (408/451, 339/75, 100/511, 173, 17+357 'dix mille [..]nes', 138, 413 ...): no group gets a single word its context forces, and any value set from context would be a hole under the strict rule, so none was entered. The strict share cannot pass 0.95 without outside key material: even every context and C value confirmed would give 338/409 = 0.826 before supplied letters and open codes.",
+      "result": "failed",
+      "technique": [
+        "crib testing"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "access",
+      "what": "Worked out a script route to the ANOM images: the item IIIF manifest (recherche-anom.culture.gouv.fr/ark:/61561/<id>/manifest) and the IIIF image server (/iiif/MINISTERES/SEM/C8/C8_A/C8A_0NN//FRANOM23_C8A_0NN_NNNN.jpg/...) answer scripts without the Anubis proof-of-work page; robots.txt crawl-delay 5 s kept. About two thirds of the images return 404 ('can't write cache'); those, and the original-file route (/archive/download, behind Anubis), need a browser.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "sibling key",
+      "what": "Thumbnail sweep (221 px, contact sheets checked by eye) of C8 A 63 (258 of about 716 images served), C8 A 64 (171 of about 606) and C8 A 62 (served images of about 700) for coded letters with an interlinear decipherment. C8 A 63 and 64: only the known target (C8 A 64 images 0001-0005) and sibling (C8 A 63 images 0374-0375). C8 A 62 image 0345: Beauharnais to the minister, Martinique 2 Oct 1759, eight code lines with a contemporary decipherment above each.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "sibling key",
+      "what": "Transcribed and aligned the 1759 glossed letter (sibling1759_pairs.txt). Same code: 29 of 31 shared groups agree with the sibling-attested values (614 de, 674 s, 458 la, 490 est, 286 je, 423 le, 218 que, 569 les, 591 vous, 602 partie, 272 na, 125 ti, 143 on ...). Context-only values confirmed: 389 si, 378 no, 234 i, 482 ar, 51 lo, 123 cha, 15 ge, 294 do, 437 mi, 409 secour, 159 cé, 642 qu'il (value corrected from 's qu'il', so 'moin[s]' is now marked). Context value 576 nos corrected to des (partie des habitants). New: 100 ennemi (l'ennemi ... est à notre porte). 142 left unconfirmed (espérer would make it 'rer', against proposer/milliers in the target). Verso (image 0346) not served: needs a browser.",
+      "result": "worked",
+      "technique": [
+        "crib testing"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "what": "strict_count.py re-run after the key and reading changes: 206 of 410 cipher words sure (0.502; the l'[100]ce[511] word split into 'ennemi' and 'ce[511]'), context 99, doubtful 36, supplied 28, open 41. docs/_replay.py: reproduces, every difference marked.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "sibling key",
+      "what": "Same thumbnail sweep of C8 A 61 (1756-1758; 109 images served, numbering ends near 0626): no cipher page among the served images.",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -328,33 +417,38 @@
       "notes": "claimed per-occurrence score -1.971; polyphony 0.0; 47 unread tokens left out; annealer on the real text from random keys reached -2.187"
     },
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Key rebuilt from the contemporary interlinear decipherment of sibling letter C8 A 63 f° 208 (same file series, same correspondents, 1761), extended from context in the target. 94.3% of tokens valued, 92.2% read as sense (measure_sense.py); about 40 single-use groups, mostly occurring once, still open.",
+    "method_basis": "Key rebuilt from the contemporary interlinear decipherments of two sibling letters in the same code: C8 A 63 f° 208 (La Rivière, 1761) and C8 A 62 image 0345 (Beauharnais, 2 Oct 1759, found 24 Dec 2026), extended from context in the target. 773 of 818 code tokens valued (94.5%); by the strict word count (24 Dec 2026) 206 of 410 cipher words (50.2%) rest on values attested by a gloss of the time with nothing marked, 305 of 410 (74.4%) on A/B values of the key file including context-only ones; 39 code groups have no value (45 of 818 tokens, 33 of them used once).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "class": "read in part",
     "key": "partial",
-    "fraction_read": 0.922,
+    "fraction_read": 0.502,
     "verification": [
       "statistical test"
     ],
-    "notes": "Written up 27 Oct 2026 as read in part (92.2%). Leads: COL B 113/114 and MAR/G/178 offline; image sweep of C8 A 63-64 not done.",
+    "notes": "Written up 27 Oct 2026 as read in part (92.2% of tokens read as sense). Strict word recount 24 Dec 2026: 186/409 = 0.455 (context-only values are holes under the 19 Nov 2026 rule); the same day the ANOM image sweep by script found the 1759 glossed sibling, which confirmed 12 context values (one of them, 642, with its value corrected), corrected 576 and added 100: 206/410 = 0.502. Leads: the images of C8 A 61-64 not served to scripts (about three quarters, 678 of about 2,648 served; the verso of the 1759 letter among them) need a browser; COL B 113/114 and MAR/G/178 offline.",
     "gaps": [
       {
-        "item": "about 40 single-use word codes (47 tokens)",
+        "item": "99 cipher words resting on values taken from context in this letter (source L in key1761.tsv: 491 vo, 340 so, 667 tion, 306 an, 357 é, 535 ant, 128 mo, 54 g, 87 d, 634 ra, 315 mille, 534 attaqué ...)",
         "blocker": "no-key-material",
-        "detail": "one occurrence each, context admits several words; 1761 key not online"
+        "detail": "each value is consistent over the letter's repeats, but the strict rule counts a context value as a hole; both glossed letters in this code (C8 A 63 f. 208; C8 A 62 image 0345) are used in full; the script sweep of C8 A 61-64 found no third, and about three quarters of those images (678 of about 2,648 served; the verso of the 1759 letter among them) are not served to scripts and need a browser; MAR/G/178 and COL B 113/114 offline"
       },
       {
-        "item": "C-grade values resting on one context",
+        "item": "39 word codes with no value (45 groups, 33 of them used once; 41 words)",
         "blocker": "no-key-material",
-        "detail": "no second occurrence to confirm"
+        "detail": "only 199 occurs in a glossed letter (the 1761 one, in a stretch the gloss does not align); none occurs in the 1759 letter; most occur once, context admits several words; retried 24 Dec 2026; a fill would be a context value and so a hole under the strict rule anyway; 1761 key not online"
       },
       {
-        "item": "encipherer slips 'à r-ro-i-s livres', 'nous [16]frons'",
+        "item": "C-grade values resting on one context (36 words with a C value or a [?])",
         "blocker": "no-key-material",
-        "detail": "groups clear but wrong as written; read by sense, [?]"
+        "detail": "no occurrence in the two glossed letters to confirm"
+      },
+      {
+        "item": "28 words with a letter supplied or corrected (single consonants, endings, 'moin[s] qu'il', encipherer slips 'à r-ro-i-s livres', 'nous [16]frons')",
+        "blocker": "no-key-material",
+        "detail": "groups clear but the cipher spells or writes otherwise; marked in decipherment.txt"
       },
       {
         "item": "1761 key; COL B 113/114; MAR/G/178",
@@ -376,10 +470,12 @@
           "grade": "A",
           "by": "Claude Opus 5.5 (model reader)",
           "date": "2026-10-27",
-          "note": "reading.txt read as sentences: every sentence is coherent French with its subject and verb; the holes are single unread code words (about 40 single-use groups), never a whole clause. _check_reading.py scores 53% of sentences clean because several sentences hold two holes; not checked by a person."
+          "note": "reading.txt read as sentences: every sentence is coherent French with its subject and verb; the holes are single unread code words (about 40 single-use groups), never a whole clause. _check_reading.py scores 53% of sentences clean because several sentences hold two holes; not checked by a person. Strict word recount 24 Dec 2026 (strict_count.py): 186 of 409 cipher words read; the sentences are unchanged."
         },
-        "read_share": 0.922,
-        "state": "read in part"
+        "read_share": 0.502,
+        "state": "read in part",
+        "cipher_words": 409,
+        "holes": 223
       },
       {
         "doc": "C8A63-f208",
@@ -387,7 +483,7 @@
         "transcription": "sibling178_code.txt",
         "contemporary": "sibling178_decipherment.txt",
         "decryption": "sibling178_decipherment.txt",
-        "summary": "La Rivière to Berryer: the Saint Eustatius supply contract has broken down; he pays from his own bills; the fall of Belle-Isle does not restore the colony's credit; provisions will hold until December. Code lines with the decipherment of the time above them.",
+        "summary": "La Rivière to Berryer: the Saint Eustatius supply contract has broken down; he pays from his own bills; the fall of Belle-Isle does not restore the credit of the treasurers' bills; with the new provisions the colony can hold out a long time, and the enemy is expected by December at the latest. Code lines with the decipherment of the time above them.",
         "translation": "sibling178_translation.txt",
         "reading_review": {
           "grade": "A",
@@ -395,18 +491,33 @@
           "date": "2026-10-27",
           "note": "The 1761 interlinear decipherment, transcribed: coherent sentences, a few words unsure in the transcription."
         }
+      },
+      {
+        "doc": "C8A62-0345",
+        "label": "C8 A 62 image 0345 (f° 192), 2 Oct 1759 (key source, held-out check)",
+        "transcription": "sibling1759_code.txt",
+        "contemporary": "sibling1759_decipherment.txt",
+        "decryption": "sibling1759_decipherment.txt",
+        "summary": "Beauharnais to the minister: what he fears most is the bad part of the inhabitants, should the enemy come before the help he hopes for arrives; most colonists owe more than they have and imagine they can only gain by a change of rule. Eight code lines with the decipherment of the time above them (alignment in sibling1759_pairs.txt).",
+        "translation": "sibling1759_translation.txt",
+        "reading_review": {
+          "grade": "A",
+          "by": "model reader",
+          "date": "2026-12-24",
+          "note": "The 1759 interlinear decipherment, transcribed: one coherent sentence over the eight code lines; one digit unsure in the code (52?), and the verso (image 0346) not served, so the letter continues unread there. Not checked by a person."
+        }
       }
     ],
     "codes_open": {
-      "open": 40,
+      "open": 39,
       "total": 217,
-      "tokens_open": 47
+      "tokens_open": 45
     },
     "credits": [
       {
         "who": "contemporary",
         "role": "key or decipherment used",
-        "note": "the colonies bureau's 1761 decipherment written above La Rivière's letter of 21 Aug 1761 (ANOM C8 A 63 f. 208)",
+        "note": "the colonies bureau's 1761 decipherment written above La Rivière's letter of 21 Aug 1761 (ANOM C8 A 63 f. 208), and the decipherment written above Beauharnais's letter of 2 Oct 1759 (ANOM C8 A 62 image 0345)",
         "date": "1761"
       },
       {
@@ -417,6 +528,8 @@
         "source": "research/dudout_2026-10-29/martinique1765-note.txt"
       }
     ],
-    "key_file": "key1761.tsv"
+    "key_file": "key1761.tsv",
+    "fraction_read_source": "strict_count.py over decipherment.txt: 410 cipher words (clear text left out); a word is read only when every group under it is valued A/B from a gloss of the time (the interlinear decipherments of C8 A 63 f. 208 and C8 A 62 image 0345; source s, b, s+L or L+b) and nothing is marked on it; 206 read, 204 holes (99 resting on a context-only value, 36 C-grade or [?], 28 with a supplied or corrected letter, 41 with an unvalued group). Recount of 24 Dec 2026 after the 1759 sibling (before it 186 of 409); the earlier 0.922 was tokens read as sense (measure_sense.py), not words.",
+    "fraction_read_unit": "words"
   }
 }

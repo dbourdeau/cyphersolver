@@ -15,6 +15,54 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Frontera, Tabasco': [18.533, -92.647],  # ramirez1924
+    'Salt Lake City': [40.761, -111.891],  # wells1871
+    'St. George, Utah': [37.108, -113.583],  # wells1871
+    'Mérida': [20.967, -89.624],  # limantour1898 (Mérida, Yucatán)
+    'Palma (Mozambique)': [-10.774, 40.473],  # ferreiragil1916
+    'Weiden in der Oberpfalz': [49.677, 12.156],  # weiden1918
+    'Mitterteich': [49.95, 12.244],  # weiden1918
+    'Počátky': [49.260, 15.240],  # dedera1916
+    'Brixen': [46.716, 11.657],  # dedera1916
+    'Savona': [44.309, 8.477],  # fregoso1478, savona1478
+    'Tehuacán': [18.462, -97.393],  # limantour1898
+    'Lourenço Marques': [-25.966, 32.573],  # fazenda1917
+    'Nova Goa': [15.499, 73.828],  # fazenda1917
+    'Bolama': [11.577, -15.476],  # guine1917
+    'Bissau': [11.861, -15.598],  # guine1917
+    'Viana do Castelo': [41.693, -8.833],  # interior1911
+    'Chaves': [41.74, -7.471],  # interior1911
+    'Vila Real': [41.301, -7.744],  # interior1911
+    'Palma, Mozambique': [-10.774, 40.473],  # palma1916
+    'Gerês': [41.73, -8.162],  # rocha1916
+    'Coimbra': [40.206, -8.42],  # rocha1916
+    'Suzana': [12.255, -16.434],  # suzana1935
+    'Beja': [38.015, -7.863],  # evora1913
+    'Santarém': [39.236, -8.685],  # evora1913
+    'Nogales': [31.308, -110.942],  # tamez1920 (Nogales, Sonora)
+    'Marion, Wisconsin': [44.671, -88.889],  # laubenstein1908
+    'Appleton, Wisconsin': [44.262, -88.415],  # laubenstein1908
+    'Túxpam': [20.956, -97.406],  # aguilar1915b (Tuxpan, Veracruz)
+    'Orizaba, Veracruz': [18.85, -97.1],  # leon1922
+    'Tarragona': [41.119, 1.245],  # gobernacion1873dec10
+    'Torgau': [51.56, 13.006],  # saxonyoran1561
+    'Kusel': [49.539, 7.404],  # rech1913
+    'Breda': [51.589, 4.776],  # oransaxony1561oct
+    'La Ascensión': [31.093, -107.996],  # noriega1908
+    'Palomas': [31.78, -107.62],  # sapien1908 (Puerto Palomas, Chihuahua)
+    'Epernay': [49.04, 3.96],  # mazfouquet1652
+    'Ottawa': [45.421, -75.697],  # knutsford1890
+    'Sicily': [37.5, 14.0],  # ibarra1592
+    'Cuernavaca': [18.924, -99.222],  # diaz1901
+    'Monroe, New York': [41.331, -74.187],  # breen1907
+    'Veracruz': [19.19, -96.134],  # aguilar1915
+    'Jalapa': [19.541, -96.927],  # aguilar1915
+    'Marienbad': [49.965, 12.701],  # scherer1905: telegram of 1905
+    'Maastricht': [50.849, 5.688],  # crommon1672: the States' deputies at Maastricht, 27 June 1672
+    'Majorca': [39.570, 2.650],  # nucheze1662: Nuchèze off Majorca, April 1662
+    'San Andrés Tuxtla': [18.449, -95.213],  # delallave1911: telegram of 6 May 1911
+    'Athens': [37.984, 23.728], 'Chania': [35.514, 24.018], 'Ioannina': [39.664, 20.852],  # dioikitikon1925: governors' telegrams to the Prime Minister, 1928-29
+    'Alexandroupolis': [40.846, 25.874], 'Preveza': [38.957, 20.751], 'Kastoria': [40.519, 21.269], 'Heraklion': [35.339, 25.133],  # dioikitikon1925
     'San Luis Potosí': [22.152, -100.976],  # escontria1902: Governor Escontría's telegram of 28 Jan 1902
     'Manzanillo, Cuba': [20.343, -77.117],  # toreno1897, campos1897: telegrams of January 1897
     'Santiago de Cuba': [20.021, -75.829],  # toreno1897
@@ -37,6 +85,7 @@ NEW_PLACES = {
     'Sevastopol': [44.62, 33.53],  # karmen1922
     'Novorossiysk': [44.72, 37.77],  # karmen1922
     'Chihuahua': [28.635, -106.089],  # pesqueira1917
+    'Ciudad Juárez': [31.739, -106.487],  # ballesteros1908: Ciudad Juárez, Chihuahua, on the border
     'Puebla': [19.04, -98.2],  # melendez1912
     'Zamora, Michoacán': [19.99, -102.28],  # felicista1922
     'León, Guanajuato': [21.12, -101.68],  # felicista1922
@@ -87,6 +136,7 @@ NEW_PLACES = {
     'Martinique': [14.602, -61.071],  # Fort-Royal (Fort-de-France), seat of the governor and intendant of the Windward Islands
     'Mexico City': [19.433, -99.133],  # US legation, Ellis 1836-39
     'Monterrey': [25.671, -100.309],  # Madero family, 1910 (madero1910)
+    'Camargo': [26.316, -98.833],  # canales1878: Camargo, Tamaulipas, on the Rio Grande
     'Batavia': [-6.13, 106.81],  # batavia1800: Batavia (today Jakarta), seat of the Governor-General
     'Fürstenau': [49.664, 9.003],  # Schloss Fürstenau, Michelstadt (Odenwald)
     'Potsdam': [52.391, 13.065], 'Emmerich': [51.835, 6.245], 'Lyon': [45.764, 4.836], 'Prague': [50.088, 14.42], 'Breslau': [51.11, 17.03], 'Danzig': [54.35, 18.65],
@@ -119,6 +169,8 @@ NEW_PLACES = {
     'Ciudad Juárez': [31.6904, -106.4245],  # calles1916, carranza1916, gonzalez1916: Obregón's headquarters in May 1916
     'Oaxaca': [17.0732, -96.7266],  # castro1916: Castro at Oaxaca
     'Durango': [24.0277, -104.6532],  # gonzalez1916: the governor's telegram No. 8 to Obregón, 8 May 1916
+    'Quebec': [46.81, -71.21],  # carleton1782
+    'Sorel': [46.04, -73.11],  # carleton1782 (Haldimand, 16 Mar 1782)
     'Deutschlandsberg': [46.8133, 15.2167],  # deutschlandsberg1901: postcard posted at Deutsch-Landsberg, 29 July 1901
 }
 # words in a route that stand for a gazetteer place

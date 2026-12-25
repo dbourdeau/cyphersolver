@@ -1,0 +1,129 @@
+[
+ {
+  "title": "Francesco Panciatichi, secretary of state of Tuscany, to Anton Francesco Montauti, Florence, 15 May 1691: 'System B' letter cipher",
+  "shelfmark": "University of Pennsylvania, Ms. Codex 537, ff. 8v-9r",
+  "link": "https://openn.library.upenn.edu/Data/0002/html/mscodex537.html",
+  "target": "montauti1692 (not in catalogue.json, so it cannot go in attach.json)",
+  "reason": "READ on 23 Dec 2026 with the key the project already holds in targets/montauti1692 (key v3 and its two context values, rebuilt there from interlined letters of Codex 534). About 19 lines of cipher, no gloss on the page. It complains that the 'principe d'Heiderste[i]m' was reluctant to send the Elector's bond to Florence and never mentioned it in his audiences. New to that target: its NOTES list Codex 531, 533, 534 and 536 only. Because the key was made without this letter, it also serves as an independent check of the key, ww = o and 62 = q included ('volontà', 'questa', 'qui'). Groups in codex537_groups.txt, reading in codex537_reading.md; one transcription pass, a few edge groups lost in the gutter."
+ },
+ {
+  "title": "'Dos discursos de la cifra' (Spain, about 1600): cipher letters used as worked examples, one of them set 'para descifrarla sin contracifra'",
+  "shelfmark": "University of Pennsylvania, Oversize LJS 423, pp. 82, 84, 88, 92, 94, 98, 100, 104, 106, 108, 110, 114, 121, 125, 133, 137, 155, 163",
+  "link": "https://openn.library.upenn.edu/Data/0001/html/ljs423.html",
+  "reason": "A cipher manual with its tables. Every example names its table, key verse and rule, and most have the clear text beside them ('Descifrada'). The 20-line letter of p. 155, set to be broken without the key, is solved step by step on pp. 156-162, with the recovered alphabet on p. 162. Examples on pp. 104, 106, 110 and 137 give the rule but no clear text on the page; they were not decoded here. Of interest for the history of cryptanalysis (rules for breaking simple substitution in Spanish), not as an open cipher."
+ },
+ {
+  "title": "Michele Zopello, 'Litterarum simulationis liber', dedicated to Pope Callixtus III (1455-1458): code-word system and a sign cipher table",
+  "shelfmark": "University of Pennsylvania, LJS 225, ff. 1r-20r (code words ff. 5v-14r, model letters ff. 14v-19r, sign cipher ff. 19v-20r)",
+  "link": "https://openn.library.upenn.edu/Data/0001/html/ljs225.html",
+  "reason": "Key material and a manual, no enciphered text to read. Ff. 5v-14r list Italian words with two cover words each; ff. 14v-19r give clear letters and their disguised versions side by side. Ff. 19v-20r hold a full homophonic sign alphabet with nulls ('superflue'), signs for popes, princes, Italian states and syllables. A dated Italian key of the 1450s, worth trying on unread Italian ciphers of that decade; not transcribed here."
+ },
+ {
+  "title": "LJS 382, recipe for potable gold in sign cipher (Bohemia or Austria, 1460s-1470s): now read through, target ljs382",
+  "shelfmark": "University of Pennsylvania, LJS 382, ff. 57r-60v",
+  "link": "https://openn.library.upenn.edu/Data/0001/html/ljs382.html",
+  "reason": "Known here as targets/ljs382 (Status: in progress, sampled words only; not found in catalogue.json by shelfmark). With the ring and stem taken as B, the tall angular sign as D and the 9 as Q, the enciphered words on all eight pages run on into the clear Latin around them: 'Recipe vinum rubeum MEDIOCRE ET CLARVM, NON NIMIS FORTE NEC NIMIS DEBILE, ET DISTILLA DVABVS VICIBVS PER BALNVM MARIE'. Reading and open places in ljs382_reading.txt. No shuffled control run, no sign-by-sign count made; the target folder was not changed."
+ },
+ {
+  "title": "LJS 236, recipe 'Ad cancrum' with three words in dots-for-vowels cipher, each glossed",
+  "shelfmark": "University of Pennsylvania, LJS 236, f. 275v (image 461; =230v)",
+  "link": "https://openn.library.upenn.edu/Data/0001/html/ljs236.html",
+  "reason": "Glossed above the line by the scribe: porcinum, anseris, urtice. Vowels are written as dots, a=1, e=2, i=3, o=4, u=5; consonants stay clear (p....rc...n.....m = porcinum; ans..r...s = anseris; .....rt...c.. = urtice). About 21 letters, so also under the minimum length. First a of anseris is written as a letter. Nothing left to solve."
+ },
+ {
+  "title": "Bassetti to Montauti, Florence, 1691-1692 onward: cipher passages in Codex 535, not named in target montauti1692",
+  "shelfmark": "University of Pennsylvania, Ms. Codex 535 vol. 1, ff. 16v, 48v, 54r, 63r-63v, 65r-65v, 84r-85r, 93r-93v, 95r, 101r, 123r-123v, 154r, 157v, 158r, 184v",
+  "link": "https://openn.library.upenn.edu/Data/0002/html/mscodex535.html",
+  "reason": "Same two-sign cipher as target montauti1692 (key v3 plus its two context values), which reads the sampled runs into Italian that continues the clear text around them. No deciphering is written on these leaves. Transcribed sample in codex535_groups.txt, reading in codex535_reading.md. Numbers standing for names (104, 26, 13 and others) are not in the key and stay open. No shuffled control run. montauti1692 does not list Codex 535 and is not in catalogue.json by shelfmark; the target folder was not changed."
+ },
+ {
+  "title": "Codex 326, Encyclopaedia historica et filosophica: cipher key and ciphertext, ff. 398v-399v (Italy, 17th century per Penn's description; not checked)",
+  "shelfmark": "University of Pennsylvania, Ms. Codex 326, ff. 398v-399v (OPenn images 2446_0705-0707)",
+  "link": "https://openn.library.upenn.edu/Data/0002/mscodex326/data/web/2446_0706_web.jpg",
+  "reason": "Keyed in the volume: f. 398v has a substitution alphabet (a=5, b=o, c=r, d=9, e=t ...) and code signs for per, accio, che, si, come, et, qual, se, is, al, non; f. 399r has about 22 lines of letter ciphertext with a second key at its foot (A.b.c.d... = 5.3.8.2...); f. 399v repeats both keys and adds four lines of letters with superscript numbers. Not decoded in this lane (found at the end of the session); readable with the keys on the page."
+ },
+ {
+  "title": "Papal Secretariat of State to Tomaso Vidoni, nuncio in Florence: three pages in one digit cipher, Rome, 6 January 1691, 22 October 1695 and 10 December 1695",
+  "shelfmark": "University of Pennsylvania, Kislak Center, Ms. Codex 545, vol. 1 f. 235r; vol. 2 ff. 236r and 248r",
+  "link": "https://openn.library.upenn.edu/Data/0002/mscodex545/data/web/2878_0474_web.jpg",
+  "reason": "Taken out of ready.json by the second reader on 23 Dec 2026: the cipher was broken in this session from the ciphertext alone, so it is no longer unread. One key serves all three pages. Key, decode, controls and what stays open: codex545_reading.md. A candidate for its own target folder, not for the unsolved catalogue. No decipherment is on the pages, their versos or the facing leaves. The date of f. 248r is 10 December ('X Xmbre').",
+  "record_as_staged": {
+   "title": "Papal Secretariat of State to Tomaso Vidoni, nuncio in Florence: three pages in one digit cipher, Rome, 6 January 1691, 22 October 1695 and December 1695",
+   "year": 1691,
+   "date": "6 January 1691; 22 October 1695; [day unclear] December 1695",
+   "correspondents": "Papal Secretariat of State (Cardinal Pietro Ottoboni in 1691; Cardinal Fabrizio Spada's secretariat in 1695; the cipher pages are unsigned) to Mons. Tomaso Vidoni, nuncio in Florence",
+   "place": "Rome to Florence",
+   "language": "Italian probable (not proved: no reading)",
+   "region": "Italy",
+   "period": "1651-1700",
+   "shelfmark": "University of Pennsylvania, Kislak Center, Ms. Codex 545, vol. 1 f. 235r; vol. 2 ff. 236r and 248r",
+   "folio_note": "Three rectos of continuous figures without word breaks, each headed 'Roma' with a date and footed 'Nunzio in Fiorenza': vol. 1 f. 235r (13 lines, 589 signs: digits, a sign like 'cs' (w) and a sign like a small a); vol. 2 f. 236r (14 lines, about 480 figures, two interlined corrections, one struck group); vol. 2 f. 248r (14 lines, about 470 figures, one 'a' sign). The 1695 clerk writes 7 like '>'. Facing leaves of f. 235r checked: no decipherment; ff. 236r and 248r sit between clear letters.",
+   "cls": "A",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "status": "Unread as far as checked. No decipherment on the pages; Penn's catalogue notes only 'an item in cipher' (1691).",
+   "why": "Ciphered dispatches from the papal Secretariat of State to its nuncio at the Medici court, in eleven years of otherwise clear letters (1686-1697). The two 1695 pages are one key: they share 13 runs of ten figures (e.g. '5303750743', '4365305836'). The 1691 page is probably the same system but this is not proved: no run of eight figures is shared with 1695, but the parse (single signs 2, 4, a; pairs otherwise) gives the same profile on all three (59-68 types; the commonest units 2, 4, 05, 39, 53, 16, 61, 10 in each) and the 'a' sign occurs on f. 235r and f. 248r. Kept as one record rather than split; if a solve shows two keys, the 1691 page becomes a second record.",
+   "score_note": "Segmentation of the 1691 page (all sets of single signs tried): singles 2, 4 and a, two-figure groups for the rest (324 groups, 59 types), with long internal repeats suggesting a nomenclator. A homophonic anneal against it-cinquecento on the 1691 page alone did not converge on readable Italian; the 1695 pages were transcribed but not yet run. Together the three pages give about three times the text.",
+   "verify": "Transcriptions: research/hunt_2026-12-23/penn2/codex545_f235r.txt and codex545_v2_f236r_f248r.txt, from the OPenn web images (1516 px); recheck doubtful figures on the master images. Next: test the 1691 parse (singles 2, 4, a) on the 1695 pages, then a joint homophonic/nomenclator solve; look for Ottoboni/Spada keys to the Florence nunciature (ASV, Segreteria di Stato, Firenze; Cifre) and the nuncio's side in ASV Nunziatura di Firenze.",
+   "source": "OPenn, Penn Ms. Codex 545, image 2878_0474_web.jpg, viewed 23 December 2026; Colenda record 81431-p34j0b701 (search result text: Ottoboni letters 8 Oct 1689 - 20 Jan 1691 'including an item in cipher [6 January 1691]').",
+   "links": [
+    {
+     "label": "OPenn image f. 235r",
+     "href": "https://openn.library.upenn.edu/Data/0002/mscodex545/data/web/2878_0474_web.jpg"
+    },
+    {
+     "label": "OPenn image vol. 2 f. 236r",
+     "href": "https://openn.library.upenn.edu/Data/0002/mscodex545/data/web/2878_1362_web.jpg"
+    },
+    {
+     "label": "OPenn image vol. 2 f. 248r",
+     "href": "https://openn.library.upenn.edu/Data/0002/mscodex545/data/web/2878_1386_web.jpg"
+    },
+    {
+     "label": "OPenn Ms. Codex 545",
+     "href": "https://openn.library.upenn.edu/Data/0002/html/mscodex545.html"
+    },
+    {
+     "label": "Penn Colenda record",
+     "href": "https://colenda.library.upenn.edu/catalog/81431-p34j0b701"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": true,
+   "vetting": {
+    "date": "2026-12-23",
+    "by": "Claude Opus 5.6 swarm, lane penn2",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://openn.library.upenn.edu/Data/0002/mscodex545/data/web/2878_0474_web.jpg, 2878_1362_web.jpg, 2878_1386_web.jpg",
+     "extent": "three full pages, 41 lines",
+     "cipher": "continuous figures 0-9 plus two letter-like signs; no plaintext, no interlinear decipherment"
+    },
+    "prior_art": {
+     "decode": "Local DECODE list.json searched for Pennsylvania, Philadelphia, Vidoni, Ottoboni, Cybo, Spada and for 1690-91 Rome/papal/nunciature records: no match.",
+     "tomokiyo": "not checked (no local cache of the Cryptiana index found; web search for the correspondents returned no Cryptiana page).",
+     "lasry": "not checked in his papal-cipher papers beyond a web search; none of the hits names this letter.",
+     "edition": "No printed edition of the Vidoni nunciature letters known to this lane; not checked further.",
+     "literature": "Web search 'Vidoni nunzio Firenze 1691 cifra Segreteria di Stato' found only Penn's own catalogue record, which notes the cipher item and gives no reading."
+    },
+    "key_check": "montauti1692 System B key (targets/montauti1692) does not fit: its groups (11, 21, 31, 4w, 5w, w2 ...) are mostly absent here and the parse differs. No key found in Codex 545 ff. 1r-329r. nunzio1718/nunzio1736 keys are four-figure codes of a later date, not tested. No key found anywhere in Codex 545 (all rectos of both volumes viewed).",
+    "duplicates": "known.py 'Ms. Codex 545' and 'Vidoni': no hits outside this lane's README.",
+    "searches": [
+     {
+      "query": "Vidoni nunzio Firenze 1691 cifra Segreteria di Stato deciphered",
+      "result": "Penn Colenda record only: 'including an item in cipher [6 January 1691]'"
+     },
+     {
+      "query": "\"Codex 545\" Penn Vidoni letters cipher",
+      "result": "nothing on this volume"
+     }
+    ]
+   }
+  }
+ }
+]

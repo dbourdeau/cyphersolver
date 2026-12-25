@@ -1,0 +1,5 @@
+# Reading — Catalogue #6667 (`kodst1920no42991`)
+
+## Reading
+
+Mach[em] przyjechał z [...] [...] niewystar[...] [...]mi gdyż sam nie może zawierać umow, nadto jest to [...] [...] ciężko [...] [...]. Do Wrangla z [...]mi [...] Glazenap. Ze względu na [...]lną sytuac[j]ę i rokow[an]ia pokojowe wsk[az]an[e] [...] de[...]t nie [...] [...] [...] że [...]ja Wra pułk[...]la [...] być [jak] naj[...] w Warszaw[ie] i to [...]a, [...] i [...]a dokładnie o [...][ch] [...][ch]. Zwrócić uwagę że ze względu na [...] [...] [...] najprędzej [...] zawarty [...] gdyż w [...] tylko [...] [...] wstrzymać [...]e zawarcie pokoju z bolszewikami. [...] [...][m] wsk[az]anem był[oby] [...]ć że [...] [...] Ma[ch][em]a musza być roz[...] [...]e i [...] [...] było [...] [...] Glazenap [...]ł udział w [...][ch], [...] [...] sam [...] nie może [...] [...]le misj[...] Mach[em]a. Proszę [...] te uwagi do wiadomości i [...] [je] nieoficjalnie i [...], [...] nie należ[y] [...] do [...]ego [...] [...]. Wysłanie naszej [delegac]ji do Wra[n]gla nastąpi [...] po wyjaśnieniu [...] zawarej sprawy.

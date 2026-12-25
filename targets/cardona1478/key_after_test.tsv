@@ -1,0 +1,15 @@
+# Values proposed AFTER the held-out test of 28 Nov 2026 (not covered by it). Sign names as in key.tsv.
+# Every word that rests on one of these values is counted probable, not read (decision of Daniel Bourdeau, 3 Dec 2026:
+# they stay probable until a new text tests them). Apply together with key.tsv:
+#   python decrypt.py key_all.tsv transcription/reader1_transcription.txt   (key_all = key.tsv + this file)
+# sign	value	basis
+m_	f	28 Nov 2026, from the head gloss (fill, fera, fer fer) and the gloss florins; six places (fil, ferli, fet, fer, florins, ofici)
+fbar	v	28 Nov 2026, from the head gloss castel..trano; one place (L01 #25)
+gx	s	2 Dec 2026, from the head gloss star, alguns (stat L03, alguns L04); replaces gx = e of 28 Nov
+qbar	b	28 Nov 2026, from the head gloss star ab ell; one place (L03 #6)
+2	h	28 Nov 2026, from the head gloss ell ha and the gloss hauer; four places (ha twice, hauer, carrech)
+dl	a	2 Dec 2026, from context (atorgar) and the head gloss a aro.gar; one place (L04 #9)
+8	e	2 Dec 2026, 8 pdd read as one pen figure = e, from the head gloss comensar; one place (L03 #31-32)
+pdd		2 Dec 2026, second half of the 8 pdd figure (no letter of its own)
+o	a	20 Dec 2026, from context and the head gloss alguns; one place (L04 #20)
+tloop	m	20 Dec 2026, from the glosses ame molt (over L09-L10) and e altrament (over L14-L15): molt (L10 #1), altrament (L15 #1, where the second reader sees gbar = m of the tested key)

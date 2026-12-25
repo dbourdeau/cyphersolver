@@ -10,7 +10,7 @@ agent (Claude Opus 5.5) at integration. It is not vetted.
 | DLI | Date | From → to | Groups (contributor's count) |
 |---|---|---|---|
 | DLI.25.4925.1 | 9 Sep 1896 | Berriozábal → Gral. Jefe 3a Zona | 125 two-figure (3-62) |
-| DLI.28.5406.1 | 7 Dec 1898 | [Díaz] → Reyes | 55 three-figure (0-584) |
+| DLI.28.5406.1 | 7 Dec 1898 | Limantour → Reyes (not Díaz; clear text on file, targets/limantour1898, 23 Dec 2026) | 55 three-figure (0-584) |
 | DLI.34.6603.1 | 17 Mar 1901 | Díaz → Reyes (from Cuernavaca) | 182 two-figure (10-99) |
 | DLI.34.6727.1 | 28 Jan 1902 | Escontría → the Minister of War | 174 two-figure (1-64) |
 

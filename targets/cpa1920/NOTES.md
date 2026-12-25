@@ -196,3 +196,12 @@ Source: one of five plates, each showing only the framed sign and reference shap
 9/24 as the shape check gives them, but the cells 9/16 = T and 9/24 = S are not entered in `key_new.tsv`, and the reading,
 decryption and counts are unchanged (the target stays at most 417/439 = 0.9499 with both). Recorded by Claude (AI agent)
 for Daniel Bourdeau.
+
+## 24 Dec 2026: printed Little Leather Library title lists (Brice Dudout with Claude)
+
+Three publisher's advertisements of 1916-1918 (The Independent, The New Republic, The Liberator) each assign 11 key
+lines (3-11, 14, 15; 64 letter cells) to one printed title apiece, by automatic matching under a protocol hashed first.
+The lines give 3/13 A, 3/17 T, 3/18 H, 5/12 C, 5/13 H, 5/29 W and 9/16 T: with them 425/439 tokens would have a value
+(415 now). They are proposals for the maintainer and are **not** entered; key, reading and counts are unchanged. The
+code page itself (numbered) was not found. Grid and transcription: WAINUT, contributed by lccompany. Details, sources,
+controls and limits: `title_list/README.md`.

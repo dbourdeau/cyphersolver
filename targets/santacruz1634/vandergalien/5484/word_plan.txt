@@ -1,2 +1,2 @@
-# D.118 complete cipher stream; clear text excluded; two unvalued framing spans kept as minimal holes.
-2:?[...] 5:executase 1:la 1:empresa 1:de 5:Marsella 1:y 4:enbiado 6:traslados 1:de 3:?vuestras 2:?cartas 1:y 1:relacion 1:de 2:las 8:disposiciones 1:y 8:prebenciones 1:que 1:?[...]
+# D.118 complete cipher stream; clear text excluded; single-cross entry/exit framing marks (3.02:2,4 and 3.05:3, qBoundary) treated as nonlexical separators matching D.117 and D.111; 117 = relacion excluded as same-letter only.
+5:executase 1:la 1:empresa 1:de 5:Marsella 1:y 4:enbiado 6:traslados 1:de 3:?vuestras 2:?cartas 1:y 1:?relacion 1:de 2:las 8:disposiciones 1:y 8:prebenciones 1:que

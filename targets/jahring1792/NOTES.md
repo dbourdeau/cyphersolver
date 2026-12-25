@@ -207,6 +207,46 @@ was changed except as listed. Images: arcinsys 120 (3500 x 2618) and 121 (3500 x
 - Independent check of the key: Claude Duet (a separate agent) found the same table and keyword on 17 Dec 2026 from the
   images alone, before it saw this folder.
 
+## Images 117 and 122-125 (23 Dec 2026, Brice Dudout with Claude)
+
+Added with lccompany's key unchanged. No earlier file was changed except this one, SIGN_CONVENTIONS.md and profile.json. An earlier version of
+the Escalation section said that image 122 has no cipher; it has five runs.
+
+- Images: 117 and 122-125 opened one page at a time in a browser, more than ten seconds apart, no script. The robots.txt of
+  digitalisate-he.arcinsys.de (read the same day) disallows all robots; no page of conditions for the host was found, and the
+  Nutzungsordnung of the Landesarchiv was not found or read. Screen captures at full size were used; no image is in this folder.
+- Files: transcription_117_122_125.txt, runs_117_122_125.json, decryption_117_122_125.txt, reading_117_122_125.md,
+  translation_117_122_125.md, scripts/check_117_122_125.py, and heldout_122_125_frozen/ (protocol, amendment, both copies, script, output;
+  in French).
+- Protocol: hashed before any of these images was opened by its author (sha256 e210e8af...). Two AI agents (Claude Opus) copied the signs
+  from strips without the key, the language or each other's copy; both copies were hashed before any decryption. They hesitate or differ at 29
+  of 866 letters. Both could see the second hand's key letters on the strips.
+- Test, one measurement: the 26 runs of images 123-125 (image 122 left out, since an earlier trial had read some of its runs). Mean log
+  probability per bigram of the mechanical decryption, German bigram model from Merian, Topographia Hassiae (1655). Disputed letters not
+  scored.
+
+| key | table | score (520 bigrams) |
+|---|---|---|
+| constantinopolitanus | Porta | -2.628 |
+| 200 shuffles of the same 20 letters | Porta | mean -4.463, best -3.983 |
+| constantinopolitanus | Vigenère | -4.870 |
+| constantinopolitanus | Beaufort | -4.719 |
+
+  No control reaches the true key. The amendment, written before the measurement, records one departure from the protocol: the corpus is of the 17th
+  century, not the 18th. The score does not depend on our reading. The run numbers of 123-125 in the frozen script are the same as here.
+- **The looped d reads d here.** key.tsv gives it the value f, from five places on image 119. In images 122-125 the shape occurs eight times and
+  d gives the word each time (gewonnen, verwenden, Zeitpunct wo, haben wo, muthlos, verzeihen, uns zu, für), while f has its own crossed shape. The
+  measurement was made with f, as the key says; the reading takes d. The five places on 119 were not re-opened.
+- Word division: a second AI agent divided the mechanical text without seeing our reading or the clear text. It agrees on all runs except the
+  division of "muthlos werden" (taken over), "Dienst" (it left the word open) and the end of "Fatalitaeten" (it gave it as possible). It also
+  could not read 123.1.
+- The second hand's notes were copied by a further agent (annotations.tsv). They give 26 letters of plain text on image 117 and "nicht mehr
+  glaube" in part on 125; these agree with our decryption, except that the note writes "quelque" where the signs give "quelgue".
+- Not done: no human reader has checked these signs; the clear text was read once; the writer of the French postscript on 117 is not
+  established; the bride is not named in the runs read.
+- Prior art, 23 Dec 2026: DECODE public search "Darmstadt", "487/4" and "Jähring": no records. Two web searches: finding-aid entries
+  only. No biography or printed correspondence of Georg Karl was searched. No open pull request found on these images.
+
 ## Remaining gaps
 
 One line per open piece, with its blocker type.
@@ -226,7 +266,8 @@ One line per open piece, with its blocker type.
 - The clear text around the runs - blocker: not-attempted; it is a working transcription only, weak in places on 119
   ("geben mir immer fürchterlich gut"; "liege ich Kuppels Speyer und stellen unsern Correspondenten"), as the reviewer
   also noted.
-- Images 1-118 and 122-226 of 487/4, and 487/6 - blocker: not-attempted; not paged through for further cipher. The
+- Run 123.1 (17 letters) - blocker: workable; the signs are clear and two copies agree, but the decryption builds no words. Starting the keyword at each of its 20 letters gives none either (review of #3368, 23 Dec 2026).
+- Images 1-116, 118 and 126-226 of 487/4, and 487/6 - blocker: not-attempted; not paged through in full for further cipher. About 30 of them were looked at on 23 Dec 2026, mostly at reduced size, and no cipher was seen; that is not conclusive. The
   vetting saw short runs elsewhere only on contact sheets. 487/6 (the second link in the catalogue entry) was not
   opened.
 - The date of the report (120 right - 121) - blocker: not-attempted; "B R 12/5" may be a filing mark or a date.
@@ -236,8 +277,7 @@ part" and could be merged into one document.
 
 ## Escalation
 
-- [x] siblings: images 119-122 opened; the keyword on 120-121 is what gave the key; image 122 has no cipher seen at full
-  size; the other images of 487/4 and 487/6 not opened
+- [x] siblings: images 119-122 opened; the keyword on 120-121 is what gave the key; images 122-125 and 117 opened on 23 Dec 2026 and read; the other images of 487/4 and 487/6 not opened
 - [x] clear-pages: the French note on 121 right checked; it is not a decipherment. No plain-text decipherment on 119-121
 - [ ] known-keys: no other Hesse-Darmstadt key of the 1790s tried (none was needed: the keyword is on the leaves)
 - [ ] print: two web searches and the vetting of 3 Nov 2026 (DECODE, Tomokiyo, Lasry); no printed edition searched

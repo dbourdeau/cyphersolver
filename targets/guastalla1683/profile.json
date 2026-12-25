@@ -1,0 +1,239 @@
+{
+ "schema_version": 1,
+ "target": "guastalla1683",
+ "title": "Vincenzo Gonzaga to Vespasiano Gonzaga, Guastalla, January and July 1683 (Benasque, Alcort D/0040 and D/0043): key taken from the decipherments of the time",
+ "documents": [
+  {
+   "id": "D0040",
+   "read": "read",
+   "shelfmark": "Fundación Hospital de Benasque, Fundación Alcort, ES/FHB - CD/ALCORT/D/0040 (cipher) and D/0041 (decipherment)",
+   "date": "5 January 1683",
+   "year": 1683,
+   "country": "Italy",
+   "route": "Vincenzo Gonzaga, Guastalla -> Vespasiano Gonzaga",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time, filed as D/0041.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 843,
+    "distinct": 103,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_D0040.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DARA (Aragón) PDF, 150 dpi, CC BY-NC-SA 4.0; not in this repository",
+    "image_quality": "good",
+    "notes": "Two readings by two agents, the second blind; they differ only in groups cut by the edge."
+   }
+  },
+  {
+   "id": "D0043",
+   "read": "read",
+   "shelfmark": "Fundación Hospital de Benasque, Fundación Alcort, ES/FHB - CD/ALCORT/D/0043 (cipher) and D/0045 (decipherment)",
+   "date": "28 July 1683",
+   "year": 1683,
+   "country": "Italy",
+   "route": "Vincenzo Gonzaga, Guastalla -> Vespasiano Gonzaga",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time, filed as D/0045.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 844,
+    "distinct": 103,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_D0043.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DARA (Aragón) PDF, 150 dpi, CC BY-NC-SA 4.0; not in this repository",
+    "image_quality": "good",
+    "notes": "Two readings by two agents, the second blind; they differ only in groups cut by the edge."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 1-26 for letters (vowels twice), 27 et, 30-109 syllables in rows of five, words in alphabetical order from 110 to 230; a capital C for the Duke's title.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 117,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "Same letters and syllables as the table posted by lskarada for D/0086 (catalogue 2864, issue #2953, 21 December 2026)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherments of the time, D/0041 and D/0045. The letter and syllable table was posted first by lskarada for another leaf, D/0086 (issue #2953, 21 December 2026), and was read before this work. Repository, issues and pull requests searched on 22 December 2026; DECODE, Cryptiana and the GL list only as recorded in lead 2862.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout chose the lead list and asked for the key to be published. No person has checked the transcription or the key against the images.",
+  "tools": [
+   "verification/frozen/measure.py",
+   "build.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "D/0040 and D/0043 transcribed, 844 groups each, and D/0041; second transcription of both cipher sheets by another agent, blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Letters, syllables and code words set from D/0040 against D/0041, the rows of five completed from their pattern; the table of issue #2953 was known.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Frozen key on D/0043 against D/0045 (transcribed blind by another agent), bar 0.85 and 0.30 over the controls set before: 0.855, best of 200 shuffled keys 0.233. Met, narrowly. One measurement; local hashes only.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Repository, issues and pull requests: lead 2862 and, for the same table on D/0086, issue #2953. DECODE and Cryptiana not searched again.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key taken from the decipherments of the time filed beside each sheet; the texts come from there and agree with the key.",
+  "first_break": false,
+  "key_evidence": "Constant values under two decipherments of the time; frozen test on the second letter met (0.855, bar 0.85; best control 0.233); same letters and syllables as issue #2953.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1683",
+    "note": "decipherments D/0041 and D/0045; the key was taken from them"
+   },
+   {
+    "who": "lskarada",
+    "role": "key or decipherment used",
+    "date": "2026-12-21",
+    "note": "posted the same letter and syllable table first, from the ciphertext of D/0086 (issue #2953); known to us before this work"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "both sheets transcribed and aligned with their decipherments, key set out; by Claude agents run by Brice Dudout"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "D/0047-0048 and D/0051-0054, the other pairs of the series",
+    "blocker": "workable",
+    "detail": "DARA item pages down for maintenance on 22 December 2026"
+   },
+   {
+    "item": "code words not used in these two letters",
+    "blocker": "workable"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "D0040",
+    "label": "D/0040, with the decipherment D/0041",
+    "transcription": "transcription_D0040.txt",
+    "decryption": "decryption_D0040.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #3266 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "The text is the decipherment of the time (D/0041), not a new reading. It reads as continuous Spanish and the English follows it; the unedited key output gives the same words."},
+    "contemporary": "contemporary_D0041.txt",
+    "reading": "reading_D0040.md",
+    "translation": "translation_D0040.md",
+    "language": "es",
+    "state": "read",
+    "summary": "The rumour of a Venetian entry into Mantua fades; Vincenzo Gonzaga has been offered a post by Venice with residence in Brescia and plays for time; the Duke of Mantua leans to Austria.",
+    "note": "The text was deciphered at the time; this is not a new reading. The decryption file is the unedited output of the key."
+   },
+   {
+    "doc": "D0043",
+    "label": "D/0043, with the decipherment D/0045",
+    "transcription": "transcription_D0043.txt",
+    "decryption": "decryption_D0043.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #3266 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "The text is the decipherment of the time (D/0045), not a new reading. It reads as continuous Italian and the English follows it; the unedited key output gives the same words."},
+    "contemporary": "contemporary_D0045.txt",
+    "reading": "reading_D0043.md",
+    "translation": "translation_D0043.md",
+    "language": "it",
+    "state": "read",
+    "summary": "Trouble with the Duke of Mantua's ministers; the plan of a Venetian garrison in Mantua has failed; the Duke is said to be about to declare for France.",
+    "note": "The text was deciphered at the time; this is not a new reading. The decryption file is the unedited output of the key."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

@@ -1,0 +1,129 @@
+# ericsberg289-1674: partial table, validated against contemporaneous glosses only. NOT a decryption key, NOT a reading.
+# Karl XI to Bengt Oxenstierna, Stockholm, 21 and 30 October and 18 November 1674 (Riksarkivet, Ericsbergsarkivet, SE/RA/720266/01/Vol. 282-302/289, A0040370).
+# The values were learned (EM alignment) from the interlinear glosses of 21 and 30 October 1674 (337 glossed groups, readers A and B pooled, doubtful glosses at weight 0.5), then measured once on the glosses of 18 November 1674 (see NOTES.md). A contemporary gloss is not a clear text; its hand is not identified.
+# Letters are normalised: case ignored, ß -> ss, å ä -> a, ö -> o, w -> v. An empty value = null (a number that adds no letter to the gloss). Only the 123 numbers whose majority value had expected count >= 1 and share >= 0.5 are listed; every other number is unknown.
+# Columns: number | value | kind | expected_count_of_value | share_of_value | expected_count_total (all from sortie/table_apprise.json, mesure-D). Counts are fractional (EM).
+number	value	kind	expected_count	share	expected_total
+11	a	letter	25.999	0.945	27.5
+20		null	1.999	0.999	2.0
+21	b	letter	1.5	1.0	1.5
+22	c	letter	4.499	0.75	6.0
+25	ss	digraph	3.0	0.857	3.5
+28	d	letter	21.499	0.878	24.5
+30		null	4.99	0.998	5.0
+31	t	letter	1.496	0.998	1.5
+39	f	letter	9.0	1.0	9.0
+40		null	2.0	1.0	2.0
+41	f	letter	3.0	0.545	5.5
+42	g	letter	2.999	0.75	4.0
+50		null	1.997	0.999	2.0
+53	m	letter	14.499	0.967	15.0
+55	n	letter	18.49	0.77	24.0
+57	o	letter	12.499	0.833	15.0
+58	o	letter	6.998	0.875	8.0
+64	p	letter	4.5	0.643	7.0
+69	r	letter	15.988	0.864	18.5
+70		null	3.483	0.995	3.5
+77	s	letter	1.456	0.971	1.5
+78	st	digraph	2.492	0.554	4.5
+80		null	1.0	1.0	1.0
+81	a	letter	17.955	0.855	21.0
+86	k	letter	1.0	0.5	2.0
+87	d	letter	2.0	1.0	2.0
+88	e	letter	19.498	0.672	29.0
+94		null	11.801	0.674	17.5
+95	i	letter	16.99	0.971	17.5
+97	k	letter	3.0	0.6	5.0
+98	cul	syllable or word	2.0	0.571	3.5
+100	s	letter	1.456	0.971	1.5
+101	m	letter	10.001	0.909	11.0
+102	n	letter	15.499	0.886	17.5
+103	o	letter	15.499	0.912	17.0
+104	o	letter	4.495	0.999	4.5
+105	p	letter	3.5	0.583	6.0
+107	r	letter	19.443	0.694	28.0
+114	ss	digraph	3.0	0.75	4.0
+117	a	letter	31.643	0.879	36.0
+121	la	digraph	1.5	1.0	1.5
+127	b	letter	7.5	0.789	9.5
+128	c	letter	3.0	0.75	4.0
+134	ck	digraph	4.0	1.0	4.0
+135	d	letter	5.744	0.718	8.0
+138	e	letter	5.993	0.571	10.5
+146	f	letter	8.5	0.944	9.0
+148	g	letter	7.574	0.842	9.0
+151	en	digraph	1.5	0.6	2.5
+152	i	letter	5.0	1.0	5.0
+155		null	2.0	1.0	2.0
+158	n	letter	1.5	1.0	1.5
+159	m	letter	8.491	0.708	12.0
+162	n	letter	7.304	0.609	12.0
+164	o	letter	6.993	0.999	7.0
+173		null	1.5	1.0	1.5
+176	r	letter	11.499	0.852	13.5
+177	s	letter	4.487	0.897	5.0
+184	ss	digraph	3.0	0.75	4.0
+187	a	letter	21.232	0.904	23.5
+190	g	letter	2.0	1.0	2.0
+193		null	1.874	0.75	2.5
+200		null	1.999	0.999	2.0
+202	i	letter	6.0	0.75	8.0
+207	m	letter	5.0	1.0	5.0
+209	o	letter	4.0	1.0	4.0
+214	r	letter	6.499	0.722	9.0
+221	ss	digraph	2.0	1.0	2.0
+224	a	letter	18.957	0.758	25.0
+230		null	2.974	0.991	3.0
+242	d	letter	6.987	0.822	8.5
+254	f	letter	1.999	1.0	2.0
+255	g	letter	4.0	1.0	4.0
+257		null	2.498	0.714	3.5
+258	i	letter	7.5	0.882	8.5
+265	ll	digraph	2.5	1.0	2.5
+268		null	1.499	0.75	2.0
+269	d	letter	1.494	0.996	1.5
+283	r	letter	5.493	0.61	9.0
+290		null	2.0	1.0	2.0
+294	t	letter	15.5	0.886	17.5
+296	t	letter	5.691	0.759	7.5
+297	tt	digraph	3.391	0.565	6.0
+299	u	letter	5.001	0.556	9.0
+301	neu	syllable or word	1.5	1.0	1.5
+305	v	letter	4.0	0.667	6.0
+348	r	letter	2.0	1.0	2.0
+360	t	letter	1.5	1.0	1.5
+364	t	letter	11.995	0.827	14.5
+365	t	letter	3.0	1.0	3.0
+366	tt	digraph	4.0	0.667	6.0
+368	u	letter	6.5	0.65	10.0
+370		null	3.5	0.636	5.5
+372	couv	syllable or word	2.0	1.0	2.0
+373	v	letter	5.0	0.588	8.5
+380		null	1.496	0.997	1.5
+398	t	letter	5.5	0.687	8.0
+404	u	letter	3.0	1.0	3.0
+411	v	letter	6.5	0.65	10.0
+468	t	letter	2.999	0.857	3.5
+471		null	2.0	1.0	2.0
+473	u	letter	4.5	0.818	5.5
+477	v	letter	1.499	1.0	1.5
+503	t	letter	3.0	1.0	3.0
+599	essentiment	syllable or word	2.0	1.0	2.0
+634	brandenbur	syllable or word	1.0	0.5	2.0
+639	kejsarbrandenburgochholland	syllable or word	1.5	0.6	2.5
+777	alliance	syllable or word	2.0	1.0	2.0
+955	alli	syllable or word	1.998	0.999	2.0
+1280	chbrandeburg	syllable or word	1.0	1.0	1.0
+1281	efter	syllable or word	3.5	1.0	3.5
+1288	chbrandenburg	syllable or word	1.0	1.0	1.0
+1289	efterforst	syllable or word	1.5	0.75	2.0
+1495	den	syllable or word	3.0	1.0	3.0
+1498	depeche	syllable or word	2.0	1.0	2.0
+1532	differe	syllable or word	2.0	1.0	2.0
+1636	engagement	syllable or word	2.0	1.0	2.0
+1902	generalstaterne	syllable or word	2.0	1.0	2.0
+2291	kraft	syllable or word	2.0	1.0	2.0
+2352	ligver	syllable or word	2.0	1.0	2.0
+2991	reput	syllable or word	2.0	1.0	2.0
+3285	arryssland	syllable or word	1.0	1.0	1.0
+3468	u	letter	1.5	1.0	1.5

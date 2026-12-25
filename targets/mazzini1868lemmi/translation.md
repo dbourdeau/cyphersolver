@@ -19,16 +19,24 @@ If you think, God willing, the thing feasible, act with speed (I have strong rea
 
 ## messina1869: to the Committee of Messina, [Lugano], 4 December [1869]
 
-[..] But before deciding what is truly grave, I need to tell you: that I am *certain* of the **Italian** [mainland] **follow[ing]**, provided that the **ris[ing]** is **general** in the **Island**. So I must ask you for a solemn answer on this: [will the] **Mess[inese]** [follow] at the news of the **ris[ing]** [...]? If the answer is yes, then push **minds** **elsewhere** too. [..] The envoy will explain the cipher to you.
+[..] But before deciding what is truly grave, I need to tell you: that I am *certain* of the **Italian** [mainland] **follow[ing]**, provided that the **ris[ing]** is **general** in the **Island**. So I must ask you for a solemn answer on this: [will the] **Mess[inese]** [follow] at the news of the **Etn[ean] ris[ing]**? If the answer is yes, then push **minds** **elsewhere** too. [..] The envoy will explain the cipher to you.
 
 ## campanella1869b: to Federico Campanella, Florence, [Lugano], 30 October [1869]
 
-[..] As you know, I am working elsewhere, and if I were to believe the promises we would have 22. in [...]; but for ten reasons the **north** would be preferable. In the present state of things the meeting ought to decide to help, spreading the watchword **action** — helping with some means — providing an organisation in 1. [..]
+[..] As you know, I am working elsewhere, and if I were to believe the promises we would have 22. in **Novem[ber]**; but for ten reasons the **north** would be preferable. In the present state of things the meeting ought to decide to help, spreading the watchword **action** — helping with some means — providing an organisation in 1. [..]
 
 ## palermo1872: to the Nucleo Dirigente of Palermo, [Lugano], 26 January 1872
 
-[..] Nevertheless, what I need from you is that you tell me frankly, seriously, whether **your work** — given [...] from abroad and from within — in the present state of minds **tends** towards **initiative** or not. I had an implicit answer from you to the question; but the difficulties that arose afterwards in **Mess[ina]**, other things, and a little your own language too make me feel the need to ask again. [..] And the recent past taught me to get out of uncertainty and out of the fear that [...] — [...] might suddenly fail. Think, then, and answer me. [..]
+[..] Nevertheless, what I need from you is that you tell me frankly, seriously, whether **your work** — given the **required change** in the state of minds from abroad and from within — **tends** towards **initiative** or not. I had an implicit answer from you to the question; but the difficulties that arose afterwards in **Mess[ina]**, other things, and a little your own language too make me feel the need to ask again. [..] And the recent past taught me to get out of uncertainty and out of the fear that [...] — [...] might suddenly fail. Think, then, and answer me. [..]
 
 ## bagnasco1872: to Rosario Bagnasco, Palermo, [Pisa], 27 February 1872
 
 Please hand the enclosed without delay to the friends **Lup[...]** and **Nap[...]**. [..] I accept your declaration and count on you, as Sicilians and patriots. Be sure that I will never risk you and the country without absolute certainty that **your rising will be followed** at once by the **mainland**. [..]
+
+## campanella1868: to Federico Campanella, Florence, [Lugano], 6 November [1868]
+
+[..] In **Sic[ily]** things would go as they should, if **Cat[ania]** did not trouble the waters by failing in a promise made to **Pal[ermo]**. In truth, I am rolling the stone of Sisyphus. [..]
+
+## campanella1869c: to Federico Campanella, Florence, [Lugano], 8 September [1869]
+
+[..] **Ottavio Min[o]li**, who for various reasons has no ready money now, puts at my disposal a document or share [..]: value 10,000 lire. This would be the security for whoever paid the 10,000 lire to me. [..] If he wants to deal with the owner of the share, let him do so, but at this address: **Luigi Bessi, stockbroker**, Via **Accademia Albertina**, with the name of the friend with the share on an inner wrapper. [..]

@@ -73,6 +73,10 @@ Lasry sent his report on this item as a PDF (`lasry/report/44_francais-4696-nume
 `research/reading_audit/lasry_pdf_extract.py` into `lasry/report/`. The page shows it at the top.
 Measured: whole text 0.996 (v10_relabel.measure); deciphered passages alone 0.991. His report: 1/3 pages deciphered, 2 more in part. Outcome: read in part. He translates only the excerpt (`lasry/report/translation_excerpt.md`); no full translation.
 
+## Same key in BnF fr. 4698 no. 92 (Brice Dudout, 23 Dec 2026)
+
+Nevers to the duke of Mantua, 17 April 1590 (catalogue 331): its cipher passages are read with Nevers key no. 19, which George Lasry's reconstructed key matches apart from a few numbers. Six keys were tested under a protocol hashed beforehand; only no. 19 passed. See `dudout/fr4698no92/NOTES.md`. The rest of this file is about George Lasry's fr. 4696 result, which is unchanged.
+
 ## Remaining gaps
 
 - ff54r-55r: 2 unidentified codes among 52 unidentified of 1,744 elements - blocker: no-key-material; no value in his key; the interlinear plaintext does not cover them.

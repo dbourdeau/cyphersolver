@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "DLI.2.333.1",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "CEHM-Carso, Fondo DLI, DLI.2.333.1",
       "date": "18 Nov 1885",
       "year": 1885,
@@ -29,7 +29,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/2/333/1/DLI.2.333.1.0001.jpg",
-        "notes": "Transcribed from the CEHM scan in PR #2670 (texts/DLI.2.333.1.txt, moved from targets/reyes1885 on 21 Dec 2026); ciphertext.txt holds its eight cipher runs, groups separated by spaces."
+        "notes": "Transcribed from the CEHM scan in PR #2670 (texts/DLI.2.333.1.txt, moved from targets/reyes1885 on 21 Dec 2026) and re-verified against the scan on 22 Dec 2026 (AI vision only); ciphertext.txt holds its eight cipher runs, groups separated by spaces."
       },
       "places": {
         "from": "Saltillo",
@@ -41,7 +41,7 @@
     "types": [
       "homophonic"
     ],
-    "summary": "Letters as two-digit numbers 1..86 with several numbers per letter, written in dot-joined runs inside a clear Spanish telegram; not the 1885 Reyes–Díaz code.",
+    "summary": "Letters as two-digit numbers 1..86 with several homophones per letter, written in dot-joined runs inside a clear Spanish telegram; not the 1885 Reyes–Díaz code.",
     "symbol_kind": "digits",
     "diacritics": {
       "used": false
@@ -50,13 +50,13 @@
       "used": true
     },
     "nomenclator": {
-      "present": "unknown"
+      "present": false
     },
     "nulls": {
-      "present": "unknown"
+      "present": false
     },
-    "key_order": "unknown",
-    "word_division": "unknown",
+    "key_order": "random",
+    "word_division": "none",
     "distinct_symbols": 51
   },
   "conditions": {
@@ -64,21 +64,21 @@
       "exists": "no",
       "found": "not found",
       "used": false,
-      "where": "No translation on the sheet (catalogue 1446, 'untranslated'); no decipherment found in the catalogue's prior-art pass (28 Oct 2026). The translated sibling DLI.2.285.1 is key material, not a decipherment of this telegram."
+      "where": "No translation on the sheet (catalogue 1446, 'untranslated'); no published decipherment found. Builds on the partial key (27 high values, 3 medium values) and transcription contributed in PR #2670 (agp1p7), correcting the 3 medium values and solving all remaining 6 runs."
     },
     "inputs": [
       "images"
     ],
     "attack": "known plaintext",
-    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed the archive sweep, verified scans, and approved the submission (PR #2670, as part of reyes1885).",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed the Fondo DLI sweep and submitted PR #2670; Viktor Kvant (kvant) directed the completion of the remaining six runs and packaging of this update.",
     "tools": [
-      "Python (replay_cervantes.py, formerly reyes1885/scripts/replay_1446.py)"
+      "Python (replay_cervantes.py)"
     ],
     "models": [
-      "Google Gemini / Anthropic Claude (visual transcription, parallel alignment)"
+      "Google Gemini / Anthropic Claude (visual transcription, parallel alignment, constrained homophonic reconstruction)"
     ],
     "first_date": "2026-12-18",
-    "last_date": "2026-12-21"
+    "last_date": "2026-12-22"
   },
   "solution": [
     {
@@ -103,41 +103,77 @@
         "plaintext matching",
         "manual reconstruction"
       ],
-      "what": "Seeded key_cervantes_2digit.tsv from DLI.2.285.1 and its translation, then read two runs as aprehendasele and aprehenderlo, which added five values (1, 5, 35, 64, 68).",
+      "what": "Seeded key_cervantes_2digit.tsv from DLI.2.285.1 and its translation, then read run 2 as aprehendasele and proposed run 7 as aprehenderlo, adding five values (1, 5, 35, 64, 68).",
       "result": "partial"
     },
     {
       "date": "2026-12-21",
       "kind": "verification",
-      "what": "Split from reyes1885 under one key, one entry (round-20 review, owner's decision of 21 Dec 2026). Coverage recomputed with replay_cervantes.py: 64/110 positions have a value graded high, 59/110 a value attested in DLI.2.285.1; the earlier label 'held-out' for 64/110 dropped, since two high values (64, 68) come from this telegram.",
+      "what": "Split from reyes1885 under one key, one entry (round-20 review, owner's decision of 21 Dec 2026). Coverage recomputed with replay_cervantes.py: 64/110 positions had a value graded high, 59/110 a value attested in DLI.2.285.1.",
       "result": "worked"
-    }
-  ],
-  "outcome": {
-    "class": "not read",
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "technique": [
+        "crib testing",
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Fixed the 27 high-confidence values and solved all 22 unmapped codes plus corrected the 3 prior medium values (1: s->u, 5: l->a, 35: o->l, reading run 7 as aprehender al rather than aprehenderlo), reading all 8 runs (110/110 groups, 19/19 cipher words) with 13 of the 25 newly solved/corrected codes cross-confirmed across multiple independent positions or runs.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Re-verified all 110 cipher groups against the CEHM scan DLI.2.333.1.0001.jpg (AI vision only) and verified deterministic replay with replay_cervantes.py (110/110 mapped, 8/8 runs matching expected Spanish).",
+      "result": "worked"
+    },
+    {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 110 tokens, 51 types, es-modern order 4: reading -2.202 per letter; random keys -5.629 (z 8.8); key annealed onto shuffled ciphertext best -2.338 (mean -2.426, z 4.1); annealer on the real text -2.21. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 110, "types": 51, "tokens_per_type": 2.16, "score": -2.202, "nulls": {"random keys": {"n": 200, "mean": -5.629, "sd": 0.388, "max": -4.674, "z": 8.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.426, "sd": 0.054, "max": -2.338, "z": 4.1, "p": 0.1429}}, "power": -2.21, "verdict": "pass", "notes": "claimed per-occurrence score -2.202; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.21"}, 
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on plaintext from external sources",
-    "method_basis": "A partial letter key (30 values) rebuilt from Cervantes's translated telegram DLI.2.285.1 and extended by the two words read here; six of the eight runs do not read.",
+    "method_basis": "25 values seeded from Cervantes's translated sibling telegram DLI.2.285.1 (59/110 positions of DLI.2.333.1) plus 26 values recovered by constrained Spanish reconstruction across the 8 cipher runs of DLI.2.333.1 (52 total entries in key_cervantes_2digit.tsv, covering 100% of DLI.2.333.1).",
     "contribution": [
       "transcription",
-      "key recovered"
+      "key recovered",
+      "key extended or corrected"
     ],
-    "verification": [
-      "none"
-    ],
+    "verification": ["statistical test"],
     "provenance": "contributed",
-    "fraction_read": 0.2273,
+    "first_break": false,
+    "fraction_read": 1.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "tokens",
-    "fraction_read_source": "replay_cervantes.py on ciphertext.txt: the two runs read as words (runs 2 and 7) hold 25 of 110 two-digit groups; the other six runs (85 groups) are not read.",
+    "fraction_read_source": "replay_cervantes.py on ciphertext.txt: all 8 runs (110/110 two-digit groups, 19/19 cipher words) mapped and read as continuous grammatical Spanish.",
     "key_file": "key_cervantes_2digit.tsv",
+    "texts": [
+      {
+        "doc": "DLI.2.333.1",
+        "state": "read",
+        "transcription": "texts/DLI.2.333.1.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "note": "All 8 cipher runs (110/110 groups, 19/19 cipher words) read; 59/110 positions independently pinned by DLI.2.285.1.",
+        "reading_review": {"grade": "A", "by": "PR review of #3087 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "All 110 groups compared with the CEHM scan; the key replays 110 of 110; every cipher word is Spanish and fits the clear words around it (19 of 19, 0 holes)."}, "cipher_words": 19, "holes": 0
+      }
+    ],
     "credits": [
       {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-18",
-        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini / Claude): transcription, the partial key from DLI.2.285.1 and the two words (PR #2670).",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini / Claude): Fondo DLI sweep, DLI.2.333.1 transcription, initial 30-entry key seeded from DLI.2.285.1, and initial reading of aprehendasele (PR #2670).",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/2670"
+      },
+      {
+        "who": "kvant",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Viktor Kvant (kvant) with AI assistance: corrected 3 medium-confidence values (1, 5, 35), solved all 22 remaining codes, and produced the full reading of all 8 cipher runs (110/110 groups)."
       },
       {
         "who": "bourdeau",
@@ -147,14 +183,9 @@
     ],
     "gaps": [
       {
-        "item": "Runs 1, 3, 4, 5, 6 and 8 (85 of 110 groups); 22 of 51 distinct numbers have no value",
-        "blocker": "workable",
-        "detail": "A constrained search over the open numbers with the 30 known values fixed and a Spanish model has not been run."
-      },
-      {
-        "item": "Further translated telegrams in this key",
+        "item": "Unattested code numbers in the 1..86 table (34 numbers absent from DLI.2.285.1 and DLI.2.333.1)",
         "blocker": "no-key-material",
-        "detail": "The Dec 2026 sweep of Fondo DLI found only DLI.2.285.1."
+        "detail": "All 51 distinct codes in DLI.2.333.1 (110/110 positions) are solved; remaining table slots do not appear in the two known telegrams."
       }
     ]
   }

@@ -1,0 +1,346 @@
+{
+ "schema_version": 1,
+ "target": "kassel1604",
+ "title": "Alchemical recipes with their key on the page, Kassel, 4° Ms. chem. 60[9,2, 1604 or later (catalogue 11860)",
+ "documents": [
+  {
+   "id": "f46r",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 60[9,2, f. 46r (ORKA image 91)",
+   "year": 1604,
+   "date": "1604 or later",
+   "country": "Holy Roman Empire",
+   "language": "German and Latin",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the cipher words."
+   },
+   "length": {
+    "tokens": 495,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_f46r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "f52v",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 60[9,2, f. 52v (ORKA image 104)",
+   "year": 1604,
+   "date": "1604 or later",
+   "country": "Holy Roman Empire",
+   "language": "German in Hebrew letters",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the cipher words."
+   },
+   "length": {
+    "tokens": 125,
+    "distinct": 27,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_f52v.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "ff54r55r",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 60[9,2, ff. 54r and 55r (ORKA images 107 and 109)",
+   "year": 1604,
+   "date": "1604 or later",
+   "country": "Holy Roman Empire",
+   "language": "German and Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the cipher words."
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 13,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_ff54r55r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution: 23 signs (zodiac, planets and four more), one for each letter, for words in clear recipes; a dot doubles a letter. Other words are hidden by writing German in Hebrew letters.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Not in Broszinski's catalogue (Manuscripta chemica in quarto, 2011) beyond the word Geheimschrift, the AI Decipherment Register (HCPortal copy of 23 Dec 2026), the HistoCrypt survey of alchemical ciphers (Lang, Zotov, Piorko 2024), or a web search. Kennedy's preprint (Zenodo, 26 Nov 2026) covers other Kassel volumes. The live DECODE list has two records that name Kassel, neither this manuscript (Tarruck Wheeler, 23 Dec 2026). Not seen: Schmitz and Winkelmann, Pharmazeutische Zeitung 106 (1961), which prints Kassel cipher alphabets A to H.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3374); no person compared the signs with the images.",
+  "models": [
+   "Claude Opus 5.6, Dec 2026: transcription, key, reading, translation and scripts, for Tarruck Wheeler",
+   "Claude Opus 5.6 (claude-opus-5-6), Dec 2026: separate second reading, for Jacob Houtrouw"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Tarruck Wheeler: the row of 23 signs under \"A b c\" on f. 46r is the alphabet in order.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Tarruck Wheeler: ff. 46r and 52v, 128 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "what": "Both readers: f. 46r solved without the row; the same letter for all 21 signs in the text (as reported).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Jacob Houtrouw, separately: the same signs and letters; ff. 54r and 55r added.",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Maintainers' review: key row, sample lines and ff. 54r and 55r compared with the scan; four clear words settled.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): pass. The key scores -2.772 a letter; 200 random keys average -6.728, and the best key fitted to shuffled signs reaches -3.516.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-23",
+   "model": "de-1500s",
+   "file": "validation.tsv",
+   "tokens": 655,
+   "types": 42,
+   "tokens_per_type": 15.6,
+   "score": -2.772,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.728,
+     "sd": 0.534,
+     "max": -5.635,
+     "z": 7.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.587,
+     "sd": 0.048,
+     "max": -3.516,
+     "z": 16.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.85,
+   "verdict": "pass"
+  },
+  "class": "read",
+  "key": "not applicable",
+  "method": "read with known key",
+  "method_basis": "The writer's own row of signs stands at the head of f. 46r.",
+  "key_evidence": "The row has 23 signs in the order of the alphabet; 102 of 103 words on f. 46r read with it.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "independent verification",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": false,
+  "fraction_read": 0.9701,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 134 words, 4 not counted as read",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "note": "Key row matched, transcription, reading and translation of ff. 46r and 52v, with Claude Opus 5.6 (issue #3374, 23 Dec 2026, 16:27 UTC)",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "houtrouw",
+    "role": "verification",
+    "note": "Separate second reading of ff. 46r and 52v, four clear words corrected (comment of 21:52 UTC)",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "note": "The words on ff. 54r and 55r",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The writer's row of signs on f. 46r",
+    "date": "c. 1604"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11860.",
+    "date": "2026-12-21"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f. 46r, scht",
+    "blocker": "illegible",
+    "detail": "no vowel on the page"
+   },
+   {
+    "item": "f. 52v, pfun and flammer; f. 54r, vint:",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f46r",
+    "label": "F. 46r",
+    "transcription": "transcription_f46r.txt",
+    "decryption": "decryption_f46r.txt",
+    "reading": "reading_f46r.md",
+    "translation": "translation_f46r.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.9903,
+    "cipher_words": 103,
+    "holes": 1,
+    "summary": "How to draw the essence out of gold, and a powder against epilepsy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3374 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Two connected recipes; every cipher word from the key on the page. Key row, sample lines and the changed clear words compared with the scan."
+    }
+   },
+   {
+    "doc": "f52v",
+    "label": "F. 52v",
+    "transcription": "transcription_f52v.txt",
+    "decryption": "decryption_f52v.txt",
+    "reading": "reading_f52v.md",
+    "translation": "translation_f52v.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.92,
+    "cipher_words": 25,
+    "holes": 2,
+    "summary": "How to win half a gulden of gold a day out of silver.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3374 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "A connected recipe; 23 of 25 words. Two words are holes. The Hebrew letters were looked at on the scan, not checked one by one."
+    },
+    "floor_used": true
+   },
+   {
+    "doc": "ff54r55r",
+    "label": "Ff. 54r and 55r",
+    "transcription": "transcription_ff54r55r.txt",
+    "decryption": "decryption_ff54r55r.txt",
+    "reading": "reading_ff54r55r.md",
+    "translation": "translation_ff54r55r.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.8333,
+    "cipher_words": 6,
+    "holes": 1,
+    "summary": "A little glass, and the heading \"Gold truly robbed of its soul\".",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3374 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Single words: an Italian heading that the next page repeats in clear, and one German word written twice. One word is not explained. Compared with the scan."
+    },
+    "floor_used": true
+   }
+  ]
+ }
+}

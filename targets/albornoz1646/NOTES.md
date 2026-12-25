@@ -1,6 +1,6 @@
 # Cardinal Gil de Albornoz in the royal cipher K1 (series shifted, as in OSUNA,CT.2,D.20): Rome, early 1646 (AHN ESTADO,1153, image 075) and Rome, 9 March 1648 (catalogue 4183)
 
-Status: in progress (maintainer review of 9 Dec 2026, round 32: two letters in one key, 39 of 55 cipher words sure, 70.9%: the 9 March 1648 letter to the Count of Oñate, catalogue 4183, 28 of 33 (84.8%), read in part; the 1646 fragment, image 075, 11 of 22 (50.0%). Open: four signs of 4183 with no witness, the unvalued signs of 075, and the image doubts listed below; every one is workable, see "Remaining gaps"). Round 33: unchanged.
+Status: in progress (22 Dec 2026: two letters in one key, 46 of 56 cipher words sure, 82.1%: the 9 March 1648 letter to the Count of Oñate, catalogue 4183, 28 of 33 (84.8%), unchanged; the 1646 fragment, image 075, 18 of 23 (78.3%), was 11 of 22, see "Update of 22 December 2026"; reading_review renewed 23 Dec 2026). Open: four signs of 4183 with no witness, five words of 075, and the image doubts listed below.
 
 Contributed by Brice Dudout (Europe chiffrée), 9 Dec 2026, with Claude agents (image 075, PR #1658), and by Viktor Kvant (ORCID 0009-0005-3886-6007, Tydverk; catalogue 4183, PR #1651 and issue #1652, files in `contributor_kvant_4183/`). The two were filed in one folder by the maintainer review (one key, one folder; see "One key: why 4183 is filed here"). Related: [albornoz1648](../albornoz1648/NOTES.md) (K2, the embassy cipher of 1648-49, and K1 as rebuilt from D.16, in which neither letter there reads) and PR #1657 (lead A2 of the TAMIS sweep of 9 Dec 2026, which lists image 075 as a lead).
 
@@ -51,6 +51,14 @@ This is a weak identification, to be stated plainly. K1 clears the pre-registere
 
 **Maintainer recount (9 Dec 2026, round 32): 11 of 22 (50.0%).** On the PARES image line 3 has ac, not ae, so "mala" is sure with no tolerance, and 43 ("no") is legible; but quiera, rebuelbe and ambos rest on 25+ = qui, hu = bu and ho = bo, which no source observes (K1 fills hu and ho from the series; the glosses show 26+, not 25+, for "aqui"), and are holes under the 19 Nov 2026 rule. The clear text before the cipher on image 075 (read on the image by the review) says the Barberini cardinal and Don Taddeo left for France "la noche de San Ant.o" (17 January) and acknowledges a letter of 30 December, so the block dates from late January or February 1646.
 
+## Update of 22 December 2026 (image 075)
+
+Antonio Ronquillo's letters of 1646 to the Duke of Arcos (AHNOB OSUNA,C.3456, D.102 and D.104) use the same cipher and have decipherments of the time (D.103, D.105). They give witnesses for signs that were open here: 121 = Dios, hu = bu, ho = bo, soz = cho, and no value for the crossed sign and #. 167 = Francia comes from the 1645 key (`ronquillo1645`, impossiblebearclaw). The alignment and its held-out test are in `ronquillo1646` (separate pull request); the rows used are copied in `witnesses_ronquillo_1646.tsv`.
+
+> Su Santidad lo ha sentido {mucho} y {quiera} Dios no se rebuelba el {tablero} de mala manera, biendo ‹99› ambos ‹∇ s› en Francia.
+
+18 of 23 words sure (78.3%); both letters 46 of 56 (82.1%). A second transcription by an AI reader who had not seen the first agrees with it except on the signs listed under "Transcription doubts". The sections below this one describe the state of 9-10 December.
+
 ## Limits
 
 - Under 300 characters of plain text: far too short for any statistical confirmation of the key; no held-out test is possible.
@@ -64,9 +72,9 @@ This is a weak identification, to be stated plainly. K1 clears the pre-registere
 
 Both letters (maintainer review, 9 Dec 2026, round 32; the contributor's list for 075 kept with blockers):
 
-- 075: values of 121, 167, 569+, 99 and of the signs ∇ ϰ ϖ ℓ m # w (14 is now l from Kvant's witnesses, but "14 ta ℓ ϖ ro" still gives no word) - blocker: workable; other glossed letters of Albornoz of 1645-46 (neighbouring items of AHN ESTADO,1153, the Osuna letters, C.1978-79, OSUNA,CT.2) may gloss them
-- 075: 25+ = qui, hu = bu, ho = bo, filled in from their series, so quiera, rebuelbe and ambos are holes - blocker: workable; one glossed occurrence of each sign would settle it
-- 075: ʟo? and ϖ? (doubtful signs) - blocker: workable; a second, independent transcription from the PARES image, which is online (the contributor's "needs physical access" does not hold)
+- 075: 99, ∇, ℓ (and 569, w, taken as closing nulls) without a value (22 Dec 2026: 121, 167, #, the crossed sign and m settled) - blocker: workable; other glossed K1 letters of 1645-46
+- 075: 25+ = qui rests on its series, so quiera is a hole (hu = bu and ho = bo have witnesses since 22 Dec 2026) - blocker: workable; one glossed occurrence would settle it
+- 075: soz / saz (mucho) and the sign under ink before 58 (tablero) - blocker: workable; a sharper image than the 1019 px one
 - 4183: 240 = quien, h = e (twice: Cardenales, el), ser = Conde (Condestable), 9- = x (Excelencia), all inferred from context or alphabetical place - blocker: workable; no witness yet in the cipher+clear dispatches searched (OSUNA,CT.2,D.13, D.15, D.16, D.18, D.20, D.23; AGS EST,LEG,3600, 184 and 202; AHN ESTADO,1153 images 125 and 133-134); the other digitised K1 dispatches of OSUNA,CT.2 and the 1645-46 letters of AHN ESTADO,1153 not yet searched for them
 - key: a held-out test of the shifted series on a glossed text the values were not drawn from - blocker: workable; 4183 adds material, and a glossed K1 dispatch not used for any value would serve
 
@@ -154,6 +162,7 @@ Both letters.
 - [x] clear-pages: no plain copy of 075 in ESTADO,1153 (contributor's inventory of 150 images) or of 4183 in OSUNA,CT.8,D.2
 - [x] known-keys: K1 (D.16) and K3 (D.15) fit; K2 rejected (0.208 on the 1646 glosses; no Spanish on 4183)
 - [x] print: catalogue 4183 vetting and the contributor's search for 075 (DECODE, Cryptiana, catalogue, leads): nothing
+- [x] key-rebuild (075, 22 Dec 2026): Ronquillo to Arcos, OSUNA,C.3456, D.102-105
 - [ ] key-rebuild: the four unwitnessed signs of 4183 and the unvalued signs of 075 from further glossed K1 dispatches
 - [ ] retry: after that search, rerun both readings with the extended key
 
@@ -164,6 +173,13 @@ Image 075 (maintainer review, PARES image 35020469 at 1019 px, verso ink showing
 - 43? (line 2) - read: 43; checked: image, decode; legible, the stroke is the 4's crossbar; gives "no"
 - ʟo? (line 2) - read: unresolved (kept ʟo? = c); checked: image, decode; verso ink over the sign; "mucho" needs cho
 - ϖ? (line 3) - read: unresolved; checked: image, decode; verso ink
+
+Second look, 22 Dec 2026 (enlarged crops and a second AI transcription, made without the first; no person checked):
+- ʟo? (line 2, sign 2) - read: soz?; checked: image, decode, transcription; joined s-o-z or s-a-z (second reader: saz, then soz); cho gives "mucho"
+- ϖ? (line 3, sign 4) - read: ec?; checked: image, decode, transcription; under verso ink; second reader: ac, a or ec
+- 99 (line 3, end) - read: 99; checked: image, transcription; second reader: qp
+- ϰ (line 4) - read: x; checked: image, decode; the x of line 2 under verso ink; gives "en"
+- 569+ (line 4) - read: 569 and the crossed sign; checked: image, transcription; the same sign opens the block
 
 Catalogue 4183 (maintainer review, PARES image 6270586 at 1075 px; Kvant's blind pass is the independent transcription):
 - 18 / 16 (line 4 twice, line 6) - read: 16; checked: image, decode, transcription; the second digit is a looped 6 like the 6 of 56 (blind pass: 18); r in querer, bisitar, recebir; 16 = r glossed on ESTADO,1153 image 133

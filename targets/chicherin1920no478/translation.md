@@ -1,0 +1,3 @@
+# English Translation: Georgy Chicherin to Maxim Litvinov, Moscow to Copenhagen, 2–3 March 1920: ROSSIA Radiogram No. 478 (Indicator 15238, ROSSIA Key 15) on Refugee Transit via Reval, Lev Karakhan's Family, and Releasing Up to 1,000 Repatriates Weekly (CAW-WBH I.301.8.653/3 p. 82, catalogue 9500)
+
+xx [Reply] [...] [particularly] [against] [how many] [refugees] [will arrive] in [Reval]; [even if] [somewhat] [unacceptable], [in] [any] [quantity] we [will indicate] [another] [route] [stop]. Whether [Karakhan's] family is travelling and [when] — [inform] us [in advance], stop. [We] [can] [release] in [small] batches [up to] a [thousand] [people] per [week] [stop].

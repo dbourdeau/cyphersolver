@@ -1,0 +1,92 @@
+# R9638 reading, 20 Dec 2026 (Claude, AI agent). Alonso Sánchez to Charles V, Venice, 11 Oct 1522 (RAH Salazar 9/26
+# ff. 107r-108r, the cipher letter; ff. 105r-105v are a separate letter in clear of the same date), CSP Spain 2 no. 487,
+# whose abstract describes this cipher letter (Signory's draft reply on the Turk, French letters, Hesdin, Scots, the
+# embargo in England). Made from R9638_signs.txt and its raw decode R9638_decode.txt (dec2026/decode_signs2.py,
+# key_codes.tsv of this date); clear words from R9638_clear.txt (none fall inside the cipher lines).
+# Markup (count: dudout/scripts/count_reading.py): plain = sure, given by the key for the signs as transcribed;
+# {w} = probable: a declared look-alike sign (g r|y, q/Yo s|t, P f|s, Z/z3 a|s|c, 3 d|e, B m|r, tt p|n, U u|v), or a key
+# value entered with "?" (fug tres?, vag echo?, taf falta?, toc exercito?, nuc nada?, neb nuestra?, mug palabla?), or a
+# group written with initial closed-bowl b read as v (bum esta, buc do, beg el, bog en, bad duque, bec dize, bic dicho:
+# `°` in the decode), resolved by sense; {w†} = probable, and one sign of the transcription has to be read as another
+# label. Classes in this record: 9 as y (or i), q as l, cf as e, oo as g, 3 as c, Z/z3 as d, X as m or x, mo as i, p= as
+# o, Lo as s, & as e (see the doubt list); [w] = restored where the cipher has another sign or nothing; <w> = unresolved
+# (raw decode or code group kept, also every word that needs two relabels, e.g. Picardia = 3 as c + z3 as d);
+# «…» = clear, not counted. u/v and i/j as the sense needs (not marked). Code values of several words (hid, hod) are
+# written joined with ·. Bergenroth's abstract and the sister readings (R9640, R9643, R9647, R9655) were used only to
+# choose between the values the signs allow, never to promote a word.
+107r.01 {tres} o quatro {dias†} ha que los de {esta} {republica} me <enbia(r|y)sn>
+107r.02 <ab(a|s|c)sa(r|y)l> me <connzhe(r|y)on> <(s|t)ea(r|y)> la {minuta} de {una}
+107r.03 carta que escriven a vuestra magestad en respuesta de la suya que {les†} {escrevio†} sobre
+107r.04 {las} cosas del turco la qual en {sustancia†} contenia que
+107r.05 <nsan> las {manos†} de vuestra magestad por lo que {les†} <sando> escrevir
+107r.06 que {les†} parecia muy bien {y†} {suplican†} a vuestra magestad <ha(s)da(r|y)> guarda
+107r.07 como escrive <(r|y)e> {conosiendo†} lo al a lo que su {embaxador}
+107r.08 {referira†} a vuestra magestad {a} su {embaxador} escriven en la
+107r.09 <pug> <sus(s|t)an(d|e)h(a|s|c)l> de mas que <(a|s|c)ida> {a} vuestra magestad que
+107r.10 <gog> que {vean} {aparejo†} <fu> de {poder} {offender} al turco
+107r.11 que no {seran} de los {postreros} a {ayudar}
+107r.12 ni {faltaran} a lo que sus passados en {este} {caso†}
+107r.13 han {echo} que ha {seydo} {poner†} el estado {y} la
+107r.14 {propia†} {vida} esto es en {sustancia†}
+107r.15 lo que a mi me <(s|t)ela(r|y)on> por la {postrera}
+107r.16 que escrevi {a} vuestra magestad a {tres} del <lud> <(s|t)a> {dixe†} que {a} causa de {haver}
+107r.17 venido <nal> <fac> en <de(r|y)a(a|s|c)(a|s|c)da> <(s|t)ande(r|y)(r|y)v(a|s|c)> de los
+107r.18 lugares de los de esta {republica} {havian} {echo} {ir†} su gente de
+107r.19 guerra a las {fronteras†} en guarda de [aquellos] {sus} lugares
+107r.20 {y†} {acordaron} de {hazer} de {nuevo} {tres} {mil†}
+107r.21 infantes por {temor†} {y†} sospecha que {tenian} de la dicha gente despues
+107r.22 me han <(d|e)e(r|y)(s|t)i(f|s)hcado> que han {sobreseydo} {en}
+107r.23 {hazer} la dicha {infanteria} por {una} carta que el <ved> {escrevio†}
+107r.24 al {potestad} de <be(r|y)daso> diziendo {le†} la
+107r.25 causa del {aposiento} de la dicha gente se por que toda la
+107r.26 otra {tiera} <embaxadas(s|t)adal> por <svda(r|y)> {los} {y†}
+107r.27 no por otro {respecto†} que el dicho {duque} entien-
+107r.28 {entiende} de {tener†} {buena} <zoh> {y†} {ser} <buenes> de esta señor-
+107r.29 {señorria} como yo no <(r|y)visiera> se {les†} {escreviera} <fu> carta
+107v.01 ni que se {les†} <nag> <(r|y)a(a|s|c)> <bt> <he(r|y)(s|t)a> <bel> <s(s|t)ad> que de <b=ug>
+107v.02 los con su sospecha <sag> <(r|y)a> mas al {proposito} por que <p=>
+107v.03 <fec> {escrito} se {pusieran} en {gasto†} {y†} {esto}
+107v.04 <lvda(r|y)(a|s|c)> a {hazer} los {resolver} o a lo menos e-
+107v.05 {estaran†} {ellos†} tambien como son causa de {hazer} e-
+107v.06 {estar†} {a} vuestra magestad {dixe†} tambien a vuestra magestad que {havia}
+107v.07 {puesto} las {postas} de aqui {a} francia {el} embaxa-
+107v.08 {embaxador} de francia lo {insto} mucho con estos {y†} que las <ha(s)…>
+107v.09 {puesto} la <nol> lo {nuestra} que <(r|y)e(d|e)i·bt·en> muy {a} <(m|r)a…(u|v)do>
+107v.10 cartas de alla ya lo e {escrito} al <ved> <lapros(p|n)>
+107v.11 <(r|y)o> el se <(p|n)v(a|s|c)iet> a {tener†} <tim> de {tomar†}
+107v.12 las dichas cartas {ahora} las {tienen} de xx del
+107v.13 passado de <sande(r|y)san> donde {estava} {el}
+107v.14 Rey·de·Francia en {Paris} <ho(r|y)ian> mucho <aze> {sus} cosas por
+107v.15 <pi(d|e)a(r|y)(a|s|c)ia> muy {prosperas} {pero} <to(a|s|c)(a|s|c)(u|v)…>
+107v.16 <(a|s|c)a(s|t)o(r|y)dan> estos que el {exercito} de vuestra magestad {y†} del Rey·de·Inglaterra
+107v.17 {quemaron} {a} {Esdin†} {y†} {tenian} <(d|e)e(r|y)(r|y)a(a|s|c)do> {el}
+107v.18 <yel> de <pob> me {enbiaron} un haviso que {sera}
+107v.19 con esta el {treslado} por el qual {vera} vuestra magestad lo que {dize}
+107v.20 de los {escoceses†} tambien me dizen que escrive el Rey·de·Francia al-
+107v.21 {algo} dello a los de esta {republica} no creo {nada} por que franceses
+107v.22 <gog> publican {nuevas} a su {proposito†} <(f|s)a(r|y)>
+107v.23 <(m|r)> <as> {y†} si esto {fuese†} {verdad†} el {embaxador} de estos
+107v.24 que esta en Inglaterra {les†} <el(r|y)a> <xe> {propio†} estan aqui
+107v.25 muy mal {contentos} del Rey·de·Inglaterra a causa de la deten-
+107v.26 {detencion†} de las <da(r|y)a(d|e)(a|s|c)s> {y†} <he(r|y)(d|e)a(a|s|c)v(r|y)ia(s|t)>
+107v.27 {y†} el <(u|v)v(s|t)do> habla muy mal {en} {el} {dicho} rey yo por muy buen-
+107v.28 {buena} {tengo†} la {detencion†} dellas por que sin
+108r.01 {duda†} a mi <muc> estos no se {reduziran†} por vir-
+108r.02 {virtud} ni por {amor†} por que no la {tinen} ahun {las}
+108r.03 {palablas} {son} {buenas} con la <lud> enbio a vuestra
+108r.04 magestad un {treslado} de un {sumario} que me han da-
+108r.05 {dado} de las {nuevas} del turco estos {dias†} {vino}
+108r.06 {fama} aqui que {Rodas} {era} {perdida†} {pero} fue
+108r.07 <saf> {mentira†} {verdad†} es que azen como ya ten-
+108r.08 {tengo†} dicho de las {nuevas} del turco como de franceses que
+108r.09 las {prosperas†} las hazen muy {mayores†}
+108r.10 {y†} las que no lo son las <cab(a|s|c)n> habra {tres}
+108r.11 {dias†} que {partieron} de aqui dos da(s|t)e(a|s|c)-
+108r.12 <da(s|t)e(a|s|c)(d|e)(a|s|c)s> para <(a|s|c)(s|t)(d|e)han(a|s|c)(r|y)ia> con sus he(r|y)(d|e)a(a|s|c)v(r|y)i-
+108r.13 <he(r|y)(d|e)a(a|s|c)v(r|y)ias> {segun†} lo <zi> <n(d|e)adaan> lo {pero} quando
+108r.14 se {temen†} de la armada del turco no {suelen†}
+108r.15 {ir†} el {viaie†} {ahora} {teniendo} {el} turco
+108r.16 {tan} tiempo de armada como {ellos†} dizen no se como
+108r.17 las enbian ahun escusanlo con {dezir} que {van}
+108r.18 a donde esta el capitan <sec> de estos {y†} que {en} el {passar}
+108r.19 adelante {haran} lo que el dicho capitan {les†} <mad(a|s|c)(r|y)(a|s|c)>

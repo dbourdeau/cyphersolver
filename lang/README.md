@@ -79,6 +79,10 @@ Always normalise candidate plaintext with the same scheme as the model (`models.
 | `ja-from-arabic` | Arabic read as Judaeo-Arabic in Hebrew letters | the `ar-mamluk` corpora through the usual Arabic-to-Hebrew letter mapping (28 letters merge into 22), norm `ja` | proxy for Judaeo-Arabic in Hebrew script; real spelling differs (matres lectionis, final alif) (tsk2424, tsk2437) |
 | `pt-`, `da-`, `sv-`, `pl-`, `hu-`, `cy-modern` | | ~1–6 M each | language ID, northern/eastern targets |
 
+The `nl` word list of `docs/_check_reading.py` also has the words of `nl-1670-prose` (Dutch political and diplomatic prose of 1650-1700, `python -m lang.build_nl1670`). Run that after any `--build-lexicons` that rewrites `nl`. `lang/lexicons/borrowed/nl.json.gz` is the former list, the only one a sentence of another language may borrow.
+
+**"Marginal" on a text without spaces is not evidence of a reading.** With the longer list, random text made of Dutch four-letter runs comes out "marginal" in 25 of 30 cases (4 of 30 before), and a Dutch text with one pair of letters exchanged in 44 of 127 (16 before); figures from the review of #3419. The German, French and Italian lists do the same. With spaces between the words, all these controls still fail. For Dutch, cite the verdict given with the present list (since #3419), not an older one.
+
 ## Known gaps
 
 - `fr-rome-1600s`: the 6.1 M-char Recueil des instructions … Rome t. II text that `targets/chaulnes/lm.py` was trained on is no

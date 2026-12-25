@@ -1,0 +1,168 @@
+{
+ "schema_version": 1,
+ "target": "cgm811",
+ "title": "The coded end of a charm to become invisible, in the book of Jakob Kebicz, Munich, BSB, Cgm 811, f. 35r, 15th century (contributed)",
+ "documents": [
+  {
+   "id": "cgm811",
+   "read": "read",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Cgm 811, f. 35r",
+   "year": 1450,
+   "date": "15th century",
+   "country": "Germany",
+   "route": "unknown",
+   "language": "Latin",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 14,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BSB scan, https://www.digitale-sammlungen.de/en/view/bsb00103129?page=76.",
+    "image_quality": "good",
+    "notes": "The strokes on each p are given as a number."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each vowel is a p with one to five cross-strokes (a, e, i, o, u in that order), written here p1 to p5. The other letters stand for themselves.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading found by the contributor in web searches and in this repository, nor in the AI Decipherment Register (HCPortal, our copy). Keinz 1891 explains the code (p. 643) and lists this charm (pp. 668-669), but prints only its opening words; the contributor checked this.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "published key",
+  "human_role": "Luca Di Santo directed the work and sent it. No person is recorded as having compared the text with the image.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude (Claude Code), version not stated, for Luca Di Santo",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Text typed from the page image by the contributor's AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "F. Keinz explained the code in 1891 (Sitzungsberichte, Munich, p. 643); the contributor applied it.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers: key applied again by script (decode.py --check). The coded words were seen on the scan of f. 35r and agree with the transcription.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "F. Keinz explained the code in 1891 (Sitzungsberichte, Munich, p. 643); the contributor applied it.",
+  "key_evidence": "Keinz's key gives correct Latin that completes the clear sentence before it.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 5 of 5 words; a word that needs a mended letter, or is doubtful or open, is a hole",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "Known key from print; five words."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "keinz",
+    "role": "key or decipherment used",
+    "date": "1891",
+    "note": "Sitzungsberichte, Munich 1891, p. 643: explains the code; pp. 668-669 list the charm without the coded words"
+   },
+   {
+    "who": "disanto",
+    "role": "new cipher with solution",
+    "date": "2026-12-23",
+    "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3457)"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "cgm811",
+    "label": "Munich, Bayerische Staatsbibliothek, Cgm 811, f. 35r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "The charm stands in clear; only the last words, \"quando tu vis transire invisibiliter\", are coded.",
+    "note": "Words are counted as the reading divides them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3457 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "The coded words were seen on the scan of f. 35r and agree with the transcription."
+    }
+   }
+  ]
+ }
+}

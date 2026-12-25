@@ -1,0 +1,71 @@
+# Mesure unique pièce E (P135) — hachés vérifiés ; table v2 (151 connus) ; critère X=0.5 Y=0.15 N=30
+
+## Lecteur A (portion : tous les groupes de A portant une glose non exclue ; glose et nombres de A)
+statuts des gloses (22 groupes) : {'douteuse': 11, 'sure': 7, 'exclue': 2, 'sans': 2}
+18 groupes glosés, 64 nombres, connus 37 (couverture 0.578), nuls prédits 2, corrects 24
+ACCORD 0.649 | témoins permutés max 0.216 moy 0.088, rang (témoins >= réel) 0/200 | témoin fréquences ('a') 0.108 | strict 13/37
+critère : connus 37 >= 30 : True ; accord >= 0.5 : True ; accord >= meilleur témoin 0.216 + 0.15 = 0.366 : True -> ATTEINT
+   lettre-a-lettre        groupes   6 nombres  26 connus  15 corrects  13 accord 0.867
+   mixte                  groupes  10 nombres  36 connus  21 corrects  11 accord 0.524
+   mot                    groupes   2 nombres   2 connus   1 corrects   0 accord 0.000
+   statut:douteuse        groupes  11 nombres  40 connus  24 corrects  13 accord 0.542
+   statut:sure            groupes   7 nombres  24 connus  13 corrects  11 accord 0.846
+détail (groupe | statut | glose normalisée | nombres -> valeurs prédites (? inconnu, ∅ nul, × douteux) | corrects/connus) :
+  P135.g1 | douteuse | ett | 110:? 790:? 299:u 296:t 95:i | 1/3
+  P135.g2 | douteuse | cressbilet | 21:b 69:r 88:e 146:f 373:? × | 2/4
+  P135.g3 | sure | till | 294:t 45:i 52:? | 2/2
+  P135.g4 | sure | churfursten | × 138:? 55:n | 0/1
+  P135.g5 | sure | exprimera | 195:? 307:? 165:? 176:r 202:i × × 107:r 81:a | 4/4
+  P135.g6 | sure | ber | 28:d 32:e 30:∅ | 1/2
+  P135.g7 | douteuse | vrsa | 57:o 214:r 71:? 11:a | 2/3
+  P135.g8 | douteuse | ber | 48:? 88:e × | 1/1
+  P135.g9 | douteuse | rskill | 177:s 27:? 368:u 99:? | 0/2
+  P135.g10 | douteuse | fehler | 94:∅ 224:a 39:f 306:? 32:e | 1/3
+  P135.g11 | douteuse | resolven | × 245:? × | 0/0
+  P135.g12 | douteuse | rat | 187:a 364:t | 1/2
+  P135.g14 | douteuse | lata | 98:l 81:a 398:t 117:a | 4/4
+  P135.g15 | sure | feltherren | 1746:? 32:e 102:n | 2/2
+  P135.g17 | douteuse | med | 159:m 195:? 135:? | 1/1
+  P135.g18 | sure | armeen | 1009:armee 208:n | 2/2
+  P135.g19 | douteuse | ichurbrandenburg | 258:i | 0/1
+  P135.g22 | sure | land | 2308:? | 0/0
+sensibilité à l'attache (DESCRIPTIF, non décisif) :
+   décalage -1 : glose du groupe g notée sur les nombres de g-1 (arrière) : 17 groupes, connus 37, corrects 3, accord 0.081 | témoins max 0.216 | fréquences 0.108
+   décalage +1 : glose du groupe g notée sur les nombres de g+1 (avant) : 17 groupes, connus 35, corrects 4, accord 0.114 | témoins max 0.229 | fréquences 0.057
+   annexe (DESCRIPTIF) portion règle D (nombres confirmés par B) : 11 groupes, connus 22, corrects 14, accord 0.636 | témoins max 0.273
+
+## Lecteur B (portion : tous les groupes de B portant une glose non exclue ; glose et nombres de B)
+statuts des gloses (22 groupes) : {'douteuse': 12, 'sure': 6, 'exclue': 3, 'sans': 1}
+18 groupes glosés, 62 nombres, connus 33 (couverture 0.532), nuls prédits 2, corrects 22
+ACCORD 0.667 | témoins permutés max 0.273 moy 0.094, rang (témoins >= réel) 0/200 | témoin fréquences ('a') 0.091 | strict 10/33
+critère : connus 33 >= 30 : True ; accord >= 0.5 : True ; accord >= meilleur témoin 0.273 + 0.15 = 0.423 : True -> ATTEINT
+   lettre-a-lettre        groupes   4 nombres  19 connus  10 corrects  10 accord 1.000
+   mixte                  groupes  12 nombres  41 connus  22 corrects  12 accord 0.545
+   mot                    groupes   2 nombres   2 connus   1 corrects   0 accord 0.000
+   statut:douteuse        groupes  12 nombres  41 connus  23 corrects  14 accord 0.609
+   statut:sure            groupes   6 nombres  21 connus  10 corrects   8 accord 0.800
+détail (groupe | statut | glose normalisée | nombres -> valeurs prédites (? inconnu, ∅ nul, × douteux) | corrects/connus) :
+  P135.g1 | douteuse | utf | 110:? 790:? 299:u 296:t 95:i | 2/3
+  P135.g2 | douteuse | cresbelt | 21:b 69:r × 146:f 373:? × | 1/3
+  P135.g3 | sure | till | 294:t 45:i 52:? | 2/2
+  P135.g4 | sure | churforsten | 289:? 138:? 55:n | 0/1
+  P135.g5 | sure | exprimera | 195:? 307:? 165:? 176:r 202:i × × 107:r 81:a | 4/4
+  P135.g6 | douteuse | der | × 32:e 30:∅ | 1/1
+  P135.g8 | douteuse | ber | 48:? 88:e 280:? | 1/1
+  P135.g9 | douteuse | rkull | 177:s 27:? 368:u 99:? | 1/2
+  P135.g10 | douteuse | fester | 94:∅ 224:a 39:f 306:? 32:e | 1/3
+  P135.g11 | sure | resolve | 2998:? 245:? 69:r | 0/1
+  P135.g12 | douteuse | rat | 187:a 364:t | 1/2
+  P135.g14 | douteuse | lata | 98:l 81:a 398:t 117:a | 4/4
+  P135.g15 | douteuse | feltherren | 1746:? 32:e 102:n | 2/2
+  P135.g17 | douteuse | evert | 159:m 195:? 135:? | 0/1
+  P135.g18 | sure | armeen | 1009:armee 208:n | 2/2
+  P135.g19 | douteuse | ichurbrandenburg | 258:i | 0/1
+  P135.g20 | douteuse | ichurbrandenburgsuiteacheval | × 71:? | 0/0
+  P135.g22 | sure | land | 2308:? | 0/0
+sensibilité à l'attache (DESCRIPTIF, non décisif) :
+   décalage -1 : glose du groupe g notée sur les nombres de g-1 (arrière) : 17 groupes, connus 35, corrects 4, accord 0.114 | témoins max 0.200 | fréquences 0.086
+   décalage +1 : glose du groupe g notée sur les nombres de g+1 (avant) : 17 groupes, connus 31, corrects 5, accord 0.161 | témoins max 0.258 | fréquences 0.032
+   annexe (DESCRIPTIF) portion règle D (nombres confirmés par A) : 11 groupes, connus 22, corrects 15, accord 0.682 | témoins max 0.318
+
+## Verdict : A atteint, B atteint -> classe : gloses prédites : table partiellement validée

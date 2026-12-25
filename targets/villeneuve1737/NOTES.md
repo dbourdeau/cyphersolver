@@ -98,3 +98,20 @@ welcomed.
 ## George Lasry's report PDF (24 Oct 2026)
 
 Lasry sent his report on this item as a PDF, extracted with `research/reading_audit/lasry_pdf_extract.py` into `lasry/report/` (summary, key image, excerpt and translation, the full Readable text by folio). The page shows it at the top. Measured: whole text 0.985 (v10_relabel.measure), deciphered passages 0.996 (bare ? counted as unread). His status: 6/6 pages transcribed; 5/5 cipher pages deciphered. Outcome: read.
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+
+- **Scope & method:** Independent blind transcription of all five cipher folios of BnF Français 22225 from the Gallica OpenAPI IIIF v3 scans (`ark:/12148/btv1b525150814`, views `f311`–`f312` = fols. 143v–144r [29 June 1737] and `f314`–`f316` = fols. 145r–146r [19 August 1737]), frozen before unblinding `targets/villeneuve1737/` (`verification_kubafracek/blind_transcription.txt`, 6,327 bytes Unix LF, LF SHA-256 `fd7aac888f154d22588c6b160d2a3220269f534357b86c683b283314b48563f7`). AI-assisted verification with `Gemini Neon High`; no human palaeographer check. Because the digest is first published alongside the comparison in this pull request, the blind order rests on our own record.
+- **Replay & match (`verification_kubafracek/compare_blind_kubafracek.py`):** Replaying the frozen blind tokens through George Lasry's published key sheets (`lasry/report/images/key_1.png`–`key_3.png`) and aligning against all 16 bold cipher spans of `lasry/report/readable.md` confirms Lasry's 815-element count, key, and full reading:
+  - Aligned numeral match: **812 / 815 = 99.63%** (`f311` 206/206, `f312` 154/155, `f314` 141/141, `f315` 135/135, `f316` 176/178).
+  - Over all 816 raw blind tokens (including one sublinear diacritic beneath `388` on `f315 L09` blindly read as `11?`): **812 / 816 = 99.51%**.
+  - Strict numeral + underline/diacritic match: **809 / 815 = 99.26%**.
+  - Zero unaccounted character diffs across all 16 spans (2,227 normalised characters) after the 4 documented token divergences.
+- **Visual adjudication (5×–6× raw scan crops; see `verification_kubafracek/report.md`):**
+  - *Blind slips (3):* `f312 L05 tok2` (`192?` vs ink `112` = `com` in `compties`), `f315 L09 tok14` (`11?` vs sublinear double-caret on `388` = `occasion`), and `f315 L07 tok12` (missed truncation underline on `455_` = `pou`).
+  - *Blind slip, called ambiguous in the report (1):* `f316 L11 tok11` (`397` vs `337` = `mi` in `Niemirova`). The scan has `337` (maintainers' AI review, 22 December 2026).
+  - *Mark missed by the check (1):* `f316 L03` has the same underline under `228` as under `133`. Neither the blind file nor the strict count (809/815) records it; *favorables* does not change (maintainers' AI review, 22 December 2026).
+  - *Genuine discrepancies flagged for maintainers (2):*
+    1. `f316` (fol. 146r) `L10 tok4`: ink clearly shows **`36`** (matching the scribe's open-curved `3` in `325` and `394`), probably `367` (`ni`) with the last digit left out, in `plé[ni]potenciaires`, rather than `96 ?` in `lasry/report/images/key_3.png`.
+    2. `f315` (fol. 145v) `L02 tok13`: ink clearly shows a diagonal truncation underline **`133_`** (`cou`, dropping final `r` from `133` = `cour`, parallel to `46_` = `ave` and `48_` = `avoi`), yielding `decouvrir` rather than Lasry's `decourvrir`.
+- Existing Lasry readings, key images, scores, and `reading_review` were left unchanged.

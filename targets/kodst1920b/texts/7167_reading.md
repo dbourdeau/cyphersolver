@@ -1,0 +1,5 @@
+# Reading — Catalogue #7167 (`kodst1920no29154`)
+
+## Reading
+
+Na podstawie raportów Pana [...]a, w który[ch] zapewniał, [iż] korespondencja pociągów transportując[...] armję generała Bredowa z okręt[...] [...]a Wrangla [...] zapewnona [...] zarządziło MSWojsk rozpoczęcie transportów z [dnie][m] [...]-go lipca, zgodnie z życz[enie][m] w jedny[m] z raportów [...] [...]n[m]. Pierwszy transport jednak nie został [...]ony na [...]ytorju[m] rumuńskie, [...]n[...] [...] [...] nie [przybył], pociąg z Bredow[...]mi cz[...]a [...] 2 dni w [...]ie na [...] [...] i zezwolenie. O tym [...]pol[en]iu [...]ą [...] władze rumuńskie na [...] granic[...][j] i poselstwo Rumunji w Warszaw[ie] [...], [...] tłumaczą się, że nie [...] [...] [...] instrukcji od swojego rządu. [...] energicznie tak u Wrangla [...] i u rządu rumuńskiego. stoma[ch]us. Tabor kolejow[y] nie może być [...] związany z [...] transportową B[...]owa. Dalsze [...] [...] kolejowe wstrzyman[e], aż do [...]retnego [...]ia przez Pana [...]a terminów i [...] [...] w [...][ch] [...]ją bez zatrzym[...]n i przeszkód zezwol[enie] na przejazd do [...]u.

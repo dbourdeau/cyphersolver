@@ -1,0 +1,248 @@
+{
+ "schema_version": 1,
+ "target": "panchaud1794",
+ "title": "Panchaud and Braggiotti to the griffier Fagel, Constantinople, 26 March and 10 May 1794: two coded passages (contributed)",
+ "documents": [
+  {
+   "id": "panchaud1794-A",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.02.20 inv. 833, scan 0010",
+   "date": "26 March 1794",
+   "year": 1794,
+   "country": "Netherlands",
+   "route": "Panchaud and Braggiotti, Constantinople -> Fagel, The Hague",
+   "places": {
+    "from": "Constantinople",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text; the letters as received were not looked for."
+   },
+   "length": {
+    "tokens": 101,
+    "distinct": 98,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "The archive's scans, typed by the contributor's AI model",
+    "image_quality": "good",
+    "notes": "All groups compared with the scans in the maintainers' review: no difference. Counts include nulls and padding."
+   }
+  },
+  {
+   "id": "panchaud1794-B",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.02.20 inv. 833, scan 0011",
+   "date": "10 May 1794",
+   "year": 1794,
+   "country": "Netherlands",
+   "route": "Panchaud and Braggiotti, Constantinople -> Fagel, The Hague",
+   "places": {
+    "from": "Constantinople",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text; the letters as received were not looked for."
+   },
+   "length": {
+    "tokens": 116,
+    "distinct": 110,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "The archive's scans, typed by the contributor's AI model",
+    "image_quality": "good",
+    "notes": "All groups compared with the scans in the maintainers' review: no difference. Counts include nulls and padding."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Codebook of about 3,945 numbers for words, syllables and letters, with several numbers for common entries, blank entries as nulls and marks for the beginning and end of the message (Kroll's codebook, NA 1.02.20 inv. 785).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 190,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "phrases",
+    "syllables"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "dedem1788",
+  "notes": "distinct_symbols counts the groups used in the two passages."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor or in the maintainers' searches; Nanninga's volumes for 1765-1826 and DECODE were not searched by the maintainers.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Team CIARA directed the work and sent it. No person is recorded as having compared the text with the images.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 and Claude Opus 5.5 (Claude Code), for Team CIARA",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "217 groups typed from scans 0010 and 0011 by the contributor's AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Codebook inv. 785 found by a count test, then every group looked up on its scans. Control: the entries one row lower gave no sentences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers: all 217 groups compared with the scans (no difference); all 190 codes looked up on the scans of inv. 785: 189 agree, 1009 corrected to goede; the g rule of the Nota gives opvolging.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The legation's own codebook survives (NA 1.02.20 inv. 785) and was already in use here for dedem1788.",
+  "key_evidence": "Every value is written in the codebook; the entries one row lower give no sentences.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.979,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 93 of 95 words (A 37 of 37, B 56 of 58)",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "No key was fitted to the text; every value is written in the codebook."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "teamciara",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Team CIARA with Claude Code: finding, transcription, key look-up, reading and translation (issue #3501)"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "source": "https://www.nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/785",
+    "note": "Kroll's codebook of the legation"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "39202 (B)",
+    "blocker": "no-key-material",
+    "detail": "The codebook has no such group; 3902, dit Ministerie, is the likely intention."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "panchaud1794-A",
+    "label": "A: letter of 26 March 1794, inv. 833 scan 0010",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 37,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "The rebels in Bulgaria are said to be led by descendants of the khans of the Crimea, who claim a right to the succession.",
+    "note": "Words are counted as the reading divides them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3501 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "One complete Dutch sentence; 37 of 37 words from the codebook. 'opvolging' by the codebook's own rule for nouns. 'der de Krim' left as written."
+    }
+   },
+   {
+    "doc": "panchaud1794-B",
+    "label": "B: letter of 10 May 1794, inv. 833 scan 0011",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.966,
+    "cipher_words": 58,
+    "holes": 2,
+    "floor_used": false,
+    "summary": "The Ottoman ministry seems to trust France and Sweden most; Sweden's part at Constantinople is a strange one.",
+    "note": "Without the blotted 1408 (goed) it is 55 of 58 words, 94.8%.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3501 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Connected Dutch; 56 of 58 words. 'Dit Ministerie' is a hole (39202 written, no such code). 'goed' rests on a blotted digit (1408). 'wonderlijk rol' left as written."
+    }
+   }
+  ]
+ }
+}

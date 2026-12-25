@@ -1,6 +1,6 @@
 # Catalogue #2565 (`pentz1630`): Christian von Pentz to King Christian IV (14/24 February, no year on leaf; 1644 inferred)
 
-Status: read in part
+Status: read in part (102 of 111 cipher words, 91.9%, since the blind re-reading of 23 Dec 2026, last section; 99 of 110 before it, and the counts and checker outputs in the sections below are those of 14 Dec)
 
 See also: the same letter was transcribed and read independently in `targets/pentz1636/astra_glueckstadt1644/` (PR #2391, Dan Stinga). This folder is the second transcription and reading; the token-by-token comparison (26 differing positions) is in the Diff table below. One key, one letter: the two folders are kept apart because the frozen protocol and hashes of this one are path-bound.
 
@@ -142,13 +142,15 @@ Sequence-aligned (within-line Needleman-Wunsch) comparison of our independent Pa
 - `28`/`18` (`p1_L06` #4, #10, #15; `p1_L09` #4; `p1_L10` #12; `p1_L12` #11; `p2_L05` #12; `p2_L16` #4; `p2_L20` #1) - read: `18` (`o`); checked: image (`52788770`, `52788771`), decode, transcription (`targets/pentz1636/CORRECTION_2026-11-14_figure28.md`); hooked `1` without base stroke confirmed.
 - `26`/`28` (`p1_L11` #2) - read: `28` (`z`, `holtz`); checked: image (`52788770`), decode; closed oval `8` confirmed under Vienna Table 1.
 - `25`/`15` (`p2_L05` #6) and `33`/`37` (`p2_L07` #6) - read: `15` (`l`, `uorlange`) and `37` (`a`, `nac[h]`); checked: image (`52788771`), decode; hooked `1` + open `5` and crossed `7` confirmed.
-- `23`/`33`, `32`/`37`, `25`/`15` (`p2_L12` #7, #11, #12) - read: `33` (`e`), `37` (`a`), `15` (`l`, `generalmaior`); checked: image (`52788771`), decode.
+- `23`/`33`, `32`/`37`, `25`/`15` (`p2_L12` #7, #11, #12) - read: `33` (`e`), `37` (`a`), `15` (`l`, `generalmaior`); checked: image (`52788771`), decode; on 23 Dec 2026 both blind copies have `25` at #12 and the person `15`: unchanged by the rule.
 - `14`/`17` (`p2_L20` #10) and `29`/`23` (`p2_L21` #4) - read: `17` (`n`) and `23` (`t`, `fin a la morte`); checked: image (`52788771`), decode.
+
+- 22 signs contested on 23 Dec 2026 - read: see `review/blind2/changes.tsv`, one row per sign with both copies, the person's answer and the value kept; checked: image (two blind copies; eleven signs also by a person), decode.
 
 ## Remaining gaps
 
-- Localized degraded spans on `p1_L02` #13 (`s`), `p1_L15` (`wocogst`), `p1_L16`-`p1_L17` (`ceztasume` and `eiarhtion` flanking `zur`, 4 holes), `p1_L20` (`ziur`), and `p2_L14` (`tzspeea`) - blocker: illegible; severe bleed-through and ink fading on black-and-white microfilm (color re-imaging at Rigsarkivet required).
-- Three marked scribal/ductus slips (`[z]ufur` on `p1_L20` #7, `nac[h]` on `p2_L07` #8, `[c]riado` on `p2_L20` #2) counted as holes - blocker: illegible; single-letter slips cannot be confirmed without a second archival copy or color re-imaging.
+- `p1_L02` #13 (`s`), `p1_L20` (`inf[o]r` and `xirr`, where "informirt" is possible) and `p2_L14` (`ezspeea`) - blocker: illegible; bleed-through, blots and the fold on black-and-white microfilm (color re-imaging at Rigsarkivet required).
+- Five words with one sign that does not give the word: `[e]in` (`p1_L09`, `35`), `repar[a]tion` (`p1_L17`, #9 blotted), `s[e]ine` (`p2_L02`, `23`), `n[a]c[h]` (`p2_L07`, two signs), `mic[h]` (`p2_L12`, `31`) - blocker: illegible; counted as holes, slips of the writer or damage on the film.
 
 ## Escalation
 
@@ -157,4 +159,35 @@ Sequence-aligned (within-line Needleman-Wunsch) comparison of our independent Pa
 - [x] known-keys: Reconciled with Vienna Table 1 (`targets/pentz1636/key.tsv` and `targets/pentz1636/CORRECTION_2026-11-14_figure28.md`: `18=o`, `28=z`, unlocking `hertzen`, `zu`, and `zur`, the last inside the unread run of `p1_L16`-`p1_L17`).
 - [x] print: Prior art documented and credited (Malcolm McBratney `targets/pentz1636`, Brice Dudout Issue `#540`, Mark Vladimir Prizmic Zenodo `10.5281/zenodo.24212497`).
 - [x] key-rebuild: All 24 Vienna Table 1 letter slots and 9 barred 3-digit opening nulls verified (`33` entries in `key.tsv`, `0` open codes).
-- [x] retry: Dual-side geometric bleed-through subtraction and 52 ink-verified paleographic revisions (`post_holdout_revisions.tsv`) applied and re-validated (`docs/_validate.py` `-2.662`, `verdict: pass`; `docs/_replay.py` `99/110` = `90.0%` exact words, `498/542` = `91.9%` exact units).
+- [x] retry: Dual-side geometric bleed-through subtraction and 52 ink-verified paleographic revisions (`post_holdout_revisions.tsv`) applied and re-validated (`docs/_validate.py` `-2.662`, `verdict: pass`; repeated on 23 Dec 2026 on the corrected text: `-2.692`, `verdict: pass`; `docs/_replay.py` `99/110` = `90.0%` exact words, `498/542` = `91.9%` exact units).
+
+## Blind re-reading of 23 Dec 2026
+
+By an AI agent (Anthropic model) for Brice Dudout, who read eleven contested signs himself.
+
+- **Method.** Twenty lines (twelve recto, eight verso) holding the 26 differences with PR #2391 were cut from `52788770` and `52788771`, enlarged,
+  shuffled under neutral names and copied whole by two new model readers. They were told neither the document, the language, the key, the
+  reading nor which signs were in doubt, and did not see each other. The rule was hashed before the strips were made: a value both copies
+  give is kept, even against this folder; when they differ and one agrees with this folder nothing changes; a word is read only if the
+  unchanged key gives it whole; read words can become holes.
+- **Control.** On the 231 signs not under review each copy agrees with `transcription.txt` on 223 (96.5%; bar 95%).
+- **Picture sheet.** For eleven signs Brice Dudout then chose, among example signs from the same hand, the one that matches, without seeing the
+  wanted reading. His four counted control signs were all right. When the copies differ, his answer decides if it equals one of them; when
+  they agree, his answer confirms them, or restores this folder's value if he gives that.
+- **Result: 99 of 110 to 102 of 111 (91.9%), 9 holes.** The total rises by one because `wocogst` becomes two words.
+  - Gained (6): `so`, `hogst`, `certa`, `sume`, `zu`, `criado`. The sentence reads "so hogst notig certa sume zu repar[a]tion der uestung"
+    (a certain sum is most needed for the repair of the fortress).
+  - Lost (3), both copies and the person agreeing against this folder: `ein` (`35`, "cin"), `seine` (`23`, "stine"), `mich` (`31`, "micg").
+  - Kept against both copies, by the person's answer: `alhie` and `generalmaior` (`15`, copies `25`).
+  - Changed without gain: `nu keine` to `nur eine` and `mir` to `nur`, which change the sense (one reply received, not none; only three
+    thousand arrived), and `isst` to `ist` (both copies see the second `22` struck out).
+  - Not read: in `repar[a]tion` the person confirms `19` = p, but found #9 illegible, so the word stays a hole.
+- **Agreement with PR #2391.** Dan Stinga's independent transcription already had the values now kept at
+  Diff #01 to #03, #05, #07 to #10, #13, #21 to #23 and #26 of the table above. The credit for those readings is his.
+- **Limits.** The two copies come from the same model, so they are not fully independent. The agent that applied the rule knew the reading; it
+  judged no image. At `p1_L20` #10 three values stand (`24`, `18`, `28`) and at #15 the second digit is lost in the fold: the file keeps
+  its old value at both places, inside holes.
+- **Null.** The barred group `280` of `p1_L02` is `220` in both copies; its row in `key.tsv` and `SIGN-MAP.tsv` follows the sign.
+- **Checks.** `docs/_replay.py pentz1630 --check`: 111 words, exact 102, marked 6, unread 3, unmarked 0; units 541, exact 521 (96.3%).
+  `validation.tsv` follows the new signs, but `docs/_validate.py` was not run again: the score in `profile.json` is that of 14 Dec.
+- **Files.** `review/blind2/changes.tsv`, `copy_a.txt`, `copy_b.txt`. The frozen `v1` files and `post_holdout_revisions.tsv` are untouched.

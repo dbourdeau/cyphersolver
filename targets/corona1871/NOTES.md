@@ -1,0 +1,97 @@
+# General Ramón Corona to Minister of War, Guadalajara, December 1871 – January 1872 (catalogue 11475)
+
+Status: read in part (strictly exact unbracketed cipher words: **28 of 48 = 58.3%** across T1, T2, and T3 — T1: 12/22 = 54.5% [13/22 = 59.1% counting 19th-century *ausiliar* on p. 32 as exact], T2: 5/8 = 62.5%, T3: 11/18 = 61.1%; 35/48 = 72.9% letter-cipher words understood with single-letter/orthographic corrections bracketed, while 12 tokens are 7 open nomenclator codewords `62, 80, 142, 143, 173, 184, 193` and 1 opening fragment `[eo]` in T3 is unread; blind holdout on T3 **VALIDATED** at `z = 6.8`, `0/200` controls).
+
+## 1. Source documents
+
+Three part-cipher telegrams sent by General Ramón Corona (commander of the 4th Division in Guadalajara during the Plan de La Noria rebellion) to the Minister of War (Ignacio Mejía, as the catalogue entry names the addressee). Corona held the west for President Juárez against Porfirio Díaz's revolt:
+
+- **T1 (`AHSEDENA exp. XI/481.4/10846`, ff. 21–22, PDF pp. 31–32):** Two-page pencil draft/copy, No. 2, Dec 1871 / Jan 1872. 12 cipher runs (89 numeric groups; **22 cipher words**: 12 strictly exact unbracketed [13 counting 19th-century *ausiliar* on p. 32], 1 slip *a[ux]iliar* on p. 31, 1 phonetic *au[x]iliar* on p. 32, and 8 open nomenclator codeword occurrences).
+- **T2 (`AHSEDENA exp. XI/481.4/10846`, f. 26, PDF p. 36):** Official telegraph copy, remitted from Guadalajara 28 December 1871, received in Mexico at 5:35 PM. 8 cipher runs (51 numeric groups + written `"y"` in `28 - y - 10 - 7 - 41 - 2 - 36`; **8 cipher words**: 5 strictly exact [*rifles, adarmes, templar, soldar, disparar*] and 3 with slips [*m[ue][ll]es*, *c[o]bre*, *sa[l]ta*], with the overwritten sign after `"S."` in `S. - 8 - 36` likely a clear `"E"` for *se*). Marked **`read in part`** because three of the eight cipher words contain a slip.
+- **T3 (`AHSEDENA exp. XI/481.4/9288`, f. 18, PDF p. 22):** Official telegraph copy, remitted 31 January 1872, received in Mexico at 5:00 PM. 2 cipher runs (76 numeric groups; **18 cipher words**: 11 strictly exact [*me, dicen, hoy, entran, aquí, dispersos, Ochoa, a, Guerra, sufrió, mucha*], 2 with single-letter slips [*contrama[r]cha*, *dispersi[ó]n*], 4 open nomenclator codeword occurrences, and 1 unread opening fragment `12 9` = `[eo]`). **Held out completely blind until `verification/RESULT_v1.json` was recorded.**
+
+Measured on `ciphertext.txt`: 216 numeric groups across 22 runs (T1: 89, T2: 51, T3: 76; recounted 23 Dec 2026), 41 distinct codes (34 letter codes in `1..41` + 7 nomenclator codes `62, 80, 142, 143, 173, 184, 193`).
+
+### Cipher-word count by telegram
+
+| Telegram | Exact (unbracketed) | Corrected slips (bracketed) | Open nomenclator / unread | Total cipher words | Exact share |
+|---|---:|---:|---:|---:|---:|
+| T1 (`10846`, pp. 31–32) | 12 (13 incl. *ausiliar*) | 2 (*a[ux]iliar*, *au[x]iliar*) | 8 (`80`×2, `142`, `143`×2, `173`, `184`, `193`) | 22 | 54.5% (59.1%) |
+| T2 (`10846`, p. 36) | 5 (*rifles, adarmes, templar, soldar, disparar*) | 3 (*m[ue][ll]es*, *c[o]bre*, *sa[l]ta*) | 0 (overwritten `S. [E/8]` = *se* likely clear) | 8 | 62.5% |
+| T3 (`9288`, p. 22) | 11 | 2 (*contrama[r]cha*, *dispersi[ó]n*) | 5 (`62`, `80`, `184`×2, unread `[eo]`) | 18 | 61.1% |
+| **Total** | **28 (29 incl. *ausiliar*)** | **7** | **13** | **48** | **58.3% (60.4%)** |
+
+## 2. Key structure (mod-5 vowels + alphabetical consonants + nomenclator)
+
+Corona's 1871–1872 cipher combines a clean alphabetical numeric letter table (`1..41`) with higher-numbered nomenclator codewords (`62..193`):
+
+- **Vowels (`1..15`, exact `mod 5` arithmetic progression):**
+  - `a = 1, 6, 11` (+5)
+  - `e = 2, 7, 12` (+5)
+  - `i = 3, 8, 13` (+5)
+  - `o = 4, 9, 14` (+5)
+  - `u = 5, 10, 15` (+5)
+- **Consonants (`16..41`, strictly alphabetical Spanish order including digraph `18=ch`):**
+  - `16=b, 17=c, 18=ch, 19=d, 20=f, 21=g, 22=h, [23=j, 24=l?], 25=l, [26=ll?], 27/28=m, 29/30=n, [31=ñ], 32=p, 33=q, 34/35=r, 36=s, 37=t, [38=v, 39=x, 40=z?], 41=y` (used in T3 *hoy* and yeísta T2 *myueyes* = *muelles*).
+- **Open nomenclator codewords (7 codes, 12 tokens total across T1 and T3 — left unmapped in `key.tsv`):**
+  - `62` (1x, T3: *dispersos [62] Ochoa* — likely a conjunction/preposition/title such as *de* or *y* or *Gral.*)
+  - `80` (3x, T1: *puedo auxiliar a [80]* 2x; T3: *me dicen hoy [80]* — key locality or commander in the La Noria theater)
+  - `142` (1x, T1: *cuerpos tres y once de [142]* — military arm, likely *caballería* or *infantería*)
+  - `143` (2x, T1: *con seiscientos [143]*, *con mil [143]* — unit count noun, likely *hombres* / *infantes* / *soldados*)
+  - `173` (1x, T1: *fortificar [173]* — strategic town/city)
+  - `184` (3x, T1: *elementos de [184] y [193]*; T3: *De [184] me dicen hoy*, *Ochoa contramarcha a [184]* — major town/state, e.g. Zacatecas or Durango)
+  - `193` (1x, T1: *elementos de [184] y [193]* — second town/state paired with `184`)
+
+## 3. Strictly blind holdout validation (`verification/RESULT_v1.json`)
+
+Before decoding any letter of T3 (`9288/p-22`, 31 January 1872), we built `verification/key_v1.tsv` (31 codes) strictly from T1 and T2 (`10846/p-31, p-32, p-36`), transcribed T3 via an independent blind AI vision pass (`verification/holdout_v1.txt`, 76 tokens), and froze `MANIFEST_v1.sha256` (commit `cf6e09dac40`, pushed to `fork/corona1871` before measurement).
+
+Single run of `tools/holdout/measure.py` (`metric = lex`, `lexicon_es_v1.txt`, 200 shuffled-key controls, seed `18720131`; `verification/RESULT_v1.json` kept untouched):
+
+- **Score:** **`0.5972`** (`coverage = 89.47%`, 68/76 tokens covered by the 31 training codes)
+- **Shuffled controls (200):** `best = 0.3380`, `p95 = 0.2368`, `mean = 0.1155`, `sd = 0.0709`, `at_or_above_real = 0/200` (`p_empirical = 0.005`, **`z = 6.8`**)
+- **Criterion:** `threshold = 0.50`, `margin = 0.25`, `bar = 0.588`
+- **Verdict:** **`VALIDATED`**
+- **Sensitivity note:** The test has 76 groups and passes by `0.009` (`0.5972` vs bar `0.588`), and with 30 other random seeds the maintainer review obtained a pass in `17` of `30` runs.
+
+Unblinding T3 then immediately confirmed three previously unattested alphabetical consonants right in their predicted slots (`21=g` in *Guerra*, `22=h` in *hoy*, `33=q` in *aquí*) plus `5=u` in *mucha*.
+
+## 4. Historical context and clerk slips
+
+T1 and T3 concern General Ramón Corona's operations against the Plan de La Noria rebels under General Donato Guerra and Ochoa in western/northern Mexico (December 1871 – January 1872), while T2 reports repairing fifteen-adarme rifles in Guadalajara (*templar las m[ue][ll]es y soldar con c[o]bre la boquilla*).
+
+Receiving/draft slips documented verbatim in the decryptions and bracketed in the readings:
+- **T1 R01 (`p. 31`):** `11 12 36 8 25 3 1 34 6` decodes `aesiliara` (`12=e` slip for `10=u` plus `s` for `x` in *a[ux]iliar a*; T1 R08 on `p. 32` writes `10=u` correctly: `ausiliara` = *au[x]iliar a*).
+- **T2 R04 (`p. 36`):** The sheet literally writes `28 - y - 10 - 7 - 41 - 2 - 36` (`myueyes`), containing an intrusive clear `"y"` after `28` (`m`) plus yeísta `41=y` for *ll* in *m[ue][ll]es*.
+- **T2 R06 (`p. 36`):** `17 8 16 34 12` decodes `cibre` (`8=i` slip for `9=o` in *c[o]bre*).
+- **T2 R08 (`p. 36`):** `S. - 8 - 36 11 15 37 6` — the sign after `"S."` is heavily overwritten and may be a clear capital `"E"` (*se*) rather than digit `8` (`i`), followed by `sauta` (`15=u` slip for `25=l` in *sa[l]ta*).
+- **T3 R02 (`p. 22`):** `en 12 9 7 29 37 35 1 30` decodes `en eoentran` (`12 9` = `eo`, unread 2-token opening before *entran aquí dispersos*), `contramacha` omits `r` in *contrama[r]cha*, and final `3 13 30` decodes `dispersiin` (`13=i` slip for `14=o` in *dispersi[ó]n*).
+
+## Transcription doubts
+
+All visual transcription and zoom adjudication of `10846/p-31, 32, 36` and `9288/p-22` was performed by AI vision sessions only (no independent human eye-check). On T3 (`9288/p-22`), a separate blind AI vision pass produced `verification/holdout_v1.txt` before decoding; post-measurement zoom adjudication corrected one digit (`L6 39 -> 35` in *sufrió*).
+
+- `28 - y - 10 - 7 - 41 - 2 - 36` (`10846/p-36`, lines 4–5) - read: `28 y 10 7 41 2 36` (`myueyes` for *m[ue][ll]es*); checked: image (`p36_zoom.jpg`), decode, transcription; the sheet clearly writes a clear `"y"` between `28 -` and `- 10`, now restored in `T2_transcription.txt`.
+- `S. - 8 - 36` (`10846/p-36`, line 7) - read: `S.` followed by an overwritten character (either clear capital `"E"` giving *se*, or digit `8`) then `36 11 15 37 6` (`sauta` for *sa[l]ta*); checked: image (`p36_zoom.jpg`), decode, transcription; `8` is retained in `ciphertext.txt` to preserve the 51-group count while the overwritten `"E"` reading (*se*) is noted explicitly.
+- `8` (`10846/p-31`, line 2, between `17` and `7` in *seiscientos*) - read: 8; checked: image, decode, transcription; overwritten/retouched pencil digit between `17` and `7` matching `8=i` in `seiscientos`.
+- `35` (`9288/p-22`, line 6, token 2, in *sufrió*) - read: 35; checked: image, decode, transcription; blind Pass A read `39`, zoom crop confirms `35` matching the scribe's `35` later on the same line (`dispersión`).
+- `12 9` (`9288/p-22`, line 2, after clear `en`) - read: 12 9; checked: image, decode, transcription; ink clearly reads `12-9.` (`eo` before `entran`), left bracketed `[?]` in `T3_reading.md`.
+- `13` (`9288/p-22`, line 7, token 2, in *dispersión*) - read: 13; checked: image, decode, transcription; ink clearly reads `13.` (telegraph slip for `14=o`).
+
+## Remaining gaps
+
+- Seven nomenclator codewords (`62, 80, 142, 143, 173, 184, 193`, 12 tokens total across T1 and T3) - blocker: no-key-material; no codebook or parallel translated dispatch in this key was found in `exp. 10846` or `exp. 9288`. Other SEDENA files of 1871-72 were not searched for this key.
+- Opening two-token fragment `12 9` (`eo`) after `en` in T3 (`9288/p-22`, line 2) - blocker: no-key-material; crisp digits decode `eo` before *entran aquí dispersos*, indicating a transmission slip or truncation unrecoverable without the sending draft.
+- Unattested rare letters of the 1..41 table (`j, ll, ñ, v, x, z`) - blocker: no-key-material; absent from T1–T3.
+
+## Escalation
+
+- [x] siblings: inspected all 39 pages of `exp. 10846` and `exp. 9288` pp. 20–22; earlier Corona telegrams (`10846/p-16, 17` of Jan 1871) use a different numeric key. Also tested Corona's key on **D. Corella's telegram of 5 January 1872 from Potosí (`exp. 10846`, pp. 25–26)**: it uses a **different key** (Corella's letter codes lie strictly in `1..29`, with zero occurrences of `30..41` where Corona's high-frequency `r=34/35, s=36, t=37, y=41` sit, and applying `key.tsv` to Corella's opening `22-27-9-8-28-11-2-27` / `20-2-25-23-1-14-27-25-1-14-2` yields gibberish `hmoimaem` / `fel[23]aomlaoe`).
+- [x] clear-pages: all 39 pages of `exp. 10846` were inspected; no clear copy or decipherment of the three telegrams was found there or on `exp. 9288` pp. 20-22
+- [x] known-keys: three other keys of 1871-72 from the same files are different. Corella's (`targets/corella1872`, consonants backwards on 1-29) gives no words on T1 or T3 (tried 23 Dec 2026), and of Corona's seven codewords only 62 occurs in that telegram; the key proposed for García and Donato Guerra (`targets/garciaguerra1871`) has 7 numbers in common and 1 equal value; Corona's own telegrams of January 1871 use another key
+- [x] print: Roberto Narváez, *Historia Mexicana* 65/2 (2015), reads other telegrams of `exp. 9288` (vetting of 21 Dec 2026); one web search of 23 Dec 2026 for Corona's telegrams of December 1871 and January 1872 found none of them. No edition was gone through page by page
+- [x] key-rebuild: the letter table is complete but for rare letters. The codewords cannot be fixed from context: `142` and `143` stand next to each other and mean an arm and its men, but *infantería / infantes* and *caballería / caballos* fit equally well; `80`, `173`, `184` and `193` are places or persons met one to three times
+- [x] retry: the slips and the fragment `12 9` were checked on zoomed crops and the readings regraded word by word on 23 Dec 2026; `12 9` stays unread
+- [x] solver: constrained Spanish lexical matching on T1+T2 recovered the complete mod-5 vowel + alphabetical consonant system (`1..41`).
+- [x] blind-holdout: froze `key_v1.tsv` (31 codes from T1+T2) and blind Pass A `holdout_v1.txt` (T3, 76 tokens) in `MANIFEST_v1.sha256` (`cf6e09dac40`) and measured once (`200b3206c98`): `lex = 0.5972` vs 200 controls (`best = 0.3380`, `z = 6.8`, `0/200`, margin `+0.009`, passing in `17/30` other random seeds) -> **`VALIDATED`**.
+- [x] image-check: verified zoomed crops of `10846/p-31`, `10846/p-36`, `10846/p-25–26`, and `9288/p-22` (AI vision only).

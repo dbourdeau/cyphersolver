@@ -1,0 +1,170 @@
+# normann1801ligny: Normann to the Duke of Württemberg, Ligny, 28 October 1801: a second Württemberg table, rebuilt from the cipher and its clear copy
+
+Status: read, already known in clear. The dispatch (HStA Stuttgart, A 16 a Bü 710, views 1-3) is followed in the same file by a clear copy of its ciphered passages ("ad No. 1", views 4-5). What is new here is the key: 201 values rebuilt from the pair, 518 now with the dispatches of November 1801. It is not the table that reads the same envoy's reports of January 1801 (`targets/normann1801`).
+
+Contributed by Brice Dudout, with Claude Opus 5.6 agents, 24 Dec 2026. No human palaeographer checked the copies.
+
+## Document
+
+Hauptstaatsarchiv Stuttgart, A 16 a (Gesandtschaftsberichte) Bü 710, record 13119630, views 1-5. Geheimer Rat von Normann, on his way to Paris, Ligny, 28 Oct 1801, five in the evening. German with ciphered German and French. 633 cipher groups, 204 different. No image is reproduced here.
+
+The cipher was copied once, from the screen of the archive's viewer, by one AI agent who had the clear in view. The clear was copied twice, see below. Doubtful signs are marked in `frozen/source_transcription.txt` (notes in French).
+
+## Is it the table of January 1801? No
+
+The table of `normann1801` (Bü 402), with the scorer of that folder unchanged: 7 of 103 decoded words are in the clear copy (6.8 %); the best of 200 shuffled tables gives 10.4 %. None of the 99 numbers that are letters here has the same letter there, and none of the 47 code words the same word. It is not Abel's table either (`abel1797`: numbers 1-99 are letters there and all numbers from 100 up are nulls).
+
+So Normann changed tables between January and October 1801.
+
+## The key as rebuilt from No 1
+
+This section describes the table of 201 entries, now `november1801/frozen/key_9307f2ae.tsv`. The completed table is described below.
+
+`key.tsv`: code, kind, value, grade, evidence.
+
+| | sure | probable | one occurrence | open |
+|---|---|---|---|---|
+| numbers that are letters | 81 | | 15 | 3 |
+| numbers that are nulls | 19 | | 25 | 2 |
+| code words | 22 | 25 | | |
+| three-letter nulls | 2 | 7 | | |
+
+- Numbers up to 207: one letter each, with many homophones (ten or more for e), or nothing. "Sure" for numbers means at least two occurrences agreeing and at least 80 % of all occurrences. A null seen once is only the best alignment. In No 1, 146 different numbers occur, 41 of them once; 61 between 1 and 207 do not occur, and 77 was left without a value.
+- Codes of one to three letters: words. "Sure" means that the place of the code between known words isolates its meaning; "probable" that the meaning was shared out inside a group of codes.
+- Three-letter codes beginning with b or c, and `qla`: nulls.
+
+**A check that was not planned.** The first 19 code words were placed by position alone. 17 of them are in German alphabetical order: ga Betref, io Churfürst, lr der, mu ein, sp Gouvernement, tg halten, ub hierauf, vf in, vi Indemnisation; and afw Reise, agt Russisch, aiv sein, aoi ungewiß, avp werden, axd wollen, axi Würde, ayf zu kommen. The two others broke the order: `wk`, first taken as *antwort*, is now *Kalitscheff* (*antwort* is `ch`), and `ro`, first taken as *mein*, is left open. The rest of the list was then filled with the help of that order, so its agreement is not a further proof. The two-letter codes run from A to K, the three-letter ones from M to Z.
+
+## Test of the number table
+
+Rule written and hashed before any program was run (`frozen/PROTOCOL.md`). 21 groups had been matched by eye before that, all in the training part. Segments (stretch of cipher, stretch of clear) were cut by hand and hashed before the alignment.
+
+- Training: view 1 and the left page of view 2. Held out: the rest, 244 numbers.
+- The table rebuilt from the training part knows 211 of the 244 and gives a letter for 194. 174 of these fall on the same letter of the clear copy: **89.7 %**. Best of 200 permuted tables: 39.4 % (mean 31.5 %). Required: 85 % and 30 points. **Pass.**
+- Limits: the held-out part was not blind for the copyist, who had the clear in view, nor for the cutting of the segments.
+
+After the test the table was completed with all segments (`complete.py`): each segment is aligned with the counts of the others. A first run with letter frequencies as prior turned rare letters into nulls; a uniform prior replaced it. Four values were then set by hand (189, 106, 102, 55), and four nulls (7, 81, 83, 125) by position. With the agreed clear the program finds 189 = u and 106 = q by itself. None of this changes the measure.
+
+## Second copy of the clear
+
+A second agent copied the clear (views 4-5) from the images without seeing the first copy, the cipher or the key (`second_copy/clear_copy2.txt`). `compare_clear.py` finds 346 words in each copy, 6 differences of words or letters and 23 of case, accent or punctuation only. The first agent then looked at the six on the image: the second copy is right in all of them.
+
+| first copy | second copy, kept |
+|---|---|
+| liées | liés |
+| moi | mois |
+| Churfürstliche | Churfürstl.de (abbreviation, last letters doubtful) |
+| nachmahl | mehrmahl |
+| [chur?]fürstlichen[?] | geistlichen |
+| hinzu | hierzu |
+
+- *geistlichen* had been read from the cipher (173 109 149 82 151 185 73 82 174 102 157 144) before the second copy was made, which bears it out. The cipher then has `io`, *Churfürst*; the clear copy has *Würde*. Kalichev asked about the ecclesiastical electors or their dignity.
+- With the agreed text (`second_copy/clear_agreed.txt`, `segments_agreed.tsv`) both tests were replayed; the hashed files are unchanged. Test A: again 7 of 103. Test B: 181 of 189 (95.8 %), best control 39.9 %. This is a replay, not a new measure. The rise comes from one word of the training part, which moves the alignment to another optimum; correcting the held-out part alone leaves 89.7 %. **The figure to quote stays 89.7 %** (`second_copy/replay.txt`).
+- In the key, 39 and 46 are now open: one of them is the m of *semblans*, and 39 may be s if the sheet has *mois*.
+
+## November 1801: the same key opens dispatches 3, 4, 5 and 11 (folder `november1801`)
+
+Four more dispatches of Bü 710, all from Paris: No 3 (2 Nov, views 7-8), No 4 (4 Nov, views 11-12), No 5 (6 Nov, views 14-16) and No 11 (16 Nov, views 51-53). 3603 cipher groups were copied by one agent who had neither key nor clear. The clears of the time for No 4, No 5 (its first page) and No 11 (complete) were copied by another agent told to use neither the cipher nor the key; the ciphered page stands beside the clear on some views. All copies were hashed before the key was applied. The text is known in clear. No 3 has its clear too (views 9 right, 10 and 11 left); an earlier version of these notes said it had none. It was copied after the key was completed and serves as a test, below.
+
+**Reading test** (`november1801/frozen/PROTOCOL2.md`, hashed first). The key of commit 9307f2ae, unchanged; letters scored as German or French, against 2000 shuffled keys. Required: above all controls and z of 4 or more.
+
+| dispatch | letter score | best control | lowest z | announced verdict |
+|---|---|---|---|---|
+| No 3 | -2.21 | -3.09 | 4.1 | pass |
+| No 4 | -2.29 | -3.04 | 3.0 | **fail** |
+| No 5 | -2.18 | -3.30 | 3.7 | **fail** |
+| No 11 | -2.29 | -3.24 | 4.3 | pass |
+
+No 4 and No 5 miss the z threshold although no control comes near them; the runs between codes are short and the controls scatter widely. The verdicts are left as announced. The clears settle the question:
+
+**Same key against the clears copied blind.** Letters that agree in order with the clear, among the letters the key gives:
+
+| dispatch | agree | best of 1000 shuffled keys |
+|---|---|---|
+| No 4 | 101 of 113 (89.4 %) | 41.6 % |
+| No 5 | 191 of 204 (93.6 %) | 36.8 % |
+| No 11 | 317 of 340 (93.2 %) | 33.2 % |
+| together | **609 of 657 (92.7 %)** | 33.3 % |
+
+Limits: this measure was announced in an addendum, after the decoded text and the clears had been seen, and the segments were cut knowing both. 34 of the 155 runs of numbers have no sure counterpart in the clear and are left out (99 of 1124 numbers). The key itself was fixed before.
+
+**The key completed a first time.** This section describes the table of 370 entries, `november1801/no3_test/key_a6ad0401.tsv`; the earlier one is `november1801/frozen/key_9307f2ae.tsv`. The present `key.tsv` is described under Nos 6 and 7.
+
+- Numbers: 191 of the 207 have a value: 126 letters (108 sure, 7 seen once, 11 open) and 65 nulls. `complete_key.py` gives each number the one value that agrees best over all segments of the four dispatches with a clear (1179 of 1235 letters covered; this is a fit, not a test). Five values of No 1 change: 200 z (was s), 119 s, 112 g, 147 c and 45 t (were nulls). 112, 119, 147 and 200 stay open.
+- Learned on the first half of the new segments, 37 new values were tried on the second half: 63 of 73 occurrences agree.
+- Code words: 132, of which 85 new. `ayf` is *zu*, not *zu kommen*, and `vd` is *im*, not *in* (No 1 *im Tractat*, where the clear has *in dem*; No 11 *im Krieg*). They were placed from the clears, with the alphabetical order in view, so that order is no independent proof. The two-letter codes now run from *als* to *mein*, the three-letter ones from *mir* to *zur*.
+- Three-letter codes in ba., ca. and ql.: nulls, very frequent in No 5 and No 11.
+- With it 3123 of the 3603 groups have a value (86.7 %): No 3 388 of 492, No 4 603 of 701, No 5 1251 of 1401, No 11 881 of 1009.
+
+**No 3, a test kept apart** (`november1801/no3_test`). No 3 gave the key no value. Its clear, "ad No 3", was copied by a new agent who saw neither cipher nor key. The completed key was then applied unchanged, with a protocol hashed before the clear was opened (`PROTOCOL3.md`): the decoded text is placed in order along the whole clear, no cutting by hand, nothing left out.
+
+| No 3, against 1000 shuffled keys | letters from numbers | best control | letters of code words | best control |
+|---|---|---|---|---|
+| announced measure (copy of the clear stopped at view 10) | **246 of 289 (85.1 %), pass** | 52.6 % | **280 of 422 (66.4 %), fail** (70 % required) | 60.0 % |
+| same, cipher cut where that copy stops (announced) | 235 of 245 (95.9 %) | 53.9 % | 259 of 324 (79.9 %) | 62.7 % |
+| whole cipher, whole clear (added after the result) | **304 of 315 (96.5 %)** | 54.0 % | 347 of 436 (79.6 %) | 60.1 % |
+
+The first line is low because the last page of the clear (view 11 left) had not been recognised; the verdicts are left as announced. The last line also has the five ciphered lines of view 9 left, copied by the author of the measure after reading the clear. The author had read the decoded text before; key and earlier copy were not changed. The letters of the words are held down by abbreviations and other spellings in the clear (*H. v. W.* for the code *Herzog von Würtemberg*). The controls stand high because the text may skip freely along the clear.
+
+The clear also shows a slip in the copy of the cipher: the group copied `Rd` in points 3 and 4 is `zd`, *Marcoff*, not `rd`, *geheim*. The hashed copy is unchanged.
+
+The four decryptions are unedited (`november1801/decryption_nr*.txt`); the German in clear between the groups was not copied. They are filed as decoded, not read.
+
+Notes on the copies: the heading of the hashed copy of No 3 says 2 October; the sheet has "2ten 9bris", 2 November. In `read_test.py` a clear word followed by a number does not end a run; this was seen after the test and left. The scripts in `frozen` expect the lexicons `de` and `fr` of `lang/lexicons` and `rebuild.py` at the paths of the work folder.
+
+## Nos 6 and 7, and the key extended (folder `november1801/no6_no7`)
+
+No 6 (4 Nov, views 18 right to 23, about 5600 groups) reports, mostly in French, a conversation between Normann and Talleyrand. No 7 (7 Nov, views 30 right to 32 left, about 1000 groups) is in German. One agent copied both ciphers without key or clear. Another, who had seen neither, copied the parts of the clears at hand: the beginning and the end of "ad No 6" (views 24 and 30 left; 25 to 29 not at hand) and the first page of "ad No 7" (view 32 right). Both texts are already known in clear.
+
+**The key of commit a6ad0401, unchanged**, against these clears, with `no3_test/measure3.py` and 1000 shuffled keys:
+
+| part | letters from numbers | best control | letters of code words | best control |
+|---|---|---|---|---|
+| No 6, beginning | 381 of 410 (92.9 %) | 36.3 % | 28 of 28 | 58.8 % |
+| No 6, end | 113 of 122 (92.6 %) | 54.9 % | 61 of 61 | 71.4 % |
+| No 7, beginning | 108 of 113 (95.6 %) | 59.3 % | 128 of 148 (86.5 %) | 63.7 % |
+
+The script and its thresholds were fixed before (`PROTOCOL3.md`); this use of it was not announced. The ciphers were cut by eye where the clears start and stop, after the decoded text had been seen.
+
+**Second copy of the clears** (`no6_no7/second_copy`). A new agent, without access to the first copy, the ciphers or the key, copied again the clears that the new key values lean on: all of No 3, the ends of Nos 4 and 5, and the parts at hand of Nos 6 and 7. At most 42 of 1364 words differ (`differences.txt`), nearly all in spelling or endings; the ends of No 4 and No 6 agree word for word. Where the sense was at stake the image was looked at: *besten Satz* (No 3), *da Herzog* and *erkennet man des* (No 7) follow the second copy, *Louis Cobenzl* (No 5) the first. No key value changes. With the second copy the same measure gives 304 of 315 for No 3, 380 of 410 and 113 of 122 for No 6 and 108 of 113 for No 7 (`replay.txt`); this is a replay, and the figures above stand.
+
+**The text.** Read in part (0.89 of the cipher words by a strict count, see below). `reading_nr6.md` gives the whole of No 6 and `translation_nr6.md` an English translation; the unedited decryption is `decryption_nr6.txt`. No 7 is filed as decoded, not read: most of its German in clear was not copied.
+
+Strict count of No 6 (review of PR #3596): about 923 cipher words. In about 80 the reading corrects a letter that the key gives otherwise (*preuve* for *preure*, *tranquillité* for *tranquilite*), and these are not marked one by one in `reading_nr6.md`; 25 more have a group without a value or are doubtful. That leaves about 0.89. The clear on views 25 to 29 would settle most of them.
+
+**The key now** (`key.tsv`, 518 entries): 204 of the 207 numbers (131 letters, 73 nulls; 115, 183 and 196 are missing), 267 code words, 47 other nulls. `align4.py` lists the clear text left beside each group without a value; the words were then chosen by hand. This is a fit on Nos 3 to 7 and 11, not a test.
+
+- The ends of the clears of No 4 and No 5 (views 13 and 17) were copied and used.
+- New numbers: 4 and 156 are x, 113, 129 and 143 q.
+- Nineteen words come from the context of No 6 or lean on it; the evidence column says "(context)" or names the speaker.
+- Nearly all code words follow the German alphabet when the codes are sorted by length and then by letter (*Absicht, alle, allgemein ... mein, Minister*, then *Minister, mir ... zwingen, zwischen*). Six readings that broke this order were left out, so the order is no independent proof for the new words.
+- Corrected after publication (first given with 517 entries): `aef` is *Person*, in three clears (No 7 *habende Person, die Höchstdieselbe*, No 5 *alle Personen, welche ich hier*, No 6 *persön-lichen*). *Person* had been put on `afd`, one line lower in No 7; `afd` has no value now. `wv` is *kaiserlich*, from the context of No 6 (*la cour ... de*) and from its place between two codes for *Kaiser*.
+- No 6, page 2: *la cour impériale de Vienne*. The sheet has `awg`, looked at again on the image; that is *wirksam* in No 3 and makes no sense here. `avy`, *Wien* (No 5), is taken to be meant. This is a conjecture; the hashed copy and the unedited decryption keep `awg`.
+- Several codes stand for one name: Talleyrand has five, Württemberg four.
+- Three-letter codes in rs. and bb. are taken as nulls in No 6, where the French is complete without them.
+- Groups with a value now: No 3 459 of 492, No 4 652 of 701, No 5 1304 of 1401, No 6 5471 of 5642, No 7 900 of 992, No 11 909 of 1009. The five lines of No 3 on view 9 are not in this count. `decryption_nr3.txt` to `decryption_nr11.txt` were made again with this key.
+
+**Bü 707, April and May 1801: the other table.** Three ciphered pieces of Normann in Bü 707 (22 April, 28 April, 16 May; 328 groups), each followed by a clear of the time, were tried with both tables, the rule being written first (`ADDENDUM3.md`, `measure707.txt`). The table of `normann1801` (Bü 402) reads them: 141 of 144 letters from numbers (97.9 %, best control 61.8 %) and 826 of 882 letters of code words (93.7 %, best control 57.8 %); every group has a value in it. The present table does not: 57 of 79, below the best control. So Normann changed tables between 16 May and 28 October 1801. These pieces and their clears were copied once, from the screen; the copies are in `no6_no7/bu707` (`W-all.txt` cipher, `V-all.txt` clear). To run it again, from that folder: `python3 ../../no3_test/measure3.py ../../../../normann1801/key.tsv W-all.txt V-all.txt`. The `key_batz.tsv` of the addendum is that same file `targets/normann1801/key.tsv`.
+
+## Prior art
+
+Checked on 24 Dec 2026: targets, catalogue and leads of this repository, open and merged pull requests. Nothing on Bü 710; `normann1801` lists it as not opened. The search for that folder (public DECODE, web) had found no study of the Württemberg ciphers of 1801. Hölzle, *Württemberg im Zeitalter Napoleons* (1937), was not seen.
+
+## Remaining gaps
+
+- Cipher copied once, not second-read; `rd` (Marcoff or geheim), `ro`, `we`, `vd`/`vf`, `vw`/`rw`, `wf`/`wh`/`wk` may be copying slips - blocker: not-attempted
+- 3 numbers between 1 and 207 have no value (115, 183, 196) - blocker: no-key-material
+- 9, 24, 51, 53, 59, 78, 95, 106, 112, 119, 147 and 200 open; about 550 groups of the November dispatches without a value, mostly code words and class nulls - blocker: open-codes
+- November dispatches: ciphers copied once; the clears of No 11 and of the first parts of Nos 4 and 5 copied once; German in clear not copied, so no running text except for No 6 - blocker: not-attempted
+- Views 25 to 29 and 33 onwards (middle of the clear of No 6, rest of that of No 7) not seen - blocker: not-attempted
+- Other ciphered dispatches of Bü 710 (views 34 to 150) not copied; some have a clear copy (ad No. 14, 15, 16, 20, 26, 29) - blocker: not-attempted
+- E 70 a Bü 469 (cipher of the Paris legation, 1801-1811, named in `abel1797`) may hold the original table - blocker: not-attempted
+
+## Escalation
+
+- [ ] siblings: dispatches 3 to 7 and 11 copied and decoded; the others of Bü 710 not copied
+- [x] clear-pages: the clear copy of the time is the source of the key
+- [x] known-keys: the tables of `normann1801` and `abel1797` do not fit
+- [ ] print: Hölzle 1937 not seen
+- [x] key-rebuild: done here
+- [ ] retry: second copy of the clear made and compared; second copy of the cipher not made

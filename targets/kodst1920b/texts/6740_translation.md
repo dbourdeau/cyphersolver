@@ -1,0 +1,3 @@
+# Translation: NDWP Division II to Polish Military Attaché in Budapest, 11 January 1920: 4-digit Kod St I cipher telegram Ew/4 No. 1245/II on the dual structure of Horthy's Hungarian Army and a Cipher Section procurement query (CAW-WBH I.301.8.652/1 pp. 67-68, catalogue 6740)
+
+The Supreme Command has received intelligence that the Hungarian Army consists of 2 separate parts: 1) [...]thy's army, 2) the army of [...]eti. The first is reportedly governmental, whereas the second is called [...] [...] [...]. [...] Cipher [...]: quote the price of [...] leather [...] [...]. Captain Ce[...] No. [...] of [...] December [...] [...].

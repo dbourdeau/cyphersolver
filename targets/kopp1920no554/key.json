@@ -1,0 +1,40 @@
+{
+ "scheme": "single ragged columnar transposition",
+ "width": 21,
+ "cells": 999,
+ "indicator": "64999",
+ "indicator_rule": "last three digits = number of cells",
+ "wire_block_for_each_plain_column_zero_based": [
+  4,
+  15,
+  7,
+  16,
+  18,
+  10,
+  8,
+  11,
+  1,
+  5,
+  13,
+  9,
+  12,
+  2,
+  6,
+  14,
+  17,
+  19,
+  0,
+  3,
+  20
+ ],
+ "lost": [
+  {
+   "after_received_letters": 560,
+   "after_received_groups": 112,
+   "letters": 25
+  }
+ ],
+ "shape": "47 full rows and 12 letters (999 = 21 x 47 + 12)",
+ "ciphertext_sha256": "e3478d7a4dceddb42f06d70ca64398f837ef98cf83a25660b7c82d23788cf5c1",
+ "source": "Harumi-Matsuba, https://github.com/Harumi-Matsuba/kopp1920no554-public, data/key.json, commit 7d3b3ba, CC BY 4.0"
+}

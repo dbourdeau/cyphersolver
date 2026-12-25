@@ -1,42 +1,42 @@
-# Cod. Pal. germ. 597: the three sign alphabets (copied from NOTES.md)
+# Cod. Pal. germ. 597: the sign alphabets
 
-Copied verbatim from NOTES.md (sections "Key A", "Key B", "Set C"). Recovered here from the Heidelberg images by
-aligning the signs with Wattenbach's 1869 plaintexts (keys A, B) and the 2014 catalogue's reading of f. 93r (set C).
+Shape codes are those of `passage_signs.txt`, `recipe_signs.txt` and `recipe_signs_reader2.txt`.
 
-## Key A — f. 1r (the compiler's "new abc")
+## Set A: the compiler's "new abc", f. 1r, and set D, its use in the text
 
-| a | b | c | d | e | f | g | h | i | k | l | m |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| ▪ | o | 2 | ∴ | ⊡ | 8 | Y | ˥ | : | ɓ | 4 | ꝝ |
+The order of f. 1r (Wattenbach 1869): a b c d e f g h i k l m n o p q r s s t u w sch ch. The running text (ff. 7r-22r,
+44v, 46r-61r, 79ar) uses the same signs, except that e is a filled head on a stem, where f. 1r has a box with a dot.
+All values below are met in running text.
 
-| n | o | p | q | r | ſ | s | t | u | w | sch | ch |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| ϙ | 88 | ꝗ | ꝁ | × | F | ● | ◒ | • | T | ⊙ | ♣ |
+| letter | code | shape | letter | code | shape |
+|---|---|---|---|---|---|
+| a | SQ | filled square | o | TB | three rings |
+| b | RI | open ring | p | AT | double ring, small ring below |
+| c, z | T2 | figure 2 | p | PB | box on a stem (f. 60v only, twice) |
+| d | TR, D3 | three dots, or a tailed 3 | q | QQ | q |
+| e | PF | filled head on a stem | r | H8 | open 8 with a top stroke |
+| f, v | FE | loop with a tail | s | BA | tall bar (inside a word) |
+| g | CV | cup on a central stem | s | DT | disc (end of a word) |
+| h | LO | long hook | t | O2 | two joined rings, open top |
+| i | CO | two dots | u | HK | wavy 3 |
+| k | FL | hook with a ring at the foot | w | RC | double ring, small rings above |
+| l | CU | fork (like 4) | ch | BB | filled cap on a foot |
+| m | OM | open cap on a foot | sch | SH | ring with inner dots, small loop above |
+| n | PO | open head on a stem | | | |
 
-Grades: a–l high (clear on the image and checked). m–ch lower: the strike is heaviest there and
-several of those signs are read from their shape, not checked in running text.
+## Key B: ff. 6v and 91v, and the box on f. 7r
 
-## Key B — f. 6v and f. 91v (stroke and figure signs)
+i two dots; n hooked Y; d 3; e trefoil on a stem; m omega with inner triangle; s blob (end), tall stroke (inside);
+a short stroke; f ring with tail; r T with wavy top; h ring with dot; l T; g triangle or looped head on a stem; t two
+loops on a stem; sch ring with 3-tail; b 8 with inner loop; ch c joined to 2, or blob with foot; o 9, or three loops;
+u cup with 3, or hooked 3. From f. 7r only: k, a spiked trefoil (one word stem, twice).
 
-| sign | letter | sign | letter |
-|---|---|---|---|
-| : | i | ⊙ ring with dot | h |
-| Y hooked top | n | T | l |
-| 3 | d | ꝑ-like with dot | g |
-| trefoil on stem | e | two loops on stem | t |
-| Ω with inner triangle | m | ring with 3-tail | sch |
-| ● blob, no stem | s (final) | 8 with inner loop | b |
-| tall stroke | s (medial) | c with 2 | ch |
-| short stroke | a | 9 | o |
-| ring with tail | f | T with wavy top | r |
-| cup + 3 | u (in *vnd*) | | |
+## Set C: f. 1r ll. 1-2, ff. 5v-6r, 93r
 
-f. 91v is the same set written in abc order and struck; its first signs agree with a, d, e, g, h, i, l.
+a filled square; b empty box; c, z 2; d three dots; e box with one dot; f, v looped ribbon; g gate with two legs;
+h barred box with a side stroke, on a stem; i star, two dots or a 2-like sign; k cross; l upright with two ticks;
+m round sign with a mark inside; n long T; o domed box with a dot; p broad-headed stem; q q; r comb; s box on a stem;
+t box with two dots; u box on a foot (dots above: ü); w gate with one leg.
 
-## Set C — f. 1r lines 1–2, ff. 5v–6r, 44v, 93r
-
-- f. 93r: ✱ i, T n, ∴ d, ⊡ (one dot) e, filled box m, 2 c, ▪ a, ⊏ h.
-- f. 1r line 1: s = 中 (box on a stem), t = ⊡̈ (box with two dots); grade C for s and t (one word each).
-
-It shares a, b, c, d, e with key A and differs for i, n (T is w in key A). The f. 6r glossary uses
-these signs and a few dotted-box variants not yet assigned.
+F. 2r mixes shapes of sets A and C. The h of f. 93r was given as a half gate from the catalogue's reading in September
+2026; on ff. 5v-6r h is the barred box on a stem, and the gates are g and w.

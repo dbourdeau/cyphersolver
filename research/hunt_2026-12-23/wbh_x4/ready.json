@@ -1,0 +1,130 @@
+[
+ {
+  "counted": true,
+  "language": "Russian expected",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.654 part 1, PDF p. 27",
+    "href": "https://web.archive.org/web/20200704053245id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_1.pdf#page=27"
+   },
+   {
+    "label": "CAW-WBH I.301.8.654 part 1, PDF p. 28",
+    "href": "https://web.archive.org/web/20200704053245id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_1.pdf#page=28"
+   }
+  ],
+  "title": "Soviet five-figure radiogram of station ATH ('uma'), received 25 January 1920, about 225 groups without zero padding",
+  "year": 1920,
+  "date": "Received by station 21 on 25 January at 05:35 and forwarded by Hughes on 27 January at 09:30 (relay 1555); the year is not on the form and is taken from the neighbouring ATH sheet p. 24, dated 11/1/1920",
+  "correspondents": "Soviet station ATH (and 'uma'), received by Polish station 21, plut. W. Snarski; NDWP stamp 11876",
+  "place": "Soviet western front radio network; Polish intercept station 21",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.654, part 1, PDF pp. 27-28 (ATH radiogram received 25 January 1920, NDWP 11876)",
+  "folio_note": "One reception on two sides of a printed 'Radio-Telegram' form, the groups handwritten in ink, not typed. Heading 'ATH 3868 5320 1244 3685 9977 1234 3540 (uma) 3540 #', then about 225 five-figure groups (156 on p. 27, 69 on p. 28, the first and last of them four-figure, and about 25 with an unclear digit); close 'N1730 fuo #42,18,46, Hath stop N21 stop 05:35 stop 25/I plutonowy W. Snarski'. The run 07373 47643 07373 07373 ?7643 07373 repeats within the text. No gloss, worked pairs or translation on pp. 25-32.",
+  "cls": "B",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No gloss or translation on pp. 25-32. Its digit statistics are flat and unlike the zero-padded ATH digit-pair messages of 654/4 (wbh_x1).",
+  "why": "A long Soviet radiogram of January 1920, the earliest weeks of the Polish radio-intelligence break, in a form unlike the padded ATH traffic of 654/4.",
+  "score_note": "Not the system of wbh_x1's ATH record (654/4 pp. 36, 63), measured by the second reader on 23 Dec: over the 201 clean five-figure groups (1,005 digits) the digit counts are flat (chi-square 8.1, 9 df) and the digit-pair index of coincidence is 1.03 and 1.01 at the two phases (x100), exactly as a random control of the same length (1.00, 1.01). The 654/4 runs (wbh_x1/tests/ath.py, 555 digits) give chi-square 37.8 and pair IC 1.55 at phase 0, above the 1.20-1.26 of shuffles and above a random control of that length (1.14). No five-figure group is shared, and the two texts share 46 four-digit substrings against about 48 by chance. Same station call, different system. The repeated three-group run 07373 47643 07373 suggests code groups, not single letters.",
+  "verify": "Transcribe the ~25 unclear groups; look for an ATH or 'uma' key of January 1920 in I.301.8.631; compare with the other ATH form of 11 January 1920 on 654/1 p. 24 (67 five-figure groups, 'ath a 2up', not cited by any entry; its digits are not flat: 9 and 0 lead).",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x4",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200704053245id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_1.pdf#page=27",
+    "extent": "654/1 pp. 25-32 viewed by the second reader at 1,600 px and pp. 27-28 at 2,800 px high; all groups transcribed (unclear digits marked).",
+    "cipher": "Opens 3868 5320 1244 3685 9977 1234 3540 [uma] 3540 76266 21872 69712 13578 22033 56294 43943 34722 83310 20291 ...; ends 50222 17261 90633 82649 77452, N1730 fuo #42,18,46, Hath."
+   },
+   "prior_art": {
+    "decode": "The repository copy of the DECODE harvest (research/catalogue_harvest/decode/) was grepped for I.301: no record.",
+    "tomokiyo": "Not checked: no network in this lane.",
+    "lasry": "Not checked beyond the repository (no network); no match in the repository notes.",
+    "edition": "Not checked; no printed edition of these intercepts is named in the repository notes.",
+    "literature": "Not checked: no network. The Polish literature on the 1920 radio intelligence (Nowik) was not consulted for this message."
+   },
+   "key_check": "Second reader: digit and pair statistics against the 654/4 ATH texts and random controls (see score note): not the same digit-pair system. The first reader's run of 51 pair tables (pt.py) left no output in the lane and is not checked. Not tried: the radio-service code of the wbh_rest README, Series G, Kwadrat.",
+   "duplicates": "Not cited by any catalogue entry (no entry cites 654/1 at all) or lead; wbh_rest held.json names pp. 27-28 only as 'not examined'. wbh_x1's ATH record (654/4) is a different system (score note).",
+   "searches": [
+    {
+     "query": "lk.py (lane wbh_x3 index) on 76266 21872 69712 13578 22033 56294 43943 34722 83310 07373 47643",
+     "result": "only wbh_rest held.json and held_src.json (the 'not examined' note) for the opening; 69712 and 43943 are single chance hits in kodst1920 and a sweep candidate"
+    },
+    {
+     "query": "catalogue.json scanned for any link to I_301_8_654_1.pdf",
+     "result": "no entry cites this PDF"
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "language": "Russian expected",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.654 part 1, PDF p. 30",
+    "href": "https://web.archive.org/web/20200704053245id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_1.pdf#page=30"
+   }
+  ],
+  "title": "Soviet four-figure code telegram relayed by the Polish Sixth Army as no. 1619 of 14 February, start missing, ending in clear Russian with an osobotdel signature ('nikooekowskago osobotdelenia ... petrow')",
+  "year": 1920,
+  "date": "Relay 1619 of 14 February, 18:00 (Lwów reception 'dn 13', 09:27); the year is not on the sheet: 1920 or 1921, not settled",
+  "correspondents": "Unknown Soviet sender; the clear ending, typed in garbled Polish transliteration, names a special department (osobotdel), apparently of Nikolaev ('nikooekowskago', reading uncertain), and Petrov; relayed by the Polish Sixth Army to the cipher section of the Ministry of Military Affairs ('eks ms wojsk sekcja szyfr')",
+  "place": "Probably Nikolaev (special department named in the clear ending, reading uncertain); Polish Sixth Army",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.654, part 1, PDF p. 30 (Sixth Army relay 1619 of 14 February)",
+  "folio_note": "One typed sheet of pasted strips; pencil docket 'z 6 arm. 14/II - 18 - Heb' at the top. Opens '000 (poczatku brak)', 58 complete four-figure groups and two damaged ones ('0 ....', '869.'), the clear word 'tire' (dash) among them, then clear Russian 'nikooekowskago osobotdelenia gennaz petrow nacelfozmari dergoceaw osl bn!!' and the relay note 'stcp no 246 st st lwow dn 13 gotz 0927 syerz'. No gloss.",
+  "cls": "B",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "status": "Open as far as checked. No gloss; the Kod St I table matches only 17 of 57 groups, at chance.",
+  "why": "A Cheka special-department (osobotdel) message in a four-figure code with its signature in clear, a rare named sender in this volume.",
+  "score_note": "Repeats inside the text (8243 8243 in a row; 6482, 4382, 5859, 9982 and 6182 twice each) point to a codebook. Not the radio-service code of June-July 1920: none of the 47 values in the wbh_rest README occurs among its groups, not even within one digit. The glossed four-figure 'Kod' sheets of 654/1 pp. 33-60 (September 1920, e.g. 3584, 7841, 9584, 5172, 4380) share no group with it on the sheets checked. The year is uncertain: the dated neighbours are January 1920 (pp. 24, 27-28) and August-September 1920 (pp. 29, 32 onwards).",
+  "verify": "Read every glossed group of 654/1 pp. 33-60 into a list and compare in full; transcribe the clear ending at full size; settle the year from the Sixth Army relay series.",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x4",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200704053245id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_1.pdf#page=30",
+    "extent": "654/1 p. 30 viewed by the second reader at 1,600 px and the docket at 3,000 px; all groups transcribed.",
+    "cipher": "000 (poczatku brak) 1426 6182 5769 5229 3282 9119 1231 3529 2364 8232 5177 5680 8258 5111 0663 8243 8243 9365 3435 5712 ... 5859 9343 0385 5768 nikooekowskago osobotdelenia gennaz petrow nacelfozmari ..."
+   },
+   "prior_art": {
+    "decode": "The repository copy of the DECODE harvest (research/catalogue_harvest/decode/) was grepped for I.301: no record.",
+    "tomokiyo": "Not checked: no network in this lane.",
+    "lasry": "Not checked beyond the repository (no network); no match in the repository notes.",
+    "edition": "Not checked; no printed edition of these intercepts is named in the repository notes.",
+    "literature": "Not checked: no network. Works on the Cheka in Nikolaev were not consulted."
+   },
+   "key_check": "Second reader: the 47 radio-service code values of the wbh_rest README match none of the 58 groups (none within one digit). The glossed four-figure 'Kod' sheets of 654/1 pp. 33-60 were compared only as far as their groups are legible on a contact sheet at 700 px (pp. 33, 36, 39, 42, 45, 48, 51, 54, 57, 60): no shared group; not a full comparison. First reader: Kod St I gives values for 17 of 57 groups, at chance, and no text (the run is not in the lane's notes, not re-checked).",
+   "duplicates": "Not cited by any catalogue entry or lead; listed in wbh_rest held.json only as 'not assessed'.",
+   "searches": [
+    {
+     "query": "lk.py: 5769 5229 3282 9119 1231 3529 2364 8232 5177 5680 8258, 6482 5761 7781 9982 4382 7520 8211 9869, 5859 4584 8068 6177 8229 6182 6995 9703",
+     "result": "scattered single-group hits in kodst1920, merged.json, leads.json and the wbh_d index; no source carries a run of two or more"
+    },
+    {
+     "query": "known.py \"I.301.8.654\" \"1619\" \"Nikolaev\"",
+     "result": "no record (1619 hits are unrelated seventeenth-century entries)"
+    }
+   ]
+  }
+ }
+]

@@ -179,13 +179,21 @@
    "date": "2026-09-22"
   },
   {
-   "kind": "crib", "technique": ["crib testing", "repeat/pattern analysis", "plaintext matching"],
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis",
+    "plaintext matching"
+   ],
    "what": "R3697 third pass: the decipherer's glosses used as cribs on the struck runs ('au marchant', 'ung sansacque cy prochain', 'amiablement pour la charge qu'il a de Vesprim'); struck runs from about 20% to 40%; 'soubz umbre de marchandise', 'fus adverty, meu de coniecture' read.",
    "result": "partial",
    "date": "2026-09-22"
   },
   {
-   "kind": "hypothesis", "technique": ["key-structure hypothesis"],
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
    "what": "f. 25r r8-r9 read as '... Anthon[e] de Le[yve] de luy tenir le guet' (Antonio de Leyva, governor of Milan); not secured by the signs.",
    "result": "partial",
    "date": "2026-09-22"
@@ -215,7 +223,11 @@
    "date": "2026-10-05"
   },
   {
-   "kind": "hypothesis", "technique": ["plaintext matching", "contextual inference"],
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
    "what": "5 Oct 2026: C2 middle signs (W ɦ ‡ ot ω ot x z q ꝏ ot ‡ / ꝏ ʒ 7 ‡ ot ꝏ L 4 p / / ω ot) tested against gloss-led candidates (de ses maistres, grand credit, du Turc); none fits the recorded shapes; r8 'a pr[...]' retested with ∂ = a and ∂ɜ = r (a paie / a prevenu / a prié): no fit.",
    "result": "failed",
    "date": "2026-10-05"
@@ -237,23 +249,92 @@
    "kind": "verification",
    "what": "Reading audit (George Lasry's sentence test, 22 Oct 2026): READING_R4232.md and READING_R3697.md read through. R4232 reads as continuous French (reviewed A); R3697's unstruck cipher reads with scattered holes (reviewed B); the decipherer's struck runs (304 signs) give only fragments and are split off as decoded, not read. fraction_read 0.899 -> 0.877 (signs in text that reads).",
    "result": "partial",
-   "technique": ["language-model scoring", "statistical test"]
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
   },
   {
    "date": "2026-10-22",
    "kind": "reading",
    "what": "Re-read of the R3697 struck runs under REREAD_BRIEF (batch mix1): the decipherer’s glosses taken as the contemporary decipherment they are; C1 gloss re-read on native_f27.jpg (one blurred group left); the glossed runs A, B, C1 + C2 head, T2 (169 signs) set out as text and checked against the pass-3 sign alignments, split off as read (READING_R3697_struck.md, R3697_struck_en.md); C2 tail, C3, T1, T3 (135 signs) stay decoded, not read (no legible gloss, strike over every sign).",
    "result": "partial",
-   "technique": ["crib testing", "plaintext matching"]
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ]
   },
   {
    "date": "2026-10-23",
    "kind": "verification",
-   "technique": ["language-model scoring", "contextual inference"],
+   "technique": [
+    "language-model scoring",
+    "contextual inference"
+   ],
    "what": "Verify v8: R3697 unstruck cipher written out as running text (R3697_reading.md) and scored: 0.733 explicit holes, 0.667 plain (the sweep's 0.57 counted clear-text and gloss brackets as holes). Keeps read; reading pointed at the new file.",
    "result": "worked"
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {
+   "date": "2026-10-24",
+   "kind": "verification",
+   "what": "Read bar applied per document (v10): 1 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Strict recount under the read bar of 19 Nov 2026 (cipher words only, holes by words): each reading aligned word by word with its per-sign file (difflib on letters; a word is a hole if marked doubtful or supplied, or if a letter is not given by a sign). R4232 313/323 (0.969, read); R3697 whole letter 192/249 (0.771: unstruck 160/177, glossed struck 32/40, unglossed struck 0/32 estimated by signs); overall 505/572 = 0.883.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Native Gallica views 27 and 28 of fr. 3091 re-fetched at full resolution by openapi.bnf.fr IIIF 1500-px tiles (the \"max\" size returns half resolution); f. 25r r05 after \"est\" and the C1 gloss group after \"amys\" re-read: r05 shows e s t then ∽o / 3, the ∽o not the key’s e (de ça not secured); the gloss group looks like \"& ung\" but is not secured. No sign moved.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Print and known keys re-checked: Ribier, Lettres et mémoires d’estat, starts in 1537 (after both letters); the Lefèvre-Pontalis edition of 1888 is the correspondence of Odet de Selve in London (1546-49), not Georges; Lemaitre (CTHS) studies Georges de Selve’s Rome letters of 1537-38 to Armagnac, outside these dates; web search finds no edition of the Venice letters of 1535-36. No other target in the repository uses Selve’s cipher or names Selve as a correspondent (grep of targets/*/NOTES.md).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Escalation pass by this project: Gallica IIIF manifest of fr. 3091 checked (digitised from a substitute document, the microfilm; no colour image online); native-size regions of views 27-28 re-read (C1 gloss after 'amys', f. 25v margin lines 6-7, r05, r07, r11, L5 end).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Every value set the key allows enumerated for the transcribed struck signs of C2 tail (about 62,000 combinations) and T3 after 'la' (12 signs), scored with lang fr-1530-despatches without spaces between the read context words; best about -2.6 a letter, no French words; the sign strings under the strike do not carry a reading.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Web search for an edition of Georges de Selve's Venice letters of 1535 again finds none; Hervey, Holbein's Ambassadors (1900), Heidelberg OCR host refused by the session network, not seen.",
+   "result": "failed"
+  }
  ],
  "outcome": {
   "method": "read with known key",
@@ -264,14 +345,14 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.877,
+  "fraction_read": 0.883,
   "grades": "unknown",
   "verification": [
    "contemporary decipherment",
    "key confirms",
    "historical consistency"
   ],
-  "notes": "R4232 read (98.5% of non-null signs as sense); R3697 read in part (78.2% as sense; the struck runs are blocked by the film scan). Both together 2230 of 2481 non-null signs read as sense.",
+  "notes": "R4232 read (313 of 323 cipher words, 96.9%); R3697 read in part (192 of 249 cipher words, 77.1%; the struck runs without a legible gloss are blocked by the film scan). Both together 505 of 572 cipher words (88.3%), strict count 20 Dec 2026.",
   "key": "recovered",
   "codes_open": {
    "open": 0,
@@ -280,7 +361,7 @@
   },
   "gaps": [
    {
-    "item": "R3697 struck runs with no legible gloss: C2 tail, C3, T1, T3 (135 signs)",
+    "item": "R3697 struck runs with no legible gloss: C2 tail, C3, T1, T3 (135 signs, about 32 words)",
     "blocker": "illegible",
     "detail": "the decipherer’s ruling runs through every sign on the only (film) images and the f. 25v margin gloss is illegible where these runs need it; a colour image or the original would separate the lighter strike ink. The glossed runs A, B, C1, T2 are read from the glosses (READING_R3697_struck.md)."
    },
@@ -305,21 +386,35 @@
     "detail": "cancellation diagonal and blot; the cipher breaks off into struck clear text"
    },
    {
-    "item": "R4232 13 single signs",
+    "item": "R4232: 10 hole words (two haplographies, three letters unread under blots, the probable s(ieu)r, the day numeral, the name code read from a truncated gloss) and extra unread signs that do not touch a word",
     "blocker": "illegible",
-    "detail": "blots and corrections under the decipherer's ruling; none affects the sense"
+    "detail": "blots and corrections under the decipherer’s ruling; the writer’s single letter for a doubled one; the gloss breaks off at \"Rang..\""
+   },
+   {
+    "item": "R3697 glossed struck runs: 8 hole words (ung, the 4 signs after prochain, the blurred gloss group after amys, guerre, the 12 signs closing T2)",
+    "blocker": "illegible",
+    "detail": "gloss blurred or absent and the strike over the signs on the film scan; re-looked at native resolution 20 Dec 2026 (\"& ung\"? not secured)"
    }
   ],
-  "fraction_read_method": "estimated",
-  "fraction_read_source": "22 Oct 2026, re-read (batch mix1): non-null signs in R3697_signs.txt and R4232_signs.txt in documents that read: R4232 1,430, R3697 unstruck 747, R3697 struck runs read from the decipherer’s glosses (A, B, C1, C2 head, T2) 169; the other struck runs (135) are decoded, not read. 2,346 of 2,481 = 0.946. Withdrawn: 0.877 (reading audit, before the glossed struck runs were counted as read from the glosses); 0.899 (sense.py, 5 Oct 2026). Revised 22 Oct 2026 (verification sweep): the 169 glossed struck signs went back to decoded, not read (0.25 clean sentences), so the figure returns to 0.877.",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "20 Dec 2026, strict word count over the cipher words of both letters (outcome.texts R3697 whole letter and R4232): R4232 313 of 323, R3697 192 of 249 (unstruck 160/177, glossed struck 32/40, unglossed struck 0/32, the last an estimate by signs) = 505 of 572 = 0.883. Earlier figures withdrawn: 0.877 (signs in text that reads, 22 Oct 2026), 0.946 and 0.899 (signs), 0.911/0.967 (v2_score per file).",
   "credits": [
-    {"who": "tomokiyo", "role": "key or decipherment used", "note": "key table for 'Selve's Cipher' (cryptiana francis.htm, rebuilt from fr. 3045 ff. 42-49), extended", "source": "cryptiana francis.htm"},
-    {"who": "contemporary", "role": "key or decipherment used", "note": "the decipherer's interlinear and marginal glosses, used as cribs on the struck runs"}
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "key table for 'Selve's Cipher' (cryptiana francis.htm, rebuilt from fr. 3045 ff. 42-49), extended",
+    "source": "cryptiana francis.htm"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the decipherer's interlinear and marginal glosses, used as cribs on the struck runs"
+   }
   ],
   "texts": [
    {
     "doc": "R3697",
-    "label": "R3697, BnF fr. 3091 f. 25r-v, Venice, 14 Sept 1535: unstruck cipher (f. 25r r03-r16, f. 25v L1-L5)",
+    "label": "R3697, BnF fr. 3091 f. 25r-v, Venice, 14 Sept 1535: the whole letter’s cipher (unstruck f. 25r r03-r16, f. 25v L1-L5, and the struck runs A, B, C1-C3, T1-T3)",
     "transcription": "R3697_signs.txt",
     "decryption": "READING_R3697.md",
     "summary": "Georges de Selve, ambassador at Venice, to Francis I: a merchant must go to France by the Swiss road because the Imperial ambassador at Venice suspects him and has had the other road watched; that ambassador had urged him to go to the French court under colour of trade; on the verso a Hungarian matter (Hieronymus, Veszprém) and informants reporting to the Turk. The runs struck through by the King's decipherer are read only in part.",
@@ -333,8 +428,10 @@
     "language": "fr",
     "reading": "R3697_reading.md",
     "translation": "R3697_en.md",
-    "read_share": 0.911,
-    "note": "24 Oct 2026: 91.1% of the words of R3697_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
+    "read_share": 0.771,
+    "note": "Strict count, 20 Dec 2026 (cipher words only, holes by words; probable, supplied and doubtful words are holes): unstruck cipher 177 words, 17 holes (R3697_reading.md aligned word by word with R3697_signs.txt; \"qu’il\" before r03 is clear text; \"pa[r]\" at the end of r09 has no r sign); glossed struck runs 40 words, 8 holes (READING_R3697_struck.md: A 2/2, B 3/5, C1 + C2 head 14/16, T2 13/17); struck runs with no legible gloss (C2 tail, C3, T1, T3; 135 signs) 32 words, all holes, an estimate at 4.4 signs a word (R4232’s ratio). 192 of 249 = 0.771. Replaces 0.911 (24 Oct 2026, v2_score on the unstruck reading alone, the struck runs left out as separate entries).",
+    "cipher_words": 249,
+    "holes": 57
    },
    {
     "doc": "R3697",
@@ -343,7 +440,7 @@
     "decryption": "READING_R3697_struck.md",
     "language": "fr",
     "state": "decoded, not read",
-    "note": "Re-read 22 Oct 2026 (R3697_struck_reread_log.md): the glossed struck runs were split off and read from the decipherer’s glosses; these 135 signs have no gloss, or a gloss that is illegible where they need it (f. 25v margin lines 1-2, 6-7), and the strike crosses the x-height of every sign on the only (film) image. Fragments only: \"avoit\", \"on fait ... contre ses\", \"-tretienent\". Blocker: illegible; a colour or multispectral image, or the original, would separate the lighter strike ink."
+    "note": "Part of R3697, counted in the first entry (20 Dec 2026 strict count): 32 words (estimate), all holes. Re-read 22 Oct 2026 (R3697_struck_reread_log.md): the glossed struck runs were split off and read from the decipherer’s glosses; these 135 signs have no gloss, or a gloss that is illegible where they need it (f. 25v margin lines 1-2, 6-7), and the strike crosses the x-height of every sign on the only (film) image. Fragments only: \"avoit\", \"on fait ... contre ses\", \"-tretienent\". Blocker: illegible; a colour or multispectral image, or the original, would separate the lighter strike ink."
    },
    {
     "doc": "R4232",
@@ -360,7 +457,10 @@
      "note": "READING_R4232.md reads as continuous French (the Emperor's design on Marseille, the galleys, the delay, the breach with the Emperor) with a few single-sign holes; the margin decipherment of f. 44v agrees word for word."
     },
     "translation": "READING_R4232_en.md",
-    "read_share": 0.967
+    "read_share": 0.969,
+    "cipher_words": 323,
+    "holes": 10,
+    "note": "Strict count, 20 Dec 2026: READING_R4232.md cipher words (outside the [clear] brackets) aligned word by word with R4232_signs.txt: 323 words, 10 holes: \"est\" twice (elle[e]st written as one e; es[?]tousiours, the t unread), \"luy\" twice (lequel[l]uy, lu[y]), \"saulve[r]\" (r unread), \"arme[e]\", \"est[é]\", the crossed sign read as s(ieu)r (probable), the day numeral [N], the name code read only from the truncated gloss \"Rang..\". Unread extra signs inside words that the key spells in full (vos?tre, p?eusse, linvit?ent) are not holes. 313 of 323 = 0.969; read."
    },
    {
     "doc": "R3697",
@@ -378,9 +478,11 @@
     },
     "language": "fr",
     "state": "decoded, not read",
-    "note": "Verified word by word 22 Oct 2026: the four glossed runs are clause fragments set in clear text (A two words, B and T2 without their clause, C1 with a hole after \"amys\"); 0.25 clean sentences on the reading body, below the 0.60 rule, so decoded, not read; READING_R3697_struck.md is kept as a partial reading. Blocker: the rest of each clause is under the decipherer's strike (C1 after \"amys\", the tail of B, the head of T1) and illegible on the film scan."
+    "note": "Part of R3697, counted in the first entry (20 Dec 2026 strict count): 40 words, 8 holes. Verified word by word 22 Oct 2026: the four glossed runs are clause fragments set in clear text (A two words, B and T2 without their clause, C1 with a hole after \"amys\"); 0.25 clean sentences on the reading body, below the 0.60 rule, so decoded, not read; READING_R3697_struck.md is kept as a partial reading. Blocker: the rest of each clause is under the decipherer's strike (C1 after \"amys\", the tail of B, the head of T1) and illegible on the film scan."
    }
   ],
-  "key_file": "KEY.md"
+  "key_file": "KEY.md",
+  "key_evidence": "Tomokiyo’s key table for Selve’s cipher (cryptiana francis.htm), and the King’s decipherer’s contemporary glosses on both letters (fr. 3045 ff. 44v, 45r, 48r; fr. 3091 f. 25r-v) and on the sibling fr. 3019 f. 97r, which agree with the key’s values word for word.",
+  "fraction_read_unit": "words"
  }
 }

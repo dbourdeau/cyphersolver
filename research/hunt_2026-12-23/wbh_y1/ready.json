@@ -1,0 +1,68 @@
+[
+ {
+  "counted": true,
+  "year": 1920,
+  "date": "16 August 1920 (sheet date 16/8, year 1920 written over the printed 1919; translation slip dated 18/VIII-20)",
+  "title": "Two six-figure radiograms with 'r' after each group, call signs 3lv and 5og, 'tnoi', intercepted 16 August 1920 (CAW-WBH I.301.8.630, part 2)",
+  "correspondents": "Not named: call signs 3lv and 5og, each followed by 'tnoi'; probably Soviet front traffic (not established; the pencil slip on p. 40 that names a 3rd and a 33rd division and Pułtusk is not shown to belong to these wires)",
+  "place": "Intercepted by a Polish station (form 'Treść depeszy prasowej'); place of origin not known",
+  "language": "Russian (probable; not read)",
+  "region": "Poland-Lithuania",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.630, part 2, PDF p. 37 (folio 147), with the translation slip on PDF p. 40 (folio 150)",
+  "folio_note": "Part 2, PDF p. 37: a press-radio form 'Treść depeszy prasowej' dated 16/8, two messages logged 13.35 and 17.30 (closing 17.45). PDF p. 40: pencil Polish translation fragment on Hurtownia Podlaska letter paper, dated 18/VIII-20.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked, with one doubt. The pencil slip on p. 40 (18/VIII-20: 'przerwa - 3 dywizja --- następuje ------ od ---- Komendant 74 Kopia Komenda za Pułtuskiem 6 13-VIII 33 dywizja następuje od ---') is a fragmentary Polish rendering of some message, but nothing ties it to these two wires: p. 39 is a typed translation dated 16.VIII.20 of a different message (4th Army staff to the 54th division, taken 1?.VIII, read 16.VIII, naming the 33rd and 53rd divisions), and the slip may belong to that. p. 38 is a 'Tłumaczenie szyfrogramu' form with very faint typing on its front, full of dotted gaps. Under contrast a few words can be made out ('konnych', a number of horses, 'Oddział II'), so it looks like a partly read strength report. It may be a partial translation of these wires, but nothing seen on it says so. Almost all of the six-figure groups are unread here.",
+  "why": "First wire (3lv, 13.35): preamble 'tnoi 75r nr2 r22 r72 91gr 0816r 1400r 75r 74r', then 149221 71r 436431 - 149221 436574 355450 942456 310957 426380 967145 741042 947048 732248 416749 143942 436432 (15 six-figure groups), close '21r - ow'. Second wire (5og, 17.30): preamble '75r 57r 74r nr1 r71 nr40 r43 r7lv 22nr 919r r0816r 1400', four-figure groups 8485 6822 0692 2825, then 38 six-figure groups 461694 261218 424316 624413 750649 421025 008401 634211 ... 712236 149221 436584 355459 942456 310957 426380 967145 741043 947048 732848 416749 143942 436432 624211, close '21r - 5og - tnoi = ow'. The run 149221 ... 436432 (13 groups) of the first wire recurs in the second with four variants (436584/436574, 355459/355450, 741043/741042, 732848/732248), so they share a key and probably a text. The second digit of every six-figure group is 0-6.",
+  "score_note": "Two short, dated wires in one six-figure system with a 13-group repeated run between them.",
+  "verify": "Read p. 38 (very faint typing, a partial translation of some message) from a better scan, and look in the Aug 1920 Soviet cipher translation files of I.301.8 for a full translation of either wire, before claiming a reading.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH scan, I.301.8.630 part 2, PDF p. 37 (archived)",
+    "href": "https://web.archive.org/web/20200705000000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_630_2.pdf#page=37"
+   },
+   {
+    "label": "WBH scan, I.301.8.630 part 2, PDF p. 40, translation fragment (archived)",
+    "href": "https://web.archive.org/web/20200705000000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_630_2.pdf#page=40"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_y1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Local copy of the WBH PDF I_301_8_630_2.pdf, PDF pp. 35-40 viewed at 1,100 px across (p. 37 and p. 40 at full size); second reader: p. 37 at 1,500 px with crops at 1,600 px across, pp. 34-43 at 1,000 px, pp. 38-39 contrast-enhanced at 1,800-2,400 px",
+    "extent": "One sheet, two wires; translation fragment on p. 40",
+    "cipher": "Six-figure groups each followed by 'r', with short two- and four-figure preamble groups; first wire 15 six-figure groups, second 38 (counted)"
+   },
+   "prior_art": {
+    "decode": "Not checked (no network in this lane).",
+    "tomokiyo": "Not checked (no network in this lane).",
+    "lasry": "Not checked (no network in this lane).",
+    "edition": "None known. p. 40 pencil slip of a few words, not shown to belong to these wires; p. 38 faint typed partial translation (a few words made out) of unknown attribution; p. 39 typed translation of a different message.",
+    "literature": "Not checked beyond the project: catalogue.json and research/leads.json searched for the groups 149221, 436432, 143942 and the word 'tnoi', no hit."
+   },
+   "key_check": "Tested by the second reader (scratch v_y1/t1.py, t2.py): no fixed additive of period 1 or 2 groups, digitwise or modulo 100, brings every digit pair to 01-33 at any position (0 candidates at each of 3 or 6 positions), which excludes the Sevastopol SER nr 286 / 118/12/ch family (additives 128732/237821 with keyword route tables); the exact 128732/237821 subtraction with the МОРЕ table gives about 40% of pairs in range and no words. The Kaspij 1920 and 1921 pair tables give 16-43% of pairs and no words; the Sixteenth Army rule (drop one figure of six, pair the rest) with targets/xviarmy1921 key.json gives letters at every phase (the table is nearly full) but no words. The slip's words could not be used as cribs, since the slip is not tied to these wires. NATISK (targets/natisk1920) is a different, letter-pair system.",
+   "duplicates": "No catalogue or lead entry for I.301.8.630 part 2 p. 37; the group run 149221 ... 436432 occurs in neither file. The two wires are one record (shared run).",
+   "searches": [
+    {
+     "query": "known.py 'I.301.8.630' 'Pułtusk' '16 August 1920'",
+     "result": "Only targets/kodst1920 NOTES (Polish KODST drafts in 630 part 1); no Pułtusk hit; the 16 August 1920 hit is a Polish telegram to Morstin in Paris, unrelated."
+    },
+    {
+     "query": "catalogue.json + research/leads.json: 149221|436432|143942|tnoi|six-figure|I.301.8.630",
+     "result": "No entry for this sheet; six-figure hits are the 1921 Sixteenth Army traffic of I.301.8.657."
+    }
+   ]
+  }
+ }
+]

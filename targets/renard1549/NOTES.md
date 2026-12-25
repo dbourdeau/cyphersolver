@@ -98,3 +98,36 @@ Method (all four targets, 14 Dec 2026): Google Gemini proposed sign corrections 
 - Applied: `transcription.txt` (17 sign changes); `reading.md` and `translation.md` only where a checked sign closes or changes words: *speranza* (line 11, closes a hole) and *el martes o el miércoles* (line 26).
 - **Not applied:** Gemini's key additions (3^1 = l, 18 = u, .9. / .13., from an AI reading of Tomokiyo's 1548 table) and its promotion of the code words *Rey, Consejo, secretario, V. Md., Saboya* from the Vienna witness. The entry above (Vienna witness) keeps those words as holes, and that decision is the maintainer's. `decryption.txt` is not regenerated (no decoder in this folder): it was made from the transcription of 10 Nov 2026 and now disagrees with `transcription.txt` on the 17 signs changed here; read it as the decode of the earlier transcription.
 - Count by the word rule: 27 holes in 534 words (0.949). The figure of record is not changed here.
+
+## Two proposals on the reading, not applied (24 Dec 2026)
+
+Proposals only, on Ivan Sourvillo's reading: `reading.md`, `translation.md`, `key.tsv`, `transcription.txt` and the figure of
+record (27 holes in 534 words, 0.949, read in part) are unchanged. A model (Claude) drew them up without being blind: it knew
+the reading and the Vienna decipherment. No image was opened for this, and no blind reader has checked either proposal.
+
+1. **Line 22, [?Augusta] to *Augusta*.** The word is spelled sign by sign, with no code word: `T 20 6° 17 17^` = a-v-gu-s-ta
+   (`20` = v is Sourvillo's value of issue #373), and `decryption.txt` already has it. The Vienna decipherment has "en la val
+   daouste" at the same place (`vienna/FR_CLEAR.txt`, 13r.B1). The integration check of 16 Nov noted that match and left the word
+   as a hole. These five signs were not on the sheets of 14 Dec.
+2. **Line 25, [...] to *él posa*.** The signs `5 3^1 13. 16^` give e-?-po-sa after *qual*. With `3^1` = l the text reads *con el
+   qual él posa*, "with whom he lodges". The `16^` was checked blind on 14 Dec (A10). The value `3^1` = l was proposed that day by
+   Google Gemini (PR #2317) and was not applied. It fits the run of the specials already in `key.tsv`: counting l, m, n, o, p, q,
+   r, s as 1 to 8 gives `3^2` m, `3^3` n, `3^7` r and `3^8` s. The Vienna decipherment has "avec lequel Il est loge" (13v.M01),
+   already pointed out in `vienna/RESULTS.md` section 5. Against it: `3^1` occurs once, and the cell was not checked here against
+   Tomokiyo's table.
+
+What the count would be, if accepted:
+
+| reading | count by the word rule of the profile | `v10_relabel.measure_text` on `reading.md` |
+|---|---|---|
+| as filed | 507 of 534, 0.949 | 0.942 |
+| with 1 | 508 of 534, 0.951 | 0.944 |
+| with 1 and 2 | 510 of 535, 0.953 | 0.946 |
+
+The two counts fall on different sides of the 95% bar, so no change of class is asked for.
+
+Seen and not counted: the last word of the heading, printed [?carta], decodes `9_ dan` = le-tra (*letra*; `9_` checked, A02).
+The signs before it give *de los* where the reading has *de la*, so this needs a look at the image.
+
+What would settle them: a reader who has not seen the reading checking the signs of lines 22 and 25 on the Estense images, and
+the cell `3^1` in Tomokiyo's table of the 1548 syllabary.

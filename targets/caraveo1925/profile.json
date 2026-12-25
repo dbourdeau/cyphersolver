@@ -1,0 +1,63 @@
+{
+ "schema_version": 1,
+ "target": "caraveo1925",
+ "title": "Marcelo Caraveo, Durango, to President Calles, 27 January 1925, no. 19, Clave Primera: already known in clear, key word PALA",
+ "documents": [
+  {
+   "id": "no19", "read": "read in part",
+   "shelfmark": "FAPECFT, UNM fapecft item 6726, PDF pp. 10-11",
+   "date": "27 January 1925", "year": 1925, "country": "Mexico",
+   "route": "Marcelo Caraveo to President Plutarco Elías Calles",
+   "places": {"from": "Durango", "to": "Mexico City"},
+   "language": "Spanish", "pages": 2, "cleartext_in_document": "interspersed",
+   "plaintext": {"location": ["separate folio"], "source": "Typed decipherment of the time (PDF p. 12) and the retransmission to Governor Nájera (p. 14)."},
+   "length": {"tokens": 130, "distinct": 25, "unit": "code groups", "measured": true, "file": "transcription.txt"},
+   "transcription": {"by": "llm from images", "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6726/download#page=10", "image_quality": "good", "notes": "150 ppi scan. A second blind copy by the same model family agrees on all 130 groups."}
+  }
+ ],
+ "system": {
+  "types": ["polyalphabetic"],
+  "summary": "Repeating key word PALA on a 27-letter alphabet, two figures per letter: letter = (rank of key letter + 1) - group; the key starts again with each run of figures.",
+  "symbol_kind": "digits", "distinct_symbols": 27,
+  "digit_groups": {"width": "2", "separation": "mixed"},
+  "diacritics": {"used": false}, "homophones": {"used": false}, "nomenclator": {"present": false}, "nulls": {"present": false},
+  "key_order": "keyword-derived", "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {"exists": "in archive", "where": "Typed decipherment in the same file, PDF p. 12, and retransmitted text, p. 14.", "found": "during attempt", "used": false},
+  "inputs": ["images", "published key", "cleartext context"],
+  "attack": "published key",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": ["Python scoring script"],
+  "models": ["Claude Sonnet 5.6 (claude-sonnet-5-6), agent run by Brice Dudout", "Claude Opus, second blind copies"],
+  "first_date": "2026-12-24", "last_date": "2026-12-24"
+ },
+ "solution": [
+  {"date": "2026-12-24", "kind": "sibling key", "technique": ["key matching"], "what": "Published ANGE/LINA rule applied with the key word PALA pencilled on the form.", "result": "worked"},
+  {"date": "2026-12-24", "kind": "control", "technique": ["statistical test", "language-model scoring"], "what": "Trigram score of the whole text, -8.10, against 200 random four-letter keys, best -13.36.", "result": "worked"},
+  {"date": "2026-12-24", "kind": "verification", "what": "Typed decipherment of the time found afterwards: 0.954 of letters agree, best random key 0.519.", "result": "worked"}
+ ],
+ "outcome": {
+  "class": "already solved", "key": "recovered", "method": "read with known key",
+  "method_basis": "Rule published by Daniel Bourdeau on 8 December 2026; the key word PALA is pencilled on the received form.",
+  "contribution": ["transcription"],
+  "fraction_read": 0.875, "fraction_read_method": "measured", "fraction_read_unit": "words",
+  "fraction_read_source": "14 of 16 cipher words with one-digit slips corrected; 12 of 16 as the key gives them; 16 of 16 with the decipherment of the time.",
+  "verification": ["contemporary decipherment", "key confirms", "matched control"],
+  "validation": {"date": "2026-12-24", "verdict": "pass", "notes": "Own test, not docs/_validate.py: see verification/README.md."},
+  "provenance": "mixed",
+  "credits": [
+   {"who": "bourdeau", "role": "key or decipherment used", "date": "2026-12-08", "note": "Rule published with Codex in research/sweep_2026-12-08_clave_enrique_replay."},
+   {"who": "contemporary", "role": "prior solution", "note": "Typed decipherment, January 1925; key word pencilled on the form by an unknown hand."},
+   {"who": "dudout", "role": "transcription", "date": "2026-12-24", "note": "Transcription and application of PALA, made with a Claude agent (Sonnet 5.6)."}
+  ],
+  "gaps": [
+   {"item": "conferencias", "blocker": "illegible", "detail": "Two figures of the message give wrong letters; the word is known from the decipherment of the time."},
+   {"item": "Galindo, second occurrence", "blocker": "illegible", "detail": "Two figures of the message give wrong letters; the word is known from the decipherment of the time."}
+  ],
+  "texts": [
+   {"doc": "no19", "label": "Durango no. 19, 27 January 1925", "transcription": "transcription.txt", "decryption": "decryption.txt", "reading": "reading.md", "translation": "translation.md", "contemporary": "contemporary.txt", "language": "es", "state": "read in part", "read_share": 0.875, "cipher_words": 16, "holes": 2, "reading_review": {"grade": "A", "by": "PR review of #3537 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "The Spanish reads as connected sentences and agrees with the typed decipherment of the time. Holes: Galindo (second time) and conferencias. decrypt.py rerun, same output. All 130 groups compared with the scan (PDF pp. 10-11): no difference."}, "cipher_markup": "⟦⟧", "summary": "Caraveo reports that people asking Calles to revoke a removal order are probably moved by clerical elements, and that two priests of Durango have been meeting the bandit Galindo.", "note": "Already known in clear from the typed decipherment."}
+  ],
+  "key_file": "key.tsv", "notes": "No image in the repository. The scan is linked."
+ }
+}

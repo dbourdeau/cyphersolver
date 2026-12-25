@@ -1,0 +1,356 @@
+{
+ "schema_version": 1,
+ "target": "savona1478",
+ "title": "Letter and postscript of the Sforza castellans at Savona, and a slip of another writer, September-October 1478 (ASMi cart. 1598 nos. 70, 73 slip, 75; DECODE R5544, R5547 slip, R5549; from catalogue 2645), key recovered from the ciphertext (contributed)",
+ "documents": [
+  {
+   "id": "r5549",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 75 (DECODE R5549)",
+   "year": 1478,
+   "date": "1 September 1478",
+   "country": "Italy",
+   "route": "Ambrosius Mirabalia, castellan, and the other officials of Savona -> the dukes of Milan (inferred from the address Ill.mi principes)",
+   "places": {"from": "Savona", "to": "Milan"},
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found on or with the leaf."
+   },
+   "length": {
+    "tokens": 1439,
+    "distinct": 33,
+    "unit": "symbols",
+    "measured": true,
+    "file": "r5549_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5549 image; sign list by Mikael Hammarlind with an AI assistant",
+    "image_quality": "good",
+    "notes": "40 rows. The contributor looked at the image again after the solution; the maintainers compared zoomed samples, not every sign. No blind second transcription."
+   }
+  },
+  {
+   "id": "r5544",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 70 (DECODE R5544)",
+   "year": "unknown",
+   "date": "undated postscript (Data ut in litteris); the writer signs Ambrosius, as in the letter of 1 September 1478",
+   "country": "Italy",
+   "route": "Ambrosius, Savona -> the dukes of Milan (inferred)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found on or with the leaf."
+   },
+   "length": {
+    "tokens": 253,
+    "distinct": 25,
+    "unit": "symbols",
+    "measured": true,
+    "file": "r5544_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5544 image; sign list by Mikael Hammarlind with an AI assistant",
+    "image_quality": "good",
+    "notes": "The contributor looked at the image again after the solution; the maintainers compared zoomed samples, not every sign. No blind second transcription."
+   }
+  },
+  {
+   "id": "slip",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 73, slip pasted under the letter (DECODE R5547)",
+   "year": "unknown",
+   "date": "undated; the bombards and Palermo place it near the letter of 24 October 1478 on the same leaf",
+   "country": "Italy",
+   "route": "Andreas de [...] -> not named",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found on or with the leaf."
+   },
+   "length": {
+    "tokens": 198,
+    "distinct": 23,
+    "unit": "symbols",
+    "measured": true,
+    "file": "slip_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5547 image; sign list by Mikael Hammarlind with an AI assistant",
+    "image_quality": "good",
+    "notes": "The contributor looked at the image again after the solution; the maintainers compared zoomed samples, not every sign. No blind second transcription."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution of 26 letter signs with a few homophones, word signs for et and per, and signs for persons and things made of m with a raised mark.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 34,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "kept",
+  "notes": "The six m signs have no value in the key; Your Excellencies, soldiers and money are probable values from the sentence."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "DECODE records without a decipherment (status N/A); no reading in this repository's targets and issues, the AI Decipherment Register (HCPortal, copy of 23 Dec 2026) or, by the contributor's report, Tomokiyo's Cryptiana and phrase searches. Cerioni (1970) edits keys and was not seen.",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Mikael Hammarlind directed the work and sent it (issues #3370, #3344, #3408). No person is recorded as having compared the signs with the images.",
+  "tools": [
+   "decode.py (this folder)",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Grok (named Grok Bot in the issue; version not stated): first solution of R5549, for Mikael Hammarlind",
+   "Claude (Anthropic), version not stated, for Mikael Hammarlind",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Mikael Hammarlind: R5549, 40 rows.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "what": "R5549 solved from the ciphertext with an Italian letter model, no crib and no key (issue #3370); solved a second time by Claude.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "what": "The R5549 values applied without change to R5544 (contributor: -581 against -912 for the best of 20,000 shuffled keys) and to the slip under R5547 (-426 against -718). Both read as Italian.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Maintainers: about 90 signs of the slip read from the image and decoded with the posted key; samples of R5549 and R5544 compared with the image. decode.py --check reproduces the decryptions and compares the reading with the key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "docs/_validate.py: 1,863 read signs, 28 types; key -2.211 a letter, random keys -4.615 (z 6.5), shuffled refit -3.157 (best -3.149). Verdict: pass.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Alphabet rows of the key sheets of cart. 1597 (115) and cart. 1598 (93) looked at on contact sheets: no match seen. A quick look, not a sign-by-sign comparison; about a dozen sideways sheets of cart. 1598 were too small to read.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-23",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 1863,
+   "types": 28,
+   "tokens_per_type": 66.54,
+   "score": -2.211,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.615,
+     "sd": 0.369,
+     "max": -3.727,
+     "z": 6.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.157,
+     "sd": 0.007,
+     "max": -3.149,
+     "z": 126.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.197,
+   "verdict": "pass"
+  },
+  "class": "read in part",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solved from the signs of R5549 with a language model; no key sheet or clear copy.",
+  "key": "partial",
+  "key_evidence": "The key was found in R5549 alone. Without change it reads two other texts, R5544 and the slip under R5547, that were not used to find it.",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.907,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 401 of 442 cipher words; probable name signs, supplied and corrected letters and unread signs are holes (R5544 67 of 70, R5549 296 of 329, slip 38 of 43).",
+  "codes_open": {
+   "open": 6,
+   "total": 34,
+   "tokens_open": 18
+  },
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2026-12-23",
+    "note": "Sign lists, key, reading and translation (issues #3370, #3344, #3408), with Grok and Claude"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-11-14",
+    "note": "Catalogue entry 2645."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "six name signs (m with a raised mark): Your Excellencies, soldiers and money are probable values from the sentence; the others are open",
+    "blocker": "workable",
+    "detail": "no matching sheet seen in cart. 1597 and 1598; compare Albertoni 97 (DECODE R2853) and the Tranchedino codex"
+   },
+   {
+    "item": "letters supplied or corrected, and a few signs not read",
+    "blocker": "illegible",
+    "detail": "clerk's slips and struck signs; marked one by one in reading.md"
+   },
+   {
+    "item": "one sign list for each text, made and corrected by one AI-assisted reader",
+    "blocker": "workable",
+    "detail": "a blind second transcription of a sample"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "r5549",
+    "label": "Letter from Savona, 1 September 1478",
+    "transcription": "r5549_signs.txt",
+    "decryption": "r5549_decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "cipher_markup": "**",
+    "state": "read in part",
+    "read_share": 0.9,
+    "cipher_words": 329,
+    "holes": 33,
+    "summary": "The castellans of Savona report the siege: food for about two months, unpaid soldiers who want to leave, a bombard firing on San Giorgio. They ask for help by way of Monferrato.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3370 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Running Italian sentences from first line to last. The holes are name signs with a probable value and single supplied letters; three short places stay dark."
+    }
+   },
+   {
+    "doc": "r5544",
+    "label": "Postscript by Ambrosius",
+    "transcription": "r5544_signs.txt",
+    "decryption": "r5544_decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "cipher_markup": "**",
+    "state": "read",
+    "read_share": 0.957,
+    "cipher_words": 70,
+    "holes": 3,
+    "summary": "The letter goes in two copies, by Acqui and by Sassello, and the answer should do the same, because the roads seem to be cut.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3408 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Every sentence reads as Italian; the two name signs are the form of address, and one word before secrete is open."
+    }
+   },
+   {
+    "doc": "slip",
+    "label": "Slip pasted under R5547",
+    "transcription": "slip_signs.txt",
+    "decryption": "slip_decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "cipher_markup": "**",
+    "state": "read in part",
+    "read_share": 0.884,
+    "cipher_words": 43,
+    "holes": 5,
+    "summary": "Palermo, sent from Genoa with the bombards, warns of an understanding between lord Guglielmo, the Marquis of Saluzzo, King Ferrante and lord Roberto.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3344 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "One connected Italian sentence; one name sign is open and four letters are supplied or corrected."
+    }
+   }
+  ],
+  "notes": "R5547's main leaf is in another cipher: targets/fregoso1478."
+ }
+}

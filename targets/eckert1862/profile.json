@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "eckert1862",
- "title": "Eckert ledgers, War Department cipher telegrams 1862-1867 (catalogue 648): message-specific Books 9, 2 and 1; in progress",
+ "title": "Eckert ledgers, War Department cipher telegrams 1862-1867 (catalogue 648): message-specific Books 9, 5, 2, 1 and rebuilt 10; in progress",
  "documents": [
   {
    "id": "mssEC25",
@@ -65,7 +65,7 @@
   {
    "id": "mssEC19-p1-7",
    "read": "read in part",
-   "shelfmark": "Huntington Library, Thomas T. Eckert Papers, mssEC 19 (War Department Ciphers Sent, 27 Jan - 2 Dec 1864; Huntington Digital Library item 9302), pp. 1-7 (telegrams tel001-tel014)",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers, mssEC 19 (War Department Ciphers Sent, 27 Jan 1864 - 2 Dec 1865; Huntington Digital Library item 9302), pp. 1-7 (telegrams tel001-tel014)",
    "date": "27 Jan - 5 Feb 1864",
    "year": 1864,
    "country": "United States",
@@ -158,6 +158,98 @@
     "image_quality": "good",
     "notes": "Downloaded JSON preserved. McPhail: Pine -> Peru; Grant: restore omitted Grant. Includes headings, signature/check words and = word divisions in measured count."
    }
+  },
+  {
+   "id": "mssEC16-22-no10",
+   "read": "read in part",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers, mssEC 16 (22 telegrams), mssEC 22 (41) and mssEC 19 pp. 326 and 351 (2): telegrams in Cipher No. 10 with no printed or online text found; pages in addition_2026-12-22/no_print_readings.tsv",
+   "date": "18 Aug 1862 - 31 May 1865",
+   "year": 1862,
+   "country": "United States",
+   "route": "War Department, Washington, and the headquarters of the Army of the Potomac <-> Union commanders",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 4521,
+    "unit": "mixed",
+    "measured": true,
+    "file": "addition_2026-12-22/transcription/no10_no_print.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Decoding the Civil War volunteers (Zooniverse, 2016-17), text field of the Huntington Digital Library page records; every page checked on its image by AI agents for Andrew Beling",
+    "image_quality": "good",
+    "corrections": 29,
+    "notes": "The file also holds U3 (mssEC 19 p. 7), counted under mssEC19-p1-7. Count includes headings, signatures and padding. Corrections in addition_2026-12-22/corrections.tsv."
+   }
+  },
+  {
+   "id": "mssEC16-22-no9",
+   "read": "read",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers, mssEC 16 pp. 158, [348], 368, 369 and mssEC 22 p. 147: five telegrams in Cipher No. 9 with no printed text found",
+   "date": "19 Mar - 22 Dec 1863",
+   "year": 1863,
+   "country": "United States",
+   "route": "War Department, Washington -> Fort Monroe; Army of the Potomac -> Navy Department; Secretary of State, Washington -> New York",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 402,
+    "unit": "mixed",
+    "measured": true,
+    "file": "addition_2026-12-22/transcription/no9_no_print.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Decoding the Civil War volunteers (Zooniverse, 2016-17), text field of the Huntington Digital Library page records; every page checked on its image by AI agents for Andrew Beling",
+    "image_quality": "good",
+    "corrections": 1,
+    "notes": "Count includes the file's heading lines, signatures and padding."
+   }
+  },
+  {
+   "id": "mssEC20-21-book5",
+   "read": "read",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers, mssEC 21 (item 10136) and mssEC 20 (item 6362), War Department Ciphers Sent: the 133 telegrams in Cipher Book No. 5",
+   "date": "14 Dec 1865 - 30 Jul 1867",
+   "year": 1866,
+   "country": "United States",
+   "route": "War Department, Washington -> Sheridan, Thomas, Canby, Sickles, Treasury agents and others",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Claude agents compared 72 telegrams with congressional documents of 1866-1868 and a few memoirs: 16 in print, 6 more outside the sample in whole or in part, 56 not found in the texts listed in SOURCES.tsv, which does not mean unpublished. The Papers of Ulysses S. Grant could not be checked. No telegram is called new. References in addition_2026-12-23/COLLATION.md.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 8681,
+    "unit": "mixed",
+    "measured": true,
+    "file": "addition_2026-12-23/lecture/ledger_text.txt",
+    "distinct": 4011
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Decoding the Civil War volunteers (Zooniverse, 2016-17), transc field of the Huntington Digital Library page records",
+    "corrections": 5,
+    "image_quality": "good",
+    "notes": "Six ledger pages checked on the images, four words and one date heading corrected. Count includes headings, padding words and the [n] numbering of the book words."
+   }
   }
  ],
  "system": {
@@ -207,20 +299,22 @@
    "cleartext context"
   ],
   "attack": "key from archive",
-  "human_role": "Earlier role unrecorded. For 12 Nov addition, Andrew Beling directed the research and requested continuation; OpenAI Codex agents acquired, read and collated the sources. No claim of human scholarly review.",
+  "human_role": "Earlier role unrecorded. For 12 Nov addition, Andrew Beling directed the research and requested continuation; OpenAI Codex agents acquired, read and collated the sources. No claim of human scholarly review. For the 22 Dec addition Andrew Beling directed the work; AI agents did it.",
   "tools": [
    "CONTENTdm API harvest (harvest.py)",
    "word-level key application (decode.py)",
    "addition_2026-11-12/decode_complete.py (hash-checked line-by-line application)",
-   "addition_2026-11-12/decode_selected.py (portable original 175-substitution reproduction)"
+   "addition_2026-11-12/decode_selected.py (portable original 175-substitution reproduction)",
+   "addition_2026-12-22/decode_no10.py (applies the rebuilt No. 10 table)"
   ],
   "models": [
    "claude-opus-5-5",
-   "OpenAI Codex (exact model identifier not recorded in artifact)"
+   "OpenAI Codex (exact model identifier not recorded in artifact)",
+   "claude-opus-5-6"
   ],
   "sessions": "unknown",
   "first_date": "2026-10-27",
-  "last_date": "2026-11-12"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -424,16 +518,85 @@
    "kind": "verification",
    "what": "Transcription doubts checked on the Huntington images by the contributor: Borman/Bormen (mssEC 15 p. [36]) is Bremen; rampart(s) (mssEC 24 pp. [6], [7]) is rampant(s); Whole (mssEC 01 p. 83) stays doubtful (Whale = cavalry by the print). Maintainer review (round 18): the eleven Echols values re-checked in key_1862_with_mssEC24.tsv (all present, filling A); SHA256SUMS verified; applied text equals the transcription apart from the glosses and headings, 1,115 glosses (185 with ?) as claimed. The printed Official Records volumes were not re-fetched here, so the alignment itself was not re-run.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Search for a copy of Cipher Book No. 10: Plum, Bates, Weber, the Huntington's item list and Stager's memoranda, the Friedman scan, National Archives guides, National Cryptologic Museum. None found; the museum's page names General Hooker's code clerk and shows no picture of the book.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "No. 10 telegrams of mssEC 16 and 22 aligned with their clear texts. After the test the table was completed from 280 telegrams, using every printed text held (277): 312 code words, 184 on two or more telegrams, 81 on one, 47 by the partner word of the printed line.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "Table frozen (local hash), run once on 31 telegrams of mssEC 16 kept back whole by a fixed seed: 226 of 235 code words given, 213 of 215 comparable values right; 1,000 shuffled tables 1.6% on average, 11.4% at best. Marks set beforehand: 85%, 90%, under 10%.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "U3 read, six of six. 66 No. 10 telegrams with no printed or online text found, U3 included: 321 code words, 309 given by the table; 57 read, 9 in part. All pages checked on the images. Five further telegrams are No. 9 and read with Plum's list; three of them had first been misread with No. 10. Three telegrams read earlier were then found in clear and agree in 24 of 24 comparable values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Open 1862 words compared with the glossed telegram books of McClellan (reel 63) and the Official Records: 14 closed, four earlier entries corrected, hour words listed, No. 9 dated to late July 1862.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Cipher Book No. 5, copy mssEC 51, pp. 1-4 and 17-40 read from the page images: 834 lines, 1,668 printed words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Book No. 5 on held-out pages of mssEC 21 and 20, rule and key hashed beforehand (locally): day and month words agree with the clear heading date in 117 of 120 places (200 random reassignments: at most 17); word-pair score -8.366 (200 shuffles: at most -9.437).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Second reader (AI agent) with only ledger text and key: 2,925 of 2,990 decisions agree (kappa 0.87). Five ledger pages checked on images; two words both readers had marked as holes proved to be mistranscriptions.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "133 telegrams of 1865-67 decoded with Book No. 5: 2,736 code words, 2 holes. Baldwin (Dec 1865) and Dealy telegrams use another filling and are left out.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Comparison with print, sample fixed beforehand (hashed locally): Claude agents compared 72 telegrams with 19 texts, 16 in print, 56 not found in the texts listed in SOURCES.tsv, which does not mean unpublished. Added afterwards, outside the rule: 927 of 1,009 printed words of 21 telegrams agree with the reading. One date heading corrected (21-56, 30 Nov 1866).",
+   "result": "partial"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-11-13",
+   "date": "2026-12-22",
    "verdict": "not applicable",
-   "notes": "No key was recovered from the ciphertext: the code-word values come from the period cipher books (Nos. 1, 2 and 9) and printed parallels, so there is no fitted key to test against chance"
+   "notes": "No key was recovered from the ciphertext: the code-word values come from the period cipher books (Nos. 1, 2 and 9) and printed parallels (No. 10 and the 1862 words), so there is no fitted key to test against chance. The rebuilt No. 10 table was tested on 31 telegrams kept back whole: 213 of 215 comparable values right, shuffled table 1.6% on average (addition_2026-12-22/test_held_out.tsv; frozen in our own log, not registered)."
   },
   "method": "read after matching with key from external sources",
-  "method_basis": "Message-specific surviving book matches: existing No.9 for T1-T11, matched No.2 for U1 and pp9-10, known No.1 for U2; most ledgers and No.10 U3 remain open.",
+  "method_basis": "Message-specific surviving book matches: existing No.9 for T1-T11, matched No.2 for U1 and pp9-10, known No.1 for U2. No. 10 has no surviving copy known to us: its table was rebuilt from ledger telegrams that are also printed in clear (22 Dec 2026) and tested once on telegrams kept back. 1862 words of that date rest on clerks' glosses in McClellan's telegram books and on printed parallels. Most ledgers remain open.",
   "contribution": [
    "transcription"
   ],
@@ -522,6 +685,59 @@
     "date": "2026-12-06",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1379",
     "note": "Brandon Murphy with AI agents: 212 1862 code words matched to the Official Records (88 on two or more telegrams), mssEC 15 with glosses; entries on one telegram are candidates only; the three tests did not meet their bar. Printed-parallel matches, not a recovered cipher book."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "Andrew Beling with AI agents: Cipher No. 10 rebuilt from printed parallels and tested; U3 and 56 telegrams with no printed or online text found read, nine in part; 14 open words of 1862 closed."
+   },
+   {
+    "who": "decodingcivilwar",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "Volunteer transcriptions of mssEC 16, 19 and 22, the text on which the No. 10 table and readings rest."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "published": true,
+    "note": "The Official Records print in clear nearly all of the 280 telegrams that prove the No. 10 table."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "published": true,
+    "source": "https://www.loc.gov/resource/mal.2025900/",
+    "note": "Burnside to Lincoln, 18 Dec 1862, received in cipher and written out at the War Department; Abraham Lincoln Papers, transcribed by the Lincoln Studies Center, Knox College. A clear text of one of the telegrams that prove the table."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "source": "https://archive.org/details/cu31924092908742",
+    "note": "W. R. Plum, The Military Telegraph during the Civil War (1882), vol. 1: p. 52 on Nos. 9, 10 and 12; appendix, No. 9 in full."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clerks' meanings over the code words in McClellan's telegram books C-10 and C-11, Library of Congress, McClellan Papers, reel 63."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "Brice Dudout with Claude agents: Cipher Book No. 5 (mssEC 51) transcribed and applied to mssEC 20 and 21."
+   },
+   {
+    "who": "decodingcivilwar",
+    "role": "transcription",
+    "note": "mssEC 20 and mssEC 21 ledger text."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "source": "https://hdl.huntington.org/digital/collection/p16003coll11/id/1167",
+    "note": "Cipher Book No. 5, meanings filled in by hand (mssEC 49-66)."
    }
   ],
   "texts": [
@@ -577,21 +793,19 @@
    },
    {
     "doc": "mssEC19-p1-7",
-    "label": "U3: No.10, clear frame only (mssEC19 p7)",
+    "label": "U3: Cipher No. 10 (mssEC19 p7)",
+    "reading_review": {"grade": "A", "by": "PR review of #3217 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "5 of 5 code words with the rebuilt No. 10 table. Read in full: a connected telegram. Ledger images not opened."},
     "transcription": "addition_2026-11-12/transcription/U3.txt",
-    "decryption": "addition_2026-11-12/decoded/U3.txt",
-    "reading": "addition_2026-11-12/reading/U3.md",
+    "decryption": "addition_2026-12-22/decoded/U3.txt",
+    "reading": "addition_2026-12-22/reading/U3.md",
     "language": "en",
-    "state": "read in part",
-    "read_share": 0.854,
-    "summary": "Prisoners leaving Cleveland are to pass a city under precautions against communication; city, coded ranks and signature/time remain unvalued.",
-    "note": "Body-only explicit-hole measure by v10_relabel.share: 35 words, 6 holes, 0 doubtful; denominator 41. Operator heading and post-signature possible check words remain in full transcript/literal and reading notes but are excluded from this body denominator; unresolved body tokens are holes. No percentage of total ledger claimed.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Author's agents (Andrew Beling, with AI agents)",
-     "date": "2026-11-12",
-     "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by OpenAI Codex AI agent (context-assisted; not a human review) before the rule of 14 Nov 2026, and merged in #576. Final consistency pass read the full supplied transcription, literal and partial clear-frame prose. Central sentences are coherent with six explicit holes and the tail separately retained. Grade applies only to this partial prose; no fresh glyph validation, missing codeword values, city identification or No.10 recovery is claimed. Reviewer previously contributed to source review and packaging."
-    }
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "cipher_markup": "**",
+    "summary": "Halleck to Brigadier General Lockwood, 5 February 1864: prisoners of war leaving Cleveland will pass through Baltimore; guard them well and let no one communicate with them.",
+    "note": "Code words only, marked ** in the reading file and counted by v10_relabel.py (words of their values); the rest of each telegram stands in clear in the ledger. Five code words, plus the hour word Viola; every value comes from other telegrams. Replaces the partial reading of 12 Nov 2026 (addition_2026-11-12/reading/U3.md, six holes)."
    },
    {
     "doc": "mssEC19-McPhail",
@@ -630,6 +844,67 @@
      "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by OpenAI Codex AI agent (context-assisted; not a human review) before the rule of 14 Nov 2026, and merged in #576. Read the complete selected body as English sentences with the explicit remaining holes and witness variants. Agent source review in REVIEW.md; printed p407 later checked by coordinator."
     },
     "contemporary": "addition_2026-11-12/printed_parallels.md"
+   },
+   {
+    "doc": "mssEC16-22-no10",
+    "label": "56 telegrams in Cipher No. 10 with no printed or online text found",
+    "reading_review": {"grade": "A", "by": "PR review of #3217 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "336 value words, no hole; decode_no10.py --check rerun. The opening of each telegram was read: connected English. Ledger images not opened."},
+    "transcription": "addition_2026-12-22/transcription/no10_no_print.txt",
+    "decryption": "addition_2026-12-22/decoded/no10_no_print.txt",
+    "reading": "addition_2026-12-22/reading/no10_read.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 336,
+    "holes": 0,
+    "cipher_markup": "**",
+    "summary": "Telegrams of McClellan, Burnside, Hooker, Halleck, Stanton, their staffs and President Johnson's office: the Antietam campaign, Stahel's promotion, the Mud March, supply and transport, and the secret commutation for Milligan, Bowles and Horsey.",
+    "note": "Code words only, marked ** in the reading file and counted by v10_relabel.py (words of their values); the rest of each telegram stands in clear in the ledger. Counted by code word: 245 of 245 given by the table; 20 of these telegrams have only one or two code words. The transcription and decoded files also hold U3 and the nine telegrams read in part."
+   },
+   {
+    "doc": "mssEC16-22-no10",
+    "label": "Nine telegrams in Cipher No. 10, one to three open words each",
+    "reading_review": {"grade": "B", "by": "PR review of #3217 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "85 of 97 value words. All nine read: the sense is clear, the open words are marked. Ledger images not opened."},
+    "transcription": "addition_2026-12-22/transcription/no10_no_print.txt",
+    "decryption": "addition_2026-12-22/decoded/no10_no_print.txt",
+    "reading": "addition_2026-12-22/reading/no10_in_part.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.876,
+    "cipher_words": 97,
+    "holes": 12,
+    "cipher_markup": "**",
+    "summary": "Hooker's defence of General Butterfield, sent to Senators Morgan and Harris; Meigs on water, troops and the railroads in 1863; Stanton orders the arrest of a Mrs. Smith; an escort to New Mexico; a railroad guard; and Dana's order that General Carrington be held in custody.",
+    "note": "Code words only, marked ** in the reading file and counted by v10_relabel.py (words of their values); the rest of each telegram stands in clear in the ledger. Counted by code word 59 of 71. Open: Opal, Roland, lamb, lady, white, youth, irving, growl, reward (twice), romance, topple; guesses are given in the notes and counted as holes. The allowance for short texts is not used."
+   },
+   {
+    "doc": "mssEC16-22-no9",
+    "label": "Five telegrams in Cipher No. 9 with no printed text found",
+    "reading_review": {"grade": "A", "by": "PR review of #3217 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "47 of 47 value words. Read: connected telegrams. Ledger images not opened."},
+    "transcription": "addition_2026-12-22/transcription/no9_no_print.txt",
+    "decryption": "addition_2026-12-22/decoded/no9_no_print.txt",
+    "reading": "addition_2026-12-22/reading/no9_read.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 47,
+    "holes": 0,
+    "cipher_markup": "**",
+    "summary": "Meigs on landing troops at Locust Point; Butterfield tells G. V. Fox that the enemy's signal system has been taken; the Secretary of State has ships and passengers searched at New York in December 1863.",
+    "note": "Code words only, marked ** in the reading file and counted by v10_relabel.py (words of their values); the rest of each telegram stands in clear in the ledger. Values from No. 9 as Plum printed it in 1882."
+   },
+   {
+    "doc": "mssEC20-21-book5",
+    "label": "mssEC 20 and 21, 133 telegrams in Cipher Book No. 5 (Dec 1865 - Jul 1867)",
+    "transcription": "addition_2026-12-23/lecture/ledger_text.txt",
+    "decryption": "addition_2026-12-23/lecture/reading.md",
+    "reading": "addition_2026-12-23/lecture/reading_plain.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.999,
+    "reading_review": {"grade": "B", "by": "PR review of #3253 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "About 50 of the 133 telegrams read in the plain text: connected English; grammar rough where the first of several book forms is used, and a few word splits of the clerks left as written. final.py rerun: 2,734 of 2,736. Images not opened."},
+    "summary": "War Department telegrams of early Reconstruction: Sheridan on the Rio Grande and at New Orleans, the suspected slaver Virgin in May 1866, the Memphis election of August 1867, the removal of state officers in Louisiana, Treasury inquiries at New Orleans.",
+    "note": "Share over code words only: 2,734 of 2,736. reading.md is the literal decode, reading_plain.md writes out the clerks' split words and puns. One six-word service telegram is under 0.95. Reading grade left to a reviewer."
    }
   ],
   "key_file": [
@@ -637,7 +912,12 @@
    "key_book9_mssEC67.tsv",
    "key_1862_echols.tsv",
    "addition_2026-11-12/key_book2_selected.tsv",
-   "addition_2026-11-12/key_book1_selected.tsv"
+   "addition_2026-11-12/key_book1_selected.tsv",
+   "addition_2026-12-22/key_book10_rebuilt.tsv",
+   "addition_2026-12-22/hours_book10.tsv",
+   "addition_2026-12-22/key_book9_plum_words.tsv",
+   "addition_2026-12-22/key_1862_additions.tsv",
+   "addition_2026-12-23/cle/key_book5_mssEC51.tsv"
   ],
   "provenance": "mixed"
  }

@@ -1,0 +1,386 @@
+[
+ {
+  "title": "Pedro Ferriz, bishop of Tarazona, to Juan II of Aragon, Rome, 23 July 1475: letter wholly in cipher (its same-day sibling to Juan Coloma is decrypted on DECODE R9483)",
+  "year": 1475,
+  "date": "23 July 1475",
+  "correspondents": "Pedro Ferriz, bishop of Tarazona → Juan II of Aragon",
+  "place": "Rome",
+  "language": "Latin",
+  "region": "Papacy",
+  "period": "15th century",
+  "shelfmark": "Real Academia de la Historia (Madrid), Colección Salazar y Castro, A-7 (RAH signatura 9/7), f. 172",
+  "folio_note": "Index row 3: f. 172, to the king, wholly in cipher. The letter of the same day to the secretary Juan Coloma (index row 2, f. 173, Latin with the rest in cipher; Galende Díaz 1994 cites it as sign. 9/7, folio 173) is DECODE R9483 (9/7 ff. 173-174, Pedro Ferriz, Rome, 1475, cleartext and plaintext Latin), whose status in the repository copy of the DECODE list is '1', which queue.py and digest.py map to 'Decrypted'. That letter is therefore not open, and is no longer part of this record. f. 172 is not on the DECODE list by folio.",
+  "cls": "B",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "status": "Index description only; no image of f. 172 seen. No decipherment of f. 172 is recorded in the index or found on the DECODE list. Second reader: the record may stand for f. 172 alone. The likely key is the one that decrypts R9483 (same writer, same day); that the two letters share a key is assumed, not shown.",
+  "why": "The Aragonese king's agent in Rome writes to the king wholly in cipher; a same-day decrypted sibling makes it likely readable.",
+  "score_note": "Scored from the index wording; no leaf seen.",
+  "verify": "Open DECODE R9483 (images and its decipherment); apply its key to A-7 f. 172, for which an image must be obtained.",
+  "source": "Badator (artxibo.euskadi.eus) export of the RAH Salazar y Castro index, repository copy research/sweep_2026-11-15_chrome_wave10/badator_rows.json, row 2, 3",
+  "links": [
+   {
+    "label": "Badator search (Colección Salazar y Castro index)",
+    "href": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/maintSimple?locale=es"
+   },
+   {
+    "label": "DECODE R9483",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/9483"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane rah",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Badator export of the Salazar y Castro index, row 3, A-7, f. 172 (row 2, f. 173, is the Coloma letter). The RAH digital library OAI feed (records read 23 Dec 2026) lists Salazar y Castro items only under index numbers from 18303 up, so this volume is not among them.",
+    "extent": "1 letter (f. 172); sign count not known",
+    "cipher": "Index wording (row 3, f. 172): 'Carta de don Pedro Ferriz, obispo de Tarazona, a Juan II de Aragón. | Original, en cifra toda ella.'"
+   },
+   "prior_art": {
+    "decode": "R9483 (RAH 9/7 ff. 173-174, Pedro Ferriz, Rome, 1475, Latin) has status '1' = Decrypted in the repository copy of the DECODE list (decode_updates/queue.py and research/catalogue_harvest/decode/digest.py: 1 Decrypted, 2 Non-decrypted, 3 Partially decrypted, 4 N/A). The lane read status 1 as 'no decipherment noted'; that was wrong. R9483 is the f. 173 letter to Coloma. The record itself was not opened (DECODE was not among the hosts of this check). Its sibling R9484 (Leonor, 9/7 ff. 180-181) is also status 1, and research/oldest/CANDIDATES.md says it was read by Tomokiyo.",
+    "tomokiyo": "Tomokiyo, 'Spanish Ciphers before Accession of King Ferdinand: 1470-1479' (2018) reconstructs four ciphers of Ferdinand's letters to Juan II; search results do not mention Ferriz. The paper itself was not opened.",
+    "lasry": "known.py on the shelfmark and correspondents (it searches the repository's own lists): no entry for this letter. Lasry's papers not searched separately.",
+    "edition": "Galende Díaz 1994, pp. 160-161, lists the letter with no decipherment cited (repository note, research/oldest/CANDIDATES.md B4). No edition found by web search.",
+    "literature": "Two web searches, 23 Dec 2026: biography of Ferriz only; no study of this cipher."
+   },
+   "key_check": "Likely key: the one that decrypts DECODE R9483 (same writer and day); not obtained here. targets/garcilaso1498/NOTES.md says the R9483-R9485 letters use a system different from the Garci Lasso cipher.",
+   "duplicates": "known.py '1475 / Ferriz / A-7': mentioned only as a comparison in other entries; not an entry or lead.",
+   "searches": [
+    {
+     "query": "Ferriz Tarazona Coloma 1475 cifra Juan II Roma Galende Díaz criptografía Salazar",
+     "result": "Biographical pages only; no reading"
+    },
+    {
+     "query": "Tomokiyo Spanish Ciphers before Accession of King Ferdinand 1470-1479 Ferriz",
+     "result": "Paper found; its abstract covers Ferdinand's letters to Juan II, Ferriz not named"
+    },
+    {
+     "query": "\"Pedro Ferriz\" obispo Tarazona 1475 carta cifra Juan II (Second reader web search, 23 Dec 2026)",
+     "result": "Biographies only (agent of Juan II at Rome 1474-79, d. 1478); nothing on the cipher or a reading"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Federico (Fadrique) of Naples to Ferdinand the Catholic, 27 December, dated 1483 in the index: letter mostly in cipher",
+  "year": 1483,
+  "date": "27 December 1483 in the index; doubtful, as it is signed as king and Federico reigned from 1496",
+  "correspondents": "Federico (Fadrique), king of Naples ('Fadrique II, rey de Nápoles' in the index) → Ferdinand the Catholic",
+  "place": "Not stated",
+  "language": "unknown",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Real Academia de la Historia (Madrid), Colección Salazar y Castro, A-10, f. 12",
+  "folio_note": "Two leaves in folio, signed by the king.",
+  "cls": "B",
+  "importance": 4,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Index description only; no image of the leaf found online and none seen. No decipherment is recorded in the index.",
+  "why": "A Neapolitan king's own cipher letter to Ferdinand, in the years before the partition of his kingdom if the index date is wrong.",
+  "score_note": "Scored from the index wording; no leaf seen.",
+  "verify": "Obtain A-10 f. 12; settle the year; compare the signs with Aragonese chancery ciphers of Naples.",
+  "source": "Badator (artxibo.euskadi.eus) export of the RAH Salazar y Castro index, repository copy research/sweep_2026-11-15_chrome_wave10/badator_rows.json, row 10",
+  "links": [
+   {
+    "label": "Badator search (Colección Salazar y Castro index)",
+    "href": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/maintSimple?locale=es"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane rah",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Badator export of the Salazar y Castro index, row(s) 10, A-10, f. 12. The RAH digital library OAI feed (records read 23 Dec 2026) lists Salazar y Castro items only under index numbers from 18303 up, so this volume is not among them.",
+    "extent": "1 letter, two leaves; sign count not known",
+    "cipher": "Index wording (row 10): 'Carta de Fadrique II, rey de Nápoles, a Fernando el Católico, ofreciéndosele con todos sus súbditos. El resto de la carta en cifra. | Original, con la firma del Rey, en dos hojas en folio.'"
+   },
+   "prior_art": {
+    "decode": "Repository copy of the DECODE list (10,106 records) searched for the names: no record of this letter.",
+    "tomokiyo": "Web search of Tomokiyo's pages by topic: nothing on a letter of Federico.",
+    "lasry": "known.py on the shelfmark and correspondents (it searches the repository's own lists): no entry for this letter. Lasry's papers not searched separately.",
+    "edition": "Not found in the printed letters that the search returned; Bergenroth's calendar was not checked for this letter.",
+    "literature": "Web search 23 Dec 2026: only the Great Captain letters read by the CNI in 2018, which are other letters."
+   },
+   "key_check": "No key known. The keys of the Catholic Monarchs' envoys (RAH 9/15) were not tested: no image.",
+   "duplicates": "known.py and a name search (Fadrique, Federico of Naples) of catalogue and leads: none. Second reader: A-10 also holds catalogue 1041 (f. 3), 1043 (f. 9), 1059 (f. 17), 1061 (f. 20) and 1066 (f. 21), other letters; none is this one. The folio order (f. 9 of the 1470s, f. 17 of 1503) does not settle the year.",
+   "searches": [
+    {
+     "query": "Fadrique Federico de Nápoles carta a Fernando el Católico 27 diciembre cifra Salazar y Castro A-10",
+     "result": "Great Captain letters only; nothing on this letter"
+    },
+    {
+     "query": "Fadrique rey de Nápoles carta Fernando el Católico cifra Salazar y Castro A-10 (Second reader web search, 23 Dec 2026)",
+     "result": "Great Captain letters (CNI 2018) and a Ferrante letter only; nothing on this letter"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Juan de Castro y de Pinós, bishop, to his brother Francisco, lord of Évol, 6 July 1516: letter in cipher",
+  "year": 1516,
+  "date": "6 July 1516 (index); see the folio note on the writer",
+  "correspondents": "Juan de Castro y de Pinós, bishop ('obispo de Jorgeto' in the index) → Francisco de Castro y de Pinós, lord of Évol",
+  "place": "Not stated",
+  "language": "unknown",
+  "region": "Spain",
+  "period": "1497-1559",
+  "shelfmark": "Real Academia de la Historia (Madrid), Colección Salazar y Castro, A-16, f. 103",
+  "folio_note": "f. 104 is the address leaf; f. 105 blank. 'Jorgeto' is presumably Girgenti (Agrigento). Juan de Castro, cardinal-bishop of Agrigento and son of Pedro Galcerán de Castre-Pinós and the viscountess of Évol, died in Rome in 1506 (web search, Wikipedia and Catholic-Hierarchy, not checked in print); if he is the writer, the index year 1516 is wrong, and if the year is right, the writer is another man. Not settled.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Index description only; no image of the leaf found online and none seen. No decipherment is recorded in the index.",
+  "why": "A private cipher between two brothers of an Aragonese noble house, outside the royal chancery's shared ciphers.",
+  "score_note": "Scored from the index wording; no leaf seen.",
+  "verify": "Obtain A-16 ff. 103-104; identify the see.",
+  "source": "Badator (artxibo.euskadi.eus) export of the RAH Salazar y Castro index, repository copy research/sweep_2026-11-15_chrome_wave10/badator_rows.json, row 57",
+  "links": [
+   {
+    "label": "Badator search (Colección Salazar y Castro index)",
+    "href": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/maintSimple?locale=es"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane rah",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Badator export of the Salazar y Castro index, row(s) 57, A-16, f. 103. The RAH digital library OAI feed (records read 23 Dec 2026) lists Salazar y Castro items only under index numbers from 18303 up, so this volume is not among them.",
+    "extent": "1 letter, one leaf; sign count not known",
+    "cipher": "Index wording: 'Carta de D. Juan de Castro y de Pinós, obispo de Jorgeto, a su hermano ... | Original, en cifra.'"
+   },
+   "prior_art": {
+    "decode": "Repository copy of the DECODE list (10,106 records) searched for the names: no record of this letter.",
+    "tomokiyo": "Not searched separately for this name.",
+    "lasry": "known.py on the shelfmark and correspondents (it searches the repository's own lists): no entry for this letter. Lasry's papers not searched separately.",
+    "edition": "No edition found by web search.",
+    "literature": "Web search 23 Dec 2026: genealogies of the Castro-Pinós family, none mentioning the letter."
+   },
+   "key_check": "No key known.",
+   "duplicates": "Name search of catalogue and leads: none.",
+   "searches": [
+    {
+     "query": "Juan de Castro y de Pinós obispo carta cifrada 1516 a su hermano Francisco de Castro y de Pinós vizconde de Evol cifra",
+     "result": "Family genealogies only; no letter, no reading"
+    },
+    {
+     "query": "Juan de Castro y Pinós obispo Agrigento Girgenti carta cifra hermano Francisco Évol (Second reader web search, 23 Dec 2026)",
+     "result": "Biography of Cardinal Juan de Castro (1431-1506), bishop of Agrigento from 1479; nothing on the letter or a reading"
+    }
+   ]
+  }
+ },
+ {
+  "title": "The marquis of La Padula to Charles V, Naples, 20 April (no year): letter in cipher",
+  "year": 1519,
+  "date": "20 April, no year; between 1519 and 1556, as it is addressed to the emperor",
+  "correspondents": "Marquis of La Padula → Charles V",
+  "place": "Naples",
+  "language": "unknown",
+  "region": "Italy",
+  "period": "1497-1559",
+  "shelfmark": "Real Academia de la Historia (Madrid), Colección Salazar y Castro, N-23, f. 43",
+  "folio_note": "One leaf, autograph signature; the index gives no year.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Index description only; no image of the leaf found online and none seen. No decipherment is recorded in the index.",
+  "why": "A Neapolitan noble writing to the emperor in cipher; no other cipher letter of this sender is in the index export.",
+  "score_note": "Scored from the index wording; no leaf seen.",
+  "verify": "Obtain N-23 f. 43; compare with the Naples ciphers of 1517-27 (catalogue 854 and Kolosova's thesis).",
+  "source": "Badator (artxibo.euskadi.eus) export of the RAH Salazar y Castro index, repository copy research/sweep_2026-11-15_chrome_wave10/badator_rows.json, row 1859",
+  "links": [
+   {
+    "label": "Badator search (Colección Salazar y Castro index)",
+    "href": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/maintSimple?locale=es"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane rah",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Badator export of the Salazar y Castro index, row(s) 1859, N-23, f. 43. The RAH digital library OAI feed (records read 23 Dec 2026) lists Salazar y Castro items only under index numbers from 18303 up, so this volume is not among them.",
+    "extent": "1 letter, one leaf; sign count not known",
+    "cipher": "Index wording: 'Carta del marqués de la Pádula al emperador Carlos V, en cifra. | Original, con firma autógrafa.'"
+   },
+   "prior_art": {
+    "decode": "Repository copy of the DECODE list (10,106 records) searched for the names: no record of this letter.",
+    "tomokiyo": "Not searched separately for this name.",
+    "lasry": "known.py on the shelfmark and correspondents (it searches the repository's own lists): no entry for this letter. Lasry's papers not searched separately.",
+    "edition": "Not found in the repository's harvest of the Calendar of State Papers, Spain, 1521-29, by volume and folio; other years not checked.",
+    "literature": "Web search 23 Dec 2026: Kolosova's 2017 Valencia thesis studies 78 letters between Charles V and his agents in Italy, 1521-27; it was not opened to see if this one is among them."
+   },
+   "key_check": "No key known for this sender. A shared Naples cipher is possible and cannot be tested without the image.",
+   "duplicates": "Name search of catalogue and leads (Pádula, Padula): none. Second reader: N-23 also holds catalogue 1046 (ff. 34-35), 1047 (f. 40) and 1049 (f. 36), letters to the Catholic Monarchs; none is this one.",
+   "searches": [
+    {
+     "query": "marqués de la Padula carta en cifra a Carlos V Nápoles 20 abril Salazar y Castro N-23",
+     "result": "No record of the letter; general studies of Charles V's ciphers only"
+    },
+    {
+     "query": "\"marqués de la Padula\" Carlos V Nápoles carta cifra (Second reader web search, 23 Dec 2026)",
+     "result": "Studies of Charles V's Naples ciphers of 1547 and others; Padula not named"
+    },
+    {
+     "query": "\"marchese della Padula\" Cardona 1520 Napoli (Second reader web search, 23 Dec 2026)",
+     "result": "The title was held by the Cardona (Maria de Cardona, marchesa della Padula, 1509-1563); nothing on the letter"
+    }
+   ]
+  }
+ },
+ {
+  "title": "The Count of La Roca to Luis Méndez de Haro, Milan, 20 April 1644: letter partly in undeciphered cipher",
+  "year": 1644,
+  "date": "20 April 1644",
+  "correspondents": "Juan Antonio de Vera y Figueroa, Count of La Roca → Luis Méndez de Haro",
+  "place": "Milan",
+  "language": "Spanish",
+  "region": "Italy",
+  "period": "1611-1650",
+  "shelfmark": "Real Academia de la Historia (Madrid), Colección Salazar y Castro, A-88, ff. 86-87",
+  "folio_note": "The Count's other cipher letters of 1643-44 in the volume (for example ff. 93-94 and 118-119) carry marginal decipherments; this one does not.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 5,
+  "difficulty": 2,
+  "status": "Index description only; no image of the leaf seen. The index says outright that no decipherment follows ('sin que se encuentre descifrada a continuación'). Second reader: the record may stand. Under the vetting bar a key in the volume does not block a lead with no known decipherment; this letter has none, while its siblings of 16 December 1643 (ff. 118-119) and 15 June 1644 (ff. 93-94) are 'descifrados/descifradas al margen, en letra de la época'. That this letter uses the same key is assumed, not shown, and no reading of it was found in print.",
+  "why": "News of the political and military state of Italy to the king's minister, left undeciphered while its siblings give the likely key.",
+  "score_note": "Scored from the index wording; no leaf seen.",
+  "verify": "Obtain A-88 ff. 86-87 with ff. 93-94 and 118-119, rebuild the key from the marginal decipherments and read it.",
+  "source": "Badator (artxibo.euskadi.eus) export of the RAH Salazar y Castro index, repository copy research/sweep_2026-11-15_chrome_wave10/badator_rows.json, row 1726",
+  "links": [
+   {
+    "label": "Badator search (Colección Salazar y Castro index)",
+    "href": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/maintSimple?locale=es"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane rah",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Badator export of the Salazar y Castro index, row(s) 1726, A-88, ff. 86-87. The RAH digital library OAI feed (records read 23 Dec 2026) lists Salazar y Castro items only under index numbers from 18303 up, so this volume is not among them.",
+    "extent": "1 letter, two leaves; sign count not known",
+    "cipher": "Index wording: 'Original, en parte en cifra, sin que se encuentre descifrada a continuación.'"
+   },
+   "prior_art": {
+    "decode": "Repository copy of the DECODE list (10,106 records) searched for the names: no record of this letter.",
+    "tomokiyo": "Web search by topic: nothing on this sender's cipher.",
+    "lasry": "known.py on the shelfmark and correspondents (it searches the repository's own lists): no entry for this letter. Lasry's papers not searched separately.",
+    "edition": "Fifty-two letters of the Count, 1639-48, are described in a bookseller's or library notice; no printed text of this one found.",
+    "literature": "Web search 23 Dec 2026: studies of the Count's career, none on the cipher."
+   },
+   "key_check": "Key in the volume: marginal decipherments on ff. 93-94 and 118-119 (index rows 1727 and 1724). Not held here.",
+   "duplicates": "Name search of catalogue and leads: none.",
+   "searches": [
+    {
+     "query": "conde de la Roca Milán 1644 carta cifra Luis Méndez de Haro Salazar y Castro A-88",
+     "result": "Biographical studies and a notice of 52 letters 1639-48; no reading of this letter"
+    },
+    {
+     "query": "\"conde de la Roca\" Milán 1644 cartas Luis de Haro cifra Salazar y Castro (Second reader web search, 23 Dec 2026)",
+     "result": "Biographical studies (in Milan about two years, back to Spain via France in 1644); nothing on the cipher or this letter"
+    }
+   ]
+  }
+ },
+ {
+  "title": "List of the officers and soldiers of the Spanish army of Italy, 3 April 1650, largely in cipher",
+  "year": 1650,
+  "date": "3 April 1650 (date of the state described; the manuscript is undated)",
+  "correspondents": "Not stated; filed among the papers of Luis Méndez de Haro",
+  "place": "Italy",
+  "language": "Spanish",
+  "region": "Italy",
+  "period": "1611-1650",
+  "shelfmark": "Real Academia de la Historia (Madrid), Colección Salazar y Castro, A-97, ff. 115-118",
+  "folio_note": "f. 119 blank. The list names the captains of the companies.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Index description only; no image of the leaf found online and none seen. No decipherment is recorded in the index.",
+  "why": "A ciphered army list: names of units and captains and troop numbers give a rigid layout that helps a break.",
+  "score_note": "Scored from the index wording; no leaf seen.",
+  "verify": "Obtain A-97 ff. 115-118; compare its signs with the 1646-56 ciphers of Juan José de Austria and Haro.",
+  "source": "Badator (artxibo.euskadi.eus) export of the RAH Salazar y Castro index, repository copy research/sweep_2026-11-15_chrome_wave10/badator_rows.json, row 1755",
+  "links": [
+   {
+    "label": "Badator search (Colección Salazar y Castro index)",
+    "href": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/maintSimple?locale=es"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane rah",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Badator export of the Salazar y Castro index, row(s) 1755, A-97, ff. 115-118. The RAH digital library OAI feed (records read 23 Dec 2026) lists Salazar y Castro items only under index numbers from 18303 up, so this volume is not among them.",
+    "extent": "4 leaves; sign count not known",
+    "cipher": "Index wording: 'Manuscrito, en letra de la época, en gran parte en cifra.'"
+   },
+   "prior_art": {
+    "decode": "Repository copy of the DECODE list (10,106 records) searched for the names: no record of this letter.",
+    "tomokiyo": "Not searched separately.",
+    "lasry": "known.py on the shelfmark and correspondents (it searches the repository's own lists): no entry for this letter. Lasry's papers not searched separately.",
+    "edition": "No edition found by web search.",
+    "literature": "Web search 23 Dec 2026: only a 1693 Barcelona list of the same kind."
+   },
+   "key_check": "No key identified. Haro's correspondents' keys of 1648-56 (see leads 1087 and 1088) are candidates and were not tested: no image.",
+   "duplicates": "known.py and shelfmark search: the A-97 entries (1090, 2875, 3775, 3776, 3780) are other folios and senders.",
+   "searches": [
+    {
+     "query": "Relación de los oficiales y soldados del ejército de Italia 3 de abril de 1650 Salazar y Castro A-97 cifra",
+     "result": "No record of this list; a 1693 list only"
+    },
+    {
+     "query": "\"relación de los oficiales y soldados\" ejército de Italia 1650 cifra (Second reader web search, 23 Dec 2026)",
+     "result": "Studies of the army of Milan in the 17th century; no 1650 list, no reading"
+    }
+   ]
+  }
+ }
+]

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6700",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 828–829, PDF pp. 128–129",
       "date": "27 October 1920",
       "year": 1920,
@@ -43,16 +43,16 @@
   },
   "conditions": {
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12",
-    "human_role": "Andrew Beling directed the archive and fitting work with AI agents. GPT-6.3 Astra (high) ran the column searches. GPT-6.2 Sol (high) transcribed and rechecked the archive, froze the projection-first reading, matched the edition and built the dossier.",
-    "models": ["GPT-6.2 Sol (high)", "GPT-6.3 Astra (high)"],
+    "last_date": "2026-12-24",
+    "human_role": "Andrew Beling directed the archive and fitting work with AI agents. GPT-6.3 Astra (high) ran the column searches. GPT-6.2 Sol (high) transcribed and rechecked the archive, froze the projection-first reading, matched the edition and built the dossier. Claude Opus 5.6 wrote out the marked Russian reading and the English translation.",
+    "models": ["GPT-6.2 Sol (high)", "GPT-6.3 Astra (high)", "Claude Opus 5.6"],
     "attack": "ciphertext-only",
     "inputs": ["images", "transcription"],
     "prior_solution": {
       "exists": "in print",
       "found": "after reading",
       "used": false,
-      "where": "The complete underlying circular was printed in Documents on the Foreign Policy of the USSR, vol. III (1959), no. 150, pp. 295–296. The print was located after the fit and frozen interpretation. It corroborated the historical match and editorial readings afterward."
+      "where": "The complete underlying circular was printed in Documents on the Foreign Policy of the USSR, vol. III (1959), no. 150, pp. 295–296. The print was located after the fit and frozen interpretation. It corroborated the historical match and editorial readings afterward. The spelling of two surnames in reading_ru.md is taken from it and marked."
     },
     "tools": ["Ragged-column simulated annealing", "Four-gram scoring for Russian transliteration", "Fixed-order positional replay"]
   },
@@ -60,10 +60,11 @@
     {"date": "2026-12-12", "kind": "transcription", "result": "worked", "what": "GPT-6.2 Sol (high) transcribed both folios and retained the short terminal group and one masked glyph. The separate image row check agrees throughout."},
     {"date": "2026-12-12", "kind": "solver", "result": "worked", "technique": ["simulated annealing", "language-model scoring"], "what": "GPT-6.3 Astra (high) screened widths 11–34 on the complete observed body and fitted a candidate width-26 order."},
     {"date": "2026-12-12", "kind": "control", "result": "worked", "what": "GPT-6.3 Astra (high) reran width 26 with 39 shuffled refits. The observed score was 1.33443531 and the maximum shuffle scored −0.23668786. GPT-6.2 Sol (high) reproduced all trial rows twice."},
-    {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "GPT-6.2 Sol (high) froze the interpretation from the projection. The 1959 text subsequently identified its complete underlying circular and corroborated names, clauses and the likely value of the masked letter."}
+    {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "GPT-6.2 Sol (high) froze the interpretation from the projection. The 1959 text subsequently identified its complete underlying circular and corroborated names, clauses and the likely value of the masked letter."},
+    {"date": "2026-12-24", "kind": "reading", "result": "partial", "what": "The key output written out as Russian sentences and translated into English, with AI agents. Every corrected letter is marked (30 holes in 129 words), and so are the two surnames spelled from the 1959 print. check_marks.py compares the marks with words.tsv."}
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "partial",
     "first_break": false,
     "method": "key recovered from ciphertext-only",
@@ -81,27 +82,36 @@
       "score": 1.3344353067639894,
       "notes": "Best shuffle −0.23668786. Width selected using this ciphertext. The model averages over all 874 slots, including the mask. The prior printed circular was located after fitting and reading."
     },
+    "fraction_read": 0.767,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "count_words.py on words.tsv: 99 of the 129 words of the circular printed in 1959 (DVP SSSR III, no. 150) stand exactly in the key output, 30 holes: 27 words with a corrupted letter, the masked slot 773, and two spellings that differ from the print (OFFICIALQNAIA, MEEROVICHU). X, STOP and two damaged marks are excluded. First counted 2026-12-18, checked with the same result on 2026-12-23, both by AI agents. With the two spellings, 101 of 129.",
     "provenance": "contributed",
     "credits": [
       {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "Catalogue vetting identified the Warsaw intercept, its continuation and the signed dispatch.", "source": "https://cyphersolver.com/solve/6700.html"},
       {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed and rechecked the full two-leaf Warsaw transmission.", "source": "evidence/groups.tsv"},
-      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, fitted the provisional order from ciphertext and matched the transmission to the already published circular. The 1959 editors have priority for publication of the text.", "covers": "provisional cipher order for dispatch 6985", "source": "RECOVERY.md"}
+      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, fitted the provisional order from ciphertext and matched the transmission to the already published circular. The 1959 editors have priority for publication of the text.", "covers": "provisional cipher order for dispatch 6985", "source": "RECOVERY.md"},
+      {"who": "dvp-iii-1959", "role": "prior solution", "date": "1959", "source": "https://dvp.sssr.su/III.pdf", "covers": "the complete text of the circular", "note": "Documents on the Foreign Policy of the USSR, vol. III (Moscow, 1959; ed. G. A. Belov et al.), no. 150, pp. 295-296, prints the complete circular of 25 October 1920. Found after the fit and the frozen projection reading; used to measure the projection."}
     ],
     "gaps": [
-      {"item": "Doubtful wire glyph", "blocker": "workable", "detail": "One overstroked glyph at wire slot 773. The printed circular supports U at output 858. The literal mask is preserved."},
-      {"item": "Relationship of the three dates", "blocker": "workable", "detail": "The print is dated 25 October, the signed Warsaw dispatch 27 October and its radio heading 28 October. The print does not give a 6985 serial and the transmitter’s exact dispatch sequence remains open."},
-      {"item": "Scope of the order", "blocker": "workable", "detail": "The shuffled refits use this transmission. Neither a period key nor key reuse on another telegram has been established."}
+      {"item": "27 words with a corrupted letter", "blocker": "needs-physical-access", "detail": "The faults stand in the Polish intercept copy, the only one known. A cleaner copy would have to come from the Soviet outgoing file or another intercept."},
+      {"item": "Doubtful wire glyph", "blocker": "illegible", "detail": "One overstroked glyph at wire slot 773, inspected on the only known copy. The printed circular supports U at output 858. The literal mask is preserved."},
+      {"item": "Relationship of the three dates", "blocker": "needs-physical-access", "detail": "The print is dated 25 October, the signed Warsaw dispatch 27 October and its radio heading 28 October. The print does not give a 6985 serial and the transmitter’s exact dispatch sequence remains open."},
+      {"item": "Scope of the order", "blocker": "no-key-material", "detail": "The shuffled refits use this transmission. Neither a period key nor key reuse on another telegram has been established."}
     ],
     "texts": [
       {
         "doc": "6700",
         "label": "Berlin transmission of Chicherin’s 25 October circular",
+        "reading_review": {"grade": "A", "by": "PR review of #3633 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian official prose; the 30 marked holes are single corrupted letters or names and do not break the sense."},
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
         "summary": "The circular directs Soviet representatives to publicize diplomatic notes. Chicherin reports allegations involving Latvian leaders, accuses the Entente and recounts an exchange in the Berdichev armistice commission.",
-        "note": "The complete circular is publicly printed. The projected text retains its literal corruptions and the mask. The adapter checks selected examples and the profile carries no reading share."
+        "note": "99 of 129 words exact against the circular printed in 1959, 30 holes (words.tsv, evidence/print-word-match.tsv). The complete text was first published by the 1959 editors. reading_ru.md is made from the key output, with every corrected letter in square brackets and the two surnames spelled from the print in braces. The projection keeps its literal corruptions and the mask.", "read_share": 0.767, "cipher_words": 129, "holes": 30
       }
     ]
   }

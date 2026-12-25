@@ -1,0 +1,5 @@
+# Consigne copiste du chiffre
+Lettre diplomatique de 1797-1798 en groupes numeriques (1 a 3 chiffres) separes par des points. Une MARQUE peut etre posee au-dessus du groupe. Notation collee au nombre : `-` barre ; `"` deux petits traits ; `°` petit rond ; `+` croix ; rien = aucune marque. Doute : `?` apres le groupe.
+Fichier : une ligne manuscrite par ligne, `L01 409- 397° 29- ...`, numerotees de haut en bas par page. Commentaires seulement apres ` # `. Trait long de remplissage : ignorer (le dire apres #). Un groupe non lisible : `[...]`.
+Methode : apercu.jpg pour compter les lignes, puis chaque bande rXcY.jpg (les bandes se recouvrent). Transcrire avec l'image ouverte, une ligne a la fois, compter les groupes. Attention 4/7, 2/7, 0/8, 1/7, 3/5, 6/0. Agrandir au besoin.
+Interdits : n'ouvrir AUCUN autre fichier du projet que cette consigne et les dossiers de bandes nommes ; ni cle, ni table, ni clair, ni autre transcription ; pas de reseau ; ne rien supprimer ; ne pas deviner d'apres le sens.

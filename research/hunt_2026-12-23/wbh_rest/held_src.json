@@ -1,0 +1,224 @@
+[
+ {
+  "v": "654_2",
+  "p": "31-32",
+  "title": "Soviet radiogram no. 108/chf, Black Sea coast, 2 February 1922 (L.dz. 3697/w): digit-pair substitution, key recovered here from the ciphertext",
+  "reason": "Readable. The message is a simple substitution of digit pairs, read as one stream from the first digit. An annealing solve against a Russian 4-gram model, checked by hand, gives (unknown pairs as ·): '·ч·совп···ращениепроводнр···догорконторынормальноанапоипрееращениепроводгр·прекращениетелефогаясвязьудоллетворительнаязаисключемимпоитасуджубскоикосы', i.e. 'stoppage of the wires ... to the town office normal ... stoppage ... telephone connection satisfactory except ... the Sudzhuk spit'. Pairs found: 21 а, 23 б, 24 л, 25 в, 26 м, 27 г, 28 н, 29 д, 31 е, 32 о, 33 ж, 34 п, 35 з, 36 р, 37 и, 38 с, 39 к, 42 т, 44 у, 46 ф, 64 ч, 68 щ, 72 ы, 74 ь, 78 ю, 82 я. 57, 11, 30, 63, 13, 51, 55 and 49 are still open. The same key reads two more messages in I.301.8.657 part 1 (next entries). Proposed as a new target folder, not a catalogue entry. 7091 (no. 69/chf, March 1922) does not read with this key."
+ },
+ {
+  "v": "657_1",
+  "p": 33,
+  "title": "fik from reg, Lwów relay 199 of 6 February 1922, 24 five-digit groups, start missing: same digit-pair key as 654/2 pp. 31-32",
+  "reason": "Readable with the key above, from the second digit: '·изона·мильдообтожегоризон·мильлелинжпктожелоризонщмильджувк' (visibility of the horizon ... miles ... likewise horizon ... miles). A weather and visibility report. Opens 305373 53228 21612 63724; ends 29334 42539. Not cited in the catalogue."
+ },
+ {
+  "v": "657_1",
+  "p": 81,
+  "title": "fiv from fik, no. 109, 67 words, 20 January 1922, Sevastopol, 23 five-digit groups: same digit-pair key",
+  "reason": "Partly readable with the key above, from the first digit: '·······диот·ле·рама··январяиппосыль·о·спднегрозяжрибылнон' ('... January ... snow, thunderstorm ...'). Opens 47225 36219 93732 93732; ends 22428 3228. Not cited in the catalogue."
+ },
+ {
+  "v": "657_1",
+  "p": 5,
+  "title": "RAK to 4GI, d 52 w 38, received at Równe 14 November 1921 10:00 (L.dz. 211), 32 six-figure groups, with a pencil gloss",
+  "reason": "Glossed by the bureau: Cyrillic letters in purple pencil stand over the figures in every row, so it was read in part. Opens 604347 734841 802164 220000; ends 594960 207220 995293. Not cited in the catalogue (6194 is the 14 November message on p. 4)."
+ },
+ {
+  "v": "654_2",
+  "p": 51,
+  "title": "Turkkommission, Tashkent, no. 121 of 11 April 1920, relay 677 w 1077, indicator '4152 respublika', 20 five-digit groups",
+  "reason": "The key is named: RESPUBLIKA is one of the bureau's tables (631/2 pp. 13, 35, 52, 81; targets/respublika1920). The held digit-pair tables, including respublika1920, do not read this text as transcribed. It is held as a message with a named key rather than entered as open. Opens 01221 31525 12271 78157; ends 96160 98640."
+ },
+ {
+  "v": "654_2",
+  "p": 32,
+  "title": "Smolensk to Tsaritsyn no. 141, 31 January 1922 (bureau no. 161), 17 four-digit groups, partly glossed",
+  "reason": "Glossed in part (the day and 'January'); too short (17 groups) for an entry. Opens 8155 8948 8090 8156."
+ },
+ {
+  "v": "654_2",
+  "p": "1-16",
+  "title": "Soviet four-digit radio-service 'Kod', June 1920, glossed sheets (also p. 82)",
+  "reason": "Glossed by the bureau: a code list can be built from these sheets (values in README). Useful for 6983, 6987, 6988 and 6992."
+ },
+ {
+  "v": "654_2",
+  "p": "44-81",
+  "title": "Bragin (SOWROSPRED) - Tehran traffic, March-April 1923, 'nolx', and the two-digit 10-39 system of October-November 1920 (pp. 68, 70)",
+  "reason": "Glossed by the bureau, or glossed copies elsewhere (p. 80 = 657/4 p. 70)."
+ },
+ {
+  "v": "654_2",
+  "p": "17-43",
+  "title": "Series G six-figure traffic of January-February 1922 (e.g. no. 141/ch of 28 January, pp. 23-26; rak nr 8, p. 27)",
+  "reason": "The key is held (targets/seriesg1922). The messages were not decoded one by one here."
+ },
+ {
+  "v": "667_1",
+  "p": 58,
+  "title": "TRUD no. 218, July 1920, signed Demyashkevich and military commissar Svirin",
+  "reason": "Read here with the held TRUD table, shift 98 (score -3.38 against -3.73 for controls): '... вчера утраченном ... врнаштадив Демяшкевич за военком Свирин'."
+ },
+ {
+  "v": "667_1",
+  "p": "100-101",
+  "title": "TRUD no. 103, July 1920, on the flotilla's resubordination",
+  "reason": "Read with the held TRUD table, shift 0 (-2.71 against -3.74): 'согласно приказа командфронта ... флотилия ... перешла подчинение начгруппы ... первого июля'."
+ },
+ {
+  "v": "667_1",
+  "p": "107-109",
+  "title": "TRUD message, July 1920",
+  "reason": "Read with the held TRUD table, shift 0 (-2.87 against -3.69): '... пять часов отдан приказ о продвижении ...'."
+ },
+ {
+  "v": "667_1",
+  "p": "117-121",
+  "title": "TRUD no. 94, July 1920, extract from an order",
+  "reason": "Read with the held TRUD table, shift 0 (-2.53 against -3.62): 'передается выписка из приказа для выполнения пункт первый ...'."
+ },
+ {
+  "v": "667_1",
+  "p": "102-140",
+  "title": "TRUD nos. 109, 110, 111, 113 and 114, July 1920 (pp. 102-104, 110-116, 124-140)",
+  "reason": "Labelled or glossed TRUD on the sheets, key held (targets/trud1920no39). No. 109 (pp. 114-116) scores above controls (-3.24 against -3.69) in part; the others were not confirmed by the table test."
+ },
+ {
+  "v": "669_1",
+  "p": 97,
+  "title": "NATISK message, August 1920",
+  "reason": "Reads with the held NATISK table, shift 0 (-3.06 against -3.89)."
+ },
+ {
+  "v": "669_1",
+  "p": "78, 98",
+  "title": "4DC to 3VG from 4PN, 12 August 1920, labelled 'Nat', and other glossed NATISK pages (pp. 15-16, 21, 31-32, 96)",
+  "reason": "Labelled NATISK or partly glossed by the bureau; key held (targets/natisk1920)."
+ },
+ {
+  "v": "651_2",
+  "p": 59,
+  "title": "Two NATISK messages of 6 August 1920: '... à 9GW # 31, 3 parts, 112 groups' (upper) and '3GA from 1ÖK via 9KP no. 263, 445 groups' (lower)",
+  "reason": "Both read with the held NATISK table, shift 1. Upper, first segment: -2.75 against -3.74. Lower: -3.30 against -3.90, '... командарму ... переправы на ... участке ... Торговица ... отступает ... конармии ведут бои в районе ... Броды с превосходными силами'. The lower message opens with a nine-group address in the 3GA four-digit code (9698 3143 7257 ...)."
+ },
+ {
+  "v": "654_1",
+  "p": 67,
+  "title": "UKR to RAK, Bieniakonie relay 494 of 14 February 1922, 145 six-figure groups, no. 232/ach",
+  "reason": "Readable with the held Series G square (targets/seriesg1922, frozen/key.json); the decode gives 'да оперсводка штаквуи ... четыре часа ... кременчугский губучасток черкасский район десят(ь) ... разведкой ... один пулемет', an operational summary. Not cited in the catalogue. Opening and closing groups not re-checked against the transcription."
+ },
+ {
+  "v": "654_1",
+  "p": "61-66",
+  "title": "Ona to RAK, Równe intercepts of 14 February 1922 (nos. 77, 80, 144/ch and others), six-figure groups, partly glossed",
+  "reason": "Series G traffic of the same days, partly glossed by the bureau in pencil (pp. 61, 65, 66); the key is held (targets/seriesg1922). The messages were not decoded one by one here."
+ },
+ {
+  "v": "654_1",
+  "p": 30,
+  "title": "Relay 1619 of 14 February (1922), four-figure groups, start missing, ending in clear Russian",
+  "reason": "Not assessed. An earlier note here called it Polish own traffic in Kod St I on the strength of four codebook hits; that is chance level and wrong, since the text ends in clear Russian ('nikocekowskago osobotdelenia ... petrow'). p. 27-28 (ATH, about 200 five-figure groups, 76266 21872 69712 ...) was not examined either. Listed here only so the pages are not lost; they belong to the 'not assessed' list."
+ },
+ {
+  "v": "654_1",
+  "p": "6-25, 33-60, 70-90, 92-140",
+  "title": "Soviet four-figure radio-service 'Kod' traffic of June 1920, and five-figure Bobruisk traffic of 15 April (pp. 79-90)",
+  "reason": "Glossed by the bureau, in pencil or red ink, on almost every sheet. The Bobruisk sheets pp. 82, 85, 88 and 90 were checked by audit_2026-12-13_wbh_repeats. Pp. 6 (six-figure, no. 133/ch) and 10-12 (four-figure, Hughes copies) were seen only on the contact sheets; p. 6 was not tested with Series G."
+ },
+ {
+  "v": "664_1",
+  "p": "5-101, 108-119, 121-126, 138-140",
+  "title": "'Kawalerja' six-figure traffic, December 1920, many receptions of the same messages",
+  "reason": "Key held (targets/kawalerja1920, catalogue 8532); most sheets carry the bureau's interlinear Russian decipherment (pp. 5, 11-13, 19-22, 24, 31, 34, 40-41, 45-46, 49, 52-53, 71-74, 84-86, 91). The pencil receptions pp. 92-126 and 138-140 are further copies of the same relays (288, 311/3549, 1801, 1839). pp. 88-90 are catalogue 6974. pp. 102 belongs to the 5CH-7CO record; pp. 104-107 (SER, nr 286, 181 groups, six-figure groups mixed with clear Russian: 170351 398325 320958 ...) are not Kawalerja and were not assessed; p. 120 is attached to 9603."
+ },
+ {
+  "v": "664_2",
+  "p": 81,
+  "title": "'Kinval nr 2', 1GM to 1AE, no. 37, 77 groups, 30 November 1920 (platoon 8 copy of 1 December)",
+  "reason": "Readable with the held Kinval gamma and table (targets/kinval1920); the literal decode runs 'наш тад иву оди нсе мьи зте кон тли тер гдв аде вят ьно ябр ядв ано льг' (наштадиву один семь из ... два девять ноября два ноль г...). A message not in the Kinval target, which uses 665/1. Opens 446919 382470 346117."
+ },
+ {
+  "v": "664_2",
+  "p": "97-138",
+  "title": "KLUB traffic of 17 November 1920 (9UO to RAK, no. 158, 622 groups, and copies)",
+  "reason": "KLUB system with the key held (targets/klub1920); interlinear decipherments on pp. 100, 101, 117. pp. 88-96 are already cited."
+ },
+ {
+  "v": "664_2",
+  "p": "8-10, 13-14, 34-37",
+  "title": "Kawalerja traffic of 23-24 December 1920 (7CO-RAK, nr 288, 297), Hughes and pencil copies",
+  "reason": "Key held (targets/kawalerja1920); the same relays as in 664/1. Not assessed (an earlier note wrongly called them Polish own traffic): pp. 11-12 (four-figure RAK de 7CO, start missing, '4447 ...', ends 9887 9068, 24 Dec 1920); pp. 21-26, 31-32, Polish receptions of Soviet six- and five-figure messages (pp. 22-24 505223 439060 ...; p. 25 OLH to 9JF 284838 054687 ..., 164 groups, 2 Dec; p. 26 346517 403459 327624 ...; p. 31 295230 224380 305235 ...; p. 32 9DE to 9AZ 50782 276420 ...); p. 27 UKR de SEW is Kawalerja; pp. 29-30, 33 typed AZA/AVA text."
+ },
+ {
+  "v": "664_3",
+  "p": "3-11",
+  "title": "'Kometa' six-figure traffic of 10-12 March 1922 (folder 4462)",
+  "reason": "Read by the bureau: Polish translation of the Chornobyl message of 10 March 1922 on p. 4 and interlinear glosses on p. 9; the key was worked out in 1922."
+ },
+ {
+  "v": "664_3",
+  "p": "35-52",
+  "title": "'Komunar' digit-pair traffic, Kharkiv-Mykolaiv, 20-21 June 1921 (Lwow relays 1855, 885, 886; French Quinet intercepts pp. 45-49)",
+  "reason": "Read by the bureau: red interlinear Russian on pp. 37-39 and 43, Polish translation on p. 35, frequency count on p. 36. Mixed digit pairs and clear words."
+ },
+ {
+  "v": "658_2",
+  "p": "1-140",
+  "title": "Bura/Burja three-figure traffic, Astrakhan-Baku and Caspian fleet, January-February 1921, with the bureau's Polish translations",
+  "reason": "Read by the bureau: interlinear Russian on nearly every reception and a 'Tlumaczenie szyfrogramu' for each message (nos. 1533-1605); key held (targets/burja1921no186 etc., burja1921no205). The unglossed pp. 59-63 repeat no. 245 (prodolvenie), glossed on pp. 56-57 and 62. p. 100 is catalogued Sevastopol traffic. pp. 4-12 are a five-figure Mykolaiv-Moscow message of May 1921 with the bureau's translation (no. 1979)."
+ },
+ {
+  "v": "665_1",
+  "p": "28",
+  "title": "Kwadrat six-figure message, Rowne, 19 June 1921",
+  "reason": "Key word 'kwadrat' in the clear; Kwadrat key held (targets/kwadrat1921)."
+ },
+ {
+  "v": "665_1",
+  "p": "35-37, 52, 59-60, 76-90, 122-140",
+  "title": "KLUB, Kiwer, Kinval, Kawalerja and Kaspij receptions of November 1920 to February 1921",
+  "reason": "Systems with held keys (targets/klub1920, kinval1920, kawalerja1920, kaspij1920, kiwer1921); most sheets carry the bureau's interlinear decipherment or a Polish translation (pp. 79-80, 84-86, 89-90, 123, 136, 140)."
+ },
+ {
+  "v": "666_1",
+  "p": "32-140",
+  "title": "OREOL receptions at Minsk and Wilno, 24-26 May 1920",
+  "reason": "Five-letter OREOL groups ('orel' marked on the sheets); the volume is the source of targets/oreol1920, whose key is recovered; most sheets carry the bureau's interlinear Russian decipherment in red. pp. 1-31 are the Vienna attache's 1921 lists of telegrams (no ciphertext)."
+ },
+ {
+  "v": "666_2",
+  "p": "1-140 (contact sheets 001, 061 and 136 only viewed)",
+  "title": "OREOL receptions, 25-29 May 1920",
+  "reason": "Same OREOL traffic, the main source of targets/oreol1920 (B-numbers there); interlinear decipherment on many sheets. The other sheets of 666/2 were not viewed by this lane."
+ },
+ {
+  "v": "665_2",
+  "p": "1-16, 44, 61, 63-64, 68-69, 84-93, 97-98, 105, 125, 127-138",
+  "title": "Kaspij five-figure traffic of Baku, November 1920 to January 1921",
+  "reason": "Kaspij key held (targets/kaspij1920, kaspij1921); the bureau's interlinear decipherment is written on pp. 2, 4-6, 8, 10, 13, 15-16, 84-86, 128, 130, 137."
+ },
+ {
+  "v": "665_2",
+  "p": "94-96",
+  "title": "Six-figure messages with the Kawalerja additives worked under the groups",
+  "reason": "Rows 015243/034251 under each line and letters under the differences: the bureau's Kawalerja decipherment (key held, targets/kawalerja1920)."
+ },
+ {
+  "v": "665_2",
+  "p": "52-58",
+  "title": "Five-figure messages of 13-18 April (1921?), Minsk, Kamieniec Podolski and Wilno receptions, with 'tooka' and 'dwetocki'",
+  "reason": "The bureau's interlinear Russian decipherment in blue on pp. 53, 56 and 57; system not identified by this lane."
+ },
+ {
+  "v": "667_2",
+  "p": "1-180 (contact sheets 001, 031, 046, 121 only viewed)",
+  "title": "TRUD five-figure traffic of 7th Army stations (Ovu, 3ga, 8ug, 8da), July 1920",
+  "reason": "Headers and the red 'Trud' marks name the system; key held (targets/trud1920, which cites pp. 5, 9, 17, 20, 45, 74, 94, 106). Messages not decoded one by one here."
+ },
+ {
+  "v": "667_2",
+  "p": "181-188",
+  "title": "Letter-cipher messages with interlinear Russian decipherment",
+  "reason": "The bureau's Russian decipherment is written between the lines; p. 187 is catalogue 6954."
+ }
+]

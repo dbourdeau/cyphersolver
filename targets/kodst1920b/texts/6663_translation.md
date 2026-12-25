@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Capt. Bogusławski in Tallinn, 17 September 1920: 5-digit-packed Kod St I cipher telegram 42450 (Sz. No. 41777/II) on a packet containing one million rubles sent via Maj. Myszkowski in Riga (CAW-WBH I.301.8.640/7 p. 42, catalogue 6663)
+
+On 15 September a [...]et containing [...] million rubles for the Reval [...] was sent to [...] My[...]owski in [...]. Regarding the transport of the [...]et to [...]al, please communicate with [...] [...]. Telegrams nos. 58, [...], and [64] were receiv[...]; [...] telegrams [...] and personnel from Supreme Command.

@@ -16,9 +16,9 @@
     "location": "unknown"
    },
    "length": {
-    "tokens": 147,
-    "distinct": "unknown",
-    "unit": "letters",
+    "tokens": 148,
+    "distinct": 99,
+    "unit": "mixed",
     "measured": true,
     "file": "transcription.txt"
    },
@@ -26,9 +26,9 @@
     "by": "llm from images",
     "source": "CEHM viewer image 1290x2278 (visor.cehm.org.mx/assets/docx/fondos/jzd/I-2/5/340/1/I-2.5.340.1.0001.jpg)",
     "image_quality": "good",
-    "notes": "Line-by-line from zoomed crops; 20 of 147 cipher words carry a [?]. Words, not letters, are counted: a few counted as read are partly restored (r[icurs]) and a few counted as unread are partly read (oc[?]). The file also holds a dateline line, so a whole-file token measure is larger."
+    "notes": "Re-read line by line from 2x-5x contrast crops on 20 Dec 2026 (the 9 Nov transcription left 20 of 147 words with a [?]); 148 sign groups over the 22 cipher lines (measured on the L lines only; the file also holds header and dateline lines). Two groups stay open: faded ink after c. at the end of L4 and an ink blot over the second word of L5."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -53,7 +53,7 @@
   "key_order": "unknown",
   "word_division": "kept",
   "doubled_letters": "unknown",
-  "notes": "No key or decipherment on the page; the vowel marks were identified from the words (comunicacion, recibido, Jalapa, cinco o seis dias). The 'x' mark and a real letter x look alike (proximo)."
+  "notes": "No key or decipherment on the page; the vowel marks were identified from the words (comunicacion, recibido, Jalapa, cinco o seis dias). The 9 Nov transcription read one literal x (pr.Xxm. = proximo, L17); the 20 Dec re-read gives privxini = previene there, so no real letter x occurs on the page. Capital E (Espero) and the abbreviations V.E. and S. are written plain. The signature after the clear dateline is written with the dash for a (Dur-n = Duran)."
  },
  "conditions": {
   "prior_solution": {
@@ -70,14 +70,17 @@
   "tools": [
    "Claude in Chrome",
    "PIL",
+   "WebSearch",
+   "curl",
    "lang/lm.py"
   ],
   "models": [
-   "claude-sonnet-5-5"
+   "claude-sonnet-5-5",
+   "claude-opus-5-5"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-11-09",
-  "last_date": "2026-11-09"
+  "last_date": "2026-12-20"
  },
  "solution": [
   {
@@ -132,8 +135,72 @@
    "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026). The dateline is in clear and is marked in reading.txt (markup only; no word changed); the 22 cipher lines hold 124 words read and 25 holes: 124 of 149 = 0.832 (was 0.86, 127 of 147 in the transcription). Under the 95% bar, so the entry is read in part, as the class already was. v10_relabel.py with clear_markup reproduces 0.832.",
    "result": "partial"
   },
-  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): decode.py's vowel-mask KEY applied to transcription.txt and compared with reading.txt, the page as one run, V.E. as a clear anchor, the dateline left out; [?] and bracketed transcriber's groups open, [?] in the reading a hole. 123 of 132 cipher words exact (93.2%), 511 of 513 valued signs exact. Two unmarked differences: 'impondrá a' (no a in the cipher) and the r of r[ecurs]os outside its bracket; marked in reading.txt, no letter changed: impondr[á] [a], [recurs]os, with a header and a '## Reading' heading added above the text (v2_score word count unchanged at 148; v10 holes 25 -> 27, 124/149 -> 122/149). Replay: reproduces. Weak as a check: only the vowels are enciphered, and the key was recovered from this page.", "result": "worked"},
-  {"date": "2026-12-15", "kind": "verification", "technique": ["manual reconstruction"], "what": "Proposals only, not checked against the scan: L9-11, L14-15, L17 (previene for proximo, which would remove the only literal x), smaller points and names; decode.py reproduces his words from his signs; no count, key value or text file changed (issue #2224, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "partial"}
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): decode.py's vowel-mask KEY applied to transcription.txt and compared with reading.txt, the page as one run, V.E. as a clear anchor, the dateline left out; [?] and bracketed transcriber's groups open, [?] in the reading a hole. 123 of 132 cipher words exact (93.2%), 511 of 513 valued signs exact. Two unmarked differences: 'impondrá a' (no a in the cipher) and the r of r[ecurs]os outside its bracket; marked in reading.txt, no letter changed: impondr[á] [a], [recurs]os, with a header and a '## Reading' heading added above the text (v2_score word count unchanged at 148; v10 holes 25 -> 27, 124/149 -> 122/149). Replay: reproduces. Weak as a check: only the vowels are enciphered, and the key was recovered from this page.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Proposals only, not checked against the scan: L9-11, L14-15, L17 (previene for proximo, which would remove the only literal x), smaller points and names; decode.py reproduces his words from his signs; no count, key value or text file changed (issue #2224, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Page image re-fetched from the CEHM viewer by curl with the Referer header (1290x2278, the same file as 9 Nov); line baselines found from a row-darkness profile and each line cropped at 2x-5x with background-relative contrast.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "All 22 lines re-read against the scan. Changes: L3-4 .cu|p-rx- - p-l. g-ch. . l- l-j- (ocuparia a Palo Gacho o la Laja) for .c[?] p-r- [?]x5 l- [?]; L7-8 m.vxmxin|t. si h- (movimiento se ha) for m.vxmxint. | [?]s si h-n; L8-9, L16 imprihind- (emprehend-) with the h; L9-11 is- Dxvxsx.n, mi | hi risuilt. ... il S. Rxn|c.n - ispir-r qui V.E. dxcti (esa Division, me he resuelto ... el S. Rincon a esperar que V.E. dicte) for l- dxriccx.n sxn [?] ustid ... S[r] [?] | c.n ispir-nz- ... d-r-; L14-15 puis, l-j-, fxcult- (no final d), s-bir il (saber el) for p.r, [?], fxcult-d, subxt.; L16-17 ritxr-|d- c.m. V.E. privxini (retirada como V.E. previene) for d[-] [?] c.n V.E. pr.Xxm.; L18-22 dx- in qui di|v-m.s ist-r in l- l-j- y qui ist.|si- pr.nt. ... ricur|s.s ... y piri|cim.s (dia en que devamos estar en la Laja y que esto sea pronto ... recursos ... y perecemos). Open: c.[?] at the end of L4 (faded ink) and the L5 word under an ink blot. Most of these readings are the ones Craig Vander Galien proposed on issue 2224 (15 Dec 2026), now checked on the scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "what": "decode.py (KEY unchanged; V.E. and S. passed through) applied to the new transcription and python docs/_replay.py puente1832 run against the new reading.txt: 146 of 147 cipher words exact (99.3%), 572 of 572 valued signs exact, one marked difference, result reproduces. Weak as a check for the reason given on 1 Dec: only the vowels are enciphered.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "sibling key",
+   "what": "CEHM Fondo I-2 legajo 5 neighbours I-2.5.333.1 and 335.1-347.1 fetched (334.1 404): all clear documents (Comisaria General de Veracruz and Mexico receipts, a Plana Mayor return, letters of 1832-1833); no second cipher parte in the vowel mask. With 339.1 and 341.1 (checked 9 Nov) the legajo neighbours 333-347 are clear.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "what": "Two web searches for clear accounts of the June 1832 operations around Puente Nacional, Palo Gacho, La Laja and Jalapa (Rincon, Facio, Calderon, Santa Anna): no printed parte or account of these days found; Bustamante's Cuadro historico and the 1832 newspapers were not reached. Names and places on the page are read from the cipher letters, not cribbed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Read share recounted with research/reading_audit/v10_relabel.py on the new reading.txt (clear dateline marked and left out): 140 words read, 2 holes (c[omo], [este]) = 140 of 142, 0.986 (before: 122 of 149 on the 1 Dec file, 0.819; the profile still carried 124 of 149, 0.832). Over the 95% bar with the two holes physically blocked (faded ink, ink blot on a single scan): class read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Strict recount after the claims review: v10_relabel.py's word regex splits each of the four V.E. into two words and counts S., abbreviations written in clear, which by the 16 Nov rule stay out of both sides. Counted by hand on reading.txt (133 enciphered words once V.E. and S. are removed) and checked against transcription.txt (148 groups, 9 joined across line ends = 139 words, less 5 clear abbreviations, less p.r qui written porque = 133): 131 of 133 read, 2 holes = 0.985 (v10: 140 of 142, 0.986). Class unchanged: read.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "validation": {
@@ -141,7 +208,7 @@
    "verdict": "not applicable",
    "notes": "Vowel substitution found by hand from word shapes; the transcription is by word, not aligned sign by sign to a key table, so the token-level test cannot run"
   },
-  "class": "read in part",
+  "class": "read",
   "method": "key recovered from ciphertext-only",
   "key": "recovered",
   "verification": [
@@ -151,28 +218,31 @@
   "contribution": [
    "key recovered"
   ],
-  "fraction_read": 0.832,
+  "fraction_read": 0.985,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only (16 Nov 2026): reading.txt without its clear dateline, 124 words read and 25 holes (each [?] one word, part-words and supplied letters holes): 124 of 149 = 0.832, reproduced by v10_relabel.py with clear_markup. Before: 0.86, 127 of 147 words of the transcription without a [?].",
+  "fraction_read_source": "Enciphered words only (20 Dec 2026, strict count): reading.txt without its clear dateline and without the abbreviations written in clear (V.E. four times, S. once), 133 enciphered words, 131 read and 2 holes (c[omo], faded ink; [este], under an ink blot): 131 of 133 = 0.985, counted by hand on reading.txt and checked against the transcription (148 groups, less 9 line-end joins, less 5 clear abbreviations, less 'p.r qui' written as one word porque). v10_relabel.py gives 140 of 142 (0.986) because its word regex splits each V.E. into two words and counts S.; the strict count is used. Before: 122 of 149 (0.819) on the 1 Dec 2026 file, 124 of 149 (0.832) recorded on 16 Nov 2026, 0.86 on 9 Nov.",
   "gaps": [
    {
-    "item": "line 4 (about five words) and the words after 'que oc' in line 3",
+    "item": "end of line 4, c[omo]: the ink fades after c. (the sense wants como)",
     "blocker": "illegible"
    },
    {
-    "item": "words in lines 5, 8, 10, 14, 17, 19 and the Sr. named in line 10",
-    "blocker": "illegible"
-   },
-   {
-    "item": "lines 18-22 (several words), signature",
+    "item": "line 5, second word (en [este] momento): an ink blot covers the word",
     "blocker": "illegible"
    }
   ],
   "credits": [
    {
     "who": "vandergalien",
+    "role": "transcription",
+    "note": "proposed most of the corrections (issue #2224, with Gemini and OpenAI Codex as AI tools) that, once confirmed on the scan on 20 Dec 2026, brought the count from 122 of 149 (0.819) to 131 of 133 enciphered words (0.985)",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2224"
+   },
+   {
+    "who": "vandergalien",
     "role": "verification",
-    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: L1-22 and the dateline compared; L9-11, L14-15, L17 and smaller readings proposed, not checked against the scan; the literal-x case pr.Xxm. questioned",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: L1-22 and the dateline compared; L9-11, L14-15, L17 and smaller readings proposed (checked against the scan on 20 Dec 2026 and adopted where they hold); the literal-x case pr.Xxm. questioned",
     "date": "2026-12-15",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2224"
    }
@@ -184,20 +254,24 @@
     "decryption": "decode_out.txt",
     "reading": "reading.txt",
     "translation": "translation.txt",
-    "state": "read in part",
-    "summary": "A report sent from Puente Nacional, Veracruz, on the evening of 6 June 1832, to an officer styled V.E. (the text names Jalapa): a section was to leave at dawn, no movement has been made or planned in that direction, the writer hopes for a combination of these forces with those leaving Jalapa, and resources last five or six days. Setting in the 1832 civil conflict is the editor's inference.",
+    "state": "read",
+    "summary": "A report sent from Puente Nacional, Veracruz, at seven in the evening of 6 June 1832, to an officer styled V.E., signed Durán: the section that was to occupy Palo Gacho or La Laja was to leave at dawn, but V.E.'s notes of the 2nd show that no movement has been made or is planned by that Division, so the writer, in agreement with Sr. Rincón, will wait for V.E. to order a combination of these forces with those leaving Jalapa; here and at La Laja it is hard to learn the enemy's movements for the retreat V.E. directs; he asks for a day to be set to be at La Laja, soon, because supplies last five or six days. Setting in the 1832 civil war is the editor's inference.",
     "reading_review": {
-     "grade": "B",
-     "by": "Claude Sonnet 5.5",
-     "date": "2026-11-09",
-     "note": "Read as sentences with holes: lines 1-2, 6-7, 9, 11-13, 15-16 and 20-21 read cleanly; lines 3-5, 8, 10, 14, 17-19 and 22 carry gaps. Self-review by the model, not an independent Spanish reader."
+     "grade": "A",
+     "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-23",
+     "note": "Whole report reads as connected Spanish; two holes. Transcription compared by eye with the CEHM scan."
     },
-    "read_share": 0.832,
+    "read_share": 0.985,
     "clear_markup": "⟨⟩",
-    "note": "16 Nov 2026, cipher words only: 124 of 149 cipher words read (83.2%); the dateline, written in clear, is marked ⟨⟩ in reading.txt and stays out (before 0.86 from the transcription, which counted 127 of 147 words without a [?]). Holes: 15 bare [?] words, five part-words (oc[?], c[?], pr[?], [?]s, and c[?]m[?] with two holes) and four supplied letters (S[r], dificulta[d], d[a], r[ecurs]os) = 25, counted as v10_relabel.py counts them."
+    "note": "20 Dec 2026, enciphered words only: 131 of 133 read (98.5%) after the re-read of the scan; holes c[omo] (L4, faded ink) and [este] (L5, ink blot). The dateline, in clear, is marked ⟨⟩ and stays out; the clear abbreviations V.E. and S. stay out of both sides. Before: 122 of 149 (81.9%) on the 1 Dec file; 124 of 149 (83.2%) was the 16 Nov count. The old 149 was 124 read words plus 25 holes of the old reading; the denominator changed because the old holes were replaced by different numbers of words.",
+    "cipher_words": 133,
+    "holes": 2
    }
   ],
-  "notes": "Partly read; the gaps are words the cursive does not settle at this scan resolution.",
+  "notes": "Read: the two holes are a faded word end and a blotted word on the single scan; the rest reads under the vowel key.",
   "key_file": "key.tsv"
  }
 }

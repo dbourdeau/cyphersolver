@@ -1,18 +1,30 @@
-# R5085 (The Hague, 19/29 August 1625): the enciphered words read in their sentences
+# R5085: Ludwig Camerarius to Axel Oxenstierna, The Hague, 19/29 August 1625
 
-Clear Latin of the copy around each run, with the run replaced by its reading in braces. `{word}` = the decode spells the word; `{word~}` = read with one or two numbers that do not give the expected letter (listed in runs.tsv, note column); `[x]` = letters lost at a cut edge or in the gutter, supplied from the sense; `{[...]}` = run not read. English for the enciphered words follows each line. Cipher runs: 7; strict (decode = reading): 3; read with corrections or gaps: 2; not read: 2.
+Runs of numbers: 7. Given by the key: 5, namely 5 on the copy's own numbers (no mark) and 0 with lost numbers taken from the print (⁺). Words taken from the print: 2 (°). Open: 0.
 
-- P1 run 01: ad Davidem ne literulam quidem scribere sole[t] {Vinariensis} queritur de ipsius inconstantia  
-  English: of Weimar
-- P2 run 02: quam alij pacem volunt. Interim {Tillius} in 3,35,2...  
-  English: Tilly
-- P2 run 03: Interim ...26,74. in {ducatu Brunsvic[ensi]~} 59,29... (after a dot)  
-  English: the duchy of Brunswick
-- P2 run 04: ...59,89. {[...]} pro libidine sua grassatur  
-  English: (not read; decodes cense)
-- P2 run 05: nihilominus indulget venationibus, [e]t rerum administrationem {[...]} permittit, magno cum suo  
-  English: (not read; decodes ?harcenburgense)
-- P4 run 06: tionem semina. Varronis nostri avunculus {Musius} praecipue in odio multorum versatur  
-  English: Musius
-- P4 run 07: in odio multorum versatur, et super {Dordrechti~} concursus plebis ad aedes ipsius  
-  English: at Dordrecht
+The clear Latin is that of the printed edition, M. G. Schybergson, *Sveriges och Hollands diplomatiska förbindelser 1621-1630* (Helsingfors 1881), transcribed from its page images; it was not compared word for word with the Uppsala copy. The words in numbers were read on the copy and compared with the print.
+
+Two marks show what the edition gave:
+
+- ⟦word⟧, no mark: a word written in numbers; the key gives every letter from the copy's own numbers (u = v, i = j = y; capitals and word division ours).
+- ⟦word⟧⁺: the key gives every letter, but one or more numbers are lost on the photograph and were taken from the print (`runs.tsv` names them).
+- ⟦word⟧°: the key does not give this word, because a number gives another letter; the word is the one printed beside the numbers in 1881.
+- Where groups are joined in one pair of brackets, they take the weaker mark (° before ⁺ before none).
+- An open word is a hole in its place.
+- Round brackets after a cover name, e.g. Menelai (regis Angliae), are the editor's of 1881.
+- English: translation_R5085.md.
+
+## Letter of 19/29 August 1625 (Schybergson no. XLIV, pp. 284-287)
+
+S. P. Illustris ac Generose Domine. De Ulysse (rege Daniae) nihil audimus, nisi quae privati ad nos referunt. Ipse enim ad Davidem (regem Bohemiae) ne litterulam quidem scribere solet. ⟦Vinariensis⟧ queritur de ipsius inconstantia, et veretur, ne totam Remp. in magnum discrimen coniiciat. Areopagitae (Ordines) decreverunt, si voluerit ac petierit, se ad Lentulum (regem Daniae) missuros 1500 Equites, 3000 peditum, modo ne arma ponat et servitutem accipiat, quam alii pacem vocant. Interim ⟦Tillius⟧ in ⟦ducatu Brunsvicense⟧° pro libidine sua grassatur, et mox Andreae (regis Bohemiae) ditionibus appropinquaturus esse videtur. Hic tamen nihilominus indulget venationibus, et rerum administrationem ⟦Schwarzenburgensi⟧° permittit, magno cum suo, magno cum nostro periculo. Jugurthae (Mansfeldii) res ad extremas incitas deductae sunt, nec ipsa salus servare hominem potest. Eveniet igitur, quod semper praedixi. Nec ulla mihi amplius spes reliqua, nisi in uno Gedeone (rege Sueciae). Faxit Deus Opt. Max. ut ex voto nostro brevi Sardiniam (Livoniam) in potestate habeat, et Sosthene (rege Poloniae) securam pacem extorqueat.
+
+Alexander (Bethlen Gabor) huc misit nobilem cum litteris et mandatis, ex quibus pauca excerpta his adiunxi. Si aliqua ex parte ipsi satisfieri posset, si non hoc, saltem sequenti anno denuo Severum (Caesarem) aggressurus esset. Si in Sardinia (Livonia) negotium confectum erit, sane operae pretium esset (nisi vehementer fallor) ut Scipio Africanus (rex Sueciae) clam ageret cum Spartaco (Bethlen Gabor), ut demum coniunctis viribus moverent simul in Sicambriam (Silesiam) et Sueciam (Bohemiam). Tum in Ungaria (Germania) animos resumerent Principes, et Ptolomaeus (rex Galliae) eo facilius aliis in locis Alcimum (regem Hispaniae) distracturus esset. Hac una ratione debellari posse Julium Vindicem (Caesarem), video, nulla alia. Sed de his arcano scribendi modo hactenus.
+
+In his locis tranquilla sunt fere omnia, incertumque, an aut quid hoc anno Hispani tentaturi sint amplius. Ingens pecuniae penuria facit, ut multa intermittere cogantur, quae alioquin minime neglecturi essent. Infanta cum Marchione Spinola adhuc subsistit in Flandria. Hic aliquam copiarum partem circa Picardiae fines disposuit, et loca maritima Flandriae praesidiis firmavit, an ut Regi Galliae timorem aliquem iniiciat, an quod fortassis ipse timet adventum Classis Britanicae. Etiam in agro Lucenburgensi unam atque alteram legionem distribuit. De Caleto sane solliciti esse Galli videntur, et de Mediomatricum finibus. In Gallia pax an bellum cum Hugonottis, quos vocant, futurum sit, nondum liquido constat. Ferunt novum inter Rupellanos et Regios conflictum in mari intercessisse, Victoria obtenta ab illis, et depressis 8 Navibus Gallicis et una Hollandica. Male audit in his locis Thalassiarcha Hautenus, quem contra Dunkerkanos piratas suas potius vires convertere debere aiunt, quam persequi suae fidei et confessionis socios. Sane haec et aliae causae complures populo occasionem ad varias querelas praebent, et sic paulatim sparguntur ad maiorem aliquam commotionem semina.
+
+Varronis (Rutgersii) nostri avunculus ⟦Musius⟧ praecipue in odio multorum versatur, et nuper ⟦Dordrechi⟧ concursus plebis ad aedes ipsius expugnandas factus difficulter repressus est. Sed redeo ad res Gallicas. Rex mutationem inexspectatam in Italia ad animum revocasse videtur. Mandavit enim, ut subito mittantur in Pedemontium 17,000 peditum et 3,000 Equitum. Etiam in Vallem Telinam nova supplementa destinata esse dicuntur. Sed interim non dormiunt Hispani et Austriaci, et nisi Galli constantiam maiorem in bene coeptis ahhibeant, cito acquisita cito amittent. Spargunt Hispani ubique, maxime in Gallia, novas cum Ordinibus Belgicis inducias in tractatu esse, quod tamen falsissimum est et hi constantissime affirmant, se absque consilio et consensu amicorum ad illas nunquam descensuros esse.
+
+De amissione portus omnium Sanctorum et Civitatis S. Salvatoris in Brasilia res denuo in dubium revocatur, et melior spes exsurgit. Certe nulla adhuc navis ex illis locis appulit, cum tamen quatuor fere iam menses praeterierint, ex quo ab Hispanis divulgati sunt deditionis articuli. Plura iam non succurrunt. Bene valeat Ill:ris Gen:tas Tua, et me sibi commendatum habeat. 19/29 Aug:i anno 1625.
+
+Paene oblitus fueram, quod tamen minime praetereundum est. Mittit Alexander (Bethlen Gabor) Legatos ad Aurelium (electorem Brandeb.), petiturus eius sororem in matrimonium. Nescio an illi spes facta nuper sit, cum res in Ungaria meliori loco essent. Nunc male votis respondente fortuna ideoque Severi (Caesaris) iram Andreas (elector Brandeb.) metuens, sententiam mutasse videtur. Si itaque Alexander (Bethlen Gabor) aut repulsam tulerit, aut diuturna mora distrahetur, verendum est, ne abalienatus etiam causam communem minori fervore amplectatur in posterum. Italica hac septimana allata non sunt. Aiunt interfectum in itinere Coloniensem tabellarium, eique omnes litteras ademptas fuisse.
+

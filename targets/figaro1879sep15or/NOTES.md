@@ -1,6 +1,6 @@
 # Notes on figaro1879sep15or (Le Figaro, 1879-09-15, Catalogue #5857)
 
-Status: read in part (fraction_read=0.625; verified against Didier Müller Gallica crop).
+Status: no write-up (read in part from existing decipherment; 10 of 16 cipher words exact in replay = 62.5%; checked against Müller's crop).
 
 ## Summary
 

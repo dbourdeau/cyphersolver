@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "target": "aziz1922",
+ "title": "Aziz, Turkish embassy in Moscow, to the Foreign Ministry, Ankara: four radiograms, 28 November to 4 December 1922 (NARA M316 roll 171; catalogue 12194)",
+ "documents": [
+  {
+   "id": "929",
+   "read": "read in part",
+   "shelfmark": "NARA, RG 59, 861.9111, microfilm M316 roll 171, frame(s) 0840",
+   "date": "28 November 1922",
+   "year": 1922,
+   "country": "Turkey (Ankara government)",
+   "route": "Moscow → Ankara (radio, intercepted by the US High Commission, Constantinople)",
+   "places": {
+    "from": "Moscow",
+    "to": "Ankara"
+   },
+   "language": "Ottoman Turkish (Arabic script)",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 154,
+    "distinct": 107,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/929.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/604865053",
+    "image_quality": "good",
+    "notes": "Typed sheets; the typist writes I for 1. Transcribed by the review, one reader."
+   }
+  },
+  {
+   "id": "942",
+   "read": "read in part",
+   "shelfmark": "NARA, RG 59, 861.9111, microfilm M316 roll 171, frame(s) 0868, 0869-0870, 0872",
+   "date": "2 December 1922",
+   "year": 1922,
+   "country": "Turkey (Ankara government)",
+   "route": "Moscow → Ankara (radio, intercepted by the US High Commission, Constantinople)",
+   "places": {
+    "from": "Moscow",
+    "to": "Ankara"
+   },
+   "language": "Ottoman Turkish (Arabic script)",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 157,
+    "distinct": 127,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/942_a.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/604865053",
+    "image_quality": "good",
+    "notes": "Typed sheets; the typist writes I for 1. Transcribed by the review, one reader."
+   }
+  },
+  {
+   "id": "941",
+   "read": "read in part",
+   "shelfmark": "NARA, RG 59, 861.9111, microfilm M316 roll 171, frame(s) 0870-0872",
+   "date": "2 December 1922",
+   "year": 1922,
+   "country": "Turkey (Ankara government)",
+   "route": "Moscow → Ankara (radio, intercepted by the US High Commission, Constantinople)",
+   "places": {
+    "from": "Moscow",
+    "to": "Ankara"
+   },
+   "language": "Ottoman Turkish (Arabic script)",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 320,
+    "distinct": 186,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/941.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/604865053",
+    "image_quality": "good",
+    "notes": "Typed sheets; the typist writes I for 1. Transcribed by the review, one reader."
+   }
+  },
+  {
+   "id": "945",
+   "read": "read in part",
+   "shelfmark": "NARA, RG 59, 861.9111, microfilm M316 roll 171, frame(s) 0867, 0869",
+   "date": "4 December 1922",
+   "year": 1922,
+   "country": "Turkey (Ankara government)",
+   "route": "Moscow → Ankara (radio, intercepted by the US High Commission, Constantinople)",
+   "places": {
+    "from": "Moscow",
+    "to": "Ankara"
+   },
+   "language": "Ottoman Turkish (Arabic script)",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 129,
+    "distinct": 110,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/945.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/604865053",
+    "image_quality": "good",
+    "notes": "Typed sheets; the typist writes I for 1. Transcribed by the review, one reader."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Pairs of figures for the letters of the Arabic alphabet, with four dividers; each group is two pairs and one figure of padding.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25",
+  "human_role": "João Costa directed the solution with AI models. The review transcribed the sheets again with an AI model. No person has checked the transcription.",
+  "models": [
+   "Gemini Neon (contributor)",
+   "Claude Opus 5.6 (review)"
+  ],
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Contributor: this repository, the DECODE harvest and the literature, 24 Dec 2026. Review: one web search and the HCPortal register, 25 Dec 2026. Turkish and Soviet document editions not searched."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images"
+  ],
+  "tools": [
+   "Contributor's annealer with a four-letter Ottoman model (not run by the review)",
+   "decode.py",
+   "count.py"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Contributor: one letter for each pair, annealed on two telegrams and applied to the other two, both ways; 23 of 25 common pairs the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Contributor: full Ottoman text with every corrected letter marked, transliteration and translation.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Review: the seven sheets transcribed again from the images, without the contributor's transcription.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review: the contributor's key applied to the new transcription gives the same text; recount 213 of 259 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "docs/_validate.py has no Ottoman Turkish model. The contributor's own test (key built from two telegrams and applied to the other two, both ways: 23 of 25 common pairs the same) was not run again."}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Pairs of figures annealed against a language model; no plaintext or crib.",
+  "key_evidence": "The key, applied to a second transcription made without the first, gives connected Ottoman Turkish in four telegrams. No. 941 reports the opening of the Moscow disarmament conference on its own date, 2 December 1922. The contributor's key from two telegrams also reads the other two.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.822,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "count.py: 213 of 259 words without a bracket",
+  "verification": [
+   "historical consistency",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "João Costa, with Antigravity (Gemini Neon): key, reading and translation (issue #3683, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3683"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Catalogue 12194."
+   },
+   {
+    "who": "bourdeau",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "The review's transcription of the seven sheets, by an AI agent."
+   }
+  ],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "44 words with a wrong or lost letter",
+    "blocker": "needs-physical-access",
+    "detail": "Reception errors; the telegrams as received in Ankara would settle them."
+   },
+   {
+    "item": "end of the first part and beginning of the second part of no. 945 (2 words)",
+    "blocker": "needs-physical-access",
+    "detail": "Lost in static."
+   },
+   {
+    "item": "contributor's statistical controls",
+    "blocker": "workable",
+    "detail": "Not run again here."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "929",
+    "label": "No. 929, 28 November 1922",
+    "transcription": [
+     "transcription/929.txt"
+    ],
+    "decryption": "decryption/929.txt",
+    "reading": "reading/929.md",
+    "translation": "translation/929_en.md",
+    "state": "read in part",
+    "language": "ota",
+    "summary": "Karakhan says that the arms promised to Turkey, held up after the attempt to close the Russian trade offices, will be sent again.",
+    "cipher_words": 57,
+    "holes": 9,
+    "read_share": 0.842,
+    "reading_review": {
+     "grade": "A",
+     "by": "Issue review of #3683 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected official Ottoman Turkish from the first word to the date. Nine words have a wrong or lost letter; none hides the sense."
+    }
+   },
+   {
+    "doc": "942",
+    "label": "No. 942, 2 December 1922",
+    "transcription": [
+     "transcription/942_a.txt",
+     "transcription/942_b.txt",
+     "transcription/942_c.txt"
+    ],
+    "decryption": "decryption/942.txt",
+    "reading": "reading/942.md",
+    "translation": "translation/942_en.md",
+    "state": "read in part",
+    "language": "ota",
+    "summary": "The Russian ambassador in Tehran confirms a Kurdish government set up by the English at Sulaymaniyah under Sheikh Mahmud; Chicherin is told at Lausanne.",
+    "cipher_words": 52,
+    "holes": 7,
+    "read_share": 0.865,
+    "reading_review": {
+     "grade": "A",
+     "by": "Issue review of #3683 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected official Ottoman Turkish. Seven scattered holes, four of them given right by one of the three receptions."
+    }
+   },
+   {
+    "doc": "941",
+    "label": "No. 941, 2 December 1922",
+    "transcription": [
+     "transcription/941.txt"
+    ],
+    "decryption": "decryption/941.txt",
+    "reading": "reading/941.md",
+    "translation": "translation/941_en.md",
+    "state": "read in part",
+    "language": "ota",
+    "summary": "The Moscow conference on the limitation of armaments opened on 2 December under Litvinov; the Russian proposals and the answer of the other states.",
+    "cipher_words": 107,
+    "holes": 15,
+    "read_share": 0.86,
+    "reading_review": {
+     "grade": "A",
+     "by": "Issue review of #3683 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Long connected sentences that fit the Moscow conference, opened on the date of the telegram. The holes are scattered; one word near the end is lost."
+    }
+   },
+   {
+    "doc": "945",
+    "label": "No. 945, 4 December 1922",
+    "transcription": [
+     "transcription/945.txt"
+    ],
+    "decryption": "decryption/945.txt",
+    "reading": "reading/945.md",
+    "translation": "translation/945_en.md",
+    "state": "read in part",
+    "language": "ota",
+    "summary": "The military attaché Saffet, back from Germany, is leaving Moscow for Ankara; Nuri Bey expects to leave Berlin in the middle of the month.",
+    "cipher_words": 43,
+    "holes": 15,
+    "read_share": 0.651,
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #3683 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The sentences hold together, but a third of the words have a wrong or lost letter and the join of the two parts is lost."
+    }
+   }
+  ]
+ }
+}

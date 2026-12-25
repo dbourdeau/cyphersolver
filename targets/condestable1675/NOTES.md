@@ -1,8 +1,8 @@
-# condestable1675: the Constable of Castile to the Duke of Villahermosa, Madrid 1673-1675 (BNE Mss/2408-2410, lead 3981)
+# condestable1675: the Constable of Castile to the Duke of Villahermosa, Madrid 1672-1677 (BNE Mss/2408-2414, lead 3981)
 
-Status: in progress. Registered results, the miss first: key v2, built from the two 1675 letters, **missed** its frozen held-out test on the 25 Oct 1673 letter: char 0.6134 against the 0.70 bar set in advance (the margin of 0.30 over the best control, 0.1888, was met). Key v1, built from the 11 Sep 1675 letter, **passed** its frozen held-out test on the 9 Oct 1675 letter (char 0.7599 against a best control of 0.1965). So the key is "key recovered based on adjacent plaintext", tested on 1675; whether the 1673 letters use exactly the same key is open. One letter with no translation, 13 Sep 1673, was read with key v2 in draft: 70 of 147 words read strictly (0.476), every departure and unread stretch counted as a hole; for 1673 that key missed its test (C2).
+Status (22 Dec 2026): **read in part; every bare letter located is now read; not at the 95% bar.** Counted share, one definition for every counted letter (the bare cipher letters read by the key alone, each word judged by `scripts/judge.py` against the counted key, key v9): **5,027 of 5,728 words (0.878)** over thirteen letters of 1672-1676 (`scripts/count_all.py`, table under `## Follow-up of 22 Dec 2026, second part`). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole (5,023 before; see under the table). Key v9 passed held-out C12 (13 Jan 1677 letter, char 0.9071 against a best control of 0.2194); key v8 passed C11 (0.8688). Shown separately and **not** in the share: the letters read from their translations of the time (11 Sep and 9 Oct 1675, 25 Oct 1673 and its postscript, 9 May 1674), whose words rest on those translations. Before this round: 1,543/1,770 (0.872) over four letters with key v7, counted by hand.
 
-**Follow-up of 6 Dec 2026.** The code-by-code comparison asked for in review shows that the 1673 letter uses the same key, as far as this alignment shows: with the reference cut where the cipher ends, 82% of its keyed groups align to their key-v2 value, as on a 1675 letter (uncut, 0.605) (`reading/compare_1673_1675.md`). C2 missed mainly because its reference, the translation of 25 Oct 1673, runs on 331 letters past the end of the held-out cipher: they render a postscript on f. 119r (the "separate undated cipher page" listed below), which was not transcribed for C2 (post hoc score with the reference cut there: 0.8147; the registered miss stands). **Key v3**, built with the 1673 letter as well, **passed** a frozen held-out test on that postscript (C3: char 0.8671 against a best control of 0.2931, z 13.72; also above the README's 0.85). A re-read of the 13 Sep 1673 letter with key v3 is proposed in `## Follow-up of 6 Dec 2026`; the maintainers' class for it (decoded, not read, 3 Dec) is unchanged.
+History in brief: key v2 missed its 1673 held-out test (C2, 0.6134) and keys v3 and v4 failed C5 and C6 (0.6083, 0.6683); keys v1, v3 (C3, C4), v4 (C8), v5 (C7), v7 (C9), v8 (C11) and v9 (C12) passed theirs (table under `## Held-out tests`). The earlier status paragraphs follow, as written at the time.
 
 AI agents did all of this work on 3 Dec 2026, from about 00:45 to about 03:00 Eastern time (05:45-08:00 UTC). No person has checked any of it.
 - A lead agent (Claude Opus 5.5) settled the training letter, built the keys, wrote the protocols, ran the tests, read the bare letter and wrote this folder.
@@ -13,7 +13,7 @@ AI agents did all of this work on 3 Dec 2026, from about 00:45 to about 03:00 Ea
 
 ## The letters
 
-- **Holder and shelfmarks.** Biblioteca Nacional de España (BNE), Madrid, Mss/2408 (vol. 1), Mss/2409 (vol. 2) and Mss/2410 (vol. 3) of the letters to the Duke of Villahermosa. Catalogue: Inventario general de manuscritos de la Biblioteca Nacional, vol. VII.
+- **Holder and shelfmarks.** Biblioteca Nacional de España (BNE), Madrid, Mss/2408 (vol. 1), Mss/2409 (vol. 2), Mss/2410 (vol. 3), Mss/2411 (vol. 4), Mss/2412, Mss/2413 and Mss/2414 (vol. 7) of the letters to the Duke of Villahermosa. The table below lists the letters of the first round (3 Dec 2026); the thirteen counted bare letters are in the table under `## Follow-up of 22 Dec 2026, second part`, the letters with a translation of the time under `## Escalation`. Catalogue: Inventario general de manuscritos de la Biblioteca Nacional, vol. VII.
 - **Images.** BNE Digital record https://bnedigital.bne.es/bd/card?oid=0000010219, licence given there as CC BY 4.0. Viewer `https://bnedigital.bne.es/bd/es/viewer?id=<volume>&page=N`: vol. 1 `c8c4fef0-4231-43f0-9270-c8a6f84a4215` (image N right = f. N-4 recto), vol. 2 `b24aab54-49de-4e16-b3f0-ee2107c099f9` (image N right = f. N-4 recto, read from the folio numbers of images 112-122 and 240-243), vol. 3 `bfbd5a5a-eabd-48d4-8a19-702b9371b46c` (image N right = f. N recto). No image is in this folder.
 - **The system.** The Constable's letters (subscribed "El Condestable"). Not Monterrey's 1674 system (`targets/monterrey1674`; 53-63% of these groups are not in that key) and not Monterrey's 1675 system (`targets/monterrey1675`, sent in a separate pull request).
 
@@ -28,9 +28,51 @@ The date of 25 Oct 1673 is the Inventario's (Mss/2409 no. 77); neither the ciphe
 
 ## The cipher
 
-- A syllabic nomenclator: 139 codes in key v2. Numbers of one or two digits (rarely three) stand for syllables or letters (9 r, 10 s, 36 de, 17 a, 5 n, 38 do, 120 V.E.).
-- Vowel-consonant letter pairs stand for other syllables (`en` re, `et` es, `or` lo, `ol` no, `ep` me); single letters too (`y` s, `v` y, `f` que). Barred signs (`#sbar`, `#cbar`) are mostly nulls or separators. The word "tres", written out, is a code word (it aligns to "-sejo" in training; read as "Consejo" by sense in the 1673 reading).
+- A syllabic nomenclator: 139 codes in key v2, 257 in key v9 (the counted key). Numbers of one or two digits (rarely three) stand for syllables or letters (9 r, 10 s, 36 de, 17 a, 5 n, 38 do, 120 V.E.).
+- Vowel-consonant letter pairs stand for other syllables (`en` re, `et` es, `or` lo, `ol` no, `ep` me); single letters too (`y` s, `v` y, `f` que). Barred signs (`#sbar`, `#cbar`) are mostly nulls or separators. The word "tres", written out, is a code word (it aligns to "-sejo" in training; read as "Consejo" by sense in the 1673 reading). Key v9 gives `tres` = conde and a separate sign `tris` = -sejo.
 - Everything here is inferred from the alignments; no key sheet of the time was found.
+
+## How the cipher works
+
+The Constable's secretaries wrote a syllabary nomenclator. Each group stands for a syllable, a letter or a short word, and the
+groups are written one after another with no sign of where a word ends. There are four kinds of group:
+- numbers of one to three figures (36 = de, 38 = do, 17 = a, 5 = n, 9 = r, 120 = V.E.);
+- vowel-consonant pairs written in ordinary letters, which never mean themselves (`et` = es, `en` = re, `or` = lo, `ol` = no, `ep` = me);
+- single letters (`y` = s, `v` = y, `f` = que);
+- a few written-out syllables (`gan`, `gen`, `nen`, `tres`) and barred signs that open and close a cipher passage and mean nothing (`#sbar`, `#cbar`).
+
+A worked line, 28 Aug 1675, Mss/2410 f. 169r line 8 (`decryption/0828_keyv9.txt`; key v9 gives the same values):
+
+| groups | #sbar | 36 | 3 | et | 75 | 38 | 36 | l | ad | y | 43 | ad | 10 | #sbar | op |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| key values | - | de | l | es | ta | do | de | e | sa | s | co | sa | s | - | mo- |
+
+*del estado de esas cosas, mo[vimientos ...]*, "of the state of those affairs, the movements ...". The key values come only from passages the secretaries
+deciphered at the time. A few codes have two uses that the key cannot separate: `uy` is por in 56 training places and lla in 40
+(key v9 gives por); `tres` is Conde in 9 and the end of Consejo in 3 (key v9 gives conde; a separate sign written `tris` is -sejo).
+
+## What was happening
+
+Carlos de Gurrea, Duke of Villahermosa, governed the Spanish Netherlands from 1675 in the Dutch War against France; the
+Constable of Castile wrote to him from Madrid as a member of the Council of State. What the letters themselves say (folios of
+BNE Mss/2410 unless stated; translations in `translation/`):
+- **19 Jun 1675** (ff. 304r-307r): advice to share military decisions with the commanders "so that the others share the error";
+  the treaty for Denmark's break with Sweden ("dudo mucho que Dinamarca y Suecia se muerdan"); ships for the Baltic and for
+  Messina; and a demand for returns of troops by every post, because the Council never knew the size of the Count of Monterrey's
+  army (Monterrey was Villahermosa's predecessor).
+- **28 Aug 1675** (ff. 169r-170r): news from Alsace and Trier, where "the French have been defeated in both places", and the
+  hope that the Prince of Orange would act.
+- **20 Nov 1675** (ff. 78r-80r): the tobacco payment for Ruyter's ships; Messina consuming the funds; keeping [the Admiralty?] of
+  Amsterdam favourable; one matter per letter to the Council.
+- The 1676-1677 letters used for the key (Mss/2411-2414, read from their translations of the time) carry the story on: the
+  500,000 reales de a ocho of the Villaflores contract and Wismar (30 Jan 1676), Ruyter's orders and Messina (11 Mar 1676), the
+  silver from Seville and Bilbao (1 and 15 Jul 1676), and ships hired from the Dutch Admiralties for Italy (10 Mar 1677).
+Outside context, from pages read on 22 Dec 2026: Messina revolted against Spain on 7 July 1674 (Wikipedia, "Messina revolt",
+https://en.wikipedia.org/wiki/Messina_revolt); Ruyter was mortally wounded off Augusta on 22 April 1676 and died a week later at
+Syracuse (Wikipedia, "Battle of Augusta", https://en.wikipedia.org/wiki/Battle_of_Augusta). The Count of Monterrey governed the
+Spanish Netherlands from June 1670 until he was recalled on 8 February 1675 and was succeeded by Villahermosa (Wikipedia, "Juan Domingo
+de Zuñiga y Fonseca", https://en.wikipedia.org/wiki/Juan_Domingo_de_Zu%C3%B1iga_y_Fonseca). The earlier mention of a Venetian dispatch
+(British History Online) is withdrawn: the page could not be read.
 
 ## Method
 
@@ -60,6 +102,10 @@ Upstream `tools/holdout/`, metric `char`, 200 shuffled-key controls, bar 0.70 an
 | C1 | v1 (11 Sep 1675) | 9 Oct 1675 | 1,185 legible (1,187 in RESULT_v1, 2 illegible; 1,014 in key) | 0.7599 | 0.1965 (mean 0.1119, z 20.67) | pass |
 | C2 | v2 (11 Sep + 9 Oct 1675) | 25 Oct 1673 | 560 legible (562 in RESULT_v2, 2 illegible; 524 in key) | **0.6134** | 0.1888 (mean 0.1061, z 16.12) | **missed** (below 0.70; margin met) |
 | C3 | v3 (v2 + 25 Oct 1673) | postscript of 25 Oct 1673, f. 119r | 184 | 0.8671 | 0.2931 (mean 0.1826, z 13.72) | pass |
+| C4-C8 | v3-v5 | 9 May 1674; 10 Apr and 27 Mar 1675 | see the follow-ups of 20 Dec | | | C4, C7, C8 pass; C5, C6 fail |
+| C9 | v7 (all 1673-1675 passages) | 17 Jun 1676, Mss/2411 f. 83r-v | 555 | 0.8910 | 0.2245 (mean 0.1352, z 20.07) | pass |
+| C11 | v8 (all passages 1673-1676) | 10 Mar 1677, Mss/2414 no. 160 | 811 (9 lost) | 0.8688 | 0.2027 (mean 0.1204, z 21.18) | pass |
+| C12 | v9 (all passages 1673-1677) | 13 Jan 1677, Mss/2414 no. 210 | 744 | 0.9071 | 0.2194 (z 23.03) | pass |
 
 The freezes were not posted to the freeze registry (#1023), so under CONTRIBUTING they count as notices; the FreeTSA stamps give the times.
 
@@ -82,22 +128,205 @@ The C2 miss does not rule the key out for 1673: the score is far above every con
 ## Who read what
 
 - **Lead.** Brice Dudout found lead 2253 (4 Nov 2026, issue #254); this system is lead 3981.
-- **Translators of the time.** The translations made for the Duke of Villahermosa of 11 Sep 1675, 9 Oct 1675 and 25 Oct 1673. Every word of those letters rests on them, not on our key.
-- **The 13 Sep 1673 letter.** No translation seen; its words rest on our keys alone: key v2 (3 Dec draft), then key v3 (6 Dec), which passed its 1673 test (C3).
+- **Translators of the time.** The translations made for the Duke of Villahermosa of the letters listed under `## Escalation` (1673-1677). Every word of those letters rests on them, not on our key; they built and tested the keys.
+- **The thirteen counted bare letters.** No translation known; every counted word rests on the key alone (key v9). Transcribed by blind AI readers (19 Jun, 28 Aug and 20 Nov 1675: P, Q, R and the third caller T, the lead on the last leaves; the nine letters of 22 Dec: V and W, and W and X for Mss/2411 f. 1r-v), read and translated by AI lead agents (20-22 Dec), judged word by word against key v9, and the counts checked by AI agents that did not build them (22 Dec).
+- **Key v8 training letters of 1676** (cipher and translation): transcribed by the lead agents of the seventh (three pages) and eighth rounds; one reader each.
+- **Held-out C11:** reader V (seventh round, blind) and the eighth round's lead; V alone read the translation.
+- **The 13 Sep 1673 letter.** No translation seen; its words rest on our keys alone: key v2 (3 Dec draft), then key v3 (6 Dec), which passed its 1673 test (C3); now counted with key v9 (96 of 125 words, 22 Dec).
 - **The postscript of 25 Oct 1673 (f. 119r).** Read by the translator of the time (end of f. 118r-v); our two blind readers transcribed the cipher on 6 Dec 2026 for C3.
 
 ## Escalation
 
-- Siblings: the Constable's translated letters Mss/2409 f. 113 (9 May 1674); Mss/2411 ff. 73, 81; Mss/2412 f. 156; Mss/2413 f. 57; Mss/2414 ff. 181, 495; and the cipher letters with no clear named in lead 3981 (Mss/2409 ff. 66, 79, 100-101, 107 and two long runs). Not yet aligned or transcribed (not attempted).
-- The 1673 question: done 6 Dec (`reading/compare_1673_1675.md`); same key, key v3 tested on the 1673 postscript (C3 pass).
-- Known keys and print: none found (lead 2253 prior-art search, 6 Nov 2026; not repeated).
-- Retry: done 6 Dec with key v3 (`reading/0913_reading_keyv3.md`, 84 of 126 words strictly), offered as a proposal (`## Follow-up of 6 Dec 2026`).
+- [x] siblings: letters with a translation of the time, all now used: 9 May 1674 (Mss/2409 f. 113, held-out C4, then training); 27 Mar and
+  10 Apr 1675 (Mss/2414 ff. 135-138 and 181-184, held-out C5-C7, then training); 17 Jun 1676 (Mss/2411 no. 21, held-out C9, then
+  training); 30 Jan, 11 Mar, 1 Jul and 15 Jul 1676 (Mss/2411 nos. 36, 53; Mss/2413 no. 18; Mss/2412 no. 24; training for key v8,
+  transcribed 21-22 Dec); 10 Mar 1677 (Mss/2414 no. 160, held-out C11). Then (22 Dec) 26 Feb and 29 Jul 1676 (Mss/2411 no. 2, Mss/2412 no. 88; training for key v9) and 13 Jan 1677 (Mss/2414
+  no. 210, held-out C12). Looked at, no code added: Mss/2414 no. 37 (in clear), no. 79 (3 Jul 1675) and Mss/2411 no. 18 (8 Sep
+  1676; its cipher groups are inked over).
+- [x] clear-pages: every item the Inventario lists as translated for this writer was looked at (22 Dec, `key_build/v9/inventario_translated.tsv`); none belongs to the thirteen bare letters.
+- [x] key-rebuild: keys v1 to v9, each extended by translated letters and tested on one it was not built from. The 1673 question: done 6 Dec (`reading/compare_1673_1675.md`); same key.
+- [x] known-keys: none found; the two Monterrey keys do not fit.
+- [x] print: none found (lead 2253 prior-art search, 6 Nov 2026; web searches of 21 Dec by the checker).
+- [x] retry: done, with keys v3, v5, v7, v8 and v9.
+
+## Follow-up of 20 Dec 2026: sources located, no new count
+
+An AI agent (Claude Opus 5.5), 20 Dec 2026. No count in this folder changed.
+- **A translated Constable letter of 1674 is already held.** Mss/2409 no. 74 (Inventario VII: the Constable, Madrid 9 May 1674, "parte en cifra, con su traducción": the Duke of San Germán in Catalonia, troops by sea, the King and Queen at Aranjuez) is on volume 2 image 117 right (two cipher blocks of vowel-consonant pairs and numbers, about 25 lines), and the facing page, image 116 right, carries a clear text on the same matters ("Por Cataluña se halla el Duque de San German con ...") that looks like its translation. Both images were fetched on 3 Dec (`sources/raw/villahermosa_siblings_2026-12-03/`). Seen at viewing size only; not transcribed or aligned (workable). It would give the first key material between 1673 and 1675.
+- **Cipher items of the Constable in the Inventario** (split into its 1,384 items on 20 Dec): with translation, Mss/2409 nos. 74, 77 (used, C2); Mss/2410 no. 66 (used, C1); Mss/2411 nos. 18, 21, 53; Mss/2412 nos. 24, 88; Mss/2413 no. 18; Mss/2414 nos. 37, 50, 59, 160, 210; bare, Mss/2408 no. 27 bis (13 Sep 1673, read here); Mss/2409 nos. 54, 123, 144, 156; Mss/2410 nos. 24, 40, 50, 90. Mss/2409 ff. 66, 79, 107 (nos. 45, 53, 70) are "sin nombre" or Borja's, not the Constable's by the Inventario.
+- **Held-out test C4** (protocol `verification/PROTOCOL_C4.md`, stamped 20:41:15 UTC before any transcription; manifest `MANIFEST_v4.sha256` stamped 20:46:41 UTC; measured once): key v3 unchanged on the 9 May 1674 letter (vol. 2 image 117 R, 243 groups: blind reader X, pivot; the lead agent read it too, and at this resolution none of the 14 differing places clearly excluded the pivot) against its translation of the time on image 116 R (reader X): **char 0.7601** against a best of 200 controls of 0.2534 (pass). The Constable's key v3 thus reads letters of 1673, 1674 and 1675.
+- **Count.** As the protocol fixed beforehand, the 13 Sep 1673 letter is now counted with its key v3 reading of 6 Dec (`reading/0913_reading_keyv3.md`): **84 of 126 words (0.667)**, all read by our key on bare cipher (no clear known). Denominator 147 -> 126: the key v2 reading counted runs of decoded syllables as words where they made no sense; the 9 May 1674 letter has 2.27 cipher groups per word of its translation (243 groups, 107 words), so the 282 groups of 13 Sep 1673 stand for about 124 words.
+- The 13 Sep 1673 letter has no clear listed in the Inventario.
+
+## Second follow-up of 20 Dec 2026: key v4, held-out tests C5 and C6 on the 10 April 1675 letter (both fail)
+
+An AI agent (Claude Opus 5.5) that had not worked on this target before, 20 Dec 2026, about 21:20-22:10 UTC. No count in this folder changed.
+- **Protocol C5/C6** (`verification/PROTOCOL_C5.md`, stamped by FreeTSA 21:24:14 UTC before key v4 was built and before any held-out page was fetched): held-out the Constable's letter of 10 April 1675 with its translation (Inventario VII, Mss/2414 no. 59, fol. 181), fallback no. 50 (27 March 1675, fol. 135); C5 key v3, C6 key v4.
+- **Key v4** (`verification/key_v4.tsv`, 171 codes; `scripts/build_pairs_v4.py`, `key_build/pairs_v4.json`): the key v3 procedure on the key v3 pairs + the C3 held-out (25 Oct 1673 postscript) + the C4 held-out (9 May 1674). Ten values differ from key v3 (24 u→null, 4 ci→m, 55 a→ha, 68 wi→w, 89 zien→hazi, ax la→lo, c nz→n, gan erci→rcit, #delta am→tam, un null→to); 14 codes added. Frozen and stamped (`MANIFEST_key_v4.sha256`, 21:26:24 UTC). Not used for any count: it has no held-out test yet.
+- **The volumes.** The BNE Digital record lists eight volumes; volume 7 (`2b5b7bdd-08b6-420d-b885-c8aef73140c3`, 681 images) is Mss/2414, where image N right is f. N-3 recto (image 185 right is stamped 182). The volume ids of Mss/2411-2415 are in the work folder's `NOTES_access.md`.
+- **The 10 April 1675 letter** (Inventario no. 59; volume 7 images 184-187 fetched as JPEG from BNE Digital, `sources/raw/villahermosa_finish_2026-12-20/mss2414_v7_p184.jpg` to `p187.jpg`): the translation of the time is ff. 181r-v (images 184 R, 185 L); the cipher letter is ff. 183r-v with the close and signature on f. 184r (images 186 R, 187 L-R); f. 182 is a thin blank leaf through which f. 183r shows.
+- **Transcription.** Cipher: blind helper Y (Claude Opus 5.5; pivot) and the lead agent L (shapes only; saved before Y's file was opened), 355 groups; 322 of 356 positions agree (`scripts/compare_C0410.py`); settling rule stamped before the comparison (`transcription/SETTLE_RULE_C0410.md`, 22:09:03 UTC): 28 places, 4 changed on the image, 7 only named differently (Y's names kept), the rest pivot (`transcription/C0410_decisions.tsv`); settled text stamped 22:18:41 UTC. Translation: one reader (Y; saved after the cipher), `transcription/raw/C0410_translation_RY.tsv`.
+- **Held-out tests C5 and C6** (`verification/PROTOCOL_v5.json`, `v6.json`; manifest `MANIFEST_v5.sha256` frozen, stamped 22:19:09 UTC and committed before measuring; each measured once; `scripts/build_holdout_C5.py`: 353 groups against 799 reference letters). **C5, key v3: char 0.6083** against a best of 200 controls of 0.2466: **fail** (below the 0.70 bar). **C6, key v4: char 0.6683** against 0.2203: **fail** (below 0.70). Both are far above every control (z 13.6 and 14.8), so both keys read this letter well beyond chance, and key v4 reads it better than key v3, but neither passes the bar fixed beforehand. As the protocol fixed, key v4 is not used and the 13 Sep 1673 count stays with key v3 (84 of 126, 0.667).
+- **Why it fails (post hoc, not a test).** 30 of the 353 groups have no value in key v4 (46 in key v3): signs never seen in training (~e 4, ~o 3, gen 2, pen 2, 105, 465, soz, teg, iv, ~7) and numbers seen rarely (86 3, 47 2); 14 groups of the long-tailed sign that reader Y names `j` are absent from key v3 (the 1673/1675 training readers named it differently) and present in key v4 only from the 9 May 1674 pair. The reference also keeps the translation's heading "Excelentisimo señor" (the pairing rule did not remove it); without it, post hoc, the scores are 0.6223 and 0.6825. A translation read by one reader, not settled, adds noise. The letter is now a training pair for a key v5, to be tested on a further translated letter (Mss/2414 no. 50, 27 Mar 1675, f. 135; or no. 160, 10 Mar 1677, f. 495).
+
+### Third follow-up of 20 Dec 2026: j/f naming settled, key v5, C7/C8 not run
+
+Done 20 Dec 2026 (about 23:00-23:30 UTC) by a lead AI agent (Claude Opus 5.5). No person and no agent that did not make it has checked it. Count changed on 21 Dec after C7 (below).
+
+- **The y/j naming, settled on the image** (`verification/naming/NAMING_RULE_jf.md`, FreeTSA 23:05:20 UTC; exemplar crops `ex217.png`, `ex186.png` kept in the work folder `output/villahermosa_finish3_2026-12-20/c1675/`, not here). The sign reader Y wrote `j` on the 10 Apr 1675 letter (13 places; the 9 May 1674 readers 5) is a single tall stroke descending below the line with a small hook at the foot, the same shape the 1673-1675 training readers wrote `f` (9 Oct 1675, f. 217r: "ob f 120", "eb f 43"). Their `y` is a different, looped sign, and reader Y's `y` ("ar y 105") is that sign. Decision: `j` = `f` (naming only; no reader's file changed). This explains part of the C6 miss: key v4 held `j` as a separate code learnt from five places.
+- **Key v5** (`verification/key_v5.tsv`, 190 codes; `scripts/build_pairs_c5.py`, `key_build/pairs_v5.json`): the key v4 procedure on the key v4 pairs plus the 10 Apr 1675 letter (the C5/C6 files, heading "Excelentisimo senor" removed from the reference), j → f in every pair (19 places). 4 values differ from key v4 (28 ui→u, un to→u, #delta tam→null, t u→null), 20 codes added, `j` gone; `f` = que (87 occurrences, 80 agreeing). Protocol C7/C8 (`verification/PROTOCOL_C7.md`, 23:05:20 UTC) and key v5 (`MANIFEST_key_v5.sha256`, 23:08:05 UTC) frozen before any held-out page was fetched; held-out Mss/2414 no. 50 (27 Mar 1675, fol. 135, image 138), bar 0.70 and best control + 0.30.
+- **C7/C8 (21 Dec 2026, after BNE Digital answered again).** Held-out Mss/2414 no. 50: the Constable, Madrid 27 Mar 1675; cipher ff. 135r-136r and the cipher postscript on f. 136v (volume 7 images 138 R, 139 L-R, 140 L), translation of the time ff. 137r-138r (images 140 R, 141 L-R), fetched after the freeze. Readers Z (pivot, blind; told the series' names for the f and y signs only) and L (lead, who built key v5; shapes only, saved before Z's file was opened): 859 of 1,004 positions agree; settled under `verification/SETTLE_RULE_0327.md` (stamped 00:27:06 UTC): 122 places, 4 changed on the image (35 -> 37, y -> f, 25 -> 75, 53 -> 57), gutter groups normalised, the rest pivot (`verification/decisions_v7.tsv`). Three of Z's sign names were unified with the series' names on exemplar crops of the 10 Apr 1675 letter before the freeze (`verification/NAMING_C7.md`, stamped 00:33:55 UTC: to = 10, b = 6, #paren = l). Translation one reader (Z). 1,003 groups (27 lost) against 1,769 letters (`scripts/build_holdout_C7.py`). Manifest `MANIFEST_v7.sha256` stamped 00:34:09 UTC and committed before measuring. **C7, key v5: char 0.8180** (best control 0.2018); **C8, key v4: char 0.8123** (best control 0.2063): both pass.
+- **13 Sep 1673 re-judged with key v5** where it differs from key v3 (`reading/0913_reading_keyv5.md`): Haya, rompimiento, una, han and "ha ordenado" become strict; four la/las (ax = lo in key v5) and "unos" (24 null) become departures: **85 of 126 (0.675)**, was 84. Counted from 21 Dec, as PROTOCOL_C7.md allowed (not lower).
+
+## Follow-up of 21 Dec 2026: key v7, held-out C9, three bare letters read
+
+AI agents only; no person has checked any of it, and no agent other than the one that made them has yet checked the counts.
+- **Transcriptions** (fourth and fifth rounds, 20-21 Dec): the bare letters of 19 Jun, 28 Aug and 20 Nov 1675 (Mss/2410 ff.
+  304r-307r, 169r-170r, 78r-80r) were read by two blind AI readers each (P and Q; R and P); every differing place went to a
+  fresh third blind call (reader T); two of three agreeing calls settle (`transcription/settling/SETTLE_RULE_bare.md`, amendment
+  and second addendum, all FreeTSA-stamped before any decode). The last leaves (images 80 and 307) were read by T and by the
+  lead (reader L); places the lead named on a crop are marked `lead` in `transcription/*_decisions.tsv` and the words resting
+  on them carry † in the readings. The sixth round re-derived the settled files from the readers' files and rules: identical
+  bytes. A spot check on the image (19 Jun, 305R l.11, the call "49") agreed with reader T.
+- **Key v7** (`verification/key_v7.tsv`, 219 codes; `key_build/v7/`): the key v3-v5 procedure run on every passage of this
+  cipher deciphered at the time (11 Sep and 9 Oct 1675, 25 Oct 1673 with its postscript, 9 May 1674, 10 Apr and 27 Mar 1675).
+  A curation rule written in advance (`PROTOCOL_C9.md`) allowed a weak code to take another segment it had received in
+  training if that completed more words; it changed no value (`key_build/v7/curation.tsv`), so C10 (the uncurated key) is the
+  same key and was not run separately. Key v7 was frozen and stamped (FreeTSA 21:52:23 UTC) before the lead transcribed the
+  held-out cipher.
+- **Held-out C9** (`verification/PROTOCOL_v9.json`, `PROTOCOL_C9.md`): the Constable's letter of 17 Jun 1676 (Mss/2411 no.
+  21, cipher f. 83r-v, translation of the time f. 81r). Pivot reader U (a blind helper agent, Claude Opus 5.5) and the lead
+  (shapes only, file stamped 21:55:08 UTC before U's file was opened): 530 of 561 positions agree; of 24 differing places one
+  was changed on a crop (`verification/decisions_v9.tsv`), one gutter group became `[lost]`. Manifest stamped 22:03:28 UTC;
+  measured once: **char 0.8910, best of 200 shuffled controls 0.2245 (z 20.07): pass.** The 1676 letter is used only as a
+  test and is not counted.
+- **Readings with key v7 unchanged** (translations in `translation/0619.md`, `0828.md`,
+  `1120.md`): 19 Jun 1675 851/973, 28 Aug 1675 161/180, 20 Nov 1675 439/492. The 13 Sep 1673 reading took the fifth round's
+  third blind calls on its seven reader disputes (`reading/third_calls_2026-12-21.tsv`; 5 words plain) and was re-judged
+  where key v7 differs from key v5 (net +1; one split word merged): 92/125.
+- **Count** (`scripts/count_all.py`): **1,543 strict words of 1,770 (0.872)** over the four bare letters, all on our key; was
+  85/126 (0.675) over one letter. The letters read from translations of the time stay outside the figure, as before.
+- The code `tres` stands for "Consejo" in most places and for "Conde" before "de Monterrey" (19 Jun 1675, 307R l.4; probably
+  also 13 Sep 1673, 54R l.20, where the earlier reading has "Consejo de Monterrey"); both are counted as departures.
+
+## Follow-up of 22 Dec 2026: key v8, held-out C11, recount under one definition
+
+Eighth Villahermosa round; lead agent Claude Opus 5.5, one blind helper (reader W, Claude Opus 5.5). No person has checked it.
+- **Training transcriptions** (lead, by shape, each cipher file saved and hashed before its translation page was opened;
+  `key_build/v8/`): 30 Jan 1676 (Mss/2411 no. 36, ff. 139r-143v, 2,787 groups; images 141 R-142 R read by the seventh round's
+  lead and spot-checked here on the image), 11 Mar 1676 (no. 53, ff. 218r-220r, with its postscript leaf f. 219r, rendered by the
+  P.D. of the translation), 1 Jul 1676 (Mss/2413 no. 18) and 15 Jul 1676 (Mss/2412 no. 24, with its cipher postscript leaf); the
+  translations of the time read by the lead from the images. One known departure: seven lines at the foot of 2411 image 145 R
+  (a short cipher passage after the clear "El sucesso de Wismar") were added after that letter's translation pages had been opened.
+- **Key v8** (`verification/key_v8.tsv`, 247 codes; `key_build/v8/`): the monotone EM alignment seeded with key v7, segments up
+  to 5 letters, on 23 passages (9,648 groups, about twice key v7's material). Curation by the rules of `PROTOCOL_C11.md` changed
+  three values (`key_build/v8/curation.tsv`). Frozen and stamped (FreeTSA 22 Dec 00:18:00 UTC) before the held-out was decoded.
+- **Held-out C11** (`verification/PROTOCOL_v11.json`, `PROTOCOL_C11.md` stamped 21 Dec 23:22:30 UTC by the seventh round): the
+  10 Mar 1677 letter (Mss/2414 no. 160). Pivot reader V (seventh round, blind) and the lead (stamped 00:05:41 UTC before V's file
+  was opened): 793 of 810 positions agree; of 17 differing places, two were changed on a crop and six gutter groups became
+  `[lost]` (`verification/decisions_v11.tsv`, rule `SETTLE_RULE_C160.md`). Manifest stamped 00:18:38 UTC and committed before the
+  run; measured once: **char 0.8688, best of 200 shuffled controls 0.2027, z 21.18: pass.**
+- **Recount** (`scripts/judge.py`, `scripts/count_all.py`): the four readings were judged word by word against key v8,
+  whichever way the count moved (this replaces the one-sided rule of PROTOCOL_C9 for 13 Sep 1673, checker's defect 17). The
+  judge reproduces the hand counts of 21 Dec within three words per letter with key v7. Places that key v8 newly reads were re-read
+  by hand: "villa de" (305R l19), "a-/-yuden" (306L l20-21), "hecha" (307L l23), "hombres" (79L l9); "Marques" (three places),
+  "Holanda" (two) and "Flandes" (170L l22) are now read but stay holes (each code lacks a syllable in key v8). Result 1,552/1,772
+  (0.876). The 13 Sep 1673 transcription now carries the five third calls its reading used (`transcription/0913_decisions_2026-12-22.tsv`).
+- **Corrections from the independent check of 21 Dec** (output/constable_check_2026-12-21): the three unmarked departures
+  (reducir, -gos, lo) are now marked by the judge; the bracket at 304R l20 is punctuation, not a hole; "almiranta" read as
+  [Almirantazgo?]; the doubled "tobacco"; "in both places"; the misplaced parenthesis in the 19 Jun English; unmarked guesses
+  in the summaries ("[...] thousand", "[well?]", "[Holland?]", "[Marqués?]"); each translation now lists its departure words.
+
+## Follow-up of 22 Dec 2026, second part: nine more bare letters
+
+- **Transcription.** Eight bare letters read by two blind AI readers, V (seventh round) and W (this round); Mss/2411 f. 1r-v (found
+  in round 7) by W and a third blind reader, X. They agree on 93-98% of positions. The 415 differing places were settled under
+  `transcription/bare8/SETTLE_RULE_BARE.md` and its addendum (FreeTSA 00:09:46, 00:35:49, 00:37:13 UTC), all before any of these
+  letters was decoded: 69 places where both readings give the same key value and 37 where neither is in the key kept the
+  pivot; 79 partly visible gutter groups became `[lost]`; 7 z/4 shapes were kept as two readings; 223 were looked at on enlarged
+  crops (`transcription/*_decisions.tsv`): 102 kept the pivot, 33 took the second reader, 3 combined the two, and 85 stayed
+  undecided (kept as a|b; a word with one counts as a hole unless both give the same value).
+  The crop sheets often missed the place
+  (the line finder is approximate); those places are among the undecided. The settled files were hashed and stamped (00:41:44 UTC)
+  before reading.
+- **Two copies of one letter.** Mss/2409 nos. 144 and 156 are the original and the duplicate of the letter of 2 Jan 1675 (no. 144
+  announces the duplicate). They were read and counted separately; each fills some of the other's gaps, but no word was taken across.
+- **Readings and translations** with key v8 unchanged: `reading/2409n123`, `2409n054`, `2409n144`, `2409n156`, `2414n073`,
+  `2414n034`, `2414n089`, `2410n040`, `2411f001` (now `_reading_keyv9.md`), `translation/<same>.md`.
+
+| letter | strict | holes | words | share |
+|---|---|---|---|---|
+| 13 Sep 1673 (Mss/2408 f. 50r-v) | 96 | 29 | 125 | 0.768 |
+| 19 Jun 1675 (Mss/2410 ff. 304r-307r) | 880 | 95 | 975 | 0.903 |
+| 28 Aug 1675 (Mss/2410 ff. 169r-170r) | 165 | 15 | 180 | 0.917 |
+| 20 Nov 1675 (Mss/2410 ff. 78r-80r) | 455 | 37 | 492 | 0.925 |
+| 1672 (Mss/2409 no. 123) | 113 | 7 | 120 | 0.942 |
+| 1 Feb 1673 (Mss/2409 no. 54) | 23 | 5 | 28 | 0.821 |
+| 2 Jan 1675 (Mss/2409 no. 144) | 730 | 149 | 879 | 0.830 |
+| 2 Jan 1675, duplicate (Mss/2409 no. 156) | 752 | 134 | 886 | 0.849 |
+| 13 Feb 1675 (Mss/2414 no. 73) | 215 | 40 | 255 | 0.843 |
+| 28 Feb 1675 (Mss/2414 no. 34) | 260 | 17 | 277 | 0.939 |
+| 8 May 1675 (Mss/2414 no. 89) | 267 | 38 | 305 | 0.875 |
+| 11 Sep 1675 (Mss/2410 no. 40) | 827 | 108 | 935 | 0.884 |
+| 1676 (Mss/2411 f. 1r-v) | 244 | 27 | 271 | 0.900 |
+| **total, key v9** | **5027** | **701** | **5728** | **0.878** |
+
+- **Strict count (22 Dec 2026, after the independent check).** The table is the strict count. `scripts/judge.py` now aligns each letter as one stream: every group of a judged line belongs to a word, so a word whose group was dropped at a line edge is a hole; the last word of a line and the first of the next may share the groups around the line end (only where the two lines follow each other in the transcription with no clear text between them), so a word broken across a line end, whether the reading writes it in halves or whole on one line, is judged with the groups on both sides; a final m is read as n only before the next half of a broken word; a reader dispute between punctuation and nothing gives no letters; where two alignments give the same count, the one whose strict words spell more groups is listed. Effect: 5,023 -> 5,027 of 5,728. 20 words became holes, where a lost group, a disputed group or a code the key lacks stands at the line edge next to the word, or where the judge had dropped a group (e.g. 20 Nov 79L l10-11 "ma-/-r", 28 Aug 169R l14-15 "es-/-ta"); 24 became strict, nearly all words broken across a line end that the earlier judge could only count as holes (e.g. 19 Jun 305L l20-21 "poder", 306L l13 "aproua-", 28 Aug 169R l12-13 "fluyr"). Every change, with the groups the word now takes: `reading/strict_count_changes_2026-12-22.tsv`. The departure marks of the thirteen readings were set again by the judge; their words, and so the English, are unchanged.
+
+## Key v9 and held-out C12 (22 Dec 2026)
+
+- **Protocol first** (`verification/PROTOCOL_C12.md`, FreeTSA 01:07:29 UTC): training = every passage of key v8 + the C11 letter + two further letters
+  with a translation of the time, fetched from BNE Digital one page at a time (own browser tab, at least 6 s apart): 26 Feb 1676 (Mss/2411 no. 2,
+  cipher ff. 7r-11r, translation ff. 3r-6v; vol. 4 images 9 R-13 R and 5 R-9 L, image 9 R stamped 7, corrected 22 Dec) and 29 Jul 1676 (Mss/2412 no. 88, cipher ff. 422r-423r, translation ff. 420r-421r). Mss/2414 no. 37
+  ("fragmentos en cifra traducidos") was not fetched. Segments up to 8 letters, so that word-codes (gan exercito, nen despacho, 108 stad, van
+  correo, 93 marques, 86 holanda, tros cuydado, gon flandes) receive whole words. Held-out fixed in advance: 13 Jan 1677 (Mss/2414 no. 210).
+- **Order:** held-out cipher transcribed by the lead and stamped (01:17:49 UTC) before its translation was opened; each training cipher hashed
+  before its translation; key v9 frozen (02:18:38 UTC; `key_build/v9/`, curation of 4 values in `curation.tsv`); then the translation read;
+  manifest stamped 02:20:50 UTC and committed; measured once: **char 0.9071, best of 200 shuffled controls 0.2194, z 23.03: pass.** One reader
+  only for the C12 cipher and both new training letters (a limit). Two clear phrases in the 26 Feb cipher file were first braced across lines;
+  the as-hashed copy is kept beside the corrected one (`key_build/v9/training/`), and the alignment was rerun on the corrected file.
+- **Effect:** every counted letter judged again against key v9, whichever way it moved: +87 words (4,936 -> 5,023); after the independent check of 22 Dec one place was set back to undecided (B034, -1) and one reading word made plain (B156, +1): 5,023 (5,027 under the strict count, above). Key v9 gives `uy` = por
+  (56 of 113 training places; lla in 40), so words with uy = lla (villa, halla, aquella) became holes while por became plain; a genuine double use.
+- **Which unread codes would open most words:** ranked lists with every context for the top thirty, all three targets, in
+  `key_build/v9/*_ranked.tsv` and `*_contexts.txt`. For the Constable the top ones are now given by key v9 (uy, 108, gan, van, 87, tris, 93,
+  81, tros, nen, 94, 86); those left (82, 101, ec, #vbar, #ploop, ~6) occur in no deciphered passage we hold.
 
 ## Remaining gaps
 
-- Codes not in key v3: 10 groups of the 13 Sep 1673 letter (ld 4, ec 2, 69, 87, the opening sign, #4bar) (open-codes). The Constable's other translated letters (Mss/2409 f. 113; Mss/2411 ff. 73, 81; Mss/2412 f. 156; Mss/2413 f. 57; Mss/2414 ff. 181, 495) have not been aligned (not attempted).
-- 10 unread stretches and 32 words with a departure in the 13 Sep reading with key v3 (open-codes).
-- The cipher letters with no clear named in lead 3981 (Mss/2409 ff. 66, 79, 100-101, 107 and two long runs) and bare 1675 letters Mss/2410 ff. 77, 169, 304: not transcribed (not attempted).
+701 holes in the 5,728 counted words. Outside blockers only:
+- codes whose value no passage of the time fixes - blocker: open-codes; codes not in key v9 (82, 101, ec, 29, 92, con, sou, i, 62, cin, #vbar, #ploop) and codes with two uses the key cannot separate (`uy`
+  por/lla, `tres` Conde/Consejo, `25` m/ta). Every translated Constable item in Inventario VII has now been looked at (all items with "tradu" listed with "El mismo" resolved,
+  22 Dec; `key_build/v9/inventario_translated.tsv`): all are in key v9 except three fragments, looked at on 22 Dec: Mss/2414 no. 37
+  (13 Mar 1675) is entirely in clear, with no cipher group; no. 79 (3 Jul 1675) has 101 groups, all with key v9 values and none of the
+  missing codes; Mss/2411 no. 18 (8 Sep 1676) has its groups inked over at the time, illegible (`verification/C13_RESULT.md`). What would
+  settle them: a decipherment of the time of the bare letters, or a key sheet; none is listed. Untranslated passages cannot help.
+- 39 places where the two blind readers name a sign differently and the image does not settle it at this resolution - blocker: needs-physical-access; a sharper image or the volume.
+- groups cut in the gutter or lost - blocker: needs-physical-access; on ff. 305r, 306r, 307r, 79r and 79 places in the nine bare letters of Mss/2409-2414
+  (needs-physical-access: a gutter-safe image or the volume), and three lines of Mss/2410 no. 40
+  (f. 124r, lines 13-15) inked over at the time.
+
+## Work still open (ours)
+
+- None that we can see.
+- **How the 92 undecided reader places were handled, disclosed.** They were looked at again on whole-line crops (`transcription/bare8/dec2.tsv`,
+  `dec2_map.tsv`) at about 01:04 UTC on 22 Dec, after the nine letters had already been decoded and read with key v8 (commit 303f9018f8b,
+  00:49 UTC); this second look was not stamped. 53 were decided and 39 stay undecided (counted as holes unless both readings give the same
+  value). An independent blind check of 15 of the decisions (output/constable_check9_2026-12-21) found one, Mss/2414 no. 34 f. 95L l13
+  (38 or 58), that the image does not settle: it is now undecided (`transcription/bare8/dec2_map_checked.tsv`; the stamped
+  `dec2_map.tsv` is kept unchanged; the rebuilt files were stamped by FreeTSA at 03:08:46 UTC, `transcription/bare8/MANIFEST_bare_settled_3.sha256`), and "tenido" there is a hole. At Mss/2409 no. 156 f. 275L the checker's call "no f before the gutter"
+  was withdrawn on a recheck: V's f is the first sign of line 2 (same shape as the f on 274R l.2, read f by both readers), so the
+  settled file keeps "37" at the end of line 1 and "f il ..." on line 2, as reader V had it; the f reads "que" (looked at on the image by the checker and by the lead, 22 Dec). Manifest 3 and the map it
+  stamped (`dec2_map_checked.tsv`) are kept unchanged; the correction is in `transcription/bare8/dec2_map_checked2.tsv` (read first by `apply_bare.py`), and the
+  rebuilt no. 156 files, that map and the script were stamped by FreeTSA at 06:17:53 UTC (`transcription/bare8/MANIFEST_bare_settled_4.sha256`).
+
+## Key v10 and held-out C13: not run (22 Dec 2026)
+
+PROTOCOL_C13 (`verification/PROTOCOL_C13.md`, FreeTSA 02:59:17 UTC; the "about 03:35" written inside it is wrong) fixed the held-out
+before any fragment page was fetched or opened. None of the three fragments could be held out (no. 37 has no cipher; no. 79 and no. 18
+carry their translation in the margin beside the cipher) and none holds a code that key v9 lacks, so key v10 was not built and **key v9
+stays the counted key**. No. 79 decoded with key v9 gives its marginal translation almost word for word (a confirmation, not a test:
+the margin was seen first). It is not fully read: an independent recheck corrected two signs (`fragments13/F0703_cipher_checked.tsv`:
+`eb` for `ep`, and one group at the page edge unsettled), and two words still differ from the margin. Details: `verification/C13_RESULT.md`.
 
 ## Maintainer review, round 5 (3 Dec 2026, PR #1218)
 Integrated from PR #1218 (Andrew Beling), after PR #1217, by Claude (AI agent) for Daniel Bourdeau, maintainer review
@@ -119,11 +348,17 @@ Integrated from PR #1218 (Andrew Beling), after PR #1217, by Claude (AI agent) f
 
 ## Transcription doubts
 
-- f. 119r (C3): `ax` / `ox`: reader C wrote `ox`, reader D `ax?` in four places; at this resolution the first letter is not decided; named `ax` as in C2 (checked: image). Line 5 "37 6" / "376" and line 12's closing signs (#dbar, #abar, #cbar, a flourish) as reader C read them (checked: image, undecided).
+- 26 Feb 1676 (key v9 training, Mss/2411 no. 2), image 12 L line 17, group 10 - read: `in` or `en`, open; checked: image, decode; key v9 gives ri for one and re for the other; one reader; the image does not settle it (training only, no effect on the count).
 
-- Reader A writes marks above i-groups (`ip^`, `id^`); the C2 settler found them to be the ordinary i-dot. Marks above are dropped throughout.
-- `or` / `er`: the readers often differ; in training the lead agent read `or` on the image in four places.
-- The barred c (€-like) is `#cbar` in reader A's names and `e` in reader B's; unified to `#cbar` where they align.
+13 Jan 1677 (C12) and the 26 Feb and 29 Jul 1676 training letters were read by one reader (the lead); an independent blind check of 82 of their groups found none wrong and one unsettled.
+- f. 119r (C3), `ax` / `ox` - read: `ax`; checked: image, decode, transcription; key v9 has `ax` (lo) and no `ox`; reader C wrote `ox`, reader D `ax?` in four places; at this resolution the first letter is not decided; named `ax` as in C2 (checked: image). Line 5 "37 6" / "376" and line 12's closing signs (#dbar, #abar, #cbar, a flourish) as reader C read them (checked: image, undecided).
+
+Naming rules:
+
+- marks above i-groups - read: the ordinary i-dot, dropped; checked: image, decode; key v9 has values for `ip` and `id` and no marked form; reader A writes marks above i-groups (`ip^`, `id^`); the C2 settler found them to be the ordinary i-dot. Marks above are dropped throughout.
+- `or` / `er` - read: `or` in the four training places looked at; checked: image, decode; key v9 has both, `or` lo and `er` le; the readers often differ; in training the lead agent read `or` on the image in four places.
+
+The barred c (€-like) is `#cbar` in reader A's names and `e` in reader B's; unified to `#cbar` where they align.
 
 ## Checks
 
@@ -132,6 +367,8 @@ Integrated from PR #1218 (Andrew Beling), after PR #1217, by Claude (AI agent) f
 - `sh scripts/check_all.sh`: every derived file reproduces from the raw readings.
 - `sh scripts/build_key.sh`: rebuilds key v1 and key v2 with every code and value the same (85 and 139 codes, 0 differences).
 - **Cold check.** An AI agent of ours (Claude Opus 5.5) that did none of the work checked both folders from the commits alone on 3 Dec 2026, about 07:20-07:50 UTC: it reran `check_all.sh` and `build_key.sh` twice, the four checkers and `_validate.py`; recomputed the four held-out scores with measure.py's own functions (all agree to 4 decimals), the stamp order and imprints, and the counts; and checked five places on the images (four agree; one bare-letter line favours reader B at two groups already marked as disputed or unread). Verdict: ready after fixes. Its 20 points (times, stamp wording, missing Escalation and registry lines, the miss not first in the Constable folder, counts, an over-sure "Oran") are fixed in this version.
+- **Independent check of 22 Dec 2026 (after the profiles and translations were brought up to date).** An AI agent of ours that built none of it reran the count scripts and reproduced every count; compared the profile with these NOTES field by field and the new English with the counted Spanish word by word. Its corrections to the profile, the English and these NOTES are applied. It also found that the word judge (`scripts/judge.py`) counted a few words at line edges and at broken words as given by the key where the key does not spell them (e.g. 20 Nov 1675 79L l10-11 "ma-/-r", 28 Aug 1675 169R l14-15 "es-/-ta"), and estimated about 5,012-5,015 of 5,728. **Corrected the same day** by the strict count (under the table in `## Follow-up of 22 Dec 2026, second part`): 5,027 of 5,728 (0.878). It is higher than the estimate because the words broken across a line end, which the earlier judge could only count as holes, are now judged with the groups on both sides.
+- **Independent rerun of the strict count (22 Dec 2026).** An AI agent of ours (Claude Opus 5.5) that built none of it reran the count scripts and the 1674 merge and checked every letter with a verifier of its own (its own token preparation, key lookup and alignment): no strict word is left unspelled by its groups, every group of a judged line is taken exactly once, only the last word of a line and the first of the next share groups across a line end, and its own optimum equals the judge's count in every letter. It checked every 1674 and 1675 change and 27 of the Constable's against the reading, the transcription and the key and found them right under the rule; several are same-count swaps chosen by the tie-break, none a net gain. It reproduced 5,027 of 5,728. It also noted two runs that cross a line end where clear text lies between the two lines but the transcription leaves the clear rows out (20 Nov 1675 80L l11 to 80R l10; in 1674 the merged files drop clear rows, so the rule cannot see them); only null groups cross there and no count changes. `sh scripts/check_all.sh` passes: its step 2 now applies the five third calls of 22 Dec to the rebuilt 13 Sep 1673 transcription (`scripts/apply_decisions.py`, `transcription/0913_decisions_2026-12-22.tsv`) and checks the key v2 and key v3 decodes of 3 and 6 Dec against the transcription before those calls; it had stopped at step 2 since 22 Dec.
 - Checkers on main at ea8775f5dc plus this commit: `tools/holdout/check.py`: valid; `_check_profile.py`: valid (5 unknown fields); `_check_terms.py`: 0 hits; `_check_writeup.py --gate`: 0 new violations.
 
 ## Files
@@ -141,3 +378,5 @@ Integrated from PR #1218 (Andrew Beling), after PR #1217, by Claude (AI agent) f
 - `transcription/raw/`: two blind readings of the training letter (cipher and translation) and of the 13 Sep 1673 letter. Held-out readings in `verification/heldout_readings/` (C1) and `verification/heldout2_readings/` (C2).
 - `transcription/`: settled training cipher, disputes and image decisions, translation of the cipher part; settled 13 Sep cipher and disputes.
 - `key.tsv`, `key_build/`, `verification/`, `decryption/0913.txt`, `reading/`, `validation.tsv`, `scripts/` (as in `targets/monterrey1675`, sent in a separate pull request).
+- Rounds of 20-22 Dec 2026: keys v4-v9 in `verification/key_v*.tsv` (key v9 counted; `key.tsv` stays key v2), their builds in `key_build/v7/`, `v8/`, `v9/`; held-out tests C4-C12 in `verification/` (protocols, manifests and stamps, RESULT files); the thirteen bare letters in `transcription/*_cipher_settled.tsv` and `transcription/bare8/`, `decryption/*_keyv9.txt`, `reading/*_reading_keyv9.md`, `translation/<letter>.md`; the counts by `scripts/judge.py` and `scripts/count_all.py`; the words whose judgement the strict count of 22 Dec 2026 changed, in `reading/strict_count_changes_2026-12-22.tsv`.
+- Removed on 22 Dec 2026 at the maintainer's request, replaced by key v9 and in the git history: the readings and decodes with keys v7 and v8, and the alignment output of keys v5 and v7 (`em_v5*`, `em_v7*`). No time-stamped manifest names them. To make the alignments again: `SEED=key_build/seed.json LMAX=4 P0=0.2 python3 -I scripts/em_align2.py key_build/v7/pairs_v7.json OUT/em_v7 40` (key v5: `key_build/pairs_v5.json`); `key_build/v7/ctx7.py` reads that output. The keys, their tables and curation stay.

@@ -1,0 +1,41 @@
+[
+ {
+  "id": 1034,
+  "action": "keep open, rescope to the letter that actually has the undeciphered lines",
+  "claim_checked": "paging_early README: closed by the double at fr. 15994 f. 139",
+  "result": "refuted as a closure",
+  "evidence": [
+   "Fr. 15994 f. 139r (view 148, 2600 px) is the 'Double de la depesche a son Em.ce du 15/25 Juin 1647' with an interlinear decipherment. Its text (La defaicte de Magdonelt et la prison de Mylord Lewis filz du Marquis de Hantlay m'avoient osté tout sujet de craindre que l'Espagne ...) is the text Fotheringham prints in full as letter CLV. That letter has no gap.",
+   "On the page image of vol. II p. 165 the note mark 1 stands after 'useful for the welfare of the King of Great Britain. . . .', the end of the translation of the preceding letter, Bellièvre to Brienne, London 14/24 June 1647, whose French text also breaks off with '. . .'. The note reads 'Eight lines of the letter that follow remain undeciphered', that is, eight lines following at that place."
+  ],
+  "proposed": {
+   "title": "Bellièvre to Brienne, London, 24 June 1647: eight lines left undeciphered in the edition",
+   "correspondents": "Pomponne II de Bellièvre (French ambassador in England) → Brienne",
+   "place": "London",
+   "date": "14/24 June 1647",
+   "shelfmark_change": "letter CLV -> the letter before CLV, ending p. 165"
+  },
+  "links": [
+   "https://archive.org/details/diplomaticcorres02mont/page/165",
+   "https://gallica.bnf.fr/ark:/12148/btv1b9007464s/f148.item"
+  ],
+  "not_checked": "Whether BnF or AAE holds a double of the Bellièvre letter with a decipherment."
+ },
+ {
+  "id": 1035,
+  "ledger": "research/leads.json",
+  "action": "rescope",
+  "result": "same misplacement",
+  "evidence": [
+   "Vol. II p. 170, page image: note mark 1 ('Nine lines remain here undeciphered') stands after 'The Earl of Lauderdale leaves to-night to rejoin the King of England. . . .' in letter CLVI, Bellièvre to Brienne, London 17/27 June 1647, not in letter CLVII (21 June/1 July)."
+  ],
+  "proposed": {
+   "title": "Bellièvre to Brienne, London, 27 June 1647: nine lines left undeciphered in the edition",
+   "date": "17/27 June 1647",
+   "shelfmark_change": "letter CLVII -> letter CLVI, p. 170"
+  },
+  "links": [
+   "https://archive.org/details/diplomaticcorres02mont/page/170"
+  ]
+ }
+]

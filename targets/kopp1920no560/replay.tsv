@@ -1,0 +1,53 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+0	1 2 3 4	peod	p[r]od	marked
+4	5 6 7 8 9 10	ngmera	n[o]mera	marked
+15	16 17 18 19 20 21 22 23 24 25 26 27	piatqdeseatq	piatqdes[i]atq	marked
+27	28 29 30 31	stoe	sto[p]	marked
+49	50 51 52 53 54 55 56 57 58 59 60 61	mimisterstva	mi[n]isterstva	marked
+61	62 63 64 65 66 67 68 69 70 71 72	s{63}ostrannyh	[in]ostrannyh	marked
+89	90 91 92 93 94 95 96	otkrcto	otkr[y]to	marked
+96	97 98 99 100	ehto	[c]hto	marked
+110	111 112 113 114 115 116 117 118 119	padderjki	p[o]dderjki	marked
+120	121 122 123 124 125 126	cnglii	[a]nglii	marked
+127	128 129 130 131 132 133 136	gapieta	[k]a[b]i[n]e[tu]	marked
+155	156 157 158 159 160	otvit	otv[e]t	marked
+184	185 186 187 188 189 190 191 192 193 194 195 196 197	pravitelgstva	pravitel[q]stva	marked
+197	198	t	[k]	marked
+211	212 213 214 215 216 217 218	rijskin	rijski[h]	marked
+218	219 220 221 222 223 224 225 226 227 228 229	petegovoroo	pe[r]egovoro[v]	marked
+244	245 246 247 248 249 250 252	pozicii	pozic[iw]	marked
+257	258 259 260 261 262 263 264 265	oarshaoe	[v]arsha[v]e	marked
+266	267 268 269 270 271	sooet	so[v]et	marked
+271	272 273 274 275 276 277 278 279 280 281	zaklwcsitq	zaklwc[h]itq	marked
+283	284 285 286 287 288 289 290	roseiei	ros[s]iei	marked
+310	311 312 313	msr	m[i]r	marked
+317	318 319 320 321 322 323 324 325 326 327 328	rqshitelqno	r[e]shitelqno	marked
+328	329 330 331 332 333 334 335 336 337 338	domogaiaso	domogaias[q]	marked
+338	339 340 341 342 343 344 345 346 347 348 349 350	bezusloonogo	bezuslo[v]nogo	marked
+350	351 352 353 354 355 356 357 358 359 360 361	vypolneneia	vypolnen[i]ia	marked
+361	362 363 364 365 366 367 368 369 370 371 372 373 374 375	prrliminarnogo	pr[e]liminarnogo	marked
+375	376 377 378 379 380 381 382 383 384 385 386 387	soglasseniea	soglas[h]eni[i]a	marked
+389	390 391 392 393 394 395 396 397 398 399 400	odezpecheny	o[b]ezpecheny	marked
+400	401 402 403 404 405 406 407 408 409 410	pobderjkoi	po[d]derjkoi	marked
+424	426 427 428 429 430	oavyh	[le]vyh	marked
+430	431 432 433 434 435 436	pa{433}tii	pa[r]tii	marked
+442	443 444 445 446 447 448 449 450 451 452 453	parallelqro	parallelq[n]o	marked
+453	454 455 456 457 458 459 460 461 462 463	geratesqno	[j]e[l]ate[l]qno	marked
+463	464 465 466 467 468 469 470 471 472 473 474 475 476 477	podeherkivanie	pod[c]herkivanie	marked
+477	478 479 480 481 482 483 484 485	upriaeoi	upria[m]oi	marked
+509	510 511 512 513 514 515 516 517 518 519 520 521	oprovevganie	oprove[rje]nie	marked
+521	522 523 524 525 526 527 528 529 530 531 532 533 534 535 536	protivopolojnym	protivopolojny[h]	marked
+536	537 538 539 540 541 542 543 544	svedinii	sved[e]nii	marked
+544	545 546 547 548 549 550 551 552 553 554 555 556 557 558 559 560 561	rasprostraniaemyn	rasprostraniaemy[h]	marked
+597	600	w	[v]	marked
+600	601 602 603 604 605 606 607 608	nemegkoi	neme[c]koi	marked
+608	609 610 611 612 613 614	praooi	pra[v]oi	marked
+615	616 617 618 619 620 621 622 623 624 625 626 627 628 629	frankcfilqskoi	frank[o]filqskoi	marked
+636	637 638 639 640 641 642 643	deutshe	deuts[c]he	marked
+643	644 645 646 647 648 649 650	eeitung	[z]eitung	marked
+652	653 654 655 656 657 658 659	deutshp	deuts[c]h[e]	marked
+659	660 661 662 663 664 665 666 667 668 669 670 671	tagesqeitung	tages[z]eitung	marked
+673	674 675 676 677 678 679 680 681	fosiishe	[v]os[s]is[c]he	marked
+682	683 684 685 686	stor	sto[p]	marked
+687	688 689 690 691 692 693 694 695 696	lapiuskii	lapi[n]skii	marked

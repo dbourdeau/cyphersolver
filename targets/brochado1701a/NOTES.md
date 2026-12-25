@@ -7,7 +7,7 @@ A numerical alphabet dominated by steps of five, with larger codes for unresolve
 | [Azul 554, ff. 42–43](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=45), 30 March 1701 | 17 | [Reading](letters/17010330/reading.md) | [Translation](letters/17010330/translation.md) |
 | [Azul 554, ff. 46–47](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=49), 6 April 1701 | 25 | [Reading](letters/17010406/reading.md) | [Translation](letters/17010406/translation.md) |
 | [Azul 554, ff. 225–226](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=228), 26 April 1702 | 9 | [Reading](letters/17020426/reading.md) | [Translation](letters/17020426/translation.md) |
-| [Azul 554, ff. 272–273](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=275), 31 July 1702 | 10 | [Reading](letters/17020731/reading.md) | [Translation](letters/17020731/translation.md) |
+| [Azul 554, ff. 272–273](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=275), 31 July 1702 | 11 | [Reading](letters/17020731/reading.md) | [Translation](letters/17020731/translation.md) |
 
 ## Tests and counts
 
@@ -23,11 +23,11 @@ Strict words exclude the original clear writing. They count accepted historical 
 
 ## Remaining gaps
 
-Whole letters: 61 of 75 word slots are strict words (0.813). The word table divides every cipher group of each letter into word slots, and `replay.py` measures the share. Per letter: 30 March 1701: 17 of 23; 6 April 1701: 25 of 28; 26 April 1702: 9 of 13; 31 July 1702: 10 of 11. This is a lower bound: a word that reads only with a value settled after the test counts as a hole.
+Whole letters: 62 of 75 word slots are strict words (0.827; 61 before 22 December 2026, when the second sign of 31 July 1702 was corrected from 56 to 36 on the scan, so *nim* became *nam*). The word table divides every cipher group of each letter into word slots, and `replay.py` measures the share. Per letter: 30 March 1701: 17 of 23; 6 April 1701: 25 of 28; 26 April 1702: 9 of 13; 31 July 1702: 11 of 11. This is a lower bound: a word that reads only with a value settled after the test counts as a hole.
 
 - Code groups without a value: 8 word slots (the larger codes for names or powers, such as 139, 166, 169 and 170) - blocker: open-codes; the Fonte Arcada key has not been found (see Escalation); a value guessed from context would still count as a hole.
 - 26 April 1702: 61 and 91, in que and dezeia, unseen in the training letters (tentatively q and z) - blocker: no-key-material; two occurrences only; a clear copy or the key would confirm them.
-- Spelling under the frozen table: 4 word slots (liga twice and bombas, which read with 51 = l and 31 = b found after the fit, and one word on 31 July 1702) - blocker: no-key-material; 51 = l and 31 = b rest on these same letters; a clear copy (BNP COD. 9595–9599 or BnF Portugais 18) or the Fonte Arcada key would let them count.
+- Spelling under the frozen table: 3 word slots (liga twice and bombas, which read with 51 = l and 31 = b found after the fit) - blocker: no-key-material; 51 = l and 31 = b rest on these same letters; a clear copy (BNP COD. 9595–9599 or BnF Portugais 18) or the Fonte Arcada key would let them count.
 
 ## Escalation
 
@@ -57,3 +57,14 @@ Run `python3 targets/brochado1701a/replay.py` from the repository root to check 
 The two reserved 1702 passages alone are too short for that last test. Its pooled sample includes the two training letters and both reserved passages. The separate 1,000-control results above use only the reserved letters where indicated.
 
 [Earlier readings and edition checks](PRIOR_ART.md).
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+
+Full independent blind transcription of all **309** cipher code groups across all four letters of `brochado1701a` from the Academia das Ciências de Lisboa scan ([`ma0554_md.pdf`](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf), PDF pp. 45–46, 49, 228, and 275; MS Série Azul 554, ff. 42r–42v, 46r, 225r, 272r), expanding the earlier 59-group blind check in `evidence/`. AI-assisted verification by Jakub Frąckiewicz (`kubafracek`) with **Gemini Helium High** (orchestrated by **Gemini Neon**); no human palaeographer checked the readings. The blind order rests on our own record, since the SHA-256 digest is first published with the comparison result in this PR.
+
+- Frozen blind file: [`verification_kubafracek/blind_transcription.txt`](verification_kubafracek/blind_transcription.txt) (LF SHA-256 `49f22efb7631002e571af313620fba5952e22821298efe3acdb497a9dbad2dad`).
+- Exact script-verified agreement ([`compare_blind_kubafracek.py`](verification_kubafracek/compare_blind_kubafracek.py)): **304/309 (98.38%)** raw exact; **307/309 (99.35%)** after normalizing one blind `?` flag and two scribal `1:` colon separators (`17010330`: 85/85; `17010406`: 125/125; `17020426`: 50/50; `17020731`: 47/49).
+- Two differences in `17020731` (PDF p. 275). The maintainers' review of 22 December 2026 (AI agent) looked at both on the scan: the first is a real error in our transcription and is now corrected; the second is a slip in the new transcription, and `16` stays:
+  1. Token #2 (`275R.1-2`): ink reads **`36`** (`a`), not `56` (`i`). `41 36 46` decodes to **`nam`** (*não*, "not") — *"*(e esta nova ja)* **nam** he boa pera nos"* — matching the existing English translation and closing the open `[?nim]` slot. Accepted.
+  2. Token #26 (`275R.3-5`): the contributor read `26` (`c`), giving `ncutros`. Not accepted: the first digit is a straight `1` whose foot runs on into the `6`, the same joined `16` as at the start of line 8 (which the contributor also reads `16`), and unlike the round-topped `2` of `26` at the start of line 4. The word is *neutros*, with no slip by the writer.
+- Full report, mismatch table, decode replay, and transcription doubts: [`verification_kubafracek/report.md`](verification_kubafracek/report.md). No scan crops are committed under the Academia's image-reuse rules.

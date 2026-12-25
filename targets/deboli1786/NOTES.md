@@ -11,7 +11,7 @@ Popielów sygn. 2). Related: `targets/deboli1787` (our #293, the pieces of 1787 
 A **partial reading explained**, at Brice Dudout's request. The key (K3) is **ours**, learnt on pairs of cipher despatches and
 the cabinet's clear texts of the time; it is **not validated**: on a held-out page it reads 0.645 of the words, far above chance
 (margin 0.625) but under the 0.85 we set. The **content is existing**: the cabinet's clear of this despatch is in AGAD,
-Archiwum Królestwa Polskiego 269 (scans 253 right - 254). What is new is the system (table 3865, used by Deboli in 1786-87,
+Archiwum Królestwa Polskiego 269 (scans 253 right - 254). What is new is the system (table 3865, used by Deboli in 1783-87,
 with no key of the time found), the key as a reusable table, and the check of the reading against the clear.
 
 ## Document
@@ -27,7 +27,7 @@ szukajwarchiwach, **not reproduced here** (private research only). Clear of the 
 Table 3865: a one-part code of 1-4 digit groups for letters, syllables, endings, words and names, with nulls (3865 and 9 as
 openers, 7, 12 ...) and suffixed variants (a, b, x, z: 1504z differs from 1504). Its alphabet has no j, v or y (i = j = y,
 u = v). No key of the time was found (AGAD ZbPop 453/454 checked). K3 (1,287 entries, SHA-256 bcb2bfc2...) was learnt by script
-on 16 pieces paired with their clears in AKP 269 (listed in the key's header), with variants "v1|v2" and nulls learnt without
+on 16 pieces paired with their clears, 13 in AKP 269 and three of 1783 in ZbPop 402 (listed in the key's header and in `evidence/pairs_3865.tsv`), with variants "v1|v2" and nulls learnt without
 feedback; predicted coverage 0.918 (cross-validation). It was frozen and hashed before the page was transcribed.
 
 ## Tests of the key (`validation.txt`)
@@ -60,10 +60,42 @@ Content: Deboli has handed Vice-Chancellor Ostermann his written observations on
 Branicki-Czartoryski affair) and sends them to the King, with a passage added for Ambassador Stackelberg, whose agreement is
 the condition for success in St Petersburg; Sedler presented the memorandum only on the Sunday.
 
+## Key K4 and the despatches of 1783 (`k4/`, 23 Dec 2026)
+
+Brice Dudout with Claude Opus 5.6 agents. **K4 is proposed, not validated.** It was learnt on 19 cipher/clear pairs (the 16 of K3
+plus the three pieces K3 was tested on) by a new aligner that keeps word boundaries and gives each group a distribution of values,
+with bounds taken from the alphabetical order of the code, and it is read with a beam decoder and a character language model
+(`k4/tools/k4lib.py`; the driver that ran the measurements is not published because it holds a local path; its hash is in
+`k4/GEL-1-prereg-cle.sha256`). The protocol (`k4/PREREG-K4.md`, in French) was hashed before any test piece was transcribed.
+
+- **Test A**, the held-out despatch of 10 Nov 1786 (ZbPop 2 scans 183 right - 184 left, 490 groups), against the cabinet's clear in
+  AKP 269 (scans 325 right - 327 left), opened after the decoding was hashed: **0.751** of the words, best of 200 shuffled keys
+  0.016: **partial** (K3 on the same piece: 0.646). The clear was transcribed a second time, blind, after the measurement: 686 of
+  689 words agree.
+- **Test B**, three despatches of 1783 in AGAD Zbiór Popielów 9 (12 Aug, 19 Aug, 10 Oct 1783; 389, 533 and 542 groups) with no clear
+  opened: the decoding beats all 200 shuffled keys in language-model likelihood on all three. This shows running French; it does
+  not measure accuracy. The decodings are in
+  `k4/decodage/*.dec` (unknown values in brackets).
+- **Test against the clear** (`k4/PREREG-265.md`, `k4/VERDICT-265.md`). A reading by sense of the three despatches was written from the
+  decodings alone and hashed; only then was the cabinet's clear in AKP 265 opened, and transcribed by an agent that had seen neither.
+  One measurement: K4 reads **0.623** of the words (764/1227), best of 200 shuffled keys 0.017: **partial, not validated**. The reading,
+  counting only certain and probable words, gets **0.859** (12 Aug), **0.800** (19 Aug) and **0.683** (10 Oct). The first two are **read in
+  part**; the third has holes in most sentences and stays **decoded, not read**. Certain groups were right 952 times out of 1037, probable
+  130/164, restored 54/71 (counted afterwards). No value was corrected after the clear was seen.
+
+The content is **already known in clear**: AKP 265 (scans 660-661, 670-671, 740-741) holds the cabinet's text of all three. Its headings
+confirm the dates. What is added here is the key and the check. The clear is not reproduced. For 10 Oct the register has a copy with
+pencil corrections and a fair copy that follows them; the cipher follows the ink text before the corrections. The birth announced on 12 Aug
+is that of Alexandra Pavlovna (29 July 1783 Old Style, 9 August New Style).
+
+Values the clear suggests for a next key, **not** in K4 and not tested: 390 difficile (we restored "circonspect"), 3110 Suede, 3180 chargé,
+387 dict-, 2008 precaution.
+
 ## Remaining gaps
 
 - 5 unresolved groups (774, 77x, 1039, 2036a, 279) and 8 restored (1602, 1165, 2255, 3551a, 1162, 1593b, 106, 2064) - blocker: open-codes; no usable attestation in the 18 other pairs; three possible digit misreadings (974, 1059, 2084) need a second reader of the scan
-- K3 not validated (0.645 against 0.85) - blocker: open-codes; truncated values cap the measure; a K4 would need new pairs and a new held-out piece
+- K3 not validated (0.645 against 0.85); K4 not validated either (0.751 on Z2-183, 23 Dec 2026) - blocker: open-codes; a K5 needs new pairs and a new held-out piece
+- the three 1783 despatches: two read in part (0.859, 0.800), one decoded, not read (0.683) - blocker: open-codes; a K5 may learn from them, but they can no longer serve as a test; no second reader of the cipher transcriptions
 - the rest of the despatch (scan 147) and the other 3865 pieces of ZbPop 2 and 3 - blocker: open-codes; K3 is partial, and unread pieces are kept unopened as held-out material for the next key
 
 ## Escalation

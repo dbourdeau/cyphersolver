@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "target": "figaro1890z",
+ "title": "Z. in Le Figaro, 24 July 1890",
+ "documents": [
+  {
+   "id": "8417",
+   "shelfmark": "Le Figaro, Paris, 1890-07-24, personal notices, 18900724-Z. Catalogue 8417.",
+   "year": 1890,
+   "date": "1890-07-24",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 19,
+    "distinct": 14,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900724-Z.jpg",
+    "image_quality": "good",
+    "notes": "From issue #3480; compared with the crop in the review. Double brackets mark the words in cipher."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Letters without w numbered from l = 1 to k = 25. Some letters are left in clear.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "before attempt",
+   "used": false,
+   "where": "Listed without a reading by Didier Müller and in the collection of Daniel Navarro Leiva."
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Vincent Johansson directed the work. No person has compared the figures with the print.",
+  "models": [
+   "Google Gemini, as stated in issue #3480"
+  ],
+  "tools": [
+   "Python scripts of the contributor",
+   "verify.py"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Vincent Johansson: the key Z139 published by Didier Müller for later notices reads this one.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: notice, key table and the notice of 11 October 1890 compared; key applied again.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Didier Müller's key Z139, published for later notices.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "5 of 5 words in decryption.tsv.",
+  "key_file": "key.tsv",
+  "key_evidence": "Published table Z139 by Didier Müller.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "didier-muller",
+    "role": "key or decipherment used",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php",
+    "note": "Key Z139 and the crop."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Issue #3480: match with the key, transcription and reading; MIT licence."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "8417",
+    "label": "8417 · 1890-07-24 · Z.",
+    "state": "read",
+    "language": "fr",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.tsv",
+    "reading": "reading.txt",
+    "translation": "english.txt",
+    "summary": "A love message of one line.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3480 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "A plain French sentence without je ne, exact from a key that was published for other notices of the same series."
+    },
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 5,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "5 of 5 words, no hole.",
+    "floor_used": true
+   }
+  ],
+  "gaps": []
+ }
+}

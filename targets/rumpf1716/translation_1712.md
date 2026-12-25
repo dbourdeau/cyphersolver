@@ -1,0 +1,3 @@
+# English translation, 16 March 1712
+
+... Count Strumberg came to see me to ask if there was no way to borrow money in Holland, but he had no other security to offer than the one that Count Freulg had praised some months ago ...

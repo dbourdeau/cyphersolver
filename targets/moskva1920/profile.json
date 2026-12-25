@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "target": "moskva1920",
+ "title": "Soviet six-figure traffic of 5LCH and 5ZU to 7CO, 23 December 1920: order of the 14th Army on disbanding its services, keyword МОСКВА, additives 128732/237821 (CAW-WBH, catalogue 12220)",
+ "documents": [
+  {
+   "id": "12220",
+   "read": "not read",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 2, PDF pp. 38-45 (typed copies; pencil receptions in part 1 pp. 127-136 and part 2 not yet transcribed)",
+   "date": "23 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "5LCH and 5ZU to 7CO",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 649,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CAW-WBH public scans (wbh-wyszukiwarka.wp.mil.pl; Internet Archive copies of wbh.wp.mil.pl)",
+    "image_quality": "fair",
+    "notes": "Transcribed by the contributor's Claude agent (issue #3606)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Russian letters as pairs 01-29 from a keyword table (Polish bureau's rule: columns numbered alternately from the left downwards and from the right upwards), three pairs to a group, then two six-figure additives added in turn.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-24",
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading on the sheets and none found in the catalogue, issues or web searches (contributor) or in the repository and the HCPortal AI register (review, 24 Dec 2026)."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "key from archive"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "None: the contributor states that no person has checked the reading.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Contributor's agent copied 649 group positions from the scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Additives and the table rule taken from the Polish bureau's sheets.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "what": "Every keyword of a Russian word list (505,930) tried with the table rule, scored with a 4-gram model.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "Keyword control: every Russian word form of 4-12 letters in the repository's Russian texts (26,834 forms) tried as keyword with the same additives and table rule, scored with a 4-gram model built from the same texts. The claimed keyword ranks 1st (-11.022); mean -14.423, sd 0.204; runner-up московского -12.136. Shuffled pairs: best keyword about -13.5.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Review re-implemented the table rule and the additives from the issue text and reproduced the contributor's decryption exactly; the rule also gives the bureau's Kursk table.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Additive 128732 and the table rule from the bureau's sheet 631/1 p. 80; second additive 237821 and keyword МОСКВА found by search on these copies.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Keyword, transcription and reading (issue #3606, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3606"
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Additives and the keyword-table rule from the bureau's sheets (CAW-WBH I.301.8.631/1 p. 80; the Kursk sheets)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "date": "2026-12",
+    "note": "Catalogued the message (catalogue survey of CAW-WBH I.301.8)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "12220"
+    ],
+    "label": "catalogue 12220",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "state": "decoded, not read",
+    "summary": "Numbered order of the 14th Army (for the commander Yakir; Zorin, Terpilovsky, Adamovich, Vasilyev): depots, workshops, armoured trains, veterinary and medical services handed to the military district and the field divisions.",
+    "note": "The decryption builds sentences over long stretches (the contributor's passages in contributor_passages.md), but no reading marked against the decryption and no word count exist yet, and the pencil receptions are not transcribed."
+   }
+  ],
+  "key_file": "key.json",
+  "gaps": [
+   {
+    "item": "Garbled and lost groups",
+    "blocker": "workable",
+    "detail": "Other receptions of the same message in I.301.8.664/665 not yet collated; corrected figures count as holes because the keyword is rebuilt here."
+   }
+  ]
+ }
+}

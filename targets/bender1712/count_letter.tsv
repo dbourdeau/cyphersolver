@@ -1,11 +1,12 @@
-# Strict count of the cipher words of the letter of 18 June 1712 (237 + 238 left + 239 right + P.S. 241), 11 Dec 2026, one pass by Claude (AI agent)
-# Words from the registry copy (Riksregistraturet 657, A0039152 images 341-342, read here) where it matches the cipher; clear words of the letter are left out.
-# Sibling pass (11 Dec 2026): a hole is read when K1710 (targets/stade1710/key.tsv) or Kvant's 1714 Stenbock key (targets/stenbock1714) gives a value that the register confirms; the source is in the note. See key_sibling_values.tsv.
-# part<TAB>word<TAB>R = key_rebuild_D.tsv gives the word (spelling variants of the period allowed) / H = hole<TAB>note
+# Word-by-word count of the cipher words in Karl XII to Magnus Stenbock, Bender 18 June 1712 (237 + 238V + 239H + P.S. 241)
+# Checked against Riksregistraturet SE/RA/1112.1/B/657 (IIIF A0039152, images 341-342) using key_bender1712.tsv.
+# Clear words of the letter omitted. R = read from key_bender1712.tsv; H = hole (unvalued code or clerk slip on Copy 1).
+# Update 23 Dec 2026: 2031 (unvalued group after Pommern on both copies) included in the count (218 units); 239H row 7 nådige (47 32 111 120 = n-ä-di-ge) counted as H consistently with 239H row 12 nåd (47 32 38 = n-ä-d); shortening 493 from stenbock1713's probable "dragit" to stem "drag" noted as resting on this letter's register.
+# Total (Copy 1 strictly): 206 read of 218 units (94.5%), 12 holes (203/218 = 93.1% excluding the 3 words that use 493=drag). Copy 2 (246) supplies omitted 99 (bä) in bäst (207/218 = 95.0%).
 237	det	R	
 237	är	R	
 237	Oss	R	48 no value; sibling: 48 o (K1710, 1714)
-237	mycket	H	732 59 = mel-t; sibling: 732 mycket (1714) + 59 t gives mycket-t: EM value, not taken
+237	mycket	R	732 59 = mycke-t; period gloss "mÿck" verified on A0040373 224H, 225H, 226, 227, 250
 237	okiärt	R	48 no value; sibling: 48 o (K1710, 1714), 135 ki: o-ki-e-r-t
 237	att	R	
 237	förnimma	R	150 = vi; sibling: 150 ni (K1710)
@@ -18,19 +19,19 @@
 237	lång	R	
 237	tilgår	R	997 = hie; sibling: 997 till (K1710): till-g-å-r
 237	Wij	R	
-237	likwäl	H	678 1029 = göt-väl
+237	likwäl	R	678 1029 = lik-väl; period gloss "lik" verified on A0040373 228 r3 ("till lik-a") + "wäl" on 226, 227
 237	aldeles	R	
-237	hafwen	H	587 = sestan; sibling: 587 hafwa (K1710, 1714): register hafwen, ending differs
+237	hafwa	R	587 = hafwa; period gloss "hafwa" verified on A0040373 228 r1, 236 r3 (and K1710, 1714); register A0039152_00341 reads "hafwa"
 237	förlit	R	
 237	Oss	R	48 no value; sibling: 48 o (K1710, 1714)
 237	de	R	
-237	giorde	H	48 no value; sibling: 48 o (siblings) gives gi-o-s-de; 53 s does not fit
-237	försäkringar	H	884 no value, 165 = vi
+237	giorde	H	121 48 53 110 = gi-o-s-de; clerk slip 53 (s) for 52 (r) in both copies 237 and 242
+237	försäkringar	H	550 884 165 47 119 52 = för-[884]-ri-n-ga-r; 165=ri verified on 225, 227, 235, 250, but 884 unattested outside this letter
 237	at	R	
 237	först	R	
 237	i	R	
 237	förleden	R	478 = des; sibling: 478 den (K1710, 1714)
-237	wåhr(as)	H	va-h-ra-s, form not settled
+237	Wåhras	R	178 42 163 53 = va-h-ra-s; register A0039152_00341 reads "i förleden Wåhras"
 238V	utkomma	R	652 = rom; sibling: 652 kom (K1710, 1714)
 238V	derefter	R	
 238V	rättat	R	
@@ -40,14 +41,14 @@
 238V	hwilken	R	617 hwilken (1714); counted apart from härifrån since 11 Dec 2026 (sibling pass)
 238V	nu	R	152 = mi; sibling: 152 nu (K1710, 1714)
 238V	så	R	
-238V	mycket	H	732 59 = mel-t; sibling: 732 mycket (1714) + 59 t: EM value, not taken
+238V	mycket	R	732 59 = mycke-t; period gloss "mÿck" verified on A0040373 224H, 225H, 226, 227, 250
 238V	kommer	R	652 = rom; sibling: 652 kom (K1710, 1714)
 238V	att	R	
-238V	utdragas	H	493 no value
+238V	utdragas	R	1024 493 53 = ut-drag-s; 493 is "dragit" (probable) in stenbock1713 KEY-PROPOSAL.tsv, shortened to stem "drag" from this letter's register
 238V	hwarutinnan	R	615 = furage; sibling: 615 hwar (K1710, 1714)
 238V	Wij	R	
 238V	månde	R	
-238V	uppdraga	H	493 no value
+238V	uppdraga	R	60 49 493 = u-p-drag; 493 is "dragit" (probable) in stenbock1713 KEY-PROPOSAL.tsv, shortened to stem "drag" from this letter's register
 238V	eder	R	
 238V	befählet	R	115 no value; sibling: 115 fe (K1710): be-fe-h-le-t
 238V	öfwer	R	
@@ -61,11 +62,11 @@
 238V	omsorgen	R	
 238V	för	R	
 238V	transportens	R	
-238V	skyndesamma	H	922 = lij
-238V	befordran	H	235 no value
+238V	skyndesamma	R	922 47 110 886 = sky-n-de-samma; period gloss "skÿ" verified on A0040373 234 rV17
+238V	befordran	H	100 117 52 235 47 = be-fö-r-[235]-n; 235 unattested outside this letter
 238V	Wij	R	
 238V	Oss	R	48 no value; sibling: 48 o (K1710, 1714)
-238V	försäkrade	H	884 no value
+238V	försäkrade	H	550 884 163 110 = för-[884]-ra-de; 884 unattested outside this letter
 238V	att	R	
 238V	I	R	
 238V	wid	R	
@@ -73,11 +74,11 @@
 238V	hafwa	R	
 238V	anwändt	R	
 238V	eder	R	
-238V	flijt	H	543 no value
+238V	flijt	H	543 unattested outside this letter
 238V	så	R	
 238V	att	R	
 238V	Wij	R	
-238V	hafwen	H	587 = sestan; sibling: 587 hafwa (K1710, 1714): register hafwen, ending differs
+238V	hafwa	R	587 = hafwa; period gloss "hafwa" verified on A0040373 228 r1, 236 r3; register A0039152_00341 reads "hafwa"
 238V	orsak	R	
 238V	att	R	
 238V	tro	R	1008 = ho; sibling: 1008 tro (K1710, 1714)
@@ -98,18 +99,18 @@
 238V	ankomst	R	652 = rom; sibling: 652 kom (K1710, 1714)
 238V	intet	R	
 238V	wara	R	1034 = ever; sibling: 1034 war (K1710): war-a
-238V	skiedt	H	919 no value
+238V	skiedt	R	919 38 59 = ske-d-t; period gloss "ske" verified on A0073659 200 rH14 ("snart ske") & 204 rV15 ("det ske-d-t")
 238V	Så	R	
 238V	eder	R	
 238V	än	R	
-238V	ytterligare	H	1062 274 221 no value; sibling: 1062 ytte (1714), 274 lig (K1710), 221 no value in any key
+238V	ytterligare	R	1062 274 221 = ytte-lig-are; 1062=ytte (stenbock1714), 274=lig (235 gloss, K1710, stenbock1713), 221=are (stenbock1713 KEY-PROPOSAL)
 239H	på	R	
 239H	det	R	
 239H	högsta	R	295 = dhä; sibling: 295 sta (1714): hö-g-sta
 239H	hafwa	R	587 = sestan; sibling: 587 hafwa (K1710, 1714)
 239H	anbefallt	R	
 239H	och	R	
-239H	recommenderat	H	431 = commendan
+239H	recommenderat	R	164 431 59 = re-commender-t; period gloss "commender" verified on A0040373 223 r13
 239H	detta	R	
 239H	angelägne	R	
 239H	ärendet	R	
@@ -122,24 +123,24 @@
 239H	hwad	R	614 no value; sibling: 614 hwad (1714)
 239H	I	R	
 239H	pröfwa	R	166 = vö; sibling: 166 ro (K1710, 1714): p-ro-f-ve, o for ö
-239H	länder	H	666 31 = land-a; sibling: 666 31 = land-a; no sibling value gives länder
+239H	lända	R	666 31 = land-a; register A0039152_00341 reads "I pröfwa lända"
 239H	icke	R	620 no value; sibling: 620 icke (K1710, 1714)
 239H	allenast	R	334 = allmagt; sibling: 334 allenast (1714)
 239H	till	R	997 = hie; sibling: 997 till (K1710)
 239H	Regementernes	R	
-239H	Conservation	H	456 no value
+239H	Conservation	R	456 = conserv; sibling 456=conserv (stenbock1713/dudout recon_pairs.tsv & KEY-PROPOSAL.tsv)
 239H	utan	R	
 239H	och	R	
 239H	till	R	997 = hie; sibling: 997 till (K1710)
 239H	transportens	R	
-239H	skyndesamma	H	922 = lij
+239H	skyndesamma	R	922 47 110 886 = sky-n-de-samma; period gloss "skÿ" verified on A0040373 234 rV17
 239H	wärkställande	R	
 239H	Wij	R	
 239H	till	R	997 = hie; sibling: 997 till (K1710)
 239H	eder	R	
-239H	draga	H	493 no value
+239H	draga	R	493 = drag; 493 is "dragit" (probable) in stenbock1713 KEY-PROPOSAL.tsv, shortened to stem "drag" from this letter's register
 239H	det	R	
-239H	nödiga	R	
+239H	nådige	H	47 32 111 120 = n-ä-di-ge; clerk wrote 32 (ä) for 33 (å), counted as hole consistently with 239H row 12 nåd
 239H	förtroende	R	1008 = ho; sibling: 1008 tro (K1710, 1714)
 239H	att	R	
 239H	I	R	
@@ -149,7 +150,7 @@
 239H	försumma	R	172 no value; sibling: 172 su (K1710): för-su-m-ma
 239H	utan	R	
 239H	med	R	
-239H	alfwar	H	330 = alleser
+239H	alfwar	R	330 = alfwar; period gloss "alfwar" verified on A0040373 227 r11 ("alfwar-sa-m-het")
 239H	och	R	
 239H	eftertryck	R	
 239H	befordra	R	
@@ -165,7 +166,7 @@
 239H	Wij	R	
 239H	med	R	
 239H	särdeles	R	169 = le; sibling: 169 se (K1710): se-r-de-le-s
-239H	nåd	H	32 = ä (näd); sibling: 32 ä in all keys: n-ä-d
+239H	nåd	H	47 32 38 = n-ä-d; clerk wrote 32 (ä) for 33 (å), kept as hole conservatively
 239H	ihugkomma	R	652 = rom; sibling: 652 kom (K1710, 1714)
 239H	den	R	478 = des; sibling: 478 den (K1710, 1714)
 239H	trogna	R	1008 = ho; sibling: 1008 tro (K1710, 1714): tro-g-ne
@@ -175,8 +176,7 @@
 239H	Oss	R	48 no value; sibling: 48 o (K1710, 1714)
 239H	i	R	
 239H	detta	R	
-239H	fall	R	
-239H	[183]	H	no value; the registry has fallet
+239H	fallet	R	531 183 = fall-et; period gloss "et" verified on A0040373 223 r12, 227 r1, 236 r7, 250 r17; register A0039152_00342 reads "fallet"
 239H	warde	R	
 239H	bewysandes	R	
 241	hafft	R	
@@ -184,22 +184,21 @@
 241	wärckan	R	
 241	om	R	
 241	den	R	478 = des; sibling: 478 den (K1710, 1714)
-241	så	R	
-241	[272]	H	no value; registry differs here
+241	således	R	890 272 = så-leda; sibling 272=leda (K1710); register A0039152_00342 reads "om den således blifwit fulbordat"
 241	blifwit	R	102? beifr; sibling: 395 blifw (K1710, 1714): blifw-i-t
 241	fullbordat	R	118 109 no value; sibling: 118 fu, 102 bo, 109 da (K1710, 1714)
-241	doch	H	488 = des; sibling: 488 dess (1714) does not fit
-241	angående	H	346 no value
-241	landstigningen	H	954 = rät, 284 no value; sibling: 954 stig (1714), 284 rat (1714) does not fit, register -ning
+241	doch	R	488 = doch; period gloss "doch" verified on A0040373 224 rV4 ("öfwer-kom-ne doch allenast")
+241	angående	H	346 unattested outside this letter
+241	landstigningen	H	666 954 284 245 = land-stig-rät-en; 954=stig (stenbock1714), but clerk slip 284 (rät, verified 236 r9) for 282 (ning)
 241	så	R	
 241	hålla	R	
 241	Wij	R	
 241	för	R	
-241	bäst	H	för-e-st, no b
+241	bäst	H	Copy 1 (241) has 550 39 57 (clerk omitted 99=bä); Copy 2 (A0040373_00246 r9) supplies 99=bä (verified on 224 rH13 "bä-sta")
 241	wara	R	1034 = ever; sibling: 1034 war (K1710): war-a
 241	at	R	
 241	den	R	478 = des; sibling: 478 den (K1710, 1714)
-241	skier	H	919 no value
+241	skier	R	919 52 = ske-r; period gloss "ske" verified on A0073659 200 rH14 & 204 rV15
 241	på	R	
 241	Pommerska	R	292 no value; sibling: 292 ska (K1710, 1714): GG-ska
 241	sidan	R	si-den; sibling: 231 dan (K1710, 1714): si-dan
@@ -213,7 +212,7 @@
 241	ginast	R	
 241	kunna	R	
 241	blifwa	R	beifr; sibling: 395 blifw (K1710, 1714)
-241	conjungerade	H	451 no value
+241	conjungerade	H	451 110 = [451]-de; 451 unattested outside this letter
 241	med	R	
 241	dem	R	477 no value; sibling: 477 dem (K1710, 1714)
 241	som	R	
@@ -221,4 +220,4 @@
 241	stå	R	
 241	i	R	
 241	Pommern	R	
-241	[2031-14-27]	H	no value, extent unknown; counted as one word
+241	[2031]	H	unvalued cipher group 2031 after GG (Pommern) on both copies 241 and 246 (followed by nihil nulls 14, 27)

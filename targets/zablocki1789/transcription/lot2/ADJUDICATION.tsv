@@ -1,0 +1,186 @@
+# adjudicate2.py: writes transcription/lot2/ADJUDICATION.tsv from compare.py's list. Rule, set before any decoding of lot 2: same digits and letter in both blind copies, one of them marked '?' = the digits stand (every case was looked at again on the image); different digits = the entry in LOOK if the image settles it, else copy A's digits with '?'. Grey crosses (_x, _z) are not letters: dropped.
+label	pos	A	B	record	why
+s377L09	12	256?	256	256	same digits in both copies
+s377L10	5	577	577?	577	same digits in both copies
+s377L16	12	435	435?	435	same digits in both copies
+s377L17	7	2040?	2040	2040	same digits in both copies
+s377R01	16	1235	1233?	1235?	left open
+s377R02	4	3354_b?	3334_b	3354_b?	left open
+s378R03	11	1055	1053?	1055?	left open
+s378R05	13	455_b?	435_b	435_b	settled on the image
+s378R20	5	1350?	1550	1350?	left open
+s378R20	13	1337?	1337	1337	same digits in both copies
+s379L01	13	35?	35	35	same digits in both copies
+s379L09	1	1035?	1035	1035	same digits in both copies
+s380R02	14	1576	1576?	1576	same digits in both copies
+s380R03	14	246?	246	246	same digits in both copies
+s380R11	9	53	53?	53	same digits in both copies
+s380R12	4	2483?	2483	2483	same digits in both copies
+s380R18	1	1435?	1433	1435?	left open
+s380R20	10	1436?	1456?	1436?	left open
+s381L03	7	105?	1055?	1055?	settled on the image
+s381L12	12	1557	1557?	1557	same digits in both copies
+s381L16	11	2853	2833?	2853?	left open
+s381L20	2	2756_c?	2736_c	2756_c?	left open
+s381R01	15	1055	1055?	1055	same digits in both copies
+s381R13	13	1053	1033?	1053?	left open
+s381R14	2	2423	2423?	2423	same digits in both copies
+s382R06	11	256	206?	256?	settled on the image
+s382R08	5	713?	713	713	same digits in both copies
+s382R16	13	1433?	1433	1433	same digits in both copies
+s382R18	14	1057	1037?	1057?	left open
+s383R07	11	638?	638	638	same digits in both copies
+s383R10	12	1313_d	1313_d?	1313_d	same digits in both copies
+s383R15	3	3000	3000_p	3000	settled on the image
+s383R15	6	1325	1325?	1325	same digits in both copies
+s383R20	8	1113?	1113	1113	same digits in both copies
+s384L05	14	823	823?	823	same digits in both copies
+s384L08	5	1350?	1350	1350	same digits in both copies
+s385R04	9	454?	454	454	same digits in both copies
+s385R06	7	1237?	1257?	1237?	left open
+s385R07	12	1336?	1536	1336?	left open
+s385R13	1	1541	1541?	1541	same digits in both copies
+s385R13	2	1057?	1057	1057	same digits in both copies
+s385R19	13	373	375?	373?	left open
+s386L03	9	515?	515	515	same digits in both copies
+s386L12	14	2334	2334?	2334	same digits in both copies
+s386L19	4	1143?	1145	1145?	settled on the image
+s386R04	12	2437?	2457	2437?	left open
+s386R06	6	1325?	1325	1325	same digits in both copies
+s386R07	6	432?	432	432	same digits in both copies
+s386R17	4	2258?	2258	2258	same digits in both copies
+s386R17	5	2852?	2852	2852	same digits in both copies
+s386R20	14	1260?	1230?	1260?	left open
+s387R05	2	2435?	2455	2455?	settled on the image
+s387R05	3	852?	852	852	same digits in both copies
+s387R10	5	1254_b?	1254_b	1254_b	same digits in both copies
+s387R12	8	2856?	2856	2856	same digits in both copies
+s387R13	10	84_ef	84_f	84_f	settled on the image
+s387R22	3	2737?	2737	2737	same digits in both copies
+s387R22	6	452?	452	452	same digits in both copies
+s387R22	19	2445?	2445	2445	same digits in both copies
+s389R14	6	3045	3045?	3045	same digits in both copies
+s389R17	7	1435?	1435	1435	same digits in both copies
+s389R19	12	1230?	1230	1230	same digits in both copies
+s389R20	4	853	853?	853	same digits in both copies
+s389R22	13	3036	3036?	3036	same digits in both copies
+s389R25	2	587?	587	587	same digits in both copies
+s390R02	13	853	853?	853	same digits in both copies
+s390R14	13	1057?	1037	1057?	left open
+s390R14	16	568?	368	568?	left open
+s390R16	13	188_b	188_a	188_b?	left open
+s390R19	3	2015	2015?	2015	same digits in both copies
+s390R20	5	345	345?	345	same digits in both copies
+s390R24	7	1616?	1616	1616	same digits in both copies
+s391R01	14	1250	1250?	1250	same digits in both copies
+s391R04	10	35?	55	55?	settled on the image
+s391R05	14	1588	1388?	1588?	left open
+s391R06	14	3183?	3183	3183	same digits in both copies
+s391R07	11	183?	183	183	same digits in both copies
+s392R01	9	2734	2734?	2734	same digits in both copies
+s392R03	17	1520	1520?	1520	same digits in both copies
+s392R13	16	1577	1577?	1577	same digits in both copies
+s392R19	7	1328?	1328	1328	same digits in both copies
+s392R19	10	1522	1522?	1522	same digits in both copies
+s392R24	1	1158?	1138	1158?	left open
+s393L06	12	2838?	2838	2838	same digits in both copies
+s393L20	15	833	833?	833	same digits in both copies
+s393L25	6	2408_b?	2400_b?	2408_b?	left open
+s393L25	12	1557	1557?	1557	same digits in both copies
+s393R05	7	1557	1557?	1557	same digits in both copies
+s393R17	17	2338	2338?	2338	same digits in both copies
+s393R21	8	3145	3143?	3145?	left open
+s393R23	1	1551	1551?	1551	same digits in both copies
+s393R23	10	3145	3143?	3145?	left open
+s393R24	2	44	244	44	settled on the image
+s395R02	12	357?	557	357?	left open
+s396R08	4	455	455?	455	same digits in both copies
+s396R19	12	543	543?	543	same digits in both copies
+s396R20	3	2855	2855?	2855	same digits in both copies
+s397L02	11	1550?	1550	1550	same digits in both copies
+s397L05	9	1253?	1253	1253	same digits in both copies
+s397L06	11	1357?	1557	1357?	left open
+s397L06	13	587	587?	587	same digits in both copies
+s397L07	4	1386_b	1386_b?	1386_b	same digits in both copies
+s397L17	2	846	846?	846	same digits in both copies
+s397R02	10	853?	853	853	same digits in both copies
+s397R04	9	2855	2855?	2855	same digits in both copies
+s397R17	14	584?	384	584?	left open
+s397R17	15	485?	485	485	same digits in both copies
+s397R21	13	1502?	1502	1502	same digits in both copies
+s398R04	13	1024_r	1024_f	1024_f?	settled on the image
+s399R01	2	350	350?	350	same digits in both copies
+s399R03	9	853	853?	853	same digits in both copies
+s399R13	9	2451	2431	2451?	left open
+s399R18	14	3166?	3186?	3166?	left open
+s399R20	8	2453	2453?	2453	same digits in both copies
+s400L04	10	2868	2868?	2868	same digits in both copies
+s400L05	3	2808?	2008?	2808?	left open
+s400L09	5	3103	3103?	3103	same digits in both copies
+s400L10	14	1153	1153?	1153	same digits in both copies
+s400L11	9	3065	3065?	3065	same digits in both copies
+s400L12	12	1337	1337?	1337	same digits in both copies
+s400L13	14	1583	1583?	1583	same digits in both copies
+s400L20	3	1533_c	1333_c	1533_c?	left open
+s400L21	8	3252	3232?	3252?	left open
+s400R03	13	1340	1340?	1340	same digits in both copies
+s400R09	5	1135	1135?	1135	same digits in both copies
+s400R10	11	2265_a	2265_a?	2265_a	same digits in both copies
+s400R17	9	2732	2732?	2732	same digits in both copies
+s401R05	7	882	882?	882	same digits in both copies
+s401R07	12	3053	3033	3053?	left open
+s401R09	11	3036	3036?	3036	same digits in both copies
+s401R20	7	1442	1442?	1442	same digits in both copies
+s402R02	2	265_a	265_a?	265_a	same digits in both copies
+s402R03	2	3152	3152?	3152	same digits in both copies
+s402R09	4	2734	2734?	2734	same digits in both copies
+s402R12	12	2752_a	2752_a?	2752_a	same digits in both copies
+s402R21	3	2852	2852?	2852	same digits in both copies
+s403L01	2	446	446?	446	same digits in both copies
+s403L03	9	2803	2803?	2803	same digits in both copies
+s404R18	14	240?	240	240	same digits in both copies
+s405L11	13	1531	1331?	1531?	left open
+s405L19	9	77	~77	77	settled on the image
+s405L19	10	3018	~3018	3018	settled on the image
+s405L19	13	859	859?	859?	settled on the image
+s406R21	9	41	411	411	settled on the image
+s407R02	10	1386	1386?	1386	same digits in both copies
+s407R06	2	1275	1275?	1275	same digits in both copies
+s412R01	5	1706	1706_z	1706	settled on the image
+s412R04	12	1034	1034?	1034	same digits in both copies
+s413L19	5	2013	2015?	2013?	left open
+s413R11	3	1534	1534?	1534	same digits in both copies
+s416R15	14	2417?	2417	2417	same digits in both copies
+s416R17	5	2466	2466?	2466	same digits in both copies
+s416R20	10	1755	1755?	1755	same digits in both copies
+s417L09	10	572	572?	572	same digits in both copies
+s417L11	1	1156?	1158	1158?	settled on the image
+s417L16	11	1057?	1037	1057?	left open
+s420R06	4	3134	3134?	3134	same digits in both copies
+s420R08	12	3381	3381_x	3381	settled on the image
+s420R09	8	55	53	55?	left open
+s420R14	13	62	62_x	62	settled on the image
+s421L02	1	326_d	~326	326_d	settled on the image
+s421L04	2	411	411_x	411	settled on the image
+s421L08	2	133?	135?	133?	left open
+s421L15	1	326_d	~326	326_d	settled on the image
+s421L15	3	1323_a?	1325_a	1323_a?	left open
+s421L17	2	326_d	~326	326_d	settled on the image
+s421R03	8	2413_d	~2413	2413_d	settled on the image
+s421R06	5	625	625_x	625	settled on the image
+s421R06	6	1377_d	~1377	1377_d	settled on the image
+s421R10	1	2138	2138_x	2138	settled on the image
+s422R12	13	62	62_x	62	settled on the image
+s422R13	3	~1313	^1313	1313	same digits in both copies
+s422R13	4	~3310	^3310	3310	same digits in both copies
+s422R13	5	~244	^244	244	same digits in both copies
+s422R13	6	~3017	^3017	3017	same digits in both copies
+s422R13	7	~1041	^1041	1041	same digits in both copies
+s422R13	8	~482	^482	482	same digits in both copies
+s422R13	9	~3014	^3014	3014	same digits in both copies
+s422R13	10	~3154	^3154	3154	same digits in both copies
+s422R13	11	~1204	^1204	1204	same digits in both copies
+s422R13	12	~1262	^1262	1262	same digits in both copies
+s422R13	13	~3378	^3378	3378	same digits in both copies
+s423R07	2	1716_e	1716_c	1716_e?	left open
+s423R11	12	3411	3411?	3411	same digits in both copies

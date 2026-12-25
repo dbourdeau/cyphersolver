@@ -1,0 +1,3 @@
+# Translation: Gen. Kuliński (NDWP) to Col. Matuszewski in Riga, 21 December 1920: 5-digit-packed Kod St I cipher telegram 57086 (Sz. No. 58932/II) approving his stance on replying to Joffe and reporting disarmament of Yakovlev's division (CAW-WBH I.301.8.640/2 p. 53, catalogue 6416)
+
+In reply to your No. [...]38. The Supreme Command [...] the stance taken by [...] Colonel inside the [...] regarding the reply to Joffe's [...]. Wilno [...] [...]. [...] 5840[...][/]2 it is reported that [...]v[...] division, numbering 13[6] officers and 19[46] soldiers, has been disarmed, interned, and is to be [...] in [...]. [...] part has already been [...] [...], while part still [...] in [...].

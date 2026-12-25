@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "weiden1918",
+ "title": "Postcard from Weiden to Betty Kögner at Mitterteich, 20 May 1918 (HCPortal 1064): nine groups of figures and signs in a German text",
+ "documents": [
+  {
+   "id": "hcp-1064",
+   "read": "read",
+   "shelfmark": "Historic Ciphers Portal 1064, postcard collection of Tobias Schrödel",
+   "date": "20 May 1918",
+   "year": 1918,
+   "country": "Germany",
+   "route": "Weiden in der Oberpfalz -> Mitterteich",
+   "places": {
+    "from": "Weiden in der Oberpfalz",
+    "to": "Mitterteich"
+   },
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "Clear words stand around the groups, but no clear copy of them."
+   },
+   "length": {
+    "tokens": 63,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://crypto.hcportal.eu/dashboard/cryptograms/1064",
+    "image_quality": "good",
+    "notes": "From issue #3463; compared with the scan (3469 x 2298) in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for each letter: figures, plus, minus and drawn signs. The root sign stands for t, h and l.",
+  "symbol_kind": "digits and symbols",
+  "word_division": "partial",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "A partial attempt without a reading: github.com/JOPPA5/hcsolve, ciphers/hcp-1064 (3 Nov 2026).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Vincent Johansson directed the work. No person has compared the signs with the scan.",
+  "tools": [
+   "Python scripts of the contributor",
+   "verify.py"
+  ],
+  "models": [
+   "Google Gemini, as stated in issue #3463"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Vincent Johansson: nine groups on both sides of the card.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ],
+   "what": "Vincent Johansson: key from the groups and the clear words around them; the two towns of postmark and address come out.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the scan, key applied again by verify.py.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-23", "verdict": "not applicable", "notes": "63 signs: the text is too short for the test"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "From the groups themselves; the clear words around them were the guide, there is no clear copy.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 5474."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Issue #3463: transcription, key and reading; MIT licence.",
+    "date": "2026-12-23"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "last sign of group C3",
+    "blocker": "illegible",
+    "detail": "At the edge of the glued envelope."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "hcp-1064",
+    "label": "Postcard to Betty Kögner, 20 May 1918",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.917,
+    "cipher_words": 12,
+    "holes": 1,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "Greetings, a card from Anton, and a cheer for Mitterteich and Weiden.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3463 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Everyday German that goes on from the clear words of the card, in the writer's own spelling. One sign is open."
+    }
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked.",
+  "fraction_read": 0.917,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "11 of 12 words in cipher; the last sign of C3 is open and counts as a word."
+ }
+}

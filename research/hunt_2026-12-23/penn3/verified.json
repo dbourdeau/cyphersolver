@@ -1,0 +1,22 @@
+[
+ {
+  "n": 0,
+  "title": "Arabic alchemical recipes with a passage in invented signs and separated letters, Fawāʾid al-ḥabīb of Ibn al-Bahāʾ, probably Egypt, about 1400",
+  "verdict": "corrected",
+  "changes": [
+   "18 lines, not 19; f. 60v lines 6-25, not 6-26 (25-line page)",
+   "closing remark re-read: one word doubtful, and tarjama is not certainly 'enciphered'; title of the remark softened in 'why'",
+   "sign statistics replaced by those of the settled comparison; solver and key tests added",
+   "'no gloss' narrowed; other short coded words listed (three not noted by the first reader: ff. 1r, 54r, 181r)",
+   "prior art: what was and was not opened stated"
+  ],
+  "evidence": {
+   "transcription": "independent copy from master TIFFs before opening the first; 317 of 338 aligned positions agree (93.8%) after mapping sign names, an upper figure; ljs455_compare.py",
+   "key_search": "all 477 images on contact sheets, four crops: no table, alphabet or key; flyleaves blank or with owners' notes and pen trials",
+   "keys": "679 keys, with and without the upright stroke: no reading (ljs455_keytests_log.txt)",
+   "solver": "five arrangements, 25 restarts: no sense; e.g. all signs -2.141 against shuffles -2.165 to -2.235 and homophonic recipe controls -2.014 to -2.047; those controls had 31-67% of letters right. Plain one-to-one controls: 44-100% right (ljs455_solve_log.txt, ljs455_mono_log.txt)",
+   "structure": "upright stroke 29.9% of signs, highest letter share in equal windows of the surrounding recipes 20.4%",
+   "unsettled": "signs may be miscopied by the scribe; sign classes marked doubtful in ljs455_second_copy.txt; remark on f. 61r; whether another copy exists"
+  }
+ }
+]

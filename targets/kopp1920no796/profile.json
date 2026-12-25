@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no796",
+  "title": "Viktor Kopp to Georgy Chicherin, Berlin radiogram 796 of 20 December 1920 on French policy, trade resumption, and the Balkans (Catalogue 6720)",
+  "documents": [
+    {
+      "id": "6720",
+      "shelfmark": "CAW-WBH I.301.8.660 part 6, PDF pp. 25–26, radiogram no. 796 (Berlin relay 285, w. 198, Toruń station 5368, WBH ff. 725–726)",
+      "year": 1920,
+      "date": "1920-12-20",
+      "country": "Germany",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 903,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=25",
+        "image_quality": "fair",
+        "notes": "Transcribed from 220-DPI CAW-WBH scan (page025.txt, page026.txt) and normalized in key.json alignment to indicator length 903."
+      },
+      "read": "not read"
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Soviet 1920 SALAMBO single irregular columnar transposition of width 25 over 903 Latin-transliterated Russian character cells (indicator 05903, prefix 05 shared with targets/chicherin1920no7808 (SALAMBO indicator 05538, prefix 05, width 25)).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "key_order": "keyword-derived",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked CAW-WBH I.301.8.660 scans, SOLVED_CATALOGUE.md, RESULTS.md, open/closed PRs and issues, and Dokumenty vneshnei politiki SSSR Vol. III; indicator prefix 05 matched to targets/chicherin1920no7808 (SALAMBO indicator 05538, prefix 05, width 25)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel Batch-3 cryptanalysis; AI agent transcribed primary CAW-WBH scans, identified SALAMBO two-digit indicator-prefix key reuse across dispatches, aligned irregular Polish reception groups and breaks, and verified with 100-shuffle C++ SA refit and 5,000-permutation lexicon controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "SALAMBO prefix key matcher & group-offset DP aligner",
+      "fit_plus.cpp 16-thread C++17 SA + Or-opt refit control",
+      "docs/_replay.py",
+      "targets/kopp1920no796/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 6, PDF pp. 25–26, radiogram no. 796 (Berlin relay 285, w. 198, Toruń station 5368, WBH ff. 725–726) from CAW-WBH scan and verified clear routing headers and closing indicator 05903 (903 cells).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "key matching",
+        "key-structure hypothesis"
+      ],
+      "what": "Matched SALAMBO two-digit indicator prefix 05 to targets/chicherin1920no7808 (SALAMBO indicator 05538, prefix 05, width 25) (width 25) and aligned irregular Polish telegraphist groups to 903 cells.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Confirmed non-circularly with 100-shuffle equal-budget C++ SA refit control (z = 17.91, 0/100 exceedances) and 5,000-trial random column-permutation lexicon control (0/5,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "Matched SALAMBO two-digit indicator prefix 05 (05903) to the 25-column order of targets/chicherin1920no7808 (SALAMBO indicator 05538, prefix 05, width 25).",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.228916,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "19/83 exact cipher words (22.9%), 350/831 exact units (42.1%), with 183 silent and 214 unread cells due to heavy radio-intercept garbling.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "Morse-robust Russian Latin-transliteration 4-gram LM (fit_plus.cpp) + 5,000-permutation NKID lexicon control",
+      "file": "decryption.txt",
+      "tokens": 903,
+      "types": 26,
+      "tokens_per_type": 34.731,
+      "score": -0.0371,
+      "nulls": {
+        "refit": {
+          "n": 100,
+          "mean": -0.28197,
+          "sd": 0.01367,
+          "max": -0.25036,
+          "z": 17.91,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "100-trial equal-budget SA refit control (z = 17.91, 0/100 exceedances) plus 5,000-permutation lexicon control (targets/kopp1920no796/control.py, 0/5,000)."
+    },
+    "key_evidence": "Continuous Russian prose crosses every row boundary of the 25-column grid under the external prefix-05 order; 5,000 random permutations produce 0 exceedances.",
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Morse reception corruptions and omitted cells across 64 bracket-repaired or open spans",
+        "blocker": "workable",
+        "detail": "Fitted cipher stream (trimmed 6-letter groups, inserted '?'/'?????' placeholders), column-by-column check of the borrowed targets/chicherin1920no7808 order, and overstruck groups on CAW-WBH I.301.8.660 part 1, PDF p. 25-26 can still be worked further to reduce supplied words."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6720",
+        "label": "Catalogue 6720 · 1920-12-20 · Viktor Kopp (Berlin) → Georgy Chicherin (Moscow)",
+        "state": "decoded, not read",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "page025.txt",
+          "page026.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "Conjectural SALAMBO sibling decode (decoded, not read): Matched via SALAMBO indicator prefix 05 (05903 -> 903 cells, 25 columns, shared with targets/chicherin1920no7808) and independently re-discovered from ciphertext alone by our 100-shuffle equal-budget C++ SA refit control (blind z = +12.53, fixed-order z = +17.91, 0/100 exceedances), isolating the explicit Polish '(przerwa)' interruption on p. 25 line 11 to exactly 12 missing five-letter groups (60 cells). Viktor Kopp reports to Chicherin on a 17 December session of the Council of Ministers attended by a French delegate, describing neighboring states' economic distress, conditions upon the resumption of trade relations with Russia after peace, corporate security guarantees in dealings with Russia, and prospective alignment involving Romania, Yugoslavia, Greece, and Bulgaria ('continuation follows').",
+        "cipher_words": 83,
+        "holes": 64,
+        "read_share": 0.228916,
+        "note": "19 of 83 lexical words exact with zero repaired letters; stop markers and clear wrapper excluded."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "note": "SALAMBO prefix-05 25-column order recovered on dispatch 7808 (05538, targets/chicherin1920no7808)",
+        "date": "2026-12-12"
+      }
+    ]
+  }
+}

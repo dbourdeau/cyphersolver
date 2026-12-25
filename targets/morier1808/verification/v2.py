@@ -1,5 +1,5 @@
 # PREREG v2 metric (written before the v2 held-out is transcribed)
-import sys,json,random,itertools; sys.path.insert(0,'/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/morier-1808/work/scripts'); from common import *
+import sys,json,random,itertools; sys.path.insert(0,'$WORK/work/scripts'); from common import *
 NAMES={'persia','persian','persians','malcolm','malcolms','harford','jones','minto','bagdad','baghdad','bushire','busheer',
  'tehran','teheran','taehran','gardane','bombay','sapphire','pashaw','pacha','pasha','shah','abbas','mirza','gulph','basra',
  'bussora','bussorah','mascat','muscat','ispahan','shiraz','tabriz','erzeroum','constantinople','georgia','napoleon','bonaparte',

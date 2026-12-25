@@ -1,0 +1,214 @@
+{
+ "schema_version": 1,
+ "target": "aarau1550",
+ "title": "Kitchen tricks and lamp magic with words in shifted letters, Muri recipe book, Aarau, MsMurQ 12, ff. 63v-68r",
+ "documents": [
+  {
+   "id": "f63v-68r",
+   "read": "read",
+   "shelfmark": "Aarau, Aargauer Kantonsbibliothek, MsMurQ 12, ff. 63v-68r (e-codices, DOI 10.5076/e-codices-kba-MurQ0012)",
+   "year": 1550,
+   "date": "16th century",
+   "country": "Switzerland",
+   "language": "Latin; German",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The scribe wrote \"böllen Safft\" in clear above the first two cipher words."
+   },
+   "length": {
+    "tokens": 495,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "e-codices images, read twice by the contributor's model",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Alphabet shifted by one letter: key 1 takes the letter before the one meant, key 2 the letter after. Single words inside clear recipes.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "The Voynich Ninja forum has a thread of 5 January 2020 on this cipher (\"16th century cipher in MsMurQ 12\", tid 3035). The replies are open to members only and were not seen by the contributor or by us, so how much was read there is not known. The library description (Bretscher-Gisiger and Gamper 2005) says \"Einzelne Wörter in Geheimschrift\" (as reported).",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Jacob Houtrouw directed the work and sent it (issue #3653). No person has compared the signs with the images.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6): key, reading, tests and translation; Claude Fable 5.2: first look at ff. 63v-64v",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "what": "The clear words above cfmmfo tbgv on f. 63v gave the shift; the rest of ff. 63v-64v gave the second direction.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "prediction",
+   "what": "Contributor: keys fixed and time-stamped before ff. 65r-68r were opened; one of them, unchanged, gives 43 of the 46 longer words there (as reported).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Maintainers: keys replayed on all 87 words. Ff. 65r and 66v compared with the e-codices images: the 12 cipher words agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 321 tokens, 20 types, la-letters order 4: reading -2.558 per letter; random keys -6.815 (z 7.0); key annealed onto shuffled ciphertext best -3.91 (mean -4.022, z 12.4); annealer on the real text -3.096. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The scribe gives the first two cipher words in clear above the line.",
+  "key_evidence": "Two regular shifts of the alphabet; from f. 64v on only one of them. Slips in eight words.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "fraction_read": 0.966,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "84 of 87 cipher words; holes: 13 (struck false start), 41 (two letters supplied), 55 (letters clear, plant not identified)",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Transcription, key, reading and translation, with Claude Opus 5.6 (issue #3653)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "no. 13, f. 64r, zmzatfs, struck out",
+    "blocker": "too-short"
+   },
+   {
+    "item": "no. 41, f. 65v, de[c]ol[l]a, two letters not written",
+    "blocker": "too-short"
+   },
+   {
+    "item": "no. 55, f. 66v, mouenkrut, a plant name not identified",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f63v-68r",
+    "label": "The 26 recipes",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 0.966,
+    "cipher_words": 87,
+    "holes": 3,
+    "summary": "Invisible ink, sobering up, lamps that make people look headless, and parsley that grows in an hour.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3653 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Sound Latin and Alemannic German; the cipher words are the ingredients that the clear sentences need. Two leaves compared with the images. Three holes marked."
+    },
+    "cipher_markup": "**"
+   }
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "model": "la-letters",
+   "file": "validation.tsv",
+   "tokens": 321,
+   "types": 20,
+   "tokens_per_type": 16.05,
+   "score": -2.558,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.815,
+     "sd": 0.606,
+     "max": -4.964,
+     "z": 7.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.022,
+     "sd": 0.118,
+     "max": -3.91,
+     "z": 12.4,
+     "p": 0.1429
+    }
+   },
+   "power": -3.096,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.558; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -3.096"
+  }
+ }
+}

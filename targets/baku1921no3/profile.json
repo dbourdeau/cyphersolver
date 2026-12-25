@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "target": "baku1921no3",
+  "title": "Kaspij, Baku radio no. 3, January 1921 (CAW, catalogue 9548)",
+  "documents": [
+    {
+      "id": "s14",
+      "read": "not read",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/2, PDF 93, folio 232 · station 14",
+      "date": "4 January 1921, 17.10",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "asa to aza, addressed to Baku",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 113,
+        "distinct": 110,
+        "unit": "code groups",
+        "measured": true,
+        "file": "s14.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=93",
+        "image_quality": "fair",
+        "notes": "One pass by one model. 133 groups announced. Dots on the sheet kept as ?."
+      }
+    },
+    {
+      "id": "s11",
+      "read": "not read",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/4, PDF 18–20, folios 438–440 · station 11",
+      "date": "4 January 1921, 17.06, clear date 3 January",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "aza and asa in the heading, marked from Baku",
+      "language": "Russian",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "partial": true,
+        "source": "Faint contemporary Russian pencil under the first fields of p. 18 only."
+      },
+      "length": {
+        "tokens": 116,
+        "distinct": 115,
+        "unit": "code groups",
+        "measured": true,
+        "file": "s11.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=18",
+        "image_quality": "fair",
+        "notes": "One pass by one model. 123 groups announced. Second reception of the same message."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Kaspij. Read successive digit pairs across five-digit groups. 14 20 is treated as punctuation.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "5",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 86,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "none",
+    "notes": "Distinct complete pairs in station 14 paired straight. Table of kaspij1920 unchanged."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "The Polish Cipher Bureau began to pencil Russian under the first fields of station 11. No complete reading located. Part 3 of the file was searched on 22 December 2026, as thumbnails with nine pages opened, without finding one. See PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Brice Dudout set the task. No human has checked the transcriptions or the reading.",
+    "models": [
+      "Claude Opus 5.6 (transcription, application of the table, tests and drafts)"
+    ],
+    "tools": [
+      "Python, Poppler",
+      "docs/_validate.py with the Russian adapter of kaspij1920"
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed both receptions separately from the public scans, one pass each. Hashed locally before the table was applied.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Applied the kaspij1920 table without any change. City names and rating words appear in both receptions.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "One measurement on station 14 against 200 permuted tables and 6 tables fitted to shuffled text. Verdict pass. The hashes of the protocol and texts stayed on the local machine.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "key_file": "key.tsv",
+    "method": "read with known key",
+    "method_basis": "Table recovered in targets/kaspij1920 from Polish Cipher Bureau interlinears on other messages. Copied byte for byte.",
+    "key_evidence": "targets/kaspij1920/key.tsv and gloss.txt",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "mixed",
+    "verification": [
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "model": "ru-stomoniakov-wiki",
+      "file": "validation.tsv",
+      "tokens": 225,
+      "types": 23,
+      "tokens_per_type": 9.78,
+      "score": -2.958,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.674,
+          "sd": 0.354,
+          "max": -4.901,
+          "z": 7.7,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.576,
+          "sd": 0.069,
+          "max": -3.464,
+          "z": 9.0,
+          "p": 0.1429
+        }
+      },
+      "power": -3.412,
+      "verdict": "pass",
+      "notes": "Station 14 only, one measurement. Protocol and transcriptions frozen by local hash only, with no outside timestamp. Negative control underdetermined."
+    },
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "date": "2026-12-22",
+        "note": "AI-assisted transcription of both receptions and application of the published table. Decoded, not read."
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-13",
+        "note": "Kaspij table, pairing rule and Russian validation adapter in targets/kaspij1920."
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "note": "Contemporary interlinear Russian from which the kaspij1920 table was rebuilt."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "s14",
+        "label": "Catalogue 9548 · station 14",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "s14.txt",
+        "decryption": "s14-raw.tsv",
+        "reading": "s14-ru.txt",
+        "translation": "s14-en.txt",
+        "summary": "The draft appears to rate radio contact with a list of cities. The dates and one passage are unread.",
+        "note": "Excluded from any reading total. Most words need a repair. No human has checked it.",
+        "cipher_words": 40,
+        "holes": 30,
+        "read_share": 0.25
+      },
+      {
+        "doc": "s11",
+        "label": "Catalogue 9548 · station 11",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "s11.txt",
+        "decryption": "s11-raw.tsv",
+        "reading": "s11-ru.txt",
+        "translation": "s11-en.txt",
+        "summary": "The draft appears to rate radio contact with a list of cities. The dates and one passage are unread.",
+        "note": "Excluded from any reading total. Most words need a repair. No human has checked it.",
+        "cipher_words": 41,
+        "holes": 29,
+        "read_share": 0.292683
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Dates and the passage before Вологда",
+        "blocker": "no-key-material",
+        "detail": "Figures and several pairs have no value in the partial table."
+      },
+      {
+        "item": "Check of both transcriptions and the Russian",
+        "blocker": "workable",
+        "detail": "One AI pass each. A human reader can compare them with the public scans."
+      },
+      {
+        "item": "Comparison with 132/op, 16 December 1920",
+        "blocker": "workable",
+        "detail": "665/3 pp. 135–136 shares runs of groups with this message and could help with damaged places. Not used here."
+      }
+    ]
+  }
+}

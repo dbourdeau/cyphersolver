@@ -1,0 +1,9 @@
+# D/0040, 5 January 1683: English translation
+
+The rumour that ran there, that the Venetians were entering Mantua, was so firm here too that everyone expected to see them in it. Now it seems to be fading, the more so because the coming of the Marquis Luigi Canossa as first minister of the Duke, who was supposed to have been brought in by the said Venetians, has been found to be on the part of the Empress Eleonora; and I know for certain that the same Marquis is ill content with the Venetians, although he is their vassal. For all that I would not vouch that one day they may not reach their purpose, for they see too well the precipices of Casale, and they leave no imaginable way untried to come to their end.
+
+As I wrote in other letters of mine to my lord uncle, I too have been offered, through the Count secretary Vialardi, a post like the one conferred on Prince Alessandro Farnese, and with a higher salary even, provided that I go to reside in Brescia. But with the little health I have, I answered that I could not apply myself to so great a favour unless I recover it; and this to give time to time, not to provoke them, and to be able to tell Your Excellency and my lord uncle, as I do, waiting for my guidance on what I am to do from here on, as I beg of Your Excellency.
+
+Their design, I believe, is to remove me from here, knowing the esteem in which the nobility of Mantua holds me, and how great is the wish they show to have me in their hands, since the Duke they have when they want him, he being always in Venice; and, once the way is opened, to succeed in their schemes without opposition.
+
+His Highness now shows himself more Austrian, and it seems that if forces are seen in Lombardy to oppose the French, the others will not take any step. But as things change from hour to hour, it is not possible to form a firm judgement, nor can I tell Your Excellency anything well founded on what is going on.

@@ -65,7 +65,7 @@ def decode_all(key):
 
 # Strict word-level ledger: (doc, decoded_surface, reading_word, status, note)
 WORD_LEDGER = [
-    # D1 (28 May 1697, 00030R-00031L)
+    # D1 (25 May / 4 June 1697, 00030R-00031L)
     ("D1", "es", "es", "exact", ""),
     ("D1", "wird", "wird", "exact", "225=wir via key_corrections.tsv"),
     ("D1", "aber", "aber", "exact", ""),
@@ -92,7 +92,7 @@ WORD_LEDGER = [
     ("D1", "cron", "Cron-", "exact", ""),
     ("D1", "feldtherrn", "Feldtherrn", "exact", ""),
     ("D1", "appuyiret", "appuyiret", "exact", ""),
-    ("D1", "zwey", "[?233]", "hole", "233=zwey in Dörffler key; clear context expects a Voivodeship/group"),
+    ("D1", "zwey", "[?233]", "hole", "233=zwey in Dörffler key; Stockholm clerk glossed 'gemelte drey' (the said three)"),
     ("D1", "churfürsten", "Churfürsten", "exact", ""),
     ("D1", "von", "von", "exact", ""),
     ("D1", "brandenburg", "Brandenburg", "exact", ""),
@@ -107,7 +107,7 @@ WORD_LEDGER = [
     ("D1", "seinem", "seinem", "exact", ""),
     ("D1", "bsten", "besten", "hole", "e omitted/clipped at binding fold of 00031L"),
     ("D1", "gebauet", "gebauet", "exact", ""),
-    # D2 (4 June 1697, 00037R)
+    # D2 (8 / 18 June 1697, 00037R, dated 00038L)
     ("D2", "die", "die", "exact", ""),
     ("D2", "beyde", "beyde", "exact", ""),
     ("D2", "feldtherrn", "Feldtherrn", "exact", ""),
@@ -129,7 +129,7 @@ WORD_LEDGER = [
     ("D2", "dess", "des", "hole", "158(dess) before e-haus (for Königliche Haus)"),
     ("D2", "ehaus", "Haus", "hole", "leading e from Königliche"),
     ("D2", "declalliret", "declariret", "hole", "52(ll) for 58(r)"),
-    # D3 (12 June 1697, 00051L)
+    # D3 (15 / 25 June 1697 [writer wrote 1679], 00051L)
     ("D3", "gedachtes", "gedachtes", "exact", ""),
     ("D3", "scheiben", "Schreiben", "hole", "r omitted in ink"),
     ("D3", "supprimiret", "supprimiret", "exact", "60 partially at gutter"),
@@ -143,20 +143,20 @@ WORD_LEDGER = [
     ("D3", "frantzösch", "frantzösch", "exact", "22 at gutter"),
     ("D3", "gehalxen", "gehalten", "slip1", "63(x) for 60(t)"),
     ("D3", "wirdt", "wirdt", "exact", ""),
-    # D4 (17 August 1697, 00083L — COMPLETELY BARE, zero glosses)
+    # D4 (3 / 13 August 1697, 00083L, dated 00084L — COMPLETELY BARE, zero glosses)
     ("D4", "bischoff", "Bischoff", "exact", ""),
     ("D4", "von", "von", "exact", ""),
     ("D4", "passau", "Passau", "exact", ""),
     ("D4", "kayserlichen", "Kayserlichen", "exact", ""),
     ("D4", "ambassadeur", "Ambassadeur", "exact", ""),
-    # D5 (17 September 1697, 00101R-00102L)
+    # D5 (24 August / 3 September 1697, 00101R-00102L)
     ("D5", "des", "des", "exact", ""),
     ("D5", "churfürstlichen", "Churfürstlichen", "exact", ""),
     ("D5", "brandenburgischen", "Brandenburgischen", "exact", ""),
     ("D5", "hofes", "Hofes", "exact", ""),
     ("D5", "zu", "zu", "exact", ""),
     ("D5", "pohlen", "Pohlen", "exact", ""),
-    ("D5", "er", "einer", "hole", "165(er) for zu einer (gloss: zu einer)"),
+    ("D5", "er", "einer", "hole", "165(er) where Stockholm clerk glossed 165.112.35.44.28 as 'zur neuen'"),
     ("D5", "neuen", "neuen", "exact", ""),
     ("D5", "wahl", "Wahl", "exact", ""),
     ("D5", "margrafen", "Margrafen", "exact", ""),
@@ -187,7 +187,7 @@ WORD_LEDGER = [
     ("D5", "churbrandenburggischen", "Churbrandenburgischen", "exact", "doubled g from 261+88(gi)"),
     ("D5", "ministri", "Ministri", "exact", ""),
     ("D5", "assistance", "Assistance", "exact", ""),
-    # D6 (19 October 1697, 00132L)
+    # D6 (8 / 18 October 1697, 00132L)
     ("D6", "der", "der", "exact", ""),
     ("D6", "qrintz", "Printz", "slip1", "31(q) for 30(p)"),
     ("D6", "zehen", "de", "hole", "241(zehen) written where gloss reads de"),

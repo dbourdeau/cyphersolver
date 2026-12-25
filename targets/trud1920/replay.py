@@ -24,7 +24,7 @@ KEYS = json.loads((FROZEN / 'key.json').read_text(encoding='utf-8'))
 SUPPLEMENT = json.loads((FROZEN / 'key_667.json').read_text(encoding='utf-8'))
 DOCS = (6957, 6965, *SUPPLEMENT['shift'])
 SHIFTS = KEYS['shift'] | SUPPLEMENT['shift']
-TABLE = KEYS['final'] | SUPPLEMENT['added']
+TABLE = SUPPLEMENT['chart_631']
 ALPHABET = 'абвгдежзиклмнопрстуфхцчшщьыюяэ'
 CORPUS = TARGET.parent / 'stomoniakov1921/ru_wiki_corpus.txt.gz'
 
@@ -71,7 +71,7 @@ def gloss_table():
     final.update(KEYS['added'])
     assert final == KEYS['final']
     assert not final.keys() & SUPPLEMENT['added'].keys()
-    assert TABLE['83'] == 'ц' and TABLE['87'] == 'ф' and '89' not in TABLE
+    assert len(TABLE) == 29 and TABLE['83'] == 'ц' and TABLE['87'] == 'ф' and TABLE['53'] == 'х' and TABLE['77'] == 'ж' and '23' not in TABLE and '27' not in TABLE and '89' not in TABLE
     return table, TABLE
 
 
@@ -186,8 +186,8 @@ def reading():
             assert len(spans) == 4 and spans[2].startswith("[…]оща")
             # Expand each gap over the received but unread pairs (strict_words.tsv).
             pairs = runs(path.parent)
-            assert spans[1].endswith("[…]") and spans[3].startswith("[…]")
-            spans[1] = spans[1][:-3] + "#" * (len(split_pairs(pairs["2"])) - 39)
+            assert spans[1].endswith("[…] и […]") and spans[3].startswith("[…]")
+            spans[1] = spans[1][:-9] + "#" * 7 + " и " + "#" * (len(split_pairs(pairs["2"])) - 47)
             spans[3] = "#" * 12 + spans[3][3:]
             # Keep the lost prefix attached to the surviving fragment.
             spans[2] = "[#]" + spans[2][3:]

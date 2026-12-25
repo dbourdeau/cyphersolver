@@ -4,13 +4,13 @@ Status: read in part (Andrew Beling, with AI agents, 14 Dec 2026). 23 of 28 word
 
 ## Who read it before
 
-No reading is in the file, and none is known. The intelligence officer of the 2nd Southern Division, I.R.A., typed the two messages, with three others, into his despatch No. L 54 to G.H.Q. of 20 Dec 1921 ("during my absence, the following messages arrived"), without a reading. Mulcahy (Bureau of Military History WS 1468, p. 8) says of 1920-21 that "the military used playfair code ... almost impossible to decipher without the key". Not in this repository (catalogue, targets, issues and pull requests searched 14 Dec 2026). Related targets of ours from the same papers, in separate pull requests: nenagh1921, aerial1921.
+No reading is in the file, and none is known. The intelligence officer of the 2nd Southern Division, I.R.A., typed the two messages, with three others, into his despatch No. L 54 to G.H.Q. of 20 Dec 1921 ("during my absence, the following messages arrived"), without a reading. Mulcahy (Bureau of Military History WS 1468, p. 8) says of 1920-21 that "the military used playfair code ... almost impossible to decipher without the key". Not in this repository (catalogue, targets, issues and pull requests searched 14 Dec 2026). Related targets of ours from the same papers, in separate pull requests: nenagh1921, aerial1921. Two more British Army Playfair messages, each in its own key, have their own folders: [cahir1921](../cahir1921/NOTES.md) (message (4) of the same sheet, PAKSTER) and [mullinahone1921](../mullinahone1921/NOTES.md) (5 Feb 1921, YAPOCK).
 
 ## Document
 
 - **Archive:** Military Archives (Óglaigh na hÉireann), Dublin, Collins Papers, IE-MA-CP-05-02-01 (2nd Southern Division and the Director of Intelligence, G.H.Q., Jul 1921 - Jan 1922), PDF p. 104 (archive no. CIV): https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_01.pdf#page=104
 - **Images:** the archive's free online PDF. No image or crop is copied here.
-- **The sheet:** typed purple carbon, "December 20th 1921", No. L 54, to D. D/I, G.H.Q., stamped 23 DEC 1921. Para. 5 lists: (1) 11/12/21, To O/C, Oxfords, Killenaule, From O/C, Oxfords, Tipp. [this target, O1]; (2) 14/12/21, To O/C, Troops, Killenaule, "Ftom Oxfordshires, Tipp." [O2]; (3) 15/12/21, From O/C Green Howards, open code words (PART MUTT ... DUBLIN MARY JEFF NELLIE), not a cipher; (4) From Brig. Tipp to Troops, Cahir, a 54-letter cipher in another key (not read here); (5) a police message of 17/12/21 in clear. Para. 8: "This machine is about gone, so please excuse irregularities in typing."
+- **The sheet:** typed purple carbon, "December 20th 1921", No. L 54, to D. D/I, G.H.Q., stamped 23 DEC 1921. Para. 5 lists: (1) 11/12/21, To O/C, Oxfords, Killenaule, From O/C, Oxfords, Tipp. [this target, O1]; (2) 14/12/21, To O/C, Troops, Killenaule, "Ftom Oxfordshires, Tipp." [O2]; (3) 15/12/21, From O/C Green Howards, open code words (PART MUTT ... DUBLIN MARY JEFF NELLIE), not a cipher; (4) From Brig. Tipp to Troops, Cahir, a 54-letter cipher in another key (not read here; see [cahir1921](../cahir1921/NOTES.md)); (5) a police message of 17/12/21 in clear. Para. 8: "This machine is about gone, so please excuse irregularities in typing."
 - **Oxfords:** the copy names the unit only as "Oxfords" and "Oxfordshires"; which battalion of the Oxfordshire and Buckinghamshire Light Infantry is not established here.
 
 ## System and key
@@ -18,7 +18,7 @@ No reading is in the file, and none is known. The intelligence officer of the 2n
 - **Playfair**, 5 x 5 square, I and J together, from the keyword HALCYON: HALCY / ONBDE / FGIKM / PQRST / UVWXZ (`key.txt`; `playfair.py` decrypts). Mulcahy's statement that the military used Playfair fits.
 - **One key for both messages:** both come from the Oxfordshires at Tipperary to Killenaule, three days apart, and the frozen plan tested them together. Each also reads with the key on its own (O1 and O2 separately in `work/run_keyword.txt`: halcyon tops both).
 - **O2 has 45 letters,** one too many for Playfair; the plan tested dropping the last and dropping the first letter; dropping the last (Z) reads, and Z is left as an open unit.
-- **Message (4), "From Brig. Tipp"** (54 letters, J used for I) does not read with HALCYON; the dictionary keyword PALSTER (`work/run_keyword_O4.txt`) gives fragments such as SEVENTY TWO HRS ... TO MOVE TO ENG.., only 0.33 per quadgram above its best control (`work/run_kcontrols_O4.txt`) and not a reading; it is not part of this target.
+- **Message (4), "From Brig. Tipp"** (54 letters, J used for I) does not read with HALCYON; the dictionary keyword PALSTER (`work/run_keyword_O4.txt`) gives fragments such as SEVENTY TWO HRS ... TO MOVE TO ENG.., only 0.33 per quadgram above its best control (`work/run_kcontrols_O4.txt`) and not a reading; it is not part of this target. Read in part on 22 Dec 2026 with another square, PAKSTER: [cahir1921](../cahir1921/NOTES.md).
 
 ## Method
 
@@ -53,7 +53,7 @@ Context, not reading gaps: which Oxfordshire battalion this was, and who sent an
 
 ## Escalation
 
-- [x] siblings: message (4) on the same page, a different key; not read (fragments only).
+- [x] siblings: message (4) on the same page, a different key; not read here (fragments only); see [cahir1921](../cahir1921/NOTES.md).
 - [x] clear-pages: the clear messages in the same despatch were read for context.
 - [x] known-keys: the 19 R.I.C. keywords of 1921 from the Collins Papers are not this key.
 - [x] print: Mulcahy (BMH WS 1468 p. 8) on military Playfair; no printed reading of these messages found.
@@ -62,4 +62,4 @@ Context, not reading gaps: which Oxfordshire battalion this was, and who sent an
 
 ## Independent check, 20 December 2026
 
-A third AI reader of ours (Claude Opus 5.5), given only the page images of IE-MA-CP-05-02-01 p. 104 and no transcription, key or reading, transcribed both messages again: 80 + 45 letters, identical to `transcription.txt`, with the struck group read as a cancelled TPFUT as before. A separate script of ours rebuilt the HALCYON square from the keyword and decrypted that transcription: 15 of 18 words of O1 and 8 of 10 of O2 come out unchanged, 23 of 28 as recorded. The words given literally by the key in O1 are: ref, today's, Irish, papers, stop, report, in, Kilenfaule, area, are, to, back, up, de, Valera; rebels, who and likely each rest on one restored pair. The summaries in `profile.json` and the modern English in `reading.md` now carry the same brackets as the readings. No person has checked this.
+A third AI reader of ours (Claude Opus 5.5), given only the page images of IE-MA-CP-05-02-01 p. 104 and no transcription, key or reading, transcribed both messages again: 80 + 45 letters, identical to `transcription.txt`, with the struck group read as a cancelled TPFUT as before. A separate script of ours rebuilt the HALCYON square from the keyword and decrypted that transcription: 15 of 18 words of O1 and 8 of 10 of O2 come out unchanged, 23 of 28 as recorded. The words given literally by the key in O1 are: ref, today's, Irish, papers, stop, report, in, Kilenfaule, area, are, to, back, up, de, Valera; rebels, who and likely each rest on one restored pair. The summaries in `profile.json` and the modern English in `reading.md` now carry the same brackets as the readings. No person has checked this. The blind transcription, the script and its output are in `verification/`.

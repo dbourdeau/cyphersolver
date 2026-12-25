@@ -1,0 +1,169 @@
+{
+ "schema_version": 1,
+ "target": "galindo1915",
+ "title": "Colonel R. N. Galindo, Orizaba, to General A. Millán, Gardel, 1915 (AHSEDENA, exp. XI/481.5/316, vol. I, PDF p. 61-62; catalogue 11496): two-figure cipher, decoded, not read",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 61-62",
+   "date": "January 1915, day not clear",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "Orizaba -> Gardel",
+   "places": {
+    "from": "Orizaba",
+    "to": "Gardel"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 37,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=61",
+    "image_quality": "fair",
+    "notes": "Read from the scan in review; Montalvo's groups compared."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four runs of the alphabet a to z over 1-26, 27-52, 53-78 and 79-100, starting at 1 = n, 27 = h, 53 = v, 79 = y.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 37,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Not found on 23 Dec 2026 in this repository (targets, catalogue, leads) or HCPortal's register. DECODE and Cryptiana live and Narváez's work were not checked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Bernardo Montalvo directed the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Node.js search over the four starting letters, scored with Spanish quadgrams"
+  ],
+  "models": [
+   "Claude Fable 5.2, run by Bernardo Montalvo"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Montalvo: search over the four starting letters of the table, scored with Spanish quadgrams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Review: the same search with another program and model gives the same four letters, -3.137 per letter; best of 50 searches on the same numbers in shuffled order -3.697.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Review: read again from the scan. 77 for 47 in the last line; the two groups before *ay* and *os* are 21 or 31. *Parque 30-30* proposed for the middle.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Search over the starting letters of the four runs, scored with Spanish letter sequences; repeated in review with another program.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.444,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "4 of 9 cipher words with every letter from the key as written and no doubtful figure.",
+  "verification": [
+   "none"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11496: file, page and description.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "montalvo",
+    "role": "solution",
+    "note": "Issue #3250: transcription, key and proposed text, made with Claude. Zenodo 10.5281/zenodo.25546104, CC BY 4.0.",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "parque, 30-30, hay, soldado, cartuchos",
+    "blocker": "no-key-material",
+    "detail": "The figures on the form do not give the letters; the sender's draft is not in the file."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram, PDF p. 61-62",
+    "transcription": "transcription.txt",
+    "decryption": "texts/t1_decryption.txt",
+    "reading": "texts/t1_reading.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "cipher_words": 9,
+    "holes": 5,
+    "cipher_markup": "⟦⟧",
+    "summary": "Galindo reports a garrison short of ammunition; most of the words carry a slip."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scans are linked."
+ }
+}

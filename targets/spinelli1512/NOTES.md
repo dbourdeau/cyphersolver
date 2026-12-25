@@ -1,6 +1,6 @@
 # spinelli1512: Giovanni Battista Spinelli, Count of Cariati, to Pedro de Urrea, Venice, 16 April 1512, two letters (catalogue 2865)
 
-Status: read in part (letter A 65 of 83 cipher words sure, 0.783; letter B 71 of 81, 0.877, after the further reading of 2 Dec 2026 below; 62 of 83 and 70 of 81 in the cold check of 28 Nov). Key recovered from the period glosses of letter B; a held-out test on letter A's glossed lines, frozen and stamped by FreeTSA before it was run, passed.
+Status: read in part (letter A 72 of 83 cipher words sure, 0.867; letter B 69 of 80, 0.863; together 141 of 163, 0.865, after the swarm round of 20 Dec 2026 below; A 65/83 and B 71/81 after 2 Dec 2026). Key recovered from the period glosses of letter B; a held-out test on letter A's glossed lines, frozen and stamped by FreeTSA before it was run, passed. Three values added on 20 Dec 2026 from the glosses (hbar, fbar, Nplus; `key_v2.tsv`) are not covered by that test. Escalation pass of 24 Dec 2026 ("Further work, 24 Dec 2026" below): strict recount confirms 141 of 163; no word moved.
 
 AI agents (Claude Opus 5.5) did all of this work on 28 Nov 2026 between 04:08 and 05:05 UTC: a lead agent and two
 helper agents, each of which transcribed the cipher blind. No person has checked the transcription, the key or the
@@ -39,8 +39,8 @@ Fetched 28 Nov 2026 04:11 UTC (curl), SHA-256 kept locally.
    Spanish foot made up with Italians, and forty thousand ducats; he is sure the Signoria will do it if the Pope
    moves. Letter B: the Viceroy is to go to Naples, to keep the army together; Prospero Colonna with three hundred men
    at arms; the royal baggage fell to the peasants; six thousand men; many of "our" principal men dead; on the six thousand Spinelli
-   is "de contrario voto"; if the French took the state of Milan and did not restore it to the Emperor, they would come
-   to terms with the King of France.
+   is "de contrario voto"; if the French took [?some] [towns] of the [state] of Milan and did not restore them to the Emperor, he
+   would come to terms with the King of France (20 Dec 2026 reading).
 
 ## Plan and order of work (times UTC)
 
@@ -146,15 +146,58 @@ decisions by Daniel Bourdeau, 3 Dec 2026.
   principal men dead), B3 is broken over the Milan clause. Grade B for each. The PR's own checks were made by Andrew
   Beling's agents and stay an author note.
 
+## Further work, 24 Dec 2026 (escalation pass)
+
+By an AI agent for this project, aiming at the 95% read bar. No count changed: 141 of 163 (0.865)
+before and after; A 72 R, 3 P, 8 H of 83; B 69 R, 5 P, 6 H of 80. Credits above are unchanged.
+
+- **Strict recount.** `reading_words.tsv` recounted by the README word rule (probable, supplied and marked words are
+  holes; one Nplus code is one word): A 72/83, B 69/80, the same as the 20 Dec 2026 figures and the profile.
+- **Ceiling.** The bar needs 155 of 163. Eight of the 22 open words are probable on a sign the readers disagree on;
+  under the #1021 rule only a person's blind call on those signs moves them. Even with all eight, letter A and B
+  together come to 149 (0.914); the bar is reached only if, besides, o = b (3), the lone p (3) and one single-place
+  value were all accepted. No route open to an AI session reaches 95%.
+- **Images: blocked here.** Both DARA hosts were refused by this session's network allowlist (`dara.aragon.es` and
+  `opacaraimagenes.aragon.es`, proxy 403 "no rule allows host"), so the hole places could not be looked at again.
+  A model's look would in any case only give probable words.
+- **DECODE.** `de-crypt.org` answered a search with a 302 to its login: the cookie has expired; no new DECODE search.
+- **Key rebuild from the readings.** (1) No sign in `key_v2.tsv` gives b: every letter of the plain text of both letters
+  has a sign except b (and z, x, which no word needs). The three places where the glosses want b (dubitando, dubito,
+  delibera) are all transcribed o by both readers. A b sign must exist in a 40-sign key of this kind, so these three are
+  most likely a b sign close to o in shape (delibera's has no tail), not a second value of o. This is evidence for the
+  maintainer; under the marked-letter rule the words stay holes until a person compares the o shapes. (2) The key has
+  a doubled-letter sign, 5slash = ll; lamf at B2.01 (tu[lamf]o, gloss tutto) fits a second one, lamf = tt, which makes
+  the decode spell tutto with no supplied letter. It is still one place (too-short). (3) The sign e of terre and 6bar
+  at the s of stato each occur once; with e = r and 6bar = s they would give terre and stato, but each value rests on
+  one place, so both stay holes.
+- **Language-model check** (`lang` model it-modern; it-cinquecento could not be built, its archive.org sources were
+  refused by the network allowlist): at each disputed place the sense reading scores best per letter (timore -4.94 vs
+  timose -5.01; pensa -4.24 vs pgnsa -4.72; che -4.62 vs cfe -6.11; stato -4.74 vs gtato -5.70; contrario -5.49 vs
+  contrarrio -5.80 vs contranrio -6.69; spagnioli, se, alcune likewise; for A2.07 cosi -6.09 beats coe -6.62 and cioe
+  -6.57, but cosi is not what the signs give). This supports the probable readings but does not move them: a score is
+  not a sign call.
+- **Retry in context.** Every hole decoded again: B1.04 #6 sits between campo and per, while the gloss puts le S. after
+  per che, so the gloss does not place la S. at that sign (the first reader's ptop, a bracket sign, would make it no word
+  at all); left as a hole, as decided on 20 Dec 2026. B3.04 restituire decodes rest[cancelled]ittuire[blot]: one sign
+  struck by the writer and one blotted; stays a hole. A2.07 coe gives no sure word.
+
 ## Remaining gaps
 
-- blocker: no-key-material; Sign o gives c in letter B (con, campo) and in most of letter A (fici, cose, como, che), but b is wanted in letter A at dubito, dubitando, delibera, where the glosses of the time write those words (read again blind on 2 Dec 2026). 3 holes.
-- blocker: open-codes; Signs with no tested value: hbar (s in nostre, cossi), fbar (r in confortato; the decode gives confo_tata), Nplus (papa, under the gloss papa at all three places), q in B1.01; lamf (t in tutto) is a shape of its own. Values read off the glosses after the test, probable until tested on a new text.
-- blocker: illegible; A2.04 one sign g (d) in "la [d] dare"; A2.07 milia (sign under an ink blot); A2.09 "se pagheno" (sign 3 gives f for e); A2.10 "la S." (one sign p); B3.02-04 contrario, "al ...", stato, restituire: decode garbled over a few signs.
+Counted on 20 Dec 2026 (`reading_words.tsv`): letter A 11 holes (8 H, 3 P) of 83, letter B 11 (6 H, 5 P) of 80.
+
+- blocker: no-key-material; Sign o gives c in letter B (con, campo) and in most of letter A (fici, cose, como, che), but b is wanted in letter A at dubito, dubitando, delibera, where the glosses of the time write those words. The o of delibera (A3.01 #5) has no tail on the image; whether the o of dubito and dubitando is a separate tailless shape could only be settled by a person (a model's call on the image counts as probable). 3 holes.
+- blocker: no-key-material; A2.04, A2.10 and B1.04 #6: a lone p (l) where the glosses have la S. (la Signoria); reading it as a code would give the letter sign p a second use, and there is no key, sibling or print to show it. 3 holes.
+- blocker: too-short; B2.01 tutto: lamf (a separate shape) is t by the gloss at its only place; one occurrence gives no second check, so the value stays out of the key. 1 hole.
+- blocker: illegible; A2.07 milia (last sign under an ink blot); B3.04 restituire (one sign cancelled with hatching, one blotted, an extra t); B3.01-02 contrario (a sign overwritten by the descender of the gloss "piglia": plus for one reader, f for the other); B3.03 stato (the s sign is read dbar? or 6bar?, neither with value s); B3.03 terre (sign e, a Latin e shape seen once, no value); A2.09 pagheno (sign 3 gives f for e; the g sign disputed); A2.07 coe (decoded, sense unclear, perhaps cioe; the bar of #7 may be the gloss's). 7 holes.
+- blocker: illegible; probable words on a sign the readers disagree on, settled only by model readers on the image (the #1021 rule): A1.02 timore, A2.08 spagnioli, A2.09 se, B1.01 pensa, B1.02 de, B1.04 che and e, B3.02-03 alcune. 8 probable words. A person's blind check of these signs (README Conventions, sign check) would move them.
 
 ## Values proposed after the test (not covered by it)
 
 hbar = s, fbar = r, Nplus = (lo) papa, o = b in letter A. They need a new passage for a test (#1014, point 6).
+
+20 Dec 2026: hbar = s, fbar = r and Nplus = lo papa, each given by the period glosses at two or more places with the
+readers agreeing on the sign, are now in `key_v2.tsv` and give read words (Maintainer decisions, 20 Dec 2026). They are
+still not covered by the held-out test. o = b and lamf = t stay out.
 
 Added at the integration of PR #1197 (3 Dec 2026, decision by Daniel Bourdeau): lamf = t (B2.01, "tutto", read off the
 gloss after the test; listed under "Further reading, 2 Dec 2026" but missing here). The two signs behind the probable
@@ -167,19 +210,23 @@ and disputed. Both words stay probable, so no count changes.
 - A2.07, B3.01 blots and B3.03 opening: read: unresolved; checked: image, independent transcription in the two reader logs and the resulting decode. The Milan clause remains fragmentary.
 - Bars on q/p/d and the pf following clear text: read: uncertain; checked: image, independent transcription and decode in the two reader notes and reconciled word ledger.
 
+- B1.01 #3 (pensa) - read: probable a (e), against dbar?/d? of the readers; checked: image, decode, two transcriptions; the descender of the gloss p of "pensa" runs through the sign. Probable (model call).
+- B1.04 #6 - read: unresolved, p (second reader) or ptop (first reader); checked: image, decode, two transcriptions; a stem rising above the line with a bar that may be the gloss's. Counted as a hole.
+- B3.03 #2 - read: probable rc (alcune), against 2? of the second reader; checked: image, decode, two transcriptions. Probable.
+- A3.01 #5, A1.02 and A2.01 o (delibera, dubitando, dubito) - read: o as transcribed by both readers; checked: image, decode, two transcriptions; delibera's o has no tail, the others are run into the stroke of the bx before them. Holes.
+
 In `transcription/reader1_NOTES.md` and `reader2_NOTES.md`: about 30 q/p/d bars that may belong to interlinear
 words; the start of B3.03; A2.07 and B3.01 blots; pf (et) after clear text may be the clear abbreviation.
 
 ## Escalation
 
-- [x] siblings: both letters dated 16 April were transcribed and compared.
-- [x] clear-pages: the interlinear glosses in both letters and the text in clear are recorded in glosses.md.
-- [n/a] known-keys: catalogue 1074 and 1075 describe further ciphertexts in RAH A-14. Neither supplies a sign-to-value table to apply. Comparing their signs remains a separate archival question.
-- [x] print: the catalogue and the recorded name-and-date search found no prior reading.
-- [x] key-rebuild: the proposals for hbar, fbar, Nplus and o are listed separately from the tested key.
-- [x] retry: the cold check recounted both letters and retained the disputed shapes as holes.
-
-The two Royal Academy of History Urrea letters (1074 and 1075) have yet to be compared.
+- [x] siblings: both letters dated 16 April were transcribed and compared. 20 Dec 2026: DARA searched by curl for further Spinelli or Cariati letters (queries Spinelli, Cariati, Cariate, Venecia 1511/1512/1513, Urrea 1512/1513, CRAR 1511/1512/1513): only C_CRAR/000001/0055 and 0056 are Spinelli's; the neighbours are 0054 (Soave, 4 Jul 1510, another writer) and 0057 (Genoa, 9 Sep 1512, the Doge Giano Campofregoso to Ferdinand). No sibling in this key in the Colección Zurita.
+- [x] clear-pages: the interlinear glosses in both letters and the text in clear are recorded in glosses.md; 20 Dec 2026 the glosses over the hole places were looked at again on the images (B1.01 reads et pensa, not per presa).
+- [n/a] known-keys: catalogue 1074 and 1075 (RAH Salazar y Castro A-14) are Pedro de Urrea's own letters to Ferdinand, in Spanish and in the king's cipher, not this private Spinelli-Urrea key, and no images of them are online (catalogue entries: "not viewed"). No other key of Spinelli's is known in DECODE or in print.
+- [x] print: the catalogue and the recorded name-and-date search found no prior reading. 20 Dec 2026: web searches for Zurita's Historia del rey don Hernando (libro X, 1512) and the Ravenna aftermath found no digitised text quoting these letters; a printed account could only give context, and every remaining hole is a sign-level problem (a sign with no value or a disputed sign), which context does not settle.
+- [x] key-rebuild: 20 Dec 2026 hbar, fbar and Nplus entered `key_v2.tsv` from the glosses (two or more places each); o = b, lamf = t and the lone p = la S. stay out (see Remaining gaps). 24 Dec 2026: no sign gives b (supports a b sign like o at the three b places); lamf = tt fits the doubled-letter pattern of 5slash = ll; e and 6bar are single places. No value entered the key.
+- [x] retry: 20 Dec 2026 every hole was decoded again with `key_v2.tsv` (`decryption_v2_reader2.txt`) and regraded; A2.04, A2.06, B1.01-02 and B3.02-03 re-divided. 24 Dec 2026: retried again in context with a language-model check of every disputed place; no word moved (Further work, 24 Dec 2026).
+Images (24 Dec 2026): the DARA hosts dara.aragon.es and opacaraimagenes.aragon.es were refused by the network allowlist of the 24 Dec 2026 session; a fresh look needs a session that can reach them, and a person for the shape calls.
 
 ## Prior work
 
@@ -204,6 +251,39 @@ No reading found: catalogue 2865 (Daniel Bourdeau's wave 9, 15 Nov 2026) says no
 ## Files
 
 `transcription/`, `glosses.md`, `key.tsv` (second reader's names), `key_reader1_names.tsv` (as tested),
-`decrypt.py`, `decryption_reader1.txt`, `decryption_reader2.txt`, `reading_words.tsv`, `plan/`, `verification/`,
+`key_v2.tsv` (key.tsv plus the gloss values of 20 Dec 2026), `decrypt.py`, `decryption_reader1.txt`, `decryption_reader2.txt`,
+`decryption_v2_reader2.txt` (key_v2.tsv on the second reader's transcription), `reading_words.tsv`, `plan/`, `verification/`,
 `scripts/`. Reproduce: `python3 decrypt.py key.tsv transcription/reader2_transcription.txt`. No images are in the
-folder.
+folder (20 Dec 2026: both PDFs fetched again by curl from opacaraimagenes.aragon.es into a scratch area outside the
+repository; SHA-256 e126dcf5f664a46f... for 0055, 7fc88ed5412c1594... for 0056; the DARA item page for 0056 was
+under maintenance and its PDF path came from the search results' thumbnail path).
+
+## Maintainer decisions, 20 Dec 2026
+
+By an AI agent (Claude Opus 5.5) in the swarm round, with decisions delegated by the maintainer. No person has
+checked the images, the key or the reading. Before: A 65/83 (0.783), B 71/81 (0.877), 136/164 (0.829). After: A 72/83
+(0.867), B 69/80 (0.863), 141/163 (0.865).
+
+1. **Gloss values at two or more places enter the key** (`key_v2.tsv`). A value that the period glosses give at two
+   or more places, the same at each, on a sign both readers read alike, is a key value of the same kind as the rest of
+   letter B's key (also read off the glosses): hbar = s (nostre, cosi), fbar = r (confortato, restituire #12), Nplus = lo
+   papa (alo papa, con lo papa, solo papa). The words they give count as read (+7 in A: nostre, cossi, confortata, three
+   ‹lo papa›, co). This replaces the 3 Dec 2026 decision to keep them probable until a new text tests them, because no
+   new text in this key exists (siblings searched) and the glosses are adjacent plaintext of the time. They are still not
+   covered by the held-out test and the page says so. One Nplus code counts as one word, as before.
+2. **Single-place gloss values stay out.** lamf = t (tutto) rests on one place: hole (too-short).
+3. **o = b stays out.** A second value for a letter sign is a marked letter; whether the o of dubito and dubitando is a
+   separate tailless shape (as at delibera) is a shape call a model cannot settle under the #1021 rule. 3 holes.
+4. **The lone p where the gloss has la S.** (A2.04, A2.10, B1.04) is a hole, not a code: p is l elsewhere. A2.04 is
+   re-divided "confortata [la S.] ad dare" (every other sign used; the earlier "la [d] dare" left a lone d); net 0 ("la" lost, "ad" gained; corrected 20 Dec 2026 after the claims review).
+5. **B1.04 #6**, left out of every earlier count, is counted as a hole word (p or ptop, disputed; the gloss has la S. in
+   the clause). Letter B goes from 81 to 82 words here.
+6. **B1.01-02 "et pensa de andare"**: the gloss reads "et pensa"; the second sign is d-like to both readers and an a (e)
+   crossed by the gloss's descender to this agent: probable. The earlier "presa" (hole) and "a" (read) become one
+   probable word. Letter B 82 to 81.
+7. **B3.02-03 "alcune terre"**: "al" (read) and two holes become alcune (probable, the n/rc of #2 disputed) and terre
+   (hole, sign e has no value). Letter B 81 to 80.
+8. Re-divisions 6 and 7 lower letter B's read count (71 to 69) because two words counted read were parts of longer
+   words; they are kept because the new division uses every sign and agrees with the glosses.
+9. The class stays "read in part": both letters are under 95%, and every remaining hole is listed with a blocker. No
+   blocker is "workable" except through a person's check of the disputed signs, which is outside an AI session.

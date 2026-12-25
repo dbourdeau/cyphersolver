@@ -1,0 +1,44 @@
+[
+ {
+  "title": "Johan Wolfsen (Lisbon) to Gaspar Fagel, 29 August 1684: 22 cipher letters",
+  "shelfmark": "Nationaal Archief, 3.01.18 (Fagel) inv. 406, scan 130 left",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/406",
+  "reason": "Reads with a held key. '33 22 21 26 23 9 26 30 26 32 31 15 24 26 21 26 32 21 28 24 26 22 13': 33 is the table indicator, the rest is 'den coningh van Engelandt' (the French ambassador's request is said to be favoured by the king of England). Same table 33 as Wolfsen's letters of 1673 (key by G. Fagerlind, issue #3243; targets/wolfsen1673): the six values the repository's notes give (e n s v w l) fit 12 of the 22 places, and the other values follow the alphabetical run of the table. Under 25 letters. Script wolfsen1684_check.py."
+ },
+ {
+  "title": "Coenraad van Heemskerck (Madrid) to Fagel, 1681: key of the number code",
+  "shelfmark": "Nationaal Archief, 3.01.18 (Fagel) inv. 397, scans 82 right, 85 left, 87 right, 88",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/397",
+  "reason": "Addition to the held item of lane nordic: deciphered at the time, so not a lead. Key built from the glosses of scans 82 and 85 (heemskerck1681_key.py): letters by blocks of numbers 6-99, words from 100 in alphabetical order, more words with a letter prefix. On the letter of 24 July 1681 (decipherment on 88 right) it gives 98 of 101 letters; the same blocks shuffled 1,000 times give 4.5 on average, 34 at best. The one reader had seen the decipherment. It is not the system of heemskerck1675, heemskerck1676, Heemskerck 1683 or battier1686. The open Dutch entries of those years (373, 375-378, 4411) have no text online, so it could not be tried on them."
+ },
+ {
+  "title": "C.C. Rumpf (Paris) to Gaspar Fagel, 25 November 1672: 11 cipher letters",
+  "shelfmark": "Nationaal Archief, 3.01.18 (Fagel) inv. 208, scan 26 right",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/208",
+  "reason": "Reads with a held key. 'de verkeerde menees vant 12. 82,43,67,31,47,73,88,81,90,34,84' = 'fransche hof' under the rule of targets/wijngaerden1673 (three numbers a letter from 28, 24 letters, indicator 12), with nothing adjusted; none of the other 23 indicators gives a word. Under 25 letters. So the Paris secretary had the same table as the Copenhagen envoy. Script rumpf1672_check.py."
+ },
+ {
+  "title": "Lennart Torstensson to Queen Christina, 27 February 1645: glossed number cipher (a key source)",
+  "shelfmark": "Riksarkivet, SE/RA/1133/1133.08/~/5 (R0001370), images 261 right and 262 left",
+  "link": "https://sok.riksarkivet.se/bildvisning/R0001370_00262",
+  "reason": "A page and a half of numbers with a Swedish decipherment over the groups, so not a lead. Already excluded in research/sweep_2026-11-13_nordic_paging/README.md, which gives the volume as 1133.08/4; the title leaf says 5. Nomenclator: letters 47-139, words from about 160 in alphabetical order (och 285, till 306, jag 248, mig 269, skulle 299, Gud 1133, Koenigsmark 1273, Wrangel 1701, Frankrike 1066). No key file under targets/ has these values (och 285 / till 306 / Gud 1133 searched). It is not the 1-115 table of torstenson1645, nor the 11-82 table of oxenstierna1644. Date taken from that README; only the top half of image 262 left was read here."
+ },
+ {
+  "title": "Johan Valckenaer (Madrid, Aranjuez, San Ildefonso, El Escorial) to the Agent for Foreign Affairs, 1800: five-series number code",
+  "shelfmark": "Nationaal Archief, 2.01.08 inv. 326, e.g. scans 143 right (no. 19, 19 March 1800), 346, 358, 490, 594, 652",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/2.01.08/invnr/326",
+  "reason": "Deciphered at the time: the ministry's clear copy ('Van den Ambassadeur Valckenaer', 'get.') is bound inside each of the cipher despatches whose neighbours were opened. Not a lead. Numbers to about 1000, each with one of five marks. No. 19 with its clear copy was tried against the held tables of toulon1803, bourdeaux1799, dedem1799, vanhaeften1798 and buys1800: none does better than the shuffled control (valckenaer1800_check.py). So a sixth table of S. E. Croiset's kind, and this volume holds the material to rebuild it."
+ },
+ {
+  "title": "Van Westreenen van Themaat (Stockholm) 1803-1805 and van Rhemen, 1805-1806: marked-number code",
+  "shelfmark": "Nationaal Archief, 2.01.08 inv. 315, e.g. scans 126-128 (no. 33, 13 May 1803), 150 (no. 24, 1 April 1803)",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/2.01.08/invnr/315",
+  "reason": "Deciphered at the time: every cipher despatch whose neighbours were opened has its clear copy bound in, or a gloss in the margin. Not a lead. Not compared by number with the other Dutch tables of the period."
+ },
+ {
+  "title": "Bangeman Huygens (Copenhagen) to the Hague, 1797-1798: marked-number code",
+  "shelfmark": "Nationaal Archief, 2.01.08 inv. 301, e.g. scans 8-9 (30 Dec 1797), 22-26, 91, 111, 131-133, 191, 283, 342, 370, 435-441; worksheets in inv. 204A scans 65 right (10 March 1797), 84-85",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/2.01.08/invnr/301",
+  "reason": "Deciphered at the time: clear copy ('Van den Minister Bangeman Huygens', 'get.') bound in each cipher despatch opened, and Croiset's own worksheets survive in inv. 204A. Not a lead. Values read from one worksheet are in croiset_slips_204A.tsv (copenhagen1797). Not compared by number with the other Dutch tables."
+ }
+]

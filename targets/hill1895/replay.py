@@ -8,7 +8,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 DOCS = ('5129', '5134', '5265', '5282')
 DIVIDED = True
-POLYPHONY = {}
+POLYPHONY = {'serges': ['siemens'], 'betide': ['bea']}  # MNHS 5221 p. 2 (Siemans), MNHS 5160 p. 1 (Beaman)
 SOURCES = dict(key='key.tsv (hill1893 index and patch, then slater_additions.json), K = 200',
                transcription='transcription_*.txt, braces group the coded syllables of a word',
                reading='reading_*.md, cipher words inside ⟦ ⟧')

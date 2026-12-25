@@ -1,0 +1,17 @@
+# English translation
+
+Words between asterisks are in cipher in the report. [...] marks clear text left out.
+
+[Heading] Detailed report of what passed at the conference held on 23 September between the Court Chancellor, Baron Hocher, assisted by Secretary Abele, on the one side, and Mr Coenraad Heemskerck, envoy extraordinary of their High Mightinesses, with Mr Hamel Bruyninx, their resident in ordinary at the imperial court, on the other.
+
+**1.** That, as the chief thing in the treaty now concluded was that it be carried out punctually and with vigour, *whether one wished to make a diversion in France, to draw the French out of the Empire and the State of their High Mightinesses, or wished or ought to go for their rear, or should be forced to act in some other way*, it was above all necessary that a confidential agreement on the means and manner of acting by the armies of the high allies be settled between His Highness the Prince of Orange and Mr Maseré [...]
+
+**2.** [...] and that it was plainly needful to seek and further the help of Electoral Saxony for the common cause, for the marked advantage to be expected from it, *since through the opposition of this force to the Elector of Bavaria and others who might want to go over to the* [*French*] *party, they could be held in check*, His Imperial Majesty therefore trusted and hoped that their High Mightinesses would make no difficulty about its upkeep [...]
+
+**3.** That His Imperial Majesty was wholly inclined to keep, and have carried out, *what had been* [*agreed*] [*and*] [*concluded*] *with the Duke of Lorraine; but since it was not* [*possible*] *that the said Duke* [*could*] *bring together the promised troops this year, set them there and bring them* [*into*] *action*, His Imperial Majesty therefore intended **4.** *to call sixteen hundred Lorrainers to his army*, trusting that their High Mightinesses would also raise the subsidy in proportion to the increase in troops that this would bring.
+
+**5.** That His Imperial Majesty had heard that the treaty between Spain and their High Mightinesses entailed that the negotiations at Cologne should be broken off [...] but was of opinion that this ought not to have been put into it, *so as to avoid the odium that was attached to it and was bound to follow*, or at least that this point should be handled with the greatest secrecy, and its execution with the utmost caution and wisdom.
+
+**6.** [...] that last Monday and Tuesday the Court Chancellor declared to us on behalf of His Imperial Majesty that His Majesty does not wish to profit by the subsidy for the month of May, to the sum of 30,000 rixdollars, but is of opinion *that it ought to be* [*used*] *with the Elector of Mainz, to subsidise him with it and so draw him into the party*, since it was well known how useful and necessary it would be for the common cause **7.** *that the directorate of the Empire be drawn into the party*, which it was believed could be brought about by this means [...]
+
+**8.** [...] whether it could be judged useful for the common good to enter into an armistice as matters stand and may be expected to stand. *But the said Chancellor gave no positive answer to this; he seemed to incline to the negative rather than the affirmative, but dwelt on it that, if one regarded the armistice as unhelpful, one* [*must*] *by all means try to avoid the envy and hatred that went with* [*it*].

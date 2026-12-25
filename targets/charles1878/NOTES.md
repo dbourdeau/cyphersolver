@@ -1,0 +1,77 @@
+# charles1878: General Hipólito Charles, Saltillo, to the Minister of War, 6 April 1878
+
+Status: read in part. 79 of 98 cipher words are sure over the two copies (81 %). The key passed a held-out test. No person has checked the images or the reading.
+
+AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/9923, on Memórica México. The scans are linked, not copied. The Memórica record of file 9923 gives the
+licence « Uso educativo no comercial ».
+
+| Text | Scan | Numbers | Cipher words | Sure | Not sure |
+|---|---|---|---|---|---|
+| [first copy](texts/reading_f1.md) ([English](texts/translation_f1.md)) | [p. 2](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=2) | 210 | 49 | 40 | 9 |
+| [second copy](texts/reading_f2.md) ([English](texts/translation_f2.md)) | [p. 3](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=3) | 210 | 49 | 39 | 10 |
+
+The Ministry wrote on the second sheet that it is the same telegram as the first. The word counts are per copy, not for two different texts.
+
+## What it says
+
+Pedro Martínez is at his hacienda. He feels unsafe, and goes out every night. A political measure could calm the unrest felt in the sierra. The Ministry
+answered on 10 April, on the same sheet, that the means he proposes is already being tried.
+
+## Key
+
+The odd numbers from 11 to 59 are the alphabet in order: 11 a, 13 b, 15 c ... 57 y, 59 z. Full list in [key.tsv](key.tsv). Daniel Bourdeau's sweep of 21 December
+2026 had seen the rule and the first words (`research/hunt_2026-12-21/digital/held.json`). We wrote the values out from the telegram of 4 May (f. 6) and
+its period clear text (f. 5).
+
+## Test
+
+The telegram of 5 July (f. 28) was transcribed and hashed before its clear text (f. 27, p. 32) was opened. 0.908 of the letters agree on 109 numbers; the best of 200
+shuffled keys gives 0.413. The bar, fixed before, was 0.85 and 0.25 above the best control. A second agent then transcribed the period clear texts from the images alone: the two
+copies differ in 2 of 84 cipher words, no key value changes, and the score with both corrected is 0.917. Details: [verification](verification/README.md).
+
+The sweep note says that no decipherment is filed for this telegram of 5 July. There is one: f. 27, on the page before it.
+
+## Limits
+
+- *una escolta de se cree sin garantías*: the numbers give `de secresn garantias`. The sense is not settled and the four words are not counted. The same numbers
+  stand in both copies, and a clerk underlined them on the first.
+- *manifestado*: the numbers give `hanifestado`, also underlined. It may be *manifestado* or *ha manifestado*.
+- `29` stands twice where the sense wants o (39). By its place in the alphabet it would be j; it has no value in the key.
+- The two copies differ in three numbers: 49/40, 35/25 and 47/45. Each has the right one where the other slips, except that neither helps with the passages above.
+
+## Transcription doubts
+
+- `27` or `37`, line 14 (f1) - read: 27; checked: image, decode, transcription; gives *si[e]ra*
+- `33` or `53`, line 8 (f2) - read: 33, under a tear; checked: image, decode, transcription; the first copy has 33
+- `47` or `57`, line 5 (f2) - read: 47, corrected on the sheet; checked: image, decode, transcription
+
+## Remaining gaps
+
+- the two underlined passages - blocker: no-key-material; the slip is in the text sent from Saltillo
+- the other words in [?...] - blocker: no-key-material; one wrong or missing number on the form
+
+## Escalation
+
+- [x] siblings: the telegrams of 4 May and 5 July 1878 in the same file, both with a period clear text, gave the key and the test; the two copies were compared
+- [x] clear-pages: the Ministry's answer is on the sheet; no clear text of this telegram was found
+- [x] known-keys: the key passed the held-out test on the telegram of 5 July
+- [x] print: DECODE and HCPortal's register, no record; one web search in the review, nothing. Archivo del General Porfirio Díaz, vol. XXIX (UNAM online), 1-29 April 1878, searched by word on 23 Dec 2026: this telegram is not there. Francisco Naranjo's letter to Porfirio Díaz, Monterrey, 11 April 1878 (pp. 33-34), seems to deal with the same matter (our inference; it does not mention Charles or this telegram): General Pedro Martínez, given every guarantee, was conspiring, and Naranjo advises against the change of jefe político in the sierra that Díaz had raised. Díaz answered on 21 April
+- [n/a] key-rebuild: every number of the row has a value but 29 and 55
+- [x] retry: both copies read against each other; the underlined passages have the same numbers in both
+
+## Prior work
+
+Searched on 23 December 2026: this repository (main 205ce9305af), pull requests and issues; DECODE public search by name (Hipólito: 0 records; Charles: 254, not
+sifted) and by shelfmark (481.4: 29 records, none Mexican). Compared on 23 December with what is published on the same series: diezgutierrez1878 (#3105, Precatio), canales1878 (#3082), diezgutierrez1878b (#3212), trevino1878
+(#3213), patino1878 (#3215), the open pull requests of Precatio (#3084, #3107, #3112, #3116) and the issues of 0xmontalvo (#3246, #3263, #3264, #3265, #3298). None of them covers file 9923. The
+keys of trevino1878, canales1878, diezgutierrez1878, diezgutierrez1878b, patino1878 and corona1871 (#3116) were compared and are different; the others were not. **Not searched:** Cryptiana live, printed editions other than the April 1878 pages named under Escalation, biographies of Charles. No claim of priority.
+
+## Deviations
+
+- `docs/_check_reading.py` rates the two readings 0.60, below its 0.70 line: the unsure words are spread over the sentences.
+- The freeze was not posted on #1023.
+- The first transcriber had the key. The second reader had only the images: 420 numbers of 420 agree, but he saw both copies. Both are the same model.
+
+## Credit
+
+Daniel Bourdeau: the telegrams, the rule of the key and the first words. dudout (Brice Dudout, with Claude agents): transcription, full key, test, reading.

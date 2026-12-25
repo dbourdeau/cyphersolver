@@ -1,0 +1,273 @@
+{
+ "schema_version": 1,
+ "target": "gonzalez1924",
+ "title": "Otilio and Enrique González, Frontera and Galveston, February 1924: three rebel radio messages (contributed)",
+ "documents": [
+  {
+   "id": "1",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_0810, PDF p. 38",
+   "year": 1924,
+   "date": "27 February 1924",
+   "country": "Mexico",
+   "route": "Otilio González, Frontera -> Enrique González, Galveston (no. 32)",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 318,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scan of the folder; typed copy in issue #3492.",
+    "image_quality": "fair",
+    "notes": "The maintainers opened the page earlier (review of 24 December 2026) and the typed copy agrees."
+   }
+  },
+  {
+   "id": "2",
+   "read": "not read",
+   "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_0810, PDF p. 43",
+   "year": 1924,
+   "date": "28 February 1924",
+   "country": "Mexico",
+   "route": "Enrique González, Galveston -> Otilio González, Frontera",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 96,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scan of the folder; typed copy in issue #3492.",
+    "image_quality": "fair",
+    "notes": "The maintainers opened the page earlier (review of 24 December 2026) and the typed copy agrees."
+   }
+  },
+  {
+   "id": "3",
+   "read": "not read",
+   "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_0810, PDF p. 18",
+   "year": 1924,
+   "date": "19 February 1924",
+   "country": "Mexico",
+   "route": "Galveston -> Adolfo de la Huerta, Frontera",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 60,
+    "distinct": 14,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scan of the folder; typed copy in issue #3492.",
+    "image_quality": "fair",
+    "notes": "The maintainers opened the page earlier (review of 24 December 2026) and the typed copy agrees."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Letters are swapped in 13 pairs (a-n, b-g, c-u and so on), the same for enciphering and deciphering.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Our own file research/hunt_2026-12-21/digital/held.json (21 December 2026) notes these messages as read during vetting, without the key and a few words, no full text. Printed books on the rebellion (Taracena 1960, Monroy Durán 1924) were seen only in snippets.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Luca Di Santo directed the work and sent it. No person is recorded as having compared the text with the image.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude (Claude Code), version not stated, for Luca Di Santo",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Text typed from the page image by the contributor's AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "what": "The contributor: solver run on message 1 alone; every letter came out in a swapped pair; the key then applied unchanged to messages 2 and 3.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers: key applied again by script (decode.py --check), words counted again, pages opened as stated for each text.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solver run on message 1 alone; every letter came out in a swapped pair; the key then applied unchanged to messages 2 and 3. The key was first found from the ciphertext alone.",
+  "key_evidence": "Message 1 agrees with the known course of events: de la Huerta left Frontera in March 1924 by way of Ciudad del Carmen (Plasencia de la Parra 1998, cited by the contributor; not opened by the maintainers).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.775,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 69 of 89 cipher words; a word that needs a mended letter, or is doubtful or open, is a hole",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "No separate test by the maintainers. The contributor reports scores of shuffled copies far below the true text for messages 1 and 6."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "disanto",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Luca Di Santo with Claude (Claude Code): transcription, key, reading and translation (issue #3492)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-12-21",
+    "note": "Hunt of 21 December 2026: the messages found and noted as read during vetting (held.json)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Message 3: rseertonoh and rciertonua, and both broken ends",
+    "blocker": "workable",
+    "detail": "A second look at p. 18 for the missing ends; no other copy known."
+   },
+   {
+    "item": "Mended words in messages 1 and 2, and the guesses hasta and dólares",
+    "blocker": "workable",
+    "detail": "The slips stand in the radio copy; the original of the sender is not in the folder."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1",
+    "label": "Otilio González, Frontera -> Enrique González, Galveston (no. 32), 27 February 1924",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.817,
+    "cipher_words": 60,
+    "holes": 11,
+    "floor_used": false,
+    "summary": "The rebel headquarters will move to Ciudad del Carmen because Obregón has taken Tuxpam and most of the oil zone; the plan is to get two or three millions in Yucatán and go north.",
+    "note": "Words are counted as the reading divides them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3492 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "49 of 60 cipher words come straight from the key. The maintainers opened the page earlier (review of 24 December 2026) and the typed copy agrees."
+    }
+   },
+   {
+    "doc": "2",
+    "label": "Enrique González, Galveston -> Otilio González, Frontera, 28 February 1924",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.667,
+    "cipher_words": 18,
+    "holes": 6,
+    "floor_used": false,
+    "summary": "No funds in New Orleans or from the Chief's brother; asks for six hundred for the office. The unit of the sum is a guess.",
+    "note": "Words are counted as the reading divides them."
+   },
+   {
+    "doc": "3",
+    "label": "Galveston -> Adolfo de la Huerta, Frontera, 19 February 1924",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.727,
+    "cipher_words": 11,
+    "holes": 3,
+    "floor_used": false,
+    "summary": "A broken passage about lost money; both ends are missing and two groups are unread.",
+    "note": "Words are counted as the reading divides them."
+   }
+  ]
+ }
+}

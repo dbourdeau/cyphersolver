@@ -91,3 +91,9 @@ clear hand resumes, it can be mistaken for a passage terminator; it is not.
 Forms still easily confused, and to be resolved from the Italian rather than the
 shape: ɣ (e, 4th form) vs ɣ (v); ϙ/9 (l) vs 4 (i); ʒ-with-ring (o) vs 3 (a);
 ϰ (e) vs π (n).
+
+## The two B signs (23 Dec 2026, KubaFracek, PR #3446)
+
+A small plain B is **rr** (carrica, guerra, error, rimarra, Ferrara); a large ornate B with a flourish over the top is **z**
+(importanza, excelenza, Abruzzo). They were taken for one looped b-sign before. All 35 places:
+`verification_kubafracek/two_b_signs.tsv`.

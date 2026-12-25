@@ -1,6 +1,21 @@
 # Duplessis-Mornay to Walsingham, May 1583: "L'Estat du Roy de Navarre et de son party en France" (ff. 263r-264r) and the end of his "Discours" (f. 264v) (BL Harley MS 1582 ff. 263-264; DECODE R8505)
 
-Status: in progress
+Status: read in part, open avenues (24 Dec 2026: ff. 264r-264v 632 of 663 cipher words, 0.953, after blind shape tests; ff. 263r-263v 129 of 159 cipher words; four sides 761 of 822, 0.926)
+
+**24 Dec 2026, ff. 263r-263v re-read (`reread_263/`).** The two inherited transcriptions were aligned with no. XLIX of the 1824 print, disputed places looked at on R8010, and 21 changed or doubtful signs put to a blind AI reader among 158 control signs (156 exact), with protocol, word list and scoring script hashed before (local hashes only; not a held-out test). **129 of 159 cipher words** (263r 67/77, 263v 62/82); key unchanged. Four sides together 761 of 822 (0.926): still read in part. The inherited transcriptions were wrong in places the clear image settles (e.g. 263r 1.12 opens 'devant'; 263v 4.3 'ou trois'). No second hostile review of the words counted on the base.
+
+**24 Dec 2026, blind shape tests (`blind_shapes/`).** Two blind shape tests on the R8010 images (blind_shapes/), each protocol, answer sheet and scoring script hashed before the reading (local hashes only, no outside timestamp; not a held-out test). A fresh AI reader, shown single signs and anonymous shape charts and no key, word or print, read 177/177 and 148/148 control signs; 74 of the 75 tested words that rested on a doubtful shape and 10 former holes came out as the key and the print require; a second test confirmed 44 of 45 further words and withdrew one. Result: 632 of 663 cipher words (0.953) on ff. 264r-264v; ff. 263r-263v not re-read.
+
+**20 Dec 2026, ff. 264r-264v re-read against the print and the images.** Dudout's transcription was decoded and
+aligned clause by clause with the 1824 print (`print_reread/align.py`, `print_xlix.txt`, `print_xlviii.txt`); every
+place where decode and print part was looked at on DECODE R8010 P3/P4 at full resolution. 40 sign corrections
+(`print_reread/corrections_264.tsv`) and three key values (F = x, a new sign Gh = h, bx = c;
+`print_reread/key_print.json`), changed after the held-out test and so not covered by it. The new line-by-line
+reading is `print_reread/reading_264.md`: **about 590 of 663 cipher words read (0.89)**; guided by the print 630 of 663 (0.950), 264r 252/259, 264v 378/404;
+before 533/666 (0.800). About 40 of the 630 rest on the reader's first-choice shape, which the print
+confirms, without a re-look at the image in this pass; from 23 Dec 2026 they were held as holes, and 590/663 was the figure used (review of PR #2838). **Superseded on 24 Dec 2026** by the blind shape tests above: 632 of 663 (0.953), 264r 254/259, 264v 378/404. ff. 263r-263v
+were not re-read, so the class stays read in part. Access: the archive.org download host answered 403 to the
+proxy; the stream view of the same item served the text. No source needed Claude in Chrome.
 
 **18 Dec 2026, the printed text (issue #2701, syberfisherman).** The memoir is by Philippe Duplessis-Mornay and was
 sent to Sir Francis Walsingham in May 1583. Both pieces on these leaves are printed in *Mémoires et correspondance de
@@ -22,7 +37,8 @@ end of XLVIII).
 
 Contamination: the key was recovered here from the ciphertext alone (Sept 2026) and Brice Dudout read the cipher
 clauses of 264r-264v (29 Oct 2026), both before this print was known (found by the contributor, 18 Dec 2026). The
-key's method stands. From now on the print is external plaintext for every gap: the clauses that do not build are to
+key's method stands (20 Dec 2026: three values and the look-alike choices on ff. 264r-264v were then settled
+against the print, recorded as a separate part, key recovered based on plaintext from external sources). From now on the print is external plaintext for every gap: the clauses that do not build are to
 be re-read sign by sign against the print, not filled from it.
 
 Manuscript variants against the print: the clause "à quoi, veu les pratiques ordinaires de ceux de Guise en Escosse,
@@ -101,19 +117,22 @@ numbers written between dots (6, 21, 36, 51, 57, 72, 81, 99; 26 and 721 are not 
 |---|---|---|---|
 | a | E (lunate epsilon), psi, d, Oi, Tu | m | the **dot groups** (two, three and four dots) |
 | b | phi (oval pierced by a long stem) | n | b, o |
-| c | J, ti, tl, tr, + | o | Pi, PiG, sh |
+| c | J, ti, tl, tr, +, bx | o | Pi, PiG, sh |
 | d | #, H, ne | p | hg |
 | e | L, 7, Gm, I | q | cy, w0 |
 | f | eq | r | w, wT |
-| g | Br, Usq | s | E3 (two-bowled epsilon), n, R, U, II, Tn, bx, rho |
-| h | Om | t | B, Eb, wf, F, `,` |
+| g | Br, Usq | s | E3 (two-bowled epsilon), n, R, U, II, Tn, rho |
+| h | Om, Gh | t | B, Eb, wf, `,` |
 | i | dd, G, y, c, u, V | u | T, f, q |
 | l | X, Xo | y | v |
+|  |  | x | F |
 
-The final key is `key.json`, letter by letter in `key_letters.txt`: three to six homophones for the frequent
-letters, one sign each for the rare ones - an ordinary chancery design of the 1580s. Sign shapes are described in
+The table follows `print_reread/key_print.json` (20 Dec 2026): F moved from t to x, Gh (a c-curve on a tall hooked
+ascender, split from G) added to h, bx moved from s to c, all three from the 1824 print. The key of Sept 2026 is
+`key.json`, letter by letter in `key_letters.txt`: three to seven homophones for the frequent
+letters (s has seven), one sign each for the rare ones - an ordinary chancery design of the 1580s. Sign shapes are described in
 `signs.md`. `v` and `j` are not distinguished from `u` and `i` (the usual 16th-century practice), and no sign for
-`z` or `x` occurs.
+`z` occurs (the Sept 2026 key had none for `x` either; F = x was found from the print on 20 Dec 2026).
 
 **The dot groups are the letter m, not punctuation.** That single mistake in the first reading is why no sign
 mapped to m or b, and why the first transcription could not be made to read. Controls: `7 Eb :2 psi G o B Gm b Tu
@@ -223,7 +242,10 @@ braces (his 96 probable words; a few braced words also carry a restored letter),
 
 ## Remaining gaps
 
-- the cipher clauses of f. 264r (2.5-2.7, 2.16-2.25) and f. 264v (3.1-3.5, 3.39-3.47) that do not build - blocker: workable; tokens confirmed on the R8010 images and the key gives no French there, but the 1824 print (issue #2701) now gives the plaintext of every clause except the manuscript-only 3.24: re-read them sign by sign on the images against the print (not filled from it), then recount the read share
+- 30 words of ff. 263r-263v not counted (`reread_263/reading_263.tsv`) - blocker: workable; signs with no chart in the blind test (Gh of seneschaussee, the q of Navarre and qu'ils), a dot chart below the bar (fors, fonde), written doubts not tested, and places where the signs seen do not give the printed word (Pezenas, Adge, Leucate, couvertement, principaulte, Orange)
+- sauoir 3.48, tenoit 3.11, laissee and traitee 3.39, estats 3.11, armee 3.27, emploie[e] and ai[l]leurs 3.46: holes since 24 Dec 2026 - blocker: workable; the lone-bar sign may be s (conseils, desquels, estats, laisses, traites in the print): a key change suggested by the print, not applied
+- unresolved words of f. 264v (‹exices›, ‹pernumieuq›, ‹Beluevre›, ‹roa›, ‹parta›, ‹eu›, ‹deefie›, ‹aparende›, ‹tau›, ‹suoset›, ‹baones›, ‹simcomoder›, ‹ces›) - blocker: workable; most sit in clauses the print omits or rewords (3.1-3.5, 3.24, 3.39-3.47); signs seen, the decode gives no word
+- the x-sign and the writer's slips (perple[x], au[x], ceu[x], l'e[x]ecuteur; conseil[s], desquel[s], [d]emeure, esloigne[r], [d]issuada, s[e]ul) - blocker: illegible; slips of the writer and signs lost in the gutter, seen on the image; the x look-alikes cannot be told from Pi or the ne bar at the image's resolution
 - doubtful names and words in the clear text of all four sides, marked [?…] - blocker: illegible; fine secretary hand at the photograph's resolution
 - code 6 ("[6] doit remedier", 3.24, one token) - blocker: no-key-material; probable the Queen, but the clause is not in the print and nothing else fixes it. The other codes are fixed by the print (81, 21, 51, 72, 99, 36, 57), and 26 and 721 are not codes (see "The nomenclator numbers")
 
@@ -239,7 +261,23 @@ braces (his 96 probable words; a few braced words also carry a restored letter),
       (issue #2701, 18 Dec 2026); the earlier "no printed copy was found" was wrong.
 - [x] key-rebuild: done - see "How it was broken".
 - [x] retry: the versos re-read sign by sign (Sept); f. 263r re-read sign by sign and f. 264r compared line by
-      line with the image, f. 264v 3.38-3.46 re-transcribed, 23 Oct 2026 (b28, R8010 images).
+      line with the image, f. 264v 3.38-3.46 re-transcribed, 23 Oct 2026 (b28, R8010 images); ff. 264r-264v re-read
+      against the 1824 print on the R8010 images, 20 Dec 2026 (`print_reread/`). Still open (allowed in this tier):
+      the same pass on ff. 263r-263v.
+
+## Transcription doubts
+
+The doubtful signs of the 20 Dec re-reading, each checked on the R8010 image (no overlay), the decode and the print:
+- Eb against d (2.6, 3.5, 3.11, 3.48 and others) - read: Eb (t); checked: image, decode, transcription (print); the two-bowled epsilon with a vertical against the crossed delta loop
+- E3 against E (2.13, 2.24, 2.25, 3.4, 3.16) - read: E3 (s); checked: image, decode, transcription (print); two bowls against the lunate with a bar
+- hg against X (2.7, 2.13, 3.4, 3.48, 3.49) - read: hg (p); checked: image, decode, transcription (print); the top bar is visible in each
+- T against b (3.1, 3.48, 3.49) - read: by the top bar; checked: image, decode, transcription (print); a ligature lead-in can mimic the bar, so words resting on this alone and not re-looked at are listed in Remaining gaps
+- Om against Usq (3.8 chef) - read: Om (h); checked: image, decode, transcription (print); rounded with a hook, not square
+- Gh against G (2.2 gentilhome; 263v seneschaussee) - read: Gh (h), a separate sign; checked: image, decode, transcription (print)
+- F (three places) - read: x; checked: image, decode, transcription (print); 3 of 3 against the print, after the held-out test
+- bx (2.5 conseils) - read: c; checked: image, decode, transcription (print); a single occurrence, open to doubt
+- the x look-alikes in perplex, aux, ceux, eux, pernicieux, executeur - read: holes; checked: image, decode, transcription (print); not separable from Pi, the ne bar or a double U at this resolution, so not given a value
+- 3.1 a Pi joined to a square U (‹exices›) - read: unresolved; checked: image, decode, transcription (print); one sign, found nowhere else
 
 ## Files
 
@@ -247,8 +285,15 @@ braces (his 96 probable words; a few braced words also carry a restored letter),
 transcription), `ct2_p3.txt`, `ct2_p4.txt` (second, reading-guided transcription), `final/f1..f4.txt` (the transcription the
 reading uses), `emendations_all.txt`, `merges.txt` (every emendation logged), `key.json`/`key_letters.txt` (the key),
 `reading.txt` (the reading), `control.py` (the control experiment), `solve*.py`, `basin.py`, `word.py`,
-`sweep.py`, `split.py` (the attack), `profile.json`.
+`sweep.py`, `split.py` (the attack), `profile.json`; `print_reread/` (20 Dec 2026: the print's text, the aligner, the corrections, the amended key, the new reading of ff. 264r-264v).
 
 ## fols. 264r-264v read, Brice Dudout (29 Oct 2026)
 
 With key.json unchanged, and after a blind check on the two last cipher lines of 264v (absent from b28: coverage 0.886, rank 1/201 against 200 permuted keys), the cipher lines of 264r and 264v were re-transcribed on DECODE R8010 P3/P4. b28 confused o/u, b/T, E/E3, d/Eb, X/hg, and filed several shapes under `Tu` (a lying T = c, J, a rounded U = h, a lead-in stroke); b28's 3.47 is the rising end of 3.48. The passages now read: 666 words, 95.3% in their sense (31 unresolved), e.g. "ele n'a pas despende un denier pour eu" (264v) and "ne peut desguiser ce faict d'Anuers", which dates the memoir to c. 1583 (hypothesis: the French Fury, 17 Jan 1583). See `dudout/README.md`.
+
+## Maintainer decisions, 20 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- The ~40 words on ff. 264r-264v that only the 1824 print confirms were first counted as read (630 of 663, 95.0%, with the 0.89 floor shown); since 23 Dec 2026 the headline is the count without them (about 590 of 663, 0.89), with 0.95 as the print-guided figure. The target stays "read in part, open avenues", not read, until those words are checked on the R8010 images.
+- Brice Dudout's re-transcription stays held in the DECODE queue until he agrees; no one is to be contacted about it from this project for now.

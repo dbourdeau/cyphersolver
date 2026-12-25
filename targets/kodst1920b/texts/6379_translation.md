@@ -1,0 +1,3 @@
+# Translation: Gen. Kuliński (NDWP) to Polish Military Mission in Sevastopol, 23 October 1920: 5-digit-packed Kod St I cipher telegram 48403 (Sz. No. 46993/II) on Bolshevik radio claims of Gen. Wrangel's defeat at Nikopol-Kakhovka and casualties among Gens. Babiyev and Barbovich (CAW-WBH I.301.8.640/3 p. 6, catalogue 6379)
+
+A Bolshevik radio press communique of 18 [...] [...] defeats of Wrangel's troops in the Nikopol - Marinskoye - Babino and Kakhovka areas. Wrangel's cavalry divisions and 2 infantry [...] allegedly [...], with the commander of the Kuban Division, [...] Babiyev, killed and the commander of the Cavalry Corps, [...] Barbo[...], severely wounded; booty - [...]. [...] [...] the [...] course of the [...].

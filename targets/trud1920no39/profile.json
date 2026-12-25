@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "target": "trud1920no39",
+ "title": "TRUD radiogram no. 39, 8 NQ to OVU, 1 July 1920 (CAW-WBH I.301.8.667/1): the 7th Division asks about moving a brigade to Zhitomir, read in part with the published TRUD table",
+ "documents": [
+  {
+   "id": "8969",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive (CAW-WBH), Division II NDWP, I.301.8.667, part 1, PDF pp. 105-106 (ff. 103-104)",
+   "date": "1 Jul 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "8 NQ (staff of the 7th Division, Ushomir, by the signature) -> OVU (staff of the 12th Army, by trud1920)",
+   "language": "Russian",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Heading, tretij and the close are in clear; no parallel plaintext on the sheets."
+   },
+   "length": {
+    "tokens": 63,
+    "distinct": 59,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704002911id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_1.pdf#page=105",
+    "image_quality": "good",
+    "notes": "One pass by Claude Opus 5.6; no person has checked it. Only the figures after tretij are counted."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Pairs of digits stand for Russian letters (TRUD). Shift 0: the written pair is the table number. A single zero closes a word here and two or more fill the group; pairing restarts after them.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "5",
+   "separation": "spaces"
+  },
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No reading found in DECODE, Cryptiana, the HCPortal register or this repository (22 Dec 2026). The Polish Cipher Bureau knew TRUD in July 1920. Bitwa o Ukraine, part 3/1, and Nowik (2004) were not consulted for this telegram.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout set the task and the rules; no person has checked the transcription or the reading.",
+  "tools": [
+   "work/measure.py",
+   "replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Pp. 105-106 transcribed in one pass and hashed before any decoding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Protocol hashed before the image was opened (local hash only). Published TRUD table at all 100 shifts: 25.7 bits at shift 0, 2.5 at the next, 14.1 for the best of 2,000 shuffled tables.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "A single zero found to close a word; 26 units, 15 exact with the table as published.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "DECODE, Cryptiana, HCPortal register, leads.json, archive.org and one web search: nothing. Google Books refused the queries (quota). The Polish editions were not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "key_file": [
+   "../trud1920/frozen/key.json",
+   "../trud1920/frozen/key_667.json"
+  ],
+  "method": "read with known key",
+  "method_basis": "The table published in targets/trud1920, unchanged, at shift 0.",
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.576923,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "units.tsv and replay.py: 15 of 26 words decode exactly with the published table. Corrected, doubtful and unread words all count as holes.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "file": "work/RESULTAT.txt",
+   "notes": "Contributor's own test. Hashes were kept on the machine only, not in the freeze registry."
+  },
+  "notes": "No reading_review: left to the reviewer.",
+  "gaps": [
+   {
+    "item": "A single 8 and a lone а, one sign each",
+    "blocker": "too-short"
+   },
+   {
+    "item": "Six words with one corrected pair; no second reception found",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Bitwa o Ukraine, part 3/1, may print a Polish translation",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "With AI agents (Claude Opus 5.6): transcription, match with the table, reading."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "The TRUD table published in targets/trud1920 was reconstructed under his direction."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "The Polish Cipher Bureau's pencil gloss on 6986, from which that table was read."
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "note": "Catalogued the intercept as lead 8969."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "8969",
+    "label": "No. 39, 1 Jul 1920, 8 NQ to OVU",
+    "state": "read in part",
+    "language": "ru",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 26,
+    "holes": 11,
+    "read_share": 0.577,
+    "summary": "The chief of staff and the commissar of the 7th Division, at Ushomir, ask whether brigade one-four-one is to be transferred to Zhitomir for re-forming.",
+    "reading_review": {"grade": "A", "by": "PR review of #3145 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Coherent request with scattered holes: six one-pair corrections, two words needing 77 = ж, one unread figure."}
+   }
+  ]
+ }
+}

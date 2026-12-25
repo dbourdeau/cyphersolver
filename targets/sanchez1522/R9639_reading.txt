@@ -1,0 +1,268 @@
+# R9639 reading, 20 Dec 2026 (Claude, AI agent). Alonso Sánchez to Charles V, Venice, 15 Oct 1522 (RAH Salazar 9/26
+# ff. 111r-115r; DECODE R9639; CSP Spain 2 no. 488; no. 489 is its cipher duplicate, not imaged here). Made from
+# R9639_signs.txt and its raw decode R9639_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of this date); clear
+# words from R9639_clear.txt.
+# Markup (count: dudout/scripts/count_reading.py): plain = sure, given by the key for the signs as transcribed;
+# {w} = probable: a declared look-alike sign (g r|y, q/Yo s|t, P f|s, Z a|s|c, 3 d|e, B m|r, tt p|n), or a key value
+# entered with "?" (tres?, echo?, exercito?, dezir?, palabla?, nada?, mesor?), or a b->v group (big ella°, beg el°,
+# bic dicho°, bec dize°), resolved by sense; {w†} = probable, and one sign of the transcription has to be read as
+# another label. Classes in this record: g as l (this transcriber writes g, not 9 or q, for the l of *ellos* `veg g
+# mod` and similar), q as l, t4 as a, oo as g, Z as d, 3 as c, Lo as s, X as x or m, mo as i, cf as e, g # as U (v/u),
+# and the unvalued labels p= as o, p as s or r (each one sign per word; see the doubt list); [w] = restored where the
+# cipher has another sign or an unread one; <w> = unresolved (raw decode or code group kept, also every word that needs
+# two relabels, e.g. *dixo* = X as x + p= as o, *declarasen* = q as l + Lo as s); «…» = clear, not counted. u/v and i/j
+# as the sense needs (not marked). Code values of several words are written joined with · (Rey·de·Francia).
+# Bergenroth's abstract (CSP Spain 2 no. 488) and the clear passages were used only to choose between allowed values.
+## f. 111r
+111r.01 dos <dic(p)(s|t)> <sif> que los de esta {republica} hovie-
+111r.02 <hovie(r|y)(r|y)p=n> cartas de Inglaterra de xxv del passado el {embaxador} de Inglaterra la-
+111r.03 {las} {recibio†} tambien {pero†} no del rey ni del cardenal ni de
+111r.04 persona que <(s|t)aha(s)(r|y)(a|s|c)> {escrito} {cosa†} <nof> de la {negociacion†}
+111r.05 fue {pero} a la {senoria†} por {saber} lo que {ellos†} {tenian}
+111r.06 en respuesta de lo que se {consulto†} con la venida aqui del dicho
+111r.07 {embaxador} el qual me {ha} {referido†} <ha(s)boa> los de
+111r.08 esta {republica} muy <(a|s|c)(f|s)(r|y)idhdos> {y} que <xi> <o·esta·s·o·a·n> pues-
+111r.09 {puestos} en mucho {trabaio} {y} {fatiga†} por que el cardenal de
+111r.10 [Inglaterra] <dih·p=> a su {embaxador} no {queria} interpo-
+111r.11 {interponerse} en el concierto si no que <fag·t·en> con vuestra magestad
+111r.12 {y} que en lo que <hovieta> <di(f|s)i(d|e)v(s|t)(s|t)ad> su rey se
+111r.13 {interpornia} en <espe(d|e)ia(s|t)> que el {embaxador}
+111r.14 de vuestra magestad que alli esta {protesto} que no {tenia}
+111r.15 {poder} ni mendado de vuestra magestad para {concordar} alli {estos}
+111r.16 <ned·s> {dixo†} mas que no <hag·(r|y)ian> {las†} galeras ni her-
+111r.17 <her(d|e)a(a|s|c)v(r|y)ias> {asta} que se <dec(s|t)a(r|y)aten> contra francia como
+111r.18 {son†} obligados por el <fag·do> de <(s|t)on(a|s|c)(r|y)es> {y} que {queria}
+111r.19 que se <dec(s|t)a(r|y)(a|s|c)ten> luego de manera que de estos {tres} cab-
+111r.20 cabos me dize el dicho {embaxador} que los de esta {republica} estan
+111r.21 <p=> mal {contentos} en especial que en los {dias}
+111r.22 passados el dicho cardenal {dixo†} se {queria} interpo-
+111r.23 {interponer†} {y} {hazer} {modificaciones†} {a} la escri-
+111r.24 {escritura} {dada} a por vuestra magestad {y} que {a} esta causa {ellos†} de-
+111r.25 {dexaron†} de {responder} a {ella} en {el} declarar-
+111r.26 {declararse†} contra francia estan {rezios†} en {especial†} no
+111r.27 {teniendo} <(a|s|c)·a?·(m|r)·da·s> sus cosas con vuestra magestad {y} dize
+111r.28 que su {embaxador} <offrec·(a|s|c)> al dicho cardenal que se {obligarian} de
+111r.29 no {ayudar} {ahora} ni en {ningun†} tiempo al Rey·de·Francia
+111r.30 ni para {venir} {a} Italia ni para otra cosa {y} que el estado de
+## f. 111v
+111v.01 <pul> <esto(r|y)oieta·a·do·s·(p|n)o·si·(d|e)ion> de vuestra magestad <yo[..]>
+111v.02 {agora†} esta <(r|y)obpe(r|y)o> <h[..]> de {declararse†} contra francia
+111v.03 no {podian†} en <es(p|n)e(d|e)ia(s|t)> no <con(f|s)inando>
+111v.04 con el {y} esta {promesa} de no <a(r|y)(r|y)o(a|s|c)a(r|y)(s|t)a> en(r|y)i-
+111v.05 <en(r|y)iden> que se {a} despues de <zap> con vuestra magestad paz el dicho
+111v.06 [embaxador] como persona que no quiere mal {a} estos antes bien me <sal> <ge[..]>
+111v.07 todas {estas} {materias†} {ayer} {y} {dixome†} que como
+111v.08 {a} <zih> {los} de esta {republica} {se} {havian} <(d|e)o(m|r)vni(d|e)ado>
+111v.09 <guc·mente> todo lo sobredicho {pareciendo†} <(s|t)a> que no de-
+111v.10 debian de Inglaterra {responder} <(s|t)·a·n> parte <tim·(s|t)> por
+111v.11 vuestra magestad a <a?·n·do> que {querer} {ser} {medianero†} <(r|y)do>
+111v.12 <(s|t)iendo> se que esta respuesta {tan} {seca†} no {fuese†} causa
+111v.13 de {poner} a estos en {total†} desespera-
+111v.14 {desesperacion†} para {descubrirse} {y} {hazer} por francia todo
+111v.15 lo que <pv(a|s|c)ieten> pues {era} {notorio} lo que al
+111v.16 <se(r|y)vi(d|e)ho> de vuestra magestad <cvn(p|n)(s|t)a> {tener†}
+111v.17 a los de esta {republica} de su parte yo {le†} respon-
+111v.18 {respondi†} que me {parecia†} de Inglaterra {les†} {havian} respon-
+111v.19 {respondido} como {ellos†} <pig·n(r|y)> como <yun> por que {asta} aqui
+111v.20 {notoriamente} se <xi·(a|s|c)> no {querian} {venir} {a} con-
+111v.21 concierto con vuestra magestad si no {poner} tiempo en {medio†}
+111v.22 {y} <vib·es> por que {ha} <(d|e)in(d|e)o> {meses} que por parte de vuestra
+111v.23 magestad fue {dada†} {una} {escritura} {a} su {embaxador}
+111v.24 a la qual {ellos†} no {havian} {querido} respon-
+111v.25 {responder} {y} que no se {debian†} de {escusar} con {las}
+111v.26 <(m|r)o(a|s|c)i(f|s)h(d|e)aciones> que dizen que el cardenal <dih·p=>
+111v.27 que {querer} {hazer} pues {les†} {havia} yo <na·do> carta de vuestra
+111v.28 magestad en la qual me {escrevia} que hoviendo se que-
+111v.29 [querido] {interponer} el {dicho} cardenal {a} instan-
+111v.30 {instancia†} de sus {embaxadores} en la {negociacion†} {y}
+## f. 112r
+112r.01 hoviendo {se†} <na·[..]uc> la {escritura} que por parte
+112r.02 de vuestra magestad fue {dada} <(a|s|c)> <[..]o·daron> que se {esperase†}
+112r.03 respuesta de los de esta {republica} la qual {ellos†} <rub> {havian}
+112r.04 dado que en esto no {havia} medio si no que el-
+112r.05 {ellos†} se {havian} de <(r|y)eso(r|y)va(r|y)> {y} no {pensar†}
+112r.06 con <vib·n·es> <en(s|t)(r|y)e(s|t)ana(r|y)> a vuestra magestad hazien-
+112r.07 {haziendo} <(s|t)a> {gastar} <tene·d(r|y)veta·mente> en el {exercito} que {tenia}
+112r.08 en <pob> que en {declararse†} contra francia que {ellos†} de-
+112r.09 <de[..]an> {y} la {obligacion†} {y} {promesa†} que {querian}
+112r.10 {hazer} de no {ayudar} a francia {era} bueno <xug> hi-
+112r.11 {hiziesen†} {ahora} antes de <teg> mas {y} que despues de concorda-
+112r.12 concordados sus <ned·s> con vuestra magestad {podrian†} mas se-
+112r.13 {seguramente†} {declararse†} contra francia {y} {finalmente†}
+112r.14 {dixe†} al dicho {embaxador} que {era} {verdad†} que al se-
+112r.15 <se(r|y)vi(d|e)ho> de vuestra magestad <cvn(p|n)(s|t)a> {tener†} a los
+112r.16 de esta {republica} de su parte {pero} que si {ellos†}
+112r.17 se {ponian} en la {desesperacion†} que
+112r.18 dezia que se {seria} {peor} para {ellos†} que para <nad>
+112r.19 que la voluntad de vuestra magestad de {abracar†} los vini-
+112r.20 {viniendo†} a lo que debian {era} <hani(f|s)hesta>
+112r.21 {y} assi {mismo†} sus {malas} <nol·s> {y} <vib·es> {dellos} que
+112r.22 <vimes·n> {realmente†} a la {negociacion†} {y} <feg> con vuestra magestad {y}
+112r.23 <dih·e·t·en> en su voluntad <de(s|t)e(r|y)(r|y)hinada> a la es-
+112r.24 {escritura} por parte de vuestra magestad {dada} <(a|s|c)> {y} que hiz-
+112r.25 <hizhe(s|t)en> luego la {obligacion†} {y} {promesa} de no
+112r.26 {ayudar} a francia {y} que de esta manera <nag·ian> {tener†}
+112r.27 {deseo†} de paz {y} concierto con vuestra magestad {y} no pen-
+112r.28 <(p|n)enta·t·en> que <hovieta> lugar a mas <vib·es> {quedamos†}
+112r.29 el dicho {embaxador} e yo que {pensariamos†} sobre
+## f. 112v
+112v.01 todo lo que se debia de {hazer} {y} {hablariamos} otra
+112v.02 vez para <(a|s|c)(d|e)o(r|y)da(r|y)b·o> si {algo†} acorda-
+112v.03 {acordaremos†} mas adelante {sera} vuestra magestad havisado dello <pa(r|y)e(d|e)ip=>
+112v.04 me {pero} de {hablar} al dicho {embaxador} en la <tim> sobredicha
+112v.05 asi por {dezir} {las} <huc·es> de vuestra magestad como por que
+112v.06 <fec> <cre(h)e·(r|y)·do> de {les†} {hara} {saber} {dixome†} mas el
+112v.07 dicho {embaxador} que <(s|t)a> {havian} dicho los de esta {republica} te-
+112v.08 {tenian} con de muy buenos {letrados†} que {ellos†}
+112v.09 no son obligados al <sag·do> de <(s|t)on(a|s|c)(r|y)[..]>
+112v.10 <(s|t)ho> me {dixo†} que hablando <(s|t)a> {dixeron†} que <e(r|y)n[..]>
+112v.11 {fuera} de la {obligacion†} que {tenian} con francia por la
+112v.12 {capitulacion†} que entre {ellos†} {havia} esto me {ha} pla-
+112v.13 {plazido†} mucho {a} lo que de {este} {embaxador} pude con-
+112v.14 {conprender} los de esta {republica} estan muy andvstie-
+112v.15 <(a|s|c)ndvs(s|t)iedos> {y} con mucho {miedo†} en <espe(d|e)ia(s|t)> {viendo†}
+112v.16 la gente del {exercito} de vuestra magestad {tan} <(d|e)e(r|y)(r|y)v(a|s|c)> de {sus}
+112v.17 {tieras} «plegueadios» que los {haga†} esto {resolver†}
+112v.18 como {deseamos†} pues a {ellos†} <(d|e)vn(p|n)(s|t)a> mas que a <nad>
+112v.19 ya que por <(r|y)oi(r|y)(s|t)hx[..]> no lo {han} {echo} <(p|n)> el dicho embaxa-
+112v.20 {embaxador} <(s|t)iena> cartas de <a(r|y)idos> {suyos} {y} por {ellas}
+112v.21 es havisado que los {escoceses†} {juntaron} muy <sud>
+112v.22 <nog> de gente para {entrar} en Inglaterra {pero} que con la {buena}
+112v.23 <puisio??> {y} {manera} del governador de {aquellas} {fronterras} que esta
+112v.24 por el <se(r|y)eni(s|t)iho> Rey·de·Inglaterra se {havian} {buelto†} con
+112v.25 {algun} <da·ne(r|y)o> suyo mas <led> que de los <ind(s|t)ese(s|t)>
+112v.26 {y} que {havian} dado los {escoceses†} <(s|t)os(s|t)ades>
+112v.27 {y} {havian} de {yr} luego en Inglaterra {embaxadores} de es-
+112v.28 {Escocia†} para {asentar} {y} {concordar} paz de todo esto te-
+112v.29 {terna} vuestra magestad de Inglaterra de su {embaxador} mas cierto haviso {y} <[dcb]?·(a|s|c)>
+112v.30 que la {fama†} {puesta} por franceses fue <(f|s)a(s|t)t(a|s|c)> «teniendo» «escrito»
+## f. 113r
+113r.01 «hastaqui» el {embaxador} de <ec> fue {ayer} con los de esta {republica}
+113r.02 sin {haver} me lo {echo} {saber} despues {vino†} a mi {y} dixo-
+113r.03 {dixome†} {havia} {ydo} a <dez·a?·(r|y)> a estos que {ellos†} <a·a?·(r|y)on·n>
+113r.04 <de·s·con·(s|t)·en·(s|t)·a·mente?> de <ag> respuesta que {havian} hovido
+113r.05 en Inglaterra que {le†} <hizhe(s|t)en> {saber} de que {tenian}
+113r.06 mas <de·s·con·(s|t)·en·(s|t)·(a|s|c)·mente?> {y} si {havia} <na·do> al rey {y} al
+113r.07 cardenal su {embaxador} la <(d|e)omi(s|t)ion> {tan} {larga†}
+113r.08 como {ellos†} lo dezian {haver} la dado {y} que {queria}
+113r.09 {saber†} esto por {procurar†} lo que en el {fuese†} el
+113r.10 {remedio} esto {dize} {haver} {echo} por {sacar†} los mas <(r|y)·val·(r|y)>
+113r.11 mas su <red·s·o·z·e> lo «demostrar» (s|t)es(r|y)oenivo(r|y)en-
+113r.12 <(s|t)es(r|y)oenivo(r|y)en(d|e)i(a|s|c)> dize que lo que tenian por malo es <nog·s> {palablas} <(r|y)o(s|t)(s|t)(r|y)a·ioh(a|s|c)s>
+113r.13 que dellos {havia} dicho el cardenal juntamente con {dezir} {y}
+113r.14 no {queria} <val·(r|y)> en la paz si no que <fag·t·en> en
+113r.15 <tab> con vuestra magestad que {ellos†} {tenian} <cre(h)e·(r|y)·do> que la
+113r.16 cosa se {havia} de {concordar} {y} {hazer} {y} en Inglaterra adonde
+113r.17 dizen {havian} enbiado <(a|s|c)p=mi(s|t)ion> {y} {poder†} (s|t)an-
+113r.18 <(s|t)an·ya·n(s|t)e> que sin {consultar} mas con {ellos†} {podian†}
+113r.19 {asentar†} el concierto con vuestra magestad en el qual {prometian}
+113r.20 en {ningun†} tiempo {ayudar} a franceses ni en Italia ni
+113r.21 {fuera} della {y} que el estado de <pul> <esto(r|y)oie(s|t)a·(a|s|c)>
+113r.22 <vug·s·si(d|e)ion> de vuestra magestad como {ahora} esta {y}
+113r.23 allende de esto {darian} dinero a vuestra magestad no <(s|t)a> dixer-
+113r.24 {dixeron†} la <(r|y)v(a|s|c)n(s|t)idad> ni si {era} cento
+113r.25 <p=> de {contado} o lo uno {y} lo otro {y} que despues de {haver}
+113r.26 el cardenal <vug·do> todo no {havia} {querido} <val·(r|y)> en el-
+113r.27 {ello†} mas que los {requeria} a {declararse†} luego contra
+113r.28 francia {y} que en {el} {asiento} de la paz estovie-
+113r.29 <esto(r|y)oie(s|t)en> a la <(a|s|c)is(d|e)(r|y)e(d|e)ion> {y} voluntad de vuestra magestad esto {les†}
+113r.30 parecia {a} {ellos†} muy {duro†} {y} {dizen} que en <nof> manera quieren
+## f. 113v
+113v.01 que <(a|s|c)a(r|y)so·lo·(s|t)> ni se <dec(s|t)a(r|y)bran> contra francia que pri-
+113v.02 {primero} no {tengan†} <zap·da·(s|t)> sus cosas con vuestra
+113v.03 magestad <(p|n)(r|y)edvn(s|t)o(s|t)es> el {embaxador} de Inglaterra se-
+113v.04 {segun†} dize si {havian} dado a <gan> {embaxador} que {cabe†} vuestra magestad
+113v.05 esta el {mismo†} <po·de·p?·(r|y)> <(d|e)o(m|r)i(s|t)hon> que al
+113v.06 que {tienen} en Inglaterra <dih·e·(r|y)·p?·on> que no si no que <(s|t)a>
+113v.07 {havian} {cometido†} que consultando de Inglaterra con vuestra magestad
+113v.08 que en {tal†} {caso†} si <(r|y)·feb> mas se <(a|s|c)ve(r|y)·en> que <(a|s|c)vda·n>
+113v.09 no sabiendo vuestra magestad <(r|y)v> voluntad {y} la <(d|e)o[..]i(s|t)> <cug>
+113v.10 que {dieron†} en Inglaterra que por {ellos†} se entre la paz di-
+113v.11 {dixeron†} mas al dicho {embaxador} que {eran} {desdichados}
+113v.12 {y} que <naf> cosa {podian†} {hazer} que no {les†} {fuese†} to-
+113v.13 {tomada} {a} mal {fin} que {hizieron†} la armada contra
+113v.14 el turco {y} los de vuestra magestad {tenian} <(p|n)en(s|t)a·mente?> {era}
+113v.15 contra el {y} que {ahora} {estando} {aposentada}
+113v.16 la gente de vuestra magestad {tan} <rag> de {sus} {lugares} <el(r|y)p=(s|t)>
+113v.17 son {forcados†} de {hazer} gente para la defenti-
+113v.18 {defension†} dellos {y} que {sonaria} otramente {y} se {diria} <(a|s|c)>
+113v.19 otros {fines} es yo {pienso†} que la publico que el cardenal
+113v.20 {les†} {ha} {echo} es {buena} por que con {apretarlos†} a que se
+113v.21 {declaren†} contra francia luego antes de <zap·(r|y)> la paz po-
+113v.22 {podria†} {ser} causa de {hazerles†} mas <led> {venir} al p-
+113v.23 {punto} de la paz {y} a lo que {sobre} {ella} de deter-
+113v.24 {determinaran†} de {hazer} pues como {tengo†} dicho nin-
+113v.25 {ningunna†} cosa {hazen} por <(r|y)oi(r|y)(s|t)hx> tambien <iv·Ko·d·p=>
+113v.26 que la <p(r|y)o(p|n)p=si(d|e)ion> que su {embaxador} {a} {echo}
+113v.27 en Inglaterra deve de {ser} <(m|r)adra(r|y)> no qual deve por que si
+113v.28 lo {fuera} no {respondiera†} el cardenal {tan} aspe-
+113v.29 {aspero} como {ha} {echo} {dixe†} al {embaxador} de Inglaterra que estos
+## f. 114r
+114r.01 <de·(f|s)v(r|y)an> <de·(a|s|c)ec(s|t)aoa(r|y)(r|y)·se> contra francia con {escusa}
+114r.02 que no quieren que <(a|s|c)a(r|y)so·lo·(s|t)(r|y)> que quieren {primero†}
+114r.03 <zap·(r|y)> la paz con vuestra [magestad] {y} esta <vob·n> la {y} en {este} me-
+114r.04 {medio†} {procuran†} <pc> que pueden la {buelta} de franceses
+114r.05 en Italia {y} <a(m|r)os(s|t)(r|y)·cf·cf?> un capitulo que me escrive don Io-
+114r.06 {Ioan†} de <him> en carta de <ca> del <lud> en la qual dize por alla
+114r.07 se {dezia} que esta {senoria} {era} <sud> so(s|t)i(d|e)h(s|t)a-
+114r.08 <so(s|t)i(d|e)h(s|t)ado(r|y)(a|s|c)> de la venida de franceses {a} Italia {y} <dih·e·(s|t)a> que
+114r.09 <[..]·el·ib·n(s|t)ao·[..]·n> para <[..](s|t)e> <bef> {tener†} a vuestra magestad
+114r.10 en <(p|n)(s|t)a(s|t)i(d|e)v(s|t)> sin <(r|y)eso(s|t)v(d|e)ion> {y} con <feb> <seb>
+114r.11 como {tenia} sin {hazer} {fruto} que estan muy
+114r.12 <en·d·a·n·e·(r|y)·a·dos> {y} que a la {fin} {ellos†} lo ve-
+114r.13 {verian†} {y} que todas estas <sin(r|y)eso(s|t)v(d|e)iones> {y} <vib·es>
+114r.14 se {serian} en su <da·n(r|y)o> <(r|y)(p|n)e(r|y)(a|s|c)i(d|e)hon> p-
+114r.15 <p·a(r|y)(r|y)(d|e)io> me el dicho {embaxador} {debia†} {bolver†} a
+114r.16 los de esta {republica} {y} como de suyo <con·Ko·e> lo de
+114r.17 <zoh> sin <nag> de {haver} lo {platicado†} comi-
+114r.18 <(d|e)o(m|r)i·d·p=> que {les†} <dih·e·t·a> {havia} {pensado†} que pues el-
+114r.19 {ellos†} <(s|t)a> {havian} dicho se {tenian} por {libres†} de la
+114r.20 <a(s|t)ian(d|e)(a|s|c)> {y} {capitulacion†} {tenian} con francia {era}
+114r.21 bien que <hizhe(s|t)en> {saber} de {palabla} a vuestra magestad {y} al
+114r.22 <se(r|y)eni(s|t)iho> Rey·de·Inglaterra o por {nosotros} {o†} por {sus}
+114r.23 {embaxadores} esto {y} que en caso que franceses vinie-
+114r.24 <(r|y)oinie(s|t)en> a Italia {ellos†} no son para {les†} {ayudar} abi-
+114r.25 {abierta} ni <o(d|e)v(s|t)(s|t)amente> {y} que esto <zil·(r|y)ia> para qui-
+114r.26 <(r|y)vi(s|t)a(r|y)> la sospecha que {tenemos†} que {procuren†} la veni-
+114r.27 venida de franceses como somos <haui(r|y)ados> {y} juntamente con esto
+114r.28 que tambien se deven de <(r|y)eso(r|y)va(r|y)> <b(r|y)ebi(s|t)hh(a|s|c)·mente>
+114r.29 {y} {venir} a lo que {acuerdan†} de {hazer} con vuestra
+## f. 114v
+114v.01 magestad que no {piensen†} {hay} lugar de mas <vib·es> como as-
+114v.02 {asta} aqui {y} di a <val·(r|y)> al <v> {embaxador} que el senor infante
+114v.03 me <so(s|t)i(d|e)h(s|t)aba> <(d|e)ac·e?> {dia} mendando me <a(d|e)(a|s|c)·bate>
+114v.04 de <(r|y)eso(s|t)va(r|y)·me> con estos por que no vini-
+114v.05 {viniendo†} a lo que deven su a por su parte {queria} ron-
+114v.06 {ronper} <(s|t)es> la guerra {y} lo <(m|r)i(s|t)ho> {dixe†} me {escrevian} el
+114v.07 <ved> don ioan {Manuel} el Visorey·de·Napoles {y} <(p|n)(r|y)o(s|t)(p|n)e(r|y)o>
+114v.08 {parecio†} al dicho {embaxador} bien mi {recuerdo†} {y} me
+114v.09 {dixo†} <(r|y)(r|y)ia> esta <(m|r)an(r|y)a> [..] a los de esta <(r|y)[..]·publico>
+114v.10 hablando {les†} como de {suyo} {y} no como {embaxador} ni que
+114v.11 {haya} <(p|n)(s|t)a(s|t)i(d|e)ado> {nada} <(d|e)o(m|r)idor> assi dize que fue
+114v.12 {y} lo hizo {y} {respondieron†} <(s|t)a> que {ellos†}
+114v.13 {estavan†} en su <po> para {ayudar} o no a franceses pe-
+114v.14 {pero} que si lo {prometian} a vuestra magestad {y} al Rey·de·Inglaterra que
+114v.15 {podria†} {ser} con esto no {vernia†} vuestra magestad a la
+114v.16 paz con {ellos†} assi <(f|s)a(d|e)ie(r|y)mente> ni con {tales†} condi-
+114v.17 <con(a|s|c)i(d|e)hones> por donde <(s|t)a> {dixeron†} no po-
+114v.18 {podian†} {dezir} {y} ni <mib·(r|y)> <fu> si no juntamente con la paz {y}
+114v.19 {negaron†} con {muchos} <ri·s> que no {era} verdad que pro-
+114v.20 <(p|n)(r|y)o(d|e)v(r|y)a(s|t)en> la venida de franceses en Italia al re-
+114v.21 <(r|y)eso(s|t)va(r|y)se> a lo {postrero} que <a(d|e)o(r|y)da(r|y)oan>
+114v.22 de {hazer} en la con vuestra magestad {dixeron†} esperar-
+114v.23 {esperarian} {primero} la respuesta que el Rey·de·Inglaterra {haria} a el
+114v.24 {y} vuestra magestad a mi {y} no dize {passe} otra cosa con {ellos†} vuestra
+114v.25 magestad con los {havisos} que {terna} de Inglaterra {vera} {mesor} en
+114v.26 lo que <hien·(s|t)en> o dizen <ver·da·x·x·(r|y)> me {mendara}
+114v.27 {escrevir} lo que su <se(r|y)vi(d|e)ho> <fue·e(r|y)a> {sera}
+114v.28 con la {presente} {treslado} de {una} carta que el
+114v.29 Rey·de·Francia escrevio a {este} su {embaxador} despues {tienen}
+114v.30 los de esta {republica} cartas de {xxiv} del <lud> de su {embaxador}
+## f. 115r
+115r.01 de <pv(r|y)si> donde {estava†} el Rey·de·Francia a lo que entien-
+115r.02 {entiendo} no {tienen} haviso alguno {este} {embaxador}
+115r.03 de Inglaterra es muy {amigo†} del <vod> {y} dize que el dicho duque esta
+115r.04 {determinado†} de {dexar†} a franceses {y} es conten-
+115r.05 {contento} {dar} <en·s·a> vuestra magestad solo se esta <(d|e)an(s|t)i(a|s|c)a·x·x>
+115r.06 {y} que esta la {negociacion†} en {manos} del Visorey·de·Napoles el qual
+115r.07 habra {escrito} a vuestra magestad mas lo cierto «en» «venecia»

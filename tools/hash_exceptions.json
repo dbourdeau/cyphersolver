@@ -2,6 +2,110 @@
  "note": "Files whose SHA-256 in a hash manifest no longer matches, checked 9 Dec 2026, each with the reason. A manifest is a record of what was frozen: it is not rewritten to fit a later file, and a later deliberate edit is not undone. tools/frozen_attributes.py --verify skips these and fails on any other mismatch.",
  "exceptions": [
   {
+   "manifest": "targets/boreel1672/SHA256SUMS.txt",
+   "file": "targets/boreel1672/profile.json",
+   "sha256": "ca9d027374cdce62ffedfe6acf6706c093311c1e7820481846e977d47b921baa",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks added by the maintainers after PR #3632 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/vind1647/SHA256SUMS",
+   "file": "targets/vind1647/profile.json",
+   "sha256": "9c598b6e9966db2974ba48c6257c0ea8d345c148ee1665bb857ae1a8f69e77c7",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "docs/_validate.py run again by the maintainers after PR #3638 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/filonardi1637/dudout/v4/MANIFEST-PREREG.sha256",
+   "file": "targets/filonardi1637/dudout/v4/tools/al.py",
+   "sha256": "3afdde59fe644d52935a44765c04f088ebf33e83e1f753069bbe78b9edc899bc",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "line 4, a folder on the contributor's computer, made relative after the run and before PR #3656; the tools give the same files again (dudout/v4/README.md)"
+  },
+  {
+   "manifest": "targets/diaz1901/SHA256SUMS",
+   "file": "targets/diaz1901/NOTES.md",
+   "sha256": "5b69ac0c4deb7c71fe2449eeb4cdc589b0f8048535da71767f3f8b75521c8284",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3227 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/diaz1901/SHA256SUMS",
+   "file": "targets/diaz1901/profile.json",
+   "sha256": "e7b8b016a26481af05857a7b193d9a5a250d09934cb1d019cb36849c1a271d84",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3227 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/barragan1920/SHA256SUMS",
+   "file": "targets/barragan1920/NOTES.md",
+   "sha256": "30419ab907f66cffd795e0f6b582beb05973c27e4801495c9101e497939483a1",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3209 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/barragan1920/SHA256SUMS",
+   "file": "targets/barragan1920/profile.json",
+   "sha256": "a1c946007502af4bb5d318d8f5de1092860c37fe00292ca05a89f0d3d4979fd0",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3209 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/aguilar1915/SHA256SUMS",
+   "file": "targets/aguilar1915/NOTES.md",
+   "sha256": "8dc88fc9a8c278d17442b843132fdedbdd3228da16446fd5ddd168e4525e89f6",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3208 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/aguilar1915/SHA256SUMS",
+   "file": "targets/aguilar1915/profile.json",
+   "sha256": "4ba2bb3125c330ce00eeb95d055789c6f86e8add36417e226c357ff242d03433",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3208 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/enriquez1879/SHA256SUMS",
+   "file": "targets/enriquez1879/NOTES.md",
+   "sha256": "173c240f0929d6a7857a8c6051f6127a47c46a8a4d123ead922c5767b5c743e7",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3207 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/enriquez1879/SHA256SUMS",
+   "file": "targets/enriquez1879/profile.json",
+   "sha256": "786f6412c6a37b0409011e7eb30a57588af6aa9c6480ef5af4ae062e48a922b4",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3207 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/noriega1908/SHA256SUMS",
+   "file": "targets/noriega1908/NOTES.md",
+   "sha256": "d4278bfb614c8846bc60ce0620fa8c9159e7618f0a23fc2f3d941f7d6bb60443",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3204 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/noriega1908/SHA256SUMS",
+   "file": "targets/noriega1908/profile.json",
+   "sha256": "9b986b8340e07eb05376e7dc15a095c243eeb71b387398a7eb3e2bd2ff60051f",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3204 was hashed; the contributed version is in the PR head"
+  },
+  {
    "manifest": "targets/abel1797/frozen/PROTOCOLE.sha256",
    "file": "targets/abel1797/frozen/PROTOCOLE.md",
    "sha256": "ad9255426edd2bec19e3c0b7fbdc83ada456d5371bc2024862c46022242e9484",
@@ -356,10 +460,10 @@
   {
    "manifest": "targets/vind1647/SHA256SUMS",
    "file": "targets/vind1647/profile.json",
-   "sha256": "548db52863e5c61952ca483a4910bc23aa759028b2f03dc231bcb425cdc04675",
-   "kind": "edited-after",
-   "matches_commit": "1e2819fb03",
-   "reason": "snapshot of a living file: the recorded hash matches the file at 1e2819fb03 (2026-11-27); edited 2 time(s) since"
+   "sha256": "264cb8b68d8ef3e1ca3cba885ee7bf2598b0257625136fdd0b2206ee89e6a165",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "statistical validation added by the maintainers after hashing (23 Dec 2026)"
   },
   {
    "manifest": "targets/wackerbarth1717/frozen/PROTOCOLE.sha256",
@@ -768,6 +872,902 @@
    "kind": "filed-elsewhere",
    "matches_commit": null,
    "reason": "moved unchanged (git mv) to targets/cervantes1885/texts/DLI.2.333.1.txt, which matches the recorded hash, in the one key, one entry split of 21 Dec 2026 (round-20 review, owner's decision): Cervantes's two-digit telegram DLI.2.333.1 moved to targets/cervantes1885 and DLI.4.649.1 (1886 table) taken off the documents and Full texts."
+  },
+  {
+   "manifest": "targets/bavariatelegraph1863/verification/1866/PREREG-2.sha256",
+   "file": "targets/bavariatelegraph1863/verification/1866/PREREG-2-ADDENDUM.md",
+   "sha256": "db0daa738efd244a21132a2fb48ed1c28d5fd6c2ef320d5a80c055bfb9d28580",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "one line added after the table was frozen and before the measurement (two pieces dropped for want of a clear text); the file matches GEL-test2.sha256 in the same folder"
+  },
+  {
+   "manifest": "targets/bavariatelegraph1863/verification/1866/GEL-test1.sha256",
+   "file": "targets/bavariatelegraph1863/verification/1866/test1.py",
+   "sha256": "8e0e218e9296b77b5ab1ea2e61ffc6a464ba2424f83d09756c54098a6a199c94",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "one import line added after the first freeze and before the run; the second hash of the file in the same manifest matches"
+  },
+  {
+   "manifest": "targets/caracena1664/verification/FREEZE1.sha256",
+   "file": "targets/caracena1664/verification/seed.tsv",
+   "sha256": "274cc54530f41e48e2e0cd7d1edf8d59d4db81b4f97f472da565b296bd088039",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "whitespace only, declared by the contributor"
+  },
+  {
+   "manifest": "targets/gobernacion1873dec10/SHA256SUMS",
+   "file": "targets/gobernacion1873dec10/NOTES.md",
+   "sha256": "65e95b2f974ada8115f384ea881b5da3672bbff3f08b754ed99114a5ba7121b5",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and a corrected count added by the maintainers after PR #3260 was hashed"
+  },
+  {
+   "manifest": "targets/gobernacion1873dec10/SHA256SUMS",
+   "file": "targets/gobernacion1873dec10/profile.json",
+   "sha256": "88e27c4438e25f7ac7b95c3822c5f7f0e3c36203a339352a8cc4ee1afc52ed75",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and a corrected count added by the maintainers after PR #3260 was hashed"
+  },
+  {
+   "manifest": "targets/ibarra1922/SHA256SUMS",
+   "file": "targets/ibarra1922/NOTES.md",
+   "sha256": "20eb1642484c3e32c2e306a6b4dcb28e017387a1f67a324a89a605e00fd113b1",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data added by the maintainers after PR #3239 was hashed"
+  },
+  {
+   "manifest": "targets/ibarra1922/SHA256SUMS",
+   "file": "targets/ibarra1922/profile.json",
+   "sha256": "550666dae19253c969fd5afdbf5f76a464dc9560d0d7b0fb7d77151f74deafce",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data added by the maintainers after PR #3239 was hashed"
+  },
+  {
+   "manifest": "targets/leon1922/SHA256SUMS",
+   "file": "targets/leon1922/NOTES.md",
+   "sha256": "cd32bfe56c2e290cbd7113be5f09d11811c48d4245e448c5c7df9e5882c43abb",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and class added by the maintainers after PR #3276 was hashed"
+  },
+  {
+   "manifest": "targets/leon1922/SHA256SUMS",
+   "file": "targets/leon1922/profile.json",
+   "sha256": "fecf74f2f609e883d8fb695ebf3c8eb8701fff62db3f3d2dcfa334324196e7f6",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and class added by the maintainers after PR #3276 was hashed"
+  },
+  {
+   "manifest": "targets/ronquillo1646/verification/FREEZE2.sha256",
+   "file": "targets/ronquillo1646/verification/measure.py",
+   "sha256": "b74796384f6fbdc8e2d495e565c4a4bc5c345b7b9b87d49debb8b8171f1c5ce7",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "paths changed for the repository after the run; declared by the contributor"
+  },
+  {
+   "manifest": "targets/ronquillo1646/verification/FREEZE2.sha256",
+   "file": "targets/ronquillo1646/verification/align.py",
+   "sha256": "de1e2509f2e29a3b1413c9a96e6d3ffcca764cf362123b027176474159238bb6",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "paths changed for the repository after the run; declared by the contributor"
+  },
+  {
+   "manifest": "targets/spens1626/verification/order_test_2212/FREEZE.sha256",
+   "file": "targets/spens1626/verification/order_test_2212/mask.py",
+   "sha256": "c3fa976396efbe470598eb0c3213be06620b19e0e5aee730f8f90a66ece89c94",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "edited after the freeze (apparently only the path to reading.md); the frozen version was not kept. The committed script gives the frozen label list; see NOTES.md"
+  },
+  {
+   "manifest": "targets/duhart1926/SHA256SUMS",
+   "file": "targets/duhart1926/profile.json",
+   "sha256": "4c7665c1c7f21a75a52770ef6694475bc711751f407f31bc39f1f247f5c57f8d",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data added by the maintainers after PR #3299 was hashed"
+  },
+  {
+   "manifest": "targets/mariscal1922/SHA256SUMS",
+   "file": "targets/mariscal1922/profile.json",
+   "sha256": "4811e72cfb40211e8fcb3728e053eac089835429dcceab2f9f160da727f2ee7b",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data added by the maintainers after PR #3299 was hashed"
+  },
+  {
+   "manifest": "targets/perez1923/SHA256SUMS",
+   "file": "targets/perez1923/profile.json",
+   "sha256": "a67d86a397221f307f2868df66eb733ef18ca8893b71cd8693746b23e37ebd8f",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data added by the maintainers after PR #3299 was hashed"
+  },
+  {
+   "manifest": "targets/servin1923/SHA256SUMS",
+   "file": "targets/servin1923/profile.json",
+   "sha256": "ab6266f75af37d5d7c70da2add77a3ff8f8f6bef2379c9bdd89f25fcb155413b",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data added by the maintainers after PR #3407 was hashed"
+  },
+  {
+   "manifest": "targets/duhart1926/SHA256SUMS",
+   "file": "targets/duhart1926/NOTES.md",
+   "sha256": "52ab7be43a744bf9d7818ba0c52c77796ae4d1c214329eef7910e14ce5d5c2cd",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and corrections added by the maintainers after PR #3299 was hashed"
+  },
+  {
+   "manifest": "targets/mariscal1922/SHA256SUMS",
+   "file": "targets/mariscal1922/NOTES.md",
+   "sha256": "0c5260738d0aba7fe86cf550c35ce5dbccb3291a5985c73ebcaa64b61b83083c",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and corrections added by the maintainers after PR #3299 was hashed"
+  },
+  {
+   "manifest": "targets/perez1923/SHA256SUMS",
+   "file": "targets/perez1923/NOTES.md",
+   "sha256": "3999d50abd4786ac60736bc65d619810faeefafc03ea1a77367d0e6e74fc8848",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and corrections added by the maintainers after PR #3299 was hashed"
+  },
+  {
+   "manifest": "targets/servin1923/SHA256SUMS",
+   "file": "targets/servin1923/NOTES.md",
+   "sha256": "7a12725810c29a56f555afc656a47d6499dfe14d90b3133239a54cfb5435f2e6",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and corrections added by the maintainers after PR #3407 was hashed"
+  },
+  {
+   "manifest": "targets/trevino1879/SHA256SUMS",
+   "file": "targets/trevino1879/NOTES.md",
+   "sha256": "dc28ba614d44307901404602bcc301213741a0d52ddf7e37e211a588f0041573",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "credit for an independent second reading (issue #3264) added by the maintainers after hashing"
+  },
+  {
+   "manifest": "targets/trevino1879/SHA256SUMS",
+   "file": "targets/trevino1879/profile.json",
+   "sha256": "8b9916e4269e9460e61a4385a67c1a5675f62e05d1daca71934887d33566dbcd",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "credit for an independent second reading (issue #3264) added by the maintainers after hashing"
+  },
+  {
+   "manifest": "targets/ralamb1657code2/FROZEN.sha256",
+   "file": "targets/ralamb1657code2/scripts/fit_key.py",
+   "sha256": "cfd058016f09023ab1721fe62437f8ccd0ec77c10c93dfccbca638f8ce99cf1a",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "one line changed by the contributor after hashing (a control stopped with an error), declared in NOTES.md; the script still writes the frozen key byte for byte (review of PR #3525)"
+  },
+  {
+   "manifest": "targets/schleswigholstein1939/SHA256SUMS.txt",
+   "file": "targets/schleswigholstein1939/NOTES.md",
+   "sha256": "9af8a33de195bd1255b6bda7b1d0b6e1ff3b38d6d4a9e35d4128c76acfa74707",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "edited by the maintainers after PR #3571 was hashed (status, period decryptions and word count); the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/schleswigholstein1939/SHA256SUMS.txt",
+   "file": "targets/schleswigholstein1939/profile.json",
+   "sha256": "d3d8468f796467a81fb20b06ea0da89df2636ab43bf01b553c8ba74dc939967f",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "edited by the maintainers after PR #3571 was hashed (reading_review, word count and summary); the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/schleswigholstein1939/SHA256SUMS.txt",
+   "file": "targets/schleswigholstein1939/replay.py",
+   "sha256": "a98cb89d56aa86ac41aca2f61336f3c90092af7a1d81144a996e30714799dc5f",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "edited by the maintainers after PR #3571 was hashed (reads key and texts from the files instead of constants; same result); the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/schleswigholstein1939/SHA256SUMS.txt",
+   "file": "targets/schleswigholstein1939/translation.md",
+   "sha256": "0af90d0add4e4acffef054e7d5cd938adb6e1cba45cf6fb43d18280e479c1c1f",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "edited by the maintainers after PR #3571 was hashed (the reading of Stapellauf as the birth marked as probable); the contributed version is in the PR head"
+  },
+  {
+   "manifest": "research/dudout_dorffler1773/SHA256SUMS",
+   "file": "research/dudout_dorffler1773/c04/PREREG-C04.md",
+   "sha256": "8c60fb3cb893ec349038ed271db669a1fd2264813554c2f6d24aa88325dc7260",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "research/dudout_tkua_copenhagen_2026-12/SHA256SUMS",
+   "file": "research/dudout_tkua_copenhagen_2026-12/ahlefeldt1699/transcription/BRIEF-A-nombres.md",
+   "sha256": "502d83e3bf4b4ca60ef1cc0eb840378873132275dee04d8021810c640186d7ff",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "research/dudout_tkua_copenhagen_2026-12/SHA256SUMS",
+   "file": "research/dudout_tkua_copenhagen_2026-12/ahlefeldt1699/transcription/BRIEF-B-gloses.md",
+   "sha256": "be251859c4d92eb65f00ecdaad88f5dd98d4a3fd631aa145988845e47d795e1f",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "research/dudout_tkua_copenhagen_2026-12/SHA256SUMS",
+   "file": "research/dudout_tkua_copenhagen_2026-12/stoecken1700/measure/calib2.log",
+   "sha256": "dd0829fc8be924b352aa2eda0d8096672693cc237edf3dee6be49f5ec1f9ec86",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "research/dudout_tkua_haye_2026-12/SHA256SUMS",
+   "file": "research/dudout_tkua_haye_2026-12/haye1704-1705/tools/BRIEF-GLOSES.md",
+   "sha256": "f7d0cbe94346b90dff6b3713c827f204769f85b88eeea9e1a2b2dffdc4648e94",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "research/dudout_tkua_haye_2026-12/SHA256SUMS",
+   "file": "research/dudout_tkua_haye_2026-12/haye1704-1705/tools/BRIEF-NOMBRES.md",
+   "sha256": "df78c7981c714ac3844783a6c8730ddfa8de06cd0db901704cca42c82d485003",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/acciaiuoli1513sep/dudout/holdout-1912/SHA256SUMS",
+   "file": "targets/acciaiuoli1513sep/dudout/holdout-1912/measure1-2vL01-05/GEL-AVANT-MESURE.sha256",
+   "sha256": "9fdf5c300ecf9a8a7b31a60996bfa13107e5b8ee6dbeb0605b77383caae0f0fa",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/acciaiuoli1513sep/dudout/holdout-1912/SHA256SUMS",
+   "file": "targets/acciaiuoli1513sep/dudout/holdout-1912/measure1-2vL01-05/GEL-LEXIQUE-DELTA.sha256",
+   "sha256": "de69dcfcd2f294531468c364db7eab9c1a1f040e7924c211dd326b0eb76b64db",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/acciaiuoli1513sep/dudout/holdout-1912/SHA256SUMS",
+   "file": "targets/acciaiuoli1513sep/dudout/holdout-1912/measure1-2vL01-05/H-2v_L01-05.sha256",
+   "sha256": "1feb71e7f2c1a3e6d49e7b79f8e4082df98aa0c08c0aa3c10bc5006831ede552",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/acciaiuoli1513sep/dudout/holdout-1912/SHA256SUMS",
+   "file": "targets/acciaiuoli1513sep/dudout/holdout-1912/measure2-fable-lines/GEL-F1912.sha256",
+   "sha256": "6e647017f1bd062701a9fe63b431428fffd8db2ed5d21735e5a1f26bf9d1a041",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/acciaiuoli1513sep/dudout/holdout-1912/SHA256SUMS",
+   "file": "targets/acciaiuoli1513sep/dudout/holdout-1912/protocol/AVENANT-A1.sha256",
+   "sha256": "74f0a27a8544da6ebf116164021b7784880169d6b73dde7f2f20fa2736e505e2",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/acciaiuoli1513sep/dudout/holdout-1912/SHA256SUMS",
+   "file": "targets/acciaiuoli1513sep/dudout/holdout-1912/protocol/AVENANT-A2.sha256",
+   "sha256": "b4dad2391a1edaf20ff26e17f69f931cb36184fca6410b1dcb4fdd96d88dde44",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/acciaiuoli1513sep/dudout/holdout-1912/SHA256SUMS",
+   "file": "targets/acciaiuoli1513sep/dudout/holdout-1912/protocol/PREREG-GC2979.sha256",
+   "sha256": "ac2f94b59a743cafb782f576d5dd1f0a0cf8e18d584acef216590911669be4f5",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/bosch1622/H-bosch/GEL-H4.sha256",
+   "file": "targets/bosch1622/H-bosch/langue.py",
+   "sha256": "996b284223bc0b7728015efdba90b06c18a83743a2eeafcfb3300f55073d1db2",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/bourdeaux1808/dudout/GELS-L319-0557.sha256",
+   "file": "targets/bourdeaux1808/dudout/inv319-fr/scripts/bandes319_L557.py",
+   "sha256": "ad9cbd4854ca80eefc15bec046b6d84f6b21d7a8685a96ffc908224aebfe838b",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/bourdeaux1808/dudout/GELS-L319-0557.sha256",
+   "file": "targets/bourdeaux1808/dudout/inv319-fr/scripts/crop319_L557.py",
+   "sha256": "7e3a2712d5df3b8ef3972d53f1994c2c1329cb0bd6218f4a3fe6d2ce45cf1275",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/bourdeaux1808/dudout/GELS-L319-0557.sha256",
+   "file": "targets/bourdeaux1808/dudout/inv319-fr/scripts/crop319_clair_L557.py",
+   "sha256": "3a31a17c9fffae405dd9a7bfcf4831b158a3f0eceb8e08d2012222914240808b",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/camerarius1621/clm10421/C-lecture/GEL-C2.sha256",
+   "file": "targets/camerarius1621/clm10421/C-lecture/gen_c.py",
+   "sha256": "0c389c0c05d57cc3919315d0e03c790a562c65cf8fc0620df754da91c1a950ff",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/camerarius1621/clm10421/C-lecture/SHA256SUMS",
+   "file": "targets/camerarius1621/clm10421/C-lecture/test-10424.py",
+   "sha256": "a08ab992c57c7c3ccb964185234a33118e81a79b197e1b663a1d18be611509e6",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/camerarius1621/clm10421/C-lecture/GEL-C2.sha256",
+   "file": "targets/camerarius1621/clm10421/C-lecture/tests.py",
+   "sha256": "719e3e07bd65d5eff4550d07368a2d0ee8b5cc463a14d3fb1b5f4615658ef7b0",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/camerarius1621/clm10421/D-departage/GEL-D1.sha256",
+   "file": "targets/camerarius1621/clm10421/D-departage/regle_d.py",
+   "sha256": "efe39965201fae4e4b009d61586149becf7b6dc69f370f818a4c09156246406b",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/champagne1590/dudout/SHA256SUMS",
+   "file": "targets/champagne1590/dudout/sign_check_2511/plate_d/scripts/contact.py",
+   "sha256": "0500609c8a0c7f799cb02f97ba76d29203bfce7d6005db6ba74a2ec0236005f8",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/chateauneuf1699/na11691/frozen/PREREG.sha256",
+   "file": "targets/chateauneuf1699/na11691/frozen/mesure.py",
+   "sha256": "bdc6a048dacb8a0dea8c776cf76de749ffd6b3f74e08cb200b37e5be237b3a8b",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/chateauneuf1699/na11691/frozen/GEL-2.sha256",
+   "file": "targets/chateauneuf1699/na11691/frozen/mesure2.py",
+   "sha256": "2f0b21fc400ad9979598a4e20fe1e32a143c3df7d7bef224c0ef4d8823fe1840",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/chateauneuf1699/na11691/frozen/ECART-1.sha256",
+   "file": "targets/chateauneuf1699/na11691/frozen/mesure_v2.py",
+   "sha256": "8a799762a8a57334625bc76ef4008efdfd91e8bf1ac3501a39709b86e2587b24",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/cobham1588/dudout/frozen/R8495_chiffre.tsv.sha256",
+   "file": "targets/cobham1588/dudout/frozen/R8495_chiffre.tsv",
+   "sha256": "66e8bb5a7c0b84ee33b16350c24801c10da6b914eacc47899eaa5531b74267d3",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/courtin1657/dudout/frozen.sha256",
+   "file": "targets/courtin1657/dudout/plate-0312/scripts/make_planche.py",
+   "sha256": "8e03c20c2b92ead1a08c6e05162cda007057d3cea505836cb4f39b071a73f2a0",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/courtin1657/dudout/frozen.sha256",
+   "file": "targets/courtin1657/dudout/tools/common.py",
+   "sha256": "6d1328e19a3816226f9e1818612cb8c0c4a9814ef7607b9b5e08381ab5dc35d0",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/courtin1657/dudout/frozen.sha256",
+   "file": "targets/courtin1657/dudout/tools/measure.py",
+   "sha256": "0791c935438494381fdf12178ca89c263106a4aead431d441676f8b7ce93a244",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/courtin1657/dudout/frozen.sha256",
+   "file": "targets/courtin1657/dudout/tools/show.py",
+   "sha256": "5ab42368ff7439e0478908d86ccb12e85eb7816c78a48a23afa9bac50e6d2abc",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/courtin1657/dudout/frozen.sha256",
+   "file": "targets/courtin1657/dudout/tools/solve2.py",
+   "sha256": "19bf09ebf6b76f1e427dba85d68aae370a3f767bc284269a9e047dbc971dce31",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/courtin1657/dudout/frozen.sha256",
+   "file": "targets/courtin1657/dudout/tools/solve3.py",
+   "sha256": "7da410cbf0122c77c0eece36a74c64f9667e8742af174bc08775e13f0aff5245",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/courtin1657/dudout/frozen.sha256",
+   "file": "targets/courtin1657/dudout/tools/solve_letters.py",
+   "sha256": "162d7ec3415775de426000c93ca303f297aad7623be0f2f3b3cfefedc8e6ede1",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/damasco1917/verification/frozen/PROTOCOLE.sha256",
+   "file": "targets/damasco1917/verification/frozen/TRANSCRIPTION-PROFIL.md",
+   "sha256": "513ac2139809979784e393244d0b44f4b73fcc6c6d0a79e2ffe3d7af1d91e245",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/damasco1917/verification/frozen/PROTOCOLE-2.sha256",
+   "file": "targets/damasco1917/verification/frozen/damasco.py",
+   "sha256": "f41dc1e400f969e9b5a007b8014de0153ffe3dc7e059057ec0ece137a511de71",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/damasco1917/verification/frozen/PROTOCOLE-2.sha256",
+   "file": "targets/damasco1917/verification/frozen/damasco2.py",
+   "sha256": "2a724bdce77e2e662e42167c99209b3f9a89a8170cefbb052ab9c8a652fa16e6",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/damasco1917/verification/frozen/PROTOCOLE-3.sha256",
+   "file": "targets/damasco1917/verification/frozen/damasco3.py",
+   "sha256": "6fe0d78dc5904cdc52ab01cade713523b09a7e1414eea9be2e5712b7cd2202b8",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/damasco1917/verification/frozen/PROTOCOLE-3.sha256",
+   "file": "targets/damasco1917/verification/frozen/periodicite.py",
+   "sha256": "0b7e7cfd6897d4031d2881a3851019f86dc0977229877b5c23800a4d85ea406d",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/delacroix1797/dudout/SHA256SUMS-2511",
+   "file": "targets/delacroix1797/dudout/sign_check_2511/REGLE-SELECTION.md",
+   "sha256": "0bc3ef0552aa8f97a5dbf1224953fd1ace64132fb88861d0bccbb70d3751ed58",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/duben1764/dudout/c04/frozen/SHA256SUMS-PREREG",
+   "file": "targets/duben1764/dudout/c04/scripts/measure_clair.py",
+   "sha256": "8d6f174860adcbc7e4b538f0b50702fcfca233f41a57c2e0dd581c3f02ea90aa",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/duben1764/dudout/c04/frozen/SHA256SUMS-PREREG",
+   "file": "targets/duben1764/dudout/c04/scripts/measure_lex.py",
+   "sha256": "98a8a716db6b93587b449efc8b8648c731710339f4c08214374766c9b549ffa1",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/este1585/dudout/kc04-frozen/SHA256SUMS",
+   "file": "targets/este1585/dudout/kc04-frozen/tools/cropm.py",
+   "sha256": "993e14654d528ca96877a2dab36967d0adbd1c30b3209eed446a89e1beee5f08",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/este1585/dudout/kc04-frozen/SHA256SUMS",
+   "file": "targets/este1585/dudout/kc04-frozen/tools/mlex2.py",
+   "sha256": "b57eaff932b4faab2767d089ea21a35d579aff0a6db5c5077f3b4fd0cd1bfb14",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/este1585/kc05-frozen/SHA256SUMS",
+   "file": "targets/este1585/kc05-frozen/mlex2.py",
+   "sha256": "b57eaff932b4faab2767d089ea21a35d579aff0a6db5c5077f3b4fd0cd1bfb14",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/filonardi1637/dudout/planche-0212/REGLE-SELECTION-v2.sha256",
+   "file": "targets/filonardi1637/dudout/planche-0212/scripts/make_planche.py",
+   "sha256": "b3065cda3809dba523c663bd0b43e6dd647e38c35542c54494e242fed4ecd5d5",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/filonardi1637/dudout/planche-0212/REGLE-SELECTION-v2.sha256",
+   "file": "targets/filonardi1637/dudout/planche-0212/scripts/make_spec.py",
+   "sha256": "9fe1b822929625c050025eea1f97c0e5ab50ca10acbdf6c00d1ca3334a2874cc",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/filonardi1637/dudout/planche-0212/REGLE-SELECTION-v2.sha256",
+   "file": "targets/filonardi1637/dudout/planche-0212/spec-v2.json",
+   "sha256": "618335f5e98347f98f06f46c215a1bbf532b94b581a67b6837b11b6984290e83",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/filonardi1637/dudout/planche-0212/REGLE-SELECTION.sha256",
+   "file": "targets/filonardi1637/dudout/planche-0212/spec.json",
+   "sha256": "17c40565e7b9a377e630b6b97514649cbec77fe54ab3d8b409e51555353d13ab",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/gerlach1252/dudout/p188-207/plate-0312/REGLE-SELECTION-v2.sha256",
+   "file": "targets/gerlach1252/dudout/p188-207/plate-0312/scripts/make_planche.py",
+   "sha256": "44219879486c4f7053e63fddaca37703651fc794e6a85c3773523459d1b9ba82",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/grubbe1632/dudout/sign_check_0212/REGLE-SELECTION-v2.sha256",
+   "file": "targets/grubbe1632/dudout/sign_check_0212/scripts/make_planche.py",
+   "sha256": "ddcc4a0065a847b9d52a7a81cc1bc3c9644efb823079465005fec3a54cc98d6e",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/grubbe1632/dudout/sign_check_0212/REGLE-SELECTION-v2.sha256",
+   "file": "targets/grubbe1632/dudout/sign_check_0212/scripts/make_spec.py",
+   "sha256": "2c8b5bf6e680b0f0b73b4863cb8b62e257276b83cd02cdfbe3d3edc8f6405b56",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/grubbe1632/dudout/sign_check_0212/REGLE-SELECTION-v2.sha256",
+   "file": "targets/grubbe1632/dudout/sign_check_0212/spec-v2.json",
+   "sha256": "bc6763ca082b587d42e55af5744f831dc97d81a0103ba1e71efdcbc912af1f45",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/hpbk1896/dudout/prereg2/SHA256SUMS.txt",
+   "file": "targets/hpbk1896/dudout/transcription/BRIEF-PASS.md",
+   "sha256": "f48114b6750f8a3910d9a091063e89cc177e43ca74f00e7f0a781f431913715d",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/iberville1717/dudout/SHA256SUMS",
+   "file": "targets/iberville1717/dudout/measure/build_paris.py",
+   "sha256": "d2a0b0275d7f500882118979fa7f980b0b338825db42ff93f43fbd38a12d541c",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/iberville1717/dudout/SHA256SUMS",
+   "file": "targets/iberville1717/dudout/measure/compare_table3.py",
+   "sha256": "05fe6225b3a7b83eba6f103e3c6fa3fec7da628977086fd1fc264160394dc91c",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/iberville1717/dudout/SHA256SUMS",
+   "file": "targets/iberville1717/dudout/measure/measure_paris.py",
+   "sha256": "ab3214bbc184b5184d955f544cc7969d6df13daf4b703926fde1ff0507d3af5b",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/iberville1717/dudout/SHA256SUMS",
+   "file": "targets/iberville1717/dudout/measure/prep_paris.py",
+   "sha256": "976774483eee9274a825dcd18f18265f80228f873dbbff820c928e7661554a92",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/lewenhaupt1707/verification/gloss_v1/PROTOCOLE.sha256",
+   "file": "targets/lewenhaupt1707/verification/gloss_v1/GEL-2026-12-17.md",
+   "sha256": "cdf2b4d79ac6726d898b5e7cc3eae02bae86708ae4f1b238b6a8c59bd7d7b283",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/matignon1584c1/f24/test_D/PREREG-D2.sha256",
+   "file": "targets/matignon1584c1/f24/test_D/run_measure_D.sh",
+   "sha256": "95a8a91987061f7cc1d67059dd7e0e14e9f044664660a946f52deb44de28e44c",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/meyerfeldt1713/held-out-2026-12/K-34g/SHA256SUMS-K3",
+   "file": "targets/meyerfeldt1713/held-out-2026-12/K-34g/INPUTS.sha256",
+   "sha256": "958b0fee08872468d4f762b0ef48cac70f92072c2646c24957ea449908dbcd2e",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/meyerfeldt1713/held-out-2026-12/K-34g/SHA256SUMS-K3",
+   "file": "targets/meyerfeldt1713/held-out-2026-12/K-34g/LOG.md",
+   "sha256": "cf5008777d147688f4a56498e6ac1772cbb3d1712ec5ac3cf4ce3a6c97aef0cb",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/meyerfeldt1713/held-out-2026-12/K-34g/INPUTS.sha256",
+   "file": "targets/meyerfeldt1713/held-out-2026-12/K-34g/run_K3.sh",
+   "sha256": "28db53ce980bb86d824893394f2ab8cac6dea0f7997800684b79f849e5d2acaf",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/meyerfeldt1713/held-out-2026-12/SHA256SUMS",
+   "file": "targets/meyerfeldt1713/held-out-2026-12/logs/I_LOG.md",
+   "sha256": "ac46cb28e3d722fb1ac3e7393cfd70266b66e94b857668c3cc42e3f4b7f108e4",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/meyerfeldt1713/held-out-2026-12/SHA256SUMS",
+   "file": "targets/meyerfeldt1713/held-out-2026-12/protocol/FREEZE-N-before-plaintext.txt",
+   "sha256": "a53d334856bf0b76ef154dca2fd0453bf3873db0a21f48879b792ae1e016c9db",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/rosamonde1915/dudout/00304/plates-3011-0112/SHA256SUMS",
+   "file": "targets/rosamonde1915/dudout/00304/plates-3011-0112/REGLE-SELECTION-3011.md",
+   "sha256": "28906392805b60da6b3e300cfccddd212550100d80f61e989d86c663047d8db4",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/rossi1537/dudout/SHA256SUMS",
+   "file": "targets/rossi1537/dudout/sign_check_2511/REGLE-SELECTION.md",
+   "sha256": "5462c6c7f6dfd41c3a4d96e7ff21c3fa9f5fc5adc5640a68680a357b9b90e53b",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/solarosirian/dudout/frozen/PREREG-C13.sha256",
+   "file": "targets/solarosirian/dudout/frozen/AVENANT-1-C13.md",
+   "sha256": "c0418b3ddf7e2428f3f47008c0f690f9ee5183c15a6375893bbfcd0681d802f6",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/stmauris1548/dudout/SHA256SUMS",
+   "file": "targets/stmauris1548/dudout/o4-2511/PREREG-O4.md",
+   "sha256": "f95a74e4af6dde254bdfa17daa2e03134b7653ad706c9c3ae9a6f3a5b5a8ba7a",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/stmauris1548/dudout/SHA256SUMS",
+   "file": "targets/stmauris1548/dudout/o5-2511/PREREG-O5.md",
+   "sha256": "ebd2429ba2a12b92b530eaa7534d5543b899e74571289d16221bebb50a4df7e7",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/swet1921/verification/ext2/PROTOCOLE.sha256",
+   "file": "targets/swet1921/verification/ext2/FREEZE.sha256",
+   "sha256": "24fc5458044c5cc7502c3dd39642ba45eeb0d9f219d4720cc00c41770b6875df",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/swet1921/verification/ext2/FREEZE-B.sha256",
+   "file": "targets/swet1921/verification/ext2/scripts/digB.py",
+   "sha256": "70c240da60ef795b4dc03092c60fa38debbcefedd8639a401811f20c765e6857",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/swet1921/verification/ext2/FREEZE.sha256",
+   "file": "targets/swet1921/verification/ext2/scripts/lib.py",
+   "sha256": "3ef08b1277acc5256a40bcd5ac81c5e2cd9121775ed2083078ca5a6e365e1bdd",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/swet1921/verification/ext2/FREEZE.sha256",
+   "file": "targets/swet1921/verification/ext2/scripts/measure.py",
+   "sha256": "73a6a4fe9ceadb6d09d23a9864d81df56b43922c01186991687bf9600ae39444",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/swet1921/verification/ext2/FREEZE-B.sha256",
+   "file": "targets/swet1921/verification/ext2/scripts/two.sh",
+   "sha256": "e93a0ceb87e1f07149f3d3829455c632ba7eba5ab019c0675ac58ed8a08c12d9",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/swet1921/verification/ext2/FREEZE-B.sha256",
+   "file": "targets/swet1921/verification/ext2/scripts/witB.py",
+   "sha256": "8df3ab88b1178de39a3ad2fb35908e26f781b25272c80638c23f0bd5ca23a8db",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/testi1630/dudout/forni/PREREG.sha256",
+   "file": "targets/testi1630/dudout/forni/measure.py",
+   "sha256": "5e85482226b8514deaf470e33cf6ff3657d3edd43c79c2f290ebc4fbe8afd2ac",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/wachschlager1699/dudout/frozen.sha256",
+   "file": "targets/wachschlager1699/dudout/tools/build_lex.py",
+   "sha256": "a02dc75d7b8d3f8554f0af8700071ea5c16b668800bc2761e95aefe8caf1791e",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/wachschlager1699/dudout/frozen.sha256",
+   "file": "targets/wachschlager1699/dudout/tools/calib.py",
+   "sha256": "1d00bddc2d41a578f35b017589f51da33d84a7350acf6e2c41819ff4f6734ba8",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f363a9c6155",
+   "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/fredrik1765/print_fersen/PREREG.sha256",
+   "file": "targets/fredrik1765/print_fersen/PREREG.md",
+   "sha256": "fb8ab61e19c96e3a59bccee73b164b5585417193bdc9928d684d2464cc02d9c8",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "superseded hash: PREREG.sha256 also records the hash of the later version with the dated addendum, which matches"
+  },
+  {
+   "manifest": "targets/kopp1920no554/SHA256SUMS",
+   "file": "targets/kopp1920no554/profile.json",
+   "sha256": "8de311fd907af4fd6563d17fb8d38cd4a7da6c19152babc5ec6c2f50f1a5e8d0",
+   "kind": "edited-after-hashing",
+   "matches_commit": "1ce55a8e5d0",
+   "reason": "reading_review added by the maintainers when PR #3637 was merged"
+  },
+  {
+   "manifest": "targets/kopp1920no627/SHA256SUMS",
+   "file": "targets/kopp1920no627/NOTES.md",
+   "sha256": "955a299b06e3522ad0a199f6b76181c3a9f5667c36f31c3100ca036fc9404c2b",
+   "kind": "edited-after-hashing",
+   "matches_commit": "5aad4ea8a73",
+   "reason": "maintainers' update of 25 Dec 2026: the column order is confirmed by radiogram 50437 (issue #3668)"
+  },
+  {
+   "manifest": "targets/reyes1901/SHA256SUMS",
+   "file": "targets/reyes1901/NOTES.md",
+   "sha256": "26335dfe54ebc7ac75513f1f94d739b99f618d7df27ee454989b2cb7547f3f02",
+   "kind": "edited-after-hashing",
+   "matches_commit": "58a3fd4a5c3",
+   "reason": "maintainers' edit at the write-up of 25 Dec 2026 (issue #3623)"
+  },
+  {
+   "manifest": "targets/stenbock1714/gloss_count/FREEZE.sha256",
+   "file": "targets/stenbock1714/gloss_count/PROTOCOL.md",
+   "sha256": "d647a0a8caba1345e10dfcc7359d9204e2a11e5d72d202bf25f5ac95922a40e7",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the author added a dated note or widened the alignment band after the first count, as stated in the file; the hashed version is kept in gloss_count/frozen/"
+  },
+  {
+   "manifest": "targets/stenbock1714/gloss_count/FREEZE.sha256",
+   "file": "targets/stenbock1714/gloss_count/align.py",
+   "sha256": "544accc9ee97e01b5ebd8d786debaa20c52ae8b9af1821e4ad36f22757e9d322",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the author added a dated note or widened the alignment band after the first count, as stated in the file; the hashed version is kept in gloss_count/frozen/"
+  },
+  {
+   "manifest": "targets/diaz1901/SHA256SUMS",
+   "file": "targets/diaz1901/NOTES.md",
+   "sha256": "d00facb8888a24cee2f7fa753ebc3aa6045355562cf8d85ad99f143f75824f23",
+   "kind": "edited-after-hashing",
+   "matches_commit": "58a3fd4a5c3",
+   "reason": "maintainers' edit of 25 Dec 2026: credit for the sweep of 22 December (issue #3640)"
   }
  ]
 }

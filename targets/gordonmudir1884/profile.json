@@ -64,7 +64,7 @@
   },
   "key_order": "random",
   "word_division": "none",
-  "sibling_key": "The Arabic-alphabet columns N1 and N2 of Durham SAD.250/1/81 are the same kind of key (two-digit values for letters) but not this one: of 19 letters in both, N1 agrees with the recovered key on none and N2 on two. Tested on 14 Nov 2026, compared on 20 Dec 2026; not used.",
+  "sibling_key": "The Arabic-alphabet columns N1 and N2 of Durham SAD.250/1/81 are the same kind of key (two-digit values for letters) but not this one: of 19 letters in both, N1 agrees with the recovered key on none and N2 on two. Tested on 14 Nov 2026, compared on 20 Dec 2026; not used. Table re-read on 24 Dec 2026: of 20 signs in both, N1 agrees on none and N2 on one (kaf 54).",
   "notes": "Coincidence index 0.065 (uniform over 28 symbols: 0.036); 20 of the 26 values lie in a 7 x 6 digit grid. Some groups are struck under a bar and corrected above it. 20 Dec 2026: 120 groups after one cell was re-read; the 20 core values lie in the grid of first digits 1,2,3,5,6,7,8 and second digits 2,4,5,7,8,9 in no alphabetical order (neither hijāʾī nor abjad)."
  },
  "conditions": {
@@ -97,7 +97,7 @@
   ],
   "sessions": "unknown",
   "first_date": "2026-11-14",
-  "last_date": "2026-12-20"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -254,9 +254,20 @@
    "kind": "reading",
    "what": "The note read as sentences against the 1884 translation (reading.md, with an English translation): 18 of the 24 cipher words are given whole by the core key; 6 carry one letter from a group that stands once and are counted as holes. Three clear words of the 14 Nov reading were corrected (عشره, ومن, وحيث ان). Model reading; no Arabic reader has checked it.",
    "result": "partial"
-  }
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "SAD.250/1/81 re-read from a larger colour view by two blind model copyists (56 of 58 cells agree; sin, lam-alif and three extra letters added; table_key.tsv replaced). One comparison with the recovered key, rule hashed before the reading: N1 gives the letter of the key for 0 of 120 groups, N2 for 1 (kaf 54), against 20,000 shuffles of each column. Not this key.",
+   "result": "ruled out"
+  },
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 114 tokens, 20 types, ar-mamluk order 4: reading -2.667 per letter; random keys -4.381 (z 4.8); key annealed onto shuffled ciphertext best -2.751 (mean -2.873, z 1.8); annealer on the real text -2.768. Verdict: weak.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-23", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 114, "types": 20, "tokens_per_type": 5.7, "score": -2.667, "nulls": {"random keys": {"n": 200, "mean": -4.381, "sd": 0.354, "max": -3.405, "z": 4.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.873, "sd": 0.115, "max": -2.751, "z": 1.8, "p": 0.1429}}, "power": -2.768, "verdict": "weak", "notes": "claimed per-occurrence score -2.667; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.768"}, 
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "The 20-value letter key was rebuilt from the note itself by setting Arabic words taken from the French translation of the dispatch printed on 20 Nov 1884 (Le Bosphore Égyptien no. 923, from the Moniteur Égyptien) against the groups beside the clear words; it gives 114 of 120 groups, and the reading agrees with that translation sentence by sentence.",
   "first_break": false,
@@ -272,10 +283,7 @@
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
   "fraction_read_source": "reading.md, strict word count: 18 of 24 cipher words whole (a word with a supplied letter is a hole). By groups (decryption.txt): 114 of 120 groups given a letter by the core values of key.tsv; the 6 groups that stand once are left as [nn]. Headline set to the word count at merge (review round 18, PR #2915).",
-  "verification": [
-   "contemporary decipherment",
-   "historical consistency"
-  ],
+  "verification": ["contemporary decipherment", "historical consistency"],
   "provenance": "mixed",
   "credits": [
    {
@@ -297,6 +305,12 @@
     "note": "date 16 Muharram 1302, the addressee's name Yawar, the copy formula and the crib liwa (issue #1215 note 10), confirmed by the printed translation and the decode",
     "date": "2026-12-03",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1215"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "the key table SAD.250/1/81 only, read again with Claude agents (PR #3467)",
+    "date": "2026-12-24"
    }
   ],
   "gaps": [

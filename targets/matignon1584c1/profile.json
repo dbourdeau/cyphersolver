@@ -263,6 +263,12 @@
    "kind": "verification",
    "what": "PR #2031 (minimumnz, Matignon issue #2838, f. 24r): the royal sign of item 19 checked (Q9 OVB proposed, 'que le Roy' for 'que l'on'), D6 proposed for SIG6 at Kvant L08.17 (prudence acoustumee), and [?vous] proposed at 5.32 and 8.4. Proposals in NOTES only: key.tsv, transcriptions, the 106 of 114 count and the gaps are unchanged; chosen after inspection, not a held-out test. Scripts f24/check_roy.py, check_prudence.py, check_vous.py reproduce the strings.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Second transcription of ff. 151r-152r by alis-wq (70 lines, 2,902 tokens, made without this folder by their statement; issue #2982, PR #3406). Key replay reproduced on all 70 lines. Compared with the bracketed words of the working reading on Gallica views 159-160: six brackets removed (gens, metre, tres, n'a, suire, des); pin, axces, the s of soliciter and trouez stay marked. Shares not recounted.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -315,6 +321,13 @@
     "note": "f. 24r: royal sign (Q9 OVB), prudence (D6) and [?vous] proposals, three check scripts; proposals only, no count changed; PR #2031",
     "date": "2026-12-12",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/2031"
+   },
+   {
+    "who": "alis-wq",
+    "role": "verification",
+    "note": "independent second transcription of the 70 lines of ff. 151r-152r, with key and raw decode; settles six bracketed words of the working reading (issue #2982, PR #3406)",
+    "date": "2026-12-23",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3406"
    }
   ],
   "contribution": [

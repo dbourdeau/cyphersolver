@@ -1,0 +1,498 @@
+# Stenbock's petition to Charles XII ([1 May] 1714), group-by-group reading v3 (23 Dec 2026; K 255 + K1710 + bender1712 + R0000422 image audit)
+# Extends Brice Dudout's v2 reading (dudout/petition_groups.tsv, 3 Dec 2026) using two independent contemporary archival witnesses:
+#   1. Riksarkivet K 255 (A0073659, 1714): Stenbock to Ulrika Eleonora, key rebuilt blind via Tydwerk v4 C-core Banded Semi-Markov EM (key_k255_v4.tsv)
+#   2. Riksarkivet K1710 (targets/stade1710/key.tsv, 1710): sibling Swedish Royal Chancery key.
+# Columns: line <TAB> groups <TAB> reading <TAB> status <TAB> support
+698.1	694	Major	S	E
+698.1	170 45 40 179 80 53 153 52 164	Silfwersparre	S	E “Sylverspare”; K
+698.2	655 87	krigs	S	E
+698.2	116 53 104 134 81	fiscalen	S	E; K
+698.2	144 138	Mela-	S	E “melander”
+698.3	47 110 52	-nder	S	E
+698.3	107 46 145 53 168	Commissa-	S	R0000422 img 305 confirms 46=m (open-top 6 stem, not 40) + K255 + K1710 (107=co, 46=m, 145=mi, 53=s, 168=sa) + E 'Commissaire'
+698.4	80	-r	S	E
+698.4	125 45 38 267	Helding	S	E
+698.5	1008 45 29 53 201	trolöshet	S	E (danske ^473)
+698.5	39 80 42 29 52	erhör-	S	E “erhörde”
+698.6	232	-de	S	E
+698.6	48 36 165 297 270!	O-christ{liga}	MIX:S,S,S,S,P	K255 + K1710 (48=o, 36=ch, 165=ri, 297=ste) + R0000422 img 305 (36 with open-top 6 stem, not 30) + E 'O-christliga'; 270=lig probable
+698.6	550 114 163 81	förfara-n-	S	E “förfarende”
+698.7	110	-de	S	E
+698.7	319	af	S	K
+698.7	54 87 80	‹sk·s·r›	U	E “står”; not read
+698.7	175	ti-	S	E “tienst”
+699.1	39 47 91	-enst	S	E; copy “4791” = 47·91 (Brice)
+699.1	121 29 263!	giöra	S	E; 263 for 163 (Brice: 263 written)
+699.2	608	hug-	S	Confirmed across 699.2 (hugneligt) + 707.5 (608 280 = hug-nad) + E + α (597 hertog – 611 hunger)
+699.2	149 274 59	-neligt	S	R0000422 img 305 confirms 149=ne (identical cursive 4 to 699.8 149, distinct from 2 in 274) + K255 + K1710 (149=ne, 274=lig, 59=t)
+699.2	100 80 82! 59	be{rä}t	MIX:S,P,P,S	K255 + K1710 (100=be, 59=t) + E 'berättia'; 80/82 Erlund slips confirmed on R0000422 img 305
+699.3	373 48	äro	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “är”; α at366<är<barn384
+699.3	40 33 74 66 47 75 39	fåfänge	S	K (all values established)
+699.3	547 73 59	folket	S	E
+699.4	921 45 267	skilling	S	K255 A0073659_00200 (921 129=skilja) & 00205 (3 921 267=3 skilling) + K1710 (45=l, 267=ing) + E 'Skilling'
+699.4	997	til	S	E
+699.4	60	u-	S	K
+699.5	49 154 42 66 45 139	-ppehälle	S	K (139 = le: behållen, förledet)
+699.5	473	danske	S	E
+699.6	128 72	hud-	S	R0000422 img 305 confirms 128=hu (not 125) + K255 + K1710 (128=hu, 72=d) + E 'Hudflängande'
+699.6	40 79 66 81 41 216	-flängande	S	K255 (40=f, 79=l, 66=ä, 81=n, 41=g, 216=ande) + K1710
+699.6	611	hunger	S	E
+699.6	40 32 47	fän-	S	E “fängsel”
+699.7	41 243	-gsel	S	E
+699.7	48 70 29 86 109	ohörda	S	K; E “on…förde”
+699.7	59 61 33 81 75	twång	S	K; E “trang”
+699.8	764	och	S	E
+699.8	1002 177 164 80	tortuer	S	E “Tortuer”
+699.8	59 108 47 47 75 149	t{wu}nngne	MIX:S,P,S,S,S,S	R0000422 img 305 gloss reads 'twungen' (not 'främingen'); K255 + K1710 confirm 59=t, 47=n, 75=g, 149=ne; 108 copy slip for 182=wu
+699.9	982	taga	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “tage”; α still956<taga<tal983
+699.9	175 39 81 57	tienst	S	E
+699.9	618	iag	S	E
+699.9	907	sielf	S	E
+699.10	56 269	Spion	S	E “Spion”; 56 = sp (cf. 704.17)
+699.10	100 178 133 38	bewakad	S	K; E “beswärstad”
+699.11	289 983	samtal	S	E
+699.12	283	öfwer	P	E
+699.12	717	min	S	E
+699.12	61 31	‹wa›	U	pair “6131” (Brice); word not read
+700.1	1008	tro	S	E
+700.1	764	och	S	E
+700.1	121 40 179 81	gifwen	S	K255/K1710 confirmed (K255); prior: K; E “löfwen”
+700.1	39 97	ey	S	E
+700.1	42 33	hå-	S	E “hollit”
+700.2	48! 140 59	-{l}lit	MIX:P,S,S	K255 + K1710 (140=li, 59=t); 48! copy slip for 45=l
+700.2	618	iag	S	E
+700.2	121 29 163	giöra	S	E
+700.3	557	frukt-	S	independent reading by Fable (Anthropic API), not checked by a person: E; α
+700.3	220	-an	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: 220 = an (cf. 700.4)
+700.3	710	men	S	K255 (173H "Men blant mina", f=17) + K1710 (710=men); corrects Fable "{mehr}"
+700.3	802	persohn	S	K255/K1710 confirmed (K255); prior: α; E “‹kr›ohn”
+700.4	59 97 163 81 150 294	tyranniske	S	E
+700.4	220	an-	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “animosité”
+700.5	43 146 170 300	-i-mo-si-tet	S	R0000422 img 306 confirms 146=mo (not 140) + K255 + K1710 (43=i, 146=mo, 170=si, 300=tet)
+700.5	717	min	S	E
+700.5	60 53 138	usla	S	K255/K1710 confirmed (K255); prior: K
+700.6	40 33 81 260 293	fångenskap	S	E
+700.6	39 93	-et	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: 93 = t
+700.6	319	af	S	E
+700.6	30	Ch-	S	E; Brice 30
+700.7	65 41 165 81	-agrin	S	E “Chagrin”
+700.7	1050	willia	S	E
+700.7	46 29 86 109	mörda	S	E
+700.7	61 66 52	wär-	S	K255/K1710 confirmed (K255); prior: K; E “woriam” (700.8)
+700.8	129 47	-ian	S	K1710 (129=ja) + K255/K1710 (47=n); completes wär-ian
+700.8	714	mig	S	E
+700.8	140 74 309	lifwet	S	E
+700.8	106 182	betaga	S	E
+700.9	53 179 47 292	swenska	S	E; M
+700.9	741	nation	S	E; M
+700.10	48 100 920 274	obeskriflig	S	E; M “obeskrifligt”
+700.11	917 45 30 168	skamlösa	S	E; M
+700.11	169 259 180 171 80	segerwisor	S	M “segervisor” (259 = ger, 180 = wi, 171 = so)
+700.12	550 139 238	förledet	S	E; K
+700.12	33 42 80	åhr	S	K
+700.12	764	och	S	E
+700.12	757	nylig	S	E
+700.13	93	i	S	E
+700.13	nn	Finland	S	E
+700.13	764	och	S	E
+700.13	pp 373	Pommern är	S	R0000422 img 306 confirms cursive digraph pp (=Pommern, matching nn=Finland) + K255 (373=är) + E 'Kommeren är händt'
+700.13	70 32 47 72 59	händt	S	E
+700.13	583	Gud	S	E; M
+700.13	57	st-	S	M “Gud stäcke”
+700.14	66 35 132 39	-äcke	S	M (132 = k)
+700.14	550 320 301	föraktlig-	S	K255/K1710 confirmed (K1710, K255); prior: M “föraktliga” (320, 301 only)
+700.14	42 30 75	hög-	S	M “högmod”
+701.0	724	mod	S	K255 (724=mod, 201V gloss "courage") + Fable
+701.1	43	i	S	E
+701.1	eee	Holstein	S	E
+701.1	1010	troup-	S	E “Trouppen”
+701.2	43 910 149 93	i sinnet	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: 93 = t; cf. 704.14
+701.3	531 54 261	falskhet	S	K
+701.4	118 45 179!	ful{l}-	MIX:S,S,P	R0000422 img 306 confirms 118=fu (not 113) + K255 + K1710 (118=fu, 45=l); 179! copy slip for 79=l
+701.4	121 48 80 38 59	-giordt	S	E
+701.5	614	hwad	S	E (end of 701.4); α
+701.5	588	han	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “hand”; α haft586<han<hand589
+701.5	49 166 145 59 73 251	promitterat	S	E
+701.5	997	til	S	E
+701.5	61 33 79 29	wå[r] lö-	MIX:P,P,S,S	K255 + K1710 (61=w, 33=å, 79=l, 29=ö); r omitted by scribe in wå[r] (61, 33 marked P)
+701.6	169 81	-sen	S	K255 + K1710 (169=se, 81=n); completes "lösen"
+701.6	764	och	S	E
+701.6	547 39 59 64	folkets	S	E
+701.6	456	conserv-	S	E “Conservation”
+701.7	47 164 57 261	{p}rest{erat}	MIX:P,S,S,P	K255 + K1710 (164=re, 57=st); 47 for 49=p, 261 for 251=erat
+701.7	1024	ut	S	E
+701.7	699	march	S	E
+701.8	473	danske	S	E
+701.8	630 258	ingen	S	E
+701.8	61 66 47 38 282	wändning	S	E “förwending”
+701.9	547	folk	S	E
+701.9	178 288	warit	S	E
+701.9	805	{räd}-	P	independent reading by Fable (Anthropic API), not checked by a person: E “wedad”; α persohn802<räd<rik880
+701.9	52 210	-{d}ad	P	independent reading by Fable (Anthropic API), not checked by a person: 52 for 72 (d); 210 = ad
+701.9	ggg	Swerige	S	E
+701.10	604	honom	S	K255/K1710 confirmed (K255); prior: α (hertog 597 – hugnad 608); E “hannem”
+701.11	439	{compagnie}	P	R0000422 img 306 shows clear ampersand '&' before 439 (no missing cipher group); 439 probable by E 'Compagnie' + α
+701.11	319	af	S	E
+701.11	40 230 149 87 666 39 93	f[ä]derneslandet	MIX:P,P,S,S,S,S,S	K255 + K1710 (40=f, 230=der, 149=ne, 87=s, 666=Land, 39=e, 93=t) + E 'fädernes landet'; ä omitted by scribe in f[ä]der- (40, 230 marked P)
+702.1	907	sielf	S	E
+702.1	328	aldeles	S	R0000422 img 307 confirms 328=aldeles (not 323) + K255 + bender1712 (328=aldeles) + E 'allderlis'
+702.1	550 41 66 174 81	förgäten	S	E
+702.1	583	Gud	S	E
+702.2	717	min	S	E
+702.2	48 54 60 79 38	oskuld	S	E
+702.3	99 166 81	Baron	S	E; M
+702.3	1087	Görtz	S	E; M; Brice 1087
+702.3	130 133 59	kokat	S	M “kokat” (130 = ko: wilkohr)
+702.3	eee 292	Holsteinska	S	E; M
+702.3	630	in-	S	E “Interesse”; M
+702.4	59 30 47 282 245	Tönningen	S	E; M
+702.4	43 581	i grund	S	E; M
+702.4	165! 169	{ra}-se-	MIX:P,S	K255 + K1710 (169=se); 165! for 163=ra; M "raseradt"
+702.5	284	-radt	S	K255/K1710 confirmed (K255); prior: M
+702.5	653	konung	S	E; M
+702.5	319	af	S	E; M
+702.6	dd	Danmark	S	R0000422 img 307 confirms cursive digraph dd (=Danmark, matching CCC/eee/GGG/nn/pp) + M 'Danmark'
+702.7	59 29 81 282 245	Tönningen	S	E
+702.7	889 163 38	{säk}rad	MIX:P,S,S	K255 + K1710 confirm 163=ra, 38=d; 889={säk} probable by α (880–892)
+702.7	395	bli	S	K255 (395=blifwa) + K1710 (395=blifw) + E "bliswa"
+702.7	1020	under	S	K255/K1710 confirmed (K255); prior: α (undan 1019 – under 1021); homophone
+702.8	750 39	neutrale	S	E; α
+702.8	7! 6! 66 81 236	{h}änder	MIX:P,P,S,S,S	K255 + K1710 (66=ä, 81=n, 236=der) + E; "7 6" split copy of 76=h
+702.8	eee	Holstein	S	E
+702.8	997 597	til hertog	S	E
+702.9	104 80 45	Carl	S	E
+702.9	40 165 38 165 35 44 87	Friderichs	S	E
+702.10	764	och	S	E
+702.10	AAA	Schleswig	S	E
+702.10	334 139 46 280	allenast lemnad	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “allernast”; α af319<…<armée; 280 = nad (3 occurrences)
+702.11	319 121 30 80 216	afgiörande	S	E
+702.11	618	iag	S	E
+702.12	43	i	S	E
+702.12	59 30 81 282 245	Tönningen	S	E
+702.12	60	u-	S	Brice 60
+702.13	81 38 892 129 87	-ndsättias	S	E
+702.13	618	iag	S	E
+702.14	550	för	S	E
+702.14	99 166 81	Baron	S	E
+702.14	1087	Görtz	S	E; Brice
+702.14	40 33 38 59	fådt	S	E “Fäert”; K
+702.14	104 155 177 134	Capitule-	S	E
+702.15	163	-ra	S	E
+702.15	769	om	S	E
+702.15	40 66 57 282 39 81 53	fästningens	S	E
+702.15	124 232	hade	S	K
+702.16	43 81 57 31 177	in statu	S	E “in statu quo”
+702.17	161	quo	S	K255/K1710 confirmed (K1710); prior: independent reading by Fable (Anthropic API), not checked by a person: E “in statu quo”; grid 161 = quo
+702.17	100 42 33 45 139 47	behållen	S	E “beholden”
+702.17	764	och	S	E
+702.17	550	för	S	E
+702.17	475	-del-	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: α danske473<del<deras480
+702.18	320 266 221	-aktigare	S	320=akt (700.14 S), K255 266=ig (f=17), bender1712 221=are (ytterligare = 1062 274 221)
+702.18	180 79 130 42 86	wilkohr	S	E “wilkohr”
+702.18	1024 59! 33	ut{st}å-	MIX:S,P,S	K255 + K1710 (1024=ut, 33=å) + E "ütstaga"; 59! for 57=st; completed by 703.1 119=ga
+703.1	119	-ga	S	K255 (119=ga, f=40) + K1710 (119=ga); completes 702.18 "utstå-ga" (E "ütstaga")
+703.1	618	iag	S	E
+703.2	238	det	S	E
+703.2	eee 292	Holsteinska	S	E
+703.2	114 163	fara	S	E
+703.3	100 46 29 38 110	bemödde	S	K; E “beswärda”
+703.3	908	sig	S	E
+703.3	CCC	Stettin	S	E
+703.4	42 66 47 230 149	händerne	S	E
+703.4	366	at	S	E
+703.4	948 31	{spel}a	MIX:P,S	K255 + K1710 (31=a); 948 probable
+703.5	621	ifrån	S	E
+703.5	900 245	senaten	S	E
+703.5	124 80	har	S	E
+703.5	618	iag	S	E
+703.5	404	bref	S	E
+703.5	764	och	S	E
+703.5	100 531 282	befalning	S	E
+703.6	1021	under	S	E
+703.6	589	hand	S	K255/K1710 confirmed (K255); prior: E; α (hafwer 588 – hofwet 592)
+703.6	366	at	S	E
+703.6	171 47 110 163	sondera	S	171 = so (segerwisor, M); E “fondera”
+703.6	769	om	S	K
+703.6	dd	Danmark	S	R0000422 img 307 confirms cursive digraph dd (=Danmark; cf. 702.6, 703.17)
+703.7	121 32! 163	giöra	S	E; 32 for ö
+703.7	552	fred	S	M “tigga fred”; α (för 550 – fruktan 557)
+703.8	175 41 119	tigga	S	M “tigga fred”
+703.8	552	fred	S	M
+703.8	149 39 87 274	nesli[g]-	MIX:S,S,S,P	M "nesligt"; 149=ne, 39=e, 87=s, 274=lig (K1710; K255 EM gave ngl; 274 marked P)
+703.8	43 59	-it	S	K255 + K1710 (43=i, 59=t); completes "neslig-it"
+703.8	592 309	hofwet	S	K255 A0073659_00171 & 00174 (wid detta 592 309 = hofwet) + 700.8 (309=wet) + M 'detta hofvet'
+703.9	550 57 48 79 93	för stolt	S	K255 + K1710 (550=för, 57=st, 48=o, 79=l, 93=t); zero slip
+703.9	997	til	S	M “till dato”
+703.9	109 176 232	dato de	S	R0000422 img 307 confirms 109=da (not 169) + 176=to + 232=de (K255 f=101 + E 'de')
+703.10	329	aldrig	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E; α aldeles323<aldrig<ali330
+703.10	621	ifrån	S	E
+703.10	480	derav	S	E
+703.10	336 59 80 32 109	allierad[e] träda	MIX:P,S,S,S,S	R0000422 img 307 shows 336 (tall 6-stem matching 621/176, not 330); 336=allierad (bender1712, K1710 Alliert, 704.1 allierade) + E "allierad"; 336 marked P for subtle 6-stroke and plural -e
+703.10	550 45 33 173 81	förlåtan-	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: 173 = ta (grid)
+703.11	237	-des	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: α der236<des<det238
+703.11	480	derav	S	E
+703.11	983	tal	S	E
+703.11	880 31 357	-rika armée	S	K1710 (880=reich, 31=a, 357=arme) + K255 (31=a)
+703.12	618	iag	S	E
+703.12	49 166 53 175 177 248	prostituera	S	E; M
+703.13	41 121! 43 164	g{lo}ire	MIX:S,P,S,S	K255 + K1710 (41=g, 43=i, 164=re) + M "gloire"; 121! for 141=lo
+703.13	731	mun	S	E; M
+703.13	39 97	ey	S	E; M
+703.13	29 19 148 179	öpna we-	S	M “ej öppna velat” (19 = p, 148 = na)
+703.14	138 59	-lat	S	M; E “welat”
+703.14	618	iag	S	E
+703.14	34 29 86 129 47	början	S	R0000422 img 307 confirms 86=r (identical 6 to 586 on 703.15 directly below) + K255 + K1710 + bender1712 (34=b, 29=ö, 86=r, 129=ja, 47=n)
+703.14	504	eller	S	E
+703.15	928	slag-	S	K255 A0073659_00173 (af 928 43 59=afslagit) & 00201 (hade 928 43 59=slagit) + E 'slaget'
+703.15	39 73	-e{t}	MIX:S,P	R0000422 img 307 gloss reads 'slaget'; K255 + K1710 confirm 39=e; 73 copy slip for 93=t
+703.15	107 46 115! 53 170 87	Com{mi}ss-	MIX:S,S,P,S,S,S	R0000422 img 307 shows 46=m with open 6 stem (vs closed oval 0 in 40 on line below) + K255 + K1710 (107=co, 46=m, 53=s, 170=si, 87=s); 115! slip for 145=mi
+703.15	586	haft	S	E
+703.16	179 40 178 47	wefwan	S	K255 + K1710 confirm 179=we, 40=f, 178=wa, 47=n (wefwan); R0000422 img 307 gloss reads 'i den wefwan'
+703.16	CCC	Stettin	S	E
+703.16	589	hand	S	K255/K1710 confirmed (K255); prior: α
+703.17	138 137	la-‹137›	MIX:S,U	K255 + K1710 confirm 138=la (hand-la-des); 137 unresolved
+703.17	764	och	S	E
+703.17	653	konung	S	E
+703.17	319	af	S	E
+703.17	dd	Danmark	S	R0000422 img 307 confirms cursive digraph dd (=Danmark) + E 'Dännemark'
+704.1	721	mit	S	E
+704.1	47 30 41 72	nögd	S	K; E “nögat”
+704.1	336	allierade	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “med sine Allierda”; α
+704.2	712	mig	S	E
+704.3	40 163 81 53 311 65	Fransöska	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E; 311 = ösk
+704.3	720	minister	S	E
+704.3	714 714	mig mig	S	R0000422 img 308 confirms both are 714=mig (K255 f=70)
+704.4	31 45	all	S	E
+704.4	60 49 880 303	upriktig	S	E
+704.4	61 66 47 293	wänskap	S	E
+704.4	174 146 43 75 149 163 53	temoigneras	S	E
+704.5	714	mig	S	E
+704.5	183	{et}	P	Settled with bender1712 (4 period glosses 'et') and E gloss 'et' ("et marquis de Torcys bref"); marked P because blind K255 EM gave 'en' (K1710 lists 'en (1)')
+704.5	143 86 160 87	marquis	S	E; M (Torcy)
+704.5	110 176 52 35	de Torc-	S	E “de Torcis”; M
+704.6	97 87	-ys	S	E
+704.6	404	bref	S	E
+704.6	615	hwar-	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E; α
+704.6	1026	-uti-	S	independent reading by Fable (Anthropic API), not checked by a person: α ut1024<uti
+704.6	47 148 81	-nnan	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: hwarutinnan; 148 = na (grid)
+704.6	588	han	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “hand”
+704.6	550	för-	S	K255/K1710 confirmed (K255); prior: 
+704.7	1055 31 86	-wisar	S	K255/K1710 confirmed (K255); prior: α (willia 1050 – Wismar 1064)
+704.7	366	at	S	E
+704.7	653	konung	S	E
+704.7	319	af	S	E
+704.7	ff	Frankrike	S	E
+704.8	136 52 93 330 908	kort [med] {alfwar} sig	MIX:S,S,S,P,S	R0000422 img 308 confirms 136=ko (not 130) and clean 330 (not 336); 330=alfwar (settled with bender1712 A0040373_00227_r11 period gloss 'alfwar' and E gloss 'kort mot alfwar'); 330 marked P because [med] is omitted in cipher
+704.9	884 220 982	sak an tag-	S	R0000422 img 308 confirms 884 220 982 = exact K255 A0073659_00191 trigram (884=sak, 220=an, 982=tag) + E 'Saken tage'
+704.9	52 66 42	‹r·ä·h›	U	
+704.10	618	iag	S	E
+704.10	769	om	S	E
+704.10	800	parti-	S	independent reading by Fable (Anthropic API), not checked by a person: E “particulier”; α om769<parti<persohn802
+704.10	43 108 140 253	-i-cu-li-ere	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: grid 108 = cu; 253 single occurrence
+704.10	552	fred	S	K255/K1710 confirmed (K255); prior: M “separatfred” (paraphrase)
+704.11	995 39 86	tiger	S	E
+704.11	956 31	stilla	S	E
+704.12	ff	Frankrike	S	E
+704.12	630	in-	S	Already S at 701.8 & 702.3 (Hollsteinske Interesse) + K255 (f=11)
+704.12	176 42 45 328 39	tohl aldeles e[y]	MIX:S,S,S,S,P	K255 (176=to, 42=h, 45=l, 328=aldeles, 39=e) + E "alderlis"; 39 marked P because [y] is not in this row (704.13 starts with 63=y)
+704.13	63	ey	S	E
+704.13	366	at	S	E
+704.13	ggg	Swerige	S	E
+704.13	1021	under	S	E
+704.13	137 40 178 87	kufwas	S	E
+704.14	540 39 86	fiender	S	K255/K1710 confirmed (K255); prior: K; E “hinder”
+704.14	43 170 47 149 93	i sinnet	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: 93 = t
+704.14	144 40 178	{ha}fwa	MIX:P,S,S	K255 + K1710 (40=f, 178=wa); 144 for 124=ha
+704.14	583	Gud	S	E
+704.15	39 81 120 45 294	Engelske	S	E
+704.15	127 79 138 81 294	Hollandske	S	E
+704.16	764	och	S	E
+704.16	345	andra	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “och andra”; α allierade336<andra<armée357
+704.16	61 32 70 45	wähl	S	E
+704.16	170 47	sin	S	E
+704.16	280 39	-nade	S	K255 (6x: månad, sinnad, lemnad, sinnade) + 702.10 (lemnad) confirm 280=nad, 39=e
+704.17	62 66 86	{h}är	MIX:P,S,S	K255 + K1710 (66=ä, 86=r); 62 for 42=h
+704.17	550	för	S	E
+704.17	56 29 52 130 86	spörjer	S	K255 + K1710 (56=sp, 29=ö, 52=r, 130=je, 86=r) + E "sporrer"; corrects Dudout "spör‹ko›r"
+704.17	373 234 39	är den E-	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: 373 = är; 234 α
+704.18	47 120 45 294	-ngelske	S	E
+704.18	764	och	S	E
+704.18	473	danske	S	E
+704.18	66 31	‹ä·a›	U	
+704.18	53 61 32 47	swän-	S	E “Swenske”
+705.1	294	-ske	S	E
+705.1	910	sin	S	E (705: held-out page)
+705.1	465	correspondence	S	K255 A0073659_00172 (genom sin 465 gefwa = correspondence) & 00200 + bender1712 (464=corresponden); corrects E gloss 'danske'
+705.1	49 33	på	S	E
+705.1	ggg	Swerige	S	E
+705.1	66 86	är	S	K255/K1710 confirmed (K255); prior: K
+705.2	114 52	far	S	K255 + K1710 (114=fa, 52=r); E "farre"
+705.2	158	{före}-	P	Copy slip for 258=före (cf. 705.8 258=före) + E 'der före hafwes'
+705.2	124 40 179 53	hafwes	S	E “hafwat”
+705.2	764	och	S	E
+705.2	121	gi-	S	K255/K1710 confirmed (K255); prior: E “gior”
+705.3	39 86	-er	S	K255 (39=e f=175, 86=r f=321) + K1710; forms "gier" with 705.2 gi-, corrects Fable "-or"
+705.3	890	så	S	K255/K1710 confirmed (K255); prior: E; α
+705.3	231	-dan-	S	K255 (f=30) + K1710 (231=dan); forms "sådant" with 890=så and 59=t (E "sådant")
+705.3	59 42 86 80 83	-t ‹h·r·m·p›	MIX:S,U,U,U,U	K255 + K1710 (59=t closes "sådant" matching E "sådant"; 42=h, 86=r, 80=m, 83=p unresolved word)
+705.3	592 309	hofwet	S	K255 A0073659_00171 & 00174 confirm 592 309 = hofwet
+705.4	180 72	wid	S	180 = wi (wilkohr 702.18, segerwisor M); predicted before the check 705.16
+705.4	589 245	handen	S	K255/K1710 confirmed (K255); prior: α
+705.4	914 274	skadelig	S	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.4	695	man	S	E (validation C03)
+705.4	366	at	S	E
+705.5	86 76 32	‹r·76·ä›	U	
+705.5	707	mera	S	K255 (f=14) + bender1712 (707=mera) confirm 707=mera (corrects v2 '{men}')
+705.5	473	danske	S	E
+705.5	397 43 170 148 33 72	blod i sina åd-	S	397=blod already S at 706.15 (blods droppa) + K255 + K1710
+705.6	166 52 32 81 39 47	-ror än	S	K255/K1710 confirmed (K255); prior: p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.6	120 45 54 93	engelskt	S	K255/K1710 confirmed (K255); prior: p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.6	618	iag	S	E
+705.7	366 232	at de	S	E
+705.7	473	danske	S	E
+705.7	482	dessein	S	K255 A0073659_00182 (482 39 47 = desseinen) + E 'dessein'
+705.7	366	at	S	E
+705.7	41 33	gå	S	E
+705.7	49 22	p‹22›	MIX:S,U	49=p (K255/K1710 + E "på"); 22 unresolved (U)
+705.8	480	derav	S	E
+705.8	258 124 40 178 81 110 53 97	förehafwandes ‹y›	MIX:S,S,S,S,S,S,S,U	K255 (4x: förekomma, företag, förebyggia) + 701.8 + E 'förrehafwande' confirm 258=före
+705.9	40! 997	‹f› til	MIX:U,S	K1710 (997=till) + K255 (997 f=109)
+705.9	1064	Wismar	S	E
+705.9	764	och	S	E
+705.9	CCC	Stettin	S	CCC=Stettin already S at 703.3 & 703.16 (E wrote Stralsund in gloss)
+705.9	890	så	S	K255/K1710 confirmed (K255); prior: E
+705.9	40 163 49	fra{m}-	MIX:S,S,P	K255 + K1710 confirm 40=f, 163=ra; 49 copy slip for 46=m (completed by 705.10 93=t)
+705.10	93 110	-t de	S	K255 + K1710 confirm 93=t (closes fram-t) + 110=de + E 'frambt de'
+705.10	39 40	e{y}	MIX:S,P	K255 + K1710 confirm 39=e; 40 copy slip for y + E 'ey'
+705.10	395	bli	S	K255 (395=blifwa) + K1710 (395=blifw) + E "bliswar"
+705.10	93 182 47	twun-	S	K255 + K1710 (93=t, 182=wu, 47=n); E "tronngen"
+705.10	21 149	-{g}ne	MIX:P,S	K255 + K1710 (149=ne); 21 copy slip for 41=g (2/4 confusion); E "tronngen"
+705.10	366	at	S	E
+705.10	75 33 72 39	gå de	S	K255/K1710 confirmed (K255); prior: E “gar … de”
+705.11	20 73 81 170 40 59	{de}fensift	MIX:P,S,S,S,S,S	K255 + K1710 (73=e, 81=n, 170=si, 40=f, 59=t); 20 slip for 110=de
+705.11	eee	Holstein	S	E
+705.11	366	at	S	E
+705.11	100 59 32 35 135 65	betäckia	S	K255/K1710 confirmed (K255); prior: p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.12	35 64 222	Czar	S	K255 A0073659_00180, 00197, 00198 exact trigram 35 64 222 = c-z-ar (Czar)
+705.12	803	penningar	S	K255 A0073659_00191 (i brist af 803 så wähl) + E 'pennigar'
+705.12	39 60 47 38 892	e[y] undsätt-	MIX:P,S,S,S,S	K255 + K1710 (39=e, 60=u, 47=n, 38=d, 892=sätt, completed by 705.13 86=r); y omitted by scribe in e[y] (39 marked P)
+705.13	86 890	-r så	S	K255 + K1710 confirm 86=r (closes undsätt-r) + 890=så
+705.13	232 49 33	de på	S	K255/K1710 confirmed (K255); prior: p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.13	337	alt	S	K255 (f=22) + bender1712 (337=alt) + E 'alt'
+705.13	677 31	lida	S	K1710 (677=lid, 31=a) + K255 (31=a); E "bide Nöd"
+705.13	81 30 72	nöd	S	E
+705.14	220 892 130 87	ansättjes	S	K255 (f=38) + bender1712 (220=an) + K1710 (892=sätt, 130=je, 87=s); Stenbock wrote 'ansättjes' (pressed/attacked), correcting E gloss 'undsättias'
+705.15	550 1008 274	förtrolig	S	K255/K1710 confirmed (K255); prior: 
+705.15	583	Gud	S	K255/K1710 confirmed (K255); prior: 
+705.15	764	och	S	E
+705.15	100 86 32 59 173 93	berättat	S	p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.15	473	danske	S	E
+705.16	81 63 65	nya	S	E
+705.16	36 43 104 281	Chicaner	S	E; Brice 36
+705.16	180 38	wid	S	E (predicted: 180 = wi)
+705.16	61 33 52	wår	S	E “war”
+705.17	1024	ut-	S	E
+705.17	45 29 87 282	-lösning	S	E
+705.17	618	iag	S	E
+705.17	366	at	S	E
+705.17	145	mi-	S	K255/K1710 confirmed (K255); prior: 
+705.18	59 93	-tt	S	K255/K1710 confirmed (K255); prior: p. 705 reading of 11 Nov 2026 (our reading by sensee with the values of Fable's second proposal, measured once on this held-out page; a value from Fable alone stays probable)
+705.18	40 33 81 260 293	fångenskap	S	E
+705.18	395	bli	S	K255 (395=blifwa) + K1710 (395=blifw) + E "bliswa"
+706.1	79 33 47 41 178 287 59	långwarigt	S	E
+706.2	712	mig	S	E
+706.2	39 63	ey	S	E
+706.2	306 892 129	undsättia	S	E
+706.2	618	iag	S	E; M
+706.2	366	at	S	E; M
+706.2	717	min	S	E; M
+706.3	1019 40 79 97 36 59	undanflycht	S	R0000422 img 309 confirms 36=ch (not 30; gloss reads 'undan flÿcht') + K255 + K1710 (1019=undan, 40=f, 79=l, 97=y, 36=ch, 59=t)
+706.3	1002 110	torde	S	E; M
+706.3	500	Eders	S	E; M
+706.3	86 32	rä-	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: M “rätt”
+706.4	54 93	-{t}t	MIX:P,S	K255 + K1710 (93=t) + M "rätt"; 54 for 59=t
+706.4	759	något	S	M “i något mål”; E “nögat”
+706.4	46 33 70 45	måhl	S	M; E “mehl”
+706.4	914 65	skada	S	M “skada”
+706.4	618	iag	S	E; M
+706.4	580	{gierna}	P	independent reading by Fable (Anthropic API), not checked by a person: α frukt557<gierna<grund581
+706.5	618	iag	S	E; M
+706.5	169 86	ser	S	M “jag ser”
+706.5	145 59	mit	S	M “mitt”
+706.5	93 40 33 81	i fån-	S	E; M
+706.6	260 293	-genskap	S	E; M
+706.6	717	min	S	E; M
+706.6	61 66 45 74 32 52	wälfär-	S	E; M
+706.7	38 87	-ds	S	M “välfärds”
+706.7	764	och	S	E; M
+706.7	79 63 35 133 54!	lyckas	S	E; M “lyckas”; 54 for s
+706.8	717	min	S	E; M
+706.8	685	lik-	S	M “min likkista” (E “lyfs”); α (lid 677 – major 694)
+706.8	135 295	-kista	S	M
+706.9	712	mig	S	E
+706.9	715	mild-	S	K255 A0073659_00170 & 00183 (milde) + 706.9 (mild-e-ligen) + α (714 mig – 717 min)
+706.9	39 275 59 32	-e-ligen tä-	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: 275 = ligen (α; 707.3)
+706.10	69 134 53	-ckes	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “tackes”; 69 = c; 134 = ke (grid)
+706.10	500	Eders	S	E
+706.10	47 33 239 31	nådiga	S	E
+706.10	100 531 282	befalning	S	E
+706.11	65 86	-ar	S	K255 + K1710 (65=a, 86=r); completes 706.10 "befalning-ar"
+706.11	705	med	S	E
+706.11	38 165 40 310	drifwit	S	K255/K1710 confirmed (K255); prior: E “dröfwit”
+706.11	618	iag	S	E
+706.12	54 86 30 154 274	skröplig	S	K; E “strögelig”
+706.12	68 52 66 87 274	brä{ck}lig	MIX:S,S,S,P,S	K255 + K1710 (68=b, 52=r, 66=ä, 274=lig); 87 for 37=ck
+706.12	695	man	S	K255/K1710 confirmed (K255); prior: cf. 705.4
+706.13	714	mig	S	E
+706.13	1019 493	undandragit	S	E
+706.14	60 49 53 33	upså-	S	R0000422 img 309 confirms 60=u (not 66) + K255 + K1710 (60=u, 49=p, 53=s, 33=å)
+706.14	93 42	-th	S	K255 + K1710 confirm 93=t, 42=h; R0000422 img 309 gloss reads 'fasta upsath' (1714 spelling upsåth)
+706.14	45 33 173	låta	S	K255/K1710 confirmed (K255); prior: E “lata”
+706.14	165 81 148	rinna	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “rimna”; grid
+706.15	717	min	S	E
+706.15	911 65	sista	S	E
+706.15	397 64	blods	S	E
+706.15	38 166 49 153	droppa	S	E
+706.15	175 39 47 57	tienst	S	E
+706.16	714	mig	S	E
+706.16	43	i	S	E
+706.16	73 139 81 238	elendet	S	K; E “flundert”
+706.16	647 31 59	kastat	S	E
+706.17	714	mig	S	E
+706.17	39 93 59	ett	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “it”; 93 = t
+706.17	72 30 110 274	dödelig	S	E “dödeligt”
+706.17	43 53 54 48	-i{t} sko-	MIX:S,P,S,S	K255 + K1710 confirm 43=i, 54=sk, 48=o (dödelig-i{t} skott); 53 slip for 59=t
+706.18	59 93 32 245	-tt än	S	K255 + K1710 confirm 59=t, 93=t (closes skott), 32=ä, 245=en (ä-en = än)
+706.18	537 39 93	feldtet	S	K255/K1710 confirmed (K1710, K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E; 93 = t
+706.18	960 168	{strand}sa-	MIX:P,S	K255 + K1710 confirm 168=sa (completed by 706.19 59=t = strandsatt); 960={strand} by E 'Strandt' + α
+706.19	59 290 129	-t samt Ia-	S	K255 (59=t, 290=samt f=5 c=0.60) + K1710 (129=ja)
+706.19	141 60 106 39 81	-lo-u-ci-e-n	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: E “Jalousien”; grid 141 = lo, 106 = ci
+706.19	124 40	haf-	S	K255/K1710 confirmed (K255); prior: E “hafde”
+707.1	110 45 63 35 133	-[de] lycka	MIX:P,S,S,S,S	706.19 ends 124 40=haf-; 110=de queried '110?' in transcription (110 marked P); 45 63 35 133=lycka
+707.1	110 115 81 170 40 59	defensift	S	E “defensiv”
+707.1	65 120 163 47	agera-n-	S	E
+707.2	110	-de	S	E
+707.2	43 81 52 33 72 59	inrådt	S	K255/K1710 confirmed (K255); prior: E “Radt”
+707.2	31 45 247 42 29	al{er}hö-	MIX:S,S,P,S,S	K255 + K1710 (31=a, 45=l, 42=h, 29=ö); 247=er probable
+707.3	75 297	-gste	S	K255/K1710 confirmed (K255); prior: independent reading by Fable (Anthropic API), not checked by a person: α sta295<ste<tet300
+707.3	583	Gud	S	E
+707.3	245 152	ännu	S	K255 + K1710 (245=en, 152=nu -> ennu/ännu)
+707.3	764	och	S	E
+707.3	180 47 281	[e]winner-	MIX:P,S,S	K255 + K1710 (180=wi, 47=n, 281=ner) + E 'ewinnerlig'; initial e omitted by scribe (180 marked P)
+707.3	275	-ligen	S	K255 (275=ligen, f=14); E "förmerlig"
+707.3	649	klag-	S	E “klagat”
+707.4	717 31	mina	S	E
+707.4	540 39	fiende-	S	E
+707.5	86	-r	S	E
+707.5	40 33	få	S	E
+707.5	910	sin	S	E
+707.5	608	hug-	S	608 280 = hug-nad + 699.2 hugneligt + α (597 hertog – 611 hunger)
+707.5	280	-nad	S	K255 (6x) + 702.10 + 704.16 confirm 280=nad (corrects v2 gloss misalignment 'öfwer')
+707.6	783	öfwer	S	R0000422 img 309 shows crossbar 7 in 783 (matching adjacent 714 and 764, not 183); 783=öfwer (K255 f=20 c=0.75 + K1710 + E gloss 'ofwer mig')
+707.6	714	mig	S	E
+707.6	114 59 175 120	fattige	S	K
+707.6	128 87 59 167	hustru	S	R0000422 img 309 confirms 167=ru with crossbar 7 (not 161) + K255 + K1710
+707.6	764	och	S	E
+707.7	384 87 48 66 139 149 53	barn s{i}älenes	MIX:S,S,P,S,S,S,S	K255 A0073659_00169 (384 245=barnen) + E 'och börn ... Sielens' + K255/K1710 (87=s, 66=ä, 139=le, 149=ne, 53=s); 48 copy slip for 43=i
+707.7	100 38	bed-	S	E
+707.8	86 29 40 179 45 169	-röfwelse	S	E

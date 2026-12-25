@@ -1,0 +1,40 @@
+[
+ {
+  "title": "Kod St telegram 45945/II to Rittmeister Kniaziolucki, 5 October 1920: a cleaner copy, now partly readable",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.633, part 2, PDF pp. 107-108",
+  "link": "https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_633_2.pdf#page=107",
+  "reason": "Known system and known message: the Hughes copy of the telegram withdrawn as catalogue id 9418 (other copies in 640/3 pp. 36, 38, 39). This copy settles most doubtful groups. targets/kodst1920/fit.py on the 82 body groups gives the digit permutation 7028316945, score 101.7 against -85.9 for the best of six in-group digit shuffles, margin 122.9; 71 of 82 mapped groups are in the framework. With key.tsv it reads in part: '... należy natychmiast zakomunikować atamanowi. Proszę za[wiad]ować główn[ego] atamana [o] następujące[m]: rosyjscy bolszewicy z[amierzają] w tych dniach ... na główn[ego] atak... ma na ... cel wydan[e] ... pieniędzy. Zamach ma[ją wykonać] oficer[owie] i żołnierze z tej ...'. That is a warning of a Bolshevik attempt on Ataman Petliura. Words in square brackets are supplied. Not published here: the coordinator may add it to targets/kodst1920."
+ },
+ {
+  "title": "Pencil key 'Klucz Proletarij', introduced 15 May 1920",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.626, part 1, PDF p. 20",
+  "link": "https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_626_1.pdf#page=20",
+  "reason": "Digit-pair table, marked incomplete by the bureau, on a 58th Division to XII Army message (Zhytomyr 17 May, read 18 May). 01=5 03=8 05=н 06=6 13=г 14=2 15=е 16=а 17=ь 18=б 19=ч 21=ф 22=и 24=м 25=к 27=з 30=п 31=р 32=ж 33=о 35=д 38=ю 40=а 44=7 45=л 47=г 51=б 53=с 58=к 59=у 62=т 64=ш 65=3 66=д 74=1 84=в 86=р 94=я 95=щ 97=т. Tested on 6994 (22 May 1920): 43% and 31% of pairs covered at the two phases, no reading. It is not the table of 6955."
+ },
+ {
+  "title": "Polish 'Ch' cipher change of 1 September 1919 with a worked example",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.647, part 1, PDF pp. 3-6",
+  "link": "https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_647_1.pdf#page=3",
+  "reason": "The Polish army's own system, with the example read on the page: 35468 12293 45863 59815 64766 15688 37614 26644 87688 09238 = 'Oddziały nasze zajęły Bobrujsk'."
+ },
+ {
+  "title": "Two cipher telegrams from Paris to Klopstock at the American Legation in Warsaw, signed Tasker",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.647, part 1, PDF pp. 109-110 (pencil folios 107-108)",
+  "link": "https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_647_1.pdf#page=109",
+  "reason": "Rejected by the second reader: public commercial code, and a duplicate. research/hunt_2026-12-22/wbh_d/held.json already holds both sheets as Bentley's Complete Phrase Code. Its reading of p. 109: New York has telegraphed following: 100,000 United States army shirts, pure wool, 16 dollars 80 cents per dozen; 40,000 75 per cent wool blankets, 3 dollars 75 cents each, c. & f. Danzig, subject to our confirmation. Tasker. The sheet itself shows 'armyshirts' and 'danzg' in clear, which fits. P. 110 is only partly decoded there (kukib New York, elgaz Direct, umbuk Through, rebyh Settle with). The Bentley values were not looked up again: the repository has no copy of the code book."
+ },
+ {
+  "title": "Catalogue 6955, station 22 intercept of 18 May 1920: read in large part",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.646, part 1, PDF p. 25",
+  "link": "https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_1.pdf#page=25",
+  "catalogue_id": 6955,
+  "reason": "Russian, homophonic digit pairs 10-43, key recovered from the ciphertext alone; repeated by the second reader with a separate solver run: -2.725 per four-letter group against a best of -3.135 and a mean near -3.36 for 20 shuffled controls. About 173 of 207 signs (84%) stand in passages that read as sense. Reading, with slips corrected: '[к]аждой губернии и в каждую губернию(?) на квадра... требуемые настоящей телеграммой сведения прошу передать по прямому проводу не позднее один два ч[асов] ... один пять мая. Получение настоящей телеграммы прошу под[твердить]. Нр семь четыре три ...'. English: '... of each province and to each province ... the information required by this telegram please transmit by direct wire not later than 12 o'clock ... 15 May. Please confirm receipt of this telegram. No. 743 ...'. Open: 'на квадра...', the word before 'один пять мая', and the end after the number. 'настоящей телеграммой' replaces the lane's 'части ... телеграммы и'. The catalogue entry is no longer an open cipher; the coordinator should act on it."
+ },
+ {
+  "title": "Catalogue 6964, PRIMA to KWINTA no. 88, 2 July 1920: read in large part with the TRUD table",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.667, part 2, PDF pp. 35-36",
+  "link": "https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=35",
+  "catalogue_id": 6964,
+  "reason": "Read with a known key, and not new: targets/trud1920/NOTES.md already says the table reads 6964 at shift 99; only the edition was missing. Score -3.65 per four-letter group against bests of -4.50 (1,000 order shuffles) and -4.48 (1,000 table shuffles). About 114 of 154 signs (74%) stand in passages that read as sense. Reading: 'Новоград-Волынск. Директиву вашу за нр ... четыре девять шесть дробь сек получил. Начполештарм один кон [name] и военком [name, ...помпончковск...]. Зашифровал(?) ... арм Шаповал(?)'. English: 'Novograd-Volynsk. Received your directive no. ...496/sek. Chief of field staff, First Cavalry Army, [name], and military commissar [name].' Open: the start of the directive number and the surnames."
+ }
+]

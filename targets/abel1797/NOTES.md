@@ -1,6 +1,6 @@
 # abel1797: Christoph Konrad Abel (Wuerttemberg minister in Paris) to Duke Frederick II, 1797-1799: nomenclator rebuilt and validated
 
-Status: in progress (17 Nov 2026 update by the contributor: read in part, 18 of 24 words of the unglossed passages sure = 75.0 % by the strict rule, 23/24 with the probables; six codes found with glosses of the time in Bü 700-701, glossed_codes.tsv; one code, ut, still open. Integration check of 14 Nov 2026: 14/24 = 58.3 %, see below. Catalogue lead 2037 points to this folder.)
+Status: in progress (17 Nov 2026 update by the contributor: read in part, 18 of 24 words of the unglossed passages sure = 75.0 % by the strict rule, 23/24 with the probables; six codes found with glosses of the time in Bü 700-701, glossed_codes.tsv; one code, ut, still open. Integration check of 14 Nov 2026: 14/24 = 58.3 %, the first reading's figure before the 17 Nov glosses; the current strict figure is 18/24 = 75.0 % (reconciled 20 Dec 2026, below). Catalogue lead 2037 points to this folder.)
 
 Contributor's status: read in part (contributed by Brice Dudout, Europe chiffree, with Claude Opus 5.5 agents; 28 Oct 2026). Not in catalogue.json (only Wolzogen 1792-93 for Wuerttemberg: nos 525, 578, 579), not in leads.json, no target, no DECODE record.
 Every enciphered passage seen has a contemporary decipherment in the file, so the content is EXISTING. What is new: the key K3 as a validated table, 24 words read from passages with no clear text, and one correction of a later gloss.
@@ -22,17 +22,18 @@ Web search (Abel / Konradin Abel, Paris 1797, Chiffre; Cryptiana): no edition or
 
 ## Remaining gaps
 
-- Code ut in Bü 699 Bild 75 (1 word) - blocker: not-attempted; not found glossed in Bü 700 (42 images) or Bü 701 Bild 35-173 (17 Nov 2026); Bü 701 Bild 1-34 only partly examined at reading size
+- Code ut in Bü 699 Bild 75 (1 word) - blocker: not-attempted; not found glossed in Bü 700 (42 images) or Bü 701 Bild 35-173 (17 Nov 2026); Bü 701 Bild 1-34 only partly examined at reading size; 20 Dec 2026, two attempts blocked: first the cloud allowlist, then www2.landesarchiv-bw.de itself down (connect timeout from curl and Chrome, refused from WebFetch). Next place to look besides Bü 701 Bild 1-34: A 16 a Bü 703 (Cabinet letters to Abel, 1797-1799, plink ?f=1-515053), not opened
 - hb ("hier") probable by sense and its place in the code list; ending of oi ("sicher-") not marked in Bild 75 - blocker: not-attempted
 - No unglossed passage of 300 signs or more found in Bü 696-702 (every enciphered passage opened carries its decipherment of the time): K3 cannot be re-tested on new unglossed text - blocker: no-key-material
-- Bü 706 (Normann, another table) and the 1798 second system (Bü 699 Bild 20, 22, 53; also Bü 700 Bild 3, 10) - blocker: not-attempted
+- Bü 706 (Normann, another table): read on 24 Dec 2026 with the table of A 16 a Bü 402, see `targets/normann1801`; that table is not Abel's (0 of 8 known codes agree) and gives nothing for ut or hb. Still open here: the 1798 second system (Bü 699 Bild 20, 22, 53; also Bü 700 Bild 3, 10) - blocker: not-attempted (20 Dec 2026: images not reachable, host refused by the network allowlist; second pass the same day: www2.landesarchiv-bw.de down)
+- The keys: A 74 i Bü 24, A 17 Bü 77,4 (Auflösung von Chiffren 1737-1806), E 70 a Bü 469 (Chiffre 1801-1811, for Bü 706) found in the finding aids, not opened - blocker: not-attempted (LABW viewer down 20 Dec 2026)
 - Hoelzle 1937 - blocker: not-attempted; not seen
 
 ## Escalation
 
 - [x] siblings: Bü 696, 699, 702 sorted piece by piece (contributor); Bü 700 all and Bü 701 Bild 35-173 searched on 17 Nov 2026 (all glossed); Bü 706 not
 - [x] clear-pages: every glossed passage seen used to build K1-K3
-- [ ] known-keys: the chancery's own keys (A 11 Bü 66, L 6 Bü 1392, A 74 i Bü 24) not online, not seen
+- [ ] known-keys: the chancery's own keys not seen. 20 Dec 2026, second pass, Archivportal-D copy of the LABW finding aids (the OLF itself was down): A 74 i Bü 24 is the cross-reference the finding aid gives for Bü 696, 702 and 703 (no unit record online); A 17 Bü 77,4 "Auflösung von Chiffren" 1737-1806 (2 manuscripts and some sheets, plink ?f=1-2953910) and E 70 a Bü 469 "Chiffre der Gesandtschaft, ihre Ablösung und Verbesserung" 1801-1811 (Normann's period, plink ?f=1-705345) found; A 11 Bü 66 not found; L 6 Bü 1392 is "Salz- und Weinhandel mit Bayern und der Kurpfalz", so its citation as a key file is doubtful. Whether any is imaged could not be checked
 - [ ] print: Obser only; Hoelzle 1937 not seen
 - [x] key-rebuild: K3 rebuilt from the glosses and tested on a held-out glossed piece
 - [x] retry: the four codes and six probable words searched in Bü 700-701 (17 Nov 2026): candidate meanings found in period glosses, with the doubtful applications marked in the reading
@@ -65,3 +66,56 @@ Verified for the maintainer before merging PR #563 (Brice Dudout). The PR carrie
   "Es konnte keine Verbindung zum Datenbankserver hergestellt werden" today).
 
 The follow-up key `key_K4.tsv` (SHA-256 `c39ef35b6c04ff6f87524e529a182b1b0d77683d9a0b1e30ec786ee6b2e35e65`) files the additions and disputed applications. The held-out result still uses the original K3 bytes.
+
+## 20 Dec 2026: integration and escalation pass (this project)
+
+Not the contributor's work; his files are unchanged.
+
+- **The two strict figures.** 14/24 = 58.3 % (integration check of 14 Nov) counts the first reading of 28 Oct. The
+  glosses the contributor found in Bü 700-701 on 17 Nov made sw (twice), ka and ps sure, giving 18/24 = 75.0 %. The
+  right current figure is 18/24 = 75.0 % (fraction_read 0.75); the 58.3 % is superseded, not wrong.
+- **Image work blocked.** The four planned steps (Bü 701 Bild 1-34 at reading size; ut and hb glosses in Bü 696-702;
+  Bü 706; whether A 11 Bü 66, L 6 Bü 1392, A 74 i Bü 24 are digitised) all need www2.landesarchiv-bw.de (viewer, finding
+  aids) or www.landesarchiv-bw.de (plink). Both were refused by this cloud session's network allowlist (proxy
+  connect_rejected, not a bot check). No image was seen, so nothing moved. Next session: allow those hosts, or use a browser.
+- **Web search for the keys.** DDB and Archivportal-D search (Gesandtschaft Paris 1797, A 11): no digitised key found. The A 11
+  hit returned is "Kabinett: Landschaft". This is not conclusive without the Landesarchiv's own finding aids.
+- **ut, tried by the code order.** The code list runs roughly alphabetically (uh werden, ux Württemberg, vf wollte), so ut
+  falls in we-/wi-/wu-. The idiomatic fillers for "von sicherer ... weiss" (Hand, Quelle, Seite) do not fit that place, and
+  no we-/wi- word is forced. ut stays unresolved and nothing is added to the count.
+- Status unchanged: in progress, read in part, 18/24 strict.
+
+## 20 Dec 2026: second pass, image steps rerun (this project)
+
+Not the contributor's work; his files and credits are unchanged.
+
+- **Image host down.** The allowlist block is gone, but www2.landesarchiv-bw.de (viewer, image server `bild_zoom/bild.php`,
+  online finding aids) did not answer: TCP connect timed out from this machine (curl, ports 80 and 443, several tries) and in
+  the user's Chrome (ERR_CONNECTION_TIMED_OUT), and WebFetch's network got ECONNREFUSED. www.landesarchiv-bw.de answered
+  (its plink redirects to www2). The Wayback Machine has no copy of the images. Steps 1-3 (Bü 701 Bild 1-34, the ut and hb
+  glosses, Bü 706) could not be done; no image was seen and nothing in the reading moved.
+- **Step 4 done through Archivportal-D** (it carries the LABW finding aids; its Anubis page clears by waiting, no CAPTCHA).
+  Results in `## Escalation` (known-keys) and `## Remaining gaps`. New sibling: A 16 a Bü 703, "Schreiben des Kabinetts an
+  den württ. Gesandten Christoph Konrad Abel in Paris", Nov 1797 - Jul 1799, contents include "Anweisung an Abel, geheime
+  Meldungen zu chiffrieren"; the Cabinet's replies may carry the same nomenclator and so ut or hb. Bü 702's record says "Einige
+  Berichte sind chiffriert". The DDB item records carry only a placeholder image; the images are served by LABW alone.
+- **Count unchanged:** 18/24 sure (0.75); 6 holes ({Nach}, {Geist}, {wollte}, {sicherer}, {hier}, ‹ut›). Short-text floor
+  (at most 2 holes) not met; open-avenues tier (80 %) not met. Status stays in progress.
+
+## Transcription doubts
+
+Not re-checked on 20 Dec 2026 (image host down); listed for the next image session, to be settled enlarged, no overlay:
+- Bü 701 Bild 157: the group recorded 01 in "nach Spanien" (Spanien needs e = σ); affects ld = nach and 33 = s.
+- Bü 699 Bild 75: date "1[2 or 5]. julii 1798"; oi has no flexion mark there (ending of sicher- not given); ut not seen glossed.
+- Bü 702 Bild 17: "angegriffen" has one 20 after 67 on the image, two in the transcription (score unchanged, doubles collapse).
+
+## Maintainer decisions, 20 Dec 2026
+
+- The strict count stays 18/24: hb, oi's ending, ld, 33 = s and vf's role are not settled on an image, so they stay holes
+  (conservative reading, doubtful-signs rule not applicable without the images).
+- L 6 Bü 1392 is kept in the key list only as the contributor's citation, marked doubtful: the finding aid's title for it
+  is a salt and wine trade file. Not corrected in his files.
+- The image host being down is recorded as `not-attempted`, not as a blocker from outside the text: the steps are workable
+  once www2.landesarchiv-bw.de answers.
+- No page; target stays `Status: in progress`.
+

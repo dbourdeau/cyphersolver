@@ -1,6 +1,6 @@
 # Wessel, 24 March 1771 — English translation
 
-Cipher letter (Polish pigpen cipher), Archiwum Państwowe w Łodzi 39/592/0/1.4/142, scans 4981_s26–s29, left column. Translation of the Polish reading in `reading.md`. The addressee is called "WP." (Your Honour), with the polite third person ("niego" = you); it is rendered here as "you". Words in the reading that are only probable or restored (see `reading.md`) are translated by their established sense; the one unresolved word is marked.
+Cipher letter (Polish pigpen cipher), Archiwum Państwowe w Łodzi 39/592/0/1.4/142, scans 4981_s26–s29, left column. Translation of the Polish reading in `reading.md`. The addressee is called "WP." (Your Honour), with the polite third person ("niego" = you); it is rendered here as "you". Words in the reading that are only probable or restored (see `reading.md`) are translated by their established sense, except one, which is marked.
 
 **Article 1 (1mo).** The news expressed in your first letter would have pleased me greatly, had it proved true; and I ask you to let me know whether any of it has not come true.
 
@@ -12,7 +12,7 @@ Cipher letter (Polish pigpen cipher), Archiwum Państwowe w Łodzi 39/592/0/1.4/
 
 **Article 5 (5ta).** To the Voivodess of Bełz I send my most humble respects. Please assure her of my unchanging and steadfast attachment to her person.
 
-**Article 6 (6ta).** I ask you not to involve yourself at all in the projects, in the "kończyńskie" assemblies (word unresolved: referent not identified) or in the false rumours they spread. Be sure that everything will go according to our intentions, and that I shall soon have the opportunity to employ you properly, usefully and with honour to yourself. Farewell.
+**Article 6 (6ta).** I ask you not to involve yourself at all in the projects, in the "korczyńskie" assemblies (word not certain; Korczyn assemblies, as proposed by Jakub Frąckiewicz in issue #2693; which ones is not established) or in the false rumours they spread. Be sure that everything will go according to our intentions, and that I shall soon have the opportunity to employ you properly, usefully and with honour to yourself. Farewell.
 
 ## Confirmation by the plaintext reply
 
@@ -23,3 +23,4 @@ The plaintext reply of 10 April 1771 (right column of the same scans, the text u
 - Article 2: the third transcription pass gives "wieczystą" (perpetual, agreeing with "diffidencye") instead of the earlier conjecture "wieczyście" (perpetually); the sense is unchanged ("renewing a perpetual distrust").
 - Article 2: "w Senacie" is now certain (formerly restored); article 4: "nayprędziey" (as soon as possible) is now certain.
 - No change of sense elsewhere.
+- 23 Dec 2026 (blind fourth transcription): article 6 "korczyńskie" (Jakub Frąckiewicz, issue #2693) replaces "kończyńskie"; 25 words became certain and 3 are open again, with no change of sense.

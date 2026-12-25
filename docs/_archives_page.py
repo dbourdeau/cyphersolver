@@ -79,7 +79,16 @@ TOWNS = {'Bogotá': [4.71, -74.07], 'Canberra': [-35.28, 149.13], 'Santiago de C
          'Middlebury': [44.01, -73.17], 'Ithaca': [42.44, -76.50], 'Des Moines': [41.59, -93.62], 'Durham': [35.99, -78.90],
          'Columbia': [34.00, -81.03], 'Dearborn': [42.32, -83.18], 'Carlisle': [40.20, -77.19], 'Stanford': [37.43, -122.17],
          'Bethlehem': [40.61, -75.37], 'Lexington': [37.78, -79.44], 'Sigmaringen': [48.09, 9.22], 'Wertheim': [49.76, 9.52],
-         'Montevideo': [-34.90, -56.19], 'Brno': [49.19, 16.61], 'Kostelec nad Orlicí': [50.12, 16.21], 'Mount Vernon': [38.71, -77.09], 'Châlons-en-Champagne': [48.96, 4.36]}
+         'Montevideo': [-34.90, -56.19], 'Brno': [49.19, 16.61], 'Kostelec nad Orlicí': [50.12, 16.21], 'Mount Vernon': [38.71, -77.09], 'Châlons-en-Champagne': [48.96, 4.36],
+         'Preston': [53.76, -2.70], 'Riga': [56.95, 24.11], 'Managua': [12.14, -86.25], 'Wellington': [-41.29, 174.78],
+         'Carpentras': [44.06, 5.05], 'Popayán': [2.44, -76.61], 'Bern': [46.95, 7.45], 'Nottingham': [52.95, -1.15],
+         'Kyiv': [50.45, 30.52], 'Freiburg im Breisgau': [47.99, 7.85], 'Grenoble': [45.19, 5.72], 'Welshpool': [52.66, -3.15],
+         'Veroli': [41.69, 13.42], 'Göttingen': [51.53, 9.93], 'Maidstone': [51.27, 0.52], 'Aylesbury': [51.82, -0.81],
+         'Norwich': [52.63, 1.30], 'Birmingham': [52.48, -1.90], 'Aberystwyth': [52.41, -4.08], 'Taunton': [51.02, -3.10],
+         'Laval': [48.07, -0.77], 'Rouen': [49.44, 1.10], 'Haddington': [55.96, -2.77], 'Leeds': [53.80, -1.55],
+         'Plymouth': [50.37, -4.14], 'Hertford': [51.80, -0.08], 'Gloucester': [51.86, -2.24], 'Sens': [48.20, 3.28],
+         'Athens': [37.98, 23.73], 'New Delhi': [28.61, 77.21], 'Saint Paul': [44.95, -93.09], 'Frankfurt': [50.11, 8.68], 'San Miguel de Tucumán': [-26.81, -65.22],
+         'Carlisle, Cumbria': [54.89, -2.93], 'Durham, England': [54.78, -1.58]}
 
 
 def gazetteer():
@@ -87,7 +96,7 @@ def gazetteer():
     sys.path.insert(0, str(HERE.parent / 'tools'))
     import atlas_places as AP
     names = {**AP.gazetteer(json.loads((HERE / 'atlas.json').read_text(encoding='utf-8'))), **TOWNS}
-    return names, lambda t: AP.place_in(t, names)
+    return names, lambda t: t if t in names else AP.place_in(t, names)   # the exact town first: 'Durham, England' is not 'Durham'
 
 
 def place_of(r, find):

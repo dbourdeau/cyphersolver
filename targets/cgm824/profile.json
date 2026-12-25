@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "target": "cgm824",
+ "title": "A trick to make parsley grow at once, vowels as figures, Munich, BSB, Cgm 824, f. 66r, about 1400 (contributed)",
+ "documents": [
+  {
+   "id": "cgm824",
+   "read": "read",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Cgm 824, f. 66r",
+   "year": 1400,
+   "date": "about 1400",
+   "country": "Germany",
+   "route": "unknown",
+   "language": "Latin",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 43,
+    "distinct": 16,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BSB scan bsb00128092_00136.",
+    "image_quality": "good",
+    "notes": "Only the eight coded words are in transcription.txt; the clear words are given in NOTES.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The vowels are figures: a = 1, e = 2, i = 3, o = 4, u = 5. The other letters stand for themselves.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading found by the contributor in web searches and in this repository, nor in the AI Decipherment Register (HCPortal, our copy). The catalogue gives no text. Sudhoff printed other pieces of this book in 1912; this one was not found there. Not checked: Ploss 1962 and Eis 1960, which both use this manuscript.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "published key",
+  "human_role": "Luca Di Santo directed the work and sent it. No person is recorded as having compared the text with the image.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude (Claude Code), version not stated, for Luca Di Santo",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Text typed from the page image by the contributor's AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "The library's catalogue (Schneider) already explains the figures; the contributor applied them.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers: key applied again by script (decode.py --check). The coded words were read on the scan and agree with the transcription.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The library's catalogue (Schneider) already explains the figures; the contributor applied them.",
+  "key_evidence": "The key is in the catalogue, and the words complete the clear Latin around them.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 8 of 8 words; a word that needs a mended letter, or is doubtful or open, is a hole",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "Known key from the catalogue; eight words."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bsb-catalogue",
+    "role": "key or decipherment used",
+    "note": "Schneider’s description explains the vowel figures; gives no text"
+   },
+   {
+    "who": "disanto",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3486)"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "cgm824",
+    "label": "Munich, Bayerische Staatsbibliothek, Cgm 824, f. 66r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 8,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Eight coded words in a short Latin recipe; the rest is in clear: \"Recipe cor caprinum et sagwinem eius simul ad aliquam cultellam et semina ibi intus petrosilium et pone in fundo pigwedinem intus et crescit immediate etc.\"",
+    "note": "Words are counted as the reading divides them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3486 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "The coded words were read on the scan and agree with the transcription."
+    }
+   }
+  ]
+ }
+}

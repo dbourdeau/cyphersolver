@@ -33,3 +33,7 @@ The reading above is unchanged: the reader made it on the decoding before the re
 - manuscript L06 g4, `600` read `600-` (bar): no sure value either way.
 
 No word above is read as a result: the page stays decoded in part, not read.
+
+## Clear copy paired (23 Dec 2026)
+
+This page is the third leaf of N° 31 (6 Jun 1798). Its text is in the chancery clear copy on v0308 right, v0309 left, `cleartext_n31.txt`. The partial reading above was made before the pairing and is unchanged; `decryption_v0310.txt` is now the output of table v4.

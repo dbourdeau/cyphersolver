@@ -1,4 +1,4 @@
-# English translation — Letter 5, cipher part, fols. 44r-44v: Willem Lodewijk of Nassau to Johann VII, [spring 1620]
+# English translation — Letter 5, cipher part, fols. 44r-44v: Willem Lodewijk of Nassau to Johann VII, [dated 13/23 December as read, no year on the sheet]
 
 Working translation, close to the text; […] = unresolved word; nomenclator signs stay in brackets.
 

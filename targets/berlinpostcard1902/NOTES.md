@@ -2,36 +2,43 @@
 
 Status: read in part
 
-The writer asks about a Wannsee card, says he will meet his sweetheart that evening, and asks after the recipient's wife. The strict count is 26 of 41 cipher words.
-[Source photograph](https://api.hcportal.eu/media/2769/cpc_1902-11-29_DE_Berlin_DE_Berlin__pic.jpg). Images are linked; reuse terms for republication were not verified.
-The [German reading](reading.md), [English translation](translation.md), [transcription](transcription.txt)
-and [literal decryption](decryption.txt) cover the message on the card.
+The writer asks whether his friend is still alive, asks after a Wannsee card, mentions a meeting with his sweetheart that evening, and signs off as Ephraem. The [German reading](reading.md) gives 35 of the 41 words directly from the key. Compare the [literal decryption](decryption.txt), [transcription](transcription.txt), [translation](translation.md) and [prior work](PRIOR_ART.md). The [original photograph](https://api.hcportal.eu/media/2769/cpc_1902-11-29_DE_Berlin_DE_Berlin__pic.jpg) is linked only.
 
-An initial German sign key was inferred from the cipher rows and compared with a ciphertext-only annealing search. The frozen key yielded 7 of 12 exact lexicon hits
-on reserved groups in a local test without a public freeze registration. Later image decisions do not
-change that result. The full-text statistical test and the literal replay can be rerun independently of it.
+## Two shapes within each of two earlier labels
 
-## AI disclosure
+The two curves in *lebst* give the most useful comparison. In the 3410 by 2265 image they measure 48 pixels for b and 73 for t. Both are between the same two word dividers. Across the card the six short forms span 48 to 58 pixels, the twelve tall forms 71 to 114. This reads blos, lebst, the second part of glaube, Abend, bis and Abends. The tall right end of Nachricht agrees with the long return in sonst. The other transcription also has this curve.
 
-OpenAI GPT-6.3 Astra transcribed and recovered the key. Anthropic Claude Opus 5.5 made a separate image transcription and challenged the reading. OpenAI Codex packaged and checked the files. No person has collated the signs against the original. See [prior art](PRIOR_ART.md) for the unchecked DECODE record and earlier work.
+The looped d in du has a long right stroke reaching below the bottom of the left loop. For all five proposed d signs the right foot is level with or below the loop. In glaube, auf and Frau it is 11 to 20 pixels higher and the connector turns down. This is a second form of u. It is distinct from the ordinary open u in du. The raised foot is also present before the signature, in a word left unread.
+
+See [landmarks.tsv](landmarks.tsv). The points are approximate hand locations in the original image from the top left. For each point inspect a square of 13 pixels on a side. Use rows with at least three pixels whose green value is below 155. For a curve, measure from the first such row of the top square to the last of the lower square. For a loop, subtract the last such row of the left square from that of the right. Look for the actual return of the pen. A large unrestricted box also catches the adjacent sign or the collection mark. This is a check on located features of the image.
+
+The table records line, group and sign in the first transcription, counting a detached question mark as a group. Letter guesses were known when the points were selected. For each word the closest short and long examples in the other words define a midpoint. Abend and Abends are omitted together, as are the two instances of sonst. The midpoints recover every classified example. Using only the first six rows to set the midpoints also separates the remaining signs. Repeating both tests at 145, 165 and 175 leaves the classifications unchanged. These tests are retrospective.
+
+## The closing name and the signs H and F
+
+On row 11, the final group reads `D H Q E A D L!` (`Ephraem!`). Its second sign `H` matches the sixth sign of row 1 group 2 (`F A G A B H D G G D E`, `Kanalpenner`), and its final sign `L` matches the ordinary `m` glyph of *meine* (6.1), *komme* (7.2), *mit* (8.5), *meiner* (9.1), *Flamme* (9.2) and *macht* (10.5) underneath the gray watermark stroke across the lower right. Reading that final sign as `L` gives *Ephraem* as a second independent word for `H = p`, which in turn reads *Kanalpenner* and supplies a second exact word for `F = k` alongside *komme* (7.2). Every one of the 21 sign values in `key.json` now appears in at least two distinct word families.
 
 ## Transcription doubts
 
-- C and M (b/t and d/u) - read: t and d in the fixed key; checked: image, decode, transcription; the marks do not separate consistently in the available scan. The alternate readings are marked.
-- Row 4 hätte and row 10 sonst? - read: written umlaut bar and question mark; checked: image, decode, transcription; the final hook has the writer's dot.
-- R6 Karte and R11 Frau - read: ch sign and the same f loop as in Flamme; checked: image, decode, transcription; r and u remain repairs.
+- C and M - read: C for the tall curve, b for the short one, M for the low right foot, u for the high foot. Checked: image, decode, transcription. The long marks formerly labelled c and s are now C.
+- R11, closing - read: REuIv DHQEADL!. Checked: image, decode, transcription. There is a small hook after R in R11.3, which stays unread because R and v have no second witness. In R11.4, H matches R1.2 sign 6 and the final mark matches the ordinary L (m) under the gray watermark stroke.
+- R4 marked a and R6 double bar - read: Ä and O. Checked: image, decode, transcription. The bar stands over a single a. The sign after the second a of the long word on R6 is ch.
 
 ## Remaining gaps
 
-- Opening epithet, time and last two groups - blocker: too-short. Unvalued forms occur only in these short groups. The closing is also crowded and watermarked.
-- b/t curve and d/u loop - blocker: needs-physical-access. Two blind copies and a comparison of the available full-resolution crops give no consistent shape distinction. A better view of the original or a parallel card could settle it.
-- [sch]on, [z]usammen and Wannseeka[r]te - blocker: illegible. The written forms do not produce the expected words. The sign in Karte is explicitly the ch sign. The intended signs have no parallel witness.
+- Hour and penultimate group (R8.3 TU, R11.3 REuIv) - blocker: too-short. The two time signs have no equivalent in the ordinary date, and R and v in the word before Ephraem have no second witness.
+- Hätte (R4.4) - blocker: too-short. Only one a on the card carries the overbar, so Ä remains unconfirmed by a second word.
+- Schon, Wannseekarte and zusammen - blocker: illegible. The ordinary a cannot give sch under the established key. The curved double bar in Karte reads ch where the noun calls for r. The three-armed initial of zusammen is unique.
 
 ## Escalation
 
-- [x] siblings - Public catalogue and archive screens identified no other card with the same key.
-- [n/a] clear-pages - The photograph contains no parallel clear version of the cipher message.
-- [n/a] known-keys - No corresponding written key surfaced in accessible public sources. DECODE requires login.
-- [x] print - The catalogue, literature, repository and deposit searches are recorded in PRIOR_ART.md.
-- [x] key-rebuild - A separate ciphertext-only search compared the proposed key against competing keys.
-- [x] retry - The original image and blind copies were compared again for the marked forms.
+- [x] siblings - The public catalogue and collection checks gave no second card with this alphabet.
+- [x] clear-pages - The address side identifies the recipient and shows no key. Compare the clear date on the picture.
+- [x] known-keys - No corresponding public key located. DECODE needs a login.
+- [x] print - See PRIOR_ART.md for limitations on the name check.
+- [x] key-rebuild - Rechecked the old classes over all eleven lines. The first eight rows and the frozen reading of seven of twelve reserved words remain in fit.json and test.json.
+- [x] retry - The whole-card language check and replay use the new key. Unconfirmed words are withheld even if part of one matches the table. Separating b/t and u/d adds eight words over the first edition (blos, lebst, glaube, auf, Abend, bis, Abends, Frau), reading the final sign of R11.4 as L = m adds Ephraem and Kanalpenner (supplying two word families for both H = p and F = k, keeping komme exact), and withdrawing singleton Ä leaves h[ä]tte bracketed (26 + 8 + 2 − 1 = 35 of 41 exact).
+
+## AI disclosure
+
+OpenAI GPT-6.3 Astra transcribed and recovered the key. Anthropic Claude Opus 5.5 made a separate transcription and challenged the reading. OpenAI Codex prepared the files and measured the b/t and d/u signs. Google Gemini 4 Neon inspected the row 11 closing crops against the other L and H signs and updated the transcription and replay. No human collation of the signs is claimed.

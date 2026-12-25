@@ -1,0 +1,249 @@
+{
+ "schema_version": 1,
+ "target": "reichlin1798",
+ "title": "Bavarian minute from St. Petersburg, 12 Oct 1798, on Hompesch and the Order of Malta (BayHStA Gesandtschaft St. Petersburg 26): clear text of the time; key rebuilt from it and tested",
+ "documents": [
+  {
+   "id": "p123",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft St. Petersburg 26, image 123",
+   "date": "12 Oct 1798",
+   "year": 1798,
+   "country": "Bavaria",
+   "route": "Bavarian legation, St. Petersburg -> the Elector, Munich",
+   "places": {
+    "from": "St. Petersburg",
+    "to": "Munich"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The minute itself, in clear; the groups stand above the underlined words.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 186,
+    "distinct": 104,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/p123.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other. 5 of 186 groups have a figure in doubt."
+   }
+  },
+  {
+   "id": "p124",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft St. Petersburg 26, image 124",
+   "date": "12 Oct 1798",
+   "year": 1798,
+   "country": "Bavaria",
+   "route": "Bavarian legation, St. Petersburg -> the Elector, Munich",
+   "places": {
+    "from": "St. Petersburg",
+    "to": "Munich"
+   },
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The minute itself, in clear; the groups stand above the underlined words.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 201,
+    "distinct": 119,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/p124.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other. 9 of 201 groups have a figure in doubt."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "Numbers of one to three figures for German words, syllables and letters, in no visible order; only the underlined words of the text are in cipher.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 168,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 164,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "names"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "notes": "entries counts 98 grade A and 66 grade B values of key.tsv."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The sheet is the minute in clear.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/outils/cle_mots.py",
+   "verification/outils/mesure_places.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "First attempt on images 900 pixels wide: most figures in doubt.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Images 123 and 124 at full size, each copied by two blind agents: 382 of about 388 groups agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Words of image 123 cut by hand between their groups: 46 grade A and 45 grade B values; after the test, 98 and 66 from both images.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Key from image 123, frozen, measured once on image 124: 63 of 65 grade A values found in the word (0.969), best of 5,000 permuted keys 0.446; bar 0.80 and 25 places.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, DECODE public search (Reichlin, Hompesch, Gesandtschaft): no key or edition found; printed correspondence and Cryptiana not searched. The lives of Hompesch were not opened.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Values cut from the underlined words of the minute, whose groups stand above them.",
+  "first_break": false,
+  "key_evidence": "Tested key (verification/cle-A.tsv, image 123 only): 63 of 65 grade A values found in the word on image 124, best permuted key 0.446. key.tsv adds image 124 afterwards and has no test of its own.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "volume found and brought in; copies, key and test by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1798",
+    "note": "the minute is in clear; the key was taken from it"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "66 grade B values",
+    "blocker": "workable",
+    "detail": "one place each"
+   },
+   {
+    "item": "about fourteen overwritten figures and a few groups not cut",
+    "blocker": "workable",
+    "detail": "other minutes in the same volume may repeat them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "p123",
+    "label": "Minute of 12 Oct 1798, image 123",
+    "transcription": "transcription/p123.txt",
+    "contemporary": "reading/p123.md",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/p123.md",
+    "translation": "reading/p123-124_en.md",
+    "summary": "The Elector is advised to persuade Grand Master Hompesch to resign of his own will, in return for support; a new treaty with the Turks leaves Malta, if retaken, to the Order. Clear text of the time.",
+    "reading_review": {"grade": "A", "by": "PR review of #3366 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Clear text of the time, not a decipherment of ours. Connected German sentences; a few doubtful words are marked. The English summary agrees. Image 123 not opened in this review."},
+    "note": "The reading file gives the clear text of the time: nothing is deciphered here."
+   },
+   {
+    "doc": "p124",
+    "label": "Minute of 12 Oct 1798, image 124",
+    "transcription": "transcription/p124.txt",
+    "contemporary": "reading/p124.md",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/p124.md",
+    "translation": "reading/p123-124_en.md",
+    "summary": "St. Petersburg sent Hompesch 200,000 roubles in bills, then couriers to stop payment in Naples after Malta fell; the writer advises laying the plan before the Russian court at once. Clear text of the time.",
+    "reading_review": {"grade": "A", "by": "PR review of #3366 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Clear text of the time, not a decipherment of ours. Connected German sentences; a few doubtful words are marked. The English summary agrees. Image 124 left opened: text and groups agree with the transcription in the lines compared."},
+    "note": "The reading file gives the clear text of the time: nothing is deciphered here."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

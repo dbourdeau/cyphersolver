@@ -3,13 +3,13 @@
 English of `reading.md`, one notice at a time.
 
 ## 1894-11-28 · Gallica bpt6k556074s, view f4
-> MM. No news since Paris; are you happy or [?not] with Nevers, and [?well]? Will you pass through Clermont? I love you, [?yours].
+> MM. No news since Paris; are you happy or [?not] with Nevers, and well? Will you pass through Clermont? I love you, [?yours].
 
 ## 1894-11-29 · Gallica bpt6k5560755, view f4
-> The same notice as 28 November, printed again: MM. No news since Paris; are you happy or [?not] with Nevers, and [?well]? Will you pass through Clermont? I love you, [?yours].
+> The same notice as 28 November, printed again: MM. No news since Paris; are you happy or [?not] with Nevers, and well? Will you pass through Clermont? I love you, [?yours].
 
 ## 1894-12-19 · Gallica bpt6k556095v, view f4
-> M. M. Received your 2 letters. Rest, [?please], take [?care] of yourself. I hold out my [?arms] to you. I love you.
+> M. M. Received your 2 letters. Rest, please, take care of yourself. I hold out my arms to you. I love you.
 
 ## 1894-12-26 · Gallica bpt6k556102x, view f4
 > M. M. In good health, but s. tr. (abbreviated, not expanded) far from you. Would like to see you, to write to you, to take courage again. I love you.

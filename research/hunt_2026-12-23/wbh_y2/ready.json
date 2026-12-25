@@ -1,0 +1,84 @@
+[
+ {
+  "title": "Two cipher telegrams from Chicherin to Béla Kun, nos. 687 and 696, May 1919",
+  "year": 1919,
+  "date": "No. 687 is dated 20 May 1919, 05.50; no. 696 has lost its beginning; both were logged at 20.15 on 23 May 1919 (the log's next date heading is 24/5/1919, PDF p. 56)",
+  "correspondents": "Georgy Chicherin, Moscow, to Béla Kun, People's Commissar, Budapest",
+  "place": "Moscow to Budapest, intercepted at Wilno",
+  "language": "German probable (the clear phrases are German)",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.635, part 5, PDF pp. 53-54 (pencil folios 650-651)",
+  "folio_note": "Typed log sheets 160-161 of the Polish radio station Wilno, headed 'Budapeszt de Moskwa'. No. 696: 73 five-digit groups survive. No. 687: 231 groups, with the clear phrases 'mit begeisterung aufgenommen stop' and 'stop telegrafiere chiffriert, wie diese frage steht stop'. Its header gives 290 words, about 40 more than the sheet carries with address and signature, so groups may be missing. One typed column is faded, so about one group in nine has a doubtful digit.",
+  "cls": "C",
+  "importance": 4,
+  "solvability": 3,
+  "difficulty": 4,
+  "status": "Unread. No decipherment on the sheets.",
+  "why": "The head of Soviet foreign policy writes in cipher to the leader of the Hungarian Soviet Republic, and asks for an answer in cipher.",
+  "score_note": "The groups look like page plus position in a book. Leaving out seven groups above 410, the first three digits run up to 409 and are odd in 64 of 66 readable groups of no. 696 and 187 of 200 of no. 687, as if the clerk used right-hand pages. Neighbouring groups are on nearby pages more often than chance (5,000 shuffles: p below 0.001 in both). In no. 696 the last two digits are 1-20; in no. 687 groups with 1-10 and groups with 11-51 come in runs, which would fit letters spelled out between whole words. A code table or a dictionary is not excluded, but the spread of pages does not follow the alphabet of ordinary German text. Sixteen groups repeat in no. 687. Too little repetition to read without the book.",
+  "verify": "Transcription in research/hunt_2026-12-23/wbh_y2/chicherin_kun_1919.txt, checked by a second reader; three overtyped or unclear groups are listed there. Look for another copy in Hungarian or Russian archives, then test German books of about 410 pages that both offices could own.",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio files.",
+  "links": [
+   {
+    "label": "Scan, p. 53",
+    "href": "https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_635_5.pdf#page=53"
+   },
+   {
+    "label": "Scan, p. 54",
+    "href": "https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_635_5.pdf#page=54"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_y2; second reader 23 Dec 2026",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "On-disk PDF I_301_8_635_5.pdf, pp. 53-54, read at full size twice",
+    "extent": "Two telegrams, 304 five-digit groups, about 270 of them read without a doubtful digit; pp. 51, 52, 55 and 56 read as context, no reading there",
+    "cipher": "No. 687: 55555 73209 83809 40308 1???? 27514 35205 33126 07933 ... 21924 04701 15306; no. 696: ... 40902 36315 40707 40108 13305 ... 33111 01103"
+   },
+   "prior_art": {
+    "decode": "The repository's harvested DECODE digests (research/catalogue_harvest/decode) searched for Tschitscherin, Chicherin and Bela Kun: no record. The live site was not consulted.",
+    "tomokiyo": "One general web search (23 Dec 2026) found no such telegrams. The site and publications themselves were not consulted.",
+    "lasry": "One general web search (23 Dec 2026) found no such telegrams. The site and publications themselves were not consulted.",
+    "edition": "Web searches in German, Hungarian, Russian and English (23 Dec 2026) found no printing of nos. 687 or 696. Not opened: Bak 1971, Dokumenty vneshnei politiki SSSR vol. II, the Hungarian document volumes. targets/kun1919 says Bak's telegrams run from 25 June to 8 July 1919, after these.",
+    "literature": "Same searches: no decipherment found. Grajek's survey of Polish-Soviet codebreaking came up, but was not opened here for these numbers."
+   },
+   "key_check": "No key on the file. Different from targets/kun1919 and targets/rakovsky1919 (letter transpositions) and catalogue 7069 (five-letter groups). Tested by the second reader: page parity, page adjacency, position runs, and page spread against a German word list. No candidate book was tested.",
+   "duplicates": "known.py run for the shelfmark, Tschitscherin and Bela Kun: no entry for these telegrams. The two are one record because they share sender, addressee, log entry and group form; that they share one key is likely, not proved.",
+   "searches": [
+    {
+     "query": "Repository: known.py, I.301.8.635",
+     "result": "No hits"
+    },
+    {
+     "query": "Repository: known.py, Tschitscherin",
+     "result": "Kopp traffic of other files in the hits shown; none with these numbers"
+    },
+    {
+     "query": "Repository: known.py, Bela Kun",
+     "result": "targets/kun1919 and catalogue 7069 traffic, July 1919"
+    },
+    {
+     "query": "Repository: groups 40902, 73209, 83809",
+     "result": "No copy of these telegrams"
+    },
+    {
+     "query": "Web: Tschitscherin, Béla Kun, May 1919, cipher, nos. 687 and 696 (German, Hungarian, Russian, English)",
+     "result": "No printing or decipherment found; result lists and snippets only"
+    },
+    {
+     "query": "Repository: groups 73209, 40902, 83809 in research and targets",
+     "result": "No other copy seen"
+    }
+   ]
+  }
+ }
+]

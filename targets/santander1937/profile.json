@@ -1,0 +1,201 @@
+{
+ "conditions": {
+  "attack": "ciphertext-only",
+  "human_role": "Supplied the task and the catalogue entry; will review and send the report.",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "published key"
+  ],
+  "models": [
+   "Muse (Meta)"
+  ],
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Searched 2026-12-18: web, García Larragan index, criptohistoria.es, Boletín Enigma; SIFNE's own note on the leaf asks for information on the key, i.e. unread in 1937."
+  }
+ },
+ "documents": [
+  {
+   "cleartext_in_document": "separate passages",
+   "country": "Spain",
+   "date": "17 May 1937",
+   "id": "sifne9249",
+   "language": "Spanish",
+   "length": {
+    "distinct": 37,
+    "file": "transcription.txt",
+    "measured": false,
+    "tokens": 63,
+    "unit": "symbols"
+   },
+   "pages": 1,
+   "places": {
+    "from": "Santander",
+    "to": "Valencia"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "read": "not read",
+   "route": "Santander (station SR, La Albericia) -> Valencia (station EDV 1); heading: Albacete from Albericia",
+   "shelfmark": "Archivo Histórico del Ejército del Aire, A00122, stamped leaf 00062 (pencil 83); scan AHEA004 p. 7",
+   "transcription": {
+    "by": "llm from images",
+    "corrections": 1,
+    "image_quality": "fair",
+    "notes": "L1 group 6 first read 6517, against the catalogue snippet's 6317; a fresh image check on 2026-12-24 corrected it to 6317. Doubts listed in NOTES.md.",
+    "source": "AHEA004 (ahea004-A00122.pdf) page 7, rendered at 400 dpi"
+   },
+   "year": 1937
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "fraction_read": 0.0,
+  "gaps": [
+   {
+    "item": "The key ('clave É')",
+    "blocker": "no-key-material",
+    "detail": "Not in the A00122 leaves examined; SIFNE itself asked for information on it in May 1937. May survive in Republican air-force records; needs the archive."
+   },
+   {
+    "item": "Ciphertext-only recovery",
+    "blocker": "too-short",
+    "detail": "63 units; the annealing solver fails the matched control at this length (best 31.75% letter accuracy), so no solver output is reported."
+   },
+   {
+    "item": "More ciphertext in the same table",
+    "blocker": "needs-physical-access",
+    "detail": "Further Santander→Valencia 'clave É' telegrams in the SIFNE series or CTV files would make a pooled attack possible; the published AHEA batches (AHEA004-AHEA011) were all read in the 21 Dec 2026 sweep, without a hit."
+   }
+  ],
+  "key": "none",
+  "method": "not solved",
+  "verification": [
+   "none"
+  ]
+ },
+ "schema_version": 1,
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "access",
+   "result": "worked",
+   "what": "Downloaded AHEA004 and AHEA011 PDFs from the catalogue page links; rendered pages at up to 400 dpi."
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "literature search",
+   "result": "failed",
+   "what": "Searched for a published/contemporary decipherment of SIFNE 9249 and for the 'clave É' (web, García Larragan index, criptohistoria.es, Boletín Enigma)."
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "result": "worked",
+   "what": "Transcribed the four cipher lines from the 400 dpi render; settled two digit doubts against the image (group 7 = 6497 confirmed; group 6 first read 6517 and corrected to 6317 by the 2026-12-24 re-check; the catalogue snippet gives 6317/6437)."
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "statistics",
+   "result": "worked",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Unit counts over the 63 two-symbol units (37 distinct), repeat and pattern analysis (ABCABCA at units 20-26); system identified as the standard Civil War homophonic letter table."
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "key from source",
+   "result": "ruled out",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tested the AHEA011 Clave Vigilancia table (forward, digit-swapped, reversed stream)."
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "key from source",
+   "result": "ruled out",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tested the published Clave Luna and Clave SAFO tables (criptohistoria.es)."
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "result": "failed",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Simulated-annealing homophonic solver scored with the shared es-modern order-5 model, no spaces; a dictionary-bonus variant was also built and dropped."
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "result": "failed",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Matched control: 63-letter Spanish plaintext, random homophonic table, same distinct-symbol count profile. Solver reached at best 31.75% letter accuracy (300k iterations) and 15.87%/11.11%/19.05% at 5M iterations, with fluent false Spanish. The solver does not recover the control, so no output on the real cipher is reported."
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "key from source",
+   "what": "Tested Clave Lealtad and Clave F (criptohistoria.es), each forward, digit-swapped, reversed and with offset pairing.",
+   "result": "ruled out",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "what": "Crib-seeded control: with a correct 10-letter crib frozen the solver recovered 68.25% of the control (vs 11-32% unseeded). Also measured that the true control plaintext scores worse (-117.1) under the LM than the solver's wrong outputs (-82 to -89), so LM score alone cannot certify a reading at this length.",
+   "result": "partial",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "crib testing"
+   ]
+  }
+ ],
+ "system": {
+  "diacritics": {
+   "note": "The leaf notes '(Todas las É acentuadas)': the cipher symbol is the letter É, written with its accent; two occurrences, both in line 3.",
+   "used": true
+  },
+  "digit_groups": {
+   "separation": "spaces",
+   "width": "2"
+  },
+  "distinct_symbols": 37,
+  "homophones": {
+   "used": true
+  },
+  "key_order": "not applicable",
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "summary": "Homophonic substitution on two-digit figures 01-99 plus the symbol É, transmitted in four-figure groups (two letters); no word divisions; the so-called 'clave É', key unknown.",
+  "symbol_kind": "digits and letters",
+  "types": [
+   "homophonic"
+  ]
+ },
+ "target": "santander1937",
+ "title": "Santander to Valencia cipher intercept SIFNE 9249, 17 May 1937 (catalogue 4559)"
+}

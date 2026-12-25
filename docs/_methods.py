@@ -177,4 +177,4 @@ PAGE_METHOD = {
     'voynich': (NOT, 'none', 'Plain or simply enciphered European languages were tested and excluded; no reading.'),
 }
 # pages that report several targets, each with its own profile (the badge takes the first method in METHODS order)
-PAGE_PROFILES = {'vatican': ['vatican5']}
+PAGE_PROFILES = {'vatican': ['vatican5'], 'blackseal1874': ['blackseal1874aug', 'blackseal1874sep']}

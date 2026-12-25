@@ -17,14 +17,14 @@ chascun commence a se lasser de la guerre a cause des miseres qui s'en sont ensu
 changement. {Si aussy par disgrace le contraire advenoit, l'armée qui resteroit debout, composée des nations
 subjectes a sa dite majesté, seroit preste pour recueillir les reliques de ceste deffaicte, avec lesquelles on
 demeureroit assez puissant pour [arr]ester le cours de la victoire audit ennemi, [q]ue s'a[?] (?) les dites deux
-armées. S'il le veult (?) continuer les secours que le [?] donne en [?] et les estendre en encores (?) autres
+armées. Ele veult continuer les secours que le [?] donne en [?] et les estendre en encores (?) autres
 provinces, [c']est d'autant plus incommoder [315]; mais si elle ne vouloit porter tant de despence a la fois, qu'(?)
 il lu[y] est [a] considerer que pour} le bien general des affaires. Il est cependant que {ses secours cessent,
 lesquelz, regardant a ce qui} s'est passé, apportant peu d'advancement pour le so[blot]ire (?) d'Iceulx, et
 plustost causent la ruine {des dites provinces que leur soulagement; n'y ha (?) que les forces estant debiles et
 quasy} egales de part et d'aultre, elles n'entreprennent rien de grand, se contentant de prendre quelques petites
 villes de peu d'importance, dont l'ennemy se rend puis apres maistre a son tour, ou en attaque d'aultres a mesme
-temps desquelles il se prenant (?). Estant a croyre qu'il serviroit plus a leur repos {de se resouldre a tenir
+temps desquelles il se prenant. Estant a croyre qu'il serviroit plus a leur repos {de se resouldre a tenir
 [d e u n e s a c m l s] (?) ensemble, moiennant qu'on [n] (?) lesditz ennemis. Suivront la guerre dedans les
 provinces, seroient contrains d'acquerir (?) a leur (?) [?] le veoiant presser, que commencent ainsy [?]
 renouveleroit (?) les esperances, [?]eroit oublier les miseres passées et esleveroit les courages des catholiques a}
@@ -145,3 +145,9 @@ about the difficulty of changing "so many thousands of men".
 - C40: start, "[a p o n l e]".
 - C41: `A A D` before "de penser".
 - A reads **n** in "en[c]ores", "d'autant", "despence" and "cessent", against GLYPHS.md.
+
+## Pass 5 (20 Dec 2026)
+
+- C12: `S'il le veult (?)` -> `Ele veult`: `g m e3 | d S 36 p z4` = e l e | u e u l t (9-shaped g, m, epsilon; d, tall S, 36, hooked p, z4); there is no s or i sign, "ele" is the cipher's spelling of elle (as "si ele" on f. 48r C34). crops/p5_48v_C12.jpg.
+- Clear text before "estant a croyre": `prenant (?)` -> `prenant`: plainly written "prenantt" (doubled t). crops/p5_48v_band2.jpg.
+- Checked, no change: C19 "n'y ha (?)" (the fourth sign is a cross with a bar through it, X = u rather than x = a); C23 "renouveleroit (?)" (the sign after o. is the small ∂ = e, not Q; signs e e n o uu e l e r o i t); C39 "Ils (?)" (φ ꝑ, null strokes, ꝫ and a small cross after it: "ils" + e? not settled); C40 "d'eux (?)" (`n g x e3 X oH`: a and e signs stand inside). crops/p5_48v_C19.jpg, C23z, C39z, band3.

@@ -1,0 +1,181 @@
+# Key table of Philip III's cipher of 1610 as published by Alberto Garvia Garcia (Zenodo 10.5281/zenodo.24174363, CC BY 4.0, section 6; copy of 13 Nov 2026).
+# Grade: C = matched with a contemporary clear text (siblings I 242,42 = A, 48 = B, 47 = C, 33 = D; references are line labels in his dossier), M = several observations or revisable transfer, I = contextual only (no direct parallel).
+# Not a complete key: these are the values the report lists for I 242,29 (the full dossier has 133 entries, some equivalent to older labels). nula = null. Values are the contributor's; the siblings' decipherments were not seen here.
+group	value	grade	references
+10	a	C	A01, A02, A03, A05, A06, A07, A09, A10, A11, B01, B02, B03, C02, C05, D01
+13	d	C	A10
+14	b	C	A02
+18	f	C	A08, A12, B08
+20	a	C	A04, C01, D04
+21	h	C	C01
+24	h	C	A01, A04, A07, A11, A12, D01
+25	e	C	A01, A02, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B06, B07, B08, C04
+26	l	C	A01, A02, A04, A05, A07, A08, B01, B02, B03, C02
+28	n	C	A04, A05, A06, A07, A09, A10, A11, A12, B01, B02, B03, B04, B07, C01, C03, C05, C06, D01
+29	p	C	A05, A10, D01, D04
+32	r	C	A01, A03, A07, A09, A14, B01, B03, B07, C03, C04
+33	s	C	A01, A03, A11, A12, A13, B02, B03, B04, C04, D05
+34	t	C	B02
+37	y	C	A02, A03, A05, A06, A07, A08, A09, A12, B01, B03
+38	c	C	A01, A12
+40	i	C	A04, A07, A12, B03, D03
+47	ca	C	A03, A05, A08, A09, B01
+49	ci	C	A07, A10, B01, B07, B08
+51	co	C	A04, A05, A09, A11, B07
+52	cu	C	A01, A05, A07, A10
+53	da	C	A09
+54	de	C	A02, A03, A10, A12, A13, B01, B02, B03, B05, B08, D05
+55	o	C	A02, A05, A06, A07, B03, B06, B08, D04
+56	di	C	A11, B03, B04, C03
+57	do	C	A05, A10, A11, D01
+66	na	C	A11, B02
+68	ni	C	B07
+69	no	C	A08, B01
+70	u	C	A02, A03, A04, A05, A06, A07, A08, A10, A11, B01, B07, D01, D03
+72	ra	C	A03, A10, A12, B02, B03
+73	re	C	A02, A04, A10, A11, B02, B07, B08, C05
+74	ri	C	A04, A06, A11, A12, B03
+76	ro	C	A08
+10+	aa	C	D01
+101	aviso	I	sin paralelo directo
+102	avisareis	C	A12
+114	bien	I	sin paralelo directo
+241	trato	I	sin paralelo directo
+242	tregua	C	B05
+26+	ll	C	B06, C05
+28~	∅ (nula)	M	sin paralelo directo
+58~	∅ (nula)	M	sin paralelo directo
+B	me	C	A12, B01, D01
+O	is	C	A09, A11, B01, C05
+R	que	C	A03, A06, A08, A11, B02, B07, C05
+e	mu	I	sin paralelo directo
+m	as	C	C04, C05
+n	es	C	A01, A04, A06, A11
+p	os	C	A04, A11, B07
+δ	que	C	A01, A02, A04, A07, A09, A10, A12, B01, B08, C02, C05, D02
+ba	pa	C	A03, A12, B03, B07, C06
+be	pe	C	A14, C03
+bi	pi	C	D05
+bo	po	C	A01, A06, A07, A11, C04
+bu	pu	C	C05
+fo	so	M	sin paralelo directo
+je	se	C	A03, A06, A11, A12, B01, B03, B08, C06, D01
+U01	buena	I	sin paralelo directo
+U08	pues	C	B04
+cel	effecto	C	C02
+cla	ta	C	A02, B01, B03, C05
+cle	te	C	A09, A12, B01
+clo	to	C	A04, A11, B04
+clu	tu	C	B02
+fal	la	C	A01, A02, A10, A11, B03, B05, D04
+fol	lo	C	A12, B04, B08, D02
+ji?	si	C	C03
+mel	er	C	A08, A11, A12, B01, B07, B08
+sa?	sa	C	C06
+su?	su	C	C04
+xol	go	C	A09, A11
+gelb	mando	C	A09
+nclo	esto	C	A09
+# Added 17 Dec 2026 from issue #2529 (dbauchau, with Claude Opus 5.5): the values of the 49 signs that the three leaves I 242,35, I 242,59 and I 242,60 give and that the 74 rows above do not have. Taken from the contributor's mechanical decryption (`contributor_bauchau_242_35_59_60/decryption_*.txt`); his siblings' clear texts behind the first 74 rows were not seen.
+# Grade here (decided at the integration, 17 Dec 2026): C = the sign stands in the pair I 242,59 / I 242,60 at a place where the other leaf has a C-graded sign with the same value (the two decodes were made separately, but the contributor used I 242,60 as a crib for I 242,59, so this is not blind); M = the sign occurs two or more times with one value in these three leaves and has no such pair; I = once. None of these values is matched with a contemporary clear text, so C here is weaker than C above.
+# Not in this table: 55 signs of the three leaves that have no value (66 tokens; list in NOTES.md). The sign 'e' = mu (row above) looks like a null in 'Magestad' (I 242,35 H1) to the contributor: doubtful.
+8	ados	I	242,60: 1 token
+12	c	M	242,35/59/60: 9 tokens
+15	a	C	242,60: 14 tokens; aligned in the pair 242,59 / 242,60 with 20 (= a, C)
+17	c	M	242,35/60: 2 tokens
+19	g	M	242,35: 2 tokens
+27	m	M	242,35/59/60: 31 tokens
+30	e	M	242,35/59/60: 62 tokens
+35	e	M	242,35/60: 25 tokens
+36	ja	M	242,59/60: 2 tokens
+39	j	M	242,35: 6 tokens
+42	bio	I	242,35: 1 token
+43	bi	M	242,35/60: 3 tokens
+45	i	M	242,35/59: 4 tokens
+58	du	M	242,35: 2 tokens
+60	o	C	242,35/59: 21 tokens; aligned in the pair 242,59 / 242,60 with 55 (= o, C)
+65	o	M	242,35/59/60: 8 tokens
+67	ne	M	242,35/59/60: 7 tokens
+75	u	C	242,60: 9 tokens; aligned in the pair 242,59 / 242,60 with 70 (= u, C)
+77	ro	I	242,35: 1 token
+83	ados	I	242,59: 1 token
+133	estado	M	242,60: 2 tokens
+172	gente	M	242,35: 2 tokens
+230	lareina	I	242,35: 1 token
+257	V.A.	M	242,35: 5 tokens
+C	mi	M	242,59/60: 3 tokens
+F	que	M	242,35: 2 tokens
+V	de	C	242,59: 2 tokens; aligned in the pair 242,59 / 242,60 with 54 (= de, C)
+boz	por	M	242,35/59: 3 tokens
+bru	como	M	242,35/59/60: 11 tokens
+cee	efecto	I	242,59: 1 token
+cli	ti	M	242,35/59/60: 13 tokens
+fel	le	M	242,35/59/60: 11 tokens
+fil	li	M	242,35/59/60: 6 tokens
+fle	mente	M	242,35/59/60: 3 tokens
+gel	manda	M	242,35/60: 6 tokens
+ja	sa	M	242,35/59/60: 6 tokens
+ji	si	M	242,35/59/60: 14 tokens
+jo	so	M	242,35/59/60: 10 tokens
+ju	su	M	242,35: 4 tokens
+na	a	C	242,35/59: 67 tokens; aligned in the pair 242,59 / 242,60 with 20 (= a, C)
+ne	e	M	242,35/59: 10 tokens
+ni	i	C	242,60: 4 tokens; aligned in the pair 242,59 / 242,60 with 40 (= i, C)
+pump	reina	I	242,35: 1 token
+x	de	C	242,35/59: 25 tokens; aligned in the pair 242,59 / 242,60 with 54 (= de, C)
+xal	ga	M	242,35/59/60: 6 tokens
+xe	ge	I	242,35: 1 token
+xp	da	C	242,59: 2 tokens; aligned in the pair 242,59 / 242,60 with 53 (= da, C)
+xul	gu	M	242,35/59: 2 tokens
+zel	dinero	M	242,59/60: 3 tokens
+# Added 23 Dec 2026 (Brice Dudout, with Claude Opus 5.6): values of signs that had no row above, from two letters of Philip III to the Count of Fuentes in the same cipher whose clear leaf of the time is bound beside them (BNE Mss/8695 vol. 1, f. 40, 5 March 1610, and f. 13, 21 February 1610). Folder contributor_dudout_bne8695/.
+# Grade C = matched with that clear leaf, both neighbours in place. No row above is changed; three of them do not agree with these letters (36, 42, 77): see corrections.tsv in that folder.
+pun	Rey de Francia	C	f40 A02 "el [pun] hazia"; control A01 has the same
+pan	Rey	C	f40 E02 "del dicho [pan] como"; f13 A08 "deste [pan] por"
+155	Flandes	C	f40 D02 "a [155] que"; f13 A02 "de [155] y"
+156	Francia	C	f40 B01 "de [156]"; f13 A08, A17; controls D02, E01
+ye	paz	C	f40 D02 "la [ye] con"
+glip	ninguna	C	f40 D04 "en [glip] parte"; f13 A18 "de [glip] manera"; control A10 (written glic)
+fla	mucho	C	f13 A04 "mireis [fla] por"; Dudout's gloss in I 243,18; in f40 A05 the clear leaf has another small word (la or ta)
+hin	para que	C	f40 A02 "hazia [hin] los"; f13 A02 "estado [hin] este"
+dar	cuidado	C	f40 E03 "[ya dar] y me lo"; control A09
+ya	particular	C	f40 E03 "con [ya] cuydado"
+pla	remedio	C	f40 A05 "en el [pla] y"; E05
+gla	necesario	C	f40 E05 "el remedio [gla] pues"; clear abbreviated
+216	secretario	C	f40 C01 "al [216] de mi"
+194	inconveniente	C	f40 A03 "los [194]s que"
+188	hermano	C	f40 D05 "a mis [188]s pueda"
+171	expresa	C	f40 D03 "clausula [171] que"; clear abbreviated
+237	tanto	C	f40 D08 "entre[237] ireis"
+bosp	capitula	C	f40 D03 "procure [bosp]r debaxo"
+pi	qualquiera	C	f40 D07 "impedir [pi] cosa"
+zin	despues	C	f40 D07 "que [zin] quisiesen"; control A04
+zo	daño	C	f40 D06 "y [zo] con"
+per	rebeldes	C	f40 A02 "los [per] poblasen"; E02
+lo	prevencion	C	f40 A01 "las [lo]es que"
+fur	negocio	C	f13 A15 "este [fur] se sacara"
+dir	conviene	C	f13 A09 "[dir] que"; A15 "que [dir] y"
+219	seguridad	C	f13 A08 "poca [219] que"
+217	secreto	C	f13 A11 "de [217] lo"
+len	prudencia	C	f13 A12 "con la [len] que"
+plo	Roma	C	f13 A17 "vaya a [plo] estareis"
+hil	orden	C	f13 A19 "tener [hil] mia"; control A06
+yal	Principe	C	f13 A01, A17; clear abbreviated
+du	conde	C	f13 A01 "de [du]"; control A02; Dudout's gloss in I 243,18
+yi	persona	C	f13 A04 "su [yi]"; control A14; clear abbreviated
+pe	qual	C	f13 A06 "de lo [pe] he"
+fi	s	C	f40 A02, A03, D02, D05; f13 A06 "[fi] bien" (= si there: ji and fi are hard to tell apart)
+mol	or	C	f40 A02, D04, E03 "conf[mol]me"; settles "mel = or" in the alignment of I 243,18
+11	b	C	f40 A02 "po[11]lasen"; f13 A05, A07, A10
+22	f	C	f40 D04 "ni [22]ortificaran"
+41	ba	C	f40 D03 "de[41]xo"
+80	u	C	f40 D06 "tit[80]lo"
+62	im	C	f40 D06 "[62]pedir"
+t-	qui	C	f40 D07 "[t-]siesen"
+g	cho	C	f40 E02 "di[g] Rey"
+d'	mo	C	f13 A09 "[d']strando"
+59	am	C	f13 A05 "[59]paro"; control A03
+16	uisa	C	f13 A04 "ha a[16]do"
+mil	ir	C	f13 A07 "seru[mil]me"
+A	ma	C	f13 A02, A14, A18
+66+	ña	C	f13 A13 "a[66+]dir": two dots over 66 (na)

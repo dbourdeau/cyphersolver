@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "target": "manjarrez1924",
+ "title": "Messages in the \"clave Manero\" to Froylán Manjarrez, Havana, March 1924: two texts (contributed)",
+ "documents": [
+  {
+   "id": "12b",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_1739, PDF p. 23",
+   "year": 1924,
+   "date": "6 March 1924",
+   "country": "Mexico",
+   "route": "Adolfo de la Huerta, Frontera -> Froylán Manjarrez, Havana (no. 422, second part)",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 152,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scan of the folder; typed copy in issue #3492.",
+    "image_quality": "fair",
+    "notes": "The maintainers opened the page on 24 December 2026; the groups agree as far as they can be followed at the size used."
+   }
+  },
+  {
+   "id": "15",
+   "read": "not read",
+   "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_1739, PDF p. 23",
+   "year": 1924,
+   "date": "7 March 1924",
+   "country": "Mexico",
+   "route": "Adolfo de la Huerta, Frontera -> Froylán Manjarrez (no. 472)",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 87,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scan of the folder; typed copy in issue #3492.",
+    "image_quality": "fair",
+    "notes": "The maintainers opened the page on 24 December 2026; the groups agree as far as they can be followed at the size used."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple one-way substitution, called \"clave Manero\" on the pages; cipher b and k are not fixed, h, m and n do not occur.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Our own file research/hunt_2026-12-21/digital/held.json (21 December 2026) notes these messages as read during vetting, with the key and a few words, no full text. Printed books on the rebellion (Taracena 1960, Monroy Durán 1924) were seen only in snippets.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Luca Di Santo directed the work and sent it. No person is recorded as having compared the text with the image.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude (Claude Code), version not stated, for Luca Di Santo",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Text typed from the page image by the contributor's AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "The contributor: the key noted in our own file held.json, with four letters corrected by the contributor (a = f, c = q, j = y, w = b).",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers: key applied again by script (decode.py --check), words counted again, pages opened as stated for each text.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key noted in our own file held.json, with four letters corrected by the contributor (a = f, c = q, j = y, w = b). The key was first found from the ciphertext alone.",
+  "key_evidence": "Both messages give connected Spanish; the clear words Austin, Toledo, acción and the clear end of no. 472 fit.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.739,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 34 of 46 cipher words; a word that needs a mended letter, or is doubtful or open, is a hole",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "No separate test by the maintainers. The contributor reports scores of shuffled copies far below the true text for messages 1 and 6."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "disanto",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Luca Di Santo with Claude (Claude Code): transcription, corrected key, reading and translation (issue #3492)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-12-21",
+    "note": "Hunt of 21 December 2026: the messages found and noted as read during vetting (held.json)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Cipher b and k, once each: [?]oque and s[?]etina",
+    "blocker": "workable",
+    "detail": "Manero to de la Huerta no. 1 of 26 February 1924 (MX CM_CFCE_0020_0810, p. 39) is noted in held.json as being in the same key; it is not transcribed here."
+   },
+   {
+    "item": "Mended words, and the guess implementos",
+    "blocker": "workable",
+    "detail": "The slips stand in the radio copy."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "12b",
+    "label": "Adolfo de la Huerta, Frontera -> Froylán Manjarrez, Havana (no. 422, second part), 6 March 1924",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.8,
+    "cipher_words": 35,
+    "holes": 7,
+    "floor_used": false,
+    "summary": "No news received; the soldiers in the trenches have no ammunition; what has been obtained?",
+    "note": "Words are counted as the reading divides them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3492 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "28 of 35 cipher words come straight from the key. The maintainers opened the page on 24 December 2026; the groups agree as far as they can be followed at the size used."
+    }
+   },
+   {
+    "doc": "15",
+    "label": "Adolfo de la Huerta, Frontera -> Froylán Manjarrez (no. 472), 7 March 1924",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.545,
+    "cipher_words": 11,
+    "holes": 5,
+    "floor_used": false,
+    "summary": "Passes on a suggestion that Froylán should obtain a guarantee and bank credit; one word unread.",
+    "note": "Words are counted as the reading divides them."
+   }
+  ]
+ }
+}

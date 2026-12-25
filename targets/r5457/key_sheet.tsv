@@ -1,0 +1,62 @@
+// Values of the key sheet: Cremona, Biblioteca Statale, ms. Albertoni 97 (DECODE R2853, image P72, left page), headed "1455 die 21 maij Mli / Cum M.co d. Johannephilippo de Flisco".
+// Match found and reported by Mikael Hammarlind (issue #3333, 24 Dec 2026, CC BY 4.0); each value compared with the image of the sheet by an AI agent for the maintainers.
+// key.tsv is the first key, recovered from the ciphertext alone, before the sheet was known. "?" = open, "-" = null. decode.py uses the values of this file.
+sign	value	first key	comparison	note
+T	a	a	same	
+-	a	a	same	
+C	a	a	same	
+4	e	e	same	
+L.	e	e	same	
+D	e	e	same	
+#	i	i	same	
+O	i	i	same	
+V	i	i	same	
+ol	o	o	same	
+op	o	o	same	
+o#	o	o	same	
+CT	u	u	same	
+Cll	u	u	same	
+r	u	u	same	
+Cb	b	b	same	
+ll	b	b	same	
++	c	c	same	
+L	c	c	same	
+=	d	d	same	
+N	d	d	same	
+N.	d	d	not on the sheet	the sheet has only the plain pi; value of the first key kept
+NN	f	f	same	
+-o-	f	f	same	
+lo	g	g	same	
++ll	g	g	same	
+6	l	l	same	
+v7	h	l	differs	the first key had l
+o-	m	m	same	
+o_	m	m	same	
+M	n	n	same	
+H	n	n	same	
+o	p	p	same	
+G	p	p	same	
+=T	r	r	same	
+J	r	r	same	
+E	s	s	same	
+id	s	s	same	
+I	t	t	same	
+.l	t	t	same	
+T:	z	z	same	
+#p	q	q	same	
+qp	che	che	same	
+qz	como	como	same	
+qzb	non	non	same	
+q=	per	per	same	
+22	-	et	differs	among the nulls; the first key had et
+q"	?	quello	open	a barred q with a raised mark is on the sheet three times: Rex Aragonum, Veneti, Florentini; Rex Aragonum probable by sense; the first key had quello
+9-	-	-	same	
+tt	-	-	same	
+tttp	-	-	same	
+bz	-	-	same	
+ff	-	?	new	among the nulls
+q~	?	?	open	q without a bar and with a raised mark is on the sheet as la S. V.ra and as vuy; both address the reader
+S	-	?	new	among the nulls
+V.	q	?	new	v with dots
+qa	la S.V.	?	new	sheet: la S. V.ra; q with a raised a-like mark, no bar
+q-a	Dux Janue	?	new	barred q with a raised a

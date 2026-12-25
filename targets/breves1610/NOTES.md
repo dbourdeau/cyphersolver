@@ -11,6 +11,10 @@ and his decryption of the 10 Nov passage. It settles one of the three conflictin
 recognoissant is the key's repeat sign) and leaves the other two. See "George Lasry's CTTS key and the additional
 document" below.
 
+**23 Dec 2026: the 15 Sept passage is complete (15 of 15 cipher words), the 10 Nov passage stays at 9 of 10, and the letter
+that carries the key's longest text (DECODE R2077, Lasry's "additional document") is by Marie de Médicis as regent, not by
+Henri IV.** This corrects our own identification of 16 Dec (issue #2293). See the two sections of 23 Dec at the end.
+
 **Earlier result, 21 Sept 2026: attempted, not read.** The passage is found and transcribed, its sibling (15 Sept 1610) too,
 and the key it most probably uses is located. The only copy of that key available here is not good enough to apply.
 
@@ -177,8 +181,7 @@ been scored on Lasry's line-labelled CTTS edits and on `lasry2022/reading_fr.txt
 Lasry's reading.
 
 ## Remaining gaps
-- 10 Nov, re[c?]ognoissant, one sign (B1 on view 112, c needed) - blocker: no-key-material; Lasry's CTTS key (PR #61) gives this sign C from this word only; his longer document does not use it, so the table conflict stands
-- 15 Sept, acompagne[z?]/acompagnee, one sign (E3 or Z2) - blocker: illegible; the two cells differ by a stroke and the crop does not settle it
+- 10 Nov, re[c?]ognoissant, one sign (B1 or B3 on view 112, c needed; two blind readers of 23 Dec 2026 put B3 first) - blocker: no-key-material; Lasry's CTTS key (PR #61) gives this sign C from this word only; his longer document does not use it, so the table conflict stands
 - barred 72, 79, 86, 90 (6 occurrences) - blocker: no-key-material; the N-Z page of the key is not in hand; values as corroborated by Tomokiyo and, independently, in Lasry's CTTS key (72̄ que, 79̄ re, 86̄ se, 90̄ tion; PR #61)
 
 ## Escalation
@@ -231,3 +234,47 @@ the sign is the key's b. Lasry's CTTS key gives that sign the value c, from this
 nothing. The class of the passage follows the lower, marked reading: the 10 Nov passage is read in part, and so is the
 target. Lasry's entry keeps his own figure as his reading. Nothing in the files settles the sign beyond his key's
 single use of it, so nothing is changed.
+
+## R2077 is two letters bound together (23 Dec 2026)
+
+DECODE R2077 and this file (29 Oct, 16 Dec, from Brice Dudout's notes and issue #2293) gave fr. 3541 ff. 4-6 as one letter, Henri IV
+to Brèves, Paris, 5 Jan 1610. That is wrong. Read on the DECODE views and on the BnF reproduction (both private, not attached):
+
+- **ff. 4r-5v**, the leaves that carry the cipher (5r and 5v = Lasry's b1 and b2), are by the **regent**: "depuis le commancement
+  de ma regence" and "depuis le decedz du feu Roy Monseigneur" (4r), "Roy Monsieur mon filz" (4r, 5r, 5v), "durant le temps de ma
+  regence" (5v). The four pages run on from one to the next; the text stops in mid-sentence at the foot of 5v. Its end, with date
+  and signature, is not in the reproduction.
+- **f. 6r** is the last page of **another letter**: another hand, a king speaking ("mes parlemens", "je serois marry"), "Cinq[uiesm]e
+  jour de janvier 1610", signed Henry, countersigned Brulart. It carries no cipher.
+- A second AI reader, given 4r, 5v and 6r without names, date or question about Henri IV, came to the same split.
+
+What follows. The "additional document" is a letter of **Marie de Médicis to Brèves, regency, after 14 May 1610**, a third letter of
+hers in this cipher, and the marriage talks under aliases belong to her regency. Date: not established. f. 4v speaks of the affair of
+Saint-Jean-d'Angély "suscité par le duc de Rohan" and f. 5v of the States' ambassador in the Levant; both would suit 1612, from
+general knowledge and not checked in a source. The table itself is older than the regency: fr. 3462 view 112 still lists "Mr le Daulphin" (7).
+No cipher by Henri IV in this key is known to us now; "Henri IV-Brèves key" is kept here as a label only. Lasry's caution (PR #61: do not
+identify his images with the letter of 5 Jan 1610 without a matching image) was right: the shelfmark matches, the author and date do not.
+The reading of b1/b2 stays George Lasry's and is unchanged. DECODE's note for R2077 needs the same correction.
+
+## Second reading of the doubtful signs (23 Dec 2026)
+
+Rule written before the readers were called: `blind_check_2026-12-23_rule.md` (in French, SHA-256
+`18c76247ba855b340a2ab049e42c5fc1d5d4861348069b8ba02aca7e53eec3db`). Two new readers (Claude Opus) matched 21 signs by shape against the 84 cells of
+view 112, its "D.. - J," entry and four signs of R2077, in two shuffled orders, without key, words or document name. 16 signs were
+controls; 13 right were required.
+
+| sign | reader A (controls 14/16) | reader B (controls 15/16) | outcome |
+|---|---|---|---|
+| 15 Sept no. 41, acompagne_ | repeat sign | repeat sign | **acompagnee** |
+| 15 Sept no. 52, _ foiblesse | "D.. - J," | "D.. - J," | **de** |
+| 10 Nov no. 4, re_ognoissant | B3 (then B2) | B3 (then C2) | conflict stays |
+| 10 Nov no. 11, recognois_ant (check of the same shape) | F2, then R3 | repeat sign | already settled by Lasry (PR #61) |
+
+- **acompagnee.** The sign is George Lasry's repeat sign, a small s with a long slash, which doubles the element before it. He did not
+  work on the 15 Sept letter; his rule gives acompagne + e, as it gives "puisnée" in R2077. It agrees with "ambition".
+- **de.** The comma is clear and the table's entry stands first in the column De, Du, Don, Dict; Lasry's j, is "de" throughout R2077.
+- **re[c]ognoissant** is still open. The shape was expected to be C2 (a hook, a thick slanting stroke and a blob); neither reader put
+  it first, so nothing is claimed. One sign, used once.
+- Read share over cipher words: 15 Sept 13/15 -> **15/15**; 10 Nov 9/10, unchanged. Signs supported: 96 -> **97 of 98**.
+- Limits: the readers are two runs of one model family, not independent people; the rule's author had seen the images and expected
+  the three answers. No human has checked these signs since.

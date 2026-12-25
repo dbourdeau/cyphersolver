@@ -76,6 +76,42 @@
       }
     },
     {
+      "id": "1682-12-06-p301",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (R0003594), images 301 right (19 cipher lines), 302 left (10), 302 right (25), 303 left (19) and 304 left (26): the five other pages with cipher of the despatch of Kraków, 6 December 1682, dated on image 305 left; catalogue 1772",
+      "date": "1682-12-06",
+      "year": 1682,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Kraków) -> Charles XI",
+      "places": {
+        "from": "Cracow",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 5,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery decipherment between the lines above the cipher. It was on the crops the readers worked from. The two readers' versions are in p301/work/blind/A_gloss.txt and B_gloss.txt.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 1119,
+        "distinct": 168,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p301/transcription_1682-12-06.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF images R0003594_00301 to 00304 (full size)",
+        "image_quality": "good",
+        "notes": "99 cipher lines, 1119 groups. Two AI passes from crops, without the key, differ in first reading at 16 places, most of them stumps of numbers at the binding; a third read the places where a whole digit was in question; the consensus was frozen and hashed before decoding (p301/work/). Mike German's one-pass transcription, opened after the decode, agrees at 1010 of 1120. Not compared with the images by a person."
+      }
+    },
+    {
       "id": "1683-06-18-p386",
       "read": "read",
       "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (R0003594), image 386 right (cipher, 19 lines): the closing page of the despatch of Warsaw, 18 June 1683; catalogue 1772",
@@ -580,6 +616,42 @@
       }
     },
     {
+      "id": "1683-03-05-p327",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (R0003594), images 326 left (23 cipher lines), 327 left (10) and 327 right (2): the first and third of the three pages with cipher in the despatch of Warsaw, 5 March 1683, and two short lines on its last page; catalogue 1772",
+      "date": "1683-03-05",
+      "year": 1683,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery decipherment between the lines above the cipher. It was on the crops both readers worked from. The second reader's version is in p327/work/blind/B_gloss.txt.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 751,
+        "distinct": 142,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p327/transcription_1683-03-05.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF images R0003594_00326 (left-hand page) and R0003594_00327 (full size)",
+        "image_quality": "good",
+        "notes": "35 cipher lines, 751 groups. Two AI passes from crops, without the key, have 751 and 752 groups and differ in first reading at 9 places, most of them stumps of numbers at the binding; the consensus was frozen and hashed before decoding (p327/work/). Mike German's one-pass transcription, opened after the decode, agrees at 723 of 751. Not compared with the images by a person."
+      }
+    },
+    {
       "id": "1685-03-09-v101p277",
       "read": "read in part",
       "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/101 (R0003595), image 277 right (cipher, 31 lines): the third of four pages with cipher in the despatch of Warsaw, 9 March 1685, which begins on image 276 right and ends on image 278 left; no catalogue entry for this volume",
@@ -688,37 +760,206 @@
       }
     },
     {
-      "id": "1697-storren-R0003658",
+      "id": "1697-storren-D1",
       "read": "read in part",
-      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/21/107 (R0003658), Resident J. H. von Storren, six dispatches May-October 1697: images 00030R-00031L (28 May), 00037R (4 June), 00051L (12 June), 00083L (17 Aug, bare), 00101R-00102L (17 Sept), 00132L (19 Oct)",
-      "date": "1697-05-28..1697-10-19",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/21/107 (R0003658), images 00030R-00031L",
+      "date": "25 May / 4 June 1697",
       "year": 1697,
-      "country": "Poland",
-      "route": "Johan Henrik von Storren (Swedish resident, Warsaw) -> Charles XII",
+      "country": "Sweden",
+      "route": "Warsaw -> Stockholm (Resident J. H. von Storren to King Charles XII)",
       "places": {
         "from": "Warsaw",
         "to": "Stockholm"
       },
       "language": "German",
-      "pages": 8,
+      "pages": 2,
       "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
           "interlinear"
         ],
-        "source": "Five of the six passages (00030R-00031L, 00037R, 00051L, 00101R-00102L, 00132L) carry faint pale-brown Stockholm chancery interlinear glosses; image 00083L (17 August 1697, 13 groups) is completely bare.",
-        "partial": true
+        "source": "Faint pale-brown Stockholm interlinear glosses on 00030R-00031L."
       },
       "length": {
-        "tokens": 555,
-        "distinct": 117,
+        "tokens": 159,
+        "distinct": 57,
         "unit": "code groups",
         "measured": true,
         "file": "storren1697/transcription_1697.txt"
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Riksarkivet IIIF 4K scans of R0003658 (Public Domain Mark 1.0); two independent blind AI passes (542/550 = 98.55% raw exact agreement) plus 4K crop adjudication of the 8 disagreements and gutter edges; no human eye-check",
+        "source": "Riksarkivet IIIF R0003658 (Public Domain Mark 1.0)",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "1697-storren-D2",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/21/107 (R0003658), image 00037R (dated 00038L)",
+      "date": "8 / 18 June 1697",
+      "year": 1697,
+      "country": "Sweden",
+      "route": "Warsaw -> Stockholm (Resident J. H. von Storren to King Charles XII)",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Faint pale-brown Stockholm interlinear glosses on 00037R."
+      },
+      "length": {
+        "tokens": 93,
+        "distinct": 45,
+        "unit": "code groups",
+        "measured": true,
+        "file": "storren1697/transcription_1697.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF R0003658 (Public Domain Mark 1.0)",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "1697-storren-D3",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/21/107 (R0003658), image 00051L",
+      "date": "15 / 25 June 1697 (written 1679)",
+      "year": 1697,
+      "country": "Sweden",
+      "route": "Warsaw -> Stockholm (Resident J. H. von Storren to King Charles XII)",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Faint pale-brown Stockholm interlinear glosses on 00051L."
+      },
+      "length": {
+        "tokens": 89,
+        "distinct": 34,
+        "unit": "code groups",
+        "measured": true,
+        "file": "storren1697/transcription_1697.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF R0003658 (Public Domain Mark 1.0)",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "1697-storren-D4",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/21/107 (R0003658), image 00083L (dated 00084L)",
+      "date": "3 / 13 August 1697",
+      "year": 1697,
+      "country": "Sweden",
+      "route": "Warsaw -> Stockholm (Resident J. H. von Storren to King Charles XII)",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely bare cipher passage (zero glosses) on 00083L."
+      },
+      "length": {
+        "tokens": 13,
+        "distinct": 13,
+        "unit": "code groups",
+        "measured": true,
+        "file": "storren1697/transcription_1697.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF R0003658 (Public Domain Mark 1.0)",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "1697-storren-D5",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/21/107 (R0003658), images 00101R-00102L",
+      "date": "24 August / 3 September 1697",
+      "year": 1697,
+      "country": "Sweden",
+      "route": "Warsaw -> Stockholm (Resident J. H. von Storren to King Charles XII)",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Faint pale-brown Stockholm interlinear glosses on 00101R-00102L."
+      },
+      "length": {
+        "tokens": 178,
+        "distinct": 77,
+        "unit": "code groups",
+        "measured": true,
+        "file": "storren1697/transcription_1697.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF R0003658 (Public Domain Mark 1.0)",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "1697-storren-D6",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/21/107 (R0003658), image 00132L",
+      "date": "8 / 18 October 1697",
+      "year": 1697,
+      "country": "Sweden",
+      "route": "Warsaw -> Stockholm (Resident J. H. von Storren to King Charles XII)",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Faint pale-brown Stockholm interlinear glosses on 00132L."
+      },
+      "length": {
+        "tokens": 24,
+        "distinct": 22,
+        "unit": "code groups",
+        "measured": true,
+        "file": "storren1697/transcription_1697.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF R0003658 (Public Domain Mark 1.0)",
         "image_quality": "good"
       }
     }
@@ -804,7 +1045,7 @@
       "Gemini (Antigravity)"
     ],
     "first_date": "2026-12-06",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -1107,7 +1348,19 @@
     {
       "date": "2026-12-22",
       "kind": "reading",
-      "what": "Located six enciphered dispatches of Resident J. H. von Storren (Warsaw, May-Oct 1697) in Riksarkivet R0003658 (previously marked no cipher seen in Nov 2026 sweep), transcribed in two independent blind AI passes (542/550 = 98.55% raw agreement) and mechanically decoded with parent key.tsv + key_corrections.tsv via storren1697/verify_storren1697.py: 555 groups (0 unmapped), 109 of 125 cipher words read (87.2%, read in part; 104 exact + 5 one-digit slips, 16 strict holes; bare 00083L 5/5 = 100%).",
+      "what": "Images 301 right, 302 left and right, 303 left and 304 left, the rest of the cipher of the despatch of 6 December 1682 (Brice Dudout, with Claude agents; files in p301/). Test hashed before transcription, key frozen: the raw decode against the clerk's line 0.935 on images 302 right and 304 left (held out) and 0.918 on the other three pages, best of 200 shuffled keys 0.265 and 0.239. 307 of 373 cipher words as the key gives them (0.823). fraction_read (the seven passages of 10 Dec) unchanged.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "Images 326 left, 327 left and 327 right, the rest of the cipher of the despatch of 5 March 1683 (Brice Dudout, with Claude agents; files in p327/). Test hashed before transcription, key frozen: the raw decode against the clerk's line 0.930 on images 327 (held out) and 0.933 on 326 left, best of 200 shuffled keys 0.339 and 0.233. 193 of 224 cipher words as the key gives them (0.862). fraction_read (the seven passages of 10 Dec) unchanged.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Added six enciphered 1697 Warsaw dispatches of Resident J. H. von Storren (R0003658, May-Oct 1697) decoded with parent key.tsv + key_corrections.tsv via storren1697/verify_storren1697.py (556 groups, 0 unmapped; 109/125 cipher words = 87.2% overall; D4 read, D3 & D6 read via short-text floor, D1/D2/D5 read in part). Corrected all six double dates, 30R clear text ('Ew. Königl. Maytt.'), 102L ('deß 8', '351'), and gloss notes ('gemelte drey', 'zur neuen').",
       "result": "worked"
     }
   ],
@@ -1292,10 +1545,22 @@
         "published": true
       },
       {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "transcription of images 301 right, 302, 303 left and 304 left (1119 groups, two blind AI passes and a third on disputed places), decipherment with the original key, German reading and English translation, read in part; worked with Claude (files in p301/)",
+        "date": "2026-12-22"
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "transcription of images 326 left and 327 (751 groups, two blind AI passes), decipherment with the original key, German reading and English translation, read in part; worked with Claude (files in p327/)",
+        "date": "2026-12-22"
+      },
+      {
         "who": "kvant",
         "role": "solution",
-        "note": "Discovered six enciphered 1697 Warsaw dispatches of Resident J. H. von Storren in Riksarkivet R0003658 (missed by Nov 2026 sweep), dual blind AI transcription (542/550 = 98.55% raw agreement), deterministic replay with Dörffler key (555 groups, 0 unmapped, 109/125 = 87.2%), reading and English translation (AI-assisted; no human eye-check).",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "note": "Located six enciphered 1697 Warsaw dispatches of Resident J. H. von Storren in Riksarkivet R0003658 (missed by Nov 2026 sweep), transcribed and decoded with Dörffler's key (556 groups, 0 unmapped; D4 read, D3 & D6 read via short-text floor, D1/D2/D5 read in part; 109/125 = 87.2% overall), with reading and English translation (AI-assisted)."
       }
     ],
     "texts": [
@@ -1343,6 +1608,28 @@
           "independent": true,
           "note": "Read p303/reading_1682-12-06.md as German sentences against p303/decryption_1682-12-06.txt: it construes throughout (an seinen Orth gestellet seyn lasse; Zierowsky's secret treaty talks; Oxenstierna's report from Vienna; the triple alliance given out freely and openly; Sébeville alarmed). Checked against image R0003594_00303 at full size: the clerk's interlinear line has an seinen ohrt gestellet seyn lasse, nichts suche noch verlange, secrete, eine triple alliance ... und Pohlen geschlossen und so weit als klar und richtig wäre, which confirms the probable readings and gives seyn, und, weit at three of the six holes. Six scattered holes; 116/122 = 0.951."
         }
+      },
+      {
+        "doc": "1682-12-06-p301",
+        "label": "6 December 1682, cipher on images 301 right, 302, 303 left and 304 left (99 lines)",
+        "transcription": "p301/transcription_1682-12-06.txt",
+        "decryption": "p301/decryption_1682-12-06.txt",
+        "reading": "p301/reading_1682-12-06.md",
+        "translation": "p301/translation_1682-12-06.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3189 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Read the German as sentences against the decryption and the English. Image 302 right construes without a gap (Zierowski's letter: no ambassador, so as not to alarm the French and Brandenburg). The four pages at the binding construe with many marked holes, most of them filled from the clerk's line. Counts replayed: 307 of 373. About twelve of the 25 lines of image 302 right compared with the Riksarkivet scan; no difference found."
+        },
+        "language": "de",
+        "state": "read in part",
+        "summary": "The first half of the despatch. The Imperial resident Zierowski presses for a secret alliance of the Emperor, Sweden and Poland. In a letter of 24 November from Lemberg, which Dörffler copies, he wants no Swedish ambassador sent, because it would alarm the French and Brandenburg: conclude in secret first, solemnities later. Dörffler believes the many reports of such an alliance are spread on purpose from the court and from Danzig, and names two of the King's closest ministers as having exaggerated the Swedish war preparations against Moscow.",
+        "read_share": 0.823,
+        "cipher_words": 373,
+        "holes": 66,
+        "note": "Counted by p301/work/segment.py (clear words left out): 373 cipher words, 307 as the key gives them with key_corrections.tsv, 9 with one digit changed inside a word, counted as holes, and 57 holes, 52 of them at the binding. With the slips 316 of 373 (0.847). Image 302 right alone 110 of 114 (0.965). With Ambassadur (twice) and Schwedn (three times) as holes 302 of 373 (0.810). The first group of image 304 left belongs to p303. With image 304 right and p303 every cipher line of the despatch is transcribed and decoded."
       },
       {
         "doc": "1683-06-18-p386",
@@ -1654,6 +1941,28 @@
         }
       },
       {
+        "doc": "1683-03-05-p327",
+        "label": "5 March 1683, cipher on images 326 left and 327 (35 lines)",
+        "transcription": "p327/transcription_1683-03-05.txt",
+        "decryption": "p327/decryption_1683-03-05.txt",
+        "reading": "p327/reading_1683-03-05.md",
+        "translation": "p327/translation_1683-03-05.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3189 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Read the German as sentences against the decryption and the English: it construes (the Königsberg mail, the Treasurer's letter in cipher, the Brandenburgers' complaint), with holes marked at the binding. Counts replayed: 193 of 224. All ten lines of image 327 left compared with the Riksarkivet scan; no difference found."
+        },
+        "language": "de",
+        "state": "read in part",
+        "summary": "How the affair of the burned cipher began. The King had the Königsberg mail searched and found a letter to France by the Crown Treasurer Morstin, mostly in cipher; the Treasurer read it aloud until he came to the cipher, then said he could not go on and would send home for the key. The last page has the answer given to the Brandenburg ambassador, the Brandenburgers' complaint about the searching of their mail, and the Voivode of Posen as head of their faction.",
+        "read_share": 0.862,
+        "cipher_words": 224,
+        "holes": 31,
+        "note": "Counted by p327/work/segment.py (clear words left out): 224 cipher words, 193 as the key gives them with key_corrections.tsv, 4 with one digit changed inside a word (interesse, selbst, Umbgang, Wissenschafft), counted as holes, and 27 holes, 20 of them at the binding. With the slips 197 of 224 (0.879). No way of counting reaches the bar. The two words split at the page turns belong to p326. With p326 every cipher line of the despatch is transcribed and decoded."
+      },
+      {
         "doc": "1685-03-09-v101p277",
         "label": "9 March 1685, cipher on 19/101 image 277 right (31 lines)",
         "transcription": "v101p277/transcription_1685-03-09.txt",
@@ -1717,18 +2026,90 @@
         }
       },
       {
-        "doc": "1697-storren-R0003658",
-        "label": "May-October 1697, six Warsaw dispatches of Resident J. H. von Storren (R0003658)",
+        "doc": "1697-storren-D1",
+        "label": "25 May / 4 June 1697, Storren Warsaw dispatch D1 (R0003658, 00030R-00031L)",
         "transcription": "storren1697/transcription_1697.txt",
         "decryption": "storren1697/decryption_1697.txt",
         "reading": "storren1697/reading_1697.md",
         "translation": "storren1697/translation_1697.md",
         "language": "de",
         "state": "read in part",
-        "cipher_words": 125,
-        "holes": 16,
-        "read_share": 0.872,
-        "summary": "Six Warsaw dispatches from Swedish Resident J. H. von Storren during the 1697 Polish Royal Election (May-October 1697), reporting shifting coalitions behind Bavaria, Neuburg, the Sobieski princes, Baden, Conti, and Saxony, Brandenburg diplomatic intervention, and Cardinal Primate Radziejowski, bridging Dörffler (1682-1690) and Wachschlager (1699-1700) on Chifferklaver vol. 3, III:20."
+        "cipher_words": 41,
+        "holes": 3,
+        "read_share": 0.9268,
+        "summary": "Bavaria's claim, Queen Marie Casimire and the Crown Hetman, opposition of the three Voivodeships, and Brandenburg's stance toward the Polish election."
+      },
+      {
+        "doc": "1697-storren-D2",
+        "label": "8 / 18 June 1697, Storren Warsaw dispatch D2 (R0003658, 00037R)",
+        "transcription": "storren1697/transcription_1697.txt",
+        "decryption": "storren1697/decryption_1697.txt",
+        "reading": "storren1697/reading_1697.md",
+        "translation": "storren1697/translation_1697.md",
+        "language": "de",
+        "state": "read in part",
+        "cipher_words": 21,
+        "holes": 5,
+        "read_share": 0.7619,
+        "summary": "Council at the Reformati monastery: the two Hetmans oppose a French king, propose the Prince of Neuburg, and Cardinal Primate Radziejowski objects."
+      },
+      {
+        "doc": "1697-storren-D3",
+        "label": "15 / 25 June 1697 (written 1679), Storren Warsaw dispatch D3 (R0003658, 00051L)",
+        "transcription": "storren1697/transcription_1697.txt",
+        "decryption": "storren1697/decryption_1697.txt",
+        "reading": "storren1697/reading_1697.md",
+        "translation": "storren1697/translation_1697.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 13,
+        "holes": 2,
+        "read_share": 0.8462,
+        "summary": "Storren notifies the Crown Marshal and others so the letter is not suppressed; notes the Crown Marshal is neither pro-Sobieski nor pro-French.",
+        "floor_used": true
+      },
+      {
+        "doc": "1697-storren-D4",
+        "label": "3 / 13 August 1697, Storren Warsaw dispatch D4 (R0003658, 00083L, bare)",
+        "transcription": "storren1697/transcription_1697.txt",
+        "decryption": "storren1697/decryption_1697.txt",
+        "reading": "storren1697/reading_1697.md",
+        "translation": "storren1697/translation_1697.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 5,
+        "holes": 0,
+        "read_share": 1.0,
+        "summary": "Bare passage identifying the Bishop of Passau, the Imperial Ambassador."
+      },
+      {
+        "doc": "1697-storren-D5",
+        "label": "24 August / 3 September 1697, Storren Warsaw dispatch D5 (R0003658, 00101R-00102L)",
+        "transcription": "storren1697/transcription_1697.txt",
+        "decryption": "storren1697/decryption_1697.txt",
+        "reading": "storren1697/reading_1697.md",
+        "translation": "storren1697/translation_1697.md",
+        "language": "de",
+        "state": "read in part",
+        "cipher_words": 37,
+        "holes": 5,
+        "read_share": 0.8649,
+        "summary": "Electoral Brandenburg Court's posture on a new election (Baden vs. Royal House, Jakub vs. Aleksander) and its backing of Elector Augustus of Saxony."
+      },
+      {
+        "doc": "1697-storren-D6",
+        "label": "8 / 18 October 1697, Storren Warsaw dispatch D6 (R0003658, 00132L)",
+        "transcription": "storren1697/transcription_1697.txt",
+        "decryption": "storren1697/decryption_1697.txt",
+        "reading": "storren1697/reading_1697.md",
+        "translation": "storren1697/translation_1697.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 8,
+        "holes": 1,
+        "read_share": 0.875,
+        "summary": "Storren asks how to conduct himself if the Prince de Conti should prevail.",
+        "floor_used": true
       }
     ],
     "key_file": [
@@ -1862,9 +2243,29 @@
         "detail": "probable, counted as holes; no person has made a blind call on the shapes"
       },
       {
+        "item": "[p301] 52 words at the binding of images 301 right, 302 left, 303 left and 304 left, whose numbers are cut or hidden",
+        "blocker": "needs-physical-access",
+        "detail": "the clerk's line, which is less cut, has most of the words; the digits need a flatter scan or the volume itself"
+      },
+      {
+        "item": "[p301] five words that do not read as written (ambassadus, sclussen, reli, woden, sarnowki)",
+        "blocker": "no-key-material",
+        "detail": "the readers agree on the digits; a letter is missing or, in Regi, another syllable stands; the clerk's line has the words"
+      },
+      {
+        "item": "[p327] 20 words at the binding of images 326 left and 327 left, whose numbers are cut or hidden",
+        "blocker": "needs-physical-access",
+        "detail": "the clerk's line has most of the words; the digits need a flatter scan or the volume itself"
+      },
+      {
+        "item": "[p327] seven other words (six that the digits do not give, and zwischen on a doubtful digit in the fold), and four words with one digit changed (interesse, selbst, Umbgang, Wissenschafft)",
+        "blocker": "no-key-material",
+        "detail": "the readers agree on the digits; listed in p327/README.md"
+      },
+      {
         "item": "[storren1697] Sixteen Storren enciphering slips/omissions and one binding-fold clip (b[e]sten on 00031L) across six dispatches in R0003658",
         "blocker": "no-key-material",
-        "detail": "0 unmapped codes across 555 groups; all 16 holes are the writer own slips/omissions against Chifferklaver vol. 3, III:20 (e.g. 305 in gezweifelt, 52=ll for 58=r twice, 241=zehen for de) or gutter clipping on 00031L."
+        "detail": "0 unmapped codes across 556 groups; all 16 holes are the writer's own slips/omissions against Chifferklaver vol. 3, III:20 (e.g. 305 in gezweifelt, 52=ll for 58=r twice, 233 glossed 'gemelte drey', 165.112.35.44.28 glossed 'zur neuen', 241=zehen for de) or gutter clipping on 00031L."
       }
     ]
   }

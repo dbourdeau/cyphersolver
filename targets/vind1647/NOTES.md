@@ -1,6 +1,7 @@
 # vind1647: Holger Vind, Copenhagen, 17 March 1647: a Danish letter in a reciprocal letter cipher, with its Latin close in clear
 
-Status: **read in part: 65 of 74 cipher words (87.8%), 9 holes; 64 of 74 if the first sign of line 07 is l.** The
+Status: **read in part: 67 of 74 cipher words (90.5%), 7 holes, since the blind re-reading of 23 Dec 2026 (last section; 65 of 74
+before it, and the counts below are those of November); 66 of 74 if the first sign of line 12 is e.** The
 key is recovered from the ciphertext alone. The registered held-out test (Latin) missed and the plan's 95% read bar is
 not met; everything that reads came after the plan and is labelled so.
 
@@ -45,7 +46,7 @@ A simple substitution in ordinary letters. **The key is reciprocal**: plain and 
 - The pairs are a-x, b-y, c-z, d-h, e-p, f-o, g-n, i-m, k-l, q-r, t-u and s-w.
 - The writer uses a capital and a small form of the cipher letter w; both stand for s.
 - `key.tsv` gives every value.
-- Reciprocity, checked after the solve: the signs a, c and r occur once each and e twice; all four were given their values by
+- Reciprocity, checked after the solve: the signs a, c and r occur once each and e twice (e once since 23 Dec 2026); all four were given their values by
   the pairing, so they are left out. Of the 12 remaining signs whose partner is also a sign in the text, 12 are reciprocal;
   in 100,000 random one-to-one keys over the same 17 signs, the most was 10 (`count_words.py`).
 - No word of the repository's da, de and la lexicons (167,876 words), used as a keyword and folded on itself or set
@@ -151,14 +152,14 @@ repository's lexicons (`work/scripts/solve.py`, `common.py`).
 
 ## Transcription doubts
 
-- [y/q/g] (line 01, `yqfhpq`, second sign) - read: q; checked: image, decode, transcription; the frozen reading has y, the blind reading g (or q); q gives "broder"; re-read after the solve on the sense alone, so a hole.
-- [l/z] (line 06, `hmlu`, third sign) - read: l; checked: image, decode, transcription; the blind reading has `hmle`; l gives "dikt", z would give "dict"; a hole either way.
+- [g/q/y] (line 01, `ygfhpq`, second sign) - read: g; checked: image, decode, transcription; the frozen reading has y, the blind reading g (or q), the copies of 23 Dec 2026 g and q, a person g; it stood as q from the solve to 23 Dec, on the sense alone; g gives "bnoder", q would give "broder"; a hole.
+- [u/lu/le] (line 06, `hmu`, third sign) - read: u; checked: image, decode, transcription; read `hmtu`, then `hmlu` in November, `hmle` by the first blind reader; both copies of 23 Dec 2026 have one sign, u (one notes "lc" as its second choice); u gives "dit"; read.
 - [t/l] (line 07, `thm`, first sign) - read: t; checked: image, decode, transcription; the first reading has t (a stroke at the foot runs into the h), the blind reading and the cold reviewer l (`lhm`, "kdi"); t gives "udi", as in lines 02 and 06; counted read, so the count is 64 of 74 if l is right.
 - [g/n] (line 08, `imn`, third sign) - read: n; checked: image, decode, transcription; an n is written above the g of `img` ("min"), read as the writer's correction to "mig"; the blind reading gives img[n].
 - [=/z] (line 09, `zxgu=`, end) - read: = (word goes on); checked: image, decode, transcription; the blind reading has a final z; with = the word is "cantzelister".
-- [k/h/d] (line 11, `xkkp`, second sign) - read: k; checked: image, decode, transcription; the sign is heavy, perhaps written over another; the frozen reading has d (d-like with a loop, d or k), the blind reading h, k or d; k gives "alle"; re-read after the solve on the sense alone, so a hole.
+- [h/k/d] (line 11, `xhkp`, second sign) - read: h; checked: image, decode, transcription; the sign is heavy, perhaps written over another; the frozen reading has d (d-like with a loop, d or k), the blind reading h, k or d, the copies of 23 Dec 2026 k and h, a person h; it stood as k from the solve to 23 Dec, on the sense alone; h gives "adle", k would give "alle"; a hole.
 - [d/h] (line 11, `Wuxootpd`, last sign) - read: d (cipher d = h); checked: image, decode, transcription; both readings agree on the d form; "staffued" wants the h form, so a hole (the writer's slip).
-- [e/o] (line 12, `eotpq`, first sign) - read: e; checked: image, decode, transcription; both readings have e (blind: e or c); o would give "bogstaffuer"; with e the word is a hole.
+- [e/o] (line 12, `ootpq`, first sign) - read: o; checked: image, decode, transcription; the two readings of 26 Nov 2026 have e (blind: e or c), both copies of 23 Dec 2026 have o (one notes e as its second choice); o gives "bogstaffuer", with e the word is a hole (66 of 74).
 - [q/g] (line 12, `mgofqh`, fifth sign) - read: q; checked: image, decode, transcription; straight descender; the blind reading gives q (or g); a hole either way ("inford" / "infond").
 
 - [n/rr] (line 03, `nmfqu`, first sign) - read: n; checked: image, decode, transcription; rr-like in the first reading, n in the blind one; n gives "giort".
@@ -176,10 +177,9 @@ repository's lexicons (`work/scripts/solve.py`, `common.py`).
 
 One line per piece that is not read letter for letter from the key, with its blocker.
 
-- Line 06, `hmlu` ("dikt") - blocker: illegible; the third sign is l or z on the microfilm image, and neither gives a sure word ("dict" = dit, your, is possible).
 - Line 12, `mgofqh` ("inford") - blocker: illegible; the fifth sign is q or g on the image, and neither reading gives a sure word ("indført", entered, is possible).
-- Lines 09-12, the four writer's slips "grende" (trende), "ocd" (och), "staffueh" (staffued), "bogstapfuer" (bogstaffuer) - blocker: needs-physical-access; they read from the sense and stand in both transcriptions; only the original (or a colour image) could show a correction the black-and-white film loses.
-- Line 01, `yqfhpq` ("broder") and line 11, `xkkp` ("alle") - blocker: illegible; the second sign of each was re-read after the solve on the sense alone (frozen y and d, blind g and h); the image does not settle it.
+- Lines 09-11, the three writer's slips "grende" (trende), "ocd" (och), "staffueh" (staffued) - blocker: needs-physical-access; they read from the sense and stand in all four transcriptions; only the original (or a colour image) could show a correction the black-and-white film loses.
+- Line 01, `ygfhpq` ("broder" wanted) and line 11, `xhkp` ("alle" wanted) - blocker: needs-physical-access; the second sign of each is g and h for the blind reading, one copy of 23 Dec 2026 and a person, which does not give the word; a slip of the writer or a sign the film does not show well.
 - Line 04, "exercer" (exercere) - blocker: illegible; no final e is written on the image; the word wants a supplied letter, so it is a hole by the counting rule.
 
 Not gaps in the reading, but open: who the "[broder]" is, and the puzzle letter Vind answers; neither was looked for.
@@ -253,3 +253,33 @@ Decisions by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Danie
 - **Write-up.** Page `docs/vind1647.html`, manifest, README row, findings, SOLVED_CATALOGUE no. 435, SOLVED_RANKING row,
   key web node, reveal of lines 1-4. Not on DECODE, so no DECODE queue entry. The claims review by a separate reader is
   still owed.
+
+## Blind re-reading of 23 Dec 2026
+
+By Claude Opus 5.6 (AI agent) for Brice Dudout. No person has checked the two changed signs.
+
+- **Method.** The twelve cipher lines were cut from image 48691601 (3x, three overlapping parts a line, lines shuffled, neutral
+  names) and copied whole by two new model readers (Claude Opus 5.6). They were told neither the document, the language, the key,
+  the current reading, nor which signs were in doubt, and did not see each other. One pass each. The rule was written and hashed
+  before the strips were made: a value both copies give is kept, even against this folder; when they differ and one agrees with
+  this folder nothing changes; a word is read only if every sign agrees and the unchanged key gives it whole; read words can become holes.
+- **Control.** On the 326 signs not under review the copies agree with `transcription.txt` on 325 and 324.
+- **Result: 65 to 67 of 74.** Line 06 `hmu` = "dit" (your: "put your head in soak") and lines 11-12 `yfnWuxootpq` =
+  "bogstaffuer" (letters). No read word was lost. The first sign of line 07 is t in both copies ("udi" stands).
+- **Not changed.** "broder" (copies g and q) and "alle" (copies k and h) stay holes, the copies being divided. "grende", "ocd", "staffueh",
+  "exercer" and "inford" are copied again as they stand: the letters are on the leaf, so they are not misreadings of ours.
+- **Limits.** The two readers are the same model, so they are not fully independent of each other. On line 12 the two readings of
+  26 Nov 2026 had e (or e/c) and the two of 23 Dec have o: four readings, two against two. The word is counted read by the rule
+  fixed in advance; without it the count is 66 of 74. The preparer knew the reading and took no part in the copying.
+- **Files.** `review/blind2/copy_a.txt`, `copy_b.txt` (the twelve lines, in leaf order), `compare2.py` (reruns the agreement and the changed signs).
+  The image is not filed: its reuse terms are still unchecked.
+
+### The two divided signs, read by a person (23 Dec 2026)
+
+- Brice Dudout was shown each sign with its line and one example of each candidate letter from the same leaf, on a picture sheet that mixed
+  signs of three letters, without the wanted reading. The four counted control signs of the sheet were all right. The rule, hashed before the
+  sheet was made: where the copies differ, his answer decides if it equals one of them.
+- **Line 01, second sign: g** (copies g and q). `ygfhpq` = "bnoder". **Line 11, second sign: h** (copies k and h). `xhkp` = "adle".
+- **The count stays 67 of 74.** Both words were holes and remain holes; "broder" and "alle" are what the sense wants, not what is written.
+  The two signs that had been changed to q and k after the solve, on the sense alone, are withdrawn.
+- `validation.tsv` follows the two signs, but `docs/_validate.py` was not run again: the score in `profile.json` was measured with q and k.

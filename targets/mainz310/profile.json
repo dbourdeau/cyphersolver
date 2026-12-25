@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "mainz310",
+ "title": "A Latin prayer in a vowel-and-consonant shift, Mainz, Hs I 310, f. 1r, 16th century (contributed)",
+ "documents": [
+  {
+   "id": "mainz310",
+   "read": "read",
+   "shelfmark": "Mainz, Wissenschaftliche Stadtbibliothek, Hs I 310, f. 1r",
+   "year": 1550,
+   "date": "16th century (the catalogue)",
+   "country": "Holy Roman Empire",
+   "route": "unknown",
+   "language": "Latin",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 96,
+    "distinct": 17,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Heidelberg scan, doi 10.11588/diglit.66094, page 0003, read by the contributor's model.",
+    "image_quality": "fair",
+    "notes": "The largest image is 948 x 1340 pixels."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each vowel is written as the one before it in a e i o u, each consonant as the one before it in b c d f g l m n p r s t.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The library's catalogue prints the letters without a reading. None found by the contributor, in the AI Decipherment Register (HCPortal, our copy) or in a web search.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "Jacob Houtrouw directed the work and sent it (issue #3430). No person has compared the letters with the image.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.5 (claude-opus-5-5), second look by Claude Opus 5.6 (claude-opus-5-6), for Jacob Houtrouw",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "what": "From the letters printed in the catalogue: \"as\" taken as et and \"em\" as in; lines 1 to 3 showed themselves to be the antiphon Veni sancte spiritus, and the rule was fixed from them.",
+   "result": "worked",
+   "technique": [
+    "crib testing",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Four lines read twice from the scan; the rule then gave 15 of 19 words.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Second look at the scan by the contributor's model: cilema, npirnapupa and vliper settled with the expected text known; 18 of 19 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Maintainers: all 19 words compared with the scan by an AI agent, which knew the text; the letters agree. Key applied again by script.",
+   "result": "worked"
+  },
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 96 tokens, 18 types, la-letters order 4: reading -2.29 per letter; random keys -5.473 (z 5.1); key annealed onto shuffled ciphertext best -2.663 (mean -2.984, z 3.7); annealer on the real text -2.85. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-23", "model": "la-letters", "file": "validation.tsv", "tokens": 96, "types": 18, "tokens_per_type": 5.33, "score": -2.29, "nulls": {"random keys": {"n": 200, "mean": -5.473, "sd": 0.62, "max": -4.112, "z": 5.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.984, "sd": 0.19, "max": -2.663, "z": 3.7, "p": 0.1429}}, "power": -2.85, "verdict": "pass", "notes": "claimed per-occurrence score -2.29; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.85"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key or plaintext came with the lines; the antiphon was recognised from guessed words in the catalogue's letters, and the rule was fixed from it.",
+  "key_evidence": "One rule in two short cycles gives 18 of 19 words, and also line 4, which is not part of the antiphon.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.947,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 18 of 19 words",
+  "verification": ["key confirms", "statistical test"],
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-23",
+    "note": "Transcription, key, reading and translation, with Claude Opus 5.5 and 5.6 (issue #3430)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Held lead in research/hunt_2026-12-21/mss_museums/held.json"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-24",
+    "note": "All 96 letters copied again from the scan without the published copy: 94 agree once two letter shapes are named alike, 85 strictly (issue #3510), with a Claude agent."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "aor (line 3)",
+    "blocker": "too-short",
+    "detail": "The key gives eus; the sense wants eis."
+   }
+  ],
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "mainz310",
+    "label": "Hs I 310, f. 1r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 0.947,
+    "cipher_words": 19,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "The Pentecost antiphon \"Come, Holy Spirit, fill the hearts of your faithful\", then \"Come, Lord Jesus, and grant success\".",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3430 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Good Latin: the antiphon and a short prayer. All 19 words were compared with the scan by the reviewing agent, which knew the expected text."
+    }
+   }
+  ]
+ }
+}

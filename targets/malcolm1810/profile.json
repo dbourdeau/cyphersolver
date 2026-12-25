@@ -1,0 +1,274 @@
+{
+ "schema_version": 1,
+ "target": "malcolm1810",
+ "title": "John Malcolm to the Secret Committee, Royal Camp near Tabreez, 15 July 1810, partly in figure cipher (BL IOR/L/PS/9/67/88)",
+ "documents": [
+  {
+   "id": "88",
+   "read": "read in part",
+   "shelfmark": "BL IOR/L/PS/9/67/88 (Qatar Digital Library, 12 images; BL catalogue record 041-003356385)",
+   "date": "15 Jul 1810 (received 31 Dec 1810)",
+   "year": 1810,
+   "country": "Persia; British India, mission to Persia",
+   "route": "Tabriz camp -> London (copy certified 'A true copy', Andw Jukes)",
+   "places": {
+    "from": "Tabriz (Royal Camp near Tabreez)",
+    "to": "London (Secret Committee)"
+   },
+   "language": "English",
+   "pages": 12,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The BL record says that part of the letter is written in code and has not been deciphered. No decipherment on the leaves or in print found (searched 21 Dec 2026, see NOTES.md)."
+   },
+   "length": {
+    "tokens": 3853,
+    "distinct": 79,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/A/"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "QDL images 0001-0012 (images not in this repository)",
+    "image_quality": "good",
+    "notes": "Two blind, independent transcriptions by Claude agents (readers A and B), kept as made: transcription/A/ and transcription/B/. Doubts are marked in the files ('?', {a|b}); the separators point/comma are the main uncertainty (see NOTES.md, Transcription doubts)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "The system of Morier 1808 (targets/morier1808): letters replaced by figures 2-99 with several figures per letter (u/v and i/j merged), a point ending a word and a comma joining figures inside it, clear words mixed in, and a few 4-figure code words (8674 = Persia, 4087 probably English/British). Nulls 11, 12, 20, 22 (and 2, 1).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 79,
+  "diacritics": {
+   "used": "unknown",
+   "note": "dots above some figures; the hypothesis that they double the letter failed a blind test"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "places",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "sibling_key": "targets/morier1808 (Harford Jones to Minto, 1808): 59 of the 78 figures here carry the same value",
+  "notes": "17 figures are not in the Morier key and 2 differ (6 = k, 38 = q); most of the new ones occur 1-6 times and are weak. The copyist cuts and joins words and drops double letters."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "BL record: 'Part of the letter is written in code and has not been deciphered'. Searched 21 Dec 2026 on origin/main 38c9790: catalogue.json, research/leads.json, targets/*/NOTES.md, research/qdl, gh PR and issue search ('Malcolm', '67/88', 'IOR/L/PS/9/67'): nothing on this item. Not searched: Cryptiana, DECODE, Kaye's Life of Malcolm (1856), Mss Eur Malcolm papers. Not a guarantee that none exists.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout found the item on the Qatar Digital Library (his Chrome, 20-21 Dec 2026), chose it and directed the work. Claude agents wrote the blind transcriptions (two readers), the two pre-registered held-out tests, the key extension and the reading. He read 26 cropped positions blind; no person has checked the whole transcription or reading against the images.",
+  "tools": [
+   "tools in verification/p0010/scripts and verification/p0007/scripts (simulated annealing over figure values with a character 5-gram model, word-list score)"
+  ],
+  "models": [
+   "Claude Opus 5.5, Opus 5.6, Sonnet and Fable agents run by Brice Dudout"
+  ],
+  "sessions": 5,
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "literature search",
+   "what": "Prior art: BL record (not deciphered), catalogue, leads, targets, research/qdl, PRs and issues of the repository: nothing on 67/88. Neighbouring 67/75 and 67/91 are also noted as not deciphered; not worked here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "sibling key",
+   "what": "Applied the key of targets/morier1808 (62 figures) to three short passages: 'unprofitable', 'a chance', 'a few', 'beyond', 'enthraled' come out, so the same system is likely.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Two blind independent transcriptions (readers A and B) of images 0001-0012, no key and no decoding by the readers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test 1 (verification/p0010): PREREG hashed 2026-12-21T23:10:46Z, K1 (Morier key plus 17 figures estimated on the other pages) and word list frozen 23:11:19Z, measured once on image 0010. S_words 0.729 (A) / 0.734 (B) against a best control of 0.125 / 0.128 over 400; criterion (0.65 and best control + 0.30) met. Fragile: the word list held fragments of the repository's English lexicon; without them about 0.65 / 0.61 (after the fact, not decisive).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test 2 (verification/p0007), replication on image 0007 with a clean word list and a new PREREG (hashed 23:23:15Z, frozen 23:23:51Z, K1' learned without image 0007): A 0.583 (under 0.65), B 0.680 (over); best control 0.083 / 0.068. Criterion, which needed both readers, NOT met.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Key K2 refitted on all pages after both tests (not measured); reading of images 0001-0012 from the consensus of readers A and B: 527 sure, 178 probable, 64 restored, 82 unresolved of 851 cipher words; 705 read as sense (82.8 %). 103 A/B disagreements listed; 20 lines marked to re-read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Figures and separators re-read on the images by a Claude agent who knew the key: 554 sure, 176 probable, 60 restored, 58 unresolved of 848 cipher words; 730 read as sense (86.1 %). Every changed word is in word_changes.tsv.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Hypothesis that a dot above a figure doubles its letter. Test 1, blind list of dots on images 0007-0009: 20 of 28 words (0.714), control 0.034, bar 0.70 met only just. Test 2, new blind reader on images 0003, 0006, 0010, 0011: 13 of 21 (0.619), control 0.020, bar 0.70 NOT met. Not confirmed; not used in the reading.",
+   "result": "failed"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3846 tokens, 76 types, en-modern order 4: reading -2.293 per letter; random keys -7.116 (z 12.5); key annealed onto shuffled ciphertext best -4.435 (mean -4.495, z 61.0); annealer on the real text -2.668. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-22", "kind": "verification", "what": "Review round 22 (PR #3020, AI agent review): the reading is English sentences that join the clear text on every page (grade B). The read share is stated by the strict rule, sure words only: 554 of 848 (65.3%); 730 (86.1%) with the probable words. Six words are printed as they decode (suces twice, roten, cofers, poses, horor), so 54 are restored and 64 unresolved. The images were not compared (the QDL refuses scripts).", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-22", "model": "en-modern", "file": "validation.tsv", "tokens": 3846, "types": 76, "tokens_per_type": 50.61, "score": -2.293, "nulls": {"random keys": {"n": 200, "mean": -7.116, "sd": 0.386, "max": -6.173, "z": 12.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.495, "sd": 0.036, "max": -4.435, "z": 61.0, "p": 0.1429}}, "power": -2.668, "verdict": "pass", "notes": "claimed per-occurrence score -2.293; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.668"},
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key of Morier 1808 (targets/morier1808, a sibling letter of the same bundle and mission) was found to fit and was applied, then extended with 17 figures and 2 changed values estimated from the text. The extension was measured only as K1 (two held-out pages, below); K2, the key used for the reading, was fitted afterwards on every page.",
+  "key_evidence": "Held-out page, K1 frozen before: S_words 0.729 / 0.734 (readers A / B) against best of 400 controls 0.125 / 0.128 (bar met, fragile). Replication on a second page, new freeze and clean word list: 0.583 / 0.680 against 0.083 / 0.068 (bar not met for reader A). Both pages decode far above their controls.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.653,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "sure words only, 554 of 848; 730 (86.1%) with the probable words (reading.md, images 0002-0011); two blind transcriptions, then figures re-read on the images by a model re-reader who was not blind (knew the key). Restored (54) and unresolved (64) not counted. First published: 705 of 851 (0.828). 22 Dec 2026.",
+  "verification": ["statistical test", "historical consistency"],
+  "provenance": "project",
+  "notes": "Two pre-registered held-out tests: one met its bar (fragile), one did not (reader A under 0.65). K2 itself is unmeasured. The reading review (grade B) is by an AI agent for the maintainers and did not use the images.",
+  "gaps": [
+   {
+    "item": "64 unresolved cipher words (7.5 %), 54 restored and 176 probable words",
+    "blocker": "workable",
+    "detail": "mostly short spellings, copyist's slips and a few ambiguous figures; the dots above some figures are not explained"
+   },
+   {
+    "item": "4087 (code word, twice)",
+    "blocker": "open-codes",
+    "detail": "probably 'English'/'British'; not established"
+   },
+   {
+    "item": "weak figures 10, 13, 14, 22, 27, 41, 52, 71, 88, 94 (1-8 occurrences each)",
+    "blocker": "too-short",
+    "detail": "values rest on one to eight occurrences; 15 = h or w is not settled"
+   },
+   {
+    "item": "a clear copy or a parallel: IOR/L/PS/9/67/2 (copies of Malcolm's letters, 1810-11) and 9/68/57 (Malcolm to Jones, 15 July 1810)",
+    "blocker": "workable",
+    "detail": "both on the Qatar Digital Library; not opened"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "found on the Qatar Digital Library by Brice Dudout (search of 20-21 Dec 2026); no trace in catalogue.json, research/leads.json, targets or PRs of the repository (origin/main 38c9790)."
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "transcriptions, key extension, the two held-out tests and the reading, made by Claude agents under his direction"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-11-16",
+    "note": "the key of Morier 1808 (targets/morier1808/key.json, PR #705 and write-up #815), applied here as the starting key"
+   },
+   {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "date": "2026-11-14",
+    "note": "the key of Morier 1808 (catalogue 2649, Daniel Bourdeau's lead and maintainer of that folder), applied here as the starting key"
+   }
+  ],
+  "key_file": "key_K2.tsv",
+  "texts": [
+   {
+    "doc": "88",
+    "label": "IOR/L/PS/9/67/88, Malcolm to the Secret Committee, 15 Jul 1810 (images 0001-0012)",
+    "transcription": [
+     "transcription/A/P0001.txt",
+     "transcription/A/P0002.txt",
+     "transcription/A/P0003.txt",
+     "transcription/A/P0004.txt",
+     "transcription/A/P0005.txt",
+     "transcription/A/P0006.txt",
+     "transcription/A/P0007.txt",
+     "transcription/A/P0008.txt",
+     "transcription/A/P0009.txt",
+     "transcription/A/P0010.txt",
+     "transcription/A/P0011.txt",
+     "transcription/A/P0012.txt",
+     "transcription/B/P0001.txt",
+     "transcription/B/P0002.txt",
+     "transcription/B/P0003.txt",
+     "transcription/B/P0004.txt",
+     "transcription/B/P0005.txt",
+     "transcription/B/P0006.txt",
+     "transcription/B/P0007.txt",
+     "transcription/B/P0008.txt",
+     "transcription/B/P0009.txt",
+     "transcription/B/P0010.txt",
+     "transcription/B/P0011.txt",
+     "transcription/B/P0012.txt"
+    ],
+    "decryption": [
+     "decryption_A.txt",
+     "decryption_B.txt"
+    ],
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.653,
+    "cipher_words": 848,
+    "holes": 294,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3020 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "The output of K2 reads as continuous English that joins the clear text on every page. The clerk's short spellings and split words remain, and 118 of 848 cipher words are restored or unresolved. Not compared with the images (QDL refuses scripts)."
+    },
+    "summary": "Malcolm, with the Persian court near Tabriz, gives his private opinion on the definitive treaty: Britain should pay for and officer a regular Persian infantry corps out of the subsidy, make the subsidy permanent, and consider making Abbas Mirza a party to the treaty and securing his succession, while warning of the king's character, of Russia, and of the risks of entanglement; he also suggests a post at Kharg or Kishm."
+   }
+  ]
+ }
+}

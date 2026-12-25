@@ -721,9 +721,9 @@
   ],
   "gaps": [
    {
-    "item": "No. 26 (March 1800, scan 0450 right) and any other dispatch of inv. 313 without a clear copy",
-    "blocker": "needs-physical-access",
-    "detail": "no image of No. 26 is in this tree and the transcriptions cover only the 16 dispatches with clear copies; the Nationaal Archief images are not public and nationaalarchief.nl is refused by this session's network (9 Dec 2026). With an image, decode it with table v5 (the measured table places about half the letters of a held-out dispatch)"
+    "item": "No. 26 (29 March 1800, cipher on scan 0450 right, contemporary clear copy on scan 0451 right): neither transcribed",
+    "blocker": "workable",
+    "detail": "the clear copy was found by Muthana03 (PR #2841, 20 Dec 2026). To do: transcribe both as a 17th pair and use it to test or extend table v5"
    },
    {
     "item": "single letters and many homophones",
@@ -759,6 +759,6 @@
    }
   ],
   "key_file": "key/TABLE-BUYS-v5-mesure.tsv",
-  "notes": "Already solved for the 16 dispatches with clear copies (texts from the copies of the time); the contribution is the cipher (lead 7050), the transcriptions and a partial table that passed a blind pre-registered test. In progress: No. 26 (no clear copy) is the open cipher text. All pre-registrations, including the four failures (313, 313b, 313c, 313d), are in validation/ with RFC 3161 DigiCert tokens (imprints checked at review, 9 Dec 2026). No image in this tree; originals in the Nationaal Archief, The Hague."
+  "notes": "Already solved for the 16 dispatches with clear copies (texts from the copies of the time); the contribution is the cipher (lead 7050), the transcriptions and a partial table that passed a blind pre-registered test. In progress: No. 26 also has a contemporary clear copy, on scan 0451R (found by Muthana03, PR #2841, 20 Dec 2026); neither it nor its cipher is transcribed here yet. All pre-registrations, including the four failures (313, 313b, 313c, 313d), are in validation/ with RFC 3161 DigiCert tokens (imprints checked at review, 9 Dec 2026). No image in this tree; originals in the Nationaal Archief, The Hague."
  }
 }

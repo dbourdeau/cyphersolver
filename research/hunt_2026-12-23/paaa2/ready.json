@@ -1,0 +1,78 @@
+[
+ {
+  "language": "German (expected)",
+  "region": "Germany",
+  "period": "1901-1950",
+  "cls": "A",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "repository": "paaa",
+  "year": 1915,
+  "title": "German General Staff to the military attaché in Rome and to von der Goltz in Constantinople, mixed four- and five-figure code opening 94038, January 1915",
+  "date": "27 and 28 January 1915",
+  "correspondents": "Deputy General Staff, section IIIb, Berlin → military attaché, Rome; Field Marshal von der Goltz, Constantinople",
+  "place": "Berlin → Rome; Berlin → Constantinople",
+  "shelfmark": "Politisches Archiv des Auswärtigen Amts, RZ 201/19948, image 169 (sheet 118); RZ 201/19949, image 067 (sheet 34)",
+  "folio_note": "System: mixed four- and five-figure code. Two telegrams, 31 and 52 groups; most groups begin with 9. Both open 94038 and close 97530 92187 90961 3561. Rome No. 124: 94038 92168 90455 7826 94622 ... Constantinople No. 188: 94038 0463 94929 90702 97616 ..., with one word in letters, qecitgovbouw (a letter after the q is struck out, with a note saying so). Both also have 94929 and 96757. Probable structure (second reader): an alphabetical book close to the Satzbuch but with other numbers, in which the 9 in front marks the entries below 9000. The close would then be 7530 2187 0961 3561 beside the Satzbuch's 7783 2077 0788 92684, where 2077 is \"drei\" and 92684 \"Berlin\"; and 7826 94622 and 7831 94622 in the Rome telegram of 27 January look like \"26 January\" and \"31 January\" (Januar is 4667 in the Satzbuch). Not proved.",
+  "importance": 4,
+  "solvability": 3,
+  "difficulty": 4,
+  "status": "Unread; no clear text on the sheets or on the pages before and after them (images 160-176 and 060-072).",
+  "why": "The same office sent telegrams to Madrid and Washington in the known General Staff Satzbuch in these weeks; these two are in another code, and one is to von der Goltz.",
+  "score_note": "Two messages, 83 groups, seven different groups in common.",
+  "verify": "Place the groups in the alphabet of targets/vonigel1916/key.tsv, with the shift growing from about +170 near 800 to about -250 near 7,700, and test the result on the dates. Read the contents lists and the rest of RZ 201/19941 to 19960 for more telegrams from section IIIb to Rome, Constantinople, Athens and Sofia. The closing groups 97530 92187 90961 3561 probably stand for the signature that the Satzbuch telegrams give as \"III b Berlin\".",
+  "source": "Politisches Archiv des Auswärtigen Amts, Berlin, digitised volumes RZ 201/19948 and RZ 201/19949.",
+  "links": [
+   {
+    "label": "RZ 201/19948, image 169",
+    "href": "https://politisches-archiv.diplo.de/invenio/invenio-viewer/lixe/view/8a12918f-bac4-410f-918f-11bec0a5fa58#item=0&page=168"
+   },
+   {
+    "label": "RZ 201/19949, image 067",
+    "href": "https://politisches-archiv.diplo.de/invenio/invenio-viewer/lixe/view/29b0a935-32f8-4df2-b28c-39ceb0671810#item=0&page=66"
+   }
+  ],
+  "record": "new",
+  "messages": [
+   "gs-19948-169",
+   "gs-19949-067"
+  ],
+  "message_count": 2,
+  "system": "Mixed four- and five-figure General Staff code opening 94038",
+  "grouping_evidence": "The two telegrams share 7 different groups, against 0.3 with the last two figures shuffled (at most 3 in 5,000 trials), among them the first group and the last four in the same order. Against the known Satzbuch key (490 values): none of the 31 groups of the Rome telegram and one of the 52 of the other is in it, while 25 to 45% of the groups of the January Satzbuch telegrams are. No single number added to the Rome groups brings them into the book: at best 7 hits, shuffled controls 5 to 8.",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane paaa2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://politisches-archiv.diplo.de/invenio/invenio-viewer/lixe/view/8a12918f-bac4-410f-918f-11bec0a5fa58#item=0&page=168",
+    "extent": "Both telegrams read on the scan with the notes of the Foreign Office on them.",
+    "cipher": "94038 92168 90455 7826 94622 94929 92168 90459 95759 6343 94929 92883 97855 7831 94622 7711 2395 97160 94475 3561 95788 "
+   },
+   "prior_art": {
+    "decode": "One general web search naming DECODE: nothing. The database itself was not searched.",
+    "tomokiyo": "One general web search naming Cryptiana: nothing on these telegrams. The site itself was not checked.",
+    "lasry": "185 stored undeciphered and unidentified messages of ww1ciphers.com: nothing from RZ 201/19948, and from RZ 201/19949 only the Ottoman telegram on image 048. The site's deciphered lists were not consulted, so a reading there is possible; the site announces a study of the Satzbuch.",
+    "edition": "Not checked in printed document editions.",
+    "literature": "Two web searches limited to ww1ciphers.com: general pages, nothing on these two telegrams."
+   },
+   "key_check": "Tested on the Satzbuch key in targets/vonigel1916 (490 values): one group in 83; also no single additive on the Rome telegram. Compared by script with the message files of the hunts of 22 and 23 December 2026, the General Staff telegrams to Constantinople of November 1915 (catalogue 12029, 12030) and to Madrid (12031, 12032) included: no other message shares three groups.",
+   "duplicates": "Catalogue 12031 (Madrid, 1916-17, mixed groups) closes 8755 2211, which is absent here; no link shown.",
+   "searches": [
+    {
+     "query": "ww1ciphers.com only: Satzbuch German General Staff code military attaché Madrid Washington January 1915 four-figure five-figure groups 9xxxx",
+     "result": "General pages; no message to Rome of January 1915."
+    },
+    {
+     "query": "ww1ciphers.com only: German General Staff telegram January 1915 Goltz Constantinople military attaché Rome code five-figure groups Satzbuch undeciphered",
+     "result": "Home page and two unrelated pages; nothing on Rome or Constantinople of January 1915."
+    }
+   ],
+   "second_reader": "23 December 2026, lane paaa3: images opened again and transcribed independently."
+  }
+ }
+]
