@@ -1,6 +1,6 @@
 # António Pereira Cardoso to the administration of Bafatá, Portuguese Guinea, 3 and 5 January 1935
 
-Status: read. 17 of 18 code groups as sent (94.4%); one group on page 3 counts as a hole. Both pages are "read".
+Status: read. 17 of 18 code groups as sent (94.4%); one group on page 3 counts as a hole. Both pages are "read" by the rule for short texts (fewer than 40 cipher words, at most two holes).
 Key state: recovered. A printed code book of 1890 and one page rule.
 
 Casa Comum, INEP Guinea-Bissau, 10430.089, catalogue 4536. Bolama sent telegram no. 9 on 3 January 1935. Bafatá answered that it was "indecifravel" and asked for it again, and Bolama sent the message in other words on 5 January, marked "impressa" (printed page numbers).

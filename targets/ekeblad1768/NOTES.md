@@ -1,6 +1,6 @@
 # Clas Julius Ekeblad to Duke Karl of Södermanland, about 1767-1768: Riksarkivet K 367
 
-Status: read in part (751 of 831 words, 90.4%, on a strict count), open avenues.
+Status: read in part, open avenues (751 of 831 words, 90.4%, on a strict count).
 
 Contributed by Jacob Houtrouw (TheLightningCount), with Claude (issue #3832, CC BY 4.0), from a lead of this repository's hunt of 22 December 2026 (`research/hunt_2026-12-22/paging_sweden/`). Images: Riksarkivet, A0073762 (public domain mark).
 
@@ -22,6 +22,15 @@ The folder holds Ekeblad's letters of 1765-1774; the cipher letters are dated by
 - `python replay.py` gives the letters printed in the issue for every line.
 - The contributor counts 800 of 831 words (96.3%). The strict count leaves out 49 words that rest on a sign marked unsure: 751 of 831 (90.4%).
 - The signs were not compared with the images by the review: the image server answered 503 on 25 December 2026.
+
+## Transcription doubts
+
+"Contributor" = the contributor's AI model on the enlarged image; no person has compared the signs with the scans.
+
+- 49 words with a sign marked unsure (letters/words.md, last list) - read: as listed; checked: image (contributor), decode; left out of the strict count
+- blotted or struck signs # (21 places) - read: not read; checked: image (contributor), decode; holes, in most of them the word is plain from the rest
+- ~ (four places), OVAL, HOOK - read: not read; checked: image (contributor), decode; ~ stands where c, s or z is wanted, perhaps a form of c
+- 34 and 34_, 9 and q5, x and x3 (look-alike pairs) - read: by the small mark; checked: image (contributor), decode; the writer mixes them (poirt for point, lime for mille), left as written in decryption.txt
 
 ## Remaining gaps
 

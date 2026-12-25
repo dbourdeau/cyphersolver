@@ -1,6 +1,6 @@
 # William Vans Murray to President John Adams, The Hague, 21 August 1799 (not in the catalogue): a plan for the House of Orange
 
-Status: in progress (read in part). 376 of 447 cipher words come whole from the attested key (84%). The plan and the conversation are clear. The holes are 11 open numbers and values that come only from the context.
+Status: read in part, open avenues. 376 of 447 cipher words come whole from the attested key (84%). The plan and the conversation are clear. The holes are 14 numbers without a value and values that come only from the context. (The author counts 11 open numbers; 206, 477 and 1483 have a value there from the context only.)
 
 Contributed by warrofua (issue #3781; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026).
 
@@ -33,7 +33,9 @@ The name is spelled 1074.1276 1133.705.1235.894. The key gives "m" and "der"; th
 
 ## Transcription doubts
 
-- the manuscript was not seen; the signs are those of the edition.
+- 1[6]7[9] (in "indivisibility") - read: 1079; checked: decode (image of the manuscript not seen; the brackets are those of the edition); 1079 is "bi", which the word needs.
+- 94[3] ("in") and 154[3] (end of "senate") - read: 943, 1543; checked: decode (image of the manuscript not seen); both values come only from the context and count as holes.
+- 1123, 1235, 1393, 1573, 838, 878, 1163, 322 - read: as printed; checked: decode (image of the manuscript not seen); the author reports that each is one figure away from a value written by the clerk (1128, 1285, 1398, 1578, 238, 879, 463, 822). Only the manuscript can settle them.
 
 ## Remaining gaps
 

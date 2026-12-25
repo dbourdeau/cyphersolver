@@ -1,6 +1,6 @@
 # Adam Cockburn of Ormiston, Lord Justice-Clerk, to William Carstares, 1697-1699 (not in the catalogue): six letters left in cipher in the State-Papers of 1774
 
-Status: in progress (read in part). 582 of 690 cipher words come whole from the attested key (84%). The sense of the letters is mostly clear. The holes are about 20 numbers for persons and words with a wrong or missing letter.
+Status: read in part, open avenues. 582 of 690 cipher words come whole from the attested key (84%). The sense of the letters is mostly clear. The holes are about 20 numbers for persons and words with a wrong or missing letter.
 
 Contributed by warrofua (issue #3887; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026).
 
@@ -37,9 +37,9 @@ Ten more letters of 1699-1700 have cipher in them, with the sense in the editor'
 
 ## Transcription doubts
 
-- the manuscript was not seen; the signs are those of the edition.
-- ormiston21nov1699: "it puts 22 mony in 78 pocket" makes poor sense; the author suspects that 22 is a misprint for z2, "no". The group is counted as printed.
-- Several words were joined or cut by the printer; their division is ours.
+- 22 (21 November 1699, "it puts 22 mony in 78 pocket") - read: 22, Carstares, as printed; checked: image (the page of 1774), decode; it makes poor sense, and the author suspects a misprint for z2, "no". Counted as printed.
+- 60 words with a wrong or missing letter (listed below) - read: as printed, the likely letter in [ ]; checked: image (the page of 1774), decode; the manuscript was not seen, and all 60 count as holes.
+- word division - read: as sense requires; checked: image (the page of 1774), decode; the printer joined or cut several words.
 
 ## Remaining gaps
 

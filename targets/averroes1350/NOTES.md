@@ -19,6 +19,7 @@ Tricks and household recipes: white flowers turned red, drowned bees brought bac
 
 - `python decode.py --check`: 143 words, 733 signs. Every row gives the letters of the issue.
 - We compared samples of lines 12 to 36 and the new words of lines 44 to 56 with the Vatican's scan (digi.vatlib.it). Line 50 is dark and agrees. Lines 44, 49 and 51 agree as far as they can be seen. Lines 48, 52, 55 and 56 are faint; the signs there are possible, not certain. The key and the words were known to us.
+- Statistical validation (`docs/_validate.py`, 25 Dec 2026, Latin letters): pass. The reading scores -2.122 per letter, random keys -6.797 (z 7.6), keys fitted to shuffled signs -3.955 at best (`validation.tsv`).
 - The count: the contributor lists 143 read and 13 unread words. We count five of the 143 as not read whole: *rubificands* and *corrumpatu* (letters left out), *cope* for *cepe* (line 17), *lamp...* (line 44, the end not read) and *ab* (line 51, perhaps the number 12). That leaves 138 of 156.
 - 14 of the 16 words added on 25 December 2026 have a doubtful sign or are faint.
 - A second model copied the new words for the contributor without the key. It supports *posita*, *compo* and *manus*, and in part two words of line 50; it could not read *uiuum* and *ut*.
@@ -36,9 +37,9 @@ Schuba 1981, p. 57, describes the cipher and gives no key or reading (as reporte
 - line 44, imaginis, line 50, imaginis and ignem, line 51, igne - read: n; checked: image, decode; the dot on the 4 is not sure
 - line 45, posita - read: t; checked: image, decode; the second dot is not sure
 - line 48, forma - read: f, o, r, m; checked: image, decode; faint
-- line 51, 12 - read: ab; checked: image; perhaps the number 12
+- line 51, 12 - read: ab; checked: image, decode (the key gives *ab*); perhaps the number 12
 - line 51, pannis, and line 55, tres - read: i, e; checked: image, decode; the sign is not sure
-- line 52, uiuum, and line 56, ut manus - read: as given; checked: image; very faint
+- line 52, uiuum, and line 56, ut manus - read: as given; checked: image, decode (the key gives *uiuum*, *ut*, *manus*); very faint
 - the dots in general - read: with the key known; checked: image (sample), decode
 
 ## Remaining gaps

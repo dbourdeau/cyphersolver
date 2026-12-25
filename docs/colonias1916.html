@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code telegrams from the Portuguese colonies, 1916&ndash;17</title>
+<meta name="description" content="Submarines off Cape Verde, a beaten column in Angola, a quarrel with Canton over Lapa: 32 telegrams to Lisbon in the code of the Ministry of the Colonies. Deciphered in part: 731 of 765 code groups.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">36234 &middot; 362, and 99 &minus; 34 = 65, turned round 56<br>page 362, line 56<br>sa&iacute;da</div>
+  <p class="kicker">Portuguese colonies &rarr; Lisbon &middot; code book &middot; 1916&ndash;1917 &middot; key recovered from adjacent plaintext, partial</p>
+  <h1>Telegrams from the Portuguese colonies, 1916&ndash;1917</h1>
+  <p class="sub">The governors of five colonies report in code on submarines, empty treasuries and a lost fight.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; partial, 731 of 765 code groups</span></p>
+<dl>
+  <dt>The telegrams</dt><dd>32 telegrams of July 1916 to April 1917 from Cape Verde, Angola, Portuguese Guinea, Macau and Mozambique to the Minister of the Colonies in Lisbon.</dd>
+  <dt>Where</dt><dd>Museu da Presid&ecirc;ncia da Rep&uacute;blica, Lisbon, Arquivo Ant&oacute;nio Jos&eacute; de Almeida. Our catalogue entry 11715.</dd>
+  <dt>The code</dt><dd>A code book in alphabetical order. A group names a page and a line. The book itself is not known.</dd>
+  <dt>How it was deciphered</dt><dd>This project had collected 414 values from copies in clear in the same archive. Jacob Houtrouw found out how the key changed in 1916 and placed hundreds more words.</dd>
+  <dt>State</dt><dd>27 telegrams are complete and five are deciphered in part.</dd>
+  <dt>Still open</dt><dd>34 groups in these texts, and 58 more telegrams in the same code.</dd>
+  <dt>Credit</dt><dd>Jacob Houtrouw, with Claude Opus 5.6: transcription, key rule, word table, readings and translations (<a href="https://github.com/dbourdeau/cyphersolver/issues/3757" rel="noopener">issue #3757</a>, CC BY 4.0). This project: the first 414 values and a second copy of the groups.</dd>
+</dl>
+</div>
+
+<h2 id="says"><span class="num">01</span> What they say</h2>
+<figure class="creveal" data-src="reveal/colonias1916.json"></figure>
+<ul>
+<li><b>Angola, 3 November 1916</b> (<a href="https://www.arquivo.museu.presidencia.pt/viewer?id=168771&amp;recordType=Description" rel="noopener">no. 820</a>). A column under Lieutenant Andrade was told not to enter the neutral zone. It went as far as near the residence of Mandume and was beaten by his people. The lieutenant was killed.</li>
+<li><b>Cape Verde, 20 December 1916</b> (<a href="https://www.arquivo.museu.presidencia.pt/viewer?id=168821&amp;recordType=Description" rel="noopener">no. 176</a>). A schooner sends up flares at night off the island of Fogo, and next day a strange steamer waits at the same place. The governor suspects a submarine and begs for guns: &ldquo;the port is still badly defended&rdquo;.</li>
+<li><b>Macau, 4 November 1916</b> (<a href="https://www.arquivo.museu.presidencia.pt/viewer?id=169003&amp;recordType=Description" rel="noopener">record 169003</a>). Canton demands that the Portuguese leave Lapa. Macau wants to keep its launch there, but to bring back the soldiers who live on shore in plain clothes.</li>
+<li><b>Mozambique, 10 April 1917</b> (<a href="https://www.arquivo.museu.presidencia.pt/viewer?id=168831&amp;recordType=Description" rel="noopener">no. 554</a>). The longest, with 104 groups: about 3,000 men of the native companies, 1,300 horses and 4,300 oxen wait for ships.</li>
+<li><b>Mozambique, 11 April 1917</b> (<a href="https://www.arquivo.museu.presidencia.pt/viewer?id=168936&amp;recordType=Description" rel="noopener">no. 561</a>). &ldquo;The treasury is besieged by suppliers asking to be paid.&rdquo;</li>
+</ul>
+<p>The state of each of the 32 texts, with its number of groups, is in the table of the <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/colonias1916/NOTES.md">notes</a>.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The last two figures of a group are the line; the figures before them name the page. In July 1916 this was plain: <span class="c">15856</span> is page 158, line 56, <i lang="pt" translate="no">sa&iacute;da</i>.</p>
+<p>After that the pages got new numbers and the line was disguised: take the last two figures from 99 and swap them. In <span class="c">36234</span> the page is now 362, and 99 less 34 is 65, so line 56: <i lang="pt" translate="no">sa&iacute;da</i> again.</p>
+<p>Jacob Houtrouw saw this in 21 words that had an old and a new number; for 20 of them the line is the same. Because the book is alphabetical, two or three known words on a page show between which words another must stand.</p>
+<p>The table has 438 rows. 138 are values of this project, 28 come from the ministry&rsquo;s clear copies, and 272 were worked out from the order of the words and the context.</p>
+<p>The book is not the <em>Diccionario Cryptographico</em> of 1890 that <a href="guine1917.html">Portuguese Guinea</a> and the <a href="fazenda1917.html">colonial treasury</a> used in 1917.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>A separate script applied the table to all 32 texts and gave the contributor&rsquo;s count for each: 731 of 765 groups, 95.6%.</li>
+<li>Eleven of the telegrams were wholly or mostly known beforehand. They give 204 of 205 groups. The other 21 give 527 of 560, 94.1%, just under our mark of 95%.</li>
+<li>Nine telegrams have a clear copy made in the ministry, and the key gives the same content.</li>
+<li>744 of 761 groups agree with this project&rsquo;s own separate copy of the same scans.</li>
+<li>The weak side: 180 of the 438 words stand in one telegram only.</li>
+<li>Jacob Houtrouw also reports a sealed test on twelve telegrams, in which a second run of the model chose the key&rsquo;s word 77 times of 85. We did not run it again.</li>
+<li>The maintainers did not open the scans, and no person has compared the groups with them.</li>
+</ul>
+
+<h2 id="avenues">Open avenues</h2>
+<ul>
+<li><b>58 more telegrams.</b> By the contributor&rsquo;s count, 657 of their 1,208 groups already have a word. Each one adds words to the pages. They stay in our catalogue as entry 11715.</li>
+<li><b>The 34 open groups.</b> 32 have no word that fits, and some of these are probably slips on the sheet. Two more give a word that does not fit. Next step: try them again with the words from the other telegrams.</li>
+<li><b>The book.</b> Nobody has identified it. A printed or manuscript Portuguese code in alphabetical order could be tested against the table at once.</li>
+<li><b>A reader of Portuguese</b> could go through the 180 words that stand in one telegram only.</li>
+</ul>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Museu da Presid&ecirc;ncia da Rep&uacute;blica, Lisbon, Arquivo Ant&oacute;nio Jos&eacute; de Almeida, PT/MPR/AAJA. The scans are linked, not shown.</li>
+<li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/research/hunt_2026-12-22/mpr">research/hunt_2026-12-22/mpr</a>: the first 414 values and this project&rsquo;s copy of the groups.</li>
+<li>Jacob Houtrouw, <a href="https://github.com/dbourdeau/cyphersolver/issues/3757" rel="noopener">issue #3757</a>, 25 December 2026 (CC BY 4.0).</li>
+</ul>
+<p class="muted">Transcriptions, word table, decoder, readings and translations: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/colonias1916">targets/colonias1916</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

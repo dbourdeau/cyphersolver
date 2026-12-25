@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Johan Wolfsen to Gaspar Fagel, cipher letter, Stockholm, January 1674</title>
+<meta name="description" content="A Dutch diplomat in Stockholm warns in cipher that a Swedish envoy leans to the French side and may use threats without orders. Key recovered from the numbers alone; 30 of 32 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">33 21 26 15 21 12 27 30 13 14 22 30 21 26<br>en vermits dien<br>33 names the table</div>
+  <p class="kicker">Stockholm &rarr; The Hague &middot; one number for each letter &middot; 10 January 1674 &middot; key recovered from the ciphertext alone</p>
+  <h1>Johan Wolfsen to Gaspar Fagel, Stockholm, January 1674</h1>
+  <p class="sub">The secretary of the Dutch embassy in Sweden warns The Hague about an envoy who may threaten his way to an armistice.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete, 30 of 32 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Johan Wolfsen, secretary of the Dutch embassy in Sweden, to Gaspar Fagel, 31 December 1673 / 10 January 1674 (old and new calendar).</dd>
+  <dt>Where</dt><dd><a href="https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/365" rel="noopener">Nationaal Archief, The Hague, 3.01.18 (Fagel), inv. 365</a>, scan 80. It was not in our catalogue.</dd>
+  <dt>The cipher</dt><dd>One number for each letter. The number 33 at the head of a passage names the table.</dd>
+  <dt>How it was deciphered</dt><dd>By a computer search on the numbers alone. The whole letter also stands in clear in a register of the time, which was found afterwards.</dd>
+  <dt>What it says</dt><dd>The Swedish envoy leans towards the French party and may use threats, without orders, to bring about an armistice.</dd>
+  <dt>Still open</dt><dd>Nothing in this letter. A short passage in another letter is cut by the binding.</dd>
+  <dt>Credit</dt><dd>Gustav Fagerlind, with Claude: transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/3243" rel="noopener">issue #3243</a>, CC BY 4.0). Brice Dudout: the clear copy in the register, and the dates.</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<p>Wolfsen writes about the Swedish envoy Pehr Sparre. (The name comes from the contributor’s reading of the whole letter.) Most of the letter is in clear. Four passages are in numbers, and they hold what Wolfsen thinks of the envoy.</p>
+<p>The text was already known in clear. The States General kept a register of incoming secret letters, and the whole letter is there, received on 30 January 1674.</p>
+
+<h2 id="says"><span class="num">02</span> What it says</h2>
+<figure class="creveal" data-src="reveal/wolfsen1674.json"></figure>
+<p>The passages in bold are in cipher. Letters in braces put a slip of the writer right.</p>
+<blockquote lang="nl" translate="no"><p>&hellip; omme aldaer op het nieuw een stilstandt van wapenen voor te slaen: <b>en vermits dien heer vry na de fransche parthye is hellende</b>, soo werdt niet getwyffelt, of syn Excell. sal alles soecken by te brengen &hellip; selfs, indien het nodigh geoordeelt, door dreygementen, <b>daer toe {evenwel} niet de geringste ordre soude {hebben}</b> &hellip; gelyck hier ordinaris geschiet, <b>opdat daer uyt altoos consteren mach, op wat wyse</b> syn Excell. <b>deselve voorgedragen heeft</b>.</p></blockquote>
+<blockquote><p>&hellip; to propose an armistice there anew: <b>and since that gentleman leans rather towards the French party</b>, there is no doubt that His Excellency will try everything to bring it about &hellip; even by threats, if this is judged necessary, <b>for which he would however not have the slightest order</b> &hellip; as is usual here, <b>so that it may always appear from it in what way</b> His Excellency <b>has presented it</b>.</p></blockquote>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<table>
+<thead><tr><th>a</th><th>b</th><th>c</th><th>d</th><th>e</th><th>f</th><th>g</th><th>h</th><th>i</th><th>l</th><th>m</th></tr></thead>
+<tbody>
+<tr><td>24</td><td>2</td><td>23</td><td>22</td><td>21</td><td>20</td><td>32</td><td>31</td><td>30</td><td>28</td><td>27</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr><th>n</th><th>o</th><th>p</th><th>r</th><th>s</th><th>t</th><th>u, v</th><th>w</th><th>x</th><th>y</th></tr></thead>
+<tbody>
+<tr><td>26</td><td>9</td><td>10</td><td>12</td><td>14</td><td>13</td><td>15</td><td>16</td><td>17?</td><td>18</td></tr>
+</tbody>
+</table>
+<p>Words are not divided. Wolfsen used other tables in the same months, each with a number of its own at the head. Another letter of his in this volume was <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/wolfsen1673">deciphered at the time</a>.</p>
+<p>Gustav Fagerlind had a program try keys and score the result against Dutch texts of the 17th century. Eight of ten runs ended at the same key.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>The key gives 30 of 32 cipher words. The other two are slips of the writer: a surplus <i>s</i> in <i>evenwel</i>, and <i>g</i> for <i>h</i> in <i>hebben</i>. A text this short may have two such gaps and still count as complete.</li>
+<li>Brice Dudout compared the text with the register, which confirms it and has the two words as they should be. The register was found after the key and was not used for it.</li>
+<li>AI agents for this project compared all 162 numbers with the scan, and three were corrected. We did not open the register ourselves.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<p>Wolfsen’s letter of 10/20 December 1673 (scan 68) has one passage in the same table, about the “heere ryxcancelae.” Its end is lost in the binding. The register has “den Heere Rijcx Cancelier”, the Chancellor. We do not count it here.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Nationaal Archief, The Hague, 3.01.18 (Fagel), <a href="https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/365" rel="noopener">inv. 365</a>, scans 80 and 81; scan 68 for the short passage.</li>
+<li>The clear copy: Nationaal Archief, 1.01.02 (States General), inv. 11672, scans 45–46.</li>
+<li>Printed editions of Fagel’s letters were not searched.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/wolfsen1674">targets/wolfsen1674</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

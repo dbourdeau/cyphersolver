@@ -36,9 +36,9 @@ It is open whether the reading is new. Not seen: M. F. Wack, *Lovesickness in th
 ## Transcription doubts
 
 - word 3, signs 4, 5, 7, 8 and 9 worn - read: u, s, r, a, s; checked: image, decode.
-- word 3, sign 6 almost gone - read: ? (u from the context); checked: image.
+- word 3, sign 6 almost gone - read: ? (u from the context); checked: image, decode (the word is *claus?ras*).
 - word 12, faded - read: ad; checked: image, decode.
-- word 14, signs 3 and 4 under a stain - read: ? ? (t, i from the context); checked: image.
+- word 14, signs 3 and 4 under a stain - read: ? ? (t, i from the context); checked: image, decode (the word is *si??m*).
 - word 14, sign 5 with a black spot - read: m; checked: image, decode.
 
 ## Remaining gaps

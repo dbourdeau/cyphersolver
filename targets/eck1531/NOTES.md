@@ -25,6 +25,15 @@ Neither letter is signed by name. Both end with the key's sign for "ich", both s
 - The signs and the key sheet were not compared with the images by the review.
 - Look-alike signs (h and o, s and u, a and t) are told apart by the sense in the transcription.
 
+## Transcription doubts
+
+"Contributor" = the contributor's AI model on the enlarged image; no person has compared the signs with the scans.
+
+- ten words with a sign not read (1.01, 2.06, 2.28, 2.35 twice, A2.19, A2.20, A2.26, A4.03, A4.13) - read: listed in open_words.md; checked: image (contributor), decode; blots, the page edge or signs that do not give the word, holes
+- 35 words with a slip of the writer (open_words.md) - read: as written, put right from the sense; checked: image (contributor), decode; holes in the count
+- look-alike signs: h and o, s and u, a and e, & and p0, ch and e and k - read: as the word wants; checked: image (contributor), decode; the shapes alone do not separate them
+- 31 (A3.13) - read: Saxony; checked: image (contributor), decode; first taken for the letters y g, the same shape stands in 1.10
+
 ## Remaining gaps
 
 - Ten words with a sign not read (`open_words.md`) - blocker: illegible.

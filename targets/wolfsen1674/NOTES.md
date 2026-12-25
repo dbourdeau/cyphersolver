@@ -36,9 +36,9 @@ Wolfsen's letter of 10/20 December 1673 (signed on scan 69) has one passage in t
 
 ## Transcription doubts
 
-- passage 2, 32 where 31 (h) is meant in *hebben* - read: 32; checked: image, clear copy; slip of the writer.
-- passage 2, a surplus 14 (s) in *evenwel* - read: 14 16; checked: image, clear copy; slip of the writer.
-- scan 68, fourth number, cut or unclear - read: 2[?]; checked: decode; n (26) is wanted.
+- passage 2, 32 where 31 (h) is meant in *hebben* - read: 32; checked: image, decode (*gebben*), clear copy; slip of the writer.
+- passage 2, a surplus 14 (s) in *evenwel* - read: 14 16; checked: image, decode (*evenswel*), clear copy; slip of the writer.
+- scan 68, fourth number, cut or unclear - read: 2[?]; checked: image (by the contributor), decode; n (26) is wanted.
 
 ## Remaining gaps
 

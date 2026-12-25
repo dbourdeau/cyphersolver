@@ -61,7 +61,7 @@ Before this folder landed, another session of the project (dbourdeau, PR #3843, 
 
 - [x] siblings: three letters read with one key. The contributor reports chancery copies of Eck's letters of 14, 19 and 22 September, 14 October and 1 November 1533 in Nr. 1452.
 - [x] clear-pages: the clear copy of the September letter found (Nr. 1452, f. 74r).
-- [x] known-keys: the key of `../eck1532` does not fit; the key sheet of July 1533 found.
+- [x] known-keys: the key of `../eck1532` does not fit; the key sheet of July 1533 found. Eck's letters of 1531 (`../eck1531`) are in a further key, the sheet of 17 December 1530.
 - [x] print: Muffat 1857, Wille 1882, Heyd, Stumpf 1816 searched by the contributor; none prints the letters.
 - [x] key-rebuild: done from the August letter.
 - [x] retry: signs with a doubt looked at a third time (contributor).

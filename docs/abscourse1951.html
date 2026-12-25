@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four Vigen&egrave;re exercises from a Czechoslovak codebreaking course, about 1951</title>
+<meta name="description" content="Four sheets from the archive of the Czechoslovak security services hide one news item about the Atlantic Pact in four Vigen&egrave;re keys. Keys recovered from the ciphertext alone; all 967 letters.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">ALYYJGCDWIRTW<br>NLJHFDBZXVTRP<br>napredbeznych</div>
+  <p class="kicker">Czechoslovakia &middot; Vigen&egrave;re cipher &middot; undated, about 1951 &middot; key recovered from the ciphertext alone</p>
+  <h1>Four sheets of a Czechoslovak course in codebreaking</h1>
+  <p class="sub">Pupils of the security services practised on the news: the West refuses to talk about the Atlantic Pact.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete, all 967 letters</span></p>
+<dl>
+  <dt>The sheets</dt><dd>Four exercises in Czech with 244, 241, 243 and 239 letters. All four hide the same text. They have no date.</dd>
+  <dt>Where</dt><dd>Archiv bezpe&#269;nostn&iacute;ch slo&#382;ek (Prague), ZSGS, box BF388a, 27-19/6-099; HCPortal <a href="https://api.hcportal.eu/api/cryptograms/725" rel="noopener">725</a>, <a href="https://api.hcportal.eu/api/cryptograms/726" rel="noopener">726</a>, <a href="https://api.hcportal.eu/api/cryptograms/727" rel="noopener">727</a> and <a href="https://api.hcportal.eu/api/cryptograms/728" rel="noopener">728</a>, listed there as not solved, as the contributor reported on 22 December 2026.</dd>
+  <dt>The cipher</dt><dd>Vigen&egrave;re with a key of 13 letters. Each key runs through the alphabet in steps of two.</dd>
+  <dt>How it was deciphered</dt><dd>From letter counts alone. Pencil notes on the sheets, understood afterwards, confirm the keys.</dd>
+  <dt>What it says</dt><dd>At talks in Paris the three Western powers refuse to discuss the Atlantic Pact and the American bases.</dd>
+  <dt>Credit</dt><dd>Gustav Fagerlind, with Claude: transcription, keys, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/3240" rel="noopener">issue #3240</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What the sheets say</h2>
+<figure class="creveal" data-src="reveal/abscourse1951.json"></figure>
+<blockquote lang="cs" translate="no"><p>Na p&#345;edb&#283;&#382;n&yacute;ch porad&aacute;ch n&aacute;m&#283;stk&#367; ministr&#367; zahrani&#269;&iacute; v Pa&#345;&iacute;&#382;i odm&iacute;tl z&aacute;stupce Spojen&yacute;ch st&aacute;t&#367; americk&yacute;ch a s n&iacute;m i z&aacute;stupci Anglie a Francie projedn&aacute;n&iacute; ot&aacute;zky Atlantick&eacute;ho paktu. Nen&iacute; to pr&yacute; &#382;&aacute;dn&yacute; pakt &uacute;to&#269;n&yacute;, nikoho neohro&#382;uje, a ot&aacute;zka americk&yacute;ch z&aacute;kladen je pr&yacute; v&#367;bec mimo diskusi.</p></blockquote>
+<p>&ldquo;At the preliminary talks of the deputy foreign ministers in Paris, the representative of the United States of America, and with him the representatives of England and France, refused to discuss the question of the Atlantic Pact. It is supposedly not an aggressive pact, it threatens no one, and the question of American bases is supposedly entirely outside the discussion.&rdquo;</p>
+<p>Only the end differs: TECKA (full stop) on 725, XX on 726, STOP on 727 and nothing on 728.</p>
+<p>The contributor connects the text with the talks at the Palais Rose in Paris, March to June 1951. If this is right, the sheets are of that spring or later. HCPortal dates the box to about 1952.</p>
+
+<h2 id="keys"><span class="num">02</span> The four keys</h2>
+<table>
+<thead><tr><th>Sheet</th><th>Letters</th><th>Key</th><th>Step</th><th>Pencil note</th></tr></thead>
+<tbody>
+<tr><td>725</td><td>244</td><td><span class="c">NLJHFDBZXVTRP</span></td><td>&minus;2</td><td>A/N doleva</td></tr>
+<tr><td>726</td><td>241</td><td><span class="c">PNLJHFDBZXVTR</span></td><td>&minus;2</td><td>A/P doleva</td></tr>
+<tr><td>727</td><td>243</td><td><span class="c">EGIKMOQSUWYAC</span></td><td>+2</td><td>A/E doprava</td></tr>
+<tr><td>728</td><td>239</td><td><span class="c">IKMOQSUWYACEG</span></td><td>+2</td><td>Z&aacute;kl. poloha A/I doprava</td></tr>
+</tbody>
+</table>
+<p>Plain letter = cipher letter minus key letter. After 13 steps of two the key is back at its start, and the sheets are written in rows of 13. The notes say the same: A stands under the first letter of the key, and the strip moves left (<i lang="cs" translate="no">doleva</i>) or right (<i lang="cs" translate="no">doprava</i>).</p>
+
+<h2 id="how"><span class="num">03</span> How they were broken</h2>
+<p>The length of the key showed in the letter counts. When sheet 725 is cut into 13 columns, equal letters meet more often: the index of coincidence is 0.057, against 0.040 for the whole text. The usual frequencies of Czech letters then gave the shift of each column, and the steps of two became visible. The other three sheets went the same way.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>An AI reviewer for this project enciphered the four texts again and compared all 967 letters with the photographs. They agree. No person has repeated this.</li>
+<li>The keys were found without the pencil notes, and the notes give the same first letters and directions.</li>
+<li>The contributor found no earlier reading of these four. <a href="https://github.com/ArtificialZeng/history-unlocked-ai" rel="noopener">Zijian Zeng</a> has read other sheets of the box: 615, 696, 849, 851 and 852.</li>
+</ul>
+
+<h2 id="box"><span class="num">05</span> The same box</h2>
+<p>Six other sheets of the box use turning grilles, a different cipher, with <a href="abscourse1951-grilles.html">its own page</a>.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Archiv bezpe&#269;nostn&iacute;ch slo&#382;ek, Prague, ZSGS, box BF388a, 27-19/6-099, through HCPortal (<a href="https://api.hcportal.eu/api/cryptograms/725" rel="noopener">725</a>, <a href="https://api.hcportal.eu/api/cryptograms/726" rel="noopener">726</a>, <a href="https://api.hcportal.eu/api/cryptograms/727" rel="noopener">727</a>, <a href="https://api.hcportal.eu/api/cryptograms/728" rel="noopener">728</a>). The photographs are linked, not shown.</li>
+<li>Gustav Fagerlind, <a href="https://github.com/dbourdeau/cyphersolver/issues/3240" rel="noopener">issue #3240</a>, 22 to 25 December 2026 (CC BY 4.0).</li>
+</ul>
+<p class="muted">Transcriptions, keys, script, readings and translations: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/abscourse1951">targets/abscourse1951</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

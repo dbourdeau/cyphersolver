@@ -25,6 +25,16 @@ From the September letter (Vestigia 2239, DECODE R1155) and its clear copy (Vest
 - The author counts 727 of 759; the difference lies in how elided words are counted.
 - No. 24, lines 2 to 4, compared with the photograph by the review.
 
+## Transcription doubts
+
+"Contributor" = the contributor's AI model on the enlarged image; no person has compared the signs with the scans.
+
+- v (no. 24, line 4, troviati) - read: v; checked: image (contributor and review), decode; the sign lies in a crease, hole
+- the sign before us (no. 24, line 7, quibus) - read: empty sign; checked: image (contributor), decode; it stands only here, hole
+- i (no. 24, line 3, doversi) - read: i; checked: image (contributor and review), decode; the sign is on the photograph, counted as read
+- oo and ao (all three letters) - read: empty sign and e; checked: image (contributor), decode, transcription (clear copies of nos. 22 and 23); two look-alike signs that were one in the first key
+- signs marked ? in nos. 22 and 23 (transcription.txt) - read: as the clear copy has the word; checked: image (contributor), decode, transcription (clear copies, Vestigia 2967 and 2699); counted as read where the copy settles them
+
 ## Remaining gaps
 
 - no. 24, five words (intenderet(e), troviati, R(o)ma, orato(r)e, quibus) - blocker: illegible (letters left out by the writer, one sign in a crease, one sign that occurs once).

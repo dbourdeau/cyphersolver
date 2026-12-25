@@ -1,6 +1,6 @@
 # The Le Tellier-Colbert Cipher 1A (1650): BnF Baluze 331, f. 100r
 
-Status: read in part (154 of 182 cipher words, 84.6%), open avenues.
+Status: read in part, open avenues (154 of 182 cipher words, 84.6%).
 
 Contributed by Jacob Houtrouw (TheLightningCount), with Claude (issue #3760, CC BY 4.0). Images: Bibliothèque nationale de France, Gallica btv1b10721731w, view 152 (f. 100r) and view 60 (f. 38r).
 
@@ -20,6 +20,18 @@ One page, 33 lines, French, cipher mixed with clear words, no date, address or s
 - Values compared with Tomokiyo's table: the same wherever both give a syllable. His table was built partly from this page, so it does not prove the values found once.
 - Lines 1 to 3 compared with the image by the review: the signs agree.
 - No sealed test: the key comes from the gloss on f. 38r.
+
+## Transcription doubts
+
+"Contributor" = the contributor's AI model on the enlarged image; no person has compared the signs with the scans.
+
+- the name sign after "par" (line 5) - read: bW; checked: image (contributor), decode; closed bowl and long wavy bar, not the e-sign; no value, hole
+- i (line 13, refusoit) - read: i; checked: image (contributor), decode; the sign stands only here, hole
+- the third sign of quelque (line 16), two signs before "elle" (line 25), a capital (line 27) - read: cancelled; checked: image (contributor), decode; the words read without them
+- the q-like sign before 300 (line 23) - read: q; checked: image (contributor), decode; it stands only here, hole
+- the name signs of lines 24 and 26 - read: yy, bo; checked: image (contributor), decode; no value, holes
+- the second figure of 300 (line 30, eslevee) - read: 0, rewritten; checked: image (contributor), decode; the word is whole
+- c or s (line 21, celle[c]y) - read: c; checked: image (contributor), decode; one shape has both values in the gloss of f. 38r, hole
 
 ## Remaining gaps
 

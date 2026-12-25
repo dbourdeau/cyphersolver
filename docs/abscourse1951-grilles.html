@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six turning-grille exercises from a Czechoslovak codebreaking course, about 1951</title>
+<meta name="description" content="Six sheets from the archive of the Czechoslovak security services, written with a card full of holes that is turned four times: orders to an agent, a brigade, a party slogan. Grilles recovered from the ciphertext alone; 133 of 135 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">HNZLANS TIYSTFA SUIRPLI ACCXINI ZKCKEIS TOEDMEE PLRROUA<br>z&aacute;stupci komunistick&eacute; strany Francie prohl&aacute;sili<br>12 holes, four quarter turns, centre first</div>
+  <p class="kicker">Czechoslovakia &middot; turning grille &middot; undated, about 1951 &middot; key recovered from the ciphertext alone</p>
+  <h1>Six turning grilles from a Czechoslovak course in codebreaking</h1>
+  <p class="sub">&ldquo;Fill the dead letter box every first Friday of the month&rdquo;: pupils of the security services practise with a card full of holes.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete, 133 of 135 words</span></p>
+<dl>
+  <dt>The sheets</dt><dd>Six exercises in Czech, ten squares of letters from 7 &times; 7 to 15 &times; 15. They have no date; HCPortal dates the box to about 1952.</dd>
+  <dt>Where</dt><dd>Archiv bezpe&#269;nostn&iacute;ch slo&#382;ek (Prague), ZSGS, box BF388a, 27-19/6-099; HCPortal <a href="https://api.hcportal.eu/api/cryptograms/847" rel="noopener">847</a>, <a href="https://api.hcportal.eu/api/cryptograms/848" rel="noopener">848</a>, <a href="https://api.hcportal.eu/api/cryptograms/850" rel="noopener">850</a>, <a href="https://api.hcportal.eu/api/cryptograms/770" rel="noopener">770</a>, <a href="https://api.hcportal.eu/api/cryptograms/771" rel="noopener">771</a> and <a href="https://api.hcportal.eu/api/cryptograms/772" rel="noopener">772</a>, listed there as not solved, as the contributor reported on 22 December 2026.</dd>
+  <dt>The cipher</dt><dd>A square card with holes lies on the letters. The letters in the holes are taken row by row, then the card is turned by a quarter, four times in all.</dd>
+  <dt>How it was deciphered</dt><dd>A computer search for the holes that give the best Czech. For the largest square it used a pupil&rsquo;s own grille, photographed with the sheet.</dd>
+  <dt>Still open</dt><dd>Nothing. On 772 an X stands where <i>a</i> (and) should be, and on 850 the writer left out an <i>a</i>.</dd>
+  <dt>Credit</dt><dd>Gustav Fagerlind, with Claude: transcription, grilles, readings and translations (<a href="https://github.com/dbourdeau/cyphersolver/issues/3245" rel="noopener">issue #3245</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="sheets"><span class="num">01</span> What the sheets say</h2>
+<figure class="creveal" data-src="reveal/abscourse1951-grilles.json"></figure>
+<p>Three sheets, 770, 771 and 772, give one text with three different grilles:</p>
+<blockquote lang="cs" translate="no"><p>Zpr&aacute;vy jsme obdr&#382;eli dev&aacute;t&eacute;ho &#345;&iacute;jna. Schr&aacute;nku napl&#328; ka&#382;d&yacute; prvn&iacute; p&aacute;tek v m&#283;s&iacute;ci a vyber v&#382;dy za t&yacute;den. Bu&#271; opatrn&yacute;, nic neriskuj. Pen&iacute;ze za&scaron;leme po spojce.</p></blockquote>
+<p>&ldquo;We received the reports on the ninth of October. Fill the dead letter box every first Friday of the month and empty it a week later each time. Be careful, take no risks. We will send the money by courier.&rdquo;</p>
+<ul>
+<li><b>847</b>: &ldquo;The First Czechoslovak Independent Brigade in the Soviet Union fought under the command of Lieutenant-Colonel Svoboda.&rdquo;</li>
+<li><b>848</b>: representatives of the Communist Party of France declared that the workers of France &ldquo;will never fight against the Soviet land&rdquo;.</li>
+<li><b>850</b>: a long sentence on the alliance of workers, peasants and intelligentsia, with its source, the army paper <i lang="cs" translate="no">Obrana lidu</i>.</li>
+</ul>
+
+<h2 id="grilles"><span class="num">02</span> The grilles</h2>
+<table>
+<thead><tr><th>Sheet</th><th>Squares</th><th>Turn</th><th>Centre</th></tr></thead>
+<tbody>
+<tr><td>847</td><td>one 9 &times; 9</td><td>clockwise</td><td>last</td></tr>
+<tr><td>848</td><td>two 7 &times; 7</td><td>clockwise</td><td>first</td></tr>
+<tr><td>770, 771</td><td>two 8 &times; 8 each</td><td>clockwise</td><td>none</td></tr>
+<tr><td>772</td><td>two 8 &times; 8</td><td>counter-clockwise</td><td>none</td></tr>
+<tr><td>850</td><td>one 15 &times; 15</td><td>clockwise</td><td>blank</td></tr>
+</tbody>
+</table>
+<p>Four cells that change places when the card is turned form a set, and just one of them has a hole. The search tried the choices for all sets, kept those that made better Czech groups of four letters, and sometimes took a worse one so as not to get stuck (simulated annealing).</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>An AI reviewer for this project solved the six sheets again from the photographs with a program of its own. It found an X missing in the text of 847 and the right starting position of 850. The contributor corrected both, and one letter of 772.</li>
+<li>The corrected holes give every letter of all ten squares. No person has repeated the comparison.</li>
+<li>The contributor found no earlier reading of these six. <a href="https://github.com/ArtificialZeng/history-unlocked-ai" rel="noopener">Zijian Zeng</a> has read the grilles 849, 851 and 852 of the box.</li>
+</ul>
+
+<h2 id="box"><span class="num">04</span> The same box</h2>
+<p>Four other sheets of the box are Vigen&egrave;re exercises, a different cipher, with <a href="abscourse1951.html">their own page</a>.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Archiv bezpe&#269;nostn&iacute;ch slo&#382;ek, Prague, ZSGS, box BF388a, 27-19/6-099, through HCPortal (<a href="https://api.hcportal.eu/api/cryptograms/847" rel="noopener">847</a>, <a href="https://api.hcportal.eu/api/cryptograms/848" rel="noopener">848</a>, <a href="https://api.hcportal.eu/api/cryptograms/850" rel="noopener">850</a>, <a href="https://api.hcportal.eu/api/cryptograms/770" rel="noopener">770</a>, <a href="https://api.hcportal.eu/api/cryptograms/771" rel="noopener">771</a>, <a href="https://api.hcportal.eu/api/cryptograms/772" rel="noopener">772</a>). The photographs are linked, not shown.</li>
+<li>Gustav Fagerlind, <a href="https://github.com/dbourdeau/cyphersolver/issues/3245" rel="noopener">issue #3245</a>, 22 to 25 December 2026 (CC BY 4.0).</li>
+</ul>
+<p class="muted">Squares, holes, script, readings and translations: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/abscourse1951_grilles">targets/abscourse1951_grilles</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

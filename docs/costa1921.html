@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afonso Costa to his daughter, a letter partly in cipher, Paris, 27 March 1921</title>
+<meta name="description" content="Afonso Costa sends his daughter a secret telegram of the Portuguese Minister of Finance in &ldquo;our cipher&rdquo;: the government wants him to negotiate in London. A printed code book of 1890 with new page numbers; 40 of 42 code groups.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">52736 75757 32673 59812<br>vamos convidar te interm&eacute;dio<br>52736 = page 127, line 23 = Vamos</div>
+  <p class="kicker">Paris &rarr; Lisbon &middot; printed code book of 1890 &middot; 27 March 1921 &middot; external key matched</p>
+  <h1>Afonso Costa to his daughter Maria Em&iacute;lia, 27 March 1921</h1>
+  <p class="sub">&ldquo;It is our own cipher&rdquo;: a father tells his daughter that the government wants to send him to London for money.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">External key matched &middot; complete, 40 of 42 code groups</span></p>
+<dl>
+  <dt>The letter</dt><dd>Six pages by hand from Afonso Costa in Paris to his daughter Maria Em&iacute;lia in Lisbon, 27 March 1921. Most of it is in clear.</dd>
+  <dt>Where</dt><dd>Casa Comum, Arquivo Afonso Costa, <a href="https://casacomum.org/visualizador?cota=07218.135" rel="noopener">07218.135</a>. Formerly our catalogue entry 4538.</dd>
+  <dt>The code</dt><dd>42 groups of five figures on pages 3 to 5. Each names a page and a line of the printed <em>Diccionario Cryptographico</em> (Lisbon, 1890), with the pages numbered anew.</dd>
+  <dt>How it was deciphered</dt><dd>Vincent Johansson recognised the book from the order of the figures and the clear words around them. No key was at hand.</dd>
+  <dt>What it says</dt><dd>The Minister of Finance will ask Costa to negotiate a financial operation in London. A client there complains about the fixed price of sugar in Portugal.</dd>
+  <dt>Still open</dt><dd>Two groups with a wrong figure. Nobody on the project&rsquo;s side has seen the pages.</dd>
+  <dt>Credit</dt><dd>Vincent Johansson, with Google Gemini: copy of the text, book, page rule, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/3758" rel="noopener">issue #3758</a>, MIT licence). joaocpst-code first identified the code book, for other telegrams.</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<figure class="creveal" data-src="reveal/costa1921.json"></figure>
+<p>Costa has just had a telegram and sends it on in cipher, <i lang="pt" translate="no">visto ser confidencialissimo</i>, since it is most confidential:</p>
+<blockquote lang="pt" translate="no"><p>Vamos convidar-te [por] intermedio [dos] Estrangeiros para, como nosso representante especial, tratares [em] Londres junto [do] Governo inglez e outras entidades [uma] opera&ccedil;&atilde;o financeira.</p></blockquote>
+<p>&ldquo;We are going to invite you, through the Foreign Ministry, to negotiate a financial operation in London, as our special representative, with the English government and other bodies.&rdquo;</p>
+<p>Costa wants to hear from London first whether the step has any chance. &ldquo;If not, I shall not accept.&rdquo;</p>
+<p>The second matter is business. A client in London has shipped sugar from Africa. The price in Portugal was fixed when a pound cost 20 escudos; now it costs 40. In the client&rsquo;s words the authorities answer: &ldquo;We have nothing to do with pounds; the sugar is produced and sold on Portuguese territory.&rdquo; Costa hides the words <i>sugar</i>, <i>Lisbon</i>, <i>ministers</i> and <i>brother-in-law</i> in code.</p>
+<p>The contributor takes the client to be John Peter Hornung of the Sena Sugar Estates, &ldquo;Thomaz&rdquo; to be Tom&aacute;s de Paiva Raposo and &ldquo;Fernando&rdquo; to be Fernando de Castro. We have not checked this.</p>
+
+<h2 id="code"><span class="num">02</span> The code book and its rule</h2>
+<p>The <a href="https://books.google.com/books?id=zNuWr_gIfCoC" rel="noopener"><em>Diccionario Cryptographico</em></a> (Lisbon, 1890) has 100 numbered lines on a page: words on pages 1 to 214, places on pages 217 to 238. In a group of five figures, the second and fourth are the line. The first, third and fifth are a new page number: 957 less three times the printed page, or 826 less three times the page for places. In <span class="c">52736</span> they give line 23 and number 576, page 127: <em>Vamos</em>, we are going.</p>
+<p>So the pages are numbered backwards in steps of three. The mixed order of the figures is one that the book itself recommends in its preface, as the contributor reports.</p>
+<p>The project knows the same printed book, with other rules, from <a href="hintze1903.html">1903</a>, <a href="sabugosa1910.html">1910</a>, <a href="interior1911.html">1911</a>, <a href="evora1913.html">1913</a>, <a href="palma1916.html">1916</a> and <a href="guine1917.html">1917</a>; three texts found by the same contributor also use it: the telegrams to Bafat&aacute; of <a href="bafata1934.html">September 1934</a> and <a href="bafata1935.html">January 1935</a>, and the one from <a href="suzana1935.html">Suzana</a>.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>One formula gives a page and a line for all 42 groups, 33 of them different.</li>
+<li>Fourteen of the 33 entries were already known here from other telegrams, and all agree. The others stand in the right alphabetical place, but these pages of the book were not opened in our review.</li>
+<li><span class="c">44563</span> gives <em>Preciso</em>; the next line, <span class="c">44573</span>, is <em>Pre&ccedil;o</em>, price. <span class="c">80773</span> gives <em>Barca&ccedil;a</em>; <span class="c">80733</span> is <em>Barboza</em>, before <em>Magalh&atilde;es</em>. Both count as open.</li>
+<li>The archive&rsquo;s site does not admit AI agents, so the copy was not compared with the image.</li>
+</ul>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Casa Comum, Arquivo Afonso Costa, <a href="https://casacomum.org/visualizador?cota=07218.135" rel="noopener">07218.135</a>. The images are linked, not shown.</li>
+<li><em>Diccionario Cryptographico especialmente coordenado para a correspondencia official</em>, Lisbon, 1890, <a href="https://books.google.com/books?id=zNuWr_gIfCoC" rel="noopener">Google Books</a>.</li>
+<li>Vincent Johansson, <a href="https://github.com/dbourdeau/cyphersolver/issues/3758" rel="noopener">issue #3758</a>, 25 December 2026 (MIT licence).</li>
+</ul>
+<p class="muted">Transcription of pages 3 to 5, key table, decoder, reading and translation: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/costa1921">targets/costa1921</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

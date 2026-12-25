@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Mariano Escobedo to the Minister of War, cipher telegram, 15 April 1876</title>
+<meta name="description" content="A telegram that the Ministry of War could not decipher in 1876. One letter had been lost, and every later pair was divided wrongly. The key is Roberto Narváez’s; 5 cipher words, 2 with a restored letter.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">sheet: kz xx zx xk zx xk zx bz &mdash; r a e u e u e s<br>meant: kz zx xz xx kz xx kz &mdash; reparar</div>
+  <p class="kicker">San Luis Potosí &rarr; Mexico City &middot; letter pairs on a square &middot; 15 April 1876 &middot; external key matched</p>
+  <h1>General Mariano Escobedo to the Minister of War, 15 April 1876</h1>
+  <p class="sub">One lost letter made this telegram nonsense, and the Minister of War had to ask for it again. It is about the defences of Tampico.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">External key matched &middot; complete, 5 cipher words, 2 with a restored letter</span></p>
+<dl>
+  <dt>The telegram</dt><dd>General Mariano Escobedo, San Luis Potosí, to the Minister of War, Ignacio Mejía, 15 April 1876; received two days later.</dd>
+  <dt>Where</dt><dd>Archivo Histórico de la Secretaría de la Defensa Nacional, Operaciones Militares, XI/481.4/10846, f. 1, on Memórica México. It was number 11474 in our catalogue.</dd>
+  <dt>The cipher</dt><dd>A pair of letters for each letter: one names the row and one the column of a square.</dd>
+  <dt>How it was deciphered</dt><dd>With the table that Roberto Narváez published in 2015 for another telegram of Escobedo, once the lost letter was put back.</dd>
+  <dt>What it says</dt><dd>General Flores asks for authority to repair the fortification of Tampico.</dd>
+  <dt>Still open</dt><dd>Nothing in the text.</dd>
+  <dt>Credit</dt><dd>Roberto Narváez: the key. Viktor Kvant, with AI help: transcription, the square, the lost letter and the reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/3107" rel="noopener">PR #3107</a>).</dd>
+</dl>
+</div>
+
+<h2 id="ministry"><span class="num">01</span> Unintelligible</h2>
+<p>The telegram went by special courier from Apizaco to Jilotepec. At the Ministry a clerk began to write letters over the cipher in pencil: <i>r a e u e u e s</i>, a gap, <i>t</i>. There the pencil stops. At the foot of the sheet stands the Minister’s order of 17 April:</p>
+<blockquote lang="es" translate="no"><p>El parte de la cifra esta ininteligible. Repitalo rectificando.</p></blockquote>
+<blockquote><p>The cipher part is unintelligible. Repeat it with corrections.</p></blockquote>
+
+<h2 id="lost"><span class="num">02</span> The lost letter</h2>
+<figure class="creveal" data-src="reveal/escobedo1876.json"></figure>
+<p>The clerk had the right key. The pencil letters are exactly what the table gives for the pairs on the sheet. But the second letter of the message, a <i>z</i>, had dropped out. The rest was still written in pairs, so every pair after it was divided in the wrong place.</p>
+<table>
+<thead><tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr></thead>
+<tbody>
+<tr><td>On the sheet</td><td>kz</td><td>xx</td><td>zx</td><td>xk</td><td>zx</td><td>xk</td><td>zx</td></tr>
+<tr><td>gives</td><td>r</td><td>a</td><td>e</td><td>u</td><td>e</td><td>u</td><td>e</td></tr>
+<tr><td>With the z</td><td>kz</td><td>zx</td><td>xz</td><td>xx</td><td>kz</td><td>xx</td><td>kz</td></tr>
+<tr><td>gives</td><td>r</td><td>e</td><td>p</td><td>a</td><td>r</td><td>a</td><td>r</td></tr>
+</tbody>
+</table>
+<p>At the end of the passage one more letter is missing, a <i>y</i>. The next word in clear is <i>y</i> (“and”), and the two seem to have run together.</p>
+
+<h2 id="says"><span class="num">03</span> What it says</h2>
+<p>The words in bold are in cipher. The word in square brackets is ours.</p>
+<blockquote lang="es" translate="no"><p>El General Alonso Flores pide se le autorice para <b>reparar</b> [la] <b>fortificación de Tampico</b> y, por creerlo <b>necesario</b>, sírvase usted ordenar. El Teniente Coronel Aldana está en Tampico y podría ayudar.</p></blockquote>
+<blockquote><p>General Alonso Flores requests authorization to <b>repair the fortification of Tampico</b>, and as I believe it <b>necessary</b>, please issue the order. Lieutenant Colonel Aldana is in Tampico and could assist.</p></blockquote>
+
+<h2 id="key"><span class="num">04</span> The key</h2>
+<p>Roberto Narváez published the table in 2015. Viktor Kvant showed that it is a square with the Spanish alphabet, without <i>k</i> and <i>w</i>, written down the columns. The row comes first: <i>kz</i> is <i>r</i>.</p>
+<table>
+<thead><tr><th></th><th>x</th><th>b</th><th>y</th><th>z</th><th>k</th></tr></thead>
+<tbody>
+<tr><td><b>x</b></td><td>a</td><td>f</td><td>l</td><td>p</td><td>u</td></tr>
+<tr><td><b>y</b></td><td>b</td><td>g</td><td>m</td><td>q</td><td>v</td></tr>
+<tr><td><b>k</b></td><td>c</td><td>h</td><td>n</td><td>r</td><td>x</td></tr>
+<tr><td><b>b</b></td><td>d</td><td>i</td><td>ñ</td><td>s</td><td>y</td></tr>
+<tr><td><b>z</b></td><td>e</td><td>j</td><td>o</td><td>t</td><td>z</td></tr>
+</tbody>
+</table>
+
+<h2 id="check"><span class="num">05</span> How sure it is</h2>
+<ul>
+<li><i>Fortificación</i>, <i>de</i> and <i>necesario</i> need no restored letter; <i>reparar</i> and <i>Tampico</i> need one each. So 3 of 5 words are whole. A text this short may have two such gaps and still count as complete.</li>
+<li>The second passage, <i>necesario</i>, has nothing missing and comes out at once.</li>
+<li>All nine pencil letters agree with the table, and the clear text names Tampico again.</li>
+<li>An AI reviewer for this project applied the key again, with the same result. The sheet was transcribed by AI from the scan, and in our review only the shape of the letter <i>b</i> and the pencil letters were compared with it. No specialist in old hands has checked it.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Archivo Histórico de la Secretaría de la Defensa Nacional, Fondo Operaciones Militares, <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=3" rel="noopener">XI/481.4/10846</a>, f. 1 (PDF p. 3).</li>
+<li>Roberto Narváez, “Algunos ejemplos de criptografía militar mexicana (1860-1879)”, <i>Historia Mexicana</i> 65:2 (2015), <a href="https://www.scielo.org.mx/pdf/hm/v65n2/2448-6531-hm-65-02-00841.pdf" rel="noopener">pp. 866–869</a>: the key, from Escobedo’s telegram of 17 March 1876.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/escobedo1876">targets/escobedo1876</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -30,6 +30,16 @@ In Van den Berg's letter the point doubles only u (for w); elsewhere it is punct
 - Signs of the letters of 1593 against the clerk: 1,999 of 2,047 letters agree in order (contributor's count).
 - The signs were not compared with the scans by the review: the archive's server refused the request.
 
+## Transcription doubts
+
+"Contributor" = the contributor's AI model on the enlarged image; no person has compared the signs with the scans.
+
+- r, r, g, i (17 June 1594, lines 2, 2, 3 and 6: ove[r], [R]hin, eni[g]e, advert[i]ssement) - read: supplied; checked: image (contributor), decode; lost in a hole, the fold or a smear, counted as holes
+- k (17 June 1594, line 3, schicken) - read: k; checked: image (contributor), decode; heavily inked, same shape as the k of the letters of 1593
+- d (line 4, branden), r (line 5, Norch; line 6, advertissement), e and t (line 6, the last letters) - read: as given; checked: image (contributor), decode; in the fold or rubbed, what is left fits the sign, counted as read
+- the sign No (line 3) - read: blank; checked: image (contributor), decode; by inference, it is not in the letters of 1593
+- ai (Van den Berg, line 14, m[ai]esteit) - read: supplied; checked: image (contributor), decode, transcription (the clerk's decipherment, scan 5); lost in a hole, counted as a hole
+
 ## Remaining gaps
 
 - 17 June 1594: ove[r], [R]hin, eni[g]e, advert[i]ssement - blocker: illegible (one sign each in a hole, a fold or a smear).

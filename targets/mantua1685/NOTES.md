@@ -44,7 +44,7 @@ No reading of D/0086 found (catalogue vetting; GitHub). The key sheet D/0042 doe
 - P1_L03, 53 3 1 97 95 15 60 - read: goiatitalla; checked: image, decode; no sense found.
 - P1_L09, 102 21 102 3 - read: virvi; checked: image (contributor), decode; perhaps *ivi*.
 - P1_L11 peblicamente, P1_L12 soldatasche, P2_L01 que - read: as written; checked: image (contributor), decode; *que* for *qui* also in D/0040.
-- P1_L13 and P1_L15, right edge - read: 62 and 47 cut off; checked: image (contributor); left as ? in the transcription.
+- P1_L13 and P1_L15, right edge - read: 62 and 47 cut off; checked: image (contributor), decode (*li* and *di* are wanted); left as ? in the transcription.
 - P2_L02-03, precasaperesse with a blot - read: as written; checked: image, decode; *per caso sapesse* is likely.
 
 ## Remaining gaps

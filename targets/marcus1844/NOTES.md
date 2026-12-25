@@ -50,10 +50,10 @@ Slips of the pen, marked in `reading.md`: *ot* for *to* (a), *ther* for *the* an
 - 0177l37g (e) - read: 7 before g, reading *rattli[n]g*; checked: image, decode.
 - f130 w2ll (h, line 12) - read: f130, *fair well*; checked: image, decode.
 - 48 (h, line 10) - read: 8 written over f, *on*; checked: image, decode.
-- 1b1f7 (h, line 13) - read: *abaft*, as in the printed song; first transcribed 1f7; checked: image, 25 Dec 2026.
-- 7h045ght (h, line 14) - read: one word with a plain t and a small loop at the end, *throught*, reading *throug[h]*; first transcribed 7h04 5gh; checked: image, 25 Dec 2026.
-- heading of h - *A life on the ocean wave*; a pasted cutting hides its middle on leaf 0015, leaf 0017 shows it whole; checked: image, 25 Dec 2026.
-- 29p3d2 (c, line 7) - read: *espide*, where line 4 has 29p32d *espied*; checked: image, 25 Dec 2026.
+- 1b1f7 (h, line 13) - read: *abaft*, as in the printed song; first transcribed 1f7; checked: image, decode, 25 Dec 2026.
+- 7h045ght (h, line 14) - read: one word with a plain t and a small loop at the end, *throught*, reading *throug[h]*; first transcribed 7h04 5gh; checked: image, decode, 25 Dec 2026.
+- heading of h - read: *A life on the ocean wave*; a pasted cutting hides its middle on leaf 0015, leaf 0017 shows it whole; checked: image, decode, 25 Dec 2026.
+- 29p3d2 (c, line 7) - read: *espide*, where line 4 has 29p32d *espied*; checked: image, decode, 25 Dec 2026.
 
 ## Remaining gaps
 

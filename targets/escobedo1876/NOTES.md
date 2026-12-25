@@ -44,7 +44,7 @@ Visual inspection of `exp. XI/481.4/10846`, PDF p. 3 (including a high-resolutio
 
 - `b` (throughout R1 and R2, e.g. `bz`, `zb`, `bx`, `bb`, `bk`, `xb`, `yb`) - read: b; checked: image, decode, transcription; the sheet writes a looped lowercase `b`, matching the facsimile in Narváez (2015, pp. 866–869) (earlier draft misread this letter as `t`, corrected to `b` across all files).
 - `yk` (Run 1, pair 9) - read: yk; checked: image, decode, transcription; there is no pencil letter over `yk` on the sheet (the clerk wrote nine pencil letters: `r a e u e u e s`, then `t` over `zz`).
-- `poria` (clear text, line 5–6) - read: podría; checked: image, transcription; ink clearly writes `po- / ria` (omitting `d`).
+- `poria` (clear text, line 5–6) - read: podría; checked: image, transcription (decode does not apply, the word stands in clear); ink clearly writes `po- / ria` (omitting `d`).
 
 ## Remaining gaps
 
