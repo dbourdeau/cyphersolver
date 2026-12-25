@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no722",
+  "title": "Viktor Kopp (relaying Pawe\u0142 \u0141api\u0144ski) to Georgy Chicherin, SALAMBO radiogram 722 of 11 December 1920 (Catalogue 6813)",
+  "documents": [
+    {
+      "id": "6813",
+      "read": "read in part",
+      "date": "1920-12-11",
+      "year": 1920,
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 6, PDF pp. 53 and 40 (Toru\u0144 docket 5141, Berlin relay 174 w 140)",
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble on p. 53 and closing '93617 stop kopp. ar. sss.' on p. 40."
+      },
+      "length": {
+        "tokens": 617,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=53",
+        "image_quality": "good",
+        "notes": "Transcribed directly from WBH I.301.8.660/6 pp. 53 (sheet No. 1) and 40 (sheet No. 2), docket 5141 (617 cells matching indicator 93617; 1 missing-letter mask '?' at offset 255)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 24-column ragged columnar transposition of Latin-transliterated Russian (SALAMBO Key 93, indicator 93617, 617 cells).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from origin/main and GitHub PRs; applies frozen Key 93 sibling key from targets/kopp1920no667/key.json unchanged."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed triage and verification; AI agent collated docket 5141 across pp. 53 and 40, transcribed the 617-cell intercept, applied frozen SALAMBO Key 93 unchanged, produced the word-aligned Russian reading and English translation, and ran the 5,000-trial random-permutation control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Python 3",
+      "replay.py",
+      "control.py",
+      "docs/_replay.py",
+      "docs/_check_profile.py"
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Collated Toru\u0144 docket 5141 (PDF pp. 53 and 40; excluding unrelated docket 5441 on p. 39) and transcribed 617 cells matching indicator 93617.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Applied frozen 24-column SALAMBO Key 93 from targets/kopp1920no667/key.json unchanged; yielded legible Russian diplomatic intelligence from Lapinsky on Sapieha and the Little Entente and passed 5,000-trial non-circular Russian bigram control (z = +11.40, 0/5000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "Applied frozen 24-column SALAMBO Key 93 from targets/kopp1920no667/key.json unchanged to Cat. 6813 (93617); passes 5,000-trial non-circular Russian bigram control (z = +11.40, 0/5000) and yields clear Russian diplomatic text from Lapinsky on the Polish Council of Ministers, Sapieha's trip to Paris/London/Bucharest on the Little Entente, and failed American loan talks.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "catalogue correction"
+    ],
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "General Russian Latin-transliteration bigram control (control.py)",
+      "file": "decryption.txt",
+      "tokens": 617,
+      "types": 25,
+      "tokens_per_type": 24.68,
+      "score": 0.55447,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.33329,
+          "sd": 0.0194,
+          "z": 11.4,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular random 24-column permutation control using general Russian Latin-transliteration bigrams (control.py): obs=0.55447 vs null=0.33329+/-0.01940, z=+11.40, 0/5000 ties."
+    },
+    "texts": [
+      {
+        "doc": "6813",
+        "label": "Kopp (relaying Lapinsky) to Chicherin, SALAMBO radiogram 722 (11 December 1920)",
+        "state": "read in part",
+        "summary": "Lapinsky reports on the Polish Council of Ministers' push to conclude peace by 1 January 1921, Foreign Minister Eustachy Sapieha's upcoming trip to Paris, London, and Bucharest to present a draft reorganization of the Little Entente, and the collapse of American loan negotiations."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Collated docket 5141, transcribed Cat. 6813, decoded with frozen SALAMBO Key 93, and verified with AI assistance (Gemini)."
+      }
+    ]
+  }
+}
