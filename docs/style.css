@@ -2127,3 +2127,27 @@ ol.ptop li{margin:.25rem 0}
 .credlist li{margin:0 0 .55rem;font-size:var(--fs-md);line-height:1.55}
 .ccard .cmore{margin:.4rem 0 0;font:600 var(--fs-ui) var(--ui)}
 .card .quote .en{display:block;margin-top:.35rem;font-style:normal;font-size:.94em;color:var(--ink2)}
+/* the crypto-calypse card (site.js): the archivist bear, in the corner of the pages where ciphers are picked */
+.bearcard{position:fixed;right:1rem;bottom:1rem;z-index:45;display:grid;grid-template-columns:15.5rem 1fr;width:min(39.5rem,calc(100vw - 2rem));max-height:calc(100dvh - 6rem);overflow:auto;background:var(--bg2);color:var(--ink2);border:1px solid var(--gold);border-radius:var(--radius);box-shadow:var(--shadow);font:var(--fs-ui)/1.5 var(--ui);animation:bear-up .45s ease-out}
+.bearcard img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.bear-t{padding:1.1rem 1.2rem 1rem}
+.bearcard h2{margin:0 1.6rem .7rem 0;padding:0;border:0;font:600 var(--fs-xl)/1.15 var(--display);color:var(--head)}
+.bearcard h2::before,.bearcard h2::after{content:none}
+.bearcard h2 span{display:block;font-size:var(--fs-5xl);line-height:1;text-transform:uppercase;color:var(--gold2)}
+.bearcard p{margin:0 0 .6rem;font:inherit}
+.bearcard p b{color:var(--head)}
+.bearcard .bear-go{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.1rem;margin:.9rem 0 .7rem}
+.bearcard label{display:flex;align-items:center;gap:.45rem;font-size:var(--fs-xs);color:var(--muted)}
+.bearcard .bear-x{position:absolute;right:.4rem;top:.4rem;width:2.2rem;height:2.2rem;margin:0;padding:0;background:transparent;color:var(--ink2);font-size:var(--fs-2xl);line-height:1;letter-spacing:0}
+.bearcard .bear-x:hover{color:var(--head);transform:none;box-shadow:none}
+@keyframes bear-up{from{transform:translateY(2rem);opacity:0}}
+@media (max-width:640px){
+  .bearcard{display:block;left:.6rem;right:.6rem;bottom:calc(.6rem + env(safe-area-inset-bottom));width:auto;max-height:80dvh}
+  .bearcard img{float:left;width:7.2rem;height:9rem;margin:0 .9rem .5rem 0;border-radius:var(--radius) 0 var(--r-sm) 0}
+  .bear-t{padding:.9rem .9rem .8rem}
+  .bearcard h2{font-size:var(--fs-lg);margin-bottom:.5rem}
+  .bearcard h2 span{font-size:var(--fs-3xl)}
+  .bearcard .bear-go{clear:left}
+}
+@media (prefers-reduced-motion:reduce){.bearcard{animation:none}}
+@media print{.bearcard{display:none}}
