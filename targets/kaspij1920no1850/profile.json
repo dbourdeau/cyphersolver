@@ -23,7 +23,7 @@
           "separate folio"
         ],
         "partial": false,
-        "source": "Contemporary Russian pencil decipherment on CAW I.301.8.665/3 p. 137."
+        "source": "Contemporary Russian pencil decipherment on CAW-WBH I.301.8.665/3 p. 137 (transcribed and compared word for word in NOTES.md; period-supplied words are not counted as read by the key alone)."
       },
       "length": {
         "tokens": 73,
@@ -134,7 +134,7 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (18/25 exact words = 72.0%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 11.19 / 7.3, 0/5000 exceedances)."
     },
@@ -154,7 +154,13 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read in part",
-        "reading_review": {"grade": "B", "by": "PR review of #3170 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian on the handover of the harbour post. 18 of 25 words exact, the rest repaired in brackets. Not compared with the scan."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3170 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Connected Russian on the handover of the harbour post. 18 of 25 words exact, the rest repaired in brackets. Not compared with the scan."
+        },
         "read_share": 0.72,
         "cipher_words": 25,
         "holes": 7,
@@ -162,11 +168,6 @@
       }
     ],
     "gaps": [
-      {
-        "item": "Period decipherment on CAW-WBH I.301.8.665/3 p. 137 not copied and compared word for word",
-        "blocker": "workable",
-        "detail": "The page is in the public PDF; the comparison may fill the brackets."
-      },
       {
         "item": "2 bracketed ciphered figure/date groups (кжки, кзкикикзкж)",
         "blocker": "no-key-material",
