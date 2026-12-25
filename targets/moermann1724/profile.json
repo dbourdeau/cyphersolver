@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "target": "moermann1724",
+ "title": "Bavarian drafts from Vienna, June to October 1724 (BayHStA Gesandtschaft Wien 147): the key of mirandola1723 tested on two isolated openings, read in part",
+ "documents": [
+  {
+   "id": "wien147-image133-june1724",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 147, image 133 (two pages from the middle of a draft)",
+   "date": "between 7 and 30 June 1724",
+   "year": 1724,
+   "country": "Bavaria",
+   "route": "Bavarian legation, Vienna -> probably Munich (address not on these pages)",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 114,
+    "distinct": 56,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien147-image133-june1724.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien147-image277-1724",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 147, image 277 (two pages from the middle of a draft)",
+   "date": "between 9 August and 22 October 1724",
+   "year": 1724,
+   "country": "Bavaria",
+   "route": "Bavarian legation, Vienna -> probably Munich (address not on these pages)",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 34,
+    "distinct": 25,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien147-image277-1724.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "The code of mirandola1723 and of the moermann folders of 1719 to 1726: a syllabary in alphabetical order, numbers of two to four figures for letters, syllables, common words and names.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 67,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 407,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "mirandola1723 and moermann1726e (used)",
+  "notes": "entries counts key.tsv, the 407 values of moermann1726e; none is new here. All 67 different numbers on these pages have a value. A lying knot in the numbers is an 8."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None known. No words above the numbers on images 133 and 277. The dispatches received in Munich were not seen.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/tools/lire.py",
+   "verification/tools/mesurer.py",
+   "verification/tools/batir147.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Two blind copies of four page sides: 148 numbers, all with a common reading. Places settled on the image, nearly all clear words, are listed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Values of mirandola1723 alone (grades A and B, 156 numbers), frozen before the copies: score -2.488 on 96 pairs of neighbours (best of 200 shuffled keys -3.089). Values of moermann1726e without grade D: -2.420 on 118 pairs (best -3.233); image 133 alone -2.327 on 95 pairs (best -3.120).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "Image 277 alone, for information, 23 pairs: -2.801 against -2.933 for the best of 200 shuffled keys, but below the best of 5000 (-2.600) and short of the 40 pairs required. Not conclusive alone.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "68 cipher words: 59 sure, 3 probable, 5 supplied, 1 open. A second agent, who did not see the reading, marked the same 59 as sure.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Repository files, issues and pull requests searched for Wien 147: nothing found. DECODE, Cryptiana and printed works were not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "All values from the sibling folders; none from these pages.",
+  "first_break": false,
+  "key_evidence": "Frozen values of mirandola1723 alone score -2.488 on 96 pairs of numbers without decipherment; best of 200 shuffled keys -3.089.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "volume found and brought in; copies, tests and reading by Claude agents run by Brice Dudout"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the pages before and after images 133 and 277, and the other cipher drafts of Gesandtschaft Wien 147",
+    "blocker": "workable",
+    "detail": "small images of every sixth opening show cipher on more than 30 of 70"
+   },
+   {
+    "item": "values given from the context (ich, unter, besser)",
+    "blocker": "workable",
+    "detail": "other letters with words above the numbers may confirm them"
+   },
+   {
+    "item": "dispatches as received in Munich",
+    "blocker": "needs-physical-access",
+    "detail": "not seen; may carry a decipherment"
+   },
+   {
+    "item": "DECODE, Cryptiana, printed works",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wien147-image133-june1724",
+    "label": "Draft of the Bavarian legation in Vienna, June 1724, image 133",
+    "transcription": "transcription/wien147-image133-june1724.txt",
+    "decryption": "decryption/wien147-image133-june1724.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien147-image133-june1724.md",
+    "translation": "reading/wien147-image133-june1724_en.md",
+    "summary": "The Emperor and the reigning Empress visited the Empress Amalia in her retreat and took her hawking; Amalia asked the other Empress to speak with the Emperor, and assures the envoy that she will see to everything. One word in braces rests on context.",
+    "cipher_markup": "**",
+    "cipher_words": 51,
+    "holes": 6,
+    "read_share": 0.882,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien147-image277-1724",
+    "label": "Draft of the Bavarian legation in Vienna, August to October 1724, image 277",
+    "transcription": "transcription/wien147-image277-1724.txt",
+    "decryption": "decryption/wien147-image277-1724.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien147-image277-1724.md",
+    "translation": "reading/wien147-image277-1724_en.md",
+    "summary": "The envoy thanks an Empress; the satisfaction would be small, but he hopes that something {better} will follow by the grace of the two Empresses. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 17,
+    "holes": 3,
+    "read_share": 0.823,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
