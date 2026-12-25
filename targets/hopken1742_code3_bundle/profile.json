@@ -106,7 +106,7 @@
         "source": "Riksarkivet IIIF image at 3200 px width (lbiiif.riksarkivet.se, R0003637_00248, Public Domain Mark)",
         "corrections": 3,
         "image_quality": "good",
-        "notes": "Blind digit-by-digit transcription of all 211 four-digit groups from 3200 px left/right splits; 3 single-digit visual audit corrections (P248_L03 1013->1018, P248_L13 1399->1393, P248_L15 1399->1393) verified directly on 3200 px zoom crops."
+        "notes": "Initial blind digit-by-digit transcription of all 211 four-digit groups from 3200 px left/right splits, followed by 3 key-assisted single-digit corrections (P248_L03 1013->1018, P248_L13 1399->1393, P248_L15 1399->1393) verified directly on 3200 px zoom crops."
       }
     },
     {
@@ -181,7 +181,7 @@
       "cleartext context"
     ],
     "attack": "sibling key",
-    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment; AI agent downloaded four 3200 px Riksarkivet IIIF bare spreads (R0003637_00201, 00202, 00248, 00249), transcribed all 526 four-digit groups blindly, applied frozen targets/hopken1740_code3/key.tsv unchanged, verified mechanical replay, and ran the 5,000-trial non-circular control.",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment; AI agent downloaded four 3200 px Riksarkivet IIIF bare spreads (R0003637_00201, 00202, 00248, 00249), transcribed all 526 four-digit groups (initial blind pass plus 3 key-assisted digit corrections on 00248), applied frozen targets/hopken1740_code3/key.tsv unchanged, verified mechanical replay, and ran the 5,000-trial non-circular control.",
     "models": [
       "Gemini"
     ],
@@ -205,7 +205,7 @@
     {
       "date": "2026-12-25",
       "kind": "transcription",
-      "what": "Transcribed all 526 four-digit cipher groups (175 distinct) blindly from 3200 px left/right splits across all four spreads, with 3 visual ink-zoom corrections on R0003637_00248.",
+      "what": "Transcribed all 526 four-digit cipher groups (175 distinct) from 3200 px left/right splits across all four spreads (initial blind pass, followed by 3 key-assisted visual ink-zoom corrections on R0003637_00248).",
       "result": "worked"
     },
     {
@@ -242,7 +242,7 @@
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-25",
-        "note": "Blind transcription of four bare spreads R0003637_00201/00202/00248/00249 (526 groups), Swedish readings, English translations, mechanical replay, and 5,000-trial control, with Gemini"
+        "note": "Transcription of four bare spreads R0003637_00201/00202/00248/00249 (526 groups; initial blind pass plus 3 key-assisted digit corrections on 00248), Swedish readings, English translations, mechanical replay, and 5,000-trial control, with Gemini"
       },
       {
         "who": "uppla",

@@ -9,7 +9,7 @@ Status: read — four completely bare (unglossed) Code 3 spreads (`R0003637_0020
 - **R0003637_00249** (10/21 May 1742, Despatch no. 10 signed closing): 39 groups (34 distinct), 39/39 mapped (100.00%), 18/18 words exact (100.00%).
 
 ## Transcription doubts
-- **R0003637_00248** underwent 3 visual single-digit corrections verified on 3200 px zoom crops: `P248_L03` `1013` -> `1018` (`ti`, giving `feti[g]heray chan`), `P248_L13` `1399` -> `1393` (`tra`, giving `fortradet vid audiencenrna`), and `P248_L15` `1399` -> `1393` (`tra`).
+- **R0003637_00248** underwent 3 **key-assisted** post-decode single-digit corrections (after the initial blind pass) verified on 3200 px zoom crops: `P248_L03` `1013` -> `1018` (`ti`, giving `feti[g]heray chan`), `P248_L13` `1399` -> `1393` (`tra`, giving `fortradet vid audiencenrna`), and `P248_L15` `1399` -> `1393` (`tra`).
 - **R0003637_00201** `P201_L15–L16` contains a repeated `2291 2291` (`har har`) across the line break (scribal dittography on the manuscript, transcribed faithfully).
 - **R0003637_00202** `P202_L14` has `1541 1370` in ink; `1547` in `key.tsv` is `slu` (`slut`), so `1541` may be a scribal slip for `1547` or an unmapped homophone. Left faithfully as `1541` in `transcription_00202.txt` and bracketed `[1541: slu]t` in `reading.md`.
 - **R0003637_00249** `P249_L06` has `1504` (`ig` in `key.tsv`, giving `igvisera` for `avisera` — likely scribal slip for `1500` = `a`, left faithfully as `1504` in `transcription_00249.txt`).
@@ -20,7 +20,7 @@ Status: read — four completely bare (unglossed) Code 3 spreads (`R0003637_0020
   - `1091` (`P248_L03`): contextually `g` (`feti[g]heray chan`, Fetih Giray Khan).
   - `1227` (`P248_R03`): contextually `ent` (`expedi[ent]`).
   - `1541` (`P202_L14`): contextually `slu` (`[slu]t`).
-  - `1772` (`P248_L14`): in `up[1772: ?]ntraden forra` (likely `upmuntra` or `upreta` + `den förra`).
+  - `1772` (`P248_L14`): in `up[1772: ?]ntraden forra` (`targets/hopken1740_code3/key_raw_em_v4.tsv` lists `1772 = mun` (mixed), supporting `up[mun]tra den förra`; curated `key.tsv` is kept unchanged).
   - `1896` (`P248_L19`): contextually `uk` (`giort sig si[uk]`).
   - `2517` (`P201_L19`): in `allt for stora ofverviti [2517: ?]` (likely `öfvervigt i Europa` or `Tyskland`).
   - `2794` (`P201_R05`): contextually `många` or `flera` (`i [många] dagar vantat`).
