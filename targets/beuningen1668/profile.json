@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "beuningen1668",
+ "title": "Coenraad van Beuningen to the burgomasters of Amsterdam, 9 March 1668 (not in the catalogue): four passages in a shifting number alphabet",
+ "documents": [
+  {
+   "id": "beuningen9mar1668",
+   "read": "read in part",
+   "shelfmark": "Stadsarchief Amsterdam, 5027 (burgomasters' papers), inv. 83, views 491-495; numbers on view 493, right page",
+   "date": "9 March 1668 (archive or filing hand at the head)",
+   "year": 1668,
+   "country": "France",
+   "route": "Coenraad van Beuningen to the burgomasters of Amsterdam",
+   "language": "Dutch",
+   "pages": 9,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true,
+    "source": "Notes in the margin of view 493, beside the numbers"
+   },
+   "length": {
+    "tokens": 127,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Screen views of the archive's viewer",
+    "notes": "Two readings by AI agents from low-resolution screen views; numbers where they differ or are blurred carry a question mark. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "code"
+  ],
+  "summary": "24 letters in alphabetical order, three numbers each, 28 to 99, running round. The first number of a passage (1-24) names the letter that starts at 28. Numbers of three or four figures stand for words.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "distinct_symbols": 54
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Marginal notes on the same page give most of the text. Wagenaar, Vaderlandsche historie, vol. XIII, p. 333 prints another letter of 1668 in this cipher with its words. No statement of the rule was found."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work and supplied the screen views.",
+  "tools": [
+   "Python (decode.py, measure.py)"
+  ],
+  "models": [
+   "Anthropic Claude Opus 5.6",
+   "Anthropic Claude Sonnet (blind reading of the numbers)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "key-structure hypothesis"
+   ],
+   "what": "Passages 1 and 2 set against the marginal notes, with the glossed words in Wagenaar p. 333: three numbers per letter in alphabetical order, start named by the first number.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "prediction",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Passages 3 (setting 7) and 4 (setting 10) decoded with the rule, no value added.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Blind reading of passages 3-4: letter bigrams -3.227 per pair; best of 200 shuffled alphabets -3.406; best of the 23 other settings -3.654.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The rule was found from the marginal notes beside passages 1 and 2, and from the glossed words in Wagenaar.",
+  "key_evidence": "Five settings follow one rule: 13, 11, 7 and 10 here and 24 in Wagenaar. None of 200 shuffled alphabets reaches it on passages 3-4.",
+  "verification": [
+   "contemporary decipherment",
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "Rule of the cipher, transcription and reading, prepared with Claude agents."
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.68,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "20 of 29 cipher words (68.9%, cut to 68%) with every number sure on the image; words with a doubtful number and the code number are holes.",
+  "gaps": [
+   {
+    "item": "Eight words with doubtful numbers",
+    "blocker": "illegible",
+    "detail": "A sharper image of view 493 would settle them."
+   },
+   {
+    "item": "Code number 1197",
+    "blocker": "open-codes",
+    "detail": "The margin may read vrede at this place; not sure."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "beuningen9mar1668",
+    "label": "Coenraad van Beuningen to the burgomasters of Amsterdam, 9 March 1668",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_words": 29,
+    "holes": 9,
+    "read_share": 0.689,
+    "summary": "How to learn France's real intention in the peace talks, and Louis XIV's promise that his offer would stand until the middle of May.",
+    "note": "9 holes in 29 cipher words: 8 words with a doubtful number, one code number."
+   }
+  ]
+ }
+}
