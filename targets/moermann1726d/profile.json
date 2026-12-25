@@ -6,7 +6,7 @@
   {
    "id": "wien160-4jan1726",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 160, images 031 left-033 right (postscript, sheets 2 and following; sheet 1 missing)",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 160, images 030 right-033 right (postscript, whole)",
    "date": "4 Jan 1726",
    "year": 1726,
    "country": "Bavaria",
@@ -24,8 +24,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 232,
-    "distinct": 100,
+    "tokens": 291,
+    "distinct": 112,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/wien160-4jan1726.txt"
@@ -34,7 +34,7 @@
     "by": "llm from images",
     "source": "BayHStA image, 2000 pixels wide; not in this repository",
     "image_quality": "good",
-    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv and verification/images-030-204/settled-places.tsv."
    }
   },
   {
@@ -108,7 +108,7 @@
   {
    "id": "wien160-12jan1726",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 160, images 099 right-100 right (first pages)",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 160, images 099 right-103 right (whole)",
    "date": "12 Jan 1726",
    "year": 1726,
    "country": "Bavaria",
@@ -126,8 +126,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 132,
-    "distinct": 64,
+    "tokens": 379,
+    "distinct": 134,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/wien160-12jan1726.txt"
@@ -136,14 +136,14 @@
     "by": "llm from images",
     "source": "BayHStA image, 2000 pixels wide; not in this repository",
     "image_quality": "good",
-    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv and verification/images-030-204/settled-places.tsv."
    }
   },
   {
    "id": "wien160-no29",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 160, image 139 (sheet 2)",
-   "date": "Feb 1726",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 160, images 137 right-146 right (no. 29, with the beginning of its postscript)",
+   "date": "11-12 Feb 1726",
    "year": 1726,
    "country": "Bavaria",
    "route": "Franz Hannibal von Mörmann, Vienna -> Elector of Bavaria, Munich",
@@ -160,8 +160,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 124,
-    "distinct": 70,
+    "tokens": 1028,
+    "distinct": 175,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/wien160-no29.txt"
@@ -170,13 +170,13 @@
     "by": "llm from images",
     "source": "BayHStA image, 2000 pixels wide; not in this repository",
     "image_quality": "good",
-    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv and verification/images-030-204/settled-places.tsv."
    }
   },
   {
    "id": "wien160-12mar1726",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 160, image 199 (sheet 7)",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 160, images 196 right-204 right (no. 40, sheets 6 and following to the end)",
    "date": "12 Mar 1726",
    "year": 1726,
    "country": "Bavaria",
@@ -194,8 +194,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 143,
-    "distinct": 76,
+    "tokens": 1025,
+    "distinct": 186,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/wien160-12mar1726.txt"
@@ -204,7 +204,7 @@
     "by": "llm from images",
     "source": "BayHStA image, 2000 pixels wide; not in this repository",
     "image_quality": "good",
-    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv and verification/images-030-204/settled-places.tsv."
    }
   }
  ],
@@ -219,7 +219,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 239,
+  "distinct_symbols": 289,
   "diacritics": {
    "used": false
   },
@@ -228,7 +228,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 401,
+   "entries": 410,
    "kinds": [
     "syllables",
     "common words",
@@ -242,12 +242,12 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "sibling_key": "moermann1726c and moermann1726b (used)",
-  "notes": "entries counts key.tsv: 398 values of the sibling folders, 3 new, one of them the number 9, which seems to mean nothing. A lying knot in the numbers is an 8. Single capital letters among the numbers (V, U, M, N) seem to mean nothing and are left out of the reading."
+  "notes": "entries counts key.tsv: 401 values used for the first pages, 4 context values of moermann1726c (images 091-114) added before the second batch, 5 new from context. The number 9 seems to mean nothing. A lying knot in the numbers is an 8. Single capital letters among the numbers (V, U, M, N, C, A, F) seem to mean nothing and are left out of the reading."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No words above the numbers and no decipherment on images 031-100, 139 and 199. The dispatches received in Munich were not seen.",
+   "where": "No words above the numbers and no decipherment on images 030-103, 137-146 and 196-204. The dispatches received in Munich were not seen.",
    "used": false
   },
   "inputs": [
@@ -260,12 +260,14 @@
    "verification/tools/lire.py",
    "verification/tools/mesurer.py",
    "verification/tools/mesures160.py",
-   "verification/tools/batir160.py"
+   "verification/tools/batir160.py",
+   "verification/images-030-204/tools/mesures161.py",
+   "verification/images-030-204/tools/batir161.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-25",
   "last_date": "2026-12-25"
  },
@@ -289,11 +291,28 @@
   },
   {
    "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Second batch, images 030, 101-103, 137-138, 140-146, 196-198, 200-204: two blind copies of 39 page sides, 2247 numbers agree; 57 places settled on the image or by the sense, listed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Second batch, key of 405 numbers frozen before its images were opened: score -2.425 on the first 139 pairs (best of 200 shuffled keys -3.290); 4 January -2.225, 12 January -2.470, no. 29 -2.301, no. 40 -2.365 (best of 200: -3.069 to -3.327).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
    "kind": "reading",
    "technique": [
     "contextual inference"
    ],
-   "what": "Six pieces: 950 cipher words, 870 sure, 54 probable, 26 supplied, 0 open. 3 values given from the context.",
+   "what": "All pages at hand: 1917 cipher words, 1775 sure, 103 probable, 38 supplied, 1 open. 8 values given from the context in this folder.",
    "result": "partial"
   },
   {
@@ -307,9 +326,9 @@
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "398 of 401 values from moermann1726c and moermann1726b; 3 new from the context.",
+  "method_basis": "402 of 410 values from moermann1726c and moermann1726b; 8 from the context of this volume.",
   "first_break": false,
-  "key_evidence": "The frozen key, without its guessed values, scores -2.434 on 1003 pairs of numbers without decipherment (best of 200 shuffled keys -3.325). The 3 values from context have no such evidence.",
+  "key_evidence": "The frozen key, without its guessed values, scores -2.434 on 1003 pairs of the draft of 7 January and -2.365 on 784 pairs of the draft of 12 March, numbers without decipherment (best of 200 shuffled keys -3.325 and -3.327). The 8 values from context have no such evidence.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -333,9 +352,9 @@
     "detail": "letters with words above the numbers may confirm them"
    },
    {
-    "item": "images 001-030, 101-138, 140-198, 200-207",
+    "item": "images 001-029, 104-136, 147-186, 205-207",
     "blocker": "workable",
-    "detail": "not at hand; they hold the missing parts of four of the six pieces and further cipher"
+    "detail": "not at hand; small images show further cipher; the postscript of no. 29 goes on at image 147"
    },
    {
     "item": "dispatches as received in Munich",
@@ -357,11 +376,11 @@
     "state": "read in part",
     "reading": "reading/wien160-4jan1726.md",
     "translation": "reading/wien160-4jan1726_en.md",
-    "summary": "The English envoy may betray the Bavarian talks to Sinzendorff; the Palatine ministers are said to be sold to the Imperial court; the treaty on the vicariate may not be ratified.",
+    "summary": "The English envoy has come from Munich; the jealousy this may cause. He may betray the Bavarian talks to Sinzendorff; the Palatine ministers are said to be sold to the Imperial court; the treaty on the vicariate may not be ratified.",
     "cipher_markup": "**",
-    "cipher_words": 114,
-    "holes": 8,
-    "read_share": 0.929,
+    "cipher_words": 143,
+    "holes": 10,
+    "read_share": 0.93,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
@@ -398,50 +417,50 @@
    },
    {
     "doc": "wien160-12jan1726",
-    "label": "Mörmann to the Elector, 12 January 1726, no. 13, first pages",
+    "label": "Mörmann to the Elector, 12 January 1726, no. 13",
     "transcription": "transcription/wien160-12jan1726.txt",
     "decryption": "decryption/wien160-12jan1726.txt",
     "language": "de",
     "state": "read in part",
     "reading": "reading/wien160-12jan1726.md",
     "translation": "reading/wien160-12jan1726_en.md",
-    "summary": "The marriage again: Sinzendorff asks how one is to speak of a prince who is not born.",
+    "summary": "The marriage again: Sinzendorff asks how one is to speak of a prince who is not born. The Emperor will not let his hands be tied; Don Carlos should {never} come to the Empire; a Countess Badiani might be promised money to help. Words in braces rest on context.",
     "cipher_markup": "**",
-    "cipher_words": 58,
-    "holes": 5,
-    "read_share": 0.913,
+    "cipher_words": 173,
+    "holes": 11,
+    "read_share": 0.936,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
     "doc": "wien160-no29",
-    "label": "Mörmann to the Elector, no. 29, one sheet",
+    "label": "Mörmann to the Elector, 11-12 February 1726, no. 29",
     "transcription": "transcription/wien160-no29.txt",
     "decryption": "decryption/wien160-no29.txt",
     "language": "de",
     "state": "read in part",
     "reading": "reading/wien160-no29.md",
     "translation": "reading/wien160-no29_en.md",
-    "summary": "The Elector Palatine wants to join the peace on conditions, being {very} exposed towards France. Words in braces rest on context.",
+    "summary": "The Palatine envoy at Vienna courts Mörmann and speaks of accession to the Spanish peace on conditions; no decision yet. Mörmann fears for the Bavarian lands if an {enemy} should enter them, and recalls that the grandfather of the Elector had joined Austria and lost Munich. Words in braces rest on context.",
     "cipher_markup": "**",
-    "cipher_words": 69,
-    "holes": 4,
-    "read_share": 0.942,
+    "cipher_words": 480,
+    "holes": 34,
+    "read_share": 0.929,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
     "doc": "wien160-12mar1726",
-    "label": "Mörmann to the Elector, 12 March 1726, no. 40, one sheet",
+    "label": "Mörmann to the Elector, 12 March 1726, no. 40, from sheet 6 to the end",
     "transcription": "transcription/wien160-12mar1726.txt",
     "decryption": "decryption/wien160-12mar1726.txt",
     "language": "de",
     "state": "read in part",
     "reading": "reading/wien160-12mar1726.md",
     "translation": "reading/wien160-12mar1726_en.md",
-    "summary": "An {order} to speak with Sinzendorff about the marriage came too late. Words in braces rest on context.",
+    "summary": "Mörmann at last speaks with Sinzendorff of a marriage between the Emperor's first {lady} daughter and Bavaria. Sinzendorff: the Elector has no prince yet, and one would be ten years too young. Mörmann: then the Austrian lands should come to Bavaria. Words in braces rest on context.",
     "cipher_markup": "**",
-    "cipher_words": 64,
-    "holes": 13,
-    "read_share": 0.796,
+    "cipher_words": 476,
+    "holes": 37,
+    "read_share": 0.922,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    }
   ],
