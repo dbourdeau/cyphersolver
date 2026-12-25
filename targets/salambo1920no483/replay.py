@@ -3,6 +3,7 @@ from collections import Counter
 from pathlib import Path
 import csv
 import json
+import re
 
 HERE = Path(__file__).resolve().parent
 DIVIDED = False
@@ -40,25 +41,51 @@ def measure():
     offset = 0
     counts = Counter()
     for row in rows:
-        raw = row["received"]
+        raw, status = row["received"], row["status"]
         assert int(row["offset"]) == offset
         assert grid[offset : offset + len(raw)] == raw
         offset += len(raw)
-        counts[row["status"]] += 1
+        marked = row["letters"]
+        clean = re.sub(r"[\[\]]", "", marked)
+        if status == "marker":
+            assert clean == "x"
+        elif status == "doubtful":
+            assert marked == "[…]"
+        elif status == "corrected":
+            assert "[" in marked and "]" in marked
+        else:
+            assert status == "exact" and raw == marked and "[" not in marked
+        counts[status] += 1
     assert offset == len(grid)
+    outcome = json.loads(text("profile.json"))["outcome"]
+    entry, = outcome["texts"]
+    holes = counts["corrected"] + counts["doubtful"]
+    total = counts["exact"] + holes
+    assert (entry["cipher_words"], entry["holes"]) == (total, holes)
+    assert entry["read_share"] == outcome["fraction_read"] == round(counts["exact"] / total, 6)
     return rows, counts
 
 
 def mechanical():
     for row in measure()[0]:
-        i = int(row["offset"])
-        yield str(i), [[(str(i + j + 1), sign) for j, sign in enumerate(row["received"])]]
+        if row["status"] != "marker":
+            i = int(row["offset"])
+            yield str(i), [[(str(i + j + 1), sign) for j, sign in enumerate(row["received"])]]
 
 
 def reading():
-    return {row["offset"]: "[…]" for row in measure()[0]}
+    result = {}
+    for row in measure()[0]:
+        if row["status"] == "marker":
+            continue
+        result[row["offset"]] = "[…]" if row["status"] == "doubtful" else row["letters"]
+    return result
 
 
 if __name__ == "__main__":
     _, counts = measure()
-    print(f"500 cells re-enciphered (25x20). {counts['doubtful']} row spans (decoded, not read).")
+    total = counts["exact"] + counts["corrected"] + counts["doubtful"]
+    print(
+        f"500 cells re-enciphered (25x20). {counts['exact']}/{total} exact whole words, "
+        f"{counts['corrected']} corrected, {counts['doubtful']} doubtful, {counts['marker']} markers."
+    )

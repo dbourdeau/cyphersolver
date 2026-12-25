@@ -1,45 +1,41 @@
-# SALAMBO Radiogram 483 (Cat. #6905) — Mechanical Decryption (Key 44, W=25)
+# SALAMBO Radiogram 483 (Cat. #6905) — Reading (Key 44, W=25)
 
 **Header (clear):** `berlin nr 110 w 121 15/11 - volkskommissar des auswaertigen tschitscherin moskau - funkspruch nummer 483 vom 13 november 1920 salambo tschetyre piat nul stop ... 44500 -.` (continued on p. 41: `kopp ar`).
 
-**Status:** `decoded, not read`. First-ever recovery of SALAMBO Key 44 (`width=25`, exact `25x20 = 500` rectangle, `z = +8.20`, `0/5000` random 25-column permutations). Main column chains lock cleanly onto Russian diplomatic prose (`otnositel[n]o`, `kako[go]`, `[...]kogo dogovora`, `komp[a]rtii stop`, `[f]ran[c]uzskai[a]`, `[r]ossii [i]z antanty na`, `nabl[iud]eni[e]`, `russki[i] komuni[...]`, `ot [g]ermani[...]`, `[s]vedeni[...]`, `zapiska`, `sibir`, `skipek`), while interior seams around wire blocks `5, 12, 13, 22` remain provisional until cross-validated against a second Key 44 wire (e.g. indicator `44228`).
+**Status:** `read in part`. Decoded with the known 25-column SALAMBO Key 44 sending order from `targets/moscow1920no521` (issue #3691, `houtrouw`, 2026-12-24): `[4, 10, 17, 19, 22, 24, 18, 6, 5, 1, 9, 3, 16, 23, 7, 2, 14, 21, 8, 12, 13, 20, 0, 11, 15]`.
+Measured whole-word share: **18 / 63 exact whole words (`28.6%`, `0.285714`)**; **45 holes** (`35` words with one or more corrupted/bracketed letters + `10` doubtful spans; `19` `x` separators excluded from word count).
 
-## 25 x 20 Decrypted Grid
+## 25 x 20 Decrypted Grid (`decryption.txt`)
 
 ```text
-R01: osnkipckaxokkianskomuxotx
-R02: nxkagrafiemxanperedonaste
-R03: letadotovcokaioxapiskadok
-R04: ixtmvxcikcninoxodelonnogo
-R05: goiotoameotnositelgmokako
-R06: vrxxsibirkandkogodogovora
-R07: iiiuxotxsotoptovxekiekeri
-R08: iktkomunipekaxpraneuzskai
-R09: aovovanavkaxdcxpotgcxarcs
-R10: txatsiavuarskavexgdenakod
-R11: ijistapeeonciobikustaviia
-R12: kvoolovocdetoaineklenrkek
-R13: okopovngiekomportiistopve
-R14: ssmlgmoikvetposuekvlkomtr
-R15: ooiodiascissiixantantyxna
-R16: keniusiteoiavtbextinoxves
-R17: tmsatelgnaenablwaeniczaae
-R18: ioatovnaptgwrusskipkomuni
-R19: oobiirisoiaseiksioutyerma
-R20: niavedeniscatgoniktoekkye
+R01: xokkianskomuxotxokipckasn
+R02: emxanperedonastenagrafixk
+R03: cokaioxapiskadokladotovet
+R04: cninoxodelonnogoimvxcikxt
+R05: otnositelgmokakogotoameoi
+R06: kandkogodogovoravxsibirrx
+R07: otoptovxekiekeriiuxotxsii
+R08: pekaxpraneuzskaiikomunikt
+R09: kaxdcxpotgcxarcsaovanavov
+R10: arskavexgdenakodttsiavuxa
+R11: onciobikustaviiaistapeeji
+R12: detoaineklenrkekkolovocvo
+R13: ekomportiistopveopovngiko
+R14: vetposuekvlkomtrslgmoiksm
+R15: issiixantantyxnaoodiascoi
+R16: oiavtbextinoxveskiusiteen
+R17: aenablwaeniczaaetatelgnms
+R18: tgwrusskipkomuniitovnapoa
+R19: iaseiksioutyermaoiirisoob
+R20: scatgoniktoekkyenvedeniia
 ```
 
-## Clearly Legible Russian Diplomatic Fragments
+## Continuous Reading (Every Non-Key Letter in Square Brackets)
 
-- **R00:** `...kipcka...` (Skipek?) ... `...ianskomu x ot x`
-- **R01:** `...grafi... peredona... te...` (*peredano* / transmitted)
-- **R02:** `...xapiska dok...` (*zapiska*, note/memorandum; *dok[lad]*, report)
-- **R03:** `...delonnogo` (*opredelennogo* / definite, specific)
-- **R04:** `...otnositel[n]o kako...` (*otnositel'no kakogo* / regarding which)
-- **R05:** `...sibir... kogo dogovora` (*Sibir'*, Siberia; *...kogo dogovora*, of the ... treaty/agreement)
-- **R07-R08:** `...komuni... [f]ran[c]uzskai | a...` (*komuni[st...]*; *frantsuzskaia*, French)
-- **R12:** `...komp[a]rtii stop ve...` (*kompartii stop*, Communist Party, stop)
-- **R14:** `...[r]ossii [i]z antanty [x] na` (*Rossii iz Antanty na*, Russia from the Entente to...)
-- **R16:** `...telgnae nabl[iud]eni[e]` (*-tel'naia nabliudenie*, ... observation/surveillance)
-- **R17:** `...russki[i] komuni...` (*russkii komuni[st...]*, Russian Communist...)
-- **R18-R19:** `...ot [g]erma | ni... [s]vedeni...` (*ot Germanii*, from Germany; *svedenii*, information/intelligence)
+Every letter not given directly by the key output in `decryption.txt` is enclosed in `[brackets]`; unreadable spans are marked `[…]`. Word separators (`x`) are shown as `x`.
+
+> `x` `o[khot]skomu` `x` `ot` `x` `[s]kip[e]ka` `[…]` `pered[a]na` `sten[o]grafi[ches]ka[ia]` `[z]apiska` `doklad` `[…]` `x` `[s]del[a]nnogo` `im` `v` `x` `cik` `x` `[…]` `otnositel[qn]o` `kakogoto` `ame[r]ikan[s]kogo` `dogovora` `v` `x` `sibir[i]` `x` `[s]top` `tov` `x` `[ch]i[ch]eri[n]u` `x` `ot` `x` `s[k]ipeka` `x` `[f]ran[c]uzska[ia]` `komunik[ata]` `x` `[…]` `x` `[…]` `x` `ar[est]ovana` `vo` `vars[h]ave` `x` `gde` `na[h]od[i]tsia` `v` `[…]` `komp[a]rtii` `stop` `ve[rh]ovn[y]i` `[s]ovet` `[…]` `ko[n]tr[o]l[qn]oi` `k[o]missii` `x` `antanty` `x` `na[h]od[ia]sc[he]i[s]ia` `v` `[…]` `x` `ves[t]i` `usi[l]e[n]n[o]e` `nabl[iud]eni[e]` `za` `[d]e[i]atel[qno]st[qiu]` `russki[h]` `komuni[s]tov` `na[h]o[di]as[ch]i[h]s[ia]` `[…]` `[g]erma[n]ii` `[…]` `soobsc[h]at[q]` `o` `ni[h]` `to[chn]ye` `[s]vedeniia`
+
+## Russian Cyrillic Edition
+
+> [Охотскому?] от [Скипека] […] [передана] [стенографическая] [записка] доклад […] [сделанного] им в ЦИК […] [относительно] какого-то [американского] договора в [Сибири] [стоп] тов. [Чичерину] от [Скипека] [французская] [коммунике?] […] […] [арестована] во [Варшаве] где [находится] в […] [компартии] стоп [Верховный] [Совет] […] [контрольной] [комиссии] Антанты [находящейся] в […] [вести] [усиленное] [наблюдение] за [деятельностью] [русских] [коммунистов] [находящихся] […] [Германии] […] [сообщать] о [них] [точные] [сведения]

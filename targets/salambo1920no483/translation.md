@@ -1,8 +1,11 @@
-# Partial English Gloss (Decoded, Not Read)
+# English Translation — SALAMBO Radiogram 483 (13 November 1920, Cat. #6905)
 
-Because the wire is classed `decoded, not read` pending cross-validation of four provisional interior column seams against a second SALAMBO Key 44 dispatch, no continuous translation is claimed. The clearly legible Russian diplomatic fragments across the 25x20 grid refer to:
+**Header (clear):**
+> Berlin no. 110, 121 words, 15/11 — People's Commissar for Foreign Affairs Chicherin, Moscow — radiogram number 483 of 13 November 1920, SALAMBO 4-[4]-5-0-0 stop ... 44500 — Kopp — ar.
 
-- A memorandum/report (*zapiska*, *dok...*) transmitted (*peredano*) regarding a specific (*opredelennogo*) treaty/agreement (*...kogo dogovora*) and Siberia (*Sibir'*);
-- The French (*frantsuzskaia*) and Communist Party (*kompartii*, *stop*);
-- Russia and the Entente (*Rossii iz Antanty na...*);
-- Observation/surveillance (*nabliudenie*), Russian Communist(s) (*russkii komuni...*), and information/intelligence from Germany (*ot Germanii*, *svedenii*).
+**Cipher body (partial translation aligned to `reading.md`; open spans marked `[…]`):**
+> To [Okhotsky?] from [Skipek]: […] [transmitted] a [stenographic] [note]/report […] [made] by him in the TsIK […] [regarding] some [American] agreement in [Siberia]. [Stop.]
+>
+> Comrade [Chicherin] from [Skipek]: a [French] [communiqué?] […] […] [arrested] in [Warsaw], where [she/it is located] in […] of the [Communist Party]. Stop.
+>
+> The [Supreme] [Council] […] of the [Control] [Commission] of the Entente, [located] in […], [to conduct] [intensified] [surveillance] over the [activity] of [Russian] [Communists] [located] […] [Germany] […] [to report] [exact] [information] about [them].

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6905",
-      "read": "not read",
+      "read": "read in part",
       "date": "1920-11-13",
       "year": 1920,
       "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 7, PDF pp. 40-41 (Toru\u0144 reception 2707, Berlin relay 110 w 121)",
@@ -66,13 +66,14 @@
       "exists": "no",
       "found": "not found",
       "used": false,
-      "where": "Absent from origin/main and GitHub PRs; first-ever recovery of SALAMBO Key 44."
+      "where": "Message Cat. 6905 had no prior solution; SALAMBO Key 44 sending order adopted from targets/moscow1920no521 (issue #3691, houtrouw, 2026-12-24)."
     },
     "inputs": [
-      "images"
+      "images",
+      "sibling key"
     ],
-    "attack": "ciphertext-only",
-    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed triage and verification; AI agent transcribed WBH I.301.8.660/7 p. 40, recovered SALAMBO Key 44 (W=25) via Russian 4-gram simulated annealing and row-wrap alignment, documented the legible Russian fragments, and ran the 5,000-trial random-permutation control.",
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed triage and verification; AI agent transcribed WBH I.301.8.660/7 p. 40, independently found width W=25 and most of the column order, then adopted the exact Key 44 sending order from targets/moscow1920no521 (houtrouw, 2026-12-24) to produce the continuous Russian reading, translation, alignment, and 5,000-trial control.",
     "models": [
       "Gemini"
     ],
@@ -99,24 +100,35 @@
       "kind": "solver",
       "technique": [
         "simulated annealing",
-        "language-model scoring",
+        "language-model scoring"
+      ],
+      "what": "An independent ciphertext-only search recovered width W=25 and most of the column order separately (with three wire blocks 12, 13, and 5 misplaced and an offset row cut).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
         "statistical test"
       ],
-      "what": "Recovered SALAMBO Key 44 width (W=25, 25x20 rectangle) and column order from ciphertext alone via Russian 4-gram simulated annealing and row-wrap alignment; validated with 5,000-trial non-circular Russian bigram control (z = +8.20, 0/5000).",
+      "what": "Adopted the exact SALAMBO Key 44 sending order from targets/moscow1920no521 (issue #3691, houtrouw, 2026-12-24), yielding continuous Russian across all 20 rows (18/63 exact whole words, 45 holes); validated with 5,000-trial non-circular Russian bigram control (z = +8.15, 0/5000).",
       "result": "worked"
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "recovered",
-    "first_break": true,
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "First-ever ciphertext-only recovery of SALAMBO Key 44 (W=25, 25x20 = 500 cells) on Cat. 6905 (44500), confirmed by 5,000-trial non-circular Russian bigram control (z = +8.20, 0/5000) and clear Russian diplomatic vocabulary (otnositelno, dogovora, kompartii stop, francuzskaia, rossii, antanty, nabliudenie, russkii komuni, ot germanii, svedeni, zapiska, sibir); classed decoded, not read pending second-witness validation of four provisional single-column seams.",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "Decoded Cat. 6905 (indicator 44500, 25x20 = 500 cells) with the known SALAMBO Key 44 sending order from targets/moscow1920no521 (issue #3691, houtrouw, 2026-12-24), yielding continuous Russian (18/63 exact whole words, 45 holes) and passing the 5,000-trial non-circular Russian bigram control (z = +8.15, 0/5000).",
     "key_file": "key.json",
     "contribution": [
-      "transcription",
-      "key recovered"
+      "transcription"
     ],
+    "fraction_read": 0.285714,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
     "verification": [
       "statistical test"
     ],
@@ -127,25 +139,33 @@
       "tokens": 500,
       "types": 24,
       "tokens_per_type": 20.83,
-      "score": 0.53407,
+      "score": 0.53287,
       "nulls": {
         "random_key": {
           "n": 5000,
           "mean": 0.35338,
           "sd": 0.02203,
-          "z": 8.2,
+          "z": 8.15,
           "p": 0.0
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial non-circular random 25-column permutation control using general Russian Latin-transliteration bigrams (control.py): obs=0.53407 vs null=0.35338+/-0.02203, z=+8.20, 0/5000 ties."
+      "notes": "5,000-trial non-circular random 25-column permutation control using general Russian Latin-transliteration bigrams (control.py): obs=0.53287 vs null=0.35338+/-0.02203, z=+8.15, 0/5000 ties."
     },
     "texts": [
       {
         "doc": "6905",
         "label": "Kopp to Chicherin, SALAMBO radiogram 483 (13 November 1920)",
-        "state": "decoded, not read",
-        "summary": "Complete 500-letter (25x20) intercept decoded under first-ever recovered SALAMBO Key 44 (z=+8.18, 0/5,000); legible Russian diplomatic fragments reference a memorandum/report, treaty/agreement, Siberia, French/Communist Party, Russia and the Entente, surveillance, Russian Communists, and information from Germany."
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian in Latin transliteration",
+        "state": "read in part",
+        "read_share": 0.285714,
+        "cipher_words": 63,
+        "holes": 45,
+        "summary": "Complete 500-letter (25x20) intercept decoded under known SALAMBO Key 44 (targets/moscow1920no521, z=+8.15, 0/5,000), yielding 18/63 exact whole words (45 holes) of continuous Russian diplomatic prose on a stenographic note/report in TsIK regarding an American agreement in Siberia, a French communiqué in Warsaw, and Entente Control Commission surveillance of Russian Communists in Germany."
       }
     ],
     "credits": [
@@ -153,7 +173,13 @@
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-25",
-        "note": "Transcribed Cat. 6905, recovered SALAMBO Key 44 (W=25), and verified with AI assistance (Gemini)."
+        "note": "Transcribed Cat. 6905, produced reading, translation, and alignment, and verified with AI assistance (Gemini)."
+      },
+      {
+        "who": "houtrouw",
+        "role": "key or decipherment used",
+        "date": "2026-12-24",
+        "note": "SALAMBO Key 44 sending order from targets/moscow1920no521 (issue #3691)."
       }
     ]
   }
