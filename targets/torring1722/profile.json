@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "target": "torring1722",
- "title": "Two passages without decipherment, Munich and Vienna, January and April 1722 (BayHStA Gesandtschaft Wien 143): read with the known key of 1721, read in part",
+ "title": "Letters and minutes without decipherment, Munich and Vienna, January to April 1722 (BayHStA Gesandtschaft Wien 143): read with the known key of 1721, one minute read, the rest read in part",
  "documents": [
   {
    "id": "jan11",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 143, view 091 left",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 143, views 090 right and 091 left",
    "date": "11 Jan 1722",
    "year": 1722,
    "country": "Bavaria",
@@ -16,7 +16,7 @@
     "to": "Vienna"
    },
    "language": "French",
-   "pages": 1,
+   "pages": 2,
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -32,8 +32,8 @@
     "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
    },
    "length": {
-    "tokens": 50,
-    "distinct": 38,
+    "tokens": 59,
+    "distinct": 42,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/wien143.txt"
@@ -41,9 +41,117 @@
   },
   {
    "id": "apr15",
-   "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 143, view 247 right",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 143, views 247 right and 248 left",
    "date": "15 Apr 1722",
+   "year": 1722,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> de Wilhelm, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 137,
+    "distinct": 87,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien143.txt"
+   }
+  },
+  {
+   "id": "apr14",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 143, views 248 right to 250 left",
+   "date": "14 Apr 1722",
+   "year": 1722,
+   "country": "Bavaria",
+   "route": "the Elector, Munich -> Count Törring, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 41,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien143_suite.txt"
+   }
+  },
+  {
+   "id": "undated043",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 143, view 043",
+   "date": "1722",
+   "year": 1722,
+   "country": "Bavaria",
+   "route": "Munich -> Count Törring, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 13,
+    "distinct": 12,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien143_suite.txt"
+   }
+  },
+  {
+   "id": "apr11",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 143, view 250 right",
+   "date": "11 Apr 1722",
    "year": 1722,
    "country": "Bavaria",
    "route": "Bavarian envoy, Vienna -> de Wilhelm, Munich",
@@ -68,11 +176,155 @@
     "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
    },
    "length": {
-    "tokens": 114,
-    "distinct": 76,
+    "tokens": 5,
+    "distinct": 3,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription/wien143.txt"
+    "file": "transcription/wien143_suite.txt"
+   }
+  },
+  {
+   "id": "apr4",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 143, views 251 to 254",
+   "date": "4 Apr 1722",
+   "year": 1722,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> de Wilhelm, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 6,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 31,
+    "distinct": 11,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien143_suite.txt"
+   }
+  },
+  {
+   "id": "mar23",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 143, views 255 to 260",
+   "date": "23 Mar 1722",
+   "year": 1722,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> the Elector, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 10,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 20,
+    "distinct": 6,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien143_suite.txt"
+   }
+  },
+  {
+   "id": "unsent",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 143, views 261 to 264",
+   "date": "1722",
+   "year": 1722,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna (not sent)",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 6,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 2,
+    "distinct": 2,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien143_suite.txt"
+   }
+  },
+  {
+   "id": "feb17",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 143, views 318 right to 320",
+   "date": "17 Feb 1722",
+   "year": 1722,
+   "country": "Bavaria",
+   "route": "Munich -> Count Törring, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 31,
+    "distinct": 18,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien143_suite.txt"
    }
   }
  ],
@@ -87,7 +339,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 95,
+  "distinct_symbols": 135,
   "diacritics": {
    "used": true
   },
@@ -110,12 +362,12 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "sibling_key": "torring1721 (same table).",
-  "notes": "The writer of the letter once falls back on the numbering of 1718 (205 du for 232)."
+  "notes": "The writer of the letter once falls back on the numbering of 1718 (205 du for 232). The minute of 11 April once has the number of 1718 for the Emperor (723). The numbers of view 319 (letter of 17 February) belong to another code, not read."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No decipherment of these two passages found; the code is known from torring1721 and from a sheet of 1707 in The Hague (pull request 3983).",
+   "where": "No decipherment of these pieces found; the code is known from torring1721 and from a sheet of 1707 in The Hague (pull request 3983).",
    "found": "before attempt",
    "used": false
   },
@@ -127,12 +379,14 @@
   "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the readings against the images.",
   "tools": [
    "verification/tools/mesurer.py",
-   "verification/tools/compter.py"
+   "verification/tools/compter.py",
+   "verification/suite/tools/mesurer.py",
+   "verification/suite/tools/compter.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-25",
   "last_date": "2026-12-26"
  },
@@ -163,15 +417,51 @@
    "kind": "literature search",
    "what": "Repository, leads, catalogue, pull requests and issues: nothing on views 091 and 247 of Wien 143. DECODE and printed studies not searched on this date.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Key of torring1721, frozen, on views 043, 090, 248 and 249: 49 of 81 numbers covered, 30 joints, score -2.101, best of 400 shuffled keys -2.449. Bar of 20 joints, fixed after a look at the pages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Four known keys on the numbers of view 319: three score below their shuffled keys, the fourth gives no joint.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "All pieces but view 319: 228 enciphered words, 160 sure, 53 probable, 15 open, persons included. The minute of 15 April 88 of 89.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "A second agent read both batches from the frozen texts without seeing our reading: 226 of 228 words the same. We then opened 755.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Repository, leads, catalogue, pull requests and issues: nothing on the added views. DECODE and printed studies not searched.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "The table of torring1721, values of the sheet of 1707, persons by the offset of 27 from 1718.",
+  "method_basis": "The table of torring1721, values of the sheet of 1707, persons by glosses, by two versions of one minute and by the offset of 27 from 1718.",
   "first_break": false,
-  "key_evidence": "verification/MESURES.txt. Freeze local only.",
+  "key_evidence": "verification/MESURES.txt and verification/suite/MESURES.txt. Freezes local only.",
   "contribution": [
    "transcription"
   ],
@@ -195,22 +485,32 @@
   ],
   "gaps": [
    {
-    "item": "the minute after its first page, the letter before view 091",
+    "item": "persons 755, 796, 806, 816, 825, 829, 833; firmer ground for 760, 792, 797",
     "blocker": "workable",
-    "detail": "images not at hand at 2,000 pixels"
+    "detail": "a glossed letter or the name list of the Munich code would settle them"
    },
    {
-    "item": "numbers on views 043 and 319",
+    "item": "the rest of the letter of view 043",
     "blocker": "workable",
-    "detail": "seen at 900 pixels only"
+    "detail": "neighbouring views not at hand at 2,000 pixels"
+   },
+   {
+    "item": "clear text of the drafts on views 250 to 264",
+    "blocker": "workable",
+    "detail": "only the lines with numbers and the two versions of 4 April were copied"
+   },
+   {
+    "item": "view 319, another code",
+    "blocker": "no-key-material",
+    "detail": "31 numbers, no key known"
    }
   ],
   "texts": [
    {
     "doc": "jan11",
-    "label": "De Wilhelm, end of a letter, 11 January 1722",
-    "cipher_words": 33,
-    "summary": "The declaration delayed; Althan's inaction.",
+    "label": "De Wilhelm to Törring, 11 January 1722",
+    "cipher_words": 39,
+    "summary": "The declaration delayed; Althan's inaction; the letter of exchange drawn on.",
     "transcription": "transcription/wien143.txt",
     "decryption": "decryption/reading_fr.md",
     "translation": "decryption/reading_en.md",
@@ -222,16 +522,44 @@
    },
    {
     "doc": "apr15",
-    "label": "Minute to de Wilhelm, 15 April 1722, first page",
-    "cipher_words": 73,
-    "summary": "Conference at Prince Eugene's; the declaration expected before the Empress Amalia's birthday.",
+    "label": "Minute to de Wilhelm, 15 April 1722",
+    "cipher_words": 89,
+    "summary": "Conference at Prince Eugene's; the declaration expected; the Electoral Prince's mistress.",
     "transcription": "transcription/wien143.txt",
     "decryption": "decryption/reading_fr.md",
     "translation": "decryption/reading_en.md",
     "language": "fr",
+    "state": "read",
+    "read_share": 0.988,
+    "holes": 1,
+    "clear_markup": "*"
+   },
+   {
+    "doc": "apr14",
+    "label": "The Elector to Törring, 14 April 1722",
+    "cipher_words": 32,
+    "summary": "The Emperor's silence on the marriage; thanks to Prince Eugene; the promises of Ortenburg and of 100,000 florins.",
+    "transcription": "transcription/wien143_suite.txt",
+    "decryption": "decryption/reading_fr.md",
+    "translation": "decryption/reading_en.md",
+    "language": "fr",
     "state": "read in part",
-    "read_share": 1.0,
-    "holes": 0,
+    "read_share": 0.875,
+    "holes": 4,
+    "clear_markup": "*"
+   },
+   {
+    "doc": "undated043",
+    "label": "Letter to Törring, two pages, 1722",
+    "cipher_words": 10,
+    "summary": "Count Starhemberg and the coadjutorship of Cologne.",
+    "transcription": "transcription/wien143_suite.txt",
+    "decryption": "decryption/reading_fr.md",
+    "translation": "decryption/reading_en.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.9,
+    "holes": 1,
     "clear_markup": "*"
    }
   ]
