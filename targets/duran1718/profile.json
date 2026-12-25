@@ -21,7 +21,7 @@
    },
    "length": {
     "tokens": 520,
-    "distinct": 176,
+    "distinct": 172,
     "unit": "code groups",
     "measured": true,
     "file": "ciphertext.txt"
@@ -30,7 +30,7 @@
     "by": "mixed",
     "source": "Three pages, 520 groups: DECODE image P4 and corrections to P2-P3 from cmerchant98's transcription (issue #1501, 8 Dec 2026), checked on the DECODE images (P4 line by line; the 22 groups that differ from NoAutopilot's two-pass transcription of P2-P3 settled on the image where possible); NoAutopilot's file in turner/.",
     "image_quality": "good",
-    "notes": "7 written as ')', 9 as a tailed 'ɔ', 4 as a triangle, 5 as 'S', a crossed '+' as 1; 14 groups graded R (doubtful). Page order P4 (a cross at its head, photographed first), P2, P3."
+    "notes": "7 written as ')', 9 as a tailed 'ɔ', 4 as a triangle, 5 as 'S', a crossed '+' as 1; 13 groups graded R (doubtful). Page order P4 (a cross at its head, photographed first), P2, P3."
    }
   }
  ],
@@ -83,7 +83,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-10-28",
-  "last_date": "2026-12-17"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -171,6 +171,12 @@
    ],
    "what": "Held-out test (issue #2704, Vincent Johansson): his test_bijective_zeroseed.py (in his repository, not rerun here) trains on two pages with no seed and decodes the third. The third page does not converge: z = +0.48, +0.25 and +1.00 against 1,000 random permutations, coverage 58-65%. The test fails to confirm the key (it does not show it wrong). He withdraws his seeded protocols (a 55-entry SEED_SKELETON) as not leak-free; what the seed was built from, and whether the 122-entry key came from a seeded run, was asked. Same issue: the date read on the DECODE images P1 and P3 as 'El Pardo 1o de Nov.e 1718' (1 Nov 1718), not 30 Nov.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Applied the 8 scan-confirmed transcription corrections from PR #3595 review into ciphertext.tsv/ciphertext.txt/transcription.txt (P4.L02.5 822->329, P4.L02.7 168->163, P4.L04.1 526->596, P4.L12.6 82->32, P4.L12.9 526->596, f2r.L10.11 524->594, f2r.L17c.2 529->599, f2v.L11.8 524->594) and marked P4.L11.6 (82) doubtful (grade R); reran apply_key.py (463/520 groups = 89.0%, 119/172 types) and control_within_letter.py (v5 Stouffer Z = +2.78); expanded key_additions.tsv with full decoded phrases and explicit guess labels for all 13 singletons.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -219,7 +225,7 @@
   ],
   "gaps": [
    {
-    "item": "63 groups (56 types) of the 520 without a value, and the 34 singleton entries and four null codes whose values rest on context",
+    "item": "57 groups (53 types) of the 520 without a value, and the 34 singleton entries and four null codes whose values rest on context",
     "blocker": "workable",
     "detail": "more text in the same code, or a held-out test: key from two of the three pages, decode the third; the contributor was asked how the key was found (anchors, use of the Sicily context)"
    },
