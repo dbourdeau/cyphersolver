@@ -24,8 +24,8 @@ Taken from reading_part2.md (Vincent Johansson, PR #3548). `[ ]` as in the Germa
 
 ## athen1915-11
 
-> Please [have] a car [ready] in [Service (Serfice/Servia)] for [Bauer?]. Intelligence Officer Berlin of the [Supreme] [Army Command].
+> Please [have] a car [ready] in [Service (Serfice/Servia)] for Bauer. Intelligence Officer Berlin of the [Supreme] [Army Command].
 
 ## athen1915-12
 
-> It is doubtful whether telegram No. 17 still reached [Bauer?] in Monastir. [Bauer?] has very important [dispatches] for the Legation with him. Protective measures from your end for [Bauer?] appear [advisable]. End. Intelligence Officer Berlin No. Roman VI – 639.
+> It is doubtful whether telegram No. 17 still reached Bauer in Monastir. Bauer has very important [dispatches] for the Legation with him. Protective measures from your end for Bauer appear [advisable]. End. Intelligence Officer Berlin No. Roman VI – 639.
