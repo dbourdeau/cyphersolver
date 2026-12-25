@@ -1,0 +1,298 @@
+{
+ "schema_version": 1,
+ "target": "normann1801no3",
+ "title": "Normann to the Duke of Württemberg, Paris, 20 January 1801, No 3 (HStA Stuttgart A 16 a Bü 707), read with the Batz table; a postscript of February 1801 read in part; twelve more pieces of January to April 1801 decoded, already known in clear",
+ "documents": [
+  {
+   "id": "no3",
+   "read": "read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 707, views 9 right to 10 right (Nebenbericht No 3)",
+   "date": "20 Jan 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none seen; views 12-21, 80 and 82-93 of the bundle not looked at"
+   },
+   "length": {
+    "tokens": 252,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "two blind AI copies, all 252 groups agree"
+   }
+  },
+  {
+   "id": "ps",
+   "read": "read in part",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 707, view 81 left (postscript before No 18 of 12 Feb 1801)",
+   "date": "Feb 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none seen; views 12-21, 80 and 82-93 of the bundle not looked at"
+   },
+   "length": {
+    "tokens": 48,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "two blind AI copies, 47 of 48 groups agree; third blind copy"
+   }
+  },
+  {
+   "id": "others",
+   "read": "read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 707, views 2, 5-7, 22-23, 27-30, 47, 95-96, 104, 106-111, 121-127, 133-135, 216-217, 262-265 (twelve pieces)",
+   "date": "Jan - 3 Apr 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German",
+   "pages": 40,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "source": "decipherments of the time between the lines, on slips and as clear copies in the same bundle"
+   },
+   "length": {
+    "tokens": 2913,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "two AI copies, differences settled by a third; decryption given, no edited reading"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "Codes of one and two letters for words, numbers 1-205 for letters (homophones) and nulls, codes of three letters for names and frequent terms, with a supplement of words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 1508,
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1271,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 8
+  },
+  "nulls": {
+   "present": true,
+   "count": 141
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written once or twice",
+  "sibling_key": "The table of normann1801 (Bü 402); not that of normann1801ligny nor that of abel1797."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Clears of the time in the bundle for the twelve pieces grouped as \"others\"; none seen for No 3 and the postscript, but views 12-21, 80 and 82-93 were not looked at. No edition found; Hölzle 1937 not seen.",
+   "found": "during attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout set the task and the rules and made the captures. AI agents copied, tested, decoded and graded. No human palaeographer checked the copies.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "Decisive measure announced and hashed beforehand: No 6 of 27 January decoded with the table against its clear copy. 0.4498 on both copies, best of 2000 shuffled tables 0.0655, required 0.85. Failed: the pages had been given in the order of the views and not of reading.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "Secondary measures announced beforehand: No 2, No 5, No 25 and view 2 give 0.90 to 0.96 against the clears of the time, view 104 0.893; best shuffled table at most 0.152.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "After the result was known: No 6 with its pages in reading order gives 0.9518 and 0.9498. Diagnosis only.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "No 3 graded word by word: 116 of 117 cipher words sure. Postscript: 5 of 7.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The table filed with the instruction of the envoy Batz (Bü 402) was applied unchanged. No 3 reads as connected text; two words of the postscript stay open.",
+  "contribution": [
+   "transcription"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "fail",
+   "file": "verification/score.txt",
+   "notes": "The one decisive measure announced beforehand (No 6 against its clear copy) gave 0.4498 where 0.85 was required, best of 2000 controls 0.0655: the pages had been given in the wrong order. In reading order 0.95, run after the result was known. The secondary measures announced beforehand (No 2, No 5, No 25, views 2 and 104) gave 0.89 to 0.96."
+  },
+  "verification": [
+   "key confirms",
+   "contemporary decipherment"
+  ],
+  "fraction_read": 0.975,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words_no3.tsv and words_ps.tsv: 121 of 124 cipher words of the two pieces without a clear (116 of 117 and 5 of 7).",
+  "codes_open": {
+   "open": 3,
+   "total": 124,
+   "tokens_open": 3
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "key of the Stuttgart chancery (Bü 402); clears of the time used as a check",
+    "date": "1801"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "pieces copied and decoded with the table published in normann1801",
+    "date": "2026-12-25"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "No 3: one figure of Vollziehung hidden by the pointer of the capture",
+    "blocker": "workable"
+   },
+   {
+    "item": "postscript: apz, and o or 0",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "views 12-21, 80 and 82-93 not looked at for a clear of No 3 or the postscript; no edited reading of the twelve pieces with a clear",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no3",
+    "label": "No 3, Paris, 20 January 1801",
+    "transcription": "no3_cipher.tsv",
+    "decryption": "no3_decryption.txt",
+    "reading": "no3_reading.md",
+    "translation": "no3_translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.991,
+    "cipher_words": 117,
+    "holes": 1,
+    "clear_markup": "*",
+    "summary": "Normann reports that Talleyrand accepts that Württemberg has lost much, that no general congress is to be expected but only commissioners, and that the peace with Austria is to name the indemnity of the hereditary princes without naming secularisation, to spare the Emperor. France is holding something back, probably because of the negotiation with Russia.",
+    "note": "No clear seen, but views 12-21 were not looked at; no first reading claimed. Not checked by a human palaeographer."
+   },
+   {
+    "doc": "ps",
+    "label": "Postscript before No 18 of 12 February 1801",
+    "transcription": "ps_cipher.tsv",
+    "decryption": "ps_decryption.txt",
+    "reading": "ps_reading.md",
+    "translation": "ps_translation.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.714,
+    "cipher_words": 7,
+    "holes": 2,
+    "clear_markup": "*",
+    "summary": "Normann has learnt that Sprengporten hates Abel for his principles.",
+    "note": "Seven cipher words only."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image is reproduced."
+ }
+}

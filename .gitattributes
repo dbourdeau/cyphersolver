@@ -924,6 +924,10 @@ targets/normann1801ligny/november1801/no3_test/* -text
 targets/normann1801ligny/november1801/no6_no7/bu707/* -text
 targets/normann1801ligny/november1801/no6_no7/second_copy/* -text
 targets/normann1801ligny/second_copy/* -text
+targets/normann1801no3/* -text
+targets/normann1801no3/verification/* -text
+targets/normann1801no3/verification/clears/* -text
+targets/normann1801no3/verification/copies/* -text
 targets/normann1802/* -text
 targets/normann1802/verification/* -text
 targets/nunez1899/zamacona1910/verification/* -text
@@ -1347,3 +1351,6 @@ targets/madrid1698/verification/** -text -whitespace
 targets/rossia1920no367/verification/** -text -whitespace
 # moermann1698: hashed protocols, copies and programs stay as hashed
 targets/moermann1698/verification/** -text -whitespace
+
+# normann1801no3: protocol, copies, clears, tables and program kept as hashed
+targets/normann1801no3/verification/** -text -whitespace
