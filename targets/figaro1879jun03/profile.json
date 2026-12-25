@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "target": "figaro1879jun03",
+  "title": "Le Figaro, N. D. J. notice, 3 June 1879 (Cat. 8289)",
+  "documents": [
+    {
+      "id": "cat-8289",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1879-06-03, personal notices, N. D. J.; Müller crop 18790603-NDJ.jpg (catalogue 8289)",
+      "date": "1879-06-03",
+      "year": 1879,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary cleartext; listed unread in Didier Müller's index."
+      },
+      "length": {
+        "tokens": 52,
+        "distinct": 16,
+        "unit": "symbols",
+        "measured": true,
+        "file": "notices/8289/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790603-NDJ.jpg",
+        "image_quality": "good",
+        "notes": "Transcribed directly from Didier Müller's public Gallica crop (18790603-NDJ.jpg)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Digits and letters with comma diacritics under the frozen D. J. A. table (targets/figaro1881dja/key.tsv).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 16,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "used": false,
+      "where": "Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro); absent from origin/main (targets/figaro1881dja/ and comparisons/README.md) and all open/merged PRs."
+    },
+    "inputs": [
+      "images",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed zero-collision triage and verification; AI agent transcribed Didier Müller's public Gallica crop, applied the unchanged frozen DJA key, and ran 5,000-trial non-circular French controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Python 3",
+      "replay.py",
+      "control.py",
+      "docs/_replay.py",
+      "docs/_check_profile.py"
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed 18790603-NDJ.jpg (52 symbols across 13 cipher words) directly from Didier Müller's public Gallica crop.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Applied the unchanged frozen DJA table (10/13 exact words, 52/52 units mapped, 0.0% unmarked) and verified with a 5,000-trial non-circular French bigram + stopword control (0/5,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "Applied the unchanged frozen D. J. A. table (targets/figaro1881dja/key.tsv) to the previously unread 1879-06-03 N. D. J. notice.",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "standard-french-bigrams-stopwords (control.py)",
+      "file": "control.py",
+      "tokens": 52,
+      "types": 16,
+      "tokens_per_type": 3.25,
+      "score": 42.1,
+      "nulls": {
+        "permutation": {
+          "n": 5000,
+          "mean": 10.36,
+          "sd": 7.15,
+          "max": 40.95,
+          "z": 4.44,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular French bigram + closed-class stopword permutation control: real=42.10 vs null=10.36+/-7.15 (max=40.95), z=+4.44, 0/5000 exceedances."
+    },
+    "fraction_read": 0.769231,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "10 of 13 cipher words exact in replay (76.92%, 52/52 units mapped; 3 bracketed words: [Parte], [bien], [vendredi]).",
+    "key_file": "key.tsv",
+    "key_evidence": "Unchanged frozen D. J. A. table from targets/figaro1881dja/key.tsv.",
+    "provenance": "mixed",
+    "credits": [
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+        "note": "Cropped and indexed the BnF Gallica facsimile."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "key or decipherment used",
+        "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md",
+        "note": "Published the D. J. A. substitution table used in targets/figaro1881dja/key.tsv."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "key or decipherment used",
+        "source": "https://github.com/Dani-Navarr0/Ciphers/tree/main/Solved/Le%20Figaro",
+        "note": "Earlier reading of the 1879-06-03 N. D. J. notice in the D. J. A. series."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-25",
+        "note": "Transcribed and verified the unread 1879-06-03 N. D. J. notice (Cat. 8289) with AI assistance (Gemini)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "cat-8289",
+        "label": "Le Figaro N. D. J. notice, 1879-06-03 (cat. 8289)",
+        "transcription": "notices/8289/transcription.txt",
+        "decryption": "notices/8289/decryption.tsv",
+        "reading": "notices/8289/reading.txt",
+        "translation": "notices/8289/english.txt",
+        "language": "fr",
+        "state": "read in part",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 13,
+        "holes": 3,
+        "read_share": 0.769231,
+        "summary": "[Leaving] [very] sad. Write to Cambrai, rue J. Jean, Tuesday and [Friday]. I adore him/her."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Three bracketed words ([Parte], [bien], [vendredi])",
+        "blocker": "too-short",
+        "detail": "One omitted comma diacritic (7 for 7,) and two standard telegraphic abbreviations (b., vdrdi)."
+      }
+    ]
+  }
+}
