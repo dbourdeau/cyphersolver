@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "target": "delahuerta1924no244",
+  "title": "Adolfo de la Huerta to Villegas, New Orleans, cipher message no. 244, 29 February 1924 (Catalogue 11468)",
+  "documents": [
+    {
+      "id": "11468",
+      "read": "read",
+      "date": "1924-02-29",
+      "year": 1924,
+      "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_0810, PDF p. 56",
+      "country": "Mexico",
+      "route": "Adolfo de la Huerta (Frontera, Tabasco) → Villegas (New Orleans)",
+      "places": {
+        "from": "Frontera, Tabasco",
+        "to": "New Orleans"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing header ('Sus mensajes ...') and closing ('afectte - A de la Huerta') survive on the handwritten intercept; no decipherment on the sheet."
+      },
+      "length": {
+        "tokens": 74,
+        "distinct": 18,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://repositorio.colmex.mx/downloads/qv33s157g?locale=es#page=56",
+        "image_quality": "good",
+        "notes": "Re-transcribed at 4x zoom from MX CM_CFCE_0020_0810 PDF p. 56, resolving cursive z/x and q/g ambiguities in the 15 five-letter groups (74 letters)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Bijective monoalphabetic simple substitution of Spanish without word dividers, transmitted in 15 five-letter groups (74 letters, 18 distinct cipher letters).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 18,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked docs/solve/11468.html, GitHub issues/PRs, and Colmex file MX CM_CFCE_0020_0810 (PRIOR_ART.md)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed cryptanalysis; AI agent re-transcribed the handwritten Colmex scan at high zoom, recovered the 18-letter monoalphabetic substitution via Spanish 4-gram simulated annealing, and verified replay and statistical controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Spanish 4-gram simulated annealing solver",
+      "docs/_replay.py",
+      "targets/delahuerta1924no244/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Re-transcribed all 15 handwritten groups (74 letters) on MX CM_CFCE_0020_0810 PDF p. 56 at high zoom, resolving cursive z/x and q/g letterforms.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "Recovered the bijective 18-letter monoalphabetic substitution from ciphertext-only under a Spanish 4-gram model (-10.728751 nats/4g vs -12.396292 +/- 0.373851 across 100 equal-budget refitted shuffles, z = 4.46).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Aligned all 74 letters to Spanish prose ('[tratar] asuntos refierese con licenciado Zubaran quien [anoche] debe haber [llegado] a esa', 10/13 exact words, 3 single-letter telegraph/scribal slips bracketed).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified mechanical replay (0 unmarked differences), 100-shuffle equal-budget SA refit control (z = 4.46, 0/100), and 5,000-trial random-key lexicon control (control.py, 0/5000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the 18-letter monoalphabetic substitution directly from the handwritten intercept via Spanish 4-gram simulated annealing.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.7692,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Strict alignment.tsv count: 10 of 13 cipher words exact (76.9%), 3 bracketed single-letter slips.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "Spanish 4-gram LM (spanish_corpus.txt)",
+      "file": "decryption.txt",
+      "tokens": 74,
+      "types": 18,
+      "tokens_per_type": 4.111,
+      "score": -10.728751,
+      "nulls": {
+        "refit": {
+          "n": 100,
+          "mean": -12.396292,
+          "sd": 0.373851,
+          "max": -11.577349,
+          "z": 4.46,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "100-trial equal-budget SA refit control on shuffled ciphertext (z = 4.46, 0/100 exceedances) plus 5,000-trial random-key Spanish lexicon control (control.py, 0/5000)."
+    },
+    "key_evidence": "Bijective 18-letter substitution yields continuous Spanish naming Licenciado Zubaran (who signs clear telegram no. 105 on PDF p. 28 of the same file); 100-shuffle SA refit z = 4.46 (0/100 >= real).",
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Three single-letter telegraph/handwriting slips (mekme, dyqea, oiert)",
+        "blocker": "needs-physical-access",
+        "detail": "Repaired words ([tratar], [anoche], [llegado]) are uniquely fixed by Spanish syntax and context; verifying the outgoing sheet requires archival access."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "11468",
+        "label": "Catalogue 11468 · 1924-02-29 · Adolfo de la Huerta (Frontera, Tabasco) → Villegas (New Orleans)",
+        "state": "read",
+        "clear_markup": ">",
+        "language": "es",
+        "transcription": [
+          "page056.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Adolfo de la Huerta instructs Villegas in New Orleans to take up the matters referenced in his messages with Licenciado Rafael Zubarán Capmany, who should have arrived there the previous night.",
+        "cipher_words": 13,
+        "holes": 3,
+        "read_share": 0.769231,
+        "note": "10 of 13 cipher words stand with zero repaired letters; 3 single-letter slips bracketed."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      }
+    ]
+  }
+}
