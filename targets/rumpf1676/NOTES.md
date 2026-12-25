@@ -68,6 +68,6 @@ Photographs: Nationaal Archief. No image is copied here.
 
 - The code words 247, 269, 367, 377, 834, 836, 840, 1392, 1823, 1875, 1966, 1978, 1985. Scan 16 has 834, 836 and 1966 again, but whoever deciphered it left them as numbers, also in the margin ("den Generael 1966"). They seem to have worked without the list of code words.
 - Guesses from the sentences, not in the key and not counted: 834 the King, 836 the senators, 1966 the peace, 1985 the work, 1979 and 1980 *was* and *waren*; 377 and 378 the States General or the State.
-- What would settle them: the code list, or another letter with these numbers and words over them. None is known to us.
+- Best next step: our survey of small images noted more cipher with words written over it later in the same volume (scans 34 to 42, 46, about 53, and 77, to June 1677). We have not studied them at full size, and do not know whether they carry these code numbers.
 - 71 37 (scan 13) and 82 (scan 17): no word found.
 - Letter 4: 17, 41, 1490 and 1814; the words written over the other codes need a reader used to the hand.
