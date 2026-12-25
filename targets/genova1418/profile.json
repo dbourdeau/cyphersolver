@@ -1,0 +1,325 @@
+{
+ "schema_version": 1,
+ "target": "genova1418",
+ "title": "Pedro de Mendoza, ambassador at Genoa, to Philip II, 10 and 25 May 1585 (AGS Estado 1418, nos. 9, 10, 14; catalogue 754): Cg.12 applied unchanged, held-out test passed, three letters read in part",
+ "documents": [
+  {
+   "id": "ags_est_1418_9",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1418, no. 9 (PARES 3580770)",
+   "date": "1585-05-10",
+   "year": 1585,
+   "country": "Spain",
+   "route": "Pedro de Mendoza, Spanish ambassador at Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "pages": 8,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the images or named in the PARES notice; none found."
+   },
+   "length": {
+    "tokens": 1987,
+    "distinct": 442,
+    "unit": "symbols",
+    "measured": true,
+    "file": "copies/final/A02.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer JPEGs, about 1000 px, held from earlier work (private); not fetched again",
+    "image_quality": "fair",
+    "notes": "Blind copies by model copyists (shapes only), two passes per held-out page and a third blind copyist for the differences; hashed before decoding (FREEZE-3.txt). Image 1 was copied with the key at hand and is not measured. Length: all sign groups of the letter's copies, clear text left out."
+   }
+  },
+  {
+   "id": "ags_est_1418_10",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1418, no. 10 (PARES 3580775)",
+   "date": "1585-05-10",
+   "year": 1585,
+   "country": "Spain",
+   "route": "Pedro de Mendoza, Spanish ambassador at Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the images or named in the PARES notice; none found."
+   },
+   "length": {
+    "tokens": 490,
+    "distinct": 180,
+    "unit": "symbols",
+    "measured": true,
+    "file": "copies/exploration/B01.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer JPEGs, about 1000 px, held from earlier work (private); not fetched again",
+    "image_quality": "fair",
+    "notes": "Blind copies by model copyists (shapes only), two passes per held-out page and a third blind copyist for the differences; hashed before decoding (FREEZE-3.txt). Image 1 was copied with the key at hand and is not measured. Length: all sign groups of the letter's copies, clear text left out."
+   }
+  },
+  {
+   "id": "ags_est_1418_14",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1418, no. 14 (PARES 3580807)",
+   "date": "1585-05-25",
+   "year": 1585,
+   "country": "Spain",
+   "route": "Pedro de Mendoza, Spanish ambassador at Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the images or named in the PARES notice; none found. The notice summarises the letter."
+   },
+   "length": {
+    "tokens": 568,
+    "distinct": 237,
+    "unit": "symbols",
+    "measured": true,
+    "file": "copies/final/C02.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer JPEGs, about 970-990 x 1340-1365 px, saved in Brice Dudout's browser on 25 Dec 2026 (private)",
+    "image_quality": "fair",
+    "notes": "Blind copies by model copyists (shapes only), two passes per held-out page and a third blind copyist for the differences; hashed before decoding (FREEZE-3.txt). Images 1 and 4 are in clear. Length: all sign groups of the letter's copies, clear text left out."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Philip II's general cipher Cg.12 of 1582: number = consonant, mark on its right = vowel, marks above or below = final n, s, r, l, m; cursive letters as substitutes for the letter before them; letter groups and underlined numbers as code words. Inline in clear Spanish.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "notes": "Key unchanged: targets/sfondrati1583/key.tsv + key_addendum_2026-12-01.tsv. The next-letter rule (K1) is from Tomokiyo's description. Code values proposed by the readers are in NOTES.md; none added to a key.",
+  "distinct_symbols": 563
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Nos. 9 and 10 only in catalogue 754; no target or PR. PARES notices name no decipherment. Three web searches. DECODE, CODOIN, Devos 1950 and Jensen 1964 not consulted.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout set the task and the rules; AI model agents copied the signs blind, ran the hashed protocol and read; no human palaeographer checked the text.",
+  "tools": [
+   "PARES images (private, not committed)",
+   "scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus (Anthropic), for Brice Dudout: copyists, arbiters, readers and the run"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two blind copies of each held-out page, 142 differing or doubtful spots settled by a third blind copyist, merged copies hashed before decoding (FREEZE-1 to FREEZE-3).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "One run (MEASURE.txt), published key unchanged: above all 200 + 200 shuffled keys on no. 9 (z 5.7, vowel gap 0.51) and no. 14 (z 4.9, gap 0.45), above 2,000 + 2,000 on the three held-out lines of no. 10. Next-letter rule: above all shuffles on no. 14, not on no. 9.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Two independent model readers by sense; consensus certain words: no. 9 919/1,211, no. 10 254/288, no. 14 253/351 (COUNT.txt).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "cyphersolver catalogue, PRs and issues; PARES notices; three web searches. DECODE, CODOIN, Devos, Jensen not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read with known key",
+  "method_basis": "The published Cg.12 key (tttzqw with Gemini 4 Carbon; addendum by Brice Dudout) applied unchanged to blind copies; a held-out run passes the rule written before it.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.77,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "COUNT.txt, consensus of two readers: 1,426 of 1,850 cipher words certain (no. 9 919/1,211, no. 10 254/288, no. 14 253/351); image 1 of nos. 9 and 10 included, which was copied with the key at hand. Held-out pages only: 1,009 of 1,357.",
+  "verification": [
+   "statistical test",
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "validation": {
+   "date": "2026-12-25",
+   "file": "MEASURE.txt",
+   "verdict": "pass",
+   "notes": "Rule hashed before the held-out pages were copied: at least 80 % of signs valued, above all controls in both families, consonant z >= 4, vowel gap >= 0.30; short-text rule for no. 10. First launch crashed before any output and was repaired (AMENDMENT-4.md)."
+  },
+  "credits": [
+   {
+    "who": "gemini4carbon",
+    "role": "key or decipherment used",
+    "note": "Cg.12 key and decoder, targets/sfondrati1583/key.tsv and decrypt.py",
+    "date": "2026-11-26"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "Cg.12 addendum of 1 Dec 2026",
+    "date": "2026-12-01"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "pointer",
+    "note": "Cryptiana, spanish3.htm: description of Cg.12 and of its next-letter substitutes"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue 754 (PARES hits, Genoa legajos)",
+    "date": "2026-10-27"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "blind copies, hashed held-out run and two independent readings, with Claude Opus agents",
+    "date": "2026-12-25"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ags_est_1418_9",
+    "label": "AGS Estado 1418,9, images 1-5",
+    "transcription": [
+     "copies/exploration/A01.txt",
+     "copies/final/A02.txt",
+     "copies/final/A03.txt",
+     "copies/final/A04.txt",
+     "copies/final/A05.txt"
+    ],
+    "decryption": "decoded/",
+    "reading": "reading_9.md",
+    "translation": "translation_9.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.758,
+    "cipher_words": 1211,
+    "cipher_markup": "‹›",
+    "clear_markup": "<>",
+    "note": "Consensus of two independent model readers (reading/A, reading/B; COUNT.txt): 919 of 1211 cipher words certain in both; code words counted as words. Held-out images 2-5: 733/979."
+   },
+   {
+    "doc": "ags_est_1418_10",
+    "label": "AGS Estado 1418,10, images 1-2",
+    "transcription": [
+     "copies/exploration/B01.txt",
+     "copies/final/B02.txt"
+    ],
+    "decryption": "decoded/",
+    "reading": "reading_10.md",
+    "translation": "translation_10.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.881,
+    "cipher_words": 288,
+    "cipher_markup": "‹›",
+    "clear_markup": "<>",
+    "note": "Consensus of two independent model readers (reading/A, reading/B; COUNT.txt): 254 of 288 cipher words certain in both; code words counted as words. Only 27 of these words are on the held-out image 2 (23 certain)."
+   },
+   {
+    "doc": "ags_est_1418_14",
+    "label": "AGS Estado 1418,14, cipher on images 2-3",
+    "transcription": [
+     "copies/final/C02.txt",
+     "copies/final/C03.txt"
+    ],
+    "decryption": "decoded/",
+    "reading": "reading_14.md",
+    "translation": "translation_14.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.72,
+    "cipher_words": 351,
+    "cipher_markup": "‹›",
+    "clear_markup": "<>",
+    "note": "Consensus of two independent model readers (reading/A, reading/B; COUNT.txt): 253 of 351 cipher words certain in both; code words counted as words. All held out. Images 1 and 4 are in clear."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "code words",
+    "blocker": "open-codes",
+    "detail": "Values proposed by the readers are hypotheses (NOTES.md), not added to the key."
+   },
+   {
+    "item": "other pieces of AGS Estado 1418",
+    "blocker": "not-attempted",
+    "detail": "A decipherment or draft may be filed elsewhere in the legajo; not looked through."
+   },
+   {
+    "item": "Devos 1950 and Jensen 1964 on Cg.12",
+    "blocker": "not-attempted",
+    "detail": "Not consulted; may give code words."
+   }
+  ],
+  "notes": "Images private (Origen de los datos: Ministerio de Cultura); none committed."
+ }
+}
