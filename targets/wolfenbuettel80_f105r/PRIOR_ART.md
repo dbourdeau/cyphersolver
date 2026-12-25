@@ -1,0 +1,6 @@
+# Prior Art — Wolfenbüttel Cod. Guelf. 80.4 Aug. 8°, f. 105r (Cat. #3897)
+
+- **Manuscript**: Herzog August Bibliothek Wolfenbüttel, Cod. Guelf. 80.4 Aug. 8°, 15th-century alchemical miscellany, f. 105r (HAB digital image `00221.jpg`).
+- **Existing repository target (`targets/wolfenbuettel80/`)**: Covers the separate 4-line German judgment on f. 103v (`Mich dunct also, da[s] dises der rechte wec[gk] ist der philo[s]ophei`, recovered Nov 2026). Its `NOTES.md` and `profile.json` explicitly note that *"The cipher groups of the separate Latin recipe on f. 105r are outside this record (the four-line note on f. 103v); they stay open as catalogue 3897, narrowed to them on 26 Nov 2026"*, mentioning preliminary fragments (`mercuricm`, `sulphurem`, `salem`, `solum`, `arso`, `s?lui?t`, `sulpur`) without a full transcription, replay, or continuous reading.
+- **This work**: Complete high-resolution re-transcription of all 9 cipher groups (48 signs) on f. 105r (`00221.jpg`), resolving `solem` (not `solum` — sign 4 is clearly `4` = `e`), `[f]iat` (`f` + `T 9 D`), and `soluit[ur]` (`y V 6 K T D` + Latin `-ur` overbar), with full mechanical replay (`replay.py`) and 5,000-trial non-circular Latin control (`control.py`).
+- **PR anti-collision check**: Checked `dbourdeau/cyphersolver` open PRs for `#3897` and `wolfenbuettel` (0 open PRs).
