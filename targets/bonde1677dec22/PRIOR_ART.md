@@ -1,0 +1,6 @@
+# Prior Art — `bonde1677dec22` (Catalogue #2317)
+
+- **Catalogue entry:** #2317 (*Envoy Carl Bonde (and Lillieroot) at Paris: Swedish despatches in a numerical cipher, 1675–1678*, Riksarkivet, Diplomatica Gallica, `SE/RA/2105/I/A/24/54`, image series `R0003797`).
+- **Existing repository coverage (`targets/bonde1676/`):** Covers 12 despatches/enclosures in `R0003797` (`159R–165L` 12 Feb 1676; `278R–283R` 12 Aug 1676; `317R–326R` 6 Oct 1676; `327R–330R` 13 Oct 1676; `471R–473R` 3 Nov 1677; `479R–482L` 17 Nov 1677; `488R–491L` 24 Nov 1677; `491R–493R` 1 Dec 1677; `506R–511R` 29 Dec 1677; `512R–516L` 5 Jan 1678) plus 1 letter from `Allmänna Fredskongresser` vol. 31.
+- **Unworked gap:** Images `R0003797_00503R–00506L` (Carl Bonde's despatch of Paris, 22 December 1677 O.S. / 1 January 1678 N.S.) fall directly between the worked despatches of 1 December 1677 (`491R–493R`) and 29 December 1677 (`506R–511R`), and are absent from `origin/main` and all open GitHub pull requests (verified via `git grep` and `gh pr list --state all --search bonde`).
+- **Key provenance:** Uses the unchanged frozen `KEY_v10.tsv` from `targets/bonde1676/despatches/keys/KEY_v10.tsv` (originating in Viktor Kvant's key reconstruction and Gustav Fagerlind / Daniel Bourdeau's gloss/despatch verifications in `targets/bonde1676/`). No key entries were modified or added from this despatch.
