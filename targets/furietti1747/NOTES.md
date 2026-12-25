@@ -6,7 +6,7 @@ decipherings. Slivers of ordinary writing show at the edges of some photographs 
 leaf, and they appear to be those decipherings (below). Everything here was read from the cipher with the key sheet of
 the time: a reading with a key from the archive, not a break.
 
-Status: in progress. Read in part: 2,007 of 2,108 cipher words (95.2%) by the count this folder has always used;
+Status: in progress. Read in part: 2,006 of 2,108 cipher words (95.2%) by the count this folder has always used;
 1,881 of 2,108 (89.2%) if only words that the key gives as they stand are counted. All nine DECODE cipher records of
 the volume (R8374-R8382) are covered. Four of the nine are below 95%.
 Key state: key sheet of the time (DECODE R8371), transcribed twice and applied unchanged; nothing added or corrected.
@@ -57,10 +57,13 @@ from time and place, not statements of the letters.
   script. Both were run, and both pass.
 - **The six further letters had no stamped test of their own.** The key had already passed on the first three. The
   check for all nine is `docs/_validate.py` (below), run after the reading.
+- **Independent check, 24 Dec 2026.** An AI agent that had no part in the reading transcribed 24 lines blind from the
+  photographs (780 signs; four differ, none of them a sure error here) and looked at all 77 words that rest on a sign settled on the photograph
+  or on a one-digit slip. "Ma" (R8382 L23) could not be settled and is now a hole. The margin over 95% is three words;
+  without the class `ending` the count would be 1,950 (92.5%).
 - **Several signs were settled after decoding had shown that something was wrong**, so there was a risk of seeing what
   the sense wanted. Those strips, with others where nothing was at stake, were given to a reader who had neither key
-  nor context. Every correction kept here agrees with that reader; where the reader did not agree (*trovandolo*,
-  R8377 L56) the word stays a hole. In the counts these words are kept apart (class `image`).
+  nor context; where that reader did not agree (*trovandolo*, R8377 L56) the word stays a hole. In the counts these words are kept apart (class `image`).
 
 ## Documents
 British Library, Add MS 20681: "Letters of [Giuseppe Alessandro Furietti] to L. Gualterio, Archbishop of Myra,
@@ -146,8 +149,8 @@ shuffled cipher at best -3.250. Verdict: pass.
 | R8379 | 571 | 511 | 89.5% | 541 | 94.7% | 30 |
 | R8380 | 101 | 88 | 87.1% | 97 | 96.0% | 4 |
 | R8381 | 141 | 128 | 90.8% | 137 | 97.2% | 4 |
-| R8382 | 185 | 161 | 87.0% | 173 | 93.5% | 12 |
-| all | 2,108 | 1,881 | 89.2% | 2,007 | 95.2% | 101 |
+| R8382 | 185 | 161 | 87.0% | 172 | 93.0% | 13 |
+| all | 2,108 | 1,881 | 89.2% | 2,006 | 95.2% | 102 |
 
 Holes are words on a code whose last digit is in the key sheet's fold (*Napoli*, *lettera*, *occasione*), words
 where the clerk left something out (*cond{+o}tta*), whole-word groups that are wrong, and runs that fall out of step.
@@ -168,8 +171,8 @@ count and by a narrow margin; R8376, R8378, R8379 and R8382 do not pass it by th
 - **R8378.** Salas will leave and Fogliani will come. The dispute over Castro and Ronciglione is being settled. Acquaviva
   wants to go to Sicily, to leave Rome with honour. "We shall never do anything good with an inconstant Pope who has no
   system in affairs." The writer cannot understand the recipient's silence on the events of Piazza di Spagna.
-- **R8379.** Spain had promised the Prince of Wales help once he had landed in Scotland; so far there is no news that the
-  French have sent him anything, and in the winter they will seek peace, and unless God intervenes he will be sacrificed. The Queen of
+- **R8379.** Spain had promised the Prince of Wales help once he had landed in Scotland; the writer has
+  no news that the French have sent him help (L62-L63; at L53 "the French have sent 4 ships and" breaks off at the foot of a page), and in the winter they will seek peace, and unless God intervenes he will be sacrificed. The Queen of
   Hungary's request that Mellini be promoted as a preliminary has been refused. Acquaviva is giving up Spain's affairs.
 - **R8380** (Rome, 1 August 1747). Carvajal is master of Spain; the King of Naples must be prudent. Rome thinks only of
   new concordats, the ruin of the Holy See: one with Florence, one coming with Naples (a code in the fold), which would
@@ -198,7 +201,7 @@ Signs that matter to a word are listed at the foot of each reading file. The mai
 - 5265 or 5263 (R8382 L34, Regno) - read: 5265; checked: image, decode, transcription; the blind strip reader read 5.
 - 60 or 86 (R8379 L55, credo) and 88 or 58 (R8379 L44, preliminare) - read: 60, 88; checked: image, decode, transcription; ink showing through the paper, and an open loop.
 - 98 or 95 (R8382 L23, Ma) - read: 98; checked: image, decode, transcription; the paper is broken there, and only the lower part and the raised tip of the figure remain.
-- 62 or 61 (R8375 L45; R8376 L13, L14; R8377 L13; R8380 L08; R8381 six times; R8382 L07, L08) - read: 62 as written in the transcriptions, the word counted under the one-digit rule; checked: image, decode, transcription; some of them could be the clerk's footed 1, in which case there is no slip.
+- 62 or 61 (R8375 L45; R8376 L13, L14; R8377 L13; R8380 L08; R8381 five times; R8382 L07, L08) - read: 62 as written in the transcriptions, the word counted under the one-digit rule; checked: image, decode, transcription; some of them could be the clerk's footed 1, in which case there is no slip.
 - 01 or 02 (R8376 L09) - read: 01 (che); checked: image, decode, transcription; same footed 1 as in 1078 on that line.
 - a lone 9 (R8376 L12; R8379 L03; R8381 L22) - read: as written; checked: image, decode, transcription; the run is out of step there and the words are holes.
 
