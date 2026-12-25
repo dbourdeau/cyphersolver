@@ -2,7 +2,7 @@
 
 ## 1896-09-11
 
-Darling, your letter speaks of Thursday, but we agreed on Friday. So I expect you on Friday at —. Even if you must go home early, and even if I get no telegram. Except tomorrow, Thursday; on Sunday I am there. Heart goes from bad to worse.
+Darling, your letter speaks of Thursday, but we agreed on Friday. So I expect you on Friday at —. Even if you must [put it off] early, and even if I get no telegram. Except tomorrow, Thursday; on Sunday I am there. Heart goes from bad to worse.
 
 ## 1896-09-18
 

@@ -3,7 +3,7 @@ import json, pathlib
 H = pathlib.Path(__file__).resolve().parent.parent
 A = 'abcdefghiklmnopqrstuwxyz'
 def letters(setting, nums):
-    return ''.join(A[(A.index(setting) + (int(n) - 28)//3) % 24] for n in nums.split())
+    return ''.join(A[(A.index(setting) + (int(n) - 28)//3) % 24] if int(n) < 100 else f'<{n}>' for n in nums.split())
 rows = [l.split('\t') for l in (H/'words.tsv').read_text(encoding='utf-8').split('\n')[1:] if l]
 out, c = ['# doc | line | setting | numbers | the rule gives | reading | grade'], {}
 for doc, line, s, nums, reading, grade, note in rows:  # note "-" = none

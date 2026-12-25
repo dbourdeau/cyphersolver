@@ -21,10 +21,11 @@
    "plaintext": {
     "location": [
      "separate folio",
-     "printed edition"
+     "printed edition",
+     "separate collection"
     ],
-    "partial": true,
-    "source": "The second copy on scans 0077R-0080L carries the clerk's interlinear decipherment of its own cipher passages (not the same passages: the two copies were enciphered separately); it was kept out of the work until the reading of 0073R-0076R was frozen and then used as a held-out test. Krämer (1892), pp. 110-111, paraphrases part of the letter from the original."
+    "partial": false,
+    "source": "The second copy on scans 0077R-0080L carries the clerk's interlinear decipherment of its own cipher passages (not the same passages: the two copies were enciphered separately); it was kept out of the work until the reading of 0073R-0076R was frozen and then used as a held-out test. Krämer (1892), pp. 110-111, paraphrases part of the letter from the original. The letter also stands in clear in the register of secret letters received, NA 1.01.02 inv. 11671, scans 0316R-0318L (found on 24 Dec 2026 after the reading, issue #3785)."
    },
    "length": {
     "tokens": 1927,
@@ -63,7 +64,7 @@
     "source": "Krämer (1892) quotes sentences of this letter from the original in the States General archive (pp. 43-44, 136-137, 187); no decipherment of this copy."
    },
    "length": {
-    "tokens": 4713,
+    "tokens": 4716,
     "distinct": 48,
     "unit": "code groups",
     "measured": true,
@@ -93,10 +94,11 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "printed edition"
+     "printed edition",
+     "separate collection"
     ],
-    "partial": true,
-    "source": "Krämer (1892) quotes and paraphrases sentences of this letter from the original (pp. 187-189, 197, 205-206); no decipherment of this copy."
+    "partial": false,
+    "source": "Krämer (1892) quotes and paraphrases sentences of this letter from the original (pp. 187-189, 197, 205-206); no decipherment of this copy. The letter also stands in clear in the register of secret letters received, NA 1.01.02 inv. 11672, scans 0534-0537 (found on 24 Dec 2026 after the reading, issue #3785)."
    },
    "length": {
     "tokens": 1545,
@@ -140,7 +142,7 @@
     "places",
     "common words"
    ],
-   "unread_groups": 9
+   "unread_groups": 4
   },
   "nulls": {
    "present": false
@@ -154,7 +156,7 @@
    "exists": "partial",
    "found": "before attempt",
    "used": false,
-   "where": "F.J.L. Krämer, De Nederlandsch-Spaansche diplomatie vóór den Vrede van Nijmegen (Utrecht 1892), compiled the key (preface) and quotes or paraphrases sentences of all three letters from Paets's originals in the States General archive; he printed neither the key nor a letter in full. The key itself was published by minimumnz on Cyphersolver (7-8 Dec 2026). No full text of the three letters was found in print or online (PRIOR_ART.md)."
+   "where": "F.J.L. Krämer, De Nederlandsch-Spaansche diplomatie vóór den Vrede van Nijmegen (Utrecht 1892), compiled the key (preface) and quotes or paraphrases sentences of all three letters from Paets's originals in the States General archive; he printed neither the key nor a letter in full. The key itself was published by minimumnz on Cyphersolver (7-8 Dec 2026). No full text of the three letters was found in print or online (PRIOR_ART.md). Clear copies of the letters of 21 June 1673 and 5 December 1674 stand in the registers NA 1.01.02 inv. 11671 and 11672; they were found on 24 Dec 2026, after the reading (issue #3785)."
   },
   "inputs": [
    "images",
@@ -176,7 +178,7 @@
    "OpenAI GPT 6.2 Sol, Google Gemini 4 Carbon and Gemini 4 Hydrogen (transcription witnesses)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -212,19 +214,77 @@
    "what": "Second reading inside the same toolchain (Claude Opus 5.5): 11 bands (1,484 numbers by hand count) re-read from the scans with no digit difference after zoom; all 35 slips and 4 lost digits seen on the images; the key notes checked on scans 0095R, 0098R, 0125R, 0133R, 0136L, 0138L, 0138R and 0164L.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 7852 tokens, 116 types, nl-modern order 4: reading -3.136 per letter; random keys -6.256 (z 8.4); key annealed onto shuffled ciphertext best -3.578 (mean -3.616, z 17.9); annealer on the real text -2.751. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-12", "kind": "verification", "what": "Write-up image check: scan 0145 (5 December 1674) fetched at full size from the Nationaal Archief IIIF service (CC0) and the top of the right page cut for the page (lines 1-9 of 0145R). Read by eye against transcription_1674-12-05.txt: the figures of lines 2, 3, 5 and 6 and the codes 165, 404, 158 and 142 agree; the watch-it-decipher passage (docs/reveal/paets1673-1674.json) was built from decryption_1674-12-05.tsv rows 109-120, not from the plaintext. No digit difference found; one band, not a full audit.", "result": "worked"}
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 7852 tokens, 116 types, nl-modern order 4: reading -3.136 per letter; random keys -6.256 (z 8.4); key annealed onto shuffled ciphertext best -3.578 (mean -3.616, z 17.9); annealer on the real text -2.751. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Write-up image check: scan 0145 (5 December 1674) fetched at full size from the Nationaal Archief IIIF service (CC0) and the top of the right page cut for the page (lines 1-9 of 0145R). Read by eye against transcription_1674-12-05.txt: the figures of lines 2, 3, 5 and 6 and the codes 165, 404, 158 and 142 agree; the watch-it-decipher passage (docs/reveal/paets1673-1674.json) was built from decryption_1674-12-05.tsv rows 109-120, not from the plaintext. No digit difference found; one band, not a full audit.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Issue #3785 (Jacob Houtrouw with Claude Opus 5.6): all 28 pages copied again, 8,198 of 8,210 figures the same; two of the letters found in clear in the States General's registers; values of 139, 144, 158, 301 and 405; a line left out at the head of 0084R. The PR review applied the corrections, looked at ten places on the scans and recounted: 1,579 of 1,622 words.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-11", "model": "nl-modern", "file": "validation.tsv", "tokens": 7852, "types": 116, "tokens_per_type": 67.69, "score": -3.136, "nulls": {"random keys": {"n": 200, "mean": -6.256, "sd": 0.373, "max": -5.034, "z": 8.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.616, "sd": 0.027, "max": -3.578, "z": 17.9, "p": 0.1429}}, "power": -2.751, "verdict": "pass", "notes": "claimed per-occurrence score -3.172; polyphony 0.0; 333 unread tokens left out; annealer on the real text from random keys reached -2.751"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "nl-modern",
+   "file": "validation.tsv",
+   "tokens": 7852,
+   "types": 116,
+   "tokens_per_type": 67.69,
+   "score": -3.136,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.256,
+     "sd": 0.373,
+     "max": -5.034,
+     "z": 8.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.616,
+     "sd": 0.027,
+     "max": -3.578,
+     "z": 17.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.751,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -3.172; polyphony 0.0; 333 unread tokens left out; annealer on the real text from random keys reached -2.751"
+  },
   "class": "read",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "minimumnz's published tables and code values, applied unchanged; nine code values added from clerks' glosses in the same folder; nine codes without a gloss stay holes.",
+  "method_basis": "minimumnz's published tables and code values, applied unchanged; nine code values added from clerks' glosses in the same folder and five more from glosses and the registers' clear copies (issue #3785); four codes without a value stay holes.",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
-  "verification": ["contemporary decipherment", "matched control", "historical consistency", "statistical test"],
+  "verification": [
+   "contemporary decipherment",
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
   "provenance": "contributed",
   "credits": [
    {
@@ -232,6 +292,14 @@
     "role": "solution",
     "date": "2026-12-11",
     "note": "Craig Vander Galien directed the AI-assisted transcription, readings and translations of the three letters."
+   },
+   {
+    "who": "houtrouw",
+    "role": "verification",
+    "date": "2026-12-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3785",
+    "published": false,
+    "note": "second copy of all 28 pages, corrections, the values of 139, 144, 158, 301 and 405, and the clear copies in NA 1.01.02 inv. 11671 and 11672 (issue #3785), with Claude Opus 5.6"
    },
    {
     "who": "minimumnz",
@@ -266,17 +334,16 @@
     "cipher_markup": "*",
     "summary": "The Queen Regent works on the Emperor and will remit money to the Netherlands, but Spain will not enter the war alone while France does not attack it directly; the King of England threatens to drop his guarantee of the Treaty of Aachen over Charleroi; Paets has told the court that Spain must show its part in the war per belli societatem; then, in Dutch translation, the Queen's answer of 21 June 1673, with Paets's note in the margin that one statement rests on a misunderstanding.",
     "cipher_words": 408,
-    "holes": 10,
-    "read_share": 0.9755,
+    "holes": 9,
+    "read_share": 0.9779,
     "reading_review": {
-      "grade": "A",
-      "by": "PR review of #1972 (AI agent, for the maintainers); not a person",
-      "date": "2026-12-12",
-      "reader_kind": "model",
-      "independent": true,
-      "note": "Read reading_1673-06-21.md and the translation as Dutch/English sentences: coherent with scattered holes (96-98% of cipher words; holes are marked letters in [ ] and open codes [NNN]). Counts reproduced by replay.py and docs/_replay.py. Spot-checked transcription against NL-HaNA scans 0143R and 0145R (open IIIF); not a full image audit."
+     "grade": "A",
+     "by": "PR review of #3785 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Reads as continuous Dutch with scattered holes; the corrected places fit their sentences. Counts recomputed with replay.py. Ten places of the three letters and the registers were seen on the scans; not a full comparison."
     },
-    "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 398 of 408 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
+    "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 399 of 408 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
    },
    {
     "doc": "1674-01-17",
@@ -290,17 +357,16 @@
     "cipher_markup": "*",
     "summary": "On the ratifications of the treaty of August 1673 and the secret convention on a rupture with England, which the Queen Regent has not approved; the faint answers of the Constable of Castile; two suppositions that make Spain lukewarm; the Spanish preparations (14,000-15,000 men in Catalonia, 2,000 for the Netherlands, two new ships, galleys for the Mediterranean); treaties with Denmark and Brandenburg; subsidies to the Emperor; the ban on French goods.",
     "cipher_words": 920,
-    "holes": 35,
-    "read_share": 0.962,
+    "holes": 32,
+    "read_share": 0.9652,
     "reading_review": {
-      "grade": "A",
-      "by": "PR review of #1972 (AI agent, for the maintainers); not a person",
-      "date": "2026-12-12",
-      "reader_kind": "model",
-      "independent": true,
-      "note": "Read reading_1674-01-17.md and the translation as Dutch/English sentences: coherent with scattered holes (96-98% of cipher words; holes are marked letters in [ ] and open codes [NNN]). Counts reproduced by replay.py and docs/_replay.py. Spot-checked transcription against NL-HaNA scans 0143R and 0145R (open IIIF); not a full image audit."
+     "grade": "A",
+     "by": "PR review of #3785 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Reads as continuous Dutch with scattered holes; the corrected places fit their sentences. Counts recomputed with replay.py. Ten places of the three letters and the registers were seen on the scans; not a full comparison."
     },
-    "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 885 of 920 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
+    "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 888 of 920 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
    },
    {
     "doc": "1674-12-05",
@@ -314,43 +380,42 @@
     "cipher_markup": "*",
     "summary": "The Spanish request for Dutch ships at Cadiz against the rebellion of Messina; the Admiral of Castile, the Duke of Alburquerque and the Duke of Medina Celi named to the three great offices of the King's household, and the spite of the Constable of Castile; the States' wish that the Count of Monterey stay as governor; Don Juan of Austria and the government of the Spanish Netherlands; the Pope's offer of mediation and the place of negotiation; 300,000 pistoles spent in Catalonia.",
     "cipher_words": 294,
-    "holes": 8,
-    "read_share": 0.9728,
+    "holes": 2,
+    "read_share": 0.9932,
     "reading_review": {
-      "grade": "A",
-      "by": "PR review of #1972 (AI agent, for the maintainers); not a person",
-      "date": "2026-12-12",
-      "reader_kind": "model",
-      "independent": true,
-      "note": "Read reading_1674-12-05.md and the translation as Dutch/English sentences: coherent with scattered holes (96-98% of cipher words; holes are marked letters in [ ] and open codes [NNN]). Counts reproduced by replay.py and docs/_replay.py. Spot-checked transcription against NL-HaNA scans 0143R and 0145R (open IIIF); not a full image audit."
+     "grade": "A",
+     "by": "PR review of #3785 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Reads as continuous Dutch with scattered holes; the corrected places fit their sentences. Counts recomputed with replay.py. Ten places of the three letters and the registers were seen on the scans; not a full comparison."
     },
-    "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 286 of 294 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
+    "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 292 of 294 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
    }
   ],
   "key_file": "key.tsv",
-  "notes": "Catalogue 4334, 4335 and 4338 (NL-HaNA 3.01.18 inv. 385). 1673-06-21: 398 of 408 cipher words read; 1674-01-17: 885 of 920 cipher words read; 1674-12-05: 286 of 294 cipher words read; together 1569 of 1622 (0.9673).",
-  "fraction_read": 0.9673,
+  "notes": "Catalogue 4334, 4335 and 4338 (NL-HaNA 3.01.18 inv. 385). 1673-06-21: 399 of 408 cipher words read; 1674-01-17: 888 of 920 cipher words read; 1674-12-05: 292 of 294 cipher words read; together 1579 of 1622 (0.9735).",
+  "fraction_read": 0.9735,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_*.md by the bracket rule, recounted by replay.py: 1569 of 1622 cipher words read, 53 holes (slips and lost digits with supplied letters in [ ], and codes without a known value). Numerals and clear text are not counted.",
+  "fraction_read_source": "reading_*.md by the bracket rule, recounted by replay.py: 1579 of 1622 cipher words read, 43 holes (slips and lost digits with supplied letters in [ ], and codes without a known value). Numerals and clear text are not counted.",
   "codes_open": {
-   "open": 9,
+   "open": 4,
    "total": 36,
-   "tokens_open": 14
+   "tokens_open": 7
   },
   "gaps": [
    {
-    "item": "codes without a gloss: 301 (1673-06-21); 190, 220, 311, 320 x4 (1674-01-17); 139, 144, 158 x3, 405 (1674-12-05)",
+    "item": "codes without a value: 190, 220, 311, 320 x4 (1674-01-17)",
     "blocker": "open-codes",
-    "detail": "no gloss for them in the glossed letters of inv. 385 that were read; Krämer's paraphrases of the same sentences name the persons behind 301, 320, 139 and 158, and print 390 (Tractaet) where this copy has 190; kept as holes because the wording of the value is not attested"
+    "detail": "no gloss found in inv. 385. 190 is 390 (Tractaet) with a wrong first figure; 320 is the Marquis del Fresno and 220 most likely the Dukes of Brunswick-Lüneburg by Krämer's paraphrases, but the wording of the values is not attested; 311 may be the word yeder"
    },
    {
-    "item": "35 slips of the encipherer (9, 25 and 1)",
+    "item": "33 slips of the encipherer (9, 23 and 1)",
     "blocker": "needs-physical-access",
-    "detail": "the digits are clear on the scans and give a non-word; the letter meant is supplied in [ ]. Only another copy can show what was meant: for 21 June 1673 the second copy in this folder does (still holes by the bracket rule); for the other two only Paets's originals to the States General (NA 1.01.02, used by Krämer), not consulted"
+    "detail": "the digits are clear on the scans and give a non-word; the letter meant is supplied in [ ]. The clear copies settle those of 21 June 1673 and 5 December 1674 (still holes by the bracket rule); for 17 January 1674 no clear copy is online, and the original to the Griffier (NA 1.01.02 inv. 12588.104) is not scanned"
    },
    {
-    "item": "4 lost digits (3 in 1674-01-17, 1 in 1674-12-05)",
+    "item": "3 lost digits (2 in 1674-01-17, 1 in 1674-12-05)",
     "blocker": "illegible",
     "detail": "a hole in the paper or an ink blot over one digit, on the only image there is; the letter is supplied in [ ]"
    }

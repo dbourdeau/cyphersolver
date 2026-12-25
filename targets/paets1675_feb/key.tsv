@@ -1,11 +1,10 @@
 # Adriaan Paets (Madrid) to Grand Pensionary Gaspar Fagel, 12 February 1675 cipher key (Nationaal Archief NL-HaNA 3.01.18 inv. 385)
 # Monoalphabetic by section, switched by single-digit indicators:
-#   6 (and 8 at opening) -> Alphabet A (10=a..32=z), used on 0152R top, 0153L from paragraph 2 onward, and 0153R.
+#   6 -> Alphabet A (10=a..32=z), used on 0152R top, 0153L from paragraph 2 onward, and 0153R.
 #   3 -> Alphabet B (32=a, 10=b..31=z), used on 0152R bottom through 0153L line 1.
 # Nomenclator codes 137, 194, 255 attested by contemporary interlinear gloss on inv. 385 scan 0027L.
 alphabet	code	value	kind	status	note
 IND	6	SWITCH_A	indicator	recovered	Switches active table to Alphabet A (10=a..32=z)
-IND	8	SWITCH_A	indicator	recovered	Opening section indicator before Alphabet A on 0152R
 IND	3	SWITCH_B	indicator	recovered	Switches active table to Alphabet B (32=a, 10=b..31=z)
 A	10	a	letter	recovered	Alphabet A
 A	11	b	letter	recovered	Alphabet A
@@ -60,4 +59,7 @@ NOM	209	{den Churfurst van Brandenburg}	nomenclator	glossed	Attested by contempo
 NOM	396	{Oorlogh}	nomenclator	glossed	Attested by contemporary gloss on inv. 385 scans 0019R, 0025R, 0055R, 0056L
 NOM	401	{voors.}	nomenclator	glossed	Attested by contemporary gloss on inv. 385 scans 0044R-0045L
 NOM	292	{den Coninck van Denemarcken}	nomenclator	glossed	Attested by contemporary gloss on inv. 385 scans 0165L, 0166R
+NOM	158	{Ambassadeur vanden Keyser}	nomenclator	glossed	Attested by contemporary glosses on inv. 385 scans 0063R, 0170L (issue #3784)
+NOM	301	{den Coninck van Sweeden}	nomenclator	glossed	Attested by contemporary gloss on inv. 385 scan 0080L; clear copy 1.01.02 inv. 11673 scan 0116R (issue #3784)
+NOM	392	{alliancie}	nomenclator	recovered	No gloss found in inv. 385; value from the clear register copy, 1.01.02 inv. 11673 scan 0116R (issue #3784)
 NOM	366	{Messina}	nomenclator	glossed	Attested by contemporary gloss on inv. 385 scans 0158R, 0160R, 0162L, 0164L, 0166L
