@@ -85,3 +85,7 @@ Note: Both blind transcription passes and all subsequent image adjudications wer
 - [x] other-volumes — checked Memórica México catalogue entries `#11488`–`#11494` and the Cyphersolver repository (`targets/` and open PRs); no prior reading or target exists for `#11489`.
 - [x] printed-editions — searched web literature on the June–July 1908 Palomas PLM uprising (Guerrero, Noriega, Casas Grandes, Creel); historical accounts confirm the events, dates, and actors, and no printed reading of Ballesteros's cipher telegrams was found.
 - [x] key-volumes — no separate key table survives in `exp. XI/481.4/14710`; 60 of 65 table entries are directly attested across the 19 telegrams.
+- [x] known-keys — the tables of Mier y Terán 1879 (`mierteran1879`), of Canales 1878 (catalogue `#11485`) and of the sibling folders of `exp. 14710` do not fit (checked on 24 December 2026 for the edition in `contributor_dudout/`).
+- [x] print — see printed-editions above; the catalogue vetting of 21 December 2026 found no DECODE record and nothing in Tomokiyo or in Lasry's list.
+- [x] key-rebuild — `37 = ñ` settled after the held-out test; the values of 12, 25, 46, 50 and 61 are inferred from the blocks and never occur.
+- [x] retry — every apparent slip looked at again on the scan during the review of `#3084`; `caso`, `bandoleros`, `nuevo`, `ataque` and `traen` were settled, six slips stay.

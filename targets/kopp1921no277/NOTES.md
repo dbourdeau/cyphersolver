@@ -1,6 +1,6 @@
 # kopp1921no277: Viktor Kopp (Boris Stomonyakov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 21 April 1921: SWET Radiogram Nr 277 on Swedish pilot Hultberg's Daimler aero-engine offer at 6,800 Swedish kronor versus Daimler's 68% cheaper direct offer of 6,500 marks (CAW-WBH I.301.8.660/4 pp. 3-4, catalogue 11261)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `48 / 70 = 68.57%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `267 / 298 = 89.6%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `48 / 70 = 68.57%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `267 / 298 = 89.6%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

@@ -1,6 +1,6 @@
 # kopp1921no746: Viktor Kopp (relaying Mikhalsky Nr 125, Part 2) to Georgy Chicherin, Berlin to Moscow, 4 August 1921: SWET Radiogram Nr 746 (continuation of Nr 745) on the Helsingfors Baltic Conference, Finnish conditions, London's directive on Lithuania, and Minister Jan Dabski (NARA M316-044-0503, catalogue 669)
 
-Status: read in part (strict unbracketed cipher-word share `89 / 114 = 78.07%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `460 / 476 = 96.6%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `27`-column SWET Order `027` permutation `[10, 22, 1, 21, 3, 24, 26, 23, 0, 14, 8, 20, 12, 18, 9, 6, 7, 19, 11, 4, 13, 15, 17, 5, 16, 25, 2]`).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict unbracketed cipher-word share `89 / 114 = 78.07%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `460 / 476 = 96.6%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `27`-column SWET Order `027` permutation `[10, 22, 1, 21, 3, 24, 26, 23, 0, 14, 8, 20, 12, 18, 9, 6, 7, 19, 11, 4, 13, 15, 17, 5, 16, 25, 2]`).
 
 ## 1. Archival Witness and Historical Context
 

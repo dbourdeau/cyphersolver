@@ -1,6 +1,6 @@
 # kopp1921no712: Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 29 July 1921: SWET Radiogram Nr 712 on departure with Neumann (Oskar von Niedermayer), German consortium and Schlesinger travel schedule, film crew from Stettin to Petrograd, and stalled Petrograd provisioning talks (CAW-WBH I.301.8.660/1 pp. 128-129, catalogue 11246)
 
-Status: read in part (strict unbracketed cipher-word share `73 / 100 = 73.00%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `415 / 438 = 94.7%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `037` permutation `[21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22]`).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict unbracketed cipher-word share `73 / 100 = 73.00%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `415 / 438 = 94.7%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `037` permutation `[21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22]`).
 
 ## 1. Archival Witness and Historical Context
 

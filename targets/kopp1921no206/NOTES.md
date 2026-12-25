@@ -1,6 +1,6 @@
 # kopp1921no206: Viktor Kopp (relaying Mikhalsky Nr 92 continuation) to Georgy Chicherin, Berlin to Moscow, 9 April 1921: SWET Radiogram Nr 206 on Polish Centrolew strength, Jan Dabski's bid to replace Sapieha, and failed Polish loan talks in Washington (CAW-WBH I.301.8.660/3 pp. 113-114, catalogue 11260)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `33 / 45 = 73.33%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `178 / 193 = 92.2%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `33 / 45 = 73.33%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `178 / 193 = 92.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

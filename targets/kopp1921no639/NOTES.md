@@ -1,6 +1,6 @@
 # kopp1921no639: Viktor Kopp (relaying Zarkh) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 12 July 1921: SWET Radiogram Nr 639 on inability to execute No. 326/4203 due to lack of free cash (CAW-WBH I.301.8.660/3 p. 40, catalogue 9006)
 
-Status: decoded, not read (under 45% of the words exact; strict unbracketed cipher-word share `13 / 29 = 44.83%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `91 / 100 = 91.0%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `039` permutation `[1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]`).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: decoded, not read (under 45% of the words exact; strict unbracketed cipher-word share `13 / 29 = 44.83%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `91 / 100 = 91.0%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `039` permutation `[1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]`).
 
 ## 1. Archival Witness and Historical Context
 

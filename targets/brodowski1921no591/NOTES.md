@@ -1,6 +1,6 @@
 # brodowski1921no591: Stefan Brodowski (relaying Mikhalsky Nr 114) to Georgy Chicherin, Berlin to Moscow, 1 July 1921: SWET Radiogram Nr 591 on Edvard Benes's personal letter to Konstanty Skirmunt and Polish-Czechoslovak rapprochement disputes (CAW-WBH I.301.8.660/3 p. 58, catalogue 9044)
 
-Status: read in part (strict cipher-word share `63 / 106 = 59.43%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `091`; `429 / 488 = 87.9%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `63 / 106 = 59.43%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `091`; `429 / 488 = 87.9%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

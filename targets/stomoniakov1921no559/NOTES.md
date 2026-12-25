@@ -1,6 +1,6 @@
 # stomoniakov1921no559: Boris Stomoniakov (via Berlin Mission) to Andrey Lezhava and Stanislav Mogilevsky, Berlin to Moscow, 23 June 1921: SWET Radiogram Nr 559 on founding the Russo-German Transport Company with HAPAG (Hamburg-America Line) for a bilateral freight monopoly (CAW-WBH I.301.8.660/2 pp. 102-103, catalogue 9155)
 
-Status: decoded, not read (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `32 / 88 = 36.36%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `263 / 319 = 82.4%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: decoded, not read (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `32 / 88 = 36.36%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `263 / 319 = 82.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

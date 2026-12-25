@@ -1,6 +1,6 @@
 # kopp1921no607: Viktor Kopp to Fyodorovsky at NKID Moscow, Berlin to Moscow, 6 July 1921: SWET Radiogram Nr 607 on Vneshtorg payment delays, Izvestia issues 4-5, and book shipments for Gosizdat (CAW-WBH I.301.8.660/2 p. 29, catalogue 8997)
 
-Status: read in part (strict cipher-word share `21 / 44 = 47.73%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `19`-column SWET Order `053a` permutation `[1, 8, 4, 6, 12, 7, 13, 16, 0, 9, 10, 3, 2, 5, 14, 17, 11, 15, 18]`; `171 / 201 = 85.1%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `21 / 44 = 47.73%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `19`-column SWET Order `053a` permutation `[1, 8, 4, 6, 12, 7, 13, 16, 0, 9, 10, 3, 2, 5, 14, 17, 11, 15, 18]`; `171 / 201 = 85.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

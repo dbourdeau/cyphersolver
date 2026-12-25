@@ -1,6 +1,6 @@
 # kopp1921no292: Viktor Kopp (Mikhalsky) to Georgy Chicherin, Berlin to Moscow, 25 April 1921: SWET Radiogram Nr 292 (Mikhalsky Nr 97) on Polish War Minister Sosnkowski's resignation, General Sikorski's planned army reorganization, and Lithuanian instructions for the Brussels Conference (CAW-WBH I.301.8.660/4 pp. 59-60, catalogue 9086)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `51 / 66 = 77.27%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `303 / 314 = 96.5%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `51 / 66 = 77.27%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `303 / 314 = 96.5%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

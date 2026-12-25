@@ -1,6 +1,6 @@
 # kopp1921no175: Lev Karakhan to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 175 (Moscow Nr 2092) from Grigory Zinoviev to Comrade Thomas proposing to withhold Mátyás Rákosi and Gyula Alpári from the Czechoslovak Communist Congress due to tensions with Muna, Hula, and Zápotocký (CAW-WBH I.301.8.660/4 pp. 70-71, catalogue 9088)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `53 / 64 = 82.81%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `216 / 236 = 91.5%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `53 / 64 = 82.81%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `216 / 236 = 91.5%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

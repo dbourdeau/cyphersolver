@@ -1,6 +1,6 @@
 # Berlin mission dispatch nr 408 for Chicherin, 20 May 1921 (SWET, Catalogue #11203)
 
-Status: decoded, not read. The early SWET indicator (`8006122160`) predicts frozen **Order `011`** (`width = 26`, `targets/swet1921/pool.tsv`) and declared payload length **`480` digits** (matching `w 115` in the clear German header). Only sheet 1 survives on `CAW-WBH I.301.8.660/1` PDF p. 82 (`280/480` payload digits = first 14.5 of 26 columns); projecting those 280 digits into the 480-digit Order `011` grid pairs `76` complete Russian Cyrillic dinomes across four adjacent column pairs `(0,1)`, `(14,15)`, `(18,19)`, `(24,25)` and confirms Order `011` independently (`z = +4.868`, `0/5,000`, `p = 0.0002`, ranking #1 of all 44 orders in `pool.tsv`).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: decoded, not read. The early SWET indicator (`8006122160`) predicts frozen **Order `011`** (`width = 26`, `targets/swet1921/pool.tsv`) and declared payload length **`480` digits** (matching `w 115` in the clear German header). Only sheet 1 survives on `CAW-WBH I.301.8.660/1` PDF p. 82 (`280/480` payload digits = first 14.5 of 26 columns); projecting those 280 digits into the 480-digit Order `011` grid pairs `76` complete Russian Cyrillic dinomes across four adjacent column pairs `(0,1)`, `(14,15)`, `(18,19)`, `(24,25)` and confirms Order `011` independently (`z = +4.868`, `0/5,000`, `p = 0.0002`, ranking #1 of all 44 orders in `pool.tsv`).
 
 ## What it is
 

@@ -1,6 +1,6 @@
 # kopp1921no130: Viktor Kopp (relaying Starkov and Boris Stomonyakov) to Andrei Lezhava, Berlin to Moscow, 22 March 1921 (repeat intercepted 10 April 1921): SWET Radiogram Nr 130 on Auergesellschaft notification of Schwartz's Moscow electric-lamp factory concession talks (CAW-WBH I.301.8.660/3 pp. 119-120, catalogue 9066)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `66 / 81 = 81.48%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `356 / 372 = 95.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `66 / 81 = 81.48%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `356 / 372 = 95.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

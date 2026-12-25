@@ -1,6 +1,6 @@
 # kopp1921no637: Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 12 July 1921: SWET Radiogram Nr 637 (Stomonyakov to Lezhava on coke / ARCOS, Nr 636 routed to Berzin, and report of Boris Savinkov's headquarters moving to Kovno) (CAW-WBH I.301.8.660/3 p. 49, catalogue 9023)
 
-Status: read in part (strict unbracketed cipher-word share `58 / 74 = 78.38%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `306 / 323 = 94.7%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `037` permutation `[21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22]`).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict unbracketed cipher-word share `58 / 74 = 78.38%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `306 / 323 = 94.7%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `037` permutation `[21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22]`).
 
 ## 1. Archival Witness and Historical Context
 

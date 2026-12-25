@@ -1,6 +1,6 @@
 # zarkh1921no597: Zarkh (via Viktor Kopp) to Andrey Lezhava, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 597 urgently requesting 80 million German marks for impending industrial and agricultural machinery order payments (CAW-WBH I.301.8.660/2 pp. 36-37, catalogue 9000)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `49 / 104 = 47.12%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `339 / 431 = 78.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `49 / 104 = 47.12%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `339 / 431 = 78.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

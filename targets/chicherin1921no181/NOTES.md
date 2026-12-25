@@ -1,6 +1,6 @@
 # chicherin1921no181: Georgy Chicherin (relaying Grigory Zinoviev, Karl Radek, and Mikhail Kobetsky) to Viktor Kopp for Thomas (Jakob Reich), Moscow to Berlin, 7 May 1921: SWET Radiogram Nr 181 (2158/s) on confirming only Paul Levi's expulsion at the KPD Reichsausschuss, halting the conflict with Clara Zetkin, and referring matters to ECCI and the 3rd Comintern Congress (CAW-WBH I.301.8.660/4 pp. 107-108, catalogue 9096)
 
-Status: read in part (strict unbracketed cipher-word share `25 / 46 = 54.35%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `162 / 177 = 91.5%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `039` permutation `[1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]`).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict unbracketed cipher-word share `25 / 46 = 54.35%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `162 / 177 = 91.5%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `039` permutation `[1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]`).
 
 ## 1. Archival Witness and Historical Context
 

@@ -1,6 +1,6 @@
 # chicherin1921no115: Georgy Chicherin (relaying Lev Karakhan with postscript by Karl Radek) to Pawel Lapinski in Berlin, Moscow to Berlin, 13 April 1921: SWET Radiogram Nr 115 (1223/s) on Karakhan's appointment as Soviet Ambassador to Warsaw (CAW-WBH I.301.8.660/3 pp. 132-133, catalogue 9198)
 
-Status: read (strict unbracketed cipher-word share `60 / 62 = 96.77%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `235 / 237 = 99.2%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `039` permutation `[1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]`).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read (strict unbracketed cipher-word share `60 / 62 = 96.77%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `235 / 237 = 99.2%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `039` permutation `[1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]`).
 
 ## 1. Archival Witness and Historical Context
 

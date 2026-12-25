@@ -1,6 +1,6 @@
 # litvinov1921no182: Georgy Chicherin to Maxim Litvinov, Moscow to Berlin, 7 May 1921: SWET Radiogram Nr 182 (Moscow Nr 2159/s) instructing Stefan Bratman-Brodowski to use the draft treaty with Norway as a model for negotiating a Soviet-Swiss treaty and inquiring whether an additional mandate is needed (CAW-WBH I.301.8.660/4 pp. 106-107, catalogue 9095)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `45 / 55 = 81.82%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `223 / 234 = 95.3%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `45 / 55 = 81.82%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `223 / 234 = 95.3%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

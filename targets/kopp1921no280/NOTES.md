@@ -1,6 +1,6 @@
 # kopp1921no280: Viktor Kopp (Boris Stomonyakov and Mironov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 22 April 1921: SWET Radiogram Nr 280 rebuking Narkomvneshtorg's cipher department for careless encipherment errors and adding Mironov's courier dispatch notice (CAW-WBH I.301.8.660/4 pp. 4-6, catalogue 11262)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `41 / 49 = 83.67%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `247 / 253 = 97.6%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `41 / 49 = 83.67%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `247 / 253 = 97.6%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

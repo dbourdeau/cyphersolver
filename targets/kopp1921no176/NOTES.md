@@ -1,6 +1,6 @@
 # kopp1921no176: Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 176 (Moscow Nr 2098/s) from Mikhail Kobetsky to Comrade Thomas conveying the Comintern Small Bureau's decision to convene the Communist Youth International Congress alongside the Third Comintern Congress (CAW-WBH I.301.8.660/4 pp. 71-72, catalogue 9089)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `40 / 52 = 76.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `220 / 238 = 92.4%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `40 / 52 = 76.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `220 / 238 = 92.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

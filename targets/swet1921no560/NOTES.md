@@ -1,6 +1,6 @@
 # Notes — `swet1921no560` (Cat. #6629)
 
-Status: in progress. Read in part: 60 of 80 words come out whole (75%, counted on 25 Dec 2026 from `decryption.txt` against `reading.md`). Decoded under frozen SWET Order `018` (`targets/swet1921/pool.tsv`) and frozen dinome table (`targets/swet1921/key.tsv`), selected directly by the wire's own early and late indicators (`a=018, b=018, c=814, e=814`).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: in progress. Read in part: 60 of 80 words come out whole (75%, counted on 25 Dec 2026 from `decryption.txt` against `reading.md`). Decoded under frozen SWET Order `018` (`targets/swet1921/pool.tsv`) and frozen dinome table (`targets/swet1921/key.tsv`), selected directly by the wire's own early and late indicators (`a=018, b=018, c=814, e=814`).
 
 ## Mechanism & Verification
 - **Source**: CAW-WBH, NDWP Division II, `I.301.8.660`, part 5, PDF p. 71 (WBH f. 630, middle typed dispatch), Soviet radiogram no. 560 of 23 June 1921, Lutovinov (Berlin) to Chicherin (Moscow).

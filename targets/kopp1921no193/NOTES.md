@@ -1,6 +1,6 @@
 # kopp1921no193: Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 7 April 1921: SWET Radiogram Nr 193 on Bekir Sami Bey's London Conference diplomacy, British guarantees to Ankara, Armenia, the Baghdad Railway, French efforts to detach Turkey from Soviet Russia, the Greek offensive, Berzin, and Fedorovsky (CAW-WBH I.301.8.660/3 pp. 101-102, catalogue 9062)
 
-Status: read in part (strict unbracketed cipher-word share `86 / 107 = 80.37%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `436 / 458 = 95.2%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `039` permutation `[1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]`).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict unbracketed cipher-word share `86 / 107 = 80.37%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `436 / 458 = 95.2%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `30`-column SWET Order `039` permutation `[1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]`).
 
 ## 1. Archival Witness and Historical Context
 

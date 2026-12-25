@@ -1,6 +1,6 @@
 # brodowski1921no569: Stefan Brodowski (and Boris Stomonyakov) to Andrei Lezhava and Vyacheslav Molotov, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 569 on Reval trade shipments and inability to leave Berlin upon Lutovinov's departure (CAW-WBH I.301.8.660/3 pp. 88-89, catalogue 9059)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `50 / 63 = 79.37%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `236 / 251 = 94.0%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `50 / 63 = 79.37%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `236 / 251 = 94.0%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

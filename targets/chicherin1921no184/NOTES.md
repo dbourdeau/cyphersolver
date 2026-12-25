@@ -1,6 +1,6 @@
 # chicherin1921no184: Georgy Chicherin to Yuri Lutovinov for Fedorovsky, Moscow to Berlin, 9 May 1921: SWET Radiogram Nr 184 (Narkomtrud Nr 606) ordering liquidation of the technical-immigration commission and temporary suspension of immigration (CAW-WBH I.301.8.660/4 p. 99, catalogue 9103)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `36 / 39 = 92.31%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `174 / 178 = 97.8%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `36 / 39 = 92.31%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `174 / 178 = 97.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

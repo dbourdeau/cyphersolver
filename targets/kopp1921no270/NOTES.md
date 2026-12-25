@@ -1,6 +1,6 @@
 # kopp1921no270: Viktor Kopp (for Fedorovsky) to Georgy Chicherin and Narkomtrud Alexander Shliapnikov/Schmidt, Berlin to Moscow, 19 April 1921: SWET Radiogram Nr 270 on a Reichsauswanderungsamt mission by Langer and 20 named German specialists (63 persons) departing for Russia (CAW-WBH I.301.8.660/4 pp. 17-19, catalogue 9071)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `51 / 74 = 68.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `336 / 380 = 88.4%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `51 / 74 = 68.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `336 / 380 = 88.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

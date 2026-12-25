@@ -1,6 +1,6 @@
 # lutovinov1921no349: Yuri Lutovinov to Georgy Chicherin, Berlin to Moscow, 10 May 1921: SWET Radiogram Nr 349 continuing Nr 348 on the Polish Government's staged Upper Silesian uprising, plan to proclaim a Polish-Silesian Republic east of the Oder with French and PPS (Biniszkiewicz) support, and Ambassador Wróblewski's London report (CAW-WBH I.301.8.660/4 pp. 118-120, catalogue 9100)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `62 / 87 = 71.26%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `377 / 404 = 93.3%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `62 / 87 = 71.26%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `377 / 404 = 93.3%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

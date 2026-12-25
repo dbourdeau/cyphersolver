@@ -1,6 +1,6 @@
 # brodowski1921no583: Stefan Brodowski to Georgy Chicherin, Berlin to Moscow, 29 June 1921: SWET Radiogram Nr 583 (continuation of Nr 582) on Polish Foreign Minister Konstanty Skirmunt, unity with Jan Dabski, resignation of Vice-Minister Dabrowski, Stanislaw Grabski's campaign, and strained Franco-Polish relations (CAW-WBH I.301.8.660/3 pp. 69-71 & 44-45, catalogue 9049)
 
-Status: decoded, not read (under 45% of the words exact; strict unbracketed cipher-word share `40 / 95 = 42.11%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `371 / 402 = 92.3%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `27`-column SWET Order `027` permutation `[10, 22, 1, 21, 3, 24, 26, 23, 0, 14, 8, 20, 12, 18, 9, 6, 7, 19, 11, 4, 13, 15, 17, 5, 16, 25, 2]`).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: decoded, not read (under 45% of the words exact; strict unbracketed cipher-word share `40 / 95 = 42.11%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `371 / 402 = 92.3%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `27`-column SWET Order `027` permutation `[10, 22, 1, 21, 3, 24, 26, 23, 0, 14, 8, 20, 12, 18, 9, 6, 7, 19, 11, 4, 13, 15, 17, 5, 16, 25, 2]`).
 
 ## 1. Archival Witness and Historical Context
 

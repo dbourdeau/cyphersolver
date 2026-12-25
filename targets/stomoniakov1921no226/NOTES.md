@@ -1,6 +1,6 @@
 # stomoniakov1921no226: Boris Stomoniakov (via Viktor Kopp) to Andrey Lezhava, Berlin to Moscow, 13 April 1921: SWET Radiogram Nr 226 on the German paper-market crisis and preventing competing Soviet trade missions from inflating prices (CAW-WBH I.301.8.660/3 pp. 128-129, catalogue 9199)
 
-Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `64 / 77 = 83.12%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `359 / 374 = 96.0%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `64 / 77 = 83.12%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `359 / 374 = 96.0%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
