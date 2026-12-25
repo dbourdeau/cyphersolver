@@ -3351,6 +3351,11 @@ PAGES = [
          blurb='Three letters from El Paso in the F&eacute;lix D&iacute;az papers hide a name by exchanging letters in pairs: General Caraveo, the man in Chihuahua whom the Felicistas wanted to bring to Ju&aacute;rez before 1 August 1926. The pairs come from names the clear text makes likely; six of the seven cipher words come out letter for letter.',
          quote='&ldquo;Caraveo, aunque quiera moverse de Chihuahua, no podr&aacute; m&aacute;s tarde hacerlo&rdquo;',
          rights='Images linked, not reproduced: CEHM-Carso, Fundaci&oacute;n Carlos Slim (Fondo DCXXI, F&eacute;lix D&iacute;az); transcription, key and texts by cyphersolver with Claude Opus 5.5 agents'),
+    dict(slug='uriburu1925', footer_date='December 2026', label='Uriburu letters 1925', year='January&ndash;December 1925', y=1925.5, place='Los Angeles &rarr; New Orleans', st='partial', stt='key from adjacent plaintext, partial',
+         title='J. Ziegner Uriburu&rsquo;s letters from Los Angeles, 1925',
+         blurb='Eleven letters from a lawyer in Los Angeles to F&eacute;lix D&iacute;az hide the names of senators, ambassadors and generals by exchanging letters in pairs, and name countries after cars (Overland for Mexico, Cadillac for the US government). Pencil glosses give the key; 42 of 50 cipher words come out letter for letter, the rest being the writer&rsquo;s slips.',
+         quote='&ldquo;el a&ntilde;o pr&oacute;ximo, a principios, quedar&aacute; todo listo y que Calles quedar&aacute; completamente eliminado&rdquo;',
+         rights='Images linked, not reproduced: CEHM-Carso, Fundaci&oacute;n Carlos Slim (Fondo DCXXI, F&eacute;lix D&iacute;az); transcription, key and texts by cyphersolver with Claude Opus 5.5 agents'),
     dict(slug='servin1923', footer_date='December 2026', label='The Clave E letters 1917&ndash;26', year='1917&ndash;1926', y=1926.75, place='Mexico &rarr; F&eacute;lix D&iacute;az and Guillermo Rosas', st='partial', stt='key from adjacent plaintext, partial',
          title='The Clave E letters in the F&eacute;lix D&iacute;az papers, 1917 to 1926',
          blurb='Thirteen letters in one table of two-figure numbers, called &ldquo;Clave E&rdquo; on one sheet: a letter for Pearson, rifles for Campeche, a ship with arms under the Dutch flag, and anger at the Bucareli agreements. The key was rebuilt from another letter that has its own text typed in clear below the numbers. 465 of 491 cipher words are clean in eleven letters, and two more are only decoded; six of the letters were wholly or mostly deciphered at the time. Contributed by Brice Dudout.',
@@ -7296,6 +7301,7 @@ IMAGES['leon1922'] = None
 IMAGES['servin1923'] = None
 IMAGES['hacienda1928'] = None
 IMAGES['mendez1926'] = None
+IMAGES['uriburu1925'] = None
 IMAGES['perez1923'] = None
 IMAGES['mariscal1922'] = None
 IMAGES['duhart1926'] = None
