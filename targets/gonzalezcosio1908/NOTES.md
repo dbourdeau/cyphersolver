@@ -55,7 +55,7 @@ Transcription by Anthropic Claude from the PDF at 170 dpi; every misfit was look
 
 ## Statistical validation
 
-`docs/_validate.py` (22 Dec 2026), on `validation.tsv` (846 numbers with a letter value, 55 different numbers; the key's own output, corrections not used; written by `mk_validation.py`), model es-modern: **pass**. The key scores -2.243 per letter; 200 random keys of the same kind average -6.724 (z = 9.7); keys fitted to shuffled text reach -3.411 at best. The test was run after the reading and is not a held-out test. It supports the key, not the open code numbers or the corrected words.
+`docs/_validate.py` (rerun 25 Dec 2026), on `validation.tsv` (847 numbers with a letter value, 55 different numbers; the key's own output, corrections not used; written by `mk_validation.py`), model es-modern: **pass**. The key scores -2.242 per letter; 200 random keys of the same kind average -6.724 (z = 9.7); keys fitted to shuffled text reach -3.416 at best. The test was run after the reading and is not a held-out test. It supports the key, not the open code numbers or the corrected words.
 
 ## Transcription doubts
 

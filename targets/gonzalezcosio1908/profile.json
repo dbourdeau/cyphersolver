@@ -443,9 +443,10 @@
    "what": "The pencil decipherment of jl10 (PDF 83, 85), read after the key was fixed: all 47 numbers agree, and it gives Regimiento for 79.",
    "result": "worked"
   },
-  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 846 tokens, 55 types, es-modern order 4: reading -2.243 per letter; random keys -6.724 (z 9.7); key annealed onto shuffled ciphertext best -3.411 (mean -3.544, z 17.9); annealer on the real text -3.205. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 846 tokens, 55 types, es-modern order 4: reading -2.243 per letter; random keys -6.724 (z 9.7); key annealed onto shuffled ciphertext best -3.411 (mean -3.544, z 17.9); annealer on the real text -3.205. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation rerun after the corrections of PR #3649 (docs/_validate.py): 847 tokens, reading -2.242 per letter; random keys -6.724 (z 9.7); shuffled refit best -3.416 (z 13.2). Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 846, "types": 55, "tokens_per_type": 15.38, "score": -2.243, "nulls": {"random keys": {"n": 200, "mean": -6.724, "sd": 0.462, "max": -5.5, "z": 9.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.544, "sd": 0.073, "max": -3.411, "z": 17.9, "p": 0.1429}}, "power": -3.205, "verdict": "pass", "notes": "claimed per-occurrence score -2.243; polyphony 0.0; 153 unread tokens left out; annealer on the real text from random keys reached -3.205"}, 
+ "outcome": {"validation": {"date": "2026-12-25", "model": "es-modern", "file": "validation.tsv", "tokens": 847, "types": 55, "tokens_per_type": 15.4, "score": -2.242, "nulls": {"random keys": {"n": 200, "mean": -6.724, "sd": 0.461, "max": -5.498, "z": 9.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.552, "sd": 0.099, "max": -3.416, "z": 13.2, "p": 0.1429}}, "power": -3.248, "verdict": "pass", "notes": "claimed per-occurrence score -2.242; polyphony 0.0; 153 unread tokens left out; annealer on the real text from random keys reached -3.248"}, 
   "method": "key recovered from ciphertext-only",
   "class": "read in part",
   "key": "recovered",
