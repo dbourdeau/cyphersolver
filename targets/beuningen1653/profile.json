@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "beuningen1653",
- "title": "Coenraad van Beuningen to Johan de Witt, Uppsala, 2 December 1653 (Nationaal Archief 3.01.17, inv. 2011, image 0058): a homophonic number cipher with word codes, partial key from the interlinear readings of sibling letters; read in part",
+ "title": "Coenraad van Beuningen to Johan de Witt, Uppsala, 2 December 1653 (Nationaal Archief 3.01.17, inv. 2011, image 0058): a homophonic number cipher with word codes, partial key from the interlinear readings of sibling letters; read in part; also a passage of the 10 May 1653 letter (inv. 2010), partly printed in 1725",
  "documents": [
   {
    "id": "2dec1653",
@@ -29,6 +29,34 @@
     "source": "Nationaal Archief digital images 0058, 0041 and 0063, read by the contributor",
     "image_quality": "unknown",
     "notes": "The contributor's groups, taken from the issue (#1206) text. 30 groups on image 0058 counted by decode.py. Images not seen in the maintainer review (the archive host is blocked); issue #1907 (ajbeling, AI agents, 11 Dec 2026) read the three passages on the full-size scans, no person checked the images. The contributor used the image crop alone for a second reading of the 2 December groups (second group of line 1 = 34, first group of line 3 = 39). The 16 Dec manuscript has a final group read 32 with 82 possible; its second group is 54 (issue #1907)."
+   }
+  },
+  {
+   "id": "10may1653",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), Archief Johan de Witt 3.01.17, inv. 2010, view 33 (10 May 1653, Stockholm)",
+   "year": 1653,
+   "country": "Netherlands",
+   "language": "Dutch",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Brieven ... Johan de Witt ... deel 5 (1725), p. 141: prints 30 of the 71 groups' plaintext in clear, omits 26 and has other words for 15 (OCR text; page image not seen).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 71,
+    "unit": "mixed",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "2000 px view of inv. 2010, view 33",
+    "image_quality": "unknown",
+    "notes": "Two AI transcriptions made without the key or the edition; 71 groups in both; two figures settled on an enlargement; one figure under a blot. No person checked the image."
    }
   }
  ],
@@ -71,7 +99,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Interlinear readings of other letters of the same series (inv. 2010 and 2011) supply most of the key values; none for the 2 Dec 1653 passage, which the 1725 edition prints as dots",
+   "where": "Interlinear readings of other letters of the same series (inv. 2010 and 2011) supply most of the key values; none for the 2 Dec 1653 passage, which the 1725 edition prints as dots; for the 10 May 1653 letter the 1725 edition (p. 141) prints part of the passage",
    "found": "before attempt",
    "used": true
   },
@@ -89,7 +117,7 @@
    "unknown"
   ],
   "first_date": "2026-12-03",
-  "last_date": "2026-12-05"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -138,7 +166,18 @@
    "result": "partial",
    "date": "2026-12-05"
   },
-  {"date": "2026-12-11", "kind": "verification", "what": "Issue #1907 (ajbeling, AI agents): the three passages compared with the full-size scans; all 30 groups of image 0058 and the 18 Oct line agree; the 16 Dec second group is 54, not 59 (transcription.txt, decode_output.txt qvalijck, NOTES and key.tsv updated); 32 vs 82 left open; counts unchanged (5 of 7 = 71.4%, the comparison passages are not counted).", "result": "worked"}
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Issue #1907 (ajbeling, AI agents): the three passages compared with the full-size scans; all 30 groups of image 0058 and the 18 Oct line agree; the 16 Dec second group is 54, not 59 (transcription.txt, decode_output.txt qvalijck, NOTES and key.tsv updated); 32 vs 82 left open; counts unchanged (5 of 7 = 71.4%, the comparison passages are not counted).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "10 May 1653 letter (inv. 2010, view 33): two blind AI transcriptions, then key.tsv applied unchanged and the result compared with the 1725 edition, p. 141.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -180,7 +219,21 @@
     "date": "1653",
     "source": "Nationaal Archief 3.01.17, inv. 2010 and 2011 (as reported in issue #1206)"
    },
-   {"who": "ajbeling", "role": "verification", "note": "AI agents compared the passage with the images; no person checked the images. Covers the three cipher lines of 2 Dec 1653 (image 0058) and the 18 Oct and 16 Dec comparison passages (0041, 0063): figures transcribed from the full-size Nationaal Archief scans before opening the repository; the 16 Dec line read by a second AI agent blind; settled the second group on 16 Dec as 54, not 59.", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1907"}
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "AI agents compared the passage with the images; no person checked the images. Covers the three cipher lines of 2 Dec 1653 (image 0058) and the 18 Oct and 16 Dec comparison passages (0041, 0063): figures transcribed from the full-size Nationaal Archief scans before opening the repository; the 16 Dec line read by a second AI agent blind; settled the second group on 16 Dec as 54, not 59.",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1907"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "10 May 1653 letter: cipher groups, application of the unchanged table and comparison with the 1725 edition (with Claude agents)",
+    "date": "2026-12-25",
+    "source": "this pull request",
+    "covers": "10may1653"
+   }
   ],
   "validation": {
    "date": "2026-12-05",
@@ -202,6 +255,11 @@
     "item": "The rest of the 2 Dec letter and of inv. 2011: any further cipher beyond the three lines (the print has four runs of dots) was not transcribed",
     "blocker": "no-key-material",
     "detail": "Not seen here; the contributor claims only the passages listed."
+   },
+   {
+    "item": "10 May 1653: blotted fourth group, value of 60, 33 against 31 in onbreeckt",
+    "blocker": "illegible",
+    "detail": "Three words read as probable; see NOTES."
    }
   ],
   "key_file": "key.tsv",
@@ -224,6 +282,18 @@
     },
     "read_share": 0.714,
     "summary": "Three lines of cipher on image 0058: an alliance with Poland, that kingdom, an overture that would be taken badly by Sweden; plus short comparison phrases of 18 Oct and 16 Dec 1653."
+   },
+   {
+    "doc": "10may1653",
+    "label": "Van Beuningen to De Witt, Stockholm, 10 May 1653 (inv. 2010, view 33)",
+    "transcription": "transcription.txt",
+    "decryption": "decode_output.txt",
+    "reading": "NOTES.md",
+    "translation": "NOTES.md",
+    "state": "read in part",
+    "language": "nl",
+    "summary": "A clause missing from the 1725 print (for which the will and the means are lacking) and 'shortage of money' where the print has 'affairs of Denmark'.",
+    "read_share": 0.6
    }
   ],
   "notes": "Contributed by Chen-Yu Chu (issue #1206). The groups, the key tiers and the readings are the contributor's; the review rebuilt the decode only."
