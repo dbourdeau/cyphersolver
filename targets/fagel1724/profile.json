@@ -150,7 +150,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "An undated slip in clear, shortened, probably of the time, is kept with letter A (inv. 3796 scan 30). Nothing was found for letter B or text C.",
+   "where": "An undated slip in clear, shortened, is kept with letter A (inv. 3796 scan 30). Nothing was found for letter B or text C.",
    "found": "before attempt",
    "used": false
   },
@@ -216,7 +216,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Andrew Beling, with AI agents: the table from text C, hashed, applied to the spelled words of letters A and B (Dutch): bada heeft aen my, paquet met de, chion, saurin, koortse. Dutch trigram score -3.44, best of 2,000 shuffled tables -4.94, best of 20 moved tables -5.26.",
+   "what": "Andrew Beling, with AI agents: the table from text C applied to the spelled words of letters A and B (Dutch): bada heeft aen my, paquet met de, chion, saurin, koortse. Dutch trigram score -3.44, best of 2,000 shuffled tables -4.94, best of 20 moved tables -5.26.",
    "result": "worked"
   },
   {
@@ -239,7 +239,7 @@
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The letter table, which carries the whole of text C, was solved from text C alone. The words of letters A and B come from the period code book made for Hop, found in the same archive.",
+  "method_basis": "The letter table, which carries the whole of text C, was solved from text C alone, without clear text or key sheet. The kind of system (24 switch numbers with shifts rising by one) was known from keppel1728. The words of letters A and B come from the period code book made for Hop, found in the same archive.",
   "parts": [
    {
     "label": "Text C, Saurin's opinion",
@@ -277,12 +277,12 @@
    "independent verification"
   ],
   "provenance": "contributed",
-  "key_evidence": "The letter table made from text C (French) reads the spelled words of letters A and B (Dutch), which were not used for it; the period code book gives the words of the clear slip, or a fuller form, in 25 of 25 places. The hashes are local only.",
+  "key_evidence": "The letter table made from text C (French) reads the spelled words of letters A and B (Dutch), which were not used for it; the period code book gives the words of the clear slip, or a fuller form, in 25 of 25 places. A second agent with its own solver got the same table from text C in 143 of 144 numbers.",
   "credits": [
    {
     "who": "contemporary",
     "role": "prior solution",
-    "note": "unknown hand, probably of the time: letter A in clear, shortened, on the undated slip of scan 30"
+    "note": "unknown hand, date unknown: letter A in clear, shortened, on the undated slip of scan 30"
    },
    {
     "who": "ajbeling",
@@ -293,9 +293,9 @@
   ],
   "gaps": [
    {
-    "item": "19 words of text C with a wrong, missing or impossible number (list in NOTES.md)",
+    "item": "19 words of text C with a wrong or missing number or, once, a missing point (list in NOTES.md)",
     "blocker": "no-key-material",
-    "detail": "Slips of the writer; the figures are clear on the image. The period letter table, or another copy of Saurin's opinion, would settle them. The table was not found in the code book (inv. 1213, 48 of 57 scans seen)."
+    "detail": "Slips of the writer; the figures are clear on the image. The period letter table, or another copy of Saurin's opinion, would settle them. The table was not found in the code book (inv. 1213, 48 of 57 scans seen). Hop's copybook, 1.10.97 inv. 65, is not online."
    },
    {
     "item": "nevensgaende in letter B: number 30 gives m for n",

@@ -19,11 +19,15 @@ is signed outside the cipher. That Fagel wrote A and B rests on the folder (Fage
 order they set a shift of 0, 1, 2 ... 23. The other 144 stand for letters: they fall into six blocks of 24, and each block holds every letter of the 24-letter alphabet (i = j, u = v) once. Plain letter = base letter
 of the number + shift of the last switch number. Three switch numbers (23, 47, 167) are not met; their shift is the one missing in the row.
 
-That a number in the text can change the letter table was known from `goslinga1730`, a code of the same office. This table was not found, in the code book below or elsewhere. It was solved by simulated
+**What was known beforehand** is the kind of system. In `keppel1728`, a code of the same office worked out from letters with clear text, 24 switch numbers each set their own shift, rising by one. That gave the rule, not one letter value of this table.
+The switch numbers can be found in the text itself: they stand in runs of neighbouring numbers, each is met once or twice at most, first after a wide gap or at the head of a paragraph. This table was not found, in the code book below or elsewhere. It was solved by simulated
 annealing on text C with a French letter model: three runs from different starts gave the same table (-8.56 a letter in the model's units); with the shifts running the other way the best is -12.75,
 with the numbers of the text shuffled -13.18. No clear text or key sheet was used.
 
-*Check on text it was not made from.* The table was hashed, then applied to the spelled words of letters A and B, in another language. It gives *bada heeft aen my*, *paquet met de*, *chion* three times,
+*Second solver.* An agent that had not built the table wrote its own program and gave it text C, the switch numbers and the rule of rising shifts, but not the six blocks. Five random starts gave one table, the same as this one in 143 of 144 numbers
+(157, met once, rests on the block rule); each block of 24 then holds the whole alphabet by itself. Shuffled numbers or shifts give nothing. With the shifts also unknown that program failed, so the rule taken from `keppel1728` was needed.
+
+*Check on text it was not made from.* The table made from text C was applied to the spelled words of letters A and B, in another language. It gives *bada heeft aen my*, *paquet met de*, *chion* three times,
 *saurin* twice, *en sal die*, *op syn*, *daer op te*, *koortse*. Scored with Dutch three-letter counts it gets -3.44; the best of 2,000 shuffled tables -4.94; the best of the table moved by 1 to 10 numbers
 either way -5.26.
 
@@ -39,11 +43,11 @@ of the other. By exact word a second agent got 2, 2, 7, 25, 9, 7, 5.) The code b
 does not fit: it has *als nog* at 328 and *alsoo* at 331, where this one has *aen* and *aen den*.
 
 **Who received them.** The archive's index gives inv. 3796 to François van der Meer in Madrid and inv. 3797 to Hop. The two are changed round: the code is the one made for Hop in Paris, letter A was marked received after five days, and the clear letters in
-the folder are about the ambassador's chapel in Paris.
+the folder are about the ambassador's chapel in Paris; the one of August 1724 (scan 28) speaks of "de Heer Van der Meer" in the third person.
 
 ## The clear slip with letter A
 
-Scan 30 shows a slip kept with letter A: the same news in clear, shortened, in a quick hand (`A_clear_slip.txt`). So someone read letter A before us, probably at the time and in Hop's house. The slip is not dated; it is on
+Scan 30 shows a slip kept with letter A: the same news in clear, shortened, in a quick hand (`A_clear_slip.txt`). So someone read letter A before us; who, where and when is not known. The slip is not dated; it is on
 other paper and spells *aan* and *daar* where the letter has *aen* and *daer*. It was used here to check the code book, not to
 make the key. No clear text of letter B or text C was found.
 
@@ -51,13 +55,14 @@ make the key. No clear text of letter B or text C was found.
 
 Every figure below was read by two AI readers from the image. The second reader then looked at them again, enlarged: 15 of the places in text C without knowing the text, the other four
 and the one in letter B with the text known. All are as written. Only the last figure of 140 in
-*d'erudition* is less sure (0; an 8 is unlikely). So they are slips of the writer with a table; most give a letter next to the right one.
+*d'erudition* is less sure (0; an 8 is unlikely). So they are slips of the writer with a table: in 14 of the 18 words with one wrong number, the number gives the letter next to the right one in the alphabet. *Beaucoup* is a missing point: 18.3 gives the word. It still counts as not read here, because the page has 183;
+with it text C would have 255 of 273.
 
 | text | word | number | gives | needs | a number one figure away that gives it |
 |---|---|---|---|---|---|
 | B 30 | *nevensgaende* | 30 | m | n | 37 |
 | C 20 | *grande* | 34 | z | a | 54 |
-| C 22 | *beaucoup* | 183 | outside the letters | u, p | one number is also missing |
+| C 22 | *beaucoup* | 183 | outside the letters | u, p | 18 and 3 with the point left out give *up* |
 | C 23 | *d'erudition* | 140 | k | e | 148 |
 | C 35 | *les* | 68 | i | e | |
 | C 46 | *chrestiens* | 114 | r | s | 117, 164 |
@@ -100,12 +105,13 @@ Letter B has a correction by the writer: 10 91 (*de*) is added above line 3 with
   old persecutions beside the new. Its author had told Saurin, in a letter on other subjects, of the wish to write on this one. In 1725 a two-volume
   *Lettres à un protestant françois, touchant la déclaration du roi concernant la religion, donnée à Versailles le 14 mai 1724* came out without the author's name; catalogues give it to Marc Guitton. **That this is the manuscript is an inference**: the book was not seen. If it is right, text C shows the head of the
   States General's secretariat and the ambassador in Paris passing the book of their own chaplain to Saurin for an opinion, in cipher, before it was printed.
-- Saurin published his own *L'état du christianisme en France* in 1725. In text C they write that the renewal of the edicts against leaving France had always been on their mind, and had sometimes made
-  the pen fall from their hand.
+- Saurin published his own *L'état du christianisme en France* in 1725. In text C they write that the scruple about the renewal of the edicts against leaving France had always gone round in their mind, and had sometimes made
+  the pens fall from their hands.
+- L. A. van Langeraad, *De Nederlandsche ambassade-kapel te Parijs* (1893), prints Hop's papers of spring 1724 on the chapel, gives Guitton as its minister from 1720 to 1727 and names them as author of the *Lettres* of 1725. It was searched by word, not read through; it has nothing on this opinion.
 
 ## Who read it before
 
-Someone, probably at the time, wrote the content of letter A in clear (the slip). Hop must have read the other two; no trace of that was found. No printed edition or later reading was found: searched were this repository, its catalogue, the machine-read pages of the States
+Someone, at an unknown date, wrote the content of letter A in clear (the slip). Hop must have read the other two; no trace of that was found. No printed edition or later reading was found: searched were this repository, its catalogue, the machine-read pages of the States
 General's archive (1.01.02) for the names, and the web. The literature on Saurin and on the Dutch embassy chapel was not read through.
 
 ## More letters in the same code
@@ -117,7 +123,8 @@ inv. 3796 were looked at: no other cipher. The folders of letters to Hop of 1721
 
 - **Nineteen words of text C** (table above). The figures are clear, so a better image will not help. What would settle them: the letter table sent to Hop, which was not found in inv. 1213 (48 of its 57 scans seen; the others lie inside the word list), or another copy of Saurin's opinion. Neither was found.
 - ***nevensgaende* in letter B** (30 for a number that gives n): the same.
-- **Bada**, and whether the manuscript is Guitton's book: open. A copy of the 1725 *Lettres* would allow a check against Saurin's remarks.
+- **Bada**, and whether the manuscript is Guitton's book: open. A copy of the 1725 *Lettres* would allow a check against Saurin's remarks. Hop's own copybook of letters to the States General and the griffier, 1722-1725 (Nationaal Archief 1.10.97, Hop family, inv. 65), and the
+  enclosures of the embassy report (inv. 57-63) may say who wrote the memorandum. No scans of inv. 60, 61 or 65 were found online.
 
 ## Files
 
