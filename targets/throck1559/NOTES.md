@@ -29,7 +29,7 @@ Tomokiyo only says the key deciphers it).
   majesty> [will] be desirous to be further informed thereof ... convenient to put in writing the [whole?]
   discourse of ...". Lines 6-15 were sign transcriptions only, line 16 not transcribed.
 - The starred insertion in the main text is on line 13, after "z ⊥ k v 5 1 H x 3". The left-margin `*` note
-  keys to it; the note itself is written in the margin word code (throck1559margin).
+  keys to it; the note itself is written in the shorthand of the margin (throck1559margin).
 
 **Main letter (Cipher 1), read.** Re-cut at the measured line centres (y = 812, 910, …, 2220), the whole block
 decrypts with Tomokiyo's key after these corrections: x and υ = i; y = f/h; z = m; ρ = d/t; ∫t = w; Q = *be*;
@@ -140,7 +140,7 @@ class is for review. Not examined: the other ten look-alikes, and signs outside 
 
 - 10 July letter, 10 of 496 letters of lines 5-15 still rest on look-alike choices (2.02%, contributor's measure after the 22 Dec label corrections; 6.05% before) - blocker: not-attempted; they are 7:g (2), 7:p, 1:p, x:y (3), ⊥:c, μ:b (l. 7) and x:d (l. 6): compare with the sibling letters R2986/R2987 (9 July) and R2990 (13 July) against Forbes I pp. 157-160, or with the R.O. original and its contemporary decipherment (TNA, State Papers Foreign; CSP For. Eliz. i no. 969, reported in #1766), not online
 - 10 July letter, code signs 1̲ k̲ (l. 6), ť (l. 5), r̲ (l. 8), v̲ (l. 14), ℓ̄ (l. 15) and the groups `i б υ` (l. 4), `L T 8` (l. 2) - blocker: no-key-material; not in Tomokiyo's key list (r̲ is *then* there and does not fit), one context each; #1766 proposes from the calendared abstract ť = not, 1̲ k̲ = such things, V = can and T = by with 8 a null in l. 2 (sense, not values); the R.O. decipherment would fix them
-- 10 July letter, the starred note keyed to line 13 - blocker: no-key-material; it is in the margin word code (throck1559margin, a different system, no key)
+- 10 July letter, the starred note keyed to line 13 - blocker: open-codes; it is in the consonant shorthand of the margin (throck1559margin, a different system, decoded in part)
 - closed 23 Oct 2026 (b36): lines 6-15 decoded, not read (holes every few words) - re-transcribed and decoded with the key's code list, now a partial reading in sentences; the "illegible" spans were crop overlaps, re-cut at measured line centres; five of the twelve old open codes are in the key (б̄ have, r̄ had, g̲ so, ξ your Majesty, ḟ upon), q̄ and ō read from sense
 
 ## Escalation
