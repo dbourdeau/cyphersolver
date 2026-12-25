@@ -1,6 +1,5 @@
-"""Mechanical replay for tellez1913 (oct14.runs + oct15.runs under unified_bravo_key.tsv)."""
+"""Mechanical replay for tellez1913 (oct14.runs + oct15.runs under 99-entry outside-sourced unified_bravo_key.tsv)."""
 from pathlib import Path
-import re
 
 HERE = Path(__file__).resolve().parent
 DIVIDED = False
@@ -8,7 +7,7 @@ POLYPHONY = {}
 SOURCES = {
     "key": "unified_bravo_key.tsv",
     "transcription": "oct14.runs",
-    "reading": "reading_oct14.md",
+    "reading": "reading_oct14_2026-12-25.md",
 }
 
 OCT14_READ = [
@@ -17,19 +16,19 @@ OCT14_READ = [
     "laredo",
     "deesaplaza",
     "trenreparacion",
-    "co[m]pletamentedestruida",
+    "co[m]pletamentedestru[i]da",
     "desviasen",
     "puentes",
 ]
 
 OCT15_READ = [
-    "estadestruida",
+    "estadestru[i]da",
     "fuerza",
     "mande",
     "relevara",
     "detenida",
     "pr[o]pi[o]para",
-    "r[o]driguezmarchala[?]dosin",
+    "r[o][d]r[i]guezmarchala[?]dosin",
     "relevo",
     "esimposib[l]e",
     "elementos",
@@ -38,7 +37,7 @@ OCT15_READ = [
     "fuerzae[m]pleada",
     "amagado",
     "marcha[?]",
-    "auxilio",
+    "au[x][i]lio",
     "fuerzas",
     "rebeldes",
     "re[?]strucion",
@@ -85,4 +84,4 @@ if __name__ == "__main__":
                 n_tot += 1
                 if p != "?":
                     n_map += 1
-    print(f"Replayed {n_tot} groups ({n_map} mapped, {n_tot - n_map} illegible '?').")
+    print(f"Replayed {n_tot} groups ({n_map} mapped, {n_tot - n_map} unmapped/illegible '?').")

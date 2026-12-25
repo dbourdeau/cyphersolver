@@ -1,11 +1,19 @@
 #!/usr/bin/env python3
-"""Non-circular 5,000-trial Spanish 4-gram control for tellez1913 (unified 102-entry Bravo syllabary).
+"""5,000-trial value-permutation test for tellez1913 (outside-sourced Bravo syllabary).
 
-Scores the unified 102-entry syllabary (unified_bravo_key.tsv) strictly with a
-Spanish 4-gram log-probability model built from lang/lexicons/es.json.gz (zero
-target-specific words), against 5,000 random shuffles of the syllabary values:
-  1. Primary corpus: oct14.runs + oct15.runs (150 mapped groups, 27 runs).
-  2. Cross-document sibling corpus: sib_1-29-12-30.runs + sib_1-32-3-41_p2.runs (55 mapped groups).
+Scores the 99-entry outside-sourced table (unified_bravo_key.tsv; excluding target-only
+values 13=d, 20=i, 42=x) and the 98-entry subset without Zacatecas-only 206=noticia
+using a Spanish 4-gram log-probability model built from lang/lexicons/es.json.gz,
+against 5,000 random shuffles of each table's own syllable values:
+  1. Primary corpus: oct14.runs + oct15.runs.
+  2. Sibling corpus: sib_1-29-12-30.runs + sib_1-32-3-41_p2.runs.
+
+Note on scope: a shuffled copy of a table whose entries include values originally
+hypothesized on oct14/oct15 (even after outside confirmation in Clave #10, sibling
+telegrams, or the Zacatecas list) tests whether the specific code-to-syllable mapping
+outperforms random permutations of the same value inventory; it is NOT a blind holdout
+test on oct14/oct15. For the frozen holdout tests run before seeing oct14/oct15, see
+Andrew Beling's rerun_tests.py (candidate.tsv on oct14, candidate15.tsv on oct15).
 """
 import gzip
 import json
@@ -69,7 +77,7 @@ def score_runs(runs, key_map, logp, floor):
     tot = 0.0
     nwin = 0
     for r in runs:
-        # Split into contiguous mapped spans (never score across '?')
+        # Split into contiguous mapped spans (never score across '?' or unmapped codes)
         # Score ONLY 4-grams that straddle at least one token boundary so multi-letter
         # word codes (e.g. 'rebeldes', 'fuerza') never inflate shuffled-table scores.
         span = []
@@ -120,6 +128,7 @@ def run_control(runs, key_map, logp, floor, n_trials=5000, seed=20261225):
     m = statistics.mean(null_scores)
     sd = statistics.stdev(null_scores)
     return {
+        "entries": len(key_map),
         "windows": nwin,
         "real_score": round(real_sc, 6),
         "n_trials": n_trials,
@@ -140,18 +149,23 @@ def main():
     logp, floor = build_4gram_model(lex)
 
     tr = str.maketrans("ÁÉÍÓÚÜÑ", "AEIOUUN")
-    key_map = {}
+    key_99 = {}
+    key_98 = {}
     for ln in (HERE / "unified_bravo_key.tsv").read_text(encoding="utf-8").splitlines()[1:]:
         parts = ln.split("\t")
-        if len(parts) >= 2 and parts[0].isdigit():
-            key_map[parts[0]] = re.sub(r"[^A-Z]", "", parts[1].strip().upper().translate(tr))
+        if len(parts) >= 3 and parts[0].isdigit():
+            v = re.sub(r"[^A-Z]", "", parts[1].strip().upper().translate(tr))
+            key_99[parts[0]] = v
+            if parts[2].strip() != "outside_zacatecas":
+                key_98[parts[0]] = v
 
     primary_runs = parse_runs(HERE / "oct14.runs") + parse_runs(HERE / "oct15.runs")
     sibling_runs = parse_runs(HERE / "sib_1-29-12-30.runs", True) + parse_runs(HERE / "sib_1-32-3-41_p2.runs", True)
 
     out = {
-        "primary_oct14_oct15": run_control(primary_runs, key_map, logp, floor, 5000, 20261225),
-        "siblings_1_29_12_30_and_1_32_3_41_p2": run_control(sibling_runs, key_map, logp, floor, 5000, 20261226),
+        "outside_99_primary_oct14_oct15": run_control(primary_runs, key_99, logp, floor, 5000, 20261225),
+        "outside_98_no_zacatecas_primary_oct14_oct15": run_control(primary_runs, key_98, logp, floor, 5000, 20261225),
+        "outside_99_siblings_1_29_12_30_and_1_32_3_41_p2": run_control(sibling_runs, key_99, logp, floor, 5000, 20261226),
     }
     print(json.dumps(out, indent=2))
 

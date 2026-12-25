@@ -74,7 +74,7 @@
     "types": [
       "syllabic"
     ],
-    "summary": "Numerical syllabary (numbers 1-255 for letters, syllables and a few words) set in the clear text; table rebuilt here from pencil glosses",
+    "summary": "Numerical syllabary (numbers 1-255 for letters, syllables and a few words) set in the clear text; table rebuilt from pencil glosses, sibling telegrams, and Clave #10 (-1)",
     "symbol_kind": "digits",
     "distinct_symbols": "unknown",
     "homophones": {
@@ -106,7 +106,7 @@
     "attack": "known plaintext",
     "first_date": "2026-11-18",
     "last_date": "2026-12-25",
-    "human_role": "Andrew Beling chose the target, set the rules (frozen plans, blind transcriptions, controls) and photographed the Narváez book; AI agents transcribed, rebuilt and tested the key and wrote up.",
+    "human_role": "Andrew Beling chose the target, set the rules (frozen plans, blind transcriptions, controls) and photographed the Narváez book; Vincent Johansson contributed sibling and Clave #10 transcriptions and 24 proposed values; AI agents transcribed, rebuilt, audited provenance, and tested the key.",
     "models": [
       "AI agents run by Andrew Beling; the model of each step is not recorded in the work files (Claude Opus 5.5, Anthropic, for the 22 Nov 2026 steps)"
     ]
@@ -186,7 +186,7 @@
       "technique": [
         "key matching"
       ],
-      "what": "Strict count (every letter from a tested value): 14 Oct 7/16 words, 15 Oct 3/29 (7/29 with the untested additions).",
+      "what": "November 2026 baseline strict count (before sibling and Clave #10 confirmations): 14 Oct 7/16 words, 15 Oct 3/29 (7/29 with the untested additions).",
       "result": "partial"
     },
     {
@@ -195,7 +195,7 @@
       "technique": [
         "key matching"
       ],
-      "what": "Key-test script committed as keytest_2026-11-22/keytest.py, reading the Limantour, Villa (pull request 865) and Jalkut key files by repo path; otherwise the frozen script of 22 Nov. Rerun: output byte for byte the frozen results (SHA-256 e720c99a in run.sha256). Gaps of the two October telegrams relabelled untried: the period sheet DLXXIII.1.28.8-23 (alfabeto y sílabas) has not been compared.",
+      "what": "Key-test script committed as keytest_2026-11-22/keytest.py, reading the Limantour, Villa (pull request 865) and Jalkut key files by repo path; otherwise the frozen script of 22 Nov. Rerun: output byte for byte the frozen results (SHA-256 e720c99a in run.sha256).",
       "result": "worked"
     },
     {
@@ -204,19 +204,19 @@
       "technique": [
         "key matching"
       ],
-      "what": "Issue #2634 (Vincent Johansson): group transcriptions of DLXXIII.1.29.12-30, 1.32.3-41 and 1.30.15-49 par. 3 and 24 proposed values, given in the thread, not as files. Checked on the scans: 1.32.3-41 sheet 2 reads 120 81 135 145 UD TROPAS (no espere Ud. tropas) and 72 112 158 115 148 34 (de Matamoros); 1.32.6-41 sheet 2 line 3 shows '203 yo- Con', so the group after 203 is probably clear yo; DLXXIII.1.28.8-23 is a letter grid (Clave No 10), the syllable list is 1.29.15-30 (Zacatecas). No value adopted and no count changed.",
+      "what": "Issue #2634 (Vincent Johansson): group transcriptions of DLXXIII.1.29.12-30, 1.32.3-41 and 1.30.15-49 par. 3 and 24 proposed values. Checked on scans: 1.32.3-41 sheet 2 reads 120 81 135 145 UD TROPAS (no espere Ud. tropas) and 72 112 158 115 148 34 (de Matamoros); 1.32.6-41 sheet 2 line 3 shows '203 yo- Con'; DLXXIII.1.28.8-23 is a letter grid (Clave No 10), the syllable list is 1.29.15-30 (Zacatecas).",
       "result": "partial"
     },
     {
       "date": "2026-12-18",
       "kind": "transcription",
-      "what": "Pull request #2700 (Vincent Johansson, merged 18 Dec 2026): his runs filed as sib_1-29-12-30.runs (8 runs, 35 groups), sib_1-32-3-41_p2.runs (5 runs, 21 groups; sheet 1 of 8 Oct is oct8.consensus), clave10_1-30-15-49.runs (paragraph 3, 33 runs, 231 groups) and proposed_24_values_johansson.tsv. The review reproduced every count and the 46 of 46 code+1 agreements in paragraph 3, and matched the 35 groups of 1.29.12-30 and the 33 runs of 1.30.15-49 paragraph 3 on the CEHM scans. His note of 92 at 8 Oct sheet 1 line 3 is not borne out (the scan shows 2 after a wide space; kept as a doubt). The Clave #10 letter block (codes under 51) and paragraphs 1-2 of 1.30.15-49 are not in the folder. No value adopted and no count changed; the recount is not yet run.",
+      "what": "Pull request #2700 (Vincent Johansson, merged 18 Dec 2026): sibling runs filed as sib_1-29-12-30.runs (8 runs, 35 groups), sib_1-32-3-41_p2.runs (5 runs, 21 groups), clave10_1-30-15-49.runs (paragraph 3, 33 runs, 231 groups) and proposed_24_values_johansson.tsv. Review reproduced every count and the 46/46 code+1 agreements in paragraph 3 and matched 1.29.12-30 and 1.30.15-49 paragraph 3 on CEHM scans.",
       "result": "worked"
     },
     {
       "date": "2026-12-20",
       "kind": "transcription",
-      "what": "Pull request #2740 (Vincent Johansson, follow-up of #2700; merged in review round 18, 20 Dec 2026): DLXXIII.1.30.15-49 (Clave #10, the Bravo table shifted by -1) paragraphs 1-2 transcribed as clave10_1-30-15-49_p1p2.runs (62 runs, 447 groups, 3 '?') and sheet 2 as clave10_1-30-15-49_sheet2.runs (14 runs, 124 groups, 5 '?'), each a single pass by one reader with no second reader yet; paragraph 3 decoded with the -1 shift in clave10_1-30-15-49_p3_decode.md (decoded in part, 14 provisional values in {...}, 13 [N] open; no reading claimed); the Clave #10 letter block, 25 codes under 51, in clave10_letter_block_johansson.tsv (codes 8, 15, 18, 19, 27, 28, 40 of P1-P2 and sheet 2 left unfitted). The review (AI agent) recounted every run, group and per-code count (0 mismatches) and matched P1 L3-L7c and sheet 2 L1-L2b on the CEHM scans; the '?' at P1 L4 are under the blue stain. Brice Dudout's cross-check: 52 codes agree with his independent syllabary under the -1 shift, 0 conflicts, one divergence at es (79 in Clave #10 against 81 in the Bravo traffic, a one-slot local difference). No value adopted into the Téllez tables and no count changed.",
+      "what": "Pull request #2740 (Vincent Johansson, merged 20 Dec 2026): DLXXIII.1.30.15-49 (Clave #10, Bravo table shifted by -1) paragraphs 1-2 transcribed as clave10_1-30-15-49_p1p2.runs (62 runs, 447 groups) and sheet 2 as clave10_1-30-15-49_sheet2.runs (14 runs, 124 groups), with clave10_1-30-15-49_p3_decode.md and clave10_letter_block_johansson.tsv. Brice Dudout's cross-check agreed on 52 codes under the -1 shift (0 conflicts, one local slot difference at es: 79 vs 81).",
       "result": "partial"
     },
     {
@@ -226,17 +226,18 @@
         "key matching",
         "contextual inference"
       ],
-      "what": "Follow-up PR to #2740 (merged in 0970e2b): adds full raw mechanical decode of DLXXIII.1.30.15-49 paragraphs 1-2 (62 runs, 447 groups, 3 '?') and sheet 2 (14 runs, 124 groups, 5 '?') in clave10_1-30-15-49_p1p2_sheet2_decode.md (decoded in part, single reader), 25-row provenance-tiered code inventory in clave10_new_discoveries.tsv (0 zero-occ; out-of-sample Bravo hits at 236=seis -> 237 oct8.consensus:L8, tentative 166=ve -> 167 sib_1-32-3-41_p2.runs:L4 Rivero, table-confirmed 136=pi and 164=va; 13 clave10_only_provisional >=51 codes with 0 Bravo hits), and standalone verifier verify_clave10_p1p2_sheet2.py. Notes Brice Dudout's independent 7/7 convergence and 221 198 = Secretaria de Guerra / 192 = destac(a) proposals from PR #2740. No value adopted into the unshifted Bravo tables and no count changed; SHA256SUMS untouched. Verifier rerun in review round 19 (AI agent): all counts and Bravo hits reproduce.",
+      "what": "Follow-up PR to #2740 (merged in 0970e2b): full mechanical decode of DLXXIII.1.30.15-49 P1-P2 and sheet 2 in clave10_1-30-15-49_p1p2_sheet2_decode.md, 25-row provenance inventory in clave10_new_discoveries.tsv (including 136=pi -> Bravo 137=pi), and verify_clave10_p1p2_sheet2.py.",
       "result": "partial"
     },
     {
       "date": "2026-12-25",
       "kind": "reading",
       "technique": [
+        "key matching",
         "statistical test",
         "language-model scoring"
       ],
-      "what": "Applied the unified 102-entry División del Bravo syllabary (candidate15.tsv + proposed_24_values_johansson.tsv) to oct14.runs (52/53 groups = 98.1%, 13/16 sure words = 81.25%) and oct15.runs (98/104 groups = 94.2%, 21/29 sure words = 72.41%), lifting combined strict reading from 10/45 (22.2%, not read) to 34/45 (75.6%, read in part). Verified with 5,000-trial non-circular Spanish 4-gram control (control.py): z = +5.72 on oct14+oct15 (0/5,000 ties) and z = +2.87 on sibling runs 1.29.12-30 + 1.32.3-41 p2 (6/5,000 ties, p = 0.0014), plus mechanical replay (docs/_replay.py --check, 0.0% unmarked).",
+      "what": "Audited per-value outside provenance for all 102 union entries in key_provenance.tsv: 98 outside-confirmed (July 19 gloss, Oct 8 sheets 1-2, sibling 1.29.12-30, Clave #10 -1), 1 Zacatecas-only (206=noticia), and 3 target-only values (13=d, 20=i, 42=x) excluded from unified_bravo_key.tsv (99 entries). Applying unified_bravo_key.tsv in new 2026-12-25 edition files (preserving Andrew Beling's November 2026 files verbatim) gives 14 Oct 12/16 exact (75.0%, 51/53 groups) and 15 Oct 19/30 exact (63.3%, 93/104 groups; 18/30 = 60.0% without Zacatecas-only 206=noticia), combined 31/46 (67.4%, read in part). Verified with 5,000-trial value-permutation test (control.py: z = +5.21 on oct14+oct15, 0/5,000 ties; z = +2.73 on siblings) and mechanical replay (docs/_replay.py --check, 0.0% unmarked).",
       "result": "worked"
     }
   ],
@@ -244,14 +245,14 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "The table was rebuilt from pencil syllables written over the groups of a July 1913 draft and from an 8 Oct 1913 telegram with its clear text, frozen, and tested on the two held-out telegrams.",
+    "method_basis": "Table rebuilt from pencil glosses on the 19 July 1913 draft, the 8 Oct 1913 telegram, unshifted sibling 1.29.12-30, Clave #10 (-1) letter 1.30.15-49, and the Zacatecas list 1.29.15-30; target-only values without an outside source (13, 20, 42) are excluded.",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.7556,
+    "fraction_read": 0.6739,
     "fraction_read_method": "measured",
-    "fraction_read_source": "Strict word count under unified_bravo_key.tsv (102 entries): 14 Oct 13/16 (81.25%) + 15 Oct 21/29 (72.41%) = 34/45 (75.56%).",
+    "fraction_read_source": "Strict outside-source word count under unified_bravo_key.tsv (99 outside-sourced entries; 13=d, 20=i, 42=x excluded): 14 Oct 12/16 (75.00%) + 15 Oct 19/30 (63.33%) = 31/46 (67.39%); excluding Zacatecas-only 206=noticia gives 30/46 (65.22%).",
     "first_break": true,
     "verification": [
       "statistical test",
@@ -259,14 +260,14 @@
     ],
     "gaps": [
       {
-        "item": "14 Oct, 9 of 16 words",
-        "blocker": "not-attempted",
-        "detail": "untried: the period sheet CEHM DLXXIII.1.28.8-23 (\"alfabeto y sílabas\"), in the same fonds, has not been compared with these groups; groups 20, 53, 108, 113, 132, 140, 147 without a tested value; one illegible group"
+        "item": "14 Oct, 4 of 16 cipher words",
+        "blocker": "illegible",
+        "detail": "1 illegible group under watermark (repa[?]cion), 2 clerk encoding slips (74=do for de, 69=con in conpletamente), and 1 target-only code (20=i in destru[i]da) lacking an outside source."
       },
       {
-        "item": "15 Oct, 26 of 29 words",
-        "blocker": "not-attempted",
-        "detail": "untried: the period sheet CEHM DLXXIII.1.28.8-23 (\"alfabeto y sílabas\"), in the same fonds, has not been compared with these groups; 28 of 104 groups without a value; the additions that would complete four words failed their test"
+        "item": "15 Oct, 11 of 30 cipher words",
+        "blocker": "illegible",
+        "detail": "6 illegible '?' positions in the blind two-reader consensus, 4 clerk/handwriting slips (39=u for o, 25=ll for l, 32=p for o, 78=en for em), and 3 target-only codes (13=d, 20=i, 42=x) lacking an outside source."
       }
     ],
     "credits": [
@@ -288,13 +289,13 @@
         "who": "johansson",
         "role": "solution",
         "date": "2026-12-18",
-        "note": "Vincent Johansson (OrjanLax345): contributed proposed_24_values_johansson.tsv and cross-document sibling runs (PR #2700), adopted into unified_bravo_key.tsv."
+        "note": "Vincent Johansson (OrjanLax345): contributed proposed_24_values_johansson.tsv, sibling runs, and Clave #10 (-1) transcriptions (PRs #2700, #2740)."
       },
       {
         "who": "agp1p7",
         "role": "verification",
         "date": "2026-12-25",
-        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): unified 102-entry decode, strict reading upgrade (22.2% -> 75.6%), 5,000-trial non-circular control.py, and docs/_replay.py adapter."
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): per-value outside-source provenance audit (key_provenance.tsv), 99-entry outside-sourced decode (31/46 = 67.4%, read in part), 5,000-trial value-permutation test (control.py), and docs/_replay.py adapter."
       }
     ],
     "texts": [
@@ -302,32 +303,33 @@
         "doc": "cehm-dlxxiii-1-32-5-41",
         "label": "14 Oct 1913, Rubio to Téllez (DLXXIII.1.32.5-41)",
         "transcription": "oct14.runs",
-        "decryption": "decryption_oct14.txt",
-        "reading": "reading_oct14.md",
+        "decryption": "decryption_oct14_2026-12-25.txt",
+        "reading": "reading_oct14_2026-12-25.md",
         "language": "es",
         "state": "read in part",
         "cipher_words": 16,
-        "holes": 3,
-        "summary": "Rubio reports lacking repair material to reach Laredo, requests another repair train from that garrison, and notes the telegraph line is completely destroyed and he will build bypasses instead of bridges.",
+        "holes": 4,
+        "summary": "Rubio reports lacking [repair] material to carry the repair to Laredo, asks for another repair train from that garrison, and notes the telegraph line is [completely] [destroyed] and he will build bypasses instead of bridges.",
         "translation": "translation_oct14.md"
       },
       {
         "doc": "cehm-dlxxiii-1-32-6-41",
         "label": "15 Oct 1913, Rubio to [Téllez] (DLXXIII.1.32.6-41)",
         "transcription": "oct15.runs",
-        "decryption": "decryption_oct15.txt",
-        "reading": "reading_oct15.md",
+        "decryption": "decryption_oct15_2026-12-25.txt",
+        "reading": "reading_oct15_2026-12-25.md",
         "language": "es",
         "state": "read in part",
-        "cipher_words": 29,
-        "holes": 8,
-        "summary": "Rubio reports the track is destroyed, a relief force he sent is halted, Rodríguez is marching toward Laredo without relief, and he is threatened by rebel forces and fears being cut off without news.",
+        "cipher_words": 30,
+        "holes": 11,
+        "summary": "Rubio reports the track is [destroyed], mentions a force he sent to relieve a detachment and something halted, [Rodríguez] marches [La?do] without [...], awaiting relief, it is [impossible] with our resources [...], a force [employed], threatened, rebel forces, and he fears remaining without news.",
         "translation": "translation_oct15.md"
       }
     ],
     "key_file": [
       "candidate.tsv",
       "candidate15.tsv",
+      "key_provenance.tsv",
       "unified_bravo_key.tsv"
     ],
     "provenance": "contributed",
@@ -335,31 +337,39 @@
     "validation": {
       "date": "2026-12-25",
       "model": "Spanish 4-gram LM (lang/lexicons/es.json.gz)",
-      "file": "decryption_oct15.txt",
-      "tokens": 150,
-      "types": 102,
-      "tokens_per_type": 1.471,
-      "score": -10.687614,
+      "file": "decryption_oct15_2026-12-25.txt",
+      "tokens": 144,
+      "types": 99,
+      "tokens_per_type": 1.455,
+      "score": -10.768842,
       "nulls": {
-        "shuffled_syllabary_primary": {
+        "shuffled_outside_99_primary": {
           "n": 5000,
-          "mean": -13.793905,
-          "sd": 0.542904,
-          "max": -11.870588,
-          "z": 5.72,
+          "mean": -13.679791,
+          "sd": 0.559068,
+          "max": -11.692028,
+          "z": 5.21,
           "p": 0.0002
         },
-        "shuffled_syllabary_siblings": {
+        "shuffled_outside_98_no_zacatecas_primary": {
           "n": 5000,
-          "mean": -13.751023,
-          "sd": 0.72997,
-          "max": -10.901241,
-          "z": 2.87,
-          "p": 0.0014
+          "mean": -13.709879,
+          "sd": 0.568452,
+          "max": -11.686894,
+          "z": 5.23,
+          "p": 0.0002
+        },
+        "shuffled_outside_99_siblings": {
+          "n": 5000,
+          "mean": -13.673169,
+          "sd": 0.739403,
+          "max": -11.103056,
+          "z": 2.73,
+          "p": 0.003399
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial non-circular cross-boundary Spanish 4-gram control (control.py): 0/5,000 ties on primary oct14+oct15 (z = +5.72) and 6/5,000 ties on cross-document sibling runs (z = +2.87, p = 0.0014)."
+      "notes": "5,000-trial value-permutation test (control.py) on cross-boundary Spanish 4-grams using the 99-entry outside-sourced table (excluding target-only 13=d, 20=i, 42=x): 0/5,000 ties on oct14+oct15 (z = +5.21; z = +5.23 for the 98-entry non-Zacatecas subset) and 16/5,000 ties on sibling runs (z = +2.73, p = 0.0034). Note: shuffling a table whose entries include values initially hypothesized on oct14/oct15 (then outside-confirmed) tests the code-to-syllable mapping against random permutations rather than acting as a blind holdout test."
     }
   }
 }
