@@ -21,7 +21,7 @@ independent reconstruction of Düben's two ciphers (Zenodo 10.5281/zenodo.248695
 | F2 | 00058R-00059L | Potsdam 3 March 1765 | the contemporary clear text only; its cipher is not at 00059R-00060R (see U1) |
 | F3 | 00067R, 00068L, 00069R | Potsdam 25 Apr 1765 | cipher, with its contemporary clear text on 00066R, 00067L, 00070L |
 | S1 | 00068R | Count von Solms's dispatch from St Petersburg, 16 Apr 1765 | misfiled inside F3, matches 00071R |
-| **U1** | **00059R-00060R** | **a letter signed Federic, 754 numbers, pencilled "1765?" (read "1768?" in the issue; round 37)** | **no clear text anywhere in K 259** |
+| **U1** | **00059R-00060R** | **Breslau 7 Sept 1764 (24 Dec 2026), a letter signed Federic, 754 numbers, pencilled "1765?" (read "1768?" in the issue; round 37)** | **no clear text anywhere in K 259** |
 
 ## The system (his table)
 
@@ -52,7 +52,7 @@ code.
 
 ## Prior art
 
-Not settled. The volume gives contemporary clear texts for F1, F2 and F3, so those letters are read already; U1 and S1 have
+**Settled 24 Dec 2026: U1 was printed in 1869, see "U1 is in print" below.** What follows was written before. The volume gives contemporary clear texts for F1, F2 and F3, so those letters are read already; U1 and S1 have
 none in the volume. Frederick's letters to Lovisa Ulrika are printed in the Politische Correspondenz Friedrichs des Grossen
 (vols 24-25 for 1764-65): a late 1764 letter on Prince Gustav's marriage may be printed there from the Prussian draft. Not
 searched here; until it is, U1 is "no decipherment in the volume", not "unpublished".
@@ -116,14 +116,46 @@ Maintainer session, from the issue #1313 close-out list (items N26-N29).
   `../duben1764/kvant_90R-93L/zenodo_24869522/`, the rest of the deposit fetched and checked against its SHA256SUMS on 10 Dec,
   not kept) compared value by value with Brice Dudout's keys: see `duben1764` NOTES, round 37.
 
+## U1 is in print: Breslau, 7 September 1764 (24 Dec 2026)
+
+Contributed by Brice Dudout with Claude agents. Files in `print_fersen/`. **U1 was deciphered at the time and printed in 1869: it is
+an existing decipherment, not a new reading.**
+
+- **Where.** R. M. Klinckowström (ed.), *Riksrådet och fältmarskalken m.m. grefve Fredrik Axel von Fersens historiska skrifter*, vol. III
+  (Stockholm 1869), Bilaga XXIII, pp. 350-351, "Dechiffreradt bref ... dateradt Breslau den 7 September (1766)" (Internet Archive
+  `riksrdetochfltm02fersgoog`; text in `print_fersen_XXIII.txt`). The editor worked from the original letter and its deciphered
+  contents among the Queen's papers; the year 1766 is in the Queen's hand, he says.
+- **How it was found.** The letter itself is not in the *Politische Correspondenz* vols 23, 24 and 25 (six-word runs of the reading
+  searched in the OCR of the three volumes: 3, 1 and 0 set phrases, against 236 in Fersen III). Vol. 24 p. 15 n. 3, on the Swedish request for the King's niece, points to it: "Fersen, Historiska
+  skrifter, Bd. 3, S. 350", wrongly printed under 1766 and belonging to 1764, with a copy in the Geheimes Staatsarchiv, Berlin.
+- **Date.** 7 September 1764. The cipher itself ends "Breslau ce 7 de Septembre" (60R09), read until now as an unread close. The year is
+  that of the editors of the *Politische Correspondenz*; it agrees with "treize ans" (Wilhelmine, born 7 Aug 1751, was 13 on a
+  7 September only in 1764) and with the King's letter to the Queen dated Breslau, 8 September 1764 (vol. 23, no. 15234). The
+  contributor's "late 1764" was right; 1765? (pencil) and 1766 (print) are not.
+- **The reading of 10 Dec against the print** (`compare_print.py`; that reading was made without the print, so this is a clean test):
+  136 of its 145 probable words and 179 of its 188 sure words are the same word at the same place. Eleven runs of four or more sure words stand in the print, none in the two other letters used as controls (threshold fixed beforehand: five).
+- **What changes** (`reading_U1.txt`, `values_U1.tsv`): Danoise (224), pour (531, twice), trois ans (731), Guilelmine (321), qu'elle puisse
+  (the contributor's own 416 *le* was right), parens (609 = s, no word missing), Breslau (170 = bre), 7 (735); "Schwedt et durant" loses
+  its "et" (278 is the end of *Schwet*). 731 = 3 has a witness outside U1: "en 742 731" in F3 is "en -33" in its clear copy.
+- **Where the cipher and the print differ, the cipher is followed**: "jusqu'à ce moment-ci" stands earlier; "qu'en seriez contentes" (print:
+  "qu'elle en seroit très contente"); "à pères et à mères" (print: "aux parents"); "désapprouveres"; "d'aussi proches"; "ce 7 de
+  Septembre" (print: "le 7 de Sept."). The print is an edited text.
+- **Count** (`align_U1.py`, rule fixed before the run, `aligned_U1.tsv`): **325 read of 341 words (95.3%)**, 16 holes. A word is read when it stands
+  in the print at its place, or all its codes are in the contributor's table, and its codes spell it within a third of its
+  letters. 328 words are spelled by their codes; with the values shuffled among the codes (200 times) at most 19. The spelling test
+  is in-sample: the supplement values were fitted on U1. Several holes are not in doubt as words (que, dont, laquelle, mères): the
+  codes spell them short, a cancelled code (686, 59R02) is counted against them, or a line break is misplaced in the reading.
+- One word is not in the codes: "pour" before "l'établir" (59R19, code 231).
+- **Also printed there**: Bilaga XIV (p. 330) is the letter of 3 March 1765 (F2), undated. Bilagor IV-XIII (pp. 319-329) are ten more
+  deciphered letters of the King to the Queen, Oct 1760 to May 1762; whether their ciphers survive, and in which system, was not looked at.
+
 ## Remaining gaps
 
-- U1 cut into words and counted (10 Dec 2026): 188 read (sure) of 342 words, 145 probable, 9 unread. Open: the 145 probable words
-  rest on context values never met in a clear text of this table, and nine words are unread - blocker: open-codes (no key
-  in K 259, round 31; no clear text of U1 in the volume; a printed text would test them, see the next line)
-- Whether U1's content is printed in the Politische Correspondenz (priority and a clear text to test against): vol. 24 is on
-  the Internet Archive (politischecorres24fred), its text not reachable from this session (archive.org download host refused
-  here) - blocker: workable (a session that can reach archive.org, or a library copy)
+- *Closed 24 Dec 2026:* U1 is printed (Fersen III, pp. 350-351); 325 of 341 words read, 16 holes.
+- 531: "pour" twice in U1 but "Reine" three times in S1. Perhaps 591 in S1 (the slot between 590 *raison* and 593 *ren*); to be seen on the
+  images - blocker: workable
+- 231 (59R19), where the print has "pour" - blocker: open-codes
+- F1, F2 and F3 are read through their clear copies; no word count of their ciphers - blocker: workable
 - *Closed 10 Dec 2026:* S1 replayed (held-out 0.7239, his figure) and its decode filed; S1 is read through its clear on 00071R.
 - *Closed 10 Dec 2026:* Düben's two ciphers: his keys compared value by value with Dudout's (`duben1764` NOTES, round 37).
 - *Closed 10 Dec 2026:* placement of 00059R-00060R and 00068R seen on the images (round 37); 00068R is in its place.
@@ -133,7 +165,7 @@ Maintainer session, from the issue #1313 close-out list (items N26-N29).
 - [x] siblings: `duben1764`, same volume, different cipher family; no key shared.
 - [x] clear pages: the volume's clear copies of F1, F2 and F3 are the plaintext of the table; replayed on F1.
 - [x] known keys: the key tables bound in K 259 (images 00161-00168, 00218-00220) opened in round 31: Düben's four-digit Chiffre n° 1, two other three-digit tables and a table naming Solms; none is Frederick's cipher.
-- [ ] print: Politische Correspondenz vol. 24 located on the Internet Archive (round 31); its text not reachable from this session.
+- [x] print: Politische Correspondenz vols 23-25 searched (24 Dec 2026): U1 is not in them, but vol. 24 p. 15 n. 3 points to Fersen, *Historiska skrifter* III, pp. 350-351, where it is printed.
 - [x] retry: S1 replayed and its decode filed; U1 cut into words and counted (10 Dec 2026, round 37).
 
 ## Transcription doubts
@@ -145,5 +177,7 @@ Maintainer session, from the issue #1313 close-out list (items N26-N29).
 ## Credits
 
 Viktor Kvant (Precatio), with AI agents: transcription of nine images, the 405-code table, the held-out tests, the decode of
-U1 and the finding that 00059R-00060R is not the 3 March letter. The contemporary clear copies in the volume are the plaintext
+U1 and the finding that 00059R-00060R is not the 3 March letter.
+
+Brice Dudout, with Claude agents (24 Dec 2026): the printed text of U1, its date, the comparison and the values in `print_fersen/`. The contemporary clear copies in the volume are the plaintext
 the table is built on.

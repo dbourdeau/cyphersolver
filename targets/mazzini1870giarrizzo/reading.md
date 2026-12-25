@@ -31,6 +31,6 @@ Non posso dirvi che questo: **dio** — 8. — 7. — **ital.**, etc. **benedica
 
 ## 11050: VMMMMCCLXVI, to Alfonso Giarrizzo, Messina, [Genova, .... luglio 1870] (pp. 326-327)
 
-Quanto a me, **###.**, etc. **doman.**, etc., — un **congr.**, etc. — in 55., dove stabilite 19. **cont.**, etc. o lasciarmi libero, ben inteso con impegno rinnovato di 20. È male nondimeno che in cose siffatte e di sí alta importanza, si faccia condizione di **giorn.**, etc. — **fiss.**, etc. Il menomo incidente può attraversarsi e I. di **un** — **pop.**, etc. non deve **dipend.**, etc. da questo.
+Quanto a me, **dap.**, etc. **doman.**, etc., — un **congr.**, etc. — in 55., dove stabilite 19. **cont.**, etc. o lasciarmi libero, ben inteso con impegno rinnovato di 20. È male nondimeno che in cose siffatte e di sí alta importanza, si faccia condizione di **giorn.**, etc. — **fiss.**, etc. Il menomo incidente può attraversarsi e I. di **un** — **pop.**, etc. non deve **dipend.**, etc. da questo.
 
-⟦###. doman. congr. cont. giorn. fiss. un pop. dipend.⟧
+⟦dap. doman. congr. cont. giorn. fiss. un pop. dipend.⟧

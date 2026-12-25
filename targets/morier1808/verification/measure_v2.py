@@ -1,4 +1,4 @@
-import sys,json,collections; sys.path.insert(0,'/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/morier-1808/work/scripts')
+import sys,json,collections; sys.path.insert(0,'$WORK/work/scripts')
 from v2 import *
 key=json.load(open(W+'/key.json'))['map']
 H=[w for w in load_words(W+'/H2_18_0012-0014.txt') if all(t.isdigit() and int(t)<100 for t in w)]

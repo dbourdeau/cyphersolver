@@ -4,9 +4,9 @@ Cible : `delacroix1797` chez Daniel (Delacroix → Létombe, dépêche n° 5, 25
 M30 roll 4, vues 0244 droite – 0245 gauche). Notre dossier : `../delacroix-1797/` (n° 649).
 Données gelées lues le 25/11 : `origin/main:targets/delacroix1797/` (ciphertext.txt de Brackx, NOTES.md, profile.json,
 beling2026/proposals/transcription_corrections.tsv). Aucune PR/issue ouverte sur la cible le 25/11.
-Images : NARA (domaine public), `/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/delacroix-1797/dl/M30-004-0244.jpg`
+Images : NARA (domaine public), `$WORK/dl/M30-004-0244.jpg`
 (SHA 13cef462…) et `M30-004-0245.jpg` (SHA 75389957…). Recadrages et clé sous
-`/Volumes/SPOF_2/Archives-Veille-cyber/planches-pistes-2511/delacroix1797/` (des recadrages de repérage, sans options ni
+`$WORK/planches-pistes-2511/delacroix1797/` (des recadrages de repérage, sans options ni
 ordre, ont servi à localiser les groupes avant cette règle).
 
 ## Portion et seuil

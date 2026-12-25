@@ -1,5 +1,5 @@
 import json,re,math,random,unicodedata,collections
-R="/Users/bdudout/Documents/cypher/dechiffrements-europe/"
+R="$WORK/"
 K=json.load(open(R+'rusdorf-clm10421/B-mesure-cle/cle-etendue.json'))['lettres']
 AL='abcdefghilmnopqrstuxyz'
 def norm(t):

@@ -46,7 +46,27 @@ def stream(key):
         raw[slot] = m16[slot]
     ciphertext = ''.join(raw)
     assert len(ciphertext) == key['length'] and re.fullmatch('[a-z?]+', ciphertext)
-    return ciphertext
+    # Preserve the original manuscript files and substitute only the listed observations.
+    selected = list(ciphertext)
+    positions = decrypt_indices(key)
+    for entry in csv.DictReader(text('sheet_readings.tsv').splitlines(), delimiter='\t'):
+        i = int(entry['offset'])
+        j = 5 * int(entry['slot']) + int(entry['index'])
+        assert positions[i] == j and selected[j] == entry['old']
+        assert entry['M11'] == a[i] and entry['M16'] == b[i]
+        if entry['source'] == 'M16':
+            assert entry['new'] == b[i]
+        else:
+            assert entry['source'] == 'M11' and entry['new'] != a[i]
+        selected[j] = entry['new']
+    return ''.join(selected)
+
+
+def decrypt_indices(key):
+    width = len(key['order'])
+    height, rest = divmod(key['length'], width)
+    assert not rest
+    return [key['order'].index(i % width) * height + i // width for i in range(key['length'])]
 
 
 def decrypt(ciphertext, order):
@@ -119,9 +139,8 @@ def reading():
         status = row['status']
         if status == 'marker':
             continue
-        value = re.sub(r'\{[a-z]+\}', '', row['letters']).replace('[', '').replace(']', '')
-        result[row['offset']] = ('[…]' if status == 'doubtful' else
-                                 '[' + value + ']' if status == 'corrected' else value)
+        result[row['offset']] = (row['letters'] if status == 'exact'
+                                  else '#' * len(row['received']))
     return result
 
 

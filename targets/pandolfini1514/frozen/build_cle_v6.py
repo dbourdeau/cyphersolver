@@ -2,7 +2,7 @@
 """Construit cle/CLE_v6.json = fusion déclarée de CLE_v5a (16a6d2de…) et CLE_v5b (9d5cf3d5…) + arbitrage (ARBITRAGE-v6.md).
 Lit v5a et v5b sans les modifier. usage: python3 -I scripts/build_cle_v6.py"""
 import json, hashlib, collections
-D = '/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/pandolfini-francia-1514-15/cle/'
+D = '$WORK/pandolfini-francia-1514-15/cle/'
 def load(n):
     b = open(D + n, 'rb').read()
     return json.loads(b), hashlib.sha256(b).hexdigest()

@@ -20,7 +20,7 @@ The bilingual interpretation was frozen from the first projection before the fit
 
 - **Layout.** The two short groups and terminal length indication leave multiple credible placements for the three absent positions. The preferred third mask and its alternatives come from the score. A second copy could settle where the letters belong.
 - **Wording and serials.** The stain still obscures two possible letters. 691 has malformed number words in the preferred fit. The final 692 has three exact number words in that fit, but DVA varies in the close alternatives. The first useful number comparison is a matching incoming copy of Kopp’s wires, independent of the separate clear preamble. The forms RAPPORTA and LEANDROVU are legible in the projection. Rapport’s possible initial K, and Nina’s and Leandrov’s identities, are unresolved. Historical sources establish Roza Radek’s name and the operating radio station at Nauen.
-- **External witness.** The Soviet outgoing file and British diplomatic decrypt volumes have not been checked at document level. The printed diplomatic editions yielded no clearance of this body. The key has no independent confirmation from a separate witness. [Prior art and archive routes](PRIOR_ART.md)
+- **External witness.** The Soviet outgoing file and British diplomatic decrypt volumes have not been checked at document level. The printed diplomatic editions yielded no clearance of this body. The order of the 26 columns is confirmed by radiogram 764 (catalogue 12128, `targets/kopp1920no764`, Jacob Houtrouw, issue #3670), which gives the same order from its own ciphertext; the layout of this wire is not confirmed that way. [Prior art and archive routes](PRIOR_ART.md)
 
 ## Escalation
 

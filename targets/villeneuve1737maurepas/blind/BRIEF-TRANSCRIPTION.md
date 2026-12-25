@@ -2,7 +2,7 @@
 
 You transcribe numeric cipher groups from 18th-century French diplomatic letters. You do NOT decipher. You have no key and must not try to build one or guess meanings of numbers. Images are PRIVATE: do not copy, crop, upload or describe them outside this task; only write the text files requested.
 
-Images: band crops in /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/villeneuve-1737/crops/
+Images: band crops in $WORK/villeneuve-1737/crops/
 Name = <frame><side>_b<band>.jpg, side S = single page, L = left page of spread, R = right page. Each page is cut into 3 horizontal bands (b1 top, b2 middle, b3 bottom) that OVERLAP by ~4 %: a line may appear at the bottom of b1 and the top of b2 — transcribe it once. For orientation, whole-spread overviews are in .../villeneuve-1737/thumb/<frame>.jpg and medium-size in .../small/. Read every image with the Read tool; zoom by reading the band again if needed. If a line is unclear, look at it in the larger 'small' image too.
 
 Output: ONE plain text file (path given in your task). For each page, a header line `# <frame><side>` then one record per manuscript line, numbered from the top of the page (L01, L02 ...), counting only lines that carry cipher numbers or text of the letter (skip archive stamps, folio numbers, marginal headers like "Commerce", reflection/bleed-through from the other side of the paper which appears faint and mirrored).

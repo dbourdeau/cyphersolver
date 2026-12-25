@@ -21,7 +21,7 @@ measured by this file.** The passes, the merge and the measure are run later by 
 - Images: Estense IIIF manifest 65514839-924d-447b-962f-547fa30c0f7f (canvases 0-7 = 0005r…0008v), fetched full size on
   25 Nov 2026 by WAINUT's `fetch.py` (tiles ≤ 1500×640, 1.1 s apart, UA "research-client", run with `/usr/bin/python3 -I` via runpy from the scratchpad, the user site-packages path added
   explicitly for PIL only; no browser; 8 pages, no error, 09:47-09:55),
-  stored on SPOF_2 only (`../o2-2311/scans/` → /Volumes/SPOF_2/…/o2-2311/scans; symlink `scans` here), CC BY-NC-SA, never
+  stored on SPOF_2 only (`../o2-2311/scans/` → $WORK/o2-2311/scans; symlink `scans` here), CC BY-NC-SA, never
   republished:
   c05r.jpg bc86784710559954e6f9068d46ffe3772f82d0d95aff7046456cef44ae6e562c (5011×7156, canvas 0)
   c05v.jpg cc17c276fca59b532efe8ad86d1ef3ba9bd26233dbfcc85aedb1e4347ad16338 (4991×7095, canvas 1)

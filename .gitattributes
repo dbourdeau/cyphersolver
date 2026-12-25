@@ -7,6 +7,9 @@ targets/munich1757/verification/tools/*.py whitespace=-trailing-space
 targets/law-lauriston-c2-099-1767/verification/keys/*.tsv whitespace=-trailing-space
 targets/law-lauriston-c2-099-1767/verification/consolidation/em_runs/*.tsv whitespace=-trailing-space
 
+# nieupoort1655: hashed copies end empty cells with a tab; the bytes stay
+targets/nieupoort1655/verification/copy_*.tsv whitespace=-trailing-space
+
 # holbeck1551: hashed second-test files stay byte for byte; the reader prompts keep their trailing spaces
 targets/holbeck1551/second-test-frozen/** -text
 targets/holbeck1551/second-test-frozen/lecteurs/*.txt whitespace=-trailing-space
@@ -38,6 +41,9 @@ targets/sfondrato1582/SIGNES-2.md -text
 targets/sfondrato1582/AMENDMENT-1.md -text
 targets/sfondrato1582/CALIBRATION.txt -text
 targets/sfondrato1582/MEASURE.txt -text
+# hua215 sign board: the hashed key has rows ending in a tab
+research/sweep_2026-12-24_hua215_portroyal/sign_board/key.tsv whitespace=-blank-at-eol
+
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
 lang/lexicons/* -text
@@ -91,6 +97,9 @@ research/dudout_tkua_haye_2026-12/haye1704-1705/transcription/tB/* -text
 research/dudout_tkua_haye_2026-12/haye1704-1705/transcription/tC/* -text
 research/fraustadt_1717_12_28/* -text
 research/laurens_bourdieu_1782/heldout/* -text
+research/sweep_2026-12-24_hua215_portroyal/* -text
+research/sweep_2026-12-24_hua215_portroyal/second_reading/* -text
+research/sweep_2026-12-24_hua215_portroyal/sign_board/* -text
 research/vetting_2026-11-16_ajbeling/1637/* -text
 research/vetting_2026-11-18_ajbeling/wicham/* -text
 research/vetting_2026-11-18_ajbeling/wicham/key/* -text
@@ -223,6 +232,7 @@ targets/bruyninx1672/verification/inv274/* -text
 targets/bruyninx1672/verification/readers/* -text
 targets/bruyninx1672/verification/second_copy/* -text
 targets/bunkerhill1899/verification/* -text
+targets/bushire1918/transcription/* -text
 targets/buys1800/validation/* -text
 targets/cabrera1916/* -text
 targets/cabrera1916/telegrams/5754/* -text
@@ -456,6 +466,7 @@ targets/ericsberg289-1674/measurement_P112_inconclusive/inputs/* -text
 targets/ericsberg289-1674/measurement_P112_inconclusive/sortie/* -text
 targets/escudero1891/* -text
 targets/exiles1736/verification_kubafracek/* -text
+targets/falces1680/verification/* -text
 targets/fec1955/verification/* -text
 targets/felicista1922/* -text
 targets/ferdinand1552/dudout/controls/* -text
@@ -469,6 +480,8 @@ targets/filonardi1637/dudout/planche-0212/* -text
 targets/filonardi1637/dudout/planche-0212/scripts/* -text
 targets/filonardi1637/dudout/test-f87/* -text
 targets/filonardi1637/dudout/transcription/* -text
+targets/filonardi1637/dudout/v4/* -text
+targets/filonardi1637/dudout/v4/tools/* -text
 targets/flemming1716/loss-25aug1716/transcription/* -text
 targets/flemming1716/loss-aug1716/transcription/* -text
 targets/flemming1716/manteuffel-aug1716/transcription/* -text
@@ -498,6 +511,7 @@ targets/fraser1765/records/solver/data/* -text
 targets/fraser1765/records/solver/scripts/* -text
 targets/fraser1765/records/verifier/* -text
 targets/fraser1765/records/verifier/scripts/* -text
+targets/fredrik1765/print_fersen/* -text
 targets/fuente1645/* -text
 targets/fuente1645/key/* -text
 targets/fuente1645/reading/* -text
@@ -561,6 +575,9 @@ targets/harley1582r8505/blind_shapes/* -text
 targets/harley1582r8505/blind_shapes/aveugle/* -text
 targets/harley1582r8505/blind_shapes/complement/* -text
 targets/harley1582r8505/blind_shapes/complement/aveugle/* -text
+targets/harley1582r8505/reread_263/* -text
+targets/harley1582r8505/reread_263/aveugle/* -text
+targets/harley1582r8505/reread_263/work/* -text
 targets/hautefort1584/protocol/* -text
 targets/hebreu881-882/h1294_validation/* -text
 targets/heespen1676/* -text
@@ -702,6 +719,9 @@ targets/kopp1920no468/evidence-7295/search/* -text
 targets/kopp1920no535/* -text
 targets/kopp1920no535/evidence/* -text
 targets/kopp1920no535/recovery/* -text
+targets/kopp1920no554/* -text
+targets/kopp1920no554/evidence/* -text
+targets/kopp1920no554/second_transcription/* -text
 targets/kopp1920no627/* -text
 targets/kopp1920no627/evidence/* -text
 targets/kopp1920no627/recovery/* -text
@@ -709,6 +729,7 @@ targets/krag1660/verification/* -text
 targets/kun1919/* -text
 targets/lacroix1607/verification_kubafracek/* -text
 targets/law-lauriston-c2-099-1767/* -text
+targets/law-lauriston-c2-099-1767/hand_alignment/* -text
 targets/law-lauriston-c2-099-1767/verification/* -text
 targets/law-lauriston-c2-099-1767/verification/consolidation/* -text
 targets/law-lauriston-c2-099-1767/verification/consolidation/em_runs/* -text
@@ -734,6 +755,7 @@ targets/leticia1932_clave1/verification/rfc3161/f151/* -text
 targets/leticia1932_clave1/verification/rfc3161/scripts/c02/* -text
 targets/lewenhaupt1706/protocol/* -text
 targets/lewenhaupt1707/verification/* -text
+targets/lewenhaupt1707/verification/gloss_632/* -text
 targets/lewenhaupt1707/verification/gloss_v1/* -text
 targets/lewenhaupt1707/verification/gloss_v2/* -text
 targets/lichtenberg1801/* -text
@@ -890,6 +912,7 @@ targets/nevers1593/dudout/heldout_f13r/* -text
 targets/nevers1593/dudout/heldout_f13r/gel/* -text
 targets/nevers1593/dudout/heldout_f13r/tools/* -text
 targets/nevers1593/dudout/plate_2811/* -text
+targets/nieupoort1655/verification/* -text
 targets/noetzlin1907/* -text
 targets/noetzlin1907/telegrams_1900_1903/* -text
 targets/noetzlin1907/telegrams_1904/* -text
@@ -901,6 +924,8 @@ targets/normann1801ligny/november1801/no3_test/* -text
 targets/normann1801ligny/november1801/no6_no7/bu707/* -text
 targets/normann1801ligny/november1801/no6_no7/second_copy/* -text
 targets/normann1801ligny/second_copy/* -text
+targets/normann1802/* -text
+targets/normann1802/verification/* -text
 targets/nunez1899/zamacona1910/verification/* -text
 targets/nyconsulate1903/* -text
 targets/nyconsulate1903/blind/* -text
@@ -1065,6 +1090,7 @@ targets/stamour1626/* -text
 targets/stamour1626/test_ms62/* -text
 targets/stenbock1713/dudout/evidence/fable_lot5/* -text
 targets/stenbock1713/dudout/evidence/fable_lot5/mesure/* -text
+targets/stenbock1714/gloss_count/* -text
 targets/stmauris1548/dudout/* -text
 targets/stmauris1548/dudout/o2-2311/* -text
 targets/stmauris1548/dudout/o3-2511/* -text
@@ -1114,6 +1140,7 @@ targets/terlon1671/test/* -text
 targets/terlon1671/test/tools/* -text
 targets/testi1630/dudout/forni/* -text
 targets/timor1703/* -text
+targets/tocht1676/pair1677_inv3965/verification/* -text
 targets/toreno1897/verification/* -text
 targets/torstenson1645/* -text
 targets/torstenson1645/verification/* -text
@@ -1227,6 +1254,9 @@ targets/zablocki1789/lot4/key/* -text
 targets/zablocki1789/lot4/tools/* -text
 targets/zablocki1789/lot4/training/* -text
 targets/zablocki1789/lot4/transcription/* -text
+targets/zablocki1789/lot5/* -text
+targets/zablocki1789/lot5/tools/* -text
+targets/zablocki1789/lot5/transcription/* -text
 targets/zablocki1789/tools/* -text
 targets/zablocki1789/transcription/lot1/* -text
 targets/zablocki1789/transcription/lot2/* -text
@@ -1315,3 +1345,5 @@ targets/madrid1698/verification/** -text -whitespace
 
 # rossia1920no367: protocol, ciphertext, program and outputs of the test of 24 December 2026 are hashed; they stay byte for byte
 targets/rossia1920no367/verification/** -text -whitespace
+# moermann1698: hashed protocols, copies and programs stay as hashed
+targets/moermann1698/verification/** -text -whitespace

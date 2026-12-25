@@ -104,6 +104,7 @@ The decryption files are the unedited output of key K2 on each reader's transcri
 - [ ] A fresh held-out measure of K2 on a page of 67/75 or 67/91 (same bundle, also noted as not deciphered).
 - [x] A reader other than the authors for the reading: grade B, AI agent, 22 Dec 2026 (sentences only, images not seen).
 - [ ] A clear copy or parallel in IOR/L/PS/9/67/2 and 9/68/57.
+- 25 Dec 2026: the digits 1 and 2 are blinds in the letter of 1800 (`../malcolm1800`); 13, 14, 15, 18, 19, 41, 52 and 81 would then be 3, 4, 5, 8, 9, 4, 5 and 8.
 
 ## Credit
 
