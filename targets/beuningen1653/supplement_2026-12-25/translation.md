@@ -28,9 +28,9 @@ Whereas the well-known weighty deliberation **in England**, as I informed Your H
 
 ## 1653-03-17a: De Witt to Van Beuningen, 17 March 1653, letter 1 (inv. 2:0076R–0077R; Scheurleer V p. 91)
 
-Upon Your Honour's next-to-last dispatch to Clerk Ruysch concerning the affair of **Vice-Admiral Hendrick Gerritsoon**, where deputies of Their High Mightinesses advised that he ought to be left in the service of **the Queen of Sweden** ... seeing the good affection and inclination of the said **`[...]`** ... advising further that on behalf of **the States General** he ought to be honoured with an annual pension; yet this last point was judged very questionable by Their Noble Great Mightinesses, out of fear that the said **`[...]`** might thereby fall completely into discredit with **the Queen of Sweden** and become suspected of ill inclination. The Minister of **France** here shows very great inclination toward **renewal** of the **alliance** and privately promotes the deliberations taking place here on that subject.
+Upon Your Honour's next-to-last dispatch to Clerk Ruysch concerning the affair of **Vice-Admiral Hendrick Gerritsoon**, where deputies of Their High Mightinesses advised that he ought to be left in the service of **the Queen of Sweden** ... seeing the good affection and inclination of the said **Vice-Admiral** ... advising further that on behalf of **the States General** he ought to be honoured with an annual pension; yet this last point was judged very questionable by Their Noble Great Mightinesses, out of fear that the said **Vice-Admiral** might thereby fall completely into discredit with **the Queen of Sweden** and become suspected of ill inclination. The Minister of **France** here shows very great inclination toward **renewal** of the **alliance** and privately promotes the deliberations taking place here on that subject.
 
-## 1653-03-31: De Witt to Van Beuningen, 31 March 1653 (inv. 2:0094L–0095R; Scheurleer V p. 109)
+## 1653-03-31: De Witt to Van Beuningen, 31 March 1653 (inv. 2:0094R–0095R; Scheurleer V p. 109)
 
 Yet I will moreover add to what precedes, that I can all the less approve of Your Honour's attachment and continued stay there, because in my judgment the Heer **`[...]`** is not so born for the office he holds that he — and above all the service of the country — would not be in the utmost need of Your Honour's assistance and require it in every respect. From **England** we have word by the last post that in **Parliament** they had deliberated for three days running on **making a diplomatic mission hither**.
 
@@ -48,7 +48,7 @@ Concerning the **`[...]`** of the Treaty of **`[...]`**, no further deliberation
 
 ## 1653-07-22: De Witt to Van Beuningen, 22 July 1653 (inv. 2:0282R, 0284L; Scheurleer V p. 174)
 
-What the Heer **Beverningk** privately **`[...]`** to me of importance last week is that all affairs in **England** seem to be shaping themselves toward preparing for **General Cromwell either the `[...]` or a `[...]` `[...]`**, and that the **`[...]` `[...]`** will serve only to authorise and confirm it; likewise that it is quite certain that **the King of Spain** has had an offer presented to **Parliament** to **break** [go to war] with **the States General**.
+What the Heer **Beverningk** privately **`[...]`** to me of importance last week is that all affairs in **England** seem to be shaping themselves toward preparing for **General Cromwell either the `[...]` or a `[...]` `[...]`**, and that the **new `[...]`** will serve only to authorise and confirm it; likewise that it is quite certain that **the King of Spain** has had an offer presented to **Parliament** to **break** [go to war] with **the States General**.
 
 ## 1653-01-25: Nanningh Keyser (Copenhagen) to States of Holland / De Witt, 25 January 1653 N.S. (inv. 1531:0019R; 1.01.02 inv. 8464:0200R)
 

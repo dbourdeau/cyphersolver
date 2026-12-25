@@ -16,7 +16,7 @@ Ick hebbe U. Ed. in mijne laetsten geadviseert in wat staet gebraght was het gro
 
 ## 1653-11-18: De Witt to Van Beuningen, 18 November 1653 (inv. 2:0656R; Scheurleer V p. 256)
 
-Op de ouverture bij de heere **Resident** van **Polen** aen **de Staten Generael** gedaen, in mijnen jongsten breeder aengeroert, hebben haer Ed. Groot Mo. door Commissarissen gedaen besoigneren, dewelcke goedtgevonden hebben onder de handt naeder imformatie te doen nemen bij coopluijden handelende **op Polen** voorss., omme daer door des te bequamer te mogen werden gemaeckt om haer Ed. Groot Mo. met kennisse van saecken te mogen voordraegen soodaenige **articulen** als tot **ingredienten** vande voorgeslaegen **alliancie** sullen connen dienen.
+Op de ouverture bij de heere **Resident** van **Polen** aen **de Staten Generael** gedaen, in mijnen jongsten breeder aengeroert, hebben haer Ed. Groot Mo. door Commissarissen gedaen besoigneren, dewelcke goedtgevonden hebben onder de handt naeder imformatie te doen nemen bij coopluijden handelende **op Polen** voorss., omme daer door des te bequamer te mogen werden gemaeckt om haer Ed. Groot Mo. met kennisse van saecken te mogen voordraegen soodaenige **art**[iculen] als tot **ingredienten** vande voorgeslaegen **alliancie** sullen connen dienen.
 
 ⟦Resident Polen de Staten Generael op Polen art ingredienten alliancie⟧
 
@@ -40,11 +40,11 @@ Naedemael de bewuste gewigtige deliberatie **in Engelandt**, gelijck ick U. Ed. 
 
 ## 1653-03-17a: De Witt to Van Beuningen, 17 March 1653, letter 1 (inv. 2:0076R–0077R; Scheurleer V p. 91)
 
-Op U. Edts naest laetste missive, geschreven aen den Heere Griffier Ruijsch, raeckende die saecke van **den viceadmirael hendrick gerritsoon**, waer bij Commissarissen van haer Ho. Mo. geadviseert datmen denselven behoorden te laeten in dienste van **de Coninginne van Sweden** ... insiende die goede affectie en genegentheijt van den voorn. **[...]** ... van wegen **de Staten Generael** soude behooren te vereeren met een jaerlijcx pensioen; Edogh is t' selve laetste poinct bij haer Ed. Groot Mo. seer bedenckelijck geoordeelt uijt vreese dat de voorn. **[...]** daer door bij **de Coninginne van Sweden** t'eenemael in discredit soude geraecken, en van quaede inclinatie suspect werden. De Minister van **Vranckrijck** alhier betoont seer groote genegentheijt tot **uernieuwinge** van **alliantie** en onderbout onder de handt de besoignes alhier vallende opt' selve subject.
+Op U. Edts naest laetste missive, geschreven aen den Heere Griffier Ruijsch, raeckende die saecke van **den viceadmirael hendrick gerritsoon**, waer bij Commissarissen van haer Ho. Mo. geadviseert datmen denselven behoorden te laeten in dienste van **de Coninginne van Sweden** ... insiende die goede affectie en genegentheijt van den voorn. **uiceadmirael** ... van wegen **de Staten Generael** soude behooren te vereeren met een jaerlijcx pensioen; Edogh is t' selve laetste poinct bij haer Ed. Groot Mo. seer bedenckelijck geoordeelt uijt vreese dat de voorn. **viceadmirael** daer door bij **de Coninginne van Sweden** t'eenemael in discredit soude geraecken, en van quaede inclinatie suspect werden. De Minister van **Vranckrijck** alhier betoont seer groote genegentheijt tot **uernieuwinge** van **alliantie** en onderbout onder de handt de besoignes alhier vallende opt' selve subject.
 
-⟦den viceadmirael hendrick gerritsoon de Coninginne [van Sweden] [...] de Staten Generael [...] de Coninginne [van Sweden] Vranckrijck uernieuwinge alliantie⟧
+⟦den viceadmirael hendrick gerritsoon de Coninginne [van Sweden] uiceadmirael de Staten Generael viceadmirael de Coninginne [van Sweden] Vranckrijck uernieuwinge alliantie⟧
 
-## 1653-03-31: De Witt to Van Beuningen, 31 March 1653 (inv. 2:0094L–0095R; Scheurleer V p. 109)
+## 1653-03-31: De Witt to Van Beuningen, 31 March 1653 (inv. 2:0094R–0095R; Scheurleer V p. 109)
 
 Dogh sal bovendien nogh voegen bij t' gunt voorss. is, dat ick U. Edts attachement en continueel verblijff aldaer des te min soude connen goedtvinden, om dat den Heere **[...]** mijns bedunckens soodaenich niet geboren is tot die charge die bij hem wort becleedt, dat deselve en voornaementl. de dienst vant' landt U. Edts assistentie niet ten hoogsten van noode soude hebben, en in allen deele requireren. Uijt **Engelandt** hebben met de laetste post datmen in **het Parlement van Engelandt** drie daegen aen den anderen hadde gedelibereert op een **besendinge herwaerts** aen te **doen**.
 
@@ -70,9 +70,9 @@ Over de **[...]** van het tractaet van **[...]** sijn alsnogh geen naedere besoi
 
 ## 1653-07-22: De Witt to Van Beuningen, 22 July 1653 (inv. 2:0282R, 0284L; Scheurleer V p. 174)
 
-T'geene inde voorleden weecke de Heere **beuerningk** mij int' particulier van consideratie heeft **[...]** is, dat alle saecken sigh in **Engelandt** daer heenen schijnen te schicken, dat **Generael Cromwel off de [...] off een [...] [...]** wort bereijdt; ende dat het **[...] [...]** alleenl. sijn sal tot aucthorisatie en bevestiginge van dien; item dat het wel seecker is dat **de Coninck van Spagnien** heeft doen presenteren aen **het Parlement van Engelandt** om met **de Staten Generael** te **brecken**.
+T'geene inde voorleden weecke de Heere **beuerningk** mij int' particulier van consideratie heeft **[...]** is, dat alle saecken sigh in **Engelandt** daer heenen schijnen te schicken, dat **Generael Cromwel off de [...] off een [...] [...]** wort bereijdt; ende dat het **nieuwe [...]** alleenl. sijn sal tot aucthorisatie en bevestiginge van dien; item dat het wel seecker is dat **de Coninck van Spagnien** heeft doen presenteren aen **het Parlement van Engelandt** om met **de Staten Generael** te **brecken**.
 
-⟦beuerningk geaduisee[...][...] Engelandt Generael Cromwel off de croo[...] off een eev[...]ge dictat[...]re nieuw[...] represent[...]tijff de Coninck van Spagnien het Parlement [van Engelandt] de Staten Generael brecken⟧
+⟦beuerningk geaduisee[...][...] Engelandt Generael Cromwel off de croo[...] off een eev[...]ge dictat[...]re nieuwe represent[...]tijff de Coninck van Spagnien het Parlement [van Engelandt] de Staten Generael brecken⟧
 
 ## 1653-01-25: Nanningh Keyser (Copenhagen) to States of Holland / De Witt, 25 January 1653 N.S. (inv. 1531:0019R; 1.01.02 inv. 8464:0200R)
 

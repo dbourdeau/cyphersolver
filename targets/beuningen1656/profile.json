@@ -36,7 +36,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief 3.01.17 inv. 1536 scan 0032R (3600 px color IIIF)",
     "image_quality": "good",
-    "notes": "AI-reviewed only. Pre-key blind lock confirmed figure-for-figure by an internal blind check (Gemini 4 Carbon, 25 Dec 2026); W07 pos 4 confirmed literal 48 (scribal slip for 46)."
+    "notes": "Pre-key blind lock confirmed figure-for-figure by internal AI checks (Gemini 4 Carbon, 25 Dec 2026); Craig Vander Galien checked W07 g04 by eye, blind (undecidable between 48 and 46, with hidden control 46 right), so ges[c]hreuen stays marked and uncounted. The rest of the figures and readings were checked only by AI models (internal)."
    }
   },
   {
@@ -72,7 +72,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief 3.01.17 inv. 1538 scan 0254R (3600 px color IIIF)",
     "image_quality": "good",
-    "notes": "AI-reviewed only. Pre-key blind lock on 3600 px color scan; W02 and W03 are comma-joined on the page without a colon."
+    "notes": "Pre-key blind lock on 3600 px color scan; W02 and W03 are comma-joined on the page without a colon. Checked only by AI models (internal)."
    }
   },
   {
@@ -108,7 +108,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief 3.01.17 inv. 1537 scan 0019L (3600 px color IIIF)",
     "image_quality": "good",
-    "notes": "AI-reviewed only. Pre-key blind lock confirmed figure-for-figure by an internal blind check (Gemini 4 Carbon, 25 Dec 2026), confirming scribal slips 56 (W01), 55 (W04), and 11 (W07)."
+    "notes": "Pre-key blind lock confirmed by internal AI checks; Craig Vander Galien confirmed W01 g10 = 56 and W04 g02 = 55 by eye, blind (confirming both as scribal slips). The rest of the figures and readings were checked only by AI models (internal)."
    }
   }
  ],
@@ -162,7 +162,7 @@
    "sibling key"
   ],
   "attack": "sibling key",
-  "human_role": "Craig Vander Galien directed the work. AI models transcribed the scans, built the key from sibling glosses, ran held-out and blind figure checks, and prepared the files. AI-reviewed only; no human check of the scans or readings yet.",
+  "human_role": "Craig Vander Galien directed the work and checked eleven disputed signs across the batch by eye, blind, with four hidden control signs (here 1656-03-15 W01 g10 = 56, W04 g02 = 55; 1656-04-16 W07 g04 = undecidable, control 46 right). The rest of the figures and readings were checked only by AI models (internal).",
   "tools": [
    "Python (replay.py, verify_all.py)",
    "DBNL 17th-century Dutch bigram LM"
@@ -206,7 +206,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Internal blind figure check (Gemini 4 Carbon) confirmed every locked digit on 1656-04-16 and 1656-03-15, confirming the four one-digit scribal slips; DBNL 17th-century Dutch bigram controls beat 1,000/1,000 shifted, homophone, and V/C-class nulls on all three letters (p < 0.001).",
+   "what": "Internal blind figure check (Gemini 4 Carbon) plus Craig Vander Galien's blind eye check confirmed W01 g10 = 56 and W04 g02 = 55 on 1656-03-15 (both stay scribal slips) and judged W07 g04 on 1656-04-16 undecidable (stays marked, uncounted); DBNL 17th-century Dutch bigram controls beat 1,000/1,000 shifted, homophone, and V/C-class nulls on all three letters (p < 0.001).",
    "result": "worked"
   },
   {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 172 tokens, 47 types, nl-modern order 4: reading -2.858 per letter; random keys -4.144 (z 7.7); key annealed onto shuffled ciphertext best -2.648 (mean -2.687, z -4.7); annealer on the real text -2.563. Verdict: underdetermined.", "result": "partial"}
@@ -233,7 +233,7 @@
     "who": "vandergalien",
     "role": "new cipher with solution",
     "date": "2026-12-25",
-    "note": "Craig Vander Galien, with AI agents (AI-reviewed only): discovered and transcribed three bare Copenhagen dispatches, recovered the 1656–1658 key from sibling glosses, and verified on sealed holdouts."
+    "note": "Craig Vander Galien, with AI agents: discovered and transcribed three bare Copenhagen dispatches, recovered the 1656–1658 key from sibling glosses, and verified on sealed holdouts. Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs. The rest of the figures and readings were checked only by AI models (internal)."
    },
    {
     "who": "vandergalien",
@@ -251,9 +251,9 @@
   ],
   "gaps": [
    {
-    "item": "1656-04-16 W07 ges[c]hreuen (48 for 46)",
+    "item": "1656-04-16 W07 ges[c]hreuen (g04: 48 vs 46)",
     "blocker": "illegible",
-    "detail": "Confirmed one-group scribal slip in manuscript ink; parallel secret dispatch in 1.01.02 inv. 12586.49 is undigitized."
+    "detail": "Internal models read 48 (scribal slip for 46); Craig Vander Galien's blind eye check judged g04 undecidable between 48 and 46, so it stays marked and uncounted; parallel secret dispatch in 1.01.02 inv. 12586.49 is undigitized."
    },
    {
     "item": "1656-03-15 W01 aenmaenin[g]he (56 for 58), W04 t[e] (55 for 53), W07 disp[o]sitie (11 for 12)",
@@ -279,7 +279,7 @@
     "read_share": 0.941,
     "floor_used": true,
     "summary": "Frederick III's letter to Cromwell about Sweden's alliance overture to Denmark; the Protector has promised a reply on Baltic affairs.",
-    "note": "Read under the short-text floor (16 of 17 cipher words exact; 1 hole is confirmed scribal slip 48->46 in ges[c]hreuen). AI-reviewed only; maintainer reading review pending."
+    "note": "Read under the short-text floor (16 of 17 cipher words exact; 1 hole is ges[c]hreuen, where W07 g04 could not be told by Craig Vander Galien's blind eye check). The rest of the figures and readings were checked only by AI models (internal); maintainer reading review pending."
    },
    {
     "doc": "1657-12-09",
@@ -296,7 +296,7 @@
     "holes": 0,
     "read_share": 1.0,
     "summary": "Lord High Steward Gersdorff interprets English envoy Meadowe's hint as referring to his earlier proposal for an Anglo-Danish alliance, correcting Becker's 1847 Danish paraphrase.",
-    "note": "4 of 4 bare cipher words exact (100%). AI-reviewed only; maintainer reading review pending."
+    "note": "4 of 4 bare cipher words exact (100%). Checked only by AI models (internal); maintainer reading review pending."
    },
    {
     "doc": "1656-03-15",
@@ -313,9 +313,9 @@
     "holes": 3,
     "read_share": 0.786,
     "summary": "Van Beuningen warns that Dutch moves will arouse jealousy in Copenhagen, deter Denmark from armaments, and risk overturning the good disposition of Frederick III and his councillors.",
-    "note": "11 of 14 cipher words exact (12 of 14 in the internal review counting disp[o]sitie); 3 words have confirmed one-digit scribal slips (56->g, 55->e, 11->o). AI-reviewed only; maintainer reading review pending."
+    "note": "11 of 14 cipher words exact; 3 words have one-digit scribal slips (W01 g10 = 56 and W04 g02 = 55 confirmed by Craig Vander Galien's blind eye check; W07 g05 = 11 confirmed by internal AI checks). The rest of the figures and readings were checked only by AI models (internal); maintainer reading review pending."
    }
   ],
-  "notes": "Measured total across transcription.txt: 172 tokens (47 distinct). AI-reviewed only; Craig Vander Galien has not checked the images or readings."
+  "notes": "Measured total across transcription.txt: 172 tokens (47 distinct). Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs. The rest of the figures and readings were checked only by AI models (internal)."
  }
 }

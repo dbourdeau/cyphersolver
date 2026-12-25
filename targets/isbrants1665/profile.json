@@ -22,7 +22,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear copy found in Fruin/Kernkamp/Japikse, Scheurleer Vols. 1–6, Thurloe, Urkunden Vols. 7–8/11–12, or sampled spreads of 1.01.02 inv. 11133–11134; 1.01.02 inv. 7177 and 12585.43, Aitzema Vol. 5 (1665), and Japikse (1900) not checkable online.",
+    "source": "No clear copy found in Fruin/Kernkamp/Japikse, Scheurleer Vols. 1–6, Thurloe, Urkunden Vols. 7–8/11–12, Aitzema Vol. 5 (BSB bsb11055317), or sampled spreads of 1.01.02 inv. 11133–11134; 1.01.02 inv. 7177 and 12585.43 and Japikse (1900) not checkable online.",
     "partial": false
    },
    "length": {
@@ -36,7 +36,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief 3.01.17 inv. 2029 scan 0005L (5000x4084 color IIIF)",
     "image_quality": "good",
-    "notes": "AI-reviewed only. Pre-key blind lock confirmed figure-for-figure (74/74 body figures + P1–P2) by internal blind reader (Gemini 4 Carbon, 25 Dec 2026)."
+    "notes": "Pre-key blind lock (82 tokens: 8 in P1–P2 + 74 in P3–P8) confirmed figure-for-figure by internal AI checks (Gemini 4 Carbon, 25 Dec 2026). Checked only by AI models (internal)."
    }
   },
   {
@@ -58,7 +58,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear copy found in Fruin/Kernkamp/Japikse, Scheurleer Vols. 1–6, Thurloe, Urkunden Vols. 7–8/11–12, or sampled spreads of 1.01.02 inv. 11133–11134; 1.01.02 inv. 7177 and 12585.43, Aitzema Vol. 5 (1665), and Japikse (1900) not checkable online.",
+    "source": "No clear copy found in Fruin/Kernkamp/Japikse, Scheurleer Vols. 1–6, Thurloe, Urkunden Vols. 7–8/11–12, Aitzema Vol. 5 (BSB bsb11055317), or sampled spreads of 1.01.02 inv. 11133–11134; 1.01.02 inv. 7177 and 12585.43 and Japikse (1900) not checkable online.",
     "partial": false
    },
    "length": {
@@ -73,7 +73,7 @@
     "source": "Nationaal Archief 3.01.17 inv. 2029 scan 0003L (5000x4074 color IIIF)",
     "image_quality": "good",
     "corrections": 5,
-    "notes": "AI-reviewed only. Pre-key blind lock updated with 5 single-token settlements from internal blind figure check (Gemini 4 Carbon + Claude Opus 5.6, 25 Dec 2026): seq 12=307, seq 47=28, seq 49=18, seq 70=568 (open-8, unread), seq 93=28; 1 physical ink blot at seq 82."
+    "notes": "Pre-key blind lock updated with 5 single-token settlements from internal blind figure checks (seq 12=307, seq 47=28, seq 49=18, seq 70=568, seq 93=28) and 1 physical ink blot at seq 82. Craig Vander Galien checked seq 32 (confirmed 18, not clear 'is') and seq 70 (undecidable between 560 and 568, stays unread) by eye, blind (with hidden control seq 96=15 right). The rest of the figures and readings were checked only by AI models (internal)."
    }
   }
  ],
@@ -117,7 +117,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
-   "where": "No prior reading found in Fruin/Kernkamp/Japikse, Scheurleer Vols. 1–6, Thurloe, Urkunden Vols. 7–8/11–12, Cyphersolver, or sampled 1.01.02 inv. 11133–11134; Aitzema Vol. 5 (1665), Japikse (1900), and 1.01.02 inv. 7177 / 12585.43 could not be checked online. Key rebuilt from contemporary glosses in later sibling letters of inv. 2029–2030.",
+   "where": "No prior reading found in Fruin/Kernkamp/Japikse, Scheurleer Vols. 1–6, Thurloe, Urkunden Vols. 7–8/11–12, Aitzema Vol. 5 (BSB bsb11055317), Cyphersolver, or sampled 1.01.02 inv. 11133–11134; Japikse (1900) and 1.01.02 inv. 7177 / 12585.43 could not be checked online. Key rebuilt from contemporary glosses in later sibling letters of inv. 2029–2030.",
    "found": "not found",
    "used": false
   },
@@ -127,7 +127,7 @@
    "sibling key"
   ],
   "attack": "sibling key",
-  "human_role": "Craig Vander Galien directed the work. AI models surveyed the archive, locked blind transcriptions, rebuilt the 5-table key from glossed siblings, ran sealed holdout and polyphonic controls, and ran an internal blind figure check. AI-reviewed only; no person has checked the scans or readings yet.",
+  "human_role": "Craig Vander Galien directed the work and checked eleven disputed signs across the batch by eye, blind, with four hidden control signs (here seq 32 = 18 and seq 70 = undecidable 560/568, plus control seq 96 = 15). The rest of the figures and readings were checked only by AI models (internal).",
   "tools": [
    "Python (replay.py, verify_all.py, DBNL word-lattice decoder)"
   ],
@@ -178,7 +178,7 @@
   {
    "date": "2026-12-25",
    "kind": "verification",
-   "what": "Internal blind figure check on 19 cut-outs (Gemini 4 Carbon + Claude Opus 5.6): confirmed 74/74 body figures on 1665-06-24; on 1665-06-03 settled 307 (Sweden), willen, and weeren, but reclassified 560 as unglossed 568 (open 8), leaving 4 open holes (23/27).",
+   "what": "Internal blind figure check on 19 cut-outs (Gemini 4 Carbon + Claude Opus 5.6) plus Craig Vander Galien's blind eye check on seq 32 (confirmed cipher figure 18, not clear 'is', unexplained by key.tsv) and seq 70 (undecidable between 560 and 568, stays unread): 1665-06-24 stays 22/22 (82/82 tokens); 1665-06-03 stays 23/27 (4 holes).",
    "result": "worked"
   },
   {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 176 tokens, 38 types, nl-modern order 4: reading -3.245 per letter; polyphonic: 30% of read tokens differ from their type's commonest value. Verdict: not applicable.", "result": "partial"}
@@ -211,7 +211,7 @@
     "who": "vandergalien",
     "role": "new cipher with solution",
     "date": "2026-12-25",
-    "note": "Craig Vander Galien, with AI agents (AI-reviewed only): discovered two bare Stockholm dispatches of June 1665, rebuilt the 5-column key from sibling glosses, identified the accidental polyphonic mechanism, and decoded both letters."
+    "note": "Craig Vander Galien, with AI agents: discovered two bare Stockholm dispatches of June 1665, rebuilt the 5-column key from sibling glosses, identified the accidental polyphonic mechanism, and decoded both letters. Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs. The rest of the figures and readings were checked only by AI models (internal)."
    },
    {
     "who": "vandergalien",
@@ -234,14 +234,14 @@
     "detail": "Unglossed in inv. 2029–2030."
    },
    {
-    "item": "1665-06-03 P8 code 568",
-    "blocker": "open-codes",
-    "detail": "Internal blind check confirmed open-8 568 (distinct from glossed 560 = correspondentie on 2030:0015L); unglossed in inv. 2029–2030."
+    "item": "1665-06-03 P8 seq 70 (560 or 568)",
+    "blocker": "illegible",
+    "detail": "Internal models read open-8 568 (unglossed), while Craig Vander Galien's blind eye check judged the final digit undecidable between 560 and 568; stays unread."
    },
    {
-    "item": "1665-06-03 P2 seq 32 (18 or 15 before 'om volgens')",
-    "blocker": "illegible",
-    "detail": "Internal blind check did not confirm cursive clear 'is'; held unread."
+    "item": "1665-06-03 P2 seq 32 (cipher figure 18 before 'om volgens')",
+    "blocker": "no-key-material",
+    "detail": "Craig Vander Galien's blind eye check confirmed the cipher figure 18 (not clear 'is'); in key.tsv 18 maps to l/o/z/r (Table 34 slot 18 is unglossed), which does not explain a Dutch word here, so held unread."
    },
    {
     "item": "1665-06-03 P9 seq 82 (ratific[...]atie)",
@@ -266,7 +266,7 @@
     "holes": 0,
     "read_share": 1.0,
     "summary": "Ambassador Terlon reported Swedish intransigence over the Elucidations of Elbing; Sweden's Reichskanzler said Holland would rather have war than give up the Elucidation Treaty and Sweden's king would rather have war than keep it, reflecting a leak of Amsterdam's advice.",
-    "note": "22 of 22 cipher words read (100%; 74/74 body figures confirmed by internal blind check). Polyphonic key: individual words disambiguated by DBNL 17th-century Dutch lattice and context. AI-reviewed only; maintainer reading review pending."
+    "note": "22 of 22 cipher words read (100%; 82/82 tokens confirmed by internal blind check). Polyphonic key: individual words disambiguated by DBNL 17th-century Dutch lattice and context. Checked only by AI models (internal); maintainer reading review pending."
    },
    {
     "doc": "1665-06-03",
@@ -283,9 +283,9 @@
     "holes": 4,
     "read_share": 0.852,
     "summary": "Swedish Privy Councillors invested in the African Company may resist a settlement knowing Sweden cannot provide treaty assistance; Isbrants urges De Witt to consider how to prevent further Anglo-Swedish dealings and treaty ratification.",
-    "note": "23 of 27 cipher words read after internal blind check (4 holes: open codes 551 and 568, doubtful sign 18/15, ink blot in ratific[...]atie). AI-reviewed only; maintainer reading review pending."
+    "note": "23 of 27 cipher words read (4 holes: open code 551, undecidable 560/568, confirmed cipher figure 18 unexplained by key.tsv, ink blot in ratific[...]atie). Craig Vander Galien checked seq 32 and seq 70 by eye, blind; the rest of the figures and readings were checked only by AI models (internal); maintainer reading review pending."
    }
   ],
-  "notes": "Measured total across transcription.txt: 179 numeric tokens plus 1 BLOT. AI-reviewed only; Craig Vander Galien has not checked the images or readings."
+  "notes": "Measured total across transcription.txt: 179 numeric tokens plus 1 BLOT. Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs. The rest of the figures and readings were checked only by AI models (internal)."
  }
 }

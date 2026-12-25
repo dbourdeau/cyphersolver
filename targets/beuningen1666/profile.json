@@ -61,7 +61,7 @@
   },
   {
    "id": "beuningen4dec1665",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Nationaal Archief (The Hague), Archief Johan de Witt 3.01.17, inv. 1881, scans 0094R–0096L (bare cipher on 0094R ll. 39–43; unprinted)",
    "date": "4 December 1665",
    "year": 1665,
@@ -78,7 +78,7 @@
     "location": [
      "none"
     ],
-    "source": "no clear copy found in 1.01.02 inv. 6781, 11134, 3272, 4847 (3272:0986L-R & 4847:0118R quote the already-glossed Caribbean concert clause verbatim without naming 'sint christoffel'); parallel Ruysch letter of 4 Dec 1665 in 1.01.02 inv. 12587.170 not checkable online",
+    "source": "no clear copy found in 1.01.02 inv. 6781, 11134, 3272, 4847 or Aitzema Vol. 5 (BSB bsb11055317) (3272:0986L-R & 4847:0118R quote the already-glossed Caribbean concert clause verbatim without naming 'sint christoffel'); parallel Ruysch letter of 4 Dec 1665 in 1.01.02 inv. 12587.170 not checkable online",
     "partial": false
    },
    "length": {
@@ -92,7 +92,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief 3.01.17 inv. 1881 scan 0094R (3600 px color IIIF)",
     "image_quality": "good",
-    "notes": "AI-reviewed only. 15 tokens under indicator T.; open-8 '68.' confirmed blind (B05 sure) after Pass-1 lock misread it as '60'."
+    "notes": "15 tokens under indicator T.; g02 pos 7 is disputed between 60 (Craig Vander Galien on a tight crop) and 68 (AI models on the whole line) and held unread pending a whole-line eye check. The rest of the figures and readings were checked only by AI models (internal)."
    }
   }
  ],
@@ -170,7 +170,7 @@
     "plaintext matching",
     "key matching"
    ],
-   "what": "Supplement 2026-12-25 (vandergalien, AI-reviewed only): rebuilt 35 three-digit Paris 1665–1667 nomenclator codes from 14 glossed NA letters (sealed holdouts 1881:0090R & 1884:0106R–0107L: 403/405 = 99.51%, 15/15 codes), resolving 334 = Engelandt on 15 Jan 1666, and read unprinted 4 Dec 1665 (1881:0094R, 'sint christoffel', 2/2 = 100%).",
+   "what": "Supplement 2026-12-25 (vandergalien): rebuilt 35 three-digit Paris 1665–1667 nomenclator codes from 14 glossed NA letters (sealed holdouts 1881:0090R & 1884:0106R–0107L: 403/405 = 99.51%, 15/15 codes), resolving 334 = Engelandt on 15 Jan 1666, and read unprinted 4 Dec 1665 (1881:0094R: 1/2 exact 'sint', 'christ[...]ffel' disputed on g02 pos 7 pending whole-line eye check).",
    "result": "worked"
   }
  ],
@@ -205,7 +205,7 @@
     "who": "vandergalien",
     "role": "solution",
     "date": "2026-12-25",
-    "note": "Craig Vander Galien, with AI agents (AI-reviewed only; supplement_2026-12-25/): discovered and read unprinted bare passage 'sint christoffel' (2/2) on 3.01.17 inv. 1881:0094R (4 Dec 1665).",
+    "note": "Craig Vander Galien, with AI agents (supplement_2026-12-25/): discovered and read unprinted bare passage on 3.01.17 inv. 1881:0094R (4 Dec 1665; 1/2 exact 'sint', 'christ[...]ffel' disputed on g02 pos 7 pending whole-line eye check). Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs. The rest of the figures and readings were checked only by AI models (internal).",
     "covers": "4 December 1665 (inv. 1881:0094R)"
    },
    {
@@ -237,10 +237,10 @@
    "key.tsv",
    "supplement_2026-12-25/key_paris_1665_1667.tsv"
   ],
-  "fraction_read": 0.714,
+  "fraction_read": 0.571,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "5 of 7 cipher words across the three texts (warrofua's 3/4 on 15 Jan 1666 and 0/1 on 9 Jul 1666, untouched, plus 2/2 on 4 Dec 1665 in supplement_2026-12-25/). Note that key_paris_1665_1667.tsv also resolves 334 = Engelandt on 15 Jan 1666 (15 gloss witnesses).",
+  "fraction_read_source": "4 of 7 cipher words across the three texts (warrofua's 3/4 on 15 Jan 1666 and 0/1 on 9 Jul 1666, untouched, plus 1/2 exact on 4 Dec 1665 in supplement_2026-12-25/ with christ[...]ffel held disputed pending whole-line eye check). Note that key_paris_1665_1667.tsv also resolves 334 = Engelandt on 15 Jan 1666 (15 gloss witnesses).",
   "gaps": [
    {
     "item": "The code number 334",
@@ -256,6 +256,11 @@
     "item": "Other passages in this cipher",
     "blocker": "not-attempted",
     "detail": "Listed in research/hunt_2026-12-23/print_runs2/held.json."
+   },
+   {
+    "item": "beuningen4dec1665.g02 pos 7 (60 vs 68 in christ[...]ffel)",
+    "blocker": "illegible",
+    "detail": "Disputed between 60 (Craig Vander Galien on a tight crop) and 68 (AI models on the whole line); not counted as exact pending whole-line eye check."
    }
   ],
   "texts": [
@@ -304,13 +309,13 @@
     "reading": "supplement_2026-12-25/reading.md",
     "translation": "supplement_2026-12-25/translation.md",
     "language": "nl",
-    "state": "read",
+    "state": "read in part",
     "cipher_markup": "⟦⟧",
     "cipher_words": 2,
-    "holes": 0,
-    "read_share": 1.0,
-    "summary": "Van Beuningen warns of English threats to French colonies on Saint Christopher (St. Kitts) and proposes a joint Franco-Dutch Caribbean concert; left margin orders the passage omitted from copies.",
-    "note": "2 of 2 bare cipher words exact (100%, 'sint christoffel'); 0 slips. AI-reviewed only; maintainer reading review pending."
+    "holes": 1,
+    "read_share": 0.5,
+    "summary": "Van Beuningen warns of English threats to French colonies on Saint [Christopher] (St. Kitts) and proposes a joint Franco-Dutch Caribbean concert; left margin orders the passage omitted from copies.",
+    "note": "1 of 2 bare cipher words exact (50%, 'sint'); g02 pos 7 is disputed between 60 (Craig Vander Galien on tight crop) and 68 (AI models on whole line), so 'christ[...]ffel' is not counted as exact pending whole-line eye check. The rest of the figures and readings were checked only by AI models (internal); maintainer reading review pending."
    }
   ]
  }

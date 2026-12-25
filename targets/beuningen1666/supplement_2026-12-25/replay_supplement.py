@@ -31,7 +31,7 @@ def groups():
         s = s.strip()
         if s and not s.startswith("#"):
             lab, ind, rest = s.split(" ", 2)
-            out.append((lab.split(".")[0], ind, re.findall(r"\d+", rest)))
+            out.append((lab.split(".")[0], ind, re.findall(r"\d+|DISPUTED", rest)))
     return out
 
 
@@ -42,7 +42,7 @@ def mechanical():
     table = key()
     res = {lab: [] for lab in LABELS}
     for lab, ind, toks in groups():
-        res[lab].append([(f"{ind}.{t}", table.get(f"{ind}.{t}")) for t in toks])
+        res[lab].append([(f"{ind}.{t}", None if t == "DISPUTED" else table.get(f"{ind}.{t}")) for t in toks])
     return [(lab, res[lab]) for lab in LABELS]
 
 
