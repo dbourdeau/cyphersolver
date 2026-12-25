@@ -1,6 +1,6 @@
 # German General Staff → Military Attaché at Athens, November 1915 – January 1916 (catalogue 12028, NARA RG 242 T1022 Roll 854)
 
-Status: read in part. Twelve telegrams, 624 of 698 groups have a value (89.4%). Part 1 (five telegrams, this file): 367 of 411 (89.3%); 29 December 1915 is read, the other four in part. Part 2 (seven telegrams, `NOTES_part2.md`): 257 of 287 (89.5%); 16 December 1915 is read, five in part, 14 January 1916 is decoded, not read. Catalogue: 12028.
+Status: read in part. Eighteen telegrams, 836 of 917 groups (91.2%). Part 1 (five telegrams, this file): 367 of 411 (89.3%); 29 December 1915 is read, the other four in part. Part 2 (seven telegrams, `NOTES_part2.md`): 257 of 287 (89.5%); 16 December 1915 is read, five in part, 14 January 1916 is decoded, not read. Part 3 (six telegrams, `NOTES_part3.md`): 212 of 219 (96.8%); five are read, 2 January 1916 in part. Catalogue: 12028.
 
 Five German General Staff (Abteilung III b / Nachrichtenoffizier Berlin) code telegrams forwarded through Admiralstab der Marine, Dezernat B 3, to the German military attaché at Athens, read in the **Athens variant (`Punkt = 25742`)** of the **Yellow "Mackensen" Satzbuch** (reconstructed and published by George Lasry on The WWI Cipher Repository, https://ww1ciphers.com/chapter/satzbuch-mackensen) together with its embedded **12-pair self-reciprocal letter involution** (https://ww1ciphers.com/chapter/satzbuch-mackensen-letter-groups).
 
@@ -71,6 +71,7 @@ All nine frames were transcribed directly from native-resolution TIFF crops and 
 - 42 groups on 38 lines of the book - blocker: open-codes; the lines have no published value
 - two groups with exchanged figures, `88513` and `21438` - blocker: open-codes; read as `88531` and `21348`
 - part 2: 26 groups on 23 lines without a published value - blocker: open-codes; list in `NOTES_part2.md`
+- part 3: six groups of telegram 14 without a published value, and `65414` in telegram 18 - blocker: open-codes; the table has *Bedenken* for `65414`, the reading *Bedeckung*
 - part 2: `54078`, a place name, twice on ff. 280-281 - blocker: open-codes; its page is not placed in the book
 - part 2: two slips of the clerk, `47241` and `68811` - blocker: open-codes; read as `67241` and `68841`
 
@@ -107,6 +108,10 @@ The letter key was found from the scans of roll 854 before the contributor knew 
 
 The seven telegrams of part 2 were read twice, separately, on the same day. The reading here is that of Vincent Johansson (PR #3548, 14:31 UTC, the first one published). Brice Dudout published another one in PR #3561 at 15:52 UTC; the text says that it was finished before PR #3548 was open. The two have the same 287 groups, after a correction on f. 443 (`78084`, *Schweiz*). They use the same published book, so the agreement checks the copying and not the values. The review added `decryption_part2.txt`, `reading_de_part2.md` and `translation_en_part2.md`, taken from the contributor's files. It did not see the scans.
 
+## Review of PR #3707 (25 December 2026)
+
+The six telegrams of part 3 are also on The WWI Cipher Repository since 24 December 2026, as the contributor states; part 3 is counted as a second, separate reading. The review ran the script and the verifier (both correct). It counts `65414` as a hole, so 212 of 219 groups. It did not see the scans or the pages of the repository. It added `decryption_part3.txt`, `reading_de_part3.md` and `translation_en_part3.md`, taken from the contributor's files.
+
 ## Sources & Attribution
 
 - National Archives and Records Administration (NARA), RG 242, Microfilm Publication T1022, Roll 854 (NAID `336609854`), frames `310–312`, `438–439`, `447–448`, `475`, and `488`.
@@ -121,3 +126,7 @@ The seven telegrams of part 2 were read twice, separately, on the same day. The 
 
 - **Part 2 files:** `NOTES_part2.md`, `reading_part2.md`, `athen1915_part2_messages.tsv`, `athen1915_part2_key_attested.tsv`, `athen1915_part2_involution_key.tsv`, `athen1915_part2_verified.json`, `replay_athen1915_part2.py`, and `verify_athen1915_part2.py` decode the remaining seven catalogued Roll 854 frames (`ff. 280-281, 410, 443-445, 457, 477, 521, 539`; `257/287` = `89.5%` exact ciphered groups: `athen1915-09` read in full at `100.0%`, five read in part, and `athen1915-11` classified as *decoded, not read*).
 - **Part 1 erratum applied above:** `athen1915-02` (`f.438/439`) tables (`athen1915_messages.tsv`, `athen1915_key_attested.tsv`, `athen1915_verified.json`) have been updated directly from `80753/86553/88453` (`a538=b538`) to `30753/36553/38453` (`a533=b538`), and `verify_athen1915.py` passes cleanly.
+
+## Part 3 Extension (`athen1915-13` through `athen1915-18`)
+
+- **Part 3 files:** `NOTES_part3.md`, `reading_part3.md`, `athen1915_part3_messages.tsv`, `athen1915_part3_key_attested.tsv`, `athen1915_part3_involution_key.tsv`, `athen1915_part3_verified.json`, `replay_athen1915_part3.py`, and `verify_athen1915_part3.py` decode the six remaining Roll 854 Athens Mackensen frames (`ff. 450, 482, 520, 542, 549, 551`; `213/219` = `97.3%` exact ciphered groups: five read in full at `100.0%` and `athen1915-14` read in part at `91.0%`), completing all 18 Roll 854 Athens telegrams (`athen1915-01` through `athen1915-18`).

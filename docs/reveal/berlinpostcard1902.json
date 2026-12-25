@@ -2,9 +2,9 @@
  "slug": "berlinpostcard1902",
  "anchor": "the-reading",
  "title": "The whole message, eleven lines",
- "caption": "The eleven lines of the postcard's message, decoded sign by sign with key.json from transcription.txt. Signs marked doubtful (amber) take the letter the reading needs (for example b where the key gives t, u where it gives d, r for the ch sign in Karte); the key itself is not changed. Question marks are signs the key does not value. The dateline in clear is not included.",
+ "caption": "The eleven lines of the postcard's message, decoded sign by sign with key.json from transcription.txt. Amber signs take the letter the reading needs where the key gives another or no second word confirms it: ä in hätte, sch in schon, r in Karte, z in zusammen. Question marks are signs without a settled value. The dateline in clear is not included.",
  "unit": "signs",
- "key_note": "A hand-drawn German sign alphabet of 22 signs, partly recovered: the key is partial and the b/t and d/u signs are not told apart.",
+ "key_note": "A hand-drawn German sign alphabet, 21 signs with values: partly recovered. The look-alike signs for b and t, and for d and u, were separated by measuring them on the photograph.",
  "tokens": [
   {
    "g": "A",
@@ -60,8 +60,8 @@
   },
   {
    "g": "H",
-   "p": "?",
-   "cls": "unk"
+   "p": "p",
+   "cls": ""
   },
   {
    "g": "D",
@@ -110,9 +110,9 @@
    "cls": ""
   },
   {
-   "g": "C",
+   "g": "b",
    "p": "b",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
@@ -158,9 +158,9 @@
    "cls": ""
   },
   {
-   "g": "C",
+   "g": "b",
    "p": "b",
-   "cls": "unc"
+   "cls": ""
   },
   {
    "g": "I",
@@ -221,11 +221,6 @@
    "cls": ""
   },
   {
-   "g": "",
-   "p": "?",
-   "cls": "plain"
-  },
-  {
    "g": "P",
    "p": "i",
    "cls": "",
@@ -253,19 +248,15 @@
    "cls": ""
   },
   {
-   "g": "M",
+   "g": "u",
    "p": "u",
-   "cls": "unc"
+   "cls": ""
   },
   {
-   "g": "",
-   "p": "-",
-   "cls": "plain"
-  },
-  {
-   "g": "C",
+   "g": "b",
    "p": "b",
-   "cls": "unc"
+   "cls": "",
+   "w": 1
   },
   {
    "g": "D",
@@ -328,7 +319,7 @@
   {
    "g": "Ä",
    "p": "ä",
-   "cls": ""
+   "cls": "unc"
   },
   {
    "g": "C",
@@ -336,7 +327,7 @@
    "cls": ""
   },
   {
-   "g": "c",
+   "g": "C",
    "p": "t",
    "cls": ""
   },
@@ -404,7 +395,7 @@
    "cls": ""
   },
   {
-   "g": "s",
+   "g": "C",
    "p": "t",
    "cls": ""
   },
@@ -415,9 +406,9 @@
    "w": 1
   },
   {
-   "g": "M",
+   "g": "u",
    "p": "u",
-   "cls": "unc"
+   "cls": ""
   },
   {
    "g": "g",
@@ -581,9 +572,9 @@
    "w": 1
   },
   {
-   "g": "C",
+   "g": "b",
    "p": "b",
-   "cls": "unc"
+   "cls": ""
   },
   {
    "g": "D",
@@ -601,9 +592,9 @@
    "cls": ""
   },
   {
-   "g": "C",
+   "g": "b",
    "p": "b",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
@@ -660,9 +651,9 @@
    "w": 1
   },
   {
-   "g": "C",
+   "g": "b",
    "p": "b",
-   "cls": "unc"
+   "cls": ""
   },
   {
    "g": "D",
@@ -872,11 +863,6 @@
    "cls": ""
   },
   {
-   "g": "",
-   "p": "?",
-   "cls": "plain"
-  },
-  {
    "g": "S",
    "p": "w",
    "cls": "",
@@ -946,9 +932,9 @@
    "cls": ""
   },
   {
-   "g": "M",
+   "g": "u",
    "p": "u",
-   "cls": "unc"
+   "cls": ""
   },
   {
    "g": "R",
@@ -957,7 +943,12 @@
    "w": 1
   },
   {
-   "g": "M",
+   "g": "E",
+   "p": "?",
+   "cls": "unk"
+  },
+  {
+   "g": "u",
    "p": "?",
    "cls": "unk"
   },
@@ -972,45 +963,40 @@
    "cls": "unk"
   },
   {
-   "g": "H",
-   "p": "?",
-   "cls": "unk",
+   "g": "D",
+   "p": "e",
+   "cls": "",
    "w": 1
   },
   {
-   "g": "D",
-   "p": "?",
-   "cls": "unk"
+   "g": "H",
+   "p": "p",
+   "cls": ""
   },
   {
    "g": "Q",
-   "p": "?",
-   "cls": "unk"
+   "p": "h",
+   "cls": ""
   },
   {
    "g": "E",
-   "p": "?",
-   "cls": "unk"
+   "p": "r",
+   "cls": ""
   },
   {
    "g": "A",
-   "p": "?",
-   "cls": "unk"
+   "p": "a",
+   "cls": ""
   },
   {
-   "g": "J",
-   "p": "?",
-   "cls": "unk"
+   "g": "D",
+   "p": "e",
+   "cls": ""
   },
   {
-   "g": "",
-   "p": "-",
-   "cls": "plain"
-  },
-  {
-   "g": "",
-   "p": "!",
-   "cls": "plain"
+   "g": "L",
+   "p": "m",
+   "cls": ""
   }
  ]
 }

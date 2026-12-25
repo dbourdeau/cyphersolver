@@ -1,0 +1,187 @@
+# Reading
+
+The sentences that hold a cipher word, by leaf and line. **CAPITALS** are cipher, letter for letter; [? ] marks a word that is not read or is doubtful. The clear Latin was read once by eye and is only a guide. ~ is a bar for -m or -um, ' a hook for -er.
+
+- 1r.2: Aqua fortis ad album sic fit et erit bonum elixir Recipe **VITRIOLI** et alius ana j fertonem salis nitri j libram singula contere
+- 1r margin: et **VITRIOLI** ana 2 2 et distilla per allembicum cum toto
+- 1r margin: Aqua fort [con] darin sich all metall salviern Recipe **SALIT'** et [...] ana 2 2 et distilla per
+- 2v.5: Cupri et sicut limaturam munda et misce cum quatuor partibus Mercurii **VIVI** terendo in mortario cum modico sale et aceto acerrimo quousque simul
+- 4r.15: et in finita ad rubeum. Recipe Solis et **LUNE** ana et veneris dimidiam partem illorum unius fac fluere in cancrido (?) expost
+- 4v.19: habebis solem perfectum ad omne opus ad rubeum. Recipe **VENERE~** et funde in sulphur tritum et fac frigescere expost lava materiam
+- 11r.1: pone uncias salis armoniaci et quartam unciem ale **BROT** et dimidiam salis **NITRI** bene tritti Et saturno per duas horas bene dimisso ad ignem
+- 11r.6: Sal armoniacum fit hoc modo Accipe sanguinis hominis libram **AIN** et libras duas salis **COIS~** et sex libras aque communis et omnia simul misce et distempera
+- 11r.13: Sy vis facere alebrot accipe unciam salis **COIS~** purificati et unciam unam salis **[?GEMENI]** et unam unciam salis alkali que omnia simul trita pone
+- 11r.19: sepilli et duabus unciis succi mente et duabus unciis succi **CELIDONIE** et duabus unciis folii rose et duabus unciis succi garrofilate
+- 11v.14: et fiet lapis rubens et de hoc lapide proice super **cuPRUM** .i. ramum et fiet **AURU** cuius una pars super centum hec herba nascitur in ripis
+- 11v.19: eius citrinus et ipsius odor sicut musci et habet lac simile **CROCO** Recipe aquam huius herbe quam terendo et comprimendo extrahe et pone
+- 12r.2: in aurum optimum Et de hoc accipe partem unam et pone super **PLUBU~** et fiet aurum Et de radice eiusdem herbe extrahe succum
+- 12r.6: unge ferrum arridum et exinde molificabit fietque **LUNAM** Et de hac **LUNA** pone super **MERC~m** et fiet lapis Accipe de foliis eius et sicca et pone
+- 12r.9: Accipe de foliis eius et sicca et pone inde super **[?AC]** **ARGENT~rum** et fiat aurum Et si exinde super es posueris fiet Luna
+- 12r.14: miscueris et in urina posueris de ipso usque ad octo **DIESE** quotidie liberis pondere .j. ij vel karrubie omnes albi pilli
+- 12v.2: fac de predicto auro secundum ex ipsa herba fieri **ANULU~** in quo ponas unam de margaritis quas cinxisti in quo fac sculpi
+- 13r.7: impossibile est unam speciem in aliam transmutari Si enim **SOLU~** different secundum magis et minus tunc non esset dubium quod possent
+- 13r.11: natura manente sicut patet discurrendo per singula que differunt **SOLU~** secundum magis et minus Quod autem **SOLUS** differant secundum magis et minus potest declarari per multa sensata
+- 13r.14: et minus potest declarari per multa sensata primo quia **AUR~** non invenitur in minera sed colligitur ex minera eris per magnam
+- 13r.17: minera eris per magnam distantiam nam in loco minere eris **AUR~** non invenitur sed in fluviis currentibus per mineram et longe distantibus
+- 13r.20: longe distantibus ab ipsa quasi per duas dietas invenitur **AUR~** Examinandum ergo est quod actione aque et actione astrorum
+- 13r.23: actione astrorum per longum tempus purificatum est et factum est **AUR~** Non differt ergo nisi in puritate ab [...] unde
+- 13v.1: est [...] Non differt ergo nisi in puritate ab **AURO** unde in liquefactione eius invenimus quod ibi sunt multe superfluitates
+- 13v.12: in una minera inveniuntur plura metalla ex eadem enim minera extrahitur **PLUMBUM** et **STAGNU~** hoc ergo signum est quod non differet unum ab alio nisi
+- 13v.15: unum ab alio nisi sicut perfectum ab imperfecto Item **AURUM** de payela est magis album unde subtrahitur ab eo de **ARGENTO** Item aliud signum quia videmus quod ex stagno vel **pLUMBO** quod steterit super domos longo tempore extrahitur **ARGENTU~** et purificatur Et sic oportet quod in **METALES** invenitur commixtio Ergo quia in eodem loco generationis generantur et
+- 14r.16: sit valde viscosa quod patet quia liquefiunt et liquefacta **SOLUNTO~** in propriis naturis Modus ergo est ut inveniatur quoddam corpus
+- 14v.5: calidum humidum alterum enim calidum est in ferreo et alterum in aliis **METALIS** hoc autem calidum quod debet perficere metalla non potest sumi nisi
+- 14v.7: calidum quod debet perficere metalla non potest sumi nisi ex **MERCURIO** de **AURO** enim non potest sumi quia densum valde nec per calcinationem
+- 14v.11: nec per aliquid aliud redit enim ad naturam suam **AURAM** liquefactum et datur sibi forma a frigido Oportet autem quod
+- 14v.18: ut eius calidus sit proportionabile calidis aliorum et hoc est **MERCURIUS** Ex hoc enim elicitur calidum terreum quod oportet addi in habentibus
+- 14v.21: in habentibus calidum adustum Si quis ergo sciret huiusmodi (struck out: MCURIus) diminutum Elicitur etiam ex **MCURIO** putrefacto calidum humidum quod oportet addi in habentibus calidum adustum
+- 15r.3: in habentibus calidum adustum Si quis ergo sciret huiusmodi **MCURIus** putrefacere et ex eo calidum proportionale metallis elicere ita quod
+- 15r.6: elicere ita quod bene proportionaret calidum cuiusque **METALO** bene sciret **METAL** adinvicem transmutare Sed hoc est difficillimum Nam difficile est primo
+- 15r.8: transmutare Sed hoc est difficillimum Nam difficile est primo **MCURIU~** putrefacere quia non putrescit nisi mortificetur difficile est autem mortificare
+- 15v.13: Si ergo arbores transmutantur adinvicem quia videmus quod sapor piri recipit **SAPOREM~** pomi multo magis in metallis potest fieri transmutatio in eis
+- 18r.21: possidebunt corda Et ideo vocatur hic ignis elyxir **VITE** nec tamen est elyxir alkimie quia hoc est
+- 18v.1: nec tamen est elyxir alkimie quia hoc est de **SANGUINE** putrefacto istud vero non fit de putrefacto
+- 18v.3: non fit de putrefacto . quis sciens de **[?SANG~]** putrefacto natura humana nimis abhorreret huiusmodi
+- 18v.18: Ad cognoscendum Azurrum Ultramarinum R. **VER~** candens et pone desuper de illa minera
+- 19r.1: Ut vas cupreum appareat argenteum et diu duret R. **TERRE** **TENACIS** et sanguinis **PORCINI** cineris sarmentorum et argentivivi et proportionabiliter conficias
+- 19r.11: Ut metalla rubea appareant argentea R. argillam sive pulverem **TEGILAR~rum** et distempera cum **SALIUA** tua ieiuno stomacho et cum hoc misce
+- 19r.14: et distempera cum [...] tua ieiuno stomacho et cum hoc misce **ARGENT~** **VIVUM** et frica . Ut portes prunas et ferrum
+- 19r.16: et ferrum ignitum in manu sine lesione R. **ARGENT~** **VIVUM** et pone in aceto fortissimo ibidem dimittendo
+- 19r.19: in aceto fortissimo ibidem dimittendo donec totum **ARGENT~** **VIVUM** consumatur postea pone in ipso sucum portulace
+- 19v.2: ferrum et prunas . Ad congelandum mercurium R. **SUCC~** **ELLEBORES** albi et nigri et sucum capucie et tere pone
+- 19v.9: Aqua que congelat mercurium R. aceti fortissimi clare **ORI** (written again above the same word struck out) bene agitate mercurii an. iij distilla . **ACET~** et claram per alembicum et in ea pone mercurium
+- 19v.16: cetera metalla mercurium congelat et ardet sicut aqua ardens R. **NUCIS** **MUSCHCATI** garioffiliarum **GALANGE** cardamomi cubebarum macis grana paradisi cinamomi
+- 20v.9: R. salis gemme salis communis alluminis de rozia an. uncia j. **SALARMON~e** uncias ij ponantur ad distillandum omnia bene trita
+- 20v.12: distillandum omnia bene trita . Aqua valde incisiva et corossiva R. **VITRIOLI** **SALNITRI** an. tere subtiliter et in urinali sublimatorio ad ignem
+- 21r.4: quam corrositatem convertit in aquam currentem ut ferrum stagnum **ARGENT~** **AURUM** etc. R. **VITRIOLI** romani **SALNITRI** aluminis rozie **SALARMON~e** an. partem j Salis communis partes ij calcis vive
+- 21r.20: ab omni metallo purgans putredinem vulnerum et rumpens carnes R. **SALLIT'** **VITRIOLI** romani cinabrii an. libram s. omnia pista
+- 21v.19: congelat et firmum et maliabile facit R. pulveris vini libram j urina **PUEROR~rum** decem annorum vel hominis qui bibat vinum libras vj
+- 21v.21: urina [...] decem annorum vel hominis qui bibat vinum libras vj **TRITA** **SULVER** et misce cum urina predicta et aliquantulum buliat
+- 22r.20: aceti fortissimo clare ovi bene agitate mercurii an. uncias iij . distilla **ACCETO** clarificandum per alembico et in ea pone mercuri et
+- 22v.11: Aqua que dealbat valde faciem et congelat perfecte mercurium R. **SALARM~rum** **SALNITRI** **SALALCHALI** an. libram s. fac pulverem de quolibet et misce
+- 23r.5: dieibus deinde extrahe et reckande quia est aqua vere congelationis **MERCURI** sine aliqua sublimatione vel congelatione vel mortificatione
+- 23r.15: quia mutat es in fermentum et convertit eum in perfectam **LUNAM** Et cum illa preparabis omnia corpora ad verissimam lunam
+- 23r.17: omnia corpora ad verissimam lunam vallet etiam ad **SOLLEM** si illut talle lunificum preparetur
+- 23r.21: dissolve euforbium in aquam per diem et noctem et fac bulire **MERCUR~rum** cum illa aqua et move frequenter et mortificabitur
+- 23v.8: calcinabis Aquam augmentans pondus operis solis R. **PLUMBI** **MERCURI** **ARSENICI** foliati an. uncias iij Saturnus liquefac et intus proijce
+- 23v.12: proijce mercurium et simul contere postea adde **ARSENIC~** pulverizata et misce simul et pone in pulvere
+- 23v.21: Ad faciendum adzurum finissimum ultramarinum R. plures **VIRGAS** **LUNE** perfecte et pone in vase vitreato et obtura bene
+- 24r.4: in una die et nocte erit factum et **ARGENT~** nihil consumetur et hoc est bone . Oleum somniferum
+- 24v.6: rubicundissima colorabitur in solem . Aqua ad idem R. **VEL** **TAURI** et **VEL** hyrci et distempera ambo in aceto malorum granatorum
+- 25r.2: libram j. et s. et misce simul deinde R. **CORALI** rubei amiddi salis armoniaci **VRUMENTI** nati parvi cum grano et herba an. uncia j.
+- 25r.19: marchasitam auream bene lavatam et vitrum citrinum et **TUCIA~** quod dicitur calamina et salem **ARMANI** **ACA~** de omnibus an. uncia j. postea R. **VITRIOLI** romani uncias iij in aluminis marochini uncias iij et
+- 26r.10: et proijce in virgam auream quia erit aurum optimum R. limaturam **AURI** **CALCHI** **SULPHUR~rum** **MARCURI** et salis communis an. Omnia ista misce simul et coque
+- 26r.12: an. Omnia ista misce simul et coque et colaet fiet **SOL** Ad solem faciendum de saturno . R. granam
+- 26r.14: solem faciendum de saturno . R. granam de qua tingitur **SCARLETU~** et est nobilis tinctura ad solem et terra suaviter
+- 26v.4: mutat uncias 80 saturni purgati in solem . Tinctura ad solem R. **VITRIOLI** viridis eris salis armoniaci an. uncia j. boli **ARMENI** lapidis ematitis an. uncias ij omnia pulverizentur subtilissime
+- 27v.6: in virgulis et permitte refrigerari . Ad bonum solem faciendum R. **VITRIOL** **TUCIE** an. uncias ij salis armoniaci uncia s. storacis calamite
+- 27v.16: et tolle medicinam de qua pone partem j. supra sex **VEN'~rum** et lune et erit optimum et melius operabitur super lunam
+- 27v.17: et erit optimum et melius operabitur super lunam **PUR~** sine venere . Ad solem R. es conditum et laminas
+- 28r.1: Color mirabilis ad rubeum R. coralles **[?RAT]** integros non perforatos et fac de eis pulverem subtilissimum
+- 28v.6: hoc tria impossibilia fieri non possunt ab aliquo nisi ab ista . R. **CALCECUMENON** et mitte in ignem ut fiat rubeum et extingue in oleo communi
+- 29r.7: purga in oleo . Ad solem imperatoris R. adipem cerebrum **SANGBINEM** et **[?CERNEM]** **[?ADEBASI]** et incide et pisa omnia simul ad distillandum et accipe
+- 29r.9: et incide et pisa omnia simul ad distillandum et accipe **CAPITELLUM** factum de cinere vitis et calce corticum et cinere quercus
+- 29r.13: colatum per pannum et salem communem aliquantulum preparatum et **ALCALI** et **ARMONIAC~** an. uncias 14 Omnia hec pista cum uncias iij
+- 30r.9: alborum lapidum de quo in vitriant vitriarii urceos melius esset Tunc R. **[?CEGI]** libram j. bene purificati et commisce bene cum libris quattuor limature
+- 30v.15: sic sol florenorum . Opus solis optimum R. calcucecumenon **CROCI** **MARTIS** calcis solis [sign] an. tere subtiliter et imbibe
+- 31r.5: Modus alter bonus ad solem Recipe flores **ALTEE** flores **GENESTRE** ana libram .i. pista et pone sub fimo cum
+- 31v.7: Postea Recipe iterum de mercurio vivo uncia .i. et de **SULfuRO** **VIVO** uncia ii. et misce ista duo ad ignem bene
+- 31v.11: misce bene simul et incorpora cum eis salem **COEM~** praeparatum et bene pulverizatum uncia iiii **BORACIS** petre uncia s. misce bene simul omnia et pone
+- 31v.15: bene lutati cum luto sapientie in vesica (struck out: VITRI) Et pone ad ignem et dimitte comburere per diem
+- 32r.1: Accipe quod ex **OUA** vis et videas quod omnino sit acutum ex illo
+- 32r.3: ex illo potest nasci gallus Sed de **OUO** sive acutie fit galina que medium ab illis **OUIS** recedat et ab illa cubatione Et quando pullus
+- 32r.15: in pondere et appone uncia 10 de sale **ALCHULI** Et appone uncia 10 de urina que sit de
+- 32v.14: eam et proiice feces deinde Recipe unum **VITR~** quod ita factum sit et in funde aquam
+- 33r.3: acetum bonum boni vini et impone vivum **ARGENT~** quod mortificare vis et dimitte ista diu et
+- 33r.6: usque quo vivum argentum fumiget Et postquam vivum **ARGEN~** in aceto purificatum fuerit bene et diu tunc
+- 33r.11: bonum et aptum ad terendum et terre super eo vivum **ARGENT~** multum bene et diu et tunc dimitte sic
+- 33v.15: induratum et mortificatum deinde Recipe de illo argento vivo et **MORTIVICAT'** quantum vis et de vivo argento non mortificato tantum
+- 34r.2: tantum de crudo et millesies tantum de **VENERE** et liquefac in una testo et appone illam
+- 34r.7: deus in secula seculorum amen Deinde Recipe de **ARGENTO** **VIVO** **MORTIVICATA** partem .i. et de crudo centum partes et
+- 34r.20: deinde minutim scindantur et in domo **VITREA** huius forme ponantur et domus de plata vitrea
+- 34v.17: extingue in aqua frigida et in **VENIS** **LUNA~** purissimam etc. Multiplicatio accipe duos partes dicti pulveris
+- 35r.17: Accipe duas partes rubei pulveris et pone super **DECE~** partes albi pulveris et pone in domo ut prius
+- 35v.3: sive feminae demum tinge et laudo Recipe **OUA** yrundinum quod vis et pone sub fimo per
+- 35v.9: Recipe uncia ii istius pulveris et uncia .i. **ALUMINIS** iameni et misce simul et de isto pulvere
+- 35v.12: proiice unam partem super ho. erit purgati **VUSI** Et eveniet recta **LUNA** in albedine et etiam ad cinericium Opus molendini
+- 35v.15: Opus molendini fac malgama ex una parte **IOVIS** et una mercurii **VIVI** loti cum aceto Et in modo lavandi debet
+- 36r.10: fortem et pone receptaculum ut recolligas totam **IOVIS** substantiam et mercurii vivi deinde habeas partem .i.
+- 36r.12: vivi deinde habeas partem .i. limature optime **[?LUE~]** et malgama cum tribus partibus dicti mercuri elevati
+- 36r.14: tribus partibus dicti mercuri elevati a **IOVA** mitte in molendinum et suptilla quantum potest postea
+- 36r.18: alius partes dicti mercurii distillate a **IOVE** et lune optime et pone ad fermentandum duabus
+- 36v.9: ut scis vel descensionis Es sic purgatur Recipe **LAMINAS** suptiles antiquas et equali mensura incisas Et Recipe
+- 36v.11: antiquas et equali mensura incisas Et Recipe pulverem **VITRI** et salis **COIS~** praeparate ana et pene misce simul et fac
+- 36v.15: stratum quetentur grossum et desuper pone laminam **ERIS** et super laminam de dicto pulvere ita gradatim
+- 37r.8: album et purum dulce et sonans sicut vera **LUNA** Tunc cum medicina supradicta medicinetur videlicet ponendo partem
+- 37r.15: Ad faciendum solem de luna Recipe octavem **SPAGNOL~** et funde ipsum novem vicibus in oleo communi
+- 37v.13: sol optimus Ad faciendum Resalgar Recipe **ARSENICI** uncia ii **VITRIOLI** uncia .i. **CALCIS** uncia i salnitri uncia .i. **MARCURI** **[?OTOD]** cum spuds uncia .i. terende terantur et cum
+- 37v.20: desiccentur ad solem et postea sublimeentur vel aliter Recipe **ARSENICI** salnitri [...] vini de quolibet uncia i
+- 38r.1: vel aliter Recipe [...] sal nitri **CALCIS** vini de quolibet uncia .i. et simul terantur et
+- 38r.6: es Recipe salis communis praeparati partem .i. **RESALGARI** partem .i. pulverize omnia simul et pone in
+- 38v.3: hac aqua que tali modo fit Recipe **URINA** puerorum libras iiii tartari pulverizati salis **COIS~** ana libram .i. sal armoniaci uncia iiii olei
+- 38v.7: sal armoniaci uncia iiii olei communis libram s. **MELLIS** libram .i. Buliant omnia simul quousque ad tertiam
+- 38v.16: sicut decet mistionibus supradictis Ad idem Recipe farine **TRITICI** **MELIS** et capitelles fortis ana hec omnia simul incorpora
+- 39r.7: acquiret Modus congelandi mercurium ut deo facias **LUNAM** bonam et feram Recipe de **MCURIO** loto et depurato in oleo pulletto uncia .i.
+- 39r.9: loto et depurato in oleo pulletto uncia .i. **STAGNI** liquefacti uncia ii et ista duo simul fac
+- 39r.14: vel in compositione que fit ex aceto tucia **ARSENICO** sale armoniaco et **SULVURE** nino In his compositis simul fac bulire diu
+- 39v.2: Ad faciendum lunam de Jove Recipe libram .i. de **IOVE** **MCURI** uncia .i. Et purga prius dictum Jovem liquefaciendo
+- 39v.4: prius dictum Jovem liquefaciendo ad ignem deinde misce **MCURI~** cum **IOVE** Et postea accipe de succo limoncellorum et extingue
+- 39v.6: postea accipe de succo limoncellorum et extingue predictum **IOVEM** cum **MCURI~** 12 vicibus in succo predicto qualibet vice succum
+- 39v.14: necesse Anima saturni sic fit Recipe libram .i. **MINII** et pone in aceto distillato ter et fac
+- 39v.21: partem .i. aqua mercurio et aliam partem aqua **SULVURIS** et aliam partem aqua **ARSENI** Que omnia misce simul et appone circa dimidiam
+- 40r.1: [...] et aliam partem aqua **CI** Que omnia misce simul et appone circa dimidiam
+- 40r.3: partem aqua bone lune omnia bone in vase **VITRI** et claude **VITR~** et taliter conglutinetur superius calefaciendo cum igne vel
+- 40v.6: Aqua vero in quam debet proiici sic fit Recipe **CALCIS** nino libram i salis gemme uncia iiii **ALLUMIS** roze uncia 4 aluminis zucharini uncia iiii aceti
+- 41r.1: tere eam suptiliter et adde sibi mercurium sublimatum et salem **ARMAN~rum** sublimatum ana libram s. Et modus praeparandi mercurium
+- 41r.3: libram s. Et modus praeparandi mercurium et salem **ARMANri** sublimatum quantum vis et sublima ipsum cum sale
+- 41r.6: et erit sicut cristallus Simili modo sublima salem **ARMAri** et eiusdem(?) obtima Et sal qui debet poni cum praedictis
+- 41v.11: serva in vase mundo vitri bene clauso deinde Recipe salis **ALCHALI** libras x et tere ipsum et madefac cum
+- 43v.4: invenitur in magna copia in loco ubi foditur **MERCUR~rum** et focatur mater mercurii Item in districtu
+- 43v.10: Ad congelandum mercurium Recipe mercurii extingtum cum **SAL** et **ACETO** et pone in cruxolo Et pone desuper pulverem
+- 43v.12: pone in cruxolo Et pone desuper pulverem **LUNATICE** et nappelli et indurabitur valde ita ut possit
+- 43v.14: ita ut possit malleari Item alius modus Recipe **STEGNI** uncia ii et cola ipsum et proice ipsum
+- 44r.12: argenti. Ad indurandum stagnum Recipe **ACETI** albi libras 4or salis armoniaci libram j et bullias simul
+- 48v.17: ponendo secum hec .s. sepum serpentinum salem **ARMANI~rum** et viride es. Ad vivificandum mercurium qui est in cinobrio Recipe libram j
+- 49r.3: distillato in quo sit dissoluta quarta pars salis **ARMANI~rum** et mercurius omnino vivificabitur. Eodem modo ut credo fieret
+- 49r.12: eiusdem. Nota quod si mercurius cum modico **SOPO** **ARIETIS** teratur statim mortificatur et erit pulvis de quo pulvere
+- 49v.3: vivum herba cicuta parat materiam mercurii et **SATURNI** ad solem et (struck out: lund) lunam secundo similiter capitolo ex ipsa
+- 49v.4: ad solem et lunam secundo similiter capitolo ex ipsa et **ACETO** [cipher?: .S.] Item Amantilla id est valeriana succus et pulvis constringit
+- 50r.15: fundetur. Sublimatio mercuri a sale et at **RAMENTO** est ut accipe de **EO** quantis vis et contere ipsum cum equali sui de
+- 50r.17: quantis vis et contere ipsum cum equali sui de **ATRAMENTO** et sibi equali de sale et sic sale dissolutum in
+- 50v.14: lune que etiam dealbat et quare figit fermiculum Recipe salis **NITRI** **VITRIOLI** romani cinabri ana partem j et .S. distilla per alembicum
+- 50v.19: ampulam vitria caute que bene clausa servetur. Cum autem operari **VOLVERIS** pannas mercurius in dicta aqua et calcinabitur in instanti
+- 51r.15: Aqua probata que cetera corpora disoluit in hora Recipe **MERCURI** sublimata salarmoniaci sublimati ana unciam j terantur et sub fimo
+- 51r.22: ana unciam S. Conteras omnia cum sale gemme salearmoniaca sale **ALCA** [...] et aceto forti ana unciam j
+- 51v.1: cum sale gemme salearmoniaca sale [...] = **LLI** et aceto forti ana unciam j hoc facto omnia distilentur
+- 51v.13: figit vermilionem id est cinabrium sic fit Recipe **SALIT'** et **CINOBRI** amborum ana partem j vitrioli romani partem j salarmoniaci partem S
+- 52v.16: rubificatur ad similitudinem uzifur. Et si ceraveris **CINAPRUM** cum aqua predicta in qua prius sit luna soluta
+- 54r.6: tollit et consolidat plagas hoc modo fit Recipe **VITRIOLI** romani libram j aluminis iameni libram j **salNIT'** libras ii cinobrii libras iii salarmoniac libram S vel j
+- 55r.10: dealbatur et fixum reperitur. Recipe mercurium sublimatum et **VITRIOLUM** et tantum salis **COIS~** cum quibus tere mercurium super marmor terando cum urina
+- 55r.15: decies iterando quod est secretum magnum funde **PLUMB~** et proiice in oleo de amigdalis amaris et diu bullire
+- 55v.5: quam nunquam audisti. Ad faciendum de **PLUMBO** argentum vivum Recipe **PLUMBI** et fac de eo laminas et reconde in aliquo vase
+- 55v.14: dicitur quod virtute salis et inclusionis in terra **PLUMBUM** solvitur et convertitur in argentum vivum. Argentum vivum sic extrahitur
+- 56r.11: super fundum vasis. Ad idem tale de plumbo quantum vis **LIMAILUD** **UL~** incide vel rade postea ipsum pone in aquam fortem
+- 56r.18: Jove mercurium et etiam de saturno Recipe libram j **IOV~rum** et libras ij mercurii funde prius iovem et eo fuso
+- 57r.11: ceresit et alio modo laybac Recipe **CERUSE** (struck out: UC) Kibrit ana simul tere et pone in vitro sibi apto
+- 58v.4: recipe parum urine pueri virginis et recipe de sal **PREPARATO** et mitte in urina pueri aliquantulum et dimitte stare
+- 59r.12: salem Alkali si perfecte cognoscere volueris ipsum in **ACCETO** album mitte et ibi aliquantulum stare permittas et postea
+- 60v.14: et in aliam civitatem sarracenorum appellant ipsum **BERACH** et credunt ipsum esse alumen Et etiam in partibus
+- 61v.4: permutavi Si vis ipsum perfecte cognoscere Recipe salem **[?NATICUM]** et mitte ipsum super unam prunam cum erit supra
+- 63r.10: et ad salsedinam trahit Elleprot itta sit Recipe tartarum **[?RAT]** et sanguinem hominis ruffi **ARSENICUM** rubeum Alexandrinum salarmoniac parum **MARCHASITE** auree alumen (struck out: sanen) sannuerii sal gemmem boracem petrosum
+- 63r.15: sal gemmem boracem petrosum et de salli **ALCHALI** vitrato et de sale qui venit de Tuniso
+- 63v.4: Sy vis recte cognoscere ellebrot Recipe ipsum et super **PRUNA~** mitte et statim comburetur et fiet cinis niger
+- 63v.12: Tartarum 25 lot 2 quintl Allun 5j lott **VITRIOLU** 5j lot **SalISNITRI** 5j lot et fac de istis omnibus aquam fortem
+- 64r.7: fixationem lune optimam et probatam Item pone de **SATURNO** in testam et fundatur et pone de **VITRO** similiter trito et dum **UITR~** coloratur ammove et appone aliud hoc reitera
+- 64r.11: reitera tribus vicibus aut quatuor donec quarta pars **SATURNI** consumetur quo facto exhe(re) et mitte in frigidari(um)
+- 64r.16: extingue semper in acceto in quo solutum est tercia partes **SALM~rum** hoc fac novies post Recipe de lune partes
+- 64r.18: partes ij et funde in tigillo et in pone partem unam **SATURNI** et fac
+- 64v.2: extingue novies in acceto forti deinde Recipe lunam cum **SATURNO** mixtam et pone ad cinericium et fac evaporare **SATURNU~** et reperies lunam ponderosam et surdam Si autem
+- 64v.6: vis ut maneat fixa ponderosa et surda Recipe **SATNI~** prius praeparati et super ipsum funde adhuc novem
+- 64v.13: ut supra deinde pone lunam ad examen **SATNUM~** evapora et reperies lunam tuam fixam et ponderosam
+- 64v.21: Das hienach geschr(ieben) hab ich vom **STAINBOT**
+- 67r.19: tunc fit aurum perfectissimum cum auro Arellios Nota fixacionem Cynobrii **[?SLEGL]** Recipe unam partem salis gemmis et duas partes vitriolli
+- 74r.1: Nota g[r]am p. m. .. **STAINBOT** Recipe Sal ac et Sal gemme ana
+- 86v.18: sic fac usque erunt quattuor libre et poteris facere (end sign) Item ad indurandum ferrum recipe lumbricos terre
+- 97r.13: modo recipe az bene purgati et contunde bene partes duas **SULVUR~** partem unam et tritum et pone in testa devitreata
+- 98r.9: Ad fixandum cinobrium recipe limaturam eris combusti cum **SULfURE** et in pasta cum clari ovi et de ista pasta fac stratum
+- 100r.1: In[..]and[um] diligentissime **STAINBOT** Hec elixir vite est plus divinum censendum quam humanum que aqua vite spiritualis
+- 120v.1: Item fur den stain nym **MERATICH** a klain wurflat gesnitten vnd tue in in ain new

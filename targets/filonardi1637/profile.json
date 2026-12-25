@@ -130,7 +130,7 @@
    "syllabic",
    "nomenclator"
   ],
-  "summary": "Papal Secretariat of State cipher, continuous digits without separators. The digit 6 is a null; the rest reads as two-digit tokens (letters with homophones, syllables and digraphs such as de, di, del, per, con, non, che, re, st, se, in, qu; nulls 10-15, 17, 18, 31, 81, 83) and three-digit nomenclator codes (337 cardinal, 529 legato, 294 arcivescovo, 853 Sua Maestà, 934 Vostra Signoria, 339 Card. Antonio, 477 chi). Key v2 is UNVALIDATED (failed its pre-registered test).",
+  "summary": "Papal Secretariat of State cipher, continuous digits without separators. The digit 6 is a null (except in 62 = men); the two-digit groups 10-19 are nulls that mostly fall between words; the rest reads as two-digit tokens (letters with homophones, syllables and small words such as de, di, del, dal, nel, per, con, non, che, chi, gli, et, st, se, in, qu) and three-digit codes for words, names and titles (775 Re, 777 Re di Francia, 779 Re di Polonia, 337 Cardinale, 335 Cardinalato, 294 Arcivescovo di Gnesna, 730 Sua Santità / Nostro Signore, 853 Sua Maestà, 934 Vostra Signoria, 529 Legato, 257 quanto, 255 quando, 254 questo/a). The key is UNVALIDATED (three pre-registered tests failed; best 0.808 against a bar of 0.85).",
   "symbol_kind": "digits",
   "digit_groups": {
    "separation": "contiguous"
@@ -177,15 +177,17 @@
    "character-agreement scorer with 200 permuted keys (dudout/tools/v2/run_f188.py)",
    "reading sheet classifier (dudout/tools/v2/fiche.py)",
    "blind sign plate (dudout/planche-0212/)",
-   "decoder v3 with character trigram model and reading sheet v3 (dudout/tools/v3/m4.py, fiche3.py)"
+   "decoder v3 with character trigram model and reading sheet v3 (dudout/tools/v3/m4.py, fiche3.py)",
+   "full digit-by-digit alignment, decoder v4 and test on the spent f. 188 (dudout/v4/tools/)"
   ],
-  "sessions": 5,
+  "sessions": 6,
   "first_date": "2026-12-02",
-  "last_date": "2026-12-03",
+  "last_date": "2026-12-22",
   "human_role": "Brice Dudout ordered and paid for the photographs from the Bibliothèque-musée Inguimbertine, chose the target, set the rules (blind transcription, key frozen and stamped before one held-out measure, Daniel Bourdeau's 95 % rule, images kept private), decided to record the failed key as an unvalidated reading, and answered the blind sign plate; AI agents transcribed, built the key, measured and wrote up.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
-   "Claude Fable 5.2 (Anthropic) by API, one independent advisory run after the measure; its proposals are integrated as probable readings in sheet v3"
+   "Claude Fable 5.2 (Anthropic) by API, one independent advisory run after the measure; its proposals are integrated as probable readings in sheet v3",
+   "Claude Opus 5.6 (Anthropic), agent run by Brice Dudout (keys v4 and v5, 22 Dec 2026)"
   ]
  },
  "solution": [
@@ -264,13 +266,33 @@
     "plaintext matching",
     "contextual inference"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Key v4 rebuilt by full alignment of ff. 92, 87 and 174 with their contemporary decipherments; protocol hashed locally before the run; one measure on f. 188, already used once for key v2: 0.808 vs best of 200 permuted keys 0.491 (mean 0.386), margin +0.318; bar >= 0.85 and >= max + 0.30: FAIL (first count missed). Losses are mostly codes that occur only in f. 188 (Ambasciatore, negotio, Ministri, Congregatione, heretici, Roma).",
+   "result": "failed",
+   "technique": [
+    "plaintext matching",
+    "beam/DP decoding",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "After the measure, ten codes read on f. 188 added (key v5, never measured) and the words recounted: 871/1,135 = 76.7 % matched letter for letter (sheet v3: 57.3 %).",
+   "result": "partial",
+   "technique": [
+    "plaintext matching"
+   ]
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Each letter has its contemporary decipherment pasted with it; key v2 was rebuilt by aligning three letters with them and tested once on a fourth, held out: it FAILED (0.693 < 0.85; margin +0.294 < +0.30). The content is existing; the key, unvalidated, is the only contribution. Maintainer review (round 12, 5 Dec 2026): the text is filed as decoded, not read, because the sense comes from the contemporary decipherments and the key is unvalidated; the method stays the key-recovery one.",
+  "method_basis": "Each letter has its contemporary decipherment pasted with it; key v2 was rebuilt by aligning three letters with them and tested once on a fourth, held out: it FAILED (0.693 < 0.85; margin +0.294 < +0.30). Key v4 (22 Dec 2026), rebuilt by full alignment, was tested once on the same, already spent page and FAILED again (0.808 < 0.85; margin +0.318). The content is existing; the key, unvalidated, is the only contribution. Maintainer review (round 12, 5 Dec 2026): the text is filed as decoded, not read, because the sense comes from the contemporary decipherments and the key is unvalidated; the method stays the key-recovery one.",
   "first_break": false,
   "contribution": [
    "transcription",
@@ -281,16 +303,16 @@
    "contemporary decipherment"
   ],
   "validation": {
-   "date": "2026-12-02",
+   "date": "2026-12-22",
    "verdict": "fail",
-   "file": "dudout/mesure-f188/RESULTAT-f188-v2.md",
-   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): character agreement 0.693 on f. 188 vs best of 200 permuted keys 0.399 (mean 0.313); margin +0.294; bar >= 0.85 and >= max + 0.30: FAIL on both counts. Earlier v1 on f. 87: 0.564 vs 0.219, FAIL. No system-A pair is left untouched in the photographs, so no further independent test is possible."
+   "file": "dudout/v4/RESULTAT-f188-v4.json",
+   "notes": "Contributor's pre-registered test (not docs/_validate.py), key v4: character agreement 0.808 on f. 188 vs best of 200 permuted keys 0.491 (mean 0.386); margin +0.318 (met), bar 0.85 (missed): FAIL. f. 188 was not untouched: it had been measured once with key v2 (0.693 vs 0.399, FAIL), and the author of v4 knew the published notes on it. Earlier v1 on f. 87: 0.564 vs 0.219, FAIL. No system-A pair is left untouched in the photographs."
   },
-  "fraction_read": 0.573,
+  "fraction_read": 0.767,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/fiche/MOTS-SURS-v3.json (tools/v3/mots_surs.py over sheet v3, 3 Dec 2026), owner's rule of 19 Nov 2026: only SURE words count; a word with any probable, restored or unresolved letter is a hole. Sure words 654/1,141 = 57.3 % (sheet v2: 634/1,141 = 55.6 %); spent f. 188: 101/167 = 60.5 %. For reference only, labelled: sure + probable words 797/1,141 = 69.9 %; sure letters 3,976/5,521 = 72.0 %; sure + probable letters 4,381/5,521 = 79.4 %. Key v3 = key v2 plus the proposals of an independent reading by Fable (Anthropic API); letters given only by a Fable value are probable. Construction pages are in-sample, so optimistic; no new measure.",
-  "key_file": "dudout/cle/KEY-SYSA-v3.json",
+  "fraction_read_source": "dudout/v4/MOTS-SURS-v5.json (dudout/v4/tools/fiche5.py, 22 Dec 2026): words of the contemporary decipherment that key v5 gives letter for letter, 871/1,135 = 76.7 %; anything else is a hole. By page: f. 92 303/369, f. 87 290/418 (abridged reference), f. 174 150/185, f. 188 128/163. All pages are in-sample for v5, so optimistic; with key v4, before any use of f. 188, that page gives 116/163 = 71.2 %. Sheet v3 (3 Dec 2026): 654/1,141 = 57.3 %. The word split differs slightly between the two counts (1,135 and 1,141).",
+  "key_file": "dudout/v4/KEY-SYSA-v5.json",
   "sign_check": [
    {
     "date": "2026-12-02",
@@ -317,14 +339,14 @@
   ],
   "gaps": [
    {
-    "item": "Key v2 failed its one held-out test; no untouched system-A pair is left in the photographs",
+    "item": "Keys v2 and v4 failed their tests on f. 188; no untouched system-A pair is left in the photographs",
     "blocker": "no-key-material",
     "detail": "A new system-A letter of Ms 437 (or of the same nunciature) with its decipherment would allow one new pre-registered test"
    },
    {
-    "item": "Names and terms still missing from the rebuilt nomenclator (Nostro Signore, Gnesna, Ministri, Congregatione, Santa Sede) and rare two-digit tokens (41, 01, 51, 91, 19)",
+    "item": "Rare tokens and codes without a sure value (41, 91, 81, 750, 801) and digits lost or misread at line ends",
     "blocker": "open-codes",
-    "detail": "Fable's proposals (70, 72, 62, 78, 71, 338, 282, 341/314) are in key v3 as probable values, not measured"
+    "detail": "Key v5 covers the codes that recur; codes seen once rest on one place"
    },
    {
     "item": "System B (ff. 200-201r, 219-221r, November-December 1637)",
@@ -332,9 +354,9 @@
     "detail": "Another, alphanumeric cipher; contemporary decipherments probably on 201r and 221r"
    },
    {
-    "item": "Decoder v3 drift left: 337 inside \"evento\", 477 not taken in \"richiesta\", 339 inside \"Cappelle Regie\"",
+    "item": "Decoder v4 still slips inside some words (rare codes taken across word limits)",
     "blocker": "not-attempted",
-    "detail": "Decoder v3 (3 Dec 2026) is a reading aid, not a test"
+    "detail": "See the unmatched words listed in dudout/v4/DECODE-v5.txt"
    },
    {
     "item": "Conditions of use of the Inguimbertine photographs (order SBM/26.[261]) and the 16 thumbnails of ff. 174r and 188r sent to Fable by API",
@@ -350,15 +372,15 @@
      "dudout/transcription/A_f92r_01-11.txt",
      "dudout/transcription/B_f92r12-21_f92v.txt"
     ],
-    "decryption": "dudout/DECODE-v3.txt",
+    "decryption": "dudout/v4/DECODE-v5.txt",
     "contemporary": "dudout/transcription/CLAIR-f93r-v1.txt",
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "it",
     "state": "decoded, not read",
-    "read_share": 0.602,
+    "read_share": 0.821,
     "summary": "The King of Poland's request that the Archbishop of Gniezno be made a cardinal to bless his wedding: only five legatine deputations for royal weddings are found in the Secretariat of Briefs; no cardinal was ever created for it; the Archbishop as primate can bless it himself.",
-    "note": "Construction page (in-sample): sure words 222/369 = 60.2 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 1,486/1,813 letters read by sense = 82.0 % (35 given only by a Fable value, probable); sure + probable words 266/369. Sheet v2: 1,407/1,813 letters read by sense = 77.6 %; words fully read 236/369.",
+    "note": "Key v5 (22 Dec 2026, unvalidated, in-sample): 303/369 words letter for letter = 82.1 %. Before that: Construction page (in-sample): sure words 222/369 = 60.2 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 1,486/1,813 letters read by sense = 82.0 % (35 given only by a Fable value, probable); sure + probable words 266/369. Sheet v2: 1,407/1,813 letters read by sense = 77.6 %; words fully read 236/369.",
     "clear_markup": "«»",
     "reading_review": {
      "grade": "B",
@@ -376,15 +398,15 @@
      "dudout/test-f87/C_f87r.txt",
      "dudout/test-f87/D_f87v.txt"
     ],
-    "decryption": "dudout/DECODE-v3.txt",
+    "decryption": "dudout/v4/DECODE-v5.txt",
     "contemporary": "dudout/test-f87/CLAIR-f88r-v1.txt",
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "it",
     "state": "decoded, not read",
-    "read_share": 0.514,
+    "read_share": 0.694,
     "summary": "Dispensation asked in Spain for the King's marriage to a sister of the Emperor-elect; Rome will not create a cardinal expressly to bless the wedding; the nuncio is to stay uncommitted on a legate.",
-    "note": "Construction page (in-sample) and the contemporary decipherment is abridged: sure words 215/418 = 51.4 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 1,469/1,997 letters read by sense = 73.6 % (55 given only by a Fable value, probable); sure + probable words 260/418. Sheet v2: 1,350/1,997 letters read by sense = 67.6 %; words fully read 217/418; first cipher run only.",
+    "note": "Key v5 (22 Dec 2026, unvalidated, in-sample): 290/418 words letter for letter = 69.4 %. Before that: Construction page (in-sample) and the contemporary decipherment is abridged: sure words 215/418 = 51.4 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 1,469/1,997 letters read by sense = 73.6 % (55 given only by a Fable value, probable); sure + probable words 260/418. Sheet v2: 1,350/1,997 letters read by sense = 67.6 %; words fully read 217/418; first cipher run only.",
     "clear_markup": "«»",
     "reading_review": {
      "grade": "B",
@@ -401,15 +423,15 @@
     "transcription": [
      "dudout/construction-f174/T_f174r.txt"
     ],
-    "decryption": "dudout/DECODE-v3.txt",
+    "decryption": "dudout/v4/DECODE-v5.txt",
     "contemporary": "dudout/construction-f174/CLAIR-f174v-v1.txt",
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "it",
     "state": "decoded, not read",
-    "read_share": 0.62,
+    "read_share": 0.811,
     "summary": "The protectorship of Sweden, vacant after Cardinal Magalotti's death: if Cardinal Antonio has not asked for it, Barberini puts forward Cardinal Sant'Onofrio, his uncle.",
-    "note": "Construction page (in-sample): sure words 116/187 = 62.0 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 773/904 letters read by sense = 85.5 % (71 given only by a Fable value, probable); sure + probable words 146/187. Sheet v2: 696/904 letters read by sense = 77.0 %; words fully read 131/187.",
+    "note": "Key v5 (22 Dec 2026, unvalidated, in-sample): 150/185 words letter for letter = 81.1 %. Before that: Construction page (in-sample): sure words 116/187 = 62.0 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 773/904 letters read by sense = 85.5 % (71 given only by a Fable value, probable); sure + probable words 146/187. Sheet v2: 696/904 letters read by sense = 77.0 %; words fully read 131/187.",
     "clear_markup": "«»",
     "reading_review": {
      "grade": "B",
@@ -426,15 +448,15 @@
     "transcription": [
      "dudout/holdout-f188/E_f188r.txt"
     ],
-    "decryption": "dudout/DECODE-v3.txt",
+    "decryption": "dudout/v4/DECODE-v5.txt",
     "contemporary": "dudout/holdout-f188/CLAIR-f188v-v1.txt",
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "it",
     "state": "decoded, not read",
-    "read_share": 0.605,
+    "read_share": 0.785,
     "summary": "The nuncios' claim to precede the King's brothers, citing what was granted to the Danish ambassador: Filonardi may sound out the ministers without a formal negotiation; the request to keep heretics out of the royal chapels is with the Holy Office.",
-    "note": "Held-out page, read only after the failed measure: sure words 101/167 = 60.5 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 653/807 letters read by sense = 80.9 % (47 given only by a Fable value, probable); sure + probable words 125/167. Sheet v2: 565/807 letters read by sense = 70.0 % (545 sure, 20 probable, 80 restored, 162 unresolved); words fully read 102/167.",
+    "note": "Key v5 (22 Dec 2026, unvalidated, in-sample): 128/163 words letter for letter = 78.5 %. Before that: Held-out page, read only after the failed measure: sure words 101/167 = 60.5 % (owner's rule: probable = hole). Sure + probable, labelled, for reference: sheet v3 653/807 letters read by sense = 80.9 % (47 given only by a Fable value, probable); sure + probable words 125/167. Sheet v2: 565/807 letters read by sense = 70.0 % (545 sure, 20 probable, 80 restored, 162 unresolved); words fully read 102/167.",
     "clear_markup": "«»",
     "reading_review": {
      "grade": "B",
@@ -467,6 +489,6 @@
    }
   ],
   "provenance": "mixed",
-  "notes": "UNVALIDATED: the key failed the pre-registered one-shot test (0.693 < 0.85; margin +0.294 < +0.30). No new text is claimed: every letter carries its contemporary decipherment. Recorded at Brice Dudout's request as an unvalidated reading (sheet v3 of 3 Dec 2026, with Fable's proposals as probable readings: 57.3 % of the cipher words sure, spent f. 188 60.5 %; sure + probable letters 79.4 %, labelled, for reference; sheet v2: 55.6 % sure words). Key v3 was never measured. System B not read. No images: the Inguimbertine reuse form is not signed."
+  "notes": "UNVALIDATED: the key failed the pre-registered one-shot test (0.693 < 0.85; margin +0.294 < +0.30). No new text is claimed: every letter carries its contemporary decipherment. Recorded at Brice Dudout's request as an unvalidated reading (sheet v3 of 3 Dec 2026, with Fable's proposals as probable readings: 57.3 % of the cipher words sure, spent f. 188 60.5 %; sure + probable letters 79.4 %, labelled, for reference; sheet v2: 55.6 % sure words). Key v3 was never measured. 22 Dec 2026: key v4, rebuilt by full alignment, failed its test on the spent f. 188 (0.808 < 0.85); key v5 (v4 plus ten codes from f. 188, not measured) gives 76.7 % of the words. System B not read. No images: the Inguimbertine reuse form is not signed."
  }
 }

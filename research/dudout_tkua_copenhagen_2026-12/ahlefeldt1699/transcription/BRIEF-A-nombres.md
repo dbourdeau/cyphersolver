@@ -1,7 +1,7 @@
 # Brief A — transcription aveugle des NOMBRES (berlin-1699)
 Réponds en français. Images PRIVÉES (archives danoises) : ne les copie nulle part, ne les publie pas ; pas de navigateur, pas de réseau.
 
-Bandes recadrées : /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/berlin-1699/crops/vNNNx_bK.jpg (NNN = vue sur 3 chiffres, x = g page gauche / d page droite, K = bande 1 à 4 de haut en bas ; les bandes se chevauchent d'environ 120 px : une ligne répétée au bord d'une bande n'est transcrite qu'une fois).
+Bandes recadrées : $WORK/crops/vNNNx_bK.jpg (NNN = vue sur 3 chiffres, x = g page gauche / d page droite, K = bande 1 à 4 de haut en bas ; les bandes se chevauchent d'environ 120 px : une ligne répétée au bord d'une bande n'est transcrite qu'une fois).
 
 Le chiffre est fait de nombres de 1 à 3 chiffres séparés par des virgules. Au-dessus des lignes de nombres, une autre main a écrit des mots (déchiffrement). CONSIGNE STRICTE : tu transcris SEULEMENT LES NOMBRES, à l'aveugle ; ne lis pas, ne transcris pas, ne mentionne pas les mots écrits au-dessus, ni le sens. Le texte allemand en clair sur une ligne de nombres est remplacé par « / » (une barre par passage en clair). Aucune hypothèse de clé.
 

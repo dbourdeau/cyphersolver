@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "villa1914",
- "title": "Two Pancho Villa telegrams, March and June 1914",
+ "title": "Three telegrams of Pancho Villa's side, March to June 1914",
  "documents": [
   {
    "id": "march",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo CMXV, CMXV.31.3092.3-6",
    "date": "3 March 1914",
    "year": 1914,
@@ -29,6 +29,32 @@
    "transcription": {
     "by": "mixed",
     "source": "Ashton Allen with OpenAI Codex and Python, from CEHM images as cited in NOTES.md."
+   }
+  },
+  {
+   "id": "may",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo CMXV, CMXV.33.3231.2-2",
+   "date": "16 May 1914",
+   "year": 1914,
+   "country": "Mexico",
+   "route": "Francisco Villa, Hipólito, to General F. Ávila, Ciudad Juárez",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "may-transcription.tsv"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/33/3231/2-2/CMXV.33.3231.2-2.0001.jpg"
    }
   },
   {
@@ -64,9 +90,9 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Two-digit groups. Some assignments rely on matching grid rows or context.",
+  "summary": "Two-figure numbers from one grid: the 30 letters of the Spanish alphabet in order in three rows of ten; row figures 1, 6, 9 / 2, 5, 8 / 3; column figures in the order 6 3 1 9 4 2 8 5 0 7.",
   "symbol_kind": "digits",
-  "distinct_symbols": 43,
+  "distinct_symbols": 46,
   "diacritics": "unknown",
   "homophones": "unknown",
   "nomenclator": "unknown",
@@ -76,26 +102,21 @@
  "outcome": {
   "class": "read in part",
   "method": "key recovered based on adjacent plaintext",
-  "key": "partial",
+  "key": "recovered",
   "validation": {
-   "verdict": "not applicable",
-   "notes": "The March text supplies part of the key used on itself. No formal independent validation is claimed.",
-   "date": "2026-11-22"
+   "verdict": "pass",
+   "notes": "March and June fix the order of the columns. The numbers 11, 29 and 63, which they do not have, get the letters that the telegram of 16 May needs (al Ing. Bonilla como).",
+   "date": "2026-12-25"
   },
-  "notes": "March is a consistency check. June starts from adjacent pencil plaintext.",
-  "fraction_read": 0.8571428571428571,
+  "notes": "The class of June decides the class of the folder.",
+  "fraction_read": 0.875,
   "fraction_read_method": "measured",
-  "fraction_read_source": "17/18 and 7/10 under the preferred readings; 16/18 and 6/10 under the stricter counts.",
+  "fraction_read_source": "March 17/18, May 4/4, June 7/10 cipher words; slips on the forms are holes.",
   "gaps": [
    {
-    "item": "March group 69 (CH, contextual) and the first DA",
-    "blocker": "not-attempted",
-    "detail": "Untried 1914 sibling telegrams CEHM CMXV.35.3433.1-2 and 35.3492.2-3 are online."
-   },
-   {
-    "item": "June groups 33 and 37 unassigned; 99 is C or CH",
-    "blocker": "not-attempted",
-    "detail": "Same siblings; see NOTES.md Escalation."
+    "item": "de (March); acompañe, campaña, dicho (June)",
+    "blocker": "no-key-material",
+    "detail": "Slips on the forms."
    }
   ],
   "key_file": "key.tsv",
@@ -107,14 +128,39 @@
     "reading": "march-reading.md",
     "translation": "march-translation.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.9444444444444444,
+    "state": "read",
+    "read_share": 0.944,
     "summary": "Francisco Villa to Federico González Garza",
     "reading_review": {
      "grade": "B",
-     "by": "Codex for Daniel Bourdeau",
-     "date": "2026-11-22",
-     "note": "Previous review replayed the stored numeric groups and checked the CEHM front. 17/18 with contextual BAUCHE, 16/18 with 69=CH open."
+     "by": "PR review of #2813 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish, 17 of 18 cipher words; the form has DA for de. The grid was applied again with the same output. The scan was not opened again by this reader."
+    },
+    "cipher_words": 18,
+    "holes": 1,
+    "floor_used": true
+   },
+   {
+    "doc": "may",
+    "label": "Villa to Ávila, 16 May 1914",
+    "transcription": "may-transcription.tsv",
+    "decryption": "may-literal.tsv",
+    "reading": "may-reading.md",
+    "translation": "may-translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 4,
+    "holes": 0,
+    "summary": "Ávila may use the engineer Bonilla as consulting secretary of the command in Juárez.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2813 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "One Spanish sentence that joins the clear words, 4 of 4 cipher words. The 15 numbers were compared with the image and agree."
     }
    },
    {
@@ -129,10 +175,13 @@
     "summary": "Fidel Ávila to Francisco Villa",
     "reading_review": {
      "grade": "B",
-     "by": "Codex for Daniel Bourdeau",
-     "date": "2026-11-22",
-     "note": "Previous review replayed the stored numeric groups and checked the CEHM front and reverse. 7/10 with 99=C, 6/10 across both values. The reverse independently supports dicho and the end of the word for campaign."
-    }
+     "by": "PR review of #2813 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish; Chao and Terrazas now come from the grid. Three words are slips on the form. The scan was not opened again by this reader."
+    },
+    "cipher_words": 10,
+    "holes": 3
    }
   ],
   "verification": [
@@ -150,11 +199,12 @@
    {
     "who": "mcintyre",
     "role": "key corrected",
-    "note": "Seth McIntyre, with Claude Fable 5.2: the full 3 x 10 key grid (issue #2813), which fills groups 33, 37, 69 and 99; grid_mcintyre.tsv, not yet adopted in key.tsv",
+    "note": "Seth McIntyre, with Claude Fable 5.2 (issue #2813): the full 3 x 10 key grid, which gives 33, 37, 69 and 99, and the reading of the telegram of 16 May 1914; adopted 25 December 2026",
     "date": "2026-12-20",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2813"
    }
-  ]
+  ],
+  "fraction_read_unit": "words"
  },
  "conditions": {
   "prior_solution": {
@@ -195,6 +245,15 @@
    "technique": [
     "key-structure hypothesis"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Grid adopted in key.tsv. CMXV.33.3231.2-2 (16 May 1914) read on the image: the 15 numbers of the issue agree and the grid gives al Ing. Bonilla como. March 17/18, May 4/4, June 7/10.",
+   "result": "worked"
   }
  ]
 }

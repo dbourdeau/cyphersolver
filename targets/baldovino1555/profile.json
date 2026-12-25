@@ -62,7 +62,7 @@
     "nulls": {
       "present": true
     },
-    "key_order": "unknown",
+    "key_order": "partly alphabetical",
     "word_division": "none",
     "digit_groups": {
       "width": "1-2",
@@ -87,12 +87,13 @@
       "tools/holdout freeze/measure/check (two pre-registered runs, RFC 3161)",
       "docs/_replay.py with replay.py (round 33)"
     ],
-    "human_role": "Viktor Kvant (contributor) chose the target from the catalogue and directed AI agents that transcribed the siblings and the target, built the key from the siblings' decipherments, ran the held-out tests and wrote the reading; the maintainer review (round 33) replayed the key, spot-checked the transcription on the image and recounted the holes.",
+    "human_role": "Viktor Kvant (contributor) chose the target from the catalogue and directed AI agents that transcribed the siblings and the target, built the key from the siblings' decipherments, ran the held-out tests and wrote the reading; the maintainer review (round 33) replayed the key, spot-checked the transcription on the image and recounted the holes. On 22 Dec B. Dudout gave one human reading of five doubtful signs on a sign sheet.",
     "models": [
-      "AI agents run by the contributor (models not named); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 33"
+      "AI agents run by the contributor (models not named); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 33",
+      "Claude Opus 5.6 (two blind sign-reading passes, 22 Dec 2026)"
     ],
     "first_date": "2026-12-10",
-    "last_date": "2026-12-10"
+    "last_date": "2026-12-22"
   },
   "solution": [
     {
@@ -147,6 +148,15 @@
         "manual reconstruction"
       ],
       "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "The five signs counted as holes on 10 Dec (et, solamente, ostination, che twice), whose values are Viktor Kvant's own relabels, put again on forced-choice sheets with rules hashed before any answer: one person (B. Dudout, 4 of 4 controls; classed not independent by the sheet's rule) and two new Claude Opus 5.6 agents (7 of 7 controls each, same model, so not independent of each other) all gave Kvant's values, the reverse of the two transcription readers of 10 Dec; cause not established. The frame for the sign of ostination was misplaced on the person's sheet. The condition of a second human reader (rule of the sheet, §5) is not met, so the count stays 128 of 138 (it would be 133, 96.4%); class unchanged.",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -168,7 +178,7 @@
     "fraction_read": 0.928,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.txt over words_c678v_c679r.tsv: 138 cipher words, 10 holes (codes 42 and 72, cerca[to], d[a], d[e]l, and five words on relabelled signs the scan does not settle: et, solamente, ostination, che twice), 128 read, counted 10 Dec 2026 (round 33).",
+    "fraction_read_source": "reading.txt over words_c678v_c679r.tsv: 138 cipher words, 10 holes (codes 42 and 72, cerca[to], d[a], d[e]l, and five words on relabelled signs: et, solamente, ostination, che twice), 128 read, counted 10 Dec 2026 (round 33). On 22 Dec 2026 one person and two AI passes of one model gave the relabelled values; a second human reader (rule of the sheet, §5) is still wanted, and the five would make 133.",
     "codes_open": {
       "open": 2,
       "tokens_open": 2
@@ -213,7 +223,7 @@
       {
         "item": "five words on relabelled signs: et (c. 678v l. 20, 57/37), solamente (c. 679r l. 1, final 03/13), ostination (l. 3, 19/59), che (l. 3 and P01, 12./22.)",
         "blocker": "illegible",
-        "detail": "the 2000-px ASF PAD scan, the only image, does not decide; both blind readers read the first value; the sense needs the second"
+        "detail": "on the 2000-px ASF PAD scan the two transcription readers read the first value, one person and two AI passes on forced-choice sheets the second (22 Dec 2026); a second human reader is wanted"
       }
     ],
     "texts": [

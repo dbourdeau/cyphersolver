@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no615",
+  "title": "Viktor Kopp to Georgy Chicherin and Maxim Litvinov, Berlin to Moscow, 7 July 1921: SWET Radiogram Nr 615 warning against sending former German prize vessels to German ports and regulating Comintern diplomatic courier travel via Abramov (CAW-WBH I.301.8.660/2 p. 30, catalogue 8999)",
+  "documents": [
+    {
+      "id": "caw-660-2-p30-cat8999",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 30",
+      "date": "1921-07-07",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 30 in I_301_8_660_2.pdf."
+      },
+      "length": {
+        "tokens": 180,
+        "distinct": 180,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=30",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 30, preserving all 180 groups verbatim including opener 00824 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 30-column SWET Order 050 permutation [15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24] over 842 payload digits (421 pairs), framed with opener 00824, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 3 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 30-column SWET Order 050 permutation [15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 180 groups from I_301_8_660_2.pdf pp. 30, aligned 25-group counters and dual SWET decimal indicators, applied 30-column SWET Order 050 permutation [15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 180 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 30.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 050 (width 30) and 842 payload digits (421 pairs, terminal zero fill = 3).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 842 payload digits via 30-column SWET Order 050 permutation [15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 90/97 exact words (92.78%) and 414/421 exact scored pairs (98.3%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation (z = 9.18, 0/5000 exceedances), 30-column transposition permutation (z = 14.98, 0/5000 exceedances), and 842-digit stream permutation (z = 15.03, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 30-column SWET Order 050 permutation [15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24]; 90 of 97 cipher words are exact (92.78%, 414/421 scored pairs exact = 98.3%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (90/97 exact words = 92.8%, 414/421 exact pairs = 98.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 9.18 / 14.98 / 15.03, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification plus SWET Order 050 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 30"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #8999"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 180 groups from I_301_8_660_2.pdf pp. 30, aligned SWET counters and dual indicators, applied 30-column SWET Order 050 permutation [15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page; some groups were corrected on 24-25 December 2026 after the maintainers compared the transcription with the one on that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "7 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 30 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.9278,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 30-column Order 050: 90 of 97 cipher words exact (92.78%), 7 marked, 0 unread, 0 unmarked (414/421 scored pairs exact = 98.3%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-2-p30-cat8999",
+        "label": "Viktor Kopp to Georgy Chicherin and Maxim Litvinov, Berlin to Moscow, 7 July 1921: SWET Radiogram Nr 615 warning against sending former German prize vessels to German ports and regulating Comintern diplomatic courier travel via Abramov (CAW-WBH I.301.8.660/2 p. 30, catalogue 8999)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+    "reading_review": {"grade": "B", "by": "PR review of #3146 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the former German ships. 90 of 97 words exact, the rest repaired in brackets."},
+        "read_share": 0.927835,
+        "cipher_words": 97,
+        "holes": 7,
+        "summary": "Two-part Berlin-to-Moscow SWET Radiogram Nr 615 of 7 July 1921 from Viktor Kopp to Georgy Chicherin and Maxim Litvinov (30-column Order `050`, `180` raw groups, `842` payload digits): (1) urgently warns Moscow not to send former German ships into German ports prior to a formal intergovernmental settlement—even ships adjudicated by prize courts—citing intelligence that former German shipowners will win arrest injunctions; and (2) replies to Litvinov's Nr 311/4057/s requesting a Diplomatic Courier Department order confirming Kopp's directive to Alexander Abramov restricting unqueried Moscow travel exclusively to travellers carrying formal Comintern organ resolutions."
+      }
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "target": "kaspij1921no15op",
+  "title": "Bakanov to Baku, 19 January 1921: Kaspij Radiotelegram Nr 15/op (Hughes Register 1779) reporting a garbled Zhemchug message and lack of the Burja cipher (CAW-WBH I.301.8.665/2 p. 97, catalogue 9549)",
+  "documents": [
+    {
+      "id": "cat9549",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 2, PDF p. 97 (companion copy: part 3 p. 100)",
+      "date": "1921-01-19",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Caspian Station -> Baku",
+      "places": {
+        "from": "Astrakhan",
+        "to": "Baku"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "partial": false,
+        "source": "Contemporary Russian pencil decipherment and Polish translation on CAW I.301.8.665/3 p. 100."
+      },
+      "length": {
+        "tokens": 31,
+        "distinct": 30,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=97",
+        "image_quality": "good",
+        "notes": "Transcribed from 2.0x high-resolution archival PDF renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 2, PDF p. 97 (companion copy: part 3 p. 100)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) over 31 transmitted numeric groups (75 digit pairs).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Applies the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ) for 30 pairs total."
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 31 numeric groups and clear radio headers from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 2, PDF p. 97 (companion copy: part 3 p. 100).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Aligned 75 digit pairs and deciphered with the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ; 30 pairs total), reproducing 9/11 exact words (81.82%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls: key-table permutation (z = 9.02, 0/5000 exceedances) and digit-stream shuffle (z = 5.08, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "found": "before attempt",
+      "where": "Contemporary Russian pencil decipherment and Polish translation on CAW I.301.8.665/3 p. 100.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key",
+      "key from archive"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 31 code groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 2, PDF p. 97 (companion copy: part 3 p. 100), aligned digit-pair stream with kaspij key table, verified historical context, and ran two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Applied the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ; 30 pairs total) to 31 groups (75 pairs), reproducing 9 of 11 cipher words literally (81.82%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (9/11 exact words = 81.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.02 / 5.08, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.818182,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against the 30-pair key.tsv (published 25-pair KASPIJ table plus 5 values added here): 9 of 11 cipher words exact (81.82%), 2 marked, 0 unread, 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat9549",
+        "label": "Bakanov to Baku, 19 January 1921: Kaspij Radiotelegram Nr 15/op (Hughes Register 1779) reporting a garbled Zhemchug message and lack of the Burja cipher (CAW-WBH I.301.8.665/2 p. 97, catalogue 9549)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #3170 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian on the garbled Zhemchug message and the missing Burya cipher. 9 of 11 words exact, the rest repaired in brackets. Not compared with the scan."},
+        "read_share": 0.818182,
+        "cipher_words": 11,
+        "holes": 2,
+        "summary": "The message enciphered in Zhemchug is garbled. I do not have the Burja cipher; please urgently repeat in another [cipher]."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Period decipherment on CAW-WBH I.301.8.665/3 p. 100 not copied and compared word for word",
+        "blocker": "workable",
+        "detail": "The page is in the public PDF; the comparison may fill the brackets."
+      },
+      {
+        "item": "2 bracketed words ([имею], [прошу]) with wireless reception/operator slips (including ditto group 34877 34877)",
+        "blocker": "illegible",
+        "detail": "No unassigned pairs remain under the 30-pair table; both marked words stem from transmission/reception slips on CAW-WBH I.301.8.665/2 p. 97."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12",
+        "note": "Base repository key table and family specification in targets/kaspij1920/key.tsv"
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "note": "Contemporary Polish Cipher Bureau key material and archival intercepts in CAW-WBH Division II NDWP"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 2, PDF p. 97 (companion copy: part 3 p. 100)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9549"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 31 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 2, PDF p. 97 (companion copy: part 3 p. 100), aligned pair stream and applied kaspij key table, established full Russian reading and English translation, and verified via replay.py and two 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

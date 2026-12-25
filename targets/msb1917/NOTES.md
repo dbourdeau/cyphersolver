@@ -274,6 +274,20 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 - `9470` (`nara242-106`, f399 line 3) - read: `09470` (unrecovered garbled count); checked: image, decode; HD crop clearly writes `9470`; collides with double-numbered `09570 -> 18470:14550 (wunderlich ::)`, which is nonsensical where a U/20 mine count is required.
 - `37292` (`nara242-106`, f399 line 6) - read: `37292` (probable scribal/telegraph garble for `37273 = mine -n`); checked: image, decode; HD crop clearly writes `37292`.
 
+### How well the film supports the seven changed groups
+
+From the contributor's second version (PR #3568, commit 4fcc62a4, 24 Dec 2026). The contributor looked at full-size crops of frames 377 and 384 and sorted the changes. We did not look at the film. All seven stay open in our count, because the expected text was in view.
+
+| Group | Changed to | Support on the film, by the contributor |
+|---|---|---|
+| `1507?` (f. 377, line 7) | 15075 | legible: 5075 struck out, 15075 written beside it |
+| `21842` (f. 384, line 5) | 21892 | legible: a closed 9, unlike the open 4 of the same line |
+| `35423` (f. 384, line 5) | 30423 | by the shape: an oval 0, without the long flag of this writer's 5 |
+| `26721` (f. 384, line 7) | 26729 | by the shape: the stem goes below the line, as in the 9 of 1259 |
+| `36713?` (f. 384, line 3) | 26713 | by the shape: the wavy base of this writer's 2 |
+| `10436?` (f. 384, line 3) | 10925 | not legible: rests on *Kap Fener* in the clear copy, frame 362 |
+| `5805` (f. 377, line 4) | 15805 | not legible: a first 1 lost in the faded margin, or left out by the writer |
+
 ## Remaining gaps
 
 - 04263 and 11453 (frame 377) - blocker: open-codes; no published value; the clear report on frame 364 has *angetrieben* here
@@ -281,7 +295,7 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 - 09470 (frame 399) - blocker: open-codes; the value *wunderlich* makes no sense where a number of mines is needed
 - 14 groups with a proposed word (42025, 15881, 16005, 43608, 19451, 31530, 01351, 03433, 35006 twice, 36202, 29054, 26696, 02776) - blocker: open-codes; the words come from the alphabet, the clear copy or the file index
 - 5805, 1507? (frame 377, lines 4 and 7), 10436?, 36713?, 35423, 21842, 26721 (frame 384, lines 3, 5 and 7) - blocker: workable; digits changed to fit the expected text; they need a reading on the frames by someone who does not have that text in view
-- 37435 (frame 377, line 4) - blocker: workable; faint; *Porto* is proposed through Code 18470 group 01815, with no message page cited
+- 37435 (frame 377, line 4) - blocker: workable; faint; *Porto* is proposed through Code 18470 group 01815, with no message page cited; the contributor compares *Porto Lagos* in the file index, frame 266, no. 69
 - 14178, 41919, 37292 and 38694 - blocker: open-codes; garbled in the telegram
 
 ## Escalation

@@ -1,0 +1,271 @@
+{
+ "schema_version": 1,
+ "target": "fazenda1917",
+ "title": "Two code telegrams to the colonial treasury in Lisbon: Nova Goa, 8 June 1916, and Lourenço Marques, 13 April 1917",
+ "documents": [
+  {
+   "id": "168427",
+   "read": "read",
+   "shelfmark": "Museu da Presidência da República, Lisbon, PT/MPR/AAJA/CX230/0075",
+   "date": "13 April 1917",
+   "year": 1917,
+   "country": "Portugal",
+   "route": "Lourenço Marques -> Lisbon",
+   "places": {
+    "from": "Lourenço Marques",
+    "to": "Lisbon"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No reading on the sheets (issue #3697)."
+   },
+   "length": {
+    "tokens": 47,
+    "distinct": 36,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/168427.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.arquivo.museu.presidencia.pt/viewer?id=168427&recordType=Description",
+    "image_quality": "unknown",
+    "notes": "Two copies by separate AI readers differ in three groups: 16376, 23854 and 13007 (13607 in the second copy)."
+   }
+  },
+  {
+   "id": "168271",
+   "read": "read",
+   "shelfmark": "Museu da Presidência da República, Lisbon, PT/MPR/AAJA/CX229/0046",
+   "date": "8 June 1916",
+   "year": 1916,
+   "country": "Portugal",
+   "route": "Nova Goa -> Lisbon",
+   "places": {
+    "from": "Nova Goa",
+    "to": "Lisbon"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No reading on the sheets (issue #3697)."
+   },
+   "length": {
+    "tokens": 14,
+    "distinct": 14,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/168271.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.arquivo.museu.presidencia.pt/viewer?id=168271&recordType=Description",
+    "image_quality": "unknown",
+    "notes": "Two copies by separate AI readers differ in three groups: 16376, 23854 and 13007 (13607 in the second copy)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Figure groups that give a page and a line in the printed Diccionario Cryptographico (Lisbon, 1890), with the pages numbered by the users; mixed with clear Portuguese.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4-5",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 50,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 49,
+   "kinds": [
+    "common words",
+    "syllables",
+    "places",
+    "phrases"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "The same book with other page rules: evora1913, hintze1903, sabugosa1910, palma1916, rocha1916, interior1911, guine1917.",
+  "notes": "Rule: line = last two figures; the figures before them are the printed page + 44, for places + 42 (the two divider leaves were not numbered)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading was found by the contributor.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Jacob Houtrouw directed the work. No person has compared the groups with the scans.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), run by Jacob Houtrouw"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Two copies by separate AI readers differ in three groups: 16376, 23854 and 13007 (13607 in the second copy).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Jacob Houtrouw: two glossed values of record 168260 (15606 governo, 24867 trinta e um) gave page + 44. The rule was sealed (RFC 3161 stamp, 22:41:22 UTC, 24 December 2026) before the book was opened at any other page; that the two divider leaves before the places are not counted was added afterwards.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "59 of 61 code groups read as sent by the strict count of this repository; corrected, doubtful and open groups are holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: the page rule in a separate script gives the stated page and line for every row of the contributor's tables; 9 of the 49 different groups with a value stand on pages of the book opened in the review, and all agree. The scans were not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "the words come from a printed code book, not from a fitted key; 9 groups looked up in it"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The code book is printed (Lisbon, 1890) and was already known in this repository (joaocpst-code, issues #3314, #3315, #3318); the page numbering was found by Jacob Houtrouw.",
+  "key_evidence": "32 of the 35 glossed values of record 168260 stand on the predicted line (contributor's count). The sums agree: 4361 - 3361 = 1000, and the deficit is given in code as \"mil contos\". The nine words that the catalogue entry had guessed are right.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.967,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "59 of 61 code groups in 2 documents (strict count)",
+  "gaps": [
+   {
+    "item": "168427: 245?6",
+    "blocker": "illegible",
+    "detail": "fourth figure not clear on sheet 2"
+   },
+   {
+    "item": "168427: 13007",
+    "blocker": "illegible",
+    "detail": "third figure cramped, 0 or 6: 13007 \"Encargo\" fits, 13607 is \"Escumado\""
+   }
+  ],
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Page rule, transcription, reading and translation. Issue #3697; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3697"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "key or decipherment used",
+    "note": "Identified the printed code book of 1890 for the telegrams of 1903-1913 (issues #3314, #3315, #3318).",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 12001: records and description.",
+    "date": "2026-12-22"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "168427",
+    "label": "Lourenço Marques, no. 165, 13 April 1917",
+    "transcription": "transcriptions/168427.txt",
+    "decryption": "decryptions/168427.txt",
+    "reading": "readings/168427.md",
+    "translation": "translations/168427.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.957,
+    "cipher_words": 47,
+    "holes": 2,
+    "summary": "War spending of 4,361 contos against 3,361 received, a deficit of one thousand contos, and no money for suppliers.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3697 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Clear telegraphic Portuguese in full sentences; supplied words and changed endings are marked. The copy was not compared with the scan."
+    }
+   },
+   {
+    "doc": "168271",
+    "label": "Nova Goa, no. 226, 8 June 1916",
+    "transcription": "transcriptions/168271.txt",
+    "decryption": "decryptions/168271.txt",
+    "reading": "readings/168271.md",
+    "translation": "translations/168271.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 14,
+    "holes": 0,
+    "summary": "The treasury inspector hears that Ponciano Sousa of Timor again seeks a transfer to India.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3697 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Clear telegraphic Portuguese in full sentences; supplied words and changed endings are marked. The copy was not compared with the scan."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked. "
+ }
+}

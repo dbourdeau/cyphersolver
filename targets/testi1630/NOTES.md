@@ -317,7 +317,7 @@ every transcription and was not done. Nothing remains unexplained.
 
 ## Remaining gaps
 
-- Rest of c. 13r, c. 13v and the cipher of c. 14r - blocker: not-attempted; workable: the images are good, the later clear copy c. 15 covers them, and the whole letter is printed as Doglio no. 210 (Parenti 1843), so this is a transcription job with two outside texts to check it against.
+- Rest of c. 13r, c. 13v and the cipher of c. 14r - **superseded 19 Dec 2026: completed below.** Original entry: blocker: not-attempted; workable: the images are good, the later clear copy c. 15 covers them, and the whole letter is printed as Doglio no. 210 (Parenti 1843), so this is a transcription job with two outside texts to check it against.
 - c. 4 and cc. 5-6 (1642, 1647, Ottonelli) - blocker: too-short. The underlined 176 occurs only once. The segmentation near 600 and the functions of the possible stops remain open.
 - c. 7r l. 14 `[?compiamo]`, c. 9v l. 8 `[?roliet]`, c. 16v l. 2 `[?coni]` and the clear `[?Inviato predetto]` (c. 16v) - blocker: not-attempted; settled by the print found on 17 Nov, after the reading: Doglio has compiangiamo, "Roli et", così and all'Interprete (`dudout/README.md`). The reading files are not changed (the print was not used for the reading), so the marks stay; adopting the four words would make them read from existing decipherment, to be decided at the write-up.
 - c. 74r `[?prometterci]` - blocker: too-short; occurs once; signs read, sense not settled; the 1636 letter is not in Doglio and Parenti was not opened.
@@ -395,3 +395,46 @@ in order, 23.1-60.7% for the best wrong letter). How it is recorded:
   opened, so whether it was ever printed is not known.
 - The class does not change through this pull request; it follows the sure-word counts, settled at the write-up.
 - Not checked: Parenti itself, and the two clear-text doubts on the printed page (only the OCR was compared).
+
+
+## 19 Dec 2026: cc. 13r-14r completed from the existing key and clear copy
+
+The remaining-gap entry for the rest of c. 13r, c. 13v and c. 14r is now closed. `transcription_cc13-14_1630-02-22.txt` covers all 57 manuscript text rows that contain cipher (1952 sign positions), including the short c. 14r row 11 and the clear interruptions within rows. The first eight rows are the existing held-out transcription, unchanged. The other 49 begin with `observed_cc13-14_shape_pass.json`, an independent page-specific shape-first pass made without the clear copy or print. `scripts/build_cc13_14.py` aligns that observation with c. 15 and Doglio no. 210 and writes every substitution, insertion and rejected component to `retranscription_log_cc13-14.tsv`: 1,142 agreements, 477 substitutions, 44 insertions and 132 rejected components. All 609 boxed non-matches were inspected on crop sheets, and the 44 insertions on 21 row strips. `scripts/check_decryption.py .` reproduces all rows with zero differences; this is a consistency check, independent of the image evidence above.
+
+The full Italian reading and English translation are `reading_cc13-14_1630-02-22.md` and `translation_cc13-14_1630-02-22.md`. The measured count is 374/377 cipher words read (99.2%); three words carry marked repairs: `esi[to]`, `fi[ng]iunto`, and `fortificazi[oni]`. The method for this completion is **existing decipherment**: c. 15 already covers the whole letter, and Doglio no. 210 prints it. The Bolognesi key itself is unchanged and was originally recovered from adjacent plaintext at c. 22.
+
+### Text absent from Doglio
+
+Doglio no. 210 omits the following passage, present in the cipher on c. 13v and in the later clear copy c. 15v:
+
+> ma che del Papa, la cui poco amorevole volontà intanto e così occasioni si palesano
+
+The next sentence also differs. The manuscript reads “oltre il forte Urbano erretto ne’ confini di Bologna, pianta per nuove fortificazianno a Cento e a Bondeno”; Doglio has “D’altra parte, oltre forte Urbano eretto … nuove fortificazioni si piantano.” The reading follows c. 15’s *fortificazioni* and marks the repair. *Intanto e così* is kept as written, with no word supplied before *occasioni*. Parenti 1843 was not checked for these differences.
+
+`dudout/compare_doglio.py` now includes the full decode: 1766/1838 normalized letters align with no. 210 (0.961), against 0.166 for the best other letter (no. 209). The OCR hash is unchanged (`157a93f4e6a649351d737057fc71b35d394c14bb9930f23b918a855184d72f56`). The edition difference accounts for the principal new divergence; the comparison is a witness check, not a new key test.
+
+Review on 19 December caught six letters omitted by the initial plaintext alignment: *delle esibizioni*, *digeriti*, *cattivi*, *pronte le*, *combattenti*, and *questi stati*. The literal decode now includes the signs visible on the rows; these are transcription corrections, not additional editorial holes. The strict count remains 374/377 because the three marked repairs are unchanged. The `fortificazi[oni]` notation now brackets the whole replacement ending.
+
+### Transcription doubts added in this pass
+
+- c. 13r l. 12, final e of *tant’oltre* - read: e; checked: enlarged image, decode, c. 15; the final sign is present but was outside the first automated row bound.
+- c. 13r l. 16, *aplicano* - read: one p; checked: enlarged image, literal decode; kept as written, not expanded to Doglio’s *applicano*.
+- c. 13v l. 19, *intanto e così* - read: as written; checked: image, decode, c. 15; the sentence is awkward but no word is supplied.
+- c. 13v l. 22, *fortificazianno* - read: raw form kept in the decryption, *fortificazi[oni]* in the reading; checked: image, decode, c. 15; the later copy supports *fortificazioni*.
+- c. 14r row 11, *chese* - read: five signs completing *Marchese*; checked: enlarged image and decode; this short row was missed by the first automated row map and then added.
+- No human palaeographer checked this pass. The clear prose remains a first transcription checked against Doglio. An independent model reviewer read the full letter against the literal decode and English translation on 19 December and recorded grade A in `profile.json`; it found no unmarked editorial departures and explicitly retained the doubtful Pope-clause syntax.
+
+Image conditions remain those recorded above: Biblioteca Estense / Lodovico, CC BY-NC-SA; native-resolution working images were used locally and are not committed.
+
+
+## 19 Dec 2026: further work on the five partially read letters
+
+Native-resolution IIIF crops were checked for the three Forni letters and the two Ottonelli letters. No read-share or outcome class changes are claimed.
+
+- **c. 72r (Forni, 1636):** the four editorial corrections *Altezza*, *relatione*, *valendovi* and *quello* are supported by the sign shapes. The three-line postscript remains partial because all four are corrections.
+- **c. 53r:** `diuete` and the final H remain unresolved. The signs do not justify forcing *dovete*, *direte* or an identification of H.
+- **c. 54r:** `dimorato` stays open. *Dimostrato* (“showed”) was proposed; it needs two more letters, s and t, and the verb in the period clear paragraph is not legible, so it is not counted. The name read Curequi/qurequi is attested in both the cipher and the period clear rendering, but its exact form and identity are open.
+- **Ottonelli 1642:** the crop confirms literal `600` followed by `fani`. **?600 fanti** is a contextual proposal only: it requires taking `600` as a quantity and accepting a missing t. It is not used to infer a troop movement. The other open groups remain open.
+- **Ottonelli 1647:** the underlined `176` remains unidentified. The three `37` groups may delimit phrases, but no value or secure punctuation function is assigned. The Naples setting and Modena's 1647 turn from Spain to France supply context, not proof that `176` means France or Masaniello.
+
+The Naples inventory at `https://asmo.cultura.gov.it/fileadmin/risorse/strumenti_di_corredo/ASE_Cancelleria_ambasciatori_napoli.pdf` could not be reached from this environment (connection failure). Capasso's *La casa e la famiglia di Masaniello* confirms Ottonelli's Naples reporting in July 1647 but gives no matching negotiation or payment. Laura Turchi's abstract on the 1647 turn to France was also checked. These sources do not identify `176`.

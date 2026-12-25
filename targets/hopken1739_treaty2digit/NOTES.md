@@ -1,6 +1,6 @@
-# hopken1739_treaty2digit: a two-digit Latin cipher for the secret Swedish-Ottoman treaty of December 1739 (Riksarkivet R0003582, images 287-293; catalogue 1771, issue #2534)
+# hopken1739_treaty2digit: a two-digit Latin cipher for the secret Swedish-Ottoman treaty of December 1739 (Riksarkivet R0003582, images 286-293; catalogue 1771, issues #2534 and #3655)
 
-Status: in progress (17 Dec 2026). Two passages of a seven-spread enclosure are decoded with a 22-value substitution key that is new in this repository: image 288 left (318 groups, Article 1) and images 293 left and right (678 groups, the closing ratification clause). Both decode letter for letter into Latin; the transcriptions are the contributor's, not compared with the images by the project; the other spreads (287, 289-292) are not transcribed. Not written up; no page. Added (Dec 2026, PR #3003): two Swedish despatches of R0003590 read in part with the same key, 9/20 November 1739 (408 of 469 cipher words, 0.870) and 20/31 December 1739 (584 of 629, 0.928); see the sections on each.
+Status: read in part (25 Dec 2026). The whole treaty is read with the key of Vincent Johansson: 934 of 942 words, the other eight carry a slip of the writer (issue #3655). Two Swedish despatches of R0003590 are read in part with the same key, 9/20 November 1739 (408 of 469 cipher words, 0.870) and 20/31 December 1739 (584 of 629, 0.928). Every remaining gap is blocked from outside.
 
 Catalogue 1771 is multi-system: the Höpken-Carlson correspondence of 1739-41 uses several systems in one volume (`../hopken1739/`, `../hopken1740/`, `../hopken1740_code3/`, `../hopken1739_3digit/`, `../hopken1740_3digit/`). This is a further one key, one target.
 
@@ -33,6 +33,16 @@ superscript corrections the contributor reports in the manuscript (a "(25 18)" o
   The contributor's "published before: none found" should read "text printed, key not": no earlier key or decipherment of this cipher on the images was found here (grep of `targets/hopken*` for a two-digit key; DECODE and Cryptiana not searched on 17 Dec 2026).
   The Latin sense and the historical sense were available to his model and to the reviewer.
 - Method: key recovered from ciphertext-only. The re-encryption test and the language-model z in the issue (+14.8 and +19.9) only show that the table is applied consistently and that the output is Latin; the key itself is what the 996 letters of Latin give.
+
+## The whole treaty, images 286R-293R (issue #3655, added 25 Dec 2026)
+
+Jacob Houtrouw, with Claude Opus 5.6, sent the whole enclosure: 278 lines, 6,342 groups, 942 words, read with `key.tsv` unchanged. Files: `transcription_treaty.txt`, `decryption_treaty.txt`, `reading_treaty.md`, `translation_treaty.md`, `variants_treaty.md`, `decode_treaty.py`.
+
+- Checked in the review: every group looked up again; the letters equal the printed decryption and the Latin reading (`decode_treaty.py --check`). The scans were not opened (the image server was not available) and the prints were not opened.
+- The two earlier transcriptions (`transcription_288L.txt`, `transcription_293LR.txt`) stay as Vincent Johansson sent them. 994 of their 996 groups agree with the new one. The new one has 13 for 18 in 288L (*hucusque*) and 18 for 12 in 293L (*immunitatibus*); the contributor settled both on the scan. It also has the five lines above the filed text of 288L, and the corrections above the line in FRIDERICUM, SPONDEMUS and MAIOREM that Johansson reported.
+- Eight words carry a one-letter slip of the writer. They are listed in the reading and counted as not read.
+- The treaty was printed in 1740 (*Neueröffnetes Cabinet Grosser Herren*, part 6, pp. 455-466) and by Wenck in 1781 (pp. 504-515). The contributor compared both after freezing the reading and found 22 differences of wording. In two of them (*praesentem statum*, *Cum conclusus hic Tractatus*) the contributor thinks the cipher copy has the better text, because the Swedish version in Wenck agrees with it.
+- The day is left open in the cipher copy (a row of dots). The prints have 22 December. The contributor infers that this is the text sent home before the signing; not proved.
 
 ## The Swedish despatch of 9/20 November 1739 (R0003590, images 289-294; catalogue 2245), added 21 Dec 2026
 
@@ -90,10 +100,6 @@ For the two Swedish despatches (R0003590); the Latin passages are as in "What wa
 
 ## Remaining gaps
 
-- The transcriptions of 288L and 293LR against the Riksarkivet images - blocker: needs-physical-access; the images were not opened here (the 293LR tokens are not in the issue body)
-- Images 287, 289, 290, 291 and 292 (the other spreads of the enclosure) are not transcribed - blocker: workable; the same key applies, the contributor offers no reading of them
-- The decode against the printed text (Wenck 1781 pp. 504-518 or Sverges Traktater VIII:1) - blocker: workable; neither was opened for this target
-
 - The four-digit groups 5432, 6543, 4132 and 3210 in the Swedish despatches - blocker: open-codes; code names, no key sheet seen
 - Groups lost at the cut outer edge of image 292 right (lines 1-4) - blocker: needs-physical-access; the scan stops at the edge
 
@@ -102,11 +108,13 @@ For the two Swedish despatches (R0003590); the Latin passages are as in "What wa
 - [x] siblings: the volume's other systems (`../hopken1739/` and the folders named above) opened; none holds a two-digit key
 - [x] clear-pages: the treaty is printed (Wenck 1781; Sverges Traktater VIII:1), not glossed on the images
 - [n/a] known-keys: the key is a simple substitution; no archive sheet is known
-- [x] print: Wenck and Sverges Traktater identified from `../hopken1740_code3/NOTES.md` and the review; not opened
+- [x] print: Wenck and Sverges Traktater the prints of 1740 and 1781 were compared with the whole reading by the contributor of issue #3655
 - [n/a] key-rebuild: the contributor's key stands, reproduced here by the decode
-- [x] retry: the key applied to the 996 transcribed letters: all decode
+- [x] retry: the key applied to all 6,342 groups of the enclosure: all decode
 
 ## Credits
+
+Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: the whole treaty, its transcription, reading and translation and the comparison with the prints (issue #3655, CC BY 4.0).
 
 William L. L. Williams V (williamsv), working with Anthropic Claude: the transcription and reading of the Swedish despatches of 9/20 Nov and 20/31 Dec 1739 (21 Dec 2026), after a first partial pass by Google Gemini. The key is Vincent Johansson's.
 
@@ -121,6 +129,8 @@ Vincent Johansson (OrjanLax345; an AI assistant, Antigravity / Gemini, as he sta
 | `transcription_288L.txt`, `transcription_293LR.txt` | the groups, line division from the contributor's decoded lines |
 | `decryption_288L.txt`, `decryption_293LR.txt` | his literal decryption, line by line |
 | `reading_288L.md`, `reading_293LR.md`, `translation.md` | the Latin, divided, and English |
+| `transcription_treaty.txt`, `decryption_treaty.txt`, `reading_treaty.md`, `translation_treaty.md`, `variants_treaty.md` | the whole treaty (issue #3655) |
+| `decode_treaty.py` | applies `key.tsv` to it (`--check` compares) |
 | `decode.py` | applies `key.tsv` to the transcriptions and compares with the decryptions |
 | `transcription_R0003590_nov1739.txt`, `decryption_R0003590_nov1739.txt` | the Swedish despatch of 9/20 Nov 1739: groups with their marks, and the unedited key output |
 | `reading_R0003590_nov1739.md`, `translation_R0003590_nov1739.md` | its Swedish, divided, and English |

@@ -1,0 +1,3 @@
+# English Translation: Caspian Sea Communications Directorate (Volynets and Yablonsky, Baku), 17 December 1920: Kaspij Radiogram Nr 145 evaluating radio reception quality with fifteen stations for 1-15 December (CAW-WBH I.301.8.665/2 p. 125, catalogue 9545)
+
+Communications Directorate of the Caspian Sea: radio communication from the 1st through the 15th of December: Vologda, Vyatka, Moscow, and Vladimir — excellent; Arkhangelsk, Chelyabinsk, Ufa, Fort Alexandrovsk, Baku, Astrakhan, Rostov, [Taganrog], Smolensk, Petrograd — good; Orenburg, Sevastopol, Nikolaev — satisfactory. Radio Chief Volynets, Military Commissar Yablonsky.

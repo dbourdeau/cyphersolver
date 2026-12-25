@@ -1,0 +1,12 @@
+# Translation / Modernized English Notes — `loud1880` (Catalogue #1424)
+
+The underlying plaintext across all six digitized postcards is already in **19th-century American English** (Boston / South Boston / Newton Highlands, Massachusetts, 1877–1880). Below are brief editorial clarifications of historical references, idioms, and newly recovered rare-letter attestations:
+
+- **Sunday PM, Feb 29 (Postcard 1, `11924`):** February 29, 1880 fell on a **Sunday**, confirming the exact year of the postmark (`BOSTON FEB 29 10PM MASS`).
+- **"JUDGE" & "EXERCIZES" (Postcard 2, `11922`):** Provides attestations of **`J` (`s10`)** (in `YOU CAN JUDGE BY THE`) and **`Z` (`s26`)** (in `GOING TO HAVE ANOTHER EXERCIZES`, using the 19th-century `-ize` spelling with a cursive descending-tail `z`), plus **`Q` (`s21`)** in `I AM QUITE A`.
+- **"the Extension Bridge and Dorchester Av or Dorchester St" (Postcard 3, `9281`):** Refers to the **Broadway Extension Bridge** (opened 1870) connecting Boston proper across the Fort Point Channel to South Boston, leading directly to **Dorchester Avenue** and **Dorchester Street** — a few blocks from Nettie Carruth's residence at **No. 13 Gates Street, South Boston**.
+- **"Boston Jan 25 1877" spiral (Postcard 4, `9283`):** Written in a clockwise inward spiral with corner directional arrows; the clear-text date pushes the documented span of the courtship cipher correspondence back to at least January 1877.
+- **"going to the Museum" & "#13 — G/S" (Postcard 5, `9285`):** "The Museum" refers to the **Boston Museum** (Tremont Street), Boston's celebrated 19th-century theater and gallery (*"even the house was packed to overflowing"*). `#13 — G/S` is Loud's shorthand for **No. 13 Gates Street**, Nettie's South Boston address on the front of the card (`9284`). Also provides three additional crystal-clear attestations of **`J` (`s10`)** in `ENJOYED` (twice) and `ENJOY`.
+- **"must of been" (Postcard 6, `11920`):** Colloquial 19th-century spelling of *"must have been"*.
+- **"[@]" shorthand:** Used by Charles Loud as an abbreviation/ligature (e.g., `EXP[@]` for *expect*, `EX[@]` for *excuse*, and a playful censored noun in *"a stiff neck instead of a stiff — [@] — as usual"*).
+- **"[++++]" sign-off:** Four vertical strokes crossed by a single horizontal bar — Charles Loud's recurring affectionate closing mark (kisses/signature sign-off) appearing at the end of all six digitized cards (`11924`, `11922`, `9281`, `9283`, `9285`, `11920`).

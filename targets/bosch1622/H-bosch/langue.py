@@ -1,6 +1,6 @@
 # Regles fixees avant decodage : 4 chiffres colles = 2+2 dans A et B ; {clair,qty,signe,sym,marge,marg,trait,date,fol,sup} = ni nombre ni coupure sauf clair/qty (mot clair)
 import re,json,difflib,random,unicodedata,collections,math
-R='/Users/bdudout/Documents/cypher/dechiffrements-europe/'
+R='$WORK/'
 K=json.load(open('cle-111-112.json'))['lettres']
 def rd(f):
     o={}

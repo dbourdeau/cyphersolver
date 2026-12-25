@@ -27,7 +27,7 @@ Format, un fichier OUTDIR/vNNN.txt par vue :
 Rends compte en ≤ 120 mots (lignes, segments, proportion de nombres glosés, doutes).
 
 ## Spécifique haye-1705
-- Images : unité 262119 → /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/balayage-visuel/tamis-tests/rigsdk-262119/vNNN.jpg,
+- Images : unité 262119 → $WORK/rigsdk-262119/vNNN.jpg,
   fichier vNNN.txt, identifiants vNNNg.L01 ; unité 262118 → …/rigsdk-262118/vNNN.jpg, fichier hNNN.txt, identifiants hNNNg.L01.
 - g = page de gauche, d = page de droite. Recopie les nombres eux-mêmes tels que tu les lis (ils servent à l'alignement).
 - Ne note PAS de valeur déduite d'une autre ligne : seulement ce qui est écrit au-dessus du nombre ; sans glose → `=?`.

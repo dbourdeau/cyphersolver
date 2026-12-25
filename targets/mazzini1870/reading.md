@@ -29,11 +29,11 @@ Penso alla possibilità — non altro finora, badate — di **recarm.**, etc. �
 
 ⟦recarm. a lg. tra diec. giorn.⟧
 
-## 11045: VMMMMCLXXVIII, to Sara Nathan, Lugano, [Genova], 16 maggio [1870] (pp. 171-172)
+## 11045: VMMMMCLXXVIII, to Sara Nathan, Lugano, [Genova], 16 maggio [1870] (pp. 171-175)
 
-Should the **band** — **last** — **four** — **days** — **[more]** — I hope I shall be able to **act** — **here**; but I doubt their **lasting**. It may be that another point **rises** — **in** — **tusc.**, etc. where I sent orders yesterday night; and it would be the drop which I want. The **band** — **in** — **lomb.**, etc. if it is realised, might do the same; but all this is a question of time, and I fear. Should this last **schem.**, etc. — **take** — **place** — the **mil.**, etc. — **men** — ought to join.
+Should the **band** — **last** — **four** — **days** — **[more]** — I hope I shall be able to **act** — **here**; but I doubt their **lasting**. It may be that another point **rises** — **in** — **tusc.**, etc. where I sent orders yesterday night; and it would be the drop which I want. The **band** — **in** — **lomb.**, etc. if it is realised, might do the same; but all this is a question of time, and I fear. Should this last **schem.**, etc. — **take** — **place** — the **mil.**, etc. — **men** — ought to join. [..] The question is not *there*. A **town** — **risi[n]g** — would put an end to all that. [..] There will be days unavoidably and against my will elapsing, and according to my fears, all will be at an end before. The **#st.**, etc. would be very good; it is already decided upon from **valt.**, etc.; but it will take time.
 
-⟦band last four days [more] act here lasting rises in tusc. band in lomb. schem. take place mil. men⟧
+⟦band last four days [more] act here lasting rises in tusc. band in lomb. schem. take place mil. men town risi[n]g #st. valt.⟧
 
 ## 11046: VMMMMCLXXXI, to Sara Nathan, Lugano, [Genova, .... maggio 1870] (pp. 177-182)
 
@@ -66,3 +66,45 @@ Clear text as given by Feng-Yi (Hamilton) Wang from vol. LXXXVII (pull request #
 Voi non potete — a meno d'assoluta necessità che non vedo — accettare l'onore che gli amici vi fanno. Ho **bisogno** **di** **voi** **altrove** — e ricordatevi che m'avevate autorizzato a disporre di voi. E d'altra parte non v'è danno. Avete fra **nostri** che può **guidare** — a dovere: parmi che **cech.**, etc. — **barb.**, etc. o altro **mil.**, etc. dovrebbe essere **capo** invece **vostr.**, etc. Voi vi terreste pronto a **part.**, etc. a **mio** **avis.**, etc. che potrebbe **giungev.**, etc. il **ventot.**, etc. Quanto a **moss.**, etc. persisto — a meno di assoluta necessità — persisto a dire che non dovrebbe **aver** **luog.**, etc. se non **dop.**, etc. **moss.**, etc. di **band.**, etc. **intern.**, etc. — o d'altro che può **acad.**, etc. — **tra** — **giorn.**, etc. In fretta, vostro Giuseppe.
 
 ⟦bisogno di voi altrove nostri guidare cech. barb. mil. capo vostr. part. mio avis. giungev. ventot. moss. aver luog. dop. moss. band. intern. acad. tra giorn.⟧
+
+## vmmmmclxviii: VMMMMCLXVIII, to Sara Nathan, Lugano, [Genova], 1 May [1870] (p. 148)
+
+[..] Sapete a quest'ora dell'indugio **of** — **one** — **[week]**. It will, I dare say, **end** — **in** — **smoke**, except harassing me. [..]
+
+⟦of one [week] end in smoke⟧
+
+## vmmmmccxxvi: VMMMMCCXXVI, to Sara Nathan, Lugano, [Genoa], 26 June [1870] (p. 250)
+
+[..] This monomania will, I fear, prove fatal to him and to the country. A **failur.**, etc. — **ther.**, etc. — and it is almost sure, dear one—will ruin all that I am at. [..]
+
+⟦failur. ther.⟧
+
+## vmmmmccxlv: VMMMMCCXLV, to Sara Nathan, Lugano, [Genoa, July], 1870 (p. 287)
+
+[..] happen that **cec.**, etc. is free? And tell me: did **ansal.**, etc. go? Did he know of it? They seem to *talk* again at **mil.**, etc. of the usual ravings. [..]
+
+⟦cec. ansal. mil.⟧
+
+## vmmmmcclii: VMMMMCCLII, to Sara Nathan, Lugano, [Genoa, July], 1870 (p. 306)
+
+[..] About the time, I cannot say more than I think I did. It must be the **last** — **[week]** — **this** — **month**, Beyond, I am not free [..]
+
+⟦last [week] this month⟧
+
+## vmmmmcclxv: VMMMMCCLXV, to Sara Nathan, Lugano, [Genoa, July], 1870 (p. 325)
+
+[..] You seem to expect wonder from where I cannot as yet have a poor single long promised **band**. I maintain my old ground, dear. [..]
+
+⟦band⟧
+
+## vmmmmcclxxi: VMMMMCCLXXI, to Sara Nathan, Lugano, [Genoa, July], 1870 (p. 336)
+
+[..] To you I wrote days and place. 25th and on, Albergo **europa**. Proprietario **casacia**. [..]
+
+⟦europa casacia⟧
+
+## vmmmmcxlv: VMMMMCXLV, to Giuseppe Nathan, [Genova, April], 1870 (p. 100)
+
+[..] La miglior cosa che i vostri **bett.**, etc. possano fare è di star quieti, aspettare e avere la pazienza che ho io dopo un quaranta anni. [..]
+
+⟦bett.⟧

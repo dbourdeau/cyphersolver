@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "target": "psrletter1908",
+ "title": "A Socialist Revolutionary letter of January 1908 with an address in cipher (IISG, ARCH01038, inv. 160, image 31)",
+ "documents": [
+  {
+   "id": "iisg160-31",
+   "read": "read",
+   "shelfmark": "Amsterdam, International Institute of Social History, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 160, image 31 (right page)",
+   "date": "January 1908",
+   "year": 1908,
+   "country": "Russia",
+   "route": "\"A. S.\" -> probably the Central Committee or its Organisation Bureau",
+   "language": "Russian",
+   "cleartext_in_document": "mostly clear",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The recipient pencilled the letters of the last enciphered word over it (области); two of them are not sure.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 66,
+    "distinct": 60,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IISG image, copied by Claude for Jacob Houtrouw (issue #3667); a blind second copy by the same model family",
+    "image_quality": "fair",
+    "notes": "64 of 66 fractions agree in the two copies; four figures were changed after the key was known, one of them (8/19) against both first copies. The review could not open the institute's image server (its certificate is not valid at present), so the figures were not compared with the scans. No person has checked the figures."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "A poem as key: Krylov's fable «Лжецъ». Each letter is a fraction, line over place in the line; hard signs count.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "line/letter fractions",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 60,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Seven pencilled letters of the recipient over the last word. No other decipherment is known (contributor's search).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw directed the work and sent it (issue #3667). No person has compared the figures with the scan.",
+  "tools": [
+   "poem search (contributor's tool, not in the repository)",
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6): the poem search",
+   "Claude Opus 5.5: copy, reading, translation",
+   "Claude Fable 5.2: survey of the folder"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Contributor: a search over 16,648 Russian poems with a trigram score, on 62 fractions of a first copy; Krylov's fable came tenth of about 811,000 trials and was the only one that gave Russian (as reported).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review of issue #3667 (AI agent, for the maintainers): all 66 fractions looked up again in the printed lines; the same letters. The printed numbering of the lines checked. The scan was not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "A book key of 66 fractions, 60 of them different; the poem was found by a search and not fitted letter by letter. The search program is not in the repository, so its ranking was not run again."}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key poem was found by a search on the fractions alone; the recipient's pencilled letters were not used.",
+  "key_evidence": "66 fractions fall on 13 lines of one fable and give a sum, a name, a town and a street in running Russian.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.9,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "9 of 10 enciphered words; the surname rests on two faint figures.",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "The letter, its key, transcription, reading and translation, with Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3667"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Two figures of the surname (fractions 42 and 45)",
+    "blocker": "illegible",
+    "detail": "Faint on the scan. 6/18 and 8/19 give Сиротининой; the first copies had 6/15 and 8/9."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "iisg160-31",
+    "label": "Letter No. 4, January 1908: the enciphered passage",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read",
+    "cipher_markup": "**",
+    "read_share": 0.9,
+    "cipher_words": 10,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "Asks for two to three hundred roubles by telegraph to a woman in Voronezh, for the party's regional organisation.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3667 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The enciphered words complete two clear Russian sentences: a sum, a name in the dative, a town and a street. One surname has two doubtful figures."
+    }
+   }
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 # Arbitrage sur image — lettre de La Haye (fol. 290r-290v), passes H-A / H-B
 
-Sortie : `ARBITRE-H-290-v2.txt`. Crops : `/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/saarbruecken-4683/crops/HV_*.jpg` (pleine résolution, contraste PIL, agrandis).
+Sortie : `ARBITRE-H-290-v2.txt`. Crops : `$WORK/crops/HV_*.jpg` (pleine résolution, contraste PIL, agrandis).
 Règle suivie : décision d'après la forme des chiffres et les points ; le sens n'a servi qu'à situer la zone. « ? » = décision avec doute ; « ?? » = image insuffisante.
 Formes de cette main, relevées sur l'image : 1 = trait court « ı/( » ; 2 = « ꝛ » (tête à gauche, pied à droite) ; 3 = barre en haut puis une seule panse, sans pied ; 4 = « 4 » ouvert avec barre ; 6 = « б » (panse en bas, hampe montante) ; 7 = tête puis longue diagonale descendante ; 8 = « ꞩ » à deux boucles fermées ; 9 = « q » (boucle et queue) ; 0 = « o/v » sans queue.
 
