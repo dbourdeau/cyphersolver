@@ -119,6 +119,8 @@ telegrams belong with `../hernandez1911/` and the Clave G.A. ones with `../mccar
   at 93, scan 18 starts at 98), so 1648.2-3 (27 April) cannot be checked against it.
 - **Shelf labels:** the image fetched as 1695.1-2 carries the pencil label "1695 (2-2)" and vice versa (cf. the 1561.3/4-13 swap).
 - Untouched: 14.1354.1, 18.1770.1-4 (numeric code groups), 31.3092.3-6, 35.3433.1-2, 35.3464.1, 35.3492.2-3 (viewed or fetched only).
+  - 25 Dec 2026 (Brice Dudout): 14.1354.1 and 18.1770.1-4 are now worked in [siblings/luque1354](siblings/luque1354/README.md). 1354.1 is a federal telegram of General
+    Luque, not a Maderista one; decoded in part from a parallel text, not read. 1770.1-4: no key found.
 - Method: known key applied (Hernández card; Clave G.A.); 1695.1-2 is an existing decipherment (1795.1 entry 113). Already
   published: no edition found in the repository's prior-art notes. The pencil glosses on 1430.3-3 and 1695.1-2 are
   period decipherments.
