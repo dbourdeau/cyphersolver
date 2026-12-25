@@ -1,6 +1,6 @@
 # laredo1926: the Laredo letters of "Chema" and "Dr. Martines", June to November 1926: words in exchanged letters
 
-Status: read in part. 51 of 76 cipher words come out of the key letter for letter (67.1%); the other 25 are slips of the writer or letters of a faint carbon that cannot be read, and each word is known from the sense, a gloss or the clear version.
+Status: read in part. 51 of 76 cipher words come out of the key letter for letter (67.1%); of the other 25, 24 are slips of the writer or letters of a faint carbon that cannot be read, each word known from the sense, a gloss or the clear version, and one, MARR ANA (1303.1, a name after "Coronel"), is unread. Recount confirmed by Brice Dudout (PR 3894, 25 Dec 2026).
 Key state: recovered. Letters exchanged in pairs: A-M, E-L, I-S, O-T, U-R, B-Y, D-X, and H-Z in the letters signed Chema; every other letter stands for itself.
 
 CEHM-Carso (Centro de Estudios de Historia de México Carso, Mexico City), Fondo DCXXI, the papers of General Félix Díaz. 4 letters, in clear Spanish except for some names and words, which are enciphered by exchanging letters in pairs.

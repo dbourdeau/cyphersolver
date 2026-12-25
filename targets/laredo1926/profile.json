@@ -238,9 +238,23 @@
    "kind": "reading",
    "what": "Counted: 51 of 76 cipher words exact. 15 of the 25 holes are in the faint carbon 1305.2, where the clear version below gives the word.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Review by Brice Dudout (PR 3894): his recount gives 51 of 76 exact and the eight pairs consistent; the status line wrongly said every other word is known, MARR ANA is not; corrected. His reading_review (B) recorded.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "Letter-pair key checked by the pencil glosses of the time and the clear version of DCXXI.13.1305.2; 454 cipher letters, many in names"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "Letter-pair key checked by the pencil glosses of the time and the clear version of DCXXI.13.1305.2; 454 cipher letters, many in names"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -266,6 +280,13 @@
     "role": "key or decipherment used",
     "note": "The pencil glosses under the cipher words and the clear version typed below DCXXI.13.1305.2.",
     "date": "1926"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "Review of PR 3894: recount of 51 of 76 confirmed; MARR ANA wording",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3894"
    }
   ],
   "gaps": [
@@ -309,10 +330,9 @@
     "summary": "The writer apologises for his silence; anti-Catholic events in Mexico are stirring people; he passed on the addressee's message to D. Bernardo, about the man of Lampasos (Lampazos, Nuevo León). Signed Chema.",
     "reading_review": {
      "grade": "B",
-     "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
-     "reader_kind": "model",
+     "by": "Brice Dudout (model review, assisted by Claude)",
      "date": "2026-12-25",
-     "note": "2 of 3 cipher words exact; the others are slips with the word known from the sense, a gloss or the clear copy."
+     "note": "2 of 3 cipher words exact; the others are slips with the word known from the sense, a gloss or the clear copy. Review on PR 3894: recount agrees (51 of 76 overall), the eight pairs consistent; scans not opened."
     }
    },
    {
@@ -330,11 +350,10 @@
     "cipher_markup": "⟦⟧",
     "summary": "Carlos Palacios came to see the writer and authorises him to tell the General that he can count on five hundred mounted and armed men, with him at their head; the General should get in touch with him directly about what he has just offered. \"D. Ber. y Cía.\" are ready and wait only for instructions. Signed Dr. Martines. Pencil: \"Answered Aug 3rd\".",
     "reading_review": {
-     "grade": "A",
-     "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
-     "reader_kind": "model",
+     "grade": "B",
+     "by": "Brice Dudout (model review, assisted by Claude)",
      "date": "2026-12-25",
-     "note": "10 of 11 cipher words exact; the others are slips with the word known from the sense, a gloss or the clear copy."
+     "note": "10 of 11 cipher words exact; the others are slips with the word known from the sense, a gloss or the clear copy. Review on PR 3894: recount agrees (51 of 76 overall), the eight pairs consistent; scans not opened."
     }
    },
    {
@@ -353,10 +372,9 @@
     "summary": "Robles Domínguez turned up yesterday; a colonel brought him and presented him to Colonel [an unread name]; he seems to come expatriated, having lately been imprisoned. He told Galeno that he brings titles to land and connection with the Knights of Columbus; he is trying to raise funds, saying all is ready in the states of Oaxaca, Tlaxcala, Guerrero and the bordering ones, waiting only for his call to arms; down there things are burning; Don Fernando has got little. The engineer has spoken with Carreras, Canseco and others \"de los Cantadores\", but has not yet got funds. A postscript: at the engineer's last meeting he was given a hundred dollars, and the writers guess that instructions will be asked of the head of the Knights.",
     "reading_review": {
      "grade": "B",
-     "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
-     "reader_kind": "model",
+     "by": "Brice Dudout (model review, assisted by Claude)",
      "date": "2026-12-25",
-     "note": "15 of 23 cipher words exact; the others are slips with the word known from the sense, a gloss or the clear copy."
+     "note": "15 of 23 cipher words exact; seven others are slips with the word known from the sense, a gloss or the clear copy; MARR ANA, a name after \"Coronel\", is unread. Review on PR 3894: recount agrees (51 of 76 overall), the eight pairs consistent; scans not opened."
     }
    },
    {
@@ -375,10 +393,9 @@
     "summary": "The carbon of a letter whose news is enciphered almost throughout, with the same news typed below in clear: in Oaxaca General Fernando González has appeared, with General Rubio Navarrete as second in command and two thousand horsemen; six hundred follow Gallegos, and the Knight of Columbus in Durango has as many; in Chihuahua the sierra has begun to arm; Lara has men in \"Sampas\"; García Cuéllar is chief; the banner is the Constitution of 1857, recognising Don Fernando. \"Ahora o nunca.\"",
     "reading_review": {
      "grade": "B",
-     "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
-     "reader_kind": "model",
+     "by": "Brice Dudout (model review, assisted by Claude)",
      "date": "2026-12-25",
-     "note": "24 of 39 cipher words exact; the others are slips with the word known from the sense, a gloss or the clear copy."
+     "note": "24 of 39 cipher words exact; the others are slips with the word known from the sense, a gloss or the clear copy. Review on PR 3894: recount agrees (51 of 76 overall), the eight pairs consistent; scans not opened."
     }
    }
   ]
