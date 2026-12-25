@@ -8,6 +8,8 @@ Status: read in part (`1665-06-24` read in full, 22 of 22 cipher words; `1665-06
 
 Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs (here `1665-06-03` P2 seq 32 = `18`, P8 seq 70 = undecidable `560`/`568`, and hidden control P9 seq 96 = `15`). The rest of the figures and readings were checked only by AI models (internal).
 
+AI disclosure. Google Gemini models found, transcribed and read these passages and reviewed the result; Anthropic Claude organised the work and checked single signs. All model reviews were internal. Craig Vander Galien is responsible for the submission.
+
 | document | shelfmark | cipher words read / all | holes | share | state |
 |---|---|---:|---:|---:|---|
 | `1665-06-24` (14/24 June 1665) | `NL-HaNA 3.01.17 inv. 2029:0005L` | 22/22 | 0 | 100.0% | read |

@@ -8,6 +8,8 @@ This supplement directly answers the `"What is left"` checklist in the parent `N
 
 Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs (here confirming `1659-01-31` s04 begins with `2` -> `290.`, matching hidden control `2` in `292.`). The rest of the figures and readings were checked only by AI models (internal). `1658-10-18` (`0/2`, open codes `203, 207`) was left out as a negative result.
 
+AI disclosure. Google Gemini models found, transcribed and read these passages and reviewed the result; Anthropic Claude organised the work and checked single signs. All model reviews were internal. Craig Vander Galien is responsible for the submission.
+
 | Document | Shelfmark | Strict gloss-direct words | State |
 |---|---|---:|---|
 | `1657-04-27` | `NL-HaNA 3.01.17 inv. 1665, scan 0060R (loose billet in 27 Apr 1657 bundle)` | 7/7 (100.0%) | read |

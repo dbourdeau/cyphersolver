@@ -10,4 +10,6 @@ This supplement leaves every existing file by warrofua untouched (`key.tsv`, `tr
 
 Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs. The rest of the figures and readings were checked only by AI models (internal).
 
+AI disclosure. Google Gemini models found, transcribed and read these passages and reviewed the result; Anthropic Claude organised the work and checked single signs. All model reviews were internal. Craig Vander Galien is responsible for the submission.
+
 Clear-copy audit for `beuningen4dec1665`: no clear copy found in 1.01.02 inv. 6781, 11134, 3272, 4847 (3272:0986L-R & 4847:0118R quote the already-glossed Caribbean concert clause verbatim without naming 'sint christoffel'); parallel Ruysch letter of 4 Dec 1665 in 1.01.02 inv. 12587.170 not checkable online.

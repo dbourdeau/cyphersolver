@@ -4,6 +4,8 @@ This supplement adds thirteen previously unread 1653–1654 cipher letters (`133
 
 Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs. The rest of the figures and readings were checked only by AI models (internal).
 
+AI disclosure. Google Gemini models found, transcribed and read these passages and reviewed the result; Anthropic Claude organised the work and checked single signs. All model reviews were internal. Craig Vander Galien is responsible for the submission.
+
 ## Key additions (`key_1653_1654.tsv`)
 
 Direct contemporary interlinear glosses from `3.01.17 inv. 2010–2012`, `inv. 1832:0027R–0030L` (Boreel), `inv. 1530:0011R–0019R` (Keyser), and `inv. 2:0077R` (De Witt) confirm every letter value previously marked "proposed" or missing in the parent `key.tsv` (and independently verify R. Fruin, *Brieven van Johan de Witt* I, 1906, p. 72). Five values (`46, 58, 60, 289, 190`) were added from contemporary glosses after the bare `inv. 2` passages were seen (`46, 58, 60` were already in Fruin 1906 p. 72; `289` has 5 gloss witnesses; `190` rests on 1 single direct gloss on `1530:0019R`):

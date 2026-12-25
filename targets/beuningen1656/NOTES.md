@@ -8,6 +8,8 @@ Status: read in part (two of three letters read: `1656-04-16` under the short-te
 
 Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs (here confirming `1656-03-15` W01 g10 = `56` and W04 g02 = `55`, judging `1656-04-16` W07 g04 undecidable between `48` and `46`, and reading hidden control `46` right). The rest of the figures and readings were checked only by AI models (internal).
 
+AI disclosure. Google Gemini models found, transcribed and read these passages and reviewed the result; Anthropic Claude organised the work and checked single signs. All model reviews were internal. Craig Vander Galien is responsible for the submission.
+
 | document | shelfmark | cipher words exact / all | holes | share | state |
 |---|---|---:|---:|---:|---|
 | `1656-04-16` (16 April 1656) | `NL-HaNA 3.01.17 inv. 1536:0032R` | 16/17 | 1 (`ges[c]hreuen`) | 94.1% | read (short-text floor) |
