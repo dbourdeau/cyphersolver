@@ -10173,6 +10173,14 @@
    "by": "Claude (AI model) for Daniel Bourdeau",
    "year": null,
    "note": "31 signs, one letter each, a few letters with two shapes. targets/arabe1224/key.tsv."
+  },
+  {
+   "id": "k-arabe2828signs",
+   "label": "Key to the signs in the recipes of BnF Arabe 2828 (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Claude (AI model) for Daniel Bourdeau",
+   "year": null,
+   "note": "29 signs with a letter, 49 of the 101 signs on the page being abjad digits; one joined sign open. targets/arabe2828signs/key.tsv."
   }
  ],
  "links": [
@@ -17148,6 +17156,18 @@
    "target": "arabe1224",
    "how": "rebuilt from",
    "note": "rebuilt from the names of suras on ff. 240v-241v and the incense list of f. 215v"
+  },
+  {
+   "key": "k-abjad-eastern",
+   "target": "arabe2828",
+   "how": "adapted",
+   "note": "the zeros of tens and hundreds left out, so each digit stands for two to four letters; 50 of 50 cipher words of ff. 80v and 82v, 8 of them corrected"
+  },
+  {
+   "key": "k-arabe2828signs",
+   "target": "arabe2828signs",
+   "how": "rebuilt from",
+   "note": "rebuilt from the clear recipe text around the signs, starting with sulphur on ff. 139r and 141r"
   }
  ],
  "sources": [
@@ -20410,6 +20430,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-arabe1224"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-arabe2828signs"
   }
  ],
  "unlinked": {
