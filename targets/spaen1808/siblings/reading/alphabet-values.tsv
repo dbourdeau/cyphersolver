@@ -1,0 +1,85 @@
+# Values of the Kassel code beyond align/manual-values.tsv, from the alphabetical order of the code book (competitions session's note alphabet/NOTE.md, checked here 24 Dec 2026 09:16 EST).
+# kind: cut = letters read from the decipherments, the cut between groups set by the order and checked at every place the number occurs in the 14 deciphered texts;
+#       slot = number occurs only in no. 4; value fixed by its place between known values in the order AND by the sense;
+#       sense = value from the sense only (or against a read value); stop = carries no word, stands last before a new letter's section, seen only at sentence breaks and ends.
+#num	value	kind	slot or evidence
+442	en	cut	int-en-tions, att-en-dant, infl-u-en-ce; O22 rem-pl-i-en; No7 112-113 untestable (decipherer wrote "(choses désagréables)")
+615	int	cut	int-en-tions (3 of 3 places)
+613	im	cut	d'int-im-i-té, int-im-es, Im-pér-ia-le (3 of 3)
+548	it	cut	slot iour .. iuin; produ-it, br-u-it (2), am-it-ié, défin-it-if; M26 pos-it-ti-ve-ment spells one t too many
+610	ié / ie	cut	am-it-ié, har-mon-ie (2 of 2)
+255	am	cut	réc(l)-am-é, l'am-itié; A25 writes it for the same sound in em-barrassée
+459	ag	cut	dés-ag-ré-able, Camp-ag-ne; N03 ag-ir-ait where the decipherment has agissait
+399	avan	cut	avan-t, avan-ta-ge
+189	ation	cut	sens-ation, rel-ation-s, vex-ation-s (with 911 sens, 1036 rel, 28 x)
+418	contre / contr	cut	contr-ib-ut-ion-s (O22, with 609 ib, 946 ut)
+617	ité / ite	cut	aut-or-ité
+438	ec / éc	cut	eff-ec-ti-ve-ment, éc-u-s; No7's two "cou" are 488 on the scan (our misreading, corrected 24 Dec)
+206	cl	cut	réc-l-am-é
+752	in	cut	exam-in-e
+1155	ue / ué / ui	cut	conn-ue, réq-ui-si-tions
+826	ins	cut	ins-tan-ces, ins-ul-tes
+262	b	cut	pro-b-able (O04); O22 has 262 (scan checked) where the decipherment reads "bon" (= 265)
+405	c	cut	instru-c-tions
+64	z	cut	W-ur-z-bo-ur-g
+343	che / chi	cut	ma-chi-ne
+118	ven	cut	ven-u, Be-ne-ven-t
+241	être	cut	d'être (J12), slot été .. fai; K21 has 241 (scan checked) where the decipherment reads "(provin)ces" (= 271)
+322	ai	cut	ét-ai(ent): the silent -ent is not written
+873	pl	cut	rem-pl-i
+948	pouv	cut	pouv-oir
+863	oit	cut	the decipherers write -ait in all 9 places; the slot (off .. opinion) gives the code book's -oit
+776	m'ont	slot	me (771) .. nes (782)
+572	n'a	slot	mis (567) .. ne (573)
+899	rien	slot	re (894) .. ro (900)
+713	ni	slot	ne (711) .. on (721)
+1170	qu'on	slot	quinze (1169) .. ra (1172)
+972	role	slot	Roi (971) .. Royaume (973)
+977	sans	slot	s (974) .. selon (981)
+478	cer	slot	cela (477) .. cette (479)
+412	cho	slot	chargé (411) .. cir (413)
+1019	pr	slot	before pro (1021); outside the mapped blocks
+853	navig	slot	moyen (850) .. née (854)
+1066	suis	slot	sont (1061) .. sus (1067)
+811	ger	slot	gar (810) .. gne (812)
+695	lim	slot	les (693) .. main (700)
+953	put	slot	pu (952) .. qu (954)
+896	répond	slot	re (894) .. ro (900)
+483	comme	slot	ci (481) .. con (484)
+1116	sais	slot	s (1115) .. se (1120)
+646	nous	slot	nent (641) .. observ (649)
+1064	sti	slot	sont (1061) .. sus (1067)
+901	roit	slot	ro (900) .. s (903)
+315	faire	slot	ex (312) .. fe (317)
+621	laiss	sense	fits its slot l (620) .. les (623), but its one other use (K21, scan checked) is "le" in lequel, which fits too
+65	·	stop	
+134	·	stop	
+283	·	stop	
+400	·	stop	
+422	·	stop	
+451	·	stop	
+491	·	stop	
+521	·	stop	
+778	·	stop	
+859	·	stop	
+997	·	stop	
+1138	·	stop	
+1165	quand	read	K21 "grande sensation, quand elle sera connue"; in its slot prun (1162) .. que (1166); A25 uses it for "sa", out of slot (a slip for 1185 sa; scan checked: 1165)
+# Added 24 Dec 2026 09:46 EST from the competitions session's alphabet/SLIPS.md, each checked at every place it occurs (reading/alphabet-check/fit3.py):
+193	c	cut	No7 ex-c-usées; slot autres (191) .. certain (202) rules out "cu" (= 214)
+1226	usées / usé	cut	No7 ex-c-usées; slot after ul (1224), block end
+1224	ul	cut	K21 ann-ul-lé, No7 ins-ul-tes, No7 and O22 rés-ul-tat (1178 = rés, which occurs only there); "sul" would stand after tres (1220)
+1178	rés	cut	rés-ul-tat (its only two places)
+772	ment	cut	slot me (771) .. m'ont (776); M26 telle-ment (1072 = telle); no. 4 seule-e-ment spells one e too many
+1072	telle	cut	M26 telle-ment
+369	ée	cut	slot duc (366) .. egard (370); No7 dés-ol-ée (583 = ol), O04 id-ée-s (541 = id), fond-ée
+583	ol	cut	dés-ol-ée (2 places)
+541	id	cut	id-ée-s
+807	fond	cut	No7 fond-ant, no. 4 fond-ée; O22 "froideur" (807 582 352 518) does not fit; the scan shows 807 there (checked 24 Dec)
+464	art	cut	slot ap (463) .. au (467); dép-art (2), Rapp-art
+219	dép	cut	dép-art (2 places)
+517	étoit	cut	slot été (516) .. eur (518); the decipherers write "était" (3 places), like 863 -oit
+58	voit / voient	cut	slot vi (56) .. z (64); the decipherer writes "avaient"
+1126	usé (1226)	slip	no. 4 group 33: written 1126 (scan checked), meant 1226 usées; 1126's own slot si .. six rules out "usé"
+1339	t (1139)	slip	no. 4 group 100: written 1339 (scan checked), meant 1139 t (read in 6 places); nothing is known above 1226, so 1339 might also be a t of an unmapped last block
+1165	que (1166)	slip	no. 4 group 211: written 1165- (scan checked), which K21 reads "quand"; meant 1166 que (read in 7 places); the dash asks for the ending -s
