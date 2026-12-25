@@ -1,11 +1,11 @@
 # Notes — `swet1921no560` (Cat. #6629)
 
-Status: Decoded and read in full under frozen SWET Order `018` (`targets/swet1921/pool.tsv`) and frozen dinome table (`targets/swet1921/key.tsv`), selected directly by the wire's own early and late indicators (`a=018, b=018, c=814, e=814`).
+Status: in progress. Read in part: 60 of 80 words come out whole (75%, counted on 25 Dec 2026 from `decryption.txt` against `reading.md`). Decoded under frozen SWET Order `018` (`targets/swet1921/pool.tsv`) and frozen dinome table (`targets/swet1921/key.tsv`), selected directly by the wire's own early and late indicators (`a=018, b=018, c=814, e=814`).
 
 ## Mechanism & Verification
 - **Source**: CAW-WBH, NDWP Division II, `I.301.8.660`, part 5, PDF p. 71 (WBH f. 630, middle typed dispatch), Soviet radiogram no. 560 of 23 June 1921, Lutovinov (Berlin) to Chicherin (Moscow).
 - **Indicators**: Early 3rd-digit stream `9223899064` decodes via frozen `decimal.txt` to `a=018, c=814`; late indicator groups `90484 85948` decode to `e=814, b=018`. Both ends independently specify **Order `018`** (width 30) and exact payload length **814 digits** (`815` unwrapped digits minus `fill=1` trailing zero from final group `14150`).
-- **Decoded yield**: 398/407 dinomes (97.8%) decode directly to coherent Russian Cyrillic (539 characters); the remaining 9 `?` tokens come exclusively from 3 missing single digits on the scan (`-5354`, `-5077`, `8819.`), 1 blank 5-digit group on line 13 (`13600 [blank] 91147`), and 1 unassigned pair `61` from the 1921 telegraph garble `67054`.
+- **Decoded yield**: 398/407 dinomes (97.8%) have a value in the table (539 characters; this is not the share of words read); the remaining 9 `?` tokens come exclusively from 3 missing single digits on the scan (`-5354`, `-5077`, `8819.`), 1 blank 5-digit group on line 13 (`13600 [blank] 91147`), and 1 unassigned pair `61` from the 1921 telegraph garble `67054`.
 - **Statistical control (`control.py`)**: 5,000 uniformly random width-30 column permutations of the exact same 814-digit stream using strictly external frozen `key.tsv` `train_N` log-priors and standard Russian orthographic bigrams:
   - Combined score: `z = +13.24`, `0/5,000` random permutations >= observed (`p < 0.0002`).
   - Frozen dinome log-prior alone: `z = +13.62`, `0/5,000`.
@@ -20,6 +20,7 @@ Status: Decoded and read in full under frozen SWET Order `018` (`targets/swet192
 - **Line 11 `80163`**: Final digit is overtyped (`3`/`5`); `3` yields `23 = н` in `люксенбурских` (confirmed).
 
 ## Remaining gaps
+- 20 of 80 words with a wrong, missing or restored letter - blocker: illegible; the digits are absent or wrong on the only copy, as listed here:
 - **3 single-digit lacunae** (`-5354`, `-5077`, `8819.`) and **1 blank 5-digit group** (`13600 [blank] 91147`) are physically absent from the Polish intercept typescript; all are transparently marked `?` in `ciphertext.txt` and `decryption.txt` and restored only in brackets in `reading.md`.
 - **Minor 1921 source telegraph garbles** (most notably `67054` for `06764` on line 12, affecting 4 dinomes, plus ~8 single-digit corruptions in personal names/numerals) are preserved literally in `ciphertext.txt` without silent alteration.
 - Delegate surname `"[П/Г]реису"` (`148.4` blank) could be either **Preis** (`Прейс`) or **Greis** (`Грейс`).

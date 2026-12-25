@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-3-p69-71-cat9049",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 69–71 (collated with pp. 44–45), Funkspruch Nr 583",
       "date": "1921-06-29",
       "year": 1921,
@@ -130,7 +130,7 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with novel 27-column SWET Order 027 permutation [10, 22, 1, 21, 3, 24, 26, 23, 0, 14, 8, 20, 12, 18, 9, 6, 7, 19, 11, 4, 13, 15, 17, 5, 16, 25, 2]; 40 of 95 cipher words are exact (42.11%, 371/402 scored pairs exact = 92.3%, 0.0% unmarked differences).",
@@ -140,7 +140,7 @@
       "sender or date identified"
     ],
     "provenance": "contributed",
-    "first_break": true,
+    "first_break": false,
     "verification": [
       "matched control",
       "key confirms",
@@ -202,15 +202,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
-        "reading_review": {
-          "grade": "B",
-          "by": "Sergio Madrigal Bermúdez (smadrigalb), assisted by Antigravity / Gemini",
-          "reader_kind": "person assisted by model",
-          "independent": false,
-          "date": "2026-12-25",
-          "note": "Continuous, grammatically coherent 1921 Soviet NKID Russian prose throughout; 40 of 95 cipher words exact (42.1%), remaining 55 bracketed repairs explicitly marked with 0.0% unmarked differences."
-        },
+        "state": "decoded, not read",
         "read_share": 0.421053,
         "cipher_words": 95,
         "holes": 55,

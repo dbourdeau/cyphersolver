@@ -1,4 +1,4 @@
-"""Adapter for docs/_replay.py: kopp1921no746 (catalogue 669 / 8996).
+"""Adapter for docs/_replay.py: kopp1921no746 (catalogue 669).
 
 Applies an exact prefix-free 1-to-1 reversible Latin encoding over {a..z}minus {j,v,y}
 so every Cyrillic letter and bracketed single-digit repair in reading.md is verified

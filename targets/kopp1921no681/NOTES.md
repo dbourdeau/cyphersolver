@@ -1,4 +1,4 @@
-# kopp1921no681: Viktor Kopp to Georgy Chicherin (Copy to the Politburo), Berlin to Moscow, 21 July 1921: SWET Radiogram Nr 681 on the 1921 famine credit crisis, Neumann (Oskar von Niedermayer) negotiations, German KAPD exit from the Comintern, and routing to Mogilevsky and Berzin (NARA M316-044-0188, catalogue 669 / 8996)
+# kopp1921no681: Viktor Kopp to Georgy Chicherin (Copy to the Politburo), Berlin to Moscow, 21 July 1921: SWET Radiogram Nr 681 on the 1921 famine credit crisis, Neumann (Oskar von Niedermayer) negotiations, German KAPD exit from the Comintern, and routing to Mogilevsky and Berzin (NARA M316-044-0188, catalogue 669)
 
 Status: read in part (strict unbracketed cipher-word share `104 / 111 = 93.69%`; `docs/_replay.py --check` reproduces with `0.0%` unmarked differences, `457 / 463 = 98.7%` exact scored digit pairs, using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and novel `29`-column SWET Order `042` permutation `[8, 12, 20, 7, 1, 13, 18, 22, 2, 16, 24, 27, 5, 17, 15, 23, 3, 11, 0, 4, 10, 14, 21, 26, 9, 19, 25, 28, 6]`).
 

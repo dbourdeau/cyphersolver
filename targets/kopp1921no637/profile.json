@@ -140,7 +140,7 @@
       "sender or date identified"
     ],
     "provenance": "contributed",
-    "first_break": true,
+    "first_break": false,
     "verification": [
       "matched control",
       "key confirms",
@@ -203,14 +203,7 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read in part",
-        "reading_review": {
-          "grade": "B",
-          "by": "Sergio Madrigal Bermúdez (smadrigalb), assisted by Antigravity / Gemini",
-          "reader_kind": "person assisted by model",
-          "independent": false,
-          "date": "2026-12-25",
-          "note": "Continuous, grammatically coherent 1921 Soviet NKID Russian prose throughout; 58 of 74 cipher words exact (78.4%), remaining 16 bracketed repairs explicitly marked with 0.0% unmarked differences."
-        },
+        "reading_review": {"grade": "B", "by": "PR review of #3906 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian; 58 of 74 words whole (78.4%), repairs bracketed. Part of the transcription compared with p. 49."},
         "read_share": 0.783784,
         "cipher_words": 74,
         "holes": 16,

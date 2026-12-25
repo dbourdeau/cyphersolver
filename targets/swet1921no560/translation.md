@@ -8,6 +8,8 @@
 >
 > We report that we handed over to delegates Blütgen and Brodovsky ten spools of monotype paper each, packet numbers 12 to 15; to delegates Zickler, Eberts, Henkel, Stetter, Ertel, Schwemzel, and Rosefeld ten spools each; to Hausding fifteen spools, packet numbers 16 to 32; to delegates Preis [or Greis], Nölting, and Kraas ten spools each; and to delegate Liske five spools, numbers 33 to 39. Ziese.
 
+**Note (maintainers, 25 Dec 2026):** 20 of the 80 cipher words are restored in the Russian (see `reading.md`), and the English above does not mark them. They include the month (July), "representatives", "Luxembourg", "paper", the names Eberts, Henkel, Rosefeld, Preis, Nölting and Kraas, and the numbers fifteen, sixteen and thirty.
+
 ## Historical Context
 - **Sender / Relay**: Yuri Lutovinov (Soviet trade-union and Profintern envoy in Berlin, 1921) transmitting via the Berlin–Moscow radio link to People's Commissar for Foreign Affairs Georgy Chicherin, relaying two messages signed **Цизе** (Max Ziese, Berlin Comintern/Profintern liaison).
 - **Recipient**: **Solomon Lozovsky** (*Межсовпроф* / Red International of Labor Unions, whose founding First Congress convened in Moscow in July 1921).

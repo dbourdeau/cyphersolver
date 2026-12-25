@@ -20,6 +20,8 @@ Non-circular 5,000-trial shuffled-order control (`control.py`, `seed=19210520`, 
 - Body group 56 (line 8, fourth group): written with an explicit clerk dot `47.70`, transcribed as `47?70` (1 missing digit).
 - Body group 52 (line 7, last group): `89378` shows a clerk over-stroke on the 4th digit (`7` over `1`).
 
+- Review note (25 Dec 2026): the group transcribed `57995` (after `87929`) looks like `51995` on p. 82; this hand crosses its 7s. Not changed here.
+
 ## Remaining gaps
 
 - The continuation sheet (200 of 480 payload digits, columns 15–26 in readout order) is missing from PDF p. 83; without it, only 4 isolated dinome column pairs `(0,1)`, `(14,15)`, `(18,19)`, `(24,25)` survive and no continuous multi-dinome Russian words can be read.

@@ -109,7 +109,7 @@
   "outcome": {
     "class": "not read",
     "key": "recovered",
-    "first_break": true,
+    "first_break": false,
     "method": "read with known key",
     "method_basis": "Early indicator 8006122160 predicts frozen SWET Order 011 (width 26, length 480) from targets/swet1921/pool.tsv; 5,000-trial non-circular dinome-frequency control confirms Order 011 independently (z = +4.868, 0/5,000, #1/44 in pool.tsv), while the missing continuation sheet leaves the dispatch decoded, not read.",
     "key_file": "key.json",
@@ -149,6 +149,8 @@
       }
     ],
     "credits": [
+    {"who": "vandergalien", "role": "key or decipherment used", "date": "2026-12-14", "note": "Table and column Order 011 from targets/swet1921, used unchanged."},
+    {"who": "bourdeau", "role": "pointer", "note": "Catalogue entry 11203."},
       {
         "who": "agp1p7",
         "role": "solution",

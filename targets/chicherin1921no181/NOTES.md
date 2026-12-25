@@ -32,6 +32,8 @@ Moscow-to-Berlin SWET Radiogram Nr 181 (2158/s) of 7 May 1921 from Georgy Chiche
 - `11876`, `55193`, `20164`, `35163`, `01156` (pp. 107–108 of I_301_8_660_4.pdf) - read: `11876`, `55193`, `20164`, `35163`, `01156`; checked: image, decode; native-resolution crops show the Torun clerk consistently crosses every `7` through the stem (`07981`, `55709`, `66847`, `93576`, `00075`), whereas these five digits have a hooked/flat top without a crossbar, confirming they are variant `1`s.
 - `0193` (p. 107, row 4, raw index 23) and `---- qrn ----` (p. 108, row 3, before raw index 55) - read: verbatim 4-digit group `0193` masked as `0?193` (dropping one of two leading zeros in original `00193`), and 3 missing body groups at the explicit `qrn` mark masked before raw index 55; checked: image, decode; masking the 3 `qrn` groups yields exact 25-group spacing between `00050` and `00075` and exact 386-digit payload matching dual indicator `039/386`.
 
+- Review note (25 Dec 2026): p. 107 shows `01876` where the file has `11876`, and `55109` where it has `55709`. Not changed here.
+
 ## Remaining gaps
 
 - 21 bracketed word(s) affected by the 3 explicitly marked `---- qrn ----` missing groups, the 1 dropped digit in `0193`, and isolated 1921 reception/encoding slips - blocker: illegible; single-witness Torun intercept copy (`I.301.8.660/4 pp. 107–108`) with no parallel station copy located.

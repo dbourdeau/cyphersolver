@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6629",
-      "read": "read",
+      "read": "read in part",
       "date": "1921-06-23",
       "year": 1921,
       "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, PDF p. 71 (WBH f. 630, middle typed dispatch)",
@@ -113,7 +113,7 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "first_break": false,
     "method": "read with known key",
@@ -123,9 +123,11 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.978,
+    "fraction_read": 0.75,
     "fraction_read_method": "measured",
-    "fraction_read_unit": "tokens",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Counted by the maintainers' review on 25 Dec 2026 from decryption.txt against reading.md: 60 of 80 cipher words come out whole, 20 have a wrong, missing or restored letter. In digit pairs, 398 of 407 have a value in the table; that is not a word share.",
+    "gaps": [{"item": "20 of 80 words with a wrong, missing or restored letter", "blocker": "illegible", "detail": "Three digits and one group of five are absent from the only intercept copy; other digits, such as those of 67054, are wrong on the sheet itself."}],
     "verification": [
       "statistical test"
     ],
@@ -153,11 +155,21 @@
       {
         "doc": "6629",
         "label": "Lutovinov to Chicherin, SWET radiogram no. 560 (23 June 1921)",
-        "state": "read",
-        "summary": "398/407 dinomes (97.8%) decoded directly to coherent Russian Cyrillic under frozen SWET Order 018 (z=+13.24 combined, z=+13.62 dinome-only, 0/5000 ties)."
+        "state": "read in part",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "read_share": 0.75,
+        "cipher_words": 80,
+        "holes": 20,
+        "reading_review": {"grade": "B", "by": "PR review of #3874 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Two connected messages in Russian, both signed Ziese. 60 of 80 cipher words come out whole; 20 have a wrong, missing or restored letter. Delegates' names partly restored, and the word for paper rests on a guess. Ciphertext compared with the scan of p. 71: it matches."},
+        "summary": "60 of 80 words whole (75%). 398/407 dinomes (97.8%) have a value under frozen SWET Order 018 (z=+13.24 combined, z=+13.62 dinome-only, 0/5000 ties)."
       }
     ],
     "credits": [
+      {"who": "vandergalien", "role": "key or decipherment used", "date": "2026-12-14", "note": "Table and column Order 018 from targets/swet1921, used unchanged."},
+      {"who": "bourdeau", "role": "pointer", "note": "Catalogue entry 6629."},
       {
         "who": "agp1p7",
         "role": "solution",

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""5,000-trial statistical controls for kopp1921no681 (catalogue 669 / 8996).
+"""5,000-trial statistical controls for kopp1921no681 (catalogue 669).
 
 Constructs a strictly disjoint historical Russian Cyrillic 3-gram language model
 from non-SWET targets/*/NOTES.md (excluding all swet1921* and *1921no* SWET targets)

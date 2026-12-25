@@ -1,4 +1,4 @@
-# Prior Art — `kopp1921no746` (catalogue 669 / 8996)
+# Prior Art — `kopp1921no746` (catalogue 669)
 
 - **Key system (`targets/swet1921/key.tsv`)**: The NKID SWET 2-digit Russian substitution table and framing/indicator rules were recovered by **Craig Vander Galien** (`vandergalien`, PR `#2420`, 14 Dec 2026).
 - **Novel 27-column Order `027`**: Neither Order `027` nor dispatch Nr 746 (`M316-044-0503`) appears in `targets/swet1921/`, `targets/swet1921_latin/`, or any merged/open PR. On David Oranchak's SWET page (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen), Order `027` remained unbroken (`#9049` and `#9151` both explicitly listed as **`not read`** under failed width 31/34 guesses).

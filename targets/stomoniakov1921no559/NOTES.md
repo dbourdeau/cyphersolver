@@ -51,7 +51,7 @@ Three-part Berlin-to-Moscow SWET Radiogram Nr 559 of 23 June 1921 (26-column Ord
 An AI agent opened the page in the public PDF and compared part of the groups with `transcription.txt`. No person has checked this. The transcription, reading and counts in this folder are still the contributor's; nothing below is applied yet.
 
 - p. 102: `57281` is `51281` on the page (*с курьером*).
-- p. 102: `50034` is `50044` on the page.
+- p. 102: `50034` is `50044` on the page. (Withdrawn on 25 Dec 2026: line 3 does show `50034`; `50044` is another group, in line 7.)
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
 
