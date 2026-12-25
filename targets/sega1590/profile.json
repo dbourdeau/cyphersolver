@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "aav-francia32-f17",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32, f. 17r-v",
    "date": "26 November 1590",
    "year": 1590,
@@ -34,12 +34,12 @@
     "by": "llm from images",
     "source": "DECODE R5612 (images of AAV Francia 32)",
     "image_quality": "fair",
-    "notes": "Vowel signs over digits are decisive; six doubtful signs, listed in reading.md."
+    "notes": "Vowel signs over digits are decisive; the doubtful signs are listed in reading.md."
    }
   },
   {
    "id": "aav-francia32-f71",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32, f. 71r-v",
    "date": "16 January 1591",
    "year": 1591,
@@ -59,7 +59,7 @@
     "source": "A registration note on f. 71r (\"Decifrata 17 ...\") shows a contemporary decipherment existed; not found in the DECODE records."
    },
    "length": {
-    "tokens": 185,
+    "tokens": 182,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
@@ -68,7 +68,7 @@
     "by": "llm from images",
     "source": "DECODE R5616 (images of AAV Francia 32)",
     "image_quality": "good",
-    "notes": "Short groups inside clear text; open 3 sometimes close to 7 or 9 (listed in reading.md)."
+    "notes": "Short groups inside clear text; open 3 sometimes close to 7 or 9 (listed in reading.md). Two errors corrected on 25 Dec 2026 (A7 and B4, NOTES, Review sheet 229)."
    }
   }
  ],
@@ -114,10 +114,11 @@
   ],
   "attack": "published key",
   "first_date": "2026-10-29",
-  "last_date": "2026-10-29",
+  "last_date": "2026-12-25",
   "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Claude Opus 5.6 (Anthropic): blind copies of 24 Dec 2026, rule and scoring of review sheet 229"
   ]
  },
  "solution": [
@@ -157,10 +158,12 @@
    "what": "Letter of 16 Jan 1591, f. 71r-v: 18 enciphered groups transcribed, frozen, decoded with key 65 unchanged and read (52/52 words).",
    "result": "worked"
   },
-  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728): 26 Nov 1590 79/84 (0.940), 16 Jan 1591 46/52 (0.885); class read -> read in part.", "result": "partial"}
+  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728): 26 Nov 1590 79/84 (0.940), 16 Jan 1591 46/52 (0.885); class read -> read in part.", "result": "partial"},
+  {"date": "2026-12-24", "kind": "verification", "what": "Blind re-reading of ff. 17r, 71r and 71v by two readers (one AI model, not independent of each other) on strips not enlarged: 122 of 136 by its rule (80 of 84, 42 of 52), 4 words gained and 7 lost. Not submitted at the time; led to review sheet 229.", "result": "partial"},
+  {"date": "2026-12-25", "kind": "verification", "what": "Review sheet 229: one person of the project, 18 isolated signs in 13 words and 11 unannounced controls (all right), rule hashed before the answers, its author (an AI agent) not blind. 18 of 18 signs have the value the word needs with key 65 unchanged; six of them against both blind copies of 24 Dec. Two transcription errors corrected (provinciale 33 35 32, one 22 in causa). 125 -> 131 of 136 sure words: 81 of 84 and 50 of 52.", "result": "worked"}
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "not applicable",
   "method": "read with known key",
   "method_basis": "Published historical key (Meister 1906, no. 65) applied unchanged, validated on a held-out letter with a contemporary decipherment.",
@@ -168,13 +171,64 @@
    "transcription",
    "catalogue correction"
   ],
-  "fraction_read": 0.919,
+  "fraction_read": 0.963,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (18 Nov 2026): 26 Nov 1590 79 of 84 enciphered words certain, 16 Jan 1591 46 of 52 (the contributor's counts); 125 of 136 in all. Before: 134 of 136 (0.985), probable counted as read.",
+  "fraction_read_source": "Cipher words only, sure words only (25 Dec 2026, after review sheet 229): 26 Nov 1590 81 of 84 enciphered words certain, 16 Jan 1591 50 of 52; 131 of 136 in all (the contributor's counts). A blind re-reading of 24 Dec 2026 gave 122 of 136 (NOTES). 18 Nov 2026: 125 of 136. Before: 134 of 136 (0.985), probable counted as read.",
   "first_break": true,
   "verification": [
    "contemporary decipherment",
    "historical consistency"
+  ],
+  "sign_check": [
+   {
+    "date": "2026-12-25",
+    "checker": "a person of the project",
+    "checker_kind": "project",
+    "model_roles": [
+     "rule",
+     "thumbnails",
+     "sheet",
+     "scoring"
+    ],
+    "signs_checked": 18,
+    "controls": 11,
+    "controls_passed": 11,
+    "as_transcribed": 15,
+    "corrected": 3,
+    "unresolved": 0,
+    "not_counted": 0,
+    "rule": "verification/sheet229-RULE.md and sheet229-ADDENDUM.md (25 Dec 2026, before the answers); NOTES, Review sheet 229",
+    "rule_hash": "b80cbc168fc7a84c8c1a5641e93cee4667363cf2288f6d52a984fd5056db491a",
+    "sheet_faults": "none reported; frames adjusted by eye before any answer; one option for both 'none' and 'illegible', no 'not a sign' option",
+    "note": "The author of the rule and sheet was not blind. Six signs go against both blind copies of 24 Dec (letura, maturare, apreso twice, propria twice). Sure words 125 -> 131 of 136 (79 -> 81 of 84, 46 -> 50 of 52). Isolated signs only: not a human_check, not a reading_review. No image committed."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "{qulche} (26 Nov 1590, L02)",
+    "blocker": "illegible",
+    "detail": "the writer left out the a; digits certain"
+   },
+   {
+    "item": "<canonizatorio> (26 Nov 1590, L13-L14)",
+    "blocker": "no-key-material",
+    "detail": "digits certain, sense not established"
+   },
+   {
+    "item": "<c> (26 Nov 1590, f. 17v)",
+    "blocker": "illegible",
+    "detail": "22, then a sign taken as a dotted 9 (null)"
+   },
+   {
+    "item": "{questa} (16 Jan 1591, B4)",
+    "blocker": "no-key-material",
+    "detail": "Meister prints the triangle as questi, the text wants questa"
+   },
+   {
+    "item": "{così} (16 Jan 1591, B4)",
+    "blocker": "illegible",
+    "detail": "one digit too many before the null 9"
+   }
   ],
   "credits": [
    {
@@ -201,7 +255,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "Sega reports the bishop's bad nature and leaning to the opposite party, out of limping religion rather than politics, and says he will temporise, showing feelings for and against him while stirring the parties to tell all they know.",
     "reading_review": {
      "grade": "A",
@@ -209,8 +263,10 @@
      "date": "2026-10-30",
      "note": "Read as sentences from Brice Dudout's reading.md and translation.md (not re-deciphered, not re-checked against the images): one coherent Italian sentence with two marked holes in the last clause; the final enciphered clause is left unresolved and untranslated."
     },
-    "read_share": 0.94,
-    "note": "18 Nov 2026, cipher words only, sure words only: 79 of 84 enciphered words certain (94.0%); 3 probable and 2 unresolved are holes."
+    "read_share": 0.964,
+    "cipher_words": 84,
+    "holes": 3,
+    "note": "25 Dec 2026, cipher words only, sure words only: 81 of 84 enciphered words certain (96.4%); 1 probable and 2 unresolved are holes. 18 Nov 2026: 79 of 84."
    },
    {
     "doc": "aav-francia32-f71",
@@ -220,7 +276,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "summary": "Sega on Mayenne writing something good for him to Rome, the protection of the Duke of Bavaria, the long-awaited \"pomo\", and a cause misrepresented by both sides.",
     "reading_review": {
      "grade": "B",
@@ -228,8 +284,10 @@
      "date": "2026-10-30",
      "note": "Read as sentences from reading.md and translation.md (not re-deciphered): the enciphered words are set inside the clear text of the letter and read coherently, but the text is abridged and the translation is in fragments."
     },
-    "read_share": 0.885,
-    "note": "18 Nov 2026, cipher words only, sure words only: 46 of 52 enciphered words certain (88.5%); 6 probable are holes."
+    "read_share": 0.961,
+    "cipher_words": 52,
+    "holes": 2,
+    "note": "25 Dec 2026, cipher words only, sure words only: 50 of 52 enciphered words certain (96.2%); 2 probable are holes. 18 Nov 2026: 46 of 52."
    }
   ],
   "key_file": "key.tsv",
