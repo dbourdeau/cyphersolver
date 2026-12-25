@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "target": "hopken1741_jul31_id2248",
+  "title": "Höpken and Carlson, Constantinople, 31 July 1741 (catalogue 2248): bare four-digit cipher openings R0003636_00045 and R0003636_00047",
+  "documents": [
+    {
+      "id": "R0003636_00045_00047",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/27 (image series R0003636), images 45 and 47",
+      "date": "1741-07-31",
+      "year": 1741,
+      "country": "Sweden",
+      "route": "Carl Fredrik von Höpken and Edvard Carlson (Constantinople) -> the chancery president (Stockholm)",
+      "places": {
+        "from": "Constantinople",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "cleartext_in_document": "interspersed",
+      "pages": 4,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Bare cipher openings with interspersed clear Swedish connectors and clear closing dated Pera/Constantinople 31 July 1741 on 00047R; no contemporary decipherment on the leaves."
+      },
+      "length": {
+        "tokens": 552,
+        "distinct": 387,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF images at 3200 px width (lbiiif.riksarkivet.se, R0003636_00045 and R0003636_00047, Public Domain Mark)",
+        "image_quality": "good",
+        "notes": "Blind digit-by-digit transcription from 3200 px half-page splits prior to key lookup; all 8 unmapped codes and scribal anomalies verified on the scans."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "homophonic"
+    ],
+    "summary": "Four-digit Swedish diplomatic nomenclator and syllabary (1000-1915, Höpken & Carlson second code of 1740-1742) with optional diacritic marks for Swedish å/ä/ö.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 387,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked dbourdeau/cyphersolver catalogue.json (#2248 explicitly flags opening 00045 as unworked), targets/hopken1740/, PRs, and issues; no prior reading of the 31 July 1741 bare openings found."
+    },
+    "inputs": [
+      "images",
+      "sibling key",
+      "cleartext context"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) downloaded 3200 px Riksarkivet IIIF images, transcribed all 552 groups blindly prior to key lookup, applied the frozen gloss-confirmed key from targets/hopken1740, and ran replay and 5,000-trial Swedish trigram controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "docs/_check_profile.py",
+      "docs/_replay.py",
+      "targets/hopken1741_jul31_id2248/replay.py",
+      "targets/hopken1741_jul31_id2248/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "access",
+      "what": "Downloaded 3200 px Public Domain Riksarkivet IIIF scans of R0003636_00045 and R0003636_00047 and recorded URLs and SHA-256 hashes in sources.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed all 552 four-digit cipher groups blindly from half-page splits prior to key lookup.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "solver",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Applied the frozen published key (of 543 decoded groups, 62 rest on 'single' or 'mixed' rows per key.tsv labels) from targets/hopken1740/key_1741.tsv plus glossed_em entries from kvant_1741sep (zero context-only values), decoding 543/552 groups (98.37%).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified mechanical replay and 5,000-trial non-circular Swedish trigram permutation control (lang/lexicons/sv.json.gz, seed=17410731): z = +4.419, 0/5,000 exceedances, p = 0.0002.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "Applied the frozen published 1741 Swedish diplomatic key from targets/hopken1740 (543/552 groups = 98.37% mapped, 214/228 cipher words = 93.86% read verbatim, 5,000-trial Swedish trigram control z = +4.419, 0/5,000). By key.tsv's own provenance labels, 62 of the 543 decoded groups rest on 'single' or 'mixed' rows.",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Blind transcription of R0003636_00045 and R0003636_00047 (552 groups), Swedish reading, English translation, replay, and 5,000-trial control, with Gemini"
+      },
+      {
+        "who": "kvant",
+        "role": "key or decipherment used",
+        "date": "2026-12-25",
+        "note": "Frozen published 1741 Höpken-Carlson second code key entries from targets/hopken1740 (key_1741.tsv and kvant_1741sep)"
+      }
+    ],
+    "fraction_read": 0.9386,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "214 of 228 counted cipher words (93.9%) exact in docs/_replay.py (14 marked holes; 535/543 mapped groups = 98.5% exact, 9 open unmapped groups out of 552).",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "5,000-trial Swedish trigram key-permutation control (control.py, lang/lexicons/sv.json.gz)",
+      "file": "decryption.txt",
+      "tokens": 552,
+      "types": 387,
+      "tokens_per_type": 1.426,
+      "score": -8.886813,
+      "nulls": {
+        "permutation": {
+          "n": 5000,
+          "mean": -10.016824,
+          "sd": 0.255731,
+          "max": -9.05,
+          "z": 4.419,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular shuffled-key Swedish trigram control (seed=17410731): z = +4.419, 0/5,000 exceedances, p = 0.0002."
+    },
+    "key_evidence": "Frozen published 1741 key (62 of 543 decoded groups on 'single' or 'mixed' rows) from targets/hopken1740 decodes 543/552 groups (98.37%) into continuous 18th-century Swedish diplomatic prose on the July 1741 outbreak of the Russo-Swedish War (z = +4.419, 0/5,000).",
+    "provenance": "contributed",
+    "texts": [
+      {
+        "doc": "R0003636_00045_00047",
+        "label": "R0003636_00045 and R0003636_00047 · 1741-07-31 · Höpken & Carlson (Constantinople) -> Chancery President (Stockholm)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "sv",
+        "state": "read in part",
+        "cipher_words": 228,
+        "holes": 14,
+        "read_share": 0.9386,
+        "clear_markup": "⟨⟩",
+        "summary": "Höpken and Carlson report on the Ottoman Porte's distrust of Russia, the Russian courier of 11/22 July from St. Petersburg, false Russian rumours of war and advantage over Sweden, Reis Effendi's assurance that nothing has been communicated to the Porte, Persian distractions holding the Porte back, and Ottoman troop movements toward Asia and Bender."
+      }
+    ]
+  }
+}
