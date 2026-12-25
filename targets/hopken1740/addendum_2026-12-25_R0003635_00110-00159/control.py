@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Deterministic 5,000-trial cross-group-boundary Swedish trigram control for hopken1741_code2_bundle (Cat. #2247)."""
+"""Deterministic 5,000-trial cross-group-boundary Swedish trigram control for
+hopken1740/addendum_2026-12-25_R0003635_00110-00159 (Cat. #2247) against ../key_1742.tsv."""
 import gzip, json, math, os, pathlib, random, re, subprocess
 
 HERE = pathlib.Path(__file__).resolve().parent
+KEY_FILE = HERE.parent / "key_1742.tsv"
 
 
 def load_swedish_lexicon():
     candidates = [
-        HERE.parents[1] / "lang" / "lexicons" / "sv.json.gz",
         HERE.parents[2] / "lang" / "lexicons" / "sv.json.gz",
+        HERE.parents[3] / "lang" / "lexicons" / "sv.json.gz",
     ]
     env_repo = os.environ.get("CYPHERSOLVER_REPO", "").strip()
     if env_repo:
@@ -20,7 +22,7 @@ def load_swedish_lexicon():
             words = data if isinstance(data, list) else data.get("words", list(data.keys()))
             return [w.lower() for w in words if isinstance(w, str)], "lang/lexicons/sv.json.gz"
     git_dirs = [env_repo] if env_repo and os.path.isdir(env_repo) else []
-    git_dirs.extend([str(HERE.parents[1]), os.getcwd()])
+    git_dirs.extend([str(HERE.parents[2]), os.getcwd()])
     for gd in git_dirs:
         try:
             raw = subprocess.check_output(
@@ -32,12 +34,12 @@ def load_swedish_lexicon():
             return [w.lower() for w in words if isinstance(w, str)], "origin/main:lang/lexicons/sv.json.gz"
         except Exception:
             pass
-    raise FileNotFoundError("Could not locate lang/lexicons/sv.json.gz (run inside cyphersolver repo or set CYPHERSOLVER_REPO)")
+    raise FileNotFoundError("Could not locate lang/lexicons/sv.json.gz")
 
 
 def load_key():
     k = {}
-    for ln in (HERE / "key.tsv").read_text(encoding="utf-8").splitlines():
+    for ln in KEY_FILE.read_text(encoding="utf-8").splitlines():
         if not ln.strip() or ln.startswith("#"):
             continue
         parts = ln.split("\t")
@@ -85,9 +87,8 @@ def score_cross_boundary(lines, mapping, lm, log_def):
             b = mapping.get(groups[i + 1])
             if not a or not b:
                 continue
-            la, lb = len(a), len(b)
+            la = len(a)
             ab = a + b
-            # Score trigrams straddling the group boundary
             for start in range(max(0, la - 2), min(la, len(ab) - 2)):
                 tot += lm.get(ab[start : start + 3], log_def)
                 n += 1
