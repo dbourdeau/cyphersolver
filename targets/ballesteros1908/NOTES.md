@@ -6,9 +6,17 @@ Status: read in part (19 telegrams, 36 pages, 1,862 cipher groups, 60 distinct c
 
 Two independent solutions of catalogue `#11489` were submitted on 22 December 2026:
 
-- **Brice Dudout (`dudout`), PR `#3083` (opened `2026-12-22T08:35:26Z`):** first submission (18 telegrams); preserved unchanged in `targets/ballesteros1908/contributor_dudout/`.
+- **Brice Dudout (`dudout`), PR `#3083` (opened `2026-12-22T08:35:26Z`):** first submission; the whole edition, with its later review sheets (`#3717`, `#3898`), is kept in `targets/ballesteros1908/contributor_dudout/`.
 - **Viktor Kvant (`kvant`), PR `#3084` (opened `2026-12-22T08:44:15Z`):** independent solution (key already committed on fork prior to `#3083`, fuller 19-telegram corpus kept here as the main text). The two keys agree on every attested value (differing only on unattested `61`).
 - **Daniel Bourdeau (`bourdeau`):** catalogued entry `#11489` from AHSEDENA `exp. XI/481.4/14710`.
+
+## The two editions compared (25 December 2026)
+
+The main text of this folder is the edition of `#3084`: 293 of 300 cipher words. The edition of Brice Dudout in `contributor_dudout/` has its own division of words and its own count: 285 of 298 after review sheet 227 (`#3898`). The two counts are not added together.
+
+- **Two places settled by a person.** On review sheet 227 Brice Dudout saw p. 44 as `2 8` (*bandoleros*) and p. 97 as `7` (*plaza*). This edition already had both readings, and it had them first.
+- **Three places still differ.** p. 10, *promueve*: `58` here, `38` there. p. 32, *cincuenta*: `55` here, `53` there. p. 33, *herido*: `42` here, `43` there. On his sheets of 22 and 25 December Brice Dudout picked the figures of his own edition. The review of `#3084` and `#3898` (an AI model) looked at the three places on the scan and reads `58`, `55` and `42`. No second person has looked at them.
+- The counts, the failed held-out test (0.840 against 0.85) and the open gaps in `contributor_dudout/NOTES.md` belong to that edition only.
 
 ## 1. Source and scope
 
