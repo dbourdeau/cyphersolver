@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-hstam774", "label": "Archival key sheet 'Schlüssel', HStAM 3 Nr. 774 f. 4", "kind": "archive key", "by": "A later archival hand (the same hand as the f. 3 reading of the April letter)", "year": 1540, "note": "One sign for each of 21 letters, p and q blank; made, most likely, from Schmidt's letter of 4 April 1540. targets/seggerde1540/frozen/key.tsv."},
   {"id": "k-ubermann1558", "label": "Barber surgeons’ sign alphabet, Heidelberg Cod. Pal. germ. 541, 556, 755", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude Opus 5.6)", "year": 1558, "note": "23 signs, one for each letter, and a second alphabet from a 3 by 3 grid with dots. targets/ubermann1558/key.tsv."},
   {"id": "k-shiba1900", "label": "Kana table of the Japanese military attaché at Peking, 1900: the iroha in columns of ten", "kind": "rebuilt here", "by": "Andrew Sabo (with Claude)", "year": 1900, "note": "Two figures for one kana, 69 signs from 02 to 88, 60 ends the message; 48 signs occur, 21 come from the rule only. targets/shiba1900/key.tsv."},
   {"id": "k-wuerttemberg-batz1801", "label": "Württemberg diplomatic table filed with the Batz instruction, in use 1801", "kind": "archive key", "by": "Stuttgart chancery; copied in full by Brice Dudout", "year": 1801, "note": "HStA Stuttgart A 16 a Bü 402, images 12-25: code words of one and two letters, numbers 1-205 for letters and nulls, codes of three letters for names. targets/normann1801/key.tsv."},
@@ -10212,6 +10213,7 @@
   {"id": "k-lozano1908", "label": "Lozano to the 2nd Military Zone, 1908: rows by tens figure (1–3 a–j, 4–6 r and l–q, 7–9 r–z), cells counted 0, 9 … 1", "kind": "rebuilt here", "by": "Brice Dudout (with Claude Opus 5.6 agents); compared with Noriega's table by this project", "year": 1908, "note": "Each letter has three numbers. Noriega's table renumbered gives 76 of its 79 values. targets/lozano1908/key.tsv."}
  ],
  "links": [
+  {"key": "k-hstam774", "target": "seggerde1540", "how": "adapted", "note": "Applied as found to the July and May 1540 letters; a flat Z sign not on the sheet read p from context (counted as a hole). 61 of 70 cipher words."},
   {"key": "k-ubermann1558", "target": "ubermann1558", "how": "rebuilt from", "note": "Key recovered from two words written in clear and three printed headings; 281 of 284 hidden words in three books."},
   {"key": "k-swet1921", "target": "swet1921no272", "how": "read unchanged", "note": "Table and column order 090b unchanged; 13 of 17 cipher words."},
   {"key": "k-shiba1900", "target": "shiba1900", "how": "rebuilt from", "note": "Key recovered from the ciphertext of the two telegrams alone; 58 of 60 cipher words."},

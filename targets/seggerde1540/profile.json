@@ -33,6 +33,37 @@
     "image_quality": "good",
     "notes": "Signs read on crops at 2-3x and normalised to the signs of the key sheet before decoding; frozen 22 Dec 2026 04:56:59 GMT. One known misreading kept in the frozen file (R11, r r for g)."
    }
+  },
+  {
+   "id": "hstam3-774-f18",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps), Nr. 774, ff. 18-19 (Arcinsys images 35-37; address f. 20v, image 38); cipher passage f. 18r ll. 13-14",
+   "date": "May 1540 (Arcinsys record and Küch's note; the date line of the letter not checked here)",
+   "year": 1540,
+   "country": "Germany",
+   "route": "Stephan Schmidt -> Johann Stopler (address f. 20v names Stopler); captured with Duke Heinrich's papers by Hesse",
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "A margin note on f. 18r, keyed to the passage by a '+' in a hand of the time, gives the clear text: 'Dem Keis[er] nicht so hefftig angelegen als seine aigen sach'. Read on the image after the decode.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 59,
+    "unit": "letters",
+    "measured": true,
+    "file": "frozen/transcription-mai.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Arcinsys Nutzungsdigitalisat hstam_3_nr_774_0035.jpg (digitalisate-he.arcinsys.de, free access)",
+    "image_quality": "good",
+    "notes": "Signs read on 3x-5x crops in the shapes of Schmidt's April hand and normalised to the key's sign ids; frozen and committed (commit ec68492e439, 25 Dec 2026) before any decoding. Doubts recorded in the file header (M2 signs 3-4 Hz or 2 Cb)."
+   }
   }
  ],
  "system": {
@@ -62,7 +93,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Archival key sheet f. 4 and reading f. 3 of the sister letter (April 1540); marginal name glosses on f. 25r of this letter. No printed text of the July letter found. Küch, Politisches Archiv I (1904), pp. 485-486, no. 774, summarises the July 1540 papers in a few lines (Bremen arming against Balthasar von Esens, Brunswick hostile, reports and news); it prints no text and mentions no decipherment of the July letter. The text of Lenz, Briefwechsel I-III, was searched for both writers: nothing on this letter.",
+   "where": "Archival key sheet f. 4 and reading f. 3 of the sister letter (April 1540); marginal name glosses on f. 25r of this letter. No printed text of the July letter found. Küch, Politisches Archiv I (1904), pp. 485-486, no. 774, summarises the July 1540 papers in a few lines (Bremen arming against Balthasar von Esens, Brunswick hostile, reports and news); it prints no text and mentions no decipherment of the July letter. The text of Lenz, Briefwechsel I-III, was searched for both writers: nothing on this letter. The May 1540 cipher passage (f. 18r) has a margin decipherment of the time beside it (seen 25 Dec 2026 after the decode).",
    "found": "before attempt",
    "used": true
   },
@@ -80,9 +111,9 @@
    "claude-opus-5.5",
    "one blind AI helper (claude-sonnet, word division of the decoded letters)"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-22",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -178,6 +209,69 @@
    ],
    "what": "Retried de-1500s and de-1640s from lang/: not cached, corpus host www.deutschestextarchiv.de refused again. Scored the candidates for the flat Z sign with de-modern (partial corpus, 1780-1945) only as a control: in Rauens_urg it prefers b (the key's b sign, which the writer uses for -burg in Oldenburg, so the flat Z is not b), and in _lato it prefers w/d; a modern model cannot judge an Upper German -purg spelling or the first name Plato. Uninformative; no value changed.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Third escalation pass: digitalisate-he.arcinsys.de now allowed; all 62 images of HStAM 3 Nr. 774 fetched (hstam_3_nr_774_0001-0062.jpg, HTTP 200, kept git-ignored). Surveyed: April letter ff. 2r-v (images 7-8), key f. 4 (image 11), May letter of Schmidt to Stopler ff. 18-19 (images 35-37, address image 38), July letter ff. 22-27 (images 41-50). The May letter has one cipher passage, f. 18r ll. 13-14; the bracketed groups on images 36-37 are clear abbreviations of titles (f. g. and the like), not cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Transcribed the May passage (2 lines, 59 signs, 6 blanks) as key sign ids from 3x-5x crops, calibrating the shapes on Schmidt's April hand where the f. 3 reading fixes each value (g = 2 with a loop, z = hook with C, k = 8-like with tail, m = long crossed sign, f = d-like loop). Wrote PREREG-mai.md and measure_mai.py, hashed (SHA256SUMS-mai) and committed the freeze (ec68492e439) before any decoding. No RFC 3161 stamp (freetsa.org refused) and no push: the order rests on the local commit.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One run of measure_mai.py: mean bigram log-likelihood of the May decode under the f. 3 model, frozen key -2.514 against 2,000 shuffled keys (max -2.910, mean -3.325, z = 7.3): passed. Decryption: 'de mkaiser cicht so hefftig / aczelegen alsseine aigntsachen' (alternative 2 Cb for Hz: acrbelegen).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Read the margin note of f. 18r after the decode: keyed to the passage by '+', in a hand of the time, 'Dem Keis[er] nicht so hefftig angelegen als seine aigen sach'. It agrees with the decode word for word where the key gives the letters (dem, kaiser, so, hefftig, als, seine, sachen) and gives the three words the frozen signs do not (nicht, angelegen, aigen). An independent check of the key on fresh material; it contains no p.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Read the May passage by the README word rule: 10 cipher words, 7 read, 3 holes ([n]icht: sign transcribed 7 = c; a[n][g]elegen: signs 7 and Hz; aig[en]: signs En 9). On the image after the decode, the 7-like sign of a[n]gelegen has a dot at its left (Schmidt's n carries a dot) and the Hz compound starts with a full 2 as Schmidt's g does; these looks came after the decode and change no count.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Reread on the images, after the decode was known, the three July points: R11 (image 46, 24v l. 7): the fourth sign is a 2 joined to a large looped C, the same compound as the g of 'widerabgreiffung' in the same line and Schmidt's g, not two r signs - bürger; R19 (image 47, 25r l. 30): the first sign has the crossing loop of the key's i (looped l) as in 'monnichhausen' two lines above, not the b (C with hook) - iost, Jost; flat Z (image 41, 22r l. 17): an angular Z with flat top and foot, clearly unlike the writer's r (small 2). These are looks made after the decode: recorded, not counted; the words stay holes until a blind copy.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "statistics",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "de-1500s (lang/, corpus now reachable) on the candidates: Rauens_urg p -1.692 per char, b -1.977, i -2.306, y -2.900, q -2.863, r -3.090, x -3.608 (p best); _lato i -1.974, p -2.007, q -2.120, x -2.178, b -2.202 (no decision); etlicher burger -0.813, burrer -1.109; als jost -1.891, bost -2.018, iost -2.108. p is the model's choice for -purg; no value changed (p stays untested).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -187,27 +281,31 @@
    "transcription"
   ],
   "class": "read in part",
-  "fraction_read": 0.9,
+  "fraction_read": 0.871,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.txt, cipher words only (clear words in angle brackets), strict count of 24 Dec 2026: 60 cipher words, 54 read, 6 holes (Rauens[p?]urg x3, [P?]lato, bur[g]er, [J]ost).",
+  "fraction_read_source": "Strict count of 25 Dec 2026, each document separately: July letter (reading.txt) 60 cipher words, 54 read, 6 holes (Rauens[p?]urg x3, [P?]lato, bur[g]er, [J]ost); May letter (reading-mai.txt) 10 cipher words, 7 read, 3 holes ([n]icht, a[n][g]elegen, aig[en]). Overall 61 of 70 (0.871).",
   "key": "partial",
-  "key_evidence": "key table in the same file",
+  "key_evidence": "key table in the same file; held-out test on the April sister letter against the f. 3 reading (22 Dec 2026); the May 1540 passage, transcribed and frozen before decoding, decodes with the frozen key into the words of the margin decipherment of the time (25 Dec 2026).",
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Short text (60 cipher words); key from the archive, checked on the April sister letter against the f. 3 reading and with shuffled keys; read in part at 54 of 60 words. The three open points all need the Arcinsys images (the images host digitalisate-he.arcinsys.de was refused in both 24 Dec 2026 passes) and are still workable; the target stays in progress until the May 1540 sibling letter is opened.",
+  "notes": "Short texts (60 + 10 cipher words); key from the archive, checked on the April sister letter against the f. 3 reading and with shuffled keys, and on the May 1540 passage against its margin decipherment of the time; read in part at 61 of 70 words. The images (digitalisate-he.arcinsys.de) were opened on 25 Dec 2026: R11 and R19 show signs that would give bürger and Jost, but these looks came after the decode and are not counted; the flat Z sign is a distinct sign, unlike the key's r. The May passage has no flat Z sign, so p is still untested.",
   "gaps": [
    {
-    "item": "flat Z sign (p by elimination) in Rauens[p?]urg x3 and [P?]lato: 4 words",
+    "item": "flat Z sign (p by elimination) in Rauens[p?]urg x3 and [P?]lato: 4 words of the July letter; not covered by a held-out test (the May passage has no flat Z sign)",
     "blocker": "workable"
    },
    {
-    "item": "R11 bur[g]er: r r in the transcription, the image to be reread",
+    "item": "R11 bur[g]er: r r in the frozen transcription; the image (25 Dec 2026) shows the 2-with-loop g sign, seen after the decode, so a hole until a blind copy",
     "blocker": "workable"
    },
    {
-    "item": "R19 [J]ost (transcribed b-o-s-t; Jobst von Münchhausen from the NDB summary): the first sign to be reread",
+    "item": "R19 [J]ost: b-o-s-t in the frozen transcription; the image (25 Dec 2026) shows a sign like the key's i (looped l), seen after the decode, so a hole until a blind copy",
+    "blocker": "workable"
+   },
+   {
+    "item": "May passage: [n]icht, a[n][g]elegen, aig[en] (3 words): the key does not give these letters for the signs as frozen; the margin decipherment of the time gives all three words; a blind re-transcription of image 35 could settle the signs",
     "blocker": "workable"
    }
   ],
@@ -257,6 +355,31 @@
      "independent": false,
      "date": "2026-12-24",
      "note": "Read in the clear context of ff. 22-27: every passage builds into its sentence; holes in four name tokens (one sign), one common noun (bürger) and one first name (Jost)."
+    }
+   },
+   {
+    "doc": "hstam3-774-f18",
+    "label": "Cipher passage of Stephan Schmidt to Johann Stopler, May 1540 (HStAM 3 Nr. 774, f. 18r)",
+    "transcription": "frozen/transcription-mai.tsv",
+    "decryption": [
+     "decryption-mai.txt"
+    ],
+    "summary": "Schmidt writes that the matter is not of such concern to the emperor as his own affairs ('dem kaiser nicht so hefftig anzelegen als seine aigen sachen'); a margin note of the time gives the same words in clear.",
+    "language": "de",
+    "state": "read in part",
+    "cipher_words": 10,
+    "holes": 3,
+    "reading": "reading-mai.txt",
+    "translation": "translation.md",
+    "read_share": 0.7,
+    "clear_markup": "⟨⟩",
+    "reading_review": {
+     "grade": "A",
+     "by": "AI agent of the escalation pass of 25 Dec 2026 (the session that made the reading; not blind)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-25",
+     "note": "One sentence, coherent in its clear context and identical in sense to the margin decipherment of the time; three words with letters the key does not give for the frozen signs."
     }
    }
   ]

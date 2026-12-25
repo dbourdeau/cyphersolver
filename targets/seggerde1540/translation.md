@@ -20,3 +20,11 @@ Cipher words in **bold**; words with a hole (a letter the key does not give, see
 - R17: we have taken much trouble and sent spies after **Gebhart Schenck**.
 - R18: Your Grace's decision about the three brothers **von Münchhausen** and **Amelungsen** (written Amelongsen; the margin gloss has Amelunxen): we have written to them.
 - R19: none of them except **Jost** (?) was at home (transcribed b-o-s-t; most likely Jobst von Münchhausen, an elder brother of Hilmar, in Heinrich's service).
+
+## Stephan Schmidt to Johann Stopler, May 1540 (HStAM 3 Nr. 774, f. 18r ll. 13-14)
+
+Recount of 25 Dec 2026: 7 of 10 cipher words read (reading-mai.txt).
+
+- M1-M2: (... or also of the Empire): **it is not (?) of such great concern (?) to the emperor as his own (?) affairs**
+  ("dem kaiser [n]icht so hefftig a[n][g]elegen als seine aig[en] sachen"). The margin of f. 18r gives the same words in
+  clear, in a hand of the time: "Dem Keis[er] nicht so hefftig angelegen als seine aigen sach".
