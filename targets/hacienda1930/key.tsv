@@ -1,0 +1,16 @@
+# Caesar shift per cable over the 26-letter alphabet: cipher letter = clear letter moved <shift> places on.
+# The indicator, typed twice after the text in clear, names the shift. Only some words of each cable are enciphered.
+# The words after the clear word APARTE (DSCLS, DAPCA, DAFES) are not shifted: they are words of a private code; their values come from the clear drafts.
+kind	sign	shift	value_or_cables	note
+indicator	JIDEX	21	17644 17702 18464 18561 18618	
+indicator	JIOVX	8	17481 17582 17752 18501 18560 18562	
+indicator	JIREX	17	17538 17580 18484	
+indicator	PODEX	9	17539 17581	
+indicator	POOVX	22	17591	
+indicator	REDEX	4	17556 17728 18532 18589	
+indicator	ZUOVX	3	17652	
+indicator	ZUPOK	7	17483	ZUPOK and ZUPOX are typed for the same shift
+indicator	ZUPOX	7	17651	ZUPOK and ZUPOX are typed for the same shift
+code	DSCLS	-	declaraciones	in 17483 (draft 17482)
+code	DAPCA	-	deuda publica	in 17580 (draft 17579)
+code	DAFES	-	deudas ferrocarriles nacionales	in 17581 (draft on image 2)

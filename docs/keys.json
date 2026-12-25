@@ -145,6 +145,14 @@
    "note": "Numbers 1–89, one letter each; vowels in 1–19, no order found for the consonants. 61 values: 43 from the telegram of 10 June 1878, 18 from telegrams with a clear text by the Ministry. targets/trevino1878/key.tsv."
   },
   {
+   "id": "k-hacienda1930",
+   "label": "Treasury Caesar shifts, Mexico City and New York, 1930: one shift per cable, named by an indicator word",
+   "kind": "rebuilt here",
+   "by": "cyphersolver (Claude Opus 5.5 agents)",
+   "year": 1930,
+   "note": "JIOVX 8, ZUPOK/ZUPOX 7, JIREX 17, PODEX 9, REDEX 4, POOVX 22, JIDEX 21, ZUOVX 3. targets/hacienda1930/key.tsv."
+  },
+  {
    "id": "k-servin1923",
    "label": "Clave E of the Félix Díaz papers, 1917–1926: two-figure numbers for letters, syllables and words",
    "kind": "rebuilt here",
@@ -10322,6 +10330,12 @@
    "note": "667 numbers, 111 of 134 cipher words in four telegrams."
   },
   {
+   "key": "k-hacienda1930",
+   "target": "hacienda1930",
+   "how": "rebuilt from",
+   "note": "shifts found by trying all 26 on each cable; 15 contemporary clear copies agree; 635 of 910 counted cipher words exact on smeared scans"
+  },
+  {
    "key": "k-servin1923",
    "target": "servin1923",
    "how": "rebuilt from",
@@ -17278,6 +17292,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-canales1878"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-hacienda1930"
   },
   {
    "source": "s-cyphersolver",
