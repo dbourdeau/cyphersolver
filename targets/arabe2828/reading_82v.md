@@ -10,4 +10,4 @@ Made by a model (Claude); no reader of Arabic has checked it. Cipher words are i
 فاذا تفره في ذلك يرفعها قليلا قليلا حتى بقدر الفرس فاذا ايقن ذلك نقل نفسه الى الفرس.
 <!-- /text -->
 
-"A kid" (سخل) is what the digits say (6 6 3) and what the copy of 1371 has in letters. "A saddle" (سرج) would be 6 2 3 and would suit a practice horse better; if that is what the author wrote, the slip is older than 1371.
+"A kid" (سخل) is what the digits say (6 6 3) and what the copy of 1371 has in letters. "A saddle" (سرج) would be 6 2 3 and would suit a practice horse better; if that is what the author wrote, the slip is older than 1366, since the copy of that year has 6 6 3 as well.

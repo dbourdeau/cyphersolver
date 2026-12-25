@@ -47,7 +47,7 @@
     ]
    },
    "length": {
-    "tokens": 77,
+    "tokens": 76,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
@@ -56,7 +56,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF via openapi.bnf.fr (btv1b11001776g, from microfilm), full size",
     "image_quality": "good",
-    "notes": "19 words, 77 digits, between clear words."
+    "notes": "19 words, 76 digits without the closing 9s, between clear words."
    }
   }
  ],
@@ -68,7 +68,7 @@
   "symbol_kind": "digits",
   "distinct_symbols": 9,
   "diacritics": {
-   "used": false
+   "used": true
   },
   "homophones": {
    "used": false
@@ -81,14 +81,14 @@
   },
   "key_order": "alphabetical",
   "word_division": "separator symbol",
-  "notes": "Some digits on f. 82v carry dots, too irregularly to be used. On f. 80v the word end is marked only twice."
+  "notes": "Dots on some digits (f. 82v, and one on f. 80v) give the decade of the letter value (one dot tens, two hundreds); most are left out and a few are wrong. On f. 80v the word end is marked only three times."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
    "found": "after reading",
    "used": false,
-   "where": "Most of the swing passage stands in letters in BL Add MS 18866 (1371), Add MS 23487 (1383), Or 3631 and the edition of 2009; the swing, the loop and the weight are left in digits or blank in all of them. Found after the first reading."
+   "where": "Most of the swing passage stands in letters in BL Add MS 18866 (1371), Add MS 23487 (1383), Or 3631 and the edition of 2009; the swing, the loop and the weight are left in digits or blank in all of them. Found after the first reading. The copy of 1366 (Chester Beatty Ar 5655) has both passages in digits, with undated notes by an earlier reader that give a few words; seen on 25 Dec 2026."
   },
   "attack": "published key",
   "inputs": [
@@ -104,7 +104,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -178,6 +178,28 @@
    "technique": [
     "plaintext matching"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "After B. Dudout's comparison with the copy of 1366 (Chester Beatty Ar 5655): its digits copied from the full-size images; 39 of 49 words have the digits of our reading, four of the eight corrected words are right there, three slips are shared (probably a common model).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "what": "The dots on the digits, first dismissed as irregular, give the decade of the letter value: 30 of 35 agree in the copy of 1366 and 16 of 21 in 2828; dealt out at random, 22 and 16 at best in 10,000 (check_1366.py).",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "A separate AI agent copied the digits and dots of the 1366 copy without seeing ours: no difference in the digits. It showed that a sign read as 3 on f. 80v is a closing 9: 'the back' is complete and 'his saddle' keeps only its last digit. Still 42 words exact and 8 corrected.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -192,7 +214,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "words.tsv, counted by build.py: 42 of 50 words given by the table with nothing changed; 8 corrected and marked, counted as holes (README Conventions, strict count)",
-  "key_evidence": "42 of the 50 words stand in letters in the copy of 1371 (BL Add MS 18866; copy_1371.md); its letters match digit for digit in 33, against at most 6 in 10,000 random keys.",
+  "key_evidence": "42 of the 50 words stand in letters in the copy of 1371 (BL Add MS 18866; copy_1371.md); its letters match digit for digit in 33, against at most 6 in 10,000 random keys. In the copy of 1366 30 of 35 clear dots agree with the decade of the letter read (random: 22 at best).",
   "verification": [
    "independent clear copy"
   ],
@@ -208,6 +230,13 @@
     "role": "key or decipherment used",
     "note": "The abjad values, common knowledge; the table without zeros is written out in BnF Arabe 2702.",
     "date": "2026-12-24"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "Compared the digits with the copy of 1366 in Dublin (Chester Beatty Ar 5655), with Claude agents; checked here on larger images.",
+    "source": "PR #3817",
+    "date": "2026-12-25"
    }
   ],
   "texts": [

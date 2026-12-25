@@ -2,7 +2,8 @@
 """Adapter for docs/_replay.py. One digit stands for two to four letters, so the comparison runs the other way round: the reading is put
 back into digits with key.tsv and compared with the digits on the page. Digits are named a..i for 1..9 (docs/_replay.py folds j into i,
 so 9 is k). [ ] marks what was supplied or corrected here;
-the three digits the scribe wrote twice, in { } in transcription.txt, are left out."""
+the three digits the scribe wrote twice, in { } in transcription.txt, are left out. Each row of words.tsv pairs a word of digits with its reading,
+so every word is compared by itself."""
 import os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 DIVIDED = True
@@ -16,13 +17,13 @@ def _b():
 
 def mechanical():
     b = _b(); out = {}
-    for r in b.ROWS:
-        out.setdefault(r['ref'][:4], []).append([(d, N.get(d)) for d in re.sub(r'\{.*?\}', '', r['digits']).split()])
+    for n, r in enumerate(b.ROWS, 1):
+        out['%s word %d' % (r['ref'], n)] = [[(d, N.get(d)) for d in re.sub(r'\{.*?\}', '', r['digits']).split()]]
     return list(out.items())
 
 def reading():
     b = _b(); out = {}
-    for r in b.ROWS:
+    for n, r in enumerate(b.ROWS, 1):
         w = ''.join('[%s]' % N[b.DIG[c]] if m else N[b.DIG[c]] for c, m in b.letters(r))
-        out.setdefault(r['ref'][:4], []).append(w)
-    return {k: ' '.join(v) for k, v in out.items()}
+        out['%s word %d' % (r['ref'], n)] = w
+    return out

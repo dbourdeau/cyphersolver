@@ -60,7 +60,7 @@
    "exists": "in print",
    "found": "after reading",
    "used": false,
-   "where": "The words stand in letters in BL Or 3631 and, 13 of 19 seen, in the edition of 2009; found after the first reading. The signs themselves are not mentioned anywhere found."
+   "where": "The words stand in letters in BL Or 3631 and, 13 of 19 seen, in the edition of 2009; found after the first reading. The signs are not mentioned in anything found in print. The copy of 1366 (Chester Beatty Ar 5655) has the same signs, with undated letters by an earlier reader over 'the sulphur'; seen on 25 Dec 2026."
   },
   "attack": "crib",
   "inputs": [
@@ -77,7 +77,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -135,7 +135,13 @@
    "what": "Search extracts of the 2009 edition have 13 of the 19 words in letters; nothing found on the signs.",
    "result": "partial"
   },
-  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 100 tokens, 29 types, ar-mamluk order 4: reading -3.337 per letter; random keys -4.503 (z 3.0); key annealed onto shuffled ciphertext best -2.39 (mean -2.506, z -12.9); annealer on the real text -2.284. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 100 tokens, 29 types, ar-mamluk order 4: reading -3.337 per letter; random keys -4.503 (z 3.0); key annealed onto shuffled ciphertext best -2.39 (mean -2.506, z -12.9); annealer on the real text -2.284. Verdict: underdetermined.", "result": "partial"},
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "After B. Dudout's comparison with the copy of 1366 (Chester Beatty Ar 5655): same words in the same signs; the two letters supplied here stand there, and the shrub has seven separate signs, six of which fit al-kakanj (the sixth looks like another alif where nun is needed).",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-24", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 100, "types": 29, "tokens_per_type": 3.45, "score": -3.337, "nulls": {"random keys": {"n": 200, "mean": -4.503, "sd": 0.394, "max": -3.536, "z": 3.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.506, "sd": 0.064, "max": -2.39, "z": -12.9, "p": 1.0}}, "power": -2.284, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.982; polyphony 0.09; 1 unread tokens left out; annealer on the real text from random keys reached -2.284"}, 
   "class": "read in part",
@@ -152,6 +158,15 @@
   "fraction_read_source": "words.tsv, counted by build.py: 15 of 19 cipher words given by the key and sure; 2 more are corrected (holes by the strict count); the first word of f. 76v is a suggestion and the shrub has an unread sign",
   "key_evidence": "The words stand in letters at the same places in another copy of the book, BL Or 3631.",
   "verification": ["independent clear copy"],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "Found the same signs in the copy of 1366 in Dublin (Chester Beatty Ar 5655) and compared them, with Claude agents; checked here on larger images.",
+    "source": "PR #3817",
+    "date": "2026-12-25"
+   }
+  ],
   "key_file": "key.tsv",
   "texts": [
    {
@@ -179,12 +194,12 @@
    {
     "item": "The last letter of the first word on f. 76v",
     "blocker": "too-short",
-    "detail": "One place; al-qaraz (acacia pods) is suggested, the other copies have al-qars or al-qard."
+    "detail": "One place; al-qaraz (acacia pods) is suggested, the clear copies have al-qars or al-qard, and the copy of 1366 has the same sign."
    },
    {
     "item": "The joined sign in the name of the shrub, f. 141v",
     "blocker": "too-short",
-    "detail": "It occurs once; the printed text gives the word as al-kakanj, winter cherry."
+    "detail": "It occurs once; the word is al-kakanj, winter cherry, by the printed text and the copy of 1366."
    }
   ]
  }
