@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "weston1657",
+ "title": "John Weston to Charles II, 30 August 1657 (catalogue 12205): seven names spelled in figures in the Clarendon calendar",
+ "documents": [
+  {
+   "id": "weston1657",
+   "read": "read in part",
+   "shelfmark": "Bodleian Library, MS Clarendon 52, f. 222 (folio as cited from Underdown in issue #3726; manuscript not seen); Macray, Calendar of the Clarendon State Papers III (1876), p. 169, no. 514 (no. 515 is a repetition)",
+   "date": "30 August 1657 O.S. (Macray: [1656?])",
+   "year": 1657,
+   "country": "United Kingdom",
+   "route": "[John Weston] to [Charles II]",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 54,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/calendarclarend00clargoog/page/169/mode/1up",
+    "notes": "Transcribed in the review from the page image of the calendar; same numbers as issue #3726. The calendar gives a summary, not the full letter."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One- and two-digit numbers for letters, several for most letters, neighbours often standing for the same letter; three-digit numbers for names and words.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "distinct_symbols": 41
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "during attempt",
+   "used": true,
+   "where": "David Underdown, Royalist Conspiracy in England 1649-1660 (1960), Appendix B p. 343: key and five of the seven names (reported in issue #3726, not seen in the review)."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, used the key printed by Underdown in 1960 for this letter; it gives five names (issue #3726).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "repeat/pattern analysis"
+   ],
+   "what": "warrofua, with Claude: Love and Addams from the letters already known, the sentence, and the habit of giving neighbouring numbers to one letter; 48 = E and 97 = L exchanged against Underdown.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Review: 45 spelling numbers and 9 code numbers compared with the page image; decoded again with a separate script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 54,
+   "verdict": "not applicable",
+   "notes": "Very short text; control.py tests consistency only"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The key for this letter was printed by Underdown in 1960 (reported). Two names and five values are new, and two values are corrected.",
+  "key_evidence": "All 45 spelling numbers give a letter and the repeats agree. The names fit rank, county and event: Huntington, Love (beheaded 1651), Major Smith of Sussex, Colonel Stapley, Mordaunt.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: Love and Addams read, 48 and 97 corrected, Underdown's reading, writer and year pointed out (issue #3726).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3726"
+   },
+   {
+    "who": "david-underdown",
+    "role": "key or decipherment used",
+    "date": "1960",
+    "note": "Printed the letter key and read five of the seven names (reported in issue #3726).",
+    "source": "Royalist Conspiracy in England 1649-1660 (1960), Appendix B, p. 343"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.615,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8 of 13 printed cipher groups: seven spelled names (45 of 45 numbers) and 213 Cromwell; five code groups are open.",
+  "gaps": [
+   {
+    "item": "Codes 421, 931, 889, 203 and 154.305.219.590",
+    "blocker": "open-codes",
+    "detail": "No list of the three-digit codes; Weston's other letters in the Clarendon papers were not tried."
+   },
+   {
+    "item": "The full text of the two letters",
+    "blocker": "needs-physical-access",
+    "detail": "Only Macray's summary is in print; the manuscripts are in the Bodleian."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "weston1657",
+    "label": "[John Weston] to [Charles II], 30 August 1657",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 13,
+    "holes": 5,
+    "read_share": 0.615,
+    "summary": "Huntington betrayed the business for which Mr. Love suffered, through one Addams; Colonel Stapley of Sussex asks for a pardon; Mordaunt has engaged the writer's friends.",
+    "note": "5 open code groups in 13; all seven spelled names read.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3726 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "All seven names fit the rank, county or event in the summary; five code groups are open and only a summary of the letter is known."
+    }
+   }
+  ]
+ }
+}

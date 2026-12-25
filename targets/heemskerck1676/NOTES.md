@@ -47,6 +47,11 @@ All 76 cipher words come straight from the frozen key, with no correction. A sec
 - 81 (line 15, last number, blotted) - read: 81; checked: image, decode, transcription; both transcriptions give 81, the word is "commune".
 - 23 (line 10, third number, blotted) - read: 23; checked: image, decode, transcription; "pour".
 - 73 (line 19, overwritten) - read: 73; checked: image, decode, transcription; "quellement" ends on it.
+- 34 (1677-05-05, line 8, first number, second figure written over another) - read: 34; checked: image, decode, transcription; 34 and 35 are both b, "bonne".
+- 13 (1677-05-05, line 12, last number of "sona") - read: 13; checked: image, decode, transcription; clear on the page, the clerk's slip for 73-75 (t).
+- 92 (1677-05-05, line 19, after a stroke) - read: 92; checked: image, decode, transcription; a stroke and 92, not 192: "vallees".
+- 56 (1677-05-05, line 21, fourth number) - read: 56; checked: image, decode, transcription; not 58: "commodes".
+- 84 (1677-05-05, line 21, after "commodes") - read: 84; checked: image, decode, transcription; 84 or 88, both a: "au".
 
 ## Second document: Chièze to the King of Spain, Madrid, 6 April 1676
 
@@ -78,11 +83,38 @@ The page had been decoded before the clear text was found, and one scan of the c
 
 What it adds: 21 three-digit codes for names, titles and small words (119 their High Mightinesses, 178 Spain, 280 Heer, 348 *ende* ...), in `codes.tsv`, and four numbers outside `key.tsv`: 25 = w, 28, 29 and 30 = k. They come from this page alone and are not tested on another, so `key.tsv` is left as it is. Scan 76 was set aside for such a test and has not been transcribed.
 
+## Fourth piece: extract of Chièze's letter of 5 May 1677
+
+NL-HaNA 1.01.02 inv. 3965 (minutes of the secret resolutions of the States General, April and May 1677), scan 222 right: 22 lines in French, 263 numbers, with a few words in clear and no decipherment on the page. Files in `1677-05-05/`.
+
+**It was readable at the time, and no first reading is claimed.** The same extract is in clear in two volumes of the States' own ambassadors: the report of the embassy to England (inv. 8589, scan 369) and the annexes to the report of the embassy to the Nijmegen peace congress (inv. 8596, scan 639). The leaf before the cipher has the Dutch summary (inv. 3965, scan 221). We found the clear copies after the decode. What this section adds is the link between the four pages, the transcriptions and three code words.
+
+**How the cipher works.** One number stands for one letter, and each letter has several numbers. The first word is 49 14 7 43 45 15 5 75 = c o u r r o i t. A few three-digit numbers stand for a whole name: 169 = France.
+
+**What was happening.** Chièze, the Dutch envoy in Madrid, wrote to Grand Pensionary Fagel on 5 May 1677 (heading of the copy in inv. 8589). He had heard that Don Juan meant to make peace with France: Spain would give up the Low Countries, and receive Roussillon, Messina and Pinerolo. Don Juan José of Austria had been chief minister in Madrid since January 1677 ([Wikipedia](https://en.wikipedia.org/wiki/John_Joseph_of_Austria)); French troops had been supporting Messina's revolt against Spain ([Wikipedia](https://en.wikipedia.org/wiki/Messina_revolt)). On 31 May the States General ordered the extract sent to Van Beuningen in England, and to Van Beverningh and Van Haren at Nijmegen (inv. 3965, scan 221). That is why it is in the papers of both embassies. No such exchange followed: Spain made peace with France on 17 September 1678 and lost Franche-Comté and more of the Low Countries ([Wikipedia](https://en.wikipedia.org/wiki/Treaties_of_Nijmegen)).
+
+**The cipher is not Chièze's own text.** It says "avis qu'il avoit veu de ses yeux" where his letter says "que j'ay veu de mes yeux", and "courroit" for "court". The Dutch summary is underlined from "een gerucht" to "naer Italien", exactly the part that is in cipher on the next leaf. So this looks like the States General's own version, put into the third person and into cipher for the letters to the ambassadors. That is our inference; no page says it. The clerk's corrections on the cipher page fit a draft.
+
+| 58 cipher words | read | share |
+|---|---|---|
+| `key.tsv` alone, unchanged | 53 | 91.4% |
+| with 169, already in `1675-11-25_instruction/codes.tsv` | 54 | 93.1% |
+| with 186, 135 and 227 from the clear copies | 57 | 98.3% |
+
+By the rule used for the other documents (what only a clear copy settles is a hole) the state is "read in part", 93.1%. The last word is a slip: the numbers give "sona", with 13 where "sont" needs a t; both clear copies have "sont". Nothing in the sense is open.
+
+Of the 53 words from the key, 49 are the same word in the clear, small spelling differences aside (tapis/tapit, etendue/estendue). The other four are the change to the third person: courroit/court, qu'il/que j', avoit/ay, ses/mes. In exact form and order 45 of 54 spelled words match, against 3 for the best of 1,000 shuffled keys (`test_clear.py`).
+
+New code words, in `1677-05-05/codes.tsv` and not in `key.tsv`: 186 = Don Juan, 135 = Païs Bas, 227 = Italie. Each occurs once and none is tested on another text.
+
+Two AI agents transcribed the numbers. The first had seen the archive's machine transcription; the second worked without sight of the first, the key or the clear copies. They differed on four numbers (34 or 35, 88 or 84, 92 or 192, 56 or 58), settled on the enlarged image. The clear copies were transcribed by one agent and checked on the images by the other, who had the first copy in hand. No person has checked any of it.
+
 ## Remaining gaps
 
 - The other cipher passages of inv. 387 have period decipherments and are not transcribed here, scans 0045 (right) and 0048 aside. The Dutch letters of April 1676 (scan 0053) add three-digit codes; not studied, but `1675-11-25_instruction/codes.tsv` may open them.
 - Inv. 3950: scans 73-80 in cipher, and the rest of the clear text (scans 62-70), are not transcribed. DECODE was not searched for this piece.
 - Inv. 388 (Chièze, 1676-1679, 226 scans): all scans were looked at, small (900 px). Every other cipher passage we saw has its decipherment of the time, between the lines or in the margin; short undeciphered groups could have escaped us. Those passages are not transcribed here. Letters of 1677 add three-digit codes; not studied.
+- Chièze's extract of 5 May 1677 (`1677-05-05/`): the letter Fagel received was not found, so we do not know whether Chièze himself put this passage in cipher. Seven scans of inv. 388 were looked at for it (50, 55-58, 65, 80); scan 55 right has a short personal letter of that day, without cipher. 186, 135 and 227 rest on one occurrence each; a second text with these codes and its clear would settle them. The numbers sent to the ambassadors were not looked for. DECODE was not searched for this piece.
 - DECODE's public search for Chieze was made for the first document and not repeated.
 
 No image is copied here. The archive's file for inv. 8585 marks it as public domain; its general terms allow reuse unless stated otherwise.

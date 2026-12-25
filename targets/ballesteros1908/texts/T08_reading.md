@@ -1,0 +1,1 @@
+Hónrome comunicar a usted que llegó a esta plaza sin novedad Teniente Coronel Noriega con fuerza de su mando y continuó su marcha para el punto de su destino por ferrocarril Casas Grandes, a cuyo punto salió a reforzar destacamento a C. Pavía con veinticinco [de] tropa.

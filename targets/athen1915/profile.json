@@ -811,9 +811,9 @@
     "detail": "Read as 88531 and 21348."
    },
    {
-    "item": "part 2: 26 groups on 23 lines of the book that have no published value",
+    "item": "part 2: 22 groups on 22 lines of the book that have no published value",
     "blocker": "open-codes",
-    "detail": "Among them 62714 (four times), 68336 and the two groups of the place on f. 521."
+    "detail": "Among them 68336 and the two groups of the place on f. 521. 62714 = Bauer (four times) is counted as published since 24 December 2026; the published entry rests on telegrams of this same roll and is not an independent check."
    },
    {
     "item": "part 2: 54078, a place name, twice on ff. 280-281",
@@ -1062,11 +1062,11 @@
     "translation": "translation_en_part2.md",
     "language": "de",
     "state": "decoded, not read",
-    "read_share": 0.571,
+    "read_share": 0.643,
     "cipher_words": 14,
-    "holes": 6,
-    "summary": "A car is to be ready for someone at an unread place.",
-    "note": "8 of 14 groups have a value; both sentences rest on lines without a published value."
+    "holes": 5,
+    "summary": "A car is to be ready for Bauer at an unread place.",
+    "note": "9 of 14 groups have a value (including 62714 = Bauer, now published on ww1ciphers.com/chapter/satzbuch-mackensen); both sentences still rest on lines without a published value."
    },
    {
     "doc": "athen1915-12",
@@ -1078,16 +1078,16 @@
     "translation": "translation_en_part2.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.875,
+    "read_share": 0.95,
     "cipher_words": 40,
-    "holes": 5,
-    "summary": "It is doubtful whether telegram No. 17 still reached someone at Monastir whose name is not read; this person needs protection.",
+    "holes": 2,
+    "summary": "It is doubtful whether telegram No. 17 still reached Bauer at Monastir; Bauer has important dispatches and needs protection.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3548 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Three German sentences; 5 of 40 groups open, three of them the same name (62714)."
+     "note": "Three German sentences. Reviewed with 5 of 40 groups open; 2 are open since PR #3857 of 25 December 2026, which took 62714 (three times) from the published table. The sentences did not change."
     }
    },
    {
@@ -1225,9 +1225,9 @@
   ],
   "notes": "No image in the repository.",
   "key_evidence": "The code book is published from other telegrams; the same page rule fits these five.",
-  "fraction_read": 0.912,
+  "fraction_read": 0.916,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay_athen1915.py: 367 of 411 groups; replay_athen1915_part2.py: 257 of 287; replay_athen1915_part3.py: 213 of 219, less 65414 (Bedenken in the table, Bedeckung in the reading) = 212. Together 836 of 917 groups (five-figure, four-figure and letter groups); the others are open lines, slips and the corrected word."
+  "fraction_read_source": "replay_athen1915.py: 367 of 411 groups; replay_athen1915_part2.py: 261 of 287; replay_athen1915_part3.py: 213 of 219, less 65414 (Bedenken in the table, Bedeckung in the reading) = 212. Together 840 of 917 groups (five-figure, four-figure and letter groups); the others are open lines, slips and the corrected word."
  }
 }

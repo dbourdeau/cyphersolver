@@ -1,0 +1,266 @@
+{
+ "schema_version": 1,
+ "target": "gronovius1807",
+ "title": "S. U. Gronovius (Karlsruhe) to the Dutch foreign minister, No 26 of 29 Dec 1807 and No 3 of 18 Jan 1808 (NA 2.01.08 inv. 272)",
+ "documents": [
+  {
+   "id": "N26",
+   "shelfmark": "Nationaal Archief 2.01.08 BuZa 1796-1810, inv. nr. 272, scans 117 right to 119 left",
+   "date": "29 Dec 1807",
+   "year": 1807,
+   "country": "Kingdom of Holland",
+   "route": "Karlsruhe -> The Hague",
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the letter or in the volume."
+   },
+   "length": {
+    "tokens": 535,
+    "distinct": 325,
+    "unit": "code groups",
+    "measured": true,
+    "file": "N26_groups.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief 2.01.08 inv. 272, scans 117 right to 119 left",
+    "image_quality": "good",
+    "notes": "Team CIARA (issue #3738). Counts include padding and fillers, in round brackets in the file."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "N03",
+   "shelfmark": "Nationaal Archief 2.01.08 BuZa 1796-1810, inv. nr. 272, scans 125 right to 127 left",
+   "date": "18 Jan 1808",
+   "year": 1808,
+   "country": "Kingdom of Holland",
+   "route": "Karlsruhe -> The Hague",
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the letter or in the volume."
+   },
+   "length": {
+    "tokens": 342,
+    "distinct": 262,
+    "unit": "code groups",
+    "measured": true,
+    "file": "N03_groups.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief 2.01.08 inv. 272, scans 125 right to 127 left",
+    "image_quality": "good",
+    "notes": "Team CIARA (issue #3738). Counts include padding and fillers, in round brackets in the file."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "A one-part numerical code to about 1460 in alphabetical order, set out in columns of 69 numbers in four sections: words, syllables and endings in French, with blocks of names and titles.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 412,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "doubled_letters": "unknown",
+  "sibling_key": "The code of the Dutch legations at Karlsruhe and Stuttgart, 1807-09 (five deciphered letters, NA 2.01.08 inv. 272 and 269)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment in inv. 272; Colenbrander, Gedenkstukken V, searched.",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Team CIARA found and solved the letters with Claude agents; no person has checked the reading.",
+  "tools": [
+   "Nationaal Archief viewer",
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.5",
+   "Claude Opus 5.6"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Team CIARA surveyed all 753 scans of inv. 272 and found the two letters without a decipherment and three with one (issue #3636).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "No 26 (535 groups) and No 3 (342 groups) typed from the scans; every group read again, eleven corrections in No 26.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Code rebuilt from the ministry's decipherments of five other letters, three from Karlsruhe and two from Stuttgart: 322 of the 412 numbers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Alphabetical columns of 69 numbers in four sections; 13 values from the order confirmed in two or more words or by a clear letter, 68 proposed in one place.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "Team CIARA: a blind reader filled 90 gaps in a deciphered Stuttgart letter from the order; 84 of 85 words right, 31 of 31 in the confirmed class.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "No 26, 291 of 344 words; No 3, 181 of 219.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review: decipherment made again from the key, counts made again with a separate word alignment, ten lines of No 26 compared with scan 118.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "code groups for words and syllables whose values come from decipherments of 1807-09 on other letters, not from a fit to these texts; most groups occur once"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Code rebuilt by lining up five other letters in the same code with the ministry's decipherments (NA 2.01.08 inv. 272 and 269).",
+  "key_evidence": "The values come from decipherments of the time on other letters; Gronovius's clear letters of the same weeks report the same events.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.838,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "words.tsv, counted by decode.py: No 26, 291 of 344 words; No 3, 181 of 219. Together 472 of 563. Letter for letter 424 of 563.",
+  "verification": [
+   "historical consistency",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "teamciara",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "Letters found, decipherments found, key, transcription, reading and translation, with Claude (CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3738"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1807-1809",
+    "note": "The ministry's decipherments, NA 2.01.08 inv. 272 and 269."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "54 words with a value proposed from the alphabetical order in one place only",
+    "blocker": "no-key-material",
+    "detail": "No other deciphered letter in this code is known (inv. 272 surveyed in full)."
+   },
+   {
+    "item": "37 holes: numbers without a value, names, endings the key does not give, slips of the clerk",
+    "blocker": "no-key-material",
+    "detail": "Listed one by one in NOTES.md."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "N26",
+    "label": "No 26, Karlsruhe, 29 December 1807",
+    "language": "fr",
+    "transcription": "N26_groups.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_N26.md",
+    "translation": "translation_N26.md",
+    "state": "read in part",
+    "cipher_words": 344,
+    "holes": 53,
+    "read_share": 0.846,
+    "summary": "The Hereditary Grand Duke of Baden keeps away from his wife at Mannheim; he did not visit her when she was ill, and his own illness puts off their meeting again. Impartial people wish him better company and more trust in her.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #3738 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read in full: connected French; the long sentences hold together, and the marked words fit but are proposals. Lines 9-18 compared with scan 118; no other scan opened."
+    }
+   },
+   {
+    "doc": "N03",
+    "label": "No 3, Karlsruhe, 18 January 1808",
+    "language": "fr",
+    "transcription": "N03_groups.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_N03.md",
+    "translation": "translation_N03.md",
+    "state": "read in part",
+    "cipher_words": 219,
+    "holes": 38,
+    "read_share": 0.826,
+    "summary": "Monsieur Talleyrand's arrival causes a stir; councils at the palace; three young men of the Hereditary Grand Duke's circle must leave town and his former valet leaves the court; great changes are expected.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #3738 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read in full: connected French. Two names of people in the council and one opening are unread. The scans of this letter were not opened."
+    }
+   }
+  ]
+ }
+}

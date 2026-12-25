@@ -111,6 +111,42 @@
     "image_quality": "good",
     "notes": "One transcription by one Claude Opus agent. No person has checked the numbers."
    }
+  },
+  {
+   "id": "1677-05-05",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), Staten-Generaal, NL-HaNA 1.01.02 inv. 3965, scan 222 (right page), with the resolution of 31 May 1677 on scan 221",
+   "date": "1677-05-05",
+   "year": 1677,
+   "country": "Netherlands",
+   "route": "States General (The Hague), extract of a letter from Sébastien de Chièze, Madrid",
+   "places": {
+    "from": "Madrid",
+    "to": "The Hague"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Already known in clear: the extract is in NL-HaNA 1.01.02 inv. 8589, scan 369, and inv. 8596, scan 639, with a Dutch summary in inv. 3965, scan 221; the clear copies were found after the decode.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 263,
+    "distinct": 71,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1677-05-05/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, crops enlarged",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second without sight of the first, the key or the clear copies; four differences settled on the image. No person has checked the numbers."
+   }
   }
  ],
  "system": {
@@ -230,6 +266,12 @@
    "kind": "verification",
    "what": "Instruction for Heemskerck, inv. 3950, scan 72 right: key.tsv unchanged gives 935 of 955 numbers a value; 95.2% of the decoded letters stand in order in the clear text of scans 61-62 (bar 90%), best of 1,000 shuffled keys 62.6%. Clear text copied by two agents blind to the cipher. 21 three-digit codes and four numbers (25 = w, 28-30 = k) read against it, not tested on another page.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Chièze's extract of 5 May 1677, inv. 3965, scan 222: key.tsv unchanged gives 53 of 58 cipher words, 54 with code 169 of 1675-11-25_instruction/codes.tsv. Two clear copies found after the decode (inv. 8589, scan 369; inv. 8596, scan 639) give 186 = Don Juan, 135 = Païs Bas, 227 = Italie: 57 of 58. In exact form and order 45 of 54 spelled words match, best of 1,000 shuffled keys 3.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -257,6 +299,16 @@
     "item": "Inv. 3950, scans 73-80: rest of the instruction in cipher",
     "blocker": "not-attempted",
     "detail": "The clear text is on scans 62-70. Scan 76 was set aside to test the codes of 1675-11-25_instruction/codes.tsv."
+   },
+   {
+    "item": "Codes 186, 135 and 227 of Chièze's extract of 5 May 1677",
+    "blocker": "open-codes",
+    "detail": "Each occurs once and rests on the clear copies. A second text with these codes and its clear would test them."
+   },
+   {
+    "item": "Chièze's letter of 5 May 1677 as Fagel received it",
+    "blocker": "not-attempted",
+    "detail": "Looked for on seven scans of inv. 388 only (50, 55-58, 65, 80); scan 55 has a short personal letter of that day, without cipher."
    }
   ],
   "texts": [
@@ -298,9 +350,31 @@
     "language": "nl",
     "state": "decoded, not read",
     "note": "Mechanical decode of one page; the text is that of the clear copy in the same bundle. No reading or translation was made."
+   },
+   {
+    "doc": "1677-05-05",
+    "reading_review": {"grade": "A", "by": "PR review of #3766 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read the French as sentences with its English: connected, three code words and one slip apart (54 of 58 words by the key). First cipher line compared with the scan of inv. 3965: agrees."},
+    "label": "Extract of Chièze's letter, Madrid, 5 May 1677",
+    "transcription": "1677-05-05/transcription.txt",
+    "decryption": "1677-05-05/decryption.txt",
+    "reading": "1677-05-05/reading_fr.md",
+    "translation": "1677-05-05/translation_en.md",
+    "contemporary": "1677-05-05/clear_copies.txt",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.931,
+    "cipher_words": 58,
+    "holes": 4,
+    "cipher_markup": "⟦⟧",
+    "note": "The four holes are three code words known only from the clear copies of 1677 and one slip of the clerk. With the clear copies 57 of 58 words are read (98.3%) and the whole sense is known. No person has read it against the image.",
+    "summary": "Chièze reports a rumour that Don Juan means to make peace with France: Spain would give up the Low Countries in return for Roussillon, Messina and Pinerolo with a few valleys on the way to Italy."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "1675-11-25_instruction/codes.tsv",
+   "1677-05-05/codes.tsv"
+  ],
   "credits": [
    {
     "who": "dudout",
@@ -347,6 +421,19 @@
     "date": "1675",
     "note": "The instruction of 25 November 1675 in clear, NL-HaNA 1.01.02 inv. 3950, scans 61-70.",
     "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1677",
+    "note": "Chièze's extract of 5 May 1677 in clear, NL-HaNA 1.01.02 inv. 8589, scan 369, and inv. 8596, scan 639; Dutch summary in inv. 3965, scan 221.",
+    "published": false
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: Chièze's extract of 5 May 1677 located, transcribed and decoded with Brice Dudout's key, clear copies found, three code words added; not a first reading."
    }
   ],
   "notes": "No first reading is claimed: all three texts were already in clear in the States General archive. This folder adds the key and the transcriptions."

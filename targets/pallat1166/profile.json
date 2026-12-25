@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "target": "pallat1166",
+ "title": "Four recipe headings in changed Greek letters, Vatican Library, Pal. lat. 1166, end of the 14th century",
+ "documents": [
+  {
+   "id": "headings",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Apostolica Vaticana, Pal. lat. 1166, ff. 1v, 110v, 113v",
+   "date": "end of the 14th century (Schuba)",
+   "year": 1390,
+   "country": "France",
+   "route": "added by an unnamed user of the book",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Latin",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 68,
+    "distinct": 16,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.vatlib.it/view/MSS_Pal.lat.1166",
+    "image_quality": "fair",
+    "notes": "By Tarruck Wheeler with Claude. Compared with the Vatican scans in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One changed Greek letter for each Latin letter; words divided.",
+  "symbol_kind": "letters and symbols",
+  "word_division": "kept",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Schuba 1981, pp. 124-125, names the secret writing without a key or reading. Wack 1990 and Meirinhos 2011 were not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work. No person has checked the reading.",
+  "tools": [
+   "small script that applies the key"
+  ],
+  "models": [
+   "Claude, run by Tarruck Wheeler"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "By Tarruck Wheeler with Claude: Greek letters with their usual sound first, then the other signs from Latin words that fit the plain recipes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: the signs of the four headings agree with the Vatican scans; the key gives the text.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "From the signs and Latin words that fit. The plain recipes gave the context; no key or clear copy was used.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.714,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 14 words with every letter from the key.",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "too short",
+   "notes": "Too short for a statistical test: 68 signs."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "note": "Transcription, key, reading and translation, with Claude; CC BY 4.0.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3737"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "claus?ras, si??m",
+    "blocker": "illegible",
+    "detail": "worn and stained signs in the only copy"
+   },
+   {
+    "item": "ca, cotra",
+    "blocker": "no-key-material",
+    "detail": "letters left out by the writer"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "headings",
+    "label": "Four recipe headings, ff. 1v, 110v, 113v",
+    "transcription": "transcription.txt",
+    "decryption": "texts/decryption.txt",
+    "reading": "texts/reading.md",
+    "translation": "texts/translation.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.714,
+    "cipher_words": 14,
+    "holes": 4,
+    "floor_used": false,
+    "summary": "What four recipes are for: to break {locks}, for gout, against nausea and vomiting, to quench {thirst}.",
+    "cipher_markup": "⟦⟧",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3737 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Four Latin headings that fit the plain recipes after them. Four of 14 words need supplied letters. The signs were compared with the Vatican scans."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository."
+ }
+}

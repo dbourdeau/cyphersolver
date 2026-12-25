@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "target": "vicario1813",
+ "title": "Cipher leaf \"Mexico 23 de Mayo\" from the papers of Leona Vicario: sign alphabet, read in part",
+ "documents": [
+  {
+   "id": "leaf",
+   "read": "read in part",
+   "shelfmark": "Facsimile in Genaro García, Leona Vicario, heroína insurgente (Mexico, 1910), p. 109, left column; original not located",
+   "date": "23 May, year struck out",
+   "year": 1813,
+   "country": "Mexico",
+   "route": "unknown",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 91,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.tese.edu.mx/documentos2004/13446_WBJWJBV.pdf",
+    "image_quality": "poor",
+    "notes": "Two AI readers, both kept; the counts here are of the second. Printed facsimile, coarse."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for each letter, a to z in the order of the unlettered row on p. 110; two signs for o.",
+  "symbol_kind": "symbols",
+  "word_division": "none",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "García 1910 prints no reading; Schmeh 2021 none. Not seen: replies under the INEHRM post of April 2020. Not searched: DECODE.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Sabo directed the work. No person has checked the signs for the maintainers.",
+  "tools": [
+   "simulated annealing with a Spanish four-letter table"
+  ],
+  "models": [
+   "Claude agents, run by Andrew Sabo"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "By Andrew Sabo: annealing on the left column gave several letters and the words mis and trasformen; the rest by hand and from the row of signs on p. 110.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: the script gives the stated counts; both plates looked at, words counted again.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Letters found with a solver and by hand, then confirmed by the alphabetical order of an unlettered row of signs on the plate.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.667,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "12 of 18 words as the signs give them.",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "too short",
+   "notes": "No statistical control was run."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "new cipher with solution",
+    "note": "Issue #3917: transcription, key and reading, made with Claude; text CC BY 4.0, script MIT.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3917"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "quanto, qu, quando, querran, todas, nunca",
+    "blocker": "needs-physical-access",
+    "detail": "signs that do not fit, or are missing, on a coarse printed plate; the original leaf is not located"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "leaf",
+    "label": "Leaf \"Mexico 23 de Mayo\", García 1910, p. 109",
+    "transcription": "transcription.txt",
+    "decryption": "texts/leaf_decryption.txt",
+    "reading": "texts/leaf_reading.md",
+    "translation": "texts/leaf_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.667,
+    "cipher_words": 18,
+    "holes": 6,
+    "floor_used": false,
+    "summary": "{When} will the heavens turn my hopes into possessions? I believe {never}.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3917 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "One coherent Spanish sentence after a broken first line. Six of 18 words need a sign that does not fit or is missing. Both plates were looked at; the signs were not all copied again."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scan is linked."
+ }
+}

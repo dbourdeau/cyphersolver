@@ -4,7 +4,7 @@ Cipher words are marked in `*italics*` to match `reading_1632-03-26.md`; holes a
 
 ## Passage 1 — Image 197R (fol. 195r, lines 10–11; Runs R1a, R1b, R1c)
 
-And there are found here in the country under various colonels, captains, and cavalry captains *one thousand eight and twenty on horseback* [plus] 1/2, and *[tractera] thousand* 626 *on foot*.
+And there are found here in the country under various colonels, captains, and cavalry captains *one thousand eight and twenty on horseback*, and *[tractera] thousand* 626 *on foot*.
 
 *(Note: `3388` decodes to *tractera* [German *tractiren*], as glossed on the 14 March sibling `195R`; the contemporary decipherer read the total as `1626` on foot, showing that the clerk looked up `3388` instead of `1103` *ett* ["one"].)*
 

@@ -1,6 +1,6 @@
 # kopp1921no205: Viktor Kopp (relaying Jacob Reich 'Thomas') to Georgy Chicherin / Comintern Moscow, Berlin to Moscow, 9 April 1921: SWET-Latin Radiogram Nr 205 reporting roll-call votes of the VKPD Central Committee on Clara Zetkin's resolution and Paul Levi after the March Action (CAW-WBH I.301.8.660/3 pp. 112-113, catalogue 11259)
 
-Status: read in part (strict cipher-word share `30 / 57 = 52.63%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 22-column SWET Order `081`; `274 / 287 = 95.5%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `30 / 57 = 52.63%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 22-column SWET Order `081`; `274 / 287 = 95.5%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

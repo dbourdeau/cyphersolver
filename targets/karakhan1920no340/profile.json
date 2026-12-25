@@ -36,7 +36,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=116",
         "image_quality": "good",
-        "notes": "Transcribed directly from 2.0x archival PDF renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117, preserving all 156 visible telegraph groups (780 grid cells under indicator 05780)."
+        "notes": "Transcribed from 2.0x archival PDF renders of CAW-WBH I.301.8.660 part 6, fols. 816-817, Toruń docket 2720, PDF pp. 116-117 (156 groups = 780 cells under indicator 05780); re-collated on 2026-12-25 against 6000x9300 px scans resolving the Toruń clerk's barred ū ('u') vs unbarred 'n', open-arch 'h' vs 'b', cursive 'k'/'l', 3-hump 'm', unlooped 'c', and tailed 'q'."
       }
     }
   ],
@@ -81,7 +81,7 @@
       "Gemini (Google), 23 Dec 2026: transcribed 156 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117, matched 2-digit SALAMBO key prefix 05 (indicator 05780) to targets/chicherin1920no7808/key.json (SALAMBO Key 05, indicator 05538, width 25), verified character-level replay, and executed two 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-23",
-    "last_date": "2026-12-23"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -116,13 +116,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Paleographic ink re-collation of CAW-WBH I.301.8.660 part 6, PDF pp. 116-117 at 6000x9300 px, resolving the Toruń clerk's barred ū ('u') vs unbarred 'n', open-arch 'h' vs 'b', cursive 'k'/'l', 3-hump 'm', unlooped 'c', and tailed 'q' under unchanged SALAMBO Key 05: lifted exact words, without the x separators, from 24/118 (20.3%) to 48/118 (40.7%), exact scored letter cells from 552/779 (70.9%) to 608/779 (78.0%), and disjoint 5,000-trial 3-gram controls from z=9.57/9.79 to z=14.48/15.09 (0/5,000 exceedances).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "not read",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Applies targets/chicherin1920no7808/key.json (SALAMBO Key 05, indicator 05538, width 25) unchanged (SALAMBO Key 05, width 25, 780 grid cells); 50 of 142 cipher words stand exact (35.21%, 553/779 exact scored cells = 71.0%, 0.0% unmarked differences).",
+    "method_basis": "Applies targets/chicherin1920no7808/key.json (SALAMBO Key 05, indicator 05538, width 25) unchanged (SALAMBO Key 05, width 25, 780 grid cells); after paleographic re-collation of the Toruń intercept sheet, 48 of 118 cipher words stand exact (40.7%; the 24 x separators are not counted; 608/779 exact scored cells = 78.0%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -135,9 +141,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (50/142 exact words = 35.21%, 553/779 exact cells = 71.0%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.57 / 9.79, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (72/142 exact tokens, 48/118 words without the x separators = 40.7%, 608/779 exact cells = 78.0%, 0.0% unmarked, reproduces), and two 5,000-trial controls in control.py (z = 14.48 / 15.09, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -165,15 +171,15 @@
     ],
     "gaps": [
       {
-        "item": "92 bracketed or unread word(s) affected by single-letter wireless reception slips, Kurrent cursive confusions, or dropped cells",
+        "item": "70 bracketed or unread word(s) affected by single-letter wireless reception slips or dropped cells",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117 without an outgoing/incoming NKID file witness"
       }
     ],
-    "fraction_read": 0.352113,
+    "fraction_read": 0.40678,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged SALAMBO Key 05 (25 columns, 780 cells): 50 of 142 cipher words exact (35.21%), 88 marked, 4 unread, 0 unmarked (553/779 exact scored cells = 71.0%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged SALAMBO Key 05 (25 columns, 780 cells): 72 of 142 tokens exact; without the 24 exact x separators 48 of 118 words (40.7%), 66 marked, 4 unread, 0 unmarked (608/779 exact scored cells = 78.0%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -190,9 +196,9 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "decoded, not read",
-        "read_share": 0.352113,
-        "cipher_words": 142,
-        "holes": 92,
+        "read_share": 0.40678,
+        "cipher_words": 118,
+        "holes": 70,
         "summary": "Transmitted by Lev Karakhan in Moscow to Viktor Kopp in Berlin (14 November 1920, radio 340, Toruń docket 2720, SALAMBO indicator 05780, width 25, consistent with targets/chicherin1920no7808/key.json): urgent directive from Karl Radek as Deputy Chairman of Tsentroevak for Alexander Eiduk concerning 300 Russian POWs stranded in Northern Schleswig after its 1920 transfer to Denmark, detailing the 50,000 Danish kroner steamer charter (23,000 kroner raised by the POWs themselves, 30,000 kroner requested after Kopp's refusal and Vneshtorg's currency shortage) and instructing repatriation via Germany."
       }
     ]

@@ -1,6 +1,6 @@
 # kopp1921no602: Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 602 on official Soviet agrément for Kurt Wiedenfeld and Ago von Maltzan's backing for Admiral Hintze (CAW-WBH I.301.8.660/2 pp. 55, 61, catalogue 11254)
 
-Status: read in part (strict cipher-word share `31 / 35 = 88.57%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `20`-column SWET Order `058` permutation `[8, 12, 10, 4, 17, 3, 9, 15, 2, 18, 7, 1, 6, 11, 13, 0, 14, 5, 16, 19]`; `155 / 160 = 96.9%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `31 / 35 = 88.57%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `20`-column SWET Order `058` permutation `[8, 12, 10, 4, 17, 3, 9, 15, 2, 18, 7, 1, 6, 11, 13, 0, 14, 5, 16, 19]`; `155 / 160 = 96.9%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

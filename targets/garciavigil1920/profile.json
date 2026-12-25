@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "garciavigil1920",
+ "title": "Manuel García Vigil to Álvaro Obregón, 9 October 1920 (UNM 2768): four shifted alphabets F-G-U-P, read in part",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Fondo Álvaro Obregón, UNM Digital Repository fapecft/2768, pp. 28-29",
+   "date": "9 October 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Manuel García Vigil -> Álvaro Obregón",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 173,
+    "distinct": 53,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digitalrepository.unm.edu/fapecft/2768/",
+    "image_quality": "fair",
+    "notes": "By Lance Skarada with Antigravity (Gemini). Both blocks compared with the scan by AI models in the reviews of 21 and 25 December 2026; all figures agree. Four faint digits of word 11 and three single digits are outside the token count."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four runs of the alphabet a to z over 1-26, 27-52, 53-78 and 79-99, starting at f, g, u and p.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 53,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue vetting of 8 December 2026 and the review of 21 December: DECODE list, Cryptiana, GitHub. Mexican printed editions not checked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Lance Skarada directed the work. No person has checked the figures for the maintainers.",
+  "tools": [
+   "C++ exhaustive search over four starting letters, Spanish quadgrams"
+  ],
+  "models": [
+   "Antigravity (Gemini), run by Lance Skarada"
+  ],
+  "first_date": "2026-12-20",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-20",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "By Lance Skarada: exhaustive search over the four starting letters gives F, G, U, P.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: output reproduced; lines 1-5 of block 2 agree with the scan; row 1 = F is in the interlinear decipherment of the 6 July 1920 telegram on p. 4 of the same file.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Search over the starting letters of the four rows by the contributor, who states that no clear text was used. Row 1 is also attested by a decipherment of the time on another telegram of the file.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.833,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "30 of 36 cipher words with every letter from the key as written.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "Not run by the maintainers. The contributor reports its own controls (null keys, split halves); not repeated."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 5520.",
+    "date": "2026-12-08"
+   },
+   {
+    "who": "lskarada",
+    "role": "solution",
+    "note": "Issue #2951: transcription, key and reading, made with Antigravity (Gemini); CC BY 4.0.",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2951"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "intervencion, oficial, las, diputados",
+    "blocker": "no-key-material",
+    "detail": "one wrong number each in the only copy"
+   },
+   {
+    "item": "recuerdo, Elizondo",
+    "blocker": "illegible",
+    "detail": "digits lost or faint in the only copy"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram, 9 October 1920, UNM 2768 pp. 28-29",
+    "transcription": "transcription.txt",
+    "decryption": "texts/t1_decryption.txt",
+    "reading": "texts/t1_reading.md",
+    "translation": "texts/t1_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.833,
+    "cipher_words": 36,
+    "holes": 6,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "García Vigil reminds Obregón of a promise about General {Elizondo} and says he can prove that he intervened in the elections of deputies.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2951 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Both passages are whole Spanish sentences that join the clear text. Six words need a corrected or supplied letter. The figures of both blocks were compared with the scan (25 December); all agree."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scan is linked."
+ }
+}

@@ -22,12 +22,12 @@ Status: read (from the contemporary decipherment of its duplicate, the 14 March 
 - **System:** Homophonic two-digit letter substitution (`16–83`), a null block (`84–99`), single-digit and two-letter function/shorthand signs (`0`, `dg`, `ll`, `Ll`, `rr`, `tt`), and a 3-to-4-digit nomenclator (`164–3959`), separated by dots.
 - **Shared letter alphabet:** All 20 two-digit letter codes and 8 null codes attested in this letter match the 1632–1633 Swedish chancery cipher already documented in `targets/oxenstierna1633/key.tsv` and `targets/grubbe1632/dudout/key.tsv`.
 - **Glossed sibling discovery & German-alphabetical nomenclator:** Immediately preceding this letter in the same volume (`R0000783` images `195R–197L`) is De la Gardie's earlier despatch of **14 March 1632**, which contains the identical paragraphs with contemporary interlinear glosses above Runs R1, R2, R3, and R5, and writes the Run R4 word in clear Swedish (*Dünkirkarna*). Aligning the glosses proves that the 4-digit nomenclator is strictly alphabetical in **German** (even taking German inflectional endings `26` = `-e` and `26.80` = `-en`):
-  - `164` *acht* (`åtta`), `229` *an*, `1103` *ein* (`ett`), `1420` *Freundschaft* (`wänskap`), `2106` *König in Dänemark* (`Konungen i Danmark`), `2473` *Nachbar* (`Nabo` + `-en` = `Naboor`), `2837` *Protection*, `3185` *sich* (`sigh`), `3328` *tausend* (`tusend`), `3388` *tractiren* (`tractera`, scribal lookup slip for `1103` *ein*), `3506` *verlassen* (`at förlåta`), `3927` *zu Fuß* (`till foot`), `3930` *zu Pferd / zu Roß* (`till häst`), `3959` *zwanzig* (`tiugu`).
+  - `164` *acht* (`åtta`), `229` *an*, `1103` *ein* (`ett`), `1420` *Freundschaft* (`wänskap`), `2106` *König in Dänemark* (`Konungen i Danmark`), `2473` *Nachbar* (`Nabo` + `-en` = `Naboor`), `2837` *Protection*, `3185` *sich* (`sigh`), `3328` *tausend* (`tusend`), `3388` *tractiren* (`tractera`, scribal lookup slip for `1103` *ein*), `3506` *verlassen* (`at förlåta`), `3927` *zu Fuß* (`till foot`), `3930½` *zu Pferd / zu Roß* (`till häst`), `3959` *zwanzig* (`tiugu`).
 - **Cipher markup & measured counts:** `reading_1632-03-26.md` marks cipher words in `*italics*` (`cipher_markup: "*"`). `decode.py` reproduces `decryption_1632-03-26.txt` byte-for-byte from `key.tsv` and `transcription_1632-03-26.txt`: **7 runs, 62 cipher tokens, 49 distinct tokens, 0 unused key rows**. Over cipher words only: **32 cipher words, 30 sure, 2 holes (`read_share = 0.9375`, `floor_used: true`)**.
 
 ## Historical Content
 
-Writing from Stockholm in March 1632 (during Gustav II Adolf's German campaign), Field Marshal Jakob De la Gardie reports the exact home-defence muster returns (`1,028 1/2` cavalry and `1,626` infantry under colonels, captains, and cavalry captains). He then warns the King of tidings from Germany that Christian IV of Denmark has taken the city of Stade under his protection and that Sweden cannot rely much on Danish friendship. Consequently, the Count Palatine (John Casimir) and the Council of the Realm have provisioned Älvsborg and Gothenburg with troops and ammunition against any threat (specifically against *Dünkirkarna* — the Dunkirk privateers — in the 14 March sibling), while keeping the remaining home forces at readiness in the hope that Sweden's neighbours will attempt nothing hostile.
+Writing from Stockholm in March 1632 (during Gustav II Adolf's German campaign), Field Marshal Jakob De la Gardie reports the exact home-defence muster returns (`1,028` cavalry and `1,626` infantry under colonels, captains, and cavalry captains). He then warns the King of tidings from Germany that Christian IV of Denmark has taken the city of Stade under his protection and that Sweden cannot rely much on Danish friendship. Consequently, the Count Palatine (John Casimir) and the Council of the Realm have provisioned Älvsborg and Gothenburg with troops and ammunition against any threat (specifically against *Dünkirkarna* — the Dunkirk privateers — in the 14 March sibling), while keeping the remaining home forces at readiness in the hope that Sweden's neighbours will attempt nothing hostile.
 
 ## Transcription doubts
 
@@ -36,6 +36,12 @@ Writing from Stockholm in March 1632 (during Gustav II Adolf's German campaign),
 - 2473 (198R ll. 16-17, in `tt.26.24. / 73.26:80.86.`) - read: `2473` (`Nabo` / German `Nachbar`); checked: image, decode; on `198R` the clerk wrapped the 4-digit code across the right margin as `24.` / `73.`, whereas sibling `197L` l. 1 writes `tt.26.2473.26.80.86.` unbroken on one line with the gloss `wåre Naboor`.
 - 3388 (197R l. 11, in `3388.3328.D.C.XXVI.3927`) - read: `3388` (`tractera`, counted as a hole); checked: image, decode; the digits `3388` are clear on both `197R` and `195R`, and the contemporary decipherer on `195R` literally wrote `tractera` above `3388` before glossing the figure as `1626`, proving a scribal code-lookup slip for `1103` (`ett`).
 - 43.93.33.2090 (198R l. 11) - read: `43.93.33.2090` (`ky [2090]`, counted as a hole); checked: image, decode; the digits are clear on `198R`, but `2090` is unglossed (`196R` writes clear `Dünkirkarna` in the identical sentence).
+
+## Check by Jacob Houtrouw (issue #3821, 25 Dec 2026)
+
+- Blind copy: 62 of 62 numbers the same.
+- **3930½ is one code number.** The ½ stands inside the group in both letters, the gloss of the 14 March copy has "till häst" and no half, and `oxenstierna1633` has code numbers of the same kind (119 1/2 *Men*, 2170 1/2 *Landgrefwen*, 2278 1/2 *Lubeck*). So the strength is 1,028 horse, not 1,028 1/2.
+- Five clear words on scan 198 are read differently in the issue (*försöria*, *bewära*, *Will doch förhoppas*, *orådh*, *Krigzrätten*). Riksarkivet's image server did not answer on 25 December 2026 (error 503), so they are not changed here yet.
 
 ## Remaining gaps
 
@@ -48,7 +54,7 @@ Writing from Stockholm in March 1632 (during Gustav II Adolf's German campaign),
 - [x] clear-pages: 198L and 199L checked: clear Swedish, no cipher and no decipherment.
 - [x] known-keys: the 1632-1633 Swedish chancery letter alphabet (oxenstierna1633, grubbe1632) fits all 20 letter codes and 8 nulls.
 - [n/a] print: the catalogue's vetting searched HSH Kronologiskt register (no De la Gardie letter of March 1632); AOSB and Styffe not opened; the text is known from the glossed copy, so print would add nothing to the reading.
-- [x] key-rebuild: the German alphabetical order of the nomenclator brackets 2090 between 1420 (Freundschaft) and 2106 (König): a word from F to Kö, so not *Dünkirchen*; no value is supplied.
+- [x] key-rebuild: the German alphabetical order of the nomenclator brackets 2090 between 1420 (Freundschaft) and 2106 (König): a word from F to Kö, so not *Dünkirchen* as a whole; no value is supplied. Jacob Houtrouw (issue #3821) proposes *Kirche(n)*: in oxenstierna1633 the list has 2086 *Kindt* and 2103 the Queen, and *Kirche* falls between them, so 43.93.33.2090 may be *Dy-kirche(n)* with 43 (k) written for d. An inference; the hole stays.
 - [n/a] retry: both holes are fixed by the text itself (3388 the clerk's lookup slip, glossed as written; 2090 unglossed, the copy writing the word in clear), so nothing is left to retry.
 
 ## Review (maintainer round 23, 8 Dec 2026)

@@ -1,6 +1,6 @@
 # kopp1921no219: Viktor Kopp (Fedorovsky) to Georgy Chicherin for Narkomtrud Anikst, Berlin to Moscow, 12 April 1921: SWET Radiogram Nr 219 (internal Nr 189) announcing departure of 135 workers and families from Stettin to Reval with engineer Lozeelich and interpreter Dyskin (CAW-WBH I.301.8.660/4 p. 50, catalogue 9087)
 
-Status: read (strict cipher-word share `35 / 36 = 97.22%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 23-column SWET Order `059`; `160 / 161 = 99.4%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read (strict cipher-word share `35 / 36 = 97.22%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 23-column SWET Order `059`; `160 / 161 = 99.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

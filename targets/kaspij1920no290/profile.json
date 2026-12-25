@@ -22,8 +22,8 @@
         "location": [
           "separate folio"
         ],
-        "partial": false,
-        "source": "Contemporary Russian pencil decipherment with interference gaps on CAW I.301.8.665/1 pp. 124-125."
+        "partial": true,
+        "source": "Partial, fragmentary contemporary Russian pencil decipherment on an interference-damaged companion reception in CAW-WBH I.301.8.665/1 pp. 124-125 (transcribed and compared word for word in NOTES.md; most of the body and signatures were unglossed; no period-confirmed fragment is counted as read by the key alone)."
       },
       "length": {
         "tokens": 73,
@@ -134,7 +134,7 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (11/24 exact words = 45.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 8.47 / 5.26, 0/5000 exceedances)."
     },

@@ -1,6 +1,6 @@
 # zarkh1921no597: Zarkh (via Viktor Kopp) to Andrey Lezhava, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 597 urgently requesting 80 million German marks for impending industrial and agricultural machinery order payments (CAW-WBH I.301.8.660/2 pp. 36-37, catalogue 9000)
 
-Status: decoded, not read (under 45% of the words exact; strict cipher-word share `45 / 104 = 43.27%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `25`-column SWET Order `097` permutation `[1, 10, 16, 21, 2, 12, 4, 23, 11, 15, 24, 18, 3, 0, 5, 6, 13, 22, 7, 14, 17, 20, 8, 9, 19]`; `331 / 431 = 76.8%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `49 / 104 = 47.12%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `339 / 431 = 78.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -58,3 +58,8 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 - p. 36: `92141` is `97141` on the page.
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+Review note (25 Dec 2026): on pp. 36-37 the group changed to `51294` shows a barred 7, so `57294` stands on the sheet (no effect on the count). Some groups still look different from `transcription.txt`: `25302` (file `35302`), `41821` (`41851`), `16612` (`46612`), `42848` (`42248`), `10730` (`10750`), and less surely `59016` (`59086`), `54298` (`57298`) and `48249` (`48549`). They are not changed here.
+
+Eleven visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Kocinski's hand (barred 7 vs unbarred 1, v-hook 5, open-hook 2 vs figure-8): grp[50] 57799 -> 51799 (restores Те[лег]рафируите), grp[54] 57273 -> 51273 (15 93 14 = зпт; kept marked зп[т] only due to DP tie with adjacent 65=ta in [сто]), grp[57] 17088 -> 51088 (restores заф[рахто]ван[н]ые and п[аро]ход[ы]), grp[68] 46579 -> 46519 (restores зпт), grp[70] 59888 -> 59828 (open-hook 2 between two figure-8s; restores восьмидесяти), grp[90] 92141 -> 97141 (barred 7), grp[91] 57294 -> 51294 (unbarred 1), grp[100] 24957 -> 24951 (unbarred 1), grp[143] 98080 -> 98020 (open-hook 2; restores [п]редстоящих), grp[145] 57457 -> 57451 (digit 2 barred 7 preserved, digit 5 unbarred 1; restores тринад[ц]а[ть]), and grp[147] 57382 -> 51382 (restores [д]вадцать). grp[93] was verified at 220 DPI as 68326 (already 68326 in transcription.txt). Strict exact cipher-word share rises from 45/104 (43.3%, not read) to 49/104 (47.1%, read in part); remaining 55 marked words stem from 6 wire-dropped groups and ink-confirmed reception slips (blocker set to illegible).

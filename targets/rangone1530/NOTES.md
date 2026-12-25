@@ -1,6 +1,9 @@
 # Guido Rangone to Anne de Montmorency, Venice, 10 January 1530 (BnF fr. 3070 f. 81, DECODE R4249)
 
-Status: read in part
+Status: read in part (243 of 265 cipher signs, 91.7%; by cipher words 27 of 36 and 28 of 32)
+
+25 Dec 2026: every sign checked on the scans by Jacob Houtrouw (with Claude, issue #3866); nine places corrected. See the
+section of that date. Figures and readings in older sections are those of their dates.
 
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): both cipher insertions
 read as Italian sentences with one-sign holes (A1-A5a, B1-B5), reviewed B in `profile.json`; only the last clause of
@@ -12,7 +15,7 @@ Catalogue item 181 (class C, "Guido Ramgone (Venise)"). DECODE R4249, "Non-decry
 
 Outcome: the cipher is a homophonic substitution with about 50 signs for Italian. The key was rebuilt
 ciphertext-only from this letter and a sibling found in the same series (Rangone, 24 Dec 1529, fr. 3082 f. 42).
-245 of 264 cipher signs (92.8%) read as sense, measured by `measure.py` (5 Oct 2026; the earlier 87.9% was a phrase-level hand count). Both passages are about Cesare Fregoso, Rangone's new
+243 of 265 cipher signs (91.7%) read as sense, measured by `measure.py` (25 Dec 2026; 245 of 264 before the check of that day). Both passages are about Cesare Fregoso, Rangone's new
 brother-in-law: A says that Venice sent word to "Signor Cesare" and made him great offers while Rangone was
 slighted; B names "il Fregoso" and the business he took on "con spada et cappa". The unread signs occur once
 each and the two letters are all the ciphertext there is. Reading and translation: `reading.md`.
@@ -39,11 +42,10 @@ was found from Tomokiyo's Clair. 330 reference (the BnF catalogue does not flag 
 
 ## Transcription
 
-`cipher.txt` (lines with witness labels) and `tokens.txt` (signs only; 264 signs, 54 types as transcribed),
+`cipher.txt` (lines with witness labels) and `tokens.txt` (signs only; 265 signs, 52 types as transcribed),
 checked against both witnesses of each letter at 1.4-3x crops. The copies misread a few signs (Clair. 331 has
-"M·N·8" for "M x 8", б for the looped ɕ); the originals were followed. Three look-alike pairs were split after
-close inspection: the dashed "-∋" (`E`, u/v) against the plain ∋ (`E2`, i); the capital Θ of A1 (`Th`, t)
-against the narrow θ (`theta`, i); the blotted star of A1 (`S`) against the blotted barred cross of B5 (`S2`).
+"M·N·8" for "M x 8", б for the looped ɕ); the originals were followed. Three splits made here at
+first (`E2`, `Th`, `S`) were withdrawn after the checks of 29 Nov and 25 Dec 2026: they are `r`, `O` and `A`.
 
 ## The system
 
@@ -51,12 +53,12 @@ Homophonic simple substitution, no word division, no nomenclator found. Homophon
 
 | letter | signs | letter | signs |
 |---|---|---|---|
-| a | I, J, U | l | W, xi, hex |
-| e | w, P, oo, S, S2 | m | X, oc, iii |
-| i | L, r, theta, M, l, d, G, E2 | n | k, ob, B |
+| a | I, J, U, U2 | l | W, xi, hex |
+| e | w, P, oo, S2 | m | X, iii |
+| i | L, r, theta, M, l, G | n | k, ob, B |
 | o | 8, q | c | x, O, dv |
 | u/v | Z, g, E | d | V, + |
-| s | p, N | t | phi, Th |
+| s | p, N | t | phi |
 | r | t | f | pi, e (tailed) |
 | p | D2, A | g | m, # |
 | b | D | h | 6 |
@@ -134,11 +136,31 @@ Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compar
 - `validation.tsv` was stale: it still carried the B4.22 sign as `e` -> `f`, and A1 `S` and A6 `x` as before the 29 Nov 2026 plate. Regenerated with `mk_validation.py` from `cipher.txt` and `measure.py` (now A -> p, N -> s, c -> u at those three places), and `docs/_validate.py` rerun: verdict pass, as before (see the profile).
 - **Open shape question:** the drawings now both labelled `U` may be two shapes: a knot (B4.14, B4.29) and a plain `U` (B4.19, B2.15). All four read `a` in the transcription (key: U = a). The sign is not split: a person has to compare the shapes first. B3 `c`/9 also stays open.
 
+## 25 Dec 2026: every sign on the scans (issue #3866)
+
+Jacob Houtrouw, with Claude, compared all eleven cipher lines with the Gallica scans at full size (not blind). 255 of the
+264 signs stand. The nine places:
+
+- A1.10 `Th` -> `O` (c): "instancia". `Th` is not a sign.
+- A2.11 `oc` -> `O` and `Q` (a filled oval, open): "le mie" falls, "l'è c[h]i è" (there is one who is). `oc` is not a sign.
+- B3.18 `d` -> `theta`, B4.2 `E2` -> `r`: same letter, i; neither is a sign of its own.
+- B4.14 and B4.29 `U` -> `U2`, an 8 with a loop on each side: a fourth sign for a. This settles the open shape question.
+- B4.22 `c` -> `c2`, an open e crossed by a long stroke: a sign of its own, open. "il [u]" becomes "il [?]".
+- B4.24 `I` -> `L`: "di roui[n]are", not "da".
+- B4.32 `P` -> `p`: "s'ho una pratica", not "e ho".
+
+The review for the maintainers (an AI agent) looked at the nine places on the same scans and sees them as described. In
+A2 the second oval is blotted, so whether it is one sign or a cancelled one is not certain.
+
+`measure.py`: 243 of 265 (91.7%). Two signs fewer than before, because "le mie" is no longer read. The contributor also
+tried every letter in each open sign with a word model; its control failed (6 of 10, bar 8), so nothing was taken from it.
+
 ## Remaining gaps
-- A1 "instantia [y p] de ven[i]re" and A2 "loro [y] le mie" (3 signs) - blocker: too-short; y occurs twice, a sign of its own (plate 29 Nov: neither r, cursive x, q nor U), no letter fits A2; the blotted star of A1 is the ✳ p (plate 29 Nov), so "me" falls and "?p" is no word
-- A6 "la [xo]ison puorano" (12 signs) - blocker: too-short; xo occurs once, a sign of its own (plate 29 Nov); the straight X is the N (s) (plate 29 Nov); no corpus word "?ison" for any value
+- A1 "instancia [y p] de ven[i]re" and A2 "loro [y]" (3 signs) - blocker: too-short; y occurs twice, both times at the end of a phrase (a stop?)
+- A2 "l'è c[h]i è" (3 signs) - blocker: too-short; Q occurs once, h by sense
+- A6 "la [xo]ison puorano" (12 signs) - blocker: too-short; xo occurs once; no corpus word "?ison" for any value
 - B3 "de [a]en" (3 signs) - blocker: too-short; sign a occurs once, "ben" and "Gen(ova)" both fit
-- B4 "il [u] da" (1 sign) - blocker: too-short; the sign is the c (u) of B3 "ruina" (plate 29 Nov), not the f of A4; "il u da" is no Italian
+- B4 "il [c2] di roui[n]are" (1 sign) - blocker: too-short; c2 occurs once
 
 ## Escalation
 - [x] siblings: B (fr. 3082 f. 42) found via Clair. 330 f. 206 and read; four other Rangone letters of 1529-30 and the Joachin cipher of 1529 checked, not this cipher
@@ -147,6 +169,7 @@ Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compar
 - [x] print: Tomokiyo francis.htm (lists both copies as undeciphered), DECODE, DBI Fregoso and Rangoni lives, web search: no decipherment or edition
 - [x] key-rebuild: annealing from random starts found the key; sensitivity, hand corrections and word-aware coordinate ascent extended it
 - [x] retry: every open sign brute-forced singly and in pairs with the spaced model; no reading beats the others
+- [x] full check on the scans (25 Dec 2026, issue #3866): nine places corrected, two signs fewer read
 - [x] re-transcription (5 Oct 2026): open runs re-read at full resolution from Gallica natives; B3 d = i gives "ruina"; A6 X, B4 sign doubts recorded; corpus pattern search over every open run
 
 ## Files

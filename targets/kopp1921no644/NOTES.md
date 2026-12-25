@@ -1,6 +1,6 @@
 # kopp1921no644: Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 13 July 1921: SWET Radiogram Nr 644 (continuing Nr 643) on a Polish Foreign Ministry memorandum to Paris alleging renewed Soviet offensive preparations (CAW-WBH I.301.8.660/3 pp. 1-3, catalogue 9010)
 
-Status: decoded, not read (under 45% of the words exact; strict cipher-word share `35 / 83 = 42.17%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 30-column SWET Order `050`; `298 / 363 = 82.1%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: decoded, not read (under 45% of the words exact; strict cipher-word share `35 / 83 = 42.17%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 30-column SWET Order `050`; `298 / 363 = 82.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

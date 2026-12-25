@@ -86,4 +86,32 @@ Cipher words in bold. Abbreviations are expanded in square brackets here only.
 
 The mission for **L[ake]** **Mag[g]ior[e]** can be taken on by **Gav[irati]** and by **Cecovi**. But you or Fiorini or someone would have to go and explain it to them.
 
+## vmdccl: to Maurizio Quadrio, a Lugano, [Londra], 20 novembre [1862]
+
+Never ask the Greeks for money. [..] I shall probably ask them for some for **Serbia**. [..] You tell me nothing of my letter to **Bez[z]i**, of the Italian Tyrol, and I am very anxious that it be delivered.
+
+## vmdcclxxiv: to Maurizio Quadrio, a Lugano, [Londra], 16 dicembre [1862]
+
+If, as they now say, the conscription in Poland does not take place, the rising too will be put off. [..] Mind: in any case Poland will move in **M[ar]ch**.
+
+## vmdcccxiv: to Maurizio Quadrio, a Lugano, [Londra], 15 gennaio [1863]
+
+I am buying carbines that I need to send to Switzerland. I need from Fiorini a **gunsmith**, or the like, willing to take them on **de[p]osit**. **Foliardi** could help him. [..] If what I ask for can be found near the **border** of the Italian Tyrol, for example **Chur**, or the like, so much the better.
+
+## vmdccccvi: to Maurizio Quadrio, a Lugano, [Londra], 24 marzo [1863]
+
+They must be replaced. But would it not be better to set up a **fac[tory]** in **Bago[l]ino**, where **Fior[ini]** and **Guarn[ieri]** could see to it? **Smug[gling]** from Switzerland into the Italian Tyrol seems hard to me. You and Bezzi think about it. I shall give him and one or two others a **meeting**.
+
+## vmmmcliii: to Maurizio Quadrio, a Lugano, [Londra], 11 giugno [1866]
+
+[..] a traveller who is about to leave for **Sic[ily]** [..] The road through the **Tyr[ol]** is long [..] You do not say a word of **Valt[ellina]**. Yet here and everywhere it is said to be in our people's hands. Why then speak of a mania for **Sond[rio]**? Is it free or not? [..] **Piaz[...]** will leave here for that place. [..] or by surprise in **Tyr[ol]** [..] In **Tyr[ol]** they will probably give us time, so as not to offend the **Ger[man]** **Conf[ederation]**. Mind: **Rocch[i]** has our 50 **rif[les]**, available [..] **Mosto** should be with you at any moment: he is good, eager for action.
+
+## vmmmccxiii: to Sara Nathan, a Lugano, [Londra], 1º agosto [1866]
+
+I think that instead of M. old **Bellinz[ona]** would suit the case better. The person sent should keep in reserve, near the **chu[r]ch**. Let this be your rule.
+
+## vmmmccxvii: to Sara Nathan, a Lugano, [Londra], 3 agosto [1866]
+
+If you can have the enclosed delivered, though it is late and probably useless today, do it **tomorrow**. I hear of the wedding on the 12th.
+
 Words marked as changed in reading.md (NOTES.md, Transcription doubts) are translated here as proposed by warrofua (issue #3626); they are proposals, not output of the key.

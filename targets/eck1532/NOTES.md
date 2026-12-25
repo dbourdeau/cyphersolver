@@ -9,6 +9,7 @@ Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) N
 - Cipher: f.140r (scan 0148, right page, 28 lines) and f.140v (scan 0149, left page, 20 lines of cipher, then the clear date "Ex augusta octava Decembris Anno xxxij" and a monogram).
 - Contemporary clear copy (the Hessian chancery's decipherment), another hand: f.142r-142v (scans 0150 right, 0151 left), signed "Ec[k]" (clear_copy.txt).
 - Key sheet, dated 1532 Febr 11: scans 0006, 0008, 0009, 0010 of the same file.
+- A further key of Eck's, on the sheet of 17 December 1530 (Best. 3 Nr. 1448 f. 35), is in `../eck1531` (letters of 10 January and 11 April 1531).
 
 Writer: Dr. Leonhard von Eck (c.1480-1550), chancellor of the Bavarian dukes Wilhelm IV and Ludwig X, writing from Augsburg to Landgrave Philip of Hesse. The letter is a confidential news report from the anti-Habsburg side, written in the months after the Treaty of Scheyern (May 1532), which joined Bavaria, Saxony and Hesse with France against Ferdinand's election as King of the Romans.
 

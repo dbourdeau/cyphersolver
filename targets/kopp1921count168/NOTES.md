@@ -1,6 +1,6 @@
 # kopp1921count168: Viktor Kopp and Zarkh to Georgy Chicherin and Leonid Krasin, Berlin to Moscow, 2 August 1921: SWET Radiogram Nr 733 on German minesweeping off the Murman coast and stalled barter currency transfers (CAW-WBH I.301.8.660/2 pp. 72-73, catalogue 9183)
 
-Status: read in part (strict cipher-word share `65 / 83 = 78.31%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `28`-column SWET Order `032` permutation `[1, 13, 26, 6, 16, 17, 14, 0, 7, 15, 18, 5, 8, 11, 19, 22, 4, 24, 2, 3, 12, 21, 23, 9, 25, 10, 20, 27]`; `330 / 357 = 92.4%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `65 / 83 = 78.31%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `28`-column SWET Order `032` permutation `[1, 13, 26, 6, 16, 17, 14, 0, 7, 15, 18, 5, 8, 11, 19, 22, 4, 24, 2, 3, 12, 21, 23, 9, 25, 10, 20, 27]`; `330 / 357 = 92.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

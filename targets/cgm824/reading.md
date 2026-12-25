@@ -4,4 +4,4 @@ The output of the key, word by word. A word in [ ] departs from the key (a mispr
 
 ## f. 66r
 
-cor caprinum et sagwinem eius simul petrosilium et
+cor caprinum et sagwinem eius simul petrosilium [crescit]

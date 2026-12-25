@@ -1,6 +1,6 @@
 # litvinov1921no421: Maxim Litvinov (relaying Solomon Lozovsky) to Yuri Lutovinov, Reval to Berlin, 7 August 1921: Bilingual Latin SWET Radiogram Nr 421 on transit for Profintern delegates Sidney Hillman and Donn and 25,000 marks for Comrade Veekri (CAW-WBH I.301.8.660/3 pp. 33, 35, catalogue 9041)
 
-Status: read in part (strict cipher-word share `37 / 57 = 64.91%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 21-column SWET Order `065`; `258 / 280 = 92.1%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `37 / 57 = 64.91%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 21-column SWET Order `065`; `258 / 280 = 92.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

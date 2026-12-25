@@ -34,3 +34,33 @@ Non posso dirvi che questo: **dio** — 8. — 7. — **ital.**, etc. **benedica
 Quanto a me, **dap.**, etc. **doman.**, etc., — un **congr.**, etc. — in 55., dove stabilite 19. **cont.**, etc. o lasciarmi libero, ben inteso con impegno rinnovato di 20. È male nondimeno che in cose siffatte e di sí alta importanza, si faccia condizione di **giorn.**, etc. — **fiss.**, etc. Il menomo incidente può attraversarsi e I. di **un** — **pop.**, etc. non deve **dipend.**, etc. da questo.
 
 ⟦dap. doman. congr. cont. giorn. fiss. un pop. dipend.⟧
+
+## vmmmdcccclvi: VMMMDCCCCLVI, to Antonino De Leo, a Messina, [Londra], 26 luglio [1869] (so dated in the edition; 1870) (vol. LXXXVIII pp. 112-113)
+
+[..] basta il Reno per occupare tutte le forze francesi [..]
+
+È necessario che 9. esca da **cont.**, etc. o 7. nella **rim.**, etc. **met.**, etc. Sui primi, udrete da me. Continuate intanto il lavoro e segnatamente su 44.
+
+⟦cont. rim. met.⟧
+
+## vmmmmccxl: VMMMMCCXL, to Alfonso Giarrizzo, [Genova, .... giugno 1870] (vol. LXXXIX p. 276)
+
+La persona che sollecitate è a quest'ora in B. [..] Naturalmente, è in contatto con **bo.**, etc. e gli altri a voi noti. [..] Le lettere di 44. non indicano tutto quel che vorrei: l'insistenza di **men.**, etc. su **nord** non è buon indizio. [..] Scriverei, come vorreste, a Men[otti], ma non credo a potenza mia su lui.
+
+⟦bo. men. nord⟧
+
+## vmmmmcclx: VMMMMCCLX, to Alfonso Giarrizzo, [Genova], 26 luglio 1870 (vol. LXXXIX p. 320)
+
+Perché tormentarmi? Posso io dire in coscienza: 7. senza B[ozzetti]? Penso l'avremo; ma là a ogni modo è il perno della questione, per me almeno. Bisogna **vince.**, etc.
+
+⟦vince.⟧
+
+## vmmmmcclxxiii: VMMMMCCLXXIII, to Antonino De Leo, a Messina, [Genova], 2 agosto [1870] (vol. LXXXIX pp. 337-340)
+
+L'amico partito prima del fatto, non può intendere il senso delle cose di Mil[ano]. Lo dico quindi sommariamente a voi per gli amici e per quei di D.
+
+Dopo **conv** — **bol** — **mis.**, etc., e gli altri decisero **mil.**, etc. Fu statuito il *meeting* pacifico: aggiornamento a un secondo la settimana dopo: dal secondo, azione. [..] Avrebbero dovuto cogliere rapidi l'occasione, scendere a barricare e improvvisare un disegno. Ma né **[miss].**, etc. né gli altri comparvero. [..]
+
+Ben inteso, la decisione **sareb.**, etc. — **imediat.**, etc.
+
+⟦conv bol mis. mil. [miss]. sareb. imediat.⟧

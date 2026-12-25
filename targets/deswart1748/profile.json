@@ -1,0 +1,295 @@
+{
+ "schema_version": 1,
+ "target": "deswart1748",
+ "title": "States General to Marcellus de Swart, St Petersburg, 24 May 1748 and 6 July 1750: secret resolutions on the peace preliminaries of 1748 and on the Duke of Courland, in one numbered code",
+ "documents": [
+  {
+   "id": "deswart-1748",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4393, scans 208-210",
+   "date": "24 May 1748",
+   "year": 1748,
+   "country": "Dutch Republic",
+   "route": "The Hague -> St Petersburg",
+   "places": {
+    "from": "The Hague",
+    "to": "St Petersburg"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The States General's own secret register, in clear, same archive, inv. 4703, scans 374-376 (1748_clear_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 925,
+    "distinct": 550,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1748_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 5000 pixels wide",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions of every line of cipher, the second without sight of the first: all numbers and marks the same. Switch signs of the letter tables are not counted in the tokens."
+   }
+  },
+  {
+   "id": "deswart-1750",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4415, scans 44-45",
+   "date": "6 Jul 1750",
+   "year": 1750,
+   "country": "Dutch Republic",
+   "route": "The Hague -> St Petersburg",
+   "places": {
+    "from": "The Hague",
+    "to": "St Petersburg"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The States General's own secret register, in clear, same archive, inv. 4707, scans 219-220 (1750_clear_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 234,
+    "distinct": 185,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1750_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 5000 pixels wide",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions of every line of cipher, the second without sight of the first: all numbers and marks the same. Switch signs of the letter tables are not counted in the tokens."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator",
+   "syllabic",
+   "homophonic"
+  ],
+  "summary": "Dutch code of numbers 1-999 in four series (no mark, bar, circumflex, ring above) for words and phrases; unmarked 1-200 are letters and syllables with three tables, chosen by the signs 125, 154 and 25.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 632,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "The words run alphabetically through the four series; names, months and numerals stand together high in the ring series. Not the 1765 code book of the same legation (DECODE R1038, ../deswart1782): 206 shared numbers, no shared value."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Both texts stand in clear in the secret resolution registers of the States General, Nationaal Archief 1.01.02 inv. 4703 scans 374-376 and inv. 4707 scans 219-220. No printed edition was found in two web searches.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the search of the States General's archive; AI agents found the letters and their clear copies, read the images, made the table and checked it. No person has checked the numbers against the images.",
+  "tools": [
+   "decode.py",
+   "count.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: the 1163 groups of both letters transcribed, then all transcribed again by a reader who had not seen the first transcription, with no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the 1748 letter set against its clear copy (inv. 4703): 550 numbers and the three switch signs in key_1748.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the 1748 table, hashed locally beforehand, applied to the 1750 letter: 141 of 234 groups have a value, 140 agree with the clear copy (inv. 4707), 1 does not. 200 shuffled tables gave at most 21. No outside time stamp. A second agent judged every group again, with the same result.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: values of the 1750 letter and its clear copy (key_1750.tsv): 102 agree with the 1748 table, 82 are new. Used only on the 1748 letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: two web searches found no printed edition; the inventory of the legation in Russia (1.02.13) identifies the envoy as Marcellus de Swart and lists three unscanned volumes of ciphers of 1750-1751 (inv. 66).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The table was made from the 1748 letter and its clear copy in another register of the same archive. Both letters are known in full from such clear copies; the code alone does not read either.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.311,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 196 of 631 cipher words, each letter counted only with the table from the other (119 of 474 in 1748, 77 of 157 in 1750). The whole text is known from the clear copies.",
+  "codes_open": {
+   "open": 529,
+   "total": 632,
+   "tokens_open": 785
+  },
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "Table from the 1748 letter, unchanged, on the 1750 letter: 140 of 141 groups with a value agree with the clear copy (77 of 157 words; best of 500 shuffled tables 11). Freeze local only.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the clerks of the States General: both texts in clear in the secret registers, inv. 4703 and 4707",
+    "date": "1748-1750"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-24",
+    "note": "Andrew Beling, with AI agents: both letters and their clear copies located"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-24",
+    "note": "Andrew Beling, with AI agents: cipher and clear copies transcribed"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-24",
+    "note": "Andrew Beling, with AI agents: the table rebuilt from the clear copies (key_1748.tsv, key_1750.tsv)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "435 words (355 of 1748, 80 of 1750) with a number whose value is known only from the letter itself",
+    "blocker": "needs-physical-access",
+    "detail": "The clear copy gives the word but cannot confirm the value. Three volumes of ciphers of 1750-1751 in De Swart's papers (Nationaal Archief 1.02.13 inv. 66) are not scanned; whether they hold this code is not known."
+   },
+   {
+    "item": "the copies De Swart received (annexes to his journals of 1748 and 1750, 1.02.13 inv. 23 and 25)",
+    "blocker": "needs-physical-access",
+    "detail": "Not scanned."
+   },
+   {
+    "item": "what the clerk meant at 17 (table B), 9 and 41 (table C), 915o and 23 (table A)",
+    "blocker": "too-short",
+    "detail": "One or two places each; probable slips are explained in NOTES.md."
+   },
+   {
+    "item": "single dots over 998 and 781 in the 1750 letter",
+    "blocker": "too-short",
+    "detail": "One place each; both values fit without a mark."
+   }
+  ],
+  "key_file": [
+   "key_1748.tsv",
+   "key_1750.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "deswart-1748",
+    "label": "States General to Marcellus de Swart, 24 May 1748",
+    "transcription": "1748_transcription.txt",
+    "decryption": "1748_decryption.txt",
+    "reading": "1748_reading.md",
+    "contemporary": "1748_clear_copy.txt",
+    "translation": "1748_translation.md",
+    "language": "nl",
+    "state": "decoded, not read",
+    "read_share": 0.251,
+    "cipher_words": 474,
+    "holes": 355,
+    "cipher_markup": "⟦⟧",
+    "summary": "De Swart is to give the Empress Elizabeth the preliminary articles of peace and the act of armistice, explain why the Republic signed, and ask her to press the court of Vienna to accede.",
+    "note": "Already known in clear (inv. 4703), and the source of key_1748.tsv. The share counts only words that the 1750 letter's values give; the bracketed words are from the clear copy."
+   },
+   {
+    "doc": "deswart-1750",
+    "label": "States General to Marcellus de Swart, 6 July 1750",
+    "transcription": "1750_transcription.txt",
+    "decryption": "1750_decryption.txt",
+    "reading": "1750_reading.md",
+    "contemporary": "1750_clear_copy.txt",
+    "translation": "1750_translation.md",
+    "language": "nl",
+    "state": "decoded, not read",
+    "read_share": 0.49,
+    "cipher_words": 157,
+    "holes": 80,
+    "cipher_markup": "⟦⟧",
+    "summary": "De Swart is to work with the ministers of Vienna and Great Britain for the release of the Duke of Courland, held by Russia, as the senators and ministers of Poland had asked.",
+    "note": "Already known in clear (inv. 4707). The share counts only words that the 1748 table gives; the bracketed words are from the clear copy."
+   }
+  ],
+  "notes": "No images are included; the scans are open on the site of the Nationaal Archief."
+ }
+}

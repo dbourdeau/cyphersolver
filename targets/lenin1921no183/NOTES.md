@@ -1,6 +1,6 @@
 # lenin1921no183: Vladimir Lenin (via Georgy Chicherin) to Viktor Kopp and Yuri Lutovinov, Moscow to Berlin, 7 May 1921: SWET Radiogram Nr 183 ordering a visa for Grigory Shklovsky, rebuking Lutovinov for opposing a Politburo resolution, and instructing Kopp secretly to deliver Lenin's letter to Paul Levi and Clara Zetkin via Thomas (CAW-WBH I.301.8.660/4 pp. 104-105, catalogue 9094)
 
-Status: read in part (strict cipher-word share `56 / 79 = 70.89%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 20-column SWET Order `058`; `267 / 290 = 92.1%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `56 / 79 = 70.89%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 20-column SWET Order `058`; `267 / 290 = 92.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

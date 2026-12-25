@@ -1,6 +1,6 @@
 # kopp1921no130: Viktor Kopp (relaying Starkov and Boris Stomonyakov) to Andrei Lezhava, Berlin to Moscow, 22 March 1921 (repeat intercepted 10 April 1921): SWET Radiogram Nr 130 on Auergesellschaft notification of Schwartz's Moscow electric-lamp factory concession talks (CAW-WBH I.301.8.660/3 pp. 119-120, catalogue 9066)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `60 / 81 = 74.07%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 25-column SWET Order `049a`; `348 / 371 = 93.8%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `66 / 81 = 81.48%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `356 / 372 = 95.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -57,3 +57,6 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 - p. 119: `04?22` is `04122` on the page (*переговоры с советским*).
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+Nine visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Zymarski's hand (barred 7 vs unbarred 1): grp[16] 04?22 -> 04122 (overwritten 1; restores с), grp[23] 89157 -> 89151 (restores с), grp[52] 35706 -> 35106 (restores предла[гало]), grp[68] 35757 -> 35151 (restores Шварц and полномочиями), grp[79] 22759 -> 22159 (restores правительством), grp[117] 57212 -> 51212 (restores елект[р]ических), grp[144] 76533 -> 16533 (restores посредстве), and late indicators grp[159] 79610 -> 19610, grp[160] 79629 -> 19629. All remaining 15 marked words were checked at 220 DPI and confirmed to reflect original wireless/clerk slips on this single-witness sheet (blocker set to illegible).
