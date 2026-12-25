@@ -1,38 +1,90 @@
-# Porfirio Díaz to Gen. Bernardo Reyes, 1886 · Clave del Sr. Presidente
+# Porfirio Díaz and Gen. Bernardo Reyes, 1886-1909 · Clave del Sr. Presidente
 
 Status: read in part, open avenues
 
-Jacob Houtrouw transcribed the telegrams and tested an earlier reconstruction. This extension covers the nine 1886 messages in his [copy](numerals_v4.tsv), part of catalogue 1460. One sentence reads in full. In [DLI.5.950.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/5/950/1/DLI.5.950.1.0001.jpg), dated 26 October, Díaz tells Reyes that appointments will wait for his word.
+Forty-five telegrams and one letter in one number code, from the archive of General Reyes (CEHM-Carso, Fondos DLI and DLI-1; part of catalogue 1460). 40 of the 46 documents are read and 6 are read in part: 1509 of 1576 (95.7%) cipher words.
 
-> Enterado de su mensaje de ayer, **no se harán los nombramientos** á que se refiere **hasta que usted avise**.
->
-> I received your message of yesterday. The appointments you refer to will not be made until you let me know.
+- 1886, nine telegrams: 203 of 213 (95.3%)
+- 1889-1909, the 25 telegrams first copied and read by Feng-Yi (Hamilton) Wang: 952 of 993 (95.9%)
+- 1889-1897, twelve further documents: 354 of 370 (95.7%)
 
-The bold words were in cipher. Neither the offices nor the appointees are named. On [8 October](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/5/907/1/DLI.5.907.1.0002.jpg), Díaz discusses a company for Treviño's hacienda. The closing of 907 is particularly clear, with one noun missing.
+The work has three stages. Craig Vander Galien rebuilt a table of 673 entries in December 2026 on Jacob Houtrouw's copies. Feng-Yi (Hamilton) Wang used it on 25 later telegrams. Jacob Houtrouw, with Claude, then made second copies, found 216 further values in telegrams that a clerk of the time had translated, and read the rest (issues #3752, #3852, #3853, #3854, #3856). The sections "How to check the two readings", "Table and test" and "Transcription doubts" below describe the first stage.
 
-> **La […]** puede ser del **batallón de Valle y en** ningún caso **que pase de** sesenta **hombres**.
->
-> The […] may come from Valle’s battalion and in no case should it exceed sixty men.
+## The second pass, 25 December 2026
 
-## Texts and extent
+| Document | Date | Files | Cipher words read | State |
+|---|---|---|---:|---|
+| DLI.4.771.1 | 17 Jul 1886 | [copy](second_pass_2026-12-25/transcriptions/DLI.4.771.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.4.771.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.4.771.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.4.771.1.en.txt) | 38/40 | read |
+| DLI.5.907.1 | 8 Oct 1886 | [copy](second_pass_2026-12-25/transcriptions/DLI.5.907.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.5.907.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.5.907.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.5.907.1.en.txt) | 51/52 | read |
+| DLI.5.909.1 | 8 Oct 1886 | [copy](second_pass_2026-12-25/transcriptions/DLI.5.909.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.5.909.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.5.909.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.5.909.1.en.txt) | 13/14 | read (short-text floor) |
+| DLI.5.910.1 | 9 Oct 1886 | [copy](second_pass_2026-12-25/transcriptions/DLI.5.910.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.5.910.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.5.910.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.5.910.1.en.txt) | 6/7 | read (short-text floor) |
+| DLI.5.920.1 | 13 Oct 1886 | [copy](second_pass_2026-12-25/transcriptions/DLI.5.920.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.5.920.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.5.920.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.5.920.1.en.txt) | 13/13 | read |
+| DLI.5.921.1 | 13 Oct 1886 | [copy](second_pass_2026-12-25/transcriptions/DLI.5.921.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.5.921.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.5.921.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.5.921.1.en.txt) | 13/13 | read |
+| DLI.5.924.1 | 14 Oct 1886 | [copy](second_pass_2026-12-25/transcriptions/DLI.5.924.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.5.924.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.5.924.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.5.924.1.en.txt) | 31/33 | read (short-text floor) |
+| DLI.5.933.1 | 18 Oct 1886 | [copy](second_pass_2026-12-25/transcriptions/DLI.5.933.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.5.933.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.5.933.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.5.933.1.en.txt) | 29/32 | read in part |
+| DLI.5.950.1 | 26 Oct 1886 | [copy](DLI.5.950.1_transcription.txt) · [decode](texts/DLI.5.950.1.decryption.txt) · [ES](texts/DLI.5.950.1.es.txt) · [EN](texts/DLI.5.950.1.en.txt) | 9/9 | read |
+| DLI.10.1881.1 | 7 Jun 1889 | [copy](second_pass_2026-12-25/transcriptions/DLI.10.1881.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.10.1881.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.10.1881.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.10.1881.1.en.txt) | 2/2 | read |
+| DLI.10.1904.1 | 22 Jun 1889 | [copy](second_pass_2026-12-25/transcriptions/DLI.10.1904.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.10.1904.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.10.1904.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.10.1904.1.en.txt) | 52/54 | read |
+| DLI.10.1945.1 | 28 Aug 1889 | [copy](second_pass_2026-12-25/transcriptions/DLI.10.1945.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.10.1945.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.10.1945.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.10.1945.1.en.txt) | 42/42 | read |
+| DLI.11.2057.1 | 12 Dec 1889 | [copy](second_pass_2026-12-25/transcriptions/DLI.11.2057.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.11.2057.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.11.2057.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.11.2057.1.en.txt) | 3/3 | read |
+| DLI.12.2279.1 | 10 Jun 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.12.2279.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.12.2279.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.12.2279.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.12.2279.1.en.txt) | 83/83 | read |
+| DLI.12.2349.1 | 30 Jun 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.12.2349.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.12.2349.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.12.2349.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.12.2349.1.en.txt) | 22/22 | read |
+| DLI.12.2355.1 | 2 Jul 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.12.2355.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.12.2355.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.12.2355.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.12.2355.1.en.txt) | 30/32 | read (short-text floor) |
+| DLI.12.2364.1 | 4 Jul 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.12.2364.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.12.2364.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.12.2364.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.12.2364.1.en.txt) | 125/135 | read in part |
+| DLI.12.2380.1 | 8 Jul 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.12.2380.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.12.2380.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.12.2380.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.12.2380.1.en.txt) | 4/4 | read |
+| DLI.12.2399.1 | 14 Jul 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.12.2399.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.12.2399.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.12.2399.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.12.2399.1.en.txt) | 7/7 | read |
+| DLI.13.2446.1 | 31 Jul 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.13.2446.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.13.2446.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.13.2446.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.13.2446.1.en.txt) | 25/27 | read (short-text floor) |
+| DLI.13.2466.1 | 18 Aug 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.13.2466.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.13.2466.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.13.2466.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.13.2466.1.en.txt) | 5/5 | read |
+| DLI.14.2648.1 | 14 Mar 1891 | [copy](second_pass_2026-12-25/transcriptions/DLI.14.2648.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.14.2648.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.14.2648.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.14.2648.1.en.txt) | 89/93 | read |
+| DLI.15.2807.1 | 24 Oct 1891 | [copy](second_pass_2026-12-25/transcriptions/DLI.15.2807.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.15.2807.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.15.2807.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.15.2807.1.en.txt) | 2/2 | read |
+| DLI.15.2821.1 | 31 Oct 1891 | [copy](second_pass_2026-12-25/transcriptions/DLI.15.2821.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.15.2821.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.15.2821.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.15.2821.1.en.txt) | 5/5 | read |
+| DLI.19.3627.1 | 25 Aug 1893 | [copy](second_pass_2026-12-25/transcriptions/DLI.19.3627.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.19.3627.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.19.3627.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.19.3627.1.en.txt) | 199/212 | read in part |
+| DLI.24.4649.1 | 11 Nov 1895 | [copy](second_pass_2026-12-25/transcriptions/DLI.24.4649.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.24.4649.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.24.4649.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.24.4649.1.en.txt) | 37/42 | read in part |
+| DLI.26.5126.1 | 19 Aug 1897 | [copy](second_pass_2026-12-25/transcriptions/DLI.26.5126.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.26.5126.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.26.5126.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.26.5126.1.en.txt) | 8/9 | read (short-text floor) |
+| DLI.27.5326.1 | 4 Jul 1898 | [copy](second_pass_2026-12-25/transcriptions/DLI.27.5326.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.27.5326.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.27.5326.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.27.5326.1.en.txt) | 38/39 | read |
+| DLI.28.5445.1 | late Dec 1898 | [copy](second_pass_2026-12-25/transcriptions/DLI.28.5445.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.28.5445.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.28.5445.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.28.5445.1.en.txt) | 18/18 | read |
+| DLI.29.5621.1 | 2 Oct 1899 | [copy](second_pass_2026-12-25/transcriptions/DLI.29.5621.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.29.5621.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.29.5621.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.29.5621.1.en.txt) | 14/14 | read |
+| DLI.35.6948.1 | 22 Aug 1904 | [copy](second_pass_2026-12-25/transcriptions/DLI.35.6948.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.35.6948.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.35.6948.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.35.6948.1.en.txt) | 12/12 | read |
+| DLI.35.6966.1 | 26 Sep 1904 | [copy](second_pass_2026-12-25/transcriptions/DLI.35.6966.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.35.6966.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.35.6966.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.35.6966.1.en.txt) | 34/35 | read |
+| DLI.39.7706.1 | 27 Jul 1909 | [copy](second_pass_2026-12-25/transcriptions/DLI.39.7706.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.39.7706.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.39.7706.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.39.7706.1.en.txt) | 53/53 | read |
+| DLI.39.7720.1 | 31 Jul 1909 | [copy](second_pass_2026-12-25/transcriptions/DLI.39.7720.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.39.7720.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.39.7720.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.39.7720.1.en.txt) | 43/43 | read |
+| DLI.12.2373.1 | 7 Jul 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.12.2373.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.12.2373.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.12.2373.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.12.2373.1.en.txt) | 82/85 | read |
+| DLI.13.2424.1 | 21 Jul 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.13.2424.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.13.2424.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.13.2424.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.13.2424.1.en.txt) | 1/1 | read |
+| DLI.13.2426.1 | 22 Jul 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.13.2426.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.13.2426.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.13.2426.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.13.2426.1.en.txt) | 6/6 | read |
+| DLI.13.2462.1 | 13 Aug 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.13.2462.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.13.2462.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.13.2462.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.13.2462.1.en.txt) | 9/9 | read |
+| DLI.13.2481.1 | 22 Aug 1890 | [copy](second_pass_2026-12-25/transcriptions/DLI.13.2481.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.13.2481.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.13.2481.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.13.2481.1.en.txt) | 3/3 | read |
+| DLI.10.1903.1 | 22 Jun 1889 | [copy](second_pass_2026-12-25/transcriptions/DLI.10.1903.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.10.1903.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.10.1903.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.10.1903.1.en.txt) | 24/24 | read |
+| DLI.19.3604.1 | 18 Aug 1893 | [copy](second_pass_2026-12-25/transcriptions/DLI.19.3604.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.19.3604.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.19.3604.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.19.3604.1.en.txt) | 83/89 | read in part |
+| DLI.25.4806.1 | 27 Mar 1896 | [copy](second_pass_2026-12-25/transcriptions/DLI.25.4806.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.25.4806.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.25.4806.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.25.4806.1.en.txt) | 18/20 | read (short-text floor) |
+| DLI.25.4861.1 | 11 Jun 1896 | [copy](second_pass_2026-12-25/transcriptions/DLI.25.4861.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.25.4861.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.25.4861.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.25.4861.1.en.txt) | 51/52 | read |
+| DLI.25.4924.1 | 8 Sep 1896 | [copy](second_pass_2026-12-25/transcriptions/DLI.25.4924.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.25.4924.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.25.4924.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.25.4924.1.en.txt) | 15/15 | read |
+| DLI.26.5128.1 | 19 Aug 1897 | [copy](second_pass_2026-12-25/transcriptions/DLI.26.5128.1.txt) · [decode](second_pass_2026-12-25/texts/DLI.26.5128.1.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI.26.5128.1.es.txt) · [EN](second_pass_2026-12-25/texts/DLI.26.5128.1.en.txt) | 43/46 | read in part |
+| DLI-1.2.1148 | 18 Sep 1891 | [copy](second_pass_2026-12-25/transcriptions/DLI-1.2.1148.txt) · [decode](second_pass_2026-12-25/texts/DLI-1.2.1148.decryption.txt) · [ES](second_pass_2026-12-25/texts/DLI-1.2.1148.es.txt) · [EN](second_pass_2026-12-25/texts/DLI-1.2.1148.en.txt) | 19/20 | read |
 
-The links give the original copy, literal decryption, Spanish and English. The Spanish marks cipher with ⟦ ⟧. Each […] represents one unread word. Clear text stays in place. Accents, capitals, line joins and punctuation are editorial. The table follows the archive dates in [sources.tsv](sources.tsv). The 1885 message [DLI.2.397.1](DLI.2.397.1_transcription.txt) belongs to Houtrouw's pilot. The 1886 table is not applied to it. Its transcription is preserved outside the 1886 readings and counts.
+[count.py](second_pass_2026-12-25/count.py) applies the table to every copy, checks each word of [words.tsv](second_pass_2026-12-25/words.tsv) and writes [counts.tsv](second_pass_2026-12-25/counts.tsv). A word counts when each of its numbers is in [KEY_FROZEN.tsv](KEY_FROZEN.tsv) or has a clerk's text beside it in another telegram ([values.tsv](second_pass_2026-12-25/values.tsv), state `clerk`). Endings follow the verb and plural marks ([forms.tsv](second_pass_2026-12-25/forms.tsv)). The code marks no gender.
 
-| DLI | 1886 | Texts | Secure words | Holes | Proposed state |
-|---|---|---|---:|---:|---|
-| DLI.4.771.1 | 17 Jul | [copy](DLI.4.771.1_transcription.txt) · [decode](texts/DLI.4.771.1.decryption.txt) · [ES](texts/DLI.4.771.1.es.txt) · [EN](texts/DLI.4.771.1.en.txt) | 29/40 | 11 | decoded, not read |
-| DLI.5.907.1 | 8 Oct | [copy](DLI.5.907.1_transcription.txt) · [decode](texts/DLI.5.907.1.decryption.txt) · [ES](texts/DLI.5.907.1.es.txt) · [EN](texts/DLI.5.907.1.en.txt) | 43/52 | 9 | read in part |
-| DLI.5.909.1 | 8 Oct | [copy](DLI.5.909.1_transcription.txt) · [decode](texts/DLI.5.909.1.decryption.txt) · [ES](texts/DLI.5.909.1.es.txt) · [EN](texts/DLI.5.909.1.en.txt) | 12/14 | 2 | decoded, not read |
-| DLI.5.910.1 | 9 Oct | [copy](DLI.5.910.1_transcription.txt) · [decode](texts/DLI.5.910.1.decryption.txt) · [ES](texts/DLI.5.910.1.es.txt) · [EN](texts/DLI.5.910.1.en.txt) | 3/6 | 3 | decoded, not read |
-| DLI.5.920.1 | 13 Oct | [copy](DLI.5.920.1_transcription.txt) · [decode](texts/DLI.5.920.1.decryption.txt) · [ES](texts/DLI.5.920.1.es.txt) · [EN](texts/DLI.5.920.1.en.txt) | 7/13 | 6 | decoded, not read |
-| DLI.5.921.1 | 13 Oct | [copy](DLI.5.921.1_transcription.txt) · [decode](texts/DLI.5.921.1.decryption.txt) · [ES](texts/DLI.5.921.1.es.txt) · [EN](texts/DLI.5.921.1.en.txt) | 9/13 | 4 | decoded, not read |
-| DLI.5.924.1 | 14 Oct | [copy](DLI.5.924.1_transcription.txt) · [decode](texts/DLI.5.924.1.decryption.txt) · [ES](texts/DLI.5.924.1.es.txt) · [EN](texts/DLI.5.924.1.en.txt) | 23/33 | 10 | decoded, not read |
-| DLI.5.933.1 | Oct | [copy](DLI.5.933.1_transcription.txt) · [decode](texts/DLI.5.933.1.decryption.txt) · [ES](texts/DLI.5.933.1.es.txt) · [EN](texts/DLI.5.933.1.en.txt) | 21/32 | 11 | decoded, not read |
-| DLI.5.950.1 | 26 Oct | [copy](DLI.5.950.1_transcription.txt) · [decode](texts/DLI.5.950.1.decryption.txt) · [ES](texts/DLI.5.950.1.es.txt) · [EN](texts/DLI.5.950.1.en.txt) | 9/9 | 0 | read |
+**Where this count differs from the issues.** The issues count 207 of 213, 961 of 996, 101 of 104, 235 of 246 and 19 of 20. Eleven words are holes here and not there. Seven rest on a clear paper of Reyes and not on a clerk's text beside the number: *Zacatecas* (909), *Durango*, *García de la Cadena* and *Laguna* (933), *indignados* (12.2355.1), *supresión* and *regir* (24.4649.1). Four need an ending that the sheet does not mark: *datos* (10.1904.1), *deseo* and *ayudar* (19.3627.1), *manos* (19.3604.1). Three words of the issue's total are not found in the coded parts of its own readings (10.1945.1, 19.3627.1, 29.5621.1).
 
-The two proposed readings give **52/61 cipher words**. The seven fragmentary decodes are excluded from that extent. Across **all nine**, **156/212** words are secure. These are different denominators. On 909 two holes in 14 words fall within the short-text allowance, but the main verb and destination are missing. A reader cannot recover the instruction.
+**Corrections to the frozen table.** 6307 *Coahuila* is 6301, and 1859 *desde* is 1853 (contributor, with two parallels each). Neither old number occurs in these documents. KEY_FROZEN.tsv is left as sealed; count.py skips the two.
 
-[Word decisions](open_words.tsv) assign every group in order, join syllables, attach verb indices and plural marks, and count only the cipher part of mixed words, including *lo* in *poniéndolo* on 909. Guesses, repairs and unresolved readings always count as holes. The count uses the minimum visible length of damaged runs. On 771 the run ending in *arios* and on 910 the run *ceadierdo* each count as one gap of **extent unknown**. Counting the latter as two would give 156/213. [Counts](open_counts.tsv) include the more restrictive result of dropping even resolved flagged digits, 122/212.
+**Checks in the review (AI agent).** Ten sheets were compared with the scan: 910, 924, 933, 12.2364.1 pp. 3-4, 12.2373.1 p. 2, 13.2462.1, 19.3604.1 p. 2, 25.4861.1 p. 2 and DLI-1.2.1148 p. 3 (a pale press copy). The numbers are the same. In 924 the last figure of 4093 is written over. 29 of the new values were looked up at the clerks' texts of 10.1858.1, 12.2280.1, 15.2826.1 and 37.7352.1. All are right. The clerk's text of 12.2280.1 gives the reading of 12.2279.1, except *guardará* for *guardaremos*. The typed copy of 39.7717.1 gives 39.7720.1 word for word. No person has compared the copies with the scans.
+
+**The sealed list.** Before the translated telegrams were opened, the contributor sealed 147 values with a time stamp. By the contributor's count 129 were met: 122 right, 6 wrong and 1 right only through a slip. The sealed files are not in this folder and were not seen in the review.
+
+**In 12.2279.1** two numbers are garbled, 4056 and 466. The same telegram was sent again that day (12.2280.1) with 6056 *usted* and 4666 *progreso*, and the count uses those.
+
+## What the further documents say
+
+- 13.2462.1, 13 August 1890: "The opinion you expressed in your message of yesterday seems right to me." The day before, Reyes had proposed in his message to make an example (*escarmiento*) of the prisoner Martiniano Martínez ([DLI-1.2.1018](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/2/1018/DLI-1.2.1018.0001.jpg), seen in the review). That Díaz's "opinion" is this proposal rests on the date. On 20 August Reyes reported that Martínez had died (contributor).
+- 19.3604.1, 18 August 1893: Díaz on General Naranjo and the revolt in Coahuila. The last sheets are not online.
+- DLI-1.2.1148, 18 September 1891: Reyes tells Díaz that he has offered two thousand pesos for Catarino Garza.
+- 12.2364.1, 4 July 1890, now has its fourth sheet.
+
+The archive's card gives the gist of 19.3604.1, 25.4806.1, 25.4861.1, 25.4924.1 and 26.5128.1 (contributor), so a clear text may exist that was not filmed. The telegram of 7 March 1888 (DLI.7.1387.1) uses the same book with every number 651 higher. It has its own folder, [diaz1888](../diaz1888/NOTES.md).
+
+## The state of 14 December 2026
+
+The first stage counted 156 of 212 words in the nine telegrams of 1886. Its files (`texts/`, `open_words.tsv`, `open_counts.tsv`, `replay.py`) are kept as they were.
 
 ## How to check the two readings
 
@@ -51,6 +103,8 @@ Treat the entries as reconstructions from known plaintext (C), subject to the do
 The [internal test](test/README.md) gave **197/214** literal placements on seven eligible telegrams, **227/251** including 1202. A pencil *lo* above 296 on 1202 and a pre-seal fetch of nearby 1200 disqualify 1202 from the blind score. No public freeze was made. There is **no Cyphersolver holdout certification**. None of the nine open messages was a blind test. The separate Spanish language-model validator returned **underdetermined** on the full 340 positions. It scores lexical values before inflection, with grammatical operators emitting no separate letters. A refit on shuffled data beat the real score.
 
 ## Transcription doubts
+
+The list is of 14 December 2026. The second copy settles the figures marked "open" here; issue #3752 gives the reason for each. The review saw the same on 910, 924 and 933: this telegraphist writes an open 3 that looks like a 9 without its loop.
 
 The 14 December 2026 review compared the scans with the mechanical output and Houtrouw's readings, retaining every primary digit. The numbers below identify legajo, page and running line in the copy. “Open” withholds the word. The November record and the reader disagreements remain in [the original notes](pilot/NOTES.txt) and [open_groups.tsv](open_groups.tsv). On [771 page 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/4/771/1/DLI.4.771.1.0002.jpg), a clear *de* after 5707 is visible. The Spanish restores it between *al tanto* and *todo*. It is outside the cipher count. On 920 the original *vez* stands in clear. The English tentatively takes it as *ves*.
 
@@ -126,35 +180,33 @@ The 14 December 2026 review compared the scans with the mechanical output and Ho
 
 ## Remaining gaps
 
-- DLI.4.771.1 — 5254 165 265 368, 6314, 699 6cs, 7614, 4493 gsgs, 3220 gsgs, 1439, 2012 42cs, 4743 gsgs, 2290 gsgs - blocker: open-codes. The report lacks a place, a number and several terms in the final instructions. The extent of the damaged run ending in arios is unknown.
-- DLI.4.771.1 — 2843 - blocker: illegible. A blot obscures the last digit of the apparent rank.
-- DLI.5.907.1 — 2346, 4580 gsgs, 478 41cs, 3203, 1307, 2804, 3470, 2059 gsgs, 2804 - blocker: open-codes. The request, the description of the company and the qualifications of the officers still have gaps. Both occurrences of 2804 stay open under this key.
-- DLI.5.909.1 — 3933 43cs, 6355 - blocker: open-codes. The action and destination are missing. No corresponding value is established by the Redo table.
-- DLI.5.910.1 — 4471 43cs 5370, 185 150 196 217 197, 1391 - blocker: illegible. The index and final number are disputed. The middle run gives ceadierdo, of unknown extent. No parallel establishes a correction.
-- DLI.5.920.1 — 5926 gsgs, 4016 gsgs, 4084 43cs, 2190 gsgs, 4760, 2076 - blocker: open-codes. Neither the plural marks nor the verb index identify the missing terms of the condition and instruction.
-- DLI.5.921.1 — 193 153 166, 4198, 60 - blocker: open-codes. The middle syllable of d…as is absent from the key. The term before the reference to pay and the strokes before 60 remain unresolved.
-- DLI.5.921.1 — 5054 gsgs - blocker: no-key-material. The table marks the plural of relativo. The feminine ending of relativas would be supplied.
-- DLI.5.924.1 — 6326, 4098 3cs, 1286 gsgs, 3464, 4702, 5661 27cs, 1155 - blocker: open-codes. The destination, verbs and several complements remain unidentified. An alternative 195 for 1155 cannot be confirmed.
-- DLI.5.924.1 — 362 294 417, 4456 49cs, 301 235 194 - blocker: illegible. Crossing strokes and a strikeout leave relevo, the verb index and llegada doubtful.
-- DLI.5.933.1 — 6306, 1669 3cs, 7307, 3449, 2280, 1940 85cs gsgs, 450, 5652 1cs, 219 - blocker: open-codes. The governor’s designation, the destination and parts of the instruction are missing. Alternative readings for 1669 and 219 remain doubtful.
-- DLI.5.933.1 — 295 442 292 196, 4471 49cs - blocker: illegible. The name read tentatively as Lizaldi and the proposed verb pondría depend on disputed digits.
+- Numbers with no clear text found yet: 699, 7614, 2059, 4093 (1886); 5600, 3182, 1251, 1498, 2879, 2123, 4654, 1651, 4610, 1242, 2174, 1971 (1889-1909); 5953, 4113, 5725, 1434, 1399, 5527, 2271, 4125 (further documents) - blocker: workable. The expected word is in braces in each reading. Other telegrams of the archive with a clerk’s text may have the number.
+- Seven values known only from clear papers of Reyes: 6306 Durango, 6355 Zacatecas, 7307 García de la Cadena, 3449 Laguna, 5656 supresión, 5019 regir, 3172 indignar - blocker: workable. They fit, but no clerk’s text beside the number is known.
+- Garbled numbers: 185 (910), 4702 (924), eight in 12.2364.1, 3953 (13.2446.1), 411 (14.2648.1), six in 19.3627.1, two in 24.4649.1, 214 (12.2373.1), 2013, 5489 and 437 (19.3604.1), 4026 (25.4806.1), 360 (26.5128.1) - blocker: open-codes. Most are one figure away from a number that fits. The sheet has them as copied.
+- Damaged numbers in 14.2648.1, 27.5326.1 and 19.3627.1 - blocker: illegible. A hole in the paper, a very faint form and faint pencil.
+- datos (10.1904.1), deseo and ayudar (19.3627.1), manos (19.3604.1) - blocker: no-key-material. The number gives dato, desear, ayuda and mano; the mark for the ending is not on the sheet.
 
 ## Escalation
 
-- [x] siblings — Compared other CEHM-Carso telegrams from 1886 and 1887, including separately filed drafts and second parts. Checked 948, 949, 951 and 952 for a parallel of 950.
-- [x] clear-pages — Compared contemporary translations, replies below signatures and draft 942. No complete parallel for the two readings emerged. The first image for 950.2 returned HTTP 404.
-- [x] known-keys — Houtrouw's private table is unavailable. The Revueltas two-digit key cannot take these groups. The Díaz–Redo example uses a different value for *que*. No matching full period key was located.
-- [x] print — Checked Ríos Vázquez, the 2008 examples and phrase searches. [Prior art](PRIOR_ART.md) records the unexamined works and collections.
-- [x] key-rebuild — Extended the initial reconstruction from the translated siblings. Left the earlier, retrospectively aligned test out of the evidence for prediction.
-- [x] retry — Applied the new table across every body. The alternative 195 on 924 and 1663 and 213 on 933 would yield values but do not settle the digits. On 910, 185 150 196 217 197 gives *ceadierdo*. The parallel on 931 starts with 211, *el acuerdo*. It cannot justify replacing the first group by 195 to supply *de acuerdo*.
+- [x] siblings: the contributor searched about 1,170 coded telegrams of the same archive that carry a clear text
+- [x] clear-pages: clerks' texts on the forms and under neighbouring numbers, and Reyes's letter books (DLI-1)
+- [x] known-keys: the frozen table, and the 61 values of the extension (55 borne out, 4 wrong, 2 not met; contributor)
+- [x] print: Ríos Vázquez 2023 and 2024, Gill 1954, Falcón 1988 (contributor); see [Prior art](PRIOR_ART.md)
+- [x] key-rebuild: 216 values added
+- [ ] retry: when a clear text for one of the open numbers turns up
 
 ## Open avenues
 
-Check a separate copy of 907 for the noun represented twice by 2804. The newly opened clerk texts suggest *fuerza* there and *negocios* for 4016 on 920. Both stay unscored in these readings. A revised table needs fresh test sheets. Seek another impression or copy of the disputed groups on 910, 924 and 933, and recheck the disputed citation on 890. The unresolved issues in 909 require both the action and the destination.
+- Look for the open numbers in telegrams of the archive that have a clerk's text and were not opened yet.
+- Look for the lost sheets of 19.3604.1 and for clear texts of the five telegrams whose card gives the gist.
+- Have a person compare the copies with the scans, first the faint pencil of 19.3627.1.
+- The rest of catalogue 1460 (Escudero 1891-92, 1897-99 and others) is not in this folder.
 
-## Later telegrams, 1889–1909 (PR #2588)
+## Later telegrams: the first stage (PR #2588)
 
-Feng-Yi (Hamilton) Wang (agp1p7), with an AI coding agent, applied this table to 25 more of the untranslated telegrams of catalogue 1460 (June 1889 to July 1909) in [agp1p7_extension_1889_1909/](agp1p7_extension_1889_1909/README.md) ([PR #2588](https://github.com/dbourdeau/cyphersolver/pull/2588), merged 17 Dec 2026). He transcribed them from the CEHM viewer, decoded them with `KEY_FROZEN.tsv` unchanged, proposed 61 new values in [`new_keys.tsv`](agp1p7_extension_1889_1909/new_keys.tsv) from context and alphabetical bounds, and wrote Spanish readings and English translations with a state line per telegram ([readings_es_en.md](agp1p7_extension_1889_1909/readings_es_en.md)). His script reproduces his group coverage: 1,234 of 1,495 groups with the frozen table, 1,321 with the proposed values, no order violation. The maintainers re-ran it and matched all 25 coverage lines. None of the 61 values has been checked against a contemporary clear text.
+This section gives the state of 17 December 2026. The 25 telegrams are now counted from the second pass above.
+
+Feng-Yi (Hamilton) Wang (agp1p7), with an AI coding agent, applied this table to 25 more of the untranslated telegrams of catalogue 1460 (June 1889 to July 1909) in [agp1p7_extension_1889_1909/](agp1p7_extension_1889_1909/README.md) ([PR #2588](https://github.com/dbourdeau/cyphersolver/pull/2588), merged 17 Dec 2026). They transcribed them from the CEHM viewer, decoded them with `KEY_FROZEN.tsv` unchanged, proposed 61 new values in [`new_keys.tsv`](agp1p7_extension_1889_1909/new_keys.tsv) from context and alphabetical bounds, and wrote Spanish readings and English translations with a state line per telegram ([readings_es_en.md](agp1p7_extension_1889_1909/readings_es_en.md)). His script reproduces his group coverage: 1,234 of 1,495 groups with the frozen table, 1,321 with the proposed values, no order violation. The maintainers re-ran it and matched all 25 coverage lines. None of the 61 values has been checked against a contemporary clear text.
 
 **Strict word count (maintainers, 17 Dec 2026).** [`strict_count.py`](agp1p7_extension_1889_1909/strict_count.py) aligns each transcription with its Spanish reading and counts the reading's words inside the cipher runs. A word is a hole when the reading marks it or when it rests on a proposed value. The 74 words of the second kind are listed by hand in the script from the starred output of each decryption. Per-telegram figures are in [`strict_count.tsv`](agp1p7_extension_1889_1909/strict_count.tsv).
 
@@ -166,8 +218,10 @@ The words are cut from the readings, not from a word ledger, so a run whose read
 
 ## Credit and records
 
+**Second pass.** Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6 and Claude Fable 5.2, issues #3752, #3852, #3853, #3854 and #3856, CC BY 4.0. The values 153 *ad*, 4084 *observar* and 1286 *comentario*, and 54 others used for 1889-1909, were first proposed by Feng-Yi (Hamilton) Wang. `count.py`, the word list and the count are by the maintainers' AI agent. The scans belong to CEHM-Carso and are linked, not copied.
+
 **Prior solution.** Jacob Houtrouw's [pilot](pilot/NOTES.txt) and [follow-up](https://github.com/dbourdeau/cyphersolver/pull/837#issuecomment-7569222882) precede this table. No other solution was found in the sources checked. No priority claim. Houtrouw's [original profile](pilot/profile.json.txt) and notes are preserved byte for byte in `pilot/`. References to numbered sections in his transcriptions and [timestamp receipts](timestamps/) refer to those original notes. The November manifest still describes that version. The full numerical copy, all ten transcription files, scripts and receipts are unchanged.
 
 **AI disclosure.** Jacob Houtrouw directed the original transcription and pilot with Claude models, as detailed in section 6 of his notes. Craig Vander Galien directed the extension. Google Gemini assisted with the key and predictions. OpenAI Codex checked the images, scored the predictions, reviewed the readings and prepared the files. All model reviews were internal. Maintainer review is pending. Feng-Yi (Hamilton) Wang made the 1889–1909 extension with an AI coding agent. The maintainers' agent (Claude Opus 5.5) wrote the strict count and this section.
 
-From the repository root run `python3 targets/diaz1886/replay.py` to check every word, the bilingual gap counts, the literal output, the validator input and the original November manifest. Run `python3 docs/_replay.py diaz1886 --check` for the repository comparison. Its units are the editorial word spans. The 46 spans with no complete key value remain in the strict count. For the prediction test run `python3 targets/diaz1886/test/score.py --null`.
+From the repository root run `python3 targets/diaz1886/replay.py` to check every word, the bilingual gap counts, the literal output, the validator input and the original November manifest. Run `python3 docs/_replay.py diaz1886 --check` for the repository comparison. Both replay the state of 14 December. The units are the editorial word spans. The 46 spans with no complete key value remain in the strict count. For the prediction test run `python3 targets/diaz1886/test/score.py --null`.

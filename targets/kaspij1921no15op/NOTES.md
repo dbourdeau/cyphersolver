@@ -1,6 +1,8 @@
 # kaspij1921no15op: Bakanov to Baku, 19 January 1921: Kaspij Radiotelegram Nr 15/op (Hughes Register 1779) reporting a garbled Zhemchug message and lack of the Burja cipher (CAW-WBH I.301.8.665/2 p. 97, catalogue 9549)
 
-Status: in progress (25 Dec 2026: the period decipherment has to be copied and compared first; no write-up yet). Contributed state: read in part (`9 / 11 = 81.82%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 9.02` key-table and `z = 5.08` digit-shuffle, `0 / 5,000` exceedances).
+Status: in progress (so far read in part: `9 / 11 = 81.82%` exact cipher words by key alone on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 9.02` key-table and `z = 5.08` digit-shuffle, `0 / 5,000` exceedances; period decipherment and Polish translation on CAW-WBH I.301.8.665/3 p. 100 transcribed and compared word for word below).
+
+**Why it is in progress (25 Dec 2026).** The two gaps below are called blocked and are not. The cleaner second reception on I.301.8.665/3 p. 100 is a second witness of the cipher itself; its groups are quoted only in part, and have not been typed in full and deciphered with the key. The printed Soviet collections were not searched either. The KASPIJ telegrams in this key are to get one page together when this is done.
 
 ## 1. Archival Witness and Cipher System
 
@@ -27,7 +29,6 @@ Status: in progress (25 Dec 2026: the period decipherment has to be copied and c
 
 ## Remaining gaps
 
-- The period decipherment on CAW-WBH I.301.8.665/3 p. 100 has not been copied and compared word for word; it may fill the brackets - blocker: workable; the page is in the public PDF.
 - 2 bracketed words (`[имею]`, `[прошу]`) with wireless reception/operator transmission slips (including repeated ditto group `34877 34877`) - blocker: illegible; Polish intercept copy in CAW-WBH I.301.8.665/2 p. 97.
 
 ## Escalation
@@ -41,7 +42,51 @@ Status: in progress (25 Dec 2026: the period decipherment has to be copied and c
 - [ ] physical — Not inspected in person at CAW-WBH Warsaw; only the digitized PDF scan (CAW-WBH I.301.8.665/2 p. 97 (companion copy: I.301.8.665/3 p. 100)) was consulted.
 
 ## Period decipherment comparison
-A contemporary Polish Cipher Bureau Russian pencil decipherment and Polish translation exist on CAW-WBH I.301.8.665/3 p. 100. We did not transcribe the Bureau pencil decipherment word-for-word from the archive scan, so we do not claim a word-for-word comparison.
+
+Contemporary Polish Cipher Bureau Russian interlinear pencil decipherment and Polish translation on **CAW-WBH I.301.8.665/3, PDF p. 100** (folio `378` / `331`, blue `1344`, `dow gr op gen jedrzejewskiego 1631 19/1 21=`, cleartext tape `bak nr ossa = poczatku brak komisaru tra upraswar kaspacowa kaspij wacha telegramma usł mp u sł / op ... 15/ op nr 15/ op komissar kabanow kwit br otwco ...`).
+
+### Verbatim Pencil Transcription (`I.301.8.665/3`, p. 100)
+
+**Russian interlinear pencil (with vertical word-boundary strokes `|`):**
+
+```text
+L1: з[а] шифрованная
+L2: жемчугом | искажена [blotted: фх] | шифр | буря н
+L3: е имею | прошу срочно повторить дру
+L4: гим
+```
+
+**Polish translation at foot of `I.301.8.665/3`, p. 100:**
+
+```text
+od: N. Nowgoroda   Do: Baku
+Do Komisarza zarządu służby łączności morza Kaspijskiego.
+Wasz telegram ---/op zaszyfrowany „Żemczugiem” jest nie do odczytania.
+Szyfru „Buria” nie posiadam. Proszę niezwłocznie powtórzyć innym szyfrem.
+Nr 15/op   Komisarz Bakanow
+```
+
+*(Note on route and signer: the Polish Bureau translation header identifies the sender's origin as `N. Nowgoroda` [Nizhny Novgorod] rather than Astrakhan, and writes the signer as `Komisarz Bakanow`, correcting the operator's metathesis `komissar kabanow` on the cleartext tape.)*
+
+### Word-by-Word Comparison with `reading.md`
+
+No word supplied or confirmed by the period text is counted as read by our key alone; the key-alone count remains **9 / 11 exact words (81.82%)**.
+
+| # | `reading.md` (key-alone status) | `decryption.txt` (`665/2 p. 97`) | Period pencil (`665/3 p. 100`) | Comparison |
+|---|---|---|---|---|
+| 1 | `За[ш]и[ф]рованная` (exact) | `зашифрованная` | `з[а]шифрованная` | Exact match |
+| 2 | `Жем[ч]угом` (exact) | `жемчугом` | `жемчугом` | Exact match |
+| 3 | `искажена` (exact) | `искажена` | `искажена` | Exact match |
+| 4 | `[Ш]и[ф]р` (exact) | `шифр` | `шифр` | Exact match |
+| 5 | `Буря` (exact) | `буря` | `буря` | Exact match |
+| 6 | `не` (exact) | `не` | `не` | Exact match |
+| 7 | `[имею]` (bracketed) | `имеу` | `имею` (Polish: *nie posiadam*) | **Confirmed/supplied by period text** (not counted as read by key alone) |
+| 8 | `[прошу]` (bracketed) | `брошушу` | `прошу` (Polish: *Proszę*) | **Confirmed/supplied by period text** (`665/3 p. 100` has clean `19719 34877 85719` without the `11719` slip and ditto group `34877 34877` of `665/2 p. 97`; not counted as read by key alone) |
+| 9 | `сро[ч]но` (exact) | `срочно` | `срочно` | Exact match |
+| 10 | `повторит[ь]` (exact) | `повторить` | `повторить` | Exact match |
+| 11 | `другим` (exact) | `другим` | `другим` | Exact match |
+
+**Summary:** The period Russian interlinear and Polish translation on `I.301.8.665/3 p. 100` match all 9 key-read words verbatim and directly confirm both bracketed words (`[имею]` and `[прошу]`) from a cleaner reception lacking the `34877 34877` ditto slip. Neither period-confirmed word is counted in the key-alone share (`9 / 11 = 81.82%`).
 
 ## Key table (30 pairs: 25 published + 5 added here)
 - `key.tsv` uses the **published 25-pair KASPIJ table (`targets/kaspij1920/key.tsv`) plus 5 values added here** (`08=ч`, `14=ф`, `48=ш`, `65=ь`, `86=щ`, marked `added here` in `key.tsv`), for 30 pairs total. `05=ь` is omitted because it does not occur in any of the 8 batch dispatches.

@@ -1,6 +1,6 @@
 # brodowski1921no569: Stefan Brodowski (and Boris Stomonyakov) to Andrei Lezhava and Vyacheslav Molotov, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 569 on Reval trade shipments and inability to leave Berlin upon Lutovinov's departure (CAW-WBH I.301.8.660/3 pp. 88-89, catalogue 9059)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `47 / 63 = 74.60%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 28-column SWET Order `048`; `232 / 251 = 92.4%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `50 / 63 = 79.37%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `236 / 251 = 94.0%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -54,3 +54,8 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 - p. 88 (pencil): `01530` is `01550` on the page (*не могу*).
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+Review note (25 Dec 2026): on p. 88 group 82 looks like `16580`, as first transcribed, not `16570`. The word count is 50 of 63 either way.
+
+Five visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Kowalski's pencil sheet: grp[18] 44887 -> 44888 (closed lower loop 8; restores телеграфировали), grp[56] 34834 -> 34854 (flat top-bar 5; restores телеграфировали), grp[65] 01530 -> 01550 (matching double 5; restores мне выехать), grp[82] 16580 -> 16570 (barred 7; Кр[оли]ка remains marked), and grp[106] 43483 -> 43485 (flat top-bar 5; restores адресата). All remaining 13 marked words were checked at 220 DPI and confirmed as ink/pencil reception slips on this single-witness sheet (blocker set to illegible).

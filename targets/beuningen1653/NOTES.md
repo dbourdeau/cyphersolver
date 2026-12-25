@@ -65,6 +65,79 @@ a gloss or a word code); *alliancie* (4) and *ouverture* (55, 57, 58) contain pr
 two AI readers; the contributor first read it as 59 (w)); with the table the literal form is *qv-*. The contributor takes
 it for *qu-* (55/58 = u); the last group is read 32 in the manuscript with 82 possible. Not decided here.
 
+## Letter of 10 May 1653, Stockholm (inv. 2010, view 33): added 25 Dec 2026
+
+A fourth passage, read with `key.tsv` **unchanged**. Contributed by Brice Dudout with Claude agents.
+
+**The letter is in print.** *Brieven ... Johan de Witt ... en de gevolmaghtigden*, deel 5 (1725), p. 141, prints most of the
+passage in clear without marking it as cipher (archive.org `brievengeschreve05witt`, OCR text; the page image was not
+seen). What the print reads at the place:
+
+> welcke sy van hier souden konnen trecken. Want 't geen ick aengaende de saeken van Denemarcken, ende het beswaerlyck
+> ende langhsaem inkomen van de Schattingen op den Ryksdag geconsenteert overgeschreven hebbe, is volkomen seeker.
+
+(OCR errors corrected by eye.) The manuscript has 71 cipher groups here (`transcription.txt`, `decode_output.txt`):
+
+| Groups | Table gives | Reading | 1725 print |
+|---|---|---|---|
+| 26 | waertoe ?il en macht onbreeckt | waertoe {w}il en macht onbreeckt | **absent** |
+| 15 | schaersheijt, gelt | schaersheyt van gelt | **saeken van Denemarcken** |
+| 30 | rijxdagh, geconsenteert, geschreven | the same | Ryksdag, geconsenteert, overgeschreven |
+
+With the print around it: *... souden konnen trecken, waertoe wil en macht onbreeckt. Want 't geen ick aengaende de
+schaersheyt van gelt ende het beswaerlyck ende lancksaem inkomen vande schattinge op de rijxdagh geconsenteert heb
+geschreven, is volkomen seecker.* In English: ... could draw from here, for which both the will and the means are lacking.
+What I have written about the shortage of money and the difficult, slow collection of the taxes granted at the Diet is
+entirely certain.
+
+**Counts.** 10 cipher words: 7 sure (*en, macht, onbreeckt, gelt, rijxdagh, geconsenteert, geschreven*), 3 probable, none unread: 7 of 10 = 70%,
+with the 3 probable words counted as holes. Under the read bar, so this letter counts as decoded, not read. No group of the seven sure words has a proposed value.
+- **Full-size scan (25 Dec 2026, AI review for the maintainers, not a person).** The copies were made from a 2000 px view. On the archive's
+  5000 px image the 4 of the blotted fourth group shows through the blot, so it is 49 (r), and the group first read 33 in *onbreeckt* is 31 (k)
+  with its comma run into the figure. The unchanged table then gives *onbreeckt*; the count was 6 of 10 before.
+- *waertoe*: still not a sure word: its second group is 5 = a, a value the table marks as proposed (from *affaires*, 18 Oct).
+- *wil*: 60 is clear on the scan but not in the table (59 is w); the value is not added to `key.tsv`.
+- *schaersheyt*: uses 4 = a, a value the table marks as proposed. This word is an occurrence outside the passages from
+  which 4 was proposed.
+
+**What checks the table.** The three words of the last row (30 groups) agree with the clear words printed in 1725. The
+contributor's issue does not cite p. 141. No shuffled-key control and no held-out protocol were run.
+
+**Method.** Two AI agents transcribed crops of a 2000 px view without the key, the edition or each other's copy. Both
+found 71 groups. They differed on 13/17 (line 1) and 48/28 (line 4), settled by a third look at an enlargement (17, 48).
+No person checked the image. Images are not committed.
+
+**Prior art checked (25 Dec 2026).** This repository (targets, ledger, issues and pull requests searched for Beuningen,
+Witt and the date): nothing on this letter found. Not consulted: Fruin and Japikse, *Brieven van/aan Johan de Witt*
+(1906-1922); DECODE.
+
+## Two letters of January 1654 (vol. V pp. 291 and 294): added 25 Dec 2026
+
+Found by warrofua, with Anthropic Claude (issue #3756, CC BY 4.0 by the statement in issues #3719 and #3726), in the edition of 1725, which prints the
+numbers bare. Read with `key.tsv` **unchanged**. The numbers were compared with the page images in the review: no difference.
+
+| Letter | Groups | Table gives | Reading |
+|---|---|---|---|
+| Uppsala, 9 January 1654, p. 291 | `7,33,34,28,7,37,52,27,15 {met} 144` | alliantie {met} Polen | the same |
+| Uppsala, 16 January 1654, p. 294 | `5,34,33,28,8,38,12,29,19,36,15,52,144` | alli?ncie met Polen | alli[a]ncie met Polen |
+
+> Ick kan niet naelaeten te seggen, dat ick met bekommernisse ben over 't handelen van **alliantie** met **Polen** in desen tydt, dat Ryck is tegenwoordig
+> soo gesteldt ende gelegen, dat ick niet weet, wat voordeel met het selve is te doen
+
+I cannot but say that I am uneasy about treating of an **alliance** with **Poland** at this time; that kingdom is now in such a state that I do not know what
+advantage there is in it.
+
+> Ick verneem gaerne, dat omtrent de **alli[a]ncie met Polen** langhsaem gegaen wordt
+
+I am glad to hear that they are going slowly about the **alliance with Poland**.
+
+**Counts.** 9 January: 2 of 2 cipher words, every value from a gloss. 16 January: 2 of 3; *alli[a]ncie* has 5 = a, a proposed value, and 8, which is not in the
+table (8 = a would fit beside 6 and 7). *alliantie* of 9 January is an independent support for *alliancie* of 2 December.
+
+**The same table in print.** Issue #3730 quotes a table which R. Fruin printed in 1906 (Brieven van Johan de Witt I, p. 72) for the letters between De Witt and Beverningk.
+It has the same value for every one of the 51 letter numbers of `key.tsv`, the proposed ones included, and gives 1-8 = a and 60 = w (targets/beverningk1653). We have not
+seen Fruin's page. If it is confirmed, the values marked "proposed" here have a source and the counts of all the letters can be raised.
+
 ## Prior art
 
 None found by the contributor in this repository's ledger, leads or the public issues and PRs; other Van Beuningen
@@ -74,7 +147,9 @@ not searched in the review. The letter is in no catalogue entry or lead of this 
 
 ## Remaining gaps
 
+- 10 May 1653: the proposed values 4 (*schaersheyt*) and 5 (*waertoe*), and the value of 60 (*wil*) - blocker: no-key-material; the figures are clear on the full-size scan, only a gloss or a table can confirm the values
 - alliancie and ouverture: the proposed values 4, 55, 57, 58 (and 5, 20, 21 on 18 Oct) - blocker: no-key-material; each is fixed by the word it stands in, only a gloss of these groups in a sibling letter would anchor it
+- 16 January 1654, alli[a]ncie: 5 is a proposed value and 8 is not in the table - blocker: no-key-material; Fruin's table (1906, p. 72), if confirmed, gives both
 - 16 Dec qualijck: the last group 32 or 82 - blocker: illegible; 59/54 settled as 54 (issue #1907)
 - The rest of inv. 2011 and the fourth run of dots on p. 277 of the edition: any further cipher beyond the three lines was not transcribed - blocker: no-key-material; the contributor claims only the passages listed
 

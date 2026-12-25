@@ -676,7 +676,44 @@ earlier readings: `william_lee_1778/groups.tsv`.
   case of we", headword hidden) is read as Us; if it were a run-over line the count would shift by one.
 
 **Open.** No received copy other than this one, and no letter-book copy, was looked for. The other numbered persons in
-William Lee's letters of 1778 (164, 113, 97, 50, 104) are not identified.
+William Lee's letters of 1778 (164, 113, 97, 50, 104) belong to another cipher; see "William Lee's numbers" below.
+
+## Two printed letters of Arthur Lee, 4 October 1777 and 12 September 1778 (18 groups; warrofua, 25 December 2026)
+
+Contributed by warrofua with Anthropic Claude (issue #3930, CC BY 4.0). The same code, printed bare in R. H. Lee, *Life of Arthur Lee*
+(1829), II 117 and 148. The printer set the column letter b as the figure 6 ("3456 xxii" = 345 b 22). Not added to the 166 groups or the
+counts above. File: `life_1829/groups.tsv`.
+
+> 4 October 1777: As to [prize(s)], they continue to be [sold] as usual. Discretion only is required in managing the business, so as not to
+> subject them too much to the complaints of the [English]. ... though not all that is neither [ship(s)] nor [war].
+
+> 12 September 1778: they must soon hold the [balance], if honest men will unite to control and punish the practice of [plunder]g the
+> [public] ... the [plunderers] ... bring our [country] to imbecility and contempt. What I have [written] about [our] [new] [colleague], I
+> know will give you pain, but it is necessary to know [men] ... the [old] [doctor] is concerned in the [plunder].
+
+- **What is new: two words, sold (345b22) and English (145b22).** The typed notes on cipher of roll 1 (attributed to Edmund C. Burnett) already
+  read the whole letter of 1778 and have "prizes?", "ships?" and "war?" for 1777. They have 354 for 345 with "steady? steadfast?", and no word
+  at 145 b XXII. The contributor said this in a correction of the same day.
+- Checked in review (25 Dec 2026): all 18 groups on the page images of 1829; 345b22 = Sold and 145b22 = English counted on the pages of the 1776
+  dictionary; the typed notes in the scanned text of the film. The other look-ups are the contributor's or this folder's.
+- Lee added on 25 November 1777 that he had sent "a book by Capt. Wickes, by which we may communicate our thoughts": the dictionary.
+- "Our new colleague" is probably John Adams, by the date. The code does not say it. The manuscripts were not seen.
+
+## William Lee's numbers for persons and places, 1778-83 (another cipher; warrofua, 25 December 2026)
+
+Contributed by warrofua with Anthropic Claude (issue #3933, CC BY 4.0). William Lee also used plain numbers. W. C. Ford (*Letters of William Lee*,
+1891, II 417 note) solved this list only in part. Files: `william_lee_numbers/key.tsv` and `passages.tsv`. Not in the counts above.
+
+- **The list is roughly alphabetical.** Of Ford's nine values without a question mark (3 America, 28 Congress, 38 ministers, 40 Deane, 54
+  Franklin, 90 Izard, 96 and 97 the Lees, 148 Spain) eight stand in order. By chance that happens about once in 3,200 (counted again in review).
+- **61 = Gérard**, the French minister at Philadelphia: he "leaves America" (June 1779), was "recalled", and got despatches "from Passy" in March
+  1779. Three passages; G stands between Franklin and Izard. Ford had "an agent of Beaumarchais".
+- **94 = Laurens** ("'tis likely 94 will not go to Holland", June 1780): one passage, and L stands between Izard and Lee.
+- Proposed, one passage or only the order: 158 57 Toulon fleet, 111er minister, 38 commissioners, 50-2 English ambassador, 122 Philadelphia,
+  16 Brest, 12 Boston.
+- Open: 11, 18, 47, 51, 59, 100, 113, 127, 155, 192. The contributor withdrew "England" for 51 and calls "Empress" for 47 only possible. For 59
+  ("absolute in Congress") the review notes that France would fit the order and the sense; not proved.
+- The passages were compared with the scanned text of Ford, not with the page images. Manuscripts (Harvard, University of Virginia) not seen.
 
 ## Transcription doubts
 
@@ -742,5 +779,6 @@ open ones re-read on the full-size images (2,700 px); the received copies of let
   readers' folders not in the repository)
 - `william_lee_1778/`: William Lee's letter of 15 October 1778 (`groups.tsv`, the group-by-group table; `frozen_2026-11-15/`, the
   plan, the two readers' frozen transcriptions and the fit judge's answers; `frozen_2026-11-17/`, the second look-up)
+- `life_1829/groups.tsv`: the 18 groups of the letters printed in 1829; `william_lee_numbers/`: the number list of William Lee
 - `profile.json`, `validation.tsv`
 - No page images and no dictionary scans are committed.

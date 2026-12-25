@@ -1,15 +1,73 @@
-# Lodovico Birago to the Duke of Nevers, Saluzzo, 13 November 1571 (BnF fr. 3251 f. 119) — numeric cipher paragraph
+# birago: Lodovico Birago to the Duke of Nevers in figures, Saluzzo, 13 November 1571 and 8 January 1572
 
-Status: attempted, open (16 Sept 2026; status line added 9 Dec 2026). Not deciphered: the two-digit design is narrowed but the 228 letter tokens are below what the annealer can solve on matched controls. Not yet tried: the Ceppo-Nevers key of the 5 April 1571 sibling (targets/birago1571).
+Status: read in part, 25 December 2026. Solved by fvs274 with Claude (Anthropic), issue #3692. 13 November: 76 of 83 words (91.6%), read in part. 8 January: 101 of 106 (95.3%), read. Together 177 of 189 (93.7%).
+Method: key recovered from ciphertext-only.
 
-Tomokiyo's unsolved list ("Lodovico Birago to Duke of Nevers (1571)"); his 2024 blog post calls it a candidate
-variable-length figure cipher and says "once the continuous stream of figures can be broken into tokens, homophonic
-solvers may readily decipher this". No comments on the post, no GitHub prior art (checked 2026-09-16).
+| letter | place | words | holes | state |
+|---|---|---|---|---|
+| 13 November 1571 | BnF fr. 3251 f. 119r, [view 120](https://gallica.bnf.fr/ark:/12148/btv1b9060248g/f120.item) | 83 | 7 | read in part |
+| 8 January 1572 | BnF fr. 3252 f. 100r, [view 101](https://gallica.bnf.fr/ark:/12148/btv1b9060232m/f101.item) | 106 | 5 | read |
 
+Each file has the date in its name: `transcription_`, `decryption_` (figures word by word), `reading_`, `translation_`. Also [key](key.tsv) · [check](decode.py) · [the contributor's scripts](scripts_fvs274/README.md) (MIT licence).
 
-Sibling: Birago to Nevers, 5 April 1571, BnF Français 3252 ff. 36r–37r, deciphered in part (87.2%) by George Lasry
-(with ChatGPT Astra 6 and Anthropic Opus 5.5, "BnF cipher research", 10 Oct 2026) with the Ceppo–Nevers key from
-fr. 4702 / Cryptiana: [targets/birago1571](../birago1571/NOTES.md). That key has not been tried on this letter here.
+## What they say
+
+**November.** Someone has had San Martino, a forger of letters, brought from France. They held a great council with "il Purpuratto", and Birago is certain that the forger was made to write false letters. He asks Nevers to watch whether the man arrives at court with him. The person is probably Bellegarde, governor of Carmagnola: the clear text of the same letter speaks of him (the contributor's inference).
+
+**January.** Birago opposes an arrangement that would let someone stay on this side. The person's bad nature and designs would keep everybody "in confusione et fastidio", and the stories that the person spreads are "vanità et bugie".
+
+## Cipher and key
+
+A letter is one figure or two. Six common letters have one (2 a, 0 e, 3 i, 4 o, 9 n, 8 r), the others two (54 c, 59 t, 19 u). Ten letter signs stand for doubled consonants, in alphabetical order from a = bb to n = tt; a barred n is pp. Five dotted pairs are short words (41 che, 21 per, 18 di, 10 con, 25 non). The wavy sign, 7, 6 and the crosses have no value, and 76 opens and closes a passage. The code does not separate itself: 39 is *m*, 3 9 is *in*. The sense decides.
+
+Nine marked groups, seven in November and two in January, have no value. fvs274 suggests from context, as guesses: 59 Carmagnola, 20 Ugonotti, 05 Bellegarde, 36 un, 19 in; weaker, 54 the Duke of Savoy and 43 Turin. They are not in the key and count as holes.
+
+## How the key was found (the contributor's account)
+
+fvs274 found the second letter in fr. 3252, which had not been searched here. Both texts together went into a simulated annealing over codes with one or two figures per letter, scored with a 4-letter Italian model (Guicciardini and Birago's letter of April 1571 as read by George Lasry). 2 of 40 starts found the core of the key, with 17 and 15 of 20 letters right; the rest, the doubled letters and the dotted words came from context. A later run of 40 shorter starts did not find it again. On 25 December 1 of 8 starts found 18 of 20 letters with Lasry's text alone as the sample.
+
+## Checked in the review of issue #3692 (24-25 Dec 2026, an AI agent)
+
+- `decode.py` sets each reading against the figures: every figure and sign is used, and every letter of the reading has its figure, except in the places marked as holes. Two words follow the manuscript's spelling (*allogia*, *hano*), where the issue has *alloggia*, *hanno*.
+- November uses the transcription made here in September, before any key was known, less one figure 1 in line 3 (the dotted group is 25). So the key works on figures that were copied without it.
+- January: lines 1, 2, 4, 8 and 10 compared with the scan, the same figures and dots. The other six lines were not compared, except the end of line 3 (see Transcription doubts).
+- Control, written for the review: with the project's Italian model of 1490-1620 (4 letters) the key scores -1.99 per letter in November and -1.93 in January. The best of 100 scrambled keys scores -3.17 and -3.21.
+- The contributor's scripts were not run.
+
+## Prior art
+
+None found: Tomokiyo lists the November paragraph as unsolved (Cryptiana; blog post of 2024); no hit in the catalogue, `results.json` or the HCPortal register, and one web search. The search was not exhaustive.
+
+## Transcription doubts
+
+- [25] (13 November, line 3) - read: dotted 2 and 5; the transcription of September had a 1 between them; checked: image (contributor), decode
+- inf<i>nite (8 January, line 10) - read: one 3 is missing in the manuscript; checked: image, decode
+- <si i> (8 January, line 3) - read: "non so si i per dissegno"; the figures are clear (1 5 3 3, the second 3 inked over), the sense is not; checked: image (25 December 2026, this place only), decode
+- figures with a dot (1, 5, 8) in January - read: dots that belong only to the figure 1 are not recorded; checked: image (contributor), decode (the figures have the same value with and without a dot)
+
+## Remaining gaps
+
+- seven code groups of 13 November ([2~] [59-] [20-] [05:] [36:] [43-] [12:]) - blocker: no-key-material; each occurs once, no key sheet in this code is known
+- two code groups of 8 January ([19] [54]) - blocker: no-key-material
+- "si i" in line 3 of 8 January - blocker: no-key-material; the figures are clear, the sense is not
+- one 3 left out by the writer in *infinite* - blocker: illegible; the figure is not on the page
+
+## Escalation
+
+- [x] siblings: fr. 3251 swept here in September; fr. 3251 and 3252 checked page by page by the contributor at reduced size: no third letter in this code
+- [x] clear-pages: the clear parts of both letters give names and context, no value for a code group
+- [x] known-keys: the April 1571 key uses drawn signs and does not fit; the Nevers-Birago key of 1572 has other numbers for the names (85 Carmagnola, 86 Turin, 89 Huguenots)
+- [x] print: no edition found
+- [x] key-rebuild: letters complete except those that do not occur; code groups occur once each
+- [x] retry: both readings set against the figures again by script
+
+## Credit
+
+fvs274 with Claude (Anthropic): solution of both letters, the finding and transcription of the second, translation; CC BY 4.0, scripts MIT. November transcription: Satoshi Tomokiyo and this project. The Italian model of the search used George Lasry's reading of the letter of 5 April 1571 ([birago1571](../birago1571/NOTES.md)).
+
+# The attempt of September 2026
+
+Kept as a record. It failed because it looked for the wrong design. The statement below that only two-digit homophones over 62 symbols were left is wrong: the scan of variable-length codes took the letter signs as nulls or single letters, and fixed which figures begin a pair, while in the real code a figure can stand alone and also begin a pair (3 and 39). Files: `ct.txt`, `ct2.txt`, `pairings.json`.
 
 ## Sources in hand
 - Gallica `ark:/12148/btv1b9060248g`, view f120 = f.119r (letter, cipher paragraph at foot), f121 = f.119v (close,
@@ -81,7 +139,7 @@ Italian; the recurrent fragments in the top target decrypts (sua santi-, -esiast
 model's own attractors and appear in the control junk too. Sukhotin vowel separation is at chance (27-67% token-weighted)
 on the matched controls under this much homophony, so it cannot constrain the search.
 
-## Verdict (2026-09-16): structure narrowed, not read
+## Verdict of 2026-09-16 (superseded)
 - Not a variable-length prefix or suffix figure code with null letters between tokens (control-validated scans, Italian
   and French). Not readable as one symbol per glyph (IC 0.127 for 483 digits).
 - Consistent with the design of Birago's own circle: two-digit figures for letters with heavy vowel homophony, marked
@@ -110,13 +168,13 @@ on the matched controls under this much homophony, so it cannot constrain the se
   line detector calibrated on the target page (`find_digits.py`; catches 4 of its 7 cipher lines). Every candidate with
   two or more flagged lines (views 99, 100, 107, 109, 156) is plain text on inspection: the letters of 22 September 1571,
   the Frascheta relation of 30 August 1571, a letter of 30 August 1571, and one of 15 June 1572. No second letter in the
-  figure cipher exists in this volume; the 1572 letters are in the symbol cipher Tomokiyo reconstructed. The opening
+  figure cipher was found in this volume; the 1572 letters are in the symbol cipher Tomokiyo reconstructed. The opening
   after the target (f. 120-121) is the notarial attestation of Marco Balbo's mission to Carmagnola, not a decipherment.
 - The letters of 22 September (f. 98) and 30 August 1571 (f. 108) are in clear and give the vocabulary of the affair
   (Bellagarda, Carmagnola, Centurione's company, the frascheta, Valletta, Perosa, Melchion da Gattico): crib material if a
   code group is ever fixed.
 
-**Final state: not solved.** Design identified and transcription corrected; the ciphertext-only attack is below the
+**State in September 2026: not solved.** Design identified and transcription corrected; the ciphertext-only attack is below the
 unicity distance of the available models at this homophony, and no key, sibling or decipherment is online.
 - **Structured homophony** (`structured.py`): if the key were a table in which a letter's homophones differ by a fixed
   offset (pair mod M, M = 19-33) or share a digit (units or tens digit with the other digit's half or parity, digit sum,

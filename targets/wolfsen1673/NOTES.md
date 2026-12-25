@@ -10,6 +10,8 @@ Nationaal Archief, NL-HaNA 3.01.18 (Fagel) inv. 365, scan 0062 (right page) and 
 
 **Table 76 again, two years later (added 24 December 2026).** Hamel Bruyninx still used it on 7 April 1675, in a letter also deciphered on the page at the time: see [bruyninx1675/NOTES.md](bruyninx1675/NOTES.md). The table of 1673, unchanged, gives 209 of 212 letters; the letter adds three word codes.
 
+**A letter without a decipherment, read with table 43 (added 25 December 2026).** Van Haren wrote to Johan de Witt on 20/30 January 1672 with table 43. No decipherment of the time is known; Jacob Houtrouw read it (issue #3864), 21 of 23 cipher words, and found b, g and q of the table: see [haren1672_jan/NOTES.md](haren1672_jan/NOTES.md). The same issue completes table 44 from three deciphered letters of Van Haren.
+
 Everything below is about Wolfsen's letter.
 
 ## System
@@ -44,7 +46,7 @@ The word above 366 is hard to read. Reader 1 had *faveur*, reader 2 *secours* wi
 
 ## The other two cipher letters in inv. 365
 
-Scans 0068 and 0080 use another table, indicator 33, with no decipherment on the page. Gustav Fagerlind solved it from the numbers alone and published key and text in issue #3243 on 22 December 2026. That work is not copied here. We had read the issue before we worked on this letter, so nothing here is an independent test of it.
+Scans 0068 and 0080 use another table, indicator 33, with no decipherment on the page. Gustav Fagerlind solved it from the numbers alone and published key and text in issue #3243 on 22 December 2026. It is filed as [wolfsen1674](../wolfsen1674/NOTES.md). We had read the issue before we worked on this letter, so nothing here is an independent test of it.
 
 Both letters are also in clear in the register of 1674, inv. 11672:
 
@@ -73,7 +75,7 @@ What the register adds to the issue:
 
 ## Remaining gaps
 
-- Letters f, q, w, x and z in both tables, and b, k, l and y in table 44: not used in this letter.
+- Letters f, q, w, x and z in table 36, and q and z in table 44: not used in the letters seen (b, f, k, l, w, x, y of table 44 were added on 25 December 2026 from issue #3864).
 - The rest of the word code: only 401 and 366 are seen here.
 - A paragraph in clear of ten lines on scan 0063 is not transcribed.
 

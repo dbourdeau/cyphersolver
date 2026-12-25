@@ -1,15 +1,16 @@
-# Twenty-one Mazzini cipher letters, 1861-1864, key Petrarca, Triumphus Mortis I 166-172 (not in the catalogue)
+# Twenty-eight Mazzini cipher letters, 1861-1866, key Petrarca, Triumphus Mortis I 166-172 (not in the catalogue)
 
-Status: in progress (read in part). 95 of 126 cipher words read with nothing changed (75%); 28 more with marked
-letters or a marked word, counted as holes; 3 not read. Four letters are under 60% and marked "decoded, not read": VMDCCXLI, VMDCCXLV, VMDCCCCXCVI,
-VMMCXLVI. Two letters (issue #3625) and the marked words (issue #3626) were added on 25 Dec 2026, both by warrofua. None of the letters is in
+Status: in progress (read in part). 117 of 155 cipher words read with nothing changed (75%); 35 more with marked
+letters or a marked word, counted as holes; 3 not read. Six letters are under 60% and marked "decoded, not read": VMDCCXLI, VMDCCXLV, VMDCCCCXCVI,
+VMMCXLVI, VMDCCLXXIV, VMMMCCXIII. On 25 Dec 2026 warrofua added two letters (issue #3625), the marked words (issue #3626) and six more letters of
+1862-1866 (issues #3733 and #3736); VMMMCCXIII was recorded first by bdudout (22 Dec 2026). None of the letters is in
 the catalogue. The key is in print (Sinagra, below); the edition prints the verse groups without a decipherment
 (except autograph glosses for four groups of VMMDXCIII, counted here as read from that printed decipherment).
 
 ## What it is
 
-Twenty-one letters of Mazzini, 1861-1864, printed in Scritti editi ed inediti, Edizione Nazionale vols. LXXI-LXXIX, with
-cipher groups in one verse key: fourteen to Maurizio Quadrio (Milan, then Lugano), four to Sara Nathan (Florence, Lugano),
+Twenty-eight letters of Mazzini, 1861-1866, printed in Scritti editi ed inediti, Edizione Nazionale vols. LXXI-LXXIX and LXXXII, with
+cipher groups in one verse key: nineteen to Maurizio Quadrio (Milan, then Lugano), six to Sara Nathan (Florence, Lugano),
 one each to Giuseppe Guerzoni (Milan) and Giovanni Grilenzoni (Lugano), one more to Quadrio's circle. The same letters
 also use plain numbers for names (e.g. 192 [Milano], 140 [Commissione], 222 [in]) whose meanings the editors print in
 brackets; that number code is a separate system and is not part of this entry.
@@ -20,6 +21,7 @@ Tyrol and the Alpine passes and valleys (Feb 1861); bombs and "four" of somethin
 Brescia, Bagolino, Vestone, Vobarno, Locarno and the Verbano (1863-64); the European insurrection of Galicia, Serbia and
 Hungary, an army of volunteers, the move on Rome and "the cry of Republic" (Nov 1863); a night attack and a rising "this
 side of the Po" with fifty young men (Nov 1864). It ended with the arrests of the Friuli band in November 1864.
+The letters of June and August 1866 return to it before and during the war of that year: Valtellina, Sondrio, a surprise in the Tyrol.
 
 ## The system and the key
 
@@ -63,6 +65,13 @@ transcription.txt names the line IV of each letter.
 | VMMDXCIII | A | 7/8 |
 | VMMCLXXXI | T | 1/1 |
 | VMMCXLVI | T | 2/4 |
+| VMDCCL | A | 2/2 |
+| VMDCCLXXIV | A | 0/1 |
+| VMDCCCXIV | A | 4/5 |
+| VMDCCCCVI | A | 5/6 |
+| VMMMCLIII | A | 9/12 |
+| VMMMCCXIII | A | 1/2 |
+| VMMMCCXVII | A | 1/1 |
 
 The count takes only words the key gives as printed. The words marked on 25 Dec 2026 (NOTES, Transcription doubts) are holes in this table.
 
@@ -72,8 +81,8 @@ Gemini agent applied them to the verse-cipher letters of vols. LXXI-LXXIX (17 De
 the page images and decoded with its own decoder. An earlier draft of this entry said the key was found by testing
 verse passages; that was wrong, and is corrected here.
 
-control.py: 95 of 95 checkable words with the real key; 2000 shuffles of the letters inside each key line give at most 3
-(mean 0.13).
+control.py: 117 of 117 checkable words with the real key; 2000 shuffles of the letters inside each key line give at most 3
+(mean 0.14).
 
 ## The I/1 and II/11 confusion (issue #3626, 25 Dec 2026)
 
@@ -97,20 +106,18 @@ VMMDXCIII g05-g08 (vapo., rav., most., nic) carry the editors' bracketed glosses
 [Nicotera], which they say come from the autograph (vol. LXXIX p. 213 n. 1). They are read from that printed
 decipherment; the key gives the same letters and confirms it.
 
-## Another letter in this key: VMMMCCXIII, decoded, not read (22 Dec 2026)
+## Seven letters of 1862-1866 (issues #3733 and #3736, 25 Dec 2026)
 
-To Sara Nathan, Lugano, [London], 1 August [1866], vol. LXXXII p. 280 (Internet Archive scrittieditiedin82mazz, leaf n291);
-"Inedita", autograph in the Museo del Risorgimento, Rome (fondo E. Nathan). It has two cipher groups, both on line II:
+Found by warrofua by trying the known key on the number runs in the scanned text of vols. LXXI-LXXIX and LXXXII. All use key A where they use line IV.
+All numbers were compared with the page images in the review, with no difference from the issues.
 
-| group | clear text around it | key output |
-|---|---|---|
-| `II.18.19.20.14.15.7.` | "invece di M. la vecchia ... sarebbe meglio al caso" | belinz |
-| `II.1.2.14.3.7.8.` | "dovrebbe tenersi in riserva, verso la ..." | chieza |
-
-The outputs look like a shortened Bellinzona and a spelling of Chiesa, a guess. Two groups are too few to test: one had been
-seen in a probe before the protocol was fixed, and the other is not a lexicon word as spelt. The letter is therefore not in
-transcription.txt or in the counts above. Transcribed twice from the page image, the second time blind, with no
-difference, by Anthropic Claude Opus 5.6, directed by Brice Dudout (bdudout).
+- VMDCCL (20 November [1862]) is printed twice, the second time as VMMCLXX with the year [1863] (vol. LXXVI p. 200). The two printings differ in one number
+  in each group; serbia is whole in the first and bezi in the second. The letter to Bezzi is also asked for in VMDCCXXIV of 30 October 1862, which supports 1862.
+- VMMMCLIII (11 June [1866]) was first printed by G. Castellini, Pagine garibaldine (1909), pp. 352-354. warrofua reports that Castellini asked there whether "VII, 4, 26, 3" was
+  the Trentino (not seen in the review). The key gives tir., the Tyrol.
+- VMMMCCXIII (1 August [1866], to Sara Nathan) was transcribed twice from the page image, the second time blind, and decoded by Anthropic Claude Opus 5.6, directed by Brice Dudout (bdudout), on
+  22 Dec 2026, and left out of the counts then because two groups were too few to test. VMMMCLIII shows the key in use that summer, so it is counted now. One of its two words is marked: decoded, not read.
+- The edition notes (vol. LXXIV p. 115 n. 1) that the number 193 stands in the cipher list used with Quadrio beside "I.3.4.IV.6.II.16.3.", a person it could not identify. This is the open group vmdccxlv.g02.
 
 ## Transcription doubts
 
@@ -161,6 +168,15 @@ VMDCCCCXXII g05, VMDCCXXIV g07). The review of issue #3626 corrected VMMDLXXIII 
 - vmmcxlvi.g02 `II. 2. 23. 25. 29. 2., etc.` - read: [magior].; checked: image, decode, transcription; key gives hlech; II as the number 11 on line VI, and one 2 as 3 (warrofua, issue #3625). Counted as a hole.
 - vmmcxlvi.g03 `VI. 23. 3. 1. 20., etc.` - read: ga[v].; checked: image, decode, transcription; key gives gaem; 1 as Roman I (warrofua, issue #3625). Counted as a hole.
 - none other in the two letters of issue #3625.
+- vmdccl.g02 `VII.6.7.II.7.14.` - read: bezi; checked: image, decode, transcription; the edition prints this letter twice; the 7 after II stands only in the second printing (vol. LXXVI p. 200). In g01 the second printing has 20 for 26.
+- vmdcclxxiv.g01 `III.13.23.II.7.13.` - read: m[ar]zo; checked: image, decode, transcription; key gives mtzo; 23 as 2.3, a stop missing (warrofua, issue #3733). Counted as a hole.
+- vmdcccxiv.g02 `I.6.17.I.9.II.4.14.12.13.` - read: de[p]osito; checked: image, decode, transcription; key gives deosito; the second I as the number 1 (warrofua, issue #3733). Counted as a hole.
+- vmdccccvi.g02 `VII.6.10.IV.22.4.23.9.23.12.2.18` - read: [bagolino]; checked: image, decode, transcription; key gives bagololino; two numbers too many, a syllable doubled (warrofua, issue #3733). Counted as a hole.
+- vmmmcliii.g08 `II.1.13.6.24.` - read: con[f].; checked: image, decode, transcription; key gives conl; 24 as 26 (warrofua, issue #3736). Counted as a hole.
+- vmmmcliii.g09 `VI.23.6.7.` - read: ge[r].; checked: image, decode, transcription; key gives gel; 7 as 2 (warrofua, issue #3736). Counted as a hole.
+- vmmmcliii.g10 `VI.2.12.18.16.9.` - read: ro[c]ch.; checked: image, decode, transcription; key gives roich; 18 as 8 (warrofua, issue #3736). Counted as a hole.
+- vmmmccxiii.g02 `II.1.2.14.3.7.8.` - read: chie[s]a; checked: image, decode, transcription; key gives chieza; 7 as 4 (warrofua, issue #3736). Counted as a hole.
+- none other in the seven letters of issues #3733 and #3736.
 
 ## Remaining gaps
 
@@ -195,6 +211,13 @@ did (issue #3626), and 22 of the 25 remaining holes of the first nineteen letter
 - vmmdxciii.g03 `18.12.22.` (key gives lab; proposed [s]ab) - blocker: needs-physical-access: 18 as 19; the place is in the Val Sabbia; the autograph would show whether the print or Mazzini slipped
 - vmmcxlvi.g02 `II. 2. 23. 25. 29. 2., etc.` (key gives hlech; proposed [magior].) - blocker: needs-physical-access: the clear text and p. 112 support Lago Maggiore
 - vmmcxlvi.g03 `VI. 23. 3. 1. 20., etc.` (key gives gaem; proposed ga[v].) - blocker: needs-physical-access: 1 as Roman I gives gav, Gavirati
+- vmdcclxxiv.g01 `III.13.23.II.7.13.` (key gives mtzo; proposed m[ar]zo) - blocker: needs-physical-access: 23 as 2.3, a stop missing; the autograph would show whether the print or Mazzini slipped
+- vmdcccxiv.g02 `I.6.17.I.9.II.4.14.12.13.` (key gives deosito; proposed de[p]osito) - blocker: needs-physical-access: the second I as the number 1; the autograph would show whether the print or Mazzini slipped
+- vmdccccvi.g02 `VII.6.10.IV.22.4.23.9.23.12.2.18` (key gives bagololino; proposed [bagolino]) - blocker: needs-physical-access: two numbers too many, a syllable doubled; the autograph would show whether the print or Mazzini slipped
+- vmmmcliii.g08 `II.1.13.6.24.` (key gives conl; proposed con[f].) - blocker: needs-physical-access: 24 as 26; the autograph would show whether the print or Mazzini slipped
+- vmmmcliii.g09 `VI.23.6.7.` (key gives gel; proposed ge[r].) - blocker: needs-physical-access: 7 as 2; the autograph would show whether the print or Mazzini slipped
+- vmmmcliii.g10 `VI.2.12.18.16.9.` (key gives roich; proposed ro[c]ch.) - blocker: needs-physical-access: 18 as 8; the autograph would show whether the print or Mazzini slipped
+- vmmmccxiii.g02 `II.1.2.14.3.7.8.` (key gives chieza; proposed chie[s]a) - blocker: needs-physical-access: 7 as 4; the autograph would show whether the print or Mazzini slipped
 
 ## Escalation
 
@@ -209,7 +232,7 @@ did (issue #3626), and 22 of the 25 remaining holes of the first nineteen letter
 ## Checks
 
 - `python3 replay.py --write`; `python3 docs/_replay.py mazzini1861petrarca --check`.
-- `python3 control.py`: 95/95 checkable words; 2000 line-wise shuffles max 3.
+- `python3 control.py`: 117/117 checkable words; 2000 line-wise shuffles max 3.
 - `docs/_check_profile.py`, `docs/_check_terms.py`, `docs/_check_reading.py`: results in the PR.
 
 ## Who
@@ -225,3 +248,6 @@ this folder.
 
 VMMCLXXXI and VMMCXLVI, and the second retry of the holes (25 December 2026): warrofua, with Anthropic Claude (issues #3625 and #3626; CC BY 4.0, statement in
 issue #3600). All groups were compared with the page images in the review.
+
+Six letters of 1862-1866 and the marked word in VMMMCCXIII (25 December 2026): warrofua, with Anthropic Claude (issues #3733 and #3736; CC BY 4.0, statement in issues #3719 and
+#3726). VMMMCCXIII: first transcription and decoding directed by bdudout (22 December 2026).

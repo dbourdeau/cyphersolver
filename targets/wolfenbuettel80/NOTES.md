@@ -48,7 +48,9 @@ The remaining cipher groups on 105r are less distinct. After *in aquam*, an appa
 - the two descended 7-like signs J and j, s in da[s] and philo[s]ophei - blocker: too-short; each occurs once in the four lines and no annotation read elsewhere in the volume gives either shape a value, so s is supplied from the sense
 - the last two signs of wec?? (F and E, read g and k) - blocker: too-short; their values rest on one coin name on image 00155 (pfenni?c?), where they stand on either side of c, while the 1432 spelling weckg has the opposite order; no other occurrence fixes them
 
-The cipher groups of the separate Latin recipe on f. 105r are outside this record (the four-line note on f. 103v); they stay open as catalogue 3897, narrowed to them on 26 Nov 2026.
+- f. 105r: mercuri[u]m, e[t] and soluit[ur] - blocker: illegible; a plain 2, a smudge and an abbreviation stroke (`f105r/NOTES.md`)
+
+The cipher groups of the separate Latin recipe on f. 105r (catalogue 3897) were read in part on 25 Dec 2026, see the last section; they are not in the count of the four-line note on f. 103v.
 
 ## Escalation
 - [x] siblings: the other cipher annotations of the volume read for comparison (images 00030, 00036, 00074, 00155; 103v below the note; 104v; 105r); none gives J, j, F or E a value beyond the proposed g and k from 00155
@@ -65,3 +67,7 @@ transcribed blind with this record's sign labels (81 groups). One pre-registered
 them scored 0.539 against a best of 0.330 among 200 permuted keys, which does not meet that protocol's bar; read post
 hoc with `key.tsv`, about 45 % of the new cipher words give sense (vitriol, oleum vitrioli, antimonium, minium, lapis
 philosophorum, a German recipe for whitening a reddened groschen on 00155). See `dudout/README.md`.
+
+## The Latin recipe on f. 105r (`f105r/`, added 25 Dec 2026)
+
+agp1p7, with AI agents (PR #3801), transcribed all nine cipher groups and read them with `key.tsv` unchanged: *mercuri[u]m, sulphurem, salem, [f]iat, solum, arso, e[t], soluit[ur], sulpur*. 6 of 9 words are whole (66.7%), so the recipe is read in part. New against the notes above are *soluit* ("s?lui?t" before) and the complete transcription. The PR read *solem*; the scan (HAB image 00221) has the crossed 2, so *solum* stands.

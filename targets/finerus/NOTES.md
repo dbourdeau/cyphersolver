@@ -28,6 +28,8 @@ The [word table](word-table.tsv) keeps all three first choices and each editoria
 - 9.5–6 - read: [skull må]; checked: image, decode, transcription; Corrected ink over the group after Iesu, faint vowels and the last descender leave both groups open.
 - 10.2, 11.1 and 12.1 - read: [uti], [hemvist], [grafven]; checked: image, decode, transcription; The first requires a q/g decision. The last two again depend on long s versus f.
 
+Checked again on 25 Dec 2026 by AI agents for Brice Dudout (issue #3912). No value of the key changed. They read the fourth group of line 1 as `iej`, not `ij`, which gives *min* without a supplied vowel; one look at the photograph in our review agrees. The collation and the count (33 of 51) are not changed until the contributor of the transcription has seen this. No person looked at the image.
+
 ## Remaining gaps
 
 - Opening and blessing, groups 2, 4–6, 8–9, 15 - blocker: illegible; Intersecting strokes, overwritten ink and a missing vowel.

@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 103 groups from I_301_8_660_4.pdf pp. 106-107, aligned 25-group counters and dual SWET decimal indicators, applied 23-column SWET Order 051 permutation [18, 0, 14, 1, 13, 9, 12, 15, 19, 6, 7, 11, 8, 4, 5, 16, 20, 10, 21, 2, 17, 3, 22] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -121,13 +121,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf pp. 106-107): One visually confirmed handwriting correction applied after 220 DPI inspection: grp[60] 57280 -> 51280 (unbarred 1 on p. 106; restores заключить). All remaining 10 marked words were verified at 220 DPI as ink-confirmed wireless/clerk slips on this single-witness sheet (blocker set to illegible).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 23-column SWET Order 051 permutation [18, 0, 14, 1, 13, 9, 12, 15, 19, 6, 7, 11, 8, 4, 5, 16, 20, 10, 21, 2, 17, 3, 22]; 44 of 55 cipher words are exact (80.00%, 222/234 scored pairs exact = 94.9%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 23-column SWET Order 051 permutation [18, 0, 14, 1, 13, 9, 12, 15, 19, 6, 7, 11, 8, 4, 5, 16, 20, 10, 21, 2, 17, 3, 22]; 45 of 55 cipher words are exact (81.82%, 223/234 scored pairs exact = 95.3%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -140,9 +146,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (44/55 exact words = 80.0%, 222/234 exact pairs = 94.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.38 / 10.04 / 9.96, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (45/55 exact words = 81.8%, 223/234 exact pairs = 95.3%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
     },
     "credits": [
       {
@@ -176,15 +182,15 @@
     ],
     "gaps": [
       {
-        "item": "11 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
-        "blocker": "workable",
+        "item": "10 bracketed/unread word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 106-107 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.8,
+    "fraction_read": 0.8182,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 23-column Order 051: 44 of 55 cipher words exact (80.00%), 11 marked, 0 unmarked (222/234 scored pairs exact = 94.9%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 45 of 55 cipher words exact (81.82%), 10 marked, 0 unread, 0 unmarked (223/234 scored pairs exact = 95.3%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -201,10 +207,16 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #3095 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the Norwegian treaty as a model for the Swiss one. 44 of 55 words exact, the rest repaired in brackets."},
-        "read_share": 0.8,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3095 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Connected text on the Norwegian treaty as a model for the Swiss one. 45 of 55 words exact, the rest repaired in brackets."
+        },
+        "read_share": 0.818182,
         "cipher_words": 55,
-        "holes": 11,
+        "holes": 10,
         "summary": "Georgy Chicherin instructs Maxim Litvinov in Berlin to inform Soviet diplomat Stefan Bratman-Brodowski to take the draft Soviet-Norwegian trade treaty (sent by courier) as the model for concluding an analogous agreement with Switzerland, obtain a Swiss visa to open negotiations, and report whether his existing mandate suffices."
       }
     ]

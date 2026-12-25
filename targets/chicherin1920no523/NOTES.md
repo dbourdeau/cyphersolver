@@ -39,10 +39,10 @@ Georgy Chicherin in Moscow to Maxim Litvinov in Copenhagen (5 March 1920, dispat
 - [x] siblings — Cross-checked all 30 `I.301.8.653` targets in Batch 76 and all repository `ROSSIA` / `MIR` / `SALAMBO` targets by indicator prefix and grid geometry (`Catalogue #9500` and `Catalogue #10634` share 17-column ROSSIA Key 15).
 - [x] clear-pages — Inspected all clear routing headers, Polish station dockets, spoken/written indicators, and closing signatures across rendered archival pages.
 - [x] known-keys — Screened all 103 existing repository column permutations prior to multi-width simulated annealing.
-- [x] print — Checked `CAW-WBH I.301.8.653/3`, `catalogue.json`, and repository targets/issues/PRs; companion Polish Cipher Bureau translation files (`I.301.8.655/1-3`, `I.301.8.632`) and `DVP SSSR` print volumes were not exhaustively searched offline (`first_break: false`, `prior_solution.exists: "unknown"`, see `PRIOR_ART.md`).
+- [x] print — Searched `CAW-WBH I.301.8.655/1` (pp. 1–120), `I.301.8.655/2` (pp. 1–120), `I.301.8.655/3` (pp. 1–120), `I.301.8.632/1` (pp. 1–130), `I.301.8.632/3` (pp. 1–130), and `DVP SSSR Vol. II` (early March 1920, pp. 393–402); nothing found for No. 523 (`I.301.8.632/2` returned HTTP 503 on Wayback on 2026-12-25; see `PRIOR_ART.md` and the search log below).
 - [x] key-rebuild — Recovered and verified the 24-column permutation `[16, 8, 10, 4, 21, 23, 11, 22, 17, 0, 1, 15, 20, 13, 5, 9, 6, 2, 19, 3, 12, 7, 18, 14]` from ciphertext-only optimization and confirmed `0 / 5,000` exceedances on both column-order (`z = 13.25`) and stream-shuffle (`z = 14.12`) controls.
 - [x] retry — Re-inspected 2.2x archival renders and witness crops to verify line-break hyphenations, duplicate strikes, and damaged groups, keeping all emendations bracketed in `reading.md`.
-- [ ] physical — Outgoing NKID file copies in AVP RF (Moscow), Polish Cipher Bureau glosses (`I.301.8.655/1-3`, `I.301.8.632`), and British GC&CS HW 12 intercepts remain unconsulted offline.
+- [ ] physical — Outgoing NKID/Comintern file copies in Moscow (AVP RF / RGASPI), `I.301.8.632/2` (HTTP 503 on Wayback), and British GC&CS HW 12 intercepts remain unconsulted offline.
 
 ## 2026-12-24 Scan Audit & Gap-Alignment Upgrade
 - Primary-scan audit of CAW-WBH I.301.8.653/3 pp. 102–103 combined with an automated Russian 4-gram indel scan (`+149.0` nats gain) resolved a 1-row shift across 22 of 24 columns:
@@ -50,3 +50,17 @@ Georgy Chicherin in Moscow to Maxim Litvinov in Copenhagen (5 March 1920, dispat
   2. **Group 94 (`nups` → `niips`)**: On the primary scan (p. 102, row 10, col 6), the group clearly shows two dots over `ii` (`niips`, 5 letters), restoring `svedenii` (exact) and `kopen[g]agen[sk]i[h]` / `posta[r]ait[e]s`.
   3. **Group 100 (`muik` → `rnuik`)**: On the primary scan (p. 103, row 1, col 3), the group clearly reads 5-letter `rnuik` (`r-n-u-i-k`, closely kerned `rn` earlier misread as `m`), restoring `vyehali`, `dlia`, `zapadnoi`, and `o`.
 - Official `docs/_replay.py chicherin1920no523 --check` rises from `47 / 127` (`37.0%`) to **`64 / 128` (`50.0%`)** exact words and from `72.3%` to **`80.5%`** exact scored cells (`0.0%` unmarked).
+
+## 2026-12-25 Period Translation & DVP Vol. II Search Log (Negative Result)
+
+Following Review Round #3810 (#3601), we inspected 620 digitized pages across the Polish Cipher Bureau translation files `CAW-WBH I.301.8.655/1–3` and `I.301.8.632` plus `DVP SSSR Vol. II` for March 1920. **No period translation, decipherment, or printed edition of Chicherin–Litvinov No. 523 (5 March 1920) was found:**
+
+| Source checked | Exact pages inspected | Contents observed | Match for No. 523? |
+|---|---|---|---|
+| `CAW-WBH I.301.8.655/1` | PDF **pp. 1–120** (fols. `1–118`) | Goniometric dislocation summaries (Sept–Dec 1920, pp. 5–32); Polish translations of Soviet armistice liaison delegations (`Kalinowski`, `Dowbor`, `Wiatkin`, `Krauklis`) & XVI Army / 17th Div. (Nov 1920 – Jan 1921, pp. 33–105); XII Army / 1st Cavalry Army / Southern Front (Oct–Nov 1920, pp. 106–120) | **No** |
+| `CAW-WBH I.301.8.655/2` | PDF **pp. 1–120** (fols. `119–238`) | Polish translations (`Tłumaczenie szyfrogramu`) of Red Army XII, XIV, IV Army, rifle divisions, and 1st Cavalry Army operational dispatches (all October 1920, `1/X–20/X 1920`) | **No** |
+| `CAW-WBH I.301.8.655/3` | PDF **pp. 1–120** (fols. `239–359`) | Red Army Western/Southwestern Front & XII/XIV/IV/XVI/1st Cavalry Army operational translations (Aug–Sept 1920, pp. 1–89); `Zauriet` & `Жемчуг` (`Żemczug`) 5-digit naval cipher sheets (Nov–Dec 1920 & June 1921, pp. 90–120) | **No** |
+| `CAW-WBH I.301.8.632/1` | PDF **pp. 1–130** (fols. `1–127`) | Red Army XII Army operational translations: Jan 1920 (pp. 6–21), Apr 1920 (pp. 22–40), May 1920 (pp. 41–79), Jun 1920 (pp. 80–97), Jul–Aug 1920 (pp. 98–130); no March 1920 section and no NKID diplomatic traffic | **No** |
+| `CAW-WBH I.301.8.632/2` | *(unavailable: Wayback HTTP 503 on 2026-12-25)* | Not accessible during this audit; parts 1 and 3 confirm `I.301.8.632` is a XII Army military dossier | *Not inspected (503)* |
+| `CAW-WBH I.301.8.632/3` | PDF **pp. 1–130** (fols. `258–388`) | Red Army XII Army & 44th/47th/58th Rifle Division operational translations: Apr–Jul 1920 (pp. 1–52), divider & blank versos (pp. 53–73), Jan–Feb 1920 (pp. 74–106), Jun–Jul 1920 (pp. 107–130) | **No** |
+| `DVP SSSR Vol. II` (*1 Jan 1919 – 30 Jun 1920*, Moscow, 1958) | Early March 1920, **pp. 393–402** | pp. 393–394 (2 Mar: Chicherin No. 479 to R. Holsti); p. 395 (3 Mar: Holsti reply); pp. 395–396 (5 Mar: Tsentrosoyuz radiogram to London); pp. 397–399 (6 Mar: Chicherin note to S. Patek); pp. 400–402 (7 Mar: RSFSR/UkrSSR note to Entente) | **No** (internal EKKI/Comintern directive not printed in DVP) |

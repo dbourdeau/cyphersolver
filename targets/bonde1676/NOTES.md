@@ -552,3 +552,9 @@ Catalogue 2317 still lists 114 left as bare, "a different code, groups 1-246", a
 - `timestamps/`: three stamps of 12 Nov 2026 with a selection of the stamped files (`timestamps/README.md`).
 - Viktor Kvant's System 1 table (issue #1311): 7 numbers where his value and KEY_v10 differ in letter (46, 65, 128, 130, 131, 132, 139), 36 numbers he values and KEY_v10 does not - blocker: no-key-material; settled only by new text in this table or by the images
 - 327R-330R read as words under his table: stream not segmented, no sure count - blocker: no-key-material (a reader's segmentation is needed; our first pass stays the figure of record)
+
+## Added 25 December 2026: despatch of 22 December 1677 / 1 January 1678 (`despatch1677-12-22/`, PR #3899)
+
+Transcribed and decoded by agp1p7 with AI agents, with KEY_v10 unchanged. It covers the lines without a gloss on images 504 left (from line 12), 504 right, 505 left and 505 right (lines 1-3) of R0003797. 477 of 507 groups have a value; 71 of 120 cipher words (59.2%) are whole, so it is "decoded, not read" and is not counted in the headline. Brice Dudout's comment on the PR led to the correction of eight digits; they were changed with the key in view.
+
+- Open: 30 groups with no value and the words that hold them - blocker: workable; compare the open word codes with the glossed despatches of the volume, and the eight changed digits with the scan (not opened in the review, the image server answered 503).

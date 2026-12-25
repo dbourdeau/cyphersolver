@@ -1,0 +1,5 @@
+import sys;exec(open('outils/mesure.py').read())
+C=m.rd('../lecteurs/r4/B/final.tsv'); z=open('../lecteurs/n1/zeelande_n1.txt').read()
+t=z[z.index('Also den'):]; t=t[:t.index('en blyve')+8]; t=re.sub(r'(?m)^## .*$','',t)
+ref=norm(t); d,a,mx,mo=mesure(C,ref)
+print('B accord',round(a,4),'meilleur temoin',round(mx,4),'moyen',round(mo,4),'long',len(d),len(ref)); print(d);print(ref)

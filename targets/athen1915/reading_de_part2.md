@@ -24,8 +24,8 @@ Taken from reading_part2.md (Vincent Johansson, PR #3548). A word in `[ ]` is no
 
 ## athen1915-11
 
-> Bitte Auto in [Service (= Serfice/Servia)] für [Bauer?] [bereitstellen/bereithalten]. Nachrichtenoffizier Berlin der [obersten] [Heeresleitung].
+> Bitte Auto in [Service (= Serfice/Servia)] für Bauer [bereitstellen/bereithalten]. Nachrichtenoffizier Berlin der [obersten] [Heeresleitung].
 
 ## athen1915-12
 
-> Ob Telegramm Nr. 17 [Bauer?] in Monastir noch getroffen [hat], ist zweifelhaft. [Bauer?] hat wichtigste [Depeschen] für Gesandtschaft bei sich. Schutzmaßnahmen von dort für [Bauer?] erscheinen [gebot]en. Schluss Nachrichtenoffizier Berlin Nr. röm. 6 – 639.
+> Ob Telegramm Nr. 17 Bauer in Monastir noch getroffen [hat], ist zweifelhaft. Bauer hat wichtigste [Depeschen] für Gesandtschaft bei sich. Schutzmaßnahmen von dort für Bauer erscheinen [gebot]en. Schluss Nachrichtenoffizier Berlin Nr. röm. 6 – 639.

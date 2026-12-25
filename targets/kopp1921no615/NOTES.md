@@ -1,6 +1,6 @@
 # kopp1921no615: Viktor Kopp to Georgy Chicherin and Maxim Litvinov, Berlin to Moscow, 7 July 1921: SWET Radiogram Nr 615 warning against sending former German prize vessels to German ports and regulating Comintern diplomatic courier travel via Abramov (CAW-WBH I.301.8.660/2 p. 30, catalogue 8999)
 
-Status: read in part (strict cipher-word share `90 / 97 = 92.78%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `30`-column SWET Order `050` permutation `[15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24]`; `414 / 421 = 98.3%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `90 / 97 = 92.78%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `30`-column SWET Order `050` permutation `[15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24]`; `414 / 421 = 98.3%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

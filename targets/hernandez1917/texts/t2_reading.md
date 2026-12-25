@@ -1,0 +1,5 @@
+# 16 February 1917, XI/481.5/76, part 2, PDF pp. 151 and 152
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling in cipher as sent.
+
+Por instrucciones de mi Gral. Murguía permítome ⟦decir a Ud. que se tienen informes ciertos en esta oficina⟧ de que ⟦el bandolero Villa con cien⟧ hombres de ⟦su mayor confianza, bien⟧ {municionados,} ⟦se encuentra escondido en Rincón de Cerna, punto⟧ que está situado ⟦entre Bustillos y Sta. Clara, cerca de Bachíniva y en la sierra de Sta. Catarina⟧. Para mayores ⟦informes diré a usted que⟧ {sábese} ⟦por un primo de la mujer con quien⟧ vive allí que ⟦pretende éste permanecer oculto en dicho punto por algunos meses⟧. Me ordenó mi Gral. diga ⟦a usted procure obtener mayores datos sobre el particular⟧ y en caso de éxito ⟦disponga fuerzas competentes que⟧ {vayan} ⟦a batirlo, procurando⟧ hacerlo con la mayor ⟦ventaja para tener probabilidades de éxito⟧. Tengo el honor, mi Gral., de reiterar a Ud. mi atenta subordinación y respeto. Constitución y Reformas. Chihuahua, Chih., a 16 de febrero de 1917. El Mayor, S. P. Al C. Gral. Eduardo Hernández, «La Joya», Chih.

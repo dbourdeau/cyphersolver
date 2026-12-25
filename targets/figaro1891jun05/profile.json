@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "target": "figaro1891jun05",
+  "title": "Le Figaro, 243S notice of 1891-06-05 (Catalogue 6097)",
+  "documents": [
+    {
+      "id": "cat-6097",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1891-06-05, classified notices, 243S; Müller crop 18910605-243S.jpg (catalogue 6097)",
+      "date": "1891-06-05",
+      "year": 1891,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Earlier reading in Daniel Navarro Leiva's repository (13 Dec 2026), not used."
+      },
+      "length": {
+        "tokens": 101,
+        "distinct": 21,
+        "unit": "symbols",
+        "measured": true,
+        "file": "notices/6097/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1891/18910605-243S.jpg",
+        "image_quality": "good",
+        "notes": "Transcribed directly from Didier Müller's public BnF Gallica crop (18910605-243S.jpg); clear telegraphic abbreviations (tjrs, espr, btot, ltr, ecrz, nt, vdrs, sovrs, vs) braced as clear."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Partial phonetic-pair digit + late-alphabet vowel substitution: vowels a,e,i,o,u -> w,x,0/o,y/i,z; consonant pairs s/z -> 1/2, m/n -> 3/4, v/f -> 5/6, c/q -> 7/8, l -> 9; remaining consonants (b,g,p,r,t) left unchanged, with clear French telegraphic abbreviations.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 21,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "after reading",
+      "used": false,
+      "where": "https://github.com/Dani-Navarr0/Ciphers/blob/a887a4b5f29cdc2423fd65a88972323e50c4b7df/Solved/Le%20Figaro/1876-1900%20simple%20keys/Vendredi%205.6.1891%20-%2018910605-243S.md (committed 13 Dec 2026). Found in the maintainers' review; the contributor had not found it."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed triage and verification; AI agent transcribed Didier Müller's Gallica crop, recovered the vowel+phonetic-digit substitution key from ciphertext alone, and ran 5,000-trial non-circular French bigram controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Python 3",
+      "replay.py",
+      "control.py",
+      "docs/_replay.py",
+      "docs/_check_profile.py"
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed Cat. 6097 (1891-06-05, 243S) directly from Didier Müller's public BnF Gallica crop 18910605-243S.jpg (101 cipher symbols across 19 cipher words, 21 distinct signs, plus 9 clear French telegraphic abbreviations).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "hypothesis",
+      "technique": [
+        "repeat/pattern analysis",
+        "statistical test"
+      ],
+      "what": "Recovered partial substitution key (vowels a,e,i,o,u -> w,x,0/o,y/i,z; phonetic consonant pairs s/z -> 1/2, m/n -> 3/4, v/f -> 5/6, c/q -> 7/8, l -> 9; b,g,p,r,t unchanged): 15/19 exact cipher words (78.95%), 4 marked telegraphic/clear-y words, 0 unmarked replay diffs, passed 5,000-trial pure French bigram control.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "first_break": false,
+    "method": "read from existing decipherment",
+    "method_basis": "Daniel Navarro Leiva published the same table and reading on 13 Dec 2026. The contributor's solution of 25 Dec 2026 is a later, separate one: ciphertext-only recovery of the vowel + phonetic-digit partial substitution key on Cat. 6097 (1891-06-05, 243S); 15 of 19 cipher words exact (78.95%), 4 marked telegraphic/clear-y words, 0 unmarked replay diffs, confirmed by 5,000-trial non-circular French bigram control.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "standard-french-bigrams (control.py, zero stopwords)",
+      "file": "control.py",
+      "tokens": 101,
+      "types": 21,
+      "tokens_per_type": 4.81,
+      "score": 81.7,
+      "nulls": {
+        "permutation": {
+          "n": 5000,
+          "mean": 22.46,
+          "sd": 9.66,
+          "max": 57.0,
+          "z": 6.13,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular pure French bigram permutation control (holding clear consonants fixed): figaro1891jun05 (Cat 6097): real=81.70 vs null=22.46+/-9.66 (max=57.00), z=+6.13, exceedances=0/5000."
+    },
+    "fraction_read": 0.789474,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "1 notice, 15 of 19 cipher words exact in replay (78.95%; 4 marked telegraphic/clear-y words, 0 unmarked diffs).",
+    "key_file": "key.tsv",
+    "key_evidence": "Ciphertext-only recovery confirmed by phonetic consonant pairing (1/2=s/z, 3/4=m/n, 5/6=v/f, 7/8=c/q, 9=l), alphabetical vowel assignment (w,x,y,z=a,e,o,u; 0=i), and 5,000-trial pure French bigram permutation test.",
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+        "note": "Cropped and indexed the BnF Gallica facsimile."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "date": "2026-12-13",
+        "source": "https://github.com/Dani-Navarr0/Ciphers/blob/a887a4b5f29cdc2423fd65a88972323e50c4b7df/Solved/Le%20Figaro/1876-1900%20simple%20keys/Vendredi%205.6.1891%20-%2018910605-243S.md",
+        "note": "Earlier solution of this notice from the ciphertext alone; reads 6yz1 as vous."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Later, separate solution: transcribed, recovered the key from the ciphertext only, replayed, and verified Cat. 6097 with AI assistance (Gemini)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "cat-6097",
+        "label": "Le Figaro 243S notice, 1891-06-05 (cat. 6097)",
+        "transcription": "notices/6097/transcription.txt",
+        "decryption": "notices/6097/decryption.tsv",
+        "reading": "notices/6097/reading.txt",
+        "translation": "notices/6097/english.txt",
+        "language": "fr",
+        "state": "read in part",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 19,
+        "holes": 4,
+        "read_share": 0.789474,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3805 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Telegraphic French that reads on: sad journey, fear of being forgotten, a wish to meet and kisses. Endings are cut (trist, impace, rencontr). fous rests on a sign used once; Navarro Leiva reads vous. Agrees otherwise with that earlier reading."
+        },
+        "summary": "243S. Sad journey, always afraid of being forgotten; hope for a letter soon, burning with impatience, write. They want to avoid our meeting here; would so much like to cover [you] with mad kisses everywhere. What memories! Think [of it/me] often."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "3 telegraphic abbreviations ([triste], [impatience], [rencontre]) and 1 clear-y word (5iywgx -> vooage -> [voyage]); unattested plaintext letters d, h, j, k, w, x",
+        "blocker": "too-short",
+        "detail": "Single 19-cipher-word notice does not attest plaintext d, h, j, k, w, x; three enciphered words drop silent/medial letters telegrapically (trist, impace, rencontr) and y in voyage is left clear."
+      }
+    ]
+  }
+}

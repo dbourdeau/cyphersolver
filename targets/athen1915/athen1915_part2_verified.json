@@ -141,12 +141,12 @@
     "nara_frames_verified": 10,
     "tokens_total": 300,
     "codegroups_5d_total": 279,
-    "codegroups_5d_exact_total": 249,
-    "codegroups_5d_exact_pct": 89.2,
-    "codegroups_5d_ww1ciphers_exact": 246,
+    "codegroups_5d_exact_total": 253,
+    "codegroups_5d_exact_pct": 90.7,
+    "codegroups_5d_ww1ciphers_exact": 250,
     "codegroups_5d_new_athens_page_exact": 3,
     "codegroups_5d_clerk_slip_raw": 2,
-    "codegroups_5d_unpublished_line": 26,
+    "codegroups_5d_unpublished_line": 22,
     "codegroups_5d_unmapped_geo_open": 2,
     "supplement_4d_total": 2,
     "involution_tokens_ink_verified": 6,
@@ -155,8 +155,8 @@
     "key_table_unique_total": 161,
     "key_table_unique_multi_ge2": 43,
     "key_table_unique_singletons_1x": 118,
-    "key_table_exact_unique_total": 135,
-    "key_table_exact_unique_multi_ge2": 41,
+    "key_table_exact_unique_total": 136,
+    "key_table_exact_unique_multi_ge2": 42,
     "key_table_exact_unique_singletons_1x": 94,
     "key_table_unused_entries": 0
   },
@@ -205,7 +205,7 @@
   ],
   "historical_archival_cross_finds": [
     "Roll 854 f.274 (2 Nov 1915, clear telegram from Berlin 3b to Athens): explicitly names the 12-pair letter involution table 'Tafel eins' ('bitte die nach tafel eins chiffrirten unentzifferbaren eigennamen ueber ausw amt hierher drahten') and lists special 3b cable addresses ('subito berlin, subito pless, subito mezieres'), directly paralleling athen1915-09's 'Kraftinob Berlin'.",
-    "Roll 854 f.541 (19 Jan 1916, clear telegram from Sofia replying to telegram 18): confirms courier Düffel ('dueffet') telegraphed from Monastir on 18 January 1916 en route to Vienna with courier pouches for Athens, directly matching athen1915-12 (f.539, 18 Jan 1916).",
+    "Roll 854 f.541 (19 Jan 1916, clear telegram from Sofia replying to telegram 18): reports courier Düffel ('dueffet') telegraphed from Monastir on 18 January 1916 en route to Vienna with courier pouches for Athens. In athen1915-12 (f.539, 18 Jan 1916), the traveling courier/agent is named by 62714 (b140-27 = Bauer, now published verbatim on ww1ciphers.com/chapter/satzbuch-mackensen); whether 'Bauer' was a covername for Düffel or a separate courier is not stated in the telegrams.",
     "Full Roll 854 sweep (all 1,194 frames) identified six additional uncatalogued Athens Mackensen telegrams outside Cat #12028's current frame list: ff. 450 (14 Dec 1915), 482 (2 Jan 1916), 520 (14 Jan 1916), 542 (19 Jan 1916), 549 (20 Jan 1916), and 551 (21 Jan 1916)."
   ],
   "escalation_checklist": {
@@ -219,7 +219,7 @@
     },
     "check3_block_route_transposition": {
       "status": "NOT_APPLICABLE",
-      "notes": "Target is a 5-digit Mackensen Satzbuch codebook + 12-pair self-reciprocal letter involution ('Tafel eins'), already broken deterministically (89.2% exact 5-digit lookups + 100% 4-digit supplements + 6/6 qe- involution tokens)."
+      "notes": "Target is a 5-digit Mackensen Satzbuch codebook + 12-pair self-reciprocal letter involution ('Tafel eins'), already broken deterministically (90.7% exact 5-digit lookups + 100% 4-digit supplements + 6/6 qe- involution tokens)."
     },
     "check4_sibling_target_lookup": {
       "status": "HIT",
@@ -325,15 +325,15 @@
       "file_ref": "B 1123",
       "token_count": 14,
       "codegroups_5d": 14,
-      "exact_5d": 8,
-      "exact_5d_pct": 57.1,
+      "exact_5d": 9,
+      "exact_5d_pct": 64.3,
       "supplement_4d": 0,
       "clerk_slip_5d": 0,
-      "unpublished_line_5d": 6,
+      "unpublished_line_5d": 5,
       "unmapped_geo_5d": 0,
       "involution_tokens": 0,
       "plain_tokens": 0,
-      "raw_decoded": "bitte Auto in [Servis/Servie?] drop the last letter (sign) [ce?] für [Bauer?] [bereitstellen/bereithalten?] Nachrichtenoffizier / Nachrichten- Berlin der [obersten?] [Heeresleitung?]",
+      "raw_decoded": "bitte Auto in [Servis/Servie?] drop the last letter (sign) [ce?] für Bauer [bereitstellen/bereithalten?] Nachrichtenoffizier / Nachrichten- Berlin der [obersten?] [Heeresleitung?]",
       "reading_status": "decoded, not read"
     },
     {
@@ -343,15 +343,15 @@
       "file_ref": "B 1412",
       "token_count": 42,
       "codegroups_5d": 39,
-      "exact_5d": 34,
-      "exact_5d_pct": 87.2,
+      "exact_5d": 37,
+      "exact_5d_pct": 94.9,
       "supplement_4d": 0,
       "clerk_slip_5d": 0,
-      "unpublished_line_5d": 5,
+      "unpublished_line_5d": 2,
       "unmapped_geo_5d": 0,
       "involution_tokens": 1,
       "plain_tokens": 2,
-      "raw_decoded": "ob Telegramm Nr. 17 [Bauer?] in <monastir> noch getroffen Komma (,) ist zweifelhaft Punkt (.) [Bauer?] hat wichtigst(e) e [Depeschen?] für Gesandtschaft bei sich Punkt (.) Schutz Massnahmen von dort für [Bauer?] erscheinen [gebot?] en Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö m Punkt (.) 6 Strich (–) 639"
+      "raw_decoded": "ob Telegramm Nr. 17 Bauer in <monastir> noch getroffen Komma (,) ist zweifelhaft Punkt (.) Bauer hat wichtigst(e) e [Depeschen?] für Gesandtschaft bei sich Punkt (.) Schutz Massnahmen von dort für Bauer erscheinen [gebot?] en Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö m Punkt (.) 6 Strich (–) 639"
     }
   ]
 }

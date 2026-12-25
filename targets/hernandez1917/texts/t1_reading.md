@@ -1,0 +1,5 @@
+# 8 February 1917, XI/481.5/76, part 1, PDF pp. 256 and 257
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling in cipher as sent.
+
+Envíe ⟦violentamente un correo o propio al Gral. Eduardo Hernández,⟧ clave con dicho Jefe, ⟦siguiente mensaje: «Kilo mil cuatrocientos veintisiete,⟧ febrero 8 de 1917. {Gral.} ⟦Eduardo Hernández. Últimas⟧ noticias recogidas ⟦hacen saber⟧ que ⟦núcleo villista salió a Parral; Jiménez⟧ fue ⟦abandonado. Como no conozco movimientos⟧ {del} ⟦enemigo, si⟧ será ⟦a Durango o a⟧ {Chihuahua,} es ⟦muy urgente⟧ establesca usted ⟦un competente servicio de exploraciones⟧ a fin de que ⟦al sentir el avance con⟧ ese rumbo ⟦replegue Ud. todas sus fuerzas a Chihuahua⟧, dejando una ⟦comisión que no pierda de vista al enemigo y conozca sus movimientos.⟧ Acúseme recibo ⟦y esté muy pendiente. Salúdolo afectuosamente. El Gral. J. de las O. M., F. Murguía.»⟧ Acúseme recibo de este telegrama ⟦y avíseme salida de propio.⟧ Afectuosamente. El Gral. J. de las O. M., F. Murguía.
