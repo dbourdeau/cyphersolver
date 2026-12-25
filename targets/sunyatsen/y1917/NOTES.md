@@ -63,10 +63,10 @@ qabokezaka cagexuxala banegerapo qixapfete  Sunwen
 (22 code words, as the form's count requires. Until 12 Oct 2026 this transcription lacked *macorarala veyurojiji*, the
 second half of line 2.)
 
-> 前電云三日後商妥□□□□□□□□□接後音。此間必俟前約取消，始可致電北京照辦。各約已取消否？速覆。公司抄件瑞士尚未辦妥。文
+> 前電云三日後商妥，[□]原再告候至今□□接後音。此間必俟前約取消，始可致電北京照辦。各約已取消否？速覆。公司抄件瑞士尚未辦妥。文
 
-"My previous telegram said that after three days [the matter] would be settled by agreement … received further word. Here we
-must wait until the former contract is cancelled before we can wire Peking to act accordingly. Have the contracts all
+"The earlier telegram said that after three days [the matter] would be settled by agreement and [you?] would report again. I have
+waited until now … received further word. Here we must wait until the former contract is cancelled before we can wire Peking to act accordingly. Have the contracts all
 been cancelled? Reply at once. The company copy … [瑞士?] not yet settled. — Wen."
 
 * 約 (twice): the first is written *rugo* (4778 紞), the second *ruqo* (4766 約); g/q.
@@ -75,14 +75,17 @@ been cancelled? Reply at once. The company copy … [瑞士?] not yet settled. �
   the least certain of the emendations (the unemended 瑣士 means nothing either).
 * 辦妥。文: the last word, *qixapfete*, has nine letters and must have ten; *qixa pi ne te* gives 辦妥 + **文** (2429),
   Sun's own signature character, which also closes the 25 March telegram (*juvanete*).
-* **Lacuna** (revised 12 Oct 2026): words 4–7 on the form are *pixaqaqe macorarala veyurojiji eianakerele*. The old
-  analysis below assumed that only *pixaqaqe eianakerele* stood there. It is superseded, and so is the `mid.py`/`mid2.py`
-  search, which ran on the short text (best then 壺杭城抬接, not adopted). Two faults are on the form itself: *pixaqaqe* has 8
-  letters, and *eianakerele* has 11 and begins with *ei*, not a CV pair. *pi* completes 妥 and *lebe* = 接 reads as written,
-  so "…接後音" ("received further word") is likely. About nine codes lie between them. As written, the restored words decode
-  as noise (朦騶吳氤邀). If one syllable is put into *pixaqaqe* (e.g. *pixa·te·qaqe*) and *eia* is replaced by one syllable,
-  they decode as 原再告候至□ … (`famtest.best`, shanghai1917). That points to a syllable missing before them, but it is
-  not a text that can be adopted.
+* **Lacuna** (revised 25 Dec 2026, after MIN-AN CHU, issue #2788): the form has *pixaqaqe macorarala veyurojiji eianakerele*.
+  *pi* ends 妥 (*xapi*). Then *qaqe* 0626 原, *maco* 0375 再, *rara* 0707 告, *lave* 0230 候, *yuro* 5267 至, *jizi* 0093 今, and
+  *lebe* 2234 接. The review computed every value again with the table above. Two emendations:
+  - *xa* after *pi*, clearly written on the form, is not read. MIN-AN CHU takes it as written twice by mistake (*bixa pixa*). It
+    may also be half of a code that lost a syllable, because this word has 8 letters and not 10. The six codes after it are the
+    same in both cases.
+  - *jiji* → *jizi* (今), one letter. The form has *veyurojiji*. *jiji* would be 0000, which is no character.
+
+  *eianakere* is still open. It has 9 letters, starts with *ei*, which is no syllable of this system, and should be two codes. So
+  two codes are open here, with the possible one at *xa*; before it was about nine. The meaning of 原再告 is not sure (perhaps
+  "[you] would report again"). The `mid.py` and `mid2.py` search ran on a shorter text and is superseded.
 
 ### 25 March 1917, Sun → Dai (frame 0507)
 

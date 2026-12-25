@@ -1,11 +1,11 @@
 # cropm.py : comme cropt.py (lignes penchées, v552) mais trace en gris les limites réelles de chaque tiers dans la zone de recouvrement
 # (un signe appartient au tiers où son centre est entre les deux traits). Étude locale, jamais publiée.
-import sys; sys.path.append('/Users/bdudout/Library/Python/3.9/lib/python/site-packages')
+import sys; sys.path.append('$WORK/python/site-packages')
 from PIL import Image, ImageOps, ImageDraw
 v,x0,x1,pre,parts,pad=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),sys.argv[4],int(sys.argv[5]),int(sys.argv[6]); sc=float(sys.argv[7])
 L=[tuple(map(int,p.split(':'))) for p in sys.argv[8].split(',')]
 XL,XR=1200,3200
-im=Image.open('/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/este-bnf-1556-1585/gallica-16041/full/%s.jpg'%v).convert('L')
+im=Image.open('$WORK/full/%s.jpg'%v).convert('L')
 w=(x1-x0)//parts; ov=90
 for n,(yl,yr) in enumerate(L):
     segs=[]

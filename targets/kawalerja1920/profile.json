@@ -21,8 +21,8 @@
         "source": "Polish Cipher Bureau pencil on the closing lines of I.301.8.664/1, pp. 55–56 (station 5)."
       },
       "length": {
-        "tokens": 396,
-        "distinct": 30,
+        "tokens": 393,
+        "distinct": 26,
         "unit": "symbols",
         "measured": true,
         "file": "validation.tsv"
@@ -31,7 +31,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703173143id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_1.pdf#page=55",
         "image_quality": "fair",
-        "notes": "Counted pairs after subtraction in all 132 collated groups, including four unassigned pairs. Each reception has a separate transcription. Station 14 received this on 27 December at 21:10. https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=74"
+        "notes": "Counted pairs after subtraction in all 132 collated groups, omitting three terminal pairs of filler. Each reception has a separate transcription. Station 14 received this on 27 December at 21:10. https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=74"
       }
     }
   ],
@@ -57,14 +57,14 @@
     },
     "key_order": "not applicable",
     "word_division": "none",
-    "notes": "The last unassigned pair might be padding. No null value has been inferred."
+    "notes": "The last groups before the clear divider and the footer have two and one pairs of filler respectively. These are outside the additive."
   },
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "The Polish Cipher Bureau's interlinear decipherment of the address, order and signatures on a typed copy of the station 14 reception, CAW I.301.8.665/1, pp. 77-78. Reported by Craig Vander Galien after the merge (PR #2166, issue #2328); page 77 checked 15 Dec 2026. The edition was made without it; the Bureau's pencil on the closing lines (station 5) was used.",
+      "where": "The Polish Cipher Bureau's interlinear decipherment of the address, order and signatures on a typed copy of the station 14 reception, CAW I.301.8.665/1, pp. 77-78. Reported by Craig Vander Galien after the merge (PR #2166, issue #2328); page 77 checked 15 Dec 2026. The edition was made without it; the Bureau's pencil on the closing lines (station 5) was used. Consulted in the later comparison of the final groups with other telegrams.",
       "found": "after reading",
-      "used": false
+      "used": true
     },
     "inputs": [
       "images",
@@ -79,7 +79,7 @@
       "Google Gemini"
     ],
     "first_date": "2026-12-12",
-    "last_date": "2026-12-13"
+    "last_date": "2026-12-17"
   },
   "solution": [
     {
@@ -111,13 +111,13 @@
       "result": "partial"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-17",
       "kind": "verification",
       "technique": [
         "statistical test",
         "language-model scoring"
       ],
-      "what": "Statistical validation (docs/_validate.py) with the Russian scorer in validate_ru.py. All pairs scored before editorial changes. The negative control scored weak.",
+      "what": "Statistical validation (docs/_validate.py): 393 tokens, 26 types, ru-kawalerja order 4: reading -2.819 per letter; random keys -6.054 (z 13.2); key annealed onto shuffled ciphertext best -4.401 (mean -4.477, z 28.6); annealer on the real text -2.819. Verdict: pass.",
       "result": "worked"
     },
     {
@@ -131,38 +131,50 @@
       "kind": "literature search",
       "what": "Craig Vander Galien reported a period decipherment of the whole telegram on I.301.8.665/1 pp. 77-78 (copy located with Google Gemini). Page 77 checked: it agrees on addressees, order and signatures, gives Кавтрудовои, примите, руководствуясь and an initial Н. before Бузников. Counts unchanged.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "reading",
+      "what": "OpenAI Codex compared the short final groups against Bureau arithmetic on other telegrams. A25 completes the last address. B107 uses station 11, also received by stations 6 and 14. Rechecked the four marked words and withheld them in the replay. The revised control was underdetermined.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "reading",
+      "what": "OpenAI Codex rechecked the four receptions and related copies at B91. The two complete manuscripts read абу. A signature of 20 December 1920 has the same title and ending. Three emendations remain.",
+      "result": "partial"
     }
   ],
   "outcome": {
     "validation": {
-      "date": "2026-12-13",
+      "date": "2026-12-17",
       "model": "ru-kawalerja",
       "file": "validation.tsv",
-      "tokens": 392,
+      "tokens": 393,
       "types": 26,
-      "tokens_per_type": 15.08,
-      "score": -2.808,
+      "tokens_per_type": 15.12,
+      "score": -2.819,
       "nulls": {
         "random keys": {
           "n": 200,
           "mean": -6.054,
           "sd": 0.245,
-          "max": -5.466,
+          "max": -5.469,
           "z": 13.2,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.491,
-          "sd": 0.112,
-          "max": -4.32,
-          "z": 15.0,
+          "mean": -4.477,
+          "sd": 0.058,
+          "max": -4.401,
+          "z": 28.6,
           "p": 0.1429
         }
       },
-      "power": -3.033,
+      "power": -2.819,
       "verdict": "pass",
-      "notes": "All 396 pairs before emendation, with 4 gaps. The target adapter supplies the Russian Wikipedia scorer to docs/_validate.py. The negative control scored weak."
+      "notes": "claimed per-occurrence score -2.819; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.819"
     },
     "class": "read in part",
     "method": "key recovered based on adjacent plaintext",
@@ -181,10 +193,10 @@
       "key confirms",
       "statistical test"
     ],
-    "fraction_read": 0.898,
+    "fraction_read": 0.948,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading.md, cipher passages only. All bracketed words and both gaps count against the share. The final unresolved pair counts as one possible word.",
+    "fraction_read_source": "reading.md, cipher passages only. Withhold the three marked words. Exclude filler in the last groups.",
     "credits": [
       {
         "who": "polish-cipher-bureau-1920",
@@ -228,9 +240,9 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "cipher_markup": ">",
-        "cipher_words": 59,
-        "holes": 6,
-        "read_share": 0.898,
+        "cipher_words": 58,
+        "holes": 3,
+        "read_share": 0.948,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2166 (AI agent, for the maintainers); not a person",
@@ -247,21 +259,6 @@
         "item": "Те[р]области, Прими[т]е and ру[к]оводствуясь",
         "blocker": "needs-physical-access",
         "detail": "Stations 5, 11 and 14 share all three slips. The Bureau's interlinear (665/1 p. 77) writes примите and руководствуясь; only a clear outgoing copy would show what was enciphered."
-      },
-      {
-        "item": "Кавтрудово[…]",
-        "blocker": "needs-physical-access",
-        "detail": "Stations 5, 11 and 14 give 232222. The Bureau wrote Кавтрудовои and nothing after it (665/1 p. 77)."
-      },
-      {
-        "item": "наштакавказфронт[а]",
-        "blocker": "needs-physical-access",
-        "detail": "The figures give а (stations 11 and 14); the Bureau wrote фронт Н. Бузников (665/1 p. 77), taking the letter as an initial."
-      },
-      {
-        "item": "Final sign",
-        "blocker": "too-short",
-        "detail": "Station 5 gives во· against в·· at stations 6, 11 and 14. Neither establishes the final sign or whether it is padding."
       }
     ]
   }

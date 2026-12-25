@@ -1,0 +1,3 @@
+# Translation: Viktor Kopp to Fyodorovsky at NKID Moscow, Berlin to Moscow, 6 July 1921: SWET Radiogram Nr 607 on Vneshtorg payment delays, Izvestia issues 4-5, and book shipments for Gosizdat (CAW-WBH I.301.8.660/2 p. 29, catalogue 8997)
+
+Narkomindel, for Fyodorovsky: all our work is extremely hampered by irregular payments from the Vneshtorg cash office. We ask you to secure independent credits. Regular issues of Vestnik [Herald] and Uspekhi [Advances] have been dispatched. Issues four and five of Novosti [News] have been typeset. We are beginning the shipment of books for Gosizdat [State Publishing House]. Paragraph: your No. 73 of 2 July from Pyatnitsky is garbled; please repeat.

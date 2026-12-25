@@ -215,7 +215,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "The published Imperial cipher of 1544-1554 (AGS D/00203, Meister 1906, Bertomeu Masia 2009, Tomokiyo, who had assigned both records to it), frozen after pages 1-12 of the memorandum and adjusted for Spanish in 1548, applied to the contributor's collated sign ledgers; word counts replayed here from the editor's word lists: 822 of 852 (1548) and 2,350 of 2,536 (memorandum) words sure.",
+  "method_basis": "The published Imperial cipher of 1544-1554 (AGS D/00203, Meister 1906, Bertomeu Masia 2009, Tomokiyo, who had assigned both records to it), frozen after pages 1-12 of the memorandum and adjusted for Spanish in 1548, applied to the contributor's collated sign ledgers; word counts replayed here from the editor's word lists: 822 of 852 (1548) and 2,360 of 2,536 (memorandum) words sure.",
   "first_break": false,
   "contribution": [
    "transcription",
@@ -273,7 +273,7 @@
     "detail": "two readers disagree on the ink; a blind re-reading of the images settled three of 46 positions; show-through from the reverse"
    },
    {
-    "item": "Eraso memorandum: 45 further unresolved, 47 probable and 52 restored words",
+    "item": "Eraso memorandum: 45 further unresolved, 42 probable and 47 restored words",
     "blocker": "illegible",
     "detail": "damaged and show-through passages (a third on pages 2-3), syllables met once; a contemporary clear copy or better imaging would settle them"
    },
@@ -337,9 +337,9 @@
     "language": "it",
     "state": "read in part",
     "summary": "Answering questions Eraso put on the emperor's behalf, the writer (unsigned; Ferrante Gonzaga or his chancery proposed by the editor) sets out when and how to make war on France from April, how to meet a French move to relieve Parma and Mirandola, whether to fortify or raze Mahdia, and when galleys can safely bring money from Spain.",
-    "read_share": 0.927,
+    "read_share": 0.931,
     "cipher_words": 2536,
-    "holes": 186,
+    "holes": 176,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (integration review)",
@@ -354,10 +354,10 @@
    "contributor_cvg/key/1548-final-changes.json"
   ],
   "notes": "Issue #1386; catalogue entries 744 (the 1548 letter is one of its twenty records) and 840 (the memorandum). The editions' Spanish, Italian and English texts are the contributor's; the editor's 'vetted' means review by a different AI tool and a documented search, not specialist confirmation.",
-  "fraction_read": 0.936,
+  "fraction_read": 0.939,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "figueroa1548/counts/figueroa1548.tsv and contributor_cvg/counts/eraso1552.tsv (contributor's word lists, replayed by replay/replay_counts_1548.py and replay/replay_counts.py): 822/852 + 2,350/2,536 = 3,172/3,388 = 0.936; probable, restored (including corrected scribal slips and supplied words) and unresolved words are holes.",
+  "fraction_read_source": "figueroa1548/counts/figueroa1548.tsv and contributor_cvg/counts/eraso1552.tsv (contributor's word lists, replayed by replay/replay_counts_1548.py and replay/replay_counts.py): 822/852 + 2,360/2,536 = 3,182/3,388 = 0.939; probable, restored (including corrected scribal slips and supplied words) and unresolved words are holes.",
   "codes_open": {
    "open": 1,
    "tokens_open": 1

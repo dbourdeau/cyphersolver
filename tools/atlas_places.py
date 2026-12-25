@@ -28,6 +28,17 @@ NEW_PLACES = {
     'Brixen': [46.716, 11.657],  # dedera1916
     'Savona': [44.309, 8.477],  # fregoso1478, savona1478
     'Tehuacán': [18.462, -97.393],  # limantour1898
+    'Lourenço Marques': [-25.966, 32.573],  # fazenda1917
+    'Nova Goa': [15.499, 73.828],  # fazenda1917
+    'Bolama': [11.577, -15.476],  # guine1917
+    'Bissau': [11.861, -15.598],  # guine1917
+    'Viana do Castelo': [41.693, -8.833],  # interior1911
+    'Chaves': [41.74, -7.471],  # interior1911
+    'Vila Real': [41.301, -7.744],  # interior1911
+    'Palma, Mozambique': [-10.774, 40.473],  # palma1916
+    'Gerês': [41.73, -8.162],  # rocha1916
+    'Coimbra': [40.206, -8.42],  # rocha1916
+    'Suzana': [12.255, -16.434],  # suzana1935
     'Beja': [38.015, -7.863],  # evora1913
     'Santarém': [39.236, -8.685],  # evora1913
     'Nogales': [31.308, -110.942],  # tamez1920 (Nogales, Sonora)

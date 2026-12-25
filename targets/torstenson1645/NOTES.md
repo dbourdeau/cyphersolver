@@ -61,8 +61,7 @@ All transcriptions were made by AI language-model readers viewing full-resolutio
 ## Remaining gaps
 - Two unseen codes in `1..115` (`49`, `103`; `k` and `x` proposed) - blocker: open-codes. `3` = x, `5` = y and `102` = y (not j) are proposed from the pages read on 24 December 2026 (`key_additions_2026-12-24.tsv`) and are not in `key.tsv`.
 - Name codes read from context: `219` France or the French envoy, `900` Prince Rákóczi (once), `200` the King of France, `273` d'Avaugour; `800` the Turk or the Porte (five places); `4300` open - blocker: too-short; few occurrences each. Until 24 December 2026 `219` and `900` were taken the other way round.
-- Remaining bare cipher pages in `R0001382` (`038–040`, articles of the treaty) - blocker: workable; same key, not transcribed. The other continuation pages (`057R–060R`, `064L`, `080L–080R`, `087L–088L`) were read on 24 December 2026 (last section).
-- Prior art in print (Sándor Szilágyi, *Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy...*, Budapest 1874, p. 319 — referenced by a 19th-century pencil note on `R0001382_00065`) - blocker: workable; searched on 24 December 2026 in its machine-read text (MEK 08524): none of the four new texts was found, but two letters of Croissy with cipher in this key and the instruction behind Bil. N:o 23 (no. CLVIII) are printed there. The texts of 14 December 2026 were not searched for one by one, and other editions were not searched.
+- Prior art in print (Sándor Szilágyi, *Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy...*, Budapest 1874, p. 319 — referenced by a 19th-century pencil note on `R0001382_00065`) - blocker: workable; searched on 24 December 2026 in its machine-read text (MEK 08524): none of the four new texts was found, but two letters of Croissy with cipher in this key and the instruction behind Bil. N:o 23 (no. CLVIII) are printed there. The treaty is printed there, pp. 254–263 and 288–289 (issue #3689). The other texts of 14 December 2026 were not searched for one by one, and other editions were not searched.
 - Human palaeographic verification of the signs - blocker: workable; all transcriptions are AI-reader passes from Riksarkivet IIIF scans (with dual blind AI agreement `99.57%` on `084R` and `100.00%` on `079R`).
 
 ## Escalation
@@ -71,7 +70,7 @@ All transcriptions were made by AI language-model readers viewing full-resolutio
 - [x] known-keys: Checked against `targets/rakoczi1644` (`R0003533`, different system) and `targets/transylvania1645` (different system).
 - [x] print: Sándor Szilágyi (1874), *Actes et documents* (Budapest, MHH Diplomataria XXI), referenced on `R0001382_00065` ("sid. 319"), searched on 24 December 2026 in its machine-read text (last section); the texts of 14 December were not searched for one by one.
 - [x] key-rebuild: Zero-anchor blind simulated annealing (`de17` 4-gram) recovered the `1..115` homophonic table directly from ciphertext only; Latin treaty `035/037` extended coverage to `111/115` (`96.5%`) and revealed word-dividing nulls and nomenclator codes `209/220/6300/8500`.
-- [ ] retry: continuation pages `057R–060R`, `064L`, `080L–080R` and `087L–088L` read with the unchanged key on 24 December 2026; the treaty articles on `038–040` are left.
+- [ ] retry: continuation pages `057R–060R`, `064L`, `080L–080R` and `087L–088L` read with the unchanged key on 24 December 2026; the treaty articles on `036` and `038–041` read on 24 December 2026 (issue #3689, last section).
 
 ## Further enclosures in the same key, 24 December 2026
 
@@ -136,9 +135,20 @@ The volume (MEK 08524) was searched in its machine-read text; a few pages were r
 
 ### Not done
 
-- The treaty articles on images 38–40 are not transcribed.
+- The treaty articles on images 38–40 were left; they are read since (next section).
 - Other editions of Rákóczi letters, *Rikskansleren Axel Oxenstiernas skrifter* and Chemnitz were not searched, so "not found in print" holds for Szilágyi 1874 only.
 - The clear text of 61R–62R and 64R is not transcribed.
 - No human palaeographer has checked the signs, and the clear text was read once.
 
 Scripts: `python verification_kubafracek/check.py` and `python verification_kubafracek/control.py 1000`.
+
+## The treaty read to the end, 24 December 2026 (issue #3689)
+
+Jacob Houtrouw, with Claude Opus 5.6, sent images 36 and 38–41 of Bil. N:o 5: Articles IV–VI, the end of IX, X–XVI and two declarations by George I Rákóczi. Ten pages, 295 lines, 5,514 number groups, 756 cipher words. Files: `transcription_036_038_041_treaty.txt`, `decryption_036_038_041_treaty.txt`, `reading_036_038_041_treaty.md`, `translation_036_038_041_treaty_en.md`, `variants_treaty.md`, `key_additions_treaty_2026-12-24.tsv`.
+
+- Read with `key.tsv` unchanged: 748 of 756 words before any clear text was opened (the contributor's record). Counted on the key alone it is 745 (0.985), because three of the 748 were put right from the clear copy. 687 words come straight off the key; 61 rest on a number that is wrong, damaged, missing or one too many, each listed in the reading.
+- New code words: 253 February, 259 August, 5900 Germany. A run of twelve months from 252 to 263 is an inference.
+- The text was known. A clerk's clear copy lies in the same enclosure (images 42R–48L), and Szilágyi printed the treaty and the two declarations in 1874 (pp. 254–263, 288–289). `variants_treaty.md` gives the differences as the contributor reports them.
+- Corrected in the filed files of image 37: P37L_L03 group 19 is 56, not 66 (*bonorum*); the heading on 37L is VII; 37R ends in *ii*, the start of *iisque* on 38L.
+- Review: all groups looked up again with `scripts/decrypt.py`. The scans, the clear copy and the print were not opened (the image server was not available).
+- 49 is written once (P41L_L12 group 22) where r is needed; taken as a slip, its own value stays open.

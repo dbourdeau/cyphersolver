@@ -1,0 +1,248 @@
+{
+ "schema_version": 1,
+ "target": "breze1635",
+ "title": "Louis XIII to the marshal de Brézé: two letters in jargon words, 6 April 1635 and 7 December 1636",
+ "documents": [
+  {
+   "id": "1635",
+   "read": "read in part",
+   "shelfmark": "Private hands; Christie's Paris, online sale 21072, lot 53 (2022)",
+   "date": "6 April 1635",
+   "year": 1635,
+   "country": "France",
+   "route": "Saint-Germain-en-Laye → marshal de Brézé",
+   "places": {
+    "from": "Saint-Germain-en-Laye",
+    "to": "unknown"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 172,
+    "distinct": 100,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1635.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://scienceblogs.de/klausis-krypto-kolumne/2022/11/21/wer-kann-diesen-brief-von-ludwig-xiii-dechiffrieren/",
+    "image_quality": "fair",
+    "notes": "By the contributor's AI tools; clear words included in the count of words."
+   }
+  },
+  {
+   "id": "1636",
+   "read": "read in part",
+   "shelfmark": "Private hands; Christie's London, sale 7411, lot 410 (3 July 2007)",
+   "date": "7 December 1636",
+   "year": 1636,
+   "country": "France",
+   "route": "Noisy → marshal de Brézé",
+   "places": {
+    "from": "Noisy",
+    "to": "unknown"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 88,
+    "distinct": 67,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1636.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.christies.com.cn/lot/lot-4940033",
+    "image_quality": "fair",
+    "notes": "By the contributor's AI tools; clear words included in the count of words."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Jargon code: each French word is replaced by one other word, real or invented, with the French endings kept; small words partly in clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 124,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25",
+  "human_role": "Andrew Sabo directed the work with AI agents. No specialist has checked the hands or the reading.",
+  "models": [
+   "Claude (version not stated)"
+  ],
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Cipherbrain comments (one word, ferré = frère) and Tomokiyo's provisional transcription; no reading found."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "transcription"
+  ],
+  "tools": [
+   "decode.py",
+   "reproduce.py (contributor's)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Contributor: both letters transcribed from the images online.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "Contributor: whole-word jargon with French endings; small words from grammar, then set phrases, then inflected forms of one root.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Contributor: values fixed on 1635 applied to 1636, 10 words in 19 places, beat 20,000 shuffles (z 3.9). Not rerun in the review.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review: decoding and counts repeated (142 of 216 grade A); letter of 1635 compared by eye with the images on Cipherbrain.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Values found from the grammar and the repeated phrases of the two letters; no key or clear text.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.657,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "decode.py: grade A words, 99 of 147 and 43 of 69 code words. Grade B words, names and unread words are holes.",
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "Whole-word code: the letter-pairs test does not apply. See the control step."
+  },
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "With AI tools (issue #3681, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3681"
+   }
+  ],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "40 unread code words and 27 chosen by sense",
+    "blocker": "workable",
+    "detail": "A third letter in the same jargon would settle many."
+   },
+   {
+    "item": "names Capitulo, Astolfe, Stercol, Stellée",
+    "blocker": "workable",
+    "detail": "Brézé's correspondence of spring 1635 not searched."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1635",
+    "label": "Louis XIII, Saint-Germain-en-Laye, 6 April 1635",
+    "transcription": "transcription_1635.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fr",
+    "summary": "The King thanks Brézé for something at Spire and speaks of a person called Capitulo, whom he has warned and wants kept away from a brother.",
+    "cipher_words": 147,
+    "holes": 48,
+    "read_share": 0.673,
+    "note": "Code words only; grade B words, names and unread words are holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #3681 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read in full: the frame of each sentence is connected French, and most verbs and nouns are open or chosen by sense. Compared with the images by eye."
+    }
+   },
+   {
+    "doc": "1636",
+    "label": "Louis XIII, Noisy, 7 December 1636",
+    "transcription": "transcription_1636.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fr",
+    "summary": "The King is pleased with the good will of Brézé and asks for letters to be watched and seized.",
+    "cipher_words": 69,
+    "holes": 26,
+    "read_share": 0.623,
+    "note": "Code words only; grade B words, names and unread words are holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #3681 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read in full: connected in the first half, with whole clauses open in the second. Image not opened."
+    }
+   }
+  ]
+ }
+}

@@ -2,7 +2,7 @@
 import re,random,json
 exec(open('tests.py').read().split("pos=[")[0])
 G=[[63,38,67,90,26,86],[70,77,81,38],[26,44,28,10],[46,45,63,81,81,44,29],[97,93,66,37],[97,81,6,7],[94,84,14],[20,45,38],[45,90,87,29],[74,97,81,26]]
-T='/Users/bdudout/Documents/cypher/_shared/cyphersolver/targets/'
+T='targets/'
 def tsv(f):
     k={}
     for l in open(f):

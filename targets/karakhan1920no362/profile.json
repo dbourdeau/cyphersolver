@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "target": "karakhan1920no362",
+  "title": "Lev Karakhan to Viktor Kopp, SALAMBO radiogram 362 of 27 November 1920 (Catalogue 12123)",
+  "documents": [
+    {
+      "id": "12123",
+      "read": "read in part",
+      "date": "1920-11-27",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.660 part 6, PDF p. 34, folio 614, Moscow service no. 475 w. 57, radiogram no. 362 (nr. 9104)",
+      "country": "Soviet Russia",
+      "route": "Lev Karakhan (Moscow) -> Viktor Kopp (Berlin, Lutzow-Ufer 1)",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble and closing survive on the Polish intercept sheet; no printed plaintext found in DVP SSSR Vol. III."
+      },
+      "length": {
+        "tokens": 183,
+        "distinct": 23,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=34",
+        "image_quality": "good",
+        "notes": "Transcribed from WBH page 34 scan and reconciled letter-by-letter against the repository's prior two-pass blind transcription research/hunt_2026-12-22/wbh_a/transcripts/r54.passA.txt, r54.passB.txt, and r54.merged.txt (36 five-letter groups plus 3-letter final group 'tot' = 183 grid cells matching indicator 70183; four unreceived letters in group 21 '----d' recorded as '?'; crossed-out 'rd.' before 'rndup' omitted)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 13-column irregular columnar transposition of Latin-transliterated Russian (SALAMBO 70183, 183 cells, reusing SALAMBO key prefix 70).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 23,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked dbourdeau/cyphersolver catalogue.json, SOLVED_CATALOGUE.md, research/hunt_2026-12-22/wbh_a/transcripts/r54.* (blind transcription without decipherment), DVP SSSR Vol. III (istmat.org/node/30106), DECODE, Cryptiana, and HistoCrypt proceedings; no prior reading of radiogram 362 (nr. 9104) found. The shared 13-column SALAMBO key prefix 70 was previously recovered by Feng-Yi (Hamilton) Wang (agp1p7) with AI collaboration (Gemini) on sibling telegram kopp1920no642 (Catalogue 11178, SALAMBO 70109)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed sharded archival decipherment and verification; AI collaborator (Gemini) inspected the WBH scan, reconciled all 183 cells against the project's prior two-pass blind transcription r54.passA.txt / r54.passB.txt / r54.merged.txt, applied SALAMBO key prefix 70, aligned the Russian and English readings, and ran all four validation gates.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "docs/_check_profile.py",
+      "docs/_replay.py",
+      "docs/_check_reading.py",
+      "targets/karakhan1920no362/control.py"
+    ],
+    "sessions": 2,
+    "first_date": "2026-12-24",
+    "last_date": "2026-12-24"
+  },
+  "solution": [
+    {
+      "date": "2026-12-24",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 6, PDF p. 34 (folio 614, SALAMBO 362) from the scan and reconciled all 21 differing positions against the project's prior two-pass blind transcription r54.passA.txt / r54.passB.txt / r54.merged.txt, adopting 17 readings that match the scan and decode directly into Russian.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "solver",
+      "technique": [
+        "key matching",
+        "language-model scoring"
+      ],
+      "what": "Applied the 13-column SALAMBO key prefix 70 ([8, 4, 5, 3, 0, 7, 12, 1, 6, 10, 11, 9, 2], first recovered on sibling kopp1920no642 / Cat. 11178) directly with zero free parameters; verified no single column swap improves Russian bigram log-likelihood.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "reading",
+      "what": "Aligned all 183 cells to Russian and English readings (14/24 counted words exact, 9 bracket-marked Morse/transliteration repairs, 1 unread garbled span, plus 3 missing-letter '?' spans classified as no-value and 8 exact proper-noun x markers).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified mechanical replay (docs/_replay.py --check, 14/24 exact, 0.0% unmarked diff) and 5,000-trial non-circular random 13-column permutation control (pure trigram LM z = 7.22, combined z = 18.01, 0/5000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "Applied zero-parameter SALAMBO key prefix 70 (13-column order [8, 4, 5, 3, 0, 7, 12, 1, 6, 10, 11, 9, 2]) recovered on sibling telegram kopp1920no642 (Catalogue 11178, indicator 70109).",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-24",
+        "note": "SALAMBO prefix-70 key application, scan reconciliation, Russian reading, English translation, replay, and 5,000-permutation control, with Gemini"
+      },
+      {
+        "who": "bourdeau",
+        "role": "transcription",
+        "date": "2026-12-22",
+        "note": "Two-pass blind transcription of CAW-WBH I.301.8.660 part 6 p. 34 (research/hunt_2026-12-22/wbh_a/transcripts/r54.passA.txt, r54.passB.txt, r54.merged.txt), from which 17 letter readings were adopted"
+      },
+      {
+        "who": "agp1p7",
+        "role": "key or decipherment used",
+        "date": "2026-12-19",
+        "note": "SALAMBO prefix-70 13-column transposition order [8,4,5,3,0,7,12,1,6,10,11,9,2] recovered on sibling radiogram kopp1920no642 (Cat. 11178), with Gemini"
+      }
+    ],
+    "fraction_read": 0.518519,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "14 of 27 words exact (51.9%), with every unread span counted as a hole. docs/_replay.py and replay.py give 14 of 24 (58.3%): 9 marked Morse/transliteration repairs and 1 unread garbled span ('sizanrshestq') = 10 holes; 3 additional unreadable spans containing missing-transmission dashes ('?' from group 21 '----d') are classified as no-value (open codes) by docs/_replay.py and excluded from the 24-word denominator (8 exact proper-noun x markers also excluded).",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-24",
+      "model": "Independent Russian Latin-transliteration trigram LM + diplomatic lexicon (control.py)",
+      "file": "decryption.txt",
+      "tokens": 183,
+      "types": 23,
+      "tokens_per_type": 7.957,
+      "score": -3.207823,
+      "nulls": {
+        "permutation": {
+          "n": 5000,
+          "mean": -3.745293,
+          "sd": 0.074448,
+          "max": -3.47325,
+          "z": 7.22,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular random 13-column permutation control (targets/karakhan1920no362/control.py): pure trigram LM z = 7.22 (0/5000 exceedances); combined trigram + independent diplomatic lexicon z = 18.01 (0/5000 exceedances)."
+    },
+    "key_evidence": "Zero-parameter reuse of SALAMBO key prefix 70 ([8, 4, 5, 3, 0, 7, 12, 1, 6, 10, 11, 9, 2]) produces continuous Russian diplomatic prose across row boundaries; pure trigram 5,000-permutation control yields z = 7.22 (0/5000 >= real).",
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Four missing letters in group 21 ('----d') and Morse reception garbles in courier surname and intermediate clause",
+        "blocker": "needs-physical-access",
+        "detail": "Recovering the exact courier surname and intermediate 35-letter clause requires a cleaner archival witness in Moscow (AVP RF) or Berlin/Warsaw duplicate intercept sheets."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "12123",
+        "label": "Catalogue 12123 · 1920-11-27 · Lev Karakhan (Moscow) -> Viktor Kopp (Berlin)",
+        "state": "read in part",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "page034.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "Lev Karakhan (Moscow, nr. 9104, 27 November 1920) instructs Viktor Kopp in Berlin that two valuable packages sent by courier must be issued not to Sokolsky as indicated in the inventory, but to Sikorsky, and directs Kopp to correct the inventories and report to Slivkin.",
+        "cipher_words": 27,
+        "holes": 13,
+        "read_share": 0.518519,
+        "note": "14 of 27 words exact, 13 holes. docs/_replay.py counts 14 of 24 (58.3%): 9 marked Morse/transliteration repairs and 1 unread garbled span ('sizanrshestq') = 10 holes; 3 additional spans containing missing '?' dashes from group 21 are classified as no-value by docs/_replay.py and excluded from the 24-word denominator (8 exact proper-noun x markers also excluded).",
+        "reading_review": {"grade": "B", "by": "PR review of #3570 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian from \"two valuable packages\" to the end; the courier name and the clause before it are not read. 14 of 27 words exact, 9 repaired in brackets, 4 spans open. The groups were compared with the scan (part 6, p. 34): no difference that changes a word."}
+      }
+    ]
+  }
+}

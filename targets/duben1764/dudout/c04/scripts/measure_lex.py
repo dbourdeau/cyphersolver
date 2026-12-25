@@ -2,8 +2,8 @@
 K0 = key_c03 + c03b_ajouts (gelés le 12/11) ; N = valeurs nouvelles/corrigées dérivées de C (121-122R) seulement.
 Mesure sur H = 123R + 124L (transcription de Daniel gelée)."""
 import sys,json,re,gzip,random,statistics
-BASE='/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/lovisa-ulrika-1764/cryptanalysis/'
-LEX='/Users/bdudout/Documents/Veille cyber/_shared/cyphersolver/lang/lexicons/fr.json.gz'
+BASE='$WORK/lovisa-ulrika-1764/cryptanalysis/'
+LEX='lang/lexicons/fr.json.gz'
 K0=json.load(open(BASE+'c03/construction/key_c03.json')); K0.update(json.load(open(BASE+'c03/construction/c03b_ajouts.json')))
 N=json.load(open(sys.argv[1]))
 lex={w for w,c in json.load(gzip.open(LEX)).items() if len(w)>=4 and c>=2}

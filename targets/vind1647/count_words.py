@@ -12,8 +12,8 @@ HOLE = {61: 'nqpghp -> grende: "trende" (three) wanted; the first sign is clearl
         68: 'Wuxootpd -> staffueh: "staffued" (stavet) wanted; the same d/h slip',
         74: 'mgofqh -> inford: "indført"? not settled',
         22: 'papqzpq -> exercer: "exercere" wants a supplied final e',
-        2: 'yqfhpq -> broder: the second sign was re-read y -> q after the solve, on the sense alone (frozen reader y, blind reader g or q)',
-        72: 'xkkp -> alle: the second sign was re-read d -> k after the solve, on the sense alone (frozen reader d or k, blind reader h, k or d)'}
+        2: 'ygfhpq -> bnoder: "broder" wanted; the second sign is g (= n) for the blind reader of 26 Nov, one copy of 23 Dec 2026 and a person; frozen reader y, the other copy q',
+        72: 'xhkp -> adle: "alle" wanted; the second sign is h (= d) for the blind reader of 26 Nov, one copy of 23 Dec 2026 and a person; frozen reader d or k, the other copy k'}
 DOUBT = {45: 'thm (udi): first sign t in the first transcription, l in the blind one (then "kdi", a hole); counted read; both copies of 23 Dec 2026 have t',
          73: 'yfnWuxootpq (bogstaffuer): first sign of line 12 e in the two readings of 26 Nov 2026 (then "bogstapfuer", a hole), o in both copies of 23 Dec 2026; counted read'}
 

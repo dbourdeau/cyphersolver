@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "target": "marburg1572",
+ "title": "An alchemist's recipe book with the ingredients in cipher, Marburg, Ms. 25, about 1572",
+ "documents": [
+  {
+   "id": "ms25",
+   "read": "read",
+   "shelfmark": "Marburg, Universitätsbibliothek, Ms. 25, ff. 1r-100r and 120v",
+   "year": 1572,
+   "date": "about 1572",
+   "country": "Holy Roman Empire",
+   "language": "Latin; German",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1574,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Marburg IIIF images (eb/2022/0015), transcribed twice by the contributor's model",
+    "image_quality": "good",
+    "notes": "Written by letter names. The catalogue date is about 1572. The contributor counts 1,696 signs, end marks included."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for one letter: 18 signs, with bars and hooks for the usual Latin endings. F and V share a sign, C and K too.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Inside the front cover an 18th-century hand wrote \"Chiffre dieses Ms.\" with a table of 19 signs over their letters. The library catalogue (Heyne 2002, pp. 113-116) mentions \"Chiffren\" there and leaves the cipher words of its extracts unread, as the contributor reports. No reading of the text was found.",
+   "found": "during attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "Jacob Houtrouw directed the work and sent it (issue #3657). No person has compared the signs with the images.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6): key, transcription, reading and translation; Claude Fable 5.2: choice of the book",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "what": "F. 19r: a powder is mixed \"cum [six signs] tua ieiuno stomacho\", which asks for saliva; terre tenacis, argentum vivum, vitrioli and nucis followed.",
+   "result": "worked",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "prediction",
+   "what": "Contributor: the time-stamped key on pages not used to find it: 143 of 188 words of four signs or more (76%; pass mark 75%; as reported).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Contributor: the table in the cover, opened afterwards, agrees in 14 signs; two were corrected and B, D, H and P were already found from the pages (as reported).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Maintainers: f. 19r and the table inside the cover compared with the Marburg images; the words tried there agree, and the table gives the same letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1515 tokens, 18 types, la-letters order 4: reading -2.705 per letter; random keys -5.819 (z 4.2); key annealed onto shuffled ciphertext best -3.898 (mean -3.976, z 27.6); annealer on the real text -2.686. Verdict: underdetermined.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The clear words of the recipes gave the first cipher words. A key also stands in the book; by the contributor's time stamps it was opened after the key had been made.",
+  "key_evidence": "The old table inside the cover gives the same letters.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "fraction_read": 0.956,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 258 of 270 words; 12 are not read or doubtful",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Key, transcription, reading and translation, with Claude Opus 5.6 (issue #3657)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Five words not read: adebasi, cegi, otod, naticum, slegl",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "Seven doubtful words: gemeni, ac, sang~, rat (twice), cernem, lue~",
+    "blocker": "open-codes"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ms25",
+    "label": "The sentences with cipher words",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 0.956,
+    "cipher_words": 270,
+    "holes": 12,
+    "summary": "Recipes for false silver, solvents and medicines; the metals and drugs are in cipher.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3657 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The cipher words are ingredients that the sentences ask for. The clear Latin is faulty and was read once, so it carries doubts of its own. One leaf compared with the scan."
+    },
+    "cipher_markup": "**"
+   }
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "model": "la-letters",
+   "file": "validation.tsv",
+   "tokens": 1515,
+   "types": 18,
+   "tokens_per_type": 84.17,
+   "score": -2.705,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.819,
+     "sd": 0.735,
+     "max": -4.338,
+     "z": 4.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.976,
+     "sd": 0.046,
+     "max": -3.898,
+     "z": 27.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.686,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -2.705; polyphony 0.0; 258 unread tokens left out; annealer on the real text from random keys reached -2.686"
+  }
+ }
+}

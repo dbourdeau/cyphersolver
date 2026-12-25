@@ -1,6 +1,6 @@
 # gonzalezcosio1908: ten cipher telegrams of the Ministry of War to the commander at Chihuahua, 27 June - 13 July 1908
 
-Status: read in part. 149 of 180 word places (82.8%) by the strict count of the read bar, where a corrected word and an open code are holes. 150 of the 171 words spelt in letters (87.7%) are exactly what the key gives; 21 need a correction, nearly always one figure or one dropped letter; code numbers above 61 stand open in 9 places (7 different numbers), and 29 in one more. jl04 is the weakest (4 of 8 words).
+Status: read in part. 151 of 181 word places (83.4%) by the strict count of the read bar, where a corrected word and an open code are holes. 152 of the 173 words spelt in letters (87.9%) are exactly what the key gives; 21 need a correction, nearly always one figure or one dropped letter; code numbers above 61 stand open in 9 places (7 different numbers), and 29 in one more. jl04 is the weakest (4 of 8 words).
 Method: key recovered from ciphertext-only (cribs from the clear words between the numbers); the one decipherment of the time was used only as a check.
 Catalogue: 11488.
 
@@ -14,7 +14,7 @@ Archivo Histórico de la Secretaría de la Defensa Nacional, Fondo Operaciones M
 | j27b | 27 June 1908, no. 315 | José M. Mier | 22 | 69 |
 | jl02a | 2 July 1908, no. 89 | G. Cosío | 40-41 | 109 |
 | jl02b | 2 July 1908, no. 65 | G. Cosío | 42 | 64 |
-| jl03 | 3 July 1908, no. 11 | José Mier | 51-52 | 103 |
+| jl03 | 5 July 1908, no. 11 | José Mier | 51-52 | 103 |
 | jl04 | 4 July 1908, no. 172 | G. Cosío | 48 | 55 |
 | jl06 | 6 July 1908, no. 219 | José M. Mier | 58-59 | 123 |
 | jl09 | 9 July 1908, no. 10 | José M. Mier | 72 | 76 |
@@ -25,7 +25,7 @@ Archivo Histórico de la Secretaría de la Defensa Nacional, Fondo Operaciones M
 
 These are the capital's side of the Palomas rising of June-July 1908, when bands of the Partido Liberal Mexicano struck across the border (Viesca, Las Vacas, then Palomas on 1 July). Other telegrams in the same folder, from the commanders in the field, are read in #3083/#3084 (Ballesteros, Ciudad Juárez) and #3112 (Sapién, Palomas); these are the orders that answered them.
 
-On 27 June the ministry sends fifty men of the 18th to Casas Grandes "because a party of rebels seems to have appeared there", and lets the commander reinforce Ciudad Juárez with sixty more. On 2 July it calls the report of an attack on Juárez "by a thousand men" one "which this Ministry thinks unbelievable" (*inverosímil*) and wants its source. On 3 July 18,000 and 8,000 cartridges go north by rail. On 6 July fifty prisoners are to be brought from Casas Grandes under escort. On 9 July the ministry asks what the commander thinks of the record of Santana Pérez of Yepómera, district of Guerrero. On 13 July the Third Corps of Rurales is sent toward Casas Grandes because the Mexican consul in El Paso reports arms being smuggled in that way.
+On 27 June the ministry sends fifty men of the 18th to Casas Grandes "because a party of rebels seems to have appeared there", and lets the commander reinforce Ciudad Juárez with sixty more. On 2 July it calls the report of an attack on Juárez "by a thousand men" one "which this Ministry thinks unbelievable" (*inverosímil*) and wants its source. On 5 July 18,000 and 8,000 cartridges go north by rail. On 6 July fifty prisoners are to be brought from Casas Grandes under escort. On 9 July the ministry asks what the commander thinks of the record of Santana Pérez of Yepómera, district of Guerrero. On 13 July the Third Corps of Rurales is sent toward Casas Grandes because the Mexican consul in El Paso reports arms being smuggled in that way.
 
 ## The cipher
 
@@ -48,14 +48,14 @@ Numbers above 61 stand for words: 79 is *Regimiento* (pencil over it on PDF 83, 
 
 1. Clear words around the numbers gave cribs: **13.37.15.22.45.48.38** between *una* and *de* is *partida*; **16.10.35.32.60.23.33.2.33.3** after it *revoltosos*; **49.37.15.22.20.49.57.31.2** after *mil* is *cartuchos*.
 2. Letters fell into short runs of numbers (p 13, a 37, r 15, ...), which gave most of the table above; the rest followed from words.
-3. `control.py`: the key scores -2.560 against a mean of -4.805 and a best of -3.964 for 5,000 shufflings (z = 9.1). The key built from the first four telegrams only (47 numbers) scores -2.582 on the other six, against a best of -3.696 (z = 8.7). This split was chosen after the reading, so it is not a pre-registered test.
+3. `control.py`: the key scores -2.565 against a mean of -4.805 and a best of -3.962 for 5,000 shufflings (z = 9.1). The key built from the first four telegrams only (47 numbers) scores -2.582 on the other six, against a best of -3.696 (z = 8.7). This split was chosen after the reading, so it is not a pre-registered test.
 4. Check from outside: PDF 83 (jl10) has a pencil decipherment of the time over every number, and PDF 85 a pencil clear copy of the same telegram. Read after the key was fixed, it gives the same letters on all 47 numbers (*no es conveniente que disponga Ud. que el primer cuadro Regimiento se mueva de Durango*) and supplies *Regimiento* for 79. PDF 51 (jl03) has faint pencil letters over the first eight numbers, *e m b a r c a n*, which also agree with the key.
 
 Transcription by Anthropic Claude from the PDF at 170 dpi; every misfit was looked at again on an enlarged crop (PDF 19, 40, 48, 51, 72, 101). One reader, not blind. No check by a person.
 
 ## Statistical validation
 
-`docs/_validate.py` (22 Dec 2026), on `validation.tsv` (846 numbers with a letter value, 55 different numbers; the key's own output, corrections not used; written by `mk_validation.py`), model es-modern: **pass**. The key scores -2.243 per letter; 200 random keys of the same kind average -6.724 (z = 9.7); keys fitted to shuffled text reach -3.411 at best. The test was run after the reading and is not a held-out test. It supports the key, not the open code numbers or the corrected words.
+`docs/_validate.py` (rerun 25 Dec 2026), on `validation.tsv` (847 numbers with a letter value, 55 different numbers; the key's own output, corrections not used; written by `mk_validation.py`), model es-modern: **pass**. The key scores -2.242 per letter; 200 random keys of the same kind average -6.724 (z = 9.7); keys fitted to shuffled text reach -3.416 at best. The test was run after the reading and is not a held-out test. It supports the key, not the open code numbers or the corrected words.
 
 ## Transcription doubts
 
@@ -65,7 +65,7 @@ Transcription by Anthropic Claude from the PDF at 170 dpi; every misfit was look
 - `j27a.p19` "juez", 58.17.10.24 - read: `17`; the sense wants 18-20; checked: image, enlarged crop, decode
 - `jl02a.p40` "su mando", first numbers - read: `2.19`, the 1 written over another figure; checked: image, enlarged crop, decode
 - `jl02a.p40` "se ... irá", 29.15.36 - read: `29`; no letter wanted there; checked: image, enlarged crop, decode
-- `jl02b.p42` "por", 14.13.31.15 - read: `14.13`, *p* twice; checked: image, decode
+- `jl02b.p42` "informar por", 17.13.31.15 - read: `17.13.31.15` (first read 14.13, *p* twice; corrected after review: the page has 17 = r), so *e informar por esta vía*; checked: image, decode, B. Dudout (independent reading)
 - `jl03.p51` "ferrocarril", 31.50.16 - read: `50`; the sense wants 37-39; checked: image, enlarged crop, decode
 - `jl03.p51` "dieciocho", 46.42.49 - read: `42`; the sense wants 31-33; checked: image, enlarged crop, decode
 - `jl03.p51` "tercer", last number - read: `14`; the sense wants 15-17; checked: image, enlarged crop, decode
@@ -76,11 +76,11 @@ Transcription by Anthropic Claude from the PDF at 170 dpi; every misfit was look
 - `jl06.p59` "mandó", 50 - read: `50`; the sense wants 47 or 48; checked: image, decode
 - `jl09.p72` "pueblo", 8.51.10 - read: `51.10`, then nothing; the sense wants *blo*; checked: image, enlarged crop, decode
 - `jl09.p72` "Guerrero", "estado" - read: `53.18.9.17.15.10.17.31` and `10.2.23.39.47.32`; the first transcription had 3, 11, 21 and 44, corrected in the review of PR #3158 on an enlarged image; checked: image, enlarged crop, decode
-- `jl03.p51` date - read: 3 July; the figure may also be a 5; checked: image, decode (the text does not decide it)
+- `jl03.p51` date - read: 5 July (first read 3); the figure has a flat top stroke made apart from the bowl, like the 5s in 15 and 50 on the same form, while the 3 of 37 there has a round top; checked: image at 400 dpi, decode (the text does not decide it, and the low number, 11, does not either)
 - `jl13.p101` "Casas Grandes", 39.X.38 - read: a stroke read as `1`; and 53.2.37, read `2`, the sense wants 15-17; checked: image, enlarged crop, decode
 - `jl13.p101` "cónsul", 31.41.2 - read: `41`, the second figure struck through; checked: image, enlarged crop, decode
 
-Clear words are given as written, also where they look wrong: *Hante* and *es del Fosan* (jl09) seem to stand for "de los ante-" and "del José San-"; *exc* (jl13) is struck through on the page; *es* after *Yepom* (jl09) may be a slip for *era*.
+Clear words are given as written, also where they look wrong: *es del Fosan* (jl09) seems to stand for "del José San-"; what was first read as the clear word *Hante* is the group 11 (*y*) followed by the clear *ante* (B. Dudout), so *formado y antecedentes*; *exc* (jl13) is struck through on the page; *es* after *Yepom* (jl09) may be a slip for *era*.
 
 ## Remaining gaps
 

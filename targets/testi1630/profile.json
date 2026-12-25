@@ -98,8 +98,8 @@
   },
   {
    "id": "c13",
-   "read": "read in part",
-   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera T, Testi, Fulvio, cc. 13-15, c. 13r",
+   "read": "read",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera T, Testi, Fulvio, cc. 13-15, cc. 13r-14r",
    "date": "22 February 1630",
    "year": 1630,
    "country": "Italy",
@@ -108,24 +108,25 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "separate folio"
+     "separate folio",
+     "printed edition"
     ],
-    "source": "c. 15, a clear copy in a later hand; it covers the rest of c. 13r, c. 13v and c. 14r, which are not transcribed.",
-    "partial": true
+    "source": "c. 15, a clear copy in a later hand covering the whole letter; M. L. Doglio, Lettere, vol. 1 (1967), no. 210, which omits the additional passage about the Pope found in the cipher and c. 15v."
    },
    "length": {
-    "tokens": 289,
+    "tokens": 1952,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription_cc13r_1630-02-22_lines1-8.txt",
+    "file": "transcription_cc13-14_1630-02-22.txt",
     "distinct": 20
    },
    "transcription": {
     "by": "llm from images",
     "source": "Lodovico IIIF images, full resolution",
     "image_quality": "good",
-    "notes": "First 8 cipher lines only, the held-out passage. 287 signs and 2 lost."
-   }
+    "notes": "Full cipher in 57 text rows. First 8 rows are the existing held-out transcription; the other 49 are corrections of observed_cc13-14_shape_pass.json, an independent shape-first pass, with every non-match recorded in retranscription_log_cc13-14.tsv and reviewed on native-resolution crops against c. 15 and Doglio no. 210. 1952 sign positions, including the 2 damaged positions retained in the first 8 rows."
+   },
+   "pages": 3
   },
   {
    "id": "c16",
@@ -435,9 +436,9 @@
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "where": "Later clear copies at c. 15 and c. 22 of Lettera T cover c. 13-14 and c. 23r; the writer could read this cipher. All seven 1630 letters are printed in clear: M. Parenti, Lettere inedite di Fulvio Testi, Memorie di religione, di morale e di letteratura, ser. II, XIII (1842) and XV (1843), and M. L. Doglio, Fulvio Testi, Lettere, vol. 1 (Laterza 1967), nos. 205-207, 210, 211, 213, 216 (found 17 Nov 2026, after the reading; see dudout/README.md). The 1636 letter and the Forni and Ottonelli letters are not in Doglio. Nothing in the readings was taken from the print (integration review of PR #752, 27 Nov 2026).",
+   "where": "Later clear copies at c. 15 and c. 22 of Lettera T cover c. 13-14 and c. 23r; the writer could read this cipher. All seven 1630 letters are printed in clear: M. Parenti, Lettere inedite di Fulvio Testi, Memorie di religione, di morale e di letteratura, ser. II, XIII (1842) and XV (1843), and M. L. Doglio, Fulvio Testi, Lettere, vol. 1 (Laterza 1967), nos. 205-207, 210, 211, 213, 216 (found 17 Nov 2026, after the reading; see dudout/README.md). The 1636 letter and the Forni and Ottonelli letters are not in Doglio. The November readings did not use the print (integration review of PR #752, 27 Nov 2026); the 19 December 2026 completion of cc. 13r-14r expressly used the clear copy c. 15 and Doglio no. 210.",
    "found": "after reading",
-   "used": false
+   "used": true
   },
   "inputs": [
    "images",
@@ -454,7 +455,7 @@
    "AI language-model agents (WAINUT), viewing the images"
   ],
   "first_date": "2026-11-02",
-  "last_date": "2026-11-03"
+  "last_date": "2026-12-19"
  },
  "solution": [
   {
@@ -570,14 +571,29 @@
    "what": "Retrospective comparison of 576 assignments for 20 and 2u per letter. See ottonelli/ovals.py. No held-out score.",
    "result": "worked"
   },
-  {"date": "2026-12-15", "kind": "verification", "what": "Independent AI blind transcription and decode of c. 11r ll. 4-11 (287 signs counting the l. 9 divider) from the stitched Estense tiles (minimumnz with Gemini 4 Neon, issue 2426): all eight decoded lines identical to decryption_cc11r_1630-02-15.txt; per-line sign counts reproduced here from the transcription file. Second sign-level check of c. 11r only. No person checked the scans; scan not opened here.", "result": "worked", "technique": ["other"]}
+  {"date": "2026-12-15", "kind": "verification", "what": "Independent AI blind transcription and decode of c. 11r ll. 4-11 (287 signs counting the l. 9 divider) from the stitched Estense tiles (minimumnz with Gemini 4 Neon, issue 2426): all eight decoded lines identical to decryption_cc11r_1630-02-15.txt; per-line sign counts reproduced here from the transcription file. Second sign-level check of c. 11r only. No person checked the scans; scan not opened here.", "result": "worked", "technique": ["other"]},
+  {"date": "2026-12-19", "kind": "transcription", "what": "Full cipher of cc. 13r-14r transcribed in 57 text rows (1952 sign positions). The existing 8 held-out rows are unchanged; 49 further rows correct an independent shape-first observation, with every non-match logged in retranscription_log_cc13-14.tsv and checked on native-resolution crops against c. 15 and Doglio no. 210.", "result": "worked", "technique": ["plaintext matching"]},
+  {"date": "2026-12-19", "kind": "literature search", "what": "Doglio no. 210 covers the whole letter but omits the passage 'ma che del Papa ... si palesano' found in both the cipher and c. 15v, and recasts the following Forte Urbano sentence. Parenti 1843 was not checked for this difference.", "result": "worked"},
+  {"date": "2026-12-19", "kind": "verification", "what": "scripts/check_decryption.py reproduced all 57 full-letter rows with zero differences. Doglio comparison for the full decode: 1766/1838 normalized letters in order (0.961), best wrong-letter control 0.166 (no. 209). Reading count: 374/377 cipher words read, three marked repairs.", "result": "worked", "technique": ["plaintext matching", "statistical test"]},
+  {"date": "2026-12-19", "kind": "verification", "what": "Forni native-crop review: c. 72r's four corrections supported. c. 53r diuete and final H remain unresolved. c. 54r dimorato proposed as {dimostrato} (omitted s), probable only; Curequi/qurequi attested in cipher and period clear text but unidentified. No read-share change.", "result": "partial"},
+  {"date": "2026-12-19", "kind": "literature search", "what": "Forni/Cioli/Curequi variants and Modena inventories searched for external copies: no identification for Curequi or H. Ottonelli Naples inventory host unreachable. Capasso on Ottonelli in Naples and Turchi's abstract on the 1647 turn to France checked; neither identifies 176 or the payment.", "result": "failed"},
+  {"date": "2026-12-19", "kind": "crib", "what": "Ottonelli full clear context and native digit crops: literal 600 + fani. {600 fanti} retained only as a contextual proposal, not a secure key expansion or troop-number inference. 176 and the functions of 37 remain open.", "result": "partial", "technique": ["crib testing", "repeat/pattern analysis"]}
  ],
  "outcome": {
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
+  "parts": [
+   {
+    "label": "cc. 13r-14r completed 19 December 2026",
+    "records": "c13",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "The later clear copy c. 15 covers the whole letter, and Doglio no. 210 prints it. The independent shape-first pass was corrected against those witnesses and native-resolution crops; the existing Bolognesi key was then replayed."
+   }
+  ],
   "first_break": false,
-  "method_basis": "Bolognesi only, c. 23r aligned to the later clear copy c. 22 and tested on c. 13r against c. 15r. Forni uses the rendering on c. 54r with a separate test on c. 53r. The partial Ottonelli numerical key comes from Italian cribs suggested by adjoining clear text and repetitions within the same two letters. Both letters informed the key. Neither was held out.",
+  "method_basis": "Bolognesi only, c. 23r aligned to the later clear copy c. 22 and tested on c. 13r against c. 15r. Forni uses the rendering on c. 54r with a separate test on c. 53r. The partial Ottonelli numerical key comes from Italian cribs suggested by adjoining clear text and repetitions within the same two letters. Both letters informed the key. Neither was held out. The 19 December 2026 completion of cc. 13r-14r is a separate part, read from the existing decipherment at c. 15 and Doglio no. 210, with an independent shape-first observation file and correction log.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -653,11 +669,6 @@
   ],
   "gaps": [
    {
-    "item": "Rest of c. 13r, c. 13v and the cipher of c. 14r",
-    "blocker": "not-attempted",
-    "detail": "The images are good and c. 15 covers them, so this is a transcription job."
-   },
-   {
     "item": "c. 4 (25 Oct 1642) and cc. 5-6 (25 May 1647), to Francesco Ottonelli, Lettera F, Francesco I, duca di Modena",
     "blocker": "too-short",
     "detail": "Ottonelli numerical key recovered in part. Open groups include 51, the proposed 600 and the underlined 176. See ottonelli/README.md."
@@ -675,10 +686,10 @@
    {
     "item": "Forni letters c. 53r, c. 54r, c. 72r: words left open",
     "blocker": "too-short",
-    "detail": "Read 17 Nov 2026 (dudout/forni). Open: [diuete] and the sign H at the end of c. 53r, [dimorato] and the name [qurequi] in c. 54r; each occurs once."
+    "detail": "Read 17 Nov 2026 (dudout/forni). Open: [diuete] and the sign H at the end of c. 53r and the name Curequi/qurequi in c. 54r; dimostrato in c. 54r is proposed but not secure."
    }
   ],
-  "notes": "first_break false for the seven 1630 letters: printed in clear by M. Parenti (Memorie di religione, di morale e di letteratura, ser. II, XIII 1842 and XV 1843) and M. L. Doglio (Lettere, vol. 1, 1967), found 17 Nov 2026 after the reading and not used for it. cc. 73-74 (1636) stays apart: not in Doglio, Parenti not opened, so whether it was printed is not known. The class does not change through PR #752; it follows the sure-word counts, settled at the write-up.",
+  "notes": "first_break false for the seven 1630 letters: printed in clear by M. Parenti (Memorie di religione, di morale e di letteratura, ser. II, XIII 1842 and XV 1843) and M. L. Doglio (Lettere, vol. 1, 1967), found 17 Nov 2026 after the reading and not used for it. cc. 73-74 (1636) stays apart: not in Doglio, Parenti not opened, so whether it was printed is not known. The class does not change through PR #752; it follows the sure-word counts, settled at the write-up. The 19 December 2026 cc. 13r-14r completion uses c. 15 and Doglio no. 210, unlike the November readings.",
   "texts": [
    {
     "doc": "c7r",
@@ -739,22 +750,26 @@
    },
    {
     "doc": "c13",
-    "label": "c. 13r, 22 Feb 1630, first 8 cipher lines",
+    "label": "cc. 13r-14r, 22 Feb 1630, full cipher",
     "reading_review": {
-     "grade": "A",
-     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
-     "date": "2026-11-03",
-     "note": "Read as sentences 3 Nov 2026. Only eight cipher lines were read, and they make coherent Italian about the marchese's offer of fifteen thousand foot and four hundred horse. The passage begins and ends mid-sentence because it is an extract. There are two weak spots: two lost signs restored as \"fi[n g]iunto\" and the doubtful clear word \"fermo\". The decryption file does not mark where the clear words \"Supponiamo che\" fall, but the reading places them correctly."
+     "grade": "B",
+     "by": "PR review of #2823 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Count and build scripts rerun: 374 of 377 cipher words, files rebuilt identical. Coherent Italian with three marked repairs; agrees with Doglio no. 210 (0.961 of letters) apart from the passage Doglio omits. B because the transcription was corrected against c. 15 and the print, and the signs were not checked on the image. Replaces a review made inside the contribution; an earlier review of 3 Nov 2026 covered the first eight lines."
     },
-    "transcription": "transcription_cc13r_1630-02-22_lines1-8.txt",
-    "decryption": "decryption_cc13r_1630-02-22_lines1-8.txt",
-    "reading": "reading_cc13r_1630-02-22_lines1-8.md",
-    "translation": "translation_cc13r_1630-02-22_lines1-8.md",
+    "transcription": "transcription_cc13-14_1630-02-22.txt",
+    "decryption": "decryption_cc13-14_1630-02-22.txt",
+    "reading": "reading_cc13-14_1630-02-22.md",
+    "translation": "translation_cc13-14_1630-02-22.md",
     "language": "it",
-    "state": "read in part",
-    "read_share": 1.0,
-    "summary": "The marchese di Villafranca has offered the Emperor and his ministers the duke's person and states, up to fifteen thousand foot and four hundred horse. Transcription job: c. 15 covers it. Held-out test of the key.",
-    "note": "Words 58: A 58, B 58, C 55. Read in part because only 8 lines are transcribed. read_share is the share of those lines."
+    "clear_markup": "*",
+    "state": "read",
+    "read_share": 0.992,
+    "cipher_words": 377,
+    "holes": 3,
+    "summary": "Villafranca's offers of troops were unauthorised. Modena argues that its soldiers are needed at home against neighbouring powers. The cipher and c. 15 include an additional passage on the Pope's intentions and Forte Urbano that Doglio no. 210 omits. The agent is to follow the court to Regensburg and remember the Mirandola business.",
+    "note": "374/377 cipher words read; 3 words have marked repairs (esi[to], fi[ng]iunto, fortificazi[oni]). Full cc. 13r-14r in 57 text rows. Reading review recorded 25 December 2026."
    },
    {
     "doc": "c16",
@@ -868,7 +883,7 @@
     "state": "read in part",
     "read_share": 0.892,
     "summary": "Forni has told no one of the Cioli business and would not have entered it without orders; letters in his own hand are known only to him and the person he dealt with.",
-    "note": "116/130 secure words; 128/130 including probable readings. A period clear rendering on the page supplied the training text."
+    "note": "116/130 secure words; 128/130 including probable readings. A period clear rendering on the page supplied the training text. dimorato stays open."
    },
    {
     "doc": "f72",
