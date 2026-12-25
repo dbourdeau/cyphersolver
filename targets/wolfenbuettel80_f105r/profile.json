@@ -59,7 +59,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "partial",
-      "where": "targets/wolfenbuettel80/NOTES.md (preliminary fragments only)",
+      "where": "targets/wolfenbuettel80/NOTES.md (already gives mercuricm, sulphurem, salem, fiat [suggested], solum, arso, sulpur)",
       "found": "before attempt",
       "used": false
     },
@@ -90,7 +90,7 @@
     {
       "date": "2026-12-25",
       "kind": "transcription",
-      "what": "Transcribed all 9 cipher groups (48 signs) on f. 105r at 2x zoom using targets/wolfenbuettel80/key.tsv sign labels, resolving L04a (f-iat), L04b (solem, correcting solum), and L05c (soluit-ur).",
+      "what": "Transcribed all 9 cipher groups (48 signs) on f. 105r at high zoom using targets/wolfenbuettel80/key.tsv sign labels, resolving L05c (soluit-ur) and checking the ambiguous 4th sign of L04b (4=e solem vs K=u solum).",
       "result": "worked"
     },
     {
@@ -102,7 +102,7 @@
     {
       "date": "2026-12-25",
       "kind": "control",
-      "what": "Ran 5,000-trial non-circular Latin bigram/trigram permutation control (control.py).",
+      "what": "Ran 5,000-trial non-circular Latin 3-gram permutation control (control.py, lang/lexicons/la.json.gz): real -8.326796 vs null -15.096576 +/- 1.343545, z = +5.04, 0/5,000 ties.",
       "result": "worked"
     }
   ],
@@ -110,8 +110,8 @@
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
-    "first_break": true,
-    "method_basis": "Applied the unchanged 16-sign supported key of targets/wolfenbuettel80/key.tsv (f. 103v) to the full high-resolution re-transcription of all 9 cipher groups on f. 105r.",
+    "first_break": false,
+    "method_basis": "Applied unchanged targets/wolfenbuettel80/key.tsv to full transcription of f. 105r, extending the partial reading in targets/wolfenbuettel80/NOTES.md with soluit[ur], L04b paleographic check (solem vs solum), mechanical replay, and Latin lexicon control.",
     "key_evidence": "Unchanged key from f. 103v (targets/wolfenbuettel80/key.tsv) reproduces 47/48 signs (97.9%) on f. 105r as coherent alchemical Latin (mercurium, sulphurem, salem, fiat, solem, arso, et, soluitur, sulpur).",
     "contribution": [
       "transcription"
@@ -130,7 +130,34 @@
         "who": "bourdeau",
         "role": "key or decipherment used",
         "note": "targets/wolfenbuettel80/key.tsv (16 supported signs from f. 103v)"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): full f. 105r transcription, soluit[ur] reading, L04b solem/solum paleographic check, replay.py, and 5,000-trial la.json.gz control."
       }
-    ]
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "Latin 3-gram LM (lang/lexicons/la.json.gz)",
+      "file": "transcription.txt",
+      "tokens": 48,
+      "types": 13,
+      "tokens_per_type": 3.692,
+      "score": -8.326796,
+      "nulls": {
+        "random_13_sign_perm": {
+          "n": 5000,
+          "mean": -15.096576,
+          "sd": 1.343545,
+          "max": -9.792782,
+          "z": 5.04,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular Latin 3-gram control using lang/lexicons/la.json.gz (0/5,000 ties)."
+    }
   }
 }
