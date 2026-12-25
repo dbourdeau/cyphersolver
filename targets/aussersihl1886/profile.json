@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "target": "aussersihl1886",
+  "title": "Aussersihl (Zürich) to M. Rosenberg, Hamburg, 4 April 1886 (Catalogue #7182, HCPortal 1025): not a cipher (German wholesale order postcard)",
+  "documents": [
+    {
+      "id": "hcp1025",
+      "shelfmark": "HCPortal 1025 (Tobias Schrödel collection, cpc_1886-04-04_CH_Aussersihl_DE_Hamburg)",
+      "date": "1886-04-04",
+      "year": 1886,
+      "country": "Switzerland",
+      "route": "R. Boutel[ier] (Aussersihl, Zürich) -> M. Rosenberg (Große Bleichen 65, Hamburg)",
+      "places": {
+        "from": "Aussersihl, Zürich",
+        "to": "Hamburg"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Nothing enciphered; the postcard is a plain German wholesale order using quantity/article-number notation.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 0,
+        "unit": "symbols",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/3135/conversions/cpc_1886-04-04_CH_Aussersihl_DE_Hamburg__pic-large.jpg",
+        "image_quality": "good",
+        "notes": "Read directly from both HCPortal 1025 scans (message and address sides); plain German Kurrent commercial order with strictly monotonically increasing catalogue article numbers."
+      },
+      "read": "not applicable"
+    }
+  ],
+  "system": {
+    "types": [
+      "not a cipher"
+    ],
+    "symbol_kind": "digits",
+    "distinct_symbols": 0,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "summary": "Not a cipher: a plain Swiss-German wholesale commercial order postcard ('... ersenden Sie mir sofort ... Achtungsvoll') ordering strictly ascending article numbers in catalogue sections VII (13..53) and VIII (9..30) using quantity/item notation."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Listed as unsolved on HCPortal (entry 1025) and absent from origin/main and GitHub PRs."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "none",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed triage and verification; AI collaborator (Gemini) downloaded both HCPortal 1025 scans, transcribed the German Kurrent framing and strictly monotonic quantity/article-number order lines, and documented the not-a-cipher finding.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "docs/_check_profile.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "access",
+      "what": "Downloaded both HCPortal 1025 high-resolution scans (message and address sides; SHA-256 recorded in sources.tsv).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Read the German Kurrent order framing ('... ersenden Sie mir sofort ... Achtungsvoll') and verified that both Roman-numeral sections (VII: 13..53; VIII: 9..30) list strictly monotonically ascending catalogue item numbers with inclusive ranges (30.-32., 37-42) and round wholesale quantities (1-4, 5/10/15).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not a cipher",
+    "method": "not applicable",
+    "method_basis": "Plain German commercial order postcard from Aussersihl (Zürich) to M. Rosenberg in Hamburg (4 April 1886); strictly ascending article numbers with inclusive ranges and wholesale quantity prefixes confirm it is a trade order, not a cipher.",
+    "contribution": [
+      "catalogue correction"
+    ],
+    "verification": [
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "identification",
+        "date": "2026-12-25",
+        "note": "Identified Cat. #7182 (HCPortal 1025) as a plain German wholesale order postcard (not a cipher), with Gemini."
+      }
+    ]
+  }
+}
