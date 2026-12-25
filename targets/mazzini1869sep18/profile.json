@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1869sep18",
+ "title": "Giuseppe Mazzini to an unnamed correspondent ('Fratello'), 18 September 1869 (Catalogue #11066): Manzoni's Carmagnola chorus key",
+ "documents": [
+  {
+   "id": "sep18",
+   "read": "read in part",
+   "shelfmark": "Mazzini, Scritti editi ed inediti, Edizione Nazionale, vol. LXXXVIII, letter VMMMDCCCCXCVII, pp. 181-182 (from a copy by Aurelio Saffi, Museo del Risorgimento, Rome)",
+   "date": "1869-09-18",
+   "year": 1869,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini ([Lugano]) -> unnamed correspondent ('Fratello')",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Edizione Nazionale vol. LXXXVIII pp. 181-182 prints the three cipher groups as bare numbers."
+   },
+   "length": {
+    "tokens": 15,
+    "distinct": 14,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/download/scrittieditiedin88mazz/scrittieditiedin88mazz.pdf#page=195",
+    "image_quality": "good",
+    "notes": "Transcribed from Internet Archive page images n194-n195 (pp. 181-182); printed Arabic '1' in g01 read as Roman 'I' and documented in NOTES.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Mazzini's verse-index book cipher: a Roman numeral selects a line of Manzoni's Il Conte di Carmagnola, Act II chorus (lines 1-8), and each Arabic number selects a 1-based letter of that line (letters only).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "Cyphersolver issue #3610 maintainer review comment (24 Dec 2026) tested the Carmagnola chorus key on #11066 and reported 'monteone', 'pal.', 'cont.' without a formal write-up; Edizione Nazionale prints the numbers bare."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival verification and write-up; AI collaborator (Gemini) downloaded Internet Archive leaves n194-n195, transcribed all 3 cipher groups (15 letter-index numbers), extended the frozen Carmagnola key from targets/mazzini1869bertani/key.tsv with lines 7-8, and ran mechanical replay and 5,000-trial Italian trigram+bigram controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "docs/_check_profile.py",
+   "docs/_replay.py",
+   "targets/mazzini1869sep18/replay.py",
+   "targets/mazzini1869sep18/control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "Downloaded Internet Archive page images n194_w1200.jpg and n195_w1200.jpg of scrittieditiedin88mazz (SHA-256 recorded in sources.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Transcribed all 3 cipher groups (15 letter-index numbers) from pp. 181-182, noting printed Arabic '1' -> Roman 'I' in g01.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied Manzoni's Il Conte di Carmagnola Act II chorus key (lines 1-8, extending targets/mazzini1869bertani/key.tsv lines 1-6), decoding monteone, pal. (Palermo), and cont. (Continente).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Ran mechanical replay (3/3 words, 15/15 units exact, 0 unmarked) and 5,000-trial non-circular shuffled-line-key Italian trigram+bigram control (seed=18690918): z = +4.906, 0/5,000 exceedances, p = 0.0002.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Applied Manzoni's Carmagnola Act II chorus key (lines 1-8, matching targets/mazzini1869bertani) to #11066, following the issue #3610 maintainer review note: 3/3 groups (15/15 units) decode mechanically (monteone, pal., cont.); 5,000-trial Italian trigram+bigram control z = +4.906 (0/5,000, p = 0.0002).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription"
+  ],
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "key or decipherment used",
+    "date": "2026-12-24",
+    "note": "Established Manzoni's Carmagnola chorus key (lines 1-6) on targets/mazzini1869bertani (issue #3610; same key also used by Hasan Aktürk in issue #2778 and first tested on #11066 in the maintainer review of issue #3610)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Formal write-up, transcription from page images n194-n195, key extension to lines 7-8, mechanical replay, and 5,000-trial non-circular Italian control, with Gemini"
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "3 of 3 cipher groups (15 of 15 units, 100.0%) exact in docs/_replay.py with 0 unmarked differences; classed 'read in part' because g01 reads printed '1' as Roman 'I' and 'monteone' remains an unidentified proper name.",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "model": "5,000-trial shuffled-line-key Italian trigram+bigram control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 15,
+   "types": 14,
+   "tokens_per_type": 1.071,
+   "score": -174.0809,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -202.7133,
+     "sd": 5.836,
+     "z": 4.906,
+     "p": 0.0002
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000-trial non-circular shuffled-line-key Italian trigram+bigram control (seed=18690918): z = +4.906, 0/5,000 exceedances, p = 0.0002."
+  },
+  "key_evidence": "Manzoni's Il Conte di Carmagnola Act II chorus (lines 1-8) decodes all 15 numbers into monteone, pal. (Palermo), and cont. (Continente), fitting Mazzini's September 1869 Sicily/Mainland insurrection correspondence.",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "sep18",
+    "label": "sep18 · 1869-09-18 · Mazzini ([Lugano]) -> unnamed correspondent ('Fratello'), letter VMMMDCCCCXCVII",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Mazzini asks the correspondent to forward an enclosed note to 'monteone' (unidentified), states he has done his part with Pal[ermo] so obstacles are removed, and reports that the Cont[inente] (Mainland) is moving according to their wishes."
+   }
+  ]
+ }
+}
