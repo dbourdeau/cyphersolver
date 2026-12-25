@@ -502,6 +502,15 @@
       "kind": "reading",
       "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.999 (whole), 1.0 (deciphered passages); state read.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Issue #3901 (Jacob Houtrouw): blind copy of all the cipher, 121 of 128 cipher words as George Lasry read them; seven change (Cleves, Condé, Castelvetro, Casabona, costì, disarmato, Bulion), twelve words left out on ff. 97r and 98v added. Review: code book f. 125v and six places looked at, all as stated.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -548,6 +557,13 @@
         "date": "2026-12-25",
         "note": "with Claude: twelve more letters in the same code and the end of a thirteenth, code book copied in full (issue #3903)",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/3903"
+      },
+      {
+        "who": "houtrouw",
+        "role": "verification",
+        "date": "2026-12-25",
+        "note": "with Claude Opus 5.6: the whole cipher copied blind and compared, seven words corrected and twelve added (issue #3901, houtrouw_3901/)",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3901"
       }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. Original codebook in the same volume (views 126-128) and a clear copy of letter XXIII at f131r; signed Antonio Bianchi, Venice 3 Feb 1610, to Castrino. 99.2%.",
