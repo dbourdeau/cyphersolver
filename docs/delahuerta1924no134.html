@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adolfo de la Huerta to General Nabor A. Ojeda, no. 134, 22 February 1924: a cipher order</title>
+<meta name="description" content="The leader of the Mexican rebels orders a move on a town, with all the men at Santa Lucrecia. Key recovered from the ciphertext alone; 15 of 19 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">34 33 91 33 87 &nbsp; 19 82 29 98 89 38 92 17 86 12<br>h a g a n &nbsp; m o v i m i e n t o</div>
+  <p class="kicker">Frontera &rarr; Tuxtepec &middot; figures for letters &middot; 22 February 1924 &middot; key recovered from the ciphertext alone, partial</p>
+  <h1>Adolfo de la Huerta to General Nabor A. Ojeda, no. 134, 22 February 1924</h1>
+  <p class="sub">A rebel leader orders troops to move on a town. The other side took the message down, and the name of the town is damaged.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial, 15 of 19 cipher words</span></p>
+<dl>
+  <dt>The message</dt><dd>Radio message no. 134, in Spanish, from Adolfo de la Huerta at Frontera, Tabasco, to General Nabor A. Ojeda at Tuxtepec, Oaxaca, by way of Radio Oaxaca.</dd>
+  <dt>Where</dt><dd>FAPECFT, Archivo Plutarco El&iacute;as Calles, El Colegio de M&eacute;xico, <a href="https://repositorio.colmex.mx/concern/archival_documents/8w32r9319?locale=es" rel="noopener">MX CM_CFCE_0020_0810</a>, PDF p. 28.</dd>
+  <dt>The cipher</dt><dd>Two figures for each letter, 100 numbers, from a table of three rows and ten columns. The heading is &ldquo;A 101&rdquo;.</dd>
+  <dt>How it was deciphered</dt><dd>By computer search, from this message alone.</dd>
+  <dt>What it says</dt><dd>Make a movement on Santa [?Exico] with all the men of the garrison of Santa Lucrecia.</dd>
+  <dt>Still open</dt><dd>Four words, among them the name of the town.</dd>
+  <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang, with Gemini: transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/3880" rel="noopener">PR #3880</a>).</dd>
+</dl>
+</div>
+
+<h2 id="message"><span class="num">01</span> The message</h2>
+<figure class="creveal" data-src="reveal/delahuerta1924no134.json"></figure>
+<p>The government radio station at Torre&oacute;n took this message down; its report is dated 24 February. Address and greeting are in clear. This is the part in figures:</p>
+<blockquote lang="es" translate="no"><p>es[47] hagan movimiento sobre Santa [?Exico] con todos los c[oo]ntingentes con qu[22] cuenta la expresada plaza de Santa Lucrecia.</p></blockquote>
+<blockquote><p>[...] make a movement upon Santa [?Exico] with all the [contingents] available to the aforementioned garrison of Santa Lucrecia.</p></blockquote>
+<p>The word &ldquo;aforementioned&rdquo; shows that an earlier message had named Santa Lucrecia. We have not found that message.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<table>
+<thead><tr><th>First figure</th><th>3</th><th>0</th><th>9</th><th>7</th><th>2</th><th>5</th><th>1</th><th>4</th><th>8</th><th>6</th></tr></thead>
+<tbody>
+<tr><td>3 or 9</td><td>a</td><td>b</td><td>c</td><td>d</td><td>e</td><td>f</td><td>g</td><td>h</td><td>i</td><td>j</td></tr>
+<tr><td>1 or 8</td><td>k</td><td>l</td><td>m</td><td>n</td><td>o</td><td>p</td><td>q</td><td>r</td><td>s</td><td>t</td></tr>
+<tr><td>2 or 7</td><td>u</td><td></td><td>v</td><td>x</td><td></td><td>z</td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+<p>The first figure gives the row and the second the column. Each row has two first figures, so every letter has two numbers: 33 and 93 are both a. The letters run in alphabetical order; only the ten columns are mixed.</p>
+<p>The same file has other rebel messages in other ciphers. <a href="ramirez1924.html">No. 133</a>, of the same day, and <a href="delahuerta1924no244.html">no. 244</a>, a week later, replace one letter by another.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The table gives a letter for 98 of the 100 numbers, and 15 of the 19 words come out without any repair.</li>
+<li>The contributor reports a test: 5,000 tables of the same shape with the columns mixed at random all gave worse Spanish. We did not run it again.</li>
+<li>An AI reviewer for this project compared all 100 typed numbers with the scan, and they agree. No person has checked them.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>The town.</b> After <i>Santa</i> the figures give <i>exico</i>. It may be a name we do not know, or an error in the radio copy.</li>
+<li><b>Two numbers outside the table.</b> 47 stands in the first word. 22 stands where <i>que</i> needs an e, 32 or 92.</li>
+<li><b>A letter sent twice.</b> <i>coontingentes</i> has one o too many.</li>
+</ul>
+<p>Only the copy made at Torre&oacute;n is known. The archive also has key files (0020_1061 to 0020_1067); we could not open them.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>FAPECFT, Archivo Plutarco El&iacute;as Calles, El Colegio de M&eacute;xico, <a href="https://repositorio.colmex.mx/concern/archival_documents/8w32r9319?locale=es" rel="noopener">folder MX CM_CFCE_0020_0810</a>, PDF p. 28. The page is linked, not shown: it carries a watermark, and no open licence was seen.</li>
+<li>Feng-Yi (Hamilton) Wang, <a href="https://github.com/dbourdeau/cyphersolver/pull/3880" rel="noopener">PR #3880</a>, December 2026.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/delahuerta1924no134">targets/delahuerta1924no134</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

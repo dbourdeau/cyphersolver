@@ -1,6 +1,6 @@
 # Cipher leaf from the papers of Leona Vicario, "Mexico 23 de Mayo"
 
-Status: read in part. 12 of 18 words (66.7%) stand as the signs give them; the other six need a sign that does not fit the key, or one that is missing.
+Status: in progress (25 Dec 2026): the contributor has been asked for the sign-by-sign copy of the second alphabet on p. 110 and for a person's look at the open words (issue #3917); at under 80% the leaf gets no page before that. So far read in part: 12 of 18 words (66.7%) stand as the signs give them; the other six need a sign that does not fit the key, or one that is missing.
 Key state: recovered. The order of the signs is on the plate; the letters were supplied.
 
 Facsimile in Genaro García, *Leona Vicario, heroína insurgente* (Mexico, 1910), p. 109, "Clave y cifras encontradas entre los papeles de Leona Vicario"; [modern reissue](https://www.tese.edu.mx/documentos2004/13446_WBJWJBV.pdf), PDF pages 116 and 117. Not in the catalogue. The year on the leaf is struck out; the folder is named after the trial of 1813. The archive of the original is not named there. No image is copied here.

@@ -15,9 +15,9 @@ Status: read in part (10 of 13 cipher words exact, strict count; 76.9%; 3 single
 
 ## Transcription doubts
 - `mekme` (group 1) - read: `mekme` (`tratr` + `ar` = `tratrar`, likely encipherment/reception slip for `tratar`); checked: image, decode.
-- `ekztl` (group 9) and `cizkz` (group 10) - handwritten `z` resembles `x` at low zoom; high-resolution zoom confirms the same cursive `z` as in `zmdge`, `zrcyi`, `zycka`; checked: image, decode.
-- `dyqea` (group 11) - 4th letter is written as an undotted loop `e` (`r`) rather than `i` (`e`), yielding `anochr` for `[anoche]`; checked: image, decode.
-- `oiert` (group 13) - 5th letter has a horizontal cross-stroke resembling `t` (`q`) rather than `r` (`l`), yielding `lqegado` for `[llegado]`; checked: image, decode.
+- `ekztl` (group 9) and `cizkz` (group 10) - read: `ekztl`, `cizkz`; handwritten `z` resembles `x` at low zoom; high-resolution zoom confirms the same cursive `z` as in `zmdge`, `zrcyi`, `zycka`; checked: image, decode.
+- `dyqea` (group 11) - read: `dyqea`; 4th letter is written as an undotted loop `e` (`r`) rather than `i` (`e`), yielding `anochr` for `[anoche]`; checked: image, decode.
+- `oiert` (group 13) - read: `oiert`; 5th letter has a horizontal cross-stroke resembling `t` (`q`) rather than `r` (`l`), yielding `lqegado` for `[llegado]`; checked: image, decode.
 
 ## Escalation
 - [x] siblings: inspected sibling messages in `MX CM_CFCE_0020_0810` (pp. 28, 38–39, 45, 56); Rafael Zubarán Capmany signs clear telegram no. 105 on p. 28.

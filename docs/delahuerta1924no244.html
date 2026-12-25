@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adolfo de la Huerta to Villegas in New Orleans, no. 244, 29 February 1924: a short cipher message</title>
+<meta name="description" content="A Mexican rebel leader writes to his man in New Orleans about Licenciado Zubar&aacute;n, who must have arrived there. Simple substitution, key recovered from the ciphertext alone; 10 of 13 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">zmdge ifcie igiyd zrcyi<br>nt os r &middot; efie r &middot; ese co &middot; n lic e<br>k = a &middot; i = e &middot; d = o &middot; z = n &middot; c = i</div>
+  <p class="kicker">Frontera &rarr; New Orleans &middot; simple substitution &middot; 29 February 1924 &middot; key recovered from the ciphertext alone, partial</p>
+  <h1>Adolfo de la Huerta to Villegas in New Orleans, no. 244, 29 February 1924</h1>
+  <p class="sub">Fifteen groups of letters to a man in New Orleans: Zubar&aacute;n must be there by now.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial, 10 of 13 cipher words</span></p>
+<dl>
+  <dt>The message</dt><dd>Message no. 244, in Spanish, from Adolfo de la Huerta at Frontera, Tabasco, to a Se&ntilde;or Villegas in New Orleans.</dd>
+  <dt>Where</dt><dd>FAPECFT, Archivo Plutarco El&iacute;as Calles, El Colegio de M&eacute;xico, <a href="https://repositorio.colmex.mx/concern/archival_documents/8w32r9319?locale=es" rel="noopener">MX CM_CFCE_0020_0810</a>, PDF p. 56, written by hand.</dd>
+  <dt>The cipher</dt><dd>One letter for another, 74 letters in 15 groups.</dd>
+  <dt>How it was deciphered</dt><dd>By computer search, from this message alone.</dd>
+  <dt>What it says</dt><dd>It names Licenciado Zubar&aacute;n, who must have arrived in New Orleans the night before.</dd>
+  <dt>Still open</dt><dd>One letter in each of three words, and how the sentence starts.</dd>
+  <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang, with Gemini: transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/3772" rel="noopener">PR #3772</a>).</dd>
+</dl>
+</div>
+
+<h2 id="message"><span class="num">01</span> The message</h2>
+<figure class="creveal" data-src="reveal/delahuerta1924no244.json"></figure>
+<p>It opens in clear with &ldquo;Sus mensajes&rdquo; (your messages) and a word that we cannot make out, and then goes into cipher. Words in square brackets are mended.</p>
+<blockquote lang="es" translate="no"><p>[tratar] asuntos refi&eacute;rese con licenciado Zubar&aacute;n quien [anoche] debe haber [llegado] a esa</p></blockquote>
+<blockquote><p>[To deal with] the matters referred to with Licenciado Zubar&aacute;n, who [last night] must have [arrived] there.</p></blockquote>
+<p>Because the clear words break off, the first part of the sentence is not certain. Rafael Zubar&aacute;n Capmany was a minister of the rebels; he signs a clear telegram in the same file.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Eighteen cipher letters stand for eighteen letters of the text. The groups of five do not follow the words.</p>
+<table>
+<thead><tr><th>Cipher</th><th>a</th><th>c</th><th>d</th><th>e</th><th>f</th><th>g</th><th>i</th><th>k</th><th>l</th><th>m</th><th>o</th><th>p</th><th>q</th><th>r</th><th>t</th><th>w</th><th>y</th><th>z</th></tr></thead>
+<tbody>
+<tr><td>Text</td><td>d</td><td>i</td><td>o</td><td>r</td><td>f</td><td>s</td><td>e</td><td>a</td><td>u</td><td>t</td><td>b</td><td>z</td><td>h</td><td>l</td><td>q</td><td>g</td><td>c</td><td>n</td></tr>
+</tbody>
+</table>
+<p>De la Huerta used other ciphers in the same weeks: see <a href="ramirez1924.html">no. 133</a> and <a href="delahuerta1924no134.html">no. 134</a>, both of 22 February.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>Ten of the 13 words come straight from the key, among them <i>licenciado</i> and the name Zubar&aacute;n.</li>
+<li>The text is short, only 74 letters. The contributor reports a test: the same search on 100 shuffled copies never found Spanish as good. We did not run it again.</li>
+<li>An AI reviewer for this project compared the 15 groups with the scan, and they agree. Some handwritten letters are close to each other, such as z and x. No person has checked them.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>Three words come out with one wrong letter or one too many: <i>tratrar</i> for <i>tratar</i>, <i>anochr</i> for <i>anoche</i>, <i>lqegado</i> for <i>llegado</i>. We count them as gaps. Another copy of the message would settle them; none is known.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>FAPECFT, Archivo Plutarco El&iacute;as Calles, El Colegio de M&eacute;xico, <a href="https://repositorio.colmex.mx/concern/archival_documents/8w32r9319?locale=es" rel="noopener">folder MX CM_CFCE_0020_0810</a>, PDF p. 56; p. 28 for Zubar&aacute;n&rsquo;s telegram. The page is linked, not shown: no open licence was seen.</li>
+<li>Feng-Yi (Hamilton) Wang, <a href="https://github.com/dbourdeau/cyphersolver/pull/3772" rel="noopener">PR #3772</a>, December 2026.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/delahuerta1924no244">targets/delahuerta1924no244</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

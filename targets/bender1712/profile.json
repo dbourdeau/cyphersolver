@@ -302,13 +302,31 @@
     "plaintext matching"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Carlson, Konung Karl XII:s egenhändiga bref (1893), scan text on the Internet Archive searched: one letter to Stenbock of 1712 (no. 276, 17 December), none of the three letters here. Loenbom 1757-1765: no open copy on Google Books or the Internet Archive.",
+   "result": "partial"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "Key from the period decipherments on sibling sheets and from related chancery keys, not fitted to these letters; apart from one name and small differences the letter of 18 June agrees with the King's register copy (A0039152, images 341-342), and the contributor's held-out glossed letter 224-225 was replayed (290 of 374 covered groups exact)."}, 
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was rebuilt from the period interlinear glosses on other letters of A0040373 and A0073659 together with sibling keys K1710, stenbock1714, and stenbock1713 (with code 493 shortened from stenbock1713's probable 'dragit' to stem 'drag' using this letter's register); the independent register copy in A0039152 confirms the reading.",
+  "parts": [
+   {
+    "label": "letter of 18 June and end of the letter of 23 February 1712",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial"
+   },
+   {
+    "label": "letter of March 1712",
+    "method": "read from existing decipherment",
+    "extent": "complete"
+   }
+  ],
   "key_evidence": "Held-out glossed letter 224-225 (replay: 0.876 exact on sure glosses); direct Riksarkivet IIIF scan verification of 12 period glosses on A0040373 and 2 on A0073659; sibling keys K1710, stenbock1714, and stenbock1713; word-for-word confirmation against the field chancery register copy (A0039152 341-342).",
   "first_break": false,
   "contribution": [
@@ -317,9 +335,9 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "count_letter.tsv, strict count 203 of 218 (15 holes: the 12 marked H and the 3 words that need 493=drag, a value taken from this letter's own register copy). Contributor's count: (206 of 218 cipher words/units strictly on Copy 1 using key_bender1712.tsv, verified by verify_replay.py; 203/218 = 0.931 excluding the 3 words using 493=drag; 207/218 = 0.950 with Copy 2 image 246 supplying omitted 99=bä in bäst)",
+  "fraction_read_source": "386 of 417 cipher words over the three letters: 18 June 203 of 218, 23 February 113 of 127 (count_221_222.tsv), March 70 of 72. For 18 June: count_letter.tsv, strict count 203 of 218 (15 holes: the 12 marked H and the 3 words that need 493=drag, a value taken from this letter's own register copy). Contributor's count: (206 of 218 cipher words/units strictly on Copy 1 using key_bender1712.tsv, verified by verify_replay.py; 203/218 = 0.931 excluding the 3 words using 493=drag; 207/218 = 0.950 with Copy 2 image 246 supplying omitted 99=bä in bäst)",
   "fraction_read_unit": "words",
-  "fraction_read": 0.931,
+  "fraction_read": 0.926,
   "verification": [
    "independent clear copy",
    "contemporary decipherment"
@@ -352,6 +370,7 @@
   "texts": [
    {
     "doc": "letter_1712-06-18",
+    "summary": "The King complains that the transport of troops to Pomerania is slow, gives Stenbock a free hand to speed it up, and wants the landing on the Pomeranian side.",
     "state": "read in part",
     "transcription": "transcription_letter.txt",
     "decryption": "decryption_letter.txt",
@@ -371,6 +390,7 @@
    },
    {
     "doc": "letter_1712-02-23",
+    "summary": "End and postscript: General Mörner has the command on the Norwegian border; Stenbock is to use the officials already in Pomerania and to bring food from Sweden.",
     "state": "read in part",
     "transcription": "transcription_221_222.txt",
     "decryption": "decryption_221_222.txt",
@@ -384,6 +404,7 @@
    },
    {
     "doc": "letter_1712-03",
+    "summary": "The King praises Stenbock for the work on the fleet and the transport, and explains why he needs a strong army on his side of the Baltic.",
     "state": "read",
     "transcription": "transcription_230_231.txt",
     "decryption": "decryption_230_231.txt",
@@ -406,7 +427,7 @@
     "blocker": "illegible"
    },
    {
-    "item": "Direct inspection of login-walled DECODE entries and 1757-1765 print pages of Loenbom's Magni Stenbocks lefwerne (public web searches returned no hit)",
+    "item": "DECODE behind the login, and the parts of Loenbom's Magni Stenbocks lefwerne (1757-1765) on 1712: no open digital copy found (Carlson 1893 searched 25 Dec 2026: none of the three letters)",
     "blocker": "workable"
    }
   ],

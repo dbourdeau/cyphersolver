@@ -1,6 +1,6 @@
 # Charles XII (Bender) to Magnus Stenbock, 18 June 1712: a Swedish chancery nomenclator with period glosses, checked against the field chancery's register (Riksarkivet A0040373, A0039152)
 
-Status: read in part, open avenues (203 of 218 cipher words read on Copy 1 = 93.1%, 15 holes, the strict count; 206 of 218 = 94.5% if the three words with code 493 are counted, whose value "drag" comes from this letter's own register copy; 207 of 218 = 95.0% with Copy 2 image 246 supplying the clerk's omitted code 99 = bä in *bäst*; 471 of 478 cipher groups mapped = 98.5% by `key_bender1712.tsv`, checked word for word against the field chancery register `A0039152` images 341-342)
+Status: read in part, open avenues (three letters, 386 of 417 cipher words = 92.6%, strict count: 18 June 1712 203 of 218, end of the letter of 23 February 113 of 127, March 70 of 72). For the letter of 18 June alone: (203 of 218 cipher words read on Copy 1 = 93.1%, 15 holes, the strict count; 206 of 218 = 94.5% if the three words with code 493 are counted, whose value "drag" comes from this letter's own register copy; 207 of 218 = 95.0% with Copy 2 image 246 supplying the clerk's omitted code 99 = bä in *bäst*; 471 of 478 cipher groups mapped = 98.5% by `key_bender1712.tsv`, checked word for word against the field chancery register `A0039152` images 341-342)
 
 Stockholm, Riksarkivet, Ericsbergsarkivet, *Svenska kungliga autografer, kronologiskt*, SE/RA/720266/01/Vol. 282-302/292
 (IIIF `https://lbiiif.riksarkivet.se/arkis!A0040373/manifest`, 398 images), images 216-250: cipher letters of Charles XII,
@@ -180,27 +180,16 @@ continuation and closing (+ P.S.) of `217`–`220`** (Charles XII to Stenbock, B
 
 ## Remaining gaps
 
-- unattested nomenclator codes in the 18 June 1712 letter (`884` in *försäkringar* `237` and *försäkrade* `238V`; `235` in
-  *befordran* `238V`; `543` in *flijt* `238V`; `346` in *angående* `241`; `451` in *conjungerade* `241`; unvalued group
-  `2031` after `GG` *Pommern* on `241`/`246`) - blocker: open-codes; none of these 6 codes is attested in the glossed pages
-  of `A0040373` or the checked sibling keys (`stade1710`, `stenbock1713`, `stenbock1714`), so they are left unvalued to
-  avoid circular inference from the target letter's own register copy
-- five single-code clerk slips/omissions on Copy 1 (`giorde` `121 48 53 110` = `gi-o-s-de` on `237` and `242`; `nådige`
-  `47 32 111 120` = `n-ä-di-ge` on `239H` row 7 and `nåd` `47 32 38` = `n-ä-d` on `239H` row 12, both counted as holes
-  consistently; `landstigningen` `666 954 284 245` = `land-stig-rät-en` with `284` for `282` on `241` and `246`; `bäst`
-  `550 39 57` omitting `99 = bä` on `241`, restored by Copy 2 `246`) - blocker: illegible; verified as written in the
-  manuscript scans rather than transcription errors, with the intended words given by the register
-- direct inspection of login-walled DECODE records and the full 1757–1765 print pages of Loenbom's *Magni Stenbocks
-  lefwerne* (and other printed Charles XII letter collections, e.g. Carlson 1893) - blocker: workable; only public web
-  indexes were searched so far
+- unattested nomenclator codes in the 18 June 1712 letter (`884` in *försäkringar* `237` and *försäkrade* `238V`; `235` in *befordran* `238V`; `543` in *flijt* `238V`; `346` in *angående* `241`; `451` in *conjungerade* `241`; unvalued group `2031` after `GG` *Pommern* on `241`/`246`) - blocker: open-codes; none of these 6 codes is attested in the glossed pages of `A0040373` or the checked sibling keys (`stade1710`, `stenbock1713`, `stenbock1714`), so they are left unvalued to avoid circular inference from the target letter's own register copy
+- five single-code clerk slips/omissions on Copy 1 (`giorde` `121 48 53 110` = `gi-o-s-de` on `237` and `242`; `nådige` `47 32 111 120` = `n-ä-di-ge` on `239H` row 7 and `nåd` `47 32 38` = `n-ä-d` on `239H` row 12, both counted as holes consistently; `landstigningen` `666 954 284 245` = `land-stig-rät-en` with `284` for `282` on `241` and `246`; `bäst` `550 39 57` omitting `99 = bä` on `241`, restored by Copy 2 `246`) - blocker: illegible; verified as written in the manuscript scans rather than transcription errors, with the intended words given by the register
+- the login-walled DECODE records, and the parts of Loenbom's *Magni Stenbocks lefwerne* (1757–1765) that cover 1712 - blocker: workable; no open digital copy of Loenbom was found (see Escalation, print)
 - open codes and slips in `letter_1712-02-23` (`221`–`222`: unmapped `u.u.`, `613`, `557`, `1083`; corpus-D misglosses `573`, `976`; clerk slip `577` for `537` in *Meyerfelt*) and `letter_1712-03` (`230`–`231`: `780` `öfter` for *öster*, stray `66?` after nulls `12 17`) - blocker: open-codes; register copy `A0039152` 127–130 covers 23 Feb 1712 and duplicate `228` resolves the P.S. digit slips (`100`, `47`, `178`, `537`) while `221`–`222` is kept strictly as transcribed in corpus D
 
 ## Open avenues
 
 - **Print & gated-database prior-art check:** inspect login-walled DECODE entries for Charles XII / Stenbock 1712 ciphers
-  and check Samuel Loenbom (*Kongl. rådets och fält-marskalkens, herr grefwe Magni Stenbocks lefwerne*, 4 vols.,
-  1757–1765) and Ernst Carlson (*Konung Karl XII:s egenhändiga bref*, 1893) directly to determine whether the 18 June 1712
-  letter (from the register or cipher) was already published in print.
+  and check the parts for 1712 of Samuel Loenbom (*Kongl. rådets och fält-marskalkens, herr grefwe Magni Stenbocks lefwerne*,
+  4 vols., 1757–1765) in a library copy, to determine whether one of the three letters was already published in print.
 - **Independent key attestation for `493` and the six open codes (`235, 346, 451, 543, 884, 2031`):** other unexamined
   Swedish chancery letters from 1711–1714 in Riksarkivet (*Turcica*, *Ericsbergsarkivet*, *Stenbocks samling*) may carry
   period glosses establishing `493 = drag` independently of this letter's register and resolving the six open codes.
@@ -215,8 +204,12 @@ continuation and closing (+ P.S.) of `217`–`220`** (Charles XII to Stenbock, B
 - [x] known-keys: `K1710` (`stade1710`), `stenbock1714` (including direct scan verification of `919 = ske` on `A0073659`
   200 and 204), and `stenbock1713` (`KEY-PROPOSAL.tsv` values `221 = are`, `456 = conserv`, and `493 = dragit` shortened
   to stem `drag` using this letter's register) applied.
-- [ ] print: public web search on DECODE/Lasry/Loenbom turned up no hit, but the full 1757–1765 print pages of Loenbom and
-  login-walled DECODE records remain to be inspected directly (listed under Open avenues).
+- [x] print: Ernst Carlson, *Konung Karl XII:s egenhändiga bref* (1893), full scan text on the Internet Archive searched on
+  25 Dec 2026: it prints one letter to Stenbock from 1712 (no. 276, Bender 17 December), and none of the three letters here.
+  Carlson says that the first part of Loenbom (1757) prints 27 letters of the King to Stenbock, his nos. 191–205, 207 and
+  209–219. For the parts of Loenbom on 1712 no open copy was found: Google Books lists the volumes without pages, and the
+  Internet Archive has only other works of his. Public web search on DECODE and Lasry: no hit. DECODE behind the login was
+  not seen (Open avenues).
 - [x] key-rebuild: 12 corpus-D gloss misreadings corrected directly from `A0040373` scans (`12, 17, 99, 165, 183, 274,
   330, 431, 488, 587, 678, 732, 922`), producing `key_bender1712.tsv` (287 entries).
 - [x] retry: `verify_replay.py` replayed `key_bender1712.tsv` on `transcription_letter.txt`, yielding 206/218 units (94.5%)
@@ -224,24 +217,16 @@ continuation and closing (+ P.S.) of `217`–`220`** (Charles XII to Stenbock, B
 
 ## Transcription doubts
 
-All visual inspections in both the 5 Dec corpus-D transcription, the 11 Dec maintainer replay, and the 22 Dec scan check
-were carried out by AI vision sessions; no independent human palaeographer has verified the scans.
+Clear words, with no cipher sign and so nothing to decode: clear-text spans in `transcription_letter.txt` (`238V7` `<ännu>`, `238V16` `<weste Wij>`, `239H15`–`16` `Ragnwitzer`/`Ragnwitz`) - read: `jämte`, `wele Wij`, `en dehl Regementer` / `Regementz officerare`; checked: image (`A0040373_00238`, `00239`, `A0039152_00341`–`342`); `transcription_letter.txt` is left unchanged to preserve corpus D provenance and exact token count, with the corrected clear readings noted in `reading.md`
 
-- `241` line 9 (`550 39 57` vs Copy 2 `246` `550 39 99 57`) - read: `550 39 57` on Copy 1, `550 39 99 57` on Copy 2;
-  checked: image (`A0040373_00241` and `A0040373_00246`), decode; Copy 1 lacks `99`, Copy 2 clearly writes `99` (`bä`),
-  settling *bäst* while Copy 1 is kept strictly as a hole in `count_letter.tsv`
-- `241` line 13 (`2031. 14. 27.`) - read: `2031 14 27`; checked: image (`A0040373_00241` and `A0040373_00246`), decode;
-  all three groups appear identically on both copies immediately after `GG` (*Pommern*) before *uthj Bender*; `14` and
-  `27` fall in the `1`–`29` `nihil` null range verified on `235` r13 (`12, 17`), while `2031` is left unvalued
-- `237` line 14 (`121 48 53 110`) - read: `121 48 53 110`; checked: image (`A0040373_00237` and `A0040373_00242`), decode;
-  both copies clearly show `53` (`s`) rather than `52` (`r`), confirming an original enciphering slip for *giorde*
-- `241` line 8 (`666 954 284 245`) - read: `666 954 284 245`; checked: image (`A0040373_00241` and `A0040373_00246`),
-  decode; both copies clearly show `284` (`rät`, verified on `236` r9) rather than `282` (`ning`), confirming an original
-  enciphering slip for *landstigningen*
-- `238` left row 3 (`652 144 52`) - read: `652 144 52`; checked: image (`A0040373_00238` full-resolution crop, 11 Dec
-  2026), decode, transcription (`243` row 3 also has `652.144.52`); flat-topped `5` confirms `52` (`r`) in *kommer*
+All visual inspections in both the 5 Dec corpus-D transcription, the 11 Dec maintainer replay, and the 22 Dec scan check were carried out by AI vision sessions; no independent human palaeographer has verified the scans.
+
+- `241` line 9 (`550 39 57` vs Copy 2 `246` `550 39 99 57`) - read: `550 39 57` on Copy 1, `550 39 99 57` on Copy 2; checked: image (`A0040373_00241` and `A0040373_00246`), decode; Copy 1 lacks `99`, Copy 2 clearly writes `99` (`bä`), settling *bäst* while Copy 1 is kept strictly as a hole in `count_letter.tsv`
+- `241` line 13 (`2031. 14. 27.`) - read: `2031 14 27`; checked: image (`A0040373_00241` and `A0040373_00246`), decode; all three groups appear identically on both copies immediately after `GG` (*Pommern*) before *uthj Bender*; `14` and `27` fall in the `1`–`29` `nihil` null range verified on `235` r13 (`12, 17`), while `2031` is left unvalued
+- `237` line 14 (`121 48 53 110`) - read: `121 48 53 110`; checked: image (`A0040373_00237` and `A0040373_00242`), decode; both copies clearly show `53` (`s`) rather than `52` (`r`), confirming an original enciphering slip for *giorde*
+- `241` line 8 (`666 954 284 245`) - read: `666 954 284 245`; checked: image (`A0040373_00241` and `A0040373_00246`), decode; both copies clearly show `284` (`rät`, verified on `236` r9) rather than `282` (`ning`), confirming an original enciphering slip for *landstigningen*
+- `238` left row 3 (`652 144 52`) - read: `652 144 52`; checked: image (`A0040373_00238` full-resolution crop, 11 Dec 2026), decode, transcription (`243` row 3 also has `652.144.52`); flat-topped `5` confirms `52` (`r`) in *kommer*
 - `239` right page (`47 32 111 120` on row 7 and `47 32 38` on row 12) - read: `47 32 111 120` (*nådige*) and `47 32 38` (*nåd*); checked: image (`A0040373_00239`), decode; both clearly write `32` (`ä`) rather than `33` (`å`) (`n-ä-di-ge` and `n-ä-d`), and both are counted consistently as holes in `count_letter.tsv`
-- clear-text spans in `transcription_letter.txt` (`238V7` `<ännu>`, `238V16` `<weste Wij>`, `239H15`–`16` `Ragnwitzer`/`Ragnwitz`) - read: `jämte`, `wele Wij`, `en dehl Regementer` / `Regementz officerare`; checked: image (`A0040373_00238`, `00239`, `A0039152_00341`–`342`); `transcription_letter.txt` is left unchanged to preserve corpus D provenance and exact token count, with the corrected clear readings noted in `reading.md`
 - `221V` (`A0040373_00221.jpg`: line 2–3 clear text, line 14 `180` vs `100`, `222H2` `577` vs `537`) - read: clear text *wij mäude fuller ... förswars wärcket*; line 14 reads `100` (`be-hö-f-we-s`, also `228` r9); `222H2` writes `577` on the image (clerk slip for `537` *felt*, which copy `228` r16 supplies); checked: image (`A0040373_00221.jpg`), decode; `transcription_221_222.txt` is kept faithful to corpus D
 - `235H` (`A0040373_00235.jpg` lines 11–14: `605`, `12 17 66 639`) - read: period glosses `hos` (twice over `605`), `nihil nihil` (over `12 17`), `ingen` (over `639`), and `sät` (over `892` on `234V` at left edge); checked: image (`A0040373_00235.jpg`), decode; settles corpus-D misreadings `Jord?`, `mili`, `intrigue`, `fält`
 

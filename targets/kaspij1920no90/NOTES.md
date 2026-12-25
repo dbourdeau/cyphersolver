@@ -1,6 +1,8 @@
 # kaspij1920no90: Radio Chief Volynets and Military Commissar Yablonsky to Commander of Baku Sea Port, 12 November 1920: Kaspij Radiogram Nr 90 dispatching two receivers for petroleum products (CAW-WBH I.301.8.665/4 p. 66, catalogue 9552)
 
-Status: read in part (`11 / 17 = 64.71%` exact cipher words by key alone on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 9.65` key-table and `z = 5.64` digit-shuffle, `0 / 5,000` exceedances; period decipherment on CAW-WBH I.301.8.665/1 pp. 120, 123 transcribed and compared word for word below).
+Status: in progress (so far read in part: `11 / 17 = 64.71%` exact cipher words by key alone on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 9.65` key-table and `z = 5.64` digit-shuffle, `0 / 5,000` exceedances; period decipherment on CAW-WBH I.301.8.665/1 pp. 120, 123 transcribed and compared word for word below).
+
+**Why it is in progress (25 Dec 2026).** Two gaps below are called blocked and are not. (1) The cleaner second reception on I.301.8.665/1 p. 123 is a second witness of the cipher itself; its groups are quoted only in part, and have not been typed in full and deciphered with the key. (2) The figures are not without key material. They are written as к plus a letter: `кикз` stands where the clear header of no. 90 has 90, and `кжки` where the clear closing of no. 1850 has the date 29, so ки = 9, кз = 0 and кж = 2; `кшкш` for the month in no. 290 (28 November) suggests кш = 1. This is a proposal, not yet tested on all the telegrams, and not counted. The printed Soviet collections were not searched either. The KASPIJ telegrams in this key are to get one page together when this is done.
 
 ## 1. Archival Witness and Cipher System
 

@@ -1,6 +1,8 @@
 # kaspij1921no15op: Bakanov to Baku, 19 January 1921: Kaspij Radiotelegram Nr 15/op (Hughes Register 1779) reporting a garbled Zhemchug message and lack of the Burja cipher (CAW-WBH I.301.8.665/2 p. 97, catalogue 9549)
 
-Status: read in part (`9 / 11 = 81.82%` exact cipher words by key alone on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 9.02` key-table and `z = 5.08` digit-shuffle, `0 / 5,000` exceedances; period decipherment and Polish translation on CAW-WBH I.301.8.665/3 p. 100 transcribed and compared word for word below).
+Status: in progress (so far read in part: `9 / 11 = 81.82%` exact cipher words by key alone on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 9.02` key-table and `z = 5.08` digit-shuffle, `0 / 5,000` exceedances; period decipherment and Polish translation on CAW-WBH I.301.8.665/3 p. 100 transcribed and compared word for word below).
+
+**Why it is in progress (25 Dec 2026).** The two gaps below are called blocked and are not. The cleaner second reception on I.301.8.665/3 p. 100 is a second witness of the cipher itself; its groups are quoted only in part, and have not been typed in full and deciphered with the key. The printed Soviet collections were not searched either. The KASPIJ telegrams in this key are to get one page together when this is done.
 
 ## 1. Archival Witness and Cipher System
 

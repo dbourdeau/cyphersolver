@@ -37,14 +37,14 @@ This explains why prior searches for four shifted-alphabet two-digit bands (`01�
 
 ## Transcription doubts
 
-- All 100 typed two-digit tokens on `MX CM_CFCE_0020_0810` PDF p. 28 were inspected at 400 DPI (`cfce_0810_p28_cipher_400dpi.png`) and are crisp and unambiguous.
-- Pos 3 (`47`, after `32.88` `ES`): clearly typed `47` on the Torreón radio intercept sheet; tens digit `4` does not belong to the `{1,8,2,7,3,9}` row-prefix set and is left unmapped (`[47]`).
-- Pos 46–47 (`82.82` in `COONTINGENTES`): clearly typed doubled `82` (`OO`), a radio/typing stutter for `contingentes`.
-- Pos 63 (`22` in `11.73.22` = `QU[22]`): clearly typed `22`, a single-digit row-prefix slip for `32`/`92` (`E` in column 2) in `que`.
+- the 100 typed groups (all six lines) - read: as in `ciphertext.txt`; checked: image, decode; all tokens on `MX CM_CFCE_0020_0810` PDF p. 28 were inspected at 400 DPI (`cfce_0810_p28_cipher_400dpi.png`) and are crisp and unambiguous.
+- Pos 3 (`47`, after `32.88` `ES`) - read: `47`; checked: image, decode; clearly typed `47` on the Torreón radio intercept sheet; tens digit `4` does not belong to the `{1,8,2,7,3,9}` row-prefix set and is left unmapped (`[47]`).
+- Pos 46–47 (`82.82` in `COONTINGENTES`) - read: `82 82`; checked: image, decode; clearly typed doubled `82` (`OO`), a radio/typing stutter for `contingentes`.
+- Pos 63 (`22` in `11.73.22` = `QU[22]`) - read: `22`; checked: image, decode; clearly typed `22`, a single-digit row-prefix slip for `32`/`92` (`E` in column 2) in `que`.
 
 ## Remaining gaps
 
-- Opening token `47` (`es[47]`), toponym `92.77.98.39.12` (`EXICO` after `SANTA`), and the two radio/typing slips (`coontingentes`, `qu[22]`) - blocker: `needs-physical-access` (only the Torreón radio intercept copy is available; the original Frontera outgoing draft or key files `0020_1061`–`0020_1067` are needed to verify whether `EXICO` is a garble or a local place name and to confirm `47`).
+- Opening token `47` (`es[47]`), toponym `92.77.98.39.12` (`EXICO` after `SANTA`), and the two radio/typing slips (`coontingentes`, `qu[22]`) - blocker: needs-physical-access (only the Torreón radio intercept copy is available; the original Frontera outgoing draft or key files `0020_1061`–`0020_1067` are needed to verify whether `EXICO` is a garble or a local place name and to confirm `47`).
 
 ## Escalation
 

@@ -32,7 +32,7 @@ The first row was already attested in the same file: the telegram of 6 July 1920
 
 ## What was checked
 
-The key applied to the transcription gives the text letter for letter. In the review of 21 December lines 1-5 of the second block on p. 28 were compared with the scan and agree. Block 1 and p. 29 were not compared group by group. No person has checked the figures.
+The key applied to the transcription gives the text letter for letter. In the review of 21 December lines 1-5 of the second block on p. 28 were compared with the scan and agree. On 25 December an AI model compared the figures of both blocks on pp. 28 and 29 with enlarged images of the scan: all agree with the transcription, the four wrong numbers included. No person has checked the figures.
 
 ## Prior work
 
@@ -40,9 +40,9 @@ No reading found in the catalogue checks, on GitHub, or by the contributor. DECO
 
 ## Transcription doubts
 
-- word 2 *recuerd*: a single 1 stands where 10 (o) is needed - read: 1; checked: decode; not compared with the image in the review.
-- word 4 *que*: a surplus 1 before 41 - read: 12 [1] 41 26; checked: decode; a false start by the clerk.
-- word 11 *Elizondo*: the first four digits are faint, [5?]1 3[2?] - read: 51 32 proposed; checked: decode; counted as a hole.
+- word 2 *recuerd*: a single 1 stands where 10 (o) is needed - read: 1; checked: image, decode; the single 1 stands at the start of the next line on the form (25 December).
+- word 4 *que*: a surplus 1 before 41 - read: 12 [1] 41 26; checked: image, decode; the extra 1 is on the form.
+- word 11 *Elizondo*: the first four digits are faint, [5?]1 3[2?] - read: 51 32 proposed; checked: image, decode; enlarged, the four figures can be taken as 5132, which gives *El*, but they are faint; the word stays counted as a hole.
 
 ## Remaining gaps
 
