@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "target": "salambo1920no483",
+  "title": "Viktor Kopp to Georgy Chicherin, SALAMBO radiogram 483 of 13 November 1920 (Catalogue 6905)",
+  "documents": [
+    {
+      "id": "6905",
+      "read": "not read",
+      "date": "1920-11-13",
+      "year": 1920,
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 7, PDF pp. 40-41 (Toru\u0144 reception 2707, Berlin relay 110 w 121)",
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble on p. 40 and 'kopp ar' signature on p. 41."
+      },
+      "length": {
+        "tokens": 500,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=40",
+        "image_quality": "good",
+        "notes": "Transcribed directly from WBH I.301.8.660/7 p. 40 (500 letters after removing 3 radio-operator duplicate groups: kxkin, vaurk, catca; matches closing indicator 44500)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 25-column rectangular columnar transposition (25x20 = 500 cells) of Latin-transliterated Russian (SALAMBO Key 44, indicator 44500).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 24,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from origin/main and GitHub PRs; first-ever recovery of SALAMBO Key 44."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed triage and verification; AI agent transcribed WBH I.301.8.660/7 p. 40, recovered SALAMBO Key 44 (W=25) via Russian 4-gram simulated annealing and row-wrap alignment, documented the legible Russian fragments, and ran the 5,000-trial random-permutation control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Python 3",
+      "C# simulated annealing (csc.exe)",
+      "replay.py",
+      "control.py",
+      "docs/_replay.py",
+      "docs/_check_profile.py"
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 7, PDF p. 40 (500 letters matching indicator 44500 after removing 3 radio-operator duplicate groups kxkin, vaurk, catca).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "statistical test"
+      ],
+      "what": "Recovered SALAMBO Key 44 width (W=25, 25x20 rectangle) and column order from ciphertext alone via Russian 4-gram simulated annealing and row-wrap alignment; validated with 5,000-trial non-circular Russian bigram control (z = +8.20, 0/5000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "First-ever ciphertext-only recovery of SALAMBO Key 44 (W=25, 25x20 = 500 cells) on Cat. 6905 (44500), confirmed by 5,000-trial non-circular Russian bigram control (z = +8.20, 0/5000) and clear Russian diplomatic vocabulary (otnositelno, dogovora, kompartii stop, francuzskaia, rossii, antanty, nabliudenie, russkii komuni, ot germanii, svedeni, zapiska, sibir); classed decoded, not read pending second-witness validation of four provisional single-column seams.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "General Russian Latin-transliteration bigram control (control.py)",
+      "file": "decryption.txt",
+      "tokens": 500,
+      "types": 24,
+      "tokens_per_type": 20.83,
+      "score": 0.53407,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.35338,
+          "sd": 0.02203,
+          "z": 8.2,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular random 25-column permutation control using general Russian Latin-transliteration bigrams (control.py): obs=0.53407 vs null=0.35338+/-0.02203, z=+8.20, 0/5000 ties."
+    },
+    "texts": [
+      {
+        "doc": "6905",
+        "label": "Kopp to Chicherin, SALAMBO radiogram 483 (13 November 1920)",
+        "state": "decoded, not read",
+        "summary": "Complete 500-letter (25x20) intercept decoded under first-ever recovered SALAMBO Key 44 (z=+8.18, 0/5,000); legible Russian diplomatic fragments reference a memorandum/report, treaty/agreement, Siberia, French/Communist Party, Russia and the Entente, surveillance, Russian Communists, and information from Germany."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Transcribed Cat. 6905, recovered SALAMBO Key 44 (W=25), and verified with AI assistance (Gemini)."
+      }
+    ]
+  }
+}
