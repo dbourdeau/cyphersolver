@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "target": "figaro1886may08",
+  "title": "Le Figaro, 2 F. notice of 1886-05-08 (Catalogue 5923)",
+  "documents": [
+    {
+      "id": "cat-5923",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1886-05-08, classified notices, 2 F.; Müller crop 18860508-2F.jpg (catalogue 5923)",
+      "date": "1886-05-08",
+      "year": 1886,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary cleartext; absent from origin/main targets/figaro1879table47/."
+      },
+      "length": {
+        "tokens": 33,
+        "distinct": 15,
+        "unit": "symbols",
+        "measured": true,
+        "file": "notices/5923/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1886/18860508-2F.jpg",
+        "image_quality": "good",
+        "notes": "Transcribed directly from Didier Müller's public BnF Gallica crop (18860508-2F.jpg)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Digits and letters under the frozen Le Figaro Table 47 key (targets/figaro1879table47/key.tsv, unchanged).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 15,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from origin/main targets/figaro1879table47/ (including comparisons/README.md) and all GitHub PRs."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed zero-collision triage and verification; AI agent transcribed Didier Müller's Gallica crop, applied frozen Table 47 unchanged, and ran 5,000-trial non-circular French bigram + closed-class stopword controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Python 3",
+      "replay.py",
+      "control.py",
+      "docs/_replay.py",
+      "docs/_check_profile.py"
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed Cat. 5923 (1886-05-08, 2 F.) directly from Didier Müller's public BnF Gallica crop 18860508-2F.jpg (33 symbols, 15 distinct).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Applied frozen targets/figaro1879table47/key.tsv unchanged (3/10 exact words, 32/33 exact units, 7 marked telegraphic abbreviations/slips, 0 unmarked replay diffs) and ran 5,000-trial non-circular French bigram + closed-class stopword control.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "Applied frozen targets/figaro1879table47/key.tsv unchanged to Cat. 5923 (1886-05-08, 2 F.), completely absent from origin/main and all PRs; 3 of 10 cipher words exact (30.0%), 7 telegraphic abbreviations/slips bracketed as holes, 0 unmarked replay differences.",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "standard-french-bigrams-and-stopwords (control.py)",
+      "file": "control.py",
+      "tokens": 33,
+      "types": 15,
+      "tokens_per_type": 2.2,
+      "score": 43.7,
+      "nulls": {
+        "permutation": {
+          "n": 5000,
+          "mean": 6.92,
+          "sd": 5.21,
+          "max": 30.5,
+          "z": 7.06,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular French bigram + closed-class stopword permutation control: figaro1886may08 (Cat 5923): real=43.70 vs null=6.92+/-5.21 (max=30.50), z=+7.06, exceedances=0/5000."
+    },
+    "fraction_read": 0.3,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "1 notice, 3 of 10 cipher words exact in replay (33/33 units mapped, 7 telegraphic abbreviations/slips bracketed as holes).",
+    "key_file": "key.tsv",
+    "key_evidence": "Frozen targets/figaro1879table47/key.tsv applied unchanged.",
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+        "note": "Cropped and indexed the BnF Gallica facsimile."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "key or decipherment used",
+        "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md",
+        "note": "Published Le Figaro Table 47."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Transcribed, decoded with frozen Table 47, replayed, and verified Cat. 5923 (absent from origin/main) with AI assistance (Gemini)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "cat-5923",
+        "label": "Le Figaro 2 F. notice, 1886-05-08 (cat. 5923)",
+        "transcription": "notices/5923/transcription.txt",
+        "decryption": "notices/5923/decryption.tsv",
+        "reading": "notices/5923/reading.txt",
+        "translation": "notices/5923/english.txt",
+        "language": "fr",
+        "state": "read in part",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 10,
+        "holes": 7,
+        "read_share": 0.3,
+        "summary": "2F. Six o'clock, come meet me at the tram in front of Au Bon [Marché], in despair."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "6 telegraphic abbreviations ([six], [heures], [venez], [prendre], [devant], [désespéré]) and 1 single-letter print slip (4b62b = anbon -> [au-Bon])",
+        "blocker": "too-short",
+        "detail": "Short classified newspaper notice abbreviating word endings and printing b=n for 9=u in anbon ([au] Bon [Marché]); every expansion and slip is bracketed as a hole."
+      }
+    ]
+  }
+}
