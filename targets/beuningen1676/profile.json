@@ -11,7 +11,10 @@
       "year": 1676,
       "country": "Dutch Republic",
       "route": "London -> unknown",
-      "places": {"from": "London", "to": "The Hague"},
+      "places": {
+        "from": "London",
+        "to": "The Hague"
+      },
       "language": "Dutch",
       "pages": 3,
       "cleartext_in_document": "interspersed",
@@ -34,6 +37,186 @@
         "source": "Nationaal Archief 3.01.18 inv. 249 scans 131R, 132L, 132R.",
         "image_quality": "good",
         "notes": "A braced spelling counts once; clear text, insertions and superscript endings add no tokens. z108 corrected to z103 using evidence/ext/digit_checks.tsv. Count verified with docs/_check_profile.py --measure."
+      }
+    },
+    {
+      "id": "1674-06-19",
+      "read": "read",
+      "shelfmark": "Nationaal Archief 3.01.18 inv. 247, scans 27R, 28L (cover 29L); clerk's clear copy scans 26R, 27L",
+      "date": "9/19 June 1674",
+      "year": 1674,
+      "country": "Dutch Republic",
+      "route": "Windsor -> The Hague",
+      "places": {
+        "from": "Windsor",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "clerk's clear copy, inv. 247 scans 26R and 27L",
+        "partial": false
+      },
+      "length": {
+        "tokens": 86,
+        "distinct": 72,
+        "unit": "mixed",
+        "measured": true,
+        "file": "letters1674/transcription/june1674_tx.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief 3.01.18 inv. 247, scans 27R, 28L (cover 29L).",
+        "image_quality": "good",
+        "notes": "Cipher groups transcribed twice, independently, by AI agents; differences settled on the image before decoding. No person checked the images."
+      }
+    },
+    {
+      "id": "1674-09-11",
+      "read": "read",
+      "shelfmark": "Nationaal Archief 3.01.18 inv. 247, scans 55R, 58R; clerk's clear copy scans 56R-57L",
+      "date": "11 September 1674 New Style",
+      "year": 1674,
+      "country": "Dutch Republic",
+      "route": "London -> The Hague",
+      "places": {
+        "from": "London",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "clerk's clear copy, inv. 247 scans 56R-57L",
+        "partial": false
+      },
+      "length": {
+        "tokens": 103,
+        "distinct": 86,
+        "unit": "mixed",
+        "measured": true,
+        "file": "letters1674/transcription/sept1674_tx.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief 3.01.18 inv. 247, scans 55R, 58R.",
+        "image_quality": "good",
+        "notes": "Cipher groups transcribed twice, independently, by AI agents; differences settled on the image before decoding. No person checked the images."
+      }
+    },
+    {
+      "id": "1674-11-27a",
+      "read": "read",
+      "shelfmark": "Nationaal Archief 3.01.18 inv. 247, scans 83R, 84L",
+      "date": "17/27 November 1674",
+      "year": 1674,
+      "country": "Dutch Republic",
+      "route": "Westminster -> The Hague",
+      "places": {
+        "from": "Westminster",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "recipient's glosses above the cipher; two codes have none",
+        "partial": true
+      },
+      "length": {
+        "tokens": 58,
+        "distinct": 49,
+        "unit": "mixed",
+        "measured": true,
+        "file": "letters1674/transcription/nov17_1674_tx.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief 3.01.18 inv. 247, scans 83R, 84L.",
+        "image_quality": "good",
+        "notes": "Cipher groups transcribed twice, independently, by AI agents; differences settled on the image before decoding. No person checked the images."
+      }
+    },
+    {
+      "id": "1674-11-27b",
+      "read": "read",
+      "shelfmark": "Nationaal Archief 3.01.18 inv. 247, scans 78L-80L",
+      "date": "27 November 1674",
+      "year": 1674,
+      "country": "Dutch Republic",
+      "route": "London -> The Hague",
+      "places": {
+        "from": "London",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 5,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "recipient's glosses above the cipher",
+        "partial": false
+      },
+      "length": {
+        "tokens": 290,
+        "distinct": 166,
+        "unit": "mixed",
+        "measured": true,
+        "file": "letters1674/transcription/nov27_1674_tx.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief 3.01.18 inv. 247, scans 78L-80L.",
+        "image_quality": "good",
+        "notes": "Cipher groups transcribed twice, independently, by AI agents; differences settled on the image before decoding. No person checked the images."
+      }
+    },
+    {
+      "id": "1674-12-14",
+      "read": "read",
+      "shelfmark": "Nationaal Archief 3.01.18 inv. 247, scans 96R-98L",
+      "date": "4/14 December 1674",
+      "year": 1674,
+      "country": "Dutch Republic",
+      "route": "Westminster -> The Hague",
+      "places": {
+        "from": "Westminster",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 4,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "no period reading in the volume; read with this folder's key",
+        "partial": false
+      },
+      "length": {
+        "tokens": 10,
+        "distinct": 10,
+        "unit": "mixed",
+        "measured": true,
+        "file": "letters1674/transcription/dec1674_tx.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief 3.01.18 inv. 247, scans 96R-98L.",
+        "image_quality": "good",
+        "notes": "Cipher groups transcribed twice, independently, by AI agents; differences settled on the image before decoding. No person checked the images."
       }
     }
   ],
@@ -76,7 +259,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "no",
-      "where": "First reading of the June letter; no contemporary decipherment. Sibling glosses are key evidence; historical summaries concern earlier correspondence.",
+      "where": "First reading of the letter of 23 May/2 June 1676; no contemporary decipherment of it. The four letters of June, September and November 1674 were deciphered by the recipient's office in 1674. Sibling glosses are key evidence; historical summaries concern earlier correspondence.",
       "found": "not found",
       "used": false
     },
@@ -133,9 +316,31 @@
       "what": "Second Codex review: 264/278 with gemelte; 263/278 excluding later hands; 265/278 only with selve and later-hand genomen. Same-code support 241/278.",
       "result": "partial"
     },
-    {"date": "2026-10-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 563 tokens, 160 types, nl-modern order 4: reading -2.631 per letter; random keys -3.672 (z 9.3); key annealed onto shuffled ciphertext best -2.5 (mean -2.554, z -2.6); annealer on the real text -2.42. Verdict: underdetermined.", "result": "partial"},
-    {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): transcription/june1676_tx.txt + reading.txt; key key/*.tsv", "result": "worked"},
-    {"date": "2026-10-23", "kind": "control", "technique": ["statistical test"], "what": "v3 verification: reading.txt rescored as Dutch with line labels and editorial notes cut (v2_score.py nl): 0.872 explicit-hole, plain 0.0 (modern word list). Language set to nl on the entry; keeps read.", "result": "worked"},
+    {
+      "date": "2026-10-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 563 tokens, 160 types, nl-modern order 4: reading -2.631 per letter; random keys -3.672 (z 9.3); key annealed onto shuffled ciphertext best -2.5 (mean -2.554, z -2.6); annealer on the real text -2.42. Verdict: underdetermined.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-10-22",
+      "kind": "verification",
+      "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): transcription/june1676_tx.txt + reading.txt; key key/*.tsv",
+      "result": "worked"
+    },
+    {
+      "date": "2026-10-23",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "v3 verification: reading.txt rescored as Dutch with line labels and editorial notes cut (v2_score.py nl): 0.872 explicit-hole, plain 0.0 (modern word list). Language set to nl on the entry; keeps read.",
+      "result": "worked"
+    },
     {
       "date": "2026-11-16",
       "kind": "verification",
@@ -143,17 +348,65 @@
       "result": "partial"
     },
     {
-     "date": "2026-12-12",
-     "kind": "verification",
-     "what": "Lines 131R.03-131R.11 (36 tokens, plus the insertion over 131R.09) compared with the image by AI agents: no token disagrees; the reader's z103 supports the recorded z108 -> z103 correction; notes on b387 (page edge), a dash after 40 in HELLE-VOET and v307 not r recorded in NOTES. No transcription change.",
-     "result": "worked"
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Lines 131R.03-131R.11 (36 tokens, plus the insertion over 131R.09) compared with the image by AI agents: no token disagrees; the reader's z103 supports the recorded z108 -> z103 correction; notes on b387 (page edge), a dash after 40 in HELLE-VOET and v307 not r recorded in NOTES. No transcription change.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Five letters of 1674 from inv. 247 added (letters1674/): 547 cipher groups, 533 with a word in the period clear copies or glosses, 14 from the key only. Four are readings with a period decipherment; the letter of 4/14 December, ten groups, is read with the key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "what": "The key as it stood, fixed before decoding, against the clerk's clear copies of the June and September 1674 letters: same word 132, other word 9, no value 48 of 189; 1,000 shuffled keys mean 1.4, highest 10 (letters1674/check.py --before).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "what": "104 codes and colon words and eleven letter numbers added in letters1674/, and 90 more values from glosses in inv. 248-250. About sixty glossed scans searched without finding a gloss of any code the 1676 letter still lacks. Three published glosses (m161, g121, v274) were re-read as meer, geene and vernemen; a blind reader with five controls confirmed none of the three (and missed two controls), so the published readings stand and the doubt is recorded in NOTES. The 1676 letter is unchanged: 0.946, read in part.",
+      "result": "partial"
     }
-   ],
-  "outcome": {"validation": {"date": "2026-10-11", "model": "nl-modern", "file": "validation.tsv", "tokens": 563, "types": 160, "tokens_per_type": 3.52, "score": -2.631, "nulls": {"random keys": {"n": 200, "mean": -3.672, "sd": 0.112, "max": -3.355, "z": 9.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.554, "sd": 0.03, "max": -2.5, "z": -2.6, "p": 1.0}}, "power": -2.42, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.631; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.42"}, 
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-10-11",
+      "model": "nl-modern",
+      "file": "validation.tsv",
+      "tokens": 563,
+      "types": 160,
+      "tokens_per_type": 3.52,
+      "score": -2.631,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -3.672,
+          "sd": 0.112,
+          "max": -3.355,
+          "z": 9.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.554,
+          "sd": 0.03,
+          "max": -2.5,
+          "z": -2.6,
+          "p": 1.0
+        }
+      },
+      "power": -2.42,
+      "verdict": "underdetermined",
+      "notes": "claimed per-occurrence score -2.631; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.42"
+    },
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Key rebuilt from the clerks' interlinear glosses of sibling letters in Nationaal Archief 3.01.18 inv. 248, 249 and 250, then applied to the unglossed June letter.",
+    "method_basis": "Key rebuilt from the clerks' interlinear glosses of sibling letters in Nationaal Archief 3.01.18 inv. 248, 249 and 250, then applied to the unglossed June letter. Four of the five 1674 letters are read with the recipient's own clear copies or interlinear glosses in inv. 247, the fifth with the key.",
     "first_break": true,
     "contribution": [
       "transcription",
@@ -168,35 +421,164 @@
       "open": 1,
       "tokens_open": 1
     },
-    "verification": ["historical consistency"],
+    "verification": [
+      "historical consistency"
+    ],
     "gaps": [
       {
-        "item": "Twelve residual I tokens (c324, d210, e274, o211, p113, p122, s254, t218, v111, v274, w141, w204), plus g121 when gemelte is retained, and unread s439",
+        "item": "1676 letter: twelve residual I tokens (c324, d210, e274, o211, p113, p122, s254, t218, v111, v274, w141, w204), plus g121 when gemelte is retained, and unread s439",
         "blocker": "no-key-material",
         "detail": "Context and alphabetical position do not establish these readings; s439 is in the sup- range."
       },
       {
-        "item": "Unglossed siblings: 1676 scans 118, 218–219; 1677 scan 86; 1675 scans 190, 238–239",
+        "item": "1676 letter: sixteen tokens of twelve codes read from context without a gloss (a125, a172, b259, i169, k101, p112, p128, p129, r452, t139, v307, v477)",
+        "blocker": "no-key-material",
+        "detail": "A gloss of the same code in another letter would settle each."
+      },
+      {
+        "item": "1676 letter: the glosses of m161, g121 and v274 in doubt",
+        "blocker": "illegible",
+        "detail": "Published as mede, selve and verwondert; re-read as meer, geene and vernemen; a blind reader confirmed neither. See NOTES, Transcription doubts."
+      },
+      {
+        "item": "Unglossed siblings: 1676 scans 118, 218–219, 254–255; 1677 scan 86; 1675 scans 190, 238–239",
         "blocker": "no-key-material",
         "detail": "Inventoried and still workable with the rebuilt key; no complete reading claimed."
       }
     ],
-    "notes": "PARTIAL. Strict fractions are 94.96%, 94.60% and conditional 95.32%; same-code direct gloss support 241/278 (86.7%). Twelve residual I tokens and one unread s439 remain under selve; gemelte adds a thirteenth I token. Historical H/C/M/I bands are not repository-grade totals. Coverage does not establish coherent sense; mede remains awkward and v274 conflicts. No contemporary decipherment of this letter; controls were not rerun for this addition.",
+    "notes": "PARTIAL: the four letters of 1674 with period decipherments and the short letter of December 1674 are read, the 1676 letter is read in part. 1676 letter: strict fractions are 94.96%, 94.60% and conditional 95.32%; same-code direct gloss support 241/278 (86.7%). Twelve residual I tokens and one unread s439 remain under selve; gemelte adds a thirteenth I token. Historical H/C/M/I bands are not repository-grade totals. Coverage does not establish coherent sense; mede remains awkward and v274 conflicts. No contemporary decipherment of this letter; controls were not rerun for this addition.",
     "provenance": "contributed",
     "credits": [
-      {"who": "feyseel", "role": "new cipher with solution", "note": "PR #22: Van Beuningen's unglossed 2 June 1676 letter, key rebuilt from sibling glosses (with Claude and Codex)", "date": "2026-10-05", "source": "https://github.com/dbourdeau/cyphersolver/pull/22"},
-      {"who": "lccompany", "role": "transcription", "note": "Transcribed and partly decoded the unglossed sibling pages (inv. 248 scans 190, 238-239; inv. 249 scans 118, 218-219; inv. 250 scan 86) with this folder's key; no complete reading claimed (NOTES, Contribution by WAINUT)", "date": "2026-10-21"}, {"who": "contemporary", "role": "key or decipherment used", "note": "clerks' interlinear glosses of sibling letters in NA 3.01.18 inv. 248-250"},
       {
-       "who": "ajbeling",
-       "role": "verification",
-       "date": "2026-12-12",
-       "source": "https://github.com/dbourdeau/cyphersolver/issues/1941",
-       "note": "AI agents compared the passage with the images; no person checked the images. Lines 131R.03-131R.11, 36 tokens, plus the insertion over 131R.09."
+        "who": "feyseel",
+        "role": "new cipher with solution",
+        "note": "PR #22: Van Beuningen's unglossed 2 June 1676 letter, key rebuilt from sibling glosses (with Claude and Codex)",
+        "date": "2026-10-05",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/22"
+      },
+      {
+        "who": "lccompany",
+        "role": "transcription",
+        "note": "Transcribed and partly decoded the unglossed sibling pages (inv. 248 scans 190, 238-239; inv. 249 scans 118, 218-219; inv. 250 scan 86) with this folder's key; no complete reading claimed (NOTES, Contribution by WAINUT)",
+        "date": "2026-10-21"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "clerks' interlinear glosses of sibling letters in NA 3.01.18 inv. 248-250"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "date": "2026-12-12",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1941",
+        "note": "AI agents compared the passage with the images; no person checked the images. Lines 131R.03-131R.11, 36 tokens, plus the insertion over 131R.09."
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-25",
+        "note": "With AI agents: five letters of 1674 in inv. 247 transcribed, joined to their period decipherments and translated; key extended"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Fagel's clerk, 1674: clear copies of the June and September letters and glosses of the two November letters, NA 3.01.18 inv. 247"
       }
     ],
     "texts": [
-      {"doc": "1676-06-02", "label": "Westminster, 23 May/2 June 1676, NA 3.01.18 inv. 249 scans 131-132", "transcription": "transcription/june1676_tx.txt", "decryption": "reading.txt", "summary": "Van Beuningen, Dutch envoy in London, reports to Fagel on a French design against Den Briel and Hellevoetsluis: Du Plat and two Frenchmen are to cross to Bruges to hire or buy bylanders, and Du Plat has a pass for Thomas Straught and a party of men. He distrusts the informer, recommends secrecy, and considers asking Brussels to arrest Du Plat at Bruges.", "reading_review": {"grade": "B", "by": "Claude Opus 5.5", "date": "2026-10-23", "note": "v3 verification 23 Oct 2026: the sweep scored reading.txt as German (no language on the entry; 0.528 explicit-hole), with its manuscript line labels and editorial-note lines. The letter is Dutch: june1676_reading.md (same text, labels and notes left out) scores 0.872 explicit-hole as nl (41/47 sentences, hole rate 0.048); plain 0.0 because the nl word list is modern and cannot know 1676 spelling (myne, seggen, souden). Sentences hold; inferred words carry (?)."}, "language": "nl", "reading": "june1676_reading.md", "state": "read in part", "translation": "june1676_en.md", "read_share": 0.946, "note": "16 Nov 2026: read share over cipher words only 0.946, by the contributor's record (reading.txt aligned line by line to transcription/june1676_tx.txt, where the clear text is in ~tildes~). 274 cipher words read; 3 unread (s439 [...], t218 [t218: som onzeker; tweehondert?], the supplied U of BR[U]GGE); 12 inferred words marked (?). The code readings, in lower case, were told from the clear text by the transcription, not by case. The writer's interlinear insertions are text, not holes. Under the 95% bar, so read in part. Whole letter, clear included, not the measure: 0.973 on the same rules. The 0.956 recorded before scored june1676_reading.md whole, with the lower-case insertions [ins ...] counted as holes."}
+      {
+        "doc": "1676-06-02",
+        "label": "Westminster, 23 May/2 June 1676, NA 3.01.18 inv. 249 scans 131-132",
+        "transcription": "transcription/june1676_tx.txt",
+        "decryption": "reading.txt",
+        "summary": "Van Beuningen, Dutch envoy in London, reports to Fagel on a French design against Den Briel and Hellevoetsluis: Du Plat and two Frenchmen are to cross to Bruges to hire or buy bylanders, and Du Plat has a pass for Thomas Straught and a party of men. He distrusts the informer, recommends secrecy, and considers asking Brussels to arrest Du Plat at Bruges.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude Opus 5.5",
+          "date": "2026-10-23",
+          "note": "v3 verification 23 Oct 2026: the sweep scored reading.txt as German (no language on the entry; 0.528 explicit-hole), with its manuscript line labels and editorial-note lines. The letter is Dutch: june1676_reading.md (same text, labels and notes left out) scores 0.872 explicit-hole as nl (41/47 sentences, hole rate 0.048); plain 0.0 because the nl word list is modern and cannot know 1676 spelling (myne, seggen, souden). Sentences hold; inferred words carry (?)."
+        },
+        "language": "nl",
+        "reading": "june1676_reading.md",
+        "state": "read in part",
+        "translation": "june1676_en.md",
+        "read_share": 0.946,
+        "note": "16 Nov 2026: read share over cipher words only 0.946, by the contributor's record (reading.txt aligned line by line to transcription/june1676_tx.txt, where the clear text is in ~tildes~). 274 cipher words read; 3 unread (s439 [...], t218 [t218: som onzeker; tweehondert?], the supplied U of BR[U]GGE); 12 inferred words marked (?). The code readings, in lower case, were told from the clear text by the transcription, not by case. The writer's interlinear insertions are text, not holes. Under the 95% bar, so read in part. Whole letter, clear included, not the measure: 0.973 on the same rules. The 0.956 recorded before scored june1676_reading.md whole, with the lower-case insertions [ins ...] counted as holes."
+      },
+      {
+        "doc": "1674-06-19",
+        "label": "Windsor, 9/19 June 1674, NA 3.01.18 inv. 247 scans 27R, 28L",
+        "transcription": "letters1674/transcription/june1674_tx.txt",
+        "decryption": "letters1674/decryption/june1674.txt",
+        "reading": "letters1674/reading/june1674.md",
+        "translation": "letters1674/reading/june1674_en.md",
+        "language": "nl",
+        "cipher_words": 86,
+        "holes": 0,
+        "summary": "Van Beuningen reports that Arlington and Williamson admit the danger from France but will only press for a quick peace; for the present nothing more can be hoped from England than that it stays at peace. Many expect Parliament to ask for a league against France.",
+        "contemporary": "letters1674/period_readings.tsv"
+      },
+      {
+        "doc": "1674-09-11",
+        "label": "England, 11 September 1674 New Style, NA 3.01.18 inv. 247 scans 55R, 58R",
+        "transcription": "letters1674/transcription/sept1674_tx.txt",
+        "decryption": "letters1674/decryption/sept1674.txt",
+        "reading": "letters1674/reading/sept1674.md",
+        "translation": "letters1674/reading/sept1674_en.md",
+        "language": "nl",
+        "cipher_words": 103,
+        "holes": 0,
+        "summary": "Will Parliament meet, and what may be hoped from it? The nation hates the French but enjoys the trade the war brings. Van Beuningen proposes that Spain get Parliament to address the King for the Spanish Netherlands.",
+        "contemporary": "letters1674/period_readings.tsv"
+      },
+      {
+        "doc": "1674-11-27a",
+        "label": "Westminster, 17/27 November 1674, NA 3.01.18 inv. 247 scans 83R, 84L",
+        "transcription": "letters1674/transcription/nov17_1674_tx.txt",
+        "decryption": "letters1674/decryption/nov17_1674.txt",
+        "reading": "letters1674/reading/nov17_1674.md",
+        "translation": "letters1674/reading/nov17_1674_en.md",
+        "language": "nl",
+        "cipher_words": 58,
+        "holes": 0,
+        "summary": "Why the English Court will not step beyond mediation: the Duke of York's aim, a peace plan with Lorraine, Maastricht and Burgundy, the Court's weak standing with the people; Parliament and the nation like the war for its trade.",
+        "contemporary": "letters1674/period_readings.tsv"
+      },
+      {
+        "doc": "1674-11-27b",
+        "label": "England, 27 November 1674, NA 3.01.18 inv. 247 scans 78L-80L",
+        "transcription": "letters1674/transcription/nov27_1674_tx.txt",
+        "decryption": "letters1674/decryption/nov27_1674.txt",
+        "reading": "letters1674/reading/nov27_1674.md",
+        "translation": "letters1674/reading/nov27_1674_en.md",
+        "language": "nl",
+        "cipher_words": 290,
+        "holes": 0,
+        "summary": "Audiences with Charles II about Sweden and Brandenburg: the King says his honour and word bind him to France and that as mediator he cannot favour one side; Van Beuningen answers him.",
+        "contemporary": "letters1674/period_readings.tsv"
+      },
+      {
+        "doc": "1674-12-14",
+        "label": "Westminster, 4/14 December 1674, NA 3.01.18 inv. 247 scans 96R-98L",
+        "transcription": "letters1674/transcription/dec1674_tx.txt",
+        "decryption": "letters1674/decryption/dec1674.txt",
+        "reading": "letters1674/reading/dec1674.md",
+        "translation": "letters1674/reading/dec1674_en.md",
+        "language": "nl",
+        "cipher_words": 10,
+        "holes": 0,
+        "summary": "Two sentences in cipher: the Duke of York is strongly against any counsel that could offend France, and only the pressing for a peace could stir the King."
+      }
     ],
-    "key_file": ["key/key_letters.tsv", "key/key_words.tsv", "key/key_codes.tsv", "key/corrections.tsv"]
+    "key_file": [
+      "key/key_letters.tsv",
+      "key/key_words.tsv",
+      "key/key_codes.tsv",
+      "key/corrections.tsv",
+      "letters1674/key_1674.tsv",
+      "letters1674/glosses_1675_77.tsv",
+      "letters1674/letters_1674.tsv"
+    ]
   }
 }
