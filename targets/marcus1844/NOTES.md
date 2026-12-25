@@ -23,7 +23,7 @@ The keeper wrote his key at the head of leaf 0013:
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 |
 
-and below it the capitals A E I O U Y T N S R numbered 1-10. Every other letter is written as itself, and words are spaced as in plain writing. In the first log entry (document a) he wrote r as 10, from the capital row (*f4510* four, *h45109* hours, *w217h210* weather, *b1022z29* breezes, *f104m* from); everywhere else r is 0 and 10 is *ar* (*D210* dear, *h210* hear, *6108* yarn). `replay.py` treats 10 as one unit in document a only. The key is a common nineteenth-century schoolroom device: the vowels in order, then frequent consonants.
+and below it the capitals A E I O U Y T N S R numbered 1-10. Every other letter is written as itself, and words are spaced as in plain writing. In the first lines of the first log entry (document a) he wrote r as 10, from the capital row (*f4510* four, *h45109* hours, *w217h210* weather, *b1022z29* breezes, *f104m* from); everywhere else r is 0 and 10 is *ar* (*D210* dear, *h210* hear, *6108* yarn). `replay.py` treats 10 as one unit in document a only. The key is a common nineteenth-century schoolroom device: the vowels in order, then frequent consonants.
 
 Slips of the pen, marked in `reading.md`: *ot* for *to* (a), *ther* for *the* and *jeesy* for *jessa* (c), *fuew* and *sasm* (d), *rattlitg* (e), *yhat*, *yhese*, *sasm*, *setce* (f), *werry*, *fe* for *be* (g), *founding* for *bounding*, *throught* for *through* (h).
 
