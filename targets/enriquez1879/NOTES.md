@@ -2,7 +2,7 @@
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925 (catalogue 11487). The scans are linked, not copied.
 
-**Read in part.** 28 of 31 cipher words are sure (90 %).
+**Read** (short-text floor). 28 of 31 cipher words are sure (90 %). Each document has fewer than 40 cipher words and at most 2 holes (holes: t1 2 of 10, t2 1 of 21), so each counts as read under README Conventions of 19 November 2026. The holes stay as listed below; no word is newly read.
 
 [22 April, PDF p. 24 (held out)](texts/t1_reading.md) ([English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=24)) · [23 April, PDF p. 25 (used to build the key)](texts/t2_reading.md) ([English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=25))
 
@@ -44,7 +44,7 @@ The minister's draft answer on p. 24, in clear, orders that the force about to l
 
 ## Remaining gaps
 - lista (t1), verificado (t2) - blocker: no-key-material; the figures on the form do not give the letter; the sender's draft is not in the file
-- one word of t1, groups 42 4 6 31 57 - blocker: no-key-material; two groups are single figures on the form
+- one word of t1, groups 37 42 4 6 31 - blocker: no-key-material; two groups are single figures on the form
 
 ## Escalation
 - [x] siblings - the key was compared with the keys of the other Mexican folders named under Prior work; none is the same
