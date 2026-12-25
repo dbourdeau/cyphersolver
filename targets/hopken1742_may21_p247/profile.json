@@ -117,7 +117,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Verified mechanical replay (docs/_replay.py --check: 86/94 exact, 0.0% unmarked) and 5,000-trial non-circular Swedish trigram permutation control (seed=17420521): z = +3.197, 6/5,000 exceedances, p = 0.0014.",
+      "what": "Verified mechanical replay (docs/_replay.py --check: 86/93 exact = 92.5%, 206/206 mapped units exact = 100.0%, 0.0% unmarked) and 5,000-trial non-circular cross-boundary Swedish trigram permutation control against lang/lexicons/sv.json.gz (20,156 words, seed=17420521): z = +4.656, 0/5,000 exceedances, p = 0.0002.",
       "result": "worked"
     }
   ],
@@ -126,7 +126,7 @@
     "key": "recovered",
     "first_break": true,
     "method": "read with known key",
-    "method_basis": "Applied frozen 665-group Code 3 key (targets/hopken1740_code3/key.tsv) unchanged to bare spread R0003637_00247 (206/212 groups = 97.17% mapped, 86/94 words exact in docs/_replay.py, 0.0% unmarked, 5,000-trial control z = +3.197, 6/5,000).",
+    "method_basis": "Applied frozen 665-group Code 3 key (targets/hopken1740_code3/key.tsv) unchanged to bare spread R0003637_00247 (206/212 groups = 97.17% mapped, 86/93 words exact = 92.5% in docs/_replay.py, 0.0% unmarked, 5,000-trial sv.json.gz cross-boundary trigram control z = +4.656, 0/5,000).",
     "key_file": "key.tsv",
     "contribution": [
       "transcription"
@@ -145,10 +145,10 @@
         "note": "Frozen 665-group Code 3 key from targets/hopken1740_code3/key.tsv (PR #1428)"
       }
     ],
-    "fraction_read": 0.914894,
+    "fraction_read": 0.924731,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "86 of 94 cipher words (91.5%) exact in docs/_replay.py (8 bracketed holes, 6 open unmapped groups out of 212; 0.0% unmarked).",
+    "fraction_read_source": "86 of 93 cipher words (92.5%) exact in docs/_replay.py (7 bracketed holes, 6 open unmapped groups out of 212; 0.0% unmarked).",
     "verification": [
       "key confirms",
       "statistical test",
@@ -156,26 +156,26 @@
     ],
     "validation": {
       "date": "2026-12-25",
-      "model": "5,000-trial Swedish trigram key-permutation control (control.py)",
+      "model": "5,000-trial full-key cross-boundary Swedish trigram key-permutation control against lang/lexicons/sv.json.gz (control.py)",
       "file": "transcription.txt",
       "tokens": 212,
       "types": 117,
       "tokens_per_type": 1.812,
-      "score": -6.722656,
+      "score": -8.861367,
       "nulls": {
         "permutation": {
           "n": 5000,
-          "mean": -6.932869,
-          "sd": 0.065753,
-          "max": -6.677281,
-          "z": 3.197,
-          "p": 0.0014
+          "mean": -10.086237,
+          "sd": 0.263056,
+          "max": -9.180338,
+          "z": 4.656,
+          "p": 0.0002
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial non-circular shuffled-key Swedish trigram control (seed=17420521, zero target-specific words): z = +3.197, 6/5,000 exceedances, p = 0.0014."
+      "notes": "5,000-trial non-circular full-key cross-boundary Swedish trigram control against lang/lexicons/sv.json.gz (20,156 words, seed=17420521, zero target-specific words): real = -8.861367 vs null = -10.086237 +/- 0.263056, z = +4.656, 0/5,000 exceedances, p = 0.0002."
     },
-    "key_evidence": "Frozen Code 3 key from targets/hopken1740_code3/key.tsv decodes 206/212 groups (97.17%) of bare spread R0003637_00247 into continuous Swedish diplomatic prose on Comte de Bonneval, Hetman Orlyk, Fetih Giray at Rodosto, and Countess Voinarovsky's brother escaping Siberia (z = +3.197, 6/5,000).",
+    "key_evidence": "Frozen Code 3 key from targets/hopken1740_code3/key.tsv decodes 206/212 groups (97.17%) of bare spread R0003637_00247 into continuous Swedish diplomatic prose on Comte de Bonneval, Hetman Orlyk, Fetih Giray at Rodosto, and Countess Voinarovsky's brother escaping Siberia (sv.json.gz cross-boundary control z = +4.656, 0/5,000).",
     "provenance": "contributed",
     "texts": [
       {
@@ -188,9 +188,9 @@
         "translation": "translation.md",
         "language": "sv",
         "state": "read in part",
-        "cipher_words": 94,
-        "holes": 8,
-        "read_share": 0.914894,
+        "cipher_words": 93,
+        "holes": 7,
+        "read_share": 0.924731,
         "clear_markup": "⟨⟩",
         "summary": "Report on Comte de Bonneval's recovery, the Russian Resident's complaints over Hetman Orlyk, Consul Venture, and the Khan of Crimea, the Resident's boast about the Khan's impending deposition, correspondence with former Khan Fetih Giray at Rodosto, and contact via Mirovich with Countess Voinarovsky's brother who had escaped Siberia nine days earlier."
       }
