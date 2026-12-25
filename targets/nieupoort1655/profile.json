@@ -1,0 +1,344 @@
+{
+ "schema_version": 1,
+ "target": "nieupoort1655",
+ "title": "Willem Nieupoort and Johan de Witt, April to November 1655: two of three printed letters read in part with a key rebuilt from glossed letters of 1656 (Nationaal Archief 3.01.17, inv. 1663-1664)",
+ "documents": [
+  {
+   "id": "april",
+   "read": "not read",
+   "shelfmark": "Brieven geschreven ende gewisselt tusschen den heer Johan de Witt, vol. III (1723-25), p. 36; original not looked for (Nationaal Archief 3.01.17?)",
+   "date": "1655-04-02",
+   "year": 1655,
+   "country": "Netherlands",
+   "route": "Willem Nieupoort (Westminster) -> Johan de Witt",
+   "places": {
+    "from": "Westminster",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The edition prints the figures without a reading. The editions of Fruin and Japikse were not searched.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 25,
+    "distinct": 25,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Edition of 1723-25; figures copied from research/hunt_2026-12-23/print_runs2/messages.json",
+    "image_quality": "no images",
+    "notes": "The page images were not opened again here. Codes 435, 345, 285, 343 and 344 of October stand in places that were not copied. No person has checked the figures."
+   }
+  },
+  {
+   "id": "october",
+   "read": "read in part",
+   "shelfmark": "Brieven geschreven ende gewisselt tusschen den heer Johan de Witt, vol. III (1723-25), p. 134; original not looked for (Nationaal Archief 3.01.17?)",
+   "date": "1655-10-29",
+   "year": 1655,
+   "country": "Netherlands",
+   "route": "Johan de Witt (The Hague) -> Willem Nieupoort",
+   "places": {
+    "from": "The Hague",
+    "to": "Westminster"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The edition prints the figures without a reading. The editions of Fruin and Japikse were not searched.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 17,
+    "distinct": 17,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Edition of 1723-25; figures copied from research/hunt_2026-12-23/print_runs2/messages.json",
+    "image_quality": "no images",
+    "notes": "The page images were not opened again here. Codes 435, 345, 285, 343 and 344 of October stand in places that were not copied. No person has checked the figures."
+   }
+  },
+  {
+   "id": "november",
+   "read": "read in part",
+   "shelfmark": "Brieven geschreven ende gewisselt tusschen den heer Johan de Witt, vol. III (1723-25), pp. 141-142; original not looked for (Nationaal Archief 3.01.17?)",
+   "date": "1655-11-19",
+   "year": 1655,
+   "country": "Netherlands",
+   "route": "Johan de Witt (The Hague) -> Willem Nieupoort",
+   "places": {
+    "from": "The Hague",
+    "to": "Westminster"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The edition prints the figures without a reading. The editions of Fruin and Japikse were not searched.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 53,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Edition of 1723-25; figures copied from research/hunt_2026-12-23/print_runs2/messages.json",
+    "image_quality": "no images",
+    "notes": "The page images were not opened again here. Codes 435, 345, 285, 343 and 344 of October stand in places that were not copied. No person has checked the figures."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 1-99 are letters with several numbers each, in alphabetical order, one series on odd and one on even numbers; numbers from 100 are names and words.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 68,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "notes": "The April letter may use another table."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "The three letters of 1655 are printed with bare numbers and no reading was found. The letters of 1656 that give the key have words written above the numbers at the time, and the same volume (1723-25) prints them in clear. Fruin and Japikse, Brieven van and aan Johan de Witt, not searched."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "sibling key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work. Claude agents found the glossed letters, copied numbers and glosses, rebuilt the key and wrote the files. No person has checked the numbers or the reading.",
+  "tools": [
+   "build_key.py",
+   "decode.py",
+   "verification/derive.py",
+   "verification/measure.py"
+  ],
+  "models": [
+   "Claude Opus 5.6",
+   "Claude Sonnet"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Numbers and glosses of inv. 1663 view 0006 and inv. 1664 views 0005-0032 copied twice by separate AI agents, from images 900 px wide (view 0016: 2000 px). Of 132 figures in the runs used, 42 differ or were already doubtful, none on view 0016.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Letter table derived by script from 37 glossed runs of the first copy, hashed before use. Each run read with the key made from the others: 101 of 104 letters right; best of 1,000 shuffled keys 0.192.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "October and November 1655, one run: 8 of 10,000 shuffled keys score as high (bar: fewer than 10), on 10 trigrams. Not blind: the author had seen the numbers and some words before the protocol. With only the figures both copies agree on, 28 of 10,000, which would miss the bar.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "what": "April 1655: one trigram only, no conclusion.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "A blind AI reader chose the real key among four decodings in all 8 runs of October and November and completed Beverningk, credentiael, minister, Slezer and ordre. In April it could not tell in three runs and chose a shuffled key in the fourth.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "October: 4 of 8 cipher words sure. November: 9 of 14 sure, 3 probable. April: none of 9.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, catalogue, issues and pull requests: no key or reading. Fruin and Japikse and Thurloe's State Papers not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "After the test: the printed clear text of the letters of 1656 (vol. III, machine-read text) agrees with the glosses in the passages compared, and gives Slezer for code 342, which the November letter uses for the minister it has just named.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Key rebuilt from words written above the numbers at the time in later letters of the same correspondence, then applied to the letters of 1655.",
+  "key_evidence": "101 of 104 letters right when each glossed run is read with the others; a blind reader picks the real key 8 times out of 8 in October and November; the values inferred from 1655 fall in alphabetical order with the glossed ones. The statistical test on 1655 passes only narrowly. The printed clear text of 1656 agrees with the glosses.",
+  "contribution": [
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1656",
+    "note": "Words written above the numbers in Nieupoort's letters, NA 3.01.17 inv. 1663 view 0006 and inv. 1664 views 0005-0028.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "verification",
+    "date": "1723",
+    "note": "Edition of 1723-25, vol. III: the letters of 1656 used for the key, printed in clear. The three letters of 1655 are printed without a reading.",
+    "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Brice Dudout, with Claude agents: glossed letters found and copied, key, tests, partial reading. The three printed passages were found and copied by the repository's own search of 23 December 2026 (catalogue 12209)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "october",
+    "label": "De Witt to Nieupoort, 29 October 1655",
+    "language": "nl",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "cipher_words": 8,
+    "holes": 4,
+    "read_share": 0.5,
+    "summary": "Someone is back in The Hague; Beverningk, who was away, is expected that day.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3723 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read with the clear Dutch around it: Beverningk and three further words fit the sentence; four cipher words are open. A short passage, half read."
+    }
+   },
+   {
+    "doc": "november",
+    "label": "De Witt to Nieupoort, 19 November 1655",
+    "language": "nl",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "cipher_words": 14,
+    "holes": 6,
+    "read_share": 0.5714,
+    "summary": "285 has received a credential for a minister of the Elector of Brandenburg in England, named Slezer, and expects orders to go himself.",
+    "note": "Strict count: four of the six holes are probable words. minister is one of them: the gloss haer gives 37 = h, and the word needs i.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3723 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Dutch in its clear setting: a credential for a minister of the Elector of Brandenburg, and orders to go himself. minister counted as probable, because 37 is h in the gloss key."
+    }"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Letter of 2 April 1655",
+    "blocker": "workable",
+    "detail": "The key gives no word; perhaps another table. Glossed letters of early 1655 should be looked for."
+   },
+   {
+    "item": "Codes 112, 157, 283, 285, 344, 375, 381, 396",
+    "blocker": "open-codes",
+    "detail": "No gloss found on the views used."
+   },
+   {
+    "item": "Glosses on 900 px images",
+    "blocker": "workable",
+    "detail": "Full-size scans and the rest of inv. 1664-1666 to be read; 37 (h or i) and 82 or 12 to be settled."
+   }
+  ],
+  "fraction_read": 0.387,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "COUNTS.json: 12 of 31 cipher words sure over the three letters (0 of 9; 4 of 8; 8 of 14). Probable words count as unread."
+ }
+}
