@@ -90,19 +90,22 @@ THE CIPHER
     - Museum archive record: https://www.arquivo.museu.presidencia.pt/details?id=168831
 
 WHAT IS KNOWN
-  Status: No reading is written on these sheets. 414 values of the code are known from telegrams with a clear or glossed copy in the same archive; they cover about 18% of the groups in the unread telegrams.
+  Known so far (checked 21 Oct 2026): 32 telegrams deciphered by Jacob Houtrouw, issue #3757, targets/colonias1916: 21 of this entry and 11 whose content was known; 731 of 765 code groups. Alphabetical code book, page label and line; after July 1916 new labels and the line turned round (99 minus the line, figures swapped).
+  Still open: The other 58 telegrams (657 of 1,208 groups have a word, contributor's count), and the code book itself.
+  History and prior art: No reading is written on these sheets. 414 values of the code are known from telegrams with a clear or glossed copy in the same archive; they cover about 18% of the groups in the unread telegrams.
   Outcome so far: not yet attempted by the project
   Check first: Extend the 414 known values over all 79 telegrams together; read the groups again from the full-size scans first.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/colonias1916/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/colonias1916/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/colonias1916/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/colonias1916/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11715&amp;target=catalogue+11715
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,12 +161,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> "2086 19301 31463 38143 vexa pois 39446 foi" (https://www.arquivo.museu.presidencia.pt/viewer?id=168831&amp;recordType=Description; checked 2026-12-21 by Claude Opus 5.6 swarm, lane iberia_latam) <a href="https://www.arquivo.museu.presidencia.pt/viewer?id=168831&amp;recordType=Description" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
-
-
-<p><b>Status and prior art.</b> No reading is written on these sheets. 414 values of the code are known from telegrams with a clear or glossed copy in the same archive; they cover about 18% of the groups in the unread telegrams.</p>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> 32 telegrams deciphered by Jacob Houtrouw, issue #3757, targets/colonias1916: 21 of this entry and 11 whose content was known; 731 of 765 code groups. Alphabetical code book, page label and line; after July 1916 new labels and the line turned round (99 minus the line, figures swapped).</p><p class="ko"><i class="o">open</i> The other 58 telegrams (657 of 1,208 groups have a word, contributor's count), and the code book itself.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="colonias1916.html" title="Portuguese colonies → the Minister of the Colonies, Lisbon, 32 code telegrams from Cape Verde, Angola, Guinea, Macau and Mozambique, Museu da Presidência da República, PT/MPR/AAJA">colonias1916</a></span></p>
+<p><b>History and prior art.</b> No reading is written on these sheets. 414 values of the code are known from telegrams with a clear or glossed copy in the same archive; they cover about 18% of the groups in the unread telegrams.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Extend the 414 known values over all 79 telegrams together; read the groups again from the full-size scans first.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/colonias1916/NOTES.md" rel="noopener">targets/colonias1916/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/colonias1916" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=935691bb"></script>
+<script src="catalogue-data.js?v=c9303a01"></script>
 <script src="site.js?v=f354ef3b"></script>
 </body>
 </html>
