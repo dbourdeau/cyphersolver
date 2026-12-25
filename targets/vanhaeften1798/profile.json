@@ -787,7 +787,7 @@
     },
     "key_order": "partly alphabetical",
     "word_division": "none",
-    "sibling_key": "A Berlin 1796-1800 table of the same ministry (named only « table de Berlin 1796-1800 » in the working notes; presumably the one of targets/bourdeaux1799, folder dudout/berlin-table, not verified), applied to N° 34 of this volume, matched 5 of 374 groups as they stand (24 ignoring the marks): not this code. DECODE records cited by targets/dedem1788 mention a four-digit codebook used by Kroll, Wasmuht, Schenck and Van Haeften in 1776-85: not compared, not consulted.",
+    "sibling_key": "A Berlin 1796-1800 table of the same ministry (named only « table de Berlin 1796-1800 » in the working notes; presumably the one of targets/bourdeaux1799, folder dudout/berlin-table, not verified), applied to N° 34 of this volume, matched 5 of 374 groups as they stand (24 ignoring the marks): not this code. DECODE records cited by targets/dedem1788 mention a four-digit codebook used by Kroll, Wasmuht, Schenck and Van Haeften in 1776-85: not compared, not consulted. Same code: Van Hogendorp at Vienna, 1808-1809 (inv. 249-250; issue #3908, JeetuSK0808, Team CIARA): 57 of 88 shared codes have the same value, 26 of 44 on the tested half against 3 at most in 10,000 shuffles (vienna1808/).",
     "notes": "distinct_symbols = rows of key.tsv (a number with its mark is one code). The table is partial: 907 sure values, 460 probable, 41 null, 11 without a value, against about 5 000 possible cells."
   },
   "conditions": {
@@ -918,6 +918,12 @@
       "date": "2026-12-23",
       "kind": "verification",
       "what": "Table v4 by a fixed automatic rule on twelve dispatches: 907 sure values (467 in v3). Pre-registered test on N° 228 (16 May 1798), held out: coverage 0.733, 30 of 34 runs of five letters or more found in the clear copy (0.882; 99th percentile of permuted tables 0.191); the 38 new values met there fall in place in 41 of 41 occurrences (controls 0.122).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "what": "Table v4 compared with the 122 values of issue #3908 (JeetuSK0808, Team CIARA) for the Dutch legation at Vienna, 1808-1809. Rules hashed locally before the run, marks matched on one half and tested on the other: 26 of 44 shared codes equal, at most 3 in 10,000 shuffles. Same code. The table is unchanged (vienna1808/).",
       "result": "worked"
     }
   ],
