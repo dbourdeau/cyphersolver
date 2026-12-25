@@ -169,6 +169,20 @@
    "what": "V2 group 11 (kozdem{u}) put to three AI model readings blind to the reading and to the human answer (Brice Dudout, issue #2625; brief hashed, controls 3/3): all chose the large-loop P over the ordinary O, against the human reader of #2560; all describe the same sign (a cross topped by a large open loop). V4 group 4 confirmed as the unseen group; D-group crosses sit on the last sign, not over the group. No word changes; share stays 67/71 = 0.944.",
    "result": "partial",
    "technique": ["other"]
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "what": "V2 group 11 (kozdem) put to one human reader (Brice Dudout) on a six-question sign sheet whose rule was hashed beforehand (SHA-256 ac8861c8...99ea), expected reading not seen, both witnesses correct: the sign is judged a variant of the ordinary O (V4 group 2, V2 group 13). The 10x AI re-read of 18 Dec had disagreed. One human reader only; images DECODE R7513 not republished. kozdem{u} -> kozdem (certain): sure words 68 of 71 = 0.958 (was 67 of 71 = 0.944). Class not changed here.",
+   "result": "partial",
+   "technique": ["other"]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "The hashed six-question sheet of 18 Dec (rule SHA-256 ac8861c8...99ea) was answered on 25 Dec by a second person, recruited by Brice Dudout, who took no part in the reading and declared not having seen it: witnesses 2 of 2 correct; V2 group 11 judged the same sign as the ordinary O (V4 group 2, V2 group 13) on all three target questions; kozdem{u} -> certain, 68/71 = 0.958. The 18 Dec answer by Brice Dudout is not counted (the reader contributed the decipherment).",
+   "result": "partial",
+   "technique": ["other"]
   }
  ],
  "outcome": {
@@ -210,9 +224,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.944,
+  "fraction_read": 0.958,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (18 Nov 2026): 67 of 71 cipher words certain (the reading's own count); 3 probable {x} and 1 restored [x] are holes. Before: 71 of 71 (1.0), probable and restored counted as read.",
+  "fraction_read_source": "Cipher words only, sure words only (18 Nov 2026): 68 of 71 cipher words certain (the reading's own count; kozdem made certain by one independent human reader, 25 Dec 2026); 2 probable {x} and 1 restored [x] are holes. Before: 71 of 71 (1.0), probable and restored counted as read.",
   "first_break": true,
   "verification": [
    "key confirms",
@@ -245,17 +259,17 @@
      "date": "2026-10-30",
      "note": "Read as sentences from Brice Dudout's reading.md and translation.md (not re-deciphered, not re-checked against the images): three coherent Polish sentences in the spelling of the cipher, with one probable word and one restored letter; the English translation follows the Polish."
     },
-    "read_share": 0.944,
-    "note": "18 Nov 2026, cipher words only, sure words only: 67 of 71 cipher words sure (94.4%); the 3 probable and 1 restored words are holes. Before 1.0, probable and restored counted as read."
+    "read_share": 0.958,
+    "note": "25 Dec 2026, cipher words only, sure words only: 68 of 71 cipher words sure (95.8%); the 2 probable and 1 restored words are holes (67 of 71 before, kozdem was probable). Before 18 Nov: 1.0, probable and restored counted as read."
    }
   ],
   "key_file": "key.tsv",
   "provenance": "contributed",
   "gaps": [
    {
-    "item": "Rare group O2 in kozdem{u}",
+    "item": "Rare group O2 in kozdem",
     "blocker": "open-codes",
-    "detail": "once, reverse l. 2; no certain second instance in the sibling slips R7520-R7522; the one reader's call is not independent"
+    "detail": "once, reverse l. 2; judged a variant of the ordinary O by one independent human reader (25 Dec 2026, reading not seen, witnesses correct); no certain second instance in the sibling slips R7520-R7522"
    },
    {
     "item": "Cur{f}irst",
