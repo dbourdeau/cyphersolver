@@ -80,7 +80,7 @@ seen). What the print reads at the place:
 
 | Groups | Table gives | Reading | 1725 print |
 |---|---|---|---|
-| 26 | wae?toe ?il en macht onbreeclt | waertoe {w}il en macht onbree{ck}t | **absent** |
+| 26 | waertoe ?il en macht onbreeckt | waertoe {w}il en macht onbreeckt | **absent** |
 | 15 | schaersheijt, gelt | schaersheyt van gelt | **saeken van Denemarcken** |
 | 30 | rijxdagh, geconsenteert, geschreven | the same | Ryksdag, geconsenteert, overgeschreven |
 
@@ -90,13 +90,13 @@ geschreven, is volkomen seecker.* In English: ... could draw from here, for whic
 What I have written about the shortage of money and the difficult, slow collection of the taxes granted at the Diet is
 entirely certain.
 
-**Counts.** 10 cipher words: 6 sure (*en, macht, gelt, rijxdagh, geconsenteert, geschreven*), 4 probable, none unread: 6 of 10 = 60%,
-with the 4 probable words counted as holes. Under the read bar and with a gap that can still be worked, this letter counts as decoded, not read. No group of the six sure words has a proposed value.
-- *waertoe*: not a sure word, for two reasons. Its second group is 5 = a, a value the table marks as proposed (from *affaires*, 18 Oct); and
-  the fourth group is under a blot, only its final 9 shows; 49 (r) is restored from the word.
-- *wil*: 60 is not in the table (59 is w); the value is not added to `key.tsv`.
-- *onbreeckt*: the second group of `11,33,52` was read 33 by both transcribers (one noted 37 as possible), which gives
-  *onbreeclt*; 31 (k) with its comma run into it would give *onbreeckt*. The table also gives no t after *on*.
+**Counts.** 10 cipher words: 7 sure (*en, macht, onbreeckt, gelt, rijxdagh, geconsenteert, geschreven*), 3 probable, none unread: 7 of 10 = 70%,
+with the 3 probable words counted as holes. Under the read bar, so this letter counts as decoded, not read. No group of the seven sure words has a proposed value.
+- **Full-size scan (25 Dec 2026, AI review for the maintainers, not a person).** The copies were made from a 2000 px view. On the archive's
+  5000 px image the 4 of the blotted fourth group shows through the blot, so it is 49 (r), and the group first read 33 in *onbreeckt* is 31 (k)
+  with its comma run into the figure. The unchanged table then gives *onbreeckt*; the count was 6 of 10 before.
+- *waertoe*: still not a sure word: its second group is 5 = a, a value the table marks as proposed (from *affaires*, 18 Oct).
+- *wil*: 60 is clear on the scan but not in the table (59 is w); the value is not added to `key.tsv`.
 - *schaersheyt*: uses 4 = a, a value the table marks as proposed. This word is an occurrence outside the passages from
   which 4 was proposed.
 
@@ -147,7 +147,7 @@ not searched in the review. The letter is in no catalogue entry or lead of this 
 
 ## Remaining gaps
 
-- 10 May 1653: the proposed values 4 (*schaersheyt*) and 5 (*waertoe*), the blotted fourth group, the value of 60, and 33 against 31 in *onbreeckt* - blocker: workable; the copies were made from a 2000 px view, and the archive serves this view at 5390 px
+- 10 May 1653: the proposed values 4 (*schaersheyt*) and 5 (*waertoe*), and the value of 60 (*wil*) - blocker: no-key-material; the figures are clear on the full-size scan, only a gloss or a table can confirm the values
 - alliancie and ouverture: the proposed values 4, 55, 57, 58 (and 5, 20, 21 on 18 Oct) - blocker: no-key-material; each is fixed by the word it stands in, only a gloss of these groups in a sibling letter would anchor it
 - 16 January 1654, alli[a]ncie: 5 is a proposed value and 8 is not in the table - blocker: no-key-material; Fruin's table (1906, p. 72), if confirmed, gives both
 - 16 Dec qualijck: the last group 32 or 82 - blocker: illegible; 59/54 settled as 54 (issue #1907)

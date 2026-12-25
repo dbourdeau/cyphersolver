@@ -56,7 +56,7 @@
     "by": "llm from images",
     "source": "2000 px view of inv. 2010, view 33",
     "image_quality": "unknown",
-    "notes": "Two AI transcriptions made without the key or the edition; 71 groups in both; two figures settled on an enlargement; one figure under a blot. No person checked the image."
+    "notes": "Two AI transcriptions made without the key or the edition; 71 groups in both; two figures settled on an enlargement, two more on the full-size scan (the 4 under a blot in 49; 31, first read 33). No person checked the image."
    }
   },
   {
@@ -254,7 +254,7 @@
   "first_break": true,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode_output.txt: the 2 Dec passage has 7 cipher words (alliancie, met, Polen, dat, Rijck, ouverture, Sweden); 5 are sure under the 19 Nov rule, alliancie and ouverture contain proposed values (4; 55, 57, 58) and count as probable. The figure covers the 2 Dec passage only; the 10 May passage has 6 of 10 (0.6), the two together 11 of 17 (0.647). The two letters of January 1654 have 4 of 5; all four letters together 15 of 22 (0.682)",
+  "fraction_read_source": "decode_output.txt: the 2 Dec passage has 7 cipher words (alliancie, met, Polen, dat, Rijck, ouverture, Sweden); 5 are sure under the 19 Nov rule, alliancie and ouverture contain proposed values (4; 55, 57, 58) and count as probable. The figure covers the 2 Dec passage only; the 10 May passage has 7 of 10 (0.7), the two together 12 of 17 (0.706). The two letters of January 1654 have 4 of 5; all four letters together 16 of 22 (0.727)",
   "fraction_read": 0.714,
   "verification": [
    "none"
@@ -327,9 +327,9 @@
     "detail": "Not seen here; the contributor claims only the passages listed."
    },
    {
-    "item": "10 May 1653: proposed values 4 (schaersheyt) and 5 (waertoe), blotted fourth group, value of 60, 33 against 31 in onbreeckt",
-    "blocker": "workable",
-    "detail": "Four words are probable and counted as holes: waertoe (5 = a is proposed, and one group is under the blot), wil, onbreeckt, schaersheyt (4 = a is proposed); see NOTES."
+    "item": "10 May 1653: proposed values 4 (schaersheyt) and 5 (waertoe), value of 60 (wil)",
+    "blocker": "no-key-material",
+    "detail": "Three words are probable and counted as holes: waertoe (5 = a is proposed), wil (60 is not in the table), schaersheyt (4 = a is proposed). The figures are clear on the full-size scan; only a gloss or a table can confirm the values."
    },
    {
     "item": "16 January 1654, alli[a]ncie: 5 proposed, 8 not in the table",
@@ -369,8 +369,8 @@
     "language": "nl",
     "summary": "A clause missing from the 1725 print (for which the will and the means are lacking) and 'shortage of money' where the print has 'affairs of Denmark'.",
     "cipher_words": 10,
-    "holes": 4,
-    "read_share": 0.6
+    "holes": 3,
+    "read_share": 0.7
    },
    {
     "doc": "9jan1654",
