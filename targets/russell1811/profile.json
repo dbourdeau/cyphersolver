@@ -1,0 +1,303 @@
+{
+ "schema_version": 1,
+ "target": "russell1811",
+ "title": "Jonathan Russell, Paris, to the Secretary of State, 26 March and 2 September 1811: coded passages on Napoleon, Spanish America, the Floridas and American trade, in the State Department code with 972 = the",
+ "documents": [
+  {
+   "id": "russell1811-sep02",
+   "read": "read in part",
+   "shelfmark": "NARA RG 59, Despatches from U.S. Ministers to France, M34 roll 15 (NAID 188672232), frames 0313-0314: despatch to James Monroe, \"Duplicate\", \"Confidential\"",
+   "date": "2 Sep 1811",
+   "year": 1811,
+   "country": "United States",
+   "route": "Paris -> Washington",
+   "places": {
+    "from": "Paris",
+    "to": "Washington"
+   },
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The State Department's \"Decyphered copy\" on frames 0310-0312, 1811, in John Graham's hand according to the editors of the Madison papers (sep02_clerk_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 571,
+    "distinct": 249,
+    "unit": "code groups",
+    "measured": true,
+    "file": "sep02_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives Catalog images, M34 roll 15",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions of every line, the second without sight of the first: all numbers and marks the same. Last figure doubtful at the dark edge in 288, 698 and 1280."
+   }
+  },
+  {
+   "id": "russell1811-mar26",
+   "read": "read in part",
+   "shelfmark": "NARA RG 59, Despatches from U.S. Ministers to France, M34 roll 15 (NAID 188672232), frames 0170-0172: despatch to Robert Smith, \"Duplicate\"",
+   "date": "26 Mar 1811",
+   "year": 1811,
+   "country": "United States",
+   "route": "Paris -> Washington",
+   "places": {
+    "from": "Paris",
+    "to": "Washington"
+   },
+   "language": "English",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The State Department clerk's clear copy, 1811, on a slip filed with the letter, frame 0171 (mar26_clerk_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 214,
+    "distinct": 136,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mar26_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives Catalog images, M34 roll 15",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions of every line, the second without sight of the first: all numbers and marks the same. Last figure doubtful at the dark edge in 124, 279, 1480 and 1284. The clear copy was in view on the same frame."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic"
+  ],
+  "summary": "The State Department's numbered word-and-syllable code with 972 = the (about 1,600 numbers), used for passages inside clear English letters.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 322,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "the same code as ../armstrong (key972.js) and ../adams1811",
+  "notes": "Marks: a small x after a number makes a plural; a small hooked mark under the last figure means the value is used short, usually by its last letter (likely, not proved)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "State Department clerks decoded both letters in 1811; their clear copies are filed with them (M34 roll 15, frames 0310-0312 and 0171). The September letter is summarised and quoted in part in The Papers of James Madison, Presidential Series 4:19-23, note 6. No full printing of either was found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling directed the search of the despatches; AI agents found the letters, read the images, decoded and checked. No person has checked the numbers against the image yet.",
+  "tools": [
+   "decode.py",
+   "count.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 3,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Andrew Beling: the 785 numbers on frames 0171, 0313 and 0314 transcribed, then all transcribed again by a reader who had not seen the first transcription, with no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling: the published 972 table applied unchanged: 264 of 357 and 93 of 142 words. The same table with its values shuffled 500 times gave at most 33 and 12.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling: the numbers set against the clerks' clear copies: 134 values that the published table lacks or has otherwise, graded by their uses (values_972.tsv).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling: each letter counted with the values that other letters give and none of its own: 296 of 357 and 110 of 142 words. A second agent recounted with a separate program and got the same.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Andrew Beling: the Madison papers, American State Papers, Foreign Relations 3, and web searches; no full printing found.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The clerks' clear copies of 1811 give the whole text and fixed the word division. The share read counts only what the code gives without them: the published table and values that have a use in another letter. The other words stand in brackets in the readings, from the clerks' copies.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "first_break": false,
+  "fraction_read": 0.814,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 406 of 499 cipher words (296 of 357 and 110 of 142) with the published table and values from other letters; 357 of 499 (0.715) with the published table alone.",
+  "codes_open": {
+   "open": 81,
+   "total": 322,
+   "tokens_open": 88
+  },
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "The published 972 table (../armstrong/key972.js), made from other letters and used unchanged, and values that occur in at least one letter other than the one read (values_972.tsv, columns key_sep02 and key_mar26).",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the State Department clerks who decoded the letters in 1811: John Graham for 2 September, according to the editors of the Madison papers; the clerk of 26 March is not named",
+    "date": "1811"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: the two passages read in part from the code, 406 of 499 words; not the first readers"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: the letters located, the code and the clerks' copies transcribed, the count made"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: values for the 972 code from the two letters (values_972.tsv)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "date": "2026-09-15",
+    "note": "the 972 table (targets/armstrong/key972.js), applied unchanged"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "78 words that hold a number with no value outside the letter itself",
+    "blocker": "no-key-material",
+    "detail": "No sheet of this code is known. The clerk's copy gives the word but cannot confirm the value."
+   },
+   {
+    "item": "14 words whose numbers all have a value but do not spell the word",
+    "blocker": "no-key-material",
+    "detail": "Mostly a wrong value in the published table; the right one is known only from the same letter. In decided (de-ci-ed) the slip is Russell's."
+   },
+   {
+    "item": "288 in 'propositions' (September); the last figures of 124, 279, 1480 and 1284 (March)",
+    "blocker": "illegible",
+    "detail": "In the dark edge of the film; the bound volume at the National Archives would show them."
+   },
+   {
+    "item": "the first copies of the two letters and Russell's retained copies",
+    "blocker": "needs-physical-access",
+    "detail": "Both letters on the film are duplicates; no other copy was seen."
+   },
+   {
+    "item": "the value of 431, and whether the hooked mark always drops one letter",
+    "blocker": "too-short",
+    "detail": "431 occurs in neither letter; two uses of the mark in adams1811 do not fit."
+   }
+  ],
+  "key_file": [
+   "../armstrong/key972.js",
+   "values_972.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "russell1811-sep02",
+    "label": "Russell to Monroe, Paris, 2 September 1811: the code passages",
+    "transcription": "sep02_transcription.txt",
+    "decryption": "sep02_decryption.txt",
+    "reading": "sep02_reading.md",
+    "contemporary": "sep02_clerk_copy.txt",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.829,
+    "cipher_words": 357,
+    "holes": 61,
+    "cipher_markup": "⟦⟧",
+    "summary": "The Duke of Bassano tells Russell that Napoleon will acknowledge and aid the independence of Spanish America through the United States. Russell asks for French consent to the American possession of Amelia Island and the Floridas, and Bassano agrees that annexation would accord with the Emperor's policy.",
+    "note": "The share counts only words that the key spells with values known outside this letter. The bracketed words are the clerk's of 1811, so the whole sense is known."
+   },
+   {
+    "doc": "russell1811-mar26",
+    "label": "Russell to Robert Smith, Paris, 26 March 1811: the code passage",
+    "transcription": "mar26_transcription.txt",
+    "decryption": "mar26_decryption.txt",
+    "reading": "mar26_reading.md",
+    "contemporary": "mar26_clerk_copy.txt",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.775,
+    "cipher_words": 142,
+    "holes": 32,
+    "cipher_markup": "⟦⟧",
+    "summary": "No ship may enter or clear without the Emperor's permission and nothing has been admitted for a month. Russell fears for the effect of a proposed amendment to the non-importation act and sees the entire destruction of external commerce as French policy.",
+    "note": "The share counts only words that the key spells with values known outside this letter. The bracketed words are the clerk's of 1811, so the whole sense is known."
+   }
+  ],
+  "notes": "No images are included; the film is on the open National Archives Catalog."
+ }
+}
