@@ -159,6 +159,12 @@
    "kind": "verification",
    "what": "Letter ff. 139r-139v (after the deaths of the Guise brothers, December 1588; 2,297 cipher signs in the first transcription) transcribed a second time from the BnF images before the first transcription was opened. Agreement 0.929 (139r, 1,769 signs) and 0.915 (139v, 528 signs), below the 0.95 of the December protocol; without differences that are only names 0.948 and 0.922. Differences settled on the image: 43 changes to the first copy (transcription_139r_v2.txt, transcription_139v_v2.txt), 31 places open. Divided into words with George Lasry's key unchanged: 546 cipher words, 475 sure, 32 probable, 12 unread, 27 code numbers; English translation added. 93 (6 times) fits V. A. in 5 places; on 139r line 17 'et 93 se pourroit joindre a 93' names two different parties, which speaks against 93 always being V. A. By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Letter of Paris, 22 June 1588 (ff. 126r-130r): its first four pages, ff. 126r-127v, transcribed a second time from the BnF images before the first transcription was opened (126r on 23 Dec, the others on 25 Dec). Agreement 0.989 (126r), 0.895 (126v), 0.924 (127r) and 0.911 (127v); most differences fall in eight classes where the first copy names one shape for two; these are renamed in the v2 files (a blind check of 48 places went 46 for the blind copy, the 2 others in the class S1|0, which is therefore not renamed on 127v). On 127v the other 188 differences were judged on line crops: 81 for the blind copy, 68 for the first, 39 open (settled_127v.tsv); on 126v and 127r 256 differences are still open and marked '?'. Divided into words with George Lasry's key unchanged: 2,480 cipher words, 2,141 sure, 258 probable (including every word with an unsettled sign), 36 unread, 45 code numbers; English translation added. The letter reports Lucinge's talks with the Archbishop of Lyon, copies the answer of {42} (the Duke of Guise?) to the Duke's articles for a secret union and a note to the archbishop, and gives news of the fall of {47} (the Duke of Epernon, by the context of f. 127v). Shuffled-key control: true key 0.431 (126r-127r) and 0.406 (127v), at most 0.019 with 200 shuffled keys. ff. 128r-130r not done. By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -277,6 +283,21 @@
      "date": "2026-12-24",
      "note": "Read as French against the English: coherent news letter; 12 words are unread and many probable words have one letter that does not fit. Signs of these pages not compared with the image in this review."
     }
+   },
+   {
+    "doc": "lucinge1588",
+    "label": "ff. 126r-127v, Paris, 11-22 June 1588, first four of nine pages (word division and reading, 25 Dec 2026)",
+    "transcription": ["verification_kubafracek/transcription_126r_v2.txt", "verification_kubafracek/transcription_126v_v2.txt", "verification_kubafracek/transcription_127r_v2.txt", "verification_kubafracek/transcription_127v_v2.txt"],
+    "decryption": "verification_kubafracek/reading_126r-127r.txt",
+    "reading": "verification_kubafracek/reading_126r-127r.txt",
+    "translation": "verification_kubafracek/translation_126r-127r_en.md",
+    "language": "fr",
+    "state": "read in part",
+    "cipher_words": 2480,
+    "holes": 339,
+    "read_share": 0.863,
+    "summary": "Lucinge's talks with the Archbishop of Lyon on a secret union, his doubts about the Guise party, a copy of the answer of {42} to the Duke's articles and of a note to the archbishop, and news of the fall of {47}.",
+    "note": "2,141 of 2,480 cipher words sure, 258 probable, 36 unread, 45 code numbers. George Lasry's key, unchanged. Two transcriptions agree on 0.989, 0.895, 0.924 and 0.911 of the signs; 256 differences on 126v-127r and 39 on 127v not settled. The reading of 127v is in reading_127v.txt and translation_127v_en.md. ff. 128r-130r of the same letter not done."
    }
   ],
   "fraction_read": 0.93,
