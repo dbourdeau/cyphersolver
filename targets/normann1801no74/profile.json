@@ -1,0 +1,251 @@
+{
+ "schema_version": 1,
+ "target": "normann1801no74",
+ "title": "Normann to the Duke of Württemberg, Paris, June 1801, No 74 with annex (HStA Stuttgart A 16 a Bü 707), and the Duke to Batz, 31 July 1802 (Bü 404): decoded with the Batz table, not read",
+ "documents": [
+  {
+   "id": "no74",
+   "read": "not read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 707, views 451 right to 456 (Nebenbericht No 74 and annex)",
+   "date": "16 Jun 1801 (26 in ink on two of three datings)",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German",
+   "pages": 10,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none seen in views 362-512 of the bundle, surveyed on the screen partly at small size"
+   },
+   "length": {
+    "tokens": 493,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "poor",
+    "notes": "two blind AI copies from small captures: 493 and 486 groups, 402 agree in order"
+   }
+  },
+  {
+   "id": "batz1802",
+   "read": "not read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 404, views 11 right and 12 left (No 5)",
+   "date": "31 Jul 1802",
+   "year": 1802,
+   "country": "Germany",
+   "route": "Duke Friedrich II of Württemberg -> Batz, envoy in Berlin",
+   "places": {
+    "from": "Ludwigsburg",
+    "to": "Berlin"
+   },
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none seen; view 11 left is the preceding text of the letter"
+   },
+   "length": {
+    "tokens": 186,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "poor",
+    "notes": "two blind AI copies from small captures: 186 and 187 groups, 148 agree in order"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "Codes of one and two letters for words, numbers 1-205 for letters (homophones) and nulls, codes of three letters for names and frequent terms, with a supplement of words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 1508,
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1271,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 14
+  },
+  "nulls": {
+   "present": true,
+   "count": 141
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written once or twice",
+  "sibling_key": "The table of normann1801 (Bü 402); not that of normann1801ligny nor that of abel1797."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: no clear seen beside either piece (survey on the screen, a clear is not excluded). No edition or study found (24 and 25 Dec 2026); Hölzle 1937 not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout set the task and the rules (tables frozen and rule hashed before the test, two blind copies). AI agents copied, tested, decoded and graded. No human palaeographer checked the copies.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "No 74: three Württemberg tables tried on two blind copies by a rule hashed beforehand, 10000 shuffled tables each. The table of normann1801 passes on both copies, the two others fail on both.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "No 5 to Batz: same test. The table of normann1801 passes on copy A and fails on copy B (6 of 10000 shuffled tables score as high), so the announced rule is not met; the two others fail on both.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Every cipher word graded from the two copies: sure where both give all its groups. 59 of 133 words of No 74 and 51 of 102 of the letter to Batz.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The table filed with the instruction of the envoy Batz (Bü 402) was applied unchanged. It gives connected text, but on small images less than half of the cipher words are sure.",
+  "contribution": [
+   "transcription"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "pass",
+   "file": "score.txt",
+   "notes": "No 74 only: letter score -2.71 and -2.83 on the two copies against -3.89 for the best of 10000 shuffled tables. The letter to Batz does not meet the announced rule (copy A passes, copy B fails)."
+  },
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "fraction_read": 0.468,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words/graded_no74.tsv and words/graded_batz1802.tsv: 110 of 235 cipher words on which both blind copies agree and the table gives the word (59 of 133 and 51 of 102). Another 27 are spelled words with one slip or complete in one copy only; they are not counted.",
+  "codes_open": {
+   "open": 14,
+   "total": 235,
+   "tokens_open": 14
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "key of the Stuttgart chancery (Bü 402)",
+    "date": "1801"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "both pieces copied and decoded with the table published in normann1801",
+    "date": "2026-12-25"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "125 of 235 cipher words not sure on small captures (q/g, h/k, digits)",
+    "blocker": "workable"
+   },
+   {
+    "item": "14 codes without a fitting value",
+    "blocker": "workable"
+   },
+   {
+    "item": "view 10 and the clear of view 11 left of Bü 404 not given; Normann's report of 4 June 1801 not looked for",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no74",
+    "label": "No 74 and annex, Paris, June 1801",
+    "transcription": "frozen/copy_A_no74.tsv",
+    "decryption": "decryption_no74.txt",
+    "reading": "reading_no74.md",
+    "translation": "translation_no74.md",
+    "language": "de",
+    "state": "decoded, not read",
+    "read_share": 0.444,
+    "cipher_words": 133,
+    "holes": 74,
+    "clear_markup": "*",
+    "summary": "Normann reports how indemnity business is done in Paris by Talleyrand, Durand, Saint-Foix and a fourth person: a sum is set aside as a sacrifice, from five hundred thousand livres to two million, part of it paid beforehand. Hesse-Darmstadt is the example. He asks for orders.",
+    "note": "Provisional text on small captures; 59 of 133 cipher words sure. No clear seen; no first reading claimed."
+   },
+   {
+    "doc": "batz1802",
+    "label": "No 5 to Batz, 31 July 1802, ciphered part",
+    "transcription": "frozen/copy_A_batz1802.tsv",
+    "decryption": "decryption_batz1802.txt",
+    "reading": "reading_batz1802.md",
+    "translation": "translation_batz1802.md",
+    "language": "de",
+    "state": "decoded, not read",
+    "read_share": 0.5,
+    "cipher_words": 102,
+    "holes": 51,
+    "clear_markup": "*",
+    "summary": "The Duke has Batz ask in Berlin about the ratification of what was concluded in Paris, about an Imperial commissioner, and about following the Prussian example of a provisional occupation.",
+    "note": "Provisional text on small captures; 51 of 102 cipher words sure. The announced test passed on one copy of two."
+   }
+  ],
+  "key_file": "frozen/key_batz.tsv",
+  "notes": "No image is reproduced."
+ }
+}
