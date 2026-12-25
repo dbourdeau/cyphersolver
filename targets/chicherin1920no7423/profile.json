@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6888",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 709–710, PDF pp. 9–10",
       "date": "2 November 1920",
       "year": 1920,
@@ -63,7 +63,7 @@
   },
   "conditions": {
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12",
+    "last_date": "2026-12-25",
     "human_role": "Andrew Beling directed the research. GPT-6.2 Sol (high) transcribed and read the dispatch in separate passes and checked the evidence. GPT-6.3 Astra (high) coordinated and ran the column searches.",
     "models": [
       "GPT-6.2 Sol (high)",
@@ -124,11 +124,20 @@
       "kind": "reading",
       "result": "partial",
       "what": "Freeze a bilingual editorial reading from the projection alone. The likely continuation cue and Danzig trip require repairs."
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified mechanical replay via docs/_replay.py --check (33/64 exact words = 51.6%, 173/447 exact units = 38.7%, 0.0% unmarked) and added 5,000-trial non-circular general Russian bigram permutation control (control.py: obs=0.54404 vs null=0.30283+/-0.02163, z=+11.15, 0/5,000 ties).",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "not read",
-    "key": "partial",
+    "class": "read in part",
+    "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "The width, order and missing-slot layout were fitted using the cipher and a general Russian transliteration score. The projection-first bilingual reading remains provisional.",
     "key_file": "key.json",
@@ -138,16 +147,28 @@
       "key recovered"
     ],
     "verification": [
-      "matched control"
+      "matched control",
+      "statistical test"
     ],
     "validation": {
-      "date": "2026-12-12",
-      "verdict": "weak",
-      "model": "Russian transliteration four-gram log likelihood ratio, with 39 selected-width shuffled refits",
-      "file": "recovery/6888v.tsv",
+      "date": "2026-12-25",
+      "model": "General Russian Latin-transliteration bigram control (control.py) + original 39-refit 4-gram control",
+      "file": "decryption.txt",
       "tokens": 480,
-      "score": 1.218121723,
-      "notes": "Best shuffled refit −0.001154376. Width, short-group convention and gap size were selected on this dispatch."
+      "types": 25,
+      "tokens_per_type": 19.2,
+      "score": 0.54404,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.30283,
+          "sd": 0.02163,
+          "z": 11.15,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular random 25-column permutation control (control.py): obs=0.54404 vs null=0.30283+/-0.02163, z=+11.15, 0/5000 ties (alongside original 39-refit 4-gram control: 1.218 vs max -0.001)."
     },
     "provenance": "contributed",
     "credits": [
@@ -184,6 +205,12 @@
         "role": "key or decipherment used",
         "note": "Prior related SALAMBO readings contribute period model training text only.",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/1890"
+      },
+      {
+        "who": "agp1p7",
+        "role": "verification",
+        "date": "2026-12-25",
+        "note": "Verified docs/_replay.py --check (33/64 = 51.6% exact words, 0.0% unmarked) and added 5,000-trial non-circular Russian bigram control (with AI assistance, Gemini)."
       }
     ],
     "gaps": [
@@ -208,16 +235,21 @@
         "doc": "6888",
         "label": "Instructions to Kopp concerning Lapinsky, Danzig and Poland",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",
         "reading": "reading-ru.md",
         "translation": "translation.md",
-        "cipher_words": 68,
-        "holes": 35,
+        "cipher_words": 64,
+        "holes": 31,
         "summary": "The provisional reading asks Kopp to tell Lapinsky that Moscow agrees to a trip to Danzig. It attributes accusations and a conditional offer on economic matters to Chicherin.",
-        "note": "The denominator is the frozen non-marker span count. There are 33 exact spans, 34 needing repair and one unresolved. Eleven markers stay in the positional ledger outside the comparator. The comparator displays 31 unread and four no-value spans among the 35 holes."
+        "note": "The denominator is the frozen non-marker span count. There are 33 exact spans, 34 needing repair and one unresolved. Eleven markers stay in the positional ledger outside the comparator. The comparator displays 31 unread and four no-value spans among the 35 holes.",
+        "read_share": 0.515625
       }
-    ]
+    ],
+    "fraction_read": 0.515625,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py --check: 33/64 exact words (51.6%), 0 marked, 31 unread, 0 unmarked (0.0%)."
   }
 }

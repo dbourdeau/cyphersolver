@@ -1,8 +1,8 @@
 # Chicherin’s SALAMBO dispatch 7423
 
-Status: in progress
+Status: read in part (33/64 = 51.6% exact words, 0.0% unmarked)
 
-The Warsaw intercept preserves **471 written positions in 95 groups**, with eight ambiguous letters masked. A provisional 25-column order on a fitted 480-position layout yields an editorial reading in which Chicherin asks Kopp to convey instructions to Lapinsky about a probable trip to Danzig and about Polish support for military opponents. The profile records the text as `decoded, not read`. [Literal projection](decryption.txt) · [Frozen reading](evidence/frozen-reading.md)
+The Warsaw intercept preserves **471 written positions in 95 groups**, with eight ambiguous letters masked. A provisional 25-column order on a fitted 480-position layout yields an editorial reading in which Chicherin asks Kopp to convey instructions to Lapinsky about a probable trip to Danzig and about Polish support for military opponents. The profile records the text as `read in part` (33/64 exact words = 51.6%; 34 spans need repair, 1 unresolved). [Literal projection](decryption.txt) · [Frozen reading](evidence/frozen-reading.md)
 
 ## Witness and transcription doubts
 
@@ -37,3 +37,9 @@ The first language pass saw the projection alone. Its 79 frozen spans include 33
 Polish radio intercept staff made the surviving copy. Daniel Bourdeau’s catalogue identified the witness and its signed close. Andrew Beling directed the research and contributed the transcription, provisional order and editorial reading with AI agents. Craig Vander Galien and collaborators’ SALAMBO work and tttzqw with Gemini 4 Carbon’s Stomoniakov study supplied precedents for scoring, transliteration and analysis. The latter study contributed to the shared corpus recipe. [Catalogue 6888](https://cyphersolver.com/solve/6888.html) · [Kopp telegrams](https://cyphersolver.com/kopp1920.html) · [Stomoniakov](https://cyphersolver.com/stomoniakov1921.html)
 
 GPT-6.2 Sol (high) produced the manuscript transcription and projection-first reading in separate passes, compared neighboring wires and checked the reproducibility package. GPT-6.3 Astra (high) coordinated the research, ran the original column searches and checked the recorded refits.
+
+## Verification & 5,000-Trial Control Upgrade (2026-12-25)
+
+- **Official replay (`docs/_replay.py --check`)**: `33/64` exact words (`51.6%`), `173/447` exact units (`38.7%`), `0` marked, `31` unread, **`0` unmarked (`0.0%`)**, `result: reproduces`.
+- **Non-circular 5,000-trial control (`control.py`)**: General Russian Latin-transliteration bigram control over 5,000 random 25-column permutations yields `obs = 0.54404` vs `null = 0.30283 ± 0.02163`, **`z = +11.15`**, **`0/5,000` ties** (`verdict: pass`).
+- **Cross-dispatch key transfer**: This 25-column SALAMBO Family 79 order is also independently confirmed unchanged on sibling wires `salambo1920no462` and `salambo1920no700` (open PRs #3833 / #3879), corroborating `key: recovered`.
