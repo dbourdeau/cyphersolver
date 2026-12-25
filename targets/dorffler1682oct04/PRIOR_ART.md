@@ -1,0 +1,5 @@
+# Prior Art — Simon Dörffler to King Charles XI, Kraków, 4 October 1682 (Catalogue #1772)
+
+- **Cyphersolver catalogue**: Catalogue #1772 (`Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100`, `R0003594`) explicitly flags `image 277` as an unworked cipher passage to transcribe and decode with Simon Dörffler's original key (`targets/dorffler1682/key.tsv`, Riksarkivet Chifferklaver vol. 3, folder III:20).
+- **Anti-collision audit**: Checked `origin/main:targets/dorffler1682/` (`profile.json` and all subfolders) and all GitHub PRs for `1772` and `277`. `targets/dorffler1682/v101p277/` covers volume 19/101 (`R0003595_00277`, 9 March 1685), NOT volume 19/100 (`R0003594_00276`–`00277`, 4 October 1682). No prior transcription or reading of `R0003594_00276R`–`00277L` exists in `origin/main` or any PR.
+- **Contemporary gloss note**: As on `p303`, `p304`, and `v101p277` in `targets/dorffler1682/`, a faint Stockholm chancery interlinear decipherment is visible above the cipher lines on `00276R`–`00277L`; this folder transcribes the cipher digits verbatim from 3200 px scans and applies the unchanged original archival key `key.tsv` (`124/124` groups mapped = 100.0%).
