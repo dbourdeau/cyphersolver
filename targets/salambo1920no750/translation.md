@@ -1,0 +1,3 @@
+# English Summary — SALAMBO radiogram 750, 15 December 1920 (Cat. 12127)
+
+**Decoded, not read** (complete 4-page intercept decoded under frozen SALAMBO Family 21 key, `21971`). The decoded grid reports on Polish constitutional-commission deliberations and quotes Polish Plebiscite Commissioner Wojciech Korfanty advising not to settle the Senate question before the Upper Silesia plebiscite; it then cites an information bulletin by Orlov (12 and 14 December 1920) stating that the Silesian plebiscite has become the compass of Polish domestic politics, discussing recognition of the Polish district, plebiscite results, contingencies in case of defeat, and Cieszyn (Teschen) Silesia.

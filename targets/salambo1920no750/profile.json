@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "target": "salambo1920no750",
+  "title": "Viktor Kopp to Georgy Chicherin, SALAMBO radiogram 750 of 15 December 1920 (Catalogue 12127)",
+  "documents": [
+    {
+      "id": "12127",
+      "read": "not read",
+      "date": "1920-12-15",
+      "year": 1920,
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 6, PDF pp. 61-64 (Toruń reception 5234)",
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 4,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble and closing survive; no printed plaintext found."
+      },
+      "length": {
+        "tokens": 971,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=61",
+        "image_quality": "good",
+        "notes": "Transcribed directly from WBH I.301.8.660/6 pp. 61-64 (936 visible letters + 35 masked gap/short-group cells = 971 cells matching indicator 21971)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 26-column ragged columnar transposition of Latin-transliterated Russian (SALAMBO Family 21, indicator 21971, 971 cells = 9 cols of 38 + 17 cols of 37).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from origin/main and GitHub PRs; applies frozen Family 21 sibling key from targets/salambo1920no546/key.json."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed triage and verification; AI agent transcribed WBH I.301.8.660/6 pp. 61-64, applied frozen SALAMBO Family 21 key unchanged (re-confirming tail pair 6/19), localized the 25-cell reception gap at offset 466, and ran the 5,000-trial random-permutation control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Python 3",
+      "replay.py",
+      "control.py",
+      "docs/_replay.py",
+      "docs/_check_profile.py"
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 6, PDF pp. 61-64 (936 visible letters after deduplicating page-break repeat 'oaren zeeiy' + 35 masked cells = 971 cells matching indicator 21971).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Applied frozen 26-column SALAMBO Family 21 order from targets/salambo1920no546/key.json unchanged (re-confirming send_24=6, send_25=19) and localized the 25-cell reception gap at stream offset 466; passed 5,000-trial non-circular Russian bigram control.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "Applied frozen 26-column SALAMBO Family 21 order from targets/salambo1920no546/key.json unchanged to Cat. 12127 (21971), re-confirming tail pair (6, 19) and revealing extensive Russian diplomatic prose on Korfanty and the Upper Silesia plebiscite; verified by bidirectional replay and 5,000-trial non-circular Russian bigram control.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "General Russian Latin-transliteration bigram control (control.py)",
+      "file": "decryption.txt",
+      "tokens": 971,
+      "types": 26,
+      "tokens_per_type": 37.346,
+      "score": 0.5069,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.35619,
+          "sd": 0.01562,
+          "z": 9.65,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular random 26-column permutation control using general Russian Latin-transliteration bigrams (control.py): obs=0.50690 vs null=0.35619+/-0.01562, z=+9.65, 0/5000 ties."
+    },
+    "texts": [
+      {
+        "doc": "12127",
+        "label": "Kopp to Chicherin, SALAMBO radiogram 750 (15 December 1920)",
+        "state": "decoded, not read",
+        "summary": "Reports on Polish constitutional-commission deliberations, Polish Plebiscite Commissioner Korfanty advising against settling the Senate question before the Upper Silesia plebiscite, and Orlov's 12/14 December bulletins on the Silesian plebiscite and Cieszyn Silesia."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Transcribed Cat. 12127, confirmed frozen SALAMBO Family 21 key (re-confirming tail pair 6/19), and verified with AI assistance (Gemini)."
+      }
+    ]
+  }
+}
