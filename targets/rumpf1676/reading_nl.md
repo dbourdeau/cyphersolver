@@ -12,7 +12,7 @@ Onder de voorss. Extracten der Protocollen soude mede syn, gelyck van seer goede
 
 ## 3. The same, Stockholm, 22 March / 1 April 1676 (scan 17), read in part
 
-Indien de Commissie aenneemt en overcomt, soo dat het groote [1985], *durf* *ick* *my* [1978], krachtigh sal helpen [1392], en *de* *generale* [1966] *t'eerder* *en* *wellicht* *in* *de* *van* *iunio* *off* *iuli* *sal* *comen* *geslooten* *te* *werden* [... y]. En *dat* *aen* [377] *en* *derselver* *hoogh* *geallieerden* [1823] *sal* *geeven*.
+De voorss. Olivencrantz is een seer geleert en gauw welgeintentioneert heer, die met en onder syn Schoonvaeder [Sael.?] dheer Senateur Bierenklouw in verscheyde Ambassaden geemployeert is geworden. Indien de Commissie aenneemt en overcomt, soo dat het groote [1985], *durf* *ick* *my* [1978], krachtigh sal helpen [1392], en *de* *generale* [1966] *t'eerder* *en* *wellicht* *in* *de* *van* *iunio* *off* *iuli* *sal* *comen* *geslooten* *te* *werden* [... y]. En *dat* *aen* [377] *en* *derselver* *hoogh* *geallieerden* [1823] *sal* *geeven*.
 
 ## 4. The same, Stockholm, 19/29 June 1675 (scan 33), decoded, not read; another cipher
 

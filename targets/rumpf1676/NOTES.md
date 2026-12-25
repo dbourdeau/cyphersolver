@@ -19,7 +19,7 @@ A word is sure when the key gives it letter for letter without a value taken fro
 
 1. A Swedish minister ("Syne Extie") tells Rumpf in confidence of two different instructions he has drafted: one to be signed by the King and all [836], the other by the King and "the good party".
 2. A minuted order of the King is reported, sent to [840], not to harm or attack [247].
-3. Rumpf hopes that the general [1966] may be concluded in June or July.
+3. Rumpf hopes that the general [1966] may be concluded in June or July, if Olivencrantz (Johan Paulin Olivecrantz) accepts the commission and comes over. The letter names him in clear in the sentence before the cipher.
 4. Fears that one side only plays for time (June 1675).
 5. A well-meaning gentleman of the [837] tells Rumpf in confidence how the general [1966] could be hastened; the credit of the French party in Stockholm is said to be much lessened.
 
@@ -58,6 +58,7 @@ Seen before the protocols: about 30 numbers of scan 10, compared by eye with the
 - 24 (d17, line 3) - read: 24; checked: image, decode; blot on the 4; gives *f* in *off*
 - 19 (d16a, line 2, 17th; line 16, 10th; d16b, line 1, 13th; line 3, 14th) - read: 19; checked: image; one copy had 29
 - 76 (d16a, line 8) - read: 76; checked: image; no value; the margin has *beliefde*
+- *Olivencrantz* and the word before *dheer Senateur* (scan 17, in clear, just before the cipher) - read: Olivencrantz, sure; [Sael.?], doubtful, perhaps *Saeliger*, the late; checked: image (one reader)
 
 ## Prior art, 25 December 2026
 
