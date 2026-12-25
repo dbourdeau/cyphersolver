@@ -91,7 +91,7 @@ No word supplied or confirmed by the period text is counted as read by our key a
 | 24 | `комиссар` (exact) | `комиссар` | `комиссар` | Exact match |
 | 25 | `Лесин` (exact) | `лесин` | `лесин` | Exact match |
 
-**Summary:** The period decipherment on `I.301.8.665/3 p. 137` agrees on all 18 key-read words (and our `665/2 p. 105` copy preserves initial `р` in `Рибалтовскому` lost on p. 137), confirms 2 bracketed words (`[Приказанию]` with preceding `по`, and `[немедленно]`), and reproduces the same cipher-level spellings (`стармоначу`, `прибить`, `дьков`) and unexpanded figure codes (`кжки`, `кзкикикзкж`). None of the period-confirmed words are counted in the key-alone share (`18 / 25 = 72.00%`).
+**Summary:** The period decipherment on `I.301.8.665/3 p. 137` agrees verbatim on 17 of the 18 key-read words, while on the 18th word p. 137 has `ибалтовскому` against `Рибалтовскому` (missing initial `р`, which our `665/2 p. 105` copy preserves cleanly); it confirms 2 bracketed words (`[Приказанию]` with preceding `по`, and `[немедленно]`), and reproduces the same cipher-level spellings (`стармоначу`, `прибить`, `дьков`) and unexpanded figure codes (`кжки`, `кзкикикзкж`). None of the period-confirmed words are counted in the key-alone share (`18 / 25 = 72.00%`).
 
 ## Key table (30 pairs: 25 published + 5 added here)
 - `key.tsv` uses the **published 25-pair KASPIJ table (`targets/kaspij1920/key.tsv`) plus 5 values added here** (`08=ч`, `14=ф`, `48=ш`, `65=ь`, `86=щ`, marked `added here` in `key.tsv`), for 30 pairs total. `05=ь` is omitted because it does not occur in any of the 8 batch dispatches.
