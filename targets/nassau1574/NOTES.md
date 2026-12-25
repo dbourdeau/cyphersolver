@@ -1,6 +1,6 @@
 # Louis of Nassau to William of Orange: four letters in number cipher, June 1573 to April 1574 (Koninklijk Huisarchief, The Hague, A 11/XIV D/13a)
 
-Status: read in part: 823 of 850 cipher words (96.8%). The letters of 2 July 1573 (98.8%) and 6 March 1574 (98.2%) are read; the other two are read in part.
+Status: read in part: 876 of 906 cipher words (96.7%): 823 of 850 in Louis's four letters and 53 of 56 in two passages of Count Jan VI (WVO 5549 pp. 4-5 and WVO 5551, see below). The letters of 2 July 1573 (98.8%) and 6 March 1574 (98.2%) are read; the other two are read in part.
 Key state: a known key, rebuilt. This is not a break. The key comes from other letters of the two brothers that were deciphered at the time.
 Solution: Gustav Fagerlind, https://www.gc6.se/analys/ (issue #3100, 22 Dec 2026, catalogue 11562, all four letters). The texts of 4610, 4611 and 4616 in this folder are the independent second reading of three of them, by Andrew Beling with AI agents, made before we saw the issue. The text of 4612 is Gustav Fagerlind's own. The two readings of the three were then compared; see `## The two readings compared`.
 
@@ -10,7 +10,10 @@ Solution: Gustav Fagerlind, https://www.gc6.se/analys/ (issue #3100, 22 Dec 2026
 | WVO 4611, 2 July 1573 | 240 | 237 (98.8%) | 3 | read |
 | WVO 4612, camp at Meer, 6 March 1574 | 280 | 275 (98.2%) | 5 | read |
 | WVO 4616, camp at Weeze, 12 April 1574 | 65 | 61 (93.8%) | 4 | read in part |
-| all | 850 | 823 (96.8%) | 27 | |
+| all four | 850 | 823 (96.8%) | 27 | |
+| WVO 5549 pp. 4-5, Jan VI, 21 November 1573 | 50 | 47 (94.0%) | 3 | read in part |
+| WVO 5551, Jan VI, 17 April 1574 | 6 | 6 (100%) | 0 | read |
+| all | 906 | 876 (96.7%) | 30 | |
 
 - **Orange's chancery read them first.** Orange answered 4610, 4611 and 4616: on 17 June 1573, 22 July 1573 and 15 April 1574 (Groen van Prinsterer, *Archives*, IV, nos. 427, 433, 484). In the letter of 2 July a small hand of the time has written "par" and "Helling." over the numbers.
 - **In print:** we did not find the text of any of the four. What we searched, and what we could not see, is under `## Who read it before`.

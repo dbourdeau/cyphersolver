@@ -1712,6 +1712,54 @@
    "kind": "edited-after-hashing",
    "matches_commit": "f363a9c6155",
    "reason": "local machine paths replaced by relative or $WORK paths on 24 Dec 2026; content otherwise unchanged"
+  },
+  {
+   "manifest": "targets/fredrik1765/print_fersen/PREREG.sha256",
+   "file": "targets/fredrik1765/print_fersen/PREREG.md",
+   "sha256": "fb8ab61e19c96e3a59bccee73b164b5585417193bdc9928d684d2464cc02d9c8",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "superseded hash: PREREG.sha256 also records the hash of the later version with the dated addendum, which matches"
+  },
+  {
+   "manifest": "targets/kopp1920no554/SHA256SUMS",
+   "file": "targets/kopp1920no554/profile.json",
+   "sha256": "8de311fd907af4fd6563d17fb8d38cd4a7da6c19152babc5ec6c2f50f1a5e8d0",
+   "kind": "edited-after-hashing",
+   "matches_commit": "1ce55a8e5d0",
+   "reason": "reading_review added by the maintainers when PR #3637 was merged"
+  },
+  {
+   "manifest": "targets/kopp1920no627/SHA256SUMS",
+   "file": "targets/kopp1920no627/NOTES.md",
+   "sha256": "955a299b06e3522ad0a199f6b76181c3a9f5667c36f31c3100ca036fc9404c2b",
+   "kind": "edited-after-hashing",
+   "matches_commit": "5aad4ea8a73",
+   "reason": "maintainers' update of 25 Dec 2026: the column order is confirmed by radiogram 50437 (issue #3668)"
+  },
+  {
+   "manifest": "targets/reyes1901/SHA256SUMS",
+   "file": "targets/reyes1901/NOTES.md",
+   "sha256": "26335dfe54ebc7ac75513f1f94d739b99f618d7df27ee454989b2cb7547f3f02",
+   "kind": "edited-after-hashing",
+   "matches_commit": "58a3fd4a5c3",
+   "reason": "maintainers' edit at the write-up of 25 Dec 2026 (issue #3623)"
+  },
+  {
+   "manifest": "targets/stenbock1714/gloss_count/FREEZE.sha256",
+   "file": "targets/stenbock1714/gloss_count/PROTOCOL.md",
+   "sha256": "d647a0a8caba1345e10dfcc7359d9204e2a11e5d72d202bf25f5ac95922a40e7",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the author added a dated note or widened the alignment band after the first count, as stated in the file; the hashed version is kept in gloss_count/frozen/"
+  },
+  {
+   "manifest": "targets/stenbock1714/gloss_count/FREEZE.sha256",
+   "file": "targets/stenbock1714/gloss_count/align.py",
+   "sha256": "544accc9ee97e01b5ebd8d786debaa20c52ae8b9af1821e4ad36f22757e9d322",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the author added a dated note or widened the alignment band after the first count, as stated in the file; the hashed version is kept in gloss_count/frozen/"
   }
  ]
 }

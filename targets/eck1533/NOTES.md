@@ -24,6 +24,7 @@ The leaves of Nr. 1450 carry only the day and month and are bound among papers o
 
 - Nr. 1452, f. 74r is the chancery's clear copy of the September letter. The contributor found it after the reading and reports all 155 cipher words there, with other spelling.
 - A clerk wrote letters over the first eighteen signs of f. 113r; they agree with the key.
+- The AI Relay (Google Gemini), working with William L. L. Williams V, had located the cipher letters of Nr. 1450 and reported on those of 26 August and 8 September, dated 1532 there, on 18-19 December 2026 (`../eck1532/PRIOR_ART.md`). No decipherment of them is recorded there.
 - None found for the August and October letters. Heyd, *Ambrosius Volland* (1828), p. 105, prints the terms of the contract that the October letter proposes (200 and 200 gulden, for life).
 
 ## Checks
@@ -33,15 +34,13 @@ The leaves of Nr. 1450 carry only the day and month and are bound among papers o
 
 ## Transcription doubts
 
-Both readings of each page are by the same model: about 99% of some 1,600 signs agree in the two letters of Nr. 1450, 704 of 716 in the October letter.
+Both readings of each page are by the same model: about 99% of some 1,600 signs agree in the two letters of Nr. 1450, 704 of 716 in the October letter. A and B = letter of 26 August, C = 8 September, O = 26 October. "Contributor" = the contributor's AI model on enlarged images; the project has not opened the scans.
 
-Letters of 26 August (A, B) and 8 September (C). **Letters lost, supplied here:** Tha[nn] (A07, blot); peista[nd] (B03), pos[t] (B04), her[czog] (B05), unbedach[t] (B07), daselb[s] (B20) and gened[iger] (B24), all at line ends that run into the fold.
-
-**Slips of the writer:** francforter (A10) and peistand (A20), where the t sign lacks its cross stroke and so looks like ll; wais (A15, a badly made s); alher (C02, written with o); auch (C08, written "aech"); gleicher (C08, the ch sign left out); allerlei (C12, one syllable twice); bedenken (C13, m at the end); wie (C17, written "wia").
-
-Letter of 26 October: *wue* (O05) for wie, *khadstadt* (O17) for Khandstadt (Cannstatt), *khmme* (O21) for khomme. Blotted or faded signs in *mochte* (O08), *khommen* (O13), *sein* (O15) and *gewest* (O18).
-
-Counting: words with lost letters and words with a slip or odd form are holes.
+- seven words at line ends in the fold or under a blot (A07, B03, B04, B05, B07, B20, B24) - read: Tha[nn], peista[nd], pos[t], her[czog], unbedach[t], daselb[s], gened[iger]; checked: image (contributor), decode; the last letters are supplied, holes in the count
+- the sign for t without its cross stroke (A10, A20) - read: ll by shape, t by sense (*francforter*, *peistand*); checked: image (contributor), decode; slips of the writer, holes
+- single signs badly made or miswritten (A15, C02, C08, C12, C13, C17) - read: *wais*, *alher* (written with o), *auch* (written "aech"), *gleicher* (ch left out), *allerlei* (one syllable twice), *bedenken* (m at the end), *wie* (written "wia"); checked: image (contributor), decode; slips of the writer, holes
+- three odd forms (O05, O17, O21) - read: *wue* for wie, *khadstadt* for Khandstadt (Cannstatt), *khmme* for khomme; checked: image (contributor), decode; as written, holes
+- blotted or faded signs (O08, O13, O15, O18) - read: *mochte*, *khommen*, *sein*, *gewest*; checked: image (contributor), decode; the words are whole and counted as read
 
 ## Remaining gaps
 

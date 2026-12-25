@@ -190,7 +190,7 @@
    "result": "worked"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-24", "verdict": "not applicable", "notes": "Each cipher sign is a letter with its own number, 26 letters by 26 numbers over about 1,300 signs, so no sign has enough repeats for the letter-model test. The held-out test in decode.py --test stands instead: 146 of 191 words not used for the key come out exactly, at most 5 with 1,000 random keys."}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -252,6 +252,7 @@
     "doc": "davis-19oct1864",
     "label": "Answer of 19 October 1864",
     "transcription": "oct19/transcription.txt",
+    "decryption": "oct19/key_fit.txt",
     "contemporary": "oct19/clear_text.md",
     "language": "en",
     "state": "decoded, not read",

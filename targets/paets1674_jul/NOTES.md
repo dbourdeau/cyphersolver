@@ -24,19 +24,17 @@ The States General's register of secret letters received (1.01.02 inv. 11672, sc
 
 ## Transcription doubts
 
-None left open by the contributor. The seven slips of the writer:
+The contributor left no sign open: two copies by the same AI model agree in all 2,846 numbers. The seven slips of the writer (holes in the count) and two supplied places:
 
-| place | written | gives | meant |
-|---|---|---|---|
-| 0100L, line 9 | 34 for 35 | gebonivngeert | geconiungeert |
-| 0100L, line 15 | 34 for 35 | exebvtabel | executabel |
-| 0100R, line 16 | 99 for 89 | behaley | behalen |
-| 0100R, line 21 | 21,19 for 22,20: the figures of alphabet 3, just after the change to 6 | nl | om |
-| 0101R, line 8 | 26 for 25 | tovden | souden |
-| 0102L, line 8 | 45 left out | versecc | versoeck |
-| 0102L, line 14 | 16 for 17 | get | het |
-
-In 0100L, line 7, the word "van" is missing between "wapenen" and "dese croon"; the register has it. In 0099R, line 21, a nought is missing from 3000. Both are supplied in square brackets.
+- 34 for 35 (0100L, line 9) - read: gebonivngeert for geconiungeert; checked: image, decode; seen on the scan in the review, the writer's slip
+- 34 for 35 (0100L, line 15) - read: exebvtabel for executabel; checked: image (contributor), decode
+- 99 for 89 (0100R, line 16) - read: behaley for behalen; checked: image (contributor), decode
+- 21,19 for 22,20 (0100R, line 21) - read: nl for om; checked: image (contributor), decode; the figures of alphabet 3, just after the change to 6
+- 26 for 25 (0101R, line 8) - read: tovden for souden; checked: image (contributor), decode
+- 45 left out (0102L, line 8) - read: versecc for versoeck; checked: image, decode; seen on the scan in the review, the writer's slip
+- 16 for 17 (0102L, line 14) - read: get for het; checked: image (contributor), decode
+- "van" missing between "wapenen" and "dese croon" (0100L, line 7) - read: [van]; checked: image, decode; the register has it (contributor)
+- a nought missing from 3000 (0099R, line 21) - read: 300[0]; checked: image (contributor), decode; supplied from the sense
 
 ## Remaining gaps
 

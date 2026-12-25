@@ -40,6 +40,13 @@ The contributor also reports a program that compared the worn figures of 16968 w
 
 None found on 22 December 2026 (catalogue, targets/, pull requests, the public list of DECODE for "Reyes" and "DLI") and none by the contributor on 24 December. Not checked: Roberto Narváez's book of 2019.
 
+## Transcription doubts
+
+- 16965: the second figure of 79 and 13, both figures of 99 and 23 in *Zuazua*, 98 and 32 in *Treviño* - read: as given in texts/t1_decryption.txt; checked: image, decode, independent transcription (verification/second-reading.txt); worn, chosen with the name in view, so both names are holes.
+- 16967: 79, 13, 99 and 13 in *Zuazua* - read: as given in texts/t2_decryption.txt; checked: image, decode, independent transcription; the last two are nearly gone, so the name is a hole.
+- 16992: 48 and 44 in *Naranjo* - read: 48, 44; checked: image, decode; worn, the five numbers between are clear.
+- 16968: all figures of *Naranjo* and *Garza Ayala* - read: as given in texts/t4_decryption.txt; checked: image (evened copy), decode; *Naranjo* reads, *Garza Ayala* is damaged and is a hole.
+
 ## Remaining gaps
 
 - Zuazua and Treviño in 16965, Zuazua in 16967 - blocker: illegible (worn figures)

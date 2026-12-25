@@ -26,6 +26,10 @@ Three rows of letters in alphabetical order. The first figure names the row (3, 
 
 None found by the contributor on 24 December 2026. Not checked: Roberto Narváez's book of 2019.
 
+## Transcription doubts
+
+- none: the 18 numbers are clear on the scan and the same in the contributor's copy; after 72-30 at the line end there is one curved pen stroke, not a figure (checked: image, decode).
+
 ## Remaining gaps
 
 None in the cipher words.

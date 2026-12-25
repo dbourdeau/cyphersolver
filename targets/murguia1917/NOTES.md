@@ -68,13 +68,13 @@ Details in [verification/MEASURE.txt](verification/MEASURE.txt).
 - t2: 50 (second run, group 7), 38 and 09 (fourth run, groups 15 and 59) - read: as given; retouched, or with a hole on the paper; checked: image, blind second reading, decode; they give o, c and e
 - t2: *en pequeñas al pre*(sentar) - read: as on the sheet; checked: image, blind second reading, decode; a noun such as *guarniciones* seems to have been left out by the sender
 - t3: 03 (first run, group 17), 20 (fourth run, group 9), 75 (fifth run, group 28), 05 (sixth run, group 6), 05 and 97 (seventh run, groups 7 and 10) - read: as given; gone over, or at a tear; checked: image, blind second reading, decode; they give the letters of the words
-- t3: *esa* (ninth run) is written twice; the second is left out of the reading
+- t3: *esa* (ninth run) - read: written twice; checked: image, blind second reading, decode; the second is left out of the reading
 - t4: 49 (third run, group 31) - read: 49, gone over, could be 47; checked: image, blind second reading, decode; it gives an n of *comisiones*
 - t5: 047 (fourth run, group 53) - read: 047, three figures; checked: image, blind second reading, decode; taken as 47, l, with a nought too many, it gives *al*. The Zenodo record has 04 07 (*azc*). It is counted as restored
 - t5: 31 (fourth run, group 72) - read: 31, the 3 written over another figure; the blind second reading gave 21; checked: image, decode; it gives the v of *va*
 - t5: *comuníquemelos* - read: as on the sheet; checked: image, blind second reading, decode; the sense wants *comuníqueselos*
 - t7: 39 (third run, group 55, and seventh run, group 10), 27 (fifth run, group 22), 48 (seventh run, group 36) - read: as given; retouched, or could be 38, 77 and 49; checked: image, blind second reading, decode; they give d, d, a and m, the letters of the words
-- t7: *partida* has one group too many (39 twice)
+- t7: *partida* - read: one group too many (39 twice); checked: image, blind second reading, decode; left as on the sheet
 - t8: 09 (second run, group 10), 36 (sixth run, group 63), 25 (eighth run, group 9), 36 (eleventh run, group 31) - read: as given, typed over another figure; checked: image, blind second reading, decode; they give e, a, u and a
 - t9: 07 (first run, group 8), 03 (third run, group 27), 49 (eighth run, group 5), 09 (twelfth run, group 5) - read: as given; could be 67, 08, 29 and 69; checked: image, blind second reading, decode; they give the letters of the words
 - t10: 50 (third run, groups 24 and 32) - read: 50, typed over and at a tear; checked: image, blind second reading, decode; they give the o of *con* and *Ojinaga*

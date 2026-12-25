@@ -47,6 +47,11 @@ Sheet 1 of 135999 is in clear except for one group, 20722 "Vae" (written over "v
 
 51414 and 51419 were decoded by the receiver on the sheets, and 136000 is a draft with its clear text. No earlier reading of 51417 or of sheet 2 of 135999 was found by the contributor.
 
+## Transcription doubts
+
+- 209?0 (51414) - read: fourth figure 5 or 9; checked: decode (the contributor's AI readers saw the image, the project did not); the receiver wrote *julgar*.
+- 13?45 (136000) - read: third figure blotted; checked: decode (image not seen by the project); *contente* stands in clear.
+
 ## Remaining gaps
 
 - 51414: 22537 - blocker: illegible; as sent "Mirado", and so written by the receiver; 24537 "Póde" fits; one figure

@@ -62,12 +62,12 @@ unchanged. The full passages are in `reading.md`; the coded words are in ⟦ ⟧
 
 ## Transcription doubts
 - 1003 (p. 3 line 6, last group; the second 0 is clogged) - read: 1003; checked: image, decode, transcription (the second reader had 1013, *carry*, and marked it as least certain; 1003 is *cal*, in *technical*)
-- 1103 (p. 3 line 3) - read: 1103; checked: image, transcription (second reader the same); the decode wants 1123, see *perplex*
+- 1103 (p. 3 line 3) - read: 1103; checked: image, decode, transcription (second reader the same); the decode wants 1123, see *perplex*
 - 272 (p. 4 line 14) - read: 272; checked: image, decode, transcription (the second reader the same, with 273 as the other choice; 272 is *est*, in *modesty*)
 - 430 (p. 14 lines 7 and 8) - read: 430; checked: image, decode, transcription (second reader the same, with 420 as the other choice; 430 is *ness*)
-- 857 (p. 14 line 8) - read: 857; checked: image, transcription (second reader the same); kept against the sense
-- 688 (p. 14 line 11) - read: 688; checked: image, transcription (second reader the same); kept against the sense
-- 227 (p. 4 line 18) - read: 227; checked: image, transcription (second reader the same); kept against the sense
+- 857 (p. 14 line 8) - read: 857; checked: image, decode, transcription (second reader the same); kept against the sense
+- 688 (p. 14 line 11) - read: 688; checked: image, decode, transcription (second reader the same); kept against the sense
+- 227 (p. 4 line 18) - read: 227; checked: image, decode, transcription (second reader the same); kept against the sense
 
 ## Related
 `../saunders1848`: Saunders in Madrid, November 1848, in the same code, with the State Department's decipherment.

@@ -36,7 +36,7 @@ dell'Ermengarda." That is the chorus for Ermengarda in Manzoni's tragedy Adelchi
   (sarà) and 11041 g26 alati (the Reggio surname Alati), and I.15 = m gives "mia" (with "treccie" it would be e).
   Correction from the maintainer's review of this PR; our first version used "Sparse".
 - Line VI starts "Guardo", not Manzoni's "Sguardo": six groups need VI.1 = g, VI.6 = o, VI.12 = n (goccia, noi, giorn.,
-  congr., un, luog.). With "Sguardo" 50 of the 59 checkable words still read, but those nine do not (control.py). This is
+  congr., un, luog.). With "Sguardo" 51 of the 60 checkable words still read, but those nine do not (control.py). This is
   Mazzini's copy of the key (or his memory), fixed by the groups, not chosen by us.
 
 Two more letters in the same volume name this key: p. 170 (to Osvaldo Gnocchi Viani, 14 May 1870), where Mazzini, without

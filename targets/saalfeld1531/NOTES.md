@@ -30,7 +30,17 @@ There is faint pencil on the leaf over the header, the first line and the openin
 
 ## Transcription doubts
 
-Two readings by the same model agree in 719 of 728 signs (f. 36r) and 603 of 606 (f. 36v). The eleven words counted as holes: F. 36r: *mit* (H2; the first sign is u), *nit* (L05; the last two signs are hard to tell and seem swapped), *unser* (L12; a badly made s), *solchs* (L20; a badly made o), *andern* (L23; blotted last sign, after a blot and a dash). F. 36v: *granmeister* (A1) and *edelman* (B5), where one e looks like the z sign; *het* (B4), corrected by the writer; *aus* (D4), smudged; *gewert* (D5), where the last sign is c by shape and the sense comes from the words before it; *tag* (E1), under a stain. In D2–D3 the writer began "durch" at the line end and wrote it again in full. The struck-out word in B7 looks like "het". *Greigs* (B12) is written with g and is "Kriegs".
+Two readings by the same model agree in 719 of 728 signs (f. 36r) and 603 of 606 (f. 36v). "Contributor" = the contributor's AI model on enlarged images; the project has not opened the scans. The first eleven words are holes in the count.
+
+- f. 36r (H2) - read: *mit*; checked: image (contributor), decode; the first sign is u by shape
+- f. 36r (L05) - read: *nit*; checked: image (contributor), decode; the last two signs are hard to tell and seem swapped
+- f. 36r (L12, L20, L23) - read: *unser*, *solchs*, *andern*; checked: image (contributor), decode; a badly made s, a badly made o, a blotted last sign after a blot and a dash
+- f. 36v (A1, B5) - read: *granmeister*, *edelman*; checked: image (contributor), decode; one e looks like the z sign
+- f. 36v (B4, D4, E1) - read: *het*, *aus*, *tag*; checked: image (contributor), decode; corrected by the writer, smudged, under a stain
+- f. 36v (D5) - read: *gewert*; checked: image (contributor), decode; the last sign is c by shape, the sense comes from the words before it
+- f. 36v (D2-D3) - read: *durch*; checked: image (contributor), decode; begun at the line end and written again in full
+- f. 36v (B7), struck out - read: *het*; checked: image (contributor), decode; not part of the text
+- f. 36v (B12) - read: *greigs*, for Kriegs; checked: image (contributor), decode; as written
 
 ## Remaining gaps
 

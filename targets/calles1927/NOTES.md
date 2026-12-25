@@ -74,7 +74,7 @@ This proves that the draft is the text of the telegram. It is not an independent
 - [x] siblings - the 1921 square of catalogue 11828 does not fit
 - [x] clear-pages - draft on p. 18, answer on p. 35
 - [x] known-keys - no key in the repository fits
-- [ ] print - no edition found; the printed or official table was not found; Narváez, *Criptografía diplomática, política y militar en México* (2019), not seen
+- [x] print - two web searches on 25 December 2026 (Calles, Elías, Frueauff, "clave Relaciones", 1927): no edition and no reading; the printed or official table was not found. Narváez, *Criptografía diplomática, política y militar en México, 1813-1926* (2019), not seen; its title ends before these telegrams
 - [x] key-rebuild - all ten rows, 260 cells
 - [x] retry - every differing letter was looked at again on the enlarged scan (contributor)
 

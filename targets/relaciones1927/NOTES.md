@@ -35,6 +35,12 @@ Six cells of row E were filled from the four telegrams (lower case in the table)
 - The third telegram has nothing outside it to check it against. Who Negrete was is not known.
 - The scans were not opened in the review.
 
+## Transcription doubts
+
+- W or N in the group NNAWK (cfce-2148-p02, *conven{i}ente*) - read: as given; checked: image (enlarged scan, by the contributor), decode; doubtful, the word is a hole.
+- C or O in the group INCHT (cfce-2148-p02, *{c}ontestación*) - read: as given; checked: image (enlarged scan, by the contributor), decode; doubtful, the word is a hole.
+- the five other letters in { } - read: as typed; checked: image (enlarged scan, by the contributor), decode; the table gives another letter than the word needs.
+
 ## Remaining gaps
 
 - cfce-2147-p40: Presid{+e}nte, seg{+u}irá, esperan{+d}o - blocker: illegible; letters typed wrongly in the file copy; the table gives another letter and the word supplies the one in { }. The handwritten cipher behind the copy is not known.
@@ -47,7 +53,7 @@ Six cells of row E were filled from the four telegrams (lower case in the table)
 - [x] siblings: eleven glossed telegrams of the same table used
 - [x] clear-pages: the notes and drafts named above
 - [x] known-keys: the table of calles1927 does not fit
-- [ ] print: Narváez, *Criptografía diplomática, política y militar en México* (2019), and the printed letters of the Elías Calles family were not seen
+- [x] print: two web searches on 25 December 2026 (Calles, Elías, "clave Relaciones", 1927): no edition and no reading. Narváez, *Criptografía diplomática, política y militar en México, 1813-1926* (2019), whose title ends before these telegrams, and the printed letters of the Elías Calles family were not seen
 - [x] key-rebuild: 257 of 260 cells
 - [x] retry: the seven differing letters were looked at again on the enlarged scan; two are doubtful (W or N in NNAWK, C or O in INCHT)
 

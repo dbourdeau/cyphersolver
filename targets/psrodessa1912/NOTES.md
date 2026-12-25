@@ -30,9 +30,9 @@ The contributor put the recipients' letters back in their places and recognised 
 
 ## Transcription doubts
 
-- Image 48, *Горц*: 1/2 or 7/2; image 48, *Жорж*: 4/3 or 4/8; image 60, *Базарная*: 3/3 or 3/9 (two copies differ, the first of each pair used).
-- Image 41: one copy only; the second circled number is 71 or 41.
-- Twelve figures were changed after the key was known. The blind copy has all twelve as in the final copy (contributor).
+- Three figures with two copies - read: the first of each pair; checked: decode (image looked at by the contributor, not by the project); image 48, *Горц*: 1/2 or 7/2; image 48, *Жорж*: 4/3 or 4/8; image 60, *Базарная*: 3/3 or 3/9 (two copies differ).
+- Second circled number on image 41 - read: 71, perhaps 41; checked: decode (image looked at by the contributor, not by the project); one copy only.
+- Twelve figures changed after the key was known - read: as in the transcription; checked: decode (image looked at by the contributor, not by the project); the blind copy has all twelve as in the final copy (contributor).
 
 ## Remaining gaps
 

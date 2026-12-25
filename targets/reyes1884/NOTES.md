@@ -24,6 +24,10 @@ The governor of Zacatecas told Reyes in confidence what the President had said t
 - On 21 July 1884 González answered in clear (DLI.1.90.1) that what the governor had said about the talk was exact (contributor; not opened in the review). The answer names no candidate.
 - Antonio Sánchez Castellanos has not been identified.
 
+## Transcription doubts
+
+- 161 (*Antonio*) - read: 161; checked: image, decode; clear on the page, gives mu; 171 (o) is meant.
+
 ## Remaining gaps
 
 - 161 in "Antonio" - blocker: illegible; a slip of the writer, 171 (o) is meant

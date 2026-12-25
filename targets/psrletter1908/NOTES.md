@@ -20,11 +20,11 @@ I. A. Krylov's fable «Лжецъ» in the old spelling. A fraction a/b is line 
 
 ## Transcription doubts
 
-- Fraction 42 (6/18, и): 6/15 in the first copy, 6/18 or 6/13 in the blind copy.
-- Fraction 45 (8/19, й): 8/9 in the first copy and in the blind copy. 8/9 gives у.
-- Fraction 63 (5/6, л): half under a blot; the blind copy has 5/1 or 5/6. The pencilled word has л or a doubtful letter here.
-- Fraction 28 (4/13) and fraction 48 (8/17) were changed after the key was known; the blind copy agrees with both.
-- Two smudged spots, after 5/6 and after "руку", show no figure that can be read.
+- Fraction 42 (6/18) - read: и; checked: decode (image looked at by the contributor, not by the project); 6/15 in the first copy, 6/18 or 6/13 in the blind copy.
+- Fraction 45 (8/19) - read: й; checked: decode (image looked at by the contributor, not by the project); 8/9 in the first copy and in the blind copy. 8/9 gives у.
+- Fraction 63 (5/6) - read: л; checked: decode (image looked at by the contributor, not by the project); half under a blot; the blind copy has 5/1 or 5/6. The pencilled word has л or a doubtful letter here.
+- Fraction 28 (4/13) and fraction 48 (8/17) - read: as in the transcription; checked: decode (image looked at by the contributor, not by the project); both were changed after the key was known; the blind copy agrees with both.
+- Two smudged spots, after 5/6 and after "руку" - read: nothing; checked: decode (image looked at by the contributor, not by the project); they show no figure that can be read.
 
 ## Remaining gaps
 

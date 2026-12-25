@@ -47,6 +47,12 @@ In 56799 three groups are struck out in ink: 83783 25393 27116, the syllables co
 
 No earlier reading was found by the contributor. Two of the telegrams (56790, 56795) are marked "decifrado em papel aparte"; that paper has not been found.
 
+## Transcription doubts
+
+- 01423 (56795) - read: 01423; checked: decode (the contributor's AI readers saw the image, the project did not); the first figure is under a pen stroke, and the entry *Chegado* fits.
+- 07793 (56790) - read: 07793; checked: decode (the contributor's AI readers saw the image, the project did not); half of the first figure is printed, and the entry *Cumplice* fits.
+- 07525, 11485, 47765, 39099 - read: as sent, see Remaining gaps; checked: decode (image not seen by the project).
+
 ## Remaining gaps
 
 - 56784: 39099 - blocker: illegible; the rule gives no page of the book

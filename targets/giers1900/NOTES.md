@@ -48,16 +48,17 @@ This supports the key from outside: neither text was used to find it. **We have 
 ## Transcription doubts
 We worked from the transcription only. These letters are wrong or absent for the sense; the image may settle them.
 
-- 627 - read: затр[у]днении, деса{+н}тов, у{+х}одит, заяв[и]ли, б{+и}т, г{+о}тов; checked: decode; the key stays in step after the two absent letters, so they were left out before enciphering
-- 650 - read: тридцат{+и}, {+в} before Тянцзин, е{+в}ропеици; checked: decode
-- 675 - read: {+д}ругими, послани{+к}ами, {+П}екине, сро{+ч}но, инст{+р}укциями, {+в}извани, об{+с}тоятелствами; checked: decode, transcription; 669 has the right letter in all seven
-- 684 - read: матросо{+в}, воз{+м}ожност, Тян[ц]зине; checked: decode; one letter each
+- 627 - read: затр[у]днении, деса{+н}тов, у{+х}одит, заяв[и]ли, б{+и}т, г{+о}тов; checked: decode (image not seen by the project); the key stays in step after the two absent letters, so they were left out before enciphering
+- 650 - read: тридцат{+и}, {+в} before Тянцзин, е{+в}ропеици; checked: decode (image not seen by the project)
+- 675 - read: {+д}ругими, послани{+к}ами, {+П}екине, сро{+ч}но, инст{+р}укциями, {+в}извани, об{+с}тоятелствами; checked: decode, transcription (image not seen by the project); 669 has the right letter in all seven
+- 684 - read: матросо{+в}, воз{+м}ожност, Тян[ц]зине; checked: decode (image not seen by the project); one letter each
 
 ## Remaining gaps
 - охрании (684, last words) - blocker: workable. Probably *охранный* with one н, "a guard detachment"; the blind reader left it open. Proposed when this folder was prepared.
 - the 19 words with a letter wrong or left out, and the seven absent *в* - blocker: workable. They need the images.
 - the three jumps of the key in 650 - blocker: workable. The same.
-- the names Раден and Вогаку are as the key gives them, and count as read. We take them for Baron Rahden, in command of the Russian sailors in Peking, and Colonel Vogak, the Russian military agent; no source is cited here.
+
+The names Раден and Вогаку are as the key gives them, and count as read. We take them for Baron Rahden, in command of the Russian sailors in Peking, and Colonel Vogak, the Russian military agent; no source is cited here.
 
 ## Open avenues
 1. Check the letters above on the images.

@@ -24,6 +24,11 @@ It uses the same book with the printed page numbers, but writes the line before 
 
 Catalogue 4533 and 4534 look like the same book with other page numbers. For 4534 the review tried the four page shifts the issue allows (11 to 14) on seven groups; none gave a sentence.
 
+## Transcription doubts
+
+- 5848 (or 5840, 6848), 1502 (or 1508), 23501 (or 25501), 2537 (or 2567) - read: the first figure group of each; checked: decode (image not seen by the project); the four entries fit the sentence.
+- 13658 (or 17658) - read: 13658; checked: decode (image not seen by the project); *Localisado* does not fit well, 13650 is *Local*.
+
 ## Remaining gaps
 
 - 13658 - blocker: illegible; faint page

@@ -28,7 +28,7 @@ Limits: 37 signs are few. d2 = e, t = c, vv = u and z = d rest on one word each.
 ## Transcription doubts
 
 - passage 1, sign 17 - read: `t`; checked: decode, the contributor's image check; our catalogue had `1`. The word is *inclusive* with t = c. The review did not open the scan (the PDF has 533 MB)
-- passage 2, sign 4 - read: `b`; checked: decode, catalogue transcription; the usual sign for a is `1b`
+- passage 2, sign 4 - read: `b`; checked: image (for the catalogue transcription of 23 December 2026, not opened again in the review), decode, catalogue transcription; the usual sign for a is `1b`
 
 The other signs are the same in our catalogue transcription, which was made from the scan before the reading.
 

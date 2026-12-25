@@ -101,15 +101,15 @@ The full-text search depends on machine-read text and misses phrases that are br
 All 38 places where the first two transcriptions differ are in `work/readers.tsv`, with what the image shows. They were settled by shape before the settled text was decoded, and not changed afterwards. The ones that matter:
 
 - e (sheet 1, line 8, "now") - read: e; checked: image, decode, transcription; the sense and the count want c, the ink does not
-- n (sheet 1, lines 13 and 14, "prospect", "generals") - read: n; checked: image, transcription; flat start and first stroke to the left, unlike the x's
+- n (sheet 1, lines 13 and 14, "prospect", "generals") - read: n; checked: image, decode, transcription; flat start and first stroke to the left, unlike the x's; the key gives a and s there where the sense wants o and g, so both words are holes
 - g (sheet 1, line 8, "to") - read: g; checked: image, decode, transcription; the tail closes to the left; the count wants q
-- g (sheet 2, line 9, "raising") - read: g; checked: image, transcription; g and q written one over the other
-- number under z (sheet 1, line 2) - read: ?; checked: image; blotted
-- numbers under g (sheet 1, lines 4 and 7) - read: 6, 8; checked: image, transcription; the two later readers agree
-- number under b (sheet 2, line 8) - read: 3; checked: image, transcription; written beside struck-out figures
-- number under s (sheet 3, line 11) - read: 5; checked: image, transcription; 6 is possible
-- f, j, g (sheet 5, line 1, "gaining") - read: 2, 6, 15; checked: image; written close, like "26 15", but no number goes above 25
-- first letter of "those" (sheet 6) - read: ?; checked: image, transcription; one reader has T, one F
+- g (sheet 2, line 9, "raising") - read: g; checked: image, decode, transcription; g and q written one over the other; g gives the right letter (s), the hole in the word is the v after it
+- number under z (sheet 1, line 2) - read: ?; checked: image, decode; blotted; no output for this sign, the sense wants r
+- numbers under g (sheet 1, lines 4 and 7) - read: 6, 8; checked: image, decode, transcription; the two later readers agree; the key gives t in "getting" and l in "certainly", as wanted
+- number under b (sheet 2, line 8) - read: 3; checked: image, decode, transcription; written beside struck-out figures; the key gives z where "regard" wants e, a hole
+- number under s (sheet 3, line 11) - read: 5; checked: image, decode, transcription; 6 is possible and would give the h that "the" wants; 5 gives g, so the word stays a hole
+- f, j, g (sheet 5, line 1, "gaining") - read: 2, 6, 15; checked: image, decode; written close, like "26 15", but no number goes above 25; the key gives q, z and c, not letters of "gaining"
+- first letter of "those" (sheet 6) - read: ?; checked: image, decode, transcription; one reader has T, one F; no output for this sign, the clear text gives t
 
 ## Escalation
 

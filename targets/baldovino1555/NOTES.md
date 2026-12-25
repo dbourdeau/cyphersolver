@@ -59,7 +59,7 @@ the time of two other letters, then applied to this one, which has none).
 - **Recount by the read bar** (supplied or corrected letters and unsettled signs are holes): 138 cipher words; holes the
   codes 42 and 72 (no witness), *cerca[to]* (the last groups run into the gutter; he counts it as a hole too), *d[a]*
   (written 03 9, *do*), *d[e]l* (written 03 25, *dl*; he counts it as read) and the five words on unsettled relabels (*et*,
-  *solamente*, *ostination*, *che* twice). **128 of 138 read, 92.8%** (block 1: 54 of 60; block 2: 74 of 78), under the 95%
+  *solamente*, *ostination*, *che* twice). **128 of 138 read, 92.8%** (block 1: 53 of 60; block 2: 75 of 78), under the 95%
   bar: read in part. His own figure, 134 of 138, counts *dl* and the relabelled words as read. Every open piece is blocked
   from outside (codes with no key material; signs the only scan does not settle), so the target is finished as read in part.
 - **Prior art.** Catalogue vetting of 6 Nov 2026 (known.py and DECODE, Cryptiana, Lasry's GL.htm, Desjardins III, the ASF

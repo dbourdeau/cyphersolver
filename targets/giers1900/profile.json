@@ -276,7 +276,7 @@
    "result": "worked"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-25", "verdict": "pass", "file": "verification/control.txt", "notes": "Own control (verification/control.py), not docs/_validate.py, which has no Russian model for this period: each of the four shifts ranks first of 26, and none of 10,000 random alphabet orders scores as well. The held-out test was passed, but only 42 of its 120 letters read with the frozen key."}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",

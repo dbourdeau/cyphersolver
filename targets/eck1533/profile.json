@@ -197,9 +197,10 @@
    ],
    "what": "Review of issues #3694 and #3700 (AI agent, for the maintainers): key applied again by decode.py, the same text in all 104 lines. The scans, the key sheet and the clear copy were not opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2321 tokens, 75 types, de-1500s order 4: reading -2.25 per letter; random keys -5.225 (z 10.1); key annealed onto shuffled ciphertext best -3.422 (mean -3.447, z 65.3); annealer on the real text -2.323. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-24", "model": "de-1500s", "file": "validation.tsv", "tokens": 2321, "types": 75, "tokens_per_type": 30.95, "score": -2.25, "nulls": {"random keys": {"n": 200, "mean": -5.225, "sd": 0.295, "max": -4.528, "z": 10.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.447, "sd": 0.018, "max": -3.422, "z": 65.3, "p": 0.1429}}, "power": -2.323, "verdict": "pass", "notes": "claimed per-occurrence score -2.25; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.323"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -210,11 +211,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "key confirms",
-   "contemporary decipherment",
-   "historical consistency"
-  ],
+  "verification": ["key confirms", "contemporary decipherment", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "fraction_read": 0.965,
   "fraction_read_method": "measured",
@@ -227,6 +224,14 @@
     "date": "2026-12-24",
     "note": "Key, transcription, reading and translation of the three letters, with Claude Opus 5.6; CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3694"
+   },
+   {
+    "who": "williamsv",
+    "role": "pointer",
+    "date": "2026-12-19",
+    "note": "Working with the AI Relay (Google Gemini): report #18 located the cipher letters of Nr. 1450, and follow-up reports named those of 26 August and 8 September, then dated 1532. Not used for the key or the reading, as far as the records here show.",
+    "source": "targets/eck1532/PRIOR_ART.md",
+    "covers": "the letters of 26 August and 8 September"
    }
   ],
   "parts": [

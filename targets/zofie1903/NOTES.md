@@ -35,6 +35,11 @@ Limits: the place map is free, place by place, and no rule for it is known. With
 
 We compared the 55 places with the scan: they agree with the contributor's, except row 2, place 8. The contributor has d and calls it close to an a; we see an a. The word needs d. Small marks beside row 4, place 2 and row 6, place 2 are taken as stray.
 
+## Transcription doubts
+
+- a (row 2, place 8) - read: d, seen as a; checked: image, decode, transcription (the contributor has d and calls it close to an a); *Werde* needs d, so the word is a hole.
+- marks beside row 4, place 2 and row 6, place 2 - read: stray marks; checked: image, decode; the text needs no letter there.
+
 ## Prior work
 
 The gallery calls the card an encrypted message and gives no reading. The contributor found none.

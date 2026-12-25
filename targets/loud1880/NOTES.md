@@ -62,17 +62,29 @@ Every unread mark (`[?]`, `[watermark]`, `[stain]`) is counted as **1 hole** in 
 
 ## Transcription doubts
 
-- **Watermarked lower third (all 6 cards):** Historic Newton's 640 px web previews carry a semi-transparent `Historic Newton` watermark across the lower third; occluded words are marked `[watermark]` and counted as holes.
-- **Stains, dense 640 px script, and pencil portrait shading (`11922`, `9283`, `9285`):** Words obscured by ink stains (`[stain]` on `9283`), heavy pencil hatching (`9285`), or low-resolution crowding (`11922`) — including previously garbled spans on Card 2 (lines 7–8 and line 14 before *going to have another exercizes*) and Card 4 (line 11) — are marked `[?]` and counted as 1-word holes each rather than guessed.
-- **Short clear-text abbreviations & ligatures:** `[@]` (`exp[@]`, `ex[@]`, `my [@]`, `stiff — [@] —`), `[÷]`, `[∴]`, `[#13]`, `[G/S]`, `[BW]`, `[HOY] [B]`, and closing `[++++]` are Loud's clear-text shorthand/ligature marks and are excluded from the cipher-word count.
+- **Watermarked lower third (all 6 cards)** - read: `[watermark]`, no letters given; checked: image, decode (by the contributor in the web viewer; the maintainers did not compare the cards sign by sign); Historic Newton's 640 px web previews carry a semi-transparent `Historic Newton` watermark across the lower third; occluded words are marked `[watermark]` and counted as holes.
+- **Stains, dense 640 px script, and pencil portrait shading (`11922`, `9283`, `9285`)** - read: `[?]` or `[stain]`, no letters given; checked: image, decode (by the contributor); words obscured by ink stains (`[stain]` on `9283`), heavy pencil hatching (`9285`), or low-resolution crowding (`11922`) — including previously garbled spans on Card 2 (lines 7–8 and line 14 before *going to have another exercizes*) and Card 4 (line 11) — are marked `[?]` and counted as 1-word holes each rather than guessed.
+- **Short clear-text abbreviations & ligatures** - read: as marks, no value given; checked: image, decode (by the contributor); `[@]` (`exp[@]`, `ex[@]`, `my [@]`, `stiff — [@] —`), `[÷]`, `[∴]`, `[#13]`, `[G/S]`, `[BW]`, `[HOY] [B]`, and closing `[++++]` are Loud's clear-text shorthand/ligature marks and are excluded from the cipher-word count.
 
 ## Remaining gaps
 
-- **48 undigitized postcards in Historic Newton `JHA-1809.53`** (`needs-physical-access`): Only 6 of the 54 postcards are digitized online in the viewer at `https://historicnewton.catalogaccess.com/archives/10132`.
-- **100 watermarked, stained, or illegible word-holes across the 6 digitized cards** (`needs-physical-access`): Reading the remaining 48 cards and occluded spans requires unwatermarked high-resolution scans or archival consultation at Historic Newton.
+- **48 undigitized postcards in Historic Newton `JHA-1809.53`** - blocker: needs-physical-access; only 6 of the 54 postcards are digitized online in the viewer at `https://historicnewton.catalogaccess.com/archives/10132`.
+- **100 watermarked, stained, or illegible word-holes across the 6 digitized cards** - blocker: needs-physical-access; reading the remaining 48 cards and occluded spans requires unwatermarked high-resolution scans or archival consultation at Historic Newton.
 
 ## Escalation
 
+- [x] siblings: all six cards that are online were used; the other 48 of the 54 are not digitized.
+- [x] clear-pages: the archive says that one card has been deciphered and transcribed; that text is not online and was not seen.
+- [x] known-keys: no earlier key is known; one key opens all six cards.
+- [x] print: web searches for the names and the collection found no edition (PRIOR_ART.md).
+- [x] key-rebuild: all 26 letters have a value.
+- [n/a] retry: the open words are under the watermark, stained or too small on the web images; a second look in the viewer was asked for in the review of PR #3580.
+- [x] siblings: all six cards that are online were used; the other 48 of the 54 are not digitized.
+- [x] clear-pages: the archive says that one card has been deciphered and transcribed; that text is not online and was not seen.
+- [x] known-keys: no earlier key is known; one key opens all six cards.
+- [x] print: web searches for the names and the collection found no edition (PRIOR_ART.md).
+- [x] key-rebuild: all 26 letters have a value.
+- [n/a] retry: the open words are under the watermark, stained or too small on the web images; a second look in the viewer was asked for in the review of PR #3580.
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, PRs, and issues (no prior solution; Nov 2026 claim expired).
 - [x] Checked Historic Newton PastPerfect record `10132` (`https://historicnewton.catalogaccess.com/archives/10132`), Cipherbrain, and DECODE (no public key or transcription online).
 - [x] Transcribed the legible lines of all 6 digitized postcards (`659` read words, `100` holes, `759` total cipher words, `2,279` tokens) and documented concrete visual anchor points for independent verification on the viewer images.

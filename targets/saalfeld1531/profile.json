@@ -115,9 +115,10 @@
    ],
    "what": "Review of issue #3693 (AI agent, for the maintainers): the key applied again by decode.py, the same text in all 54 lines. The scans and the printed books were not opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1343 tokens, 26 types, de-1500s order 4: reading -2.143 per letter; random keys -6.765 (z 7.2); key annealed onto shuffled ciphertext best -4.047 (mean -4.102, z 40.8); annealer on the real text -2.143. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-24", "model": "de-1500s", "file": "validation.tsv", "tokens": 1343, "types": 26, "tokens_per_type": 51.65, "score": -2.143, "nulls": {"random keys": {"n": 200, "mean": -6.765, "sd": 0.64, "max": -4.616, "z": 7.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.102, "sd": 0.048, "max": -4.047, "z": 40.8, "p": 0.1429}}, "power": -2.143, "verdict": "pass", "notes": "claimed per-occurrence score -2.143; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.143"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -129,10 +130,7 @@
    "key recovered",
    "sender or date identified"
   ],
-  "verification": [
-   "key confirms",
-   "historical consistency"
-  ],
+  "verification": ["key confirms", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "fraction_read": 0.952,
   "fraction_read_method": "measured",

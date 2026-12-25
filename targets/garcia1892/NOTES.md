@@ -29,6 +29,11 @@ In 1891 García is ready to arrest three soldiers: Major Ramírez, Captain Cerva
 
 The verbs of the list are in alphabetical order (armar 318, decir 592, estar 942, justificar 1226, montar 1358), so 135 should come before *armar* and 393 between *armar* and *decir*. "que [acab]a de estar conmigo" and "se le [auxili]e con la mitad" would fit both the sense and the order. These are proposals of the review; both words stay open.
 
+## Transcription doubts
+
+- the word after "y que" on page 2 of the telegram of 1892, in clear - read: *seran* or *serian*; checked: image, decode; the cipher around it does not decide.
+- 71-95-78-28 (*jefe*, second time, 1892) - read: 28; checked: image, decode; clear on the form, a slip for 25.
+
 ## Remaining gaps
 
 - code words 135, 393, 1580, 2024 (verbs) - blocker: workable; other telegrams of the García file may have them with a clear copy

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitchen tricks in shifted letters, a Muri recipe book, 16th century</title>
+<meta name="description" content="Twenty-six recipes and party tricks in a book from Muri Abbey, with single words in cipher: invisible ink, sobering up, lamps that take people&rsquo;s heads off. 84 of 87 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">cfmmfo tbgv &middot; zbdstl thmh<br>bellen saft &middot; acetum vini<br>c = b, f = e, m = l &middot; z = a, b = c, d = e</div>
+  <p class="kicker">Aarau, Aargauer Kantonsbibliothek &middot; alphabet shifted by one letter &middot; 16th century &middot; key from words in clear on the page</p>
+  <h1>Kitchen tricks in shifted letters, from a Muri recipe book</h1>
+  <p class="sub">How to write unseen, sober up a drinker or make guests look headless: the recipes stand in plain Latin and German, but the words that matter are in cipher.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; complete &middot; 84 of 87 cipher words</span></p>
+<dl>
+  <dt>The text</dt><dd>26 household recipes and party tricks, four in German and 22 in Latin. A 16th-century hand added them to a 15th-century recipe book from Muri Abbey.</dd>
+  <dt>Where</dt><dd>Aarau, Aargauer Kantonsbibliothek, MsMurQ 12, ff. 63v&ndash;68r, <a href="https://www.e-codices.unifr.ch/en/kba/MurQ0012/63v" rel="noopener">on e-codices</a>.</dd>
+  <dt>The cipher</dt><dd>Each letter is replaced by its neighbour in the alphabet. At first the writer uses the letter after or the letter before; later only the letter before.</dd>
+  <dt>How the key was found</dt><dd>On f. 63v the scribe wrote <i>b&ouml;llen Safft</i>, onion juice, in clear above the first two cipher words.</dd>
+  <dt>What it says</dt><dd>Write with onion juice, and the paper shows nothing until it is warmed. Owl&rsquo;s eggs in wine for three days will sober a drinker.</dd>
+  <dt>Still open</dt><dd>Three words: one false start, one with two letters missing, and the name of a plant, <i>mouenkrut</i>.</dd>
+  <dt>Read before?</dt><dd>Not known. A <a href="https://www.voynich.ninja/thread-3035.html" rel="noopener">Voynich Ninja thread</a> of 5 January 2020 asks about this cipher. Its replies are open to members only, and we have not seen them.</dd>
+  <dt>Credit</dt><dd>Transcription, key, reading and translation: Jacob Houtrouw, with Claude Opus 5.6 (<a href="https://github.com/dbourdeau/cyphersolver/issues/3653" rel="noopener">issue #3653</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<p><b>Some of these recipes use lead, mercury and burning spirits. Nobody should try them.</b></p>
+
+<h2 id="recipes"><span class="num">01</span> What the recipes hide</h2>
+<p>Words that stand in cipher are in capitals.</p>
+<h3>Invisible ink, f. 63v</h3>
+<blockquote lang="de" translate="no"><p>Schrib mit BELLEN SAFT, la&szlig; trochnen, so ist n&uuml;tt zuo l&auml;sen, man halt es dan uber das f&uuml;r.</p></blockquote>
+<blockquote><p>Write with ONION JUICE; let it dry, and there is nothing to read unless it is held over the fire.</p></blockquote>
+<h3>Against drink, ff. 64v, 65r and 67v</h3>
+<p>Before a drinking contest, take two OUNCES of OLIVE OIL. To make a drinker sober, give OWL&rsquo;S EGGS in wine for THREE DAYS. By the contributor&rsquo;s report the same cure stands in Pliny, <i>Natural History</i> 30.145; we did not look it up. A burnt swallow or a SHEEP&rsquo;S LUNG is said to work as well.</p>
+<h3>Lamps, ff. 64v to 67r</h3>
+<p>Burning DISTILLED WINE with a little SALT makes the bystanders look like the dead. Other lamps turn people black, make a room look like silver, or show people without heads. One needs TORTOISE&rsquo;S BLOOD: whoever holds it will not stop breaking wind until they put it down.</p>
+<h3>Parsley in an hour, f. 68r</h3>
+<figure class="creveal" data-src="reveal/aarau1550.json"></figure>
+<p>Soak the seed for 14 days in STRONG WHITE WINE VINEGAR, burn BEAN STALKS TO ASHES, and mix two parts of the ash with one of earth. Sow the seed, sprinkle it with RAIN WATER and cover it, &ldquo;so that not everyone can see&rdquo;. After an hour the parsley is growing.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<div class="tw"><table>
+<tr><th>Key</th><th>Rule</th><th>Example</th><th>Words</th></tr>
+<tr><td>1</td><td>the letter before the one meant</td><td translate="no">zbdstl = acetum</td><td>67</td></tr>
+<tr><td>2</td><td>the letter after the one meant</td><td translate="no">tbgv = saft</td><td>11</td></tr>
+<tr><td>both</td><td>the two mixed in one word</td><td translate="no">xkoxn = vinum</td><td>9</td></tr>
+</table></div>
+<p>I and j count as one letter, and so do u and v. From the second recipe of f. 64v on, the scribe uses key 1 alone, apart from slips. There are slips in eight words.</p>
+<p>The contributor fixed the keys on ff. 63v to 64v, time-stamped them, and only then opened ff. 65r to 68r. By the contributor&rsquo;s report 43 of the 46 longer words there come out letter for letter. We did not check the time stamp.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>84 of 87 cipher words are deciphered (96.6%). The cipher words are the ingredients that the clear sentences need.</li>
+<li>Our script applied the keys to all 87 words, 495 letters, and gives the filed text.</li>
+<li>Statistical test: passed. The key scores &minus;2.558 a letter (nearer zero is better). The best key fitted to the same letters in shuffled order reaches &minus;3.91.</li>
+<li>An AI agent for this project compared ff. 65r and 66v with the images, and the 12 cipher words there agree. The other leaves were not compared by us, and no person has compared any of them.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>F. 64r:</b> a word struck out by the scribe, a false start for <i>alabaster</i>.</li>
+<li><b>F. 65v:</b> <i>de[c]ol[l]a</i>, behead. Two of its letters are not on the page.</li>
+<li><b>F. 66v:</b> <i>mouenkrut</i>. The letters are clear, but the plant is not identified.</li>
+<li>The rest of the volume was not searched for cipher.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Aarau, Aargauer Kantonsbibliothek, MsMurQ 12, ff. 63v&ndash;68r, e-codices, DOI 10.5076/e-codices-kba-MurQ0012. The images are open (CC0) but are not shown here, because the site could not be reached when this page was made.</li>
+<li>C. Bretscher-Gisiger and R. Gamper, the library&rsquo;s catalogue description of 2005. It says &ldquo;Einzelne W&ouml;rter in Geheimschrift&rdquo;, single words in secret writing, and gives no reading (as reported by the contributor).</li>
+<li>Voynich Ninja, <a href="https://www.voynich.ninja/thread-3035.html" rel="noopener">&ldquo;16th century cipher in MsMurQ 12&rdquo;</a>, 5 January 2020. Replies not seen.</li>
+<li>Jacob Houtrouw, <a href="https://github.com/dbourdeau/cyphersolver/issues/3653" rel="noopener">issue #3653</a>, 24 December 2026, CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcription, key and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/aarau1550">targets/aarau1550/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

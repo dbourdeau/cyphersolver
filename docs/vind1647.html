@@ -55,7 +55,7 @@
   </div>
 </div>
 <section class="hero op op-side"><!-- op --><div class="op-lead"><!-- /op -->
-<div class="cipherstrip" translate="no"><code translate="no">lmpqp yqfhpq mpn omzl hmu yqpoo</code> &rarr; <i>kiere [broder], ieg fick dit breff</i> &middot; a&harr;x, b&harr;y, d&harr;h, e&harr;p</div>
+<div class="cipherstrip" translate="no"><code translate="no">lmpqp ygfhpq mpn omzl hmu yqpoo</code> &rarr; <i>kiere [broder], ieg fick dit breff</i> &middot; a&harr;x, b&harr;y, d&harr;h, e&harr;p</div>
 <p class="kicker">Copenhagen &rarr; a correspondent he calls &ldquo;broder&rdquo; &middot; letter substitution, reciprocal key &middot; 17 March 1647 &middot; key recovered from the ciphertext, partial (67 of 74 cipher words)</p>
 <h1>Holger Vind&rsquo;s cipher answer, Copenhagen, 17 March 1647</h1><!-- op --><blockquote class="op-quote short" dir="auto" translate="no"><p>&ldquo;Ieg forundrer mig paa at det icke uar subtiler&rdquo;</p><p class="op-en" lang="en" dir="ltr" title="The page’s own translation">I am surprised that it was not subtler</p></blockquote><!-- /op -->
 <div class="parties"><figure class="party sender"><img src="portrait_holger-vind.jpg" width="192" height="192" decoding="async" alt="Holger Vind" title="Holger Vind: Engraving by Albert Haelwegh, between 1640 and 1673. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">from</span>Holger Vind</figcaption></figure></div><!-- /parties -->
@@ -75,7 +75,7 @@
 <dt>The cipher</dt><dd>A simple substitution in ordinary letters whose key is reciprocal: twelve pairs of letters swap with each other (a-x, b-y, c-z, d-h, e-p, f-o, g-n, i-m, k-l, q-r, t-u, s-w).</dd>
 <dt>How it was deciphered</dt><dd>A substitution solver with letter models found the key from the ciphertext alone. The registered test assumed Latin and missed; the text was then found to be Danish, which was not in the plan.</dd>
 <dt>What it says</dt><dd>Vind tells his &ldquo;[broder]&rdquo; that the puzzle sent through his mother was too easy, though [three] chancery clerks had worked on it and had not [spelt] it right.</dd>
-<dt>Still open</dt><dd>Seven holes: one word not settled, two signs re-read after the solve on the sense alone, three of the writer&rsquo;s slips and one supplied letter. Who the &ldquo;broder&rdquo; is, and the puzzle he sent, were not looked for.</dd>
+<dt>Still open</dt><dd>Seven holes: one word not settled, two words whose second sign does not give the word the sense wants, three of the writer&rsquo;s slips and one supplied letter. Who the &ldquo;broder&rdquo; is, and the puzzle he sent, were not looked for.</dd>
 <dt>Credit</dt><dd>Andrew Beling, with AI agents: came upon the leaf again while paging the unit, made the two transcriptions, recovered the key, made the reading and the English (pull request #1036). Daniel Bourdeau had listed the leaf, without deciphering it, in October 2026. Brice Dudout reviewed the reading and, on 23 December 2026, had the lines copied again, which settled two words.</dd>
 </dl>
 </div>
@@ -100,7 +100,7 @@
 <li><b>After the plan</b>, the same held-out test was run at once with Danish and German models, instead of the plan&rsquo;s next step (homophones, then the keyword alphabets of the same file), which was not tried. The decodes read as Danish. The Danish key from lines 1&ndash;6 decodes 162 of 171 letters of lines 7&ndash;12 as the final key does.</li>
 <li>The final key was set by hand from the whole text, fixing the rare signs by the pairing and the sense.</li>
 </ul>
-<p>The repository&rsquo;s validation (<code translate="no">docs/_validate.py</code>) could not complete (no verdict yet): its Danish corpus fetch from gutenberg.org failed with HTTP 503 on 26 November and again on 1 December 2026.</p>
+<p>The repository&rsquo;s validation (<code translate="no">docs/_validate.py</code>) was run on 25 December 2026 with a modern Danish model and passes: &minus;3.091 per letter for the reading, against &minus;5.353 for the best of 200 random keys and &minus;3.929 for the best of six keys fitted to shuffled cipher text.</p>
 
 <h2 id="reading"><span class="num">04</span> The reading</h2>
 <p>The plain text is Danish in seventeenth-century spelling, with the Latin words <i>ingenium</i>, <i>exercer[e]</i> and <i>quasi</i>. Words in square brackets rest on holes:</p>
@@ -113,7 +113,7 @@
 <h2 id="count"><span class="num">05</span> How it was counted</h2>
 <p>74 cipher words: 67 give sense straight from the key and 7 are holes, 90.5%. That is under the bar of 95% of the cipher giving sense, so the extent is partial. The count was 65 until 23 December 2026. Then Brice Dudout had the twelve lines copied again by two AI readers who did not know the document, and two signs were changed: <i>dit</i> (line 6) and <i>bogstaffuer</i> (lines 11&ndash;12) are now read. The seven holes are:</p>
 <ul>
-<li><code translate="no">yqfhpq</code> &ldquo;broder&rdquo; (line 1) and <code translate="no">xkkp</code> &ldquo;alle&rdquo; (line 11): the second sign of each was re-read after the solve on the sense alone.</li>
+<li><code translate="no">ygfhpq</code> (line 1) gives &ldquo;bnoder&rdquo; and <code translate="no">xhkp</code> (line 11) &ldquo;adle&rdquo;, where the sense wants &ldquo;broder&rdquo; and &ldquo;alle&rdquo;. Brice Dudout read the two signs as g and h on 23 December 2026, without being shown the wanted words.</li>
 <li><code translate="no">papqzpq</code> &ldquo;exercer&rdquo; (line 4): <i>exercere</i> wants a final e that is not written.</li>
 <li><code translate="no">mgofqh</code> &ldquo;inford&rdquo; (line 12): perhaps <i>indf&oslash;rt</i>; not settled.</li>
 <li>Three of the writer&rsquo;s slips: &ldquo;grende&rdquo; for <i>trende</i>, &ldquo;ocd&rdquo; for <i>och</i> and &ldquo;staffueh&rdquo; for <i>staffued</i>. Two of them swap d and h, which are a pair in the key.</li>
@@ -126,7 +126,6 @@
 <li>The seven holes above. The doubtful signs (lines 1, 11 and 12) need a better image than the black-and-white film, and the writer&rsquo;s slips could only be checked on the original or a colour image.</li>
 <li>Who the &ldquo;[broder]&rdquo; is, and the puzzle letter Vind answers: neither was looked for.</li>
 <li>Danish printed sources and the Vind family papers, for an edition or the puzzle; the keyword alphabets of the same unit (images 133&ndash;137), which were not compared with this key.</li>
-<li>The repository&rsquo;s validation of the key, which could not complete so far (the corpus fetch failed; no verdict yet).</li>
 </ul>
 
 <!-- texts:start -->

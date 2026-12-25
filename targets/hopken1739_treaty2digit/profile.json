@@ -206,9 +206,10 @@
    ],
    "what": "Review of issue #3655 (AI agent, for the maintainers): all 6,342 groups looked up again; the letters equal the printed decryption and the Latin reading. The scans and the prints were not opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 6342 tokens, 22 types, la-letters order 4: reading -2.059 per letter; random keys -7.139 (z 7.7); key annealed onto shuffled ciphertext best -4.372 (mean -4.418, z 91.8); annealer on the real text -2.059. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-24", "model": "la-letters", "file": "validation.tsv", "tokens": 6342, "types": 22, "tokens_per_type": 288.27, "score": -2.059, "nulls": {"random keys": {"n": 200, "mean": -7.139, "sd": 0.664, "max": -5.554, "z": 7.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.418, "sd": 0.026, "max": -4.372, "z": 91.8, "p": 0.1429}}, "power": -2.059, "verdict": "pass", "notes": "claimed per-occurrence score -2.08; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.059"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -218,10 +219,7 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "verification": [
-   "independent clear copy",
-   "historical consistency"
-  ],
+  "verification": ["independent clear copy", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "fraction_read": 0.944,
   "fraction_read_method": "measured",

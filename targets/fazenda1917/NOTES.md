@@ -46,6 +46,13 @@ Jacob Houtrouw: two glossed values of record 168260 (15606 governo, 24867 trinta
 
 No earlier reading was found by the contributor.
 
+## Transcription doubts
+
+- 245?6 (168427, sheet 2) - read: fourth figure not clear; checked: decode (the contributor's AI readers saw the image, the project did not); open.
+- 13007 (168427) - read: 13007, or 13607 in the second copy; checked: decode (image not seen by the project); *Encargo* fits, *Escumado* does not.
+- 16376 (168427) - read: 16376, or 15376; checked: decode (image not seen by the project); *Importante* fits.
+- 23854 (168271) - read: 23854, where the two copies differ; checked: decode (image not seen by the project).
+
 ## Remaining gaps
 
 - 168427: 245?6 - blocker: illegible; fourth figure not clear on sheet 2

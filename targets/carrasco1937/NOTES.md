@@ -30,6 +30,10 @@ Gonzalo Pelligero, *Clave para obtener secreto y economía en toda clase de corr
 
 The contributor found no published reading. Our catalogue check found none either.
 
+## Transcription doubts
+
+- Last code word - read: PACIÒ, the PACIÓ of the code book; checked: image (16 December, AI agent), decode. The accent leans the other way on the form, and the entry gives the signature, Manuel.
+
 ## Remaining gaps
 
 - none in the text; the exact date and place are open (see above)

@@ -4971,7 +4971,7 @@ PAGES = [
          title='Mazzini to Agostino Bertani, 26 August 1869: &ldquo;the initiative of the South&rdquo;',
          blurb='Mazzini tells Agostino Bertani that with 30,000 francs he would by now have the initiative of the South. The key is the battle chorus of Manzoni&rsquo;s Carmagnola. All 6 cipher words. Contributed by warrofua.',
          quote='io avrei a quest&rsquo;ora, iniziat. del &mdash; sud',
-         rights='Mazzini, Scritti editi ed inediti, Edizione Nazionale vol. LXXXVIII, via the Internet Archive (scrittieditiedin88mazz); key and reading contributed by warrofua (issue #3610, CC BY 4.0)'),
+         rights='Mazzini, Scritti editi ed inediti, Edizione Nazionale vols. LXXXII and LXXXVIII, via the Internet Archive; key and reading contributed by warrofua (issue #3610, CC BY 4.0)'),
     dict(slug='mazzini1871marco', footer_date='December 2026', label='Mazzini to &ldquo;Marco&rdquo; Petroni 1871', year='20 November 1871', y=1871.88, place='Lugano &rarr; Rome', st='read', stt='key from external plaintext',
          title='Mazzini to &ldquo;Marco&rdquo;, 20 November 1871: a pharmacy in Milan',
          blurb='Mazzini gives a safe address in Milan, a pharmacy near Porta Venezia. He had written the same address in clear eleven months before, and that opened the cipher. The text he used as key is still unknown. Contributed by warrofua.',

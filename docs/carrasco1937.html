@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carrasco i Formiguera to Rafel Closas, coded telegram, winter 1936&ndash;1937</title>
+<meta name="description" content="A Spanish Civil War telegram about an attack on a prison, in a printed code book of 1893 with a secret shift of 33. All 18 code words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">SISON VEJADA BESAN ROGARON ARTAL CAPTAS<br>r&eacute;plica &uacute;ltimo bombardeo pueblo asaltado c&aacute;rcel<br>In reply to the last bombing, the people attacked the prison</div>
+  <p class="kicker">Hotel Inglaterra &rarr; Barcelona &middot; code book of 1893, shift 33 &middot; late December 1936 or early January 1937 &middot; matched with an external key</p>
+  <h1>Carrasco i Formiguera to Rafel Closas, winter 1936&ndash;1937</h1>
+  <p class="sub">A coded telegram of the Spanish Civil War reports an attack on a prison.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Matched with an external key &middot; 18 of 18 code words</span></p>
+<dl>
+  <dt>The telegram</dt><dd>Manuel Carrasco i Formiguera, at the Hotel Inglaterra, to Rafel Closas at the Generalitat de Catalunya in Barcelona, during the Spanish Civil War. The form has no date.</dd>
+  <dt>Where</dt><dd>Archivo Hist&oacute;rico de Euskadi, signatura 3.2, Badator 3430984, folder 0001/025623, <a href="https://www.artxibo.euskadi.eus/dokuklik/0001/025623/0001_025623_00005.jpg" rel="noopener">image 5</a>. Formerly our catalogue entry 4556.</dd>
+  <dt>The cipher</dt><dd>A printed code book of 1893, in which each word has a number. A secret shift of 33 is added to the number.</dd>
+  <dt>How it was deciphered</dt><dd>The code words were found in the book. Every shift was then tried by computer, and only 33 gives a sentence.</dd>
+  <dt>What it says</dt><dd>After an air raid people attacked a prison and killed 160 prisoners.</dd>
+  <dt>Still open</dt><dd>The exact date and the place. All 18 code words have a meaning.</dd>
+  <dt>Credit</dt><dd>Richard Bean, with Fable 5.2 Extra: code book, shift and decipherment (<a href="https://github.com/dbourdeau/cyphersolver/issues/2490" rel="noopener">issue #2490</a>). Daniel Bourdeau: catalogue entry. English by an AI agent of this project.</dd>
+</dl>
+</div>
+
+<h2 id="telegram"><span class="num">01</span> The telegram</h2>
+<figure class="creveal" data-src="reveal/carrasco1937.json"></figure>
+<blockquote lang="es" translate="no"><p>R&eacute;plica &uacute;ltimo bombardeo, pueblo asaltado c&aacute;rcel, matando ciento sesenta detenidos. Gobierno est&aacute; consternado ante moment&aacute;neo fracaso autoridad. Manuel</p></blockquote>
+<blockquote><p>In reply to the last bombing, the people attacked the prison and killed a hundred and sixty prisoners. The Government is appalled at this short failure of its authority. Manuel</p></blockquote>
+
+<h2 id="date"><span class="num">02</span> When and where</h2>
+<p>The form gives neither the date nor the city of the hotel. The folder has papers from December 1936 to February 1937. Two attacks on prisoners fit the text: Santander on 27 December 1936, and Bilbao on 4 January 1937. The telegram does not decide between them, and Richard Bean could not either. So we date it to late December 1936 or early January 1937.</p>
+
+<h2 id="key"><span class="num">03</span> The code book and the shift</h2>
+<p>The book is Gonzalo Pelligero&rsquo;s <i>Clave para obtener secreto y econom&iacute;a en toda clase de correspondencia y singularmente en la telegr&aacute;fica</i> (Madrid, 1893). Each numbered entry has a code word and a plain word. Two people who use it agree on a number of their own. Here the plain word stands 33 entries before the code word.</p>
+<p>All shifts from &minus;32,159 to +32,159 were scored with a list of Spanish words. The shift 33 came third, and it was the only one that gave a sentence.</p>
+<table>
+<thead><tr><th>Code word</th><th>Its entry</th><th>33 before</th><th>Plain word</th></tr></thead>
+<tbody>
+<tr><td>SISÓN</td><td>26536</td><td>26503</td><td>réplica</td></tr>
+<tr><td>VEJADA</td><td>30815</td><td>30782</td><td>último</td></tr>
+<tr><td>BESAN</td><td>03583</td><td>03550</td><td>bombardeo</td></tr>
+<tr><td>ROGARON</td><td>24739</td><td>24706</td><td>pueblo</td></tr>
+<tr><td>ARTAL</td><td>02458</td><td>02425</td><td>asaltado</td></tr>
+<tr><td>CAPTAS</td><td>04556</td><td>04523</td><td>cárcel</td></tr>
+<tr><td>PALMEO</td><td>19660</td><td>19627</td><td>matando</td></tr>
+<tr><td>COBA</td><td>05202</td><td>05169</td><td>ciento</td></tr>
+<tr><td>TERNERA</td><td>28293</td><td>28260</td><td>sesenta</td></tr>
+<tr><td>GAMOS</td><td>10597</td><td>10564</td><td>detenidos</td></tr>
+<tr><td>LEVARÍA</td><td>15234</td><td>15201</td><td>gobierno</td></tr>
+<tr><td>INCULPA</td><td>13268</td><td>13235</td><td>está</td></tr>
+<tr><td>ENARTA</td><td>06972</td><td>06939</td><td>consternado</td></tr>
+<tr><td>AMORRA</td><td>01729</td><td>01696</td><td>ante</td></tr>
+<tr><td>PELOTE</td><td>20348</td><td>20315</td><td>momentáneo</td></tr>
+<tr><td>LARGUEN</td><td>14714</td><td>14681</td><td>fracaso</td></tr>
+<tr><td>ATUREN</td><td>02900</td><td>02867</td><td>autoridad</td></tr>
+<tr><td>PACIÓ</td><td>19468</td><td>19435</td><td>Manuel</td></tr>
+</tbody>
+</table>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>In the order of their numbers, the 18 code words are in alphabetical order, and so are the 18 plain words. This check does not need the book.</li>
+<li>An AI reviewer for this project compared the code words with the image of the telegram, applied the table again and got the same text.</li>
+<li><b>No person has checked this decipherment for the project, and nobody on our side has seen the pages of the code book.</b> The library&rsquo;s viewer blocks automatic visits. Richard Bean reports that all 18 entries were checked on the page images.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Archivo Hist&oacute;rico de Euskadi, correspondence of the President of the Basque Government with Manuel Carrasco Formiguera, folder 0001/025623, <a href="https://www.artxibo.euskadi.eus/dokuklik/0001/025623/0001_025623_00005.jpg" rel="noopener">image 5</a>. The scan is linked, not shown.</li>
+<li>G. Pelligero, <i>Clave para obtener secreto y econom&iacute;a</i> (Madrid: Ricardo F&eacute;, 1893), Biblioteca Nacional de Espa&ntilde;a, 2/27542, <a href="https://bnedigital.bne.es/bd/es/viewer?id=38d6ef29-549d-41b0-a62f-f178f291aef3" rel="noopener">digital copy</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/carrasco1937">targets/carrasco1937</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

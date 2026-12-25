@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A secret alphabet for alchemy, Kassel, 1450&ndash;1500</title>
+<meta name="description" content="A secret alphabet of 23 signs in a 15th-century recipe collection, its heading in the same signs, and one coded word in a recipe for cinnabar. 2 of 4 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">1 11 15 8 1 2 5 19 20 12 &middot; 9 &middot; 1 17 3 1 12 9 1<br>alphabetum &middot; i &middot; arcamia<br>numbers for the signs, by their place in the alphabet on the page</div>
+  <p class="kicker">Kassel University Library &middot; one sign for one letter &middot; second half of the 15th century &middot; key recovered from the ciphertext alone</p>
+  <h1>A secret alphabet for alchemy, Kassel, 1450&ndash;1500</h1>
+  <p class="sub">A row of 23 signs is headed by a line in the same signs. The line says what the row is: the alphabet in alchemy.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial &middot; 2 of 4 cipher words</span></p>
+<dl>
+  <dt>The text</dt><dd>The heading of a secret alphabet, and one word in a recipe for cinnabar, in a collection of recipes for inks, colours and mirrors.</dd>
+  <dt>Where</dt><dd>Universit&auml;tsbibliothek Kassel, 8&deg; Ms. chem. 20, <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1673523789098/499/" rel="noopener">f. 243r</a> and <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1673523789098/480/" rel="noopener">f. 233v</a>.</dd>
+  <dt>The cipher</dt><dd>One sign for one letter, 23 signs.</dd>
+  <dt>How the key was found</dt><dd>The 23 signs have no letters beside them. Taken in order as the Latin alphabet, they give the heading.</dd>
+  <dt>What it says</dt><dd><i>Alphabetum i arcamia</i>, the alphabet in alchemy.</dd>
+  <dt>Still open</dt><dd>The coded word in the recipe is damaged: <i>vini</i>, of wine, or <i>vivi</i>. In the heading the n of <i>in</i> is not written.</dd>
+  <dt>Credit</dt><dd>Found, transcribed and deciphered by Jacob Houtrouw, with Claude Opus 5.6 (<a href="https://github.com/dbourdeau/cyphersolver/issues/3706" rel="noopener">issue #3706</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="heading"><span class="num">01</span> The heading and the word</h2>
+<figure class="creveal" data-src="reveal/kassel1475.json"></figure>
+<h3>F. 243r</h3>
+<blockquote lang="la" translate="no"><p>Alphabetum i[n] arcamia.</p></blockquote>
+<blockquote><p>The alphabet i[n] alchemy.</p></blockquote>
+<p><i>Arcamia</i> is taken as a spelling of <i>archimia</i>, alchemy.</p>
+<h3>F. 233v</h3>
+<p>Here one word of five signs stands in a recipe that is otherwise in clear:</p>
+<blockquote lang="la" translate="no"><p>Cinobrium cum aqua teritur et siccari permittitur, et post hoc cornu impone cum 4 guttis [?vini] gummati; quod si nigrescit, proice.</p></blockquote>
+<blockquote><p>Cinnabar is ground with water and left to dry. After that put it into a horn with four drops of gummed [?wine]; if it turns black, throw it away.</p></blockquote>
+<p>Of the five signs, the third is blotted and the fourth pale. The recipe asks for <i>vini</i>, but <i>vivi</i> would also fit the signs that are left.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The 23 signs stand in two rows below the heading. The heading confirms twelve letters. The others rest on the order of the rows.</p>
+<p>At the foot of f. 243r is a second alphabet that swaps letters in pairs: a and h, b and p, c and q, and so on. The contributor found no text written in it.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>We count 2 of 4 words as sure, <i>alphabetum</i> and <i>arcamia</i>. The word <i>i</i> lacks its n, and the word in the recipe is damaged. The contributor counts three.</li>
+<li>The heading describes what stands under it.</li>
+<li>23 signs are too few for our statistical test.</li>
+<li>We did not compare the signs with the scan, because the library&rsquo;s site shows scripts a bot check. No person has compared them either.</li>
+</ul>
+<p>Both gaps are blocked from outside: one sign was never written, and the damaged word needs a sharper image or the page itself. No earlier reading was found. The contributor paged all 514 images at small size, and ff. 233r to 244v at a size that can be read.</p>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Universit&auml;tsbibliothek Kassel, 8&deg; Ms. chem. 20, ff. 243r and 233v, ORKA images 499 and 480, linked above.</li>
+<li>Jacob Houtrouw, <a href="https://github.com/dbourdeau/cyphersolver/issues/3706" rel="noopener">issue #3706</a>, 24 December 2026, CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcription, key and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kassel1475">targets/kassel1475/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -35,7 +35,7 @@ Jacob Houtrouw: the glossed minute from Lisbon (record 136284, 28 values in this
 
 - In the review the rule was run in a separate script: it gives the stated page and line for every row of the contributor's tables.
 - 17 of the 88 different groups with a value stand on pages of the book that were opened in the review. All agree.
-- All 28 glossed values of the minute 136284 stand on the line given by the first formula (contributor's count). Telegram 169124 asks on 12 March for leave for the secretary general; 57271 says on 17 March that it came too late.
+- All 28 glossed values of the minute 136284 stand on the line given by the first formula (contributor's count). Telegram 169124 asks on 12 March to authorise the urgent departure of the secretary general; 57271 says on 17 March that it came too late.
 - Two copies by separate AI readers agree on all 104 code groups.
 - **The scans were not opened by the maintainers.** The archive's robots.txt closes its viewer to scripts.
 
@@ -46,6 +46,10 @@ Records 169170 and 168440 correct telegram 168974: 27481 for 27471. The reading 
 ## Who read it before
 
 No earlier reading was found by the contributor; no clear copy is known.
+
+## Transcription doubts
+
+- none: the two copies by the contributor's AI readers agree on all 104 groups. The project did not see the images. The sixth figure of 024671 and 012935 is copied as sent.
 
 ## Remaining gaps
 

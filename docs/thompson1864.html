@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jacob Thompson to Jefferson Davis, 13 October 1864</title>
+<meta name="description" content="A Confederate cipher letter from Canada, shown at the trial of the Lincoln conspirators in 1865. Only its end was read in court. The first 191 words are given here; 234 of 279 words sure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">B- H- a- f- c- i- &middot; M- r- G- x- d- I- h- t- j- u- p-<br>your dispatch<br>(a capital without a number stands for nothing)</div>
+  <p class="kicker">Clifton, Canada &rarr; Richmond &middot; letters with a counting number &middot; 13 October 1864 &middot; key recovered from the clear text of its last part, partial</p>
+  <h1>Jacob Thompson to Jefferson Davis, 13 October 1864</h1>
+  <p class="sub">The court that tried Lincoln&rsquo;s killers heard only the end of this secret letter. Its first two thirds say: do not march north.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from adjacent plaintext &middot; partial &middot; 234 of 279 words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Six sheets of cipher, in English, unsigned. A War Department clerk noted at the time that it came from Jacob Thompson, a Confederate agent in Canada, for President Jefferson Davis.</dd>
+  <dt>Where</dt><dd>National Archives, Washington, RG 153, microfilm M599, roll 15, images 327&ndash;333 on Fold3; Exhibit 60 of the trial. The answer of 19 October is Exhibit 61, images 337&ndash;339. Not a catalogue entry.</dd>
+  <dt>The cipher</dt><dd>Each sign is a letter with a small number. The number counts how often the clear letter has been used so far, so the same letter is written in 26 ways in turn.</dd>
+  <dt>How it was deciphered</dt><dd>The clear text of the last 88 words lies in the same file. It gives the whole key, which was then used on the 191 words before.</dd>
+  <dt>What it says</dt><dd>Washington is well enough held. An advance to the North would only bring the enemy volunteers and would do no good in Europe.</dd>
+  <dt>Still open</dt><dd>45 words with a wrong letter or number on the sheets. The sense is complete.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents: transcription, system, key, reading and the search in print (<a href="https://github.com/dbourdeau/cyphersolver/pull/3630" rel="noopener">PR #3630</a>). The War Department&rsquo;s clerks read the whole letter in October 1864.</dd>
+</dl>
+</div>
+
+<h2 id="says"><span class="num">01</span> What the letter says</h2>
+<figure class="creveal" data-src="reveal/thompson1864.json"></figure>
+<p>The writer has had a dispatch from Richmond. His carrier finds it hard to pass the Union lines. Then comes his advice on a march against Washington:</p>
+<blockquote><p>Washington is [c]ertai[n]ly no[w] garrison[e]d sufficiently t[o] defend it until assistance arrive, and [w]e would [b]y no means advise any movement in in [t]hat direct[i]on unless th[e]re be some very great p[ro]spect of success.</p></blockquote>
+<p>An advance to the North, he says, is &ldquo;the very surest and easiest&rdquo; way to make the enemy&rsquo;s army larger. Men who will not volunteer to serve in the South have &ldquo;rushed to arms for the emergency&rdquo; each time a Southern army came, and will do so again. A march without clear success would do no good in Europe.</p>
+<p>Then follows the part that the court heard: he urges the need of quick gains, calls Lincoln&rsquo;s re-election &ldquo;almost certain&rdquo;, and wants to &ldquo;whip his hirelings to prevent it&rdquo;.</p>
+<p>Letters in square brackets are those that the key does not give for the signs as they stand.</p>
+
+<h2 id="court"><span class="num">02</span> What the court heard</h2>
+<p>A messenger who carried letters between Canada and Richmond also worked for the Union. He let the War Department see what he carried. The clerks copied this letter in October 1864 and sent the original on.</p>
+<p>On 20 May 1865 Major Thomas T. Eckert, head of the telegraph office, brought copies of this letter and its answer to the trial. What the court heard begins at &ldquo;We again urge&rdquo;. The clear copy in the file has the same words and no sign that anything stands before them. The trial books of 1865 print the same part. Who chose it, or why, we do not know.</p>
+<p>No print of the first 191 words was found in the books and full-text searches listed in the notes. Some books on the trial papers were not seen page by page, so this means no more than that.</p>
+
+<h2 id="cipher"><span class="num">03</span> How the cipher works</h2>
+<p>Each cipher letter has a fixed shift from 0 to 25. Add the small number, and you have the place of the clear letter in the alphabet. The number is a count: on sheets 1 to 4 the first <i>e</i> has 0, the next 1, and so on to 25 and round again. Of 829 signs whose letter the key gives as read, 817 have the number that is due. Capitals without a number stand for nothing.</p>
+<p>At the trial Eckert said that he thought the dispatches were in the same cipher as the paper from John Wilkes Booth&rsquo;s trunk, perhaps with another key. The sheets do not work in that way.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>The key was learnt from the last part only. It gives 146 of the 191 earlier words exactly. A thousand random keys give 5 at most. This was not a frozen test: both parts had been seen before.</li>
+<li>From the key alone, without the clear text beside it, 206 of all 279 words are exact (73.8%). With the clear text for the last 88 words it is 234 (83.9%).</li>
+<li>Fifty letters come out wrong, in 45 words. For 49 of them the count shows which half of the sign is the slip, the letter or the number.</li>
+<li>Our review ran the scripts again and got the same numbers. It did not compare the signs with the scans. AI readers made the transcription, three for sheets 1 to 4 and two for the rest; no person has checked it.</li>
+<li>That Thompson wrote it rests on the diary of the clerk David Homer Bates, 16 October 1864. The sheets carry no name.</li>
+</ul>
+
+<h2 id="answer"><span class="num">05</span> The answer of 19 October</h2>
+<p>The answer is known from the War Department&rsquo;s clear text, printed in 1865. There is time to &ldquo;colonize&rdquo; voters before November, and General Longstreet is to attack Sheridan. It uses the same alphabet without the numbers, so the key alone gives no text; we count it as decoded, not read. With the clear text beside it the key fits: 356 of 366 letters need a number from 0 to 4.</p>
+
+<h2 id="open"><span class="num">06</span> What is open</h2>
+<ul>
+<li>The 45 words. The slips are on the War Department&rsquo;s copy. The letter as Davis received it, or another copy, would settle them.</li>
+<li>A blotted number in <i>carrier</i> and the first letter of <i>those</i>, written over another.</li>
+<li>The clear text of the first 191 words, if the War Department kept one. It is not among the images around it.</li>
+</ul>
+
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>National Archives (Washington), RG 153, Microfilm Publication M599, roll 15, images 327&ndash;333 and 337&ndash;339 as numbered on Fold3. Not copied here.</li>
+<li>Eckert&rsquo;s testimony: Ben: Perley Poore, <a href="https://archive.org/details/conspiracytrialf02poor" rel="noopener"><i>The Conspiracy Trial</i></a>, vol. 2 (1865), pp. 57&ndash;59; Benn Pitman, <i>The Assassination of President Lincoln</i> (1865), pp. 41&ndash;42.</li>
+<li>David Homer Bates, <a href="https://archive.org/details/lincolnintelegra1907bate" rel="noopener"><i>Lincoln in the Telegraph Office</i></a> (1907), pp. 78&ndash;80, 282&ndash;283, 294&ndash;295.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/thompson1864">targets/thompson1864</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

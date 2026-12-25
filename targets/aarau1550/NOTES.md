@@ -18,7 +18,7 @@ On f. 63v the scribe wrote *böllen Safft* in clear above the cipher words *cfmm
 ## Count and checks
 
 - `python decode.py --check`: 87 words, 3 holes, 8 words with slips of the scribe. The issue counts two holes; we also count *de[c]ol[l]a*, where two letters are supplied.
-- We compared ff. 65r and 66v with the images: the 13 cipher words agree.
+- We compared ff. 65r and 66v with the images: the 12 cipher words agree.
 - Outside support, as reported: Pliny, *Natural History* 30.145, has owl's eggs in wine for three days against drunkenness, as on f. 65r.
 - Statistical test (`docs/_validate.py`, model la-letters): pass. The key scores -2.558 a letter; 200 random keys average -6.815, and the best key fitted to shuffled signs reaches -3.91.
 

@@ -41,6 +41,7 @@ Jacob Houtrouw: the word "prompto" (25196) of the glossed values in this reposit
 - In the review the rule was run in a separate script: it gives the stated page and line for every row of the contributor's tables.
 - 52 of the 178 different groups with a value stand on pages of the book that were opened in the review. All agree.
 - 19 of the 20 words that the clerk in Lisbon wrote on two other telegrams (records 169034 and 169191, copied in issue #3673) stand on the line the rule gives; the twentieth, "patriotico", is one figure off. Nine glossed words of this repository fit too; four glosses taken as verb endings (14700, 14706, 14714, 14731) do not.
+- Telegram 4497 (11737) quotes in Portuguese the letter that presents Major Hayes Sadler. Telegram 4500 of 25 October 1916 gives the same letter in English in an unrelated letter cipher (targets/ferreiragil1916, joaocpst-code, issue #3470). The two agree phrase by phrase (compared for the write-up, 25 December 2026).
 - Two copies by separate AI readers for issue #3698 agree on 233 of 237 groups. The copy in issue #3673, made by other AI readers, has the same groups except one (30823 for 30803) and reads 19853 for the doubtful group of no. 6048.
 - **The scans were not opened by the maintainers.** The archive's robots.txt closes its viewer to scripts.
 
@@ -66,6 +67,12 @@ The last page of places has the number 316. The groups 31758, 31784, 31815, 3182
 ## Who read it before
 
 Issue #3673 (Andrew Sabo, 24 December 2026, 22:48 UTC) gave a first reading in part of the ten telegrams, with words found from the alphabetical order of the code and the context, without the book. Issue #3698 followed at 23:39 UTC; its author states that #3673 was opened after the reading was saved. No printed text of the telegrams was found by either contributor.
+
+## Transcription doubts
+
+- 30803 (11735) - read: 30803, or 30823 in issue #3673; checked: decode (the contributors' AI readers saw the image, the project did not); open.
+- 19?53 (11739) - read: third figure 8 or 9; checked: decode (image not seen by the project); 19953 *Impõe* fits.
+- 31823 (six times) - read: 31823, not in the book; checked: decode (image not seen by the project); Nevala by the context.
 
 ## Remaining gaps
 

@@ -21,6 +21,10 @@ The 13 numbers of this letter were compared with the scan: no difference. The co
 
 None found. The catalogue entry had the same transcription and no reading.
 
+## Transcription doubts
+
+- none: the numbers are clear on the scan and the same in two transcriptions (catalogue 11451 and issue #3725); checked: image, decode.
+
 ## Remaining gaps
 
 - 1831 (a verb of the code list, with the ending "ara" in clear) - blocker: no-key-material; the list was sent to Cerón in December 1891 and is not in the copybook
@@ -33,7 +37,7 @@ None found. The catalogue entry had the same transcription and no reading.
 - [x] known-keys: the list of General García ([garcia1892](../garcia1892/NOTES.md)) has other numbers (his *usted* is 3557)
 - [x] print: none found
 - [x] key-rebuild: the letter table
-- [ ] retry: another telegram between Reyes and Cerón with a clear copy may have 1831
+- [x] retry: 1831 and 55 tried again on the letter table and on the known words of both lists (this one and garcia1892): no value. Another telegram between Reyes and Cerón with a clear copy may have 1831; none has been looked for
 
 ## Provenance and licence
 

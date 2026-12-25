@@ -2,7 +2,7 @@
 
 Status: attempted, open. Identified on 24 Dec 2026: the margin is the text of the letter beside it, in shorthand. Decoded, not read: 75 of 238 groups are firm.
 Key state: partial. 14 signs firm, 6 doubtful, about 10 with no value.
-Write-up docs/throck1559margin.html (written before the identification; needs a rewrite).
+Write-up docs/throck1559margin.html (rewritten 25 Dec 2026 after the identification).
 
 ## What the margin is (issue #3646)
 

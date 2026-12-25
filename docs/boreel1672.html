@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Johan Boreel from London after Solebay, May and June 1672</title>
+<meta name="description" content="The Dutch ambassador, still in London while England is at war with his country, reports in number cipher on the battle and on English doubts about France. Partial: 415 of 473 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">18 21 13 14 &middot; 22 21 26 14 14 12 12 14 25 27 14 31 27<br>i n d e &middot; o n s e e c c e r t e y t<br>in the uncertainty</div>
+  <p class="kicker">London &rarr; The Hague &middot; letters in order from 10, with code numbers &middot; 1672 &middot; key recovered from the ciphertext alone, partial</p>
+  <h1>Johan Boreel from London, 1672</h1>
+  <p class="sub">England is at war with the Dutch, and their ambassador is still in London. He listens, stalls his departure, and writes home in numbers.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; partial &middot; 415 of 473 cipher words</span></p>
+<dl>
+  <dt>The letters</dt><dd>Four letters of Johan Boreel, Dutch ambassador in London, for the States General, 3, 10 and 14 June 1672, partly in cipher. With them one passage of Johan Meerman to Johan de Witt, 5 April 1672, in the same cipher. Dutch.</dd>
+  <dt>Where</dt><dd>Nationaal Archief, The Hague, 1.01.02 inv. 11670 (register of secret letters), views 0154&ndash;0163; Meerman: 3.01.17 inv. 1769, scan 5. Not a catalogue entry.</dd>
+  <dt>The cipher</dt><dd>The alphabet in order, from 10 = a to 32 = z. One passage starts from 78 instead. Three-figure numbers stand for names and common words.</dd>
+  <dt>How it was deciphered</dt><dd>The alphabets were worked out from the cipher itself. Decipherments written at the time on other letters of Boreel confirm them, and gave the code words.</dd>
+  <dt>What it says</dt><dd>Sick sailors, deserters, a court that hides its losses at sea, and French ships that did not fight well.</dd>
+  <dt>Still open</dt><dd>Nine code numbers, and 41 words with a slip or a figure lost in the fold of the book.</dd>
+  <dt>Credit</dt><dd>Brice Dudout, with AI agents: the letters found, both alphabets and the first transcriptions (<a href="https://github.com/dbourdeau/cyphersolver/pull/3340" rel="noopener">PR #3340</a>). Andrew Beling, with AI agents: the code words, the reading, the translation and Meerman&rsquo;s letter (<a href="https://github.com/dbourdeau/cyphersolver/pull/3632" rel="noopener">PR #3632</a>).</dd>
+</dl>
+</div>
+
+<h2 id="letters"><span class="num">01</span> What the letters say</h2>
+<figure data-credit="Nationaal Archief, The Hague, States General, 1.01.02 inv. 11670, scan 0161, right page (CC0)"><img src="boreel1672_0161r.jpg" alt="The head of a register page, Ambr. Boreel, Mijn Heer, a few lines of clear writing and then lines of two-figure numbers" loading="lazy"><figcaption>The first letter of 14 June 1672 in the register. The clear words run into the cipher after the mark (6).</figcaption></figure>
+<figure class="creveal" data-src="reveal/boreel1672.json"></figure>
+<ul>
+<li><b>Meerman, 5 April.</b> The seizure of Dutch ships has been undone, &ldquo;not out of a reason of justice&rdquo;, but because only one small ship was found on the river.</li>
+<li><b>3 June.</b> Of 400 men brought to Harwich for the English fleet, more than half have run away. The Spanish ambassador says that England grows jealous of the French designs on Li&egrave;ge, Cologne and Maastricht. Colbert, the French ambassador, presses every hour for Boreel to leave; Boreel finds reasons to stay.</li>
+<li><b>10 June,</b> three days after the battle of Solebay. The court gives no news, only &ldquo;very great reserve, without the least gladness&rdquo;. Boreel guesses that the English were hit harder than they admit.</li>
+<li><b>14 June, first letter.</b> Even men from the fleet say that the French did not fight well, yet England is satisfied. There must be &ldquo;a close bond and a great design&rdquo;. He warns that Schenkenschans and Nijmegen need care.</li>
+<li><b>14 June, second letter.</b> Could the King return to the old alliance? He praises the French and does not move.</li>
+</ul>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>There is no k and no v: <i>ick</i> is written <i>icc</i>. Of 20 code numbers here, 11 have a value, among them 227 England, 258 France and 480 fleet. All come from decipherments written at the time over the numbers in other letters, and none was guessed. The alphabet from 10 is the same as one of those of <a href="paets1673-feb.html">Adriaan Paets in Madrid</a>, but the code numbers are another list.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>Dudout fixed a test of the alphabet before looking at the result, and the test failed: the margin was 0.22 and 0.30 had been asked for. It stays on record.</li>
+<li>After that came the outside proof. On Boreel&rsquo;s letter to De Witt of 1 January 1672 the words <i>ten huyse</i> stand over 27 14 21 17 28 31 26 14. This project opened two of these pages and confirms both alphabets.</li>
+<li>A later statistical test passes: &minus;3.26 per letter as Dutch, against &minus;5.32 for the best of 200 random keys and &minus;3.97 for keys fitted to shuffled text.</li>
+<li>Two transcriptions, made separately with AI, agree in 2,564 of 2,575 numbers. While writing this page an AI agent compared the 20 cipher lines of scan 0161 with the image and found no difference. No person has checked them.</li>
+<li>Without the code words, 377 of the 473 words come from the alphabets alone. Meerman&rsquo;s 21 words are complete; Boreel&rsquo;s letters stand at 394 of 452.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li>Nine code numbers in 17 places. The best hope is Boreel&rsquo;s secret letters of January to May 1672 (1.01.02 inv. 12589.148), which have copies without cipher. They are not online.</li>
+<li>21 words with a slip of the copyist and 20 with a figure cut by the fold or not clear. The register itself would settle some of them.</li>
+<li>Two printed collections of De Witt&rsquo;s letters and of papers on the sea wars were not seen.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Nationaal Archief, The Hague, States General, 1.01.02 inv. 11670, <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%4011670/file/NL-HaNA_1.01.02_11670_0161" rel="noopener">scan 0161</a> and neighbours.</li>
+<li>The same, Johan de Witt, 3.01.17 inv. 1769 (Meerman) and inv. 1723&ndash;1725 and 1770 (letters with decipherments of the time).</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/boreel1672">targets/boreel1672</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

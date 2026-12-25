@@ -26,9 +26,11 @@ A pencil note on the back supplied the first values. The grid gives all 51 numbe
 
 ## Transcription doubts
 
-- March first numeral of the date is overwritten. The reply supports March 3. Both occurrences of 16 in the first run are visible. The first DA remains literal in the replay.
-- March 69 = ch: from the grid (25 December 2026); before, from the name Bauch only.
-- June 33 = rr, 37 = z and 99 = ch: from the grid. 87 in ACOMQAÑE and the second h of DICHHO stay as written.
+- March, first numeral of the date (overwritten) - read: 3; checked: image, decode (the date is in clear). The reply supports March 3.
+- March, 16 twice in the first run - read: 16 = a, so DA for *de*; checked: image (both are visible), decode. DA remains literal in the replay and *de* is a hole.
+- March 69 - read: ch; checked: image, decode. The value is from the grid (25 December 2026); before, from the name Bauch only.
+- June 33, 37 and 99 - read: rr, z and ch; checked: image, decode. The values are from the grid.
+- June 87 in ACOMQAÑE and the second h of DICHHO - read: as written; checked: image, decode. Both words are holes.
 
 ## Replay
 
@@ -52,5 +54,5 @@ Seth McIntyre, with Claude Fable 5.2, proposed that both telegrams use one fixed
 - [x] clear-pages: the pencil reading on the June reverse is used. The reply to the March telegram, cited under Transcription doubts, was not searched for more plaintext; the one open word of March is a slip.
 - [x] known-keys: CMXV.16.1557.1, image 2, is a printed form of the same kind (3 rows of 10) with other figures, by Seth McIntyre (rows 3,1,7 / 8,9,2 / 6,4,5; columns 4 9 3 7 8 0 2 6 1 5). The grid needs no other key.
 - [x] key-rebuild (20 Dec 2026): McIntyre's full grid (`grid_mcintyre.tsv`), checked against the old key and the transcriptions; adopted 25 December 2026.
-- [ ] print: not searched.
+- [x] print: one web search on 25 December 2026 (Villa, González Garza, Bauch, Ávila, Chao, Terrazas, 1914): no printed reading of these telegrams, only the project's own issues. Editions of Villa's correspondence were not opened.
 - [x] retry: all three telegrams decoded again with the full grid, 25 December 2026.

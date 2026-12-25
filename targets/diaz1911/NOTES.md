@@ -128,7 +128,7 @@ In the others:
 - [x] known-keys - same family as trevino1879 and mierteran1879; no key in the repository is the same
 - [x] print - no printed copy found in the works named under Prior work
 - [x] key-rebuild - the table is regular and complete
-- [n/a] retry - five words are open and the figures are on the forms
+- [n/a] retry - twelve words are open; the figures are on the forms, except one group under the punch hole
 
 ## Prior work
 Not found on 23 Dec 2026 in this repository as cloned that day (every targets/*/profile.json and catalogue.json searched for the shelfmark) or in its issues and pull requests through #3261 (copy of 22 Dec), in the online catalogue records of CEHM-Carso, or by keyword in the OCR text of a short list of printed works (the Libro Rojo on Columbus, Barragán's Historia del Ejército y de la Revolución Constitucionalista, Matute, Ulloa). Not checked: DECODE and Cryptiana live, HCPortal, Isidro Fabela's Documentos históricos de la Revolución Mexicana, R. Narváez's articles and book on Mexican keys. Searched on 24 Dec 2026 for t2 to t9: the shelfmarks in every targets/*/profile.json of this repository and its open pull requests; nothing besides this folder. Michael C. Meyer, El rebelde del norte (UNAM, 1984), p. 38, cites by folio, without the text, telegrams of 1 to 3 February 1911 in the same volume (XI/481.5/62, part 1), one of them from Díaz to the commander of the 2nd Zone (f. 107); t8 and t9 are stamped 133 and 225-229, so it is another sheet, not looked for. No claim of a first reading.

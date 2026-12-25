@@ -39,9 +39,9 @@ The issue counts 186 of 230 words (80.9%); it divides the words differently. No.
 
 - 71299 (929, line 6, last group) - read: 71299; checked: image, decode, transcription; typed 71229 with a 9 above the fourth figure
 - 29442 (941, frame 0871, line 3, group 2) - read: 29442; checked: image, decode, transcription; a 1 is typed over the foot of the third figure, so the typist may have meant 29142
-- first figure of ?7512 (941, frame 0871, line 1, group 3) - read: ?; checked: image, transcription; overtyped, probably 2. A hole
-- 27942 (941, frame 0871, line 10, group 8) - read: 27942; checked: image, transcription; the third figure is struck out and 9 typed above
-- 31532 (945, last group) - read: 31532; checked: image, transcription; stands after the closing dividers and gives no letters; not counted as a word
+- first figure of ?7512 (941, frame 0871, line 1, group 3) - read: ?; checked: image, transcription, decode (gives no letter); overtyped, probably 2. A hole
+- 27942 (941, frame 0871, line 10, group 8) - read: 27942; checked: image, transcription, decode (94 has no value; the word is a hole); the third figure is struck out and 9 typed above
+- 31532 (945, last group) - read: 31532; checked: image, transcription, decode; stands after the closing dividers and gives no letters; not counted as a word
 
 ## Remaining gaps
 

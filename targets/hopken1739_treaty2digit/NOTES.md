@@ -1,6 +1,6 @@
 # hopken1739_treaty2digit: a two-digit Latin cipher for the secret Swedish-Ottoman treaty of December 1739 (Riksarkivet R0003582, images 286-293; catalogue 1771, issues #2534 and #3655)
 
-Status: in progress (25 Dec 2026: the page is owed). The whole treaty is read with the key of Vincent Johansson: 934 of 942 words, the other eight carry a slip of the writer (issue #3655). Two Swedish despatches of R0003590 are read in part with the same key, 9/20 November 1739 (408 of 469 cipher words, 0.870) and 20/31 December 1739 (584 of 629, 0.928). Every remaining gap is blocked from outside.
+Status: read in part (25 Dec 2026). The whole treaty is read with the key of Vincent Johansson: 934 of 942 words, the other eight carry a slip of the writer (issue #3655). Two Swedish despatches of R0003590 are read in part with the same key, 9/20 November 1739 (408 of 469 cipher words, 0.870) and 20/31 December 1739 (584 of 629, 0.928). Every remaining gap is blocked from outside.
 
 Catalogue 1771 is multi-system: the Höpken-Carlson correspondence of 1739-41 uses several systems in one volume (`../hopken1739/`, `../hopken1740/`, `../hopken1740_code3/`, `../hopken1739_3digit/`, `../hopken1740_3digit/`). This is a further one key, one target.
 
