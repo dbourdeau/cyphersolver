@@ -1,4 +1,4 @@
-"""Key replay for the 25 December 2026 supplement to targets/beuningen1653 (12 letters from 3.01.17 inv. 2 and inv. 2012).
+"""Key replay for the 25 December 2026 supplement to targets/beuningen1653 (13 letters from 3.01.17 inv. 2, inv. 2012, and inv. 1531).
 Existing contributor files in the parent folder (decode.py, key.tsv, transcription.txt) remain untouched.
 Run: python replay.py [--write]"""
 import csv

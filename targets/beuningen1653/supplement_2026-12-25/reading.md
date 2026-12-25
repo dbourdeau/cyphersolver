@@ -1,6 +1,6 @@
 # Reading (Dutch): 1653–1654 Supplement to targets/beuningen1653
 #
-# Twelve bare-on-manuscript letters from Nationaal Archief 3.01.17 inv. 2 (1653 De Witt minutes) and inv. 2012 (20 March 1654 Van Beuningen). Bare cipher words are in bold; unread fold/blot/open-code/slip holes are marked [...]. The ⟦...⟧ line below each letter lists the exact mechanical replay words.
+# Thirteen bare-on-manuscript letters from Nationaal Archief 3.01.17 inv. 2 (1653 De Witt minutes), inv. 2012 (20 March 1654 Van Beuningen), and inv. 1531 / 1.01.02 inv. 8464 (25 January 1653 Nanningh Keyser). Bare cipher words are in bold; unread fold/blot/open-code/slip holes are marked [...]. The ⟦...⟧ line below each letter lists the exact mechanical replay words.
 
 ## 1653-03-17b: De Witt to Van Beuningen, 17 March 1653, letter 2 (inv. 2:0081R; Scheurleer V p. 93)
 
@@ -73,3 +73,9 @@ Over de **[...]** van het tractaet van **[...]** sijn alsnogh geen naedere besoi
 T'geene inde voorleden weecke de Heere **beuerningk** mij int' particulier van consideratie heeft **[...]** is, dat alle saecken sigh in **Engelandt** daer heenen schijnen te schicken, dat **Generael Cromwel off de [...] off een [...] [...]** wort bereijdt; ende dat het **[...] [...]** alleenl. sijn sal tot aucthorisatie en bevestiginge van dien; item dat het wel seecker is dat **de Coninck van Spagnien** heeft doen presenteren aen **het Parlement van Engelandt** om met **de Staten Generael** te **brecken**.
 
 ⟦beuerningk geaduisee[...][...] Engelandt Generael Cromwel off de croo[...] off een eev[...]ge dictat[...]re nieuw[...] represent[...]tijff de Coninck van Spagnien het Parlement [van Engelandt] de Staten Generael brecken⟧
+
+## 1653-01-25: Nanningh Keyser (Copenhagen) to States of Holland / De Witt, 25 January 1653 N.S. (inv. 1531:0019R; 1.01.02 inv. 8464:0200R)
+
+...van haer Ho. Mo. staet ende onderdanen, te brengen tot extremiteijt; daer toe hij moet vervallen, soo men hem de hennep peck teer ende masten, van allen canten onthout; t'gunt, onder beneficie van gesloten naedere alliantie met dese Croone, ende van de resolute executie, gemackelijck is te doen; doch *voor* **de elue** oock tusschen het *'t rift* ende *Maelstrant* ende *in Sweden* moet gedaen worden.
+
+⟦de elue⟧

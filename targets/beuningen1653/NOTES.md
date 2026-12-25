@@ -138,16 +138,16 @@ table (8 = a would fit beside 6 and 7). *alliantie* of 9 January is an independe
 It has the same value for every one of the 51 letter numbers of `key.tsv`, the proposed ones included, and gives 1-8 = a and 60 = w (targets/beverningk1653). We have not
 seen Fruin's page. If it is confirmed, the values marked "proposed" here have a source and the counts of all the letters can be raised.
 
-## Supplement of 25 December 2026: 12 letters from `3.01.17 inv. 2` (1653) and `inv. 2012` (20 March 1654)
+## Supplement of 25 December 2026: 13 letters from `3.01.17 inv. 2` (1653), `inv. 2012` (20 March 1654), and `inv. 1531` (Nanningh Keyser, 25 January 1653)
 
 Contributed by Craig Vander Galien with AI agents (**AI-reviewed only**; no human check of these scans or readings yet; internal multi-round reviews by Claude Opus 5.6 and Gemini 4 Carbon). All existing files in this folder by Chen-Yu Chu, Andrew Beling, Brice Dudout, and warrofua remain untouched; new files live in [supplement_2026-12-25/](supplement_2026-12-25/README.md).
 
 - **Proposed values anchored by direct manuscript glosses (`supplement_2026-12-25/key_1653_1654.tsv`):** Contemporary interlinear glosses in `inv. 2010–2012`, Boreel `inv. 1832:0027R–0030L`, Keyser `inv. 1530:0011R–0019R`, and De Witt `inv. 2:0077R` directly confirm `4=a, 5=a, 8=a, 20=f, 21=f, 32=k, 46=q, 55=u, 57=v, 58=u, 60=w` (closing the "proposed" gaps on `2dec1653`, `10may1653`, and `16jan1654` without altering those editions) and add direct glosses `285 = Ambassadeur` (4×), `289 = Resident / minister` (5×), and `190 = de Coninck van Spagnien` (1× single direct gloss on `1530:0019R`).
-- **Twelve new letters (`128` of `154` bare cipher words read strictly in Tier 1, `83.1%`; `114` strictly new vs print; `843` tokens):**
-  - **Three complete (`100%`):** `1653-03-17b` (`7/7`, Doolman's peace-treaty note), `1653-08-19` (`3/3`, *defecten: gelt en canon*), `1653-11-18` (`8/8`, 3 strictly new excl. *Secr. Resol.* I p. 117 / FJ I p. 110 n. 2, exposing silent print substitutions *aengedaen* and *consideratien*).
+- **Thirteen new letters (`130` of `156` bare cipher words read strictly in Tier 1, `83.3%`; `116` strictly new vs print; `849` tokens):**
+  - **Four complete (`100%`):** `1653-01-25` (Nanningh Keyser from Copenhagen, `2/2`, *de elue*, corroborated digit-for-digit in bare cipher on `1.01.02 inv. 8464:0200R`), `1653-03-17b` (`7/7`, Doolman's peace-treaty note), `1653-08-19` (`3/3`, *defecten: gelt en canon*), `1653-11-18` (`8/8`, 3 strictly new excl. *Secr. Resol.* I p. 117 / FJ I p. 110 n. 2, exposing silent print substitutions *aengedaen* and *consideratien*).
   - **Nine partial (all holes externally blocked):** `1654-03-20` (`12/13`, `133` open; Whitelocke / Polish alliance warning), `1653-04-14` (`24/28`), `1653-04-07` (`27/32`, incl. Round 3 fix `w29 = naeste` and `w25 = rhitmr` held unread as uncancelled scribal slip), `1653-03-17a` (`10/12`), `1653-03-31` (`5/6`), `1653-02-16` (`4/5`), `1653-09-02` (`13/17`, silently omitted full page `2:0395R` with open 300-series codes `321–334`), `1653-03-24` (`4/6`), and `1653-07-22` (`11/17`, Cromwell offered crown or perpetual dictatorship and Spain offering Parliament to break with the States General).
-- **Clear-copy audit:** No clear copy found in digitized `1.01.02 inv. 8478, 8474, 8472, 8483, 8484, 8487, 11890` (exact 20 Mar 1654 SG dispatch `8478:0339R–0341R` omits the Polish/Whitelocke passage; `11890:0126L` mentions only the public *nieuwe Representatif*); `3.01.04.01 inv. 1377, 2999`, `1.10.110 inv. 64–65`, and `1.01.02 inv. 12589.71, 12586.41, 7174–7175, 11121` not checkable online.
-- **Checks:** Mechanical replay (`docs/_replay.py beuningen1653 --check`) reproduces all 12 supplement letters with 0 unmarked differences; statistical validation (`docs/_validate.py beuningen1653 --write`) runs on `validation.tsv`.
+- **Clear-copy audit:** No clear copy found in digitized `1.01.02 inv. 8464, 8478, 8474, 8472, 8483, 8484, 8487, 11890` (`8464:0200R` keeps Keyser's *de elue* in bare cipher; exact 20 Mar 1654 SG dispatch `8478:0339R–0341R` omits the Polish/Whitelocke passage; `11890:0126L` mentions only the public *nieuwe Representatif*); `3.01.04.01 inv. 1377, 2999`, `1.10.110 inv. 64–65`, and `1.01.02 inv. 12589.71, 12586.41, 12586.38, 7174–7175, 7249, 11121` not checkable online.
+- **Checks:** Mechanical replay (`docs/_replay.py beuningen1653 --check`) reproduces all 13 supplement letters with 0 unmarked differences; statistical validation (`docs/_validate.py beuningen1653 --write`) runs on `validation.tsv`.
 
 ## Prior art
 
@@ -191,6 +191,7 @@ Source of the checks: the contributor only (issue #1206); no image was seen in t
 - `18` (`1653-02-16` w02, `2:0054R`) - read: unread hole `[...]` (`aenbiediege`); checked: image, decode, transcription; 3600 px crop and internal blind check confirmed literal `18` (`e`) for `38` (`n`), held unread as scribal slip.
 - `285` (`1654-03-20` w05, `2012:0025L`) - read: `285` (`Ambassadeur`); checked: image, decode, transcription; confirmed `285:` (`sure`) by internal blind reader (`VC07`) and independently glossed across Van Beuningen (`2010:0011R`) and Boreel (`1832:0030L`).
 - `190` (`1653-07-22` w14, `2:0284L`) - read: `190` (`de Coninck van Spagnien`); checked: image, decode, transcription; single direct contemporary gloss on Keyser `1530:0019R` (flagged openly as single-gloss nomenclator).
+- `17,33,[crossed-out],56,16` (`1653-01-25` w02, Nanningh Keyser, `1531:0019R` L6–7) - read: `17, 33, 56, 16` (`elue`); checked: image, decode, transcription; `1531:0019R` has a struck-out smudge at the end of line 6 between `33,` and `56,16;`, and the parallel States General witness `1.01.02 inv. 8464:0200R` L17 writes `13,19; 17,33,56,16;` cleanly with zero smudge, confirmed by internal blind check (Gemini 4 Carbon).
 
 ## Files
 

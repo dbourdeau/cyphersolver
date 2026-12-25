@@ -49,3 +49,7 @@ Concerning the **`[...]`** of the Treaty of **`[...]`**, no further deliberation
 ## 1653-07-22: De Witt to Van Beuningen, 22 July 1653 (inv. 2:0282R, 0284L; Scheurleer V p. 174)
 
 What the Heer **Beverningk** privately **`[...]`** to me of importance last week is that all affairs in **England** seem to be shaping themselves toward preparing for **General Cromwell either the `[...]` or a `[...]` `[...]`**, and that the **`[...]` `[...]`** will serve only to authorise and confirm it; likewise that it is quite certain that **the King of Spain** has had an offer presented to **Parliament** to **break** [go to war] with **the States General**.
+
+## 1653-01-25: Nanningh Keyser (Copenhagen) to States of Holland / De Witt, 25 January 1653 N.S. (inv. 1531:0019R; 1.01.02 inv. 8464:0200R)
+
+...to bring [England] to extremity, to which he must fall if one withholds hemp, pitch, tar, and masts from him on all sides; which, with the benefit of a closer alliance concluded with this Crown and resolute execution, is easy to do; yet [this] must be done *before* **the Elbe** [*de Elve*], and also between *the Riff* [Jutland's Riff / Skagen] and *Marstrand* and *in Sweden*.
