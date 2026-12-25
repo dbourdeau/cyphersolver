@@ -1,10 +1,13 @@
 # brock1814b — L. F. Brock's reports from Hindsgavl, 9 and 10 January 1814, four-digit code (catalogue 11406)
 
-Status: decoded, not read (no reading_review; no person has read it). All six pages are transcribed and decoded: 1023 cipher
-words, **sure 914 (89.3%)**, probable 106 (10.4%), unresolved 3 (0.3%). A word is sure only if its groups spell exactly its
-letters (count_words.py checks this); it says nothing about the sense. The key is a codebook of the time kept in the same
-archive; it was found, not rebuilt. The one pre-registered held-out measurement passed (0.867, best of 200 controls 0.551);
-it was run on the first-pass transcription and the first reading of the key, both kept in frozen/, and was not repeated.
+Status: read in part, open avenues (catalogue 11406; proposed 26 Dec 2026). All six pages are transcribed and decoded:
+1023 cipher words, **sure 914 (89.3%)**, probable 106 (10.4%), unresolved 3 (0.3%). A word is sure only if its groups
+spell exactly its letters (count_words.py checks this); it says nothing about the sense. The key is a codebook of the
+time kept in the same archive; it was found, not rebuilt. The one pre-registered held-out measurement passed (0.867,
+best of 200 controls 0.551). **Part of the text was already in print**: the letter of Prince Frederik of Hesse that
+Brock copies (pp. 26-27) was printed in part by C. Th. Sørensen in 1871 (below). No `reading_review` yet: the README
+read-in-part tier needs one from someone other than the author, so until a reviewer records it the folder is, on that
+rule, still *decoded, not read*, and the reading check in CI fails.
 
 ## Document
 Riksarkivet (Oslo), RA-EA-5938 Christian Frederik, F/Fc/L0219/0009, PDF pp. 22-27 (Arkivportalen asset
@@ -24,8 +27,29 @@ key.tsv, each with its reason (many differ only by an ending or by a doubt lifte
 context. Without it 837 of the 914 sure words would still be exact.
 
 ## Prior art
-No target, PR, issue or lead for these pages or for the codebook (22 Dec 2026). Not checked: the Norwegian 1814 source
-editions.
+No target, PR, issue or lead for these pages or for the codebook (22 Dec 2026).
+
+### Print search, 26 Dec 2026
+**Brock's reports were not found in print. Part of what they copy and report was.**
+- C. Th. Sørensen, *Kampen om Norge i Aarene 1813 og 1814* (Kjøbenhavn 1871), vol. II, p. 74, prints from the Danish war
+  archives the end of Prince Frederik of Hesse's letter to the King, Rendsborg, **28 December 1813** (footnote, p. 73),
+  from "Hvis Troppemarcherne" to "som jeg bør": the stretch that Brock copies on pp. 26-27. Saved as
+  texts/sorensen1871_II_p74.txt (public domain, OCR uncorrected).
+- The same volume, pp. 66-67, tells from the archives Captain Romeling's talk with Carl Johan in Kiel, with the points
+  that Brock reports on pp. 22-23 (Bombelles "inden 2 à 3 Dage", Jutland and Funen, the King's risk of being dethroned,
+  a Mecklenburg prince as heir to Norway or Denmark), in Sørensen's words, not Brock's.
+So the reading of those passages is not the first account of their content.
+Comparison (compare_sorensen.py, run after the reading; nothing was changed to fit): in the stretch printed by Sørensen,
+139 of 200 words counted sure and 16 of 25 counted probable stand identically in the print; the rest differ in spelling,
+word division, inflection or wording between Brock's copy and the print, listed by the script.
+Also searched, nothing found for the reports: the full-text index of the Norwegian National Library (nb.no catalogue API)
+with phrases of the reading; J. Aall, *Erindringer* (1844, 1859); L. F. Brock, *Anmærkninger* to Aall (1882, whole);
+Yngvar Nielsen (1895, 1904); Faye (1863); Platou (1871); C. J. Anker, *Uddrag* (1895); Flood (1892).
+Word hits only, text not read: Christian Frederik's diaries (1943, 1954), Linvald (1962), Mykland (1967), Varenius (1938),
+*Historisk tidsskrift* (1901).
+Not searched: British and Swedish printed collections, the Christian Frederik-Carsten Anker correspondence, printed
+collections of Prince Frederik of Hesse's letters; digitalarkivet.no and danmarkshistorien.lex.dk (their robots rules bar
+this kind of agent); tekster.kb.dk (connection reset).
 
 ## Protocol and measurement (frozen/)
 - 09:38 key frozen, then the protocol hashed (frozen/PREREG.md, French). 09:43 pp. 24, 25 and 27 (658 groups, never opened
@@ -76,20 +100,36 @@ by count_words.py).
 - p. 23: 4075 (Befalt) is a clear correction where the sense wants 4073 (Be). p. 27: 4428 (Rige) twice where 4429 (Roe) is
   wanted, and 4141 where 4142 is wanted. The figures are left as written.
 
+## Transcription doubts
+- 4?38 retraced group (pp. 24, 25, 27) - read: 4238, 4438, 4138; checked: image, decode; three different groups (second reading of 22 Dec, transcriptions/changes.tsv).
+- retraced figures p. 25 line 3 and p. 27 line 5 - read: 4 and 1; checked: image, decode; a person compared them with sample figures (above); the second word is counted probable.
+- 4086, 4068, 4438 - read: Bor, B, Sin; checked: image, decode; clear on the glyphs; "Brev" on p. 22 stays probable.
+- 4034, 4538, 4300 codebook entries - read: Alliered, Fransk, Keiser; checked: image, decode; settled on the glyphs in the second reading of the codebook.
+- 4033, 4526, 4143, 4580 codebook glyphs - read: Alt, Øn, Ec, Brød; checked: image, decode; still doubtful, every word using them is counted probable.
+- groups marked "?" in transcriptions/*.txt - read: as written there; checked: image, decode; still doubtful, every word using them is counted probable.
+- 4075, 4428, 4141 - read: as the figures stand; checked: image, decode; the sense wants 4073, 4429, 4142; left as written.
+
 ## Remaining gaps
 - 106 probable and 3 unresolved words - blocker: workable; mostly stems without their ending, see texts/reading_da.md
 - independent second transcription - blocker: workable; the second reading was by a model that knew the decode
 - reading_review - blocker: workable; no person has read it
 
+## Open avenues
+- Collate pp. 26-27 with Sørensen's print word by word (compare_sorensen.py lists the differences) and check each on the image.
+- Find the original of Prince Frederik's letter of 28 December 1813 (Danish war archives): it would control the first part
+  of Brock's copy, which Sørensen does not print.
+- A second transcription of the six pages by someone who has not seen the decode.
+
 ## Escalation
 - [x] siblings: 11407, same file, is another system (three-digit key)
 - [x] clear-pages: no clear copy of these reports found in the file
 - [x] known-keys: codebook in RA-EA-5938 F/Fc/L0221/0003
-- [ ] print: Norwegian 1814 source editions not searched
+- [x] print: Norwegian and Danish editions searched 26 Dec 2026; Sørensen 1871 prints part of the copied letter (see Prior art)
 - [x] key-rebuild: n/a - the key of the time exists
 - [ ] retry: second reading done, not blind
 
 ## Credits
-Daniel Bourdeau (lead, hunt of 21 Dec 2026); Arkivverket / Riksarkivet (documents and codebook); Brice Dudout with Claude
-Opus 5.5 (codebook found and transcribed, first transcription, protocol, measurement) and Claude Opus 5.6 (pages 23 and 26,
-second reading of the pages and the codebook, reading of the six pages).
+Daniel Bourdeau (lead, hunt of 21 Dec 2026); Arkivverket / Riksarkivet (documents and codebook); C. Th. Sørensen (printed
+text of the copied letter, 1871); Brice Dudout with Claude Opus 5.5 (codebook found and transcribed, first transcription,
+protocol, measurement) and Claude Opus 5.6 (pages 23 and 26, second reading of the pages and the codebook, reading of the
+six pages); Claude Sonnet 5.6 (print search, comparison with the print, 26 Dec 2026).
