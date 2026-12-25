@@ -7,7 +7,7 @@ python verification/mesure.py verification/table_mesuree.tsv verification/n09_N0
 import collections, csv, math, pathlib, re
 H = pathlib.Path(__file__).resolve().parent
 K = {r['number']: (r['value'], r['grade']) for r in csv.DictReader(open(H / 'key.tsv', encoding='utf-8'), delimiter='\t', quoting=3)}
-out = ['# key.tsv applied group by group, nothing corrected. {x} = proposed value (grade D); <n> = no value; . = empty;',
+out = ['# key.tsv applied group by group, nothing corrected. {x} = proposed value (grade D); {x*} = value fixed by the treaty (grade T); <n> = no value; . = empty;',
        '# a|b = two attested forms; - after a value = the long dash (an ending)']
 for p in ('N38', 'N05'):
     out.append(f'== {p}')
@@ -20,14 +20,14 @@ for p in ('N38', 'N05'):
             if v is None or '(' in g: o.append(f'<{g}>')
             elif v == '(empty)': o.append('.')
             elif v.startswith('('): o.append('[cancels]')
-            else: o.append('{' + v + '}' if grade == 'D' else v)
+            else: o.append('{' + v + '}' if grade == 'D' else '{' + v + '*}' if grade == 'T' else v)
         out.append(label + ': ' + ' '.join(o))
 (H / 'decryption.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')
 tot = collections.Counter()
 pct = lambda a, b: f'{math.floor(1000 * a / b) / 10:.1f}%'   # cut, never rounded up
 for p in ('N38', 'N05'):
     c = collections.Counter(r['state'] for r in csv.DictReader(open(H / f'words_{p}.tsv', encoding='utf-8'), delimiter='\t', quoting=3))
-    n = c['sure'] + c['probable'] + c['open']; tot += c
-    print(f"{p}: {n} words, sure {c['sure']} ({pct(c['sure'], n)}), probable {c['probable']}, open {c['open']}; {c['empty']} groups set aside as empty")
-n = tot['sure'] + tot['probable'] + tot['open']
-print(f"both: {n} words, sure {tot['sure']} ({pct(tot['sure'], n)}), probable {tot['probable']}, open {tot['open']}")
+    n = c['sure'] + c['treaty'] + c['probable'] + c['open']; tot += c
+    print(f"{p}: {n} words, sure {c['sure']} ({pct(c['sure'], n)}), treaty {c['treaty']}, probable {c['probable']}, open {c['open']}; {c['empty']} groups set aside as empty")
+n = tot['sure'] + tot['treaty'] + tot['probable'] + tot['open']
+print(f"both: {n} words, sure {tot['sure']} ({pct(tot['sure'], n)}), treaty {tot['treaty']}, probable {tot['probable']}, open {tot['open']}")

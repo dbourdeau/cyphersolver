@@ -17,7 +17,7 @@
     "location": [
      "none"
     ],
-    "source": "None found; the translation on scans 216-218 is of No 39."
+    "source": "No decipherment found; the translation on scans 216-218 is of No 39. The treaty it sums up is in treaty/treaty_text.txt."
    },
    "length": {
     "tokens": 1421,
@@ -190,6 +190,28 @@
    "kind": "literature search",
    "what": "Two web searches for the text of the treaty of commerce between Italy and Bavaria: not found; a Munich archive file on its negotiation is listed.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "French copy of the treaty of 2 January 1808 found in Bayerisches Hauptstaatsarchiv, Gesandtschaft Paris 6418, scans 19-26, online.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "what": "Probable words of No 38 looked up in the treaty: 72.5% found; words of equal length from the siblings 48.3% at most in 2,000 draws.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Word by word against the article summed up: 179 words attested, five proposals corrected, among them \"autorisés\" to \"abolis\". A neighbouring text, so counted apart.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -197,8 +219,8 @@
   "key": "partial",
   "key_file": "key.tsv",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Code rebuilt by lining up letters of the same legation in the same code with the ministry's decipherments (same volume). Under the 80% bar, so the text is given as decoded, not read.",
-  "key_evidence": "Held-out letter No 9: 0.898 of the letters agree, best of 2,000 shuffled tables 0.248 (verification/). Grade D values are not covered by that test.",
+  "method_basis": "Code rebuilt by lining up letters of the same legation in the same code with the ministry's decipherments (same volume). Under the 80% bar, so the text is given as decoded, not read. Words of No 38 attested by the treaty it sums up are not counted.",
+  "key_evidence": "Held-out letter No 9: 0.898 of the letters agree, best of 2,000 shuffled tables 0.248 (verification/). Grade D and T values are not covered by that test.",
   "validation": {
    "date": "2026-12-25",
    "verdict": "not applicable",
@@ -209,10 +231,10 @@
    "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0.592,
+  "fraction_read": 0.589,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "words_N38.tsv and words_N05.tsv, counted by decode.py: 463 of 778 and 77 of 133 words sure; 279 more are probable and not counted.",
+  "fraction_read_source": "words_N38.tsv and words_N05.tsv, counted by decode.py: 460 of 777 and 75 of 130 words sure. Not counted: 179 words of No 38 attested by the treaty it sums up, and 127 probable ones.",
   "verification": [
    "matched control",
    "contemporary decipherment"
@@ -241,12 +263,12 @@
   ],
   "gaps": [
    {
-    "item": "No 38: 56 open and 259 probable words",
+    "item": "No 38: 32 open and 106 probable words",
     "blocker": "workable",
-    "detail": "The text of the treaty, printed or in the Munich or Milan archives, would settle most of them."
+    "detail": "The treaty text is used up; more deciphered letters in this code would help."
    },
    {
-    "item": "No 5: 36 open and 20 probable words",
+    "item": "No 5: 34 open and 21 probable words",
     "blocker": "workable",
     "detail": "More deciphered letters in this code, or the Chancery's decipherment."
    }
@@ -261,9 +283,9 @@
     "reading": "reading_N38.md",
     "translation": "translation_N38.md",
     "state": "decoded, not read",
-    "cipher_words": 778,
-    "holes": 315,
-    "read_share": 0.595,
+    "cipher_words": 777,
+    "holes": 317,
+    "read_share": 0.592,
     "summary": "Extract of the treaty of commerce between the Kingdom of Italy and Bavaria: transit, export and import duties, monopolies, English goods, roads, secret articles."
    },
    {
@@ -275,9 +297,9 @@
     "reading": "reading_N05.md",
     "translation": "translation_N05.md",
     "state": "decoded, not read",
-    "cipher_words": 133,
-    "holes": 56,
-    "read_share": 0.578,
+    "cipher_words": 130,
+    "holes": 55,
+    "read_share": 0.576,
     "summary": "The envoy was spoken to about an exchange and told of favourable dispositions; no instructions yet. Large gaps."
    }
   ]
