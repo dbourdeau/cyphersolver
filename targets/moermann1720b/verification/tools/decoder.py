@@ -25,6 +25,9 @@ K['718'][2]+='; "regierende" at another place'
 K['721'][2]+='; "Kayserin Amalia" at three more places, the copies differ'
 K['1166'][1]='C'; K['1166'][2]='written above the number, 1 place, pale, both copies with a doubt sign; image 081 left of Wien 151 wants wie'
 K['686'][2]+='; image 104 left also has another word above it, not settled'
+G152={'853':('ohne','B',1),'81':('i/y','B',1),'108':('bo','A',2),'162':('lo','B',1),'216':('scho','C',1),'763':('littich','B',1),'864':('oesterreich','B',1),'873':('pabst','C',1),'1038':('sohn','B',1),'1050':('schen','C',1),'1112':('teutsch','A',3)}
+for n,(v,g,k) in G152.items():
+    assert n not in K or n=='853'; K[n]=[v,g,f'written above the number in 1725 (Wien 152), {k} place{"s" if k>1 else ""}'+('; one copy in doubt or spelled otherwise' if g=='C' else '')+('; first proposed here from the context' if n=='853' else '')]
 T=re.compile(r'\{[^}]*\}|\[struck:[^\]]*\]|\[\+|\]|(?<![\w])\d+(?:=[^\s\]]+)?|[^\s\]\[{]+|\[[^\]]*\]')
 occ=Counter(); 
 def go(f):
