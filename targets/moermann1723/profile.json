@@ -6,7 +6,7 @@
   {
    "id": "minutes",
    "read": "not read",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 145, images 031-032, 045, 050, 055-056, 058, 062, 068-069, 076, 080-081, 083, 086, 090, 093-095, 106",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 145, images 031-032, 045, 050, 055-056, 058, 062, 068-069, 076, 080-086, 089-090, 093-095, 106",
    "date": "2 Oct to Nov 1723",
    "year": 1723,
    "country": "Bavaria",
@@ -26,17 +26,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 309,
-    "distinct": 130,
+    "tokens": 365,
+    "distinct": 148,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription/minutes.txt"
+    "file": "transcription/minutes-2.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BayHStA image, 900 pixels wide for a double page; not in this repository",
-    "image_quality": "poor",
-    "notes": "Two Claude agents, blind to each other and to the key: 254 numbers agree of 299 and 302. 25 lines settled on the image afterwards. Only the numbers were copied, not the words in clear."
+    "source": "BayHStA image, 4,671 pixels wide for a double page; not in this repository",
+    "image_quality": "good",
+    "notes": "Second pass. Two Claude agents, blind to each other and to the key: 362 numbers kept of 364 and 366. Clear text around the numbers copied too. Places that differed settled on the image by an agent that knew the key. First pass on 900-pixel images: transcription/minutes.txt."
    }
   }
  ],
@@ -51,7 +51,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 130,
+  "distinct_symbols": 148,
   "diacritics": {
    "used": false
   },
@@ -73,7 +73,7 @@
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "notes": "The zeros are tied into one knot, so numbers such as 200 and 2000 are hard to tell apart."
+  "notes": "Two knots: the lying one is 8, not 0 (the clear text of the drafts has 164w for 1648 and wbris for 8bris)."
  },
  "conditions": {
   "prior_solution": {
@@ -89,13 +89,15 @@
   "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
   "tools": [
    "verification/tools/mesure_minutes.py",
-   "verification/tools/ecrire.py"
+   "verification/tools/ecrire.py",
+   "verification/pass2/tools/mesure_p2.py",
+   "verification/pass2/tools/build2.py"
   ],
   "models": [
    "claude-opus-5-6",
    "claude-sonnet"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-25",
   "last_date": "2026-12-25"
  },
@@ -132,6 +134,33 @@
    ],
    "what": "Eight values added or corrected from the context and the alphabetical order, grade D, not tested: 37, 137 (corrects te), 272, 523, 656, 763, 2000, 5000.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Second pass: 49 strips of the full-size images, numbers and clear text, copied by two new blind agents: 362 numbers kept of 364 and 366. The lying knot is 8, fixed before the copies.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Second pass, announced as such, not independent: published key unchanged, 139 neighbouring pairs, score -2.519, best of 5,000 shuffled keys -2.979, best of 5,000 of equal length -3.182.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "36 values added or corrected (key-additions-2.tsv), grade D, not tested; 281 es and 137 he correct the published key; 2000 and 5000 of the first pass withdrawn. Sentences built: 88 of 220 enciphered words from the published key alone, 180 with the additions.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -140,7 +169,7 @@
   "method": "read with known key",
   "method_basis": "Key of targets/mirandola1723 (PR #3366), applied unchanged.",
   "first_break": false,
-  "key_evidence": "101 pairs of neighbouring numbers: mean log-probability -2.699 with the key, best of 5,000 shuffled keys -2.991. The additions in key-additions.tsv have no test.",
+  "key_evidence": "Second pass, full-size images: 139 pairs of neighbouring numbers, mean log-probability -2.519 with the published key, best of 5,000 shuffled keys -2.979. First pass, 900-pixel images: 101 pairs, -2.699 against -2.991. The additions in key-additions-2.tsv have no test.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -171,19 +200,19 @@
   ],
   "gaps": [
    {
-    "item": "images 900 pixels wide",
-    "blocker": "illegible",
-    "detail": "32 places where the copies differ stay open; full-size images were not fetched"
-   },
-   {
-    "item": "60 numbers without value",
+    "item": "20 numbers without value, 40 places",
     "blocker": "open-codes",
-    "detail": "413, 1012, 1015, 460, 370 and others"
+    "detail": "386, 608, 1082, 462, 1111 and others"
    },
    {
-    "item": "clear text of the drafts",
+    "item": "36 added values, 96 places",
     "blocker": "workable",
-    "detail": "not transcribed, so no sentence can be read whole"
+    "detail": "from context and alphabetical order, not tested"
+   },
+   {
+    "item": "sentences cut at the edge of the strips",
+    "blocker": "workable",
+    "detail": "the clear text of whole pages was not copied"
    },
    {
     "item": "DECODE, Cryptiana, printed works",
@@ -193,14 +222,20 @@
   "texts": [
    {
     "doc": "minutes",
-    "label": "Enciphered passages of the drafts from Prague, Oct-Nov 1723",
-    "transcription": "transcription/minutes.txt",
-    "decryption": "decryption/minutes.txt",
+    "label": "Sentences with numbers in the drafts from Prague, Oct-Nov 1723",
+    "transcription": "transcription/minutes-2.txt",
+    "decryption": "decryption/minutes-2.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "Phrases that come out are listed in reading/phrases_en.md; the clear words around them were not transcribed."
+    "note": "Sentences can be built, but only 88 of 220 enciphered words come from the published key alone; 180 with values added from context (grade D). 40 words stay open and many sentences are cut at the edge of the copied strips.",
+    "reading": "reading/drafts_de.md",
+    "translation": "reading/drafts_en.md",
+    "cipher_markup": "**",
+    "read_share": 0.4,
+    "cipher_words": 220,
+    "holes": 132
    }
   ],
-  "key_file": "key-additions.tsv"
+  "key_file": "key-additions-2.tsv"
  }
 }
