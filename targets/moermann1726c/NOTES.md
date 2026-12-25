@@ -1,6 +1,6 @@
 # Vienna, 24 April 1726 (BayHStA, Gesandtschaft Wien 159): a long Bavarian draft on the alliance of Hanover, read in part with the key of `torring1726` and `moermann1726`
 
-Status: **read in part**. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). Sheets 2 to 55 and the two postscripts give 2,391 cipher words: 2,191 sure (0.916), 147 probable, 43 supplied, 10 open.
+Status: **read in part**. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). A third postscript, of 26 April (images 168-174), has only 17 pairs, too few to test. Sheets 2 to 55 and the three postscripts give 2,414 cipher words: 2,211 sure (0.915), 150 probable, 43 supplied, 10 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder follows `moermann1726b` (PR #4009, images 019-054 of the same volume), which holds sheet 1 of this draft. The key comes from `torring1726` (PR #3991) and `moermann1726` (PR #3996), and through them from `moermann1725b` (#3970), `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -17,6 +17,8 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, Gesandtschaft Wien 159 (1726)
 | 135 left-163 right | the same report, dated at its end | second page of sheet 41 to sheet 55; cipher only on 140 right, 141, 151 left, 155, 156 left | read in part |
 | 164 right-166 left | 24 April 1726 | postscript, no cipher; 164 left is blank | clear text |
 | 166 right-167 right | 25 April 1726 | postscript with cipher | read |
+| 168 right-174 left | 26 April 1726 | postscript, sheets 1 to 3; cipher on 169, 171 right, 172 and 173 left only; 168 left is blank | read in part |
+| 174 right | no date | another piece: a title page only | not part of the postscript |
 
 **One draft from image 053 right to image 163 right.** Sheet 1 (images 053 right-054) is in `moermann1726b`; its last words, "acces zu dem hannoverischen", join the first word here, "tractat". No image from 091 to 114 belongs to another piece. Image 090 right ends "dass, wan man", and image 091 left goes on "bey denen Reichs-gerichtern". Image 114 right ends *dero s-ti-pu-la-* and image 115 left begins *-ti-on-en*: one word, *stipulationen*. Each sheet is a folded one of four pages, so image 115, which bears no number, is the second and third page of sheet 31. Its place was left open in the first version of this folder.
 
@@ -24,9 +26,11 @@ Image 115 right ends "wie es auch obge-" and image 116 left goes on "dachter": *
 
 **The date is 24 April 1726.** The report closes on image 163 right: "Wormit p. Wien den 24. April 1726", squeezed in between cancelled lines. The first postscript ends "Wienn den 24 april 1726" (image 166 left), the second "Wienn den 25 April 1726" (image 167 right). Notes in another hand at the foot of images 164 right and 166 right give the same two dates. No line reads 20 April.
 
-**More follows.** A postscript with cipher begins on image 168 right, with the note "26 Aprils 1726" at its foot. It was seen only as a small picture and is not read here.
+**The third postscript** begins on image 168 right, with the note "26 Aprils 1726" at its foot, and closes on image 174 left: "Wienn den 26 april 726". Two earlier endings, both dated 26 April 1726, are struck out (images 171 right and 172 left): it was carried on twice.
 
-**Is there a clear text of the time?** None on images 055-167: no words above the numbers, no decipherment. The dispatch received in Munich is filed elsewhere and may carry one.
+**Image 174 right is another piece**, in clear: a title page, "Puncta des Chur Cöllnisch: und Chur bayrisch [?] zu dem Spannisch: zu Wien geschlossnen friden", with nothing else on it. What follows it was not seen.
+
+**Is there a clear text of the time?** None on images 055-174: no words above the numbers, no decipherment. The dispatch received in Munich is filed elsewhere and may carry one.
 
 ## What the draft says
 
@@ -68,6 +72,13 @@ By the way: a Countess "Badiani" (probably Batthyány, our inference) says the a
 - Why the court seems pleased with the Bavarian conditions, as Mörmann guesses: Bavaria has made no proposal for a marriage with the Emperor's eldest {lady} daughter, for whom there is said to be an offer or engagement to Spain and Lorraine; and it seems to have no alliance with England or Hanover in mind.
 
 **Postscript of 25 April.** Saint-Saphorin told Mörmann what the late Elector had said to him: he had a claim of his own on Austria; Bavaria could not accept the Imperial dignity for want of means, but could if the Emperor died without princes and Bavaria made itself master of Austria.
+
+**Postscript of 26 April.** Mostly in clear. Reported talk and rumour.
+
+- Saint-Saphorin does not believe in a settlement between the Emperor and England. As minister of England he had to speak to Sinzendorff, who is about to leave for Munich.
+- The Spanish minister, written *ri-p-pe-r-ta* (Ripperda), is said to have let it be known that the marriage of the Emperor's {lady} daughter with Spain was confirmed once more. Saint-Saphorin expects a further treaty with Spain.
+- In clear: Plettenberg, for Cologne, reports what Sinzendorff said of England; the going rate of subsidies for 1,000 men.
+- "The {Jew} Wertheimer" (*i-{ud} we-r-t-he-i-me-r*), presumably one of the family of court bankers (our inference), travels to Munich at the same time. Saint-Saphorin wonders whether the Emperor means to pay through him the million patacons which Bavaria claims from Spain. Wertheimer had asked Mörmann about that money.
 
 ## Test
 
@@ -120,6 +131,16 @@ With a French model the same pages score lower: -3.095 (images 116-134) and -3.1
 
 **The copies.** On images 116-134 they agree on every number that is counted. On images 135-167 the coordinator settled ten lines with cipher numbers, in the text or struck, on the image and with the key known (`settled-places-ext.tsv`). One of them matters: on image 141 right both copyists saw two pairs of strokes around 51; they are a sign of insertion, and copy B took them for 11. Three numbers rest partly on the sense: 1030 and 252 in the blotted margin of image 140 right, and 30 on image 167 right.
 
+### Images 168-174
+
+A fourth protocol, with the same key of 399 numbers, was hashed before any of these images was opened (`verification/images-168-174/GEL-0.txt`), the choice of pages before the copies (`GEL-0b.txt`), the copies before the score (`GEL-1.txt`).
+
+**Not measured.** The postscript has 36 numbers and only 17 pairs of neighbours; the protocol asked for 40. For information, those 17 pairs score -2.603 with the German model: above the best of the 200 shuffled keys of equal length (-2.958), but *below* the best of the 200 free ones (-2.431). So the score does not support the key here. The reading rests on the tests of the other pages of the same draft, and on its sense: *Ripperta* comes out of five numbers and *Wertheimer* out of seven, all with values published before, and neither name was looked for.
+
+The two copies differ or doubt on six cipher numbers that count (1082, 468, 280, 35 and twice 20); they were settled on the image with the key known (`settled-places.tsv`). The second 20, on image 173 left, was read "20 or 28" by both; the ring is closed, and the sense goes the same way.
+
+None of the 15 values given from the context appears, nor 1065.
+
 ## Key (`key.tsv`)
 
 399 numbers: 384 frozen, 15 new. **All 15 come from the context (grade D).** The first 11, from images 055-090:
@@ -135,6 +156,8 @@ Four more, from images 091-114, untested: 1013 *Reichstag* (three places, "bei d
 **1065 is left open** (six places): a prince or state with an envoy in Vienna and "a strong support behind it, namely France". Savoy or Sardinia would suit, but only outside history points there.
 
 **357 seems to be *ander* rather than *anderer***: "die [357]-e negotiation", "von [357]-en", "mit ein [357]". The published value is left in the key.
+
+**330 *ud*** was a guess of `torring1726`, from a French sentence and its place in the order of the code. Here it stands twice after *i*, in *iud* (Jud): once before *Wertheimer*, once alone. That supports it. It stays in grade D.
 
 **1125 is *umb*, not *von*.** `moermann1726b` proposed this change; here "[1125]-so-n-s-t" gives *umbsonst*. It is put in grade D.
 
@@ -154,7 +177,8 @@ In `reading/`, words in bold are in cipher. Every probable, supplied or open wor
 | images 116-134 | 115 | 111 | 3 | 1 | 0 | 0.965 | 0.991 |
 | images 135-166 left | 58 | 54 | 3 | 1 | 0 | 0.931 | 0.982 |
 | postscript, 25 April | 31 | 31 | 0 | 0 | 0 | 1.000 | 1.000 |
-| together | 2391 | 2191 | 147 | 43 | 10 | 0.916 | 0.977 |
+| postscript, 26 April | 23 | 20 | 3 | 0 | 0 | 0.869 | 1.000 |
+| together | 2414 | 2211 | 150 | 43 | 10 | 0.915 | 0.978 |
 
 The postscript of 25 April is a piece of its own and is marked *read*. The report as a whole stays *read in part*, though images 116-134 alone pass 0.95.
 
@@ -168,4 +192,4 @@ The postscript of 25 April is a piece of its own and is marked *read*. The repor
 
 ## What remains
 
-The postscript of 26 April (images 168 and after); words above the numbers somewhere for 1065, 1013, 403 and 405.
+What follows the title page on image 174 right; words above the numbers somewhere for 1065, 1013, 403 and 405.

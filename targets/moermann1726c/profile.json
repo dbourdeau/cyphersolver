@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "moermann1726c",
- "title": "Bavarian draft from Vienna, 24 April 1726 (BayHStA Gesandtschaft Wien 159, images 055-167): the key of torring1726 and moermann1726 tested and extended; the alliance of Hanover and the succession in the Empire, read in part",
+ "title": "Bavarian draft from Vienna, 24 April 1726 (BayHStA Gesandtschaft Wien 159, images 055-174): the key of torring1726 and moermann1726 tested and extended; the alliance of Hanover and the succession in the Empire, read in part",
  "documents": [
   {
    "id": "wien159-24apr1726",
@@ -206,6 +206,40 @@
     "image_quality": "good",
     "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/images-116-167/settled-places-ext.tsv."
    }
+  },
+  {
+   "id": "wien159-26apr1726",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 168 right-174 left (postscript)",
+   "date": "26 Apr 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 36,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien159-26apr1726.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/images-168-174/settled-places.tsv."
+   }
   }
  ],
  "system": {
@@ -219,7 +253,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 300,
+  "distinct_symbols": 301,
   "diacritics": {
    "used": false
   },
@@ -247,7 +281,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No words above the numbers and no decipherment on images 055-167. The dispatch received in Munich was not seen.",
+   "where": "No words above the numbers and no decipherment on images 055-174. The dispatch received in Munich was not seen.",
    "used": false
   },
   "inputs": [
@@ -266,12 +300,13 @@
    "verification/images-116-167/tools/mesures159d.py",
    "verification/images-116-167/tools/mesures159d_ext.py",
    "verification/images-116-167/tools/batir159d.py",
-   "verification/images-116-167/tools/batir159d_ext.py"
+   "verification/images-116-167/tools/batir159d_ext.py",
+   "verification/images-168-174/tools/batir159e.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-12-25",
   "last_date": "2026-12-25"
  },
@@ -362,6 +397,26 @@
   },
   {
    "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Postscript of 26 April, images 168-174, same key frozen before the images were opened: only 17 pairs of neighbours, 40 were required, so not measured. For information, the score on these 17 pairs is -2.603, below the best of 200 shuffled keys (-2.431).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Postscript of 26 April: 23 cipher words, 20 sure, 3 probable, 0 supplied, 0 open. No new value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
    "kind": "literature search",
    "what": "Repository, pull requests, issues, one web search: no earlier reading found. A book, Der Staatsmann, whose notes cite reports of Mörmann of 1726, was not consulted, nor DECODE and Cryptiana.",
    "result": "partial"
@@ -384,7 +439,7 @@
   "provenance": "contributed",
   "codes_open": {
    "open": 4,
-   "total": 300,
+   "total": 301,
    "tokens_open": 11
   },
   "credits": [
@@ -406,9 +461,9 @@
     "blocker": "open-codes"
    },
    {
-    "item": "further postscripts, images 168 and after",
+    "item": "the piece that begins on image 174 right",
     "blocker": "workable",
-    "detail": "a postscript with the archive note 26 April 1726 begins on image 168 right, with cipher; seen only as a small picture"
+    "detail": "a title page on the points of Cologne and Bavaria for joining the peace made at Vienna; what follows it, after image 174, was not seen"
    },
    {
     "item": "dispatch as received in Munich",
@@ -516,6 +571,22 @@
     "holes": 0,
     "read_share": 1.0,
     "note": "All cipher words sure; two clear words are doubtful. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien159-26apr1726",
+    "label": "Mörmann to Karl Albrecht, 26 April 1726, postscript",
+    "transcription": "transcription/wien159-26apr1726.txt",
+    "decryption": "decryption/wien159-26apr1726.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien159-26apr1726.md",
+    "translation": "reading/wien159-26apr1726_en.md",
+    "summary": "Mostly in clear. Saint-Saphorin doubts a settlement between the Emperor and England; Ripperda is said to have confirmed the marriage of the Emperor's {lady} daughter with Spain; the {Jew} Wertheimer goes to Munich and asks about the million patacons that Bavaria claims from Spain. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 23,
+    "holes": 3,
+    "read_share": 0.869,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. Too few pairs of numbers for a test of its own. The translation is complete. reading_review is left to the reviewer."
    }
   ],
   "key_file": "key.tsv"
