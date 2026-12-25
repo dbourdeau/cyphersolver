@@ -2,21 +2,21 @@
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/61, 62 and 67. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 303 of 314 cipher words are sure (96.5 %), in nine telegrams with one key. Each telegram passes the bar by itself.
+**Read.** 304 of 314 cipher words are sure (96.8 %), in nine telegrams with one key. Each telegram passes the bar by itself.
 
 | | Telegram | Groups | Cipher words | Sure | Restored or not read | Texts |
 |---|---|---|---|---|---|---|
 | t1 | 4 January 1911, González Cosío, no. 250, XI/481.5/61, part 1, PDF p. 187 | 101 | 32 | 32 | 0 | [reading](texts/t1_reading.md), [English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_61_1.pdf#page=187) |
 | t2 | 5 January 1911, González Cosío, no. 201, XI/481.5/61, part 1, PDF p. 235 | 114 | 45 | 43 | 2 | [reading](texts/t2_reading.md), [English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_61_1.pdf#page=235) |
 | t3 | 9 January 1911, González Cosío, no. 221, XI/481.5/61, part 2, PDF p. 149 | 155 | 49 | 48 | 1 | [reading](texts/t3_reading.md), [English](texts/t3_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_61_2.pdf#page=149) |
-| t4 | 10 January 1911, González Cosío, no. 230, XI/481.5/61, part 2, PDF p. 232 | 61 | 19 | 17 | 2 | [reading](texts/t4_reading.md), [English](texts/t4_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_61_2.pdf#page=232) |
+| t4 | 10 January 1911, González Cosío, no. 230, XI/481.5/61, part 2, PDF p. 232 | 61 | 19 | 18 | 1 | [reading](texts/t4_reading.md), [English](texts/t4_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_61_2.pdf#page=232) |
 | t5 | 14 January 1911, González Cosío, no. 219, XI/481.5/61, part 3, PDF pp. 99 and 100 | 152 | 57 | 55 | 2 | [reading](texts/t5_reading.md), [English](texts/t5_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_61_3.pdf#page=99) |
 | t6 | 4 February 1911, González Cosío, no. 19, urgent, XI/481.5/62, part 2, PDF p. 50 | 48 | 16 | 14 | 2 | [reading](texts/t6_reading.md), [English](texts/t6_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_2.pdf#page=50) |
 | t7 | 5 February 1911, González Cosío, no. 30, urgent, XI/481.5/62, part 2, PDF p. 106 | 78 | 21 | 21 | 0 | [reading](texts/t7_reading.md), [English](texts/t7_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_2.pdf#page=106) |
 | t8 | 6 February 1911, González Cosío, no. 262, XI/481.5/62, part 2, PDF pp. 231, 232 and 233 | 125 | 42 | 40 | 2 | [reading](texts/t8_reading.md), [English](texts/t8_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_2.pdf#page=231) |
 | t9 | 13 June 1911, E. Rascón, no. 94, XI/481.5/67, part 1, PDF pp. 101 and 102 | 85 | 33 | 33 | 0 | [reading](texts/t9_reading.md), [English](texts/t9_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_67_1.pdf#page=101) |
 
-A word is *sure* when every group in it gives the word with the value in key.tsv. Part of a word that the form completes in clear (pres*tamos*, *sa*lirse) counts as a word. t4, t6 have fewer than 40 cipher words and 2 holes each, so the short-text floor of the README is used for them.
+A word is *sure* when every group in it gives the word with the value in key.tsv. Part of a word that the form completes in clear (pres*tamos*, *sa*lirse) counts as a word. t4 and t6 have fewer than 40 cipher words, with 1 and 2 holes, so the short-text floor of the README is used for them.
 
 ## Not the key of diaz1911
 President Díaz wrote to the same general in the same weeks with the units table of diaz1911 ("clave 1" on some sheets). The War Ministry used this syllabary, which other sheets call "clave 2". It has numbers of up to three figures and reads none of the telegrams of Díaz, so it has its own folder.
@@ -65,6 +65,7 @@ Details and the list of sheets in [verification/WITNESS.txt](verification/WITNES
 - t2: 117 (second run, last group) - read: 117, blurred; checked: image, decode; it gives the de of *pide*
 - t3: 149 (last group) - read: 149, the middle figure written over, could be 199; checked: image, decode; it gives the co of *Orozco*
 - t4: 49 (fourth run, last group) - read: 49, also by the author; crossed by a stroke of the line above, and 99 had been thought possible; checked: image, decode; 99 would give *Fomento* with no letter supplied
+- t4: 117 (fourth run, group 9) - read: 117, with the 7 written over another figure; it was first given here as 14, and the maintainers' review of #3593 proposed 117; checked: image, decode; it gives *de*, which had been restored
 - t5: 44 (first run, group 2) - read: 44, written heavily over another figure; checked: image, decode; it gives the h of *ha*
 - t6: 29 (third run, group 17) - read: 29, clear; checked: image, decode; it gives m; 129 would give the ce of *parece*
 - t8: 57 (sixth run, last group) - read: 57, the 5 under a blot; checked: image, decode; it gives the s of *practicables*
@@ -76,7 +77,7 @@ Details and the list of sheets in [verification/WITNESS.txt](verification/WITNES
 - Other telegrams in this key (61 part 3 p. 162, 62 part 1 pp. 157 and 329, 67 part 1 pp. 95 and 140) are read with more gaps and are not here. The one of 62 part 1 p. 329 gives the same orders as Díaz's telegram of the same day on pp. 336-341, in the other key.
 
 ## Remaining gaps
-- bocas and defender (t2), Fomento and de (t4), como (t5), parece and medicinas (t6), anteriores and no (t8) - blocker: no-key-material; one group each does not give the syllable the sense wants. In t5 and t6 a first figure 1 seems to have been lost (49 for 149, 29 for 129)
+- bocas and defender (t2), Fomento (t4), como (t5), parece and medicinas (t6), anteriores and no (t8) - blocker: no-key-material; one group each does not give the syllable the sense wants. In t5 and t6 a first figure 1 seems to have been lost (49 for 149, 29 for 129)
 - 85 (t3, after *juez*) - blocker: no-key-material; the number is not met elsewhere
 - 120 100 (t5, before *dando*) - blocker: no-key-material; they give *naro*, which makes no sense
 

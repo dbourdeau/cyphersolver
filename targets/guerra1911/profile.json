@@ -401,10 +401,10 @@
   "contribution": [
    "none"
   ],
-  "fraction_read": 0.965,
+  "fraction_read": 0.968,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "303 of 314 cipher words in nine telegrams with every letter from the key as written.",
+  "fraction_read_source": "304 of 314 cipher words in nine telegrams with every letter from the key as written.",
   "verification": [
    "key confirms"
   ],
@@ -424,7 +424,7 @@
   ],
   "gaps": [
    {
-    "item": "t2 bocas, defender; t4 Fomento, de; t5 como; t6 parece, medicinas; t8 anteriores, no",
+    "item": "t2 bocas, defender; t4 Fomento; t5 como; t6 parece, medicinas; t8 anteriores, no",
     "blocker": "no-key-material",
     "detail": "One group each does not give the syllable the sense wants. In t5 (49 for 149) and t6 (29 for 129) a first figure 1 seems to have been lost."
    },
@@ -501,9 +501,9 @@
     "reading_review": {"grade": "B", "by": "PR review of #3593 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Spanish, 17 of 19 cipher words; Fomento and de are restored. All 61 groups were compared with the scan; two are doubtful on the form (49 at the end of the word Fomento, and 14 before telegrafía, which could be 117)."},
     "language": "es",
     "state": "read",
-    "read_share": 0.895,
+    "read_share": 0.947,
     "cipher_words": 19,
-    "holes": 2,
+    "holes": 1,
     "floor_used": true,
     "cipher_markup": "⟦⟧",
     "summary": "The Ministry does not allow General García Peña to be used as Hernández proposes: he is to go on with the wireless telegraph installations."
