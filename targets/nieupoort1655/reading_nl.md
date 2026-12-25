@@ -16,11 +16,11 @@ Codes elsewhere in the letter: 435 *de Heer van Beverningk*, 345 *de Cheurvorst 
 
 ## 3. De Witt to Nieupoort, 19 November 1655 (pp. 141-142): read in part
 
-[285] heeft my gisteren bekent gemaeckt dat hy een *credentiael* voor een *minister* *van?* *de Cheurvorst van Brandenburg* aldaer, met naemen *Slezer?*, hadde ontfangen ... dat hy daer mede te gemoet siet *ordre* *om* *self* [...] *naer?* *Engelandt?* *te* *gaen*.
+[285] heeft my gisteren bekent gemaeckt dat hy een *credentiael* voor een *minister* *van?* *de Cheurvorst van Brandenburg* aldaer, met naemen *Slezer*, hadde ontfangen ... dat hy daer mede te gemoet siet *ordre* *om* *self* [...] *naer?* *Engelandt?* *te* *gaen*.
 
 - *minister*: the print has 53 37 50 39 77 80 12 70. The gloss "haer" gives 37 = h; here it must be i. A slip in the print or in our copy of the gloss, not settled.
-- *van?*: printed 8913150, without points; not divided.
-- *Slezer?*: 77 38 10 99 20 70, s l e z e r. Probably Johann Friedrich Schlezer, the Elector's agent in London; that identification is from general knowledge, not from a source opened here. Glosses over code 342 in 1656 look like the same name.
+- *van?*: 8913150 in the repository's copy, 8913170 in the machine-read text of the edition; not divided. The page image has to be looked at.
+- *Slezer*: 77 38 10 99 20 70. The letter goes on in the print: "ende den gemelden 342 instrueren", and 342 is *Slezer* in the printed clear text of the letters of 1656. The same volume calls Slezer the Elector's envoy in London.
 - [...]: 89 24 70, .er. 89 stands between 83 and 91, both v; *ver* gives no sense with the next word.
 - *naer?*: 50 1 8 7, n a e a with the table; the last figure may be a misprint for 70, 72 or 74 (r).
 - *Engelandt?*: code 188 is not glossed; 186 is *Engelandt*, and other names have neighbouring even numbers (204, 206, 208 Thurloe).

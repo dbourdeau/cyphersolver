@@ -151,7 +151,7 @@
    "exists": "unknown",
    "found": "not found",
    "used": false,
-   "where": "Letters of 1656 in inv. 1663-1664 have words written above the numbers at the time; they give the key. No clear text of the three letters of 1655 found in this repository. Fruin and Japikse, Brieven van and aan Johan de Witt, not searched."
+   "where": "The three letters of 1655 are printed with bare numbers and no reading was found. The letters of 1656 that give the key have words written above the numbers at the time, and the same volume (1723-25) prints them in clear. Fruin and Japikse, Brieven van and aan Johan de Witt, not searched."
   },
   "inputs": [
    "images",
@@ -218,7 +218,7 @@
   {
    "date": "2026-12-25",
    "kind": "reading",
-   "what": "October: 4 of 8 cipher words sure. November: 8 of 14 sure, 4 probable. April: none of 9.",
+   "what": "October: 4 of 8 cipher words sure. November: 9 of 14 sure, 3 probable. April: none of 9.",
    "result": "partial"
   },
   {
@@ -226,6 +226,15 @@
    "kind": "literature search",
    "what": "Repository, catalogue, issues and pull requests: no key or reading. Fruin and Japikse and Thurloe's State Papers not searched.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "After the test: the printed clear text of the letters of 1656 (vol. III, machine-read text) agrees with the glosses in the passages compared, and gives Slezer for code 342, which the November letter uses for the minister it has just named.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -234,7 +243,7 @@
   "key_file": "key.tsv",
   "method": "read after matching with key from external sources",
   "method_basis": "Key rebuilt from words written above the numbers at the time in later letters of the same correspondence, then applied to the letters of 1655.",
-  "key_evidence": "101 of 104 letters right when each glossed run is read with the others; a blind reader picks the real key 8 times out of 8 in October and November; the values inferred from 1655 fall in alphabetical order with the glossed ones. The statistical test on 1655 passes only narrowly.",
+  "key_evidence": "101 of 104 letters right when each glossed run is read with the others; a blind reader picks the real key 8 times out of 8 in October and November; the values inferred from 1655 fall in alphabetical order with the glossed ones. The statistical test on 1655 passes only narrowly. The printed clear text of 1656 agrees with the glosses.",
   "contribution": [
    "key recovered"
   ],
@@ -250,6 +259,13 @@
     "date": "1656",
     "note": "Words written above the numbers in Nieupoort's letters, NA 3.01.17 inv. 1663 view 0006 and inv. 1664 views 0005-0028.",
     "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "verification",
+    "date": "1723",
+    "note": "Edition of 1723-25, vol. III: the letters of 1656 used for the key, printed in clear. The three letters of 1655 are printed without a reading.",
+    "published": true
    },
    {
     "who": "dudout",
@@ -283,10 +299,10 @@
     "reading": "reading_nl.md",
     "translation": "translation_en.md",
     "cipher_words": 14,
-    "holes": 6,
-    "read_share": 0.5714,
-    "summary": "285 has received a credential for a minister of the Elector of Brandenburg in England, named Slezer (probable), and expects orders to go himself.",
-    "note": "Strict count: four of the six holes are probable words."
+    "holes": 5,
+    "read_share": 0.6429,
+    "summary": "285 has received a credential for a minister of the Elector of Brandenburg in England, named Slezer, and expects orders to go himself.",
+    "note": "Strict count: three of the five holes are probable words."
    }
   ],
   "gaps": [
@@ -306,9 +322,9 @@
     "detail": "Full-size scans and the rest of inv. 1664-1666 to be read; 37 (h or i) and 82 or 12 to be settled."
    }
   ],
-  "fraction_read": 0.387,
+  "fraction_read": 0.419,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "COUNTS.json: 12 of 31 cipher words sure over the three letters (0 of 9; 4 of 8; 8 of 14). Probable words count as unread."
+  "fraction_read_source": "COUNTS.json: 13 of 31 cipher words sure over the three letters (0 of 9; 4 of 8; 9 of 14). Probable words count as unread."
  }
 }
