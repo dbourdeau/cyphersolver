@@ -1,7 +1,7 @@
 # Reading — Höpken & Carlson to Chancery President (Pera/Constantinople, 31 July 1741)
 
 **Catalogue:** #2248 (`Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/27`, image series `R0003636`, openings `00045` and `00047`).
-**Key:** Frozen gloss-confirmed second code (`targets/hopken1740/key_1741.tsv` + `glossed_em` entries from `targets/hopken1740/kvant_1741sep/`).
+**Key:** Frozen published second code (by `key.tsv`'s own labels, 62 of 543 decoded groups rest on `single` or `mixed` rows) (`targets/hopken1740/key_1741.tsv` + `glossed_em` entries from `targets/hopken1740/kvant_1741sep/`).
 **Conventions:**
 - Clear Swedish written on the manuscript is enclosed in angle brackets `⟨...⟩`.
 - Unglossed / context-only cipher groups (8 types, 9 tokens out of 552) are explicitly bracketed `[...]` and counted as holes.
@@ -27,7 +27,7 @@ Den ryska [1700]in[1370]nt sig ⟨emedlertid hwar dag⟩ wid Ott. Porten och ble
 ## Word-level coverage summary
 
 - **Total 4-digit cipher groups:** 552 (`00045`: 384; `00047`: 168)
-- **Groups mapped by frozen glossed key:** 543 / 552 (98.37%)
-- **Total cipher words:** 216
-- **Cipher words read verbatim without supplied/context-only values:** 206 / 216 (95.4%)
+- **Groups mapped by frozen published key:** 543 / 552 (98.37%)
+- **Total cipher words (`docs/_replay.py`):** 228
+- **Exact cipher words (`docs/_replay.py`):** 214 / 228 (93.86%)
 - **Holes (words containing an unglossed, weak, or scribal-slip code):** 10 (`[1700]in[1370]nt`, `[1406]pper`, `gi[1330]wa`, `[1719]die`, `[1345]rgerades`, `[1719]dien`, `ut[1280]odde`, `fö[1456]wändning`, `[1689]`, `2[1889]`)

@@ -1,11 +1,11 @@
 # Notes — Höpken & Carlson (Pera/Constantinople, 31 July 1741), Catalogue #2248
 
-Status: read (known-key application of the frozen gloss-confirmed second code of `targets/hopken1740` to two unworked bare openings, `R0003636_00045` and `R0003636_00047`, of `SE/RA/2119/2119.1/I/9/27`; 543/552 groups mapped = 98.37%; 206/216 cipher words read verbatim = 95.4%; 5,000-trial non-circular control passes).
+Status: read in part (known-key application of the frozen published second code of `targets/hopken1740` to two unworked bare openings, `R0003636_00045` and `R0003636_00047`, of `SE/RA/2119/2119.1/I/9/27`; 543/552 groups mapped = 98.37%; 214/228 exact cipher words = 93.86% via `docs/_replay.py`; 5,000-trial non-circular control passes).
 
 ## Method & provenance
 
 - Primary scans (`R0003636_00045` and `R0003636_00047`) were fetched at 3200 px width from Riksarkivet IIIF (`lbiiif.riksarkivet.se`, Public Domain Mark) and split locally for digit-by-digit blind transcription before applying any key.
-- `key.tsv` contains strictly frozen gloss-confirmed entries from `targets/hopken1740/key_1741.tsv` (353 entries) plus `glossed_em` entries from `targets/hopken1740/kvant_1741sep/r31_2026-12-09/key_hopken_1741_provenance.tsv` (witnessed in glossed leaves `00008` and `00134-00136` of `R0003636`, notably `1062=och`, `1115=odd`, `1056=mu`). Zero context-only values were added to `key.tsv`.
+- `key.tsv` contains frozen published entries from `targets/hopken1740/key_1741.tsv` (353 entries) plus `glossed_em` entries from `targets/hopken1740/kvant_1741sep/r31_2026-12-09/key_hopken_1741_provenance.tsv` (witnessed in glossed leaves `00008` and `00134-00136` of `R0003636`, notably `1062=och`, `1115=odd`, `1056=mu`). Zero new context-only values were added for this target; by `key.tsv`'s own provenance labels, 62 of the 543 decoded groups rest on `single` or `mixed` rows.
 - Every unglossed code (8 types, 9 tokens) is left unmapped in `decryption.txt` and bracketed in `reading.md`.
 
 ## Transcription doubts
@@ -30,7 +30,7 @@ Status: read (known-key application of the frozen gloss-confirmed second code of
 
 - [x] siblings: checked `targets/hopken1740/` (`key_1741.tsv`, `key_1742.tsv`, `kvant_1741sep`, `addendum_2026-12-21_R0003635_*`) and `targets/hopken1739/`
 - [x] clear-pages: checked `R0003636_00047R` (clear Swedish closing, date `31 July 1741`, signatures `C.F.v. Höpken`, `Edv. Carlson`) and `R0003636_00048` (blank wrapper)
-- [x] known-keys: applied frozen gloss-confirmed `targets/hopken1740/key_1741.tsv` + `glossed_em` entries from `kvant_1741sep`
+- [x] known-keys: applied frozen published `targets/hopken1740/key_1741.tsv` + `glossed_em` entries from `kvant_1741sep`
 - [x] print: checked catalogue #2248 vetting and prior art (no printed edition of the Jul-Dec 1741 Constantinople despatches)
 - [x] key-rebuild: not needed (frozen glossed key already maps 98.37% of groups)
 - [x] retry: verified all 8 unmapped codes and `45L14`/`45R06`/`47L17` against 3200 px scans

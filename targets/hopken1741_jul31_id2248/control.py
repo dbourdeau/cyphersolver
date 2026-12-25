@@ -59,11 +59,22 @@ def load_swedish_lexicon():
             words = data if isinstance(data, list) else data.get("words", list(data.keys()))
             return [w for w in words if isinstance(w, str)], p
 
-    # Try git show from local cyphersolver clone if available
-    repo = r"c:\Users\agp1p\OneDrive\桌面\密文\25_diaz_1885_id1460\scratch\cyphersolver_pr"
-    if os.path.isdir(repo):
+    # Try CYPHERSOLVER_REPO env var or git show from repo/cwd (no hardcoded local paths)
+    env_repo = os.environ.get("CYPHERSOLVER_REPO", "").strip()
+    git_dirs = [env_repo] if env_repo and os.path.isdir(env_repo) else []
+    git_dirs.extend([os.path.normpath(os.path.join(HERE, "..", "..")), os.getcwd()])
+    for repo_dir in git_dirs:
+        p = os.path.join(repo_dir, "lang", "lexicons", "sv.json.gz")
+        if os.path.exists(p):
+            with gzip.open(p, "rt", encoding="utf-8") as f:
+                data = json.load(f)
+            words = data if isinstance(data, list) else data.get("words", list(data.keys()))
+            return [w for w in words if isinstance(w, str)], "lang/lexicons/sv.json.gz"
         try:
-            raw = subprocess.check_output(["git", "-C", repo, "show", "origin/main:lang/lexicons/sv.json.gz"])
+            raw = subprocess.check_output(
+                ["git", "-C", repo_dir, "show", "origin/main:lang/lexicons/sv.json.gz"],
+                stderr=subprocess.DEVNULL,
+            )
             data = json.loads(gzip.decompress(raw).decode("utf-8"))
             words = data if isinstance(data, list) else data.get("words", list(data.keys()))
             return [w for w in words if isinstance(w, str)], "origin/main:lang/lexicons/sv.json.gz"
