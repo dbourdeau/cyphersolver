@@ -1,6 +1,6 @@
 # Vienna, 24 April 1726 (BayHStA, Gesandtschaft Wien 159): a long Bavarian draft on the alliance of Hanover, read in part with the key of `torring1726` and `moermann1726`
 
-Status: **read in part**. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Sheets 2 to 31 as far as image 115 give 2,187 cipher words: 1,995 sure (0.912), 141 probable, 41 supplied, 10 open.
+Status: **read in part**. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). Sheets 2 to 55 and the two postscripts give 2,391 cipher words: 2,191 sure (0.916), 147 probable, 43 supplied, 10 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder follows `moermann1726b` (PR #4009, images 019-054 of the same volume), which holds sheet 1 of this draft. The key comes from `torring1726` (PR #3991) and `moermann1726` (PR #3996), and through them from `moermann1725b` (#3970), `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -13,12 +13,20 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, Gesandtschaft Wien 159 (1726)
 | 055 left-090 right | 24 April 1726 (cover, image 052) | report, sheets 2 to 19 | read in part |
 | 091 left-114 right | the same report | last page of sheet 19 to first page of sheet 31; 097 right is an inserted leaf, "ad 22", its back (098 left) is blank | read in part |
 | 115 | the same report | sheet 31, second and third page | read in part |
+| 116 left-134 right | the same report | last page of sheet 31 to first page of sheet 41; no cipher on 119, 120 and 125-134 | read in part |
+| 135 left-163 right | the same report, dated at its end | second page of sheet 41 to sheet 55; cipher only on 140 right, 141, 151 left, 155, 156 left | read in part |
+| 164 right-166 left | 24 April 1726 | postscript, no cipher; 164 left is blank | clear text |
+| 166 right-167 right | 25 April 1726 | postscript with cipher | read |
 
-**One draft from image 053 right to image 115, and it goes on after that.** Sheet 1 (images 053 right-054) is in `moermann1726b`; its last words, "acces zu dem hannoverischen", join the first word here, "tractat". No image from 091 to 114 belongs to another piece. Image 090 right ends "dass, wan man", and image 091 left goes on "bey denen Reichs-gerichtern". Image 114 right ends *dero s-ti-pu-la-* and image 115 left begins *-ti-on-en*: one word, *stipulationen*. Each sheet is a folded one of four pages, so image 115, which bears no number, is the second and third page of sheet 31. Its place was left open in the first version of this folder.
+**One draft from image 053 right to image 163 right.** Sheet 1 (images 053 right-054) is in `moermann1726b`; its last words, "acces zu dem hannoverischen", join the first word here, "tractat". No image from 091 to 114 belongs to another piece. Image 090 right ends "dass, wan man", and image 091 left goes on "bey denen Reichs-gerichtern". Image 114 right ends *dero s-ti-pu-la-* and image 115 left begins *-ti-on-en*: one word, *stipulationen*. Each sheet is a folded one of four pages, so image 115, which bears no number, is the second and third page of sheet 31. Its place was left open in the first version of this folder.
 
-**The end was not seen.** Image 115 right breaks off in the middle of a sentence. A small picture of image 121 still shows talk with 1030 (Saint-Saphorin) in the same hand; images 116 and after were not read.
+Image 115 right ends "wie es auch obge-" and image 116 left goes on "dachter": *obgedachter*. No image from 116 to 163 belongs to another piece. The sheets are numbered 32 (image 116 right) to 55 (162 right).
 
-**Is there a clear text of the time?** None on images 055-115: no words above the numbers, no decipherment. The dispatch received in Munich is filed elsewhere and may carry one.
+**The date is 24 April 1726.** The report closes on image 163 right: "Wormit p. Wien den 24. April 1726", squeezed in between cancelled lines. The first postscript ends "Wienn den 24 april 1726" (image 166 left), the second "Wienn den 25 April 1726" (image 167 right). Notes in another hand at the foot of images 164 right and 166 right give the same two dates. No line reads 20 April.
+
+**More follows.** A postscript with cipher begins on image 168 right, with the note "26 Aprils 1726" at its foot. It was seen only as a small picture and is not read here.
+
+**Is there a clear text of the time?** None on images 055-167: no words above the numbers, no decipherment. The dispatch received in Munich is filed elsewhere and may carry one.
 
 ## What the draft says
 
@@ -46,6 +54,20 @@ By the way: a Countess "Badiani" (probably Batthyány, our inference) says the a
 - He names three sides for Bavaria: France and England, the Emperor, or to stay {neutral}, the most dangerous.
 - He proposes a decision of the {Diet of the Empire} that no war be waged in {Germany}. Mörmann answers that it would hardly be reached, and that a war in the {Netherlands} or {Italy} would soon become a matter of the Empire.
 - A prince or state written 1065 deals with France and England behind the scenes. The number is open.
+
+**Images 116-134.** Reported talk.
+
+- Saint-Saphorin says the breaking off would leave a bad impression with the English nation, and puts it down to the ministry in Munich. Mörmann holds this negotiation to be broken off and opens another with Sinzendorff.
+- Saint-Saphorin on the three Imperial conference ministers: Eugene would carry everything by haughtiness, Sinzendorff by negotiation, and Starhemberg would go back to the old footing with England.
+- Rumours: a third and a fourth treaty of the Emperor with Spain, 30,000 men for Spain, Gibraltar. No war is expected soon, unless at sea in the Indies.
+- In clear: the conditions on which the Electors of Bavaria and Cologne would accede to the peace of Vienna, given to Sinzendorff in writing.
+
+**Images 135-163.** Mostly in clear: the same conditions put to Prince Eugene and Starhemberg, and Baron Ripperda informed. In cipher:
+
+- Prince Eugene lets Mörmann know that his dealings with the {French} and English ministers are known in Vienna. Mörmann admits visits and dinners.
+- Why the court seems pleased with the Bavarian conditions, as Mörmann guesses: Bavaria has made no proposal for a marriage with the Emperor's eldest {lady} daughter, for whom there is said to be an offer or engagement to Spain and Lorraine; and it seems to have no alliance with England or Hanover in mind.
+
+**Postscript of 25 April.** Saint-Saphorin told Mörmann what the late Elector had said to him: he had a claim of his own on Austria; Bavaria could not accept the Imperial dignity for want of means, but could if the Emperor died without princes and Bavaria made itself master of Austria.
 
 ## Test
 
@@ -81,6 +103,23 @@ With a French model: -3.134 and -2.995, also above the shuffled keys, and lower.
 - *Places:* each of the 12 sentences, with the word taken out, was given to two blind judges with six choices from the key. Both chose the value of the key in all 12 (chance: 2 of 12). By the rule set beforehand, **403 and 405 are supported, 827 and 1133 compatible**. This is weak evidence: the other choices were drawn by lot and some were easy to rule out, 403 and 405 always stand together, the ten sentences on them are not independent, and the judges, also Claude agents, know the history of the time. 405 could as well be written Hanover, the same Elector.
 - All stay in grade D.
 
+### Images 116-167
+
+A third protocol, with the key of 399 numbers, was hashed before any image after 115 was opened (`verification/images-116-167/GEL-0.txt`). It covered images 116-134. When those were measured and read, the rest of the draft was added: the same key and programs, an extension hashed before images 135-167 were opened (`GEL-3.txt`), the pieces before the copies (`GEL-3b.txt`), the copies before the score (`GEL-4.txt`).
+
+| German model | Pairs | Score | Best of 200 shuffled | 200, equal length | Best of 5,000 |
+|---|---|---|---|---|---|
+| 1. first pages, images 116 left-118 left | 109 | **-2.481** | -3.185 | -3.532 | -3.031 |
+| 2. images 116-134 | 129 | **-2.462** | -3.183 | -3.562 | -3.016 |
+| 3. images 135-167 | 101 | **-2.275** | -3.216 | -3.386 | -3.026 |
+| for information: 116-167 together | 230 | -2.380 | -3.356 | -3.506 | -3.134 |
+
+With a French model the same pages score lower: -3.095 (images 116-134) and -3.118 (images 135-167). The latter is about level with the best of 5,000 shuffled keys (-3.119). The postscript of 25 April alone has 34 pairs, under the 40 required: **not measured by itself**.
+
+**The 15 values from context: no test.** None of these numbers stands in valid text on images 116-167. 827 *negociren* is found once, in struck lines (image 140 right): "vnd auch ich hierinfalls alhier 827 habe". The word fits. It is not counted.
+
+**The copies.** On images 116-134 they agree on every number that is counted. On images 135-167 the coordinator settled ten lines with cipher numbers, in the text or struck, on the image and with the key known (`settled-places-ext.tsv`). One of them matters: on image 141 right both copyists saw two pairs of strokes around 51; they are a sign of insertion, and copy B took them for 11. Three numbers rest partly on the sense: 1030 and 252 in the blotted margin of image 140 right, and 30 on image 167 right.
+
 ## Key (`key.tsv`)
 
 399 numbers: 384 frozen, 15 new. **All 15 come from the context (grade D).** The first 11, from images 055-090:
@@ -112,7 +151,12 @@ In `reading/`, words in bold are in cipher. Every probable, supplied or open wor
 | images 055-090 | 1184 | 1080 | 78 | 22 | 4 | 0.912 | 0.978 |
 | images 091-114 | 948 | 864 | 60 | 18 | 6 | 0.911 | 0.974 |
 | image 115 | 55 | 51 | 3 | 1 | 0 | 0.927 | 0.981 |
-| together | 2187 | 1995 | 141 | 41 | 10 | 0.912 | 0.976 |
+| images 116-134 | 115 | 111 | 3 | 1 | 0 | 0.965 | 0.991 |
+| images 135-166 left | 58 | 54 | 3 | 1 | 0 | 0.931 | 0.982 |
+| postscript, 25 April | 31 | 31 | 0 | 0 | 0 | 1.000 | 1.000 |
+| together | 2391 | 2191 | 147 | 43 | 10 | 0.916 | 0.977 |
+
+The postscript of 25 April is a piece of its own and is marked *read*. The report as a whole stays *read in part*, though images 116-134 alone pass 0.95.
 
 "Sure" means that every number of the word has a value published or written above it at the time, in a volume of the same code. It does not mean that a person has checked it. The clear words are less certain than the numbers. The English translation summarises some long passages without cipher and says where.
 
@@ -124,4 +168,4 @@ In `reading/`, words in bold are in cipher. Every probable, supplied or open wor
 
 ## What remains
 
-The images after 115, for the end of the report; words above the numbers somewhere for 1065, 1013, 403 and 405.
+The postscript of 26 April (images 168 and after); words above the numbers somewhere for 1065, 1013, 403 and 405.

@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "target": "moermann1726c",
- "title": "Bavarian draft from Vienna, 24 April 1726 (BayHStA Gesandtschaft Wien 159, images 055-115): the key of torring1726 and moermann1726 tested and extended; the alliance of Hanover and the succession in the Empire, read in part",
+ "title": "Bavarian draft from Vienna, 24 April 1726 (BayHStA Gesandtschaft Wien 159, images 055-167): the key of torring1726 and moermann1726 tested and extended; the alliance of Hanover and the succession in the Empire, read in part",
  "documents": [
   {
    "id": "wien159-24apr1726",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 055 left-090 right (sheets 2 to 19; incomplete)",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 055 left-090 right (sheets 2 to 19)",
    "date": "24 Apr 1726",
    "year": 1726,
    "country": "Bavaria",
@@ -104,6 +104,108 @@
     "image_quality": "good",
     "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
    }
+  },
+  {
+   "id": "wien159-24apr1726-116",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 116 left-134 right (last page of sheet 31 to first page of sheet 41)",
+   "date": "24 Apr 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 199,
+    "distinct": 90,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien159-24apr1726-116.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/images-116-167/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien159-24apr1726-135",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 135 left-166 left (second page of sheet 41 to the end, sheet 55, and a postscript of the same day)",
+   "date": "24 Apr 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 96,
+    "distinct": 62,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien159-24apr1726-135.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/images-116-167/settled-places-ext.tsv."
+   }
+  },
+  {
+   "id": "wien159-25apr1726",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 166 right-167 right (postscript)",
+   "date": "25 Apr 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 49,
+    "distinct": 32,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien159-25apr1726.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/images-116-167/settled-places-ext.tsv."
+   }
   }
  ],
  "system": {
@@ -117,7 +219,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 290,
+  "distinct_symbols": 300,
   "diacritics": {
    "used": false
   },
@@ -145,7 +247,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No words above the numbers and no decipherment on images 055-115. The dispatch received in Munich was not seen.",
+   "where": "No words above the numbers and no decipherment on images 055-167. The dispatch received in Munich was not seen.",
    "used": false
   },
   "inputs": [
@@ -160,12 +262,16 @@
    "verification/tools/mesures159.py",
    "verification/tools/batir159.py",
    "verification/images-091-114/tools/mesures159c.py",
-   "verification/images-091-114/tools/batir159c.py"
+   "verification/images-091-114/tools/batir159c.py",
+   "verification/images-116-167/tools/mesures159d.py",
+   "verification/images-116-167/tools/mesures159d_ext.py",
+   "verification/images-116-167/tools/batir159d.py",
+   "verification/images-116-167/tools/batir159d_ext.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-25",
   "last_date": "2026-12-25"
  },
@@ -227,6 +333,35 @@
   },
   {
    "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Images 116-134, key of 399 numbers frozen before the images were opened, guessed values left out: score -2.481 on the first 109 pairs (best of 200 shuffled keys -3.185), -2.462 on all 129 (-3.183). Images 135-167, same key, pages chosen before the copies: -2.275 on 101 pairs (-3.216).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The 15 values given from the context: none of these numbers stands on images 116-167 outside struck lines, so nothing was measured.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Images 116-167, to the end of the report, and two postscripts: 204 cipher words, 196 sure, 6 probable, 2 supplied, 0 open. No new value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
    "kind": "literature search",
    "what": "Repository, pull requests, issues, one web search: no earlier reading found. A book, Der Staatsmann, whose notes cite reports of Mörmann of 1726, was not consulted, nor DECODE and Cryptiana.",
    "result": "partial"
@@ -238,7 +373,7 @@
   "method": "read with known key",
   "method_basis": "384 of 399 values from torring1726 and moermann1726; 15 new from the context.",
   "first_break": false,
-  "key_evidence": "The frozen key, without its guessed values, scores -2.598 on 1619 pairs of numbers without decipherment (best of 200 shuffled keys -3.457), and -2.494 on 1130 pairs of the next pages (-3.317). The 15 values from context have no such evidence.",
+  "key_evidence": "The frozen key, without its guessed values, scores -2.598 on 1619 pairs of numbers without decipherment (best of 200 shuffled keys -3.457), -2.494 on 1130 pairs of images 091-114 (-3.317), -2.462 on 129 pairs of images 116-134 (-3.183) and -2.275 on 101 pairs of images 135-167 (-3.216). The 15 values from context have no such evidence.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -249,7 +384,7 @@
   "provenance": "contributed",
   "codes_open": {
    "open": 4,
-   "total": 290,
+   "total": 300,
    "tokens_open": 11
   },
   "credits": [
@@ -271,9 +406,9 @@
     "blocker": "open-codes"
    },
    {
-    "item": "the end of the report, after image 115",
+    "item": "further postscripts, images 168 and after",
     "blocker": "workable",
-    "detail": "images 116 and after were not at hand at reading size"
+    "detail": "a postscript with the archive note 26 April 1726 begins on image 168 right, with cipher; seen only as a small picture"
    },
    {
     "item": "dispatch as received in Munich",
@@ -333,6 +468,54 @@
     "holes": 4,
     "read_share": 0.927,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien159-24apr1726-116",
+    "label": "Mörmann to Karl Albrecht, 24 April 1726, sheets 31 to 41",
+    "transcription": "transcription/wien159-24apr1726-116.txt",
+    "decryption": "decryption/wien159-24apr1726-116.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien159-24apr1726-116.md",
+    "translation": "reading/wien159-24apr1726-116_en.md",
+    "summary": "Saint-Saphorin's last answer; the negotiation is held to be broken off, and another begins with Sinzendorff; how Eugene, Sinzendorff and Starhemberg are said to differ; talk of further treaties of the Emperor with Spain; Bavaria's conditions for joining the peace of Vienna. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 115,
+    "holes": 4,
+    "read_share": 0.965,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien159-24apr1726-135",
+    "label": "Mörmann to Karl Albrecht, 24 April 1726, sheet 41 to the end, with a postscript",
+    "transcription": "transcription/wien159-24apr1726-135.txt",
+    "decryption": "decryption/wien159-24apr1726-135.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien159-24apr1726-135.md",
+    "translation": "reading/wien159-24apr1726-135_en.md",
+    "summary": "Talks with Prince Eugene and Starhemberg on Bavaria's conditions. In cipher: what is known of Mörmann's dealings with the {French} and English ministers; no proposal made for a marriage of Bavaria with the Emperor's eldest daughter; no alliance with England or Hanover. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 58,
+    "holes": 4,
+    "read_share": 0.931,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien159-25apr1726",
+    "label": "Mörmann to Karl Albrecht, 25 April 1726, postscript",
+    "transcription": "transcription/wien159-25apr1726.txt",
+    "decryption": "decryption/wien159-25apr1726.txt",
+    "language": "de",
+    "state": "read",
+    "reading": "reading/wien159-25apr1726.md",
+    "translation": "reading/wien159-25apr1726_en.md",
+    "summary": "Saint-Saphorin on what the late Elector told him: a claim on Austria; Bavaria could not accept the Imperial dignity for want of means, but could if the Emperor died without princes and Bavaria took Austria.",
+    "cipher_markup": "**",
+    "cipher_words": 31,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "All cipher words sure; two clear words are doubtful. reading_review is left to the reviewer."
    }
   ],
   "key_file": "key.tsv"
