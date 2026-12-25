@@ -147,7 +147,7 @@ retained copy in the legation records, or the record copy, if one survives.
 - 451 (0121 right, line 10, *prudent*) - read: 451; checked: image, decode, transcription (the second reader had 457; the last stroke hooks onto the 5, as in 151 on line 19, and stays on the line, where his 7 runs below it)
 - 567 (0121 right, line 2, *positively*) - read: 567; checked: image, decode, transcription (second reader the same; the last figure is clogged, 569 possible)
 - 649 (0136 right, line 2, *termination*) - read: 649; checked: image, decode, transcription (first read 644; the last figure has a tail below the line, which his 4 never has)
-- 1433 (0136 right, line 8, *translation*) - read: 1433; checked: image, transcription (a stroke of the clerk's crosses it; 1433 is clear in the same word on 0137)
+- 1433 (0136 right, line 8, *translation*) - read: 1433; checked: image, decode, transcription (a stroke of the clerk's crosses it; 1433 is clear in the same word on 0137)
 - 736 (0222 line 1) - read: 736; checked: image, decode, transcription (739 corrected by the writer to 736)
 - 1535 (0121 right, line 17, *financial*) - read: 1535; checked: image, decode, transcription (written over)
 

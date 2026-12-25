@@ -75,8 +75,9 @@ Re-inspecting the full cipher block on `I.301.8.660/1 p. 12` at 220 DPI resolved
 
 ## Transcription doubts
 
-- **Irregular-length reception groups (`d d`, `orived`, `otep`, `o ilrst`, `cchdle`, `oeie`, `nt`)**: Retained verbatim in `page012.txt` and normalized in `key.json` to the indicator length `393`; checked: 220-DPI image, column alignment, decode.
-- **Overstruck letters (`vsaie`, `mmnkk`, `cmrtd`, `sicii`, `vejmb`)**: Checked at 220 DPI (see audit table above); retained as inked.
+- `d d`, `orived`, `otep`, `o ilrst`, `cchdle`, `oeie`, `nt` (groups that do not have five letters) - read: as typed in `page012.txt`, brought to 393 letters in `key.json`; checked: image (220 DPI), decode; no second copy of the message exists
+- `vsaie`, `mmnkk`, `cmrtd`, `sicii` (overstruck letters) - read: v, m, c and m, i; checked: image (220 DPI), decode
+- `vejmb` (overstruck fourth letter) - read: m; checked: image (220 DPI), decode; a u would suit the dative *Эйдуку*, m is kept as inked
 
 ## Remaining gaps
 

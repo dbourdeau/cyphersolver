@@ -92,7 +92,7 @@
 
 <h2 id="check"><span class="num">03</span> How sure it is</h2>
 <ul>
-<li>The column order scores 1.33 per letter on a scale where the best of 39 fits to shuffled text reaches &minus;0.24. The width of 26 was chosen on the same message, so this is a weak test on its own.</li>
+<li>The column order scores 1.33 per letter on a scale where the best of 39 fits to shuffled text reaches &minus;0.24. The width of 26 was chosen on the same message, so this is a weak test on its own. Feng-Yi (Hamilton) Wang compared the order with 5,000 random orders by the share of common Russian letter pairs (<a href="https://github.com/dbourdeau/cyphersolver/pull/3893" rel="noopener">pull request 3893</a>): none came as high, but the order came from the same message, so this shows only that the output is Russian.</li>
 <li>The print confirms the message over its whole length.</li>
 <li>The count is strict: a word with one wrong letter is a hole. So <i>KIR</i> for <i>MIR</i> (peace) counts as not read. 27 of the 30 holes are of this kind, one has a letter that cannot be made out, and two differ only in spelling from the print.</li>
 <li>Two AI transcriptions agree on all 874 letters. Our review did not compare them with the scan, and no person has checked them.</li>

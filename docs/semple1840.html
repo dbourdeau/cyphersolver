@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>James Semple to John Forsyth, Bogot&aacute;, 1840: three coded passages</title>
+<meta name="description" content="Three passages in the State Department code from the American charg&eacute; in Bogot&aacute;, 1840: Venezuela and Ecuador may each take a slice of New Granada, and Britain offers the government ships and soldiers.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">1208 1102 1401 665 668 969 748 684 1349 464 831 1300 130 1426 1386 229 713 1155<br>Generals Paiz and Flores are both very determined in their purposes</div>
+  <p class="kicker">Bogot&aacute; &rarr; Washington &middot; State Department code &middot; June to November 1840 &middot; known key applied</p>
+  <h1>James Semple to John Forsyth, Bogot&aacute;, 1840</h1>
+  <p class="sub">The American charg&eacute; writes in code what he would not say openly about New Granada&rsquo;s neighbours and the British.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; complete, 101 of 103 cipher words</span></p>
+<dl>
+  <dt>The document</dt><dd>Three despatches of James Semple, American charg&eacute; d&rsquo;affaires in New Granada (now Colombia and Panama), to Secretary of State John Forsyth, each with one coded passage: 155 groups in all.</dd>
+  <dt>Where</dt><dd>National Archives, Washington, RG 59, Despatches from U.S. Ministers to Colombia, microfilm T33 roll 9, frames 0247, 0249 and 0270.</dd>
+  <dt>The cipher</dt><dd>The State Department&rsquo;s code of 1,600 numbers for words, syllables and letters, in which 1385 is <i>the</i>.</dd>
+  <dt>How it was deciphered</dt><dd>With the State Department&rsquo;s own code sheet, which survives.</dd>
+  <dt>What they say</dt><dd>Generals P&aacute;ez and Flores want to enlarge their states at New Granada&rsquo;s cost. The British are behind its refusal to talk about American claims, and have offered it ships and soldiers.</dd>
+  <dt>Read before</dt><dd>Yes. A clerk wrote the words on the pages in 1840.</dd>
+  <dt>Still open</dt><dd>Two words, where Semple wrote a wrong number.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with Claude: found the passages; transcription and reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/3764" rel="noopener">PR #3764</a>).</dd>
+</dl>
+</div>
+
+<h2 id="passages"><span class="num">01</span> The three passages</h2>
+<figure data-credit="National Archives and Records Administration, RG 59, Despatches from U.S. Ministers to Colombia, microfilm T33 roll 9, frame 0270, via catalog.archives.gov (no known restrictions); cropped"><img src="semple1840_no29.jpg" width="1100" height="727" alt="Rows of handwritten numbers beginning 1385 777 1027 829 1517, with the words The British Charg&eacute; d&rsquo;Affaires is written above them in another hand" loading="lazy">
+<figcaption>The passage of 21 November 1840. A clerk in Washington wrote the words between the lines of numbers.</figcaption></figure>
+<figure class="creveal" data-src="reveal/semple1840.json"></figure>
+<h3>No. 25, June 1840</h3>
+<blockquote><p>Generals Paiz and Flores are both very determined in their purposes, and it is thought they will join their counsels and arms in order to enlarge the two small states by each taking a rich slice from New Granada.</p></blockquote>
+<h3>No. 26, 1 July 1840</h3>
+<blockquote><p>I have no hesitation to say that this determination has been [produced] by British influence, and a promise of protection in case force is applied to compel a settlement.</p></blockquote>
+<h3>No. 29, 21 November 1840</h3>
+<blockquote><p>The British charge des affairs is taking an open and active part in [favor] of the present government; and, I have reason to believe, has offered ships and soldiers to reduce the coast to subjection.</p></blockquote>
+<p>Square brackets mark the two words that the numbers do not give.</p>
+
+<h2 id="background"><span class="num">02</span> What it is about</h2>
+<p>New Granada was in a civil war, the War of the Supremes (1839&ndash;1842). Jos&eacute; Antonio P&aacute;ez led Venezuela and Juan Jos&eacute; Flores led Ecuador, the two smaller states that had come out of old Colombia with it. &ldquo;This determination&rdquo; is New Granada&rsquo;s refusal, told in clear just before, to negotiate on American claims against old Colombia. &ldquo;The coast&rdquo; is the Caribbean coast, which had risen against President M&aacute;rquez.</p>
+
+<h2 id="code"><span class="num">03</span> What the code adds</h2>
+<p>The clerk&rsquo;s words are nearly right. The numbers correct them in three places:</p>
+<table>
+<thead><tr><th>Despatch</th><th>The clerk</th><th>The code</th></tr></thead>
+<tbody>
+<tr><td>No. 25</td><td>armies</td><td>arms</td></tr>
+<tr><td>No. 25</td><td>a slice</td><td>a rich slice</td></tr>
+<tr><td>No. 29</td><td>charg&eacute; d&rsquo;affaires</td><td>charge des affairs</td></tr>
+</tbody>
+</table>
+<p>The next year <a href="vail1841.html">Aaron Vail in Madrid</a> used the same code, and so did <a href="everett1825.html">Alexander Everett</a> before him.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>The sheet gives 100 of 103 words as written. In one more, <i>determination</i>, one figure of one group is wrong and the rest of the word is there; under our rules it counts, which makes 101 (98.1%).</li>
+<li>With the values of the sheet shuffled 500 times, no shuffle gave more than 6 words.</li>
+<li>A second AI reader copied 9 of the 25 coded lines without seeing the first copy, and found the same 54 numbers. An AI agent for this project then compared all 25 lines with the film: no difference. No person has checked the numbers.</li>
+<li>The clerk&rsquo;s words were in view while the numbers were copied. The count uses only what the code sheet gives.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<ul>
+<li><b>222 in No. 26</b> gives <i>produces</i>, where the sense and the clerk have <i>produced</i>.</li>
+<li><b>1318 in No. 29</b> gives <i>before</i>, where the clerk has <i>favor</i> (318). The first stroke is thin and may not be a figure.</li>
+<li>The day of No. 25 in June was not read.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>National Archives and Records Administration, RG 59, microfilm T33 roll 9, <a href="https://catalog.archives.gov/id/189276800" rel="noopener">catalogue item 189276800</a>.</li>
+<li>The code sheet: Weber&rsquo;s WE028, transcribed by Andrew Beling, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/morris1813">targets/morris1813</a>.</li>
+<li>Not seen: W. R. Manning, <i>Diplomatic Correspondence of the United States: Inter-American Affairs, 1831&ndash;1860</i>, vol. V (1935), which may print these despatches.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/semple1840">targets/semple1840</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

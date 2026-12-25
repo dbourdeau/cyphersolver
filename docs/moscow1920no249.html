@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moscow to Viktor Kopp in Berlin, no. 249, 22 October 1920</title>
+<meta name="description" content="A SALAMBO radiogram from Moscow to the Soviet envoy in Berlin: Kopp&rsquo;s own message never arrived, and he must repeat it. 45 of 71 cipher words stand exactly as received.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">sanom rosvp oiomp &hellip;<br>vypishete lejave o vashem radio &hellip;</div>
+  <p class="kicker">Moscow &rarr; Berlin &middot; SALAMBO columnar transposition, 21 columns &middot; 22 October 1920 &middot; known key applied</p>
+  <h1>Moscow to Viktor Kopp in Berlin, no. 249, 22 October 1920</h1>
+  <p class="sub">The message that Kopp sent about couriers and specialists did not arrive. Moscow asks for it again.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; partial, 45 of 71 cipher words</span></p>
+<dl>
+  <dt>The document</dt><dd>An unsigned radiogram from Moscow to Viktor Kopp, Soviet representative in Berlin, Unter den Linden 11. Polish listeners took it down.</dd>
+  <dt>Where</dt><dd>Central Military Archives, Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.660, part 1, PDF page 12, lower message.</dd>
+  <dt>The cipher</dt><dd>A transposition: Russian in Latin letters, written in rows of 21 and sent column by column. SALAMBO is the name of the system in the heading.</dd>
+  <dt>How it was deciphered</dt><dd>The indicator 49393 begins with 49, like that of <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/chicherin1920no7276">no. 7276</a> (49266). The same order of columns fits.</dd>
+  <dt>What it says</dt><dd>Lezhava, of the Commissariat of Foreign Trade, did not get Kopp&rsquo;s radiogram. Kopp is to repeat it and say when it was sent.</dd>
+  <dt>Still open</dt><dd>26 words damaged in reception: 21 are corrected in brackets, 5 are left open.</dd>
+  <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang, with AI: transcription and reading (PRs <a href="https://github.com/dbourdeau/cyphersolver/pull/3601" rel="noopener">#3601</a> and <a href="https://github.com/dbourdeau/cyphersolver/pull/3870" rel="noopener">#3870</a>). Andrew Beling: the order of the columns, from no. 7276.</dd>
+</dl>
+</div>
+
+<h2 id="message"><span class="num">01</span> The message</h2>
+<figure class="creveal" data-src="reveal/moscow1920no249.json"></figure>
+<blockquote><p>You write to Lezhava about your radiogram [with the proposal] to replace the dispatch of the [aviation] [and] [artillery] [commission] in sending both two [couriers] and two [specialists], and when this radiogram was [sent], [inform] [us]. Lezhava [...] we did not receive [it]; [repeat] what the matter is.</p>
+<p>Tell [Eiduk] [...] [other] [Centroevak] [...] were not handed over [to Narkomindel] but were forwarded to him at [Sovnarkhoz]. If he did not receive [...] it is necessary to report immediately about this [in order] to [clarify] where [the money] is.</p></blockquote>
+<p>Square brackets mark corrected words; dots mark words left open. The first sentence is rough. From &ldquo;we did not receive&rdquo; on, the Russian runs well. Narkomindel is the Commissariat of Foreign Affairs, Centroevak the evacuation office, and Sovnarkhoz an economic council.</p>
+
+<h2 id="cipher"><span class="num">02</span> How the cipher works</h2>
+<p>The clerk wrote 393 letters in rows of 21, then sent the columns one after another in a secret order. With the order known, the rows can be written out again. The seventh row, for example:</p>
+<p><code>l i s t o i k o g d a e t o r a d i o b y</code></p>
+<p>That is the end of a word, then <i>i kogda eto radio by[lo]</i>, &ldquo;and when this radiogram was&rdquo;. Andrew Beling had found the order on Chicherin&rsquo;s dispatch no. 7276 of 1 November 1920. All 21 columns fit here without a change. The same system, with other orders, is on the pages for <a href="moscow1920no356.html">no. 356</a> and <a href="chicherin1920no6985.html">no. 6985</a>.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>45 of 71 words (63.4%) stand letter for letter in the message as received. The other 26 have wrong or missing letters, and there is no second copy to correct them from.</li>
+<li>The columns were put in 5,000 random orders. None came near the right one in a comparison with ordinary Russian (12.5 standard deviations apart).</li>
+<li>The contributor checked the odd groups on an enlarged scan. An AI reviewer for this project saw two of them on the sheet: the opening group <i>sanom</i> and the group <i>ahrcn</i>. No person has checked the message.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>Five words, and the exact form of 21 others. The Moscow file copy, or a second interception, would settle them; neither has been found. The message is not in volume III of the Soviet diplomatic documents (<i>Dokumenty vneshney politiki SSSR</i>), as far as the contributor searched.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>CAW-WBH I.301.8.660, part 1, page 12, <a href="https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=12" rel="noopener">archived scan</a>. The image is linked, not shown.</li>
+<li>The order of the columns: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/chicherin1920no7276">targets/chicherin1920no7276</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/moscow1920no249">targets/moscow1920no249</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

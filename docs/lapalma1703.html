@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Willem de la Palma to the Chamber of Amsterdam, Elmina, 1703</title>
+<meta name="description" content="Three letters in cipher from the Dutch Gold Coast, deciphered between the lines in 1703. New here: the key, 25 rows for a simple substitution, and a test that narrowly missed its bar.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">b cw66qx xwqe dcqb22v6qx, t22 gvs: plt: %3dez: 7g66qx<br>wy willen niet twyffelen off uw gro: achtb: zullen</div>
+  <p class="kicker">Elmina &rarr; Amsterdam &middot; simple substitution &middot; January to April 1703 &middot; key from adjacent plaintext</p>
+  <h1>Willem de la Palma to the Chamber of Amsterdam, Elmina, 1703</h1>
+  <p class="sub">The head of the Dutch forts on the Gold Coast asks for ships and goods. The text was known; the key is new.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Already deciphered in 1703 &middot; key from adjacent plaintext</span></p>
+<dl>
+  <dt>The document</dt><dd>Three letters of Willem de la Palma, director-general of the Dutch West India Company on the Gold Coast, to the Chamber of Amsterdam: 16 January, 8 March and 23 April 1703.</dd>
+  <dt>Where</dt><dd>Nationaal Archief, The Hague, 1.05.01.02, inv. 484, scans 226 to 231. Clear copies of the first and third: inv. 1284, scans 5 to 7.</dd>
+  <dt>The cipher</dt><dd>One sign for one letter, with two signs each for <i>e</i>, <i>a</i> and <i>n</i>. The signs are ordinary letters and figures.</dd>
+  <dt>Read before</dt><dd>Yes. A clerk of the time wrote the decipherment under every line.</dd>
+  <dt>What is new</dt><dd>The key, rebuilt from that decipherment, and a transcription of the cipher.</dd>
+  <dt>What they say</dt><dd>No goods, so no gold: the traders go home with it. Two interlopers are doing the business. Many people are sick or dying.</dd>
+  <dt>Still open</dt><dd>Some look-alike signs. A coded letter of 1710 that the Company could not read has not been found.</dd>
+  <dt>Credit</dt><dd>Brice Dudout, with Claude: found the letters; transcription, key and tests (<a href="https://github.com/dbourdeau/cyphersolver/pull/3735" rel="noopener">PR #3735</a>).</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letters</h2>
+<figure data-credit="Nationaal Archief, The Hague, 1.05.01.02, inv. 484, scan 226 (CC0); cropped"><img src="lapalma1703_letter1.jpg" width="1100" height="641" alt="Lines of cipher in an ordinary hand beginning b cw66qx xwqe, each with Dutch words written small underneath: wy willen niet twyffelen" loading="lazy">
+<figcaption>The letter of 16 January 1703. Under each line of cipher stands the decipherment of the time.</figcaption></figure>
+<figure class="creveal" data-src="reveal/lapalma1703.json"></figure>
+<p>On 16 January De la Palma has sent for ships and cargo again and again:</p>
+<blockquote><p>&hellip; we are wholly bare of these, and to our great sorrow must watch the traders go back with their gold. To this is added the arrival of two interlopers, &hellip; which have been on the Coast only about three months and mean to return within a few days with a handsome purse of gold.</p></blockquote>
+<p>Interlopers were ships that traded against the Company&rsquo;s monopoly. One of them carried this letter home.</p>
+<p>The chest holds 500 marks of gold and more than 20,000 pounds of ivory. &ldquo;Sickness and mortality are very great here.&rdquo; On 8 March the complaint is the same. One report in that letter concerns the slave trade: a ship trading on the coast already has 300 enslaved people on board, and a French ship of 36 guns is disturbing its business. On 23 April two ships have arrived, and all their goods are sold.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The signs look like ordinary writing, but the letters have changed places. Some are simply swapped: <i>p</i> stands for <i>g</i> and <i>8</i> for <i>p</i>; <i>e</i> for <i>t</i>, <i>t</i> for <i>o</i> and <i>o</i> for <i>m</i>. One sign, <i>g</i>, does duty for <i>u</i>, <i>v</i> and <i>q</i>. So <code>cw66qx</code> is <i>willen</i>. Numbers are written openly.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li><b>The announced test was missed twice, narrowly.</b> The key of the first letter alone was applied to the third and compared with the clear copy. 85% of the letters had to agree; it was 80.8% on small images and 84.7% on large ones. The best of 2,000 shuffled keys reached 34% and 33%.</li>
+<li>We give no share of words for this page, since the text comes from the clerk of 1703.</li>
+<li>The copies were made by AI agents. An AI reviewer compared the start of the first letter with the scan. No person has checked them.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li>The signs for <i>l</i> and <i>y</i> (6 and b), and for <i>k</i> and <i>d</i> (5 and s), look alike. Someone who knows the hand could settle them.</li>
+<li>In 1710 the Company could not read a letter of 21 February from director-general Adriaan Schoonheit, &ldquo;mostly in Caracters&rdquo;. If it turns up, this key should be tried on it.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Nationaal Archief, The Hague, 1.05.01.02, inv. 484, <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/484/file/NL-HaNA_1.05.01.02_484_0226" rel="noopener">scan 226</a>; inv. 1284 (clear copies); inv. 55 (resolutions on Schoonheit&rsquo;s letter).</li>
+<li>Not seen: Albert van Dantzig&rsquo;s editions of Dutch sources on the Guinea Coast, which use De la Palma&rsquo;s letters of these years and may print some of them.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/lapalma1703">targets/lapalma1703</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

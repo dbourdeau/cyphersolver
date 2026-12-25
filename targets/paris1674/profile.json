@@ -627,6 +627,11 @@
         "note": "Doubtful figures measured on the scans: 178 of 207 words, from 155; key values 135, 154, 168, 193 and 199 corrected; reading and translation of the five later pieces revised. With Claude Opus 5.6 (issue #3859, CC BY 4.0)."
       }
     ],
-    "notes": "No solution is claimed for the pieces known in clear at the time (0006, 0007, 0004 left, 0076). Scan 0007 is decoded, not read: fewer than 60% of its cipher words are certain."
+    "notes": "No solution is claimed for the pieces known in clear at the time (0006, 0007, 0004 left, 0076). Scan 0007 is decoded, not read: fewer than 60% of its cipher words are certain.",
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "weak",
+      "notes": "docs/_validate.py was not run: words in several languages, codes and slips of the writer. The verdict rests on two tests against clear texts of the time, with the rules fixed first: scan 0007 passed (231 of 240 numbers, 96.2%); scan 0019, with the extended table, missed its bar (40 of 48, 83.3% against 90%) but was far above every shuffled table (best 39.6%). The table has not passed a test since."
+    }
   }
 }

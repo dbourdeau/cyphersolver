@@ -118,6 +118,8 @@ Mrs. Russell's health.
 - `python docs/_replay.py russell1811`: 406 words exact, 15 marked, none unmarked. It sets aside 78 words that hold a number
   without a value, so its percentage is not the share read.
 - No person has checked the transcription or the reading.
+- 25 December 2026: the AI agent that wrote the page compared lines 1 to 9 of frame 0313 with the film, with the transcription in
+  view: no difference.
 
 ## Remaining gaps
 

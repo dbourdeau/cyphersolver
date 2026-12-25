@@ -6,7 +6,7 @@ Te nas wiesci dochodza z Rygi y z Hamburku, ze sie Szwedzi armuią y iusz to trz
 
 Ia radze, zeby tey sciany ku morzu nie zostawowac ogoloconey, bo daleko z pod Lwowa bedzie do Gd. anska sie wracac.
 
-Sam [… MM Pan] zdrowie swoie miey na pieczy y nie kozdem duchowi wierz. Cur{f}irst pewnie tu ma bydz in Augusto.
+Sam [… MM Pan] zdrowie swoie miey na pieczy y nie kozdemu duchowi wierz. Cur{f}irst pewnie tu ma bydz in Augusto.
 
 ## Modern Polish reading (for reading only)
 

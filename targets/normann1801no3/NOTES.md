@@ -2,7 +2,7 @@
 
 **The decisive measure announced beforehand failed**, through a mistake of ours in the order of the pages; it stands as failed (see Test).
 
-Status: already known in clear, for thirteen of the fourteen pieces. What this folder adds is that the table of `targets/normann1801` (HStA Stuttgart, A 16 a Bü 402), used unchanged, also opens the ciphered reports of January to April 1801 in Bü 707. No 3 is given with an edited reading (117 cipher words, all in the clear copy of the time). For the fourteenth piece, a seven-word postscript to No 17 (9 Feb 1801), no clear was seen; it is read in part (5 of 7).
+Status: no write-up of its own: these pieces are on the page of `normann1801no74` (docs/normann1801no74.html). Already known in clear, for thirteen of the fourteen pieces. What this folder adds is that the table of `targets/normann1801` (HStA Stuttgart, A 16 a Bü 402), used unchanged, also opens the ciphered reports of January to April 1801 in Bü 707. No 3 is given with an edited reading (117 cipher words, all in the clear copy of the time). For the fourteenth piece, a seven-word postscript to No 17 (9 Feb 1801), no clear was seen; it is read in part (5 of 7).
 
 Contributed by Brice Dudout, with Claude Opus 5.6 agents, 25 Dec 2026. No human palaeographer checked the copies.
 

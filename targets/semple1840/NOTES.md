@@ -72,6 +72,8 @@ Páez is spelt `1102 1401 665`, *pa-i-z*.
 - An AI agent made the transcription. A second one, without opening it, transcribed 9 of the 25 coded lines, drawn at random
   from all three despatches: 54 numbers, no difference. It then looked at every word that is not a plain hit on the enlarged
   image. No person has checked the groups yet.
+- 25 December 2026: the AI agent that wrote the page compared all 25 lines with the film (frames 0247, 0249 and 0270), with the
+  transcription in view: no difference.
 - *Determination* counts under the one-digit slip rule (README Conventions): 839 is *dig*, 831 is *det*, and the rest of the
   word is there. Without that rule the count is 100 of 103, 0.971. The eight groups that stand for stops are not counted.
 - With the values of the sheet shuffled 500 times, no shuffle gave more than 6 of the words as written (mean 0.05).
@@ -92,8 +94,8 @@ Páez is spelt `1102 1401 665`, *pa-i-z*.
 
 ## Transcription doubts
 - 1318 (0270 line 3) - read: 1318; checked: image, decode, transcription (thin first stroke; 318 possible)
-- 839 (0249 line 2) - read: 839; checked: image, transcription (clear; kept against the sense)
-- 222 with the plural mark (0249 line 3) - read: 222; checked: image, transcription (clear; kept against the sense)
+- 839 (0249 line 2) - read: 839; checked: image, decode, transcription (clear; kept against the sense)
+- 222 with the plural mark (0249 line 3) - read: 222; checked: image, decode, transcription (clear; kept against the sense)
 
 ## Related
 `../vail1841`: Vail in Madrid, 1841, in the same code.

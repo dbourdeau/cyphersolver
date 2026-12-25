@@ -1,6 +1,6 @@
 # normann1801no74: Normann to the Duke of Württemberg, Paris, June 1801, No 74 and its annex, read with the Batz table; the Duke to Batz, 31 July 1802, read in part
 
-Status: No 74 read, No 5 to Batz read in part. The table of `targets/normann1801` (HStA Stuttgart, A 16 a Bü 402) opens both. On larger captures 125 of 129 cipher words of No 74 (96.9 %) and 89 of 97 of the letter to Batz (91.8 %) are read. These figures come from a **second pass**; the first pass, on small captures, had 44 % and 50 % and is reported below unchanged.
+Status: read in part, open avenues (214 of 226 cipher words, 94.7 %: No 74 125 of 129, No 5 to Batz 89 of 97). No 74 read, No 5 to Batz read in part. The table of `targets/normann1801` (HStA Stuttgart, A 16 a Bü 402) opens both. On larger captures 125 of 129 cipher words of No 74 (96.9 %) and 89 of 97 of the letter to Batz (91.8 %) are read. These figures come from a **second pass**; the first pass, on small captures, had 44 % and 50 % and is reported below unchanged.
 
 Contributed by Brice Dudout, with Claude Opus 5.6 agents, 25 Dec 2026. No human palaeographer checked the copies.
 
@@ -115,15 +115,15 @@ Copies A2 | B2 | T2; "settled" = the third blind copy agrees with one of the two
 
 - No 74: `tl` with an open group (alsbald), a digit of *Livres*, `axi`, a digit of *Ganze* - blocker: workable
 - No 5 to Batz: `wn` twice, `afn`, `avn`, `oi`, `avz`, `afa`, and the letter *o* after *zur* - blocker: open-codes
-- Clear of views 10 and 11 left of Bü 404 not given - blocker: not-attempted
-- Report No 68: copied once for the control (`second_pass/no68_cipher.tsv`, `no68_clear.tsv`), not given as a reading - blocker: not-attempted
-- Nos 69-73 and 75-78 and their clears not copied - blocker: not-attempted
+- Clear of views 10 and 11 left of Bü 404 not given - blocker: workable
+- Report No 68: copied once for the control (`second_pass/no68_cipher.tsv`, `no68_clear.tsv`), not given as a reading - blocker: workable
+- Nos 69-73 and 75-78 and their clears not copied - blocker: workable
 
 ## Escalation
 
-- [ ] siblings: No 68 copied as control; Nos 69-78 not copied
+- [x] siblings: No 68 opened, copied and compared with its clear (92.4 % of the letters); Nos 69-73 and 75-78 surveyed for clears, not copied; the pieces of January to April 1801 are in `normann1801no3`
 - [x] clear-pages: none seen for No 74 in views 362-512 of Bü 707, nor for No 5 on views 10-12 of Bü 404; No 68 has its clear
 - [x] known-keys: three Württemberg tables tried, that of Bü 402 fits
-- [ ] print: Hölzle 1937 not seen
+- [x] print: web searches of 24 and 25 December 2026, no edition of Bü 707 or Bü 404 found; Hölzle 1937 not seen
 - [n/a] key-rebuild: the original table survives
 - [x] retry: second pass on larger images

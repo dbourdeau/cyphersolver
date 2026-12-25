@@ -1,6 +1,6 @@
 # Sanguszko archive 1662: anonymous enciphered letter, 31 July 1662 (catalogue 443)
 
-Status: read in part (class unchanged; 25 Dec 2026: sure words only 68 of 71, 95.8%, after one independent human reader judged V2 group 11 a variant of the ordinary O; 18 Nov 2026: 67 of 71, 94.4%). Was read (Brice Dudout, 29 Oct 2026; 71 of 71 words read in their sense, 67 certain, 3 probable, 1 restored, 0 unresolved; Daniel Bourdeau's 95% rule).
+Status: read (25 Dec 2026: sure words only 68 of 71, 95.8%, with Gdańska counted as one word, after one independent human reader judged V2 group 11 a variant of the ordinary O; 18 Nov 2026: 67 of 71, 94.4%). Was read (Brice Dudout, 29 Oct 2026; 71 of 71 words read in their sense, 67 certain, 3 probable, 1 restored, 0 unresolved; Daniel Bourdeau's 95% rule).
 
 Contributed by Brice Dudout (Europe chiffrée), 29 Oct 2026. Published write-up (local, to be pushed when the GitHub account is restored):
 https://bdudout.github.io/europe-chiffree/en/documents.html#asang-1662

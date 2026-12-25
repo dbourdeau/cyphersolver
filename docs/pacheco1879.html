@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Carlos Pacheco to the Minister of War, Cuernavaca, 1879</title>
+<meta name="description" content="Four telegrams with words in cipher from Cuernavaca, 1879, with their clear texts in the same file. New here: the key, a tidy table of three rows, tested on a telegram kept back.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">17 27 34 20 77 18 35 47 50 39 13 33<br>entre fuerzas</div>
+  <p class="kicker">Cuernavaca &rarr; Mexico City &middot; two-figure numbers for letters &middot; January to July 1879 &middot; key from adjacent plaintext</p>
+  <h1>General Carlos Pacheco to the Minister of War, Cuernavaca, 1879</h1>
+  <p class="sub">A man sent without a charge, village gossip, and two columns that must not run into each other. The texts were known; the key is new.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Already deciphered in 1879 &middot; key from adjacent plaintext</span></p>
+<dl>
+  <dt>The document</dt><dd>Four telegrams of General Carlos Pacheco to the Minister of War, 22 and 31 January, 30 June and 1 July 1879. Some words are in cipher, the rest is open.</dd>
+  <dt>Where</dt><dd>Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, Mexico City, exp. XI/481.4/11800, on Mem&oacute;rica M&eacute;xico.</dd>
+  <dt>The cipher</dt><dd>Two-figure numbers, one for each letter. Each letter has three numbers, 30 apart.</dd>
+  <dt>Read before</dt><dd>Yes. The clear texts of 1879 are in the same file.</dd>
+  <dt>What is new</dt><dd>The key, which is not in the file, and a test of it.</dd>
+  <dt>What they say</dt><dd>Pacheco asks what to do with a man who was sent there by order, reports on a colonel among the Indians, and hunts two men, Carre&oacute;n and Rubio.</dd>
+  <dt>Still open</dt><dd>Seven words with a wrong or doubtful number. The clear texts give them.</dd>
+  <dt>Credit</dt><dd>Brice Dudout, with Claude: transcription, key and test (<a href="https://github.com/dbourdeau/cyphersolver/pull/3914" rel="noopener">PR #3914</a>).</dd>
+</dl>
+</div>
+
+<h2 id="telegram"><span class="num">01</span> Two columns after the same men</h2>
+<figure class="creveal" data-src="reveal/pacheco1879.json"></figure>
+<p>On 30 June Pacheco knows that Carre&oacute;n and Rubio are at Ecatzingo, near Chalco, with thirty or forty men, and sends a force after them, &ldquo;even if it is outside the State&rdquo;. The next day:</p>
+<blockquote><p>To avoid confusion between forces that are marching on Carre&oacute;n and Rubio, I inform you that I have sent a picket of fifty [?infantry] [?men] and a cavalry section of twenty, which act separately in combination.</p></blockquote>
+
+<h2 id="january"><span class="num">02</span> January: an unexpected arrival and a colonel</h2>
+<p>On 22 January a man arrives under orders, and the general does not know why:</p>
+<blockquote><p>I am surprised to receive Vicente Llemas, sent by order of yourself. There is no liability to [?enforce] against him. What do I do with him?</p></blockquote>
+<p>On 31 January Colonel Donaciano Gonz&aacute;lez is living in the villages of Jonacatepec. There is &ldquo;nothing serious&rdquo;, but there are &ldquo;gossip and alarms because of his relations [?with] the Indians&rdquo;.</p>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<p>The table has three rows of ten letters. Every row starts at the figure 3:</p>
+<table>
+<thead><tr><th>Numbers</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>2</th><th>1</th><th>0</th></tr></thead>
+<tbody>
+<tr><td>10&ndash;19, 40&ndash;49, 70&ndash;79</td><td>a</td><td>b</td><td>c</td><td>d</td><td>e</td><td>f</td><td>g</td><td>h</td><td>i</td><td>j</td></tr>
+<tr><td>20&ndash;29, 50&ndash;59, 80&ndash;89</td><td>(k)</td><td>l</td><td>ll</td><td>m</td><td>n</td><td>&ntilde;</td><td>o</td><td>p</td><td>q</td><td>r</td></tr>
+<tr><td>30&ndash;39, 60&ndash;69, 90&ndash;99</td><td>s</td><td>t</td><td>u</td><td>v</td><td>x</td><td>y</td><td>z</td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+<p>So 13, 43 and 73 are all <i>a</i>. The telegrams use 57 of the numbers. The <i>k</i> is a guess from its place. The pattern was noticed only after the test.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>The key was taken by a program from three telegrams and applied once to the fourth, of 30 June. 134 of its 151 numbers give the letter of the clear text (88.7%); 85% was required. The best of 2,000 shuffled keys gives 25.8%. Our review ran the test again with the same result.</li>
+<li>Whoever set up the test had already seen the picture of that clear text.</li>
+<li>The numbers alone give 66 of 73 cipher words without a slip. As the key comes from the clear texts, this measures the key and is not a new reading.</li>
+<li>The copies were made by AI agents from small images. No person has checked them, and our review did not open the scans.</li>
+</ul>
+<p>The clear texts are not exact. On 30 June the clerk shortens one sentence and writes <i>Carrion</i>, where the numbers give <i>Carreon</i>.</p>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<p>Seven words have one wrong or doubtful number: <i>valer, con, esto, fuerzas, ma&ntilde;ana, hombres, infanter&iacute;a</i>. The full scan may settle some. The key was tried on 2,119 other number texts in this project and fits none of them, so its other uses are still to be found.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>AHSEDENA, exp. XI/481.4/11800, <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11800.pdf" rel="noopener">PDF on Mem&oacute;rica M&eacute;xico</a>, pages 43&ndash;73. The scans are for non-commercial educational use and are linked, not shown.</li>
+<li>Not searched: DECODE, Cryptiana, and the printed <i>Archivo del General Porfirio D&iacute;az</i>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/pacheco1879">targets/pacheco1879</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

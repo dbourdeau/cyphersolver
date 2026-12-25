@@ -35,6 +35,7 @@ The same file holds Eck letters in three keys (one key, one entry):
 - **Key 3**: the sheet in Nr. 1452 (images 0055-0056, ff. 52-53): the key of Eck's letters of August-October 1533 in
   `../eck1533` (key.tsv, contributed by Jacob Houtrouw; Nr. 1450 f.113, f.123 and Nr. 1452 f.101). Its values below
   are taken from ../eck1533/key.tsv and a look at image 0055 here.
+- **A further key of Eck's**: the sheet of 17 December 1530 (Best. 3 Nr. 1448 f. 35), used for his letters of 10 January and 11 April 1531: `../eck1531`.
 
 | | key 1 (11 Feb 1532 sheet) | key 2 (this folder) | key 3 (Nr. 1452 sheet) |
 |---|---|---|---|

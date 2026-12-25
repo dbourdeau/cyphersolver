@@ -1,6 +1,6 @@
 # Letters from Paris to Fagel's circle, 1674-1675 (Nationaal Archief 3.01.18 inv. 417)
 
-Status: in progress (25 December 2026: 178 of 207 cipher words are read, 86.0%, up from 155 of 208 on 23 December; one slip is at 79.5%. No page yet).
+Status: read in part, open avenues (25 December 2026: 178 of 207 cipher words are read, 86.0%, up from 155 of 208 on 23 December; one slip is at 79.5%).
 
 Nationaal Archief, The Hague, archive of the Grand Pensionary Gaspar Fagel, NL-HaNA 3.01.18, inv. 417. A correspondent in Paris writes in French mixed with Dutch and hides words in numbers. The writer's name was not found. Some letters open "Madame", others "Monsieur"; two leaves are addressed to Fagel.
 
@@ -188,12 +188,19 @@ Photographs: Nationaal Archief. No image is copied here.
 - The table has not passed a test since it was extended. Blocker: workable; a clear text of another piece would allow one.
 - The writer's name - not identified after a partial search of the literature; Levillain 2012 leaves him anonymous. Blocker: workable; compare the hands and look for a signature or receipts in the unopened scans.
 
+## Transcription doubts
+
+- the open 8, copied as 5 by three of four readers (scans 0014, 0052, 0053, 0074, 0075) - read: 8; checked: image, decode, transcription (figures measured on the full-size scans, issue #3859; ten places looked at in the review)
+- 154 in *convoi* (scan 0052) - read: open; checked: image, decode, transcription (on scan 0076 the number read 154 measures as 184)
+- *peine, avec, altesse, affaires* (scan 0052) and *attaquoit* (scan 0074), one figure each - read: as in the reading; checked: image, decode, transcription (not clear-cut; without them 173 of 207)
+- the 7 words with a lost or blotted figure named under "The 29 holes" - read: open; checked: image, decode, transcription
+
 ## Escalation
 
 - [x] siblings: the cipher pieces on the views opened at full size are copied; whether the look at small size showed others is not recorded
 - [x] clear-pages: scans 0008-0445 looked through once at small size; clear texts found for 0006, 0007, 0004 left and 0076 only
 - [x] known-keys: every key file of the repository compared, none agrees
-- [ ] print: Malettke 1976 not seen; other studies of the Dutch agents not searched
+- [x] print: Levillain 2012 read; a web search of 25 December 2026 for the letters, the shelfmark and a cipher found only the pages of this project; Malettke 1976 not seen
 - [x] key-rebuild: 168 = n and 184 = s settled, 154 open (issue #3859); the extended table has not passed a test
 - [x] retry: the open numbers measured on the scans (issue #3859); no person has looked at them
 
