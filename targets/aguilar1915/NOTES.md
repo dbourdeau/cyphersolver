@@ -2,7 +2,7 @@
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I (catalogue 11495). The scans are linked, not copied.
 
-**Read in part.** 17 of 18 cipher words are sure (94 %).
+**Read** (short-text floor). 17 of 18 cipher words are sure (94 %). Each document has fewer than 40 cipher words and at most 2 holes (holes: t1 0 of 11, t2 1 of 7), so each counts as read under README Conventions of 19 November 2026. The holes stay as listed below; no word is newly read.
 
 [First sheet, PDF p. 95](texts/t1_reading.md) ([English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=95)) · [Second sheet, PDF p. 96 (held out)](texts/t2_reading.md) ([English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=96))
 
