@@ -415,6 +415,16 @@
    ],
    "what": "Brice Dudout with Claude agents (PR #3642): despatch 001, groups 626-2201, aligned with its decipherment ZbPop 421 k. 113-114. 1791 key alone 868 of 1,156 groups exact (0.751; best of 200 shuffles 0.056); key learned on the first part 275 of 334 on the last 630 groups (0.823; shuffles 0.186); groups valued only by the 1788 key 120 of 223 (0.538), below the bar of 0.60 set in advance.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "plaintext matching"
+   ],
+   "what": "Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek): front of despatch 001 (groups 0-625) transcribed by shape and tested against its decipherment ZbPop 421 item 088. 1791 key alone 377 of 481 groups exact (0.784; best of 500 shuffles 0.065); as merged with K4 and our additions 432 of 579 (0.746; 0.051); values of groups 626-2201 alone 357 of 420 (0.850; 0.100). groups_001.txt differs at 151 places in 861 groups, mostly 9 read as 4. 51 values added in a separate file, among them 483 = kra and 1490 = tz; despatch 019 now 1,167 of 1,285 words sure (1,153 with those two alone).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -459,6 +469,12 @@
     "role": "transcription",
     "note": "clear text of ZbPop 421 k. 113-114 and alignment of despatch 001 with it, with Claude agents, 24 Dec 2026",
     "date": "2026-12-24"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "front of despatch 001 transcribed and aligned with ZbPop 421 item 088; key additions; despatch 019 corrected; with Claude (Anthropic) through Claude Code",
+    "date": "2026-12-25"
    }
   ],
   "notes": "Sample of 5 of 105 despatches; the other decipherments exist in ZbPop 421 and are not transcribed here. Two codes in use. The pairing extends to catalogue 417-421 (1792 confirmed; 1789-1790 same code; 1788 a different code).",
@@ -566,12 +582,12 @@
     "state": "read in part",
     "language": "pl",
     "transcription": "transcription/zbpop5_019.txt",
-    "decryption": "verification_kubafracek/decoded_019.txt",
+    "decryption": "verification_kubafracek/001_front/decoded_019_v2.txt",
     "reading": "texts/019_pl.txt",
     "translation": "texts/019_en.md",
-    "read_share": 0.893,
+    "read_share": 0.908,
     "cipher_words": 1285,
-    "holes": 137,
+    "holes": 118,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3555 (AI agent, for the maintainers); not a person",
@@ -588,9 +604,9 @@
     "detail": "decipherments exist in ZbPop 421 and the pairing is established; cipher and decipherment not transcribed in this session"
    },
    {
-    "item": "Despatches 001 and 003 (cipher transcribed in full / first page only)",
+    "item": "Despatches 001 (images 0004-0007 not re-read) and 003 (first page only)",
     "blocker": "not-attempted",
-    "detail": "ZbPop 421 item 088 for 4 Jan is short for 2,202 groups; its continuation is the undated item 039 (matched by reading on 24 Dec 2026, not yet aligned group by group); 003's decipherment (item 091) not transcribed"
+    "detail": "001 is aligned with ZbPop 421 items 088 (groups 0-625, 25 Dec 2026) and 039 (626-2201, PR #3642); groups_001.txt has many 9/4 and 8/0 confusions, corrected only for images 0002-0003; 003's decipherment (item 091) not transcribed"
    },
    {
     "item": "Despatch 014 (18 Feb)",
@@ -603,13 +619,13 @@
     "detail": "marked ? in align/; mostly single groups where cipher and decipherment differ"
    },
    {
-    "item": "Despatch 019 (8 Mar): 40 unread and 97 probable words",
+    "item": "Despatch 019 (8 Mar): 36 unread and 82 probable words",
     "blocker": "open-codes",
-    "detail": "read on 24 Dec 2026 without a clear copy; aligning despatch 001 with ZbPop 421 item 039 would give more paired values"
+    "detail": "no clear copy; values of 001 applied on 25 Dec 2026"
    }
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "27 Oct 2026: cipher groups of the five aligned despatches (002, 032, 037, 039, 045) that take a value from the contemporary decipherment, counted in align/*.tsv: 3,044 values + 4 indicators of 3,082 groups (groups_NNN.txt, measured with docs/_check_profile.py --measure). Despatches 001 (2,202 groups) and 003 (first page, 214) are transcribed but not checked against a decipherment and are left out of the documents; the other 100 despatches were listed as a gap. Despatch 019 was read from the cipher on 24 Dec 2026 (1,148 of 1,285 words sure) and is not in this count.",
+  "fraction_read_source": "27 Oct 2026: cipher groups of the five aligned despatches (002, 032, 037, 039, 045) that take a value from the contemporary decipherment, counted in align/*.tsv: 3,044 values + 4 indicators of 3,082 groups (groups_NNN.txt, measured with docs/_check_profile.py --measure). Despatches 001 (2,202 groups) and 003 (first page, 214) are transcribed but not checked against a decipherment and are left out of the documents; the other 100 despatches were listed as a gap. Despatch 019 was read from the cipher on 24 Dec 2026 (1,167 of 1,285 words sure after the key additions of 25 Dec 2026) and is not in this count.",
   "parts": [
    {
     "label": "1791 cipher despatches: 5 of 105 transcribed and aligned with the contemporary decipherment (3,048 of 3,082 groups)",
