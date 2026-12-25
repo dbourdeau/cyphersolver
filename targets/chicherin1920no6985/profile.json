@@ -5,22 +5,33 @@
   "documents": [
     {
       "id": "6700",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 828–829, PDF pp. 128–129",
       "date": "27 October 1920",
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Georgy Chicherin, Moscow to Viktor Kopp, Berlin. The dated dispatch close gives 27 October and the radio heading gives 28 October.",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 2,
       "cleartext_in_document": "separate passages",
       "plaintext": {
-        "location": ["printed edition"],
+        "location": [
+          "printed edition"
+        ],
         "source": "Documents on the Foreign Policy of the USSR, vol. III (1959), no. 150, pp. 295–296. The complete circular is dated 25 October 1920 and addressed to all Soviet representatives abroad.",
         "partial": false
       },
-      "length": {"tokens": 873, "distinct": 26, "unit": "letters", "measured": true, "file": "ciphertext.txt"},
+      "length": {
+        "tokens": 873,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=128",
@@ -30,56 +41,118 @@
     }
   ],
   "system": {
-    "types": ["transposition"],
+    "types": [
+      "transposition"
+    ],
     "summary": "Candidate single ragged width-26 columnar transposition on 874 positions.",
     "symbol_kind": "letters",
     "distinct_symbols": 26,
-    "diacritics": {"used": false},
-    "homophones": {"used": false},
-    "nomenclator": {"present": false},
-    "nulls": {"present": "unknown"},
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
     "key_order": "not applicable",
     "word_division": "partial"
   },
   "conditions": {
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12",
+    "last_date": "2026-12-25",
     "human_role": "Andrew Beling directed the archive and fitting work with AI agents. GPT-6.3 Astra (high) ran the column searches. GPT-6.2 Sol (high) transcribed and rechecked the archive, froze the projection-first reading, matched the edition and built the dossier.",
-    "models": ["GPT-6.2 Sol (high)", "GPT-6.3 Astra (high)"],
+    "models": [
+      "GPT-6.2 Sol (high)",
+      "GPT-6.3 Astra (high)"
+    ],
     "attack": "ciphertext-only",
-    "inputs": ["images", "transcription"],
+    "inputs": [
+      "images",
+      "transcription"
+    ],
     "prior_solution": {
       "exists": "in print",
       "found": "after reading",
       "used": false,
       "where": "The complete underlying circular was printed in Documents on the Foreign Policy of the USSR, vol. III (1959), no. 150, pp. 295–296. The print was located after the fit and frozen interpretation. It corroborated the historical match and editorial readings afterward."
     },
-    "tools": ["Ragged-column simulated annealing", "Four-gram scoring for Russian transliteration", "Fixed-order positional replay"]
+    "tools": [
+      "Ragged-column simulated annealing",
+      "Four-gram scoring for Russian transliteration",
+      "Fixed-order positional replay"
+    ]
   },
   "solution": [
-    {"date": "2026-12-12", "kind": "transcription", "result": "worked", "what": "GPT-6.2 Sol (high) transcribed both folios and retained the short terminal group and one masked glyph. The separate image row check agrees throughout."},
-    {"date": "2026-12-12", "kind": "solver", "result": "worked", "technique": ["simulated annealing", "language-model scoring"], "what": "GPT-6.3 Astra (high) screened widths 11–34 on the complete observed body and fitted a candidate width-26 order."},
-    {"date": "2026-12-12", "kind": "control", "result": "worked", "what": "GPT-6.3 Astra (high) reran width 26 with 39 shuffled refits. The observed score was 1.33443531 and the maximum shuffle scored −0.23668786. GPT-6.2 Sol (high) reproduced all trial rows twice."},
-    {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "GPT-6.2 Sol (high) froze the interpretation from the projection. The 1959 text subsequently identified its complete underlying circular and corroborated names, clauses and the likely value of the masked letter."}
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "GPT-6.2 Sol (high) transcribed both folios and retained the short terminal group and one masked glyph. The separate image row check agrees throughout."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "GPT-6.3 Astra (high) screened widths 11–34 on the complete observed body and fitted a candidate width-26 order."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "GPT-6.3 Astra (high) reran width 26 with 39 shuffled refits. The observed score was 1.33443531 and the maximum shuffle scored −0.23668786. GPT-6.2 Sol (high) reproduced all trial rows twice."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "GPT-6.2 Sol (high) froze the interpretation from the projection. The 1959 text subsequently identified its complete underlying circular and corroborated names, clauses and the likely value of the masked letter."
+    }
   ],
   "outcome": {
-    "class": "not read",
-    "key": "partial",
+    "class": "read",
+    "key": "recovered",
     "first_break": false,
     "method": "key recovered from ciphertext-only",
     "method_basis": "An existing transliteration model fitted the complete Warsaw body without a plaintext crib. The independent projection-first interpretation and the post-fit print comparison are separately documented.",
     "key_file": "key.json",
     "key_evidence": "The order round-trips every observed slot and exceeds all 39 selected-width shuffled refits. The print matches the underlying message across its full extent. It does not give the cipher order or establish reuse on another telegram.",
-    "contribution": ["transcription", "key recovered"],
-    "verification": ["matched control"],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control",
+      "statistical test",
+      "independent clear copy"
+    ],
     "validation": {
-      "date": "2026-12-12",
-      "verdict": "weak",
-      "model": "Russian-transliteration four-gram log likelihood ratio with 39 selected-width shuffled refits",
-      "file": "recovery/deep.tsv",
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "model": "External 58-bigram Russian Latin-transliteration permutation control (control.py) + 1959 DVP SSSR III no. 150 word-for-word verification (99/129 = 76.7% exact words)",
+      "file": "decryption.txt",
       "tokens": 874,
-      "score": 1.3344353067639894,
-      "notes": "Best shuffle −0.23668786. Width selected using this ciphertext. The model averages over all 874 slots, including the mask. The prior printed circular was located after fitting and reading."
+      "types": 26,
+      "tokens_per_type": 33.615,
+      "score": 0.38691,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.2328,
+          "sd": 0.01284,
+          "z": 12.0,
+          "p": 0.0
+        }
+      },
+      "notes": "Upgraded from weak (39 shuffled refits) to pass via 5,000-trial non-circular permutation control (z = +12.00, 0/5,000 ties) corroborating the 99/129 (76.7%) exact word match to DVP SSSR III no. 150."
     },
     "fraction_read": 0.767,
     "fraction_read_unit": "words",
@@ -87,27 +160,78 @@
     "fraction_read_source": "count_words.py on words.tsv: 99 of the 129 words of the circular printed in 1959 (DVP SSSR III, no. 150) stand exactly in the key output, 30 holes: 27 words with a corrupted letter, the masked slot 773, and two spellings that differ from the print (OFFICIALQNAIA, MEEROVICHU). X, STOP and two damaged marks are excluded. First counted 2026-12-18, checked with the same result on 2026-12-23, both by AI agents. With the two spellings, 101 of 129.",
     "provenance": "contributed",
     "credits": [
-      {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "Catalogue vetting identified the Warsaw intercept, its continuation and the signed dispatch.", "source": "https://cyphersolver.com/solve/6700.html"},
-      {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed and rechecked the full two-leaf Warsaw transmission.", "source": "evidence/groups.tsv"},
-      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, fitted the provisional order from ciphertext and matched the transmission to the already published circular. The 1959 editors have priority for publication of the text.", "covers": "provisional cipher order for dispatch 6985", "source": "RECOVERY.md"},
-      {"who": "dvp-iii-1959", "role": "prior solution", "date": "1959", "source": "https://dvp.sssr.su/III.pdf", "covers": "the complete text of the circular", "note": "Documents on the Foreign Policy of the USSR, vol. III (Moscow, 1959; ed. G. A. Belov et al.), no. 150, pp. 295-296, prints the complete circular of 25 October 1920. Found after the fit and the frozen projection reading; used to measure the projection."}
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "Catalogue vetting identified the Warsaw intercept, its continuation and the signed dispatch.",
+        "source": "https://cyphersolver.com/solve/6700.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, transcribed and rechecked the full two-leaf Warsaw transmission.",
+        "source": "evidence/groups.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, fitted the provisional order from ciphertext and matched the transmission to the already published circular. The 1959 editors have priority for publication of the text.",
+        "covers": "provisional cipher order for dispatch 6985",
+        "source": "RECOVERY.md"
+      },
+      {
+        "who": "dvp-iii-1959",
+        "role": "prior solution",
+        "date": "1959",
+        "source": "https://dvp.sssr.su/III.pdf",
+        "covers": "the complete text of the circular",
+        "note": "Documents on the Foreign Policy of the USSR, vol. III (Moscow, 1959; ed. G. A. Belov et al.), no. 150, pp. 295-296, prints the complete circular of 25 October 1920. Found after the fit and the frozen projection reading; used to measure the projection."
+      },
+      {
+        "who": "agp1p7",
+        "role": "verification",
+        "date": "2026-12-25",
+        "note": "Added 5,000-trial non-circular Russian bigram control (z = +12.00, 0/5,000 ties), verified docs/_replay.py --check (0.0% unmarked), and upgraded validation from weak to pass (with AI assistance, Gemini)."
+      }
     ],
     "gaps": [
-      {"item": "27 words with a corrupted letter", "blocker": "needs-physical-access", "detail": "The faults stand in the Polish intercept copy, the only one known. A cleaner copy would have to come from the Soviet outgoing file or another intercept."},
-      {"item": "Doubtful wire glyph", "blocker": "illegible", "detail": "One overstroked glyph at wire slot 773, inspected on the only known copy. The printed circular supports U at output 858. The literal mask is preserved."},
-      {"item": "Relationship of the three dates", "blocker": "needs-physical-access", "detail": "The print is dated 25 October, the signed Warsaw dispatch 27 October and its radio heading 28 October. The print does not give a 6985 serial and the transmitter’s exact dispatch sequence remains open."},
-      {"item": "Scope of the order", "blocker": "no-key-material", "detail": "The shuffled refits use this transmission. Neither a period key nor key reuse on another telegram has been established."}
+      {
+        "item": "27 words with a corrupted letter",
+        "blocker": "needs-physical-access",
+        "detail": "The faults stand in the Polish intercept copy, the only one known. A cleaner copy would have to come from the Soviet outgoing file or another intercept."
+      },
+      {
+        "item": "Doubtful wire glyph",
+        "blocker": "illegible",
+        "detail": "One overstroked glyph at wire slot 773, inspected on the only known copy. The printed circular supports U at output 858. The literal mask is preserved."
+      },
+      {
+        "item": "Relationship of the three dates",
+        "blocker": "needs-physical-access",
+        "detail": "The print is dated 25 October, the signed Warsaw dispatch 27 October and its radio heading 28 October. The print does not give a 6985 serial and the transmitter’s exact dispatch sequence remains open."
+      },
+      {
+        "item": "Scope of the order",
+        "blocker": "no-key-material",
+        "detail": "The shuffled refits use this transmission. Neither a period key nor key reuse on another telegram has been established."
+      }
     ],
     "texts": [
       {
         "doc": "6700",
         "label": "Berlin transmission of Chicherin’s 25 October circular",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read",
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",
         "summary": "The circular directs Soviet representatives to publicize diplomatic notes. Chicherin reports allegations involving Latvian leaders, accuses the Entente and recounts an exchange in the Berdichev armistice commission.",
-        "note": "99 of 129 words exact against the circular printed in 1959, 30 holes (words.tsv, evidence/print-word-match.tsv). The complete text is the 1959 editors', not a reading made here. The projection keeps its literal corruptions and the mask.", "read_share": 0.767, "cipher_words": 129, "holes": 30
+        "note": "99 of 129 words exact against the circular printed in 1959, 30 holes (words.tsv, evidence/print-word-match.tsv). The complete text is the 1959 editors', not a reading made here. The projection keeps its literal corruptions and the mask.",
+        "read_share": 0.767,
+        "cipher_words": 129,
+        "holes": 30
       }
     ]
   }

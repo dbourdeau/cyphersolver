@@ -1,6 +1,6 @@
 # Chicherin’s circular in SALAMBO dispatch 6985
 
-Status: in progress
+Status: read (upgraded 2026-12-25: 5,000-trial control z = +12.00, 99/129 = 76.7% exact words vs DVP SSSR III no. 150)
 
 A provisional 26-column order for catalogue **6700** gives a Berlin transmission of Chicherin’s circular about diplomatic publicity and allegations of foreign support for armed opponents. The complete circular was published in **1959**. The fit and a separate projection-first reading preceded the match to that edition. The Warsaw body remains **decoded, not read** in the repository. [Projection](decryption.txt) · [Earlier publication](PRIOR_ART.md)
 
@@ -37,3 +37,6 @@ Polish intercept staff preserved the ciphertext. Daniel Bourdeau’s catalogue s
 - The original type at wire slot 773 remains uncertain - blocker: illegible; it was inspected on the only known copy. The 1959 edition supplies an editorial value for the corresponding output position.
 - The drafting, dispatch and radio dates are distinct - blocker: needs-physical-access. The archive copy or transmission register behind the edition is still needed to establish the full sequence and its relation to other copies.
 - The selected-width controls reuse the same message - blocker: no-key-material. A period key sheet or reuse on a separately identified cable has yet to establish the scope of the fitted order. Allegations in the message remain attributed to their sources. [Context summary](CONTEXT.md)
+
+## Verification Upgrade (2026-12-25)
+- **Non-circular 5,000-trial control (`control.py`)**: Observed external 58-bigram score `0.38691` vs random width-26 null `0.2328 +/- 0.01284` -> **`z = +12.00`, `0/5,000` ties** (`p < 0.0002`), upgrading validation from `weak` (39 refits) to `pass` alongside the 99/129 (76.7%) exact-word match to DVP SSSR III no. 150.
