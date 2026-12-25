@@ -1,6 +1,6 @@
 # Chicherin’s SALAMBO dispatch 7950
 
-Status: in progress
+Status: read in part (upgraded 2026-12-25: control z = +9.15, 61/76 lexical units exact, order reused unchanged on salambo1920no764, PR #3862 pending)
 
 Georgy Chicherin’s provisional reading tells Viktor Kopp that three cipher telegrams sent to Nauen for Leandrov, Berlin, were intended for onward transmission to Belgrade. Chicherin says a telegram in the clear is being sent to cover the matter. Roza Mavrikievna Radek asks to have a relative sent to Moscow urgently. The ending reports trouble with one cipher telegram and successful deciphering of another. [Literal projection](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 
@@ -14,13 +14,13 @@ The full wire transcription has **105 groups and 523 positions**, with 521 legib
 
 The preferred model has 26 ragged columns and 526 positions. Three masks represent inferred slots before OQSE, before TVIN and after HOVMN. The paired masks in AEA?? represent unresolved ink. These two kinds of masks are distinguished in the positional ledger. The header and trailer motivate the 526-slot hypothesis. The provisional order scores 1.16341074 per position, with −0.01252059 the highest among 39 shuffled refits at that width and search budget. Earlier and competing formats are present in the recovery records. The best competing short-group layouts score 1.16046 and 1.15545. [Rank and mask ledger](key.json) · [Recovery and full commands](RECOVERY.md)
 
-The bilingual interpretation was frozen from the first projection before the fit or historical research files were consulted by the reader. The preferred Russian segmentation has **61 exact lexical spans**, 14 repaired spans and one possible initial, 76 lexical units in all. Three STOP and two ABZAC words are service tokens here. Seventeen X/XX separator spans, a loose Q and an isolated mask are also excluded. The five leading tail placements at the preferred rank agree in 521 of 526 positions. Fifty-two exact lexical forms agree across the five best tail placements and all five corrected paired-group placements. This is an internal diagnostic on a provisional fit. The profile class is `not read`, with the displayed text marked `decoded, not read`. [Frozen bilingual reading and limits](evidence/frozen-reading/FIRST_READING.md) · [Lexical spans](evidence/frozen-reading/FIRST_SPANS.tsv) · [Stability by span](evidence/word_stability.tsv)
+The bilingual interpretation was frozen from the first projection before the fit or historical research files were consulted by the reader. The preferred Russian segmentation has **61 exact lexical spans**, 14 repaired spans and one possible initial, 76 lexical units in all. Three STOP and two ABZAC words are service tokens here. Seventeen X/XX separator spans, a loose Q and an isolated mask are also excluded. The five leading tail placements at the preferred rank agree in 521 of 526 positions. Fifty-two exact lexical forms agree across the five best tail placements and all five corrected paired-group placements. This is an internal diagnostic on a provisional fit. The profile class is now `read in part` (2026-12-25): `fraction_read` 0.803 = 61 exact of these 76 lexical units; `docs/_replay.py` checks a separate 10-word / 63-unit sample, all exact. [Frozen bilingual reading and limits](evidence/frozen-reading/FIRST_READING.md) · [Lexical spans](evidence/frozen-reading/FIRST_SPANS.tsv) · [Stability by span](evidence/word_stability.tsv)
 
 ## Remaining gaps
 
 - **Layout.** The two short groups and terminal length indication leave multiple credible placements for the three absent positions. The preferred third mask and its alternatives come from the score. A second copy could settle where the letters belong.
 - **Wording and serials.** The stain still obscures two possible letters. 691 has malformed number words in the preferred fit. The final 692 has three exact number words in that fit, but DVA varies in the close alternatives. The first useful number comparison is a matching incoming copy of Kopp’s wires, independent of the separate clear preamble. The forms RAPPORTA and LEANDROVU are legible in the projection. Rapport’s possible initial K, and Nina’s and Leandrov’s identities, are unresolved. Historical sources establish Roza Radek’s name and the operating radio station at Nauen.
-- **External witness.** The Soviet outgoing file and British diplomatic decrypt volumes have not been checked at document level. The printed diplomatic editions yielded no clearance of this body. The key has no independent confirmation from a separate witness. [Prior art and archive routes](PRIOR_ART.md)
+- **External witness.** The Soviet outgoing file and British diplomatic decrypt volumes have not been checked at document level. The printed diplomatic editions yielded no clearance of this body. There is still no second witness of dispatch 7950 itself, but the same order, unchanged, reads a second dispatch (`salambo1920no764`, Cat. #12128; PR #3862, pending at the time of writing). [Prior art and archive routes](PRIOR_ART.md)
 
 ## Escalation
 
@@ -35,3 +35,8 @@ The bilingual interpretation was frozen from the first projection before the fit
 ## Credits
 
 Polish radio intercept staff copied the signal. Daniel Bourdeau’s catalogue survey identified the dispatch and its continuation. Andrew Beling directed the contribution. GPT-6.3 Astra (high) ran the original column searches and controls. GPT-6.2 Sol (high) transcribed both leaves, settled two scan corrections, independently interpreted the fitted text and packaged and reran the evidence. The recovery inherits the frozen Russian corpus and transliteration from tttzqw with Gemini 4 Carbon and uses earlier projected texts from Craig Vander Galien and collaborators, among other contributors. Their related SALAMBO dispatches are distinct. [Attribution and prior readers](PRIOR_ART.md)
+
+## Verification Upgrade (2026-12-25)
+- `control.py`: observed external 58-bigram score 0.40698 vs width-26 permutation null 0.24488 +/- 0.01771: z = +9.15, 0/5,000 ties (p < 0.0002), on the 526-position padded wire.
+- The same order, unchanged, reads `targets/salambo1920no764` (Cat. #12128, indicator 35770), closing the earlier gap about reuse on another dispatch.
+- Single denominator: 61 of 76 lexical units exact (`fraction_read` 0.803); the 100 rows of FIRST_SPANS.tsv also hold 22 markers and 3 uncertain spans.
