@@ -3044,6 +3044,14 @@
      "extent": "partial (549 of 633 words, 86.7%)",
      "result": "**Key recovered from the ciphertext alone**: simple substitution of about 21 invented signs, word division kept, recovered from letter 1 by frequent words, frozen and tested on letter 2 (lexical coverage 0.580 / 0.548 against at most 0.073 for 200 permuted keys; pre-registered verdict partial, run despite an unmet precondition, declared). Both letters read as 15th-century German: the lord's debt to Krumel, Electors' gulden, Godart von Flodrop, a meeting at Aachen. Strict count (sure only where both blind passes agree under the frozen key): 473/545 and 76/88. Open: the 69 words moved from sure to probable, most of them on the d/b strokes (a blind shape plate from the private photographs not yet made), and 4 unresolved words. Reading review A.",
      "where": "[`targets/heinsberg1469/`](targets/heinsberg1469/) · [write-up](https://cyphersolver.com/heinsberg1469.html)"
+    },
+    {
+     "target": "**Lieutenant Leovigildo A. Lozano (Parral, Santa Bárbara) → the commander of the 2nd Military Zone**, four cipher telegrams, SEDENA, Operaciones Militares, XI/481.4/14710, PDF pp. 21, 23, 26, 30 (catalogue 11492; transcription and proposed key by Brice Dudout, PR #3210; not on DECODE)",
+     "date": "27–30 June 1908",
+     "landed": "22 Dec 2026",
+     "extent": "partial (16 of 18 cipher words in the three telegrams counted: 7 of 8, 4 of 4 and, held out, 5 of 6; 18 of 23 over all four, 78.3%)",
+     "result": "**Key recovered from ciphertext-only**, by a machine search that printed *recibi orden de* and then by hand: the tens figure gives a row of the alphabet (1–3 a–j, 4–6 r and l–q, 7–9 r–z), the unit the letter. Its own held-out test failed (3 of 6 words, bar 60%). On 24 Dec 2026 Zenón Noriega's table (noriega1908, same file), renumbered on the first three telegrams, gave 76 of the key's 79 values and 70 = r, and reads the held-out telegram 5 of 6. Lozano arrives with his detachment, is ordered back to his post, and an officer and 21 men join him. Open: five words with a wrong number on the form (three in Parral no. 3, decoded, not read). No person has checked it.",
+     "where": "[`targets/lozano1908/`](targets/lozano1908/) · [write-up](https://cyphersolver.com/lozano1908.html)"
     }
    ]
   },
