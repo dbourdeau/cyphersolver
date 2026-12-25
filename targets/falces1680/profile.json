@@ -99,7 +99,7 @@
   ],
   "summary": "Mixed numbers, letter-like signs and chevrons for letters, syllables, names and longer expressions. Labels are provisional.",
   "symbol_kind": "digits and symbols",
-  "distinct_symbols": 192,
+  "distinct_symbols": 190,
   "diacritics": {
    "used": "unknown"
   },
@@ -119,7 +119,7 @@
    "present": "unknown"
   },
   "key_order": "unknown",
-  "notes": "192 signs in the three letters after the label equivalences in extended.py; 185 have a value."
+  "notes": "190 signs in the three letters after the label equivalences in extended.py and the choices in choices.tsv; 185 have a value."
  },
  "conditions": {
   "prior_solution": {
@@ -195,6 +195,14 @@
    ],
    "what": "Wrote readings of the three letters from the unedited output, every letter the table does not give in brackets, and compared them with the copy of the inserts.",
    "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Copied the inserts a second time from the images, hashed before comparison, settled the disagreements and the signs that broke a word on the images: 890 to 942 of 1,006 words.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -225,8 +233,8 @@
     "reading": "texts/1680-04-27/reading.txt",
     "translation": "texts/1680-04-27/translation.txt",
     "cipher_words": 452,
-    "holes": 44,
-    "read_share": 0.903
+    "holes": 27,
+    "read_share": 0.94
    },
    {
     "doc": "1680-08-10",
@@ -241,14 +249,14 @@
     "reading": "texts/1680-08-10/reading.txt",
     "translation": "texts/1680-08-10/translation.txt",
     "cipher_words": 246,
-    "holes": 32,
-    "read_share": 0.87
+    "holes": 10,
+    "read_share": 0.959
    },
    {
     "doc": "1681-08-10",
     "label": "Vienna, 1681-08-10",
     "language": "Spanish",
-    "summary": "Affairs of Hungary and the Empire, Ottoman armaments, a ship taken by Messinese exiles to Constantinople, and the prospect of a French move on Flanders.",
+    "summary": "Affairs of Hungary and the Empire, Ottoman armaments, an intrigue raised in France by Messinese and carried to Constantinople, and the prospect of a French move on Flanders.",
     "transcription": "texts/1681-08-10/cipher.txt",
     "decryption": "texts/1681-08-10/extended.txt",
     "reading": "texts/1681-08-10/reading.txt",
@@ -256,13 +264,13 @@
     "translation": "texts/1681-08-10/translation.txt",
     "state": "read in part",
     "cipher_words": 308,
-    "holes": 40,
-    "read_share": 0.87,
+    "holes": 27,
+    "read_share": 0.912,
     "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert."
    }
   ],
   "key_file": "key_extended.tsv",
-  "notes": "Partial readings from a rebuilt table. The contemporary office decipherment already gave the content. No image was consulted for the extension; 13 differences from the copy of the inserts await an image check.",
+  "notes": "Partial readings from a rebuilt table. The contemporary office decipherment already gave the content. The inserts were copied a second time from the BNE images; 12 of the 13 differences first listed were errors of the first copy. Signs that broke a word were checked on the images knowing the expected word, so this is not a new test.",
   "provenance": "contributed",
   "credits": [
    {
@@ -301,45 +309,40 @@
    {
     "who": "dudout",
     "role": "key corrected",
-    "note": "With Claude agents, extended the table, tested it on a frozen page of the 1681 letter and wrote the readings.",
+    "note": "With Claude agents, extended the table, tested it on a frozen page of the 1681 letter, wrote the readings, copied the inserts a second time and checked doubtful signs on the images.",
     "date": "2026-12-24"
    }
   ],
   "gaps": [
    {
-    "item": "Labels that cover two shapes, 13 words",
-    "blocker": "workable",
-    "detail": "August 1680 og, e and ag. Compare with oy, es and ay on the scans."
-   },
-   {
-    "item": "Binding of 757v and 760v, about 20 words",
+    "item": "Line ends lost in the binding, most of the 64 holes",
     "blocker": "illegible",
-    "detail": "Last signs of most lines lost in the gutter."
+    "detail": "Mainly 757v and 760v. The insert has the words."
    },
    {
-    "item": "Signs without a value: 304, 390, ahf, f, o, zt, M",
+    "item": "Signs without a value: 304, 390, ahf, o, M",
     "blocker": "workable",
-    "detail": "Eleven groups in all; check the shapes on the scans."
+    "detail": "Nine groups in all; ahf looks like two signs."
    },
    {
-    "item": "Single wrong groups inside a word, most of the other holes",
+    "item": "Single signs that still disagree, such as 15 or 17",
     "blocker": "workable",
-    "detail": "Bracketed in the readings."
+    "detail": "Bracketed in the readings; the images do not settle them."
    },
    {
-    "item": "Copy of the inserts",
+    "item": "Independent reading of every cipher sign",
     "blocker": "workable",
-    "detail": "A second independent copy from the images, first at the 13 places in NOTES.md."
+    "detail": "Only signs that broke a word were checked on the images."
    }
   ],
-  "fraction_read": 0.885,
+  "fraction_read": 0.936,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "texts/*/reading.txt, counted by extended.py: a word with any bracket is a hole",
   "codes_open": {
-   "open": 7,
-   "total": 192,
-   "tokens_open": 11
+   "open": 5,
+   "total": 190,
+   "tokens_open": 9
   }
  }
 }

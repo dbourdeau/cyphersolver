@@ -48,9 +48,9 @@ def groups(date):
             sign = None if struck else label(token, date)
             if (date, line, slot) in choices:
                 first, used = choices[date, line, slot]
-                if sign != first:
+                if (sign or "×") != first:
                     sys.exit(f"choices.tsv: {date} {line}.{slot} is {sign}, not {first}")
-                sign = used
+                sign = None if used == "×" else used
             out.append((line, slot, token, sign))
     return out
 
