@@ -321,6 +321,21 @@
    "kind": "reading",
    "what": "75 of 108 cipher words sure, 11 probable, 22 open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Scans 41, 42 and 46 (August and September 1676): two blind copies of every number above 130 and the words over it give 834 Co: (the King), 1875 sal and 1868 syn. Scans 34-40, 53 and 77 have no such number.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "78 of 108 cipher words sure, 11 probable, 19 open.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -328,7 +343,7 @@
   "key": "partial",
   "key_file": "key.tsv",
   "method": "read after matching with key from external sources",
-  "method_basis": "Table of rumpf1675 (from a letter to the States General of November 1675), extended from words deciphered at the time on scans 16, 20 and 24 of the same volume. The letter of June 1675 uses the system of issue #3244.",
+  "method_basis": "Table of rumpf1675 (from a letter to the States General of November 1675), extended from words deciphered at the time on scans 16, 20, 24, 41, 42 and 46 of the same volume. The letter of June 1675 uses the system of issue #3244.",
   "key_evidence": "Scan 24: 0.843 against 0.332 for the best of 200 shuffled keys (bar 0.85, missed). Scans 10, 13, 17: better than 2,000 shuffled keys each. Scan 16: 0.933 against 0.360 (bar 0.85, passed).",
   "contribution": [
    "transcription",
@@ -352,7 +367,7 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1676",
-    "note": "Words written over the numbers on scans 16, 20 and 24 of the volume, and the clear copy of 1675 behind the table of rumpf1675.",
+    "note": "Words written over the numbers on scans 16, 20, 24, 41, 42 and 46 of the volume, and the clear copy of 1675 behind the table of rumpf1675.",
     "published": false
    },
    {
@@ -379,10 +394,10 @@
     "reading": "reading_nl.md",
     "translation": "translation_en.md",
     "cipher_words": 34,
-    "holes": 5,
-    "read_share": 0.8529,
-    "summary": "A Swedish minister says in confidence that he has drafted two different instructions, one to be signed by [834] and all [836], the other by [834] and the good party.",
-    "note": "Strict count: one of the five holes is a probable word."
+    "holes": 3,
+    "read_share": 0.9118,
+    "summary": "A Swedish minister says in confidence that he has drafted two different instructions, one to be signed by the King and all [836], the other by the King and the good party.",
+    "note": "Strict count: one of the three holes is a probable word."
    },
    {
     "doc": "1676-03-18",
@@ -409,10 +424,10 @@
     "reading": "reading_nl.md",
     "translation": "translation_en.md",
     "cipher_words": 34,
-    "holes": 8,
-    "read_share": 0.7647,
+    "holes": 7,
+    "read_share": 0.7941,
     "summary": "The general [1966] may be concluded perhaps in June or July.",
-    "note": "Strict count: the eight holes are seven code words and one number without a word."
+    "note": "Strict count: the seven holes are six code words and one number without a word."
    },
    {
     "doc": "1675-06-29",
@@ -432,9 +447,9 @@
   ],
   "gaps": [
    {
-    "item": "Code words 247, 269, 367, 377, 834, 836, 840, 1392, 1823, 1875, 1966, 1978, 1985",
-    "blocker": "workable",
-    "detail": "Scan 16 repeats 834, 836 and 1966, but they were left as numbers at the time. Later scans of the volume (34 to 42, 46, about 53, 77) also have words written over the cipher; not yet studied at full size."
+    "item": "Code words 247, 269, 367, 377, 836, 840, 1392, 1823, 1966, 1978, 1985",
+    "blocker": "open-codes",
+    "detail": "No word of the time over them on scans 16, 34-42, 46, 53 or 77. Rumpf names the source: the great alphabet of the Province of Holland, first word Duytslandt; not found yet."
    },
    {
     "item": "17, 41, 1490 and 1814 in the letter of June 1675",
@@ -447,9 +462,9 @@
     "detail": "Registers of the States General for 1676 and printed editions still to be checked."
    }
   ],
-  "fraction_read": 0.694,
+  "fraction_read": 0.722,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "75 of 108 cipher words sure over four letters (29 of 34; 15 of 25; 26 of 34; 5 of 15). Probable words count as unread. The letter on scan 16, deciphered in large part at the time, is not counted."
+  "fraction_read_source": "78 of 108 cipher words sure over four letters (31 of 34; 15 of 25; 27 of 34; 5 of 15). Probable words count as unread. The letter on scan 16, deciphered in large part at the time, is not counted."
  }
 }
