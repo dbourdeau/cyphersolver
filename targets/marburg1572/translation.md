@@ -1,0 +1,187 @@
+# English
+
+CAPITALS are cipher in the book. (?) is a doubt, [hole] a word not read.
+
+- 1r.2: Aqua fortis for silver is made so, and it will be a good elixir. Take VITRIOL and as much alum, one ferto of saltpetre, one pound; grind each by itself
+- 1r margin: (margin) and VITRIOL, two parts of each(?), and distil through an alembic with everything
+- 1r margin: (margin) Aqua fortis to dissolve all metals in. Take SALTPETRE and ..., two parts of each(?), and distil
+- 2v.5: of copper, and like clean filings, and mix with four parts of LIVING mercury, grinding in a mortar with a little salt and very sharp vinegar until together
+- 4r.15: For the red: take gold and SILVER, equal parts, and copper, half a part of one of them; let it flow in a crucible(?)
+- 4v.19: you will have gold perfect for every work. For the red: take COPPER and pour it on ground sulphur and let it cool, then wash the stuff
+- 11r.1: put ounces of sal ammoniac and a fourth ounce of ale-BROT (alembroth salt) and a half of salt of NITRE, well ground, and with lead for two hours, well left on the fire
+- 11r.6: Sal ammoniac is made this way. Take ONE pound of human blood and two pounds of COMMON salt and six pounds of common water, and mix and temper all together
+- 11r.13: If you want to make alembroth, take an ounce of COMMON salt, purified, and one ounce of GEM(?) salt, and one ounce of alkali salt; all this, ground together, put
+- 11r.19: of thyme(?), and two ounces of juice of mint and two ounces of juice of CELANDINE and two ounces of rose leaf and two ounces of juice of cloves
+- 11v.14: and it becomes a red stone, and throw some of this stone on COPPER, that is copper, and it becomes GOLD, one part of which on a hundred ... This herb grows on banks
+- 11v.19: yellow, and its smell is like musk, and it has milk like SAFFRON. Take the water of this herb, which you draw out by grinding and pressing, and put
+- 12r.2: into the best gold. And of this take one part and put it on LEAD and it becomes gold. And from the root of the same herb draw out the juice
+- 12r.6: smear dry iron, and it will soften and become SILVER. And put some of this SILVER on MERCURY and it becomes a stone. Take of its leaves and dry them and put
+- 12r.9: Take of its leaves and dry them and then put on it AND(?) SILVER, and let it become gold. And if you then put it on copper it becomes silver
+- 12r.14: you mix, and put some of it in urine for up to eight DAYS; daily you give freely by weight one or two, even a carat; all white hairs
+- 12v.2: have A RING made of the said gold that comes from this herb, and put in it one of the pearls you have strung, and have carved in it
+- 13r.7: it is impossible to turn one kind into another. For if they differ ONLY by more and less, then there would be no doubt that they could
+- 13r.11: the nature staying the same, as is clear by going through the single things that differ ONLY by more and less. And that they differ ONLY by more and less can be shown by many observed things
+- 13r.14: can be shown by many observed things: first, because GOLD is not found in the mine but is gathered from the copper mine at a great
+- 13r.17: from the copper mine at a great distance, for at the place of the copper mine GOLD is not found, but in rivers running through the mine and far away
+- 13r.20: far from it, about two days' journey, GOLD is found. It must be examined, then, that by the action of the water and of the stars
+- 13r.23: by the action of the stars over a long time it was purified and became GOLD. So it does not differ except in purity from ...
+- 13v.1: So it does not differ except in purity from GOLD; hence in melting it we find that there is much excess matter in it
+- 13v.12: in one mine several metals are found, for from the same mine LEAD and TIN are drawn. This then is a sign that one does not differ from another except
+- 13v.15: one from another except as the perfect from the imperfect. Also GOLD of the placer(?) is whiter because SILVER is taken from it. Another sign: we see that from tin or LEAD that has stood on houses for a long time SILVER is drawn and purified. And so it must be that in METALS a mixture is found; because they are bred in the same place
+- 14r.16: it is very sticky, which is clear because they melt, and once melted they ARE DISSOLVED into their own natures. The way, then, is to find some body
+- 14v.5: warm and moist; for the warmth in iron is one and that in the other METALS another. And this warmth that must perfect metals cannot be had except
+- 14v.7: the warmth that must perfect metals cannot be had except from MERCURY; from GOLD it cannot be had, because it is very dense, and not by calcination
+- 14v.11: nor by anything else, for it goes back to its nature, AIR(?), once melted, and is given its form by the cold. But it must be that
+- 14v.18: that its warmth is in proportion to the warmth of the others, and this is MERCURY. For from it is drawn the earthy warmth that must be added to those having
+- 14v.21: to those having burnt warmth. If someone then knew how to ... this kind of (struck out: MERCURY), diminished, there is also drawn from rotted MERCURY a warm moisture that must be added to those having burnt warmth
+- 15r.3: to those having burnt warmth. If someone then knew how to rot this kind of MERCURY and to draw from it a warmth in proportion to the metals, so that
+- 15r.6: to draw it so that he proportioned well the warmth of each METAL, he would know well how to turn METAL into one another. But this is most difficult, for it is difficult first
+- 15r.8: But this is most difficult, for it is difficult first to rot MERCURY, because it does not rot unless it is killed; and it is difficult to kill
+- 15v.13: If then trees are turned into one another, since we see that the taste of the pear takes on THE TASTE of the apple, much more can a turning happen in metals
+- 18r.21: they will possess hearts. And therefore this fire is called the elixir OF LIFE; yet it is not the elixir of alchemy, because this is
+- 18v.1: yet it is not the elixir of alchemy, because this is from rotted BLOOD, but that is not made from what has rotted
+- 18v.3: is not made from what has rotted. Who, knowing of rotted BLOOD(?), human nature would shudder too much at such a thing
+- 18v.18: To know ultramarine blue. Take GENUINE, glowing, and put on it some of that mineral
+- 19r.1: So that a copper vessel looks like silver and lasts long. Take STICKY EARTH and blood OF A PIG, ash of vine twigs and quicksilver, and make it up in proportion
+- 19r.11: So that red metals look like silver. Take clay or powder OF TILES and mix it with your SPITTLE on an empty stomach, and with this mix
+- 19r.14: and mix it with your spittle on an empty stomach, and with this mix QUICKSILVER and rub. To carry live coals and iron
+- 19r.16: and glowing iron in the hand without harm. Take QUICKSILVER and put it in very strong vinegar, leaving it there
+- 19r.19: in very strong vinegar, leaving it there until all the QUICKSILVER is used up; then put in it juice of purslane
+- 19v.2: iron and coals. To harden mercury. Take JUICE of white and black HELLEBORE and juice of spurge(?) and grind, put
+- 19v.9: Water that hardens mercury. Take very strong vinegar, white of EGG well beaten, three ounces of mercury each, distil VINEGAR, and clear through an alembic, and put the mercury in it
+- 19v.16: hardens the other metals, mercury, and burns like brandy. Take NUTMEG, cloves, GALANGAL, cardamom, cubebs, mace, grains of paradise, cinnamon
+- 20v.9: Take gem salt, common salt, alum of Rocca, one ounce of each, SAL AMMONIAC two ounces; let them be put to distil, all well ground
+- 20v.12: to distil, all well ground. A very cutting and biting water. Take VITRIOL, SALTPETRE, equal parts, grind finely, and in a subliming urinal to the fire
+- 21r.4: which biting matter it turns into running water, such as iron, tin, SILVER, GOLD and so on. Take Roman VITRIOL, SALTPETRE, alum of Rocca, SAL AMMONIAC, one part each, common salt two parts, quicklime
+- 21r.20: from every metal, cleaning the rot of wounds and breaking flesh. Take SALTPETRE, Roman VITRIOL, cinnabar, half a pound each, all pounded
+- 21v.19: hardens it and makes it firm and malleable. Take one pound of powder of wine-stone(?), urine OF BOYS of ten years or of a man who drinks wine, six pounds
+- 21v.21: urine of boys of ten years or of a man who drinks wine, six pounds, GROUND SULPHUR, and mix with the said urine and let it boil a little
+- 22r.20: of very strong vinegar, white of egg well beaten, three ounces of mercury each; distil VINEGAR, clearing it through an alembic, and in it put mercury and
+- 22v.11: Water that whitens the face very much and hardens mercury perfectly. Take SAL AMMONIAC, SALTPETRE, ALKALI SALT, half a pound each, make a powder of each and mix
+- 23r.5: days, then take it out and test it, for it is the true water for hardening MERCURY without any subliming, hardening or killing
+- 23r.15: because it turns copper into a ferment and converts it into perfect SILVER. And with it you will prepare all bodies into the truest silver
+- 23r.17: all bodies into the truest silver; it is also good for GOLD, if that same silver-maker is prepared
+- 23r.21: dissolve euphorbium in water for a day and a night, and make MERCURY boil with that water, and move it often, and it will be killed
+- 23v.8: you will calcine. Water that increases the weight of the work of gold. Take LEAD, MERCURY, leafy ARSENIC, three ounces each. Melt the lead and throw in
+- 23v.12: throw in the mercury and grind together, then add powdered ARSENIC and mix together and put in powder
+- 23v.21: To make the finest ultramarine blue. Take several RODS OF SILVER, perfect, and put them in a glazed vessel and stop it well
+- 24r.4: in one day and night it will be done, and of the SILVER nothing will be used up, and this is good. Sleeping oil
+- 24v.6: it will be coloured very red into gold. Water for the same. Take GALL OF A BULL and GALL of a goat and mix both in pomegranate vinegar
+- 25r.2: a pound and a half, and mix together. Then take red CORAL, starch, sal ammoniac, sprouted WHEAT, small, with grain and blade, one ounce each
+- 25r.19: golden marcasite, well washed, and yellow glass and TUTTY, which is called calamine, and SAL AMMONIAC, one ounce of all each. Then take Roman VITRIOL three ounces, Moroccan alum three ounces, and
+- 26r.10: and throw it into a golden rod, for it will be the best gold. Take filings OF GOLD, OF COPPER, SULPHUR, MERCURY and common salt, equal parts. Mix all these together and cook
+- 26r.12: Mix all these together and cook and strain, and it will be GOLD. To make gold from lead. Take kermes grain
+- 26r.14: to make gold from lead. Take the kermes grain with which SCARLET is dyed, and it is a noble tincture for gold, and grind it gently
+- 26v.4: turns 80 ounces of purified lead into gold. Tincture for gold. Take VITRIOL, verdigris, sal ammoniac, one ounce each, ARMENIAN bole, haematite, two ounces each; let all be powdered very finely
+- 27v.6: into small rods, and let it cool. To make good gold. Take VITRIOL, TUTTY, two ounces each, sal ammoniac half an ounce, storax
+- 27v.16: and take off the medicine, of which put one part on six of COPPER and silver, and it will be the best, and it works better on silver
+- 27v.17: and it will be the best, and it works better on PURE silver without copper. For gold. Take prepared copper and sheets
+- 28r.1: Wonderful colour for red. Take RED(?) corals, whole, not pierced, and make a very fine powder of them
+- 28v.6: these three impossible things cannot be done by anything except by this. Take BURNT COPPER and put it in the fire until it is red, and quench it in common oil
+- 29r.7: purge in oil. For the emperor's gold. Take the fat, brain, BLOOD and FLESH(?) [hole: letters adebasi], and cut up and pound all together for distilling, and take
+- 29r.9: and cut up and pound all together for distilling, and take LYE made from vine ash and lime of bark and oak ash
+- 29r.13: strained through a cloth, and common salt, a little prepared, and ALKALI and SAL AMMONIAC, 14 ounces each. Pound all this with three ounces
+- 30r.9: of the white stones with which the glass-makers glaze jugs, would be better. Then take [hole: letters cegi], one pound, well purified, and mix it well with four pounds of steel filings
+- 30v.15: so, gold of florins. The best work of gold. Take burnt copper, CROCUS OF MARS (iron rust), lime of gold (sign) equal parts, grind finely and soak
+- 31r.5: Another good way for gold. Take flowers OF MARSH MALLOW, flowers OF BROOM, one pound each, pound and put under dung with
+- 31v.7: Then take again one ounce of living mercury and of NATIVE SULPHUR two ounces, and mix these two well on the fire
+- 31v.11: mix well together and work into them COMMON salt, prepared and well powdered, four ounces, stone BORAX half an ounce; mix all well together and put
+- 31v.15: well luted with the clay of wisdom, in a flask (struck out: OF GLASS). And put it to the fire and let it burn for a day
+- 32r.1: Take of the EGGS what you want, and see that it is quite pointed; from that one
+- 32r.3: from that one a cock can be born. But from an EGG [not] pointed comes a hen; which middling one is to leave those EGGS and that brooding. And when the chick
+- 32r.15: in weight, and add ten ounces of ALKALI salt. And add ten ounces of urine that is of
+- 32v.14: it and throw away the dregs, then take one GLASS made in this way, and pour the water into it
+- 33r.3: good vinegar of good wine, and put in the live SILVER (quicksilver) that you want to kill, and leave it long and
+- 33r.6: until the quicksilver smokes. And after the live SILVER (quicksilver) has been purified in vinegar well and long, then
+- 33r.11: good and fit for grinding, and grind on it the live SILVER (quicksilver) very well and long, and then leave it so
+- 33v.15: hardened and killed. Then take of that quicksilver, KILLED, as much as you want, and of quicksilver not killed as much
+- 34r.2: as much of the raw, and a thousand times as much COPPER, and melt it in a pot and put that
+- 34r.7: God for ever and ever, amen. Then take of KILLED QUICKSILVER one part, and of the raw a hundred parts, and
+- 34r.20: then let them be cut small and put in a GLASS house of this shape, and the house of glass plate
+- 34v.17: quench in cold water, and YOU FIND the purest SILVER, and so on. Multiplication: take two parts of the said powder
+- 35r.17: Take two parts of the red powder and put on it TEN parts of the white powder, and put it in the house as before
+- 35v.3: or of the woman, then dye, and I praise it. Take swallows' EGGS, as many as you want, and put them under dung for
+- 35v.9: Take two ounces of this powder and one ounce of ALUM of Yemen, and mix together, and of this powder
+- 35v.12: throw one part on eight(?), it will be, of tin purified, MELTED. And true SILVER will come out in whiteness, and also for the cupel. The work of the mill
+- 35v.15: The work of the mill. Make an amalgam of one part OF TIN and one of LIVING mercury washed with vinegar. And in the way of washing it must
+- 36r.10: strong, and put a receiver to collect the whole substance OF TIN and of living mercury. Then have one part
+- 36r.12: living. Then have one part of filings of the best SILVER(?), and amalgamate with three parts of the said mercury raised
+- 36r.14: with three parts of the said mercury raised from TIN; put it in the mill and make it as fine as it can be, then
+- 36r.18: the other parts of the said mercury distilled from TIN and of the best silver, and put it to ferment for two
+- 36v.9: as you know, or by descent. Copper is purified so. Take thin old SHEETS, cut to an equal size. And take
+- 36v.11: cut to an equal size. And take powder OF GLASS and COMMON salt, prepared, equal parts, and mix them together and make
+- 36v.15: a thick layer, and put on it a sheet OF COPPER, and on the sheet some of the said powder, and so step by step
+- 37r.8: white and pure, sweet and ringing like true SILVER. Then let it be treated with the said medicine, that is by putting one part
+- 37r.15: To make gold from silver. Take a SPANISH eighth and melt it nine times in common oil
+- 37v.13: the best gold. To make realgar. Take ARSENIC two ounces, VITRIOL one ounce, LIME of wine (burnt tartar) one ounce, saltpetre one ounce, MERCURY, [hole: letters otod or etod] with ...(?) one ounce; let them be ground and with
+- 37v.20: let them be dried in the sun and then sublimed. Or otherwise: take ARSENIC, saltpetre, lime of wine, one ounce of each
+- 38r.1: Or otherwise: take arsenic, saltpetre, LIME of wine, one ounce of each, and let them be ground together and
+- 38r.6: copper. Take common salt, prepared, one part, REALGAR one part, powder all together and put in
+- 38v.3: with this water, which is made this way. Take URINE of boys four pounds, powdered tartar, COMMON salt, one pound each, sal ammoniac four ounces, oil
+- 38v.7: sal ammoniac four ounces, common oil half a pound, HONEY one pound. Let all boil together until a third
+- 38v.16: as fits the mixtures above. For the same. Take WHEAT flour, HONEY and strong lye, equal parts; work all this together
+- 39r.7: How to harden mercury so that, by God, you make good SILVER ... Take of MERCURY, washed and cleaned in hen's oil(?), one ounce
+- 39r.9: washed and cleaned in hen's oil(?), one ounce, molten TIN two ounces, and let these two together
+- 39r.14: or in the mixture made of vinegar, tutty, ARSENIC, sal ammoniac and SULPHUR ... In these together let it boil long
+- 39v.2: To make silver from tin. Take one pound of TIN, MERCURY one ounce. And first purify the said tin by melting
+- 39v.4: first purify the said tin by melting at the fire, then mix MERCURY with TIN. And then take of the juice of small lemons, and quench
+- 39v.6: then take of the juice of small lemons, and quench the said TIN with MERCURY twelve times in the said juice, each time juice
+- 39v.14: needed. The soul of lead is made so. Take one pound of RED LEAD and put it in distilled vinegar three times and make
+- 39v.21: one part with mercury water, and another part with SULPHUR water, and another part with ARSENIC water. Mix all these together and add about half
+- 40r.1: (arsenic, end of the word on the next leaf) Mix all these together and add about half
+- 40r.3: a part of good silver water, all good, in a vessel OF GLASS, and close THE GLASS, and let it be sealed so by heating above with fire or
+- 40v.6: The water into which it must be thrown is made so. Take LIME ... one pound, gem salt four ounces, ALUM of Rocca four ounces, sugar alum four ounces, vinegar
+- 41r.1: grind it finely and add to it sublimed mercury and sublimed SAL AMMONIAC, half a pound each. And the way to prepare mercury
+- 41r.3: half a pound. And the way to prepare mercury and sublimed SAL AMMONIAC: as much as you want, and sublime it with salt
+- 41r.6: and it will be like crystal. In the same way sublime SAL AMMONIAC ... the best. And the salt that must be put with the said things
+- 41v.11: keep it in a clean vessel of glass, well closed. Then take ALKALI salt ten pounds, and grind it and moisten it with
+- 43v.4: is found in great plenty in the place where MERCURY is dug, and it is called the mother of mercury. Also in the district
+- 43v.10: To harden mercury. Take mercury quenched with SALT and VINEGAR, and put it in a crucible, and put on it powder
+- 43v.12: put it in a crucible, and put on it powder OF MOONWORT and monkshood, and it will harden very much, so that it can
+- 43v.14: so that it can be hammered. Another way. Take TIN two ounces and strain it and throw it
+- 44r.12: of silver. To harden tin. Take white VINEGAR four pounds, sal ammoniac one pound, and boil together
+- 48v.17: putting with this snake's tallow, SAL AMMONIAC and verdigris. To revive the mercury that is in cinnabar. Take one pound
+- 49r.3: distilled, in which a fourth part of SAL AMMONIAC is dissolved, and the mercury will be fully revived. In the same way, as I believe, it would happen
+- 49r.12: of the same. Note that if mercury is ground with a little TALLOW OF A RAM it is killed at once, and there will be a powder, of which powder
+- 49v.3: quicksilver. The herb hemlock prepares the matter of mercury and OF LEAD for gold and silver in like manner; a chapter(?) from it
+- 49v.4: for gold and silver in like manner; a chapter(?) from it and VINEGAR. Also amantilla, that is valerian, its juice and powder bind
+- 50r.15: is poured. The subliming of mercury from salt and VITRIOL is: take of IT as much as you want and grind it with an equal weight of
+- 50r.17: as much as you want and grind it with an equal weight of VITRIOL and as much salt again, and so, dissolved with salt in
+- 50v.14: which also whitens silver and by which it fixes vermilion(?). Take salt OF NITRE, Roman VITRIOL, cinnabar, one part each, and ... distil through an alembic
+- 50v.19: in a glass flask, with care that it is kept well closed. And when YOU WISH to work, you put(?) mercury in the said water and it will be calcined in an instant
+- 51r.15: Proven water that dissolves the other bodies in an hour. Take sublimed MERCURY, sublimed sal ammoniac, one ounce each, let them be ground, and under dung
+- 51r.22: half an ounce each. Grind all with gem salt, sal ammoniac, ALKALI salt and strong vinegar, one ounce each
+- 51v.1: (alkali, end of the word on the next page) and strong vinegar, one ounce each; when this is done let all be distilled
+- 51v.13: fixes vermilion, that is cinnabar; it is made so. Take SALTPETRE and CINNABAR, one part of both each, Roman vitriol one part, sal ammoniac half a part
+- 52v.16: is reddened like cinnabar. And if you wax the CINNABAR with the said water, in which silver has first been dissolved
+- 54r.6: takes away and closes wounds, made this way. Take Roman VITRIOL one pound, alum of Yemen one pound, SALTPETRE two pounds, cinnabar three pounds, sal ammoniac half a pound or one
+- 55r.10: is whitened and found fixed. Take sublimed mercury and VITRIOL and as much COMMON salt; with these grind the mercury on marble, grinding with urine
+- 55r.15: repeating ten times, which is a great secret. Melt LEAD and throw it into oil of bitter almonds and boil long
+- 55v.5: such as you never heard. To make quicksilver from LEAD. Take LEAD and make sheets of it and hide them in some vessel
+- 55v.14: it is said that by the power of the salt and of being shut in the earth THE LEAD is dissolved and turned into quicksilver. Quicksilver is drawn out so
+- 56r.11: over the bottom of the vessel. Another such: of lead as much as you want, FILE IT OR cut or scrape it, then put it in strong water
+- 56r.18: mercury from tin and also from lead. Take one pound of TIN and two pounds of mercury; melt the tin first and, when it is poured
+- 57r.11: and in another way ... Take WHITE LEAD (struck out sign or two), sulphur, equal parts, grind together and put in a glass fit for it
+- 58v.4: take a little urine of a virgin boy, and take of PREPARED salt and put it in the boy's urine a little, and let it stand
+- 59r.12: alkali salt: if you want to know it perfectly, put it in white VINEGAR and let it stand there a little, and then
+- 60v.14: and into another city of the Saracens; they call it BERACH (borax) and believe it to be alum. And also in the parts
+- 61v.4: I turned. If you want to know it perfectly, take the salt [hole: letters naticum] and put it on a live coal; when it is on it
+- 63r.10: and draws towards saltiness. Alembroth is so: take RED(?) tartar and blood of a red-haired man, red Alexandrian ARSENIC, a little sal ammoniac, golden MARCASITE, alum ..., gem salt, stone borax
+- 63r.15: gem salt, stone borax and vitrified ALKALI salt, and of the salt that comes from Tunis
+- 63v.4: If you want to know alembroth rightly, take it and put it on A LIVE COAL and it will burn at once and become black ash
+- 63v.12: Tartar 25 lot, 2 quintl; alum 5 lot; VITRIOL 5 lot; SALTPETRE 5 lot; and make of all these a strong water
+- 64r.7: the fixing of silver, best and proven. Put some LEAD in a pot and let it melt, and put in likewise ground GLASS, and when THE GLASS takes colour, take it off and add more, repeat this
+- 64r.11: repeat three or four times until a fourth part OF THE LEAD is used up; when this is done take it out and put it in a cooler(?)
+- 64r.16: quench always in vinegar in which a third part of SAL AMMONIAC is dissolved, do this nine times. Then take of silver
+- 64r.18: two parts, and melt in a crucible, and put in one part OF LEAD, and make
+- 64v.2: quench nine times in strong vinegar. Then take silver mixed with LEAD and put it on the cupel and let THE LEAD smoke off, and you will find silver heavy and dull. But if
+- 64v.6: you want it to stay fixed, heavy and dull, take LEAD, prepared before, and pour on it nine more
+- 64v.13: as above. Then put the silver to the test, let THE LEAD smoke off, and you will find your silver fixed and heavy
+- 64v.21: (German) What is written after this I have from STAINBOT
+- 67r.19: then it becomes the most perfect gold with gold ... Note the fixing of cinnabar [hole: letters slegl, perhaps a name]. Take one part of gem salt and two parts of vitriol
+- 74r.1: Note ... by the hand of(?) ... STAINBOT. Take sal ammoniac and gem salt, equal parts
+- 86v.18: do so until there are four pounds, and you can do it (end sign). To harden iron, take earthworms
+- 97r.13: way. Take silver(?), well purified, and pound well two parts, SULPHUR one part, and, ground, put it in an unglazed pot
+- 98r.9: To fix cinnabar. Take filings of copper burnt with SULPHUR, and in a paste with white of egg, and of this paste make a layer
+- 100r.1: ... most carefully, STAINBOT. This elixir of life is to be thought more divine than human, which spiritual water of life
+- 120v.1: (German) For the stone, take HORSERADISH, cut small in cubes, and put it in a new

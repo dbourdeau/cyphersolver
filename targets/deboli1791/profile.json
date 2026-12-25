@@ -405,6 +405,16 @@
    ],
    "what": "Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek): shuffled-key control for 019 (500 shuffles, letter model): image 0101 with the 1791 key alone 2 of 500 shuffles reach the true key, whole despatch 0 of 500. Second pass of image 0104 by the same reader: 386 of 388 groups the same. ZbPop 421 item 039 identified as the continuation of the decipherment of despatch 001 (4 Jan), not of 014 or 019; it supports 13 of the added values.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "plaintext matching"
+   ],
+   "what": "Brice Dudout with Claude agents (PR #3642): despatch 001, groups 626-2201, aligned with its decipherment ZbPop 421 k. 113-114. 1791 key alone 868 of 1,156 groups exact (0.751; best of 200 shuffles 0.056); key learned on the first part 275 of 334 on the last 630 groups (0.823; shuffles 0.186); groups valued only by the 1788 key 120 of 223 (0.538), below the bar of 0.60 set in advance.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -442,6 +452,12 @@
     "who": "bourdeau",
     "role": "key or decipherment used",
     "note": "Daniel Bourdeau, deboli1789 key_pass.tsv (base of key_K4.tsv), used for despatch 019",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "clear text of ZbPop 421 k. 113-114 and alignment of despatch 001 with it, with Claude agents, 24 Dec 2026",
     "date": "2026-12-24"
    }
   ],

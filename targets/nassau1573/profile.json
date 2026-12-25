@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "target": "nassau1573",
+ "title": "Count Jan VI of Nassau-Dillenburg to Prince William of Orange, 21 November 1573, pp. 1-3 in Key A (Koninklijk Huisarchief, The Hague, A 11/XIV A/5-18; WVO 5549)",
+ "documents": [
+  {
+   "id": "5549",
+   "read": "read in part",
+   "shelfmark": "The Hague, Koninklijk Huisarchief, A 11/XIV A/5-18 (WVO 5549, pp. 1-3)",
+   "date": "21 November 1573",
+   "year": 1573,
+   "country": "Germany",
+   "route": "Dillenburg -> Holland",
+   "places": {
+    "from": "Dillenburg",
+    "to": "Holland"
+   },
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment on pp. 1-3. Groen van Prinsterer (1847, Supplément no. 45) printed these passages as unresolved numerals."
+   },
+   "length": {
+    "tokens": 537,
+    "distinct": 132,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_5549.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "WVO scan (Huygens Institute, 05549.pdf), black and white, checked against Groen van Prinsterer (1847)",
+    "image_quality": "good",
+    "notes": "Transcribed directly against 250-dpi renders of 05549.pdf pp. 1-3, correcting 8 reading errors in Groen (1847)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Key A (verendertte Ciffer): 1-124 are five 25-number blocks transposed vertically with step +5 (five homophones per letter, 24-letter alphabet without J/V; 9, 14, 19, 24 are nulls); 125-139 are nulls; 140-345 is a modified nomenclator distinct from Key B (nassau1574).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 132,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 5,
+   "max_per_consonant": 6
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 23,
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words"
+   ],
+   "unread_groups": 23
+  },
+  "nulls": {
+   "present": true,
+   "count": 19
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found"
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Sergio Madrigal Bermúdez directed the target selection, review, and publication under CC BY 4.0; AI agents (Antigravity / Gemini) ran Python cryptanalysis scripts, transcribed against the Huygens WVO scans, counted, and drafted the texts.",
+  "tools": [
+   "decrypt.py",
+   "count_words.py",
+   "replay.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Gemini (Antigravity)"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "statistics",
+   "technique": [
+    "repeat/pattern analysis",
+    "statistical test"
+   ],
+   "what": "Mod-5 periodicity test on numbers 1-124 yielded chi-squared = 165.0 and revealed the 5-block vertical step-+5 transposition.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ],
+   "what": "Early Modern German 4-gram Simulated Annealing recovered all five 25-number blocks (1-124) and nulls (9, 14, 19, 24, 125-139) ciphertext-only.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "1,000-trial Monte Carlo random-key control: -12.5702 logP/char vs -17.1821 +/- 0.2019 (z = +22.84 sigma, beats 1,000/1,000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "359/359 alphabetic tokens decoded; 74/116 cipher words (63.8%, without nulls) read cleanly by the key alone; 23 Key A nomenclator codes (34 occurrences) and 8 scribe slips kept open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "parts": [
+   {
+    "label": "alphabet and nulls (1-139)",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete"
+   },
+   {
+    "label": "nomenclator (140-345)",
+    "method": "not solved",
+    "extent": "none"
+   }
+  ],
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.638,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "74 of 116 cipher words (without nulls) by count_words.py (COUNTS.json); 34 occurrences of 23 open/probable Key A nomenclator codes and 8 scribe slips count as holes.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "1,000-trial Monte Carlo random 5-homophone block key test: -12.5702 vs -17.1821 +/- 0.2019 (z = +22.84 sigma); deterministic replay via docs/_replay.py reproduces with 0 unmarked differences."
+  },
+  "gaps": [
+   {
+    "item": "23 Key A nomenclator codes (34 occurrences): 140, 142, 146, 157 (probable), 168, 178, 181, 182, 183, 201, 290, 291, 295, 302, 311, 316, 335, 336, 340, 342, 343, 344, 345",
+    "blocker": "open-codes",
+    "detail": "Key A uses a modified nomenclator distinct from Key B (nassau1574); no other surviving Key A letter or key sheet has been located online."
+   },
+   {
+    "item": "8 scribe slips or omissions in alphabetic cipher words",
+    "blocker": "workable",
+    "detail": "abgan[g]en, vierhun{d}er[t], si[ch], [e]r, g{e}[z]{ogen}, volg[e]n, ei[n]en, [s]ehe{wa}[r]ts — verified in ink on 05549.pdf."
+   }
+  ],
+  "credits": [
+   {
+    "who": "smadrigalb",
+    "role": "solution",
+    "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: ciphertext-only recovery of Key A, scan-verified transcription, and partial reading of WVO 5549 pp. 1-3 (catalogue 11563, CC BY 4.0).",
+    "date": "2026-12-23",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3277"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5549",
+    "label": "Count Jan VI of Nassau-Dillenburg to Prince William of Orange, 21 November 1573 (pp. 1-3, Key A)",
+    "transcription": "transcription_5549.txt",
+    "decryption": "decryption_5549.txt",
+    "reading": "reading_5549.md",
+    "translation": "translation_5549.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3718 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read in full: the German builds sentences in most of the letter, 74 of 116 words sure; the bracketed names and words are marked as inferred. Decoding rerun with the key; the scan could not be reached."
+    },
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.638,
+    "cipher_words": 116,
+    "holes": 42,
+    "summary": "Confidential Eighty Years' War intelligence from Dillenburg: secret tracking of the Governor of Milan (inferred: Requesens) marching through Gray into Burgundy with a planned 400-man attack near Metz; warning of Habsburg intrigues through Denmark's Peter Ochsen (inferred: Peder Oxe) to hire sailors and ships for an all-out naval offensive; Marshal de Retz withholding 48 (thousand?) francs; proposed sea cooperation between Strozzi and La Noue; and negotiations with [157] (probable: Archbishop of Cologne).",
+    "clear_markup": "{}"
+   }
+  ]
+ }
+}

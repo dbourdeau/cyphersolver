@@ -1,6 +1,6 @@
 # gonzalez1916: Arnulfo Gonzalez, Pablo Gonzalez and Alvaro Obregon, five telegrams in the QJSV table (April-May 1916)
 
-Status: read in part (122 of 141 cipher words, 86.5%, 19 holes; under the 95% bar, every unread piece with an outside blocker). 5760: 30/30, key recovered from the ciphertext alone (13 of the 30 carry a slip confirmed by a second encipherment; 17/30 are the key output verbatim). 5772, 5524 and 5766 merged on 15 December 2026 from the staging folder `gonzalez1916-fapecft`: 91/108 (84.3%, `replay_added.py`), deciphered with that key, unchanged. 5893 (Pablo González, 28 April 1916) added on 18 December 2026: 1/3, read in part (see below). `docs/_replay.py` on all five: 113 of 142 words exact (79.6%), 29 marked, 0 unmarked; 722 of 749 units exact.
+Status: read in part (125 of 141 cipher words, 88.7%, 16 holes; under the 95% bar, every unread piece with an outside blocker). 5760: 30/30, key recovered from the ciphertext alone (13 of the 30 carry a slip confirmed by a second encipherment; 17/30 are the key output verbatim). 5772, 5524 and 5766 merged on 15 December 2026 from the staging folder `gonzalez1916-fapecft`: 94/108 (87.0%, `replay_added.py`, after three scan corrections: 5772 `05→06` *vecinos* on UNM 507 p. 9, 5772 `45→46` *cosechas* on UNM 507 p. 10, and 5524 `06→86` *boca* on UNM 499 p. 5), deciphered with that key, unchanged. 5893 (Pablo González, 28 April 1916) added on 18 December 2026: 1/3, read in part (see below). `docs/_replay.py` on all five: 115 of 142 words exact (81.0%), 27 marked, 0 unmarked; 724 of 749 units exact.
 
 ## Archival Source and Adjacent-Folio Vetting
 
@@ -78,13 +78,13 @@ Credit: transcriptions, readings and translations by Craig Vander Galien with AI
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
-| [5772](telegrams/5772/reading.md) | 1916-05-10 | Arnulfo González → Álvaro Obregón | 29 | 5 | 82.8% | [English](telegrams/5772/translation.md) |
-| [5524](telegrams/5524/reading.md) | 1916-05-02 | Arnulfo González → Álvaro Obregón | 38 | 10 | 73.7% | [English](telegrams/5524/translation.md) |
+| [5772](telegrams/5772/reading.md) | 1916-05-10 | Arnulfo González → Álvaro Obregón | 29 | 3 | 89.7% | [English](telegrams/5772/translation.md) |
+| [5524](telegrams/5524/reading.md) | 1916-05-02 | Arnulfo González → Álvaro Obregón | 38 | 9 | 76.3% | [English](telegrams/5524/translation.md) |
 | [5766](telegrams/5766/reading.md) | 1916-05-09 | Álvaro Obregón → Arnulfo González | 41 | 2 | 95.1% | [English](telegrams/5766/translation.md) |
 
 ### What they say
 
-- **5772** (1916-05-10, Arnulfo González → Álvaro Obregón). Arnulfo González tells Obregón that in many towns something [possibly arms] is in residents' hands. He discusses people who joined the leaders already mentioned, some bringing their arms, and says others might follow them simply for banditry. He says that where they are concentrated they slaughter cattle, distribute meat to the people and treat the wheat harvest similarly. The word for harvests and part of the opening are damaged. This is the Durango governor's report of the conduct he attributes to the group.
+- **5772** (1916-05-10, Arnulfo González → Álvaro Obregón). Arnulfo González tells Obregón that in many towns something [possibly arms] is in residents' hands. He discusses people who joined the leaders already mentioned, some bringing their arms, and says others might follow them simply for banditry. He says that where they are concentrated they slaughter cattle, distribute meat to the people and treat the wheat harvest similarly. Part of the opening is damaged. This is the Durango governor's report of the conduct he attributes to the group.
 - **5524** (1916-05-02, Arnulfo González → Álvaro Obregón). The Durango governor says the reserve surrounding dealings with the United States leaves him in ignorance. He does not ask Obregón to violate the secrecy. He wants Obregón's personal opinion. The original explicitly signs A. González as governor. Several nouns survive with defective letters.
 - **5766** (1916-05-09, Álvaro Obregón → Arnulfo González). Obregón answers Arnulfo González about Canuto Reyes and the other surrendered chiefs: Treviño was authorised to negotiate their surrender and let them concentrate in one place; the reports of new recruiting are probably false, since they still lack arms for many of their men. He is passing the message to Treviño.
 
@@ -147,8 +147,8 @@ The maintainers' session moved the staging folder's telegrams, frozen inputs, co
 
 ## Remaining gaps
 
-- 5772: aooas (armas?), uecinos (vecinos), bandolehismo (bandolerismo), estag (están?), cosebhas (cosechas) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
-- 5524: resfrva (reserva), ectualidad (actualidad), situaciln (situación), nonicias (noticias), bova (boca), dfunden (difunden), criteerio (criterio), iuarda (guarda), kpinion (opinión) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
+- 5772: aooas (armas?), bandolehismo (bandolerismo), estag (están?) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
+- 5524: resfrva (reserva), ectualidad (actualidad), situaciln (situación), nonicias (noticias), dfunden (difunden), criteerio (criterio), iuarda (guarda), kpinion (opinión) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
 - 5524: ?e (de) - blocker: illegible; a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt
 - 5766: rendiion (rendición) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
 - 5766: re (re…), +nd?cion (…ndición) - blocker: illegible; letters lost where the paper is torn, punched or cut on the only copy

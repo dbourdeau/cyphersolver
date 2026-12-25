@@ -68,8 +68,10 @@ def projections(write=False):
             rows.append('break\t?')
     output('validation.tsv','\n'.join(rows)+'\n',write)
 
-# One token per estimated word. raw=proposal marks a hole, including names,
-# doubtful boundaries and entire words supplied by the editor. ! marks service
+# One token per estimated word. raw=proposal marks a hole, including doubtful
+# or unattested names, grammatical slips, doubtful boundaries and entire words
+# supplied by the editor; exact attested proper names and standard telegraph
+# abbreviations count when every cipher pair decodes literally. ! marks service
 # matter or padding. An underscore on the left consumes no cipher.
 def divide(n):
     result=[]

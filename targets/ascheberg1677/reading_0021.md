@@ -1,7 +1,7 @@
 # Reading: Karl XI to Colonel/Major-General Uggla, Ljungby, 8 April 1678 (Uppsala UB MS E 472, fol. 79r, image 0021; address leaf 0024: A Nostre General Major Ugla)
 # Completely unglossed companion order in 17th-century Swedish using the exact same 3x9 +9 homophonic grid, using the ä (35, 44) and å (103, 112) values of its 9th column, which the German letters do not use (it also uses ö 69; the ö values 69, 78, 87 occur in the German letters too).
 # Absent from Handlingar rörande Skandinaviens historia vols. 5-6 (1818) and Alf Åberg (1951).
-# Conventions: plain sentences joining clear Swedish prose and decrypted cipher; decryption_0021.txt records every token verbatim; holes (pre-name sign <0>, unattested cluster <370 540 301>, and <200 129>) are marked uniformly in angle brackets (<...>). Note: Ranken = Major-General Sven Ranck.
+# Conventions: plain sentences joining clear Swedish prose and decrypted cipher; decryption_0021.txt records every token verbatim; holes (pre-name sign <0>, unattested cluster <370 540 301> (301 is a null in Sperling's table), and <200 129> (200 null, 129 = å there; no whole word yet)) are marked uniformly in angle brackets (<...>). Note: Ranken = Major-General Sven Ranck.
 # Measured over cipher words: 41 of 44 (93.2%), 3 holes.
 
 Edle och Wälbördige Öfwerste.

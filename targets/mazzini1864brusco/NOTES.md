@@ -1,14 +1,12 @@
-# Catalogue 11058, 11059, 11060, 11061, 11063 and six uncatalogued letters: Giuseppe Mazzini to Vincenzo Brusco Onnis, Maurizio Quadrio and Ergisto Bezzi, 1863-1868
+# Catalogue 11058, 11059, 11060, 11061, 11063 and seven uncatalogued letters: Giuseppe Mazzini to Vincenzo Brusco Onnis, Maurizio Quadrio and Ergisto Bezzi, 1863-1868
 
-Status: read in part. 79 of 95 cipher words read with nothing supplied; 419 of 483 numbers give the reading's letter
-(docs/_replay.py). By letter: 11058 read (2/2), 11063 read (5/5), VMMDLXXVII read (3/3), 11060 read (15/16, one
-misprinted number), 11059 read in part (10/13), 11061 read in part (10/13).
+Status: read in part. 84 of 98 cipher words read with nothing supplied (86%); 464 of 491 numbers give the reading's letter
+(docs/_replay.py). Read: 11058 (2/2), 11063 (5/5), VMMDLXXVII (3/3), VMMMDCCLXXX (9/9), VMMCLXXV (8/8), and by the short-text floor 11059
+(11/13), 11060 (15/16), VMMCCLXXVII (7/8) and VMMDCCCXXIII (2/3). Read in part: 11061 (10/13), VMMDCCXCIX (8/11). Decoded, not read: VMMCCCXCV (4/7).
 
-Three letters were added on 22 Dec 2026 with the same key, unchanged: VMMMDCCLXXX read (9/9), VMMDCCXCIX read in part
-(7/11), VMMCCCXCV decoded, not read (3/7).
-
-Two more were added on 24 Dec 2026 (warrofua, issue #3051), with line 12 of the canto added to the key: VMMCLXXV read (8/8),
-VMMCCLXXVII read by the short-text floor (7/8).
+Three letters were added on 22 Dec 2026 (VMMMDCCLXXX, VMMDCCXCIX, VMMCCCXCV), two on 24 Dec 2026 (warrofua, issue #3051, with line 12 of the
+canto) and one on 25 Dec 2026 (VMMDCCCXXIII; warrofua, issue #3701). On 25 Dec 2026 line 5 of the key was corrected to 'A risguardar nello
+scoverto fondo' (warrofua, issue #3715): three groups then read as printed, and six more holes have a marked reading.
 
 ## What it is
 
@@ -53,6 +51,13 @@ Added 24 Dec 2026 from issue #3051 (warrofua), neither in the catalogue; both ar
   clear to Bezzi on 16 Feb 1864 (VMMCCXCII, vol. LXXVIII pp. 11-12: "onde ogni banda esca dalla sorpresa d'un piccolo
   distaccamento, d'un posto di doganieri"). This is the author's paraphrase, not a printed key. 42 is open.
 
+Added 25 Dec 2026 from issue #3701 (warrofua), not in the catalogue (two of its three groups are in McBratney's census, row 80:311):
+
+- VMMDCCCXXIII (6 June 1865, vol. LXXX pp. 282-285; the cipher on pp. 284-285), to Ergisto Bezzi: an unknown young man should be placed in Venice,
+  alone, to study the ground, the troops, the officers and the chance of a sudden surprise on the Arsenal. Venice was Austrian until 1866.
+  The edition repeats a note of G. Locatelli-Milesi that the three ciphers are "città e paesi del Veneto e del Trentino"; that is right for the
+  first only. The edition does not say where the autograph is.
+
 ## The system and the key
 
 Mazzini's verse book cipher (as in mazzini1870, mazzini1869clarina): Roman numeral = line of a poem, Arabic numbers =
@@ -63,34 +68,38 @@ decoded word. targets/mazzini1859_lugano reads a passage of 1859 with Inferno I,
 Found by the Gemini agent by crib: 11060 (31 Oct 1864) and a letter to Sara Nathan of the next day, in another key,
 speak of the same plan; the Nathan words were run against Italian verse texts and only Inferno XX fits. No source names
 this key for these letters (the editors' "(chiave Br[usco])" does not say what it is), so the method is "read after
-matching with key from external sources", as in mazzini1870. control.py (all eleven letters): 79 of 79 checkable words with
-the real key; 2000 shuffles of the letters inside each key line give at most 2.
+matching with key from external sources", as in mazzini1870. control.py (all twelve letters): 84 of 84 checkable words with
+the real key; 2000 shuffles of the letters inside each key line give at most 3.
+
+Line 5: the folder first had 'A riguardar nello scoperto fondo'. warrofua found that Mazzini's own edition of the Commedia (London, Rolandi, 1842,
+p. 197) prints 'A risguardar nello scoverto fondo'. The page image was checked in the review. Three groups in three letters become words, and no
+group read before changes.
 
 ## Transcription doubts
 
 Printed type; leaves n149 (vol. 78 p. 136), n252-n253 (vol. 78 pp. 239-240), n187 (vol. 79 p. 174), n243 (vol. 79 p. 230),
 n198 (vol. 87 p. 201); VMMDLXXVII, n194-n195 (vol. 79 pp. 181-182). The doubts are numbers that do not give a word, and one place where the two readers differed.
 
-- 11059 g03 `VI. 2. 15. 14., etc.` - read: ###.; checked: image, decode, transcription; page image p. 239, zoomed; key gives hna.; VII.2.15.14 would give vol. ("il settimo vol[ume]"). Kept as printed.
-- 11059 g04 `V. 5. 3. 6. 12. 4. 13.` - read: hole; checked: image, decode, transcription; page image p. 239; key gives uiaegl.
-- 11059 g05 `13. 14. 15., etc.` - read: hole; checked: image, decode, transcription; page image p. 239; key gives llo.
+- 11059 g03 `VI. 2. 15. 14., etc.` - read: [vol].; checked: image, decode, transcription; page image p. 239, zoomed; key gives hna.; VII.2.15.14 gives vol. ("il settimo vol[ume] giunse"). Transcription kept as printed; a hole.
+- 11059 g04 `V. 5. 3. 6. 12. 4. 13.` - read: giunse; checked: image, decode, transcription; page image p. 239; as printed, with line 5 'risguardar' (it was uiaegl with 'riguardar').
+- 11059 g05 `13. 14. 15., etc.` - read: ###.; checked: image, decode, transcription; page image p. 239; key gives ell (llo before line 5 was corrected); not read.
 - 11059 g06 `I. 14. 15. 16. 17 9. VI. 8. 9. 17. 13. 5.` - read: convegnodi; checked: image, decode, transcription; page image p. 239; the edition prints no stop after 17.
 - 11060 g08 `IV. 9. 10. 16. 15. 4. 3. 15. 17. 1.` - read: di[s]tretti; checked: image, decode, transcription; page image p. 174, zoomed; 16 (= o) printed where 11 (= s) is needed.
 - 11061 g02 `I.1.2.27.II.7.4., etc.` - read: distr.; checked: image, decode, transcription; page image p. 230, zoomed; the first reader had 11 for II (giving disaau); the print has II.
-- 11061 g08 `XI.5. 5.29.10., etc` - read: ####.; checked: image, decode, transcription; page image p. 230, zoomed; the second 5 (at the start of the line) is damaged; 5 gives bbon., 3 gives bron., 7 (the catalogue's reading) gives blon.
-- 11061 g09 `VII.2.15.11., etc.` - read: ###.; checked: image, decode, transcription; page image p. 230; key gives vop.; 14 for 11 would give vol.
-- 11061 g11 `VIII.8.4.1.4.23.12.7.` - read: #######; checked: image, decode, transcription; page image p. 230; key gives civiooa.
+- 11061 g08 `XI.5. 5.29.10., etc` - read: [b]on.; checked: image, decode, transcription; page image p. 230, zoomed; key gives bbon.; the second 5 (at the start of the line) is damaged, and seems to repeat the 5 before the line break. Bonnet is named in VMMCCCXCV. 3 gives bron., 7 (the catalogue's reading) gives blon. A hole.
+- 11061 g09 `VII.2.15.11., etc.` - read: v[a]p.; checked: image, decode, transcription; page image p. 230; key gives vop.; 17 for 15 gives vap. (steamer, as in g04 and in the clear text of p. 229), 14 for 11 gives vol. A hole.
+- 11061 g11 `VIII.8.4.1.4.23.12.7.` - read: ci[urma]; checked: image, decode, transcription; page image p. 230; key gives civiooa; with the Arabic 1 read as a Roman I it gives ciurma (crew). A hole.
 - 11060 g05 `XI. 1. 2. 21. 22. 6. 3., etc.` - read: missir.; checked: image, decode, transcription; key gives missir: an unidentified name, not Missori (which would need -or-).
 - 11061 g13 `XI.1.29.11., etc.` - read: mot.; checked: image, decode, transcription; rechecked on the p. 230 image (leaf n243) at the reviewer's request: the print has 29 (the archive OCR's 20 is an OCR error).
 - VMMDLXXVII g02 `VI. 6. 17. 9. 3. 28.` - read: bonet; checked: image, decode, transcription; the group runs over the page break (p. 181 ends VI. 6. 17. 9., p. 182 begins 3. 28.); an unidentified name.
-- VMMCCCXCV g02 `III. 14. 6. 25.I` - read: ###; checked: image, decode, transcription; page image p. 212; key gives zpm, and a final Roman I with no number after it. With IV.18 after III.14 it would be zugni, as in VMMDLXXVII g01. Kept as printed.
+- VMMCCCXCV g02 `III. 14. 6. 25.I` - read: z[ugni]; checked: image, decode, transcription; page image p. 212; key gives zpm, and a final Roman I with no number after it. With IV.18 after III.14 and the last sign as 1 it is zugni, as in VMMDLXXVII g01. Kept as printed; a hole.
 - VMMCCCXCV g03 `II.15.5.25.III.14.5.13.8.` - read: #######; checked: image, decode, transcription; key gives emnzani, not identified.
 - VMMCCCXCV g04 `I.2.3.II.7.14.22.2., etc.` - read: int[r]od.; checked: image, decode, transcription; key gives intvod; II.4 or II.9 would give r.
-- VMMCCCXCV g07 `VII.14.V.6.5.14.3.16.` - read: ######; checked: image, decode, transcription; key gives laulis; no place found.
+- VMMCCCXCV g07 `VII.14.V.6.5.14.3.16.` - read: luglio; checked: image, decode, transcription; as printed, with line 5 'risguardar' (it was laulis).
 - VMMDCCXCIX g05 `I.14.7.33.11.VI.6.5.9., etc.` - read: ca[r]abin.; checked: image, decode, transcription; line I has 28 letters, so 33 has no value; 23 gives r.
-- VMMDCCXCIX g08 `II.3.4.5.6.19.10` - read: ######; checked: image, decode, transcription; key gives armasi; one number changed gives armati or armadi, and nothing decides between them.
-- VMMDCCXCIX g09 `I.16.7.4.3.9.8.` - read: ######; checked: image, decode, transcription; key gives naunep; no line of the key gives a word.
-- VMMDCCXCIX g10 `V.5.6.7.8.9., etc.` - read: [g]uard[i]a.; checked: image, decode, transcription; key gives uarda; V.4.5.6.7.8 would give guard.
+- VMMDCCXCIX g08 `II.3.4.5.6.19.10` - read: arma[r]si; checked: image, decode, transcription; key gives armasi; a 9 (r) seems to be missing before 19. armati and armadi would need one number changed; armarsi fits 'sorprendere, armarsi, entrare'. A hole.
+- VMMDCCXCIX g09 `I.16.7.4.3.9.8.` - read: [entrare]; checked: image, decode, transcription; key gives naunep; with the Roman I read as the number 1 and line II carried on from g08 it gives entrare. A hole.
+- VMMDCCXCIX g10 `V.5.6.7.8.9., etc.` - read: guard.; checked: image, decode, transcription; as printed, with line 5 'risguardar' (it was uarda).
 
 - VMMCCLXXVII g01 `1. 27. 5. 23. 8. 23. 9. II. 19.` - read: [sorpre]s; checked: image, decode, transcription; page image p. 333; an Arabic 1 is printed where the key needs the Roman I. Kept as printed, counted as a hole.
 
@@ -102,10 +111,15 @@ difference in 27 groups. The four single-number repairs named above were looked 
 
 Two readers: the Gemini agent's transcription and Claude's from the page images agree except at 11061 g02 (decided on the image). No blind sheet: clean print. VMMDLXXVII was transcribed by Claude alone.
 
+VMMDCCCXXIII: warrofua's three groups compared with the page images (n297-n298) in the review: no difference.
+
+- VMMDCCCXXIII g01 `I. 6. 9. 3. 19. III. 14. I. 7.` - read: venez[i]a; checked: image, decode, transcription; key gives veneza. warrofua reports that the first printing (Locatelli-Milesi 1916, pp. 246-247) has one number more, III.14.I.1.7 (I.2 would be i); not checked here. A hole.
+
 ## Remaining gaps
 
-- 11059 g03-g05, 11060 g08, 11061 g08, g09, g11, VMMDCCXCIX g05, g08-g10 - blocker: needs-physical-access (the autographs in Rome).
-- VMMCCCXCV g02-g04, g07 - blocker: needs-physical-access (the edition printed from a copy held by the R. Commissione; Locatelli-Milesi, *Ergisto Bezzi*, p. 230, not seen).
+- 11059 g03, g05, 11060 g08, 11061 g08, g09, g11, VMMDCCXCIX g05, g08, g09 - blocker: needs-physical-access (the autographs in Rome).
+- VMMCCCXCV g02-g04 - blocker: needs-physical-access (the edition printed from a copy held by the R. Commissione; Locatelli-Milesi, *Ergisto Bezzi*, p. 230, leaves out the cipher passage, as reported by warrofua in issue #3701).
+- VMMDCCCXXIII g01 - blocker: needs-physical-access (the autograph's place is not given).
 - VMMCCLXXVII g01 - blocker: needs-physical-access (autograph in Rome).
 - Bare code numbers 41., 42., 56., 116., 122., 150. - blocker: open-codes (the edition glosses 56 Bezzi, 116 viaggio, 150 Garibaldi; 41 probably banda; 42 and 122 open).
 
@@ -117,13 +131,14 @@ Two readers: the Gemini agent's transcription and Claude's from the page images 
 - [x] key-rebuild: not needed; the key is a complete printed text, so every (line, position) value is known.
 - [ ] physical: the autographs (Rome, Milan) not seen.
 - [x] known-keys: Byron, Foscolo, Manzoni, Berchet (our other Mazzini keys) do not read these letters.
-- [x] retry: every hole retried under all eleven lines and with every one-number change of position or line, scored against the Italian lexicon (18 Dec 2026): only 11059 g03 (vol., with VII for VI) and 11061 g09 (vol., with 14 for 11) give a word that fits, and both stay holes, as printed; the rest need the autographs.
+- [x] retry (25 Dec 2026): with line 5 corrected and with a printed 1 and Roman I exchanged or one number changed, every hole but 11059 g05 and VMMCCCXCV g03 has a word that fits; the changed ones are marked and stay holes (issue #3715).
+- [x] retry (18 Dec 2026): every hole retried under all eleven lines and with every one-number change of position or line, scored against the Italian lexicon (18 Dec 2026): only 11059 g03 (vol., with VII for VI) and 11061 g09 (vol., with 14 for 11) give a word that fits, and both stay holes, as printed; the rest need the autographs.
 
 ## Checks
 
 - `python3 replay.py --write`; `python3 docs/_replay.py mazzini1864brusco --check`: reproduces (every difference marked).
-- `python3 control.py` (24 Dec 2026, all eleven letters): 79 of 79 checkable words come out exactly with the real key; 2000 line-wise
-  shuffles give mean 0.04, max 2, none as good. Holes and marked words are left out, so this tests the key, not the reading.
+- `python3 control.py` (25 Dec 2026, all twelve letters): 84 of 84 checkable words come out exactly with the real key; 2000 line-wise
+  shuffles give mean 0.04, max 3, none as good. Holes and marked words are left out, so this tests the key, not the reading.
 - Added letters, protocol frozen before decoding (22 Dec 2026), run together with VMMMCCXIII (mazzini1861petrarca). Score:
   outputs that are words of the Italian lexicon in targets/medici1460_2353/verification (for "etc." groups, prefixes).
   7 of 29 groups had been seen in an earlier probe and were left out. Held out: 8 of 22; 2000 line-wise shuffles give
@@ -142,3 +157,6 @@ Dudout (bdudout), 22 Dec 2026. The key is William L. L. Williams V's.
 
 VMMCLXXV and VMMCCLXXVII: found, transcribed, decoded and translated by warrofua with Anthropic Claude (issue #3051, 22 Dec
 2026; CC BY 4.0), with William L. L. Williams V's key; warrofua added line 12.
+
+VMMDCCCXXIII found, transcribed, decoded and translated, line 5 of the key corrected and the readings of 25 Dec 2026 proposed by warrofua with
+Anthropic Claude (issues #3701 and #3715; CC BY 4.0, statement in issue #3600). Checked on the page images by an AI agent for the maintainers.

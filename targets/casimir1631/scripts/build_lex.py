@@ -1,5 +1,5 @@
 import re,sys,glob
-E=sys.argv[1]; S='/private/tmp/claude-502/s/484349471752/scratchpad/'
+E=sys.argv[1]; S='$TMP/'
 def norm(w):
   w=w.lower()
   for a,b in zip('äöüßàâçéèêëîïôûùÿ',['a','o','u','ss','a','a','c','e','e','e','e','i','i','o','u','u','i']): w=w.replace(a,b)

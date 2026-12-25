@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11451 · class B · priority 1.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11451 · class B · priority 1.0 · attempted, open</p>
   <h1>Bernardo Reyes to Cerón, number groups, 28 December 1891 (DLI-1.7.4541)</h1>
   <p class="sub">Reyes on an officer during the Garza rising; very short.</p>
   <dl class="facts">
@@ -90,19 +90,20 @@ THE CIPHER
     - CEHM catalogue 60320: https://www.cehm.org.mx/Buscador/FichaBasica/60320?Tipo=A
 
 WHAT IS KNOWN
-  Status: Unread as far as checked. No decipherment on the scan of DLI-1.7.4541.
-  Outcome so far: not yet attempted by the project
+  Status: Read in part, 25 Dec 2026 (issue #3725): "no [1831]ará para campaña"; targets/ceron1891. Open for the verb, code word 1831: the word list sent to Cerón is not known.
+  Outcome so far: attempted, open
   Check first: Transcription made from the scan by one reader; check doubtful letters or digits at full size.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/ceron1891/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/ceron1891/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/ceron1891/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +143,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/ceron1891/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11451&amp;target=catalogue+11451
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,11 +160,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Number groups, bare: “52.51.1831 ara 56.63.33.23.64.73.58.56.63.55.23”. (https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/4541/DLI-1.7.4541.0001.jpg; checked 2026-12-21 by Claude Opus 5.6 swarm, lane cehm) <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/4541/DLI-1.7.4541.0001.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Unread as far as checked. No decipherment on the scan of DLI-1.7.4541.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="ceron1891.html" title="Bernardo Reyes → Colonel Luis Cerón, one sentence partly in cipher, CEHM-Carso, DLI-1.7.4541">ceron1891</a></span></p>
+<p><b>Status and prior art.</b> Read in part, 25 Dec 2026 (issue #3725): "no [1831]ará para campaña"; targets/ceron1891. Open for the verb, code word 1831: the word list sent to Cerón is not known.</p>
+<p><b>Outcome so far.</b> attempted, open</p>
 <p><b>Check first.</b> Transcription made from the scan by one reader; check doubtful letters or digits at full size.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ceron1891/NOTES.md" rel="noopener">targets/ceron1891/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ceron1891" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +187,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=c21d8757"></script>
+<script src="catalogue-data.js?v=db21d749"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

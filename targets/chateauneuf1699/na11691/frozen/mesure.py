@@ -1,5 +1,5 @@
 import re,random,math,csv,collections,difflib,sys
-C='/Users/bdudout/Documents/cypher/'; H=C+'dechiffrements-europe/na-1675-1693/'; T=C+'_shared/cyphersolver/targets/chateauneuf1691/'
+C='$WORK/'; H=C+'dechiffrements-europe/na-1675-1693/'; T=C+'_shared/cyphersolver/targets/chateauneuf1691/'
 import unicodedata
 def norm(s):
     s=unicodedata.normalize('NFD',s.lower().replace('œ','oe').replace('æ','ae'))

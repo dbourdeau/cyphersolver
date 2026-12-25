@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no292",
+  "title": "Viktor Kopp (Mikhalsky) to Georgy Chicherin, Berlin to Moscow, 25 April 1921: SWET Radiogram Nr 292 (Mikhalsky Nr 97) on Polish War Minister Sosnkowski's resignation, General Sikorski's planned army reorganization, and Lithuanian instructions for the Brussels Conference (CAW-WBH I.301.8.660/4 pp. 59-60, catalogue 9086)",
+  "documents": [
+    {
+      "id": "caw-660-4-p59-60",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 59-60",
+      "date": "1921-04-25",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 59-60 in I_301_8_660_4.pdf."
+      },
+      "length": {
+        "tokens": 138,
+        "distinct": 138,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 59-60, preserving all 138 groups verbatim including opener 84622 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit Russian letter and syllable substitution table (96 alphabetic/digraph values plus 90='.' and 84='\"', frozen SHA-256 7d0a1868... from targets/swet1921/key.tsv) superenciphered by independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 28-column SWET Order 009 permutation [5, 21, 6, 20, 1, 9, 27, 16, 19, 22, 12, 17, 8, 14, 15, 25, 0, 10, 26, 2, 3, 4, 23, 13, 18, 24, 7, 11] (independently fitted via simulated annealing) over 644 payload digits (322 pairs), framed with opener 84622, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 1 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged (zero cells modified) together with independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 28-column SWET Order 009 permutation [5, 21, 6, 20, 1, 9, 27, 16, 19, 22, 12, 17, 8, 14, 15, 25, 0, 10, 26, 2, 3, 4, 23, 13, 18, 24, 7, 11] (independently fitted via simulated annealing)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 138 groups from I_301_8_660_4.pdf pp. 59-60, aligned 25-group counters and dual SWET decimal indicators, applied independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 28-column SWET Order 009 permutation [5, 21, 6, 20, 1, 9, 27, 16, 19, 22, 12, 17, 8, 14, 15, 25, 0, 10, 26, 2, 3, 4, 23, 13, 18, 24, 7, 11] (independently fitted via simulated annealing) with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 138 handwritten 5-digit groups and clear Polish/German radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 59-60.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 009 (width 28) and 644 payload digits (322 pairs, terminal zero fill = 1).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 644 payload digits via independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 28-column SWET Order 009 permutation [5, 21, 6, 20, 1, 9, 27, 16, 19, 22, 12, 17, 8, 14, 15, 25, 0, 10, 26, 2, 3, 4, 23, 13, 18, 24, 7, 11] (independently fitted via simulated annealing) and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 50/66 exact Russian words (75.76%) and 301/314 exact scored pairs (95.9%).",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "exhaustive search"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls on a strictly disjoint Russian Cyrillic corpus: 96-cell table permutation (z = 7.37, 0/5000 exceedances), 28-column transposition permutation (z = 10.32, 0/5000 exceedances), and 644-digit stream permutation (z = 10.46, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 28-column SWET Order 009 permutation [5, 21, 6, 20, 1, 9, 27, 16, 19, 22, 12, 17, 8, 14, 15, 25, 0, 10, 26, 2, 3, 4, 23, 13, 18, 24, 7, 11] (independently fitted via simulated annealing); 50 of 66 cipher words are exact (75.76%, 301/314 scored pairs exact = 95.9%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (50/66 exact words = 75.8%, 301/314 exact pairs = 95.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.37 / 10.32 / 10.46, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET Russian 2-digit substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 59-60"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9086"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 138 groups from I_301_8_660_4.pdf pp. 59-60, aligned SWET counters and dual indicators, applied independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 28-column SWET Order 009 permutation [5, 21, 6, 20, 1, 9, 27, 16, 19, 22, 12, 17, 8, 14, 15, 25, 0, 10, 26, 2, 3, 4, 23, 13, 18, 24, 7, 11] (independently fitted via simulated annealing) with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page; some groups were corrected on 24-25 December 2026 after the maintainers compared the transcription with the one on that page."
+      }
+    ],
+    "fraction_read": 0.7576,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 28-column Order 009: 50 of 66 cipher words exact (75.76%), 16 marked, 0 unmarked (301/314 scored pairs exact = 95.9%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-4-p59-60",
+        "label": "Viktor Kopp (Mikhalsky) to Georgy Chicherin, Berlin to Moscow, 25 April 1921: SWET Radiogram Nr 292 (Mikhalsky Nr 97) on Polish War Minister Sosnkowski's resignation, General Sikorski's planned army reorganization, and Lithuanian instructions for the Brussels Conference (CAW-WBH I.301.8.660/4 pp. 59-60, catalogue 9086)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "state": "read in part",
+    "reading_review": {"grade": "B", "by": "PR review of #3097 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on Sosnkowski, Sikorski and the Brussels conference. 50 of 66 words exact, the rest repaired in brackets."},
+        "read_share": 0.757576,
+        "cipher_words": 66,
+        "holes": 16,
+        "summary": "Deciphered via independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 28-column SWET Order 009: Mikhalsky's intelligence report Nr 97 relayed by Kopp to Chicherin on 25 April 1921 detailing Polish War Minister Kazimierz Sosnkowski's impending resignation, French support for General Władysław Sikorski to reorganize the Polish Army along French General Staff plans, a Polish general's Paris credit mission, and pessimistic Polish Foreign Ministry intelligence on Lithuanian instructions for the League of Nations Brussels talks."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "16 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
+        "blocker": "workable",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 59-60 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ]
+  }
+}

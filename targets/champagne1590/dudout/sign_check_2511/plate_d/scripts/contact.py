@@ -2,7 +2,7 @@
 import sys, os
 from PIL import Image, ImageDraw, ImageOps
 HERE=os.path.dirname(os.path.abspath(__file__)); exec(open(os.path.join(HERE,'boxes.py')).read())
-IMGD='/Volumes/SPOF_2/Archives-Veille-cyber/planches-pistes-2511/champagne1590/images/'
+IMGD='$WORK/champagne1590/images/'
 OUT=sys.argv[1]; os.makedirs(OUT,exist_ok=True)
 keys=sys.argv[2].split(',') if len(sys.argv)>2 else list(C)
 I={}; tiles=[]

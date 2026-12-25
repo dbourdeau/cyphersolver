@@ -1,6 +1,6 @@
 # K2: K1 + DP alignment of unequal-length word pairs, iterated; construction letter (5 March 1632) only.
 import json,collections,re,sys
-S='/private/tmp/claude-502/s/484349471752/scratchpad/'
+S='$TMP/'
 P=json.load(open(S+'K/pairs.json'))
 MINC=int(sys.argv[1]) if len(sys.argv)>1 else 2; PCT=float(sys.argv[2]) if len(sys.argv)>2 else 0.08
 def normw(w):

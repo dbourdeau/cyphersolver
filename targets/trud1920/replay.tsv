@@ -1,30 +1,31 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
 6957.1	80 26 48 30 82 64 82 50 48 74	poikazaniqu	p[r]ikazaniqu	marked
-6957.1	48 77 86 22	imlqk	i[qu]lqk	marked
-6957.1	76 56 26 88 14 22 54	trofeqko	trofeqk[h]	marked
-6965.1	50 26 58 25 46 56 82 54	now{25}grao	now[o]gra[d]	marked
-6965.2	78 44 34 26 56 26 58 48 80 44 56 14 34 26 48 88	sudorowipuredoif	################	unread
+6965.1	50 26 58 25 46 56 82 54	now{25}grah	now[o]gra[d]	marked
+6965.2	78 44 34 26 56 26 58	qaudorow	#######	unread
+6965.2	80 44 56 14 34 26 48 88	puredoif	########	unread
 6965.3	26 66 82	oqta	[#]oqta	marked
 6965.3	38 66 26 50 26 58 26	sqtonowo	s[im]onowo	marked
-6965.4	44 38 78 82 50 46 48 26	ussangio	############	unread
+6965.4	44 38 78 82 50 46 48 26	usqaangio	############	unread
+6965.4	38 58 22 64 28	swqkz{28}	swqkz[i]	marked
+6965.4	40 24 76 18 56 14	qc{24}tqere	qc[e]tqere	marked
 6965.4	38 86 56 14 86 30	slrelk	s[t]relk	marked
 6965.4	30 26 76 26 56 8? 22	kotor{8?}qk	kotor[a]qk	marked
-p020.1	39 13 75 97 55 13	qcetqsre	qcet[qe]re	marked
-p020.1	29 81 57 79 35 85 29	kawpelk	kawp[o]lk	marked
+p020.1	39 13 75 97 55 13	qcet{97}re	qcet[qe]re	marked
+p020.1	29 81 57 79 35 85 29	kawp{35}lk	kawp[o]lk	marked
 p020.1	79 21 75 91	pqkt{91}	pqkt[qr]	marked
-p020.1	72 53 ?? 13 67	so{??}em	[wos]em	marked
+p020.1	72 53 ?? 13 67	{72}h{??}em	[wos]em	marked
 p020.1	79 55 25 33	prod	######	unread
 p020.1	79 21 75 91	pqkt{91}	pqkt[qr]	marked
-p020.1	79 55 25 33 25 85 77 81 21	prodolsaqk	prodol[qa]aqk	marked
 p020.1	57 ??	w{??}	w[qep].	marked
 p020.1	?? 79 13 55 79 55 ?2 ?9 81 63 81	{??}perpr{?2}{?9}aza	[o]perpr[ik]aza	marked
 p020.1	63 81 49 29 75 47 47	zanktii	zan[qk]tii	marked
-p020.1	39 81 37 75 71 67 47	qcastwmi	qcast[qk]mi	marked
-p020.1	3? 47 57 47 63 47 27	{3?}iwizii	[d]iwizi[i]	marked
+p020.1	39 81 37 75 71 67 47	qcast{71}mi	qcast[qk]mi	marked
+p020.1	3? 47 57 47 63 47 27	{3?}iwizi{27}	[d]iwizi[i]	marked
 p020.1	25 85 13 57 37 19	olews{19}	olews[k]	marked
 p020.1	57 29 85 73 39 47 75 13 85 41 49 85	wklquqcitelqrnl	wklquqcitelqrn[o],	marked
 p020.1	47 37 29 85 73 39 47 45 13 85 41 49 25	isklquqcigelqrno	isklquqci[t]elqrno	marked
+p020.1	81 29 75 74 57 49 25	akt{74}wno	akt[i]wno	marked
 p020.1	13 43 25	euo	e[g]o.	marked
 p020.1	79 21 75 49	pqktn	pqkt[qr]	marked
 p020.1	57 25 37 13 67 49	wosemn	wosem[qr]	marked
@@ -33,33 +34,31 @@ p020.1	37 13 75 13 55 15 63 81 9 81 33 99 13 13	seter{15}za{9}ad{99}ee	se[w]er[o
 p020.1	91	{91}	##	no-value
 p020.1	33 81 67	dam	######	unread
 p020.1	63 81 33 87 39 43	zadfqcu	zad[a]qcu,	marked
-p020.1	79 25 33 33 13 55 77 47 57 81 21	poddersiwaqk	podder[qa]iwaqk	marked
 p020.1	39 81 37 75 11 67 47	qcast{11}mi	qcast[qk]mi,	marked
-p045.1	37 72 55 52 5 49 17	ssrt{5}nqe	s[toro]nqe	marked
+p045.1	37 72 55 52 5 49 17	s{72}r{52}{5}nqe	s[toro]nqe	marked
 p045.1	33 47 57 47 63 47	diwizi	diwiz[ii]	marked
-p045.1	77 13 85 81 49 47 21	selaniqk	[qa]elaniqk	marked
 p045.1	37 57 21 63 81 75 37 21	swqkzatsqk	swqkzat[qr]sqk	marked
 p045.1	79 55 47 49 25 75 41	prinotqr	prin[qk]tqr	marked
 p045.1	49 81 63 49 81 39 13 49 47 25	naznaqcenio	naznaqceni[qk]	marked
-p045.1	37 85 13 33 37 75 54 7 47	sledstr{7}i	sledst[wiqk].	marked
+p045.1	37 85 13 33 37 75 54 7 47	sledst{54}{7}i	sledst[wiqk].	marked
 p094.1	39 18 75 59 13 55 45	qc{18}tqserg	qc[e]t[w]erg,	marked
-p094.1	57 25 37 13 67 51	wosemr	wosem[qr]	marked
-p094.1	53 93 37 21 75 41	o{93}sqktqr	[d][e]sqktqr	marked
-p094.1	48	{48}	######	no-value
+p094.1	57 25 37 13 67 51	wosem{51}	wosem[qr]	marked
+p094.1	53 93 37 21 75 41	h{93}sqktqr	[d][e]sqktqr	marked
+p094.1	48	{48}	####	no-value
 p094.1	39 25 55 25 37 75 13 49 41	qcorostenqr	[k]orostenqr	marked
 p094.1	25 47 57 47 63 47 47	oiwizii	[d]iwizii.	marked
-p094.1	27 75	it	[o]t	marked
-p094.1	29 81 77 83 25 47	kascoi	ka[qa][d]oi	marked
-p094.1	67 55 97 45 81 33 17	mrqsgadqe	[b]r[i]gadqe	marked
-p094.1	79 55 47 19 17 74 41	pri{19}qeiqr	pri[b]qe[t]qr	marked
-p094.1	49 81 39 79 25 33 47 58 43	naqcpoditu	naqcpodi[w]u	marked
+p094.1	27 75	{27}t	[o]t	marked
+p094.1	29 81 77 83 25 47	kaqacoi	kaqa[d]oi	marked
+p094.1	67 55 97 45 81 33 17	mr{97}gadqe	[b]r[i]gadqe	marked
+p094.1	79 55 47 19 17 74 41	pri{19}qe{74}qr	pri[b]qe[t]qr	marked
+p094.1	49 81 39 79 25 33 47 58 43	naqcpodi{58}u	naqcpodi[w]u	marked
 p094.1	79 47 37 67 13 49 49 17	pismennqe	pis[qr]menn[qe][m]	marked
 p094.1	33 25 29 ?5 81 33 25 67	dok{?5}adom	dok[l]adom	marked
-p094.1	2?	{2?}	[za]	marked
-p094.1	25	o	###	unread
+p094.1	2?	{2?}	#	no-value
+p094.1	79 25 85 43 45 25 33 25 ?7 25 47	polugodo{?7}oi	polugodo[w]oi	marked
 p094.1	44	{44}	[i]	marked
 p094.1	87 25 37 75 25 21 49 47 47	fostoqknii	[s]ostoqknii	marked
-p094.1	79 25 85 47 74 55 81 69 25 75	poliirabot	poli[t]rabot	marked
+p094.1	79 25 85 47 74 55 81 69 25 75	poli{74}rabot	poli[t]rabot	marked
 p094.1	33 47 57 47 6? 47 47	diwi{6?}ii	diwi[z]ii.	marked
 p094.1	79 2 55 ?1 33 25 29	p{2}r{?1}dok	p[o]r[qk]dok	marked
 p094.1	33 25 29 15 21 34 18	dok{15}qk{34}{18}	dok[l][a][d][qe]	marked
