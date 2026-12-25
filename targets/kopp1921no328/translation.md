@@ -1,0 +1,3 @@
+# English Translation: Viktor Kopp (Boris Stomonyakov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 3 May 1921: SWET Radiogram Nr 328 on Hassan Izzet's request for 24 million German marks to be transferred via the German War Ministry (CAW-WBH I.301.8.660/4 pp. 75-76, catalogue 9091)
+
+For Lezhava, copy to Chicherin: "Hassan Izzet" requests twenty-four million marks on the basis of Lezhava's letter to Kopp. First, we have no money for this purpose; second, we cannot obtain such a sum from the bank for this purpose. Hassan Izzet proposes to transfer this sum to him through the German War Ministry [Reichswehrministerium]. Is this permissible? Stomonyakov. To the Cipher Department: your Nr. 152 does not decipher, repeat.
