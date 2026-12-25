@@ -43,6 +43,7 @@ irregularly to use (the ف of جهه-type words has none, a 2 for ب has two); t
 So the clear text of most of it was already in three medieval copies and in print. New here: the key named, the two swings, the loop (twice) and the weight read, and the reading of 2828.
 Add MS 18866: digital images 0316 (swing) and 0319 (loop, weight; pencil folio 156). The edition was seen only as search extracts on Google Books.
 "The loop" (الغرز, 1 3 1 2 7) stands only in 2828; the other copies have الاكد ("the firmer"), which would be 1 3 1 2 4, one digit different, so one of the two is probably a misreading of the other.
+"And let him make" and "and mount" (ويعمل, ويركب) follow the 1371 copy since 25 Dec 2026; the first reading had واعمل and واركب, the same digits.
 "And takes" (واخذ, 6 1 6 7) fits the digits; the other copies have واتسع, which would be 6 1 4 6 7, one digit longer.
 Order: f. 80v speaks of the chapter on the swing as "above", but in 2828 the swing stands two leaves later (f. 82v); in the 1371 copy and the edition it comes first. The cause was not looked into.
 Images of the other copies: Add MS 23487 0205 (swing) and 0207 (loop, weight).
@@ -51,9 +52,17 @@ Images of the other copies: Add MS 23487 0205 (swing) and 0207 (loop, weight).
 
 - 196 digits, not counting the 31 closing 9s. 42 of 50 words are the key's output with nothing changed; 8 are corrected: a digit left out in شخصا, الارض, منها, اصل, a 9 for a 5 in فيها, a 9 for an 8 in الارض, one 6 2 written once for
   "back" and "saddle", a blotted digit in the first فيها, and 1 2 3 written twice in "the swing" (the 1371 copy has it twice as well).
-- Outside check: 38 of the 50 words stand in letters in the 1371 copy, in the same place. Put into digits with the key they match 2828 exactly in 31. With the letters handed out to the nine digits at random, 10,000 times,
-  the average is 0.11 words and the best is 6. The reading was corrected in one place with that copy, so the check is not blind for سخل and ويعلق.
+- Outside check: 42 of the 50 words stand in letters in the 1371 copy, in the same place (`copy_1371.md`, column `c1371` of `words.tsv`). Its letters, put into digits with the key, match 2828 exactly in 33;
+  of the other nine, seven are the slips marked above and two are other words (واتسع, الاكد). Until 25 Dec 2026 this line said 31 of 38: our own reading was compared there, and two words were wrongly counted as other wording. With the letters handed out to the nine digits at random, 10,000 times,
+  the average is 0.11 words and the best is 6. The reading was corrected in one place with that copy, so the check is not blind for سخل and ويعلق; ويعمل and ويركب were taken from it too, but their digits are the same either way.
 - The n-gram test (docs/_validate.py) does not apply: a digit stands for up to four letters, and the table is a known one.
+
+## Reviews
+
+- 24 Dec 2026, Claude (the model that made the reading): grade A for both passages; not independent.
+- 25 Dec 2026, Brice Dudout, second maintainer, assisted by Claude (PR #3817; a model review, no Arabist): counts recomputed (50 words, 42 exact, 8 marked, 196 digits); no approval and no grade. Asked for the wording of the 1371 copy (now `copy_1371.md`),
+  for "left leg" to be kept in the translation of f. 80v (done), and for the second maintainer's review to be recorded (this line; he gave no grade).
+- No person who reads Arabic has checked the reading.
 
 ## Already published?
 
@@ -85,4 +94,4 @@ as dots or figures. BL, BnF and QDL descriptions say nothing of a cipher. Not on
 
 ## Files
 
-`words.tsv` (one row per word: digits, reading, what the 1371 copy has), `key.tsv`, `build.py` (writes `transcription.txt`, `decryption.txt`, `counts.txt`), `reading_82v.md`, `reading_80v.md`, `translation_82v.md`, `translation_80v.md`, `replay.py`.
+`words.tsv` (one row per word: digits, reading, what the 1371 copy has), `copy_1371.md` (the wording of the 1371 copy), `key.tsv`, `build.py` (writes `transcription.txt`, `decryption.txt`, `counts.txt`), `reading_82v.md`, `reading_80v.md`, `translation_82v.md`, `translation_80v.md`, `replay.py`.

@@ -9,7 +9,7 @@ for l in open(P('key.tsv'), encoding='utf-8').read().splitlines()[1:]:
     d, ls = l.split('\t')[:2]; KEY[d] = ls.split()
 DIG = {c: d for d, ls in KEY.items() for c in ls}
 DIG.update({'ى': '1', 'ؤ': '6'})
-ROWS = [dict(zip('ref digits end read other english note'.split(), (l + '\t' * 6).split('\t')))
+ROWS = [dict(zip('ref digits end read other english note c1371'.split(), (l + '\t' * 6).split('\t')))
         for l in open(P('words.tsv'), encoding='utf-8').read().splitlines() if l[:1] == 'f']
 
 def letters(r):
@@ -41,11 +41,15 @@ def main():
         + ''.join(f'{k}: {" | ".join(v)}\n' for k, v in dec.items()))
     ex = [r for r in ROWS if exact(r)]
     bad = [r for r in ROWS if not exact(r) and '[' not in r['read'] and '{' not in r['digits']]
-    chk = [r for r in ROWS if r['other'] == 'clear']
-    exc = [r for r in chk if exact(r)]
-    # chance: hand the 28 letters out to the nine digits at random (same group sizes) and count exact words on the words known from the 1371 copy
-    plain = [''.join(c for c, _ in letters(r)).replace('ى', 'ي') for r in chk]
-    code = [r['digits'].replace(' ', '') for r in chk]          # all 38, the corrected ones included: they can only miss
+    # outside check: the letters of the 1371 copy (c1371, read from its images), not our reading, are put into digits and compared with 2828
+    chk = [r for r in ROWS if not r['c1371'][0].isdigit()]
+    plain = [r['c1371'].replace('ى', 'ي').replace('ة', 'ه') for r in chk]
+    code = [r['digits'].replace(' ', '') for r in chk]
+    hit = [''.join(DIG[c] for c in p) == q for p, q in zip(plain, code)]
+    miss = [f'{r["read"]}/{r["c1371"]}' for r, h in zip(chk, hit) if not h]
+    dig = [r for r in ROWS if r['c1371'][0].isdigit()]
+    same = sum(r['c1371'].rstrip(' 9') == re.sub(r'[{}]', '', r['digits']) for r in dig)
+    # chance: hand the 28 letters out to the nine digits at random (same group sizes) and count exact words on the same words
     L = [c for ls in KEY.values() for c in ls]; sizes = [len(v) for v in KEY.values()]
     rng = random.Random(2828); best = []
     for _ in range(10000):
@@ -57,8 +61,8 @@ def main():
     out = [f'words {len(ROWS)}: f. 82v {sum(r["ref"][:4]=="f82v" for r in ROWS)}, f. 80v {sum(r["ref"][:4]=="f80v" for r in ROWS)}',
            f'digits {n}, without the closing 9s ({sum(bool(r["end"]) for r in ROWS)}); blotted {blot}',
            f'words the key gives exactly: {len(ex)}; corrected and marked: {len(ROWS)-len(ex)-len(bad)}; not matching and unmarked: {len(bad)} {[r["read"] for r in bad]}',
-           f'words written in clear in the 1371 copy: {len(chk)}; exact there: {len(exc)}',
-           f'left in digits or blank in the 1371 copy: {sum(r["other"] in ("digits","blank") for r in ROWS)}; other wording: {sum(r["other"]=="differs" for r in ROWS)}',
+           f'words that stand in letters in the 1371 copy: {len(chk)}; its letters, put into digits, match 2828 exactly in {sum(hit)}; not: {" ".join(miss)}',
+           f'left in digits there (one blank, its digits in the margin): {len(dig)}, the same digits as 2828 in {same}; another word there: {sum(r["other"]=="differs" for r in ROWS)}',
            f'10,000 random hand-outs of the letters to the digits, exact words of the {len(chk)}: mean {sum(best)/len(best):.2f}, best {max(best)}']
     open(P('counts.txt'), 'w', encoding='utf-8', newline='\n').write('\n'.join(out) + '\n'); print('\n'.join(out))
 

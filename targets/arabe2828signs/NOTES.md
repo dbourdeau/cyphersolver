@@ -52,6 +52,12 @@ Compared by eye with the alphabets of BnF Arabe 1224 and Arabe 2698: no match. N
 - 1 with dots in مغناطيس (f. 76v) - read: gh; checked: image, decode, transcription; two or three dots, 1000 needs three
 - 5 in الناس (f. 142r) - read: n; checked: image, decode, transcription; without the dot that 50 has on f. 76v
 
+## Reviews
+
+- 24 Dec 2026, Claude (the model that made the reading): grade A; not independent.
+- 25 Dec 2026, Brice Dudout, second maintainer, assisted by Claude (PR #3817; a model review, no Arabist): counts recomputed (101 signs, 30 shapes); no approval and no grade.
+- No person who reads Arabic has checked the reading.
+
 ## Remaining gaps
 
 - the last letter of the first word on f. 76v (القرظ, القرص or القرض) - blocker: too-short; one place, and the other copies disagree

@@ -158,7 +158,7 @@
   {
    "date": "2026-12-24",
    "kind": "control",
-   "what": "38 words that stand in letters in the 1371 copy: 31 match the digits exactly; 10,000 random hand-outs of the letters give 0.11 on average, 6 at most.",
+   "what": "Our reading of 38 words that stand in letters in the 1371 copy: 31 match the digits exactly; 10,000 random hand-outs of the letters give 0.11 on average, 6 at most. Replaced on 25 Dec 2026 by a check on the copy's own letters.",
    "result": "worked",
    "technique": [
     "statistical test"
@@ -169,6 +169,15 @@
    "kind": "literature search",
    "what": "Web in English and Arabic, search extracts of the 2009 edition: no reading of the coded phrases found. Lutful-Huq's thesis (1955) and Cox's study not seen.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "After B. Dudout's review: the 1371 copy (images 0316 and 0319) copied in full, once by the model that made the reading and once blind by a separate AI agent, in agreement on every word compared. Its own letters, put into digits, match 33 of the 42 words that stand in letters there; two verbs corrected (same digits).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
   }
  ],
  "outcome": {
@@ -183,7 +192,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "words.tsv, counted by build.py: 50 of 50 words, 8 of them corrected and marked",
-  "key_evidence": "38 of the 50 words stand in letters in the copy of 1371 (BL Add MS 18866); 31 match digit for digit, against at most 6 in 10,000 random keys.",
+  "key_evidence": "42 of the 50 words stand in letters in the copy of 1371 (BL Add MS 18866; copy_1371.md); its letters match digit for digit in 33, against at most 6 in 10,000 random keys.",
   "verification": [
    "independent clear copy"
   ],
@@ -218,7 +227,8 @@
      "by": "Claude (claude-opus-5-6)",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Read as sentences and against the 1371 copy; five of the 31 words corrected. No person who reads Arabic."
+     "independent": false,
+     "note": "Read as sentences and against the 1371 copy; five of the 31 words corrected. B. Dudout (second maintainer, with Claude) recounted the figures on 25 Dec 2026 and gave no approval or grade. No person who reads Arabic."
     },
     "summary": "How to learn to pick things up from the ground at the gallop: a swing on four ropes, somebody to push, and what you threw down to reach for. The author says he put it in cipher to keep it from the ignorant soldiers of his time."
    },
@@ -238,7 +248,8 @@
      "by": "Claude (claude-opus-5-6)",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Read as sentences with the clear words around them; three of the 19 words corrected. No person who reads Arabic."
+     "independent": false,
+     "note": "Read as sentences with the clear words around them; three of the 19 words corrected. B. Dudout (second maintainer, with Claude) recounted the figures on 25 Dec 2026 and gave no approval or grade. No person who reads Arabic."
     },
     "summary": "The same skill on the horse: a loop on the back of the saddle for the heel, and a weight on the left side against falling off to the right."
    }

@@ -10,4 +10,4 @@ Made by a model (Claude); no reader of Arabic has checked it. Cipher words are i
 وان كان يخاف من ان يثقل جنبه الايمن ويقلب **فليعلق شيا من يساره ثقيلا حتى** يعتدل به ويامن السقوط. وان الباب الذي تقدم في عمل **الارجوحه** فهو احسن واكثر فانه واصل في هذا العمل.
 <!-- /text -->
 
-The page has "his left leg" twice; the copy of 1371 (BL Add MS 18866) has "his right leg" the second time, which the sense needs.
+The page has "his left leg" twice; the copy of 1371 (BL Add MS 18866) has "his right leg" the second time, and "in his stirrup" for "from his stirrup", which the sense needs. The translation keeps the page's "left" and says so.

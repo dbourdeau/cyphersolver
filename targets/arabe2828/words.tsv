@@ -1,53 +1,54 @@
 # One row per cipher word, in page order. digits: as written (a closing 9 is left out and noted in "end"); read: the letters, [ ] = supplied or corrected here; { } = digits written once too often.
-# "other": the word in the 1371 copy (BL Add MS 18866): clear = written in letters there, digits = left in digits, blank = left out, differs = other wording.
-ref	digits	end	read	other	english	note
-f82v.1	1 2 3 6 8 5	9	ارجوحه	blank	a swing	margin digits 1 2 3 6 1 8 5 there
-f82v.1	2 1 2 2 7	9	باربع	clear	with four	
-f82v.1	8 2 1 3	9	حبال	clear	ropes	
-f82v.1	6 1 7 3 1		ويعلق	clear	and let him hang	
-f82v.2	? 1 5 1	9	[ف]يها	clear	in it	first digit blotted; 8 expected
-f82v.2	6 6 3	9	سخل	clear	a kid	623 would be "saddle" (سرج)
-f82v.2	1 6	9	او	clear	or	
-f82v.2	4 1	9	ما	clear	what	
-f82v.2	1 1 6 4	9	يقوم	clear	stands	
-f82v.2	4 1 1 4 5	9	مقامه	clear	in its place	
-f82v.2	6 1 7 4 3	9	واعمل	differs	and make	there: ويعمل
-f82v.2	8 1 5	9	فيه	clear	in it	
-f82v.3	1 2 2 7	9	اربع	clear	four	
-f82v.3	8 3 1	9	حلق	clear	rings	
-f82v.3	6 1 2 2 2	9	واركب	differs	and mount	there: ويركب
-f82v.3	8 1 9 1	9	فيـ[ه]ـا	clear	on it	9 written for 5
-f82v.3	6 1 1 4 2	9	ويامر	clear	and let him tell	
-f82v.3	3 9 1	9	شـ[خ]ـصا	clear	somebody	6 left out
-f82v.3	1 5	9	ان	clear	to	
-f82v.3	1 4 8 7 5	9	يدفعه	clear	push him	a cancelled 7 stands after the 4
-f82v.4	8 1 7 1	9	فاذا	clear	and when	
-f82v.4	1 5 4 8 7	9	اندفع	clear	he swings out	
-f82v.4	4 1 3	9	مال	clear	he leans	
-f82v.4	1 3 1	9	الى	clear	towards	
-f82v.4	3 5 5	9	جهه	clear	the side of	
-f82v.4	3 1 2 9	9	[ا]لار[ض]	clear	the ground	first 1 left out; 9 written for 8
-f82v.4	6 1 6 7	9	واخذ	differs	and takes	there: واتسع
-f82v.5	4 5 1	9	م[ن]ها	clear	from it	one 5 left out
-f82v.5	4 1	9	ما	clear	what	
-f82v.5	9 2 8 5	9	طرحه	clear	he threw	
-f82v.5	7 3 1 5 1		عليها	clear	on it	
-f80v.1	3 6 2 3 5		لسرجه	clear	to his saddle	
-f80v.2	4 1 2 7	9	مغرز	digits	a loop	4 1 2 7 9 there
-f80v.2	8 1 5 1		فيها	clear	in it	
-f80v.2	7 3 1	9	على	clear	on	
-f80v.2	4 6		م[و]خ[ر]	clear	the back	6 2 written once for this word and the next
-f80v.2	6 2 3 5		سرجه	clear	of his saddle	
-f80v.3	1 4 7		يدع	clear	he leaves	
-f80v.3	1 3 1 2 7		الغرز	differs	the loop	there: الاكد
-f80v.4	8 1		في	clear	at	
-f80v.4	1 9		اص[ل]	clear	the base	3 left out
-f80v.4	4 6 6 2		موخر	clear	of the back	
-f80v.4	6 2 3 5		سرجه	clear	of his saddle	
-f80v.5	8 3 1 7 3 1		فليعلق	clear	let him hang	
-f80v.5	3 1 1		شيا	digits	something	
-f80v.5	4 5		من	digits	from	
-f80v.5	1 6 1 2 5		يساره	digits	his left side	
-f80v.5	5 1 1 3 1		ثقيلا	digits	heavy	
-f80v.5	8 4 1		حتى	digits	until	
-f80v.6	1 3 1 2 3 {1 2 3} 6 8 5		الارجوحه	digits	the swing	1 2 3 written twice; so there too
+# "other": the word in the 1371 copy (BL Add MS 18866): clear = written in letters there, digits = left in digits, blank = left out, differs = another word, in letters.
+# "c1371": what that copy has, as read from its images (swing: image 0316; the rest: image 0319), letters without vowels or hamza, or its digits. Copied 25 Dec 2026 for the check in build.py; see copy_1371.md.
+ref	digits	end	read	other	english	note	c1371
+f82v.1	1 2 3 6 8 5	9	ارجوحه	blank	a swing	margin digits 1 2 3 6 1 8 5 there	1 2 3 6 1 8 5
+f82v.1	2 1 2 2 7	9	باربع	clear	with four		باربع
+f82v.1	8 2 1 3	9	حبال	clear	ropes		حبال
+f82v.1	6 1 7 3 1		ويعلق	clear	and let him hang		ويعلق
+f82v.2	? 1 5 1	9	[ف]يها	clear	in it	first digit blotted; 8 expected	فيها
+f82v.2	6 6 3	9	سخل	clear	a kid	623 would be "saddle" (سرج)	سخل
+f82v.2	1 6	9	او	clear	or		او
+f82v.2	4 1	9	ما	clear	what		ما
+f82v.2	1 1 6 4	9	يقوم	clear	stands		يقوم
+f82v.2	4 1 1 4 5	9	مقامه	clear	in its place		مقامه
+f82v.2	6 1 7 4 3	9	ويعمل	clear	and let him make	1 is ا or ي; the first reading had واعمل	ويعمل
+f82v.2	8 1 5	9	فيه	clear	in it		فيه
+f82v.3	1 2 2 7	9	اربع	clear	four		اربع
+f82v.3	8 3 1	9	حلق	clear	rings		حلق
+f82v.3	6 1 2 2 2	9	ويركب	clear	and mount	1 is ا or ي; the first reading had واركب	ويركب
+f82v.3	8 1 9 1	9	فيـ[ه]ـا	clear	on it	9 written for 5	فيها
+f82v.3	6 1 1 4 2	9	ويامر	clear	and let him tell		ويامر
+f82v.3	3 9 1	9	شـ[خ]ـصا	clear	somebody	6 left out	شخصا
+f82v.3	1 5	9	ان	clear	to		ان
+f82v.3	1 4 8 7 5	9	يدفعه	clear	push him	a cancelled 7 stands after the 4	يدفعه
+f82v.4	8 1 7 1	9	فاذا	clear	and when		فاذا
+f82v.4	1 5 4 8 7	9	اندفع	clear	he swings out		اندفع
+f82v.4	4 1 3	9	مال	clear	he leans		مال
+f82v.4	1 3 1	9	الى	clear	towards		الي
+f82v.4	3 5 5	9	جهه	clear	the side of		جهة
+f82v.4	3 1 2 9	9	[ا]لار[ض]	clear	the ground	first 1 left out; 9 written for 8	الارض
+f82v.4	6 1 6 7	9	واخذ	differs	and takes	there: واتسع	واتسع
+f82v.5	4 5 1	9	م[ن]ها	clear	from it	one 5 left out	منها
+f82v.5	4 1	9	ما	clear	what		ما
+f82v.5	9 2 8 5	9	طرحه	clear	he threw		طرحه
+f82v.5	7 3 1 5 1		عليها	clear	on it		عليها
+f80v.1	3 6 2 3 5		لسرجه	clear	to his saddle		لسرجه
+f80v.2	4 1 2 7	9	مغرز	digits	a loop	4 1 2 7 9 there	4 1 2 7 9
+f80v.2	8 1 5 1		فيها	clear	in it		فيها
+f80v.2	7 3 1	9	على	clear	on		علي
+f80v.2	4 6		م[و]خ[ر]	clear	the back	6 2 written once for this word and the next	موخر
+f80v.2	6 2 3 5		سرجه	clear	of his saddle		سرجه
+f80v.3	1 4 7		يدع	clear	he leaves		يدع
+f80v.3	1 3 1 2 7		الغرز	differs	the loop	there: الاكد	الاكد
+f80v.4	8 1		في	clear	at		في
+f80v.4	1 9		اص[ل]	clear	the base	3 left out	اصل
+f80v.4	4 6 6 2		موخر	clear	of the back		موخر
+f80v.4	6 2 3 5		سرجه	clear	of his saddle		سرجه
+f80v.5	8 3 1 7 3 1		فليعلق	clear	let him hang		فليعلق
+f80v.5	3 1 1		شيا	digits	something		3 1 1
+f80v.5	4 5		من	digits	from	the 5 is missing there	4
+f80v.5	1 6 1 2 5		يساره	digits	his left side		1 6 1 2 5
+f80v.5	5 1 1 3 1		ثقيلا	digits	heavy	one 1 is missing there	5 1 3 1
+f80v.5	8 4 1		حتى	digits	until		8 4 1
+f80v.6	1 3 1 2 3 {1 2 3} 6 8 5		الارجوحه	digits	the swing	1 2 3 written twice; so there too	1 3 1 2 3 1 2 3 6 8 5
