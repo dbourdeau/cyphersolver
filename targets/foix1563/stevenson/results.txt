@@ -1,0 +1,21 @@
+PROTOCOL.md sha256 c488201a2a90ee36e512fc20aca77ee78e1a58f1c6687d253312edaba257bdcd (fixed 24 Dec 2026 22:42 UTC, before the runs)
+blind_stems.json sha256 407f2ff0a2c350a5307e70410d17f18994d2714fba82acb5df99fa3a2a260410
+entry map: E1=36 E2=30 E3=44 E4=45 E5=70 E6=47
+
+printed letter: OCR lines 19339-19550, 3797 letters
+positive control (15 % noise): 1.00
+passage A: 566 letters, printed letter 0.00; controls mean 0.00 max 0.02; printed: False
+passage B: 225 letters, printed letter 0.00; controls mean 0.01 max 0.05; printed: False
+passage C: 113 letters, printed letter 0.11; controls mean 0.02 max 0.11; printed: False
+passage D: 260 letters, printed letter 0.08; controls mean 0.02 max 0.08; printed: False
+
+entry 36: 40 stems; A 1, B 0, C 1, D 0
+entry 30: 40 stems; A 0, B 0, C 0, D 0
+entry 44: 40 stems; A 0, B 0, C 0, D 1
+entry 45: 40 stems; A 0, B 0, C 0, D 0
+entry 70: 40 stems; A 1, B 0, C 0, D 0
+entry 47: 40 stems; A 1, B 0, C 0, D 0
+passage A: no.47 1, best control 1, rendered: False  ['necessai']
+passage B: no.47 0, best control 0, rendered: False  []
+passage C: no.47 0, best control 1, rendered: False  []
+passage D: no.47 0, best control 1, rendered: False  []

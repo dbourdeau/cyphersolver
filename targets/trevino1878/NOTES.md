@@ -1,21 +1,29 @@
-# trevino1878: Generals Treviño and Naranjo, Monterrey, to the Minister of War, April to June 1878: four part-cipher telegrams in one key
+# trevino1878: Generals Treviño and Naranjo, Monterrey, to the Minister of War, April to June 1878: part-cipher telegrams in one key (nine counted, one of them of January 1879)
 
-Status: read in part. 111 of 134 cipher words are sure (83 %). The key passed a held-out test. No person has checked the images or the readings.
+Status: read in part. 242 of 293 cipher words are sure (82.6 %) over nine telegrams; the four first telegrams 112 of 134 (83.6 %), the five added on 24 Dec 2026 130 of 159 (81.8 %). The key passed a held-out test and, unchanged, a second check on fresh material (24 Dec). Every hole is a slip on the form, an unvalued number or a stain. No person has checked the images or the readings.
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, on Memórica México. The scans are linked,
-not copied. The Memórica records of files 9919 and 9922 give the licence « Uso educativo no comercial »; the licence of file 9920 was not noted.
+not copied. The Memórica records of files 9919 and 9922 give the licence « Uso educativo no comercial »; the licences of files 9920 and 11652 were not noted.
 
 | Text | Sender | Scan | Numbers | Cipher words | Sure | Not sure |
 |---|---|---|---|---|---|---|
 | [10 June 1878](texts/reading_9920-50.md) ([English](texts/translation_9920-50.md)) | Treviño | [exp. 9920, p. 50](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=50) | 198 | 38 | 36 | 2 |
-| [16 May 1878](texts/reading_9922-16.md) ([English](texts/translation_9922-16.md)) | Treviño | [exp. 9922, p. 21](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=21) | 227 | 45 | 40 | 5 |
+| [16 May 1878](texts/reading_9922-16.md) ([English](texts/translation_9922-16.md)) | Treviño | [exp. 9922, p. 21](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=21) | 227 | 45 | 41 | 4 |
 | [5 April 1878](texts/reading_9919-04.md) ([English](texts/translation_9919-04.md)) | Naranjo | [exp. 9919, p. 6](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=6) | 91 | 18 | 13 | 5 |
 | [7 May 1878](texts/reading_9919-18.md) ([English](texts/translation_9919-18.md)) | Naranjo | [exp. 9919, p. 24](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=24) | 151 | 33 | 22 | 11 |
+| [30 April 1878](texts/reading_9919-06.md) ([English](texts/translation_9919-06.md)) | Naranjo | [exp. 9919, p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=9) | 108 | 19 | 13 | 6 |
+| [4 May 1878](texts/reading_9919-15.md) ([English](texts/translation_9919-15.md)) | Naranjo | [exp. 9919, p. 21-22](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=21) | 502 | 94 | 84 | 10 |
+| [9 May 1878](texts/reading_9919-25.md) ([English](texts/translation_9919-25.md)) | Naranjo | [exp. 9919, p. 32](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=32) | 169 | 32 | 21 | 11 |
+| [24 May 1878](texts/reading_9922-37.md) ([English](texts/translation_9922-37.md)) | Treviño | [exp. 9922, p. 37](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=37) | 26 | 6 | 5 | 1 |
+| [21 January 1879](texts/reading_11652-07.md) ([English](texts/translation_11652-07.md)) | Naranjo | [exp. 11652, p. 7](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=7) | 43 | 8 | 7 | 1 |
+| **Nine telegrams** | | | **1,515** | **293** | **242** | **51** |
 
-A word is *sure* when the key gives it with no wrong, missing or extra number. All others are in `[?...]` in the readings.
+A word is *sure* when the key gives it with no wrong, missing, extra or unvalued number. All others are in `[?...]` in the readings, also where a
+clear text of the time gives the word (9919 f. 6 and f. 15-16). Each telegram is counted on its own: 9920-50 (38 words, 2 holes), 9922-37 (6, 1) and
+11652-07 (8, 1) meet the short-text floor of the README; the others do not reach 95 %.
 
 The first telegram (catalogue 11481) was published here on 22 December 2026 as decoded, not read, because nothing was left to test the key on.
-The other three, and the test, were added on 23 December.
+The other three, and the test, were added on 23 December. The five of the escalation pass of 24 December (below) are counted apart in the table.
 
 ## What they say
 
@@ -25,6 +33,14 @@ The other three, and the test, were added on 23 December.
 - **16 May, Treviño.** He had already given the order the Ministry sends. Colonel Mier at Linares with a column, with General Cuéllar, and Colonel
   Rodríguez with cavalry, are to act against the rebels.
 - **10 June, Treviño.** No money; the officers ask for it every day.
+- **30 April, Naranjo** (added 24 Dec). Colonel Mier reports from Linares that Amador has occupied Villa de Méndez with a hundred horse; a force is sent after the rebels.
+- **4 May, Naranjo** (added 24 Dec). The Piedras Negras corps and its commander are trusted but unpaid; Colonel Nuncio is warned; Monroy and others head
+  inland and Amador against Linares with three hundred men; the funds from San Luis keep the troops idle.
+- **9 May, Naranjo** (added 24 Dec). He waits for the convoy to send forces after the rebels who crossed the Bravo, occupy the Sierra and bring Pedro
+  Martínez to heel, "or make this phantom jump out once and for all".
+- **24 May, Treviño** (added 24 Dec). Acknowledges the Ministry's telegram about Escobedo and those with him.
+- **21 January 1879, Naranjo** (added 24 Dec; found by the trevino1879 pass). Only thirty-two unserviceable horses at Monterrey; the hundred horses will
+  be sent when the forces arrive. The same key was still in use eight months later.
 
 ## Key
 
@@ -45,6 +61,15 @@ Telegrams with a period clear text were kept apart; their cipher was transcribed
 The bar, fixed before, was 0.85 and 0.25 above the best control. A second agent then transcribed the period clear texts from the images alone. The two copies differ in 2 of 432
 cipher words; with these corrected no key value changes and Naranjo's score is 0.933. Details and files: [verification/heldout](verification/heldout/README.md).
 
+## Check on fresh material, 24 December 2026
+
+The key was not changed. The five added telegrams were transcribed and committed before they were decoded (ff7dcaabe29, 8d13da299ac). Two have a
+clear text of the time in the file, read only after the decode: the Ministry's copy of f. 6 on f. 7 and Naranjo's signed draft of f. 15-16 on f. 17.
+Scored as in the held-out test, the decode gives 0.927 (108 numbers, best of 200 shuffled keys 0.369) and 0.944 (502 numbers, best 0.362). The order
+rests on our own commits: no manifest was published before (this session could not push), so this is a check, not a preregistered test. Files:
+[verification/check_2026-12-24](verification/check_2026-12-24/README.md). The notes of the time at the foot of 11652 p. 7 ("32 caballos inservibles",
+"los cien caballos") agree with the decode.
+
 ## Checks from the files
 
 - 16 May: the Ministry's order of the same day (9922, p. 23) sends columns by Linares and Galeana against Amador. Its answer on the back of the
@@ -63,10 +88,22 @@ cipher words; with these corrected no key value changes and Naranjo's score is 0
 - `26` in the second *conducta* (9920-50) - read: 26, where the sense wants 36; checked: image, decode, transcription; gives *conducla*
 - `50` in *pronto* (9920-50) - read: 50, the 0 a filled blot; checked: image, decode, transcription; gives *prpnto*; the blind second transcription gives 5 (*o*) as the alternative
 - `1` in *fondos* (9920-50) - read: 1; checked: image, decode, transcription; the second transcription notes a paper hole before it that may hide a figure
+- `48` or `18`, line 2, first number (9922-37) - read: 48; checked: image (250 dpi), decode; gives the *q* of *que*
+- `2 29` or `229`, line 1 (11652-07) - read: 2 29; checked: image, decode; gives *i n* of *treinta*
+- `89` or `87`, line 6 (9919-06) - read: 89; checked: image (400 dpi), decode; gives the *z* of *fuehza*, a hole either way
+- `17` or `19` after *muy* (9919-06) - read: 17; checked: image, decode; gives the *c* of *competente*
+- `42` written over, perhaps over `12` (9919-06) - read: 42; checked: image, decode; gives *v* where *que* wants *e*: hole
+- `41` or `4 1`, f. 15 line 13 (9919-15) - read: 41, noted before the decode; checked: image, decode; `4 1` would give *io* of *atención*, chosen only after the decode, so a hole
+- `21` or `27`, f. 16 line 11 (9919-15) - read: 21; checked: image, decode; in *puntualidad*, a hole either way
+- stain over two or three numbers, line 1 (9919-25) - read: [?5] [?]; checked: image (300 dpi), decode; one word lost (the key gives d e ? ? i a c a r)
+- `10` or `90` before 46, line 1 (9919-25) - read: 10; checked: image, decode; gives the *e* of *fuerzas*
+- `19` or `11`, lines 4, 11 and 12 (9919-25) - read: 19; checked: image, decode; gives *e* in *el*, *gobierno*, *ve[z]* and *salte*
 
 ## Remaining gaps
 
-- 23 words, 22 with a slip and one (que, 16 May) resting on a value learned later - blocker: no-key-material; the numbers on the forms do not give the word and the senders' drafts are not in the files
+- 22 words in the four first telegrams, each with a slip on the form or an unvalued number (96, 84, 39, 54) - blocker: no-key-material; tried: every hole retried in context on 24 Dec; the files 9919, 9920, 9922 and 11652 viewed page by page for a clear copy (none for 9919 f. 4, f. 18-19, 9920 p. 50, 9922 p. 21); Archivo del General Porfirio Díaz vol. XXIX (review of #3327). The key is rebuilt, so the one-digit rule does not apply
+- 29 words in the five added telegrams (9919-06: 6, 9919-15: 10, 9919-25: 11, 9922-37: 1, 11652-07: 1) - blocker: no-key-material; slips on the forms (e.g. *2 7* for 27 in Méndez, *33* for 29 in *persecución*, *32* for 36 in *retraso*) and the unvalued numbers 14, 39, 52, 87. The clear texts of f. 7 and f. 17 give 16 of these words but not their numbers, so they stay holes by the read bar; values they suggest (39 b, 14 o, 87 z) were not added to the key, which would then no longer be the tested one
+- 9919-25 line 1: a stain covers two or three numbers of one word - blocker: illegible; tried: the Memórica scan at 300 dpi; the original would be needed
 
 ## Escalation
 
@@ -76,6 +113,8 @@ cipher words; with these corrected no key value changes and Naranjo's score is 0
 - [x] print: Archivo del General Porfirio Díaz, vol. XXIX, May and 1-13 June 1878, searched by word in the UNAM text (review of #3327): none of these telegrams; p. 74 prints the order "A Treviño en clave", 15 May 1878, that the telegram of 16 May answers. HCPortal's register: no record
 - [x] key-rebuild: extended from the period clear texts of files 9922 and 9919
 - [x] retry: the added telegrams were decoded with the extended key; the holes left are slips on the forms
+- [x] escalation pass by this project, 24 Dec 2026: strict recount (9922-16 *que* rests on 32 = q, a value of the tested key 2, and is now counted: 111 to 112 of 134); files 9919 (33 pp.) and 11652 (165 pp.) viewed in full as contact sheets; five more telegrams in this key transcribed, decoded with the frozen key and counted apart (9919 f. 6, f. 15-16, f. 25; 9922 p. 37; 11652 p. 7, the last named by the trevino1879 pass); two of them checked against period clear texts (0.927, 0.944). The cipher telegrams of 11652 from other senders (Altamirano, Guzmán, Díez Gutiérrez, Cravioto) were not tried with this key. Not done: Cryptiana live, other volumes of the Archivo del General Porfirio Díaz, a second transcription of the five added telegrams
+
 
 ## Prior work
 
@@ -93,10 +132,13 @@ Treviño's telegram of 11 June 1879 (catalogue 11502), read by 0xmontalvo in #32
 
 - `docs/_check_reading.py` rates the four readings below its 0.70 line (0.25 for 9922-16, 0.50 to 0.60 for the others): the unsure words are spread over most sentences.
 - The freezes were not posted on #1023.
-- `32` = q was learned from a Naranjo telegram after 9922-16 had been decoded. The word *que* it gives there is not counted as sure.
+- `32` = q was learned from a Naranjo telegram after 9922-16 had been decoded. Until 24 Dec the word *que* it gives there was not counted as sure; since key 2, which has 32 = q, passed the held-out test (32 occurs 5 times in the held-out f. 13), the recount of 24 Dec counts it.
+- The five telegrams added on 24 Dec have one transcription each, by a Claude agent; no blind second copy was made. The check of 24 Dec was not preregistered.
 - The first transcriber had the key when he transcribed. The second reader had only the images: 469 numbers of 469 agree. Both are the same model.
 - The comparison with other Mexican keys is in `verification/key_comparison.txt` (made for the first table).
 
 ## Credit
+
+Escalation pass of 24 Dec 2026 by this project (a Claude agent): the five added telegrams, their transcriptions and readings, the check on fresh material and the recount.
 
 Daniel Bourdeau's vetting pass: catalogue entry 11481. 0xmontalvo: independent reading of 9920-50. dudout (Brice Dudout, with Claude agents): transcriptions, key, test, readings.

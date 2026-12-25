@@ -30,7 +30,21 @@ def subtract(group, phase):
     return [digits[i:i+2] for i in (0, 2, 4)]
 
 
+def terminal(group, phase):
+    # The Bureau stops at the last meaningful pair, before borrowing from filler.
+    size = 2 if group.endswith('2222') else 4
+    assert group[size:] == '2' * (6 - size)
+    add = key['additives'][phase][:size]
+    rem = str(int(group[:size]) - int(add)).zfill(size)
+    assert len(rem) == size and int(rem) + int(add) == int(group[:size])
+    return [rem[i:i+2] for i in range(0, size, 2)]
+
+
 def check_key():
+    # I.301.8.664/1 pp. 5, 34 and 41, respectively. Test both phases.
+    assert terminal('326722', 1) == ['31', '15']
+    assert terminal('288722', 0) == ['25', '45']
+    assert terminal('022222', 1) == ['01']
     # Visible remainders in the pencil arithmetic on p. 56, last line.
     assert adds == [236481 - 202230, 156773 - 141530]
     assert subtract('355663', 1) == ['34', '04', '20']
@@ -72,10 +86,18 @@ def witnesses():
     assert (len(addr), len(body)) == (25, 107)
     assert all(re.fullmatch(r'[0-9?]{6}', group) for group in addr + body)
     assert addr[11:13] == ['226653', '056671'] and body[-2:] == ['329763', '284322']
+    # At B91 both manuscripts give a complete group. Loss of a 6 also
+    # accounts for the partial station 6 forms at B91, B92 and B94.
+    assert d[90] == body[90] == '136363' and b[90] == '336363'
+    for j in (90, 91, 93):
+        assert d[j] == body[j]
+        drops = [c for i, c in enumerate(d[j]) if d[j][:i]+d[j][i+1:] == six[j]]
+        assert drops == ['6']
+    assert all(b[90][:i]+b[90][i+1:] != six[90] for i in range(6))
     # Choose complete attested fields only. Explicit exceptions to station 5.
     for part, primary, ms, fragment, check, take_ms in (
         ('A', a[:11]+a[17:], c, f+['-']*24, addr, {5, 13, 16, 23}),
-        ('B', b, d, six, body, {3, 22, 38, 41, 46, 52, 60, 61, 91, 98, 105, 106})):
+        ('B', b, d, six, body, {3, 22, 38, 41, 46, 52, 60, 61, 91, 98, 105, 106, 107})):
         for i, (s5, s11, s6, s14) in enumerate(zip(primary, ms, fragment, check, strict=True), 1):
             yield part+str(i), (i-1) % 2, s5, s11, s6, s14, 11 if i in take_ms else 5
             if part == 'A' and i == 11:
@@ -105,19 +127,25 @@ def collate(write=False):
                 doubtful.append(label)
             elif s14 != group:
                 variants.append(label)
-            codes = subtract(group, phase)
+            if label in ('A25', 'B107'):
+                assert group == ('232222' if label == 'A25' else '284322')
+                codes = terminal(group, phase)
+            else:
+                assert not group.endswith('22')
+                codes = subtract(group, phase)
             raw = decode(codes)
-            assert '??' not in codes and f"{int(''.join(codes)) + adds[phase]:06d}" == group
+            if len(codes) == 3:
+                assert '??' not in codes and f"{int(''.join(codes)) + adds[phase]:06d}" == group
             if '·' not in raw:
                 assert [inverse[ch] for ch in raw] == codes
             pairs['address' if label.startswith('A') else 'message'].extend(codes)
-            row.extend([str(take), group, key['additives'][phase], ' '.join(codes), raw])
+            row.extend([str(take), group, key['additives'][phase][:2*len(codes)], ' '.join(codes), raw])
             val.extend(c + '\t' + table.get(c, '?') for c in codes)
         else:
             row.extend(['-'] * 5)
         lines.append('\t'.join(row))
-    assert [len(x) for x in pairs.values()] == [75, 321]
-    assert variants == ['B33', 'B51', 'B59', 'B71', 'B75', 'B77', 'B95', 'B107']
+    assert [len(x) for x in pairs.values()] == [73, 320]
+    assert variants == ['B33', 'B51', 'B59', 'B71', 'B75', 'B77', 'B95']
     assert doubtful == ['A5', 'A17', 'B3', 'B57', 'B100']
     if __name__ == '__main__':
         print('Station 14 vs edition:', 132 - len(variants) - len(doubtful), 'identical,',
@@ -135,16 +163,14 @@ def edition(pairs):
     rows = [s[2:].lower() for s in read('reading.md').splitlines() if s.startswith('> ')]
     assert len(rows) == 3
     result = dict(address=rows[0], message=' '.join(rows[1:]))
-    result['address'] = result['address'].replace('[…]', '###')
-    result['message'] = result['message'].replace('[…]', '#')
     for part, text in result.items():
         raw = decode(pairs[part])
         letters = re.findall(r'\[[а-я]\]|[а-я#]', text)
         assert len(letters) == len(raw)
         changes = [(i+1, a, b) for i, (a, b) in enumerate(zip(raw, letters)) if a != b]
-        expected = ([(32, 'ц', '[р]'), (73, '·', '#'), (74, '·', '#'), (75, '·', '#')]
+        expected = ([(32, 'ц', '[р]')]
                     if part == 'address' else
-                    [(22, 'в', '[т]'), (147, 'м', '[к]'), (271, 'а', '[а]'), (321, '·', '#')])
+                    [(22, 'в', '[т]'), (147, 'м', '[к]')])
         assert changes == expected, changes
     words = ' '.join(result.values()).split()
     holes = sum('[' in w or '#' in w for w in words)
@@ -169,7 +195,12 @@ def mechanical():
 
 def reading():
     result, _, _ = edition(collate())
-    return {part: s.translate(str.maketrans(ascii_code)) for part, s in result.items()}
+    # Each assigned Cyrillic letter occupies two comparison characters.
+    def render(word):
+        if '[' in word:
+            return '#' * (2 * len(re.findall('[а-я]', word)))
+        return word.translate(str.maketrans(ascii_code))
+    return {part: ' '.join(map(render, s.split())) for part, s in result.items()}
 
 
 if __name__ == '__main__':

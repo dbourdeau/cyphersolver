@@ -16,9 +16,9 @@ Autorízasele para ordenar [..] por **ferrocarri**l a es**a** [p]la**za** el **p
 
 ## jl02b — México, 2 July 1908, no. 65; signed G. Cosío
 
-Sírvase V. **inquir**ir el **orig**en **de** la **noticia** del **as**al**to a** C. Juárez **por** mil **hombr**es **que** esta **Secretaría cree in**ver**osí**mil **e** informa **[p]por** es**ta vía**.
+Sírvase V. **inquir**ir el **orig**en **de** la **noticia** del **as**al**to a** C. Juárez **por** mil **hombr**es **que** esta **Secretaría cree in**ver**osí**mil **e** informa**r por** es**ta vía**.
 
-## jl03 — México, 3 July 1908, no. 11; signed José Mier
+## jl03 — México, 5 July 1908, no. 11; signed José Mier
 
 Hoy **embarcan** si en **ferroc[a]rril veinticuatro bultos** con **dieci[o]cho** mil **cartuchos** para **terce[r] Regimiento** en esa **y once bultos** con **ocho** mil **cartuchos** para **pri**me**r cuadro Regimiento** en **Durango**. Refiérome mensaje cifrado relativo.
 
@@ -32,7 +32,7 @@ Sírvase Ud. ordenar **vay[a a] Casas** Grande**s** es**colta compet**en**te** p
 
 ## jl09 — México, 9 July 1908, no. 10; signed José M. Mier
 
-Sírvase Ud. **decir por** esta **vía** con**cepto** que **tiene** forma**do** Hante**cedent**es del Fosan**tana Pérez** que es**tá en el pueb[lo]** de **Yepom** es **distrito** de **Guerrero** de ese **estado**.
+Sírvase Ud. **decir por** esta **vía** con**cepto** que **tiene** forma**do y** ante**cedent**es del Fosan**tana Pérez** que es**tá en el pueb[lo]** de **Yepom** es **distrito** de **Guerrero** de ese **estado**.
 
 ## jl10 — México, 10 July 1908, no. 22; signed G. Cosío
 

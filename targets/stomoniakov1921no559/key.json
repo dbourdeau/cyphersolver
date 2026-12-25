@@ -1,0 +1,84 @@
+{
+  "cipher": "SWET",
+  "order_code": "045",
+  "width": 26,
+  "wire_block_to_grid_col_zero_based": [
+    18,
+    25,
+    3,
+    2,
+    15,
+    12,
+    19,
+    24,
+    8,
+    6,
+    9,
+    14,
+    16,
+    21,
+    23,
+    5,
+    13,
+    20,
+    1,
+    17,
+    22,
+    0,
+    10,
+    11,
+    7,
+    4
+  ],
+  "framing": {
+    "opener_group_index": 0,
+    "counter_group_indices": [
+      11,
+      34,
+      61,
+      87,
+      113,
+      139
+    ],
+    "drop_duplicate_group_indices": [
+      58
+    ],
+    "insert_masked_group_before_raw_indices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      34,
+      34,
+      34
+    ],
+    "early_indicator_body_groups_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "early_indicator_digit_index": 2,
+    "late_indicator_body_groups_zero_based": [
+      155,
+      156
+    ],
+    "terminal_zero_fill": 2
+  }
+}

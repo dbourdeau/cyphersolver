@@ -7,10 +7,10 @@ HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(HERE); 
 import planche_core as pc
 from PIL import Image
 SPECNAME = sys.argv[1] if len(sys.argv) > 1 else 'spec.json'
-ROOT = '/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/'
+ROOT = '$WORK/'
 BASE = ROOT + 'courtin-1657/planche-0312/'
 PRIV = BASE + 'prive/'; BUILD = BASE + 'build'; os.makedirs(BUILD, exist_ok=True); os.makedirs(PRIV, exist_ok=True)
-SERVE = '/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/_planches-serve/courtin-0312/'
+SERVE = '$WORK/_planches-serve/courtin-0312/'
 SPEC = json.load(open(os.path.join(OUT, SPECNAME), encoding='utf-8'))
 IMG = {k: ROOT + v for k, v in SPEC['images'].items()}
 CLAMP = {k: (0, Image.open(p).width) for k, p in IMG.items()}

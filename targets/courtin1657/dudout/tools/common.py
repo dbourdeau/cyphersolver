@@ -1,6 +1,6 @@
 import re, math, collections, os
 HERE=os.path.dirname(os.path.abspath(__file__))
-CORPUS='/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/amerongen-berlin-1736/lm/fr_corpus.txt'
+CORPUS='$WORK/lm/fr_corpus.txt'
 def norm(s):
     s=s.lower()
     for a,b in [('àâä','a'),('éèêë','e'),('îï','i'),('ôö','o'),('ùûü','u'),('ç','c'),('j','i'),('v','u'),('w','u'),('y','i')]:

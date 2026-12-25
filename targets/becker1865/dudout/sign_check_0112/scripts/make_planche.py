@@ -6,10 +6,10 @@ import os, sys, json, shutil, hashlib
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(HERE); sys.path.insert(0, HERE)
 import planche_core as pc
 from PIL import Image
-ROOT = '/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/'
+ROOT = '$WORK/'
 BASE = ROOT + 'darmstadt-becker-1865/planche-0112/'
 PRIV = BASE + 'prive/'; BUILD = BASE + 'build'; os.makedirs(BUILD, exist_ok=True); os.makedirs(PRIV, exist_ok=True)
-SERVE = '/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/_planches-serve/darmstadt-0112/'
+SERVE = '$WORK/_planches-serve/darmstadt-0112/'
 SPEC = json.load(open(os.path.join(OUT, 'spec-v2.json'), encoding='utf-8'))
 IMG = {k: ROOT + v for k, v in SPEC['images'].items()}
 CLAMP = {k: (0, Image.open(p).width) for k, p in IMG.items()}

@@ -1,0 +1,203 @@
+{
+ "schema_version": 1,
+ "target": "sanjuan1917",
+ "title": "U.S. Attorney Martin to Attorney General Gregory, San Juan, 17 April 1917: codes and messages about German ships",
+ "documents": [
+  {
+   "id": "m1085-302-0442",
+   "read": "read in part",
+   "shelfmark": "NARA, RG 65, M1085, roll 302, frame 0442",
+   "date": "17 April 1917",
+   "year": 1917,
+   "country": "United States",
+   "route": "San Juan -> Washington",
+   "places": {
+    "from": "San Juan",
+    "to": "Washington"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 62,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt",
+    "distinct": 52
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0442.jpg",
+    "image_quality": "good",
+    "notes": "Compared with the frame in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Word code of the U.S. Department of Justice, code words and plain words in the same alphabetical order; names spelled with a separate key.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 52,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ],
+   "unread_groups": 3
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "The WWI Cipher Repository, page on this cablegram: 15 of 62 words. Undated; not found by the contributor on 20 December or by the catalogue check of 21 December 2026.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "The contributor directed the work. No person has checked the text.",
+  "tools": [
+   "Python"
+  ],
+  "models": [
+   "Claude Opus 5.5, run by the contributor"
+  ],
+  "first_date": "2026-12-20",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-20",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "By the contributor: the Justice word code found to fit; values from the published list, from drafts of the same file, and names spelled out.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "By the contributor: words proposed inside the limits of the alphabetical order.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Maintainers' review: the proposed values put in order together; three breaks found (pashalic and patronizers, dramatists, diffusively). New proposals: books, orders, others, cables, escape, where, meet. Text compared with frame 0442.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "All values keep the alphabetical order, but the doubtful ones were chosen with this order in view."
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The Department of Justice word code, partly rebuilt by the WWI Cipher Repository from other telegrams.",
+  "key_evidence": "The published list and the meanings typed on drafts of the same file.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.242,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "15 of 62 words sure; doubtful and open words are holes",
+  "gaps": [
+   {
+    "item": "44 places with a doubtful word",
+    "blocker": "workable",
+    "detail": "Glossed telegrams of the same code would settle them."
+   },
+   {
+    "item": "clickers, keys, harpischord",
+    "blocker": "workable",
+    "detail": "No value; the alphabetical order gives limits."
+   }
+  ],
+  "credits": [
+   {
+    "who": "muthana03",
+    "role": "solution",
+    "note": "Issue #2840, with Claude Opus 5.5: code identified, transcription, word table, reading in part.",
+    "date": "2026-12-20",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2840"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Found the cablegram, issue #1519.",
+    "date": "2026-12-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1519"
+   },
+   {
+    "who": "lasry",
+    "role": "key or decipherment used",
+    "note": "The published part of the Justice word code, The WWI Cipher Repository.",
+    "source": "https://www.ww1ciphers.com/code/us-justice-word-code"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "m1085-302-0442",
+    "label": "Martin to Gregory, 17 April 1917",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.242,
+    "cipher_words": 62,
+    "holes": 47,
+    "summary": "Report from San Juan on codes and messages about the ships Karlsruhe, Eitel, Odenwald and Kronprinz Wilhelm; it ends with mail or messenger.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2840 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The sentences are connected English only with the doubtful words, which are most of the text. The sure words and the answer of the same day support the general sense. The 62 code words were compared with the frame and agree."
+    }
+   }
+  ],
+  "notes": "The published code list is linked, not copied."
+ }
+}

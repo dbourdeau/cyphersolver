@@ -4,6 +4,9 @@ Status: already solved, key UNVALIDATED (Brice Dudout, 2 Dec 2026). Every letter
 
 Maintainer review (round 12, 5 Dec 2026): filed as **decoded, not read** (class `not read`, key work recorded, unvalidated). The sense of every letter comes from the contemporary decipherments pasted with it, not from a validated key, and 57.3 % of the cipher words are sure (probable words are holes). The conditions of use of the photographs are still unanswered (see Remaining gaps).
 
+Update, 22 Dec 2026: key v4, rebuilt by full alignment, failed a new test on the spent f. 188 (0.808 < 0.85); key v5
+gives 76.7 % of the words letter for letter. Still unvalidated (section "Keys v4 and v5").
+
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
 Images: **Bibliothèque-musée Inguimbertine, Carpentras.** Working photographs were ordered from the library (order
 SBM/26.[261], received 2 Dec 2026, paid by Brice Dudout). The library's reuse form has not been signed, so **no image,
@@ -75,6 +78,27 @@ The controls are high because long nomenclator codes ("cardinalantonio", "uostra
 (about 90 letters) are shared by key and controls; this effect of the declared metric was not tuned after the fact.
 **No untouched system-A pair is left** in the photographs, so no further independent test is possible here. Brice
 Dudout decided to record the result as an unvalidated reading rather than run anything else.
+
+## Keys v4 and v5 (22 Dec 2026): rebuilt by full alignment, test failed again
+The earlier keys were weak because the alignment was partial. Aligning every digit of ff. 92, 87 and 174 with the
+contemporary decipherments (`dudout/v4/tools/al.py`, `al2.py`; photographs not opened) shows a more regular system:
+- the groups 10-19 are nulls and mostly **fall between words**;
+- 87 = et, 77 = chi, 78 = gli, 83 = dal, 85 = nel, 62 = men;
+- three-digit codes stand for whole words: 775 Re, 777 Re di Francia, 779 Re di Polonia, 785 Regina, 787 Regno,
+  335 Cardinalato, 294 Arcivescovo di Gnesna (not only "arcivescovo"), 730 Sua Santità / Nostro Signore, 499 Imperatore,
+  833 Signor (so 341 / 314 are not codes), 257 quanto, 255 quando, 254 questo/a, 253 quel, 250 qualche, 249 quale/i,
+  247 poiché, 237 mentre, 225 fatto/a, 222 essere, 208 come, 205 bene.
+
+**Test.** Key v4 (no value from f. 188) and its decoder were hashed locally before one run on f. 188, with the metric, the
+controls and the bar of v2. The page was **not untouched**: v2 had been measured on it, and the notes above quote it.
+Agreement **0.808** (v2: 0.693), best of 200 permuted keys 0.491, margin +0.318. Bar 0.85: **FAIL**. The key stays
+unvalidated.
+
+**After the test**, ten codes were read on f. 188 (282 Ambasciatore, 385 Congregatione, 498 heretici, 550 Ministri,
+577 negotiato, 578 negotio, 702 Offitio, 807 Roma, 848 stato, 203 ancora) and added as key v5, never measured. Words that
+the key gives letter for letter: **871/1,135 = 76.7 %** (sheet v3: 57.3 %), in-sample; f. 188 with v4 alone 116/163 =
+71.2 %. Still under 95 %, and filed as before: decoded, not read. The f. 87 cipher is fuller than its abridged
+decipherment, so part of its missing words are differences of wording. Files: `dudout/v4/README.md`.
 
 ## Reading sheet v3 (3 Dec 2026): Fable's proposals integrated, decoder v3 (no new measure)
 At Brice Dudout's request (3 Dec 2026), the proposals of the independent reading by Fable (Anthropic API, run of
@@ -173,7 +197,7 @@ sure readings of the same hand; one boxed digit per question; no value or readin
 - Other doubtful digits are marked `{a|b}` or `(?)` in the frozen transcriptions; the decoder took the first reading.
 
 ## Remaining gaps
-- Key v2 failed its one test and no untouched system-A pair is left - blocker: no-key-material; a new system-A letter
+- Keys v2 and v4 failed their tests and no untouched system-A pair is left - blocker: no-key-material; a new system-A letter
   of this nunciature with its decipherment would allow one new pre-registered test.
 - Nomenclator names and titles (Nostro Signore, Gnesna, Ministri, Congregatione, Santa Sede), rare tokens 41, 01, 51,
   91, 19 - blocker: open-codes; Fable's proposals now in key v3 as probable values.
@@ -191,13 +215,14 @@ sure readings of the same hand; one boxed digit per question; no value or readin
 - Local file paths (`/Users/...`, `/Volumes/...`) remain in frozen, hashed scripts and specs (`tools/segs.py`,
   `tools/cvit.py`, `tools/v2/data.py`, `planche-0212/`); they were left unedited so that the stamped manifests still
   verify. They point to files that are not in the repository.
+  The v4 tools have none: one line was changed after the run (`dudout/v4/README.md`).
 
 ## Escalation
 - [x] siblings: `ceva1632` (same Secretariat, 1632-34) checked; its key does not read system A as it is.
 - [x] clear-pages: the contemporary decipherments on the pieces were used to build the key and as the reference.
 - [ ] known-keys: Barberini-era nunciature keys in the BAV or the Archivio Apostolico not searched.
 - [ ] print: *Acta Nuntiaturae Polonae* vol. XXV not checked.
-- [x] key-rebuild: v1 and v2 both failed their one held-out test (declared).
+- [x] key-rebuild: v1, v2 and v4 failed their tests (declared; v4 on the spent f. 188).
 - [n/a] retry: no untouched pair left in the photographs.
 
 ## Credits

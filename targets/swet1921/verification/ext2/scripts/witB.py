@@ -4,7 +4,7 @@ usage: witB.py ID WIDTH N [workers]   (verrou : une seule exécution)"""
 import sys,os,json,subprocess,random,re
 from concurrent.futures import ThreadPoolExecutor
 sys.dont_write_bytecode=True
-R='/Users/bdudout/Documents/cypher/dechiffrements-europe/swet1921-ext2'
+R='$WORK/swet1921-ext2'
 sys.path.insert(0,R+'/scripts')
 import digB
 from collections import defaultdict

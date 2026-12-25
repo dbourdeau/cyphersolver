@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "suzana1935",
+ "title": "The administrator of Suzana on S. Domingos, telegram copied at Bolama, Portuguese Guinea, 12 February 1935",
+ "documents": [
+  {
+   "id": "10429-111",
+   "read": "read",
+   "shelfmark": "Casa Comum, Instituto Nacional de Estudos e Pesquisa (INEP), Guinea-Bissau, 10429.111",
+   "date": "12 February 1935",
+   "year": 1935,
+   "country": "Guinea-Bissau",
+   "route": "Suzana -> Bolama -> Bissau",
+   "places": {
+    "from": "Suzana",
+    "to": "Bissau"
+   },
+   "language": "Portuguese",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No reading on the page (catalogue)."
+   },
+   "length": {
+    "tokens": 7,
+    "distinct": 7,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://casacomum.org/visualizador?cota=10429.111",
+    "image_quality": "poor",
+    "notes": "Copy from issue #3722; the image was not seen by the maintainers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Printed Diccionario Cryptographico (Lisbon, 1890) with its own page numbers: page, then two figures for the line.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "3-5",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 7,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 7,
+   "kinds": [
+    "common words",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "sibling_key": "The same book with renumbered pages: evora1913, hintze1903, sabugosa1910, palma1916, rocha1916, interior1911, guine1917, fazenda1917."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None recorded in the catalogue.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Vincent Johansson directed the work of issue #3722.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Google Gemini via Antigravity (issue #3722)",
+   "Claude Opus 5.6 (claude-opus-5-6), review and look-up"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "By the contributor: the book of 1890 with its printed page numbers; one group (415) agreed with an entry already in the repository.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: the seven entries looked up in the book; six fit the sentence, the seventh nearly.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "entries looked up in a printed book, no fitted key"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Printed code book of 1890, already known in the repository; its use here was found by Vincent Johansson.",
+  "key_evidence": "Six of seven entries fit the clear words around them; the plural s after three groups falls on two nouns and an adjective.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "mixed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.857,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "6 of 7 code groups; read by the rule for texts under 40 words (one hole)",
+  "gaps": [
+   {
+    "item": "13658",
+    "blocker": "illegible",
+    "detail": "faint page; as copied the entry is Localisado; 13650 is Local, which the sentence needs"
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Issue #3722: book and page rule found, corrected copy of the telegram, made with Google Gemini; MIT licence. The entries were looked up in the review.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3722"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "key or decipherment used",
+    "note": "Identified the printed code book of 1890 (issues #3314, #3315, #3318).",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 4535: record and description.",
+    "date": "2026-12-07"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10429-111",
+    "label": "Administrator of Suzana, 12 February 1935",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.857,
+    "floor_used": true,
+    "cipher_words": 7,
+    "holes": 1,
+    "summary": "No unusual events among the natives at S. Domingos are known to the administrator, who will go there to find out.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3722 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "One coherent sentence. The group 13658 gives \"Localisado\" where \"local\" is needed, and the copy of the faint page was not compared with the image."
+    }
+   }
+  ],
+  "notes": "The image is linked, not copied."
+ }
+}

@@ -257,5 +257,5 @@ Les pages 3 à 13 sont donc d'autres pièces du même dossier ; elles ne sont pa
 
 ## 5. Fichiers produits
 
-- Cette transcription : `/Users/bdudout/Documents/cypher/dechiffrements-europe/clave-damasco-10815/TRANSCRIPTION-PROFIL.md`.
+- Cette transcription : `$WORK/clave-damasco-10815/TRANSCRIPTION-PROFIL.md`.
 - Images de travail (300 dpi, recadrages) : dans le répertoire temporaire de session uniquement (rien écrit dans le dossier du scan).
