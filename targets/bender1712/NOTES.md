@@ -120,6 +120,51 @@ cipher group `2031` after *Pommern* as a 218th unit (while excluding the `nihil`
 - **Combined with Copy 2 (`A0040373_00246` supplying `99 = bä` in *bäst*):** **207 read of 218 units (`95.0%`)**, 11
   holes (`204/218 = 93.6%` without `493`).
 
+## Unified key (`key_unified_1712.tsv`) and two additional letters: 23 Feb (`221`–`222`) & March 1712 (`230`–`231`) (25 Dec 2026, split from PR #2619)
+
+Split out from PR #2619 on top of main (`#3126`), leaving all 18 June 1712 files (`key_bender1712.tsv`,
+`transcription_letter.txt`, `decryption_letter.txt`, `reading.md`, `translation_en.md`, `count_letter.tsv`,
+`verify_replay.py`) untouched. Deterministic replay for the two new letters is provided in `verify_unified.py`.
+
+### 1. Audit of `key_unified_1712.tsv` (496 entries) against Brice Dudout's 21 Dec register-copy comparison and `A0040373` scans
+
+Brice Dudout's blind comparison of `key_unified_1712.tsv` on images `217`–`220` against Riksregistraturet
+`SE/RA/1112.1/B/657` (`A0039152` images `127`–`130`, letter no. 23, 23 Feb 1712) achieved **94.6% character agreement**
+(`1,527/1,615`; controls max `0.441`) and flagged 12 contradicted entries plus `1049 = wil` (issue `#2510`). Every
+flagged entry was audited against strict alphabetical table order (`300`–`1090`), `stade1710`, `stenbock1714`, and
+`A0040373_00235.jpg`:
+
+- **10 values corrected:**
+  - `217`: `andel` -> **`ande`** (suffix order `216 and, 217 ande, 218 änd`; K 255 *recommenderande*, *öfwerhängande*; 217–220 3/3 `-andes`; fixes `221V1` `be-wijs-ande`).
+  - `280`: `vad` -> **`nad`** (suffix order `279 mitt, 280 nad, 281 ner`; K 255 *wördnad*, *sinnad*; 217–220 *wördnad*; Fraktur `n`/`v` misread in corpus D).
+  - `391`: `brug` -> **`berg`** (alphabetical order `383 barm, 391 berg, 392 billig`; 217–220 2/2 `-berg-`).
+  - `455`: `conservan` -> **`conserv`** (`stade1710/key.tsv` `⟨conserv⟩`; 217–220 *conserverade*).
+  - `646`: `ord` -> **`Carl`** (hard `C`/`K` alphabetical order `645 kan, 646 Carl/Karl, 648 Kayser`; 217–220 2/2 `Carl-`).
+  - `892`: `fält` -> **`sätt`** (alphabetical order `891 såsom, 892 sätt, 894 sänd`; K 255 *sätt* 2x; 217–220 2/2 *sätt*; period gloss **`sät`** directly visible on `234V` at left edge of `A0040373_00235.jpg`; fixes `231H1` `efter sätt ja`).
+  - `968`: `fiend` -> **`stund`** (alphabetical order `957 stor, 968 stund, 972 summ`; K 255 *stunden*, *dödstund*; 217–220 *instundande*; long-`ſ` misread as `f`).
+  - `979`: `synnerst` -> **`synnerhet`** (alphabetical order `977 syft, 979 synnerhet, 982 tag`; 217–220 2/2 *synnerhet*).
+  - `1015`: `befal` -> **`twifwel`** (alphabetical order `1014 twif, 1015 twifwel, 1021 under`; 217–220 2/2 *utan twifwel*).
+  - `1049`: `wilkor` -> **`wil`** (`stade1710` issue `#2510`: clear `kor` follows `1049`; K 255 `key_count.tsv` `1049 = wil` on 3 pages).
+- **3 values kept (with evidence):**
+  - `135 = ki`: part of the exact K1710 CV-syllable grid `133..137 = ka, ke, ki, ko, ku` (also K 255 *druckit*, *olyckan*); 18th-c. Swedish regularly spells *Jönkiöping* with `ki` where the register writes *Jönköpings*.
+  - `136 = ko`: part of the exact K1710 CV-syllable grid `133..137 = ka..ku` (also K 255 *Konst*, *Kortat*, and `221V19` `Sjö-ko-sten`); the single 217–220 discrepancy (*Rohrens/Rottens*) is a local transcription/scribal slip rather than a grid change.
+  - `589 = hand`: attested in `stade1710/key.tsv` (`⟨hand⟩`) and 12 K 255 occurrences (*hand*, *handen*, *Krigshandlingar*) in exact alphabetical order (`588 han, 589 hand, 590 Hannover`); the single 217–220 mismatch (*Hafwandes*) is a local confusion with `586/587` (`haf`/`hafwa`).
+- **Additional scan-verified alignments with main (`#3126`) and `A0040373_00235.jpg`:** `12, 14, 17, 27 = <null>` (`nihil` on `235` r13), `456 = conserv` (`stenbock1713`), `545 = flotta` (`223` r13 gloss), `605 = hos` (glossed `hos` twice on `A0040373_00235.jpg` H11–H12, misread `Jord?` in corpus D), `639 = ingen` (glossed `ingen` on `A0040373_00235.jpg` H14, misread `intrigue` in corpus D), `922 = sky` (`234` rV17 scan `skÿ`). Provenance of `235 = dra` corrected to `register_1712_06_18` (`231H2` uses `240 = dra`, not `235`). Note that `183` is kept as `en` (matching `stade1710` `K1710` and the explicit period glosses `en` above `183` on `A0040373_00235.jpg` H7, H15, H18; `key_bender1712.tsv` uses `183 = et` per `223/227/236/250`).
+
+### 2. Relation of `221`–`222` to `217`–`220` (confirmed: direct continuation of the same 23 Feb 1712 letter)
+
+Direct inspection of `A0040373_00220.jpg` and `A0040373_00221.jpg` confirms that **`221`–`222` is the direct mid-word
+continuation and closing (+ P.S.) of `217`–`220`** (Charles XII to Stenbock, Bender, 23 February 1712; Riksregistraturet
+`A0039152` 127–130, letter no. 23):
+- Bottom of `220` line 20: `478 59 43 39 47 57 939 77 48 53 87 77 484 173 220` = *den tienst som I Oss i detta an-*
+- Top of `221V` line 1: `120 139 41 149 32 164 47 110 59 1034 236 100 1055 217` = *-gelegne ärendet warder bewijsande.*
+- `228` in `A0040373` is the second copy of `221V + 222H` (glossed on lines 1–6, unglossed on the P.S. lines 7–17), confirming `221V14` `100` (*behöfwes*), `221V12` `47` (*betiente*), `221V20` `178` (*lefwa*), and `222H2` `537` (*Meyerfelt*, where `221`/`222H2` writes `577`).
+
+### 3. New readings (`verify_unified.py`)
+
+- **`letter_1712-02-23` (`221V + 222H`, closing of 217–220 + P.S., 23 Feb 1712):** `289/293` (`98.63%`) cipher groups mapped by `key_unified_1712.tsv` (4 unmapped: `uu?`, `613`, `557`, `1083`); `107` of `117` cipher words read strictly (`91.5%`), 10 strict holes (4 unmapped codes `uu?`, `613`, `557`, `1083`; 2 wrong corpus-D gloss values `573` *summ* and `976` *staur*; 1 clerk slip `577` for `537` in *Meyerfelt*; 3 corpus-D/clerk digit slips in `betiegte`, `wihofwes`, `lefte`). Classed as `read in part`.
+- **`letter_1712-03` (`230V + 231H`, March 1712 citing 21 Feb 1712; glossed duplicate on `234`–`235`):** `157/157` (`100.00%`) cipher groups mapped by `key_unified_1712.tsv` (including `12, 17` = `nihil` nulls); `70` of `72` cipher words read strictly (`97.2%`), 2 strict holes (`780 = öfter` for *öster* in *Östersjön* and stray `66? = ä` after the two nulls before *ingen*). Classed as `read` pending independent maintainer `reading_review`.
+
 ## Prior art
 
 - This repository: no record of A0040373 or A0039152 as a target before this folder. `targets/stade1710` (Charles XII to
@@ -148,6 +193,7 @@ cipher group `2031` after *Pommern* as a 218th unit (while excluding the `nihil`
 - direct inspection of login-walled DECODE records and the full 1757–1765 print pages of Loenbom's *Magni Stenbocks
   lefwerne* (and other printed Charles XII letter collections, e.g. Carlson 1893) - blocker: workable; only public web
   indexes were searched so far
+- open codes and slips in `letter_1712-02-23` (`221`–`222`: unmapped `u.u.`, `613`, `557`, `1083`; corpus-D misglosses `573`, `976`; clerk slip `577` for `537` in *Meyerfelt*) and `letter_1712-03` (`230`–`231`: `780` `öfter` for *öster*, stray `66?` after nulls `12 17`) - blocker: open-codes; register copy `A0039152` 127–130 covers 23 Feb 1712 and duplicate `228` resolves the P.S. digit slips (`100`, `47`, `178`, `537`) while `221`–`222` is kept strictly as transcribed in corpus D
 
 ## Open avenues
 
@@ -196,6 +242,8 @@ were carried out by AI vision sessions; no independent human palaeographer has v
   2026), decode, transcription (`243` row 3 also has `652.144.52`); flat-topped `5` confirms `52` (`r`) in *kommer*
 - `239` right page (`47 32 111 120` on row 7 and `47 32 38` on row 12) - read: `47 32 111 120` (*nådige*) and `47 32 38` (*nåd*); checked: image (`A0040373_00239`), decode; both clearly write `32` (`ä`) rather than `33` (`å`) (`n-ä-di-ge` and `n-ä-d`), and both are counted consistently as holes in `count_letter.tsv`
 - clear-text spans in `transcription_letter.txt` (`238V7` `<ännu>`, `238V16` `<weste Wij>`, `239H15`–`16` `Ragnwitzer`/`Ragnwitz`) - read: `jämte`, `wele Wij`, `en dehl Regementer` / `Regementz officerare`; checked: image (`A0040373_00238`, `00239`, `A0039152_00341`–`342`); `transcription_letter.txt` is left unchanged to preserve corpus D provenance and exact token count, with the corrected clear readings noted in `reading.md`
+- `221V` (`A0040373_00221.jpg`: line 2–3 clear text, line 14 `180` vs `100`, `222H2` `577` vs `537`) - read: clear text *wij mäude fuller ... förswars wärcket*; line 14 reads `100` (`be-hö-f-we-s`, also `228` r9); `222H2` writes `577` on the image (clerk slip for `537` *felt*, which copy `228` r16 supplies); checked: image (`A0040373_00221.jpg`), decode; `transcription_221_222.txt` is kept faithful to corpus D
+- `235H` (`A0040373_00235.jpg` lines 11–14: `605`, `12 17 66 639`) - read: period glosses `hos` (twice over `605`), `nihil nihil` (over `12 17`), `ingen` (over `639`), and `sät` (over `892` on `234V` at left edge); checked: image (`A0040373_00235.jpg`), decode; settles corpus-D misreadings `Jord?`, `mili`, `intrigue`, `fält`
 
 ## Credits
 
