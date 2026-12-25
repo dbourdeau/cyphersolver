@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "target": "hopken1741_code2_bundle2",
+  "title": "Höpken & Carlson consolidated bare Code 2 spreads, Bundle 2 (Mar 1741, R0003635_00192 & 00198-00200, Catalogue 2247)",
+  "documents": [
+    {
+      "id": "2247",
+      "read": "read in part",
+      "date": "1741-03-14",
+      "year": 1741,
+      "shelfmark": "Riksarkivet, SE/RA/2119/2119.1/I/9/26 (R0003635), images 00192, 00198, 00199, 00200",
+      "country": "Sweden",
+      "route": "Carl Fredrik von Höpken & Edvard Carlson (Pera/Constantinople) -> Carl Gyllenborg (Stockholm)",
+      "places": {
+        "from": "Constantinople",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "pages": 4,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear-only prose passages and headers survive on the spreads; adjacent leaves (00194 blank, 00201-00203 bare continuation, 00204 blank) confirm no contemporary chancery gloss exists."
+      },
+      "length": {
+        "tokens": 1500,
+        "distinct": 238,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://lbiiif.riksarkivet.se/arkis!R0003635_00192/full/3200,/0/default.jpg",
+        "image_quality": "good",
+        "notes": "Transcribed digit-by-digit from Riksarkivet IIIF scans of R0003635_00192 (3200 px), 00198 (2200 px), 00199 (3200 px), and 00200 (3200 px) (1500 four-digit cipher groups; clear-only lines omitted and noted)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator"
+    ],
+    "summary": "Höpken & Carlson 1741 Swedish diplomatic four-digit syllabic/word nomenclator (Code 2; frozen published origin/main:targets/hopken1740/key_1742.tsv, 373 entries).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 373,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Spreads 00192, 00198, 00199, and 00200 are absent from origin/main:targets/hopken1740/ (00109, 00147, 00157, 00193), PR #3809 (00158), and PR #3910 (00110-00112, 00159); adjacent leaves confirm no contemporary chancery gloss."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed spread selection and verification; AI collaborator (Gemini) downloaded high-res Riksarkivet IIIF scans, transcribed all 1500 four-digit groups across the 4 bare spreads, applied frozen key_1742.tsv unchanged, built reading-parsing replay.py, and ran the 5,000-trial Swedish trigram control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Python 3",
+      "replay.py",
+      "control.py",
+      "docs/_replay.py",
+      "docs/_check_profile.py"
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed 1500 four-digit cipher groups across 4 unworked bare spreads of R0003635 (00192, 00198, 00199, 00200) from high-res Riksarkivet IIIF scans; checked adjacent leaves (00194 blank, 00201-00203 bare continuation, 00204 blank) to confirm zero chancery glosses.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Applied byte-identical origin/main:targets/hopken1740/key_1742.tsv unchanged (1448/1500 groups = 96.53% mapped, of which 108 rest on 'single' or 'mixed' rows); docs/_replay.py --check measures 604/604 exact cipher words (100.0%), 1448/1448 exact units (100.0%), 0.0% unmarked; deterministic 5,000-trial Swedish trigram control (lang/lexicons/sv.json.gz) gives z=+7.695 (0/5,000 ties).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "Applied byte-identical frozen published key_1742.tsv from targets/hopken1740 unchanged to 4 unworked bare spreads of R0003635 (00192, 00198, 00199, 00200): 604/604 exact cipher words (100.0%) and 1448/1448 exact scored units (100.0%, 0.0% unmarked via docs/_replay.py --check); 108 of 1448 decoded groups rest on 'single' or 'mixed' rows per key.tsv labels; deterministic 5,000-trial Swedish trigram control z=+7.695 (0/5,000 ties).",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "Cross-group-boundary Swedish trigram LM over lang/lexicons/sv.json.gz (control.py)",
+      "file": "decryption.txt",
+      "tokens": 1500,
+      "types": 198,
+      "tokens_per_type": 7.576,
+      "score": -8.447513,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": -9.90521,
+          "sd": 0.189445,
+          "z": 7.695,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "Deterministic 5,000-trial cross-group-boundary Swedish trigram control over origin/main:lang/lexicons/sv.json.gz (20156 words): real_ll=-8.447513 vs null=-9.90521+/-0.189445, z=+7.695, 0/5,000 ties (p=0.0002)."
+    },
+    "fraction_read": 0.9264,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Total cipher words including 48 words containing unmapped open codes: 604/652 (92.64%); docs/_replay.py --check over reading.md parsed directly by replay.py measures 604/604 exact mapped words (100.0%), 1448/1448 exact mapped units (100.0%), 52 open-code tokens (1448/1500 = 96.53% groups mapped), 0 unmarked (0.0%).",
+    "texts": [
+      {
+        "doc": "2247",
+        "label": "Höpken & Carlson bare Code 2 spreads R0003635_00192 & 00198-00200 (Despatch No. 8, 3/14 Mar 1741)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Swedish",
+        "state": "read in part",
+        "read_share": 0.9264,
+        "cipher_words": 652,
+        "holes": 48,
+        "summary": "Spread 00192 reports Ottoman anxiety over Nadir Shah, the Russian ambassador's pride, and the Grand Vizier's strict prohibition against communicating with the Russian embassy or buying furs from Russian merchants without escort. Despatch No. 8 (00198-00200, 3/14 Mar 1741) describes the Grand Vizier touring Constantinople incognito, ordering Ibrahim Effendi to draft two maps of the Dnieper/border region, and Ibrahim Effendi's memorial urging Sweden and the Porte to reduce Russia to its old borders alongside news of 4,000 men preparing against Russia."
+      }
+    ],
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "key or decipherment used",
+        "date": "2026-12-09",
+        "note": "Recovered the frozen published Code 2 key (targets/hopken1740/key_1742.tsv) applied unchanged here."
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #2247 (Riksarkivet R0003635)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Selected and transcribed the 4 bare spreads of R0003635 (00192, 00198-00200), applied frozen key_1742.tsv unchanged, produced the Swedish reading and English translation, and verified via reading-parsing replay.py and 5,000-trial Swedish trigram control (with AI assistance, Gemini)."
+      }
+    ]
+  }
+}
