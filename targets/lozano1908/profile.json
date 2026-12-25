@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "lozano1908",
- "title": "Lieutenant Leovigildo A. Lozano, Parral and Santa Bárbara, to the commander of the 2nd Military Zone, 27 to 30 June 1908 (Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710): two-figure cipher, read in part (16 of 18 cipher words in the three counted telegrams)",
+ "title": "Lieutenant Leovigildo A. Lozano, Parral and Santa Bárbara, to the commander of the 2nd Military Zone, 27 to 30 June 1908 (Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710): two-figure cipher, read in part (18 of 23 cipher words over the four telegrams)",
  "documents": [
   {
    "id": "t1",
@@ -186,7 +186,7 @@
    "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -253,13 +253,19 @@
    ],
    "what": "Every hole retried with the table: 56 (m) for u, 42 (p) for i, 54 (ñ) for o, 38 (c) for e, 22 (i) for n; no cell of the table gives sense and the key is a rebuild, so the one-digit rule does not apply: they stay holes. Recount by the strict rule: 18 of 23 cipher words; t2, t3, t4 read under the short-text floor, t1 decoded, not read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Claims review of the write-up applied (11 findings): the figure of record stays 18 of 23 over all four telegrams, t1 counted and not read (maintainer decision); Brice Dudout credited for the solution; the t4 label says it was the test telegram (3 of 6 at the test); the 76 of 79 values qualified (32 seen in the telegrams, 44 from the table's order); unused cells listed; one date (24 Dec 2026) for the read-in-part state.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Key worked out by hand from Lozano's telegrams (an annealing run on a table model printed 'recibi orden de' in the second; regresar, mi destino, mañana temprano salgo followed). On 24 Dec 2026 the escalation pass found that Noriega's key (noriega1908, same file, built and tested on Noriega's own telegrams) is the same table numbered another way: of 120 ways to number its rows and cells, the one that scores best on Lozano's t1-t3 gives 76 of the 79 values of this key, none different, and 70 = r; the held-out telegram t4 decodes the same with it, every one of its 34 groups on a cell attested in Noriega's text.",
+  "method_basis": "Key worked out by hand from Lozano's telegrams (an annealing run on a table model printed 'recibi orden de' in the second; regresar, mi destino, mañana temprano salgo followed). On 24 Dec 2026 the escalation pass found that Noriega's key (noriega1908, same file, built and tested on Noriega's own telegrams) is the same table numbered another way: of 120 ways to number its rows and cells, the one that scores best on Lozano's t1-t3 gives 76 of the 79 values of this key, none different (32 of them seen in the telegrams, 70 included; the other 44 follow from the table's order), and 70 = r; the held-out telegram t4 decodes the same with it, every one of its 34 groups on a cell attested in Noriega's text.",
   "contribution": [
    "transcription"
   ],
@@ -285,8 +291,8 @@
    },
    {
     "who": "dudout",
-    "role": "transcription",
-    "note": "Transcription, with a proposed key that failed its test, made with a Claude agent (Opus 5.6).",
+    "role": "solution",
+    "note": "Transcription, key (own test failed; borne out 24 Dec 2026 by Noriega's table), readings and test, made with an AI agent",
     "date": "2026-12-22"
    }
   ],
@@ -327,7 +333,7 @@
     "holes": 3,
     "cipher_markup": "⟦⟧",
     "summary": "He has arrived with the detachment.",
-    "note": "Three of five cipher words have a wrong number (56 for u in llegué, 42 for i in sin, 54 for o in novedad): under the 60% floor for a document, left out of the extent. Second transcription blind, by the same model."
+    "note": "Three of five cipher words have a wrong number (56 for u in llegué, 42 for i in sin, 54 for o in novedad): below the short-text floor: decoded, not read; its 2 of 5 are in the 18 of 23. Second transcription blind, by the same model."
    },
    {
     "doc": "t2",
@@ -343,7 +349,7 @@
     "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "He has the order to return to his post and leaves early the next day.",
-    "note": "Second transcription blind, by the same model. Read under the short-text floor (fewer than 40 cipher words, at most 2 holes): 1 hole.",
+    "note": "Second transcription blind, by the same model. Read under the short-text floor (under 40 cipher words, at most 2 holes): 1 hole.",
     "floor_used": true,
     "reading_review": {
      "grade": "A",
@@ -378,7 +384,7 @@
    },
    {
     "doc": "t4",
-    "label": "Santa Bárbara no. 2, PDF p. 30 (held out)",
+    "label": "Santa Bárbara no. 2, PDF p. 30 (the test telegram; the test gave 3 of 6)",
     "transcription": "transcription.txt",
     "decryption": "texts/t4_decryption.txt",
     "reading": "texts/t4_reading.md",
@@ -390,7 +396,7 @@
     "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "One officer and 21 men have joined.",
-    "note": "Second transcription blind, by the same model. Read under the short-text floor (fewer than 40 cipher words, at most 2 holes): 1 hole.",
+    "note": "Second transcription blind, by the same model. Read under the short-text floor (under 40 cipher words, at most 2 holes): 1 hole.",
     "floor_used": true,
     "reading_review": {
      "grade": "A",
@@ -404,6 +410,6 @@
   "key_file": "key.tsv",
   "notes": "No image in the repository. The scans are linked.",
   "key_evidence": "Sibling table: Noriega's key of 10 July 1908 (targets/noriega1908/key.tsv, its own held-out test passed), renumbered, gives 76 of 79 values and 70 = r; verification/sibling_table.py. The cell r of tens 4-6 (49, 59, 69) is empty in Noriega's table and rests on Lozano's t2 and t3 only.",
-  "fraction_read_source": "Strict count, 24 Dec 2026: 18 of 23 cipher words over the four telegrams; 16 of 18 over the three counted ones (t2 7/8, t3 4/4, t4 5/6, each read under the short-text floor); t1 2/5, decoded, not read. A word with a wrong number is a hole (the key is a rebuild, so the one-digit rule does not apply). Before this pass: 16 of 23 (0.696), with incorporo and tropa holes."
+  "fraction_read_source": "Strict count, 24 Dec 2026: 18 of 23 cipher words over the four telegrams, the figure of record, t1 counted; 16 of 18 over the three read ones (t2 7/8, t3 4/4, t4 5/6, each read under the short-text floor); t1 2/5, decoded, not read. A word with a wrong number is a hole (the key is a rebuild, so the one-digit rule does not apply). Before this pass: 16 of 23 (0.696), with incorporo and tropa holes."
  }
 }
