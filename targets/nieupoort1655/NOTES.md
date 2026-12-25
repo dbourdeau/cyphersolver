@@ -71,3 +71,38 @@ Searched on 25 December 2026: this repository (targets, catalogue, research), it
 - Use the whole printed clear text of 1656 with the full-size scans to extend the key.
 - Values for 157, 112, 283, 285, 344, 375, 381, 396.
 - Fruin and Japikse, for a clear text.
+## Supplement of 25 December 2026: 3600 px key (`inv. 1663–1667`) and 10 letters (1655–1659)
+
+Contributed by Craig Vander Galien with AI agents (**AI-reviewed only**; no human check of these scans or readings yet; seven rounds of internal AI audit by Claude Opus 5.6 and Gemini 4 Carbon). Every existing file by Brice Dudout (including `key.tsv`, `COUNTS.json`, `reading_nl.md`, `translation_en.md`, and `verification/`) remains untouched; all new files live in [supplement_2026-12-25/](supplement_2026-12-25/README.md).
+
+- **Full 3600 px key (`supplement_2026-12-25/key_3600px.tsv`):** 474 contemporary interlinear glosses across `3.01.17 inv. 1663–1667` yield `77/99` directly glossed letter codes and `100` directly glossed three-digit nomenclator codes, resolving the 900 px conflicts (`37` belongs in odd `i/j` `33–39`, not `h` which is even `28–32`; `82 = t` directly glossed) and supplying `283 = Weijman`, `342 = Slezer`, `343/345 = de Cheurvorst van Brandenburgh`, `435 = Beverningh`, `188 = Engelandt`, `190/194 = de Protector`, `204/206 = Thurloe`, `264 = Boreel`, `523 = Mazarini`, `524 = Bordeaux Neufville`, `598 = Lockhart`, `100 = de Prins van Oraigne`, `113 = Coninck Carel`, `519 = Vranckrijck`, `350/353 = de geunieerde Provincien`.
+- **Eight brand-new letters + two fuller 3600 px MS supplements (51 of 69 MS-bare words strictly direct-glossed):**
+  - **Complete / short-text floor (5):** `1657-04-27` (`7/7`, omitted billet), `1657-05-11` (`4/4` MS / `2/2` print), `1657-04-06` (`1/1`, `524`), `1658-09-06` (`1/1`, `204`), `1659-01-31` (`5/6` MS / `1/1` print, `290.` scribal slip for `190.`).
+  - **New partial (3):** `1655-11-12` (`6/8`), `1657-05-18` (`2/3`, omitted billet), `1655-10-15` (`7/11` MS / `2/5` print, exposing two 1724 mis-expansions of `353` as Brandenburg instead of the United Provinces).
+  - **Fuller 3600 px MS editions beside Brice Dudout's OCR (2):** `1655-10-29_ms` (`7/10` vs `4/8`) and `1655-11-19_ms` (`11/18` strict direct-gloss vs `8/14`, fixing print misprint `8913150.` -> MS `89/3/50 = van`).
+  - **Negative result left out:** `1658-10-18` (`inv. 1666:0051L`, Vol. 3 p. 483, `0/2`: open codes `203, 207`).
+- **Clear-copy audit:** No clear copy found in digitized `1.01.02 inv. 11890, 5901` (1655) or `1.01.02 inv. 11891, 5902` (1657–1659); Nieupoort's `1.10.110 inv. 62–63, 66–67`, `1.01.02 inv. 5903, 12589.88, 12589.96, 12589.100, 12589.102–103, 12589.110`, and `1.01.50 inv. 1365` not checkable online.
+- **Checks:** `docs/_replay.py nieupoort1655 --check` reproduces all 10 supplement readings with 0 unmarked differences; `docs/_validate.py nieupoort1655 --write` recorded in `profile.json`.
+
+## Transcription doubts
+
+- `89 / 3 / 50` (`1655-11-19_ms` s04, `4:0377R`) - read: `89, 3, 50` (`van`); checked: image, decode, transcription; 3600 px manuscript scan shows slash-separated `89 / 3 / 50.`, proving Scheurleer Vol. 3 p. 141's `8913150.` is a print misreading of slashes as digits `1`.
+- `290.` (`1659-01-31` s04, `1667:0022L` L12) - read: unread hole `[...]` (`290.`); checked: image, decode, transcription; manuscript clearly writes curved `2` (`290.`, matching `292.` and `12.`), an unglossed scribal slip for `190 = de Protector`, kept unread in strict count.
+- `524.` (`1657-04-06` s01, `1665:0049R` L11) - read: `524` (`Bordeaux Neufville`); checked: image, decode, transcription; 3600 px scan and internal blind check confirmed `524.` (not `529.`).
+- `34[...]` and `50,1,8,7[...]` (`1655-11-19_ms` s11 and s15, `4:0378L`) - read: unread holes `[...]`; checked: image, decode, transcription; final digit(s) clipped in right-edge binding gutter on `4:0378L` (Scheurleer p. 142 prints `343.` and `7,`), kept unread in strict manuscript count.
+- `77,20,40,25,89,24,70` (`1655-11-19_ms` s14, `4:0378L`) - read: `selfuer` (counted as hole in strict 11/18 count); checked: image, decode, transcription; all 7 tokens are clear and directly glossed, giving unattested `f+v` spelling `selfver` for *selver*.
+
+## Remaining gaps
+
+- `2 April 1655` (`april`) - blocker: no-key-material; uses an earlier key prior to the October 1655 switchover (`inv. 4:0360R` on 15 October 1655 is the earliest surviving letter in the parity table).
+- Open codes `112, 157, 161, 285, 290, 294, 341, 344, 375, 381, 396, 447, 553, 600` - blocker: open-codes; no contemporary manuscript gloss found across `3.01.17 inv. 1663–1667`.
+- Unglossed letter codes `36, 37, 45, 64` and right-edge gutter clips on `4:0378L` (`34?`, `7?`) - blocker: no-key-material; `36=l`, `37=i/j`, `45=k`, `64=r` fit exact parity-order slots but lack a direct contemporary gloss in `inv. 1663–1667`.
+
+## Escalation
+
+- [x] siblings: all glossed sibling letters across `3.01.17 inv. 1663–1667` inspected at 3600 px (474 glosses extracted).
+- [x] clear-pages: digitized `1.01.02 inv. 11890, 11891, 5901, 5902` searched page by page; no clear copy of the ciphered passages found (`1.10.110 inv. 62–63, 66–67` and `1.01.02 inv. 12589.*` undigitized).
+- [x] known-keys: checked `beuningen1653`, `beverningk1653`, and `beuningen1666`; Nieupoort 1655–1659 uses its own two-column parity cipher.
+- [x] print: searched Scheurleer Vol. 3 (page images), Fruin/Kernkamp/Japikse, Thurloe, and Aitzema Vol. 4.
+- [x] key-rebuild: expanded from Brice Dudout's 900 px key (`46` alpha + `36` codes) to `77/99` alpha + `100` codes at 3600 px, resolving `37`, `82`, `283`, `342`, `343`, `345`, `435`, `188`, `190/194`, `204/206`, `264`, `523`, `524`, `598`.
+- [x] retry: every bare passage re-decoded and internally audited across seven rounds; remaining holes are unglossed codes, gutter clips, or unglossed parity slots.

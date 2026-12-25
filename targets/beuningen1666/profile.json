@@ -58,6 +58,42 @@
     "source": "https://archive.org/details/brievengeschreve02witt/page/305/mode/1up",
     "notes": "warrofua, with Anthropic Claude, from the page images (issue #3756); compared number by number with the page image in the review: no difference."
    }
+  },
+  {
+   "id": "beuningen4dec1665",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Archief Johan de Witt 3.01.17, inv. 1881, scans 0094R–0096L (bare cipher on 0094R ll. 39–43; unprinted)",
+   "date": "4 December 1665",
+   "year": 1665,
+   "country": "France",
+   "route": "Coenraad van Beuningen (Paris) -> Johan de Witt (The Hague)",
+   "places": {
+    "from": "Paris",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "no clear copy found in 1.01.02 inv. 6781, 11134, 3272, 4847 (3272:0986L-R & 4847:0118R quote the already-glossed Caribbean concert clause verbatim without naming 'sint christoffel'); parallel Ruysch letter of 4 Dec 1665 in 1.01.02 inv. 12587.170 not checkable online",
+    "partial": false
+   },
+   "length": {
+    "tokens": 15,
+    "distinct": 14,
+    "unit": "symbols",
+    "measured": true,
+    "file": "supplement_2026-12-25/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief 3.01.17 inv. 1881 scan 0094R (3600 px color IIIF)",
+    "image_quality": "good",
+    "notes": "AI-reviewed only. 15 tokens under indicator T.; open-8 '68.' confirmed blind (B05 sure) after Pass-1 lock misread it as '60'."
+   }
   }
  ],
  "system": {
@@ -126,6 +162,16 @@
    ],
    "what": "Review: numbers compared with the page images and decoded again.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "Supplement 2026-12-25 (vandergalien, AI-reviewed only): rebuilt 35 three-digit Paris 1665–1667 nomenclator codes from 14 glossed NA letters (sealed holdouts 1881:0090R & 1884:0106R–0107L: 403/405 = 99.51%, 15/15 codes), resolving 334 = Engelandt on 15 Jan 1666, and read unprinted 4 Dec 1665 (1881:0094R, 'sint christoffel', 2/2 = 100%).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -154,17 +200,47 @@
     "date": "2026-12-25",
     "note": "warrofua, with Anthropic Claude: both passages read, rule for the setting (issue #3756).",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3756"
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Craig Vander Galien, with AI agents (AI-reviewed only; supplement_2026-12-25/): discovered and read unprinted bare passage 'sint christoffel' (2/2) on 3.01.17 inv. 1881:0094R (4 Dec 1665).",
+    "covers": "4 December 1665 (inv. 1881:0094R)"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key corrected",
+    "date": "2026-12-25",
+    "note": "Rebuilt the 35-code Paris 1665–1667 nomenclator from 14 glossed Nationaal Archief letters (validated at 403/405 tokens, 15/15 codes on two sealed holdouts), resolving open code 334 = Engelandt (15 witnesses) in 15 Jan 1666 plus 295, 307, 599."
+   },
+   {
+    "who": "vandergalien",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Transcribed 4 Dec 1665 (inv. 1881:0094R) and 16 glossed training/holdout dispatches from 3600 px Nationaal Archief scans.",
+    "covers": "4 December 1665 (inv. 1881:0094R)"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1665",
+    "note": "Contemporary interlinear decipherments in 14 Van Beuningen dispatches (3.01.17 inv. 1881, 1882, 1884) supplying the 35-code Paris nomenclator.",
+    "published": false
    }
   ],
   "contribution": [
    "key extended or corrected",
    "transcription"
   ],
-  "key_file": "key.tsv",
-  "fraction_read": 0.6,
+  "key_file": [
+   "key.tsv",
+   "supplement_2026-12-25/key_paris_1665_1667.tsv"
+  ],
+  "fraction_read": 0.714,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "3 of 5 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "fraction_read_source": "5 of 7 cipher words across the three texts (warrofua's 3/4 on 15 Jan 1666 and 0/1 on 9 Jul 1666, untouched, plus 2/2 on 4 Dec 1665 in supplement_2026-12-25/). Note that key_paris_1665_1667.tsv also resolves 334 = Engelandt on 15 Jan 1666 (15 gloss witnesses).",
   "gaps": [
    {
     "item": "The code number 334",
@@ -219,6 +295,22 @@
     "read_share": 0.0,
     "summary": "Reports of Sid[n]ey say that the English lost about 20 ships.",
     "note": "1 hole in 1 cipher word: one wrong number in the only word."
+   },
+   {
+    "doc": "beuningen4dec1665",
+    "label": "Coenraad van Beuningen, Paris, to Johan de Witt, 4 December 1665 (3.01.17 inv. 1881:0094R, unprinted)",
+    "transcription": "supplement_2026-12-25/transcription.txt",
+    "decryption": "supplement_2026-12-25/decryption.txt",
+    "reading": "supplement_2026-12-25/reading.md",
+    "translation": "supplement_2026-12-25/translation.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 2,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Van Beuningen warns of English threats to French colonies on Saint Christopher (St. Kitts) and proposes a joint Franco-Dutch Caribbean concert; left margin orders the passage omitted from copies.",
+    "note": "2 of 2 bare cipher words exact (100%, 'sint christoffel'); 0 slips. AI-reviewed only; maintainer reading review pending."
    }
   ]
  }

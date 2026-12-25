@@ -1,0 +1,291 @@
+{
+ "schema_version": 1,
+ "target": "isbrants1665",
+ "title": "Johan Isbrants (Stockholm) to Johan de Witt, 3 and 14/24 June 1665 (Nationaal Archief 3.01.17, inv. 2029): five-column cipher mixed without column indicators",
+ "documents": [
+  {
+   "id": "1665-06-24",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Archief Johan de Witt 3.01.17, inv. 2029, scans 0004R–0005R (bare cipher on 0005L)",
+   "date": "14/24 June 1665",
+   "year": 1665,
+   "country": "Netherlands",
+   "route": "Johan Isbrants (Stockholm) -> Johan de Witt (The Hague)",
+   "places": {
+    "from": "Stockholm",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found in Fruin/Kernkamp/Japikse, Scheurleer Vols. 1–6, Thurloe, Urkunden Vols. 7–8/11–12, or sampled spreads of 1.01.02 inv. 11133–11134; 1.01.02 inv. 7177 and 12585.43, Aitzema Vol. 5 (1665), and Japikse (1900) not checkable online.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 82,
+    "distinct": 33,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief 3.01.17 inv. 2029 scan 0005L (5000x4084 color IIIF)",
+    "image_quality": "good",
+    "notes": "AI-reviewed only. Pre-key blind lock confirmed figure-for-figure (74/74 body figures + P1–P2) by internal blind reader (Gemini 4 Carbon, 25 Dec 2026)."
+   }
+  },
+  {
+   "id": "1665-06-03",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), Archief Johan de Witt 3.01.17, inv. 2029, scans 0002R–0003L (bare cipher on 0003L)",
+   "date": "3 June 1665",
+   "year": 1665,
+   "country": "Netherlands",
+   "route": "Johan Isbrants (Stockholm) -> Johan de Witt (The Hague)",
+   "places": {
+    "from": "Stockholm",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found in Fruin/Kernkamp/Japikse, Scheurleer Vols. 1–6, Thurloe, Urkunden Vols. 7–8/11–12, or sampled spreads of 1.01.02 inv. 11133–11134; 1.01.02 inv. 7177 and 12585.43, Aitzema Vol. 5 (1665), and Japikse (1900) not checkable online.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 97,
+    "distinct": 34,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief 3.01.17 inv. 2029 scan 0003L (5000x4074 color IIIF)",
+    "image_quality": "good",
+    "corrections": 5,
+    "notes": "AI-reviewed only. Pre-key blind lock updated with 5 single-token settlements from internal blind figure check (Gemini 4 Carbon + Claude Opus 5.6, 25 Dec 2026): seq 12=307, seq 47=28, seq 49=18, seq 70=568 (open-8, unread), seq 93=28; 1 physical ink blot at seq 82."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyphonic",
+   "nomenclator"
+  ],
+  "summary": "Five-column substitution table (Tables 33–37 on 1–4 and 8–31) used in June 1665 without column indicators, creating an accidental 4–5-way polyphonic cipher, plus a shared 200–603 nomenclator.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 73,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 5
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 45,
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words"
+   ],
+   "unread_groups": 2
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "Each table 33–37 is a separate 1-to-1 alphabet on 1–4 and 8–31; by December 1665 Isbrants prefixed column indicators 33:–37:."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No prior reading found in Fruin/Kernkamp/Japikse, Scheurleer Vols. 1–6, Thurloe, Urkunden Vols. 7–8/11–12, Cyphersolver, or sampled 1.01.02 inv. 11133–11134; Aitzema Vol. 5 (1665), Japikse (1900), and 1.01.02 inv. 7177 / 12585.43 could not be checked online. Key rebuilt from contemporary glosses in later sibling letters of inv. 2029–2030.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Craig Vander Galien directed the work. AI models surveyed the archive, locked blind transcriptions, rebuilt the 5-table key from glossed siblings, ran sealed holdout and polyphonic controls, and ran an internal blind figure check. AI-reviewed only; no person has checked the scans or readings yet.",
+  "tools": [
+   "Python (replay.py, verify_all.py, DBNL word-lattice decoder)"
+  ],
+  "models": [
+   "Claude Opus 5.6",
+   "Gemini 4 Carbon"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Pre-key blind transcriptions locked for 2029:0005L (82 tokens) and 2029:0003L (98 tokens incl. 1 ink blot) from native 5000 px color scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Extracted 153 strictly gloss-attested entries across Tables 33–37 and NOM (204–603) from inv. 2029–2030; confirmed indicatorless mixed-column use on glossed 12/22 July 1665 (10/10 non-Table-33 letters hit Tables 34–37, p = 3.54e-09) and verified on sealed held-out 2030:0136L (66/67 exact words, 343/347 chars).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "beam/DP decoding",
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Decoded both indicatorless letters with the frozen 5-table key using an unbiased DBNL 17th-century Dutch word-lattice decoder; 1665-06-24 reads 22/22 words (100%), 1665-06-03 reads 23/27 words (85.2%) after internal blind figure check.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Polyphonic-aware DBNL word-lattice controls (1,000 cyclic table shifts and 1,000 vowel-preserving polyphonic permutations): 0/1,000 nulls beat the real frozen key on 1665-06-24 (z = +5.64 / +5.88), 1665-06-03 (z = +4.45 / +4.42), and combined (z = +5.97 / +6.22).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Internal blind figure check on 19 cut-outs (Gemini 4 Carbon + Claude Opus 5.6): confirmed 74/74 body figures on 1665-06-24; on 1665-06-03 settled 307 (Sweden), willen, and weeren, but reclassified 560 as unglossed 568 (open 8), leaving 4 open holes (23/27).",
+   "result": "worked"
+  },
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 176 tokens, 38 types, nl-modern order 4: reading -3.245 per letter; polyphonic: 30% of read tokens differ from their type's commonest value. Verdict: not applicable.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-25", "model": "nl-modern", "file": "validation.tsv", "tokens": 176, "types": 38, "tokens_per_type": 4.63, "score": -3.245, "nulls": {}, "verdict": "not applicable", "notes": "polyphonic: 30% of read tokens differ from their type's commonest value"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The 153-entry five-column key and nomenclator were reconstructed strictly from contemporary interlinear glosses in sibling letters of the same volume (3.01.17 inv. 2029–2030) and applied to resolve the indicatorless polyphonic June 1665 letters.",
+  "key_evidence": "Sealed post-freeze held-out control 2030:0136L scored 66/67 exact words (98.51%, 343/347 chars); glossed sibling 2029:0012R–0013L proves indicatorless mixed-column use (10/10 hits, p = 3.54e-09); polyphonic DBNL controls beat 1,000/1,000 nulls (z = +5.97 / +6.22).",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "decipherment with ambiguous key"
+  ],
+  "first_break": true,
+  "fraction_read": 0.918,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md and replay.py: 45 of 49 cipher words read (22/22 on 1665-06-24; 23/27 on 1665-06-03 after internal blind check).",
+  "codes_open": {
+   "open": 2,
+   "total": 18,
+   "tokens_open": 2
+  },
+  "verification": ["matched control", "key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "Craig Vander Galien, with AI agents (AI-reviewed only): discovered two bare Stockholm dispatches of June 1665, rebuilt the 5-column key from sibling glosses, identified the accidental polyphonic mechanism, and decoded both letters."
+   },
+   {
+    "who": "vandergalien",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Pre-key blind transcriptions from 5000 px Nationaal Archief scans (3.01.17 inv. 2029), with internal AI blind figure check."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1665",
+    "note": "Contemporary interlinear decipherments in sibling Isbrants dispatches (3.01.17 inv. 2029–2030) used to rebuild key.tsv.",
+    "published": false
+   }
+  ],
+  "gaps": [
+   {
+    "item": "1665-06-03 P5 code 551",
+    "blocker": "open-codes",
+    "detail": "Unglossed in inv. 2029–2030."
+   },
+   {
+    "item": "1665-06-03 P8 code 568",
+    "blocker": "open-codes",
+    "detail": "Internal blind check confirmed open-8 568 (distinct from glossed 560 = correspondentie on 2030:0015L); unglossed in inv. 2029–2030."
+   },
+   {
+    "item": "1665-06-03 P2 seq 32 (18 or 15 before 'om volgens')",
+    "blocker": "illegible",
+    "detail": "Internal blind check did not confirm cursive clear 'is'; held unread."
+   },
+   {
+    "item": "1665-06-03 P9 seq 82 (ratific[...]atie)",
+    "blocker": "illegible",
+    "detail": "Physical ink blot obliterates one token on 2029:0003L L18."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "1665-06-24",
+    "label": "Johan Isbrants (Stockholm) to De Witt, 14/24 June 1665 (inv. 2029:0005L)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "⟦⟧",
+    "reading_section": "1665-06-24",
+    "cipher_words": 22,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Ambassador Terlon reported Swedish intransigence over the Elucidations of Elbing; Sweden's Reichskanzler said Holland would rather have war than give up the Elucidation Treaty and Sweden's king would rather have war than keep it, reflecting a leak of Amsterdam's advice.",
+    "note": "22 of 22 cipher words read (100%; 74/74 body figures confirmed by internal blind check). Polyphonic key: individual words disambiguated by DBNL 17th-century Dutch lattice and context. AI-reviewed only; maintainer reading review pending."
+   },
+   {
+    "doc": "1665-06-03",
+    "label": "Johan Isbrants (Stockholm) to De Witt, 3 June 1665 (inv. 2029:0003L)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_markup": "⟦⟧",
+    "reading_section": "1665-06-03",
+    "cipher_words": 27,
+    "holes": 4,
+    "read_share": 0.852,
+    "summary": "Swedish Privy Councillors invested in the African Company may resist a settlement knowing Sweden cannot provide treaty assistance; Isbrants urges De Witt to consider how to prevent further Anglo-Swedish dealings and treaty ratification.",
+    "note": "23 of 27 cipher words read after internal blind check (4 holes: open codes 551 and 568, doubtful sign 18/15, ink blot in ratific[...]atie). AI-reviewed only; maintainer reading review pending."
+   }
+  ],
+  "notes": "Measured total across transcription.txt: 179 numeric tokens plus 1 BLOT. AI-reviewed only; Craig Vander Galien has not checked the images or readings."
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "vangoch1665",
+ "title": "Michiel van Goch (Chelsea) to Johan de Witt, 22 May 1665 N.S. (Nationaal Archief 3.01.17 inv. 1703:0054R; Scheurleer Vol. IV p. 464): key-sticking slip left undeciphered by De Witt",
+ "documents": [
+  {
+   "id": "1665-05-22",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Archief Johan de Witt 3.01.17, inv. 1703, scan 0054R; printed: H. Scheurleer, Brieven ... Johan de Witt, Vol. IV (1724), p. 464",
+   "date": "22 May 1665 N.S. (12 May O.S.)",
+   "year": 1665,
+   "country": "Netherlands",
+   "route": "Michiel van Goch (Chelsea) -> Johan de Witt (The Hague)",
+   "places": {
+    "from": "Chelsea",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "no clear copy found in 1.01.02 inv. 11893, 5907, 11133 (no Van Goch 1664-1665 Verbaal exists in 1.01.02); primary parallel 1.01.02 inv. 12589.124-125 not checkable online; De Witt noted in the margin (and Scheurleer Vol. IV p. 464 printed) that the underlined word could not be deciphered because all its letters were consonants.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 5,
+    "distinct": 5,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief 3.01.17 inv. 1703:0054R (3600 px color IIIF) and Scheurleer Vol. IV p. 464 page image",
+    "image_quality": "good",
+    "notes": "AI-reviewed only. Manuscript and 1724 printed edition agree exactly on 31, 10, 72, 34, 46; 31 and 34 confirmed by internal blind check."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "polyalphabetic"
+  ],
+  "summary": "24-letter sliding number alphabet (a–z without j, v, repeating every 24 on 1–72) shifted by a capital indicator letter; same family as targets/beuningen1666.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "commas"
+  },
+  "distinct_symbols": 72,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 3,
+   "max_per_consonant": 3
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "sibling_key": "Same 24-letter sliding alphabet as targets/beuningen1666 and research/hunt_2026-12-23/print_runs2/held.json."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Left undeciphered by Johan de Witt in 1665 (Scheurleer Vol. IV p. 464) and explicitly left open in research/hunt_2026-12-23/print_runs2/held.json (24 Dec 2026). The sliding alphabet itself was already identified in print_runs2 / beuningen1666 and is glossed on the rest of 1703:0054R.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Craig Vander Galien directed the work. AI models collated the Nationaal Archief scan and 1724 print, verified the sliding key on a 24-word sealed holdout (1706:0038R), and diagnosed Van Goch's V/ -> A/ key-sticking slip. AI-reviewed only; no person has checked the scan or reading yet.",
+  "tools": [
+   "Python (replay.py, verify_all.py)"
+  ],
+  "models": [
+   "Claude Opus 5.6",
+   "Gemini 4 Carbon"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Collated 3.01.17 inv. 1703:0054R (3600 px color) against the page image of Scheurleer Vol. IV p. 464: both give 31, 10, 72, 34, 46 under A/, and the identical 31, 10, 72, 34, 46 glossed 'beter' under V/ two lines above.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "exhaustive search"
+   ],
+   "what": "Under written A/ the five groups decrypt to gkzkx (five consonants, explaining De Witt's marginal note); under the immediately preceding indicator V/ they decrypt to 'beter' ('van beter verwaghtinge').",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Confirmed the 24-letter sliding key on a post-freeze sealed holdout (inv. 1706:0038R, 24/24 glossed words = 100%) and verified digits 31 and 34 blind (internal AI check).",
+   "result": "worked"
+  },
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 5 tokens, 5 types, nl-modern order 4: reading -1.35 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-25", "model": "nl-modern", "file": "validation.tsv", "tokens": 5, "types": 5, "tokens_per_type": 1.0, "score": -1.35, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.35; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Applied the 24-letter sliding alphabet (known from targets/beuningen1666 / print_runs2 and glossed on the rest of 1703:0054R), diagnosing Van Goch's key-sticking slip from V/ to A/.",
+  "key_evidence": "Post-freeze sealed holdout 1706:0038R decoded 24/24 words (100%); written A/ yields gkzkx (matching De Witt's 'alle de letteren consonanten'), while preceding V/ matches glossed 31,10,72,34,46 = beter two lines above on 1703:0054R.",
+  "contribution": [
+   "transcription"
+  ],
+  "first_break": true,
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md and replay.py: 1 of 1 underlined bare cipher word (5 of 5 tokens) exact under preceding indicator V/.",
+  "verification": ["key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "Craig Vander Galien, with AI agents (AI-reviewed only): diagnosed Van Goch's V/ key-sticking slip on 1703:0054R (Scheurleer Vol. IV p. 464), explaining De Witt's 'all consonants' marginal note (gkzkx) and recovering 'beter'."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1665",
+    "note": "Contemporary interlinear glosses on 3.01.17 inv. 1703:0054R and 1706:0038R (same sliding 24-letter system as print_runs2 / targets/beuningen1666).",
+    "published": false
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "1665-05-22",
+    "label": "Michiel van Goch (Chelsea) to De Witt, 22 May 1665 N.S. (1703:0054R / Scheurleer Vol. IV p. 464)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 1,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Van Goch judges a covert intelligence agent in England to be of 'better' expectation for the task than two earlier ones, having accidentally left his cipher strip on indicator V/ after writing A/.",
+    "note": "1 of 1 underlined word exact under preceding indicator V/ (explaining De Witt's 'all consonants' marginal note under A/). AI-reviewed only; maintainer reading review pending."
+   }
+  ],
+  "notes": "Single 5-token word; docs/_validate.py records too short. AI-reviewed only; Craig Vander Galien has not checked the scan or reading."
+ }
+}
