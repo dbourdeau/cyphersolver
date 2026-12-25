@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "target": "genova1580",
+ "title": "Pedro de Mendoza to Philip II, Genoa, 27 November 1580 (AGS Estado 1413,183)",
+ "documents": [
+  {
+   "id": "1413-183",
+   "read": "read",
+   "shelfmark": "AGS, Estado, leg. 1413, no. 183 (PARES 3666002)",
+   "date": "27 Nov 1580",
+   "year": 1580,
+   "country": "Spain",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "Badajoz"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time at AGS Estado 1413, 181-182, according to the PARES notice. Not consulted."
+   },
+   "length": {
+    "tokens": 770,
+    "distinct": 220,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer images",
+    "corrections": 39,
+    "image_quality": "good",
+    "notes": "Two blind AI copies and a blind arbitration, frozen before decoding; 39 later corrections, made with the sense known, are in corrections.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Philip II's cipher Cp.30: numbers or plain letters for consonants, a mark after the sign for the vowel, a mark above for a closing n, s, r or l.",
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 220,
+  "diacritics": {
+   "used": true,
+   "note": "After the sign: cross a, dot e, 6-loop i, hook o, stroke u. Above: caret n, bar s, breve r, tick l, two dots double the consonant, small 2 cancels the sign, bar with cross marks a code word."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 2,
+   "kinds": [
+    "titles"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "two dots above",
+  "sibling_key": "targets/idiaquez1577 (same embassy, 1577)"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "AGS Estado 1413, 181-182, according to the PARES notice",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "sibling key"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout saved the images from PARES and set the task and the rules. AI agents transcribed, decoded, read and wrote. No person has checked the transcription or the reading.",
+  "tools": [
+   "measure.py",
+   "build.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tomokiyo's table of Cp.30 copied and frozen before the images were opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two blind copies and a blind arbitration of 45 lines, frozen before decoding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "On the first 15 lines Cp.30 gives a value to 257 of 261 signs, the 1577 table of idiaquez1577/donjuan to 149; v = u and the cancelling mark learnt there.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One measurement on the 30 held-out lines: -2.187 per letter, against at best -3.226 and -3.096 for two families of 200 shuffled keys; 494 of 499 signs valued.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "A blind AI reader sorted 50 signs by shape: all 18 signs corrected from 22 to 12 fell in the other class, none of those left as 22.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "382 of 389 cipher words; 351 on the frozen blind transcription.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Tomokiyo's published table of Cp.30; one sign value and one mark learnt on the first 15 lines.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.982,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "382 of 389 cipher words by scripts/build.py (COUNTS.txt), truncated; clear words not counted; 351 of 389 on the frozen blind transcription.",
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "key_evidence": "heldout_result.txt: above 400 shuffled keys on 30 lines not used to choose the key.",
+  "gaps": [
+   {
+    "item": "Code 88 with a cross above (p2_05)",
+    "blocker": "no-key-material",
+    "detail": "The decipherment at Estado 1413, 181-182."
+   },
+   {
+    "item": "Six words with a slip of the clerk or a doubtful sign",
+    "blocker": "needs-physical-access",
+    "detail": "The decipherment of the time, or a sharper image."
+   }
+  ],
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "published the table of Cp.30 and of the same cipher in Borgia's letter of 1579",
+    "source": "https://cryptiana.web.fc2.com/code/spanish3.htm"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "decipherment of the time at Estado 1413, 181-182, not consulted"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Brice Dudout, with Claude agents. The text was already known at the archive; this credit is for the transcription, the match with Cp.30, the reading and the translation",
+    "date": "2026-12-25"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1413-183",
+    "label": "Pedro de Mendoza to Philip II, 27 November 1580",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.982,
+    "cipher_words": 389,
+    "holes": 7,
+    "summary": "Mendoza reports French troops gathering at Saluzzo, Count Claudio de Landi's alleged plot against the Duke of Parma, the Grand Duke's men in Bardi and Compiano, and bandits near Genoa.",
+    "clear_markup": "<>"
+   }
+  ]
+ }
+}
