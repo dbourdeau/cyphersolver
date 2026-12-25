@@ -1,6 +1,6 @@
 # eck1532mar: Leonhard von Eck to Philip of Hesse, Regensburg, February-March 1532, in his second key (catalogue 563)
 
-Status: read in part, open avenues (661 of 711 cipher words read, 93.0 %: letter of 28 February 1532, 394 of 433, 91.0 %; letter of 19 March 1532, 267 of 278, 96.0 %). Key recovered based on adjacent plaintext: Eck's letter of 10 March 1532 in the same key and its contemporary clear copy in the same file. Names from the nomenclator of key 1 (targets/eck1532). Strict count of the read bar: every word with a mark is a hole.
+Status: read in part, open avenues (672 of 711 cipher words read, 94.5 %: letter of 28 February 1532, 402 of 433, 92.8 %; letter of 19 March 1532, 270 of 278, 97.1 %). Key recovered based on adjacent plaintext: Eck's letter of 10 March 1532 in the same key and its contemporary clear copy in the same file. Names from the nomenclator of key 1 (targets/eck1532). Strict count of the read bar: every word with a mark is a hole.
 
 ## What it is
 
@@ -67,9 +67,9 @@ Homophonic substitution with word division (the cipher keeps the spaces between 
 the key letter. Early New High German, Bavarian spelling (p for b: pei, poten, pergen; the V-sign for b is also written
 for w, as in the copy hand's own "burde", "basser").
 
-key.tsv has 88 entries: 65 letter and double-letter signs, 3 word signs (und in two forms, ich), 6 name signs with values
-(France, Kayser, Sachsen, Ferdinand, Wirtenberg, Bayern), 3 name or matter signs without a value (NAME_I, NAME_V,
-NAME_KNOB), 9 signs seen once with no value (Q1-Q9), the null and UNK (a sign not read). Its source column says, for each, whether the value comes from the 10 March pair
+key.tsv has 89 entries: 65 letter and double-letter signs, 3 word signs (und in two forms, ich), 7 name signs with values
+(France, Kayser, Sachsen, Ferdinand, Wirtenberg, Bayern, and Mentz from the Nr. 294 sheet), 3 name or matter signs without a value (NAME_I, NAME_V,
+NAME_KNOB), 9 signs seen once (Q1-Q3, Q5-Q10; Q2 and Q3 valued n and d from Brice Dudout's review, the rest with no value), the null and UNK (a sign not read). Its source column says, for each, whether the value comes from the 10 March pair
 (cipher word against copy word, with counts on f.14r), from the key 1 nomenclator, or only from context in the counted
 letters ("context", 15 signs, 3 of them found in the second look). Seen in the transcriptions: 74 distinct signs in
 letter A, 55 in letter B, 59 in the key letter (docs/_check_profile.py --measure).
@@ -108,14 +108,15 @@ checked the signs; the read share rests on these readings.
 
 decryption.txt is key.tsv applied to transcription.txt with nothing edited (decode.py). reading.md divides and
 punctuates it and marks every departure: `[abc]` letters the key does not give, `[abc?]` signs that give no word,
-`[..]` unread, `[Ǝ] [Ι] [ᛉ]` name signs without a value. `python docs/_replay.py eck1532mar`: 703 words with a key
-value, 672 exact (95.6 %), 26 marked, 0 unmarked, 3 unread, 8 open codes; units 3,286 of 3,303 exact; "reproduces
+`[..]` unread, `[Ǝ] [Ι] [ᛉ]` name signs without a value. `python docs/_replay.py eck1532mar`: 702 words with a key
+value, 678 exact (96.6 %), 19 marked, 0 unmarked, 2 unread, 9 open codes; units 3,293 of 3,306 exact; "reproduces
 (every difference marked)". The replay counts a word as exact when the reading keeps the key's letters inside a `[?]`
 mark; the strict count below does not.
 
-Strict count (every word carrying a mark is a hole; names with a value are read): letter A 433 cipher words, 39 holes,
-394 read (91.0 %); letter B 278 cipher words, 11 holes, 267 read (96.0 %); together 711, 50 holes, 661 read (93.0 %).
-Letter A is under 95 %, so the target is read in part. The holes are listed under Remaining gaps.
+Strict count (every word carrying a mark is a hole; names with a value are read): letter A 433 cipher words, 31 holes,
+402 read (92.8 %); letter B 278 cipher words, 8 holes, 270 read (97.1 %); together 711, 39 holes, 672 read (94.5 %).
+Letter A is under 95 %, so the target is read in part. Before Brice Dudout's review (below) the count was 661 of 711
+(93.0 %); his review's own figure, 402/433, 270/278, 672/711, is the same as this recount. The holes are listed under Remaining gaps.
 
 What the letters say (translation.md):
 
@@ -135,6 +136,28 @@ What the letters say (translation.md):
   from Saxony about the young [prince] of Württemberg, and in a postscript asks Philip to use the enclosed new cipher,
   "dan die izig verkert werden sol" (for the present one is to be changed).
 
+## Key sheet Nr. 294 and blind copies (Brice Dudout's review, 25 Dec 2026)
+
+From the review comment on PR #3872 (prepared with Claude agents for Brice Dudout; not rechecked here except where a
+doubt below says "image"):
+
+- **Key sheet.** HStAM Best. 3 Nr. 294, image 2: a loose sheet in the file of the 1532 Schweinfurt instruction,
+  catalogued "Chiffernschlüssel". It gives most letter signs of key.tsv with the same values, doubles (ff, ss, rr, ch,
+  ll), a row of nulls (among them `::`) and one name, Mentz (a loop at the foot, a stem and three bars). Of the 15
+  context-only signs it confirms A5, C1 and U3 (key.tsv cites it); it does not show ICH, K2, N3, N4, P3, R3, R4, R5, U4,
+  UND2 or W3; it has one l sign (L2 may be L1); it lacks the plain 4 (a), 7 (w) and sch, which rest on the 10 March pair.
+  The sheet's e cell is damaged; the review filled it with ɔ = e.
+- **Blind copies.** The review's agents had copied both letters blind (no plaintext) on 19-20 Dec 2026, before this PR.
+  Aligned with transcription.txt line by line (protocol hashed before the comparison): signs agreeing 0.867 and 0.845
+  (letter A, two copies), 0.898, 0.736, 0.694 (letter B, three copies), against at most 0.257 for 200 shuffled tables;
+  letters, the blind copy decoded with the sheet against key.tsv on this transcription, 0.838, 0.794, 0.836, 0.675,
+  0.618, against at most 0.247. The plaintext-guided transcription is largely borne out by copies made without the
+  plaintext. All readers are Claude models.
+- **Marked words.** Thirteen words were seen by the review and by a new blind reader given the shapes but no values or
+  text; they are taken into transcription.txt and reading.md (doubts below, "in the review"), giving the strict count
+  above. Of the words that were not marked, two change (dis → das, wegk → wege) and one goes the other way: "so"
+  (f.21r L06) is a sign with no value (Q10).
+
 ## Transcription doubts
 
 - ɔ / ϶ (A3 or E2) and 4 / crossed 4 (A1 or D1) (all pages) - read: by the word; checked: image, decode, transcription; the shapes are not separable on the binarised images (f.14r alignment and f.21v reader agree); about one word in ten depends on it.
@@ -143,13 +166,17 @@ What the letters say (translation.md):
 - P1 (f.21r L03 w5) - read: "enpfangen"; checked: image, decode, transcription; first read as N2 + A1; one P1 sign on the second look.
 - G1 (f.21r L03 w7 "solg") - read: G1; checked: image, decode, transcription; no CH sign written; the reading marks sol[ch].
 - U3 (f.21r L04 w5 "durub", L08 w6 "vosen") - read: U3; checked: image, decode, transcription; first read G1; neither word is German as keyed (sense: darob; grossen?); marked.
-- Q2 Q3 Q4 (f.21r L05 "fre[unt]lich", "vertr[e]ulich") - read: no value; checked: image, decode, transcription; both readers agree on the shapes and the words; the signs are seen once each.
-- K1 G1 O3 (f.21r L06 w1 "kgoeen") - read: as seen; checked: image, decode, transcription; the word with three small letters above it (a small a, a cross, a hook); makes no word; open.
-- LL (f.21r L06 w10, alone) - read: "[a]ll"; checked: image, decode, transcription; the three-barred ll sign standing alone; "und all in sachen" from the sense.
+- Q2 Q3 (f.21r L05 "fre[u]ndlich") - read: n, d; checked: image (in the review, not here), decode, transcription (the review's blind copies); first left without value; Brice Dudout's review of PR #3872 (25 Dec 2026, Claude agents; no person checked the signs): n and d are written, the u is not; marked fre[u]ndlich.
+- E1 (f.21r L05 "vertreulich") - read: E1 (μ); checked: image (in the review, not here), decode, transcription (the review's blind copies); first read as a small upsilon (Q4) with no value; the review reads it as μ.
+- K1 H1 O3 N4 E3 N2 (f.21r L06 w1 "khonen") - read: khonen; checked: image (in the review, not here), decode, transcription (the review's blind copies); first read K1 G1 O3 E1 E5 N1 ("kgoeen"); the review: π, o with a stroke, φ, forked Y, ⊓, 2. The three small letters written over the word are not explained.
+- A1 (f.21r L06 w7 "das") - read: A1 (plain 4); checked: image (in the review, not here), decode, transcription (the review's blind copies); first read I2 ("dis").
+- Q10 (f.21r L06 w8) - read: no value; checked: image (in the review, not here), decode, transcription (the review's blind copies); first read S1 O3 ("so"); the review: a two-barred cross with a small o attached, not + φ. Perhaps the other partisan elector (the review's guess); marked [..].
+- MENTZ (f.21r L06 w10, alone) - read: Mentz; checked: image (in the review, not here), decode, transcription (the review's blind copies); first read as the ll sign ("[a]ll"); the review: a loop at the foot, a stem and three bars, against two bars in "wolgefallen" just above, the name sign Mentz of the key sheet Nr. 294 (below). The three-barred LL of f.21r L26 ("alle", inside a word) is not affected.
 - NAME_V (f.21r L07 w4, L22 w5) - read: no value; checked: image, decode, transcription; a reversed E with a tail (second look; first read as V1); probably the election from the sense; not in key 1's list of name signs.
 - N4 (f.21r L10 w3, L13 w6, L17 w6, L20 w1, L28 w3) - read: n (dan, dan, khonen, trenen, danoch); checked: image, decode, transcription; first read as U2 or Q5; the second look separated the large forked Y from the small slanted y.
 - K2 (f.21r L13 w7 "kheiner", L17 w6, L28 w5) - read: one sign k; checked: image, decode, transcription; first read as K1 + E5 ("keheiner").
 - E2 (f.21r L14 w5 "versehen") - read: E2; checked: image, decode, transcription; first read U1.
+- E3 (f.21r L15 w7 "wege") - read: E3 (⊓); checked: image (in the review, not here), decode, transcription (the review's blind copies); first read K1 ("wegk").
 - NAME_KNOB (f.21r L15 w6) - read: no value; checked: image, decode, transcription; first read as the barred λ (Kayser); the second look: a tall wavy stem with two knobs, not the λ of L21 and f.21v L08, L11.
 - U1 (f.21r L16 w1 "durch") - read: U1; checked: image, decode, transcription; first read W1.
 - LL (f.21r L18 w5 "allers") - read: LL; checked: image, decode, transcription; first read G1 ("argers"); no clear word either way; marked.
@@ -158,41 +185,45 @@ What the letters say (translation.md):
 - E1 (f.21r L19 w6 "ainander") - read: E1; checked: image, decode, transcription; first read B1.
 - UNK (f.21r L20 w3) - read: unread; checked: image, decode, transcription; a solid blot, perhaps a struck sign.
 - I2 N2 E2 N2 (f.21r L22 w3 "inen"), D1 (L22 w7 "wirdet") - read: as given; checked: image, decode, transcription; first read I3 M1 E2 N2 and G1.
-- R5 R2 (f.21r L27 w8 "berrgt") - read: as seen; checked: image, decode, transcription; no word ("beredt"?); marked.
+- B1 E2 (f.21r L27 w8 "bewegt") - read: bewegt (B1 for w); checked: image (in the review, not here), decode, transcription (the review's blind copies); first read R5 R2 ("berrgt"); the review: ∀ μ ∀ ɔ g t.
 - F1 (f.21r L28 w5 "zubede[n]cken") - read: F1; checked: image, decode, transcription; both readers see the R where n is wanted.
 - NAME_I (f.21v L01, f.20v L02) - read: no value; checked: image, decode, transcription; a lone I-shaped sign; on f.20v first read as I1 (i); the one who wrote to the dukes about the English bishop; not in key 1's list.
 - S1 (f.21v L02 w5, alone) - read: "[s?]"; checked: image, decode; a lone + after "geschriben".
-- UNK (f.21v L04, L11, L26, L29; f.22r L04) - read: unread; checked: image, decode; binding or blots; im[e], gelim[p]fens and Re[..]minis[c]er[e] are marked.
-- E1/E5/K1 (f.21v L10 "erkleben") - read: as seen; checked: image, decode; no clear word; marked.
+- UNK (f.21v L11, L26, L29) - read: unread; checked: image, decode; binding or blots; gelim[p]fens is marked.
+- A3 (f.21v L04 "vertraut") and E6 (f.21v L04 "ime") - read: vertraut, ime; checked: image (here and in the review), decode, transcription (the review's blind copies); first read O3 and an unread sign; the review reads vertraut and ime; on the scan the sign is a ɔ with a stroke (the a of the key sheet) and the last a y-like hook.
+- R1 (f.21v L10 "erkleren") - read: R1; checked: image (in the review, not here), decode, transcription (the review's blind copies); first read B1 ("erkleben"); the review reads erkleren; on the scan the sign is a small closed loop, not clearly a V.
+- NULL, C1, E1 (f.22r L04 "Reminiscere") - read: Reminiscere, complete; checked: image (here and in the review), decode, transcription (the review's blind copies); first read with an unread sign after Re, G1 for c and an unread last sign; the review reads the 6-shaped c and the whole word; the small mark after Re is taken as no letter.
 - I3 M1 E2 (f.21v L16 "ime") - read: as seen; checked: image, decode; the sense wants ire; marked i[r]e.
-- L1 U1 H1 T1 S1 (f.21v L26 "luhts") - read: as seen; checked: image, decode; marked lu[f]ts ("vil lufts und zeit").
+- F1 (f.21v L26 "lufts") - read: F1 (R); checked: image (in the review, not here), decode, transcription (the review's blind copies); first read H1 ("luhts").
 - D1 + dot (f.20r L06 w1 "d.") - read: as seen; checked: image, decode; an abbreviation or a slip; marked.
-- G1 (f.20r L18 "unterfingen") - read: as seen; checked: image, decode; the sense wants unterfangen; marked.
+- A1 (f.20r L18 "unterfangen") - read: A1 (plain 4); checked: image (in the review, not here), decode, transcription (the review's blind copies); first read I2 ("unterfingen").
 - I3 I3, I2 D1 R1 (f.20r L22 "dreii idr") - read: as seen; checked: image, decode; two # signs where "drein" is wanted, and a word that makes no sense; marked.
-- O3 (f.20r L23 "piso") - read: as seen; checked: image, decode; an extra sign after "pis"; marked.
+- NULL (f.20r L23 "pis") - read: pis; checked: image (in the review, not here), decode, transcription (the review's blind copies); first read with an O3 after it ("piso"); the review: a small squashed sign is possible there, no letter.
 - BAYERN (f.20r L19, the Π sign) - read: Bayern (key 1's π with a hat); checked: image, decode; a large Π; the same shape opens the postscript as "Eure" (f.20v L13, read E5); "zwischen Ferdinand und Bayern" fits the sense; the shape match with key 1 is weaker than for the figures.
+- SCH I2 (f.20v L02 "zugeschikt") - read: zugeschikt; checked: image (here and in the review), decode, transcription (the review's blind copies); first read with an E2 between SCH and I2; on the scan there is none.
 - G1 I3 E3 SS E1 N1 (f.20v L06 "giessen") - read: as seen; checked: image, decode; sense open (geniessen would need an n); marked.
 
 ## Remaining gaps
 
-- letter A, 39 marked words (f.21r: [..]halb, ge[p]flegen, sol[ch], [e].f.g., [durub?], fre[unt]lich, vertr[e]ulich, [kgoeen?], [a]ll, [Ǝ] twice, [vosen?], [c]churfursten, [ᛉ], [allers?], verb[u]nten, furs[t]en twice, [..], verw[a]nten, [berrgt?], zubede[n]cken; f.21v: [Ι], [s?], vertr[a]ut, im[e], Kayser[s], abz[u]g, [erkleben?], [..], [R]egenspu[r]g, i[r]e, alsd[an], [se?], lu[f]ts, [..], zubedien[..], gelim[p]fens; f.22r: Re[..]minis[c]er[e]) - blocker: workable; a blind or human check of the signs, and the forms the clerk wrote for lost letters.
-- letter B, 11 marked words (f.20r: [d.?], vers[t]anden, unterf[a]ngen, drei[n], [idr?], pis[o?], halte[n], iungs[t]; f.20v: [Ι], zugesch[i]kt, [giessen?]) - blocker: workable; same.
-- name or matter signs without a value: NAME_V (twice, probably the election), NAME_I (twice), NAME_KNOB (once) - blocker: workable; not on key 1's list; a fuller transcription of the 10 March letter (f.14v-15v) or of other letters in this key may show them with the copy.
+- letter A, 31 marked words (f.21r: [..]halb, ge[p]flegen, sol[ch], [e].f.g., [durub?], fre[u]ndlich, [..] (Q10), [Ǝ] twice, [vosen?], [c]churfursten, [ᛉ], [allers?], verb[u]nten, furs[t]en twice, [..], verw[a]nten, zubede[n]cken; f.21v: [Ι], [s?], Kayser[s], abz[u]g, [..], [R]egenspu[r]g, i[r]e, alsd[an], [se?], [..], zubedien[..], gelim[p]fens) - blocker: workable; a blind or human check of the signs, and the forms the clerk wrote for lost letters.
+- letter B, 8 marked words (f.20r: [d.?], vers[t]anden, drei[n], [idr?], halte[n], iungs[t]; f.20v: [Ι], [giessen?]) - blocker: workable; same.
+- name or matter signs without a value: NAME_V (twice, probably the election), NAME_I (twice), NAME_KNOB (once), Q10 (once, f.21r L06, beside Mentz) - blocker: workable; not on key 1's list; a fuller transcription of the 10 March letter (f.14v-15v) or of other letters in this key may show them with the copy.
 - the rest of the key letter, f.14v-15v, and its copy f.16v-17 - blocker: workable; not transcribed sign by sign; it would test the key on more copy and may give the open signs.
 
 ## Escalation
 
 - [x] siblings: the leaves around the letters in Nr. 1450 (images 0015-0026) were opened; the 10 March letter in the same key has a clear copy and is the key source; Eck's letters in keys 1 and 3 are in ../eck1532 and ../eck1533.
 - [x] clear-pages: no clear copy or gloss of letters A and B on their leaves; images 0023-0026 were opened by the session that found the letters and hold none (its notes); the 10 March copy is used.
-- [x] known-keys: key 1 (sheet of 11 Feb 1532) and key 3 (Nr. 1452 sheet, ../eck1533) compared: different letter alphabets; key 1's name signs fit key 2 and are used (Sachsen, Ferdinand, Wirtenberg, Kayser, Bayern).
+- [x] known-keys: key 1 (sheet of 11 Feb 1532) and key 3 (Nr. 1452 sheet, ../eck1533) compared: different letter alphabets; key 1's name signs fit key 2 and are used (Sachsen, Ferdinand, Wirtenberg, Kayser, Bayern). A period sheet of key 2 itself, HStAM Best. 3 Nr. 294 image 2, was found in Brice Dudout's review of PR #3872 (25 Dec 2026, Claude agents; no person checked the signs) (see Key sheet Nr. 294 below).
 - [x] print: J. Wille, Philipp der Großmüthige von Hessen und die Restitution Ulrichs von Wirtemberg (1882), full OCR searched: cites the 10 March letter "(dechiffrirt)", not these two; Küch's inventory: a calendar entry, no decipherment; DECODE: no record; Tomokiyo: nothing. Deutsche Reichstagsakten, Jüngere Reihe 10 (Regensburg 1532) was not checked (not online) (PRIOR_ART.md).
 - [x] key-rebuild: the key was rebuilt from the 10 March pair (f.14r) and extended in context (15 signs); a second look at f.21r added N4, K2 and W3 and changed 22 words.
 - [x] retry: the 33 doubtful words of f.21r were looked at again on enlargements (second look); letter B's doubts were not looked at a second time.
 
 ## Open avenues
 
-- Transcribe f.14v-15v and align them with the copy f.16v-17: it would put the 15 context-only signs (A5, C1, ICH, K2, L2, N3, N4, P3, R3, R4, R5, U3, U4, UND2, W3) on copy evidence and may show NAME_V, NAME_I and NAME_KNOB.
-- A blind transcription of a few lines, made without the key or the expected German, is the useful next test: the transcription here was guided by the plaintext (Brice Dudout's review of PR #3872, 25 Dec 2026). Then a blind second transcription of f.20r-20v and f.21v, or a person's look at the doubtful signs on crops (the eck1532 rounds are the model).
+- Transcribe f.14v-15v and align them with the copy f.16v-17: it would put the 12 context-only signs the Nr. 294 sheet does not show (ICH, K2, L2, N3, N4, P3, R3, R4, R5, U4, UND2, W3) on copy evidence and may show NAME_V, NAME_I, NAME_KNOB and Q10.
+- Open the Nr. 294 key sheet here and copy it into this folder (Brice Dudout offered a TSV); it may give the name signs NAME_V, NAME_I, NAME_KNOB and Q10.
+- The blind copies of Brice Dudout's review (below) are model copies; a person's look at the doubtful signs on crops is still to do (the eck1532 rounds are the model).
 - f.20r L22 "aller bericht endhalten": taken as abstaining from any settlement (Bericht = Vergleich, FWB "bericht" sense 3, southern German legal usage), as Brice Dudout suggested; "report" is the other reading. The Emperor's offer to settle the Ferdinand-Bavaria disputes just before fits the settlement sense.
 - Deutsche Reichstagsakten, Jüngere Reihe 10 (Aulinger 1992), for the letters or their content.
 - The word glossed with three small letters (f.21r L06 w1) and the [Ǝ] sign.
@@ -207,7 +238,8 @@ via Arcinsys Hessen", as on eck1532.html. Images were fetched from digitalisate-
 
 ## Credits
 
-No outside person's work is used. Anthropic Claude Opus 5.5 sessions made the transcriptions, the alignment with the
+Brice Dudout's review of PR #3872 (with Claude agents) found the Nr. 294 key sheet, made the blind copies and
+corrected thirteen words; credit for the reading, the 10 March pair and the key table stays with this folder. Anthropic Claude Opus 5.5 sessions made the transcriptions, the alignment with the
 copy, the key table, the second look, the reading, the translation and this folder, at the direction of the project
 (Daniel Bourdeau). Prior work: catalogue entry 563 (Archivportal-D sweep), the key 1 folder ../eck1532 (William L. L.
 Williams V and others, whose key 1 nomenclator gives the names), J. Wille (1882).

@@ -12,11 +12,11 @@ The clear dating line and monogram on f.20v and a struck word on f.20r L17 are n
 
 ## Letter A: Regensburg, Wednesday after Reminiscere (28 February 1532), f.21r-22r
 
-Genediger furst und her, e.f.g. schreiben der handlung [..]halb, so Wilhalm vom Haber mit e.f.g. ge[p]flegen, habe ich an heut enpfangen, und sol[ch] [e].f.g. schreiben meinen g. herren angezeigt, [durub?] auch ire f.g. ein fre[unt]lich vertr[e]ulich wolgefallen haben. [kgoeen?] aber in keinen weg raten, dis so und [a]ll in sachen, die [Ǝ] betreffend, Wirtenberg ainiche unterhandlung zuzelassen sei, aus etlichen [vosen?] ursachen, und nemlich, das die zwen [c]churfursten parteisch unterhandler sein, dan die sachen wurden al irn personen nit wenig betreffen; aus dem volgt, das man auch mit inen nichts vertreulichs handlen mag, so man sich dan kheiner bericht getrosten mag, noch versehen khan. Ich nit gedencken, wie gelimpflich [ᛉ] wegk durch Sachsen e.f.g. und andere in aignen personen uf solchem tag gesucht werden khonen. Zu dem ist es [allers?] ein handlung die verb[u]nten chur und furs[t]en von ainander zutrenen und [..] vil zuzesagen und nichts zuverziehen, dan so der Kayser und Ferdinand das erlangen, dass inen die [Ǝ] zugelassen wirdet, in den andern sachen nichts verfolgen, aber dagegen; und dadurch verlieren die verw[a]nten chur und furs[t]en, die kunig Franckreich und Engelland, und ungern auch alle andere anhenger, und solten wol so pald auch wider e.f.g. [berrgt?] werden, welchs danoch wol zubede[n]cken ist. Dan ich wil e.f.g. nit pergen, das [Ι] meinen herren in disen tagen geschriben [s?] und angezeigt hat, wie der konig von Engelland einen bischof, so ime Engelland zum hochsten vertr[a]ut ist, zu im[e] geschikt und uf die handlung und werbung an si bede beschehen mit grossem vleis handlen lassen. Demnach mich bedungken wil, das pede konig allein uf des Kayser[s] abz[u]g us teutschen landen verziehen, und werden si alsdan mer dan hievor [erkleben?]. So ist [..] der Kayser an heut gein [R]egenspu[r]g ankhomen, und on zweifel wirdet er den reichstag anfahen, dan er eilt ser. Demnach zubesorgen, das meine g. herren solchen tag gein Koburg und noch weniger Frangkfort i[r]e rete, so in disem handel gepraucht werden, nit fuglich von iren g. schigken, und noch vil weniger den selben tag in eigner person den selben tag besuchen mogen. Wil man aber den handel mit fueg und gelimpf schieben, bedungkt mich nights ratsamers, dan das all handlung uf den reichstag geschoben werden, alsd[an] man mit e.f.g. rete handlen mues. Die [se?] selben haben alsdan vil lu[f]ts und zeit [..] die sachen zubedien[..] hindersich zupringen, verzug zemachen und fuglich aufzehalten und vil und vil mer gelim[p]fens, dan e.f.g. zuerhalten und zuerlangen. Meine herren werden auch Sachsen gleiche meinung morgen pei eigner post zuschreiben. Das alles wolte ich euren furstlichen genaden unterteniger meinung nit pergen. Datum mitwochs nach Re[..]minis[c]er[e].
+Genediger furst und her, e.f.g. schreiben der handlung [..]halb, so Wilhalm vom Haber mit e.f.g. ge[p]flegen, habe ich an heut enpfangen, und sol[ch] [e].f.g. schreiben meinen g. herren angezeigt, [durub?] auch ire f.g. ein fre[u]ndlich vertreulich wolgefallen haben. khonen aber in keinen weg raten, das [..] und Mentz in sachen, die [Ǝ] betreffend, Wirtenberg ainiche unterhandlung zuzelassen sei, aus etlichen [vosen?] ursachen, und nemlich, das die zwen [c]churfursten parteisch unterhandler sein, dan die sachen wurden al irn personen nit wenig betreffen; aus dem volgt, das man auch mit inen nichts vertreulichs handlen mag, so man sich dan kheiner bericht getrosten mag, noch versehen khan. Ich nit gedencken, wie gelimpflich [ᛉ] wege durch Sachsen e.f.g. und andere in aignen personen uf solchem tag gesucht werden khonen. Zu dem ist es [allers?] ein handlung die verb[u]nten chur und furs[t]en von ainander zutrenen und [..] vil zuzesagen und nichts zuverziehen, dan so der Kayser und Ferdinand das erlangen, dass inen die [Ǝ] zugelassen wirdet, in den andern sachen nichts verfolgen, aber dagegen; und dadurch verlieren die verw[a]nten chur und furs[t]en, die kunig Franckreich und Engelland, und ungern auch alle andere anhenger, und solten wol so pald auch wider e.f.g. bewegt werden, welchs danoch wol zubede[n]cken ist. Dan ich wil e.f.g. nit pergen, das [Ι] meinen herren in disen tagen geschriben [s?] und angezeigt hat, wie der konig von Engelland einen bischof, so ime Engelland zum hochsten vertraut ist, zu ime geschikt und uf die handlung und werbung an si bede beschehen mit grossem vleis handlen lassen. Demnach mich bedungken wil, das pede konig allein uf des Kayser[s] abz[u]g us teutschen landen verziehen, und werden si alsdan mer dan hievor erkleren. So ist [..] der Kayser an heut gein [R]egenspu[r]g ankhomen, und on zweifel wirdet er den reichstag anfahen, dan er eilt ser. Demnach zubesorgen, das meine g. herren solchen tag gein Koburg und noch weniger Frangkfort i[r]e rete, so in disem handel gepraucht werden, nit fuglich von iren g. schigken, und noch vil weniger den selben tag in eigner person den selben tag besuchen mogen. Wil man aber den handel mit fueg und gelimpf schieben, bedungkt mich nights ratsamers, dan das all handlung uf den reichstag geschoben werden, alsd[an] man mit e.f.g. rete handlen mues. Die [se?] selben haben alsdan vil lufts und zeit [..] die sachen zubedien[..] hindersich zupringen, verzug zemachen und fuglich aufzehalten und vil und vil mer gelim[p]fens, dan e.f.g. zuerhalten und zuerlangen. Meine herren werden auch Sachsen gleiche meinung morgen pei eigner post zuschreiben. Das alles wolte ich euren furstlichen genaden unterteniger meinung nit pergen. Datum mitwochs nach Reminiscere.
 
 ## Letter B: Regensburg, Tuesday after Judica (19 March 1532), f.20r-20v
 
-Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alhie zu Regenspurg undertenigklich endphangen und vernomen, und wie e.f.g. vernuft igklich alle sachen bedacht. Also und dergleichen haben meine herren dieselben [d.?] erwegen, wie on zweifel eur furstlich gnad aus derselben meiner herren andwort dem Sachsen gethan numals vers[t]anden haben. Und diweil solcher bewilligter tag vileicht mit fueg nit mer abgeschlagen werden mag, sonder von Sachsen und e.f.g. ersucht werden mues, und dan meine herren in eigner person nit komen, sonder taglichs sich darnach richten, sovil muglich ire rhete, den Weissenfelder oder mich, hinein zuverordnen, werden e.f.g. mereren bericht endphahen. Meine g. herren haben uf etliche kai. mt. schreiben mich alher verordnet. Also hat ir.m. sich unterf[a]ngen, in etlichen nachperlichen geprechen, so zwischen Ferdinand und Bayern lange zeit geschwebt, zuhandlen. Welche hendl also gestalt, das m.h. sich mit guetem fueg drei[n] [idr?] aller bericht endhalten mugen; aber pis[o?] uf dise stund ist der weg halben kein wort gemeldet worden, darinen sich m.h. als bestendige fursten halte[n] wurden. Weelchs alles e.f.g. ich uf mein iungs[t] schreiben nit verhalten hab wellen. Desglechen schike ich e.f.g. den brif von [Ι] m.h. zugesch[i]kt. Desvon Wirtenberg hab ich e.f.g. hievor angezeigt, was m.h. pisher ufgehalten hat. Und wiewol ich nit zweifel, m.h. werden sich unverweislichen halten und uf die mittel zu [giessen?] reden lassen werden, wil doch neben dem von neiten seien, das e.f.g. m.h. in meinem abwesen und zum furderlichsten uf mein iungst schreiben verstendigen, wes man sich pei Sachsen des iungen von Wirtenberg verstehen mogn. Bevilch mich e.f.g. Eure f. gnad wellen furter ingelegte ziffer preuchen, dan die izig verkert werden sol, und auch fertiger zuschreiben ist.
+Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alhie zu Regenspurg undertenigklich endphangen und vernomen, und wie e.f.g. vernuft igklich alle sachen bedacht. Also und dergleichen haben meine herren dieselben [d.?] erwegen, wie on zweifel eur furstlich gnad aus derselben meiner herren andwort dem Sachsen gethan numals vers[t]anden haben. Und diweil solcher bewilligter tag vileicht mit fueg nit mer abgeschlagen werden mag, sonder von Sachsen und e.f.g. ersucht werden mues, und dan meine herren in eigner person nit komen, sonder taglichs sich darnach richten, sovil muglich ire rhete, den Weissenfelder oder mich, hinein zuverordnen, werden e.f.g. mereren bericht endphahen. Meine g. herren haben uf etliche kai. mt. schreiben mich alher verordnet. Also hat ir.m. sich unterfangen, in etlichen nachperlichen geprechen, so zwischen Ferdinand und Bayern lange zeit geschwebt, zuhandlen. Welche hendl also gestalt, das m.h. sich mit guetem fueg drei[n] [idr?] aller bericht endhalten mugen; aber pis uf dise stund ist der weg halben kein wort gemeldet worden, darinen sich m.h. als bestendige fursten halte[n] wurden. Weelchs alles e.f.g. ich uf mein iungs[t] schreiben nit verhalten hab wellen. Desglechen schike ich e.f.g. den brif von [Ι] m.h. zugeschikt. Desvon Wirtenberg hab ich e.f.g. hievor angezeigt, was m.h. pisher ufgehalten hat. Und wiewol ich nit zweifel, m.h. werden sich unverweislichen halten und uf die mittel zu [giessen?] reden lassen werden, wil doch neben dem von neiten seien, das e.f.g. m.h. in meinem abwesen und zum furderlichsten uf mein iungst schreiben verstendigen, wes man sich pei Sachsen des iungen von Wirtenberg verstehen mogn. Bevilch mich e.f.g. Eure f. gnad wellen furter ingelegte ziffer preuchen, dan die izig verkert werden sol, und auch fertiger zuschreiben ist.
 
 ## Line by line
 
@@ -33,10 +33,10 @@ Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alh
 ⟦meinen g. herren angezeigt, [durub?] auch ire f.g. ein⟧
 
 ## f21r.L05
-⟦fre[unt]lich vertr[e]ulich wolgefallen haben.⟧
+⟦fre[u]ndlich vertreulich wolgefallen haben.⟧
 
 ## f21r.L06
-⟦[kgoeen?] aber in keinen weg raten, dis so und [a]ll⟧
+⟦khonen aber in keinen weg raten, das [..] und Mentz⟧
 
 ## f21r.L07
 ⟦in sachen, die [Ǝ] betreffend, Wirtenberg ainiche unterhandl-⟧
@@ -63,7 +63,7 @@ Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alh
 ⟦bericht getrosten mag, noch versehen khan.⟧
 
 ## f21r.L15
-⟦Ich nit gedencken, wie gelimpflich [ᛉ] wegk⟧
+⟦Ich nit gedencken, wie gelimpflich [ᛉ] wege⟧
 
 ## f21r.L16
 ⟦durch Sachsen e.f.g. und andere in aignen personen⟧
@@ -99,7 +99,7 @@ Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alh
 ⟦und ungern auch alle andere anhenger, und sol-⟧
 
 ## f21r.L27
-⟦-ten wol so pald auch wider e.f.g. [berrgt?]⟧
+⟦-ten wol so pald auch wider e.f.g. bewegt⟧
 
 ## f21r.L28
 ⟦werden, welchs danoch wol zubede[n]cken ist.⟧
@@ -114,7 +114,7 @@ Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alh
 ⟦wie der konig von Engelland einen bischof, so⟧
 
 ## f21v.L04
-⟦ime Engelland zum hochsten vertr[a]ut ist, zu im[e]⟧
+⟦ime Engelland zum hochsten vertraut ist, zu ime⟧
 
 ## f21v.L05
 ⟦geschikt und uf die handlung und werbung⟧
@@ -132,7 +132,7 @@ Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alh
 ⟦us teutschen landen verziehen, und werden⟧
 
 ## f21v.L10
-⟦si alsdan mer dan hievor [erkleben?].⟧
+⟦si alsdan mer dan hievor erkleren.⟧
 
 ## f21v.L11
 ⟦So ist [..] der Kayser an heut gein [R]egenspu[r]g⟧
@@ -180,7 +180,7 @@ Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alh
 ⟦mues. Die [se?] selben haben alsdan⟧
 
 ## f21v.L26
-⟦vil lu[f]ts und zeit [..] die sachen zubedien[..]⟧
+⟦vil lufts und zeit [..] die sachen zubedien[..]⟧
 
 ## f21v.L27
 ⟦hindersich zupringen, verzug zemachen und⟧
@@ -207,7 +207,7 @@ Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alh
 ⟦meinung nit pergen. Datum mitwochs⟧
 
 ## f22r.L04
-⟦nach Re[..]minis[c]er[e].⟧
+⟦nach Reminiscere.⟧
 
 ## f20r.L01
 ⟦Genediger furst und her, e.f.g. schreiben mir pei disem⟧
@@ -261,7 +261,7 @@ Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alh
 ⟦mich alher verordnet. Also hat ir.m.⟧
 
 ## f20r.L18
-⟦sich unterf[a]ngen, in etlichen nachperlichen⟧
+⟦sich unterfangen, in etlichen nachperlichen⟧
 
 ## f20r.L19
 ⟦geprechen, so zwischen Ferdinand und Bayern lange zeit⟧
@@ -276,7 +276,7 @@ Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alh
 ⟦drei[n] [idr?] aller bericht endhalten mugen;⟧
 
 ## f20r.L23
-⟦aber pis[o?] uf dise stund ist der weg⟧
+⟦aber pis uf dise stund ist der weg⟧
 
 ## f20r.L24
 ⟦halben kein wort gemeldet worden, darinen⟧
@@ -294,7 +294,7 @@ Genediger furst und her, e.f.g. schreiben mir pei disem poten gethan hab ich alh
 ⟦Desglechen schike ich e.f.g. den brif von⟧
 
 ## f20v.L02
-⟦[Ι] m.h. zugesch[i]kt.⟧
+⟦[Ι] m.h. zugeschikt.⟧
 
 ## f20v.L03
 ⟦Desvon Wirtenberg hab ich e.f.g. hievor angezeigt, was⟧

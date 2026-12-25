@@ -7,35 +7,35 @@
  },
  "word_basis": "cipher words",
  "words": {
-  "exact": 672,
+  "exact": 678,
   "i/y": 0,
-  "polyphony": 2,
-  "marked": 26,
+  "polyphony": 3,
+  "marked": 19,
   "silent": 0,
   "dropped": 0,
-  "unread": 3,
-  "no-value": 8,
+  "unread": 2,
+  "no-value": 9,
   "added": 0,
-  "counted": 703,
-  "exact_pct": 95.6,
-  "exact_iy_pct": 95.6,
-  "exact_iy_polyphony_pct": 95.9,
+  "counted": 702,
+  "exact_pct": 96.6,
+  "exact_iy_pct": 96.6,
+  "exact_iy_polyphony_pct": 97.0,
   "unmarked_pct": 0.0
  },
  "units": {
-  "exact": 3286,
+  "exact": 3293,
   "i/y": 0,
-  "polyphony": 2,
-  "marked": 15,
+  "polyphony": 3,
+  "marked": 10,
   "silent": 0,
   "dropped": 0,
   "unread": 0,
-  "no-value": 17,
+  "no-value": 12,
   "added": 0,
-  "counted": 3303,
-  "exact_pct": 99.5,
-  "exact_iy_pct": 99.5,
-  "exact_iy_polyphony_pct": 99.5,
+  "counted": 3306,
+  "exact_pct": 99.6,
+  "exact_iy_pct": 99.6,
+  "exact_iy_polyphony_pct": 99.7,
   "unmarked_pct": 0.0
  },
  "lines_without_reading": [],
@@ -47,39 +47,26 @@
  },
  "values_read_per_sign": {
   "G1": {
-   "g": 158,
+   "g": 157,
    "h": 1,
-   "r": 1,
-   "c": 1
+   "r": 1
   },
   "E2": {
-   "e": 300,
+   "e": 301,
    "u": 1
   },
   "F1": {
-   "f": 65,
+   "f": 66,
    "n": 1
   },
-  "H1": {
-   "h": 82,
-   "f": 1
-  },
-  "I2": {
-   "i": 121,
-   "a": 1
-  },
   "B1": {
-   "b": 62,
-   "w": 2,
+   "b": 61,
+   "w": 3,
    "p": 1
   },
   "A3": {
-   "a": 55,
+   "a": 56,
    "e": 1
-  },
-  "O3": {
-   "o": 29,
-   "a": 1
   },
   "M1": {
    "m": 86,
@@ -98,8 +85,13 @@
    "a": 1
   }
  },
- "most_values_on_one_sign": 4,
- "values_read_per_sign_3_times_or_more": {},
- "most_values_on_one_sign_3_times_or_more": 1,
+ "most_values_on_one_sign": 3,
+ "values_read_per_sign_3_times_or_more": {
+  "B1": {
+   "b": 61,
+   "w": 3
+  }
+ },
+ "most_values_on_one_sign_3_times_or_more": 2,
  "folding": "case, accents, punctuation dropped; u=v, i=j; i/y counted apart"
 }

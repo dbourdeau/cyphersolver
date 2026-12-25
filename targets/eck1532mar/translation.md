@@ -9,21 +9,21 @@ Ludwig X), whose chancellor Eck was.
 
 Gracious prince and lord. Your Grace's letter about the negotiation [?] that Wilhelm von Haber has conducted with Your
 Grace I received today, and I showed this letter of Your Grace to my gracious lords, [and?] their princely graces were
-pleased with it in a friendly and confidential way. [?] but in no way advise that in this and [all] matters concerning
-the [Ǝ] and Württemberg any mediation be admitted, for several [?] reasons, namely that the two electors are partisan
+pleased with it in a friendly and confidential way. But [they] can in no way advise that [?] and Mainz, in the matters
+concerning the [Ǝ], should admit Württemberg to any negotiation, for several [?] reasons, namely that the two electors are partisan
 mediators, since the matters would concern their own persons not a little; from which it follows that one cannot deal
 confidentially with them either, since one can then count on no [true] report from them, nor expect one. I cannot
-think how gently a [ᛉ] way could be sought through Saxony, Your Grace and others in person at such a diet. Besides, it
+think how gently [ᛉ] ways could be sought through Saxony, Your Grace and others in person at such a diet. Besides, it
 is [altogether?] a negotiation to separate the allied electors and princes from one another and to promise much and
 yield nothing; for if the Emperor and Ferdinand obtain that the [Ǝ] is conceded to them, [they will] pursue nothing in
 the other matters, but the opposite; and thereby the allied electors and princes, the Kings of France and England, and
-reluctantly all the other adherents too, would lose, and they would soon also be [turned?] against Your Grace, which is
+reluctantly all the other adherents too, would lose, and they would soon also be moved against Your Grace, which is
 well worth considering.
 
 For I will not hide from Your Grace that [Ι] has written and reported to my lords in these days how the King of England
 has sent to him a bishop who is most trusted by him in England, and has had the negotiation and suit made to them both
 pursued with great diligence. So it seems to me that both kings are only waiting for the Emperor to leave the German
-lands, and then they will [?] more than before. The Emperor arrived at Regensburg today, and no doubt he will open the
+lands, and then they will declare themselves more than before. The Emperor arrived at Regensburg today, and no doubt he will open the
 Reichstag, for he is in a great hurry. It is therefore to be feared that my gracious lords cannot suitably send their
 councillors who are used in this business to that diet at Coburg, and still less to Frankfurt, and much less attend that
 diet in person. But if the business is to be put off with good grounds and tact, nothing seems wiser to me than that all

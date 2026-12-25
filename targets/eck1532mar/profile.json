@@ -174,13 +174,22 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 3055 tokens, 68 types, de-1500s order 4: reading -1.992 per letter; random keys -5.147 (z 8.3); key annealed onto shuffled ciphertext best -3.218 (mean -3.245, z 61.6); annealer on the real text -2.155. Verdict: pass.",
+   "what": "Statistical validation (docs/_validate.py): 3135 tokens, 71 types, de-1500s order 4: reading -2.009 per letter; random keys -5.061 (z 7.8); key annealed onto shuffled ciphertext best -3.23 (mean -3.24, z 125.5); annealer on the real text -2.201. Verdict: pass.",
    "result": "worked"
   },
   {
    "date": "2026-12-25",
    "kind": "verification",
    "what": "Reading review by Brice Dudout (model review, assisted by Claude) on PR #3872: replay confirms 394/433 and 267/278 and the 15 context-only signs; grade B; suggested 'aller bericht endhalten' = abstain from any settlement (adopted in the translation, 'report' kept as the other reading) and a blind transcription of a few lines as the next test. He discloses earlier unvalidated work on the same letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Second review by Brice Dudout (model review, Claude agents) on PR #3872: a period key sheet of key 2, HStAM Best. 3 Nr. 294 image 2, gives most letter signs with the same values and the name Mentz, and confirms 3 of the 15 context-only signs (A5, C1, U3); five blind copies made 19-20 Dec 2026 without the plaintext agree with transcription.txt on 0.69-0.90 of signs (shuffled tables at most 0.26). Thirteen marked words corrected from his readings and a blind shape reader (vertreulich, khonen, Mentz, bewegt, vertraut, ime, erkleren, lufts, Reminiscere, unterfangen, pis, zugeschikt, fre[u]ndlich), two unmarked words changed (das, wege), one word made an open sign (Q10, first read 'so'). Five of the words were looked at on the scans here (f.21v L04, L10, f.22r L04, f.20v L02); the rest follow the review. Replay reproduces, 678 of 702 exact; strict count 672 of 711 (94.5%), the same as his figure.",
    "result": "worked"
   }
  ],
@@ -189,31 +198,31 @@
    "date": "2026-12-25",
    "model": "de-1500s",
    "file": "validation.tsv",
-   "tokens": 3055,
-   "types": 68,
-   "tokens_per_type": 44.93,
-   "score": -1.992,
+   "tokens": 3135,
+   "types": 71,
+   "tokens_per_type": 44.15,
+   "score": -2.009,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -5.147,
-     "sd": 0.38,
-     "max": -4.237,
-     "z": 8.3,
+     "mean": -5.061,
+     "sd": 0.393,
+     "max": -4.179,
+     "z": 7.8,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -3.245,
-     "sd": 0.02,
-     "max": -3.218,
-     "z": 61.6,
+     "mean": -3.24,
+     "sd": 0.01,
+     "max": -3.23,
+     "z": 125.5,
      "p": 0.1429
     }
    },
-   "power": -2.155,
+   "power": -2.201,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -1.992; polyphony 0.0; 265 unread tokens left out; annealer on the real text from random keys reached -2.155"
+   "notes": "claimed per-occurrence score -2.009; polyphony 0.0; 183 unread tokens left out; annealer on the real text from random keys reached -2.201"
   },
   "class": "read in part",
   "key": "recovered",
@@ -238,6 +247,20 @@
     "note": "the table of key 1 (targets/eck1532/key.tsv, with Google Gemini and Anthropic Claude), whose name signs were taken over into key 2",
     "date": "2026-12-25",
     "source": "targets/eck1532/key.tsv"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "review of PR #3872 with Claude agents: found the period key sheet of key 2 (HStAM Best. 3 Nr. 294 image 2), compared five blind copies of both letters with the transcription, and corrected thirteen marked words and three others",
+    "date": "2026-12-25",
+    "source": "PR #3872 review comment"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "the key sheet HStAM Best. 3 Nr. 294 image 2 (Chiffernschlüssel) of Eck's second key",
+    "date": "2026-12-25",
+    "source": "PR #3872 review comment"
    }
   ],
   "contribution": [
@@ -245,35 +268,35 @@
    "key recovered"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.93,
+  "fraction_read": 0.945,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Strict count over reading.md aligned with transcription.txt, cipher words: 711 words, 50 carrying a mark (supplied or corrected letters, words that give no sense, unread signs, name signs without a value), 661 read; docs/_replay.py: 672 of 703 valued words exact, 26 marked, 0 unmarked.",
+  "fraction_read_source": "Strict count over reading.md aligned with transcription.txt, cipher words: 711 words, 39 carrying a mark (supplied or corrected letters, words that give no sense, unread signs, name signs without a value), 672 read; docs/_replay.py: 678 of 702 valued words exact, 19 marked, 0 unmarked. After Brice Dudout's review of PR #3872 (13 words corrected from the HStAM Best. 3 Nr. 294 key sheet and blind copies); his own figure is the same.",
   "codes_open": {
-   "open": 3,
-   "total": 9,
-   "tokens_open": 5
+   "open": 4,
+   "total": 11,
+   "tokens_open": 6
   },
   "gaps": [
    {
-    "item": "letter A: 39 marked words (NOTES.md, Remaining gaps)",
+    "item": "letter A: 31 marked words (NOTES.md, Remaining gaps)",
     "blocker": "workable",
-    "detail": "a blind or human check of the signs; the clerk's forms for lost letters."
+    "detail": "a person's check of the signs; the clerk's forms for lost letters."
    },
    {
-    "item": "letter B: 11 marked words (NOTES.md, Remaining gaps)",
+    "item": "letter B: 8 marked words (NOTES.md, Remaining gaps)",
     "blocker": "workable",
-    "detail": "a second transcription of f.20r-20v."
+    "detail": "a person's check of the signs on f.20r-20v."
    },
    {
-    "item": "name or matter signs without a value: NAME_V (twice), NAME_I (twice), NAME_KNOB (once)",
+    "item": "name or matter signs without a value: NAME_V (twice), NAME_I (twice), NAME_KNOB (once), Q10 (once)",
     "blocker": "workable",
-    "detail": "not on key 1's list; the rest of the 10 March letter with its copy may show them."
+    "detail": "not on key 1's list; the Nr. 294 key sheet or the rest of the 10 March letter with its copy may show them."
    },
    {
     "item": "f.14v-15v of the key letter and its copy not transcribed",
     "blocker": "workable",
-    "detail": "would put the 15 context-only signs on copy evidence."
+    "detail": "would put the 12 context-only signs the Nr. 294 sheet does not show on copy evidence."
    }
   ],
   "texts": [
@@ -286,9 +309,9 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.91,
+    "read_share": 0.928,
     "cipher_words": 433,
-    "holes": 39,
+    "holes": 31,
     "summary": "Written the day the Emperor came to Regensburg: the Bavarian dukes approve Philip's dealings through Wilhelm von Haber but will admit no mediation by the two partisan electors; the Emperor and Ferdinand would gain the [Ǝ] (probably the election) and do nothing else; the King of England has sent a trusted bishop; the dukes cannot send councillors to Coburg or Frankfurt and want everything put off to the Reichstag.",
     "reading_review": {
      "grade": "B",
@@ -306,9 +329,9 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read",
-    "read_share": 0.96,
+    "read_share": 0.971,
     "cipher_words": 278,
-    "holes": 11,
+    "holes": 8,
     "summary": "The dukes have answered Saxony; the agreed diet perhaps can no longer be refused and must be attended by Saxony and Hesse, and the dukes will send councillors (Weissenfelder or Eck); the dukes have sent Eck to Regensburg on the Emperor's letters, and the Emperor has undertaken to settle the long neighbourly disputes between Ferdinand and Bavaria; Eck asks what Saxony intends about the young prince of Württemberg, and in a postscript tells Philip to use the enclosed new cipher, for the present one is to be changed.",
     "reading_review": {
      "grade": "B",
