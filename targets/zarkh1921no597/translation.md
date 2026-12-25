@@ -1,0 +1,3 @@
+# Translation: Zarkh (via Viktor Kopp) to Andrey Lezhava, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 597 urgently requesting 80 million German marks for impending industrial and agricultural machinery order payments (CAW-WBH I.301.8.660/2 pp. 36-37, catalogue 9000)
+
+For Lezhava. In view of impending urgent large payments on orders 54, 68, 74, 97, 80, 28/96/6, 109, 104, 113, 114, 123, 129, 151, 131-26, as well as on old orders for agricultural machinery, we request instructions for an urgent transfer to us of eighty million marks. It is necessary to hurry with the transfer, otherwise the shipment of goods will be halted, large port charges will mount, and chartered steamers will incur losses. Telegraph. 2 July. No. 182/a. Zarkh.
