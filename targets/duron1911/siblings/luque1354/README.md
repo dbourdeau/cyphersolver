@@ -87,3 +87,5 @@ Transcription by an AI agent from the CEHM images; the two leaves agree in every
 agent. No person has checked them. Printed histories of the campaign (Sánchez Lamego) were not searched. No claim of first reading.
 
 Credits: Bernardo Montalvo (key of `guerra1911`, Zenodo deposit), Andrew Beling (transcriptions of the 1557.1 cards). Work by Claude agents for Brice Dudout, 25 Dec 2026.
+
+Provenance: on 25 December 2026 the quotation was compared again with page 331 of the PDF, opened in a web browser, by Claude. An earlier copy had been fetched by a script; it served our local work only and is not republished.
