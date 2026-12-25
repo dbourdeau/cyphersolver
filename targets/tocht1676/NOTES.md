@@ -151,6 +151,18 @@ eight values derived here. It would meet the floor only if Za^r were shown to be
 nulls and o = i were accepted as key values. No outside reading found (round 18 prior-art search); Dudout's partial of
 8 Dec 2026 read about 20% of the words. Not a contributed DECODE transcription to send until Muthana03 agrees.
 
+## Third letter in the same code: States General to Van der Tocht, 2 April 1677 (NL-HaNA 1.01.02 inv. 3965)
+
+Added 25 Dec 2026 (Brice Dudout, with AI agents), folder `pair1677_inv3965/` (README there). A draft of the secret minutes of
+the States General, "Heere van der Tocht, 2e April 1677", scans 3 right and 4 left: three underlined passages of the draft and,
+in the margin, the same passages in cipher (236 groups). The underlined draft is the plain text of the time, so the text is
+already known; the pair adds key values. The published tocht1676 keys (K1, key7274, v4) read it: of 61 non-title words, 44
+decode exactly, 10 lack a value, 3 differ, 3 have an uncertain clear word. A frozen, timestamped test (one run) gave character
+agreement 0.810 against a best shuffled control of 0.276; its criterion (>= 0.85 and >= control + 0.30) is **not met** on the
+first condition, so the shared code is an analysis, not a validated result. Values given here and not in K1 or key7274:
+4 q, 18 x, 80 w, 86 p, 56 i, 407 mogen, 430 werden, 318 heeren (uncertain); 6 = l twice (K1 l, key7274 d). Images were
+1,100 px only; one copy of the cipher.
+
 ## Remaining gaps
 
 - *duysent*, first group blotted (?38/58) - blocker: illegible; the gloss writes the word over it, and the other six groups spell -uysent
@@ -160,6 +172,8 @@ nulls and o = i were accepted as key values. No outside reading found (round 18 
 - 7274 values resting on this letter alone: nulls 99 and 100, o = i - blocker: workable; a glossed occurrence on the pages not yet learned would confirm them
 
 ## Escalation
+
+- [x] siblings: the States General draft of 2 April 1677 (1.01.02 inv. 3965), cipher beside its underlined clear, aligned with the published keys (25 Dec 2026, `pair1677_inv3965/`); full-size scans not yet read.
 
 - [x] siblings: scan 0087 (same sender, August 1676, glossed) gave the key, by the contributor; seen on his crop 10 Dec 2026.
 - [x] clear-pages: the gloss over the cipher on 0108 left is the decipherment; seen on the contributor's crop 10 Dec 2026.

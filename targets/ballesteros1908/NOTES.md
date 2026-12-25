@@ -2,10 +2,10 @@
 
 Status: read in part, open avenues
 
-**Read in part · 280 of 298 cipher words** (0.940, strict count of the read bar, 24 Dec 2026). All nineteen cipher
-telegrams decode to plain Spanish; 17 of them meet the read bar (six by the short-text floor), B32 and B68 are read in
-part with three holes each. The pre-registered held-out test **failed its absolute bar** (0.840 < 0.85) while clearing the
-margin over shuffled keys by +0.403. One person compared nine doubtful figures with samples (`review_sheet.tsv`); every
+**Read in part · 283 of 298 cipher words** (94.97%, strict count of the read bar, 25 Dec 2026), under the 95% bar (284
+needed). All nineteen cipher telegrams decode to plain Spanish; 18 of them meet the read bar (six by the short-text floor),
+B32 is read in part with three holes. The pre-registered held-out test **failed its absolute bar** (0.840 < 0.85) while clearing the
+margin over shuffled keys by +0.403. One person compared sixteen doubtful figures with samples (two sheets, `review_sheet.tsv`); every
 other transcription is one pass by a model. Key: partial (K1, 60 values; 37, 12, 25, 46, 50 open).
 
 ## The documents
@@ -86,14 +86,14 @@ All transcriptions are one pass by a model. Probable words, by telegram (state o
   `transcription.txt` is hashed and keeps the first readings (57, 57, 61, 57?, 43? 54?), so `texts/decryption_*.txt` do too. In
   *avisó*, *visité* and *pistolas* the stroke above the figure may belong to the 5 before it. The 61 of *listos* was the only 61 in the
   transcription, so the key value 61 = y now rests on nothing and is withdrawn (`key.tsv` is hashed and left as frozen).
-- B02: *movimiento* (29 = j for i).
-- B09: *promueve* (38 n for 58 v?).
-- B32: *cincuenta* (53 for 55), *sección* (32 for 39), both figures confirmed on the review sheet, so slips of the cipher; *herido* (43? for 40).
+- B02: *movimiento* (29 = j for i; figure confirmed on sheet 225).
+- B09: *promueve* (38 n for 58 v; figure confirmed on sheet 225).
+- B32: *cincuenta* (53 for 55), *sección* (32 for 39), both figures confirmed on the review sheet, so slips of the cipher; *herido* (43 for 40; figure confirmed on sheet 225).
 - B34: *conocimiento* (19 for 39, figure confirmed). B44: *bandoleros* (cipher gives "indoleros").
 - B46: *Gaudencio*, *Maese* (names, not checked elsewhere), *escribió* ("eescribió"), *verbalmente* (18 doubled).
 - B54: *Pavía* (decodes cleanly, place not identified), preceded by ‹74›, a group outside the table (7 4?).
-- B68: *cincuenta*, *individuos* (‹72?› and 6 where "a i" are needed), *distrito* (28?).
-- B70: *encuéntranse* (one illegible struck group), *gente* (27? for 21). B97: *plaza* (final a omitted).
+- B68: *cincuenta*, *individuos* (‹72?› and 6 where "a i" are needed). *distrito* (28) read since sheet 225.
+- B70: none since sheet 225 (the struck group of *encuéntranse* is 8, *gente* has 22). B97: *plaza* (final a omitted).
 - B88: the clear words are "Hoy salgo C." (first read as "Hay algo C", corrected on the scan, 22 Dec 2026), then "on {treinta} ‹y› tres
   presos": groups 5 3 / 4 84 uncertain; the note at the foot of the page gives "treinta y tres pres.".
 - HOLD: *pequeños* (37 = ñ, new value).
@@ -128,25 +128,44 @@ An escalation pass by this project; the credits above (bourdeau, the pencil of t
   group 74, 1 on value 37. Keeping the supplied words out of the reading would give 280 of 295 (0.949) and leave B32 and
   B68 under the bar, so it would not change the class; they are kept as holes.
 
+## Review sheet 225, 25 Dec 2026 (a person, one pass)
+Brice Dudout, who directed this work, was shown seven of the doubtful figures framed and enlarged, each with one sample of
+every figure 0-9 cut from the same telegram and "none / illegible", mixed with ten sure figures as controls. No value or
+word was shown; he answered "not seen" to whether he had seen the expected reading (he had filled the sheet of 22 December,
+on other places, and the readings are published). The rule (`verification/sheet225-RULE.md`, in French) was written and
+hashed before the page was built and before any answer; it was written by a Claude agent (Opus 5.6) that knew the
+readings. Answers as copied: `verification/sheet225-answers.txt`; question order and controls: `sheet225-key.tsv`.
+- Controls: **10 of 10** (the rule asked for 9).
+- *distrito* (figures 2 and 8, group 28), *gente* (2, group 22), *encuéntranse* (8): accepted, three words gained.
+- *movimiento* (9), *promueve* (3), *herido* (3): the reader saw the figure already transcribed; they stay holes.
+- Not asked, dropped beforehand: *cincuenta* and *individuos* (they need a separation of figures that a one-figure sample
+  cannot show).
+- Read count: **280 of 298 before, 283 of 298 after** (94.97%). B68 11 to 12 of 14 (now read under the short-text floor,
+  2 holes), B70 11 to 13 of 13. B32 stays at 16 of 19.
+- Limits: 150 dpi renderings; boxes and samples chosen by a non-blind agent; stray dots or strokes painted out in some
+  samples (never in a figure to be read); hashes and file times only, no external timestamp. Seven signs is under the
+  eight that `sign_check` needs, so none is recorded. No second sheet will be made on these places.
+The key, the hashed transcription, the decryption files and the failed held-out test are unchanged.
+
 ## Transcription doubts
-- 29 (B02, movimiento) - read: 29 = j for i; checked: image, decode; a 27 or 28 would give the word; not settled
-- 38 (B09, promueve) - read: 38 = n for v; checked: image, decode; 58 would give the word; not settled
-- 43? (B32, herido) - read: 43 = p for o; checked: image, decode; 40 would give the word; not settled
+- 29 (B02, movimiento) - read: 29 = j for i; checked: image, decode, review sheet 225 (a person); slip of the cipher
+- 38 (B09, promueve) - read: 38 = n for v; checked: image, decode, review sheet 225; slip of the cipher
+- 43? (B32, herido) - read: 43 = p for o; checked: image, decode, review sheet 225; slip of the cipher
 - 53, 32 (B32, cincuenta, sección) - read: as written; checked: image, decode, a person's review sheet (22 Dec 2026); slips of the cipher
 - 19 (B34, conocimiento) - read: 19 = f for n; checked: image, decode, review sheet; slip of the cipher
 - 51/57, 45 57, 61 (B02 avisó, visité, listos; B09 pistolas; B32 ataque) - read: 51 = s, 45 57 = qu; checked: image, decode, review sheet (a person); settled
 - 72?, 6 (B68, cincuenta individuos) - read: 72 outside the table, 6 = c for i; checked: image, decode; not settled
-- 28? (B68, distrito) - read: 28 = i; checked: image, decode; doubtful figure; not settled
-- 27? (B70, gente) - read: 27 = i for g; checked: image, decode; 21 would give the word; not settled
-- ?? (B70, encuéntranse) - read: one struck group, illegible; checked: image, decode; not settled
+- 28? (B68, distrito) - read: 28 = i; checked: image, decode, review sheet 225 (a person); settled
+- 27? (B70, gente) - read: 22 = g on review sheet 225 (first pass 27?); checked: image, decode, a person; settled
+- ?? (B70, encuéntranse) - read: 8 = a on review sheet 225; checked: image, decode, a person; settled
 - 74? (B54, before Pavía) - read: 74, outside the table (7 4?); checked: image (24 Dec 2026, "74.43" with no clear space), decode; not settled
 - 5? 3? 4? 84? (B88) - read: as written; checked: image (24 Dec 2026), decode (o n c b r e i n t c, 84 outside the table), the pencil of the time and the note at the foot; the words come from the note
 - 37 (HOLD, pequeños) - read: 37; checked: image, decode; value seen once, not in K1
 
 ## Remaining gaps
-- doubtful figures: movimiento (B02), promueve (B09), herido (B32), cincuenta, individuos, distrito (B68), gente, encuéntranse (B70), 8 holes - blocker: workable; a blind second transcription by a person at these points; an AI re-reading is not blind and gives probable words only; herido and one word of B68 would put B32 and B68 under the short-text floor
+- doubtful figures: cincuenta, individuos (B68), 2 holes - blocker: workable; a person reading the form may tell how the figures of the group read as 72 separate; B68 already meets the read bar by the short-text floor
 - group 74 before Pavía (B54) - blocker: workable; a person reading the form may tell 7 4 from 74; no other occurrence
-- slips of the cipher and omissions: cincuenta, sección (B32), conocimiento (B34), bandoleros (B44), plaza (B97); words supplied for sense [y] (B28), [a] (B46, B61), 8 holes - blocker: no-key-material; the figures are on the form as read (three confirmed by a person), and the sender's drafts are not in the file
+- slips of the cipher and omissions: movimiento (B02), promueve (B09), cincuenta, sección, herido (B32), conocimiento (B34), bandoleros (B44), plaza (B97); words supplied for sense [y] (B28), [a] (B46, B61), 11 holes - blocker: no-key-material; the figures are on the form as read (six confirmed by a person), and the sender's drafts are not in the file
 - pequeños (HOLD, value 37); values 12, 25, 46, 50 never seen - blocker: no-key-material; every other cipher telegram of exp. 14710 uses another key, and no other 1908 Juárez cipher was found on Memórica
 
 ## Escalation

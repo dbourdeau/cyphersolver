@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "target": "lutovinov1921no364",
+  "title": "Yuri Lutovinov (Boris Stomonyakov) to Georgy Chicherin for Leonid Krasin, Berlin to Moscow, 12 May 1921: SWET Radiogram Nr 364 urgently requesting figures on Russian exportable commodities ahead of a conference with German industrial leaders (CAW-WBH I.301.8.660/4 pp. 125-126, catalogue 9105)",
+  "documents": [
+    {
+      "id": "caw-660-4-p125-126",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 125-126",
+      "date": "1921-05-12",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 125-126 in I_301_8_660_4.pdf."
+      },
+      "length": {
+        "tokens": 114,
+        "distinct": 113,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 125-126, preserving all 114 groups verbatim including opener 02084 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit Russian letter and syllable substitution table (96 alphabetic/digraph values plus 90='.' and 84='\"', frozen SHA-256 7d0a1868... from targets/swet1921/key.tsv) superenciphered by 29-column SWET Order 033 permutation [13, 21, 16, 2, 5, 22, 8, 25, 9, 15, 19, 6, 23, 0, 12, 18, 20, 26, 1, 4, 3, 10, 14, 27, 11, 28, 7, 17, 24] over 522 payload digits (261 pairs), framed with opener 02084, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 3 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged (zero cells modified) together with 29-column SWET Order 033 permutation [13, 21, 16, 2, 5, 22, 8, 25, 9, 15, 19, 6, 23, 0, 12, 18, 20, 26, 1, 4, 3, 10, 14, 27, 11, 28, 7, 17, 24]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 114 groups from I_301_8_660_4.pdf pp. 125-126, aligned 25-group counters and dual SWET decimal indicators, applied 29-column SWET Order 033 permutation [13, 21, 16, 2, 5, 22, 8, 25, 9, 15, 19, 6, 23, 0, 12, 18, 20, 26, 1, 4, 3, 10, 14, 27, 11, 28, 7, 17, 24] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 114 handwritten 5-digit groups and clear Polish/German radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 125-126.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 033 (width 29) and 522 payload digits (261 pairs, terminal zero fill = 3).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 522 payload digits via 29-column SWET Order 033 permutation [13, 21, 16, 2, 5, 22, 8, 25, 9, 15, 19, 6, 23, 0, 12, 18, 20, 26, 1, 4, 3, 10, 14, 27, 11, 28, 7, 17, 24] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 49/57 exact Russian words (85.96%) and 251/261 exact scored pairs (96.2%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls on a strictly disjoint Russian Cyrillic corpus: 96-cell table permutation (z = 8.10, 0/5000 exceedances), 29-column transposition permutation (z = 11.53, 0/5000 exceedances), and 522-digit stream permutation (z = 11.49, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 29-column SWET Order 033 permutation [13, 21, 16, 2, 5, 22, 8, 25, 9, 15, 19, 6, 23, 0, 12, 18, 20, 26, 1, 4, 3, 10, 14, 27, 11, 28, 7, 17, 24]; 49 of 57 cipher words are exact (85.96%, 251/261 scored pairs exact = 96.2%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (49/57 exact words = 86.0%, 251/261 exact pairs = 96.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 8.10 / 11.53 / 11.49, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET Russian 2-digit substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868...), SWET framing/indicator specification, and SWET Order 033 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 125-126"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9105"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 114 groups from I_301_8_660_4.pdf pp. 125-126, aligned SWET counters and dual indicators, applied 29-column SWET Order 033 permutation [13, 21, 16, 2, 5, 22, 8, 25, 9, 15, 19, 6, 23, 0, 12, 18, 20, 26, 1, 4, 3, 10, 14, 27, 11, 28, 7, 17, 24] with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
+      }
+    ],
+    "fraction_read": 0.8596,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 29-column Order 033: 49 of 57 cipher words exact (85.96%), 8 marked, 0 unmarked (251/261 scored pairs exact = 96.2%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-4-p125-126",
+        "label": "Yuri Lutovinov (Boris Stomonyakov) to Georgy Chicherin for Leonid Krasin, Berlin to Moscow, 12 May 1921: SWET Radiogram Nr 364 urgently requesting figures on Russian exportable commodities ahead of a conference with German industrial leaders (CAW-WBH I.301.8.660/4 pp. 125-126, catalogue 9105)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "state": "read in part",
+    "reading_review": {"grade": "B", "by": "PR review of #3097 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the list of goods for export. 49 of 57 words exact, the rest repaired in brackets."},
+        "read_share": 0.859649,
+        "cipher_words": 57,
+        "holes": 8,
+        "summary": "Boris Stomonyakov (transmitted via Lutovinov as Berlin-Moscow SWET Nr 364 on 12 May 1921, cross-referencing his 3 May dispatch Nr 329, catalogue #6483) urgently asks Foreign Trade Commissar Leonid Krasin for the categories and approximate quantities of Russian export commodities available over the coming months ahead of an upcoming conference with German industrialists."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "8 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 125-126 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ]
+  }
+}

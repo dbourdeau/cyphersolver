@@ -1,0 +1,3 @@
+# Translation: Zarkh and Jacob Reich ('Thomas') via Viktor Kopp to Moscow NKID and Mikhail Kobetsky, Berlin to Moscow, 8 July 1921: Bilingual SWET Radiogram Nr 618 on Sonnenbrenner airfield searchlight samples and Comintern delegation notices (CAW-WBH I.301.8.660/2 p. 65, catalogue 6343)
+
+Your No. 1966/3971 of 2 July. Krach's Sonnenbrenner units were purchased as samples. These are searchlights for illuminating airfields. No. 1940. Zarkh. Paragraph, in German [enciphered under the SWET-Latin table in the same 22-column Order 098 grid]: 'To Kobetsky, German Delegation: the Munich district asks Mrs. Eisenberger to return immediately due to her husband's illness. Thomas. To Kobetsky: Dmitrova is in Vienna and does not intend to travel to Moscow. Thomas.'

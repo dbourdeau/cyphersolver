@@ -1,5 +1,5 @@
 import re,json,difflib
-P="/Users/bdudout/Documents/cypher/dechiffrements-europe/rusdorf-clm10421/"
+P="$WORK/rusdorf-clm10421/"
 src=open(P+"A-v73-77-HD/compare.py").read()
 # A : meme lecture que compare.py ; B : relu avec mots clairs pour les series
 g={}; exec(src.split("tot=0;eq=0")[0],g)

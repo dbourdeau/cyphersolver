@@ -38,3 +38,5 @@ nothing; line I has 27 letters, and 11039 g04 asks for letter 34 of line I.
 
 Whether the key identification drew on Sinagra's sheet is not recorded: the Gemini agent knew of the pamphlet (above,
 first version of this file) and reported the sheet without naming Byron.
+
+Letters added on 25 Dec 2026 (issue #3618): the edition prints the numbers bare (page images seen); warrofua found no earlier reading in the issues and pull requests of this project. DECODE and Tomokiyo were not checked.

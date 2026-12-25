@@ -1,6 +1,6 @@
 # English Translation: R0000913_00185 (Pre-Registered Holdout Spread, Riga, 7 April 1707 — 00185L–R)
 
-Seven words left bracketed after the holdout (credit, brief, publice, mir twice, solte, also) are filled here, as in `reading_00185.md`, after the blind-read contemporary gloss of the duplicate confirmed them under the pre-registered v2 test of 17 December 2026 (`NOTES.md` section 5). `[682]`, `[442]` and `[632]` keep their earlier probable values in brackets: the gloss reads them as *will*, *allezeit* and *Fürst* (`NOTES.md` section 5.4).
+Seven words left bracketed after the holdout (credit, brief, publice, mir twice, solte, also) are filled here, as in `reading_00185.md`, after the blind-read contemporary gloss of the duplicate confirmed them under the pre-registered v2 test of 17 December 2026 (`NOTES.md` section 5). `[682]`, `[442]` and `[632]` keep their earlier probable values in brackets: the gloss reads the first two as *will* and *allezeit*, and it confirms *printz* for `632` (`NOTES.md` section 5.4, corrected 24 December 2026).
 
 ... shall [do/be].
 

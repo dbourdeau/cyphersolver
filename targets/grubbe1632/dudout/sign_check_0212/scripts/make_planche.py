@@ -4,15 +4,15 @@ Règle : ../REGLE-SELECTION.md + ../spec.json (hachés AVANT, REGLE-SELECTION.sh
 🔴 Images Riksarkivet : PRIVÉES. Sorties sur SPOF_2 + _planches-serve (réseau local) seulement ; jamais dans un dépôt, une PR ou le site.
 Copie adaptée de cobham-1588/planche-0212/scripts/make_planche.py.
 Lancement (python3 -I ignore le site utilisateur, où est Pillow) :
-python3 -I -c "import sys,runpy;sys.path.append('/Users/bdudout/Library/Python/3.9/lib/python/site-packages');sys.argv=sys.argv[1:];runpy.run_path(sys.argv[0],run_name='__main__')" make_planche.py [spec.json]"""
+python3 -I -c "import sys,runpy;sys.path.append('$WORK/python/site-packages');sys.argv=sys.argv[1:];runpy.run_path(sys.argv[0],run_name='__main__')" make_planche.py [spec.json]"""
 import os, sys, json, shutil, hashlib
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(HERE); sys.path.insert(0, HERE)
 import planche_core as pc
 from PIL import Image
 SPECNAME = sys.argv[1] if len(sys.argv) > 1 else 'spec-v2.json'
-BASE = '/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/planches-prive/grubbe-0212/'
+BASE = '$WORK/planches-prive/grubbe-0212/'
 PRIV = BASE; BUILD = BASE + 'build'; os.makedirs(BUILD, exist_ok=True)
-SERVE = '/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/_planches-serve/grubbe-0212/'
+SERVE = '$WORK/_planches-serve/grubbe-0212/'
 SPEC = json.load(open(os.path.join(OUT, SPECNAME), encoding='utf-8'))
 IMG = dict(SPEC['images'])
 CLAMP = {k: (0, Image.open(p).width) for k, p in IMG.items()}

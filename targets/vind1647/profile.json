@@ -25,8 +25,8 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Arkivalieronline image 48691601 at full size; one frozen transcription before the solve, one blind transcription by a second AI agent, eight signs re-read after the solve (listed in transcription.txt; two more signs changed on 23 Dec 2026 from two new blind copies)",
-    "corrections": 10,
+    "source": "Arkivalieronline image 48691601 at full size; one frozen transcription before the solve, one blind transcription by a second AI agent, eight signs re-read after the solve (listed in transcription.txt; two more signs changed on 23 Dec 2026 from two new blind copies, and two from a person's reading)",
+    "corrections": 12,
     "image_quality": "good"
    },
    "length": {
@@ -56,7 +56,7 @@
   "diacritics": {
    "used": false
   },
-  "key_order": "unknown",
+  "key_order": "partly alphabetical",
   "word_division": "kept"
  },
  "conditions": {
@@ -190,9 +190,18 @@
    "what": "Two new blind copies of the twelve lines by model readers (Claude Opus 5.6, not told the document, language, key or reading), rule hashed before the strips were made: they agree with the folder on 325 and 324 of 326 signs not under review. Two signs changed: hmlu to hmu (dit) and eotpq to ootpq (bogstaffuer; the two readings of 26 Nov 2026 had e). Read words 65 to 67 of 74. broder and alle stay holes: the copies are divided. Run by Claude for Brice Dudout; no person has checked the signs.",
    "result": "worked"
   },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "The two signs on which the blind copies were divided were read by a person (Brice Dudout) on a picture sheet, without the wanted reading, by a rule hashed beforehand: line 01 sign g (yqfhpq to ygfhpq, bnoder) and line 11 sign h (xkkp to xhkp, adle). broder and alle stay holes; the count stays 67 of 74. docs/_validate.py not run again.",
+   "result": "worked"
+  },
   {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 342 tokens, 23 types, da-modern order 4: reading -3.023 per letter; random keys -7.129 (z 5.5); key annealed onto shuffled ciphertext best -3.932 (mean -4.002, z 16.4); annealer on the real text -3.391. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-23", "model": "da-modern", "file": "validation.tsv", "tokens": 342, "types": 23, "tokens_per_type": 14.87, "score": -3.023, "nulls": {"random keys": {"n": 200, "mean": -7.129, "sd": 0.748, "max": -5.348, "z": 5.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.002, "sd": 0.06, "max": -3.932, "z": 16.4, "p": 0.1429}}, "power": -3.391, "verdict": "pass", "notes": "claimed per-occurrence score -3.023; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.391"}, 
+ "outcome": {"validation": {"date": "2026-12-25", "model": "da-modern", "file": "validation.tsv", "tokens": 342, "types": 23, "tokens_per_type": 14.87, "score": -3.091, "nulls": {"random keys": {"n": 200, "mean": -7.125, "sd": 0.746, "max": -5.353, "z": 5.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.99, "sd": 0.069, "max": -3.929, "z": 13.1, "p": 0.1429}}, "power": -3.589, "verdict": "pass", "notes": "claimed per-occurrence score -3.091; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.589; run again after the signs g and h of 23 Dec 2026 (before: -3.023)"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -203,13 +212,13 @@
   ],
   "fraction_read": 0.905,
   "fraction_read_method": "measured",
-  "fraction_read_source": "count_words.py over transcription.txt and key.tsv: 67 of 74 cipher words read, 7 holes (each needs a changed or supplied letter, rests on a sign re-read after the solve on the sense alone, or is not understood); 66 of 74 if the first sign of line 12 is e, as in the two readings of 26 Nov 2026.",
+  "fraction_read_source": "count_words.py over transcription.txt and key.tsv: 67 of 74 cipher words read, 7 holes (each needs a changed or supplied letter, is not understood); 66 of 74 if the first sign of line 12 is e, as in the two readings of 26 Nov 2026.",
   "verification": ["matched control", "statistical test"],
   "gaps": [
    {
-    "item": "line 01, yqfhpq ('broder'), and line 11, xkkp ('alle')",
-    "blocker": "illegible",
-    "detail": "the second sign of each was re-read after the solve on the sense alone (frozen reading y and d, blind reading g and h); the two blind copies of 23 Dec 2026 are divided on both (g and q, k and h); the image does not settle it"
+    "item": "line 01, ygfhpq ('broder' wanted), and line 11, xhkp ('alle' wanted)",
+    "blocker": "needs-physical-access",
+    "detail": "the second sign of each is g and h (bnoder, adle) for the blind reading of 26 Nov, one of the two copies of 23 Dec 2026 and a person; frozen reading y and d, the other copy q and k"
    },
    {
     "item": "line 12, mgofqh ('inford')",
@@ -245,7 +254,7 @@
    {
     "who": "dudout",
     "role": "verification",
-    "note": "with Claude (Anthropic): two blind copies of the twelve lines, two signs changed (dit, bogstaffuer), 65 to 67 of 74 words",
+    "note": "with Claude (Anthropic): two blind copies of the twelve lines, two signs changed (dit, bogstaffuer), 65 to 67 of 74 words; two divided signs read by Brice Dudout (g and h: broder and alle stay holes)",
     "date": "2026-12-23",
     "source": "pull request (review/blind2/)"
    }

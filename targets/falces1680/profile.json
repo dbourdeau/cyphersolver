@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "falces1680",
- "title": "The Marqués de Falces to the Marqués de Villagarcía, Prague and Linz, 1680 (BNE MSS/7942)",
+ "title": "The Marqués de Falces to the Marqués de Villagarcía, Prague, Linz and Vienna, 1680–81 (BNE MSS/7942)",
  "documents": [
   {
    "id": "1680-04-27",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "BNE MSS/7942, 555v, 558r–v, 559r (cipher), 556r–557v (decipherment)",
    "date": "1680-04-27",
    "year": 1680,
@@ -34,7 +34,7 @@
   },
   {
    "id": "1680-08-10",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "BNE MSS/7942, 599r–v, 602r (cipher), 600r–601r (decipherment)",
    "date": "1680-08-10",
    "year": 1680,
@@ -60,6 +60,35 @@
     "image_quality": "fair",
     "notes": "Enciphered passages only. Counts exclude apparent cancellations and include uncertain active signs. See doubts.tsv."
    }
+  },
+  {
+   "id": "1681-08-10",
+   "read": "read in part",
+   "shelfmark": "BNE MSS/7942, 757v, 760r–v (cipher), 758r–759v (decipherment)",
+   "date": "1681-08-10",
+   "year": 1681,
+   "country": "Austria",
+   "route": "Vienna to the Marqués de Villagarcía",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "BNE MSS/7942, scans 780L, 782R, 783L (cipher) and 780R, 781L–R, 782L (period decipherment)."
+   },
+   "length": {
+    "tokens": 757,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/1681-08-10/cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE MSS/7942, scans 780L, 782R, 783L (cipher) and 780R, 781L–R, 782L (period decipherment).",
+    "image_quality": "fair",
+    "notes": "By fauxnatty for targets/borgomanero1681 (negative control F11), copied unchanged. The clear opening and close are in the file but not counted. Line ends of 757v and 760v are lost in the gutter."
+   }
   }
  ],
  "system": {
@@ -70,7 +99,7 @@
   ],
   "summary": "Mixed numbers, letter-like signs and chevrons for letters, syllables, names and longer expressions. Labels are provisional.",
   "symbol_kind": "digits and symbols",
-  "distinct_symbols": 137,
+  "distinct_symbols": 190,
   "diacritics": {
    "used": "unknown"
   },
@@ -90,7 +119,7 @@
    "present": "unknown"
   },
   "key_order": "unknown",
-  "notes": "The symbol count covers proposed assignments only, including extrapolations or punctuation where applicable."
+  "notes": "190 signs in the three letters after the label equivalences in extended.py and the choices in choices.tsv; 185 have a value."
  },
  "conditions": {
   "prior_solution": {
@@ -109,10 +138,14 @@
   "tools": [
    "OpenAI Codex",
    "Python 3.12",
-   "compare.py"
+   "compare.py",
+   "Claude Code",
+   "extended.py",
+   "tools/holdout"
   ],
   "models": [
-   "OpenAI Codex (exact model versions unrecorded)"
+   "OpenAI Codex (exact model versions unrecorded)",
+   "Claude Opus 5.6 (claude-opus-5-6), third letter, extended table and readings"
   ]
  },
  "solution": [
@@ -137,17 +170,51 @@
    ],
    "what": "Applied the same partial table to 10 August and compared its output with the decipherment on ff. 600r–601r.",
    "result": "partial"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Extended the April table with signs aligned on 10 August 1680 and on f. 757v of 10 August 1681.",
+   "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Frozen test on f. 760r of the 1681 letter, stamped before the measurement: 0.8832 of letters for the extended table (best of 200 shuffled 0.2570, passed); 0.7776 for the April table alone (0.2878, bar not passed). verification/RESULT_v1.json, RESULT_v2.json.",
+   "result": "worked"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Wrote readings of the three letters from the unedited output, every letter the table does not give in brackets, and compared them with the copy of the inserts.",
+   "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Copied the inserts a second time from the images, hashed before comparison, settled the disagreements and the signs that broke a word on the images: 890 to 942 of 1,006 words.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The Spanish office inserts supply the plaintexts of both dispatches (BNE MSS/7942, ff. 556r–557v and 600r–601r). The new work is a partial cipher table reconstructed from the 27 April pair and applied unchanged to 10 August. The mechanical output still has gaps and errors.",
-  "key_evidence": "Applied the same partial table to 10 August and compared its output with the decipherment on ff. 600r–601r. This is a retrospective comparison.",
+  "method_basis": "The Spanish office inserts supply the plaintexts of all three letters (BNE MSS/7942, ff. 556r–557v, 600r–601r, 758r–759v), so their content was already known. The table was rebuilt from the April 1680 pair by fauxnatty and extended from August 1680 and f. 757v of the 1681 letter.",
+  "key_evidence": "Frozen, time-stamped test on a held-out page, f. 760r of 10 August 1681 (361 groups): 0.8832 of letters against the office insert, best of 200 shuffled tables 0.2570.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "verification": [
    "contemporary decipherment"
@@ -157,27 +224,74 @@
     "doc": "1680-04-27",
     "label": "Prague, 1680-04-27",
     "transcription": "texts/1680-04-27/cipher.txt",
-    "decryption": "texts/1680-04-27/mechanical.txt",
+    "decryption": "texts/1680-04-27/extended.txt",
     "contemporary": "texts/1680-04-27/period.txt",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "Spanish",
     "summary": "Subject from the period decipherment. The Duke of Mantua and communications with Count della Torre.",
-    "note": "One output per manuscript group. The Spanish insert supplies a comparison text."
+    "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert.",
+    "reading": "texts/1680-04-27/reading.txt",
+    "translation": "texts/1680-04-27/translation.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3711 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read in full beside the office insert: connected Spanish, 425 of 452 words by extended.py; the bracketed words come from the insert or are open. English follows. Images not opened."
+    },
+    "cipher_words": 452,
+    "holes": 27,
+    "read_share": 0.94
    },
    {
     "doc": "1680-08-10",
     "label": "Linz, 1680-08-10",
     "transcription": "texts/1680-08-10/cipher.txt",
-    "decryption": "texts/1680-08-10/mechanical.txt",
+    "decryption": "texts/1680-08-10/extended.txt",
     "contemporary": "texts/1680-08-10/period.txt",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "Spanish",
     "summary": "Subject from the period decipherment. Empress Leonor, the Duke of Mantua and a postscript on affairs at court.",
-    "note": "One output per manuscript group. The Spanish insert supplies a comparison text."
+    "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert.",
+    "reading": "texts/1680-08-10/reading.txt",
+    "translation": "texts/1680-08-10/translation.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3711 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read in full: connected Spanish, letter and postscript, 236 of 246 words by extended.py. English follows. Images not opened."
+    },
+    "cipher_words": 246,
+    "holes": 10,
+    "read_share": 0.959
+   },
+   {
+    "doc": "1681-08-10",
+    "label": "Vienna, 1681-08-10",
+    "language": "Spanish",
+    "summary": "Affairs of Hungary and the Empire, Ottoman armaments, an intrigue raised in France by Messinese and carried to Constantinople, and the prospect of a French move on Flanders.",
+    "transcription": "texts/1681-08-10/cipher.txt",
+    "decryption": "texts/1681-08-10/extended.txt",
+    "reading": "texts/1681-08-10/reading.txt",
+    "contemporary": "texts/1681-08-10/period.txt",
+    "translation": "texts/1681-08-10/translation.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3711 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read in full: connected Spanish, 281 of 308 words by extended.py; most holes are signs lost in the binding. English follows. Images not opened."
+    },
+    "state": "read in part",
+    "cipher_words": 308,
+    "holes": 27,
+    "read_share": 0.912,
+    "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert."
    }
   ],
-  "key_file": "key.tsv",
-  "notes": "Partial reconstruction from existing period decipherments. No new complete reading or registered held-out result claimed.",
+  "key_file": "key_extended.tsv",
+  "notes": "Partial readings from a rebuilt table. The contemporary office decipherment already gave the content. The inserts were copied a second time from the BNE images; 12 of the 13 differences first listed were errors of the first copy. Signs that broke a word were checked on the images knowing the expected word, so this is not a new test.",
   "provenance": "contributed",
   "credits": [
    {
@@ -199,29 +313,57 @@
     "note": "With OpenAI Codex, transcribed both pairs, reconstructed the partial table from April and checked it retrospectively on August.",
     "date": "2026-12-14",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/2410"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Spanish office decipherment of 10 August 1681, BNE MSS/7942, ff. 758r–759v.",
+    "source": "https://datos.bne.es/edicion/a5095911.html"
+   },
+   {
+    "who": "fauxnatty",
+    "role": "transcription",
+    "note": "Transcribed the 10 August 1681 cipher and insert, and noted that they belong to this system.",
+    "date": "2026-12-17",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2585"
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "note": "With Claude agents, extended the table, tested it on a frozen page of the 1681 letter, wrote the readings, copied the inserts a second time and checked doubtful signs on the images.",
+    "date": "2026-12-24"
    }
   ],
   "gaps": [
    {
-    "item": "April, 15 unassigned groups",
-    "blocker": "workable",
-    "detail": "Compare the nine unassigned signs in key.tsv with the April insert. Both copies of 304 at the line break still count."
+    "item": "Line ends lost in the binding, most of the 64 holes",
+    "blocker": "illegible",
+    "detail": "Mainly 757v and 760v. The insert has the words."
    },
    {
-    "item": "August, 82 unassigned groups",
+    "item": "Signs without a value: 304, 390, ahf, o, M",
     "blocker": "workable",
-    "detail": "Nine positions repeat unresolved April signs. The other 73 use signs outside the table. Compare 4 at 614R02.2 and el at 614R02.5 against the August insert."
+    "detail": "Nine groups in all; ahf looks like two signs."
    },
    {
-    "item": "Sign divisions and cancellations",
+    "item": "Single signs that still disagree, such as 15 or 17",
     "blocker": "workable",
-    "detail": "Check the April gutter, the possible catchword at 571L06 and the disputed slots in doubts.tsv against the images."
+    "detail": "Bracketed in the readings; the images do not settle them."
    },
    {
-    "item": "Proposed value of 139",
+    "item": "Independent reading of every cipher sign",
     "blocker": "workable",
-    "detail": "A human reader should compare 571L03.7 with 614R02.11 on the scans. The single April example supports Mantua provisionally."
+    "detail": "Only signs that broke a word were checked on the images."
    }
-  ]
+  ],
+  "fraction_read": 0.936,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "texts/*/reading.txt, counted by extended.py: a word with any bracket is a hole",
+  "codes_open": {
+   "open": 5,
+   "total": 190,
+   "tokens_open": 9
+  }
  }
 }

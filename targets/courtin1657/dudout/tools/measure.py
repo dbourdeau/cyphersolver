@@ -1,6 +1,6 @@
 # Lexical-coverage metric (no gloss available). Usage: measure.py PORTION KEY [--calib]
 import sys,json,random,re,collections
-sys.path.insert(0,'/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/courtin-1657/tools')
+sys.path.insert(0,'$WORK/courtin-1657/tools')
 from common import load_segments,norm,CORPUS
 def lexicon():
     words=re.findall(r'[a-z]+',re.sub(r'[^a-z ]',' ',' '.join(norm(w) for w in open(CORPUS,encoding='utf8',errors='replace').read().split())))

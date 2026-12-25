@@ -20,7 +20,7 @@ I am thinking of the possibility (nothing more so far, mind) of **going to L[u]g
 
 ## 11045: to Sara Nathan, Lugano, [Genova], 16 maggio [1870]
 
-Should the **band last four days more**, I hope I shall be able to **act here**; but I doubt their **lasting**. It may be that another point **rises in Tusc[any]**, where I sent orders last night; and it would be the drop which I want. The **band in Lomb[ardy]**, if it is realised, might do the same. Should this last **schem[e] take place**, the **mil[itary] men** ought to join.
+Should the **band last four days more**, I hope I shall be able to **act here**; but I doubt their **lasting**. It may be that another point **rises in Tusc[any]**, where I sent orders last night; and it would be the drop which I want. The **band in Lomb[ardy]**, if it is realised, might do the same. Should this last **schem[e] take place**, the **mil[itary] men** ought to join. [..] A **town rising** would put an end to all that. [..] The [...] would be very good; it is already decided upon from **Valt[ellina]**; but it will take time.
 
 ## 11046: to Sara Nathan, Lugano, [Genova, .... maggio 1870]
 
@@ -41,3 +41,31 @@ The two are to speak of nothing but **Orsini-style** attempts, with which I want
 ## 11062: to Giuseppe Nathan, [Genoa], 24 May [1870]
 
 You cannot, unless out of an absolute necessity which I do not see, accept the honour that our friends are offering you. I **need you elsewhere**, and remember that you had authorized me to dispose of you. And on the other hand there is no harm done. You have among **our men** someone who can **lead** properly: it seems to me that **Cech.** (Cecchi?), **Barb.** (Barbieri?) or another **mil[itary]** man should be **chief** in **your** place. You should hold yourself ready to **depart** at **my notice**, which could **reach you** on **the 28th**. As for the **move**, I persist, barring absolute necessity, in saying that it should not **take place** except **after** the **move** of the **internal bands**, or something else that may **happen**, within **days**. In haste, your Giuseppe.
+
+## vmmmmclxviii: to Sara Nathan, Lugano, [Genova], 1 May [1870]
+
+[..] You know by now of the delay **of one week**. It will, I dare say, **end in smoke**, except harassing me. [..]
+
+## vmmmmccxxvi: to Sara Nathan, Lugano, [Genoa], 26 June [1870]
+
+[..] This monomania will, I fear, prove fatal to him [Maurizio Quadrio, per the edition's note] and to the country. A **failur[e] ther[e]**, and it is almost sure, dear one, will ruin all that I am at. [..]
+
+## vmmmmccxlv: to Sara Nathan, Lugano, [Genoa, July], 1870
+
+[..] [How does it] happen that **Cec[...]** is free? And tell me: did **Ansal[...]** go? Did he know of it? They seem to *talk* again at **Mil[an]** of the usual ravings. [..]
+
+## vmmmmcclii: to Sara Nathan, Lugano, [Genoa, July], 1870
+
+[..] About the time, I cannot say more than I think I did. It must be the **last week [of] this month**. Beyond, I am not free. [..]
+
+## vmmmmcclxv: to Sara Nathan, Lugano, [Genoa, July], 1870
+
+[..] You seem to expect wonder from where I cannot as yet have a poor single long promised **band**. I maintain my old ground, dear. [..]
+
+## vmmmmcclxxi: to Sara Nathan, Lugano, [Genoa, July], 1870
+
+[..] To you I wrote days and place. 25th and on, Hotel **Europa**. Proprietor **Casac[c]ia**. [..]
+
+## vmmmmcxlv: to Giuseppe Nathan, [Genova, April], 1870
+
+[..] The best thing your **Bett[ini]** can do is to keep quiet, wait, and have the patience that I have after some forty years. [..]

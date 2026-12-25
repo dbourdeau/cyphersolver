@@ -2,4 +2,4 @@
 
 Marks: ⟦ ⟧ words written in cipher (the rest is clear on the form); [?word] probable word, [ ] word supplied, [...] group not read: each a hole; {-x} a doubled sign dropped.
 
-Comandante González Fernández me dice: «Ayer tarde díjome ⟦jefe Palomas⟧: acabánme dar ⟦noticias ciertas⟧ que en ⟦Terrero⟧, sito entre ⟦Boca Grande⟧ y ⟦Espía, [?encuéntranse] recientes huellas⟧ de ⟦[?gente]⟧ á ⟦pie⟧ en buen número». Hónrome comunicarlo a V. para su superior conocimiento.
+Comandante González Fernández me dice: «Ayer tarde díjome ⟦jefe Palomas⟧: acabánme dar ⟦noticias ciertas⟧ que en ⟦Terrero⟧, sito entre ⟦Boca Grande⟧ y ⟦Espía, encuéntranse recientes huellas⟧ de ⟦gente⟧ á ⟦pie⟧ en buen número». Hónrome comunicarlo a V. para su superior conocimiento.

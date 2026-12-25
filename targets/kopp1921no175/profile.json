@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no175",
+  "title": "Lev Karakhan to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 175 (Moscow Nr 2092) from Grigory Zinoviev to Comrade Thomas proposing to withhold Mátyás Rákosi and Gyula Alpári from the Czechoslovak Communist Congress due to tensions with Muna, Hula, and Zápotocký (CAW-WBH I.301.8.660/4 pp. 70-71, catalogue 9088)",
+  "documents": [
+    {
+      "id": "caw-660-4-p70-71",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 70-71",
+      "date": "1921-05-05",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 70-71 in I_301_8_660_4.pdf."
+      },
+      "length": {
+        "tokens": 103,
+        "distinct": 103,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 70-71 (PDF pp. 70-71), preserving all 103 groups verbatim including opener 86420 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit Russian letter and syllable substitution table (96 alphabetic/digraph values plus 90='.' and 84='\"', frozen SHA-256 7d0a1868... from targets/swet1921/key.tsv) superenciphered by refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090) over 474 payload digits (237 pairs), framed with opener 86420, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 1 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged (zero cells modified) together with refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 103 groups from I_301_8_660_4.pdf pp. 70-71, aligned 25-group counters and dual SWET decimal indicators, applied refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090) with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 103 handwritten 5-digit groups and clear Polish/German/French radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 70-71 (PDF pp. 70-71).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 090r (width 22) and 474 payload digits (237 pairs, terminal zero fill = 1).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 474 payload digits via refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090) and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 52/64 exact Russian words (81.25%) and 215/236 exact scored pairs (91.1%).",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "exhaustive search"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls on a strictly disjoint Russian Cyrillic corpus: 96-cell table permutation (z = 4.43, 0/5000 exceedances), 22-column transposition permutation (z = 6.65, 0/5000 exceedances), and 474-digit stream permutation (z = 6.80, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090); 52 of 64 cipher words are exact (81.25%, 215/236 scored pairs exact = 91.1%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (52/64 exact words = 81.2%, 215/236 exact pairs = 91.1%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 4.43 / 6.65 / 6.80, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET Russian 2-digit substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 70-71 (PDF pp. 70-71)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9088"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 103 groups from I_301_8_660_4.pdf pp. 70-71, aligned SWET counters and dual indicators, applied refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090) with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page; some groups were corrected on 24-25 December 2026 after the maintainers compared the transcription with the one on that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "12 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
+        "blocker": "workable",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 70-71 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.8125,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 22-column Order 090r: 52 of 64 cipher words exact (81.25%), 11 marked, 1 unread, 0 unmarked (215/236 scored pairs exact = 91.1%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-4-p70-71",
+        "label": "Lev Karakhan to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 175 (Moscow Nr 2092) from Grigory Zinoviev to Comrade Thomas proposing to withhold Mátyás Rákosi and Gyula Alpári from the Czechoslovak Communist Congress due to tensions with Muna, Hula, and Zápotocký (CAW-WBH I.301.8.660/4 pp. 70-71, catalogue 9088)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "state": "read in part",
+    "reading_review": {"grade": "B", "by": "PR review of #3095 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on Zinoviev's advice on Rákosi and Alpári. 52 of 64 words exact, the rest repaired in brackets."},
+        "read_share": 0.8125,
+        "cipher_words": 64,
+        "holes": 12,
+        "summary": "Confirmed signed by Lev Karakhan (Nr 2092, resolving the catalogue's tentative attribution), this Moscow-to-Berlin SWET wire relays an urgent Comintern directive from Chairman Grigory Zinoviev to Comrade Thomas (Jacob Reich) ahead of the May 14–16, 1921 Founding Congress of the Communist Party of Czechoslovakia: because Comintern emissaries Mátyás Rákosi and Gyula Alpári had alienated Czech leaders Alois Muna, Břetislav Hula, and Antonín Zápotocký, the Small Bureau proposes keeping Rákosi and Alpári away from Czechoslovakia and sending the Spanish delegate or Paul Werner (Paul Frölich) instead so as to win a congress majority even at the cost of major personal concessions."
+      }
+    ]
+  }
+}

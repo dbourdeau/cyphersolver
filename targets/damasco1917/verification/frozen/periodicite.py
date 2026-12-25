@@ -1,6 +1,6 @@
 # Test DESCRIPTIF (pas une mesure) : indice de coïncidence par période et Kasiski. Python pur.
 import sys,random
-sys.path.insert(0,'/Users/bdudout/Documents/cypher/dechiffrements-europe/clave-damasco-10815')
+sys.path.insert(0,'$WORK/clave-damasco-10815')
 import damasco as d
 from collections import Counter
 segs,_=d.parse()

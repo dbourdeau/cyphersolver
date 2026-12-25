@@ -102,23 +102,23 @@
   },
   {
    "id": "U1_late1764",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Kungliga arkiv, Drottning Lovisa Ulrikas utgångna skrivelser, SE/RA/710003/02/008/b/K 259 (image series A0073297), images 00059R-00060R",
-   "date": "late 1764 by the contributor's argument (pencilled '1765?' in the volume, read '1768?' in the issue)",
+   "date": "Breslau, 7 September 1764 (day and place in the cipher; the year from the Politische Correspondenz, vol. 24 p. 15 n. 3)",
    "year": 1764,
    "country": "Germany",
-   "route": "Frederick II (signed Federic) -> Queen Lovisa Ulrika (Stockholm)",
+   "route": "Frederick II (Breslau, signed Federic) -> Queen Lovisa Ulrika (Stockholm)",
    "places": {
-    "from": "Potsdam",
+    "from": "Breslau",
     "to": "Stockholm"
    },
    "language": "French",
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
-    "source": "None in K 259; the clear text nearby (00058R-00059L) is the 3 March 1765 letter, not this cipher",
+    "source": "Fersen, Historiska skrifter, ed. Klinckowström, vol. III (Stockholm 1869), Bilaga XXIII, pp. 350-351, from the decipherment among the Queen's papers, printed under 1766; none in K 259",
     "partial": false
    },
    "length": {
@@ -168,7 +168,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Contemporary French clear texts of F1, F2 (3 March) and F3 bound in K 259; none for U1 and S1; a possible printed edition (Politische Correspondenz Friedrichs des Grossen, vols 24-25) not searched",
+   "where": "Contemporary French clear texts of F1, F2 (3 March) and F3 bound in K 259, and of S1 (00071R); U1 printed from the period decipherment in Fersen, Historiska skrifter III (1869), pp. 350-351, found 24 Dec 2026 after the reading of 10 Dec",
    "found": "before attempt",
    "used": true
   },
@@ -187,7 +187,7 @@
    "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 13"
   ],
   "first_date": "2026-12-05",
-  "last_date": "2026-12-05"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -285,13 +285,38 @@
    ],
    "what": "Round 37 follow-up after the PR reading check: the marked French of U1 (reading_u1/marked_U1.txt) read as sentences and translated into English (reading_u1/translation_U1.txt); coherent throughout, reading_review grade B (145 of 342 words probable, 9 unread).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Politische Correspondenz vols 23-25 searched in the Internet Archive OCR: U1 is not there; vol. 24 p. 15 n. 3 points to Fersen, Historiska skrifter III p. 350, where U1 is printed as a deciphered letter, Breslau 7 September (1766, corrected to 1764 by the Politische Correspondenz).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The 10 Dec reading of U1, made without the print, compared word by word with it: 136 of 145 probable and 179 of 188 sure words the same at the same place; 11 runs of 4+ sure words in the print, 0 in two control letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "beam/DP decoding",
+    "plaintext matching"
+   ],
+   "what": "Codes aligned with the reading corrected from the print (nine values added or restored): 325 read of 341 words (95.3%), 16 holes; 328 words spelled by their codes against at most 19 with 200 shuffled tables (in-sample).",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Table built on the contemporary clear copy of F3 bound in the same volume, tested on F1 and S1 (held-out ratios 0.72), applied to U1, which has no clear copy. U1 cut into words and counted on 10 Dec 2026: 188 sure, 145 probable, 9 unread of 342 words (strict 55.0%); F1, F3 and S1 are read through their clear copies.",
+  "method_basis": "Table built on the contemporary clear copy of F3 bound in the same volume, tested on F1 and S1 (held-out ratios 0.72), applied to U1, which has no clear copy in the volume. U1's period decipherment was found in print on 24 Dec 2026 (Fersen III, 1869) and settles the reading: 325 of 341 words (95.3%). F1, F3 and S1 are read through their clear copies.",
   "first_break": false,
   "contribution": [
    "transcription",
@@ -309,22 +334,29 @@
     "note": "nine pages transcribed, a 405-code table from the clear copies in the volume, held-out tests, the decode of the misfiled letter on 00059R-00060R and its redating, with AI agents",
     "date": "2026-12-05",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1313"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "found U1 in print (Fersen III, 1869), dated it Breslau 7 Sept 1764, compared and aligned the reading, with Claude agents",
+    "date": "2026-12-24",
+    "source": "print_fersen/"
    }
   ],
   "gaps": [
    {
-    "item": "U1: 145 probable words rest on context values never met in a clear text, 9 words unread (strict 188 read of 342)",
-    "blocker": "open-codes"
+    "item": "531 stands for 'pour' twice in U1 and for 'Reine' three times in S1: to be checked on the images",
+    "blocker": "workable"
    },
    {
-    "item": "Whether U1's content is printed in the Politische Correspondenz: vol. 24 is on the Internet Archive (politischecorres24fred); the archive.org download host is refused from this session",
-    "blocker": "workable"
+    "item": "231 in U1, where the print has 'pour'",
+    "blocker": "open-codes"
    }
   ],
   "texts": [
    {
     "doc": "U1_late1764",
-    "label": "00059R-00060R, the misfiled letter signed Federic",
+    "label": "00059R-00060R, the letter from Breslau, 7 September 1764",
     "transcription": [
      "contributor_kvant/D/F2_cip_00059R.txt",
      "contributor_kvant/D/F2_cip_00060L.txt",
@@ -332,20 +364,22 @@
     ],
     "decryption": "contributor_kvant/avkodning_U1_00059R_60R.txt",
     "language": "fr",
-    "state": "read in part",
-    "summary": "Frederick II answers the Queen on her son's marriage: he understands why she will not marry him to a princess of Sweden's greatest enemy, regrets that her own lot has fallen short, fears the same for his niece and speaks of talks in Holland; of a niece of Schwedt and his sister Sophie.",
-    "note": "The file prefix F2 is the contributor's original label for what he later named U1. Marked reading cut into words on 10 Dec 2026 (reading_u1/): 188 sure, 145 probable, 9 unread of 342 words.",
-    "reading": "reading_u1/marked_U1.txt",
-    "translation": "reading_u1/translation_U1.txt",
+    "state": "read",
+    "summary": "Frederick II answers the Queen on her son's marriage: he understands why she will not marry him to a Danish princess, regrets that her own lot has fallen short, fears the same for his niece and speaks of talks in Holland; of a niece of Schwedt and his sister Sophie.",
+    "note": "The file prefix F2 is the contributor's original label for what he later named U1. Reading of 24 Dec 2026, checked against the period decipherment printed in 1869: 325 of 341 words, 16 holes, listed in print_fersen/aligned_U1.tsv.",
+    "reading": "print_fersen/reading_U1.txt",
+    "translation": "print_fersen/translation_U1.txt",
     "reading_review": {
-     "grade": "B",
-     "by": "Claude (AI model), reading the marked French as sentences while translating it",
-     "date": "2026-12-10",
-     "note": "Coherent French throughout (Frederick II on the marriage of the Queen's son, the talks in Holland for his ward and his niece of Schwedt); 145 of 342 words are probable and 9 unread, so grade B, not A."
-    }
+     "grade": "A",
+     "by": "PR review of #3680 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "print_fersen/reading_U1.txt read whole: connected French from the greeting to the date, in agreement with the decipherment printed in 1869. Two places are rough where it follows the codes against the print ('qu'en seriez contentes', 'désapprouveres'); 16 of 341 words are holes. The reading was corrected from the print."
+    },
+    "contemporary": "print_fersen/print_fersen_XXIII.txt"
    }
   ],
   "key_file": "contributor_kvant/nyckel_full.tsv",
-  "notes": "Issue #1313. first_break is false because no first reading is claimed: no decipherment of U1 in the volume, the Politische Correspondenz not yet searched. Round 37 (10 Dec 2026): U1 counted, S1 replayed, leaves seen (pencil 1765?, S1 in its place)."
+  "notes": "Issue #1313. first_break is false: U1 was deciphered at the time and printed in 1869. Round 37 (10 Dec 2026): U1 counted, S1 replayed, leaves seen (pencil 1765?, S1 in its place)."
  }
 }

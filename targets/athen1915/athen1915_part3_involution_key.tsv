@@ -1,0 +1,16 @@
+# Complete 12-pair self-reciprocal alphabetical involution key (Tafel eins) applied to targets/athen1915 Part 3 (Roll 854 ff. 542, 551)
+# Part 3 attests 5 distinct qe- tokens (qeuociwnot->aegypten, qedeturnys->monastir, qelfesytu->florina, qerosjygo->service, qefusyrru->larissa; 37 cipher letters total across 10/12 pairs, re-attesting j->v in qerosjygo->service). Letters v and x remain unattested as ciphertext.
+# Source comparison: https://ww1ciphers.com/chapter/satzbuch-mackensen-letter-groups (10 pairs published on chapter page; b<->z and j->v newly attested in Part 1; j->v re-attested here in f.551 qerosjygo->service).
+pair	part3_a_to_b_ink	part3_b_to_a_ink	part3_total_ink	part1_plus_part2_plus_part3_total_ink	bidirectional_part1_to_part3	ww1ciphers_athens_table	notes
+a<->u	0	5	5	62	true	present	Attested in Part 3 (a->u 0x, u->a 5x); bidirectional in combined Parts 1-3 (62x)
+b<->z	0	0	0	7	true	MISSING_NEWLY_ATTESTED	Not exercised in Part 3 6 frames; confirmed bidirectionally in Part 1+2 (7x)
+c<->g	1	1	2	20	true	present	Bidirectional in Part 3 (c->g 1x, g->c 1x) and combined Parts 1-3 (20x)
+d<->m	1	0	1	27	true	present	Attested in Part 3 (d->m 1x, m->d 0x); bidirectional in combined Parts 1-3 (27x)
+e<->o	2	4	6	52	true	present	Bidirectional in Part 3 (e->o 2x, o->e 4x) and combined Parts 1-3 (52x)
+f<->l	2	1	3	26	true	present	Bidirectional in Part 3 (f->l 2x, l->f 1x) and combined Parts 1-3 (26x)
+h<->k	0	0	0	25	true	present	Not exercised in Part 3 6 frames; confirmed bidirectionally in Part 1+2 (25x)
+i<->y	1	4	5	39	true	present	Bidirectional in Part 3 (i->y 1x, y->i 4x) and combined Parts 1-3 (39x)
+j<->v	1	0	1	5	false	MISSING_NEWLY_ATTESTED	Re-attested in Part 3 (j->v 1x in f.551 qerosjygo->service; 5x total in Parts 1-3; v->j remains unattested)
+n<->t	2	3	5	41	true	present	Bidirectional in Part 3 (n->t 2x, t->n 3x) and combined Parts 1-3 (41x)
+p<->w	0	1	1	6	true	present	Attested in Part 3 (p->w 0x, w->p 1x); bidirectional in combined Parts 1-3 (6x)
+r<->s	4	4	8	52	true	present	Bidirectional in Part 3 (r->s 4x, s->r 4x) and combined Parts 1-3 (52x)
