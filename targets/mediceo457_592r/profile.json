@@ -19,7 +19,7 @@
    },
    "length": {
     "tokens": 399,
-    "distinct": 139,
+    "distinct": 138,
     "unit": "symbols",
     "measured": false,
     "file": "ciphertext.txt"
@@ -28,9 +28,9 @@
     "by": "llm from images",
     "source": "shimakaze-maker, issue #2171, from the ASF PAD images (c. 592r, id 625000)",
     "image_quality": "good",
-    "notes": "Original transcription 397 groups, 399 after a restored digit and a tentative split. Not compared with the scan by the review; nobody has read the folio a second time."
+    "notes": "Original transcription 397 groups, 399 after a restored digit and a tentative split. Compared with the scan on 25 Dec 2026 by a blind second copy (blind_copy.txt): 393 of 399 groups agree, six changed."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -39,9 +39,9 @@
    "syllabic",
    "polygraphic"
   ],
-  "summary": "Figure cipher with superscript marks: two-digit numbers with a mark (^2, ^c, ^m, ^s, ^v, ^+, ^|, ., _) giving letters, syllables and a few whole words (Papa, Card.le), with some nulls; 139 types in the working key.",
+  "summary": "Figure cipher with superscript marks: two-digit numbers with a mark (^2, ^c, ^m, ^s, ^v, ^+, ^|, ., _) giving letters, syllables and a few whole words (Papa, Card.le), with some nulls; 138 types occur. The syllables stand in alphabetical order under each mark; the period key survives in a later copy (F. III).",
   "symbol_kind": "digits and symbols",
-  "distinct_symbols": 139,
+  "distinct_symbols": 138,
   "diacritics": {
    "used": true,
    "note": "superscript marks select different values of the same number (e.g. 35^2 = ti, 35^m = che, 35^s = sa)"
@@ -59,19 +59,19 @@
   },
   "nulls": {
    "present": true,
-   "count": 40
+   "count": 43
   },
-  "key_order": "unknown",
+  "key_order": "partly alphabetical",
   "word_division": "none",
-  "sibling_key": "The Gianfigliazzi/Orsini cipher named by the inventory (ASF Cifrari II serie, F. III); not seen.",
-  "notes": "The contributor proposes 40 nulls among the 399 groups; whether they are nulls or other values is unverified."
+  "sibling_key": "The Gianfigliazzi/Orsini cipher named by the inventory (ASF Cifrari II serie, F. III), a nineteenth-century copy; published by M. V. Prizmic, 10.5281/zenodo.25498952. The sheet was not seen here.",
+  "notes": "43 of the 399 groups are nulls of the period key; the contributor had found 40 and left the other three (11^.) open."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
    "found": "not found",
    "used": false,
-   "where": "None located by the contributor or the review; Simonetta's slide 15 shows part of a key table (three cells kept)."
+   "where": "None before the contributor's issue of 13 Dec 2026. M. V. Prizmic published the same letter, read with the period key, on 16 Dec 2026 (10.5281/zenodo.25294334; corrected version 21 Dec, 10.5281/zenodo.25498952)."
   },
   "inputs": [
    "images",
@@ -79,19 +79,21 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "The contributor read the folio, the slide and the follow-up checks; no person has checked a sign against the scan.",
+  "human_role": "The contributor read the folio, the slide and the follow-up checks. The second reading of the signs was made by AI agents directed by Andrew Beling; no person has checked the signs one by one.",
   "tools": [
    "Python 3",
-   "replay.py"
+   "replay.py",
+   "count_words.py"
   ],
   "models": [
    "Google Antigravity / Gemini 4 (shimakaze-maker): slide, first transcription",
    "OpenAI Codex (GPT-6.3): cross-check, alignment",
    "ChatGPT: follow-up replay",
-   "integration review (AI agent for the maintainers): replay and recount"
+   "integration review (AI agent for the maintainers): replay and recount",
+   "AI agents (Andrew Beling): blind second transcription, comparison of the keys, recount"
   ],
   "first_date": "2026-12-13",
-  "last_date": "2026-12-15"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -137,47 +139,59 @@
    "what": "replay.py: all 399 groups have a value; grades A 329, B 52, C 12, open 6 and 40 proposed nulls as reported; the key's output lines up with the Italian letter for letter (795 letters). Word count by the review: 155 of 171 words (0.906); 114 on A signs only. Scan not opened.",
    "result": "worked"
   },
-  {"date": "2026-12-15", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 393 tokens, 135 types, it-cinquecento order 4: reading -2.066 per letter; random keys -2.884 (z 12.9); key annealed onto shuffled ciphertext best -2.198 (mean -2.223, z 9.5); annealer on the real text -2.215. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-25", "kind": "transcription", "what": "Blind second transcription of all 399 groups from the ASF viewer, hashed before comparison: 393 agree. Settled by shape: 65^v is 67^v (four places, no change of value), 27^m is 37^m, 35^m in 2.6 is 35^2 (pracheca becomes pratica).", "result": "worked"},
+  {"date": "2026-12-25", "kind": "key from source", "technique": ["key matching"], "what": "The period key F. III, published by M. V. Prizmic (10.5281/zenodo.25498952), compared with the contributor's key (key_check.tsv): 128 of 134 values agree. It closes the open groups (perche, stiene, a null) and gives Castiglone for Gentiglone, fui, el and cognoscuto. Prizmic's transcription and the blind copy agree on 398 of 399 groups.", "result": "worked"},
+  {"date": "2026-12-25", "kind": "verification", "technique": ["key matching"], "what": "Recount (count_words.py): 168 of 171 words given by the key as written (0.982); three words are one digit off the key and are marked.", "result": "worked"},
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 399 tokens, 138 types, it-cinquecento order 4: reading -2.11 per letter; random keys -2.931 (z 11.2); key annealed onto shuffled ciphertext best -2.23 (mean -2.242, z 20.7); annealer on the real text -2.228. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-15", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 393, "types": 135, "tokens_per_type": 2.91, "score": -2.066, "nulls": {"random keys": {"n": 200, "mean": -2.884, "sd": 0.063, "max": -2.721, "z": 12.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.223, "sd": 0.017, "max": -2.198, "z": 9.5, "p": 0.1429}}, "power": -2.215, "verdict": "pass", "notes": "claimed per-occurrence score -2.066; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.215"}, 
-  "class": "read in part",
-  "key": "partial",
+ "outcome": {"validation": {"date": "2026-12-25", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 399, "types": 138, "tokens_per_type": 2.89, "score": -2.11, "nulls": {"random keys": {"n": 200, "mean": -2.931, "sd": 0.074, "max": -2.762, "z": 11.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.242, "sd": 0.006, "max": -2.23, "z": 20.7, "p": 0.1429}}, "power": -2.228, "verdict": "pass", "notes": "claimed per-occurrence score -2.11; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.228"}, 
+  "class": "read",
+  "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "A 139-type working key fitted to the text with both blocks and the inventory's summary in view; the slide gives three cells only; the replays on block 2 are retrospective, not held out.",
+  "method_basis": "The contributor fitted a working key to the text with both blocks and the inventory's summary in view (13 Dec 2026). The period key, published by Prizmic from 16 Dec 2026, confirms 128 of its 134 values and corrects the rest; key.tsv now holds the period key.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "verification": ["key confirms", "statistical test"],
   "provenance": "contributed",
-  "fraction_read": 0.906,
+  "fraction_read": 0.982,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_it.md aligned to key.tsv by the review's script: 171 words (three open nulls not counted), 16 holes (a C-grade or open sign, a bracketed group, or the key's pracheca); 114 of 171 on grade A signs only",
+  "fraction_read_source": "count_words.py: 171 words, 3 with a letter the key does not give for the sign as written",
   "credits": [
    {
     "who": "shimakaze-maker",
     "role": "solution",
     "date": "2026-12-15",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2171",
-    "note": "transcribed both blocks, built the working key and the reading with Antigravity/Gemini, OpenAI Codex and ChatGPT; withdrew the external-key label after review"
+    "note": "transcribed both blocks, built the working key and the reading with Antigravity/Gemini, OpenAI Codex and ChatGPT; withdrew the external-key label after review; proposed pratica and stiene"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: blind second transcription from the scan, six groups corrected, comparison of the contributor's key with the period key, corrected reading"
+   },
+   {
+    "who": "prizmic",
+    "role": "key or decipherment used",
+    "date": "2026-12-21",
+    "source": "https://doi.org/10.5281/zenodo.25498952",
+    "note": "published the values of the period key F. III and a separate edition of the letter (CC BY 4.0)"
    }
   ],
   "gaps": [
    {
-    "item": "a second reader of the 592r signs, the 12 grade-C and 6 open types",
-    "blocker": "workable",
-    "detail": "open the ASF PAD images and check against the transcription"
-   },
-   {
-    "item": "words with an open group (stiene, perche, haveva) and the 2.6 word (pracheca / pratica)",
-    "blocker": "workable",
-    "detail": "second reading of the superscripts"
+    "item": "three words one digit off the key (Portogallo, haveva, colonnello)",
+    "blocker": "needs-physical-access",
+    "detail": "the sense is plain; the key sheet of the time could show whether the writer or the later copy slipped at 46^v"
    },
    {
     "item": "the key sheet ASF Cifrari II serie, Chiavi delle cifre, F. III",
     "blocker": "needs-physical-access",
-    "detail": "not online"
+    "detail": "known here only through Prizmic's publication"
    }
   ],
   "key_file": "key.tsv",
@@ -185,7 +199,7 @@
    {
     "doc": "2331",
     "label": "c. 592r, blocks 1 and 2",
-    "state": "read in part",
+    "state": "read",
     "language": "it",
     "transcription": "ciphertext.txt",
     "decryption": "decryption.txt",
@@ -200,10 +214,10 @@
      "date": "2026-12-15",
      "note": "Read the contributor's Italian against the key output; two blocks of coherent period Italian with 16 holes in 171 words; raw (editorial spelling)."
     },
-    "read_share": 0.906,
+    "read_share": 0.982,
     "cipher_words": 171,
-    "holes": 16,
-    "note": "Words on C-grade or open signs count as holes; the contributor's trial words are not used."
+    "holes": 3,
+    "note": "The three words marked [x] are one digit off the key and count as holes."
    }
   ]
  }
