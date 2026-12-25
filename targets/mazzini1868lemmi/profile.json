@@ -65,7 +65,7 @@
   },
   {
    "id": "messina1869",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVIII, letter VMMMMXL, p. 254 (from Aurelio Saffi's copy, Museo del Risorgimento, Rome)",
    "date": "[Lugano], 4 December [1869]",
    "year": 1869,
@@ -97,7 +97,7 @@
   },
   {
    "id": "campanella1869b",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVIII, letter VMMMMXII, pp. 204-206 (Internet Archive scrittieditiedin88mazz, leaf n218)",
    "date": "[Lugano], 30 October [1869]",
    "year": 1869,
@@ -298,7 +298,7 @@
    "Anthropic Claude Opus 5.5 (independent transcription from the page images, key checked, this folder)"
   ],
   "first_date": "2026-12-17",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -364,6 +364,15 @@
    ],
    "what": "control.py rerun over all eight letters: 67/67 checkable words with the real key; 2000 line-wise shuffles mean 0.08, max 3. docs/_replay.py: 67 of 84 cipher words and 354 of 430 numbers give the reading, every difference marked.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "other"
+   ],
+   "what": "Three open groups read by warrofua (issue #3716): messina g09 etn. as printed; campanella2 g01 nove[m]. with a printed 1 as a Roman I; palermo g03 muta[m]ento richiesto with 2.6 as 26. The last two stay holes. Page images seen in the review.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -379,7 +388,7 @@
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The key is printed by Sinagra for Mazzini's correspondence with G. Riccioli Romano; it was matched to these eight letters, which no source deciphers (except Saffi's glosses on Messina).",
-  "key_evidence": "Adelchi III 1-15 gives 67 whole words over eight letters; in Lemmi 31 whole Italian words that fit the clear text around them: iniziativa, in pugno nel sud, immediato, mi manca una .. mila franchi, riescito il moto rendere cento mila franchi, tre quattro cinque di prima avvertire, speculare su fondi che naturalmente ribassano; 'atrii' in line I is fixed by MANCA, RIESCITO and MOTO. The same key gives elem. milit. in Milano and tumulti (Campanella) and seguir. italiano, moto general. nell'isola, mess., animi, altrove (Messina, matching Saffi's glosses). Later letters: milano, tumulti; nord, azione; seguir. italiano, isola, general.; lavoro, tenda a inisiativa, mess.; moto vostro sara seguito immediatamente da continente. Campanella, Nov 1868 and Sept 1869: sic., cat., pal.; ottavio, luigi bessi, di cambio, accademia albertina.",
+  "key_evidence": "Adelchi III 1-15 gives 68 whole words over eight letters; in Lemmi 31 whole Italian words that fit the clear text around them: iniziativa, in pugno nel sud, immediato, mi manca una .. mila franchi, riescito il moto rendere cento mila franchi, tre quattro cinque di prima avvertire, speculare su fondi che naturalmente ribassano; 'atrii' in line I is fixed by MANCA, RIESCITO and MOTO. The same key gives elem. milit. in Milano and tumulti (Campanella) and seguir. italiano, moto general. nell'isola, mess., animi, altrove (Messina, matching Saffi's glosses). Later letters: milano, tumulti; nord, azione; seguir. italiano, isola, general.; lavoro, tenda a inisiativa, mess.; moto vostro sara seguito immediatamente da continente. Campanella, Nov 1868 and Sept 1869: sic., cat., pal.; ottavio, luigi bessi, di cambio, accademia albertina.",
   "verification": [
    "key confirms",
    "matched control"
@@ -404,6 +413,13 @@
     "role": "prior solution",
     "date": "1869",
     "note": "Aurelio Saffi's copy of the Messina letter (Museo del Risorgimento, Rome) glosses most cipher words; printed in Ed. Naz. LXXXVIII p. 254."
+   },
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Claude: readings of campanella2 g01 (novem.), palermo g03 (mutamento richiesto) and messina g09 (etn.) (issue #3716; CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3716"
    }
   ],
   "contribution": [
@@ -411,10 +427,10 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.798,
+  "fraction_read": 0.81,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "67 of 84 cipher words read with nothing supplied; 5 with one supplied or corrected letter (que[s]ta, avertir[e], vost[r]o, min[o]li, agent[e]); 12 not read. Mazzini's own ', etc.' abbreviations count as read.",
+  "fraction_read_source": "68 of 84 cipher words read with nothing supplied; 7 with one supplied or corrected letter (que[s]ta, avertir[e], vost[r]o, min[o]li, agent[e], nove[m]., muta[m]ento richiesto); 9 not read. Mazzini's own ', etc.' abbreviations count as read.",
   "gaps": [
    {
     "item": "lemmi g11 (atcv; moto if line I), g15 (sprd), g20 (sn)",
@@ -427,19 +443,19 @@
     "detail": "g05 is near 'due giorni' (I.27 for I.28, and an o missing); the autograph in the Istituto Mazziniano, Genoa, would show whether the numbers are misprinted."
    },
    {
-    "item": "messina g06 (selura; Saffi 'seguiranno'), g09 (etn; Saffi 'Palermitano?')",
+    "item": "messina g06 (selura; Saffi 'seguiranno')",
     "blocker": "needs-physical-access",
     "detail": "The edition prints Saffi's copy, not the autograph; copying slips are likely (g06 gives segura if 5 is read 6)."
    },
    {
-    "item": "campanella2 g01 (noveda)",
+    "item": "campanella2 g01 (noveda, read nove[m].)",
     "blocker": "needs-physical-access",
-    "detail": "No line of the key gives a word; the autograph in the Museo del Risorgimento, Rome, would show whether the numbers are misprinted."
+    "detail": "A printed 1 read as a Roman I gives novem.; the autograph in the Museo del Risorgimento, Rome, would show it."
    },
    {
-    "item": "palermo g03 (mutaesentorichiesto), g07 (duntio), g08 (trimo)",
+    "item": "palermo g03 (mutaesentorichiesto, read muta[m]ento richiesto), g07 (duntio), g08 (trimo)",
     "blocker": "needs-physical-access",
-    "detail": "g03 is probably 'mutamento richiesto' with two letters wrong; the autograph in the Museo del Risorgimento, Rome (fondo E. Nathan), would show whether the numbers are misprinted."
+    "detail": "g03: 26 seems to be printed as 2.6; the autograph in the Museo del Risorgimento, Rome (fondo E. Nathan), would show whether the numbers are misprinted."
    },
    {
     "item": "campanella4 g02 (minrli, read min[o]li), g05 (agents, read agent[e])",
@@ -502,20 +518,20 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 11,
-    "holes": 2,
-    "read_share": 0.818,
+    "holes": 1,
+    "read_share": 0.909,
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #2654 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #3716 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "independent": true,
-     "date": "2026-12-18",
-     "note": "Sense, agrees with Saffi's printed glosses at every word read; two holes marked. Own decoder reproduces all 11 groups. Scan not checked."
+     "date": "2026-12-25",
+     "note": "etn. counts as printed; Etna (Catania) is the likely sense, against Saffi's doubtful 'Palermitano?'. Agrees with Saffi's glosses at the other words read. One word not read."
     },
     "summary": "Mazzini is sure the mainland will follow if the rising in the Island is general, and asks Messina for a solemn answer on whether it will follow; if so, it should stir minds elsewhere too.",
-    "note": "2 holes in 11 cipher words; Saffi's glosses printed in brackets."
+    "note": "1 hole in 11 cipher words (selura). Read by the short-text floor. Saffi's glosses printed in brackets.",
+    "floor_used": true
    },
    {
     "doc": "campanella1869b",
@@ -525,20 +541,20 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 3,
     "holes": 1,
     "read_share": 0.667,
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #2654 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #3716 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "independent": true,
-     "date": "2026-12-18",
-     "note": "preferibile nord, parola d'ordine azi[one]: sense in the clear text; one hole marked. Own decoder reproduces all groups. Scan not checked."
+     "date": "2026-12-25",
+     "note": "nove[m]., with one number changed, completes 'avremmo 22. in ...'; nord and azione as printed. The number 22 is open."
     },
-    "summary": "A meeting must choose between insurrection and waiting; Mazzini would prefer the north and wants the watchword 'action' spread.",
-    "note": "1 holes in 3 cipher words."
+    "summary": "Promises speak of November; a meeting must choose between insurrection and waiting; Mazzini would prefer the north and wants the watchword 'action' spread.",
+    "note": "1 hole in 3 cipher words (nove[m]., a printed 1 for a Roman I). Read by the short-text floor.",
+    "floor_used": true
    },
    {
     "doc": "palermo1872",
@@ -554,14 +570,13 @@
     "read_share": 0.5,
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #2654 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #3716 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "independent": true,
-     "date": "2026-12-18",
-     "note": "lavoro vost[r]o, tenda a inisiativa, Mess.: sense, but only half the words read; three holes marked; decoded, not read as a letter. Own decoder reproduces all groups. Scan not checked."
+     "date": "2026-12-25",
+     "note": "lavoro vost[r]o, the change required in the state of minds, tenda a inisiativa: sense, but only half the words are exact; decoded, not read as a letter."
     },
     "summary": "Mazzini asks the Palermo committee whether their work tends to initiative; difficulties have arisen in Messina.",
-    "note": "4 holes and 1 marked letter (vost[r]o) in 8 cipher words. Under 60%: decoded, not read."
+    "note": "4 holes in 8 cipher words, 2 of them marked (vost[r]o, muta[m]ento richiesto). Under 60%: decoded, not read."
    },
    {
     "doc": "bagnasco1872",

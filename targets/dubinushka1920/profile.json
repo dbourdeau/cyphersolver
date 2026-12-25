@@ -1,0 +1,201 @@
+{
+ "schema_version": 1,
+ "target": "dubinushka1920",
+ "title": "Sevastopol radiogram no. 447 of 28 December 1920: an icebreaker for Nikolaev and manganese ore for Odessa, keyword ДУБИНУШКА, additives 128732/237821 (CAW-WBH, catalogue 9565)",
+ "documents": [
+  {
+   "id": "9565",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.665, part 1, PDF p. 114 (folio 53), handwritten copy no. 673",
+   "date": "28 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Sevastopol → unknown (second call sign unclear)",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://wbh-wyszukiwarka.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=114",
+    "image_quality": "fair",
+    "notes": "Transcribed by the contributor’s Claude agent (issue #3617); not compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Russian letters as pairs 01-29 from a keyword table (Polish bureau's rule: columns numbered alternately from the left downwards and from the right upwards), three pairs to a group, then two six-figure additives added in turn.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-24",
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading on the sheet, in the repository, its issues or the HCPortal AI register."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "sibling key",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "None: the contributor states that no person has checked the reading.",
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Contributor’s agent copied 49 groups from the scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Additives 128732/237821 and the table rule taken from moskva1920 (catalogue 12220) and the Polish bureau’s sheet.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "what": "Contributor: 505,930 Russian words tried as the keyword with these additives, scored with a 4-gram model; ДУБИНУШКА first (-1.31; next -1.58).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "what": "Review: 7,146 Russian words from another corpus tried as the keyword, own 4-gram model: ДУБИНУШКА ranks first (-1.430; next прапорщик -1.515; mean -1.720, sd 0.084).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review re-implemented the table and the additives from the issue text and got the contributor’s letters exactly for all 49 groups; 134 of 141 pairs fall in 01-29.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Contributor’s reading re-marked letter by letter; 13 of 22 cipher words as the figures stand.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Keyword found by a search over a word list, scored on this ciphertext. The additives were known from catalogue 12220 (one of them from the Polish bureau’s sheet).",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Keyword, transcription and reading (issue #3617, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3617"
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Additives and the keyword-table rule from the bureau's sheets (CAW-WBH I.301.8.631/1 p. 80; the Kursk sheets)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "date": "2026-12",
+    "note": "Catalogued the message (catalogue survey of CAW-WBH I.301.8)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9565",
+    "label": "catalogue 9565",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "clear_markup": ">",
+    "state": "read in part",
+    "cipher_words": 22,
+    "holes": 9,
+    "read_share": 0.590909,
+    "summary": "An icebreaker, Gaidamak, is at Sevastopol; the sender asks for it at Nikolaev, so that manganese ore can go by water to Odessa in exchange for coal arriving on an English steamer.",
+    "note": "A word with any bracketed letter is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #3617 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The cipher passages run on from the clear words and make one connected request. 13 of 22 words come out letter for letter. “Icebreaker” rests on a garbled stretch (лб·чкол), so the reading of that word is likely, not certain."
+    }
+   }
+  ],
+  "key_file": "key.json",
+  "gaps": [
+   {
+    "item": "Nine garbled words",
+    "blocker": "workable",
+    "detail": "Figures to be compared with the scan again; a second reception not searched for."
+   },
+   {
+    "item": "Two names and some words in clear",
+    "blocker": "workable",
+    "detail": "Polish copyist’s spelling, not settled."
+   }
+  ],
+  "fraction_read": 0.590909,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md: 13 of 22 cipher words with no bracketed letter; clear words left out."
+ }
+}

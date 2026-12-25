@@ -1,7 +1,7 @@
 # Brief B — transcription des GLOSES alignées (berlin-1699)
 Réponds en français. Images PRIVÉES (archives danoises) : ne les copie nulle part, ne les publie pas ; pas de navigateur, pas de réseau.
 
-Bandes recadrées : /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/berlin-1699/crops/vNNNx_bK.jpg (NNN = vue sur 3 chiffres, x = g page gauche / d page droite, K = bande 1 à 4 de haut en bas ; chevauchement ~120 px : une ligne répétée au bord n'est transcrite qu'une fois). Pour vérifier une forme douteuse tu peux recadrer l'original /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/balayage-visuel/tamis-tests/rigsdk-260783/vNNN.jpg (4761×3436, page gauche x≈250-2550, droite x≈2400-4700) avec `sips -c H W --cropOffset Y X src --out /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/berlin-1699/crops/tmp_<nom>.jpg` (jamais ailleurs).
+Bandes recadrées : $WORK/crops/vNNNx_bK.jpg (NNN = vue sur 3 chiffres, x = g page gauche / d page droite, K = bande 1 à 4 de haut en bas ; chevauchement ~120 px : une ligne répétée au bord n'est transcrite qu'une fois). Pour vérifier une forme douteuse tu peux recadrer l'original $WORK/rigsdk-260783/vNNN.jpg (4761×3436, page gauche x≈250-2550, droite x≈2400-4700) avec `sips -c H W --cropOffset Y X src --out $WORK/crops/tmp_<nom>.jpg` (jamais ailleurs).
 
 Rapports en allemand (1699) d'un envoyé danois à Berlin. Le chiffre : nombres de 1 à 3 chiffres séparés par des virgules ; une main d'époque a écrit au-dessus le clair (mots allemands ou français, noms propres). Un mot glosé couvre souvent PLUSIEURS nombres (syllabes) ; parfois un nombre = un mot. Certaines lignes de nombres n'ont pas de glose.
 

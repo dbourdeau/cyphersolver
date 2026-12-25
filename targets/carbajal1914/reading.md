@@ -1,0 +1,5 @@
+# To President Carbajal, 2 August 1914
+
+⟦ ⟧: a code word. [?x]: doubtful. [codeword]: no value.
+
+Estos momentos, una de la mañana, recibo de ⟦[custodia]⟧ ⟦[?civil]⟧ el siguiente mensaje urgente de ⟦cónsul⟧ ⟦Hernández⟧: Favor transmitir en clave directamente señor Presidente y con carácter de muy urgente lo que sigue: por mi conducto ⟦general⟧ ⟦Villa⟧ expresa usted que ⟦[?no]⟧ ⟦[?reconoce]⟧ ⟦[?Carranza]⟧ en la ⟦[?presidencia]⟧ y ofrece ⟦[sobreverterse]⟧ ⟦[?un]⟧ ⟦[?civil]⟧ para que ⟦[contender]⟧ que desde luego a ⟦[?ese]⟧ ⟦[?civil]⟧ ⟦[?presidente]⟧, entregando ⟦poder⟧ al ⟦[durable]⟧, dándole a usted a este fin ⟦[?el]⟧ ⟦[?civil]⟧ ⟦mando⟧ ⟦supremo⟧ del ⟦[?ejército]⟧ ⟦[?civil]⟧ con la ⟦aprobación⟧ ⟦[?expresa]⟧ de los ⟦principales⟧ ⟦generales⟧ con ⟦mando⟧ de ⟦[?armas]⟧, y desinteresadamente, prometiendo que si ⟦[?un]⟧ ⟦[?civil]⟧ tiene ⟦dificultades⟧ para que sea aceptado será nombrado ⟦su⟧ ⟦lugar⟧ ⟦general⟧ ⟦Felipe⟧ ⟦Ángeles⟧. ⟦General⟧ ⟦Villa⟧ se ⟦compromete⟧ ⟦respetar⟧ la ⟦vida⟧ de ⟦militares⟧ y ⟦civiles⟧

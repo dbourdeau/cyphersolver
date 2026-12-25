@@ -17,4 +17,7 @@ Letters only are counted (accents dropped, è = e). Positions are 1-based.
 
 The numbering is Byron's own: his printed text sets 'But with a hope.--' and 'Awaking with a start,' as two lines
 (lines 5 and 6), so the stanza has ten lines. The groups confirm it: VIII.11.5.20.3 = five (11048); counting the two
-short lines as one (nine lines) would give 'ohhi'. Line V has 12 letters and no group asks for more than 12 on it.
+short lines as one (nine lines) would give 'ohhi'. Line V has 12 letters. One letter (VMMMMCLXVIII, 1 May 1870) asks for V.16 twice, both times
+where the word needs k (week, smoke): counting on from 'But with a hope' into 'Awaking with a start' gives k at 16. So key.tsv also lists
+V.13-V.29, the letters of line VI counted on from line V (warrofua, issue #3618). The later lines keep the ten-line numbers (VIII.20.30.9.12 = valt,
+11045). Sinagra's key sheet prints the two short lines as one.

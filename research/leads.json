@@ -61222,7 +61222,12 @@
    "prior_art": "targets/jones1802/NOTES.md names it as a new sibling lead only; no reading found; web search not run; DECODE, Tomokiyo, Lasry not searched",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Browser pass 2 Dec 2026: QDL page www.qdl.qa/en/archive/81055/vdc_100109378775.0x000001 gave a Cloudflare 'Performing security verification' page in Chrome (waited 6 s, no pass; did not click through) and the PDF route qdl.qa/download/pdf/81055_vdc_100109378775.0x000001_en.pdf returned 403 to WebFetch, so the 4 folios were not seen. Three searches (Malcolm/Jones/Khorassan IOR/L/PS/9/76; QDL 'in cypher' Malcolm Jones 1800; Jones/Dundas code table Cryptologia) found only the BL catalogue record (abstract 'partially in cypher' and 'A letter in cypher') and no decipherment, but ciphertext on the leaf and any interlinear decode are unconfirmed. Needs the user to pass the QDL check in a tab, or the BL reading room. Blocked: QDL (Cloudflare)."
+   "vetting_note": "Browser pass 2 Dec 2026: QDL page www.qdl.qa/en/archive/81055/vdc_100109378775.0x000001 gave a Cloudflare 'Performing security verification' page in Chrome (waited 6 s, no pass; did not click through) and the PDF route qdl.qa/download/pdf/81055_vdc_100109378775.0x000001_en.pdf returned 403 to WebFetch, so the 4 folios were not seen. Three searches (Malcolm/Jones/Khorassan IOR/L/PS/9/76; QDL 'in cypher' Malcolm Jones 1800; Jones/Dundas code table Cryptologia) found only the BL catalogue record (abstract 'partially in cypher' and 'A letter in cypher') and no decipherment, but ciphertext on the leaf and any interlinear decode are unconfirmed. Needs the user to pass the QDL check in a tab, or the BL reading room. Blocked: QDL (Cloudflare).",
+   "vetting": {
+    "verdict": "partly_read",
+    "closed": "read in part by Jacob Houtrouw, issue #3659, targets/malcolm1800",
+    "date": "2026-12-24"
+   }
   },
   {
    "id": 3964,
@@ -80972,6 +80977,80 @@
     "closed": "Wunderle 2002 gives six coded places in clear, five with doubtful words; the key is in the volume, f. 45v; scan behind a bot check",
     "date": "2026-12-22"
    }
+  },
+  {
+   "id": 12249,
+   "counted": true,
+   "year": 1665,
+   "date": "January-March 1665",
+   "title": "Le Maistre de Sacy (attribution not checked) → Sister Élisabeth-Agnès Le Féron, copied letters with numbers for persons and a few words in a small cipher",
+   "correspondents": "Le Maistre de Sacy (attribution not checked) → Élisabeth-Agnès Le Féron",
+   "place": "unknown",
+   "language": "French",
+   "region": "France",
+   "period": "1651-1700",
+   "shelfmark": "Het Utrechts Archief, 215 (Port-Royal), inv. 3051",
+   "folio_note": "Key stated on p. 133; enciphered words seen on pp. 139-140; numbers for persons at several places in the volume. A few words of cipher only.",
+   "cls": "B",
+   "status": "Key stated in the source. A second copy made from the images without the key confirms the key (above all 200 random keys) and reads Paris and Marie; Claire and Théodore each depend on one doubtful sign. Sign board of 25 Dec 2026 (one human reader, 6 of 7 controls): the doubtful sign of Dorothée is read as q, as the key requires; Théodore, Gertrude, Claire and Candide are not confirmed. The test fails on the raw machine transcription. DECODE not searched.",
+   "why": "Names of the Port-Royal nuns concealed during the persecution of 1664-66.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "Scored after the Dec 2026 look at pp. 133, 139, 140 (research/sweep_2026-12-24_hua215_portroyal/)",
+   "verify": "Settle the signs g, q and 9 on full-size images of pp. 139-140; check the printed editions of Sacy, Angélique de Saint-Jean and Arnauld.",
+   "links": [
+    {
+     "label": "Machine transcription of p. 133 (openarchieven.nl)",
+     "href": "https://api.openarchieven.nl/1.1/transcriptions/show.json?id=NL-UtHUA_5588393_133"
+    }
+   ],
+   "seen": "image",
+   "source": "Het Utrechts Archief sweep",
+   "prior_art": "no earlier reading found, incomplete (checked 24 Dec 2026: this repository and three web searches). Editions of Sacy, Angélique de Saint-Jean and Arnauld not seen.",
+   "needs_archive_scan": "no",
+   "access_note": "Images viewable online in the Transkribus viewer of Het Utrechts Archief.",
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 12250,
+   "counted": true,
+   "year": 1400,
+   "date": "about 1400 (Penn: [1400?])",
+   "title": "Runs of detached signs in an Arabic alchemical manuscript (Penn LJS 455, about ff. 61v-62r)",
+   "correspondents": "none",
+   "place": "Egypt? (Penn's record)",
+   "language": "unknown (the manuscript is Arabic)",
+   "region": "Other",
+   "period": "15th century",
+   "shelfmark": "Philadelphia, University of Pennsylvania, Kislak Center, LJS 455, about ff. 61v-62r",
+   "folio_note": "Internet Archive views n123 (15 lines with signs, 258 signs) and n124 (4 lines, 84 signs), mixed with clear Arabic. About 40 shape classes. Short groups also on n108, n118, n156, n335 and n336.",
+   "cls": "C",
+   "status": "Not read. It may be recipe notation or magic signs and not a cipher. Penn's record does not mention the signs. Two copies by shape agree on 95 % (n123) and 83 % (n124). No key passed a hashed test. Slanted marks in the margin of n123 are not read and could be a gloss.",
+   "why": "A passage of signs inside alchemical recipes of about 1400, beside clear Arabic.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Scored after viewing both pages and after failed tests (research/sweep_2026-12-24_penn_ljs455/)",
+   "verify": "Ask an Arabist about the clear Arabic after the signs on n124 and whether the signs are writing. See Transformation of Knowledge (2006), p. 110, not opened. Compare with a larger image from OPenn.",
+   "links": [
+    {
+     "label": "Penn Libraries record",
+     "href": "https://find.library.upenn.edu/catalog/9951482483503681"
+    },
+    {
+     "label": "Internet Archive copy",
+     "href": "https://archive.org/details/ljs455"
+    }
+   ],
+   "seen": "image",
+   "source": "Penn LJS 455 sweep",
+   "prior_art": "nothing found, incomplete (checked 23-24 Dec 2026: this repository, Penn's record, Digital Scriptorium, Christie's 2003, web searches, DECODE for 'Pennsylvania' only). Not seen: Transformation of Knowledge (2006) p. 110, the OPenn page, HCPortal, Cryptiana online.",
+   "needs_archive_scan": "no",
+   "access_note": "Images online at the Internet Archive, Public Domain Mark, 1378 x 1800 px",
+   "ark": "",
+   "scored": "sweep"
   }
  ]
 }

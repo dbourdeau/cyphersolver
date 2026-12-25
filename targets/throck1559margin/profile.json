@@ -1,23 +1,23 @@
 {
  "schema_version": 1,
  "target": "throck1559margin",
- "title": "The marginal word-sign code on Throckmorton's leaf of 10 July 1559, BL Add MS 4136 f. 32 (DECODE R2988; catalogue 97)",
+ "title": "The margin of Throckmorton's leaf of 10 July 1559: the letter itself in a consonant shorthand, BL Add MS 4136 f. 32 (DECODE R2988; catalogue 97)",
  "documents": [
   {
    "id": "R2988-margin",
    "shelfmark": "BL Add MS 4136 f. 32, lower margin and beside the subscription (DECODE R2988)",
-   "date": "8 Jul 1559 (?)",
+   "date": "after 10 Jul 1559; date line \"8 ... 1559\"",
    "year": 1559,
    "country": "France",
    "route": "unknown",
-   "language": "unknown",
+   "language": "English",
    "pages": 1,
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate paragraph"
     ],
-    "source": "probably a copy of the 8 July 1559 despatches (CSP For. i 947, 950: abstracts only; originals TNA SP 70/5)",
+    "source": "Throckmorton's own letter of 10 July 1559 on the same leaf, itself in cipher (targets/throck1559)",
     "partial": false
    },
    "length": {
@@ -37,9 +37,9 @@
  ],
  "system": {
   "types": [
-   "code"
+   "other"
   ],
-  "summary": "Word-sign system (shorthand or dotted-letter word code): small letter-like signs whose value changes with the position of dots, groups of 1-4 signs, '/' and '//' as clause marks.",
+  "summary": "A shorthand that writes words mostly by their consonants, one sign for a consonant or a pair (th, nd, wh); groups are words.",
   "symbol_kind": "letters and symbols",
   "distinct_symbols": 80,
   "diacritics": {
@@ -58,29 +58,31 @@
   "key_order": "unknown",
   "word_division": "kept",
   "doubled_letters": "unknown",
-  "notes": "Group statistics match English words (222 tokens, 141 types, 113 hapax; Bain windows 140/107), not letters. distinct_symbols = shape+dot forms (about 80). Not Throckmorton's Cipher 1 (throck1559) nor the Moray-Wood cipher (wod1568)."
+  "notes": "Until 24 Dec 2026 filed as a word-sign code. Group statistics match English words (222 tokens, 141 types, 113 hapax; Bain windows 140/107), not letters."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Tomokiyo, cryptiana unsolved.htm, lists it as unidentified",
+   "where": "Tomokiyo, cryptiana unsolved.htm, lists it as unidentified. No reading found by the contributor or by us; books on early shorthand not checked.",
    "found": "not found",
    "used": false
   },
   "inputs": [
-   "images"
+   "images",
+   "known plaintext"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
+  "attack": "known plaintext",
+  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded. The identification of Dec 2026 was directed by Andrew Sabo (issue #3646).",
   "tools": [
    "subagent transcription"
   ],
   "models": [
-   "claude-opus-5"
+   "claude-opus-5",
+   "Claude (version not stated), Dec 2026: second transcription, sign table and tests, for Andrew Sabo"
   ],
   "sessions": 1,
   "first_date": "2026-09-21",
-  "last_date": "2026-09-21"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -149,28 +151,62 @@
    "kind": "verification",
    "what": "Entry split on 14 Oct 2026 under the one-key rule (George Lasry, 14 Oct 2026) from wod1568, which had joined three systems on BL Add MS 4136 ff. 32-33: Throckmorton's Cipher 1 letter of 10 July 1559 (throck1559), the f. 32 marginal word-sign code (throck1559margin) and John Wood's 1568 line (wod1568). This profile keeps the f. 32 marginal word-sign code only.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "what": "Three starred lines at the foot laid on the last words of the letter; table of 20 signs.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "what": "The table, unchanged, laid on the main block against the letter: score 158.0; best of 200 word shuffles 33.3, of 100 value shuffles 7.4. On our transcription of Sept 2026: 65.5 against 18.6 and 5.9. Run again by the maintainers with the same numbers.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "The groups have the type and hapax counts of English words, so the margin is a word-sign code; 51% of its tokens are signs used once, which no ciphertext-only method can determine, and no key or verbatim crib exists in the volume or in print.",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The letter on the same leaf is the plaintext; part of the sign table was recovered from it.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "decipherment with ambiguous key"
   ],
   "class": "not read",
-  "key": "none",
-  "fraction_read": 0,
+  "key": "partial",
+  "fraction_read": 0.315,
   "fraction_read_method": "measured",
-  "fraction_read_source": "No group of margin_transcription.txt is claimed as read.",
-  "verification": [],
-  "notes": "Attempted, closed unread 21 Sept 2026. Probably Throckmorton's copy of the 8 July 1559 despatches; needs its key or the SP 70/5 originals as a crib. Split 14 Oct 2026 from wod1568.",
+  "fraction_read_source": "groups.tsv: 75 of 238 groups (one group is one word) firm by the rule in reproduce.py",
+  "verification": [
+   "matched control"
+  ],
+  "notes": "Identified 24 Dec 2026 (issue #3646). Decoded, not read.",
   "gaps": [
    {
-    "item": "f. 32 margin, about 405 signs in 222 groups",
-    "blocker": "no-key-material",
-    "detail": "word-sign code, 113 of 141 types used once; needs its key or TNA SP 70/5 (CSP For. i 947, 950)"
+    "item": "97 of 238 groups not read, 66 with a doubtful sign",
+    "blocker": "workable"
+   },
+   {
+    "item": "Date line and its figure 8",
+    "blocker": "open-codes"
    }
   ],
-  "credits": []
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "identification",
+    "date": "2026-12-24",
+    "note": "The margin is the letter itself in shorthand; second transcription, partial sign table and test, with Claude (issue #3646)"
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "A table from the three starred lines fits the main block far above shuffled controls, also on a transcription made without the idea.",
+  "fraction_read_unit": "words"
  }
 }

@@ -154,7 +154,7 @@ reached the same pairing independently. Its `targets/deboli1790/NOTES.md` adds f
   against them in this session.
 - Despatch 001 (4 Jan, 2,202 groups transcribed) and 003 (first page transcribed) - blocker: not-attempted; the ZbPop
   421 item for 4 Jan (088, k. 297, 301) is short for 2,202 groups; its continuation is the undated item 039 (matched by
-  reading on 24 Dec 2026, not yet aligned group by group).
+  reading on 24 Dec 2026 and aligned group by group the same day, last section; groups 0-625 are not checked).
 - Despatch 014 (18 Feb) - blocker: not-attempted; no ZbPop 421 partner found. The undated item 039 belongs to 001, and
   item 003 has only an envelope and scraps.
 - Despatch 019 (8 Mar): 40 unread and 97 probable words of 1,285 - blocker: open-codes; read from the cipher on 24 Dec
@@ -254,3 +254,10 @@ only a fragment, so that book was **not** checked. One web search found nothing.
 
 **Left undone.** Despatch 014; a group-by-group alignment of 001 with item 039, which would give further paired values; a second
 independent reader for 019.
+
+## Despatch 001 aligned with ZbPop 421 k. 113-114 (24 December 2026)
+
+Brice Dudout with Claude agents (PR #3642) aligned groups 626-2201 of 001 with item 039: `verification_dudout_001/`. The 1791 key alone
+is exact at 868 of 1,156 valued groups (0.751; shuffles at most 0.056); a key learned on groups 626-1571 is exact at 275 of 334 in the last
+630 groups (0.823). The groups valued only by the 1788 key are exact at 120 of 223 (0.538), under the bar of 0.60 set in advance. 3 new
+values and 17 corrections are listed there and are not yet in a key file; 312 loose groups were not checked by hand.

@@ -214,6 +214,42 @@
       }
     },
     {
+      "id": "bil05_treaty_036_038_041",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 5, images 00036 and 00038 to 00041",
+      "date": "1645-04-22",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Secret Franco-Transylvanian alliance treaty (enclosed by Torstenson to Queen Christina)",
+      "places": {
+        "from": "Transylvania / France",
+        "to": "Stockholm"
+      },
+      "language": "Latin",
+      "cleartext_in_document": "interspersed",
+      "pages": 10,
+      "plaintext": {
+        "location": [
+          "separate folio",
+          "printed edition"
+        ],
+        "source": "A clerk's clear copy in the same enclosure (images 42R-48L) and Szilágyi 1874, pp. 254-263 and 288-289; opened by the contributor only after the reading was frozen."
+      },
+      "length": {
+        "tokens": 5514,
+        "distinct": 152,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_036_038_041_treaty.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF scans R0001382",
+        "image_quality": "good",
+        "notes": "Two passes by the same model (issue #3689), 5,483 of 5,518 groups agree, differences settled on the scan. No person has checked the signs; not compared with the scans in the review."
+      }
+    },
+    {
       "id": "bil23_sigismund_079R_holdout",
       "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 23, image 00079 right (second held-out Latin test v2)",
@@ -454,9 +490,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
-      "where": "A 19th-century pencil note on R0001382_00065 cites Sándor Szilágyi, Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy... (Budapest 1874), p. 319, and three opening cipher words on 00057R bear faint pencil glosses (warumb dieser gesandter). Szilágyi (1874) was first opened on 24 Dec 2026, after the further texts had been read: it prints two letters of Croissy with cipher in this key (pp. 232, 313-314), and none of the four texts added that day was found in it. Neither Szilágyi nor the 00057R pencil glosses were used in the blind solve.",
-      "found": "not found",
+      "exists": "partial",
+      "where": "A 19th-century pencil note on R0001382_00065 cites Sándor Szilágyi, Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy... (Budapest 1874), p. 319, and three opening cipher words on 00057R bear faint pencil glosses (warumb dieser gesandter). Szilágyi (1874) was first opened on 24 Dec 2026, after the further texts had been read: it prints two letters of Croissy with cipher in this key (pp. 232, 313-314), and none of the four texts added that day was found in it. Neither Szilágyi nor the 00057R pencil glosses were used in the blind solve. The treaty (images 35-41) stands in clear in the same enclosure, images 42R-48L, and in Szilágyi 1874, pp. 254-263 and 288-289 (issue #3689, opened after the reading was frozen).",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -560,6 +596,16 @@
       ],
       "what": "Four further texts in the same key transcribed blind (057R-060R, 064L, 080L-080R, 087L-088L; 4,374 numeric groups) and decoded with the unchanged key.tsv: 0 of 1,000 shuffled keys as good for any of the four. New values 3 = x (five places) and 102 = y instead of j; 219 is France, not Prince Rákóczi. Szilágyi 1874 opened after the signs, words and values were fixed: cipher printed there with its plaintext (Croissy, January and May 1645, pp. 232, 313, 314) agrees with key.tsv in 108 of 121 letters, and no. CLVIII, the instruction for Sigismund Rákóczi, has the same points and the same five figures as Bil. N:o 23. Files in verification_kubafracek/. By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "reading",
+      "technique": [
+        "key matching",
+        "plaintext matching"
+      ],
+      "what": "Issue #3689 (Jacob Houtrouw with Claude Opus 5.6): images 36 and 38-41, ten pages, 5,514 groups, read with the unchanged key.tsv; 748 of 756 words before any clear text was opened. Three code words (253, 259, 5900) and three words put right from the clerk's copy. Compared with the clerk's copy and with Szilágyi 1874. Review: all groups looked up again.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -624,6 +670,13 @@
         "role": "verification",
         "note": "Four further texts in the same key (057R-060R, 064L, 080L-080R, 087L-088L): transcription, reading, English translation, control, and comparison with Szilágyi 1874. By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz.",
         "date": "2026-12-24"
+      },
+      {
+        "who": "houtrouw",
+        "role": "solution",
+        "date": "2026-12-24",
+        "note": "The rest of the French-Transylvanian treaty (images 36 and 38-41): transcription, reading and translation with Viktor Kvant's key, three code words, and the comparison with the clerk's copy and the print of 1874; with Claude Opus 5.6; CC BY 4.0.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3689"
       }
     ],
     "texts": [
@@ -695,6 +748,29 @@
           "independent": true,
           "note": "Read the reading file as sentences in the stated language (German / Latin) with the English translation: coherent, scattered bracketed fixes; the reading is normalised (spacing, uu->w, scribal slips corrected in brackets). Replaces the contributor's own self-graded review, which does not count."
         }
+      },
+      {
+        "doc": [
+          "bil05_treaty_036_038_041"
+        ],
+        "label": "The French-Transylvanian treaty: Articles IV-VI and X-XVI and two declarations of George I Rákóczi (images 36, 38-41)",
+        "transcription": "transcription_036_038_041_treaty.txt",
+        "decryption": "decryption_036_038_041_treaty.txt",
+        "reading": "reading_036_038_041_treaty.md",
+        "translation": "translation_036_038_041_treaty_en.md",
+        "language": "la",
+        "state": "read",
+        "read_share": 0.985,
+        "cipher_words": 756,
+        "holes": 11,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3689 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Continuous Latin in whole articles. Counted on the key alone: eight code words and three words taken from the clear copy are holes; 58 more words rest on a corrected number."
+        },
+        "summary": "Money for the war year by year, 1,500 German foot, no separate peace, the Turk as the one exception, religion in Hungary, and a promise of gifts at the Porte."
       },
       {
         "doc": "bil23_sigismund_079R_holdout",
@@ -846,14 +922,9 @@
         "detail": "from context: 219 the French envoy or France (064L has Legatus 219), 900 Prince Rákóczi (once), 800 the Turk, 200 the King of France, 273 d'Avaugour; 4300 open"
       },
       {
-        "item": "Remaining bare cipher continuation pages in R0001382 (038-040)",
+        "item": "The German and Rákóczi texts of 14 Dec 2026 not searched for one by one in Szilágyi (1874)",
         "blocker": "workable",
-        "detail": "articles of the treaty, same key; the other continuation pages were read on 24 Dec 2026"
-      },
-      {
-        "item": "Comparison with Sándor Szilágyi (1874), Actes et documents, p. 319",
-        "blocker": "workable",
-        "detail": "searched on 24 Dec 2026 in its machine-read text: none of the four new texts found; the instruction behind Bil. 23 (no. CLVIII) and two letters of Croissy with cipher in this key are printed there. The texts of 14 Dec 2026 were not searched for one by one."
+        "detail": "The treaty is found there (pp. 254-263, 288-289, issue #3689). None of the four texts added in PR #3556 was found."
       },
       {
         "item": "Human palaeographic check of transcriptions",

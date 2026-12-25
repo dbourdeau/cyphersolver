@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "carbajal1914",
+ "title": "To President Francisco Carbajal, 2 August 1914: an offer of Pancho Villa in a word code",
+ "documents": [
+  {
+   "id": "cmxv-35-3464-1",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo CMXV, CMXV.35.3464.1",
+   "date": "2 August 1914",
+   "year": 1914,
+   "country": "Mexico",
+   "route": "unnamed sender -> Mexico City",
+   "places": {
+    "from": "unknown",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 46,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt",
+    "distinct": 36
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/35/3464/1/CMXV.35.3464.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Compared with the image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Word code inside clear text: two alphabetical lists side by side; the code word stands a little before the plain word in the alphabet.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "titles"
+   ],
+   "unread_groups": 4
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "None found by the contributor; printed books were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Seth McIntyre directed the work. No person has checked the text.",
+  "tools": [
+   "Python"
+  ],
+  "models": [
+   "Claude Fable 5.2, run by Seth McIntyre"
+  ],
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "By the contributor: code words given values from the clear words around them and from the alphabetical order of the two lists.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: text compared with the image, order of the 32 pairs checked, words counted.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "The alphabetical order holds for all 32 pairs, but the values were chosen with this order in view."
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The clear words of the same telegram and the alphabetical order of the code.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.522,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "24 of 46 code words sure; 18 doubtful and 4 open are holes",
+  "gaps": [
+   {
+    "item": "12 doubtful code words, cerodos six times among them",
+    "blocker": "workable",
+    "detail": "ciudadano to be tried for cerodos; the plain original to be looked for in legajo 35."
+   },
+   {
+    "item": "custodia, sobreverterse, contender, durable",
+    "blocker": "workable",
+    "detail": "No value; the alphabetical order gives limits."
+   }
+  ],
+  "credits": [
+   {
+    "who": "mcintyre",
+    "role": "solution",
+    "note": "Issue #2813, with Claude Fable 5.2: transcription, code words and reading in part.",
+    "date": "2026-12-19",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2813"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 1462: record."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "cmxv-35-3464-1",
+    "label": "To Carbajal, 2 August 1914",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.522,
+    "cipher_words": 46,
+    "holes": 22,
+    "summary": "Villa's offer to the President through Consul Hernández; General Felipe Ángeles as second choice; the lives of soldiers and civilians to be respected.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2813 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The beginning and the end are connected Spanish. The middle clause rests on doubtful words and does not read as a sentence. The typed text was compared with the image and agrees."
+    }
+   }
+  ],
+  "notes": "The scan is linked, not copied."
+ }
+}

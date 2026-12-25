@@ -2,6 +2,8 @@
 
 > **UNVALIDATED.** Key v2 failed its pre-registered one-shot test on f. 188 (0.693 < 0.85; margin +0.294 < +0.30). The text below is **not a decipherment by our key**: it is the contemporary decipherment pasted with each letter, marked letter by letter by how far key v3 (key v2 plus Fable's proposals, not measured) reads the cipher. The content is EXISTING.
 
+> **22 Dec 2026.** A key rebuilt by full alignment (v4) also failed its test on f. 188 (0.808 < 0.85). With ten codes added afterwards (v5, not measured) the key gives 871/1,135 words letter for letter = 76.7 %. Its unedited output is in `dudout/v4/DECODE-v5.txt`. The marked sheet below is still sheet v3.
+
 How it was made, **version 3 (3 Dec 2026)** (`dudout/tools/v3/fiche3.py`, same rules as v2, fixed before counting; output `dudout/fiche/LECTURE-notee-v3.md`, `.json`): the raw decode of each cipher run by **key v3** (`dudout/cle/KEY-SYSA-v3.json` = key v2 plus the proposals of an independent reading by Fable (Anthropic API)) with **decoder v3** (`dudout/tools/v3/m4.py`; output `dudout/DECODE-v3.txt`) is aligned (difflib, no autojunk) with the contemporary decipherment, and each of its letters is classed:
 
 - plain = **sure**: the decode gives exactly this letter, from a value of key v2 (our own reading);

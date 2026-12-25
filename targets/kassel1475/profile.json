@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "kassel1475",
+ "title": "A secret alphabet and its heading, and a coded word in a recipe, Kassel, 8° Ms. chem. 20",
+ "documents": [
+  {
+   "id": "f243r",
+   "read": "read in part",
+   "shelfmark": "Universitätsbibliothek Kassel, 8° Ms. chem. 20, ff. 243r and 233v (ORKA 1673523789098, images 499 and 480)",
+   "year": 1475,
+   "date": "second half of the 15th century",
+   "country": "Holy Roman Empire",
+   "language": "Latin",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 12,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan, read by the contributor's model",
+    "image_quality": "good",
+    "notes": "The damaged signs are not in the count of different signs. Two signs on f. 233v are damaged."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for one letter: an alphabet of 23 signs written out in order under the line it reads.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The library's contents list does not mention an alphabet (as reported). Not in the HCPortal register or our files.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw directed the work and sent it (issue #3706). No person has compared the signs with the images.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), Dec 2026: transcription, key, reading, translation, for the contributor",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "The two rows of 23 signs taken as the Latin alphabet in order; the line above them reads alphabetum i arcamia.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Maintainers: key replayed on the signs as sent. The scan was not compared.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The row of signs has no letters beside it; its order was guessed from the number of signs.",
+  "key_evidence": "The line says that it is the heading of the alphabet below it; 12 letters are confirmed by it, the others rest on the order of the row.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "first_break": true,
+  "fraction_read": 0.5,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "2 of 4 words: the n of i[n] is supplied, and the word on f. 233v is damaged",
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "23 signs are too few for docs/_validate.py."
+  },
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Found the alphabet; transcription, key and reading, with Claude Opus 5.6 (issue #3706)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f. 233v, the coded word (vini or vivi)",
+    "blocker": "illegible"
+   },
+   {
+    "item": "f. 243r, i for in",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f243r",
+    "label": "The heading, and the word in the recipe",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.5,
+    "cipher_words": 4,
+    "holes": 2,
+    "summary": "The heading of a secret alphabet, and a recipe for cinnabar with one coded word.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3706 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The heading makes sense and describes what stands under it. The word in the recipe is damaged and stays open. The scan was not compared."
+    }
+   }
+  ]
+ }
+}

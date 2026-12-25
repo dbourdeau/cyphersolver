@@ -1,8 +1,8 @@
 # Clave "Damasco" (cat. 10815) : parsing, modèle de lettres espagnol (quadrigrammes), recherche de clé par escalade. Python pur.
 # Usage : python3 -I damasco.py prep | run
 import re,sys,json,math,random,unicodedata
-HERE='/Users/bdudout/Documents/cypher/dechiffrements-europe/clave-damasco-10815/'
-QUIJOTE='/Volumes/SPOF_2/Archives-Veille-cyber/deplaces-disque-interne-1611/_shared/cyphersolver/targets/esp318/lit/quijote.txt'
+HERE='$WORK/clave-damasco-10815/'
+QUIJOTE='targets/esp318/lit/quijote.txt'
 SEED_HOLD=20261217; N_WIT=200; RESTARTS=10; MIN_LETTERS=18
 SYMS=list(range(10,37)); SI={s:i for i,s in enumerate(SYMS)}
 FREQ_ORDER='eaosnridlctumpbghvqyfjzxkw'
