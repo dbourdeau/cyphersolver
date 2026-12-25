@@ -33,7 +33,7 @@ def main():
         dec.setdefault(r['ref'], []).append(' '.join('?' if d == '?' else ''.join(KEY[d.strip('{}')]) for d in ds))
     open(P('transcription.txt'), 'w', encoding='utf-8', newline='\n').write(
         '# BnF Arabe 2828, the digits as written, right to left on the page, first digit first here. / = word end added here,\n'
-        '# 9/ = a 9 that closes the word on the page. ? = blotted. Dots on the digits are not copied (irregular). One line per page line.\n'
+        '# 9/ = a 9 that closes the word on the page. ? = blotted. The dots on some digits are in copy_1366.tsv. One line per page line.\n'
         '# { } = digits the scribe wrote twice. f. 82v is view 83 (right-hand page), f. 80v is view 81 (right-hand page). On f. 80v the words between are in clear.\n'
         + ''.join(f'{k}: {" ".join(v)}\n' for k, v in lines.items()))
     open(P('decryption.txt'), 'w', encoding='utf-8', newline='\n').write(

@@ -18,4 +18,6 @@ F. 142v, a smoke that kills in one day: وراس **افعى** وامراره س�
 
 "الزجاج" (glass) stands on the page; the copy of 1371 has الزاج, vitriol.
 
-"القرظ" (acacia pods, used in tanning): the sign is a 9, which can be ظ, ص or ط. The copy of 1371 and the edition of 2009 write القرض.
+"القرظ" (acacia pods, used in tanning): the sign is a 9, which can be ظ, ص or ط. The copy of 1371 and the edition of 2009 write القرض; the copy of 1366 has the same signs as this one.
+
+"الك[..]ج": the copy of 1366 has seven separate signs here. Six of them fit الكاكنج, the word of the edition; the sixth looks like another ا where ن is needed.
