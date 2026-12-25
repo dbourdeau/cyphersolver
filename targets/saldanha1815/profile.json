@@ -1,0 +1,266 @@
+{
+ "schema_version": 1,
+ "target": "saldanha1815",
+ "title": "António de Saldanha da Gama, Congress of Vienna, to António de Araújo de Azevedo, 16 January and 20 May 1815: the slave trade, the English money and Guiana",
+ "documents": [
+  {
+   "id": "saldanha-1815-01-16",
+   "read": "read",
+   "shelfmark": "Arquivo Distrital de Braga, PT/UM-ADB/FAM/FAA-AAA/002060 (item 1410588)",
+   "date": "16 January 1815",
+   "year": 1815,
+   "country": "Portugal",
+   "route": "Vienna -> Rio de Janeiro",
+   "places": {
+    "from": "Vienna",
+    "to": "Rio de Janeiro"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Decipherment of the time beside the numbers, by F. J. M. de Brito according to the catalogue (contemporary.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 132,
+    "distinct": 73,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Arquivo Distrital de Braga scans, watermarked",
+    "image_quality": "good",
+    "notes": "Two AI agents, the second without sight of the first copy: 98.1% of the numbers of both letters the same; differences settled on the image."
+   }
+  },
+  {
+   "id": "saldanha-1815-05-20",
+   "read": "read in part",
+   "shelfmark": "Arquivo Distrital de Braga, PT/UM-ADB/FAM/FAA-AAA/002064 (item 1410592)",
+   "date": "20 May 1815",
+   "year": 1815,
+   "country": "Portugal",
+   "route": "Vienna -> Rio de Janeiro",
+   "places": {
+    "from": "Vienna",
+    "to": "Rio de Janeiro"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time on a separate sheet, image 4 (contemporary.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 136,
+    "distinct": 91,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Arquivo Distrital de Braga scans, watermarked",
+    "image_quality": "good",
+    "notes": "Two AI agents, the second without sight of the first copy: 98.1% of the numbers of both letters the same; differences settled on the image."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Numbers from 1 to 1205 for syllables, short words, letters and stops, not in alphabetical order; 1205 announces a number in clear.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-4",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 127,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1205,
+   "kinds": [
+    "syllables",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "The code book was not found. Four numbers after the date of the May letter (1317, 1415, 1433, 2394) lie above the range of all others."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherments of the time filed with both letters. No print or later reading was found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the search of the Portuguese archives; AI agents found the letter, read the images, made the key and the translation and checked the count. No person has checked the signs against the images.",
+  "tools": [
+   "decode.py",
+   "heldout.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: 268 numbers transcribed twice from the images, the second time without sight of the first; 98.1% the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "repeat/pattern analysis"
+   ],
+   "what": "Andrew Beling, with AI agents: the words of the decipherments divided over the numbers so that each number keeps one value in both letters: 119 numbers, no conflict.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: values of January laid along the May decipherment: 66 of 68 fit (97.1%); 1,000 shuffles: mean 17.7%, best 30.9%. Pass mark, written before the first version of the test: 90% and a shuffled mean below 25%.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: full Portuguese text and English translation; 121 of 125 cipher words given by the key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: no print or modern reading found in web searches; the terms compared with the convention of 21 and the treaty of 22 January 1815 in the London Gazette.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "Both letters were deciphered in 1815. The values were made by dividing the words of those decipherments over the numbers.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.968,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py on words.tsv: 121 of 125 cipher words (January 58 of 58, May 63 of 67). The class follows the May letter, which is under 95% because of four numbers after the date.",
+  "codes_open": {
+   "open": 4,
+   "total": 123,
+   "tokens_open": 4
+  },
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "January values fit the May decipherment in 66 of 68 places (heldout.py); 51 numbers that repeat keep one value.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "January: Francisco José Maria de Brito according to the catalogue; May: unknown hand, 1815"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: letter found, transcribed, key made from the decipherment, translation"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "1317 1415 1433 2394 at the end of the May letter",
+    "blocker": "no-key-material",
+    "detail": "The decipherer left them out. The code book, or another letter in this code with numbers above 1205, would settle them; neither was found."
+   },
+   {
+    "item": "division of su between 73 and 622 (clausura)",
+    "blocker": "no-key-material",
+    "detail": "The same."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "saldanha-1815-01-16",
+    "label": "Saldanha da Gama to António de Araújo de Azevedo, Vienna, 16 January 1815",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 58,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "£300,000 from England for captured ships, the debt remitted for Guiana, and the alliance of 1810 ended in exchange for abolition of the slave trade north of the line.",
+    "note": "Every group has a value.",
+    "contemporary": "contemporary.txt"
+   },
+   {
+    "doc": "saldanha-1815-05-20",
+    "label": "Saldanha da Gama to António de Araújo de Azevedo, Vienna, 20 May 1815",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read in part",
+    "read_share": 0.94,
+    "cipher_words": 67,
+    "holes": 4,
+    "cipher_markup": "⟦⟧",
+    "summary": "Portugal keeps Guiana for now; the slave trade south of the line stays without a term; Cayenne should be reinforced and Victor Hugues removed.",
+    "note": "The whole message is read; the four holes are the numbers after the date, which the decipherer also left out.",
+    "contemporary": "contemporary.txt"
+   }
+  ],
+  "notes": "No images are included; the scans are open on the site of the Arquivo Distrital de Braga."
+ }
+}

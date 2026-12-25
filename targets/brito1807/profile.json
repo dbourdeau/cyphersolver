@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "brito1807",
+ "title": "Francisco José Maria de Brito, Paris, to António de Araújo de Azevedo, 30 July 1807: how to answer Napoleon's demand on the ports",
+ "documents": [
+  {
+   "id": "brito-1807-07-30",
+   "read": "read",
+   "shelfmark": "Arquivo Distrital de Braga, PT/UM-ADB/FAM/FAA-AAA/E/003481 (item 1412156), images 1 and 2",
+   "date": "30 July 1807",
+   "year": 1807,
+   "country": "Portugal",
+   "route": "Paris -> Lisbon",
+   "places": {
+    "from": "Paris",
+    "to": "Lisbon"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time filed with the letter, images 4 and 5 (contemporary.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1366,
+    "distinct": 90,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Arquivo Distrital de Braga scans, watermarked",
+    "image_quality": "good",
+    "notes": "Two AI agents, the second without sight of the first copy: 98.1% the same; differences settled on the image by shape. One sign stays doubtful."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "symbol_kind": "letters and symbols",
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "summary": "Homophonic substitution, one sign for one letter, 89 signs; a small figure over a consonant sign adds the vowel after it (5 a, 4 e, 3 i, 2 o, 1 or a tick u). No word division, three stop signs.",
+  "distinct_symbols": 89,
+  "diacritics": {
+   "used": true
+  },
+  "notes": "The distinct count of 90 includes one doubtful sign. The figures for the vowels are those of the rules for a Paris embassy cipher of November 1807 (FAA-AAA/E/003827). ega1805 and navarro1806 are other keys of the same ministry."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment of the time on images 4 and 5 of the same record. No print or later reading was found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the search of the Portuguese archives; AI agents found the letter, read the images, made the key and the translation and checked the count. No person has checked the signs against the images.",
+  "tools": [
+   "decode.py",
+   "heldout.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: 1,366 signs transcribed twice from the images, the second time without sight of the first; 98.1% the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Andrew Beling, with AI agents: the decipherment of 1807 laid against the signs; each sign given its letter; figures over the signs found to add vowels.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "EM alignment",
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: table made by a program from the first two pages and tried on the third: 0.946 of the letters agree with the decipherment (pass mark 0.88 written first); 1,000 shuffled tables: mean 0.336, best 0.386.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: full Portuguese text and English translation; 305 of 314 cipher words given by the key alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: no print or modern reading found in web searches; Fugier (1930) not seen.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "The ministry deciphered the letter in 1807. The key was made by laying that decipherment against the signs.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.971,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py on words.tsv: 305 of 314 cipher words given by key.tsv alone. Word division is ours.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "A table made from the first two pages reads the third (heldout.py: 0.946 against 0.386 for the best shuffled table).",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "unknown clerk of the Portuguese ministry, 1807: the whole enciphered part"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: letter found, transcribed, key made from the decipherment, translation"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the word aquele (P2.10-11), one doubtful sign",
+    "blocker": "needs-physical-access",
+    "detail": "The decipherment gives the word. The sign is over-inked or corrected; only the sheet itself could settle it. The other eight words not counted are slips of the writer."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "brito-1807-07-30",
+    "label": "Brito to António de Araújo de Azevedo, Paris, 30 July 1807, no. 10",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.971,
+    "cipher_words": 314,
+    "holes": 9,
+    "cipher_markup": "⟦⟧",
+    "summary": "The ambassador in Paris wants the Portuguese minister in London warned of Napoleon's demand before it is made in Lisbon; Brito offers to carry the despatch to Holland under the pretext of taking the waters at Spa.",
+    "note": "Eight words with a slip of the writer and one with a doubtful sign are not counted; the decipherment of the time gives all nine.",
+    "contemporary": "contemporary.txt"
+   }
+  ],
+  "notes": "No images are included; the scans are open on the site of the Arquivo Distrital de Braga."
+ }
+}
