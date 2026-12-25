@@ -2,12 +2,17 @@
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
   "R1944": {
-   "cite": "Nationaal Archief 2.01.08 inv. 257, scan 434, right-hand page: the Foreign Ministry's decipherment of the time, bound right behind the letter (scans 432-433). Found by Team CIARA (issue #3636, 24 December 2026); not checked on the scan by us.",
-   "fields": {
-    "status": "decrypted (contemporary decipherment on scan 434)"
-   },
-   "record": "R1944",
-   "note": "HOLD: open scan 434 once before sending."
+   "skip": "HOLD: open scan 434 of NA 2.01.08 inv. 257 once before sending; not yet checked by us.",
+   "cite": "Nationaal Archief 2.01.08 inv. 257, scan 434, right-hand page: the Foreign Ministry's decipherment of the time, bound right behind the letter (scans 432-433)",
+   "fields": {},
+   "records": {
+    "R1944": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Decrypted",
+     "note": "The Foreign Ministry's decipherment is bound right behind the letter. Found by Team CIARA (issue #3636, 24 December 2026).",
+     "sent": false
+    }
+   }
   },
   "ubermann1558": {
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3592).",
