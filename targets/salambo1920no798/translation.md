@@ -1,5 +1,11 @@
-# SALAMBO Radiogram 798 (20 December 1920) — Translation Status
+# English Translation (Partial) — SALAMBO Radiogram 798 (20 December 1920, Cat. #6721)
 
-Status: **decoded, not read** (truncated witness: Sheets I–II survive with 729/809 cells; Sheet III carrying columns 2, 10, and the lower half of column 22 is missing from CAW-WBH I.301.8.660 part 6 between pp. 28 and 29).
+**Header (in clear):**
+> No. 286, Berlin, 179 words — Chicherin, Moscow — radiogram number 798 of 20 December 1920, SALAMBO 9-3-8-0-9 stop ...
 
-Key confirmation is statistically established (`z = +5.54`, `0/5000` random 24-column permutations reaching the observed Russian bigram score under unchanged frozen SALAMBO Key `93`), with isolated recognizable Russian words (`American`, `law`, `session/meeting`, `stop`), but no continuous English translation is claimed until a complete witness of Sheet III is located.
+**Partial Translation (aligned to `reading.md`; open spans and lost Sheet III columns marked `[…]`):**
+> […] of number [seven hundred] [ninety] seven [from] [Lapinsky] and further […] [excerpt] [from] the [bulletin] of the [Ministry of Foreign Affairs] […] of [eighteenth] […] [December] […] [conflict] [between] [Daszyński] […] and the [chairman] […] of the [commission] […] [Dąbski] […] as the [question] of the [final] […] [settlement] […] [French] [relations] […] [becomes more] [entangled] […] [this] [question] between […] on the one [hand] […] [continues] […] [session/meeting] […] [position] […] if [borders] […] [as] I heard […] [government] […] [material] […] [is located] […] [political] […].
+
+## Historical Context
+- **Sender / Recipient**: Viktor Kopp (Berlin) to Georgy Chicherin (Moscow), 20 December 1920, relaying a continuation of dispatch 797 from Pavel Lapinsky (*Лапинский*) summarizing a Polish Foreign Ministry (*Mininodela*) bulletin of 18 December 1920 on political friction between Ignacy Daszyński and Jan Dąbski (head of the Polish peace delegation at Riga) over the final settlement and relations with France.
+- **Missing Sheet III**: Columns 2, 10, and the lower portion of column 21 (1-based column 22) are absent from CAW-WBH I.301.8.660 part 6 between pp. 28 and 29.

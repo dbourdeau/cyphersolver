@@ -1,24 +1,29 @@
-# SALAMBO Radiogram 798 (Kopp to Chicherin, 20 December 1920) — Key Confirmation Notes
+# SALAMBO Radiogram 798 (Kopp to Chicherin, 20 December 1920) — Notes
 
-Status: not read
+Status: `read in part` (12 / 70 exact whole words = `17.1%` / `0.171429`, 58 holes; non-circular 5,000-trial Russian bigram control `obs=0.47609` vs `null=0.35568 +/- 0.01982`, `z = +6.08`, `0/5000` ties).
 
 ## Summary
 
-Independent sibling-key confirmation of frozen 24-column SALAMBO Key `93` (`targets/kopp1920no667/key.json`, indicator `93671`) on Viktor Kopp's Berlin-to-Moscow radiogram no. 798 of 20 December 1920 (`SALAMBO 93809`, Catalogue #6721, CAW-WBH I.301.8.660 part 6, PDF pp. 27–28, Toruń reception `5367`).
+Viktor Kopp's Berlin-to-Moscow radiogram no. 798 of 20 December 1920 (`SALAMBO 93809`, Catalogue #6721, CAW-WBH I.301.8.660 part 6, PDF pp. 27–28, Toruń reception `5367`), decoded under the unchanged frozen 24-column SALAMBO Key `93` (`targets/kopp1920no667/key.json`, indicator `93671`).
 
-- **Witness completeness**: Sheets I–II survive (`68` groups on p. 27 including 4-letter `arjx` at L04 right edge; `78` groups on p. 28 including short groups `qdt` and `iohi` padded with `?` to 5-letter slots = `729` grid cells out of `809` declared). Sheet III (`80` cells, filling columns 2, 10, and the lower portion of column 22) is absent before p. 29 (`Toruń 5385`).
-- **Non-circular control (`control.py`)**: Applying the unchanged frozen Key `93` readout order over 5,000 random 24-column permutations with general Russian Latin-transliteration bigrams yields observed `0.46242` vs. null `0.35488 ± 0.01943`, **`z = +5.54`**, **`0/5000` ties**.
+- **Scan-verified transcription corrections**:
+  1. `arjx` (p. 27, L04 group 7) reads **`arjsx`** (5 letters) on the scan.
+  2. `qdt` before `gnden` (p. 28, L03) is a crossed-out false start on the scan and is omitted.
+  3. `iohi?` before `ikoie` (p. 28, L08) reads **`iohir`** (5 letters) on the scan (restoring `maseria` = `ma[t]eria[l]` on row 32).
+  4. Near the top of p. 28 (groups 69–74, column 0), all 6 groups on line 1 (`tasgt ooeii sotoa sesoo otatk nmpad`) are written as 5-letter groups on the scan; 1 letter was dropped in transmission/reception inside column 0, and inserting a single `?` at wire offset `365` (after group 73 `otatk`) aligns all subsequent columns (`12, 9, 6, 13, 3, 7, 15, 5, 14, 20, 21`).
+- **Word count (`alignment.tsv`)**: Every letter not given by the key is enclosed in `[brackets]` in `reading.md` and `alignment.tsv`. Counting only words given whole by the key yields **12 / 70 exact whole words (`0.171429`)** and **58 holes** (`34` corrected words + `24` doubtful spans; `5` `x` separators excluded).
+- **Non-circular control (`control.py`)**: Applying the unchanged frozen Key `93` readout order over 5,000 random 24-column permutations with general Russian Latin-transliteration bigrams yields observed `0.47609` vs. null `0.35568 +/- 0.01982`, **`z = +6.08`**, **`0/5000` ties**.
 
 ## Transcription doubts
 
-- `arjx` (p. 27, L04 group 7): 4 letters on the scan.
-- `qdt` (p. 28, L14 group 5) and `iohi` (p. 28, L19 group 5): visibly short 3-letter and 4-letter reception groups on Sheet II, padded with `?` (`qdt??`, `iohi?`) to preserve 5-letter group alignment across the remaining blocks.
-- Standard handwritten cursive `u`/`n` and `o`/`a` ambiguities occur across Sheets I–II and are noted without plaintext-driven editing.
+- Standard handwritten cursive `u`/`n`, `o`/`a`, `e`/`c`, and radio-operator reception noise occur across Sheets I–II; all literal scan letters are preserved in `ciphertext.txt` and every non-key letter is bracketed in `reading.md` and `alignment.tsv`.
+- One letter is missing near the top of p. 28 (groups 69–74, column 0) with no visible 4-letter group on line 1 (`tasgt ooeii sotoa sesoo otatk nmpad`); the 1-character gap is placed at the group 73/74 boundary (`offset 365`).
 
 ## Remaining gaps
 
-- Sheet III (`80` cells, columns 2, 10, and lower column 22) is missing from CAW-WBH I.301.8.660 part 6 between pp. 28 and 29, preventing continuous Russian reading (`class: not read`, `state: decoded, not read`).
+- **Missing Sheet III (83 cells)**: Sheet III of Toruń reception `5367` is absent from CAW-WBH I.301.8.660 part 6 between pp. 28 and 29, leaving **columns `2`, `10`, and rows 19–33 of column `21` (1-based column `22`)** completely lost (`83` `?` cells).
+- **1-character reception drop**: 1 `?` cell at wire offset `365` (row 31 of column `0`), bringing total missing/gap cells to `84 / 809`.
 
 ## Escalation
 
-- [ ] Search other CAW-WBH I.301.8.660 parts or British HW 12 intercepts for a complete copy (or Sheet III) of Berlin radiogram 798 (`93809`, 20 Dec 1920) to complete the missing 3 columns and upgrade from `decoded, not read` to `read in part`.
+- [ ] Search other CAW-WBH I.301.8.660 parts or British HW 12 intercepts for Sheet III (or a complete copy) of Berlin radiogram 798 (`93809`, 20 Dec 1920) to restore lost columns 2, 10, and lower 21 (1-based 22).

@@ -33,6 +33,9 @@ def main():
     ct = "".join(c for c in open(os.path.join(HERE, "ciphertext.txt"), encoding="utf-8").read().lower() if c.isalpha() or c == "?")
     W, N = key["width"], key["declared_length"]
     order = key["readout_order_zero_based"]
+    for gap in sorted(key.get("gap_insertions", []), key=lambda g: g["wire_offset"], reverse=True):
+        off = gap["wire_offset"]
+        ct = ct[:off] + "?" * gap["length"] + ct[off:]
     s_full = ct + "?" * (N - len(ct))
     obs = dec_score(s_full, W, order)
 

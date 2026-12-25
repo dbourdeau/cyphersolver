@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6721",
-      "read": "not read",
+      "read": "read in part",
       "date": "1920-12-20",
       "year": 1920,
       "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 6, PDF pp. 27-28 (fols. 628-629), Torun 5367",
@@ -25,7 +25,7 @@
         "source": "Clear routing preamble survives; Sheet III missing."
       },
       "length": {
-        "tokens": 729,
+        "tokens": 725,
         "distinct": 26,
         "unit": "letters",
         "measured": true,
@@ -35,7 +35,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=27",
         "image_quality": "good",
-        "notes": "Transcribed Sheets I-II (726 received letters + 3 masked '?' slots in short groups qdt/iohi = 729/809 cells; Sheet III absent)."
+        "notes": "Transcribed Sheets I-II (145 five-letter groups = 725 received letters after restoring 5-letter arjsx on p. 27, dropping crossed-out false start qdt on p. 28, and restoring 5-letter iohir on p. 28; plus 1-char reception drop at offset 365 and 83 missing Sheet III cells in cols 2, 10, and lower col 21 [1-based 22])."
       }
     }
   ],
@@ -43,7 +43,7 @@
     "types": [
       "transposition"
     ],
-    "summary": "Single 24-column irregular columnar transposition of Latin-transliterated Russian (SALAMBO Key 93, indicator 93809, 809 declared cells, 729 surviving).",
+    "summary": "Single 24-column irregular columnar transposition of Latin-transliterated Russian (SALAMBO Key 93, indicator 93809, 809 declared cells, 725 surviving).",
     "symbol_kind": "letters",
     "distinct_symbols": 26,
     "key_order": "not applicable",
@@ -73,7 +73,7 @@
       "sibling key"
     ],
     "attack": "sibling key",
-    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed cryptanalysis; AI agent transcribed Sheets I-II from WBH PDF part 6, applied unchanged frozen SALAMBO Key 93 (targets/kopp1920no667/key.json), and ran the 5,000-trial non-circular Russian bigram control.",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed cryptanalysis; AI agent transcribed Sheets I-II from WBH PDF part 6, corrected three transcription slips against pp. 27-28, applied unchanged frozen SALAMBO Key 93 (targets/kopp1920no667/key.json), produced the reading, translation, and alignment, and ran the 5,000-trial non-circular Russian bigram control.",
     "models": [
       "Gemini"
     ],
@@ -89,7 +89,7 @@
     {
       "date": "2026-12-25",
       "kind": "transcription",
-      "what": "Transcribed Sheets I-II of Torun 5367 (CAW-WBH I.301.8.660 part 6, PDF pp. 27-28; 729/809 cells surviving).",
+      "what": "Transcribed Sheets I-II of Torun 5367 (CAW-WBH I.301.8.660 part 6, PDF pp. 27-28; 145 five-letter groups = 725 received letters after restoring arjsx and iohir and dropping crossed-out false start qdt).",
       "result": "worked"
     },
     {
@@ -98,7 +98,7 @@
       "technique": [
         "key matching"
       ],
-      "what": "Applied unchanged frozen 24-column SALAMBO Key 93 (targets/kopp1920no667/key.json) to the 809-cell grid.",
+      "what": "Applied unchanged frozen 24-column SALAMBO Key 93 (targets/kopp1920no667/key.json) with 1-char reception drop at offset 365 and 83 missing Sheet III cells (cols 2, 10, lower col 21 [1-based 22]), recovering 12/70 exact whole words (58 holes) of Russian diplomatic prose on Lapinsky's dispatch 797, a Polish Mininodela bulletin of 18 December, and friction between Daszynski and Dabski.",
       "result": "worked"
     },
     {
@@ -107,22 +107,21 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Verified non-circular 5,000-trial random 24-column permutation control (observed 0.46242 vs null 0.35488 +/- 0.01943, z = +5.54, 0/5000 ties) and _replay.py --check.",
+      "what": "Verified non-circular 5,000-trial random 24-column permutation control (observed 0.47609 vs null 0.35568 +/- 0.01982, z = +6.08, 0/5000 ties) and _replay.py --check.",
       "result": "worked"
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "recovered",
     "first_break": false,
     "method": "read with known key",
-    "method_basis": "Applied unchanged frozen SALAMBO Key 93 (targets/kopp1920no667/key.json) to the truncated 729/809-cell intercept.",
+    "method_basis": "Applied unchanged frozen SALAMBO Key 93 (targets/kopp1920no667/key.json) to the 725/809-cell intercept (1-char drop at offset 365; Sheet III missing cols 2, 10, lower col 21 [1-based 22]), measuring 12/70 exact whole words (58 holes).",
     "key_file": "key.json",
     "contribution": [
-      "transcription",
-      "key recovered"
+      "transcription"
     ],
-    "fraction_read": 0.0,
+    "fraction_read": 0.171429,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "verification": [
@@ -132,28 +131,36 @@
       "date": "2026-12-25",
       "model": "General Russian Latin-transliteration bigram control (control.py)",
       "file": "decryption.txt",
-      "tokens": 726,
+      "tokens": 725,
       "types": 26,
-      "tokens_per_type": 27.923,
-      "score": 0.46242,
+      "tokens_per_type": 27.885,
+      "score": 0.47609,
       "nulls": {
         "random_key": {
           "n": 5000,
-          "mean": 0.35488,
-          "sd": 0.01943,
-          "z": 5.54,
+          "mean": 0.35568,
+          "sd": 0.01982,
+          "z": 6.08,
           "p": 0.0
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial non-circular random 24-column permutation control on unchanged frozen Key 93: z = +5.54, 0/5000 ties."
+      "notes": "5,000-trial non-circular random 24-column permutation control on unchanged frozen Key 93: obs=0.47609 vs null=0.35568+/-0.01982, z = +6.08, 0/5000 ties."
     },
     "texts": [
       {
         "doc": "6721",
         "label": "Kopp to Chicherin, SALAMBO radiogram 798 (20 December 1920)",
-        "state": "decoded, not read",
-        "summary": "Truncated 729/809-cell witness (Sheet III absent) confirms unchanged frozen 24-column SALAMBO Key 93 at z=+5.54 (0/5000 ties) with isolated Russian fragments (amerik, penskix, zakon, zssedan, stop)."
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian in Latin transliteration",
+        "state": "read in part",
+        "read_share": 0.171429,
+        "cipher_words": 70,
+        "holes": 58,
+        "summary": "725/809-cell witness (Sheet III missing cols 2, 10, lower col 21 [1-based 22]) decoded under unchanged frozen 24-column SALAMBO Key 93 (z=+6.08, 0/5000 ties), yielding 12/70 exact whole words (58 holes) of Russian diplomatic prose on Lapinsky's dispatch 797, an 18 December Polish Mininodela bulletin, and friction between Daszynski and Dabski."
       }
     ],
     "credits": [
