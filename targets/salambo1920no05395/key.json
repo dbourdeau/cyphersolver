@@ -1,0 +1,43 @@
+{
+  "system": "SALAMBO",
+  "family": 5,
+  "indicator": "05395",
+  "opening_indicator_as_written": "059539",
+  "declared_length": 395,
+  "width": 25,
+  "send_to_plain": [
+    9,
+    7,
+    2,
+    5,
+    16,
+    4,
+    21,
+    13,
+    19,
+    14,
+    20,
+    24,
+    10,
+    15,
+    0,
+    18,
+    22,
+    3,
+    23,
+    8,
+    17,
+    12,
+    1,
+    6,
+    11
+  ],
+  "source_sibling": "targets/chicherin1920no7808/key.json",
+  "peer_sibling": "targets/kopp1920no796/key.json",
+  "alignment_edits": {
+    "G14_kloder": "trimmed 6-letter 'kloder' -> 'klder' (recovers 'freund[e]' row 08 and 'getroft[e]n' row 09)",
+    "G35_pore": "padded 4-letter 'pore' -> 'pore?'",
+    "G70_gap": "inserted 1 missing 5-letter group ('?????') at group boundary wire offset 350 between 'lpoio' and 'exsin' (inside plain col 01)"
+  },
+  "notes": "Frozen Family 05 25-column SALAMBO order from targets/chicherin1920no7808 (Andrew Beling) and targets/kopp1920no796; closing indicator 05395 matches 395 cells (389 visible letters + 6 masked cells)."
+}

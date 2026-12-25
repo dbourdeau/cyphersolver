@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "target": "salambo1920no05395",
+  "title": "Viktor Kopp to Georgy Chicherin, bilingual SALAMBO radiogram 05395 of 6 December 1920 (Catalogue 12121)",
+  "documents": [
+    {
+      "id": "12121",
+      "read": "not read",
+      "date": "1920-12-06",
+      "year": 1920,
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, PDF pp. 136-137 (Toruń reception 4082)",
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration and German",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble and closing survive; no printed plaintext found."
+      },
+      "length": {
+        "tokens": 395,
+        "distinct": 22,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=136",
+        "image_quality": "good",
+        "notes": "Transcribed directly from WBH I.301.8.660/5 pp. 136-137 (Sheet I p. 137, Sheet II p. 136; barred ū=u vs unbarred n; 389 visible letters + 6 masked gap/short-group cells = 395 cells matching closing indicator 05395)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 25-column ragged columnar transposition (SALAMBO Family 05, indicator 05395, 395 cells = 20 cols of 16 + 5 cols of 15) carrying a bilingual Russian relay preamble and German body.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 22,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from origin/main and GitHub PRs; applies frozen Family 05 sibling key from targets/chicherin1920no7808 / targets/kopp1920no796."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed triage and verification; AI agent transcribed WBH I.301.8.660/5 pp. 136-137 (resolving barred ū vs unbarred n), applied frozen SALAMBO Family 05 key unchanged, localized the single dropped 5-letter group at wire offset 350, and ran the 5,000-trial random-permutation control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Python 3",
+      "replay.py",
+      "control.py",
+      "docs/_replay.py",
+      "docs/_check_profile.py"
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 5, PDF pp. 136-137 (Sheet I p. 137 + Sheet II p. 136; resolved clerk's barred ū vs unbarred n; 389 visible letters + 6 masked cells = 395 cells matching closing indicator 05395).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Applied frozen 25-column SALAMBO Family 05 order from targets/chicherin1920no7808 / targets/kopp1920no796 unchanged and localized 1 dropped 5-letter group at group boundary wire offset 350; passed 5,000-trial non-circular German+Russian bigram control.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "Applied frozen 25-column SALAMBO Family 05 order from targets/chicherin1920no7808 (Andrew Beling) and targets/kopp1920no796 unchanged to Cat. 12121 (05395), revealing a bilingual Russian relay preamble and German message concerning the Russian Communist Youth League and an urgent summons to Berlin; verified by bidirectional replay and 5,000-trial non-circular bigram control.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "General German + Russian Latin-transliteration bigram control (control.py)",
+      "file": "decryption.txt",
+      "tokens": 395,
+      "types": 22,
+      "tokens_per_type": 17.955,
+      "score": 0.63927,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.40216,
+          "sd": 0.0258,
+          "z": 9.19,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular random 25-column permutation control using general German+Russian bigrams (control.py): obs=0.63927 vs null=0.40216+/-0.02580, z=+9.19, 0/5000 ties."
+    },
+    "texts": [
+      {
+        "doc": "12121",
+        "label": "Kopp to Chicherin, bilingual SALAMBO radiogram 05395 (6 December 1920)",
+        "state": "decoded, not read",
+        "summary": "Russian relay preamble from Kopp repeating a 12 November radio, followed by a German-language message referencing the Russian Communist Youth League (Russischer Kommunistischer Jugendverband), a congress session and unchanged resolution, and an urgent request for an immediate journey to Berlin."
+      }
+    ],
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "date": "2026-01-01",
+        "note": "Recovered the 25-column SALAMBO Family 05 column order in targets/chicherin1920no7808."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Transcribed Cat. 12121, applied frozen SALAMBO Family 05 key, localized the dropped group, and verified with AI assistance (Gemini)."
+      }
+    ]
+  }
+}
