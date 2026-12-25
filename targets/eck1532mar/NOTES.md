@@ -130,7 +130,7 @@ What the letters say (translation.md):
   Ferdinand as King of the Romans, from the sense; not established.)
 - **Letter B (19 March 1532).** The dukes have weighed Philip's letter, as their answer to Saxony shows; the agreed diet
   can no longer be refused and must be attended by Saxony and Hesse; the dukes cannot come in person and will send
-  councillors, Weissenfelder or Eck. The Emperor called Eck to Regensburg and has undertaken to settle the long-standing
+  councillors, Weissenfelder or Eck. The dukes sent Eck to Regensburg on letters of the Emperor, who has undertaken to settle the long-standing
   neighbourly disputes between Ferdinand and Bavaria. He sends a letter of [Ι] to the dukes, asks what can be expected
   from Saxony about the young [prince] of Württemberg, and in a postscript asks Philip to use the enclosed new cipher,
   "dan die izig verkert werden sol" (for the present one is to be changed).

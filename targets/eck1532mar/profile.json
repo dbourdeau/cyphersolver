@@ -1,0 +1,316 @@
+{
+ "schema_version": 1,
+ "target": "eck1532mar",
+ "title": "Leonhard von Eck, chancellor of Bavaria, to Landgrave Philip of Hesse, Regensburg, 28 February and 19 March 1532 (HStAM Best. 3 Nr. 1450, catalogue 563): Eck's second key, rebuilt from his letter of 10 March 1532 and its contemporary clear copy; two letters read in part - the Reichstag of Regensburg, the diet of Coburg, the English and French kings, the young prince of Württemberg and a new cipher",
+ "documents": [
+  {
+   "id": "hstam-3-1450-1532-02-28",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps) Nr. 1450, ff. 21r-22r (images 0021 right, 0022 left and right)",
+   "date": "28 February 1532 (\"mitwochs nach Reminiscere\")",
+   "year": 1532,
+   "country": "Germany",
+   "route": "Leonhard von Eck, chancellor of the dukes of Bavaria, at Regensburg -> Landgrave Philip of Hesse",
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss or copy; three small letters over one word of f.21r L06.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2004,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HStAM images, https://digitalisate-he.arcinsys.de/hstam/3/1450/ (images 0021, 0022); linked, not reproduced",
+    "image_quality": "fair",
+    "notes": "Binarised microfilm. Plaintext-guided transcription by two Claude sessions (f.21r; f.21v-22r) with the key, then a second look at 33 doubtful words of f.21r on enlargements (22 words changed). 2,004 signs in 433 cipher words (measured on the f.21r-22r lines of transcription.txt without the word separators)."
+   }
+  },
+  {
+   "id": "hstam-3-1450-1532-03-19",
+   "read": "read",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps) Nr. 1450, ff. 20r-20v (images 0020 right, 0021 left)",
+   "date": "19 March 1532 (Tuesday after Judica)",
+   "year": 1532,
+   "country": "Germany",
+   "route": "Leonhard von Eck, chancellor of the dukes of Bavaria, at Regensburg -> Landgrave Philip of Hesse",
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Only the clear dating line with Eck's monogram on f.20v; no gloss or copy of the cipher.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1316,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HStAM images, https://digitalisate-he.arcinsys.de/hstam/3/1450/ (images 0020, 0021); linked, not reproduced",
+    "image_quality": "fair",
+    "notes": "Plaintext-guided transcription by one Claude session with the key, from a first pass of f.20r L01-L22 by the session that opened the target. 1,316 signs in 278 cipher words (measured on the f.20r-20v lines of transcription.txt without the word separators)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution of invented signs with word division, signs for ch, ff, ll, rr, ss and sch, word signs for und and ich, name signs shared with Eck's key of 11 February 1532, and a null group; Early New High German.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 88,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment of the two letters anywhere (PRIOR_ART.md). The key letter of 10 March 1532 has its contemporary clear copy in the same file (f.16r ff.), used as known plaintext to rebuild the key; Wille 1882 paraphrases that letter."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "known plaintext",
+  "human_role": "None on the signs: no person checked the transcription or the reading. The project owner set the task.",
+  "tools": [
+   "Python (deskew and line-strip scripts, decode.py, replay.py, mk_validation.py)"
+  ],
+  "models": [
+   "Anthropic Claude Opus 5.5 (transcriptions, alignment with the clear copy, key table, second look, reading, translation, this folder)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Images 0015-0022 of HStAM 3 Nr. 1450 downloaded from digitalisate-he.arcinsys.de (one request every 3 s); the letters of 19 March and of late February 1532 found in a second key, with the 10 March letter of the same key and its clear copy (f.16r ff.).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Wille 1882 (full OCR), Küch's inventory, DECODE (known.py), Tomokiyo: no decipherment of the letters; Wille cites the 10 March letter as deciphered; RTA Jüngere Reihe 10 not online, not checked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "f.14r of the 10 March letter transcribed sign by sign and aligned word by word with the clear copy (pair_14r.txt): 193 cipher words, all in the copy's order; values for 52 letter and double-letter signs and the null group, the King of France (++) and the Emperor (barred λ) from the copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Letters A (f.21r-22r) and B (f.20r-20v) transcribed sign by sign by three Claude sessions, plaintext-guided, with the provisional key; new signs labelled and valued from context.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key 1 (sheet of 11 Feb 1532, targets/eck1532) and key 3 (Nr. 1452 sheet, targets/eck1533) compared with key 2: different letter alphabets; key 1's name signs 31 Sachsen, 13 Ferdinand, Θ Wirtenberg, barred Λ Kayser and π-with-a-hat Bayern fit the name signs of key 2 in context and were taken over.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Second look at 33 doubtful words of f.21r on enlargements by another Claude session: a forked Y = n separated from y = u, a three-legged k and a w-form found; 22 words' signs changed (dan, kheiner, khonen, zutrenen, durch, ainander, inen, wirdet ...); letter A from 86.6 % to 91.0 % before the names.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "decryption.txt (key output), reading.md with every departure marked, translation.md; docs/_replay.py: 672 of 703 valued words exact, 26 marked, none unmarked. Strict count: letter A 394 of 433 words, letter B 267 of 278, together 661 of 711 (93.0 %).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 3055 tokens, 68 types, de-1500s order 4: reading -1.992 per letter; random keys -5.147 (z 8.3); key annealed onto shuffled ciphertext best -3.218 (mean -3.245, z 61.6); annealer on the real text -2.155. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "de-1500s",
+   "file": "validation.tsv",
+   "tokens": 3055,
+   "types": 68,
+   "tokens_per_type": 44.93,
+   "score": -1.992,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.147,
+     "sd": 0.38,
+     "max": -4.237,
+     "z": 8.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.245,
+     "sd": 0.02,
+     "max": -3.218,
+     "z": 61.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.155,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.992; polyphony 0.0; 265 unread tokens left out; annealer on the real text from random keys reached -2.155"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was rebuilt from Eck's letter of 10 March 1532 in the same key and its contemporary clear copy, both in the same file, and extended in context; the names come from the nomenclator of Eck's key of 11 February 1532.",
+  "key_evidence": "A parallel clear text: the contemporary clear copy (f.16r ff.) of Eck's 10 March 1532 letter in the same key, against which f.14r was aligned word by word (pair_14r.txt), and the nomenclator of Eck's key sheet of 11 February 1532 (targets/eck1532/key.tsv) for the names.",
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the Hessian chancery's clear copy of Eck's letter of 10 March 1532 (HStAM 3 Nr. 1450 f.16r ff.), used to rebuild the key, and the nomenclator of Eck's key sheet of 11 February 1532 (images 0006-0010) as tabled in targets/eck1532",
+    "date": "2026-12-25",
+    "source": "HStAM Best. 3 Nr. 1450"
+   },
+   {
+    "who": "williamsv",
+    "role": "key or decipherment used",
+    "note": "the table of key 1 (targets/eck1532/key.tsv, with Google Gemini and Anthropic Claude), whose name signs were taken over into key 2",
+    "date": "2026-12-25",
+    "source": "targets/eck1532/key.tsv"
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.93,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Strict count over reading.md aligned with transcription.txt, cipher words: 711 words, 50 carrying a mark (supplied or corrected letters, words that give no sense, unread signs, name signs without a value), 661 read; docs/_replay.py: 672 of 703 valued words exact, 26 marked, 0 unmarked.",
+  "codes_open": {
+   "open": 3,
+   "total": 9,
+   "tokens_open": 5
+  },
+  "gaps": [
+   {
+    "item": "letter A: 39 marked words (NOTES.md, Remaining gaps)",
+    "blocker": "workable",
+    "detail": "a blind or human check of the signs; the clerk's forms for lost letters."
+   },
+   {
+    "item": "letter B: 11 marked words (NOTES.md, Remaining gaps)",
+    "blocker": "workable",
+    "detail": "a second transcription of f.20r-20v."
+   },
+   {
+    "item": "name or matter signs without a value: NAME_V (twice), NAME_I (twice), NAME_KNOB (once)",
+    "blocker": "workable",
+    "detail": "not on key 1's list; the rest of the 10 March letter with its copy may show them."
+   },
+   {
+    "item": "f.14v-15v of the key letter and its copy not transcribed",
+    "blocker": "workable",
+    "detail": "would put the 15 context-only signs on copy evidence."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "hstam-3-1450-1532-02-28",
+    "label": "Letter A, 28 February 1532, f.21r-22r (63 lines)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.91,
+    "cipher_words": 433,
+    "holes": 39,
+    "summary": "Written the day the Emperor came to Regensburg: the Bavarian dukes approve Philip's dealings through Wilhelm von Haber but will admit no mediation by the two partisan electors; the Emperor and Ferdinand would gain the [Ǝ] (probably the election) and do nothing else; the King of England has sent a trusted bishop; the dukes cannot send councillors to Coburg or Frankfurt and want everything put off to the Reichstag.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (the session that wrote this folder; not a person)",
+     "date": "2026-12-25",
+     "note": "Read reading.md as sentences against the translation: coherent German with scattered holes; f.21r is the roughest page (22 of the 39 holes), f.21v and f.22r read nearly throughout. Not compared sign by sign by a person."
+    }
+   },
+   {
+    "doc": "hstam-3-1450-1532-03-19",
+    "label": "Letter B, 19 March 1532, f.20r-20v (43 lines)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.96,
+    "cipher_words": 278,
+    "holes": 11,
+    "summary": "The dukes have answered Saxony; the agreed diet perhaps can no longer be refused and must be attended by Saxony and Hesse, and the dukes will send councillors (Weissenfelder or Eck); the dukes have sent Eck to Regensburg on the Emperor's letters, and the Emperor has undertaken to settle the long neighbourly disputes between Ferdinand and Bavaria; Eck asks what Saxony intends about the young prince of Württemberg, and in a postscript tells Philip to use the enclosed new cipher, for the present one is to be changed.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (the session that wrote this folder; not a person)",
+     "date": "2026-12-25",
+     "note": "Coherent German with 11 holes in 278 words; read as sentences and translated. Not compared sign by sign by a person."
+    }
+   }
+  ]
+ }
+}
