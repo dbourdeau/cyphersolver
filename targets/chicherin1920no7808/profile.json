@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6704",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 834–835, PDF pp. 134–135 upper",
       "date": "3 November 1920",
       "year": 1920,
@@ -117,7 +117,7 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "A candidate order was fitted to the complete 538-letter ciphertext using an existing general language score. The marked bilingual reading is provisional pending a repository reading review. Historical corroboration followed the freeze.",
@@ -150,7 +150,7 @@
           "p": 0.0
         }
       },
-      "notes": "Upgraded from weak (39 shuffled refits) to pass via 5,000-trial non-circular permutation control (z = +10.01, 0/5,000 ties), docs/_replay.py measurement (63/74 exact words = 85.1%, 489/504 units = 97.0%, 0.0% unmarked), and independent cross-dispatch confirmation of Key 05 on karakhan1920no340 and salambo1920no05395."
+      "notes": "Upgraded from weak (39 shuffled refits) to pass via 5,000-trial non-circular permutation control (z = +10.01, 0/5,000 ties), the count of 62 of 74 whole words (83.8%; docs/_replay.py says 63 because it takes SOUET for SOVET), and independent cross-dispatch confirmation of Key 05 on karakhan1920no340 and salambo1920no05395."
     },
     "provenance": "contributed",
     "credits": [
@@ -180,7 +180,7 @@
         "who": "agp1p7",
         "role": "verification",
         "date": "2026-12-25",
-        "note": "Added 5,000-trial non-circular Russian bigram control (z = +10.01, 0/5,000), generated docs/_replay.py verification (63/74 exact words = 85.1%, 0.0% unmarked), and linked independent sibling-key confirmations of Key 05 on targets/karakhan1920no340 and salambo1920no05395 (with AI assistance, Gemini)."
+        "note": "Added 5,000-trial non-circular Russian bigram control (z = +10.01, 0/5,000), generated docs/_replay.py verification (0.0% unmarked), and linked independent sibling-key confirmations of Key 05 on targets/karakhan1920no340 and salambo1920no05395 (with AI assistance, Gemini)."
       }
     ],
     "gaps": [
@@ -200,7 +200,9 @@
         "doc": "6704",
         "label": "Tsentrokrest’s reply for Brodovsky within SALAMBO 7808",
         "language": "ru",
-        "state": "read",
+        "state": "read in part",
+        "read_share": 0.838,
+        "reading_review": {"grade": "B", "by": "PR review of #3889 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian from the address to Brodovsky to the request for an allocation: the rejected draft, relief through representatives abroad. 62 of 74 words exact, 12 corrected in brackets. Not compared with the scan."},
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",
         "reading": "reading-ru.md",
@@ -211,7 +213,7 @@
         "note": "62 exact and 12 restored lexical spans under the frozen segmentation. Fourteen service or separator spans are outside the count. The probable restorations are retained as holes."
       }
     ],
-    "fraction_read": 0.851,
+    "fraction_read": 0.838,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words"
   }

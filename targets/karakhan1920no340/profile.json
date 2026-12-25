@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-6-p116-117-cat6864",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117",
       "date": "1920-11-14",
       "year": 1920,
@@ -120,15 +120,15 @@
     {
       "date": "2026-12-25",
       "kind": "transcription",
-      "what": "Paleographic ink re-collation of CAW-WBH I.301.8.660 part 6, PDF pp. 116-117 at 6000x9300 px, resolving the Toruń clerk's barred ū ('u') vs unbarred 'n', open-arch 'h' vs 'b', cursive 'k'/'l', 3-hump 'm', unlooped 'c', and tailed 'q' under unchanged SALAMBO Key 05: lifted exact words from 50/142 (35.21%) to 72/142 (50.70%, read in part), exact scored letter cells from 552/779 (70.9%) to 608/779 (78.0%), and disjoint 5,000-trial 3-gram controls from z=9.57/9.79 to z=14.48/15.09 (0/5,000 exceedances).",
+      "what": "Paleographic ink re-collation of CAW-WBH I.301.8.660 part 6, PDF pp. 116-117 at 6000x9300 px, resolving the Toruń clerk's barred ū ('u') vs unbarred 'n', open-arch 'h' vs 'b', cursive 'k'/'l', 3-hump 'm', unlooped 'c', and tailed 'q' under unchanged SALAMBO Key 05: lifted exact words, without the x separators, from 24/118 (20.3%) to 48/118 (40.7%), exact scored letter cells from 552/779 (70.9%) to 608/779 (78.0%), and disjoint 5,000-trial 3-gram controls from z=9.57/9.79 to z=14.48/15.09 (0/5,000 exceedances).",
       "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Applies targets/chicherin1920no7808/key.json (SALAMBO Key 05, indicator 05538, width 25) unchanged (SALAMBO Key 05, width 25, 780 grid cells); after paleographic re-collation of the Toruń intercept sheet, 72 of 142 cipher words stand exact (50.70%, 608/779 exact scored cells = 78.0%, 0.0% unmarked differences).",
+    "method_basis": "Applies targets/chicherin1920no7808/key.json (SALAMBO Key 05, indicator 05538, width 25) unchanged (SALAMBO Key 05, width 25, 780 grid cells); after paleographic re-collation of the Toruń intercept sheet, 48 of 118 cipher words stand exact (40.7%; the 24 x separators are not counted; 608/779 exact scored cells = 78.0%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -143,7 +143,7 @@
     "validation": {
       "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (72/142 exact words = 50.70%, 608/779 exact cells = 78.0%, 0.0% unmarked, reproduces), and two 5,000-trial controls in control.py (z = 14.48 / 15.09, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (72/142 exact tokens, 48/118 words without the x separators = 40.7%, 608/779 exact cells = 78.0%, 0.0% unmarked, reproduces), and two 5,000-trial controls in control.py (z = 14.48 / 15.09, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -176,10 +176,10 @@
         "detail": "Single-witness Polish radio-intercept copy in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117 without an outgoing/incoming NKID file witness"
       }
     ],
-    "fraction_read": 0.507042,
+    "fraction_read": 0.40678,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged SALAMBO Key 05 (25 columns, 780 cells): 72 of 142 cipher words exact (50.70%), 66 marked, 4 unread, 0 unmarked (608/779 exact scored cells = 78.0%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged SALAMBO Key 05 (25 columns, 780 cells): 72 of 142 tokens exact; without the 24 exact x separators 48 of 118 words (40.7%), 66 marked, 4 unread, 0 unmarked (608/779 exact scored cells = 78.0%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -195,9 +195,9 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
-        "read_share": 0.507042,
-        "cipher_words": 142,
+        "state": "decoded, not read",
+        "read_share": 0.40678,
+        "cipher_words": 118,
         "holes": 70,
         "summary": "Transmitted by Lev Karakhan in Moscow to Viktor Kopp in Berlin (14 November 1920, radio 340, Toruń docket 2720, SALAMBO indicator 05780, width 25, consistent with targets/chicherin1920no7808/key.json): urgent directive from Karl Radek as Deputy Chairman of Tsentroevak for Alexander Eiduk concerning 300 Russian POWs stranded in Northern Schleswig after its 1920 transfer to Denmark, detailing the 50,000 Danish kroner steamer charter (23,000 kroner raised by the POWs themselves, 30,000 kroner requested after Kopp's refusal and Vneshtorg's currency shortage) and instructing repatriation via Germany."
       }

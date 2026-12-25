@@ -1,6 +1,6 @@
 # Reading — SALAMBO radiogram 502, Berlin to Moscow, 16 November 1920 (Cat. 9209)
 
-Status: **read in part** (52 of 144 word spans exact = 36.1%, 84 bracket-marked reception/gap repairs, 8 unread spans; 0.0% unmarked differences under `docs/_replay.py --check`).
+Status: **decoded, not read** (49 of 139 words whole = 35.3%, 83 corrected, 7 unread, the 5 x separators not counted; 0.0% unmarked differences under `docs/_replay.py --check`).
 
 ## Latin-transliterated reading (brackets mark reception slips or provisional gap spans)
 

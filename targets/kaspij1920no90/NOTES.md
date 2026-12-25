@@ -66,7 +66,7 @@ L5: абоп е х начрадио волинц во
 L6: [crossed: аен]енком яблонски
 ```
 
-*(Note: on L6 of p. 123, duplicated groups `97493, 59506` and their tentative gloss `аен` are crossed out, leaving clean `97493 / 59506` -> `во|енком яблонски`. On our primary copy `I.301.8.665/4 p. 66`, the corresponding groups were garbled as `97483 59906`, causing the parity/unassigned-pair slip `ш[35]а[06]енком яблонск`.)*
+*(Note: on L6 of p. 123, the repeated group `97493` and the wrong group `59906` and their tentative gloss `аен` are crossed out, leaving clean `97493 / 59506` -> `во|енком яблонски`. On our primary copy `I.301.8.665/4 p. 66`, the corresponding groups were garbled as `97483 59906`, causing the parity/unassigned-pair slip `ш[35]а[06]енком яблонск`.)*
 
 ### Word-by-Word Comparison with `reading.md`
 

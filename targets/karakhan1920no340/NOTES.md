@@ -1,6 +1,6 @@
 # Lev Karakhan (relaying Karl Radek, Deputy Chairman of Tsentroevak) to Viktor Kopp for Alexander Eiduk, Moscow to Berlin, 14 November 1920: SALAMBO Radiogram No. 340 on repatriating 300 Russian POWs from Northern Schleswig via Germany (CAW-WBH I.301.8.660/6 pp. 116–117, catalogue 6864)
 
-Status: read in part (`72 / 142` exact words = `50.70%`, `608 / 779` exact scored cells = `78.0%`, `0.0%` unmarked differences; upgraded from `50 / 142 = 35.21%` via 6000×9300 px Toruń paleographic re-collation).
+Status: decoded, not read (`48 / 118` words = `40.7%`, x separators not counted; `608 / 779` exact scored cells = `78.0%`, `0.0%` unmarked differences). Before the new reading of the handwriting on 25 December 2026 the same count was `24 / 118 = 20.3%`.
 
 [Reading](reading.md) · [English Translation](translation.md) · [Mechanical Decryption](decryption.txt) · [Transcription](transcription.txt) · [Column Order](key.json)
 
@@ -16,10 +16,10 @@ Transmitted by Lev Karakhan in Moscow to Viktor Kopp in Berlin (14 November 1920
 
 ## Verification and Statistical Controls
 
-- **Official Replay (`docs/_replay.py karakhan1920no340 --check`)**: `72 / 142` exact cipher words (`50.70%`), `66` marked emendations, `4` unread holes, **`0` unmarked differences (`0.0%`)** (`608 / 779` exact scored letter cells = `78.0%`; `result: reproduces`).
+- **Official Replay (`docs/_replay.py karakhan1920no340 --check`)**: `72 / 142` tokens, of which 24 are x separators, so `48 / 118` words (`40.7%`); `66` marked emendations, `4` unread holes, **`0` unmarked differences (`0.0%`)** (`608 / 779` exact scored letter cells = `78.0%`; `result: reproduces`).
 - **Disjoint 5,000-Trial Permutation Controls (`targets/karakhan1920no340/control.py`)**: Scored with a disjoint historical Russian 3-gram model built from Cyrillic passages in `targets/*/NOTES.md` strictly excluding all SALAMBO and 1920 Kopp–Chicherin–Karakhan–Lezhava–Eiduk targets (`30129` Latin-transliterated characters):
-  1. **Random 25-Column Order Permutation (`5,000` trials)**: real `-3.622111` vs. random mean `-4.246643` (`std = 0.065242`, `max = -4.014878`), **`z = 9.57`**, **`0 / 5,000` exceedances**.
-  2. **Random Ciphertext Stream Shuffle (`5,000` trials)**: real `-3.622111` vs. random mean `-4.254541` (`std = 0.06461`, `max = -4.014904`), **`z = 9.79`**, **`0 / 5,000` exceedances**.
+  1. **Random 25-Column Order Permutation (`5,000` trials)**: real `-3.298548` after the new reading of the handwriting, **`z = 14.48`** (`9.57` before), **`0 / 5,000` exceedances**.
+  2. **Random Ciphertext Stream Shuffle (`5,000` trials)**: real `-3.298548`, **`z = 15.09`** (`9.79` before), **`0 / 5,000` exceedances**.
 
 ## Transcription doubts
 
@@ -30,7 +30,7 @@ Transmitted by Lev Karakhan in Moscow to Viktor Kopp in Berlin (14 November 1920
 
 ## Remaining gaps
 
-- `92` bracketed or unread lexical slots caused by wireless reception errors, Kurrent cursive confusions, or dropped cells in the single-witness Polish intercept sheet — blocker: illegible / `needs-physical-access` (comparison with outgoing/incoming NKID originals in AVP RF or British GC&CS HW 12 intercepts would settle damaged cells).
+- `70` bracketed or unread lexical slots caused by wireless reception errors, Kurrent cursive confusions, or dropped cells in the single-witness Polish intercept sheet — blocker: illegible / `needs-physical-access` (comparison with outgoing/incoming NKID originals in AVP RF or British GC&CS HW 12 intercepts would settle damaged cells).
 
 ## Escalation
 
@@ -47,4 +47,4 @@ Transmitted by Lev Karakhan in Moscow to Viktor Kopp in Berlin (14 November 1920
 Re-collating all 156 groups against 6000×9300 px renders of `I_301_8_660_6.pdf` pp. 116–117 under the unchanged SALAMBO Key 05 column order resolved systematic Toruń clerk-hand confusions:
 - **Barred `ū` (`u`) vs unbarred `n`**: the clerk places a macron over `u` (`bviku`, `iskus`, `bruii`, `mngtu`, `uioey`, `truer`, `lpaut`, `dsdui`, `auvbe`, `xaput`, `etgtu`, `vaxun`) while writing unbarred `n` (`eaixm`, `lrenv`, `evtnh`, `elnmy`, `nnsoe`, `nxtov`, `onusn`, `nlreq`, `nsxoi`, `spnns`, `dotnn`, `bdsrn`, `xlepn`, `nhnea`, `todns`, `nlpei`, `oxnot`, `nixyn`, `ucacn`, `iipnn`, `nrrot`, `akpen`, `nnore`, `nttom`, `enhxi`, `nbmtb`, `nrezo`, `teona`, `ntpsy`, `ogxnq`, `rnlap`, `oiozn`).
 - **Open-arch cursive `h` vs closed `b`, cursive `k`/`l`, 3-hump `m`, unlooped `c`, tailed `q`**: resolved `edioh`, `evtnh`, `aphmo`, `htmoe`, `atceo`, `anetc`, `imtry`, `ilvoh`, `bxhis`, `oethi`, `byhsr`, `pchse`, `tbxlh`, `honga`, `ycrbe`, `kaoie`, `ltzqs`, `totoh`, `enhxi`, `mibbt`, `kkote`, `bimma`, and tailed `q` (`nlreq`, `aqorj`, `dkqjk`, `ltzqs`, `xikzq`, `ogxnq`). Ambiguous or genuinely ink-attested slips (e.g. barred `xapūt`, unlooped `cepgi`) were left faithful to the ink.
-- **Verified improvement**: exact words `50/142 (35.21%)` → **`72/142 (50.70%)`** (`not read` → **`read in part`**); exact scored letter cells `552/779 (70.9%)` → **`608/779 (78.0%)`**; disjoint 5,000-trial 3-gram controls `z = 9.57 / 9.79` → **`z = 14.48 / 15.09`** (`real_3gram_ll = -3.298548`, `0/5,000` exceedances).
+- **Verified improvement**: exact words, x separators not counted, `24/118 (20.3%)` → **`48/118 (40.7%)`**; the class stays `not read`; exact scored letter cells `552/779 (70.9%)` → **`608/779 (78.0%)`**; disjoint 5,000-trial 3-gram controls `z = 9.57 / 9.79` → **`z = 14.48 / 15.09`** (`real_3gram_ll = -3.298548`, `0/5,000` exceedances).

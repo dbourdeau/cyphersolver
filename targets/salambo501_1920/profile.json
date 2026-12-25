@@ -31,7 +31,7 @@
         "image_quality": "unknown",
         "notes": "Not compared with the scan here. Apparent reception errors are kept in the rows."
       },
-      "read": "read"
+      "read": "read in part"
     }
   ],
   "system": {
@@ -105,7 +105,19 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
+    "gaps": [
+      {
+        "item": "66 corrected words",
+        "blocker": "workable",
+        "detail": "The same letters are confused again and again (g for q, c for e, a for d, v for o). Compare the transcription with the scan, CAW-WBH I.301.8.660 part 7, PDF pp. 42-45."
+      },
+      {
+        "item": "Comparison with the printed parallel, Matveev (2017), document 76",
+        "blocker": "workable",
+        "detail": "The pages have not been opened."
+      }
+    ],
     "key": "recovered",
     "method": "key recovered based on plaintext from external sources",
     "contribution": [
@@ -117,7 +129,7 @@
       "statistical test"
     ],
     "provenance": "mixed",
-    "method_basis": "The column order was fitted by the contributor to a parallel Russian letter in Matveev's edition (claimed, not checked here); the rows it gives read as transliterated Russian. No word division or translation: decoded, not read.",
+    "method_basis": "The column order was fitted by the contributor to a parallel Russian letter in Matveev's edition (claimed, not checked here); the rows it gives read as transliterated Russian. Word division and translation were added on 25 December 2026.",
     "credits": [
       {
         "who": "vandergalien",
@@ -137,7 +149,7 @@
         "who": "agp1p7",
         "role": "verification",
         "date": "2026-12-25",
-        "note": "Added word-by-word marked reading (reading.md, alignment.tsv), English translation (translation.md), docs/_replay.py adapter (89/155 exact words = 57.4%, 0.0% unmarked), primary scan SHA-256 (sources.tsv), and 5,000-trial non-circular Russian bigram control (z = +11.09, 0/5,000) (with AI assistance, Gemini)."
+        "note": "Added word-by-word marked reading (reading.md, alignment.tsv), English translation (translation.md), docs/_replay.py adapter (0.0% unmarked), primary scan SHA-256 (sources.tsv), and 5,000-trial non-circular Russian bigram control (z = +11.09, 0/5,000) (with AI assistance, Gemini)."
       }
     ],
     "key_file": "key.tsv",
@@ -145,17 +157,21 @@
       {
         "doc": "9208",
         "label": "SALAMBO radiogram 501, Berlin to Moscow, 16 November 1920",
-        "state": "read",
+        "state": "read in part",
+        "read_share": 0.5,
+        "cipher_words": 132,
+        "holes": 66,
+        "reading_review": {"grade": "B", "by": "PR review of #3892 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian on the Berlin treaty, the exchange talks at Riga and the wish for an authoritative delegate. 66 of 132 words exact; most corrections change one letter that is easily confused in handwriting. Not compared with the scan word by word."},
         "language": "ru",
         "transcription": "ciphertext.txt",
         "decryption": "rows.txt",
         "summary": "Kopp (Berlin) to Chicherin, 16 November 1920: a reference to 316/8094 of 7 November, the argument on the Berlin treaty (na osnovanii berlinskogo dogovora), the Polish demands, and a continuation mark followed by four names (Vitt, Varskii, Brodovskii, Lapinskii) as in the parallel.",
-        "note": "Full word-segmented marked reading (89/155 exact words = 57.4%, 907/907 exact units = 100.0%, 0.0% unmarked).",
+        "note": "Full word-segmented marked reading: 66 of 132 words stand whole (50.0%). The 22 x separators and one stray r are not counted as words. A corrected word is a hole.",
         "reading": "reading.md",
         "translation": "translation.md"
       }
     ],
-    "fraction_read": 0.574,
+    "fraction_read": 0.5,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "validation": {
@@ -176,7 +192,7 @@
           "p": 0.0
         }
       },
-      "notes": "5,000-trial non-circular random 30-column permutation control (z = +11.09, 0/5,000 ties) and docs/_replay.py word alignment (89/155 exact words = 57.4%, 0.0% unmarked)."
+      "notes": "5,000-trial non-circular random 30-column permutation control (z = +11.09, 0/5,000 ties) and docs/_replay.py word alignment (0.0% unmarked)."
     }
   }
 }

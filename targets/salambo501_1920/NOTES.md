@@ -1,6 +1,6 @@
 # SALAMBO radiogram 501, Berlin to Moscow, 16 November 1920 (catalogue 9208)
 
-Status: read (upgraded 2026-12-25: 89/155 exact words = 57.4%, 5,000-trial control z = +11.09). The column order is the contributor's (Craig Vander Galien, issue #2243, with OpenAI Codex and Google Gemini); the 32 or 31 rows of Russian transliteration it gives reproduce, and the contributor says they match a published Russian text. The word-by-word comparison with that text has not been made. Not on the site yet: write-up owed.
+Status: in progress. Read in part: 66 of 132 words (50.0%) stand whole in the key output; the other 66 are corrected. The column order is the contributor's (Craig Vander Galien, issue #2243, with OpenAI Codex and Google Gemini); the 32 or 31 rows of Russian transliteration it gives reproduce, and the contributor says they match a published Russian text. The word-by-word comparison with that text has not been made. Not on the site yet: write-up owed.
 
 ## The document
 
@@ -13,7 +13,7 @@ A columnar transposition read out in the order of `key.tsv` (30 columns). The 90
 ## What was checked here (15 Dec 2026, integration agent for the maintainers)
 
 - `replay.py` fills the cipher down the columns in the listed order and reads across: 31 rows, each identical to the rows the contributor prints (`rows.txt`). Both orders are valid permutations.
-- The rows read as Russian in transliteration (for 501, `naosnovaniiberlinskogodogovora`, "on the basis of the Berlin treaty"; for 502, `soglasnoxrijskomu`, `ratifikaciimira`). A transposition that gives Russian rows with every word intact is not chance, but the reading is the contributor's: no word division, translation or count of words read has been made here.
+- The rows read as Russian in transliteration (for 501, `naosnovaniiberlinskogodogovora`, "on the basis of the Berlin treaty"; for 502, `soglasnoxrijskomu`, `ratifikaciimira`). A transposition that gives Russian rows with every word intact is not chance, but the reading is the contributor's: the word division, the translation and the count were added on 25 December 2026 (below).
 - Not checked: the transcription against the scan, and the match to the Russian print (G. F. Matveev (ed.), Sovetsko-polskie otnosheniya v 1918-1945 gg., vol. 1 (Moscow, Aspekt Press, 2017), document 76, p. 259 (Kopp to Chicherin, 16 November 1920; docs.historyrussia.org node 459193; RGASPI f. 63 d. 315)). The Matveev pages on docs.historyrussia.org were not opened; the catalogue review of 14 Dec found only that the two nodes exist with the stated titles and dates.
 
 ## The published parallel (the contributor's claim, not checked)
@@ -22,8 +22,8 @@ G. F. Matveev (ed.), Sovetsko-polskie otnosheniya v 1918-1945 gg., vol. 1 (Mosco
 
 ## Remaining gaps
 
-- the word-by-word comparison of the rows with the Russian print, and so any count of words read - blocker: workable; open the Matveev pages and align the rows
-- the transcription against the scan (CAW-WBH I.301.8.660 part 7, PDF pp. 42-45) - blocker: workable; open the WBH PDF
+- the word-by-word comparison of the rows with the Russian print - blocker: workable; open the Matveev pages and align the rows
+- the transcription against the scan (CAW-WBH I.301.8.660 part 7, PDF pp. 42-45) - blocker: workable; open the WBH PDF. The same letters are confused again and again in the 66 corrected words (g for q, c for e, a for d, v for o), so many corrections may be on the sheet
 - the one unread letter in the rows - blocker: illegible; read from the scan only
 
 ## Escalation
@@ -41,6 +41,6 @@ Craig Vander Galien (CraigVG, issue #2243, with OpenAI Codex and Google Gemini; 
 
 ## Reading & Verification Upgrade (2026-12-25)
 - Added full marked word-by-word alignment (`alignment.tsv`, `reading.md`) and English translation (`translation.md`).
-- Extended `replay.py` with `mechanical()` and `reading()` for `docs/_replay.py --check`: `89/155` exact words (`57.4%`), `907/907` exact units (`100.0%`), `0.0%` unmarked.
+- Extended `replay.py` with `mechanical()` and `reading()` for `docs/_replay.py --check`: `0.0%` unmarked. The tool prints `89/155` because it also counts the x separators. Without 22 x and one stray r the count is **66 of 132 words (50.0%)**.
 - Added non-circular 5,000-trial Russian bigram control (`control.py`): observed `0.38343` vs null `0.24323 +/- 0.01264` -> **`z = +11.09`, `0/5,000` ties** (`p < 0.0002`).
 - Added `sources.tsv` with SHA-256 of `I_301_8_660_7.pdf` (`7814d78fa77571bf8a5da5087cbd4d895d6efdd0129802901e3d212fae8c5906`).

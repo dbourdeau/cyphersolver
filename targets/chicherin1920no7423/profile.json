@@ -131,7 +131,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Verified mechanical replay via docs/_replay.py --check (33/64 exact words = 51.6%, 173/447 exact units = 38.7%, 0.0% unmarked) and added 5,000-trial non-circular general Russian bigram permutation control (control.py: obs=0.54404 vs null=0.30283+/-0.02163, z=+11.15, 0/5,000 ties).",
+      "what": "Verified mechanical replay via docs/_replay.py --check (33 exact words, 0.0% unmarked) and added 5,000-trial non-circular general Russian bigram permutation control (control.py: obs=0.54404 vs null=0.30283+/-0.02163, z=+11.15, 0/5,000 ties).",
       "result": "worked"
     }
   ],
@@ -141,7 +141,7 @@
     "method": "key recovered from ciphertext-only",
     "method_basis": "The width, order and missing-slot layout were fitted using the cipher and a general Russian transliteration score. The projection-first bilingual reading remains provisional.",
     "key_file": "key.json",
-    "key_evidence": "The fitted order inverts to the 480-position expanded layout, which recovers every written position when the nine fitted mask slots are removed. Same-width shuffled controls preserve the pre-existing mask positions and refit the five-cell band. Layout and transfer remain uncertain.",
+    "key_evidence": "The fitted order inverts to the 480-position expanded layout, which recovers every written position when the nine fitted mask slots are removed. Same-width shuffled controls preserve the pre-existing mask positions and refit the five-cell band. The layout remains uncertain. The column order also gives Russian on another telegram (catalogue 6896, targets/salambo1920no462).",
     "contribution": [
       "transcription",
       "key recovered"
@@ -210,7 +210,7 @@
         "who": "agp1p7",
         "role": "verification",
         "date": "2026-12-25",
-        "note": "Verified docs/_replay.py --check (33/64 = 51.6% exact words, 0.0% unmarked) and added 5,000-trial non-circular Russian bigram control (with AI assistance, Gemini)."
+        "note": "Verified docs/_replay.py --check (0.0% unmarked) and added 5,000-trial non-circular Russian bigram control (with AI assistance, Gemini)."
       }
     ],
     "gaps": [
@@ -225,9 +225,9 @@
         "detail": "The opening probably says Continuation. Dispatch 7422 provides no secure join and 7424 remains unavailable for textual comparison. Lapinsky’s given name, the destination and several lexical repairs need a clear copy or independent witness."
       },
       {
-        "item": "Transfer of the order",
+        "item": "35 corrected words not compared with the scan again",
         "blocker": "workable",
-        "detail": "The fixed-width controls refit shuffles of this dispatch. The order has not been demonstrated on an independent cipher message."
+        "detail": "CAW-WBH I.301.8.660 part 6, PDF pp. 9-10; many corrections change one letter that is easily confused in handwriting."
       }
     ],
     "texts": [
@@ -236,20 +236,21 @@
         "label": "Instructions to Kopp concerning Lapinsky, Danzig and Poland",
         "language": "ru",
         "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #3897 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian: agreement to a trip to Danzig, Polish support for Wrangel, Petliura and Balakhovich, the offer on economic questions. 33 of 68 words exact, 35 corrected in brackets, mostly by one or two letters. Not compared with the scan."},
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",
         "reading": "reading-ru.md",
         "translation": "translation.md",
-        "cipher_words": 64,
-        "holes": 31,
+        "cipher_words": 68,
+        "holes": 35,
         "summary": "The provisional reading asks Kopp to tell Lapinsky that Moscow agrees to a trip to Danzig. It attributes accusations and a conditional offer on economic matters to Chicherin.",
         "note": "The denominator is the frozen non-marker span count. There are 33 exact spans, 34 needing repair and one unresolved. Eleven markers stay in the positional ledger outside the comparator. The comparator displays 31 unread and four no-value spans among the 35 holes.",
-        "read_share": 0.515625
+        "read_share": 0.485294
       }
     ],
-    "fraction_read": 0.515625,
+    "fraction_read": 0.485294,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py --check: 33/64 exact words (51.6%), 0 marked, 31 unread, 0 unmarked (0.0%)."
+    "fraction_read_source": "33 of 68 words exact (evidence/frozen-spans.tsv). docs/_replay.py prints 33/64 because it leaves out four words that begin with a masked letter; those four are holes too."
   }
 }

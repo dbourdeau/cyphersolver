@@ -1,6 +1,6 @@
 # SALAMBO radiogram 502, Berlin to Moscow, 16 November 1920 (catalogue 9209)
 
-Status: decoded, not read (55/142 exact words = 38.7%, 765/946 units = 80.9%, 0.0% unmarked; upgraded 2026-12-25 with a word-by-word alignment, reading, translation, and 5,000-trial control against the Russian rows).
+Status: decoded, not read (49 of 139 words whole = 35.3%, x separators not counted; 0.0% unmarked; upgraded 2026-12-25 with a word-by-word alignment, reading, translation, and 5,000-trial control against the Russian rows).
 
 ## The document
 
@@ -22,7 +22,7 @@ The same edition, document 74, pp. 256-257 (Polish Bureau members to Chicherin, 
 
 ## Remaining gaps
 
-- direct collation of the word-by-word reading against Matveev doc. 74 print, resolution of the 81 bracket-marked reception/gap repairs and 6 unread spans, and ink verification of the 55 provisional gap positions - blocker: workable
+- direct collation of the word-by-word reading against Matveev doc. 74 print, resolution of the 83 corrected and 7 unread words, and ink verification of the 55 provisional gap positions - blocker: workable
 - the transcription against the scan (CAW-WBH I.301.8.660 part 7, PDF pp. 45-47) - blocker: workable; open the WBH PDF
 - the placement of the 55 blank positions - blocker: illegible; neither is marked on the scan, 988 = 31 x 32 is the only evidence
 
@@ -42,5 +42,5 @@ Craig Vander Galien (CraigVG, issue #2243, with OpenAI Codex and Google Gemini; 
 ## Full Reading, Replay & Statistical Control Upgrade (2026-12-25)
 
 - **Word-by-word edition**: Added `alignment.tsv`, `reading.md`, and `translation.md` covering all 988 grid positions (933 letters + 55 provisional gap slots across 32 rows × 31 columns).
-- **Official replay (`docs/_replay.py --check`)**: `55/142` exact words (`38.7%`), `765/946` exact scored units (`80.9%`), `81` bracket-marked reception/gap repairs, `6` unread spans, **`0` unmarked differences (`0.0%`)**, `result: reproduces`.
+- **Official replay (`docs/_replay.py --check`)**: `55/142` exact words (`38.7%`), `765/946` exact scored units (`80.9%`), **`0` unmarked differences (`0.0%`)**, `result: reproduces`. Without 3 separators and 3 spans with a dropped letter (`xc`, `poo`, `vn`) the count is **49 of 139 words (35.3%)**.
 - **Non-circular 5,000-trial control (`control.py`)**: Fixed general Russian Latin-transliteration bigram model across 5,000 random 31-column permutations yields `obs = 0.57478` vs `null = 0.35784 ± 0.01749`, **`z = +12.40`**, **`0/5,000` ties**.

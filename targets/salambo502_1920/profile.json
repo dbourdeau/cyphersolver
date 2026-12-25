@@ -126,7 +126,7 @@
       "statistical test"
     ],
     "provenance": "mixed",
-    "method_basis": "The 31-column order from Craig Vander Galien (issue #2243) decrypts all 988 positions (933 letters + 55 gap slots) into continuous Russian prose; full word-by-word alignment recovers 55/142 exact words (38.7%, 765/946 exact units = 80.9%, 0.0% unmarked) and passes a 5,000-trial non-circular Russian bigram control (z=+12.40, 0/5,000 ties).",
+    "method_basis": "The 31-column order from Craig Vander Galien (issue #2243) decrypts all 988 positions (933 letters + 55 gap slots) into continuous Russian prose; the word-by-word alignment gives 49 of 139 whole words (35.3%) and passes a 5,000-trial non-circular Russian bigram control (z=+12.40, 0/5,000 ties).",
     "credits": [
       {
         "who": "vandergalien",
@@ -159,12 +159,12 @@
         "transcription": "ciphertext.txt",
         "decryption": "rows.txt",
         "summary": "A continuation of the Berlin mission telegram: the fifth category, Polish communists (polskie kommunisty), according to the Riga (soglasno rizhskomu) peace, ratification of the peace, and a proposal to obtain an agreement by a private unofficial route.",
-        "note": "Full word-by-word alignment (alignment.tsv), Latin/Russian reading (reading.md), and English translation (translation.md) added 2026-12-25: 55/142 exact words (38.7%), 765/946 exact scored units (80.9%), 81 marked repairs, 6 unread spans, 0 unmarked (0.0%).",
+        "note": "Full word-by-word alignment (alignment.tsv), Latin/Russian reading (reading.md), and English translation (translation.md) added 2026-12-25: 49 of 139 words stand whole (35.3%), 83 corrected, 7 unread. The 5 x separators are not counted.",
         "reading": "reading.md",
         "translation": "translation.md",
-        "read_share": 0.387324,
-        "cipher_words": 142,
-        "holes": 87
+        "read_share": 0.352518,
+        "cipher_words": 139,
+        "holes": 90
       }
     ],
     "validation": {
@@ -187,9 +187,9 @@
       "verdict": "pass",
       "notes": "5,000-trial non-circular random 31-column permutation control (control.py): obs=0.57478 vs null=0.35784+/-0.01749, z=+12.40, 0/5000 ties."
     },
-    "fraction_read": 0.387324,
+    "fraction_read": 0.352518,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over alignment.tsv and reading.md: 55/142 exact words (38.7%, 765/946 exact units = 80.9%), 81 marked, 6 unread, 0 unmarked (0.0%)."
+    "fraction_read_source": "Measured by docs/_replay.py over alignment.tsv: 49 of 139 words exact without the 5 x separators. docs/_replay.py prints 55/142; it also counts 3 separators and 3 spans with a dropped letter (xc, poo, vn)."
   }
 }
