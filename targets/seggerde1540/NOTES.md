@@ -1,6 +1,6 @@
 # seggerde1540 - cipher passages of a Brunswick letter of July 1540 (HStAM 3 Nr. 774), deciphered with the archival key on f. 4: read in part, 54 of 60 cipher words
 
-Status: in progress (24 Dec 2026: read in part by the strict count, 54 of 60 cipher words; the sibling cipher of the same file, Schmidt's May 1540 letter, is still to be opened, and the three open points need the Arcinsys images, which this session could not reach; no write-up yet)
+Status: in progress (24 Dec 2026: read in part by the strict count, 54 of 60 cipher words; the sibling cipher of the same file, Schmidt's May 1540 letter, is still to be opened, and the three open points need the Arcinsys images, served from digitalisate-he.arcinsys.de, which was refused in both passes of 24 Dec; no write-up yet)
 
 **Document.** Joachim von Seggerde (court marshal) and Balthasar von Stechau (Großvogt of Wolfenbüttel) to Duke Heinrich the Younger of Brunswick-Wolfenbüttel, dated at the end "Montag nach Margarethe" (pencil date on f. 22: 15 July 1540). Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps), Nr. 774, ff. 22-27, Arcinsys images 41-50 (https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v3200165). The file is part of the papers of Duke Heinrich captured by Hesse in 1542/1545 ("Aktenbeute"). Images are not copied into this repository; links only.
 
@@ -78,14 +78,34 @@ An escalation pass by this project, from the files in this folder; no image was 
 6. **Reading review** (profile `reading_review`): the 19 passages read in their clear context as coherent sentences
    with scattered holes, grade A, by an AI agent of this pass (not the session that made the reading, not blind to it).
 
+## Second escalation pass of 24 Dec 2026 (by this project)
+
+An escalation pass by this project; credits above unchanged; no image was seen.
+
+1. **Recount** by the current README word rule: unchanged, 60 cipher words, 54 read, 6 holes (0.900); `reading.txt`
+   and the counts above agree.
+2. **Arcinsys.** The record page (`arcinsys.hessen.de`, now reachable) loads and lists 62 images, but every image and
+   thumbnail is served from `digitalisate-he.arcinsys.de` (`/hstam/3/774/hstam_3_nr_774_00NN.jpg`), which this session's
+   network refused (proxy HTTP 403). So the May sibling (near images 35-38) could not be transcribed, and R11, R19 and
+   the flat Z sign could not be reread. That host is what blocks all three gaps.
+3. **New pointer from the record.** The content note (Küch's text) says the May 1540 papers are partly in
+   **Samtarchiv III 116, 63** (and the transcription of the April letter is in Samtarchiv III 114, 62). The May cipher, or
+   a contemporary decipherment of it, may therefore be there too. The Arcinsys search form needs a session token and
+   could not be driven by script, so these two files were not located; to do with a browser or by signature.
+4. **Language model.** `de-1500s` and `de-1640s` retried: corpus host `www.deutschestextarchiv.de` refused, no cache.
+   `de-modern` (partial corpus) used only as a control: it prefers b in Rauens_urg (the key's b sign, which the writer
+   uses for -burg in Oldenburg, so the flat Z is not b) and w or d in _lato; a modern model cannot judge -purg or the
+   name Plato. Uninformative; no value changed.
+
 ## Remaining gaps
 
 - Flat Z sign in Rauens[p?]urg x3 (R01, R04, R07) and [P?]lato (R10): 4 words - blocker: workable; p by elimination
   (section above), not covered by the held-out test; to settle, open Schmidt's letter to Stopler of May 1540 (near
   Arcinsys images 35-38) for a p in this key, and look at the four signs beside the key's r (2) on the images.
-  `arcinsys.hessen.de` was refused in this session.
+  The images host `digitalisate-he.arcinsys.de` was refused in both passes of 24 Dec 2026; the May papers are partly in
+  Samtarchiv III 116, 63 (not yet located).
 - R11 bur[g]er: 1 word - blocker: workable; the frozen transcription has r r where the sense needs g; reread the sign on
-  image 46 (24v l. 7) to tell the writer's slip from a misreading here (same host).
+  image 46 (24v l. 7) to tell the writer's slip from a misreading here (images host `digitalisate-he.arcinsys.de`, refused).
 - R19 [J]ost: 1 word - blocker: workable; transcribed b-o-s-t, Jost (Jobst von Münchhausen) from the context and the NDB
   summary; reread the first sign on image 47 (25r l. 30), and check the NDB entry and the Münchhausen family history
   (1872) for the brothers' names in 1540.
@@ -95,7 +115,8 @@ An escalation pass by this project, from the files in this folder; no image was 
 - [ ] siblings: the April sister letter (f. 2) was opened on 22 Dec 2026 (passages 1-8, the held-out test); its f. 3
   reading of all 24 passages has no p, j, q, x or y, so it cannot settle the flat Z sign. Schmidt's May 1540 letter to
   Stopler in the same file (near images 35-38) and April passages 9-24 are not opened: arcinsys.hessen.de refused here.
-  DECODE not searched in this pass.
+  DECODE not searched in this pass. Second pass of 24 Dec: the Arcinsys record reached, the images host
+  digitalisate-he.arcinsys.de refused; Samtarchiv III 116, 63 (May papers in part) noted as a further sibling source.
 - [x] clear-pages: f. 3 is the archivist's reading of the April letter (used for the held-out test); the margin glosses of
   f. 25r (Gebhart Schenck, von Mönnichhausen / Amelunxen) agree with the decode; no clear copy of the July letter is known.
 - [x] known-keys: the key on f. 4 is the key of this correspondence and is the one applied; no other key of Seggerde,
