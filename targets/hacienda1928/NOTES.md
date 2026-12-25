@@ -1,6 +1,6 @@
 # hacienda1928: the five-alphabet cipher of the Secretaría de Hacienda, January 1928 and December 1930
 
-Status: read in part. 290 of 308 counted cipher words come out of the rebuilt cells letter for letter (94.2%). The 18 holes are slips in the cipher as typed (a wrong or exchanged letter, a letter with no cell) and two words of 8848 that do not read; in 18534 and 8844 the word is known from the clear copy all the same.
+Status: read in part. 289 of 308 counted cipher words come out of the rebuilt cells letter for letter (93.8%). The 19 holes are 18 slips in the cipher as typed (a wrong or exchanged letter, a letter with no cell) and one overstruck letter of 8912 that cannot be told; in 18534 and 8844 the word is known from the clear copy all the same, in 8848 and 8912 from the sense. Corrected 25 Dec 2026 after bdudout's review of PR 3873: 8912 "amortizacion" (BBQUJ) had been counted exact though B gives "amortizocion", and 8848 run 3 reads "arreglada [f]orma pa[g]o saldo" with two slips.
 Key state: recovered. Five mixed alphabets per cable, named by the indicator; nine alphabets seen, 189 cells. 47 cells (S and H of 8912 and 12 single cells elsewhere) are seen only in a cable without a clear copy and are unsure.
 
 CEHM-Carso (Centro de Estudios de Historia de México Carso, Mexico City), Fondo CMLXXV, papers of Luis Montes de Oca, Secretary of Hacienda (Treasury) 1927-1932. Four typed cables in Spanish, in which only the sensitive words are enciphered:
@@ -11,10 +11,10 @@ CEHM-Carso (Centro de Estudios de Historia de México Carso, Mexico City), Fondo
 |---|---|---|---|---|---|---|
 | [CMLXXV.88.8848](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/88/8848/CMLXXV.88.8848.0001.jpg) | 7 January 1928 | the Secretary of Hacienda to F. de la Fuente and Diez Barroso, Mexican Financial Agency, New York | ECOPRA: C, O, P, R, A | none seen | 59 of 62 | read |
 | [CMLXXV.88.8844](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/88/8844/CMLXXV.88.8844.0001.jpg) (sheet 2 only) | stamped 7 January 1928 | Hacienda to the same, the memorandum for Lamont | not seen (first sheet not found): R, I, X, A, P | [CMLXXV.88.8841](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/88/8841/CMLXXV.88.8841.0001.jpg), images 2-3 | 115 of 124 | read in part |
-| [CMLXXV.89.8912](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/89/8912/CMLXXV.89.8912.0001.jpg) | 14 January 1928 | the Secretary of Hacienda to the same | ESIPOH: S, I, P, O, H | none seen | 51 of 53 | read |
+| [CMLXXV.89.8912](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/89/8912/CMLXXV.89.8912.0001.jpg) | 14 January 1928 | the Secretary of Hacienda to the same | ESIPOH: S, I, P, O, H | none seen | 50 of 53 | read in part |
 | [CMLXXV.198.18534](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/198/18534/CMLXXV.198.18534.0001.jpg) | 10 December 1930 | Consul General E. D. Ruiz, New York, to L. Montes de Oca | ECOPIR: C, O, P, I, R | image 4 of the same item, "CIFRADO.", the enciphered words underlined | 65 of 69 | read in part |
 
-The count: a cipher word counts as read when the rebuilt cells turn the transcribed letters into that word exactly. In the reading files `[?word]` is a word the key output does not give letter for letter, and `[?... n]` is n words that do not read. Counted in `texts/*_reading.md`: 308 cipher words, 18 holes.
+The count: a cipher word counts as read when the rebuilt cells turn the transcribed letters into that word exactly. In the reading files `[?word]` is a word the key output does not give letter for letter, and `[?... n]` is n words that do not read. Counted in `texts/*_reading.md`: 308 cipher words, 19 holes.
 
 ## Key
 Each cable names five mixed alphabets with an indicator typed twice after the text: E and five letters, one per alphabet (ECOPIR: C, O, P, I, R). The five alphabets are used in turn on the letters of the enciphered words, which are run together and cut into five-letter groups; the count starts again after each clear word, and a run is filled out with X or other letters. The indicator is the build of the "clave Relaciones" of 1927 (targets/calles1927, relaciones1927: TOKAXI = T + O, K, A, X, I), but these alphabets are other ones: the hunt compared the cells the two systems share for O, I and A and found none that agree (0 of 10, 0 of 8, 0 of 15).
@@ -50,13 +50,14 @@ Statistical test (`docs/_validate.py`, es-modern order 4, 1,742 enciphered lette
 
 ## Transcription doubts
 One reader (an agent of the same model) transcribed the four cables from the scans; the sheets are cleanly typed. `transcription_doubts.tsv` lists the three overstruck letters of 8912 and every letter at which the cipher as typed departs from the cells:
-- 3 letters (8912: ZBGJI, IKDQG, BBQUJ) - read: the overstruck letter that gives the word; checked: image, decode
-- 16 letters or letter pairs (8844, 8848, 8912, 18534) - read: as typed; checked: image, decode, clear copy where there is one; slips in the cipher (a wrong letter, two letters exchanged in 18534), each word counted as a hole
+- 2 letters (8912: ZBGJI, IKDQG) - read: the overstruck letter that gives the word; checked: image, decode
+- 1 letter (8912: BBQUJ) - read: B, as first read; B and K are typed over each other and cannot be told on the scan (re-read 25 Dec); B gives "amortizocion", so the word is a hole; checked: image, decode
+- 18 letters or letter pairs (8844, 8848, 8912, 18534) - read: as typed; checked: image, decode, clear copy where there is one; slips in the cipher (a wrong letter, two letters exchanged in 18534), each word counted as a hole. Two of them are in 8848 run 3, ARREGLADAEORMAPAMOSALDO at the key, read as "arreglada [f]orma pa[g]o saldo" (bdudout, PR 3873, 25 Dec): E for F (alphabet A has no F cell seen; B is its E) and M for G (O: G = Y, M = E); the parallel "forma de pagar saldo" of 8912 supports it
 - 1 letter (8844, THBKD) - read: B, a small letter typed above the line; checked: image, decode, the repeated group THBKN
 
 ## Remaining gaps
-- the 16 words with a slip in 18534, 8844, 8848 and 8912 - blocker: illegible; the letter on the sheet is clear but wrong (the clerk's slip in the cipher); in 18534 and 8844 the word is known from the clear copy, in 8848 and 8912 from the sense
-- 8848, two words of run 3 (ARREGLADAEORMAPAMOSALDO at the key) - blocker: illegible; the letters are clear on the sheet and every cell is known; the clerk seems to have dropped or changed letters ("arreglada ... forma ... saldo"); no clear copy of 8848 was found
+- the 18 words with a slip in 18534, 8844, 8848 and 8912 - blocker: illegible; the letter on the sheet is clear but wrong (the clerk's slip in the cipher); in 18534 and 8844 the word is known from the clear copy, in 8848 and 8912 from the sense
+- 8912, "amortizacion" (BBQUJ) - blocker: illegible; B and K are typed over each other; K would give the word, B does not; no clear copy of 8912 was found
 - the first sheet of 8844, with its indicator and the start of the memorandum - blocker: needs-physical-access; not among the items of box 88 opened (8841-8849); 8841 image 1 gives its text in clear
 - cells seen only in 8848 or 8912 (S and H whole, and A: B; C: J, V, X, Y; O: K, V; R: F, J, K; P: J; I: F) - blocker: no-key-material; no other cable or clear copy with these alphabets was found
 

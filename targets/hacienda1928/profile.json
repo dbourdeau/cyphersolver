@@ -75,7 +75,7 @@
   },
   {
    "id": "CMLXXV.89.8912",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo CMLXXV (Luis Montes de Oca), CMLXXV.89.8912",
    "date": "14 January 1928",
    "year": 1928,
@@ -105,7 +105,7 @@
     "by": "llm from images",
     "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/89/8912/CMLXXV.89.8912.0001.jpg",
     "image_quality": "good",
-    "notes": "Typed sheet with three overstruck letters; one reader."
+    "notes": "Typed sheet with three overstruck letters; one reader. Three overstruck letters (ZBGJI, IKDQG, BBQUJ); BBQUJ cannot be told (B or K), its word a hole."
    }
   },
   {
@@ -280,10 +280,19 @@
    "technique": [
     "contextual inference"
    ],
-   "what": "Readings and English translations written for the four cables; 290 of 308 cipher words exact from the cells; the holes are slips in the cipher and two words of 8848.",
+   "what": "Readings and English translations written for the four cables; 290 of 308 cipher words counted exact from the cells (corrected the same day to 289, below); the holes are slips in the cipher and two words of 8848.",
    "result": "partial"
   },
-  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1742 tokens, 188 types, es-modern order 4: reading -2.238 per letter; random keys -7.361 (z 16.4); key annealed onto shuffled ciphertext best -3.822 (mean -3.887, z 39.1); annealer on the real text -3.034. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1742 tokens, 188 types, es-modern order 4: reading -2.238 per letter; random keys -7.361 (z 16.4); key annealed onto shuffled ciphertext best -3.822 (mean -3.887, z 39.1); annealer on the real text -3.034. Verdict: pass.",
+   "result": "worked"
+  },
   {
    "date": "2026-12-25",
    "kind": "literature search",
@@ -292,9 +301,48 @@
    ],
    "what": "Web search, this repository's targets, catalogue and leads, DECODE's public list (local harvest): no edition or decipherment of these cables.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Review by bdudout (PR 3873): (1) 8912 BBQUJ, B as transcribed gives 'amortizocion', yet the word was counted exact; the scan, re-read at 10x, shows B and K typed over each other and cannot tell which is on top, so the word is a hole (8912 50 of 53, 94.3%, read in part). (2) 8848 run 3 ARREGLADAEORMAPAMOSALDO read as 'arreglada [f]orma pa[g]o saldo', E for F (no F cell seen in alphabet A; B is its E) and M for G (O: G = Y), two one-letter slips; tested against the key and the scan (letters clear) and adopted, both words holes. Total 289 of 308 (93.8%).",
+   "result": "partial"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-25", "model": "es-modern", "file": "validation.tsv", "tokens": 1742, "types": 188, "tokens_per_type": 9.27, "score": -2.238, "nulls": {"random keys": {"n": 200, "mean": -7.361, "sd": 0.312, "max": -6.639, "z": 16.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.887, "sd": 0.042, "max": -3.822, "z": 39.1, "p": 0.1429}}, "power": -3.034, "verdict": "pass", "notes": "claimed per-occurrence score -2.238; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.034"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 1742,
+   "types": 188,
+   "tokens_per_type": 9.27,
+   "score": -2.238,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.361,
+     "sd": 0.312,
+     "max": -6.639,
+     "z": 16.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.887,
+     "sd": 0.042,
+     "max": -3.822,
+     "z": 39.1,
+     "p": 0.1429
+    }
+   },
+   "power": -3.034,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.238; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.034"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -303,7 +351,10 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["independent clear copy", "statistical test"],
+  "verification": [
+   "independent clear copy",
+   "statistical test"
+  ],
   "credits": [
    {
     "who": "bourdeau",
@@ -316,18 +367,25 @@
     "role": "key or decipherment used",
     "note": "The office clear copy of 18534 (image 4) and the clear text 88.8841 of the 8844 memorandum.",
     "date": "1928, 1930"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "Review of PR 3873: the 8912 BBQUJ count corrected; 8848 run 3 read as 'arreglada [f]orma pa[g]o saldo'",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3873"
    }
   ],
   "gaps": [
    {
-    "item": "16 words with a slip in the cipher (18534, 8844, 8848, 8912)",
+    "item": "18 words with a slip in the cipher (18534, 8844, 8848, 8912)",
     "blocker": "illegible",
-    "detail": "The letter on the sheet is clear but wrong; in 18534 and 8844 the word is known from the clear copy, in 8848 and 8912 from the sense."
+    "detail": "The letter on the sheet is clear but wrong; in 18534 and 8844 the word is known from the clear copy, in 8848 and 8912 from the sense. Two are in 8848 run 3, read as \"arreglada [f]orma pa[g]o saldo\" (bdudout)."
    },
    {
-    "item": "8848, two words of run 3",
+    "item": "8912, \"amortizacion\" (group BBQUJ)",
     "blocker": "illegible",
-    "detail": "ARREGLADAEORMAPAMOSALDO at the key; the clerk seems to have dropped or changed letters; no clear copy found."
+    "detail": "B and K typed over each other; K would give the word, B gives \"amortizocion\"; no clear copy of 8912 found."
    },
    {
     "item": "the first sheet of 8844",
@@ -340,10 +398,10 @@
     "detail": "No other cable or clear copy with these alphabets was found."
    }
   ],
-  "fraction_read": 0.942,
+  "fraction_read": 0.938,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "290 of 308 cipher words exact from the rebuilt cells, counted in texts/*_reading.md (⟦⟧ marks the cipher words; [?word] and [?... n] are holes)",
+  "fraction_read_source": "289 of 308 cipher words exact from the rebuilt cells, counted in texts/*_reading.md (⟦⟧ marks the cipher words; [?word] and [?... n] are holes)",
   "key_file": "key.json",
   "key_evidence": "Two contemporary clear texts (18534 image 4 and 88.8841) give the C, O, P, I, R, X and A alphabets letter by letter; 8848 and 8912 then read in full sentences with them.",
   "notes": "No image in the repository. The CEHM-Carso scans are linked. 47 of 189 cells rest on 8848 or 8912 alone and are unsure; the decryption files mark their letters with a dot below.",
@@ -367,7 +425,7 @@
      "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
      "reader_kind": "model",
      "date": "2026-12-25",
-     "note": "Coherent; two words of run 3 do not read; 13 letters rest on cells seen only here."
+     "note": "Coherent; run 3 reads \"arreglada [f]orma pa[g]o saldo\" with two slips; 13 letters rest on cells seen only here."
     }
    },
    {
@@ -400,10 +458,10 @@
     "reading": "texts/8912_reading.md",
     "translation": "texts/8912_translation.md",
     "language": "es",
-    "state": "read",
-    "read_share": 0.962,
+    "state": "read in part",
+    "read_share": 0.943,
     "cipher_words": 53,
-    "holes": 2,
+    "holes": 3,
     "cipher_markup": "⟦⟧",
     "summary": "The statement the Government wishes to make on the talks: the 1927 balance settled, an annuity proposed for the direct public debt, the Committee unable to accept in advance, talks to continue in Mexico through experts.",
     "reading_review": {
@@ -411,7 +469,7 @@
      "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
      "reader_kind": "model",
      "date": "2026-12-25",
-     "note": "Coherent; two slips; S and H rest on this cable alone."
+     "note": "Coherent; two slips and one overstrike that cannot be told (BBQUJ); S and H rest on this cable alone."
     }
    },
    {
