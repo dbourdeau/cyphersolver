@@ -798,7 +798,7 @@
   },
   {
    "id": "DCXXI.15.1433.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.15.1433.1, page 1",
    "date": "18 June, no year on the page",
    "year": "unknown",
@@ -1019,7 +1019,7 @@
    "cleartext context"
   ],
   "attack": "known plaintext",
-  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "human_role": "Brice Dudout asked for the work. A person of the project picked the figure seen at two overtyped places of DCXXI.15.1433.1 (plate 228); no person has checked the rest of the transcription, or the reading.",
   "tools": [
    "Python scripts in this folder"
   ],
@@ -1072,6 +1072,12 @@
    ],
    "what": "From the period notes, after the test: 84 = ENVIADO (two letters), 37 = K, 71 = X, 75 = Q. Proposed in key_additions.tsv, not counted.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Plate 228: a person of the project picked the figure seen at two overtyped places of DCXXI.15.1433.1, under a rule hashed before; looked for only among the letter's missing words. Controls 8 of 8. clero: 3, accepted. nacional: 9, against our reading, stays a hole. The letter goes from 72 of 76 (0.947) to 73 of 76 (0.960). Two figures only, so no sign_check; not a reading_review.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1082,9 +1088,9 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.914,
+  "fraction_read": 0.915,
   "fraction_read_method": "measured",
-  "fraction_read_source": "verification/result_words.txt: 1,008 clean of 1,102 cipher words, frozen key.",
+  "fraction_read_source": "verification/result_words.txt: 1,009 clean of 1,102 cipher words, frozen key (1,008 before plate 228).",
   "verification": [
    "contemporary decipherment",
    "statistical test"
@@ -1450,12 +1456,12 @@
     "decryption": "texts/DCXXI.15.1433.1_decryption.txt",
     "reading": "texts/DCXXI.15.1433.1_reading.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "The persecution of the Church has no other aim than to seize the great riches in the hands of the clergy; they may be defended even at the cost of life. Rumours: that the clergy will offer to take over the national debt; that the same clergy will ask for the return of Don F. L. de la Barra to take charge of the government, and of the chief as supreme head of the army.",
-    "note": "72 of 76 cipher words clean with the frozen key. Page 1 only.",
-    "read_share": 0.947,
+    "note": "73 of 76 cipher words clean with the frozen key; 72 (0.947) before plate 228, a person's pick of an overtyped figure. Page 1 only.",
+    "read_share": 0.96,
     "cipher_words": 76,
-    "holes": 4
+    "holes": 3
    },
    {
     "doc": "DCXXI.15.1450.1",
