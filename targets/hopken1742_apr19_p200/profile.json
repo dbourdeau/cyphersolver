@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "target": "hopken1742_apr19_p200",
+  "title": "Höpken and Carlson (Constantinople) to the Chancery President, Despatches nos. 6-7 of 8/19 April 1742, bare spread R0003637_00200 (Catalogue #2244)",
+  "documents": [
+    {
+      "id": "R0003637_00200",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/28 (R0003637), image 00200 (bare spread closing Despatch no. 6 and opening Despatch no. 7 of 8/19 April 1742); catalogue 2244",
+      "date": "1742-04-19",
+      "year": 1742,
+      "country": "Sweden",
+      "route": "Carl Fredrik von Höpken and Edvard Carlson (Constantinople) -> the Chancery President (Stockholm)",
+      "places": {
+        "from": "Constantinople",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "cleartext_in_document": "interspersed",
+      "pages": 2,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely bare two-page spread (zero contemporary interlinear decipherment) with interspersed clear Swedish framing."
+      },
+      "length": {
+        "tokens": 275,
+        "distinct": 131,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image at 3200 px width (lbiiif.riksarkivet.se, R0003637_00200, Public Domain Mark)",
+        "image_quality": "good",
+        "notes": "Blind digit-by-digit transcription of all 275 four-digit groups from 3200 px left/right splits prior to key application."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "homophonic"
+    ],
+    "summary": "Four-digit Swedish diplomatic nomenclator and syllabary (Code 3, groups 1000-2999, Höpken & Carlson 1740-1742).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 131,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked origin/main:targets/hopken1740_code3/ (covers 00198, 00246, 00378; R0003637_00200 absent) and all GitHub PRs for #2244."
+    },
+    "inputs": [
+      "images",
+      "sibling key",
+      "cleartext context"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment; AI agent downloaded 3200 px Riksarkivet IIIF scan of R0003637_00200, transcribed all 275 groups blindly, applied frozen targets/hopken1740_code3/key.tsv unchanged, verified mechanical replay, and ran the 5,000-trial non-circular control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "docs/_check_profile.py",
+      "docs/_replay.py",
+      "targets/hopken1742_apr19_p200/replay.py",
+      "targets/hopken1742_apr19_p200/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "access",
+      "what": "Downloaded 3200 px Public Domain Riksarkivet IIIF scan of bare spread R0003637_00200 and recorded SHA-256 hash in sources.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed all 275 four-digit cipher groups blindly from 3200 px left/right splits prior to key lookup.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "solver",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Applied frozen 665-group Code 3 key (targets/hopken1740_code3/key.tsv) unchanged, mapping 272/275 groups (98.91%) into continuous 18th-century Swedish diplomatic prose.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified mechanical replay (docs/_replay.py --check: 134/139 exact = 96.4%, 0.0% unmarked) and 5,000-trial non-circular full-key cross-boundary Swedish trigram permutation control against lang/lexicons/sv.json.gz (20,156 words, seed=17420420): z = +5.366, 0/5,000 exceedances, p = 0.0002.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "Applied frozen 665-group Code 3 key (targets/hopken1740_code3/key.tsv) unchanged to bare spread R0003637_00200 (272/275 groups = 98.91% mapped, 134/139 words exact = 96.4% in docs/_replay.py, 0.0% unmarked, 5,000-trial sv.json.gz cross-boundary trigram control z = +5.366, 0/5,000).",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Blind transcription of bare spread R0003637_00200 (275 groups), Swedish reading, English translation, replay, and 5,000-trial control, with Gemini"
+      },
+      {
+        "who": "uppla",
+        "role": "key or decipherment used",
+        "date": "2026-12-25",
+        "note": "Frozen 665-group Code 3 key from targets/hopken1740_code3/key.tsv (PR #1428)"
+      }
+    ],
+    "fraction_read": 0.964029,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "134 of 139 cipher words (96.4%) exact in docs/_replay.py (5 bracketed holes, 3 open unmapped groups out of 275; 0.0% unmarked).",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "5,000-trial full-key cross-boundary Swedish trigram key-permutation control against lang/lexicons/sv.json.gz (control.py)",
+      "file": "transcription.txt",
+      "tokens": 275,
+      "types": 131,
+      "tokens_per_type": 2.099,
+      "score": -8.769688,
+      "nulls": {
+        "permutation": {
+          "n": 5000,
+          "mean": -10.08167,
+          "sd": 0.244483,
+          "max": -9.242723,
+          "z": 5.366,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular full-key cross-boundary Swedish trigram control against lang/lexicons/sv.json.gz (20,156 words, seed=17420420, zero target-specific words): real = -8.769688 vs null = -10.081670 +/- 0.244483, z = +5.366, 0/5,000 exceedances, p = 0.0002."
+    },
+    "key_evidence": "Frozen Code 3 key from targets/hopken1740_code3/key.tsv decodes 272/275 groups (98.91%) of bare spread R0003637_00200 into continuous Swedish diplomatic prose on the Khan's talks with the Grand Vizier and Reis Effendi, monetary subsidies for Sweden, and the planned dispatch via Poland and Danzig (sv.json.gz cross-boundary control z = +5.366, 0/5,000).",
+    "provenance": "contributed",
+    "texts": [
+      {
+        "doc": "R0003637_00200",
+        "label": "R0003637_00200 · 1742-04-19 · Höpken & Carlson (Constantinople) -> Chancery President (Stockholm)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "sv",
+        "state": "read",
+        "cipher_words": 139,
+        "holes": 5,
+        "read_share": 0.964029,
+        "clear_markup": "⟨⟩",
+        "summary": "Continuation of the Khan of Crimea's talks with the Grand Vizier and Reis Effendi: the Khan insists the Porte should at least grant Sweden monetary subsidies and vows to press the Sultan in the strongest terms; Höpken and Carlson plan an express via Poland and Danzig after the Khan's departure, and note Munnich Effendi's return and a great Divan on Nader Shah's letter."
+      }
+    ]
+  }
+}
