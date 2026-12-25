@@ -10,6 +10,6 @@
 
 *As for* secularisation, *to which* the Roman Emperor is so much opposed, *they are working in the* separate peace negotiation with Austria, *so as at least to spare feelings in the wording,* only on *the following* article: *the* hereditary princes and estates are to be indemnified, *to which* the King of Hungary *and* Bohemia *would accede. Even* Consul Bonaparte speaks *only of some* secularisations. *Meanwhile nobody here doubts that it will really happen,* because indemnity without secularisation *is impossible.*
 
-*It is supposed that the armistice will be tacitly prolonged. I have it from a sure source that* France is at present holding something back, which is probably connected with the Russian negotiation, *which concerns not only the* exchange of prisoners but more important matters; *on their* good outcome *also depends the favour that* Württemberg enjoys here on account *of the* Russian Emperor.
+*It is supposed that the armistice will be tacitly prolonged. I have it from a sure source that* France is at present delaying somewhat, which is probably connected with the Russian negotiation, *which concerns not only the* exchange of prisoners but more important matters; *on their* good outcome *also depends the favour that* Württemberg enjoys here on account *of the* Russian Emperor.
 
 *I remain in deepest respect Your Ducal Highness's most humble and faithful servant, Normann. Paris, 20 January 1801.*

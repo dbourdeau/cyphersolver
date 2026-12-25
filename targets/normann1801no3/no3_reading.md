@@ -1,7 +1,8 @@
 # No 3, Normann to the Duke of Württemberg, Paris, 20 January 1801 (HStA Stuttgart, A 16 a Bü 707, views 9 right to 10 right)
 
 <!-- *Italics*: in clear on the sheet. Upright: written in cipher; the table gives dictionary forms, endings are adapted to the sentence.
-{x}: probable. 116 of 117 cipher words sure (words_no3.tsv). -->
+{x}: probable. 116 of 117 cipher words sure (words_no3.tsv).
+Written before the clear copy of the time (views 12-13) was seen, and left unchanged. The copy has all 117 words; differences in NOTES.md and compare_no3.txt. -->
 
 *U. Nebenbericht nr. 3. dd. Paris 20. Jan. 1801. Durchlauchtigster Herzog, Gnädigster Herzog und Herr!*
 

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "normann1801no3",
- "title": "Normann to the Duke of Württemberg, Paris, 20 January 1801, No 3 (HStA Stuttgart A 16 a Bü 707), read with the Batz table; a postscript of February 1801 read in part; twelve more pieces of January to April 1801 decoded, already known in clear",
+ "title": "The Batz table also reads Bü 707: Normann to the Duke of Württemberg, Paris, January to April 1801 (HStA Stuttgart A 16 a Bü 707), already known in clear; a seven-word postscript without a clear read in part",
  "documents": [
   {
    "id": "no3",
@@ -20,9 +20,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "none seen; views 12-21, 80 and 82-93 of the bundle not looked at"
+    "source": "clear copy of the time (Copia), views 12 right to 13 left of the same bundle, seen after the reading was committed"
    },
    "length": {
     "tokens": 252,
@@ -39,8 +39,8 @@
   {
    "id": "ps",
    "read": "read in part",
-   "shelfmark": "HStA Stuttgart, A 16 a Bü 707, view 81 left (postscript before No 18 of 12 Feb 1801)",
-   "date": "Feb 1801",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 707, view 81 left (postscript to No 17)",
+   "date": "9 Feb 1801",
    "year": 1801,
    "country": "Germany",
    "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
@@ -55,7 +55,7 @@
     "location": [
      "none"
     ],
-    "source": "none seen; views 12-21, 80 and 82-93 of the bundle not looked at"
+    "source": "none seen in views 79 (upper right), 80 and 82-93"
    },
    "length": {
     "tokens": 48,
@@ -144,8 +144,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "Clears of the time in the bundle for the twelve pieces grouped as \"others\"; none seen for No 3 and the postscript, but views 12-21, 80 and 82-93 were not looked at. No edition found; Hölzle 1937 not seen.",
+   "exists": "in archive",
+   "where": "Clears of the time in the same bundle for thirteen of the fourteen pieces, that of No 3 on views 12-13. None seen for the postscript to No 17. No edition found; Hölzle 1937 not seen.",
    "found": "during attempt",
    "used": false
   },
@@ -200,13 +200,22 @@
    ],
    "what": "No 3 graded word by word: 116 of 117 cipher words sure. Postscript: 5 of 7.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The clear copy of No 3 (views 12-13), captured after the reading had been committed, was transcribed by an agent who did not know the reading. All 117 cipher words stand in it; 0.9415 of the decoded letters in common blocks, best of 200 shuffled tables 0.0890.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "already solved",
   "key": "recovered",
   "method": "read after matching with key from external sources",
-  "method_basis": "The table filed with the instruction of the envoy Batz (Bü 402) was applied unchanged. No 3 reads as connected text; two words of the postscript stay open.",
+  "method_basis": "The table filed with the instruction of the envoy Batz (Bü 402), published in normann1801, was applied unchanged. Thirteen of the fourteen pieces have a clear of the time in the bundle.",
   "contribution": [
    "transcription"
   ],
@@ -214,20 +223,21 @@
    "date": "2026-12-25",
    "verdict": "fail",
    "file": "verification/score.txt",
-   "notes": "The one decisive measure announced beforehand (No 6 against its clear copy) gave 0.4498 where 0.85 was required, best of 2000 controls 0.0655: the pages had been given in the wrong order. In reading order 0.95, run after the result was known. The secondary measures announced beforehand (No 2, No 5, No 25, views 2 and 104) gave 0.89 to 0.96."
+   "notes": "The one decisive measure announced beforehand (No 6 against its clear copy) gave 0.4498 where 0.85 was required, best of 2000 controls 0.0655: the pages had been given in the wrong order. In reading order 0.95, run after the result was known. The secondary measures announced beforehand (No 2, No 5, No 25, views 2 and 104) gave 0.89 to 0.96. No 3 against its clear copy, found later: 0.9415."
   },
   "verification": [
    "key confirms",
+   "independent clear copy",
    "contemporary decipherment"
   ],
-  "fraction_read": 0.975,
+  "fraction_read": 0.983,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "words_no3.tsv and words_ps.tsv: 121 of 124 cipher words of the two pieces without a clear (116 of 117 and 5 of 7).",
+  "fraction_read_source": "No 3: 117 of 117 cipher words stand in the clear copy of the time (116 graded sure before it was seen); postscript: 5 of 7 (words_ps.tsv). 122 of 124; the twelve other pieces are not counted.",
   "codes_open": {
-   "open": 3,
+   "open": 2,
    "total": 124,
-   "tokens_open": 3
+   "tokens_open": 2
   },
   "provenance": "mixed",
   "credits": [
@@ -246,15 +256,11 @@
   ],
   "gaps": [
    {
-    "item": "No 3: one figure of Vollziehung hidden by the pointer of the capture",
-    "blocker": "workable"
-   },
-   {
-    "item": "postscript: apz, and o or 0",
+    "item": "postscript to No 17: apz, and o or 0",
     "blocker": "open-codes"
    },
    {
-    "item": "views 12-21, 80 and 82-93 not looked at for a clear of No 3 or the postscript; no edited reading of the twelve pieces with a clear",
+    "item": "no clear seen for the postscript in views 79-93; no edited reading of the twelve other pieces with a clear",
     "blocker": "not-attempted"
    }
   ],
@@ -268,16 +274,17 @@
     "translation": "no3_translation.md",
     "language": "de",
     "state": "read",
-    "read_share": 0.991,
+    "read_share": 1.0,
     "cipher_words": 117,
-    "holes": 1,
+    "holes": 0,
     "clear_markup": "*",
-    "summary": "Normann reports that Talleyrand accepts that Württemberg has lost much, that no general congress is to be expected but only commissioners, and that the peace with Austria is to name the indemnity of the hereditary princes without naming secularisation, to spare the Emperor. France is holding something back, probably because of the negotiation with Russia.",
-    "note": "No clear seen, but views 12-21 were not looked at; no first reading claimed. Not checked by a human palaeographer."
+    "summary": "Normann reports that Talleyrand accepts that Württemberg has lost much, that no general congress is to be expected but only commissioners, and that the peace with Austria is to name the indemnity of the hereditary princes without naming secularisation, to spare the Emperor. France is delaying somewhat, probably because of the negotiation with Russia.",
+    "note": "Already known in clear: copy of the time on views 12-13 of the bundle, seen after the reading was committed. All 117 cipher words stand in it. Not checked by a human palaeographer.",
+    "contemporary": "verification/clears/K-v012-013.tsv"
    },
    {
     "doc": "ps",
-    "label": "Postscript before No 18 of 12 February 1801",
+    "label": "Postscript to No 17, Paris, 9 February 1801",
     "transcription": "ps_cipher.tsv",
     "decryption": "ps_decryption.txt",
     "reading": "ps_reading.md",
@@ -289,7 +296,7 @@
     "holes": 2,
     "clear_markup": "*",
     "summary": "Normann has learnt that Sprengporten hates Abel for his principles.",
-    "note": "Seven cipher words only."
+    "note": "Seven cipher words only. No clear seen in views 79-93."
    }
   ],
   "key_file": "key.tsv",
