@@ -187,9 +187,23 @@
    "kind": "reading",
    "what": "Every word decodes: el Gral. Caraveo, Caraveo (three times), Gral. Díaz, Estrada; Grmi has R left as it is (GEAL for GRAL).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Review by Brice Dudout (PR 3882): recount gives 6 of 7 exact, Grmi the only miss; the validation note's 64 cipher letters corrected to 49 (measured: 15 + 20 + 14). His reading_review (B) recorded.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "Too few cipher letters for a test: 64 letters in 7 words, most of them one name repeated"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "Too few cipher letters for a test: 49 letters in 7 words (15, 20 and 14 in the three letters, measured with _check_profile.py --measure), most of them one name repeated"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -208,6 +222,13 @@
     "role": "new cipher",
     "note": "Found in the hunt of 24 Dec 2026, lane mexico6 (research/hunt_2026-12-24/mexico6/held.json, in the hunt's checkout); not in the catalogue, research/leads.json, research/latam_mexico/cehm_hits.json or DECODE before.",
     "date": "2026-12-24"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "Review of PR 3882: recount of 6 of 7 confirmed; cipher letter count corrected to 49",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3882"
    }
   ],
   "gaps": [
@@ -246,10 +267,9 @@
     "summary": "Eloísa Caraveo, the General's sister, died in Chihuahua on the 7th, so the business in hand is put off to the middle of next week. Méndez asks whether Rosas would not do better to come, to catch the first chance when the man comes to Juárez. The supporters of General Enrique Estrada are making a noise and say that General Díaz and Estrada have joined; the Department of Justice seems to know what the Estrada side is doing.",
     "reading_review": {
      "grade": "B",
-     "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
-     "reader_kind": "model",
+     "by": "Brice Dudout (model review, assisted by Claude)",
      "date": "2026-12-25",
-     "note": "2 of 3 cipher words exact; the others are slips with the word known from the sense, a gloss or the clear copy."
+     "note": "2 of 3 cipher words exact; the others are slips with the word known from the sense, a gloss or the clear copy. Review on PR 3882: recount agrees (6 of 7 exact overall, Grmi the only miss); scans not opened."
     }
    },
    {
@@ -267,11 +287,10 @@
     "cipher_markup": "⟦⟧",
     "summary": "\"Our friend\" will be in Chihuahua by the 15th at the latest; they are trying to get in touch with him and learn whether he will come to Juárez as he promised. The cuttings sent show why General Caraveo was away. Don José Elías, well connected in Chihuahua and \"very much a friend of the man we need\" (Caraveo), will call on Rosas; Lozano is anxious for a result.",
     "reading_review": {
-     "grade": "A",
-     "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
-     "reader_kind": "model",
+     "grade": "B",
+     "by": "Brice Dudout (model review, assisted by Claude)",
      "date": "2026-12-25",
-     "note": "Every cipher word exact."
+     "note": "Every cipher word exact. Review on PR 3882: recount agrees (6 of 7 exact overall, Grmi the only miss); scans not opened."
     }
    },
    {
@@ -289,11 +308,10 @@
     "cipher_markup": "⟦⟧",
     "summary": "Things in Mexico get worse each day, and Caraveo, even if he wanted to, will not be able to leave Chihuahua later on; Méndez begs Rosas to come, so that the man can come to Juárez on some pretext before 1 August. Aguilar brought a message from Juárez: the Governor and the municipal presidents of Chihuahua and Juárez are to be removed. Méndez adds that some chiefs seem ready to break with the Centre, so Rosas should come so as not to let Caraveo commit himself to them. A note at the foot names \"Samuel Caraveo\", the brother mentioned in the message.",
     "reading_review": {
-     "grade": "A",
-     "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
-     "reader_kind": "model",
+     "grade": "B",
+     "by": "Brice Dudout (model review, assisted by Claude)",
      "date": "2026-12-25",
-     "note": "Every cipher word exact."
+     "note": "Every cipher word exact. Review on PR 3882: recount agrees (6 of 7 exact overall, Grmi the only miss); scans not opened."
     }
    }
   ]
