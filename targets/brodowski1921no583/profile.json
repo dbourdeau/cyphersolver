@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "target": "brodowski1921no583",
+  "title": "Stefan Brodowski to Georgy Chicherin, Berlin to Moscow, 29 June 1921: SWET Radiogram Nr 583 (continuation of Nr 582) on Polish Foreign Minister Konstanty Skirmunt, unity with Jan Dabski, resignation of Vice-Minister Dabrowski, Stanislaw Grabski's campaign, and strained Franco-Polish relations (CAW-WBH I.301.8.660/3 pp. 69-71 & 44-45, catalogue 9049)",
+  "documents": [
+    {
+      "id": "caw-660-3-p69-71-cat9049",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 69–71 (collated with pp. 44–45), Funkspruch Nr 583",
+      "date": "1921-06-29",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment accompanies Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 69–71 (collated with pp. 44–45), Funkspruch Nr 583."
+      },
+      "length": {
+        "tokens": 181,
+        "distinct": 180,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=70",
+        "image_quality": "good",
+        "notes": "Transcribed and visually collated directly from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 69–71 (collated with pp. 44–45), Funkspruch Nr 583, preserving all 181 groups verbatim."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by novel 27-column SWET Order 027 permutation [10, 22, 1, 21, 3, 24, 26, 23, 0, 14, 8, 20, 12, 18, 9, 6, 7, 19, 11, 4, 13, 15, 17, 5, 16, 25, 2] over 908 payload digits (454 pairs), framed with opener 42682, 25-group counters, 10 early indicator digits, 2 late indicator groups, and 2 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with novel 27-column SWET Order 027 permutation [10, 22, 1, 21, 3, 24, 26, 23, 0, 14, 8, 20, 12, 18, 9, 6, 7, 19, 11, 4, 13, 15, 17, 5, 16, 25, 2]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked targets/swet1921/, targets/swet1921_latin/, all CypherSolver PRs/Issues, David Oranchak's live SWET page (explicitly marked 'not read' on 25 Dec 2026), and DVP SSSR vol. IV.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Sergio Madrigal Bermúdez (smadrigalb)",
+    "models": [
+      "Antigravity / Gemini (Google), 25 Dec 2026: transcribed and visually collated 181 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 69–71 (collated with pp. 44–45), Funkspruch Nr 583, aligned 25-group counters and dual SWET indicators, Blindly applied novel 27-column SWET Order 027 (recovered solely from kopp1921no746) with zero free parameters to held-out #9049 (explicitly marked 'not read' on Oranchak's live SWET table), collated across both CAW-WBH intercept witnesses (pp. 69-71 and pp. 44-45), and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed and visually collated all 181 5-digit groups and clear radio headers from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 69–71 (collated with pp. 44–45), Funkspruch Nr 583.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned SWET 25-group counters and dual decimal indicators identifying Order 027 (width 27, 908 payload digits, terminal zero fill 2).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Blindly applied novel 27-column SWET Order 027 permutation [10, 22, 1, 21, 3, 24, 26, 23, 0, 14, 8, 20, 12, 18, 9, 6, 7, 19, 11, 4, 13, 15, 17, 5, 16, 25, 2] with zero free parameters against unchanged targets/swet1921/key.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Three 5,000-trial random permutation controls (control.py): 96-cell table (z = 6.67), 27-column transposition (z = 11.28), and 908-digit stream (z = 11.09), all 0/5000 exceedances.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Produced Russian reading (40/95 = 42.11% exact unbracketed words, 371/402 = 92.3% exact pairs, 0.0% unmarked differences in docs/_replay.py) and English translation.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with novel 27-column SWET Order 027 permutation [10, 22, 1, 21, 3, 24, 26, 23, 0, 14, 8, 20, 12, 18, 9, 6, 7, 19, 11, 4, 13, 15, 17, 5, 16, 25, 2]; 40 of 95 cipher words are exact (42.11%, 371/402 scored pairs exact = 92.3%, 0.0% unmarked differences).",
+    "key_evidence": "Unchanged frozen targets/swet1921/key.tsv substitution table (SHA-256 7d0a1868a085...) and dual SWET decimal indicators matching Order 027 (908 payload digits); exact 27-column Order 027 independently confirmed across kopp1921no746 (NARA M316-044-0503), held-out #9049 (brodowski1921no583), and held-out #9151 (Lutovinov Nr 507)",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (40/95 exact words = 42.1%, 371/402 exact pairs = 92.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.67 / 11.28 / 11.09, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 69–71 (collated with pp. 44–45), Funkspruch Nr 583"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry catalogue 9049"
+      },
+      {
+        "who": "smadrigalb",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: Blindly applied novel 27-column SWET Order 027 (recovered solely from kopp1921no746) with zero free parameters to held-out #9049 (explicitly marked 'not read' on Oranchak's live SWET table), collated across both CAW-WBH intercept witnesses (pp. 69-71 and pp. 44-45), applied unchanged targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (CC BY 4.0; scripts MIT)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "55 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in 1921 intercept",
+        "blocker": "illegible",
+        "detail": "1921 Polish wireless intercept (Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 69–71 (collated with pp. 44–45), Funkspruch Nr 583) with no Moscow outgoing copy located."
+      }
+    ],
+    "fraction_read": 0.4211,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and novel 27-column Order 027: 40 of 95 cipher words exact (42.11%), 55 bracketed, 0 unread, 0.0% unmarked (371/402 scored pairs exact = 92.3%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p69-71-cat9049",
+        "label": "Stefan Brodowski to Georgy Chicherin, Berlin to Moscow, 29 June 1921: SWET Radiogram Nr 583 (continuation of Nr 582) on Polish Foreign Minister Konstanty Skirmunt, unity with Jan Dabski, resignation of Vice-Minister Dabrowski, Stanislaw Grabski's campaign, and strained Franco-Polish relations (CAW-WBH I.301.8.660/3 pp. 69-71 & 44-45, catalogue 9049)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "Sergio Madrigal Bermúdez (smadrigalb), assisted by Antigravity / Gemini",
+          "reader_kind": "person assisted by model",
+          "independent": false,
+          "date": "2026-12-25",
+          "note": "Continuous, grammatically coherent 1921 Soviet NKID Russian prose throughout; 40 of 95 cipher words exact (42.1%), remaining 55 bracketed repairs explicitly marked with 0.0% unmarked differences."
+        },
+        "read_share": 0.421053,
+        "cipher_words": 95,
+        "holes": 55,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 583 of 29 June 1921 from Stefan Brodowski to Georgy Chicherin (CAW-WBH I.301.8.660/3 pp. 69–71 collated with pp. 44–45, catalogue 9049 — blind zero-free-parameter confirmation of novel 27-column Order 027 recovered on kopp1921no746): analyzes the appointment of Polish Foreign Minister Konstanty Skirmunt as favorable to Soviet Russia, noting his unity with Jan Dabski, the resignation of right-leaning Vice-Minister Dabrowski, Skirmunt's insistence on independence from Pilsudski and Sejm committee chairman Stanislaw Grabski, and worsening Franco-Polish ties."
+      }
+    ]
+  }
+}

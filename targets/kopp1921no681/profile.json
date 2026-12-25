@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no681",
+  "title": "Viktor Kopp to Georgy Chicherin (Copy to the Politburo), Berlin to Moscow, 21 July 1921: SWET Radiogram Nr 681 on the 1921 famine credit crisis, Neumann (Oskar von Niedermayer) negotiations, German KAPD exit from the Comintern, and routing to Mogilevsky and Berzin (NARA M316-044-0188, catalogue 669 / 8996)",
+  "documents": [
+    {
+      "id": "nara-m316-044-0188-no681",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, Central Decimal File 1910–29, 861.00, microfilm M316 roll 44, frame 0188 (RG 64 digital copy), Funkspruch Nr 681",
+      "date": "1921-07-21",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment accompanies NARA RG 59, Central Decimal File 1910–29, 861.00, microfilm M316 roll 44, frame 0188 (RG 64 digital copy), Funkspruch Nr 681."
+      },
+      "length": {
+        "tokens": 198,
+        "distinct": 198,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0188.jpg",
+        "image_quality": "good",
+        "notes": "Transcribed and visually collated directly from NARA RG 59, Central Decimal File 1910–29, 861.00, microfilm M316 roll 44, frame 0188 (RG 64 digital copy), Funkspruch Nr 681, preserving all 198 groups verbatim including opener 04082 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by novel 29-column SWET Order 042 permutation [8, 12, 20, 7, 1, 13, 18, 22, 2, 16, 24, 27, 5, 17, 15, 23, 3, 11, 0, 4, 10, 14, 21, 26, 9, 19, 25, 28, 6] over 930 payload digits (465 pairs), framed with opener 04082, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 0 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with novel 29-column SWET Order 042 permutation [8, 12, 20, 7, 1, 13, 18, 22, 2, 16, 24, 27, 5, 17, 15, 23, 3, 11, 0, 4, 10, 14, 21, 26, 9, 19, 25, 28, 6]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked targets/swet1921/, targets/swet1921_latin/, all CypherSolver PRs/Issues, David Oranchak's online SWET page (where Orders 042, 037, and 027 are absent or explicitly marked 'not read'), and DVP SSSR vol. IV.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Sergio Madrigal Bermúdez (smadrigalb)",
+    "models": [
+      "Antigravity / Gemini (Google), 25 Dec 2026: transcribed and visually collated 198 groups from NARA RG 59, Central Decimal File 1910–29, 861.00, microfilm M316 roll 44, frame 0188 (RG 64 digital copy), Funkspruch Nr 681, aligned 25-group counters and dual SWET indicators, Recovered brand-new 29-column SWET Order 042 permutation from ciphertext alone via 12-core simulated annealing against the disjoint DVP Cyrillic trigram model, visually collated all 198 groups against NARA M316-044-0188, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed and visually collated all 198 5-digit groups and clear radio headers from NARA RG 59, Central Decimal File 1910–29, 861.00, microfilm M316 roll 44, frame 0188 (RG 64 digital copy), Funkspruch Nr 681.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned SWET 25-group counters and dual decimal indicators identifying Order 042 (width 29, 930 payload digits, terminal zero fill 0).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Recovered novel 29-column SWET Order 042 permutation [8, 12, 20, 7, 1, 13, 18, 22, 2, 16, 24, 27, 5, 17, 15, 23, 3, 11, 0, 4, 10, 14, 21, 26, 9, 19, 25, 28, 6] from ciphertext alone via 12-core simulated annealing over a disjoint Russian Cyrillic 3-gram model against unchanged targets/swet1921/key.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Three 5,000-trial random permutation controls (control.py): 96-cell table (z = 9.63), 29-column transposition (z = 15.26), and 930-digit stream (z = 15.39), all 0/5000 exceedances.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Produced Russian reading (104/111 = 93.69% exact unbracketed words, 457/463 = 98.7% exact pairs, 0.0% unmarked differences in docs/_replay.py) and English translation.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with novel 29-column SWET Order 042 permutation [8, 12, 20, 7, 1, 13, 18, 22, 2, 16, 24, 27, 5, 17, 15, 23, 3, 11, 0, 4, 10, 14, 21, 26, 9, 19, 25, 28, 6]; 104 of 111 cipher words are exact (93.69%, 457/463 scored pairs exact = 98.7%, 0.0% unmarked differences).",
+    "key_evidence": "Unchanged frozen targets/swet1921/key.tsv substitution table (SHA-256 7d0a1868a085...) and dual SWET decimal indicators matching Order 042 (930 payload digits); historically linked directly to 8-day sequel kopp1921no712 (Nr 712, Kopp and Neumann trip to Moscow)",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (104/111 exact words = 93.7%, 457/463 exact pairs = 98.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 9.63 / 15.26 / 15.39, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry catalogue 669 / 8996"
+      },
+      {
+        "who": "smadrigalb",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: Recovered brand-new 29-column SWET Order 042 permutation from ciphertext alone via 12-core simulated annealing against the disjoint DVP Cyrillic trigram model, visually collated all 198 groups against NARA M316-044-0188, applied unchanged targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (CC BY 4.0; scripts MIT)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "7 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness 1921 intercept",
+        "blocker": "illegible",
+        "detail": "Single-witness 1921 radio intercept (NARA RG 59, Central Decimal File 1910–29, 861.00, microfilm M316 roll 44, frame 0188 (RG 64 digital copy), Funkspruch Nr 681) with no second station reception located."
+      }
+    ],
+    "fraction_read": 0.9369,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and novel 29-column Order 042: 104 of 111 cipher words exact (93.69%), 7 bracketed, 0 unread, 0.0% unmarked (457/463 scored pairs exact = 98.7%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "nara-m316-044-0188-no681",
+        "label": "Viktor Kopp to Georgy Chicherin (Copy to the Politburo), Berlin to Moscow, 21 July 1921: SWET Radiogram Nr 681 on the 1921 famine credit crisis, Neumann (Oskar von Niedermayer) negotiations, German KAPD exit from the Comintern, and routing to Mogilevsky and Berzin (NARA M316-044-0188, catalogue 669 / 8996)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "Sergio Madrigal Bermúdez (smadrigalb), assisted by Antigravity / Gemini",
+          "reader_kind": "person assisted by model",
+          "independent": false,
+          "date": "2026-12-25",
+          "note": "Continuous, grammatically coherent 1921 Soviet NKID Russian prose throughout; 104 of 111 cipher words exact (93.7%), remaining 7 bracketed repairs explicitly marked with 0.0% unmarked differences."
+        },
+        "read_share": 0.936937,
+        "cipher_words": 111,
+        "holes": 7,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 681 of 21 July 1921 from Viktor Kopp to Georgy Chicherin (Copy to the Politburo, NARA M316-044-0188): reports that the 1921 Russian famine has shaken Soviet political and business credit in Berlin while German private capital demands a German government political guarantee, forcing Kopp and Oskar von Niedermayer ('Neumann') to postpone their trip to Moscow until 2 August; relays a visa update for Litvinov (No. 358/4430, Gai via Reval), drops outdated No. 635 on the German KAPD leaving the Third International, and notes that No. 682 is routed to Solomon Mogilevsky (VChK INO) and No. 683 to Jan Berzin (GRU)."
+      }
+    ]
+  }
+}
