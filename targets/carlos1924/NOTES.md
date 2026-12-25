@@ -1,0 +1,66 @@
+# carlos1924: eight letters in the number table of "Carlos", 1924 to 1927
+
+Status: 1 read, 3 read in part, 4 decoded, not read. 76 of 85 cipher words are clean. Only page 1 was seen.
+
+CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Letters in clear with some words in cipher.
+
+[Transcription](transcription.txt) · [key](key.tsv) · [readings](readings.tsv) · [notes of the time](glosses.tsv) · [checks](verification/README.md) · readings and English in [texts/](texts/)
+
+| Letter | Date | From, to | Clean cipher words | State |
+|---|---|---|---|---|
+| [DCXXI.11.1032.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1032/2/DCXXI.11.1032.2.0001.jpg) | 4 July 1924 | unsigned on page 1 -> "Muy querido amigo" | 0 of 1 | decoded, not read |
+| [DCXXI.11.1040.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1040/2/DCXXI.11.1040.2.0001.jpg) | 15 August 1924 | unsigned on page 1 -> "Querido Caudillo" | 0 of 1 | decoded, not read |
+| [DCXXI.11.1047.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1047/1/DCXXI.11.1047.1.0001.jpg) | 10 September 1924 | unsigned on page 1 -> "Querido General" | 1 of 1 | decoded, not read |
+| [DCXXI.11.1052.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1052/1/DCXXI.11.1052.1.0001.jpg) | 30 September 1924 | unsigned on page 1 -> "Muy estimado y querido General" | 10 of 11 | read in part |
+| [DCXXI.11.1056.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1056/2/DCXXI.11.1056.2.0001.jpg) | 10 October 1924 | unsigned on page 1 -> "Muy estimado y querido Caudillo" | 18 of 18 | read in part |
+| [DCXXI.11.1098.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1098/2/DCXXI.11.1098.2.0001.jpg) | 2 February 1925 | "Cárlos" -> "Muy querido Caudillo" | 13 of 15 | decoded, not read |
+| [DCXXI.11.1102.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1102/1/DCXXI.11.1102.1.0001.jpg) | 28 February [1925? by its place in the box; no year on the page] | "Charles" -> "Muy estimado amigo" | 25 of 29 | read in part |
+| [DCXXI.16.1551.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/16/1551/2/DCXXI.16.1551.2.0001.jpg) | 27 December 1927 | Carlos ([Carlos Moneglia] in the CEHM record) -> "Muy querido y noble amigo" ([Félix Díaz] in the CEHM record) | 9 of 9 | read |
+
+"Read" needs 0.95 clean words and a passed test, "read in part" 0.80. A word is clean when the key gives it letter for letter; every slip of the typist is a hole. Where a letter gave the key and so has no test, its state rests on the notes of the time.
+
+## Key
+A homophonic table: two-figure numbers and the signs $ (RR) and % (LL), several for most letters, 58 signs in the hashed table and two added since ([key.tsv](key.tsv)). The last figure mostly tells the letter: 37, 57 and 97 are A; 35, 55, 65 and 95 E; 32, 52 and 92 I. Built by a script from the period notes on 11.1102.1, 11.1052.1 and 11.1056.2 (273 pairs of sign and letter, one against the majority), then hashed. After the test: 13 = X, 64 = U and 72 = Q; 13 for Y in 11.1052.1 is then the odd one.
+
+## Test
+Applied once to the letters not used. 16.1551.2: -3.562 against -4.006 for the best of 200 shuffled keys, 9 of 9 words clean. Pass. 11.1098.2: -4.056 against -4.497, but 10 of 15 words with the hashed table (0.666), under the bar of 0.80; 13 with the values added afterwards. 11.1032.2, 11.1040.2 and 11.1047.1 have five signs each and cannot be tested. See [verification](verification/README.md).
+
+## What the cipher words say
+- **DCXXI.11.1032.2, 4 July 1924** (decoded, not read). 50 to 60 tanks with their equipment.
+- **DCXXI.11.1040.2, 15 August 1924** (decoded, not read). Ask for many tanks, extra powerful, of recent make.
+- **DCXXI.11.1047.1, 10 September 1924** (decoded, not read). What General Hevia has just described.
+- **DCXXI.11.1052.1, 30 September 1924** (read in part). The Southeast is said to be advancing; Almazán and Gabay; José Mariscal, much pursued, cannot go to Orizaba.
+- **DCXXI.11.1056.2, 10 October 1924** (read in part). José Mariscal, Ernesto Zorrilla, Gálvez, Aguirre; General Gilberto Márquez goes to the coast of Oaxaca; leaders of Puebla; the movement of Nautla, with help from Puebla and Hidalgo; Victoriano Fuentes.
+- **DCXXI.11.1098.2, 2 February 1925** (decoded, not read). Letters to go through Guillermo to Veracruz, to his son Miguel; if Albion accepts; biscuits and tins; foreign equipment.
+- **DCXXI.11.1102.1, 28 February [1925? by its place in the box; no year on the page]** (read in part). A letter to Don Pablo; Dr Ibarra; the rising put off some days and no attack on the Laredo railway line, to win the trust of the government and fall on a convoy of money, sixteen million pesos according to Mateo; robbing thieves; the doctor.
+- **DCXXI.16.1551.2, 27 December 1927** (read). Greetings for Generals Córdoba, Novoa, Ibarra and López; General Novoa Ibarra; Don Guillermo, in basement No. 2; "his real name is" Aurelio Pérez.
+
+These are short accounts of the cipher words and the clear words next to them. The people named were not looked up; nothing is claimed about them or the events beyond the text.
+
+## Limits
+- The main agent had read names in 16.1551.2 by eye with the training values before the protocol was hashed, so that test was not blind; the table takes nothing from it.
+- Six of the letters carry the clear of some or all runs in the margin or below, so those words were already known in clear then. 11.1040.2 and 16.1551.2 have none.
+- 11.1102.1, 11.1052.1 and 11.1056.2 gave the table and have no test of their own; their reading rests on the period notes.
+- 46 (11.1098.2, *galletas · latas*) has no value; 81, in 11.1040.2, may be K. 94 in 11.1102.1, p1.06, is D by the table where the word asks for E.
+- The CEHM names the writer of 16.1551.2; the other letters are signed Carlos or Charles or not at all on page 1.
+- Only the cipher runs are given, with a few clear words around them.
+- No person has checked the transcription or the reading. All readers are the same model.
+
+## Remaining gaps
+- 46 and 81 - blocker: no-key-material; One occurrence each.
+- Later pages - blocker: workable; Only page 1 of each letter was seen.
+
+## Escalation
+- [x] siblings: the letters of boxes 11 to 17 that our survey of the fonds found in this key are all here; other boxes were not gone through again
+- [ ] clear-pages: only page 1 of each letter was opened
+- [x] known-keys: the keys of the other Félix Díaz targets were compared; none has these signs and values
+- [x] print: this repository, its pull requests and issues: nothing on these shelfmarks. HCPortal and Narváez's book of 2019 were not checked
+- [x] key-rebuild: every sign that occurs has a value, except 46 and 81
+- [x] retry: the runs with holes were copied a second time
+- [n/a] physical: the public scans are legible
+
+## Prior work
+Checked on 25 Dec 2026, by shelfmark: this repository (targets, catalogue, research), its open pull requests and its issues. None has these letters, except that DCXXI.16.1551.2 is listed as "en clave" in `research/latam_mexico/cehm_hits.json` (Daniel Bourdeau, 28 Oct 2026). Catalogue entry 1445 covers the fonds. **Not checked:** HCPortal, Narváez's book of 2019 on the ciphers of the Mexican revolution. No claim of priority.
+
+## Images
+CEHM's public viewer. The page says "Todos los derechos reservados". The scans are linked, not copied.
