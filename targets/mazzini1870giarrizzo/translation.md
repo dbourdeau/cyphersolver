@@ -20,4 +20,4 @@ I can only tell you this: may **God**, 8, 7 and **Italy** **bless** the **decisi
 
 ## 11050: to Alfonso Giarrizzo, Messina, [Genova, .... luglio 1870]
 
-As for me, [#] I **ask** for a **congress** in 55, where you settle 19 [on the] **continent**, or leave me free, with a renewed pledge of 20, of course. Still, it is wrong in matters like these, of such high importance, to make a **fixed** **day** a condition. The smallest accident can get in the way, and the I[nsurrection?] of **a** **people** must not **depend** on that.
+As for me, **first of all** (dap[prima]) I **ask** for a **congress** in 55, where you settle 19 [on the] **continent**, or leave me free, with a renewed pledge of 20, of course. Still, it is wrong in matters like these, of such high importance, to make a **fixed** **day** a condition. The smallest accident can get in the way, and the I[nsurrection?] of **a** **people** must not **depend** on that.

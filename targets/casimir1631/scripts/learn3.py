@@ -1,5 +1,5 @@
 import json,collections,re
-S='/private/tmp/claude-502/s/484349471752/scratchpad/'
+S='$TMP/'
 P=json.load(open(S+'K/pairs.json'))
 def normw(w):
   w=w.lower().replace('ÿ','y').replace('ä','a').replace('ö','o').replace('ü','u').replace('ß','ss')

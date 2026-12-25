@@ -1,6 +1,6 @@
 import re, math, collections
-W='/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/morier-1808/work'
-CORPUS='/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/bunch-1862/dl/lyons_newton.txt'
+W='$WORK/morier-1808/work'
+CORPUS='$WORK/dl/lyons_newton.txt'
 def load_words(path):
     words=[]; cur=[]
     for line in open(path):

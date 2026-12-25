@@ -74,13 +74,14 @@
       "Anthropic Claude Fable 5.2",
       "Google Gemini 4 Neon",
       "OpenAI GPT-6.2 Sol",
-      "OpenAI GPT-6.3 Astra"
+      "OpenAI GPT-6.3 Astra",
+      "OpenAI Codex"
     ],
     "tools": [
       "Gap-aware columnar search derived from the Stomoniakov solver by tttzqw with Gemini 4 Carbon"
     ],
     "first_date": "2026-12-11",
-    "last_date": "2026-12-12"
+    "last_date": "2026-12-24"
   },
   "solution": [
     {
@@ -110,6 +111,12 @@
       "kind": "reading",
       "result": "worked",
       "what": "Replayed the whole grid and marked corrections and doubtful words in the Russian reading and translation. Station 16 supports only parts of the disputed passages. The reporting name is uncertain. The sailors’ capture with Raskolnikov and the final frontier wording are conjectural."
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "reading",
+      "result": "partial",
+      "what": "Rechecked both manuscripts on pp. 105 and 76, measured group-initial c/e loops on p. 105 (initials.tsv), and applied 12 documented cell choices under one cross-station rule (sheet_readings.tsv: 10 on p. 105, 2 from p. 76), raising the exact count from 64 to 74 of 102 cipher words while keeping offsets 21, 176, 345, 446 and 588 bracketed."
     }
   ],
   "outcome": {
@@ -122,10 +129,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.627451,
+    "fraction_read": 0.72549,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Measured by replay.py. 64 of 102 cipher words stand as transcribed in the collated manuscripts (62.75%). Each corrected, conjectured or unread word counts as one hole. The count includes stop and excludes the 32 name markers and clear service text.",
+    "fraction_read_source": "Measured by replay.py. 74 of 102 cipher words stand as transcribed after comparing the two manuscripts using sheet_readings.tsv (72.55%). Each corrected, conjectured or unread word counts as one hole. The count includes stop and excludes the 32 name markers and clear service text.",
     "verification": [
       "key confirms",
       "statistical test"
@@ -177,8 +184,8 @@
         "translation": "translation_en.md",
         "summary": "Chicherin advises Litvinov to wait for a reply before making further concessions. He reports that sailors are still in Reval and that Moscow refused entry to a Daily Chronicle correspondent. The Estonian frontier negotiations turn on guarantees against Yudenich.",
         "cipher_words": 102,
-        "holes": 38,
-        "read_share": 0.627451,
+        "holes": 28,
+        "read_share": 0.72549,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2072 (AI agent, for the maintainers); not a person",
@@ -187,7 +194,7 @@
           "independent": true,
           "note": "Key recovered from ciphertext alone (order 37650, 26 columns, z 17.8 against 2,000 random orders); replay.py re-enciphers 650 cells with matching checksums; the station 11 manuscript (p. 105) was opened and matches page105.txt apart from the doubts the profile lists. B: coherent sentences with marked corrections; page 76 and the relays were not opened. Names (Tsentrobalt, Raskolnikov clause) stay marked as conjecture. A person's review is still required."
         },
-        "note": "The cipher body is separate from the clear service headings and closing. Whole brackets mark every correction or conjecture."
+        "note": "The earlier review concerns the first collation. The cipher body is separate from the clear service headings and closing. Whole brackets mark every correction or conjecture."
       }
     ]
   }

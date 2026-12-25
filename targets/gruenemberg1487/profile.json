@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "gruenemberg1487",
+ "title": "Two owner's entries of 1487 in Hebrew letters, Konrad Grünemberg, Karlsruhe, St. Peter perg. 133 (catalogue 11874)",
+ "documents": [
+  {
+   "id": "f1v-2r",
+   "read": "read",
+   "shelfmark": "Karlsruhe, Badische Landesbibliothek, Cod. St. Peter perg. 133, ff. 1v and 2r (former pastedowns of Cod. St. Peter pap. 32)",
+   "year": 1487,
+   "date": "22 April and 28 September 1487",
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "F. 1v is printed in Heinzer and Stamm 1984 after Niebler 1969 (as reported); f. 2r is not."
+   },
+   "length": {
+    "tokens": 113,
+    "distinct": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BLB IIIF images 522000 and 522001",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Not a secret alphabet: German written from right to left in cursive Hebrew letters, each for its own sound. The library calls it secret writing.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "F. 1v is printed in F. Heinzer and G. Stamm, Die Handschriften von St. Peter im Schwarzwald 2 (1984), after K. Niebler (1969), pp. 50 f., as the contributor reports. No printed reading of f. 2r was found. A. Denke's edition (Böhlau 2011) was not seen and may have both.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Jacob Houtrouw directed the work and sent it (issue #3658). No person has compared the signs with the images.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), Dec 2026: transcription, key, reading, translation, for the contributor",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "The printed text of f. 1v gave the values of the letters, which are the normal ones; f. 2r was read with them.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Maintainers: both entries opened on the BLB images. The words agree; the third letter of behuit has the inner stroke of a he, which the dalets of du and edli lack. 22 April 1487 was a Sunday and 28 September 1487 a Friday (Julian).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The letters are the Hebrew alphabet with its usual sounds.",
+  "key_evidence": "The weekdays fit both dates in 1487.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "fraction_read": 0.957,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "22 of 23 words; the first word of the second line of f. 2r is open (short-text rule)",
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "A known alphabet with its usual values; there is no key to test."
+  },
+  "parts": [
+   {
+    "label": "f. 1v",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "Printed; one word corrected here (behuit, not bedeut)"
+   },
+   {
+    "label": "f. 2r",
+    "method": "read with known key",
+    "extent": "partial",
+    "basis": "10 of 11 words; no printed reading found"
+   }
+  ],
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Reading of f. 2r and a corrected word on f. 1v, with Claude Opus 5.6 (issue #3658)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 11874"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f. 2r, the first word of the second line, two letters",
+    "blocker": "illegible"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f1v-2r",
+    "label": "The two entries",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.957,
+    "cipher_words": 23,
+    "holes": 1,
+    "summary": "The owner notes two days of 1487 and asks for protection.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3658 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Two short German notes that read as sentences, with dates that fit the calendar. Compared with the scan. One word of two letters is open."
+    }
+   }
+  ]
+ }
+}

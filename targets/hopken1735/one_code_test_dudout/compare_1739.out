@@ -1,0 +1,13 @@
+K35 221 codes, K35+ 288, G39 277 ({'Williams': 57, 'Gupta': 140, 'WAINUT': 80})
+M1 K35 x G39: common 178; same 128 (71.9%), nested 35, different 15
+M1 K35+ x G39: common 218; same 178 (81.7%), nested 27, different 13
+   changed codes, value of 5 Dec: common 28; same 3 (10.7%), nested 17, different 8
+   changed codes, value of #3553: common 28; same 23 (82.1%), nested 2, different 3
+   new codes of #3553: common 40; same 30 (75.0%), nested 7, different 3
+   codes left alone by #3553: common 150; same 125 (83.3%), nested 18, different 7
+   K35+ x permuted G39, 1000 times: same mean 1.1, max 6
+M2 G39 alone (never saw R0003581): groups valued 1108/1192 (93.0%); words exact 358/505 (70.9%); of the 427 words with every group valued 83.8%
+M2 K35 of 5 Dec: groups valued 1074/1192 (90.1%); words exact 317/505 (62.8%); of the 400 words with every group valued 79.2%
+M2 K35+ (fitted here, no test): groups valued 1191/1192 (99.9%); words exact 437/505 (86.5%); of the 504 words with every group valued 86.7%
+   permuted G39, 1000 times: mean 0.6, best 16 (3.2%)
+Decision of PROTOCOL.md: one code SUPPORTED

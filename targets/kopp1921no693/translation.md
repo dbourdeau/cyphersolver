@@ -1,0 +1,3 @@
+# Translation: Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 23 July 1921: SWET Radiogram Nr 693 on Oberleutnant Guenther Voigt's recruitment for service in Afghanistan and salary terms (CAW-WBH I.301.8.660/2 pp. 11-12, catalogue 6335)
+
+Oberleutnant Guenther Voigt, recommended by Neumann for work in Afghanistan, reported to me today. He makes a favorable impression, and is ready to depart for Moscow two weeks after our telegraphic summons. His terms: two and a half thousand German marks per month plus travel expenses. Paragraph. Communicate your decision urgently. Paragraph. In your No. 331/4261 of 12 July, repeat the end of the telegram from Voikov for Vneshtorg under No. 1670.

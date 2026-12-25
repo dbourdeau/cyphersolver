@@ -19,7 +19,7 @@ Ta part (portion réservée) : lettres du 13 juin 1598 (vues 0012-0014) et du 19
 au-dessus des passages ; les phrases en clair correspondantes sont dans les listes d'époque des vues 0015-0016 (liste a … r = 13 juin, puis
 liste a … x = 19 juin ; vue 0017 = verso). Pour chaque passage : déchiffrement = phrase du repère ; segmente-la sur les jetons par la régularité
 des syllabes et la cohérence entre passages (la position n'aide pas). Tu ne disposes d'aucune clé : n'en cherche aucune ailleurs.
-Dossier de travail : /private/tmp/claude-502/s/484349471752/scratchpad/mesure-reservee/ ; sortie PASSAGES.tsv (colonnes ci-dessus, en-tête #date…).
+Dossier de travail : $TMP/mesure-reservee/ ; sortie PASSAGES.tsv (colonnes ci-dessus, en-tête #date…).
 
 
 (Note for the public copy: local file paths removed; sha256 of the original brief: 5709a5a053da3c55e20c0c3b95d7cc64f46bcaa4bd09427759d99eddd1aecb62)

@@ -1,0 +1,5 @@
+# 7 January 1911, no. 182, urgent, XI/481.5/61, part 2, PDF pp. 27, 28 and 29
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added.
+
+Recibí su telegrama. ⟦Ya doy órdenes⟧ para que ⟦salga de esta un regimiento rumbo a Jiménez⟧, donde {permanecerá}. ⟦Solo en caso muy necesario⟧ {podrá} ⟦usted disponer de él⟧ {para} ⟦auxiliar a quien lo necesite. Creo que Luque debe estar cerca de Ojinaga o en Ojinaga, pues por este rumbo es por donde recibe enemigo elementos de guerra⟧. Respecto a ⟦columna Rábago, es conveniente que esté en Casas Grandes o cerca⟧ de ⟦este lugar, unido a columna Cervantes, para poder operar⟧ sobre ⟦revoltosos al ser derrotados por Navarro, pues es probable que estos⟧ {tomen} ⟦ese rumbo para huir hacia la frontera. El regimiento que va a Jiménez⟧ servirá ⟦para proteger ese punto y cercanos contra ataque de revoltosos que me dice marchan en esa⟧ dirección, {y} ⟦estando sobre la vía del⟧ ferrocarril ⟦le pueden ser útiles a usted en caso de verse comprometido en otro lugar⟧.

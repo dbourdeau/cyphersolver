@@ -9,8 +9,10 @@ The cipher is a single incomplete columnar transposition of Russian in Cyrillic 
 position of the wire). The first 12 columns have 22 letters and the other 14 have 21. The script
   1. checks the frozen files against frozen/SHA256SUMS (carriage returns removed before hashing);
   2. checks the transcription: 111 groups of five and a final group of three, 558 letters, the length the clear
-     "50558" before the signature gives; the edition copy is the working copy (first/working_copy.txt) with the six
-     cells of telegrams/6784/corrections.tsv changed, and collation.tsv lists every cell where the three copies differ;
+     "50558" before the signature gives; frozen/ciphertext_6784.txt is the working copy (first/working_copy.txt) with
+     the initial six cells of telegrams/6784/corrections.tsv changed, telegrams/6784/transcription.txt adds three more
+     scan-verified cells from corrections.tsv (9 total), and collation.tsv lists every cell where the three copies
+     differ;
   3. applies the key, compares telegrams/6784/decryption.txt and re-enciphers the decryption back to the wire;
   4. checks the reading cell by cell (words.tsv, reading_ru.md): every letter outside [ ] is the key output, every
      letter inside [ ] differs from it (the doubtful [?а] excepted), and the words cover the 558 cells exactly once;
@@ -41,7 +43,7 @@ MARKERS = ('х', 'тчк', 'зпт')
 
 DIVIDED = False
 POLYPHONY = {}
-SOURCES = {'key': 'frozen/key.json', 'transcription': 'frozen/ciphertext_6784.txt',
+SOURCES = {'key': 'frozen/key.json', 'transcription': 'telegrams/6784/transcription.txt',
            'reading': 'telegrams/6784/reading_ru.md'}
 LATIN = dict(zip(ALPHABET, ['a', 'b', 'w', 'g', 'd', 'e', 'qa', 'z', 'i', 'qi', 'k', 'l', 'm', 'n', 'o', 'p', 'r', 's',
                             't', 'u', 'f', 'h', 'c', 'qc', 'qs', 'qt', 'qb', 'qe', 'qr', 'qd', 'qu', 'qk']))
@@ -90,10 +92,16 @@ def lat(text):
     return ''.join(LATIN.get(c, c) for c in text.lower())
 
 
+def edition_groups():
+    page = read(DOC / 'transcription.txt')
+    lines = [l.split() for l in page.splitlines() if l.strip() and not l.startswith('#')]
+    return [x for l in lines if all(re.fullmatch(r'[а-я]{3,5}', x) for x in l) for x in l]
+
+
 # ---- adapter for docs/_replay.py ----
 def mechanical():
     k = key()
-    wire = ''.join(groups(FROZEN / 'ciphertext_6784.txt'))
+    wire = ''.join(edition_groups())
     plain = decrypt(wire, k['order'])
     ix = wire_index(len(plain), k['order'])
     return [('6784', [[(f'{ix[i] // 5 + 1}.{ix[i] % 5 + 1}', lat(c)) for i, c in enumerate(plain)]])]
@@ -115,21 +123,25 @@ def check_hashes():
 
 
 def check_transcription(k):
-    g = groups(FROZEN / 'ciphertext_6784.txt')
-    assert len(g) == 112 and all(len(x) == 5 for x in g[:-1]) and len(g[-1]) == 3, 'group shape'
-    wire = ''.join(g)
-    assert len(wire) == k['length'] == 558 and set(wire) <= set(ALPHABET)
+    fg = groups(FROZEN / 'ciphertext_6784.txt')
+    assert len(fg) == 112 and all(len(x) == 5 for x in fg[:-1]) and len(fg[-1]) == 3, 'frozen group shape'
+    frozen_wire = ''.join(fg)
+    assert len(frozen_wire) == k['length'] == 558 and set(frozen_wire) <= set(ALPHABET)
     page = read(DOC / 'transcription.txt')
     assert '50558' in page and 'Перекопъ одинъ ноль пять восемь' in page
-    lines = [l.split() for l in page.splitlines() if l.strip() and not l.startswith('#')]
-    assert [x for l in lines if all(re.fullmatch(r'[а-я]{3,5}', x) for x in l) for x in l] == g, 'transcription.txt groups'
+    g = edition_groups()
+    assert len(g) == 112 and all(len(x) == 5 for x in g[:-1]) and len(g[-1]) == 3, 'edition group shape'
+    wire = ''.join(g)
+    assert len(wire) == k['length'] == 558 and set(wire) <= set(ALPHABET)
     working = ''.join(groups(DOC / 'first' / 'working_copy.txt'))
     fixed = list(working)
     rows = list(csv.DictReader(open(DOC / 'corrections.tsv', encoding='utf-8'), delimiter='\t'))
-    for r in rows:
+    for i, r in enumerate(rows):
         j = (int(r['group']) - 1) * 5 + int(r['cell']) - 1
         assert fixed[j] == r['working_copy'], r
         fixed[j] = r['edition']
+        if i == 5:
+            assert ''.join(fixed) == frozen_wire, 'frozen = working copy + first 6 corrections'
     assert ''.join(fixed) == wire, 'edition = working copy + corrections'
     first = ''.join(groups(DOC / 'first' / 'catalogue_copy.txt'))
     assert len(first) == 558

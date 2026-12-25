@@ -1,6 +1,6 @@
 # arb_dev.py key p1files p2files out : arbitrage DEV par le sens (couverture lexicale), diff par diff ; trace dans out.log
 import sys,re,difflib,gzip,json
-D='/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/matignon-1584-f151/'
+D='$WORK/matignon-1584-f151/'
 lex=json.load(gzip.open(D+'daniel_tools/lang/lexicons/fr.json.gz'))
 W={w for w,c in lex.items() if (len(w)>=3 and (c if isinstance(c,(int,float)) else 1)>=20) or w in ('a','y','de','le','la','il','en','et','ne','se','ce','qu','du','au','si','on','sa','son','les','des','ses','que','qui','luy','roy')}
 key={}
