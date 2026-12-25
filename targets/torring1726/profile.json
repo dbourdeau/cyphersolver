@@ -7,7 +7,7 @@
    "id": "wien156-glossed",
    "read": "not applicable",
    "shelfmark": "BayHStA, Gesandtschaft Wien 156, images 025 right, 073, 151 left, 253 right",
-   "date": "before 26 Feb 1726; 5 Mar, 9 Jul and 26 Dec 1726",
+   "date": "4 Jan, 5 Mar, 9 Jul and 26 Dec 1726",
    "year": 1726,
    "country": "Bavaria",
    "route": "Count Törring, Munich -> Franz Hannibal von Mörmann, Vienna",
@@ -39,9 +39,44 @@
    }
   },
   {
+   "id": "wien156-2000px",
+   "read": "not applicable",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 156, images 008 right, 009 left, 026, 027 left, 043, 049, 072, 079, 085, 091, 097, 109, 127, 139, 150, 157, 187, 223",
+   "date": "18 Dec 1725 to 22 Oct 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Count Törring, Munich -> Franz Hannibal von Mörmann, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Syllables and words written above the numbers at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2195,
+    "distinct": 202,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien156-2000px.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places-2.tsv."
+   }
+  },
+  {
    "id": "wien156-unglossed",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 156, images 007 right, 199 right, 151 left (last lines)",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 156, images 007 right, 008 left, 085 right, 097 left, 109 left, 151 left, 199 right (parts)",
    "date": "about 1725-1726; 9 Jul 1726",
    "year": 1726,
    "country": "Bavaria",
@@ -59,8 +94,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 18,
-    "distinct": 16,
+    "tokens": 35,
+    "distinct": 28,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/wien156-unglossed.txt"
@@ -68,8 +103,8 @@
    "transcription": {
     "by": "llm from images",
     "source": "BayHStA image; not in this repository",
-    "image_quality": "poor",
-    "notes": "Three blind Claude copies at 900 pixels (007, 199); image 151 at 2000 pixels."
+    "image_quality": "good",
+    "notes": "Two blind Claude copies at 2000 pixels; three earlier copies at 900 pixels kept for 007 and 199."
    }
   }
  ],
@@ -84,7 +119,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 144,
+  "distinct_symbols": 209,
   "diacritics": {
    "used": false
   },
@@ -93,13 +128,13 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 344,
+   "entries": 362,
    "kinds": [
     "syllables",
     "common words",
     "names"
    ],
-   "unread_groups": 2
+   "unread_groups": 1
   },
   "nulls": {
    "present": "unknown"
@@ -107,12 +142,12 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "sibling_key": "moermann1725b (used)",
-  "notes": "entries counts key.tsv: 335 numbers of moermann1725b and 9 new. A lying knot in the numbers is an 8. distinct_symbols counts the glossed pages. 1030 was assigned to Saint-Saphorin by the letter on image 025."
+  "notes": "entries counts key.tsv: 335 numbers of moermann1725b and 27 new. A lying knot in the numbers is an 8. distinct_symbols counts the glossed pages. 1030 was assigned to Saint-Saphorin by the letter on image 025."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Words written above the numbers on the letters themselves; none on the three short passages.",
+   "where": "Words written above the numbers on the letters themselves; none on 30 cipher words.",
    "found": "before attempt",
    "used": true
   },
@@ -126,13 +161,15 @@
   "tools": [
    "verification/tools/lire156.py",
    "verification/tools/mesurer156c.py",
-   "verification/tools/batir.py"
+   "verification/tools/batir.py",
+   "verification/tools/mesurer_maj2.py",
+   "verification/tools/batir2.py"
   ],
   "models": [
    "claude-opus-5-6",
    "claude-sonnet"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-25",
   "last_date": "2026-12-25"
  },
@@ -174,12 +211,38 @@
   },
   {
    "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Twenty-four more images at 2000 pixels, two blind copies: 2221 numbers agree of 2229 and 2230, 2124 glosses the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Published key, without grades C and D, on nine page sides never copied before: 957 of 970 (0.986), best of 200 shuffled keys 0.042.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "The 25 values new, confirmed or changed in the first version, on places that did not serve to fix them: 54 of 57 (0.947), best of 200 shuffled keys 0.350; 20 places required.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
    "kind": "reading",
    "technique": [
     "key matching",
     "contextual inference"
    ],
-   "what": "Three passages without decipherment: 16 cipher words, 12 sure, 2 probable, 2 open.",
+   "what": "Passages without decipherment, at 2000 pixels: 30 cipher words, 27 sure, 2 probable, 1 open.",
    "result": "partial"
   },
   {
@@ -191,12 +254,12 @@
  ],
  "outcome": {
   "class": "already solved",
-  "notes": "The letters were deciphered at the time between the lines. The class refers to them. Three short passages without decipherment are read in part with the key.",
+  "notes": "The letters were deciphered at the time between the lines. The class refers to them. The passages without decipherment are read with the key, one number left open.",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "335 of 344 values from moermann1725b; 9 new and 14 confirmed from words written above the numbers.",
+  "method_basis": "335 of 362 values from moermann1725b; 26 new and 19 confirmed from words written above the numbers, 1 new from the context.",
   "first_break": false,
-  "key_evidence": "The frozen key agrees with 575 of 598 and 726 of 765 glosses (best shuffled keys 0.071 and 0.066). The 9 new values rest on their glosses alone: the test planned for them had 4 places and is not conclusive.",
+  "key_evidence": "The frozen key agrees with 575 of 598, 726 of 765 and 957 of 970 glosses (best shuffled keys 0.071, 0.066, 0.042). The values of the first version hold on 54 of 57 places kept out (0.350). The 18 values of the second pass rest on their glosses alone.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -222,18 +285,13 @@
   ],
   "gaps": [
    {
-    "item": "images between those used, and the reduced ones at full size",
+    "item": "images between those used",
     "blocker": "workable",
-    "detail": "43 images at hand, one in six, four of them at 2000 pixels"
+    "detail": "24 images of this version and 4 of the first are at 2000 pixels"
    },
    {
-    "item": "460 or 480, 780 or 788",
+    "item": "788; 857; the split of 1012 and 883",
     "blocker": "open-codes"
-   },
-   {
-    "item": "numbers for V. E., Theodor and Duc",
-    "blocker": "illegible",
-    "detail": "glossed on images 049, 079, 187, 109, seen at 900 pixels"
    },
    {
     "item": "DECODE, Cryptiana, printed works",
@@ -254,8 +312,20 @@
     "summary": "The number 1030 given to Saint-Saphorin; France, England and Spain in March 1726; the Elector will not have Bavaria depend on the court of Vienna; Richelieu's talk with Plettenberg."
    },
    {
+    "doc": "wien156-2000px",
+    "label": "The other glossed pages of 18 images, December 1725 to October 1726",
+    "transcription": "transcription/wien156-2000px.txt",
+    "decryption": "decryption/wien156-2000px.txt",
+    "language": "fr",
+    "state": "read",
+    "reading": "reading/wien156-2000px.md",
+    "translation": "reading/wien156-2000px_en.md",
+    "note": "The words written above the numbers at the time, joined into sentences; not a reading of this project.",
+    "summary": "Saint-Saphorin's proposals to Bavaria kept from Unertl; the ceremonial of Count Sinzendorff's embassy to Munich; Starhemberg on the Lorraine marriage; Augsburg and Eichstätt for Duke Theodor; the King of Prussia's meeting."
+   },
+   {
     "doc": "wien156-unglossed",
-    "label": "Three short passages without decipherment, images 007, 199 and 151",
+    "label": "Passages without decipherment, images 007-008, 085, 097, 109, 151 and 199",
     "transcription": "transcription/wien156-unglossed.txt",
     "decryption": "decryption/wien156-unglossed.txt",
     "language": "fr",
@@ -263,11 +333,11 @@
     "reading": "reading/wien156-unglossed.md",
     "translation": "reading/wien156-unglossed_en.md",
     "cipher_markup": "**",
-    "cipher_words": 16,
-    "holes": 4,
-    "read_share": 0.75,
-    "note": "Probable and open words count as holes. The figures on 007 and 199 were read at 900 pixels. reading_review is left to the reviewer.",
-    "summary": "The Emperor and Sinzendorff would have had more regard; the Electoral Prince behaves wisely in France; Saint-Saphorin blamed; the Elector and the new lady of the court."
+    "cipher_words": 30,
+    "holes": 3,
+    "read_share": 0.9,
+    "note": "Probable and open words count as holes. Figures read at 2000 pixels. reading_review is left to the reviewer.",
+    "summary": "Eugene on the Elector's finances; more regard for Bavaria; the Electoral Prince wise in France, Countess Badiani not convinced; Saint-Saphorin blamed; the Elector and the new lady of the court."
    }
   ],
   "key_file": "key.tsv"
