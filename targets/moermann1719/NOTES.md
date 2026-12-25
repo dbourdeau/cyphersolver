@@ -1,0 +1,59 @@
+# Vienna, 1719-1720 (BayHStA, Gesandtschaft Wien 136): two short cipher passages read with the key of `moermann1725`
+
+Status: **read in part**, and very short: 32 cipher numbers on three images, 16 of them with the words written above at the time. The frozen key of `moermann1725` fits. It gives "{England} and Hanover" in a draft of November 1719 and "the offered alliance" in a draft of June 1720. The second was **already known in clear** from the rescript it answers.
+
+Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `moermann1725` (PR #3965), and through it on `moermann1720b` (PR #3960) and `mirandola1723` (PR #3366). `moermann1720` (PR #3790) holds the neighbouring volume, Wien 137.
+
+## Document
+
+Bayerisches Hauptstaatsarchiv (BayHStA), München, Gesandtschaft Wien 136.
+
+| Image | Date | What | Cipher numbers | State |
+|---|---|---|---|---|
+| 010 | 14 November 1719 | end of a draft of the Bavarian envoy Mörmann | 5 | read in part; no clear text seen |
+| 028 | 12 June 1720 | rescript of the Elector Max Emanuel, words above the numbers | 16 | already known in clear |
+| 030 | 19 June 1720 | draft answering that rescript | 11 | same words as the rescript, so already known in clear |
+
+Only these three images were fetched. Whether a clear text of the draft of November 1719 exists elsewhere in the volume was not checked.
+
+## What it says
+
+- **14 November 1719.** A Mecklenburg envoy suggests that the Catholics act over Bremen and Verden as the Protestants do over a new arch-office. Mörmann supposes that the Elector will be cautious "because it concerns {England} and Hanover", and answers in general terms.
+- **June 1720.** After the Bishop of Münster's journey to Cassel, the envoys are to keep "the offered alliance in secret" and report only if something comes up; the Elector "would not enter into" it. They answer that nothing more has been said to them.
+
+## Test
+
+The protocol, the frozen key and the programs were hashed before the images were fetched (`verification/GEL-0.txt`), the copies before any program read them (`GEL-1.txt`). Local hashes, no outside time stamp.
+
+| | Result | Best of the controls | Required |
+|---|---|---|---|
+| Score of the values without grade D, 26 pairs of neighbours, the three images together | **-2.242** | -2.776 (200 shuffled keys); -2.902 (200, equal length); -2.521 (5,000) | above every one of the 200, 20 pairs |
+| The same values against the words above the numbers, image 028 | **12 of 15** | 2 (200) | no bar set |
+
+**This is a weak test.** 26 pairs are few, half of them stand in the rescript, and image 030 repeats one phrase of it almost number for number. The draft of 1719 alone has 3 pairs and proves nothing by itself; it rests on the same code being in use in the volumes before and after.
+
+The three misses are faint words: 137 and 51, where the copyists disagree and the key gives *ein-ge-he-n*, and 161, written *la* above where the word needs *li* (*al-li-an-z*).
+
+## Key (`key.tsv`)
+
+302 numbers: the 300 of `moermann1725` and two new ones.
+
+- 576 *geheim*, written above the number (image 028).
+- 523 *Engelland*, from the context (grade D). `moermann1720` and `moermann1723` had reached the same sense on other drafts.
+
+## Readings
+
+Six cipher words: 4 sure, 1 probable (*Engelland*), 1 corrected (*al[li]anz*); share sure 0.666.
+
+## Prior work
+
+- In this repository: the targets named above, and the pull requests #3366, #3779, #3790, #3960, #3965. Nothing on Wien 136 was found in the files, pull requests or issues.
+- Web: only the searches made for the neighbouring volumes of 1725; they gave archive finding aids.
+- **Not consulted:** DECODE, Cryptiana, printed works.
+
+## Transcription doubts
+
+- 030, line 14: the scribe wrote 261 (*an*) where the rescript has 161 (*li*). The first figure is a clear 2; kept as written, *[li]* supplied.
+- 030, lines 13-14: two cancelled numbers, one read 131, one not read.
+- 28, line 18: the words above 137 and 51 are pale.
+- Clear words not settled: 010 right, line 3; the signature of image 028. All settled places are in `verification/settled-places.tsv`; the key was known then.
