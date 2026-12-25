@@ -1,0 +1,270 @@
+{
+ "schema_version": 1,
+ "target": "eck1532aug",
+ "title": "Leonhard von Eck, chancellor of Bavaria, to Landgrave Philipp of Hesse, 26 August and 8 September 1532 (HStAM 3 Nr. 1450, f. 113 and f. 123): Eck's third key, recovered from a two-word gloss and matched to the key sheet in Nr. 1452 - the Swabian League, Duke Christoph's printed writings, envoys from Constantinople and England",
+ "documents": [
+  {
+   "id": "hstam-3-1450-f113-1532-08-26",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 Nr. 1450, f. 113r-113v (images 0120 right, 0121 left)",
+   "date": "26 August 1532",
+   "year": 1532,
+   "country": "Germany",
+   "route": "Leonhard von Eck, chancellor of the dukes of Bavaria -> Landgrave Philipp of Hesse",
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Two words glossed above the first line of f. 113r ('welher gestalt'); no clear copy.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 971,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ciphertext_f113.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digitalisate-he.arcinsys.de/hstam/3/1450/ (images 0120, 0121, 0129; key sheet HStAM 3 Nr. 1452 images 0055-0056); linked, not reproduced",
+    "image_quality": "good",
+    "notes": "One transcription by shape, plaintext-guided (the hessen lane's reading open beside it); no blind second transcription, no person check. Counts measured on the sign-only file (word division and clear words dropped)."
+   },
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   }
+  },
+  {
+   "id": "hstam-3-1450-f123-1532-09-08",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 Nr. 1450, f. 123r (image 0129 right)",
+   "date": "8 September 1532",
+   "year": 1532,
+   "country": "Germany",
+   "route": "Leonhard von Eck, chancellor of the dukes of Bavaria -> Landgrave Philipp of Hesse",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None: no gloss, no clear copy in the volume.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 634,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ciphertext_f123.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digitalisate-he.arcinsys.de/hstam/3/1450/ (images 0120, 0121, 0129; key sheet HStAM 3 Nr. 1452 images 0055-0056); linked, not reproduced",
+    "image_quality": "good",
+    "notes": "One transcription by shape, plaintext-guided (the hessen lane's reading open beside it); no blind second transcription, no person check. Counts measured on the sign-only file (word division and clear words dropped)."
+   },
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution of invented signs and numerals with word division, double-letter signs, six word signs, persons and nulls; Early New High German; key sheet in HStAM 3 Nr. 1452, images 55-56.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 69,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "after reading",
+   "used": true,
+   "where": "The archive's key sheet (HStAM 3 Nr. 1452, images 55-56), found by the hessen lane after it had recovered the values from the gloss and the ciphertext. No contemporary decipherment of these letters and no modern reading (NOTES.md, Prior art)."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "key from archive"
+  ],
+  "attack": "known plaintext",
+  "human_role": "none: no person checked the signs or the reading.",
+  "tools": [
+   "Python (replay.py, docs/_replay.py, docs/_validate.py)"
+  ],
+  "models": [
+   "Anthropic Claude (hessen lane of the 24 Dec 2026 hunt: location, key recovery, sheet match)",
+   "Anthropic Claude Opus 5.5 (transcription, key table, reading, translation, this folder)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "The hessen lane located the cipher letters of 26 Aug and 8 Sept 1532 in HStAM 3 Nr. 1450 on Arcinsys and saw they use neither the 11 Feb 1532 sheet nor the March 1532 key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "The lane took the two words glossed above f. 113r L01 ('welher gestalt') as known plaintext and extended the values from the ciphertext to a full reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The lane found the key sheet filed under 2 July 1533 in HStAM 3 Nr. 1452 (images 55-56) and checked its values against the sheet sign for sign.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Wille 1882 (full OCR), Küch / Arcinsys calendar, DECODE, Tomokiyo searched: no printed reading. RTA JR 10 not online, not checked.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "This folder transcribed the sheet (key.tsv, 82 entries) and both letters sign by sign from enlarged crops (f. 123r rotated 2.4 degrees), plaintext-guided; 1,605 signs, 384 cipher words; two signs not on the sheet valued from context (Wirtenberg, E.f.g.), 15 signs left unread (UNR1-UNR15).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Key output divided as in the cipher, read and translated; docs/_replay.py: 400 counted words, 385 as the key gives them, 12 marked, 3 unread, every difference marked. Strict word count: 363 of 384 words (94.5%).",
+   "result": "partial"
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1588 tokens, 69 types, de-1500s order 4: reading -2.185 per letter; random keys -5.105 (z 9.8); key annealed onto shuffled ciphertext best -3.237 (mean -3.285, z 21.4); annealer on the real text -2.283. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {
+  "validation": {"date": "2026-12-24", "model": "de-1500s", "file": "validation.tsv", "tokens": 1588, "types": 69, "tokens_per_type": 23.01, "score": -2.185, "nulls": {"random keys": {"n": 200, "mean": -5.105, "sd": 0.297, "max": -4.365, "z": 9.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.285, "sd": 0.051, "max": -3.237, "z": 21.4, "p": 0.1429}}, "power": -2.283, "verdict": "pass", "notes": "claimed per-occurrence score -2.185; polyphony 0.0; 17 unread tokens left out; annealer on the real text from random keys reached -2.283"},
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The values were recovered from two words glossed above the first line of f. 113r and the ciphertext before the key sheet was found; the sheet in Nr. 1452 then confirmed them sign for sign.",
+  "key_evidence": "The archive's key sheet in HStAM 3 Nr. 1452, images 55-56 (two copies), agrees with every letter value used; the reading of both letters forms German sentences on the sheet's values.",
+  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.945,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md against transcription.txt, holes by words: 384 cipher words, 21 with a marked letter, an unread mark or an unread sign (docs/_replay.py: 400 counted, 385 exact).",
+  "codes_open": {
+   "open": 0,
+   "total": 12,
+   "tokens_open": 0
+  },
+  "gaps": [
+   {
+    "item": "f113r.L04, L13, L16: three unread words",
+    "blocker": "workable",
+    "detail": "blind second transcription or a person check."
+   },
+   {
+    "item": "f113r.L01, L03, L09: four words with a supplied letter at a sign not on the sheet; f113r.L05 e[c]kung with no c sign",
+    "blocker": "workable",
+    "detail": "compare the 1533 letters in this key (Nr. 1452 f. 95, f. 101)."
+   },
+   {
+    "item": "f113v.L01, L02, L03, L05: four line ends in the gutter",
+    "blocker": "needs-physical-access",
+    "detail": "the letters are in the binding."
+   },
+   {
+    "item": "f113v.M03, B06, B07: three cipher words in the clear blocks",
+    "blocker": "workable",
+    "detail": "a reading of the surrounding clear text."
+   },
+   {
+    "item": "f113v middle block: clear text not transcribed",
+    "blocker": "workable",
+    "detail": "only the code signs are given."
+   },
+   {
+    "item": "f123r: six single signs UNR10-UNR15",
+    "blocker": "workable",
+    "detail": "match against the sheet's null row."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "hstam-3-1450-f113-1532-08-26",
+    "label": "26 August 1532, f. 113r-113v",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.934,
+    "cipher_words": 229,
+    "holes": 15,
+    "summary": "Eck reports that the extension of the Swabian League was averted through his son, asks Philipp to have Duke Christoph of Württemberg's writings printed for the Frankfurt fair, says the Württemberg party stands well, and asks that Denmark, Saxony, Brunswick, Lüneburg and Mecklenburg send envoys to the diet; f. 113v reports a Bavarian servant back from Constantinople with Gritti's assurance about the king of Hungary.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (this folder, AI); not a person",
+     "date": "2026-12-24",
+     "note": "The key output builds German sentences across both pages and is translated; 15 holes of 229 words, mostly single letters at signs not on the sheet or in the gutter. The f. 113v clear blocks were not transcribed."
+    }
+   },
+   {
+    "doc": "hstam-3-1450-f123-1532-09-08",
+    "label": "8 September 1532, f. 123r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.961,
+    "cipher_words": 155,
+    "holes": 6,
+    "summary": "An English envoy has come to Bavaria to stay as resident and asks Bavaria to send one to England; Bavaria wants Philipp's advice. Eck sends two draft letters for Duke Ulrich of Württemberg to the bishops of Bamberg and Eichstätt, Margrave Georg of Brandenburg and Salzburg.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (this folder, AI); not a person",
+     "date": "2026-12-24",
+     "note": "Coherent German throughout; 6 holes of 155 words, three of them single signs that are likely nulls."
+    }
+   }
+  ]
+ }
+}

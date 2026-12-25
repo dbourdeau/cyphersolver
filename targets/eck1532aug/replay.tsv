@@ -1,0 +1,22 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+f113r.L01	E4T1L1I1UNR1E3R1	etli{UNR1}er	etli[ch]er	marked
+f113r.L03	E4R1S2T2R1E1UNR2K1T1	erstre{UNR2}kt	erstre[c]kt	marked
+f113r.L04	P1U2N1D1S2T1UNR3	pundst{UNR3}	pundst #	unread
+f113r.L05	E3K1U2N1G1	ekung	e[c]kung	marked
+f113r.L09	H1E3R1UNR4Z2O1G1	her{UNR4}zog	her[c]zog	marked
+f113r.L09	S2CHR2I2UNR5T1E2N1	schri{UNR5}ten	schri[f]ten	marked
+f113r.L13	UNR6T1	{UNR6}t	#	unread
+f113r.L16	UNR7UNR7	{UNR7}{UNR7}	#	no-value
+f113v.L01	P2E3I2S2T1A4	peista	peista[nt]	marked
+f113v.L02	P1O1S2	pos	pos[t]	marked
+f113v.L03	H1E3	he	he[rzog]	marked
+f113v.L05	U4N2B1E4D2A4CH	unbedach	unbedach[t]	marked
+f113v.M03	UNR8	{UNR8}	#	no-value
+f113v.B07	UNR9W2UNR9R1E1R2U3N2G1	{UNR9}w{UNR9}rerung	#	unread
+f123r.L01	UNR10	{UNR10}		no-value
+f123r.L08	I1UNR11N1E3N2	i{UNR11}nen	i[n]nen	marked
+f123r.L12	B1E3D1E2N2K1E1UNR12	bedenke{UNR12}	bedenke[n],	marked
+f123r.L14	UNR13	{UNR13}		no-value
+f123r.L15	UNR14	{UNR14}		no-value
+f123r.L22	A1N2D2E2R2UNR15N2	ander{UNR15}n	ander[e]n	marked

@@ -897,6 +897,15 @@
    "note": "Drawn signs for letters with homophones, double letters, short words and names, and 14 nulls; images 0006 and 0008-0010 of the same file as the letter. The project table (targets/eck1532/key.tsv) has 85 entries, compared with the sheet independently by Brice Dudout (PR #2804)."
   },
   {
+   "id": "k-eck1532-1452",
+   "label": "Key sheet of Eck's third cipher with Philipp of Hesse, filed under 2 July 1533 (HStAM Best. 3 Nr. 1452)",
+   "kind": "archive key",
+   "by": "unknown clerk",
+   "year": 1532,
+   "note": "Headed 'das alte ...'; letters with two to four homophones, double letters, word signs for das, ich, hab, hat, ist, und, persons and a row of nulls; images 0055 and 0056 (two copies). Used for Eck's letters of 26 Aug and 8 Sept 1532 in Nr. 1450 and for his letters from June 1533 in Nr. 1452. targets/eck1532aug/key.tsv has 82 entries from the sheet.",
+   "image": {"src": "eck1532aug_key1452.jpg", "credit": "Hessisches Staatsarchiv Marburg, Best. 3 Nr. 1452, image 0056, via Arcinsys Hessen", "caption": "The top of the sheet, a to h", "page": "eck1532aug.html"}
+  },
+  {
    "id": "k-tomokiyo-delahaye1667",
    "label": "Tomokiyo's chart of the Colbert-De la Haye cipher, 1665-1667 (Cryptiana, louisxiv0)",
    "kind": "scholar's key",
@@ -10946,6 +10955,12 @@
    "note": "the sheet of 11 February 1532 applied to the letter of 8 December 1532 and confirmed by the clear copy of the time (ff. 142r-142v); 274 of 290 words exact"
   },
   {
+   "key": "k-eck1532-1452",
+   "target": "eck1532aug",
+   "how": "read unchanged",
+   "note": "values recovered from the gloss 'welher gestalt' and the ciphertext, then found on the sheet sign for sign; two signs (Wirtenberg, E.f.g.) not on the sheet, valued from context; 363 of 384 cipher words"
+  },
+  {
    "key": "k-tomokiyo-delahaye1667",
    "target": "delahaye1665",
    "how": "adapted",
@@ -20530,6 +20545,7 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {"key": "k-eck1532", "target": "eck1532aug", "note": "the sheet of 11 February 1532: different signs, does not fit the letters of 26 Aug and 8 Sept 1532"},
   {"key": "k-diaz1911", "target": "guerra1911", "note": "Not the units table that President Díaz used with the same general (“clave 1”)."},
   {"key": "k-canales1878", "target": "canales1879", "note": "Canales’s own key of 1878 does not fit the telegrams of 1879."},
   {"key": "k-ljs51-trees", "target": "arabe3048", "note": "The tree rule of LJS 51 applied to the 43 trees: no words."},
