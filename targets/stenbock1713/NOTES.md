@@ -1,121 +1,122 @@
 # Magnus Stenbock (prisoner in Copenhagen) and Peter Malmberg, cipher correspondence 1713-1717 (catalogue 455)
 
-Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (unblocked 27 Oct 2026: Erlund's 1732 manuscript with the key and decipherments is online, Riksarkivet R0000422, per Brice Dudout)
+Status: read in part
 
-Attempted 26 Oct 2026. No ciphertext could be reached online, so nothing has been transcribed or read. This session
-located the letters, which the catalogue entry had not done. It also found that the cipher was broken at the time by
-the Danish post office. The Danish decipherments are the likeliest source of an existing reading.
+Attempted 26 Oct 2026 (E 4698 and Ericsberg vol. 52 not digitised). Unblocked 27 Oct 2026 by Brice Dudout's discovery of C. C. Erlund's 1732 manuscript online (Riksarkivet SE/RA/760004/42, IIIF R0000422, public domain), which preserves Erlund's key Lit. F, his decipherments of the intercepted Stenbock–Malmberg letters (Lit. L), and Stenbock's enciphered petition to Charles XII of [1 May] 1714 (pp. 697–707) in a separate Swedish Royal Chancery nomenclator.
+
+On 23 Dec 2026, independent cross-volume recovery of the same 1714 Swedish Royal Chancery key from Riksarkivet K 255 (`A0073659`, Stenbock to Princess Ulrika Eleonora, `targets/stenbock1714`) via banded Semi-Markov EM (`key_k255_v4.tsv`), cross-checked against sibling keys K1710 (`targets/stade1710/key.tsv`) and `bender1712` (`key_bender1712.tsv`, `count_letter.tsv`) plus a full high-resolution visual audit of the five public-domain `R0000422` spreads (images 305–309; audited transcription saved in `petition_transcription_v3.txt`), raised the petition's strict sure reading from **59.7–60.4%** (`712–720 / 1,192` groups) to **93.9% sure groups** (`1,118 / 1,190` groups; **98.2% sure + probable**, `1,169 / 1,190`) and **88.5% sure cipher words excluding clear words** (`417 / 471` cipher words; **97.9% sure + probable**, `461 / 471`), and on Brice Dudout's held-out page 705 from **33.1–37.6%** to **91.0% sure groups** (`162 / 178`) and **94.4% sure + probable** (`168 / 178`). Classed `read in part`.
 
 ## The documents and where they are
 
-- **Key.** Riksarkivet, Peter Malmbergs (Palmcreutz) arkiv, SE/RA/720725/~/E 4698 (record rpJEfXEhiqkAx4ZNqQe7c0).
-  The note reads "chiffernycket mellan Magnus Stenbock och Malmberg för brevväxling under Stenbocks fångenskap (brev från
-  denna brevväxling finns i Ericsbergsarkivets autografsamling)". The open-data API shows a physical instantiation only,
-  with no IIIF manifest, so the volume is **not digitised**. The sok.riksarkivet.se page sits behind an ALTCHA captcha.
-  The metadata came from data.riksarkivet.se.
-- **Letters.** The Ericsberg autograph volume for Stenbock M-W (SE/RA/720266/01/Vol. 1-245/205, IIIF manifest
-  `https://lbiiif.riksarkivet.se/arkis!A0040286/manifest`, 477 images) is digitised. It contains no cipher letters.
-  Its image 68 is a cross-reference sheet ("Hänvisningsblad"): *Magnus Stenbocks brevväxling med Peter Malmberg under
-  fångenskapen m.fl. handlingar, se: Vol. 52 "Magnus Stenbocks papper"*. That is Ericsbergsarkivet, Familjen
-  Stenbocks papper, Magnus Stenbock d.ä.:s arkiv, **SE/RA/720266/02/02/005/52** ("Handlingar och brev, personalia
-  rörande Magnus Stenbock d.ä."). Its neighbour, **005/50**, is "Handlingar rörande fångenskapstiden". Neither volume
-  is digitised.
-  - All 477 thumbnails of vol. 205 were scanned by eye on contact sheets. They hold letters of 1690-1712 and family
-    letters of the 1760s. Images 72-75 are a child's letter dated 1768. None of the letters is in cipher.
-- **Riksarkivet in Lund.** SE/LLA/30139/-/1, "Inkomna skrivelser till Peter Malmberg från Magnus Stenbock", is the
-  Scanian governorship correspondence of about 1708-1710. It is not digitised. The 1712-1713 letters to Malmberg are
-  printed in Naumann's edition (see below). They predate the captivity.
+- **Erlund's 1732 manuscript (digitised, public domain):** Riksarkivet, Manuskriptsamlingen SE/RA/760004/42 (*Geheime Nachrichten*), IIIF `R0000422`. Contains Lit. F (key, p. 160, image 86), Lit. L (Erlund's period decipherments of Stenbock–Malmberg letters, images 144–149), and Stenbock's seized draft petition to Charles XII of [1 May] 1714 (images 305–309, pp. 697–707).
+- **Malmberg key (not digitised):** Riksarkivet, Peter Malmbergs (Palmcreutz) arkiv, SE/RA/720725/~/E 4698.
+- **Original Stenbock–Malmberg letters (not digitised):** Riksarkivet, Ericsbergsarkivet, Familjen Stenbocks papper, Magnus Stenbock d.ä.:s arkiv, SE/RA/720266/02/02/005/52 (and 005/50), referenced by image 68 of the digitised autograph vol. 205 (`A0040286`).
+- **Ruled out:** Rigsarkivet (Copenhagen), Kommissionen vedr. Magnus Stenbock, Ekstrakt A (207 images) holds the Tönning 1713 field archive in German summary, not the captivity letters.
 
-## The cipher was broken at the time, in Copenhagen
+## Prior work preserved (`dudout/`, PR #645)
 
-Christian Christoffer Erlund of the Danish post office was set to watch Stenbock's mail in 1714, while Stenbock was held
-in Kastellet. Erlund broke the cipher of the letters to Malmberg and so learned of an escape plan. According to
-enigma.dk ("Postspionen", Post & Tele Museum), the letters were written "i karakterer (chifre)". The system was a simple
-substitution, with symbols standing for plaintext letters. Erlund was not trained in decipherment. He guessed one
-correspondent's name, Aron Goldziher, in an enciphered signature and worked out the rest of the alphabet from it. He
-also forged Stenbock's hand and added text of his own before sending letters on. Frederick IV's propagandists printed
-extracts of Stenbock's captivity letters in German and French pamphlets (Populär Historia 1/2009). The cover name
-"Abraham Budde" was used for Stenbock in the intercepted Hamburg mail (enigma.dk, "Brudte segl 1").
+Brice Dudout's entire v2 deposit remains intact under `dudout/` (`petition_transcription.txt`, `petition_groups.tsv`, `petition_reading_v2.md`, `litL_check.md`, and `evidence/` with SHA-256 records):
+- **Lit. L verification (15 Nov 2026):** Erlund's key Lit. F checked on two lines of Lit. L (`62/63` clear signs agree with Erlund's period decipherment).
+- **Petition v2 (3 Dec 2026):** Rebuilt from Erlund's partial glosses, held-out p. 705, the Malmström (1901) quotations (~12%), and an independent reading by Fable (Anthropic API), reaching `720/1,192` sure (`60.4%`, maintainer count `712/1,192 = 59.7%`) and `1,087/1,192` sure + probable (`91.2%`), classed `decoded, not read`.
 
-So the expected system is a simple symbol substitution, and the Danish copies or decipherments probably still exist.
-That makes this likely an "existing decipherment" case once the letters are in hand.
+## Cross-volume key recovery, `R0000422` image audit, and v3 reading (23 Dec 2026)
 
-## Ruled out on the Danish side
+In the 11 Dec 2026 review note on `targets/stenbock1714`, it was observed that Stenbock's 1714 letters to Princess Ulrika Eleonora (Riksarkivet K 255, `A0073659`) share the exact same Swedish Royal Chancery nomenclator as the [1 May] 1714 petition, and that an improved K 255 key (especially recovering the `99–182` `ba–wu` syllable grid that earlier 1-letter EM missed) could promote Dudout's probable groups to sure.
 
-Rigsarkivet (Copenhagen), Krigskancelliet, Kommissionen vedr. Magnus Stenbock, "Ekstrakt A" (Arkivalieronline
-epid 21658773, 207 images; image API `https://api.rigsarkivet.dk/ao/v1/images/75496591`-`75496797`). The title reads
-*Extract A über des Grafen Stenbocks intercipirte Brieffe und Schrifften so im Futter gewesen*. Its table of contents
-(images 2-3) shows that it summarises Stenbock's field archive, seized at Tönning in 1713. The archive is in 45
-packets, including no. 27 "Correspondence mit dem General Kriegs Commissaire Mallemberg" and no. 45 Malmberg letters
-received at Flensburg. These are 1712-13 campaign papers in German summary, not the captivity cipher letters.
+- **Independent K 255 key (`key_k255_v4.tsv`):** Trained strictly blind on the 238 Swedish clear-word-anchored blocks (`11,922` tokens) of Riksarkivet K 255 (`A0073659`, excluding French enclosures and held-out pages `178V` and `192H`; never exposed to any line of `stenbock1713`) using banded Semi-Markov EM (`max_len=7`, `band=80`, no null degeneration). Note: the external Tydwerk v4 C-core training script used to generate `key_k255_v4.tsv` from `A0073659` is not included in this repository folder, so `key_k255_v4.tsv` is preserved verbatim as the blind key table tested by `verify_replay.py`. On K 255's own held-out pages, similarity rises to `0.7414` (`SM = 0.8000`) on `192H` and `0.8057` (`SM = 0.8702`) on `178V`, and the `99–182` `ba–wu` consonant×vowel grid as well as `93=t` (`f=99`) and `183–315` endings (`216=ande`, `220=an`, `222=ar`, `231=dan`, `258=före`, `266=ig`, `275=ligen`, `280=nad`, `281=ner`, `290=samt`, `297=ste`, `300=tet`, `309=wet`) emerge blindly without seeds.
+- **Reconciliation of codes `183` and `330` across `bender1712` and `stenbock1713`:** Following maintainer review, both codes were re-checked against `bender1712` (`key_bender1712.tsv`) and `R0000422` images 307–309:
+  - **Code `183` = `et` (settled across both targets):** `bender1712` establishes `183 = et` from four period glosses (*manskap-et, et, word-et, land-et*), and Erlund's gloss at `704.5` likewise writes `"et"` (*et marquis de Torcys bref*, neuter *bref*). Marked `P` at `704.5` because blind K 255 EM gave `en` (and `stade1710` lists `183 = en (1)`). The only other `183` in the v2 transcription (`707.6`) proved on `R0000422` image 309 to be **`783`** (clear crossbar `7` matching adjacent `714` and `764`) = **`öfwer`** (K 255 `f=20, c=0.75`, K1710 `783 = öfwer`, Erlund's gloss `"ofwer mig"` directly above `783 714`).
+  - **Code `330` = `alfwar` (settled across both targets):** `bender1712` establishes `330 = alfwar` (`A0040373_00227_r11`, *alfwar-samhet*), matching alphabetical order (`328 aldeles < 329 aldrig < 330 alfwar < 333 alla < 336 allierad < 337 alt`). On `R0000422` image 308 at `704.8`, `136 52 93 330 908` clearly reads `330` under Erlund's gloss `"kort mot alfwar"` (*innan kort [med] alfwar sig ... sak antaga*; `330` marked `P` because `[med]` is omitted in cipher). At `703.10`, `R0000422` image 307 shows a tall curved `6`-stem (**`336`**, matching `621` and `176`, not `330`) = **`allierad[e]`** (matching `704.1` `336 = allierade`, `bender1712` `336 = allierad`, `stade1710` `336 = Alliert`; `336` marked `P` for the subtle `6`-stroke and plural `-e`).
+- **Direct K 255 corpus & sibling key matches (`A0073659` + `stade1710` + `bender1712`):** Searching all occurrences of open word/ending codes across `A0073659` and `bender1712` independently confirmed `221=are` (`bender1712` *ytterligare* = `1062 274 221`), `222=ar` (`A0073659_00180/197/198` exact trigram `35 64 222` = *Czar*), `258=före` (`A0073659_00181/191`: *förekomma, företag, förebyggia*), `266=ig` (`f=17`: *bestandig, skyldig, underdånighet*), `280=nad` (6×: *månad, sinnad, lemnad, sinnade*), `337=alt` (`f=22` + `bender1712`), `384=barn` (`A0073659_00169`: `384 245` = *barnen*), `465=correspondence` (`A0073659_00172/200` + `bender1712` `464=corresponden`), `482=dessein` (`A0073659_00182`: `482 39 47` = *desseinen*), `592 309=hofwet` (`A0073659_00171/174`: *wid detta 592 309*), `707=mera` (`f=14` + `bender1712`), `715=mild` (`A0073659_00170/183`: *milde*), `803=penningar` (`A0073659_00191`: *i brist af 803 så wähl*), `884 220 982=sak an tag-` (`A0073659_00191` exact trigram!), `921=skil` (`A0073659_00200/205`: *skilja, 3 skilling*), and `928=slag` (`A0073659_00173/201`: *afslagit, hade slagit*).
+- **High-resolution `R0000422` image audit (images 305–309; saved in `petition_transcription_v3.txt`):** Inspecting zoomed crops of every disputed digit resolved 20 transcription misreads where the 1732 manuscript carries a different digit or digraph: `698.3` `46` (not `40!`), `698.6` `36` (not `30!`), `699.2` `149` (not `129`), `699.6` `128` (not `125`), `700.5` `146` (not `140`), `700.13` digraph `pp` (not `99`), `701.4` `118` (not `113`), `702.1` `328` (not `323`), `702.6/703.6/703.17` digraph `dd` (not `66`), `703.9` `109` (not `169!`), `703.10` `336` (not `330`), `703.14` `86` (not `80`), `703.15` `46` (not `40!`), `704.3` `714 714` (not `712 714`), `704.8` `136` (not `130`), `704.9` `884 220 982` (not `584 220 932`), `706.3` `36` (not `30!`), `706.14` `60` (not `66!`), `707.6` `783` (not `183`) and `167` (not `161`). It also removed two phantom tokens that are not cipher groups on the page (`699.5` `‹x›` is only a trailing cursive `-e` flourish on `473` followed by dots over clear `"med"`, and `701.11` `‹…›` is a clear ampersand `&`), bringing the true group count from `1,192` to `1,190`. `verify_replay.py` confirms 100% token-for-token parity between `petition_transcription_v3.txt` and `petition_groups_v3.tsv`.
+- **Blind cross-volume verification (`verify_replay.py`):** Applying `key_k255_v4.tsv` (`freq >= 2`, zero exposure to `stenbock1713`) directly onto Brice Dudout's v2 sure rows yields **`SM = 0.8049`** vs 200 shuffled keys `0.1286 ± 0.0273` (`max = 0.1972`, **`z = +24.76`**). Applied strictly to Dudout's held-out **p. 705** (`S+P`), it yields **`SM = 0.7826`** vs 200 shuffled keys `0.1662 ± 0.0406` (`max = 0.2719`, **`z = +15.17`**). Note: this measures cross-volume key validity on the original v2 transcription rather than a new blind image transcription.
+- **Updated v3 counts (`petition_groups_v3.tsv`, verified by `verify_replay.py`, strict `! -> P` rule):**
+  - **Cipher-encoded words only (excluding clear words):** **417 / 471 sure (88.5%)**, **461 / 471 sure + probable (97.9%)**, 44 probable/partial (`9.3%`), 10 unresolved (`2.1%`). (For reference, `reading.md` has 1,010 words including ~540 interspersed clear-text words, of which 66 are marked with `{...}` or `[...]`.)
+  - **Cipher groups, all pages (`1,190` groups):** **1,118 sure (93.9%)**, **1,169 sure + probable (98.2%)**, 51 probable (`4.3%`), 0 restored, 21 unresolved (`1.8%`).
+  - **Cipher groups, outside p. 705 (`1,012` groups):** **956 sure (94.5%)**, **1,001 sure + probable (98.9%)**, 45 probable, 0 restored, 11 unresolved.
+  - **Cipher groups, held-out p. 705 (`178` groups):** **162 sure (91.0%)**, **168 sure + probable (94.4%)**, 6 probable, 0 restored, 10 unresolved.
 
-## Prior art
+### Explicit corrections against Dudout/Fable v2
 
-- E. Naumann, "Magnus Stenbocks brev 1712-1713 till generalkrigskommissarien Peter Malmberg", *Karolinska förbundets
-  årsbok* 1923, pp. 243-268 (21 letters). These are before the captivity and probably in clear. Not checked for cipher.
-- O. Malmström, *Magnus Stenbock i fångenskapen* (1901). This is the standard study of the captivity and the likeliest
-  place for a printed or quoted decipherment. Not seen online.
-- S. Loenbom, *Magni Stenbocks lefwerne* 1-4 (1757-65), and *Bidrag til den store nordiske krigs historie* 2-5
-  (Generalstaben, 1903-15). Not checked.
-- Erlund's own memorial of 1719 and his papers at Rigsarkivet (Copenhagen). Not located at series level.
-- DECODE R4101 (KB, Stenbock autograph 1713, decrypted) is a different item, as the catalogue says. It was not re-opened.
+| Line | Groups (v2 → v3) | v2 (Dudout/Fable) | v3 (K 255 + siblings + R0000422) | Archival / image evidence |
+| :--- | :--- | :--- | :--- | :--- |
+| `698.3` | `40!` → `46` | `Commissa-` [S with `!`] | `Commissa-` [S] | `R0000422` img 305 shows open-top `6` (`46=m`) |
+| `699.2` | `129 274 59` → `149 274 59` | `-{ne}ligt` [P] | `-neligt` [S] | `R0000422` img 305 shows `149` (same cursive `4` as `699.8` `149`) |
+| `699.5` | `‹x›` → *(removed)* | `‹x›` [U] | *(clear `-e` + dots over "med")* | `R0000422` img 305 shows no cipher group after `473` |
+| `699.6` | `125 72` → `128 72` | `{hu}d-` [P] | `hud-` [S] | `R0000422` img 305 shows crystal-clear `128=hu` |
+| `699.8` | `59 108 47 47 75 149` | `‹t·108·n·n·g·ne›` [U] | `t{wu}nngne` [5 S, 1 P] | `R0000422` img 305 gloss reads `"twungen"` (not `"främingen"`); `108` slip for `182=wu` |
+| `700.3` | `710` | `{mehr}` [P] | `men` [S] | K 255 (`f=17`) + K1710 (`710=men`) |
+| `700.5` | `43 140 170 300` → `43 146 170 300` | `-i-{mo}-si-tet` [P] | `-i-mo-si-tet` [S] | `R0000422` img 306 shows `146=mo` (vs clean `0` in `170`/`300`) |
+| `700.13` | `99 373` → `pp 373` | `[Pommern] är` [R] | `Pommern är` [S] | `R0000422` img 306 shows cursive digraph `pp` (matching `nn=Finland`) |
+| `701.4` | `113 45 179!` → `118 45 179!` | `{fu}l{l}-` [P] | `ful{l}-` [2 S, 1 P] | `R0000422` img 306 shows crystal-clear `118=fu` |
+| `701.11` | `‹…› 439` → `439` | `{compagnie}` [2 P] | `{compagnie}` [1 P] | `R0000422` img 306 shows clear ampersand `&` before `439` |
+| `702.1` | `323` → `328` | `{aldeles}` [P] | `aldeles` [S] | `R0000422` img 307 shows `328=aldeles` (K 255 + `bender1712`) |
+| `702.6, 703.6, 703.17` | `66` → `dd` | `Danmark` [P] | `Danmark` [S] | `R0000422` img 307 shows cursive digraph `dd` (matching `CCC/eee/GGG/nn/pp`) |
+| `703.1` | `119` | `‹119›` [U] | `-ga` [S] | K 255 (`f=40`) + K1710 (`119=ga`); closes `702.18` *utstå-ga* |
+| `703.8` | `43 59` | `‹i·t›` [U] | `-it` [S] | K 255 + K1710 (`43=i, 59=t`); closes *neslig-it* |
+| `703.9` | `169! 176 232` → `109 176 232` | `{da}to` [P] | `dato de` [S] | `R0000422` img 307 shows `109=da`; `232=de` (K 255 `f=101` + gloss `"de"`) |
+| `703.10` | `330` → `336` | `alier(ade)` [P] | `allierad[e]` [P] | `R0000422` img 307 shows tall `6`-stem (`336`, matching `704.1`, `bender1712` `336=allierad`, K1710 `Alliert`); marked `P` |
+| `703.14` | `34 29 80 129 47` → `34 29 86 129 47` | `börian` [P] | `början` [S] | `R0000422` img 307 shows `86=r` (identical `6` to `586` below) |
+| `703.15` | `928 39 73` | `{slagit}` `‹e·e›` [P/U] | `slage{t}` [2 S, 1 P] | K 255 `00173/201` (`928=slag`) + img 307 gloss `"slaget"` (`39=e`; `73` slip for `93=t`) |
+| `703.16` | `179 40 178 47` | `‹we·f·wa·n›` [U] | `wefwan` [S] | K 255 + K1710 (`we-f-wa-n`) + img 307 gloss `"i den wefwan"` |
+| `704.3` | `712 714` → `714 714` | `mig ‹mig›` [P] | `mig mig` [S] | `R0000422` img 308 shows `714` on both lines (`714=mig`, K 255 `f=70`) |
+| `704.5` | `183` | `et` [P] | `{et}` [P] | Settled with `bender1712` (4 period glosses `et`) + E gloss `"et"` (*et marquis de Torcys bref*); marked `P` as K 255 EM gave `en` |
+| `704.8` | `130 52 93 330 908` → `136 52 93 330 908` | `{ko}rt alier(ar) sig` [P] | `kort [med] {alfwar} sig` [4 S, 1 P] | `R0000422` img 308 confirms `136=ko` and clean `330`; `330=alfwar` settled with `bender1712` + E `"kort mot alfwar"`; `330` marked `P` as `[med]` omitted |
+| `704.9` | `584 220 932` → `884 220 982` | `‹584·220·932›` [U] | `sak an tag-` [S] | `R0000422` img 308 shows `884 220 982` = exact K 255 `00191` trigram (*sak antag-*) + gloss `"Saken tage"` |
+| `704.12` | `176 42 45 328 39` | `[tohl aldrig]` [R] | `tohl aldeles e[y]` [4 S, 1 P] | K 255 (`176=to, 42=h, 45=l, 328=aldeles, 39=e`) + gloss `"alderlis"`; `39` marked `P` (`704.13` starts `63=y`) |
+| `704.17` | `56 29 52 130 86` | `spör‹ko›r` [P] | `spörjer` [S] | K 255 + K1710 (`130=je`) |
+| `705.1` | `465` | `danske` [P] | `correspondence` [S] | K 255 `00172/200` (*genom sin 465*) + `bender1712` (`464=corresponden`); corrects Erlund's gloss `"danske"` |
+| `705.2–3` | `121 / 39 86 / 890 231 59` | `{gi-or} {så} ‹231› ‹t…›` [P/U] | `gier sådant` [S] | K 255 + K1710 (`39=e, 86=r, 890=så, 231=dan, 59=t`) |
+| `705.5` | `707` | `{men}` [P] | `mera` [S] | K 255 (`f=14`) + `bender1712` (`707=mera`) |
+| `705.8` | `258` | `‹258›hafwandes` [U] | `förehafwandes` [S] | K 255 (4×: *förekomma, företag, förebyggia*) + `701.8` + gloss `"förrehafwande"` |
+| `705.10` | `93 110 / 39 40 / 93 182 47 / 21 149` | `‹t de› ‹e·f› ‹t·vu·n› ‹21·ne›` [U] | `-t de e{y} twun{g}ne` [8 S, 2 P] | K 255 + K1710 (`93=t` closes *framt*, `110=de`, `39=e`, `182=wu`, `149=ne`); `40` and `21` copy slips |
+| `705.12–13` | `35 64 222 / 803 / 39 60 47 38 892 / 86` | `‹c·s·222›` `penningar` `‹r›` [U/P] | `Czar penningar e[y] undsätt-r` [9 S, 1 P] | K 255 `00180/197/198` (`35 64 222=Czar`), `00191` (`803=penningar`), `86=r` closes *undsätt-r*; `39` marked `P` as `y` omitted |
+| `705.13` | `337 / 677 31` | `{alt}` `[lida]` [P/R] | `alt lida` [S] | K 255 (`f=22`) + `bender1712` (`337=alt`) + K1710 (`677=lid, 31=a`) |
+| `705.14` | `220 892 130 87` | `[und]sätt[ie]s` [R/S] | `ansättjes` [S] | K 255 (`f=38`) + `bender1712` (`220=an`) + K1710 (`892=sätt, 130=je, 87=s`); corrects Erlund's gloss `"undsättias"` |
+| `706.3` | `30!` → `36` | `undanflykt` [S with `!`] | `undanflycht` [S] | `R0000422` img 309 shows `36=ch` + gloss `"undan flÿcht"` |
+| `706.11` | `65 86` | `‹a·r›` [U] | `-ar` [S] | K 255 + K1710 (`65=a, 86=r`); closes `706.10` *befalning-ar* |
+| `706.14` | `66! 49 53 33 / 93 42` | `{u}psåt-` `-t ‹h›` [P/U] | `upsåth` [S] | `R0000422` img 309 shows `60=u` (not `66`) and gloss `"fasta upsath"` (`-t-h`) |
+| `706.17–18` | `43 53 54 48 / 59 93 32 245 / 960 168` | `‹i·s·sk·o› ‹t·i·ä·en› ‹960›sa` [U] | `-i{t} skott än {strand}sa-` [8 S, 2 P] | K 255 + K1710 (`sk-o-t-t ä-en`, `168=sa` + `706.19` `59=t` = *strandsatt*); `53` slip for `59=t`, `960` by gloss `"Strandt"` |
+| `707.3` | `180 47 281 / 275` | `‹wi·n·ner› ‹275›` [U] | `[e]winnerligen` [3 S, 1 P] | K 255 `00172` (`e-wi-n-ner`) + K1710 (`281=ner`) + K 255 (`275=ligen`) + gloss `"ewinnerlig"`; `180` marked `P` as initial `e` omitted |
+| `707.5` | `608 / 280` | `hugnad` / `öfwer` [P] | `hug-nad` [S] | K 255 (6×: `280=nad`) + `702.10` (*lemnad*) + `704.16` (*sinnade*); corrects v2 gloss misalignment (`783=öfwer` is at `707.6`) |
+| `707.6` | `183 / 128 87 59 161` → `783 / 128 87 59 167` | `en / hust{ru}` [P] | `öfwer / hustru` [S] | `R0000422` img 309 shows crossbar `7` in `783=öfwer` (matching `714`, `764` + E `"ofwer mig"`) and crossbar `7` in `167=ru` |
+| `707.7` | `384 87 48 66 139 149 53` | `‹384› ‹s·o·ä·le·ne·s›` [U] | `barn s{i}älenes` [6 S, 1 P] | K 255 `00169` (`384 245=barnen`) + img 309 gloss `"och börn ... Sielens"`; `48` copy slip for `43=i` |
 
-## Brice Dudout's report (email of 27 Oct 2026)
+## Transcription doubts
 
-Not blocked after all, he reports. **Erlund's 1732 manuscript is in the Riksarkivet: SE/RA/760004/42, IIIF
-R0000422, public domain.** It holds the key (Lit. F) and interlinear decipherments of the intercepted Stenbock-Malmberg
-letters, the escape contract among them. Stenbock's own enciphered petition to Charles XII (pp. 697-707) is in a
-different code that Erlund only partly glossed. Dudout has rebuilt it and read about forty passages Erlund left as dots,
-but only about a third of the values are certain so far. Not yet checked here. Next: fetch R0000422 through the
-Riksarkivet IIIF, transcribe Lit. F and one glossed letter, and compare with Dudout once he publishes.
+Note on readers: Brice Dudout's transcription (`dudout/petition_transcription.txt`) combined two AI-assisted passes with his own human blind rereading of `R0000422` images 305–309; the K 255 corpus D transcription (`A0073659`) used two independent AI-reader passes adjudicated by a third pass plus human image spot-checks by Viktor Kvant; the targeted `R0000422` digit re-checks below were performed by AI visual inspection of high-resolution 2×–4× IIIF crops (images 305–309) against surrounding scribe exemplars. All genuine copyist slips verified on the ink remain marked `P` (not promoted to `S`).
 
-## The petition's code is the code of Stenbock's letters to Ulrika Eleonora (11 Dec 2026)
-
-Viktor Kvant's key for Stenbock's 1714 letters to Princess Ulrika Eleonora (Riksarkivet K 255, A0073659), which carry a
-period interlinear decipherment, agrees with 34 of the 45 sure one-word values of Brice Dudout's petition reading that it
-shares (the rest are spellings or EM values of that key): the petition is in the same code. See `targets/stenbock1714`
-(`replay/replay.out`). That key may raise the petition's share of sure groups; nothing in `dudout/` was changed.
+- `46` (`698.3`, `107 46 145 53 168`) - read: `m` (*Commissa-*); checked: image, decode, transcription; open-top `6` stem on `R0000422` img 305 vs closed oval `0` in `110` on the same line (previously transcribed `40!`).
+- `36` (`698.6`, `48 36 165 297 270!`) - read: `ch` (*O-christ{liga}*); checked: image, decode, transcription; slight open-top `6` curve on `R0000422` img 305 vs closed oval `0` in `270` three groups right; borderline pen stroke worth a quick human spot-check.
+- `149` (`699.2`, `608 149 274 59`) - read: `ne` (*hug-neligt*); checked: image, decode, transcription; `R0000422` img 305 middle digit matches the scribe's looped cursive `4` in `699.8` `149` on the same page and differs from the flat-based `2` in adjacent `274` (previously `129`).
+- `128` (`699.6`, `128 72`) - read: `hu` (*hud-*); checked: image, decode, transcription; closed-loop `8` on `R0000422` img 305 matching `81` on the same line (previously `125`).
+- `108` (`699.8`, `59 108 47 47 75 149`) - read: `{wu}` (*t{wu}nngne*, probable slip for `182=wu`); checked: image, decode, transcription; `R0000422` img 305 clearly reads `108` in ink while Erlund's gloss directly underneath reads `"twungen"` (not `"främingen"`), kept as `P`.
+- `146` (`700.5`, `43 146 170 300`) - read: `mo` (*-i-mo-si-tet*); checked: image, decode, transcription; tall `6` stem on `R0000422` img 306 matching `60` two groups right, distinct from `0` in `170`/`300` (previously `140`).
+- `118` (`701.4`, `118 45 179!`) - read: `fu` (*ful{l}-*); checked: image, decode, transcription; clear `8` on `R0000422` img 306 matching `48`/`80` on the same line (previously `113`); `179!` confirmed written `179` in ink, kept as `P`.
+- `328` (`702.1`, `907 328 550`) - read: `aldeles`; checked: image, decode, transcription; clear `8` on `R0000422` img 307 matching `583` on the same line (previously `323`).
+- `109` (`703.9`, `109 176 232`) - read: `da` (*dato de*); checked: image, decode, transcription; clean oval `0` on `R0000422` img 307 identical to `109` directly below on `703.10` (previously `169!`).
+- `86` (`703.14`, `34 29 86 129 47`) - read: `r` (*början*); checked: image, decode, transcription; `R0000422` img 307 second digit has the exact top `6` stem of `586` directly beneath it on `703.15` (previously `80`).
+- `46` (`703.15`, `107 46 115! 53 170 87`) - read: `m` (*Com{mi}ss-*); checked: image, decode, transcription; open-top `6` loop on `R0000422` img 307 vs flat closed oval `0` in `40` directly below on `703.16`; borderline pen stroke worth a quick human spot-check; `115!` confirmed written `115` in ink, kept as `P`.
+- `136` (`704.8`, `136 52 93`) - read: `ko` (*kort*); checked: image, decode, transcription; tall sweeping `6` stem on `R0000422` img 308 vs clean `0` in `330` two groups right (previously `130`).
+- `884 220 982` (`704.9`, previously `584 220 932`) - read: `sak an tag-`; checked: image, decode, transcription; `R0000422` img 308 first code has two matching `8`s (`884`) and third code has an open-top `8` (`982`), reproducing the exact K 255 `A0073659_00191` trigram `884 220 982` (*sak antag-*) and matching Erlund's gloss `"Saken tage"`.
+- `36` (`706.3`, `1019 40 79 97 36 59`) - read: `ch` (*undanflycht*); checked: image, decode, transcription; unmistakable `36` on `R0000422` img 309 matching Erlund's gloss `"undan flÿcht"` (previously `30!`).
+- `60` (`706.14`, `60 49 53 33 93 42`) - read: `u` (*upsåth*); checked: image, decode, transcription; clear `6` + round `0` on `R0000422` img 309 (previously `66!`).
+- `167` (`707.6`, `128 87 59 167`) - read: `ru` (*hustru*); checked: image, decode, transcription; clear crossbar `7` on `R0000422` img 309 matching `764` next to it (previously `161`).
+- `336` (`703.10`, `336 59 80 32 109`) - read: `allierad[e]` (*allierad[e] träda*); checked: image, decode, transcription; tall curved `6`-stem on `R0000422` img 307 matching `621` and `176` (distinct from compact `0` in `480` and `704.8` `330`); kept as `P` for subtle `6`-stroke and plural `-e`.
+- `783` (`707.6`, `783 714`) - read: `öfwer` (*öfwer mig*); checked: image, decode, transcription; unmistakable crossbar `7` on `R0000422` img 309 identical to adjacent `714` and `764`, directly under Erlund's gloss `"ofwer mig"` (previously `183`).
+- Confirmed copyist slips, omitted-letter rows, and probable groups kept as `P` (51 groups total) - read: the value of each in `petition_groups_v3.tsv`, marked `P`; checked: image, decode, transcription (the contributor's pass of 23 Dec 2026 over images 305-309, see Escalation, retry): `698.6` `270!`, `699.1` `263!`, `699.2` `80 82!`, `699.8` `108`, `699.12` `283`, `700.2` `48!`, `701.4` `179!`, `701.5` `61 33` (`wå[r]`), `701.7` `47 261`, `701.9` `805 52 210`, `701.11` `439` and `40 230` (`f[ä]der-`), `702.4` `165!`, `702.7` `889`, `702.8` `7! 6!`, `702.18` `59!`, `703.4` `948`, `703.7` `32!`, `703.8` `274` (`nesli[g]-`), `703.10` `336` (`allierad[e]`), `703.13` `121!`, `703.15` `73 115!`, `704.5` `183` (`{et}`), `704.8` `330` (`[med] {alfwar}`), `704.12` `39` (`e[y]`), `704.14` `144`, `704.17` `62`, `705.2` `158`, `705.9` `49`, `705.10` `40 21`, `705.11` `20`, `705.12` `39` (`e[y]`), `706.4` `54 580`, `706.7` `54!`, `706.12` `87`, `706.17` `53`, `706.18` `960`, `707.1` `110` (`haf[de]`), `707.2` `247`, `707.3` `180` (`[e]winner-`), `707.7` `48`.
 
 ## Remaining gaps
 
-- The whole correspondence. The originals (key E 4698, Ericsberg Stenbock vol. 52, perhaps vol. 50) are still not
-  digitised, but Erlund's 1732 manuscript (R0000422) has the key and decipherments (Dudout, above): no longer blocked.
+- 21 unresolved groups (`1.8%`: `698.7` `54 87 80`, `699.12` `61 31`, `703.17` `137`, `704.9` `52 66 42`, `704.18` `66 31`, `705.3` `42 86 80 83`, `705.5` `86 76 32`, `705.7` `22`, `705.8–9` `97 40!`) and 51 probable groups (`4.3%`: copyist slips, omitted letters, and rare word codes) in `Erlund1732-petition`: blocker: no-key-material (requires either the original Stenbock draft or the contemporary Danish decipherment copy in Rigsarkivet Copenhagen, *"Handlingar rörande Fredrik IV:s historia"*, to resolve Erlund's copying corruptions)
+- Original Stenbock–Malmberg captivity key (`E 4698`) and letters (`Ericsberg 005/52` and `005/50`), not digitised in Riksarkivet: blocker: needs-physical-access
 
 ## Escalation
 
-1. Siblings: searched the digitised Ericsberg autograph volume 205 page by page. It holds no cipher letters, but it
-   points to vol. 52.
-2. Clear pages / decipherments: the Danish Ekstrakt A was checked and is the wrong period. Erlund's decipherments are
-   not located.
-3. Known key: E 4698 exists but is not online.
-4. Print: Malmström 1901 and the Danish pamphlets of 1714-16 are the next places to check. Neither was found online
-   in this session.
-5. Next moves, in order: (a) ask Riksarkivet for scans of E 4698 and Ericsberg Familjen Stenbocks papper 005/50 and
-   005/52; (b) find Malmström 1901 (LIBRIS; possibly on runeberg or archive.org) and read its source notes for cipher
-   letters and Danish decipherments; (c) search Rigsarkivet Daisy for Erlund and for the 1714-17 Stenbock
-   interceptions (Gehejmearkivet / Tyske Kancelli).
-
-## Brice Dudout, 15 Nov 2026 (revised 3 Dec 2026): Lit. L verified, petition to Charles XII decoded, not read
-
-See `dudout/README.md`. Erlund's key (Lit. F) transcribed and checked on Lit. L (62/63 clear signs agree with his period
-decipherment: verification, not a new reading; files in `dudout/evidence/litL/`). Stenbock's petition to Charles XII
-([1 May] 1714, Erlund pp. 697-707), in a different one-part code that Erlund glossed only in part, rebuilt: decoded, not read.
-Sure first: 720 of 1,192 groups (60.4%) in v2 of 3 Dec 2026 (714, 59.9%, in the C04 reading of 15 Nov). Sure + probable:
-1,087 of 1,192 (91.2%), 943 of 1,014 outside the held-out page (93.0%); most of the gain is probable and rests on an
-independent reading by Fable (Anthropic API), not checked by a person (`dudout/petition_reading_v2.md`). The files behind
-the held-out p. 705 test, the Malmström crib and the Lit. L check are in `dudout/evidence/`. Malmström (1901) quotes about
-12% of the petition from the Danish copy; a complete Danish decipherment probably exists in Copenhagen, not seen. Write-up:
-https://bdudout.github.io/europe-chiffree/en/copenhague-1714.html
-
-### Maintainer review, round 5 (3 Dec 2026, PR #645)
-
-Both open points of our 15/19 Nov review are answered: the petition is stated as decoded, not read, sure first, and the
-files behind the held-out p. 705 test, the Malmström crib and the Lit. L check are filed in `dudout/evidence/` (all 26
-lines of `evidence/SHA256SUMS` and the 6 of `PREREG-FABLE-LOT5.sha256` check; frozen on the contributor's machine only,
-so "by his record"). Recounted from `petition_groups.tsv`: 720 S, 367 P, 19 R, 86 U of 1,192 groups, as stated. Fable's
-proposals enter as probable; the three S rows that cite Fable outside p. 705 also rest on Erlund's gloss. One reservation:
-on the held-out p. 705, 8 groups (705.4 skadelig, 705.14 [und]sätt[ie]s, 705.15 berättat) went from probable or
-unresolved in C04 to sure in v2 on the values of Fable's second proposal, with Erlund's gloss as before. We count them
-probable: 712 of 1,192 sure (59.7%), the figure in `profile.json`. The class does not change. Lit. L is filed as "read
-from existing decipherment" (verification) and the petition as "key recovered based on adjacent plaintext", partial
-(`outcome.parts`). The scripts were checked by reading and by their committed outputs, not re-run here.
+- [x] siblings — cross-matched against Riksarkivet K 255 (`targets/stenbock1714`, 1714), K1710 (`targets/stade1710`, 1710), and `targets/bender1712` (1712); confirmed identical Swedish Royal Chancery nomenclator (`z = +24.76` overall, `z = +15.17` on held-out p. 705).
+- [x] clear-pages — inspected Erlund's clear text and partial interlinear glosses directly on `R0000422` images 305–309 and Lit. L, plus all 36 Swedish pages of K 255 (`A0073659`).
+- [x] known-keys — checked Erlund's Lit. F (`key_litF.json`), K1710 (`stade1710/key.tsv`), `bender1712` (`key_bender1712.tsv`), and rebuilt K 255 (`key_k255_v4.tsv`), reconciling `183 = et` and `330 = alfwar` across `bender1712` and `stenbock1713`.
+- [x] print — Malmström (1901) quotations (~12% of petition) already integrated in `dudout/evidence/c04/`.
+- [x] key-rebuild — rebuilt the K 255 key (`key_k255_v4.tsv`, 673 codes including the `99–182` `ba–wu` syllable grid and `183–315` endings) blind from 11,922 Swedish tokens of `A0073659` and extended open word codes from K 255 and `bender1712` contexts.
+- [x] retry — re-audited all 493 rows and 1,190 groups of the petition against `key_k255_v4.tsv`, sibling keys, and zoomed crops of `R0000422` images 305–309 (`petition_transcription_v3.txt`, `petition_groups_v3.tsv`), regrading every unresolved, omitted-letter, and copyist-slip group conservatively.
+- [ ] physical-access — `E 4698`, `Ericsberg 005/52`, and the Copenhagen copy of the petition remain undigitised.

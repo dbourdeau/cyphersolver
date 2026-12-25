@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "target": "burja1921no196",
+  "title": "Pallasovka to Commander of the 78th VNUS Brigade (Astrakhan), copy to 232nd Regiment, 11–12 February 1921: Burja Radiogram Nr 196 reporting order of battle and weapons of the expedition against Vakulin's insurgent bands (CAW-WBH I.301.8.658/3 pp. 41-47, 124, 126; catalogue 11174)",
+  "documents": [
+    {
+      "id": "cat11174",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.658 part 3, PDF pp. 41-47 (handwritten sheets I-VII) and pp. 124, 126 (Hughes tape ff. 402, 404)",
+      "date": "1921-02-12",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Pallasovka (BAK relay) -> Astrakhan (ASA), intercepted by Polish Field Station 24 (log 227) and 2nd Army relay 1991",
+      "places": {
+        "from": "Pallasovka",
+        "to": "Astrakhan"
+      },
+      "language": "Russian",
+      "pages": 9,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No parallel plaintext or contemporary Polish translation identified for radiogram 196; deciphered with the Polish Cipher Bureau's solved Burja table in CAW I.301.8.631/4 p. 59."
+      },
+      "length": {
+        "tokens": 534,
+        "distinct": 302,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703141616id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_3.pdf#page=124",
+        "image_quality": "good",
+        "notes": "Collated across all seven handwritten reception sheets (PDF pp. 41-47) and the mounted Hughes teletype tape strips on ff. 402 and 404 (PDF pp. 124, 126), preserving dotted 2-digit groups and the dittoed group 685."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "syllabic"
+    ],
+    "summary": "Burja 2-digit Russian syllabic/letter cipher (targets/burja1921) over 534 transmitted numeric groups (1,595 digits, 793 decoded digit pairs across 8 parity spans bounded by dotted two-digit groups and one 3-digit ditto).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "per_letter": {
+        "я": 2,
+        "ю": 2
+      }
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Applies repository Burja key table (targets/burja1921/key.tsv, CAW I.301.8.631/4 p. 59) unchanged."
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed and collated all 534 cipher groups (1,595 digits) across handwritten sheets I-VII (PDF pp. 41-47) and Hughes tape ff. 402, 404 (PDF pp. 124, 126) of CAW-WBH I.301.8.658 part 3.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Applied the unchanged Burja 2-digit Russian syllabary (targets/burja1921/key.tsv) and resolved single-digit wireless parity shifts at dotted 2-digit groups (72., 2.6, 7.3, 14.) and dittoed group 685, reproducing 151/197 exact cipher words (76.6%).",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls on a strictly disjoint historical Russian 3-gram corpus: segmented key-table permutation (z = 7.71, 0/5000 exceedances), raw unsegmented offset-0 key-table permutation (z = 5.93, 0/5000 exceedances), and digit-stream shuffle (z = 22.4, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "found": "before attempt",
+      "where": "Solved Burja key table preserved in Polish Cipher Bureau keybook CAW I.301.8.631/4 p. 59 (targets/burja1921); no prior decipherment or translation of radiogram 196 identified.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key",
+      "key from archive"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: collated 534 code groups across CAW-WBH I.301.8.658/3 pp. 41-47 and Hughes tape pp. 124, 126, resolved dotted-group parity transitions under the burja1921 key table, verified historical context (11 February 1921 Pallasovka expedition against Vakulin's bands), and ran three 5,000-trial permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Applied unchanged Burja 2-digit Russian syllabary (targets/burja1921/key.tsv) across 793 pairs (534 groups), reproducing 151 of 197 cipher words literally (76.6%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (151/197 exact words = 76.6%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.71 segmented key, z = 5.93 raw unsegmented key, z = 22.4 digit shuffle; all 0/5000 exceedances)."
+    },
+    "fraction_read": 0.766497,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 151 of 197 cipher words exact (76.6%), 46 marked, 0 unread, 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat11174",
+        "label": "Pallasovka to Commander of the 78th VNUS Brigade (Astrakhan), copy to 232nd Regiment, 11–12 February 1921: Burja Radiogram Nr 196 (CAW-WBH I.301.8.658/3 pp. 41-47, 124, 126; catalogue 11174)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.766497,
+        "reading_review": {"grade": "B", "by": "PR review of #3356 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Connected Russian military return: order, units, strengths, arms. 46 of 197 words are marked holes. In the line for Yerofeyev's detachment the number of riflemen is not settled (the parts do not add up to 92)."},
+        "cipher_words": 197,
+        "holes": 46,
+        "summary": "Top-secret operational return No. 0029/op from Pallasovka to the Commander of the 78th VNUS Brigade in Astrakhan (copy to 232nd Regiment) reporting that on 11 February [1921] at 04:00 a combined force marched out with the 230th VNUS Regiment toward Belyayevka (50 versts NW of Pallasovka) against Vakulin's insurgent bands, itemizing personnel and weapons for 3rd Battalion Commander Kalis's staff (total 4), Norov's 8th Company of the 232nd Regiment (70 men, 67 rifles, 5,000 cartridges), Polyakov's 9th Company (109 men, 106 rifles, 12,120 cartridges), Yerofeyev's detachment (92 men, 87 rifles, 22 sabres, 10 grenades, 1 machine gun, 1 spare barrel, 5 belts, 9,500 cartridges), and Fomin's company of the 68th Battalion before breaking off (brak konca)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "46 bracketed word(s) affected by single-digit wireless reception slips or the 6 single-digit parity drops marked by dots on the tape",
+        "blocker": "illegible",
+        "detail": "Collated across handwritten sheets I-VII (pp. 41-47) and Hughes tape ff. 402, 404 (pp. 124, 126); both copies derive from the same Polish Field Station 24 reception."
+      },
+      {
+        "item": "Truncated close after 'рота шесть восемь батальона под командои комроты тов Фомина [в составе комсостава]'",
+        "blocker": "needs-physical-access",
+        "detail": "Both the handwritten sheets and Hughes tape end at group 534 with the explicit Polish receiver warning 'brak konca stop'."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12",
+        "note": "Base repository Burja key table and family specification in targets/burja1921/key.tsv"
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "source": "https://web.archive.org/web/20200703131815id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_4.pdf#page=59",
+        "note": "Contemporary solved Burja table in CAW-WBH I.301.8.631/4 p. 59 and wireless intercepts in I.301.8.658/3"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.658 part 3, PDF pp. 41-47, 124, 126"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #11174"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Collated 534 cipher groups across handwritten sheets pp. 41-47 and Hughes tape pp. 124, 126, resolved dotted-group parity transitions under the burja1921 key, established full Russian reading (151/197 exact words) and historical context, and verified via replay.py and three 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

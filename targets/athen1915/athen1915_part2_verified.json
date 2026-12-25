@@ -1,0 +1,357 @@
+{
+  "catalogue_id": 12028,
+  "target_slug": "targets/athen1915",
+  "part": "part2",
+  "extends": "targets/athen1915 (PR #3490 / #3503: athen1915-01..athen1915-05)",
+  "title": "General Staff code telegrams to the military attaché at Athens, Part 2 (seven remaining catalogued Roll 854 frames, November 1915 to January 1916)",
+  "verdict": "DECODED",
+  "system_summary": "Mackensen Satzbuch (Athens variant, Punkt 25742, GLIPA digit order: Athens page = d4 d5 d1, line = d2 d3; 4-digit supplement signs 080/081 with omitted leading zero) combined with the embedded 12-pair self-reciprocal alphabetical involution cipher ('Tafel eins', named explicitly in Roll 854 f.274).",
+  "attribution": {
+    "codebook_source": "George Lasry, The WWI Cipher Repository — The Yellow 'Mackensen' Satzbuch",
+    "codebook_url": "https://ww1ciphers.com/chapter/satzbuch-mackensen",
+    "letter_groups_url": "https://ww1ciphers.com/chapter/satzbuch-mackensen-letter-groups",
+    "published_athens_messages_url": "https://ww1ciphers.com/messages/sb-mackensen/x-sb-punkt-25742-athen",
+    "roll_854_overlap_with_ww1ciphers": 0,
+    "ai_credit": "Google Gemini (via Google Antigravity)",
+    "license": "MIT (original scripts, transcriptions, and commentary only; Mackensen codebook values remain George Lasry's reconstruction on ww1ciphers.com)"
+  },
+  "nara_scans": [
+    {
+      "file": "T1022-0854-00280.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 280,
+      "date": "1915-11-03",
+      "role": "athen1915-06 top view (bottom two lines covered by clear slip 197; uncovered on f.281)",
+      "bytes": 35910478,
+      "sha256": "196cee5ddaa82be2f907ffee461283c642dcf2dc180827213af71bceda95134d",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00280.tif"
+    },
+    {
+      "file": "T1022-0854-00281.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 281,
+      "date": "1915-11-03",
+      "role": "athen1915-06 complete uncovered sheet (file B 20665; 2 four-digit supplement signs)",
+      "bytes": 35910478,
+      "sha256": "3c3ed0be6c2d6a623d6ded667a72257a32e14ac3170d0f716349752ebfcd3659",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00281.tif"
+    },
+    {
+      "file": "T1022-0854-00410.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 410,
+      "date": "1915-11-29",
+      "role": "athen1915-07 complete telegram + Vergleichung collation repeat (file B 23084, Lfde.Nr. 92)",
+      "bytes": 35788750,
+      "sha256": "30a2dafa0717d1fc6324767d69ac527975a030f7e1587a4388d79439746b9c2b",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00410.tif"
+    },
+    {
+      "file": "T1022-0854-00443.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 443,
+      "date": "1915-12-13",
+      "role": "athen1915-08 top half (lower half covered by clear slip 286; uncovered on f.444)",
+      "bytes": 35788750,
+      "sha256": "3c76bf5d2a9053d90ab408890986bb7162e421a3ea0cb663fe6557756baa900d",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00443.tif"
+    },
+    {
+      "file": "T1022-0854-00444.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 444,
+      "date": "1915-12-13",
+      "role": "athen1915-08 complete uncovered front sheet (file B 24300; 4 qe- letter tokens)",
+      "bytes": 35910478,
+      "sha256": "961224ba6aa57c7a26f28ac6d7cab64d8e5944b6266c37804cfc166d4298d5fe",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00444.tif"
+    },
+    {
+      "file": "T1022-0854-00445.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 445,
+      "date": "1915-12-13",
+      "role": "athen1915-08 complete Vergleich collation repeat (confirms 68811 raw slip, 78084, 67533, qe- tokens)",
+      "bytes": 35301830,
+      "sha256": "2fb75f9529959e04ffff31e7b4abd50ee4e0e733f57df1917a21ca7a7bd46626",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00445.tif"
+    },
+    {
+      "file": "T1022-0854-00457.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 457,
+      "date": "1915-12-16",
+      "role": "athen1915-09 complete telegram + Vergleich collation repeat (file B 24528; 100% exact)",
+      "bytes": 34814918,
+      "sha256": "36cfdc227741c6160df79f13daa2a79264adf2c2279e1ff1babe20fa49b65fd5",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00457.tif"
+    },
+    {
+      "file": "T1022-0854-00477.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 477,
+      "date": "1915-12-30",
+      "role": "athen1915-10 complete telegram + Sofia forwarding slip Nr. 18 (file B 25522; establishes a533=b538)",
+      "bytes": 33841086,
+      "sha256": "e92a98ce3d1dc274362c56eab1159f2f8a56104f28fcac93fde3c59a66ac3f21",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00477.tif"
+    },
+    {
+      "file": "T1022-0854-00521.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 521,
+      "date": "1916-01-14",
+      "role": "athen1915-11 complete telegram + vergleichung + Sofia slip Nr. 14 (file B 1123)",
+      "bytes": 37371222,
+      "sha256": "84b63ce7247ae2e6d82fcd887945fa79ded1b41e0e88a042b97beb8eab0b26b3",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00521.tif"
+    },
+    {
+      "file": "T1022-0854-00539.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 539,
+      "date": "1916-01-18",
+      "role": "athen1915-12 complete telegram + vergleichung (file B 1412; establishes a953=b953 600-699)",
+      "bytes": 37249494,
+      "sha256": "0b03d7a8abd2b85d30852835215864de1bfa03e699f3eee6e9a8d6bf795e182e",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00539.tif"
+    }
+  ],
+  "corpus_stats": {
+    "messages_count": 7,
+    "message_ids": [
+      "athen1915-06",
+      "athen1915-07",
+      "athen1915-08",
+      "athen1915-09",
+      "athen1915-10",
+      "athen1915-11",
+      "athen1915-12"
+    ],
+    "nara_frames_verified": 10,
+    "tokens_total": 300,
+    "codegroups_5d_total": 279,
+    "codegroups_5d_exact_total": 249,
+    "codegroups_5d_exact_pct": 89.2,
+    "codegroups_5d_ww1ciphers_exact": 246,
+    "codegroups_5d_new_athens_page_exact": 3,
+    "codegroups_5d_clerk_slip_raw": 2,
+    "codegroups_5d_unpublished_line": 26,
+    "codegroups_5d_unmapped_geo_open": 2,
+    "supplement_4d_total": 2,
+    "involution_tokens_ink_verified": 6,
+    "involution_tokens_distinct": 5,
+    "involution_roundtrip_ok": 6,
+    "key_table_unique_total": 161,
+    "key_table_unique_multi_ge2": 43,
+    "key_table_unique_singletons_1x": 118,
+    "key_table_exact_unique_total": 135,
+    "key_table_exact_unique_multi_ge2": 41,
+    "key_table_exact_unique_singletons_1x": 94,
+    "key_table_unused_entries": 0
+  },
+  "digit_perm_check": {
+    "permutations_tested": 120,
+    "total_5d_groups": 279,
+    "best_label": "DEABC",
+    "best_perm": [
+      3,
+      4,
+      0,
+      1,
+      2
+    ],
+    "best_score_against_pre_part2_codebook": 0.888889,
+    "identity_score": 0.035842,
+    "second_best_label": "DEACB",
+    "second_best_score": 0.293907,
+    "z_score_vs_perms": 9.8
+  },
+  "new_athens_page_findings": [
+    {
+      "athens_page": "533",
+      "bukarest_page": "538",
+      "status": "CORRECTION_AND_EXTENSION_TO_PART_1",
+      "evidence": "Crisp bold Ferndruck on f.477 (athen1915-10) prints unambiguous 37153 (a533-71 -> b538-71 [überwiesen?], between 538-66 überwacht and 538-81 Überzeugung); uncatalogued Roll 854 f.482 prints 34253 (a533-42 -> b538-42 [überschreiten?]); native-resolution re-check of Part 1 f.438/f.439 confirms wide flat-top '3' on 30753, 36553, and 38453 (b538-84 übrig), correcting Part 1's initial 3/8 misread (a538=b538 -> true mapping a533=b538)."
+    },
+    {
+      "athens_page": "953",
+      "bukarest_page": "953",
+      "status": "NEWLY_CONFIRMED_NUMBER_PAGE",
+      "evidence": "Bukarest 953 holds integers 600-699 (953-00=600). In athen1915-12 (1916-01-18, f.539), serial number 33995 (a953-39) decodes to 639, confirmed monotonically by uncatalogued Roll 854 siblings f.520 (14 Jan: plain 543), f.542 (19 Jan: 52595 -> a955-25 = 725), and f.549 (20 Jan: 54195 -> a955-41 = 741)."
+    },
+    {
+      "athens_page": "416",
+      "bukarest_page": "414",
+      "status": "CONFIRMED_IN_PART_2",
+      "evidence": "68841 = a416-88 -> b414-88 (Pass-) confirmed 2x in Part 2 (athen1915-08, athen1915-10) alongside raw-ink clerk slips 68811 (f.444/445) and 47241 for 67241 = b414-72 Pass (f.280/281)."
+    },
+    {
+      "athens_page": "685",
+      "bukarest_page": "682",
+      "status": "CONFIRMED_IN_PART_2",
+      "evidence": "56068 = a685-60 -> b682-60 [Alexandria/Alexandrien?] in athen1915-06, immediately preceding Part 1's 56268 = b682-62 [Alexandrien?]."
+    }
+  ],
+  "historical_archival_cross_finds": [
+    "Roll 854 f.274 (2 Nov 1915, clear telegram from Berlin 3b to Athens): explicitly names the 12-pair letter involution table 'Tafel eins' ('bitte die nach tafel eins chiffrirten unentzifferbaren eigennamen ueber ausw amt hierher drahten') and lists special 3b cable addresses ('subito berlin, subito pless, subito mezieres'), directly paralleling athen1915-09's 'Kraftinob Berlin'.",
+    "Roll 854 f.541 (19 Jan 1916, clear telegram from Sofia replying to telegram 18): confirms courier Düffel ('dueffet') telegraphed from Monastir on 18 January 1916 en route to Vienna with courier pouches for Athens, directly matching athen1915-12 (f.539, 18 Jan 1916).",
+    "Full Roll 854 sweep (all 1,194 frames) identified six additional uncatalogued Athens Mackensen telegrams outside Cat #12028's current frame list: ff. 450 (14 Dec 1915), 482 (2 Jan 1916), 520 (14 Jan 1916), 542 (19 Jan 1916), 549 (20 Jan 1916), and 551 (21 Jan 1916)."
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Swept all 1,194 frames of Roll 854 and all immediate neighbors of all 7 Cat #12028 frames. Recovered uncovered sheets f.281 (for f.280) and f.444 + full Vergleich f.445 (for f.443); confirmed cover slips ff.282, 411, 446, 458, 540; discovered clear context frames f.274 ('Tafel eins') and f.541 (Monastir reply); identified 6 additional uncatalogued Roll 854 Athens Mackensen telegrams (ff.450, 482, 520, 542, 549, 551)."
+    },
+    "check2_digit_perm_120": {
+      "status": "HIT",
+      "notes": "Ran 5! = 120 intra-group digit permutation sweep on all 279 five-digit codegroups against canonical PAGLI codebook: single overwhelming peak at DEABC (perm=[3,4,0,1,2], GLIPA Athens variant) with 88.9% hits (248/279 against pre-Part-2 table, 249/279 = 89.2% with a953=b953), z = +9.80 vs 3.6% identity. All 7 frames verified as Athens station (zero Constantinople/Sofia/Bucharest digit orders)."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Target is a 5-digit Mackensen Satzbuch codebook + 12-pair self-reciprocal letter involution ('Tafel eins'), already broken deterministically (89.2% exact 5-digit lookups + 100% 4-digit supplements + 6/6 qe- involution tokens)."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Ran sibling_target_lookup.py and verified zero overlap between Roll 854 and ww1ciphers.com's 5 published Athens telegrams (Rolls 694/695 only). Aligned schema and numbering (athen1915-06..12) directly with merged targets/athen1915 Part 1 (PR #3490 / #3503)."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "HIT",
+      "pages_available": 10,
+      "pages_transcribed": 10,
+      "notes": "All 10 full-resolution NARA TIFF scans (ff.280, 281, 410, 443, 444, 445, 457, 477, 521, 539) downloaded, SHA-256 verified, and visually audited at native ink resolution including every collation repeat (Vergleich/vergleichung). Zero pages skipped."
+    }
+  },
+  "messages": [
+    {
+      "message_id": "athen1915-06",
+      "date": "1915-11-03",
+      "frames": "280-281",
+      "file_ref": "B 20665",
+      "token_count": 58,
+      "codegroups_5d": 55,
+      "exact_5d": 46,
+      "exact_5d_pct": 83.6,
+      "supplement_4d": 2,
+      "clerk_slip_5d": 1,
+      "unpublished_line_5d": 6,
+      "unmapped_geo_5d": 2,
+      "involution_tokens": 0,
+      "plain_tokens": 1,
+      "raw_decoded": "[Melde-?] [open:geo a785-40] Draht zwei ten (ordinal) November Kolon (:) Süd/Süden 70 ist zuverlässig er Agent unserem Stelle(n) Komma (,) hat Reise Auftrag gemäss ausgesandt Angabe / angegeben n sind glaubwürdig Punkt (.) bitte sein Rückkehr nach [open:geo a785-40] er möglich en Punkt (.) sein Name(n) ist [Doktor?] [open:Lo../Lu..?] [Österreicher?] aus [Alexandria/Alexandrien?] er Reise {past participle (sign)} auf [slip:67241=Pass] [Wagen?] {drop the last letter (sign)} ner drahtet Schluss Berlin drei b n 508"
+    },
+    {
+      "message_id": "athen1915-07",
+      "date": "1915-11-29",
+      "frames": "410",
+      "file_ref": "B 23084",
+      "token_count": 15,
+      "codegroups_5d": 14,
+      "exact_5d": 13,
+      "exact_5d_pct": 92.9,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 0,
+      "unpublished_line_5d": 1,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 0,
+      "plain_tokens": 1,
+      "raw_decoded": "Telegramm Nr. 9 verstümmelt angekommen Punkt (.) Wiederholung wird [gebeten/erbeten?] Schluss drei b st n 564"
+    },
+    {
+      "message_id": "athen1915-08",
+      "date": "1915-12-13",
+      "frames": "443-445",
+      "file_ref": "B 24300",
+      "token_count": 90,
+      "codegroups_5d": 82,
+      "exact_5d": 76,
+      "exact_5d_pct": 92.7,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 1,
+      "unpublished_line_5d": 5,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 4,
+      "plain_tokens": 4,
+      "raw_decoded": "Agent Nr. 2 der Nachricht(en) Stelle(n) [slip:68841=Pass-] Quelle unverzüglich Komma (,) <ino> <nahama> Komma (,) ist bereit s von Pass- Quelle unverzüglich auf Schiff und in Italien als Spion a gen drop the last letter (sign) [verdächtig?] [behandelt?] Komma (,) meldet aus Schweiz Komma (,) dass in [Räumen?] der Gesandtschaft oder unter im Nachrichtendienst Bescheid [Verrät?] er sein müssen drop the last letter (sign) Komma (,) da nur so Italien von seinen / seiner sendung Kenntnis haben [konnte/könnte?] Komma (,) <nahama> wird zu Nachrichtenoffizier / Nachrichten- Berlin beordert und dann voraussichtlich Major <friderici> Nachrichtenoffizier / Nachrichten- Sofia zu genutzt drop the last letter (sign) werden Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö mi sch 6 7746"
+    },
+    {
+      "message_id": "athen1915-09",
+      "date": "1915-12-16",
+      "frames": "457",
+      "file_ref": "B 24528",
+      "token_count": 18,
+      "codegroups_5d": 16,
+      "exact_5d": 16,
+      "exact_5d_pct": 100.0,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 0,
+      "unpublished_line_5d": 0,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 1,
+      "plain_tokens": 1,
+      "raw_decoded": "für Nachrichtenoffizier / Nachrichten- Berlin ist Telegramm Adresse Kolon (:) Kraft in ob Berlin Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. <roemisch> 6 7846"
+    },
+    {
+      "message_id": "athen1915-10",
+      "date": "1915-12-30",
+      "frames": "477",
+      "file_ref": "B 25522",
+      "token_count": 63,
+      "codegroups_5d": 59,
+      "exact_5d": 56,
+      "exact_5d_pct": 94.9,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 0,
+      "unpublished_line_5d": 3,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 0,
+      "plain_tokens": 4,
+      "raw_decoded": "für Nachricht(en) Stelle(n) Pass- Quelle unverzüglich Kolon (:) zu Telegramm 72 vom 29 Punkt (.) 12 Punkt (.) Kolon (:) bitte Zahlung en an die Nachrichtenoffizier / Nachrichten- Sofia [überwiesen?] en Agenten 14 Komma (,) 16 Komma (,) 18 Komma (,) 20 Komma (,) 22 in [Zukunft?] [unterlassen?] Komma (,) da sonst doppelt drop the last letter (sign) Zahlung ein treten Punkt (.) Nachrichtenoffizier / Nachrichten- Sofia hat gleich s Telegramm Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö m Punkt (.) 6 Strich (–) 8267"
+    },
+    {
+      "message_id": "athen1915-11",
+      "date": "1916-01-14",
+      "frames": "521",
+      "file_ref": "B 1123",
+      "token_count": 14,
+      "codegroups_5d": 14,
+      "exact_5d": 8,
+      "exact_5d_pct": 57.1,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 0,
+      "unpublished_line_5d": 6,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 0,
+      "plain_tokens": 0,
+      "raw_decoded": "bitte Auto in [Servis/Servie?] drop the last letter (sign) [ce?] für [Bauer?] [bereitstellen/bereithalten?] Nachrichtenoffizier / Nachrichten- Berlin der [obersten?] [Heeresleitung?]",
+      "reading_status": "decoded, not read"
+    },
+    {
+      "message_id": "athen1915-12",
+      "date": "1916-01-18",
+      "frames": "539",
+      "file_ref": "B 1412",
+      "token_count": 42,
+      "codegroups_5d": 39,
+      "exact_5d": 34,
+      "exact_5d_pct": 87.2,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 0,
+      "unpublished_line_5d": 5,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 1,
+      "plain_tokens": 2,
+      "raw_decoded": "ob Telegramm Nr. 17 [Bauer?] in <monastir> noch getroffen Komma (,) ist zweifelhaft Punkt (.) [Bauer?] hat wichtigst(e) e [Depeschen?] für Gesandtschaft bei sich Punkt (.) Schutz Massnahmen von dort für [Bauer?] erscheinen [gebot?] en Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö m Punkt (.) 6 Strich (–) 639"
+    }
+  ]
+}

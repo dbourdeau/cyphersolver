@@ -1,1 +1,1 @@
-Cumpliendo superior orden telegráfica de ayer, hoy salieron para Casas Grandes cincuenta individuos de tropa con Teniente Reyes para ayudar conducción de presos. Está avisado Mayor Méndez para que esté listo y diga a Juez Distrito recomendación de usted de telegrama cifrado de hoy.
+Cumpliendo superior orden telegráfica de ayer, hoy salieron para Casas Grandes cincuenta individuos [de] tropa con Teniente Reyes para ayudar conducción [de] presos. Está avisado Mayor Méndez para que esté listo y diga a Juez Distrito recomendación de usted de telegrama cifrado de hoy.

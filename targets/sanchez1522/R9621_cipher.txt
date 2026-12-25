@@ -1,0 +1,23 @@
+# R9621 = Alonso Sánchez to the Grand Chancellor (Gattinara), Venice, 19 July 1522 (RAH Salazar 9/25 f. 56r; DECODE R9621,
+# one image). Cipher of f. 56r, six lines, between "Muy magco señor" and the clear close "nro señor la muy magca persona
+# de v. s. guarde y su estado acreciente de venecia a xix de julio de dxxij"; the decipherment of the time follows on the
+# same page (R9621_decifrado_f56r.txt). Read off a 1:1 crop of the full-size image, 20 Dec 2026, by an AI agent, AFTER the
+# decipherment had been read: this is a check of the key against a known plaintext, not a blind transcription.
+# Labels as dudout/R9610_signs.txt (n a; ai i; # o; g r/y; 4 e; t4 n; q s/t; Q s; ao p; m v/u; P f/s; Lo t; z c); =word =
+# clear word written inside the cipher; [..] a sign not settled at this resolution. Code groups as key_codes.tsv.
+56r.01 ll #t #o n pac ho ao m 4 vuc gad t4 q ai g pac Q xig vum g 4 lal
+56r.02 vum t4 xa ni xig [..] 4 # xig rug ded xof xel vam vuc g xig
+56r.03 rec g suf pef gad g vuc g 4 P 4 g ai vuc lu zif mod ho xig
+56r.04 [..] 4 n t4 pig gad g xuc g gad xa veg vim =plegue =a =dios =que
+56r.05 =sea =asi pac xig ped dib [..] dom gub ai n lu rug ho n gam pud
+56r.06 ta z g ai m # ll #t #o
+# Decoded with key_codes.tsv (codes) and the sign labels:
+# 01 a lo que p-u-e-do se-n-t-i-r lo-s de esta r-e-publica
+# 02 esta-n con mucho de-[ss]-e-o de la veni-da del embaxa-do-r de
+# 03 Inglaterra y ha-me se-y-do r-e-f-e-r-i-do por algun-os que de-
+# 04 [ss]-e-a-n llega-r-se y concorda-r-se con el emperador [plegue a dios que
+# 05 sea asi] lo de mas ver-[a] vuestra señor-i-a por la que a su magestad
+# 06 es-c-r-i-v-o
+# Every word of the decipherment is given by the cipher with the key; the one new code value is ni = mucho (line 02,
+# "xa ni" = "con mucho"), which agrees with R9614 x R9613 (dec2026/README.md). "plegue a dios que sea asi" is in clear
+# inside the cipher line and is not a cipher word. Tomokiyo (2025) printed the same reading with "nuisso[??]" for "mucho".

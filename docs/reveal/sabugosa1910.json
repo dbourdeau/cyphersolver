@@ -4,7 +4,7 @@
  "title": "London to Lisbon, 24 May 1910: Sabugosa's report to the Queen",
  "caption": "All 37 code groups of the telegram received at Necessidades on 24 May 1910 (ANTT PT/TT/CAM/M14, images m0012 and m0013), each with the word of the decode of the time (m0005 and m0004).",
  "unit": "code groups",
- "key_note": "Values from targets/sabugosa1910/code_values.tsv, the 52 values paired from the three decodes of the time (code.py). Unknown tiles are 1738 and 3667, left blank by the decoder. Uncertain tiles: the decoder's doubtful va, conde, socegado and subsequente; groups the receiver circled; digits doubtful under his stroke (trailing ?). recebeu-/-me, tratar-/-ei and So-/-ver-/-al are one word over several groups. Only 37 groups exist, fewer than the usual 40.",
+ "key_note": "Values from targets/sabugosa1910/m0012_decryption.txt; 35 of the 37 groups stand with their word in the printed Diccionario Cryptographico of 1890 (book_values.tsv). Unknown tiles are 1738 and 3667, garbled in sending: the book gives Malaquias and Parallelogrammo there. Groups the receiver's stroke makes doubtful are given with the figures the book confirms. recebeu-/-me, tratar-/-ei and So-/-ver-/-al are one word over several groups. Only 37 groups exist, fewer than the usual 40.",
  "tokens": [
   {
    "g": "5411",
@@ -19,21 +19,20 @@
    "w": 1
   },
   {
-   "g": "5578?",
+   "g": "5578",
    "p": "recebeu-",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
    "g": "2013",
    "p": "-me",
-   "cls": "",
-   "w": 1
+   "cls": ""
   },
   {
-   "g": "23024?",
+   "g": "23024",
    "p": "hontem",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
@@ -51,8 +50,7 @@
   {
    "g": "2013",
    "p": "-me",
-   "cls": "",
-   "w": 1
+   "cls": ""
   },
   {
    "g": "3578",
@@ -75,7 +73,8 @@
   {
    "g": "1738",
    "p": "?",
-   "cls": "unk"
+   "cls": "unk",
+   "w": 1
   },
   {
    "g": "5819",
@@ -97,31 +96,32 @@
   },
   {
    "g": "0539",
-   "p": "va",
-   "cls": "unc",
+   "p": "vá",
+   "cls": "",
    "w": 1
   },
   {
    "g": "3667",
    "p": "?",
-   "cls": "unk"
+   "cls": "unk",
+   "w": 1
   },
   {
    "g": "17004",
    "p": "conde",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
    "g": "7114",
    "p": "socegado",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
-   "g": "8175?",
+   "g": "8175",
    "p": "tratar-",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
@@ -142,7 +142,7 @@
    "w": 1
   },
   {
-   "g": "13616",
+   "g": "15616",
    "p": "casar",
    "cls": "",
    "w": 1
@@ -160,15 +160,15 @@
    "w": 1
   },
   {
-   "g": "3351",
+   "g": "3151",
    "p": "occasião",
    "cls": "",
    "w": 1
   },
   {
-   "g": "8748?",
+   "g": "8748",
    "p": "ver",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
@@ -178,9 +178,9 @@
    "w": 1
   },
   {
-   "g": "7034?",
+   "g": "7034",
    "p": "So-",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
@@ -196,25 +196,25 @@
   {
    "g": "19482",
    "p": "diz",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
-   "g": "0320?",
+   "g": "0520",
    "p": "ir",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
-   "g": "8175?",
+   "g": "8175",
    "p": "tratar",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
    "g": "7328",
    "p": "subsequente",
-   "cls": "unc",
+   "cls": "",
    "w": 1
   },
   {
@@ -225,7 +225,7 @@
   },
   {
    "g": "",
-   "p": " Sabugosa",
+   "p": "Sabugosa",
    "cls": "plain",
    "w": 1
   }

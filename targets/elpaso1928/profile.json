@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "target": "elpaso1928",
+ "title": "An unnamed writer at El Paso, Texas, to a friend, 20 November 1928 (CEHM-Carso DCXXI.17.1714.1): a mixed number alphabet; decoded, not read",
+ "documents": [
+  {
+   "id": "DCXXI.17.1714.1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.17.1714.1",
+   "date": "20 November 1928",
+   "year": 1928,
+   "country": "Mexico",
+   "route": "illegible signature -> unnamed friend",
+   "places": {
+    "from": "El Paso, Texas",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "The CEHM record summarises the letter and names some of the people in square brackets."
+   },
+   "length": {
+    "tokens": 112,
+    "distinct": 18,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/17/1714/1/DCXXI.17.1714.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Every run copied by an agent without the key. The tested pages were also copied before that by the main agent: 262 of 262 signs agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial",
+  "summary": "One number per letter, in a mixed order; 18 numbers occur.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "distinct_symbols": 18
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; no record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "One run of 112 signs: a mixed alphabet found from repeats and words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "The ordered alphabets, from every starting number, and the other keys of this pull request do not fit, tried after the fact: -5.243 per letter triple at best, against -3.300 for the key given.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "not solved",
+  "method_basis": "Proposed key, fitted to the whole of the single run: nothing was left for a test.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "none"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "underdetermined",
+   "notes": "No held-out text. docs/_validate.py was not run."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "The shelfmarks are in research/latam_mexico/cehm_hits.json (commit bcb9a67c326): DCXXI.17.1714.1 l. 3273. Not in the catalogue (entry 1445 lists other letters of the fonds) nor in research/leads.json.",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The cipher run of the letter, with a proposed key that is not validated. With Claude agents (Opus 5.6).",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Test of the key",
+    "blocker": "too-short",
+    "detail": "One run of 112 signs, all used to find the key."
+   },
+   {
+    "item": "One of the two generals (key output sartuntun)",
+    "blocker": "workable",
+    "detail": "Name not recognised."
+   },
+   {
+    "item": "espeso, deteneslos, segurau",
+    "blocker": "no-key-material",
+    "detail": "Taken as the writer's slips for espero, detenerlos, seguras."
+   }
+  ],
+  "fraction_read": 0.81,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "17 clean cipher words of 21 (scripts/decrypt.py)",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.17.1714.1",
+    "label": "DCXXI.17.1714.1, 20 November 1928",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.17.1714.1_decryption.txt",
+    "reading": "texts/DCXXI.17.1714.1_reading.md",
+    "translation": "texts/DCXXI.17.1714.1_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.81,
+    "cipher_words": 21,
+    "holes": 4,
+    "cipher_markup": "⟦⟧",
+    "summary": "Two generals, one of them Galindo, of Durango, are expected at El Paso the next week.",
+    "note": "No reading_review: it is for the reviewer."
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked."
+ }
+}

@@ -5,9 +5,25 @@ signs or the readings. An independent AI language-model agent that took no part 
 (it copied the cipher signs of pp. 5 and 115 from its own crops before opening the transcriptions); the changes made
 after that review are listed under "Changes after the independent review".
 
+**23 Dec 2026: the 8-64 cipher has three tables, and 8-13 and 62-64 are index numbers, not nulls** (Brice Dudout, with Claude Opus 5.6 agents).
+Seen on glossed letters of the Danish commissioners at Christianopel, March-April 1645, already read at the time, in the same cipher.
+**This key is not new**: the three alphabets and the nine index numbers were already in [`../pentz1636/`](../pentz1636/), on the chancery sheet found and
+identified by Malcolm McBratney (unit 260610, image 150, PR #974), whose `COMPARISON.md` also describes the sister sheet, image 149, with the
+index numbers placed as in 1645; and in key v3 of that target (PR #545). We had first written the contrary, before looking there. New here: its
+use by Juel and the commissioners, the test, and p. 5. A blind copy of image 149 agrees with the key of 1645 on 9 of 9 index numbers and 72 of 72
+letters. Its name list was copied blind twice; it fits 13 of 13 legible glossed codes of 1645, and both copies agree on the six codes of p. 5 (83 Queen in Sweden,
+84 Government in Sweden, 123 Gustaf Horn, 124 Torstensson, 129 Oxenstierna, 158 Germany). These are now **read with the list of sheet 149**, a chancery
+sheet; not proven for 1647, since Juel's letters of 1648 use another list. See
+`christianopel_1645/README.md` for the key, the tests (first one inconclusive, second one passed: 0.9158 against 0.2551) and the limits.
+Applied to p. 5, it reads "krigsrad", "gierne", "til" and "tilsagn", which were open (`reading_chancellor_v2.md`). Count of p. 5: 21 of 37 (king 3 of 7,
+chancellor 18 of 26 words, 4 codes as holes), was 17 of 37; with p. 6 (5 of 7) the target stands at **26 of 44 = 59.1%**, the figure of record, still read in part.
+With the six codes read with the list of sheet 149 it would be 34 of 44 = 77.3% (king 7 of 7, chancellor 22 of 30, p. 6 5 of 7); they count as holes until the list is proven for 1647.
+The entries under "Remaining gaps" that call these codes and 11, 12, 13 open are of 12 November.
+The "System" section below, `key.tsv`, `key_frozen.tsv` and `validation.tsv` describe the single table of 12 November and are kept as they were.
+
 Read in part, 12 Nov 2026 (PR #457, integrated the same day; written up on the site as juel1647.html): the chancellor
 entry (p. 5) and the short run to the King above it are read in part with the 8-64 table; the p. 6 entry to Hannibal
-Sehested is not solved. **The p. 115 entry to Peder Vibe is not in this key**: it is in Peder Vibe's old cipher and was
+Sehested was deciphered in part on 22 Dec 2026 with his own key, found in the archive (see "p. 6"). **The p. 115 entry to Peder Vibe is not in this key**: it is in Peder Vibe's old cipher and was
 moved at the integration to `targets/vibejuel1649/register_p115/` (one key, one entry; see "Split" below).
 
 ## Documents
@@ -20,7 +36,7 @@ passages are copied in as dotted number runs with no decipherment.
 |---|---|---|---|---|
 | king | image 5, p. 5 top (3 lines) | to King Christian IV, 20 Nov 1647 | 8-64 table | read in part (a short run: 3 cipher words and 4 codes inside clear Danish) |
 | chancellor | image 5, p. 5, entry No. 4 (13 lines) | to the chancellor Christen Thomesen Sehested, 20 Nov 1647 | 8-64 table | read in part |
-| hsehested | image 6, p. 6, entry No. 4 (3 lines) | to Hannibal Sehested, 20 Nov 1647 | 3-32 set, unknown | not solved |
+| hsehested | image 6, p. 6, entry No. 4 (3 lines) | to Hannibal Sehested, 20 Nov 1647 | Hannibal Sehested's cipher (archival key, unit 260610) | read in part |
 | vibe | image 61, p. 115 (10 lines) | to Peder Vibe, 2 Sep 1648 | Vibe's old cipher (Dudout, PR #410) | **moved to vibejuel1649** |
 
 Note: the catalogue gives the p. 5 top run to the chancellor; the register puts it in the entry to the King of the same
@@ -73,7 +89,19 @@ Not the 8-64 table, and therefore no longer in this target (see "Split"). Its re
 `targets/vibejuel1649/` (NOTES, "Register p. 115"). The contributor applied Brice Dudout's published table (PR #410)
 unchanged with `scripts/decrypt.py vibeold`, which this folder keeps because the p. 6 trial uses it.
 
-## p. 6 (to Hannibal Sehested): not solved
+## p. 6 (to Hannibal Sehested): deciphered with the archival key (22 Dec 2026)
+
+Brice Dudout, with AI agents. The Danish chancery's key register (Rigsarkivet unit 260610) has the key of "H: Stadtholder Hannibal
+Sehested" on image 181 right (p. 41): three number alphabets 1-23, chosen by the index numbers 24-32, and a list from 33. Copied blind,
+hashed and applied without change, it gave "general uranrel torstenson". None of 5000 shuffled tables scores as well. Image 6 at full size
+then showed that the second 12 is a 2 ("urangel", Wrangel) and that "bb" and "bo" can be 66 and 60. Codes, from the same key: 66 the Swedes seek a
+part of Delmenhorst for Bremen, 86 the Swedes have bad tidings, 208 Marshal of the Realm, 60 Oxenstierna's faction is against it. The corrected
+numbers are in `transcription_hsehested_v2.txt`; the measurement was not repeated. Source, protocol, controls and doubts:
+`archival_key_260610/SOURCE.md`. This is a key found in the archive, not one recovered here.
+Count: 5 of 7 certain (3 words, 86, 208); 66 and 60 probable. With p. 5 (17 of 37) the target stands at **22 of 44 = 50.0%**.
+This key is not the 8-64 table; under "one key, one entry" the passage may move to a target of its own, which is left to the maintainer.
+
+### Earlier trials (12 Nov 2026)
 
 30 numbers, 3-32, two codes (86, 208). Tested (`scripts/test_332.py`, `work/test_332.out`): Vibe's old cipher, Vibe's new
 alphabet, the 8-64 table shifted by -40..+40, and plain rank ciphers over 23- and 25-letter alphabets with all shifts.
@@ -87,7 +115,7 @@ system from the 8-64 table. An own decoder written from the published rule repro
 three of its nomenclator numbers (212, 351, 401) are also among the 22 of the old-cipher letters of 1649-51 in
 `targets/vibejuel1649/`. One key, one entry: the p. 115 files (transcription with both passes, decryption, reading,
 translation, plain text) moved with `git mv` to `targets/vibejuel1649/register_p115/`, with the reading, its counts and
-its gaps; this target keeps the 8-64 table (p. 5) and the unsolved p. 6. Catalogue 2553 itself lists three number sets
+its gaps; this target keeps the 8-64 table (p. 5) and p. 6. Catalogue 2553 itself lists three number sets
 (8-64; 3-32 with 86 and 208; 1-32 with 212, 277 ...), which is the same split.
 
 ## Reading
@@ -147,9 +175,6 @@ advised against identifying the codes 124 and 158 without proof; they are left o
 
 ## Remaining gaps
 
-- 11, 12, 13 in the 8-64 table - blocker: no-key-material; no gloss in images 117-121; they stand in "12 19 37 27" and
-  "13 19 37 27 20 29 44 61" (p. 5), which do not read, and in the chancellor repair `giern{[11]c/e}`, where two signs
-  (11 unglossed, 35 = c) are replaced by one letter; the word is certain from context, the signs are not explained.
 - 50 in "sterk" (p. 5, line 2, `50|56`) - blocker: illegible; a flourish from the line above crosses the digit where a
   6's ascender would be. Read as 56 the word is verbatim; read as 50 it decodes z by the run. With "holsten" now read as
   56, any claim that 50 = s rests on this one doubtful place.
@@ -160,8 +185,7 @@ advised against identifying the codes 124 and 158 without proof; they are left o
   no code list found. 124 (the man they would have as general) and 158 (where) are not identified; the context (winter 1647-48,
   Sweden seeking a generalissimo for the army in Germany) suggests candidates, but none is claimed.
 - the signs TT, Θ, ∞, Ψ, Δ, Ш on p. 5 - blocker: open-codes; no list of these signs found.
-- p. 6 (3-32 set, to Hannibal Sehested) - blocker: too-short; 30 numbers, no glossed sibling; the original letter to
-  Hannibal Sehested would be needed.
+- p. 6, 66 and 60 - blocker: illegible; the figures have the shape of the letters bb and bo. The original letter would settle it.
 - the held-out test is not strictly blind - blocker: too-short; image 118 was seen while the run pattern was worked
   out, and no other glossed letter of the 8-64 table was found among images 115-135.
 - one blind AI review only; no human has checked the signs or the readings - blocker: needs-physical-access; a reader

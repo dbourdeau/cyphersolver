@@ -3,12 +3,12 @@
 Rests on: Brice Dudout's decipherment (Oct 2026) with the Henri IV-Brèves key (BnF fr. 3462 view 112), checked sign by
 sign here (`alignment.tsv`, 20 Oct 2026); copied from `reading.txt`, which holds both passages with comments. The
 sentence is given whole: the clear words of the letter around the cipher are part of it (cipher: "ce sera trop
-manifester leurs malice et ambition" and "acompagne[?e] d'imprudence et [?de] foiblesse"). "acompagne[?e]": the sign is
-E3 or Z2 on view 112 (look-alike), E3 giving the feminine; "[?de]" is Brice's bracket. Written for the v3
-verification, 23 Oct 2026.
+manifester leurs malice et ambition que" and "acompagnee d'imprudence et de foiblesse"). Written for the v3 verification,
+23 Oct 2026. The two holes of that version, acompagne[?e] and [?de], were closed on 23 Dec 2026: the last sign of
+"acompagnee" is the key's repeat sign, and "J," is the table's entry "De" (`NOTES.md`, "Second reading of the doubtful signs").
 
 ## Reading
 
 Si avec cela ilz y apportent encores de la difficulté, ce sera trop manifester leurs malice et ambition, que j'estime,
-s'il en falloit venir a l'effet, devoir estre acompagne[?e] d'imprudence et [?de] foiblesse, selon la constitution
+s'il en falloit venir a l'effet, devoir estre acompagnee d'imprudence et de foiblesse, selon la constitution
 presente de leurs affaires.

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "target": "beichlingen1698",
+  "title": "Anonymous French letter in geometric cipher from the Beichlingen papers, 27 [month enciphered] 1698 (catalogue 4595)",
+  "documents": [
+    {
+      "id": "4595",
+      "read": "not read",
+      "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat (Geheimes Archiv), Loc. 08572/11, Teil 2, Chiffern packet, unnumbered folded sheet after fol. 1071, frames 1198–1200",
+      "date": "27 [month enciphered] 1698",
+      "year": 1698,
+      "country": "Saxony",
+      "route": "unknown",
+      "language": "French",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment, gloss, or geometric key survives in the Chiffern packet (frames 1195–1201 checked)."
+      },
+      "length": {
+        "tokens": 161,
+        "distinct": 82,
+        "unit": "symbols",
+        "measured": true,
+        "file": "cipher_tokens.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=fe662e72-6774-4d7c-bb36-be0f5694cae4#digitalisat",
+        "image_quality": "good",
+        "notes": "Full-size archive JPEGs of frames 1198 (recto), 1199 (verso), and 1200 (turned fold, turned 90 degrees counter-clockwise). Second transcription of 23 Dec 2026 after the review of PR #3114. Clear French phrases recorded in braces in transcription.txt; pure cipher tokens in cipher_tokens.txt. Doubtful marks flagged '?' and detailed in NOTES.md. A blind second reading by a separate Claude run agreed on all 161 frames and 146 marks; six marks corrected after checking the scans. No human palaeographer check."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "undetermined"
+    ],
+    "summary": "Geometric grid-based cipher combining 9 cells of a 3x3 tic-tac-toe frame with interior and edge-attached marks (dots, paired stacked drops, circles, crosses, bars, T/inverted-T, Arabic digits 2/3/7, and attachments); 82 distinct symbols in 161 tokens (IC 0.0207, Chao1 ~135 symbols) suggest a large homophonic, syllabic, or nomenclator system.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 82,
+    "diacritics": {
+      "used": true,
+      "note": "Interior marks (especially stacked double drop 'dd' x34, single drop 'dot' x16, crescent 'c' x11, oval 'bigdot' x6, plus/odot/invT/eq/dash/digits) and edge-attached ticks, triangles, crosses, circles, and stars modify the 9 grid frames. MI(frame, mark) = 1.683 vs. 1.165 +/- 0.049 permuted (p < 0.001)."
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "partial",
+    "notes": "Wider blank gaps appear between some cipher groups on frames 1198–1200 (recorded as [gap] in transcription.txt). No matching key table survives in Loc. 08572/11 Teil 2 frames 1195–1201."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Checked catalogue.json #4595 vetting (DECODE, Tomokiyo/Cryptiana, Lasry, printed editions) and all adjacent frames 1195–1201 in the Dresden Chiffern packet.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "none",
+    "tools": [
+      "Python cropping and verification contact sheets",
+      "solve_and_control.py (Chao1, permutation tests, 4-gram simulated annealing with 12 matched shuffled controls)"
+    ],
+    "models": [
+      "Gemini Helium High",
+      "Gemini Neon",
+      "Claude (Anthropic)"
+    ],
+    "sessions": 2,
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "access",
+      "what": "Downloaded Sächsisches Staatsarchiv full-size scans 1195–1205 (Loc. 08572/11, Teil 2) and confirmed no geometric key table survives in the Chiffern packet (frames 1195–1200; next packet Varia starts at frame 1201, fol. 1072).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed clear French context and all 158 geometric cipher glyphs across frames 1198 (recto), 1199 (verso + date + 4 oversized closing glyphs), and 1200 (turned fold, rotated 90 degrees clockwise, 17 glyphs), with zoomed contact sheets checking D vs. BR frames and odot/edge marks.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "statistics",
+      "technique": [
+        "frequency analysis",
+        "repeat/pattern analysis",
+        "statistical test"
+      ],
+      "what": "Measured IC(full)=0.0177, IC(frames)=0.1369, IC(marks)=0.0715; Chao1 richness estimate 148.8 symbols (Good-Turing coverage 0.682); permutation test MI(frame, mark)=1.531 vs. 1.152+/-0.051 (p<0.001); repeated full 2-gram excess 9 vs. 2.51 (p=0.0010) and 3-gram excess 1 (TL_odot TL_dd PI_dd) vs. 0.03 (p=0.0340).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "crib testing"
+      ],
+      "what": "Tested the 4-glyph date month between '27°' and '1698' (BL_eq TL_dd PI_barTop BL_c): ruled out frames alone as 1-to-1 letters (BL in positions 1 and 4 fits no 4-letter French, German, or Latin month); multiple months remain compatible with TL_dd as highest-frequency symbol.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Ran many-to-one 4-gram simulated annealing (14,000 steps x 4 restarts) over FULL_HOMO, MARKS_RAW, and MARKS_MERGED in French, German, and Latin using repo lexicons lang/lexicons/{fr,de,la}.json.gz.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Compared all 7 solver configurations against 12 length-matched shuffled controls: French FULL_HOMO z=-0.61 (p=0.846), MARKS_RAW z=+0.17 (p=0.462), MARKS_MERGED z=+0.47 (p=0.385); German MARKS_RAW z=+0.95 (p=0.231), MARKS_MERGED z=-0.36 (p=0.769); Latin MARKS_RAW z=-0.78 (p=0.846), MARKS_MERGED z=-0.27 (p=0.692). No configuration beats shuffled controls.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "After the review of PR #3114, compared every line again with the archive images: BAR removed (show-through), second closing line added, frame 1200 read turned 90 degrees counter-clockwise, frames corrected in L02, L06, L09, L11, L12, L14, L15 and V02. 161 tokens, 81 distinct.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "All counts and the 7 solver configurations run again on the corrected transcription: French z=+1.43, +0.66, -0.15; German z=-0.11, +2.35 (p=0.077); Latin z=-1.11, -1.05. No configuration is significant against 12 shuffled controls.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Blind second reading by a separate Claude run that saw only the scans and the list of marks: same 161 glyphs and frames, 146 of 161 marks the same. After checking the 15 differences on the scans, six marks corrected (five dot to bigdot, one c to cdot); 82 distinct. All 7 solver configurations run again: French z=+1.10, +0.09, -0.15; German z=+0.48, +2.35 (p=0.077); Latin z=-0.52, -1.05. None is significant.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "none",
+    "method": "not solved",
+    "method_basis": "No geometric key survives in the packet, and simulated annealing across full tokens and marks-only projections in French, German, and Latin did not beat 12 length-matched shuffled controls (best z=+2.35, p=0.077, one of seven tests).",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "matched control",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "model": "solve_and_control.py (fr/de/la 4-gram from lang/lexicons)",
+      "file": "cipher_tokens.txt",
+      "tokens": 161,
+      "types": 82,
+      "tokens_per_type": 1.96,
+      "verdict": "fail",
+      "notes": "No solver configuration exceeded 12 length-matched shuffled controls (best [de] MARKS_MERGED z=+2.35, p=0.077, one of seven tests). Clear French baseline on 1198 = -3.7971 log10/4g; FULL_HOMO overfits both real (-3.3473) and shuffled (-3.3877) data."
+    },
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "catalogue #4595 vetting with Codex",
+        "date": "2026-12-07"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Missing geometric cipher key",
+        "blocker": "no-key-material",
+        "detail": "Packet frames 1195–1201 contain only a German nomenclator list (fol. 1070) and numeric key table (fol. 1071); no geometric key table survives with the letter."
+      },
+      {
+        "item": "Short, high-vocabulary ciphertext (161 tokens, 82 types, Chao1 ~135)",
+        "blocker": "too-short",
+        "detail": "Too few tokens per symbol (1.96) for ciphertext-only statistical recovery without overfitting."
+      },
+      {
+        "item": "Unverified doubtful glyph shapes",
+        "blocker": "not-attempted",
+        "detail": "Two AI readings compared (blind second reading, 23 Dec 2026); no human palaeographer has checked the edge attachments, the L11 sub-dot or the marks flagged ? in transcription.txt."
+      }
+    ],
+    "notes": "Full feature-level transcription (including 17 glyphs on the turned flap, frame 1200), clear French context, structural permutation tests, and reproducible matched-control solver committed. No plaintext claimed."
+  }
+}

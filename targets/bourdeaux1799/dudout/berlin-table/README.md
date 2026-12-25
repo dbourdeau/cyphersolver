@@ -51,10 +51,28 @@ March 1800 (inv. 256).
    agree on the six half-pages, 13 settled by the arbiter, `transcriptions/arbitrage-B256.tsv`) and two passes for the
    clear copy (`clairs/B256-copie-26-passe1.txt`, `-passe2.txt`; 11 differences, one settled on the image).
 4. **Cut of the held-out letter.** The six cipher half-pages chosen held the end of an earlier letter (0325R-0327L, its
-   heading outside the zone, no clear copy found) and then N° 26. By the rule fixed in the pre-registration, only N° 26
+   heading outside the zone; on 23 Dec 2026 its clear copy was found, see the next section) and then N° 26. By the rule fixed in the pre-registration, only N° 26
    was kept: hence 188 groups and the 40-word margin. One composite mark (`786=*`) is skipped by the script.
 5. P4 (N° 30): two lines of cipher on 0132R were not transcribed. A possible duplicate between inv. 256 and the 1800
    letters of inv. 363 was not checked; it would not change the verdict.
+
+## Added 23 December 2026: 0325R-0327L is the end of N° 27, already known in clear
+
+We had set these pages aside as "the end of an earlier letter", with no clear copy found. The clear copy is on the pages just before them: "N° 27, Berlyn 8 Maart 1800", scans 0323R-0325L. It is bound in the middle of the cipher letter, between cipher page 0323L and these pages, which end with Bourdeaux's signature.
+
+The frozen table (HIGH values) and the cipher transcription of 7 December, both unchanged, against that clear copy; bars of December (score 0.85, gap 0.30, 40 words):
+
+| part | decoded words | score | best of 200 permuted tables | same decode against N° 26 | by the bars |
+|---|---|---|---|---|---|
+| scan 0326, both pages (main) | 79 | **0.848** (67/79) | 0.368 | 0.278 | **failed**, by a hair |
+| all of 0325R-0327L (secondary) | 122 | **0.885** (108/122) | 0.325 | 0.270 | passed |
+
+- The main part misses the score bar by one word. The gap to the controls and to the wrong letter leaves no doubt that the passage is the end of N° 27.
+- Not blind on the clear side: the operating agent had looked through the clear copy, at reduced size, before writing the rule. It had not decoded the passage. Table and cipher were published on 7 December.
+- The clear copy was transcribed by two agents that did not see each other's work; both give the same scores. Rule and files were hashed locally before the copies, without a third-party timestamp.
+- Not done: the start of N° 27 in cipher (up to 0323L) is not transcribed, and no value was added to the table from this pair.
+
+Files: `verification_2026-12-23/` (protocol and held-out list in French, `HASHES.txt`). The `#` lines of the clear copies must be removed before running `scripts/mesure_berlin.py`.
 
 ## Table
 

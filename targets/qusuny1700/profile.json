@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "qusuny1700",
- "title": "Numeral cryptogram on the first page of a copy of al-Qusuni's tested remedies (Wellcome MS Arabic 449, f. 1a)",
+ "title": "Arabic words written as abjad numbers: a note on the first page of al-Qusuni's tested remedies (Wellcome MS Arabic 449, f. 1a) and coded words in three books of charms (BnF Arabe 2728, 2718, 2702)",
  "documents": [
   {
    "id": "f1a",
@@ -33,6 +33,96 @@
     "image_quality": "good",
     "notes": "111 unified full-page Eastern Abjad tokens across 12 lines: 97/98 read in upper block U_L01..U_L10 (incl. 10x-confirmed interlinear 6..^=kh and 20x-confirmed single 8=h on U_L07), 4/7 read in L_ING1 (?مر?ي?ه), and 6/6 read in L_ING2 (حصلبان)."
    }
+  },
+  {
+   "id": "ar2728",
+   "read": "read in part",
+   "shelfmark": "Paris, BnF, Arabe 2728, views 69-156 (ark btv1b110019013)",
+   "date": "17th century (BnF; Vajda thought it the hand of Arabe 2718, dated 1052 H / 1642-43)",
+   "year": 1642,
+   "country": "Egypt (probably)",
+   "route": "unknown (book of charms, no sender or recipient)",
+   "language": "Arabic",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the pages; some coded words stand in clear elsewhere in the same book."
+   },
+   "length": {
+    "tokens": 299,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "paris/signs_2728.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF, Gallica page images (1,400 px copies; full size for the pages named in the notes)",
+    "image_quality": "fair",
+    "notes": "71 coded entries (291 figures) and two unread groups of four, copied with the key known. Letters written in clear inside a coded word are in round brackets and are not counted."
+   }
+  },
+  {
+   "id": "ar2718",
+   "read": "read in part",
+   "shelfmark": "Paris, BnF, Arabe 2718, views 93, 94 and 202 (ark btv1b108844041)",
+   "date": "1052 H (1642-43)",
+   "year": 1642,
+   "country": "Egypt (probably)",
+   "route": "unknown (book of charms, no sender or recipient)",
+   "language": "Arabic",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the pages; the prayers are set phrases and Quran verses."
+   },
+   "length": {
+    "tokens": 371,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "paris/signs_2718.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF, Gallica page images (1,400 px copies; full size for the pages named in the notes)",
+    "image_quality": "fair",
+    "notes": "18 stretches (359 signs) and one of twelve signs around a blot, copied with the key known and with prayers expected. Many dots are left out by the scribe."
+   }
+  },
+  {
+   "id": "ar2702",
+   "read": "read in part",
+   "shelfmark": "Paris, BnF, Arabe 2702, views 23-132 (ark btv1b10884385d)",
+   "date": "16th century (Vajda)",
+   "year": 1550,
+   "country": "Egypt (probably)",
+   "route": "unknown (book of charms, no sender or recipient)",
+   "language": "Arabic",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the pages; some coded words stand in clear elsewhere in the same book."
+   },
+   "length": {
+    "tokens": 98,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "paris/signs_2702.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF, Gallica page images (1,400 px copies; full size for the pages named in the notes)",
+    "image_quality": "fair",
+    "notes": "17 coded titles and passages without dots (the title of view 60 has dots that do not follow the key; left out of the copy), copied with the key known; the full strings of the four unread ones are in passages_2702.tsv."
+   }
   }
  ],
  "system": {
@@ -57,12 +147,12 @@
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "notes": "Zero free parameters (unified Eastern Abjad across upper and lower blocks: LTR zeros, supralinear dots, or bottom loops _o=x10 / _oo=x100, plus theta=5). M_total=36 historical/loop hypotheses pre-registered and Bonferroni-accounted (p_bonf=0.0036)."
+  "notes": "Zero free parameters (unified Eastern Abjad across upper and lower blocks: LTR zeros, supralinear dots, or bottom loops _o=x10 / _oo=x100, plus theta=5). M_total=36 historical/loop hypotheses pre-registered and Bonferroni-accounted (p_bonf=0.0036). The Paris volumes use the same table with dots only: none = units, one = tens, two = hundreds, three = 1000 (paris/key_dots.tsv). Arabe 2718 often leaves the dots out and sometimes writes the wrong number; Arabe 2702 leaves them out, the unread title of view 60 apart, so an undotted digit there stands for three or four letters. Arabe 2702 view 92 prints that undotted key; Arabe 2595 view 51 states the dotted rule in words."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Checked Fihrist TEI (WMS_Arabic_449.xml: 'Fol. 1a. - recipes and a cryptogram', 17th century, Haddad/Biesterfeldt no. 84), Wellcome Catalogue API (bdd7p9r7), Wikimedia L0033664, DECODE, Cryptiana; no published decipherment found. Serikoff's printed catalogue (Brill 2005) not opened (the contributor cites its Appendix 3 no. 50; not checked).",
+   "where": "Checked Fihrist TEI (WMS_Arabic_449.xml: 'Fol. 1a. - recipes and a cryptogram', 17th century, Haddad/Biesterfeldt no. 84), Wellcome Catalogue API (bdd7p9r7), Wikimedia L0033664, DECODE, Cryptiana; no published decipherment found. Serikoff's printed catalogue (Brill 2005) not opened (the contributor cites its Appendix 3 no. 50; not checked). Paris volumes (24 Dec 2026): BnF online records and Vajda's typed notices do not mention the coded words; web searches in English, French and Arabic found no study of them; J.-Ch. Coulon's thesis (2013), French part, does not cite the three shelfmarks. The key itself is long in print (Hammer 1806, Arabic pp. 6-7; Mrayati et al., vol. 2, pp. 174-175).",
    "found": "not found",
    "used": false
   },
@@ -75,13 +165,18 @@
    "Wellcome IIIF API",
    "Python",
    "standalone ar-mamluk order-4 LM (OpenITI)",
-   "verify_2892.py"
+   "verify_2892.py",
+   "paris/decode.py",
+   "paris/control_2728.py",
+   "paris/check_2718.py",
+   "paris/check_2702.py"
   ],
   "models": [
-   "Google Gemini"
+   "Google Gemini",
+   "Anthropic Claude"
   ],
   "first_date": "2026-12-08",
-  "last_date": "2026-12-08"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -151,6 +246,51 @@
    "kind": "verification",
    "what": "Project review of PR #1513 (round 24): U_L01 checked on the Wellcome IIIF image (region crop): the dots above-left of ٤ and at the upper right of ٥ are there, so the contributor's نت stands. The Serikoff 'Appendix 3 no. 50' citation is not in the Fihrist TEI record (WMS_Arabic_449.xml gives 17th century, Haddad/Biesterfeldt no. 84, no Serikoff entry), so it is the contributor's and was not checked; the print was not seen. The lexical sweep is the contributor's and was not re-run. With the Decknamen and lexicon search done and nothing found, the three unidentified words are closed as open-codes (letters certain, word unknown) as the round-23 review allowed, the blot and the faint signs of the first lower run stay illegible, and the target is finished: read in part, 20 of 25 cipher words (0.80), read after matching with key from external sources.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Arabe 2728 paged through (168 views): 71 coded entries, 291 digits, on views 69-156. Arabe 2718: 371 signs on views 93, 94 and 202, twelve of them unread. Arabe 2702: 17 coded titles and passages, 98 signs. All copied by a model with the key known; no blind copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The dotted-digit key (none = units, one dot = tens, two = hundreds, three = 1000), stated in words in Arabe 2595 view 51 and printed without dots in Arabe 2702 view 92, applied to the three volumes. 70 of the 71 entries of 2728 give the reading letter for letter; the other has one digit too many.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Controls. 2728: 29 of 42 different words of three or more digits are in an Arabic word list; 5,000 shuffled digit keys average 3.8, best 17. 2718: 340 of 359 signs agree with the reading; the same letters shuffled reach 168 at best, other Arabic 145. 2702: 11 of 12 title strings covered by a list of title words; 4,000 shuffled keys, best 3. The unread signs of 2718 and 2728 and three unread strings of 2702 were left out. None is a blind test: the words were copied, and the 2702 list made, with the key known.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "The digit rows inside the charms of Arabe 2718 (views 122-141) and the string of view 52 tested for hidden text: no row gives a sentence. Two of them (views 122b and 126) beat their shuffled versions, but by less than the two Quran passages used as controls (2.8 and 2.7 against 4.3 and 3.9). They look like charm writing.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Print check: the key is printed in Hammer, Ancient Alphabets (London 1806), Arabic pp. 6-7, and in Mrayati, Meer Alam and at-Tayyan, vol. 2, pp. 174-175. No published reading of the coded words of 2728, 2718 or 2702 found (DECODE list of 30 Oct 2026, BnF records, Vajda's notices, Coulon's thesis, web searches). Coulon's 2021 chapter on the Book of Sharasim not seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Claims review by a separate model reader, then a recount: a wrong dot count is now a fault too (paris/words_2718.py), and a seven-sign group before the blot of view 93, dropped in the first copy, was restored from the image. Arabe 2718 went from 73 of 93 to 65 of 94 words.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -192,26 +332,34 @@
    "transcription"
   ],
   "first_break": true,
-  "fraction_read": 0.8,
+  "fraction_read": 0.784,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 20 of 25 cipher words sure (holes: the header نت, رزيقم, the blot [?], كوزوت, and the first lower run ?مر?ي?ه); 107 of 111 numeral tokens have a value (0.964 by tokens)",
+  "fraction_read_source": "Words written in cipher: Wellcome leaf 20 of 25 (reading.md), Arabe 2728 72 of 76, Arabe 2718 65 of 94, Arabe 2702 14 of 23 (paris/count_words.py); together 171 of 218. By signs the Wellcome leaf has 107 of 111 numeral tokens with a value (0.964).",
   "verification": [
    "historical consistency"
   ],
-  "provenance": "contributed",
+  "provenance": "mixed",
   "credits": [
    {
     "who": "impossiblebearclaw",
     "role": "solution",
     "note": "Unified zero-parameter Eastern Abjad key recovery and statistical validation for Wellcome MS Arabic 449, f. 1a.",
-    "date": "2026-12-08"
+    "date": "2026-12-08",
+    "covers": "Wellcome MS Arabic 449"
    },
    {
     "who": "impossiblebearclaw",
     "role": "transcription",
     "note": "Dual-pass transcription, 10x/20x paleographic audit, and bottom-loop de-collapse for Wellcome MS Arabic 449, f. 1a.",
-    "date": "2026-12-08"
+    "date": "2026-12-08",
+    "covers": "Wellcome MS Arabic 449"
+   },
+   {
+    "who": "bourdeau",
+    "role": "solution",
+    "covers": "BnF Arabe 2728, 2718 and 2702",
+    "note": "Paris volumes read with the known key in this project's sweep of the BnF Arabic scans, 23-24 Dec 2026 (model readings)."
    }
   ],
   "gaps": [
@@ -224,9 +372,27 @@
     "item": "3 mechanically decoded upper strings lacking lexical parallels: U_L01 (نت), U_L02 (رزيقم), U_L03-U_L04 (كوزوت)",
     "blocker": "open-codes",
     "detail": "Lexical, not a key problem: every letter's abjad value is certain but the words are not identified. 25x check (PR #1513, confirmed on the image in review): U_L01 is 5. 4.. = نت, not a plain number ٤٥٠; whether it is the abjad number 450 or a scribal abbreviation is open. Contributor's search of OpenITI, Arabic, Persian and Ottoman lexica and Decknamen lists for رزيقم, كوزوت and [*]كوزوت found nothing. Left: a specialist reader of Arabic alchemical cover names, and the printed lexica not online."
+   },
+   {
+    "item": "Arabe 2728: two groups 5 1 1 5 (view 151); the word for 'oven' (view 150) and 'egg' (view 69) not certain",
+    "blocker": "open-codes",
+    "detail": "The first occurs only there, perhaps in place of names; 'oven' depends on one or two dots; 'egg' has one digit too many."
+   },
+   {
+    "item": "Arabe 2718: twelve signs around a blot (view 93 right)",
+    "blocker": "illegible",
+    "detail": "The first seven are perhaps \"with your favours\", with two digits wrong; one sign lies under the blot and the four after it give no word."
+   },
+   {
+    "item": "Arabe 2702: coded titles of views 60, 73 right and 129, and a phrase on view 36",
+    "blocker": "open-codes",
+    "detail": "Each occurs once, without dots, or (view 60) with dots that do not follow the key. View 73 would spell \"for lice\" or \"for killing\", but the text supports neither; view 129 also has an unclear sign."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "paris/key_dots.tsv"
+  ],
   "texts": [
    {
     "doc": "f1a",
@@ -250,12 +416,97 @@
      "date": "2026-12-08",
      "note": "Read as sentences against translation.md: upper 10-line block builds a coherent classical Arabic alchemical silver-mercury amalgamation recipe (sal ammoniac, corrosive sublimate, silver/al-qamar, mercury/al-abd, talqim, grinding together) and lower L_ING2 decodes deterministically to rosemary (hasalban, 3 dirhams) in a clear urinary-retention plaster recipe; 4 illegible tokens (?) and 3 unattested upper strings remain marked as holes (20/25 cipher words sure, read_share 0.8000). Model-only self-review; not independent and no manual human check."
     }
+   },
+   {
+    "doc": "ar2728",
+    "label": "BnF Arabe 2728: coded titles and words, views 69-156",
+    "transcription": "paris/signs_2728.txt",
+    "decryption": "paris/decode_2728.txt",
+    "reading": "paris/reading_2728.md",
+    "translation": "paris/translation_2728.md",
+    "state": "read in part",
+    "language": "ar",
+    "read_share": 0.947,
+    "summary": "A book of charms that writes the subject of many of its chapters in digits: love, binding the tongue, sleep, separation, bleeding, Saturn. A few words inside the recipes are coded too.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 76,
+    "holes": 4,
+    "reading_review": {
+     "reader_kind": "model",
+     "independent": true,
+     "grade": "B",
+     "by": "PR review of #3589 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "note": "All 71 entries read as Arabic: ordinary words that fit the charm beside them, many in clear elsewhere in the book. Single words and short titles, not running text. By a model; no reader of Arabic has checked it."
+    }
+   },
+   {
+    "doc": "ar2718",
+    "label": "BnF Arabe 2718: prayers in digits, views 93, 94 and 202",
+    "transcription": "paris/signs_2718.txt",
+    "decryption": "paris/decode_2718.txt",
+    "reading": "paris/reading_2718.md",
+    "translation": "paris/translation_2718.md",
+    "state": "read in part",
+    "language": "ar",
+    "read_share": 0.691,
+    "summary": "Four short prayers to be written as charms: for archery, for facing kings and judges, against snakes and scorpions, and against bedbugs. Three of them quote the Quran.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 94,
+    "holes": 29,
+    "reading_review": {
+     "reader_kind": "model",
+     "independent": true,
+     "grade": "B",
+     "by": "PR review of #3589 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "note": "Read whole: running Arabic prayers with three Quran verses, clear in sense. 29 of 94 words are holes, most of them miswritten by the scribe in phrases that are well known. By a model; no reader of Arabic has checked it."
+    }
+   },
+   {
+    "doc": "ar2702",
+    "label": "BnF Arabe 2702: coded chapter titles, views 23-132",
+    "transcription": "paris/signs_2702.txt",
+    "decryption": "paris/decode_2702.txt",
+    "reading": "paris/reading_2702.md",
+    "translation": "paris/translation_2702.md",
+    "state": "read in part",
+    "language": "ar",
+    "read_share": 0.609,
+    "summary": "A 16th-century book of charms that hides some chapter titles, most of them on love and desire, in digits without dots.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 23,
+    "holes": 9,
+    "reading_review": {
+     "reader_kind": "model",
+     "independent": true,
+     "grade": "B",
+     "by": "PR review of #3589 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "note": "Real title words, each fitting its charm. The key alone does not fix them, because without dots a digit is three or four letters. By a model; no reader of Arabic has checked it."
+    }
    }
   ],
   "codes_open": {
    "open": 4,
    "total": 111,
    "tokens_open": 4
-  }
+  },
+  "parts": [
+   {
+    "label": "Wellcome MS Arabic 449, f. 1a",
+    "records": "Wellcome MS Arabic 449",
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "The public abjad table was found to fit the page; 20 of 25 cipher words (impossiblebearclaw)."
+   },
+   {
+    "label": "BnF Arabe 2728, 2718 and 2702",
+    "records": "BnF Arabe 2728, 2718, 2702",
+    "method": "read with known key",
+    "extent": "partial",
+    "basis": "The key is written in Arabe 2702 itself (view 92), stated in words in Arabe 2595 (view 51) and long in print; 151 of 193 cipher words."
+   }
+  ]
  }
 }

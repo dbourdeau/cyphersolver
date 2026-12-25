@@ -1,0 +1,39 @@
+{
+ "methode": "Lecture visuelle de s1.png et s2.png, agrandissements ffmpeg et canal rouge. Aucun mot cherché. Coordonnées en pixels des images fournies. Résolution d'origine faible : chaque marque ne couvre que quelques pixels réels.",
+ "signes": {
+  "s1": [
+   {"rang":1,"etiquette":"A","x":[1465,1665],"description":"I à deux empattements : barre oblique épaisse en haut, tige verticale, barre épaisse en bas"},
+   {"rang":2,"etiquette":"B","x":[1130,1285],"description":"H : deux montants verticaux, UNE traverse oblique montant vers la droite"},
+   {"rang":3,"etiquette":"C","x":[845,1075],"description":"V : deux branches jointes en bas, une boucle à gauche du haut de la branche gauche, une boucle en haut de la branche droite oblique"},
+   {"rang":4,"etiquette":"B","x":[595,755],"description":"même H à une traverse que le rang 2"},
+   {"rang":5,"etiquette":"D","x":[300,445],"description":"H à DEUX traverses obliques parallèles"}
+  ],
+  "s2": [
+   {"rang":1,"etiquette":"E","x":[1180,1535],"description":"croix : montant vertical coupé sous le milieu par une longue oblique montant vers la droite"},
+   {"rang":2,"etiquette":"D","x":[915,1135],"description":"H à DEUX traverses obliques, plus épaisses et serrées qu'en s1, mais jour clair visible entre elles"},
+   {"rang":3,"etiquette":"C","x":[470,855],"description":"V à deux boucles, comme en s1 rang 3"}
+  ],
+  "memes_formes": {"B":["s1-2","s1-4"],"C":["s1-3","s2-3"],"D":["s1-5","s2-2"],"seules":{"A":"s1-1","E":"s2-1"}},
+  "exclus_ou_douteux": ["s1 : point noir vers x=1430 y=520, entre A et B : rattachement indécidable (ponctuation, ou partie d'un signe)","s1 : petit ovale et virgule à l'extrême gauche (x<205), et tracés à droite de A : pris pour de l'écriture courante","s2 : groupe à gauche de C (x<490) avec point, et tracés à droite de E : pris pour de l'écriture courante"]
+ },
+ "marques": {
+  "s1": [
+   {"rang":1,"au_dessus_de":"s1-1 (A)","position":"nette","forme":"petit trait oblique en haut à droite, tige fine descendante, base élargie en cuvette ou petite boucle ; tache pâle isolée à gauche en haut (x=1437 y=130)","variantes":[{"lettre":"ک / ك","confiance":0.35},{"lettre":"ط","confiance":0.25},{"lettre":"گ","confiance":0.1},{"lettre":"ظ (si la tache est un point)","confiance":0.1},{"lettre":"ل","confiance":0.1}],"confiance_globale":"faible"},
+   {"rang":2,"au_dessus_de":"s1-2 (B)","position":"assez nette, décalée vers la gauche du signe","forme":"simple trait oblique, presque droit, du haut droit au bas gauche","variantes":[{"lettre":"ا (penché)","confiance":0.4},{"lettre":"ر","confiance":0.4},{"lettre":"د","confiance":0.05},{"lettre":"ز (point non vu)","confiance":0.05}],"confiance_globale":"moyenne-faible"},
+   {"rang":3,"au_dessus_de":"s1-3 (C)","position":"nette, entre les deux branches","forme":"petite tête sombre en haut, descente vers la gauche, puis arc ouvert à droite finissant en bas à droite","variantes":[{"lettre":"ح","confiance":0.35},{"lettre":"ع","confiance":0.25},{"lettre":"ج / چ / خ (points non vus)","confiance":0.2},{"lettre":"غ (point non vu)","confiance":0.05},{"lettre":"ء","confiance":0.05}],"confiance_globale":"moyenne pour la famille ح/ع, faible pour la lettre"},
+   {"rang":4,"au_dessus_de":"s1-4 (B)","position":"nette","forme":"trait vertical qui se courbe en bas vers la gauche, sans tête","variantes":[{"lettre":"ر","confiance":0.65},{"lettre":"ز (point non vu)","confiance":0.1},{"lettre":"د","confiance":0.1},{"lettre":"ا","confiance":0.05},{"lettre":"و","confiance":0.05}],"confiance_globale":"moyenne"},
+   {"rang":5,"au_dessus_de":"s1-5 (D)","position":"nette","forme":"angle ouvert à gauche : court trait supérieur, pointe à droite, long trait vers le bas gauche ; petites taches verdâtres au-dessus, sans doute pas de la même encre","variantes":[{"lettre":"د","confiance":0.55},{"lettre":"و","confiance":0.15},{"lettre":"ر","confiance":0.12},{"lettre":"ذ (si la tache est un point)","confiance":0.1}],"confiance_globale":"moyenne"}
+  ],
+  "s2": [
+   {"rang":1,"au_dessus_de":"s2-1 (E)","position":"assez nette, au-dessus de la moitié droite","forme":"accolade } : crochet en haut à gauche, trait descendant, saillie à droite aux deux tiers, retour vers le bas gauche","variantes":[{"lettre":"د","confiance":0.3},{"lettre":"و","confiance":0.2},{"lettre":"ر","confiance":0.15},{"lettre":"ی","confiance":0.1},{"lettre":"ه","confiance":0.05},{"lettre":"ء","confiance":0.05}],"confiance_globale":"faible"},
+   {"rang":2,"au_dessus_de":"s2-2 (D)","position":"nette","forme":"comme un 7 : court trait supérieur, tête épaisse à droite, long trait vers le bas gauche ; aucun jour visible dans la tête","variantes":[{"lettre":"د","confiance":0.45},{"lettre":"و (tête empâtée)","confiance":0.3},{"lettre":"ر","confiance":0.15}],"confiance_globale":"moyenne"},
+   {"rang":3,"au_dessus_de":"s2-3 (C)","position":"nette, entre les deux branches","forme":"petite boucle pâle avec un bras relevé à droite, puis queue verticale descendante, presque détachée","variantes":[{"lettre":"م","confiance":0.55},{"lettre":"ع","confiance":0.1},{"lettre":"ه","confiance":0.08},{"lettre":"و","confiance":0.07},{"lettre":"ح","confiance":0.05}],"confiance_globale":"moyenne-faible"}
+  ]
+ },
+ "comparaisons_a_posteriori": [
+  "D (s1-5 et s2-2) : marques de tracé très proche, د plausible dans les deux",
+  "C (s1-3 et s2-3) : même signe noir, mais marques de tracé nettement différent",
+  "B (s1-2 et s1-4) : marques proches, l'une droite et l'autre courbe ; ر est la seule lecture forte commune, sans preuve que ce soit la même lettre"
+ ],
+ "reserve": "Les confiances sont des estimations à l'œil, non calibrées ; le reste jusqu'à 1 correspond à une autre lettre ou à un tracé non alphabétique."
+}

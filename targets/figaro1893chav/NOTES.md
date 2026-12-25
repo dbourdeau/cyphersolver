@@ -20,7 +20,7 @@ All 13 letter assignments in the original May table satisfy this rule. Of 14,950
 
 ## What the figures do
 
-The proposed values 1 = M, 3 = C and 4 = X agree with replacing A, I and O by their vowel numbers. Applying that idea to 2 predicts G for E. This fails in JAM, PEN and BIEN. The [replay table](key.tsv) retains May’s 2 = J on both dates. The three proposed June N values are editorial changes.
+The proposed values 1 = M, 3 = C and 4 = X agree with replacing A, I and O by their vowel numbers. Applying that idea to 2 predicts G for E. This fails in JAM, PEN and BIEN, but it would give ELOIG, the start of *éloignés*. No single value of 2 fits all its places (Brice Dudout, issue #3510). The [replay table](key.tsv) retains May’s 2 = J on both dates. The three proposed June N values are editorial changes.
 
     30 May    SANTE REVI VITE TAIME PL Q JAM TOU PEN VEUX BAIS CARE
     2 June    COM SOM ELOIJ PEJ S CES A BIEJ DOU BAI
@@ -50,7 +50,7 @@ Double brackets mark the cipher. Square brackets mark all expansions and uncerta
 ## Escalation
 
 - [x] siblings: Compared all three indexed Chav notices including the 6 June echo.
-- [x] clear-pages: Compared the clear text of the clippings. Gallica refused the earlier full-issue request, so the exact edges of the notices could not be checked there.
+- [x] clear-pages: Compared the clear text of the clippings. Gallica refused the earlier full-issue request. On 24 December 2026 the full page of 2 June was opened (issue #3510 and its review): the notice is one line between two rules, with nothing missing before or after it. The edges of the notice of 30 May were not checked.
 - [x] known-keys: Compared Müller’s system register and the Étoile alphabet. Neither gives the Chav table.
 - [x] print: Checked the dated notices, solution lists and literature in PRIOR_ART.md.
 - [x] key-rebuild: Enumerated all four-letter omissions and checked the proposed vowel numbering.

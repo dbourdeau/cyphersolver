@@ -17,3 +17,7 @@ The reader is a model (Claude Sonnet); this is AI work throughout, not checked b
 
 Notes on this page (the reader's, translated from French; « (hist.) » guesses of the reader about events are history and not text, and are left out here):
 - Clear stretches: « pruissische », « tot het aangaan van die », « hebben dat die souverein », « gouvernement van Frankrijk », « zijn systema van neutraliteit » (his system of neutrality), « verklaard moet hebben », « om die zelfde reden buiten », « houden ». The most legible piece. Doubtful: « geworden als niet »; « be sluit en » = besluiten.
+
+## Clear copy paired (23 Dec 2026)
+
+This page is the end of N° 31 (6 Jun 1798). Its text is in the chancery clear copy on v0308 right, v0309 left, `cleartext_n31.txt`. The partial reading above was made before the pairing and is unchanged; `decryption_v0311.txt` is now the output of table v4.

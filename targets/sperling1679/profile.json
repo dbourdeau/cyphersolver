@@ -352,7 +352,9 @@
    "date": "2026-12-14",
    "kind": "verification",
    "what": "Replay overlay (replay/replay_malmo.py reads transcription_fixes_image_only.tsv): 5873 00120R L01 last group 3 -> 300 (så) and L03 19 -> 190 (ko, with 255 on L04 koos), each read by one lay reader on the Riksarkivet image copying a boxed number without seeing the proposal (control 303 read '30', the box clipped it); 5873 00121L L24 måge{+n} -> måge and 5974 00212R L04 dher{+u}ti -> dheruti, removals of editorial supplied-letter marks by the key (no image check). 454 -> 458 of 480 cipher words (94.6% -> 95.4%): the target crosses 95% by four words on two single-reader digit reads and two mark removals, so the state stays read in part. By William L. L. Williams V (with Google Gemini and Claude).",
-   "technique": ["key matching"],
+   "technique": [
+    "key matching"
+   ],
    "result": "partial"
   },
   {
@@ -380,24 +382,23 @@
    "kind": "verification",
    "what": "Review round 21 (PR #3011, AI agent review): replay rerun (469 of 482 words, 97.3%); glosses and figures sampled on five full-size scans, all as given; 72 = bå found glossed on 00131R L02 (262.45.136.72.85 = pläga både) and added to glossed_attestations_v4.tsv, so 26 of the 40 codes are attested and 14 remain unglossed (247 glossed codes). No key value or reading changed.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-22", "kind": "transcription", "what": "At the write-up (AI agent for the maintainers, not the contributor): a cipher passage of catalogue 5891 that had been left out was found on 00173L, two lines of 32 groups about ten lines above the known one. The unchanged key v4 gives 12 of 12 words, every code with a direct gloss: så myckit mer confirmerar at de hafva någon desein på dhenne sidan. Total now 481 of 494. The pages of the other five letters were looked over for further passages; none found.", "result": "worked"},
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1466 tokens, 225 types, sv-modern order 4: reading -2.808 per letter; random keys -5.211 (z 11.1); key annealed onto shuffled ciphertext best -3.117 (mean -3.161, z 15.3); annealer on the real text -3.035. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-22", "model": "sv-modern", "file": "validation.tsv", "tokens": 1466, "types": 225, "tokens_per_type": 6.52, "score": -2.808, "nulls": {"random keys": {"n": 200, "mean": -5.211, "sd": 0.217, "max": -4.683, "z": 11.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.161, "sd": 0.023, "max": -3.117, "z": 15.3, "p": 0.1429}}, "power": -3.035, "verdict": "pass", "notes": "claimed per-occurrence score -2.808; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.035"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Syllabary rebuilt from the chancery's interlinear decipherments of 27 System 3 leaves in the same volume (10 original plus 17 added on 21 Dec 2026; 247 directly glossed codes, 14 remaining unglossed non-numeral codes filled by alphabetical position, 1 literal numeral 6), checked by a frozen one-shot held-out test on 00153L + 00161R-00162L (z +12.71, 0/200 controls, lex 0.3387 vs bar 0.35 -> NOT VALIDATED), and replayed across all six bare letters (469/482 = 97.3%; five letters 96.3%-100.0%, #5973 49/52 = 94.2%).",
+  "method_basis": "Syllabary rebuilt from the chancery's interlinear decipherments of 27 System 3 leaves in the same volume (10 original plus 17 added on 21 Dec 2026; 247 directly glossed codes, 14 remaining unglossed non-numeral codes filled by alphabetical position, 1 literal numeral 6), checked by a frozen one-shot held-out test on 00153L + 00161R-00162L (z +12.71, 0/200 controls, lex 0.3387 vs bar 0.35 -> NOT VALIDATED), and replayed across all six bare letters (481/494 = 97.4%; five letters 96.3%-100.0%, #5973 49/52 = 94.2%).",
   "first_break": true,
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "contemporary decipherment",
-   "matched control"
-  ],
+  "verification": ["contemporary decipherment", "matched control", "statistical test"],
   "provenance": "contributed",
-  "fraction_read": 0.973,
+  "fraction_read": 0.974,
   "key_file": "key_sperling1679_v4.tsv",
   "credits": [
    {
@@ -413,6 +414,13 @@
     "note": "the Swedish chancery's interlinear decipherments of 27 other Sperling System 3 dispatches in the same volume",
     "date": "1678-1679",
     "source": "https://lbiiif.riksarkivet.se/arkis!R0003391/manifest"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-23",
+    "note": "key v4 tested unchanged on images 134, 142R, 152R and 157L (hand_images_2312/), then compared with the glossed copies on 135R-136R and 158L; proposed values not applied; with Claude agents",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3280"
    },
    {
     "who": "williamsv",
@@ -432,6 +440,98 @@
     "item": "14 non-numeral codes (plus literal 6) used in the six bare letters still without a direct chancery gloss (code_evidence_v4.tsv; down from 40 in v3)",
     "blocker": "open-codes",
     "detail": "two of the 14 (145=gr några, 317=ud eludera) also decoded cleanly in the unseen blind holdout 00162L; #5872, #5891, and #5873 exceed 95% even when all 14 unglossed codes are counted as holes"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "catalogue_5871",
+    "label": "Catalogue #5871, Malmö, 4 Nov 1678 (00108R-00109L)",
+    "transcription": "texts/transcription_5871.txt",
+    "decryption": "texts/decryption_5871.txt",
+    "reading": "texts/reading_5871.md",
+    "translation": "texts/translation_5871.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3067 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Swedish as sentences against the replayed key output and the English: it construes, with the holes and corrected slips marked. 66 of 68 cipher words. The figures were sampled on the scans in the review of PR #3011, not again here."},
+    "language": "sv",
+    "state": "read",
+    "read_share": 0.971,
+    "cipher_words": 68,
+    "holes": 2,
+    "summary": "Reports that the King of Denmark ignores the Elector's parole and sent twelve ships to intercept Count Königsmarck, and urgently requests artillerymen, munitions, and light 3- and 6-pounders for Malmö."
+   },
+   {
+    "doc": "catalogue_5872",
+    "label": "Catalogue #5872, Malmö, 13 Nov 1678 (00101R-00102L)",
+    "transcription": "texts/transcription_5872.txt",
+    "decryption": "texts/decryption_5872.txt",
+    "reading": "texts/reading_5872.md",
+    "translation": "texts/translation_5872.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3067 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Swedish as sentences against the replayed key output and the English: it construes, with the holes and corrected slips marked. 13 of 13 cipher words. The figures were sampled on the scans in the review of PR #3011, not again here."},
+    "language": "sv",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 13,
+    "holes": 0,
+    "summary": "Reports that Danish detachments are watching to prevent Charles XI from sending reinforcements into Malmö."
+   },
+   {
+    "doc": "catalogue_5873",
+    "label": "Catalogue #5873, Malmö, 27 Dec 1678 (00120R-00121L)",
+    "transcription": "texts/transcription_5873.txt",
+    "decryption": "texts/decryption_5873.txt",
+    "reading": "texts/reading_5873.md",
+    "translation": "texts/translation_5873.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3067 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Swedish as sentences against the replayed key output and the English: it construes, with the holes and corrected slips marked. 252 of 257 cipher words. The figures were sampled on the scans in the review of PR #3011, not again here."},
+    "language": "sv",
+    "state": "read",
+    "read_share": 0.981,
+    "cipher_words": 257,
+    "holes": 5,
+    "summary": "Reports severe Danish foraging and plundering across Skåne, spreading sickness and cash exhaustion in the Malmö garrison at Christmas 1678, emergency half-month rations issued to officers, and an upcoming dispatch via the Lübecker troopers."
+   },
+   {
+    "doc": "catalogue_5891",
+    "label": "Catalogue #5891, Malmö, 29 Mar 1679 (00172R-00173L)",
+    "transcription": "texts/transcription_5891.txt",
+    "decryption": "texts/decryption_5891.txt",
+    "reading": "texts/reading_5891.md",
+    "translation": "texts/translation_5891.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3067 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Swedish as sentences against the replayed key output and the English: it construes, with the holes and corrected slips marked. 11 of 11 cipher words in the part then transcribed (23 with the passage added at the write-up, which this review did not see). The figures were sampled on the scans in the review of PR #3011, not again here."},
+    "language": "sv",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 23,
+    "holes": 0,
+    "summary": "Says that some news confirms all the more that the Danes have a design on this side, and expects his emissary back from Lübeck with the present wind."
+   },
+   {
+    "doc": "catalogue_5973",
+    "label": "Catalogue #5973, Malmö, 25 May 1679 (00207R-00208L)",
+    "transcription": "texts/transcription_5973.txt",
+    "decryption": "texts/decryption_5973.txt",
+    "reading": "texts/reading_5973.md",
+    "translation": "texts/translation_5973.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3067 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Swedish as sentences against the replayed key output and the English: it construes, with the holes and corrected slips marked. 49 of 52 cipher words. Read in part. The figures were sampled on the scans in the review of PR #3011, not again here."},
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.942,
+    "cipher_words": 52,
+    "holes": 3,
+    "summary": "Reports Danish reluctance to negotiate via sub-delegates ahead of his departure for Lund with Sven Erlandsson, and advises deploying arriving Pomeranian troops to garrison planned towns before peace talks formally open."
+   },
+   {
+    "doc": "catalogue_5974",
+    "label": "Catalogue #5974, Malmö, 1 Jun 1679 (00212R-00213R)",
+    "transcription": "texts/transcription_5974.txt",
+    "decryption": "texts/decryption_5974.txt",
+    "reading": "texts/reading_5974.md",
+    "translation": "texts/translation_5974.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3067 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Swedish as sentences against the replayed key output and the English: it construes, with the holes and corrected slips marked. 78 of 81 cipher words. The figures were sampled on the scans in the review of PR #3011, not again here."},
+    "language": "sv",
+    "state": "read",
+    "read_share": 0.963,
+    "cipher_words": 81,
+    "holes": 3,
+    "summary": "Assesses Danish negotiating tactics at Lund (Count Anton of Aldenburg and Jens Juel), plans leverage on proposed garrison places and diplomatic titles, and aims to avoid French ambassadorial mediation over trifles."
    }
   ]
  }

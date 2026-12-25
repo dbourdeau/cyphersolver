@@ -1,0 +1,224 @@
+{
+ "schema_version": 1,
+ "target": "ahsedena1914",
+ "title": "Mexican Army telegrams in four shifted alphabets, one telegram to a key, 1914-1919 (AHSEDENA, XI/481.5)",
+ "documents": [
+  {
+   "id": "73-p047",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/73, PDF p. 47",
+   "date": "22 June 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Guadalajara -> Empalme",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Empalme"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 84,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/73-p047.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_73.pdf#page=47",
+    "image_quality": "good",
+    "notes": "Typed copy. Read from the scan by an AI model and compared with it again by a second agent and for this folder; the maintainers also compared it in the review of issue #3298. One group is struck out in ink and not counted. No letters are written over or under the numbers."
+   }
+  },
+  {
+   "id": "316_1-p081",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 81",
+   "date": "15 February 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Túxpam -> Veracruz",
+   "places": {
+    "from": "Túxpam",
+    "to": "Veracruz"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 78,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/316_1-p081.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=81",
+    "image_quality": "fair",
+    "notes": "Pencil on a telegraph form, with letters under the lines, many of them faint. The writer put 1915; the stamp is of February 1916 and the form was printed on 11 November 1915. The end is missing. The author compared the 78 numbers with the scan on 24 Dec 2026 and differed in one (the last of line 6: 25, here 23)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four runs of the alphabet a to z over 1-26, 27-52, 53-78 and 79-100. Starting letters: 73-p047, v o e s; 316_1-p081, v w l r.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 38,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Not found on 23 Dec 2026 in this repository as cloned that day (every targets/*/profile.json and catalogue.json searched for the shelfmark) or in its issues and pull requests through #3261 (copy of 22 Dec), in the online catalogue records of CEHM-Carso, or by keyword in the OCR text of a short list of printed works (the Libro Rojo on Columbus, Barragán's Historia del Ejército y de la Revolución Constitucionalista, Matute, Ulloa). Not checked: DECODE and Cryptiana live, HCPortal, Isidro Fabela's Documentos históricos de la Revolución Mexicana, R. Narváez's articles and book on Mexican keys.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Bernardo Montalvo directed the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Node.js search over the four starting letters, scored with Spanish quadgrams"
+  ],
+  "models": [
+   "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Search over the four starting letters of the table, scored with Spanish quadgrams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Exhaustive search on the first 42 groups alone gives the same key; the other 42 groups score -1.632; best of 2000 keys with random starting letters -5.831, best of 2000 shuffled keys -6.399.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Search over the starting letters of the four runs, scored with Spanish letter sequences; repeated by the contributor on the first 42 groups alone.",
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": 0.906,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "29 of 32 cipher words with every letter from the keys as written (20 of 20 and 9 of 12).",
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Contributor check, not docs/_validate.py: see verification/73-p047_MEASURE.txt."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "montalvo",
+    "role": "new cipher with solution",
+    "note": "Issue #3298: found the telegram; transcription, key and reading, made with Claude. Zenodo 10.5281/zenodo.25549248, CC BY 4.0. Issue #3265 and PR #3509: the same for 316_1-p081, Zenodo 10.5281/zenodo.25546103, CC BY 4.0.",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "316_1-p081: villistas and urge, one or two letters; the end of the text",
+    "blocker": "no-key-material",
+    "detail": "The form has 60 where villistas needs 37 or 53, and 12 23 twice in urge; the last word is cut at the foot of the sheet and the next sheet was not found."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "73-p047",
+    "label": "Telegram of 22 June 1916, PDF p. 47",
+    "transcription": "transcriptions/73-p047.txt",
+    "decryption": "texts/73-p047_decryption.txt",
+    "reading": "texts/73-p047_reading.md",
+    "translation": "texts/73-p047_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1,
+    "cipher_words": 20,
+    "holes": 0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Diéguez tells Estrada that the Ministry of War has informed him that, in case of war with the United States, he, Diéguez, will take command of the forces in that State (Sonora). Sent the day after the fight at Carrizal.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3438 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "One continuous Spanish sentence that follows from the committed key and groups with no letter changed, and joins the clear words before it (\"Me han comunicado de la Secretaría de Guerra y Marina que\"). The 84 groups were compared with the scan in the review of issue #3298."
+    }
+   },
+   {
+    "doc": "316_1-p081",
+    "label": "Telegram of 15 February 1916, PDF p. 81",
+    "transcription": "transcriptions/316_1-p081.txt",
+    "decryption": "texts/316_1-p081_decryption.txt",
+    "reading": "texts/316_1-p081_reading.md",
+    "translation": "texts/316_1-p081_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.75,
+    "cipher_words": 12,
+    "reading_review": {"grade": "B", "by": "PR review of #3509 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "A connected Spanish sentence up to the cut end. Holes: villistas (one wrong letter), urge (rg written twice) and the cut gobi. The numbers were looked at on the scan; in lines 3 and 4 the letters of the time cover several of them."},
+    "holes": 3,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "The commander at Túxpam holds that five hundred Villistas will not attack the town, but says that the Government should send something, on the lost end of the sheet, to avoid unpleasant events."
+   }
+  ],
+  "key_file": "keys/73-p047.tsv",
+  "notes": "No image in the repository. The scan is linked."
+ }
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "n": 0,
+  "title": "British transport report, three-letter code, Oct 1915 (RZ 201/2589)",
+  "verdict": "reject",
+  "changes": "Moved to held.json.",
+  "evidence": "Image 059: two messages (19 + 18 groups), not one; the analysts' interlinear gloss gives a word or role to every group (transport, ship name, with troops leave, port of departure, for, port of arrival = Salonik, speed twelve/sixteen knots). Groups quoted match the image."
+ },
+ {
+  "n": 1,
+  "title": "KN Berlin to Reinebeck, Galatz, Aug 1916",
+  "verdict": "ok",
+  "changes": "none",
+  "evidence": "reb-01 (image 016, A 21354) checked group by group: 46 groups, all as transcribed; image 015 covering note. No clear text on 014-017. No SBi, Code 75 or Stockholm-1918 group in common beyond chance; no catalogue overlap (2 groups max)."
+ },
+ {
+  "n": 2,
+  "title": "KN ten-letter code words, Aug 1916",
+  "verdict": "corrected",
+  "changes": "Doubtful letters of knb-01 noted in vetting.seen.extent.",
+  "evidence": "Image 005 covering note (5.8.1916, Stockholm Nr. 753, A 20775) and 006 checked; 14 words as transcribed save three doubtful letters. Only knb-01 checked."
+ },
+ {
+  "n": 3,
+  "title": "General Staff to military attaché Madrid, 8 Feb 1917",
+  "verdict": "ok",
+  "changes": "none",
+  "evidence": "Image 045: Pol. 13584, 8 Febr. 1917, v. Hülsen, Madrid Nr. 147, A 4497, office note \"39 Orig. Zifferngruppen\"; all 39 groups as transcribed. 044 and 046 hold no clear text of it."
+ },
+ {
+  "n": 4,
+  "title": "General Staff to Steinwachs, June 1917 - Jan 1918",
+  "verdict": "ok",
+  "changes": "Prior-art note strengthened (the repository decodes the same channel for Dec 1916 - Feb 1917).",
+  "evidence": "Sample: pol-16975 (20265 image 066) 74 groups as transcribed; 065 and 067 no clear text; 20268/039 and 20269/215 fetched, not compared group by group. Overlap with SBi groups 7 against 3.4 for random controls: no identity. 6,218 groups not rechecked."
+ },
+ {
+  "n": 5,
+  "title": "General Staff to Adelmann/Steinwachs, Apr-May 1918 (72617)",
+  "verdict": "corrected",
+  "changes": "\"closing with the Pol. number\" limited to three of five telegrams.",
+  "evidence": "Image 097 (Pol. 26406, 25.4.1918, for Graf Adelmann, Stockholm No. 716): 33 groups as transcribed; it ends 65406, not 26406. 59294 (SBi \"Verlust(e)\") occurs once; one shared group is chance (0.2 expected)."
+ },
+ {
+  "n": 6,
+  "title": "urachi telegrams to v. Giese, Jul-Oct 1918",
+  "verdict": "reject",
+  "changes": "Moved to held.json.",
+  "evidence": "urachi is the SBi indicator (targets/ludendorff1918/NOTES.md, catalogue 3413); the WWI Cipher Repository holds decodes of five SBi Berlin-Stockholm telegrams from RZ 201 of the same months (391 groups); not a new system. Images 20274/165-166, 20275/025-028, 152, 20278/036 fetched; headings as recorded."
+ },
+ {
+  "n": 7,
+  "title": "Telegram 1875a, 13-15 Nov 1918",
+  "verdict": "corrected",
+  "changes": "Texts reassigned to their headings (lane had Bern text as bükchi, Vienna as viachi, Hague as monchi); images 009-012/013-016/017-020/021-023+027, not 008-023; transposition solved (keys in 1875a_solution.json); status, why, verify, key_check, grouping evidence rewritten. Stays ready: the text under the transposition is an unread four-letter code.",
+  "evidence": "Images 008-027 viewed. The four versions reconcile to 331 groups with 36 letter disagreements; repeats fall on 4-letter boundaries; controls give no solution. Keywords do not give the keys (best 17/176). Vienna parts 3-5 are the Hague cipher text."
+ }
+]

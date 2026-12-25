@@ -1,0 +1,3 @@
+# English Translation: Shmelev and Commissar Kislyakov (Astrakhan) to Baku Chief of Communications, 28 November 1920: Kaspij Radiogram (Równe Log 290 / Dispatch 1388) on sending vessel Baryatinsky to Baku for winter lay-up (CAW-WBH I.301.8.665/4 pp. 45-46, catalogue 9551)
+
+Baku, to the Chief of Communications, copy to the Baryatinsky. [Astrakhan, 28 November.] I am sending the [vessel] Baryatinsky to Baku for winter lay-up. Rupvod [Regional Water Transport Directorate] has issued an order for dispatching the Baryatinsky to Baku. Chief of Communications [1st Section] Shmelev, Commissar Kislyakov.

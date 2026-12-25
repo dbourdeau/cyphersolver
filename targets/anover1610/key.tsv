@@ -128,3 +128,136 @@ xe	ge	I	242,35: 1 token
 xp	da	C	242,59: 2 tokens; aligned in the pair 242,59 / 242,60 with 53 (= da, C)
 xul	gu	M	242,35/59: 2 tokens
 zel	dinero	M	242,59/60: 3 tokens
+# Added 23 Dec 2026 (Brice Dudout, with Claude Opus 5.6): values of signs that had no row above, from two letters of Philip III to the Count of Fuentes in the same cipher whose clear leaf of the time is bound beside them (BNE Mss/8695 vol. 1, f. 40, 5 March 1610, and f. 13, 21 February 1610). Folder contributor_dudout_bne8695/.
+# Grade C = matched with that clear leaf, both neighbours in place. No row above is changed; three of them do not agree with these letters (36, 42, 77): see corrections.tsv in that folder.
+pun	Rey de Francia	C	f40 A02 "el [pun] hazia"; control A01 has the same
+pan	Rey	C	f40 E02 "del dicho [pan] como"; f13 A08 "deste [pan] por"
+155	Flandes	C	f40 D02 "a [155] que"; f13 A02 "de [155] y"
+156	Francia	C	f40 B01 "de [156]"; f13 A08, A17; controls D02, E01
+ye	paz	C	f40 D02 "la [ye] con"
+glip	ninguna	C	f40 D04 "en [glip] parte"; f13 A18 "de [glip] manera"; control A10 (written glic)
+fla	mucho	C	f13 A04 "mireis [fla] por"; Dudout's gloss in I 243,18; in f40 A05 the clear leaf has another small word (la or ta)
+hin	para que	C	f40 A02 "hazia [hin] los"; f13 A02 "estado [hin] este"
+dar	cuidado	C	f40 E03 "[ya dar] y me lo"; control A09
+ya	particular	C	f40 E03 "con [ya] cuydado"
+pla	remedio	C	f40 A05 "en el [pla] y"; E05
+gla	necesario	C	f40 E05 "el remedio [gla] pues"; clear abbreviated
+216	secretario	C	f40 C01 "al [216] de mi"
+194	inconveniente	C	f40 A03 "los [194]s que"
+188	hermano	C	f40 D05 "a mis [188]s pueda"
+171	expresa	C	f40 D03 "clausula [171] que"; clear abbreviated
+237	tanto	C	f40 D08 "entre[237] ireis"
+bosp	capitula	C	f40 D03 "procure [bosp]r debaxo"
+pi	qualquiera	C	f40 D07 "impedir [pi] cosa"
+zin	despues	C	f40 D07 "que [zin] quisiesen"; control A04
+zo	daño	C	f40 D06 "y [zo] con"
+per	rebeldes	C	f40 A02 "los [per] poblasen"; E02
+lo	prevencion	C	f40 A01 "las [lo]es que"
+fur	negocio	C	f13 A15 "este [fur] se sacara"
+dir	conviene	C	f13 A09 "[dir] que"; A15 "que [dir] y"
+219	seguridad	C	f13 A08 "poca [219] que"
+217	secreto	C	f13 A11 "de [217] lo"
+len	prudencia	C	f13 A12 "con la [len] que"
+plo	Roma	C	f13 A17 "vaya a [plo] estareis"
+hil	orden	C	f13 A19 "tener [hil] mia"; control A06
+yal	Principe	C	f13 A01, A17; clear abbreviated
+du	conde	C	f13 A01 "de [du]"; control A02; Dudout's gloss in I 243,18
+yi	persona	C	f13 A04 "su [yi]"; control A14; clear abbreviated
+pe	qual	C	f13 A06 "de lo [pe] he"
+fi	s	C	f40 A02, A03, D02, D05; f13 A06 "[fi] bien" (= si there: ji and fi are hard to tell apart)
+mol	or	C	f40 A02, D04, E03 "conf[mol]me"; settles "mel = or" in the alignment of I 243,18
+11	b	C	f40 A02 "po[11]lasen"; f13 A05, A07, A10
+22	f	C	f40 D04 "ni [22]ortificaran"
+41	ba	C	f40 D03 "de[41]xo"
+80	u	C	f40 D06 "tit[80]lo"
+62	im	C	f40 D06 "[62]pedir"
+t-	qui	C	f40 D07 "[t-]siesen"
+g	cho	C	f40 E02 "di[g] Rey"
+d'	mo	C	f13 A09 "[d']strando"
+59	am	C	f13 A05 "[59]paro"; control A03
+16	uisa	C	f13 A04 "ha a[16]do"
+mil	ir	C	f13 A07 "seru[mil]me"
+A	ma	C	f13 A02, A14, A18
+66+	ña	C	f13 A13 "a[66+]dir": two dots over 66 (na)
+# Added 23 Dec 2026 (Brice Dudout, with Claude Opus 5.6): values of signs that had no row above, from nos. 11, 13 and 14 (Philip III to Fuentes, 1609-1610) and three letters of Don Juan Vivas to Fuentes (V1-V3, Turin, 1610), BNE Mss/8695 vol. 1, against their clear leaves. Folder contributor_dudout_bne8695/no13_test/.
+# Grade C by the closing rule written before the clear leaves were opened (both neighbours grade C and in place, one possible remainder, no contradiction); signs that miss it are only in values.tsv there. A final s = the small loop joined to the group. The clear is quoted as normalised by the script (u = u, v, b; i = i, j, y; no h). No row above is changed; 16, 17, 36, 42, 77, 230, g and xe do not agree with these letters: see corrections.tsv.
+mal	ar	C	N13 L13: sgu[ar]necer (45 of 48 places)
+cin	duque	C	N13 L02: oal[duque]deler (22 of 25 places)
+ci	n	C	N13 L05: imira[n]doen (19 of 20 places)
+28+	ñ	C	N11 L02: monse[n]ordeua (11 of 13 places)
+d:	qui	C	V1 p1.02: paraquedea[qui]sediga (17 of 17 places)
+ds	qui	C	N14 L01: otrasma[qui]nasque (2 of 2 places)
+259	Vuestra Excelencia	C	V3 p2.11: edicoa[uestraejcelencia]loquesi (6 of 13 places)
+hol	otro	C	V3 p1.19: arpor[otro]uerso (4 of 7 places)
+hols	otra	C	N14 L01: decasamientoi[otra]smaqui (4 of 4 places)
+xu	i	C	N13 L20: nlaempresa[i]a (8 of 9 places)
+99	assí	C	N14 L12: sauoiaies[asi]quelo (7 of 8 places)
+fu	un	C	V3 p1.31: uol[un]tadi (4 of 8 places)
+103	aunque	C	N14 L05: deli[aunque]sepue (5 of 6 places)
+213	Saboya	C	N14 L12: golpea[sauoia]iesasi (6 of 6 places)
+101s	avisa	C	V1 p1.08: guele[auisa]ron (6 of 6 places)
+46	bu	C	V2 p1.07: onora[u]enade (6 of 6 places)
+co	p	C	N13 L10: ereinstancia[p]orlos (4 of 5 places)
+nu	u	C	V2 p1.06: queia[u]inom (4 of 5 places)
+D	mo	C	V2 p1.07: matri[mo]nioco (5 of 6 places)
+130	España	C	V3 p1.05: ralode[spana]idefrancia (4 of 5 places)
+130#	español	C	V2 p1.02: soque[spanol]esle (2 of 3 places)
+cen	despacho	C	V3 p1.22: queai[despaco]estep (3 of 5 places)
+bus	carta	C	N13 L03: sadola[carta]cuia (4 of 4 places)
+23	g	C	N13 L13: rades[g]uarne (3 of 4 places)
+247	Venecia	C	N13 L20: cuque[uenecia]nosco (2 of 4 places)
+87	alguno	C	V2 p1.07: ique[alguno]sa (4 of 4 places)
+87s	alguna	C	N14 L23: iere[alguna]spersonas (1 of 1 places)
+879	alguna	C	V2 p1.16: de[alguna]snoce (2 of 3 places)
+yol	plática	C	N14 L01: rlas[platica]sdecasamiento (4 of 4 places)
+bel	casamiento	C	N14 L01: platicasde[casamiento]iotras (4 of 4 places)
+ple	resolución	C	N11 L10: tenia[resolucion]deir (2 of 4 places)
+71	nu	C	V1 p2.26: estos[nu]lad (4 of 4 places)
+179	guerra	C	V2 p1.15: gran[guera]enque (2 of 4 places)
+115s	buena	C	V1 p2.30: auisadode[uena]parte (1 of 1 places)
+fa	s	C	V3 p1.14: sede[s]irdeu (4 of 4 places)
+E	mu	C	N11 L15: conla[mu]ertede (1 of 1 places)
+cil	empresa	C	N13 L20: enla[empresa]ia (2 of 3 places)
+90	amigo	C	N14 L04: lmucos[amigo]sig (3 of 3 places)
+195	infanta	C	V2 p1.03: anla[infanta]maior (2 of 3 places)
+222	siempre	C	V3 p1.11: rlai[siempre]loala (2 of 3 places)
+205	instancia	C	N13 L10: ciere[instancia]porlo (2 of 2 places)
+zim	dicho	C	N14 L15: nel[dico]auisos (6 of 6 places)
+zims	dicha	C	N14 L18: nla[dica]cartaoses (3 of 3 places)
+gul	muy	C	N14 L20: ngais[mui]aper (2 of 2 places)
+glu	negociación	C	N11 L08: iuasdesu[negociacion]loquele (2 of 2 places)
+254	vuestro	C	N11 L14: rarde[uestro]mucoc (2 of 2 places)
+221	servicio	C	N11 L14: lodemi[seruicio]i (2 of 2 places)
+fen	Marqués	C	V2 p1.01: sdel[marques]dest (1 of 1 places)
+gol	ministro	C	V3 p1.16: asus[ministro]sdes (2 of 2 places)
+pli	respues(ta)	C	V3 p1.18: luer[espues]pero (2 of 2 places)
+92	año	C	V3 p1.07: acada[no]atene (1 of 1 places)
+col	enemigo	C	V3 p1.20: sean[enemigo]ses (1 of 1 places)
+hag	nuestra	C	V3 p1.31: masde[nuestra]genteide (1 of 1 places)
+204	inteligencia	C	N14 L04: ndes[inteligencia]sen (1 of 1 places)
+44	uo	C	N13 L12: quesetu[o]comoia (1 of 1 places)
+202	invención	C	N13 L16: uese[inuencion]delreidefrancia (1 of 1 places)
+lons	partida	C	N14 L07: lasu[partida]toda (1 of 1 places)
+187s	hija	C	N14 L09: con[ia]delreidefrancia (1 of 1 places)
+48	ce	C	N11 L07: ospare[ce]segu (6 of 13 places)
+61	en	C	N13 L03: aseos[em]uiaque (6 of 10 places)
+ca	l	C	V1 p3.11: tare[l]gra (4 of 4 places)
+235	también	C	V1 p1.25: ule[tamuien]alnuncio (2 of 2 places)
+193	Italia	C	V1 p2.18: sala[italia]flandesi (2 of 2 places)
+bro	comisión	C	V1 p1.12: uiado[comision]esdef (2 of 2 places)
+bis	capitán	C	V1 p1.02: sumagestadal[capitan]gamir (3 of 3 places)
+ban	caballo	C	V1 p3.14: ralos[caualo]sque (2 of 2 places)
+135	exército	C	V1 p1.07: nlos[ejercito]stre (1 of 1 places)
+220	señor	C	V3 p2.26: quieraes[enor]delpiamonte (3 of 3 places)
+hul	oficio	C	V1 p1.26: iese[oficio]comocosa (1 of 1 places)
+pur	religión	C	V1 p1.26: ala[religion]ipacde (1 of 1 places)
+238	tiempo	C	V1 p2.20: nosa[tiempo]lasco (1 of 1 places)
+cang	descuida	C	V1 p2.23: seguraesno[descuida]ren (1 of 1 places)
+pen#	reino	C	V1 p3.10: nlos[reino]sica (1 of 1 places)
+91	aquello	C	V1 p3.25: guros[aquelo]somures (1 of 1 places)
+ful	l	C	V3 p1.31: lauo[l]untad (1 of 1 places)
+223	Saboya	C	V1 p1.23: uade[sauoia]peroc (1 of 1 places)
+fib	li	C	V1 p2.08: desup[li]cacio (1 of 1 places)
+yal:	principio	C	V1 p1.06: uenos[principio]sdel (1 of 1 places)
+t	que	C	V1 p1.08: esamigos[que]alpu (6 of 6 places)
+pas	quanta	C	V1 p2.02: risa[quanta]puede (1 of 1 places)

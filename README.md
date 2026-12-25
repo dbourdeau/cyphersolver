@@ -18,19 +18,19 @@ reading was reached, which sources the model saw, and what remains uncertain.
 ## Results
 
 <!-- glance:start -->
-**1,270** entries report a full or partial reading. The site has **1,327** [write-ups](https://cyphersolver.com/writeups.html) and **7,880** [open targets](https://cyphersolver.com/catalogue.html).
+**1,580** entries report a full or partial reading. The site has **1,564** [write-ups](https://cyphersolver.com/writeups.html) and **7,786** [open targets](https://cyphersolver.com/catalogue.html).
 
 | Outcome | Entries | Complete |
 |---|---:|---:|
-| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 294 | 74 |
-| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 56 | 18 |
-| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 241 | 74 |
-| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 113 | 33 |
-| [Read with known key](RESULTS.md#read-with-known-key) | 192 | 87 |
-| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 374 | 314 |
-| [Not solved](RESULTS.md#not-solved) | 109 | &mdash; |
-| [Not applicable](RESULTS.md#not-applicable) | 28 | &mdash; |
-| [In progress](RESULTS.md#in-progress) | 8 | &mdash; |
+| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 395 | 121 |
+| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 72 | 25 |
+| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 286 | 86 |
+| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 144 | 46 |
+| [Read with known key](RESULTS.md#read-with-known-key) | 273 | 109 |
+| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 410 | 338 |
+| [Not solved](RESULTS.md#not-solved) | 105 | &mdash; |
+| [Not applicable](RESULTS.md#not-applicable) | 31 | &mdash; |
+| [In progress](RESULTS.md#in-progress) | 7 | &mdash; |
 <!-- glance:end -->
 
 One entry can cover several letters. **Complete** describes how much of the text was read.

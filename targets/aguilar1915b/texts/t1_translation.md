@@ -1,0 +1,3 @@
+# Telegram of 30 January 1915, PDF p. 68
+
+I confirm my cipher telegram of yesterday, of which you speak in yours of today: You should begin operations against Temapache with all force. Shortly I will send another column to Tampico so that it advances on Tantoyuca. Address the rebels so that they surrender. Accept the surrender of all the commanders, officers and soldiers, disarming those who surrender, and giving guarantees to those who have not served Huerta's side, and taking prisoner those who have done so. Affectionately. The Governor and Military Commander of the State. General C. Aguilar.

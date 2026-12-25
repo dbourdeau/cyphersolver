@@ -1,0 +1,7 @@
+# NAP-CMP-24 step 1 N4 v1.0. agreement = (AGREE + AGREE_AB) / columns_compared. Every record, then the total (not a headline).
+record	role	alignment_unit	ours_figures	blind_figures	columns_compared	AGREE	AGREE_AB	DIFFER	ONLY_OURS	ONLY_BLIND	UNREAD	A_SIGN	cols_in_doubled_runs	agreement
+R8130	held-out	per page	603	602	604	527	0	1	2	1	0	73	0	527/604 = 87.25%
+R8137	held-out	per page	353	353	354	345	6	1	1	1	0	0	0	351/354 = 99.15%
+R8140	held-out	whole record (ours one stream naming P1,P2; blind P1,P2)	407	408	408	343	5	2	0	1	0	57	0	348/408 = 85.29%
+TOTAL			1363	1363	1366	1215	11	4	3	3	0	130	0	1226/1366 = 89.75%
+# check (asserted in the script): every figure of each side sits in exactly one column. AI-checked; no person has checked this by hand.

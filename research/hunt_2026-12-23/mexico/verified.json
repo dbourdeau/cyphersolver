@@ -1,0 +1,69 @@
+[
+ {
+  "n": 0,
+  "title": "R. Carrillo, Mexico City, to General José Ceballos, Guadalajara, telegram with cipher words, 29 September 1876",
+  "verdict": "corrected",
+  "changes": [
+   "count is 47 signs in four passages, not 'about 45'",
+   "key_check rewritten: keys of Ramos, the prefects and Escobedo compared sign by sign, not only by eye",
+   "verify and score_note"
+  ],
+  "evidence": "Scan of exp. 10831 pp. 634-635 opened; date, sender, receiver and all four passages agree with the record. Meets the length rule, barely. No reading on the page; the pencil line at the foot is not legible. Shares no key with a catalogue entry that could be shown."
+ },
+ {
+  "n": 1,
+  "title": "Eduardo Devaux, Boca del Monte, to the Minister of War, short cipher telegram, 3 November 1876",
+  "verdict": "corrected",
+  "changes": [
+   "count wording",
+   "key_check: further searches added"
+  ],
+  "evidence": "Scan of exp. 11636 pp. 330-332 opened; transcription agrees sign by sign (49). Pages on each side are clear and on other matters. Meets the length rule. The known 1876 keys do not read it."
+ },
+ {
+  "n": 2,
+  "title": "General José Ceballos, Guadalajara, to General José Guillermo Carbó, Ahuacatlán, telegram with a cipher destination, 8 June 1876",
+  "verdict": "reject",
+  "changes": [
+   "moved to held.json"
+  ],
+  "evidence": "Scan of exp. 10833 p. 1008 opened. One destination name in 17 dotted groups, 24 letters or numbers; pp. 1007 and 1009 are to other people. Too short under the rule, unread."
+ },
+ {
+  "n": "catalogue 11472",
+  "title": "Gámez, Nogales, to Calles",
+  "verdict": "ok: reads in full",
+  "changes": [],
+  "evidence": "The Colmex host was not contacted: the PDF fetched on 21 Dec and the key stored by lane mexico were used. Plain abcdefghijklmnopqrstuvwxzy = cipher edycpmzlkqxusjvhgfwtobanri. The Spanish makes sense from start to end once w (read as uu in the stored transcription) and v are restored: \"... proporcionada por el jefe del dep[artamento] de inteligencia de este lugar, [clear: quien se presentó hoy a esta oficina manifestando verdadero interés en que estas noticias les fuera comunicada a Ud.] Este señor me rogó que no se dijera que él daba esta información.\" The clear key page (0020_1065 p. 36) was not opened. Date and place not re-examined."
+ },
+ {
+  "n": "catalogue 11478",
+  "title": "Ceballos, 9 April 1876",
+  "verdict": "ok: reads in full",
+  "changes": [],
+  "evidence": "Draft on exp. 10831 p. 1042 compared with exp. 10846 p. 37 number by number: a 8, c 6, d 3, e 15, i 10, l 20, m 13, o 19, p 17, r 21, s 24, t 23, u 25. Cover words: Isla = situación, Alpez = Tepic, polacos = revolucionarios, agua = Jalisco, Luna = guarnición, the word read holanda/polanda = que. \"Situación de Tepic complicada. Han vuelto a sublevarse los sometidos Galaviz y otros, tal vez instigados por revolucionarios de Jalisco. Guarnición muy mal espíritu por la miseria que sufre hace tiempo. Demanda pronto y eficaz remedio.\" The telegraphist repeated part of 'miseria' (13.10.24.15.21.10.24.15.21.10.8) and wrote a stray y in 'complicada'. The last line is hidden on the scan and comes from the draft. P. 1043 shows Ceballos resending it 'en debida clave': he had used the wrong key."
+ },
+ {
+  "n": "catalogue 11474",
+  "title": "Escobedo, 15 April 1876",
+  "verdict": "ok: reads in full; lane mexico was wrong to call the first passage garbled",
+  "changes": [
+   "attach.json statement superseded"
+  ],
+  "evidence": "Key from the glossed telegrams in exp. 11522 pp. 10 and 40 and exp. 11565 p. 8. One letter was dropped at the start (kz. zx for 'kz. xx'), so every later pair is split one letter late. Read from the second letter on, the passage is zx xz xx kz xx kz | xb zy kz zz bb xb bb kx xx kx bb zy ky | bx zx | zz xx yy xz bb kx z(y) = [r]eparar fortificación de Tampico. Whole text: \"Gral. Alonso Flores pide se le autorice para reparar fortificación de Tampico, por creerlo necesario. Sírvase U. ordenar. Teniente coronel Aldana está en Tampico y podría ayudar.\" The y before 'por' is the second half of zy = o. This explains why Mejía found it unintelligible."
+ },
+ {
+  "n": "catalogue 11500",
+  "title": "Fuero, 1 January 1876",
+  "verdict": "ok: reads in full",
+  "changes": [],
+  "evidence": "Key rebuilt here from exp. 11510 pp. 2-5 and 20-22 (71 r, 18 e, 20 s, 98 n, 28 a, 4 o, 8 i, 32 l, 38 v, 7 b, 44 g, 89 p, 82 f, 10 z ...). \"Ayer 33 e g a r o n a b r o a s v i 33 p o r f i r i o g o n z a l e 26\" = \"Ayer llegaron a Broasvill[e] Porfirio, Gonzalez\": Porfirio Díaz and Manuel González reached Brownsville. 33 = ll (twice) and 26 = z follow from the sense; they are not in the key pages. Pencil letters on the page itself agree (ll, e, g, a, r, o)."
+ },
+ {
+  "n": "catalogue 11481",
+  "title": "Exp. 9919 and the Treviño key",
+  "verdict": "ok: confirmed",
+  "changes": [],
+  "evidence": "targets/trevino1878/key.tsv applied unchanged to Naranjo's telegram of 3 April 1878 (exp. 9919 pp. 4-5, 462 numbers transcribed here): 409 numbers have a value in the key and give the text of the clear copy on p. 2 apart from a few slips (judged by eye, not counted). New values: 15 b, 17 c, 20 f, 23 j, 24 h, 28 ll, 32 q, 76 z, 80 y. This is a held-out text, which the target lacked. Exp. 9922 (lane mexico2) holds about eight of Treviño's own two-digit telegrams of March-May 1878 with clear copies beside them; the first line of p. 48 was tested and reads with this key (coronel Nuncio)."
+ }
+]

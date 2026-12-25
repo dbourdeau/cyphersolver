@@ -1,0 +1,531 @@
+{
+ "schema_version": 1,
+ "target": "torring1718",
+ "title": "Bavarian legation in Vienna, 1718-1719 (BayHStA Gesandtschaft Wien 129 and 131): code rebuilt from four letters deciphered at the time and tested; four minutes read in part",
+ "documents": [
+  {
+   "id": "letters",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 129, images 011-013, 017-018, 029-033, 047-050",
+   "date": "11, 18, 21 and 25 Jan 1718",
+   "year": 1718,
+   "country": "Bavaria",
+   "route": "de Wilhelm, Munich -> Bavarian envoy, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 25,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 1299,
+    "distinct": 290,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/letters.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents per page, blind to each other: 1,298 of 1,299 numbers agree. The clear text and glosses were copied a third time with the numbers masked."
+   },
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Syllables and words written above or below the numbers at the time.",
+    "partial": true
+   }
+  },
+  {
+   "id": "minute-express",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 129, images 040 right to 044 right",
+   "date": "Jan 1718 (undated)",
+   "year": 1718,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> de Wilhelm, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 9,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 489,
+    "distinct": 190,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minute-express.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two blind copies, then two more of the numbers alone, by the shape of the signs: 486 of 489 agree."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text found with the minutes.",
+    "partial": false
+   }
+  },
+  {
+   "id": "minute-29jan",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 129, images 008-011",
+   "date": "29 Jan 1718",
+   "year": 1718,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> de Wilhelm, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 6,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 257,
+    "distinct": 131,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minute-29jan.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two blind copies."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text found with the minutes.",
+    "partial": false
+   }
+  },
+  {
+   "id": "minute-4jan1719",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 131, images 004-012",
+   "date": "4 Jan 1719",
+   "year": 1719,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> Elector Max Emanuel, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 14,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 408,
+    "distinct": 130,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minute-4jan1719.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, viewed at full size in a browser; not in this repository",
+    "image_quality": "good",
+    "notes": "Two blind copies: they differ in 7 places."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text on the minute. The clear reply of 11 January 1719 (images 014-017) repeats its sense.",
+    "partial": false
+   }
+  },
+  {
+   "id": "minute-19jan1719",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 131, images 018 right to 024 right",
+   "date": "19 Jan 1719",
+   "year": 1719,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> Elector Max Emanuel, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 13,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 363,
+    "distinct": 142,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minute-19jan1719.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 4671 or 4703 pixels wide, seen in a browser; not in this repository",
+    "image_quality": "good",
+    "notes": "Two blind copies: 349 of 365 numbers agree without a doubtful figure."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None between the lines on images 018 to 025. The clear letter of 11 January 1719 (images 014-017) gives the orders this minute carries out.",
+    "partial": false
+   }
+  },
+  {
+   "id": "letters-1719",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 132, images 112-115 and 128-130; Wien 133, images 035-036",
+   "date": "2 Jun, 1 and 7 Jul 1719, and a letter of autumn 1719",
+   "year": 1719,
+   "country": "Bavaria",
+   "route": "de Wilhelm, Nymphenburg -> Bavarian envoy, Vienna",
+   "places": {
+    "from": "Nymphenburg",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 15,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 764,
+    "distinct": 260,
+    "unit": "code groups",
+    "measured": true,
+    "file": "verification/wien131-133-1719/copies/U1718-1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at full size, seen as screenshots; not in this repository",
+    "image_quality": "fair",
+    "notes": "Two Claude agents, blind to each other: 763 of 764 numbers agree. Pale pencil glosses. The second part is in copies/H1718-1.txt."
+   },
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Syllables and words written over most numbers at the time.",
+    "partial": true
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "One-part code in French alphabetical order: 23 a to 693 deux run with the alphabet for letters, syllables and words up to 686; a few numerals follow, and persons and places from 723 on.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 358,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 358,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "entries counts key.tsv: 123 grade A, 139 B, 87 C (deduced or worn) and 9 names (5 from worn glosses, 4 from the clear reply of 1719)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Glosses on the four letters; none found for the two minutes.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the archive, took the images and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/outils/cle_gloses.py",
+   "verification/outils/mesure_places.py",
+   "verification/outils/temoin_minutes.py",
+   "verification/outils/formes.py",
+   "verification/outils/lecture.py",
+   "verification/wien131-1719/outils/jonctions.py",
+   "verification/wien131-1719/outils/assembler.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 3,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Letters, minutes and held-out pages copied from full-size images, each page by two blind agents.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key by program from the places where both copies of the training pages have the same number and gloss: 107 grade A and 108 grade B values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Frozen key on the pages kept out (letter of 21 January and a postscript slip), measured once: 92 of 98 grade A values equal to the gloss (0.939), best of 5,000 permuted keys 0.163; bar 0.80 and 60 places.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Tested key on the two minutes: letter-triple score -1.970 against -2.045 for the best of 5,000 permuted keys.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "In the undated minute an open two-stroke sign had been copied as 9 by both agents. Two new blind copies by shape: read as 8 it gives 54 of 71 numbers in the key, as 9 only 21.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "331 of 442 enciphered words from glossed values, 100 more with a deduced value, 11 not read. A second blind reader, given only the glossed values, reached the same value for 76 of 82 numbers, another for one, none for five.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, DECODE public search (no record for Törring or the archive), web search: no key or edition found. Cryptiana, HCPortal and printed studies of the marriage talks not searched page by page.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Wien 131 (1719), images 154 and 183, key of 1718 unchanged, all letter triples: -2.008 against -1.977 for the best of 5,000 permuted keys. The test fixed in advance failed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Second test, designed after that failure, run once on five unopened images of Wien 131 (054, 056, 077, 223, 243), only triples straddling two numbers: -2.316 against -2.819 for the best of 5,000 permuted keys, 244 junctions.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Minute of 4 January 1719: 168 of 209 enciphered words from glossed values, 40 probable, 1 not read. A second blind reader gave the same value for all 24 unknown numbers. The Elector's clear reply of 11 January repeats the sense.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Minute of 19 January 1719 (Wien 131, images 018-024), same key, no new test: 154 of 201 enciphered words from glossed values, 44 probable, 3 not read. A second blind reader has the same word for every sure one and the same value for the 13 numbers we had filled in. Ten of these added to key.tsv as grade C.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Glossed letters of 1719 (Wien 132 and 133), key unchanged: 61 of 82 grade A values equal to the gloss (0.744), best permuted key 0.122; bar 0.80 set beforehand, missed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The same glosses confirm 19 deduced values and give 21 new ones, all in alphabetical place. Words from glossed values, names left out: 225 of 281, 123 of 161, 174 of 209 and 159 of 201 in the four minutes (217, 114, 168 and 154 before).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "DECODE public search again, Cryptiana (index and two pages), HCPortal (saved copy): no key or edition found on 24 Dec 2026. Bavarian keys DECODE R940, R7998 and R8003 not compared; printed studies of the marriage talks not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Values taken from the glosses of four letters, then applied to four minutes that carry none.",
+  "first_break": false,
+  "key_evidence": "Tested key (verification/cle-testee.tsv): 92 of 98 grade A values equal to the gloss on pages kept out, best permuted key 0.163. The values run in alphabetical order, which the program was not told. For the 1719 volume a first test failed and a second, designed afterwards, passed on unopened images. A third test, on glossed letters of 1719, failed: 61 of 82 (0.744), bar 0.80.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "volume found and brought in; copies, key, test and reading by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1718",
+    "note": "the four letters were deciphered between the lines; the key was taken from them"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "persons and places from 723 on",
+    "blocker": "workable",
+    "detail": "only a few carry a gloss, mostly worn; six letters of 1719 with glosses do not name them"
+   },
+   {
+    "item": "11 words of 1718 not read and 83 that rest on a deduced value; 1 and 34 in the minute of 4 January 1719, 3 and 39 in that of 19 January",
+    "blocker": "workable",
+    "detail": "about 60 more images of the volume carry glossed letters or minutes; not taken at full size"
+   },
+   {
+    "item": "the other enciphered minutes of Gesandtschaft Wien 131",
+    "blocker": "workable",
+    "detail": "same code; not copied, except seven images used for the tests"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "minute-express",
+    "label": "Minute from Vienna to de Wilhelm, by express, January 1718",
+    "transcription": "transcription/minute-express.txt",
+    "decryption": "decryption/minute-express.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/minutes_fr.md",
+    "translation": "reading/minutes_en.md",
+    "summary": "The marriage of the Electoral Prince: an order stopped by a counter-order, the Emperor who cannot declare for him without the Prince of Saxony, talk of Sinzendorf, Flemming and the peace with the Turks.",
+    "read_share": 0.714,
+    "cipher_words": 315,
+    "holes": 90,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3380 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected French that joins the clear words of the minute; 217 of 315 cipher words on glossed values, 57 probable, 7 not read, 34 numbers for persons or places. English agrees. Image 041 left opened: numbers agree, and the open two-stroke sign is unlike the closed 9."
+    }
+   },
+   {
+    "doc": "minute-29jan",
+    "label": "Minute from Vienna to de Wilhelm, 29 January 1718",
+    "transcription": "transcription/minute-29jan.txt",
+    "decryption": "decryption/minute-29jan.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/minutes_fr.md",
+    "translation": "reading/minutes_en.md",
+    "summary": "Do not take alarm at Viennese talk; the Saxons are as tired of the uncertainty as we are; at so haughty a court one must be feared, not loved.",
+    "read_share": 0.724,
+    "cipher_words": 170,
+    "holes": 47,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3380 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected French that joins the clear words of the minute; 114 of 170 cipher words on glossed values, 43 probable, 4 not read, 9 numbers for persons or places. English agrees. Image 008 right opened: numbers agree with the transcription."
+    }
+   },
+   {
+    "doc": "minute-4jan1719",
+    "label": "Minute from Vienna to the Elector Max Emanuel, 4 January 1719",
+    "transcription": "transcription/minute-4jan1719.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/minute-1719_fr.md",
+    "translation": "reading/minute-1719_en.md",
+    "summary": "Prince Eugene and Count Starhemberg on the marriage of the Electoral Prince: whether the Emperor should be pressed, the rival Saxon match, and support for the election at Münster.",
+    "decryption": "decryption/minute-4jan1719.txt",
+    "read_share": 0.689,
+    "cipher_words": 286,
+    "holes": 89,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3435 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected French that joins the clear words of the minute; 191 of 286 cipher words count as read, the rest are probable, open or numbers for persons. The English agrees and names the persons only where the key does. Image not opened for this minute."
+    }
+   },
+   {
+    "doc": "minute-19jan1719",
+    "label": "Minute from Vienna to the Elector Max Emanuel, 19 January 1719",
+    "transcription": "transcription/minute-19jan1719.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/minute-19jan1719_fr.md",
+    "translation": "reading/minute-19jan1719_en.md",
+    "summary": "Before an audience on the marriage of the Electoral Prince: Prince Eugene's advice, Count Starhemberg on the Emperor's irresolution, talk of Alberoni, the bishoprics of Münster and Paderborn, and a lady to be humoured.",
+    "decryption": "decryption/minute-19jan1719.txt",
+    "read_share": 0.668,
+    "cipher_words": 259,
+    "holes": 86,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3435 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected French that joins the clear words of the minute; 168 of 259 cipher words count as read, the rest are probable, open or numbers for persons. The English agrees. Image 020 left opened: the numbers agree with the transcription, except that 1391 in line 23 looks like 139 and a comma."
+    }
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

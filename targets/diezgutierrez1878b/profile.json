@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "target": "diezgutierrez1878b",
+ "title": "Carlos Díez Gutiérrez, San Luis Potosí, to the Secretary of War, 25 July 1878: telegram in a key the ministry had lost (catalogue 11480) [decoded, not read; held-out test met]",
+ "documents": [
+  {
+   "id": "9920-66",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9920, PDF p. 66-67",
+   "date": "25 Jul 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Carlos Díez Gutiérrez (San Luis Potosí) -> Secretary of War (Mexico City)",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this telegram was found in the pages of the file that we opened."
+   },
+   "length": {
+    "tokens": 206,
+    "distinct": 51,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=66",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6) from the Memórica PDF (150 dpi images); then a second, blind transcription by another Claude agent that saw only the images. The two agree except where NOTES.md says so. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers 10-99, one letter each, in a table of three rows by ten columns: the units digit gives the column (units 0-9 = columns 6 2 4 3 5 7 0 1 9 8), the tens digit one of three rows (tens 1-9 = rows 2 0 2 0 1 2 1 0 1), each row read in the alphabet a b c d e f g h i j / k l ll m n ñ o p q r / s t u v x y z. Three numbers for each letter.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 82,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment found: repository (main c2583d09dda, open pull requests, issues and contributor branches, 22 Dec 2026); catalogue vetting of 21 Dec 2026 (DECODE dump, local copies of Cryptiana unsolved.htm and GL.htm, Narváez 2015). The live DECODE, HCPortal and the thematic pages of Cryptiana were not searched, so this is not conclusive."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout directed the work; Claude agents (Opus 5.6) transcribed, recovered the key, ran the test and wrote the reading. No person has read the images or the reading.",
+  "tools": [
+   "verification/scripts/measure.py",
+   "verification/scripts/tab.c"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Transcription from the PDF images; a second, blind transcription by another agent afterwards, compared number by number.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "key-structure hypothesis"
+   ],
+   "what": "1. Before the protocol: free homophonic annealing on the whole text gave nothing, and four keys of the same archive (Mier y Terán 1879, Canales 1878, Ballesteros 1908, Treviño 1878) scored no better than shuffled keys. These failures are declared in the protocol. 2. The table model: units digit to a column, tens digit to one of three alphabetical rows (verification/scripts/tab.c; the idea and first program come from another Claude agent of the same project, working on other AHSEDENA telegrams). Trained on lines 1-10 only, it gave the same solution from three seeds. 3. The key was frozen, then lines 11-14 were decoded and measured, once.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held out: lines 11-14 of the telegram (58 numbers); trained on lines 1-10 (training score 0.858). lexical coverage 0.949; 200 keys with shuffled values: best 0.407, mean 0.196, none at or above. Criterion (at least 0.80 and at least the best shuffled key + 0.30): MET. Measured once.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Reading made by the working agent; a second Claude agent, given only the raw decodes, divided and graded the words without seeing the first reading: 36 of 37 cipher words sure, 0 probable, 1 open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "notes": "Held out: lines 11-14 of the telegram (58 numbers); trained on lines 1-10 (training score 0.858). lexical coverage 0.949; 200 keys with shuffled values: best 0.407, mean 0.196, none at or above. Criterion (at least 0.80 and at least the best shuffled key + 0.30): MET. Measured once."
+  },
+  "verification": [
+   "statistical test",
+   "historical consistency",
+   "independent verification"
+  ],
+  "method": "key recovered from ciphertext-only",
+  "key": "partial",
+  "method_basis": "1. Before the protocol: free homophonic annealing on the whole text gave nothing, and four keys of the same archive (Mier y Terán 1879, Canales 1878, Ballesteros 1908, Treviño 1878) scored no better than shuffled keys. These failures are declared in the protocol. 2. The table model: units digit to a column, tens digit to one of three alphabetical rows (verification/scripts/tab.c; the idea and first program come from another Claude agent of the same project, working on other AHSEDENA telegrams). Trained on lines 1-10 only, it gave the same solution from three seeds. 3. The key was frozen, then ",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11480 (vetting of 21 Dec 2026): the telegram and its PDF pages.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Transcription, key, test and reading made with Claude agents (Opus 5.6).",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "montalvo",
+    "role": "verification",
+    "note": "Issue #3263: the same key and text, found independently from the numbers alone.",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "39 (one number, before gnorándose)",
+    "blocker": "too-short",
+    "detail": "An empty cell of the table; probably a slip for 29 = i."
+   }
+  ],
+  "notes": "Decoded, not read: no reading_review. Our count: 29 of 36 cipher words without a slip (36 of 37 when words with one wrong number are counted), 0 probable, 1 open.",
+  "fraction_read": 0.806,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Strict count of the PR review: words that the key gives with no wrong number, 29 of 36.",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "9920-66",
+    "label": "25 July 1878: attack on the garrison of Catorce",
+    "transcription": "transcription.txt",
+    "decryption": "texts/decryption_9920-66.txt",
+    "reading": "texts/reading_9920-66.md",
+    "language": "es",
+    "summary": "Pedro Martínez, the Palacios and Amador attack the small garrison of Catorce; more cavalry may be needed. 29 of 36 cipher words without a slip.",
+    "translation": "texts/translation_9920-66.md",
+    "state": "decoded, not read"
+   }
+  ]
+ }
+}

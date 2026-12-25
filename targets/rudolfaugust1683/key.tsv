@@ -1,0 +1,31 @@
+# Transposition in blocks of 28 letters. Write each block of cipher row by row in 4 rows of 7. Read from the lower left cell, each time one row up and one column to the right; past the top go on at the bottom, past the right side at the left.
+# This table: at which cipher letter of the block (1 to 28) each plain letter stands.
+plain	cipher
+1	22
+2	16
+3	10
+4	4
+5	26
+6	20
+7	14
+8	1
+9	23
+10	17
+11	11
+12	5
+13	27
+14	21
+15	8
+16	2
+17	24
+18	18
+19	12
+20	6
+21	28
+22	15
+23	9
+24	3
+25	25
+26	19
+27	13
+28	7

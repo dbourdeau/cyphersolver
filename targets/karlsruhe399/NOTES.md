@@ -41,7 +41,7 @@ reading.md gives the line as read; letters in [ ] are not what the key gives (th
 - [x] known-keys: Bischoff's §12 reciprocal exchanges compared; this pairing is not one he prints.
 - [x] print: Bischoff 1954 and a web search: no reading (PRIOR_ART.md).
 - [x] key-rebuild: not needed; every letter has a value.
-- [x] retry: the three slips are listed above and supplied in the reading, not changed in the transcription.
+- [x] retry: the slips (five letters, three kinds) are listed above and supplied in the reading, not changed in the transcription.
 
 ## Checks
 
@@ -51,3 +51,5 @@ reading.md gives the line as read; letters in [ ] are not what the key gives (th
 ## Who
 
 William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) found the key and the reading. Anthropic Claude Opus 5.5 checked the line against Bischoff's print, ran the control and wrote this folder.
+
+two-cool (issue #3254, 22 December 2026, with Claude) transcribed the line again from Bischoff's print, searched for the key without `key.tsv` and got the same text. In that search the best key puts 25 of 46 letters into Latin words; 1,000 shuffles of the line, each with its own best key, reach at most 19. two-cool had seen this reading before.

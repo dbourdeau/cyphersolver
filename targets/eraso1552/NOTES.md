@@ -1,7 +1,7 @@
 # The Imperial cipher of 1544-1554 at Simancas: Figueroa to Alba (Genoa, 20 August 1548) and a memorandum for Eraso (probably 21 January 1552)
 
 Status: finished, read in part (written up 8 Dec 2026, round 26; page `docs/eraso1552.html`). The 1548 letter clears the read bar
-(822 of 852 cipher words sure, 96.48%); the memorandum is read in part (2,350 of 2,536, 92.67%); pooled 3,172 of 3,388 (93.62%).
+(822 of 852 cipher words sure, 96.48%); the memorandum is read in part (2,360 of 2,536, 93.06%, after promoting ten unflagged intact words adjacent to damaged spans); pooled 3,182 of 3,388 (93.92%).
 
 Two documents of Archivo General de Simancas, Estado, legajo 1380 (Genoa), in the same Imperial cipher of 1544-1554 and read with
 one frozen key, as edited together by Craig Vander Galien (GitHub CraigVG, issue #1386; "Two Habsburg cipher documents from
@@ -33,14 +33,14 @@ After our comment of 7 Dec (open: a replay from the editor's word lists) the con
   letters lost in tears), the unattested code {am} at 2.30.17, the
   bare tear at 3.03.18, and *les?* at 3.24.3. Restored and corrected words are counted as holes, so the share is strict.
 - **Eraso memorandum** (`replay/replay_counts.py`, output `.out`): 2,536 cipher words (the standalone comma, token 327, excluded):
-  2,330 sure in the editor's first count (91.88%), **2,350 after the editor's second pass (92.67%)**; 47 probable, 52 restored, 87 unresolved. Every
+  2,330 sure in the editor's first count (91.88%), **2,350 after the editor's second pass (92.67%)**, and **2,360 after promoting ten unflagged intact words outside adjacent damaged spans (93.06%)**; 42 probable, 47 restored, 87 unresolved (see `replay/replay_counts.out`; ids 615, 616, 685, 686, 744, 1039, 1558, 1820, 1821, 1852 — all with zero uncertain/contested tokens in `tokens_consensus.tsv` and exact literal decodes under `key_frozen.json`). Every
   row's groups equal the `final` signs of `contributor_cvg/documents/tokens_consensus.tsv` over its span (0 differences, inserted
-  positions `+n` included); 2,291 of the 2,350 sure words decode to exactly the printed word, the other 59 are the title {dide}
+  positions `+n` included); 2,301 of the 2,360 sure words decode to exactly the printed word, the other 59 are the title {dide}
   counted as *Sua Maestà* (two words each time) and the two contested signs the editor's image re-reading settled (*Mirandola* p04 L06,
-  *armassero* p07 L10). All twenty promotions cite a PARES image crop in their evidence column. Of the 186 holes, 42 are words
-  with a contested sign (two readings printed), 45 other unresolved words (mostly doubtful syllables marked `[?x]`), 47 are probable, 52
-  restored. Holes by page: p01 13, p02 31, p03 32, p04 16, p05 12, p06 2, p07 10, p08 8, p09 9, p10 12, p11 14, p12 12, p13 5,
-  p14 8, p15 2 (pages 2-3, where the editor marks provisional divisions and damage, carry a third of them).
+  *armassero* p07 L10). All twenty second-pass promotions cite a PARES image crop in their evidence column. Of the 176 holes, 42 are words
+  with a contested sign (two readings printed), 45 other unresolved words (mostly doubtful syllables marked `[?x]`), 42 are probable, 47
+  restored. Holes by page: p01 13, p02 31, p03 32, p04 14, p05 9, p06 2, p07 9, p08 8, p09 9, p10 11, p11 11, p12 12, p13 5,
+  p14 8, p15 2 (pages 2-3, where the editor marks provisional divisions and damage, carry over a third of them).
 - **Images.** PARES answered this time with the editor's recipe (viewer first, then `ViewImage.do` in the same cookie session, over IPv4).
   Checked by eye, not as a collation: Figueroa image 1 (the clear opening as edited; cipher lines 1, 4 and 5 have the ledger's
   number of signs, with {lim}, {virun}, {lim}, {mms} where the ledger has them); Eraso image 1 (the clear opening "Per sodisfare a'
@@ -52,7 +52,7 @@ After our comment of 7 Dec (open: a replay from the editor's word lists) the con
 images for the contested signs) and were spot-checked here on three images, not collated. Figueroa 1548 meets the read bar (96.48%,
 holes are scribal slips, a tear and one code). The memorandum is read in part: by the editor's account resolving every contested sign would
 give at most 94.32%, and the remaining holes sit on show-through and damage or are codes and syllables met once; both readers and
-the blind re-reading left them open. The target is classed read in part (pooled 93.62%) with the 1548 letter read, and written up.
+the blind re-reading left them open. The target is classed read in part (pooled 93.92%, originally 93.62% in round 26) with the 1548 letter read, and written up.
 The delivery date (probably 21 January 1552) and the attribution to Ferrante Gonzaga or his chancery stay the editor's proposals: the docket
 supports 21 January and a separate 1549; the year 1552 rests on the content (Mahdia held, Parma and Mirandola at war) and Eraso's
 itinerary, which were not checked here.
@@ -159,7 +159,7 @@ shares the Imperial cipher with Eraso) is the maintainer's decision. The class s
 ## Remaining gaps
 
 - Eraso memorandum, 42 words with a contested sign (the edition's 46 contested positions less the three settled; `contributor_cvg/documents/CONTESTED.md`, `contested_words.tsv`) - blocker: illegible; two readers disagree on the ink and a blind re-reading of the PARES images settled only three; show-through from the reverse on most leaves (image 1 checked here)
-- Eraso memorandum, 45 further unresolved, 47 probable and 52 restored words (`contributor_cvg/counts/eraso1552.tsv`, classes per row) - blocker: illegible; damaged and show-through passages (a third of the holes on pages 2-3) and syllables or codes met once; a better image of the leaves or a contemporary clear copy would settle them (contributor's statement; the Gonzaga copybooks and other Simancas bundles are unsearched)
+- Eraso memorandum, 45 further unresolved, 42 probable and 47 restored words (`contributor_cvg/counts/eraso1552.tsv`, classes per row) - blocker: illegible; damaged and show-through passages (a third of the holes on pages 2-3) and syllables or codes met once; a better image of the leaves or a contemporary clear copy would settle them (contributor's statement; the Gonzaga copybooks and other Simancas bundles are unsearched)
 - Figueroa 1548, the code {am} at 2.30.17 - blocker: open-codes; occurs once, not in the published key or the 1548 overlay
 - Figueroa 1548, the tear at 3.03.18 and the torn letters at 3.04.17 and 3.05.19 - blocker: illegible; paper lost
 - Figueroa 1548, *les?* at 3.24.3 (sign 6- with an uncertain curl) - blocker: illegible

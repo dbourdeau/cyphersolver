@@ -2,6 +2,21 @@
 
 Status: in progress
 
+**24 Dec 2026: the letter's clear text is in print (La Ferrière 1885); the letter is 15 January 1564.** La Ferrière,
+*Lettres de Catherine de Médicis* ii (archive.org `lettresdecatheri02cathuoft`), pp. 139-141, under "1563. — 15 janvier",
+from a Record Office copy, prints "A Monsieur de Foix" in French: the news of Throckmorton, the
+garden interview at the Bonshommes, the four hostages, "Escript de Paris le xv<sup>e</sup> jour de janvier 1563 (1564)".
+The ciphered passages (1)-(4) are **not** in that text (`stevenson/`, M1: 0.00-0.11 of 30-letter windows, controls
+up to 0.11; positive control 1.00). Our earlier search of La Ferrière ii looked for January 1563 and missed it.
+Stevenson vii p. 16 no. 47 was now opened: it stands in the year 1564, and summarises this letter. By reading, one of its
+sentences ("most anxious to take part in the negociations for peace") answers passage (1) ("... il a tousiours eu enuie
+de se meler, ou pour le moins estre de la partie"); a blind word-stem count does not single it out from five control
+entries (M2), and nothing in it reaches an open sign. **No new sign value; no new word read.** Separately, Larry Beck's
+`beck-preliminary/CURRENT_STATUS.md` (4 Oct 2026) reports that David Potter, *The Letters of Paul de Foix*
+(Camden Fifth Series 58, 2019), no. 65, is this letter with substantially reconstructed text of the ciphered passages
+(Potter's edition not opened here). On that report the ciphered passages are **already known**, and no reading of them
+here may be called new.
+
 **1 Dec 2026, prior art found after our readings (Larry Beck, PR #27, 20 Nov 2026).** Stevenson, *Calendar of State Papers, Foreign Series, Elizabeth* vol. VII (1870), p. 16, no. 47 (archive.org `calendarofstatep07grea_0`)
 identifies the intercepted copy and says "Passages in cipher, now first deciphered". By Larry Beck's report (the page
 was not opened here: archive.org refused the connection), the entry summarises the deciphered passages in English
@@ -46,8 +61,8 @@ moved; it is a different cipher from R9241's. This entry is R9241 only.
 - Margin: "La Reine-mere de France a Mr de Foix Ambass: en Angleterre. 15 Jan 1563". Passages (1)-(4), about 1.3 pp.
   Paul de Foix was the French ambassador in London. The English evidently intercepted the letter.
 - Not in Forbes ii, and not in *CSP Foreign* vi (all 60 pages of the volume searched for Queen Mother or Catherine with de Foix; every de Foix
-  mention), and not in La Ferrière, *Lettres de Catherine de Médicis* i (1880), whose 15 Jan 1563 letters are both
-  to Gonnor (from Chartres); vol. ii's letters to de Foix start in May 1563. No clear copy is known. A printed English summary of the deciphered
+  mention), and not under January 1563 in La Ferrière i (1880). [Corrected 24 Dec 2026: La Ferrière ii pp. 139-141 prints the
+  letter's clear text under 15 January 1564, without the ciphered passages; see the top of these notes.] A printed English summary of the deciphered
   passages exists: Stevenson, *Calendar of State Papers, Foreign Series, Elizabeth* vol. VII (1870), p. 16, no. 47 (archive.org `calendarofstatep07grea_0`), "Passages in cipher, now first deciphered" (found by Larry Beck, 20 Nov 2026; see the
   top of these notes). Larry Beck also reports, citing Potter's edition, a duplicate at TNA SP 70/67 ff. 82-84 (not seen here).
 - Sign set: Latin letters, digits, ligatures (ch, so, t6, qs, sz, ff …), a few two-digit numbers (30, 84, 83, 93 …) and
@@ -142,14 +157,14 @@ Review, 7 Oct 2026 (`beck_control.py`, `lang` model fr-1600-letters, no spaces):
 
 - R9241 (passages 1-4), decoded, not read: the combined re-reading (texts/R9241_reading.md) breaks twice in passage (1) (A2 "prolizgnaulx", A14-A16 "uoulrigniuir ... desineramoii") and leaves B3 "cresin", D7 "r[N]ert" and the closing name unread - blocker: no-key-material; the signs are legible and as transcribed, but their values in this letter are given neither by the 1565 chart (Tomokiyo, BnF fr. 15971) nor by any decipherment of a de Foix letter of 1563 (he changed his key in early 1564)
 
-- Stevenson's English summary (*CSP Foreign* vii, 1870, p. 16 no. 47) not yet compared with passages (1)-(4), especially (1), which does not build sentences; and the calendar's dating of the letter (1563 or 1563/4) not checked - blocker: none; the page is online (archive.org), not reachable from this session on 1 Dec 2026. Used as a crib it would make that part key/reading from external plaintext, to be recorded as such
+- Potter 2019 no. 65 (reported by Larry Beck) not opened or compared with passages (1)-(4), and TNA SP 70/67 ff. 82-84 not seen - blocker: not-online; the edition is in copyright and the TNA leaves are not imaged here
 
 ## Escalation
 
 - [x] siblings: R9237/R9239/R9240 (catalogue 93) viewed in part; they are Coligny letters in a different sign set, no Queen Mother material
 - [x] clear-pages: no clear or deciphered page for the Queen Mother letter among the R9238/R9241 images
 - [x] known-keys (4 Oct 2026): Tomokiyo's de Foix key (BnF fr. 15971, 1565) fits R9241, see above. Earlier: Throckmorton first/second/third ciphers and Croft's (R9260-R9262) compared; then every DECODE key record dated 1550-1580 with French plaintext: R335 (Condé 1562, fits R9238 not R9241), R355, R331, R3818, R3820 (Fontenay 1583); none fits R9241
-- [ ] print: Forbes ii, CSP Foreign vi (whole volume), La Ferrière i-ii searched, not found; CSP Foreign vii p. 16 no. 47 (Stevenson 1870) has an English summary of the deciphered passages (found by Larry Beck, 20 Nov 2026), not yet compared with the passages
+- [ ] print: La Ferrière ii pp. 139-141 (clear text only) and CSP Foreign vii no. 47 (summary) compared, 24 Dec 2026, `stevenson/`; Potter 2019 no. 65 not opened
 - [x] key-rebuild: no crib or sibling key exists; ciphertext-only swap annealing (one letter per sign, with nulls, pairs, syllables; 5 languages) on both transcriptions, all negative
 - [x] retry (23 Oct 2026, b19): Beck's key + 1565 word signs, trouble spots checked on the photographs, partial reading texts/R9241_reading.md (0.361 / 0.609)
 - [x] retry: sign-by-sign re-transcription of both pages (qm2_f148.txt, qm2_f149.txt, merged qm2_tokens.txt: 1007 tokens, 92 types, IoC 0.031); anneal3.py French, English and French-with-nulls on it: no language (r6_*.txt)

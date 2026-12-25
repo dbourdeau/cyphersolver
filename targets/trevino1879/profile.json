@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "trevino1879",
+ "title": "General Gerónimo Treviño, Monterrey, to the Minister of War, corrected telegram of 11 June 1879 (Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9924): two-figure cipher, decoded, not read; test failed",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9924, PDF p. 107",
+   "date": "11 June 1879, received 24 June",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 72,
+    "distinct": 37,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9924.pdf#page=107",
+    "image_quality": "good",
+    "notes": "Read twice by the same model; the second reader had only the images, without key or first reading. See verification/second-reading.txt."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Units 2, 8, 3, 9, 1, 5, 7, 0, 6, 4 stand for a to j when the tens figure is 1, 3 or 8, for k, l, ll, m, n, ñ, o, p, q, r when it is 2, 4 or 7, and for s, t, u, v, x, y, z when it is 5 or 9. The tens figure 6 does not occur.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 37,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found on 22 Dec 2026: catalogue 11502 (its check of 21 Dec found no DECODE record and nothing in the Cryptiana pages unsolved.htm and GL.htm), targets/, open pull requests with their files, issues, HCPortal cryptogram names, three web searches, and the text of Roberto Narváez, 'Sobre algunos sistemas criptográficos mexicanos de principios del siglo XX' (Documenta & Instrumenta 2015), searched for the names. The key was compared with those of the other Mexican folders in open pull requests: #3112 (sapien1908), #3084 (ballesteros1908), #3105 (diezgutierrez1878), #3107 (escobedo1876), #3116 (corona1871), #3082 (canales1878) and #3059 (mierteran1879). No key is the same; it shares the order of the units with #3059. Not checked: DECODE and Cryptiana live, Narváez's articles in Historia Mexicana (the site excludes our crawler) and his book of 2019.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "simulated annealing and band search in C (not included)",
+   "Python scoring script"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Found by machine on the first 59 groups: annealing over a table of three alphabetical rows (order of the units, row of each tens figure), scored with Spanish five-letter sequences. The order of the units is the one of the Mier y Terán key of the same year (pull request #3059); only the rows of the tens differ. That was noticed after the search, not used in it.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Held-out passage, frozen key, one run: 13 groups, 13 in the key, score -3.953, best of 2000 shuffled keys -3.344, 5 at or above. Strict words 2 of 3, bar 60 %.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Second transcription from the scans alone by the same model: 72 of 72 groups agree.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "not solved",
+  "method_basis": "Proposed key, not validated: the held-out test failed. Found by machine on the first 59 groups: annealing over a table of three alphabetical rows (order of the units, row of each tens figure), scored with Spanish five-letter sequences. The order of the units is the one of the Mier y Terán key of the same year (pull request #3059); only the rows of the tens differ. That was noticed after the search, not used in it.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.812,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "too short",
+   "notes": "Own test, not docs/_validate.py: see verification/README.md. The test failed: 5 of the 2000 shuffled keys score higher. The passage has only 13 groups, too few for this test."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11502: file, page and description.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Transcription, with a proposed key that failed its test, made with a Claude agent (Opus 5.6).",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "montalvo",
+    "role": "verification",
+    "note": "Issue #3264: independent transcription and key; the same table except the row of the numbers 50-59, and the same text.",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "3 words carry a slip or a letter restored by sense (in braces in the readings)",
+    "blocker": "workable"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Corrected telegram, PDF p. 107",
+    "transcription": "transcription.txt",
+    "decryption": "texts/t1_decryption.txt",
+    "reading": "texts/t1_reading.md",
+    "translation": "texts/t1_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.812,
+    "cipher_words": 16,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "The note to General Ord sent by the last mail is to be disregarded; a reworded one follows.",
+    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scans are linked."
+ }
+}

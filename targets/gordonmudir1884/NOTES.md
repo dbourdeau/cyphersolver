@@ -3,6 +3,10 @@
 Status: read in part, 20 Dec 2026 (the letter key recovered from the note with a French translation printed in 1884 as crib; the
 core key gives 114 of 120 groups and 18 of 24 cipher words; see the section of 20 Dec 2026 at the end)
 
+Statistical test, 24 Dec 2026 (`validation.tsv`, core values only, Mamluk Arabic letter model): **weak**. Reading -2.667 per letter, best
+of 200 random keys -3.405, best of 6 fits to shuffled text -2.751; the margin over those fits is 1.8 sd, and a pass needs 3. The note
+is short. The key rests on the French translation of 1884, not on this test.
+
 Earlier status, 14 Nov 2026: closed from the evidence (not read; the leads left were physical sources). Everything from here to
 the section of 20 Dec 2026 is kept as written on 14 Nov and 3 Dec 2026; where it says the note is not read, or is probably a code,
 the later section replaces it.
@@ -277,6 +281,30 @@ The recovered key is not on SAD.250/1/81: of the 19 letters in both, column N1 a
 and ha 39, both low-confidence readings of the table). The 14 Nov verdict stands: same family of two-digit letter
 keys, a different keying.
 
+### 24 Dec 2026: the Durham table re-read, and compared once more
+
+Work of Brice Dudout with Anthropic Claude. Both Arabic columns of SAD.250/1/81 were read again from a larger colour view
+of the leaf (about 0.48 of the original scale; Durham University Library, CC BY-NC-ND 4.0, so no image or crop is kept
+here: `https://n2t.durham.ac.uk/ark:/32150/t1m6969z078q.html`). Two blind model copyists worked apart, without the key,
+the note or the earlier reading. No person has checked the readings.
+
+- **`table_key.tsv` is replaced.** The copyists agree on 56 of the 58 cells from alif to ya and on all six cells below ya.
+  A value is entered only where both agree, with the lower of their two confidences. Against the reading of 14 Nov 2026,
+  10 cells of N1 and 3 of N2 change.
+  N1: zay 94 to 92, shin 38 to 58, dad 53 to 55, ta2 94 to 49, fa 36 to 62, qaf 33 to 24, lam 38 to 17, mim 74 to 72,
+  nun 47 to 37, ya 42 to 25. N2: ba 35 to 45, ha2 39 to 49, ya 24 to 35.
+- **New rows.** The sin line is legible (N1 28, N2 65); lam-alif stands between waw and ya (36, 22); three more lines follow ya,
+  letters with three dots read as چ, پ and ڤ (`jim3`, `ba3`, `fa3`).
+- **Left empty.** N2 of sad (35 or 95) and of dad (19 or 14), on the worn fold, where the copyists differ.
+- **Still doubtful.** N1 has 28 for both ha and sin, which a usable key would not have: one of them (sin, the first digit is
+  rubbed) is probably misread. N1 of sad is low.
+- **One test, its rule hashed before the copyists read.** Pass mark: a column gives the letter of `key.tsv` (core) for at least 60 of
+  the 120 groups, with p below 0.005 against 20,000 shuffles of its own values. N1 gives 0 of 120 (p 1.0), N2 gives 1 of 120
+  (kaf 54; p 0.34; shuffles reach 11 at the 95th percentile). Of the 20 core signs N1 shares none, N2 one. No variant was tried.
+  The session that wrote the rule had seen the key and part of the table; only the copyists were blind.
+- **Verdict unchanged, on a firmer reading:** the table is not the key of this note. The grid shares and frequency scores
+  in "The test of the Durham key table" above belong to the old reading (git history) and were not recomputed.
+
 ### What the 14 Nov 2026 analysis got wrong, and why
 
 It concluded that the note "does not behave like a letter-for-letter substitution of running Arabic prose" and was
@@ -315,7 +343,7 @@ the issue of the *Moniteur Égyptien* that the *Bosphore* reprints.
 
 - [x] siblings: the digitised Durham units around the leaf were surveyed on 14 Nov 2026 (278 leaves, no other numeral leaf); the three sister copies of this dispatch are not among them.
 - [x] clear-pages: the covering letter SAD.250/1/549 and the clear lines of the leaf were read; neither is a decipherment (Palmer only says Khalil Ibrahim "has the key").
-- [x] known-keys: both Arabic columns of SAD.250/1/81 were tested on 14 Nov 2026 and compared with the recovered key on 20 Dec 2026; not this key.
+- [x] known-keys: both Arabic columns of SAD.250/1/81 were tested on 14 Nov 2026 and compared with the recovered key on 20 Dec 2026, and again on 24 Dec 2026 after a better reading of the table; not this key.
 - [x] print: Le Bosphore Égyptien of 20 Nov 1884 has the dispatch in French (used here); Hake's edition, DECODE, Tomokiyo and Lasry were searched on 14 Nov 2026 and a web search on 20 Dec 2026 (Hansard, Hake, the TNA catalogue) found no other text of it.
 - [x] key-rebuild: the key was rebuilt from the cribs and carried through all 120 groups; the six single values and the unused letters cannot be extended from this text.
 - [x] retry: every group was decoded again with the finished key and each single value looked at on the image; the six stay marked.

@@ -29,3 +29,8 @@ No earlier reading, key or description of this telegram's cipher was found. `pri
 - Not checked: the Soviet Foreign Ministry and Health Commissariat files (Moscow), British decrypts (GC&CS, TNA HW 12), the Polish Cipher Bureau's own decipherments, Lasry's lists and DECODE beyond the catalogue's vetting.
 
 Receipts: the query log of 12 December is in the lab (`prior_art_sweep.jsonl`); it is summarised here.
+
+## Additional archive and historical checks (24 December 2026)
+
+- Searched the digitized CAW-WBH I.301.8 OCR index (12,352 pages across the digitized volumes, including 663/1 and 663/2) for `Перекоп`, `50558`, `нодве`, `рдвов`, `761`, and decoded phrases (`Георгий Владимирович Фрид`, `Трапезундского эвакопункта`, `постоянную работу`, `подьемные за счет Наркомздрава`): no second reception, Polish Bureau translation or parallel plaintext of dispatch 761 surfaced.
+- Independent historical corroboration for Dr Georgy Vladimirovich Frid: the Altai State University database of Imperial Russian Address-Calendars (*Адрес-календари Российской империи*, 1914 and 1916; [person record 4601](https://person1897.histcensus.asu.ru/calendars/person/4601/)) records **Фрид Георгий Владимирович**, Collegiate Councillor (*коллежский советник*), Regional Medical Inspector of the Administration of Kamchatka Oblast at Petropavlovsk; a historical article on CyberLeninka ([Monomakhov 1912 study](https://cyberleninka.ru/article/n/vitse-gubernator-n-v-monomahov-i-ego-borba-s-evreyskim-zasiliem-epizod-gazetnyh-voyn-protiv-chinovnikov-1912-god)) independently cites his medical certificate as Kamchatka Regional Medical Inspector. Neither source contains the 1921 Riga telegram.

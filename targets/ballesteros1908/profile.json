@@ -133,7 +133,7 @@
    },
    "length": {
     "tokens": 133,
-    "distinct": 42,
+    "distinct": 43,
     "unit": "code groups",
     "measured": true,
     "file": "texts/T04_transcription.txt"
@@ -311,7 +311,7 @@
   },
   {
    "id": "T10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/14710, PDF pp. 61-62 (folios 61-62)",
    "date": "7 July 1908",
    "year": 1908,
@@ -337,7 +337,7 @@
    },
    "length": {
     "tokens": 77,
-    "distinct": 37,
+    "distinct": 36,
     "unit": "code groups",
     "measured": true,
     "file": "texts/T10_transcription.txt"
@@ -405,7 +405,7 @@
    },
    "length": {
     "tokens": 166,
-    "distinct": 43,
+    "distinct": 44,
     "unit": "code groups",
     "measured": true,
     "file": "texts/T12_transcription.txt"
@@ -684,7 +684,7 @@
   ],
   "attack": "crib",
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22",
+  "last_date": "2026-12-25",
   "human_role": "Viktor Kvant initiated the autonomous solving workflow and guidelines; AI vision and coding sessions (Antigravity) downloaded the PDF, ran two independent blind transcription passes, built the key from T15–T17 glosses and training T01–T05, froze and ran the blind holdout test on T12, adjudicated pass discrepancies against the scans, and wrote the readings and translations. No independent human eye-check was performed.",
   "models": [
    "Gemini (Antigravity)"
@@ -721,6 +721,12 @@
    "kind": "reading",
    "what": "Decoded all 19 telegrams (1,862/1,862 tokens mapped = 100.0%, refining 37=ñ from T12 pequeños in key.tsv while leaving verification/key_v1.tsv frozen); 288 of 300 cipher words read strictly without clerk slips (96.0%), 299 of 300 with 11 single-code 1908 telegraphist slips noted.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Merged main (#3083, Brice Dudout, opened 2026-12-22T08:35:26Z) into contributor_dudout/ unchanged; corrected six scan-verified digits (p. 4 '4' in caso, p. 32 '13' in bandoleros, p. 33 '55'/'45' in nuevo ataque, p. 61 '53' in traen, p. 66 '15' in individuos) leaving verification/ untouched; bracketed supplied words not present in the cipher across readings; updated counts to 293/300 strict (97.7%, 6 slips + 1 abbreviation).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -732,9 +738,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.96,
+  "fraction_read": 0.977,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict cipher words decoded literally without clerk-slip correction: 288 of 300 (96.0%); 299 of 300 (99.7%) with 11 verified single-code 1908 telegraphist slips noted; 1,862 of 1,862 cipher groups mapped (100.0%).",
+  "fraction_read_source": "Strict cipher words decoded literally without clerk-slip correction: 293 of 300 (97.7%); 299 of 300 (99.7%) with 6 remaining single-code 1908 telegraphist slips noted (5 earlier slip readings corrected to the ink figures in review); 1,862 of 1,862 cipher groups mapped (100.0%).",
   "first_break": true,
   "verification": [
    "statistical test"
@@ -743,11 +749,23 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogued entry 11489 from AHSEDENA exp. XI/481.4/14710."
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3083",
+    "note": "First submission (PR #3083, opened 2026-12-22T08:35:26Z): independent key recovery and readings (18 telegrams); files preserved unchanged in contributor_dudout/."
+   },
+   {
     "who": "kvant",
     "role": "solution",
     "date": "2026-12-22",
-    "source": "this pull request",
-    "note": "Autonomous AI-assisted (Antigravity) dual-blind transcription, key recovery, pre-registered blind holdout validation on T12, adjudication, readings, and translations."
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3084",
+    "note": "Independent solution (PR #3084, opened 2026-12-22T08:44:15Z, key already on fork prior to #3083): fuller 19-telegram corpus (main text), pre-registered blind holdout validation on T12 (lex 0.7101, z=16.61), readings, and translations."
    }
   ],
   "texts": [
@@ -761,9 +779,10 @@
     "language": "es",
     "state": "read in part",
     "summary": "Reports that the jefe político warned of a revolutionary movement being prepared in the Galeana district and Ciudad Juárez; Ballesteros alerted the troops, inspected the barracks and prison guard at night, and awaits orders.",
-    "read_share": 0.9318,
+    "read_share": 0.9545,
     "cipher_words": 44,
-    "holes": 3
+    "holes": 2,
+    "note": "42 of 44 cipher words strict (2 single-code 1908 slips: movim[i]ento, sirv[a]); p. 4 L3 '4' (caso) verified on ink."
    },
    {
     "doc": "T02",
@@ -803,9 +822,10 @@
     "language": "es",
     "state": "read in part",
     "summary": "Fiscal gendarmerie reports ~50 rebels prowling around Palomas, expects a renewed attack, and confirms the wounded rebel prisoner has died.",
-    "read_share": 0.8,
+    "read_share": 0.95,
     "cipher_words": 20,
-    "holes": 4
+    "holes": 1,
+    "note": "19 of 20 cipher words strict (1 single-code 1908 slip: secció[n]); p. 32 L10 '13' (bandoleros) and p. 33 '55'/'45' (nuevo ataque) verified on ink."
    },
    {
     "doc": "T05",
@@ -885,11 +905,12 @@
     "reading": "texts/T10_reading.md",
     "translation": "texts/T10_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Relays Major Méndez's urgent intelligence from the District Judge that 50 armed, mounted rebels carrying dynamite are heading toward the town.",
-    "read_share": 0.9091,
+    "read_share": 1.0,
     "cipher_words": 11,
-    "holes": 1
+    "holes": 0,
+    "note": "11 of 11 cipher words strict (100%); p. 61 '53' (traen) verified on ink."
    },
    {
     "doc": "T11",
@@ -917,7 +938,8 @@
     "summary": "Pre-registered blind holdout telegram (lex=0.7101, z=16.61, 0/200 -> VALIDATED): Palomas customs chief reports thoroughly armed suspicious men continuing to cross the border on foot in small groups ~8 miles from Palomas; also attests 37=ñ in pequeños.",
     "read_share": 1.0,
     "cipher_words": 20,
-    "holes": 0
+    "holes": 0,
+    "note": "20 of 20 cipher words strict (100%); strictly unseen blind holdout (lex 0.7101, z=16.61); p. 66 L8 '15' (individuos, same letter d as 13) updated in transcription while frozen verification/ remains untouched."
    },
    {
     "doc": "T13",
@@ -1020,19 +1042,19 @@
   ],
   "gaps": [
    {
-    "item": "Abbreviation 'a C. Pavía' (7 4 43 8 59 28 7) in T08 (pp. 54–55)",
+    "item": "Abbreviation 'a C. Pavía' (7 4 43 8 59 28 7) in T08 (pp. 54-55)",
     "blocker": "no-key-material",
     "detail": "All seven cipher codes decode unambiguously to 'a c p a v i a'; expansion of 'C.' (Capitán, Colonia, or cargo) requires 2nd Military Zone personnel records."
    },
    {
-    "item": "Eleven single-code 1908 telegraphist slips across T01, T04, T05, T07, T10",
+    "item": "Six remaining single-code 1908 telegraphist slips across T01, T04, T05, T07",
     "blocker": "needs-physical-access",
-    "detail": "Present in the incoming Chihuahua telegraph transcripts (exp. XI/481.4/14710); checking Ballesteros's outgoing Ciudad Juárez originals would separate encipherment from transmission errors."
+    "detail": "movim[i]ento, sirv[a] (T01), secció[n] (T04), conocimie[n]to (T05), Maese[e], verbalm[ee]nte (T07); five earlier slip readings (p. 4 caso, p. 32 bandoleros, p. 33 nuevo/ataque, p. 61 traen) were corrected to the true ink figures."
    },
    {
     "item": "Five unattested homophone slots (12=ch, 25=h, 46=q, 50=rr, 61=x)",
     "blocker": "no-key-material",
-    "detail": "Inferred from the regular 2–3 code alphabetical block pattern (1–65); none of the five numbers occurs in the 19 telegrams."
+    "detail": "Inferred from the regular 2-3 code alphabetical block pattern (1-65); none of the five numbers occurs in the 19 telegrams."
    }
   ],
   "validation": {

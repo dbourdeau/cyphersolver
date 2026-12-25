@@ -35,10 +35,13 @@ The catalogue vetting (3 Nov 2026) saw cipher on 10r and 11r only; 9v and 10v ar
   z, y, x, t, s, p: zog = de, sub = que) and key A (cap = que, lod = de) have different code groups. This letter's
   groups are lab, leb, den, dan, dri, pre, ral, gis, ges, mor, mur, com, cem, fip, sim, ... (initials b c d f g l m p r s t z).
 - **Lannoy's own cipher with Charles V** (Kolosova's Ko.5; O. Kolosova, *El lenguaje secreto de la diplomacia de
-  Carlos V (1521-1527)*, thesis, Valencia 2017, http://hdl.handle.net/10550/66216, pp. 63-89): its letter table
+  Carlos V (1521-1527)*, master's thesis (Máster en Investigación en Lenguas y Literaturas), Valencia, May 2016
+  (title page of `prior/kolosova2017.txt`; corrected 20 Dec 2026 from "thesis, Valencia 2017"), http://hdl.handle.net/10550/66216, pp. 63-89;
+  the Ko numbering is her doctoral thesis's, 2017, TESEO 34168, per Cryptiana spanish2C.htm via the 6 Dec 2026 sweep): its letter table
   (p. 65) shares several signs with this letter (11 and oo = a, 4 = c, 3 = d, 7 = l, ∠ = g, ff / g# / # = u-v,
   + = n), but its code groups (initials 3/z n m g f p t s: mnr = con, mop = en, nn = de, poo = para, pio = por,
-  te = sobre) are not this letter's. The thesis's chapter on Soria's own cipher is Ko.6 = key B (de = zog, p. 98).
+  te = sobre) are not this letter's. Ko.6 is probably key B: the master's thesis prints Soria's de = z-o-g (p. 98), and the Ko numbering is the
+  doctoral thesis's.
   The thesis PDF is in `prior/` (git-ignored).
 - **BRAH 9/15 key book** (DECODE R9815-R9832, images in `targets/soria1523/keys/`): looked through again for these
   groups; its tables are Ferdinand-era keys (Cabrero, Castile, Naples c. 1500-1516); none has them.
@@ -76,7 +79,7 @@ Ciphertext-only: no crib, no key, no clear copy. Claude Opus 5.5.
    10r L07, L25, L29; `#` = e (tienen) and q (q-u-itar, q-u-ien, q-u-al); `ff` = i/e; `V` = rr (Fe-rr-ara, Nava-rr-o);
    `o^` = ie (qualquiera). Soria's key A of 1523 has the same kind of variant (P = a/g, targets/soria1523).
    `11`, `g#`, `-o-` open and close each cipher run (9r: "por via de | Ferrara |"); g# is also ha in the text
-   (a ha-zia = hazia). Lannoy's cipher has such markers (Kolosova 2017 p. 64).
+   (a ha-zia = hazia). Lannoy's cipher has such markers (Kolosova 2016 p. 64).
 6. **Reading and measure.** `reading_aligned.txt` (run by run), aligned to the decode token by token by
    `solve/measure.py`: **2332 of 2441 counted cipher tokens read = 95.5%** (frame marks not counted; doubtful
    words [?], unvalued groups and signs unread). Running text with the clear passages `reading.md`, translation
@@ -142,7 +145,7 @@ Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of the
 ## Escalation
 - [x] siblings: no other Soria-Lannoy letter in the Estense record or on DECODE; the five other Soria records in the Estense (Lettera L cc. 1-8: to Ferrante Gonzaga 1534, 1539, 1541, to Giovanni Mahona 1541; Gonzaga's draft to Soria 1539) hold no cipher at all, only clear Italian and Spanish; Lannoy's replies of 13 and 25 Apr 1527 (CSP Spain III.2 nos. 49, 54) survive only as clear copies in RAH Salazar A-40
 - [x] clear-pages: the clear passages of the letter itself used as context (Bracamonte, galleys, Savona); no decipherment on the leaves
-- [x] known-keys: Soria's keys A and B (targets/soria1523), Lannoy's Ko.5 (Kolosova 2017), the BRAH 9/15 key book (R9815-R9832): none fits
+- [x] known-keys: Soria's keys A and B (targets/soria1523), Lannoy's Ko.5 (Kolosova 2016), the BRAH 9/15 key book (R9815-R9832): none fits
 - [x] print: CSP Spain III.2 Feb-Apr 1527, Villa's Memorias (1875) index, Tomokiyo spanish2.htm (Galende Diaz 1992): no copy or key
 - [x] key-rebuild: letter key recovered ciphertext-only by joint annealing; code groups valued by context
 - [x] retry: every unread group run again through solve/kwic.py with the full key; images checked for 10r L07, L17-18, L25, L29 and 9v L08, L11

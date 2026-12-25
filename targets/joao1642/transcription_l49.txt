@@ -1,87 +1,211 @@
-LETTER: João IV to the marquês de Nisa, Évora, 9 October 1643
-SCANS: PT-TT-MSLIV-1017_m0068 (folio 64; whole page), enclosure "Carta de ElRei Inclusa"
-       to Luís Pereira de Castro begins m0068 line 25 and continues on m0069.
-IDENTIFICATION: this is the 9 Oct 1643 letter whose enclosed "Carta de ElRei inclusa"
-is addressed to "Luys P.ra de Castro" and refers to "a instrucção q levastes" — i.e. the
-letter sending/covering the instructions for Luís Pereira de Castro's special mission in
-Paris (DigitArq 00049). The MS letter-number written beside the heading is a two-digit
-figure beginning with 4; at the resolution of these scans it reads 44 / 47 / 49 and I
-cannot settle it (see NOTE ON NUMBERING at the end). The instruction paragraphs themselves
-(numbered 1.º-8.º, "Plenipotenciarios de ElRei de Cast.a", Junta, treaties, truce) are on
-m0069-m0073, followed by "22 Advertencias de Conveniencia" (m0074-75) and a "Relação"
-(m0076-77).
-NO CLEAR COPY of the ciphered passages exists on these pages; the key below is the draft
-key (key.py), which works unchanged on this 1643 letter.
+# LETTER 49 -- João IV to the marquês de Nisa, Évora, 9 October 1643; ANTT MSLIV 1017 f. 64, scan m0068 (ink number 49).
+# Whole letter transcribed 20 Dec 2026 (model transcription from autocontrast line crops at 3-9x of the 1076-px DigitArq
+# scan; replaces the 27 Oct file, which had 29 of the 101 cipher groups). L<n> = manuscript line of the letter.
+# Notation: cipher groups as written; [clear_text] with underscores; ? after an unsure sign; | = word carried over a line
+# end; [..] = unreadable. DEC = key.py alphabet A; UNITS = verdict per unit, R read / H hole (strict count).
+# No clear copy exists. No ft and no crossed circle in this letter.
 
-Convention: "CIPHER:" = as written (one line per manuscript line); ? = doubtful letter;
-[?] = word not read with confidence. "PLAIN:" = decipherment; clear text in ( ).
+L1: [64_Carta_49_/_De_ElRei_de_9_de_Ot.ro_de_1643.]
+DEC: (64 Carta 49 / De ElRei de 9 de Ot.ro de 1643.)
+UNITS: (clear line)
 
---------------------------------------------------------------------
-RUN 1 — m0068, lines 2-4 (heading line 1 = "C.e Almir.e Embaix.or Am.o Eu ElRei vos
-invio m.to saudar como aquelle q amo")
+L2: [C.e_Almir.e_Embaix.or_Am.o_Eu_ElRei_vos_invio_m.to_saudar_como_aquelle_q_amo]
+DEC: (C.e Almir.e Embaix.or Am.o Eu ElRei vos invio m.to saudar como aquelle q amo)
+UNITS: (clear line)
 
-l.2 (clear) Faço gr.de estimação do bom successo com q alcançastes
-l.2 CIPHER: ov eugab?v?fc opox?iv eo
-l.3 CIPHER: ga?vlagux tov aivntxe?uev fc E?toico,
-l.3 (clear) e
-l.3 CIPHER: eorncppo goto uv n?to?/nufuv ro
-l.4 CIPHER: gol dctop. sxe ve tcecgctoz euz
-l.4 (clear) carta de 28 de Julho
+L3: [Faço_gr.de_estimação_do_bom_successo_com_q_alcançastes] ov eugaovfc opdxiv eo|
+DEC: (Faço gr.de estimação do bom successo com q alcançastes) as co(b/p)iasde alg(u/v)ns ca
+UNITS: ov=as R; eugaovfc=copias_de R; opdxiv=alguns R; eo|gardaguev=[..]_(ca|...;_'capitulos'?_does_not_fit_the_signs) H
 
-PLAIN: ov = "as"; aivntxeuev = "instruções"; fc = "de"; E?toico = "França";
-       eorncppo = "Castella"; goto = "para"; nufuv = "todos"; gol dctop = "paz geral";
-       sxe ve tcecgctoz euz = "que se receberam com".
-       Reading: "... alcançastes as [?] [?] [?] instruções de França, e Castella para
-       os ... todos ... paz geral, que se receberam com carta de 28 de Julho".
-       Doubtful/unread in this run: "eugab?v?fc", "opox?iv", "eo", "ga?vlagux", "tov",
-       "n?to" (4-6 words; letters not separable at 1060 px).
+L4: |gardaguev for aivntx?eucv fc E?toico [,_e] eorncppo goto uv ntonofuv fo
+DEC: (b/p)isgi(b/p)ocs das instr(u/v)coes de franea (, e) castella (b/p)ara os tratados da
+UNITS: for=das R; aivntx?eucv=instruções_(blot_after_x_is_not_a_sign) R; fc=de R; E?toico=França R; eorncppo=Castella R; goto=para R; uv=os R; ntonofuv=tratados R; fo=da R
 
---------------------------------------------------------------------
-RUN 2 — m0068, lines c. 17-19 (middle of the page)
+L5: gol dctop. sxc vc tcecgctoz euz eotno [de_28_de_Julho,_e_do_q.to_se_devia_espe|]
+DEC: (b/p)az geral. q(u/v)e se rece(b/p)era(m/v) co(m/v) carta (de 28 de Julho, e do q.to se devia espe|)
+UNITS: gol=paz R; dctop=geral R; sxc=que R; vc=se R; tcecgctoz=receberam R; euz=com R; eotno=carta R
 
-CIPHER: ...sxe xe gxfet evibcoet? vexr felecibuv...
-PLAIN:  "que ... puder ... seus desenhos" [partially read; "sxe" = que,
-        "felecibuv" = "desenhos"(?), transcription doubtful]
+L6: [rar_de_vossa_gr.de_vigilancia,_e_porq_seja_de_tanta_importancia,_como_en|]
+DEC: (rar de vossa gr.de vigilancia, e porq seja de tanta importancia, como en|)
+UNITS: (clear line)
 
---------------------------------------------------------------------
-RUN 3 — m0068, last lines of the letter (lines c. 23-24, immediately before
-"Escrita em Evora a 9 de Out.ro de 1643")
+L7: [tendeis_ter_inteira_not.a_do_q_se_vai_obrando_por] oxabzcv fo sxcppcv tcav
+DEC: (tendeis ter inteira not.a do q se vai obrando por) a(u/v)ih(m/v)es da q(u/v)elles reis
+UNITS: oxabzcv=[..]_(a?_v/u_i_h_m/v_e_s:_no_word) H; fo=da R; sxcppcv=quelles_(=_da_quelles,_daquelles) R; tcav=reis R
 
-l.23 (clear) mando invitar a copia por
-l.23 CIPHER: aivntxeuev sxe eixaue dur zaiavntuv
-l.24 CIPHER: sxe ieppo zoifu ovravnat; evne iedueaie
-l.24 (clear) fera por ora o vosso 1.º [?]
-l.24 CIPHER: exab?fu dag? ...
-l.25 (clear) ...me livreis dando conta m.to por menor. Escrita em Evora a 9 de Out.ro
-     de 1643.  Rey.
+L8: [e] opcoie?ot nxfu ufc sxc vc gxfct euibcect vcxr fclcibuv [,_vos_encom.do]
+DEC: (e) aleancar t(u/v)do ode q(u/v)e se (b/p)(u/v)der conhecer se(u/v)s dezenhos (, vos encom.do)
+UNITS: opcoie?ot=alcançar R; nxfu=tudo R; ufc='ode'_(o_de?) H; sxc=que R; vc=se R; gxfct=puder R; euibcect=conhecer R; vcxr=seus R; fclcibuv=dezenhos R
 
-PLAIN: "... as instruções que envie aos ministros que nella mando assistir; este
-       negócio será por ora o vosso 1.º [cuidado?] ..."
-       (aivntxeuev = instruções; sxe = que; eixaue = envie; dur = aos;
-       zaiavntuv = ministros; ieppo = nella; zoifu = mando; ovravnat = assistir;
-       evne = este; iedueaie = negócio.)
-       Doubtful: "exab?fu", "dag?" (2 words).
+L9: [m.to_ponhaes_todo_o_cuid.o_em_adiantar_este] nto?ie [beneficiando_com]
+DEC: (m.to ponhaes todo o cuid.o em adiantar este) tranc (beneficiando com)
+UNITS: nto?ie='tra?ne'_(trance?_trato?) H
 
---------------------------------------------------------------------
-ENCLOSURE (m0068 l.25 ff., "Carta de ElRei Inclusa", to Luís Pereira de Castro)
-Clear text, no cipher on the part transcribed:
-"Luys P.ra de Castro Am.o. Com as novas do falecim.to de ElRei Chr.mo resolvi m.dar
-representar o sentim.to q ella me causou a ElRei seu f.o e a R.a Regente sua M.ce pello
-Marq.s de Cascaes. E porq, fiado na justificação da m.a causa e das rezoens q vão
-apontadas na instrucção q levastes, e sobre tudo em vos sendo os q passais à Junta da
-Pas q[uando] tenho por certo se resolva nella q se deve admitir Plenipot.ro em meu
-nome ..." (continues m0069).
+L10: gt?fxclo u zaiavntu euz sxcz u aintufxlavncv [,_e_os_mais_q_vos_pare|]
+DEC: (b/p)rd(u/v)eza o (m/v)inistro co(m/v) q(u/v)e(m/v) o introd(u/v)zistes (, e os mais q vos pare|)
+UNITS: gt?fxclo='pr?dueza'_(presteza?_prudencia?) H; u=o R; zaiavntu=ministro R; euz=com R; sxcz=quem R; u=o R; aintufxlavncv=introduzistes R
 
---------------------------------------------------------------------
-COUNTS (letter at m0068, counted from the lines transcribed above)
-  cipher words transcribed: 29
-  decoding to sense: 20
-  left unread or doubtful: 9
-  (Only the cipher runs listed above were transcribed; the page also carries 3-4
-  further short cipher words in lines 8-13 that I did not transcribe letter by letter.)
+L11: [cer_q_muyto_podem_ser] fc xnapaf?ofc [p.a_o_q_fareis] foibcatu fcbxzo ciorez
+DEC: (cer q muyto podem ser) de (u/v)tilidade (p.a o q fareis) danheiro deh(u/v)(m/v)a enasc(m/v)
+UNITS: fc=de R; xnapaf?ofc=utilidade R; foibcatu=dinheiro R; fcbxzo=de_huma_(run_together) R; ciorez=[..]_('enasc(m/v)') H
 
-NOTE ON NUMBERING: folio numbers run scan - 4 (m0065 = f. 61, m0085 = f. 81). Each
-letter carries a letter-number in ink to the right of the word "Carta"; m0085 (20 Nov
-1643) carries 56, which matches DigitArq 00056, so these ink numbers are the DigitArq
-document numbers. The figure on m0068 is damaged/faint; identification above rests on
-content, not on the number.
+L12: C?ito fc orxoot [,] dcadartc c olcanc [,_q_vos_mandei_prover_pelo_cons.o_da]
+DEC: ?Cnra de as(u/v)aar (,) geigisre e azeite (, q vos mandei prover pelo cons.o da)
+UNITS: C?ito=[..]_('enra') H; fc=de R; orxoot='asuaar'_(asucar?_4th_sign_o_not_e) H; dcadartc=[..]_('geigisre') H; c=e R; olcanc=azeite R
+
+L13: [Fazenda_p.a_inviardes_a] Pxav gc?tcato [20_mil_cruz.os_e_do_q_vos_restar_e_do]
+DEC: (Fazenda p.a inviardes a) ?P(u/v)is (b/p)ereira (20 mil cruz.os e do q vos restar e do)
+UNITS: Pxav=Luis R; gc?tcato=Pereira R
+
+L14: [procedido_da_lettra_de_Roberto_Guogue,_q_pello_mesmo_cons.o_se_vos_in|]
+DEC: (procedido da lettra de Roberto Guogue, q pello mesmo cons.o se vos in|)
+UNITS: (clear line)
+
+L15: [via_corrente_e] fuv foroincv [,_q_vos_ficarão_em_poder,_q_mandareis] xa|
+DEC: (via corrente e) dos dasantes (, q vos ficarão em poder, q mandareis) (u/v)i
+UNITS: fuv=dos R; foroincv=[..]_('dasantes') H; xa|fct='vi|der'_(no_word) H
+
+L16: |fct guoto cvnc Eaz sxoif?c ioz gotceo sxc cz vct gufctoz gtufxlat [,] zcpbu|
+DEC: der (b/p)oara este fi(m/v) q(u/v)ande na(m/v) (b/p)areca q(u/v)e e(m/v) ser (b/p)odera(m/v) (b/p)rod(u/v)zir (,) (m/v)elho
+UNITS: guoto='poara'_(para_with_extra_sign?) H; cvnc=este R; Eaz=fim R; sxoif?c='quand?e'_(quando?_quando_se?) H; ioz=nam_(não) R; gotceo=pareça R; sxc=que R; cz=em R; vct=ser R; gufctoz=poderam R; gtufxlat=produzir R; zcpbu='melho'_(melhor_without_r) H
+
+L17: eEEcanu [,_no_negocio] fo gol [prosseguindo_por_esta,_e_os_mais_meios_com_tão_bom]
+DEC: cffeito (, no negocio) da (b/p)az (prosseguindo por esta, e os mais meios com tão bom)
+UNITS: eEEcanu=effeito R; fo=da R; gol=paz R
+
+L18: [modo_q_se_pertende,_q_se_consiga] Eacot ex aiepxafu iuv ntonofuv feppo
+DEC: (modo q se pertende, q se consiga) fiear c(u/v) incl(u/v)ido nos tratados dclla
+UNITS: Eacot=ficar R; ex=eu R; aiepxafu=incluido R; iuv=nos R; ntonofuv=tratados R; feppo=della R
+
+L19: [e_sendo_neces.rio] uEEc?tcect [a_esta_conta] opdxiv faionazuv copdxzov gcvvxc|
+DEC: (e sendo neces.rio) offerecer (a esta conta) alg(u/v)ns dinati(m/v)os ealg(u/v)(m/v)as (b/p)ess(u/v)e
+UNITS: uEEc?tcect=offerecer R; opdxiv=alguns R; faionazuv=donativos R; copdxzov=e_algumas_(run_together) R; gcvvxc|ov='pessue|as'_(pessoas?) H
+
+L20: |ov [e_q_não_obrarião_os] eEEcanuv tcEctorav [se_vos_proverá_logo] ufaibcatu
+DEC: as (e q não obrarião os) cffeitos referasis (se vos proverá logo) odinheiro
+UNITS: eEEcanuv=effeitos R; tcEctorav='referasis'_(referidos?) H; ufaibcatu=o_dinheiro_(run_together) R
+
+L21: o pentor [sem_lemitação_pella_man.ra_q_avisardes_p.a_continuardes_nessa]
+DEC: a lctras (sem lemitação pella man.ra q avisardes p.a continuardes nessa)
+UNITS: o='a'_(e?_em?) H; pentor=letras R
+
+L22: [Corte_os_requerim.tos_convenientes_a_boa_resolução_dos_neg.os_da_Junta._Vos]
+DEC: (Corte os requerim.tos convenientes a boa resolução dos neg.os da Junta. Vos)
+UNITS: (clear line)
+
+L23: [mando_inviar_a_copia] for aivntxccu?v sxc cixau dxv zaiavntuev
+DEC: (mando inviar a copia) das instr(u/v)eeos q(u/v)e en(u/v)io g(u/v)s (m/v)inistrocs
+UNITS: for=das R; aivntxccu?v='instrucço?s'_(blot_over_the_e) H; sxc=que R; cixau=envio R; dxv='gus'_(aos?_first_sign_d_not_o) H; zaiavntuev='ministrocs'_(extra_sign) H
+
+L24: sxc icppo zoifu ouvarnat [;] cvnc icdue?au [sera_por_ora_o_vosso_1.º] exabfu|
+DEC: q(u/v)e nella (m/v)ando aosistir (;) este negocio (sera por ora o vosso 1.º) c(u/v)ihdo
+UNITS: sxc=que R; icppo=nella R; zoifu=mando R; ouvarnat=assistir R; cvnc=este R; icdue?au=negocio R; exabfu='cuihdo'_(cuidado_with_a_missing_sign?) H
+
+L25: [de_q_me_livreis_dando_conta_m.to_por_menor._Escrita_em_Evora_a_9_de_Out.ro]
+DEC: (de q me livreis dando conta m.to por menor. Escrita em Evora a 9 de Out.ro)
+UNITS: (clear line)
+
+L26: [de_1643._Rey]
+DEC: (de 1643. Rey)
+UNITS: (clear line)
+
+TOTAL units: 101   R: 80   H: 21
+
+Counting notes: units = cipher groups as written (101); words split at a line end (eo|gardaguev, xa|fct,
+gcvvxc|ov) count once; run-together groups (fcbxzo, copdxzov, ufaibcatu, eugaovfc) count once. No `ft` and no
+crossed circle in this letter: the dark round blot before "obrarião" (L20) is an ink blot on a clear word, not ⊕.
+"for" (L4, L23) is cipher (= das), not clear "por"; clear "por" (L7, L24) is written with a p.
+
+READING (cipher in plain; clear words in round brackets; holes [..])
+(Faço grande estimação do bom successo com que alcançastes) as copias de alguns [..] das instruções de França
+(e) Castella para os tratados da paz geral, que se receberam com carta (de 28 de Julho, e do quanto se devia
+esperar de vossa grande vigilancia; e porque seja de tanta importancia, como entendeis, ter inteira noticia do
+que se vai obrando por) [..] da quelles reis (e) alcançar tudo [..] que se puder conhecer seus dezenhos, (vos
+encomendo muito ponhaes todo o cuidado em adiantar este) [..] (beneficiando com) [..] o ministro com quem o
+introduzistes (e os mais que vos parecer que muito podem ser) de utilidade, (para o que fareis) dinheiro de huma
+[..] [..] de [asucar?], [..] e azeite (que vos mandei prover pelo conselho da Fazenda, para inviardes a) Luis
+Pereira (20 mil cruzados; e do que vos restar, e do procedido da lettra de Roberto Guogue que pello mesmo
+conselho se vos invia corrente, e) dos [..] (que vos ficarão em poder, que mandareis) [..] [para] este fim,
+[quando] nam pareça que em ser poderam produzir [melhor] effeito (no negocio) da paz (prosseguindo por esta e
+os mais meios com tão bom modo, que se pertende, que se consiga) ficar eu incluido nos tratados della. (E sendo
+necessario) offerecer (a esta conta) alguns donativos e algumas [pessoas?] (e que não obrarião os) effeitos
+[..], (se vos proverá logo) o dinheiro [..] letras (sem limitação, pella maneira que avisardes, para
+continuardes nessa Corte os requerimentos convenientes a boa resolução dos negocios da Junta. Vos mando inviar
+a copia) das [instrucções] que envio [aos] [ministros] que nella mando assistir; este negocio (será por ora o
+vosso primeiro) [cuidado?] (de que me livreis dando conta muito por menor. Escrita em Evora a 9 de Outubro de
+1643. Rey.)
+
+TRANSLATION
+I greatly value the good success with which you obtained the copies of some [..] of the instructions of France
+and Castile for the treaties of the general peace, which were received with your letter of 28 July, and [I
+expect] all that was to be hoped from your great vigilance. Since it is so important, as you understand, to have
+full news of what is being done by [..] of those kings, and to obtain all [..] that can be learnt of their
+designs, I charge you to put every care into advancing this [..], rewarding with [..] the minister with whom you
+introduced him, and the others who seem to you able to be of much use; for which you will raise money from a
+[..] of [sugar?], [..] and olive oil, which I had the Council of the Treasury provide to you, so that you send
+Luís Pereira 20,000 cruzados; and from what remains to you, and from the proceeds of Roberto Guogue's bill of
+exchange that the same Council sends you current, and of the [..] that stay in your hands, you will [..] for
+this purpose, [when] it does not seem that they can in themselves produce [a better] effect in the business of
+the peace, pursuing this and the other means with such good manner that what is sought is achieved: that I be
+included in its treaties. And should it be necessary to offer, on this account, some gifts and [to] some
+[persons?], and should they not produce the effects [..], money will at once be provided to you [..] bills,
+without limit, in the way you advise, so that you continue at that court the requests needed for a good outcome
+of the business of the Junta [the Münster peace congress]. I am sending you the copy of the [instructions] that
+I send [to the] [ministers] whom I am sending to attend it; this business will for now be your first [care?],
+from which you will relieve me by giving a very detailed account. Written at Évora, 9 October 1643. King.
+
+DOUBTFUL SIGNS
+- eo|gardaguev (L3-L4) - read: [..]; checked: image 5-6x, decode; 'ca|pi?gipoes': 'capitulos' (eo|ganxpuv) and
+  'capitulações' do not fit the 9 signs after the line break (r/n and d/l unclear); left unread.
+- aivntx?eucv (L4) - read: instruções; checked: image 7x, decode; ink blot after x, the letters around it give
+  instruções with no missing sign; counted R. Would be H if the blot hides a sign (instrucções).
+- E?toico (L4) - read: França; checked: image, decode; blot over the capital E, as the notes say; R.
+- oxabzcv (L7) - read: [..]; checked: image 5x and 8x, decode 'a(u/v)ih(m/v)es'; 4th sign b or l; no word
+  ('avisos' would need o x a v u v).
+- sxcppcv (L7) - read: quelles, after 'fo' = 'da quelles' (daquelles); checked: image 5x, decode; the scribe
+  divides d'aquelles as 'da quelles'; counted R; strict counting would make it H.
+- opcoie?ot (L8) - read: alcançar; checked: image 8x, decode; 3rd sign c for e (allowed), 6th sign small, read
+  e (ç); if it is o the group is H.
+- ufc (L8) - read: 'ode'; checked: image 5x, decode; 'tudo o de que se puder' would need two groups; H.
+- euibcect (L8) - read: conhecer; checked: image 8x; 6th sign is e, not o as first seen; R.
+- nto?ie (L9) - read: [..] 'tra?ne'; checked: image 8x; 4th sign two minims (n/u/x), no word (trance = ntoiec,
+  trato = ntonu); H.
+- gt?fxclo (L10) - read: [..]; checked: image 6x, decode 'pr?dueza'; 3rd sign tall (b/t/u?); presteza
+  (gtcvnclo) and prudencia do not fit; H.
+- zaiavntu (L10) - read: ministro; checked: image 6x; first sign drawn like r with a tail, the hand's z (same as
+  L23 zaiavntuev); R.
+- xnapaf?ofc (L11) - read: utilidade; checked: image 6x; 6th sign has a descender with a cross stroke, read f
+  (not p); R.
+- foibcatu (L11) - read: dinheiro; checked: image 9x; o for a and c for e (allowed); first read 'foibealie',
+  9x shows ...atu followed by fcbxzo; R.
+- ciorez (L11), C?ito (L12), dcadartc (L12) - read: [..]; checked: image 6-9x, decode 'enasc(m/v)', '?enra',
+  'geigisre'; no word; the goods noun ('huma [..] de ...') and the third item are unread. ciorez|C?ito may be one
+  word across the line.
+- orxoot (L12) - read: 'asuaar'; checked: image 6x; with 4th sign e it would be asucar (sugar), the sign looks
+  like o; H.
+- c olcanc (L12) - read: e azeite; checked: image 6x; 'c' is a cipher c (= e), distinct from the looped clear e;
+  olcanc = azeite with c/e; R; the list of goods (sugar?, [..], olive oil) is the context.
+- Pxav gc?tcato (L13) - read: Luis Pereira; checked: image 9x, decode; P is a large cipher p (= l); 2nd sign of
+  gc?tcato small and joined to g, read c; matches the enclosed letter to Luís Pereira de Castro; R.
+- foroincv (L15) - read: [..] 'dasantes'; checked: image 7x; no word; H.
+- xa|fct (L15-16) - read: 'vi|der'; checked: image 7x; no word; H.
+- guoto (L16) - read: 'poara'; checked: image 5x; an extra u-shaped sign between g and o; probably para; H.
+- sxoif?c (L16) - read: 'quand?e'; checked: image 6x; 5th/6th signs unclear (f + r/u?); quando? H.
+- zcpbu| (L16) - read: 'melho'; checked: image 7x; line ends after u, L17 starts with the e of eEEcanu; melhor
+  with r missing; H.
+- eEEcanu (L17), eEEcanuv (L20) - read: effeito(s); checked: image 7x; the two tall looped signs read as two
+  E (f), the lower-case form of the looped E; first sign e for c (allowed); R.
+- uEEc?tcect (L19) - read: offerecer; checked: image 7x; 4th sign k-shaped (c with a stroke from the E?); R.
+- faionazuv (L19) - read: donativos; checked: image 7x; 2nd sign a for u, 7th z for x (both allowed); R.
+- copdxzov (L19) - read: e algumas; checked: image 9x; c joined to opdxzov; R.
+- gcvvxc|ov (L19-20) - read: 'pessue|as'; checked: image 7x; pessoas needs gcvvuov; the c-shaped tail may be a
+  flourish; H.
+- tcEctorav (L20) - read: 'referasis'; checked: image 5x; referidos needs ...tafuv; 7th sign r, not f; H.
+- o (L21) - read: 'a'; checked: image; 'o dinheiro a letras' does not read; e (and) would need c; H.
+- aivntxccu?v (L23) - read: 'instrucço?s'; checked: image 7x; blot over the sign between u and v; H.
+- dxv (L23) - read: 'gus'; checked: image 6x; the first sign is a tall d, so aos (ouv) is not on the page as
+  written; H (the notes read it as 'our' = aos).
+- zaiavntuev (L23) - read: 'ministrocs'; checked: image 6x; a clear e between u and v; H.
+- icdue?au (L24) - read: negocio; checked: image 7x; the e-a join may hold one more small sign; R.
+- exabfu| (L24) - read: 'cuihdo'; checked: image 7x; cuidado would be exafofu; the b-shaped sign may be f+o
+  run together; H.

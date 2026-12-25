@@ -6,8 +6,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE / 'scripts'))
 from decode import load_key, tokens
-key = load_key()
-out = ['# model: fr-1600-letters', '# source: transcription/*_settled.tsv with key/key_v1.tsv (unedited key values)',
+key = load_key(HERE / 'key' / ('key_v2.tsv' if '--v2' in sys.argv else 'key_v1.tsv'))
+out = ['# model: fr-1600-letters', '# source: transcription/*_settled.tsv with key/%s (unedited key values)' % ('key_v2.tsv' if '--v2' in sys.argv else 'key_v1.tsv'),
        '# note: German run 4 of 03-0139 left out']
 for t in sorted((HERE / 'transcription').glob('*_settled.tsv')):
     with open(t, encoding='utf-8', newline='') as f:
@@ -18,7 +18,7 @@ for t in sorted((HERE / 'transcription').glob('*_settled.tsv')):
                 if k != 'N':
                     out.append('?\t?')
                     continue
-                kind, val = key.get(v, ('', None))
+                kind, val = key[v] if v in key else ("", None)
                 out.append('%d\t%s' % (v, '-' if kind == 'null' else val if kind == 'letter' else '?'))
-(HERE / 'validation.tsv').write_bytes(('\n'.join(out) + '\n').encode('utf-8'))
+(HERE / ('validation_v2.tsv' if '--v2' in sys.argv else 'validation.tsv')).write_bytes(('\n'.join(out) + '\n').encode('utf-8'))
 print(len(out) - 3, 'tokens')

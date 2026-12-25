@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "target": "martinez1920",
+ "title": "A. Martínez, Teloloapan, to Álvaro Obregón and Trinidad Mastache: two cipher telegrams of 22 April 1920",
+ "documents": [
+  {
+   "id": "ob",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 66 (2), fol. 127; UNM item 5842, PDF p. 47",
+   "date": "22 April 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Teloloapan -> Ciudad Bravos (Chilpancingo)",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "places": {
+    "from": "Teloloapan",
+    "to": "Ciudad Bravos (Chilpancingo)"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on either form or the neighbouring leaves."
+   },
+   "length": {
+    "tokens": 91,
+    "distinct": 20,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5842/download (PDF p. 47 rendered at 300 dpi; Anthropic Claude, 22 Dec 2026)",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "Telegram to General Álvaro Obregón, passed by Capt. E. Corella. One reader; not blind."
+   },
+   "read": "read"
+  },
+  {
+   "id": "ma",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 66 (2), fol. 128; UNM item 5842, PDF p. 48",
+   "date": "22 April 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Teloloapan -> Ciudad Bravos (Chilpancingo)",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "places": {
+    "from": "Teloloapan",
+    "to": "Ciudad Bravos (Chilpancingo)"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on either form or the neighbouring leaves."
+   },
+   "length": {
+    "tokens": 100,
+    "distinct": 19,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5842/download (PDF p. 48 rendered at 300 dpi; Anthropic Claude, 22 Dec 2026)",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "Telegram to Lic. Trinidad Mastache, passed by Capt. E. Corella. One reader; not blind."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-figure numbers 11-41 for single letters, no word division; a few letters have two numbers. The two copies are enciphered with m and n swapped.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "fixed",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "none",
+  "key_order": "unknown",
+  "notes": "a 11, d 12, m 15 (n in the Mastache copy), p 16, s 17 and 14, b 21, e 22, n 25 (m in the Mastache copy), q 26, t 27, c 31, f 32, i 33, l 34, o 35 (q in que), r 36, u 37, y 38, o 41."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No key, decipherment or edition of this telegram found.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "William L. L. Williams V directed the work.",
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "models": [
+   "claude-opus-5.5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Both telegrams transcribed from the PDF at 300 dpi.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Annealing on the 191 numbers of both copies with a Spanish quadgram table gave 'tododistritodeacuerdo...tranquilidadinalterable...esperamossusordenes'; the full table was then set from that text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "control.py: key scores -2.423 against a mean of -4.388 and a best of -3.204 for 5,000 shuffles (z = 4.7).",
+   "result": "worked"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 191 tokens, 20 types, es-modern order 4: reading -2.236 per letter; random keys -6.446 (z 5.1); key annealed onto shuffled ciphertext best -3.421 (mean -3.573, z 9.9); annealer on the real text -2.544. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 191, "types": 20, "tokens_per_type": 9.55, "score": -2.236, "nulls": {"random keys": {"n": 200, "mean": -6.446, "sd": 0.825, "max": -4.519, "z": 5.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.573, "sd": 0.135, "max": -3.421, "z": 9.9, "p": 0.1429}}, "power": -2.544, "verdict": "pass", "notes": "claimed per-occurrence score -2.236; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.544"}, 
+  "method": "key recovered from ciphertext-only",
+  "class": "read in part",
+  "key": "recovered",
+  "method_basis": "No plaintext was used: the key came out of annealing the two copies against Spanish letter statistics, with nothing else given.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_evidence": "Annealing gives the Spanish text unaided; both copies read the same; control z = 4.7.",
+  "fraction_read": 0.743,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Strict count: a corrected letter, an extra number or an open code is a hole. 26 of 35 words: 14 of 16 in ob, 12 of 19 in ma. docs/_replay.py: 6 more words are exact once the declared second values are allowed (15 n and 25 m in the Mastache copy; 35 q in que), and 3 are corrected.",
+  "verification": ["matched control", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11826: file, page and description.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "note": "transcription, key, reading and translation, with Anthropic Claude",
+    "date": "2026-12-22"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "corrected words",
+    "blocker": "no-key-material",
+    "detail": "Three numbers on the forms (36 in y, 17 in tranquilidad, 36 in parque) do not give the letter the word needs; no draft in the file."
+   },
+   {
+    "item": "second values: 15 n and 25 m (four words of ma), 35 q in que (both)",
+    "blocker": "no-key-material",
+    "detail": "The clerk's table is not known; the values are taken from the text itself."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ob",
+    "label": "to Obregón",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## ob",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_markup": "**",
+    "cipher_words": 16,
+    "holes": 2,
+    "read_share": 0.875,
+    "summary": "The district is in agreement and calm; awaiting orders.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3164 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Two plain sentences; two words need a second value or a correction."
+    },
+    "floor_used": true
+   },
+   {
+    "doc": "ma",
+    "label": "to Mastache",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## ma",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "es",
+    "cipher_markup": "**",
+    "cipher_words": 19,
+    "holes": 7,
+    "read_share": 0.632,
+    "summary": "The same, adding that they are short of ammunition.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3164 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Three plain sentences, the first two confirmed by the parallel copy; seven words need the swapped m and n, a second value or a correction."
+    }
+   }
+  ]
+ }
+}

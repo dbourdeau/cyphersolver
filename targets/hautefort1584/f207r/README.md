@@ -96,3 +96,15 @@ with each coordinate shifted by −2, 0 or +2. These settings test
 sensitivity on one image. The earlier reading already proposed
 *m’a*, and the two gamma labels have an editorial m value. The
 criterion for D is the visible absence of the diagonal.
+
+## Two returns on the first page
+
+On 15 December 2026 I checked three of [Larry Beck’s amendments](../beck/amendments_207r.tsv) against [view 215](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f215.item). They affect the replay. The continuous edition already has these words.
+
+On [line 2](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/7280,2230,1150,260/max/0/default.jpg), the upright after *ay* carries a faint stroke to the left below the bowl, with a spot to the right. Compare the barred Q and plain q side by side on line 3, positions 2 and 3. Restoring Q at 2.22 gives *en dernier lieu* under the original key.
+
+At 2.35 a high stem returns to the left at the foot. Compare the [end of grande on line 16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/5830,4310,620,280/max/0/default.jpg). The early transcription called both signs g. The collation kept g in *escrite* but assigned Q in *grande*. The long tail on 16.3 differs from the straight stem of Q at 16.13. Both are now transcribed g. This label names the shape. It has no value in the frozen key. Beck’s *e* fits both positions, so the proposed replay gives *lieu[e?]scri | te* and *gra | nd[e?]*. The proposal is local to this page.
+
+Beck distinguished both stems from the five round p signs he also labelled gp. In the collation the latter are Z in *portées*, *temps*, *response*, *Gapt* and *acompaigné*. Each bends to the right before returning left. To check this, run `python f207r/returns.py PATH/215.jpg` in the target folder with the same half-size scan as above. For rows 22–40 pixels below each selected head, take the mean horizontal position of the ink in a 36-pixel strip, omitting rows with fewer than two dark pixels. Measure the largest move to the right from an earlier row to a later one.
+
+At grey cutoffs 130, 150, 170 and 190 and offsets of −2, 0 and +2 on each axis, the two g signs move at most 4.91 pixels. All five Z signs move at least 11.50. The window was chosen after inspection. The distinction supports Beck’s grouping. The proposed vowel still rests on the two word contexts.

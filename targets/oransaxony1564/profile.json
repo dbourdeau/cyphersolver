@@ -1,0 +1,214 @@
+{
+ "schema_version": 1,
+ "target": "oransaxony1564",
+ "title": "William of Orange to August of Saxony, Brussels, 16 September 1564: cipher postscript on the illness of the Queen of Spain, read with the key of sibling letters",
+ "documents": [
+  {
+   "id": "126",
+   "read": "read in part",
+   "shelfmark": "Dresden, Saechsisches Hauptstaatsarchiv, Geheimer Rat (Geheimes Archiv), Loc. 8510/5, f. 139; WVO letter 126",
+   "date": "16 September 1564",
+   "year": 1564,
+   "country": "Orange-Nassau",
+   "route": "William of Orange (Brussels) -> August, Elector of Saxony",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter; a later pencil hand guessed five letters, wrongly (OrjanLax345). The minute in The Hague (A 11/XIV I/4 no. 26) not seen."
+   },
+   "length": {
+    "tokens": 240,
+    "distinct": 27,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "WVO (Huygens Instituut) scan",
+    "image_quality": "unknown",
+    "notes": "OrjanLax345's copy, corrected after gustavfagerlind-bump's review of the scan (l/m, s/b, one g). The first sign of \"slagen\" (line 6) is a separate sign, sch: ajbeling, accepted by OrjanLax345; it stands as 6 in this copy. Compared with the scan by an AI agent for the maintainers, 22 Dec 2026: no other difference."
+   },
+   "places": {
+    "from": "Brussels",
+    "to": "Dresden"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Simple substitution of German letters by figures and signs, a variant sign for k, and five word signs (wir, E.L., das, die, und).",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 5,
+   "kinds": [
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "doubled_letters": "written twice",
+  "sibling_key": "The key of WVO 98 (1563), 124 (1564) and 153 (1566), which have decipherments of the time; used."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None on the letter and none named by WVO. ajbeling and gustavfagerlind-bump read it separately in the same days.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "sibling key",
+  "human_role": "Contributor (OrjanLax345) directed AI-assisted work; details not stated.",
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "OrjanLax345: copy of the 8 lines, 240 signs, from the WVO scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "what": "OrjanLax345: the key taken from WVO 98 and 153, which have decipherments of the time, fits this postscript; WVO 74 (1562) is in another key.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "gustavfagerlind-bump had read the scan before seeing the issue and got the same text; three signs corrected (l and m, s and b are separate signs; erlediget with g), accepted by OrjanLax345.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "ajbeling: a separate reading agrees in sense; WVO 124 is a third witness of the key; the first sign of \"slagen\" is read as sch.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Maintainers' review: the key applied to the copy by an independent script gives the same text; 47 of 50 words, 3 holes. Scan not opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "OrjanLax345 accepted ajbeling's reading of the first sign of \"slagen\" as a separate sign, sch (28 signs). The key file here keeps the earlier copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "An AI agent for the maintainers, not a person, compared the whole copy with the WVO scan, line by line, when the Huygens server answered again: one difference, the sch sign. Not blind to the text.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key comes from sibling letters of the same correspondence whose decipherments of the time survive (WVO 98 and 153; WVO 124 per ajbeling), matched to this letter by OrjanLax345.",
+  "key_evidence": "Three sibling letters with decipherments of the time (WVO 98, 124, 153) give the table without this text, as reported by OrjanLax345 and ajbeling; not opened in the review.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "independent verification",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.94,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "47 of 50 cipher words, count_words.py (COUNTS.json).",
+  "gaps": [
+   {
+    "item": "[i]hr, ade[r]n, zwe[i] (lines 5-6): the signs as written give hr, adesn, zweh",
+    "blocker": "needs-physical-access",
+    "detail": "The writer's slips; only the minute in The Hague (A 11/XIV I/4 no. 26), not seen, could show the intended words."
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "OrjanLax345: transcription, key matched with the sibling letters, reading and translation (issue #3181)",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "fagerlind",
+    "role": "verification",
+    "note": "gustavfagerlind-bump: read the scan before seeing the issue, same text; three corrections to the sign table (issue #3181)",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "separate reading; WVO 124 as a third witness; the sch sign (issue #3182)",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the decipherments of the time of WVO 98 and 153",
+    "date": "1563-1566"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "126",
+    "label": "William of Orange to August of Saxony, Brussels, 16 September 1564, cipher postscript (f. 139)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.94,
+    "cipher_words": 50,
+    "holes": 3,
+    "summary": "Orange tells August in confidence that the Queen of Spain was bled twice and purged twice in a grave illness and lost her child.",
+    "note": "Issue #3181. Three holes: the writer's slips hr, adesn, zweh.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3181 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read as sentences: one coherent German sentence; the three marked holes are slips of the writer and leave the sense clear."
+    }
+   }
+  ]
+ }
+}

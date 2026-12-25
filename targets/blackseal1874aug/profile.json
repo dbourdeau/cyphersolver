@@ -11,33 +11,33 @@
    "country": "United Kingdom",
    "route": "unknown writer -> unknown reader (personal column)",
    "language": "English",
-   "cleartext_in_document": "interspersed",
+   "cleartext_in_document": "none",
    "plaintext": {
     "location": [
      "none"
     ]
    },
    "length": {
-    "tokens": 86,
-    "distinct": 23,
+    "tokens": 88,
+    "distinct": 24,
     "unit": "letters",
     "measured": true,
-    "file": "ciphertext.txt"
+    "file": "transcription.txt"
    },
    "transcription": {
-    "by": "published",
-    "source": "Ciphers of the Times OCR corpus (libraryponders), Newspapers/0FFO-1874-AUG29-001.txt, lines 4-6, following PARADOX",
-    "image_quality": "no images",
-    "notes": "OCR only; the Times Digital Archive images (Gale) were not seen by the contributor or by the review. Letters in the OCR are wrong in places."
+    "by": "mixed",
+    "source": "Two readings of the Times Digital Archive scan by the contributor's AI model (issue #3468) and the Ciphers of the Times corpus OCR",
+    "image_quality": "poor",
+    "notes": "5 letters are in none of the three readings and are marked [ ]. The scan was not seen for this project."
    },
-   "read": "not read"
+   "read": "read in part"
   }
  ],
  "system": {
   "types": [
    "polyalphabetic"
   ],
-  "summary": "Vigenere with a four-letter key (RICE, A=0) over the body letters of an English personal notice, with fitted phase changes (a rotation of the key at each break).",
+  "summary": "Vigenere with a four-letter key (RICE, A=0) over the whole notice, without a restart. Numbers are written as letters, a = 1.",
   "symbol_kind": "letters",
   "distinct_symbols": 26,
   "diacritics": {
@@ -53,32 +53,35 @@
    "present": false
   },
   "key_order": "keyword-derived",
-  "word_division": "none",
-  "notes": "Phase breaks may be slips of the encipherer or OCR losses; unknown."
+  "word_division": "kept",
+  "notes": "Earlier fitted restarts came from the OCR."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
    "found": "not found",
    "used": false,
-   "where": "The contributor's searches and the review's web search found no earlier solution; Palmer's Agony Column not consulted."
+   "where": "Web searches by the contributors and by the review found nothing. Palmer's Agony Column (2005) not seen."
   },
   "inputs": [
+   "images",
    "transcription"
   ],
   "attack": "ciphertext-only",
-  "human_role": "The contributor chose the targets from the catalogue and read the results; no person checked a letter against the print.",
+  "human_role": "emelele chose the target and found the key; Andrew Sabo read the page. No person is recorded as having compared the letters with the print.",
   "tools": [
    "custom Python and C++ solver",
    "Cyphersolver en-modern model",
-   "replay.py"
+   "decode.py"
   ],
   "models": [
    "OpenAI Codex (GPT-6), emelele",
-   "integration review (AI agent for the maintainers): replay"
+   "integration review (AI agent for the maintainers): replay",
+   "Claude (Anthropic), version not stated, for Andrew Sabo: two readings of the scan",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
   ],
   "first_date": "2026-12-14",
-  "last_date": "2026-12-15"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -109,13 +112,34 @@
    "technique": [
     "key matching"
    ],
-   "what": "replay.py applies key.tsv to the quoted body and reproduces the issue's mechanical line; English words in the output (see NOTES) are not chance. Print, corpus file and model runs not checked.",
+   "what": "A replay script applied key.tsv to the quoted body and reproduces the issue's mechanical line; English words in the output (see NOTES) are not chance. Print, corpus file and model runs not checked.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Andrew Sabo: page read from the Times Digital Archive scan before decoding (reading A); RICE runs through it without a restart.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Second reading of the same scan without sight of the key, the text or reading A (reading B).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers: the three readings compared with the key letter by letter; 83 of 88 letters stand in at least one of them. 18 of 22 words read.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
-  "key": "partial",
+  "class": "read in part",
+  "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "contribution": [
    "transcription",
@@ -124,19 +148,31 @@
   "verification": [
    "key confirms"
   ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "docs/_validate.py was not run: the transcription takes the letter that fits the key where the readings of the print differ, so a test on it would favour the key. The contributor of the key reports 19 shuffled refits for each notice, none at the score of the real text (issue #2414, on the OCR)."
+  },
   "provenance": "contributed",
-  "method_basis": "A four-letter Vigenere cycle found by exhaustive search on each notice separately, with fitted phase breaks; both texts were used in discovery, no hold-out. Only fragments of English read: decoded, not read.",
-  "fraction_read": 0.286,
-  "fraction_read_method": "estimated",
+  "method_basis": "Four-letter Vigenere key found on the OCR of the two Black Seal notices (issue #2414); confirmed on readings of the page.",
+  "fraction_read": 0.818,
+  "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "the contributor's v10_relabel.measure_text count (6 of 21 words as sense), not reproduced here",
+  "fraction_read_source": "decode.py --check: 18 of 22 words; a word with a letter that no reading of the print shows is a hole",
   "credits": [
    {
     "who": "emelele",
     "role": "solution",
     "date": "2026-12-14",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2414",
-    "note": "found the shared four-letter key and the phase breaks and proposed the readings, with OpenAI Codex"
+    "note": "found the four-letter key RICE, with OpenAI Codex"
+   },
+   {
+    "who": "sabo",
+    "role": "solution",
+    "date": "2026-12-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3468",
+    "note": "read the page twice, showed that the key runs without a restart, and gave the full text, with Claude"
    }
   ],
   "key_file": "key.tsv",
@@ -144,14 +180,34 @@
    {
     "doc": "10607",
     "label": "The Times, Black Seal personal notice, 29 August 1874",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "en",
-    "transcription": "ciphertext.txt",
+    "transcription": "transcription.txt",
     "decryption": "decryption.txt",
-    "reading": "reading_en.md",
-    "summary": "A short cipher notice under the heading BLACK-SEAL, in the Agony Column of The Times. RICE decodes the body to English: TO NEUCHATEL IF (letters 41 to 53, exact) and SAY WHERE; the rest is OCR noise.",
-    "read_share": 0.286,
-    "note": "The share is the contributor's count of words as sense; the OCR is noisy and the reading is editorial."
+    "reading": "reading.md",
+    "summary": "The writer reports a death (\"Widow dead\"), points to The Times of 22 May, and has written to Neuchatel.",
+    "read_share": 0.818,
+    "note": "The holes are words with a supplied letter; the sense is not in doubt.",
+    "cipher_words": 22,
+    "holes": 4,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3468 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Coherent English with one key and no restart. 4 of 22 words hold a letter that no reading of the print shows. The page image was not seen."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "today, shall, write, to",
+    "blocker": "needs-physical-access",
+    "detail": "a letter in each word is not seen in any reading of the coarse scan"
+   },
+   {
+    "item": "Palmer 2005 may hold a reading",
+    "blocker": "needs-physical-access"
    }
   ]
  }

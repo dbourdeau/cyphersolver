@@ -1,0 +1,3 @@
+# Translation: NDWP Division II to Capt. Myszkowski in Riga, 29 February 1920: 4-digit Kod St I cipher telegram Ew/6 No. 8748/II on inviting Baltic delegates to Warsaw and preparing a separate military convention with Latvia (CAW-WBH I.301.8.652/2 p. 78, catalogue 6810)
+
+The Polish government [...] an understanding with the Baltic states regarding a convention. Accordingly, Finland, Estonia, and Latvia have been [...] to [...] delegates to Warsaw as [...]. [...] will take no part. It is [...] that Estonia too, after [...] relations with Russia, will not [...] delegates. Preparatory work is currently being conducted in the Supreme Command aimed at concluding a separate convention with Latvia, [...] convention of the Baltic states.

@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "kassel1594",
+ "title": "Alchemical cipher heading on f. 1r of Kassel, UB, 4° Ms. chem. 60[5,2 (late 16th century; catalogue 11858)",
+ "documents": [
+  {
+   "id": "f1r",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 60[5,2, f. 1r (ORKA image 9)",
+   "year": 1594,
+   "date": "c. 1594",
+   "route": "notebook; place of writing not known",
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf or in Broszinski (2011). Clear German transmutation recipes immediately follow on the lower two-thirds of f. 1r."
+   },
+   "length": {
+    "tokens": 110,
+    "distinct": 22,
+    "unit": "symbols",
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Transcribed directly from the native 4312x5433 ORKA Kassel IIIF scan (00000009.tif) with 2x micro-zoom crops and (R - B) blue-channel enhancement of the faded top-right edge of Line 1.",
+    "image_quality": "good",
+    "notes": "110 cipher letter signs across 6 lines (21 distinct glyph shapes, 22 surface tokens counting faded [H_BAR]? alongside clear [H_BAR]), plus 3 clear Arabic numerals (100, 100, 1000) and manuscript punctuation."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "1:1 monoalphabetic substitution cipher in invented and alchemical signs (19 base letters plus 2 capital variants, 21 glyph shapes on 110 cipher signs, IC 0.0724), written with manuscript word spaces and clear Arabic numerals (100, 100, 1000). One sign ([PI_BAR]) represents both u and v.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Checked Broszinski (2011) via Handschriftenportal, DECODE harvest, Cryptiana, Lasry GL.htm, Lang/Zotov/Piorko HistoCrypt survey, web search, and dbourdeau/cyphersolver issues/PRs/targets on 23 Dec 2026: no prior reading found.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jakub Frąckiewicz (@KubaFracek) directed the search, cipher selection, and submission.",
+  "models": [
+   "Gemini (Google DeepMind), 23 Dec 2026: inspected native ORKA IIIF scans and micro-zoom crops, produced the neutral-ID transcription, recovered the 19-letter monoalphabetic key ciphertext-only, wrote decode.py and control_test.py, and drafted reading_de.md, translation_en.md, and NOTES.md."
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Fetched native 4312x5433 ORKA Kassel IIIF scan of f. 1r (image 9), cropped 2x micro-zooms and blue-channel (R - B) enhancement of faded Line 1 right edge; transcribed all 6 cipher lines into neutral visual glyph IDs (110 cipher signs, 21 glyph shapes, 3 clear Arabic numerals).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "what": "Used the clear Arabic numerals 100 (then read as 10), 100, and 1000 on Lines 4-5 alongside repeated 3-, 5-, and 7-sign words to anchor ein, theil, and theilen (t, h, e, i, l, n), then propagated across all six lines to recover all 19 base letters and 2 capital forms in a consistent 1:1 monoalphabetic substitution.",
+   "result": "worked",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Checked ORKA image 258 (f. 125v) mentioned in catalogue vetting: confirmed it is an unrelated 9-digit-plus-symbol vowel/consonant cipher table.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Ran offline 2,000-permutation control (control_test.py) against lang/lexicons/de.json.gz on the 26 merged cipher words: 25/26 exact lexicon matches (96.2%, only Latin lapitem absent) vs null 2.66 +/- 2.08 (z = +10.72, 0/2000 beats, p < 0.0005); 4-gram LM -2.6872 vs null -5.7269 +/- 0.2906 (z = +10.46, 0/2000 beats, p < 0.0005).",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Offline 2,000-permutation control against lang/lexicons/de.json.gz (control_test.py): 25/26 exact German word matches (z = +10.72, 0/2000 beats) and 4-gram LM z = +10.46 (0/2000 beats, p < 0.0005)."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The 19-letter monoalphabetic substitution key (plus 2 capital variants) was recovered purely from the ciphertext and its clear Arabic numerals (100, 100, 1000) on f. 1r without any external key, glossary, or decipherment. The key table on f. 125v was checked and found to belong to a different digit cipher.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "matched control",
+   "historical consistency",
+   "independent verification"
+  ],
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "note": "ciphertext-only break, native IIIF transcription, offline permutation control, reading, and English translation (catalogue #11858, with Gemini)",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "houtrouw",
+    "role": "verification",
+    "note": "Second, separate reading with Claude Opus 5.6; corrected the number in line 4 to 100 (issue #3432)",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "line 1, la[p]item",
+    "blocker": "too-short",
+    "detail": "the sign for o with a longer stem; p comes from the sense"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f1r",
+    "language": "de",
+    "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3390 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Read as German: 'Wie du den lapitem brauchen und auf ein oder ander metal werffen solt. Das ein theil 100 und von den 100 theilen ein theil 1000 theilen gut golt gibt.' Whole sentences of an alchemical projection recipe; the p of lapitem comes from the sense. All six lines compared sign by sign with ORKA image 9; two signs of 'brauchen' are faded at the edge."
+    },
+    "summary": "Encrypted title and projection ratio introducing the clear German transmutation recipes on f. 1r: instructs how to use the philosophers' stone (lapitem) and cast it upon metals so that one part yields 100, and from 100 parts one part yields 1,000 parts of good gold.",
+    "read_share": 0.9615,
+    "cipher_words": 26,
+    "holes": 1,
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_de.md",
+    "translation": "translation_en.md"
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "fraction_read": 0.9615,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_de.md",
+  "first_break": true
+ }
+}

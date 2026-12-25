@@ -1,0 +1,477 @@
+# ericsberg289-1674 | the period decipherment read as running Swedish, word by word, with the numbers under each word. Added 22 Dec 2026, after the maintainer's reading of image 135 (pull request 2974).
+# It stands beside the frozen files; transcription_*.txt, disagreements.tsv, key.tsv and measurement_*/ are not changed and nothing here was used by any measurement.
+# One Claude agent re-read the glosses on the Riksarkivet images with the numbers, the table and the maintainer's comment in view. It is therefore NOT a blind reading and not an independent check of the table. No person has checked it.
+# kind: word = a word of the period decipherment; null = numbers with no letter under the decipherment (all are multiples of 10); open = not explained; repeat = catchword repeated at a page turn.
+# gloss: the word as read on the image, "_" not used; "?" = letters unclear on the image, the word is settled by the numbers and the sentence; (r) = a last stroke that the numbers do not carry; [..] = the part of a word that stands on the other page.
+# numbers: reader A's stream; where A was doubtful or A and B differ, or where this pass reads otherwise, the number adopted is given and the change is in the last column: old>new (person = human_check_211.tsv agrees; image = seen on the image; context = only this number spells the word). On image 123, 253 is placed where reader B has it.
+# values: the value of each number in key_v3_from_corrected_glosses.tsv; <n> = no value. spelling: same = the values spell the gloss (case, doubled letters, a/å/ä, o/ö, v/w, i/y, t/th/dt, k/ck set aside); differs = they do not letter for letter (a letter left out, a final h, -e for -a, an abbreviation).
+# groups_A = the group numbers of reader A in transcription_*.txt that hold these numbers.
+letter	image	item	kind	gloss	numbers	values	spelling	groups_A	number_changes
+1674-10-21	109	1	null	-	70	-	-	g1	-
+1674-10-21	109	2	word	att	81.297	a.tt	same	g2	-
+1674-10-21	109	3	null	-	360	-	-	g3	-
+1674-10-21	109	4	word	förklara	39.58.69.155.49.117.107.187	f.ö.r.k.l.a.r.a	same	g4,g5	-
+1674-10-21	109	5	open	-	8	-	-	g5	{18|8}>8 (image)
+1674-10-21	109	6	word	oss	103.77	o.ss	same	g6	108>103 (context)
+1674-10-21	109	7	null	-	100	-	-	g6	-
+1674-10-21	109	8	word	emot	88.53.164.296	e.m.o.th	same	g7	-
+1674-10-21	109	9	null	-	180	-	-	g8	-
+1674-10-21	109	10	word	Churbrandenburg	1281.634	chur.brandenburg	same	g9,g10	-
+1674-10-21	109	11	null	-	190	-	-	g10	-
+1674-10-21	109	12	word	att	224.366	a.tt	same	g11	-
+1674-10-21	109	13	null	-	260	-	-	g12	-
+1674-10-21	109	14	word	den	1495	den	same	g13	-
+1674-10-21	109	15	null	-	430	-	-	g14	-
+1674-10-21	109	16	word	Alliance	777	alliance	same	g15	-
+1674-10-21	109	17	null	-	150	-	-	g16	-
+1674-10-21	109	18	word	nyligen	102.308.49.45.148.88.162	n.ij.l.i.g.e.n	same	g17,g18	-
+1674-10-21	109	19	null	-	40	-	-	g19	-
+1674-10-21	109	20	word	hafwer?	44.117.39.373.138.214	h.a.f.w.e.r	same	g19,g20	37{2|3}>373 (context);1?8>138 (context)
+1674-10-21	109	21	null	-	560	-	-	g21	-
+1674-10-21	109	22	word	slutit	71.98.299.294.95.398	s.l.u.t.i.t	same	g22,g23	-
+1674-10-21	109	23	word	medh?	53.195.28.257	m.e.d.h	same	g24	-
+1674-10-21	109	24	word	Generalstaterne	1902	generalstaterne	same	g25	-
+1674-10-21	109	25	null	-	80	-	-	g26	-
+1674-10-21	109	26	word	och	57.128.44	o.c.h	same	g27	-
+1674-10-21	109	27	null	-	20	-	-	g27	-
+1674-10-21	109	28	word	dess	28.138.114	d.e.ss	same	g28	1?8>138 (context)
+1674-10-21	109	29	word	Allierade	955.32.107.187.242.88	alli.e.r.a.d.e	same	g29,g30	-
+1674-10-21	109	30	word	Churförsten	1289	churförst	differs	g31	-
+1674-10-21	109	31	null	-	110	-	-	g32	-
+1674-10-21	109	32	word	nu	102.404	n.u	same	g33	-
+1674-10-21	109	33	null	-	190	-	-	g34	-
+1674-10-21	109	34	word	i	95	i	same	g35	-
+1674-10-21	109	35	null	-	100	-	-	g36	-
+1674-10-21	109	36	word	krafft	2291	krafft	same	g37	-
+1674-10-21	109	37	null	-	370	-	-	g38	-
+1674-10-21	109	38	word	aff	81.147	a.ff	same	g39	-
+1674-10-21	109	39	word	densamma	28.32.162.108.117.53.159.224	d.e.n.s.a.m.m.a	same	g40,g41,g42	-
+1674-10-21	109	40	null	-	290	-	-	g43	-
+1674-10-21	109	41	word	præsterar	64.107.15.78.88.176.195.283	p.r.æ.st.e.r.e.r	differs	g44	{45|15}>15 (context)
+1674-10-21	109	42	word	sendt	177.32.55.31	s.e.n.dt	same	g45	-
+1674-10-21	109	43	null	-	30	-	-	g46	-
+1674-10-21	109	44	word	sin	108.45.102	s.i.n	same	g46	-
+1674-10-21	109	45	word	hielp	94.45.55.49.64	h.i.n.l.p	differs	g46,g47,g48,g49	-
+1674-10-21	109	46	null	-	240	-	-	g50	-
+1674-10-21	109	47	word	att	11.297	a.tt	same	g51	-
+1674-10-21	109	48	word	låta	98.117.294.187	l.a.t.a	same	g52,g53	-
+1674-10-21	109	49	null	-	30.110	-	-	g53,g54	-
+1674-10-21	109	50	word	recuperera	176.32.22.368.105.88.69.32.107.11	r.e.c.u.p.e.r.e.r.a	same	g55	-
+1674-10-21	109	51	null	-	290	-	-	g56	-
+1674-10-21	109	52	word	Grave	42.214.224.305.88	g.r.a.v.e	same	g56	-
+1674-10-21	109	53	null	-	240	-	-	g57	-
+1674-10-21	109	54	word	löper	205.58.171.195.107	l.ö.p.e.r	same	g58	-
+1674-10-21	109	55	word	och?	103.25	o.h	differs	g59	-
+1674-10-21	109	56	word	sträfwer	115.107.14.146.306.138.283	st.r.ä.f.w.e.r	same	g60	1?8>138 (context)
+1674-10-21	109	57	word	emot	195.101.57.296	e.m.o.th	same	g61	-
+1674-10-21	109	58	null	-	290	-	-	g62	-
+1674-10-21	109	59	word	Westphaliske Freden	3525.138.102	westphaliske fred.e.n	same	g63	1?8>138 (context)
+1674-10-21	109	60	word	wår	306.11.69	w.a.r	same	g64	?06>306 (context)
+1674-10-21	109	61	null	-	30	-	-	g64	-
+1674-10-21	109	62	word	uppå	299.64.105.117	u.p.p.a	same	g65	-
+1674-10-21	109	63	word	samma	71.11.53.101.224	s.a.m.m.a	same	g66,g67	-
+1674-10-21	109	64	word	fond	39.57.103.269	f.o.o.nd	same	g68	-
+1674-10-21	109	65	word	medh	159.32.28.44	m.e.d.h	same	g68,g69	-
+1674-10-21	109	66	word	Franckrijke?	637	franckrijke	same	g70	-
+1674-10-21	109	67	null	-	640	-	-	g71	-
+1674-10-21	109	68	word	slutna	177.49.368.364.162.245	s.l.u.t.n.e	differs	g72,g73	-
+1674-10-21	109	69	word	förbundet	146.104.69.21.473.268.135.245.503	f.ö.r.b.u.n.d.e.t	same	g73,g74	479>473 (context)
+1674-10-21	111	1	word	om	209.101	o.m	same	g1	-
+1674-10-21	111	2	null	-	30	-	-	g2	-
+1674-10-21	111	3	word	Churförstens	1289.32.55.71	churförst.e.n.s	same	g3	-
+1674-10-21	111	4	null	-	230	-	-	g4	-
+1674-10-21	111	5	word	ostadige	57.78.11.28.45.42.138	o.st.a.d.i.g.e	same	g4	-
+1674-10-21	111	6	word	och	164.84	o.ch	same	g5	-
+1674-10-21	111	7	word	fahrlige?	39.81.94.176.98.152.148.195	f.a.h.r.l.i.g.e	same	g6,g7,g8,g9,g10	132>152 (context)
+1674-10-21	111	8	word	wenskapen?	373.88.55.108.22.97.117.64.88.208	w.e.n.s.c.k.a.p.e.n	same	g10,g11,g12	-
+1674-10-21	111	9	word	uthaff	299.294.44.11.147	u.t.h.a.ff	same	g13	-
+1674-10-21	111	10	null	-	40	-	-	g14	-
+1674-10-21	111	11	word	Puffendorffs	64.368.254.32.55.28.103.69.41.71	p.u.ff.e.n.d.o.r.ff.s	same	g15	-
+1674-10-21	111	12	word	derwijdh	28.14.107.306.45.135.94	d.ä.r.w.i.d.h	differs	g16,g17	-
+1674-10-21	111	13	word	Keysaren	639.195.162	keysar.e.n	same	g18	-
+1674-10-21	111	14	word	uthaff	368.296.81.147	u.th.a.ff	same	g19	-
+1674-10-21	111	15	word	Churförsten	1281.1832.245.55	chur.först.e.n	same	g20,g21	-
+1674-10-21	111	16	word	emot	88.53.57.365	e.m.o.t	same	g22	-
+1674-10-21	111	17	word	oss	164.184	o.ss	same	g23	-
+1674-10-21	111	18	word	bringas	127.107.95.208.42.117.177	b.r.i.n.g.a.s	same	g24,g25,g26	-
+1674-10-21	111	19	word	på	105.187	p.a	same	g27	-
+1674-10-21	111	20	null	-	30.230	-	-	g28,g29	-
+1674-10-21	111	21	word	bahnen	234.11.94.55.32.162	b.a.h.n.e.n	same	g29,g30,g31	-
+1674-10-21	111	22	word	Devicta	28.32.305.95.22.364.224	d.e.v.i.c.t.a	same	g32	-
+1674-10-21	111	23	null	-	240.40	-	-	g33,g34	-
+1674-10-21	111	24	word	Gallia	148.187.52.152.11	g.a.ll.i.a	same	g34,g35	-
+1674-10-21	111	25	word	beneficium	127.32.208.88.146.152.128.202.473.207	b.e.n.e.f.i.c.i.u.m	same	g36	-
+1674-10-21	111	26	word	ordinis	57.69.28.95.55.258.215	o.r.d.i.n.i.s	same	g37,g38	-
+1674-10-21	111	27	word	torde	294.57.107.242.32	t.o.r.d.e	same	g39	-
+1674-10-21	111	28	word	hafwa	44.81.39.373.11	h.a.f.w.a	same	g40,g41	-
+1674-10-21	111	29	word	att	117.364	a.t	same	g42	-
+1674-10-21	111	30	word	förwenta	146.58.107.306.82.55.509.224	f.ö.r.w.ä.n.t.a	differs	g43	509>509 (image)
+1674-10-21	111	31	word	wår	373.117.176	w.a.r	same	g44	-
+1674-10-21	111	32	word	Reputation	2991.11.398.45.103.102	reput.a.t.i.o.n	same	g45	-
+1674-10-21	111	33	word	och	57.22.25	o.c.h	same	g46	?7>57 (context)
+1674-10-21	111	34	word	säkerheet	71.82.48.32.69.94.32.138.294	s.ä.k.e.r.h.e.e.t	same	g47,g48	-
+1674-10-21	111	35	word	att	81.366	a.tt	same	g49	-
+1674-10-21	111	36	word	wij	306.374	w.ij	same	g50	-
+1674-10-21	111	37	word	oss	103.184	o.ss	same	g51	-
+1674-10-21	111	38	word	för	146.58.69	f.ö.r	same	g52	-
+1674-10-21	111	39	word	denne	28.32.55.162.195	d.e.n.n.e	same	g53	-
+1674-10-21	111	40	word	otacksamme?	57.364.117.27.215.187.266.88	o.t.a.ck.s.a.mm.e	same	g54,g55	-
+1674-10-21	111	41	word	Grannen	42.283.224.162.208.32.55	g.r.a.n.n.e.n	same	g56,g57	-
+1674-10-21	111	42	word	bettre	127.14.297.69.32	b.ä.tt.r.e	differs	g58	-
+1674-10-21	111	43	word	härnest	94.81.69.55.82.115	h.a.r.n.ä.st	differs	g59	-
+1674-10-21	111	44	null	-	40	-	-	g60	-
+1674-10-21	111	45	word	i	258	i	same	g60	-
+1674-10-21	112	1	word	acht	224.191.468	a.ch.t	same	g1	-
+1674-10-21	112	2	word	taga	503.117.255.224	t.a.g.a	same	g1	-
+1674-10-21	112	3	word	och	209.132	o.ch	same	g1	-
+1674-10-21	112	4	word	därtill	135.121.107.294.45.52	d.ä.r.t.i.ll	same	g1,g2	1?5>135 (context);4{3|5}>45 (context)
+1674-10-21	112	5	word	dhe?	242.151.32	d.h.e	same	g3	-
+1674-10-21	112	6	word	medel	101.138.28.88.99	m.e.d.e.ll	same	g3	-
+1674-10-21	112	7	word	bruka	127.176.299.97.224	b.r.u.k.a	same	g4	-
+1674-10-21	112	8	word	måste?	53.187.222.88	m.a.st.e	same	g5	-
+1674-10-21	112	9	word	hwilke?	151.411.95.98.48.195	h.w.i.l.k.e	same	g5	-
+1674-10-21	112	10	word	oss	103.221	o.ss	same	g6	-
+1674-10-21	112	11	word	för	39.58.283	f.ö.r	same	g6	-
+1674-10-21	112	12	word	hans	94.11.55.114	h.a.n.ss	same	g7	-
+1674-10-21	112	13	word	owillia	103.515.202.265.258.224	o.w.i.ll.i.a	same	g7	-
+1674-10-21	112	14	null	-	240	-	-	g8	-
+1674-10-21	112	15	word	à couvert	187.235.57.368.372.32.69.294	a.c.o.u.v.e.r.t	differs	g8,g9	-
+1674-10-21	112	16	word	sättia	71.188.471.258.117	s.ä.tt.i.a	same	g10,g11	-
+1674-10-21	112	17	word	samma	177.187.159.207.11	s.a.m.m.a	same	g12	-
+1674-10-21	112	18	word	resolution	2998.626	resol(v/u).tion	same	g13	?26>626 (context)
+1674-10-21	112	19	word	därwid	28.117.107.411.202.28.94	d.a.r.w.i.d.h	differs	g14,g15	-
+1674-10-21	112	20	word	det	135.32.364	d.e.t	same	g15	-
+1674-10-21	112	21	word	Keyserlige?	2242	keyserlige	same	g16	-
+1674-10-21	112	22	word	hoffwet	2091.306.32.364	hoff.w.e.t	same	g16	-
+1674-10-21	112	23	word	torde	468.103.107.28.88	t.o.r.d.e	same	g17	-
+1674-10-21	112	24	word	wara	411.117.283.81	w.a.r.a	same	g18	-
+1674-10-21	112	25	word	mycket	53.413.86.32.503	m.ij.k.e.t	same	g19	41{3|5}>413 (context)
+1674-10-21	112	26	word	oangenehm?	164.81.55.42.138.208.32.94.101	o.a.n.g.e.n.e.h.m	same	g20,g21	-
+1674-10-21	112	27	null	-	110.380	-	-	g21,g22	-
+1674-10-21	112	28	word	mehra	159.44.107.117	m.h.r.a	differs	g22	-
+1674-10-21	112	29	null	-	50	-	-	g23	-
+1674-10-21	112	30	word	skynda?	73.374.162.242.117	sk.ij.n.d.a	same	g23,g24	-
+1674-10-21	112	31	word	Edher	88.135.94.195.107	e.d.h.e.r	same	g25,g26	{288|88}>88 (context)
+1674-10-21	112	32	word	depeche	1498.32	depech.e	same	g27,g28	-
+1674-10-30	123	1	null	-	270	-	-	g1	-
+1674-10-30	123	2	word	icke	45.193.245	i.ck.e	same	g1	-
+1674-10-30	123	3	word	längre	49.121.102.148.107.138	l.ä.n.g.r.e	same	g1,g2	-
+1674-10-30	123	4	null	-	180	-	-	g3	-
+1674-10-30	123	5	word	medh	53.88.28.94	m.e.d.h	same	g3,g4	-
+1674-10-30	123	6	word	wår	306.11.176	w.a.r	same	g4	-
+1674-10-30	123	7	null	-	70.420	-	-	g4	-
+1674-10-30	123	8	word	armatur	1008.187.294.299.214	arm.a.t.u.r	same	g5	-
+1674-10-30	123	9	word	uthan	368.296.224.102	u.th.a.n	same	g6,g7	-
+1674-10-30	123	10	word	engagement	1636.344	engage.ment	same	g8,g9	-
+1674-10-30	123	11	null	-	360	-	-	g10	-
+1674-10-30	123	12	word	torde	398.57.69.28.245	t.o.r.d.e	same	g10,g11	-
+1674-10-30	123	13	word	kunna	97.299.55.102.117	k.u.n.n.a	same	g12	-
+1674-10-30	123	14	null	-	10	-	-	g13	-
+1674-10-30	123	15	word	stå	78.11.81	st.a.a	same	g14	-
+1674-10-30	123	16	word	wara	373.187.176.224	w.a.r.a	same	g15	370>373 (context)
+1674-10-30	123	17	null	-	50	-	-	g15	-
+1674-10-30	123	18	word	wår	411.117.176	w.a.r	same	g16	-
+1674-10-30	123	19	null	-	860	-	-	g17	-
+1674-10-30	123	20	word	medh	101.138.28.94	m.e.d.h	same	g18,g19	-
+1674-10-30	123	21	word	Franckrijke?	637	franckrijke	same	g20	-
+1674-10-30	123	22	word	slutne?	71.49.404.364.162.195	s.l.u.t.n.e	same	g21,g22,g24	-
+1674-10-30	123	23	word	förbund	146.104.69.127.473.55.87	f.ö.r.b.u.n.d	same	g25	-
+1674-10-30	123	24	word	förplichtat?	253.165.105.49.95.84.294.224.468	f.p.p.l.i.ch.t.a.t	differs	g23,g26,g27	-
+1674-10-30	123	25	word	wenda?	306.32.162.28.224	w.e.n.d.a	same	g28,g29	-
+1674-10-30	123	26	null	-	70	-	-	g30	-
+1674-10-30	123	27	word	densamma	135.88.102.71.117.53.207.224	d.e.n.s.a.m.m.a	same	g30,g31	-
+1674-10-30	123	28	word	emot	195.159.57.365	e.m.o.t	same	g32	-
+1674-10-30	123	29	word	Ch. Brandeburg	1283	churbrandenburg	differs	g33	1280>1283 (person)
+1674-10-30	123	30	word	om	103.101	o.m	same	g34	-
+1674-10-30	123	31	word	han	94.81.55	h.a.n	same	g34	-
+1674-10-30	123	32	word	på?	277.11	p.a	same	g34	-
+1674-10-30	123	33	word	a	117	a	same	g34	-
+1674-10-30	123	34	null	-	200	-	-	g35	-
+1674-10-30	123	35	word	den	1495	den	same	g35	-
+1674-10-30	123	36	word	förmahningen?	39.104.176.159.44.102.202.208.148.88.268	f.ö.r.m.h.n.i.n.g.e.n	differs	g35,g36	-
+1674-10-30	123	37	word	icke	258.134.32	i.ck.e	same	g37	-
+1674-10-30	123	38	word	will	373.95.99	w.i.ll	same	g38	-
+1674-10-30	123	39	word	draga	242.214.11.148.117	d.r.a.g.a	same	g39	-
+1674-10-30	123	40	null	-	270	-	-	g40	-
+1674-10-30	123	41	word	sina	71.45.208.187	s.i.n.a	same	g40,g41	-
+1674-10-30	123	42	word	wapen	3468	wapen	same	g42	-
+1674-10-30	123	43	null	-	370	-	-	g42	-
+1674-10-30	123	44	word	tillbakars	398.202.158.127.187.86.81.214.71	t.i.ll.b.a.k.a.r.s	same	g42,g43	-
+1674-10-30	123	45	word	ressentiment	3001.599	ressentimen.t	same	g44	3?001>3001 (person)
+1674-10-30	123	46	word	så	215.11	s.a	same	g45	-
+1674-10-30	123	47	word	länge	49.14.102.148.32	l.ä.n.g.e	same	g45	-
+1674-10-30	123	48	word	tänckia	398.224.55.193.45.81	t.a.n.ck.i.a	same	g45,g46	-
+1674-10-30	123	49	word	att	117.297	a.tt	same	g46	-
+1674-10-30	123	50	null	-	230	-	-	g46	-
+1674-10-30	123	51	word	differera	1532.348.117	differe.r.a	same	g47	-
+1674-10-30	123	52	word	till	364.95.52	t.i.ll	same	g48	-
+1674-10-30	123	53	word	dess	135.88.114	d.e.ss	same	g49	-
+1674-10-30	123	54	word	wij	411	w	differs	g50	-
+1674-10-30	123	55	word	uthaff	299.296.187.147	u.th.a.ff	same	g50	-
+1674-10-30	123	56	null	-	200	-	-	g50	-
+1674-10-30	123	57	word	Konungen i Dannemarck	2261	konungen i dannemarck	same	g51	-
+1674-10-30	126	1	repeat	-	2261	-	-	g1	-
+1674-10-30	126	2	word	nå	55.11	n.a	same	g2	-
+1674-10-30	126	3	word	ett	32.471	e.tt	same	g2	-
+1674-10-30	126	4	word	positifft	64.103.71.95.294.202.41.364	p.o.s.i.t.i.ff.t	same	g2	-
+1674-10-30	126	5	word	swar	108.373.117.283	s.w.a.r	same	g3	-
+1674-10-30	126	6	word	om	57.53	o.m	same	g4	-
+1674-10-30	126	7	word	han	94.11.55	h.a.n	same	g4	-
+1674-10-30	126	8	word	Neutraliteten	102.32.301.294.69.81.49.45.364.88.398.138.162	n.e.u.t.r.a.l.i.t.e.t.e.n	same	g5,g6,g7,g8,g9,g10	-
+1674-10-30	126	9	word	oprichtigt	103.64.176.95.84.468.152.148.503	o.p.r.i.ch.t.i.g.t	same	g11,g12,g13,g14,g15	-
+1674-10-30	126	10	null	-	30	-	-	g16	-
+1674-10-30	126	11	word	cultivera	22.299.98.294.152.305.32.214.117	c.u.l.t.i.v.e.r.a	same	g17,g18,g19	-
+1674-10-30	126	12	word	sijne	71.308.55.88	s.ij.n.e	same	g20	-
+1674-10-30	126	13	word	medh	159.245.28.257	m.e.d.h	same	g21,g22,g23,g24	-
+1674-10-30	126	14	word	Keysaren	639	keysar	differs	g25	-
+1674-10-30	126	15	word	Brandenburg	643	brandenburg	same	g26	-
+1674-10-30	126	16	word	och	271.84	o.ch	same	g26	-
+1674-10-30	126	17	null	-	370	-	-	g26	-
+1674-10-30	126	18	word	Holland	2097	holland	same	g26	-
+1674-10-30	126	19	null	-	390	-	-	g26	-
+1674-10-30	126	20	word	slutne	177.263.473.364.208.32	s.l.u.t.n.e	same	g27	263>263 (person)
+1674-10-30	126	21	word	liguer	2352.214	ligue.r	same	g28,g29	-
+1674-10-30	126	22	word	medh	101.32.242.94	m.e.d.h	same	g29	-
+1674-10-30	126	23	word	oss	57.184	o.ss	same	g29	157>57 (context)
+1674-10-30	126	24	word	bryta	127.107.308.294.117	b.r.ij.t.a	same	g29,g30	-
+1674-10-30	126	25	word	will	411.258.265	w.i.ll	same	g30	-
+1674-10-30	126	26	word	uthi?	299.401.258	u.th.i	same	g31	-
+1674-10-30	126	27	word	Tyskland	3285	tyskland	same	g31	-
+1674-10-30	126	28	word	något	102.11.255.209.503	n.a.g.o.t	same	g32	-
+1674-10-30	126	29	word	werkeligit	477.32.283.86.88.98.45.148.398	w.e.r.k.e.l.i.g.t	differs	g33,g34,g35,g36	-
+1674-10-30	126	30	null	-	370	-	-	g37	-
+1674-10-30	126	31	word	företaga	39.58.107.88.468.117.255.224	f.ö.r.e.t.a.g.a	same	g37	-
+1674-10-30	126	32	null	-	350	-	-	g38	850>350 (person)
+1674-10-30	126	33	word	een	195.32.102	e.e.n	same	g39	-
+1674-10-30	126	34	word	cathegorisk?	22.187.365.32.148.164.107.152.235	c.a.t.e.g.o.r.i.c	differs	g40,g41,g42	-
+1674-10-30	126	35	open	-	173	-	-	g43	-
+1674-10-30	126	36	word	förklaring	146.211.283.97.49.81.176.95.55.255	f.ö.r.k.l.a.r.i.n.g	same	g43,g44,g45,g46	-
+1674-10-30	126	37	word	däreffter	28.224.107.138.41.503.88.176	d.a.r.e.ff.t.e.r	same	g47,g48,g49,g50,g51	-
+1674-10-30	126	38	word	om	164.159	o.m	same	g52	-
+1674-10-30	126	39	word	icke	95.134.32	i.ck.e	same	g53	-
+1674-10-30	126	40	word	nå a?	162.11.224	n.a.a	differs	g54,g55	-
+1674-10-30	126	41	word	kunna?	97.155.508.102.162.187	k.k.u.n.n.a	same	g55,g56,g57	-
+1674-10-30	126	42	word	resolvera	2998.88.214.81	resol(v/u).e.r.a	same	g58	-
+1674-10-30	126	43	word	hwad	94.373.117.242.257	h.w.a.d.h	differs	g59	-
+1674-10-30	126	44	null	-	320	-	-	g60	-
+1674-10-30	126	45	word	wij	411.374	w.ij	same	g61	-
+1674-10-30	126	46	word	wår?	477.224.283	w.a.r	same	g62	-
+1674-10-30	126	47	word	rijkes?	214.413.204.88.108	r.ij.k.e.s	same	g62	-
+1674-10-30	126	48	word	säkerheet	177.187.48.195.214.94.32.245.503	s.a.k.e.r.h.e.e.t	same	g62,g63	-
+1674-10-30	126	49	word	att	187.366	a.tt	same	g64	-
+1674-10-30	127	1	word	låta	49.224.294.81	l.a.t.a	same	g1	-
+1674-10-30	127	2	word	straffa	78.107.11.41.117	st.r.a.ff.a	same	g2	-
+1674-10-30	127	3	word	hans	44.187.102.71	h.a.n.s	same	g3,g4	-
+1674-10-30	127	4	word	persohn	105.195.176.108.164.55	p.e.r.s.o.n	differs	g4,g5,g6	104>108 (person)
+1674-11-18	128	1	null	-	410	-	-	g1	-
+1674-11-18	128	2	word	we[le]	373.138	w.e	same	g1	-
+1674-11-18	129	1	word	[we]le	49.88	l.e	same	g1	-
+1674-11-18	129	2	null	-	80	-	-	g2	-
+1674-11-18	129	3	word	fuller	39.299.99.32.283	f.u.ll.e.r	same	g2	-
+1674-11-18	129	4	word	dett	28.195.294	d.e.t	same	g3	-
+1674-11-18	129	5	null	-	460	-	-	g4	-
+1674-11-18	129	6	word	besta	324.78.81	be.st.a	same	g4	-
+1674-11-18	129	7	null	-	10	-	-	g5	-
+1674-11-18	129	8	word	förmoda	146.104.283.101.57.242.117	f.ö.r.m.o.d.a	same	g5	-
+1674-11-18	129	9	word	deras?	135.32.69.88.71	d.e.r.e.s	differs	g6	-
+1674-11-18	129	10	word	tillstånd	364.45.158.115.187.55.28.94	t.i.ll.st.a.n.d.h	differs	g6	-
+1674-11-18	129	11	null	-	280	-	-	g6	-
+1674-11-18	129	12	word	synes?	177.308.102.32.215	s.ij.n.e.s	same	g7	308?>308 (context)
+1674-11-18	129	13	word	dhen	135.44.88.102	d.h.e.n	same	g8	-
+1674-11-18	129	14	null	-	20	-	-	g9	-
+1674-11-18	129	15	word	slätta?	71.156.14.297.224	s.l.ä.tt.a	same	g9,g10	-
+1674-11-18	129	16	word	och	57.22.151	o.c.h	same	g10	-
+1674-11-18	129	17	word	twifwelachtige	398.306.202.39.373.138.205.11.128.94.468.258.42.245	t.w.i.f.w.e.l.a.c.h.t.i.g.e	same	g10,g11,g12,g13	-
+1674-11-18	129	18	null	-	30.370	-	-	g14	-
+1674-11-18	129	19	word	beskaffenheeten	127.88.74.117.41.32.55.94.138.195.622	b.e.sk.a.ff.e.n.h.e.e.ten	same	g14,g15	-
+1674-11-18	129	20	word	sielff	108.95.32.49.41	s.i.e.l.ff	same	g16	-
+1674-11-18	129	21	null	-	50	-	-	g17	-
+1674-11-18	129	22	word	tillstå	503.95.52.185.117.224	t.i.ll.st.a.a	same	g18,g19	-
+1674-11-18	129	23	word	dee	28.32.88	d.e.e	same	g20	-
+1674-11-18	129	24	word	Spaniske	3186.195	spanisk.e	same	g20,g21	-
+1674-11-18	129	25	null	-	70	-	-	g21	-
+1674-11-18	129	26	word	consilier?	1396.88.214	consili.e.r	same	g22	-
+1674-11-18	129	27	word	alldels	224.99.331.593	a.ll.de.ls	same	g23	-
+1674-11-18	129	28	word	prædominera	64.107.15.28.103.101.95.102.32.176.11	p.r.æ.d.o.m.i.n.e.r.a	same	g24,g25	-
+1674-11-18	129	29	word	hoop	151.57.271.171	h.o.o.p	same	g26	-
+1674-11-18	129	30	word	fåfänge	39.117.146.82.208.358	f.a.f.ä.n.ge	same	g27	-
+1674-11-18	129	31	word	förhopningar	253.104.69.151.164.212.102.152.268.148.81.283	f.ö.r.h.o.p.n.i.n.g.a.r	same	g28,g29	-
+1674-11-18	129	32	word	flattera	1774.88.107.157	flatt.e.r.a	same	g30	-
+1674-11-18	129	33	word	icke	95.27.32	i.ck.e	same	g31	-
+1674-11-18	129	34	word	nåt?	102.117.294	n.a.t	same	g32	-
+1674-11-18	129	35	word	sin	71.152.162	s.i.n	same	g33	-
+1674-11-18	129	36	word	räkning	107.227.48.55.202.55.148	r.ä.k.n.i.n.g	same	g34,g35	-
+1674-11-18	129	37	word	Fortunæ	1787.368.162.122	fort.u.n.æ	same	g36	-
+1674-11-18	129	38	word	Gallicæ	255.187.52.202.22.228	g.a.ll.i.c.æ	same	g37,g38	-
+1674-11-18	129	39	word	Keysaren	639.88.55	keysar.e.n	same	g39	{84|88}>88 (person)
+1674-11-18	129	40	null	-	200	-	-	g40	-
+1674-11-18	129	41	word	sielff	108.95.32.98.41	s.i.e.l.ff	same	g41	-
+1674-11-18	129	42	word	hans	44.11.102.108	h.a.n.s	same	g42	-
+1674-11-18	129	43	word	armeer	1009.107	armee.r	same	g42	-
+1674-11-18	129	44	word	leffwa?	156.32.41.306.187	l.e.ff.w.a	same	g43	-
+1674-11-18	129	45	word	på	171.81	p.a	same	g44	-
+1674-11-18	129	46	word	Rijksständernas	214.374.86.71.3204.107.162.88.177	r.ij.k.s.stände.r.n.e.s	differs	g45,g46	-
+1674-11-18	129	47	word	pung	105.369.208.255	p.u.n.g	same	g47	-
+1674-11-18	129	48	word	bekostnat	324.97.57.78.102.364	be.k.o.st.n.t	differs	g48,g49	-
+1674-11-18	129	49	word	debellera	331.324.99.32.612	de.be.ll.e.ra	same	g50	-
+1674-11-18	129	50	word	förswaga?	253.104.107.71.306.224.148.11	f.ö.r.s.w.a.g.a	same	g51,g52	-
+1674-11-18	129	51	word	icke	95.86.138	i.k.e	same	g53	-
+1674-11-18	129	52	word	mächtas?	53.82.22.151.294.224.177	m.ä.c.h.t.a.s	same	g54,g55	-
+1674-11-18	129	53	word	att	366	tt	differs	g55	-
+1674-11-18	129	54	word	opponera	2668.57.55.32.612	opp.o.n.e.ra	same	g56,g57	-
+1674-11-18	129	55	word	sigh	108.262.42.44	s.i.g.h	same	g58	-
+1674-11-18	129	56	word	Keysarens	639.88.162.108	keysar.e.n.s	same	g59	-
+1674-11-18	129	57	word	willia	411.45.99.152.117	w.i.ll.i.a	same	g60,g61	-
+1674-11-18	130	1	repeat	-	117	-	-	g1	-
+1674-11-18	130	2	word	underkufwa?	368.55.334.97.299.39.411.117	u.n.der.k.u.f.w.a	same	g2,g3	-
+1674-11-18	130	3	word	Franckerijke?	637	franckrijke	differs	g4	-
+1674-11-18	130	4	null	-	280	-	-	g4	-
+1674-11-18	130	5	word	att	81.297	a.tt	same	g5	-
+1674-11-18	130	6	word	befahra	324.39.187.151.107.224	be.f.a.h.r.a	same	g6	-
+1674-11-18	130	7	word	giorde	255.45.103.107.381	g.i.o.r.de	same	g7	-
+1674-11-18	130	8	word	caresser	128.81.176.32.77.195.214	c.a.r.e.ss.e.r	same	g8	-
+1674-11-18	130	9	word	och	103.235.151	o.c.h	same	g9	105>103 (person)
+1674-11-18	130	10	word	gifne	255.95.146.55.88	g.i.f.n.e	same	g10	-
+1674-11-18	130	11	word	förhopningar	39.58.107.201.271.64.55.152.268.255.187.107	f.ö.r.h.o.p.n.i.n.g.a.r	same	g11,g12	-
+1674-11-18	130	12	null	-	80	-	-	g13	-
+1674-11-18	130	13	word	mehr	598.201.69	me.h.r	same	g14	-
+1674-11-18	130	14	word	ansedde	117.55.71.28.135.88	a.n.s.d.d.e	differs	g15	-
+1674-11-18	130	15	null	-	200	-	-	g16	-
+1674-11-18	130	16	word	till	294.95.52	t.i.ll	same	g17,g18	-
+1674-11-18	130	17	word	ett	195.402	e.tt	same	g19	-
+1674-11-18	130	18	word	amusement	11.53.299.616	a.m.u.sement	same	g20	-
+1674-11-18	130	19	word	än	188.55	ä.n	same	g21	-
+1674-11-18	130	20	word	att	81.366	a.tt	same	g22	-
+1674-11-18	130	21	word	wij	373.374	w.ij	same	g23	-
+1674-11-18	130	22	word	der	135.14.107	d.ä.r	differs	g24,g25	-
+1674-11-18	130	23	word	uthaff	368.364.94.11.147	u.t.h.a.ff	same	g26	361>368 (context)
+1674-11-18	130	24	word	Ty	294.374	t.ij	same	g27	-
+1674-11-18	130	25	word	när	55.121.176	n.ä.r	same	g28	-
+1674-11-18	130	26	word	dhe	242.44.32	d.h.e	same	g29	-
+1674-11-18	130	27	word	inwickla	202.268.477.202.86.49.187	i.n.w.i.k.l.a	same	g30,g31	-
+1674-11-18	130	28	word	negotiation	2581.322	negoti.ation	same	g32	-
+1674-11-18	130	29	word	så	177.117	s.a	same	g33	-
+1674-11-18	130	30	word	förhaalas	146.211.214.151.224.11.98.81.215	f.ö.r.h.a.a.l.a.s	same	g34,g35	-
+1674-11-18	130	31	word	tijden	294.413.435.55	t.ij.de.n	same	g36,g37	-
+1674-11-18	130	32	word	den	539.208	de.n	same	g38	-
+1674-11-18	130	33	word	necessitäten	55.32.22.88.77.95.619.622	n.e.c.e.ss.i.te.ten	differs	g39,g40	-
+1674-11-18	130	34	word	wår	306.117.107	w.a.r	same	g41	366>306 (image)
+1674-11-18	130	35	word	armee	1009	armee	same	g42	-
+1674-11-18	130	36	word	uthan	368.296.117.55	u.th.a.n	same	g43	-
+1674-11-18	130	37	word	action	914.581	act.ion	same	g44	-
+1674-11-18	130	38	word	uthi	404.365.45	u.t.i	same	g45	-
+1674-11-18	130	39	word	wåre	373.224.107.32	w.a.r.e	same	g46,g47,g48	-
+1674-11-18	130	40	null	-	70	-	-	g48	-
+1674-11-18	130	41	word	egne	88.148.102.195	e.g.n.e	same	g48	-
+1674-11-18	130	42	word	provincier	2869.557	provinci.er	same	g49	-
+1674-11-18	130	43	word	ruinera	3046.88.176.11	ruin.e.r.a	same	g50	-
+1674-11-18	130	44	word	dem	135.94.88.101	d.h.e.m	differs	g51,g52	-
+1674-11-18	130	45	word	både	127.187.242.32	b.a.d.e	same	g52	-
+1674-11-18	130	46	word	twå	468.477.11	t.w.a	same	g53	-
+1674-11-18	130	47	word	odrägelige	57.135.69.117.42.88.98.152.358	o.d.r.a.g.e.l.i.ge	same	g54,g55	-
+1674-11-18	130	48	word	speser?	71.64.195.108.245.214	s.p.e.s.e.r	same	g55,g56	-
+1674-11-18	130	49	word	förderff?	146.58.176.28.32.69.147	f.ö.r.d.e.r.ff	same	g57,g58,g59	-
+1674-11-18	130	50	null	-	270	-	-	g59	-
+1674-11-18	130	51	word	i	45	i	same	g60	-
+1674-11-18	130	52	null	-	20	-	-	g61	-
+1674-11-18	130	53	word	längden	98.82.55.148.381.162	l.ä.n.g.de.n	same	g62	-
+1674-11-18	130	54	word	icke	202.134.88	i.ck.e	same	g63	-
+1674-11-18	130	55	null	-	430	-	-	g64	-
+1674-11-18	130	56	word	kunna	97.299.55.102.187	k.u.n.n.a	same	g65,g66	-
+1674-11-18	130	57	word	subsistera	71.368.127.108.95.115.32.658	s.u.b.s.i.st.e.ra	same	g67	-
+1674-11-18	130	58	word	mycket	159.374.86.32.364	m.ij.k.e.t	same	g68	-
+1674-11-18	130	59	word	winna	411.45.162.268.187	w.i.n.n.a	same	g69	-
+1674-11-18	130	60	word	oss	164.77	o.ss	same	g70	-
+1674-11-18	130	61	word	till	503.95.206	t.i.ll	same	g71	-
+1674-11-18	130	62	null	-	700	-	-	g72	-
+1674-11-18	130	63	word	wåår?	515.117.224.176	w.a.a.r	same	g73	-
+1674-11-18	130	64	word	tijden	398.413.485.55	t.ij.de.n	same	g74	4{3|8}5>485 (person)
+1674-11-18	130	65	word	kunna	155.399.208.268.11	k.u.n.n.a	same	g75	-
+1674-11-18	130	66	word	uppehålla	368.105.94.117.99.81	u.p.h.a.ll.a	differs	g76	-
+1674-11-18	130	67	word	dåå	242.224.187	d.a.a	same	g77	-
+1674-11-18	130	68	word	Hålländernes?	638.32.69.208.88.108	hålländ.e.r.n.e.s	same	g78	-
+1674-11-18	130	69	null	-	750	-	-	g79	-
+1674-11-18	130	70	word	dhe[res]	135.201.32	d.h.e	same	g80	-
+1674-11-18	131	1	word	[dhe]res	107.88.215	r.e.s	same	g1	-
+1674-11-18	131	2	word	flotte?	1777	flotte	same	g2	-
+1674-11-18	131	3	word	i	258	i	same	g3	-
+1674-11-18	131	4	null	-	80	-	-	g3	-
+1674-11-18	131	5	word	siön	284.95.58.55	s.i.ö.n	same	g4	-
+1674-11-18	131	6	word	mycke	53.308.193.195	m.ij.ck.e	same	g5	-
+1674-11-18	131	7	open	-	394	-	-	g6	-
+1674-11-18	131	8	word	fahrlige?	146.187.44.69.49.152	f.a.h.r.l.i	differs	g6,g7	6{4|2}>69 (person)
+1674-11-18	131	9	word	auantager	393.1036.315.107	<393>.<1036>.<315>.r	differs	g8,g9	-
+1674-11-18	131	10	word	hafwe	257.187.146.306.32	h.a.f.w.e	same	g10	-
+1674-11-18	131	11	word	allreda?	224.99.69.195.135.11	a.ll.r.e.d.a	same	g11	155>135 (context)
+1674-11-18	131	12	null	-	70	-	-	g12	-
+1674-11-18	131	13	word	måst	159.81.78	m.a.st	same	g13	-
+1674-11-18	131	14	word	resoluera	2998.88.107.117	resol(v/u).e.r.a	differs	g14	299{8|5}>2998 (person)
+1674-11-18	131	15	word	angripa	224.55.148.69.374.105.11	a.n.g.r.ij.p.a	same	g15	-
+1674-11-18	131	16	word	någre	162.117.255.69.88	n.a.g.r.e	same	g16,g17	-
+1674-11-18	131	17	word	fåå	39.81.187	f.a.a	same	g18	-
+1674-11-18	131	18	word	weckor?	411.195.97.399.176	w.e.k.u.r	differs	g18	-
+1674-11-18	131	19	word	Churbrandenburg	1283	churbrandenburg	same	g19	-
+1674-11-18	131	20	word	eller	32.158.88.69	e.ll.e.r	same	g20	-
+1674-11-18	131	21	word	och	103.84	o.ch	same	g21	-
+1674-11-18	131	22	word	Dennemarck	635	dennemarck	same	g21	-
+1674-11-18	131	23	word	Ambassaden	967.55	ambassade.n	same	g22	-
+1674-11-18	131	24	word	hwilken?	201.515.45.98.27.195.208	h.w.i.l.ck.e.n	same	g23,g24	-
+1674-11-18	131	25	word	till samma?	294.152.158.108.117.101.207.187	t.i.ll.s.a.m.m.a	same	g25	-
+1674-11-18	131	26	word	Konungh?	48.103.268.404.55.151	k.o.n.u.n.h	differs	g26,g27	-
+1674-11-18	131	27	word	aff	224.146	a.f	same	g28	-
+1674-11-18	131	28	word	sende	71.32.102.135.88	s.e.n.d.e	same	g29	-
+1674-11-18	131	29	word	fattade?	146.11.297.81.135.195	f.a.tt.a.d.e	same	g30,g31	-
+1674-11-18	131	30	word	resolution	2998.626	resol(v/u).tion	same	g31	-
+1674-11-18	131	31	word	drifwa?	135.69.45.146.373.187	d.r.i.f.w.a	same	g32	-
+1674-11-18	131	32	word	på	105.81	p.a	same	g33	-
+1674-11-18	131	33	word	Eder	88.543	e.der	same	g34	-
+1674-11-18	131	34	word	depeche	1498.88	depech.e	same	g35	-
+1674-11-18	131	35	word	och	57.84	o.ch	same	g36	-
+1674-11-18	131	36	word	skynda?	71.128.97.308.55.28.224	s.c.k.ij.n.d.a	same	g37	-
+1674-11-18	131	37	null	-	230	-	-	g38	-
+1674-11-18	131	38	word	Edher	32.135.44.32.107	e.d.h.e.r	same	g38,g39	-
+1674-11-18	131	39	null	-	20	-	-	g40	-
+1674-11-18	131	40	word	affresa	11.147.176.195.69.117	a.ff.r.e.r.a	differs	g41	-
+1674-11-18	131	41	word	dhen	242.201.32.162	d.h.e.n	same	g42	-
+1674-11-18	131	42	word	fahran	146.11.257.283.187.55	f.a.h.r.a.n	same	g43	-
+1674-11-18	131	43	word	lijda?	156.413.135.224	l.ij.d.a	same	g44	-
+1674-11-18	131	44	word	på	105.187	p.a	same	g45	-
+1674-11-18	131	45	word	wåre?	373.224.69.88	w.a.r.e	same	g46	-
+1674-11-18	131	46	word	wägnar?	411.32.148.55.11.176	w.e.g.n.a.r	differs	g46,g47	-
+1674-11-18	131	47	word	någon	162.187.42.57.208	n.a.g.o.n	same	g48	-
+1674-11-18	131	48	word	affront	81.147.214.57.55.503	a.ff.r.o.n.t	same	g49	-
+1674-11-18	131	49	word	hastige	257.224.185.45.255.195	h.a.st.i.g.e	same	g50	-
+1674-11-18	131	50	word	depart	435.105.117.283.364	de.p.a.r.t	same	g51,g52	-
+1674-11-18	131	51	word	den	485.102	de.n	same	g53	-
+1674-11-18	131	52	word	wägen	373.14.42.32.55	w.ä.g.e.n	same	g53,g54,g55	-
+1674-11-18	131	53	word	till	398.95.158	t.i.ll	same	g56	-
+1674-11-18	131	54	word	bakars	127.187.27.11.69.71	b.a.ck.a.r.s	same	g57	-
+1674-11-18	131	55	word	taga	468.81.255.11	t.a.g.a	same	g58	87>81 (person)
+1674-11-18	131	56	null	-	240	-	-	g59	-
+1674-11-18	132	1	word	den	381.162	de.n	same	g1	-
+1674-11-18	132	2	word	säkerste	108.187.97.88.69.115.32	s.a.k.e.r.st.e	same	g1,g2	-
+1674-11-18	132	3	word	Edher	195.135.44.33.107	e.d.h.e.r	same	g3	-
+1674-11-18	132	4	word	hastige	94.224.222.258.255.32	h.a.st.i.g.e	same	g4	-
+1674-11-18	132	5	word	affresa	117.147.176.245.215.81	a.ff.r.e.s.a	same	g5	2{4|7}5>215 (person)
+1674-12-02	135	1	null	-	110.790	-	-	g1	-
+1674-12-02	135	2	word	uthi	299.296.95	u.th.i	same	g1	-
+1674-12-02	135	3	word	brefwet	21.69.88.146.373.353	b.r.e.f.w.et	same	g2	3{5|8}{3|0}>353 (image)
+1674-12-02	135	4	word	till	294.45.52	t.i.ll	same	g3	-
+1674-12-02	135	5	word	Churförsten	1289.138.55	churförst.e.n	same	g4	1?289>1289 (context)
+1674-12-02	135	6	word	exprimera	195.307.165.176.202.53.245.107.81	e.x.p.r.i.m.e.r.a	same	g5	{53|93}>53 (context);24{5|3}>245 (context)
+1674-12-02	135	7	word	de(r)	28.32	d.e	same	g6	-
+1674-12-02	135	8	null	-	30	-	-	g6	-
+1674-12-02	135	9	word	orsaker	57.214.71.11.48.88.283	o.r.s.a.k.e.r	same	g7,g8	28{0|3}>283 (context)
+1674-12-02	135	10	word	skull	177.27.368.99	s.ck.u.ll	same	g9	-
+1674-12-02	135	11	word	hafwe(r)	94.224.39.306.32	h.a.f.w.e	same	g10	-
+1674-12-02	135	12	word	resolverat	2998.245.69.187.364	resol(v/u).e.r.a.t	same	g11,g12	2{9|4}98>2998 (context);{69|09}>69 (context)
+1674-12-02	135	13	word	att	224.297	a.tt	same	g13	-
+1674-12-02	135	14	word	låta	98.81.398.117	l.a.t.a	same	g14	-
+1674-12-02	135	15	word	feltherren	1746.32.102	feltherr.e.n	same	g15	-
+1674-12-02	135	16	word	gåå	148.187.11	g.a.a	same	g16	-
+1674-12-02	135	17	word	med	159.195.135	m.e.d	same	g17	-
+1674-12-02	135	18	word	armeen	1009.208	armee.n	same	g18	-
+1674-12-02	135	19	word	i	258	i	same	g19	-
+1674-12-02	135	20	word	Churbrandenburg	1283.71	churbrandenburg.s	differs	g20	283>1283 (image)
+1674-12-02	135	21	null	-	70	-	-	g21	-
+1674-12-02	135	22	word	land	2308	land	same	g22	-

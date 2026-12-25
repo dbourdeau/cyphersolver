@@ -84,6 +84,10 @@ whole E 708 group 1646 and records no sender, receiver or language.
 - The translation's identifications ("Feltherren" = Jakob De la Gardie, Legatus Gallicus = d'Avaux, the Count Palatine
   = Johan Casimir, Fleming = Clas Fleming) are the contributor's and were not checked in review.
 
+## 23 Dec 2026: the same code in Oxenstierna's letter
+
+The key of `targets/oxenstierna1635` (letter to Queen Kristina, Worms, 12 February 1635; contributed in PR #3130) shares 23 codes with the glosses of this letter, 5178 counted with its ending t. 22 have the same meaning; the exception is 3140. That key also has a table for single letters (24 to 125) and gives 1975 = Finland, the number after the one guessed here. Compared from the two key files, no scan opened.
+
 ## Credits
 
 Viktor Kvant (full transcription, key table, decode, reading and translation, PR #1717); Prabal Gupta (transcription of

@@ -11,7 +11,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -41,7 +44,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -71,7 +77,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -101,7 +110,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -131,7 +143,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Berlin to Moscow",
-      "places": {"from": "Berlin", "to": "Moscow"},
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -161,7 +176,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -191,7 +209,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -221,7 +242,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -251,7 +275,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Berlin to Moscow",
-      "places": {"from": "Berlin", "to": "Moscow"},
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -281,7 +308,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Berlin to Moscow",
-      "places": {"from": "Berlin", "to": "Moscow"},
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -311,7 +341,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -406,7 +439,8 @@
     "human_role": "Craig Vander Galien reviewed the original reading. The additional material has had internal model review only.",
     "models": [
       "OpenAI Codex",
-      "Google Gemini"
+      "Google Gemini",
+      "Gemini Helium High"
     ]
   },
   "solution": [
@@ -482,6 +516,12 @@
       "kind": "reading",
       "what": "Apply 83 = бе after the fits, from the earlier contexts in 533, 1142 and 297. Leave the October fragment outside the reading total and retain 00469. Validate all twelve original streams at their stated orders.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "AI-assisted blind verification (Gemini Helium High, orchestrated by Gemini Neon; no human palaeographer check) of the CAW-WBH witness of ARAP177 (I.301.8.660/1, PDF pp. 44–45): 379/382 (99.21%) mutually known digits match witness.txt, 198/205 decoded pairs match; found g47 probably reads 03313 (not 03318; extra ink at the left of the last digit, witness.txt not changed), matching NARA and restoring pair 141 = 32 (и in италии), plus 5 additional ink readings for witness-masked digits (g22 7 -> бо, g27 5 -> \", g05 1, g08 3, g85 1:). Blind order rests on contributor record.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -500,7 +540,8 @@
     ],
     "verification": [
       "matched control",
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -515,6 +556,13 @@
         "role": "identification",
         "date": "2026-12",
         "note": "Cyphersolver catalogue 669 and the Constantinople intercept series."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-22",
+        "covers": "ARAP177 (CAW-WBH I.301.8.660/1 pp. 44–45)",
+        "note": "AI-assisted blind transcription and ink check (Gemini Helium High; orchestrated by Gemini Neon); no human palaeographer check. See verification_kubafracek/report.md."
       }
     ],
     "texts": [
@@ -580,8 +628,8 @@
         "summary": "A demand for accounts of the sale of Soviet notes, with a warning about personal responsibility.",
         "note": "Estimated word divisions. Each bracketed word counts as one hole. See division.txt.",
         "cipher_words": 39,
-        "holes": 17,
-        "read_share": 0.564103,
+        "holes": 13,
+        "read_share": 0.666667,
         "state": "read in part"
       },
       {
@@ -700,8 +748,8 @@
         "summary": "Litvinov calls for press coverage and demonstrations over a French note to Poland.",
         "note": "Estimated word divisions. Each bracketed word counts as one hole. See division.txt.",
         "cipher_words": 71,
-        "holes": 17,
-        "read_share": 0.760563,
+        "holes": 16,
+        "read_share": 0.774648,
         "state": "read in part"
       },
       {
@@ -729,9 +777,9 @@
         "clear_markup": "⟨⟩",
         "summary": "A circular disputes allegations in a British note. Several names and the handover date are damaged.",
         "note": "Estimated word divisions. Each bracketed word counts as one hole. See division.txt.",
-        "cipher_words": 53,
-        "holes": 33,
-        "read_share": 0.377358,
+        "cipher_words": 50,
+        "holes": 17,
+        "read_share": 0.66,
         "state": "read in part"
       },
       {
@@ -926,37 +974,37 @@
       }
     ],
     "class": "read in part",
-    "fraction_read": 0.685805,
+    "fraction_read": 0.717949,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "430/627 estimated cipher words across eleven dispatches. Bracketed repairs and unknowns count as holes. Clear headings, additional receptions and the unheaded fragment excluded. See extent.tsv.",
+    "fraction_read_source": "448/624 estimated cipher words across eleven dispatches (upstream total was 627; 3 of those words never existed because of a wrong gap split in N534d46; share over the old total is 448/627). Bracketed repairs and unknowns count as holes. Clear headings and the unheaded fragment excluded. See extent.tsv.",
     "validation": {
-      "date": "2026-12-14",
+      "date": "2026-12-24",
       "model": "ru-dvp-vi",
       "file": "validation.tsv",
-      "tokens": 2752,
+      "tokens": 2758,
       "types": 95,
-      "tokens_per_type": 28.97,
-      "score": -2.366,
+      "tokens_per_type": 29.03,
+      "score": -2.312,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.401,
-          "sd": 0.045,
-          "max": -4.24,
-          "z": 45.4,
+          "mean": -4.4,
+          "sd": 0.046,
+          "max": -4.233,
+          "z": 45.8,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -3.827,
-          "sd": 0.026,
-          "max": -3.8,
-          "z": 57.2,
+          "mean": -3.82,
+          "sd": 0.024,
+          "max": -3.79,
+          "z": 62.6,
           "p": 0.1429
         }
       },
-      "power": -3.632,
+      "power": -3.647,
       "verdict": "pass",
       "notes": "All twelve primary streams at fixed orders, including the unheaded fragment. DVP VI only. Unknowns, quotation marks and boundaries break windows. No duplicate mask, digit swap or editorial words enter validation.tsv."
     }

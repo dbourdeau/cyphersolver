@@ -1,6 +1,12 @@
 # T-S K24.24: Geniza leaf in an unidentified cursive script (Cambridge University Library)
 
-Status: in progress
+Status: no write-up (solved by others: Alan Elbaum, Princeton Geniza Project; nothing of ours added but a check)
+
+**Not a cipher (23 Dec 2026).** Alan Elbaum has since read the leaf (PGP 33913, "digital edition (2026)"): a tally of sums in
+Coptic numerals, ten rows of five to seven amounts, most with fractions in eighths, and the sum of each row in the margin in
+fainter ink. The photograph is upside down; Elbaum's edition shows it turned by 180 degrees. The other side is an Arabic law text on sharecropping (PGP 32108).
+Checked here: all ten rows of Elbaum's figures add up exactly to the marginal sums (`check_sums.py`), so the reading is certain. The zimam
+(Greek/Coptic numeral) idea below was right, but we never tested it. Everything below is the state before that reading.
 
 Cambridge University Library, Taylor-Schechter K24.24 (Princeton Geniza Project id 33913). Undated paper leaf, one side
 (recto here, CUDL image 1) carrying ten lines in an unidentified cursive script, the other side plain Arabic. PGP: "Magical

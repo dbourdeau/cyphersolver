@@ -1,0 +1,156 @@
+[
+ {
+  "n": 0,
+  "title": "Soviet six-figure traffic of 5LCH and 5ZU to 7CO, in parts, 23 December 1920",
+  "verdict": "corrected",
+  "changes": "Call sign 5LCH, not 5CH; '32UG' was a misreading of '5zü'. Station stamp 'Stacja No II/11', not station III. The traffic is a message in parts: parts 4-7 survive in 664/2, so over 300 groups. messages.json rewritten: p. 17 is part 6's first sheet and p. 16 its continuation (not 'six parts announced'), pp. 18-20 are part 5 (opening 299652, not 'parts I-III, opens 319960 453149'). Cipher groups corrected from the scan: 268050 -> 268630, 357144 -> 351144, 419838 -> 419638. Title, correspondents, date, folio note, why, extent changed.",
+  "evidence": "664/1 pp. 102, 126-136 and 664/2 pp. 2-7, 16-20, 38-46 opened at full size: no interlinear or marginal reading on any sheet. Heading '5lch 5zü ä 7co = 4 častx sledite'; typed copies '5Lch, 5zü á 7co'; p. 45 'powtoriaju 7 czastx'; p. 46 labelled 'kawalleria'."
+ },
+ {
+  "n": 1,
+  "title": "Soviet four-digit radiogram no. 36, 10AL to 3GA, relayed 14 August 1920",
+  "verdict": "ok",
+  "changes": "Only a note added that the message number reads 35 or 36.",
+  "evidence": "669/1 p. 87 (f. 85) at full size: heading '10 al ae 3 ga nr 3? 81 37 gr 38 38 gr'; groups as transcribed; the four-digit message has no gloss, the five-digit message below it is glossed; pp. 86 and 88 carry only glossed NATISK. The blue '8 Kod' reading stays doubtful."
+ },
+ {
+  "n": 2,
+  "title": "Kopp's low-number code: two radiograms from Berlin to Moscow, March 1921",
+  "verdict": "corrected",
+  "changes": "(a) 06006 -> 06206 (middle digit overwritten, doubtful) and 05022 -> 15022 (first digit 1 or 0, doubtful), also in messages.json and low_number_transcription.txt; .7001 and 12090 marked as the operator's queries. Folios added (ff. 148, 194-195), with header, receipt time, 'Dyplom' and the 200/250/300 word marks. The 27/31 and 149/153 counts could not be reproduced: a loose split gives 29/31 and 151/153; the folio note now says the rule is not settled. (b) collated on the zoomed lines and agrees within the hand's 0/1/7 ambiguity. 13031 near the end of (b) may read 13131; left.",
+  "evidence": "663/2 pp. 10, 56, 57 at full size with zooms; neighbours pp. 8-9, 11, 55 (a PALLADA cover), 58-59: PALLADA and other traffic, no reading of these two. Catalogue 12112 not compared group by group."
+ },
+ {
+  "n": 3,
+  "title": "Budapest to Moscow, five-letter cipher radiogram, reference 20240, fifth part, July 1919",
+  "verdict": "ok",
+  "changes": "none",
+  "evidence": "628/1 p. 59 (f. 57) at full size: 'Moskwa de Budapeszt', 42 typed groups, two lost at the start and two in the middle, ending '20240 = fünfter teil = rd ? msk de hb'; log 'L.op. 109/6' headed 'dnia 22 lipca 1919' on p. 57 (f. 55), sheet 3. No reading; pp. 58 and 60 are clear text."
+ },
+ {
+  "n": 4,
+  "title": "Moscow five-digit cipher radiograms, two fragments, 18 and 22 July 1919",
+  "verdict": "corrected",
+  "changes": "Date of (a) is 18 July 1919, not 20 July: it is on sheet 2 of the log headed 'dnia 18. lipca 1919'; no 'L.op. 104' stands on pp. 54-56. Title, date, shelfmark, folio note, verify and messages.json changed; the known.py query, copied from the Budapest record, noted as not fitting. Group counts 65 and 59 confirmed by count.",
+  "evidence": "628/1 pp. 54-56 and 63-65 opened: f. 52 headed 'dnia 18. lipca 1919', item above (a) dated 18/7 1919, visa on p. 56 23.7.19; f. 62 is sheet 8 of L.op. 109. Transcriptions agree; no reading."
+ },
+ {
+  "n": 5,
+  "title": "'Kirkod': Soviet five-figure radiograms to RSFSR plenipotentiaries, November 1922 and February 1923",
+  "verdict": "corrected",
+  "changes": "Folios ff. 222-224, not 220-223. Message b has only about 50 of its 196 groups; 'why' and extent no longer say 196 groups. '11 rae grm' is a jamming note ('\"rae\" qrm'), not a lost-group count. The p. 83 strip is not shown to belong to b, so the 1923 year is marked as inferred; messages.json updated. Encipherer may read 'abgarowa'.",
+  "evidence": "664/2 pp. 83-87 at full size: no gloss; headers as quoted; p. 87 is the KLUB folder cover."
+ },
+ {
+  "n": 6,
+  "title": "'Komanda': Soviet four-figure radiogram no. 4, 4UEH to 4ICH, 26 March 1921",
+  "verdict": "corrected",
+  "changes": "Direction and call sign: '4 ich iz 4 ueh' is 4UEH to 4ICH (record: 1CH to 4UEH); title changed. First groups 0332 1834 (record 0382 1884). 'Pencil counts (157, 87, 103)' are upside-down printed form figures: removed. 'qfm' is the jamming note '/qrm/', not a station call. Struck-out doubled groups and pair boxes across group boundaries described; folder cover 664/2 p. 139 (f. 277) added.",
+  "evidence": "664/2 pp. 139-140 and 664/3 pp. 1-2 at full size: no values written by the bureau."
+ },
+ {
+  "n": 7,
+  "title": "'Kuzniec': Soviet six-figure messages of the 16th Army, forwarded by the Polish 4th Army, 9-14 December 1920",
+  "verdict": "reject",
+  "changes": "Moved to held.json with the reading and the key. The record's 'no plaintext is written' is wrong: pp. 22 and 24 carry the bureau's pencil Russian and p. 23 its Polish translation.",
+  "evidence": "665/1 pp. 19-24 at full size and zooms. Decode by the second reader: additives subtracted, pairs read with the table above, readable Russian throughout. Scratch decode files (not in the lane): C:/Users/dbour/AppData/Local/Temp/claude/s/588975942831/scratchpad/v2/kz.py, kd.py, kz.json."
+ },
+ {
+  "n": "attach.json 0",
+  "title": "attach to catalogue 6987: Soviet four-digit 'Kod' radiogram of 3 July 1920, 19:25 (red 'Kod' on the sheet), about 56 groups",
+  "verdict": "ok",
+  "changes": "none",
+  "evidence": "p. 97 opened; groups and red Kod as stated."
+ },
+ {
+  "n": "attach.json 1",
+  "title": "attach to catalogue 12177: 3GA from 1ÖK, no. 276(?), station 21, 6 August 1920 08:15, 40 four-digit groups (red no. 1263)",
+  "verdict": "ok",
+  "changes": "none",
+  "evidence": "p. 58 opened: sent 5/8 17.00, received 6/8 08.15; the upper text on the page is glossed NATISK and separate."
+ },
+ {
+  "n": "attach.json 2",
+  "title": "attach to catalogue 6852: PALLADA traffic Moscow-Berlin (Kopp, Chicherin), February-March 1921, not entered: 663/2 PDF pp. 22, 23, 33 top, 36 lower, 42-43, 52 lower, 60 top, 79, 100, 108-109, 110-111, 115-116, 124",
+  "verdict": "ok",
+  "changes": "none",
+  "evidence": "p. 22 opened (and pp. 8-9, 57-59 in passing); the other pages listed were not reopened."
+ },
+ {
+  "n": "attach.json 3",
+  "title": "attach to catalogue 9219: Berlin relay 161, 235 words, Funkspruch 51 of 9 March 1921 to Chicherin, four-digit groups, reception broken off",
+  "verdict": "ok",
+  "changes": "second group may read 5491 (noted)",
+  "evidence": "p. 130 opened; registry 1551 confirmed."
+ },
+ {
+  "n": "attach.json 4",
+  "title": "attach to catalogue 9594: RAK six-figure radiogram no. 774 (nr 795 in the second copy), 283 groups, 12-13 November 1921, two receptions (Lwów relay 581 and Second Army relay 991)",
+  "verdict": "ok",
+  "changes": "none",
+  "evidence": "p. 117 opened: the bureau gloss covers the four-digit address only."
+ },
+ {
+  "n": "attach.json 5",
+  "title": "attach to catalogue 9539: 'Kinval nr pervyj', 9AO to 1AE, no. 42, 224 groups, 30 November 1920 (platoon 8 copy)",
+  "verdict": "ok",
+  "changes": "third group 416547 or 416647; id made an integer",
+  "evidence": "p. 79 opened."
+ },
+ {
+  "n": "attach.json 6",
+  "title": "attach to catalogue 12174: Further Lwow reception of REG to HRK no. 300 (Moroz), 15 February 1922, and its pencil copy on p. 24",
+  "verdict": "corrected",
+  "changes": "trial pencil syllables added",
+  "evidence": "p. 23 opened."
+ },
+ {
+  "n": "attach.json 7",
+  "title": "attach to catalogue 12174: REG to HRK no. 283 (Moroz), 12 February 1922, 67 groups, two receptions (pp. 21-22)",
+  "verdict": "corrected",
+  "changes": "pencil syllables and the p. 21 opening added",
+  "evidence": "p. 21 opened; p. 22 not."
+ },
+ {
+  "n": "attach.json 8",
+  "title": "attach to catalogue 8536: Further receptions and bureau work sheets of the Karabin radiograms of January 1921 (pp. 29, 31-32, 34-36, 38-40)",
+  "verdict": "corrected",
+  "changes": "partial bureau gloss and the p. 38 opening added",
+  "evidence": "p. 38 opened; the other pages listed were not reopened."
+ },
+ {
+  "n": "attach.json 9",
+  "title": "attach to catalogue 11283: Second sheet ('II do № 265') of the REK to BZ reception 283/op",
+  "verdict": "corrected",
+  "changes": "heading 'II do № 265', not 'II do nr 283'; date 2 November 23.25, not 3 November",
+  "evidence": "p. 50 opened."
+ },
+ {
+  "n": "attach.json 10",
+  "title": "attach to catalogue 9544: Field station 24 copy of no. 1564/16 of 20 December 1920 (pp. 71-80)",
+  "verdict": "corrected",
+  "changes": "identity confirmed by the opening; the existing bureau reading of 9544 noted",
+  "evidence": "p. 71 opened."
+ },
+ {
+  "n": "attach.json 11",
+  "title": "attach to catalogue 9550: Third Army relay 2409 of no. 1287 Kaspij, 25 November (pp. 139-140)",
+  "verdict": "ok",
+  "changes": "none",
+  "evidence": "p. 139 opened."
+ },
+ {
+  "n": "attach.json 12",
+  "title": "attach to catalogue 9537: Further receptions of the Bieniakonie relay no. 351 message (UKR to 6OW, 17 November 1920), and the second message b",
+  "verdict": "ok",
+  "changes": "none",
+  "evidence": "cited first page (664/3 p. 15) opened: dates 17/11 and 16-11; the other pages listed were not reopened."
+ },
+ {
+  "n": "attach.json 13",
+  "title": "attach to catalogue 9603: Another reception of the RAK de 1RV message",
+  "verdict": "ok",
+  "changes": "none",
+  "evidence": "p. 120 opened; groups as stated."
+ }
+]

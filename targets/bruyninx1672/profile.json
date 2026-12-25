@@ -1,0 +1,333 @@
+{
+ "schema_version": 1,
+ "target": "bruyninx1672",
+ "title": "Hamel Bruyninx to Johan de Witt, Vienna, 14 February 1672, and two letters in the same cipher from Stockholm and Paris (Nationaal Archief 3.01.17 inv. 1611 and 2036, 3.01.18 inv. 208), read in part",
+ "documents": [
+  {
+   "id": "bruyninx",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (Johan de Witt), inv. 1611, views 0026-0027",
+   "date": "1672-02-14",
+   "year": 1672,
+   "country": "Netherlands",
+   "route": "Hamel Bruyninx (Vienna) -> Johan de Witt",
+   "places": {
+    "from": "Vienna",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment visible on the views opened; whether a clear copy exists elsewhere was not checked.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 125,
+    "distinct": 58,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, 4910-5000 px wide for two pages",
+    "image_quality": "good",
+    "notes": "Images 4910-5000 px wide for two pages. Copied by a Claude Opus agent that had not seen the key or the earlier copy, then compared with the first copy, made by two blind Claude Opus readers from 900 px images. No person has checked it.",
+    "corrections": 7
+   }
+  },
+  {
+   "id": "haren",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (Johan de Witt), inv. 2036, view 0005",
+   "date": "1672-01-16",
+   "year": 1672,
+   "country": "Netherlands",
+   "route": "Willem van Haren (Stockholm) -> The Hague",
+   "places": {
+    "from": "Stockholm",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment visible on the views opened; whether a clear copy exists elsewhere was not checked.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 37,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, 4910-5000 px wide for two pages",
+    "image_quality": "good",
+    "notes": "Images 4910-5000 px wide for two pages. Copied by a Claude Opus agent that had not seen the key or the earlier copy, then compared with the first copy, made by two blind Claude Opus readers from 900 px images. No person has checked it.",
+    "corrections": 1
+   }
+  },
+  {
+   "id": "rumpf",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.18 (Gaspar Fagel), inv. 208, views 0021 and 0026",
+   "date": "1672-11-25",
+   "year": 1672,
+   "country": "Netherlands",
+   "route": "Rumpf (Paris) -> The Hague",
+   "places": {
+    "from": "Paris",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment visible on the views opened; whether a clear copy exists elsewhere was not checked.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 25,
+    "distinct": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, 4910-5000 px wide for two pages",
+    "image_quality": "good",
+    "notes": "Images 4910-5000 px wide for two pages. Copied by a Claude Opus agent that had not seen the key or the earlier copy, then compared with the first copy, made by two blind Claude Opus readers from 900 px images. No person has checked it.",
+    "corrections": 5
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "The first number (1-24) sets the alphabet; 28-99 are the 24 letters in blocks of three, starting at the setting letter; numbers above 99 are words.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-4",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 77,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "notes": "Same principle as crommon1672, other table."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Sibling letters in inv. 1611 have decipherments of the time, which give the key. No clear text of these three letters found; neighbouring views only partly checked. Brieven aan Johan de Witt II (Fruin and Japikse, 1922) was not found in machine-read text."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents found the pages, transcribed, rebuilt the key and wrote the files. No person has checked the numbers or the reading.",
+  "tools": [
+   "scripts/decode.py",
+   "verification/measure.py"
+  ],
+  "models": [
+   "Claude Opus 5.6",
+   "Claude Opus 5.5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Rule of the alphabet and word codes taken from words deciphered at the time on views 0028-0029 and 0074-0078 of inv. 1611, then hashed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "View 0092, held out, measured once: 65 of 77 (0.844) in line with the gloss; best of 200 shuffled alphabets 0.351. Bar 0.80 and +0.30. The first words of the target had been seen before the freeze; hashes local only.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Frozen rule applied to the first copy of the numbers: 14 of 26, 4 of 14 and 0 of 3 cipher words sure; 14 more probable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, DECODE, web, Krämer 1892, Archives d'Orange-Nassau 2nd series V, Brieven van Johan de Witt 1919, Mignet III: nothing on these letters. Mignet IV not searched. Fruin and Japikse, Brieven aan Johan de Witt II (1922): no machine-read copy found (archive.org title search and one web search).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Second copy by a new reader from larger images, hashed before any comparison. Differences: 3 of 74 groups on view 0026, 4 of 51 on 0027, 11 of 169 on 0092, 2 of 50 on inv. 2036 view 0005, 4 of 13 and 1 of 12 on inv. 208 views 0021 and 0026.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "View 0092 scored again with the second copy, same frozen key: 69 of 77 (0.896). Not blind (the glosses are on the page); it does not replace the test, which stays 65 of 77 (0.844).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Frozen rule applied to the second copy: 17 of 26, 5 of 14 and 4 of 4 cipher words sure; 7 more probable. New: \"fides gallica\" and \"Fransche hof\", with the opening numbers as written.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Not blind. Bruyninx, Vienna, 27 October 1672 (3.01.18 inv. 274, views 0019-0020), with the decipherment of the time; not used for the key. Rule hashed before copies and score, but its author had seen numbers and glosses. Frozen key: 94 of 106 letters (0.887); best of 200 shuffled alphabets 0.311; all 18 readable occurrences of known codes agree. New: ten codes sure, five probable. 213 (the Emperor) fills one hole: 18 of 26 in the Bruyninx letter.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from interlinear decipherments of the time in the same volume, tested on a held-out page, then applied unchanged.",
+  "key_evidence": "Held-out page 0.844 against 0.351 for the best of 200 shuffled alphabets; the same rule gives \"geassisteert van ... Bielke\" in a letter from Stockholm and \"fides gallica\" and \"Fransche hof\" in letters from Paris, none of them used to make it; a glossed letter of October 1672 in another volume agrees at 0.887 (not blind).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "The three letters, found in the volumes of the Nationaal Archief; not in the catalogue, the leads or na_hits.jsonl."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1672",
+    "note": "Interlinear decipherments in NA 3.01.17 inv. 1611, views 0028-0029, 0074-0078 and 0092, and NA 3.01.18 inv. 274, views 0019-0020.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "Brice Dudout, with Claude Opus agents: transcription, key, test, partial reading."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "bruyninx",
+    "reading_review": {"grade": "B", "by": "PR review of #3410 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences with the clear text around them and with the English: the argument is coherent, but eight of 26 cipher words are holes or only probable and one passage (eexm) gives no word. All numbers on view 0026 compared with the image by the reviewing model: no difference; view 0027 was not compared."},
+    "label": "Bruyninx, Vienna, 14 February 1672",
+    "language": "nl",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "cipher_words": 26,
+    "holes": 8,
+    "read_share": 0.6923,
+    "summary": "Guarding the Rhine matters as much as guarding the Spanish Netherlands; an alliance with the Empire is needed, with an offer to the Emperor and to one prince, who should be assured against sudden attack and can be sounded through the Baron van Schonborn in Vienna.",
+    "note": "Strict count: three of the eight holes are probable words."
+   },
+   {
+    "doc": "haren",
+    "label": "Van Haren, Stockholm, 6/16 January 1672",
+    "language": "nl",
+    "state": "decoded, not read",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "cipher_words": 14,
+    "holes": 9,
+    "read_share": 0.3571,
+    "summary": "A body named by a code leans to France; others, among them a Bielke, hold up a decision until the ambassador of the United Provinces has been heard.",
+    "note": "Strict count: four of the nine holes are probable words. Five codes have no value."
+   },
+   {
+    "doc": "rumpf",
+    "reading_review": {"grade": "A", "by": "PR review of #3410 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Four cipher words in clear sentences: they fit, and the opening numbers give them with nothing tried. Images not opened at this review."},
+    "label": "Rumpf, Paris, 25 November 1672",
+    "language": "nl",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Rumpf knows the intrigues of the French court well enough to use them; an extract from Strasbourg calls the burning of part of the Rhine bridge \"fides gallica\".",
+    "note": "All four cipher words are sure, but only one reader had an image large enough, so the piece is not called read."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Codes 222, 432, 435, 437, 791, 852, 1148",
+    "blocker": "open-codes",
+    "detail": "No gloss, or an unreadable one, on the views opened."
+   },
+   {
+    "item": "Passage 5 28 30 81 51 (view 0026)",
+    "blocker": "workable",
+    "detail": "Figures clear on the large image; the rule gives eexm. A slip of the writer is possible."
+   },
+   {
+    "item": "Clear copy",
+    "blocker": "workable",
+    "detail": "Neighbouring views and Fruin and Japikse, Brieven aan Johan de Witt II (1922), still to be checked."
+   }
+  ],
+  "fraction_read": 0.614,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "COUNTS.json: 27 of 44 cipher words sure over the three pieces (18 of 26; 5 of 14; 4 of 4). Probable words count as unread."
+ }
+}

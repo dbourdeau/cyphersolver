@@ -1,0 +1,3 @@
+# Translation: NDWP Operations Division to Capt. Myszkowski in Riga, 9 January 1920: 4-digit Kod St I cipher telegram No. 211/III on Lithuanian posture, encouraging Latvian military cooperation, and strategic importance of the Szadów sector (CAW-WBH I.301.8.652/1 p. 33, catalogue 6729)
+
+In view of the increasingly separate/hostile stance of the Lithuanians and their [...] [...], you are to [...] the Latvians toward [...] cooperation with [...] [...], in the [...] Lithuanian [...] against [...], while making no [...] demands in that direction. In case of a Lithuanian [...], we [...] an [...] action against [...]; occupation at that time by the Latvians of the [...] - Szadów (Šeduva) area would be [...] [...]. Further [...] [...].

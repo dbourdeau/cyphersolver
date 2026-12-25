@@ -16,7 +16,10 @@ for r in csv.DictReader(open(KEY, encoding='utf-8'), delimiter='\t'):
 
 def word(toks, show_alt=False):
     out = []
-    for t in merge(toks):
+    m = merge(toks)
+    for i, t in enumerate(m):
+        if t == 'o' and i == len(m) - 1 and 'o$' in key:
+            t = 'o$'  # word-final o reads o (key row 'o$', from the LXXII 170 glosses; 20 Dec 2026)
         v = key.get(t, '?')
         if show_alt and alt.get(t):
             v = f'{v}/{alt[t][0]}'

@@ -1,6 +1,6 @@
 # Notes on figaro1884oct09 (Le Figaro, 1884-10-09, Catalogue #5914)
 
-Status: read (fraction_read=0.8824; verified against Didier Müller Gallica crop).
+Status: no write-up (read from existing decipherment; 15 of 17 cipher words = 88.2%; checked against Müller's crop).
 
 ## Summary
 

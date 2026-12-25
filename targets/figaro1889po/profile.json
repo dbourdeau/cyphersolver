@@ -58,9 +58,9 @@
  "conditions": {
   "prior_solution": {
    "exists": "online",
-   "found": "before attempt",
-   "used": true,
-   "where": "Didier Müller's index of the Figaro notices lists the key table for POYA of 16 Oct 1889 (credited to dm). The contributor reports that the index now credits this notice's reading to jgs; not seen here (the index could not be queried from the review)."
+   "found": "after reading",
+   "used": false,
+   "where": "Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md, first commit of 25 Nov 2026) published this reading with the key POYA; it was found here on 22 Dec 2026, after the contributor's reading of 12 Dec, and was not used. The key table is Didier Müller's (POYA, 16 Oct 1889, credited to dm in the index) and was used. Müller's index credits this notice's reading to jgs; Daniel Navarro Leiva published the same reading on 13 Dec 2026."
   },
   "inputs": [
    "images",
@@ -78,7 +78,7 @@
    "docs/_replay.py"
   ],
   "first_date": "2026-12-12",
-  "last_date": "2026-12-13"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -110,6 +110,12 @@
    "kind": "literature search",
    "what": "The contributor reports that Müller's index credits POYA of 16 Oct to dm and the 23 Oct reading to jgs; the index was not queried here. Navarro Leiva's repository lists the notice as unsolved.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Prior art checked again: Reinhard's catalogue has the same reading with the POYA key from its first commit (25 Nov 2026), before the contributor's (12 Dec); Navarro Leiva published it on 13 Dec. Müller's index, queried by date, prints the POYA table (13 of 13 values agree with key.tsv) and credits the 23 Oct reading to jgs. The crop was compared with the transcription again: 32 signs agree. Method changed to read from existing decipherment.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -120,11 +126,11 @@
   },
   "class": "read",
   "key": "recovered",
-  "method": "read after matching with key from external sources",
-  "method_basis": "Müller's POYA table (credited to dm), taken from another notice of the same series, applied to the 32 coded signs: every sign has a value and the output is a French sentence in abbreviations. The key was not found here; four of the nine groups recur on 16 Oct, which supports the choice of key.",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "Reinhard published the same reading with the POYA key on 25 Nov 2026, before the contributor matched the key independently on 12 Dec 2026. Müller's POYA table (credited to dm), taken from another notice of the same series, applied to the 32 coded signs: every sign has a value and the output is a French sentence in abbreviations. The key was not found here; four of the nine groups recur on 16 Oct, which supports the choice of key.",
   "contribution": [
-   "transcription",
-   "decipherment with ambiguous key"
+   "transcription"
   ],
   "verification": [
    "key confirms"
@@ -136,11 +142,18 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "aureleindicia",
+    "role": "prior solution",
+    "date": "2026-11-25",
+    "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/c7861afa1c3114bacf3229d631e913dc6cd5a994/dechiffrements/CATALOGUE.md#L191",
+    "note": "Published the same reading with the POYA key (first commit of the repository). Found here on 22 Dec 2026; not used."
+   },
+   {
     "who": "anxo-jgs",
     "role": "solution",
     "date": "2026-12-12",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2053",
-    "note": "Matched the POYA key to this notice, transcribed it and read it, with OpenAI Codex (GPT-6). Display name Anxo (@jgs)."
+    "note": "Matched the POYA key to this notice independently, after Reinhard's publication, transcribed it and read it, with OpenAI Codex (GPT-6). Display name Anxo (@jgs)."
    },
    {
     "who": "didier-muller",
@@ -152,11 +165,11 @@
     "who": "daniel-navarro-leiva",
     "role": "transcription",
     "source": "https://github.com/Dani-Navarr0/Ciphers/blob/5b0481799d3f5b2713c0e5c915e9ca9d22126dad/Le%20Figaro%20Unsolved/Mercredi%2023.10.1889%20-%2018891023-PO.md",
-    "note": "Published a transcription of the notice (listed as unsolved there)."
+    "note": "Published a transcription of the notice (listed as unsolved there until 13 Dec 2026, when the same reading was published)."
    }
   ],
   "key_file": "key.tsv",
-  "key_evidence": "Müller's published table for POYA of 16 Oct 1889 (as given in the issue; not retrieved here): all 13 signs of the notice have a value, and 450 mzt 7fmo 85mo B. recur on 16 Oct, where the same table reads LET SAM POST REST.",
+  "key_evidence": "Müller's published table for POYA of 16 Oct 1889 (as given in the issue; compared with the index on 22 Dec 2026): all 13 signs of the notice have a value, and 450 mzt 7fmo 85mo B. recur on 16 Oct, where the same table reads LET SAM POST REST.",
   "texts": [
    {
     "doc": "5884",

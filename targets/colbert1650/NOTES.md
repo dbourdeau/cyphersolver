@@ -1,8 +1,8 @@
 # Colbert to Le Tellier, two relations from the siege of Bordeaux, 8/9 and 12 September 1650 (BnF Clairambault 460)
 
 Status: read in part (10 Dec 2026). Read after matching with key from external sources: Tomokiyo's Le Tellier-Colbert
-Cipher 1, with six sign values recovered from these two relations. 99 of 113 cipher words (8/9 Sept) and 82 of 91
-(12 Sept), together 181 of 204 (88.7%); without the six September-only values 86 of 113 and 60 of 91. Every remaining
+Cipher 1, with six sign values recovered from these two relations. 102 of 113 cipher words (8/9 Sept) and 82 of 91
+(12 Sept), together 184 of 204 (90.2%); without the six September-only values 88 of 113 and 60 of 91. Every remaining
 hole has an outside blocker (see `## Remaining gaps`), after the seven doubtful sign shapes were checked on the Gallica
 images on 10 Dec 2026. Not in the catalogue (a new find, filed from issue #1550).
 
@@ -73,12 +73,12 @@ two-word minimum separates a recovered value from a guess fitted to one word.
 
 All six pass (none contradicts the November glosses or Tomokiyo). 38 words are flagged september_only (15 + 23), 35 of
 them in the strict count; `h` alone carries 26 of the 38. `vz` (a) also has no gloss fit but is not flagged.
-Still holes under the same rule: `vl` (u, one word: l'advis), `53` = fi (one word: deffioit), and the four 96 = re words
+Still holes under the same rule: `53` = fi (one word: deffioit), and the four 96 = re words (`vl` in *l'advis* was eliminated on 24 Dec 2026 as plain `o = u` under the overhanging arch of `d`)
 (the November glosses give 96 = ra, so re would be a correction).
 
-**Counts: 99 of 113 (87.6%) and 82 of 91 (90.1%), together 181 of 204 (88.7%).** Without the six September-only values:
-86 of 113 and 60 of 91. A stricter three-word minimum would drop L and ph (grand ×2, maistre, ignorance, all 12 Sept):
-99 of 113 and 78 of 91. Read in part either way.
+**Counts: 102 of 113 (90.3%) and 82 of 91 (90.1%), together 184 of 204 (90.2%).** Without the six September-only values:
+88 of 113 and 60 of 91. A stricter three-word minimum would drop L and ph (grand ×2, maistre, ignorance, all 12 Sept):
+102 of 113 and 78 of 91. Read in part either way.
 
 ## Image check of the doubtful shapes (10 Dec 2026)
 The seven words held as holes for a doubtful sign shape were looked at on the Gallica images through
@@ -113,10 +113,10 @@ no value".
 - signs in the binding: e[scrit] (98.26), pie[ce] (100.18), maistr[e] (136.20), dernie[re] (138.07) - blocker: needs-physical-access; the signs run into the gutter of the bound volume and are not on the scan
 - tanque for [?banque] (100.07) and ce for se (97.19) - blocker: no-key-material; the signs are clear and spell another word: the writer's slip, kept as a hole rather than emended
 - hui[c]t (100.19) and coup (136.09) - blocker: no-key-material; checked on the image 10 Dec 2026: a clear 9 where c is wanted, and a dotless c with no value on the table
-- entre[?p]rand (97.06), [?] and [?Tallon] (97.11), pr[?o]ffit (100.18), general (139.15) - blocker: illegible; checked on the Gallica images at full resolution 10 Dec 2026, the shapes stay ambiguous
+- [?] and [?Tallon] (97.11), pr[?o]ffit (100.18), general (139.15) - blocker: illegible; checked on the Gallica images at full resolution 10 Dec 2026, the shapes stay ambiguous
 - a decipherment of the time of either relation in BnF fr. 6884 - blocker: needs-physical-access; not digitised; Clément t. I nos. 18-22 and every "chiffr" passage, and Dumaine, searched by the contributor: no copy
 
-Hole total: 14 + 9 = 23 = 204 - 181.
+Hole total: 11 + 9 = 20 = 204 - 184.
 
 ## Escalation
 Escalation pass of 11 Dec 2026 (maintainer, Claude): every step worked and its outcome recorded, including the ones that found nothing. No sign value changed and no count changed (181 of 204 stands).
@@ -144,3 +144,16 @@ Escalation pass of 11 Dec 2026 (maintainer, Claude): every step worked and its o
 - S. Tomokiyo, Le Tellier-Colbert Cipher 1, Cryptiana: https://cryptiana.web.fc2.com/code/louisxiv_LeTellier1.png
 - P. Clément, *Lettres, instructions et mémoires de Colbert*, t. I (Paris, 1861), nos. 18-22.
 - Craig Vander Galien, CraigVG/colbert-1650-bordeaux-relations (commit f81afee), and issue #1550.
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+- Independent blind verification of the 8/9 September 1650 relation (`clair460-0809sept1650`, BnF Clairambault 460, pp. 95–100, Gallica `ark:/12148/btv1b90007103`, OpenAPI IIIF v3 views `f53–f56`, fetched outside git). AI-assisted verification with `Gemini Helium High` (orchestrated by `Gemini Neon`); no human palaeographer check. The 12 September relation (`clair460-12sept1650`, pp. 136–140) was not re-transcribed.
+- Frozen blind file: `verification_kubafracek/blind_transcription.txt` (strict LF, protected via `.gitattributes`; LF SHA-256 `ed63a67f8f895e517ae277afe02162dd51bc4b79f3ea9a0cfe84ff17a40ebff4`). Blind-order caveat: the blind order rests on the verifier's own record, since the digest is first published together with the result in this PR.
+- Comparison (`verification_kubafracek/compare_blind_kubafracek.py`, stdlib only, context-free glyph bijection): **318/366 (86.89%)** exact token match on the 31 attempted runs of `cvg/0809sept/cipher_v1.tsv` (excluding `s096_l31`, 4 tokens on p. 96 omitted in Phase 1), and **318/370 (85.95%)** across all 32 runs. Nine runs match 100% verbatim (`s095_l05`, `s097_l12`, `s097_l13`, `s097_l14`, `s097_l24`, `s098_l27`, `s100_l07`, `s100_l15`, `s100_l25`).
+- Raw 4×–6× crop adjudication (no overlay) resolved all 36 diff hunks as blind notation splits/collisions, blind slips, or the omitted `s096_l31` line; **zero genuine errors were found** in `cvg/0809sept/cipher_v1.tsv`. Existing doubts (`s097_l06` `?df`, `s097_l11` deletion/barred pair, `s098_l26` and `s100_l18` gutter clips, `s100_l07` `tanque`, `s100_l18` `?7b`, `s100_l19` closed `9` `?g`, and plain `96` at `s097_l20`/`s097_l21`) are independently corroborated. Full report: `verification_kubafracek/report.md`. No existing target files, readings, or counts were modified.
+
+## Blind single-sign check (24 Dec 2026)
+
+A blind single-sign visual check on native Gallica crops (6/6 high-confidence controls on `df`, `d`, `yb`, `xc`, `x` and `al`) resolved three holes in the 8/9 September relation, moving the count from 181 to 184 of 204 cipher words (90.2%; 102/113 and 82/91; 88/113 and 60/91 without September-only values):
+- `97.06` (`entreprand`): high-confidence crossed arch (`df = p`).
+- `97.18` (`l'advis`): high-confidence overhanging arch from the following `d` above plain `o = u`, removing the single-use `vl` sign.
+- `100.07` (`banque`): high-confidence curled tips (`xc = b`), passing both `xc` and `x` controls at high confidence.

@@ -78,7 +78,8 @@
   ],
   "models": [
    "OpenAI Codex (GPT-6)",
-   "Claude Fable 5.2 (contributor, issue #2088)"
+   "Claude Fable 5.2 (contributor, issue #2088)",
+   "Gemini Helium High (verification, orchestrated by Gemini Neon)"
   ],
   "sessions": "unknown",
   "first_date": "2026-11-09",
@@ -197,6 +198,15 @@
    ],
    "what": "Rerun here by an AI agent for the maintainers: reverse_check.py gives the same 256 preimages and the same reversed Latin hits; assert perleonem[::-1].translate(a>b e>f i>k o>p u>x) == mfnpflrfp holds. Control: 1,000 random 9-letter headings of the same shape (5 positions f or p, the rest consonants) put through the same reversed test with the Latin lexicon: 7 hit (0.7%), forward 4 (0.4%); Italian reversed 44 (4.4%). Crude control (random consonants, not Latin letter frequencies). Crop docs/ambrosiana118_head.jpg looked at: p with a stroke through the descender before the word, a looped M-like first sign, seventh sign r or x as before.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Independent AI-assisted blind transcription and replay (Jakub Frąckiewicz, kubafracek; Gemini Helium High, orchestrated by Gemini Neon; no human palaeographer check) from lossless IIIF TIFF crops of canvas 319 (A 118 inf., f. 154r). Frozen blind token a?ɔ?fnpflt?fp. (LF SHA-256 1a4011243ef12f277519a5cda3f5cf395dd8720b809f448747d4c9bcf6750fe2) matched 7/7 unambiguous slots (f, n, p, f, l, f, p) and flagged the same two doubtful positions (1 and 7). Raw-ink comparison favours r at position 7 (cf. credit L1, formidine L3); position 1 remains distinctive/ambiguous (closed left bowl unlike 3-minim m, but right descending hook parallels final -m in talem L16 and regem L6). Cipher replay perleonem <-> mfnpflrfp holds. See verification_kubafracek/report.md.",
+   "result": "partial"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-13", "verdict": "not applicable", "notes": "one word of nine letters: too short for an n-gram test; the check is the repeat-free lexicon control in NOTES.md (false-positive rate about 1% for a Latin hit on a random heading of this shape)"}, 
@@ -208,7 +218,8 @@
   "class": "read in part",
   "fraction_read": 0.75,
   "verification": [
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "notes": "One word. Needs a witness of the poem that names its author (Pietro Perleone or Rustico Romano) for an outside check.",
   "credits": [
@@ -233,6 +244,13 @@
     "note": "Read the heading as perleonem by undoing the vowel shift and reading the word backwards; the first sign is the final -m; worked with Claude (named by him as Fable 5.2). Credited as Luca Müller, the name he gave in the issue thread.",
     "date": "2026-12-13",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2088"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "covers": "the heading word",
+    "note": "AI-assisted blind verification of f. 154r heading from lossless IIIF TIFF crops (Gemini Helium High, orchestrated by Gemini Neon; no human palaeographer check): frozen blind token a?ɔ?fnpflt?fp. (LF SHA-256 1a4011243ef12f277519a5cda3f5cf395dd8720b809f448747d4c9bcf6750fe2) matched 7/7 unambiguous slots and flagged positions 1 and 7; visual adjudication favours r at position 7 and notes talem (L16) / regem (L6) final -m parallels for position 1's descending hook while keeping position 1 palaeographically doubtful; replay perleonem <-> mfnpflrfp confirmed.",
+    "date": "2026-12-22"
    }
   ],
   "key": "partial",

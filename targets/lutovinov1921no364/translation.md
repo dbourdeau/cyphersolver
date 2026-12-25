@@ -1,0 +1,3 @@
+# English Translation: Yuri Lutovinov (Boris Stomonyakov) to Georgy Chicherin for Leonid Krasin, Berlin to Moscow, 12 May 1921: SWET Radiogram Nr 364 urgently requesting figures on Russian exportable commodities ahead of a conference with German industrial leaders (CAW-WBH I.301.8.660/4 pp. 125-126, catalogue 9105)
+
+For Krasin. I request a reply to my telegram 329 of the third of May concerning goods available for export from Russia. It is especially important to know the kind and approximate quantity of those materials that can be exported in the coming months. This information is essential to me for a conference with leaders of German industry who have invited me to clarify the feasibility of Russian-German trade exchange. The matter is urgent. Stomonyakov.

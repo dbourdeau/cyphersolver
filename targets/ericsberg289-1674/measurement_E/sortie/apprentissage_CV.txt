@@ -1,0 +1,204 @@
+# mesure-E — apprentissage + validation croisée « laisser une pièce de côté » ; aucune glose de E chargée
+
+## pièce tenue à l'écart 21/10 (pages 109,111,112) ; apprentissage 452 groupes glosés {'douteuse': 283, 'sure': 169, 'sans': 189, 'exclue': 15} ; table 121 connus dont 12 nuls ; lettre fréquente 'a'
+  lecteur A portion E                groupes  97 nombres  414 connus  281 corrects  204 -> accord 0.726 | témoins max 0.238 moy 0.145 rang 0/200 | fréquences 0.238
+  lecteur A portion D                groupes  79 nombres  330 connus  232 corrects  168 -> accord 0.724 | témoins max 0.237 moy 0.144 rang 0/200 | fréquences 0.224
+  lecteur A portion E-1              groupes  96 nombres  315 connus  207 corrects   28 -> accord 0.135 | témoins max 0.145 moy 0.094 rang 4/200 | fréquences 0.140
+  lecteur A portion E+1              groupes  97 nombres  300 connus  192 corrects   30 -> accord 0.156 | témoins max 0.161 moy 0.110 rang 2/200 | fréquences 0.151
+     détail E : lettre-a-lettre 83/102 = 0.814 ; mixte 121/179 = 0.676 ; mot 0/0 = nan ; statut:douteuse 71/112 = 0.634 ; statut:sure 133/169 = 0.787
+  lecteur B portion E                groupes  99 nombres  452 connus  307 corrects  231 -> accord 0.752 | témoins max 0.238 moy 0.151 rang 0/200 | fréquences 0.218
+  lecteur B portion D                groupes  80 nombres  362 connus  249 corrects  188 -> accord 0.755 | témoins max 0.237 moy 0.149 rang 0/200 | fréquences 0.213
+  lecteur B portion E-1              groupes  97 nombres  353 connus  232 corrects   36 -> accord 0.155 | témoins max 0.164 moy 0.101 rang 1/200 | fréquences 0.134
+  lecteur B portion E+1              groupes  98 nombres  329 connus  208 corrects   38 -> accord 0.183 | témoins max 0.163 moy 0.111 rang 0/200 | fréquences 0.115
+     détail E : lettre-a-lettre 87/101 = 0.861 ; mixte 144/206 = 0.699 ; mot 0/0 = nan ; statut:douteuse 107/169 = 0.633 ; statut:sure 124/138 = 0.899
+
+## pièce tenue à l'écart 30/10 (pages 123,126,127) ; apprentissage 507 groupes glosés {'sans': 199, 'sure': 210, 'douteuse': 297, 'exclue': 16} ; table 136 connus dont 16 nuls ; lettre fréquente 'a'
+  lecteur A portion E                groupes  68 nombres  279 connus  196 corrects  132 -> accord 0.673 | témoins max 0.224 moy 0.139 rang 0/200 | fréquences 0.260
+  lecteur A portion D                groupes  64 nombres  266 connus  189 corrects  130 -> accord 0.688 | témoins max 0.228 moy 0.139 rang 0/200 | fréquences 0.265
+  lecteur A portion E-1              groupes  66 nombres  224 connus  155 corrects   28 -> accord 0.181 | témoins max 0.181 moy 0.121 rang 2/200 | fréquences 0.187
+  lecteur A portion E+1              groupes  67 nombres  230 connus  150 corrects   30 -> accord 0.200 | témoins max 0.180 moy 0.117 rang 0/200 | fréquences 0.153
+     détail E : lettre-a-lettre 51/61 = 0.836 ; mixte 81/132 = 0.614 ; mot 0/3 = 0.000 ; statut:douteuse 64/113 = 0.566 ; statut:sure 68/83 = 0.819
+  lecteur B portion E                groupes  73 nombres  307 connus  215 corrects  139 -> accord 0.647 | témoins max 0.237 moy 0.147 rang 0/200 | fréquences 0.270
+  lecteur B portion D                groupes  67 nombres  289 connus  205 corrects  135 -> accord 0.659 | témoins max 0.244 moy 0.148 rang 0/200 | fréquences 0.268
+  lecteur B portion E-1              groupes  71 nombres  238 connus  165 corrects   31 -> accord 0.188 | témoins max 0.176 moy 0.120 rang 0/200 | fréquences 0.188
+  lecteur B portion E+1              groupes  72 nombres  251 connus  166 corrects   35 -> accord 0.211 | témoins max 0.187 moy 0.114 rang 0/200 | fréquences 0.175
+     détail E : lettre-a-lettre 44/53 = 0.830 ; mixte 94/160 = 0.588 ; mot 1/2 = 0.500 ; statut:douteuse 66/123 = 0.537 ; statut:sure 73/92 = 0.793
+
+## pièce tenue à l'écart 18/11 (pages 128,129,130,131,132) ; apprentissage 337 groupes glosés {'sans': 204, 'sure': 173, 'douteuse': 164, 'exclue': 5} ; table 123 connus dont 18 nuls ; lettre fréquente 'a'
+  lecteur A portion E                groupes 164 nombres  677 connus  423 corrects  264 -> accord 0.624 | témoins max 0.180 moy 0.117 rang 0/200 | fréquences 0.213
+  lecteur A portion D                groupes 146 nombres  602 connus  380 corrects  239 -> accord 0.629 | témoins max 0.184 moy 0.119 rang 0/200 | fréquences 0.208
+  lecteur A portion E-1              groupes 162 nombres  588 connus  363 corrects   59 -> accord 0.163 | témoins max 0.132 moy 0.090 rang 0/200 | fréquences 0.152
+  lecteur A portion E+1              groupes 161 nombres  604 connus  375 corrects   55 -> accord 0.147 | témoins max 0.131 moy 0.091 rang 0/200 | fréquences 0.144
+     détail E : lettre-a-lettre 67/101 = 0.663 ; mixte 197/317 = 0.621 ; mot 0/5 = 0.000 ; statut:douteuse 172/300 = 0.573 ; statut:sure 92/123 = 0.748
+  lecteur B portion E                groupes 147 nombres  603 connus  382 corrects  225 -> accord 0.589 | témoins max 0.181 moy 0.118 rang 0/200 | fréquences 0.220
+  lecteur B portion D                groupes 131 nombres  539 connus  346 corrects  205 -> accord 0.592 | témoins max 0.182 moy 0.121 rang 0/200 | fréquences 0.208
+  lecteur B portion E-1              groupes 146 nombres  499 connus  303 corrects   55 -> accord 0.182 | témoins max 0.129 moy 0.088 rang 0/200 | fréquences 0.162
+  lecteur B portion E+1              groupes 145 nombres  522 connus  320 corrects   54 -> accord 0.169 | témoins max 0.138 moy 0.091 rang 0/200 | fréquences 0.144
+     détail E : lettre-a-lettre 55/86 = 0.640 ; mixte 169/291 = 0.581 ; mot 1/5 = 0.200 ; statut:douteuse 141/272 = 0.518 ; statut:sure 84/110 = 0.764
+
+## Poolé (règle E, 3 tours x 2 lecteurs)
+  poolé portion E                    groupes 648 nombres 2732 connus 1804 corrects 1195 -> accord 0.662 | témoins max 0.174 moy 0.133 rang 0/200 | fréquences 0.231
+  poolé portion D                    groupes 567 nombres 2388 connus 1601 corrects 1065 -> accord 0.665 | témoins max 0.174 moy 0.134 rang 0/200 | fréquences 0.225
+  poolé portion E-1                  groupes 638 nombres 2217 connus 1425 corrects  237 -> accord 0.166 | témoins max 0.122 moy 0.099 rang 0/200 | fréquences 0.157
+  poolé portion E+1                  groupes 640 nombres 2236 connus 1411 corrects  242 -> accord 0.172 | témoins max 0.138 moy 0.102 rang 0/200 | fréquences 0.145
+Plus faible accord (tour x lecteur, règle E) : 0.589
+Faisabilité CV : poolé 0.662 vs meilleur témoin 0.231 + 0,15 = 0.381 -> FAISABLE
+
+## Table v2 (11 pages, lecteurs A et B) : 648 groupes glosés {'sans': 296, 'sure': 276, 'douteuse': 372, 'exclue': 18} ; 151 nombres connus dont 22 nuls ; lettre fréquente 'a'
+  iter 1 loglik -6488.185 ... iter 30 loglik -1895.357
+  longueur des valeurs : 0:22, 1:83, 2:19, 3:3, 4:4, 5:5, 6:2, 7:2, 8:2, 9:1, 10:4, 11:1, 12:1, 13:1, 15:1
+  comparaison avec la table de mesure-D (123) : 103 identiques, 7 changées, 41 ajoutées, 13 retirées
+  changées : 31 't'->'amt', 77 's'->'ss', 98 'cul'->'l', 100 's'->'', 121 'la'->'a', 268 ''->'n', 269 'd'->'nd'
+  retirées : 20 '', 41 'f', 87 'd', 135 'd', 138 'e', 151 'en', 158 'n', 373 'v', 411 'v', 477 'v', 639 'kejsarbrandenburgochholland', 955 'alli', 1289 'efterforst'
+  ajoutées : 10 '', 15 '', 32 'e', 44 '', 45 'i', 74 'sk', 82 'a', 108 '', 115 'st', 122 'a', 157 'a', 171 '', 185 'st', 188 'a', 205 'l', 206 'll', 208 'n', 211 'o', 235 'c', 253 'f', 322 'egotiation', 331 'd', 381 'de', 399 'u', 435 'e', 485 'de', 557 'r', 612 'ra', 616 'sement', 619 'tate', 622 'n', 626 'n', 635 'k', 658 'ra', 914 'a', 967 'ambassade', 1009 'armee', 1774 'flatt', 1787 'fort', 2869 'province', 3046 'regn'
+     10 -> ''               top 1.50 part 1.00 total 1.50
+     11 -> 'a'              top 41.49 part 0.88 total 47.00
+     15 -> ''               top 2.00 part 1.00 total 2.00
+     21 -> 'b'              top 1.50 part 1.00 total 1.50
+     22 -> 'c'              top 7.00 part 0.56 total 12.50
+     25 -> 'ss'             top 3.00 part 0.86 total 3.50
+     28 -> 'd'              top 27.00 part 0.84 total 32.00
+     30 -> ''               top 5.49 part 1.00 total 5.50
+     31 -> 'amt'            top 1.50 part 1.00 total 1.50
+     32 -> 'e'              top 44.65 part 0.55 total 81.50
+     39 -> 'f'              top 13.50 part 0.87 total 15.50
+     40 -> ''               top 2.00 part 1.00 total 2.00
+     42 -> 'g'              top 5.50 part 0.61 total 9.00
+     44 -> ''               top 10.54 part 0.57 total 18.50
+     45 -> 'i'              top 13.96 part 0.58 total 24.00
+     50 -> ''               top 1.98 part 0.99 total 2.00
+     53 -> 'm'              top 18.50 part 0.95 total 19.50
+     55 -> 'n'              top 36.25 part 0.65 total 56.00
+     57 -> 'o'              top 15.99 part 0.69 total 23.00
+     58 -> 'o'              top 9.50 part 0.91 total 10.50
+     64 -> 'p'              top 7.49 part 0.68 total 11.00
+     69 -> 'r'              top 27.89 part 0.82 total 34.00
+     70 -> ''               top 5.99 part 1.00 total 6.00
+     74 -> 'sk'             top 1.50 part 1.00 total 1.50
+     77 -> 'ss'             top 6.50 part 0.93 total 7.00
+     78 -> 'st'             top 3.96 part 0.53 total 7.50
+     80 -> ''               top 3.00 part 1.00 total 3.00
+     81 -> 'a'              top 34.79 part 0.90 total 38.50
+     82 -> 'a'              top 4.50 part 0.69 total 6.50
+     86 -> 'k'              top 3.50 part 0.54 total 6.50
+     88 -> 'e'              top 36.23 part 0.65 total 55.50
+     94 -> ''               top 17.72 part 0.71 total 25.00
+     95 -> 'i'              top 31.44 part 0.89 total 35.50
+     97 -> 'k'              top 5.50 part 0.61 total 9.00
+     98 -> 'l'              top 6.00 part 0.71 total 8.50
+    100 -> ''               top 1.50 part 1.00 total 1.50
+    101 -> 'm'              top 14.00 part 0.85 total 16.50
+    102 -> 'n'              top 26.50 part 0.84 total 31.50
+    103 -> 'o'              top 23.49 part 0.98 total 24.00
+    104 -> 'o'              top 9.00 part 1.00 total 9.00
+    105 -> 'p'              top 7.00 part 0.52 total 13.50
+    107 -> 'r'              top 33.09 part 0.72 total 46.00
+    108 -> ''               top 9.06 part 0.50 total 18.00
+    114 -> 'ss'             top 3.00 part 0.75 total 4.00
+    115 -> 'st'             top 3.50 part 0.70 total 5.00
+    117 -> 'a'              top 45.02 part 0.81 total 55.50
+    121 -> 'a'              top 2.00 part 0.57 total 3.50
+    122 -> 'a'              top 2.00 part 1.00 total 2.00
+    127 -> 'b'              top 11.50 part 0.79 total 14.50
+    128 -> 'c'              top 5.00 part 0.59 total 8.50
+    134 -> 'ck'             top 5.50 part 1.00 total 5.50
+    146 -> 'f'              top 13.50 part 0.66 total 20.50
+    148 -> 'g'              top 10.25 part 0.68 total 15.00
+    152 -> 'i'              top 9.00 part 0.72 total 12.50
+    155 -> ''               top 3.00 part 0.67 total 4.50
+    157 -> 'a'              top 2.46 part 0.82 total 3.00
+    159 -> 'm'              top 9.97 part 0.71 total 14.00
+    162 -> 'n'              top 19.47 part 0.72 total 27.00
+    164 -> 'o'              top 8.99 part 0.95 total 9.50
+    171 -> ''               top 2.82 part 0.81 total 3.50
+    173 -> ''               top 1.50 part 1.00 total 1.50
+    176 -> 'r'              top 22.50 part 0.90 total 25.00
+    177 -> 's'              top 6.49 part 0.87 total 7.50
+    184 -> 'ss'             top 3.00 part 0.75 total 4.00
+    185 -> 'st'             top 1.50 part 0.60 total 2.50
+    187 -> 'a'              top 34.24 part 0.77 total 44.50
+    188 -> 'a'              top 1.48 part 0.74 total 2.00
+    190 -> 'g'              top 2.00 part 1.00 total 2.00
+    193 -> ''               top 2.99 part 0.85 total 3.50
+    200 -> ''               top 2.00 part 1.00 total 2.00
+    202 -> 'i'              top 12.00 part 0.77 total 15.50
+    205 -> 'l'              top 2.00 part 1.00 total 2.00
+    206 -> 'll'             top 2.00 part 1.00 total 2.00
+    207 -> 'm'              top 5.50 part 0.92 total 6.00
+    208 -> 'n'              top 9.68 part 0.62 total 15.50
+    209 -> 'o'              top 4.00 part 1.00 total 4.00
+    211 -> 'o'              top 1.50 part 0.60 total 2.50
+    214 -> 'r'              top 10.47 part 0.68 total 15.50
+    221 -> 'ss'             top 2.00 part 1.00 total 2.00
+    224 -> 'a'              top 29.97 part 0.68 total 44.00
+    230 -> ''               top 2.98 part 0.99 total 3.00
+    235 -> 'c'              top 1.50 part 0.75 total 2.00
+    242 -> 'd'              top 10.83 part 0.72 total 15.00
+    253 -> 'f'              top 3.00 part 0.86 total 3.50
+    254 -> 'f'              top 2.00 part 1.00 total 2.00
+    255 -> 'g'              top 14.00 part 0.85 total 16.50
+    257 -> ''               top 3.53 part 0.50 total 7.00
+    258 -> 'i'              top 11.50 part 0.92 total 12.50
+    265 -> 'll'             top 2.50 part 1.00 total 2.50
+    268 -> 'n'              top 8.00 part 0.76 total 10.50
+    269 -> 'nd'             top 1.50 part 1.00 total 1.50
+    283 -> 'r'              top 9.50 part 0.70 total 13.50
+    290 -> ''               top 2.00 part 1.00 total 2.00
+    294 -> 't'              top 18.99 part 0.76 total 25.00
+    296 -> 't'              top 5.61 part 0.66 total 8.50
+    297 -> 'tt'             top 4.91 part 0.52 total 9.50
+    299 -> 'u'              top 9.00 part 0.72 total 12.50
+    301 -> 'neu'            top 1.50 part 1.00 total 1.50
+    305 -> 'v'              top 4.00 part 0.67 total 6.00
+    322 -> 'egotiation'     top 1.01 part 0.51 total 2.00
+    331 -> 'd'              top 3.00 part 1.00 total 3.00
+    348 -> 'r'              top 2.00 part 1.00 total 2.00
+    360 -> 't'              top 1.50 part 1.00 total 1.50
+    364 -> 't'              top 14.98 part 0.86 total 17.50
+    365 -> 't'              top 3.00 part 0.75 total 4.00
+    366 -> 'tt'             top 4.99 part 0.62 total 8.00
+    368 -> 'u'              top 12.50 part 0.71 total 17.50
+    370 -> ''               top 5.00 part 0.71 total 7.00
+    372 -> 'couv'           top 2.00 part 1.00 total 2.00
+    380 -> ''               top 1.50 part 1.00 total 1.50
+    381 -> 'de'             top 6.00 part 1.00 total 6.00
+    398 -> 't'              top 10.00 part 0.77 total 13.00
+    399 -> 'u'              top 1.50 part 0.60 total 2.50
+    404 -> 'u'              top 4.00 part 1.00 total 4.00
+    435 -> 'e'              top 1.43 part 0.72 total 2.00
+    468 -> 't'              top 5.50 part 0.85 total 6.50
+    471 -> ''               top 1.00 part 0.50 total 2.00
+    473 -> 'u'              top 4.50 part 0.82 total 5.50
+    485 -> 'de'             top 2.50 part 1.00 total 2.50
+    503 -> 't'              top 7.50 part 1.00 total 7.50
+    557 -> 'r'              top 2.00 part 1.00 total 2.00
+    599 -> 'essentiment'    top 2.00 part 1.00 total 2.00
+    612 -> 'ra'             top 2.00 part 1.00 total 2.00
+    616 -> 'sement'         top 2.00 part 1.00 total 2.00
+    619 -> 'tate'           top 2.00 part 1.00 total 2.00
+    622 -> 'n'              top 2.00 part 0.67 total 3.00
+    626 -> 'n'              top 2.00 part 1.00 total 2.00
+    634 -> 'brandenbur'     top 1.00 part 0.50 total 2.00
+    635 -> 'k'              top 1.50 part 1.00 total 1.50
+    658 -> 'ra'             top 1.50 part 1.00 total 1.50
+    777 -> 'alliance'       top 2.00 part 1.00 total 2.00
+    914 -> 'a'              top 2.00 part 1.00 total 2.00
+    967 -> 'ambassade'      top 2.00 part 1.00 total 2.00
+   1009 -> 'armee'          top 2.90 part 0.72 total 4.00
+   1280 -> 'chbrandeburg'   top 1.00 part 1.00 total 1.00
+   1281 -> 'efter'          top 3.50 part 1.00 total 3.50
+   1288 -> 'chbrandenburg'  top 1.00 part 1.00 total 1.00
+   1495 -> 'den'            top 3.00 part 1.00 total 3.00
+   1498 -> 'depeche'        top 2.00 part 1.00 total 2.00
+   1532 -> 'differe'        top 2.00 part 1.00 total 2.00
+   1636 -> 'engagement'     top 2.00 part 1.00 total 2.00
+   1774 -> 'flatt'          top 2.00 part 1.00 total 2.00
+   1787 -> 'fort'           top 2.00 part 1.00 total 2.00
+   1902 -> 'generalstaterne' top 2.00 part 1.00 total 2.00
+   2291 -> 'kraft'          top 2.00 part 1.00 total 2.00
+   2352 -> 'ligver'         top 2.00 part 1.00 total 2.00
+   2869 -> 'province'       top 2.00 part 1.00 total 2.00
+   2991 -> 'reput'          top 2.00 part 1.00 total 2.00
+   3046 -> 'regn'           top 2.00 part 1.00 total 2.00
+   3285 -> 'arryssland'     top 1.00 part 1.00 total 1.00
+   3468 -> 'u'              top 1.50 part 1.00 total 1.50

@@ -1,0 +1,344 @@
+# Proposals after the blind second reading (reader B), 22 Dec 2026
+
+English translation of the list made with the files here. Nothing is corrected in the transcriptions: these are proposals.
+Limit: A and B are two readings by models of the same family (Claude Sonnet) on the same images. Agreement reduces random misreadings, not systematic ones (7 without a bar, 1 against 7, the blurred page P10 of R8071).
+
+## 1. Agreement of A and B (position doubtful for A, same number for B): 213 proposals
+Proposal: replace A's "?" by "read by A and B". The 6 lines where the two readers count a different number of groups (R8071 P8 L11; R8072 P3 L9, P4 L12, P10 L7, P11 L14, P16 L1) are left out (ranks may be shifted).
+Format: page line rank: value (confidence of B)
+
+
+- R8071 P1 L1 r5 : 372 (probable)
+- R8071 P1 L2 r2 : 778 (probable)
+- R8071 P1 L3 r9 : 58 (probable)
+- R8071 P1 L5 r3 : 672 (probable)
+- R8071 P1 L5 r9 : 607 (probable)
+- R8071 P1 L8 r5 : 623 (probable)
+- R8071 P1 L8 r7 : 74 (probable)
+- R8071 P1 L10 r4 : 665 (probable)
+- R8071 P1 L11 r5 : 46 (probable)
+- R8071 P1 L13 r3 : 363 (probable)
+- R8071 P1 L13 r11 : 129 (probable)
+- R8071 P1 L14 r6 : 177 (probable)
+- R8071 P1 L14 r9 : 511 (probable)
+- R8071 P2 L1 r4 : 705 (probable)
+- R8071 P2 L2 r3 : 682 (probable)
+- R8071 P2 L2 r8 : 74 (probable)
+- R8071 P2 L5 r4 : 30 (probable)
+- R8071 P2 L10 r3 : 177 (probable)
+- R8071 P3 L1 r1 : 19 (probable)
+- R8071 P3 L1 r4 : 172 (probable)
+- R8071 P3 L2 r9 : 577 (probable)
+- R8071 P3 L2 r10 : 337 (probable)
+- R8071 P3 L3 r5 : 715 (probable)
+- R8071 P3 L3 r6 : 657 (probable)
+- R8071 P3 L3 r7 : 639 (probable)
+- R8071 P3 L4 r6 : 585 (probable)
+- R8071 P3 L8 r7 : 597 (probable)
+- R8071 P3 L9 r5 : 78 (probable)
+- R8071 P3 L10 r3 : 695 (probable)
+- R8071 P3 L10 r6 : 46 (probable)
+- R8071 P4 L1 r1 : 722 (probable)
+- R8071 P4 L2 r3 : 76 (probable)
+- R8071 P4 L5 r1 : 45 (probable)
+- R8071 P4 L5 r11 : 204 (probable)
+- R8071 P4 L6 r7 : 669 (probable)
+- R8071 P4 L6 r9 : 744 (probable)
+- R8071 P4 L10 r1 : 651 (probable)
+- R8071 P4 L10 r5 : 71 (probable)
+- R8071 P4 L13 r10 : 561 (probable)
+- R8071 P5 L2 r10 : 220 (probable)
+- R8071 P5 L5 r5 : 197 (probable)
+- R8071 P5 L8 r3 : 695 (probable)
+- R8071 P5 L8 r8 : 671 (probable)
+- R8071 P5 L9 r5 : 370 (probable)
+- R8071 P5 L9 r9 : 749 (probable)
+- R8071 P5 L10 r1 : 539 (probable)
+- R8071 P5 L13 r7 : 25 (probable)
+- R8071 P6 L1 r1 : 21 (sure)
+- R8071 P6 L1 r3 : 280 (probable)
+- R8071 P6 L1 r6 : 412 (probable)
+- R8071 P6 L1 r9 : 248 (probable)
+- R8071 P6 L3 r5 : 50 (probable)
+- R8071 P6 L5 r10 : 637 (probable)
+- R8071 P6 L6 r7 : 204 (probable)
+- R8071 P6 L7 r10 : 620 (probable)
+- R8071 P6 L9 r9 : 258 (probable)
+- R8071 P6 L10 r9 : 202 (probable)
+- R8071 P6 L10 r11 : 21 (probable)
+- R8071 P6 L11 r1 : 261 (probable)
+- R8071 P6 L11 r3 : 282 (probable)
+- R8071 P6 L11 r7 : 10 (probable)
+- R8071 P6 L12 r8 : 203 (probable)
+- R8071 P6 L13 r10 : 17 (probable)
+- R8071 P7 L4 r3 : 105 (probable)
+- R8071 P7 L5 r2 : 15 (probable)
+- R8071 P7 L7 r10 : 46 (probable)
+- R8071 P7 L8 r6 : 168 (probable)
+- R8071 P7 L9 r5 : 520 (probable)
+- R8071 P7 L9 r6 : 325 (probable)
+- R8071 P7 L10 r7 : 220 (probable)
+- R8071 P7 L11 r1 : 243 (probable)
+- R8071 P7 L11 r4 : 247 (probable)
+- R8071 P7 L12 r5 : 57 (probable)
+- R8071 P7 L13 r10 : 808 (probable)
+- R8071 P8 L1 r4 : 391 (probable)
+- R8071 P8 L2 r4 : 167 (probable)
+- R8071 P8 L3 r8 : 624 (probable)
+- R8071 P8 L5 r1 : 388 (probable)
+- R8071 P8 L5 r2 : 188 (probable)
+- R8071 P8 L6 r3 : 585 (probable)
+- R8071 P8 L6 r9 : 234 (probable)
+- R8071 P8 L7 r10 : 418 (probable)
+- R8071 P8 L9 r7 : 532 (probable)
+- R8071 P8 L12 r3 : 165 (probable)
+- R8071 P8 L12 r10 : 511 (probable)
+- R8071 P9 L2 r9 : 56 (probable)
+- R8071 P9 L6 r6 : 168 (probable)
+- R8071 P9 L7 r1 : 260 (probable)
+- R8071 P9 L13 r9 : 605 (probable)
+- R8071 P10 L1 r2 : 3 (probable)
+- R8071 P10 L1 r4 : 188 (probable)
+- R8071 P10 L1 r6 : 697 (probable)
+- R8071 P10 L2 r3 : 480 (probable)
+- R8071 P10 L2 r8 : 3 (probable)
+- R8071 P10 L3 r2 : 340 (probable)
+- R8071 P10 L3 r4 : 188 (probable)
+- R8071 P10 L3 r6 : 188 (probable)
+- R8071 P10 L3 r7 : 696 (probable)
+- R8071 P10 L3 r8 : 220 (probable)
+- R8071 P10 L4 r4 : 166 (probable)
+- R8071 P10 L4 r5 : 421 (probable)
+- R8071 P10 L4 r6 : 638 (probable)
+- R8071 P10 L4 r7 : 168 (probable)
+- R8071 P10 L4 r9 : 824 (probable)
+- R8071 P10 L5 r2 : 31 (probable)
+- R8071 P10 L5 r3 : 800 (probable)
+- R8071 P10 L5 r4 : 63 (probable)
+- R8071 P10 L5 r6 : 119 (probable)
+- R8071 P10 L5 r9 : 669 (probable)
+- R8071 P10 L6 r5 : 644 (probable)
+- R8071 P10 L7 r1 : 7 (probable)
+- R8071 P10 L7 r2 : 697 (probable)
+- R8071 P10 L7 r3 : 291 (probable)
+- R8071 P10 L7 r4 : 492 (probable)
+- R8071 P10 L7 r5 : 172 (probable)
+- R8071 P10 L7 r6 : 4 (probable)
+- R8071 P10 L7 r7 : 696 (probable)
+- R8071 P10 L7 r8 : 105 (probable)
+- R8071 P10 L7 r9 : 4 (probable)
+- R8071 P10 L7 r10 : 104 (probable)
+- R8071 P10 L8 r2 : 22 (probable)
+- R8071 P10 L8 r4 : 681 (probable)
+- R8071 P10 L8 r7 : 668 (probable)
+- R8071 P10 L8 r9 : 712 (probable)
+- R8071 P10 L9 r1 : 7 (probable)
+- R8071 P10 L9 r2 : 697 (probable)
+- R8071 P10 L9 r5 : 172 (probable)
+- R8071 P10 L9 r7 : 200 (probable)
+- R8071 P10 L9 r8 : 572 (probable)
+- R8071 P10 L9 r9 : 17 (probable)
+- R8071 P10 L10 r1 : 69 (probable)
+- R8071 P10 L10 r2 : 172 (probable)
+- R8071 P10 L10 r4 : 87 (probable)
+- R8071 P10 L10 r6 : 386 (probable)
+- R8071 P10 L10 r7 : 328 (probable)
+- R8071 P10 L10 r9 : 74 (probable)
+- R8071 P10 L10 r10 : 800 (probable)
+- R8071 P10 L11 r3 : 388 (probable)
+- R8071 P10 L11 r4 : 4 (probable)
+- R8071 P10 L11 r5 : 696 (probable)
+- R8071 P10 L11 r6 : 153 (probable)
+- R8071 P10 L11 r7 : 477 (probable)
+- R8071 P10 L12 r2 : 25 (probable)
+- R8071 P10 L12 r4 : 638 (probable)
+- R8071 P10 L12 r7 : 824 (probable)
+- R8071 P10 L13 r1 : 744 (probable)
+- R8071 P10 L13 r4 : 505 (probable)
+- R8071 P10 L13 r5 : 681 (probable)
+- R8071 P10 L13 r6 : 389 (probable)
+- R8071 P10 L13 r10 : 644 (probable)
+- R8071 P10 L14 r1 : 3 (probable)
+- R8071 P10 L14 r11 : 807 (probable)
+- R8071 P11 L2 r8 : 46 (sure)
+- R8071 P11 L2 r9 : 68 (probable)
+- R8071 P13 L8 r4 : 696 (probable)
+- R8071 P13 L8 r6 : 50 (probable)
+- R8071 P14 L2 r1 : 240 (probable)
+- R8071 P14 L2 r6 : 200 (probable)
+- R8071 P14 L5 r9 : 720 (probable)
+- R8071 P14 L8 r5 : 483 (probable)
+- R8071 P14 L11 r9 : 220 (probable)
+- R8071 P15 L3 r1 : 729 (probable)
+- R8071 P15 L3 r8 : 53 (probable)
+- R8071 P15 L6 r6 : 587 (probable)
+- R8071 P16 L1 r4 : 642 (probable)
+- R8071 P16 L1 r6 : 747 (probable)
+- R8071 P16 L1 r8 : 177 (probable)
+- R8071 P16 L1 r9 : 644 (probable)
+- R8071 P16 L3 r1 : 45 (probable)
+- R8071 P16 L7 r1 : 392 (probable)
+- R8071 P16 L10 r10 : 708 (probable)
+- R8071 P19 L4 r7 : 222 (probable)
+- R8071 P19 L10 r5 : 603 (probable)
+- R8071 P19 L11 r2 : 34 (sure)
+- R8071 P20 L1 r10 : 45 (probable)
+- R8071 P20 L2 r10 : 524 (probable)
+- R8071 P20 L3 r9 : 523 (probable)
+- R8071 P20 L5 r10 : 763 (probable)
+- R8071 P20 L6 r6 : 4 (probable)
+- R8071 P20 L11 r10 : 60 (probable)
+- R8071 P20 L12 r1 : 435 (probable)
+- R8071 P20 L12 r11 : 344 (probable)
+- R8071 P20 L14 r5 : 195 (sure)
+- R8071 P17 L1 r7 : 422 (probable)
+- R8072 P2 L7 r2 : 3 (probable)
+- R8072 P4 L3 r10 : 172 (probable)
+- R8072 P5 L2 r8 : 6 (probable)
+- R8072 P5 L6 r1 : 588 (probable)
+- R8072 P6 L2 r4 : 375 (probable)
+- R8072 P7 L4 r11 : 619 (probable)
+- R8072 P8 L1 r4 : 182 (probable)
+- R8072 P8 L8 r10 : 8 (probable)
+- R8072 P9 L1 r1 : 824 (probable)
+- R8072 P9 L3 r1 : 824 (probable)
+- R8072 P10 L8 r4 : 452 (probable)
+- R8072 P10 L9 r11 : 695 (probable)
+- R8072 P10 L12 r10 : 825 (probable)
+- R8072 P10 L14 r11 : 18 (probable)
+- R8072 P11 L3 r8 : 589 (probable)
+- R8072 P11 L13 r10 : 503 (probable)
+- R8072 P12 L1 r2 : 333 (probable)
+- R8072 P12 L1 r10 : 132 (probable)
+- R8072 P12 L4 r10 : 512 (probable)
+- R8072 P12 L9 r11 : 516 (probable)
+- R8072 P12 L10 r1 : 34 (probable)
+- R8072 P12 L11 r1 : 38 (probable)
+- R8072 P12 L11 r2 : 483 (probable)
+- R8072 P13 L1 r1 : 27 (probable)
+- R8072 P13 L5 r1 : 695 (probable)
+- R8072 P15 L9 r4 : 134 (probable)
+- R8072 P16 L12 r9 : 232 (probable)
+- R8072 P16 L12 r10 : 588 (probable)
+- R8072 P17 L5 r7 : 1 (probable)
+
+## 2. To be settled: 116 positions (disagreement, read by one reader only, illegible, or line with a different count)
+Columns: position | A | B (confidence) | alternatives given by B | verdict
+
+
+- R8071 P1 L3 r4 | A 74? | B 34 (probable) | 74 | disagreement
+- R8071 P1 L3 r6 | A 605? | B 685 (probable) | 605/683 | disagreement
+- R8071 P1 L9 r4 | A 26? | B 16 (probable) | 26/46 | disagreement
+- R8071 P2 L8 r3 | A 479? | B 439 (probable) | 429/459 | disagreement
+- R8071 P3 L10 r10 | A ?? | B 46 (probable) | 40/16 | B only
+- R8071 P4 L13 r6 | A 789? | B 389 (probable) | 359/369/789 | disagreement
+- R8071 P5 L1 r1 | A 425? | B 825 (probable) | 425 (8/4) | disagreement
+- R8071 P5 L1 r9 | A 216? | B 226 (probable) | 216 / 246 | disagreement
+- R8071 P5 L3 r10 | A 147? | B 127 (probable) | 137 / 121 | disagreement
+- R8071 P5 L4 r9 | A 27? | B 22 (probable) | 27 | disagreement
+- R8071 P5 L6 r6 | A 607? | B 602 (probable) | 607 / 802 | disagreement
+- R8071 P5 L9 r4 | A 198? | B 498 (probable) | 493 / 408 | disagreement
+- R8071 P5 L13 r10 | A 50? | B 10 (probable) | 50 / 16 | disagreement
+- R8071 P6 L1 r7 | A 74? | B 34 (probable) | 31 / 54 | disagreement
+- R8071 P6 L1 r10 | A 200? | B 260 (probable) | 220 / 250 / 230 | disagreement
+- R8071 P6 L6 r3 | A 58? | B 56 (probable) | 58 | disagreement
+- R8071 P6 L7 r2 | A 287? | B 247 (probable) | 242 / 287 | disagreement
+- R8071 P7 L1 r9 | A 216? | B 226 (probable) | 216 / 246 | disagreement
+- R8071 P7 L5 r1 | A 355? | B 555 (probable) | 355 | disagreement
+- R8071 P7 L7 r5 | A 74? | B 24 (probable) | 74 | disagreement
+- R8071 P8 L11 r4 | A 200? | B 200 (probable) | 260 / 280 / 206 | accord ⚠ line count differs
+- R8071 P8 L11 r5 | A 69? | B 698 (probable) | 699 / 628 | disagreement ⚠ line count differs
+- R8071 P8 L11 r6 | A 8? | B 638 (probable) | 658 / 630 | disagreement ⚠ line count differs
+- R8071 P8 L12 r2 | A 792? | B 797 (probable) | 792 / 197 | disagreement
+- R8071 P9 L1 r3 | A 166? | B 266 (probable) | 166 / 286 | disagreement
+- R8071 P9 L4 r1 | A 11? | B 21 (probable) | 11 / 41 / 31 | disagreement
+- R8071 P9 L9 r5 | A 375? | B 315 (probable) | 305 / 375 | disagreement
+- R8071 P9 L13 r7 | A 405? | B 105 (probable) | 106 / 195 | disagreement
+- R8071 P10 L1 r1 | A ?? | B 5?? (illegible) | — | illegible for both
+- R8071 P10 L1 r3 | A ?? | B 790 (probable) | 700/190 | B only
+- R8071 P10 L1 r5 | A 18? | B 58 (probable) | 38/53 | disagreement
+- R8071 P10 L1 r7 | A 49?? | B 494 (probable) | 404/491 | B only
+- R8071 P10 L2 r1 | A 18? | B 73 (probable) | 13/75 | disagreement
+- R8071 P10 L2 r2 | A ?? | B 301 (probable) | 381/391 | B only
+- R8071 P10 L2 r4 | A ?? | B ?? (illegible) | 124/175 | illegible for both
+- R8071 P10 L2 r5 | A 133? | B 155 (probable) | 135/188 | disagreement
+- R8071 P10 L2 r6 | A ?? | B 4 (probable) | 7/9 | B only
+- R8071 P10 L2 r7 | A ?? | B 681 (probable) | 081/087 | B only
+- R8071 P10 L3 r1 | A 388? | B 385 (probable) | 365/335 | disagreement
+- R8071 P10 L3 r3 | A 452? | B ??1 (illegible) | 951/351 | A only
+- R8071 P10 L3 r5 | A 18? | B 15 (probable) | 18/13 | disagreement
+- R8071 P10 L3 r9 | A 108? | B 168 (probable) | 188/160 | disagreement
+- R8071 P10 L4 r1 | A 380? | B 480 (probable) | 380/980/430 | disagreement
+- R8071 P10 L4 r2 | A ?? | B 17 (probable) | 11/12 | B only
+- R8071 P10 L4 r3 | A ?? | B 170 (probable) | 570/179 | B only
+- R8071 P10 L5 r1 | A 717? | B 712 (probable) | 717/742 | disagreement
+- R8071 P10 L5 r5 | A 56? | B 16 (probable) | 18/10 | disagreement
+- R8071 P10 L5 r7 | A 555? | B 155 (probable) | 135/185 | disagreement
+- R8071 P10 L6 r1 | A 824? | B 524 (probable) | 504/521 | disagreement
+- R8071 P10 L6 r2 | A 42? | B 197 (probable) | 137/191 | disagreement
+- R8071 P10 L6 r3 | A ??! | B ?? (illegible) | zone barree surchargee ; nb de nombres inconnu (~4-6) | illegible for both
+- R8071 P10 L7 r11 | A 132? | B 137 (probable) | 131/187 | disagreement
+- R8071 P10 L8 r1 | A 448? | B 483 (probable) | 488/183 | disagreement
+- R8071 P10 L8 r3 | A 119? | B 159 (probable) | 139/157 | disagreement
+- R8071 P10 L8 r5 | A 640? | B 620 (probable) | 628/526 | disagreement
+- R8071 P10 L8 r6 | A 166? | B 168 (probable) | 166/160 | disagreement
+- R8071 P10 L8 r8 | A 204? | B 704 (probable) | 701/764 | disagreement
+- R8071 P10 L9 r3 | A 765? | B 265 (probable) | 205/285 | disagreement
+- R8071 P10 L9 r4 | A 186? | B 106 (probable) | 186/166 | disagreement
+- R8071 P10 L9 r6 | A 607? | B 627 (probable) | 607/697 | disagreement
+- R8071 P10 L10 r3 | A 163? | B 153 (probable) | 133/158 | disagreement
+- R8071 P10 L10 r5 | A 28? | B 20 (probable) | 28/26 | disagreement
+- R8071 P10 L10 r8 | A 125? | B 135 (probable) | 133/185 | disagreement
+- R8071 P10 L11 r1 | A 652? | B 657 (probable) | 637/687 | disagreement
+- R8071 P10 L11 r2 | A 49? | B 119 (probable) | 113/169 | disagreement
+- R8071 P10 L11 r8 | A 767? | B 761 (probable) | 701/767 | disagreement
+- R8071 P10 L11 r10 | A 426? | B 476 (probable) | 426/478 | disagreement
+- R8071 P10 L12 r1 | A 458? | B 658 (probable) | 638/688 | disagreement
+- R8071 P10 L12 r3 | A 311? | B 381 (probable) | 301/387 | disagreement
+- R8071 P10 L12 r5 | A 734? | B 224 (probable) | 774/221 | disagreement
+- R8071 P10 L13 r2 | A 6? | B ?? (illegible) | 11?/16? | A only
+- R8071 P10 L13 r3 | A 108? | B 168 (probable) | 158/188 | disagreement
+- R8071 P10 L14 r2 | A ?? | B ?? (illegible) | 44?/48? ; surcharge probable | illegible for both
+- R8071 P10 L14 r5 | A 30 | B 10 (probable) | 18 | disagreement
+- R8071 P10 L14 r8 | A 765? | B 265 (probable) | 205/285 | disagreement
+- R8071 P13 L1 r9 | A 243?! | B 43 (probable) | 23/13/83 | disagreement
+- R8071 P13 L3 r10 | A [1700] | B 1700 (sure) | — | disagreement
+- R8071 P13 L6 r4 | A 220? | B 720 (probable) | 220/120 | disagreement
+- R8071 P13 L8 r1 | A 226? | B 216 (probable) | 46/26/246 | disagreement
+- R8071 P14 L1 r1 | A 220? | B 720 (probable) | 20/120/220 | disagreement
+- R8071 P14 L1 r3 | A 186? | B 106 (probable) | 186/196 | disagreement
+- R8071 P14 L5 r2 | A 60? | B 62 (probable) | 67/61 | disagreement
+- R8071 P14 L6 r3 | A 280! | B ?? (illegible) | 240/250/260 | A only
+- R8071 P16 L1 r7 | A 271? | B 971 (probable) | 771/271/917 | disagreement
+- R8071 P16 L1 r10 | A 78? | B 28 (probable) | 26/78/48 | disagreement
+- R8071 P16 L2 r4 | A 555? | B 551 (probable) | 531/557 | disagreement
+- R8071 P16 L2 r7 | A 166? | B 168 (probable) | 166/186 | disagreement
+- R8071 P16 L3 r4 | A 778? | B 728 (probable) | 729/778/228 | disagreement
+- R8071 P16 L4 r3 | A ??! | B ?? (illegible) | — | illegible for both
+- R8071 P16 L4 r4 | A ??! | B ?? (illegible) | — | illegible for both
+- R8071 P16 L4 r5 | A ??! | B ?? (illegible) | — | illegible for both
+- R8071 P19 L14 r4 | A 132? | B 137 (probable) | 132 | disagreement
+- R8071 P20 L1 r7 | A 426? | B ?? (illegible) | 426/420 | A only
+- R8071 P20 L4 r6 | A 263? | B 763 (probable) | 263/163 | disagreement
+- R8071 P20 L5 r8 | A 10? | B 60 (probable) | 10 | disagreement
+- R8071 P20 L10 r10 | A 20? | B ?? (illegible) | 202/204/708 | A only
+- R8072 P1 L12 r3 | A 367? | B 364 (probable) | 367 (4 ouvert en forme de 7) | disagreement
+- R8072 P1 L12 r10 | A 38!6 | B 386 (probable) | 366/388 | disagreement
+- R8072 P2 L4 r2 | A 153? | B 158 (probable) | 153/159 | disagreement
+- R8072 P3 L9 r6 | A 2!2 | B 696 (probable) | — | disagreement ⚠ line count differs
+- R8072 P4 L7 r8 | A ?? | B ?? (illegible) | — | illegible for both
+- R8072 P4 L7 r11 | A 743? | B 745 (probable) | 743 | disagreement
+- R8072 P4 L12 r1 | A 6!9 | B 258 (probable) | 238/253 | disagreement ⚠ line count differs
+- R8072 P5 L1 r10 | A 534? | B 634 (probable) | 534/631 | disagreement
+- R8072 P5 L3 r4 | A 874? | B 374 (probable) | 574 (974 exclu, hors nomenclateur) | disagreement
+- R8072 P7 L5 r1 | A 392? | B 892 (probable) | 592/392 | disagreement
+- R8072 P9 L2 r1 | A 678! | B 674 (probable) | 678 | disagreement
+- R8072 P10 L7 r9 | A 722?? | B 722 (probable) | 7/1 ; 2/7 (dernier chiffre) | B only ⚠ line count differs
+- R8072 P11 L9 r1 | A 824! | B 524 (probable) | 824/624 | disagreement
+- R8072 P11 L9 r11 | A 15! | B 153 (probable) | 133/163 | disagreement
+- R8072 P11 L14 r7 | A 624? | B 524 (probable) | 624/824/574 | disagreement ⚠ line count differs
+- R8072 P16 L1 r4 | A [nombre(s) | B ?? (illegible) | — | illegible for both ⚠ line count differs
+- R8072 P16 L1 r5 | A struck out | B 38 (sure) | — | B only ⚠ line count differs
+- R8072 P16 L1 r6 | A ??!] | B 195 (sure) | — | B only ⚠ line count differs
+- R8072 P17 L8 r2 | A 80! | B 800 (probable) | 806/808 | disagreement
+- R8072 P17 L13 r1 | A 6?5! | B 695 (probable) | 675/685 | disagreement

@@ -1,16 +1,57 @@
 # Bonnac to Saint-Contest, 1753: numerical code (Nationaal Archief, Fagel inv. 5177 and 5178)
 
 Status: in progress. Key partial (about half of a repertoire of about 1 200 numbers); five dispatches (N° 59 to 63) carry a period
-decipherment and are aligned with it; five ciphered passages for which no period clear was found in the views
-examined are **decoded in part**, none of them read by the rule fixed in advance (95 %). The v1 table passed a
+decipherment and are aligned with it; five more ciphered passages are **decoded in part**, none of them read by the
+rule fixed in advance (95 %). **Three of these five, N° 43, 45 and 65, are already known in clear**: their period clear
+letters were found on 23 December 2026 in the same register (next section). For N° 42 and 1 December none was found. The v1 table passed a
 pre-registered test on two dispatches held out from its construction. Next step: a person checking the transcriptions
-against the images, and a search for the period decipherments of the five passages in the other Fagel registers and
+against the images, and a search for the period decipherments of N° 42 and 1 December in the other Fagel registers and
 in the French foreign-affairs archives.
 
 **No claim of priority is made.** The code was read at the time by the Dutch black chamber: the clear texts of
 N° 59 to 63 used here are its product. What this folder adds is a partial table rebuilt by alignment, its test on
 held-out dispatches, and the partial decoding of five passages. Everything here was made by AI agents on 8 December
 2026 and **nothing was checked by a person**.
+
+## Added 23 December 2026: three of the five passages are known in clear
+
+This folder said that no period clear had been found for the five passages. That was true only of the views opened then. The register « Lettres de Mons. B. » runs from view 3 to about view 29 of inv. 5178, and we had opened only views 16-21 of it. The rest holds the clear letters of three passages:
+
+| passage | clear letter, inv. 5178 | register's number | file |
+|---|---|---|---|
+| N° 43, 28 August | view 15, left to right | 12 | `cleartext_n43.txt` |
+| N° 45, 4 September | view 15 right, 16 left | 13 | `cleartext_n45.txt` |
+| N° 65, 25 December | view 23, left to right | 65 | `cleartext_n65.txt` |
+
+**First test of table v2 on text it was not built on.** `key.tsv` and the cipher transcriptions are unchanged. N° 65 was named as the held-out piece on its number alone, before any neighbouring view was opened; rule and script were hashed before the letters were copied (local hashes, no third-party timestamp). Same measure and bars as test 1 (coverage 0.60, score 0.88, gap 0.08).
+
+| passage | coverage | score | 99th percentile of 1 000 permuted tables | same decode against the other two letters | by the bars |
+|---|---|---|---|---|---|
+| N° 65 (main) | 0.860 | **0.942** | 0.562 | 0.623, 0.554 | passed |
+| N° 45 | 0.892 | **0.939** | 0.459 | 0.547, 0.464 | passed |
+| N° 43 | 0.833 | 0.952 | 0.846 | 0.904, 0.899 | passed, but proves little |
+
+- N° 43 has only 66 groups, and the wrong letters score almost as high. Its pairing rests on reading the two side by side: the passage follows the letter word for word, from « l'avant dernier Article » to « substitués ».
+- The score counts letters found in order. It is not a share of words read, and no passage reaches the 95 % rule by the table alone.
+- Seen before the rule was written: the margins of views 9-15 and 22-29 (numbers, dates, cut line beginnings) and small sheets of views 1-15 and 22-47, too small to read. The published decodes existed; the operating agent had not opened the reading or translation files.
+- The second copies of the clear letters give the same scores (0.944 for N° 65).
+
+**New values.** The letters of N° 43 and 45 give a clear word for 21 codes that had no sure value: `key_additions_2026-12-23.tsv`. They are proposed, not tested: none of them stands in the passage of N° 65. They are not in `key.tsv`. No value was drawn from N° 65. The readings and translations of December were not changed.
+
+**The readings against the letters, word for word (24 December 2026).** Rule hashed before the clear texts were opened. Of 416 words given without a mark, 20 are wrong (4.8 %, 95 % interval 3.1-7.3); of 39 marked `[?]`, 6 (15.4 %, 7.2-29.7). By letter, unmarked: N° 43 1 of 36, N° 45 7 of 221, N° 65 12 of 159. Main causes: values of the key (12 of the 20), then places where the cipher itself departs from the clear (6); for the marked words, words forced by the context (4 of 6). Three letters of one folder, clear and comparison by AI agents, nobody repeated it: not a general error rate. Table, list and limits: `comparison_2026-12-24/`.
+
+Two groups were miscopied, as the images show: N° 45, view 122 left, end of line 2, 837 and not 83 (« zèle »); N° 65, view 332 right, line 2, 591 and not 691 (« vend »). Both were looked at again on 24 December 2026 and corrected in `transcription_n45.txt` and `transcription_n65.txt`; the two decryption files were made again with `decode_key.py`:
+
+| piece | place | before | now | value | on the image |
+|---|---|---|---|---|---|
+| N° 45 | view 122 left, line 2, last group | 83 (*avoit*) | 837 | *ze* | 83 is plain; of the third figure only the long tail shows, at the fold: a 7, by its shape and by the clear « zèle » |
+| N° 65 | view 332 right, line 2, 7th group | 691 (no value) | 591 | *vent* | plain, same shape as the 591 of the next line |
+
+Count: N° 45 still 338 of 370 groups with a sure value (0.9135); N° 65 235 of 265 (0.8868), before 234 (0.8830). The tests, readings, translations and word counts above and below were made on the old copies and are unchanged; so are the frozen files in `validation/src/`. The clear letters were known when the two groups were corrected, so this is no new test. With the corrected files the script of 23 December gives 0.942 for N° 65 (coverage 0.864) and 0.944 for N° 45 (0.892). The look at the images was by an AI agent, not a person.
+
+The 21 new values stay untested: we have no other ciphered dispatch of Bonnac with a clear text, apart from those the table was built on. Codes 374, 375 and 564 also stand in N° 42 or 1 December, where the words fit the sense.
+
+**N° 42 and 1 December.** Neighbouring views opened: 88, 89, 91, 92, 120, 125, 126, 290, 291, 294, 295, 330, 331, 334, 335 of inv. 5178; blank or letters of other writers. In the register itself the margins go from 14 August (n° 11) to 28 August (n° 12) and from 29 November (N° 63) to 14 December (N° 64): no letter of 24 August or 1 December. Not opened for this purpose: views 48-87, 93-119, 127-289, 296-329, 336-338, and inv. 5177 outside views 52-65.
 
 ## Documents
 
@@ -34,7 +75,7 @@ Inv. 5178, register of period clear texts (« Lettres de Mons. B. »):
   includes an enclosure, « Memoire pour Monsieur le Controlleur General »; the annex sheet of inv. 5177 is the cipher
   of that enclosure (`cleartext_n61_annex.txt` is the same text set apart). The cipher of N° 63 covers only the
   second half of its clear text (from « La nouvelle de l'accommodement »).
-- letters copied in clear with a passage left in cipher, for which no clear was found in the views examined:
+- letters copied in clear with a passage left in cipher (for the clear letters of N° 43, 45 and 65, see the section above):
 
 | passage | heading as read | views | groups | file |
 |---|---|---|---|---|
@@ -48,7 +89,7 @@ Inv. 5178, register of period clear texts (« Lettres de Mons. B. »):
 The two copies of the passage of N° 43 were transcribed separately and agree group for group. The list of pieces
 drawn up before the transcription gave 22 August for N° 42; the transcriber reads 24.
 
-Only these views were opened. The rest of inv. 5177 and 5178, and the other Fagel registers, were not examined.
+Only these views were opened on 8 December 2026 (more on 23 December, see above). The other Fagel registers were not examined.
 
 The images are those of the Nationaal Archief, used for private study. No image and no crop is in this folder.
 
@@ -159,7 +200,7 @@ What the test shows: the v1 values, built on three dispatches, decode two other 
 their period clear texts far better than permuted tables do. It tests the table as a whole on the groups it covers;
 it does not check any single value, and about one group in five of N° 63 had no sure value.
 
-### Test 2: passages without a period clear (`validation/src/validation/PREREG-BONNAC-2.md`)
+### Test 2: passages without a known period clear at the time (`validation/src/validation/PREREG-BONNAC-2.md`)
 
 | step | time |
 |---|---|
@@ -236,10 +277,10 @@ possible, 931 lo.
 
 - No priority. The code was read in 1753; the five dispatches N° 59 to 63 are not readings made here: their clear
   texts are period decipherments, transcribed here.
-- The table is not complete (about half of the repertoire) and v2 is not tested: only v1 went through the held-out
-  test, and the dispatches that could have tested v2 were used to build it.
-- No passage is read. The five passages are decoded in part; their period decipherments may exist elsewhere (other
-  Fagel registers, Archives des Affaires étrangères) and were not looked for beyond the views listed.
+- The table is not complete (about half of the repertoire). v2 was tested only on 23 December 2026, on N° 65, 45 and 43
+  (above); the test does not check any single value.
+- No passage is read by the table alone. N° 43, 45 and 65 are known from their period clear letters; those of N° 42 and
+  1 December may exist elsewhere (other Fagel registers, Archives des Affaires étrangères).
 - No identification of persons or affairs is made beyond what the texts themselves say.
 - Nothing was checked by a person: transcriptions of cipher and clear, alignment, table, decodings, readings and
   translations are AI work (Claude Fable 5.2 and its agents; independent readers Claude Opus 5.5).
@@ -304,15 +345,17 @@ means the AI transcribers' look at the scans (two passes, magnification as state
 
 - About half of the repertoire (codes never met in these pieces) - blocker: no-key-material; more ciphered letters of Bonnac with a period clear are needed.
 - 56 probable codes and 4 without a value in `key.tsv` (597, 701, 862, 1065) - blocker: open-codes; one occurrence each or a blank in the period clear.
-- The five passages of inv. 5178 (N° 42, 43, 45, 1 December, N° 65) - blocker: open-codes; 9 to 17 % of their groups have no sure value.
+- N° 42 and 1 December - blocker: open-codes; 12 and 14 % of their groups have no sure value and no clear letter was found. N° 43, 45 and 65 are known in clear since 23 December 2026.
+- The 21 values of `key_additions_2026-12-23.tsv`, and the codes of N° 65 that its clear letter would give - blocker: workable; to be tested on another dispatch, then entered.
+- The other clear letters of the register (views 3-14, 22-29) whose cipher copies, if any, may be in inv. 5177 - blocker: not-attempted.
 - N° 45 and N° 42, the 0 / 8 groups of hand B and the groups in the gutter - blocker: illegible; a check of every 0 and 8 at high magnification, by a person, has not been made.
 - The other views of inv. 5177 and 5178 and the other Fagel registers - blocker: not-attempted.
 - De Leeuw, the Correspondance politique Hollande (Archives des Affaires étrangères) and editions of Bonnac's correspondence - blocker: not-attempted; the Paris originals may need physical access, the literature does not.
-- Validation of the v2 additions - blocker: not-attempted; a dispatch with a period clear that was not used for v2 is needed.
+- Validation of the v2 additions one by one - blocker: not-attempted; the test of 23 December 2026 passed for v2 as a whole.
 
 ## Escalation
 
-- [ ] siblings: only the views listed were opened; the rest of inv. 5177 and 5178 and the other Fagel registers (where the period clears of N° 42, 43, 45, 1 December and N° 65 may be) are not.
+- [ ] siblings: the views listed and, on 23 December 2026, the neighbours and the rest of the register « Lettres de Mons. B. » (clear letters of N° 43, 45, 65 found); the rest of inv. 5177 and 5178 and the other Fagel registers (where those of N° 42 and 1 December may be) are not.
 - [x] clear-pages: the register « Lettres de Mons. B. » (inv. 5178 views 16-21) is the period decipherment of N° 59-63 and was used to build the table.
 - [x] known-keys: the key of `targets/affry1757` compared (351 common codes, 0 equal values): another table.
 - [ ] print: De Leeuw (2000) and his articles, editions of Bonnac's correspondence, the Correspondance politique Hollande (AAE) not consulted.
@@ -343,7 +386,8 @@ means the AI transcribers' look at the scans (two passes, magnification as state
 ## Possible next steps
 
 - Check the transcriptions against the images (a person), beginning with hand B.
-- Look for the period decipherments of N° 42, 43, 45, 1 December and N° 65.
+- Look for the period decipherments of N° 42 and 1 December.
+- Have a second person repeat the comparison of N° 43, 45 and 65 and check the two miscopied groups.
 - Enter the readers' proposals as "probable" only after they are met a second time.
 - Review the 15 codes of the table above against all their occurrences.
 
@@ -352,9 +396,10 @@ means the AI transcribers' look at the scans (two passes, magnification as state
 - `key.tsv`: table v2 (code, value, status, occurrences, evidence, origin, note). `decode_key.py key.tsv
   transcription_X.txt` gives `decryption_X.txt` without its header line.
 - `transcription_<piece>.txt`, `decryption_<piece>.txt` for n59, n60, n61, n61_annex, n62, n63, n43, n43_copy2, n45,
-  n42, dec01, n65. The remarks of the transcribers are translated; the groups are those of the frozen files.
-- `cleartext_<piece>.txt` for n59, n60, n61, n61_annex, n62, n63: the period clear texts as transcribed (spelling of
+  n42, dec01, n65. The remarks of the transcribers are translated; the groups are those of the frozen files, but for the two corrected on 24 December 2026 (837 in n45, 591 in n65).
+- `cleartext_<piece>.txt` for n43, n45, n59, n60, n61, n61_annex, n62, n63, n65: the period clear texts as transcribed (spelling of
   the copy, line for line).
+- `comparison_2026-12-24/`: the readings of N° 43, 45 and 65 against the clear letters, word for word.
 - `reading_<piece>.md`, `translation_<piece>.md` for n43, n45, n42, dec01, n65.
 - `validation/src/`: the working files, **in French, unchanged byte for byte**, laid out as they were so that the
   paths written in the `.sha256` manifests resolve (run `shasum -a 256 -c` from `validation/src/` for the manifests

@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "target": "corona1871",
+  "title": "General Ramón Corona to Minister of War, Guadalajara, Dec 1871 – Jan 1872 (catalogue 11475)",
+  "documents": [
+    {
+      "id": "T1",
+      "read": "read in part",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/10846, ff. 21-22 (PDF pp. 31-32)",
+      "date": "Dec 1871",
+      "year": 1871,
+      "country": "Mexico",
+      "route": "General Ramón Corona (Guadalajara) to Minister of War (Mexico City)",
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 89,
+        "distinct": 30,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/T1_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=31",
+        "notes": "Transcribed from 180 DPI renders and zoom crop of exp. 10846 pp. 31-32 (AI vision only)."
+      },
+      "places": {
+        "from": "Guadalajara",
+        "to": "Mexico City"
+      }
+    },
+    {
+      "id": "T2",
+      "read": "read in part",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/10846, f. 26 (PDF p. 36)",
+      "date": "28 Dec 1871",
+      "year": 1871,
+      "country": "Mexico",
+      "route": "General Ramón Corona (Guadalajara) to Minister of War (Mexico City)",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 51,
+        "distinct": 23,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/T2_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=36",
+        "notes": "Transcribed from 180 DPI render and high-resolution zoom crop of exp. 10846 p. 36 (AI vision only). Sheet writes '28 - y - 10 - 7 - 41 - 2 - 36' (restored in T2_transcription.txt); overwritten sign after 'S.' in 'S. - 8 - 36' may be clear 'E' ('se')."
+      },
+      "places": {
+        "from": "Guadalajara",
+        "to": "Mexico City"
+      }
+    },
+    {
+      "id": "T3",
+      "read": "read in part",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/9288, f. 18 (PDF p. 22)",
+      "date": "31 Jan 1872",
+      "year": 1872,
+      "country": "Mexico",
+      "route": "General Ramón Corona (Guadalajara) to Minister of War (Mexico City)",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 76,
+        "distinct": 34,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/T3_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9288.pdf#page=22",
+        "notes": "Blind AI vision pass frozen in verification/holdout_v1.txt prior to decoding; adjudicated against 200 DPI zoom crop after measurement (1 fix: L6 39 -> 35)."
+      },
+      "places": {
+        "from": "Guadalajara",
+        "to": "Mexico City"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Structured Spanish numeric homophonic substitution (mod-5 vowel bands 1..15, alphabetical consonants 16..41 including 18=ch) combined with higher-numbered nomenclator codewords (62..193).",
+    "symbol_kind": "digits",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "distinct_symbols": 41
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "No decipherment found in AHSEDENA exp. 10846 or exp. 9288 (catalogue 11475)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "crib",
+    "human_role": "Viktor Kvant (kvant) directed the AHSEDENA target selection, blind holdout protocol, verification, and packaging.",
+    "tools": [
+      "Python (lexical constraint solver, decode.py, tools/holdout/measure.py)"
+    ],
+    "models": [
+      "Google Gemini (blind visual transcription, lexical crib matching, key reconstruction)"
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed T1 (exp. 10846 pp. 31-32) and T2 (exp. 10846 p. 36) for key recovery, while an independent blind AI vision pass transcribed T3 (exp. 9288 p. 22, 76 tokens) prior to decoding.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis",
+        "manual reconstruction"
+      ],
+      "what": "Matched Spanish lexical constraints across T1 and T2 ('rifles', 'adarmes', 'templar', 'muelles', 'soldar', 'disparar', 'mil', 'seiscientos', 'personalmente marcho', 'fortificar', 'cuerpos tres'), recovering the mod-5 vowel bands (1..15) and alphabetical consonants (16..41) without viewing T3.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Pre-registered strictly blind holdout test (verification/RESULT_v1.json, kept untouched) of the 31-code training key on unseen T3 (76 groups): lex = 0.5972 vs 200 shuffled controls (best = 0.3380, mean = 0.1155, z = 6.8, 0/200, p = 0.005, bar = 0.588) -> VALIDATED (passes by 0.009; with 30 other random seeds the test passes in 17). Unblinding T3 confirmed 21=g, 22=h, 33=q, 5=u in their predicted alphabetical slots.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "what": "Restored written 'y' in T2 R04 (28 - y - 10 - 7 - 41 - 2 - 36), noted overwritten 'S. - E/8 - 36', set T2 to read in part, recounted strictly in cipher words (28/48 = 58.3% exact unbracketed: T1 12/22 [13/22 incl. ausiliar], T2 5/8, T3 11/18), bracketed corrected letters in all three readings, and tested Corona's key on D. Corella (exp. 10846 pp. 25-26, 5 Jan 1872), confirming Corella uses a different key (1..29).",
+      "result": "worked"
+    },
+    {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 204 tokens, 34 types, es-modern order 4: reading -2.189 per letter; random keys -5.82 (z 7.0); key annealed onto shuffled ciphertext best -2.88 (mean -3.058, z 6.3); annealer on the real text -2.97. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-23", "model": "es-modern", "file": "validation.tsv", "tokens": 204, "types": 34, "tokens_per_type": 6.0, "score": -2.189, "nulls": {"random keys": {"n": 200, "mean": -5.82, "sd": 0.517, "max": -4.638, "z": 7.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.058, "sd": 0.138, "max": -2.88, "z": 6.3, "p": 0.1429}}, "power": -2.97, "verdict": "pass", "notes": "claimed per-occurrence score -2.189; polyphony 0.0; 12 unread tokens left out; annealer on the real text from random keys reached -2.97"}, 
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Complete alphabetical letter key (34 attested codes in 1..41: mod-5 vowels + alphabetical consonants) recovered from T1+T2 via Spanish lexical constraints and strictly blind VALIDATED on T3 (76 groups, passes by 0.009, 17/30 other random seeds pass); 7 nomenclator codewords (62..193, 12 tokens) remain open.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": ["matched control", "historical consistency", "statistical test"],
+    "provenance": "contributed",
+    "first_break": true,
+    "fraction_read": 0.583,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Strictly exact unbracketed cipher words across T1+T2+T3: 28/48 (58.3%; 29/48 = 60.4% counting 19th-century 'ausiliar' on T1 p. 32 as exact; 35/48 = 72.9% understood with bracketed single-letter slips): T1 12/22 (13/22 incl. ausiliar; 8 open nomenclator words), T2 5/8 (3 bracketed slips), T3 11/18 (4 open nomenclator words, 1 unread [eo], 2 bracketed slips).",
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "T1",
+        "summary": "Corona can help [80] at once with six hundred [143], but their officer could not make good use of the resources of [184] and [193]. If he marches himself he can, and he would then have to fortify [173]. He asks for corps three and eleven of [142]. 12 of 22 cipher words.",
+        "state": "read in part",
+        "transcription": "texts/T1_transcription.txt",
+        "decryption": "texts/T1_decryption.txt",
+        "reading": "texts/T1_reading.md",
+        "translation": "texts/T1_translation.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3116 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "The message reads as connected Spanish, but eight code words for places, units and people are open; two letters are corrected in brackets."
+        },
+        "note": "12/22 strictly exact unbracketed cipher words (54.5%; 13/22 = 59.1% counting 19th-century 'ausiliar' on p. 32), 2 bracketed ('a[ux]iliar', 'au[x]iliar'), and 8 open nomenclator codewords (80x2, 142, 143x2, 173, 184, 193)."
+      },
+      {
+        "doc": "T2",
+        "summary": "To make the fifteen-adarme rifles serviceable, the springs must be tempered and the muzzle ferrule soldered with copper, because it comes off when they are fired. 5 of 8 cipher words; the other three have a slip.",
+        "state": "read in part",
+        "transcription": "texts/T2_transcription.txt",
+        "decryption": "texts/T2_decryption.txt",
+        "reading": "texts/T2_reading.md",
+        "translation": "texts/T2_translation.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3116 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Complete sense about repairing rifles; three of the eight cipher words carry a slip of the time, corrected in brackets."
+        },
+        "note": "5/8 strictly exact cipher words (62.5%) and 3 with slips ('m[ue][ll]es' from 28-y-10-7-41-2-36, 'c[o]bre', 'sa[l]ta'; overwritten sign after 'S.' likely clear 'E' for 'se')."
+      },
+      {
+        "doc": "T3",
+        "summary": "From [184] Corona hears that scattered men are coming in, that Ochoa is marching back to [184], and that Guerra's force has been badly dispersed. 11 of 18 cipher words.",
+        "state": "read in part",
+        "transcription": "texts/T3_transcription.txt",
+        "decryption": "texts/T3_decryption.txt",
+        "reading": "texts/T3_reading.md",
+        "translation": "texts/T3_translation.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3116 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "The two sentences can be followed; four code words and the opening two letters are open, and two letters are corrected in brackets."
+        },
+        "note": "Strictly blind VALIDATED holdout (76 groups, passes by 0.009, 17/30 other random seeds pass); 11/18 strictly exact cipher words (61.1%), 2 bracketed slips ('contrama[r]cha', 'dispersi[ó]n'), 4 open nomenclator codewords (62, 80, 184x2), and 1 unread opening fragment [eo]."
+      }
+    ],
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Viktor Kvant (kvant) with AI assistance: transcription, alphabetical mod-5 homophonic key recovery, strictly blind holdout validation (VALIDATED on T3), and readings of T1-T3."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 11475 from AHSEDENA exp. 10846 and exp. 9288."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Seven nomenclator codewords (62, 80, 142, 143, 173, 184, 193; 12 tokens across T1 and T3)",
+        "blocker": "no-key-material",
+        "detail": "No codebook or translated dispatch in this key was found in exp. 10846 or exp. 9288."
+      },
+      {
+        "item": "Opening 2-token fragment 12 9 ('eo') after 'en' in T3 (9288/p-22, line 2)",
+        "blocker": "no-key-material",
+        "detail": "Crisp ink digits decode 'eo' before 'entran aqui dispersos', indicating a transmission slip or truncation."
+      }
+    ]
+  }
+}

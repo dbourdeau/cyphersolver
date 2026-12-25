@@ -1,0 +1,83 @@
+{
+ "note": "Messages behind the records in ready.json, lane nara_rolls, 23 Dec 2026. Frames are the file names of the catalog.archives.gov images (e.g. M336-044-0029.jpg). Groups for HAVANA_1917 are transcribed from the image; opening and closing groups of TURKISH_AZIZ_1922 were checked on the image, the counts are from the page OCR (the typist's I read as 1).",
+ "groups": {
+  "HAVANA_1917": "German diplomatic code 55515 of the Havana legation, March 1917 (ready.json record 0). Grouping evidence in the record.",
+  "TURKISH_AZIZ_1922": "Five-figure cipher of the Turkish representation in Moscow to Angora, Nov-Dec 1922, signed Aziz (ready.json record 1)."
+ },
+ "messages": [
+  {
+   "group": "HAVANA_1917",
+   "frame": "M336-044-0029",
+   "date": "29 or 31 March 1917 (the sheet gives both days for the three)",
+   "route": "German Legation Havana to German Legation Mexico City",
+   "groups": 25,
+   "opens": "32811 43122 61857 49918 21216",
+   "closes": "12403 63960 77154 34244",
+   "note": "One group struck through after 52720 and not counted."
+  },
+  {
+   "group": "HAVANA_1917",
+   "frame": "M336-044-0029",
+   "date": "29 or 31 March 1917",
+   "route": "German Legation Havana to German Legation Santiago de Chile",
+   "groups": 27,
+   "opens": "63326 35421 50342 60274 23185",
+   "closes": "18865 49227 77154 57901",
+   "note": "One group struck through after 21690 and not counted."
+  },
+  {
+   "group": "HAVANA_1917",
+   "frame": "M336-044-0029",
+   "date": "29 or 31 March 1917",
+   "route": "German Legation Havana to German Legation Lima",
+   "groups": 27,
+   "opens": "61853 66646 68038 18922 10623",
+   "closes": "20032 49086 56624 31838",
+   "note": "68035 occurs twice in the last line."
+  },
+  {
+   "group": "TURKISH_AZIZ_1922",
+   "route": "Moscow to Angora, Commissariat des Affaires Etrangeres (Turkish foreign ministry)",
+   "frame": "M316-171-0840",
+   "number": "929",
+   "date": "28 November 1922 (typed 28/III); intercepted 30 November",
+   "groups": 155,
+   "opens": "91919 86732 27712 29442 49612",
+   "closes": "28182 51492 64862 73642 22731",
+   "note": "Extremement urgent. Complete, a few groups garbled."
+  },
+  {
+   "group": "TURKISH_AZIZ_1922",
+   "route": "Moscow to Angora, Commissariat des Affaires Etrangeres (Turkish foreign ministry)",
+   "frame": "M316-171-0870 (second half), 0871, 0872 (last part)",
+   "number": "941",
+   "date": "2 December 1922; intercepted 7 and 8 December",
+   "groups": 320,
+   "opens": "91919 64732 18712 27712 25226",
+   "closes": "44142 29642 73226 86731",
+   "note": "About 320 groups in three parts. f.0871 is headed page 3 and 'to be continued', f.0872 'continuation of yesterday's message'; that these parts follow no. 941 is inferred from the page order. The text before no. 941 on f.0870 (Extremement urgent, Angora Polpred Aralovu, Tchicherin) is a clear heading of a Soviet message without its groups."
+  },
+  {
+   "group": "TURKISH_AZIZ_1922",
+   "route": "Moscow to Angora, Commissariat des Affaires Etrangeres (Turkish foreign ministry)",
+   "frame": "M316-171-0868 (complete), 0869 and 0870 (one reception in two parts), 0872 (repetition)",
+   "number": "942",
+   "date": "2 December 1922; intercepted 6, 7 and 8 December",
+   "groups": 156,
+   "opens": "91919 22642 12292 22441 18512",
+   "closes": "68612 14292 22640 86732",
+   "note": "Three receptions of one text, which allow the garbled groups to be corrected; counted once. The last group but one reads 22640, 22616 and 22636 in the three."
+  },
+  {
+   "group": "TURKISH_AZIZ_1922",
+   "route": "Moscow to Angora, Commissariat des Affaires Etrangeres (Turkish foreign ministry)",
+   "frame": "M316-171-0867 and 0869 (first part)",
+   "number": "945",
+   "date": "December 1922 (day not clear, 2 or 4); intercepted 6 and 7 December",
+   "groups": 140,
+   "opens": "91919 22642 68142 18326 15612",
+   "closes": "27642 73862 31532",
+   "note": "About 140 groups with gaps from static. f.0867 has no number and ends 'prodoljenie posleduet' (to be continued); that f.0869, 'continuation of yesterday's message', Nr 945, is its end is inferred."
+  }
+ ]
+}

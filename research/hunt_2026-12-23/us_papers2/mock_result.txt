@@ -1,0 +1,32 @@
+PASS status 403                         exit 9, second run exit 9, requests 2 then 0 | status 403
+PASS status 404                         exit 9, second run exit 9, requests 2 then 0 | status 404
+PASS status 429                         exit 9, second run exit 9, requests 2 then 0 | status 429
+PASS status 500                         exit 9, second run exit 9, requests 2 then 0 | status 500
+PASS status 503                         exit 9, second run exit 9, requests 2 then 0 | status 503
+PASS status 204                         exit 9, second run exit 9, requests 2 then 0 | timeout or connection error: short body 0 of 15
+PASS status 301                         exit 9, second run exit 9, requests 2 then 0 | status 301
+PASS 200 HTML page                      exit 9, second run exit 9, requests 2 then 0 | 200 but content type 'text/html'
+PASS 200 HTML sent as JSON              exit 9, second run exit 9, requests 2 then 0 | 200 but body is not JSON
+PASS 200 JSON list                      exit 9, second run exit 9, requests 2 then 0 | 200 but JSON is not an object
+PASS 200 issue JSON without keys        exit 9, second run exit 9, requests 2 then 0 | 200 but issue JSON without item, resource and page
+PASS 200 empty body                     exit 9, second run exit 9, requests 2 then 0 | 200 but body is not JSON
+PASS timeout                            exit 9, second run exit 9, requests 2 then 0 | timeout or connection error: TimeoutError('timed out')
+PASS body cut short                     exit 9, second run exit 9, requests 2 then 0 | timeout or connection error: IncompleteRead(8 bytes read, 492 more expected)
+PASS connection dropped                 exit 9, second run exit 9, requests 2 then 0 | timeout or connection error: RemoteDisconnected('Remote end closed connection without response'
+PASS connection refused                 exit 9, second run exit 9, requests 1 then 0 | timeout or connection error: URLError(TimeoutError('timed out'))
+PASS 503 on a page text                 exit 9, second run exit 9, requests 2 then 0 | status 503
+PASS 404 on a page text                 exit 9, second run exit 9, requests 2 then 0 | status 404
+PASS 200 text JSON without full_text    exit 9, second run exit 9, requests 2 then 0 | 200 but text JSON without full_text
+PASS 503 on a search                    exit 9, second run exit 9, requests 2 then 0 | status 503
+PASS 200 search without results         exit 9, second run exit 9, requests 2 then 0 | 200 but search JSON without results
+PASS 200 that is not an image           exit 9, second run exit 9, requests 2 then 0 | 200 but not a JPEG 2000 image
+PASS real host today refused by date      | not before 2026-12-24 05:00:00: nothing sent
+PASS STOP files now on disk block the real run | ent, nothing sent: C:\Users\dbour\cypher-hunt500b\research\hunt_2026-12-23\us_papers2/STOP
+PASS URL refused, nothing sent | https://www.loc.gov/search/?fo=json
+PASS URL refused, nothing sent | https://www.loc.gov/collections/chronicling-america/datasets/?fo=json
+PASS URL refused, nothing sent | https://www.loc.gov/resource/sn83030313/1874-01-01/ed-1/?sp=1
+PASS URL refused, nothing sent | https://example.org/x?fo=json
+PASS time cap (1.5 s, 0.4 s gap) ends quietly | 4 4 4
+PASS whole run on the mock: 630 requests, none twice, no search | plan finished 630 requests Counter({'C': 124, 'F': 80, 'D': 72, 'G': 44, 'A': 12}) 
+   sample: 08:55:17 A 1866-04-18 p.1 of 8 COLUMN [(93.6, 'C:atbash', 'Gsv nlmvb droo yv ovug drgs gsv xovip zhp uli gsv '), (79.2, 'C:atbash', 'Gsv nlmvb droo yv ovug drgs gsv xovip zhp uli gsv ')]
+result: pass 30/30

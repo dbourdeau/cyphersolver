@@ -1,8 +1,8 @@
-import sys,os; sys.path.append('/Users/bdudout/Library/Python/3.9/lib/python/site-packages')
+import sys,os; sys.path.append('$WORK/python/site-packages')
 from PIL import Image, ImageOps, ImageDraw
 import numpy as np
 # bandes319.py outdir SCAN:SIDE:y0:y1 ...  -> bandes de 3 lignes (HD inv. 319), lignes numérotées en rouge ; refuse 0557-0560
-HD='/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/na-20108-319-hd/NL-HaNA_2.01.08_319_%s.jpg'
+HD='$WORK/na-20108-319-hd/NL-HaNA_2.01.08_319_%s.jpg'
 out=sys.argv[1]; os.makedirs(out,exist_ok=True)
 for spec in sys.argv[2:]:
     n,side,y0,y1=spec.split(':'); y0=float(y0); y1=float(y1); assert int(n)<557,'RESERVE'

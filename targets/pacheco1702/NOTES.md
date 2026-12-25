@@ -4,7 +4,7 @@ Numbers, letters and letter pairs encode a homophonic alphabet with higher whole
 
 | Manuscript | Strict words | Portuguese | English |
 |---|---:|---|---|
-| [Azul 176, ff. 1r–4r](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0176_md.pdf#page=5), 21 April 1702 | 240 | [Reading](letters/17020421/reading.md) | [Translation](letters/17020421/translation.md) |
+| [Azul 176, ff. 1r–4r](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0176_md.pdf#page=5), 21 April 1702 | 250 | [Reading](letters/17020421/reading.md) | [Translation](letters/17020421/translation.md) |
 
 ## Tests and counts
 
@@ -20,11 +20,11 @@ Strict words exclude the original clear writing. They count accepted historical 
 
 ## Remaining gaps
 
-Whole letters: 240 of 309 word slots are strict words (0.777). The word table divides every cipher group of each letter into word slots, and `replay.py` measures the share. Per letter: 21 April 1702: 240 of 309. This is a lower bound: a word that reads only with a value settled after the test counts as a hole.
+Whole letters: 250 of 312 word slots are strict words (0.801). The word table divides every cipher group of each letter into word slots, and `replay.py` measures the share. Per letter: 21 April 1702: 250 of 312. This is a lower bound: a word that reads only with a value settled after the test counts as a hole.
 
 - Code groups without a value: 16 word slots (higher whole-word codes such as 120 and 126) - blocker: open-codes; no key or decipherment has been found. Pacheco’s other letters to Cunha, BNP COD. 8580 (1702, 103 signed originals) and COD. 6687//3 (1700–01), may use the same table; they are not digitised.
 - Doubtful signs: 11 word slots, including the two unresolved q/d readings - blocker: needs-physical-access; checked against the scan, the decode and the independent sample; the public PDF is the only image.
-- Spelling outside the accepted list under the frozen key: 42 word slots - blocker: no-key-material; the values were retried at every occurrence; a clear copy or a sibling letter in the same table (BNP COD. 8580, COD. 6687//3) would settle them, and neither is online.
+- Spelling outside the accepted list under the frozen key: 35 word slots - blocker: no-key-material; the values were retried at every occurrence; a clear copy or a sibling letter in the same table (BNP COD. 8580, COD. 6687//3) would settle them, and neither is online.
 
 ## Escalation
 
@@ -44,3 +44,10 @@ Academia das Ciências de Lisboa, Biblioteca, Manuscritos, Série Azul. The link
 Run `python3 targets/pacheco1702/replay.py` from the repository root to check every published line and strict word. Run `python3 docs/_replay.py pacheco1702 --check` to compare the earlier diplomatic word segmentation with its source signs and alignment key. This second command checks the transcribed words. It does not assess the English or supply a manuscript word division. `python3 docs/_validate.py pacheco1702` runs the repository’s separate Portuguese language-model test on the signs in validation.tsv.
 
 [Earlier readings and edition checks](PRIOR_ART.md).
+
+## Review updates (24 Dec 2026)
+
+- Promoted 6 scan-verified historical Portuguese spellings whose signs are all crisp under `PHASE1_FROZEN_KEY.json`: `desobrigace` (`g78`), `comdisois` (`g92`, `g1287`), `resois` (`g327`), `asigurou` (`g395`), `comceruar` (`g930`).
+- Applied 7 reviewed word-boundary revisions on pre-correction `audit-transcription.tsv`: `g210` `em tender -> emtender` (-1 slot), `g515` `asv[57?]sas -> as + v[57?]sas` (+1 strict, +1 slot), `g545` `desobrigariamos -> desobrigariam + os` (+1 strict, +1 slot), `g684` `asi ro -> asir + o` (0 net), `g1139` `se mos -> sem + os` (0 net), `g1172` `peraa -> pera + [a]` (+1 slot), and `g1358` `achaise -> achais + e` (+2 strict, +1 slot). Total pre-correction strict count: **250 of 312 (80.1%)**.
+- Recorded interlinear `10` at `7R16` position 9 (`1? -> 1 10`, *falado*, confirmed on the scan) in `corrections.tsv`, `transcription.tsv`, `decryption.tsv`, and `validation.tsv` (1,382 cipher tokens; `g1095` remains uncounted in pre-correction `words.tsv` per the `audit-transcription.tsv` convention).
+- `7R17` position 2 (*materia*, `g1105`) stays uncounted (`strict=0`) due to the heavy ink blot on the scan; `g831` `ueria` stays `strict=1` after scan confirmation of all five signs.

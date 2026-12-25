@@ -1,0 +1,44 @@
+[
+ {
+  "n": 0,
+  "title": "Pedro Ferriz, bishop of Tarazona, to Juan II of Aragon, Rome, 23 July 1475: letter wholly in cipher (its same-day sibling to Juan Coloma is decrypted on DECODE R9483)",
+  "verdict": "corrected",
+  "changes": "DECODE status corrected: R9483 is status 1 = Decrypted, not 'no decipherment noted'; it is the f. 173 letter to Coloma, which is removed from the record. The record now covers f. 172 only (to the king, wholly in cipher, not on DECODE by folio), with the decrypted sibling named as the likely key (assumed, not shown). Title, correspondents, shelfmark, folio note, status, why, solvability, verify, extent, cipher, prior_art.decode, key_check changed.",
+  "evidence": "Badator rows 2 and 3 (research/sweep_2026-11-15_chrome_wave10/badator_rows.json) re-read: both say cipher, decipherment_filed false. DECODE list entry 9483 (research/catalogue_harvest/decode/list.json): 9/7 f. 173-174, status '1'. Status map in decode_updates/queue.py line 16. Galende 1994 (targets/esp318/lit/galende1994.txt l. 127) cites the Coloma letter as 9/7 f. 173. One web search: biography only."
+ },
+ {
+  "n": 1,
+  "title": "Federico (Fadrique) of Naples to Ferdinand the Catholic, 27 December, dated 1483 in the index: letter mostly in cipher",
+  "verdict": "corrected",
+  "changes": "Index name 'Fadrique II' restored in the quoted wording and the correspondents; the other A-10 catalogue entries named as not the same letter. Date doubt kept.",
+  "evidence": "Badator row 10 re-read: cipher, decipherment_filed false. Catalogue searched for A-10: entries 1041, 1043, 1059, 1061, 1066 only. One web search: nothing. Bergenroth not checked."
+ },
+ {
+  "n": 2,
+  "title": "Juan de Castro y de Pinós, bishop, to his brother Francisco, lord of Évol, 6 July 1516: letter in cipher",
+  "verdict": "corrected",
+  "changes": "Folio note and date: 'Jorgeto' read as Girgenti; the bishop of Agrigento of this family died in 1506, so either the 1516 date or the identification is wrong (not settled).",
+  "evidence": "Badator row 57 re-read: 'Original, en cifra', decipherment_filed false. One web search: biography only, no edition."
+ },
+ {
+  "n": 3,
+  "title": "The marquis of La Padula to Charles V, Naples, 20 April (no year): letter in cipher",
+  "verdict": "ok",
+  "changes": "Two web searches and the N-23 catalogue neighbours added; no correction.",
+  "evidence": "Badator row 1859 re-read ('Napóles. Sin año.04.20', 'en cifra', decipherment_filed false). No edition or reading found."
+ },
+ {
+  "n": 4,
+  "title": "The Count of La Roca to Luis Méndez de Haro, Milan, 20 April 1644: letter partly in undeciphered cipher",
+  "verdict": "corrected",
+  "changes": "Status now states the decision: the record stands; the likely key is in the marginal decipherments of the siblings (rows 1724, 1727), and the shared key is assumed, not shown.",
+  "evidence": "Badator rows 1726, 1724 and 1727 re-read: 1726 'en parte en cifra, sin que se encuentre descifrada a continuación'; 1724 and 1727 deciphered in the margin in a hand of the time. One web search: nothing printed."
+ },
+ {
+  "n": 5,
+  "title": "List of the officers and soldiers of the Spanish army of Italy, 3 April 1650, largely in cipher",
+  "verdict": "ok",
+  "changes": "Web search added; no correction.",
+  "evidence": "Badator row 1755 re-read: 'Manuscrito, en letra de la época, en gran parte en cifra', decipherment_filed false. The A-97 catalogue entries (1090, 2875, 3775, 3776, 3780) are other folios."
+ }
+]

@@ -1,0 +1,8 @@
+# Regle T2 : mots de la lecture gelee contre les vues 0067-0068
+Ecrite le 23/12/2026 22:09:01 CET, apres le resultat de T1 (echec, 83,3 %), avant toute ouverture de 417_0067_4360.jpg et 417_0068_4400.jpg par l'agent qui ecrit. Il ne sait de ces vues que « clair possible » (coordinateur).
+1. Lecture testee : gel/decryption.tsv et gel/decryption.txt (commit f50cef78ba3). Elle n'est pas modifiee, quel que soit T1.
+2. Deux agents transcrivent chacun les deux vues en entier, sans cle, sans lecture, sans se voir. Ils ne rendent aucun mot dans leur rapport. Fichiers haches avant toute comparaison.
+3. Appariement (apparier-t2.py), sur les seuls mots EN CLAIR des lettres chiffrees, jamais sur les mots dechiffres : pour chaque piece, plus longues suites de mots identiques avec la transcription (minuscules, sans accents, i=j, u=v). Correspondance etablie si une suite d'au moins 6 mots, ou deux suites distinctes d'au moins 4 mots, dans les deux transcriptions. Sinon : aucune correspondance, et il n'y a pas de test. Une ressemblance de sujet ne suffit pas ; elle est signalee a part.
+4. Si correspondance : chaque mot chiffre est place entre les mots en clair qui l'encadrent. Confirme = meme mot, orthographe d'epoque admise (difference d'accent, de lettre double ou muette, u/v, i/j/y) ; contredit = autre mot a cette place ; non couvert = passage absent ou illisible. Code 200 et plus : a part.
+5. Comptes separes pour « sur » et « probable ». Tous les cas non identiques sont listes. Pas de seuil annonce de reussite globale, mais un seul mot « sur » contredit suffit a dire que la categorie « sur » n'est pas fiable a 100 %.
+6. Si une vue porte du chiffre au lieu d'un clair, le dire ; pas de lecture improvisee.

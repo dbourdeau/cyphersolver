@@ -232,6 +232,51 @@
    "kind": "reading",
    "what": "Recounted the unglossed extracts with 18 of 24 cipher words secure. Nach, Geist and wollte remain probable pending a second check of the Bild 157 group and confirmation of the sense of vf in this clause.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Integration pass by this project: reconciled the two strict figures. 14/24 = 58.3% (integration check of 14 Nov 2026) is the first reading of 28 Oct, before the glosses of Bue 700-701 (17 Nov) made sw x2, ka and ps sure; 18/24 = 75.0% is the current strict figure and fraction_read 0.75 stands.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Tried to fetch the Landesarchiv BW viewer and finding aids (www2.landesarchiv-bw.de, www.landesarchiv-bw.de) for Bue 701 Bild 1-34, the ut/hb search in Bue 696-702, Bue 706 and the key files A 11 Bue 66, L 6 Bue 1392, A 74 i Bue 24: both hosts refused by this cloud session's network allowlist (proxy connect_rejected, not a bot check). No image seen.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "what": "Web search for a digitised Wuerttemberg cipher key (A 11, Gesandtschaft Paris 1797) in DDB / Archivportal-D: nothing found; the A 11 hit returned is 'Kabinett: Landschaft', not a key file. Not conclusive without the Landesarchiv finding aids.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "hypothesis",
+   "what": "ut: the code list is roughly alphabetical (uh werden, ux Wuerttemberg, vf wollte), so ut sits in we-/wi-/wu-; no candidate both fits the place and the idiom 'von sicherer ... weiss' (the idiomatic 'Hand', 'Quelle', 'Seite' do not fit the place). Not decided; left unresolved, no guess entered in the count.",
+   "result": "failed",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "what": "Image steps rerun (Bü 701 Bild 1-34; ut and hb glosses; Bü 706): www2.landesarchiv-bw.de unreachable (connect timeout by curl and in Chrome, ECONNREFUSED from WebFetch; www.landesarchiv-bw.de up; no Wayback copy of the images). No image seen, nothing moved.",
+   "result": "failed",
+   "technique": [
+    "other"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "what": "Finding aids for the keys, searched in the Archivportal-D copy of the LABW finding aids (Chrome; Anubis proof-of-work page passed by waiting): A 74 i Bü 24 is cross-referenced from Bü 696, 702 and 703 but has no unit record there; A 17 Bü 77,4 'Auflösung von Chiffren' 1737-1806 (2 manuscripts and sheets) and E 70 a Bü 469 'Chiffre der Gesandtschaft' 1801-1811 found; A 11 Bü 66 not found; L 6 Bü 1392 is a salt and wine trade file, so the citation of it as a key is doubtful. New sibling: A 16 a Bü 703, Cabinet letters to Abel 1797-1799, 'Anweisung an Abel, geheime Meldungen zu chiffrieren'. None could be opened (LABW viewer down).",
+   "result": "partial",
+   "technique": [
+    "other"
+   ]
   }
  ],
  "outcome": {
@@ -275,19 +320,22 @@
   "gaps": [
    {
     "item": "code ut (Bue 699 Bild 75) not found glossed in Bue 699-702; hb ('hier') and the ending of oi ('sicher-') probable only",
-    "blocker": "not-attempted"
+    "blocker": "not-attempted",
+    "detail": "20 Dec 2026 (second pass): www2.landesarchiv-bw.de (viewer, image server, OLF) unreachable: TCP connect timed out from this machine by curl and in the user's Chrome, and was refused (ECONNREFUSED) from the WebFetch network; www.landesarchiv-bw.de answers, so the image host was down, not blocked. No archived copy of the images (Wayback CDX). Retry when www2 is back. New place to look: A 16 a Bü 703 (Cabinet letters to Abel 1797-1799, plink 1-515053), not yet opened."
    },
    {
-    "item": "Bue 701 Bild 1-34 only partly examined at reading size (C03); Bue 706 (Normann 1801, another table) and the 1798 second system not read",
-    "blocker": "not-attempted"
+    "item": "Bue 701 Bild 1-34 only partly examined at reading size (C03); the 1798 second system not read (Bue 706, Normann 1801, another table, is read in targets/normann1801, 24 Dec 2026)",
+    "blocker": "not-attempted",
+    "detail": "20 Dec 2026 (second pass): www2.landesarchiv-bw.de (viewer, image server, OLF) unreachable: TCP connect timed out from this machine by curl and in the user's Chrome, and was refused (ECONNREFUSED) from the WebFetch network; www.landesarchiv-bw.de answers, so the image host was down, not blocked. No archived copy of the images (Wayback CDX). Retry when www2 is back."
    },
    {
     "item": "no unglossed passage of 300 signs or more found in Bue 696-702: no second held-out test of K3 possible on unglossed text",
     "blocker": "no-key-material"
    },
    {
-    "item": "the chancery's original keys (A 11 Bü 66, L 6 Bü 1392, A 74 i Bü 24) not online",
-    "blocker": "no-key-material"
+    "item": "the chancery's keys not seen: A 74 i Bü 24 (cross-referenced in the finding aid of Bü 696, 702, 703), A 17 Bü 77,4 'Auflösung von Chiffren 1737-1806' (plink 1-2953910), E 70 a Bü 469 'Chiffre der Gesandtschaft' 1801-1811 (plink 1-705345, Normann's period); A 11 Bü 66 not found in Archivportal-D; L 6 Bü 1392 is 'Salz- und Weinhandel mit Bayern und der Kurpfalz', not a key file",
+    "blocker": "not-attempted",
+    "detail": "Found 20 Dec 2026 in the Archivportal-D copy of the LABW finding aids; whether they are imaged cannot be told there, and the LABW viewer (www2) was down."
    },
    {
     "item": "Bü 701 Bild 157, 01 or σ, and the sense of vf in the Bild 75 clause",
@@ -312,7 +360,9 @@
      "by": "Codex (independent text review)",
      "date": "2026-11-29",
      "note": "Compared the short German extracts and the filed translation. The German connects the author’s source of knowledge to a report about the spirit of the Revolution in Germany, although a missing noun and the position of wollte leave the clause tentative. The words Nach, Geist and wollte remain probable pending the stated image and context checks."
-    }
+    },
+    "cipher_words": 24,
+    "holes": 6
    },
    {
     "doc": "bu702",

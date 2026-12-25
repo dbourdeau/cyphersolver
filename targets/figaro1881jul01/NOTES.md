@@ -1,6 +1,6 @@
 # Notes on figaro1881jul01 (Le Figaro, 1881-07-01, Catalogue #5687)
 
-Status: read (fraction_read=1.0; verified against Didier Müller Gallica crop).
+Status: no write-up (read from existing decipherment; 13 of 13 words, all 62 letters; checked against Müller's crop).
 
 ## Summary
 

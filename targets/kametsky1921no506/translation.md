@@ -1,0 +1,3 @@
+# Translation: Kametsky (via Yuri Lutovinov) to Tsentroevak Moscow, Berlin to Moscow, 11 June 1921: SWET Radiogram Nr 506 on barring American and other emigrants and curbing abuses at the Altdamm POW transit camp (CAW-WBH I.301.8.660/2 pp. 84-85, catalogue 9150)
+
+For Tsentroevak [Central Evacuation Commission]. In reply to your telegram of 1 June, I report that all measures within our power have been taken to prevent the admission of American and other emigrants, and the possibility of abuses at the Altdamm assembly camp has been cut off. Head of the Bureau for Prisoners of War in Germany, Kametsky. 10 June, No. 3421.

@@ -1,0 +1,77 @@
+# diezgutierrez1878b: Carlos Díez Gutiérrez, San Luis Potosí, to the Secretary of War, 25 July 1878: telegram in a key the ministry had lost (catalogue 11480) [decoded, not read; held-out test met]
+
+**State: decoded, not read; held-out test met.** There is no reading_review. 29 of 36 cipher words come from the key without a slip (81%); 7 have one wrong number. Counting those as sure, as the table does, gives 36 of 37. The held-out test **met** its criterion (0.949; best of 200 shuffled keys 0.407). No person has checked the images or the reading.
+
+## The documents
+
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, on Memórica México.
+
+| id | PDF pages | date | route | numbers | sure | probable | open | words |
+|---|---|---|---|---|---|---|---|---|
+| 9920-66 | [exp. 9920, p. 66-67](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=66) | 25 Jul 1878 | Carlos Díez Gutiérrez (San Luis Potosí) -> Secretary of War (Mexico City) | 206 | 36 | 0 | 1 | 37 |
+
+PDF of exp. XI/481.4/9920: SHA-256 `51c94668f51116acd7c3755711539f36231de2c03974db8091e4fe6757ad6cfc`, downloaded 22 Dec 2026.
+Memórica serves the PDF without an account. We did not find the reuse licence of the item, so no image or crop is here, only links.
+
+## The system and the key
+
+ Two-digit numbers 10-99, one letter each, in a table of three rows by ten columns: the units digit gives the column (units 0-9 = columns 6 2 4 3 5 7 0 1 9 8), the tens digit one of three rows (tens 1-9 = rows 2 0 2 0 1 2 1 0 1), each row read in the alphabet a b c d e f g h i j / k l ll m n ñ o p q r / s t u v x y z. Three numbers for each letter.
+
+Values and their source are in `key.tsv`; `?` marks a number without a value.
+
+## How it was solved
+
+1. Before the protocol: free homophonic annealing on the whole text gave nothing, and four keys of the same archive (Mier y Terán
+   1879, Canales 1878, Ballesteros 1908, Treviño 1878) scored no better than shuffled keys. These failures are declared in the protocol.
+2. The table model: units digit to a column, tens digit to one of three alphabetical rows (`verification/scripts/tab.c`; the idea and
+   first program come from another Claude agent of the same project, working on other AHSEDENA telegrams). Trained on lines 1-10
+   only, it gave the same solution from three seeds.
+3. The key was frozen, then lines 11-14 were decoded and measured, once.
+
+## Held-out test (`verification/`)
+
+Trained on lines 1-10 (training score 0.858); held out: lines 11-14 of the telegram (58 numbers). Protocol `11480/PREREG.md` and transcriptions hashed in
+`GEL-1.sha256`; key hashed in `GEL-2.sha256` before the held-out part was decoded. The key list `GEL-2.sha256` has an RFC 3161 timestamp by DigiCert (17:23:54 GMT, 22 Dec 2026).
+
+Result, measured once: lexical coverage 0.949; 200 keys with shuffled values: best 0.407, mean 0.196, none at or above. Criterion (at least 0.80 and at least the best shuffled key + 0.30): MET.
+
+## Other keys of the same archive
+
+The ministry could not read this telegram: the file says the key used "se ha extraviado" and asks for it again in the President's key.
+Precatio's target `diezgutierrez1878` (PR #3105, catalogue 11479) has the same sender's telegrams of 12 and 13 July 1878. That is
+**another key**: 26 numbers occur in both, and none has the same value (one agreement expected by chance).
+`verification/key_comparison.txt` has the counts.
+
+## Prior art
+
+- Repository, 22 Dec 2026 (main c2583d09dda, open pull requests with their files, issues, contributor branches): nothing on this telegram.
+- Catalogue vetting of 21 Dec 2026 (entry 11480): no decipherment filed, no record in the DECODE dump, nothing in local copies of
+  Cryptiana's unsolved.htm and GL.htm; Narváez 2015 reads other telegrams.
+- **Not searched:** live DECODE, HCPortal, Cryptiana's thematic pages, the UNAM edition of the Archivo del General Porfirio Díaz.
+  We therefore make no claim of priority.
+
+## Deviations
+
+- The freeze was not posted on #1023 before the measurement; the order of the steps rests on the RFC 3161 token only.
+- The word list used by `measure.py` (29,691 Spanish words, SHA-256 a404de88...) is local and not committed; the freeze lists name it as `lex/`.
+- The second transcription and the second reading are by Claude agents, blind to the first ones but of the same model family.
+- The protocols are in French.
+
+## Transcription doubts
+
+- "comunica" is spelled *cgmunica*, "Matehuala" *matchuala*, "Pedro" *pevro*, "Martínez" *martineo* and later *martines*, "de" *dd*, "necesitarse" *necesitarce*, "en" *xn*: one wrong number each (z/s and s/c may be spelling)
+- line 9, second number (`43 50`, in *ignorándose*) - read: `50` (o); the blind second transcription gives 51 first and 50 as the alternative
+- `39` before *gnorándose* (line 8) - this cell of the table is empty (row 3 ends at z); 29 is i, so the tens digit is probably a slip
+
+## Remaining gaps
+
+- 39 (one number, before gnorándose) - blocker: too-short; An empty cell of the table; probably a slip for 29 = i.
+
+## Credit
+
+Catalogue entry by Daniel Bourdeau's vetting pass. dudout (Brice Dudout, with Claude agents): transcription, key, test and reading. The three-row table idea and the
+first `tab.c` come from another Claude agent working for dudout.
+
+Independent reading: Bernardo Montalvo (0xmontalvo, issue #3263, 22 Dec 2026) found the same table from the numbers alone and reads the same text. The two
+transcriptions agree on 204 of 206 groups. They differ in line 9 (51 for our 50) and line 13 (87 for our 89); the scan has 89, which gives the i of *caballería*.
+Montalvo gives the priority to pull request #3212.

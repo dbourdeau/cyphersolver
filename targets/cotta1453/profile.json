@@ -81,9 +81,9 @@
    "claude-opus-5.5",
    "two blind AI readers (claude-opus-5.5)"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-14",
-  "last_date": "2026-12-14"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -137,6 +137,48 @@
    "kind": "verification",
    "what": "His run.py, run in a scratch copy of his layout, decodes his sign lists with his key and reproduces his editions; the key changes and the sign lists were not compared with the DECODE images (login needed). Counts and read shares of this target left unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "access",
+   "what": "DECODE images of the slip (R5495) and of Albertoni 97 f. 48r (R2853, R9784) requested again through de-crypt.org to check the bar over the first sign of L2 'e uxe', the B03 header and the small marks. The record metadata is served to an anonymous session, but the image list redirects to the login page: the stored login cookie of this environment has expired.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "sibling key",
+   "what": "L2 'e uxe' (3^ Phi L@ 3^) compared with Cotta's four letters in cotta1453b, read with the same key: 'duxe' decodes six times, five of them as the d sign 9h then Phi L@ = ('lo duxe', 'esso duxe'; R5443, R5444) and once as 3 del L@ ii (R5444). The word is 'duxe', the Doge (of Genoa), with the bar over the first 3 that both blind readers saw taken as the encipherer's slip or a misreading; the first letter is marked as corrected ([d]uxe). Agrees with the outside reading of issue #2552, which sees a plain 3.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "sibling key",
+   "what": "L6 sign settled as 'como' (B04) re-examined: both blind readers had given it a new token (lead-in, ring, long bar with a wave beneath). Blind reader I (cotta1453b, R5437 L02, R5443 L04 and L17) saw the same sign (wave below the tail) and took it as 'quando', as did reader D in R5499 (the copy of R5443) at the same places, where the sense wants 'la Signoria Vostra' ('che al tuto ___ debha esse ... adiutata', feminine). Identified with word sign B11 (arc, v, joined minims; header 'la e vra'): L6 now reads 'de la Signoria Vostra. Gli sia avixo.' Settled after the frozen test, from context, not from a new look at the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "Replay after both settlements (python3 docs/_replay.py cotta1453): 63 words, 58 the key's output, 5 with a marked emendation (Sig[n]oria, [d]uxe, pr[o]beduto, intende[r], d[e]), none unread: 58/63 = 0.921 (was 57/62 = 0.919). Reproduces, every difference marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "literature search",
+   "what": "Print: archive.org full-text search for Cerioni's 'La diplomazia sforzesca' and for 'Pietro Cotta' with Genova: nothing. HathiTrust full-text search answered 403 to a script (no browser available to this session). Cerioni 1970 is in copyright and not online; the printed Sforza correspondence for Genoa in 1453 not found online.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Image check by Andrew Beling with AI readers (PR #2904, check_ajbeling_2026-12-20/): on R5495 the third sign of the L5 word read 'pr[o]beduto' is D2.14 oc ('proceduto', nothing supplied); the last 3 of L3 and the 3 before the last two signs of L5 have clear bars (e); only the upper dot of the reversed c is clear in 'Ser', 'opera' and 'intendere' (el); above the first 3 of 'duxe' only a broken pale trace, not settled; the wave of the L6 word sign supports la Signoria Vostra.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "The image check of PR #2904 taken into transcription, decryption, reading and translation: 'proceduto', 'ne', 'intend[er]e'; 'S[er]' and 'op[er]a' marked. Replay (python docs/_replay.py cotta1453): 62 words, 57 the key's output, 5 with a marked emendation, none unread: 57/62 = 0.919 (was 58/63 = 0.921).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -179,31 +221,35 @@
   "class": "read in part",
   "fraction_read": 0.919,
   "fraction_read_method": "measured",
-  "fraction_read_source": "docs/_replay.py: 62 words of the reading; 57 the key's output, 4 with a marked emendation and 1 unread (5 holes). Strictly, without the nine words that rest on values settled after the test (Ser, che x4, bon, opera, ha, vostra), 48/62 = 0.774.",
+  "fraction_read_source": "docs/_replay.py (23 Dec 2026): 62 words of the reading; 57 the key's output, 5 with a marked emendation (S[er], [d]uxe, Sig[n]oria, op[er]a, intend[er]e), none unread. Eleven of the 57 rest on values chosen from context after the frozen test (che x4, bon, farne, ha, Vostra, la Signoria Vostra); without them 46/62 = 0.742. Other differences between the two blind readers settled on the images after the test are not counted here.",
   "key": "partial",
   "verification": [
    "historical consistency"
   ],
-  "notes": "Frozen test passed in both blind arms. Read in part: two words of L2 not understood, several values settled after the test, and the key's word-sign header B03 not read (its value 'che' comes from four contexts).",
+  "notes": "Frozen test passed in both blind arms. Read in part, open avenues: five words carry a marked emendation (S[er], op[er]a and intend[er]e, where only one of the two dots of er is clear; Sig[n]oria, a missing sign; [d]uxe, a sign the blind readers saw with a bar); several values and two word signs settled after the test; the key's word-sign header B03 not read at DECODE resolution. The second settlement of 19 Dec 2026 (L2 'duxe', L6 la Signoria Vostra), the key replay and the write-up are the project's own work (the maintainers' AI agent).",
   "gaps": [
    {
-    "item": "L2 'e uxe' (3^ Phi L@ 3^) not understood",
+    "item": "L2 [d]uxe: first sign seen with a bar (e) by both blind readers, plain 3 (d) by the outside reader; the image check of 20 Dec 2026 saw only a broken pale trace; needs a sharper image",
     "blocker": "workable"
    },
    {
-    "item": "key header of word sign B03 not legible at DECODE resolution; value 'che' taken from four contexts",
+    "item": "S[er], op[er]a, intend[er]e: only the upper dot of the reversed c is clear (el), the sense wants er; Sig[n]oria: no n on the slip. Needs a sharper image; may be the writer's own",
     "blocker": "workable"
    },
    {
-    "item": "values settled after the test on small marks (er/el dots, b in 'bon', f in 'farne'); a better image of Albertoni 97 f. 48r would confirm them",
+    "item": "key header of word sign B03 not legible at DECODE resolution; value 'che' from four contexts here and its use in cotta1453b (the outside reader reads the header 'che')",
     "blocker": "workable"
    },
    {
-    "item": "date, recipient, Ser Leonardo and the Illustrious Lord not identified; the covering dispatch ('data ut in litteris') not found",
+    "item": "values settled after the test on small marks (b in 'bon', f in 'farne', oc in 'proceduto') and the word signs B03 and B11 (L6): not covered by the frozen test; a better image of Albertoni 97 f. 48r or a new held-out test would confirm them",
     "blocker": "workable"
    },
    {
-    "item": "printed literature not checked: Cerioni 1970 (keys) and printed Sforza correspondence",
+    "item": "date, recipient and Ser Leonardo not identified; the Illustrious Lord is the Doge of Genoa (inferred from 'duxe' and Cotta's Genoa letters); the covering dispatch ('data ut in litteris') not found",
+    "blocker": "workable"
+   },
+   {
+    "item": "printed literature not checked: Cerioni 1970 (keys) and printed Sforza correspondence; not online",
     "blocker": "needs-physical-access"
    }
   ],
@@ -224,10 +270,26 @@
     "note": "pairing, blind transcriptions, frozen test and reading with AI agents (Claude Opus 5.5), 12-14 Dec 2026"
    },
    {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-20",
+    "note": "PR #2904: image check with AI readers of the slip and the key sheet; 'proceduto' (L5), the barred 3s of L3 and L5, the single clear dot in 'Ser', 'opera' and 'intendere'; taken into the reading on 23 Dec 2026",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2904",
+    "published": true
+   },
+   {
     "who": "kubafracek",
     "role": "verification",
     "date": "2026-12-16",
-    "note": "Issue #2552: outside readings of the five further slips of family D (R5496-R5499, R5507), and a proposed revision of the key (dotted lambda g, plain lambda a, la Signoria Vostra, che, ef) and of R5495 (duxe); one AI-assisted reader, DECODE images not checked here. Recorded in NOTES as a proposal: frozen files, counts and read shares unchanged",
+    "note": "Issue #2552: outside readings of the five further slips of family D (R5496-R5499, R5507), and a proposed revision of the key (dotted lambda g, plain lambda a, la Signoria Vostra, che, ef) and of R5495 (duxe); one AI-assisted reader, DECODE images not checked here. Recorded in NOTES as a proposal; the frozen files are unchanged. His 'duxe' (L2) and 'la Signoria Vostra' (L6) were adopted on 19 Dec 2026 after a check against Cotta's sibling letters; the other key changes are not adopted",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2552",
+    "published": true
+   },
+   {
+    "who": "kubafracek",
+    "role": "pointer",
+    "date": "2026-12-16",
+    "note": "Proposed 'duxe' for L2 and la Signoria Vostra (word sign B11) for the sign of L6 (issue #2552); both adopted on 19 Dec 2026 after the same words were found in Cotta's letters with this key (cotta1453b, R5499)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2552",
     "published": true
    }
@@ -240,15 +302,31 @@
     "decryption": [
      "decryption_r5495.txt"
     ],
-    "summary": "Pietro (Cotta) reports that Ser Leonardo asked him to obtain from 'the Illustrious Lord' that Leonardo be sent to 'Your Lordship'; he did not think it right to act on it; Leonardo now says he will come in the morning; the writer warns that nothing has been arranged from his side and believes Leonardo was sent to learn the recipient's intention. Persons other than Pietro are not identified.",
+    "summary": "Pietro (Cotta) reports that Ser Leonardo asked him to obtain from 'the Illustrious Lord Doge' (of Genoa, inferred) that Leonardo be sent to 'Your Lordship'; he did not think it right to act on it; Leonardo now says he will come in the morning; the writer gives notice that it has not proceeded from him and believes Leonardo was sent to learn the recipient's intention. Ser Leonardo and the recipient are not identified.",
     "language": "it",
     "state": "read in part",
     "cipher_words": 62,
     "holes": 5,
     "reading": "reading_r5495.md",
     "translation": "translation_en.md",
-    "reading_review": {"grade": "B", "by": "PR review of #2285 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-14", "note": "replay reproduces 57/62 words (91.9%), frozen test reproduced (z 2.8 / 3.1, DigiCert 06:24:37 GMT), decrypt reads as coherent Italian with one unread word; scan signs not compared; nine words rest on post-test settlement."}
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2285 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-14",
+     "note": "replay reproduces 57/62 words (91.9%), frozen test reproduced (z 2.8 / 3.1, DigiCert 06:24:37 GMT), decrypt reads as coherent Italian with one unread word; scan signs not compared; nine words rest on post-test settlement. (This review is of the reading of 14 Dec 2026; the settlements of L2 'duxe' and L6 'la Signoria Vostra' on 19 Dec 2026 and the image check of 23 Dec 2026 came after it.)"
+    },
+    "read_share": 0.919
    }
-  ]
+  ],
+  "key_evidence": "The key is the chancery's own key with Pietro Cotta (Cremona, ms. Albertoni 97, f. 48r, 8 March 1453), matched to the slip by its heading 'per zifra petri cotte'; a frozen blind test (DigiCert time-stamp, 14 Dec 2026) passed in both arms, and the same key gives Cotta's letters of cart. 1597 (cotta1453b) and the copy pair R5443/R5499.",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "fraction_read_unit": "words",
+  "provenance": "mixed"
  }
 }

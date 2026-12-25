@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "marburg22",
+ "title": "A coded note on cloth sold by a sister, Whitsun [15]35, in Marburg, Universitätsbibliothek, Ms. 22, f. 106v (contributed)",
+ "documents": [
+  {
+   "id": "marburg22",
+   "read": "read",
+   "shelfmark": "Marburg, Universitätsbibliothek, Ms. 22, f. 106v",
+   "year": 1535,
+   "date": "Whitsun \"anno xxxv\", probably 1535",
+   "country": "Germany",
+   "route": "unknown",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 194,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Library scan, https://doi.org/10.17192/eb2022.0007, image 216.",
+    "image_quality": "good",
+    "notes": "Two struck words (gpfllkn, gpfglkn) and one more deletion are left out; \"xnsfr..\" is written above the second."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each vowel is replaced by the next letter: a > b, e > f, i > k, o > p, u > x. The other letters stand for themselves, and b, f, k, p and x can also be themselves; some vowels stay plain.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading found by the contributor in web searches and in this repository, nor in the AI Decipherment Register (HCPortal, our copy). The catalogue (Heyne 2002) calls it \"2 Rezepte in Geheimschrift\" without a reading; it was seen only as the entry in the Handschriftenportal, not in print.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Luca Di Santo directed the work and sent it. No person is recorded as having compared the text with the image.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude (Claude Code), version not stated, for Luca Di Santo",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Text typed from the page image by the contributor's AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "what": "All ways of letting five letters stand for the five vowels were scored against early German text; this key came first (contributor's test, not repeated).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers: key applied again by script (decode.py --check). The slip on image 216 was read next to the transcription: the coded words agree. The deleted words are left out of the text.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All ways of letting five letters stand for the five vowels were scored against early German text; this key came first (contributor's test, not repeated).",
+  "key_evidence": "The rule is a well-known medieval one, and it gives connected German in every line.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.963,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 52 of 54 words; a word that needs a mended letter, or is doubtful or open, is a hole",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "Five vowels replaced by a fixed rule; the statistical test needs a free key."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "disanto",
+    "role": "new cipher with solution",
+    "date": "2026-12-23",
+    "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3457)"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "marburg22",
+    "label": "Marburg, Universitätsbibliothek, Ms. 22, f. 106v",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.963,
+    "cipher_words": 54,
+    "holes": 2,
+    "floor_used": false,
+    "summary": "Not two recipes, as the catalogue says: the writer notes what a sister took for cloth she sold with two other women, and doubts the sums.",
+    "note": "Words are counted as the text divides them; clear words in the coded text are counted with it.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3457 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "The slip on image 216 was read next to the transcription: the coded words agree. The deleted words are left out of the text."
+    }
+   }
+  ]
+ }
+}

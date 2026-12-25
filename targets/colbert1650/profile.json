@@ -118,7 +118,8 @@
   "models": [
    "Anthropic Claude",
    "Google Gemini",
-   "OpenAI Codex"
+   "OpenAI Codex",
+   "Gemini Helium High"
   ],
   "sessions": 2,
   "first_date": "2026-12-09",
@@ -195,6 +196,15 @@
    ],
    "what": "key-rebuild by language-model context (targets/colbert1650/escalation_rebuild.py, fr-1600-letters and fr-1650-rome): every candidate value of 96, 53, vl and the unhooked 11 put in its word with two words either side. 96 = re ranks first over the four words together (-160.8 against ra -178.4); 53 = fi first; vl: u and o level; the unhooked 11 spelled ti gives larttillerie and i gives lartillerie (i first), and key_review.csv rejects the November attestation of an unhooked 11. No value is applied: a language model ranks spellings and is not outside evidence. retry: no hole regraded, counts unchanged (181 of 204).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Independent blind verification of clair460-0809sept1650 (BnF Clairambault 460 pp. 95-100, OpenAPI IIIF v3 views f53-f56) by Jakub Frąckiewicz (kubafracek), AI-assisted with Gemini Helium High (orchestrated by Gemini Neon; no human palaeographer check). Frozen blind transcription LF SHA-256 ed63a67f8f895e517ae277afe02162dd51bc4b79f3ea9a0cfe84ff17a40ebff4 (digest first published with the PR). Context-free alignment (verification_kubafracek/compare_blind_kubafracek.py): 318/366 (86.89%) on 31 attempted runs (excl. s096_l31, missed in Phase 1) and 318/370 (85.95%) across all 32 runs of cvg/0809sept/cipher_v1.tsv. All 36 diff hunks adjudicated on raw 4x-6x crops: zero genuine errors found in cipher_v1.tsv; all existing doubts (incl. plain 96 at s097_l20/s097_l21 and clear 9 ?g in hui[c]t) corroborated. No existing readings or counts changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -207,11 +217,12 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "cvg/0809sept/words.tsv and cvg/12sept/words.tsv, strict column (strict_no53), reproduced here: 181 of 204 cipher words (99/113 and 82/91); the six September-only values counted as key under the two-word rule (NOTES); without them 86/113 and 60/91",
+  "fraction_read_source": "cvg/0809sept/words.tsv and cvg/12sept/words.tsv, strict column (strict_no53), reproduced here: 184 of 204 cipher words (102/113 and 82/91; updated after blind single-sign check resolving 97.06 entreprand, 97.18 l'advis and 100.07 banque); the six September-only values counted as key under the two-word rule (NOTES); without them 88/113 and 60/91",
   "fraction_read_unit": "words",
-  "fraction_read": 0.887,
+  "fraction_read": 0.902,
   "verification": [
-   "key confirms"
+   "key confirms",
+   "independent verification"
   ],
   "provenance": "contributed",
   "credits": [
@@ -227,6 +238,13 @@
     "role": "key or decipherment used",
     "note": "Le Tellier-Colbert Cipher 1, reconstructed on cryptiana from Colbert to Le Tellier, Amboise, 2 November 1650.",
     "source": "https://cryptiana.web.fc2.com/code/louisxiv_LeTellier1.png"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-22",
+    "covers": "clair460-0809sept1650 (pp. 95-100, views f53-f56)",
+    "note": "Independent blind verification (AI-assisted, Gemini Helium High; no human palaeographer check): 318/370 (85.95%) across all 32 runs (318/366, 86.89% on 31 attempted runs), zero genuine errors in cvg/0809sept/cipher_v1.tsv; see verification_kubafracek/report.md."
    }
   ],
   "gaps": [
@@ -241,7 +259,7 @@
     "detail": "The November glosses give 96 = ra, so re would be a correction; no September key material online."
    },
    {
-    "item": "53 = fi in deffioit, vl = u in l'advis, unhooked 11 in l'artillerie",
+    "item": "53 = fi in deffioit, unhooked 11 in l'artillerie",
     "blocker": "too-short",
     "detail": "Each value rests on one word; the unhooked 11 spells larttillerie with ti and lartillerie with i, and its November attestation is rejected in key_review.csv (language-model ranking, 11 Dec 2026, is not evidence)."
    },
@@ -251,7 +269,7 @@
     "detail": "The signs run into the gutter of the bound volume and are not on the scan."
    },
    {
-    "item": "tanque for [?banque], ce for se, hui[c]t (a clear 9), coup (a dotless c with no value)",
+    "item": "ce for se, hui[c]t (a clear 9), coup (a dotless c with no value)",
     "blocker": "no-key-material",
     "detail": "The signs are clear and spell another word or have no value on the table: the writer's slips, kept as holes; hui[c]t and coup checked on the Gallica images 10 Dec 2026."
    },
@@ -277,9 +295,9 @@
     "translation": "cvg/0809sept/translation_en.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.876,
+    "read_share": 0.9027,
     "cipher_words": 113,
-    "holes": 14,
+    "holes": 11,
     "summary": "A relation from the camp in the faubourg Saint-Seurin during the royal siege of Bordeaux in the Fronde: Mazarin has driven Marshal de La Meilleraye, Grand Master of the Artillery, into a horrible chagrin by encroaching on his office, ordering powder and cannon in his presence and, the marshal is told, sending Palluau and du Plessis-[?Bellière] to watch him; Mazarin haggles over the army's money and pays his gratifications in coin at a profit. Words in brackets are holes of the reading.",
     "reading_review": {
      "grade": "A",

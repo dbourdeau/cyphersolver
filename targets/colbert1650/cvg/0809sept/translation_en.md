@@ -12,14 +12,14 @@ and of His Eminence himself. Know then that the marshal de La Meilleraye has bee
 **by His Eminence**, in that from Compiègne until here he has always offered him that he should have all the
 troops, munitions of war and generally everything else he would need for this siege. These general terms,
 particularly as regards the munitions of war, which depend on his office of Grand Master of the Artillery, have
-confirmed him in the thought he has always had that **His Eminence [?encroaches] altogether on his office**,
+confirmed him in the thought he has always had that **His Eminence encroaches altogether on his office**,
 of which he has had full certainty on a hundred occasions, **His Eminence having given orders in his
 presence** even for the purchase of powder, the carriage of cannon and all other munitions; **and
 yesterday**, again in his very presence, he sent **the sieur [?] [?Tallon]** with money to bring **from
 Cadillac** six pieces of cannon sent by the town of Toulouse, **which put him in a vexation** that will be seen
 below. Moreover, neither before **the King was in** the country nor since has **His Eminence consulted him**
 on all that was needed for this siege; he only assured him that he would have 12,000 effective men and all the
-rest of what he would need. Add to this **the [?warning]** that many people have **given him, that His Eminence [?distrusted] him [reflexive pronoun also uncertain]** and had sent Messieurs **de Palluau and du Plessis-[?Bellière]** to **watch him
+rest of what he would need. Add to this **the warning** that many people have **given him, that His Eminence [?distrusted] him [reflexive pronoun also uncertain]** and had sent Messieurs **de Palluau and du Plessis-[?Bellière]** to **watch him
 and** even to **[?arrest] him**, and his naturally distrustful temper: it will be easy to judge what effects all
 these things have produced on his mind.
 
@@ -43,7 +43,7 @@ there had been only two sieges comparable to this one, Metz and Marseille, both 
 **p. 100.** He promised nevertheless, before they parted, to work at putting his mind back in good order, and
 went to see him for that purpose. His Eminence followed him straight afterwards to complete the work. But as
 they do not have it out on the root of their vexation, which is still the office of the artillery, and as both
-are distrustful in the last degree, and as **His Eminence cannot stop his [?banking business]**, their reconciliation
+are distrustful in the last degree, and as **His Eminence cannot stop his banking business**, their reconciliation
 will not last long. [...]
 
 At present **His Eminence no longer speaks in pistoles** when gratifications are called for, but only **in

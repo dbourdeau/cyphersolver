@@ -1,0 +1,132 @@
+# German General Staff → Military Attaché at Athens, November 1915 – January 1916 (catalogue 12028, NARA RG 242 T1022 Roll 854)
+
+Status: read in part. Eighteen telegrams, 836 of 917 groups (91.2%). Part 1 (five telegrams, this file): 367 of 411 (89.3%); 29 December 1915 is read, the other four in part. Part 2 (seven telegrams, `NOTES_part2.md`): 257 of 287 (89.5%); 16 December 1915 is read, five in part, 14 January 1916 is decoded, not read. Part 3 (six telegrams, `NOTES_part3.md`): 212 of 219 (96.8%); five are read, 2 January 1916 in part. Catalogue: 12028.
+
+Five German General Staff (Abteilung III b / Nachrichtenoffizier Berlin) code telegrams forwarded through Admiralstab der Marine, Dezernat B 3, to the German military attaché at Athens, read in the **Athens variant (`Punkt = 25742`)** of the **Yellow "Mackensen" Satzbuch** (reconstructed and published by George Lasry on The WWI Cipher Repository, https://ww1ciphers.com/chapter/satzbuch-mackensen) together with its embedded **12-pair self-reciprocal letter involution** (https://ww1ciphers.com/chapter/satzbuch-mackensen-letter-groups).
+
+Across the five telegrams (`367` five-digit codegroups, `2` four-digit supplement signs, and `42` embedded letter-cipher tokens), **`323/367` (`88.0%`)** five-digit codegroups match published `ww1ciphers.com` Mackensen Satzbuch values directly (`319` via the published Athens page table and `4` via two newly established Athens page mappings below), **`2/2`** four-digit supplement signs match (`081-51`, `081-52`), **`2/367`** are documented raw-ink adjacent-digit clerk transposition slips (`88513 -> 88531 = ist`; `21438 -> 21348 = sofort`), and **`42/367`** (`38` unique codegroups) fall on valid Mackensen pages whose specific line numbers are not yet listed in the partial published reconstruction (all given exact Bukarest `page-line` coordinates and tight alphabetical brackets; one geographical name `56284 + 15308` remains open). All **`42/42` (`100%`)** embedded letter tokens decode deterministically, attesting two letter-involution pairs (**`b <-> z`** bidirectionally and **`j -> v`**) missing from `ww1ciphers.com`'s published 10-pair Athens/Galatz table.
+
+## Prior Work & Scope
+
+- **Existing repository research:** `research/hunt_2026-12-22/nara_242/` transcribed a subset of Roll 694/695/759/854 attaché telegrams and established that Athens, Constantinople, Bucharest (Roll 672), and Sofia share one codebook (`p = 0.0002`), with Athens placing the line number in digits `2` and `3`.
+- **Published Athens telegrams on `ww1ciphers.com`:** The five Athens Mackensen telegrams listed at https://ww1ciphers.com/messages/sb-mackensen/x-sb-punkt-25742-athen are all drawn from Rolls 694 and 695 (`r.694 f.1025`, `f.1054`, `f.1059`, `ff.1075–1076`; `r.695 f.0076`). None of the five Roll 854 telegrams in this folder (`ff.310–312`, `438–439`, `447–448`, `475`, `488`) is published there.
+- **What this contribution adds (ciphertext-only with respect to key material prior to codebook lookup):**
+  1. Ink-level transcriptions of all five Roll 854 Athens telegrams across **9 full-resolution NARA TIFF scans**, including the previously untracked continuation and collation-repeat frames (`f.311`, `f.312`, `f.439`, `f.448`).
+  2. Complete 12-pair self-reciprocal letter involution key (`a<->u, b<->z, c<->g, d<->m, e<->o, f<->l, h<->k, i<->y, j<->v, n<->t, p<->w, r<->s`), adding **`b <-> z`** (`2x b->z`, `5x z->b` ink) and **`j -> v`** (`4x` ink) beyond the 10 pairs published on `ww1ciphers.com`, and identifying `tez` / `qetez` (`nob`) as **N.O.B.** (*Nachrichtenoffizier Berlin*).
+  3. Two newly confirmed Athens -> Bukarest word-page mappings missing from `ww1ciphers.com` Table 3 (**`Athens 416 = Bukarest 414`**, `68841 -> 414-88 = Pass-`, `3x`; **`Athens 533 = Bukarest 538`**, `38453 -> 538-84 = übrig`, exact published hit, plus `36553 -> 538-65` and `30753 -> 538-07` *(corrected from an initial faint-stroke `3`/`8` misread `88453/86553/80753` after bold `37153` on Part 2 `f.477` and native-resolution re-check of `f.438/439`)*), plus the two opening geographical-name A-pages (**`Athens 685 = Bukarest 682`** and **`Athens 688 = Bukarest 683`**).
+  4. Reproducible stdlib-only decoder (`replay_athen1915.py`), standalone verifier (`verify_athen1915.py`), attested-only key table (`athen1915_key_attested.tsv`, strictly limited to the `201` codegroups occurring `>= 1x` in these five telegrams), raw decodes, cleaned German readings, and English translations (`reading.md`).
+
+## The Documents (NARA RG 242, T1022, Roll 854, NAID 336609854)
+
+| File | Frame | Date | Bytes | SHA-256 | Role |
+| --- | ---: | --- | ---: | --- | --- |
+| `T1022-0854-00310.tif` | 310 | 1915-11-11 | `35910478` | `2e996816688189affdbb6ef208c0dbbb382e47c2b9b23a5d8013448b62d986b1` | `athen1915-01` top half (covered below by clear slip; full sheet 1 on f.311) |
+| `T1022-0854-00311.tif` | 311 | 1915-11-11 | `35910478` | `d227edf1f5769224ac726a4556ff40a130e462dc50b6edcbc8ae0a7d6e425e3f` | `athen1915-01` complete sheet 1 (file B 21444) |
+| `T1022-0854-00312.tif` | 312 | 1915-11-11 | `35910478` | `d03838141f8153761c04ed4331210a4d22319be74d19782f9ead1452bcd4f9fe` | `athen1915-01` sheet 2 continuation + complete `vergl.` collation repeat |
+| `T1022-0854-00438.tif` | 438 | 1915-12-12 | `35910478` | `12b2f6f9dd9ea0ccad26a929e925179dd1b21310dafcf32061eb0db6805bc19e` | `athen1915-02` complete telegram (file B 24219) |
+| `T1022-0854-00439.tif` | 439 | 1915-12-12 | `35788750` | `b158761aaa359332a1ab7e5f293589d54b2f818c6f29b9d73a7e9447b9f54953` | `athen1915-02` complete numeric `zahlenvergleich` collation repeat |
+| `T1022-0854-00447.tif` | 447 | 1915-12-14 | `35423558` | `86cd1d63f44ed02dc96006972e605aff69f66dd99d7a68231ff64d67045430bf` | `athen1915-03` complete telegram + `zahlenvergleichung` (file B 24389) |
+| `T1022-0854-00448.tif` | 448 | 1915-12-14 | `35910478` | `35dc8c69063f88af0af26d8703ba81e73f00325d6a060e69cfa838399557c3d2` | `athen1915-03` verso `qe-` letter-group collation repeat (`qehekf`) |
+| `T1022-0854-00475.tif` | 475 | 1915-12-29 | `34084542` | `c6c98277fe80e1970832353d9ae14635a34d04aa8b301eea4e44815f4b93e5b4` | `athen1915-04` complete telegram + `vergleichung` (file B 25449) |
+| `T1022-0854-00488.tif` | 488 | 1916-01-06 | `37371222` | `357190c48f01d53b7e97c7b6d05954cc1e9d1ca4b2665330754d0db33af0fe1e` | `athen1915-05` complete telegram (file B 414) |
+
+Adjacent frames `313`, `449`, `476`, and `489` were checked and confirmed to be Admiralstab forwarding cover slips (`Telegramm an: ...`) containing no additional ciphertext.
+
+## Codebook Structure & Mechanical Verification
+
+- **GLIPA digit order:** In the Athens variant (`Punkt = 25742`), each five-digit codegroup `d1 d2 d3 d4 d5` encodes Athens page `PAG = d4 d5 d1` and line `LI = d2 d3`. Four-digit grammatical supplement signs omit the leading zero (`P = 0`), giving page `0 d4 d1` and line `d2 d3` (`1518 -> 081-51`, drop last letter; `1528 -> 081-52`, drop last two letters; five-digit `15108` and `15308` also occur with explicit `0` in `athen1915-05`). Numbers occupy Athens page `924` (`Bukarest 928`), where `4nn92` encodes the literal integer `nn` (`40692 = 6`, `41092 = 10`, `42892 = 28`, etc.).
+- **Permutation sweep (`5! = 120`):** Testing all `120` intra-group digit permutations of all `367` five-digit codegroups against the canonical `PAGLI` Mackensen codebook yields a single overwhelming peak at cyclic rotation `DEABC` (`perm = [3, 4, 0, 1, 2]`): `323/367` exact hits (`88.0%`, `z = +9.91`), vs. `4.4%` for identity and `27.8%` for second place.
+- **Attestation split (`athen1915_key_attested.tsv`):** `201` unique codegroups attested `>= 1x` (`63` attested `>= 2x`, `138` singletons `1x`, `0` unused entries), comprising `161` exact `ww1ciphers.com` values (`59 >= 2x`, `102` singletons), `2` raw-ink clerk slips, and `38` alphabetically bracketed unpublished Mackensen lines.
+- **Embedded 12-pair letter involution (`athen1915_involution_key.tsv`):**
+
+| Pair | `a -> b` (ink) | `b -> a` (ink) | Bidirectional Ink | Status vs. `ww1ciphers.com` |
+| --- | ---: | ---: | --- | --- |
+| `a <-> u` | 10 | 40 | yes | present |
+| `b <-> z` | 2 | 5 | yes | **newly attested** |
+| `c <-> g` | 5 | 11 | yes | present |
+| `d <-> m` | 11 | 10 | yes | present |
+| `e <-> o` | 19 | 22 | yes | present |
+| `f <-> l` | 14 | 8 | yes | present |
+| `h <-> k` | 13 | 9 | yes | present |
+| `i <-> y` | 3 | 25 | yes | present |
+| `j <-> v` | 4 | 0 | no (`j->v` 4x) | **newly attested** |
+| `n <-> t` | 9 | 22 | yes | present |
+| `p <-> w` | 2 | 3 | yes | present |
+| `r <-> s` | 19 | 19 | yes | present |
+
+## Transcription & Paleographic Notes
+
+All nine frames were transcribed directly from native-resolution TIFF crops and cross-checked against every collation repeat (`f.312`, `f.439`, `f.447`, `f.448`, `f.475`):
+
+- **Teleprinter `3` vs. `8`:** On the Ferndruck tape (`f.438/439`, `f.447`), `3` has a wide flat horizontal top bar while `8` has a narrow rounded top loop with a faint left curve. Native-resolution inspection corrects systematic OCR `8 -> 3` misreads (`14785` Sofia, `92839` Nachrichtendienst, `78838` nach, `51338` mit, `17858` wird, `86414` beide, `89554` Verbindung, `88821` en, `28124` `[finanz?]`, `68841` Pass-, date `18.11. Nr. 39`).
+- **Raw-ink clerk slips (preserved unedited in `athen1915_messages.tsv`):**
+  - `athen1915-01` (`f.312`, body & `vergl.`): `88513` (transposed `13` for `31` in `88531 = ist`, `b315-85`).
+  - `athen1915-02` (`f.438`): `qewysuor -> piraes` (omitted cipher `a` -> plain `u`); `qehsytcz -> kringb` (crisp in ink, kept unedited).
+  - `athen1915-03` (`f.447`, body & `zahlenvergleichung`): `21438` (transposed `43` for `34` in `21348 = sofort`, `b489-13`).
+  - `athen1915-03` (`f.447` front vs. `f.448` verso): front prints `gehekf` (`ge-` prefix typo for `qe-`); verso collation repeat prints `qehekf` (`kohl`).
+- **Codebook note (`70654 = b540-06`):** `ww1ciphers.com` glosses `540-06` as `und`; preserved verbatim in the key table, while its alphabetical position immediately before `540-07 unmöglich` also suggests `unmittelbar` in `athen1915-03`.
+
+## Remaining gaps
+
+- 42 groups on 38 lines of the book - blocker: open-codes; the lines have no published value
+- two groups with exchanged figures, `88513` and `21438` - blocker: open-codes; read as `88531` and `21348`
+- part 2: 26 groups on 23 lines without a published value - blocker: open-codes; list in `NOTES_part2.md`
+- part 3: six groups of telegram 14 without a published value, and `65414` in telegram 18 - blocker: open-codes; the table has *Bedenken* for `65414`, the reading *Bedeckung*
+- part 2: `54078`, a place name, twice on ff. 280-281 - blocker: open-codes; its page is not placed in the book
+- part 2: two slips of the clerk, `47241` and `68811` - blocker: open-codes; read as `67241` and `68841`
+
+## Transcription doubts
+
+The checks are the contributor's, on the scans of roll 854. The review of PR #3490 did not see the scans.
+
+- `athen1915-01`, "88513" - read: `88513`; checked: image, repeat of the telegram, decode; figures exchanged for `88531` (*ist*)
+- `athen1915-03`, "21438" - read: `21438`; checked: image, repeat of the figures, decode; figures exchanged for `21348` (*sofort*)
+- `athen1915-02`, "qewysuor" - read: `qewysuor`; checked: image, decode; gives *piraes*, a letter is missing
+- `athen1915-02`, "qehsytcz" - read: `qehsytcz`; checked: image, decode; gives *kringb*
+- `athen1915-03`, "gehekf" - read: `gehekf`; checked: image, repeat on f. 448 (`qehekf`), decode; gives *kohl*
+- figures 3 and 8 on the tape (ff. 438, 439, 447) - read: as in `athen1915_messages.tsv`; checked: image, decode; the two look alike
+
+## Notes on the open groups
+
+- **38 unique unpublished Mackensen lines** (`42/367` tokens, `11.4%`): all fall on valid Bukarest pages (`102..844`) and are alphabetically bracketed between neighboring published `ww1ciphers.com` entries; `37/38` are strongly constrained by German syntax and alphabetical position, while **`56284` (`b844-62`, between `Salonik` and `Saß-`) + `15308` (`drop last 3 letters`)** in `athen1915-05` before `, Symi und Budrum besetzt?` remains genuinely open.
+- **Unattested involution letters:** Ciphertext letters `v` and `x` do not occur in these five telegrams (`j -> v` is verified `4x` in ink; `v -> j` and `x`'s partner remain unattested).
+
+## Escalation
+
+- [x] siblings - the Athens telegrams of rolls 694 and 695 are published and were used for the book
+- [x] clear-pages - the cover slips next to the telegrams were checked, no draft
+- [x] known-keys - the published Mackensen Satzbuch
+- [x] print - none found
+- [x] key-rebuild - two pages and two letter pairs added
+- [x] retry - every open line placed between its neighbours
+
+## Review of PR #3490 (24 December 2026)
+
+The letter key was found from the scans of roll 854 before the contributor knew the published table (statement in issue #3427). The review compared all 151 published word values of the key file with the page of the book: all agree. It did not see the scans. `decryption.txt`, `reading_de.md` and `translation_en.md` are made from the script and from `reading.md`.
+
+## Review of PR #3548 (24 December 2026)
+
+The seven telegrams of part 2 were read twice, separately, on the same day. The reading here is that of Vincent Johansson (PR #3548, 14:31 UTC, the first one published). Brice Dudout published another one in PR #3561 at 15:52 UTC; the text says that it was finished before PR #3548 was open. The two have the same 287 groups, after a correction on f. 443 (`78084`, *Schweiz*). They use the same published book, so the agreement checks the copying and not the values. The review added `decryption_part2.txt`, `reading_de_part2.md` and `translation_en_part2.md`, taken from the contributor's files. It did not see the scans.
+
+## Review of PR #3707 (25 December 2026)
+
+The six telegrams of part 3 are also on The WWI Cipher Repository since 24 December 2026, as the contributor states; part 3 is counted as a second, separate reading. The review ran the script and the verifier (both correct). It counts `65414` as a hole, so 212 of 219 groups. It did not see the scans or the pages of the repository. It added `decryption_part3.txt`, `reading_de_part3.md` and `translation_en_part3.md`, taken from the contributor's files.
+
+## Sources & Attribution
+
+- National Archives and Records Administration (NARA), RG 242, Microfilm Publication T1022, Roll 854 (NAID `336609854`), frames `310–312`, `438–439`, `447–448`, `475`, and `488`.
+- George Lasry, *The WWI Cipher Repository*:
+  - [The Yellow "Mackensen" Satzbuch](https://ww1ciphers.com/chapter/satzbuch-mackensen)
+  - [Spelling names and words with letters](https://ww1ciphers.com/chapter/satzbuch-mackensen-letter-groups)
+  - [SB Punkt 25742 (Athen) — published Rolls 694/695 messages](https://ww1ciphers.com/messages/sb-mackensen/x-sb-punkt-25742-athen)
+- AI assistance credit: **Google Gemini (via Google Antigravity)**.
+- **License:** MIT License — Copyright (c) 2026 (applies to original scripts, transcriptions, and commentary; Mackensen Satzbuch codebook values remain George Lasry's reconstruction on `ww1ciphers.com`).
+
+## Part 2 Extension (`athen1915-06` through `athen1915-12`)
+
+- **Part 2 files:** `NOTES_part2.md`, `reading_part2.md`, `athen1915_part2_messages.tsv`, `athen1915_part2_key_attested.tsv`, `athen1915_part2_involution_key.tsv`, `athen1915_part2_verified.json`, `replay_athen1915_part2.py`, and `verify_athen1915_part2.py` decode the remaining seven catalogued Roll 854 frames (`ff. 280-281, 410, 443-445, 457, 477, 521, 539`; `257/287` = `89.5%` exact ciphered groups: `athen1915-09` read in full at `100.0%`, five read in part, and `athen1915-11` classified as *decoded, not read*).
+- **Part 1 erratum applied above:** `athen1915-02` (`f.438/439`) tables (`athen1915_messages.tsv`, `athen1915_key_attested.tsv`, `athen1915_verified.json`) have been updated directly from `80753/86553/88453` (`a538=b538`) to `30753/36553/38453` (`a533=b538`), and `verify_athen1915.py` passes cleanly.
+
+## Part 3 Extension (`athen1915-13` through `athen1915-18`)
+
+- **Part 3 files:** `NOTES_part3.md`, `reading_part3.md`, `athen1915_part3_messages.tsv`, `athen1915_part3_key_attested.tsv`, `athen1915_part3_involution_key.tsv`, `athen1915_part3_verified.json`, `replay_athen1915_part3.py`, and `verify_athen1915_part3.py` decode the six remaining Roll 854 Athens Mackensen frames (`ff. 450, 482, 520, 542, 549, 551`; `213/219` = `97.3%` exact ciphered groups: five read in full at `100.0%` and `athen1915-14` read in part at `91.0%`), completing all 18 Roll 854 Athens telegrams (`athen1915-01` through `athen1915-18`).

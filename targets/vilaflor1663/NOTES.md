@@ -1,6 +1,6 @@
 # Afonso VI to the Count of Vila Flor, four cipher letters, 13-26 May 1663 (catalogue 391)
 
-Status: read in part (16 Nov 2026, recounted over cipher words: 13 May 132 of 147, 89.8%, under the bar; 15 May 106 of 111, 26 May 136 of 139; 15 May long letter not split). Was read (Brice Dudout, 27 Oct 2026; four letters, counted in signs, not words: 26 May, 633 of 633 signs read in their sense, 632 certain, 1 restored ([p]ara); 15 May (risk of a battle), 509 of 509 signs read, 5 slips settled by the second copy; 15 May (reinforcements), two copies of 2,213 and 2,357 signs agreeing with the established text at 98.7% and 99.0%; 13 May, 636 signs, about 97% read, about 15 signs corrected from the sense, 2 passages unresolved; probable signs not counted separately; Daniel Bourdeau's 95% rule).
+Status: read in part (22 Dec 2026: 382 of 397 cipher words, 96.2%; 13 May 132 of 147, 89.8%, under the bar; 15 May 111 of 111, 26 May 139 of 139, their slips settled by the second ciphered copies; 15 May long letter not split. Before: 374 of 397, 94.2%, 16 Nov 2026). Was read (Brice Dudout, 27 Oct 2026; four letters, counted in signs, not words: 26 May, 633 of 633 signs read in their sense, 632 certain, 1 restored ([p]ara); 15 May (risk of a battle), 509 of 509 signs read, 5 slips settled by the second copy; 15 May (reinforcements), two copies of 2,213 and 2,357 signs agreeing with the established text at 98.7% and 99.0%; 13 May, 636 signs, about 97% read, about 15 signs corrected from the sense, 2 passages unresolved; probable signs not counted separately; Daniel Bourdeau's 95% rule).
 
 Contributed by Brice Dudout (Europe chiffrée), 27 Oct 2026. Write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#vilaflor-1663
@@ -63,10 +63,40 @@ recovered. `v10_relabel.py` (dry run) gives 0.943, 0.973 and 0.966 for 13 May, 1
 letter: it cannot reproduce the counts, because the greeting and closing are not marked in the files and it cannot tell
 an abbreviation expansion from a supplied letter or a corrected one.
 
+## The second copies settle eight slips (22 Dec 2026)
+
+Brice Dudout, with Claude agents. The two short letters of 15 and 26 May each survive in a second ciphered copy (images
+71 and 39), with other homophones and other line breaks. Eight words were holes only because those copies were not
+transcribed here. The rule for counting them was written and hashed before the reading (SHA-256 370d10e5...a96d13,
+local, not timestamped outside). A fresh Claude Sonnet reader then transcribed the lines concerned from enlarged crops.
+It had no key, no text and no word of what was looked for. Keys unchanged. This is a model reading, not a person's.
+
+| letter | word | first copy | second copy, as read blind |
+|---|---|---|---|
+| 15 May | esperais | `3 31 17 3 6 4 n? 31` | image 71 l. 10: `3 31 17 3 6 4 D 31` |
+| 15 May | ao | `4` | l. 12: `4 50` |
+| 15 May | consequencias | no `21` | l. 16: `x 50 40 31 3 21 22 3 40 x 11 4 31` |
+| 15 May | do | `Z 40?` | l. 17: `Z 50` |
+| 15 May | que (he) | `21 22 50` | l. 19: `21 22 3` |
+| 26 May | parecer | `17 4 6 3 x 50 6` | image 39 l. 10: `17 4 6 3 x 3 6` |
+| 26 May | que (podeis) | `21 3` | l. 22: `21 22 3` |
+| 26 May | para | `4 6 4` after a tear | l. 23: `17 4 6` before a tear |
+
+*para* is the weakest: neither copy has the whole word, the two complete each other. Without it 26 May is 138 of 139
+and the total 381 of 397 (96.0%).
+
+Check on the reader: 195 of its 196 complete signs on image 71 agree with the full transcription of that copy
+(`texts/1663-05-15_transcription_copy2.txt`, made by a Claude Opus agent that knew the text). The one difference
+(30 for 3, l. 11, an ink spot) is outside the words counted.
+
+Count: 15 May 106 -> **111 of 111**; 26 May 136 -> **139 of 139**; 13 May 132 of 147, unchanged, one copy only. Total
+374 -> **382 of 397 = 96.2%**. The 13 May letter is still under the bar and the long letter is not measured, so the
+folder stays read in part.
+
 ## Remaining gaps
 
 - 13 May: the 15 words whose letters are supplied, corrected or probable (listed above), the sign used once and the struck-out name - blocker: too-short; one copy only of this letter, so no second enciphered copy settles the slips, and the sign used once and the struck-out name cannot be checked on the 1060 px DigitArq images
-- 15 May five slips (settled by the second copy on the contributor's record only, not transcribed here), 26 May [p]ara and parec{e}r, and the long 15 May letter's cipher beyond its 174 transcribed symbols - blocker: illegible; DigitArq serves 1060 px images only, so the symbols cannot be re-read at higher resolution
+- The long 15 May letter's cipher beyond its 174 transcribed symbols - blocker: illegible; DigitArq serves 1060 px images only, so the symbols cannot be re-read at higher resolution
 
 ## Escalation
 

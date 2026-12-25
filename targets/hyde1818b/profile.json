@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "target": "hyde1818b",
+  "title": "Hyde de Neuville to Guillemin, Washington, 9 November and 6 December 1818 (catalogue 6153, 6154)",
+  "documents": [
+    {
+      "id": "6153",
+      "read": "not read",
+      "shelfmark": "France, Archives du ministère des Affaires étrangères, 340PO/A/144, dispatch 54, ff. 45r–46r. Code on 45v and 46r.",
+      "date": "9 November 1818",
+      "year": 1818,
+      "country": "France",
+      "route": "Washington → New Orleans",
+      "language": "French",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of this letter survives with it. The decipherment of the March 1818 letter (f. 36r-v) and pencil glosses in other letters of the volume give key values."
+      },
+      "length": {
+        "tokens": 93,
+        "distinct": 81,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_6153.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/srmxzk3q8g9c",
+        "image_quality": "fair",
+        "notes": "Viewer frames 52 and 53. Dot separators normalised to spaces. A question mark after a number marks a doubtful digit; see the transcription doubts in NOTES.md. Apart from two numbers on f. 45v of the November letter, no person has checked the digits."
+      }
+    },
+    {
+      "id": "6154",
+      "read": "not read",
+      "shelfmark": "France, Archives du ministère des Affaires étrangères, 340PO/A/144, dispatch 56, ff. 49r–52r.",
+      "date": "6 December 1818",
+      "year": 1818,
+      "country": "France",
+      "route": "Washington → New Orleans",
+      "language": "French",
+      "pages": 7,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of this letter survives with it. The decipherment of the March 1818 letter (f. 36r-v) and pencil glosses in other letters of the volume give key values."
+      },
+      "length": {
+        "tokens": 956,
+        "distinct": 393,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_6154.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/srmxzk3q8g9c",
+        "image_quality": "fair",
+        "notes": "Viewer frames 56 to 59. Dot separators normalised to spaces. A question mark after a number marks a doubtful digit; see the transcription doubts in NOTES.md. Apart from two numbers on f. 45v of the November letter, no person has checked the digits."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code",
+      "syllabic",
+      "homophonic"
+    ],
+    "summary": "Numerical two-part code for whole words, stems, syllables and letters. Several numbers can stand for a common word, and one number can stand for a stem with several endings.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-4",
+      "separation": "dots"
+    },
+    "distinct_symbols": 417,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "word parts",
+        "common words",
+        "names",
+        "places"
+      ]
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "none",
+    "notes": "The same code as the letter of 26 January 1820 (hyde1818). No ordering established. 17 follows the last word of each letter and may be a closing sign."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No decipherment or printed text of either letter was found (55 logged source and search checks, 21 December 2026; NOTES.md, Escalation). A partial key for the same code was published in targets/hyde1818.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext",
+      "cleartext context",
+      "published key"
+    ],
+    "attack": "known plaintext",
+    "human_role": "fauxnatty directed the work and read six single signs on crops (two numbers on f. 45v, three in the March 1818 letter, one pencil gloss; NOTES.md). No independent human transcription and no reading review.",
+    "models": [
+      "Anthropic Claude"
+    ],
+    "tools": [
+      "Page views of the archive viewer, repeated AI transcription, parallel-text alignment, key lookup scripts"
+    ],
+    "first_date": "2026-12-21",
+    "last_date": "2026-12-21"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Three AI readings of the same page views for each page, with one AI check per page. 48 numbers keep a doubtful digit.",
+      "result": "partial",
+      "date": "2026-12-21"
+    },
+    {
+      "kind": "sibling key",
+      "what": "Applied the published key of the 26 January 1820 letter (hyde1818). It gave a first lookup and showed the same code.",
+      "result": "partial",
+      "date": "2026-12-21"
+    },
+    {
+      "kind": "key from source",
+      "what": "Aligned the coded letter of 21 or 23 March 1818 (ff. 34r-35v) with the decipherment of the time on f. 36r-v. Two AI alignments agreed on 678 of 722 rows and a third pass settled the rest. Most grade C values come from it. Only the exact forms it gives count as sure; other grammatical forms of the same word are marked in the reading.",
+      "result": "worked",
+      "date": "2026-12-21"
+    },
+    {
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Values for numbers that no deciphered letter has were proposed from the sentence, in rounds, and each is listed with its places in key.tsv as grade I.",
+      "result": "partial",
+      "date": "2026-12-21"
+    },
+    {
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Exploratory, not frozen beforehand: with March 1818 values only, 0 of 10,000 shuffled keys join the December pieces as well as the true key (350 pairs); November has too few pairs to decide (33 pairs; 258 of 10,000 on the corpus listed in scramble_corpus.txt).",
+      "result": "partial",
+      "date": "2026-12-21"
+    },
+    {
+      "kind": "verification",
+      "what": "Exploratory blind refill by five fresh runs of the same model: of answers called firm, 45 of 45 on reference numbers and 106 of 107 on inferred numbers agreed with this key, by a rule that also accepts a shared stem. 6 of the reference numbers are themselves grade I here. Agreement, not proof; the runs are not independent of the work.",
+      "result": "partial",
+      "date": "2026-12-21"
+    },
+    {
+      "kind": "verification",
+      "what": "Targeted checks of single signs: fauxnatty read 82 and 893 on f. 45v, 188, 489 and 153 in the March 1818 letter, and the pencil gloss under 893; the working sheet of January 1820 gives 797 de (two AI readers, no person). Three values became grade C and two forms were added. Not an independent transcription.",
+      "result": "worked",
+      "date": "2026-12-21"
+    },
+    {
+      "kind": "literature search",
+      "what": "55 logged source and search checks found no printed text of either letter. Volume 2 of the French Mémoires et souvenirs (1890) was searched in Google Books without a match, not read through; Ribes Iborra (1982) was not seen.",
+      "result": "partial",
+      "date": "2026-12-21"
+    },
+    {
+      "kind": "reading",
+      "what": "Strict count on the French files (v10_relabel, coded words only): 42 of 69 words sure in 6153, 339 of 742 in 6154. Both documents are marked decoded, not read.",
+      "result": "partial",
+      "date": "2026-12-21"
+    },
+    {
+      "kind": "control",
+      "what": "Two separate Claude Opus runs, without key or transcription, read all numbers again from full-size images: 1000 and 996 of the 1001 undoubted numbers agree, 32 of 48 doubtful ones are confirmed by both (second_transcription/). Reading and counts unchanged.",
+      "result": "worked",
+      "date": "2026-12-22"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The coded letter of March 1818 in the same volume survives with a decipherment made at the time on f. 36r-v, by an unidentified hand, most likely the consul's. Aligning the two gives most key values; pencil glosses in the letters of December 1817 and September 1819 and the working sheet f. 86 of January 1820 give more.",
+    "key_evidence": "Decipherment of March 1818 on f. 36r-v, interlinear pencil in the letters of 22 December 1817 and 9 September 1819, working decipherment on f. 86 for 26 January 1820. None of them is a text of the two letters decoded here.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading_6153_fr.md and reading_6154_fr.md, coded spans only. v10_relabel counts 381 of 811 words unmarked.",
+    "fraction_read": 0.46979,
+    "grades": {
+      "C": 523,
+      "M": 67,
+      "I": 288
+    },
+    "verification": [
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "fauxnatty",
+        "role": "transcription",
+        "date": "2026-12-21",
+        "note": "AI-assisted transcription of both letters, with Anthropic Claude. fauxnatty read two of the numbers on f. 45v on crops; no person has checked the others."
+      },
+      {
+        "who": "fauxnatty",
+        "role": "key corrected",
+        "date": "2026-12-21",
+        "note": "Key of hyde1818 extended from the March 1818 decipherment and from context to 573 groups. 38 of the 284 shared groups have a value the published key does not give; all are listed in key_differences_from_hyde1818.tsv. AI-assisted, not reviewed by a person."
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-12",
+        "note": "Partial key for the letter of 26 January 1820, which first showed that 6153 and 6154 share the code.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2011"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-08",
+        "note": "Catalogue 6153 and 6154, with Codex.",
+        "source": "Cyphersolver, Washington survey, 8 December 2026"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "source": "https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/srmxzk3q8g9c",
+        "note": "Unidentified decipherer of the March 1818 letter (f. 36r-v) and the hands of the pencil glosses and of f. 86."
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "date": "2026-12-22",
+        "note": "Second transcription of the numbers by two AI runs, in second_transcription/. No change to the key or the reading.",
+        "source": "targets/hyde1818b/second_transcription/README.md"
+      }
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "6153",
+        "transcription": "transcription_6153.txt",
+        "decryption": "decryption_6153.txt",
+        "reading": "reading_6153_fr.md",
+        "translation": "translation_6153_en.md",
+        "state": "decoded, not read",
+        "language": "fr",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 69,
+        "holes": 27,
+        "read_share": 0.609,
+        "summary": "As proposed, not established: the Texas intrigue is coming out, the minister thinks the Spaniards were duped and that Lallemand sold its secret, and he appears to ask the consul to learn the aims of George Graham's mission.",
+        "note": "Coded words only. A continuous text is proposed, but 27 of 69 coded words rest on an inferred or uncertain value, a doubtful digit, a supplied ending or a form no decipherment gives, and are counted as holes. No reading review is recorded."
+      },
+      {
+        "doc": "6154",
+        "transcription": "transcription_6154.txt",
+        "decryption": "decryption_6154.txt",
+        "reading": "reading_6154_fr.md",
+        "translation": "translation_6154_en.md",
+        "state": "decoded, not read",
+        "language": "fr",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 742,
+        "holes": 403,
+        "read_share": 0.457,
+        "summary": "As proposed, not established: a friendly reprimand. The consul should not have dealt with Renovales, a Spanish leader introduced by the Spanish consul; France needs peace, and consular agents are to hear the secret agents of other powers, report to Washington and keep no regular dealings with them.",
+        "note": "Coded words only. A continuous text is proposed, but 403 of 742 coded words rest on an inferred or uncertain value, a doubtful digit, a supplied ending or a form no decipherment gives, and are counted as holes. No reading review is recorded."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "35 numbers with no value used",
+        "blocker": "no-key-material",
+        "detail": "Each occurs where the sentence allows more than one word or none, and no deciphered letter has it. For 9 of the numbers the key has a possible value that is not used. Listed in NOTES.md."
+      },
+      {
+        "item": "172 key values of grade I",
+        "blocker": "no-key-material",
+        "detail": "Inferred from the sentence alone. No decipherment of the time has these numbers."
+      },
+      {
+        "item": "96 key values of grade M",
+        "blocker": "no-key-material",
+        "detail": "The gloss or digit that gives them in another letter is uncertain."
+      },
+      {
+        "item": "48 numbers with a doubtful digit",
+        "blocker": "not-attempted",
+        "detail": "Not yet compared with the scans by a person. 859 (45v), 730 and 191 (46r) are not settled."
+      },
+      {
+        "item": "Supplied endings and unattested forms",
+        "blocker": "no-key-material",
+        "detail": "Plural s, mute e and verb endings are often not written; without the table an unlisted ending cannot be assigned to the group."
+      },
+      {
+        "item": "262 1113 (46r) and 235 771 726 (52r)",
+        "blocker": "too-short",
+        "detail": "After the closing sign 17. No sense."
+      },
+      {
+        "item": "The French text as a whole",
+        "blocker": "not-attempted",
+        "detail": "No reader of the period has gone through it against the scans."
+      }
+    ]
+  }
+}

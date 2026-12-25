@@ -1,0 +1,233 @@
+{
+ "schema_version": 1,
+ "target": "seavell1923",
+ "title": "M. Seavell (Luis Liceaga) to Félix Díaz, December 1923 and March 1924 (CEHM-Carso DCXXI): a numbered alphabet; decoded, not read",
+ "documents": [
+  {
+   "id": "DCXXI.10.975.2",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.10.975.2",
+   "date": "12 December 1923",
+   "year": 1923,
+   "country": "Mexico",
+   "route": "M. Seavell (Luis Liceaga) -> Félix Díaz",
+   "places": {
+    "from": "Mexico City",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "Pencil letters over some of the figures (A r i z). The CEHM record summarises the letter and names some of the people in square brackets."
+   },
+   "length": {
+    "tokens": 26,
+    "distinct": 14,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/10/975/2/DCXXI.10.975.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Every run copied by an agent without the key. The tested pages were also copied before that by the main agent: 262 of 262 signs agree."
+   }
+  },
+  {
+   "id": "DCXXI.10.1008.1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.10.1008.1",
+   "date": "24 March 1924",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "M. Seavell (Luis Liceaga) -> Félix Díaz",
+   "places": {
+    "from": "Mexico City",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "The CEHM record summarises the letter and names some of the people in square brackets."
+   },
+   "length": {
+    "tokens": 34,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/10/1008/1/DCXXI.10.1008.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Every run copied by an agent without the key. The tested pages were also copied before that by the main agent: 262 of 262 signs agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "summary": "One number per letter, the alphabet in order: 27 letters with K, Ñ and W; A = 04. 2 = E and 6 = A stand beside 08 and 04.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "distinct_symbols": 18
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "DCXXI.10.975.2 has pencil letters over some of the figures (A r i z). The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; no record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Page 1 of each letter: the 27-letter alphabet in order, A = 04.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "DCXXI.10.1008.1, page 2: key hashed before the page was downloaded, applied once to 18 signs: -3.336 per letter triple against -3.540 for the best of 1,000 shuffled keys, 3 of 3 words clean. Under the 30 signs the protocol asks for: not counted as a pass.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Every starting number of the 24-, 25- and 27-letter alphabets, and every other key of this pull request, tried on each letter, after the fact: the key given scores best each time.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "not solved",
+  "method_basis": "Proposed key. The two letters have 60 signs in all, and only 18 were left for a test.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "underdetermined",
+   "notes": "18 held-out signs, under the 30 the protocol asks for. See verification/README.md. docs/_validate.py was not run."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "The shelfmarks are in research/latam_mexico/cehm_hits.json (commit bcb9a67c326): DCXXI.10.975.2 l. 3099, 10.1008.1 l. 3141. Not in the catalogue (entry 1445 lists other letters of the fonds) nor in research/leads.json.",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The cipher runs of the two letters, with a proposed key that is not validated. With Claude agents (Opus 5.6).",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Test of the key",
+    "blocker": "workable",
+    "detail": "60 signs in all. DCXXI.10.992.1, by Liceaga, 5 January 1924, \"en clave\" in its CEHM record, was not opened."
+   }
+  ],
+  "fraction_read": 0.889,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8 clean cipher words of 9 (scripts/decrypt.py)",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.10.975.2",
+    "label": "DCXXI.10.975.2, 12 December 1923",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.10.975.2_decryption.txt",
+    "reading": "texts/DCXXI.10.975.2_reading.md",
+    "translation": "texts/DCXXI.10.975.2_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.75,
+    "cipher_words": 4,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Ariza, Pimentel, General Arellano, Lic. Orozco.",
+    "note": "No reading_review: it is for the reviewer."
+   },
+   {
+    "doc": "DCXXI.10.1008.1",
+    "label": "DCXXI.10.1008.1, 24 March 1924",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.10.1008.1_decryption.txt",
+    "reading": "texts/DCXXI.10.1008.1_reading.md",
+    "translation": "texts/DCXXI.10.1008.1_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Fernando, Pablo, Lic. Ramos Martínez.",
+    "note": "No reading_review: it is for the reviewer."
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked."
+ }
+}

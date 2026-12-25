@@ -1,0 +1,117 @@
+{
+ "schema_version": 1,
+ "target": "vienna3285",
+ "title": "Italian medical recipes, partly in cipher, ÖNB Cod. 3285, ff. 78v-81v",
+ "documents": [
+  {
+   "id": "ff78v-81v",
+   "shelfmark": "Österreichische Nationalbibliothek, Cod. 3285, ff. 78v-81v",
+   "date": "15th-17th century; probably after 1634",
+   "year": "unknown",
+   "country": "unknown",
+   "route": "none (recipe book)",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None known",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "unknown",
+    "image_quality": "no images",
+    "notes": "No image reached; nothing transcribed."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "unknown: described only as \"partim cryptographice\" (Tabulae codicum II p. 253).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "notes": "symbol_kind is a placeholder; nothing about the system is known."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "none known",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [],
+  "attack": "none",
+  "human_role": "Asked for six medieval leads to be pursued; no input on this target.",
+  "tools": [
+   "ÖNB Primo",
+   "Alma SRU",
+   "web search"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "access",
+   "what": "ÖNB record AC13959812 in Primo and the Alma SRU: no digital copy.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Tabulae codicum II p. 253: the recipes are ff. 78v-81v and follow a relation of the death of Wallenstein (1634), so they are probably 17th century and not medieval.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "known.py on the shelfmark and names, Tomokiyo's Cryptiana index and Lasry's GL.htm (both fetched 22 Dec 2026), web search: no decipherment beyond what is recorded here. DECODE covered only through partial local dumps.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "offline only",
+  "method": "not applicable",
+  "key": "none",
+  "verification": [
+   "none"
+  ],
+  "contribution": [
+   "none"
+  ],
+  "gaps": [
+   {
+    "item": "all cipher passages",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "notes": "Not attempted: no image exists online."
+ }
+}

@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "target": "crimea1920no10",
+  "title": "Closing of Soviet Radiogram Nr 10 on Registration of Crimean Prisoners of War and Refugees, 19 November 1920 (CAW-WBH I.301.8.655/3 p. 104, folio 343; catalogue 11172)",
+  "documents": [
+    {
+      "id": "cat11172",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.655 part 3, PDF p. 104, folio 343 (closing of radiogram no. 10)",
+      "date": "1920-11-19",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Southern Front / Crimean sector -> Soviet command (intercepted by Polish Station A6, Corporal Andrzejewski, 22 November 1920)",
+      "places": {
+        "from": "Crimea / Southern Front",
+        "to": "Soviet Russia"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No interlinear decipherment, pencil gloss, or prior published reading exists on folio 343 or in the literature (catalogue 11172). First break recovered directly from the ciphertext."
+      },
+      "length": {
+        "tokens": 59,
+        "distinct": 57,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703133914id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_3.pdf#page=104",
+        "image_quality": "good",
+        "notes": "Transcribed from 2.0x high-resolution archival PDF render of CAW-WBH I.301.8.655 part 3, PDF p. 104 (folio 343, operator Corporal Andrzejewski, 22/XI 11:30, 307 groups total for the full reception). Verifies row 8 group 1 as 080600 and preserves operator '?' in ?93200; three top-clipped groups to the right of 'tok' on row 1 (??22?? ??30?? ?23226) are sliced by the top scan border and noted."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Strictly 1-to-1 monoalphabetic Russian 2-digit substitution cipher over range 01-32 (25 confirmed letter codes attested in this 59-group fragment), packed three pairs per six-digit group with '00' padding the end of individual words to fill six-digit group boundaries, and clear Russian punctuation ('tok', 'zpt') interspersed.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 27,
+    "digit_groups": {
+      "width": "6",
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "separator symbol"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed all 59 legible six-digit cipher groups and interspersed clear punctuation ('tok', 'zpt') from CAW-WBH I.301.8.655/3 p. 104 (folio 343), verifying row 8 group 1 as 080600 ('беженцев') under 3x enlargement.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "solver",
+      "what": "Identified '00' as a word-end group filler (yielding IC_pair = 0.0471 across non-zero pairs 01-32), anchored pattern AB C D EE DD on 020329 150101 151500 = 'комиссии' and AA И B C on 060615 241400 = 'ввиду', and recovered a strictly 1-to-1 25-letter key via simulated annealing, reading 10/22 words literally (45.5%).",
+      "result": "worked",
+      "technique": [
+        "repeat/pattern analysis",
+        "simulated annealing"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls against a disjoint historical Russian Cyrillic 3-gram corpus: key-table permutation (z = 11.14, 0/5000 exceedances) and ciphertext digit-stream shuffle (z = 8.78, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Maintainers' scan check by an AI agent (PDF p. 104 at 200 dpi): row 4 has 273202, not 283202; row 5 has 270108, not 260108; row 9 071602 looks like 071608; two silent corrections (683005, 0060329). Not yet applied to the files.",
+      "result": "partial"
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "No interlinear reading on CAW-WBH I.301.8.655/3 p. 104 and no prior key or published decipherment in catalogue 11172, HistoCrypt, or Cryptologia.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: visual transcription of 59 surviving six-digit groups on folio 343, identification of '00' word-end group padding, ciphertext-only recovery of the 25-pair monoalphabetic Russian key (01-32), historical contextualization to post-Wrangel Crimea (19 Nov 1920), and two 5,000-trial controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Ciphertext-only recovery of 25 monoalphabetic 2-digit codes in 01-32 (with '00' as word-end group filler) directly from the 59 surviving six-digit groups, reproducing 10 of 22 cipher words literally (45.5%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (10/22 exact words = 45.5%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 11.14 key permutation, z = 8.78 digit shuffle, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.4545,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 10 of 22 cipher words exact (45.5%), 12 marked, 0 unread, 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat11172",
+        "label": "Closing of Soviet Radiogram Nr 10 on Registration of Crimean Prisoners of War and Refugees, 19 November 1920 (CAW-WBH I.301.8.655/3 p. 104, folio 343; catalogue 11172)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #3367 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as Russian against the decode: '... комиссии военнопленных ввиду наплыва таковых организуется совместно с исполкомом комиссия регистрации пленных и беженцев Крыма ... руководством отдела жду распоряжений'. Connected sentences of the closing of a longer message; the 12 bracketed words are single-letter reception slips or dropped letters corrected from the sense, and the opening is lost."},
+        "read_share": 0.4545,
+        "cipher_words": 22,
+        "holes": 12,
+        "summary": "Surviving closing fragment of Soviet radiogram no. 10 dated 19 November 1920 (three days after the Red Army completed the conquest of Wrangel's Crimea), reporting that matters are left to the Prisoners-of-War Commission in view of the influx of prisoners, that jointly with the Executive Committee (ispolkom) a commission for the registration of prisoners and refugees of Crimea is being organized under the leadership of the department, and closing 'I await instructions'."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Transcription errors found on the scan and the words marked because of them",
+        "blocker": "workable",
+        "detail": "Correct transcription.txt from the scan, decode again and recount (NOTES, Scan check)."
+      },
+      {
+        "item": "Lost opening (~245 groups on preceding unpreserved sheets), three top-clipped groups on row 1, singletons 18 and 28, and operator '?' in ?93200",
+        "blocker": "illegible",
+        "detail": "Only the closing sheet (folio 343, 59 legible groups of 307 announced in Corporal Andrzejewski's reception log) survives in CAW-WBH I.301.8.655/3; row 1 right edge is clipped by the scan border and single-digit wireless reception slips occur in several words."
+      }
+    ],
+    "credits": [
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.655 part 3, PDF p. 104, folio 343"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued and vetted target #11172"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "First break: transcribed 59 surviving six-digit groups, identified '00' word-end padding, recovered 25-symbol monoalphabetic Russian key (01-32) from ciphertext only (10/22 exact words), and verified via replay.py and two 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

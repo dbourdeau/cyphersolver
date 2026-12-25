@@ -1,0 +1,5 @@
+# Reading — Catalogue #6414 (`kodst1920no60002`)
+
+## Reading
+
+Dnia [...] [...] na [...] [...][m] [...]u w Mińsku Jordansk[i] za[...]ł [...] [...] [...]ych [...]ów do strefy neutraln[e]j celem zwalczania [...]y z [...]. Hempel [...] [...] [...]ę [...] [...] [...]jącą [...] [...]cję [...] [...] w kr[...], sprawa ma być [...]ona w [...] [...]. Należy [...] zgodzić na [...]ę z tem że [...] [...]y będą [...]ty w cał[ym] pasie neutralny[m] z [...] stron [...] 2) [...] [...] oddziałów będzie [...]ona (na [...] [...] [...] lub [...] na 30 kilometrów pasa neutralniego) [...] 3) licz[...] [...] [...]ów będzie podana do wiadomości strony [...]e. [...]cr[...]tio. Na tym [...] [...]u w Mińsku [...] [...] od[...][ć] oficerów łącznikow[ych] [...] dywizja[ch] z [...][m] [...] grudnia. [...]y rozkaz Naczdow [...] [...]no [...] Jor[...]sk za[...]ł odwołanie [...] [...]ow[ych] [...] armja[ch] [...] na [...] Hempel się nie zgodz[...]. Stanowisko [...]ski [...] [...]o [...]. Bolszewicy [...]ją plan [...] [...]ę z Mińska do [...] [...]. [...]y [...]stronne. H[...] [...] [...]uje.

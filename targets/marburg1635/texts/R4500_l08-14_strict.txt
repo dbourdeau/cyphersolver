@@ -1,0 +1,61 @@
+# Cipher lines 8-14 of R4500 (from "dahero"), strict word count by the current read bar (README Conventions, "Only sure
+# words count as read", 19 Nov 2026, and "every letter the key does not give is marked", 16 Nov 2026). Escalation pass of
+# this project, 24 Dec 2026. Signs: texts/R4500_ctts_tokens.txt (R4500, lines L07 end - L14) and r4536/blind/cipher_R1.txt
+# (R4536, C09 end - C17). Key: texts/key.md (period alphabet of image 0248). The earlier tally (46 words, all read) was made
+# with the rebuilt key and its normalised reading, which supplied letters at five places; it is withdrawn.
+# R = every letter given by the key from the signs of R4500 or R4536; H = a letter supplied, changed or reordered.
+# 1 before 2 is the null of the margin note; 2 = r or f (choice stated); plain 9 = u or v (spelling convention).
+#
+# n	word	signs -> key	state	evidence
+1	dahero	1 5 4 6 1 2 8 -> dahe(d)ro	R
+2	ich	7 T 4	R
+3	[?nicht]	0 7 T 4 5 0 -> nichan	H	both copies; the R4536 decipherer wrote "nichan". The t is not written and "an" belongs to no word
+4	underlaßen	9 0 1 6 1 2 D 5 F- 6 0 -> unde(d)rlaSSen	R
+5	sollen	F 8 D‾ 6 0	R	triangle with a bar = ll
+6	die	1 7 6	R
+7	notturft	0 8 W W 9 1 2 2 W -> nottu(d)r[2]t	R	the second 2 = f
+8	dieser	1 7 6 / F 6 1 2 -> die se(d)r	R	split over the line end
+9	Vestung	9 6 F W 9 0 3 -> uestung	R	9 = v
+10	so	F 8	R
+11	wol	M 8 D	R
+12	[?allerhöchstg.]	5 D D 6 1 2 4 8 T F W 3 [hook] -> alle(d)rhocstg'	H	the h of "ch" is not written (T F for T 4 F); the hook marks an abbreviation (allerhöchstgedachter)
+13	ihr	7 4 1 2	R
+14	Keiser.	9~ 6 7 F 6 1 2 [hook] -> keise(d)r'	R	marked 9 = k; hook = abbreviation
+15	[?Maiestet]	q 5 7 6 F W 6 0 -> maiesten	H	n for t in both copies; the R4536 decipherer wrote t over n
+16	als	5 D F	R
+17	auch	5 9 T 4	R
+18	ihrer	7 4 1 2 6 1 2	R
+19	Churf.	T 4 9 1 2 2 -> chu(d)r[2]	R	the last 2 = f
+20	Durchl.	1 9 1 2 T 4 D -> du(d)rchl	R
+21	in	7 0	R
+22	[?Baiern]	9 5 7 6 1 2 0 -> uaie(d)rn	H	plain 9 (u) for b in both copies (R4536 decipherer: "inuaieren"); the burn hole of R4500 keeps the tops of 7 6, which R4536 has clear
+23	ohnlengst	8 4 0 D 6 0 3 F W	R
+24	nochmals	0 8 T 4 q 5 D F	R
+25	allerunderthenigst	5 D‾ 6 1 2 9 0 1 6 1 2 W 4 6 0 7 3 F W	R
+26	und	9 0 1	R
+27	underthenigst	9 0 1 6 1 2 W 4 6 0 7 3 F W	R
+28	anzudeuten	5 0 0~ 9 1 6 9 W 6 0	R	0 with a bow = z
+29	domit	1 8 q 7 W	R
+30	ich	7 T 4	R
+31	auf	5 9 2 -> au[2]	R	2 = f (the R4536 decipherer wrote f over his r)
+32	allen	5 D‾ 6 0	R
+33	[?fal]	5 2 D -> a[2]l	H	letters in the wrong order in both copies (a f l for f a l); the R4536 decipherer wrote "fal" over "arl"
+34	entschuldigt	6 0 W F T 4 9 D 1 7 3 W	R
+35	sein	F 6 7 0	R
+36	und	9 0 1	R
+37	es	6 F	R	R4500 "9 0 1 6 F 5 0" = und es an (the old reading had "dessen"); R4536 has 8 U for 5 0
+38	an	5 0	R
+39	meinem	q 6 7 0 6 q	R
+40	gepuhrenden	3 6 X 9 4 1 2 6 0 1 6 0	R	crossed t = p; spelling gepührenden
+41	bericht	9~ 6 1 2 7 T 4 W	R	marked 9 = b
+42	an	5 0	R
+43	gehorrigen	3 6 4 8 2 2 7 3 6 0	R	spelling gehörrigen
+44	orten	8 1 2 W / 6 0	R	split over the line end
+45	nicht	0 0 7 T 4 W -> nnicht	R	a stray n, as in line 5
+46	ermangelen	6 1 2 q 5 0 3 6 D 6 0	R
+47	mochte	q 8 T 4 W 6	R
+#
+# Totals: 47 cipher words, 42 read, 5 holes (89.4%). The earlier tally of 46 words read with no hole counted the five
+# places above as read because its normalised reading supplied or reordered their letters; and it had "dessen" where
+# the signs give "es an" (one word more). Lines 1-7: r4536/reading_l01-07_strict.txt (44 words, 37 read).
+# Whole cipher: 91 words, 79 read, 12 holes (86.8%).

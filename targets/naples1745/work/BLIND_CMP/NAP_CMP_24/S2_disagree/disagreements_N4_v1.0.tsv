@@ -1,0 +1,13 @@
+# NAP-CMP-24 step 2 N4 v1.0. One row per DIFFER / ONLY_OURS / ONLY_BLIND column. Positions are 1-based figure indexes in the line (figures only).
+# Verdicts are by rule (method s.5), not by image. AI-checked; no person has checked this by hand.
+record	blind_page	blind_line	blind_pos	our_page	our_line	our_pos	ours	blind	class	blind_doubt	our_doubt	verdict	basis
+R8130	P	2	22	P	2	22	1	2	DIFFER			can't tell	decode: neither word reads
+R8130	P	6	32	P	6	after 31	-	4	ONLY_BLIND			can't tell	decode: neither word reads
+R8130	P	13	after 5	P	13	6	0	-	ONLY_OURS			our slip	decode, probable
+R8130	P	13	after 5	P	13	7	6	-	ONLY_OURS			our slip	decode, probable
+R8137	P	2	after 5	P	2	6	7	-	ONLY_OURS			can't tell	decode: neither word reads
+R8137	P	8	8	P	8	after 7	-	5	ONLY_BLIND			blind slip	decode, probable
+R8137	P	12	24	P	12	24	7	8	DIFFER	y	y	can't tell	decode: neither word reads
+R8140	P1	2	10	P1	2	10	7	3	DIFFER			blind slip	decode, probable
+R8140	P1	7	16	P1	7	16	6	5	DIFFER		y	our slip	decode, probable
+R8140	P2	3	3	P1	18	after 2	-	r	ONLY_BLIND			can't tell	no word to test

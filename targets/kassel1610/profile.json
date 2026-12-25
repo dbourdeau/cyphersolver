@@ -1,0 +1,520 @@
+{
+ "schema_version": 1,
+ "target": "kassel1610",
+ "title": "One cipher in three alchemical volumes, Kassel, 4° Ms. chem. 31, 4° Ms. chem. 96 and the cover of 4° Ms. chem. 52, about 1610 (catalogue 11863)",
+ "documents": [
+  {
+   "id": "f45v",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 31, f. 45v (ORKA image 94)",
+   "year": 1610,
+   "date": "early 17th century",
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the cipher words."
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_f45v.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "f69r",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 31, f. 69r (ORKA image 141)",
+   "year": 1610,
+   "date": "early 17th century",
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the cipher words."
+   },
+   "length": {
+    "tokens": 18,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_f69r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "f69v",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 31, f. 69v (ORKA image 142)",
+   "year": 1610,
+   "date": "early 17th century",
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the cipher words."
+   },
+   "length": {
+    "tokens": 108,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_f69v.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "f74r",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 31, f. 74r (ORKA image 151)",
+   "year": 1610,
+   "date": "early 17th century",
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the cipher words."
+   },
+   "length": {
+    "tokens": 36,
+    "distinct": 12,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_f74r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "ms96",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 96, pp. 274, 276 and 277 (ORKA images 278, 280, 281)",
+   "year": 1600,
+   "date": "about 1600",
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 34,
+    "distinct": 15,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_ms96.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "cover52",
+   "read": "read in part",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 52, front cover (ORKA image 1)",
+   "year": 1610,
+   "date": "about 1610",
+   "country": "Holy Roman Empire",
+   "language": "Hebrew in Latin letters; third word not explained",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the cipher words."
+   },
+   "length": {
+    "tokens": 24,
+    "distinct": 11,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_cover52.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "fair",
+    "notes": "Three signs damaged."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution in digits, letters and invented signs, for single words in clear German recipes. A few signs change between f. 45v and the later leaves; one sign has two values, one on each side of the change.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Not in Broszinski's catalogue (Manuscripta chemica in quarto, 2011) beyond the word Geheimschrift, the AI Decipherment Register (HCPortal copy of 23 Dec 2026), the HistoCrypt survey of alchemical ciphers (Lang, Zotov, Piorko 2024), or a web search. Kennedy's preprint (Zenodo, 26 Nov 2026) covers other Kassel volumes. The live DECODE list has two records that name Kassel, neither this manuscript (Tarruck Wheeler, 23 Dec 2026). Not seen: Schmitz and Winkelmann, Pharmazeutische Zeitung 106 (1961), which prints Kassel cipher alphabets A to H.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "Jacob Houtrouw directed the work and sent it (issue #3422, #3423 and #3652); no person compared the signs with the images.",
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), Dec 2026: transcription, key, reading, translation and checks, for Jacob Houtrouw"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Jacob Houtrouw: f. 45v, 90 signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "what": "The clear words around the cipher show a list of drugs steeped in aqua vitae; that gave the 19 signs of f. 45v.",
+   "result": "worked",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "what": "Contributor's solver, given the 14 words of f. 45v as random numbers: 84 of 90 letters as in the reading (as reported).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "what": "The key of f. 45v put unchanged on ff. 69r, 69v and 74r: 131 of 134 shared signs right; the other three are one sign with a new value.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "what": "The same key on the cover of 4° Ms. chem. 52 (catalogue 11863): LOECHEM read, SCHOELEM damaged, ARSSENUUM not explained.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Maintainers' review: all five pages compared with the ORKA scans; the transcription agrees.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "what": "4° Ms. chem. 96: read from its clear words, then compared with this key: 31 of 34 signs the same; new signs for d, p and z.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Maintainers' review of #3652: key replayed on the 34 signs; the scan was not compared.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 310 tokens, 36 types, de-1640s order 4: reading -2.518 per letter; random keys -6.57 (z 6.4); key annealed onto shuffled ciphertext best -3.419 (mean -3.511, z 14.2); annealer on the real text -3.08. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The clear words of the recipe on f. 45v gave the cipher words; the key then read the other leaves and the cover. 4° Ms. chem. 96 was read from its own clear words and has the same alphabet.",
+  "key_evidence": "286 signs in two volumes for 28 signs; all 45 words fit the clear German sentences around them. The key of f. 45v held on leaves opened afterwards.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.9583,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 48 cipher words, 2 on the cover not counted as read",
+  "parts": [
+   {
+    "label": "4° Ms. chem. 31, ff. 45v, 69r, 69v, 74r",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "40 of 40 words"
+   },
+   {
+    "label": "4° Ms. chem. 96, pp. 274, 276, 277",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "5 of 5 words; the same alphabet as 4° Ms. chem. 31, found afterwards"
+   },
+   {
+    "label": "Cover of 4° Ms. chem. 52",
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "The key of 4° Ms. chem. 31, unchanged; 1 of 3 words sure"
+   }
+  ],
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "note": "4° Ms. chem. 31: found the leaves, key, reading and translation, with Claude Opus 5.6 (issue #3422)",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "note": "Cover of 4° Ms. chem. 52 with the same key (issue #3423)",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "4° Ms. chem. 96: found the third volume, reading and translation, with Claude Opus 5.6 (issue #3652)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11863 (the cover).",
+    "date": "2026-12-21"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Cover, first word, signs 5 to 7",
+    "blocker": "illegible"
+   },
+   {
+    "item": "Cover, Arssenuum",
+    "blocker": "too-short",
+    "detail": "letters clear, word not explained"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f45v",
+    "label": "4° Ms. chem. 31, f. 45v",
+    "transcription": "transcription_f45v.txt",
+    "decryption": "decryption_f45v.txt",
+    "reading": "reading_f45v.md",
+    "translation": "translation_f45v.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 14,
+    "holes": 0,
+    "summary": "A remedy \"to strengthen manhood\": its title and most of its drugs are in cipher.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3422 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "The cipher words complete the clear German sentences around them; every letter from the key. Compared with the scan."
+    }
+   },
+   {
+    "doc": "f69r",
+    "label": "4° Ms. chem. 31, f. 69r",
+    "transcription": "transcription_f69r.txt",
+    "decryption": "decryption_f69r.txt",
+    "reading": "reading_f69r.md",
+    "translation": "translation_f69r.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 4,
+    "holes": 0,
+    "summary": "The end of a recipe for drinkable gold; the gold is in cipher.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3422 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "The cipher words complete the clear German sentences around them; every letter from the key. Compared with the scan."
+    }
+   },
+   {
+    "doc": "f69v",
+    "label": "4° Ms. chem. 31, f. 69v",
+    "transcription": "transcription_f69v.txt",
+    "decryption": "decryption_f69v.txt",
+    "reading": "reading_f69v.md",
+    "translation": "translation_f69v.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 17,
+    "holes": 0,
+    "summary": "How to make oil of vitriol sweet, by throwing the copper down with iron.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3422 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "The cipher words complete the clear German sentences around them; every letter from the key. Compared with the scan."
+    }
+   },
+   {
+    "doc": "f74r",
+    "label": "4° Ms. chem. 31, f. 74r",
+    "transcription": "transcription_f74r.txt",
+    "decryption": "decryption_f74r.txt",
+    "reading": "reading_f74r.md",
+    "translation": "translation_f74r.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "summary": "The writer guesses at a solvent: alum water, or tartarised spirit of wine.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3422 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "The cipher words complete the clear German sentences around them; every letter from the key. Compared with the scan."
+    }
+   },
+   {
+    "doc": "ms96",
+    "label": "4° Ms. chem. 96, pp. 274, 276 and 277",
+    "transcription": "transcription_ms96.txt",
+    "decryption": "decryption_ms96.txt",
+    "reading": "reading_ms96.md",
+    "translation": "translation_ms96.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "summary": "Salt of tartar, spirit of wine and gold pyrites in recipes that start from quicklime.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3652 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The cipher words complete the clear German sentences; every letter from the key. The scan was not compared."
+    }
+   },
+   {
+    "doc": "cover52",
+    "label": "Cover of 4° Ms. chem. 52",
+    "transcription": "transcription_cover52.txt",
+    "decryption": "decryption_cover52.txt",
+    "reading": "reading_cover52.md",
+    "translation": "translation_cover52.md",
+    "language": "he",
+    "state": "not prose",
+    "cipher_words": 3,
+    "holes": 2,
+    "note": "A label of three words: a Hebrew greeting, whose first word is damaged, and one word that is spelled out but not explained.",
+    "summary": "Peace to you (shalom lachem), and the unexplained word Arssenuum."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "model": "de-1640s",
+   "file": "validation.tsv",
+   "tokens": 310,
+   "types": 36,
+   "tokens_per_type": 8.61,
+   "score": -2.518,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.57,
+     "sd": 0.631,
+     "max": -5.23,
+     "z": 6.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.511,
+     "sd": 0.07,
+     "max": -3.419,
+     "z": 14.2,
+     "p": 0.1429
+    }
+   },
+   "power": -3.08,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.518; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -3.08"
+  }
+ }
+}

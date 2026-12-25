@@ -7,7 +7,7 @@ def norm(s):
     return re.sub(r'([a-z])\1+',r'\1',s)
 def lexicon(minlen):
     c=collections.Counter()
-    for f in glob.glob('/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/estense-testi-1630/doglio/2*_djvu.txt'):
+    for f in glob.glob('$WORK/doglio/2*_djvu.txt'):
         for w in norm(open(f,encoding='utf8',errors='ignore').read()).split(): c[w]+=1
     return {w for w,n in c.items() if n>=5 and len(w)>=minlen and '?' not in w}
 def key(path):

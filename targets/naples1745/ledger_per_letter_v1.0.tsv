@@ -1,0 +1,71 @@
+# Per-letter S/E/N ledger, BL Add MS 20620. Parsed by script from the stamped score files named in source_file; nothing typed. Rows with figure_of_record = no are later tests, not results. Training letters carry no figure (circular). Pooled figures are not given: per-letter figures bind.
+record	system	key	role	figure_of_record	units	S	E	N	per_unit_S	whole_word_S	per_unit_vs_65	whole_word_vs_65	source_file	note
+R8140	A	A v1.0	held-out	yes	163	150	0	13	150/163 = 92.0%	149/163 = 91.4%	pass	pass	work/S2_01/D1_decode/score_v1.0.txt	
+R8137	A	A v1.0	held-out	yes	145	129	0	16	129/145 = 89.0%	110/145 = 75.9%	pass	pass	work/S2_01/D1_decode/score_v1.0.txt	
+R8130	A	A v1.0	held-out	yes	248	225	1	22	225/248 = 90.7%	174/248 = 70.2%	pass	pass	work/S2_01/D1_decode/score_v1.0.txt	
+R8102	A	A v1.0	held-out	yes	22	20	0	2	20/22 = 90.9%	16/22 = 72.7%	pass	pass	work/S2_01/D1_decode/score_v1.0.txt	R8102 two-line fragment only
+R8119	A	A v1.0	held-out	yes	818	633	0	185	633/818 = 77.4%	296/818 = 36.2%	pass	FAIL	work/S2_02/D1_decode/score_v1.0.txt	
+R8125	A	A v1.0	held-out	yes	637	552	6	79	552/637 = 86.7%	313/637 = 49.1%	pass	FAIL	work/S2_02/D1_decode/score_v1.0.txt	
+R8127	A	A v1.0	held-out	yes	909	788	5	116	788/909 = 86.7%	450/909 = 49.5%	pass	FAIL	work/S2_02/D1_decode/score_v1.0.txt	
+R8129	A	A v1.0	held-out	yes	946	825	11	110	825/946 = 87.2%	465/946 = 49.2%	pass	FAIL	work/S2_02/D1_decode/score_v1.0.txt	
+R8135	A	A v1.0	held-out	yes	433	406	3	24	406/433 = 93.8%	301/433 = 69.5%	pass	pass	work/S2_02/D1_decode/score_v1.0.txt	
+R8131	A	A v1.0	held-out	yes	353	291	1	61	291/353 = 82.4%	173/353 = 49.0%	pass	FAIL	work/S2_02/D1_decode/score_v1.0.txt	
+R8133	A	A v1.0	held-out	yes	263	200	2	61	200/263 = 76.0%	133/263 = 50.6%	pass	FAIL	work/S2_03a/D1_decode/score_v1.0.txt	
+R8136	A	A v1.0	held-out	yes	204	146	3	55	146/204 = 71.6%	102/204 = 50.0%	pass	FAIL	work/S2_03a/D1_decode/score_v1.0.txt	
+R8139	A	A v1.0	held-out	yes	310	220	3	87	220/310 = 71.0%	86/310 = 27.7%	pass	FAIL	work/S2_03a/D1_decode/score_v1.0.txt	
+R8138	A	A v1.0	held-out	yes	463	328	3	132	328/463 = 70.8%	171/463 = 36.9%	pass	FAIL	work/S2_03a/D1_decode/score_v1.0.txt	
+R8134	A	A v1.0	held-out	yes	519	384	2	133	384/519 = 74.0%	257/519 = 49.5%	pass	FAIL	work/S2_03a/D1_decode/score_v1.0.txt	
+R8132	A	A v1.0	held-out	yes	290	263	1	26	263/290 = 90.7%	159/290 = 54.8%	pass	FAIL	work/S2_03a/D1_decode/score_v1.0.txt	
+R8133	A	A v1.1	held-out test of v1.1	no	258	208	3	47	208/258 = 80.6%	157/258 = 60.9%	pass	FAIL	work/S2_03a/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8136	A	A v1.1	held-out test of v1.1	no	202	154	3	45	154/202 = 76.2%	122/202 = 60.4%	pass	FAIL	work/S2_03a/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8139	A	A v1.1	held-out test of v1.1	no	306	266	6	34	266/306 = 86.9%	194/306 = 63.4%	pass	FAIL	work/S2_03a/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8138	A	A v1.1	held-out test of v1.1	no	455	369	5	81	369/455 = 81.1%	303/455 = 66.6%	pass	pass	work/S2_03a/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8134	A	A v1.1	held-out test of v1.1	no	506	407	2	97	407/506 = 80.4%	347/506 = 68.6%	pass	pass	work/S2_03a/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8132	A	A v1.1	held-out test of v1.1	no	290	283	1	6	283/290 = 97.6%	264/290 = 91.0%	pass	pass	work/S2_03a/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8111	A	A v1.0	held-out	yes	599	402	1	196	402/599 = 67.1%	121/599 = 20.2%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8110	A	A v1.0	held-out	yes	497	363	0	134	363/497 = 73.0%	135/497 = 27.2%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8109	A	A v1.0	held-out	yes	261	192	1	68	192/261 = 73.6%	55/261 = 21.1%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8108	A	A v1.0	held-out	yes	499	394	1	104	394/499 = 79.0%	194/499 = 38.9%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8105	A	A v1.0	held-out	yes	445	342	3	100	342/445 = 76.9%	124/445 = 27.9%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8104	A	A v1.0	held-out	yes	541	399	2	140	399/541 = 73.8%	136/541 = 25.1%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8103	A	A v1.0	held-out	yes	454	324	1	129	324/454 = 71.4%	101/454 = 22.2%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8102	A	A v1.0	held-out	yes	300	226	0	74	226/300 = 75.3%	77/300 = 25.7%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8101	A	A v1.0	held-out	yes	531	391	0	140	391/531 = 73.6%	126/531 = 23.7%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8099	A	A v1.0	held-out	yes	602	429	3	170	429/602 = 71.3%	97/602 = 16.1%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8098	A	A v1.0	held-out	yes	281	226	1	54	226/281 = 80.4%	79/281 = 28.1%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8096	A	A v1.0	held-out	yes	357	254	3	100	254/357 = 71.1%	56/357 = 15.7%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8095	A	A v1.0	held-out	yes	395	276	2	117	276/395 = 69.9%	62/395 = 15.7%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8094	A	A v1.0	held-out	yes	445	328	3	114	328/445 = 73.7%	94/445 = 21.1%	pass	FAIL	work/S2_03b/D1_decode/score_v1.0.txt	
+R8111	A	A v1.1	held-out test of v1.1	no	565	447	4	114	447/565 = 79.1%	265/565 = 46.9%	pass	FAIL	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8110	A	A v1.1	held-out test of v1.1	no	470	387	3	80	387/470 = 82.3%	282/470 = 60.0%	pass	FAIL	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8109	A	A v1.1	held-out test of v1.1	no	245	220	6	19	220/245 = 89.8%	132/245 = 53.9%	pass	FAIL	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8108	A	A v1.1	held-out test of v1.1	no	484	434	1	49	434/484 = 89.7%	345/484 = 71.3%	pass	pass	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8105	A	A v1.1	held-out test of v1.1	no	445	401	6	38	401/445 = 90.1%	303/445 = 68.1%	pass	pass	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8104	A	A v1.1	held-out test of v1.1	no	519	418	6	95	418/519 = 80.5%	291/519 = 56.1%	pass	FAIL	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8103	A	A v1.1	held-out test of v1.1	no	436	377	3	56	377/436 = 86.5%	289/436 = 66.3%	pass	pass	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8102	A	A v1.1	held-out test of v1.1	no	293	253	2	38	253/293 = 86.3%	203/293 = 69.3%	pass	pass	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8101	A	A v1.1	held-out test of v1.1	no	519	438	1	80	438/519 = 84.4%	343/519 = 66.1%	pass	pass	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8099	A	A v1.1	held-out test of v1.1	no	581	478	7	96	478/581 = 82.3%	248/581 = 42.7%	pass	FAIL	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8098	A	A v1.1	held-out test of v1.1	no	277	246	2	29	246/277 = 88.8%	184/277 = 66.4%	pass	pass	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8096	A	A v1.1	held-out test of v1.1	no	336	263	8	65	263/336 = 78.3%	120/336 = 35.7%	pass	FAIL	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8095	A	A v1.1	held-out test of v1.1	no	373	289	8	76	289/373 = 77.5%	187/373 = 50.1%	pass	FAIL	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8094	A	A v1.1	held-out test of v1.1	no	430	343	7	80	343/430 = 79.8%	235/430 = 54.7%	pass	FAIL	work/S2_03b/D2_decode_v1.1_heldout/score_v1.1.txt	
+R8124	A	A v1.1	held-out	yes	474	449	1	24	449/474 = 94.7%	401/474 = 84.6%	pass	pass	work/S2_03c/D1_decode_v1.1/score_v1.1.txt	
+R8123	A	A v1.1	held-out	yes	475	422	6	47	422/475 = 88.8%	371/475 = 78.1%	pass	pass	work/S2_03c/D1_decode_v1.1/score_v1.1.txt	
+R8122	A	A v1.1	held-out	yes	338	316	4	18	316/338 = 93.5%	281/338 = 83.1%	pass	pass	work/S2_03c/D1_decode_v1.1/score_v1.1.txt	
+R8120	A	A v1.1	held-out	yes	500	413	8	79	413/500 = 82.6%	307/500 = 61.4%	pass	FAIL	work/S2_03c/D1_decode_v1.1/score_v1.1.txt	
+R8118	A	A v1.1	held-out	yes	228	191	3	34	191/228 = 83.8%	139/228 = 61.0%	pass	FAIL	work/S2_03c/D1_decode_v1.1/score_v1.1.txt	
+R8117	A	A v1.1	held-out	yes	344	304	2	38	304/344 = 88.4%	251/344 = 73.0%	pass	pass	work/S2_03c/D1_decode_v1.1/score_v1.1.txt	
+R8116	A	A v1.1	held-out	yes	273	248	3	22	248/273 = 90.8%	228/273 = 83.5%	pass	pass	work/S2_03c/D1_decode_v1.1/score_v1.1.txt	
+R8115	A	A v1.1	held-out	yes	250	215	3	32	215/250 = 86.0%	160/250 = 64.0%	pass	FAIL	work/S2_03c/D1_decode_v1.1/score_v1.1.txt	
+R8114	A	A v1.1	held-out	yes	361	301	4	56	301/361 = 83.4%	222/361 = 61.5%	pass	FAIL	work/S2_03c/D1_decode_v1.1/score_v1.1.txt	
+R8113	A	A v1.1	held-out	yes	272	209	3	60	209/272 = 76.8%	182/272 = 66.9%	pass	pass	work/S2_03c/D1_decode_v1.1/score_v1.1.txt	
+R8128	A	A v1.1	held-out	yes	609	561	2	46	561/609 = 92.1%	489/609 = 80.3%	pass	pass	work/S2_03c/D1_decode_v1.1/score_v1.1.txt	
+R8107	A	A v1.1	held-out	yes	216	159	4	53	159/216 = 73.6%	126/216 = 58.3%	pass	FAIL	work/S2_04/D1_decode/score_v1.1.txt	
+R8092	A	A v1.1	held-out	yes	201	105	3	93	105/201 = 52.2%	80/201 = 39.8%	FAIL	FAIL	work/S2_04/D1_decode/score_v1.1.txt	
+R8091	A	A v1.1	held-out	yes	578	405	6	167	405/578 = 70.1%	312/578 = 54.0%	pass	FAIL	work/S2_04/D1_decode/score_v1.1.txt	
+R8090	A	A v1.1	held-out	yes	77	73	0	4	73/77 = 94.8%	70/77 = 90.9%	pass	pass	work/S2_04/D1_decode/score_v1.1.txt	
+R8121	B/C	B/C v1.0	held-out	yes	353	328	10	15	328/353 = 92.9%	303/353 = 85.8%	pass	pass	work/S2_BC/D2_decode/score_v1.0.txt	
+R8141	B/C	B/C v1.0	held-out	yes	526	490	2	34	490/526 = 93.2%	398/526 = 75.7%	pass	pass	work/S2_BC/D2_decode/score_v1.0.txt	
+R8126	B/C	B/C v1.0	held-out	yes	357	336	7	14	336/357 = 94.1%	282/357 = 79.0%	pass	pass	work/S2_BC/D2_decode/score_v1.0.txt	
+# AI-checked; no person has checked this by hand.

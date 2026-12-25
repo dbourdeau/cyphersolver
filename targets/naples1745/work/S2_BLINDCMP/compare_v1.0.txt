@@ -1,0 +1,35 @@
+== R8130 (whole letter)
+  blind digits=602  held-out digits=603  aligned columns=604
+  identical=600  substitutions=1  blind-only=1  held-out-only=2  edit distance=4
+  check: identical+subs+blind-only = 600+1+1 = 602 (= blind 602); identical+subs+held-only = 600+1+2 = 603 (= held 603)
+  agreement = identical / aligned columns = 600/604 = 99.34%
+   d01 B  blind[208]=4  held[]=-   ctx blind ..2626594481614..  held ..0262659481614..
+   d02 H  blind[]=-  held[415]=0   ctx blind ..8215265060488..  held ..2152650606048..
+   d03 H  blind[]=-  held[416]=6   ctx blind ..8215265060488..  held ..1526506060488..
+   d04 S  blind[490]=1  held[491]=7   ctx blind ..6172141773150..  held ..6172147773150..
+== R8137 (whole letter)
+  blind digits=353  held-out digits=353  aligned columns=354
+  identical=349  substitutions=3  blind-only=1  held-out-only=1  edit distance=5
+  check: identical+subs+blind-only = 349+3+1 = 353 (= blind 353); identical+subs+held-only = 349+3+1 = 353 (= held 353)
+  agreement = identical / aligned columns = 349/354 = 98.59%
+   d01 H  blind[]=-  held[22]=7   ctx blind ..0514772073818..  held ..5147727073818..
+   d02 B  blind[196]=1  held[]=-   ctx blind ..6768141146617..  held ..2676814446617..
+   d03 S  blind[197]=1  held[197]=4   ctx blind ..7681411466172..  held ..6768144466172..
+   d04 S  blind[259]=8  held[259]=7   ctx blind ..5166768177707..  held ..5166767177707..
+   d05 S  blind[292]=1  held[292]=4   ctx blind ..6771441148724..  held ..6771444148724..
+== R8140 (whole letter)
+  blind digits=408  held-out digits=407  aligned columns=408
+  identical=404  substitutions=3  blind-only=1  held-out-only=0  edit distance=4
+  check: identical+subs+blind-only = 404+3+1 = 408 (= blind 408); identical+subs+held-only = 404+3+0 = 407 (= held 407)
+  agreement = identical / aligned columns = 404/408 = 99.02%
+   d01 S  blind[57]=3  held[57]=4   ctx blind ..2950323717295..  held ..2950324717295..
+   d02 S  blind[163]=6  held[163]=0   ctx blind ..7243736517262..  held ..7243730617262..
+   d03 S  blind[164]=5  held[164]=6   ctx blind ..2437365172622..  held ..2437306172622..
+   d04 B  blind[407]=2  held[]=-   ctx blind ..75162622..  held ..07516262..
+== R8102 (fragment located in blind stream at digits 271-330 of 717)
+  blind digits=60  held-out digits=59  aligned columns=60
+  identical=59  substitutions=0  blind-only=1  held-out-only=0  edit distance=1
+  check: identical+subs+blind-only = 59+0+1 = 60 (= blind 60); identical+subs+held-only = 59+0+0 = 59 (= held 59)
+  agreement = identical / aligned columns = 59/60 = 98.33%
+   d01 B  blind[47]=1  held[]=-   ctx blind ..4024821380616..  held ..2402482380616..
+== ALL FOUR: blind=1423 held=1422 identical=1412 subs=7 blind-only=4 held-only=3; agreement 1412/1426 = 99.02%

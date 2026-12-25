@@ -11,7 +11,7 @@ holes every few words, so the letter cannot be built into sentences. Class now n
 
 Split on 14 Oct 2026 from `wod1568` under the one-key rule (George Lasry, 14 Oct 2026): one entry per key. The old entry
 (catalogue 97) joined three systems on the leaves Add MS 4136 ff. 32–33. This folder keeps **Throckmorton's own letter
-in his Cipher 1**. The marginal word-sign code on the same leaf is a different cipher, with its own page
+in his Cipher 1**. The margin of the same leaf is this letter again in a consonant shorthand (issue #3646, 24 Dec 2026), a different system, with its own page
 ([`targets/throck1559margin/`](../throck1559margin/), docs/throck1559margin.html), and so is John Wood's 1568 line on
 f. 33 ([`targets/wod1568/`](../wod1568/), docs/wod1568.html). The images (`img/`, git-ignored) stay in the main
 checkout `targets/wod1568/img/` (`IMG_R2988_I20714_P.jpg`, Tomokiyo's key attachment `DOC_2988_*.png`).
@@ -29,7 +29,7 @@ Tomokiyo only says the key deciphers it).
   majesty> [will] be desirous to be further informed thereof ... convenient to put in writing the [whole?]
   discourse of ...". Lines 6-15 were sign transcriptions only, line 16 not transcribed.
 - The starred insertion in the main text is on line 13, after "z ⊥ k v 5 1 H x 3". The left-margin `*` note
-  keys to it; the note itself is written in the margin word code (throck1559margin).
+  keys to it; the note itself is written in the shorthand of the margin (throck1559margin).
 
 **Main letter (Cipher 1), read.** Re-cut at the measured line centres (y = 812, 910, …, 2220), the whole block
 decrypts with Tomokiyo's key after these corrections: x and υ = i; y = f/h; z = m; ρ = d/t; ∫t = w; Q = *be*;
@@ -95,11 +95,52 @@ outside blocker.
   original with its decipherment would settle the look-alike letters and the open code signs, and the abstract can be
   compared with the reading line by line once it is opened from a host this session can reach.
 
+## 22 Dec 2026: 20 sign labels corrected in `texts/R2988_signs.tsv`
+
+**Source.** One reading by the contributor (Brice Dudout) on a sheet of sign tiles cut from the DECODE image: for each
+tile they picked, from examples of the same hand, the sign it shows. Expected reading not seen before. The sheet (its
+sites, choices and expected answers) was prepared by an AI that knew the reading, so this is a check on the labels, not
+separate proof of them. The same person had been shown an earlier sheet the same day, without the crossed sign among
+the choices, and had answered "none" for eight of these sites. No image is in the repository.
+
+**Result.** Four control tiles: 4 of 4 as expected. 21 questioned sites: 20 answered with the expected sign, so the old
+label was wrong there. The other, l. 6 *considering* (`x:d`), was answered x, which is the label: unchanged and still
+counted. The new label `α` is the crossed, looped sign (value d; probably Tomokiyo's ℘ = d, not checked against the
+table); `b36_throck.py` gains that one entry.
+
+| line | word | old label | new label |
+|---|---|---|---|
+| 6 | knowledge | ρ:d | α |
+| 7 | iudged | ρ:d | α |
+| 7 | dispatche | π:h | ⊓ |
+| 8 | of | L:f | ⊏ |
+| 8 | he | π:h | ⊓ |
+| 9 | side | ρ:d | α |
+| 9 | sundry | 9:u | q |
+| 9 | sundry | ρ:d | α |
+| 10 | deserud | ρ:d | α |
+| 10 | considered | ρ:d | α |
+| 10 | rewarded | ρ:d | α |
+| 11 | and | ρ:d | α |
+| 11 | lady | ⊥:a | ┘ |
+| 12 | bin | μ:b | M |
+| 12 | to (first sign) | ┘:o | ⊥ |
+| 12 | to (second sign) | ϱ:t | 9 |
+| 13 | and | ρ:d | α |
+| 14 | command | ┘:o | ⊥ |
+| 14 | and | ρ:d | α |
+| 14 | beseche | μ:b | M |
+
+**Effect.** Replayed with `research/reading_audit/b36_throck.py`, the decoded lines are identical: no word and no letter
+value changes. Look-alike choices go from 30 of 496 (6.05%) to 10 of 496 (2.02%), as the contributor's measure. The
+class is unchanged (not read): the open code signs and the lack of any text to compare with remain, and any change of
+class is for review. Not examined: the other ten look-alikes, and signs outside lines 5-15.
+
 ## Remaining gaps
 
-- 10 July letter, 30 of 496 letters of lines 5-15 rest on look-alike choices (6%, above 3%) - blocker: not-attempted; test on the sibling letters R2986/R2987 (9 July) and R2990 (13 July) against Forbes I pp. 157-160 whether ρ serves for both d and t (a key homophone, not a look-alike) and confirm q̄ hath, ō good, ġ letters; or compare the R.O. original with its contemporary decipherment (TNA, State Papers Foreign; CSP For. Eliz. i no. 969, reported in #1766), not online
+- 10 July letter, 10 of 496 letters of lines 5-15 still rest on look-alike choices (2.02%, contributor's measure after the 22 Dec label corrections; 6.05% before) - blocker: not-attempted; they are 7:g (2), 7:p, 1:p, x:y (3), ⊥:c, μ:b (l. 7) and x:d (l. 6): compare with the sibling letters R2986/R2987 (9 July) and R2990 (13 July) against Forbes I pp. 157-160, or with the R.O. original and its contemporary decipherment (TNA, State Papers Foreign; CSP For. Eliz. i no. 969, reported in #1766), not online
 - 10 July letter, code signs 1̲ k̲ (l. 6), ť (l. 5), r̲ (l. 8), v̲ (l. 14), ℓ̄ (l. 15) and the groups `i б υ` (l. 4), `L T 8` (l. 2) - blocker: no-key-material; not in Tomokiyo's key list (r̲ is *then* there and does not fit), one context each; #1766 proposes from the calendared abstract ť = not, 1̲ k̲ = such things, V = can and T = by with 8 a null in l. 2 (sense, not values); the R.O. decipherment would fix them
-- 10 July letter, the starred note keyed to line 13 - blocker: no-key-material; it is in the margin word code (throck1559margin, a different system, no key)
+- 10 July letter, the starred note keyed to line 13 - blocker: open-codes; it is in the consonant shorthand of the margin (throck1559margin, a different system, decoded in part)
 - closed 23 Oct 2026 (b36): lines 6-15 decoded, not read (holes every few words) - re-transcribed and decoded with the key's code list, now a partial reading in sentences; the "illegible" spans were crop overlaps, re-cut at measured line centres; five of the twelve old open codes are in the key (б̄ have, r̄ had, g̲ so, ξ your Majesty, ḟ upon), q̄ and ō read from sense
 
 ## Escalation

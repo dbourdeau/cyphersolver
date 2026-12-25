@@ -17,13 +17,13 @@ de S. E. mesme. On sçaura pour cela que le mareschal de la Meilleraye a esté p
 troupes, munitions de guerre et generalement toutes les autres choses qui luy seroient necessaires pour ce
 siege. Ces termes generaux, particulierement sur le fait des munitions de guerre, qui dependent de sa charge de
 grand Maistre de l'artillerie, luy ont confirmé la pensée qu'il a tousjours eu que **S.E.
-entre[?p]rand tout à faict sur sa charge**, dont il a eu toute certitude en cent rencontres, **S.E.
+entreprand tout à faict sur sa charge**, dont il a eu toute certitude en cent rencontres, **S.E.
 ayant ordonné en sa presence** mesmes de l'achapt de poudres, voitures de canons et de toutes autres munitions;
 **et hier** mesmes encores en sa presence il envoya **le sieur [?] [?Tallon]** avec de l'argent pour faire
 venir **de Cadillac** six pieces de canon qui ont esté envoyées par la ville de Tholouse, **ce qui le mit dans
 un chagrin** qui sera veu cy-après. De plus, ny avant que **le Roy fust en** pays ny depuis, **S.E.
 ne l'a point consulté** sur tout ce qui estoit necessaire pour ce siege; il l'a asseuré seulement qu'il auroit
-12000 hommes effectifs et tout le reste de ce qui luy seroit necessaire. Adjoustez à cela **l'ad[?v]is** que
+12000 hommes effectifs et tout le reste de ce qui luy seroit necessaire. Adjoustez à cela **l'advis** que
 beaucoup de gens luy ont **donné que S.E. [?se] [?deffioit] de luy**, et qu'il avoit envoyé Messieurs **de
 Palluau et du Plessis [?Belliere]** pour **l'observer et** mesmes pour **[?l'arrester]**, et son humeur
 naturellement deffiante: on pourra juger facilement quels effectz toutes ces choses ont produit sur son esprit.
@@ -49,7 +49,7 @@ avoient esté entrepris par Charles Quint [...]
 **p. 100.** Il promit pourtant, avant se separer, de travailler à remettre son esprit en bonne assiete, et alla
 le trouver pour cela. S. E. le suivist incontinant après pour perfectionner l'oeuvre. Mais comme ilz ne
 s'esclaircissent pas sur le fondz de leur chagrin, qui est tousjours la charge d'artillerie, et qu'ilz sont l'un
-et l'autre deffiens au dernier point, et que **S.E. ne peust cesser sa [?banque]**, leur accommodement
+et l'autre deffiens au dernier point, et que **S.E. ne peust cesser sa banque**, leur accommodement
 ne durera pas longtemps. [...]
 
 A present **S.E. ne parle plus par pistolles** quand il faut des gratiffications, mais seulement

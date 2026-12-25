@@ -1,6 +1,9 @@
 # A Swedish cipher letter in Queen Christina's Azzolino collection, Rome, received 13 Aug 1670: two-digit simple substitution, key recovered blind (Riksarkivet K 419, R0003795 image 291)
 
-Status: read in part, open avenues (key recovered ciphertext-only; 12 previously open chains settled on the 2,528 px scan on 17 Dec 2026, raising the strict count from 166/184 = 90.2% to 178/184; the review of 21 Dec 2026 compared them and four more chains with the scan and set the count at 177/184 = 96.2%, 7 holes)
+Status: read, 176 of 184 cipher words (95.7%), 8 holes, all blocked from outside; key recovered from ciphertext-only (recount of 22 Dec 2026)
+
+Count history: 166/184 (11 Dec 2026), 178/184 (17 Dec, 12 chains settled on the 2,528 px scan), 177/184 (review of 21 Dec), 176/184 (22 Dec,
+see "22 Dec 2026" below). Earlier sections keep the figure of their day.
 
 Stockholm, Riksarkivet, Azzolinosamlingen, K 419 (Nr 26), *Lettres de Texeira I* (1657-1680), image series R0003795, image
 291 (one page; 292 blank). Endorsed "Rom praes. 13 Augusti 1670". A Swedish letter: nine lines of clear text ("K. broder
@@ -81,7 +84,7 @@ The repository: no catalogue entry, lead or target for R0003795 or K 419 image 2
 The Riksarkivet papers sweep of November 2026 (`research/sweep_2026-11-11_riksarkivet_papers/README.md`) paged K 419 on
 images 2-228 only and found them clear; image 291 was not reached. Catalogue entry 1172 (Texeira's partly ciphered
 letters of 1672 in Montpellier H 258) is another affair. His print search was not re-run: archive.org, where his OCR
-texts are, is refused by this session's network. DECODE (login), Tomokiyo and Lasry not searched here.
+texts are, is refused by this session's network. Tomokiyo and Lasry not searched here. DECODE searched on 22 Dec 2026: the summary list of all 10,106 records, and the full record of each of the 230 from Swedish holdings, for Azzolino, Texeira, Christina, K 419, R0003795 and the years 1669-1670. Only key sheets came up (R4300, a key sheet with Christina as sender); no record of this letter.
 
 ## 17 Dec 2026 full-resolution image re-read (2,528 px scan `R0003795_00291.jpg`)
 
@@ -109,7 +112,7 @@ Seven holes remain (kept strictly as holes in `reading.txt` and `replay/count.ou
 - `27.4` *hiälö* (`29 35 13 43 57`, a writer's slip for *hiälp*, `97`)
 - `28.1` *con_actet* (brown ink smudge covers `85` (`r`) in *contractet*; kept conservatively as hole)
 
-Strict count (`replay/count.out`, `verify_replay.py`): **177 of 184 cipher words read (96.2%), 7 holes**.
+Strict count after the review of 21 Dec 2026: 177 of 184 cipher words read (96.2%), 7 holes; superseded on 22 Dec 2026 (176 of 184).
 
 ## 21 Dec 2026: image comparison in the review of PR #2620
 
@@ -121,32 +124,68 @@ blot over the pair before the last `1`, and `71` (*ifrån*) fits, so it stays re
 were not compared again. `transcription.txt` is the contributor's corpus D and keeps its old digits for these chains; the
 corrected digits are in the notes of `reading.txt`.
 
+## 22 Dec 2026: recount, volume paged, class set
+
+- **Recount.** All 21 cipher lines were read again on the full-size scan (AI agent), and every chain that corpus D marks unsure was
+  compared digit by digit. The digits agree with the reading except in two words: `10.11` ends 85 31, *giöra* (D 21, *giöre*), and
+  `27.2` is 61 35 13 71 31 85 21, *tiänare* (D 21 for 31, *tiänere*). Neither changes the count.
+- **`19.1` *maintinerat* becomes a hole.** In 85 3_ 61 the second digit is wholly under an ink blot. 31 (a) gives the word, but a letter
+  supplied inside a word is a hole under the read bar, as for `28.1`. `10.2` (353127, the 5 and the second 3 visible beside the
+  flourish) and `25.3` (the tail of the 7 shows under the blot) are legible and stay read. **176 of 184 words, 95.7%, 8 holes.**
+- **Files.** `transcription_checked.txt` (corpus D with the checked digits), `decryption.txt` (unedited key output), both from
+  `replay/make_checked.py`; `reading_sv.md` (running text and the clear opening). `docs/_replay.py`: 181 of 188 words exact, 7 marked, none
+  unmarked (it counts the five words broken at a line end as two each and leaves out the deleted one).
+- **Support from outside the solve.** The solver used 132 chains. Of the 57 others (47 with an unsure or illegible digit, 9 other dotted
+  groups, 1 missing from D), 51 give Swedish words or the abbreviations of the clear text with the unchanged key. Their digits were settled
+  with the sense known, so this is support, not a blind test. No held-out test was made.
+- **K 419 paged to the end.** Images 229-494 opened as contact sheets (700 px downloads; 495 is the end card): Spanish, French,
+  German and Italian letters and accounts, all clear. Image 291 is the only cipher page, and no page is a decipherment of it. With the sweep of
+  November 2026 (images 2-228) the whole volume has been looked at. A few numbers inside a clear line could be missed at that size.
+- **Known keys.** All number keys in this repository with at least ten of the 25 pairs (532 key files) were compared: the best agrees on 5 of
+  21 pairs, and Christina's Italian table of 1672 (`delmonte1672`) on 1 of 18. Bildt's *cifra piccola* has nulls and Italian syllables, by the
+  contributor's print check, so it is another kind of key; it was not compared pair by pair.
+- **Print.** Web searches for the letter, Texeira, the Governor-General and Sparre found nothing. The HCPortal AI register has no such
+  item. Nygren's inventory (1923) and *Handlingar rörande Skandinaviens historia* were not seen; for DECODE see Prior art (searched 22 Dec 2026, no record).
+- **Class.** Over the 95% bar, with no gap left that work on this page or volume could close: read. The people stay unidentified; that is a
+  question about the letter, not a hole in the text.
+- **Image rights.** The IIIF manifest of R0003795 carries the Public Domain Mark, as for `orlyk1713` and `marinus1641`, so a crop is on the page.
+
+Close call (claims review, 22 Dec 2026): in 25.3 *ifrån* the ninth digit is overwritten; a tail below the ink shows 7, an arc above it looks like a 6
+(61 would give *ifråt*). Kept as read. As a hole the count is 175 of 184, 95.1%. All digits of 10.6 *saker* are visible on the full-size scan, so
+the brackets in the entry of 11 Dec no longer apply.
+
 ## Remaining gaps
 
-- 5 illegible, smudged or miswritten words (`24.2` ink-cancelled chain, `28.1` brown smudge over `85` in *contractet*, and the writer's slips `12.2` *radlr* for *rader*, `20.5` *lid* for *wid*, `27.4` *hiälö* for *hiälp*) - blocker: illegible; checked on the 2,528 px scan.
-- 2 remaining minor word holes (`10.9` single-occurrence pair `25` in *excellentu*, `24.8` *befodrat*) - blocker: workable; pair `25` needs a second letter in the same table.
-- Writer, addressee, Governor-General, and Erik Sparre identification, plus print search (Nygren 1923, *Handlingar rörande Skandinaviens historia*, DECODE) - blocker: workable; remaining K 419 images `229-495` not yet swept for siblings.
-- Human palaeographic confirmation of the 177/184 (96.2%) reading - blocker: workable; the re-read of 17 Dec 2026 and the review of 21 Dec 2026 were both made by AI agents (no human eye-check).
+- 2 words under blots or a deletion: `24.2` (six digits struck out by the writer) and `19.1` *maintinerat* (one digit under a blot) - blocker: illegible; checked on the full-size scan.
+- `28.1` *contractet* (a blot on the 8 of 85) - blocker: illegible; checked on the full-size scan.
+- 4 words the writer misspelled in cipher: `12.2` *radlr* for *rader*, `20.5` *lid* for *wid*, `24.8` *befodrat* for *befordrat*, `27.4` *hiälö* for *hiälp* - blocker: too-short; the digits are clear except in `12.2` (43 or 83, see the second readings of 23 Dec 2026), and there is no second copy to correct them from.
+- `10.9` *excellentu*: pairs 49 and 25 occur only here - blocker: too-short; no other page of the volume uses the table.
 
-## Open avenues
+## Open questions
 
-- Page through the remaining images of Riksarkivet K 419 (`229-495`) to locate sibling cipher letters in the same two-digit table (which can also confirm pair `25` in *excellentu* and identify writer and addressee).
-- Compare the 25-pair odd-second-digit table against Bildt's *cifra piccola* (1666-1668) and check Nygren (1923), *Handlingar rörande Skandinaviens historia*, and DECODE for prior publication or archival keys.
-- Complete a human eye-check of the 12 newly settled chains and of `11.5` *hwad*, `20.5`, `27.4` and `28.1` *contractet* (the maintainers' `reading_review` of 21 Dec 2026 is by an AI agent).
+- Who wrote the letter, and to whom. The writer calls the addressee in Rome "K. broder", is bound to Queen Christina by an oath, and
+  answers to her Governor-General. A lead only: on images 308-310 a Texeira letter of 1676 is addressed to "Andres de Broborgen",
+  the Queen's secretary in Rome, and speaks of that secretary's brothers.
+- Which Governor-General and which Erik Sparre. By the contributor's print check, Arckenholtz (vol. III) says that in 1668 Christina replaced
+  Seved Bååt by a senator Kruus as Governor-General. Not checked here.
+- Nygren 1923, *Handlingar rörande Skandinaviens historia* and DECODE; and a check of the reading by a person.
 
 ## Escalation
 
-- [ ] siblings: the other letters of K 419 (images 229-495 not paged by the sweep) for more letters in this table.
-- [ ] clear-pages: none known; the clear opening of the same page used only for the abbreviations *k.b.* and *gen goww*.
-- [ ] known-keys: none compared (Bildt's cifra piccola of 1666-1668 named by the contributor, not compared).
-- [ ] print: his search only, not re-run.
-- [x] key-rebuild: not needed for the 25 pairs in use; 25 has one occurrence.
-- [x] retry: 17 Dec 2026 10x zoom image re-read settled 12 of the 18 holes (`12.6, 12.10-13.1, 16.5, 17.7, 18.1, 21.3, 23.2, 25.10, 26.1, 26.3, 26.4, 29.2`) and gave 178/184 via `replay/make_reading.py` and `verify_replay.py`; 177/184 (96.2%) after the review of 21 Dec 2026.
+- [x] siblings: K 419 images 229-494 paged on 22 Dec 2026 (2-228 in November): no other page in cipher.
+- [x] clear-pages: no page of the volume is a clear copy or decipherment; the clear opening of the same page is not one.
+- [x] known-keys: 532 number keys of the repository compared, best 5 of 21 pairs; `delmonte1672` 1 of 18.
+- [x] print: the contributor's search (Arckenholtz I-IV, Bildt 1899 and 1906) and web searches of 22 Dec 2026: nothing. Nygren 1923 is on paper only.
+- [x] key-rebuild: 23 of 25 pairs fixed; 49 (x) and 25 occur once each, both in *Excellentz* (10.9).
+- [x] retry: the scan re-read on 17, 21 and 22 Dec 2026.
 
 ## Transcription doubts
 
-- chain 10.2 (`3_127`) - read: iag (35 31 27); checked: image (opened here, 11 Dec 2026, 2,528 px), decode; not in D, half
+- chain 10.2 (`3_127`) - read: iag (35 31 27); checked: image (11 and 22 Dec 2026, 2,528 px), decode; not in D, half
   under the flourish of the clear line above; counted as read
+- chain 10.11 (`27355785?21`) - read: giöra (`2735578531`); checked: image, decode (22 Dec 2026); counted as read
+- chain 19.1 (`6731357161357121853#61`) - read: maintiner_t, one digit under a blot; checked: image, decode (22 Dec 2026); counted as a hole
+- chain 27.2 (`613513712?18521`) - read: tiänare (`61351371318521`); checked: image, decode (22 Dec 2026); counted as read
 - chain 10.6 (`77365?92155`) - read: 7731592185, saker; checked: image, decode, the table (36 and 55 are not pairs);
   counted as read
 - chain 11.5 (`29833119`) - read: hwad (`29533119`, a clear 5); checked: image, decode (21 Dec 2026); counted as read
@@ -156,10 +195,29 @@ corrected digits are in the notes of `reading.txt`.
 - 12 chains re-read at 10x zoom on 2,528 px scan (17 Dec 2026, AI vision check only; no human eye-check): `12.6` (`7121675143:` = *nembl:*), `13.1` (`77612143432161` = *stellet*), `16.5` (`15837161858343215385` = *controlewr*), `17.7` (`673571198521` = *mindre*), `18.1` (`5983676731` = *komma*), `21.3` (`59.51.` = *k.b.*), `23.2` (`235785214357972185` = *förelöper*), `25.10` (`852115836797317177` = *recompans*), `26.1` (`2161` = *et*), `26.3` (`77316753216121` = *samwete*), `26.4` (`6717776121` = *måste*), `29.2` (`35272171` = *igen*) - read: as listed; checked: image (2,528 px), decode; all 12 decode cleanly via unchanged `key.tsv` (`verify_replay.py`).
 - chains kept as holes after 10x zoom (`12.2` `8531194385` scribal *radlr*, `24.2` ink-cancelled, `28.1` brown smudge over `85` in *contractet*) - read: kept as holes; checked: image (2,528 px), decode.
 
-The other unsure chains are listed in `reading.txt`; they are taken as transcribed where the transcribed digit gives the word (decode only, not compared again with the scan).
+The other unsure chains are listed in `reading.txt`. They were compared with the scan on 22 Dec 2026 (AI agent) and agree with the word read; the digits are in
+`transcription_checked.txt`.
+
+## Second readings of 23 Dec 2026
+
+Two readers copied the cipher from the image before they opened our files. Both used AI models; no person has compared the page.
+
+- Brice Dudout (issue #3347, 10:13 UTC): page lines 15-18, 34 of 34 groups and 342 of 342 digits as in `transcription_checked.txt`.
+- Parithosh Jayanthi (issue #3385, 17:15 UTC, separate; the earlier issue was found after the copy was saved): all 21 lines, 851 of 856 pairs the same. The key was not changed.
+
+Points from #3385, looked at again on the full-size scan (AI agent, for the maintainers):
+
+- `12.2`: the fourth pair can be 83 and not 43. The faint sign has a closed upper loop and no long stem. 83 gives *rador* (lines), a word. Two
+  earlier looks had 43. The sign is not settled, so the word stays a hole and the count stays 176 of 184.
+- `13.4`, `14.2` and `30.2`: a small raised 3 stands after 29.21. It was missing in our transcription. It is probably the usual sign for a final z: *h. e(xcellent)z*.
+- `21.3`: under the black blot before 59.51. there is brown ink, a bowl and an arc, as of a 6. A group is hidden there; 67. (*m.*, "min k. b.") is possible, not certain.
+- `10.9`: 25 = z was proposed again. It occurs once, so the word stays a hole.
 
 ## Credits
 
 Viktor Kvant (Precatio), with AI agents: transcription (two readers and adjudication), the blind key, the null tests, the
 word test and the print search. The replay, the two image corrections, the word division and count, the summary and the
 statistics were made here (Claude, AI agent, for the maintainer, 11 Dec 2026).
+PR #2620 (17 Dec 2026), which settled twelve chains on the full-size scan (166 to 178), is Viktor Kvant's own. Nineteen words now read differ from
+his deposited text: those twelve, and seven corrected here (*iag*, *saker*, *giöra*, *hwad*, *pwncten* 15.4, *ifrån*, *tiänare*). The key is his, unchanged.
+The reviews of 21 and 22 Dec 2026 were made by AI agents for the maintainer; no person has checked the reading against the scan.

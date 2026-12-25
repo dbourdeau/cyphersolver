@@ -1,4 +1,4 @@
-# English translation — Letter 1, fols. 20r-21v: Willem Lodewijk of Nassau to Johann VII, [spring 1620]
+# English translation — Letter 1, fols. 20r-21v: Willem Lodewijk of Nassau to Johann VII, [dated 11/1 December 1619]
 
 Working translation, close to the text; […] = unresolved word; nomenclator signs stay in brackets.
 

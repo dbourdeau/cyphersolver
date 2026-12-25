@@ -21,14 +21,14 @@ primero deste mes havian de pagar otros xx mil ducados, allende de los otros xvi
 les rogava quisiessen pagarlos y cumplir con lo que son obligados. Respondieronme lo que antes de agora, que les
 fuessen restituydas sus tierras segun esta assentado en la dicha capitulacion. Repliqueles que las tierras estavan en
 poder del señor infante, y respondieron que quien quiera que los tuviese, vuestra magestad havia prometido
-restituyrlas. Dixeles que les [?…] [?bastar] tener los
+restituyrlas. Dixeles que les [?devia] bastar tener los
 xviij mil ducados primeros hasta que fuessen restituydas las dichas tierras, y que pagassen estos xx mil de agora.
 Replicaronme no poderlo hazer, porque ellos havian pagado y pagavan cada año mas de seys mil ducados a sus subditos
 por las dichas tierras, las quales valian mas de xv mil ducados cada año; que en restituyendolas ellos pagarian todos
 los xx mil ducados luego. De esto no pude sacarlos, ni creo jamas los pagaran si no se les restituyen las dichas
 tierras.
 
-Los desta republica han [?tenido] estos dias cartas de [?Menorami] de xxviij del passado de [?Lucerna], y escrive que
+Los desta republica han tenido estos dias cartas de [?Menorami] de xxviij del passado de [?Lucerna], y escrive que
 tenian todos los suyos que por agora yrian a servir en Francia a la parte de Picardia, y que por todo este mes no se
 podria mas campear en aquella parte y vernan a la empresa de Italia. Tambien tienen estos cartas de su embaxador que
 esta en Francia de xxvj del passado; dize que el rey de Francia yva de Bles a Paris y de alli a Picardia. Por dos vias
@@ -62,5 +62,8 @@ me han certificado esto.
   `vac` = **dicha** (v-block, before `vec` dize, `vic` dicho); and `gta`, the "recurring token" of the edition, is
   the l-sign + `ta` (es) = *les* (also *que les fue[ssen]*, l. 10). The earlier "-ron que quien Inglaterra que los"
   was this passage misread.
+- 20 Dec 2026, regraded on a 1:1 crop of the full-size DECODE image (IMG_R9635_I45364_P3, 3368 x 2410 px): *bastar*
+  (l. 12) and *tenido* (l. 21) are legible and read; the word before *bastar* is written *dema*, read *[?devia]*
+  (*deuia*, "it should suffice them"), still a hole; the name and the place stay open.
 - *[?Menorami]* is written *me|norami* across a line break: a correspondent of the Signoria, not identified.
   *[?Lucerna]* reads *delureina* (one stroke short of *Lucerna*); the Swiss levies for Picardy fit it.

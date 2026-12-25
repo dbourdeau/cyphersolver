@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "target": "krestinsky1921no499",
+  "title": "Nikolai Krestinsky (via Yuri Lutovinov) to Georgy Chicherin, Berlin to Moscow, 9 June 1921: SWET Radiogram Nr 499 declining a diplomatic appointment in favor of regional work in the Urals (CAW-WBH I.301.8.660/2 p. 83, catalogue 9193)",
+  "documents": [
+    {
+      "id": "caw-660-2-p83-cat9193",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 83",
+      "date": "1921-06-09",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 83 in I_301_8_660_2.pdf."
+      },
+      "length": {
+        "tokens": 136,
+        "distinct": 136,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=83",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 83, preserving all 136 groups verbatim including opener 40248 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 20-column SWET Order 071 permutation [18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0] over 628 payload digits (314 pairs), framed with opener 40248, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 2 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 20-column SWET Order 071 permutation [18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 136 groups from I_301_8_660_2.pdf pp. 83, aligned 25-group counters and dual SWET decimal indicators, applied 20-column SWET Order 071 permutation [18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed all 136 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 83.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 071 (width 20) and 628 payload digits (314 pairs, terminal zero fill = 2).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Deciphered 628 payload digits via 20-column SWET Order 071 permutation [18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 60/74 exact words (81.08%) and 296/311 exact scored pairs (95.2%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation (z = 6.50, 0/5000 exceedances), 20-column transposition permutation (z = 10.28, 0/5000 exceedances), and 628-digit stream permutation (z = 10.19, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Scan-verification pass (25 Dec 2026, 220 DPI crop of p. 83): `05992` has `1` overtyped on `2` (`05991`), resolving `кандидат[у]р` → `кандидатур` (62/74 exact words = 83.8%, 298/311 exact pairs = 95.8%) — read: overtyped `1`/`2` confirmed on scan; checked: image, decode.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 20-column SWET Order 071 permutation [18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]; 62 of 74 cipher words are exact (83.78%, 298/311 scored pairs exact = 95.8%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified",
+      "key extended or corrected"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (62/74 exact words = 83.8%, 298/311 exact pairs = 95.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.50 / 10.28 / 10.19, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 83"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9193"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 136 groups from I_301_8_660_2.pdf pp. 83, aligned SWET counters and dual indicators, recovered 20-column SWET Order 071 permutation [18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0] from ciphertext alone with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); the transcription and the solution were made without that page; some groups were corrected on 24 December 2026 after the maintainers compared the transcription with the one on that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "12 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 83 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.8378,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 20-column Order 071: 62 of 74 cipher words exact (83.78%), 12 marked, 0 unread, 0 unmarked (298/311 scored pairs exact = 95.8%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-2-p83-cat9193",
+        "label": "Nikolai Krestinsky (via Yuri Lutovinov) to Georgy Chicherin, Berlin to Moscow, 9 June 1921: SWET Radiogram Nr 499 declining a diplomatic appointment in favor of regional work in the Urals (CAW-WBH I.301.8.660/2 p. 83, catalogue 9193)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3153 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "Connected Russian: Krestinsky declines the post and asks for the Urals; small repairs. 62 of 74 words exact after the scan corrections of #3590, the rest repaired in brackets."
+        },
+        "read_share": 0.837838,
+        "cipher_words": 74,
+        "holes": 12,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 499 of 9 June 1921 transmitted by Yuri Lutovinov on behalf of Nikolai Krestinsky (then recuperating in Germany before his October 1921 appointment as Soviet envoy in Berlin) to Georgy Chicherin (CAW-WBH I.301.8.660/2 p. 83): expresses surprise at Chicherin's offer of the Berlin diplomatic post when Aaron Scheinmann, Grigory Sokolnikov, and Jan Berzin are available, declines the post so long as the Central Committee resolution assigning him to regional economic work in the Urals holds, and notes that only as an alternative to returning to Narkomfin in Moscow would he prefer Berlin. Recovers previously unbanked 20-column SWET Order `071` from ciphertext alone."
+      }
+    ]
+  }
+}

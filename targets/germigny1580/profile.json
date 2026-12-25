@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "target": "germigny1580",
- "title": "Constantinople, 1580: Jacques Germigny, French ambassador, to Henry III (BnF fr. 16143, Harlay): cipher of Henry III's chancery, published table checked against 16 learning lines; key partial, not validated",
+ "title": "Constantinople, 1580: Jacques Germigny, French ambassador, to Henry III (BnF fr. 16143, Harlay): cipher of Henry III's chancery, published table completed by eye on view 46; key partial, three held-out measures failed",
  "documents": [
   {
    "id": "bnf-fr16143-f64-f32",
    "read": "not read",
-   "shelfmark": "Bibliotheque nationale de France, Manuscrits, Francais 16143 (Harlay, Correspondance de Turquie), views 32 (9 Jan 1580), 64 (11 Feb 1580), 285 (30 Sep 1581); the volume holds about 133 pieces, views 4-698",
+   "shelfmark": "Bibliotheque nationale de France, Manuscrits, Francais 16143 (Harlay, Correspondance de Turquie), views 32-33 (9 Jan 1580), 46 (26 Jan 1580), 64 (11 Feb 1580), 285 (30 Sep 1581); the volume holds about 133 pieces, views 4-698",
    "date": "9 January 1580 - 30 September 1581",
    "year": 1580,
    "country": "Ottoman Empire (Constantinople)",
@@ -23,14 +23,14 @@
     "partial": true
    },
    "length": {
-    "tokens": 866,
+    "tokens": 3828,
     "unit": "symbols",
     "measured": true,
     "file": "A.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Model readers (Claude agents) on full-resolution JPEG copies of the Gallica images of BnF fr. 16143: A.txt = 16 lines (view 32, 15 lines; view 285, 1 line; 866 glyphs, three passes and two blind-sheet rounds with the owner); V.txt = 6 lines of view 64 (one reading, 325 units). Glyph labels are forms, not values. About 130 other pieces are not transcribed.",
+    "source": "Model readers (Claude agents) on full-resolution JPEG copies of the Gallica images of BnF fr. 16143: A.txt = 16 lines (view 32, 15 lines; view 285, 1 line; 866 glyphs, three passes and two blind-sheet rounds with the owner); V.txt = 6 lines of view 64 (one reading, 325 units). Glyph labels are forms, not values. About 130 other pieces are not transcribed. 22 Dec 2026 (one model reader, Claude Opus, knowing the key): m2/APPRENTISSAGE-f46.txt = 10 lines of view 46 (learning); m2/V-f33.txt = all enciphered lines of view 33 (20 lines, 899 units, held out); m3/V-f64.txt = lines 7-33 of view 64 (27 lines, 1585 units, held out; one hasty pass with many misread signs, on a stained but largely legible page).",
     "image_quality": "fair",
     "notes": "No BnF image is in this folder; text transcriptions with the shelfmark only."
    },
@@ -79,12 +79,14 @@
    "published reading"
   ],
   "attack": "published key",
-  "human_role": "Brice Dudout directed the work and answered three blind sign sheets on glyph shapes (2 Nov 2026); Claude agents transcribed, built the key and ran the measure. No human read the images of the held-out lines.",
+  "human_role": "Brice Dudout directed the work and answered three blind sign sheets on glyph shapes (2 Nov 2026); Claude agents transcribed, built the key and ran the measure. No human read the images of the held-out lines. On 22 Dec 2026 no human looked at the images; the key, transcriptions and measures 2-3 are by Claude agents, the OCR correction of the reference for measure 3 by a separate Claude agent that saw neither the cipher nor the key.",
   "models": [
-   "unknown"
+   "unknown",
+   "claude-opus-5-6",
+   "claude-opus-5-5"
   ],
   "first_date": "2026-11-02",
-  "last_date": "2026-12-19"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -114,13 +116,41 @@
    ],
    "what": "Key frozen, six lines of view 64 transcribed and frozen, decoded once and compared with the printed Charriere text against 200 shuffled keys. Characters 0.324; best witness 0.335. Criterion not met.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "manual reconstruction",
+    "key matching"
+   ],
+   "what": "View 46 (26 Jan 1580, enciphered in full, clear text printed by Charriere) proved legible; the table was completed by eye on 10 of its lines against the printed text (K3_key.tsv, 81 entries incl. 15 word signs and 6 nulls, 7 of them added after measure 2). Decoded learning lines read straight (e.g. 'acheminapremierementpourdisposerdetantplusleditscemisi'); same-script agreement with the raw OCR 0.83 line by line.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Measure 2: protocol, key and scripts hashed before view 33 was enlarged; all 20 enciphered lines of view 33 (9 Jan 1580) transcribed once and hashed, then decoded and compared with Charriere's raw OCR (III, l. 63517-63792) as one block. Characters 0.616; best of 200 permuted keys 0.313 (median 0.281). Criterion >= 0.85 and >= best witness + 0.30 not met. Post hoc, line by line: 0.799 (best witness 0.443).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Measure 3 (last allowed): new protocol hashed before view 64 was opened (line-by-line alignment, same thresholds, 7 signs learnt on view 33 added and listed); lines 7-33 of view 64 (11 Feb 1580) transcribed once and hashed; the contemporary decipherment (view 72) could not be fetched (Gallica 403), so the reference is Charriere's text OCR-corrected by a separate agent. Characters 0.497; best of 200 permuted keys 0.425 (median 0.338). Not met. It hardly tests the key: the transcription is bad.",
+   "result": "failed"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-19",
+   "date": "2026-12-22",
    "verdict": "fail",
-   "notes": "One measure on the six first enciphered lines of view 64 (11 Feb 1580), held out since 2 Nov 2026: 325 units, 238 decoded letters, compared with the first 6000 characters of Charriere's printed letter (noisy Internet Archive OCR). Characters 0.324, best of 200 shuffled keys 0.335 (median 0.300); criterion >= 0.85 and >= best witness + 0.30 not met. The result does not distinguish the key from chance. It measures the transcription as much as the key: in sample the same transcription reaches only 0.64 on its own lines, and the held-out lines are one rough reading by a model. The protocol was hashed before the transcription and before the clear text was read, locally only (PR #1014 convention not met)."
+   "notes": "Three held-out measures, all failed against the bar (>= 0.85 and >= best witness + 0.30). Measure 2 (22 Dec 2026, view 33, key K3 without the 7 late signs): 0.616 against a best witness of 0.313 - the margin is met, the bar is not; the decoded text is continuous French that follows the printed letter (e.g. 'ilacogneuquesonaltesseneueultrespondreprecisement'), and the single-block alignment against noisy OCR interleaved with editor's notes cost part of the score (0.799 line by line, post hoc). Measure 3 (22 Dec 2026, view 64 lines 7-33, key K3): 0.497 against 0.425 - near chance. Measure 3 hardly tests the key: the one-pass transcription is bad. The page is stained and softer than views 33 and 46, but that is not the main cause: line 7, checked again on the image after the measure, is legible and reads 'd'empescher ceste negotiation de paix pourveu qu'elle ne portast', as in Charriere, where V-f64.txt has a garbled string. The reader misread shapes and joined half-line crops loosely. The failure stands; the transcription is left as frozen. Measure 1 (19 Dec 2026, view 64 lines 1-6, key K1): 0.324 against 0.335. Protocols hashed locally before each measure (PR #1014 convention not met)."
   },
   "class": "not read",
   "verification": [
@@ -128,9 +158,10 @@
   ],
   "method": "key recovered based on adjacent plaintext",
   "key": "partial",
-  "method_basis": "The table is Tomokiyo's; here it is only re-fitted on 16 lines against the contemporary decipherment and is not validated on held-out lines.",
+  "method_basis": "The table is Tomokiyo's; here it is completed by eye on view 46 against Charriere's printed text (K3) and fails its held-out measures; the earlier EM re-fit (K1) is kept for the record.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key extended or corrected"
   ],
   "provenance": "project",
   "credits": [
@@ -149,15 +180,20 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "Transcription of 16 + 6 lines and the frozen key (Claude agents); blind sheets answered by Brice Dudout.",
-    "date": "2026-12-19"
+    "note": "Transcriptions (16 + 6 lines in Nov-Dec 2026; 10 + 20 + 27 lines on 22 Dec 2026), key K1 and the completed key K3, measures 1-3 (Claude agents); blind sheets answered by Brice Dudout in Nov 2026.",
+    "date": "2026-12-22"
    }
   ],
   "gaps": [
    {
-    "item": "transcription of the glyph forms is the bottleneck: in-sample agreement 0.64",
+    "item": "careful transcription of view 64 and of the other pages",
     "blocker": "workable",
-    "detail": "Minims of m/n/u/i and the 13/15, 8/s forms cannot be settled mechanically on this scan; a second reader of the signs, or a duplicate of the same letter (views 233 and 237), would help."
+    "detail": "Views 46 and 33 were read well. Lines 7-33 of view 64 were read badly in one pass; the page is stained but largely legible. An independent second reader is needed."
+   },
+   {
+    "item": "no human or independent reader checked the key K3 against the images",
+    "blocker": "workable",
+    "detail": "One model reader made the key and all three transcriptions of 22 Dec 2026 knowing the key."
    },
    {
     "item": "16 of the 17 printed pairs and the pairs known only from the manuscript are not transcribed",
@@ -175,12 +211,34 @@
     "detail": "The table of 1580-81 is assumed to be the Tomokiyo table; this was checked on views 32 and 285 only."
    }
   ],
-  "notes": "Key partial, not validated. The sign table is Tomokiyo's; the plaintexts exist (manuscript and Charriere). This entry adds text transcriptions, the re-fitted values on 16 lines, and one failed held-out measure, declared as it came out.",
+  "notes": "Key partial, not validated. The table is Tomokiyo's; the plaintexts exist (manuscript and Charriere). This entry adds text transcriptions, a key completed by eye (K3) that decodes view 33 into continuous French following Charriere, and three failed held-out measures, declared as they came out: 0.616 (view 33), 0.497 (view 64, lines 7-33), 0.324 (view 64, lines 1-6, earlier key K1).",
   "fraction_read": 0,
   "fraction_read_method": "estimated",
   "fraction_read_source": "no reading claimed; the key is decoded and read nowhere beyond the learning lines, whose clear text is the contemporary decipherment",
-  "key_file": "K1_key.tsv",
+  "key_file": "K3_key.tsv",
   "texts": [
+   {
+    "doc": [
+     "bnf-fr16143-f64-f32"
+    ],
+    "label": "View 33 (9 Jan 1580), held out for measure 2, decoded with key V2 (K3 without its 7 late signs)",
+    "transcription": "m2/V-f33.txt",
+    "decryption": "m2/decodage-f33.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Continuous French that follows the printed letter (assistance to the empire, the Sultan will not commit himself while at war with Persia, the Mariglian negotiation), but the measure failed (0.616 < 0.85); not counted as a reading. The clear text is in print (Charriere III, p. 851-853)."
+   },
+   {
+    "doc": [
+     "bnf-fr16143-f64-f32"
+    ],
+    "label": "View 64 lines 7-33 (11 Feb 1580), held out for measure 3, decoded with key K3",
+    "transcription": "m3/V-f64.txt",
+    "decryption": "m3/decodage-f64.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Fragments only (pour, que, mariglian, despaigne); 0.497 against a best witness of 0.425."
+   },
    {
     "doc": [
      "bnf-fr16143-f64-f32"
@@ -193,6 +251,6 @@
     "summary": "Decoding of six lines (238 letters) that does not match the printed text beyond chance (0.324 against a best witness of 0.335)."
    }
   ],
-  "key_evidence": "None beyond the learning lines: the single held-out measure failed (characters 0.324, best witness 0.335, threshold 0.85)."
+  "key_evidence": "Held-out view 33: 0.616 against a best witness of 0.313 (margin met, bar 0.85 not met); view 64 lines 7-33: 0.497 against 0.425; view 64 lines 1-6 (key K1): 0.324 against 0.335."
  }
 }

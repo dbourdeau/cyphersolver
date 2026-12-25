@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "dedera1916",
+ "title": "Antonie Dederová to her husband Anton Dedera, 1914–1918 (catalogue 7128): read, Czech with ten signs, digits and strokes, for some of the letters",
+ "documents": [
+  {
+   "id": "7128",
+   "read": "read",
+   "shelfmark": "Intercepted by Austro-Hungarian military censorship; reproduced in a University of South Bohemia thesis, appendices 3 and 4 (PDF p. 105)",
+   "date": "1914–1918, exact date unread (1916 is a placeholder year)",
+   "year": 1916,
+   "country": "Austria-Hungary (Bohemia)",
+   "route": "Počátky (Bohemia) to Res. Vormeister Anton Dedera, Ersatzkader Gebirgsartillerie Nr. 8, Brixen (Tyrol)",
+   "places": {"from": "Počátky", "to": "Brixen"},
+   "language": "Czech",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 447,
+    "distinct": 11,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://dspace.jcu.cz/server/api/core/bitstreams/ee01b5f9-0a5b-46c5-8db2-7f640bfd3ca9/content#page=105",
+    "notes": "32 lines transcribed by Google Gemini, checked against the images by Anthropic Claude, and compared again letter by letter with enlargements on 21 Dec 2026 after review (clear letters against signs); four places read blind by William L. L. Williams V on sheet DD (check item right). 23 Dec 2026: every 8 read for a crossbar on two eye-check sheets by William L. L. Williams V (48 signs; the second sheet, 10 signs enlarged, showed the images only): crossed 8 transcribed K, plain 8 kept as 8; the looped d transcribed as a clear d."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Mostly clear Czech; some letters are often written with ten signs, digits or strokes (2 a, 3 e, 4 r, 5 s, 6 d/b, plain 8 h, crossed 8 k/g, stroke l, two minims n, three minims m). Word spaces kept.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 11,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The thesis reproduces the two parts without transcription or reading (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "William L. L. Williams V directed the work and read four places blind on sheet DD (key hashed and stored first; check item right). His count of 4 strokes, not 5, turned one word into a hole. He also read all 48 8-signs for a crossbar on two eye-check sheets (23 Dec 2026).",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Google Gemini (key recovery, first transcription)",
+   "Anthropic Claude Opus 5.5 (line-by-line check against the images, holes, blind sheet, this folder)"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "hypothesis",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
+   "what": "The digits and strokes sit inside otherwise clear Czech words, so each stands for a letter; short words (na, se, sem, že) fix them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "Ten-sign key gives connected Czech in both parts: a wife's letter to her soldier husband.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: 181 of 181 words with a cipher sign match the reading under key.tsv; 2000 random keys mean 6.5, max 60.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Blind sheet DD (reader 1): check item right; pozdavuju as written; scratched word and the 4-stroke word are holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Second comparison with the images after the review of PR #2574: clear letters separated from signs, six holes read, two new ones, several words corrected (NOTES.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Review of PR #2574: the 8 split into a plain 8 (h) and a crossed 8 (k, g) from an eye check of all 48; 46 settled, all agreeing with the word, 2 unsettled. The looped d in dekuju, nedostal and the first dostal is the ordinary letter d. replay.py now counts bracketed words as holes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-21",
+   "model": "none",
+   "file": "replay.tsv",
+   "tokens": 450,
+   "types": 10,
+   "verdict": "not applicable",
+   "notes": "No Czech model in lang/; control.py is the test"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the ciphertext alone (sign frequencies and Czech word patterns); no text from outside the card was used.",
+  "key_evidence": "One key turns every sign-bearing word of both parts into Czech, including repeated words (modlím se, upřímný, Toníčku), beside the clear 10 korun and 30 krejcarů; the crossbar on the 8 separates k from h in all 46 places where it could be read.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-16",
+    "note": "William L. L. Williams V, with Google Gemini and Anthropic Claude; blind reader of sheet DD."
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.974,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py and docs/_replay.py: 221 of 227 words read; 6 holes (three words not transcribed, three with a supplied letter) listed in NOTES.md.",
+  "gaps": [
+   {
+    "item": "Three words not transcribed and three with a supplied letter (NOTES.md, Transcription doubts)",
+    "blocker": "illegible",
+    "detail": "Signs unclear at the thesis image resolution, or scratched out; a photograph of the original would help."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "7128",
+    "label": "The letter: postcard (Příloha 3) and continuation sheet (Příloha 4)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "cs",
+    "state": "read",
+    "cipher_words": 227,
+    "holes": 6,
+    "read_share": 0.974,
+    "reading_review": {"grade": "B", "by": "PR review of #2574 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as Czech against the translation: a connected letter in the writer's spoken spelling. Six holes are marked; a few phrases (liski, neprote) stay doubtful and are listed in NOTES. The sheet was compared with the thesis image: plain and crossed 8 are written as transcribed where they can be told apart."},
+    "summary": "Antonie thanks Anton for his cards, prays that God and the Virgin Mary keep him alive, asks whether he got the 10 crowns and the parcel, promises her photograph, reports the family allowance of 15 gulden 30 kreuzer, and signs as the one who thinks of him by day and by night.",
+    "note": "Postcard 70 of 71 words read, sheet 151 of 156."
+   }
+  ]
+ }
+}

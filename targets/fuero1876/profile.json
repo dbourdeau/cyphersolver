@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "fuero1876",
+ "title": "General Carlos Fuero, Monterrey, to the Minister of War, part-cipher telegram on the pay of his troops and the arrival of Porfirio Diaz and Manuel Gonzalez at Brownsville, 1 January 1876 (catalogue 11500)",
+ "documents": [
+  {
+   "id": "11500",
+   "read": "read",
+   "shelfmark": "Archivo Historico de la Secretaria de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11632, PDF p. 24 (f. 21)",
+   "year": 1876,
+   "date": "1876-01-01",
+   "country": "Mexico",
+   "route": "General Carlos Fuero (Monterrey) -> Minister of War Ignacio Mejia (Mexico City)",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Solved blindly via independent clear-text sibling telegrams of Gen. Carlos Fuero in AHSEDENA XI/481.4/11510 (pp. 2-5, 20-22) and XI/481.4/11631 (p. 16)."
+   },
+   "length": {
+    "tokens": 32,
+    "distinct": 16,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Directly transcribed at 400 DPI from Memorica Mexico scan of AHSEDENA XI/481.4/11632, PDF p. 24.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Pure 1-to-1 monoalphabetic numerical substitution using 26 arbitrary 1- and 2-digit integers in 1..98 (including 1=n-tilde and 33=ll), dot-separated without word divisions.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Checked dbourdeau/cyphersolver catalogue.json, PRs/issues, and AHSEDENA exp. XI/481.4/11632 p. 24 (only 6 faint aborted pencil marks above the first 6 numbers; no decipherment on page or adjacent pages). Missed in that check: this project had already read the passage in its own hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/verified.json, commit 55e3c6cb2d, 24 Dec 2026), with a key from the same sibling telegrams, while the catalogue still listed it as open. Found after the merge by Brice Dudout; the two readings agree."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "sibling key",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/11632, 11510, and 11631 from Memorica Mexico, extracted the 26-entry numerical substitution key solely from independent clear+cipher sibling telegrams, applied it blindly to #11500, and ran replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "docs/_check_profile.py",
+   "docs/_replay.py",
+   "targets/fuero1876/replay.py",
+   "targets/fuero1876/control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/11632 (p. 24), XI/481.4/11510 (pp. 2-5, 20-22), and XI/481.4/11631 (p. 16) from Memorica Mexico and recorded URLs and SHA-256 hashes in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Extracted all 26 entries of General Carlos Fuero's 1876 numerical substitution key purely from independent contemporary clear-text + cipher sibling telegrams (8 Jan, 20 Feb, 11 Mar 1876) and applied blindly to #11500.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (31/32 tokens exact, 1 unmapped final-letter slip 26=[z] marked, 0.0% unmarked diff, reproduces) and 5,000-trial Spanish trigram permutation control (Z = +5.42, 0/5000 with es.json.gz; Z = +5.01 with embedded corpus).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "All 26 entries of Fuero's numerical monoalphabetic key were derived solely from independent contemporary clear+cipher sibling telegrams in AHSEDENA XI/481.4/11510 and XI/481.4/11631, then applied blindly to #11500 (31/32 tokens = 96.9% exact, 1 marked clerk slip, Z = +5.42, 0/5000).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Catalogue entry 11500, the sibling Fuero telegrams with clear text, and a first reading of the passage, in the hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/attach.json and verified.json)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Transcription of AHSEDENA XI/481.4/11632 p. 24, zero-leakage 26-entry key recovery from independent sibling telegrams, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   }
+  ],
+  "fraction_read": 0.6,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "3 of 5 cipher words exact (llegaron, a, porfirio); Broasvill and Gonzale[z] are holes, so the text is read under the short-text floor (2 holes in 5 words). By token: 31 of 32 cipher tokens decoded verbatim by the independently derived sibling key; token 32 (26, unmapped in siblings) is a 1-digit clerk slip for final -z/-s in Gonzalez; token 12 (28=a in broasvill) is a 1-digit tens-place slip for 98=n (Brownsville).",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 32,
+   "types": 16,
+   "tokens_per_type": 2.0,
+   "score": -8.7977,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -12.423,
+     "sd": 0.6691,
+     "max": -9.6409,
+     "z": 5.42,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 26 plaintext values in key.tsv on #11500: Z = +5.42, 0/5000 (lang/lexicons/es.json.gz); Z = +5.01, 6/5000 (embedded fallback)."
+  },
+  "key_evidence": "Zero-leakage sibling key from AHSEDENA XI/481.4/11510 and 11631 decodes #11500 blindly to 'llegaron a broasvill porfirio gonzale?' (Porfirio Diaz and Manuel Gonzalez arriving at Brownsville, 1 Jan 1876, nine days before the Plan de Tuxtepec).",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "11500",
+    "label": "Catalogue 11500 · 1876-01-01 · Gen. Carlos Fuero (Monterrey) -> Minister of War (Mexico City)",
+    "state": "read",
+    "language": "es",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "General Carlos Fuero reports from Monterrey on 1 January 1876 that Porfirio Diaz and Manuel Gonzalez arrived at Brownsville the previous day, urges that orders be carried out, and requests funds for his troops.",
+    "cipher_words": 5,
+    "holes": 2,
+    "read_share": 0.6,
+    "floor_used": true,
+    "reading_review": {"grade": "B", "by": "PR review of #3582 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "The 32 numbers, compared with the scan (exp. 11632, PDF p. 24), give 'llegaron a broasvill porfirio gonzale?' under a key taken from Fuero's own telegrams with contemporary translations (exp. 11510; checked on p. 4, 8 Jan 1876: 'presencia de Diaz' = 89-71-18-20-18-98-12-8-28 94-8-28-20). Clear Spanish inside a clear telegram; two holes: Broasvill for Brownsville and the final 26 of Gonzalez."}
+   }
+  ]
+ }
+}

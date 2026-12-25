@@ -1,15 +1,15 @@
 # -*- coding: utf-8 -*-
 """Planche darmstadt-0112 : relecture aveugle de trois signes t/T (StadtA Darmstadt 45/57 Nr. 23, statuts 1865).
-Règle : ../REGLE-SELECTION.md + ../spec.json (hachés avant, REGLE-SELECTION.sha256). Images privées (photos d'un bénévole, Stadtarchiv Darmstadt) :
+Règle : ../REGLE-SELECTION.md + ../spec.json (hachés avant, REGLE-SELECTION.sha256). Images privées (photos W. Neidhardt, Stadtarchiv Darmstadt) :
 sorties sur SPOF_2 + _planches-serve (réseau local) seulement."""
 import os, sys, json, shutil, hashlib
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(HERE); sys.path.insert(0, HERE)
 import planche_core as pc
 from PIL import Image
-ROOT = '/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/'
+ROOT = '$WORK/'
 BASE = ROOT + 'darmstadt-becker-1865/planche-0112/'
 PRIV = BASE + 'prive/'; BUILD = BASE + 'build'; os.makedirs(BUILD, exist_ok=True); os.makedirs(PRIV, exist_ok=True)
-SERVE = '/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/_planches-serve/darmstadt-0112/'
+SERVE = '$WORK/_planches-serve/darmstadt-0112/'
 SPEC = json.load(open(os.path.join(OUT, 'spec-v2.json'), encoding='utf-8'))
 IMG = {k: ROOT + v for k, v in SPEC['images'].items()}
 CLAMP = {k: (0, Image.open(p).width) for k, p in IMG.items()}
@@ -23,7 +23,7 @@ for q in SPEC['questions']:
     else: d['reference'] = q['lecture_actuelle']
     Q.append(d)
 assert len(Q) == 6
-pc.FOOTER = 'Stadtarchiv Darmstadt 45/57 Nr. 23 (photos d'un bénévole) — images privées, usage d’étude local, ne pas diffuser. Planche darmstadt-0112.'
+pc.FOOTER = 'Stadtarchiv Darmstadt 45/57 Nr. 23 (photos W. Neidhardt) — images privées, usage d’étude local, ne pas diffuser. Planche darmstadt-0112.'
 n = pc.build(BUILD, IMG, Q, 'darmstadt-0112', 'Planche darmstadt-0112 — trois signes douteux d’un chiffre à symboles (1865)',
              SPEC['seeds']['questions'], SPEC['seeds']['options'], CLAMP, 'StadtA Darmstadt 45/57 Nr. 23, recto')
 key = json.load(open(os.path.join(BUILD, 'cle-PRIVEE.json')))

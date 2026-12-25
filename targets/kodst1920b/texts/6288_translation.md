@@ -1,0 +1,3 @@
+# Translation: Chief of General Staff Rozwadowski to Lt. Col. Matuszewski at the Riga Peace Delegation, 24 November 1920: Kod St I cipher telegram 53696 (Sz. Nr. 53968/II) detailing 6th and 4th Army armistice withdrawal schedules to 15 km west of the frontier on 3 December (CAW-WBH I.301.8.640/1 p. 63, catalogue 6288)
+
+The [...] of detachments of the [6]th Army [...] in accordance with the [...] stat[...] pla[...]. On 3 December at [...] hours the march back from the border to the [...] line, 15 kilometres to the west, will begin. Detachments of the [...] Army will rea[...] [...] from Mostwa to Gawrylczyce [...]. 24, [...] on the sector Gawrylczyce-[...]owicze [...] in view of local difficulties and [...].

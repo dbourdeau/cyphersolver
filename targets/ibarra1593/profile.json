@@ -91,11 +91,12 @@
   ],
   "models": [
    "claude-opus-5",
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "claude-opus-5-6"
   ],
-  "sessions": 5,
+  "sessions": 6,
   "first_date": "2026-09-19",
-  "last_date": "2026-11-14"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -257,6 +258,16 @@
    ],
    "result": "worked",
    "what": "PR #548 checked: f. 143 transcription compared with the Gallica image (openapi.bnf.fr IIIF, canvas 265, 2400 px), all eight cipher lines: the groups agree, the doubtful places are those flagged (P1 '23 5?' may be '2 35'; 76 and ter* carry marks of uncertain form); own decoder (keyM.tsv + b28 values + 89 yu, 77 pi; marks ª -n, ° -s, . -r) reproduces the alignment, 22 of 150 groups are codes or unread. 89 = yu and 77 = pi fill the gaps of Tomokiyo's y- and p-rows; the mark ª = -n is Tomokiyo's 'v final -n' mark, confirmed, not new. ner and gur rest on context only (holes by the read bar); no. 68 class and fraction unchanged (not read, 0)."
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "result": "partial",
+   "what": "no. 68 transcribed again with the clerk's marks (texts/ct68_marks.txt). From f. 130 against f. 131: 13 + v-mark = ze (don at two places of f. 130, L07 and L21), 12 + v-mark = zi, 67 = qui (not quo); by the sense, pra = V.S.a (six places here, one in f. 143). Reading texts/no68_reading_marks.md. The measure failed (protocol and hash in protocol_marks/, added after review; dating by local file times only): 0.212 clean sentences (7/33) against 0.258 before and a bar of 0.358. Control marks68.py: 0.633 of the letters in Spanish words with the marks, 0.501 without, at most 0.327 for 200 shuffled keys. Class unchanged."
   }
  ],
  "outcome": {
@@ -280,7 +291,7 @@
    {
     "item": "no. 68, f. 145: 374 of 598 groups unread",
     "blocker": "no-key-material",
-    "detail": "the three-letter nomenclature (pra, dur, hes, gar, rom, vul, cil, var, vis, tor, xur ...) is published nowhere and no crib fixes it (f. 130 and f. 143 with their 1593 decipherment fix xen, pun, mon, tel, fon, dir, Vas, len; ner and gur are placed by context only and count as holes); 77 = pi from f. 143, but its two occurrences in no. 68 give no sense; 95, 200T, 800T unplaced; diacritic finals dropped in ct68.txt"
+    "detail": "the three-letter nomenclature (dur, hes, gar, rom, vul, cil, var, vis, tor, xur ...) is published nowhere and no crib fixes it (f. 130 and f. 143 with their 1593 decipherment fix xen, pun, mon, tel, fon, dir, Vas, len; ner and gur are placed by context only and count as holes); 77 = pi from f. 143, but its one occurrence in no. 68 (l. 17; the sign of l. 14 is II) gives no sense; 95, 200T, 800T unplaced; diacritic finals dropped in ct68.txt, restored in texts/ct68_marks.txt (22 Dec 2026)"
    }
   ],
   "provenance": "mixed",
@@ -314,7 +325,8 @@
     "transcription": "ct68.txt",
     "decryption": [
      "texts/no68_decryption.md",
-     "reading68.md"
+     "reading68.md",
+     "texts/no68_reading_marks.md"
     ],
     "summary": "Ibarra writes from Paris during the Estates of 1593 in the Feria-Mansfeld cipher: the messenger he is despatching, cavalry awaited, 'no estamos desesperados', peril, and help that might come with the cavalry. The three-letter word codes, which carry much of the sense, have no published table and stay unread.",
     "language": "es",

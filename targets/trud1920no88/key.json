@@ -1,0 +1,36 @@
+{
+  "mode": "trud_shift99",
+  "cipher_family": "trud1920",
+  "shift": 99,
+  "cipher_groups": 62,
+  "clear_six_digit_groups_in_header": [
+    "127581",
+    "412621"
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "offset": 0,
+      "trim_trailing_zeros": 0,
+      "note": "after 'wtaroj i'"
+    },
+    {
+      "run": 2,
+      "offset": 0,
+      "trim_trailing_zeros": 0,
+      "note": "after 'putlon 412621 wdyjki'"
+    },
+    {
+      "run": 3,
+      "offset": 1,
+      "trim_trailing_zeros": 1,
+      "note": "after '140 moerd'; leading unmatched digit '6' in 67420, trailing '0' pad before 'tok, nr 1886 r'"
+    },
+    {
+      "run": 4,
+      "offset": 0,
+      "trim_trailing_zeros": 2,
+      "note": "after 'tok, nr 1886 r'; trailing '00' pad in 64800"
+    }
+  ]
+}

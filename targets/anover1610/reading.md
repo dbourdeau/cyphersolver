@@ -4,11 +4,11 @@ Alberto Garvía García's cautious reading (Zenodo 10.5281/zenodo.24174363, sect
 
 | line | reading |
 |---|---|
-| 53r.L01 | De [U01: ¿buena?] parte se ha tenido [101: ¿aviso?] que olandeses han ydo |
-| 53r.L02 | a asentar fatoria al [puerto?] de Pinda en la |
+| 53r.L01 | De [U01: ¿buena?] parte se ha tenido aviso que olandeses han ydo |
+| 53r.L02 | a asentar fatoria al puerto de Pinda en la |
 | 53r.L03 | costa de Angola y que allí y en [otraas: ¿otras?] partes |
 | 53r.L04 | van [entablando?] su [241: ¿trato?] contra lo capitu- |
-| 53r.L05 | la[58~: ¿nula?]do en la tregua y porque no es [114: ¿bien?] pasar esto en di- |
+| 53r.L05 | la[58~: ¿nula?]do en la tregua y porque no es bien pasar esto en di- |
 | 53r.L06 | si[e: ¿mu?]lación os encargo y mando procuréis que se re- |
 | 53r.L07 | medie por los medios que os pareciere sin que va- |
 | 53r.L08 | ya [persona?] a este effecto a las Islas pues no conven- |
@@ -24,6 +24,7 @@ From a good quarter word has been had that Dutchmen have gone to set up a factor
 ## Notes
 
 - "Fatoria" is kept as deciphered (not modernised to "factoría"); "tregua" is read from the sibling I 242,48 (242 = tregua); that it is the Twelve Years' Truce is the contributor's contextual interpretation, the body names no article. "Islas" is kept as deciphered; reading it as the Dutch provinces is an interpretation. The group "je" ends "olandeses"; it does not license adding "se" before "han ydo".
-- Open signs, by the contributor's own table: U01 (buena), 101 and 114 and 241 (contextual codes, no direct parallel), e = mu, fo = so (persona), the nulls 28~ and 58~, the anomaly m = as giving "otraas".
+- **Update, 23 December 2026.** 101 = aviso, 114 = bien and the null 28~ (puerto) are now supported by clear leaves of other letters in the same cipher (`contributor_dudout_bne8695/no13_test/`), and their brackets are removed above: 80 of 89 words (89.9%). 58~ was not seen there, so *entablando* and *capitulado* stay open.
+- Open signs, by the contributor's own table (as of 14 Nov 2026): U01 (buena), 101 and 114 and 241 (contextual codes, no direct parallel), e = mu, fo = so (persona), the nulls 28~ and 58~, the anomaly m = as giving "otraas".
 - The contributor's figures, as his (not the README read bar): 173 of 211 cipher-group occurrences (81.99%) belong to firmly readable words; 202 of 211 (95.73%) have an equivalence at table level; 78 of 88 words firm (88.6%); 82 of 88 if the grade-M values are accepted.
 - The share recorded here is the project's strict recount of 14 Nov 2026 by the README rule: 89 words, 77 sure (86.5%). The holes are the ten bracketed words above and two words on a sign the transcriptions do not settle (*mando*, the sign printed gel{b?}; *porque* in line 5, bo or 60). It is under the 95% bar, and the transcription is unchecked against the images, so this is read in part (NOTES.md, Strict count).

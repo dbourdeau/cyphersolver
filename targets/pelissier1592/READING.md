@@ -2,7 +2,7 @@
 
 BnF fr. 3982 no. 22, ff. 46r-50r (Gallica btv1b9060543f, canvases 100-108). Clear text plain; deciphered stretches in
 {braces}; [?] = not recovered; (?) = doubtful; [315] = code group for the Béarnais (Henri IV). Spelling as written.
-This is the third-pass reading (key calibrated against nos. 45/46, see GLYPHS.md). Each page's reading, gloss check and open-row list come from `reading_<folio>.md`; token transcriptions are `t<folio>.txt`.
+This is the third-pass reading (key calibrated against nos. 45/46, see GLYPHS.md), with the pass-4 (5 Oct 2026) and pass-5 (20 Dec 2026) image checks. [x] = letters or words the cipher does not give (supplied); [z6z] = an unvalued recurring code group; bracketed letter runs [a b c] = decoded letters that make no word. Strict count (`python count_strict.py READING.md`, cipher words inside {braces} only, every [?], (?), supplied letter, letter run, unvalued code and … a hole): 3,713 words, 476 holes, 87.2% read (20 Dec 2026). Each page's reading, gloss check and open-row list come from `reading_<folio>.md`; token transcriptions are `t<folio>.txt`.
 
 
 ## f. 46r
@@ -18,8 +18,8 @@ seiourner dauantage par deça si Je n'estois assisté de sadite Maiesté, veu qu
 satisfaict au payement des sommes qui m'ont esté prestées a Madrid, e[t]} Que le long temps quil y auoit que Je le luy
 auois faict entendre sans quil meust faict responce me faisoit cognoistre que {ma demande n'estoit r[ais]onable(?), et
 que lon auoit peu de satisfaction de tant d'importunités que J'ay données. A ceste ocasion J'estois(?) venu prendre
-congé de sadite Maiesté et de luy, et me retirer en France; que Je le suppliois de me procurer ce bien auec briefueté(?), par
-ce que chacun iour de retardement me rendoit mon voiage dificile, et la longueur m'ostoit les moyens du t[ou]t(?). Il
+congé de sadite Maiesté et de luy, et me retirer en France; que Je le suppliois de me procurer ce bien auec briefueté, par
+ce que chacun iour de retardement me rendoit mon voiage dificile, et la longueur m'ostoit les moyens du tout. Il
 me respondit que [?] auoit ses ministres par dela} qui luy rendoient compte de tout ce qui y passe et quil leur
 adressoit aussy ses commandements pour les choses quelle cognoissoit estre necessaires, de sorte quil despendoit de mon
 choix {de m'en aller ou de demeurer. Sur quoy Je luy repliquay qu'en l'estat ou Je me retreuuois si J'estois
@@ -60,10 +60,10 @@ generaux, et puis ayant dict qu'a cause de la foiblesse en laquelle se retrouuoi
 
 ## f. 46v
 
-‖C1 {[?] loin(?) a repos(?) de les fort presser. Il me voulut persuader par la prinse de Po‖C2nteaudomer(?)
+‖C1 {[?] loin a repos(?) de les fort presser. Il me voulut persuader par la prinse de Po‖C2nteaudomer(?)
 me le [d]onnant(?) [?] nos forces superieures a celes de l'enemi, et que [?] ‖C3 auoit grand tort de les retarder,
 come l'on faisoit de grandes leuees en Alemai‖C4gne, lors que lesquelles seroient prestes auant que les deputes
-fussent ioinctz; et(?) ‖C5 luy ayant respondu que i'auois admis qu'ilz se debuoient assembler par tout(?) le ‖C6 mois
+fussent ioinctz; et ‖C5 luy ayant respondu que i'auois admis qu'ilz se debuoient assembler par tout(?) le ‖C6 mois
 passe, il me dict estre bien aduerty qu'on les auoit differe iusques a ‖C7 la fin d[?] [?]} a l'arriuee du Roy
 en ce dict lieu de Burgos. Je retornay treuuer le seigneur Don Joan, lequel m'ayant donne vne heure particulliere,
 ‖C8 {i'exposay pour fon[d]ement de mon discours ‖C9 qu'il n'est rien plus requis en vn estat que la conseruation
@@ -110,7 +110,7 @@ avec beaucoup d'honneur et reputation envers toutes nations, aus[si] que [?] ell
 qu'elle voult, qui pour cest occasion la respecteroient davantaige. Et pour veoir {ceste avisa[?] [?] couronne obli[g]a(?)
 [?] [?] semblera, elle [s'a]cr[oistr]a(?) [?] enfin a l'endroit des François} pour leur avoir tesmoigné par avoir oy la
 volunté conforme a son pouvoir {a la ruine et confusion des meschans, en Roy(?) cognoissance de quoy ilz rechercheroient les
-occasions d'employer leurs vies(?) [a] son service, et les moyens de restituer ce que l'auroit f[?] [?], les tirer de miseres, et
+occasions d'employer leurs vies [a] son service, et les moyens de restituer ce que l'auroit f[?] [?], les tirer de miseres, et
 pour conclusion s'orneroit(?) d'un [?], rendroit sa memoire glorie[u]se(?) et immortelle aux siecles a advenir. Il escouta tout cela [?]
 sans m'interrompre, et me dict que} avant que me respondre il me vouloit faire quelques interrogats sur ce subiect; luy ayant
 satisfaict, il me declareroit son intention sur ce que je luy avois discouru, {d'assavoir si je le faisois par commandement,
@@ -172,7 +172,7 @@ ne seroient si tost assemblez, s'il n'y est des forces et suffisantes pour les a
 qu'[il y] pourueiroit} tousiours aulx choses qui seroient necessaires pour l'aduancement de la cause, apres auoir
 Justifié, et dont Il monstroit {de me [?] ... [?] en doubte [?] depuis que [?] fois point de commandement nouueau [?]
 entendre a Sa Maiesté} ce que Je luy auois representé. Je remettois a sa prudance et a ce qu'il porte d'affection au
-bien de la cause {de luy donner co[gn]oissa[n]ce de ce qui pouuoit seruir(?), que J[e] me sentois suffisamment
+bien de la cause {de luy donner co[gn]oissa[n]ce de ce qui pouuoit seruir, que J[e] me sentois suffisamment
 deschargé de} mon estre esclarcy auec luy, qui pour estre son principal ministre auoit {interest a ce qui touchoit sa
 reputation [?] ... [?] ... combien ilz ont les oreilles delicates quand on leur dict [?]} les ben(?) et qui non seulement
 les bons {conseilz leur sont suspectz, mais prene[n]t(?) des [?] ...}
@@ -214,7 +214,7 @@ excessiue; qu'il n'est a si (?) loin[g] (?) doubter que [315] (le Bearnois) qui 
 peult terminer que {par batailles rechercheroit les occasions d'y venir, lesquelles succe[dant] (?) a l'aduantage, qui se
 pourroit [?] seroient a negliger, que n[?] remonstrer a Sa Maieste} auec beaucoup de prudence et meure consideration quil
 est perilleux {de hazarder un combat auec une armee composee de nations qui [?] sont subiectes ou nourries es [g]uerres des
-Pais bas}, du salut desquelles depend la manutention d[e] [?] ("Jcombe"?), qui courroient fortune sil en mesadvenoit. Pour
+Pais bas}, du salut desquelles depend la manutention d'Iceulx (?), qui courroient fortune sil en mesadvenoit. Pour
 euiter ce doubte {qu'il luy pleust faire composer celle qui seroit opposee a} ...
 
 
@@ -231,14 +231,14 @@ chascun commence a se lasser de la guerre a cause des miseres qui s'en sont ensu
 changement. {Si aussy par disgrace le contraire advenoit, l'armée qui resteroit debout, composée des nations
 subjectes a sa dite majesté, seroit preste pour recueillir les reliques de ceste deffaicte, avec lesquelles on
 demeureroit assez puissant pour [arr]ester le cours de la victoire audit ennemi, [q]ue s'a[?] (?) les dites deux
-armées. S'il le veult (?) continuer les secours que le [?] donne en [?] et les estendre en encores (?) autres
+armées. Ele veult continuer les secours que le [?] donne en [?] et les estendre en encores (?) autres
 provinces, [c']est d'autant plus incommoder [315]; mais si elle ne vouloit porter tant de despence a la fois, qu'(?)
 il lu[y] est [a] considerer que pour} le bien general des affaires. Il est cependant que {ses secours cessent,
 lesquelz, regardant a ce qui} s'est passé, apportant peu d'advancement pour le so[blot]ire (?) d'Iceulx, et
 plustost causent la ruine {des dites provinces que leur soulagement; n'y ha (?) que les forces estant debiles et
 quasy} egales de part et d'aultre, elles n'entreprennent rien de grand, se contentant de prendre quelques petites
 villes de peu d'importance, dont l'ennemy se rend puis apres maistre a son tour, ou en attaque d'aultres a mesme
-temps desquelles il se prenant (?). Estant a croyre qu'il serviroit plus a leur repos {de se resouldre a tenir
+temps desquelles il se prenant. Estant a croyre qu'il serviroit plus a leur repos {de se resouldre a tenir
 [d e u n e s a c m l s] (?) ensemble, moiennant qu'on [n] (?) lesditz ennemis. Suivront la guerre dedans les
 provinces, seroient contrains d'acquerir (?) a leur (?) [?] le veoiant presser, que commencent ainsy [?]
 renouveleroit (?) les esperances, [?]eroit oublier les miseres passées et esleveroit les courages des catholiques a}
@@ -298,7 +298,7 @@ fomente l'un des partis} auec aussy [?].
 
 ## f. 49v
 
-quil prenne dauantage sur laultre, comme que les ennemys {se preualent (?) des [?]} (decoded letters "des c a m e s e"; gloss "ragnia") voulans que toutes choses demeurent en telle balance que tous venans a [underlined: s c v X] {[d]ebiliter egalement, et a le disposer deux a sa volunte (?), ou au moins dissipe[r] tellement ceste} couronne, {que venant a se} separer entre plusieurs en prenant par mesme moyen sa part aux endroicts quil luy seront plus commodes, {elle perde toute occasion [a] de ialousie de} sa grandeur passer, laquelle seule a pour trauerser {ses entreprinses, et pouuoit faire le mesme a ses successeurs sil demeuroit en son entier}. Confortent ceste opinion par ce exemple de ce qui cest passe, {disans que sa dite Maieste ayant este plusieurs fois endormy de lestat des affaires, et de ses} remedes necessaires y estre appliques par son dit, pourtant dauantage {[?] ayant tousiours continue (?) de disposer la conduite diceux [?]} vne longueur qui ne promet point de fin, concluans quil fault infailliblement croyre que {[l]es forces [?] sabatent pour faire [?] … quelle ne [?] deuenir la dite [441] iouyr de plus de repos (?)}.
+quil prenne dauantage sur laultre, comme que les ennemys {se preualent (?) des [?]} (decoded letters "des c a m e s e"; gloss "ragnia") voulans que toutes choses demeurent en telle balance que tous venans a [underlined: s c v X] {[d]ebiliter egalement, et a le disposer deux a sa volunte, ou au moins dissipe[r] tellement ceste} couronne, {que venant a se} separer entre plusieurs en prenant par mesme moyen sa part aux endroicts quil luy seront plus commodes, {elle perde toute occasion [a] de ialousie de} sa grandeur passer, laquelle seule a pour trauerser {ses entreprinses, et pouuoit faire le mesme a ses successeurs sil demeuroit en son entier}. Confortent ceste opinion par ce exemple de ce qui cest passe, {disans que sa dite Maieste ayant este plusieurs fois endormy de lestat des affaires, et de ses} remedes necessaires y estre appliques par son dit, pourtant dauantage {[?] ayant tousiours continue (?) de disposer la conduite diceux [?]} vne longueur qui ne promet point de fin, concluans quil fault infailliblement croyre que {[l]es forces [?] sabatent pour faire [?] … quelle ne [?] deuenir la dite [441] iouyr de plus de repos (?)}.
 
 Et monstrant questans entre pareillement Catholiques et aussy desireux de la conseruation de la religion que entre qui se sont vnis et liges soubs pretexte de la maintenir, voudroient aussi pou(r) souffrir la diminution dIcelle, non que leuersion (&?) pour y auoir semblable Interest, {mais quayant pleu a Dieu appeler [315] (comme par miracle) a la succession de ceste dignite, veu que} tant daultres le precedoient en Icelle qui par raison {naturellement debuoient lexclure, laissant} des enfans, il le fault recognoir(e), {quoyquil soit heretique; et esperent quil luy touchera le cueur (?) [et] luy fera la grace de le reunir, rauoir en [?] mise (?); et quand il demeureroit en son opinion sans la vouloir [?] … [a] cause que (?)} estant la cause de laquelle Il sagit celle du mesme dieu, Il est a croyre quil ne la abandonnera, et les Catholiques {de party et daultre estans daccord le pourront tellement brider par le traicte quil} se fera auec luy, quil ne sera en son pouuoir dy rien. Jmmonde (?) estant principalement seul {a randre (?) ceste secte en (gloss: et) toutefoys aulcun (?) … et qui ayant vescu des sa ieunesse en} perpetuelle peine et trauail, pauure et miserable, desirera tant le repos, estant comme il est {desia sur le retour de son aage, quil ne sestudiera qua le conseruer pour luy [et]} ses subiectz. Et quand Il luy prendroit enuye den disposer (aucunement, word circled) oy. auroit plus gangne {sur luy en faisant la paix quen plusieurs batailles}, & parce qualors Indubitablement toutz {les Catholiques suniroient contre luy} et auec Iuste raison se tiendroient {libres du serment de fidelite quilz luy auroient preste. Quilz dient aussy que la suite du [?] longue [?] … non seulement naffermira la religion, mais} partant dImpietes qui se commettent, ausquelles la pluspart sabandonnent par lImpunite dIcelles, latheisme se va coulant et prenant pied peu a peu.
 
@@ -307,7 +307,7 @@ Quenchores que telles raisons se puissent refuter et confondre par daultres plus
 
 ## f. 50r
 
-{[?]tions (?) toutes contraires, et si vous considerez comme peu a peu ilz vont minant l'authorité de celuy (?),
+{[?]tions (?) toutes contraires, et si vous considerez comme peu a peu ilz vont minant l'authorité de [z6z] (?), luy
 ayant premierement osté la disposition des finances, le commandement aux armes, et que par pratiques et aultres voyes
 ilz luy diminuent le credit, tant qu'il [e n p e u u e n t u u u s i o n e r e s], que leur intention est de
 l'abaisser le plus qu'ilz pourront. Dieu veulle que je me trompe, et ne scay s'ilz [?] parvenoient a leurs fins,
@@ -331,8 +331,8 @@ resolution sur la partie de cinquante mil escutz dont les seigneurs don Joan et 
 tousiours esperance. Je vous ay mandé par ma precedente que je m'y estois acheminé pour {[a] prendre congé du Roy afin
 de m'en retourner, comme j'estimois le faire, ayant [e r i n s p r e e a s] de ma demande} le long temps que l'on
 avoit tardé sans me respondre; mais puis que l'on m'a donné {moyen de sejourner davantage, j'attendray une [n c t o
-r] (?) tout le mois; pour quoy s'il [?] la volonté de celuy (?) et la vostre, et si dedans ce temps il ne m'est
-pourveu de moyens, je prendray ma derniere (?) resolution, [n'y] ayant tant plus d'o[r] (?) de retourner [a m e n d i
+r] (?) tout le mois; pour quoy s'il [?] la volonté de [z6z] et la vostre, et si dedans ce temps il ne m'est
+pourveu de moyens, je reprendray (?) ma premiere resolution, [n'y] ayant tant plus d'o[r] (?) de retourner [a m e n d i
 e r u e] (?) les langaiges qui m'ont esté tenus, et ayant esté vaines (?) mes plaintes sans que les miennes ayent esté
 entendues, et si r[?] ... sans [?] a vostre [?] suffisant tesmoignage que [u o r m i t h u e s] inutile}. Je vous
 baise bien humblement les mains et prie Dieu qu'il vous conserve en santé tres heureuse et longue vye. A Burgos le

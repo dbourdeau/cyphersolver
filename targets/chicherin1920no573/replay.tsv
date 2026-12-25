@@ -1,0 +1,96 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+L01	c8 c9 c10 c11 c12 c13 c14 c15 c16 c17 c18 c19	pririmactsia	[prinimaetsia]	marked
+L01	c20 c21 c22 c23	d{c21}ia	[dlia]	marked
+L01	c33 c34 c35 c36	oami	[vami]	marked
+L01	c37 c38 c39 c40 c41	paati	[piati]	marked
+L01	c42 c43 c44 c45 c46 c47	tysi{c46}c	[tysiach]	marked
+L01	c61 c62 c63 c64 c65 c66 c67 c68 c69	priniatiu	[priniatiiu]	marked
+L01	c70 c71 c72 c73 c74 c75 c76 c77 c78 c79 c80 c81 c82 c83 c84	t{c71}mtrinadeatogo	[chetyrnadcatogo]	marked
+L01	c85 c86 c87 c88 c89 c90 c91	tysiaen	[tysiachi]	marked
+L01	c92 c93 c94 c95 c96 c97	nash{c96}h	[nashih]	marked
+L01	c98 c99 c100 c101 c102 c103 c104 c105 c106 c107 c108 c109 c110	votnnoplenuyh	[voennoplennyh]	marked
+L01	c115 c116 c117 c118 c119 c120 c121	ptrvai{c121}	[pervaia]	marked
+L01	c128 c129 c130 c131 c132 c133 c134 c135	anglican	[anglichan]	marked
+L01	c136 c137 c138 c139 c140 c141 c142 c143	pereidct	[pereidet]	marked
+L01	c144 c145 c146 c147 c148 c149 c150 c151	fi{c146}skuiu	[finskuiu]	marked
+L01	c159 c160 c161 c162 c163 c164 c165 c166 c167	desiatoqo	[desiatogo]	marked
+L01	c170 c171 c172 c173 c174 c175	m{c171}skvy	[moskvy]	marked
+L01	c176 c177 c178 c179 c180 c181 c182 c183	seoodnia	[segodnia]	marked
+L01	c184 c185 c186 c187 c188 c189 c190	vythalo	[vyehalo]	marked
+L01	c194 c195 c196	se{c196}	[sem]	marked
+L01	c197 c198 c199	doa	[dva]	marked
+L01	c200 c201 c202 c203 c204 c205 c206 c207	etloveka	[cheloveka]	marked
+L01	c210 c211 c212	mik	[nih]	marked
+L01	c219 c220 c221 c222	nu{c221}q	[nolq]	marked
+L01	c240 c241 c242 c243 c244 c245	ofictr	[oficer]	marked
+L01	c246 c247 c248 c249 c250 c251 c252	{c246}antnyi	[ostalqnye]	marked
+L01	c253 c254 c255 c256 c257 c258 c259 c260 c261 c262	cislennost	[chislennostq]	marked
+L01	c263 c264 c265 c266 c267 c268 c269 c270 c271	pitersko{c271}	[piterskoi]	marked
+L01	c278 c279 c280 c281 c282 c283 c284 c285 c286 c287 c288 c289	priuroccnuoi	[priurochennoi]	marked
+L01	c296 c297 c298 c299 c300 c301 c302 c303 c304	{c296}tsiatomu	[desiatomu]	marked
+L01	c305 c306 c307 c308	esee	[esce]	marked
+L01	c309 c310	nc	[ne]	marked
+L01	c311 c312 c313 c314 c315 c316 c317 c318	izotstna	[izvestna]	marked
+L01	c319 c320 c321 c322 c323 c324 c325 c326 c327	ve{c321}oiatno	[veroiatno]	marked
+L01	c330 c331 c332 c333 c334 c335 c336	bolgsht	[bolqshe]	marked
+L01	c337 c338 c339 c340 c341 c342 c343	dvuhsat	[dvuhsot]	marked
+L01	c344 c345 c346 c347 c348	it{c346}go	[itogo]	marked
+L01	c349 c350 c351 c352 c353	vkolo	[okolo]	marked
+L01	c354 c355 c356 c357 c358 c359 c360 c361	piapisop	[piatisot]	marked
+L01	c371	{c371}	[x]	marked
+L01	c388 c389 c390	uta	[sta]	marked
+L01	c391 c392 c393 c394 c395 c396	finno{c396}	[finnov]	marked
+L01	c405 c406 c407 c408 c409	nomsr	[nomer]	marked
+L01	c410 c411 c412	sht	[shestq]	marked
+L01	c413 c414 c415	ptq	[piatq]	marked
+L01	c416 c417 c418 c419 c420 c421	dtvia{c421}	[deviatq]	marked
+L01	c422 c423 c424	doa	[dva]	marked
+L01	c427 c428 c429 c430 c431 c432 c433 c434 c435 c436 c437	ograniteuii	[ogranichenii]	marked
+L01	c438 c439 c440 c441 c442 c443	aartii	[partii]	marked
+L01	c446 c447 c448 c449 c450	{c446}dnoi	[odnoi]	marked
+L01	c451 c452 c453 c454 c455	triti	[tretiu]	marked
+L01	c456 c457 c458 c459 c460 c461 c462	polucen	[poluchen]	marked
+L01	c469 c470 c471 c472 c473 c474 c475	vt{c471}tzda	[otpravki]	marked
+L01	c476 c477 c478 c479 c480 c481 c482 c483 c484 c485	traustorta	[transporta]	marked
+L01	c488 c489 c490	{c488}to	[eto]	marked
+L01	c491 c492 c493 c494 c495 c496 c497 c498 c499 c500 c501 c502 c503 c504	banam{c496}iruvtsia	[balansiruetsia]	marked
+L01	c505 c506 c507 c508 c509 c510 c511 c512 c513 c514 c515	zaderjanicm	[zaderjaniem]	marked
+L01	c516 c517 c518 c519 c520 c521 c522 c523	ofice{c521}ov	[oficerov]	marked
+L01	c534 c535 c536 c537 c538 c539 c540 c541	vtoricno	[vtorichno]	marked
+L01	c542 c543 c544 c545 c546 c547 c548 c549 c550	soob{c546}yito	[soobscitq]	marked
+L01	c561 c562 c563 c564	nynt	[nyne]	marked
+L01	c571 c572 c573 c574	{c571}{c572}bo	[libo]	marked
+L01	c575 c576 c577 c578 c579 c580 c581	itepeni	[stepeni]	marked
+L01	c582 c583 c584 c585 c586 c587 c588 c589 c590 c591	ispvlniniu	[ispolneniiu]	marked
+L01	c592 c593 c594 c595 c596 c597	stat{c596}a	[statia]	marked
+L01	c619 c620 c621 c622 c623 c624 c625	od{c621}ndvr	[dvenadcatogo]	marked
+L01	c626 c627 c628 c629 c630 c631 c632 c633	fsfralia	[fevralia]	marked
+L01	c636 c637 c638 c639 c640 c641 c642 c643 c644 c645 c646 c647 c648	arhangtlqs{c646}ih	[arhangelqskih]	marked
+L01	c649 c650 c651 c652 c653 c654 c655 c656	ositerah	[oficerah]	marked
+L01	c657 c658 c659 c660	snop	[stop]	marked
+L01	c663 c664 c665 c666 c667 c668 c669 c670	svglasny	[soglasny]	marked
+L01	c671 c672 c673 c674 c675 c676 c677 c678 c679 c680 c681	{c671}orvlnovity	[vozobnovitq]	marked
+L01	c682 c683 c684 c685 c686 c687 c688 c689 c690	stoshenia	[snoshenia]	marked
+L01	c691	a	[s]	marked
+L01	c692 c693 c694 c695 c696 c697 c698 c700	avst{c696}iei	[avstriei]	marked
+L01	c701 c702	od	[ob]	marked
+L01	c703 c704 c705 c706 c707	oidom	[obmene]	marked
+L01	c717 c718 c719 c720 c721 c722 c723	plen{c721}yh	[plennyh]	marked
+L01	c724 c725 c726 c727 c728	nijet	[mojet]	marked
+L01	c731 c732 c733 c734 c735	nassa	[nasha]	marked
+L01	c744 c745 c746 c747	eh{c746}t	[ehatq]	marked
+L01	c748 c749 c750 c751 c752	aokez	[cherez]	marked
+L01	c753 c754 c755 c756 c757 c758 c759 c760	gcrmaniu	[germaniiu]	marked
+L01	c765 c766 c767 c768 c769 c770	doplyt	[doplytq]	marked
+L01	c773 c774 c775 c776 c777 c778 c779 c780	gtomanii	[germanii]	marked
+L01	c781 c782	ue	[ne]	marked
+L01	c783 c784 c785 c786 c787 c788 c789 c790 c791 c792 c793 c794	podveroaiasq	[podvergaiasq]	marked
+L01	c795 c796 c797 c798 c799 c800 c801	zahoaru	[zahvatu]	marked
+L01	c806 c807 c808 c809 c810 c811 c812 c813 c814 c815 c816 c817	podtoerjdaem	[podtverjdaem]	marked
+L01	c818 c819 c820 c821 c822 c823 c824 c825 c826 c827	zaiavrenic	[zaiavlenie]	marked
+L01	c836 c837 c838 c839 c840 c841	naihcm	[nashem]	marked
+L01	c842 c843 c844 c845 c846 c847 c848	jtlanii	[jelanii]	marked
+L01	c854	i	#	unread
+L01	c855 c856 c857 c858 c859 c860 c861 c862 c863 c864 c865	prodoljtnie	[prodoljenie]	marked
+L01	c866 c867 c868 c869 c870 c871 c872	sltdutt	[sleduet]	marked

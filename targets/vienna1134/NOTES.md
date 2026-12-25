@@ -158,8 +158,9 @@ the write-up uses.
   checked letter by letter against the Vulgate on fol. 1r and two more lectionary pages (readings/lectionary_check.txt).
 - [x] print: Vulgate (lectionary); Adam of St Victor, Salve mater salvatoris (88v); Isidore, Etym. VII (89r); Antidotarium
   Nicolai, Sigerist 1923, Rose 1894, Mesue 1513 and the la-recipes corpus (86r); Salmon 1891 and Meyer 1908 Old French
-  recipes; Analecta Hymnica, Cantus Index, DIAMM for the 89r-89v Marian pieces. Tentzel 1691 and Bischoff 1954 (MIÖG 62)
-  not reached; they describe the alphabet, not the charms, as far as Denis reports.
+  recipes; Analecta Hymnica, Cantus Index, DIAMM for the 89r-89v Marian pieces. Bischoff 1954 (MIÖG 62)
+  read 22 Dec 2026 (MGH PDF): pp. 10-11 nos 42-43 and table p. 24, letter forms taken from Denis 1795, no table for
+  the charm hand and no reading of the charms. Tentzel 1691 not reached.
 - [x] key-rebuild: hand-2 table rebuilt from secure words, then a measured census of 397 signs with leave-one-out
   rules (readings/g2_census.md); Y-fork = final s, Z after o = r, looped crossed stem = o.
 - [x] retry: every page re-read with the corrected tables; shape classes decoded with two new models (lang/ fro-1200,

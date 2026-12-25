@@ -2,7 +2,7 @@
 import sys, os
 from PIL import Image, ImageOps
 Image.MAX_IMAGE_PIXELS=None
-R="/Volumes/SPOF_2/Archives-Veille-cyber/RECUS-ARCHIVES/saarla-nassau-saarbruecken-ii-4683-2026-11-26/images"
+R="$WORK/saarla-nassau-saarbruecken-ii-4683-2026-11-26/images"
 fol=sys.argv[1]; x0,y0,x1,y1=map(float,sys.argv[2:6]); out=sys.argv[6]
 md=int(sys.argv[7]) if len(sys.argv)>7 else 1600
 im=Image.open(os.path.join(R,f"SaarLA_A01-002-04683_fol. {fol}.jpg")).convert('L')

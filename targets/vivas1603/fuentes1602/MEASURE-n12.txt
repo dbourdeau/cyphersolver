@@ -1,0 +1,31 @@
+n12_cipher_A.txt key_before.tsv new_values_n18.txt groups 186 coverage 0.790 similarity 0.714 best shuffled 0.292
+PASS
+status attested : codes 37 always in place 35 ; occurrences in place 81/83
+   not in place: 204=do(1/2) 246=en(3/4)
+status once : codes 22 always in place 21 ; occurrences in place 26/27
+   not in place: 192=zis(0/1)
+status added after test : codes 5 always in place 5 ; occurrences in place 9/9
+   not in place:
+status n18 : codes 9 always in place 7 ; occurrences in place 9/11
+   not in place: 357:=muca(0/1) 393:=otra(0/1)
+   in place: 440=mi(1) 294:=ermano(1) b=s(1) 544=is(3) 411=le(1) 414:=platica(1) 335=a(1)
+status proposed : codes 9 always in place 9 ; occurrences in place 17/17
+   not in place:
+   in place: 809=i(8) 201=di(2) 203:=don(1) 228=des(1) 243:=estado(1) 185=car(1) 337=e(1) 428=lan(1) 922=fre(1)
+no value: 358: 233 197: 983 657 898 769 317: 254: 657 ?~ ?~ ?~ ?~ ?~ ?~ 966 657 658 654 694 267: 233 401: 898 168: 757 585: 232 492: 657 757 585: 517 233 438: 657 657 392
+[358:] a zer ta do fu [233] la [197:] con que [983] [657] tes al ar [898] duque mi ermano de los mo ti [769] i [317:] s que a ue is en ten di do le ua don iu an de me di zis a [254:] i de las de mas cosa [657] que s i [?~] [?~] [?~] [?~] [?~] [?~] [966] [657] de franzia de las platica [658] del duque de a [654] co [694] i mos de ro si en [267:] como lo se ra que lo a ga is de lo de mas que su pi [233] re des [401:] el ar [898] duque ui ua con [168:] i pre [757] ga [585:] con ui ni [232] re para su [492:] i de a que los estado [657] i asi s lo en car go muca con las gra zi as que se s de [757] de lo e co i que me ad uir ta is de [585:] a de lan te se [517] fre zi [233] re en es tos [438:] [657] i otra [657] se me [392] tes
+
+--- reported without a bar: key_before.tsv alone
+n12_cipher_A.txt key_before.tsv  groups 186 coverage 0.731 similarity 0.646 best shuffled 0.309
+PASS
+status attested : codes 37 always in place 35 ; occurrences in place 81/83
+   not in place: 204=do(1/2) 246=en(3/4)
+status once : codes 22 always in place 21 ; occurrences in place 26/27
+   not in place: 192=zis(0/1)
+status added after test : codes 5 always in place 5 ; occurrences in place 9/9
+   not in place:
+status proposed : codes 9 always in place 9 ; occurrences in place 17/17
+   not in place:
+   in place: 809=i(8) 201=di(2) 203:=don(1) 228=des(1) 243:=estado(1) 185=car(1) 337=e(1) 428=lan(1) 922=fre(1)
+no value: 358: 233 197: 983 657 898 440 294: 769 317: b 544 411 254: 657 ?~ ?~ ?~ ?~ ?~ ?~ 966 657 414: 658 654 694 267: 335 544 233 401: 898 168: 757 585: 232 492: 657 357: 757 544 585: 517 233 438: 657 393: 657 392
+[358:] a zer ta do fu [233] la [197:] con que [983] [657] tes al ar [898] duque [440] [294:] de los mo ti [769] i [317:] [b] que a ue [544] en ten di do [411] ua don iu an de me di zis a [254:] i de las de mas cosa [657] que s i [?~] [?~] [?~] [?~] [?~] [?~] [966] [657] de franzia de las [414:] [658] del duque de a [654] co [694] i mos de ro si en [267:] como lo se ra que lo [335] ga [544] de lo de mas que su pi [233] re des [401:] el ar [898] duque ui ua con [168:] i pre [757] ga [585:] con ui ni [232] re para su [492:] i de a que los estado [657] i asi s lo en car go [357:] con las gra zi as que se s de [757] de lo e co i que me ad uir ta [544] de [585:] a de lan te se [517] fre zi [233] re en es tos [438:] [657] i [393:] [657] se me [392] tes

@@ -13,3 +13,7 @@ The reader is a model (Claude Sonnet); this is AI work throughout, not checked b
 
 Notes on this page (the reader's, translated from French; « (hist.) » guesses of the reader about events are history and not text, and are left out here):
 - Clear stretches: « die van een andere staat waren verklaar(d) » (those of another state were declared), « dewelke », « in dit oogenblik » (« oogenblig » as decoded), « ende voor ». Doubtful: « d onder ». The reader adds a historical guess (status of persons declared of another state) that is not in the text.
+
+## Clear copy paired (23 Dec 2026)
+
+This page is the end of N° 23 (3 Jan 1798). Its text is in the chancery clear copy on v0035 right, v0038 left, `cleartext_n23.txt`. The partial reading above was made before the pairing and is unchanged; `decryption_v0039.txt` is now the output of table v4.

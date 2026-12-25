@@ -1,10 +1,10 @@
 # wessel1771: Teodor Wessel, cipher letter of 24 March 1771 (six articles), AP Łódź 39/592/0/1.4/142, catalogue 4981
 
-Status: in progress (read in part, under the write-up bar: 68.7 % of words certain, below the 80 % of the "open avenues" tier; maintainer review round 32, 9 Dec 2026).
+Status: in progress (read in part, under the write-up bar: 77.4 % of words certain since the 23 Dec 2026 pass, 68.7 % before; below the 80 % of the "open avenues" tier, maintainer review round 32, 9 Dec 2026).
 
-Contributor's summary: **read in part.** 173 of 252 words are certain (68.7 %); 68 are probable (one lost or extra dot, or a mirrored sign), 10 restored, 1 unresolved. The 95 % bar is not met. The key was learned from clear text written next to the cipher (key recovered based on adjacent plaintext).
+Contributor's summary: **read in part.** 195 of 252 words are certain (77.4 %; 173 before 23 Dec 2026); 47 are probable (a sign has to be corrected), 10 restored. The 95 % bar is not met. The key was learned from clear text written next to the cipher (key recovered based on adjacent plaintext).
 
-**The transcriptions, the key, the decoding and the reading were made by AI agents (Claude Opus 5.5 and Sonnet 5.5) run by Brice Dudout. No person has checked them.** Contributed by Brice Dudout (L'Europe chiffrée), 9 Dec 2026.
+**The transcriptions, the key, the decoding and the reading were made by AI agents (Claude Opus 5.5, Sonnet 5.5 and, on 23 Dec 2026, Opus 5.6) run by Brice Dudout. No person has checked them.** Contributed by Brice Dudout (L'Europe chiffrée), 9 Dec 2026.
 
 ## Source
 Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/142, scans 26-29, left column (catalogue 4981, described as "six geometric cipher articles of 24 March 1771"). The right column of the same scans is the reply of 10 April 1771, in which every cipher line has its clear Polish written next to it. No image is in this PR.
@@ -25,8 +25,8 @@ Pigpen (Freemason-type) substitution: 13 shapes (box, four open boxes, four corn
 `reading.md` (Polish, certain / {probable} / [restored] / ‹unresolved›), `translation.md` (English), `decryption.txt` (unedited decoding). The reply of 10 April confirms articles 1, 4, 5 and 6. The sense: insist at the Senate against the old opinion; console Dzierżanowski and have him write to Pułaski and Walewski; gather well-meaning people at Preszów with the Ordynat and the voivode's wife of Bełz; keep out of projects and decoys.
 
 ## Remaining gaps
-- 68 probable words (a lost or extra dot, or a mirrored C/D sign) - blocker: not-attempted; the scans are public on szukajwarchiwach.gov.pl, so a blind human check of the dot counts on the doubtful signs can be made from here.
-- 10 restored words (one illegible sign each) and 1 unresolved word ("kończyńskiemi", article 6) - blocker: not-attempted; look at the signs on the full-resolution scans; the referent of the unresolved word is not identified.
+- 47 probable words - blocker: workable; on most of them the two transcriptions agree and the sign itself is not the one the word needs (z for w or d, b for s): probably slips of the cipher clerk. A person's look at the scans (public, szukajwarchiwach.gov.pl) would tell a slip from a misread sign.
+- 10 restored words, each with a sign left undecided (often one dot or two) - blocker: workable; same check. For "korczyńskiemi" (article 6) the printed act cited in issue #2693 was not opened here.
 - The reply of 10 April (right column, with its own clear text) and the French letter on scans 35-37 - blocker: not-attempted; same key, not read here.
 - Catalogue 4937-4939 and 4980 (Piasecki, same file) - blocker: not-attempted; not pigpen (syllables of a word dispersed along the line, probable transposition), another system with its own catalogue entries, outside this target.
 
@@ -35,17 +35,17 @@ Pigpen (Freemason-type) substitution: 13 shapes (box, four open boxes, four corn
 - [x] clear-pages: the reply's clear Polish is a different letter's text, not a decipherment of 24 March.
 - [n/a] known-keys: lasocki1771 (same archive series) uses numerical systems; no other pigpen key known.
 - [ ] print: Konopczyński and Pułaski (Teki Teodora Wessla) not consulted.
-- [ ] key-rebuild: dot-count check on the 68 probable words not made. A second AI transcription of the left column exists since 16 Dec 2026 (see "16 Dec 2026" below); it is not a check on the scan.
+- [x] key-rebuild: blind transcription of the whole column and a look at the scan at every disagreement, 23 Dec 2026 (model, not a person). A second AI transcription of the left column exists since 16 Dec 2026 (see "16 Dec 2026" below); it is not a check on the scan.
 - [ ] retry: after the sign check.
 
 ## Transcription doubts
-- dot counts (0/1/2) on the signs of the 68 probable words (listed in reading.md, raw decoding -> expected) - read: as the
-  sense requires, counted as holes; checked: decode, transcription (two AI passes and a targeted third pass); not checked on
-  the image by a person.
-- 10 signs read "?" (illegible) in the consensus transcription - read: restored from the sense, counted as holes; checked:
-  decode, transcription; not checked on the image by a person.
+- signs of the 47 probable words (listed in reading.md, raw decoding -> expected) - read: as the sense requires, counted as
+  holes; checked: decode, transcription (blind fourth pass, look at the scan at the disagreements, 23 Dec 2026); not checked
+  on the image by a person.
+- 10 signs read "?" in the consensus transcription - read: restored from the sense, counted as holes; checked: decode,
+  transcription; not checked on the image by a person.
 - three signs outside the frozen key (bare r = p, D** = f, U** = h) were valued after the first reading - read: p, f, h;
-  checked: decode (25+ occurrences of bare r), transcription.
+  checked: decode (bare r: 42 occurrences in the column, 25+ of them read as p), transcription (all 42 bare in the blind pass too).
 
 Key licence CC BY 4.0.
 
@@ -62,3 +62,15 @@ What the PR review of #2536 found by mapping his token arrays into the notation 
 ### Remaining gaps (second transcription)
 - the 23 places (bare r or r with one dot) and the U** or U2 disagreement (h in "ch" or r) are not settled on the scan - blocker: workable; the scans are public on szukajwarchiwach.gov.pl (a blind human check at the 23 places and at the words with U**)
 - his token arrays are not in this folder - blocker: workable (he was asked to send one line per line as a file)
+
+## 23 Dec 2026: blind fourth transcription, 173 -> 195 of 252 words certain
+
+Protocol written and hashed before the work (`prereg/PROTOCOL-2026-12-23.md`, SHA-256 bc99bff4...c217; local hash only, no time stamp token).
+
+- **Blind pass.** A Claude Opus 5.6 agent transcribed the left column (75 lines, 1,354 signs) from enlargements, without the key, the reading or the earlier passes (`transcriptions/T3_blind.txt`, hashed before comparison). It equals the published consensus on 1,296 of 1,354 signs (95.7 %).
+- **Disagreements.** The 56 places were looked at on the scan by a second Opus 5.6 reader, who knew the reading; a sign is kept when two of three voices agree, otherwise it becomes "?" (`transcriptions/arbitration-2026-12-23.tsv`). Two causes explain most of them: the writer often joins the two dots into a short dash (n** = r, O** = i, 7** = l, C** = ę read with one dot before), and the "4"-shaped sign is L and J written joined, with a stroke between them (hence `ktoremu`, `honorem`).
+- **Count.** Same key (`key.tsv`), same rule, same 252 words: 25 words up, 3 down (trzeba, kłaniam, naród: one or two dots, undecided). 195/252 = 77.4 %.
+- **Bare r or r with one dot** (open since #2536): the blind reader saw 42 bare r and no r with one dot in this column. In the right column the writer does dot the p. The two columns differ in this habit; no missed dot was found.
+- **Key relearned from the right column alone** (`scripts/build_key_right_column.py`, 347 word pairs): it gives the same letter as `key.tsv` on 23 signs (l for ł counted as the same). It gives no value to bare r (one occurrence) or D** (none), no majority to J** (h 9 of 19, against u), and s, not h, to U** (4 of 4). So p, f and h in this column rest on the letter itself, not on the glossed column. The protocol said that a sign without a value there stays a hole: under that stricter rule the count is 154/252 (61.1 %; 139/252 = 55.2 % for the reading of 9 Dec). The headline count keeps the published key so that before and after compare.
+- **U\*\*** (h or r, #2536): not settled by the right column, where it is s four times.
+- **korczyńskiemi** (article 6): proposed by Jakub Frąckiewicz (issue #2693, 18 Dec 2026), from the two dots of the third sign, and checked on the scan by the maintainer. The blind pass agrees on that sign (it was made without knowledge of the issue). The credit for the word is theirs.

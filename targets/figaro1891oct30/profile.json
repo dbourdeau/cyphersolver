@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "target": "figaro1891oct30",
+  "title": "Le Figaro COCO cipher notice, 1891-10-30 (catalogue 7209)",
+  "documents": [
+    {
+      "id": "7209",
+      "read": "read in part",
+      "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1891-10-30, COCO notice, facsimile 18911030-COCO",
+      "year": 1891,
+      "date": "1891-10-30",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior readings by Reinhard (aureleindicia/figaro-cryptogrammes, lectures-P1.tsv line 9, 29 Nov 2026) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Vendredi 30.10.1891 - 18911030-COCO.md); also listed as decrypted on Didier Müller's site."
+      },
+      "length": {
+        "tokens": 54,
+        "unit": "letters",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1891/18911030-COCO.jpg, SHA-256 d2d2bd30fad920bb418173f8ea4efd761146af2686c59725814d8f26fa2fecc1; see sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "25-letter French Caesar shift (plain = cipher - 15 mod 25, omitting w) across five unspaced alphabetic clusters framing clear tokens COCO, Rome, me, and 2.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 18,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "after reading",
+      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, lectures-P1.tsv line 9, 29 Nov 2026), Daniel Navarro Leiva (Dani-Navarr0/Ciphers, 18911030-COCO.md), and Didier Müller's Le Figaro index."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription, 25-letter W-less French Caesar recovery, mechanical replay, and 5,000-trial random key permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 54 enciphered letters and 4 interspersed clear tokens from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "Recovered the zero-free-parameter 25-letter W-less French Caesar shift (-15 mod 25), yielding 'Rétabli bronchite grave, serai [à] Rome, qui ne me soigne ; 2 vite, t'adore, chérie.'",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "frequency analysis"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz (0 exceedances, z = 4.25 >= 3.5, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Review round 22 (PR #2984, AI agent review): qudne and vitre, left open, counted as holes with the three corrected letters (5 of 10 words sure); notes that still read qudne as qui ne corrected; prior readings named in the method basis.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Key and reading published before by Reinhard and Navarro Leiva; zero-free-parameter 25-letter French Caesar shift (-15 mod 25, omitting w) confirmed across all five alphabetic clusters, aligning syntactically with clear 'Rome' and 'me' and passing 5,000-trial permutation control.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued #7209 in cyphersolver."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "note": "Read on 29 November 2026 (lectures-P1.tsv, line 9)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published key and reading in Dani-Navarr0/Ciphers (18911030-COCO.md)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and listed 18911030-COCO.jpg as decrypted."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-21",
+        "note": "Visual transcription, mechanical replay, and 5,000-trial control (with AI assistance (Gemini))."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "7209",
+        "reading_review": {"grade": "B", "by": "PR review of #2984 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Half the words are sure and give the sense (recovered from bronchitis, will be in Rome, adore you); qudne and vitre are left open."},
+        "language": "fr",
+        "state": "read in part",
+        "summary": "COCO: recovered from serious bronchitis, shall be [in] Rome; [qudne] care for me [2] [vitre]; adore you darling.",
+        "read_share": 0.5,
+        "cipher_words": 10,
+        "holes": 5,
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.5,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "5 of 10 words sure; 5 holes (retabl[i], sera[i], ad[o]re; qudne, vitre open). The replay gives 7/10 words equal to the key output.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control passed with 0 exceedances and z = 4.25; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "Open spans qudne and vitre plus 3 single-letter slips (retabl[i], sera[i], ad[o]re)",
+        "blocker": "too-short"
+      }
+    ]
+  }
+}

@@ -16,3 +16,7 @@ The reader is a model (Claude Sonnet); this is AI work throughout, not checked b
 
 Notes on this page (the reader's, translated from French; « (hist.) » guesses of the reader about events are history and not text, and are left out here):
 - Clear stretches: « te antwoorden », « zaak met alle […] te vervolgen », « deze gelegenheid te kennen dat de keizer niet […]ig had kunnen zijn […] de fransche » (the verb of « te kennen » is missing: a hole). The clearest sentence of its lot; its subject (the minister) is not identified.
+
+## Clear copy paired (23 Dec 2026)
+
+This page is the end of the dispatch of 12 Nov 1796 (12 Nov 1796 (date of the clear copy)). Its text is in the chancery clear copy on v0483 right, `cleartext_nov12.txt`. The partial reading above was made before the pairing and is unchanged; `decryption_v0484.txt` is now the output of table v4.

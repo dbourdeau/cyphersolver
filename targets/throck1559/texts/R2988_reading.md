@@ -8,6 +8,9 @@ text to confirm them. Lines 1-4 follow `../main_decrypt.txt` pass 2; lines 5-15 
 image) and its code list, which the September passes had not used (*have*, *had*, *as*, *so*, *whom*, *upon*, *at*,
 *all*, *this*, *in*, *be*, *your Majesty*).
 
+Update 22 Dec 2026: 20 sign labels in `R2988_signs.tsv` were corrected (`../NOTES.md`). No word changes; look-alike
+choices are now 10 of 496 (2.02%, contributor's measure), and the 6% above is the earlier figure.
+
 Conventions: plain = carried by the figures and the key; `[?word]` = a code read from sense only, or a word with a
 sign not matched; `[word]` supplied; `[…]` unread; `[k̲]` = an unidentified code sign. Spelling as the figures give it.
 
@@ -40,4 +43,4 @@ felicite. […] Paris the tenth of [?Julii].
   calendar not seen here): ť (l. 5) = *not*, 1̲ k̲ (l. 6) = *such things*, both now in the reading as [?not] and
   [?such things]; T at the end of l. 2 = *by* with the last sign a null, now [?by]; V (l. 7) = *can* ("who can enforme")
   is the alternative to [?I] and is left out of the reading as less secure. Sense only: no letter value changes.
-- The starred insertion after *plainli* (l. 13) keys to the margin note in the separate word code (throck1559margin).
+- The starred insertion after *plainli* (l. 13) keys to the margin note, which is in the shorthand of the margin (throck1559margin).

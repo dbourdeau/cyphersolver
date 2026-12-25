@@ -60,7 +60,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=78",
-        "notes": "Station 11 manuscript F only. All 132 groups through sstog. The following vtbbt and continuation notice are clear service material. Compare pp. 19, 67–68, 75 and 120–121."
+        "notes": "Station 11 manuscript F through sstog. The original collation preserves its 132 groups. Apply 9475/choices.tsv for seven letters attested in Wilno (pp. 19, 75) and station 16 (p. 120) and two c-hook readings on the manuscript (3.5, 49.4). The next vtbbt and continuation notice are clear service material."
       }
     }
   ],
@@ -104,13 +104,14 @@
       "Anthropic Claude Fable 5.2",
       "OpenAI GPT-6.3 Astra",
       "OpenAI GPT-6.2 Sol",
-      "Google Gemini (internal review of 1577)"
+      "OpenAI Codex",
+      "Google Gemini 4 Neon"
     ],
     "tools": [
       "Gap-aware columnar search derived from the Stomoniakov solver by tttzqw with Gemini 4 Carbon"
     ],
     "first_date": "2026-12-11",
-    "last_date": "2026-12-13"
+    "last_date": "2026-12-24"
   },
   "solution": [
     {
@@ -182,6 +183,12 @@
       "kind": "literature search",
       "what": "Searched the directive collections, diplomatic and Lenin volumes, journal and Polish indexes, the six parts of file 653 and the cipher catalogues. No matching earlier reading located.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "reading",
+      "what": "Collated seven letters from Wilno (pp. 19, 75, including sicrr for четырнадцатое and atjoc) and station 16 (p. 120) and two Folkman c hooks on p. 78 (3.5, 49.4; keeping both двадцать cells 4.4 and 89.5 bracketed under the cross-station rule and internal image checks); read Юза in 6238 while withdrawing doubtful [?выясним] (class A G40.2), [?с], and [?квитанции] (class A G63.5) and merging compound [Полтавско-Харьковском] in 9475 (125 of 186 exact: 51/90 in 6238, 74/96 in 9475).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -194,10 +201,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.634409,
+    "fraction_read": 0.672043,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "118 exact words out of 186 in the two cipher blocks (53/89 in 6238 and 65/97 in 9475). replay.py charges each repaired or doubtful word once. It excludes delimiters, padding and clear service text.",
+    "fraction_read_source": "125 exact out of 186 (51/90 in 6238, 74/96 in 9475). Each bracketed word counts as one hole. Markers, padding and the continuation are outside both counts.",
     "verification": [
       "key confirms",
       "statistical test"
@@ -210,14 +217,14 @@
     "provenance": "contributed",
     "gaps": [
       {
-        "item": "Earlier prohibition (lonsee), a possible delay in negotiations (zsnaogivaiut), the unidentified name and following words (iuza eoche uedeli), and the subject of “did not send” (?w)",
+        "item": "Earlier prohibition, delay, words after Юза, subject before the negative and the receipt word",
         "blocker": "needs-physical-access",
-        "detail": "A clean copy or another reception could resolve these six words."
+        "detail": "Another reception could settle the damaged letters or the c at the end of manoc."
       },
       {
-        "item": "mosiveu il in the Curzon clause",
+        "item": "s mosiveu il in the Curzon clause",
         "blocker": "needs-physical-access",
-        "detail": "The letters do not establish an object for “restore”. The reading leaves the two word positions open."
+        "detail": "The object of restore and the three proposed word boundaries are unclear."
       },
       {
         "item": "Letter differences in the 28 bracketed words, the supplied name delimiter, and the uncertain group placements",
@@ -225,7 +232,7 @@
         "detail": "A parallel reception, Soviet file copy or contemporary decrypt could resolve them."
       },
       {
-        "item": "1577. Belarusian place names, the distance from Bobruisk, the Kiev fighting, the unit after twenty, Biriuch, Shkuro and the repaired words in the alignment.",
+        "item": "1577. Abbreviations of distance and direction, remaining place names, the first front heading and the other bracketed words.",
         "blocker": "needs-physical-access",
         "detail": "The other receptions cover only some positions or repeat the doubtful signs. Check a complete Soviet copy or a contemporary decrypt."
       },
@@ -283,10 +290,10 @@
         "decryption": "decryption.txt",
         "reading": "reading_ru.md",
         "translation": "translation_en.md",
-        "summary": "Chicherin reports the date of the decree restricting export of art and antiquities, Glazenap’s activity at Narva, a proposed change of venue for the talks, the British consul’s agreement to forward radio messages from Reval and the lack of receipts from Lyngby.",
-        "cipher_words": 89,
-        "holes": 36,
-        "read_share": 0.595506,
+        "summary": "Chicherin reports the date of the decree restricting export of art and antiquities, Glazenap’s activity at Narva, a proposed change of venue for the talks, the British consul’s agreement to forward radio messages from Reval and the possible lack of receipts from Lyngby.",
+        "cipher_words": 90,
+        "holes": 39,
+        "read_share": 0.566667,
         "note": "The cipher body is separate from the clear service headings and closing. Whole brackets mark every correction or conjecture."
       },
       {
@@ -304,9 +311,9 @@
         "reading": "9475/reading_ru.md",
         "translation": "9475/translation_en.md",
         "summary": "A report for 14–15 December describes fighting near Narva and Kiev, railway stock taken in the Poltava and Kharkov districts and a raid on the headquarters of Mamontov’s cavalry corps and a combined group, possibly Shkuro’s.",
-        "cipher_words": 97,
-        "holes": 32,
-        "read_share": 0.670103,
+        "cipher_words": 96,
+        "holes": 22,
+        "read_share": 0.770833,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2211 (AI agent, for the maintainers); not a person",
@@ -315,7 +322,7 @@
           "independent": true,
           "note": "Read as Russian sentences: operational summary (Narva, Kiev, locomotives and cars taken, raid on Mamontov's corps and the combined group headquarters); 65 of 97 words exact, 16 repaired, 16 doubtful, all marked; the 1499 order reproduces on 660 cells (z 18.57); scans not opened. B (read in part)."
         },
-        "note": "The complete 40660 block. Excludes the later continuation. Of 97 cipher words, 65 read exactly, 16 require repairs and 16 remain doubtful. The sender is unsigned."
+        "note": "The complete opening with seven letters from Wilno and station 16, two c-hook readings on the manuscript (3.5, 49.4), and all doubtful words withheld. No signature. No continuation counted."
       }
     ],
     "parts": [

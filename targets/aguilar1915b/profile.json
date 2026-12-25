@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "target": "aguilar1915b",
+ "title": "General Cándido Aguilar, Veracruz, to General Agustín M. Galindo, Túxpam, 30 January 1915 (AHSEDENA, exp. XI/481.5/316, vol. I, PDF p. 68): two-figure cipher, read",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 68",
+   "date": "30 January 1915",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "Veracruz -> Túxpam",
+   "places": {
+    "from": "Veracruz",
+    "to": "Túxpam"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 213,
+    "distinct": 58,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=68",
+    "image_quality": "good",
+    "notes": "Montalvo's groups, compared with the scan in review; one group overtyped."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four runs of the alphabet a to z over 1-26, 27-52, 53-78 and 79-100, starting at 1 = r, 27 = z, 53 = o, 79 = j.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 58,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Not found on 23 Dec 2026 in this repository (targets, catalogue, leads) or HCPortal's register. DECODE and Cryptiana live and Narváez's work were not checked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Bernardo Montalvo directed the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Node.js search over the four starting letters, scored with Spanish quadgrams"
+  ],
+  "models": [
+   "Claude Fable 5.2, run by Bernardo Montalvo"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Montalvo: search over the four starting letters of the table, scored with Spanish quadgrams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Review: search on the first run alone (44 groups) gives the same key; the other 169 groups score -1.677, best of 2000 shuffled keys -4.726.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Search over the starting letters of the four runs, scored with Spanish letter sequences; repeated in review on the first run alone.",
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": 0.949,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "37 of 39 cipher words with every letter from the key as typed.",
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Review check, not docs/_validate.py: see verification/MEASURE.txt."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "montalvo",
+    "role": "new cipher with solution",
+    "note": "Issue #3265: found the telegram; transcription, key and reading, made with Claude. Zenodo 10.5281/zenodo.25546103, CC BY 4.0.",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "enviaré and sí, one letter each",
+    "blocker": "no-key-material",
+    "detail": "One group is overtyped, the other is a slip on the form."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram of 30 January 1915, PDF p. 68",
+    "transcription": "transcription.txt",
+    "decryption": "texts/t1_decryption.txt",
+    "reading": "texts/t1_reading.md",
+    "translation": "texts/t1_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.949,
+    "cipher_words": 39,
+    "holes": 2,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "Aguilar orders operations against Temapache, announces a column by Tampico towards Tantoyuca, and tells Galindo to accept the surrender of the rebels: guarantees for those who did not serve Huerta, prison for those who did.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3265 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Coherent orders in Spanish that complete the clear words around them; 37 of 39 cipher words from the key as typed, two with one letter open."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scan is linked."
+ }
+}

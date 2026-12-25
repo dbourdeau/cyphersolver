@@ -45,7 +45,7 @@ ne seroient si tost assemblez, s'il n'y est des forces et suffisantes pour les a
 qu'[il y] pourueiroit} tousiours aulx choses qui seroient necessaires pour l'aduancement de la cause, apres auoir
 Justifié, et dont Il monstroit {de me [?] ... [?] en doubte [?] depuis que [?] fois point de commandement nouueau [?]
 entendre a Sa Maiesté} ce que Je luy auois representé. Je remettois a sa prudance et a ce qu'il porte d'affection au
-bien de la cause {de luy donner co[gn]oissa[n]ce de ce qui pouuoit seruir(?), que J[e] me sentois suffisamment
+bien de la cause {de luy donner co[gn]oissa[n]ce de ce qui pouuoit seruir, que J[e] me sentois suffisamment
 deschargé de} mon estre esclarcy auec luy, qui pour estre son principal ministre auoit {interest a ce qui touchoit sa
 reputation [?] ... [?] ... combien ilz ont les oreilles delicates quand on leur dict [?]} les ben(?) et qui non seulement
 les bons {conseilz leur sont suspectz, mais prene[n]t(?) des [?] ...}
@@ -144,3 +144,7 @@ them.
 - C42: "si tost". C43: "authoriser et retraire, tenir libres, et qu'[il y] pourueiroit".
 - C45: "en doubte", "commandement". C46: "entendre a Sa Maiesté". C48: "me sentois". C49: "ce qui touchoit sa
   reputation". C51: "conseilz", "suspectz".
+
+## Pass 5 (20 Dec 2026)
+
+- C47: seruir(?) -> seruir. The delta after 6^ has a tall loop curled back over a closed bowl (Q = r), not the small open curl D: dz t r X 6^ Q = s e r u i r (crops/p5_47v_C47z.jpg).

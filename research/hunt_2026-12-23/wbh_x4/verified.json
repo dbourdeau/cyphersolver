@@ -1,0 +1,65 @@
+[
+ {
+  "n": 0,
+  "title": "Soviet five-figure radiogram of station ATH ('uma'), received 25 January 1920, about 225 groups without zero padding",
+  "verdict": "corrected",
+  "changes": "Groups 51804→56294 and 34782→34722; group count ~200→~225; the groups are handwritten, not typed; date: received 25 Jan 05:35, forwarded 27 Jan 09:30, year inferred from p. 24; repeated run 07373 47643 07373 added; unverified 51-table key test marked not checked; searches replaced with ones run.",
+  "evidence": "654/1 pp. 25-32 at 1,600 px, pp. 27-28 crops at 2,800 px. Same-system question: flat digits (chi2 8.1), pair IC 1.03/1.01 = random control 1.00/1.01, against 654/4 (wbh_x1) chi2 37.8, pair IC 1.55 at phase 0; no shared group; four-digit substring overlap at chance (46 vs ~48). Not the same system. Sibling: 654/1 p. 24, ATH form of 11/1/1920, 67 groups, uncited."
+ },
+ {
+  "n": 1,
+  "title": "Soviet four-figure code telegram relayed by the Polish Sixth Army as no. 1619 of 14 February, start missing, ending in clear Russian with an osobotdel signature ('nikooekowskago osobotdelenia ... petrow')",
+  "verdict": "corrected",
+  "changes": "Docket 14/II not 17/II; groups ?182→6182, 0603→0663; 58 complete groups + 2 damaged, clear 'tire' inside; 6182 also repeats; signature/Nikolaev made uncertain (clear is garbled 'nikooekowskago ... gennaz petrow'); results of the two code tests added.",
+  "evidence": "654/1 p. 30 at 1,600 px, docket at 3,000 px; pp. 33-60 contact sheet. Radio-service values (wbh_rest README, 47 groups): 0 hits. 'Kod' sheets of Sept 1920: no shared group on the legible sheets. Not read."
+ },
+ {
+  "n": 2,
+  "title": "Soviet six-figure code radiogram SER nr 286 to Moscow (counter-intelligence), 181 groups mixed with clear Russian, 28 November (1920)",
+  "verdict": "reject",
+  "changes": "Moved to held: read with a key recovered here (additives 128732/237821, keyword МОРЕ). Also wrong in the record: group 2 is 320958 not 390918 (third), 479326 not 470326, 331548 not 381564; Kawalerja/Kubaniec/Kuzniec additive tests were irrelevant.",
+  "evidence": "664/1 pp. 102-109 at 1,600 px; 93 code groups transcribed. Column statistics after subtracting 128732/237821 put almost every pair in 01-29 (pair IC 5.2x100); free keyword search and an unconstrained substitution anneal both give МОРЕ and continuous Russian ('колосальное количество огнеприпасов и взрывчатых веществ ...'). No catalogue copy; the group lookup finds only the wbh_rest 'not assessed' note."
+ },
+ {
+  "n": 3,
+  "title": "Soviet six-figure code radiogram from Sevastopol, no. 118/12/ch of 3 January 1921, 27 groups mixed with clear Russian",
+  "verdict": "reject",
+  "changes": "Moved to held: read in large part with the same additives and keyword СНАРЯД. Group 160935 read where the record has 169935, 339833 for 330833, 209960 for 309960, 308150 for 388159, 520024 for 520034, 329936 for 329930; the record's claim that no other key was tried no longer stands.",
+  "evidence": "665/2 pp. 63-68 at 1,600 px and a 2,600 px crop of p. 65. Same additive as SER nr 286 (column IC 6.3x100 after subtraction); keyword search picks СНАРЯД; '... опасности при перевозке пироксилина ... активных действий против них'. Not Karabin (agreed). Catalogue 9565 (665/1 p. 114, Sevastopol, 28 Dec 1920, mixed six-figure) shows the same additive pattern and gives Russian ('севастополе ... николаев ... одессе') under a fitted table: not a copy, but very likely the same family; catalogue entry outside this lane, not changed."
+ },
+ {
+  "n": "attach 9550",
+  "title": "Further copies of Kaspij no. 1287 of 24 November 1920 (Second Army 3471, Third Army 2409)",
+  "verdict": "corrected",
+  "changes": "p. 2 has only a closing strip, not the heading and opening; pp. 3-6 not checked.",
+  "evidence": "665/4 p. 2 at 1,500 px."
+ },
+ {
+  "n": "attach 9549",
+  "title": "Kaspij asa to bak nr 34, 31 January 1921, Nizhny Novgorod, no. 25/op, nachradio Volynec, komissar Bakanov",
+  "verdict": "reject",
+  "changes": "Moved from attach.json to held.json: the held Kaspij key reads it ('Kaspij key not tried' was the open point).",
+  "evidence": "Decoded with the held Kaspij pair table (targets/kaspij1920/key.tsv), pairs read from the first digit: 93% of pairs get a value and give 'приказ н[омер] ... помкоморси ре[с]публики от ·· декабря не имеется у [на]х имеется у ... приказ номер ... от ·· дек[а]бря за подпис[ью] помкомор[си] и которыи ... сооб[щ]а...' (an exchange about orders of the assistant naval commander of the Republic). Clear heading on p. 9: 'baku načsvjazi kaspmorja na nr 53 = nižnij novgorod 31 janvarja 1921 goda točka kavyčki kaspij kavyčki'. pp. 10-11 not transcribed by the second reader."
+ },
+ {
+  "n": "attach 9552",
+  "title": "Kaspij ruz to uor nr 91, 48 groups, 11 November 1920 20:45, received 14 November (Polowa 24, no. 1592)",
+  "verdict": "reject",
+  "changes": "Moved from attach.json to held.json: the held Kaspij key reads it ('Kaspij key not tried' was the open point).",
+  "evidence": "Decoded with the held Kaspij pair table (targets/kaspij1920/key.tsv): 80% of pairs get a value, with a one-digit slip near group 26: 'стар[ш]ине радио[с]танции ... сооб[щ]аите ... между астра[ханью] ... баку номер ... на радио... [в]олын[ец] ... [я]б[л]онски[й]' (the radio chief and commissar of the other Kaspij messages)."
+ },
+ {
+  "n": "attach 9551",
+  "title": "Kaspij aza/asa nr 132, 53 groups, 7 December 1920 15:30, received Równe 8 December",
+  "verdict": "reject",
+  "changes": "Moved from attach.json to held.json: the held Kaspij key reads it ('Kaspij key not tried' was the open point).",
+  "evidence": "Decoded with the held Kaspij pair table (targets/kaspij1920/key.tsv): 89% of pairs get a value: 'баку у[п]р[]связ[и] полу[ч]ение аванс[а] ... на расходы ... смета упра[вления связи] послан[а] и просим ускори[ть] перевод кредитов нижбазе для нижрадиостанци[и]'. 53 groups as announced (the record's opening is right; the lines slope, so read by column)."
+ },
+ {
+  "n": "attach 6982",
+  "title": "Second Army relay 1496 of 20 November 1921, 6 NG to RAK, 93 six-figure groups, start missing",
+  "verdict": "corrected",
+  "changes": "'start missing' → part 2 ('sledite 2 oasta'); opening group 34267 and closing 084351 added; bureau pencil pair working noted.",
+  "evidence": "664/3 p. 110 at 1,500 px."
+ }
+]

@@ -1,0 +1,5 @@
+# O'Donnell to Espartero, Camarillas, 21 October 1839
+
+I have made the reconnaissance of the village, and the examination shows that it is not suitable for fortifying, and even as quarters it is not very good, since some heights close by command it. No doubt it would have been useful to fortify it, as it offered a base for the forces that it might be opportune to keep at this point, which can already be regarded as in the interior of the enemy's country, being ten hours from Cantavieja. However, in relation to the line from Alcañiz that Your Excellency intends to maintain, it is not entirely important, since the Teruel road goes by Alfambra and Mezquita. I shall remain in this village [...] receive orders from Your Excellency that lay down my further movements.
+
+The rest is in clear. O'Donnell has settled in the place without incident, with one division, and four battalions of another going on to Aguilar. Cabrera left the day before in the morning and Polo at midnight. They left 800 fanegas of grain, which he will use. He is told that the enemy has beds and benches hidden in the vault of the church of Estercuel. Nothing new in the kingdom of Valencia.

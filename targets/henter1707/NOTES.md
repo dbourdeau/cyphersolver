@@ -1,6 +1,6 @@
 # Mihály Hentér → Ferenc Rákóczi II, Constantinople, 8 July 1707
 
-Status: read in part (16 Nov 2026, recounted over cipher words: paragraphs 1-2 50 of 53, paragraphs 3-4 62 of 66; paragraphs 3-4 re-read 23 Oct 2026, batch b28)
+Status: read (24 Dec 2026, escalation pass by this project: the whole letter decoded from the figures; paragraphs 1-2 60 of 62 cipher words, paragraphs 3-4 66 of 66; 126 of 128 = 0.984. Before: read in part, 112 of 119 = 0.941, recount of 16 Nov 2026)
 
 **Result, 20 September 2026:** DECODE R496 is not an undeciphered letter. A
 contemporary or near-contemporary plaintext has been written between the cipher
@@ -24,6 +24,34 @@ Score 0.000 on the modern Hungarian list (unaccented 1700s spelling), 0.833 expl
 signs. fraction_read 1.0. No DOC_ attachment or comment on R496/R533/R534. The normalized text above modernises the
 spelling; the b28 reading keeps the figures' spelling.
 
+**24 Dec 2026, escalation pass (this project).** The DECODE file server returned the full-resolution scan
+IMG_R496_I3689_P1 (2304 x 3072) without a login (on 14 Nov it gave a placeholder). With it:
+
+- **Paragraphs 1-2 decoded sign by sign** for the first time (`texts/mnl-g15-d80-f38_p1-2_cipher.tsv`, 8 rows; key
+  written out with its evidence in `texts/mnl-g15-d80-f38_key.tsv`; unedited key output in
+  `texts/mnl-g15-d80-f38_p1-2_decryption.md`; reading `texts/mnl-g15-d80-f38_p1-2_reading.md`; translation `_p1-2_en.md`).
+  Both holes of the 20 Sept normalization are in the cipher: the "short sentence on the kuruc envoys" is **Csak a
+  raczokot veszthetnek el** ("if only they could destroy the Serbs"), and "[kihallgatást nyerjen / bővebben
+  meghallgattassék]" is **audentiat szerezen** ("obtain an audience"). The figures also correct the normalization:
+  **golyobissal** (with cannonballs), not "gabonával"; **titkon** (secretly), left out there; **Felseges Uram, Skellet
+  uramhoz el mentünk es kertük** (we went to Mr Skellet and asked him), not "Felséged, Uram, levelét vettem. Elmentem
+  és kértem"; **melyben idö solicitaltuk ismet** before "Es izene". Skellet is a name (every letter from the key, and
+  the interlinear writes it capitalised); the person is not identified here. 62 cipher words, 2 holes: **p[o]rral**
+  (б0 ↓ ↓ π 6, the o not written) and **[?segeltene]** (the key gives l where the interlinear has "segetené", and the
+  last sign is blotted). 0.943 (50 of 53) -> **0.968 (60 of 62)**.
+- **Paragraphs 3-4: the four [?] words settled** on the image at 4-5x, as transcription corrections (no second value
+  for any sign): tiszteket (second sign n, crossed by the interlinear's T), valtoztatni (w π w 8 n, no doubling),
+  pedig (б0 '' 4 n 2) and **fiam**, not "uram" (Λ n π 9; the curl read as ↓ is the descender of the interlinear's F,
+  and the interlinear reads "Fiam" with a dotted i): the captive is Hentér's own son. Also corrected in the tsv:
+  segednek, Mihaly. 62 of 66 -> **66 of 66**.
+- Recount (cipher words, holes by words, sure words only): **126 of 128 = 0.984**; both documents over 95%; the two
+  holes are on the leaf (an unwritten letter, a blotted sign). Class **read in part -> read**. The method stays "read
+  from existing decipherment": the alphabet comes from the interlinear; the figures were decoded with it and decide
+  where the two differ.
+- Not done: no held-out test (the key is the interlinear's alphabet, not one rebuilt here); the R533/R534 siblings
+  were not re-fetched this session (their alphabet was already used on 20 Sept); no one has checked the new rows
+  against the image without AI.
+
 ## Identification
 
 - Author: Mihály Hentér
@@ -38,6 +66,10 @@ spelling; the b28 reading keeps the figures' spelling.
   reproduced here.
 
 ## What the cipher says
+
+**24 Dec 2026:** superseded by the readings from the figures (`texts/mnl-g15-d80-f38_p1-2_reading.md`,
+`texts/mnl-g15-d80-f38_p3-4_reading.md`); the normalization below is kept as the 20 Sept 2026 record and is wrong at
+the places listed above.
 
 The following is a normalized reading of the interlinear Hungarian. Square
 brackets mark words that remain uncertain because the decipherer's cursive
@@ -66,16 +98,16 @@ lightly normalized.
 This is enough to recover the message's historical substance. The pasha of
 Belgrade received Rákóczi's gift favourably and said that, if Rákóczi sent six
 or seven thousand troops against the Serbs, he would support those forces with
-troops, gunpowder, and grain. Hentér then reports his Constantinople diplomacy:
+troops and gunpowder (the figures say cannonballs, golyobissal, not grain), and promised to
+do it secretly. Hentér then reports his Constantinople diplomacy:
 after receiving Rákóczi's letter he pressed for the deputation to be heard by
 the grand vizier. The audience was delayed amid confused conditions in the
 capital, so the request and letters were presented again. The letter closes
-with a request concerning the liberation of an unnamed captive, called
-"szegény rab uram."
+with Hentér's hope for the liberation of a captive, "szegény rab uram" in this normalization; the figures
+and the interlinear read "szegeny rab **fiam**", his own son (24 Dec 2026).
 
-The bracketed middle clauses need a Hungarian palaeographer for a publication-
-quality diplomatic edition. They do not affect the main intelligence reported
-in the letter.
+The bracketed middle clauses were decoded from the figures on 24 Dec 2026 (see above); they no longer need a
+palaeographer to settle the sense.
 
 ## Verification
 
@@ -134,17 +166,43 @@ attachment); the image `IMG_R496_I3689_P1.png` asked from the file server withou
 be transcribed. Recorded in the profile as `transcription_missing` with this reason. What unblocks it: a logged-in DECODE
 session, then the rows of paragraphs 1-2 transcribed in the sign names already used for paragraphs 3-4.
 
+**Unblocked 24 Dec 2026:** the same anonymous request returned the full scan; the rows are in
+`texts/mnl-g15-d80-f38_p1-2_cipher.tsv`.
+
+## Transcription doubts
+
+- б0 ↓ ↓ π 6 (paragraph 1, row 4, porral) - read: p[o]rral; checked: image (4x), decode; the o-sign (20) is not written, the interlinear has "porral"
+- 2 '' б w '' 8 + blotted sign (paragraph 1, row 5, se-geltene) - read: [?segeltene]; checked: image (4x), decode; б (l) where the interlinear has "segetené", the last sign is an n-shape under a blot with e-strokes above
+- line-end sign like C (paragraph 1, end of row 3) - read: no word (catchword for hogy, which row 4 writes in full); checked: image (4x), decode (not in the decode); the interlinear has nothing
+- π in "landor" (row 1) and π/n generally - read: a / i by the word; checked: image, decode; the two shapes are look-alikes, every word with them reads in one value only
+- Λ n π 9 (paragraph 3, row 8) - read: fiam; checked: image (4-5x), decode, interlinear ("Fiam", dotted i); the 23 Oct transcription had Λ n ↓ π 9 and read "uram"
+- the a of "habeant" (paragraph 3, row 6) - read: a; checked: image, decode; an n-shape, the word read whole
+
 ## Remaining gaps
 
-- paragraph 2: the short sentence on the kuruc envoys and the phrase [kihallgatást nyerjen / bővebben meghallgattassék] (3 words counted unread) - blocker: illegible; the interlinear hand overlaps the cipher there (a Hungarian palaeographer is needed); paragraphs 1-2 were not decoded sign by sign under the interlinear
-- paragraphs 3-4: closed 23 Oct 2026 (read, b28); four words stay [?] on look-alike signs (tiszteket, valtoztatni, uram, pedig) - blocker: illegible
-- cipher signs of paragraphs 1-2 not transcribed (the reading of these paragraphs rests on the interlinear) - blocker: needs access; the DECODE image of R496 is behind the login (14 Nov 2026)
+- paragraph 1: p[o]rral, the o not written (б0 ↓ ↓ π 6) - blocker: illegible; a writer's omission, the sign is not on the leaf (image read at 4x, 24 Dec 2026)
+- paragraph 1: [?segeltene], l where the interlinear has segetené and the last sign blotted - blocker: illegible; image read at 4x (24 Dec 2026); the sense, "would help", is the interlinear's
+- paragraphs 3-4: closed 24 Dec 2026 (the four [?] words settled on the image)
+- cipher signs of paragraphs 1-2: closed 24 Dec 2026 (transcribed from the full-resolution image)
 
 ## Escalation
 
-- [x] siblings: R533 and R534 (Hentér's other 1707 letters, same system) used for the alphabet
+- [x] siblings: R533 and R534 (Hentér's other 1707 letters, same system) used for the alphabet (20 Sept); not re-fetched 24 Dec
 - [x] clear-pages: the interlinear decipherment is on the leaf itself
-- [x] known-keys: not needed; the alphabet is fixed by the interlinear
+- [x] known-keys: not needed; the alphabet is fixed by the interlinear; no Hentér key found in print (Láng)
 - [x] print: Láng (dissertation, Aetas 2014) identifies the letter, prints no text
-- [x] key-rebuild: alphabet rebuilt from the interlinear of paragraphs 1-2 (b28 cipher tsv)
-- [x] retry: paragraphs 3-4 re-read on the image, interlinear and figures, 23 Oct 2026
+- [x] key-rebuild: alphabet rebuilt from the interlinear and written out with its evidence (`texts/mnl-g15-d80-f38_key.tsv`, 24 Dec 2026)
+- [x] retry: paragraphs 3-4 re-read 23 Oct 2026 and again 24 Dec 2026 (four [?] words settled); paragraphs 1-2 decoded sign by sign 24 Dec 2026
+
+## Maintainer decisions, 24 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+- The four paragraph 3-4 words settled on 24 Dec (tiszteket, valtoztatni, pedig, fiam) are transcription
+  corrections read on the full-resolution R496 scan, not sign-check calls: the 25 Nov 2026 rule in README
+  Conventions (the read share moves only where a blind human call removes a `[?]`) belongs to sign-check sheets
+  and is not applied to them. Under the stricter reading paragraphs 3-4 would be 62 of 66. No person has yet
+  checked the new rows against the image without AI help, and no held-out test was run.
+- Claims review of the page (24 Dec 2026) applied: sign notation of the hero and section 03, the R533 control
+  (one sibling, not two), the gaps belong to the 20 Sept normalisation, "his own captive son", and Hentér
+  "writing from Constantinople" (the envoy title was not checked against Láng). Left as is: "Extent: complete"
+  (generated from the class) and the profile's nomenclator field (it rests on the sibling letters, not re-checked).

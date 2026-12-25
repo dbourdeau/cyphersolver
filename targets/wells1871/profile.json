@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "target": "wells1871",
+  "title": "Daniel H. Wells to Brigham Young and George A. Smith, telegram draft partly in cipher, 9 November 1871 (catalogue 11890)",
+  "documents": [
+    {
+      "id": "wells1871",
+      "read": "read",
+      "shelfmark": "Church History Library, Salt Lake City, CR 1234 1, box 43 folder 17, Daniel H. Wells telegram of 9 November 1871",
+      "date": "9 November 1871",
+      "year": 1871,
+      "country": "United States",
+      "route": "Daniel H. Wells (Salt Lake City) -> Brigham Young and George A. Smith (St. George, Utah Territory)",
+      "places": {"from": "Salt Lake City", "to": "St. George, Utah"},
+      "language": "English",
+      "pages": 6,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Bare mixed-character ciphertext embedded in a clear pencil telegram draft; no gloss or key on any of the six images."
+      },
+      "length": {
+        "tokens": 54,
+        "distinct": 15,
+        "unit": "symbols",
+        "measured": false,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Church History Library digital images CR_1234_1_b0043_f0017_00030.JPG through 00035.JPG (cipher on pages 2-3, images 00031-00032), cropped at high zoom.",
+        "image_quality": "good",
+        "notes": "54 cipher tokens across 11 words, 15 distinct signs (letters and digits 3, 9). Wells crossed out a mistaken H in W3 and an aborted start before W4; W9 (9 R m x 9 H X) has scribal anomalies."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Simple monoalphabetic mixed-character substitution cipher using isolated letters and numerals (3, 9) embedded in clear English prose.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 15,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "partial",
+    "notes": "15 of 26 English letters occur across the 54 tokens (a, c, d, e, g, h, i, l, m, n, o, r, s, t, v). Different from Brigham Young's 14 December 1871 substitution."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Catalogue vetting (21 Dec 2026) and web searches on 24 Dec 2026 found no published reading or key for this cipher telegram.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Directed target selection and reviewed the submission (Jakub Frąckiewicz, @KubaFracek); Gemini transcribed the scans, ran the zero-crib CSP solver and controls, looked up the marriage of 14 November 1871, and drafted the write-up.",
+    "tools": [
+      "exact bijective lexicon CSP (scripts/control.py)",
+      "shuffled-ciphertext CSP null and cross-page held-out test (scripts/control.py)"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-24",
+    "last_date": "2026-12-24"
+  },
+  "solution": [
+    {
+      "date": "2026-12-24",
+      "kind": "access",
+      "what": "Downloaded all six full-resolution Church History Library scans of CR 1234 1 box 43 folder 17 (images 00030-00035).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "transcription",
+      "what": "Cropped pages 2 and 3 at high zoom and transcribed all 54 cipher tokens across 11 words (15 distinct signs) plus surrounding clear text.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "solver",
+      "technique": [
+        "SAT/constraint solving",
+        "exhaustive search"
+      ],
+      "what": "Ran an exhaustive zero-crib bijective CSP over all 29,657 words of lang/lexicons/en.json.gz on the 7 core dictionary words (36 tokens, 11 signs). Recovered one unique modern English reading: sister, sealed, she, her, health, entire, secret (plus long-s OCR twin). Extended 4 single-occurrence signs from context ('me', 'Grover'), which agrees with the marriage of Hannah Tupper (Grover) and Daniel H. Wells on 14 Nov 1871 given in Wikipedia (the sealing record was not seen).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Shuffled-ciphertext CSP null (0/1,000 shuffles admit any 7-word bijection, p < 0.001); cross-page held-out test (Page 2 W1+W3 covers 18/24 = 75.0% of Page 3 core and yields 1 unique completion: she | her | health | entire | secret); 10,000 random 11-letter bijections give word-hit z = +20.25 (0/10,000 >= 7/7) and character-bigram z = +3.47 (0/10,000 >= real).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Zero-crib exhaustive bijective CSP over lang/lexicons/en.json.gz uniquely recovers the 11-sign core alphabet across 7 words (0/1,000 shuffled nulls; cross-page held-out test unique); 4 single-occurrence signs follow from 'me' and 'Grover' and agree with the marriage of Hannah Tupper (Grover) and Wells five days later, as given in Wikipedia.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.909,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "scripts/decrypt.py: 47 of 54 cipher tokens (87.0%) and 10 of 11 enciphered words (90.9%) decoded verbatim; W9 (7 tokens, raw 'tdestrs') counted as a hole/repaired word ('[desires]').",
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "validation": {"date": "2026-12-24", "verdict": "not applicable", "notes": "54 signs are too few for docs/_validate.py. Own controls in scripts/control.py, rerun in the review of PR #3532: one modern solution in the word list, 0 of 1,000 shuffled texts with any solution, page 2 fixes page 3."},
+    "provenance": "contributed",
+    "key_file": "key.tsv",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry 11890 (hunt of 21 Dec 2026, lane north_america).",
+        "date": "2026-12-21"
+      },
+      {
+        "who": "kubafracek",
+        "role": "solution",
+        "note": "Transcribed from Church History Library scans, recovered core key ciphertext-only by exhaustive lexicon CSP, verified with cross-page held-out and shuffled-ciphertext controls (with Gemini assistance).",
+        "date": "2026-12-24"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "wells1871",
+        "label": "9 Nov 1871, Daniel H. Wells (Salt Lake City) to Brigham Young and George A. Smith",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading_wells1871.md",
+        "language": "en",
+        "state": "read",
+        "read_share": 0.909,
+        "floor_used": true,
+        "cipher_words": 11,
+        "holes": 1,
+        "reading_review": {"grade": "A", "by": "PR review of #3532 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected English sentences that follow from the key and join the clear words around them. One hole, W9 (desires, raw tdestrs). Read under the floor for short texts (1 hole in 11 cipher words). The cipher signs were compared with the scans; scripts/decrypt.py and scripts/control.py rerun with the same results."},
+        "summary": "Daniel H. Wells reports to Brigham Young and George A. Smith on the federal polygamy and murder prosecutions, Major Powell's Navajo escort, and Temple stone hauling; in cipher he adds that Sister Grover wants to be sealed to him before going South because her health is poor, and that it is to be kept an entire secret, and asks what he shall do."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "W9 (9 R m x 9 H X, raw 'tdestrs', contextually '[desires]')",
+        "blocker": "needs-physical-access",
+        "detail": "Pencil draft scribal corruption (uncancelled leading 9, vertical stroke over the second 9, omitted e before final X); a sent telegram or fair copy would confirm the intended spelling."
+      },
+      {
+        "item": "Unattested alphabet letters (b, f, j, k, p, q, u, w, x, y, z)",
+        "blocker": "no-key-material",
+        "detail": "Eleven letters of the 26-letter alphabet do not appear in the 54 cipher tokens."
+      }
+    ]
+  }
+}

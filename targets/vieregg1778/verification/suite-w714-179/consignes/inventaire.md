@@ -1,0 +1,4 @@
+# Consigne d'inventaire
+On te donne une double page (page gauche g, page droite d) d'une correspondance francaise de 1778-1779, et ses voisines. Certaines lignes sont en nombres separes par des points et des tirets (lettre chiffree).
+Pour chaque page de chaque image, ecris dans ton fichier : numero de vue et page ; porte-t-elle des lignes en nombres (combien, ou sur la page, en fraction de la hauteur) ; y a-t-il de petits mots ecrits au-dessus des nombres, dans la marge ou au bas, qui pourraient les expliquer (oui, non, doute, ou) ; signe de renvoi (croix, cercle...) ; est-ce le debut, la suite ou la fin d'une piece ; date et signature si elles sont visibles.
+Ne copie, ne cite et ne resume AUCUN mot ni nombre du texte, sauf date et signature. N'ouvre aucun autre fichier que ceux donnes ; agrandissements avec sips --out dans TON dossier (jamais de decalage nul) ; ne supprime rien ; aucune requete reseau, aucun sous-agent.

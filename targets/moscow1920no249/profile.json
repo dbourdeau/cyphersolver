@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "target": "moscow1920no249",
+  "title": "Moscow (unsigned; mentions Lezhava / Vneshtorg) to Viktor Kopp in Berlin, SALAMBO radiogram 249 of 22 October 1920 (Catalogue 11183)",
+  "documents": [
+    {
+      "id": "11183",
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 12 lower, radiogram no. 249 (Moscow relay 362/142, w. 100)",
+      "year": 1920,
+      "date": "1920-10-22",
+      "country": "Russia",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 393,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=12",
+        "image_quality": "fair",
+        "notes": "Transcribed from 220-DPI CAW-WBH scan (page012.txt) and normalized in key.json alignment to indicator length 393."
+      },
+      "read": "read in part"
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Soviet 1920 SALAMBO single irregular columnar transposition of width 21 over 393 Latin-transliterated Russian character cells (indicator 49393, prefix 49 shared with targets/chicherin1920no7276 (SALAMBO indicator 49266, prefix 49, width 21)).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "key_order": "keyword-derived",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked CAW-WBH I.301.8.660 scans, SOLVED_CATALOGUE.md, RESULTS.md, open/closed PRs and issues, and Dokumenty vneshnei politiki SSSR Vol. III; indicator prefix 49 matched to targets/chicherin1920no7276 (SALAMBO indicator 49266, prefix 49, width 21)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel Batch-3 cryptanalysis; AI agent transcribed primary CAW-WBH scans, identified SALAMBO two-digit indicator-prefix key reuse across dispatches, aligned irregular Polish reception groups and breaks, and verified with 100-shuffle C++ SA refit and 5,000-permutation generic Russian 3-gram LM controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "SALAMBO prefix key matcher & group-offset DP aligner",
+      "fit_plus.cpp 16-thread C++17 SA + Or-opt refit control",
+      "docs/_replay.py",
+      "targets/moscow1920no249/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-24"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 1, PDF p. 12 lower, radiogram no. 249 (Moscow relay 362/142, w. 100) from CAW-WBH scan and verified clear routing headers and closing indicator 49393 (393 cells).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "key matching",
+        "key-structure hypothesis"
+      ],
+      "what": "Matched SALAMBO two-digit indicator prefix 49 to targets/chicherin1920no7276 (SALAMBO indicator 49266, prefix 49, width 21) (width 21) and aligned irregular Polish telegraphist groups to 393 cells.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Confirmed non-circularly with 100-shuffle equal-budget C++ SA refit control (z = 13.88, 0/100 exceedances) and 5,000-trial random column-permutation generic Russian 3-gram LM control (control.py, real = -4.4848 vs null = -5.8215 +/- 0.1131, max = -5.3551, z = 11.82, 0/5,000 exceedances).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring"
+      ],
+      "what": "Detected +5-row vertical shift across opening wire blocks 0–2 (plain columns 4, 7, 13; +166.5 nats 4-gram gain): restored the missing opening 5-letter group ('?????') at index 0 and dropped spurious 'd d' reception noise at index 11, raising exact cipher words from 20/61 (32.8%) to 42/70 (60.0%).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "Matched SALAMBO two-digit indicator prefix 49 (49393) to the 21-column order of targets/chicherin1920no7276 (SALAMBO indicator 49266, prefix 49, width 21).",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.6,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "42 of 70 lexical cipher words stand letter-for-letter in the received stream under the strict zero-repair rule (60.0%); Morse repairs and reception breaks are marked in brackets.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-24",
+      "model": "Fixed generic Russian character 3-gram LM (trained solely on standard Russian prose, Project Gutenberg #30774; zero reading-specific words) in control.py + Morse-robust 4-gram LM SA refit",
+      "file": "decryption.txt",
+      "tokens": 393,
+      "types": 25,
+      "tokens_per_type": 15.72,
+      "score": -4.4848,
+      "nulls": {
+        "column_permutation_3gram": {
+          "n": 5000,
+          "mean": -5.8215,
+          "sd": 0.1131,
+          "max": -5.3551,
+          "z": 11.82,
+          "p": 0.0
+        },
+        "refit": {
+          "n": 100,
+          "mean": -0.25411,
+          "sd": 0.01981,
+          "max": -0.19625,
+          "z": 13.88,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial random column-permutation control with fixed generic Russian prose 3-gram LM (targets/moscow1920no249/control.py: real = -4.4848 vs null = -5.8215 +/- 0.1131, max = -5.3551, z = 11.82, 0/5,000 exceedances) plus 100-trial equal-budget SA refit control (z = 13.88, 0/100)."
+    },
+    "key_evidence": "Continuous Russian prose crosses every row boundary of the 21-column grid under the external prefix-49 order; 5,000 random column permutations scored by a generic Russian prose 3-gram LM yield z = 11.82 with 0/5,000 exceedances.",
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Fitted stream edits, column check of the borrowed order, and overstruck groups",
+        "blocker": "workable",
+        "detail": "CAW-WBH I.301.8.660 part 1, PDF p. 12; the opening ????? and the dropped d d are fitted, not on the sheet."
+      },
+      {
+        "item": "Single-witness Morse reception slips and opening 5-letter drop across 28 bracket-repaired or open spans",
+        "blocker": "illegible",
+        "detail": "Opening 5-letter group missing on the single Warsaw intercept witness (CAW-WBH I.301.8.660 part 1, PDF p. 12), plus residual single-letter wireless reception corruptions."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "11183",
+        "label": "Catalogue 11183 · 1920-10-22 · Moscow (Andrei Lezhava, People's Commissariat of Foreign Trade) → Viktor Kopp (Berlin, Unter den Linden 11)",
+        "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #3601 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian from \"Lezhava did not receive it\" to the end; the opening rests on supplied words. 42 of 70 words exact, after a fitted shift of the first three blocks that the sheet does not show."},
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "page012.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "Matched via SALAMBO indicator prefix 49 (49393 -> 393 cells, 21 columns, shared with targets/chicherin1920no7276) and independently confirmed by a 100-shuffle equal-budget C++ SA refit control (blind z = +7.11, fixed-order z = +13.88, 0/100 exceedances). Moscow queries Viktor Kopp regarding a message for Deputy Foreign Trade Commissar Andrei Lezhava proposing to replace an aviation and artillery procurement dispatch with specialists, reports that Lezhava never received that radiogram and asks Kopp to repeat it and state when it was filed, and notes that items from other centers were not handed over directly but forwarded to Sovnarkhoz, requiring immediate notification if unreceived so the delay can be traced.",
+        "cipher_words": 70,
+        "holes": 28,
+        "read_share": 0.6,
+        "note": "42 of 70 lexical words exact with zero repaired letters; stop markers and clear wrapper excluded."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "note": "SALAMBO prefix-49 21-column order recovered on dispatch 7276 (49266, targets/chicherin1920no7276)",
+        "date": "2026-12-12"
+      }
+    ]
+  }
+}
