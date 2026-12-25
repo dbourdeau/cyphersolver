@@ -90,8 +90,10 @@ geschreven, is volkomen seecker.* In English: ... could draw from here, for whic
 What I have written about the shortage of money and the difficult, slow collection of the taxes granted at the Diet is
 entirely certain.
 
-**Counts.** 10 cipher words: 6 sure (*en, macht, gelt, rijxdagh, geconsenteert, geschreven*), 4 probable, none unread.
-- *waertoe*: the fourth group is under a blot, only its final 9 shows; 49 (r) is restored from the word.
+**Counts.** 10 cipher words: 6 sure (*en, macht, gelt, rijxdagh, geconsenteert, geschreven*), 4 probable, none unread: 6 of 10 = 60%,
+with the 4 probable words counted as holes. No group of the six sure words has a proposed value.
+- *waertoe*: not a sure word, for two reasons. Its second group is 5 = a, a value the table marks as proposed (from *affaires*, 18 Oct); and
+  the fourth group is under a blot, only its final 9 shows; 49 (r) is restored from the word.
 - *wil*: 60 is not in the table (59 is w); the value is not added to `key.tsv`.
 - *onbreeckt*: the second group of `11,33,52` was read 33 by both transcribers (one noted 37 as possible), which gives
   *onbreeclt*; 31 (k) with its comma run into it would give *onbreeckt*. The table also gives no t after *on*.
@@ -118,7 +120,7 @@ not searched in the review. The letter is in no catalogue entry or lead of this 
 
 ## Remaining gaps
 
-- 10 May 1653: the blotted fourth group, the value of 60, and 33 against 31 in *onbreeckt* - blocker: illegible; a larger scan might settle the blot and the 33/31
+- 10 May 1653: the proposed values 4 (*schaersheyt*) and 5 (*waertoe*), the blotted fourth group, the value of 60, and 33 against 31 in *onbreeckt* - blocker: illegible; a larger scan might settle the blot and the 33/31
 - alliancie and ouverture: the proposed values 4, 55, 57, 58 (and 5, 20, 21 on 18 Oct) - blocker: no-key-material; each is fixed by the word it stands in, only a gloss of these groups in a sibling letter would anchor it
 - 16 Dec qualijck: the last group 32 or 82 - blocker: illegible; 59/54 settled as 54 (issue #1907)
 - The rest of inv. 2011 and the fourth run of dots on p. 277 of the edition: any further cipher beyond the three lines was not transcribed - blocker: no-key-material; the contributor claims only the passages listed

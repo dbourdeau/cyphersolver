@@ -191,7 +191,7 @@
   "first_break": true,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode_output.txt: the 2 Dec passage has 7 cipher words (alliancie, met, Polen, dat, Rijck, ouverture, Sweden); 5 are sure under the 19 Nov rule, alliancie and ouverture contain proposed values (4; 55, 57, 58) and count as probable",
+  "fraction_read_source": "decode_output.txt: the 2 Dec passage has 7 cipher words (alliancie, met, Polen, dat, Rijck, ouverture, Sweden); 5 are sure under the 19 Nov rule, alliancie and ouverture contain proposed values (4; 55, 57, 58) and count as probable. The figure covers the 2 Dec passage only; the 10 May passage has 6 of 10 (0.6), the two together 11 of 17 (0.647)",
   "fraction_read": 0.714,
   "verification": [
    "none"
@@ -257,9 +257,9 @@
     "detail": "Not seen here; the contributor claims only the passages listed."
    },
    {
-    "item": "10 May 1653: blotted fourth group, value of 60, 33 against 31 in onbreeckt",
+    "item": "10 May 1653: proposed values 4 (schaersheyt) and 5 (waertoe), blotted fourth group, value of 60, 33 against 31 in onbreeckt",
     "blocker": "illegible",
-    "detail": "Three words read as probable; see NOTES."
+    "detail": "Four words are probable and counted as holes: waertoe (5 = a is proposed, and one group is under the blot), wil, onbreeckt, schaersheyt (4 = a is proposed); see NOTES."
    }
   ],
   "key_file": "key.tsv",
@@ -293,6 +293,8 @@
     "state": "read in part",
     "language": "nl",
     "summary": "A clause missing from the 1725 print (for which the will and the means are lacking) and 'shortage of money' where the print has 'affairs of Denmark'.",
+    "cipher_words": 10,
+    "holes": 4,
     "read_share": 0.6
    }
   ],
