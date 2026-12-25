@@ -140,7 +140,7 @@
   },
   {
    "id": "1715-08-19-heinsius",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Nationaal Archief, The Hague, 3.01.19 (Heinsius), inv. 1894; Briefwisseling Heinsius 17 no. 334, p. 256",
    "date": "19 Aug 1715",
    "year": 1715,
@@ -405,7 +405,7 @@
     "key matching",
     "contextual inference"
    ],
-   "what": "Andrew Beling, with AI agents: the 15 numbers to Heinsius: 6 fit as printed; for 9 a mark missing in the print was chosen by the sense.",
+   "what": "Andrew Beling, with AI agents: the letters to Heinsius. 10 May: 6 of 7 numbers fit as printed, the seventh with a mark chosen by the sense. 19 August: 0 of 8 fit as printed; decoded only, with eight supposed marks.",
    "result": "partial"
   },
   {
@@ -414,7 +414,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Andrew Beling, with AI agents: two AI judges, not told which set was which, filled 15 of 15 places in the letters to Heinsius from this book and at most 2 of 15 from the book moved by 7 or 23 places or from two other books (heinsius_controls.tsv).",
+   "what": "Andrew Beling, with AI agents: two AI judges, not told which set was which, filled 7 of 7 places of 10 May and 8 of 8 of 19 August from this book (one judge 7 of 8, if a doubled het counts against it). From the book moved by 7 or 23 places or from two other books: none in either letter, but for one judge with 2 places in one set (heinsius_controls.tsv).",
    "result": "worked"
   },
   {
@@ -431,7 +431,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "The words come from a period code book kept in the Fagel archive. The letter tables were rebuilt from clear copies of the time. In the letters to Heinsius nine of 15 marks were chosen by the sense. Six letters were already known in clear.",
+  "method_basis": "The words come from a period code book kept in the Fagel archive. The letter tables were rebuilt from clear copies of the time. In the letters to Heinsius the mark was chosen by the sense for one of 7 numbers on 10 May and for all 8 on 19 August. Six letters were already known in clear.",
   "parts": [
    {
     "label": "Buys to Fagel, postscript of 29 August 1715",
@@ -441,11 +441,18 @@
     "basis": "seven of seven numbers given by the code book; no earlier reading found"
    },
    {
-    "label": "Buys to Heinsius, 10 May and 19 August 1715",
+    "label": "Buys to Heinsius, 10 May 1715",
     "records": "3.01.19 inv. 1894 (print)",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "6 of 7 and 0 of 8 numbers fit as printed; nine marks chosen by the sense; probable, not proven"
+    "basis": "6 of 7 numbers fit as printed, one with a mark chosen by the sense; probable, not proven"
+   },
+   {
+    "label": "Buys to Heinsius, 19 August 1715",
+    "records": "3.01.19 inv. 1894 (print)",
+    "method": "not solved",
+    "extent": "none",
+    "basis": "decoded, not read: 0 of 8 numbers fit as printed; the book gives a sentence only with eight supposed marks"
    },
    {
     "label": "Six letters already known in clear, 1714-1717",
@@ -495,13 +502,13 @@
    {
     "who": "ajbeling",
     "role": "solution",
-    "note": "Andrew Beling, with AI agents: the postscript of 29 August 1715 and, in part, the two letters to Heinsius, with the period code book",
+    "note": "Andrew Beling, with AI agents: the postscript of 29 August 1715 and, in part, the letter to Heinsius of 10 May 1715, with the period code book",
     "date": "2026-12-25"
    }
   ],
   "gaps": [
    {
-    "item": "nine marks in the letters to Heinsius of 10 May and 19 August 1715",
+    "item": "marks in the letters to Heinsius: one on 10 May 1715, all eight on 19 August 1715",
     "blocker": "needs-physical-access",
     "detail": "3.01.19 inv. 1894 is not scanned; the print shows no marks. An image of the two letters would settle them."
    },
@@ -597,13 +604,13 @@
     "reading": "1715-08-19-heinsius_reading.md",
     "translation": "1715-08-19-heinsius_translation.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.0,
     "cipher_words": 8,
     "holes": 8,
     "cipher_markup": "⟦⟧",
-    "summary": "The King of England and his German ministers were not for war, but the English ministry and the Whigs were (marks chosen by the sense).",
-    "note": "No number fits as printed: all eight need a mark that the print does not show, chosen by the sense. The share as printed is therefore 0. Probable, not proven (heinsius_controls.tsv)."
+    "summary": "Decoded, not read. If the marks are as supposed, the book would give: the King of England and his German ministers were not for war, but the English ministry and the Whigs were.",
+    "note": "No number fits as printed: all eight need a mark that the print does not show, supposed from the sense. The share as printed is therefore 0. Probable, not proven (heinsius_controls.tsv)."
    },
    {
     "doc": "1715-08-26",

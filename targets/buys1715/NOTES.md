@@ -1,8 +1,8 @@
 # Willem Buys and Paulus Scheltus, Dutch embassy in Paris, 1714-1717: nine letters in the code book Fagel 1211
 
 Status: read in part, each letter with its own status (table below). The code book of the time was found. It opens seven letters to the griffier Fagel; for six of them
-the States General's own clear copy survives, so nothing unknown is read there. New are a postscript of 29 August 1715 (seven numbers) and, in part, two letters
-to Heinsius of 10 May and 19 August 1715. **For the two letters to Heinsius the match with the book is probable, not proven.**
+the States General's own clear copy survives, so nothing unknown is read there. New are a postscript of 29 August 1715 (seven numbers) and, in part, a letter
+to Heinsius of 10 May 1715. A second letter to Heinsius, of 19 August 1715, is decoded, not read: none of its eight numbers fits as printed. **For both letters to Heinsius the match with the book is probable, not proven.**
 
 | letter | word numbers | given by the key | mark missing on the sheet | wrong number | cut or damaged | status |
 |---|---|---|---|---|---|---|
@@ -14,16 +14,16 @@ to Heinsius of 10 May and 19 August 1715. **For the two letters to Heinsius the 
 | 6 September 1715, Buys to Fagel | 155 | 137 (0.884) | 12 | 2 | 4 | already known in clear |
 | 28 May 1717, Scheltus to Fagel | 223 | 204 (0.915) | 14 | 2 | 3 | already known in clear |
 | 10 May 1715, Buys to Heinsius | 7 | 6 as printed | 1 mark chosen by the sense | | | read in part |
-| 19 August 1715, Buys to Heinsius | 8 | 0 as printed | 8 marks chosen by the sense | | | read in part; rests on the sense and the test below |
+| 19 August 1715, Buys to Heinsius | 8 | 0 as printed | 8 marks chosen by the sense | | | decoded, not read |
 
 No share is given for the whole target, because the letters differ too much. A person has not checked any of this.
 
-## What the unread letters say
+## What the letters without a clear copy say
 
 - **29 August 1715, postscript.** "I cannot see that the King of Spain is mentioned in all this, by which (which would please me very much) my question of last Monday would
   fall away." The question of Monday 26 August is the letter of that day: what is Buys to do if the testament of Louis XIV calls the King of Spain to the regency?
 - **10 May 1715, to Heinsius.** Buys hopes to have relieved Heinsius for now of a deliberation on a defensive alliance with this crown (France), which would worry him and which he has so far avoided.
-- **19 August 1715, to Heinsius.** The King of England and his German ministers were not for war, but the present English ministry and the Whigs were. The speaker is
+- **19 August 1715, to Heinsius (decoded, not read).** If the marks are as supposed, the book would give: the King of England and his German ministers were not for war, but the present English ministry and the Whigs were. The speaker is
   Baron von Imhoff (the editor's identification).
 
 ## The key
@@ -59,11 +59,11 @@ None of these counts as read. The seven letters to Fagel together: 529 of 583 wo
 Nationaal Archief 3.01.19 inv. 1894 is not scanned. The numbers come from the print (Briefwisseling Heinsius 17 no. 22, p. 15, and no. 334, p. 256); the page images were read, and the print has no stroke, dot or bar anywhere.
 
 - **As printed**, 6 of 7 numbers fit on 10 May (663 860 315 685 610 397 822; not 860) and 0 of 8 on 19 August.
-- **With a mark chosen by the sense**, among the two to four entries under each number, all 15 fit. `heinsius_marks.tsv` has every entry, so the choice can be repeated.
-- **Test** (`heinsius_controls.tsv`): two AI judges who were not told which set was which filled 15 of 15 places from this book, and at most 2 of 15 from the same book moved by 7 or 23 places or from two other books.
+- **With a mark chosen by the sense**, among the three or four entries under each number, the seventh number of 10 May fits too, and so do all eight of 19 August. `heinsius_marks.tsv` has every entry, so the choice can be repeated.
+- **Test** (`heinsius_controls.tsv`): from this book the two AI judges, who were not told which set was which, filled all 7 places of 10 May and all 8 of 19 August (one judge 7 of 8, if a doubled *het* counts against it). From the same book moved by 7 or 23 places, or from two other books, they filled none in either letter, except that one judge filled 2 places in one moved set (its record does not say in which letter).
 - **From outside**: the editor of the correspondence guessed *defensieve alliantie* for 315 from the context (note to no. 22). The book has exactly that. Heinsius's answer of 15 May 1715 (no. 33) fits.
 
-The test shows that the book has fitting words and wrong books do not. It does not show which marks stood in the letters. An image of inv. 1894 would settle it.
+The test shows that the book has fitting words and wrong books do not. It does not show which marks stood in the letters, and for 19 August everything depends on them. An image of inv. 1894 would settle it.
 
 ## Transcription
 
@@ -89,7 +89,7 @@ Buys to Fagel, 31 October 1715 (1.01.02 inv. 4213 scans 211-213) and 5 November 
 
 ## Remaining gaps
 
-- The nine marks in the letters to Heinsius: 3.01.19 inv. 1894 is not scanned (blocker: needs-physical-access). An image of the two letters would settle them.
+- The marks in the letters to Heinsius, one on 10 May and all eight on 19 August: 3.01.19 inv. 1894 is not scanned (blocker: needs-physical-access). An image of the two letters would settle them.
 - Twelve numbers cut by the binding or not to be divided in the letters to Fagel (blocker: needs-physical-access). A photograph with the volume opened wide would settle most.
 - 36 missing marks and six wrong numbers in the letters to Fagel (blocker: too-short): slips of the encipherer. The sheets are clear, except |525 and /907, and no better image will change that. The clear copies give the words.
 - 12 letter signs without a value in the tables 30, 70 and 90 (blocker: no-key-material). The tables used have not been found; the words are known from the clear copies.
