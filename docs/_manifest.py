@@ -1520,6 +1520,11 @@ PAGES = [
          blurb='A short note in cipher, enclosed in a letter from the secretary of the Queen of Poland to the Paris astronomer Boulliau, on the Spanish marriage of Louis XIV and la Mancini. A contemporary hand, probably Boulliau&rsquo;s, wrote the clear word above every cipher group, so the note was deciphered at the time and is not a new decipherment. Brice Dudout transcribed the 24 groups and the gloss and rebuilt the two-digit nomenclator with marks from the other glossed passages of the volume; 12 of 12 cipher words are given by the gloss and 8 are supported by the rebuilt table.',
          quote='&ldquo;sans la Reine on n&rsquo;attendroit pas la mort du Prince despagne pour rompre le mariage&rdquo;',
          rights='Manuscript: Biblioth&egrave;que nationale de France, Fran&ccedil;ais 13020 f. 297, via Gallica; transcription and key by Brice Dudout (PR #263)'),
+    dict(slug='wellcome563', footer_date='December 2026', label='Book list with cipher vowels, Wellcome MS.563', year='undated (volume c. 1550&ndash;1659)', y=1659.0, place='Book list headed &lsquo;D. Anselmo Beltrammi, Roma&rsquo;', st='partial', stt='key from the ciphertext &middot; partial',
+         title='A book list with its vowels in cipher, Wellcome MS.563 (Mogliettis volume, c. 1550&ndash;1659)',
+         blurb='On the last leaf of Giuseppe de Mogliettis&rsquo;s alchemical volume, Wellcome MS.563, six book entries stand under the clear heading &lsquo;D. Anselmo Beltrammi, Roma&rsquo;. Their consonants are clear; each vowel is a sign whose cross-strokes count a, e, i, o, u, a key the first entry, <i>Arnaldo Villa noua</i>, gives on its own. 9 of 14 cipher words decipher with no letter supplied (four of them on stroke counts chosen by the sense), among them Macrobius &lsquo;de occulta Philosophia&rsquo; and the Picatrix; five words are blotted or too crowded to count.',
+         quote='Arnaldo Villa noua &middot; Macrobius de occulta Philosophia &middot; Picatrice',
+         rights='Wellcome Collection, MS.563 (b19495523), last leaf, via the Wellcome IIIF service; Public Domain Mark'),
     dict(slug='mann1798', footer_date='December 2026', label='Elias Mann&rsquo;s diary 1798', year='30 September &ndash; 18 November 1798', y=1798.75, place='Harvard and Medfield, Massachusetts', st='solved', stt='key from adjacent plaintext',
          title='Elias Mann&rsquo;s diary, 1798: a name in secret signs',
          blurb='A Harvard student wrote the name of the woman he loved in five signs, eleven times in seven weeks. The clear entries of the same diary show who she was: a week after the last coded entry comes &ldquo;a letter from my Kezia&rdquo;. She was Kezia Harding of Medfield, and he married her. No code was broken. Contributed by Andrew Beling.',
@@ -7294,6 +7299,7 @@ IMAGES['trismosin1600'] = None
 IMAGES['taiwanoffice1874'] = ('taiwanoffice1874_lead.jpg', 'No. 156 of 20 August 1874, first page: code groups with the clerks&rsquo; small readings', 'National Archives of Japan, A03030221500, frame 1, via the National Archives of Japan Digital Archive')
 IMAGES['tijuana1923'] = None
 IMAGES['martinez1923'] = None
+IMAGES['wellcome563'] = ('wellcome563_lead.jpg', 'The last leaf: six book entries whose vowels are signs crossed by one to five strokes', 'Wellcome Collection, MS.563, last leaf, stamped 330 (b19495523_0480), via the Wellcome IIIF service; Public Domain Mark')
 IMAGES['wellcome105'] = ('wellcome105_lead.jpg', 'F. 101v, column 2: the first recipes, with their key words in invented signs', 'Wellcome Collection, MS.105, f. 101v (b32892378_0205), via the Wellcome IIIF service; Public Domain Mark')
 IMAGES['tepic1924'] = None
 IMAGES['krasnyj1920'] = None
