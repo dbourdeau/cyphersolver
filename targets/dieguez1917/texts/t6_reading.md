@@ -1,0 +1,5 @@
+# 2 December 1919, XI/481.5/78, PDF pp. 244 and 245
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling in cipher as sent.
+
+Tengo la honra de poner en su superior conocimiento las novedades ocurridas en la zona que es a mi cargo: Comunica de la Boquilla el Coronel Andrés Figueroa, Jefe del 58.º Batallón de línea, haber regresado de expedición [que] efectuó por Valle de Zaragoza, habiendo sostenido un tiroteo la fracción montada de dicho Bat. con el cabecilla José Soltero. Se lamenta la muerte del Subteniente José María Becerra y soldado José Valdovinos, del propio cuerpo. Hoy arribó a este lugar el General Miguel M. Acosta, quien va a tomar el mando de una columna de caballería para perseguir al enemigo, habiendo quedado interinamente al frente de la Jefatura del Sector y Guarnición de Jiménez el General Silvino M. García. Hoy salió para Escalón el General Pablo Quiroga, quien va a alistar fuerzas ⟦en previsión de que el bandolero Villa pretenda cruzar la vía entre estaciones Rellano y Corralitos⟧. Respetuosamente. General en J., M. M. Diéguez.
