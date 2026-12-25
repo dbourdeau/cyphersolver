@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "target": "kircher1664",
+  "title": "Athanasius Kircher to Duke Augustus of Brunswick-Wolfenbüttel: 12x12 syllable transposition grid (APUG 563 ff. 179v & 181r)",
+  "documents": [
+    {
+      "id": "apug563_179v_181r",
+      "read": "read",
+      "shelfmark": "Archivio della Pontificia Università Gregoriana (APUG), MS 563, ff. 179v and 181r",
+      "date": "1664",
+      "year": 1664,
+      "country": "Papal States",
+      "route": "Rome -> Wolfenbüttel",
+      "places": {
+        "from": "Rome",
+        "to": "Wolfenbüttel"
+      },
+      "language": "Latin",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 144,
+        "distinct": 100,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "University of Würzburg August-Kircher archive page (botschaft_1a.jpg, botschaft_2.jpg)",
+        "corrections": 0,
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition",
+      "syllabic"
+    ],
+    "summary": "12x12 syllable transposition grid (f. 181r) read in natural order 1..144 using Kircher's companion 12x12 numerical key square (f. 179v).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 144,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "nothing",
+    "tools": [
+      "control.py",
+      "replay.py"
+    ],
+    "models": [
+      "gemini-3.1-pro"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "access",
+      "what": "Acquired high-resolution images of APUG 563 ff. 179v (key square) and 181r (syllable square) from the University of Würzburg August-Kircher project page.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed all 144 integers (verified bijection 1..144) on f. 179v and all 144 Latin syllables on f. 181r.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Applied Kircher's 1..144 transposition key to f. 181r, recovering a complete 6-line Latin elegiac panegyric addressed to Duke Augustus and signed Athanasius.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "what": "Ran 5,000-trial non-circular permutation control (control.py) on cross-cell Latin n-gram boundaries.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "first_break": true,
+    "method_basis": "Applied Kircher's own 12x12 numerical key grid on APUG 563 f. 179v to the 12x12 syllable grid on f. 181r.",
+    "key_evidence": "Companion 12x12 numerical key grid on f. 179v with Kircher's explicit Latin instructions, plus historical corroboration of the 'Cereris' verse from Kircher's follow-up letter.",
+    "contribution": [
+      "transcription",
+      "catalogue correction"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "transcription.txt and reading.md: 144/144 syllable cells",
+    "fraction_read_unit": "tokens",
+    "fraction_read": 1.0,
+    "verification": [
+      "key confirms",
+      "matched control",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Athanasius Kircher's 12x12 numerical key square on APUG 563 f. 179v"
+      }
+    ]
+  }
+}
