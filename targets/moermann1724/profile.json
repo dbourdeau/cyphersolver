@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "target": "moermann1724",
- "title": "Bavarian drafts from Vienna, June to October 1724 (BayHStA Gesandtschaft Wien 147): the key of mirandola1723 tested on two isolated openings, read in part",
+ "title": "Bavarian legation in Vienna, June to October 1724 (BayHStA Gesandtschaft Wien 147): a whole draft of 10 June and a rescript of 13 June on the Cifuentes affair, and one isolated opening, with the key of mirandola1723",
  "documents": [
   {
-   "id": "wien147-image133-june1724",
+   "id": "wien147-image130-136-1724-06-10",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 147, image 133 (two pages from the middle of a draft)",
-   "date": "between 7 and 30 June 1724",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 147, images 130 to 136 (whole draft, 13 pages)",
+   "date": "1724-06-10",
    "year": 1724,
    "country": "Bavaria",
-   "route": "Bavarian legation, Vienna -> probably Munich (address not on these pages)",
+   "route": "Bavarian legation, Vienna -> the Elector Maximilian Emanuel",
    "places": {
     "from": "Vienna",
     "to": "Munich"
@@ -24,17 +24,51 @@
     "partial": false
    },
    "length": {
-    "tokens": 114,
-    "distinct": 56,
+    "tokens": 680,
+    "distinct": 129,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription/wien147-image133-june1724.txt"
+    "file": "transcription/wien147-image130-136-1724-06-10.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "BayHStA image, 2000 pixels wide; not in this repository",
     "image_quality": "good",
-    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/images128-136/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien147-image128-129-1724-06-13",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 147, images 128 and 129 (whole rescript with its address)",
+   "date": "1724-06-13",
+   "year": 1724,
+   "country": "Bavaria",
+   "route": "Elector Maximilian Emanuel, Munich -> Franz Hannibal von Mörmann, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 8,
+    "distinct": 8,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien147-image128-129-1724-06-13.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/images128-136/settled-places.tsv."
    }
   },
   {
@@ -83,7 +117,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 67,
+  "distinct_symbols": 135,
   "diacritics": {
    "used": false
   },
@@ -92,7 +126,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 407,
+   "entries": 409,
    "kinds": [
     "syllables",
     "common words",
@@ -106,12 +140,12 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "sibling_key": "mirandola1723 and moermann1726e (used)",
-  "notes": "entries counts key.tsv, the 407 values of moermann1726e; none is new here. All 67 different numbers on these pages have a value. A lying knot in the numbers is an 8."
+  "notes": "entries counts key.tsv: the 407 values of moermann1726e and two new ones from the context (551 freund, 782 meinung, both grade D). All 135 different numbers here have a value. A lying knot in the numbers is an 8."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "None known. No words above the numbers on images 133 and 277. The dispatches received in Munich were not seen.",
+   "where": "None known. No words above the numbers on images 128 to 136 and 277. The dispatches received in Munich were not seen.",
    "used": false
   },
   "inputs": [
@@ -128,7 +162,7 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-26",
   "last_date": "2026-12-26"
  },
@@ -170,15 +204,47 @@
    "kind": "literature search",
    "what": "Repository files, issues and pull requests searched for Wien 147: nothing found. DECODE, Cryptiana and printed works were not consulted.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Images 128 to 132 and 134 to 136: two blind copies of 13 page sides. All cipher numbers have a common reading; a few carried a question mark in one copy or both.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Second frozen test, on the eleven new pages of the draft of 10 June (image 133 left out): mirandola1723 alone -2.327 on 343 pairs (best of 200 shuffled keys -3.075); moermann1726e without grade D -2.370 on 441 pairs (best -3.371).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "The rescript of 13 June alone, for information: 6 pairs, -3.559, below the best shuffled key (-2.389). Far too short to test.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Draft of 10 June, 314 cipher words: 280 sure, 19 probable, 15 supplied, none open. A second agent, who did not see the reading, found the same names; three words it doubted were marked down.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "All values from the sibling folders; none from these pages.",
+  "method_basis": "Values from the sibling folders; two new ones from the context, both grade D.",
   "first_break": false,
-  "key_evidence": "Frozen values of mirandola1723 alone score -2.488 on 96 pairs of numbers without decipherment; best of 200 shuffled keys -3.089.",
+  "key_evidence": "Frozen values of mirandola1723 alone score -2.327 on 343 pairs of numbers in the draft of 10 June, without decipherment; best of 200 shuffled keys -3.075.",
   "contribution": [
    "transcription"
   ],
@@ -196,14 +262,14 @@
   ],
   "gaps": [
    {
-    "item": "the pages before and after images 133 and 277, and the other cipher drafts of Gesandtschaft Wien 147",
+    "item": "values given from the context (ich, befelch, underthenigst, conferenz, freund, meinung and others)",
     "blocker": "workable",
-    "detail": "small images of every sixth opening show cipher on more than 30 of 70"
+    "detail": "other letters with words above the numbers may confirm them; ich alone accounts for 8 of the 19 probable words"
    },
    {
-    "item": "values given from the context (ich, unter, besser)",
+    "item": "the pages before and after image 277, and the other cipher drafts of Gesandtschaft Wien 147",
     "blocker": "workable",
-    "detail": "other letters with words above the numbers may confirm them"
+    "detail": "the next ones are the draft of 13 June (from image 138) and a long one with sheets numbered 2 to 11 (images 157 to 177 and beyond)"
    },
    {
     "item": "dispatches as received in Munich",
@@ -217,20 +283,36 @@
   ],
   "texts": [
    {
-    "doc": "wien147-image133-june1724",
-    "label": "Draft of the Bavarian legation in Vienna, June 1724, image 133",
-    "transcription": "transcription/wien147-image133-june1724.txt",
-    "decryption": "decryption/wien147-image133-june1724.txt",
+    "doc": "wien147-image130-136-1724-06-10",
+    "label": "Draft to the Elector of Bavaria, Vienna, 10 June 1724",
+    "transcription": "transcription/wien147-image130-136-1724-06-10.txt",
+    "decryption": "decryption/wien147-image130-136-1724-06-10.txt",
     "language": "de",
     "state": "read in part",
-    "reading": "reading/wien147-image133-june1724.md",
-    "translation": "reading/wien147-image133-june1724_en.md",
-    "summary": "The Emperor and the reigning Empress visited the Empress Amalia in her retreat and took her hawking; Amalia asked the other Empress to speak with the Emperor, and assures the envoy that she will see to everything. One word in braces rests on context.",
+    "reading": "reading/wien147-image130-136-1724-06-10.md",
+    "translation": "reading/wien147-image130-136-1724-06-10_en.md",
+    "summary": "The Empress Amalia has been to Laxenburg and spoken with the reigning Empress about Count Cifuentes. Perlas advises to put the matter before Prince Eugene; Amalia has spoken with Sinzendorff. The envoy asks for orders.",
     "cipher_markup": "**",
-    "cipher_words": 51,
-    "holes": 6,
-    "read_share": 0.882,
+    "cipher_words": 314,
+    "holes": 34,
+    "read_share": 0.891,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien147-image128-129-1724-06-13",
+    "label": "Rescript of the Elector of Bavaria, Munich, 13 June 1724",
+    "transcription": "transcription/wien147-image128-129-1724-06-13.txt",
+    "decryption": "decryption/wien147-image128-129-1724-06-13.txt",
+    "language": "de",
+    "state": "read",
+    "reading": "reading/wien147-image128-129-1724-06-13.md",
+    "translation": "reading/wien147-image128-129-1724-06-13_en.md",
+    "summary": "The Elector will await what the intervention of the Empress brings, and still hopes for satisfaction although Count Cifuentes has a new pension from the Emperor.",
+    "cipher_markup": "**",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "Only three cipher words, in a clear letter that names the Cifuentes affair itself. One short clear word and the signature are not read. The second reader did not see this piece. reading_review is left to the reviewer."
    },
    {
     "doc": "wien147-image277-1724",
