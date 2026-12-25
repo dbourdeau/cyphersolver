@@ -55,4 +55,4 @@ From both readings, holes and guesses included; not checked by a person.
 * Not done: the rest of scans 4-376.
 
 ## Files
-`PROTOCOL.md`, `DRAW5.txt`; `transcription/` (blind copies); `CIPHER_RECORD.txt`, `CLEAR_RECORD.txt`; `RESULT_*.json`; `clear_check/`; `decryptions/`, `packs/` (labels: `packs/MAP_*.tsv`); `readings/`; `READ_SHARE.tsv`; `tools/`.
+`PROTOCOL.md`, `DRAW5.txt`; `transcription/` (blind copies); `CIPHER_RECORD.txt`, `CLEAR_RECORD.txt`; `DRYRUN_*.txt` (the output of `measure.py`, unchanged; written as `RESULT_*.json`, the name in the frozen protocols, and renamed on 25 Dec 2026 as in the other lots, because `tools/holdout/check.py` takes every such JSON file for a held-out result); `clear_check/`; `decryptions/`, `packs/` (labels: `packs/MAP_*.tsv`); `readings/`; `READ_SHARE.tsv`; `tools/`.
