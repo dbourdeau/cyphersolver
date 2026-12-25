@@ -1,0 +1,340 @@
+{
+ "schema_version": 1,
+ "target": "lapalma1703",
+ "title": "Willem de la Palma (Elmina) to the Chamber of Amsterdam of the West India Company, three letters, January to April 1703: key rebuilt from the decipherment of the time (Nationaal Archief 1.05.01.02 inv. 484)",
+ "documents": [
+  {
+   "id": "1703-01-16",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Second West India Company, NL-HaNA 1.05.01.02 inv. 484, scans 226-227",
+   "date": "16 Jan 1703",
+   "year": 1703,
+   "country": "Netherlands",
+   "route": "Willem de la Palma (director-general, Elmina) -> Chamber of Amsterdam of the West India Company",
+   "places": {
+    "from": "Elmina",
+    "to": "Amsterdam"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate collection"
+    ],
+    "source": "Decipherment of the time between the lines; clear copy of the Chamber of Zeeland, inv. 1284 scan 5 (from the fourth paragraph on).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1952,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 5,000 pixels wide for a double page",
+    "image_quality": "good",
+    "notes": "Third blind copy of the second pass by Claude Opus agents, with changes made after the test and listed in verification/passe2/corrections.tsv. No person has checked it. The opening formulas are not in it."
+   }
+  },
+  {
+   "id": "1703-03-08",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Second West India Company, NL-HaNA 1.05.01.02 inv. 484, scans 228-229",
+   "date": "8 Mar 1703",
+   "year": 1703,
+   "country": "Netherlands",
+   "route": "Willem de la Palma (director-general, Elmina) -> Chamber of Amsterdam of the West India Company",
+   "places": {
+    "from": "Elmina",
+    "to": "Amsterdam"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Decipherment of the time between the lines.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2004,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 5,000 pixels wide for a double page",
+    "image_quality": "good",
+    "notes": "Third blind copy of the second pass by Claude Opus agents, with changes made after the test and listed in verification/passe2/corrections.tsv. No person has checked it. The opening formulas are not in it."
+   }
+  },
+  {
+   "id": "1703-04-23",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Second West India Company, NL-HaNA 1.05.01.02 inv. 484, scans 230-231",
+   "date": "23 Apr 1703",
+   "year": 1703,
+   "country": "Netherlands",
+   "route": "Willem de la Palma (director-general, Elmina) -> Chamber of Amsterdam of the West India Company",
+   "places": {
+    "from": "Elmina",
+    "to": "Amsterdam"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate collection"
+    ],
+    "source": "Decipherment of the time between the lines; clear copy of the Chamber of Zeeland, inv. 1284 scans 6-7.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1046,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 5,000 pixels wide for a double page",
+    "image_quality": "good",
+    "notes": "Third blind copy of the second pass by Claude Opus agents, with changes made after the test and listed in verification/passe2/corrections.tsv. No person has checked it. The opening formulas are not in it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Letter-for-letter substitution into ordinary letters and figures, two signs each for e, a, n and i/y, one sign for u, v and q; no code words seen.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false,
+   "note": "An accent often stands above u; it changes nothing."
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 2,
+   "per_letter": {
+    "e": 2,
+    "a": 2,
+    "i": 2,
+    "n": 2
+   }
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "doubled_letters": "written twice, often with the second homophone (qv = ee, %u = aa)",
+  "notes": "Numbers stand in clear."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment between the lines of the letters themselves; clear copies of two letters in inv. 1284. No key found on 25 Dec 2026. Van Dantzig's source editions were not consulted.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents found the letters, copied them, rebuilt the key and wrote the files. No person has checked the signs or the text.",
+  "tools": [
+   "EM alignment (verification/travail/outils/cle.py)",
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two blind copies of the cipher from strips with the interlinear text masked: 68% of signs agree, many differences being stray dots. A third set of agents settled the differences; a fourth corrected the result with a sheet of shapes from letter 1.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Key taken by script from letter 1 and its interlinear text, frozen locally. The rule gave c = t, wrongly.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One run on letter 3 against the separate Zeeland copy: 0.808, best of 2,000 shuffled keys 0.344. The criterion of 0.85 fixed in advance was not met; the margin of 0.30 was.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen key on letter 2 against its interlinear text, no criterion: 0.740, best of 200 shuffled keys 0.366.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "After the test: c = w, from the first letters of words (43 of 64) in the three letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Second pass: two new blind copies from the full-size scans, interlinear text cut off; 94.9% of signs agree. A third blind agent settled the differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Second pass, protocol hashed locally before the copies. Key from letter 1 only, one run on letter 3 (already used once) against the Zeeland copy: 0.8466, best of 2,000 shuffled keys 0.332. The criterion of 0.85 was not met; the margin of 0.30 was. Letter 2, no criterion: 0.893.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Key checked sign by sign on the new copies: c = w now comes from the frozen rule (33 of 37 in letter 1); one value added, i = x, from three words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "After the second test, with the clear text known: the third blind copy corrected for transcription.txt. 27 signs taken from one of the two other blind copies, 6 more places set by the main agent from the image, short title spelt one way, five numbers in clear put in brackets. The measured score (0.8466) is that of the copy before these changes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Decipherment of the time between the lines of each letter.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "6/b and 5/s in the transcription",
+    "blocker": "workable",
+    "detail": "The three blind copies from the full-size scans still differ on some of these signs; a person who reads the hand could settle them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1703-01-16",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "reading_section": "Letter 1",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read",
+    "summary": "The coast has no ships or goods, traders leave with their gold and two interlopers do well. The Chest holds 500 marks. Meytens was killed at Assine; the assayer Bartels has died.",
+    "note": "The text is the decipherment of the time, not a reading of ours. decryption.txt is the output of key.tsv on transcription.txt, which is not the blind copy as it was tested: after the test 13 signs of this letter were replaced by the sign of one of the two other blind copies where the clear text supports it, 1 place set from the image, and the short title spelt one way (all three letters: 27 signs and 6 places, listed in verification/passe2/corrections.tsv; also five numbers in clear put in brackets)."
+   },
+   {
+    "doc": "1703-03-08",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "reading_section": "Letter 2",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read",
+    "summary": "De la Palma lists the gold, ivory, wax and grain in store and asks again for goods. The Gouden Aarend is to go home. Off Angola a French ship has taken two Englishmen and disturbs the slave trade of the Duynenburg.",
+    "note": "The text is the decipherment of the time, not a reading of ours. decryption.txt is the output of key.tsv on transcription.txt, which is not the blind copy as it was tested: after the test 8 signs of this letter were replaced by the sign of one of the two other blind copies where the clear text supports it, 4 places set from the image, and the short title spelt one way (all three letters: 27 signs and 6 places, listed in verification/passe2/corrections.tsv; also five numbers in clear put in brackets)."
+   },
+   {
+    "doc": "1703-04-23",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "reading_section": "Letter 3",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read",
+    "summary": "Sent with the English agent Hickes: the Valck and the Son have arrived, their goods are sold, and the Carolus Secundus is awaited.",
+    "note": "The text is the decipherment of the time (here from the Zeeland clear copy), not a reading of ours. decryption.txt is the output of key.tsv on transcription.txt, which is not the blind copy as it was tested: after the test 6 signs of this letter were replaced by the sign of one of the two other blind copies where the clear text supports it, 1 place set from the image, and the short title spelt one way (all three letters: 27 signs and 6 places, listed in verification/passe2/corrections.tsv; also five numbers in clear put in brackets)."
+   }
+  ],
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "NL-HaNA 1.05.01.02 inv. 484 scans 226-231, found in our own sweep of the Nationaal Archief. Not 'with solution': the text was read at the time."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1703",
+    "note": "Decipherment between the lines.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1703",
+    "note": "The same decipherment, from which the key was taken.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Brice Dudout, with Claude Opus agents: transcription, and key rebuilt from the decipherment."
+   }
+  ],
+  "notes": "No first reading is claimed. The held-out test missed its criterion in both passes (0.808, then 0.8466, for 0.85)."
+ }
+}
