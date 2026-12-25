@@ -1,0 +1,368 @@
+{
+ "schema_version": 1,
+ "target": "moermann1726b",
+ "title": "Bavarian drafts from Vienna, April 1726 (BayHStA Gesandtschaft Wien 159, images 019-054): the key of torring1726 and moermann1726 tested and extended; Bavaria between Hanover and Vienna, read in part",
+ "documents": [
+  {
+   "id": "wien159-06apr1726",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 019 right-028 right",
+   "date": "6 Apr 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 1183,
+    "distinct": 208,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien159-06apr1726.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien159-13apr1726",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 036 right-039 left",
+   "date": "13 Apr 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 44,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien159-13apr1726.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien159-24apr1726-sheet1",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 053 right-054 right",
+   "date": "24 Apr 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 165,
+    "distinct": 83,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien159-24apr1726-sheet1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien159-apr1726-pages",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 033 left, 034 left, 042 right, 043 right, 047 right-050 left",
+   "date": "10, 17 and 20 Apr 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 106,
+    "distinct": 60,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien159-apr1726-pages.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "The code of mirandola1723, moermann1720b, moermann1725, moermann1725b and torring1726: a syllabary in alphabetical order, numbers of two to four figures for letters, syllables, common words and names.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 219,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 388,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": 7
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "torring1726 and moermann1726 (used)",
+  "notes": "entries counts key.tsv: 384 values of the sibling folders, one of them changed, and 4 new. A lying knot in the numbers is an 8."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No words above the numbers and no decipherment among images 019-054. The dispatches received in Munich were not seen.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/tools/lire.py",
+   "verification/tools/mesurer.py",
+   "verification/tools/mesures159.py",
+   "verification/tools/batir159.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two blind copies of 37 page sides: 1509 numbers agree, 23 differ. 44 places settled on the image or by the sense, listed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Key of torring1726 and moermann1726, frozen before the images were opened: score -2.319 on the first 109 pairs of neighbours (best of 200 shuffled keys -3.216); -2.290 on 944 pairs of the draft of 6 April (-3.412); -2.213 on 128 pairs of sheet 1 of 24 April (-3.268); -2.369 on 74 pairs of the single pages (-3.174).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The draft of 13 April gives 36 pairs, 40 required: not tested on its own.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "One long draft, one short, one first sheet, single pages: 645 cipher words, 568 sure, 53 probable, 16 supplied, 8 open. 5 values given from the context.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, one web search: archive finding aids only. A book whose notes cite reports of Mörmann of 1726 was not consulted, nor DECODE and Cryptiana.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "383 of 388 values from torring1726 and moermann1726; 4 new and 1 changed from the context.",
+  "first_break": false,
+  "key_evidence": "The frozen key, without its guessed values, scores -2.290 on 944 pairs and -2.213 on 128 pairs of numbers without decipherment (best of 200 shuffled keys -3.412 and -3.268). The 5 values given here from the context have no such evidence.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "codes_open": {
+   "open": 7,
+   "total": 219,
+   "tokens_open": 9
+  },
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "volume found and brought in; copies, tests and reading by Claude agents run by Brice Dudout"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "values given from the context (umb, mahl, heut, völlig, Freud; and those of moermann1726)",
+    "blocker": "workable",
+    "detail": "letters with words above the numbers may confirm them"
+   },
+   {
+    "item": "9, 4, 410, 563, 1006, 1130, 1171",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "images 055-090, the rest of the draft of 24 April, and the volume after them",
+    "blocker": "workable",
+    "detail": "not transcribed here"
+   },
+   {
+    "item": "dispatches as received in Munich",
+    "blocker": "needs-physical-access",
+    "detail": "not online; may carry a decipherment"
+   },
+   {
+    "item": "DECODE, Cryptiana, printed works",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wien159-06apr1726",
+    "label": "Mörmann to Karl Albrecht, 6 April 1726",
+    "transcription": "transcription/wien159-06apr1726.txt",
+    "decryption": "decryption/wien159-06apr1726.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien159-06apr1726.md",
+    "translation": "reading/wien159-06apr1726_en.md",
+    "summary": "Talks on two sides: the {French} ambassador and Saint-Saphorin on the treaty of Hanover, Sinzendorff on the peace with Spain; a cancelled passage on the Prince of Lorraine as King of the Romans. Reports of an envoy, not facts. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 482,
+    "holes": 65,
+    "read_share": 0.865,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises some passages without cipher. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien159-13apr1726",
+    "label": "Mörmann to Karl Albrecht, 13 April 1726",
+    "transcription": "transcription/wien159-13apr1726.txt",
+    "decryption": "decryption/wien159-13apr1726.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien159-13apr1726.md",
+    "translation": "reading/wien159-13apr1726_en.md",
+    "summary": "Nearly all in clear: Prince Eugene, Starhemberg and Sinzendorff put off an answer; a report by courier is being put in cipher. Too short for a test of its own.",
+    "cipher_markup": "**",
+    "cipher_words": 26,
+    "holes": 3,
+    "read_share": 0.884,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises some passages without cipher. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien159-24apr1726-sheet1",
+    "label": "Mörmann to Karl Albrecht, 24 April 1726, sheet 1",
+    "transcription": "transcription/wien159-24apr1726-sheet1.txt",
+    "decryption": "decryption/wien159-24apr1726-sheet1.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien159-24apr1726-sheet1.md",
+    "translation": "reading/wien159-24apr1726-sheet1_en.md",
+    "summary": "Talks on the treaty of Hanover broken off, those with Sinzendorff begun; the ambassador comes at night. The draft goes on to image 090.",
+    "cipher_markup": "**",
+    "cipher_words": 73,
+    "holes": 4,
+    "read_share": 0.945,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises some passages without cipher. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien159-apr1726-pages",
+    "label": "Mörmann to Karl Albrecht, single pages, 10-20 April 1726",
+    "transcription": "transcription/wien159-apr1726-pages.txt",
+    "decryption": "decryption/wien159-apr1726-pages.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien159-apr1726-pages.md",
+    "translation": "reading/wien159-apr1726-pages_en.md",
+    "summary": "Pages with cipher from three other drafts: Sinzendorff finds that the accession goes well; Saint-Saphorin on a Catholic alliance and the {Lutherans}; the Spanish minister Ripperda.",
+    "cipher_markup": "**",
+    "cipher_words": 64,
+    "holes": 5,
+    "read_share": 0.921,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises some passages without cipher. reading_review is left to the reviewer."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
