@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "target": "hopken1740_feb09_p54",
+  "title": "Höpken and Carlson (Pera/Constantinople) to the Chancery President, 29 January / 9 February 1740, bare signed spread R0003628_00054 (Catalogue #2246)",
+  "documents": [
+    {
+      "id": "R0003628_00054",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/25 (R0003628), image 00054 (completely bare signed closing spread, 29 Jan / 9 Feb 1740); catalogue 2246",
+      "date": "1740-02-09",
+      "year": 1740,
+      "country": "Sweden",
+      "route": "Carl Fredrik von Höpken and Edvard Carlson (Constantinople) -> the Chancery President (Stockholm)",
+      "places": {
+        "from": "Constantinople",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "cleartext_in_document": "interspersed",
+      "pages": 2,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely bare signed two-page spread (zero contemporary interlinear decipherment) with interspersed clear Swedish framing."
+      },
+      "length": {
+        "tokens": 234,
+        "distinct": 113,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image at 3200 px width (lbiiif.riksarkivet.se, R0003628_00054, Public Domain Mark)",
+        "image_quality": "good",
+        "notes": "Blind digit-by-digit transcription of all 234 four-digit groups from 3200 px left/right splits prior to key application."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "homophonic"
+    ],
+    "summary": "Four-digit Swedish diplomatic nomenclator and syllabary (Höpken & Carlson second code, 1006-1915, with optional vowel diacritic marks).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 113,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked origin/main:targets/hopken1740/ (addendum_image53 covers image 53 only; R0003628_00054 absent) and all GitHub PRs for #2246."
+    },
+    "inputs": [
+      "images",
+      "sibling key",
+      "cleartext context"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment; AI agent downloaded 3200 px Riksarkivet IIIF scan of R0003628_00054, transcribed all 234 groups blindly, applied frozen targets/hopken1740/key_1742.tsv unchanged, verified mechanical replay, and ran the 5,000-trial non-circular control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "docs/_check_profile.py",
+      "docs/_replay.py",
+      "targets/hopken1740_feb09_p54/replay.py",
+      "targets/hopken1740_feb09_p54/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "access",
+      "what": "Downloaded 3200 px Public Domain Riksarkivet IIIF scan of bare signed spread R0003628_00054 and recorded SHA-256 hash in sources.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed all 234 four-digit cipher groups blindly from 3200 px left/right splits prior to key lookup.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "solver",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Applied frozen second-code key (targets/hopken1740/key_1742.tsv) unchanged, mapping 225/234 groups (96.15%) into continuous 18th-century Swedish diplomatic prose.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified mechanical replay (docs/_replay.py --check: 87/101 exact, 0.0% unmarked) and 5,000-trial non-circular full-key Swedish bigram+trigram permutation control (seed=17400209): z = +8.502, 0/5,000 exceedances, p = 0.0002.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "Applied frozen second-code key (targets/hopken1740/key_1742.tsv) unchanged to bare signed spread R0003628_00054 (225/234 groups = 96.15% mapped, 87/101 words exact in docs/_replay.py, 0.0% unmarked, 5,000-trial control z = +8.502, 0/5,000).",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Blind transcription of bare signed spread R0003628_00054 (234 groups), Swedish reading, English translation, replay, and 5,000-trial control, with Gemini"
+      }
+    ],
+    "fraction_read": 0.861386,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "87 of 101 cipher words (86.1%) exact in docs/_replay.py (14 bracketed holes, 9 open unmapped groups out of 234; 0.0% unmarked).",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "5,000-trial full-key Swedish bigram+trigram key-permutation control (control.py)",
+      "file": "transcription.txt",
+      "tokens": 234,
+      "types": 113,
+      "tokens_per_type": 2.071,
+      "score": -6.572893,
+      "nulls": {
+        "permutation": {
+          "n": 5000,
+          "mean": -7.086439,
+          "sd": 0.060406,
+          "max": -6.870644,
+          "z": 8.502,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular shuffled-key Swedish bigram+trigram control (seed=17400209, zero target-specific words): z = +8.502, 0/5,000 exceedances, p = 0.0002."
+    },
+    "key_evidence": "Frozen second-code key from targets/hopken1740/key_1742.tsv decodes 225/234 groups (96.15%) of bare signed spread R0003628_00054 into continuous Swedish diplomatic prose on the Reis Effendi, a proposed Crimean vice-consul under trade pretext, and delaying the Grand Vizier's letter via France (z = +8.502, 0/5,000).",
+    "provenance": "contributed",
+    "texts": [
+      {
+        "doc": "R0003628_00054",
+        "label": "R0003628_00054 · 1740-02-09 · Höpken & Carlson (Constantinople) -> Chancery President (Stockholm)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "sv",
+        "state": "read in part",
+        "cipher_words": 101,
+        "holes": 14,
+        "read_share": 0.861386,
+        "clear_markup": "⟨⟩",
+        "summary": "Höpken and Carlson report that the Reis Effendi holds all authority while the Grand Vizier is inactive, propose sending a reliable Swedish vice-consul to Crimea under trade pretext (as France does) to obtain reliable intelligence, and postpone transmitting the Grand Vizier's letter regarding the concluded Swedish-Ottoman alliance until a safe French route is available."
+      }
+    ]
+  }
+}
