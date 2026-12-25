@@ -1,4 +1,4 @@
-# Reading, nineteen Mazzini letters 1861-1864, key Petrarca Triumphus Mortis I 166-172
+# Reading, twenty-one Mazzini letters 1861-1864, key Petrarca Triumphus Mortis I 166-172
 #
 # Each letter: the clear text around the cipher as printed, cipher words in bold, then the cipher words in order (the line
 # replay.py checks). A cipher word is given as the key spells it; a final '.' marks Mazzini's own abbreviation; [x] is a
@@ -7,45 +7,45 @@
 
 ## vmccccvi: VMCCCCVI, to Giuseppe Guerzoni, a Milano, [Londra], 5 febbraio [1861] (vol. LXXI pp. 401-402)
 
-preparare un'azione su **venet.** L'azione [..] che sulla parte **alta** — **fr[i]uli** — **cador.** Quindi [..] l'importanza di **tir** [..] accessibili a una sorpresa. **riva** e la zona circostante [..] specialmente; poi **valichi** per gli [..] elementi che da **valli** — **####** — **####** potrebbero agire sul punto. [..] Cacciare in **valli** e generalmente nella [..] agirebbe dalla parte **#######** **zen** che mi saluterete con affetto,
+preparare un'azione su **venet.** L'azione [..] che sulla parte **alta** — **fr[i]uli** — **cador.** Quindi [..] l'importanza di **tir** [..] accessibili a una sorpresa. **riva** e la zona circostante [..] specialmente; poi **valichi** per gli [..] elementi che da **valli** — **b[r]es** — **be[r]g** potrebbero agire sul punto. [..] Cacciare in **valli** e generalmente nella [..] agirebbe dalla parte **elveti[ca].** **zen** che mi saluterete con affetto,
 
-⟦venet. alta fr[i]uli cador. tir riva valichi valli #### #### valli ####### zen⟧
+⟦venet. alta fr[i]uli cador. tir riva valichi valli b[r]es be[r]g valli elveti[ca]. zen⟧
 
 ## vmccccxxxiii: VMCCCCXXXIII, to Maurizio Quadrio, a Milano, [Londra], 1º ottobre [1861] (vol. LXXII pp. 30-31)
 
-unica via era **mot.** — **####** — e unica via a [..] tentarlo era che **io** — **####** — **entrassimo** — **la** — e glie [..] lo offriva **soli** La lettera gli fu data
+unica via era **mot.** — **ro[ma]** — e unica via a [..] tentarlo era che **io** — **[e]dei** — **entrassimo** — **la** — e glie [..] lo offriva **soli** La lettera gli fu data
 
-⟦mot. #### io #### entrassimo la soli⟧
+⟦mot. ro[ma] io [e]dei entrassimo la soli⟧
 
 ## vmdcx: VMDCX, to Maurizio Quadrio, a Milano, [Londra], 21 maggio [1862] (vol. LXXII p. 318)
 
-— i nomi **uficial[i]** — **nostri** — **incorporati** colle indicazioni necessarie per [..] sapere ove prenderli, **corpo** — **#####**
+— i nomi **uficial[i]** — **nostri** — **incorporati** colle indicazioni necessarie per [..] sapere ove prenderli, **corpo** — **gra[do].**
 
-⟦uficial[i] nostri incorporati corpo #####⟧
+⟦uficial[i] nostri incorporati corpo gra[do].⟧
 
 ## vmdccxxiv: VMDCCXXIV, to Maurizio Quadrio, a Lugano, [Londra], 30 ottobre [1862] (vol. LXXIII pp. 135-136)
 
-concretare l'impianto in **milan** di 140 [Commissione esecutiva]; [..] e se potete introdurvi **sta.** tanto meglio. [..] Per l'impianto, intenditi con **brus.** Ma [..] Un tempo scrivesti di **indiv.** — **#####** — e [..] e **#####** — in 84 [Germania]. [..] Ignoro s'io debba ritentare **####** e per mezzo di chi fargli, [..] Vorrei che l'acchiusa andasse a **####** — del 154 [Tirolo Italiano], [..] Può del resto trovarsi da **malediti** farmacista a porta 37 [Garibaldi].
+concretare l'impianto in **milan** di 140 [Commissione esecutiva]; [..] e se potete introdurvi **sta.** tanto meglio. [..] Per l'impianto, intenditi con **brus.** Ma [..] Un tempo scrivesti di **indiv.** — **[pronti]** — e [..] e **ca[p]aci** — in 84 [Germania]. [..] Ignoro s'io debba ritentare **arnab.** e per mezzo di chi fargli, [..] Vorrei che l'acchiusa andasse a **b[e]zi** — del 154 [Tirolo Italiano], [..] Può del resto trovarsi da **malediti** farmacista a porta 37 [Garibaldi].
 
-⟦milan sta. brus. indiv. ##### ##### #### #### malediti⟧
+⟦milan sta. brus. indiv. [pronti] ca[p]aci arnab. b[e]zi malediti⟧
 
 ## vmdccxli: VMDCCXLI, to Maurizio Quadrio, a Lugano, [Londra, ....novembre 1862] (vol. LXXIII pp. 186-187)
 
-di un disegno che esige **quatro** — **#######** — davvero. **due** — esistono gli altri? [..] Premature quindi **bomb.** Bada: tremo [..] a tutti, ignoto il **#########** Se no, meglio non anticipare. [..] tende al solito a far **###** — **##** — imbrogliandomi quindi. **gli** — 6 K. [scrivo] oggi.
+di un disegno che esige **quatro** — **[devoti]** — davvero. **due** — esistono gli altri? [..] Premature quindi **bomb.** Bada: tremo [..] a tutti, ignoto il **depos[ito]** Se no, meglio non anticipare. [..] tende al solito a far **[da]** — **##** — imbrogliandomi quindi. **gli** — 6 K. [scrivo] oggi.
 
-⟦quatro ####### due bomb. ######### ### ## gli⟧
+⟦quatro [devoti] due bomb. depos[ito] [da] ## gli⟧
 
 ## vmdccxlv: VMDCCXLV, to Maurizio Quadrio, a Lugano, [Londra], 17 novembre [1862] (vol. LXXIII p. 192 and note 2)
 
-Che! non son capaci di **##########** — essi! [..] per il n. 193 che è indicato con **#####**
+Che! non son capaci di **fabr[ic]arle** — essi! [..] per il n. 193 che è indicato con **#####**
 
-⟦########## #####⟧
+⟦fabr[ic]arle #####⟧
 
 ## vmdcclxxi: VMDCCLXXI, to Maurizio Quadrio, a Lugano, [Londra], 9 dicembre [1862] (vol. LXXIII pp. 251-252)
 
-chiarir bene le cose su **due** 233-237 [uno] 206 [non] **####** **nulla** — Se han buone intenzioni, [..] Mi dirai. Se **ing.** consente, [..] 206 [non] **##################** -con- **altri** [..] Ho mandato 237 [uno] 222 [in] **serbia** e 132 [Grecia], 134 [Polonia], [..] 134 [Polonia], **move** probabilmente 222 [in] **####**
+chiarir bene le cose su **due** 233-237 [uno] 206 [non] **puo** **nulla** — Se han buone intenzioni, [..] Mi dirai. Se **ing.** consente, [..] 206 [non] **urg[e]partenzaand[re]bbe** -con- **altri** [..] Ho mandato 237 [uno] 222 [in] **serbia** e 132 [Grecia], 134 [Polonia], [..] 134 [Polonia], **move** probabilmente 222 [in] **[genai].**
 
-⟦due #### nulla ing. ################## altri serbia move ####⟧
+⟦due puo nulla ing. urg[e]partenzaand[re]bbe altri serbia move [genai].⟧
 
 ## vmdcclxxxviii: VMDCCLXXXVIII, to Maurizio Quadrio, a Lugano, [Londra], 23 dicembre [1862] (vol. LXXIII p. 287)
 
@@ -61,9 +61,9 @@ Manda due linee tue d'introduzione per **rocchi** — per **bassini** — se hai
 
 ## vmdccccix: VMDCCCCIX, to Maurizio Quadrio, a Lugano, [Londra], 25 marzo [1863] (vol. LXXIV pp. 120-121)
 
-Mia opinione è che bisognerebbe **manif.** 222 [in] **bagolino** o **vestone** Ne scrivo a 191 [Bezzi]. [..] Poi, se si tratterrà di **######** sarà impossibile. [..] nel lavoro a Filippo, (1) ricorrete a **cast.**
+Mia opinione è che bisognerebbe **manif.** 222 [in] **bagolino** o **vestone** Ne scrivo a 191 [Bezzi]. [..] Poi, se si tratterrà di **mobi[l]iz.** sarà impossibile. [..] nel lavoro a Filippo, (1) ricorrete a **cast.**
 
-⟦manif. bagolino vestone ###### cast.⟧
+⟦manif. bagolino vestone mobi[l]iz. cast.⟧
 
 ## vmdccccxxii: VMDCCCCXXII, to Giovanni Grilenzoni, a Lugano, [Londra], 2 aprile [1863] (vol. LXXIV p. 134)
 
@@ -73,9 +73,9 @@ Invece di **lun.** è **marted.** che **arivo** — **bel.** [..] e non desidero
 
 ## vmdccccxcvi: VMDCCCCXCVI, to Sara Nathan, a Firenze, [Lugano], 10 [giugno 1863] (vol. LXXIV p. 268)
 
-Se il **###** mi scriverà, risponderò subito. [..] Intanto a **dol.** dite che tengo a calcolo i 200. [..] avviarli a una città di **centro** verso frontiera **basso** — **#** Ma per questo ho bisogno [..] Il **######** va destandosi e merita che s'aiuti.
+Se il **###** mi scriverà, risponderò subito. [..] Intanto a **dol.** dite che tengo a calcolo i 200. [..] avviarli a una città di **centro** verso frontiera **basso** — **[po]** Ma per questo ho bisogno [..] Il **[v]en[e]to** va destandosi e merita che s'aiuti.
 
-⟦### dol. centro basso # ######⟧
+⟦### dol. centro basso [po] [v]en[e]to⟧
 
 ## vmmcxxxix: VMMCXXXIX, to Maurizio Quadrio, a Lugano, [Londra], 28 [ottobre 1863] (vol. LXXVI p. 147)
 
@@ -85,21 +85,21 @@ Dopo l'organizzazione **vares.** insisti, ti prego, per 195 [Pavia] e **bres.** 
 
 ## vmmclii: VMMCLII, to Maurizio Quadrio, a Lugano, [Londra], 6 novembre [1863] (vol. LXXVI p. 170)
 
-L'unito è per **########** Chiedi [..] Chiedi a **fio.** se ha modo sicuro di mandare e quale: [..] farlo avere a mano, in **bagol.** dov'è.
+L'unito è per **[guarnieri]** Chiedi [..] Chiedi a **fio.** se ha modo sicuro di mandare e quale: [..] farlo avere a mano, in **bagol.** dov'è.
 
-⟦######## fio. bagol.⟧
+⟦[guarnieri] fio. bagol.⟧
 
 ## vmmclvii: VMMCLVII, to Maurizio Quadrio, a Lugano, [Londra], 7 [novembre 1863] (vol. LXXVI pp. 177-178)
 
-una gita d'una settimana in **loc.** dove, coll'aiuto dei due, **#####** e **gav.** si sarebbe intavolato il lavoro richiesto. [..] v'è tra gli altri il redattore del **eco** — **ve[r]ban.** che verrebbe. [..] E il biglietto ch'io gli lasciai per **loc.** bastava a fargli [..] perché la mandi a **re[g]gio** con istruzioni che la facciano avere a **boa.** in **comac.**
+una gita d'una settimana in **loc.** dove, coll'aiuto dei due, **cecov.** e **gav.** si sarebbe intavolato il lavoro richiesto. [..] v'è tra gli altri il redattore del **eco** — **ve[r]ban.** che verrebbe. [..] E il biglietto ch'io gli lasciai per **loc.** bastava a fargli [..] perché la mandi a **re[g]gio** con istruzioni che la facciano avere a **boa.** in **comac.**
 
-⟦loc. ##### gav. eco ve[r]ban. loc. re[g]gio boa. comac.⟧
+⟦loc. cecov. gav. eco ve[r]ban. loc. re[g]gio boa. comac.⟧
 
 ## vmmclviii: VMMCLVIII, to Sara Nathan, a Lugano, [Londra], 8 novembre [1863] (vol. LXXVI p. 180)
 
-In **##** che chiameremo d'ora innanzi 192 [Milano], [..] 152 [repubblicana], è regolarmente **istituita** — [..] — e **di** — **chi**
+In **[mil].** che chiameremo d'ora innanzi 192 [Milano], [..] 152 [repubblicana], è regolarmente **istituita** — [..] — e **di** — **chi**
 
-⟦## istituita di chi⟧
+⟦[mil]. istituita di chi⟧
 
 ## vmmclxxvi: VMMCLXXVI, to Maurizio Quadrio, a Lugano, [Londra], 30 novembre [1863] (vol. LXXVI pp. 211-212)
 
@@ -109,12 +109,24 @@ quello di **galiz.** — **serb.** e **ung.** — all'insurrezione europea [..] 
 
 ## vmmdlxxiii: VMMDLXXIII, to Sara Nathan, a Lugano, [Londra], 1º novembre [1864] (vol. LXXIX p. 176)
 
-nuovo assalto la notte seguente, **un** — **#####** — **al** — **di** — **qua** — **del** — **po** Cinquanta giovani bastano.
+nuovo assalto la notte seguente, **un** — **dist[re]t.** — **al** — **di** — **qua** — **del** — **po** Cinquanta giovani bastano.
 
-⟦un ##### al di qua del po⟧
+⟦un dist[re]t. al di qua del po⟧
 
 ## vmmdxciii: VMMDXCIII, to Sara Nathan, a Lugano, [Londra], 17 novembre [1864]. (P.S.: 18 novembre.) (vol. LXXIX p. 213)
 
-capitano della Guardia Nazionale in **vobarno** — in **val** — **###** ch'era buono, disposto ad agire, [..] Si chiama **bacaglioni** Bisognerebbe tentarlo. [..] insistete con lui pel tentativo **vapo.** [Vapori], in [..] in **rav.** [Ravenna]. Gli elementi [..] Un uomo stimato, come **most.** [Mosto], o [..] o **nic** [Nicotera], (1) che vi si recasse,
+capitano della Guardia Nazionale in **vobarno** — in **val** — **[s]ab** ch'era buono, disposto ad agire, [..] Si chiama **bacaglioni** Bisognerebbe tentarlo. [..] insistete con lui pel tentativo **vapo.** [Vapori], in [..] in **rav.** [Ravenna]. Gli elementi [..] Un uomo stimato, come **most.** [Mosto], o [..] o **nic** [Nicotera], (1) che vi si recasse,
 
-⟦vobarno val ### bacaglioni vapo. rav. most. nic⟧
+⟦vobarno val [s]ab bacaglioni vapo. rav. most. nic⟧
+
+## vmmclxxxi: VMMCLXXXI, to Maurizio Quadrio, a Lugano, [Londra], 1 December [1863] (vol. LXXVI pp. 218-219)
+
+Ho bisogno che 2000 siano dati quanto piú presto è possibile a **greco** Digli, dandoli, da parte mia, che, comunque, è l'ultima somma [..]
+
+⟦greco⟧
+
+## vmmcxlvi: VMMCXLVI, to Maurizio Quadrio, a Lugano, [Londra], 2 [November 1863] (vol. LXXVI p. 157)
+
+La missione per **l.** **[magior].** può essere assunta da **ga[v].** e da **cecovi** Ma bisognerebbe che tu o Fiorini o qualcuno andasse a spiegarla loro.
+
+⟦l. [magior]. ga[v]. cecovi⟧

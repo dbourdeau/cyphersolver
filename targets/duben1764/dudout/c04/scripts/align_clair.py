@@ -2,7 +2,7 @@
 correspond, sinon émission libre coût 4 ; valeurs inconnues : émission 0..7 lettres coût 1+0.2k ; lettres du clair sautées : 1,5 chacune.
 Sortie : chemin (page.ligne, groupe, lettres) et tableau valeur -> chaînes."""
 import sys,json,re,collections
-sys.path.insert(0,'/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/lovisa-ulrika-1764/cryptanalysis/c04/scripts')
+sys.path.insert(0,'$WORK/c04/scripts')
 from measure_clair import B,ORDER,norm
 K=json.load(open(B+'c03/construction/key_c03.json')); K.update(json.load(open(B+'c03/construction/c03b_ajouts.json')))
 G=[]

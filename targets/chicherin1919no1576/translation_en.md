@@ -8,11 +8,11 @@ Square brackets mark repairs. A question mark indicates a conjecture and […] a
 
 ## Cipher body
 
-Until [Anpra] has answered, there is [no reason] to make new [concessions]. Stop. If Anpra rejects, [consult] us, but be sure to indicate which [concessions] you [consider] [admissible]. [Stop].
+Until [Anpra] has answered, there is [no reason] to make new [concessions]. Stop. If Anpra rejects, [consult] us, but be sure to indicate which [concessions] you consider [admissible]. [Stop].
 
-[?Tsentrobalt] [reports] that the [sailors], [possibly taken with] [Raskolnikov], are still in Reval. Stop. Klyshko [x] [recommends] admitting [Copping], the Daily [Chronicle] [correspondent], to [Russia]. We refused. Stop.
+[?Tsentrobalt] [reports] that the sailors, [possibly taken with] Raskolnikov, are still in Reval. Stop. Klyshko [x] recommends admitting [Copping], the Daily Chronicle [correspondent], to [Russia]. We refused. Stop.
 
-Deny that we [threaten] the [independence] of [Estonia]. [Stop]. One point in dispute is the frontier. The Estonians [demand] a [strip] [east of?] the Narova, and Pechory and [Izborsk]. We shall yield [in part] if there are [sufficient] guarantees against [Yudenich]. That is the other disputed [point]. The [Estonians] [wanted] to [settle] [?the frontier] first. We make it depend on the guarantees. [Stop]. Nauen [reports] that [Poland] and Denmark are not [letting] Radek through.
+Deny that we [threaten] the independence of [Estonia]. Stop. One point in dispute is the frontier. The Estonians [demand] a [strip] [east of?] the Narova, and Pechory and [Izborsk]. We shall yield [in part] if there are [sufficient] guarantees against [Yudenich]. That is the other disputed [point]. The Estonians wanted to settle [?the frontier] first. We make it depend on the [?guarantees]. Stop. Nauen [reports] that [Poland] and Denmark are not [letting] Radek through.
 
 ## Clear closing
 

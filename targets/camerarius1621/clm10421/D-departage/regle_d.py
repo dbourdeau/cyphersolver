@@ -1,5 +1,5 @@
 import json,collections,re,sys
-R="/Users/bdudout/Documents/cypher/dechiffrements-europe/rusdorf-clm10421/"
+R="$WORK/rusdorf-clm10421/"
 K=json.load(open(R+'B-mesure-cle/cle-etendue.json'))['lettres']
 P=json.load(open(R+'C-lecture/positions.json'))
 S=collections.OrderedDict()

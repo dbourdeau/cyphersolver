@@ -30,7 +30,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703151708id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_1.pdf#page=21",
-        "notes": "Typed Cyrillic groups. Three transcriptions of the sheet are collated in telegrams/6784/collation.tsv; the edition is the working copy with six cells corrected on the scan (telegrams/6784/corrections.tsv). The catalogue's opening groups (иодво … усьхи) read нодве … усьхд on the scan."
+        "notes": "Typed Cyrillic groups. Three transcriptions of the sheet are collated in telegrams/6784/collation.tsv; frozen/ciphertext_6784.txt keeps the initial six corrections untouched, while telegrams/6784/transcription.txt incorporates all nine scan-verified cells of telegrams/6784/corrections.tsv. The catalogue's opening groups (иодво … усьхи) read нодве … усьхд on the scan."
       }
     }
   ],
@@ -58,11 +58,12 @@
   },
   "conditions": {
     "first_date": "2026-12-10",
-    "last_date": "2026-12-12",
+    "last_date": "2026-12-24",
     "human_role": "Craig Vander Galien directed the work.",
     "models": [
       "OpenAI Codex",
-      "Claude"
+      "Claude",
+      "Google Gemini 4 Neon"
     ],
     "prior_solution": {
       "exists": "unknown",
@@ -140,6 +141,12 @@
       "kind": "literature search",
       "what": "Searched Cyphersolver, GitHub, Zenodo, Google Books and the web for the telegram, the doctor and the system (PRIOR_ART.md).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "transcription",
+      "what": "Re-inspected the native 2492 × 1722 PDF scan crops against clear controls and appended three confirmed cell corrections (6.2, 65.3, 78.2) to corrections.tsv while keeping 15.4, 19.4, 36.4 and 77.3 bracketed and frozen/ untouched, raising exact words from 62 to 64 of 88; corroborated Dr Georgy Vladimirovich Frid as Kamchatka Regional Medical Inspector in Imperial Russian Address-Calendars (1914, 1916).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -199,22 +206,22 @@
         "reading": "telegrams/6784/reading_ru.md",
         "translation": "telegrams/6784/translation_en.md",
         "summary": "Joffe asks, for the Health Commissariat (Semashko), whether it will employ the peace delegation's doctor, Georgy Vladimirovich Frid, formerly medical inspector of Kamchatka region and wartime head of the Trebizond evacuation point, who wants to move to Russia; he would need a relocation allowance.",
-        "note": "62 of 88 cipher words read (measured in replay.py; holes include every word with a bracketed letter and the doubtful а; the 26 transmitted signs х, тчк and зпт are not counted).",
+        "note": "64 of 88 cipher words read (measured in replay.py; holes include every word with a bracketed letter and the doubtful а; the 26 transmitted signs х, тчк and зпт are not counted).",
         "cipher_words": 88,
-        "holes": 26,
-        "read_share": 0.705
+        "holes": 24,
+        "read_share": 0.727273
       }
     ],
     "gaps": [
       {
-        "item": "6784, the 25 words with a letter that differs from the key output (29 letters, for example оеиашко for Семашко, делегащии, двадуать, нарксмздрав)",
+        "item": "6784, the 23 words with a letter that differs from the key output (26 letters, for example оеиашко for Семашко, делегащии, двадуать, нарксмздрав)",
         "blocker": "needs-physical-access",
-        "detail": "every one of these cells was compared with the scan and is typed as transcribed; the transmitted letters can come only from another witness (the Soviet copy of no. 761, or another intercept of the transmission)."
+        "detail": "every one of these cells was compared with the scan and is typed as transcribed (apart from the ambiguous strikes below); the transmitted letters can come only from another witness (the Soviet copy of no. 761, or another intercept of the transmission)."
       },
       {
-        "item": "6784, the four cells the scan leaves ambiguous (groups 15, 16, 36 and 77: войны, сочувствующего, постоянную, согласны)",
+        "item": "6784, the ambiguous strikes on the scan (groups 15.4, 16.5, 19.4, 36.4 and 77.3: войны, сочувствующего, инспектором, постоянную, согласны)",
         "blocker": "illegible",
-        "detail": "the strikes admit two letters on the only copy; the letter is kept as transcribed and the words count as holes."
+        "detail": "the strikes on the only copy either match the working-copy letter or admit two letters (77.3 is crossed by a diagonal scratch); the reading keeps the letters as transcribed and counts those words as holes."
       },
       {
         "item": "6784, the doubtful а after the second stop",
@@ -223,15 +230,15 @@
       }
     ],
     "class": "read in part",
-    "fraction_read": 0.70455,
+    "fraction_read": 0.727273,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "62 of 88 cipher words read, counted by replay.py. A word is read only when the key output gives it with no letter supplied or corrected; the doubtful а is a hole; the transmitted signs х, тчк and зпт are not counted.",
+    "fraction_read_source": "64 of 88 cipher words read, counted by replay.py. A word is read only when the key output gives it with no letter supplied or corrected; the doubtful а is a hole; the transmitted signs х, тчк and зпт are not counted.",
     "validation": {
       "date": "2026-12-11",
       "verdict": "not applicable",
       "notes": "transposition: the test fits a substitution key over cipher tokens, which a columnar transposition does not have, and lang/ has no Russian model; replay.py scores the decryption with a letter-trigram model of the stomoniakov1921 Russian corpus against 2,000 random orders of width 26 (z 20.9) and 200 letter shuffles"
     },
-    "key_evidence": "The clear 50558 before the signature gives the 558 letters, which the 26-column grid fills exactly with every cell read. The order turns the whole wire into continuous Russian; 12 of the 29 letters that differ are the Morse confusions и/н, и/м and о/с. A second transcription, a second Russian model and a second solver (another provider's model inside the project) reached the same order from random starts."
+    "key_evidence": "The clear 50558 before the signature gives the 558 letters, which the 26-column grid fills exactly with every cell read. The order turns the whole wire into continuous Russian; 10 of the 26 remaining letters that differ are the Morse confusions и/н, и/м and о/с. A second transcription, a second Russian model and a second solver (another provider's model inside the project) reached the same order from random starts."
   }
 }

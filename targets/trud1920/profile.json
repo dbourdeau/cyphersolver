@@ -26,7 +26,7 @@
   },
   "conditions": {
     "first_date": "2026-12-10",
-    "last_date": "2026-12-13",
+    "last_date": "2026-12-24",
     "human_role": "Craig Vander Galien directed the work and takes responsibility for it.",
     "models": [
       "Anthropic Claude",
@@ -118,6 +118,12 @@
       "kind": "literature search",
       "what": "Searched Google Books snippets of Nowik (2004) and Bitwa o Ukrainę cz. 3/2 and checked its combined indexes. No match identified for the additions. Cz. 3/1 remains unchecked.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "key from source",
+      "what": "Adopted the contemporary 29-letter Polish Cipher Bureau TRUD base chart (CAW I.301.8.631/2 pp. 30 and 66; Trud III p. 15; Trud IV p. 16) in frozen/key_667.json (chart_631), setting 53 = х and 77 = ж (independently confirmed in targets/trud1920no39) and retiring blank cells 23 and 27 plus 19 spurious p. 45 gloss cells while leaving frozen/key.json untouched. Corrected 6957 primary copy p. 122 group 87786 to 87486 (июля, confirmed blindly) and collated contemporary 1920 Bureau translations (CAW 632/3 p. 30, 633/1 pp. 36–37, 639/4 pp. 34 and 36).",
+      "result": "worked"
     }
   ],
   "documents": [
@@ -311,10 +317,10 @@
         "note": "The Polish Cipher Bureau pencilled the decipherment on 6986 and ц over 83 on .667/2 p. 17. Grzegorz Nowik (2004) quotes earlier translations. Grzegorz Nowik and Juliusz S. Tym edited Bitwa o Ukrainę, including the Polish text of 6986."
       }
     ],
-    "fraction_read": 0.707317,
+    "fraction_read": 0.714286,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "58 of 82 cipher words in 6957, 6965 and p045. The draft counts for p020 and p094 are excluded. Count exact words in strict_words.tsv once per dispatch, allowing either collated copy at each position. In each segment, divide the length of each remaining span by that document’s mean exact word length and round, with a minimum of one hole per span. Count a lone figure at a break as one unread position. See replay.py.",
+    "fraction_read_source": "60 of 84 estimated cipher words across 6957 (23/25 by gap estimate; 23/24 actual words, with only п[р]иказанию open), 6965 (12/26; +1 и, -2 blank-cell withdrawals связи and четыре), and p045 (25/33; +1 желания) using the 29-letter Polish Cipher Bureau chart from CAW I.301.8.631/2 pp. 30 and 66 (53=х, 77=ж; blank cells 23, 27 retired) and primary scan 87486 (июля) on 6957. Drafts p020 (36/71) and p094 (17/41) stay decoded, not read and outside the headline total.",
     "parts": [
       {
         "label": "6957 and 6965: Russian text of the cipher segments",
@@ -340,7 +346,7 @@
         "reading": "telegrams/6957/reading.md",
         "translation": "telegrams/6957/translation.md",
         "summary": "By order of the army commander the addressees are to report by 12 o'clock on 1 July the returns of trophies for 1–30 June; signed by the chief of staff of the 12th Army Sedachev and by Krauklis.",
-        "note": "Two copies. Written 88 gives ф at shift 99. The last letter of трофея[х] remains uncertain.",
+        "note": "Primary copy (.667/1 p. 122) reads 87486 (июля) and CAW 631/2 pp. 30, 66 give 53 = х (трофеях); only п[р]иказанию stays open (23/24 actual words = 95.8%, 23/25 under the standalone mean-length gap estimator). Krauklis title confirmed as W zast. kom. woj. in CAW 632/3 p. 30.",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #1979 (AI agent, for the maintainers); not a person",
@@ -350,8 +356,8 @@
           "note": "6957 reads as a coherent order (report trophies 1-30 June by noon 1 July; signatories) and agrees with Nowik's printed Polish order 1914. Raw, with holes: B. AI read of the Russian; a human reader may overrule."
         },
         "cipher_words": 25,
-        "holes": 4,
-        "read_share": 0.84
+        "holes": 2,
+        "read_share": 0.92
       },
       {
         "doc": "6965",
@@ -363,7 +369,7 @@
         "reading": "telegrams/6965/reading.md",
         "translation": "telegrams/6965/translation.md",
         "summary": "Operational report from Novograd-Volynsk, 3 July 1920: a unit reached and occupied the district of Gorodishche, Andruseev and Sinev; after a gap, Goshcha and Simonovo and contact with the 44th Rifle Division.",
-        "note": "Part 1 only. Goshcha and Simonovo stay marked as restorations.",
+        "note": "Adds exact conjunction и (2.47, confirmed by CAW 633/1 p. 36) and withdraws связи (27) and first четыре (23), whose pairs fall on blank cells of CAW 631/2 pp. 30 and 66. Contemporary Polish Bureau translation of both parts survives in CAW 633/1 pp. 36–37 and 639/4 p. 36.",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #1979 (AI agent, for the maintainers); not a person",
@@ -372,9 +378,9 @@
           "independent": true,
           "note": "6965 builds coherent but partial sentences (occupation of Gorodishche, Andruseev, Sinev; Goshcha, Simonovo; contact with the 44th Rifle Division) agreeing with Nowik's report 1891/op; 11 of 24 words unread. Raw, with holes: B. AI read of the Russian; a human reader may overrule."
         },
-        "cipher_words": 24,
-        "holes": 11,
-        "read_share": 0.542
+        "cipher_words": 26,
+        "holes": 14,
+        "read_share": 0.462
       },
       {
         "doc": "p020",
@@ -387,9 +393,9 @@
         "translation": "telegrams/p020/translation.md",
         "summary": "Tentative interpretation only. Part of a divisional order mentioning Olevsk, Perga, Sushchany and Begun.",
         "note": "Exact matches in the draft are excluded from the target reading total. The sheet warns of possible errors. The surviving part begins and ends mid-text.",
-        "cipher_words": 76,
-        "holes": 42,
-        "read_share": 0.447
+        "cipher_words": 71,
+        "holes": 35,
+        "read_share": 0.507
       },
       {
         "doc": "p045",
@@ -407,7 +413,7 @@
         "reading": "telegrams/p045/reading.md",
         "translation": "telegrams/p045/translation.md",
         "summary": "Army headquarters rebukes a division for radio silence and calls for urgent action. Signed Sedachev and Krauklis, enciphered by Vanin.",
-        "note": "Received on 4 and 5 July. Pairs 40 and 59 of segment 2 use the second reception. Both copies have 87 in зашифровал.",
+        "note": "Received on 4 and 5 July. Pairs 40 and 59 of segment 2 use the second reception. Both copies have 87 in зашифровал and 77 = ж (CAW 631/2 pp. 30, 66 and targets/trud1920no39) gives желания.",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2199 (AI agent, for the maintainers); not a person",
@@ -417,8 +423,8 @@
           "note": "Read p045 (no. 98, 1 July 1920) as sentences: the division shows no wish to contact army headquarters, the radio is idle, the army commander orders urgent measures without letting matters reach an inquiry; signed Sedachev and Krauklis, enciphered by Vanin. 24 of 33 cipher words exact; the second reception (p074) agrees on date, number and clear markers. replay.py reproduced 24/33 and the shift and shuffle controls. Scans not re-opened by the reviewer. The check of the key is internal, not a blind test."
         },
         "cipher_words": 33,
-        "holes": 9,
-        "read_share": 0.727
+        "holes": 8,
+        "read_share": 0.758
       },
       {
         "doc": "p094",
@@ -438,29 +444,24 @@
     ],
     "gaps": [
       {
-        "item": "Unsettled pairs in трофея[х] (6957) and the unread passages of 6965",
-        "blocker": "too-short",
-        "detail": "Both copies of 6957 give 54 at the end. Neither the new values nor the available parallel wording resolves these passages."
+        "item": "6957, п[р]иказанию (sole remaining open word)",
+        "blocker": "needs-physical-access",
+        "detail": "both copies (.667/1 p. 122 and .667/2 p. 72) write 26 for 56 (р); only another reception could give the transmitted pair."
       },
       {
-        "item": "6965, three groups not received, one figure illegible, and the unit before the cipher",
+        "item": "6965, unread stretches, blank-cell slips (связ[и], ч[е]тыре), three unreceived groups and overwritten figure",
         "blocker": "illegible",
-        "detail": "the operator marked the groups as not received; no second copy of radiogram 90 is known in the volume."
+        "detail": "operator marked three groups as not received, overwritten 6568? remains open, and written 28/24 fall on blank cells 27/23 of CAW 631/2 pp. 30, 66."
       },
       {
-        "item": "6965, part 2 of radiogram 90",
+        "item": "6965, Russian cipher of part 2 of radiogram 90",
         "blocker": "needs-physical-access",
-        "detail": "not on these sheets or in the neighbouring pages of .667/2; other reception files of July 1920 were not searched."
-      },
-      {
-        "item": "6957, приказанию and июля, where neither copy gives the needed number",
-        "blocker": "needs-physical-access",
-        "detail": "both copies were read from the scans; only another reception could give the transmitted pair."
+        "detail": "the cipher sheets for part 2 are not in .667/2, though the contemporary Polish Bureau translation of both parts survives in CAW 633/1 pp. 36–37 and 639/4 p. 36."
       },
       {
         "item": "p020 (PDF pp. 20–22)",
         "blocker": "illegible",
-        "detail": "Missing figures on pp. 20–22, irregular groups and the broken ending. No other reception of this part was identified."
+        "detail": "Missing figures on pp. 20–22, irregular groups and the broken ending. Contemporary Polish dispatch in CAW 639/4 p. 34; no other cipher reception identified."
       },
       {
         "item": "p045 (PDF pp. 45–46 and 74–75)",

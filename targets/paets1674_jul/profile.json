@@ -1,0 +1,212 @@
+{
+ "schema_version": 1,
+ "target": "paets1674_jul",
+ "title": "Adriaan Paets (Madrid) to Lieutenant-Admiral Cornelis Tromp, 10 July 1674, copy for Gaspar Fagel (Nationaal Archief 3.01.18 inv. 385, scans 0099R-0102R)",
+ "documents": [
+  {
+   "id": "1674-07-10",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0099 (right) to 0102; docket on 0103 (left)",
+   "date": "1674-07-10",
+   "year": 1674,
+   "country": "Netherlands",
+   "route": "Adriaan Paets (Dutch ambassador, Madrid) -> Cornelis Tromp (Lieutenant-Admiral, with the fleet); copy to Gaspar Fagel",
+   "places": {
+    "from": "Madrid",
+    "to": "the Dutch fleet; copy to The Hague"
+   },
+   "language": "Dutch",
+   "pages": 7,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "No gloss on the pages. The States General's register of secret letters received has the whole letter in clear (1.01.02 inv. 11672, scans 0349-0350); found by the contributor after the reading.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2846,
+    "distinct": 95,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, copied twice by Claude Opus 5.6 for Jacob Houtrouw (issue #3703)",
+    "image_quality": "good",
+    "notes": "Both copies by the same model; 2,846 of 2,846 numbers agree. In the review parts of 19 lines on scans 0100 and 0102 were compared with the scans: no difference. No person has checked the numbers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "Five number alphabets (6: 10-32; 3: shifted by one; 5: 33-55; 4: 78-100; 9: 77-56 downwards), changed by a large single figure, with words divided by points, and three-figure numbers for names and common words.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 95,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 9,
+   "kinds": [
+    "names",
+    "titles",
+    "places",
+    "common words"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "sibling_key": "Same key as ../paets1674_oct, ../paets1673_feb, ../paets1673_mar, ../paets1675_feb, ../paets1675_mar, ../paets1675_jun and ../paets1673_1674."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The letter stands in clear in the States General's register (1.01.02 inv. 11672, scans 0349-0350). F.J.L. Krämer, De Nederlandsch-Spaansche diplomatie vóór den vrede van Nijmegen (1892), p. 176, sums it up in one sentence. No printed text is known.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Jacob Houtrouw directed Claude Opus 5.6, which copied, read and translated the letter. No person has checked the numbers.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Jacob Houtrouw with Claude Opus 5.6 (issue #3703) copied the seven pages twice and applied the published Paets key unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "265 = haer Ho: Mo: Armade ter Zee taken from the clerk's clear copy of the covering letter to Fagel of the same day (scans 0103R-0107L).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The finished reading compared by the contributor with the clear register copy: the same text, 48 of about 1,050 words differ, nearly all in spelling.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review of issue #3703 (AI agent, for the maintainers): all 2,846 numbers looked up again; parts of 19 lines compared with the scans.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key published here by minimumnz, with 378 from Craig Vander Galien, applied unchanged; 265 comes from the clear copy of the covering letter.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "key confirms",
+   "independent clear copy"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "note": "Transcription, reading, translation, the value of 265 and the clear register copy; with Claude Opus 5.6; CC BY 4.0.",
+    "date": "2026-12-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3703"
+   },
+   {
+    "who": "minimumnz",
+    "role": "key or decipherment used",
+    "note": "The number alphabets and code words of the Paets letters.",
+    "date": "2026-12-08"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "Code word 378 (PR #1972)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1674-07-10",
+    "label": "Paets to Lieutenant-Admiral Tromp, Madrid, 10 July 1674",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "*",
+    "read_share": 0.988,
+    "cipher_words": 570,
+    "holes": 7,
+    "summary": "The Queen Regent of Spain asks Tromp to bring the Dutch fleet, or part of it, into the Mediterranean with 3,000 men to land, so that Spain can take Roussillon; Paets supports the request but does not know Tromp's orders.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3703 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Continuous Dutch in long full sentences, cipher and clear words joined; every letter follows from the key. The contributor reports that a clear register copy has the same text."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Seven words with a slip of the writer are counted as holes.",
+  "fraction_read": 0.988,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "563 of 570 cipher words come out letter for letter; seven carry one slip each of the writer.",
+  "codes_open": {
+   "open": 0,
+   "total": 9,
+   "tokens_open": 0
+  },
+  "gaps": []
+ }
+}

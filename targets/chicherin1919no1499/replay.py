@@ -32,6 +32,23 @@ def stream(key):
         index = int(index)
         assert raw[index] == edit['before'], (index, raw[index], edit)
         raw[index:index+1] = edit['after']
+    if key['indicator'] == '40660':
+        collation = list(csv.DictReader(text('9475/collation.tsv').splitlines(), delimiter='\t'))
+        assert raw == [r['F'] for r in collation]
+        hooks = {r['group_letter']: r for r in csv.DictReader(text('9475/loops.tsv').splitlines(), delimiter='\t')}
+        assert len(hooks) == sum(c in 'ce' for g in raw for c in g) == 55
+        for r in csv.DictReader(text('9475/choices.tsv').splitlines(), delimiter='\t'):
+            i, j = int(r['group']) - 1, int(r['position']) - 1
+            src = r['source']
+            assert collation[i][src] == r['upstream_group']
+            assert raw[i][j] == r['former']
+            if src == 'F':
+                h = hooks[f'{i+1}.{j+1}']
+                assert max(int(h[k]) for k in ('hole125', 'hole145', 'hole165')) < 60
+                assert r['letter'] == 'c' and r['former'] == 'e'
+            else:
+                assert len(collation[i][src]) == 5 and collation[i][src][j] == r['letter']
+            raw[i] = raw[i][:j] + r['letter'] + raw[i][j+1:]
     ciphertext = ''.join(raw).replace('.', '?')
     assert len(ciphertext) == key['length']
     assert re.fullmatch('[a-z?]+', ciphertext)
@@ -69,7 +86,8 @@ def mechanical():
             for label, prefix, offset, row in word_rows()]
 
 def reading():
-    return {label: row['edition'] for label, _, _, row in word_rows()}
+    return {label: row['edition'] if row['status'] == 'exact' else '#' * len(row['received'])
+            for label, _, _, row in word_rows()}
 
 def russian_body(prefix):
     after = text(prefix+'reading_ru.md').split('## Cipher body\n\n', 1)[1]
@@ -83,7 +101,7 @@ def measure(doc):
     if doc == '9475':
         collation = list(csv.DictReader(text('9475/collation.tsv').splitlines(), delimiter='\t'))
         assert [int(r['group']) for r in collation] == list(range(1,133))
-        assert [r['F'] for r in collation] == groups('9475/ciphertext.txt')
+        assert [r['F'] for r in collation] == groups('9475/page078.txt') + groups('9475/page079.txt')
         assert all(len(r['F']) == 5 for r in collation)
         assert collation[-1]['F'] == 'sstog' and collation[-1]['T'] == 'sstop'
     grid = decrypt(ciphertext, key['order'])

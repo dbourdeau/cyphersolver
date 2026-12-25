@@ -349,6 +349,7 @@
    "result": "worked"
   },
   {"date": "2026-12-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 749 tokens, 72 types, es-modern order 4: reading -2.428 per letter; random keys -7.04 (z 12.9); key annealed onto shuffled ciphertext best -3.73 (mean -3.792, z 19.4); annealer on the real text -2.858. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 749 tokens, 72 types, es-modern order 4: reading -2.377 per letter; random keys -7.041 (z 13.1); key annealed onto shuffled ciphertext best -3.735 (mean -3.79, z 34.2); annealer on the real text -2.665. Verdict: pass.", "result": "worked"},
   {
    "date": "2026-12-18",
    "kind": "reading",
@@ -369,12 +370,12 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.8652,
+  "fraction_read": 0.8865,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "122 of 141 cipher words over 5 telegrams: 30/30 in 5760 (13 of them confirmed by the second encipherment; 17/30 are the key output verbatim), 91/108 in 5772, 5524 and 5766, merged on 15 Dec 2026, and 1/3 in 5893, added on 18 Dec 2026 (word audits, replay.py; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "fraction_read_source": "125 of 141 cipher words over 5 telegrams: 30/30 in 5760 (13 of them confirmed by the second encipherment; 17/30 are the key output verbatim), 94/108 in 5772, 5524 and 5766, merged on 15 Dec 2026, and 1/3 in 5893, added on 18 Dec 2026 (word audits, replay.py; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
   "verification": ["matched control", "statistical test"],
-  "validation": {"date": "2026-12-18", "model": "es-modern", "file": "validation.tsv", "tokens": 749, "types": 72, "tokens_per_type": 10.4, "score": -2.428, "nulls": {"random keys": {"n": 200, "mean": -7.04, "sd": 0.356, "max": -5.998, "z": 12.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.792, "sd": 0.07, "max": -3.73, "z": 19.4, "p": 0.1429}}, "power": -2.858, "verdict": "pass", "notes": "claimed per-occurrence score -2.428; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.858"},
+  "validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 749, "types": 72, "tokens_per_type": 10.4, "score": -2.377, "nulls": {"random keys": {"n": 200, "mean": -7.041, "sd": 0.357, "max": -5.99, "z": 13.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.79, "sd": 0.041, "max": -3.735, "z": 34.2, "p": 0.1429}}, "power": -2.665, "verdict": "pass", "notes": "claimed per-occurrence score -2.377; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.665"},
   "provenance": "contributed",
   "credits": [
    {
@@ -432,10 +433,10 @@
     "reading": "telegrams/5772/reading.md",
     "translation": "telegrams/5772/translation.md",
     "cipher_markup": "⟦⟧",
-    "summary": "Arnulfo González tells Obregón that in many towns something [possibly arms] is in residents' hands. He discusses people who joined the leaders already mentioned, some bringing their arms, and says others might follow them simply for banditry. He says that where they are concentrated they slaughter cattle, distribute meat to the people and treat the wheat harvest similarly. The word for harvests and part of the opening are damaged. This is the Durango governor's report of the conduct he attributes to the group.",
+    "summary": "Arnulfo González tells Obregón that in many towns something [possibly arms] is in residents' hands. He discusses people who joined the leaders already mentioned, some bringing their arms, and says others might follow them simply for banditry. He says that where they are concentrated they slaughter cattle, distribute meat to the people and treat the wheat harvest similarly. Part of the opening is damaged. This is the Durango governor's report of the conduct he attributes to the group.",
     "cipher_words": 29,
-    "holes": 5,
-    "read_share": 0.8276,
+    "holes": 3,
+    "read_share": 0.8966,
     "reading_review": {
      "grade": "B",
      "by": "Claude (write-up review)",
@@ -458,8 +459,8 @@
     "cipher_markup": "⟦⟧",
     "summary": "The Durango governor says the reserve surrounding dealings with the United States leaves him in ignorance. He does not ask Obregón to violate the secrecy. He wants Obregón's personal opinion. The original explicitly signs A. González as governor. Several nouns survive with defective letters.",
     "cipher_words": 38,
-    "holes": 10,
-    "read_share": 0.7368,
+    "holes": 9,
+    "read_share": 0.7632,
     "reading_review": {
      "grade": "A",
      "by": "Claude (write-up review)",
@@ -522,12 +523,12 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "5772: aooas (armas?), uecinos (vecinos), bandolehismo (bandolerismo), estag (están?), cosebhas (cosechas)",
+    "item": "5772: aooas (armas?), bandolehismo (bandolerismo), estag (están?)",
     "blocker": "needs-physical-access",
     "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
    },
    {
-    "item": "5524: resfrva (reserva), ectualidad (actualidad), situaciln (situación), nonicias (noticias), bova (boca), dfunden (difunden), criteerio (criterio), iuarda (guarda), kpinion (opinión)",
+    "item": "5524: resfrva (reserva), ectualidad (actualidad), situaciln (situación), nonicias (noticias), dfunden (difunden), criteerio (criterio), iuarda (guarda), kpinion (opinión)",
     "blocker": "needs-physical-access",
     "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
    },

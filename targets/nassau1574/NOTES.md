@@ -1,6 +1,6 @@
 # Louis of Nassau to William of Orange: four letters in number cipher, June 1573 to April 1574 (Koninklijk Huisarchief, The Hague, A 11/XIV D/13a)
 
-Status: read in part: 823 of 850 cipher words (96.8%). The letters of 2 July 1573 (98.8%) and 6 March 1574 (98.2%) are read; the other two are read in part.
+Status: read in part: 876 of 906 cipher words (96.7%): 823 of 850 in Louis's four letters and 53 of 56 in two passages of Count Jan VI (WVO 5549 pp. 4-5 and WVO 5551, see below). The letters of 2 July 1573 (98.8%) and 6 March 1574 (98.2%) are read; the other two are read in part.
 Key state: a known key, rebuilt. This is not a break. The key comes from other letters of the two brothers that were deciphered at the time.
 Solution: Gustav Fagerlind, https://www.gc6.se/analys/ (issue #3100, 22 Dec 2026, catalogue 11562, all four letters). The texts of 4610, 4611 and 4616 in this folder are the independent second reading of three of them, by Andrew Beling with AI agents, made before we saw the issue. The text of 4612 is Gustav Fagerlind's own. The two readings of the three were then compared; see `## The two readings compared`.
 
@@ -10,7 +10,10 @@ Solution: Gustav Fagerlind, https://www.gc6.se/analys/ (issue #3100, 22 Dec 2026
 | WVO 4611, 2 July 1573 | 240 | 237 (98.8%) | 3 | read |
 | WVO 4612, camp at Meer, 6 March 1574 | 280 | 275 (98.2%) | 5 | read |
 | WVO 4616, camp at Weeze, 12 April 1574 | 65 | 61 (93.8%) | 4 | read in part |
-| all | 850 | 823 (96.8%) | 27 | |
+| all four | 850 | 823 (96.8%) | 27 | |
+| WVO 5549 pp. 4-5, Jan VI, 21 November 1573 | 50 | 47 (94.0%) | 3 | read in part |
+| WVO 5551, Jan VI, 17 April 1574 | 6 | 6 (100%) | 0 | read |
+| all | 906 | 876 (96.7%) | 30 | |
 
 - **Orange's chancery read them first.** Orange answered 4610, 4611 and 4616: on 17 June 1573, 22 July 1573 and 15 April 1574 (Groen van Prinsterer, *Archives*, IV, nos. 427, 433, 484). In the letter of 2 July a small hand of the time has written "par" and "Helling." over the numbers.
 - **In print:** we did not find the text of any of the four. What we searched, and what we could not see, is under `## Who read it before`.
@@ -181,7 +184,7 @@ In the clear words of 4610, "tout y a quoy" (p. 3) is not certain; the sense ask
 - 4616: three words at the torn right edge (Cle[.]ves, advert[i], poulrion[s]) and one slip of the writer (nou[s]), which only another copy could show right. Blocker: needs-physical-access; the original, or a better scan. One of the three would bring the letter over 95%.
 
 ## Escalation
-- [x] siblings: WVO 4494-4499, 4502, 4503 (p. 1), 4613-4615, 5201, 5204, 5205, 5549-5552, 5797-5805, 5808, 5810 (a copy bound with the scan of 5805), 5811 and 5812, 22 Dec 2026, looked through for the open numbers. 5798 and 5799 use another key. The long parts without a gloss (5205, 5803, 5805, 5808, 5810, 5811, 5812) were scanned by eye, not deciphered.
+- [x] siblings: WVO 4494-4499, 4502, 4503 (p. 1), 4613-4615, 5201, 5204, 5205, 5549-5552, 5797-5805, 5808, 5810 (a copy bound with the scan of 5805), 5811 and 5812, 22 Dec 2026, looked through for the open numbers. 5798 and 5799 use another key: Sergio Madrigal Bermúdez reports it (issue #3277, comment of 25 Dec 2026, CC BY 4.0; not checked by us) as a reversed alphabet of 24 letters in blocks of five, 116-120 = a down to 1-5 = z, numbers from 121 null, also in 5201; both letters are in clear in Groen van Prinsterer, *Archives*, 1st series, IV (1837), pp. 49-51 and 79. The long parts without a gloss (5205, 5803, 5805, 5808, 5810, 5811, 5812) were scanned by eye, not deciphered.
 - [x] siblings with a separate decipherment of the time: WVO 7205, 7206 and 7208 (Orange to his brothers, January and February 1574). Two blind readers copied the numbers; 170, 175, 184, 204 and 205 do not occur in either copy. 7205 is hard to read where the ink shows through, so one could be missed there.
 - In 5549 (21 November 1573) Count John says that a new cipher key has come and is in use; Orange's letters of April 1574 and Louis's of 12 April still use this one.
 - [x] clear-pages: no separate decipherment in the scans of the three letters. One gloss found, 4611 p. 3.
@@ -205,3 +208,16 @@ Originals: Koninklijk Huisarchief (Koninklijke Verzamelingen), The Hague. Scans:
 Solution: Gustav Fagerlind, https://www.gc6.se/analys/. Independent second reading (the transcriptions, readings, translations, key table and notes in this folder): Andrew Beling (ajbeling), with AI agents. The values and corrections marked as his are from issue #3100.
 Our text and notes are CC BY 4.0; the scripts are MIT, as in the repository. This does not cover the scans.
 WVO 4612 (its transcription, reading, translation, alignment, the syllable table, `check_4612.py` and the section above): Gustav Fagerlind, https://www.gc6.se/analys/, with AI (Claude Opus 5.6). Text CC BY 4.0, script MIT.
+
+
+## WVO 5551 and WVO 5549 pp. 4–5 (Count Jan VI of Nassau-Dillenburg to William of Orange, catalogue 11563)
+
+Two letters from Count Jan VI of Nassau-Dillenburg to Prince William of Orange (Koninklijk Huisarchief `A 11/XIV A/5-18` and `A 11/XIV A/5-20`; catalogue 11563) use this same Key B (*alte Ciffer*):
+
+- **WVO 5551** (Cologne, 17 April 1574 — three days after Mookerheyde; `05551.pdf` p. 3, lines 1–2): **6 of 6 cipher words read cleanly by `key.tsv` alone (100.0%)**, without nulls (`25` non-null numbers, `7` nulls; `32` total). Read blind/held-out; Monte Carlo random-key control `z = +15.75 σ` (1,000 trials).
+- **WVO 5549, pp. 4–5** (Dillenburg, 21 November 1573; `05549.pdf` pp. 4–5): **47 of 50 cipher words read cleanly by `key.tsv` alone (94.0%)**, without nulls (`183` non-null numbers, `49` nulls; `232` total), with **3 holes**: two open nomenclator codes `[<291>]` and `[<271>]`, and one scribe omission `no[ch]` (`4 9` on p. 5 L8). In the left margin of p. 4, Jan explicitly explains switching back to this "old cipher" mid-letter (*"hab ich die alte ciffer auss vergess alhir widder angefangen und biss zu ende gebraucht"*). Pages 1–3 of WVO 5549 use a distinct modified key (**Key A**, *verendertte Ciffer*) and are filed separately in `targets/nassau1573/`.
+- **Groen (1847) blanks resolved:** Applying `key.tsv` resolves all four nomenclator passages that Groen van Prinsterer (*Supplément* no. 45) left unresolved on pp. 4–5: `192` (*König von Frankreich*, Charles IX), `339 + 202` (*Schützen / harquebouziers de Frankreich*), `336 + 157` (*Fußvolk des Bischoff zu Cöllen*), and `221` (*Holland*).
+- **Code `339` verification and additions to `key.tsv`:** Re-checking the 250-dpi scan of WVO 5557 p. 1 L15 confirms that `339` is glossed **`Schutzen`** (= *harquebouziers*, matching WVO 4613 and WVO 5805 p. 1 `Harquebousier`), while `335` on the next line is glossed **`Reuter`** (= *cavallerie*, matching WVO 4497 and WVO 5204). Two additional Key B codes attested on the sibling scans are added to `key.tsv`: `340 = piqueniers` (WVO 5204 pp. 1–2 / pp. 5–6, 2×) and `346 = Duytschen` (WVO 5557 p. 1 gloss), along with the two open codes `271` and `291`.
+- **Reproducibility:** `check_11563.py` verifies `transcription_5551.txt`, `transcription_5549_ps.txt`, `alignment_11563.tsv`, `reading_5551.md`, and `reading_5549_ps.md` against the `fixed` entries of `key.tsv` and writes `decryption_5551.txt`, `decryption_5549_ps.txt`, and `COUNTS_11563.json`.
+
+WVO 5551 and WVO 5549 pp. 4–5 (their transcriptions, readings, translations, alignment, `check_11563.py`, additions to `key.tsv`, and the section above): Sergio Madrigal Bermúdez (`smadrigalb`, https://github.com/smadrigalb), with AI (Antigravity / Gemini). Text CC BY 4.0, script MIT.

@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "target": "lunckmeier1590",
+ "title": "Gold, silver and quicksilver in an alphabet of metal signs, Kassel, 4° Ms. chem. 60[2,6, f. 32v",
+ "documents": [
+  {
+   "id": "f32v",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 60[2,6, f. 32v (ORKA 1383634063589, image 68)",
+   "year": 1590,
+   "date": "about 1586 to 1600",
+   "country": "Holy Roman Empire",
+   "language": "German; Latin",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 15,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan, read by the contributor's model",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for one letter: 24 signs for metals, planets and substances, set out in the order of the alphabet above the text.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The printed catalogue (Broszinski 2011) says \"32v chemische Zeichen\" and gives no reading, as the contributor reports. Not in the HCPortal register or our files.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw directed the work and sent it (issue #3664). No person has compared the signs with the images.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), Dec 2026: transcription, key, reading, translation, for the contributor",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "The 24 signs in the box above the lines taken as the German alphabet of 24 letters, in order. All six words follow.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Maintainers: key replayed; 35 signs, 6 words. The second line is the first again in Latin. The scan was not compared.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The row of signs on the page has no letters beside it; its order was guessed from the number of signs.",
+  "key_evidence": "The two lines name the same three metals in German and in Latin, with the same values. 14 of the 24 letters occur; the other ten rest on the order of the row.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "first_break": true,
+  "fraction_read": 0.833,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "5 of 6 words letter for letter; quecsilbr has one letter changed on the page and one left out (short-text rule)",
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "35 signs are too few for docs/_validate.py (it needs 40)."
+  },
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Found the lines; transcription, key and reading, with Claude Opus 5.6 (issue #3664)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "quecsilbr: no e is written; the first sign was changed from p to q",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f32v",
+    "label": "The two lines",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.833,
+    "cipher_words": 6,
+    "holes": 1,
+    "summary": "The names of three metals, in German and then in Latin.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3664 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A list of names and not a sentence, but the second line repeats the first in Latin, which leaves no doubt. The scan was not compared."
+    }
+   }
+  ]
+ }
+}

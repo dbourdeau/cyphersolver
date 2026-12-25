@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "target": "zofie1903",
+ "title": "Žofie's cipher postcard to Jaroslav Heřmaníček, 4 March 1903",
+ "documents": [
+  {
+   "id": "gros-753",
+   "read": "read",
+   "shelfmark": "Vladimír Groš, Veselí historické, Zlatý věk pohlednice, card no. 753",
+   "date": "4 March 1903",
+   "year": 1903,
+   "country": "Austria-Hungary",
+   "route": "Veselí nad Moravou -> Jaroslav Heřmaníček",
+   "places": {
+    "from": "Veselí nad Moravou",
+    "to": "unknown"
+   },
+   "language": "Czech, German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 55,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt",
+    "distinct": 36
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.veselihistoricke.cz/cardfiles/card-veselihistoricke/card-21593/img/7b0648efd691f24030b2e63fc38c3b38.jpg",
+    "image_quality": "good",
+    "notes": "55 places of one to four letters. Compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "The text is cut into four parts, mixed place by place on six rows; each part keeps its order. No rule for the map is known.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor or in the catalogue check.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "The contributor directed the work. No person has checked the text.",
+  "tools": [
+   "Python"
+  ],
+  "models": [
+   "Claude Opus 5.5, run by the contributor"
+  ],
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ],
+   "what": "By the contributor: the places sorted into four parts that give a Czech greeting and a German toast.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: grid compared with the scan, map replayed, 12 maps with the same four parts counted.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "The place map is free place by place, so no control test is possible; the evidence is the sense, the joins inside words and the darker ink of the German part."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The place map was found from the letters on the card alone.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.txt",
+  "first_break": true,
+  "fraction_read": 0.923,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "12 of 13 cipher words, signature not counted; Werde has a letter seen as a and read as d",
+  "gaps": [
+   {
+    "item": "the d of Werde",
+    "blocker": "illegible",
+    "detail": "Seen as a."
+   }
+  ],
+  "credits": [
+   {
+    "who": "m2gabyte",
+    "role": "solution",
+    "note": "Issue #2827, with Claude Opus 5.5: transcription, place map and reading.",
+    "date": "2026-12-19",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2827"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 5505: record."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "gros-753",
+    "label": "Žofie to Jaroslav, 4 March 1903",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "cs",
+    "state": "read",
+    "read_share": 0.923,
+    "floor_used": true,
+    "cipher_words": 13,
+    "holes": 1,
+    "summary": "A Czech greeting for a special day and a German toast.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2827 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Two complete sentences, a greeting in Czech and a toast in German. One letter of Werde is seen as a. The misspellings nešnímu and tringen are on the card. The 55 places were compared with the scan."
+    }
+   }
+  ],
+  "notes": "The image is linked, not copied."
+ }
+}
