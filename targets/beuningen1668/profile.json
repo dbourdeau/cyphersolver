@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "beuningen1668",
- "title": "Coenraad van Beuningen to the burgomasters of Amsterdam, 9 March 1668 (not in the catalogue): four passages in a shifting number alphabet",
+ "title": "Coenraad van Beuningen to the burgomasters of Amsterdam, 9 March and 6 April 1668 (not in the catalogue): two letters in a shifting number alphabet",
  "documents": [
   {
    "id": "beuningen9mar1668",
@@ -35,7 +35,7 @@
   },
   {
    "id": "beuningen6apr1668",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Stadsarchief Amsterdam, 5027 (burgomasters' papers), inv. 83, views 542-550; numbers on view 546, right page",
    "date": "6 April 1668 (filing hand at the head)",
    "year": 1668,
@@ -46,20 +46,22 @@
    "cleartext_in_document": "mostly clear",
    "plaintext": {
     "location": [
-     "none"
+     "margin"
     ],
-    "source": "A long note in the margin of view 546 was not legible on the images; it may give the sense."
+    "partial": true,
+    "source": "A note in the margin of view 546, in another hand, gives the hidden words in plain Dutch."
    },
    "length": {
-    "tokens": 135,
+    "tokens": 138,
     "unit": "symbols",
-    "measured": false
+    "file": "transcription0406.txt",
+    "measured": true
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Screen views of the archive's viewer",
-    "image_quality": "poor",
-    "notes": "Two blind copies by AI agents from the same small screen views; 92 of 135 numbers are the same. No person has checked them."
+    "source": "Screen views of the archive's viewer, enlarged",
+    "image_quality": "fair",
+    "notes": "Two blind copies by AI agents from the same larger screen views; all 138 numbers are the same. Two earlier copies from small views agreed on 92 of 135. No person has checked them."
    }
   }
  ],
@@ -91,7 +93,7 @@
    "exists": "in archive",
    "found": "before attempt",
    "used": true,
-   "where": "Marginal notes on the same page give most of the text. Wagenaar, Vaderlandsche historie, vol. XIII, p. 333 prints another letter of 1668 in this cipher with its words. No statement of the rule was found."
+   "where": "Marginal notes on the same page give most of the text. Wagenaar, Vaderlandsche historie, vol. XIII, p. 333 prints another letter of 1668 in this cipher with its words. No statement of the rule was found. The margin of view 546 does the same for the letter of 6 April 1668."
   },
   "inputs": [
    "images",
@@ -159,6 +161,35 @@
    ],
    "what": "Letter of 6 April 1668, made after the failed test: setting 24 kept from line 2 to the end: -3.286; best of 200 shuffled alphabets -3.323; best other setting -3.791. A lead, not a test.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Letter of 6 April 1668, new copies from larger views, new plan: every number 1-24 sets the alphabet: -2.595 on 98 letter pairs; best of 1000 shuffled alphabets -2.970; best of 23 other settings -3.732. A repeat on the same page, not new text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "The lead of the first run, setting 24 kept to the end, declared in the new plan: above all controls as a whole (-2.927), but passage 3 scores -2.584 at its own setting 23 and -4.109 at 24.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Decoded words against the note in the margin: 14 of 19 margin words found; at most 3 with any of 1000 shuffled alphabets.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -166,7 +197,7 @@
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The rule was found from the marginal notes beside passages 1 and 2, and from the glossed words in Wagenaar.",
-  "key_evidence": "Five settings follow one rule: 13, 11, 7 and 10 here and 24 in Wagenaar. None of 200 shuffled alphabets reaches it on passages 3-4.",
+  "key_evidence": "Seven settings follow one rule: 13, 11, 7 and 10 on 9 March, 22, 24 and 23 on 6 April, and 24 in Wagenaar. None of 200 shuffled alphabets reaches it on passages 3-4 of 9 March, none of 1000 on 6 April.",
   "verification": [
    "contemporary decipherment",
    "matched control",
@@ -186,10 +217,10 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.68,
+  "fraction_read": 0.84,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "20 of 29 cipher words (68.9%, cut to 68%) with every number sure on the image; words with a doubtful number and the code number are holes. The letter of 6 April 1668 is not read and is not in this figure.",
+  "fraction_read_source": "55 of 65 cipher words in two letters (84.6%, cut to 84%). 9 March: 20 of 29 (68%). 6 April: 35 of 36 (97%), 23 spelled by the numbers and 12 word codes given by the margin. Words with a doubtful number and codes not settled are holes. From the numbers alone: 43 of 65 (66%).",
   "gaps": [
    {
     "item": "Eight words with doubtful numbers",
@@ -202,9 +233,9 @@
     "detail": "The margin may read vrede at this place; not sure."
    },
    {
-    "item": "Letter of 6 April 1668 (view 546), not read",
-    "blocker": "illegible",
-    "detail": "Figures are 6-7 pixels high on the images used; a sharper image is needed."
+    "item": "First 914 in the letter of 6 April 1668",
+    "blocker": "open-codes",
+    "detail": "The margin has \"Heer\" there, and the second 914 is \"heer\"; not counted under the plan."
    }
   ],
   "texts": [
@@ -222,6 +253,21 @@
     "read_share": 0.689,
     "summary": "How to learn France's real intention in the peace talks, and Louis XIV's promise that his offer would stand until the middle of May.",
     "note": "9 holes in 29 cipher words: 8 words with a doubtful number, one code number."
+   },
+   {
+    "doc": "beuningen6apr1668",
+    "label": "Coenraad van Beuningen to the burgomasters of Amsterdam, 6 April 1668",
+    "transcription": "transcription0406.txt",
+    "decryption": "decryption0406.txt",
+    "reading": "reading0406_nl.md",
+    "translation": "translation0406_en.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_words": 36,
+    "holes": 1,
+    "read_share": 0.972,
+    "summary": "Trevor is ready to meet Louis XIV's wishes if the States give Van Beuningen the same instruction; the Emperor's resident thinks Spain should settle.",
+    "note": "23 words spelled by the numbers, 12 word codes given by the note in the margin, 1 code not counted."
    }
   ]
  }

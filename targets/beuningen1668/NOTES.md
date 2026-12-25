@@ -1,6 +1,6 @@
-# Coenraad van Beuningen to the burgomasters of Amsterdam, 9 March 1668 (not in the catalogue): four passages in a shifting number alphabet
+# Coenraad van Beuningen to the burgomasters of Amsterdam, 9 March and 6 April 1668 (not in the catalogue): two letters in a shifting number alphabet
 
-Status: in progress (read in part). 20 of 29 cipher words are sure (68.9%, cut to 68%). No first reading is claimed: the margin of the page gives most of the text in clear.
+Status: in progress (read in part). 9 March: 20 of 29 cipher words are sure (68.9%, cut to 68%). 6 April: 35 of 36 (97%), 12 of them from the margin. No first reading is claimed: notes in the margins of both pages give most of the text in clear.
 
 ## What it is
 
@@ -24,7 +24,7 @@ The alphabet is a b c d e f g h i k l m n o p q r s t v w x y z (v for u and v, 
 | 3 | 7 | 4 | 3 |
 | 4 | 10 | 8 | 2 |
 
-`key.tsv` writes the rule out for these settings and for 24, the one in Wagenaar.
+`key.tsv` writes the rule out for these settings, for 24 (Wagenaar) and for 22 and 23 (6 April 1668).
 
 ## The letter in Wagenaar
 
@@ -44,25 +44,45 @@ The OCR has "04" for the setting 24. The page image was not opened.
 - For the test, a second reader copied the numbers without knowing the key. Mean log-probability of letter pairs: -3.227 with the rule, -3.406 for the best of 200 shuffled alphabets, -3.654 for the best of the 23 other settings (`measure.py`, `measurement.txt`).
 - The only part unseen before the test has 13 letters, too few for a test of its own.
 
-## The letter of 6 April 1668 (view 546): not read
+## The letter of 6 April 1668 (view 546): read, with the margin for the word codes
 
-The same volume has a second letter with numbers, views 542-550, headed "6 april 1668" by a filing hand. Nine lines on the right page of view 546 hold about 135 numbers, with clear words between them. No decipherment stands between the lines. A long note in the margin beside them is too blurred to read here.
+The same volume has a second letter with numbers, views 542-550, headed "6 april 1668" by a filing hand. Nine lines on the right page of view 546 hold 138 numbers, with clear words between them. A note in the margin, in another hand, gives the hidden words in plain Dutch.
 
-**The planned test failed, so no reading is given.**
+Trevor, the English envoy, is strongly inclined to meet the King's wishes and is sure his orders will allow it, if the States give Van Beuningen the same instruction. The Emperor's resident thinks Spain should settle on the terms offered.
 
-- The plan was written and hashed before any number was copied (`prereg0406.md`; the hash is local only).
-- Two readers copied the numbers without the key. 92 of 135 are the same (68%). Both used the same small screen views, with figures 6-7 pixels high, so agreement is no proof.
-- The plan let every number from 1 to 24 change the setting. On the numbers both readers have, the rule scores -4.351; 111 of 200 shuffled alphabets and 10 of the 23 other settings do as well or better (`measure0406.py`, `measurement0406.txt`).
+**How much is read:** 35 of 36 cipher words (97.2%, cut to 97%).
 
-**One try made after the failure. It is a lead, not a test.**
+- 23 are spelled by the numbers with the rule of the 9 March letter, nothing added: 63% of the words from the numbers alone.
+- 12 are word codes whose word comes from the margin.
+- One, the first 914, is left out. The plan asks for a matched word on both sides, and nothing stands before it. The margin has "Heer" there.
 
-- Both readers have 24 in line 2. If that setting is kept to the end, the rule scores -3.286. The best shuffled alphabet gives -3.323, the best other setting -3.791 (`explore0406.py`, `exploration0406.txt`).
-- On the second copy alone, 2 of 200 shuffled alphabets do as well or better.
-- Setting 24 had been tried by eye on a few numbers before either run, and looked promising.
-- The copies often have 10, 12 or 14 inside a word. On these images they may be 70, 72 or 74.
-- Bits such as "emoet" and "ven" come out. They are not counted as read.
+| code | word in the margin | code | word in the margin |
+|---|---|---|---|
+| 213 | keijser | 926 | hij (twice) |
+| 270 | haer Ho: Mo: | 1028 | ordres (a small mark, 6 or s, stands after it) |
+| 510 | (de) koning | 1073 | resolut(e), with "lyck" spelled after it |
+| 584 | Spanjen | 1128 | sijn Ed |
+| 818 | daer | 1166 | van de |
+| 914 | heer | | |
 
-A sharp image of view 546 is needed. Then: new copies, a new plan with the setting kept until a clear new passage, and a new test.
+Where two codes stand together (1128 1073; 1166 213), the margin gives the words but not where one ends. The split is ours. Seen afterwards: from 818 to 1166 the words run in alphabetical order (daer, heer, hij, ordre, resolut, sijn, van), which supports it. 1197 in the 9 March letter would then come after "van", as "vrede" does; it stays a hole.
+
+**First try: failed.** On small screen views (figures 6-7 pixels high) two copies agreed on 92 of 135 numbers, and the planned test failed: -4.351, with 111 of 200 shuffled alphabets as good or better (`prereg0406.md`, `measurement0406.txt`). After that failure a lead was found: keep setting 24 to the end (`explore0406.py`).
+
+**Second try, on larger views: passed.**
+
+- Two new readers copied the numbers without the key or the earlier copies. All 138 are the same. They used the same four views, so this is not proof of each number.
+- A new plan was written and hashed before the new copies were decoded (`prereg0406b.md`; the hash is local only). It tests the lead and the first plan's rule side by side, with 1000 shuffled alphabets and the 23 other settings.
+- This is a repeat on the same page, not a test on new text. Before the plan, some letters had been seen in the first run, two letters of line 1 had been worked out by eye, and the margin had been seen.
+
+| | letter pairs | score | best of 1000 shuffled | best other setting | margin words found | best shuffled |
+|---|---|---|---|---|---|---|
+| lead: 24 to the end | 80 | -2.927 | -3.374 | -3.836 | 10 of 19 | 1 |
+| rule: every number 1-24 sets | 98 | -2.595 | -2.970 | -3.732 | 14 of 19 | 3 |
+
+- Both pass. Passage 3 decides, as planned: -2.584 at its own setting 23, -4.109 at 24. So the rule stands as first written, and the lead was wrong at the end of the page. The 10, 12 and 14 of the first copies were misread.
+- The settings are 22, 24 and 23. Each ranks first of 24 on its own passage. The change from 22 to 24 falls inside a word: te|gemoet.
+- The first word of line 8 in the margin was read "heer" by one reader and "den?" by the other. A third reader, shown only the lower half of the note, has "heer". That reading came after the test.
 
 ## Transcription doubts
 
@@ -81,16 +101,16 @@ A sharp image of view 546 is needed. Then: new copies, a new plan with the setti
 
 - p2.g04, p2.g05, p3.g03, p4.g02, p4.g03, p4.g04, p4.g06, p4.g07 - blocker: illegible: a sharper image of view 493 is needed
 - p4.g05 `1197` - blocker: open-codes: the margin may read "vrede" (peace) here; not sure
-- letter of 6 April 1668, all of it - blocker: illegible: a sharper image of view 546 is needed
+- letter of 6 April 1668, first `914` - blocker: open-codes: "heer" by the margin and by the second 914; not counted under the plan
 
 ## Escalation
 
 - [x] siblings: no other passage in numbers seen on the overview images of views 478-537, too small to be certain; view 546 (6 April 1668) has one, see above.
 - [x] clear-pages: the marginal notes used.
 - [x] known-keys: the 1653 and 1666 tables do not fit (other ranges); 1676 and 1678 are of another type and were not run.
-- [ ] print: De Witt's Brieven and Japikse not searched.
+- [ ] print: for 6 April 1668, OCR of De Witt's Brieven (1723-25) and Wagenaar XIII searched, nothing found; Japikse's edition not fully searched (see PRIOR_ART.md).
 - [x] key-rebuild: done, by rule.
-- [ ] retry: with a sharper image.
+- [ ] retry: done for 6 April; 9 March still needs a sharper image.
 - [ ] physical: the original not seen.
 
 ## Who
