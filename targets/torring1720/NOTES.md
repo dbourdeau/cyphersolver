@@ -13,7 +13,7 @@ One word = the numbers written for one word. Shares are cut after three decimals
 | 17 January 1720, to the Elector | 154 | 78 of 122 (0.639) | 86 of 122 (0.704) | 118 of 122 (0.967) | 131 of 154 (0.850) |
 | 21 February 1720, to de Wilhelm | 191 | 113 of 178 (0.634) | 132 of 178 (0.741) | 173 of 178 (0.971) | 181 of 191 (0.947) |
 | 24 February 1720, to de Wilhelm | 194 | 101 of 169 (0.597) | 123 of 169 (0.727) | 165 of 169 (0.976) | 178 of 194 (0.917) |
-| Fragment, view 271 | 103 | 64 of 100 (0.640) | 75 of 100 (0.750) | 97 of 100 (0.970) | 99 of 103 (0.961) |
+| Fragment, view 271 (21 July 1720) | 103 | 64 of 100 (0.640) | 75 of 100 (0.750) | 97 of 100 (0.970) | 99 of 103 (0.961) |
 | Fragment, view 361 | 39 | 25 of 38 (0.657) | 29 of 38 (0.763) | 36 of 38 (0.947) | 36 of 39 (0.923) |
 
 *Sure*: both blind copies have every number of the word and every value is fixed. *Probable*: one copy differs and the agent that knew the key settled the number on the image, or a value is deduced, or a small stroke shortens a word. *Restored*: a slip of the writer or a missing letter. A person counts as "named" when a gloss, a clear document or the context gives the name; many of these rest on context alone. No complete minute reaches 95% of all its words, so none is called read. View 271 does, but it is a fragment.
@@ -55,7 +55,7 @@ Names come from torring1718, from [Beling's list](https://github.com/dbourdeau/c
 
 ## What it says
 
-Reported by the writer, not established by us. The legation wants a marriage for the Electoral Prince and works against a Savoyard match. In January, by a letter of Stanhope, Craggs told the ambassador of Savoy that his King had ordered his minister in Vienna to oppose the marriage of the prince of Piedmont. In February the envoy prepares "the great attack", an audience to hand over the Elector's letter; the Empress Amalia has put her foot out of joint; Count Althan promises support for the first time; 796 advises waiting. In the undated fragment the Savoyards court "the mistress" to reach Althan, and the envoy sets 772 to forestall them.
+Reported by the writer, not established by us. The legation wants a marriage for the Electoral Prince and works against a Savoyard match. In January, by a letter of Stanhope, Craggs told the ambassador of Savoy that his King had ordered his minister in Vienna to oppose the marriage of the prince of Piedmont. In February the envoy prepares "the great attack", an audience to hand over the Elector's letter; the Empress Amalia has put her foot out of joint; Count Althan promises support for the first time; 796 advises waiting. In the fragment of July the Savoyards court "the mistress" to reach Althan, and the envoy sets 772 to forestall them.
 
 ## Transcription doubts
 
@@ -69,8 +69,8 @@ Reported by the writer, not established by us. The legation wants a marriage for
 
 ## Remaining gaps
 
-- 728, 736, 749, 772, 777, 789, 791, 794, 796, 797 and other persons - blocker: workable; the volume has several hundred views, of which 72 were at hand at 2,000 pixels when this was written.
-- Fragment 271: beginning, end and date - blocker: workable; views 266-270 and 272-276.
+- 728, 736, 749, 772, 777, 789, 791, 794, 796, 797 and other persons - blocker: workable; the volume has several hundred views, of which 86 were at hand at 2,000 pixels when this was written.
+- The rest of the minute of 21 July (views 270 right to 278 right) and other minutes seen but not copied: 13 January (033-036), 24 July (279-286), 3 August (346-352), 11 September (361-362), 15, 20 (or 26) September (379-387) and 2 October (388-390) - blocker: workable; images at 2,000 pixels are at hand.
 - De Wilhelm's letters with pencil glosses (047-051, 317-321): copied, not read here - blocker: workable; a larger image of the pencil would help.
 
 ## Prior art (25 December 2026)

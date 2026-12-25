@@ -22,7 +22,7 @@ I have not received, Sir, any news from you by today's post, and I am not in a s
 
 The day before yesterday we paid our compliments of condolence to the archduchess Amalia, and would have done so yesterday to the archduchess Leopoldine as well, if my indisposition had not prevented us. The Empress Amalia has had the misfortune to put her foot out of joint again, and in bed at that, so that it had to be set again with very great pain, which can only prolong her illness. *She has had me told that she was very sorry not to be able* to receive *the Elector's letter from my own hands and to speak to me*. As *Countess Fux* has since reported to me, I had judged rightly that what *726* said to me very low *at the last audience*, and which I did not well understand, concerned the compliment *that she* accused *me* of having borrowed. *She* wanted, then, to tell *me that she had not* had this reproach made *to me* in ill intention, *and that she* would always be obliged *to me* for this attention, even if *I had* borrowed *it*.
 
-## Fragment, view 271, undated
+## Fragment, view 271, from the minute of 21 July 1720 to the Elector
 
 [...] to say it to him again, *that the Savoyards were beginning again their pressing requests for the marriage, and that they* were using *for this three channels*, which are *[Count] Althan, the archbishop and Count Stella. Siking* added this detail, *that the Savoyards* were courting *the mistress, to make her act upon [Count] Althan*, but that it was not believed *that she was won. I* thanked *Baron Siking for this good advice*, and begged him to continue *to warn me of whatever* might come to his knowledge on this subject.
 
