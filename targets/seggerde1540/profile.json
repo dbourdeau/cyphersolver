@@ -160,6 +160,24 @@
    ],
    "what": "Reading review of the 19 passages in their clear context by an AI agent of this escalation pass (not the session that made the reading, but the same kind of model and not blind to it): grade A, coherent sentences with scattered holes (the six holes are in names, one common noun and one first name).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Second escalation pass: opened the Arcinsys record of HStAM 3 Nr. 774 (arcinsys.hessen.de now reachable) to fetch the May 1540 sibling cipher (near images 35-38) and to reread R11, R19 and the flat Z sign. The record lists 62 images, but every image and thumbnail is served from digitalisate-he.arcinsys.de, which this session's network refused (HTTP 403 from the proxy); no image was seen. The record's content note adds that the May papers are partly in Samtarchiv III 116, 63 (and the April transcription in Samtarchiv III 114, 62): a further place to look for the May cipher or a decipherment of it; the Arcinsys search form could not be driven by script to find those files.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "statistics",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Retried de-1500s and de-1640s from lang/: not cached, corpus host www.deutschestextarchiv.de refused again. Scored the candidates for the flat Z sign with de-modern (partial corpus, 1780-1945) only as a control: in Rauens_urg it prefers b (the key's b sign, which the writer uses for -burg in Oldenburg, so the flat Z is not b), and in _lato it prefers w/d; a modern model cannot judge an Upper German -purg spelling or the first name Plato. Uninformative; no value changed.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -178,7 +196,7 @@
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Short text (60 cipher words); key from the archive, checked on the April sister letter against the f. 3 reading and with shuffled keys; read in part at 54 of 60 words. The three open points all need the Arcinsys images (not reachable from the 24 Dec 2026 session) and are still workable; the target stays in progress until the May 1540 sibling letter is opened.",
+  "notes": "Short text (60 cipher words); key from the archive, checked on the April sister letter against the f. 3 reading and with shuffled keys; read in part at 54 of 60 words. The three open points all need the Arcinsys images (the images host digitalisate-he.arcinsys.de was refused in both 24 Dec 2026 passes) and are still workable; the target stays in progress until the May 1540 sibling letter is opened.",
   "gaps": [
    {
     "item": "flat Z sign (p by elimination) in Rauens[p?]urg x3 and [P?]lato: 4 words",
