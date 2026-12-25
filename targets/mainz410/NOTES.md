@@ -25,6 +25,11 @@ The names help: "Odilia" stands in clear in the note above, and "Susanna" comes 
 - first letter of the last word (pdklkb) - read: p, so "odilia"; checked: image, decode; the stroke below the line slants like the x of "xpr", which would give "udilia"; the name in the note above is Odilia; counted as a hole
 - φ of "freiden" and the doubled m of "kommen" and "niemmer" - read: as given; checked: image, decode; small and joined letters
 
+- fourth word of line 2 - read: ȣννδ, "unnd" (ȣνδ before 25 Dec 2026); checked: image, decode; two long tails, as in the νν of the next word; reported in issue #3912
+- plain b in "bkt" and "lkfbf" - read: b; checked: image, decode; the vowel rule gives a for b, so the output has "ait" and "lieae"; here b stands for itself
+
+Checked again on 25 Dec 2026 by AI agents for Brice Dudout (issue #3912). The count stays 34 of 35 words. No person looked at the image.
+
 ## Remaining gaps
 
 Only the first letter of the last word. It is inside the limit for a read text.

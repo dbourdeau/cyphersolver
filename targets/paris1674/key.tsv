@@ -33,7 +33,7 @@ number	value	basis
 132	c	clear text of 0007 (scans 0004-0005), after the test
 133	c	slip 0006 and its clear text, frozen before the test
 134	c	clear text of 0007 (scans 0004-0005), after the test
-135	c	context, one or two words
+135	c, d	c or d by its place in the table; one word (cent, scan 0052); the 135 read before on scan 0014 is 138 = d (issue #3859)
 136	d	slip 0006 and its clear text, frozen before the test
 137	d	slip 0006 and its clear text, frozen before the test
 138	d	context, scans 0014-0076, three words or more
@@ -45,14 +45,14 @@ number	value	basis
 144	f	context, scans 0014-0076, three words or more
 145	g	clear text of 0007 (scans 0004-0005), after the test
 146	g	clear text of 0007 (scans 0004-0005), after the test
-147	g	context, one or two words
+147	g	context, one or two words; 146 and 148 are g too (issue #3859)
 148	g	context, scans 0014-0076, three words or more
 149	h	clear text of 0007 (scans 0004-0005), after the test
 150	h	slip 0006 and its clear text, frozen before the test
 151	h	context, scans 0014-0076, three words or more
 152	i	clear text of 0007 (scans 0004-0005), after the test
 153	i	clear text of 0007 (scans 0004-0005), after the test
-154	i	IN DOUBT. context, one word (conuoi); scan 0067 has s where a number read 154 stands (ose, scan 0076), perhaps 184
+154	?	open. It stands in one word only (conuoi, scan 0052); the two other places read 154 before (scans 0014 and 0076) are 184 = s, written with the open 8 (issue #3859)
 155	k	slip 0006 and its clear text, frozen before the test
 156	l	slip 0006 and its clear text, frozen before the test
 157	l	slip 0006 and its clear text, frozen before the test
@@ -66,7 +66,7 @@ number	value	basis
 165	n	slip 0006 and its clear text, frozen before the test
 166	n	slip 0006 and its clear text, frozen before the test
 167	n	clear text of 0007 (scans 0004-0005), after the test
-168	n	context, scans 0014-0076, three words or more; one open number read 168 has another letter in the clear text of scan 0067 (conn, scan 0076): words with it are not counted as certain
+168	n	context, scans 0014-0076, three words or more; 165-167, 169 and 170 are n too. "conn" on scan 0076 ends with a colon and is an abbreviation (issue #3859)
 169	n	clear text of 0007 (scans 0004-0005), after the test
 170	n	clear text of 0007 (scans 0004-0005), after the test
 171	o	slip 0006 and its clear text, frozen before the test
@@ -91,13 +91,13 @@ number	value	basis
 190	u	clear text of 0007 (scans 0004-0005), after the test
 191	u	slip 0006 and its clear text, frozen before the test
 192	w	clear text of 0007 (scans 0004-0005), after the test
-193	u	clear text of 0007 (scans 0004-0005), after the test
+193	u, w	v in 0007 (arriue), clear text of the time; w in waarin, winter, twe, Wrangel (issue #3859)
 194	x	context, one or two words
 195	x	slip 0006 and its clear text, frozen before the test
 196	y	clear text of 0007 (scans 0004-0005), after the test
 197	y	context, scans 0014-0076, three words or more
 198	y	context, scans 0014-0076, three words or more
-199	z	context, scans 0014-0076, three words or more
+199	z	context, scans 0014-0076, three words or more; twice where y is wanted (icy, hyver, scans 0052-0053), counted as slips (issue #3859)
 201	Le Roy	clear text of 0007 (scans 0004-0005), after the test
 203	Mr le Prince	clear text of 0007 (scans 0004-0005), after the test
 212	Louvois	clear text of 0007 (scans 0004-0005), after the test

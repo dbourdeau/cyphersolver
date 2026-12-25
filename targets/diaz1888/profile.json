@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "target": "diaz1888",
+ "title": "Porfirio Díaz to Gen. Bernardo Reyes, 7 March 1888: the border incident at Eagle Pass, in the governor of Coahuila's edition of the presidential code",
+ "documents": [
+  {
+   "id": "dli-7-1387-1",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo DLI, DLI.7.1387.1",
+   "date": "7 March 1888",
+   "year": 1888,
+   "country": "Mexico",
+   "route": "Mexico City -> Saltillo",
+   "places": {
+    "from": "Mexico City",
+    "to": "Saltillo"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "DLI.7.1385.1, the clear text written in the governor of Coahuila's office. Opened by the contributor after the reading was written down."
+   },
+   "length": {
+    "tokens": 55,
+    "distinct": 46,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/7/1387/1/DLI.7.1387.1.0001.jpg",
+    "image_quality": "poor",
+    "notes": "Faint pencil. Second copy by Claude for Jacob Houtrouw, made after the clear text was known. Five numbers have a doubtful figure. 6112 and 2454 are broken over two lines."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator"
+  ],
+  "summary": "The code of targets/diaz1886 with every number 651 higher: syllables, then a mostly alphabetical dictionary. A small number with cs gives the verb form.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "3-4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 46,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "sibling_key": "targets/diaz1886/KEY_FROZEN.tsv plus 651"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clear text of the time, DLI.7.1385.1, two numbers earlier in the same file. The archive's card says \"No tiene traducción\".",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Jacob Houtrouw directed the work. No person has compared the numbers with the scan.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), run by Jacob Houtrouw"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "exhaustive search"
+   ],
+   "what": "By the contributor: every constant shift from -2000 to 2000 against the 1886 table. With 651, 42 of the 55 numbers meet a value; the next best shift, 647, meets 22.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "By the contributor: ten more words from telegrams of the same archive with a clerk's clear text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "By the contributor: the clear copy 7.1385.1, opened after the reading, agrees but for 6603, first read traspórtese; it has trasládese.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' AI review: the shift test repeated with the same result; the clear copy read and found to have the words of the reading. The pencil sheet is only partly legible in the picture; where it is legible the copy agrees.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "values from an existing table and from translated telegrams, not fitted"
+  },
+  "class": "read",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The 1886 table (targets/diaz1886) matches with every number 651 higher; ten more words come from translated telegrams of the archive.",
+  "key_evidence": "42 of 55 numbers meet the 1886 table at 651, 22 at the next best shift. The clear copy of the time (7.1385.1) has the same text.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "independent clear copy",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": false,
+  "fraction_read": 0.953,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "41 of 43 words in code by the table; the other two (6603, 7620) are known from the clear copy of the same telegram and are counted as holes",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "note": "Issue #3855: transcription, the 651 shift, reading and translation, made with Claude; CC BY 4.0.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3855"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "The 1886 table (diaz1886).",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "The clear text written in the governor's office in 1888 (DLI.7.1385.1).",
+    "date": "1888"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "dli-7-1387-1",
+    "label": "Díaz to Reyes, 7 March 1888",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "cipher_markup": "⟦⟧",
+    "read_share": 0.953,
+    "cipher_words": 43,
+    "holes": 2,
+    "summary": "A force of the twelfth regiment has violated the territory of the United States. Reyes is to go to the place so that the government is not compromised further.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3855 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Complete sentences, the same as the clear copy of the time."
+    }
+   }
+  ]
+ }
+}

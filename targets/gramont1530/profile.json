@@ -32,6 +32,66 @@
     "notes": "14 Nov 2026: 13 cipher lines transcribed sign by sign (texts/gramont1530_transcription.txt), 536 signs = 552 tokens by --measure --drop-first less 16 separator marks; a single AI transcription, not checked by a person. The first reading (18 Sept) counted 14 lines and kept no alias file."
    },
    "read": "read in part"
+  },
+  {
+   "id": "fr2980no21",
+   "shelfmark": "BnF fr. 2980 no. 21, f. 29 (Gallica btv1b9059991d, view 31)",
+   "date": "20 May 1530",
+   "year": 1530,
+   "country": "France",
+   "route": "Rome, to Villandry",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found. Tomokiyo's francis.htm lists the letter as undeciphered and readable with this cipher."
+   },
+   "length": {
+    "tokens": 567,
+    "unit": "symbols",
+    "measured": true,
+    "file": "texts/fr2980_no21_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF",
+    "image_quality": "good",
+    "notes": "14 cipher lines. Two AI readers (Claude) without the key, a third for the differences. The clear opening is not transcribed."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "fr2980no22",
+   "shelfmark": "BnF fr. 2980 no. 22, ff. 30-30v (Gallica btv1b9059991d, views 32-33)",
+   "date": "20 May 1530",
+   "year": 1530,
+   "country": "France",
+   "route": "Rome, to the King",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found. Tomokiyo's francis.htm lists the letter as undeciphered and readable with this cipher."
+   },
+   "length": {
+    "tokens": 1965,
+    "unit": "symbols",
+    "measured": true,
+    "file": "texts/fr2980_no22_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF",
+    "image_quality": "good",
+    "notes": "55 cipher lines. Two AI readers (Claude) without the key, a third for the differences."
+   },
+   "read": "read in part"
   }
  ],
  "system": {
@@ -85,11 +145,14 @@
    "Gallica image scripts (targets/gramont1529/thumbs.py, full.py, crop.py)"
   ],
   "models": [
-   "claude-opus-5"
+   "claude-opus-5",
+   "claude-opus-5-6",
+   "gemini-4-neon (review)",
+   "gpt-6.3-astra (sign check)"
   ],
-  "sessions": 2,
+  "sessions": 4,
   "first_date": "2026-09-18",
-  "last_date": "2026-10-14"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -140,10 +203,63 @@
    "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): gramont1530: reading fr3071_no7_gramont.md linked; key = Lasry's table image img/BnF_fr3071_f17.png and texts/key.md (copied verbatim from the reading file). No ciphertext transcription exists in the folder.",
    "result": "partial"
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
-  {"date": "2026-11-14", "kind": "transcription", "what": "Full-texts audit (section I): no transcription of the cipher was in the folder and none exists elsewhere (no DECODE record named; Lasry's decipherment unpublished). Fetched the leaf from openapi.bnf.fr (IIIF, btv1b9060315f view 30, 4352 x 6081 px) and transcribed the cipher block sign by sign on native-resolution strips: 13 lines, 536 signs, shape labels matched to Lasry's table (texts/gramont1530_transcription.txt). Single AI transcription, not checked by a person; look-alike pairs listed in the file header.", "result": "worked"},
-  {"date": "2026-11-14", "kind": "key from source", "what": "Decoded the transcription mechanically with Lasry's table (texts/gramont1530_decode.md): continuous French over all 13 lines; 532 of 536 signs take a value. The sign 4t reads 'et' at its four places; the COM sign writes con- and com-. Gaps of the 18 Sept reading filled (line 2 'ie suis apres pour le faire mectre a dev[.]e execution'; lines 6-7 'seul pour scavoir quel il y faict et me semble qu'il n'i a que rien'), and 'recepvoir' corrected to 'concepvoir'. Without a value: ʃʃ, Z̄, #, ▣. The earlier note that ʃʃ is a word-initial null is not confirmed: it stands between 'le' and Z̄.", "result": "worked"},
-  {"date": "2026-11-14", "kind": "reading", "what": "Rewrote the cipher block of fr3071_no7_gramont_reading.md and fr3071_no7_gramont_en.md from the decode; read share 0.961 (245 words, 10 holes, v10 measure; 0.933 before). Entry state read in part -> read with a reading review (grade A); fraction_read 0.85 estimated -> 0.993 measured (532/536 signs). outcome.class left at 'read in part' for the maintainer to decide: the transcription has not been checked by a person.", "result": "worked"}
+  {
+   "date": "2026-10-24",
+   "kind": "verification",
+   "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "transcription",
+   "what": "Full-texts audit (section I): no transcription of the cipher was in the folder and none exists elsewhere (no DECODE record named; Lasry's decipherment unpublished). Fetched the leaf from openapi.bnf.fr (IIIF, btv1b9060315f view 30, 4352 x 6081 px) and transcribed the cipher block sign by sign on native-resolution strips: 13 lines, 536 signs, shape labels matched to Lasry's table (texts/gramont1530_transcription.txt). Single AI transcription, not checked by a person; look-alike pairs listed in the file header.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "key from source",
+   "what": "Decoded the transcription mechanically with Lasry's table (texts/gramont1530_decode.md): continuous French over all 13 lines; 532 of 536 signs take a value. The sign 4t reads 'et' at its four places; the COM sign writes con- and com-. Gaps of the 18 Sept reading filled (line 2 'ie suis apres pour le faire mectre a dev[.]e execution'; lines 6-7 'seul pour scavoir quel il y faict et me semble qu'il n'i a que rien'), and 'recepvoir' corrected to 'concepvoir'. Without a value: ʃʃ, Z̄, #, ▣. The earlier note that ʃʃ is a word-initial null is not confirmed: it stands between 'le' and Z̄.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "reading",
+   "what": "Rewrote the cipher block of fr3071_no7_gramont_reading.md and fr3071_no7_gramont_en.md from the decode; read share 0.961 (245 words, 10 holes, v10 measure; 0.933 before). Entry state read in part -> read with a reading review (grade A); fraction_read 0.85 estimated -> 0.993 measured (532/536 signs). outcome.class left at 'read in part' for the maintainer to decide: the transcription has not been checked by a person.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "fr. 2980 nos. 21 (567 signs) and 22 (1,965 signs) transcribed from Gallica by two AI readers without the key; in no. 22 they differ at 37 places, settled by a third. Fixed before decoding; one line of no. 22 corrected afterwards (an override entered one place off).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Lasry's and Tomokiyo's tables applied, with 17 values read off glossed passages of fr. 3019 and fr. 3040.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Nine signs of no. 22 valued from context, each forced for a reader who had it blanked in at least two different words and good at every place. The test for n = u was written before no. 22 was transcribed: it fits 19 of 20 places in ten different words; the 20th is cut at the fold.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Gemini 4 Neon reviewed both letters read-only. In no. 22 it found that three context values (LAMd, DT, G8) did not meet the rule; they were taken out. It would leave all context values out of the count.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "No text of either letter in Google Books (29 searches) or in Le Grand, Histoire du divorce, vol. 3, OCR through 17 June 1530. Molini, Charriere and archive.org full text not searched.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "method": "read with known key",
@@ -153,9 +269,9 @@
    "key extended or corrected"
   ],
   "class": "read in part",
-  "fraction_read": 0.993,
+  "fraction_read": 0.907,
   "fraction_read_method": "measured",
-  "fraction_read_source": "texts/gramont1530_decode.md: 532 of the 536 transcribed cipher signs decode to a letter or word that reads in its sentence (4 signs without a value: ʃʃ, Z̄, #, ▣); 14 Nov 2026. The 18 Sept figure was an estimate of about 85 %.",
+  "fraction_read_source": "Three letters in words: 740 of 816 (fr. 3071 no. 7, 235 of 245; fr. 2980 no. 21, 122 of 132; no. 22, 383 of 439). In signs, fr. 3071 no. 7 alone, texts/gramont1530_decode.md: 532 of the 536 transcribed cipher signs decode to a letter or word that reads in its sentence (4 signs without a value: ʃʃ, Z̄, #, ▣); 14 Nov 2026. The 18 Sept figure was an estimate of about 85 %.",
   "key": "partial",
   "codes_open": {
    "open": 2
@@ -170,6 +286,30 @@
     "item": "four signs without a value: ʃʃ and Z̄ (line 1, between 'le' and 'vouloir'), # (line 2, between 'iamais' and 'ie suis'), ▣ (line 2, in 'dev[▣] execution')",
     "blocker": "no-key-material",
     "detail": "each occurs once in this letter; ʃʃ, Z̄ and # are among the five signs Lasry's table leaves unknown, and ▣ is X in his table, which does not fit the word here; no gloss, clear copy or decipherment of this letter exists. The other letters in this key (fr. 3019 f. 20, fr. 3040 ff. 12, 18, fr. 2980 nos. 21-22) are the place to fix them."
+   },
+   {
+    "item": "fr. 2980: the sign HHW, a long bar with two uprights (no. 21 line 14; no. 22 lines 19, 48)",
+    "blocker": "no-key-material",
+    "detail": "Follows favoriser, ausdictz and lesdits. Florentins fits all three; no gloss was found in fr. 3019 or fr. 3040."
+   },
+   {
+    "item": "fr. 2980 no. 22: 25 other words with a sign without an accepted value",
+    "blocker": "no-key-material",
+    "detail": "Most signs occur once. LAMd (a), DT (a) and G8 (con) are forced in one word only; IS3 and IS4 want b, but the nearest glossed shape is p."
+   },
+   {
+    "item": "fr. 2980 no. 21, lines 1, 9 and 14: first sign cut at the page edge; no. 22: nine words blotted, written over or cut at the fold",
+    "blocker": "illegible"
+   },
+   {
+    "item": "fr. 2980: slips and doubtful spellings of the writer (satasfaire in no. 21; iee, mai, sembera, minisres and ten others in no. 22)",
+    "blocker": "illegible",
+    "detail": "Closest blocker in the list: the signs can be read, but they do not spell the word wanted, and no other copy of the letter is known."
+   },
+   {
+    "item": "fr. 2980: eleven probable words, five in no. 21 and six in no. 22, each with a sign one reader doubted",
+    "blocker": "illegible",
+    "detail": "Ink-filled, worn or between two similar shapes. An AI cannot settle them under the read bar; a person's blind look at the shapes could. Four of the five would take no. 21 to 95%."
    }
   ],
   "notes": "14 Nov 2026: re-read from a sign-by-sign transcription, 532 of 536 signs. First reading (18 Sept), about 85 %: the Pope keeps Francisque on the mission instead of Gramont; Rodolfo Pio, bishop of Faenza, to congratulate the King on the return of the Queen and the princes.",
@@ -193,11 +333,81 @@
     "role": "key or decipherment used",
     "note": "partial table of Gramont's 1530 cipher from the sibling fr. 3019 f. 20 (cryptiana francis.htm)",
     "source": "cryptiana francis.htm"
+   },
+   {
+    "who": "aymeloglu",
+    "role": "solution",
+    "note": "fr. 2980 nos. 21 and 22: transcription, 26 key values and reading (24 Dec 2026)",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "pointer",
+    "note": "francis.htm lists fr. 2980 nos. 21-22 as undeciphered and readable with this cipher",
+    "source": "cryptiana francis.htm"
    }
   ],
   "texts": [
-   {"doc": "gramont1530", "label": "BnF fr. 3071 no. 7, f. 17, Rome, 21 July [1530]", "decryption": ["texts/gramont1530_decode.md", "fr3071_no7_gramont.md"], "summary": "Gramont, cardinal, writes from Rome to Montmorency: the Pope keeps \"Francisque\" on the mission rather than Gramont, for fear of Imperial suspicion; Rodolfo Pio, bishop of Faenza and nephew of Carpi, is to leave in 3-4 days to congratulate the King on the return of the Queen and the princes (handed over at the Bidassoa, 1 July 1530).", "note": "14 Nov 2026: the 13 cipher lines transcribed sign by sign from the Gallica IIIF image (536 signs; a single AI transcription, not checked by a person) and decoded mechanically with Lasry's table (texts/gramont1530_decode.md); the reading and the English follow that decode. Four signs have no value ([ʃʃ], [Z̄], [#], [▣]); three signs are doubtful. fr3071_no7_gramont.md is the first reading by eye (18 Sept 2026, about 85%). Lasry's own 2023 decipherment is unpublished and not in the repository. Read share 0.961 of the words of fr3071_no7_gramont_reading.md (v10 measure: 245 words, 10 holes), the holes being the four signs, the two word signs in brackets and the clear close, transcribed only in fragments.", "reading": "fr3071_no7_gramont_reading.md", "translation": "fr3071_no7_gramont_en.md", "language": "fr", "read_share": 0.961, "state": "read", "transcription": "texts/gramont1530_transcription.txt", "reading_review": {"grade": "A", "by": "Claude (session of 14 Nov 2026)", "date": "2026-11-14", "note": "Read as sentences after the re-decode: the cipher block is continuous French from 'vouloir est tousiours bon' to 'de messeigneurs', every letter carried by a transcribed sign and Lasry's table (g chosen between b, v and e by the word); holes are four signs without a value and the fragmentary clear close. Not checked against any other decipherment: none is available."}}
+   {
+    "doc": "gramont1530",
+    "label": "BnF fr. 3071 no. 7, f. 17, Rome, 21 July [1530]",
+    "decryption": [
+     "texts/gramont1530_decode.md",
+     "fr3071_no7_gramont.md"
+    ],
+    "summary": "Gramont, cardinal, writes from Rome to Montmorency: the Pope keeps \"Francisque\" on the mission rather than Gramont, for fear of Imperial suspicion; Rodolfo Pio, bishop of Faenza and nephew of Carpi, is to leave in 3-4 days to congratulate the King on the return of the Queen and the princes (handed over at the Bidassoa, 1 July 1530).",
+    "note": "14 Nov 2026: the 13 cipher lines transcribed sign by sign from the Gallica IIIF image (536 signs; a single AI transcription, not checked by a person) and decoded mechanically with Lasry's table (texts/gramont1530_decode.md); the reading and the English follow that decode. Four signs have no value ([ʃʃ], [Z̄], [#], [▣]); three signs are doubtful. fr3071_no7_gramont.md is the first reading by eye (18 Sept 2026, about 85%). Lasry's own 2023 decipherment is unpublished and not in the repository. Read share 0.961 of the words of fr3071_no7_gramont_reading.md (v10 measure: 245 words, 10 holes), the holes being the four signs, the two word signs in brackets and the clear close, transcribed only in fragments.",
+    "reading": "fr3071_no7_gramont_reading.md",
+    "translation": "fr3071_no7_gramont_en.md",
+    "language": "fr",
+    "read_share": 0.961,
+    "state": "read",
+    "transcription": "texts/gramont1530_transcription.txt",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (session of 14 Nov 2026)",
+     "date": "2026-11-14",
+     "note": "Read as sentences after the re-decode: the cipher block is continuous French from 'vouloir est tousiours bon' to 'de messeigneurs', every letter carried by a transcribed sign and Lasry's table (g chosen between b, v and e by the word); holes are four signs without a value and the fragmentary clear close. Not checked against any other decipherment: none is available."
+    }
+   },
+   {
+    "doc": "fr2980no21",
+    "reading_review": {"grade": "A", "by": "PR review of #3868 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read the French as sentences: connected, five holes in 132 words (122 read). Page opened: the first cipher lines agree with the transcription."},
+    "label": "BnF fr. 2980 no. 21, f. 29, to Villandry, 20 May 1530",
+    "transcription": "texts/fr2980_no21_transcription.txt",
+    "decryption": "texts/fr2980_no21_decode.md",
+    "reading": "fr2980_no21_reading.md",
+    "translation": "fr2980_no21_en.md",
+    "language": "fr",
+    "summary": "Gramont tells Villandry that the bearer has a separate article, addressed to Villandry but meant for the King, because the Pope pressed him to write what is in the long letters of the 20th and was shown all of those. If the King wishes to favour a party written with one sign (the Florentines?), it must be done secretly.",
+    "note": "122 of 132 cipher words. Holes: the first sign (cut), satasfaire for satisfaire, le and favoriser (first sign cut), HHW, and five probable words, marked *, with a sign one reader doubted (baillé, fondement, lui, tout, à).",
+    "read_share": 0.924,
+    "cipher_words": 132,
+    "holes": 10,
+    "state": "read in part"
+   },
+   {
+    "doc": "fr2980no22",
+    "reading_review": {"grade": "B", "by": "PR review of #3868 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "The French is connected in the main, but many of its long sentences keep a hole (383 of 439 words; 321 without the nine values fixed from context). Page not opened."},
+    "label": "BnF fr. 2980 no. 22, ff. 30-30v, to the King, 20 May 1530",
+    "transcription": "texts/fr2980_no22_transcription.txt",
+    "decryption": "texts/fr2980_no22_decode.md",
+    "reading": "fr2980_no22_reading.md",
+    "translation": "fr2980_no22_en.md",
+    "language": "fr",
+    "summary": "Gramont tells the King that his other letters were written to content someone else. Clement VII talks of going to Avignon; Gramont does not believe it unless the declaration of the liberty of Florence is in the King's hands. He advises holding the town and the force, or maintaining a party written with one sign (the Florentines?) underhand, lest the Pope learn of it through the Emperor.",
+    "note": "383 of 439 cipher words. 321 (73.1%) without the nine values fixed by the context of this letter. 27 holes hold a sign without a value, 9 are blotted, written over or cut at the fold, 14 are slips or doubtful spellings; six more words, marked *, are probable (one reader doubted a sign).",
+    "read_share": 0.872,
+    "cipher_words": 439,
+    "holes": 56,
+    "state": "read in part"
+   }
   ],
-  "key_file": ["img/BnF_fr3071_f17.png", "texts/key.md"]
+  "key_file": [
+   "img/BnF_fr3071_f17.png",
+   "texts/key.md",
+   "texts/fr2980_key.tsv"
+  ],
+  "key_evidence": "Lasry's 2023 table and Tomokiyo's table from fr. 3019 f. 20; 17 further values from passages of fr. 3019 and fr. 3040 with the clerk's decipherment. Nine values rest on the context of fr. 2980 no. 22."
  }
 }

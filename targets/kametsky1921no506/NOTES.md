@@ -1,6 +1,6 @@
 # kametsky1921no506: Kametsky (via Yuri Lutovinov) to Tsentroevak Moscow, Berlin to Moscow, 11 June 1921: SWET Radiogram Nr 506 on barring American and other emigrants and curbing abuses at the Altdamm POW transit camp (CAW-WBH I.301.8.660/2 pp. 84-85, catalogue 9150)
 
-Status: read in part (strict cipher-word share `29 / 40 = 72.50%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and independently recovered (matching David Oranchak's 21 Dec 2026 order) `20`-column SWET Order `073a` permutation `[0, 10, 4, 6, 14, 2, 12, 9, 8, 3, 13, 15, 1, 11, 16, 5, 17, 18, 19, 7]` (broken from ciphertext alone); `176 / 186 = 94.6%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `29 / 40 = 72.50%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and independently recovered (matching David Oranchak's 21 Dec 2026 order) `20`-column SWET Order `073a` permutation `[0, 10, 4, 6, 14, 2, 12, 9, 8, 3, 13, 15, 1, 11, 16, 5, 17, 18, 19, 7]` (broken from ciphertext alone); `176 / 186 = 94.6%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

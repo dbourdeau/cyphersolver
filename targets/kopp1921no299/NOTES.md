@@ -1,6 +1,6 @@
 # kopp1921no299: Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 27 April 1921: SWET Radiogram Nr 299 summarizing a Polish Foreign Ministry bulletin on the 22 April Polish Council of Ministers conference regarding Soviet Russia and the economic cost of Poland's French alliance (CAW-WBH I.301.8.660/4 pp. 53-55, catalogue 9083)
 
-Status: read in part (strict cipher-word share `78 / 109 = 71.56%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 30-column SWET Order `040`; `434 / 463 = 93.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `78 / 109 = 71.56%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 30-column SWET Order `040`; `434 / 463 = 93.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

@@ -40,10 +40,17 @@ Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `k
 
 ## Notes
 
-- Cipher and gloss. 24 groups: 29 30+ la Reine · 30^ 21° 86^ 42 46 02 40 54 mort du Prince despagne · 52 20^° le mariage · 29 41 69 57 77 la Mancini · 47 10° 69 33 23 65 10° bien ardie. Above each group, another hand wrote the word or syllable in clear.
-- What is certain. The values 29 la, 30+ Reine, 86^ Prince, 42 de, 46 s, 02 pa, 54 ne, 52 le, 41 ma, 69 n, 57 ci, 33 a, 23 r, 65 di, 10° e/ie recur with the same value in the glossed passages of 1658–1659 (“la Reine” six times, “le Prince de Condé”, “injustice”, “chambre”, “congédié”…). 40 g (Longueville) and 77 ni (“ni de gain”) occur there only once: probable. 30^ mort, 21° du, 20^° mariage and 47 b occur nowhere else: their value comes from the gloss alone (restored).
+- Cipher and gloss. 24 groups: 29 30+ la Reine · 30^ 21° 86^ 42 46 02 40 54 mort du Prince despagne · 52 20^° le mariage · 29 41 69 57 77 la Mancini · 47 10° 69 33 23 65 10° bien hardie. Above each group, another hand wrote the word or syllable in clear.
+- What is certain. The values 29 la, 30+ Reine, 86^ Prince, 42 de, 46 s, 02 pa, 54 ne, 52 le, 41 ma, 69 n, 57 ci, 33 ha, 23 r, 65 di, 10° e recur with the same value in the glossed passages of 1658–1659 (“la Reine” six times, “le Prince de Condé”, “injustice”, “chambre”, “congédié”…). 40 g (Longueville) and 77 ni (“ni de gain”) occur there only once: probable. 30^ mort, 21° du, 20^° mariage and 47 b occur nowhere else: their value comes from the gloss alone (restored).
 - The Queen. In this cipher 30+ means “the Queen” without saying which: in 1658 the Queen of Poland; here, from the context (the Spanish marriage), Anne of Austria, mother of Louis XIV. “The Prince of Spain” is the Infante Philip Prosper (1657–1661), Philip IV’s only son: his death would have made the Infanta Maria Theresa heiress of Spain.
 - What the note adds. Des Noyers answers news from Paris about Marie Mancini (“what you tell me of her”); he thinks that only the Queen Mother holds the Spanish marriage together. The 1859 edition prints the letters, but not this enclosed note.
+
+## Check by Jacob Houtrouw (issue #3824, 25 Dec 2026)
+
+- Blind copy of the note: 24 of 24 numbers and all glosses the same.
+- He copied the other glossed passages of the volume: 309 glossed words with 664 numbers (`houtrouw_3824/glosses.txt`), and gave each number one value, 134 in all (`houtrouw_3824/key_volume.tsv`). The review ran the table on the words by script: 267 of 309 come out letter for letter (272 by his looser comparison). The glosses are the source of the table, so this shows only that it holds together.
+- Accepted: 33 is *ha*, not *a* (*chambre*, 53 33 45 64°, seen on view 205; 53 is *c* alone in *succession*, seen on view 187). So the cipher spells *hardie* in full. 47 is *bi* and 10° is a plain *e*. The mark on 20 in *mariage* is a circumflex alone, by his reading.
+- 40 *g* and 21° *du* occur in other passages too (*d'espagnols*, *d'eglise*, *durer*). By this table 7 words are certain, 2 probable and 3 known from the gloss alone (*mort*, *mariage*, *bien*).
 
 ## Write-up session, 4 Nov 2026
 

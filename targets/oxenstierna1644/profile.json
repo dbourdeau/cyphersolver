@@ -32,9 +32,45 @@
    },
    "transcription": {
     "by": "published",
-    "source": "APW digital, II C 1 no. 182",
-    "image_quality": "unknown",
-    "notes": "Numbers as printed; manuscript not seen."
+    "source": "APW digital, II C 1 no. 182; verified against Gjörwell Vol. 1 (1810-1815, BSB bsb10408009), Letter 60, p. 130",
+    "image_quality": "good",
+    "notes": "Numbers identical in APW and Gjörwell p. 130 (Gjörwell corrects clear-text typo 'lempnat stark' to 'lempnat stank'); Stockholm manuscript not seen."
+   }
+  },
+  {
+   "id": "gjorwell-l54-56",
+   "read": "read",
+   "shelfmark": "C. C. Gjörwell (ed.), Bref ifrån Svea-Rikes Canceller Grefve Axel Oxenstierna til Grefve Johan Oxenstierna, Vol. 1 (Stockholm, 1810-1815; BSB Munich bsb10408009), Letters 54 (pp. 107-108), 55 (p. 112), and 56 (p. 116)",
+   "date": "1643-12-30 to 1644-02-25",
+   "year": 1644,
+   "country": "Sweden",
+   "route": "Axel Oxenstierna (Stockholm) -> Johan Oxenstierna (Minden / Osnabrück)",
+   "places": {
+    "from": "Stockholm",
+    "to": "Minden"
+   },
+   "language": "Swedish",
+   "pages": 4,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "Contemporary resolutions printed immediately after each cipher passage in Gjörwell Vol. 1 (Letter 56 gives only a short parenthetical summary; the cipher carries an extra unresolved clause decoded mechanically here)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 167,
+    "distinct": 81,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_gjorwell_siblings.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BSB Munich IIIF scans of Gjörwell Vol. 1 (bsb10408009_00191, 00192, 00196, 00200)",
+    "image_quality": "good",
+    "notes": "167 cipher groups across three sibling letters (72 + 40 + 55) in Axel Oxenstierna's private 'secret Cypher-book' (sent 5 Nov 1643, Letter 51, p. 101)."
    }
   }
  ],
@@ -43,7 +79,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "24 places repeated three times (11-34, 35-58, 59-82), three codes a letter; larger numbers for words or names. Same letter order as spens1626 and rusdorff1625, where it starts at 16.",
+  "summary": "Axel Oxenstierna's private 'secret Cypher-book' (sent 5 Nov 1643 outside the Royal Chancery): 24 places repeated three times (11-34, 35-58, 59-82; same letter order as spens1626 and rusdorff1625 lowered by 5), a period-4 Swedish vowel block (83/87/91 å, 84 ä?, 85 ö), an alphabetical small-word block (132-215), and an alphabetical 3-4 digit nomenclator up to ~3825+.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "mixed",
@@ -67,29 +103,37 @@
   "nulls": {
    "present": "unknown"
   },
-  "key_order": "random",
+  "key_order": "partly alphabetical",
   "word_division": "none",
   "sibling_key": "targets/spens1626/key.tsv; targets/rusdorff1625/lasry2026/ctts/key.txt"
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue 11833 (vetted 21 Dec 2026); issues, pull requests and targets of this repository searched 22 Dec 2026. The Gjörwell edition cited by APW was not opened.",
-   "found": "not found",
-   "used": false
+   "exists": "in print",
+   "where": "Gjörwell Vol. 1 (1810-1815, BSB bsb10408009) prints contemporary resolutions for sibling Letters 54-56 (pp. 107-108, 112, 116) in the same key; Letter 60 (7/17 June 1644, p. 130 / APW II C 1 no. 182) remains unresolved in both print editions.",
+   "found": "during attempt",
+   "used": true
   },
   "inputs": [
+   "images",
    "transcription",
    "sibling key",
-   "cleartext context"
+   "cleartext context",
+   "known plaintext"
   ],
   "attack": "sibling key",
-  "human_role": "Brice Dudout set the rules. AI agents screened the keys, ran the controls and wrote.",
+  "human_role": "Brice Dudout set the initial rules and screened 469 repository keys (22 Dec 2026, Claude Opus 5.6). Viktor Kvant directed the 25 Dec 2026 Gjörwell Vol. 1 and APW II C 1-4 search and sibling-letter key expansion (Antigravity AI agent).",
+  "tools": [
+   "verification/screen.py",
+   "verification/control.py",
+   "verify_replay.py"
+  ],
   "models": [
-   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout",
+   "Antigravity AI agent, run by Viktor Kvant (25 Dec 2026)"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -122,18 +166,31 @@
    "kind": "reading",
    "what": "6 of 13 cipher words read; 3 proposed; 4 codes without a value.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "Searched Gjörwell Vol. 1 (1810-1815, BSB bsb10408009) and APW II C 1-4,2 in full. Located Axel Oxenstierna's key-transmittal letter (Letter 51, 5 Nov 1643, p. 101: 'en secret Cypher-book ... Eljest haf:r den med Cantzliedt Intz at göra') and three resolved sibling cipher letters in the same key (Letters 54-56, 167 groups, pp. 107-108, 112, 116). Confirmed k (24/48/72), w (22/46), y (78), period-4 Swedish vowel block (83/87/91 å, 85 ö), 169=i (twice), and 22 alphabetical nomenclator entries (132-215 and 484-3825). Raised Letter 60 strict read count from 6/13 (46.2%) to 8/13 (61.5%), decoded an unresolved extra clause in Letter 56, and proved 1152/203/3540 are genuine alphabetical nomenclator codes (3540 in Sa- before 3604 Skåne).",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "The letter table published for spens1626 and rusdorff1625 fits after a constant shift of 5.",
+  "method_basis": "The letter table published for spens1626 and rusdorff1625 fits after a constant shift of 5, extended with k/w/y/å/ö and 22 nomenclator values from three resolved sibling letters in Gjörwell Vol. 1 (1810-1815).",
+  "first_break": false,
   "contribution": [
+   "transcription",
    "key extended or corrected"
   ],
   "verification": [
-   "statistical test"
+   "statistical test",
+   "contemporary decipherment"
   ],
   "validation": {
    "date": "2026-12-22",
@@ -141,10 +198,10 @@
    "file": "verification/RESULT-control.txt",
    "notes": "Contributor's control (not docs/_validate.py): 0 of 20,000 period-keeping shuffles reach 0.492. No text held out: 49 groups only."
   },
-  "fraction_read": 0.462,
+  "fraction_read": 0.615,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md: draga, cuius, ingenium, mihi, est, notum = 6 of 13; proposed words and codes are holes",
+  "fraction_read_source": "reading.md: draga, i (169 attested twice in L54/L56), komma (24=k attested in L54/L56), cuius, ingenium, mihi, est, notum = 8 of 13; störst (85=ö attested in L55, kept conservative due to duplicate 38 38), där (84=ä?), and codes 1152, 203, 3540 are counted as holes",
   "provenance": "mixed",
   "credits": [
    {
@@ -169,23 +226,30 @@
    },
    {
     "who": "dudout",
+    "role": "prior solution",
+    "note": "shift of 5 found, control run, 6 of 13 words read (PR #3251)",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3251"
+   },
+   {
+    "who": "kvant",
     "role": "key corrected",
-    "note": "shift of 5 found, control run, 6 of 13 words read",
-    "date": "2026-12-22"
+    "note": "located private cipher-book letter (L51) and three resolved sibling letters (L54-56, 167 groups) in Gjörwell Vol. 1 (bsb10408009), proving k/w/y/å/ö, 169=i, and alphabetical nomenclator (8/13 strict on L60 + unresolved extra clause in L56), with Antigravity AI agent",
+    "date": "2026-12-25"
    }
   ],
   "gaps": [
    {
-    "item": "1152, 169, 203, 3540",
+    "item": "1152, 203, 3540 (and L54 codes 1747, 310, 111, 95, 1617)",
     "blocker": "open-codes"
    },
    {
-    "item": "24, 84, 85 (k, ä, ö proposed)",
+    "item": "84 (ä? in där, structurally between 83=å and 85=ö)",
     "blocker": "too-short"
    },
    {
-    "item": "manuscript not compared with the print; Gjörwell's edition not opened",
-    "blocker": "not-attempted"
+    "item": "Stockholm manuscript (A. Ox. Slg. B II), Riksarkivet Chifferklaver Karton I: 21 / I: 15 printed 369-4656 codebooks, and Gjörwell Vol. 2 (1819, not digitized online)",
+    "blocker": "needs-physical-access"
    }
   ],
   "key_file": "key.tsv",
@@ -199,10 +263,10 @@
     "translation": "reading.md",
     "language": "sv",
     "state": "decoded, not read",
-    "read_share": 0.462,
+    "read_share": 0.615,
     "cipher_words": 13,
-    "holes": 7,
-    "summary": "Writing to his son at the peace congress about the other side's delays, the chancellor hides two remarks in cipher; the second ends, in Latin, 'whose nature is known to me'. The words that say who is meant are still codes."
+    "holes": 5,
+    "summary": "Writing to his son at Osnabrück in his private 'secret Cypher-book' (sent 5 Nov 1643 outside the Royal Chancery), the chancellor hides two remarks in cipher; 8 of 13 words are now sure (including 169=i and komma), and the second run ends in Latin 'cuius ingenium mihi est notum' immediately after code 3540 (alphabetical Sa-, just before 3604 Skåne)."
    }
   ]
  }

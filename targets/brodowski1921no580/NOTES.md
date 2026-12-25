@@ -1,6 +1,6 @@
 # brodowski1921no580: Stefan Brodowski (relaying Mikhalsky Nr 113, Part 1) to Georgy Chicherin, Berlin to Moscow, 29 June 1921: SWET Radiogram Nr 580 on stabilization of the Witos cabinet and split of the Polish National Popular Union (CAW-WBH I.301.8.660/3 p. 41, catalogue 9013)
 
-Status: read in part (strict cipher-word share `81 / 101 = 80.20%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `008`; `473 / 493 = 95.9%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `81 / 101 = 80.20%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `008`; `473 / 493 = 95.9%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

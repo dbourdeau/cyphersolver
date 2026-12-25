@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "target": "wentworth1636wandesford",
+ "title": "Thomas Wentworth to Christopher Wandesford, London, 25 July 1636 (not in the catalogue): three passages left in numbers",
+ "documents": [
+  {
+   "id": "wentworth25jul1636",
+   "read": "read in part",
+   "shelfmark": "Manuscript not looked up; T. Carte, Life of James Duke of Ormond (1851), vol. V, pp. 221-222",
+   "date": "25 July 1636",
+   "year": 1636,
+   "country": "England",
+   "route": "Thomas Wentworth to Christopher Wandesford",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 52,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/lifeofjamesdukeo05cart/page/221/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3811); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Number alphabet in regular blocks, word codes, persons, empty numbers.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 39
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None for these three runs. Other runs of the letter are deciphered in Carte."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: key put together from the two editions, three passages read (issue #3811).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the page images and decoded again by script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 52,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The alphabet was put together from words deciphered in two printed books (Carte, and the Radcliffe letters of 1810).",
+  "key_evidence": "Denied the earldom; to be refused one than both: whole phrases that fit the clear text.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: key put together from the two editions, three passages read (issue #3811).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3811"
+   }
+  ],
+  "contribution": [
+   "key recovered"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.714,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 14 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "155, 156 and 352",
+    "blocker": "open-codes",
+    "detail": "Not glossed. Bodleian MS. Add. C. 270 (ciphers of Strafford, written out by W. Knowler) may have them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wentworth25jul1636",
+    "label": "Thomas Wentworth, London, to Christopher Wandesford, 25 July 1636",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 14,
+    "holes": 4,
+    "read_share": 0.714,
+    "summary": "Wentworth has been refused an earldom, and so a barony for a friend was not pressed.",
+    "note": "4 holes in 14 cipher words: 352, 155 and 156 are open; 75 in barony is not explained.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3811 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Two complete phrases that make one argument with the clear text."
+    }
+   }
+  ]
+ }
+}

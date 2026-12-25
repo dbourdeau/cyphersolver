@@ -23,11 +23,30 @@ Lists of army officers with their units, and addresses with the person to ask fo
 
 ## Cipher and key
 
-A book cipher: line/letter on a page of a book that is not identified. Each group of notebook pages uses its own key page. Regiment and house numbers and some words ("от") stand in clear. The writer omits the final ъ on most pages and writes и for й. Each page opens with fractions that are not text; on the pages of key page "318" one of them adds up to 318, on images 24-28 to 272 or 274, unexplained.
+A book cipher: line/letter on the pages of one printed book, identified by João Costa in issue #3871 (next section). Each group of notebook pages uses its own key page. Regiment and house numbers and some words ("от") stand in clear. The writer omits the final ъ on most pages and writes и for й. Each page opens with fractions that are not text; on the pages of key page "318" one of them adds up to 318, on images 24-28 to 272 or 274, unexplained.
 
 The contributor's solver (simulated annealing over the letter of each number, with a Russian character model) gave each key page in large part. Letters set by hand afterwards are marked in the key files. Images 24-28 were tested with a key frozen before image 28 was read. Image 60 was held back from the run for X+1. The key page "318" comes from a run on images 31-32 that was not in the sealed plan; its test is images 44, 58 and 59. The pages of T, K and X have no held-back page.
 
 Two cross-checks do not depend on one key page: Kuchevsky, Kreshchatik 14, flat 6, comes out of images 39 (K) and 56 (X+1); the sender Margar. Nik. out of images 58 ("318"), 60 (X+1), 61 and 62 (X).
+
+## The printed book (issue #3871, 25 December 2026)
+
+João Costa (joaocpst-code), with Antigravity (Gemini), identified the book: *Сборникъ товарищества "Знаніе" за 1906 годъ. Книга тринадцатая* (St Petersburg, 1906). By that issue, pages 3-47 have Maxim Gorky's *Мои интервью* and pages 57-354 Georgy Erastov's *Отступленіе*. The key pages are A = page 272, T = 166, "318" = 318, X and K = the same page 25, X+1 = 18. The first fractions of a notebook page give the page number (98/174 = 272).
+
+The review of 25 December 2026 tested this with the texts on Wikisource ([Gorky](https://ru.wikisource.org/wiki/Мои_интервью_(Горький)), in modern spelling, with the final hard signs put back; [Erastov](https://ru.wikisource.org/wiki/Отступление_(Эрастов)/ДО), old spelling). Each rebuilt key page was slid along the text as a run of lines. "Elsewhere" is the best place at least 2,000 letters away, "shuffled" the same key with its letters dealt anew:
+
+| key page | text | places that agree | score | elsewhere | shuffled |
+|---|---|---|---|---|---|
+| A | Erastov, "платформу были вынесены столикъ и стулья" | 62 of 75 | 56 | 33 | 31 |
+| "318" | Erastov, "разсыпнымъ строемъ ... переправившись черезъ" | 80 of 93 | 74 | 31 | 29 |
+| T | Erastov, "не находилъ отвѣта, онъ не пускался въ откровенныя бесѣды" | 54 of 84 | 50 | 32 | 32 |
+| X | Gorky, "вѣнца твоей славы. Трибунъ и поэтъ" | 96 of 132 | 94 | 41 | 39 |
+| K | the same passage as X | 90 of 108 | 88 | 38 | 37 |
+| X+1 | Gorky, "я вошелъ, стояли два солдата въ штанахъ" | 102 of 128 | 100 | 39 | 39 |
+
+So the book is right, and X and K are one page. The printed pages were not seen: the line breaks are inferred, so a place that does not agree may be a wrong letter of the key or a wrong line break here. The lines settle some letters already: on A, 1/1 п, 14/1 э, 15/4 а (not ь), 16/9 б, 18/8 ж and 22/4 т, which gives *Павчинскому*, *Эльцен*, *3 бат.* and *Бужинскому*; on X+1, 1/7 is ъ, so "Крещатикъ" on image 56 has no extra letter; on X, 6/2 is о and 18/3 is у.
+
+The key files here are still the ones rebuilt from the numbers alone, and the counts above have not changed. Issue #3871 also reports readings of images 23, 35, 45, 47, 65, 70, 75, 80, 85 and 87, on key pages 4, 19, 24, 40, 94 and 186; the files are in a Zenodo archive ([10.5281/zenodo.25622373](https://doi.org/10.5281/zenodo.25622373), CC BY 4.0) and have not been checked here.
 
 ## Checked in the review of issue #3611 (24 and 25 Dec 2026, an AI agent)
 
@@ -51,7 +70,7 @@ None found: the contributor's web search of 24 December 2026 and the catalogue's
 ## Remaining gaps
 
 - images 21-23, 33-38, 41-43, 45-47, 57 and 64-87 - blocker: not-attempted; other key pages, the contributor is working on them
-- places with no letter or a doubtful one on the six key pages - blocker: workable; the book, or more text on the same pages, would give them
+- places with no letter or a doubtful one on the key pages - blocker: workable; the printed pages of the book identified in issue #3871 give them
 - three numbers under blots (images 30 and 52) - blocker: illegible
 
 ## Escalation
@@ -59,10 +78,10 @@ None found: the contributor's web search of 24 December 2026 and the catalogue's
 - [ ] siblings: the other pages of the notebook, and catalogue 11846, 11848, 11850-11852 of the same folder
 - [n/a] clear-pages: none in the notebook
 - [x] known-keys: the two books of catalogue 11853 tried by the contributor on seven key pages; neither fits (best 10-17% of the places, chance; controls 94-96%)
-- [ ] print: the book, from the rebuilt lines (key page X: "все…", "[в]сюду", "когда", "[к]расным", "для", "[м]ного")
+- [ ] print: the book is identified (issue #3871); its pages, line by line, still have to go into the key files
 - [x] key-rebuild: six key pages, 620 places
 - [x] retry: every number looked up again in the review
 
 ## Credit
 
-Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.5 and Claude Opus 5.6: transcription, keys, readings and translations, issue #3611, CC BY 4.0. No person has compared the numbers with the scans. Catalogue entry: the maintainers' sweep of December 2026.
+Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.5 and Claude Opus 5.6: transcription, keys, readings and translations, issue #3611, CC BY 4.0. João Costa (joaocpst-code), with Antigravity (Gemini): the printed key book, issue #3871, CC BY 4.0. No person has compared the numbers with the scans. Catalogue entry: the maintainers' sweep of December 2026.

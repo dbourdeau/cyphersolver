@@ -18,7 +18,7 @@ The opening `prodno?erapiatsotso?vkpiat` agrees in 23 of 26 places with `prodnom
 
 **Key recovered from ciphertext-only.** A direct tail loss, known outer orders and trials with permuted quintets failed to produce this passage. A flexible search over column starts indicated an internal loss. Simulated annealing on Russian four-letter probabilities allowed for confusions and marginalized missing letters. Training material included Russian Wikipedia, Soviet foreign policy documents II–VI and Moscow–Berlin. An early screen also used the five-letter model below.
 
-From the 177 groups remove g23, mask g73 and g157 to five positions each, insert five unknowns between g152 and g153, then append 112 unknowns. This uses the final three digits of the indicator as the length. Of 997 positions, 870 carry letters. Each entry in `send_to_plain` gives the zero-based destination of the next transmitted block. Columns 0–8 have 39 entries, the rest 38. Columns **6 and 19 are interchangeable** because both blocks are lost. Column 8 retains only `rkiu`. Its reserve is blank too.
+From the 177 groups remove g23, mask g73 and g157 to five positions each, insert five unknowns between g152 and g153, then append 112 unknowns. This uses the final three digits of the indicator as the length. Of 997 positions, 870 carry letters. Each entry in `send_to_plain` gives the zero-based destination of the next transmitted block. Columns 0–8 have 39 entries, the rest 38. Columns 6 and 19 cannot be told apart here, because both blocks are lost; two other telegrams with the same order settle it (25 Dec 2026): column 6 is sent 25th and column 19 last (`kopp1920no750`, issue #3762; `salambo1920no513`, PR #3828). Column 8 retains only `rkiu`. Its reserve is blank too.
 
 The 26-column order and layout were saved locally before scoring rows 26–38. Deleting g22 or g24 instead can tie the fit on rows 0–25. A gap at 760 instead of 755 ties there too. The fixed layout scored 0.3052 against a best −0.0265 in 23 shuffled training refits. Across 12 neighboring layouts the best real fit scored 0.3093 against −0.0305 in 19 shuffled refits. These figures are in the saved key record. The adopted fit keeps anomalous fields blank.
 
@@ -55,7 +55,7 @@ PDF page, cipher line and group within line start at one. Coordinates are approx
 
 ## Remaining gaps
 
-- Lost tail and order of columns 6 and 19 - blocker: no-key-material. No surviving letters distinguish those two orders.
+- Lost tail - blocker: no-key-material. The order of columns 6 and 19 is known from two other telegrams, but both blocks are lost here.
 - Damaged groups and the five missing cells - blocker: illegible. The manuscript cannot fix the lost letters or exact gap location.
 - Positions 0–209, continuation of 545 and opening - blocker: needs-physical-access. The number and indicator link the wires. The missing letters and the nine-word gap after kak need a second reception or the Berlin file copy.
 - Positions 210–359, Poland and France - blocker: illegible. Four masked positions from sxwivg and the first from tuil fall here. Their letter divisions and the lost column letters leave the intervening words uncertain.

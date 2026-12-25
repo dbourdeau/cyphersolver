@@ -1,6 +1,6 @@
 # chicherin1921no324: Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 10 July 1921: SWET Radiogram Nr 324 on medical entry visas for Aleksei Rykov and family and inquiry on Mamontov's departure (CAW-WBH I.301.8.660/2 pp. 131-132, catalogue 9160)
 
-Status: read in part (strict cipher-word share `39 / 56 = 69.64%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `28`-column SWET Order `032` permutation `[1, 13, 26, 6, 16, 17, 14, 0, 7, 15, 18, 5, 8, 11, 19, 22, 4, 24, 2, 3, 12, 21, 23, 9, 25, 10, 20, 27]`; `209 / 230 = 90.9%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `39 / 56 = 69.64%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `28`-column SWET Order `032` permutation `[1, 13, 26, 6, 16, 17, 14, 0, 7, 15, 18, 5, 8, 11, 19, 22, 4, 24, 2, 3, 12, 21, 23, 9, 25, 10, 20, 27]`; `209 / 230 = 90.9%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

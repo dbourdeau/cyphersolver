@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "wolfsen1674",
+ "title": "Johan Wolfsen to Gaspar Fagel, Stockholm, 31 December 1673 / 10 January 1674: table 33",
+ "documents": [
+  {
+   "id": "scan80",
+   "read": "read",
+   "shelfmark": "NL-HaNA 3.01.18 (Fagel) inv. 365, scan 80",
+   "date": "31 December 1673 / 10 January 1674",
+   "year": 1674,
+   "country": "Netherlands",
+   "route": "Johan Wolfsen -> Gaspar Fagel",
+   "places": {
+    "from": "Stockholm",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 162,
+    "distinct": 21,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/365",
+    "image_quality": "good",
+    "notes": "By Gustav Fagerlind with Claude; all numbers compared with the image in the maintainers' review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One number for each letter; 33 at the head of a passage names the table.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The letter stands in clear in the register of incoming secret letters, NL-HaNA 1.01.02 inv. 11672, scans 45-46. Found by Brice Dudout on 23 December 2026, after the solution.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Gustav Fagerlind directed the work. Comparisons with image and register were made by AI agents.",
+  "tools": [
+   "simulated annealing over permutations, Dutch 5-grams"
+  ],
+  "models": [
+   "Claude, run by Gustav Fagerlind",
+   "Claude agents, run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "By Gustav Fagerlind with Claude: 8 of 10 runs reach the same key from the numbers alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "By Brice Dudout: the clear copy in the register confirms the reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: all numbers compared with the image; three corrected.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing on the numbers with a Dutch model. The clear copy was found afterwards and not used.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.938,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "30 of 32 cipher words; two slips of the writer.",
+  "verification": [
+   "independent clear copy"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "Not run. The clear copy in the register confirms the text."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "fagerlind",
+    "role": "new cipher with solution",
+    "note": "Transcription, key, reading and translation, with Claude; CC BY 4.0.",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3243"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "Clear copies in the register inv. 11672, and the dates.",
+    "date": "2026-12-23",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3243"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "scan80",
+    "label": "Letter of 31 December 1673 / 10 January 1674, scan 80",
+    "transcription": "transcription.txt",
+    "decryption": "texts/scan80_decryption.txt",
+    "reading": "texts/scan80_reading.md",
+    "translation": "texts/scan80_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.938,
+    "cipher_words": 32,
+    "holes": 2,
+    "floor_used": true,
+    "summary": "Wolfsen warns that the Swedish envoy leans towards the French party and may use threats, without orders, to bring about an armistice.",
+    "cipher_markup": "⟦⟧",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3243 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Four passages that complete the clear Dutch sentences around them. The two holes are slips of the writer (evenswel, gebben). A clear copy of the time confirms the text."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "The letters of wolfsen1673 have other tables of the same system. No image in the repository."
+ }
+}

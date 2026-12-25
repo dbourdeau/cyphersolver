@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "charlesii1650nicholas",
+ "title": "Charles II to Sir Edward Nicholas, Perth, 3 September 1650 (not in the catalogue): the one word printed as \"(illegible)\"",
+ "documents": [
+  {
+   "id": "charles3sep1650",
+   "read": "not read",
+   "shelfmark": "Autograph formerly among the Evelyn papers (present place not checked); Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV, pp. 194-196",
+   "date": "3 September 1650 O.S.",
+   "year": 1650,
+   "country": "United Kingdom",
+   "route": "Charles II to Sir Edward Nicholas",
+   "language": "English",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Nicholas's solution, printed by Bray, for the whole cipher text except this word",
+    "partial": true
+   },
+   "length": {
+    "tokens": 6,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/diarycorresponde41evel/page/195/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3773); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator",
+   "syllabic"
+  ],
+  "summary": "Numbers and signs made of a letter and a figure for words, syllables and letters.",
+  "symbol_kind": "digits and letters",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 6
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "found": "before attempt",
+   "used": true,
+   "where": "Nicholas's solution of the letter, printed by Bray, all but this word."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "warrofua, with Claude: key values taken from the solutions printed over other numbers of this cipher in the same volume (issue #3773).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "More word codes placed by their alphabetical position and the sense. They are marked \"placed\" in key.tsv and are not counted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the page images.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 6,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Two of the six signs are solved elsewhere in the letter; the word is proposed from them, from the order of the code and from the sense.",
+  "key_evidence": "-ers from solved signs; the sentence asks for people of the Church.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: proposed the word \"ministers\" (issue #3773).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3773"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1650",
+    "note": "Sir Edward Nicholas's solutions, printed by Bray over the numbers of other passages; they give the key values.",
+    "source": "Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "0 of 1 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "The signs 175, m9, t6 and p",
+    "blocker": "needs-physical-access",
+    "detail": "Nicholas's faded solution on the autograph would prove or disprove \"ministers\"."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "charles3sep1650",
+    "label": "Charles II, Perth, to Sir Edward Nicholas, 3 September 1650 (p. 195)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_words": 1,
+    "holes": 1,
+    "read_share": 0.0,
+    "summary": "Proposed: the villainy is that of the [ministers] of the Scottish Church and their party.",
+    "note": "1 hole in 1 cipher word: the only word."
+   }
+  ]
+ }
+}

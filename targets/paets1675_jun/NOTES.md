@@ -1,18 +1,20 @@
-# paets1675_jun: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 20 June [docketed 20 July] 1675 (catalogue 4341)
+# paets1675_jun: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 20 June 1675 (catalogue 4341)
 
-Status: read. **89 of 93 cipher words (`0.9570`)** across all four unglossed pages (`0173L–0174R`) decoded via Paets's stateful 3-alphabet numeric key (`key.tsv`, indicators `6/3/5` switching Alphabets A/B/C) plus 3 contemporarily glossed 3-digit nomenclator codes (`397` from `0172R`; `142` and `371` from 1673 sibling letters in `inv. 385`). Four holes remain: 2 unglossed 3-digit nomenclator codes (`[388]`, `[158]`, 1 occurrence each) and 2 single-letter encipherer slips (`verceerd[e]`, `at[t]entie`). Zero untranscribed unglossed pages remain, and all 176 scans (`0001–0176`) of `inv. 385` have been inspected for glosses of `158` and `388`.
+Status: read. **92 of 93 cipher words (`0.9892`)** across all four unglossed pages (`0173L–0174R`) decoded via Paets's stateful 3-alphabet numeric key (`key.tsv`, indicators `6/3/5` switching Alphabets A/B/C) plus 5 contemporarily glossed 3-digit nomenclator codes (`397` from `0172R`; `142` and `371` from sibling letters; `158` and `308` from the first copy of this letter). One hole remains, a slip of the writer (`verceerd[e]`). Zero untranscribed unglossed pages remain.
+
+**A second copy with a decipherment of the time.** Inv. 385 holds the letter twice, enciphered separately. The copy bound first (scans `0168R–0170R`) has a clerk's decipherment between the lines on every page; the copy read here (`0172R–0174R`) has it on its first page only. Jacob Houtrouw found this on 24 Dec 2026 (issue #3777), after this copy had been read here; the file `evidence_first_copy_0168R-0170R.txt` has the cipher and the clerk's words.
 
 ## Document & Provenance
 
 - **Sender:** Adriaan Paets (Dutch extraordinary ambassador in Madrid)
 - **Recipient:** Grand Pensionary Gaspar Fagel (The Hague)
-- **Date & Place:** Madrid, 20 June 1675 (signed `Madrid den 20 Junij 1675`, `A. Paets` on scan `0174R`; docketed `20 Julij 1675` on scan `0172L`)
+- **Date & Place:** Madrid, 20 June 1675 (signed `Madrid den 20 Junij 1675`, `A. Paets` on scan `0174R`; scan `0172L` has the docket of the first copy, `20: Junij 1675`, and `0176` the docket of this one, with the year written 1676; corrected in issue #3777, the first reading was "20 Julij")
 - **Archive:** Nationaal Archief (The Hague), *Raadpensionaris Fagel*, `NL-HaNA 3.01.18 inv. 385`, scans `0172–0174`
 - **Image conditions of use:** Nationaal Archief digitized archival scans are released under CC0 1.0 (Public Domain), allowing unrestricted reuse and automated analysis. No archive images are committed; linked only:
   - Scan `0172`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0172> (`0172L` = docket, no cipher; `0172R` = opening page, carries a contemporary interlinear decipherment attesting `397 = vrede` and Indicator `6 = Alphabet A`)
   - Scan `0173`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0173> (`0173L–0173R`, 100% unglossed, fully transcribed here)
   - Scan `0174`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0174> (`0174L–0174R`, 100% unglossed, fully transcribed here; lower half of `0174L` and closing of `0174R` are clear text with no cipher)
-- **Prior-print check:** Web searches returned no published edition or deciphered transcript of this despatch.
+- **Prior-print check:** Web searches returned no published edition of this despatch.
 
 ## Cipher System & Key Recovery
 
@@ -21,32 +23,30 @@ Status: read. **89 of 93 cipher words (`0.9570`)** across all four unglossed pag
   - `3` → Alphabet B (`32=a, 10=b..31=z` shifted)
   - `5` → Alphabet C (`33=a..55=z` forward)
   - Letter entries in `key.tsv` not attested in `transcription_1675-06-20.txt` are marked `unverified`.
-- **Sibling contemporary glosses:** `397` (*vrede*) is glossed on `0172R` (and `0054L`); `142` (*den Connestable van Castilien*) is glossed on `0017L`, `0044L`, `0045L`; `371` (*den Ambassadeur*) is glossed on `0019L`, `0023R`, `0024R`, `0025L`.
-- **Cipher markup (`cipher_markup`):** In `reading_1675-06-20.md`, cipher words are enclosed in `*italics*` (with resolved nomenclator codes in `*{braces}*`, each counted as 1 cipher word) and clear text is unmarked, so `cipher_words = 93`, `holes = 4`, and `read_share = 0.9570` are measured strictly over cipher words.
+- **Sibling contemporary glosses:** `397` (*vrede*) is glossed on `0172R` (and `0054L`); `142` (*den Connestable van Castilien*) is glossed on `0017L`, `0044L`, `0045L`; `371` (*Ambassadeur*) is glossed on `0019L`, `0023R`, `0024R`, `0025L`; `308` (*den Coningh van Engelandt*, `0169R`, also `0025L`, `0055L`) and `158` (*Ambassadeur van den Keyser*, `0170L`, also `0063R`) were added in issue #3777.
+- **Cipher markup (`cipher_markup`):** In `reading_1675-06-20.md`, cipher words are enclosed in `*italics*` (with resolved nomenclator codes in `*{braces}*`, each counted as 1 cipher word) and clear text is unmarked, so `cipher_words = 93`, `holes = 1`, and `read_share = 0.9892` are measured strictly over cipher words.
 
 ## Historical Significance
 
 Written as the Allies prepared for the Peace of Nijmegen congress (and just days before Paets's departure from Madrid), this despatch captures Spanish court paranoia, subsidy foot-dragging, and the diplomatic deadlock over Papal mediation:
-1. **Spanish paranoia over peace terms (`0173L–0173R`):** Paets complains that after plain talks with the Constable of Castile he is met with *verceerde propoosten* ("perverse replies") and *cleyne attentie* ("scant attention"), quoting Virgil's *Omnia tuta timent isti homines* and calling the Spanish ministers *uytmaetende ombrageus* ("exceedingly suspicious"). Another court figure (`[158]`) privately tells Paets that *"one must drag these people into their own welfare."*
+1. **Spanish paranoia over peace terms (`0173L–0173R`):** Paets complains that after plain talks with the Constable of Castile he is met with *verceerde propoosten* ("perverse replies") and *cleyne attentie* ("scant attention"), quoting Virgil's *Omnia tuta timent isti homines* and calling the Spanish ministers *uytmuntende ombrageus* ("exceedingly suspicious"). The Emperor's ambassador (`158`) tells Paets that *"one must drag these people into their own welfare."*
 2. **Danish naval subsidies (`0174L`):** Reporting Council of State foot-dragging over subsidies for the Danish naval preparations, Paets notes they will eventually agree *"slowly, just as at the outset they were dragged into most of the subsidies obtorto collo."*
 3. **Papal mediation & Nijmegen deadlock (`0174L–0174R`):** Because the Pope refused to send nuncios to Protestant Nijmegen, Paets warns that Papal mediation will delay the congress unless a Roman Catholic town in neighbouring Spanish Gelderland is designated for the Papal ministers—*"whose mediation they here will not let go for any reason in the world."*
 
 ## Transcription doubts
 
 - 14 for 13 (L07, `27,13,24,11,13,13,24,12,14`) - read: `uerceerdf` for *verceerd[e]*; checked: image, decode, transcription; encipherer wrote `14` (`f`) for `13` (`e`); counted as a hole.
-- 20 for 26 (L08, `32,26,20,13,20,26,17,13`) - read: `atnentie` for *at[t]entie*; checked: image, decode, transcription; encipherer wrote `20` (`n`) for `26` (`t`); counted as a hole.
-- 388 or 380 (R06, `aen den 371 uan ...`) - read: `388`; checked: image, decode, transcription; the decode gives no value for either 388 or 380; closely run strokes, unglossed code either way; counted as a hole.
-- 158 or 150 (R08, `Den ...`) - read: `158`; checked: image, decode, transcription; the decode gives no value for either 158 or 150; unglossed code either way; counted as a hole.
 
 ## Reading notes
 
 Observations on the reading that are not doubtful signs (moved from "Transcription doubts" by the maintainer review, round 23, 8 Dec 2026; each line says what it was checked against):
 
-- doubled article (R06, `371`) - read: `aen den {den Ambassadeur} van [388]`; checked: decode, transcription; the gloss carries its own article, so `den` is redundant; counted as read, value unaffected.
+- corrections of 25 Dec 2026 (issue #3777): R06 308, not 388; L08 26, not 20 (*attentie*, no slip); 371 without an article; clear text *ontworpen* for `ontfangen` (drafted, not received), *konde* for `soude`, *uytmuntende* for `uytmaetende`. The review looked at 308, 158, 26, the last figure of *verkeerde* and the clerk's words for them on the first copy, and saw what the issue says.
+- verceerd[e]: the first copy has 13 (e) at the end, so the 14 here is the writer's slip.
 
 ## Remaining gaps
 
-- 2 unglossed 3-digit nomenclator codes, 2 occurrences (`388` at `R06`, `158` at `R08`) - blocker: open-codes; all 176 scans (`0001–0176`) of `inv. 385` inspected (including all glossed 1673–1675 Paets letters on `0061–0176`) and neither code appears glossed anywhere in the inventory; probable values stay holes.
+- 1 word with a slip of the writer (`verceerd[e]`, L07) - blocker: no-key-material on this copy; the first copy has the right figure.
 
 ## Escalation
 
@@ -54,8 +54,8 @@ Observations on the reading that are not doubtful signs (moved from "Transcripti
 - [x] clear-pages: accounted for every scan (`0172L` docket, `0172R` contemporarily glossed, `0173L–0174R` 100% transcribed).
 - [x] known-keys: applied Paets's Alphabets A (`6`), B (`3`), and C (`5`) from the 1673–1675 series.
 - [x] print: no published edition or decipherment found.
-- [x] key-rebuild: inspected all 176 scans (`0001–0176`) of `NL-HaNA 3.01.18 inv. 385`, including every glossed 1673–1675 Paets letter (`0064–0065`, `0071`, `0094–0095`, `0158–0167`, `0172R`); neither `158` nor `388` appears glossed anywhere in `inv. 385`. Only an offline Fagel cipher-table inventory (`1.10.29` / `3.01.18`) could resolve them.
-- [x] retry: no new glossed values for `158` or `388` were found across `inv. 385`; the reading stands at 89/93 (`0.9570`) with both codes recorded as `open-codes`.
+- [x] key-rebuild: inspected all 176 scans (`0001–0176`) of `NL-HaNA 3.01.18 inv. 385`, including every glossed 1673–1675 Paets letter (`0064–0065`, `0071`, `0094–0095`, `0158–0167`, `0172R`); this sweep missed the glossed first copy of this same letter (`0168R–0170R`), found in issue #3777.
+- [x] retry: with 308 for 388, the value of `158` and the corrected figure of *attentie* the reading stands at 92/93 (`0.9892`).
 - [ ] human-check: have a human paleographer spot-check the 459 transcribed tokens on `0173L–0174R`.
 
 ## Maintainer review (8 Dec 2026)
@@ -76,6 +76,6 @@ Observations on the reading that are not doubtful signs (moved from "Transcripti
 - Class: Read, method read with known key. The hold of round 22 is lifted: the key-rebuild step is recorded as done and the two open codes are open-codes. first_break removed (no earlier reading of the cipher is known); 'contemporary decipherment' kept, since page 0172R of this letter is glossed.
 - No person has checked the digits against the images; the second passes are AI passes with the key known.
 
-## Contributor
+## Contributors
 
-Transcribed, decoded, and prepared by **minimumnz** (<https://github.com/minimumnz>).
+Transcribed, decoded, and prepared by **minimumnz** (<https://github.com/minimumnz>). Second copy, corrections, the glossed first copy of the letter and the values of 158 and 308: Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6 and Claude Fable 5.2 (issue #3777, CC BY 4.0).

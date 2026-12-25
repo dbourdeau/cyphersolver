@@ -21,10 +21,15 @@ NEW_PLACES = {
     'Mérida': [20.967, -89.624],  # limantour1898 (Mérida, Yucatán)
     'Palma (Mozambique)': [-10.774, 40.473],  # ferreiragil1916
     'Weiden in der Oberpfalz': [49.677, 12.156],  # weiden1918
+    'Malta': [35.899, 14.514],  # mazzini1854sceberras
     'Mitterteich': [49.95, 12.244],  # weiden1918
     'Počátky': [49.260, 15.240],  # dedera1916
     'Brixen': [46.716, 11.657],  # dedera1916
+    'Königgrätz': [50.209, 15.832],  # malaise1866
+    'Karlsruhe': [49.009, 8.404],  # gronovius1807
+    'Tuxtepec, Oaxaca': [18.088, -96.125],  # delahuerta1924no134
     'Savona': [44.309, 8.477],  # fregoso1478, savona1478
+    'Leiden': [52.160, 4.497],  # marischal1737hamilton
     'Tehuacán': [18.462, -97.393],  # limantour1898
     'Lourenço Marques': [-25.966, 32.573],  # fazenda1917
     'Nova Goa': [15.499, 73.828],  # fazenda1917
@@ -36,6 +41,11 @@ NEW_PLACES = {
     'Palma, Mozambique': [-10.774, 40.473],  # palma1916
     'Gerês': [41.73, -8.162],  # rocha1916
     'Coimbra': [40.206, -8.42],  # rocha1916
+    'Bafatá': [12.172, -14.658],  # bafata1934, bafata1935
+    'Cape Verde': [14.918, -23.509],  # colonias1916 (Praia)
+    'Angola': [-8.838, 13.234],  # colonias1916 (Luanda)
+    'Macau': [22.199, 113.544],  # colonias1916
+    'Portuguese Guinea': [11.577, -15.476],  # colonias1916 (Bolama)
     'Suzana': [12.255, -16.434],  # suzana1935
     'Beja': [38.015, -7.863],  # evora1913
     'Santarém': [39.236, -8.685],  # evora1913
@@ -63,6 +73,7 @@ NEW_PLACES = {
     'San Andrés Tuxtla': [18.449, -95.213],  # delallave1911: telegram of 6 May 1911
     'Athens': [37.984, 23.728], 'Chania': [35.514, 24.018], 'Ioannina': [39.664, 20.852],  # dioikitikon1925: governors' telegrams to the Prime Minister, 1928-29
     'Alexandroupolis': [40.846, 25.874], 'Preveza': [38.957, 20.751], 'Kastoria': [40.519, 21.269], 'Heraklion': [35.339, 25.133],  # dioikitikon1925
+    'Camargo (Chihuahua)': [27.667, -105.167], 'Ciudad Jiménez': [27.13, -104.92],  # dieguez1917
     'San Luis Potosí': [22.152, -100.976],  # escontria1902: Governor Escontría's telegram of 28 Jan 1902
     'Manzanillo, Cuba': [20.343, -77.117],  # toreno1897, campos1897: telegrams of January 1897
     'Santiago de Cuba': [20.021, -75.829],  # toreno1897

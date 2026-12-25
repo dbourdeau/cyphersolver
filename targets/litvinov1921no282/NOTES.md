@@ -1,6 +1,6 @@
 # litvinov1921no282: Maxim Litvinov to Yuri Lutovinov, Moscow to Berlin, 21 June 1921: SWET Radiogram Nr 282 Repeat (Relay 426 / Nr 3900) rejecting resettlement of Montenegrins to Soviet Russia and visas for delegate Jovicevic (CAW-WBH I.301.8.660/3 p. 63, catalogue 9053)
 
-Status: read in part (strict cipher-word share `18 / 33 = 54.55%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 25-column SWET Order `097`; `120 / 136 = 88.2%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `18 / 33 = 54.55%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 25-column SWET Order `097`; `120 / 136 = 88.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

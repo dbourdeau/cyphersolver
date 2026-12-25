@@ -24,7 +24,7 @@
    "transcription": {
     "by": "llm from images",
     "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/508/download#page=42",
-    "notes": "Re-read from the native page image on 15 Dec 2026 by the write-up session (a model, which had seen the first transcription and knew the expected sense; not blind). The first pass had 145 signs, one of them the letters AS of the clear word COMPUESTAS read as 13. Three digits remain ? after the 24 Dec 2026 internal green-channel check resolved 4? to 45 (along with 68->08 and 19->18). The key was fitted on the first transcription."
+    "notes": "Re-read from the native page image on 15 Dec 2026 by the write-up session (a model, which had seen the first transcription and knew the expected sense; not blind). The first pass had 145 signs, one of them the letters AS of the clear word COMPUESTAS read as 13. Three digits remain ? after the 24 Dec 2026 internal green-channel check resolved 4? to 45 and 68 to 08 (sign 85 in 'ciento' was reverted to 19 after enlarged side-by-side comparison with clear 18 and 19 on the same page). The key was fitted on the first transcription."
    },
    "plaintext": {
     "location": [
@@ -79,7 +79,7 @@
    "Claude (write-up session, 15 Dec 2026: re-read of the digits from the image)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-15"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -111,16 +111,60 @@
    "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
    "result": "worked"
   },
-  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 141 tokens, 52 types, es-modern order 4: reading -2.668 per letter; random keys -6.275 (z 8.4); key annealed onto shuffled ciphertext best -2.364 (mean -2.547, z -1.1); annealer on the real text -2.484. Verdict: underdetermined.", "result": "partial"},
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 141 tokens, 52 types, es-modern order 4: reading -2.879 per letter; random keys -6.275 (z 8.1); key annealed onto shuffled ciphertext best -2.55 (mean -2.652, z -2.0); annealer on the real text -2.578. Verdict: underdetermined.",
+   "result": "partial"
+  },
   {
    "date": "2026-12-15",
    "kind": "transcription",
    "what": "Re-read all the digits of 5784 from the native page image (1275 x 976 px), with enlarged row crops. 144 signs; four left uncertain. Under the unchanged RDTU table the run now forms a continuous strength return: 25 battalions and 8 regiments, 142 commanding officers, 1,130 officers and 11,585 troops.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Enlarged side-by-side crop of UNM FAPECFT item 508 PDF p. 42 compared sign 85 (line 5, in 'ciento') against clear 18 (line 6 sign 113) and clear 19 (line 5 sign 76, in 'jefes'). Sign 85 matches the typewriter's 9 (closed upper bowl, straight right descender hooking left at the baseline, open lower-left quadrant) rather than 8. Reverted sign 85 from 18 back to 19 (RDTU/19 = j, giving cjento, marked [ciento] as a hole): 16 of 26 cipher words exact (61.5%, 10 holes).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 141, "types": 52, "tokens_per_type": 2.71, "score": -2.668, "nulls": {"random keys": {"n": 200, "mean": -6.275, "sd": 0.43, "max": -4.892, "z": 8.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.547, "sd": 0.109, "max": -2.364, "z": -1.1, "p": 1.0}}, "power": -2.484, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.668; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.484"},
+  "validation": {
+   "date": "2026-12-24",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 141,
+   "types": 52,
+   "tokens_per_type": 2.71,
+   "score": -2.879,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.275,
+     "sd": 0.418,
+     "max": -4.869,
+     "z": 8.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.652,
+     "sd": 0.116,
+     "max": -2.55,
+     "z": -2.0,
+     "p": 1.0
+    }
+   },
+   "power": -2.578,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -2.879; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.578"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -130,11 +174,14 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.6538,
+  "fraction_read": 0.6154,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "17 of 26 cipher words exact under the table, 9 holes, counted by replay.py from the word audit after internal green-channel scan check of 45 (revista), 08 (y) and 18 (ciento) on 24 Dec 2026 (each word once; a bracketed word is a hole).",
-  "verification": ["key confirms", "matched control"],
+  "fraction_read_source": "16 of 26 cipher words exact under the table, 10 holes, counted by replay.py from the word audit after reverting sign 85 in 'ciento' to 19 (cjento) on 24 Dec 2026 (each word once; a bracketed word is a hole).",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
   "key_evidence": "The four row starts were fitted to the training signs of 5784 alone (87 signs, first transcription); RDTU led the next row starts by 8 nats and the 58 reserved signs scored 0 of 199 shuffles. 00 has no value. The fit was made before the 15 Dec re-read, under which the unchanged table gives a continuous Spanish strength return.",
   "provenance": "contributed",
   "credits": [
@@ -158,9 +205,9 @@
     "cipher_markup": "⟦⟧",
     "summary": "Estrada reports the make-up of the Yaqui columns: twenty-five battalions and eight regiments, which passed in review with 142 commanding officers, 1,130 officers and 11,585 troops; several of these words rest on restored letters. In clear he adds which units are not counted and that the same message went to General Calles. The message is headed 'Clave Diéguez'.",
     "cipher_words": 26,
-    "holes": 9,
-    "read_share": 0.6538,
-    "note": "17 of 26 cipher words exact, 9 holes (digits typed or legible as a different letter, or too faint). The sense of every hole is clear from the words round it. Counted by replay.py.",
+    "holes": 10,
+    "read_share": 0.6154,
+    "note": "16 of 26 cipher words exact, 10 holes (digits typed or legible as a different letter, or too faint). The sense of every hole is clear from the words round it. Counted by replay.py.",
     "reading_review": {
      "grade": "B",
      "by": "Claude (write-up review)",
@@ -171,7 +218,7 @@
   ],
   "gaps": [
    {
-    "item": "5784: z (y), ochn (ocho), trdinta (treinta), ontce (once), quinientns (quinientos), cuarensa (cuarenta)",
+    "item": "5784: z (y), ochn (ocho), cjento (ciento), trdinta (treinta), ontce (once), quinientns (quinientos), cuarensa (cuarenta)",
     "blocker": "needs-physical-access",
     "detail": "the digit as read gives a wrong letter; only another copy (the sent form, or the copy to Calles) could show whose slip it is"
    },

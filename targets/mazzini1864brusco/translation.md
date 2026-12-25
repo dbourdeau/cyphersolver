@@ -51,3 +51,19 @@ The meaning of 41 is taken from Mazzini's next printed letter to Bezzi (16 Febru
 ## vmmdcccxxiii: to Ergisto Bezzi, [London], 6 June [1865]
 
 [..] If an unknown young man could be found, not under suspicion, with some gift for observation and for insurrectionary plans, who could have a pretext for staying there, artistic or other, he should be put into **Venice**, without anyone knowing and with no contact with other points inside, wholly independent and isolated. There he should for a time not look for contacts, but observe, study the ground, the placing of the troops, where the officers stay and meet, the possibility of sudden surprises, etc., on the **Arsenal** and other things. Later he would try, through one man with whom he would be put in touch, to get close to the people, boatmen and workers in the **Ars[enal]**. You understand how much a diversion could matter, any action at all there, once the movement has begun. [..]
+
+## vmmccclxxix: to Benedetto Cairoli, 26 maggio [1864]
+
+[..] The Venetians must be convinced that in the zone we have in view the positions are such as can easily be held. **Ten bands** of **fifty** are enough. [..] By the **Adriati[c]** it will be possible, with **boats or steam[ers]**, to **carry arms** to a **point** where an **armed nucleus** gathers. And so on. [..] There is only one way: very small consignments at many points, with individuals who come to the frontier to take each his own carbine. The **lower Po** can serve you. I take it you are already in touch with **Stanzani**, **dir[ector?]** of the **railwa[y]** at **Lagoscuro** [Pontelagoscuro, on the Po]. He is one of ours and can help you.
+
+## vmmcccclxv: to Vincenzo Brusco Onnis, a Milano, [Londra], 22 agosto [1864]
+
+I am very much concerned about the need to send some **first nucleus** of **vol[unteers]** at once, almost as much as about the thing itself, as a signal and a watchword to all.
+
+## vmmcccclxxvii: to Vincenzo Brusco Onnis, a Milano, [Londra], 30 agosto 1864
+
+Forty-eight hours after the first arrests they could and should at least have thrown themselves into **band[s]** in **Fr[iuli]**. They did not and will not do it now. [..] Tell me how far our people in **Ven[etia]** have been hit; what remains for a possible contact in the future; whether any **mate[r]ial** remains; in short, whatever can give useful light to see the way.
+
+## vmmdlv: to Vincenzo Brusco Onnis, a Milano, [Londra], 16 [ottobre 1864]
+
+I do not understand the business of the **printing**. Two workmen of *ours* do the job at night. And in **Gen[oa]** **Castel[...]** and a friend of his would do it. If it is done, then as to following it up you must press the good men, Men[otti], everyone, to remember that in **Friu[li]** all they need is some **leader**, and besides, the elements near the **lower Po** will go there. The important place for gathering is the country of 56 [Bezzi].

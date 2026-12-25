@@ -1,14 +1,15 @@
-# Hamel Bruyninx to Johan de Witt, Vienna, 14 February 1672, and two letters in the same cipher (Nationaal Archief 3.01.17 and 3.01.18)
+# Hamel Bruyninx to Johan de Witt, Vienna, 14 February 1672, and three letters in the same cipher (Nationaal Archief 3.01.17 and 3.01.18)
 
-Status: in progress (23 December 2026: under 80% of the cipher words are sure, and two gaps can still be worked on).
+Status: in progress (25 December 2026: 125 of 176 cipher words are sure, 71.0%, and two gaps can still be worked on).
 
-**Letter 1 read in part (18 of 26 cipher words sure); letter 2 decoded, not read (5 of 14); letter 3 has four cipher words, all sure.** Key taken from words deciphered at the time in other letters of the same volume, frozen, and tested once on a held-out page: 65 of 77 (0.844); the best of 200 shuffled alphabets gives 0.351. The numbers were then copied again by a new reader from larger images ([second copy](verification/second_copy/NOTE.md)). A letter of October 1672 with its decipherment, found afterwards, agrees with the key and gives one more word ([below](#a-second-volume-with-the-same-key-inv-274)). No person has checked the numbers or the reading.
+**Letter 1 read (25 of 26 cipher words sure; short-text floor); letter 2 decoded, not read (7 of 14); letter 3 has four cipher words, all sure; letter 4, added on 25 December 2026 (issue #3865), read in part (89 of 132).** Letters 1 and 2 were completed with issue #3863. Key taken from words deciphered at the time in other letters of the same volume, frozen, and tested once on a held-out page: 65 of 77 (0.844); the best of 200 shuffled alphabets gives 0.351. The numbers were then copied again by a new reader from larger images ([second copy](verification/second_copy/NOTE.md)). A letter of October 1672 with its decipherment, found afterwards, agrees with the key and gives one more word ([below](#a-second-volume-with-the-same-key-inv-274)). No person has checked the numbers or the reading.
 
 | | sure | probable | holes |
 |---|---|---|---|
-| 1. Bruyninx, 26 words | 18 (first copy: 14) | 3 (6) | 5 (6) |
-| 2. Van Haren, 14 words | 5 (4) | 4 (6) | 5 (4) |
-| 3. Rumpf, 4 words | 4 (0 of 3) | 0 (2) | 0 (1) |
+| 1. Bruyninx, 26 words | 25 (18 before issue #3863; first copy: 14) | 0 | 1 |
+| 2. Van Haren, 14 words | 7 (5 before issue #3863; first copy: 4) | 2 | 5 |
+| 3. Rumpf, November, 4 words | 4 (0 of 3) | 0 (2) | 0 (1) |
+| 4. Rumpf, April, 132 words | 89 | 12 | 31 |
 
 A word is sure when every figure is clear in the second copy and the frozen rule gives it letter for letter, or when its code was glossed at the time.
 
@@ -21,6 +22,7 @@ A word is sure when every figure is clear in the second copy and the frozen rule
 | 1 | Nationaal Archief, The Hague, 3.01.17 (Johan de Witt), inv. 1611, views 0026-0027 | Hamel Bruyninx, Vienna, 14 February 1672, signed; cipher on the right page of 0026 and at the head of 0027 |
 | 2 | 3.01.17, inv. 2036, view 0005 (end on 0006) | Willem van Haren, Stockholm, 6/16 January 1672, signed; seven code words and three runs of letters |
 | 3 | 3.01.18 (Gaspar Fagel), inv. 208, views 0021 and 0026 | Rumpf, Paris, 25 November 1672; one run in the letter, one in an extract in French |
+| 4 | 3.01.17, inv. 1861, scans 0011R-0012R | Rumpf, Paris, 29 April 1672, to De Witt, headed "Duplicata"; clear and cipher mixed throughout |
 | key | 3.01.17, inv. 1611, views 0028-0029, 0074-0076, 0078 | letters of Bruyninx, February and May 1672, with the decipherment written over the numbers at the time |
 | test | 3.01.17, inv. 1611, view 0092 | the same, held out |
 | check | 3.01.18 (Gaspar Fagel), inv. 274, views 0019-0020 | Hamel Bruyninx, Vienna, 27 October 1672, signed, with the decipherment written over the numbers; **already known in clear**, not counted as a letter read here |
@@ -68,7 +70,7 @@ Bruyninx's letter of 27 October 1672 is in the papers of Gaspar Fagel (3.01.18 i
 
 Eight of the twelve misses are the word *huywelyck*, which our reader wrote *huijwelijck*. With ij counted as y, a choice made after the score, it is 102 of 106.
 
-**New values.** Ten codes are sure and five probable; they are at the end of [key.tsv](key.tsv). Only one fills a hole in the letters above: **213, the Emperor**, on view 0026. The key also has 252 *keyser* from inv. 1611, so the Emperor has two numbers. Codes 222, 432, 435, 437, 791, 852 and 1148 do not occur here. 974 stands here without a gloss.
+**New values.** Ten codes are sure and five probable; they are at the end of [key.tsv](key.tsv). Only one fills a hole in the letters above: **213, the Emperor**, on view 0026. (The key once had 252 *keyser* from inv. 1611 too; that was a misreading of 213, issue #3863.) Codes 222, 432, 435, 437, 791, 852 and 1148 do not occur here. 974 stands here without a gloss.
 
 **What it says.** The secret conditions of the Duke of York's marriage are said to include leaving the party of France for that of Spain and the House of Austria, or at least great hope is given that England can be brought to it once the marriage is concluded. The Emperor's ratification of the treaty made in The Hague is to be expected soon, and a good number of soldiers, foot and horse, will be sent into the Empire. The full text as two readers copied it is in [page_C.txt](verification/inv274/page_C.txt) and [page_D.txt](verification/inv274/page_D.txt). Whether it is in print was not searched.
 
@@ -82,9 +84,20 @@ In Rumpf's letters the larger image shows the opening numbers. 12 (m) gives *Fra
 
 ## What the letter says
 
-France attacked the Republic in the spring of 1672. In February Bruyninx tells De Witt that guarding the Rhine matters as much to the Republic as guarding the Spanish Netherlands, that an alliance with the Empire is needed, and that one prince, code 222, should be assured against a sudden attack; the States should make an offer to him and to the Emperor (213); his mind can be sounded through the Baron van Schonborn, then in Vienna. The glosses of 222 begin with "Chur"; the second word could not be read. Rumpf's letter calls Schonborn the envoy of the Elector of Mainz, so 222 is perhaps that Elector. Code 852 stands between 842 *dispositie* and 898 *goede*, and the sentence wants *een*. Both are our guesses and are not used in the counts.
+France attacked the Republic in the spring of 1672. In February Bruyninx tells De Witt that guarding the Rhine matters as much to the Republic as guarding the Spanish Netherlands, that an alliance with the Empire is needed, and that the Elector of Mainz (222) should be assured against a sudden attack; the States should make an offer to him and to the Emperor (213); his mind can be sounded through the Baron van Schonborn, then in Vienna. 222 is glossed "Chur: Ments" six times in Bruyninx's next letter, of 21 February 1672 (inv. 1611, 0028R and 0029L), which begins by summing up this one; the Elector was then Johann Philipp von Schönborn. 852 is glossed *een* in six places in inv. 1611, 1865 and 1867. Both were found by Jacob Houtrouw (issue #3863); before, they stood here as guesses outside the count.
 
 Rumpf writes that he knows the character and the intrigues of the French court well enough to make use of them. The extract from Strasbourg, 16 November 1672, complains of the night attack that burned part of the town's bridge over the Rhine.
+
+## Letter 4: Rumpf, Paris, 29 April 1672 (issue #3865)
+
+Christiaan Constantijn Rumpf, secretary of the embassy, was alone in Paris after the ambassador had left. The sheet is headed "Duplicata"; the first copy is not in the volume. Found and read with this key by Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6, on 24 December 2026. No decipherment stands on it.
+
+- **Key.** The writer sets 14 once at the start and 24 in line 11R15; nothing else is assumed. Thirteen of the 35 code numbers have a value from glosses on other letters of De Witt's papers (`key.tsv`).
+- **Count.** 566 numbers. 89 of 132 cipher words are sure (67.4%); 12 more have a slip of the writer (a letter left out or wrong), 101 of 132 with them (76.5%); 31 are 22 codes without a value. The spelled words are read to the end; most sentences on the fleet have a code open.
+- **What it says.** Rumpf had sent someone in secret to the ports and passes on letters from La Rochelle: the French ships are ready but short of sailors, and the crews are afraid that they will not get on with the English. A squadron under Chasteaurenaut is to cruise off Spain, one under De la Barre to guard the coast. Eighteen thousand copies of the French King's placard have been printed in Dutch. The army is more than sixty thousand men. The postscript says that the blow is not meant for Maastricht but for Wesel or a post on the IJssel.
+- **Guesses, not counted.** The book is alphabetical, so the sense and the neighbours suggest 1087 *schepen van oorlogh*, 815 *custen*, 863 *esquadre*, 765 *branders*, 769 *canael*. They stay open.
+- **Checks.** The copy was made twice by the same reader, who knew the rule. The review recomputed every word from the rule (all 132 divide as the reading does) and looked at three places on the scans (the lines of 11R, the glosses of 851 and 1191). No person has checked it.
+- **Not found in print or in clear:** *Brieven aan Johan de Witt* II (1922) and the register of secret letters of 1672 (1.01.02 inv. 11670), by the contributor.
 
 ## Who read it before
 
@@ -92,17 +105,18 @@ Rumpf writes that he knows the character and the intrigues of the French court w
 - **This repository** (origin/main e90beef2, 23 Dec 2026): nothing on Bruyninx 1672, inv. 1611 or inv. 2036 in catalogue, leads, targets, pull requests or issues. `research/sweep_2026-11-11_dutch_oai/na_hits.jsonl`: no line for these numbers. Neighbouring lines in 3.01.18 (Fagel): line 4073, inv. 364, letters of Willem van Haren from Sweden, "Een missive uit 1672 gedeeltelijk in cijfercode"; line 4075, inv. 274-278, letters of Hamel Bruyninx: one of these, in inv. 274, is used above. Inv. 364 was opened afterwards: its cipher letter of 21/31 August 1672 is in another system, that of [wolfsen1673](../wolfsen1673/NOTES.md), and gives no value for the words left open in letter 2. Rumpf: PR #3322 and issue #3244 are letters from Stockholm, 1674-1675, in another volume.
 - **DECODE**, public list, 23 Dec 2026: "Bruyninx" and "Hamel" give only R2802 (1721) for this family; "Bruynincx", "Haren" and "Meerman" nothing; "Rumpf" only keys of 1574 and 1743. A search by "3.01.17" and "3.01.18" returns records that do not match, so it settles nothing.
 - **Print,** searched in the machine-read text on archive.org for the envoy's name, Schonborn and Van Haren: Krämer, *De Nederlandsch-Spaansche diplomatie* (1892), names Bruyninx twice, not this letter; *Archives de la maison d'Orange-Nassau*, 2nd series, vol. V; *Brieven van Johan de Witt* (1919, a selection); Mignet, *Négociations*, vol. III: not found.
-- **Looked for, not found in machine-read text:** *Brieven aan Johan de Witt*, vol. II, ed. Fruin and Japikse (1922), the most likely place for a clear text. One attempt, 23 Dec 2026: the archive.org title search gives only *Brieven van Johan de Witt* (1919), and a web search gave no text. The volume itself was not seen.
+- ***Brieven aan Johan de Witt*, vol. II**, ed. Fruin and Japikse (1922): read in the page text at Delpher for issue #3863; it has none of the letters. The register of secret letters received in 1672 (1.01.02 inv. 11670) has other letters of Bruyninx of the same day, one with the words "door het aenwesen vanden Baron van Schonborn alhier aent hoff" in clear (scan 0184L).
 - **Not seen, and the next place to look:** *Weensche gezantschapsberichten van 1670 tot 1720*, ed. G. von Antal and J. C. H. de Pater, vol. I (1929), the printed edition of the Dutch envoys' reports from Vienna, Hamel Bruyninx among them. The Huygens Institute has it online (https://resources.huygens.knaw.nl/weenseberichten), but the site did not answer at the review of #3410.
 - **HCPortal AI register:** searched at the review of #3410, no record of Bruyninx, Van Haren or Rumpf.
 - **Not searched:** Mignet vol. IV, which covers 1672 (the site was out of service); Wicquefort; Cryptiana.
 
 ## Remaining gaps
 
-- **Clear copy** - blocker: workable; the edition of the reports from Vienna and *Brieven aan Johan de Witt* II are still to be checked.
-- **Codes 222, 432, 435, 437, 791, 852, 1148** - blocker: open-codes; no gloss, or a gloss we could not read.
-- **View 0026, passage 5 28 30 81 51** - blocker: workable; the figures are clear, the rule gives *eexm*. *met* would need setting 12 and one number less.
-- **View 0027, two groups read 69:** 64 would give *aenwesen* and *Schonborn*.
+- **Clear copy** - blocker: workable; the edition of the reports from Vienna is still to be checked, and Bruyninx's own register of outgoing letters 1670-1672 (1.02.02 inv. 5) is not scanned.
+- **Codes 432, 435, 437, 791, 1148 (letter 2)** - blocker: open-codes; no gloss found.
+- **22 codes of letter 4 (31 words)**: 274, 529, 582, 700, 738, 765, 769, 799, 815, 862, 863, 907, 908, 999, 1011, 1087, 1094, 1117, 1157, 1158, 1160, 1186 - blocker: open-codes; no gloss in the volumes of De Witt's and Fagel's papers that have glosses in this cipher (3.01.17 inv. 1611, 1861, 1865-1867; 3.01.18 inv. 274). The contributor looked through some 60 volumes at small size.
+- **12 words of letter 4 with a slip of the writer** - blocker: no-key-material; the letter meant is in [ ].
+- **View 0026, passage 5 28 30 81 51** - blocker: workable; the figures are clear, the rule gives *eexm*. *met* would need setting 12 and one number less. Issue #3863 adds that the 0 of 30 is written over another figure, and that Bruyninx writes *met* as 12 28 79 49 and 12 79 50 elsewhere; still a hole.
 - **View 0005:** the sign before *guldestern* is a capital M; only setting l gives a name.
 
 ## Escalation
@@ -110,10 +124,10 @@ Rumpf writes that he knows the character and the intrigues of the French court w
 - [x] siblings: glossed letters of inv. 1611 and one of inv. 274 give the key; the other cipher letters of inv. 274 were not compared
 - [x] clear-pages: neighbouring views of the three letters opened, no decipherment seen
 - [x] known-keys: crommon1672, heemskerck1675 and wolfsen1673 are other tables
-- [ ] print: the edition of the reports from Vienna (1929), *Brieven aan Johan de Witt* II (1922) and Mignet IV not seen
-- [ ] key-rebuild: more glossed letters of inv. 1611 could give the open codes, 222 first
+- [ ] print: the edition of the reports from Vienna (1929) and Mignet IV not seen
+- [ ] key-rebuild: more glossed letters gave 222 and 852 (issue #3863); the codes of letters 2 and 4 are still open
 - [x] retry: 213, found in inv. 274, was applied to letter 1
 
 ## Provenance and licence
 
-Images: Nationaal Archief, The Hague, not included. Transcription, key, reading and notes: Brice Dudout, with AI agents (Claude Opus), 23 December 2026. Files: [key.tsv](key.tsv), [transcription.txt](transcription.txt), [words.tsv](words.tsv), [decryption.txt](decryption.txt) and [COUNTS.json](COUNTS.json) (from scripts/decode.py), [reading_nl.md](reading_nl.md), [translation_en.md](translation_en.md), [verification/](verification/), with hashes in [SHA256SUMS](verification/SHA256SUMS).
+Images: Nationaal Archief, The Hague, not included. Transcription, key, reading and notes: Brice Dudout, with AI agents (Claude Opus), 23 December 2026. Letter 4, the completion of letter 1 and the corrections and additions to the key: Jacob Houtrouw (TheLightningCount, writing as Jake Tschakka), with Claude Opus 5.6, 24 December 2026 (issues #3863 and #3865, CC BY 4.0). Files: [key.tsv](key.tsv), [transcription.txt](transcription.txt), [words.tsv](words.tsv), [decryption.txt](decryption.txt) and [COUNTS.json](COUNTS.json) (from scripts/decode.py), [reading_nl.md](reading_nl.md), [translation_en.md](translation_en.md), [verification/](verification/), with hashes in [SHA256SUMS](verification/SHA256SUMS).
