@@ -200,7 +200,7 @@
   "types": [
    "other"
   ],
-  "summary": "Each letter is line/letter on one page of an unidentified printed book. Groups of notebook pages use different key pages; six are rebuilt (A, T, \"318\", K, X+1, X).",
+  "summary": "Each letter is line/letter on one page of a printed book (identified in issue #3871). Groups of notebook pages use different key pages; six are rebuilt (A, T, \"318\", K, X+1, X).",
   "symbol_kind": "digits",
   "word_division": "partial",
   "distinct_symbols": 80,
@@ -322,13 +322,14 @@
    ],
    "what": "Review: the 3,296 numbers of parts 2 to 6 looked up again in five key pages, same letters; 440 of 597 words on the 27 pages with no letter corrected, supplied or doubtful.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-25", "kind": "verification", "technique": ["key matching"], "what": "Issue #3871 names the printed book (Znanie miscellany, book XIII, 1906). Review: all six key pages slid along the texts of Gorky and Erastov on Wikisource; 484 of 620 places agree, scores 50 to 100 against 31 to 41 elsewhere.", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The letters of the places on six key pages were found from the numbers alone; the book is not identified.",
+  "method_basis": "The letters of the places on six key pages were found from the numbers alone. The printed book was identified afterwards, by João Costa in issue #3871.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -349,7 +350,8 @@
     "role": "solution",
     "note": "Issue #3611, with Claude Opus 5.5 and 5.6: transcription, six key pages, reading and translation; CC BY 4.0.",
     "date": "2026-12-24"
-   }
+   },
+   {"who": "joaocpst-code", "role": "key or decipherment used", "note": "Issue #3871, with Antigravity (Gemini): identified the printed key book, the Znanie miscellany, book XIII, 1906; CC BY 4.0.", "date": "2026-12-25"}
   ],
   "key_file": "key.tsv",
   "key_evidence": "A key frozen on images 24-27 gave readable text on image 28. The same person and address (Kuchevsky, Kreshchatik 14, flat 6) come out of images 39 and 56 with two different key pages, and one sender (Margar. Nik.) with three.",
