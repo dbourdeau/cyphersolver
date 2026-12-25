@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "target": "wolfenbuettel80_f105r",
+  "title": "Cipher groups in a Latin alchemical recipe on f. 105r of Wolfenbüttel Cod. Guelf. 80.4 Aug. 8° (Cat. #3897)",
+  "documents": [
+    {
+      "id": "hab_80_4_aug_8f_f105r",
+      "read": "read in part",
+      "shelfmark": "Herzog August Bibliothek Wolfenbüttel, Cod. Guelf. 80.4 Aug. 8°, f. 105r (image 00221)",
+      "date": "15th century",
+      "year": 1450,
+      "country": "Germany",
+      "language": "Latin",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 48,
+        "distinct": 13,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "HAB Wolfenbüttel digital scan 00221.jpg",
+        "corrections": 0,
+        "image_quality": "fair"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Monoalphabetic geometric/numeral-like substitution alphabet (13 signs occurring on f. 105r, drawn unchanged from the 16-sign supported key of targets/wolfenbuettel80/key.tsv).",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 13,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept",
+    "sibling_key": "targets/wolfenbuettel80/key.tsv (f. 103v German note, used unchanged)"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "targets/wolfenbuettel80/NOTES.md (already gives mercuricm, sulphurem, salem, fiat [suggested], solum, arso, sulpur)",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "nothing",
+    "tools": [
+      "control.py",
+      "replay.py"
+    ],
+    "models": [
+      "gemini-3.1-pro"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "access",
+      "what": "Downloaded full-resolution HAB scan 00221.jpg (f. 105r) and reference 00218.jpg (f. 103v).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed all 9 cipher groups (48 signs) on f. 105r at high zoom using targets/wolfenbuettel80/key.tsv sign labels, resolving L05c (soluit-ur) and checking the ambiguous 4th sign of L04b (4=e solem vs K=u solum).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "what": "Applied unchanged targets/wolfenbuettel80/key.tsv to all 48 signs on f. 105r (47/48 exact = 97.9%, 6/9 cipher words exact + 3 marked, 0 silent diffs).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "what": "Ran 5,000-trial non-circular Latin 3-gram permutation control (control.py, lang/lexicons/la.json.gz): real -8.326796 vs null -15.096576 +/- 1.343545, z = +5.04, 0/5,000 ties.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "first_break": false,
+    "method_basis": "Applied unchanged targets/wolfenbuettel80/key.tsv to full transcription of f. 105r, extending the partial reading in targets/wolfenbuettel80/NOTES.md with soluit[ur], L04b paleographic check (solem vs solum), mechanical replay, and Latin lexicon control.",
+    "key_evidence": "Unchanged key from f. 103v (targets/wolfenbuettel80/key.tsv) reproduces 47/48 signs (97.9%) on f. 105r as coherent alchemical Latin (mercurium, sulphurem, salem, fiat, solem, arso, et, soluitur, sulpur).",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "transcription.txt and reading.md: 48/48 signs mapped (47/48 exact = 97.9%; 6/9 cipher words exact + 3 marked)",
+    "fraction_read_unit": "tokens",
+    "fraction_read": 0.979,
+    "verification": [
+      "key confirms",
+      "matched control",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "key or decipherment used",
+        "note": "targets/wolfenbuettel80/key.tsv (16 supported signs from f. 103v)"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): full f. 105r transcription, soluit[ur] reading, L04b solem/solum paleographic check, replay.py, and 5,000-trial la.json.gz control."
+      }
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "Latin 3-gram LM (lang/lexicons/la.json.gz)",
+      "file": "transcription.txt",
+      "tokens": 48,
+      "types": 13,
+      "tokens_per_type": 3.692,
+      "score": -8.326796,
+      "nulls": {
+        "random_13_sign_perm": {
+          "n": 5000,
+          "mean": -15.096576,
+          "sd": 1.343545,
+          "max": -9.792782,
+          "z": 5.04,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular Latin 3-gram control using lang/lexicons/la.json.gz (0/5,000 ties)."
+    }
+  }
+}
