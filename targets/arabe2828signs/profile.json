@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "arabe2828signs",
+ "title": "Paris, BnF Arabe 2828, ff. 76v and 139r-142v: ingredients of recipes for steel, fire and smoke in a sign alphabet, in al-Aqsara'i's war manual; read in part",
+ "documents": [
+  {
+   "id": "ff76v-142v",
+   "read": "read in part",
+   "shelfmark": "Paris, Bibliotheque nationale de France, Arabe 2828, ff. 76v, 139r, 141r, 141v, 142r and 142v (Gallica btv1b11001776g, views 77, 137, 139, 140, 141)",
+   "date": "15th century (BnF catalogue)",
+   "year": "unknown",
+   "country": "unknown",
+   "language": "Arabic",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate collection",
+     "printed edition"
+    ]
+   },
+   "length": {
+    "tokens": 101,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF via openapi.bnf.fr (btv1b11001776g, from microfilm), full size",
+    "image_quality": "good",
+    "notes": "19 words, 101 signs in 30 shapes, counted by build.py; one joined sign not resolved."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "One sign for each letter: about half are abjad digits that keep some of the dots for tens and hundreds, the rest invented signs or plain single letters; used for single words inside clear recipes.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 30,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "Where the dots are left out one sign stands for two or three letters (2 = b or k, 3 = l or j, 9 = s, t or z of the emphatic letters). Alif, r, m and l have more than one sign."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "found": "after reading",
+   "used": false,
+   "where": "The words stand in letters in BL Or 3631 and, 13 of 19 seen, in the edition of 2009; found after the first reading. The signs themselves are not mentioned anywhere found."
+  },
+  "attack": "crib",
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "human_role": "Asked for a sweep of the BnF Arabic manuscripts for ciphertext and for this write-up; did not work on the signs. No person who reads Arabic has checked the readings.",
+  "tools": [
+   "build.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "The volume looked at page by page after the digits were found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "19 words copied by shape from the full-size images, twice.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "'Take of' and 'the melted' before the signs suggested sulphur; kibrit fits five places and asfar, yellow, follows at three.",
+   "result": "worked",
+   "technique": [
+    "contextual inference",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "The values read on in the magnet stone, coriander, donkeys, viper and blue.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "BL Or 3631 has all the words in letters: confirmed, and two words settled from it.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "About half of the signs recognised as abjad digits with dots for tens and hundreds.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Search extracts of the 2009 edition have 13 of the 19 words in letters; nothing found on the signs.",
+   "result": "partial"
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 100 tokens, 29 types, ar-mamluk order 4: reading -3.337 per letter; random keys -4.503 (z 3.0); key annealed onto shuffled ciphertext best -2.39 (mean -2.506, z -12.9); annealer on the real text -2.284. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-24", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 100, "types": 29, "tokens_per_type": 3.45, "score": -3.337, "nulls": {"random keys": {"n": 200, "mean": -4.503, "sd": 0.394, "max": -3.536, "z": 3.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.506, "sd": 0.064, "max": -2.39, "z": -12.9, "p": 1.0}}, "power": -2.284, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.982; polyphony 0.09; 1 unread tokens left out; annealer on the real text from random keys reached -2.284"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "No key or gloss stands in the volume; the values came from guessing sulphur, yellow and the other ingredients from the clear recipe around them, before another copy was opened. 'People' and the shrub al-kakanj came from the clear copies.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.789,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words.tsv, counted by build.py: 15 of 19 cipher words given by the key and sure; 2 more are corrected (holes by the strict count); the first word of f. 76v is a suggestion and the shrub has an unread sign",
+  "key_evidence": "The words stand in letters at the same places in another copy of the book, BL Or 3631.",
+  "verification": ["independent clear copy"],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "ff76v-142v",
+    "label": "BnF Arabe 2828, ff. 76v and 139r-142v: the hidden ingredients",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ar",
+    "cipher_words": 19,
+    "holes": 4,
+    "read_share": 0.789,
+    "reading_review": {"grade": "B", "by": "PR review of #3817 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Single words inside clear recipe sentences: each names a fitting ingredient. 15 of 19 are given by the key and sure; two are corrected, the acacia pods are a suggestion and the shrub has an unread sign. Read by a model; no person who reads Arabic."},
+    "summary": "What goes into the recipes: plant waters and a magnet for tempering steel, yellow sulphur for fire, and blue sulphur, the blood of people, donkeys' hooves and a viper's head for smokes."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Two corrected words: 'powdered' (f. 139r) and 'people' (f. 142r)",
+    "blocker": "no-key-material",
+    "detail": "Slips of the scribe: a letter left out in each, and one sign wrong in 'powdered'. Corrected and marked; both stand in letters in BL Or 3631."
+   },
+   {
+    "item": "The last letter of the first word on f. 76v",
+    "blocker": "too-short",
+    "detail": "One place; al-qaraz (acacia pods) is suggested, the other copies have al-qars or al-qard."
+   },
+   {
+    "item": "The joined sign in the name of the shrub, f. 141v",
+    "blocker": "too-short",
+    "detail": "It occurs once; the printed text gives the word as al-kakanj, winter cherry."
+   }
+  ]
+ }
+}

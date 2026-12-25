@@ -1,0 +1,253 @@
+{
+ "schema_version": 1,
+ "target": "arabe2828",
+ "title": "Paris, BnF, Arabe 2828, ff. 80v and 82v: how to pick things up at the gallop, in abjad digits without zeros, in al-Aqsara'i's war manual; read in part",
+ "documents": [
+  {
+   "id": "f82v",
+   "read": "read in part",
+   "shelfmark": "Paris, Bibliotheque nationale de France, Arabe 2828, f. 82v (Gallica btv1b11001776g, view 83, right page)",
+   "date": "15th century (BnF catalogue)",
+   "year": "unknown",
+   "country": "unknown",
+   "language": "Arabic",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate collection",
+     "printed edition"
+    ]
+   },
+   "length": {
+    "tokens": 119,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF via openapi.bnf.fr (btv1b11001776g, from microfilm), full size",
+    "image_quality": "good",
+    "notes": "31 words, 119 digits without the closing 9s; copied twice, one digit blotted."
+   }
+  },
+  {
+   "id": "f80v",
+   "read": "read in part",
+   "shelfmark": "Paris, Bibliotheque nationale de France, Arabe 2828, f. 80v (view 81, right page)",
+   "date": "15th century (BnF catalogue)",
+   "year": "unknown",
+   "country": "unknown",
+   "language": "Arabic",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate collection",
+     "printed edition"
+    ]
+   },
+   "length": {
+    "tokens": 77,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF via openapi.bnf.fr (btv1b11001776g, from microfilm), full size",
+    "image_quality": "good",
+    "notes": "19 words, 77 digits, between clear words."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyphonic"
+  ],
+  "summary": "Each letter written as its abjad number with the zeros dropped, so that nine digits stand for the 28 letters; on f. 82v a 9 also closes each word.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "notes": "Some digits on f. 82v carry dots, too irregularly to be used. On f. 80v the word end is marked only twice."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "after reading",
+   "used": false,
+   "where": "Most of the swing passage stands in letters in BL Add MS 18866 (1371), Add MS 23487 (1383), Or 3631 and the edition of 2009; the swing, the loop and the weight are left in digits or blank in all of them. Found after the first reading."
+  },
+  "attack": "published key",
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "human_role": "Asked for a sweep of the BnF Arabic manuscripts for ciphertext and for this write-up; did not work on the signs. No person who reads Arabic has checked the readings.",
+  "tools": [
+   "build.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Page flagged by the page screen of the BnF Arabic sweep and opened at full size.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Digits of ff. 82v and 80v copied from the full-size images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Abjad values with the zeros dropped, known from other volumes of the sweep, applied: words came at once.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "The letter for each digit chosen from the two to four it can stand for, by the sense.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Compared with BL Or 3631 and Add MS 23487: the same coded phrases there, the rest in letters.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "All digits copied again; compared with BL Add MS 18866 (1371): 'topped by a saddle' corrected to 'and hang in it a kid'.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "Our reading of 38 words that stand in letters in the 1371 copy: 31 match the digits exactly; 10,000 random hand-outs of the letters give 0.11 on average, 6 at most. Replaced on 25 Dec 2026 by a check on the copy's own letters.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Web in English and Arabic, search extracts of the 2009 edition: no reading of the coded phrases found. Lutful-Huq's thesis (1955) and Cox's study not seen.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "After B. Dudout's review: the 1371 copy (images 0316 and 0319) copied in full, once by the model that made the reading and once blind by a separate AI agent, in agreement on every word compared. Its own letters, put into digits, match 33 of the 42 words that stand in letters there; two verbs corrected (same digits).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The abjad values are common knowledge and the same table without zeros stands in BnF Arabe 2702; it was matched to these digits, and the letter for each digit was chosen by the sense.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.84,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words.tsv, counted by build.py: 42 of 50 words given by the table with nothing changed; 8 corrected and marked, counted as holes (README Conventions, strict count)",
+  "key_evidence": "42 of the 50 words stand in letters in the copy of 1371 (BL Add MS 18866; copy_1371.md); its letters match digit for digit in 33, against at most 6 in 10,000 random keys.",
+  "verification": [
+   "independent clear copy"
+  ],
+  "key_file": "key.tsv",
+  "validation": {
+   "verdict": "not applicable",
+   "date": "2026-12-24",
+   "notes": "a known table (abjad, zeros dropped) with two to four letters for a digit; checked against the copy of 1371 instead"
+  },
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The abjad values, common knowledge; the table without zeros is written out in BnF Arabe 2702.",
+    "date": "2026-12-24"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f82v",
+    "label": "BnF Arabe 2828, f. 82v: the swing",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_82v.md",
+    "translation": "translation_82v.md",
+    "state": "read in part",
+    "language": "ar",
+    "cipher_words": 31,
+    "holes": 5,
+    "read_share": 0.839,
+    "reading_review": {"grade": "B", "by": "PR review of #3817 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Real Arabic instructions that follow one another: a swing on four ropes, four rings, somebody to push, lean to the ground. 26 of 31 words come from the table unchanged; five have a missing, wrong or blotted digit and are marked. 'A kid' is odd in the sense but is what the digits say. Read by a model; no person who reads Arabic."},
+    "summary": "How to learn to pick things up from the ground at the gallop: a swing on four ropes, somebody to push, and what you threw down to reach for. The author says he put it in cipher to keep it from the ignorant soldiers of his time."
+   },
+   {
+    "doc": "f80v",
+    "label": "BnF Arabe 2828, f. 80v: on the horse",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_80v.md",
+    "translation": "translation_80v.md",
+    "state": "read in part",
+    "language": "ar",
+    "cipher_words": 19,
+    "holes": 3,
+    "read_share": 0.842,
+    "reading_review": {"grade": "B", "by": "PR review of #3817 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "The digit words fit the clear sentences around them: a loop on the saddle for the heel, a weight on the left side. 16 of 19 words come from the table unchanged; two lack a digit and one has digits written twice. Read by a model; no person who reads Arabic."},
+    "summary": "The same skill on the horse: a loop on the back of the saddle for the heel, and a weight on the left side against falling off to the right."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Eight words with a digit missing, wrong, blotted or written twice (five on f. 82v, three on f. 80v)",
+    "blocker": "no-key-material",
+    "detail": "Slips of the scribe on the page: the table cannot give the letter. The words are corrected and marked; seven of them stand in letters in the copy of 1371."
+   }
+  ]
+ }
+}

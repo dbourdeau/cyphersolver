@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A riding trick in cipher, BnF Arabe 2828 (al-Aqsara'i's war manual)</title>
+<meta name="description" content="A 15th-century copy of al-Aqsara'i's manual of horsemanship and war (Paris, BnF Arabe 2828) hides in digits how to learn to pick things up from the ground at the gallop." data-full="A 15th-century copy of al-Aqsara'i's manual of horsemanship and war (Paris, BnF Arabe 2828) hides in digits how to learn to pick things up from the ground at the gallop. The digits are abjad numbers without their zeros. 42 of the 50 cipher words come straight from the table and 8 are corrected; most of the text also stands in clear in a copy of 1371.">
+<link rel="stylesheet" href="style.css?v=24d6371d">
+<meta name="date" content="2026-12-24">
+<meta name="last-modified" content="2026-12-24">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/arabe2828.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/arabe2828.html">
+<meta property="og:title" content="A riding trick in cipher, BnF Arabe 2828 (al-Aqsara'i's war manual)">
+<meta property="og:description" content="A 15th-century copy of al-Aqsara'i's manual of horsemanship and war (Paris, BnF Arabe 2828) hides in digits how to learn to pick things up from the ground at the gallop.">
+<meta property="og:image" content="https://cyphersolver.com/arabe2828_lead.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"A riding trick in cipher, BnF Arabe 2828","description":"A 15th-century copy of al-Aqsara'i's manual of horsemanship and war (Paris, BnF Arabe 2828) hides in digits how to learn to pick things up from the ground at the gallop.","url":"https://cyphersolver.com/arabe2828.html","mainEntityOfPage":"https://cyphersolver.com/arabe2828.html","inLanguage":"en","image":["https://cyphersolver.com/arabe2828_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Daniel Bourdeau"}],"datePublished":"2026-12-25T04:18:30Z","dateModified":"2026-12-24"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"A riding trick in cipher, BnF Arabe 2828","item":"https://cyphersolver.com/arabe2828.html"}]}</script>
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="voynich-replicas.html"><b>Voynich replicas</b><span class="d">Twelve modern imitation pages: can you tell them from the real book?</span></a></li><li><a href="historians.html"><b>For historians</b><span class="d">Study a document and publish with us</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero op op-side"><!-- op --><div class="op-lead"><!-- /op -->
+<div class="cipherstrip" translate="no"><span lang="ar" dir="rtl" translate="no">٤١٣ ٩ ١٣١ ٩ ٣٥٥ ٩ ٣١٢٩</span><br><span lang="ar" dir="rtl" translate="no">مال الى جهه الارض</span><br>&ldquo;he leans towards the ground&rdquo;</div>
+<p class="kicker">Paris, BnF Arabe 2828 &middot; Arabic manual of horsemanship and war &middot; number cipher &middot; 15th-century copy</p>
+<h1>A riding trick in cipher, BnF Arabe 2828</h1><!-- op --><blockquote class="op-quote short" dir="auto" translate="no"><p>When he swings out he leans towards the ground</p></blockquote><!-- /op -->
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+<p class="sub">A master of horsemanship hid in digits how to learn to snatch things from the ground at full gallop, to keep it from &ldquo;the ignorant soldiers of our time&rdquo;. It starts on a swing.</p>
+<!-- op --><p class="op-verdict v-full"><b>Deciphered in full.</b> <a href="glossary.html#extkey">An existing key was matched to it</a>.</p></div><figure class="op-fig"><img class="op-side-img" src="arabe2828_lead.jpg" width="1100" height="561" decoding="async" alt="F. 82v: the question in clear, the answer in digits" fetchpriority="high"><figcaption><span class="credit">Image: Bibliothèque nationale de France, Arabe 2828 f. 82v, via Gallica (btv1b11001776g, view 83).</span></figcaption></figure><div class="op-record"><!-- /op --><p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-24">24 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#extkey" title="read after matching with key from external sources">external key matched</a> &middot; Extent: complete</p><!-- /outcome -->
+<p class="credits">Credits &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
+<!-- op --></div><!-- /op --></section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#book">The book and its secret</a><a href="#cipher">The cipher</a><a href="#reading">What the digits say</a><a href="#copies">The other copies</a><a href="#tests">How sure this is</a><a href="#open">What remains uncertain</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">External key matched &middot; partial (84% of cipher words sure)</span></p>
+<dl>
+<dt>The document</dt><dd>A handbook of horsemanship and war by Muhammad ibn &lsquo;Isa al-Aqsara&rsquo;i, who died about 1349.</dd>
+<dt>Where</dt><dd>Biblioth&egrave;que nationale de France, Arabe 2828, ff. 80v and 82v (Gallica btv1b11001776g, views 81 and 83). Not on DECODE.</dd>
+<dt>The cipher</dt><dd>Each letter is written as its number in the Arabic alphabet, without the zeros. So 2 can be 2, 20 or 200, which are three different letters.</dd>
+<dt>How it was read</dt><dd>With the common abjad letter values, choosing between the letters by the sense, then against a copy of 1371 that has most of the words in letters.</dd>
+<dt>What it says</dt><dd>Practise on a swing hung on four ropes; on the horse, use a loop on the saddle and a weight on the left side.</dd>
+<dt>Still open</dt><dd>Eight of the 50 words, where the scribe left out, blotted or miswrote a digit: they are corrected here and marked. No person who reads Arabic has checked the readings.</dd>
+</dl>
+</div>
+
+<h2 id="book"><span class="num">01</span> The book and its secret</h2>
+<p>The French library dates the volume to the 15th century and gives its title as <i>Nihayat al-sul</i>, a treatise on learning the arts of horsemanship. Its online notice calls the author unknown and does not mention a cipher. The passages compared here agree with the British Library&rsquo;s copies of al-Aqsara&rsquo;i&rsquo;s book of that name. The book teaches by question and answer. Two of the questions ask how a rider can pick up what he wants from the ground while his horse gallops, and in both answers the ordinary writing breaks off into digits.</p>
+<p>On f. 82v the author says why: &ldquo;I have put it in cipher, so that only those who have knowledge will know it, for people of knowledge stand above the others, the ignorant soldiers of our time.&rdquo;</p>
+<figure data-credit="Bibliothèque nationale de France, Arabe 2828 f. 82v, via Gallica (btv1b11001776g, view 83, right page)"><img src="arabe2828_lead.jpg" width="1100" height="561" decoding="async" alt="Two lines of Arabic writing followed by five lines made up almost wholly of Arabic digits" loading="lazy"><figcaption>F. 82v. The question and the author&rsquo;s reason, then the answer in digits, read from right to left. The 9 between the words is a divider. <span class="credit">Image: Bibliothèque nationale de France, Arabe 2828 f. 82v, via Gallica (btv1b11001776g, view 83, right page).</span></figcaption></figure>
+<p>The same volume hides the names of ingredients in its recipes with signs. That is <a href="arabe2828signs.html">a different cipher, with its own page</a>.</p>
+
+<h2 id="cipher"><span class="num">02</span> The cipher</h2>
+<p>Every Arabic letter has a number: the first ten run from 1 to 10, the next go by tens to 100 and by hundreds to 1000. These abjad values were common knowledge. Here the zeros are dropped, so nine digits have to serve for 28 letters.</p>
+<table class="kt" translate="no">
+<thead><tr><th>Digit</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead>
+<tbody><tr><th>Letters</th><td lang="ar" dir="rtl" translate="no">ا ي ق غ</td><td lang="ar" dir="rtl" translate="no">ب ك ر</td><td lang="ar" dir="rtl" translate="no">ج ل ش</td><td lang="ar" dir="rtl" translate="no">د م ت</td><td lang="ar" dir="rtl" translate="no">ه ن ث</td><td lang="ar" dir="rtl" translate="no">و س خ</td><td lang="ar" dir="rtl" translate="no">ز ع ذ</td><td lang="ar" dir="rtl" translate="no">ح ف ض</td><td lang="ar" dir="rtl" translate="no">ط ص ظ</td></tr></tbody>
+</table>
+<p>The reader has to find the word that fits: 8 2 1 3 after &ldquo;with four&rdquo; is <span lang="ar" dir="rtl" translate="no">حبال</span>, &ldquo;ropes&rdquo;. On f. 82v a 9 closes 29 of the 31 words; on f. 80v it does so only twice. A few digits carry dots, which other books use for the missing zeros, but they are too irregular here to help.</p>
+<p>The table without zeros is written out in BnF Arabe 2702, one of the books of charms on <a href="qusuny1700.html">the page about words in abjad numbers</a>.</p>
+<h3 id="atwork">The key at work</h3>
+<figure class="creveal" data-src="reveal/arabe2828.json"></figure>
+
+<h2 id="reading"><span class="num">03</span> What the digits say</h2>
+<p>In both passages the words in <strong>bold</strong> are in digits on the page.</p>
+<h3>The swing, f. 82v</h3>
+<blockquote><p>If he wants this, let him set up <strong>a swing with four ropes, and hang in it a kid or what stands in its place; and let him make four rings in it, mount it and tell somebody to push him. When he swings out he leans towards the ground and takes from it what he threw on it.</strong></p></blockquote>
+<p>Then, in clear, he raises the swing little by little to the height of a horse, and at last moves on to the horse itself.</p>
+<p>The kid is odd. The digits are 6 6 3, <span lang="ar" dir="rtl" translate="no">سخل</span>, a young goat or lamb, and the copy of 1371 has that word in letters. With one digit changed, 6 2 3, it would be <span lang="ar" dir="rtl" translate="no">سرج</span>, a saddle, which suits a practice horse better. If the author wrote &ldquo;saddle&rdquo;, the slip is older than 1371. The page keeps what is written.</p>
+<h3>On the horse, f. 80v</h3>
+<blockquote><p><strong>His saddle</strong> should have <strong>a loop in which</strong> his heel stands, <strong>on the back of his saddle</strong>, until he has learnt it &hellip; Then he does it at a walk, then at a canter, then at a gallop, and after that he <strong>leaves the loop</strong>. &hellip; If he fears that his right side will weigh him down and he will turn over, <strong>let him hang something heavy on his left side until</strong> he is balanced by it and safe from falling. The chapter above, on working <strong>the swing</strong>, is better and gives more.</p></blockquote>
+<p>The answer speaks of the swing as a chapter above. In this volume it comes two leaves later; in the copy of 1371 and in the edition it comes first.</p>
+<figure data-credit="Bibliothèque nationale de France, Arabe 2828 f. 80v, via Gallica (btv1b11001776g, view 81, right page)"><img src="arabe2828_weight.jpg" width="1100" height="224" decoding="async" alt="Three lines of Arabic; the middle one turns into digits after the first word" loading="lazy"><figcaption>F. 80v. After &ldquo;and he will turn over&rdquo; the digits give &ldquo;let him hang something heavy on his left side until&rdquo;. The looped sign is a 5. <span class="credit">Image: Bibliothèque nationale de France, Arabe 2828 f. 80v, via Gallica (btv1b11001776g, view 81, right page).</span></figcaption></figure>
+
+<h2 id="copies"><span class="num">04</span> The other copies</h2>
+<p>The reading was made first and compared afterwards. Three other copies in the British Library and the Damascus edition of 2009 have most of the swing passage in ordinary letters. All of them leave the same few phrases in digits, or blank, and none of the pages seen gives a solution.</p>
+<table>
+<thead><tr><th>Phrase</th><th>Add MS 18866 (1371)</th><th>Add MS 23487 (1383), Or 3631 (15th c.)</th><th>Edition, 2009</th></tr></thead>
+<tbody>
+<tr><td>&ldquo;a swing&rdquo;, f. 82v</td><td>blank, with digits in the margin</td><td>digits</td><td>dots</td></tr>
+<tr><td>&ldquo;a loop&rdquo;, f. 80v</td><td>digits</td><td>digits</td><td>printed as the number 9731</td></tr>
+<tr><td>&ldquo;something heavy on his left side until&rdquo;</td><td>digits</td><td>digits</td><td>dots</td></tr>
+<tr><td>&ldquo;the swing&rdquo;, f. 80v</td><td>digits</td><td>digits</td><td>dots</td></tr>
+</tbody>
+</table>
+<p>So most of this text was not lost. What the key adds are the phrases in the table, and the reading of this copy, which puts more words into digits than the others do. For the second &ldquo;loop&rdquo; the others have a different word, <span lang="ar" dir="rtl" translate="no">الاكد</span>, &ldquo;the firmer&rdquo;. In digits the two differ only in the last place, 7 or 4, so one is probably a misreading.</p>
+
+<h2 id="tests"><span class="num">05</span> How sure this is</h2>
+<p>Of the 50 words, 42 come out of the table with nothing changed. In the other eight a digit is missing, wrong, blotted or written twice, and the correction is marked in the text below.</p>
+<p>In the copy of 1371, 42 of the 50 words stand in letters at the same place. Turned into digits, its letters match this page exactly in 33. Seven of the other nine are places marked as slips here, and two are different words. (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe2828/copy_1371.md">The copy&rsquo;s own wording</a>.) When the letters were dealt out to the nine digits at random, 10,000 times over, the average was 0.11 words and the best was 6.</p>
+<p>A second copy of all the digits, made by a separate AI agent that had not seen the first, showed no real difference.</p>
+<p>The copy of 1371 also corrected one place in the earlier draft: &ldquo;topped by a saddle&rdquo; became &ldquo;and hang in it a kid&rdquo;. It also settled two verbs, &ldquo;let him make&rdquo; and &ldquo;mount&rdquo;, where the digit 1 can be either of two letters.</p>
+<p>The second maintainer, Brice Dudout, recounted the figures with Claude on 25 December 2026 and asked for the wording of the 1371 copy. That review was made with a model, without a reader of Arabic, and did not approve the reading.</p>
+
+<h2 id="open"><span class="num">06</span> What remains uncertain</h2>
+<ul>
+<li>Whether the kid is what the author meant, and which word for the &ldquo;loop&rdquo; is right at its second place.</li>
+<li>&ldquo;And takes&rdquo;, <span lang="ar" dir="rtl" translate="no">واخذ</span>, fits the digits, but the other copies have <span lang="ar" dir="rtl" translate="no">واتسع</span>, which is one digit longer.</li>
+<li><span lang="ar" dir="rtl" translate="no">مغرز</span> is taken as something the heel is stuck into, a loop or socket on the saddle; its exact shape is not described.</li>
+<li>The edition of 2009 was seen only as search extracts. A thesis with an edition and translation (Lutful-Huq, London 1955), a study by Debbie Cox and a copy of 1366 in Dublin were not seen, so an earlier solution cannot be ruled out.</li>
+</ul>
+
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>BnF Arabe 2828, f. 82v: the swing</h3>
+<p>How to learn to pick things up from the ground at the gallop: a swing on four ropes, somebody to push, and what you threw down to reach for. The author says he put it in cipher to keep it from the ignorant soldiers of his time.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe2828/transcription.txt">transcription.txt</a></p><pre translate="no"># BnF Arabe 2828, the digits as written, right to left on the page, first digit first here. / = word end added here,
+# 9/ = a 9 that closes the word on the page. ? = blotted. Dots on the digits are not copied (irregular). One line per page line.
+# { } = digits the scribe wrote twice. f. 82v is view 83 (right-hand page), f. 80v is view 81 (right-hand page). On f. 80v the words between are in clear.
+f82v.1: 1 2 3 6 8 5 9/ 2 1 2 2 7 9/ 8 2 1 3 9/ 6 1 7 3 1 /
+f82v.2: ? 1 5 1 9/ 6 6 3 9/ 1 6 9/ 4 1 9/ 1 1 6 4 9/ 4 1 1 4 5 9/ 6 1 7 4 3 9/ 8 1 5 9/
+f82v.3: 1 2 2 7 9/ 8 3 1 9/ 6 1 2 2 2 9/ 8 1 9 1 9/ 6 1 1 4 2 9/ 3 9 1 9/ 1 5 9/ 1 4 8 7 5 9/
+f82v.4: 8 1 7 1 9/ 1 5 4 8 7 9/ 4 1 3 9/ 1 3 1 9/ 3 5 5 9/ 3 1 2 9 9/ 6 1 6 7 9/
+f82v.5: 4 5 1 9/ 4 1 9/ 9 2 8 5 9/ 7 3 1 5 1 /
+f80v.1: 3 6 2 3 5 /
+f80v.2: 4 1 2 7 9/ 8 1 5 1 / 7 3 1 9/ 4 6 / 6 2 3 5 /
+f80v.3: 1 4 7 / 1 3 1 2 7 /
+f80v.4: 8 1 / 1 9 / 4 6 6 2 / 6 2 3 5 /
+f80v.5: 8 3 1 7 3 1 / 3 1 1 / 4 5 / 1 6 1 2 5 / 5 1 1 3 1 / 8 4 1 /
+f80v.6: 1 3 1 2 3 {1 2 3} 6 8 5 /</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe2828/decryption.txt">decryption.txt</a></p><pre translate="no"># The key (key.tsv) applied digit by digit: each group shows every letter the digit can stand for. Nothing chosen, nothing corrected.
+f82v.1: ايقغ بكر جلش وسخ حفض هنث | بكر ايقغ بكر بكر زعذ | حفض بكر ايقغ جلش | وسخ ايقغ زعذ جلش ايقغ
+f82v.2: ? ايقغ هنث ايقغ | وسخ وسخ جلش | ايقغ وسخ | دمت ايقغ | ايقغ ايقغ وسخ دمت | دمت ايقغ ايقغ دمت هنث | وسخ ايقغ زعذ دمت جلش | حفض ايقغ هنث
+f82v.3: ايقغ بكر بكر زعذ | حفض جلش ايقغ | وسخ ايقغ بكر بكر بكر | حفض ايقغ طصظ ايقغ | وسخ ايقغ ايقغ دمت بكر | جلش طصظ ايقغ | ايقغ هنث | ايقغ دمت حفض زعذ هنث
+f82v.4: حفض ايقغ زعذ ايقغ | ايقغ هنث دمت حفض زعذ | دمت ايقغ جلش | ايقغ جلش ايقغ | جلش هنث هنث | جلش ايقغ بكر طصظ | وسخ ايقغ وسخ زعذ
+f82v.5: دمت هنث ايقغ | دمت ايقغ | طصظ بكر حفض هنث | زعذ جلش ايقغ هنث ايقغ
+f80v.1: جلش وسخ بكر جلش هنث
+f80v.2: دمت ايقغ بكر زعذ | حفض ايقغ هنث ايقغ | زعذ جلش ايقغ | دمت وسخ | وسخ بكر جلش هنث
+f80v.3: ايقغ دمت زعذ | ايقغ جلش ايقغ بكر زعذ
+f80v.4: حفض ايقغ | ايقغ طصظ | دمت وسخ وسخ بكر | وسخ بكر جلش هنث
+f80v.5: حفض جلش ايقغ زعذ جلش ايقغ | جلش ايقغ ايقغ | دمت هنث | ايقغ وسخ ايقغ بكر هنث | هنث ايقغ ايقغ جلش ايقغ | حفض دمت ايقغ
+f80v.6: ايقغ جلش ايقغ بكر جلش ايقغ بكر جلش وسخ حفض هنث</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe2828/reading_82v.md">reading_82v.md</a></p><pre translate="no"># Reading: f. 82v, the swing
+
+Made by a model (Claude); no reader of Arabic has checked it. Cipher words are in **bold**; the rest is in clear on the page. [ ] = letters supplied or corrected here (see words.tsv). Spelling as written, without hamza; full stops added.
+
+&lt;!-- text --&gt;
+مساله كيف يفعل حتى ياخذ من الارض ما اراد وهو يركض بفرسه. الجواب قد رمزته حتى لا يعلمه الا كل من عنده علم فان اهل العلم لهم ميزه على غيرهم من الجند الجهال الذين هم في زماننا.
+
+فاذا اراد ذلك فليضع له **ارجوحه باربع حبال ويعلق [ف]يها سخل او ما يقوم مقامه ويعمل فيه اربع حلق ويركب في[ه]ا ويامر ش[خ]صا ان يدفعه فاذا اندفع مال الى جهه [ا]لار[ض] واخذ م[ن]ها ما طرحه عليها**.
+
+فاذا تفره في ذلك يرفعها قليلا قليلا حتى بقدر الفرس فاذا ايقن ذلك نقل نفسه الى الفرس.
+&lt;!-- /text --&gt;
+
+&quot;A kid&quot; (سخل) is what the digits say (6 6 3) and what the copy of 1371 has in letters. &quot;A saddle&quot; (سرج) would be 6 2 3 and would suit a practice horse better; if that is what the author wrote, the slip is older than 1371.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe2828/translation_82v.md">translation_82v.md</a></p><pre translate="no"># English translation of reading_82v.md
+
+Made by a model (Claude); not checked by a reader of Arabic. Cipher words in **bold**, words added for sense in ( ).
+
+Question: what does he do so that he can take what he wants from the ground while he gallops his horse? Answer: I have put it in cipher, so that only those who have knowledge will know it, for people of knowledge stand above the others, the ignorant soldiers of our time.
+
+If he wants this, let him set up **a swing with four ropes, and hang in it a kid or what stands in its place; and let him make four rings in it, mount it and tell somebody to push him. When he swings out he leans towards the ground and takes from it what he threw on it.**
+
+When he is skilled in that, he raises it little by little to the height of the horse, and when he is sure of it he moves on to the horse.</pre></details>
+<h3>BnF Arabe 2828, f. 80v: on the horse</h3>
+<p>The same skill on the horse: a loop on the back of the saddle for the heel, and a weight on the left side against falling off to the right.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe2828/transcription.txt">transcription.txt</a></p><pre translate="no"># BnF Arabe 2828, the digits as written, right to left on the page, first digit first here. / = word end added here,
+# 9/ = a 9 that closes the word on the page. ? = blotted. Dots on the digits are not copied (irregular). One line per page line.
+# { } = digits the scribe wrote twice. f. 82v is view 83 (right-hand page), f. 80v is view 81 (right-hand page). On f. 80v the words between are in clear.
+f82v.1: 1 2 3 6 8 5 9/ 2 1 2 2 7 9/ 8 2 1 3 9/ 6 1 7 3 1 /
+f82v.2: ? 1 5 1 9/ 6 6 3 9/ 1 6 9/ 4 1 9/ 1 1 6 4 9/ 4 1 1 4 5 9/ 6 1 7 4 3 9/ 8 1 5 9/
+f82v.3: 1 2 2 7 9/ 8 3 1 9/ 6 1 2 2 2 9/ 8 1 9 1 9/ 6 1 1 4 2 9/ 3 9 1 9/ 1 5 9/ 1 4 8 7 5 9/
+f82v.4: 8 1 7 1 9/ 1 5 4 8 7 9/ 4 1 3 9/ 1 3 1 9/ 3 5 5 9/ 3 1 2 9 9/ 6 1 6 7 9/
+f82v.5: 4 5 1 9/ 4 1 9/ 9 2 8 5 9/ 7 3 1 5 1 /
+f80v.1: 3 6 2 3 5 /
+f80v.2: 4 1 2 7 9/ 8 1 5 1 / 7 3 1 9/ 4 6 / 6 2 3 5 /
+f80v.3: 1 4 7 / 1 3 1 2 7 /
+f80v.4: 8 1 / 1 9 / 4 6 6 2 / 6 2 3 5 /
+f80v.5: 8 3 1 7 3 1 / 3 1 1 / 4 5 / 1 6 1 2 5 / 5 1 1 3 1 / 8 4 1 /
+f80v.6: 1 3 1 2 3 {1 2 3} 6 8 5 /</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe2828/decryption.txt">decryption.txt</a></p><pre translate="no"># The key (key.tsv) applied digit by digit: each group shows every letter the digit can stand for. Nothing chosen, nothing corrected.
+f82v.1: ايقغ بكر جلش وسخ حفض هنث | بكر ايقغ بكر بكر زعذ | حفض بكر ايقغ جلش | وسخ ايقغ زعذ جلش ايقغ
+f82v.2: ? ايقغ هنث ايقغ | وسخ وسخ جلش | ايقغ وسخ | دمت ايقغ | ايقغ ايقغ وسخ دمت | دمت ايقغ ايقغ دمت هنث | وسخ ايقغ زعذ دمت جلش | حفض ايقغ هنث
+f82v.3: ايقغ بكر بكر زعذ | حفض جلش ايقغ | وسخ ايقغ بكر بكر بكر | حفض ايقغ طصظ ايقغ | وسخ ايقغ ايقغ دمت بكر | جلش طصظ ايقغ | ايقغ هنث | ايقغ دمت حفض زعذ هنث
+f82v.4: حفض ايقغ زعذ ايقغ | ايقغ هنث دمت حفض زعذ | دمت ايقغ جلش | ايقغ جلش ايقغ | جلش هنث هنث | جلش ايقغ بكر طصظ | وسخ ايقغ وسخ زعذ
+f82v.5: دمت هنث ايقغ | دمت ايقغ | طصظ بكر حفض هنث | زعذ جلش ايقغ هنث ايقغ
+f80v.1: جلش وسخ بكر جلش هنث
+f80v.2: دمت ايقغ بكر زعذ | حفض ايقغ هنث ايقغ | زعذ جلش ايقغ | دمت وسخ | وسخ بكر جلش هنث
+f80v.3: ايقغ دمت زعذ | ايقغ جلش ايقغ بكر زعذ
+f80v.4: حفض ايقغ | ايقغ طصظ | دمت وسخ وسخ بكر | وسخ بكر جلش هنث
+f80v.5: حفض جلش ايقغ زعذ جلش ايقغ | جلش ايقغ ايقغ | دمت هنث | ايقغ وسخ ايقغ بكر هنث | هنث ايقغ ايقغ جلش ايقغ | حفض دمت ايقغ
+f80v.6: ايقغ جلش ايقغ بكر جلش ايقغ بكر جلش وسخ حفض هنث</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe2828/reading_80v.md">reading_80v.md</a></p><pre translate="no"># Reading: f. 80v, how to pick things up at the gallop
+
+Made by a model (Claude); no reader of Arabic has checked it. Cipher words are in **bold**; the rest is in clear on the page. [ ] = letters supplied or corrected here (see words.tsv). Spelling as written, without hamza; full stops added.
+
+&lt;!-- text --&gt;
+الجواب ان يعلم ذلك الدابه واقفه او على شكل كما تقدم ويكون **لسرجه مغرز فيها** يقف عقبه **على م[و]خ[ر] سرجه** حتى يتعلم ذلك ويعتاده ثم يتعاطاه في سير دابته ثم في تقريبه ثم في ركضه ثم **يدع الغرز** من بعد ذلك.
+
+ووجه فعل ذلك ان يتناول مقدم سرجه بيساره ويخرج رجله اليسرى من ركابه فيضع عقبه **في اص[ل] موخر سرجه** ليتمسك به ويصير اصابع رجله اليسرى من ركابه من دون وسط قدمه ويدلي يده اليمنى الى الارض ويثني ركبته اليمنى حتى يصل يده الى ما يريد حمله من الارض.
+
+وان كان يخاف من ان يثقل جنبه الايمن ويقلب **فليعلق شيا من يساره ثقيلا حتى** يعتدل به ويامن السقوط. وان الباب الذي تقدم في عمل **الارجوحه** فهو احسن واكثر فانه واصل في هذا العمل.
+&lt;!-- /text --&gt;
+
+The page has &quot;his left leg&quot; twice; the copy of 1371 (BL Add MS 18866) has &quot;his right leg&quot; the second time, and &quot;in his stirrup&quot; for &quot;from his stirrup&quot;, which the sense needs. The translation keeps the page's &quot;left&quot; and says so.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe2828/translation_80v.md">translation_80v.md</a></p><pre translate="no"># English translation of reading_80v.md
+
+Made by a model (Claude); not checked by a reader of Arabic. Cipher words in **bold**, words added for sense in ( ).
+
+Answer: he should learn this with the animal standing, or on a figure as described before (a dummy animal). **His saddle** should have **a loop in which** his heel stands, **on the back of his saddle**, until he has learnt it and is used to it. Then he does it at a walk, then at a canter, then at a gallop, and after that he **leaves the loop**.
+
+The way to do it is to take the front of his saddle in his left hand, bring his left foot out of its stirrup, and put his heel **at the base of the back of his saddle** to hold on by. The toes of his left foot (so on the page; the copy of 1371 has the right foot, which the sense needs) are in the stirrup, but not the middle of the foot. He lets his right hand down to the ground and bends his right knee until his hand reaches what he wants to lift.
+
+If he fears that his right side will weigh him down and he will turn over, **let him hang something heavy on his left side until** he is balanced by it and safe from falling. The chapter above, on working **the swing**, is better and gives more, for it is a foundation of this practice.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe2828/key.tsv">key.tsv</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/arabe2828.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>Biblioth&egrave;que nationale de France, Arabe 2828: Gallica, <a href="https://gallica.bnf.fr/ark:/12148/btv1b11001776g/f81.item">view 81</a> (f. 80v) and <a href="https://gallica.bnf.fr/ark:/12148/btv1b11001776g/f83.item">view 83</a> (f. 82v).</li>
+<li>BnF online notice on <a href="https://archivesetmanuscrits.bnf.fr/ark:/12148/cc30744f">Arabe 2828</a> (read through the Gallica manifest).</li>
+<li>British Library, through the Qatar Digital Library: <a href="https://www.qdl.qa/en/archive/81055/vdc_100000000044.0x0003ca">Add MS 18866</a> (images 0316 and 0319), <a href="https://www.qdl.qa/en/archive/81055/vdc_100073295026.0x000001">Add MS 23487</a> (0205 and 0207) and <a href="https://www.qdl.qa/en/archive/81055/vdc_100092865436.0x000001">Or 3631</a>.</li>
+<li>Al-Aqsara&rsquo;i, <i>Nihayat al-sul</i>, ed. Khalid Ahmad al-Mulla al-Suwaydi, Damascus: Dar Kanan, 2009, pp. 288, 290 and 291 (<a href="https://www.google.com/books/edition/_/8aFJAQAAIAAJ">Google Books</a>, search extracts only).</li>
+</ul>
+<p class="muted">Digits, key, readings, tests and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/arabe2828">targets/arabe2828</a>.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Daniel Bourdeau, “A riding trick in cipher, BnF Arabe 2828”, Cyphersolver, posted 24 December 2026, repository commit 42676d5c4d, https://cyphersolver.com/arabe2828.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “A riding trick in cipher, BnF Arabe 2828”, Cyphersolver, posted 24 December 2026, repository commit 42676d5c4d, https://cyphersolver.com/arabe2828.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-arabe2828,
+  author = {Daniel Bourdeau},
+  title = {A riding trick in cipher, BnF Arabe 2828},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 24 December 2026, repository commit 42676d5c4d},
+  url = {https://cyphersolver.com/arabe2828.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, December 2026 &middot; Text released under CC BY 4.0 &middot; Biblioth&egrave;que nationale de France, Arabe 2828 (Gallica btv1b11001776g)</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="ambrosiana118.html" rel="prev">&larr; Ambrosiana A 118 inf., heading undated</a><a href="arabe2828signs.html" rel="next">Secret ingredients, BnF Arabe 2828 15th century (copy) &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+arabe2828&amp;page=https%3A%2F%2Fcyphersolver.com%2Farabe2828.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=24d6371d" defer></script>
+<script src="zoom.js?v=24d6371d" defer></script>
+<script src="site.js?v=24d6371d"></script>
+</body>
+</html>
