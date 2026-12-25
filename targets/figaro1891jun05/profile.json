@@ -17,7 +17,7 @@
         "location": [
           "none"
         ],
-        "source": "No prior solution found; first break."
+        "source": "Earlier reading in Daniel Navarro Leiva's repository (13 Dec 2026), not used."
       },
       "length": {
         "tokens": 101,
@@ -58,10 +58,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
+      "exists": "online",
+      "found": "after reading",
       "used": false,
-      "where": "No prior solution found in Cyphersolver origin/main, GitHub PRs, or web searches."
+      "where": "https://github.com/Dani-Navarr0/Ciphers/blob/a887a4b5f29cdc2423fd65a88972323e50c4b7df/Solved/Le%20Figaro/1876-1900%20simple%20keys/Vendredi%205.6.1891%20-%2018910605-243S.md (committed 13 Dec 2026). Found in the maintainers' review; the contributor had not found it."
     },
     "inputs": [
       "images"
@@ -102,9 +102,9 @@
   "outcome": {
     "class": "read in part",
     "key": "partial",
-    "first_break": true,
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "Ciphertext-only recovery of a previously unknown vowel + phonetic-digit partial substitution key on Cat. 6097 (1891-06-05, 243S); 15 of 19 cipher words exact (78.95%), 4 marked telegraphic/clear-y words, 0 unmarked replay diffs, confirmed by 5,000-trial non-circular French bigram control.",
+    "first_break": false,
+    "method": "read from existing decipherment",
+    "method_basis": "Daniel Navarro Leiva published the same table and reading on 13 Dec 2026. The contributor's solution of 25 Dec 2026 is a later, separate one: ciphertext-only recovery of the vowel + phonetic-digit partial substitution key on Cat. 6097 (1891-06-05, 243S); 15 of 19 cipher words exact (78.95%), 4 marked telegraphic/clear-y words, 0 unmarked replay diffs, confirmed by 5,000-trial non-circular French bigram control.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -148,10 +148,17 @@
         "note": "Cropped and indexed the BnF Gallica facsimile."
       },
       {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "date": "2026-12-13",
+        "source": "https://github.com/Dani-Navarr0/Ciphers/blob/a887a4b5f29cdc2423fd65a88972323e50c4b7df/Solved/Le%20Figaro/1876-1900%20simple%20keys/Vendredi%205.6.1891%20-%2018910605-243S.md",
+        "note": "Earlier solution of this notice from the ciphertext alone; reads 6yz1 as vous."
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-25",
-        "note": "Transcribed, broke the key from ciphertext only, replayed, and verified Cat. 6097 with AI assistance (Gemini)."
+        "note": "Later, separate solution: transcribed, recovered the key from the ciphertext only, replayed, and verified Cat. 6097 with AI assistance (Gemini)."
       }
     ],
     "texts": [
@@ -168,6 +175,13 @@
         "cipher_words": 19,
         "holes": 4,
         "read_share": 0.789474,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3805 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Telegraphic French that reads on: sad journey, fear of being forgotten, a wish to meet and kisses. Endings are cut (trist, impace, rencontr). fous rests on a sign used once; Navarro Leiva reads vous. Agrees otherwise with that earlier reading."
+        },
         "summary": "243S. Sad journey, always afraid of being forgotten; hope for a letter soon, burning with impatience, write. They want to avoid our meeting here; would so much like to cover [you] with mad kisses everywhere. What memories! Think [of it/me] often."
       }
     ],

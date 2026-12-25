@@ -1,0 +1,267 @@
+{
+ "schema_version": 1,
+ "target": "bafata1935",
+ "title": "António Pereira Cardoso to the administration of Bafatá, Portuguese Guinea, 3 and 5 January 1935",
+ "documents": [
+  {
+   "id": "10430-089-p3",
+   "read": "read",
+   "shelfmark": "Casa Comum, INEP Guinea-Bissau, 10430.089, p. 3",
+   "date": "3 January 1935",
+   "year": 1935,
+   "country": "Guinea-Bissau",
+   "route": "Bolama -> Bafatá",
+   "places": {
+    "from": "Bolama",
+    "to": "Bafatá"
+   },
+   "language": "Portuguese",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No reading on the page; page 4 repeats the message."
+   },
+   "length": {
+    "tokens": 7,
+    "distinct": 7,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/10430-089-p3.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://casacomum.org/visualizador?cota=10430.089",
+    "image_quality": "unknown",
+    "notes": "Copy from issue #3722; the image was not seen by the maintainers."
+   }
+  },
+  {
+   "id": "10430-089-p4",
+   "read": "read",
+   "shelfmark": "Casa Comum, INEP Guinea-Bissau, 10430.089, p. 4",
+   "date": "5 January 1935",
+   "year": 1935,
+   "country": "Guinea-Bissau",
+   "route": "Bolama -> Bafatá",
+   "places": {
+    "from": "Bolama",
+    "to": "Bafatá"
+   },
+   "language": "Portuguese",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No reading on the page; one group corrected in the margin (45186s)."
+   },
+   "length": {
+    "tokens": 11,
+    "distinct": 11,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/10430-089-p4.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://casacomum.org/visualizador?cota=10430.089",
+    "image_quality": "unknown",
+    "notes": "Copy from issue #3722; the image was not seen by the maintainers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Printed Diccionario Cryptographico (Lisbon, 1890): line first, then the printed page (page 4), or both turned round with the page plus 11 (page 3).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4-5",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 18,
+   "kinds": [
+    "common words",
+    "syllables",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "sibling_key": "The same book with other page rules: evora1913, hintze1903, sabugosa1910, palma1916, rocha1916, interior1911, guine1917, fazenda1917, suzana1935.",
+  "notes": "Page 4 (5 January): the first two figures are the line, the rest is the printed page. 63167 = page 167, line 63, *Posto*. Page 3 (3 January): the first two figures are the line, turned round; the rest is the printed page plus 11, turned round. 74861: line 47; 861 → 168 - 11 = page 157, *Pagamento*."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None recorded in the catalogue; none found by the contributor.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Vincent Johansson directed the work of issue #3722.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Google Gemini via Antigravity (issue #3722)",
+   "Claude Opus 5.6 (claude-opus-5-6), review"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "By the contributor, from the images of the archive.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Page 4 uses the printed page numbers, like suzana1935, but with the line first (contributor; its eleven entries were looked up in the book in the review of 25 December 2026). Page 3 was read with the rule of September 1934 (bafata1934) in the other order: there the page is turned round and 11 is added; here 11 is added first and the sum is turned round.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "17 of 18 code groups read as sent; corrected groups are holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: the rule in a separate script gives the stated page and line for every group; 7 of the 18 different entries were already in this repository from other telegrams, and all agree; the others stand in alphabetical order between known entries. The images and these pages of the book were not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "the words come from a printed code book, not from a fitted key"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Printed code book of 1890, already known in the repository; both page rules were found by Vincent Johansson.",
+  "key_evidence": "The two pages give the same message by two different rules; 7 of the 18 entries were known here from other telegrams and agree.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.944,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "17 of 18 code groups as sent in 2 documents (strict count)",
+  "gaps": [
+   {
+    "item": "10430-089-p3: 66502",
+    "blocker": "illegible",
+    "detail": "as sent Sua; page 4 has incumbir there; a slip of the clerk or of the copy"
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Issue #3722: book, page rule, copy, readings and translations, made with Google Gemini; MIT licence.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3722"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "key or decipherment used",
+    "note": "Identified the printed code book of 1890 for other telegrams (issues #3314, #3315, #3318).",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 4536: record and description.",
+    "date": "2026-12-07"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10430-089-p3",
+    "label": "No. 9, 3 January 1935",
+    "transcription": "transcriptions/10430-089-p3.txt",
+    "decryption": "decryptions/10430-089-p3.txt",
+    "reading": "readings/10430-089-p3.md",
+    "translation": "translations/10430-089-p3.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.857,
+    "floor_used": true,
+    "cipher_words": 7,
+    "holes": 1,
+    "summary": "A trusted official should always be present when the native workers at the Corubal are paid.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3722 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A clear sentence with one hole: 66502 gives Sua where a verb is needed. Page 4 says the same in other words. The copy was not compared with the image."
+    }
+   },
+   {
+    "doc": "10430-089-p4",
+    "label": "No. 17, 5 January 1935",
+    "transcription": "transcriptions/10430-089-p4.txt",
+    "decryption": "decryptions/10430-089-p4.txt",
+    "reading": "readings/10430-089-p4.md",
+    "translation": "translations/10430-089-p4.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 11,
+    "holes": 0,
+    "summary": "The head of the post should always be present, as the Labour Code requires, when the native workers at the Corubal bridge are paid.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3722 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "One clear Portuguese sentence, and all eleven groups give their word as sent. Page 3 says the same. The copy was not compared with the image."
+    }
+   }
+  ],
+  "notes": "The images are linked, not copied."
+ }
+}

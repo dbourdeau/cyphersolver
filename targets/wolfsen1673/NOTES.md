@@ -46,7 +46,7 @@ The word above 366 is hard to read. Reader 1 had *faveur*, reader 2 *secours* wi
 
 ## The other two cipher letters in inv. 365
 
-Scans 0068 and 0080 use another table, indicator 33, with no decipherment on the page. Gustav Fagerlind solved it from the numbers alone and published key and text in issue #3243 on 22 December 2026. That work is not copied here. We had read the issue before we worked on this letter, so nothing here is an independent test of it.
+Scans 0068 and 0080 use another table, indicator 33, with no decipherment on the page. Gustav Fagerlind solved it from the numbers alone and published key and text in issue #3243 on 22 December 2026. It is filed as [wolfsen1674](../wolfsen1674/NOTES.md). We had read the issue before we worked on this letter, so nothing here is an independent test of it.
 
 Both letters are also in clear in the register of 1674, inv. 11672:
 

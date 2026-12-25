@@ -15,7 +15,7 @@ QUESNEVILLE, the name of the man who paid for the edition and kept himself hidde
 
 Each figure is a page of the same book. At the foot of that page the printer set one small capital, mostly after the number of the gathering. The second line of figures gives the order of the letters; the first line has the same eleven pages in rising order. `key.tsv` lists page, letter and Gallica view.
 
-**Two figures miss their page.** The S is on p. 529, the figure is 530, the back of the same leaf. The N is on p. 153, the figure is 160, the last page of the same gathering. The contributor saw no letter on pp. 530 and 160.
+**Three figures miss their page.** The S is on p. 529, the figure is 530, the back of the same leaf. The N is on p. 153, the figure is 160, the last page of the same gathering. The last E is on p. 283, the figure is 285; both pages belong to the same gathering. The contributor saw no letter on pp. 530 and 160. Jacob Houtrouw found the third (issue #3824): Gallica's view 294 is p. 283, because the next view is p. 284. The 3 of this type is easily read as a 5. The review of 25 December 2026 saw the two page heads.
 
 In review the figures and all eleven letters were seen on Gallica's images. We tested the division by program: it is the only way to cut line 1 into rising page numbers up to 535, and line 2 then divides into the same eleven. The reprint of 1919 has three changes that hide this.
 
