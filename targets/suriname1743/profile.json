@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "suriname1743",
- "title": "The Suriname governors' cipher, key of 1739: an inventory of 1743, a battery list of 1744 and Director Dircks's report of 1768, read with the period key sheet",
+ "title": "The Suriname governors' cipher, key of 1739: an inventory of 1743, three military papers of 1744 and Director Dircks's report of 1768, read with the period key sheet",
  "documents": [
   {
    "id": "suriname-1743",
@@ -35,13 +35,47 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans, open on the archive's site",
     "image_quality": "good",
-    "notes": "Two AI readers, the second blind (sign shapes only); differences settled on the image; the 90 words that turned on a sign pair settled by shape by a third agent; an independent AI check of the key, the mechanics and a sample of 46 words."
+    "notes": "Two AI readers, the second blind (sign shapes only); differences settled on the image; the 90 words that turned on a sign pair settled by shape by a third agent; independent AI checks of the key, the mechanics, a sample of 46 words, and of the two words snekken and rievier."
+   }
+  },
+  {
+   "id": "suriname-1744-aug",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.05.03 (Sociëteit van Suriname), inv. 274, scan 214 right",
+   "date": "18 Aug 1744",
+   "year": 1744,
+   "country": "Suriname",
+   "route": "Paramaribo -> Amsterdam",
+   "places": {
+    "from": "Paramaribo",
+    "to": "Amsterdam"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Bare cipher under the clerk's clear heading \"Ontfangen\"; no decipherment on the page and no clear copy found."
+   },
+   "length": {
+    "tokens": 315,
+    "distinct": 44,
+    "unit": "symbols",
+    "measured": true,
+    "file": "aug1744_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, open on the archive's site",
+    "image_quality": "good",
+    "notes": "Two blind AI readers; differences settled by shape on the image; every word rechecked on the image by an independent AI checker, who also made the count."
    }
   },
   {
    "id": "suriname-1744",
-   "read": "read",
-   "shelfmark": "Nationaal Archief, The Hague, 1.05.03 (Sociëteit van Suriname), inv. 274, scan 770 right (f. 745)",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 1.05.03 (Sociëteit van Suriname), inv. 274, scan 770 right (f. 745) and scan 771 left (f. 746)",
    "date": "Dec 1744",
    "year": 1744,
    "country": "Suriname",
@@ -60,8 +94,8 @@
     "partial": true
    },
    "length": {
-    "tokens": 525,
-    "distinct": 44,
+    "tokens": 960,
+    "distinct": 47,
     "unit": "symbols",
     "measured": true,
     "file": "1744_transcription.txt"
@@ -70,7 +104,41 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans, open on the archive's site",
     "image_quality": "good",
-    "notes": "Two AI readers, the second blind; settled and rechecked word by word on the image by an independent AI checker."
+    "notes": "Two AI readers per page, the second blind (scan 771: two blind readers); settled on the image; each page rechecked word by word on the image by an independent AI checker."
+   }
+  },
+  {
+   "id": "suriname-1744-nov",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 1.05.03 (Sociëteit van Suriname), inv. 274, scans 772 right and 773 left (ff. 747-748)",
+   "date": "12 Nov (year not written; bound among the papers of Dec 1744)",
+   "year": 1744,
+   "country": "Suriname",
+   "route": "Paramaribo -> Amsterdam",
+   "places": {
+    "from": "Paramaribo",
+    "to": "Amsterdam"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Bare cipher; no decipherment on the pages and no clear copy found."
+   },
+   "length": {
+    "tokens": 536,
+    "distinct": 45,
+    "unit": "symbols",
+    "measured": true,
+    "file": "nov12_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, open on the archive's site",
+    "image_quality": "good",
+    "notes": "Two blind AI readers; differences settled by shape on the image; every word rechecked on the image by an independent AI checker, who also made the count."
    }
   },
   {
@@ -136,12 +204,12 @@
   },
   "key_order": "random",
   "word_division": "kept",
-  "notes": "The key sheet \"Nieuw Secreet Alphabeth aan den Gouverneur van de Schepper versonden pr missive van 2 december 1739\" (inv. 86, scan 3; the old key on scan 2) gives 45 letter signs and 9 nomenclature signs. In the hand of 1768 y and Y (m, n), & (b, s) and E (e, c) are each used as one sign with two values (key_1739_notes.md)."
+  "notes": "The key sheet \"Nieuw Secreet Alphabeth aan den Gouverneur van de Schepper versonden pr missive van 2 december 1739\" (inv. 86, scan 3; the old key on scan 2) gives 45 letter signs and 9 nomenclature signs. In the hands of 1744 and 1768 C and E are one sign (c, e); in 1768 y and Y (m, n) and & (b, s) are also each one sign; on inv. 274 scans 214 and 771-773 the readers typed every v-like sign r, for t and d (key_1739_notes.md)."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "The key sheet survives in the same archive (inv. 86, scans 2-3), was printed by K. de Leeuw (Tijdschrift voor Zeegeschiedenis 16, 1997), used by J. Dinnissen and N. Kopal (HistoCrypt 2024) on a ciphertext of 1689, and is DECODE record 8049. The clerks glossed the first lines of 1743 and 1744. No reading of these three texts was found.",
+   "where": "The key sheet survives in the same archive (inv. 86, scans 2-3), was printed by K. de Leeuw (Tijdschrift voor Zeegeschiedenis 16, 1997), used by J. Dinnissen and N. Kopal (HistoCrypt 2024) on a ciphertext of 1689, and is DECODE record 8049. The clerks glossed the first lines of 1743 and of the Dec 1744 list. No reading of these five texts was found.",
    "found": "before attempt",
    "used": true
   },
@@ -183,13 +251,13 @@
   {
    "date": "2026-12-25",
    "kind": "transcription",
-   "what": "Andrew Beling, with AI agents: every page transcribed by two readers, the second blind, and the differences settled on the image; for 1768 two blind readers per page and settlers.",
+   "what": "Andrew Beling, with AI agents: every page transcribed by two readers, the second blind, and the differences settled on the image; for 1768 and inv. 274 scans 214 and 771-773 two blind readers per page and settlers.",
    "result": "worked"
   },
   {
    "date": "2026-12-25",
    "kind": "reading",
-   "what": "Andrew Beling, with AI agents: the key applied sign by sign; a word counted only when the key gives a Dutch word, exactly one where a merged sign leaves two values. 1743: 554 of 605 words; 1744: 116 of 122; 1768: 3278 of 3581.",
+   "what": "Andrew Beling, with AI agents: the key applied sign by sign; a word counted only when the key gives a Dutch word, exactly one where a merged sign leaves two values. 1743: 555 of 605 words; Aug 1744: 58 of 60; Dec 1744: 197 of 218; 12 Nov: 124 of 144; 1768: 3278 of 3581.",
    "result": "partial"
   },
   {
@@ -198,7 +266,31 @@
    "technique": [
     "key matching"
    ],
-   "what": "Andrew Beling, with AI agents: an independent AI checker for each document re-examined the key, reran the counts and checked samples on the image; its corrections lowered the 1768 count from 95.1% to 91.5% (frequency no longer decides between two real words) and moved several 1743 and 1744 words to holes.",
+   "what": "Andrew Beling, with AI agents: an independent AI checker for each document re-examined the key, reran the counts and checked samples on the image; its corrections lowered the 1768 count from 95.1% to 91.5% (frequency no longer decides between two real words) and moved several 1743 and 1744 words to holes. For inv. 274 scans 214 and 771-773 the checker made the strict count itself, word by word on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: a blind shape test of the two-valued sign r (t/d, inv. 274 scans 214 and 771-773), with a pass mark fixed before any crop was made (at least 90% of decided held-back signs correct, at least 85% per value, no more than 20% undecided): 17 of 17 decided correct (t 13/13, d 4/4), 7 of 24 undecided (29%). It fails on the undecided cap, so no word changed (shape_test.md). & (b/s) and E (e/c) were not testable: one-sided training, 40:1 and 18:1. y/Y (m/n) blind shape test (final crops): 29 of 40 held-back signs decided, all correct (n 19/19, m 10/10), 11 undecided (27.5%) against 20% fixed beforehand: fail, so no word changed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: the y/Y (m/n) shape rule tested again after an open change of rule (an undecided sign stays a hole; the undecided share is not a pass criterion), under a plan fixed before cropping (run3/PLAN.md, sha256 760a9d99...aa83b): 100 fresh held-back signs (50 m, 50 n) and the 201 test signs cropped anew with whole tails, a sign decided only when two new independent blind sorters agree. 86 of 100 held-back signs decided, 85 right (98.8%; n 46/46, m 39/40): pass. 188 of 201 test signs decided. r (t/d) could not be tested again (no fresh d-signs).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: the shape decisions applied to the 194 two-valued words of 1768: 161 read (read-shape, every tested y/Y sign of the word decided); 18 holes for want of a decided sign (8 with an undecided sorted sign, 5 with one sign decided and the other undecided: man twice, neemen three times; 5 joined words never cropped), 9 on & (not testable), and 6 holes against the test (neene, no word; net, neer three times and soonen, words the sentence excludes; all m taken as n). 1768: 3439 of 3581 (0.960); all five documents 4373 of 4608 (0.949).",
    "result": "worked"
   }
  ],
@@ -211,10 +303,10 @@
    "transcription"
   ],
   "first_break": false,
-  "fraction_read": 0.916,
+  "fraction_read": 0.949,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 3948 of 4308 cipher words over the three documents (1743: 554 of 605; 1744: 116 of 122; 1768: 3278 of 3581).",
+  "fraction_read_source": "count.py: 4373 of 4608 cipher words over the five documents (just under the 95% bar) (1743: 555 of 605; Aug 1744: 58 of 60; Dec 1744: 197 of 218; 12 Nov: 124 of 144; 1768: 3439 of 3581, of which 161 read by the shape of the y/Y sign in a blind test, shape_test.md).",
   "codes_open": {
    "open": 0,
    "total": 9,
@@ -229,7 +321,7 @@
   "key_file": [
    "key_1739.tsv"
   ],
-  "key_evidence": "The key is the period key sheet itself (inv. 86, scan 3), printed by De Leeuw in 1997. The clerks' glosses on the first lines of 1743 and 1744 agree with the key output; the clear inventory of 1745 (inv. 276) has the same items.",
+  "key_evidence": "The key is the period key sheet itself (inv. 86, scan 3), printed by De Leeuw in 1997. The clerks' glosses on the first lines of 1743 and of the Dec 1744 list agree with the key output; the clear inventory of 1745 (inv. 276) has the same items.",
   "credits": [
    {
     "who": "contemporary",
@@ -258,13 +350,13 @@
     "who": "ajbeling",
     "role": "new cipher",
     "date": "2026-12-25",
-    "note": "Andrew Beling, with AI agents: the three texts found"
+    "note": "Andrew Beling, with AI agents: the five texts found"
    },
    {
     "who": "ajbeling",
     "role": "transcription",
     "date": "2026-12-25",
-    "note": "Andrew Beling, with AI agents: the three texts transcribed and read with the key"
+    "note": "Andrew Beling, with AI agents: the five texts transcribed and read with the key"
    }
   ],
   "gaps": [
@@ -279,19 +371,44 @@
     "detail": "The signs are plain; the key gives the word short. No clear copy of the 1743 list is known: the incoming papers (inv. 274-278) were searched in the machine-read text."
    },
    {
-    "item": "1743: 24 words that fit no word or only by sense (trvqve, makt, cardons, havers, axten, driven, slop, kgen, vey, iyne, glatde, schgels, megr, sig, lepens, lynen, capellen, stuk twice, maalten ma (naalden in?), ien and ee for in and en, Commewyne) and rievier, which rests on a capital O not on the key sheet",
+    "item": "1743: 24 words that fit no word or only by sense (trvqve, makt, cardons, havers, axten, driven, slop, kgen, vey, iyne, glatde, schgels, megr, sig, lepens, lynen, capellen, stuk twice, maalten ma (naalden in?), ien and ee for in and en, Commewyne)",
     "blocker": "needs-physical-access",
     "detail": "A clear copy of the list would settle them; none is known. The 1745 clear inventory (inv. 276) has other figures and is not a copy."
    },
    {
-    "item": "1744: pyn twice (p-sign plain; pijn or gijn kogels), krvit (sign 5 not certain), rentrant (capital O), beurs twice (written with c for e)",
+    "item": "Dec 1744, scan 770: pyn twice (p-sign plain; pijn or gijn kogels), krvit (sign 5 not certain), beurs twice (written with c for e)",
     "blocker": "illegible",
-    "detail": "Six words. The plain count without the C/E rule is 115 of 122 (0.943)."
+    "detail": "Five words. Plain, without the C/E rule and the capital O, the page reads 115 of 122 (0.943); with them 117 of 122."
    },
    {
-    "item": "1768: 194 words where both values of a merged sign give a Dutch word (met/net 45, maar/naar 22, kan/kam 20, dan/dam 16, meer/neer 11, man/nam 11, ...)",
+    "item": "Aug 1744 and 12 Nov, and Dec 1744 scan 771: 21 words where r gives two words for t and d (de/te 9, d'/t' 4, den/ten, tegen/degen, loden/loten 2, houden/houten 2, voeten/voeden, dit/tijd, tegens de/te)",
     "blocker": "illegible",
-    "detail": "The hand does not separate m from n, or b from s, by shape. If the commoner word is taken when it is at least ten times as frequent, 125 more are read (95.0%); the rule of the count does not allow it. Only a clear copy of the report would settle them; none was found."
+    "detail": "The writer's hand on these scans does not separate t from d. Both blind readers typed every v-like sign r, and the settler kept it; on scan 770 the readers told r (t) and v (d) apart. A blind shape test (shape_test.md, 25 Dec 2026), pass mark fixed beforehand (at least 90% of decided held-back signs correct, at least 85% per value, no more than 20% undecided): 17 of 17 decided held-back signs correct (t 13/13, d 4/4), 7 of 24 undecided (29%): fail. Every d-sign these pages offer for training was used in it, so it cannot be confirmed on fresh signs. Only a clear copy of the texts would settle the words; none is known. Nothing is chosen by sense."
+   },
+   {
+    "item": "Dec 1744, scan 771: plat, tonnen twice, wissers, nieuw and ge(bruiken) need one sign changed; capiteyn lacks its t",
+    "blocker": "illegible",
+    "detail": "Each sign was checked on the image by the independent checker; the writer's slips, or shapes the scan cannot separate. No clear copy is known."
+   },
+   {
+    "item": "12 Nov: gemonteerde, bastion, nieuwe twice and in three times need one sign changed; a lone o (T) fits no word; diverse has an extra dotted stroke ([i])",
+    "blocker": "illegible",
+    "detail": "Each sign was checked on the image by the independent checker; the dot of [i] may belong to the sign before it. No clear copy is known."
+   },
+   {
+    "item": "Aug 1744: the initial C. or E. of the signature (A. C. Kulenkamp) and de/te before geweerkaamer",
+    "blocker": "illegible",
+    "detail": "The C/E sign gives both initials. The clear papers of inv. 274 and 276 (machine-read text) name the clerk \"A: C: Kulenkamp\"; that is outside evidence and is not counted. de/te: as the t/d item above."
+   },
+   {
+    "item": "1768: 24 words where y/Y gives a Dutch word with m and with n and the shape of the sign does not settle it (met/net 3, maar/naar 2, meer/neer 4, dan/dam 2, man/nam 2, neemen/meenen 3, maar+met, maar+moet, kosten+en, eevenmaatige+magt, alle+maanden, soomen/soonen 2, meene/neeme)",
+    "blocker": "illegible",
+    "detail": "The writer's hand on this scan. The blind shape test that read 161 such words (shape_test.md: plan fixed beforehand, two new blind sorters, 85 of 86 decided held-back signs right) settles none of these. 18 lack a decided sign: in 8 the one sorted sign is undecided; in 5 one sign is decided and the other undecided (man twice, neemen three times), and a sign is used only when it is decided by shape; 5 are joined words whose sign was never cropped. For 6 it decided a value that gives no word (neene) or a Dutch word the sentence excludes (net, neer three times, soonen). Those 6 are holes, listed as evidence against the test, and are not read toward the sense. Only a clear copy of the report would settle them; none was found."
+   },
+   {
+    "item": "1768: 9 words where & gives a Dutch word with b and with s (seeven/beeven, by/sy, ses/bes, selden/belden, beilen/seilen, gebeeten/geseeten, betten/setten, boeken/soeken twice)",
+    "blocker": "illegible",
+    "detail": "& could not be tested by shape: in the words where the key and the Dutch leave one value it gives s 40 times and b once, too one-sided to learn or test a split (E, e/c, likewise: 18 to 1). Only a clear copy of the report would settle them; none was found."
    },
    {
     "item": "1768: 109 words that fit no word (including six $ written like 8 in the last block, and 4 written where n is expected)",
@@ -309,26 +426,56 @@
     "translation": "1743_translation.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.916,
+    "read_share": 0.917,
     "cipher_words": 605,
-    "holes": 51,
+    "holes": 50,
     "summary": "An inventory, signed by J. W. Bird and J. H. Mosterd, of the guns, shot, powder, small arms, tools and stores in the Society's war magazine at Fort Zeelandia, and of the guns and gear on each battery of Fort Amsterdam.",
-    "note": "With the 18 one-sign corrections, 572 of 605 (0.945)."
+    "note": "With the 18 one-sign corrections, 573 of 605 (0.947). rievier rests on the capital O (read-choice)."
+   },
+   {
+    "doc": "suriname-1744-aug",
+    "label": "Report on the muskets in the armoury at Fort Zeelandia, Paramaribo 18 Aug 1744, signed A. C. Kulenkamp",
+    "transcription": "aug1744_transcription.txt",
+    "decryption": "aug1744_decryption.txt",
+    "reading": "aug1744_reading.md",
+    "translation": "aug1744_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.967,
+    "cipher_words": 60,
+    "holes": 2,
+    "summary": "176 serviceable firelocks with bayonets, 127 defective, 145 barrels, 33 numbered firelocks, 18 carbines and 20 double hooks in the armoury of Fort Zeelandia.",
+    "note": "Plain (no two-valued sign, no choice, in the word list): 36 of 60. 14 words are read through C/E or r (t/d), 5 rest on the teardrop [TL] or the capital O, 3 are period forms."
    },
    {
     "doc": "suriname-1744",
-    "label": "The mounted batteries at Fort Amsterdam, Dec 1744 (\"Notitie in cijffer geschreeven\")",
+    "label": "The mounted batteries at Fort Amsterdam, Dec 1744 (\"Notitie in cijffer geschreeven\"), scans 770 and 771",
     "transcription": "1744_transcription.txt",
     "decryption": "1744_decryption.txt",
     "reading": "1744_reading.md",
     "translation": "1744_translation.md",
     "language": "nl",
-    "state": "read",
-    "read_share": 0.951,
-    "cipher_words": 122,
-    "holes": 6,
-    "summary": "A list of the three mounted batteries of Fort Amsterdam (by the flagstaff, and two in the place d'armes by the guard), with their guns, shot and gear, sent with Governor Mauricius's letter of 27 Dec 1744.",
-    "note": "Counted read with the C/E rule of key_1739_notes.md 1 (one word, wissers); without it 115 of 122 (0.943). 24 of the 122 words are the one-sign à or nomenclature signs."
+    "state": "read in part",
+    "read_share": 0.904,
+    "cipher_words": 218,
+    "holes": 21,
+    "summary": "A list of the mounted batteries of Fort Amsterdam (by the flagstaff, two in the place d'armes by the guard, above the sluice, facing the Commewijne, and before the bridge), with their guns, shot and gear, sent with Governor Mauricius's letter of 27 Dec 1744. Two cannon cannot be used in the rainy season because they have no platform.",
+    "note": "Scan 770: 117 of 122 (115 plain; wissers through the C/E rule; rentrant on the capital O). Scan 771: 80 of 96; 9 of its 16 holes are t/d pairs of the sign r."
+   },
+   {
+    "doc": "suriname-1744-nov",
+    "label": "The mounted cannon and batteries at Fort Amsterdam and Fort Zeelandia, Paramaribo 12 Nov (year not written)",
+    "transcription": "nov12_transcription.txt",
+    "decryption": "nov12_decryption.txt",
+    "reading": "nov12_reading.md",
+    "translation": "nov12_translation.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.861,
+    "cipher_words": 144,
+    "holes": 20,
+    "summary": "The guns of each battery of Fort Amsterdam and of Fort Zeelandia by calibre, and on what carriages; spare roopaarden in the magazine destined for Fort Sommelsdijk; twelve old carriages under the carpenters' shed.",
+    "note": "Scan 772: 104 of 123; scan 773: 20 of 21. Plain: 82 of 144. 11 of the 20 holes are t/d pairs of the sign r."
    },
    {
     "doc": "suriname-1768",
@@ -338,12 +485,12 @@
     "reading": "1768_reading.md",
     "translation": "1768_translation.md",
     "language": "nl",
-    "state": "read in part",
-    "read_share": 0.915,
+    "state": "read",
+    "read_share": 0.96,
     "cipher_words": 3581,
-    "holes": 303,
+    "holes": 142,
     "summary": "Dircks answers the Directors' rescript point by point: the state of Fort Nieuw Amsterdam and the redoubts Leiden and Purmerend, trial shots across the Commewijne, why an enemy cannot come at the fort from the land side, the ships and men the colony would need in war (five or six thousand men, not 2,300), Fort Zeelandia, the barracks, the sluice and moat, a raft of meat casks, and where to put small powder magazines.",
-    "note": "Words with no merged sign: 1525 of 3581 (0.426). 77 counted words rest on a sign the settlers left between two shapes, where only one gives a word."
+    "note": "Words with no merged sign: 1525 of 3581 (0.426). 161 counted words rest on the shape of the y/Y sign, decided by two blind sorters under a rule that passed a held-back test (shape_test.md, shape_decisions.tsv); 77 rest on a sign the settlers left between two shapes, where only one gives a word."
    }
   ],
   "notes": "No images are included; the scans are open on the site of the Nationaal Archief."

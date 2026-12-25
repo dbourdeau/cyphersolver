@@ -285,7 +285,7 @@ op de battery aan de slvis:
 4 bevrs tonnen;
 
 ## 0117L
-op de battery aan de [r]ievier [?commewyne]:
+op de battery aan de rievier [?commewyne]:
 4 stuk geschut 6 pond;
 4 affuyten 6;
 705 kogels 6;
