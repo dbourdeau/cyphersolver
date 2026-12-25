@@ -1,6 +1,6 @@
 # measure_paris.py — UNE mesure sur les lignes tenues à l'écart (PROTOCOLE-PARIS.md § 5)
 import json,random
-B='/Users/bdudout/Documents/cypher/dechiffrements-europe/bl-add61574-1717/paris/'
+B='$WORK/bl-add61574-1717/paris/'
 D=json.load(open(B+'data-paris.json'));held=sorted(D['held']);L=D['L']
 tab={l.split('\t')[0]:l.split('\t')[1] for l in open(B+'table-paris.tsv').read().splitlines()[1:]}
 def key(i):

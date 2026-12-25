@@ -7,7 +7,7 @@ Une boîte = UN signe (un chiffre ; pour E1/E2, le petit groupe interlinéaire e
 Copie adaptée de cobham-1588/planche-0212/scripts/make_spec.py."""
 import json, os
 OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-D = '/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/riksarkivet-gaii-2026-11-13/img/full/'
+D = '$WORK/img/full/'
 IM = {'259': D + 'R0000791_00259.jpg', '260': D + 'R0000791_00260.jpg'}
 # Formes : chiffres ou groupes de mots SÛRS (FICHE-LECTURE-grubbe.md), jamais une cible ni un contrôle.
 # Préfixes : F = 1er chiffre d'un groupe de 259 ; S = 2e chiffre d'un groupe de 259 ; G = groupe entier de 260.

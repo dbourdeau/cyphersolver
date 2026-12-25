@@ -1,6 +1,6 @@
 # prep_paris.py — normalise R8071, R8072 (paris/) et R8073 (lot1/), retient les lignes, tire la portion tenue à l'écart (graine 22122026)
 import re,random,unicodedata,json,sys,math
-B='/Users/bdudout/Documents/cypher/dechiffrements-europe/bl-add61574-1717/'
+B='$WORK/bl-add61574-1717/'
 OUT=B+'paris/'
 NULS={'1','145','656','859','596','337','443','398','955','577','856','149'}   # « These Cyphers stand for Nothing » (R8072 P18) : exclus de la table et de la mesure
 def norm_words(t):
