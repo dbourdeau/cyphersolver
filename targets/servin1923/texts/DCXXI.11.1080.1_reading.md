@@ -4,6 +4,8 @@ Scan: https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1080/1/DCXXI.11.
 
 ⟦ ⟧ cipher, with a few clear words around it where the copy has them. {key output/reading} is a hole: a slip, a group not read, a figure doubted in both blind copies, or a word not sure; {…/?} is not read; ( ) is written in clear inside a run, and a word that begins in clear is not counted. The words are separated by us and the spelling is kept. The rest of the letter is in clear and is not given. Added on 24 Dec 2026.
 
+Collated on 25 Dec 2026 with a blind second copy (`verification/letters_1923-1926/collate_c.py`): a word whose groups differ between the two copies, or that either copy doubts, is a hole.
+
 | run | clear before | cipher | clear after |
 |---|---|---|---|
 | p1.01 | Hemos estado esperando | ⟦el movimiento de flores los dias⟧ | pasan |

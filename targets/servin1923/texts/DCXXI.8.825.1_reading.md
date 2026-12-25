@@ -2,6 +2,8 @@
 
 ⟦ ⟧ cipher, with the clear words around it. {key output/reading} is a hole: a slip, a damaged figure or a word not sure; {…/?} is not read. The words are separated by us and the spelling is kept. The rest of the letter is in clear and is not given.
 
+Pages 6, 7 and 9 were copied once only, by the agent that knew the reading; since 25 Dec 2026 their words are holes.
+
 | run | clear before | cipher | clear after |
 |---|---|---|---|
 | p1.01 | con los sres. | ⟦ocon villar esquivel⟧ | y |
@@ -26,10 +28,10 @@
 | p5.05 | es a quien corresponden | ⟦las finanzas⟧ | ; y por otra parte |
 | p5.06 | desautorizaba Ud. al señor | ⟦{ocon/ocon}⟧ | para arre- |
 | p5.07 | glar | ⟦las finanzas⟧ | y que Ud. |
-| p6.01 | visita a su casa. El señor | ⟦garza⟧ | al |
-| p6.02 | al | ⟦dape me⟧ | preguntó desde luego por Ud. |
-| p6.03 | un apoyo de parte del | ⟦gobierno de los eu⟧ | para no exponer sus capitales |
-| p7.01 | El Sr. | ⟦esquivel⟧ | me recibió con toda amabilidad |
-| p7.02 | vez que se obtuvo algo de | ⟦eu⟧ | y eso con un elevadísimo rédito |
-| p9.01 | esperar el asunto del señor | ⟦ocon⟧ | que será resuelto |
-| p9.02 | pues el del señor | ⟦villar⟧ | caso de resolverse tardará |
+| p6.01 | visita a su casa. El señor | ⟦{garza/garza}⟧ | al |
+| p6.02 | al | ⟦{dape/dape} {me/me}⟧ | preguntó desde luego por Ud. |
+| p6.03 | un apoyo de parte del | ⟦{gobierno/gobierno} {de/de} {los/los} {eu/eu}⟧ | para no exponer sus capitales |
+| p7.01 | El Sr. | ⟦{esquivel/esquivel}⟧ | me recibió con toda amabilidad |
+| p7.02 | vez que se obtuvo algo de | ⟦{eu/eu}⟧ | y eso con un elevadísimo rédito |
+| p9.01 | esperar el asunto del señor | ⟦{ocon/ocon}⟧ | que será resuelto |
+| p9.02 | pues el del señor | ⟦{villar/villar}⟧ | caso de resolverse tardará |

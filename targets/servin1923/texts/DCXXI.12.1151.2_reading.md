@@ -4,6 +4,8 @@ Scan: https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1151/2/DCXXI.12.
 
 ⟦ ⟧ cipher, with a few clear words around it where the copy has them. {key output/reading} is a hole: a slip, a group not read, a figure doubted in both blind copies, or a word not sure; {…/?} is not read; ( ) is written in clear inside a run, and a word that begins in clear is not counted. The words are separated by us and the spelling is kept. The rest of the letter is in clear and is not given. Added on 24 Dec 2026.
 
+Collated on 25 Dec 2026 with a blind second copy (`verification/letters_1923-1926/collate_c.py`): a word whose groups differ between the two copies, or that either copy doubts, is a hole.
+
 | run | clear before | cipher | clear after |
 |---|---|---|---|
 | p1.01 | que la recibas. | ⟦el fracaso⟧ | de tu ultimo viaje,lo toqué co |
@@ -19,14 +21,14 @@ Scan: https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1151/2/DCXXI.12.
 | p2.01 |  | ⟦asi se lo habia ofrecido⟧ |  |
 | p2.02 |  | ⟦la {re·u···/requiza} que hicieron nada encontraron⟧ |  |
 | p2.03 |  | ⟦malditos⟧ |  |
-| p2.04 |  | ⟦adonde {f··/fue} a parar el cargamento que me supongo⟧ |  |
+| p2.04 |  | ⟦adonde {f··/fue} a parar el cargamento que me {supongo/supongo}⟧ |  |
 | p2.05 |  | ⟦el fondo del mar⟧ |  |
-| p2.06 |  | ⟦la traicion del {primo/primo}⟧ |  |
-| p2.07 |  | ⟦del {grandismo/grandísimo} riesgo en que {ha·ias/habías}⟧ |  |
-| p2.08 |  | ⟦que {h··ia/hacía} se {··c··tr·ba/encontraba} aqui⟧ |  |
+| p2.06 |  | ⟦la {traicion/traicion} del {primo/primo}⟧ |  |
+| p2.07 |  | ⟦del {grandismo/grandísimo} {riesgo/riesgo} en que {ha·ias/habías}⟧ |  |
+| p2.08 |  | ⟦que {h··ia/hacía} {se/se} {··c··tr·ba/encontraba} aqui⟧ |  |
 | p2.09 |  | ⟦{la·/las} {m··edas/monedas} {c···/como} {p··mi·/premio} de {·u/su} infamia⟧ |  |
-| p2.10 |  | ⟦con {·odo/todo} y que es hijo de {····/?} {····/?} {···/?}⟧ |  |
+| p2.10 |  | ⟦{con/con} {·odo/todo} y que es {hijo/hijo} de {····/?} {····/?} {···/?}⟧ |  |
 | p2.11 |  | ⟦quiero y le debo tanto⟧ |  |
 | p2.12 |  | ⟦{conpañeros/compañeros} de este ingrato⟧ |  |
-| p2.13 |  | ⟦guay de los vencidos⟧ |  |
+| p2.13 |  | ⟦{guay/guay} {de/de} los vencidos⟧ |  |
 | p2.14 |  | ⟦por la razon la justicia y el derecho⟧ |  |
