@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "target": "normann1802",
+ "title": "Normann to the Duke of Württemberg, Paris, 2 February 1802 (HStA Stuttgart A 16 a Bü 716): part of a third table of the envoy, from the decipherment written between the lines",
+ "documents": [
+  {
+   "id": "1802-02-02",
+   "read": "read in part",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 716, views 1-3 (report Nr. 3)",
+   "date": "2 Feb 1802",
+   "year": 1802,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German",
+   "pages": 4,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "decipherment of the time above the cipher"
+   },
+   "length": {
+    "tokens": 116,
+    "distinct": 107,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer, Public Domain Mark 1.0, seen as screen captures; not in this repository",
+    "image_quality": "fair",
+    "notes": "Two AI copies, the gloss in sight in both: 112 of 116 groups agree. The clear German has one reader. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "Codes of two letters for words from A to E and of three letters for words from F to W, in alphabetical order; numbers up to at least 292 for letters, endings and perhaps nulls.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 107,
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 46,
+   "kinds": [
+    "common words",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 2
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "sibling_key": "No known Württemberg table applies: normann1801 (January 1801) and the Ligny table (October 1801, #3583) are ruled out; for Abel's (abel1797) too few groups have a value to tell.",
+  "notes": "The alphabetical order is that of the code words; the numbers show none."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment of the time between the lines of the letter itself. No key found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout directed the work. Claude agents viewed the bundle, copied cipher and gloss, took the values from the gloss and wrote the files. No person has checked them.",
+  "tools": [
+   "decode.py",
+   "verification/compare.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Three Württemberg tables (normann1801, normann1801ligny of #3583, abel1797) applied unchanged by a rule written beforehand, against 1000 shuffled keys each. None passes.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Code words matched with the gloss words above them: 34 sure, 12 probable. Twelve numbers under the name Winzingerode give 12 letter values, inferred by count. 47 numbers and 2 codes stay open. No held-out test: nearly all the cipher is glossed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Second copy of cipher and gloss, made without opening the first: 112 of 116 groups agree, the four others settled on the image. All 46 words are in German alphabetical order, as are the 34 sure ones alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "This repository, its pull requests and issues: nothing on this letter. DECODE, editions and the web not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "key_evidence": "Values read from the interlinear decipherment; bxs comes back with the same word; the 34 sure words are in alphabetical order. Not tested on unglossed text.",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Decipherment of the time above the groups.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1802",
+    "note": "The words above the groups. Their hand is not identified; the date is that of the letter.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1802",
+    "note": "The same words, from which the values were taken.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-24",
+    "note": "Brice Dudout, with Claude Opus agents: transcription, and values taken from the gloss."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "47 numbers without a value",
+    "blocker": "no-key-material",
+    "detail": "The gloss gives whole words and does not show the cut. Another letter in this table, or the table itself, would be needed."
+   },
+   {
+    "item": "fy, and the gloss word above 15 126 ... 136",
+    "blocker": "illegible",
+    "detail": "Two gloss words not read on the screen captures; a larger image may settle them."
+   },
+   {
+    "item": "zez, without a gloss word",
+    "blocker": "open-codes"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1802-02-02",
+    "label": "Report Nr. 3, views 2-3",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading_review": {"grade": "B", "by": "PR review of #3644 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read reading.md against the gloss and the partial key: coherent German of 1802 where the gloss is read; the end (views 2 right, line 6, and 3 left) breaks off at two gloss words not read. The text is the decipherment of the time, not a result of the key."},
+    "contemporary": "contemporary_gloss.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "summary": "Normann recommends a man in Paris with French business contacts, says he knows only the prince and is no supporter of the principles of the Estates (probable reading), refers the Duke to Count Winzingerode, and advises settling relations with France by a treaty first.",
+    "note": "Already known in clear: the text comes from the decipherment of the time. Of its 52 gloss words 43 are sure; the others are in doubt or not read; no share is given, because the words do not come from the key. The partial key alone gives a value to 63 of the 116 groups: decryption.txt is its unedited output."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No solution is claimed: the letter was deciphered at the time, between the lines. No image is reproduced."
+ }
+}

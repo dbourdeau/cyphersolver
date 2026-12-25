@@ -5,8 +5,8 @@ import json, os, random, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wmetric import load_table, load_lex, measure
 
-CS = '/Users/bdudout/Documents/Veille cyber/_shared/cyphersolver'
-T = '/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/dorffler-1686/c06/TABLE-C06.json'
+CS = '.'
+T = '$WORK/c06/TABLE-C06.json'
 lex = load_lex(sys.argv[1]); nch = int(sys.argv[2]) if len(sys.argv) > 2 else 30
 L = int(sys.argv[3]) if len(sys.argv) > 3 else 26
 table = load_table(T)

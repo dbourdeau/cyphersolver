@@ -8,7 +8,7 @@ entry 97 ("Unknown sender (Paris) to unknown recipient, 10 Jul – 8 Aug 1559"),
 unsolved on cryptiana `unsolved.htm` (Nicholas Throckmorton 1559 / John Wod 1568), together with Throckmorton's own
 letter of 10 July 1559 on the same leaves. Three systems: it now keeps **John Wood's line** only. Throckmorton's 10 July
 1559 letter in his Cipher 1 is a different cipher, with its own page ([`targets/throck1559/`](../throck1559/),
-docs/throck1559.html), and so is the marginal word-sign code on f. 32
+docs/throck1559.html), and so is the margin of f. 32 (a shorthand of the 10 July letter)
 ([`targets/throck1559margin/`](../throck1559margin/), docs/throck1559margin.html). The images (`img/`, git-ignored)
 and Bain's OCR (`bain2.txt`, git-ignored) stay here, in the main checkout `targets/wod1568/`.
 

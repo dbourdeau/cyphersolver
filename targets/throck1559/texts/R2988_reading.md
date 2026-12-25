@@ -43,4 +43,4 @@ felicite. […] Paris the tenth of [?Julii].
   calendar not seen here): ť (l. 5) = *not*, 1̲ k̲ (l. 6) = *such things*, both now in the reading as [?not] and
   [?such things]; T at the end of l. 2 = *by* with the last sign a null, now [?by]; V (l. 7) = *can* ("who can enforme")
   is the alternative to [?I] and is left out of the reading as less secure. Sense only: no letter value changes.
-- The starred insertion after *plainli* (l. 13) keys to the margin note in the separate word code (throck1559margin).
+- The starred insertion after *plainli* (l. 13) keys to the margin note, which is in the shorthand of the margin (throck1559margin).

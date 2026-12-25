@@ -1,0 +1,8 @@
+# English translation of catalogue 12128
+
+Translation by Jacob Houtrouw (writing as Jake Tschakka), with Claude, issue #3670, CC BY 4.0. It follows the full
+reading, corrected words included; `reading.md` marks them.
+
+> Continuation of number seven hundred and sixty-three, from Łapiński: …to delay the conclusion of the final peace until the end of the Silesian plebiscite. This broadly conceived campaign reaches as far as London. The Polish government [unread, 9 letters] unshakably on the basis of Soviet non-interference in the Polish-Lithuanian [unread, 6 letters], in view of the change to the preliminary treaty in the parts that amount to the Soviet government's actual renunciation of the Lithuanian-Russian treaty. In view of the agreement reached on the question of the Senate and [unread, 6 letters] of election of the head of state, elections to a new Sejm are to be expected in March. The government [unread, 4 letters] is taking steps in the Entente states to induce the Allies to recognise Latvia. The foreign minister has entrusted this to the representative at the League of Nations, Paderewski. All embassies are charged with watching closely the German-Russian and [unread, 10 letters] intrigue.
+
+Contributor’s notes: The five holes are not counted as read. Likely readings, NOT counted: "ootattzia" may be "ostaetsia" (remains; three letters changed); "modosc" may be "moduse" (the mode, Latin modus; two letters changed); "olitooskoi" ends like "litovskoi" (Lithuanian), but the letter count does not fit "i litovskoi" exactly. The "…" marks that the sentence began in no. 763. "x do x Londona": the wire has a name mark (received w) before "do" as well as around "Londona".

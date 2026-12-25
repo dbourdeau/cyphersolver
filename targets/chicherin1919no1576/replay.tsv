@@ -1,38 +1,30 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
-5	6 7 8 10	anpa	[anpra]	marked
-21	22 23 24 25 26 27 28 29	nezaehem	[nezachem]	marked
-107	108 109 110 111 112 113 114	ustupci	[ustupki]	marked
-116	117 118 119 120 121 122 123 124 125	sckitaete	[schitaete]	marked
-125	126 127 128 129 130 131 132 133 134 135 136	dopussimymi	[dopustimymi]	marked
-136	137 138 139 140	stcp	[stop]	marked
-141	142 143 144 145 146 147 148 149 150 151	eentrabalt	#	unread
-152	153 154 155 156 157 158 159 160 161 162	soobhehaet	[soobschaet]	marked
-162	163 164 165 166 167 168 169	natrosy	[matrosy]	marked
-169	170 171 172 173 174 175 176	oxiatye	#	unread
+5	6 7 8 10	anpa	#####	unread
+21	22 23 24 25 26 27 28 29	nezaehem	########	unread
+39	40 41 42 43 44 45 46	ustvpki	#######	unread
+70	71 72 73 74 75 76 77 78 79 80	zaprositte	##########	unread
+107	108 109 110 111 112 113 114	ustupci	#######	unread
+125	126 127 128 129 130 131 132 133 134 135 136	dopussimymi	###########	unread
+136	137 138 139 140	stcp	####	unread
+141	142 143 144 145 146 147 148 149 150 151	centrabalt	##########	unread
+152	153 154 155 156 157 158 159 160 161 162	soobhehaet	##########	unread
+169	170 171 172 173 174 175 176	oxiatye	#######	unread
 176	177	h	#	unread
-178	179 180 181 182 183 184 185 186 187 188 189 190 191	raskolnikonym	[raskolnikovym]	marked
-224	225 226 227 228 229 230 231 232 233 234 235	xekomenduet	[rekomenduet]	marked
-242	243 244 245 246 247 248	iossiu	[rossiu]	marked
-248	249 250 251 252 253 254 255 256 257 258 259 260 261 262	koprespondenda	[korrespondenta]	marked
-268	269 270 271 272 273 274 275	kronckl	[kronikl]	marked
-276	277 278 279 280 281 282 283 284	koppingo	[koppinga]	marked
-318	319 320 321 322 323 324 325 326 327 328 329 330	pokushacmsia	[pokushaemsia]	marked
-332	333 334 335 336 337 338 339 340 341 342 343 344	nczavisimost	[nezavisimost]	marked
-345	346 347 348 349 350 351	cstoni	[estoni]	marked
-352	353 354 355 356	stap	[stop]	marked
-388	389 390 391 392 393 394 395 396	trebniuf	[trebuiut]	marked
-396	397 398 399 400 401 402	pobosu	[polosu]	marked
-429	430 431 432 433 434 435 436	lzdorsk	[izborsk]	marked
-446	447 448 449 450 451 452 453 454 455 456	ehastichno	[chastichno]	marked
-465	466 467 468 469 470 471 472 473 474 475 476 477	dostadocsnye	[dostatochnye]	marked
-492	493 494 495 496 497 498 499 500 501	iudenicsa	[iudenicha]	marked
-518	519 520 521 522 523 524	oopros	[vopros]	marked
-525	526 527 528 529 530 531 532	estoney	[estoncy]	marked
-533	534 535 536 537 538 539	koteli	[hoteli]	marked
-547	548 549 550 551 552 553 554 555 556	pckonchit	[pokonchit]	marked
-557	558 559 560 561 562 563 564 565	gronioeb	#	unread
-595	596 597 598 599	stap	[stop]	marked
-605	606 607 608 609 610 611 612 613 614 615	soodsehaet	[soobschaet]	marked
-616	617 618 619 620 621 622	podhha	[polsha]	marked
-631	632 633 634 635 636 637 638 639 640 641 642	piopuskaiut	[propuskaiut]	marked
+242	243 244 245 246 247 248	iossiu	######	unread
+248	249 250 251 252 253 254 255 256 257 258 259 260 261 262	koprespondenda	##############	unread
+276	277 278 279 280 281 282 283 284	koppingo	########	unread
+318	319 320 321 322 323 324 325 326 327 328 329 330	pokushacmsia	############	unread
+345	346 347 348 349 350 351	cstoni	######	unread
+388	389 390 391 392 393 394 395 396	trebniuf	########	unread
+396	397 398 399 400 401 402	pobosu	######	unread
+429	430 431 432 433 434 435 436	lzdorsk	#######	unread
+446	447 448 449 450 451 452 453 454 455 456	ehastichno	##########	unread
+465	466 467 468 469 470 471 472 473 474 475 476 477	dostadocsnye	############	unread
+492	493 494 495 496 497 498 499 500 501	iudenicsa	#########	unread
+518	519 520 521 522 523 524	oopros	######	unread
+557	558 559 560 561 562 563 564 565	gronioeb	########	unread
+588	589 590 591 592 593 594 595	garanti	#######	unread
+605	606 607 608 609 610 611 612 613 614 615	soodsehaet	##########	unread
+616	617 618 619 620 621 622	podhha	######	unread
+631	632 633 634 635 636 637 638 639 640 641 642	piopuskaiut	###########	unread

@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "carrillo1876",
+ "title": "R. Carrillo to General José Ceballos, 29 September 1876: a plan to kill the chiefs of Tepic",
+ "documents": [
+  {
+   "id": "sedena-10831-634",
+   "read": "read",
+   "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/10831, PDF pp. 634-635",
+   "date": "29 September 1876",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Mexico City -> Guadalajara",
+   "places": {
+    "from": "Mexico City",
+    "to": "Guadalajara"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "A faint pencil line at the foot of p. 634 has, by the contributor, 'nava ... plan a realizar'."
+   },
+   "length": {
+    "tokens": 37,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt",
+    "distinct": 19
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10831.pdf#page=634",
+    "image_quality": "good",
+    "notes": "The catalogue transcription and that of issue #3721 agree but for one sign (1 or t). Not compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for each letter; a, e and i are a letter with a figure (1b, d2, n3), u is a double v.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found when the catalogue entry was checked, 23 December 2026.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Vincent Johansson directed the work. No person has checked the text.",
+  "tools": [
+   "Python"
+  ],
+  "models": [
+   "Google Gemini, run by Vincent Johansson; exact model not recorded"
+  ],
+  "first_date": "unknown",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "By the contributor: words that the clear text calls for (Romano, plan) and the pencil line (nava, plan) tried in the four passages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: key applied again to the four passages, each repeated value checked across the passages, words counted.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "too short",
+   "notes": "37 signs, 17 different."
+  },
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Words of the clear text in the same telegram and a pencil line on the form.",
+  "key_evidence": "Ten of the 17 values occur in two or more places and agree.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.857,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "6 of 7 cipher words; Nav{a} is a hole. Floor for texts under 40 words.",
+  "gaps": [
+   {
+    "item": "last sign of Nava",
+    "blocker": "no-key-material",
+    "detail": "b where the key has 1b; a slip or a short form."
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Issue #3721, with Google Gemini: key, reading, one sign corrected (t for 1); MIT licence.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3721"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 12191: record, description and first transcription.",
+    "date": "2026-12-23"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "sedena-10831-634",
+    "label": "Carrillo to Ceballos, 29 September 1876",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.857,
+    "cipher_words": 7,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "Morelos has proposed to bring the chiefs together by a trick and kill them all, Nava included; Romano is to carry out Romero Rubio's idea.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3721 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish that joins the clear words of the telegram: matarlos a todos inclusive, plan, Romano. The last sign of Nava is irregular. The key was applied again with the same output. Not compared with the scan by this reader."
+    }
+   }
+  ],
+  "notes": "The scan is linked, not copied."
+ }
+}

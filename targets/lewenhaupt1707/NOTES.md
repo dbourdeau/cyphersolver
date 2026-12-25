@@ -77,7 +77,7 @@ Not promoted:
 The blind gloss readings of the duplicate contradict three probable values of section 4. They are left as they are in `key.tsv` and in the brackets of `reading_00185.md` and `translation_00185.md`, for the original contributor, Viktor Kvant (`kvant`, PR #2481), to review; these values are his section 4 notes and appear on the page's translation (maintainer note, review of PR #2632, 18 December 2026):
 - `682`: gloss `vorschlagen wil` (and `reussiren wie(?)`), i.e. ≈ **will**, not *werde/wird*.
 - `442`: gloss `so muß ich allezeit`, i.e. **allezeit**, not *auch*.
-- `632`: gloss `Fürst Wisnowiski`, i.e. **Fürst**, not *printz*. (Withdrawn on 24 December 2026: the gloss reads *Printz*, section 6.4.)
+- `632`: **withdrawn on 24 December 2026.** We had reported the gloss as `Fürst Wisnowiski`, against *printz*. That was our misreading: the gloss has `Printz Wiesnowiski` (`00190R`, line 7) and `der Printz` (line 13, which `gloss_v1/00190.txt` gives as `der Feind`). Viktor Kvant's *printz* is right. KubaFracek found the error (PR #3554, section 6.4); three new blind readings by AI agents agree (`verification/gloss_632/`). The frozen file `gloss_v1/00190.txt` is left as it was. The measurements of sections 5.1 and 5.2 and the count 450/467 do not use this word.
 
 ### 5.5 Deviations
 - v1: its unit was ill-designed (see above); amendment 1 came after a glance at `00188`; the freeze was local only; v1's crops were bad, and the readers made their own.
