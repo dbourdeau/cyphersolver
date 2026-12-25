@@ -3,15 +3,26 @@
 Run by Claude agents (Claude Sonnet 5.6) for Brice Dudout. A lead, not a reading.
 
 ## The item
-Copies of letters of 1664-66 to Mère Angélique de Saint-Jean, which the inventory gives to Le Maistre de Sacy
-(attribution not checked). Numbers stand for persons (the copyist's note, p. 140). On p. 133 the writer states a
-small cipher: vowels a e i o u = 1 2 3 4 5, extra figures (read by us as covering 6-9) for e, and for a consonant
+Copies of letters to Sister Élisabeth-Agnès Le Féron, a nun of Port-Royal, given to Le Maistre de Sacy
+(attribution not checked). The passages with cipher are of January to March 1665. Numbers stand for persons (the
+copyist's note, p. 140). On p. 133 the writer states a small cipher: vowels a e i o u = 1 2 3 4 5, extra figures (read by us as covering 6-9) for e, and for a consonant
 the letter before it in the alphabet (A for B, B for C). A few words in it follow on pp. 139-140. No long
 enciphered letter was found.
 
 **Correction after the second reading.** The first pass took the key from the machine text and missed a rule. On the
 image of p. 133 the letter also drops K from the alphabet and writes a capital G for l, so that it is not confused
 with 1 = a. Its two examples are "loi" = G43 and "anne" = 1mm followed by 6, 7, 8 or 9.
+
+**Correction, 25 December 2026: addressee and dates.** The first version named Mère Angélique de Saint-Jean and gave
+1664-66.
+- *Addressee.* The heading on p. 114 reads, in the machine transcription, "Quarante-neuf lettres de M. de Sacy [...] à la
+  Sr. Elisabeth Agnes (le Feron)"; pp. 133-140 belong to that numbered set (I to XLIX, pp. 114-147). On p. 133 the writer
+  names "ma soeur Angelique" in the third person (seen on the image). Letters to Mère Angélique de Saint-Jean stand
+  elsewhere in the volume (pp. 62-63, by the machine transcription). We have not seen the image of p. 114.
+- *Dates.* A letter is headed by its number and its date on one line (images of pp. 133 and 140). So the letter with the
+  recipe (XXXII) is of 5 January, that of p. 139 with the cipher words (XXXVII) of 12 March, and that of p. 140 (XXXIX) of
+  27 March 1665. The machine transcription has "27. mars 1666". On the capture the last figure has the same shape as the 5
+  of "11. Janvier 1665" (p. 133); the letters before and after are of 18 and 29 March 1665 and the numbers run on.
 
 ## What the key gives
 Two copies of the words exist. The first was made with the key in mind. The second (`second_reading/blind_copy.md`)
