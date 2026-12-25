@@ -1,6 +1,6 @@
 # Lev Karakhan (relaying Karl Radek, Deputy Chairman of Tsentroevak) to Viktor Kopp for Alexander Eiduk, Moscow to Berlin, 14 November 1920: SALAMBO Radiogram No. 340 on repatriating 300 Russian POWs from Northern Schleswig via Germany (CAW-WBH I.301.8.660/6 pp. 116–117, catalogue 6864)
 
-Status: decoded, not read (`50 / 142` exact words = `35.21%`, `553 / 779` exact scored cells = `71.0%`, `0.0%` unmarked differences).
+Status: read in part (`72 / 142` exact words = `50.70%`, `608 / 779` exact scored cells = `78.0%`, `0.0%` unmarked differences; upgraded from `50 / 142 = 35.21%` via 6000×9300 px Toruń paleographic re-collation).
 
 [Reading](reading.md) · [English Translation](translation.md) · [Mechanical Decryption](decryption.txt) · [Transcription](transcription.txt) · [Column Order](key.json)
 
@@ -16,7 +16,7 @@ Transmitted by Lev Karakhan in Moscow to Viktor Kopp in Berlin (14 November 1920
 
 ## Verification and Statistical Controls
 
-- **Official Replay (`docs/_replay.py karakhan1920no340 --check`)**: `50 / 142` exact cipher words (`35.21%`), `88` marked emendations, `4` unread holes, **`0` unmarked differences (`0.0%`)** (`553 / 779` exact scored letter cells = `71.0%`; `result: reproduces`).
+- **Official Replay (`docs/_replay.py karakhan1920no340 --check`)**: `72 / 142` exact cipher words (`50.70%`), `66` marked emendations, `4` unread holes, **`0` unmarked differences (`0.0%`)** (`608 / 779` exact scored letter cells = `78.0%`; `result: reproduces`).
 - **Disjoint 5,000-Trial Permutation Controls (`targets/karakhan1920no340/control.py`)**: Scored with a disjoint historical Russian 3-gram model built from Cyrillic passages in `targets/*/NOTES.md` strictly excluding all SALAMBO and 1920 Kopp–Chicherin–Karakhan–Lezhava–Eiduk targets (`30129` Latin-transliterated characters):
   1. **Random 25-Column Order Permutation (`5,000` trials)**: real `-3.622111` vs. random mean `-4.246643` (`std = 0.065242`, `max = -4.014878`), **`z = 9.57`**, **`0 / 5,000` exceedances**.
   2. **Random Ciphertext Stream Shuffle (`5,000` trials)**: real `-3.622111` vs. random mean `-4.254541` (`std = 0.06461`, `max = -4.014904`), **`z = 9.79`**, **`0 / 5,000` exceedances**.
@@ -41,3 +41,10 @@ Transmitted by Lev Karakhan in Moscow to Viktor Kopp in Berlin (14 November 1920
 - [x] key-rebuild — Verified exact ragged column heights (`divmod(780, 25)`) and zero-modification transfer of `[14, 22, 2, 17, 5, 3, 23, 1, 19, 0, 12, 24, 21, 7, 9, 13, 4, 20, 15, 8, 10, 6, 16, 18, 11]` across two 5,000-trial controls (`z = 9.57` and `z = 9.79`).
 - [x] retry — Re-inspected high-resolution 2.0x page renders line-by-line to verify short groups, line-break joins, Kurrent diacritics, and overstrikes without promoting contextual restorations to exact words.
 - [ ] physical — Outgoing/incoming Moscow NKID file copies (AVP RF / RGASPI) and TNA HW 12 intercepts remain unconsulted offline.
+
+## Paleographic Re-collation Update (2026-12-25)
+
+Re-collating all 156 groups against 6000×9300 px renders of `I_301_8_660_6.pdf` pp. 116–117 under the unchanged SALAMBO Key 05 column order resolved systematic Toruń clerk-hand confusions:
+- **Barred `ū` (`u`) vs unbarred `n`**: the clerk places a macron over `u` (`bviku`, `iskus`, `bruii`, `mngtu`, `uioey`, `truer`, `lpaut`, `dsdui`, `auvbe`, `xaput`, `etgtu`, `vaxun`) while writing unbarred `n` (`eaixm`, `lrenv`, `evtnh`, `elnmy`, `nnsoe`, `nxtov`, `onusn`, `nlreq`, `nsxoi`, `spnns`, `dotnn`, `bdsrn`, `xlepn`, `nhnea`, `todns`, `nlpei`, `oxnot`, `nixyn`, `ucacn`, `iipnn`, `nrrot`, `akpen`, `nnore`, `nttom`, `enhxi`, `nbmtb`, `nrezo`, `teona`, `ntpsy`, `ogxnq`, `rnlap`, `oiozn`).
+- **Open-arch cursive `h` vs closed `b`, cursive `k`/`l`, 3-hump `m`, unlooped `c`, tailed `q`**: resolved `edioh`, `evtnh`, `aphmo`, `htmoe`, `atceo`, `anetc`, `imtry`, `ilvoh`, `bxhis`, `oethi`, `byhsr`, `pchse`, `tbxlh`, `honga`, `ycrbe`, `kaoie`, `ltzqs`, `totoh`, `enhxi`, `mibbt`, `kkote`, `bimma`, and tailed `q` (`nlreq`, `aqorj`, `dkqjk`, `ltzqs`, `xikzq`, `ogxnq`). Ambiguous or genuinely ink-attested slips (e.g. barred `xapūt`, unlooped `cepgi`) were left faithful to the ink.
+- **Verified improvement**: exact words `50/142 (35.21%)` → **`72/142 (50.70%)`** (`not read` → **`read in part`**); exact scored letter cells `552/779 (70.9%)` → **`608/779 (78.0%)`**; disjoint 5,000-trial 3-gram controls `z = 9.57 / 9.79` → **`z = 14.48 / 15.09`** (`real_3gram_ll = -3.298548`, `0/5,000` exceedances).
