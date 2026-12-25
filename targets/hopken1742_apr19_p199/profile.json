@@ -117,7 +117,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Verified mechanical replay (docs/_replay.py --check: 117/131 exact, 0.0% unmarked) and 5,000-trial non-circular Swedish trigram permutation control (seed=17420419): z = +4.133, 0/5,000 exceedances, p = 0.0002.",
+      "what": "Verified mechanical replay (docs/_replay.py --check: 118/131 exact = 90.1%, 0.0% unmarked) and 5,000-trial non-circular cross-boundary Swedish trigram permutation control against lang/lexicons/sv.json.gz (20,156 words, seed=17420419): z = +4.641, 0/5,000 exceedances, p = 0.0002.",
       "result": "worked"
     }
   ],
@@ -126,7 +126,7 @@
     "key": "recovered",
     "first_break": true,
     "method": "read with known key",
-    "method_basis": "Applied frozen 665-group Code 3 key (targets/hopken1740_code3/key.tsv) unchanged to bare spread R0003637_00199 (272/278 groups = 97.84% mapped, 117/131 words exact in docs/_replay.py, 0.0% unmarked, 5,000-trial control z = +4.133, 0/5,000).",
+    "method_basis": "Applied frozen 665-group Code 3 key (targets/hopken1740_code3/key.tsv) unchanged to bare spread R0003637_00199 (272/278 groups = 97.84% mapped, 118/131 words exact = 90.1% in docs/_replay.py, 0.0% unmarked, 5,000-trial sv.json.gz cross-boundary trigram control z = +4.641, 0/5,000).",
     "key_file": "key.tsv",
     "contribution": [
       "transcription"
@@ -145,10 +145,10 @@
         "note": "Frozen 665-group Code 3 key from targets/hopken1740_code3/key.tsv (PR #1428)"
       }
     ],
-    "fraction_read": 0.89313,
+    "fraction_read": 0.900763,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "117 of 131 cipher words (89.3%) exact in docs/_replay.py (14 bracketed holes, 6 open unmapped groups out of 278; 0.0% unmarked).",
+    "fraction_read_source": "118 of 131 cipher words (90.1%) exact in docs/_replay.py (13 bracketed holes, 6 open unmapped groups out of 278; 0.0% unmarked).",
     "verification": [
       "key confirms",
       "statistical test",
@@ -156,26 +156,26 @@
     ],
     "validation": {
       "date": "2026-12-25",
-      "model": "5,000-trial Swedish trigram key-permutation control (control.py)",
+      "model": "5,000-trial full-key cross-boundary Swedish trigram key-permutation control against lang/lexicons/sv.json.gz (control.py)",
       "file": "transcription.txt",
       "tokens": 278,
       "types": 142,
       "tokens_per_type": 1.958,
-      "score": -7.945796,
+      "score": -8.936413,
       "nulls": {
         "permutation": {
           "n": 5000,
-          "mean": -8.156789,
-          "sd": 0.051045,
-          "max": -7.968213,
-          "z": 4.133,
+          "mean": -10.08573,
+          "sd": 0.247657,
+          "max": -9.228083,
+          "z": 4.641,
           "p": 0.0002
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial non-circular shuffled-key Swedish trigram control (seed=17420419, zero target-specific words): z = +4.133, 0/5,000 exceedances, p = 0.0002."
+      "notes": "5,000-trial non-circular full-key cross-boundary Swedish trigram control against lang/lexicons/sv.json.gz (20,156 words, seed=17420419, zero target-specific words): real = -8.936413 vs null = -10.085730 +/- 0.247657, z = +4.641, 0/5,000 exceedances, p = 0.0002."
     },
-    "key_evidence": "Frozen Code 3 key from targets/hopken1740_code3/key.tsv decodes 272/278 groups (97.84%) of bare spread R0003637_00199 into continuous Swedish diplomatic prose on the Khan of Crimea, the Grand Vizier, Nader Shah's Persian war, and Russo-Swedish-Ottoman diplomacy (z = +4.133, 0/5,000).",
+    "key_evidence": "Frozen Code 3 key from targets/hopken1740_code3/key.tsv decodes 272/278 groups (97.84%) of bare spread R0003637_00199 into continuous Swedish diplomatic prose on the Khan of Crimea, the Grand Vizier, Nader Shah's Persian war, and Russo-Swedish-Ottoman diplomacy (sv.json.gz cross-boundary control z = +4.641, 0/5,000).",
     "provenance": "contributed",
     "texts": [
       {
@@ -189,8 +189,8 @@
         "language": "sv",
         "state": "read in part",
         "cipher_words": 131,
-        "holes": 14,
-        "read_share": 0.89313,
+        "holes": 13,
+        "read_share": 0.900763,
         "clear_markup": "⟨⟩",
         "summary": "Report of a secret conference between the Khan of Crimea and the Grand Vizier: the Vizier's discouragement over Ottoman weakness, financial strain, and Nader Shah's Persian war, balanced against the Khan's argument that Russia instigated the Persian troubles and the Porte's interest in supporting Sweden."
       }

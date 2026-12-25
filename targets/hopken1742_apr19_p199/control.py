@@ -1,41 +1,25 @@
 #!/usr/bin/env python3
-"""Non-circular 5,000-trial shuffled-key Swedish trigram control on hopken1742_apr19_p199 (Cat. #2244).
-
-Applies the strictly frozen 665-group Code 3 key from targets/hopken1740_code3/key.tsv
-to the completely bare (unglossed) spread R0003637_00199 and compares its Swedish trigram
-score against 5,000 random key permutations (lang/lexicons/sv.json.gz if present, else a
-strictly generic Swedish function-word/common-verb vocabulary with zero target-specific nouns).
-"""
+"""Non-circular 5,000-trial full-key cross-boundary Swedish trigram control on hopken1742_apr19_p199 (Cat. #2244)."""
 import gzip
 import json
 import math
 import os
 import random
 import re
+import subprocess
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEY_PATH = os.path.join(HERE, "key.tsv")
 TRANS_PATH = os.path.join(HERE, "transcription.txt")
 OUT_PATH = os.path.join(HERE, "control_results.json")
 
-# Strictly generic Swedish function words and high-frequency verbs (zero target-specific nouns)
-GENERIC_SV = (
-    "och att det som en ett med for till af av pa vid man han hon vi de den dem sig sin "
-    "sitt sina har hade hafva hafwer skall skulle kan kunde vill ville var vara blifvit "
-    "blifwa blef ar ej icke uti utan men dock eller samt om nar hwar hwad hwilken hwilket "
-    "hwilka efter under ofwer emot fran igenom genom allenast emedlertid dageligen snart "
-    "kunna beratta gifva taga komma gora saga weta se hora tro mena hoppas bedja skrifva "
-    "lasa stalla halla lagga draga fara folja finna bliva taga lata ga sta ligga sitta "
-    "mycket litet stor liten god battre bast ny gammal lang kort hog lag stark svag ratt "
-    "fel klar mork latt svar saker viss mojlig nojd nodvandig tid dag ar manad stund gang"
-).split()
-
 
 def fold_sv(s):
     s = s.lower()
     for a, b in [("å", "a"), ("ä", "a"), ("ö", "o"), ("é", "e"), ("ü", "u")]:
         s = s.replace(a, b)
-    return s
+    return re.sub(r"[^a-z]", "", s)
 
 
 def load_key(path):
@@ -47,25 +31,50 @@ def load_key(path):
                 continue
             parts = line.split("\t")
             if len(parts) >= 2 and re.fullmatch(r"\d{4}", parts[0].strip()):
-                k[parts[0].strip()] = parts[1].strip()
+                k[parts[0].strip()] = fold_sv(parts[1].strip())
     return k
 
 
-def load_swedish_lexicon():
-    for rel in [
+def load_swedish_lexicon(explicit_path=None):
+    candidates = []
+    if explicit_path:
+        candidates.append(explicit_path)
+    env_repo = os.environ.get("CYPHERSOLVER_REPO")
+    if env_repo:
+        candidates.append(os.path.join(env_repo, "lang", "lexicons", "sv.json.gz"))
+    candidates.extend([
         os.path.join(HERE, "..", "..", "lang", "lexicons", "sv.json.gz"),
         os.path.join(HERE, "..", "..", "..", "lang", "lexicons", "sv.json.gz"),
-    ]:
+    ])
+    for rel in candidates:
         p = os.path.normpath(rel)
         if os.path.exists(p):
             with gzip.open(p, "rt", encoding="utf-8") as f:
                 data = json.load(f)
             words = data if isinstance(data, list) else data.get("words", list(data.keys()))
             return [w for w in words if isinstance(w, str)], "lang/lexicons/sv.json.gz"
-    return GENERIC_SV, "generic_sv_function_words"
+    git_dirs = [env_repo] if env_repo else []
+    git_dirs.extend([os.path.normpath(os.path.join(HERE, "..", "..")), HERE])
+    for gd in git_dirs:
+        if not gd or not os.path.isdir(gd):
+            continue
+        try:
+            raw = subprocess.check_output(
+                ["git", "-C", gd, "show", "origin/main:lang/lexicons/sv.json.gz"],
+                stderr=subprocess.DEVNULL,
+            )
+            data = json.loads(gzip.decompress(raw).decode("utf-8"))
+            words = data if isinstance(data, list) else data.get("words", list(data.keys()))
+            return [w for w in words if isinstance(w, str)], "lang/lexicons/sv.json.gz"
+        except Exception:
+            continue
+    raise FileNotFoundError(
+        "Could not locate lang/lexicons/sv.json.gz; run inside targets/<slug>/ or set CYPHERSOLVER_REPO."
+    )
 
 
 def main():
+    explicit_lex = sys.argv[1] if len(sys.argv) > 1 else None
     key_map = load_key(KEY_PATH)
     groups = []
     with open(TRANS_PATH, encoding="utf-8") as f:
@@ -78,38 +87,43 @@ def main():
             groups.extend(re.findall(r"\b\d{4}\b", body))
     mapped = [g for g in groups if g in key_map]
 
-    words, lex_src = load_swedish_lexicon()
-    counts = {}
-    total = 0
+    words, lex_src = load_swedish_lexicon(explicit_lex)
+    tg_counts = {}
+    tg_total = 0
     for w in words:
-        w2 = "^" + re.sub(r"[^a-z]", "", fold_sv(w)) + "$"
+        w2 = fold_sv(w)
         for i in range(len(w2) - 2):
             tg = w2[i : i + 3]
-            counts[tg] = counts.get(tg, 0) + 1
-            total += 1
-    vocab = len(counts) + 1
+            tg_counts[tg] = tg_counts.get(tg, 0) + 1
+            tg_total += 1
+    tg_vocab = len(tg_counts) + 1
 
-    def score_text(text):
-        s = "^" + re.sub(r"[^a-z]", "", fold_sv(text)) + "$"
+    def score_cross(vals):
         ll = 0.0
         n = 0
-        for i in range(len(s) - 2):
-            c = counts.get(s[i : i + 3], 0) + 0.1
-            ll += math.log(c / (total + 0.1 * vocab))
-            n += 1
+        for i in range(len(vals) - 1):
+            a, b = vals[i], vals[i + 1]
+            if not a or not b:
+                continue
+            s = a[-2:] + b[:2]
+            for j in range(len(s) - 2):
+                c = tg_counts.get(s[j : j + 3], 0) + 0.1
+                ll += math.log(c / (tg_total + 0.1 * tg_vocab))
+                n += 1
         return ll / max(n, 1)
 
-    real_score = score_text("".join(key_map[g] for g in mapped))
+    real_score = score_cross([key_map[g] for g in mapped])
     n_trials = 5000
     rng = random.Random(17420419)
     active_keys = sorted(set(mapped))
-    active_vals = [key_map[k] for k in active_keys]
+    all_keys = sorted(key_map.keys())
+    all_vals = [key_map[k] for k in all_keys]
     nulls = []
     for _ in range(n_trials):
-        shuf = active_vals[:]
+        shuf = all_vals[:]
         rng.shuffle(shuf)
-        smap = dict(zip(active_keys, shuf))
-        nulls.append(score_text("".join(smap[g] for g in mapped)))
+        smap = dict(zip(all_keys, shuf))
+        nulls.append(score_cross([smap[g] for g in mapped]))
 
     mean = sum(nulls) / len(nulls)
     sd = math.sqrt(sum((x - mean) ** 2 for x in nulls) / len(nulls))
@@ -119,6 +133,8 @@ def main():
         "target": "hopken1742_apr19_p199",
         "catalogue_id": 2244,
         "lexicon": lex_src,
+        "lexicon_words": len(words),
+        "metric": "cross_group_boundary_trigram_ll",
         "groups_tested": len(mapped),
         "distinct_groups": len(active_keys),
         "n_trials": n_trials,
