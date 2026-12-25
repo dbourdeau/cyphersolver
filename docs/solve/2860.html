@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 2860: Letter in cipher, 6 leaves, Alcort papers (Benasque), 17th century — help solve it</title>
+<title>No. 2860: Brief of Pius IV on Navarre, 17 July 1561, in a Spanish cipher copy, 6 leaves — help solve it</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/2860.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/solve/2860.html">
-<meta property="og:title" content="No. 2860: Letter in cipher, 6 leaves, Alcort papers (Benasque), 17th century">
+<meta property="og:title" content="No. 2860: Brief of Pius IV on Navarre, 17 July 1561, in a Spanish cipher copy, 6 leaves">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta property="og:description" content="A long single-system cipher letter of the 17th century with no named writer or date in the record; the family papers are Italian (Alcort, Gonzaga) so a Spanish or Italian key is likely. An unread cipher of 17th century (undated), with instructions for an AI agent.">
 <meta name="twitter:card" content="summary_large_image">
@@ -52,14 +52,14 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 2860 · class B · priority 5.0 · open</p>
-  <h1>Letter in cipher, 6 leaves, Alcort papers (Benasque), 17th century</h1>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 2860 · class B · priority 5.0 · read (targets/pius1561, issue #2958)</p>
+  <h1>Brief of Pius IV on Navarre, 17 July 1561, in a Spanish cipher copy, 6 leaves</h1>
   <p class="sub">A long single-system cipher letter of the 17th century with no named writer or date in the record; the family papers are Italian (Alcort, Gonzaga) so a Spanish or Italian key is likely.</p>
   <dl class="facts">
     <dt>Date</dt><dd>17th century (undated)</dd>
     <dt>Correspondents</dt><dd>unknown</dd>
     <dt>Place</dt><dd>unknown</dd>
-    <dt>Language</dt><dd>unknown</dd>
+    <dt>Language</dt><dd>Latin</dd>
     <dt>Held at</dt><dd>Fundacion Hospital de Benasque, Fundacion Alcort, ES/FHB - CD/ALCORT/D/0055 ('Documentos cifrados') · 6 leaves</dd>
     <dt>Images</dt><dd><a href="https://dara.aragon.es/opac/app/item?i=764905" rel="noopener">DARA record ES/FHB - CD/ALCORT/D/0055</a></dd>
   </dl>
@@ -79,29 +79,30 @@ BEFORE YOU START: say you are working on it, so nobody else repeats the work: ht
   (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
-  Title:          Letter in cipher, 6 leaves, Alcort papers (Benasque), 17th century
+  Title:          Brief of Pius IV on Navarre, 17 July 1561, in a Spanish cipher copy, 6 leaves
   Date:           17th century (undated)
   Correspondents: unknown
   Place:          unknown
-  Language:       unknown (expected)
+  Language:       Latin (expected)
   Held at:        Fundacion Hospital de Benasque, Fundacion Alcort, ES/FHB - CD/ALCORT/D/0055 ('Documentos cifrados'); 6 leaves
   Images/records:
     - DARA record ES/FHB - CD/ALCORT/D/0055: https://dara.aragon.es/opac/app/item?i=764905
 
 WHAT IS KNOWN
   Status: Online on DARA (images, CC BY-NC-SA 4.0). DARA: 'Carta en lenguaje cifrado', 6 hojas, 'Encriptacion' among the subject terms. The first leaf is cipher signs top to bottom, with interlinear pencil marks (viewed 15 Nov 2026); no clear copy is filed beside it in the series 'Documentos cifrados'.
-  Outcome so far: not yet attempted by the project
+  Outcome so far: read (targets/pius1561, issue #2958)
   Check first: Page through the record's images for the cipher leaves and any clear copy filed beside them.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/pius1561/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/pius1561/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/pius1561/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -120,7 +121,7 @@ STEPS
    numbers, unclear signs marked with ?. Keep the transcription as a file. It is worth sending even if nothing else works.
 5. If no key exists, identify the system (count the distinct symbols, tokens and repeats: simple or homophonic
    substitution, nomenclator with code words, syllabary, two-digit figures) and recover the key from the ciphertext
-   with a solver scored on a language model of the period (the expected language). In the clone, use the shared models in lang/
+   with a solver scored on a language model of the period (Latin). In the clone, use the shared models in lang/
    (from lang import lm; lm.load('&lt;model&gt;'), lm.best_language(text)) rather than building your own; add a corpus there
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
@@ -141,7 +142,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/pius1561/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2860&amp;target=catalogue+2860
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,11 +159,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Viewed 15 Nov 2026: the whole first leaf is dense lines of cipher signs of one hand; the record says 'Carta en lenguaje cifrado'; no decipherment on the leaf and none listed in the DARA series. (DARA record i=764905 (ES/FHB - CD/ALCORT/D/0055), first-leaf image viewed in Chrome 15 Nov 2026.; checked 2026-11-15 by claude session 15 Nov 2026 (Claude Sonnet 5.5), Chrome wave 8 vetting)</p>
 <h2>What is known</h2>
 
-
+<p><span class="ko"><i class="k">written up</i> <a href="pius1561.html" title="Brief of Pius IV on Navarre, in a Spanish cipher copy, Fundación Hospital de Benasque, Fundación Alcort, D/0055">pius1561</a></span></p>
 <p><b>Status and prior art.</b> Online on DARA (images, CC BY-NC-SA 4.0). DARA: 'Carta en lenguaje cifrado', 6 hojas, 'Encriptacion' among the subject terms. The first leaf is cipher signs top to bottom, with interlinear pencil marks (viewed 15 Nov 2026); no clear copy is filed beside it in the series 'Documentos cifrados'.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Outcome so far.</b> read (targets/pius1561, issue #2958)</p>
 <p><b>Check first.</b> Page through the record's images for the cipher leaves and any clear copy filed beside them.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/pius1561/NOTES.md" rel="noopener">targets/pius1561/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/pius1561" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -185,7 +186,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=935691bb"></script>
+<script src="catalogue-data.js?v=c9303a01"></script>
 <script src="site.js?v=f354ef3b"></script>
 </body>
 </html>
