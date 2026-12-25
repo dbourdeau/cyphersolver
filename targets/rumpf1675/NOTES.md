@@ -53,25 +53,9 @@ The numbers and the clear copy were copied twice by Claude Opus agents; the seco
 
 Photographs: Nationaal Archief. No image is copied here.
 
-## Another volume: 3.01.18 inv. 368 (letters to Gaspar Fagel, 1676)
+## The same table in letters to Gaspar Fagel, 1676
 
-Seen on 25 December 2026, in copies 900 pixels wide for two pages. **Nothing is read here, and the table above is not shown to fit.**
-
-| scan | letter | cipher |
-|---|---|---|
-| 3 | 5/15 January 1676 | two lines, a few words written above |
-| 10 | 23 February / 4 March 1676 | about 175 groups, no decipherment |
-| 13 | March 1676 (after the 4th) | about 105 groups, three or four words written above |
-| 17 | March 1676, letter begins on this scan | about 130 groups, no decipherment |
-| 20 | 5/15 April 1676 | about 420 groups, decipherment written above |
-| 24 | 24 April / 4 May 1676 | about 240 groups, decipherment written above |
-| 33 | 13/23 June 1676 | about 50 groups, a few words written above |
-
-- On scans 3 to 24 most numbers lie between 4 and 98, with a few codes of 3 or 4 digits, as in this letter. On scan 33 they seem to go up to about 131, as in the system Gustav Fagerlind found in inv. 367 (issue #3244).
-- **These copies are too small.** Two agents (Claude Opus) copied the numbers without seeing each other's work. They agree on 44 % of the groups of scan 10, 36 % of scan 17, 31 % of scan 13, and less elsewhere. The limit set beforehand for any test of a key was 75 %, so scans 10, 13, 17 and 24 were left untested.
-- One look at the table on scan 20 only, not a test: the letters it gives score better as Dutch than all but 2 of 2,000 shuffled tables in one copy, but only better than about two thirds of them in the other. This settles nothing.
-- Next step: full-size images of scans 10, 13, 17, 20 and 24. Take the key from the decipherment on scan 20, test it on scan 24, then try scans 10, 13 and 17.
-- Prior art: in this repository, its issues and pull requests, only inventory lines that name the volume, and no letter from it; `research/hunt_2026-12-23/nordic2/README.md` lists the volume as not yet viewed. Clear copies in the States General's registers of 1676, printed editions and DECODE were not searched for these letters.
+This table also opens Rumpf's letters of 1676 to Gaspar Fagel (3.01.18 inv. 368); see [rumpf1676](../rumpf1676/NOTES.md), 25 December 2026. Words deciphered at the time in those letters add values for l, w and x, for *a* below 8, and show that numbers from about 84 to 130 are empty. In April 1676, 77 seems to be *u*.
 
 ## Remaining gaps
 
