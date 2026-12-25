@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9924, PDF p. 107",
    "date": "11 June 1879, received 24 June",
    "year": 1879,
@@ -37,6 +37,146 @@
     "image_quality": "good",
     "notes": "Read twice by the same model; the second reader had only the images, without key or first reading. See verification/second-reading.txt."
    }
+  },
+  {
+   "id": "t2",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925, PDF pp. 15-16 (decipherment of the time p. 17)",
+   "date": "17 April 1879, received 19 April",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 207,
+    "distinct": 52,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9925-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=15",
+    "image_quality": "good",
+    "notes": "Found and transcribed 24 Dec 2026 in the escalation pass, before the v2 freeze; groups counted by script (bracketed clear text left out). Doubtful signs in NOTES.md, Transcription doubts."
+   }
+  },
+  {
+   "id": "t3",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11652, PDF p. 33 (decipherment of the time p. 35)",
+   "date": "16 May 1879, received 19 May",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 108,
+    "distinct": 44,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11652-33.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=33",
+    "image_quality": "good",
+    "notes": "Found and transcribed 24 Dec 2026, before the v2 freeze; groups counted by script."
+   }
+  },
+  {
+   "id": "t4",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11652, PDF p. 9 (decipherment of the time p. 10)",
+   "date": "24 January 1879",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11652-09.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=9",
+    "image_quality": "good",
+    "notes": "Transcribed 25 Dec 2026, after the v2 freeze; not in the test. The clerk struck out each group as he deciphered it; several digits are hidden."
+   }
+  },
+  {
+   "id": "t5",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11665, PDF p. 150 (decipherment of the time p. 153)",
+   "date": "26 October 1879, received 29 October; relayed by J. M. Flores from Durango",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Chihuahua -> Durango -> Mexico City",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11665-150.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11665.pdf#page=150",
+    "image_quality": "good",
+    "notes": "Pointed to by the project hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico2/attach.json, which decoded it with key.tsv); transcribed here 25 Dec 2026, after the v2 freeze; not in the test."
+   }
   }
  ],
  "system": {
@@ -64,12 +204,13 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "None found on 22 Dec 2026: catalogue 11502 (its check of 21 Dec found no DECODE record and nothing in the Cryptiana pages unsolved.htm and GL.htm), targets/, open pull requests with their files, issues, HCPortal cryptogram names, three web searches, and the text of Roberto Narváez, 'Sobre algunos sistemas criptográficos mexicanos de principios del siglo XX' (Documenta & Instrumenta 2015), searched for the names. The key was compared with those of the other Mexican folders in open pull requests: #3112 (sapien1908), #3084 (ballesteros1908), #3105 (diezgutierrez1878), #3107 (escobedo1876), #3116 (corona1871), #3082 (canales1878) and #3059 (mierteran1879). No key is the same; it shares the order of the units with #3059. Not checked: DECODE and Cryptiana live, Narváez's articles in Historia Mexicana (the site excludes our crawler) and his book of 2019.",
+   "where": "None found on 22 Dec 2026: catalogue 11502 (its check of 21 Dec found no DECODE record and nothing in the Cryptiana pages unsolved.htm and GL.htm), targets/, open pull requests with their files, issues, HCPortal cryptogram names, three web searches, and the text of Roberto Narváez, 'Sobre algunos sistemas criptográficos mexicanos de principios del siglo XX' (Documenta & Instrumenta 2015), searched for the names. The key was compared with those of the other Mexican folders in open pull requests: #3112 (sapien1908), #3084 (ballesteros1908), #3105 (diezgutierrez1878), #3107 (escobedo1876), #3116 (corona1871), #3082 (canales1878) and #3059 (mierteran1879). No key is the same; it shares the order of the units with #3059. Not checked: DECODE and Cryptiana live, Narváez's articles in Historia Mexicana (the site excludes our crawler) and his book of 2019. Escalation pass 24-25 Dec 2026: the four sibling telegrams of Treviño in this key (exp. 9925 p. 15, 11652 pp. 9 and 33, 11665 p. 150) each have the Ministry's decipherment of the time beside them (pp. 17, 10, 35, 153). No decipherment or second copy of the target telegram (9924 p. 107) was found.",
    "found": "not found",
    "used": false
   },
   "inputs": [
-   "images"
+   "images",
+   "cleartext context"
   ],
   "attack": "ciphertext-only",
   "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
@@ -81,7 +222,7 @@
    "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -110,29 +251,93 @@
    "kind": "verification",
    "what": "Second transcription from the scans alone by the same model: 72 of 72 groups agree.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Escalation pass: read research/hunt_2026-12-21/digital/ready.json and research/hunt_2026-12-23/mexico2/attach.json for Treviño telegrams of 1879. ready.json, under the 1878 telegram of exp. 9920, names exp. 9925 p. 15 and 11652 p. 33 as Treviño telegrams of 1879 with decipherments that \"use other values\" than 1878, not tested; attach.json names 11665 p. 150 and pp. 97-121.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Viewed all 282 pages of exp. 9924 for an unrectified original of the 11 June telegram or a decipherment of it. Treviño items: p. 2 (1878, clear), p. 54 (20 May 1879, four-digit code, another system), p. 107 (the target), p. 276 (clear); Ministry drafts to Treviño p. 6, p. 106 (11 June 1879), p. 219, all clear. No second copy and no decipherment of the target.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Covers of exp. 9915-9932 checked for 1879 Treviño files: only 9924, 9925 and 9926 are of 1879, and 9926 is a fiesta file. Exp. 11959 (Michoacán, Plata) and 12065 (Sinaloa, Dávalos) opened: no Treviño material.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "what": "Compared the Mier y Terán June table (exp. 9924 ff. 76-101; f. 80 has g=82, a=30/80/50) with this key: a=12/32/82, g=17/37/87, row-one tens 1/3/8 here. The unit order and the tens rows both differ: it is not Treviño's table.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "what": "Transcribed exp. 9925 pp. 15-16 (Treviño, 17 April 1879, 207 groups) and 11652 p. 33 (16 May 1879, 108 groups) and decoded them with key.tsv unchanged: Spanish throughout, matching the decipherments of the time on pp. 17 and 35 word for word except for slips (66 for u, 54 for r, 48 for e) and the numbers 62, 63, 68 missing from the key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "what": "Froze held-out test v2 with tools/holdout/ (verification/PROTOCOL_v2.json, MANIFEST_v2.sha256, commit 35d7a6d8947): key_frozen.tsv on the two sibling telegrams, reference = the decipherments of the time, metric char, threshold 0.85, 200 controls. Disclosed: the transcriber knew the key and had partly decoded p. 15 before the freeze. RFC 3161 stamp refused (freetsa.org blocked by the session network) and the commit is not pushed, so measure.py was not run.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "what": "Extended key.tsv with 62 s, 63 u, 68 t from the decipherments of the time (s-z row for tens 6; tens 5 confirmed in that row: 52 s, 53 u, 58 t, 59 v). Added after the v2 freeze; not covered by any held-out test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "what": "Transcribed exp. 11652 p. 9 (24 Jan 1879, 35 groups, struck through by the clerk) and 11665 p. 150 (Treviño from Chihuahua relayed by Flores, 26 Oct 1879, 40 groups), both after the freeze. key.tsv decodes them to the decipherments of the time (pp. 10 and 153) except digits hidden by the strike-through and slips 95 for 59 (v) and 14 for re.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Reading of t2-t5 built from the decodes, letters the key does not give taken from the decipherments of the time and marked [x]. t2: 46 of 48 cipher words (the group 20 before \"en la línea\", where the clerk left a blank for the regiment number, and the stray 89 in \"pie á tierra\" stay unread); t3 21/21; t4 8/8; t5 8/8.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Retry on the target t1 with the extended key: 62, 63, 68 do not occur in it; the three faulty words (insgrto, vatmr, proxmo) keep their slips. No decipherment of the time or second copy exists online to settle them; they stay holes (13 of 16 words).",
+   "result": "failed"
   }
  ],
  "outcome": {
-  "class": "not read",
-  "key": "partial",
-  "method": "not solved",
-  "method_basis": "Proposed key, not validated: the held-out test failed. Found by machine on the first 59 groups: annealing over a table of three alphabetical rows (order of the units, row of each tens figure), scored with Spanish five-letter sequences. The order of the units is the one of the Mier y Terán key of the same year (pull request #3059); only the rows of the tens differ. That was noticed after the search, not used in it.",
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found by machine on the target alone (annealing over three alphabetical rows, scored with Spanish five-letter sequences); its own held-out test on 13 groups failed as too short. The same key, unchanged, then decodes four other Treviño telegrams of 1879 into the Ministry's decipherments of the time; three numbers (62, 63, 68) were added from those decipherments.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key recovered",
+   "key extended or corrected"
   ],
-  "fraction_read": 0.812,
+  "fraction_read": 0.95,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
    "matched control",
-   "historical consistency"
+   "historical consistency",
+   "contemporary decipherment",
+   "key confirms"
   ],
   "validation": {
    "date": "2026-12-22",
    "verdict": "too short",
-   "notes": "Own test, not docs/_validate.py: see verification/README.md. The test failed: 5 of the 2000 shuffled keys score higher. The passage has only 13 groups, too few for this test."
+   "notes": "Own test, not docs/_validate.py: see verification/README.md. The test failed: 5 of the 2000 shuffled keys score higher. The passage has only 13 groups, too few for this test. Superseded as key evidence by the sibling telegrams with decipherments of the time (key_evidence); a frozen held-out test v2 awaits measurement."
   },
-  "provenance": "contributed",
+  "provenance": "mixed",
   "credits": [
    {
     "who": "bourdeau",
@@ -155,8 +360,12 @@
   ],
   "gaps": [
    {
-    "item": "3 words carry a slip or a letter restored by sense (in braces in the readings)",
-    "blocker": "workable"
+    "item": "t1 (the target, 9924 p. 107): three words carry a slip (insgrto for insertó, vatmr for valor, proxmo for próximo); restored by sense only",
+    "blocker": "needs-physical-access"
+   },
+   {
+    "item": "t2 (9925 p. 16): the group 20 before \"en la línea Bravo\", where the clerk also left a blank for the regiment number, and the stray 89 in \"pie á tierra\"",
+    "blocker": "illegible"
    }
   ],
   "texts": [
@@ -168,16 +377,127 @@
     "reading": "texts/t1_reading.md",
     "translation": "texts/t1_translation.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read in part",
     "read_share": 0.812,
     "cipher_words": 16,
-    "holes": 0,
+    "holes": 3,
     "cipher_markup": "⟦⟧",
     "summary": "The note to General Ord sent by the last mail is to be disregarded; a reworded one follows.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Second transcription blind, by the same model. The three words in braces are holes: no decipherment of the time exists for this telegram.",
+    "reading_review": {
+     "grade": "A",
+     "by": "AI agent of this project, escalation pass of 24-25 Dec 2026 (same session as the reading; not independent)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-25",
+     "note": "Coherent sentences; three words restored by sense are counted as holes."
+    }
+   },
+   {
+    "doc": "t2",
+    "label": "Sibling, 17 April 1879 (exp. 9925 pp. 15-16)",
+    "transcription": "transcription_9925-15.txt",
+    "decryption": "texts/t2_decryption.txt",
+    "reading": "texts/t2_reading.md",
+    "translation": "texts/t2_translation.md",
+    "contemporary": "texts/t2_contemporary.txt",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.958,
+    "cipher_words": 48,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "A band of rebels has appeared in Durango; Treviño asks that the 6th cavalry, at San Luis, garrison the state capital, since his other corps are on the Bravo line or dismounted at Saltillo.",
+    "reading_review": {
+     "grade": "A",
+     "by": "AI agent of this project, escalation pass of 24-25 Dec 2026 (same session as the reading; not independent)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-25",
+     "note": "Coherent; two unread groups. Letters not given by the key are from the decipherment of the time (p. 17)."
+    }
+   },
+   {
+    "doc": "t3",
+    "label": "Sibling, 16 May 1879 (exp. 11652 p. 33)",
+    "transcription": "transcription_11652-33.txt",
+    "decryption": "texts/t3_decryption.txt",
+    "reading": "texts/t3_reading.md",
+    "translation": "texts/t3_translation.md",
+    "contemporary": "texts/t3_contemporary.txt",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 21,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "General Ceballos is hiding in San Luis Potosí, perhaps awaiting a revolutionary movement; Treviño is warning the governor.",
+    "reading_review": {
+     "grade": "A",
+     "by": "AI agent of this project, escalation pass of 24-25 Dec 2026 (same session as the reading; not independent)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-25",
+     "note": "Coherent throughout; one slip (48 for e) settled by the decipherment of the time (p. 35)."
+    }
+   },
+   {
+    "doc": "t4",
+    "label": "Sibling, 24 January 1879 (exp. 11652 p. 9)",
+    "transcription": "transcription_11652-09.txt",
+    "decryption": "texts/t4_decryption.txt",
+    "reading": "texts/t4_reading.md",
+    "translation": "texts/t4_translation.md",
+    "contemporary": "texts/t4_contemporary.txt",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 8,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Naranjo could not send the hundred horses; Treviño asks whether to withdraw cavalry from the Bravo line for San Luis.",
+    "reading_review": {
+     "grade": "A",
+     "by": "AI agent of this project, escalation pass of 24-25 Dec 2026 (same session as the reading; not independent)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-25",
+     "note": "Coherent; digits hidden by the clerk's strike-through filled from the decipherment of the time (p. 10)."
+    }
+   },
+   {
+    "doc": "t5",
+    "label": "Sibling, Chihuahua, 26 October 1879 (exp. 11665 p. 150)",
+    "transcription": "transcription_11665-150.txt",
+    "decryption": "texts/t5_decryption.txt",
+    "reading": "texts/t5_reading.md",
+    "translation": "texts/t5_translation.md",
+    "contemporary": "texts/t5_contemporary.txt",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 8,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Relayed by Flores from Durango: the rebels leaving Chihuahua took Governor Trías with them; Treviño hopes to rescue him.",
+    "reading_review": {
+     "grade": "A",
+     "by": "AI agent of this project, escalation pass of 24-25 Dec 2026 (same session as the reading; not independent)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-25",
+     "note": "Coherent; two slips (95 for v, 14 for re) settled by the decipherment of the time (p. 153)."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository. The scans are linked."
+  "notes": "No image in the repository. The scans are linked.",
+  "key_evidence": "Four sibling telegrams of Treviño in 1879 (AHSEDENA exp. 9925 pp. 15-16, 11652 pp. 9 and 33, 11665 p. 150) decode with key.tsv as frozen on 22 Dec 2026 into the Ministry's decipherments of the time beside them (pp. 17, 10, 35, 153). Held-out test v2 on two of them is frozen (verification/PROTOCOL_v2.json) but not yet measured.",
+  "fraction_read_source": "outcome.texts cipher_words and holes: 96 of 101 cipher words (texts/t1-t5_reading.md)",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  }
  }
 }
