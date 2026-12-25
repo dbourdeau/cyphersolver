@@ -1,0 +1,1 @@
+Hónrome comunicar a usted que hoy fueron aprehendidos en El Paso Texas cuatro individuos de los revoltosos, recogiéndoseles ocho rifles, una escopeta, cinco pistolas, mil quinientos cartuchos aproximadamente y correspondencia que los compromete. Cónsul mexicano ya promueve causa.

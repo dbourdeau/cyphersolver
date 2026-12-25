@@ -1,6 +1,6 @@
 # kopp1921no203: Viktor Kopp (relaying Mikhalsky Nr 92 of 7 April) to Georgy Chicherin, Berlin to Moscow, 9 April 1921: SWET Radiogram Nr 203 on French Envoy Panafieu's intervention in the Polish cabinet crisis over Upper Silesia (CAW-WBH I.301.8.660/3 pp. 107-109, catalogue 6274)
 
-Status: read in part (strict cipher-word share `49 / 77 = 63.64%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `096`; `305 / 336 = 90.8%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `49 / 77 = 63.64%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `096`; `305 / 336 = 90.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

@@ -1,12 +1,13 @@
-# Catalogue 11058, 11059, 11060, 11061, 11063 and seven uncatalogued letters: Giuseppe Mazzini to Vincenzo Brusco Onnis, Maurizio Quadrio and Ergisto Bezzi, 1863-1868
+# Catalogue 11058, 11059, 11060, 11061, 11063 and eleven uncatalogued letters: Giuseppe Mazzini to Vincenzo Brusco Onnis, Maurizio Quadrio, Ergisto Bezzi and Benedetto Cairoli, 1863-1868
 
-Status: read in part. 84 of 98 cipher words read with nothing supplied (86%); 464 of 491 numbers give the reading's letter
-(docs/_replay.py). Read: 11058 (2/2), 11063 (5/5), VMMDLXXVII (3/3), VMMMDCCLXXX (9/9), VMMCLXXV (8/8), and by the short-text floor 11059
-(11/13), 11060 (15/16), VMMCCLXXVII (7/8) and VMMDCCCXXIII (2/3). Read in part: 11061 (10/13), VMMDCCXCIX (8/11). Decoded, not read: VMMCCCXCV (4/7).
+Status: read in part. 115 of 130 cipher words read with nothing supplied (88%); 621 of 648 numbers give the reading's letter
+(docs/_replay.py). Read: 11058 (2/2), 11063 (5/5), VMMDLXXVII (3/3), VMMMDCCLXXX (9/9), VMMCLXXV (8/8), VMMCCCLXXIX (18/18), VMMCCCCLXV (3/3), VMMDLV (7/7), and by the short-text floor 11059
+(11/13), 11060 (15/16), VMMCCLXXVII (7/8), VMMDCCCXXIII (2/3) and VMMCCCCLXXVII (3/4). Read in part: 11061 (10/13), VMMDCCXCIX (8/11). Decoded, not read: VMMCCCXCV (4/7).
 
 Three letters were added on 22 Dec 2026 (VMMMDCCLXXX, VMMDCCXCIX, VMMCCCXCV), two on 24 Dec 2026 (warrofua, issue #3051, with line 12 of the
 canto) and one on 25 Dec 2026 (VMMDCCCXXIII; warrofua, issue #3701). On 25 Dec 2026 line 5 of the key was corrected to 'A risguardar nello
 scoverto fondo' (warrofua, issue #3715): three groups then read as printed, and six more holes have a marked reading.
+The same day four more letters of 1864 were added (warrofua, issue #3935) and line 12 was corrected to the text of the 1842 edition.
 
 ## What it is
 
@@ -58,22 +59,35 @@ Added 25 Dec 2026 from issue #3701 (warrofua), not in the catalogue (two of its 
   The edition repeats a note of G. Locatelli-Milesi that the three ciphers are "città e paesi del Veneto e del Trentino"; that is right for the
   first only. The edition does not say where the autograph is.
 
+Added 25 Dec 2026 from issue #3935 (warrofua), none in the catalogue. The three letters to Brusco are bare rows of McBratney's census (78:343, 78:361, 79:164) and so is
+the letter to Cairoli (78:195):
+
+- VMMCCCLXXIX (26 May [1864], vol. LXXVIII pp. 180-182), to Benedetto Cairoli. The edition glosses the first three groups (Dieci, bande, cinquanta) and says in a note
+  that the key is missing for all the others ("per questa e per le cifre successive essa manca"). They are now read: arms by boat or steamer over the Adriatic to a point where an
+  armed nucleus gathers; the lower Po can serve; a contact named Stanzani, of the railway at Lagoscuro (Pontelagoscuro). M. Rosi, L'Italia odierna II (1918), p. 1309, had printed the
+  letter with the same numbers and only "Dieci bande di cinquanta" in clear. His numbers are better in two places: 36 for 26 (basso) and 28.8 for 28 (lagoscuro).
+- VMMCCCCLXV (22 August [1864], vol. LXXVIII p. 329), to Brusco: a first nucleus of volunteers must be sent at once.
+- VMMCCCCLXXVII (30 August 1864, vol. LXXVIII pp. 346-347), to Brusco: after the arrests, the men in Friuli should have formed bands.
+- VMMDLV (16 [October 1864], vol. LXXIX p. 150), to Brusco: a printing done at night; Friuli needs only some leader; the men of the lower Po will go there.
+
 ## The system and the key
 
 Mazzini's verse book cipher (as in mazzini1870, mazzini1869clarina): Roman numeral = line of a poem, Arabic numbers =
-letters of that line, letters only; the line holds until the next Roman numeral. Key: Dante, Inferno XX, lines 1-12 (line 12 is used once), in
+letters of that line, letters only; the line holds until the next Roman numeral. Key: Dante, Inferno XX, lines 1-12 (line 12 is used in two letters), in
 the 19th-century text (KEY_TEXTS.md). The four places where that text differs from the modern edition are each fixed by a
 decoded word. targets/mazzini1859_lugano reads a passage of 1859 with Inferno I, so Dante as a key is Mazzini's habit.
 
 Found by the Gemini agent by crib: 11060 (31 Oct 1864) and a letter to Sara Nathan of the next day, in another key,
 speak of the same plan; the Nathan words were run against Italian verse texts and only Inferno XX fits. No source names
 this key for these letters (the editors' "(chiave Br[usco])" does not say what it is), so the method is "read after
-matching with key from external sources", as in mazzini1870. control.py (all twelve letters): 84 of 84 checkable words with
-the real key; 2000 shuffles of the letters inside each key line give at most 3.
+matching with key from external sources", as in mazzini1870. control.py (all sixteen letters): 115 of 115 checkable words with the real key; 2000 shuffles of the letters inside each key line give mean 0.24, max 3.
 
 Line 5: the folder first had 'A riguardar nello scoperto fondo'. warrofua found that Mazzini's own edition of the Commedia (London, Rolandi, 1842,
 p. 197) prints 'A risguardar nello scoverto fondo'. The page image was checked in the review. Three groups in three letters become words, and no
 group read before changes.
+
+Line 12: the folder first had 'Ciascun dal mento al principio del casso'. The 1842 edition prints 'Ciascun tra il mento e il principio del casso', and the letter to Cairoli needs that
+text (warrofua, issue #3935): punto, nucleo, armato, basso, po and the end of lagoscuro all use letters that the older line does not give. The one earlier group on this line, cartuc., does not change.
 
 ## Transcription doubts
 
@@ -93,7 +107,7 @@ n198 (vol. 87 p. 201); VMMDLXXVII, n194-n195 (vol. 79 pp. 181-182). The doubts a
 - 11061 g13 `XI.1.29.11., etc.` - read: mot.; checked: image, decode, transcription; rechecked on the p. 230 image (leaf n243) at the reviewer's request: the print has 29 (the archive OCR's 20 is an OCR error).
 - VMMDLXXVII g02 `VI. 6. 17. 9. 3. 28.` - read: bonet; checked: image, decode, transcription; the group runs over the page break (p. 181 ends VI. 6. 17. 9., p. 182 begins 3. 28.); an unidentified name.
 - VMMCCCXCV g02 `III. 14. 6. 25.I` - read: z[ugni]; checked: image, decode, transcription; page image p. 212; key gives zpm, and a final Roman I with no number after it. With IV.18 after III.14 and the last sign as 1 it is zugni, as in VMMDLXXVII g01. Kept as printed; a hole.
-- VMMCCCXCV g03 `II.15.5.25.III.14.5.13.8.` - read: #######; checked: image, decode, transcription; key gives emnzani, not identified.
+- VMMCCCXCV g03 `II.15.5.25.III.14.5.13.8.` - read: #######; checked: image, decode, transcription; key gives emnzani. The letter to Cairoli of two weeks earlier has `II.19.7.3.16.III.14.5.13.8.` = stanzani, with the same last five letters, so this is probably Stanzani with misprinted or miscopied numbers after the II (seen in the review of #3935). Still a hole.
 - VMMCCCXCV g04 `I.2.3.II.7.14.22.2., etc.` - read: int[r]od.; checked: image, decode, transcription; key gives intvod; II.4 or II.9 would give r.
 - VMMCCCXCV g07 `VII.14.V.6.5.14.3.16.` - read: luglio; checked: image, decode, transcription; as printed, with line 5 'risguardar' (it was laulis).
 - VMMDCCXCIX g05 `I.14.7.33.11.VI.6.5.9., etc.` - read: ca[r]abin.; checked: image, decode, transcription; line I has 28 letters, so 33 has no value; 23 gives r.
@@ -115,12 +129,32 @@ VMMDCCCXXIII: warrofua's three groups compared with the page images (n297-n298) 
 
 - VMMDCCCXXIII g01 `I. 6. 9. 3. 19. III. 14. I. 7.` - read: venez[i]a; checked: image, decode, transcription; key gives veneza. warrofua reports that the first printing (Locatelli-Milesi 1916, pp. 246-247) has one number more, III.14.I.1.7 (I.2 would be i); not checked here. A hole.
 
+Letters added from issue #3935:
+
+- vmmccclxxix.g01 `I.1.2.9.14.13.` - read: dieci; checked: image, decode, transcription; the edition glosses it [Dieci]; key gives the same word.
+- vmmccclxxix.g02 `VI.6.7.9.13.3.` - read: bande; checked: image, decode, transcription; the edition glosses it [bande]; key gives the same word.
+- vmmccclxxix.g03 `III.11.8.13.IV.22.23.24.25.26.5.` - read: cinquanta; checked: image, decode, transcription; the edition glosses it [cinquanta]; key gives the same word.
+- vmmccclxxix.g10 `XII.21.6.7.8.17.` - read: punto; checked: image, decode, transcription; line XII as in Mazzini's 1842 Dante.
+- vmmccclxxix.g11 `XII.7.6.1.12.14.17.` - read: nucleo; checked: image, decode, transcription; line XII as in Mazzini's 1842 Dante.
+- vmmccclxxix.g12 `3.9.13.10.8.17.` - read: armato; checked: image, decode, transcription; goes on with line XII.
+- vmmccclxxix.g13 `XI.5.XII.34.35.36.37.` - read: basso; checked: image, decode, transcription; the edition prints 26 for 36, which gives basio; 36 is Rosi's number (1918, p. 1309).
+- vmmccclxxix.g14 `21.17.` - read: po; checked: image, decode, transcription; goes on with line XII.
+- vmmccclxxix.g15 `II.19.7.3.16.III.14.5.13.8.` - read: stanzani; checked: image, decode, transcription; a surname; the man is not identified.
+- vmmccclxxix.g16 `I.1.2.23., etc.` - read: dir.; checked: image, decode, transcription; an abbreviation; warrofua suggests dir[ettore].
+- vmmccclxxix.g17 `21.9.23.26.5.6., etc.` - read: ferrov.; checked: image, decode, transcription; goes on with line I.
+- vmmccclxxix.g18 `VIII.14.15.16.12.28.8.XII.6.9.17.` - read: lagoscuro; checked: image, decode, transcription; the edition leaves out the 8, which gives lagosuro; 28.8 is Rosi's (1918, p. 1309).
+- vmmcccclxv.g02 `13. I. 4. 14. II. 13. 1. 22.` - read: nucleo; checked: image, decode, transcription; goes on with line III.
+- vmmcccclxv.g03 `14. 27. 13., etc.` - read: vol.; checked: image, decode, transcription; goes on with line II.
+- vmmcccclxxvii.g04 `II. 5. 6. 7. 8. 10. 11. 13., etc.` - read: mate[r]ial.; checked: image, decode, transcription; key gives mateial; the 9 (r) is not printed between 8 and 10. A hole.
+- vmmdlv.g03 `II. 23. 24. 19. 7. 1. 13., etc.` - read: castel.; checked: image, decode, transcription; a name cut short by Mazzini; not identified.
+
 ## Remaining gaps
 
 - 11059 g03, g05, 11060 g08, 11061 g08, g09, g11, VMMDCCXCIX g05, g08, g09 - blocker: needs-physical-access (the autographs in Rome).
 - VMMCCCXCV g02-g04 - blocker: needs-physical-access (the edition printed from a copy held by the R. Commissione; Locatelli-Milesi, *Ergisto Bezzi*, p. 230, leaves out the cipher passage, as reported by warrofua in issue #3701).
 - VMMDCCCXXIII g01 - blocker: needs-physical-access (the autograph's place is not given).
 - VMMCCLXXVII g01 - blocker: needs-physical-access (autograph in Rome).
+- VMMCCCCLXXVII g04 (mate[r]ial.) - blocker: needs-physical-access (autograph in Rome).
 - Bare code numbers 41., 42., 56., 116., 122., 150. - blocker: open-codes (the edition glosses 56 Bezzi, 116 viaggio, 150 Garibaldi; 41 probably banda; 42 and 122 open).
 
 ## Escalation
@@ -137,8 +171,8 @@ VMMDCCCXXIII: warrofua's three groups compared with the page images (n297-n298) 
 ## Checks
 
 - `python3 replay.py --write`; `python3 docs/_replay.py mazzini1864brusco --check`: reproduces (every difference marked).
-- `python3 control.py` (25 Dec 2026, all twelve letters): 84 of 84 checkable words come out exactly with the real key; 2000 line-wise
-  shuffles give mean 0.04, max 3, none as good. Holes and marked words are left out, so this tests the key, not the reading.
+- `python3 control.py` (25 Dec 2026, all sixteen letters): 115 of 115 checkable words with the real key; 2000 shuffles of the letters inside each key line give mean 0.24, max 3.
+  None is as good. Holes and marked words are left out, so this tests the key, not the reading.
 - Added letters, protocol frozen before decoding (22 Dec 2026), run together with VMMMCCXIII (mazzini1861petrarca). Score:
   outputs that are words of the Italian lexicon in targets/medici1460_2353/verification (for "etc." groups, prefixes).
   7 of 29 groups had been seen in an earlier probe and were left out. Held out: 8 of 22; 2000 line-wise shuffles give
@@ -160,3 +194,5 @@ VMMCLXXV and VMMCCLXXVII: found, transcribed, decoded and translated by warrofua
 
 VMMDCCCXXIII found, transcribed, decoded and translated, line 5 of the key corrected and the readings of 25 Dec 2026 proposed by warrofua with
 Anthropic Claude (issues #3701 and #3715; CC BY 4.0, statement in issue #3600). Checked on the page images by an AI agent for the maintainers.
+
+Four letters of 1864 and line 12 of the key (25 December 2026): warrofua, with Anthropic Claude (issue #3935; CC BY 4.0).

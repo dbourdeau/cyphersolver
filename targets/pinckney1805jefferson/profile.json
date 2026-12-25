@@ -1,0 +1,233 @@
+{
+ "schema_version": 1,
+ "target": "pinckney1805jefferson",
+ "title": "Charles Pinckney to Thomas Jefferson, Madrid, 4 June 1805, and George W. Erving to James Madison, Madrid, 29 October 1807 (not in the catalogue): coded lines in Pinckney's code",
+ "documents": [
+  {
+   "id": "pinckney4jun1805",
+   "read": "read in part",
+   "shelfmark": "Library of Congress, Jefferson Papers; Papers of Thomas Jefferson, vol. 46, pp. 520-523 (pages as cited in issue #3776)",
+   "date": "4 June 1805",
+   "year": 1805,
+   "country": "Spain",
+   "route": "Charles Pinckney to Thomas Jefferson",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The editors give values for six numbers (244, 1127, 1343, 1651, 71, 38) from other letters and say that the key has not been found",
+    "partial": true
+   },
+   "length": {
+    "tokens": 12,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://founders.archives.gov/documents/Jefferson/01-46-02-0513",
+    "notes": "Printed numbers from Founders Online, taken over by warrofua (issue #3776); compared in the review with a Wayback Machine copy: no difference."
+   }
+  },
+  {
+   "id": "erving29oct1807",
+   "read": "not read",
+   "shelfmark": "National Archives, RG 59, Diplomatic Despatches, Spain (as printed by Founders Online)",
+   "date": "29 October 1807",
+   "year": 1807,
+   "country": "Spain",
+   "route": "George W. Erving to James Madison",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 30,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://founders.archives.gov/documents/Madison/99-01-02-2274",
+    "notes": "Printed numbers from Founders Online (early access), taken over by warrofua (issue #3776); compared in the review with a Wayback Machine copy: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Diplomatic code of about 1,700 numbers for words, syllables and letters (Pinckney's code).",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 38
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "Papers of Thomas Jefferson, vol. 46: values for six of the twelve numbers. None for the letter of 1807."
+  },
+  "inputs": [
+   "transcription",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, applied the key table of targets/erving1807aug and placed four values by their neighbours (issue #3776).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: numbers compared with copies of the edition, values looked up again.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 42,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The key table was rebuilt earlier in this project's targets from Erving's letters of 1807.",
+  "key_evidence": "to, take, Florida, and, the, formerly, Lisbon come from known values and fit the clear text.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: both letters found and decoded, four values placed (issue #3776).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3776"
+   },
+   {
+    "who": "feyseel",
+    "role": "key or decipherment used",
+    "date": "2026",
+    "note": "Key table of Pinckney's code.",
+    "source": "targets/erving1807aug/key_pinckney.tsv"
+   },
+   {
+    "who": "ptj-editors",
+    "role": "key or decipherment used",
+    "date": "2020",
+    "note": "Values for six numbers in the notes to the letter of 4 June 1805.",
+    "source": "https://founders.archives.gov/documents/Jefferson/01-46-02-0513"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.593,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "16 of 27 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "141, 1507, 290 and 807: placed values",
+    "blocker": "open-codes",
+    "detail": "Other letters in this code would decide."
+   },
+   {
+    "item": "Open numbers 831, 265, 869, 457, 891, 1107",
+    "blocker": "open-codes",
+    "detail": "Not in the key table."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "pinckney4jun1805",
+    "label": "Charles Pinckney, Madrid, to Thomas Jefferson, 4 June 1805",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 8,
+    "holes": 3,
+    "read_share": 0.625,
+    "summary": "Pinckney and Monroe advise Jefferson to take Florida and the land to the Rio Bravo at once.",
+    "note": "3 holes in 8 cipher words: 141, 1507 and 290 are placed.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3776 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A whole sentence that agrees with the advice of 25 May 1805 as the editors' note gives it; river, bra- and -media- are placed."
+    }
+   },
+   {
+    "doc": "erving29oct1807",
+    "label": "George W. Erving, Madrid, to James Madison, 29 October 1807",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_words": 19,
+    "holes": 8,
+    "read_share": 0.579,
+    "summary": "Augereau, formerly at Lisbon, is to have a command; Erving's source is close to the Duke of Frias.",
+    "note": "8 holes in 19 cipher words: five open words, three with a sign that does not fit or is placed."
+   }
+  ]
+ }
+}

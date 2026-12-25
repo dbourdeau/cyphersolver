@@ -1,0 +1,27 @@
+# Translation
+
+In modern spelling, after issue #3887. Numbers for persons are left as they stand; the names in brackets come from the notes of 1774 to later letters.
+
+## ormiston21dec1697: Adam Cockburn of Ormiston, Ormiston, to William Carstares, 21 December 1697
+
+78 [Ormiston] is glad that 22 [Carstares] hopes to have the stop taken off 22's affair, even in decr[?]; but let not 9's affair suffer by it. You speak of 75's anchoring-ground; it's past fathoming by any I know. 10 [Duke Hamilton] may prove a security for 75. 22 resolves not to be for 83; but says not whether 22 will be for 77. Excuse 78 for his plainness[?]: a new[?] 54 [parliament], and 10 first minister of state, then joyful days for 25 and 68. 78 does not think that 73 will be active to get 10 made 75; for 73 loves to be depended on, not to be a follower.
+
+## ormiston1jan1698: The same, Edinburgh, 1 January 1698
+
+73 did write to 76, which 78 would not [have?] advised; but 76 has not declined. [...] might have been accepted, were 58 and 84 as stout for their friend as they ought to be. 74 [Seafield] has written to 78 about 78's being on the Treasury, and desires to know if 78 will allow 74 to move in it. 22 knows 78; 78 has made no answer; but if 74 minds to turn 78 out of the place he has, and put him in the Treasury, it will be no kindness. 22 has 78's mind: manage it; but let it not be known that 78 has said a word of it. [...] 74 enjoins secrecy to 78, which 78 does to 22.
+
+## ormiston6jan1698: The same, 6 January 1698
+
+Seeing 22 cannot be for 77, let 22 be as little for 7 or 83, and 78 shall be indifferent. [...] They say 56, alias Whigs, will suffer by it; yet 78 hopes otherwise, seeing 97 and 55 have not been so well this while bygone. 78 expects to hear to-morrow what December has produced. 22 has certainly heard how Phesdo drank 22's health as the man [who] made secretaries; this he did in 73's company. Make 72 73, and 78 72, and send 73 to some post in 65 [Scotland]; 72 would not keep it year and day, and then 78 might live. [...] if it was not 75's return for the vindicatings[?] were sent him by 22 and others.
+
+## ormiston14jun1698: The same, Edinburgh, 14 June 1698
+
+78 says he does not offer farther in 74's being president, seeing 43 [the King] has done it, but 78's objection remains. 'Tis talked here that 75 is under some discouragement; 73 will be here this week, and then we will be more able to judge of things. For Broomhall and his son, I am not rash in judging any body [...] My Lord Leven is with you by this time. You name your presidents when people are [in?] the way coming up.
+
+## ormiston17sep1698: The same, 17 September 1698
+
+74 says he is not engaged for filling any of the vacancies. 78 hears 22 is for 84 to succeed 73. 78 acquainted 74 with what 22 wrote about the mint; but 74 and 78 are both positive for 48. 78 has a great respect for the memory of the late Lord Cardross, but his son is no ways fit for that place, nor for any thing except a pension. As to a new commission of 20, 78 does most earnestly recommend it to 22 that neither 69 nor his son be left out. Let not 22 think the game so secure; and 78 will say it, 69 made not that opposition 52's party did, yet 52 has got a good bargain of the three thousand pound bond. 78 is named to be Treasurer-Depute; but if he cannot get 77 to succeed him, he will rather stand or fall as he is. If 22 say 77's part in 54 [parliament] cannot allow of that, let 22 and others remember former services; neither was his behaviour so bad as even the Court expected. 78 is confident 22 will remember 77's kindness when 22 was a prisoner; were 22's father and mother alive, they would join with 78 in this suit. If it cannot be at present, will 22 delay the Treasurer-Depute's place for a while, that the anger may have time to cool? [gap in print] For the Session, 78 hopes 22 will continue for Sir Gilbert Eliot. 75 is (78 hears, for 78 has not been of 75's cabin [20?]) for Sir Gilbert, but for his son Sir Alexander to be clerk. Now 22 be judge how matters would go in 20 with such two clerks as he and David Moncrief. Will ye laugh; 22 is under promises to befriend 95! 75 expects leave to come for Court. 78 is of another mind; for though he be desirous to see 22, yet it is in 65 [Scotland]. 78 knows no other argument to press what is above than to assure 22 he does it out of true love to 43 [the King] and friendship for 22. Farewell.
+
+## ormiston21nov1699: The same, Edinburgh, 21 November 1699
+
+78 thanks 22 for his freedom in relation to Darien. 22 must excuse 78 from giving any answer in writing; 78 cannot condemn 74 nor 76 [Carmichael]. 78's own inclinations are for a piece of money rather than a title. As to 77, let the precept bear the enclosed narrative [...] let it bear a present payment. 43 has elevated 8 with his lodgings, but it is said 10 has furniture in them, and 43 will get a letter. 75 [Marchmont] has these two days been very angry with 85, because 85 would not sign extravagant accounts of 91's. Lord, will you do nothing with 91, a most insignificant man? 8 drives 75 at present very hard; they are both high upon it at present. 75 took it ill 78 did not acquaint him ere he caused apprehend Coll. Graham; and 8 this night, when 78 acquainted 20 and asked their approbation, gave him a public disdainful gibe[?]. But let 43 lay his commands on some other; 78 is not covetous of it; 22 may know it puts no[?] money in 78's pocket.

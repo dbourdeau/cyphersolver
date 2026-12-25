@@ -92,14 +92,16 @@
   "tools": [
    "contributor's stenbock_sidjustering_v3.py (not run)",
    "replay/replay_stenbock1714.py",
-   "gloss_count/align.py, build_key.py, count.py, decrypt.py"
+   "gloss_count/align.py, build_key.py, count.py, decrypt.py",
+   "verify_replay.py"
   ],
   "models": [
    "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)",
-   "word alignment and count: Claude Opus 5.6 (AI agent) for Brice Dudout"
+   "word alignment and count: Claude Opus 5.6 (AI agent) for Brice Dudout",
+   "K1710 hybrid key integration & replay: Gemini / Antigravity (AI agent) for Viktor Kvant"
   ],
   "first_date": "2026-12-04",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -199,6 +201,17 @@
     "beam/DP decoding"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "what": "Split from PR #2619 on top of main (#3684): key_k1710_hybrid.tsv (516 entries, zero fitting on held-out 178V/192H) integrates K1710 CV-syllable grid 31-304, retains 572=god, and incorporates 8 corrections from Brice Dudout's bender1712 register-copy audit and stade1710 #2510 (280=nad, 391=berg, 455=conserv, 646=Carl, 892=sätt, 979=synnerhet, 1015=twifwel, 1049=wil). Deterministic replay (verify_replay.py): held-out 178V sim 0.7923 (20 nulls max 0.4310; 88/122 exact, 101/122 near), 192H sim 0.7324 (20 nulls max 0.2521; 86/157 exact, 120/157 near), all Swedish pages 3,450/5,904 exact (58.4%) / 4,315 near (73.1%), blind stenbock1713 petition 1,113/1,175 (94.7%) groups covered.",
+   "technique": [
+    "key matching",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {

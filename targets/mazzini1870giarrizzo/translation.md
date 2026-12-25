@@ -21,3 +21,25 @@ I can only tell you this: may **God**, 8, 7 and **Italy** **bless** the **decisi
 ## 11050: to Alfonso Giarrizzo, Messina, [Genova, .... luglio 1870]
 
 As for me, **first of all** (dap[prima]) I **ask** for a **congress** in 55, where you settle 19 [on the] **continent**, or leave me free, with a renewed pledge of 20, of course. Still, it is wrong in matters like these, of such high importance, to make a **fixed** **day** a condition. The smallest accident can get in the way, and the I[nsurrection?] of **a** **people** must not **depend** on that.
+
+## vmmmdcccclvi: to Antonino De Leo, a Messina, [Londra], 26 luglio [1869] (so dated in the edition; 1870)
+
+[..] the Rhine is enough to occupy all the French forces [..]
+
+It is necessary that 9 come out of the **cont[inent]** [the mainland], or 7 in the **rem[aining]** **hal[f]**. As to the first, you will hear from me. Meanwhile go on with the work, and above all on 44.
+
+## vmmmmccxl: to Alfonso Giarrizzo, [Genova, .... giugno 1870]
+
+The person you are pressing for is by now in B. [..] Naturally, he is in touch with **Bo[zzetti?]** and the others known to you. [..] The letters from 44 do not show all I should like: **Men[otti]**'s insistence on the **North** is not a good sign. [..] I would write to Men[otti], as you wish, but I do not believe I have any power over him.
+
+## vmmmmcclx: to Alfonso Giarrizzo, [Genova], 26 luglio 1870
+
+Why torment me? Can I say in conscience: 7 without B[ozzetti]? I think we shall have him; but there in any case is the hinge of the question, for me at least. We must **win**.
+
+## vmmmmcclxxiii: to Antonino De Leo, a Messina, [Genova], 2 agosto [1870]
+
+The friend, who left before the event, cannot understand the sense of what happened in Mil[an]. So I tell it briefly to you, for the friends and for those of D.
+
+After the **meet[ing]** [convegno], **Bol[...]**, **Mis[sori]** and the others decided on **Mil[an]**. A peaceful *meeting* was settled; an adjournment to a second one the week after; from the second, action. [..] They should have been quick to seize the chance, gone down to put up barricades and improvised a plan. But neither **[Miss[ori]]** nor the others appeared. [..]
+
+Of course, the decision **would b[e]** **immediat[e]**.

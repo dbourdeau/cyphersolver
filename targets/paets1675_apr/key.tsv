@@ -1,6 +1,6 @@
 # Key of the States General cipher for Madrid (1672), as used for Adriaen Paets's letter of 10 April 1675 (NL-HaNA 1.01.02 inv. 11673, scans 0197-0201).
 # Copied from targets/paets1673_1674/key.tsv with every value unchanged. Letter tables and codes marked 'published' are minimumnz's (targets paets1673_feb .. paets1675_jun, 7-8 Dec 2026), from the clerks' glosses; codes marked 'gloss' were added from glosses by Craig Vander Galien (12 Dec 2026), and 'this work' in their notes means that target. F.J.L. Krämer compiled the same key in 1892 and did not print it.
-# Only two rows are new, 221 and 341: codes of this letter without a known value. Nothing was fitted to this letter.
+# Only two rows are new, 221 and 341, codes that the sibling letters read before did not have. Nothing was fitted to this letter. The value of 221 was added on 25 Dec 2026 from the clerk's decipherment on the letter as received (issue #3791).
 alphabet	code	value	kind	status	note
 6	10	a	letter	published	Alphabet A (indicator 6)
 6	11	b	letter	published	Alphabet A (indicator 6)
@@ -164,5 +164,5 @@ code	301		nomenclator	open	the King of Sweden: 300 is Sweden (cf. 307/308 and 32
 code	311		nomenclator	open	not known; the sense is "what force each of the partners had to bring into the field"
 code	320		nomenclator	open	the Marquis del Fresno, Spanish ambassador in London: Krämer's paraphrase of these sentences from the original (1892, p. 135) names Fresno; no gloss seen, so counted as a hole
 code	405		nomenclator	open	probably one of the words for "the said" (401 voors., 402 voorn., 404 gemelte, 407 hooghstged.); no gloss seen
-code	221		nomenclator	open	a prince (or princes) who was to have, with the King of Denmark, 120,000 escudos out of the Emperor's subsidies (0200R); no gloss seen, a hole
-code	341		nomenclator	open	clear on the image (0199R); "om het 341 aldaer te vergroten": from the sense probably a slip for 381, Leger; a hole
+code	221	Bisschop van Osnabrugge	nomenclator	gloss	clerk's gloss on the letter as Fagel received it, NL-HaNA 3.01.18 inv. 385 scan 0165L (issue #3791; seen on the scan in the review)
+code	341		nomenclator	open	a slip in the register copy (0199R) for 381, Leger: the letter as received has 381 there, glossed "Leger" (inv. 385 scan 0163R, issue #3791); still a hole of the register copy

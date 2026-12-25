@@ -39,7 +39,7 @@ Lance Skarada (`lskarada`) posted a table of the same design on 21 December 2026
 | 212 | quando | *quando* |
 | 228 | V.E. / V.S. | *V.E.* |
 
-This suggests that D/0086 belongs to the same correspondence. Nothing of his reading is taken over in this folder.
+This suggests that D/0086 belongs to the same correspondence. Nothing of his reading is taken over in this folder. D/0086 is filed as `../mantua1685` (25 December 2026).
 
 ## Test
 

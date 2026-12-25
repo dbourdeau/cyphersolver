@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "2345",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 443, cc. 678r-679v (ASF PAD images 602630-602633); cipher on c. 678v l. 20, c. 679r ll. 1-6 and the postscript (10 lines) (catalogue 2345)",
       "date": "Rome, 14 March 1555",
       "year": 1555,
@@ -93,7 +93,7 @@
       "Claude Opus 5.6 (two blind sign-reading passes, 22 Dec 2026)"
     ],
     "first_date": "2026-12-10",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -152,15 +152,24 @@
     {
       "date": "2026-12-22",
       "kind": "verification",
-      "what": "The five signs counted as holes on 10 Dec (et, solamente, ostination, che twice), whose values are Viktor Kvant's own relabels, put again on forced-choice sheets with rules hashed before any answer: one person (B. Dudout, 4 of 4 controls; classed not independent by the sheet's rule) and two new Claude Opus 5.6 agents (7 of 7 controls each, same model, so not independent of each other) all gave Kvant's values, the reverse of the two transcription readers of 10 Dec; cause not established. The frame for the sign of ostination was misplaced on the person's sheet. The condition of a second human reader (rule of the sheet, §5) is not met, so the count stays 128 of 138 (it would be 133, 96.4%); class unchanged.",
+      "what": "The five signs counted as holes on 10 Dec (et, solamente, ostination, che twice), whose values are Viktor Kvant's own relabels, put again on forced-choice sheets with rules hashed before any answer: one person (B. Dudout, 4 of 4 controls; classed not independent by the sheet's rule) and two new Claude Opus 5.6 agents (7 of 7 controls each, same model, so not independent of each other) all gave Kvant's values, the reverse of the two transcription readers of 10 Dec; cause not established. The frame for the sign of ostination was misplaced on the person's sheet. The condition of a second human reader (rule of the sheet, §5) is not met, so the count stays 128 of 138 (it would be 133, 96.3%); class unchanged.",
       "technique": [
         "manual reconstruction"
       ],
       "result": "partial"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "what": "The same five signs read by a second human reader, a different person from Brice, who had not seen the reading (initials kept on file): one forced-choice sheet, rule hashed before any answer, 7 of 7 controls right, 5 of 5 signs with Viktor Kvant's values (3, 1, 5, 2, 2). The five words count as read: 128 -> 133 of 138 cipher words (96.3%), the condition set in the maintainer review of PR #3624. The two transcription readers of 10 Dec had the other value on all five; cause not established.",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered based on plaintext from external sources",
     "method_basis": "The letter has no decipherment; the key was rebuilt by the contributor from the decipherments of the time of two other Baldovino letters (Mediceo 436 c. 851r, 443 c. 79r), with no value taken from this letter, and tested on it blind before the reading (H2).",
@@ -175,10 +184,10 @@
       "historical consistency"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.928,
+    "fraction_read": 0.963,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.txt over words_c678v_c679r.tsv: 138 cipher words, 10 holes (codes 42 and 72, cerca[to], d[a], d[e]l, and five words on relabelled signs: et, solamente, ostination, che twice), 128 read, counted 10 Dec 2026 (round 33). On 22 Dec 2026 one person and two AI passes of one model gave the relabelled values; a second human reader (rule of the sheet, §5) is still wanted, and the five would make 133.",
+    "fraction_read_source": "reading.txt over words_c678v_c679r.tsv: 138 cipher words, 5 holes (codes 42 and 72, cerca[to], d[a], d[e]l), 133 read, counted 25 Dec 2026 (133/138 = 0.9637, cut to 0.963; round 33: 128). Five of the words (et, solamente, ostination, che twice) rest on signs relabelled by the contributor after decoding and confirmed on 25 Dec 2026 by a second human reader who had not seen the reading.",
     "codes_open": {
       "open": 2,
       "tokens_open": 2
@@ -219,11 +228,6 @@
         "item": "d[a] written do, d[e]l written dl",
         "blocker": "illegible",
         "detail": "the writer's slip and abbreviation, read as written"
-      },
-      {
-        "item": "five words on relabelled signs: et (c. 678v l. 20, 57/37), solamente (c. 679r l. 1, final 03/13), ostination (l. 3, 19/59), che (l. 3 and P01, 12./22.)",
-        "blocker": "illegible",
-        "detail": "on the 2000-px ASF PAD scan the two transcription readers read the first value, one person and two AI passes on forced-choice sheets the second (22 Dec 2026); a second human reader is wanted"
       }
     ],
     "texts": [
@@ -235,17 +239,17 @@
         "reading": "reading.txt",
         "translation": "translation.txt",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
         "clear_markup": "⟨⟩",
-        "read_share": 0.928,
+        "read_share": 0.963,
         "cipher_words": 138,
-        "holes": 10,
+        "holes": 5,
         "summary": "Writing nine days before Julius III's death, Baldovino tells Cosimo what the French ambassadors told Ascanio della Corgna of their plans to relieve Siena; in cipher, Ascanio's view that the show of preparations only aims to keep the Sienese obstinate and the [42] tied down in Tuscany away from Piedmont, and, in the postscript, news from Montalcino that the [72] distrusts mastro Ambrosio, to whom he had told a plot in Piombino, whose garrison was reinforced after Ambrosio's return from Florence.",
         "reading_review": {
           "grade": "A",
-          "by": "Claude (AI agent), maintainer review round 33",
-          "date": "2026-12-10",
-          "note": "Read reading.txt against decryption_key_output.txt: both cipher blocks are coherent Italian of the period; holes are two single codes, one word at the gutter, two writer's slips and five words on signs relabelled after decoding that the scan does not settle.",
+          "by": "PR review of #3920 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-25",
+          "note": "Read reading.txt again after the recount: both cipher blocks are coherent Italian of the period. Five holes are left: two single codes, one word at the gutter and two slips of the writer. The five relabelled signs are counted on the answer of a second human reader, as reported by the contributor; the sheet was not seen in the review.",
           "reader_kind": "model",
           "independent": false
         }

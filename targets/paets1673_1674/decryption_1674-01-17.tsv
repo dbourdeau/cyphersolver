@@ -8,7 +8,7 @@ seq	scan	side	band	line	place	kind	numbers	grades	table	letters	status	reading	n
 7	0081	R	L2_p01_0081R_L01-11	4	text	code	390	m	-	390	code	Tractaet	published by minimumnz (Cyphersolver targets paets1673_feb .. paets1675_jun), from the clerk's glosses
 8	0081	R	L2_p01_0081R_L01-11	4	text	word	29,10,25,14,21	uuuuu	A	waren	plain	waren	
 9	0081	R	L2_p01_0081R_L01-11	5	text	word	28,31,27,16,14,29,18,26,26,14,19,27	uuuuuuuuuuuu	A	uytgewisselt	plain	uytgewisselt	
-10	0081	R	L2_p01_0081R_L01-11	9	text	word	13,14,10,12,27,14	uuumuu	A	deacte	ok	de acte	judged sound from the decoded text
+10	0081	R	L2_p01_0081R_L01-11	9	text	word	13,14,10,17,27,14	uuueuu	A	deahte	slip	de a[c]te	17 (h) written where 12 (c) is meant; the first transcription had 12 without a mark (issue #3785, seen on the scan in the review)
 11	0081	R	L2_p01_0081R_L01-11	9	text	word	28,10,21	uuu	A	uan	plain	van	
 12	0081	R	L2_p01_0081R_L01-11	9	text	word	25,10,27,18,15,18,12,10,27,18,14	uuuuuuuuuuu	A	ratificatie	plain	ratificatie	
 13	0081	R	L2_p01_0081R_L01-11	11	text	word	20,14,27	eee	A	met	plain	met	
@@ -355,7 +355,7 @@ seq	scan	side	band	line	place	kind	numbers	grades	table	letters	status	reading	n
 354	0084	L	L2_p06_0084L_L01-12	6	text	word	20,17,13,26	uuuu	B	niet	plain	niet	
 355	0084	L	L2_p06_0084L_L01-12	6	text	word	18,17,11,16,26	uuuuu	B	licht	plain	licht	
 356	0084	L	L2_p06_0084L_L01-12	6	text	word	10,13,25,28,30,11,11,13,20	uuuuuuuuu	B	beswyccen	plain	beswyccen	
-357	0084	L	L2_p06_0084L_L01-12	8	text	word	12,1?,20	eee	B	d?n	lost	d[e]n	second digit of the middle number under an ink blot
+357	0084	L	L2_p06_0084L_L01-12	8	text	word	12,13,20	eee	B	den	ok	den	the 3 of 13 shows under the blot (issue #3785)
 358	0084	L	L2_p06_0084L_L01-12	8	text	word	25,26,32,13,26	uuuuu	B	staet	plain	staet	
 359	0084	L	L2_p06_0084L_L01-12	8	text	word	29,32,20	uuu	B	xan	slip	[v]an	29 (x) written where 27 (u/v) is meant; digits clear on the image
 360	0084	L	L2_p06_0084L_L01-12	8	text	code	255	u	-	255	code	Haer Ho: Mo:	published by minimumnz (Cyphersolver targets paets1673_feb .. paets1675_jun), from the clerk's glosses
@@ -427,7 +427,7 @@ seq	scan	side	band	line	place	kind	numbers	grades	table	letters	status	reading	n
 426	0084	L	L2_p06_0084L_L25-34	9	text	word	19,21,13,26	uuuu	B	moet	plain	moet	
 427	0084	L	L2_p06_0084L_L25-34	9	text	word	16,13,26	uuu	B	het	plain	het	
 428	0084	L	L2_p06_0084L_L25-34	9	text	word	32,11,11,21,19,22,18,17,25,25,13,19,13,20,26	uuuuuuuuuuuuuuu	B	accomplissement	plain	accomplissement	
-429	0084	L	L2_p06_0084L_L25-34	10	text	word	27,32,20,12,13,32,18,18,17,32,20	muuuuuuuuuu	B	uandeallian	slip	van de allian[tie]	the word ends with 20 and a comma at the foot of the page; the next page (0084R) begins with clear text "Men kan nu"
+429	0084	L	L2_p06_0084L_L25-34	10	text	word	27,32,20,12,13,32,18,18,17,32,20,26,17,13	muuuuuuuuuueee	B	uandealliantie	ok	van de alliantie	the word goes on in the first line of 0084R ("26,17,13. te weegh brengen."), which the first transcription left out (issue #3785, seen on the scan in the review)
 430	0084	R	L2_p07_0084R_L01-11	1	text	word	16,32,24,26,17,15,13,24	uuuuuuuu	B	hartiger	plain	hartiger	
 431	0084	R	L2_p07_0084R_L01-11	1	text	word	25,22,24,13,11,13,20	uuuuuuu	B	sprecen	plain	sprecen	
 432	0084	R	L2_p07_0084R_L01-11	1	text	word	32,18,25	uuu	B	als	plain	als	
@@ -661,7 +661,7 @@ seq	scan	side	band	line	place	kind	numbers	grades	table	letters	status	reading	n
 660	0085	R	L2_p09_0085R_L21-30	10	text	word	21,14,13,14,25,19,10,21,13,27	uuuuuueeeu	A	nederlandt	ok	nederlandt	words divided; no letter changed
 661	0085	R	L2_p09_0085R_L31-37	1	text	word	12,10,23,10,11,14,19	uuuuuuu	A	capabel	plain	capabel	
 662	0085	R	L2_p09_0085R_L31-37	1	text	word	22,20,29,20,27	uuuuu	A	omwmt	slip	om w[a]t	fourth number is 20 (m) on the image where 10 (a) is meant
-663	0085	R	L2_p09_0085R_L31-37	1	text	word	16,22,14,27,26,22,14	uuumumu	A	goetsoe	slip	goets [t]e	sixth number is 22 (o) on the image where 27 (t) is meant
+663	0085	R	L2_p09_0085R_L31-37	1	text	word	16,22,14,27,26,27,14	uuumumu	A	goetste	ok	goets te	the sixth number is 27, first read 22 (issue #3785)
 664	0085	R	L2_p09_0085R_L31-37	2	text	word	28,31,27,29,14,25,12,12,14,21	uumuuuuuuu	A	uytwerccen	ok	uytwerccen	words divided; no letter changed
 665	0085	R	L2_p09_0085R_L31-37	3	text	word	29,14,21,26,12,17	uuuuuu	A	wensch	ok	wensch	judged sound from the decoded text
 666	0085	R	L2_p09_0085R_L31-37	3	text	word	13,10,27	uuu	A	dat	plain	dat	
@@ -741,7 +741,7 @@ seq	scan	side	band	line	place	kind	numbers	grades	table	letters	status	reading	n
 740	0086	L	L2_p10_0086L_L25-34	4	text	word	26,31,21,14	uuuu	A	syne	plain	syne	
 741	0086	L	L2_p10_0086L_L25-34	4	text	word	16,14,29,10,26,26,12,17,14,21	uuuuuuuuuu	A	gewasschen	plain	gewasschen	
 742	0086	L	L2_p10_0086L_L25-34	5	text	word	14,21	uu	A	en	plain	en	
-743	0086	L	L2_p10_0086L_L25-34	5	text	word	20,10,21,25,15,10,12,27,28,25,14,21	uuuuuuuuuuuu	A	manrfacturen	slip	man[u]facturen	fourth number is 25 (r) on the image where 28 (u) is meant
+743	0086	L	L2_p10_0086L_L25-34	5	text	word	20,10,21,28,15,10,12,27,28,25,14,21	uuuuuuuuuuuu	A	manufacturen	ok	manufacturen	the fourth number is 28, its 8 open at the top, first read 25 (issue #3785)
 744	0086	L	L2_p10_0086L_L25-34	5	text	word	13,14,11,18,27	uuuuu	A	debit	ok	debit	judged sound from the decoded text
 745	0086	L	L2_p10_0086L_L25-34	6	text	word	17,14,20	uuu	A	hem	plain	hem	
 746	0086	L	L2_p10_0086L_L25-34	6	text	word	17,14,27	uuu	A	het	plain	het	

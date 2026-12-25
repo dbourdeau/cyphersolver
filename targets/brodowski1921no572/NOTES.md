@@ -1,6 +1,6 @@
 # brodowski1921no572: Stefan Brodowski to Georgy Chicherin, Berlin to Moscow, 27 June 1921: SWET Radiogram Nr 572 for Lozovsky on Profintern delegates and Monotype paper rolls (CAW-WBH I.301.8.660/2 p. 80, catalogue 9189)
 
-Status: read (short-text floor: 1 hole in 31 words; strict cipher-word share `30 / 31 = 96.77%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `17`-column SWET Order `067` permutation `[16, 0, 6, 14, 2, 7, 15, 1, 8, 5, 9, 11, 12, 4, 10, 13, 3]`; `141 / 145 = 97.2%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read (short-text floor: 1 hole in 31 words; strict cipher-word share `30 / 31 = 96.77%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `17`-column SWET Order `067` permutation `[16, 0, 6, 14, 2, 7, 15, 1, 8, 5, 9, 11, 12, 4, 10, 13, 3]`; `141 / 145 = 97.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

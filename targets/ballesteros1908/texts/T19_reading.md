@@ -1,0 +1,1 @@
+Hónrome comunicar a usted que por tren de hoy marcharon para esa plaza el Coronel Valdez, tres oficiales y cincuenta tropa del Tercer Regimiento y un oficial y treinta tropa del Diez y Ocho Batallón, conduciendo treinta y dos presos.

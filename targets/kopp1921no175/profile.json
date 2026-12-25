@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 103 groups from I_301_8_660_4.pdf pp. 70-71, aligned 25-group counters and dual SWET decimal indicators, applied refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090) with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -122,13 +122,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf pp. 70-71): One visually confirmed handwriting correction applied after 220 DPI inspection: grp[91] 41080 -> 41090 (open-loop 9 on p. 71; restores значительных). All remaining marked words and unread span were verified at 220 DPI as ink-confirmed wireless/clerk slips on this single-witness sheet (blocker set to illegible).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090); 52 of 64 cipher words are exact (81.25%, 215/236 scored pairs exact = 91.1%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090); 53 of 64 cipher words are exact (82.81%, 216/236 scored pairs exact = 91.5%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "key recovered",
@@ -142,9 +148,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (52/64 exact words = 81.2%, 215/236 exact pairs = 91.1%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 4.43 / 6.65 / 6.80, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (53/64 exact words = 82.8%, 216/236 exact pairs = 91.5%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
     },
     "credits": [
       {
@@ -178,15 +184,15 @@
     ],
     "gaps": [
       {
-        "item": "12 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
-        "blocker": "workable",
+        "item": "11 bracketed/unread word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 70-71 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.8125,
+    "fraction_read": 0.8281,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 22-column Order 090r: 52 of 64 cipher words exact (81.25%), 11 marked, 1 unread, 0 unmarked (215/236 scored pairs exact = 91.1%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 53 of 64 cipher words exact (82.81%), 10 marked, 1 unread, 0 unmarked (216/236 scored pairs exact = 91.5%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -203,10 +209,16 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #3095 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on Zinoviev's advice on Rákosi and Alpári. 52 of 64 words exact, the rest repaired in brackets."},
-        "read_share": 0.8125,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3095 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Connected text on Zinoviev's advice on Rákosi and Alpári. 53 of 64 words exact, the rest repaired in brackets."
+        },
+        "read_share": 0.828125,
         "cipher_words": 64,
-        "holes": 12,
+        "holes": 11,
         "summary": "Confirmed signed by Lev Karakhan (Nr 2092, resolving the catalogue's tentative attribution), this Moscow-to-Berlin SWET wire relays an urgent Comintern directive from Chairman Grigory Zinoviev to Comrade Thomas (Jacob Reich) ahead of the May 14–16, 1921 Founding Congress of the Communist Party of Czechoslovakia: because Comintern emissaries Mátyás Rákosi and Gyula Alpári had alienated Czech leaders Alois Muna, Břetislav Hula, and Antonín Zápotocký, the Small Bureau proposes keeping Rákosi and Alpári away from Czechoslovakia and sending the Spanish delegate or Paul Werner (Paul Frölich) instead so as to win a congress majority even at the cost of major personal concessions."
       }
     ]

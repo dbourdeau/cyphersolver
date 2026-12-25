@@ -1,6 +1,18 @@
 # La Guiche (Rome) to Montmorency, 22 Nov 1551: catalogue no. 10 (part)
 
-Status: read in part, open avenues (20 Dec 2026: 92 of 99 cipher words read, strict count, `dec20/reading.md`; print done, Ribier 1666 has no copy of the letter; the l-for-g sign and one word of the struck lines are still workable)
+Status: read (25 Dec 2026: 166 of 169 cipher words, 98.2%, strict count, `houtrouw/reading.md`; an independent re-solution, George Lasry solved the letter in 2022)
+
+## 25 Dec 2026: the whole letter, and George Lasry's solution of 2022 (issue #3753)
+
+This section wins over everything older below.
+
+- **Earlier solution.** George Lasry solved this letter in 2022. Cryptiana says so (`code/henryii.htm`, BnF fr. 3138 f. 59) and shows pictures of the decipherment of ff. 59r, 59v and 60v (`code/GL.htm`). Our target said "no decipherment"; that was wrong. The key here was broken without it, so the method stays ciphertext-only, as an independent re-solution. The review compared the pictures with the reading below: they agree, and the four-dot sign is open there too.
+- **The cipher is not all on f. 60v.** The letter begins on f. 59r: seven lines of cipher at the foot of that page and a line and a half on f. 59v. Jacob Houtrouw (TheLightningCount), with Claude, transcribed and read them and copied f. 60v again. Files in `houtrouw/` (CC BY 4.0).
+- **Six signs told apart:** three separate slanted strokes on a base = g (was filed as the l sign), g with its tail swept left = u/v, three uprights and two bars = ll, one upright and two bars = mm, two crossing loops = h (one word), trident = x (one word). The values were fixed from ff. 59r and 59v before f. 60v was opened again.
+- **Count** (measure_text, cipher words only): f. 59r 56 of 57, f. 59v 12 of 13, f. 60v 98 of 99, together 166 of 169. Holes: c[h]oses, deu[x], the four-dot sign.
+- **Clear words corrected:** "[?Mignet]" is Niquet; "de la Seance" is "et que sçavez"; "Car ledict personnage" is "J'ay dict au personnaige".
+- No other letter in this cipher in fr. 3138 (all 102 views looked through by the contributor).
+- Replay: `python houtrouw/replay.py` gives `houtrouw/decryption.txt`.
 
 Catalogue entry 10 ("La Guiche (Rome), Noailles (Venice), Seure (Lisbon)", class C) grouped three ambassadors'
 letters in two BnF recueils. Worked 2026-09-21 (one session, Claude Opus 5). Split on 14 Oct 2026 from the joint
@@ -157,16 +169,14 @@ thumbnail was cut and before the answers; one amendment tightened five boxes bef
 
 ## Remaining gaps
 
-Measured 20 Dec 2026 (`dec20/reading.md`, cipher words only): 92 of 99 read, 7 holes.
+Measured 25 Dec 2026 (`houtrouw/reading.md`, cipher words only): 166 of 169 read, 3 holes.
 
-- La Guiche f. 60v: the four-dot code sign (::) after 'mal satisfaict de' - blocker: no-key-material; one occurrence, no key of La Guiche's cipher in the repository or in Ribier 1666; conjecture 'l'Empereur' (grade I)
-- La Guiche f. 60v: the l sign W where the sense wants g (Die[g]o in L0 and L4, vn[g] in L1), 3 holes - blocker: workable; polyphone or look-alike, not told apart at the Gallica full resolution; a blind shape plate could settle it
-- La Guiche f. 60v: the tailed 9/g sign in L1 'q[u]e' and L10 'ser[v]ice', 2 holes - blocker: no-key-material; a sign outside the key, two occurrences; plate 2911 answered 'none / other'
-- La Guiche f. 60v: L1 '[?moie]' in the struck lines, 1 hole - blocker: workable; the key gives m o i e and no reading fits with one sign changed
+- f. 60v: the four-dot code sign (::) after 'mal satisfaict de' - blocker: open-codes; one occurrence, open in George Lasry's decipherment too; conjecture 'l'Empereur' (grade I)
+- f. 59r c[h]oses and f. 59v deu[x] - blocker: too-short; each sign stands in this one word only, the words are not in doubt
 
 ## Escalation
 
-- [x] siblings: checked the leaf (f. 60v-61r), the next leaf and the margin of La Guiche's letter, and Morvilliers' 1549 letter in the same volume (fr. 3138 view 70, with its decipherment, a different key); the rest of fr. 3138 was not searched for other letters in this cipher (see Maintainer decisions, 20 Dec 2026, and Open avenues)
+- [x] siblings: checked the leaf (f. 60v-61r), the next leaf and the margin of La Guiche's letter, and Morvilliers' 1549 letter in the same volume (fr. 3138 view 70, with its decipherment, a different key); the rest of fr. 3138 was looked through on 24 Dec 2026 by Jacob Houtrouw (102 views, no other letter in this cipher; before that see Maintainer decisions, 20 Dec 2026, and Open avenues)
 - [x] clear-pages: La Guiche has no decipherment on the leaf, the next leaf or the margin
 - [x] known-keys: 20 Dec 2026, the repository searched for keys of French correspondence from Rome c. 1551, of La Guiche and of fr. 3138: only Morvilliers's 1549 despatch (fr. 3138 no. 24, f. 70, another alphabet); none values the code sign or the tailed 9
 - [x] print: 20 Dec 2026, Ribier, Lettres et memoires d'estat (1666), vol. 2, OCR text of archive.org `bub_gb_qWTswSr32NYC` grepped: no copy of this letter, no decipherment; Barnabo Adorne (pp. 189-191) and Dom Diego's departure from Rome in Nov 1551 (pp. 355-356) are there (see the 20 Dec section). A web search (20 Dec) found no edition either

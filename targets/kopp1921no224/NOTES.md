@@ -1,6 +1,6 @@
 # kopp1921no224: Viktor Kopp (Konstantin Umansky) to Georgy Chicherin for Narkompros MUZO Arthur Lourié, Berlin to Moscow, 13 April 1921: SWET Radiogram Nr 224 on organizing State Russian concerts abroad with Hermann Scherchen and Gosizdat publishing credits (CAW-WBH I.301.8.660/4 pp. 78-79, catalogue 9092)
 
-Status: read (strict cipher-word share `42 / 44 = 95.45%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 19-column SWET Order `053`; `227 / 230 = 98.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read (strict cipher-word share `42 / 44 = 95.45%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 19-column SWET Order `053`; `227 / 230 = 98.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

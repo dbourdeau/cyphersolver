@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ags-3594-156",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AGS, EST,LEG,3594,156 (PARES 3586918), image 1",
    "date": "19 May 1638",
    "year": 1638,
@@ -22,10 +22,10 @@
     "location": [
      "separate folio"
     ],
-    "source": "EST,LEG,3594,153 (PARES 3586887), a plain copy of the same letter signed Siruela, reported by Brice Dudout on 16 Dec 2026 (issue #2531) after the reading; not checked by the reviewer (PARES 403/429). The survey of 28 Oct 2026 had found none among 3594,110-242."
+    "source": "Already known in clear: EST,LEG,3594,153 (PARES 3586887), a plain copy of the same letter signed Siruela, reported by Brice Dudout on 16 Dec 2026 (issue #2531) after the reading, transcribed here as validation/153_plain.txt; not checked by the reviewer (PARES 403/429). The survey of 28 Oct 2026 had found none among 3594,110-242."
    },
    "length": {
-    "tokens": 240,
+    "tokens": 241,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
@@ -100,9 +100,9 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "AGS Estado leg. 3594 no. 153 (PARES 3586887): contemporary plain copy of 156, reported by Brice Dudout 16 Dec 2026 (issue #2531); the PARES survey of 28 Oct 2026 had missed it. Catalogue 755; no other reading known.",
+   "where": "AGS Estado leg. 3594 no. 153 (PARES 3586887): contemporary plain copy of 156, reported by Brice Dudout 16 Dec 2026 (issue #2531); the PARES survey of 28 Oct 2026 had missed it. The key and the reading of 28 Oct did not use it; the recount of 25 Dec 2026 does, for six words. Catalogue 755; no other reading known.",
    "found": "after reading",
-   "used": false
+   "used": true
   },
   "inputs": [
    "images",
@@ -165,10 +165,13 @@
   {"date": "2026-12-17", "kind": "verification", "what": "Escalation steps recorded: known-keys (K3k of philip1638, same Genoa family, lists 205 = haciendo from its C06 learning on the 151/150 pairs, not re-derived; 197 not in K3k); print (web search for an edition of Siruela's 1638 Genoa letters, none found); key-rebuild (197 and 205 occur once each; no rebuild from the cipher can value them); retry (regraded with K3k: 205 kept restored until C06's independence is confirmed, 197 none, the probable words are sign or sense questions). No change to the count.", "result": "partial"},
   {"date": "2026-12-17", "kind": "control", "what": "Brice Dudout (issue #2624) had the two 86s of l.6 (aquí) and l.11 (quien) and the l.8 group of instancias read again by two AI models (Claude Sonnet and Claude Opus, same brief and crops, blind to the reading, 4/4 controls each, brief hashed before the runs; hash kept with his working notes, not in this repository): both read the 86s as hooked (= qui) and the group as 12, against his own sheets G (plain, 12) and 16 Dec (hooked, 17). Machine readings, not a human sign check: not counted. No change to the count (with 3594,153 these words no longer depend on the sign); the human check of the hook against 158, 160 and 169 stays open.", "result": "partial"},
   {"date": "2026-12-18", "kind": "verification", "what": "Not applied: contributor, not independent. Sign sheet put to one human reader (Brice Dudout), rule hashed beforehand (SHA-256 49ffe7b0...0402d), four witnesses of known answer all correct, expected reading declared not seen. Answers: Hooked and plain 86 read as the same 86 (L06 aqui, L11 quien: sure); 17 for the sign of instancias (sure); e for the sign of me (L04 ot -> et: sure). Read counts, sure words only: 87 of 94 (0.926) on the sheet-G corrections, 89 of 94 on the filed files; counting these answers would give 90 of 94 = 0.957. One human reader, the contributor, who had seen these signs on earlier sheets; not a sign_check (fewer than 8 questions here); no count, transcription or class is changed. Crops not republished.", "result": "partial"},
-  {"date": "2026-12-21", "kind": "access", "what": "Plain copy 3594,153 (PARES 3586887, free reproduction) obtained from PARES and transcribed into validation/153_plain.txt (one non-blind reading by Claude Opus, one reading by Claude Fable blind to the cipher); the 94 cipher words aligned against it in validation/153_alignment.tsv: 92 confirmed, 1 differs (no. 40), 1 not settled (197). Recount to 93 of 94 reported, not applied: it waits for the #710 and sheet G corrections to be committed. Figures and class unchanged.", "result": "partial"}
+  {"date": "2026-12-21", "kind": "access", "what": "Plain copy 3594,153 (PARES 3586887, free reproduction) obtained from PARES and transcribed into validation/153_plain.txt (one non-blind reading by Claude Opus, one reading by Claude Fable blind to the cipher); the 94 cipher words aligned against it in validation/153_alignment.tsv: 92 confirmed, 1 differs (no. 40), 1 not settled (197). Recount to 93 of 94 reported, not applied: it waits for the #710 and sheet G corrections to be committed. Figures and class unchanged.", "result": "partial"},
+  {"date": "2026-12-25", "kind": "transcription", "what": "Corrections of #710 and sign sheet G entered in the filed transcription: L01 barred 8, L04 ot -> et and 16 added at the line end, L06 it -> ut, L08 17 -> 12 (disputed, NOTES), L10 circumflex on the 8; decryption.txt regenerated from key_K3f.tsv, sign by sign. Two words of validation/153_plain.txt corrected after a third AI look at the saved image: L2 al (was el), L6 nueuas (was muchas); the blind AI reading of 21 Dec already had both. The copy therefore confirms 90 of the 94 words, not 92.", "result": "worked"},
+  {"date": "2026-12-25", "kind": "control", "what": "Sign sheet put to a different person from Brice, who had not seen the reading (initials kept on file); rule hashed beforehand (SHA-256 49ffe7b0...0402d). Seven questions on this letter, two of them witnesses, both correct; the rule asks for four witnesses, so the sheet is two short of it. Answers: hooked 86 at L06 (aqui) and L11 (quien); et at L04 (me); 17 at L08, with 37 for the neighbouring 32, which would spell instansias and leave the word probable. Recorded, not counted: no word of the recount rests on it, and it is not a sign_check (five target signs, eight needed).", "result": "partial"},
+  {"date": "2026-12-25", "kind": "verification", "what": "Recount asked for on #2742, sure words only: 93 of 94 (0.989, truncated). 87 given by the key (84 also in the plain copy 3594,153, 3 where the copy has another word: el/al, provisiones/provision, muchas/nueuas); 6 sure only by the copy (marques, aqui, instancias, haciendo, faltando, quien); 1 hole, code 197. By the key alone: 87 of 94 (0.925). If the three differing words were holes: 90 of 94 (0.957). Class read in part -> read by the maintainer's answers of 17 Dec (#2531), for him to confirm.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-11-02", "verdict": "not applicable", "notes": "The key was validated in the target's own pre-registered held-out test (3594,160 against its clear copy 3594,159: 0.896 of characters, 0.784 of words; 200 permuted-value controls at the 99th percentile 0.343 and 0.204); the n-gram validator was not rerun."}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key rebuilt from other letters of the same cipher with their contemporary plain copies, validated on a held-out pair, then applied to 3594,156.",
@@ -176,12 +179,14 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.926,
+  "fraction_read": 0.989,
+  "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (17 Dec 2026, issue #2531): 87 of 94 on the corrections of sign check G (5 probable, 1 restored, 1 unresolved as holes); the committed files, not yet recoded, give 89 of 94 (0.947); 93 of 94 once the plain copy 3594,153 is transcribed and the corrected files are committed (transcribed 21 Dec 2026, recount not applied; NOTES). The sign sheet of 18 Dec 2026 is not applied (contributor, not independent). Before: 93 of 94 (0.989), probable counted as read.",
+  "fraction_read_source": "validation/153_alignment.tsv, column sure_by: 94 cipher words, sure words only (25 Dec 2026). 93 sure: 84 given by the key and by the plain copy 3594,153, 3 by the key where the copy has another word, 6 by the copy only; 1 hole (code 197). By the key alone 87 of 94 (0.925). Figures truncated, not rounded. Before: 87 of 94 (17 Dec 2026), 89 of 94 on the files as then committed.",
   "first_break": true,
   "verification": [
    "matched control",
+   "independent clear copy",
    "historical consistency"
   ],
   "credits": [
@@ -195,7 +200,8 @@
   "gaps": [
    {
     "item": "code 197 (a person)",
-    "blocker": "open-codes"
+    "blocker": "open-codes",
+    "detail": "Occurs once; the plain copy 3594,153 has an abbreviated, blotted name there, perhaps Don Francisco de Melo: not settled."
    }
   ],
   "texts": [
@@ -207,16 +213,19 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "In the spring of 1638 the Spanish ambassador at Genoa had to lay in munitions on the spot. The King had ordered the Marquis Pablo Jerónimo Pallavicino (“Palavesín”) to advance him the money; the Marquis was stalling. Velasco told the King in cipher: if he failed his suppliers, they would fail him in turn.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-10-31",
-     "note": "Read as sentences 31 Oct 2026: coherent Spanish dispatch (Palavesín delaying the royal order on munitions money); one unresolved group (197, a name) and a few {probable} words, scattered."
+     "by": "PR review of #3918 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Read as sentences with the translation: coherent Spanish dispatch on the money for munitions; one hole, code 197, a name. Six words are counted on the plain copy no. 153 alone; its image was not opened in the review and no person has checked it."
     },
-    "read_share": 0.926,
-    "note": "18 Nov 2026, cipher words only, sure words only: 89 of 94 words certain on the repository files (94.7%); 87 of 94 (92.6%) on the corrected files proposed on #710 (18 Nov 2026). Probable, restored and unresolved words are holes."
+    "read_share": 0.989,
+    "cipher_words": 94,
+    "holes": 1,
+    "note": "25 Dec 2026, cipher words only, sure words only: 93 of 94 (0.989). 87 words are given by the key; marqués, aquí, instancias, haciendo, faltando and quien are sure only by the contemporary plain copy 3594,153. The hole is code 197."
    },
    {
     "doc": "ags-3594-160",
@@ -251,7 +260,7 @@
     "not_counted": 0,
     "rule": "NOTES, Sign check G, 18 Nov 2026; the rule is written there, as fixed on 18 Nov 2026 before the answers; it was not hashed",
     "sheet_faults": "none found",
-    "note": "Sheet G, letter 3594,156. The checker is the contributor of the reading. Answers: sign_check/sheet-G-answers.json (exported 2026-11-18T11:51:38Z); results: sign_check/sheet-G-results.tsv. Two free-text remarks ('un f', '8 barre') interpreted by the model. No value of key_K3f.tsv contradicted; the hooked-86 hypothesis rejected. The committed transcription and reading are not yet recoded (NOTES)."
+    "note": "Sheet G, letter 3594,156. The checker is the contributor of the reading. Answers: sign_check/sheet-G-answers.json (exported 2026-11-18T11:51:38Z); results: sign_check/sheet-G-results.tsv. Two free-text remarks ('un f', '8 barre') interpreted by the model. No value of key_K3f.tsv contradicted; the hooked-86 hypothesis rejected. The transcription and reading were recoded on 25 Dec 2026 (NOTES)."
    }
   ]
  }

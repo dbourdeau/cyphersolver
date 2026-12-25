@@ -1,6 +1,6 @@
 # kopp1921no270: Viktor Kopp (for Fedorovsky) to Georgy Chicherin and Narkomtrud Alexander Shliapnikov/Schmidt, Berlin to Moscow, 19 April 1921: SWET Radiogram Nr 270 on a Reichsauswanderungsamt mission by Langer and 20 named German specialists (63 persons) departing for Russia (CAW-WBH I.301.8.660/4 pp. 17-19, catalogue 9071)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `50 / 74 = 67.57%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `096`; `335 / 380 = 88.2%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `51 / 74 = 68.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `336 / 380 = 88.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -55,3 +55,6 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 - p. 17: `54422` is `54427` on the page (the г of *благоприятном*).
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+One visually confirmed handwriting correction applied after 220 DPI inspection: grp[36] 54422 -> 54427 (barred 7 on p. 17; restores благоприятном). All remaining marked words and single dropped group were verified at 220 DPI on pp. 17-19 (blocker set to illegible).
