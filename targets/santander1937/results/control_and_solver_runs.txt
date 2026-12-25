@@ -1,0 +1,22 @@
+Solver and matched-control runs, 2026-12-18
+Solver: santander1937/scripts/solve3.py (simulated annealing, lang es-modern order 5, no spaces)
+
+== control, 300k iterations x 3 restarts (solve3) ==
+CONTROL plaintext: dadnocursabantodoselmismoanoyaunquesereunianenlacatedradecamuss
+best: perbolestepelotrotehastatesobresindiosdesdelossabemossereleante  accuracy 31.75%
+
+== control, 5M iterations x 4 restarts (solve3) ==
+CONTROL plaintext: dadnocursabantodoselmismoanoyaunquesereunianenlacatedradecamuss
+CONTROL distinct symbols: 33
+  restart 0: -88.7  lapmaternadasdepanaytantealavueltandoenelcasolasmanoerapatatant
+  restart 1: -92.4  fesdelasleyesmyselehallayenellantencionantesinparecieseseleaell
+
+accuracy restart 0: 15.87%; restart 1: 11.11%; restart 2: 19.05% (computed from the log texts against the control plaintext). Restart 2 had the best LM score of the three (-87.4) and still read as fluent false Spanish.
+
+== control, v4 with dictionary-segmentation bonus, 150k x 3 ==
+best: dedeeselledelosdeledealesenelsenoladelaendelenodeenelledeseella  accuracy 20.63%
+
+== key tests ==
+Clave Vigilancia (AHEA011): forward / digit-swapped / reversed stream - gibberish, 18-26 of 63 units unassigned. Ruled out.
+Clave Luna: gibberish, 12 of 63 units unassigned or phrase groups. Ruled out.
+Clave SAFO: gibberish, 19 of 63 units unassigned. Ruled out.
