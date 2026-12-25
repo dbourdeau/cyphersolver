@@ -1,0 +1,32 @@
+# DCXXI.12.1151.2: page 2 in cipher, page 3 the typed period clear
+
+Scan: https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1151/2/DCXXI.12.1151.2.0001.jpg (3 pages).
+
+⟦ ⟧ cipher, with a few clear words around it where the copy has them. {key output/reading} is a hole: a slip, a group not read, a figure doubted in both blind copies, or a word not sure; {…/?} is not read; ( ) is written in clear inside a run, and a word that begins in clear is not counted. The words are separated by us and the spelling is kept. The rest of the letter is in clear and is not given. Added on 24 Dec 2026.
+
+| run | clear before | cipher | clear after |
+|---|---|---|---|
+| p1.01 | que la recibas. | ⟦el fracaso⟧ | de tu ultimo viaje,lo toqué co |
+| p1.02 | un cargamento de mercancias:porque ya el | ⟦orizabeño⟧ | hacia dias que habia arreglado con tus c |
+| p1.03 | de los terrenos.Tu,no puedes imaginarte | ⟦mi tormento⟧ | al no poderte comunicar lo que habia aco |
+| p1.04 | ya cuando recibí tu carta | ⟦estabas prendido de las astas de la res⟧ | y solamente me concreté á |
+| p1.05 | rar el desarrollo de los acontecimientos | ⟦pero sin decirle a nadie ni a tu mamasita⟧ | to- |
+| p1.06 | do | ⟦lo que me suponia te habia {pasado/pasado}⟧ | Ya cuando empezamos á recibir tus cartas |
+| p1.07 | Ya cuando empezamos á recibir tus cartas | ⟦nos tranquilizamos en parte pues no⟧ | dejabamos |
+| p1.08 | de pensar un momento | ⟦el {graodisimo/grandísimo} riesgo que estabas corriendo⟧ | así es que |
+| p1.09 | así es que | ⟦los dos meses que estuvistes en cautiverio fueron para nosotros de lo mas crueles no volviendo en nosotros⟧ | hasta el dia que recibimos el cable |
+| p1.10 | hasta el dia que recibimos el cable | ⟦que ya te vimos sano y salvo⟧ | Al dia siguiente me llevé á tu |
+| p2.01 |  | ⟦asi se lo habia ofrecido⟧ |  |
+| p2.02 |  | ⟦la {re·u···/requiza} que hicieron nada encontraron⟧ |  |
+| p2.03 |  | ⟦malditos⟧ |  |
+| p2.04 |  | ⟦adonde {f··/fue} a parar el cargamento que me supongo⟧ |  |
+| p2.05 |  | ⟦el fondo del mar⟧ |  |
+| p2.06 |  | ⟦la traicion del {primo/primo}⟧ |  |
+| p2.07 |  | ⟦del {grandismo/grandísimo} riesgo en que {ha·ias/habías}⟧ |  |
+| p2.08 |  | ⟦que {h··ia/hacía} se {··c··tr·ba/encontraba} aqui⟧ |  |
+| p2.09 |  | ⟦{la·/las} {m··edas/monedas} {c···/como} {p··mi·/premio} de {·u/su} infamia⟧ |  |
+| p2.10 |  | ⟦con {·odo/todo} y que es hijo de {····/?} {····/?} {···/?}⟧ |  |
+| p2.11 |  | ⟦quiero y le debo tanto⟧ |  |
+| p2.12 |  | ⟦{conpañeros/compañeros} de este ingrato⟧ |  |
+| p2.13 |  | ⟦guay de los vencidos⟧ |  |
+| p2.14 |  | ⟦por la razon la justicia y el derecho⟧ |  |
