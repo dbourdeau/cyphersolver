@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "moermann1726c",
- "title": "Bavarian draft from Vienna, 24 April 1726 (BayHStA Gesandtschaft Wien 159, images 055-090 and 115): the key of torring1726 and moermann1726 tested and extended; ten articles on the alliance of Hanover, read in part",
+ "title": "Bavarian draft from Vienna, 24 April 1726 (BayHStA Gesandtschaft Wien 159, images 055-115): the key of torring1726 and moermann1726 tested and extended; the alliance of Hanover and the succession in the Empire, read in part",
  "documents": [
   {
    "id": "wien159-24apr1726",
@@ -38,10 +38,44 @@
    }
   },
   {
+   "id": "wien159-24apr1726-091",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 091 left-114 right (last page of sheet 19 to first page of sheet 31)",
+   "date": "24 Apr 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 1604,
+    "distinct": 217,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien159-24apr1726-091.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/images-091-114/settled-places.tsv."
+   }
+  },
+  {
    "id": "wien159-115",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 159, image 115",
-   "date": "no date (1726)",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, image 115 (sheet 31, second and third page)",
+   "date": "24 Apr 1726",
    "year": 1726,
    "country": "Bavaria",
    "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
@@ -83,7 +117,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 256,
+  "distinct_symbols": 290,
   "diacritics": {
    "used": false
   },
@@ -92,13 +126,13 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 395,
+   "entries": 399,
    "kinds": [
     "syllables",
     "common words",
     "names"
    ],
-   "unread_groups": 3
+   "unread_groups": 4
   },
   "nulls": {
    "present": "unknown"
@@ -106,12 +140,12 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "sibling_key": "torring1726 and moermann1726 (used)",
-  "notes": "entries counts key.tsv: 384 values of the sibling folders, 11 new. A lying knot in the numbers is an 8. Single capital letters among the numbers (A, J, M, N, V, U) seem to mean nothing and are left out of the reading."
+  "notes": "entries counts key.tsv: 384 values of the sibling folders, 15 new. A lying knot in the numbers is an 8. Single capital letters among the numbers (A, J, M, N, V, U) seem to mean nothing and are left out of the reading."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No words above the numbers and no decipherment on images 055-090 and 115. The dispatch received in Munich was not seen.",
+   "where": "No words above the numbers and no decipherment on images 055-115. The dispatch received in Munich was not seen.",
    "used": false
   },
   "inputs": [
@@ -124,12 +158,14 @@
    "verification/tools/lire.py",
    "verification/tools/mesurer.py",
    "verification/tools/mesures159.py",
-   "verification/tools/batir159.py"
+   "verification/tools/batir159.py",
+   "verification/images-091-114/tools/mesures159c.py",
+   "verification/images-091-114/tools/batir159c.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-25",
   "last_date": "2026-12-25"
  },
@@ -162,6 +198,35 @@
   },
   {
    "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Images 091-114, key of 395 numbers frozen before the images were opened: score -2.669 on the first 124 pairs (best of 200 shuffled keys -3.235); -2.494 on 1130 pairs of all these pages (-3.317).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The 11 values given from the context on images 055-090: only four of the numbers return on images 091-114 (403, 405, 827, 1133), in 7 pairs of neighbours; the test asked for 10, so they are not measured. Two blind judges chose the value among six in all 12 places.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Images 091-114: 948 cipher words, 864 sure, 60 probable, 18 supplied, 6 open. Four more values given from the context.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
    "kind": "literature search",
    "what": "Repository, pull requests, issues, one web search: no earlier reading found. A book, Der Staatsmann, whose notes cite reports of Mörmann of 1726, was not consulted, nor DECODE and Cryptiana.",
    "result": "partial"
@@ -171,9 +236,9 @@
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "384 of 395 values from torring1726 and moermann1726; 11 new from the context.",
+  "method_basis": "384 of 399 values from torring1726 and moermann1726; 15 new from the context.",
   "first_break": false,
-  "key_evidence": "The frozen key, without its guessed values, scores -2.598 on 1619 pairs of numbers without decipherment (best of 200 shuffled keys -3.457). The 11 values from context have no such evidence.",
+  "key_evidence": "The frozen key, without its guessed values, scores -2.598 on 1619 pairs of numbers without decipherment (best of 200 shuffled keys -3.457), and -2.494 on 1130 pairs of the next pages (-3.317). The 15 values from context have no such evidence.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -183,9 +248,9 @@
   ],
   "provenance": "contributed",
   "codes_open": {
-   "open": 3,
-   "total": 256,
-   "tokens_open": 5
+   "open": 4,
+   "total": 290,
+   "tokens_open": 11
   },
   "credits": [
    {
@@ -202,13 +267,13 @@
     "detail": "letters with words above the numbers may confirm them"
    },
    {
-    "item": "9, 1175, 90",
+    "item": "9, 90, 1065, 1175",
     "blocker": "open-codes"
    },
    {
-    "item": "the end of the report, after image 090",
+    "item": "the end of the report, after image 115",
     "blocker": "workable",
-    "detail": "images 091-114 were not at hand"
+    "detail": "images 116 and after were not at hand at reading size"
    },
    {
     "item": "dispatch as received in Munich",
@@ -238,8 +303,24 @@
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {
+    "doc": "wien159-24apr1726-091",
+    "label": "Mörmann to Karl Albrecht, 24 April 1726, sheets 19 to 31",
+    "transcription": "transcription/wien159-24apr1726-091.txt",
+    "decryption": "decryption/wien159-24apr1726-091.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien159-24apr1726-091.md",
+    "translation": "reading/wien159-24apr1726-091_en.md",
+    "summary": "The courts of the Empire, the breaking off of the negotiation, Lorraine and the Austrian succession, who might be Emperor after Charles VI, a neutral Bavaria, a decision of the {Diet} against war in {Germany}. Reported talk; words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 948,
+    "holes": 84,
+    "read_share": 0.911,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
+   },
+   {
     "doc": "wien159-115",
-    "label": "Two loose pages of a draft to Karl Albrecht",
+    "label": "Mörmann to Karl Albrecht, 24 April 1726, sheet 31, second and third page",
     "transcription": "transcription/wien159-115.txt",
     "decryption": "decryption/wien159-115.txt",
     "language": "de",
