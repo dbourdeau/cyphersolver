@@ -113,7 +113,7 @@
     {
       "date": "2026-12-25",
       "kind": "control",
-      "what": "Ran 5,000-trial non-circular Swedish boundary bigram/trigram permutation control (control.py).",
+      "what": "Ran 5,000-trial non-circular cross-boundary Swedish 4-gram permutation control (control.py, lang/lexicons/sv.json.gz): real -12.046219 vs null -14.024563 +/- 0.279869, z = +7.07, 0/5,000 ties.",
       "result": "worked"
     }
   ],
@@ -128,9 +128,9 @@
       "transcription"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "transcription.txt and reading.md: 220/224 four-digit cipher groups mapped (98.2%; 4 unattested groups open)",
-    "fraction_read_unit": "tokens",
-    "fraction_read": 0.9821,
+    "fraction_read_source": "docs/_replay.py word count on reading.md vs key_1742.tsv: 95/98 exact cipher words (96.9%); 220/224 four-digit groups mapped (98.2%).",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.9694,
     "codes_open": {
       "open": 4,
       "total": 96,
@@ -151,7 +151,34 @@
         "who": "lccompany",
         "role": "key or decipherment used",
         "note": "targets/hopken1740/key_1742.tsv (unchanged frozen 373-entry key)"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription of bare spread R0003635_00158, reading, replay.py, and 5,000-trial sv.json.gz control."
       }
-    ]
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "Swedish 4-gram LM (lang/lexicons/sv.json.gz)",
+      "file": "transcription.txt",
+      "tokens": 220,
+      "types": 91,
+      "tokens_per_type": 2.418,
+      "score": -12.046219,
+      "nulls": {
+        "shuffled_key_cross_boundary": {
+          "n": 5000,
+          "mean": -14.024563,
+          "sd": 0.279869,
+          "max": -12.969495,
+          "z": 7.07,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular cross-boundary Swedish 4-gram control using lang/lexicons/sv.json.gz (0/5,000 ties)."
+    }
   }
 }

@@ -1,4 +1,9 @@
-"""Key replay for Höpken & Carlson R0003635_00158 (early 1741, Cat. #2247)."""
+"""Key replay for Höpken & Carlson R0003635_00158 (early 1741, Cat. #2247).
+
+Parses the line-by-line reading directly from reading.md and tests it against
+key_1742.tsv and transcription.txt.
+"""
+import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -10,23 +15,6 @@ SOURCES = {
     "reading": "reading.md",
 }
 
-READINGS = {
-    "158L_01": "wändening att köpa sk[inn]waror måtte få gå til",
-    "158L_02": "de ryskae sedan att befred de ryskae ej måtte få ha",
-    "158L_03": "fwa någon com[..]nication med persianerne",
-    "158L_04": "i går har ibrahim effend[i] translaterat",
-    "158L_05": "grefwen [..]s memorial samt satt i ordning alt hvad",
-    "158L_06": "som vore dragne förut discourerat på det att ha",
-    "158L_07": "n måtte kunna gifwa al[..]sammans på en",
-    "158L_08": "gång til storvizirenen men han hand ej blifwa fä",
-    "158L_09": "rdig för än storvizirenen blef af sultan efterskic",
-    "158L_10": "kad",
-    "158R_01": "det försäkras att storvizirenen redan låtit sä",
-    "158R_02": "ga ho[no]m att om han ej wile komma med",
-    "158R_03": "all modestie och skicckelighet så gior",
-    "158R_04": "de han bättre att wända om tilbakars",
-    "158R_05": "hvar äst han är kommen [..]rån"
-}
 
 def load_key():
     mp = {}
@@ -37,6 +25,7 @@ def load_key():
         if len(p) >= 2 and p[0].strip().isdigit():
             mp[p[0].strip()] = p[1].strip()
     return mp
+
 
 def mechanical():
     mp = load_key()
@@ -55,5 +44,13 @@ def mechanical():
         out.append((label, [units]))
     return out
 
+
 def reading():
-    return dict(READINGS)
+    parsed = {}
+    pat = re.compile(r"^-\s+`([^`]+)`:\s+(.*)$")
+    for line in (HERE / "reading.md").read_text(encoding="utf-8").splitlines():
+        m = pat.match(line.strip())
+        if m:
+            parsed[m.group(1).strip()] = m.group(2).strip()
+    assert parsed, "No line-by-line entries parsed from reading.md"
+    return parsed
