@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 112 groups from I_301_8_660_4.pdf pp. 4-6, aligned 25-group counters and dual SWET decimal indicators, applied newly recovered 23-column SWET Order 073 permutation [7, 22, 1, 14, 18, 9, 15, 8, 0, 6, 4, 10, 11, 3, 17, 19, 21, 2, 16, 20, 13, 12, 5] (independently fitted via simulated annealing) with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -122,13 +122,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf pp. 4-6): Seven visually confirmed handwriting corrections plus heading correction (w 125 -> w 122 on p. 4) applied after 220 DPI inspection: grp[5] 90339 -> 90559 (p. 4), grp[10] 42620 -> 42690 (p. 4), grp[46] 79842 -> 79847 (barred 7, p. 5; restores копия), grp[61] 15320 -> 15390 (p. 5; restores двадцать), grp[72] 04672 -> 04677 (double barred 7, p. 5; restores небрежности), grp[80] 65720 -> 65790 (p. 5; restores terminal period), and grp[88] 27120 -> 27190 (p. 5; restores Передаите [Александре] и Елене). Exact cipher-word share rises to 41/49 (83.7%, 247/253 units = 97.6%); remaining 8 marked words are ink-confirmed slips (blocker set to illegible).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with newly recovered 23-column SWET Order 073 permutation [7, 22, 1, 14, 18, 9, 15, 8, 0, 6, 4, 10, 11, 3, 17, 19, 21, 2, 16, 20, 13, 12, 5] (independently fitted via simulated annealing); 36 of 47 cipher words are exact (76.60%, 235/253 scored pairs exact = 92.9%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with newly recovered 23-column SWET Order 073 permutation [7, 22, 1, 14, 18, 9, 15, 8, 0, 6, 4, 10, 11, 3, 17, 19, 21, 2, 16, 20, 13, 12, 5] (independently fitted via simulated annealing); 41 of 49 cipher words are exact (83.67%, 247/253 scored pairs exact = 97.6%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "key recovered",
@@ -142,9 +148,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (36/47 exact words = 76.6%, 235/253 exact pairs = 92.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 8.00 / 10.06 / 10.20, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (41/49 exact words = 83.7%, 247/253 exact pairs = 97.6%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
     },
     "credits": [
       {
@@ -170,10 +176,10 @@
         "note": "Transcribed 112 groups from I_301_8_660_4.pdf pp. 4-6, aligned SWET counters and dual indicators, applied newly recovered 23-column SWET Order 073 permutation [7, 22, 1, 14, 18, 9, 15, 8, 0, 6, 4, 10, 11, 3, 17, 19, 21, 2, 16, 20, 13, 12, 5] (independently fitted via simulated annealing) with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
       }
     ],
-    "fraction_read": 0.766,
+    "fraction_read": 0.8367,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 23-column Order 073: 36 of 47 cipher words exact (76.60%), 11 marked, 0 unmarked (235/253 scored pairs exact = 92.9%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 41 of 49 cipher words exact (83.67%), 8 marked, 0 unread, 0 unmarked (247/253 scored pairs exact = 97.6%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -190,17 +196,23 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #3097 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the errors of the cipher department. 36 of 47 words exact, the rest repaired in brackets."},
-        "read_share": 0.765957,
-        "cipher_words": 47,
-        "holes": 11,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3097 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Connected text on the errors of the cipher department. 41 of 49 words exact, the rest repaired in brackets."
+        },
+        "read_share": 0.836735,
+        "cipher_words": 49,
+        "holes": 8,
         "summary": "Deciphered via newly recovered 23-column SWET Order 073: Boris Stomonyakov writes personally to Andrei Lezhava complaining that telegrams enciphered by Narkomvneshtorg's cipher office suffer an unusually high rate of undecipherable groups due to the inexperience or carelessness of its cipher clerks and demanding strict instructions; a second paragraph from Mironov notifies Kantorovich and Sokolsky of a courier delivery on 23 April."
       }
     ],
     "gaps": [
       {
-        "item": "11 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
-        "blocker": "workable",
+        "item": "8 bracketed/unread word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 4-6 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ]

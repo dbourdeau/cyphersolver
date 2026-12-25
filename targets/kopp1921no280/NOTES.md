@@ -1,12 +1,12 @@
 # kopp1921no280: Viktor Kopp (Boris Stomonyakov and Mironov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 22 April 1921: SWET Radiogram Nr 280 rebuking Narkomvneshtorg's cipher department for careless encipherment errors and adding Mironov's courier dispatch notice (CAW-WBH I.301.8.660/4 pp. 4-6, catalogue 11262)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `36 / 47 = 76.60%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 23-column SWET Order `073`; `235 / 253 = 92.9%` exact scored digit pairs).
+Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `41 / 49 = 83.67%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `247 / 253 = 97.6%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 4-6` (`I_301_8_660_4.pdf`, PDF pp. 4-6):
 
-- **Clear heading:** `Berlin nr 340 w 125 22/4 - tschitscherin moskau - funkspruch nr 280 vom 22 april 1921 swet 86042`
+- **Clear heading:** `Berlin nr 340 w 122 22/4 - tschitscherin moskau - funkspruch nr 280 vom 22 april 1921 swet 86042`
 - **Clear closing:** `kopp - ar`
 
 Deciphered via newly recovered 23-column SWET Order 073: Boris Stomonyakov writes personally to Andrei Lezhava complaining that telegrams enciphered by Narkomvneshtorg's cipher office suffer an unusually high rate of undecipherable groups due to the inexperience or carelessness of its cipher clerks and demanding strict instructions; a second paragraph from Mironov notifies Kantorovich and Sokolsky of a courier delivery on 23 April.
@@ -17,7 +17,7 @@ Deciphered via newly recovered 23-column SWET Order 073: Boris Stomonyakov write
 
 ### English Translation (`translation.md`)
 
-> For Lezhava personally. Telegrams enciphered by the cipher department of Narkomvneshtorg [People's Commissariat of Foreign Trade] yield an unusually high percentage of undecipherable groups, which must be attributed to the inexperience or even carelessness of the cipher clerks. I urgently request that you give your cipher department the strictest instructions. Stomonyakov. Paragraph. To Kantorovich, copy to Sokolsky: convey to Alexandra that the boots are being sent on the twenty-third with the chauffeur. Everything is in order. Mironov.
+> For Lezhava personally. Telegrams enciphered by the cipher department of Narkomvneshtorg [People's Commissariat of Foreign Trade] yield an unusually high percentage of undecipherable groups, which must be attributed to the inexperience or even carelessness of the cipher clerks. I urgently request that you give your cipher department the strictest instructions. Stomonyakov. Paragraph. To Kantorovich, copy to Sokolsky: convey to Alexandra and Elena that the boots are being sent on the twenty-third with the chauffeur. Everything is in order. Mironov.
 
 
 ## 2. Cryptographic Framing, Dual Indicators, and Statistical Verification
@@ -62,3 +62,6 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 The heading on p. 4 has w 122, and no 22/4 before the address.
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+Seven visually confirmed handwriting corrections plus heading correction (w 125 -> w 122 on p. 4) applied after 220 DPI inspection: grp[5] 90339 -> 90559 (p. 4), grp[10] 42620 -> 42690 (p. 4), grp[46] 79842 -> 79847 (barred 7, p. 5; restores копия), grp[61] 15320 -> 15390 (p. 5; restores двадцать), grp[72] 04672 -> 04677 (double barred 7, p. 5; restores небрежности), grp[80] 65720 -> 65790 (p. 5; restores terminal period), and grp[88] 27120 -> 27190 (p. 5; restores Передаите [Александре] и Елене). Exact cipher-word share rises to 41/49 (83.7%, 247/253 units = 97.6%); remaining 8 marked words are ink-confirmed slips (blocker set to illegible).
