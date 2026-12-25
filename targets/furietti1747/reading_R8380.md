@@ -1,4 +1,4 @@
-# R8380 (DECODE "Add-MS-20681_8", ff. 38r-v, "Roma 1. Agosto 1747."): reading, one manuscript line per line, with the line numbers of transcription_R8380.txt. Plain words = the key sheet R8371 (a code word that takes a new ending from the letter group after it is printed plain and listed below); {+x} inside a word = a one-digit slip of the clerk corrected by the repository's rule (listed); [?word] and [...] = holes ([... 3] = three words); { } = clear text of the letter, not counted. Capitals, accents, apostrophes and stops are editorial; à, ànno = ha, hanno; v is printed for the key's u.
+# R8380 (DECODE "Add-MS-20681_8", ff. 38r-v, "Roma 1. Agosto 1747."): reading, one manuscript line per line, with the line numbers of transcription_R8380.txt; a word that runs over a line end is given whole on the line where it starts. Plain words = the key sheet R8371 (a code word that takes a new ending from the letter group after it is printed plain and listed below); {+x} inside a word = a one-digit slip of the clerk corrected by the repository's rule (listed); [?word] and [...] = holes ([... 3] = three words); { } = clear text of the letter, not counted. Capitals, accents, apostrophes and stops are editorial; à, ànno = ha, hanno; v is printed for the key's u.
 L02 {Roma 1. Agosto 1747.}
 L03 Caravajal {è il} padrone {di} Spagna.
 L04 {Il} confessore {del} Re lo
@@ -6,15 +6,15 @@ L05 {secõda}, sendo {sua creatura}. So
 L06 che {conviene} ancora al Re di Napoli usare in [?quest{+a}]
 L07 [?occasione] {molta} prudenza. Sono {di} sapere
 L08 {il netto} su ciò. Là sono {mulissimo} con{+te}nti
-L09 dell'Infante D. Fili-
-L10 -ppo; {del} fratello non si {fa caso}
+L09 dell'Infante D. Filippo;
+L10 {del} fratello non si {fa caso}
 L11 perché {passa} per {un} ragazzo.
 L12 {Secõdo} il mi{+o} sistema, {e credo aveverlo}
-L13 scritto {un pezzo fà}, Piombi-
-L14 -no sarà [...] o di Spagna {in Roma}.
+L13 scritto {un pezzo fà}, Piombino
+L14 sarà [...] o di Spagna {in Roma}.
 L15 {Cotesta} Corte non può {essere ꝑ lui}, né {ꝑ}
-L16 veruno {ch'abbia} un {pò} di giudiz-
-L17 -io. Li cartelli {pubblicati}
+L16 veruno {ch'abbia} un {pò} di giudizio.
+L17 Li cartelli {pubblicati}
 L18 contro Fogliani {debbono
 L19 ꝑsuaderlo} a ritirar{+si}. {E sentite}:
 L20 non {c'é né} capo {ne} coda {a Roma}
@@ -23,8 +23,8 @@ L24 Qui non si {pensa} che {nuovi} concordati,
 L25 {ultima} rovina della S. Sede.
 L26 Hora se ne {tratta} uno con Firenze.
 L27 {Sono ꝑsuaso, che si farà} con [?Napoli]. Questo che
-L28 hora si {propone}, {e di che} sono be-
-L29 -ne informato, {io sarei} contrario:
+L28 hora si {propone}, {e di che} sono bene
+L29 informato, {io sarei} contrario:
 L30 {in una parola} ridurranno {tutti
 L31 li} Vescovi come {sono nello stato} Veneziano.
 L32 Il piano di costà è ancora
