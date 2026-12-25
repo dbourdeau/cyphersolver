@@ -33,7 +33,7 @@ The same file holds Eck letters in three keys (one key, one entry):
   1532: `../eck1532` (key.tsv), write-up eck1532.html.
 - **Key 2**: this folder (key.tsv, rebuilt from the 10 March pair).
 - **Key 3**: the sheet in Nr. 1452 (images 0055-0056, ff. 52-53): the key of Eck's letters of August-October 1533 in
-  `../eck1533` (key.tsv, contributed by Jacob Houtrouw), and being written up in parallel as eck1532aug. Its values below
+  `../eck1533` (key.tsv, contributed by Jacob Houtrouw; Nr. 1450 f.113, f.123 and Nr. 1452 f.101). Its values below
   are taken from ../eck1533/key.tsv and a look at image 0055 here.
 
 | | key 1 (11 Feb 1532 sheet) | key 2 (this folder) | key 3 (Nr. 1452 sheet) |
