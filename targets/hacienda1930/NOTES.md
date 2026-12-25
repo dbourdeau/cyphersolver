@@ -1,6 +1,6 @@
 # hacienda1930: the Caesar cables of the Secretaría de Hacienda, June to December 1930
 
-Status: read in part. 635 of 910 counted cipher words come out of the key letter for letter (0.698). For the 15 cables that have a contemporary clear copy, every word is known; the letters that do not match are scan smears or clerk's slips (see Transcription doubts). One short cable, 18532, is decoded, not read, and is not counted.
+Status: read in part. 609 of 910 counted cipher words come out of the key letter for letter (0.669; recounted by script on 25 Dec 2026 after bdudout's review of PR 3845 found words counted exact that the key does not give; the earlier count was 635). For the 15 cables that have a contemporary clear copy, every word is known; the letters that do not match are scan smears or clerk's slips (see Transcription doubts). One short cable, 18532, is decoded, not read, and is not counted.
 
 CEHM-Carso (Centro de Estudios de Historia de México Carso, Mexico City), Fondo CMLXXV, papers of Luis Montes de Oca, Secretary of Hacienda (Treasury). Typed cables between Mexico City and New York, in Spanish, during the talks on the foreign debt with the International Committee of Bankers on Mexico (Thomas W. Lamont): the agreement of 25 July 1930 and the changes asked for in November and December 1930. Only the sensitive words are enciphered; the rest of each cable is in clear.
 
@@ -8,10 +8,10 @@ CEHM-Carso (Centro de Estudios de Historia de México Carso, Mexico City), Fondo
 
 | Cable | Date | From, to | Shift (indicator) | Cipher words from the key | State |
 |---|---|---|---|---|---|
-| [CMLXXV.185.17481](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/185/17481/CMLXXV.185.17481.0001.jpg) | 27 June 1930 | R. Mancera to L. Montes de Oca, New York | 8 (JIOVX) | 22 of 23 | read |
+| [CMLXXV.185.17481](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/185/17481/CMLXXV.185.17481.0001.jpg) | 27 June 1930 | R. Mancera to L. Montes de Oca, New York | 8 (JIOVX) | 20 of 23 | read in part |
 | [CMLXXV.185.17483](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/185/17483/CMLXXV.185.17483.0001.jpg) | 27 June 1930 | R. Mancera to L. Montes de Oca, New York | 7 (ZUPOK) | 9 of 9 | read |
-| [CMLXXV.186.17538](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/186/17538/CMLXXV.186.17538.0001.jpg) | 2 July 1930 | R. Mancera to L. Montes de Oca, New York | 17 (JIREX) | 78 of 106 | read in part |
-| [CMLXXV.186.17539](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/186/17539/CMLXXV.186.17539.0001.jpg) | 2 July 1930 | R. Mancera to L. Montes de Oca, New York | 9 (PODEX) | 65 of 115 | read in part |
+| [CMLXXV.186.17538](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/186/17538/CMLXXV.186.17538.0001.jpg) | 2 July 1930 | R. Mancera to L. Montes de Oca, New York | 17 (JIREX) | 77 of 106 | read in part |
+| [CMLXXV.186.17539](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/186/17539/CMLXXV.186.17539.0001.jpg) | 2 July 1930 | R. Mancera to L. Montes de Oca, New York | 9 (PODEX) | 57 of 115 | read in part |
 | [CMLXXV.186.17556](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/186/17556/CMLXXV.186.17556.0001.jpg) | 3 July 1930 | R. Mancera to L. Montes de Oca, New York | 4 (REDEX) | 17 of 25 | read in part |
 | [CMLXXV.186.17580](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/186/17580/CMLXXV.186.17580.0001.jpg) | 6 July 1930 | R. Mancera to L. Montes de Oca, New York | 17 (JIREX) | 20 of 27 | read in part |
 | [CMLXXV.186.17581](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/186/17581/CMLXXV.186.17581.0001.jpg) | 6 July 1930 | R. Mancera to L. Montes de Oca, New York | 9 (PODEX) | 27 of 50 | read in part |
@@ -24,18 +24,18 @@ CEHM-Carso (Centro de Estudios de Historia de México Carso, Mexico City), Fondo
 | [CMLXXV.188.17728](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/188/17728/CMLXXV.188.17728.0001.jpg) | 26 July 1930 | F. Valladares to L. Montes de Oca, New York | 4 (REDEX) | 19 of 19 | read |
 | [CMLXXV.188.17752](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/188/17752/CMLXXV.188.17752.0001.jpg) | 28 July 1930 | R. Mancera to L. Montes de Oca, New York | 8 (JIOVX) | 24 of 24 | read |
 | [CMLXXV.197.18464](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/197/18464/CMLXXV.197.18464.0001.jpg) | 28 November 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 21 (JIDEX) | 17 of 18 | read (short-text floor, 1 hole) |
-| [CMLXXV.198.18484](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/198/18484/CMLXXV.198.18484.0001.jpg) | 1 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 17 (JIREX) | 24 of 47 | read in part |
+| [CMLXXV.198.18484](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/198/18484/CMLXXV.198.18484.0001.jpg) | 1 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 17 (JIREX) | 22 of 47 | read in part |
 | [CMLXXV.198.18501](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/198/18501/CMLXXV.198.18501.0001.jpg) | 4 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 8 (JIOVX) | 5 of 7 | read in part |
 | [CMLXXV.198.18532](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/198/18532/CMLXXV.198.18532.0001.jpg) | 9 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 4 (REDEX) | 1 of 10 | decoded, not read |
 | [CMLXXV.198.18560](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/198/18560/CMLXXV.198.18560.0001.jpg) | 13 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 8 (JIOVX) | 8 of 21 | read in part |
-| [CMLXXV.198.18561](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/198/18561/CMLXXV.198.18561.0001.jpg) | 13 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 21 (JIDEX) | 91 of 159 | read in part |
+| [CMLXXV.198.18561](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/198/18561/CMLXXV.198.18561.0001.jpg) | 13 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 21 (JIDEX) | 84 of 159 | read in part |
 | [CMLXXV.198.18562](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/198/18562/CMLXXV.198.18562.0001.jpg) | 13 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 8 (JIOVX) | 5 of 9 | read in part |
-| [CMLXXV.199.18589](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/199/18589/CMLXXV.199.18589.0001.jpg) | 19 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 4 (REDEX) | 15 of 15 | read |
-| [CMLXXV.199.18618](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/199/18618/CMLXXV.199.18618.0001.jpg) | 25 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 21 (JIDEX) | 40 of 62 | read in part |
+| [CMLXXV.199.18589](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/199/18589/CMLXXV.199.18589.0001.jpg) | 19 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 4 (REDEX) | 13 of 15 | read in part |
+| [CMLXXV.199.18618](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMLXXV/199/18618/CMLXXV.199.18618.0001.jpg) | 25 December 1930 | L. Montes de Oca to R. Casas Alatriste, New York | 21 (JIDEX) | 36 of 62 | read in part |
 
 Clear copies: 17480 (of 17481), 17482 (of 17483), 17537 (of 17538), 17540 (of 17539), 17579 (of 17580), 17696 (of 17702), 17755 (of 17752), and the second image of 17556, 17581, 17582, 17591, 17644 (images 3-4), 17651, 17652 and 17728. 17725 is the 17728 cable as received in New York, with a pencil decipherment; 17729 is its carbon. No clear copy was seen for the nine cables of November and December (18464 to 18618).
 
-The count: a cipher word counts as read when the key turns the transcribed letters into that word exactly. `[?word]` in the reading files is a word that the key output gives with one or more letters off: for the 15 cables with a clear copy the word comes from the copy, for the nine without one it is supplied from the sense and is not a reading. `[?... n]` is n words that do not read. Counted with `readings` in `texts/`: 920 cipher words, 284 holes; without 18532, 910 and 275.
+The count: a cipher word counts as read when the key turns the transcribed letters into that word exactly. `[?word]` in the reading files is a word that the key output gives with one or more letters off: for the 15 cables with a clear copy the word comes from the copy, for the nine without one it is supplied from the sense and is not a reading. `[?... n]` is n words that do not read. Counted with `readings` in `texts/`: 920 cipher words, 310 holes; without 18532, 910 and 301. The count is checked by aligning each reading with its decryption file letter by letter (whole cable, clear words against clear words): a word with any letter off, missing or added inside it is a hole. Words already marked `[?]` stay holes even where the key output happens to give them (22 such, mostly short words beside a gap).
 
 ## Key
 One Caesar shift per cable over the 26-letter alphabet: each letter of an enciphered word is moved on by the same number, 3 to 22. The words are run together and cut into five-letter groups; X (sometimes a repeated letter) fills the last group of a run, and a run can end in a six-letter group. The indicator, a five-letter word typed twice in clear after the text, names the shift: JIOVX 8, ZUPOK and ZUPOX 7, JIREX 17, PODEX 9, REDEX 4, POOVX 22, JIDEX 21, ZUOVX 3 ([key.tsv](key.tsv)). The same indicator always goes with the same shift, in both directions (Mexico to New York, New York to Mexico), in July and in December. No rule from the indicator's letters to the shift was found; the table is as observed.
@@ -82,7 +82,7 @@ The cables were found and first read in the hunt of 24 Dec 2026, lane `mexico6` 
 ## Limits
 - No person has checked the transcription or the reading. All readers are agents of the same model.
 - The reading files leave out accents; the clear words are as typed (Ñ is written N).
-- The English translations of the November-December cables put words supplied from the sense in square brackets; those words are not readings.
+- The English translations give the sense of each whole cable and do not bracket supplied words (corrected 25 Dec 2026; an earlier note here said they did). Which words are supplied is marked only in the readings (`[?word]`, `[?... n]`); for the nine cables of November and December those words are not readings. A line at the head of each of those translations says so.
 - 17725 (the 17728 cable as received, with a pencil decipherment) and 17729 (its carbon) were not transcribed separately.
 
 ## Images
