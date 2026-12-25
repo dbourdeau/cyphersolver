@@ -45,7 +45,7 @@ Status: read. All 19 three-digit codes have values since 25 Dec 2026 (issue #378
 - 13 doubled (37R-13, `11,21,20,26,17,20,27,13,24,13,13,20`) - read: `continuereen` for *continuer[e]n*; checked: image, decode; 3x zoom confirms extra `13` (`e`); counted as a hole.
 - 17 for 16 (37R-16, `17,32,13,24`) - read: `iaer` for *[h]aer*; checked: image, decode; 3x zoom confirms `17` (`i`) written where `16` (`h`) is expected; counted as a hole.
 - 83 for 82 (36L-30, last figure) - read: `propositif` for *propositi[e]*; checked: image (issue #3782), decode; counted as a hole.
-- 178 for 278 (36R-04, `het conge by 178 versocht`) - read: `178`; checked: image (issue #3782), register copy (*den Grave van Monterey*); counted as a hole.
+- 178 for 278 (36R-04, `het conge by 178 versocht`) - read: `178`; checked: image (issue #3782), decode (the key has no 178), register copy (*den Grave van Monterey*); counted as a hole.
 - 42 for 12 (37L-02) - read: `[42]hoqueren` for *[c]hoqueren*; checked: image (issue #3782), decode; counted as a hole.
 
 ## Reading notes

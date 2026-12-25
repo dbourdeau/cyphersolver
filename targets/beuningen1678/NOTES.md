@@ -31,6 +31,12 @@ The Portuguese ambassador has talked with him about peace: the King of France wa
 - Print: six web searches and eight searches in Delpher by the contributor, nothing. Roldanus (1931) and Franken (1966) on Van Beuningen not seen.
 - DECODE: not searched.
 
+## Transcription doubts
+
+- d 561 (line 2) - read: d 561; checked: image, decode; the book has *verhoogd*, the sense asks for d 861, the King of France
+- 62 (line 3, *kond[e]*) - read: 62; checked: image, decode; the key gives *kondi*, 26 would give *konde*
+- 4 and 9, much alike in this hand - read: as in `transcription.txt`; checked: image, decode; the words come out with the figures as copied
+
 ## Remaining gaps
 
 | gap | blocker |

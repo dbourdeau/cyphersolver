@@ -175,14 +175,14 @@ changed here.
 
 ## Transcription doubts
 
-- 0145R: "11,2?,20,17,20,15" (*c[o]ning*): the second digit of the second number is under an ink blot.
-- 0082L "sat[i]sfactie", 0085L "ae[n]": a digit lost in a hole or under a blot.
-- 0085R "132,31,13,14" (*[z]yde*): read as 32 written over a cancelled figure; counted as a hole.
-- 0082R "21,20,25,13,11,13,24,16,13,30,12" (*onsecerheyd*): the fifth number has a flourish and could be read 14; 11
+- 2? in "11,2?,20,17,20,15" (0145R, *c[o]ning*) - read: 2?; checked: image, decode; the second digit of the second number is under an ink blot.
+- lost digits (0082L *sat[i]sfactie*, 0085L *ae[n]*) - read: ?; checked: image, decode; a digit lost in a hole or under a blot.
+- 132 in "132,31,13,14" (0085R, *[z]yde*) - read: 132; checked: image, decode; read as 32 written over a cancelled figure; counted as a hole.
+- 11 in "21,20,25,13,11,13,24,16,13,30,12" (0082R, *onsecerheyd*) - read: 11; checked: image, decode; the fifth number has a flourish and could be read 14; 11
   gives the word.
-- 0076R "28,14,25,26,29,12,13,25,27" (*vers[terct]*): the fifth number is 24, or a 14 whose 1 runs into the 4,
+- 24 for 29 (0076R, "28,14,25,26,29,12,13,25,27", first read *vers[terct]*) - read: 24; checked: image (issue #3785), decode; the fifth number is 24, or a 14 whose 1 runs into the 4,
   not 29 (corrected 25 Dec 2026): *versecert*; still a hole.
-- 311 (0085R) may be no code: 31 (y) after a 1 too many gives *yeder*, "what force each of the partners had to bring", as
+- 311 (0085R) - read: 311; checked: image, decode; it may be no code: 31 (y) after a 1 too many gives *yeder*, "what force each of the partners had to bring", as
   132 stands for 32 six lines higher. Proposed in issue #3785; not counted as read.
 
 ## Remaining gaps

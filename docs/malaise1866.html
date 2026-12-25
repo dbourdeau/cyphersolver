@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General von Malais&eacute;, cipher message from K&ouml;niggr&auml;tz, 2 July 1866</title>
+<meta name="description" content="On the eve of the battle of K&ouml;niggr&auml;tz a Bavarian general reports in cipher that Austria has not broken through and is moving south. Vigen&egrave;re, key word HOLZ; 8 of 9 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">vscsystbp atbpg otyqs fmrbtuup.<br>oestreich nicht durch gedrunge[n]<br>key word HOLZ</div>
+  <p class="kicker">K&ouml;niggr&auml;tz &rarr; Vienna, for the Bavarian command &middot; Vigen&egrave;re cipher &middot; 2 July 1866 &middot; key recovered from the ciphertext alone</p>
+  <h1>General von Malais&eacute; from K&ouml;niggr&auml;tz, 2 July 1866</h1>
+  <p class="sub">One day before the battle, a Bavarian general with the Austrian army reports nine words in cipher: the Austrians are moving south, with the Prussians after them.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete, 8 of 9 cipher words</span></p>
+<dl>
+  <dt>The message</dt><dd>Major General von Malais&eacute;, Bavaria&rsquo;s military plenipotentiary with the Austrian commander Benedek, asks the Bavarian legation in Vienna to telegraph nine cipher words to Prince Karl of Bavaria, for General von der Tann.</dd>
+  <dt>Where</dt><dd>Bayerisches Hauptstaatsarchiv, Munich, Gesandtschaft Wien 1708, image 268 (address leaf: image 269).</dd>
+  <dt>The cipher</dt><dd>Vigen&egrave;re with the key word HOLZ (wood) over an alphabet of 25 letters without j.</dd>
+  <dt>How it was deciphered</dt><dd>By trying the words of a German word list as keys.</dd>
+  <dt>What it says</dt><dd>&ldquo;Oestreich nicht durchgedrungen, zieht s&uuml;dlich, verfolgt von Preussen.&rdquo;</dd>
+  <dt>Still open</dt><dd>One letter is cut off at the edge of the sheet. The word is not in doubt.</dd>
+  <dt>Credit</dt><dd>Jacob Houtrouw, with Claude: transcription, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/issues/3847" rel="noopener">issue #3847</a>, CC BY 4.0). Brice Dudout had pointed to the letter as &ldquo;nine groups of letters in another system&rdquo;.</dd>
+</dl>
+</div>
+
+<h2 id="message"><span class="num">01</span> The message</h2>
+<figure data-credit="Bayerisches Hauptstaatsarchiv, Gesandtschaft Wien 1708, image 268, via gda.bayern.de (CC0)"><img src="malaise1866_cipher.jpg" width="1100" height="194" alt="Two handwritten lines of cipher letters: vscsystbp atbpg otyqs fmrbtuup, and gwpga fecswng csbevyrs cbx oyserzsx" loading="lazy">
+<figcaption>The two cipher lines. The edge of the sheet cuts off the end of the first.</figcaption></figure>
+<p>The letter has no date. The postmark is K&ouml;niggr&auml;tz, 2 July; the battle was on 3 July. The legation could not explain the cipher words and asked Munich what to do. No answer is in the volume, and no decipherment.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The key word HOLZ is written again and again under the text, from one word to the next. Each key letter moves the alphabet: under H, a becomes h; under Z, a becomes z.</p>
+<p>At the end of the first line the key moves on by one place although no letter is there. That is where the sheet is cut: one letter is missing, the n of <i>gedrungen</i>.</p>
+<p>The legation&rsquo;s own code book has nothing to do with this message.</p>
+
+<h2 id="reading"><span class="num">03</span> What it says</h2>
+<figure class="creveal" data-src="reveal/malaise1866.json"></figure>
+<blockquote lang="de" translate="no"><p>Oestreich nicht durch gedrunge[n], zieht s&uuml;dlich, verfolgt von Preussen.</p></blockquote>
+<blockquote><p>Austria has not broken through, is moving south, pursued by the Prussians.</p></blockquote>
+<p>&ldquo;Pursued&rdquo; is how it looked to the general. The Austrian staff history says that the enemy did not press on 1 July.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>An AI reviewer for this project compared the 58 letters with the scan and applied the key again: the same letters, the same text. No person has repeated this.</li>
+<li>The key gives 8 of 9 cipher words whole (89%). For a text this short, one such gap is allowed, and the message counts as complete.</li>
+<li>The contributor tried every key of one to four letters on each line alone. HOLZ came first on both, far ahead of the next key and of 100 shuffled versions of each line. We did not run this test again.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Bayerisches Hauptstaatsarchiv, Gesandtschaft Wien 1708, <a href="https://www.gda.bayern.de/show/2b09a56d-33c1-41af-8592-722f74523743/1" rel="noopener">digital copy of the volume</a> (CC0), images 268, 269 and 272.</li>
+<li>The contributor found no print of the message in <i>&Ouml;sterreichs K&auml;mpfe im Jahre 1866</i>, vol. 3, in the Bavarian staff history of 1868, or on the web.</li>
+<li>Brice Dudout&rsquo;s notes on the legation&rsquo;s code book: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bavariatelegraph1863">targets/bavariatelegraph1863</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/malaise1866">targets/malaise1866</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

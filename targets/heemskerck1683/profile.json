@@ -125,9 +125,10 @@
    "kind": "verification",
    "what": "Review: decoded again by script, 301 of 311 words; the margin note, the lines of five holes and one opening of the clear copy (scan 0249) looked at on the scans.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1511 tokens, 77 types, nl-modern order 4: reading -3.1 per letter; random keys -7.018 (z 12.7); key annealed onto shuffled ciphertext best -4.327 (mean -4.4, z 24.7); annealer on the real text -3.437. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-25", "model": "nl-modern", "file": "validation.tsv", "tokens": 1511, "types": 77, "tokens_per_type": 19.62, "score": -3.1, "nulls": {"random keys": {"n": 200, "mean": -7.018, "sd": 0.308, "max": -6.168, "z": 12.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.4, "sd": 0.053, "max": -4.327, "z": 24.7, "p": 0.1429}}, "power": -3.437, "verdict": "pass", "notes": "claimed per-occurrence score -3.1; polyphony 0.0; 77 unread tokens left out; annealer on the real text from random keys reached -3.437"}, 
   "class": "read",
   "fraction_read": 0.9678,
   "fraction_read_unit": "words",
@@ -142,9 +143,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "independent clear copy"
-  ],
+  "verification": ["independent clear copy", "statistical test"],
   "provenance": "contributed",
   "first_break": false,
   "gaps": [

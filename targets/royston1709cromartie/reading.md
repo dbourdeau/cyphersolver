@@ -1,10 +1,10 @@
 # Reading: Royston to Cromartie, 1709-1711
 #
-# In the last line of each letter u, v and w are all written u, as the key gives them. The line in double brackets is the same for the checker, one word per cipher group.
+# In the last line of each letter u, v and w are all written u, as the key gives them. ▱ is a drawn sign that stands for a person. The line in double brackets is the same for the checker, one word per cipher group.
 
-## l327: Edinburgh, 8 November 1709 (no. 327)
+## l327: 8 November 1709 (no. 327)
 
-B. is afraid O may be **prepo[s]sesse[d]** against **him** and much **harm** may be done by U **delaying** till S. **go up**, which will not be this **ten days**. I spoke of this to S., but he seemed not to apprehend any danger [..] **pollock** said that a bishop deposed by the civil magistrat had no more right to exerse any part of his function then a captaine of dragoons after his commission is taken from him.
+B. is afraid ▱ may be **prepo[s]sesse[d]** against **him** and much **harm** may be done by **delaying** till S. **go up**, which will not be this **ten days**. I spoke of this to S., but he seemed not to apprehend any danger [..] **pollock** said that a bishop deposed by the civil magistrat had no more right to exerse any part of his function then a captaine of dragoons after his commission is taken from him.
 
 ⟦prepo[s]sesse[d] him harm delaying go up ten days pollock⟧
 
@@ -22,15 +22,15 @@ The **pre[s]ident** shewed his **partiality** openly for **bute**, which was no 
 
 ## l342: Edinburgh, 15 March 1711 (no. 342)
 
-I have several times writt to your lordship concerning the **sallary** of the **justice gen**: and, now that Chief Baron Smith is gone up to London, S. and M. may talk with him about it [..] for without it no money, and how necessar that is I need not proof. Neither hes B. **any other fund** to **answer** A., all being **exhausted**.
+I have several times writt to your lordship concerning the **sallary** of the **justice gen**: and, now that Chief Baron Smith is gone up to London, S. and M. may talk with him about it [..] for without it no money, and how necessar that is I need not proof. Neither hes B. **any other fund** to **answer** A., all being **exhausted**. [..] Your Lordship's suspicion of **rories** having a hand in it is too well grounded.
 
-⟦sallary justice gen any other fund ansuer exhausted⟧
+⟦sallary justice gen any other fund ansuer exhausted rories⟧
 
-## l343: 20 March 1711 (no. 343)
+## l343: Edinburgh, 20 March 1711 (no. 343)
 
-Your Lordship's suspicion of **rories** having a hand in it is too well grounded. [..] I am sorrie A. **stands so much** in **need of mony**, since B. knows not how to **suply him**; but I exspect **catbol** every day.
+I am sorrie A. **stands so much** in **need of mony**, since B. knows not how to **suply him**; but I exspect **catbol** every day.
 
-⟦rories stands so much need of mony suply him catbol⟧
+⟦stands so much need of mony suply him catbol⟧
 
 ## l344: Edinburgh, 26 March 1711 (no. 344)
 

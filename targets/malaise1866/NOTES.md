@@ -27,6 +27,10 @@ Austria has not broken through, is moving south, pursued by the Prussians.
 - The contributor's control: each line alone puts HOLZ first among all keys of one to four letters, far above shuffled lines. Not run again.
 - "Pursued" is how it looked to the general: the Austrian staff history says that the enemy did not press on 1 July.
 
+## Transcription doubts
+
+- `.` (end of the first cipher line, after fmrbtuup) - read: gedrunge[n]; checked: image, decode; the edge of the sheet cuts through the p, and the key moves on by one place there. Supplied, counted as a hole.
+
 ## Remaining gaps
 
 - The last letter of the fourth word - blocker: illegible (cut off at the edge); the word is not in doubt.

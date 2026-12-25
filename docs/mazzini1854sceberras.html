@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mazzini to Emilio Sceberras, cipher letter, 1854: an address in Genoa</title>
+<meta name="description" content="Mazzini gives his agent in Malta a cover address in Genoa in 74 numbers. The key is the opening of Foscolo&rsquo;s Dei Sepolcri, letters counted straight through; 11 of 13 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">135. 10. 22. 4. 80. 1. &middot; 34. 7. 8. 23. 21. 2. 3. 12.<br>genova &middot; fratelli<br>1&ndash;30 = All&rsquo;ombra de&rsquo; cipressi e dentro l&rsquo;urne</div>
+  <p class="kicker">London &rarr; Malta &middot; book cipher (Foscolo) &middot; 1854 &middot; external key matched</p>
+  <h1>Mazzini to Emilio Sceberras, Malta, 1854: a secret address in Genoa</h1>
+  <p class="sub">Mazzini asks for a name from Naples to be sent to a dealer in surgical instruments. A famous poem hides the address.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">External key matched &middot; complete, 11 of 13 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Giuseppe Mazzini, [London], to Emilio Sceberras, his agent in Malta. No date; the edition puts it in 1854.</dd>
+  <dt>Where</dt><dd>Mazzini, <i>Scritti editi ed inediti</i>, Edizione Nazionale vol. LIII, no. MMMMCXL, pp. 319&ndash;320. Autograph in the Museo del Risorgimento, Rome (not seen).</dd>
+  <dt>The cipher</dt><dd>Each number is the place of a letter in a poem, counted from the first letter without a break.</dd>
+  <dt>How it was deciphered</dt><dd>By trying a large collection of Italian verse. The key is the first seven lines of Ugo Foscolo&rsquo;s <i>Dei Sepolcri</i>.</dd>
+  <dt>What it says</dt><dd>&ldquo;To Genoa, to the address Noledi Brothers, dealers in surgical instruments, Via San Luca.&rdquo;</dd>
+  <dt>Still open</dt><dd>Two words have one wrong number each.</dd>
+  <dt>Credit</dt><dd>warrofua, with Claude: the letter, the key text and the reading (<a href="https://github.com/dbourdeau/cyphersolver/issues/3744" rel="noopener">issue #3744</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<figure data-credit="Mazzini, Scritti editi ed inediti, Edizione Nazionale vol. LIII, p. 319, via the Internet Archive (scrittieditiedin53mazz)"><img src="mazzini1854sceberras_p319.jpg" width="1100" height="551" alt="Printed Italian text with groups of numbers separated by dashes, from 135. 10. to 56. 55." loading="lazy">
+<figcaption>The 74 numbers on p. 319. The edition gives no reading.</figcaption></figure>
+<p>Mazzini wants the name and address of a popular leader in Naples sent on to Genoa. The name is to be written in lemon juice between harmless lines. He does not name the key: Sceberras is to copy the numbers for &ldquo;Manz[oni]&rdquo;, who will explain them.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Write out these seven lines, count the letters only, and number them from 1 to 200:</p>
+<blockquote lang="it" translate="no"><p>All&rsquo;ombra de&rsquo; cipressi e dentro l&rsquo;urne<br>Confortate di pianto &egrave; forse il sonno<br>Della morte men duro? Ove pi&ugrave; il Sole<br>Per me alla terra non fecondi questa<br>Bella d&rsquo;erbe famiglia e d&rsquo;animali,<br>E quando vaghe di lusinghe innanzi<br>A me non danzeran l&rsquo;ore future</p></blockquote>
+<p>The poem was already known as a key of Mazzini. William L. L. Williams V showed it for a <a href="mazzini1870salvatori.html">letter to Aristide Salvatori of 1870</a>, where one number names the line and the next the letter. Here the count runs straight through.</p>
+
+<h2 id="reading"><span class="num">03</span> What it says</h2>
+<figure class="creveal" data-src="reveal/mazzini1854sceberras.json"></figure>
+<p>Cipher words are in bold; a letter in square brackets is corrected.</p>
+<blockquote lang="it" translate="no"><p>Importerebbe moltissimo che mandaste a <b>Genova</b> all&rsquo;indirizzo: <b>Fratelli Noledi</b> - <b>negozianti</b> - <b>d&rsquo;</b> - <b>istrumenti</b> - <b>chirurgici</b> - <b>via</b> - <b>S[a]n</b> - <b>Luca</b> - ponendo sotto coperta: <b>Ni[c].</b> - <b>Ferr.</b> - nome e indirizzo domiciliare o modo d&rsquo;abboccamento, del capo popolano di <b>Napoli</b> che m&rsquo;acchiudeste.</p></blockquote>
+<blockquote><p>It would matter very much that you send to <b>Genoa</b>, to the address <b>Noledi Brothers, dealers in surgical instruments, Via San Luca</b>, with <b>Nic. Ferr.</b> on the inner cover, the name and home address, or the way to meet him, of the popular leader of <b>Naples</b> whom you enclosed to me.</p></blockquote>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>The 74 numbers agree with the page image.</li>
+<li>The poem gives 72 of the 74 letters and 11 of 13 cipher words whole. For a text this short, two such gaps are allowed, and the letter counts as complete.</li>
+<li>All ten correct words of three letters or more come from the poem. With its 200 letters shuffled, 2,000 times, none did.</li>
+</ul>
+<p>An AI reviewer for this project made these checks; no person has repeated them.</p>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<ul>
+<li>The poem gives <i>son</i> for <i>s[a]n</i> (25 stands where 45 is needed) and <i>nie</i> for <i>ni[c]</i> (30 for 31). Each number is wrong by one digit. According to the contributor, both printings of the letter have them. The autograph would show who slipped.</li>
+<li>We could not check the name Noledi.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Mazzini, <i>Scritti editi ed inediti</i>, Edizione Nazionale vol. LIII, <a href="https://archive.org/details/scrittieditiedin53mazz/page/319/mode/1up" rel="noopener">p. 319</a>.</li>
+<li>G. Castaldi, &ldquo;Lettere inedite di G. Mazzini a E. Sceberras&rdquo;, <i>Nuova Rivista Storica</i> IV (1920), pp. 115&ndash;116: the first printing, not seen by us.</li>
+<li>DECODE was not searched.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/mazzini1854sceberras">targets/mazzini1854sceberras</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

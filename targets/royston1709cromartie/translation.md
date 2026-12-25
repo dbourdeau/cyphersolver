@@ -1,10 +1,10 @@
 # Translation
 
-Initials (A., B., S., M., O, U, R) are clear letters that hide persons; they are left as they stand.
+Initials (A., B., S., M., R.) are clear letters that hide persons, and ▱ is a drawn sign for a person; they are left as they stand.
 
-## l327: Edinburgh, 8 November 1709 (no. 327)
+## l327: 8 November 1709 (no. 327)
 
-B. is afraid that O. may be **prepossessed** against **him**, and that much **harm** may be done by U. **delaying** until S. **goes up** [to London], which will not be for these **ten days**. I spoke of this to S., but he did not seem to fear any danger. [..] **Pollock** said that a bishop deposed by the civil magistrate had no more right to exercise any part of his office than a captain of dragoons after his commission has been taken from him.
+B. is afraid that ▱ may be **prepossessed** against **him**, and that much **harm** may be done by **delaying** until S. **goes up** [to London], which will not be for these **ten days**. I spoke of this to S., but he did not seem to fear any danger. [..] **Pollock** said that a bishop deposed by the civil magistrate had no more right to exercise any part of his office than a captain of dragoons after his commission has been taken from him.
 
 ## l328: 10 December 1709 (no. 328)
 
@@ -16,11 +16,11 @@ The **President** openly showed his **partiality** for **Bute**, which was no su
 
 ## l342: Edinburgh, 15 March 1711 (no. 342)
 
-I have written to your lordship several times about the **salary** of the **Justice Gen[eral]**. Now that Chief Baron Smith has gone up to London, S. and M. may talk with him about it. [..] For without it there is no money, and how necessary that is I need not prove. Nor has B. **any other fund** to **answer** A., all being **exhausted**.
+I have written to your lordship several times about the **salary** of the **Justice Gen[eral]**. Now that Chief Baron Smith has gone up to London, S. and M. may talk with him about it. [..] For without it there is no money, and how necessary that is I need not prove. Nor has B. **any other fund** to **answer** A., all being **exhausted**. [..] Your Lordship's suspicion that **Rorie** has a hand in it is too well grounded.
 
-## l343: 20 March 1711 (no. 343)
+## l343: Edinburgh, 20 March 1711 (no. 343)
 
-Your Lordship's suspicion that **Rorie** has a hand in it is too well grounded. [..] I am sorry that A. **stands so much** in **need of money**, since B. does not know how to **supply him**; but I expect **Catboll** every day.
+I am sorry that A. **stands so much** in **need of money**, since B. does not know how to **supply him**; but I expect **Catboll** every day.
 
 ## l344: Edinburgh, 26 March 1711 (no. 344)
 

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>&ldquo;Je hes ma vie&rdquo;: a cipher line in a Book of Hours, Bodleian MS. Buchanan e. 11</title>
+<meta name="description" content="A line in cipher at the end of a Flemish Book of Hours, 16th century, says in French: I hate my life. Vowels are written as the next letter; 3 of 3 cipher words. The page was not seen.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">kf hfs mbxkf<br>ie hes mauie<br>b = a &middot; f = e &middot; k = i &middot; x = u</div>
+  <p class="kicker">Flanders &middot; vowel cipher &middot; 16th century &middot; key recovered from the ciphertext alone</p>
+  <h1>&ldquo;Je hes ma vie&rdquo;: a cipher line in a Book of Hours</h1>
+  <p class="sub">Somebody added three short words in cipher at the end of a prayer book. They say: I hate my life.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete, 3 of 3 cipher words</span></p>
+<dl>
+  <dt>The line</dt><dd>Ten letters in French, added in the 16th century among prayers and verses on the last leaves of a Flemish Book of Hours of the early 15th century. The writer is not known.</dd>
+  <dt>Where</dt><dd>Oxford, Bodleian Library, MS. Buchanan e. 11, f. 84r.</dd>
+  <dt>The cipher</dt><dd>Each vowel is written as the next letter of the alphabet. Consonants stay as they are.</dd>
+  <dt>How it was deciphered</dt><dd>By trying this rule, which was common among scribes.</dd>
+  <dt>What it says</dt><dd>&ldquo;Je hes ma vie&rdquo;, I hate my life.</dd>
+  <dt>Still open</dt><dd>The page of the manuscript was not seen. The letters come from the library&rsquo;s record, which marks the line as doubtful.</dd>
+  <dt>Credit</dt><dd>warrofua, with Claude: the line found and deciphered (<a href="https://github.com/dbourdeau/cyphersolver/issues/3823" rel="noopener">issue #3823</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="line"><span class="num">01</span> The line</h2>
+<figure class="creveal" data-src="reveal/buchanane11.json"></figure>
+<p>The library&rsquo;s record gives the line as <code>kf hfs mbxkf</code>, calls it &ldquo;presumably in code&rdquo;, and suggests &ldquo;je ger la vie&rdquo;. The clear verses near it are sad too. One ends &ldquo;cest dure destinee&rdquo;, it is a hard fate. A later note in the book is dated 1567.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The rule is b for a, f for e, k for i, p for o and x for u. It gives <i>ie hes mauie</i>. With j for i and v for u, as we write them today, and one space added, this is <i>je hes ma vie</i>. No letter has to be changed.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li><b>We have not seen the page of the manuscript</b>, and no picture of it was found. All ten letters rest on the cataloguer, who marks the line as doubtful.</li>
+<li>All 3 of 3 words come from the rule and make a complete sentence, but ten letters are too few for a statistical test. According to the contributor, 8 of the 120 ways to assign the five vowels pass a loose word check.</li>
+</ul>
+<p>A photograph of f. 84r would settle the letters.</p>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Bodleian Library, <a href="https://medieval.bodleian.ox.ac.uk/catalog/manuscript_1988" rel="noopener">record of MS. Buchanan e. 11</a>.</li>
+<li>The typescript catalogue by van Dijk (1957) was not seen. DECODE was not searched.</li>
+<li>The same vowel rule on this site: <a href="cgm734.html">Munich Cgm 734</a>, <a href="lichtenthal77.html">Karlsruhe Lichtenthal 77</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/buchanane11">targets/buchanane11</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

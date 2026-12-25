@@ -43,7 +43,7 @@ In [#2055](https://github.com/dbourdeau/cyphersolver/issues/2055), CraigVG propo
 - 21 for 20 (25L-02, `27,13,24,18,17,13,25,13,21`) - read: `verlieseo` for *verliese[n]*; checked: image (issue #3780), decode; counted as a hole.
 - 21 for 20 (25L-06, `27,13,24,28,32,11,16,26,17,21,15,13`) - read: `verwachtioge` for *verwachti[n]ge*; checked: image (issue #3780), decode; counted as a hole.
 - 50 for 51 (25L-16, `50,45,45,48`) - read: `toor` for *[v]oor*; checked: image (issue #3780), decode; counted as a hole.
-- blotted 11 (enclosure, 0130L line 2, *verschillen*) - read: `11`; checked: image; the word leaves no doubt.
+- blotted 11 (enclosure, 0130L line 2, *verschillen*) - read: `11`; checked: image, decode; the word leaves no doubt.
 
 ## Reading notes
 

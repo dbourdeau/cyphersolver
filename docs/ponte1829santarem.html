@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Conde da Ponte to the Visconde de Santar&eacute;m, cipher words, Paris, April 1829</title>
+<meta name="description" content="Three words in numbers in a private letter of D. Miguel&rsquo;s minister in Paris. The repeated numbers allow only one set of words: estava, servir, realistas. All 3 of 3 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">11, 70, 80, 26, 102, 26 &middot; 70, 11 &#9633;, 102, 1 &#9633; &middot; &#9633; 11, 26, 12, 1, 70, 80, 26, 70<br>estava &middot; servir &middot; realistas</div>
+  <p class="kicker">Paris &rarr; Lisbon &middot; numbers for letters &middot; about April 1829 &middot; key recovered from the ciphertext alone</p>
+  <h1>The Conde da Ponte to the Visconde de Santar&eacute;m, about April 1829</h1>
+  <p class="sub">A Portuguese diplomat defends his loyalty to D. Miguel and puts three words of the sentence into numbers.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete, 3 of 3 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>The Conde da Ponte, D. Miguel&rsquo;s minister in Paris, to the foreign minister, the Visconde de Santar&eacute;m. It has no date; the edition puts it among letters of 8 and 11 April 1829.</dd>
+  <dt>Where</dt><dd><i>Correspond&ecirc;ncia do 2.&ordm; Visconde de Santar&eacute;m</i>, ed. Rocha Martins, vol. II, pp. 337&ndash;338. The edition names the archive of the foreign ministry in Lisbon; the original was not seen.</dd>
+  <dt>The cipher</dt><dd>One number for one letter. The printer set an empty box for one of the signs.</dd>
+  <dt>How it was deciphered</dt><dd>From the repeated numbers in the three words.</dd>
+  <dt>What it says</dt><dd>After what he has done, &ldquo;and what none of the great and famous royalists was capable of doing&rdquo;, nobody can doubt him.</dd>
+  <dt>Credit</dt><dd>warrofua, with Claude: the letter, the key and the reading (<a href="https://github.com/dbourdeau/cyphersolver/issues/3742" rel="noopener">issue #3742</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<figure data-credit="Correspond&ecirc;ncia do 2.&ordm; Visconde de Santar&eacute;m, ed. Rocha Martins, vol. II (1918), p. 337, via the Internet Archive (correspondenciac02sant)"><img src="ponte1829santarem_p337.jpg" width="1100" height="223" alt="Printed Portuguese text with three groups of numbers and three empty boxes" loading="lazy">
+<figcaption>The sentence on p. 337. The empty boxes stand for a sign that the printer did not have.</figcaption></figure>
+<p>The Conde da Ponte answers a letter of 14 March. Santar&eacute;m had told him what somebody thought of his loyalty; the edition has a gap at the name.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Eight values are known: 1 is I, 11 E, 12 L, 26 A, 70 S, 80 T, 102 V, and the empty box is R. They come from the pattern of repeats alone.</p>
+<p>The project&rsquo;s key for the Marqu&ecirc;s de Lavradio, D. Miguel&rsquo;s ambassador in Rome, does not fit here; it opens one word, <i>Austria</i>, in his letter to Santar&eacute;m of 18 October 1830, which warrofua found too (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/lavradio1830santarem">notes</a>).</p>
+
+<h2 id="reading"><span class="num">03</span> What it says</h2>
+<figure class="creveal" data-src="reveal/ponte1829santarem.json"></figure>
+<blockquote lang="pt" translate="no"><p>O que me dizes sobre - &amp; &amp; te ter dito que lhe parecia eu <b>estava</b> seguro em bem o <b>servir</b> assentava eu que depois do que eu tenho feito e e que nenhum dos grandes e famozos <b>realistas</b> era capaz de fazer n&atilde;o podia eu estar em duvida</p></blockquote>
+<blockquote><p>What you tell me about &hellip; having told you that it seemed to him I <b>was</b> safe in <b>serving</b> him well: I took it that after what I have done, and what none of the great and famous <b>royalists</b> was capable of doing, I could not be in doubt.</p></blockquote>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<p>The text is short: 21 signs, 8 of them different. So the question is whether other words would fit as well.</p>
+<ul>
+<li>The three groups were matched against 24,805 different words from volumes II and III of the edition. Three words fit the last group, and only one set of three words fits all the repeats together: <i>estava, servir, realistas</i>.</li>
+<li>With the signs shuffled among the groups, 2,000 times, no set of three words was found.</li>
+<li>The 21 signs agree with the page image.</li>
+</ul>
+<p>An AI reviewer for this project made these checks; no person has repeated them.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li><i>Correspond&ecirc;ncia do 2.&ordm; Visconde de Santar&eacute;m</i>, ed. Rocha Martins, vol. II (1918), <a href="https://archive.org/details/correspondenciac02sant/page/337/mode/1up" rel="noopener">p. 337</a>. It gives no reading.</li>
+<li>Vol. I, p. 483 has two more groups that share numbers with this letter, according to <a href="https://github.com/dbourdeau/cyphersolver/issues/3742" rel="noopener">issue #3742</a>. They are not deciphered.</li>
+<li>DECODE was not searched.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ponte1829santarem">targets/ponte1829santarem</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

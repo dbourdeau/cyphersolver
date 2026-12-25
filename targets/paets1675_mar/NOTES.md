@@ -40,7 +40,7 @@ This six-page despatch is one of Paets's sharpest critiques of the Spanish court
 - 30 for 32 (55L-08, `19,30,17,26`) - read: `myit` for *m[a]jt*; checked: image (issue #3784), decode; counted as a hole.
 - 21 for 20 (55L-17, `21,21,15,13,18,30,11,11,13`, table 3) - read: `oogelycce` for *o[n]gelycce*; checked: image (issue #3784), decode; counted as a hole.
 - 13 for 14 (55R-11, `26,27,28,31,28,13,25`) - read: `stuyvdr` for *stuyv[e]r*; checked: image (issue #3784), decode; counted as a hole.
-- onbepaelde (56R-10) - read: `onbepaelde` as the figures give it; checked: decode, register copy; the register has *bepaelde* ("definite"), so the slip lies with the man who enciphered the letter; counted as read, noted in the translation.
+- onbepaelde (56R-10) - read: `onbepaelde` as the figures give it; checked: image (the second copy of issue #3784), decode, register copy; the register has *bepaelde* ("definite"), so the slip lies with the man who enciphered the letter; counted as read, noted in the translation.
 
 ## Reading notes
 

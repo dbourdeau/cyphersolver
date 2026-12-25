@@ -75,16 +75,17 @@
   <dt>The cipher</dt><dd>Each letter is printed three steps on in the alphabet.</dd>
   <dt>How the key was found</dt><dd>By trying every shift on words in newspaper text that look like no language.</dd>
   <dt>What they say</dt><dd>&ldquo;I expect you on Friday&rdquo;, and a week later: &ldquo;come on Friday by the local train, Utrecht&rdquo;.</dd>
-  <dt>Still open</dt><dd>18 words have a misprint, or in one case a damaged letter, and are mended by the sense, among them the name &ldquo;Betsy&rdquo;.</dd>
-  <dt>Credit</dt><dd>Luca Di Santo found the notices and sent the transcription, key, reading and translation, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/3491" rel="noopener">issue #3491</a>, CC BY 4.0).</dd>
+  <dt>Still open</dt><dd>18 words have a misprint, or in one case a damaged letter, and are mended, among them the name &ldquo;Betsy&rdquo;.</dd>
+  <dt>Earlier solution</dt><dd>The first notice was solved in the same paper on 14 September 1896 by a reader, who is not named.</dd>
+  <dt>Credit</dt><dd>Luca Di Santo found the notices and sent the transcription, key, reading and translation, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/3491" rel="noopener">issue #3491</a>, CC BY 4.0). Jacob Houtrouw, with Claude, found the solution of 1896 (<a href="https://github.com/dbourdeau/cyphersolver/issues/3777" rel="noopener">issue #3777</a>).</dd>
 </dl>
 </div>
 
 <h2 id="reading"><span class="num">01</span> What they say</h2>
 <figure class="creveal" data-src="reveal/nieuws1896.json"></figure>
 <p>Words in square brackets are mended. On 11 September:</p>
-<blockquote lang="fr" translate="no"><p>cherie ta lettre [parle] de jeudi mais [nous] sommes convenus [pour] vendredi &mdash; ainsi je tattens vendredi chez &mdash; meme si tu dois [rentrer] tot et meme si je ne recois pas [de] telegramme demain [jeudi] excepte dimanche jy suis &mdash; [coeur] va de mal en pire.</p></blockquote>
-<blockquote><p>Darling, your letter speaks of Thursday, but we agreed on Friday. So I expect you on Friday at &mdash;. Even if you must go home early, and even if I get no telegram. Except tomorrow, Thursday; on Sunday I am there. Heart goes from bad to worse.</p></blockquote>
+<blockquote lang="fr" translate="no"><p>cherie ta lettre [parle] de jeudi mais [nous] sommes convenus [pour] vendredi &mdash; ainsi je tattens vendredi chez &mdash; meme si tu dois [renvoyer] tot et meme si je ne recois pas [de] telegramme demain [jeudi] excepte dimanche jy suis &mdash; [coeur] va de mal en pire.</p></blockquote>
+<blockquote><p>Darling, your letter speaks of Thursday, but we agreed on Friday. So I expect you on Friday at &mdash;. Even if you must [put it off] early, and even if I get no telegram. Except tomorrow, Thursday; on Sunday I am there. Heart goes from bad to worse.</p></blockquote>
 <p>On 18 September, under the printed heading &ldquo;Drole de compos&eacute;e / DELFT RIJSWIJK&rdquo;:</p>
 <blockquote lang="fr" translate="no"><p>anna &mdash; merci [pour] lettre de mardi &mdash; javais une lettre dans ma poche aujour dhui &mdash; [viens] vendredi par [localtrein] utrecht &mdash; je [te] [attends] meme sans [reponse] &mdash; tu peux [rentrer] a midi &mdash; eviter que [betsy] vienne [loger]. &mdash; Il y a eu des [annonces] jeudi et [samedi] soir. &mdash;</p></blockquote>
 <blockquote><p>Anna &mdash; thanks for Tuesday&rsquo;s letter &mdash; I had a letter in my pocket today &mdash; come on Friday by the local train, Utrecht &mdash; I&rsquo;ll wait for you even without a reply &mdash; you can go home at noon &mdash; avoid having Betsy come to stay. &mdash; There were notices on Thursday and Saturday evening.</p></blockquote>
@@ -96,17 +97,18 @@
 <ul>
 <li>One shift gives connected French in both notices.</li>
 <li>An AI agent for this project applied the key again and read both notices on the newspaper page. They agree with the transcription, and the misprints are in the print. No person is recorded as having compared them.</li>
-<li>71 of the 89 words (79.8%) come out as the key gives them. The other 18 are mended: one or two letters in 17 of them, three in <i>rentrer</i> in the first notice.</li>
+<li>71 of the 89 words (79.8%) come out as the key gives them. The other 18 are mended: one or two letters in 17 of them, three in <i>renvoyer</i> in the first notice.</li>
+<li>The seven words mended in the first notice stand in the solution printed on 14 September 1896. They are that reader&rsquo;s mending too, so they stay in brackets.</li>
 </ul>
 
 <h2 id="open"><span class="num">04</span> What is open</h2>
 <ul>
-<li><b>The mended words.</b> Each notice was printed once, so the text cannot prove them. The least sure are <i>rentrer</i> in the first (the key gives <i>renrozer</i>) and <i>Betsy</i> in the second (<i>zetsy</i>).</li>
+<li><b>The mended words.</b> The first notice was printed again only with the solution, and the second only once, so the text cannot prove them. The least sure is <i>Betsy</i> in the second (the key gives <i>zetsy</i>). In the first the key gives <i>renrozer</i>; <i>renvoyer</i> is the word of 1896, and this page had <i>rentrer</i> before.</li>
 <li><b>One damaged letter</b> in <i>parle</i>, in the first notice.</li>
 <li><b>The days.</b> &ldquo;Tomorrow, Thursday&rdquo; does not fit a paper dated on a Friday.</li>
 <li><b>Other notices.</b> Those of Thursday and Saturday, which the second notice mentions, were not found.</li>
 </ul>
-<p>No earlier reading was found by the contributor on the web, or in our copy of the AI Decipherment Register (HCPortal). No picture is shown here; the links above lead to the pages.</p>
+<p><b>Earlier reading.</b> <i>Het Nieuws van den Dag</i> printed the first notice again on 14 September 1896 (p. 14, column 2, under &ldquo;Geheimschrift.&rdquo;) with a solution sent in by a reader. Neither Luca Di Santo nor this project knew of it when the key was found; we have not opened that page ourselves. For the second notice no earlier reading was found on the web, in the paper, or in our copy of the AI Decipherment Register (HCPortal). No picture is shown here; the links above lead to the pages.</p>
 
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>
@@ -159,6 +161,7 @@ Anna — thanks for Tuesday&#x27;s letter — I had a letter in my pocket today 
 <ul>
 <li><i>Het Nieuws van den Dag</i>, Amsterdam, 11 September 1896, p. 10, and 18 September 1896, p. 14: KB, Delpher, ddd:010092505 and ddd:010092511.</li>
 <li>Transcription, key, reading and translation: Luca Di Santo (GitHub: Zelozzzz), with Claude (Claude Code), <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</li>
+<li>The solution of 14 September 1896 and the word <i>renvoyer</i>: Jacob Houtrouw, with Claude, <a href="https://github.com/dbourdeau/cyphersolver/issues/3777" rel="noopener">issue #3777</a> (CC BY 4.0).</li>
 </ul>
 <p>An English notice of 1880 in the same paper uses <a href="nieuws1880.html">another key, with its own page</a>.</p>
 <p class="muted">Transcription, key, decoder and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nieuws1896">targets/nieuws1896</a>.</p>

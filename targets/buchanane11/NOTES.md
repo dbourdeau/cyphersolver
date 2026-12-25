@@ -24,7 +24,7 @@ Each vowel is written as the next letter of the alphabet: b = a, f = e, k = i, p
 
 ## Transcription doubts
 
-- the page was not seen; the letters are those of the library record.
+- the whole line `kf hfs mbxkf` (f. 84r) - read: ie hes mauie; checked: image not available (no picture of the page was found), decode, library record. The cataloguer marks the line as doubtful, so this doubt stays open.
 
 ## Remaining gaps
 
