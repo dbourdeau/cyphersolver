@@ -1,5 +1,7 @@
 """python check.py <Persian word list>   (a few seconds)
-Word list used: hermitdave/FrequencyWords, content/2018/fa/fa_50k.txt (GitHub), not copied here.
+Word list used: hermitdave/FrequencyWords, content/2018/fa/fa_50k.txt (GitHub), not copied here:
+https://raw.githubusercontent.com/hermitdave/FrequencyWords/bd9e23103f0a7f89b4c604ecf8638e6f62ee0211/content/2018/fa/fa_50k.txt
+sha256 96ea178f77022cdb2d358feb75a4fc474754daa224a4beba296ad777a514bdf7
 1. blind_copy.txt against first_copy.txt (before any correction) and against transcription.txt.
 2. chance test: signs covered by words of 4+ letters of the list, spaces ignored, true key against 1000 shuffled keys."""
 import sys,re,random

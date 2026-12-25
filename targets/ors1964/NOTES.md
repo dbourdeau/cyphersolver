@@ -27,7 +27,7 @@ Status: read in part. All 587 signs that can be named on the plate are read; 115
 
 - **The couplet in lines 7-10 is in print.** It is by Mujir al-Din Baylaqani, a Persian poet of the 12th century, ode 83 in Ganjoor: فلک سیر ملک سیرت که بر درگاه او زیبد / ملک را آستان بوسی فلک را بنده فرمانی. From که on the scroll has 43 signs and all of them stand in the print in the same order; the print has one letter more (the n of فرمانی). The first half-line is changed in the scroll: ملک سیر ملک صورت. The poem was found after the lines had been read (`couplet.py`, `couplet.log`). A Ganjoor search of 20 December (`earlier_passes.md`) had already matched او زیبد ملک را and فلک را بنده to verse without naming the poem; the reading of 24 December was made without knowledge of it. It also fits Örs's remark that "Beyit" is written in one place, though that word was not found on the plate.
 - The Turkish scroll, in Örs's print, has the same Arabic prayer ("zeyyen Allahü taalâ serir-i azze bi vücudehu ve efad-ı alel âlemin asar-i adlehu") and the same last words ("âmin ya Rab-el ibad") as lines 13-15 and 40.
-- Chance test: 395 of the 587 signs fall into Persian words of four letters or more with the printed key; with 1,000 shuffled keys 32 on average, 130 at best.
+- Chance test: 395 of the 587 signs fall into Persian words of four letters or more with the printed key; with 1,000 shuffled keys 32 on average, 130 at best. Rerun 25 Dec 2026, same figures. The word list is not in the repository; `check.py` names the exact file.
 - Key replay: the key gives 139 of 154 words of the reading as they stand; the other 15 differ inside [ ] (`replay.tsv`).
 
 ## What it says
@@ -64,6 +64,6 @@ No Persian text found: Örs 1964; two studies of 2022 (SDÜ 56; Humanitas 10/20)
 - 11 (line B, first sign) - read: س; checked: image, decode; at the torn edge of the frame; آسمان‌قدر
 - 02 (line 18, first sign) - read: ب; checked: image, decode, transcription; only the foot is left
 - 21 (line 17, first sign) - read: ك; checked: image, decode, transcription; only the foot is left
-- 14 (line 32, eleventh sign) and 24 (line 33, second sign) - read: ض and ن; checked: image, decode, transcription; both clear. The sentence would be easier with عرصه "realm" for عرضه "petition": as it stands, "all" has to be supplied as the subject of "is so well ordered"
+- 14 (line 32, eleventh sign) and 24 (line 33, second sign) - read: ض and ن; checked: image, decode, transcription; both clear. The first is the sign of ض in معروض on the same line, nothing like the sign of ص in line 33 (looked at again side by side, 25 Dec 2026); so عرصه would be a slip of the writer, not another reading of the sign. For a reader of Persian. The sentence would be easier with عرصه "realm" for عرضه "petition": as it stands, "all" has to be supplied as the subject of "is so well ordered"
 - 01 24 (line 16, last two signs) - read: ان; checked: image, decode, transcription; run together in a blot; بندگان
 - 01 (line 1, first sign) - read: ا; checked: image, decode, transcription; the end of a lost word, which is not supplied
