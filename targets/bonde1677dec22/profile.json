@@ -26,8 +26,8 @@
         "partial": false
       },
       "length": {
-        "tokens": 506,
-        "distinct": 120,
+        "tokens": 507,
+        "distinct": 122,
         "unit": "code groups",
         "measured": true,
         "file": "transcription.txt"
@@ -36,7 +36,7 @@
         "by": "llm from images",
         "source": "Riksarkivet IIIF 3200 px scans R0003797_00504 and R0003797_00505 (tight high-resolution crops)",
         "image_quality": "good",
-        "notes": "506 numeric code groups (120 distinct) across 4 consecutive bare manuscript pages (120 cipher words). Gutter-clipped verso line ends are marked as bracketed holes."
+        "notes": "507 numeric code groups (122 distinct) across 4 consecutive bare manuscript pages (120 total cipher words). All seven initial '67' readings were re-checked on 3200 px crops and corrected to 64 (six times) and 61 (once), plus 107->104 on 505L L15. Gutter-clipped verso line ends are marked as bracketed holes."
       }
     }
   ],
@@ -66,7 +66,7 @@
       "width": "1-3",
       "separation": "dots"
     },
-    "distinct_symbols": 120,
+    "distinct_symbols": 122,
     "diacritics": {
       "used": false
     },
@@ -101,7 +101,7 @@
     {
       "date": "2026-12-25",
       "kind": "reading",
-      "what": "Applied byte-identical frozen KEY_v10.tsv (targets/bonde1676/despatches/keys/KEY_v10.tsv) mechanically to all 506 bare numeric groups (docs/_replay.py: 80/105 cipher words exact = 76.2%, 25 marked, 0.0% unmarked, 477/477 mapped units = 100.0%; 75/100 = 75.0% exact excluding the 5 exact words touching KEY_v10's 504L/Jan-1678 additions).",
+      "what": "Applied byte-identical frozen KEY_v10.tsv (targets/bonde1676/despatches/keys/KEY_v10.tsv) mechanically to all 507 bare numeric groups (477/507 = 94.1% mapped): 71/120 total cipher words exact (59.2%, counting all 15 all-unknown-code words as unread); docs/_replay.py over the 105 words with mapped codes: 85/105 exact (81.0%), 20 marked, 0.0% unmarked, 477/477 mapped units = 100.0%.",
       "result": "worked"
     },
     {
@@ -110,7 +110,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Non-circular 5,000-trial shuffled-key Swedish character-trigram log-likelihood control (control.py, external lang/lexicons/sv.json.gz): primary z=+10.103 (0/5,000 ties, p=0.0002); strict pre-504L KEY_v9-only sensitivity check z=+9.662 (0/5,000 ties, p=0.0002).",
+      "what": "Non-circular 5,000-trial shuffled-key Swedish character-trigram log-likelihood control (control.py, external lang/lexicons/sv.json.gz): primary z=+10.422 (0/5,000 ties, p=0.0002); strict pre-504L KEY_v9-only sensitivity check z=+10.191 (0/5,000 ties, p=0.0002).",
       "result": "worked"
     }
   ],
@@ -120,9 +120,9 @@
     "method": "read with known key",
     "method_basis": "Applied byte-identical frozen KEY_v10.tsv from targets/bonde1676/despatches/keys/KEY_v10.tsv to four completely bare cipher pages of Carl Bonde's 22 Dec 1677 / 1 Jan 1678 despatch (R0003797_00504L L12-L25 through 00505R L03); no key entries were modified or added. Note: per bonde1676 LINEAGE.md, KEY_v10's 15 new word codes and 144 l->b update drew partly on the excluded glossed lines 1-11 of 00504L; 75/100 remaining words (75.0%) and strict pre-504L control survive without them.",
     "first_break": false,
-    "fraction_read": 0.762,
+    "fraction_read": 0.5917,
     "fraction_read_method": "measured",
-    "fraction_read_source": "docs/_replay.py (replay.json): 80 of 105 cipher words exact (76.2%), 25 marked, 0 unmarked (0.0%), 477 of 477 mapped units exact (100.0%). Excluding the 5 exact words that touch KEY_v10's 504L/Jan-1678 additions (476, 496, 144) leaves 75/100 (75.0%) exact under pre-504L KEY_v9. Secondary strict units.tsv count including 15 open-code-only words: 66/120 (55.0%), 477/506 groups mapped (94.3%).",
+    "fraction_read_source": "Plain total coverage (units.tsv): 71 of 120 total cipher words exact (59.2%), counting all 15 all-unknown-code words as unread (477/507 = 94.1% numeric groups mapped). Mapped-word replay (docs/_replay.py, replay.json): 85 of 105 words exact (81.0%), 20 marked, 0 unmarked (0.0%), 477/477 mapped units exact (100.0%). Excluding the 6 exact words touching KEY_v10's 504L/Jan-1678 additions leaves 79/99 mapped words (79.8%) / 65/114 total words (57.0%) exact under pre-504L KEY_v9.",
     "contribution": [
       "transcription"
     ],
@@ -133,7 +133,7 @@
       "date": "2026-12-25",
       "file": "control_results.json",
       "verdict": "pass",
-      "notes": "Non-circular 5,000-trial shuffled-key Swedish character-trigram log-likelihood control (control.py, external lang/lexicons/sv.json.gz): primary (72 words, 92 letter codes) obs=-8.50205 vs null=-11.466912+/-0.293453, z=+10.103 (0/5,000 ties, p=0.0002); strict pre-504L sensitivity check excluding 144 and all 15 KEY_v10 word codes (67 words, 87 codes) obs=-8.423484 vs null=-11.313823+/-0.299139, z=+9.662 (0/5,000 ties, p=0.0002)."
+      "notes": "Non-circular 5,000-trial shuffled-key Swedish character-trigram log-likelihood control (control.py, external lang/lexicons/sv.json.gz): primary (72 words, 93 letter codes) obs=-8.283061 vs null=-11.390084+/-0.29811, z=+10.422 (0/5,000 ties, p=0.0002); strict pre-504L sensitivity check excluding 144 and all 15 KEY_v10 word codes (67 words, 88 codes) obs=-8.226211 vs null=-11.227427+/-0.294507, z=+10.191 (0/5,000 ties, p=0.0002)."
     },
     "credits": [
       {
