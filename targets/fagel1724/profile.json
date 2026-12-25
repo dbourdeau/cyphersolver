@@ -1,0 +1,362 @@
+{
+ "schema_version": 1,
+ "target": "fagel1724",
+ "title": "Griffier Fagel to Cornelis Hop, Paris, September 1724: two coded letters and Jacques Saurin's opinion on a manuscript about the persecution of the French Protestants",
+ "documents": [
+  {
+   "id": "fagel-A",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 3796, scan 29 right",
+   "date": "19 Sep 1724",
+   "year": 1724,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Paris",
+   "places": {
+    "from": "The Hague",
+    "to": "Paris"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Slip in clear kept with the letter, scan 30: the same text, shortened (A_clear_slip.txt).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 96,
+    "distinct": 77,
+    "unit": "code groups",
+    "measured": true,
+    "file": "A_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 2600 pixels wide",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second without sight of the first: 2 differences in the 1,573 groups of the three texts, settled on the image before decoding. Switch numbers are counted in the tokens."
+   }
+  },
+  {
+   "id": "fagel-B",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 3796, scan 32 right",
+   "date": "28 Sep 1724",
+   "year": 1724,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Paris",
+   "places": {
+    "from": "The Hague",
+    "to": "Paris"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 73,
+    "distinct": 68,
+    "unit": "code groups",
+    "measured": true,
+    "file": "B_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 2600 pixels wide",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second without sight of the first: 2 differences in the 1,573 groups of the three texts, settled on the image before decoding. Two figures under a stroke (553, 985; first read 558, 988) were corrected later by shape, see NOTES.md. Switch numbers are counted in the tokens."
+   }
+  },
+  {
+   "id": "fagel-C",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 3796, scans 34 right to 36 left",
+   "date": "undated, very probably enclosed in the letter of 28 Sep 1724",
+   "year": 1724,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Paris",
+   "places": {
+    "from": "The Hague",
+    "to": "Paris"
+   },
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1404,
+    "distinct": 166,
+    "unit": "code groups",
+    "measured": true,
+    "file": "C_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 2600 pixels wide",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second without sight of the first: 2 differences in the 1,573 groups of the three texts, settled on the image before decoding. Switch numbers are counted in the tokens."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator",
+   "homophonic",
+   "polyalphabetic"
+  ],
+  "summary": "Dutch envoys' code: numbers above 168 and numbers with a mark (a stroke over or through a figure, ^, v, wavy mark, two dots) for words, names and places in alphabetical order (code book made for Hop, Nationaal Archief 1.10.29 inv. 1213), and numbers 1-168 for letters: six blocks of 24 numbers, each with the whole 24-letter alphabet in mixed order, and 24 switch numbers, each of which moves the following letters along the alphabet by its own shift.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 220,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "Text C uses the letter numbers only."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "An undated slip in clear, shortened, probably of the time, is kept with letter A (inv. 3796 scan 30). Nothing was found for letter B or text C.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the search of the Fagel archive; AI agents found the letters, read the images, solved the letter table, copied the code book, tested both and checked the counts. No person has checked the numbers against the images.",
+  "tools": [
+   "simulated annealing with a French letter model",
+   "decode.py",
+   "count.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: all six pages transcribed twice from the images, the second time by an agent without sight of the first: 1,573 groups, 2 differences, settled on the image before decoding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Andrew Beling, with AI agents: text C attacked with a free letter table and a Dutch letter model: the text proved to be French; some letters stayed wrong.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Andrew Beling, with AI agents: text C with six blocks of 24 numbers, each a whole alphabet, 24 switch numbers with rising shifts and a French letter model: three runs gave one table (-8.56 a letter).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: the same search with the shifts running the other way (-12.75) and on the shuffled numbers of the text (-13.18) finds nothing.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the table from text C, hashed, applied to the spelled words of letters A and B (Dutch): bada heeft aen my, paquet met de, chion, saurin, koortse. Dutch trigram score -3.44, best of 2,000 shuffled tables -4.94, best of 20 moved tables -5.26.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the 54 word numbers of letters A and B copied with their neighbours from the code book made for Hop (1.10.29 inv. 1213) by an agent that had seen no decode. It gives the word of the clear slip, or a fuller form of it, in 25 of 25 places; random entries of the copied part at most 4 in 5,000 draws.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: all three texts read, counted word by word and translated. A second agent decoded and counted them with its own program before it saw this count: the same 20 words not read.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letter table, which carries the whole of text C, was solved from text C alone. The words of letters A and B come from the period code book made for Hop, found in the same archive.",
+  "parts": [
+   {
+    "label": "Text C, Saurin's opinion",
+    "records": "inv. 3796 scans 34-36",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial",
+    "basis": "254 of 273 words; 19 slips of the writer."
+   },
+   {
+    "label": "Letters A and B",
+    "records": "inv. 3796 scans 29 and 32",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "Words from the code book made for Hop (inv. 1213), letters from the table solved on text C. 85 of 86 words."
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "first_break": false,
+  "fraction_read": 0.944,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 339 of 359 cipher words given by key.tsv (A 50 of 50, B 35 of 36, C 254 of 273); every slip of the writer counts as not read.",
+  "codes_open": {
+   "open": 1,
+   "total": 220,
+   "tokens_open": 1
+  },
+  "verification": [
+   "key confirms",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "The letter table made from text C (French) reads the spelled words of letters A and B (Dutch), which were not used for it; the period code book gives the words of the clear slip, or a fuller form, in 25 of 25 places. The hashes are local only.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "unknown hand, probably of the time: letter A in clear, shortened, on the undated slip of scan 30"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: letters found, transcribed, letter table solved, code book identified, texts read"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "19 words of text C with a wrong, missing or impossible number (list in NOTES.md)",
+    "blocker": "no-key-material",
+    "detail": "Slips of the writer; the figures are clear on the image. The period letter table, or another copy of Saurin's opinion, would settle them. The table was not found in the code book (inv. 1213, 48 of 57 scans seen)."
+   },
+   {
+    "item": "nevensgaende in letter B: number 30 gives m for n",
+    "blocker": "no-key-material",
+    "detail": "The same."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "fagel-A",
+    "label": "Griffier Fagel to Cornelis Hop, 19 September 1724",
+    "transcription": "A_transcription.txt",
+    "decryption": "A_decryption.txt",
+    "reading": "A_reading.md",
+    "translation": "A_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 50,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Bada has brought the packet with the memorandum; Chion is away, so Fagel has given it to Saurin and will report their opinion in cipher or by way of England.",
+    "note": "Every word is given by the key. An undated slip in clear has the same news, shortened.",
+    "contemporary": "A_clear_slip.txt"
+   },
+   {
+    "doc": "fagel-B",
+    "label": "Griffier Fagel to Cornelis Hop, 28 September 1724",
+    "transcription": "B_transcription.txt",
+    "decryption": "B_decryption.txt",
+    "reading": "B_reading.md",
+    "translation": "B_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.972,
+    "cipher_words": 36,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Chion came home from Zeeland with the fever and could not see the memorandum; Saurin's considerations are enclosed.",
+    "note": "35 of 36 words (0.972); one slip of the writer. Two figures under a stroke were corrected by shape after a first decode."
+   },
+   {
+    "doc": "fagel-C",
+    "label": "Jacques Saurin's opinion on a manuscript, no date, probably September 1724",
+    "transcription": "C_transcription.txt",
+    "decryption": "C_decryption.txt",
+    "reading": "C_reading.md",
+    "translation": "C_translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.93,
+    "cipher_words": 273,
+    "holes": 19,
+    "cipher_markup": "⟦⟧",
+    "summary": "Saurin praises a manuscript on the persecution of the French Protestants, advises on its letters, agrees to the precautions proposed, and hopes that it will be published.",
+    "note": "254 of 273 words. Whole sentences; the 19 words with a slip of the writer are corrected in [ ] and count as not read."
+   }
+  ],
+  "notes": "No images are included; the scans are open on the site of the Nationaal Archief. The archive's index gives inv. 3796 to Van der Meer (Madrid) and 3797 to Hop; the two are changed round."
+ }
+}
