@@ -2,6 +2,8 @@
 
 Status: no write-up of our own (result by George Lasry, presented on docs/bianchi.html)
 
+**25 Dec 2026: twelve more letters, and an edition in print.** The writer behind the false names is Paolo Sarpi. Jacob Houtrouw (issue #3903) read the rest of the cipher in Italien 2061 with the same code book: `houtrouw_3903/`. All the letters, George Lasry's included, were printed deciphered by M. D. Busnelli in 1928 and 1931, so no text here is read for the first time; see `houtrouw_3903/NOTES.md`.
+
 **24 Oct 2026, DECODE check** (Claude Opus 5.5): George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Italien 2061 — ff72v–73r, 95v–96r, 97v–98r): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.
 
 ## Source

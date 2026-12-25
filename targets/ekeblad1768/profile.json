@@ -1,0 +1,269 @@
+{
+ "schema_version": 1,
+ "target": "ekeblad1768",
+ "title": "Clas Julius Ekeblad to Duke Karl of Södermanland, cipher passages in letters from France, about 1767-1768 (Riksarkivet K 367)",
+ "documents": [
+  {
+   "id": "letters",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Hertig Karl d.y.:s brev och handlingar, K 367 (SE/RA/710003/03/010, A0073762), images 223-253",
+   "date": "about 1767-1768",
+   "year": 1768,
+   "country": "France",
+   "route": "Clas Julius Ekeblad -> Duke Karl of Södermanland",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 17,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Seventeen stretches without a decipherment."
+   },
+   "length": {
+    "tokens": 3478,
+    "distinct": 29,
+    "unit": "symbols",
+    "measured": true,
+    "file": "letters/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet image server (public domain mark)",
+    "image_quality": "fair",
+    "notes": "Two passes by one model, 97.25% the same. Not compared with the images by the review (server answered 503)."
+   }
+  },
+  {
+   "id": "1768-07_strasbourg",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Hertig Karl d.y.:s brev och handlingar, K 367 (SE/RA/710003/03/010, A0073762), images 268-269",
+   "date": "July 1768",
+   "year": 1768,
+   "country": "France",
+   "route": "Clas Julius Ekeblad -> Duke Karl of Södermanland",
+   "places": {
+    "from": "Strasbourg",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Held back as a test."
+   },
+   "length": {
+    "tokens": 193,
+    "distinct": 20,
+    "unit": "symbols",
+    "measured": true,
+    "file": "1768-07_strasbourg/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet image server (public domain mark)",
+    "image_quality": "fair",
+    "notes": "Two passes by one model, 97.25% the same. Not compared with the images by the review (server answered 503)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for a letter; i and j share a sign, f and h share a sign, q has two. No word breaks. Several signs differ only by a small mark.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Three lines (image 256) deciphered between the lines at the time. This repository's hunt of 22 December 2026 had read four lines of image 228 and the opening of image 250. N. Erdmann (1925) and G. Iverus (1925) may print deciphered passages; neither was seen.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "TheLightningCount directed Claude and submitted the work. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; version not stated in the issue)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "This repository's hunt found the glossed lines of image 256 and read two openings with them.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Eighteen letters from the gloss; b, f/h, x, k, a second q and nn from the bare stretches. Key frozen before the letter of July 1768 was decoded: 47 of its 48 words read with one letter's allowance, 33 letter for letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "automated search (unspecified)"
+   ],
+   "what": "Solver on clear French of the same writer, seeded with the 18 letters: 96.0% of letters right. Run late, after the reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: key applied by script to all lines; same letters as printed in the issue. Strict count 751 of 831 words: 31 holes and 49 words that rest on an unsure sign.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "letters/decryption.txt",
+   "tokens": 3478,
+   "verdict": "not applicable",
+   "notes": "Held-back letter read with the frozen key; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Eighteen letters come from the decipherment written between three cipher lines of image 256, in the same folder; the rest from the bare stretches.",
+  "key_evidence": "Key frozen, then a held-back letter read: 47 of 48 words.",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "with Claude: transcription, full key, reading and translation (issue #3832)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3832"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1768",
+    "note": "decipherment between three lines of image 256"
+   }
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.904,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "751 of 831 words of the bare stretches: the 31 holes and the 49 words that rest on a sign marked unsure are not counted (contributor's word list, letters/words.md). Without the second group it is 800 of 831 (96.3%).",
+  "gaps": [
+   {
+    "item": "49 words that rest on a sign marked unsure",
+    "blocker": "workable",
+    "detail": "a second look at the scans can settle most of them"
+   },
+   {
+    "item": "signs ~, OVAL and HOOK (about six words)",
+    "blocker": "too-short",
+    "detail": "each stands once to four times; ~ may be a form of c"
+   },
+   {
+    "item": "blotted signs and unidentified words: dqberque, longeueig, #ielante, #n, peue, ax and others",
+    "blocker": "illegible",
+    "detail": "list in letters/words.md"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letters",
+    "label": "Seventeen stretches, about 1767-1768",
+    "transcription": "letters/transcription.txt",
+    "decryption": "letters/decryption.txt",
+    "reading": "letters/reading.md",
+    "translation": "letters/translation.md",
+    "language": "fr",
+    "cipher_markup": "⟨⟩",
+    "state": "read in part",
+    "cipher_words": 831,
+    "holes": 80,
+    "read_share": 0.904,
+    "summary": "Ekeblad writes to the duke about Fredrica Mörner, Mademoiselle Horn, Wrangel and Fersen, asks him to be careful with the letters, and presses him to give up a love that brings only torment.",
+    "note": "31 holes and 49 words on an unsure sign; the reading has standard spelling, the writer's letters are in the decryption.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3832 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected French throughout; proper names and a few words are guesses and are marked, and the spelling was made standard."
+    }
+   },
+   {
+    "doc": "1768-07_strasbourg",
+    "label": "Letter from Strasbourg, July 1768",
+    "transcription": "1768-07_strasbourg/transcription.txt",
+    "decryption": "1768-07_strasbourg/decryption.txt",
+    "reading": "1768-07_strasbourg/reading.md",
+    "translation": "1768-07_strasbourg/translation.md",
+    "language": "fr",
+    "cipher_markup": "⟨⟩",
+    "state": "read",
+    "cipher_words": 48,
+    "holes": 2,
+    "read_share": 0.958,
+    "summary": "Ekeblad kept silent for fear that the letters might fall into the wrong hands.",
+    "note": "Holes: 'nent' before 'fît usage', and 'lefie' (read as méfié). The author counts 47 of 48.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3832 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected French; one word is not read and one is uncertain."
+    }
+   }
+  ]
+ }
+}

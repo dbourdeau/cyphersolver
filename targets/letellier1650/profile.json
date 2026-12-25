@@ -1,0 +1,214 @@
+{
+ "schema_version": 1,
+ "target": "letellier1650",
+ "title": "The Le Tellier-Colbert Cipher 1A of 1650: a memoir on Madame de Chevreuse (BnF Baluze 331, f. 100r)",
+ "documents": [
+  {
+   "id": "f100r",
+   "read": "read in part",
+   "shelfmark": "Paris, BnF, Baluze 331, f. 100r (Gallica btv1b10721731w, view 152)",
+   "date": "undated; about the end of July or start of August 1650",
+   "year": 1650,
+   "country": "France",
+   "route": "Michel Le Tellier's side (Paris) -> Jean-Baptiste Colbert, at court (both inferred)",
+   "places": {
+    "from": "Paris",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Only the first signs are glossed (\"it a Ml tellier\"). The key page f. 38r of the same volume (memoir of 11 June 1650) is glossed between the lines."
+   },
+   "length": {
+    "tokens": 519,
+    "distinct": 118,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica (BnF)",
+    "image_quality": "good",
+    "notes": "Three passes by the contributor; lines 1 to 3 compared with the image by the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Several signs for most letters, numbers for syllables in rough alphabetical order (25 = de, 56 = ma, 57 = me), and signs for persons. Mixed with clear words.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 119,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 10,
+   "kinds": [
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Satoshi Tomokiyo, Cryptiana, 'Ciphers Early in the Reign of Louis XIV', Le Tellier-Colbert Cipher 1A: key table from f. 38 and f. 100, the opening words and a paraphrase of part of the first paragraph.",
+   "found": "during attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "TheLightningCount directed Claude and submitted the work. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; version not stated in the issue)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "This repository's hunt noted the glossed key of f. 38r and tried three phrases of f. 100r with it.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Values read from the gloss on f. 38r (82 of the signs of f. 100r) and applied to f. 100r; 11 more values fixed by two or more words, 16 by one word only (counted as holes).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: key applied by script, all 33 lines as printed in the issue; the values compared with Tomokiyo's published table, which has the same syllables wherever both give one.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 519,
+   "verdict": "not applicable",
+   "notes": "The key comes from a gloss of the time; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The key is glossed between the lines of f. 38r in the same volume and was published by Satoshi Tomokiyo.",
+  "key_evidence": "82 of the 109 signs are glossed on f. 38r; the syllable values agree with Tomokiyo's table.",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "prior solution",
+    "date": "unknown",
+    "note": "key rebuilt from f. 38 and f. 100, opening words and paraphrase (Cryptiana, louisxiv0.htm)"
+   },
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "with Claude: whole page transcribed and read, second paragraph, V and V_ told apart (issue #3760)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3760"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1650",
+    "note": "gloss between the lines of f. 38r"
+   }
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.846,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "154 of 182 cipher words; the 28 holes were counted by script in the reading. Words that rest on a value found in that word alone, and name signs without a gloss, are holes.",
+  "gaps": [
+   {
+    "item": "ten words written with eight name signs (0_ twice, u, bW, y, F' twice, n, yy, bo)",
+    "blocker": "no-key-material",
+    "detail": "no gloss on f. 38r or in Tomokiyo's table, which has 0_ as 'Colbert?'"
+   },
+   {
+    "item": "sixteen words with a sign whose value stands in that word only",
+    "blocker": "workable",
+    "detail": "Tomokiyo's table has go, ci, cu and fo with the same values, partly drawn from this page; more text in this key would settle the rest"
+   },
+   {
+    "item": "celle[c]y and e[n]trast",
+    "blocker": "open-codes",
+    "detail": "one shape stands for s and c; the writer left out an n"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f100r",
+    "label": "Memoir, f. 100r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading/f100r.md",
+    "translation": "reading/f100r_en.md",
+    "language": "fr",
+    "cipher_markup": "⟨⟩",
+    "state": "read in part",
+    "cipher_words": 182,
+    "holes": 28,
+    "read_share": 0.846,
+    "summary": "A lady, almost certainly the duchesse de Chevreuse, asks through Le Tellier for the Cardinal's help with her son's pensions, and reports that two persons of rank offered her another lady's friendship at any price.",
+    "note": "Holes: ten name signs, sixteen words with a value found once, celle[c]y, e[n]trast.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3760 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected French in both paragraphs; eight name signs are open and sixteen words rest on a sign value found once."
+    }
+   }
+  ]
+ }
+}
