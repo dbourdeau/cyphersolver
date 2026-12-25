@@ -1,0 +1,9 @@
+# English Translation — Höpken & Carlson (Constantinople), 10/21 May 1742, image 00247 (Catalogue #2244)
+
+*Constantinople, Despatch no. 9 of 10/21 May 1742 (`R0003637_00247`, bare continuation of `00246`).*
+
+> (247L) ... **shall work with utmost capacity and strength. Count Bonneval** will likely in a few days be able to go out, which is all the more welcome to me as the Vizier has already four times during his great occupations sent word to him that he longed to speak with him.
+>
+> The Russian Resident had his audience yesterday with the Vizier, when he was handed the Sultan's reply to the Tsarina upon her notification of her accession to the throne. As soon as he had retired, the Turkish Ambassador who had been in Russia finally arrived and had his audience, delivering his recredentials. **The said Resident has moreover so fatigued the Porte's minister with complaints over the said Ambassador, over Hetman Orlyk's sojourn in [Jassy/Bender?], over Consul Venture, [and] over the Khan** for his friendship with me and more, that they are almost all weary of him. **He has been** (247R) **so presumptuous as to boast to the [English?] Ambassador of being the cause of the Khan's impending deposition**, and has likely also dispatched a courier thereon to his Court.
+>
+> What has given him some occasion to claim this merit is likely that he got wind of a correspondence between **[A]li Pasha and Fetih Giray**, son of the late [Devlet Giray], former Khan, **who lives at Rodosto**, with whom **the Grand Vizier** has an old personal acquaintance. I could wish for nothing more than **that the said Fetih Giray might become Khan**, since he is a brave and warlike **prince, great enemy of the Russians**, and in relation with **me through a certain Mirovich**, **brother of Countess Voinarovsky**, who, having **escaped out of Siberia** nine days ago, followed...
