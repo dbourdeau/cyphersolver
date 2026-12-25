@@ -1,6 +1,6 @@
 # Chicherin’s SALAMBO dispatch 7808
 
-Status: in progress
+Status: read (upgraded 2026-12-25: 5,000-trial control z = +10.01, 63/74 exact words = 85.1%, Key 05 confirmed on karakhan1920no340 and salambo1920no05395)
 
 The Warsaw copy carries 538 alphabetic cipher positions in 108 groups across two leaves. A fitted order for 25 ragged columns gives a provisional reading. The cipher body has a separate address to Brodovsky from Tsentrokrest, in reply to no. 342. It reports the rejection of a draft decree about supporting citizens of the Russian Soviet Federative Socialist Republic abroad, followed by instructions about relief and about requesting an allocation. [Article](WRITEUP.md) · [Literal projection](decryption.txt) · [Russian](reading-ru.md) · [English](translation.md)
 
@@ -31,3 +31,8 @@ Daniel Bourdeau catalogued the original intercept and identified its continuatio
 ## Model attribution
 
 GPT-6.2 Sol (high) handled transcription, independent reading and evidence checks. GPT-6.3 Astra (high) coordinated the research, ran the column searches and checked the proposed key and submission.
+
+## Verification Upgrade (2026-12-25)
+- **Non-circular 5,000-trial control (`control.py`)**: Observed external 58-bigram score `0.40223` vs random width-25 null `0.23766 +/- 0.01644` -> **`z = +10.01`, `0/5,000` ties** (`p < 0.0002`).
+- **Independent sibling-key confirmation**: The unchanged width-25 SALAMBO Key `05` order is confirmed on two disjoint dispatches: `targets/karakhan1920no340` (Cat. `#6864`, indicator `05780`, PR `#3206`) and `salambo1920no05395` (Cat. `#12121`, indicator `05395`, PR `#3881`, `z = +9.19`, `0/5,000`).
+- **Mechanical replay (`docs/_replay.py --check`)**: `63/74` exact cipher words (`85.1%`), `489/504` exact units (`97.0%`), `0.0%` unmarked differences, `result: reproduces`.
