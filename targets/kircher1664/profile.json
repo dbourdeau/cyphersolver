@@ -7,7 +7,7 @@
       "id": "apug563_179v_181r",
       "read": "read",
       "shelfmark": "Archivio della Pontificia Università Gregoriana (APUG), MS 563, ff. 179v and 181r",
-      "date": "1664",
+      "date": "1664-07-25",
       "year": 1664,
       "country": "Papal States",
       "route": "Rome -> Wolfenbüttel",
@@ -63,8 +63,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
+      "exists": "online",
+      "where": "H.-J. Vollrath, University of Würzburg (https://www.didaktik.mathematik.uni-wuerzburg.de/history/august_kircher/august_kircher_briefe_uebersetzung.html), publishing 'Tot tibi sint, Princeps...' with these squares under the 25 July 1664 letter (and noting the ff. 88-89 squares).",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -106,7 +107,7 @@
     {
       "date": "2026-12-25",
       "kind": "control",
-      "what": "Ran 5,000-trial non-circular permutation control (control.py) on cross-cell Latin n-gram boundaries.",
+      "what": "Ran 5,000-trial non-circular cross-cell Latin 4-gram permutation control (control.py, lang/lexicons/la.json.gz): real -11.056847 vs null -12.892213 +/- 0.220012, z = +8.34, 0/5,000 ties.",
       "result": "worked"
     }
   ],
@@ -114,8 +115,8 @@
     "class": "read",
     "key": "recovered",
     "method": "read with known key",
-    "first_break": true,
-    "method_basis": "Applied Kircher's own 12x12 numerical key grid on APUG 563 f. 179v to the 12x12 syllable grid on f. 181r.",
+    "first_break": false,
+    "method_basis": "Catalogue #478 correction (Kircher -> Duke Augustus, 25 July 1664) and independent mechanical replay check of Kircher's 12x12 key grid (f. 179v) on f. 181r; the same reading was already published online by H.-J. Vollrath (Würzburg).",
     "key_evidence": "Companion 12x12 numerical key grid on f. 179v with Kircher's explicit Latin instructions, plus historical corroboration of the 'Cereris' verse from Kircher's follow-up letter.",
     "contribution": [
       "transcription",
@@ -135,7 +136,34 @@
         "who": "contemporary",
         "role": "key or decipherment used",
         "note": "Athanasius Kircher's 12x12 numerical key square on APUG 563 f. 179v"
+      },
+      {
+        "who": "agp1p7",
+        "role": "verification",
+        "date": "2026-12-25",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): Cat. #478 catalogue correction, independent grid transcription, mechanical replay, and 5,000-trial la.json.gz control."
       }
-    ]
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "Latin 4-gram LM (lang/lexicons/la.json.gz)",
+      "file": "transcription.txt",
+      "tokens": 144,
+      "types": 144,
+      "tokens_per_type": 1.0,
+      "score": -11.056847,
+      "nulls": {
+        "random_144_cell_perm": {
+          "n": 5000,
+          "mean": -12.892213,
+          "sd": 0.220012,
+          "max": -12.103081,
+          "z": 8.34,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular cross-cell Latin 4-gram control using lang/lexicons/la.json.gz (0/5,000 ties)."
+    }
   }
 }

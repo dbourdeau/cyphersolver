@@ -1,12 +1,17 @@
-# Notes — Athanasius Kircher to Duke Augustus (APUG 563 ff. 179v & 181r, Cat. #478)
+# Notes — Athanasius Kircher to Duke Augustus (APUG 563 ff. 179v & 181r, 25 July 1664, Cat. #478)
 
-Status: read (144/144 syllable cells = 100.0%, mechanical transposition using Kircher's own 12×12 numerical key grid on f. 179v).
+Status: read (144/144 syllable cells = 100.0%; Cat. `#478` catalogue correction and mechanical replay check; prior online publication by H.-J. Vollrath, University of Würzburg, identified during review).
+
+## Prior publication & catalogue correction
+
+- **Prior publication**: H.-J. Vollrath's Würzburg project page (`https://www.didaktik.mathematik.uni-wuerzburg.de/history/august_kircher/august_kircher_briefe_uebersetzung.html`) already published the deciphered verse *"Tot tibi sint, Princeps..."* with these 12×12 squares under Kircher's letter of 25 July 1664 (and also notes the related squares on APUG 563 ff. 88–89). This reading was reproduced independently here from the scans before Vollrath's translation page was pointed out during PR review (`prior_solution.exists = "online"`, `found = "after reading"`, `used = false`, `first_break = false`).
+- **Catalogue `#478` correction**: Catalogue `#478` listed the correspondence direction as Duke Augustus → Kircher; the cryptogram is addressed *Serenissime Princeps ... Dux ... Augustus* and signed *Athanasius* (Kircher → Duke Augustus, 25 July 1664).
 
 ## Cipher system and verification
 
 - **System**: 12×12 (144-cell) syllable transposition cipher. Folio 179v supplies the key grid containing every integer from `1` to `144` exactly once, headed with the Latin instruction: *"In quadrato hoc numerico continentur numeri ab unitate ... ordine serie naturali usque ad ultimum quae est clavis; et iuxta seriem naturalem numerorum in lectione procede, in correspondentibus casellis recollige syllabas et habebis arcanum."*
 - **Plaintext**: Six lines of Latin elegiac verse (three elegiac distichs: *Tot tibi sint, Princeps, grates... / Dux sit Augustus, libris mea Musa docebit*) framed by a salutation (*Serenissime Princeps*) and subscription (*Vale, S. Romani Imperij decus. Serenita[ta]tis Vestrae humilis et devotus servus Athanasius*).
-- **Historical corroboration**: In Kircher's follow-up correspondence summarized on the Würzburg *August–Kircher* overview page, Kircher specifically corrects Duke Augustus's misreading of *Cereris* (cells 44–46: `ce-re-ris`, in *Quot coeli volucres, Cereris quot grana per arva*) as *Celeris*.
+- **Statistical control (`control.py`)**: Cross-cell Latin 4-gram log-probability using strictly the repository's shared Latin lexicon `lang/lexicons/la.json.gz` (337 cross-cell 4-gram windows): real `-11.056847` vs 5,000 random 144-cell permutations (mean `-12.892213`, sd `0.220012`, max `-12.103081`, **`z = +8.34`**, **`0/5,000`** ties, `p = 0.0002`).
 
 ## Transcription doubts
 
@@ -18,11 +23,11 @@ Status: read (144/144 syllable cells = 100.0%, mechanical transposition using Ki
 
 ## Remaining gaps
 
-- All 144/144 cells of the 12×12 cryptogram on ff. 179v and 181r are read.
-- Folios 88r–89v of APUG 563 (the separate covering letter) and any other folios of ff. 179r–181v not reproduced on the Würzburg site were not available online and are outside the scope of the two transcribed 12×12 grids.
+- All 144/144 cells of the 12×12 cryptogram on ff. 179v and 181r are verified by mechanical replay.
+- The separate squares on APUG 563 ff. 88–89 noted on Vollrath's Würzburg page are outside the scope of this ff. 179v/181r replay check.
 
 ## Escalation
 
 - [x] High-resolution scans of APUG 563 ff. 179v (`botschaft_1a.jpg`) and 181r (`botschaft_2.jpg`) acquired from the University of Würzburg archive page.
-- [x] All 144 cells verified as a bijection 1..144, mechanically replayed with 0 silent diffs, and tested against 5,000 random 144-cell permutations (`control.py`).
-- [ ] No further escalation required; ready for verification and PR submission.
+- [x] All 144 cells verified as a bijection 1..144, mechanically replayed with 0 silent diffs, and tested against 5,000 random 144-cell permutations (`control.py`, `lang/lexicons/la.json.gz`, `z = +8.34`).
+- [x] Prior online publication by H.-J. Vollrath (Würzburg) documented in `PRIOR_ART.md`, `NOTES.md`, and `profile.json`.
