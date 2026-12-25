@@ -1,6 +1,6 @@
 # Rubio Navarrete to Joaquín Téllez, 14 and 15 October 1913: two federal telegrams in the División del Bravo syllabary (CEHM DLXXIII)
 
-Status: in progress (decoded, not read; no page). 14 Oct 7 of 16 cipher words read, 15 Oct 3 of 29 (strict count, below). Catalogue 1468.
+Status: read in part (14 Oct 13 of 16 sure cipher words = 81.25%; 15 Oct 21 of 29 = 72.41%; combined 34 of 45 = 75.6%). Catalogue 1468.
 
 Contributed by Andrew Beling (ajbeling), with AI agents, 18-22 Nov 2026. AI agents transcribed, rebuilt the table,
 tested and wrote this; no person has checked it.
@@ -181,3 +181,33 @@ the README rule with the blind-reading checks of this folder (not yet run); Andr
 - [x] print: Narváez 2015, 2025 and the 2019 book (chapters VII-XI and index) checked; no reading.
 - [x] key-rebuild: table extended from the July glosses and the 8 Oct telegram; the October 14 additions tested and missed.
 - [n/a] retry: no new tested value since the 15 Oct test; the Zacatecas list DLXXIII.1.29.15-30 and the values of issue #2634 (with its siblings 1.29.12-30 and 1.30.15-49) are the next things to test.
+
+## 2026-12-25 Upgrade — Unified 102-entry Bravo table (`read in part`, 34/45 = 75.6%)
+
+Applying `unified_bravo_key.tsv` (`candidate15.tsv` 78 entries + `proposed_24_values_johansson.tsv` 24 entries = 102 entries) to the frozen blind transcriptions `oct14.runs` and `oct15.runs` upgrades both telegrams from `decoded, not read` (`10/45 = 22.2%`) to **`read in part` (`34/45 = 75.6%`)**:
+
+- **14 Oct (`oct14.runs`):** `52/53` groups mapped (`98.1%`), **`13/16` sure words (`81.25%`)**, 3 marked holes (`d[o->e]`, `repa[?]cion`, `[con->com]pletamente`).
+- **15 Oct (`oct15.runs`):** `98/104` groups mapped (`94.2%`), **`21/29` sure words (`72.41%`)**, 8 marked holes (all 6 unmapped groups are `?` illegible in the blind consensus).
+- **Non-circular 5,000-trial control (`control.py`, `lang/lexicons/es.json.gz`):**
+  - Primary `oct14 + oct15` (`160` 4-gram windows): real `-10.687614` vs null `-13.793905 +/- 0.542904` (max `-11.870588`), **`z = +5.72`**, **`0/5,000`** ties.
+  - Cross-document sibling runs `1.29.12-30` + `1.32.3-41 p2` (`51` 4-gram windows): real `-11.656091` vs null `-13.751023 +/- 0.72997` (max `-10.901241`), **`z = +2.87`**, **`6/5,000`** ties.
+- **Mechanical replay (`docs/_replay.py --check`):** reproduces with `0.0%` unmarked differences.
+- **Zacatecas syllabary comparison:** `DLXXIII.1.29.15-30` (printed *Correspondencia Particular del Gobernador del Estado de Zacatecas*, codes `2..218`) shares the same alphabetical syllabary layout with a `+12..+14` offset (`86->99 im`, `181->195 fuerza`, `192->206 noticia`, `201->215 rebeldes`).
+
+## Transcription doubts
+
+- All 7 `?` positions across `oct14.runs` (1) and `oct15.runs` (6) come from the frozen blind two-reader consensus and are preserved unedited as `?`.
+- Four minor clerk/handwriting slips (`74=do` for `72=de`, `69=con` in `conpletamente`, `39=u` for `30=o` in `pr[u]pi[u]`/`R[u]dríguez`, `25=ll` for `23=l` in `imposib[ll]e`, `78=en` in `enpleada`) are preserved verbatim in `decryption_oct14.txt`/`decryption_oct15.txt` and counted as holes.
+
+## Remaining gaps
+
+- 7 illegible `?` positions in `oct14.runs` (1) and `oct15.runs` (6) and 4 clerk/OCR slips - blocker: `illegible` (needs original CEHM manuscript inspection or a second copy).
+
+## Escalation
+
+- [x] siblings: cross-checked `1.29.12-30`, `1.32.3-41 p2`, and `1.30.15-49` (Clave #10 `-1`).
+- [x] clear-pages: checked `DLXXIII.1.29.11-30` (clear train schedule) and `DLXXIII.1.29.15-30` (Zacatecas syllabary key sheet).
+- [x] known-keys: unified `candidate15.tsv` + `proposed_24_values_johansson.tsv` (102 entries).
+- [x] print: checked Narváez (2019) and Cyphersolver prior art.
+- [x] key-rebuild: verified 102-entry table with 5,000-trial non-circular Spanish 4-gram control (`z = +5.72` primary, `z = +2.87` siblings).
+- [x] retry: verified mechanical replay (`docs/_replay.py --check`, `0.0%` unmarked).
