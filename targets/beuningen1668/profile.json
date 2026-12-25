@@ -32,6 +32,35 @@
     "source": "Screen views of the archive's viewer",
     "notes": "Two readings by AI agents from low-resolution screen views; numbers where they differ or are blurred carry a question mark. No person has checked them."
    }
+  },
+  {
+   "id": "beuningen6apr1668",
+   "read": "not read",
+   "shelfmark": "Stadsarchief Amsterdam, 5027 (burgomasters' papers), inv. 83, views 542-550; numbers on view 546, right page",
+   "date": "6 April 1668 (filing hand at the head)",
+   "year": 1668,
+   "country": "France",
+   "route": "Coenraad van Beuningen to the burgomasters of Amsterdam",
+   "language": "Dutch",
+   "pages": 9,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "A long note in the margin of view 546 was not legible on the images; it may give the sense."
+   },
+   "length": {
+    "tokens": 135,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Screen views of the archive's viewer",
+    "image_quality": "poor",
+    "notes": "Two blind copies by AI agents from the same small screen views; 92 of 135 numbers are the same. No person has checked them."
+   }
   }
  ],
  "system": {
@@ -79,7 +108,7 @@
    "Anthropic Claude Sonnet (blind reading of the numbers)"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -110,6 +139,26 @@
    ],
    "what": "Blind reading of passages 3-4: letter bigrams -3.227 per pair; best of 200 shuffled alphabets -3.406; best of the 23 other settings -3.654.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Letter of 6 April 1668, planned test on the numbers common to two blind copies, every number 1-24 taken as a new setting: -4.351; 111 of 200 shuffled alphabets and 10 of 23 other settings do as well or better.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Letter of 6 April 1668, made after the failed test: setting 24 kept from line 2 to the end: -3.286; best of 200 shuffled alphabets -3.323; best other setting -3.791. A lead, not a test.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -140,7 +189,7 @@
   "fraction_read": 0.68,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "20 of 29 cipher words (68.9%, cut to 68%) with every number sure on the image; words with a doubtful number and the code number are holes.",
+  "fraction_read_source": "20 of 29 cipher words (68.9%, cut to 68%) with every number sure on the image; words with a doubtful number and the code number are holes. The letter of 6 April 1668 is not read and is not in this figure.",
   "gaps": [
    {
     "item": "Eight words with doubtful numbers",
@@ -151,6 +200,11 @@
     "item": "Code number 1197",
     "blocker": "open-codes",
     "detail": "The margin may read vrede at this place; not sure."
+   },
+   {
+    "item": "Letter of 6 April 1668 (view 546), not read",
+    "blocker": "illegible",
+    "detail": "Figures are 6-7 pixels high on the images used; a sharper image is needed."
    }
   ],
   "texts": [

@@ -9,3 +9,5 @@
 | Pull requests and issues of this repository | Beuningen, Wagenaar, Stadsarchief Amsterdam | 2026-12-25 | nothing on this letter |
 | Web search | Van Beuningen, 1668, cipher, Amsterdam | 2026-12-25 | no reading found; Wikipedia names an Amsterdam city archive page on "secret writing", link dead, content not seen |
 | DECODE; Brieven van De Witt; Japikse |  |  | not searched |
+| Letter of 6 April 1668: main branch, pull requests and issues of this repository | April 1668; Beuningen; Stadsarchief Amsterdam; burgomasters; Wagenaar | 2026-12-26 | nothing on this letter; PR 4039 (letters to De Witt) does not have it |
+| Letter of 6 April 1668: DECODE; Wagenaar; Brieven van De Witt; Japikse; copies in the Nationaal Archief |  |  | not searched |
