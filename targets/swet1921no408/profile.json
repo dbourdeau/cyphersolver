@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "target": "swet1921no408",
+  "title": "Berlin mission dispatch nr 408 for Chicherin, 20 May 1921, SWET (Catalogue #11203)",
+  "documents": [
+    {
+      "id": "11203",
+      "read": "not read",
+      "date": "1921-05-20",
+      "year": 1921,
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF p. 82 (sheet 81/87)",
+      "country": "Soviet Russia",
+      "route": "Berlin mission -> Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear German routing header survives; sheet 1 ends after 58 body groups (280 of 480 declared payload digits)."
+      },
+      "length": {
+        "tokens": 480,
+        "distinct": 10,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=82",
+        "image_quality": "good",
+        "notes": "Transcribed opener 80622 and all 58 body groups (280 payload digits after indicator extraction; 2 single-digit lacunae marked '?') directly from CAW-WBH I.301.8.660/1 PDF p. 82."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "syllabic",
+      "transposition"
+    ],
+    "summary": "Soviet NKID 1921 SWET system: 100-entry Russian Cyrillic dinome substitution followed by 26-column ragged columnar transposition (Order 011, declared payload length 480 digits; 280 digits survive on sheet 1).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from targets/swet1921/catalogue.tsv, origin/main, and all GitHub PRs; applies frozen Order 011 and dinome table from targets/swet1921/."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival triage and verification; AI collaborator (Gemini) rendered and transcribed CAW-WBH I.301.8.660/1 p. 82, decoded the early SWET indicator to Order 011 (length 480), projected the 280 surviving payload digits into the frozen Order 011 grid, and ran the 5,000-trial non-circular dinome-frequency control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Python 3",
+      "replay.py",
+      "control.py",
+      "docs/_replay.py",
+      "docs/_check_profile.py"
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Rendered and transcribed CAW-WBH I.301.8.660/1 PDF p. 82 (opener 80622 + 58 body groups = 280 surviving payload digits + 200 missing-sheet masks = 480 declared digits).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Decoded early indicator 8006122160 via frozen swet1921/decimal.txt to Order 011 (width 26) and length 480; independently confirmed Order 011 on the 76 surviving complete dinomes via 5,000-trial non-circular Russian dinome-frequency control (z = +4.868, 0/5,000, p = 0.0002; #1 of 44 orders in pool.tsv).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "Early indicator 8006122160 predicts frozen SWET Order 011 (width 26, length 480) from targets/swet1921/pool.tsv; 5,000-trial non-circular dinome-frequency control confirms Order 011 independently (z = +4.868, 0/5,000, #1/44 in pool.tsv), while the missing continuation sheet leaves the dispatch decoded, not read.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "5,000-trial random 26-column order Russian dinome-frequency control using frozen swet1921/key.tsv train_N weights (control.py)",
+      "file": "decryption.txt",
+      "tokens": 480,
+      "types": 10,
+      "tokens_per_type": 48.0,
+      "score": -4.33393,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": -4.98005,
+          "sd": 0.13274,
+          "z": 4.868,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular random 26-column order control (seed=19210520, 76 complete dinomes): real=-4.33393 vs null=-4.98005+/-0.13274, z=+4.868, 0/5,000 exceedances, p=0.0002."
+    },
+    "texts": [
+      {
+        "doc": "11203",
+        "label": "Berlin mission to Chicherin, SWET dispatch nr 408 (20 May 1921)",
+        "state": "decoded, not read",
+        "summary": "Truncated single-sheet SWET intercept (280 of 480 declared payload digits); early indicator and non-circular dinome-frequency control independently confirm frozen Order 011 (width 26, z=+4.868, 0/5,000), awaiting the missing continuation sheet for continuous Russian words."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Transcribed Cat. #11203 from CAW-WBH I.301.8.660/1 p. 82, confirmed frozen SWET Order 011 via indicator + 5,000-trial control, with Gemini."
+      }
+    ]
+  }
+}
