@@ -27,7 +27,7 @@ All 86 images were looked at on contact sheets, those above enlarged. No clear t
 
 ## The knot is an 8
 
-In the drafts a lying knot of two loops stands inside many numbers. `moermann1723` (PR #3779) took it for one or two zeros. Here a letter from Munich repeats numbers of a draft in another hand, with an upright 8:
+In the drafts a lying knot of two loops stands inside many numbers. The first pass of `moermann1723` (PR #3779) took it for one or two zeros; its second pass, made after this folder on full-size images, reads it 8 as well. The clear text of the 1723 drafts shows it: "164w" for the peace of 1648, "wbris" for 8bris. Here a letter from Munich repeats numbers of a draft in another hand, with an upright 8:
 
 | Draft | Letter from Munich |
 |---|---|
@@ -62,7 +62,9 @@ The test shows that this is the same code, three years earlier. It does not show
 
 ## Values added after the test (`key-additions.tsv`, grade D, no score)
 
-23 values from the context and the alphabetical order of the table. One, 523 *England*, is taken over from `moermann1723`; its 5000 is corrected to 588. The other values added there (37, 137, 272, 656, 763) do not occur here; its 2000 *er* is simply 280 *er* of the published key.
+23 values from the context and the alphabetical order of the table. One, 523 *England*, is taken over from the first pass of `moermann1723`; the 5000 of that pass is 588. The other values added in that pass (37, 137, 272, 656, 763) do not occur here; its 2000 *er* is simply 280 *er* of the published key.
+
+The second pass of `moermann1723` (`key-additions-2.tsv`, 36 values, grade D) shares seven numbers with the list here, with the same values: 57, 71, 475, 523, 588, 883 and 1012. This is no independent support: that list gives this folder as the origin of six of them, and 523 came from there. Of its other numbers only 102 *uz* occurs here, in *wi-n-di-sche-g-re-[102]*; it would give *Windischgreuz*. It is not entered: 102 stays without a value and the counts are unchanged.
 
 Two names can be checked outside the document:
 - **Cadogan** (image 032, August 1720) comes from published values alone, *ca-do-ga-n*. Lord Cadogan was British ambassador in Vienna in 1719-1720 (list of British ambassadors to the Emperor, Wikipedia).
@@ -74,11 +76,13 @@ Starhemberg as ambassador to London (image 023) was searched for and not confirm
 
 ## For `moermann1723` (PR #3779)
 
-With the knot read as 8, the program gives -2.596 on the copies of Wien 145, against -2.699 as published there. This is a look back on data already measured, not a test. It would turn that folder's 460 into 468 *der*, 2000 into 280 *er* and 5000 into 588. That folder is not touched here.
+Done there. Its second pass, with new copies of full-size images, reads the lying knot as 8 by a rule fixed before the copies: 460 is 468 *der*, 2000 is 280 *er*, 5000 is 588, 370 is 378. The published key then scores -2.519 on 139 pairs of neighbours (best of 5,000 shuffled keys -2.979); the first pass had -2.699 on 101 pairs. That folder is still "decoded, not read".
+
+Before that pass we had tried the first copies again with the knot read as 8: -2.596. That was a look back on data already measured, not a test, and the second pass replaces it. That folder is not touched here.
 
 ## Transcription doubts
 
-- 102 (036, after *wi-n-di-sche-g-re*) - read: 102 in both copies; checked: image; *z* is expected, and 82 is *z* in the key. Left without a value.
+- 102 (036, after *wi-n-di-sche-g-re*) - read: 102 in both copies; checked: image; *z* is expected, and 82 is *z* in the key. The second pass of `moermann1723` gives 102 *uz* from one place (grade D). Left without a value.
 - 207 (032, 034) - read: 207 *se* in both hands; checked: image, second hand; "Commissarius" would want another value.
 - "an" or 22 (014 left, between 150 and 57) - read: open; checked: image; 22 *l* would give Holstein.
 - 1012 (036, 072 left) - read: 1012, doubtful; checked: image; copies have 182, 1052, 1072, 1872.
