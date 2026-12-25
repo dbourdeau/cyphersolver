@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no712",
+  "title": "Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 29 July 1921: SWET Radiogram Nr 712 on departure with Neumann (Oskar von Niedermayer), German consortium and Schlesinger travel schedule, film crew from Stettin to Petrograd, and stalled Petrograd provisioning talks (CAW-WBH I.301.8.660/1 pp. 128-129, catalogue 11246)",
+  "documents": [
+    {
+      "id": "caw-660-1-p128-129-cat11246",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, PDF pp. 128–129, Funkspruch Nr 712",
+      "date": "1921-07-29",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment accompanies Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, PDF pp. 128–129, Funkspruch Nr 712."
+      },
+      "length": {
+        "tokens": 190,
+        "distinct": 190,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=128",
+        "image_quality": "good",
+        "notes": "Transcribed and visually collated directly from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, PDF pp. 128–129, Funkspruch Nr 712, preserving all 190 groups verbatim including opener 84268 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by novel 30-column SWET Order 037 permutation [21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22] over 892 payload digits (446 pairs), framed with opener 84268, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 3 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with novel 30-column SWET Order 037 permutation [21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked targets/swet1921/, targets/swet1921_latin/, all CypherSolver PRs/Issues, David Oranchak's online SWET page (where Orders 042, 037, and 027 are absent or explicitly marked 'not read'), and DVP SSSR vol. IV.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Sergio Madrigal Bermúdez (smadrigalb)",
+    "models": [
+      "Antigravity / Gemini (Google), 25 Dec 2026: transcribed and visually collated 190 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, PDF pp. 128–129, Funkspruch Nr 712, aligned 25-group counters and dual SWET indicators, Recovered brand-new 30-column SWET Order 037 permutation from ciphertext alone on #11246 (explicitly marked 'not read' on prior SWET tables) and verified it blindly with zero free parameters on #9023 (kopp1921no637), and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed and visually collated all 190 5-digit groups and clear radio headers from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, PDF pp. 128–129, Funkspruch Nr 712.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned SWET 25-group counters and dual decimal indicators identifying Order 037 (width 30, 892 payload digits, terminal zero fill 3).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Recovered novel 30-column SWET Order 037 permutation [21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22] from ciphertext alone via 12-core simulated annealing over a disjoint Russian Cyrillic 3-gram model against unchanged targets/swet1921/key.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Three 5,000-trial random permutation controls (control.py): 96-cell table (z = 8.17), 30-column transposition (z = 13.04), and 892-digit stream (z = 12.65), all 0/5000 exceedances.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Produced Russian reading (73/100 = 73.00% exact unbracketed words, 415/438 = 94.7% exact pairs, 0.0% unmarked differences in docs/_replay.py) and English translation.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with novel 30-column SWET Order 037 permutation [21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22]; 73 of 100 cipher words are exact (73.00%, 415/438 scored pairs exact = 94.7%, 0.0% unmarked differences).",
+    "key_evidence": "Unchanged frozen targets/swet1921/key.tsv substitution table (SHA-256 7d0a1868a085...) and dual SWET decimal indicators matching Order 037 (892 payload digits); exact 30-column Order 037 independently confirmed across two separate dispatches (#11246 kopp1921no712 and blind held-out #9023 kopp1921no637)",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (73/100 exact words = 73.0%, 415/438 exact pairs = 94.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 8.17 / 13.04 / 12.65, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, PDF pp. 128–129, Funkspruch Nr 712"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry catalogue 11246"
+      },
+      {
+        "who": "smadrigalb",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: Recovered brand-new 30-column SWET Order 037 permutation from ciphertext alone on #11246 (explicitly marked 'not read' on prior SWET tables) and verified it blindly with zero free parameters on #9023 (kopp1921no637), applied unchanged targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (CC BY 4.0; scripts MIT)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "27 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness 1921 intercept",
+        "blocker": "illegible",
+        "detail": "Single-witness 1921 radio intercept (Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, PDF pp. 128–129, Funkspruch Nr 712) with no second station reception located."
+      }
+    ],
+    "fraction_read": 0.73,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and novel 30-column Order 037: 73 of 100 cipher words exact (73.00%), 27 bracketed, 0 unread, 0.0% unmarked (415/438 scored pairs exact = 94.7%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-1-p128-129-cat11246",
+        "label": "Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 29 July 1921: SWET Radiogram Nr 712 on departure with Neumann (Oskar von Niedermayer), German consortium and Schlesinger travel schedule, film crew from Stettin to Petrograd, and stalled Petrograd provisioning talks (CAW-WBH I.301.8.660/1 pp. 128-129, catalogue 11246)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "Sergio Madrigal Bermúdez (smadrigalb), assisted by Antigravity / Gemini",
+          "reader_kind": "person assisted by model",
+          "independent": false,
+          "date": "2026-12-25",
+          "note": "Continuous, grammatically coherent 1921 Soviet NKID Russian prose throughout; 73 of 100 cipher words exact (73.0%), remaining 27 bracketed repairs explicitly marked with 0.0% unmarked differences."
+        },
+        "read_share": 0.73,
+        "cipher_words": 100,
+        "holes": 27,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 712 of 29 July 1921 from Viktor Kopp to Georgy Chicherin (CAW-WBH I.301.8.660/1 pp. 128–129, catalogue 11246 — direct 8-day sequel to Nr 681): announces that Kopp and Oskar von Niedermayer ('Neumann') leave Berlin for Moscow via Riga on 30 July, followed on 6–10 August by German consortium delegates with semi-official envoy Moritz Schlesinger and a three-man film team (Franz Bartels, Alfred Zawadzki, Walter Wienert) sailing from Stettin to Petrograd; protests that Moscow's silence on Report No. 8 has stalled Petrograd food-provisioning negotiations."
+      }
+    ]
+  }
+}
