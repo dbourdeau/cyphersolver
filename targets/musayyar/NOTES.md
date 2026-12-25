@@ -1,6 +1,6 @@
 # The Musayyar: a court code credited to al-Qadi al-Fadil, BnF Arabe 2676, ff. 73r-74r
 
-Status: explained. Not an unread message: a guide to a code, with a sample letter, a word list, an alphabet and dummy signs. The rule for the short forms was worked out here. 13 of 30 written groups in the sample letter, and its drawn signs, stay unexplained. No reader of Arabic has checked the readings.
+Status: explained. Not an unread message: a guide to a code, with a sample letter, a word list, an alphabet and dummy signs. The rule for the short forms was worked out here. 12 of 30 written groups in the sample letter, and its drawn signs, stay unexplained. No reader of Arabic has checked the readings.
 
 ## Source
 
@@ -25,18 +25,22 @@ Found by the project's sweep of BnF Arabic manuscripts, 24 December 2026.
 - No word of the sample letter was seen in the table's alphabet.
 
 Test (`chance.py`, `chance.log`): letters compared without dots.
-Word list: 20 of 21 written short forms are made of letters of their word (19 if the undotted form under خوارج is حى, not خو); shuffled pairs give 2.3 on average, 10 at most in 20,000 shuffles.
-Sample letter: 17 of 30 groups fit a clear word in the same stretch (15 with the second reading's shapes, so 13 or 15 unexplained); shuffled 7.2 on average, 14 at most (13). The 30 count the half-drawn لكن group and leave out رب, which may be a clear word.
+Word list: 19 of 21 written short forms are made of letters of their word (20 if the undotted form under خوارج is خو, not حى); shuffled pairs give 2.2 on average, 10 at most in 20,000 shuffles.
+Sample letter: 18 of 30 groups fit a clear word in the same stretch (16 with the second reading's shapes, so 12 or 14 unexplained); shuffled 8.4 on average, 16 at most (7.8 and 15). The stretches (`stretches.py`) hold every clear word of the letter once; both tests use them.
+With no choice of stretches, only the group's own line and the lines before and after: again 18 (16); shuffled 9.7 on average, 17 at most (9.0 and 16; 16 or more in 6 of 20,000). There حد fits احد and صا fits nothing.
+صا counts through الارض, though it stands under الله: probably a chance fit.
+Corrected 25 Dec 2026 after B. Dudout's review of PR #3647: the first count (17) left out the clear words of f. 73r lines 10-11 and بعد تقبيل الارض, الى المكان الفلاني وهو.
+The 30 count the half-drawn لكن group and leave out رب, which may be a clear word.
 Limits: the stretches were set by place on the page, but after the readings were made; the test shows that the rule is real, not that each pair is right.
 
-## The 13 unexplained groups, second attempt (24 Dec 2026, no result)
+## The 12 unexplained groups, second attempt (24 Dec 2026, rerun 25 Dec; no result)
 
-Groups: لايد سعد طعس لكن حد طهم صهر عاكع بسم قاسد لعل صا هى. `unexplained13.py`, `unexplained13.log`: strict shapes, 1 of 13 fits its own stretch (random deals 0.8 on average); with shapes merged that a copyist confuses, 3 of 13 (random 3.0). Chance level both times.
+Groups: لايد سعد طعس لكن حد طهم صهر عاكع بسم قاسد لعل هى. `unexplained.py`, `unexplained.log`: with strict shapes none fits its own stretch (that is how they were picked); with shapes merged that a copyist confuses, 3 of 12 do (random deals 3.1 on average). Chance level.
 Looked at again on crops about 1.2 times sharper (the image server gives half of the full size at most): no reading changed. حد and صهر seem to begin with the same tailed loop. لايد could be the clear words لا بد ("must"), as the struck start of the next line may be; not counted.
 The book around the code: views 160-162 and 166-168 hold other scripts. Views 240-245 (ff. 111v-114r) are a chapter on breaking ciphers by letter counts that cites al-Kindi; no mention of this code on those pages (read quickly at small size).
 Guess, not shown: some groups encode words that the page does not give in clear, such as the sultan's speech.
 
-The one miss in the list is al-Khwarazmiyya with "the Tatars" under it: a code name, or an entry whose short form was lost. The form سد on f. 74r has no word.
+The clear miss in the list is al-Khwarazmiyya with "the Tatars" under it: a code name, or an entry whose short form was lost. The form سد on f. 74r has no word.
 
 ## Date and author
 
@@ -59,15 +63,15 @@ Other copies of the book: Arabe 2675 (1596), views 26-49 looked at on contact sh
 - هر/هد (f. 73v, under هرب) - read: هر; checked: image, decode; f. 74r has هب for the same word.
 - قتل/قبل, شبك/مسك, كابر/كاسر, قيد (f. 73v, words of the list) - read: as in key_words.tsv; checked: image; undotted or with one tooth too many, left as M.
 - مت (f. 74r, for مات) - read: مت; checked: image, decode; written مب with one dot below, dots ignored in the test.
-- خو (f. 73v, under خوارج) - read: خو; checked: image; undotted, could be حى, counted both ways.
+- حى (f. 73v, under خوارج) - read: حى, first read خو; checked: image; undotted. Enlarged 25 Dec 2026: the tail curls up at the end like the final ya of صى and سى on the same page, the waw of خوارج goes straight down. The second reading and B. Dudout (PR #3647) also lean to حى. Counted both ways; for a reader of Arabic.
 - كمر (f. 73v line 8) - read: كمر for الكريم; checked: image; the last letter could be a final nun, left as doubtful.
 - تال (f. 73v line 6) - read: تال for تعالى; checked: image; the second reader saw two teeth.
 - لتجد (f. 73r line 1), الاول (line 11) - read: so; checked: image; sense only.
-- لعل, سعد, طعس, طهم, صهر, عاكع, بسم, قاسد, صا, هى, حد, لايد, لكن (half drawn), and رب (perhaps a clear word) - read: shapes only; checked: image; no word fits.
+- لعل, سعد, طعس, طهم, صهر, عاكع, بسم, قاسد, هى, حد, لايد, لكن (half drawn), and رب (perhaps a clear word) - read: shapes only; checked: image; no word fits.
 
 ## Remaining gaps
 
-- 13 written groups and the drawn signs of the sample letter - blocker: no-key-material; they are not in the word list, and no second copy with the code is known
+- 12 written groups and the drawn signs of the sample letter - blocker: no-key-material; they are not in the word list, and no second copy with the code is known
 - the name of the script, al-Musayyar or al-Masir - blocker: no-key-material; vowels not written clearly
 
 ## Escalation
@@ -77,8 +81,8 @@ Other copies of the book: Arabe 2675 (1596), views 26-49 looked at on contact sh
 - [x] known-keys: the word list and alphabet on the page; the alphabet compared with al-Jildaki's cipher signs in the sweep, no fit
 - [x] print: see Prior publication
 - [n/a] key-rebuild: the key is on the page
-- [x] retry: every group of the letter compared with the words of its stretch (chance.log); the 13 left over tried again with looser shapes (unexplained13.log)
+- [x] retry: every group of the letter compared with the words of its stretch (chance.log); the 12 left over tried again with looser shapes (unexplained.log)
 
 ## Files
 
-`transcription.txt`, `translation.md`, `key_words.tsv`, `key_letters.tsv`, `codes_letter.txt` (the 30 written groups), `chance.py` and `chance.log`, `reader1.md` (first reading, saved before the comparison), `unexplained13.py` and its log, `reader2.md` (second, separate reading by the same model, Claude Opus 5.6).
+`transcription.txt`, `translation.md`, `key_words.tsv`, `key_letters.tsv`, `codes_letter.txt` (the 30 written groups), `stretches.py` (the clear words, for both tests), `chance.py` and `chance.log`, `reader1.md` (first reading, saved before the comparison), `unexplained.py` and its log, `reader2.md` (second, separate reading by the same model, Claude Opus 5.6).

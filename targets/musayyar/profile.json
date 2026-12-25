@@ -89,7 +89,7 @@
    "Claude Opus 5.6"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -131,8 +131,17 @@
   {
    "date": "2026-12-24",
    "kind": "reading",
-   "what": "The 13 groups left over compared again with every clear word, with strict and with merged shapes (unexplained13.py): 1 and 3 fits in their own stretch, chance level; neighbouring pages and the closing chapter of the book do not explain them.",
+   "what": "The 13 groups left over compared again with every clear word, with strict and with merged shapes (now unexplained.py): 1 and 3 fits in their own stretch, chance level; neighbouring pages and the closing chapter of the book do not explain them.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "what": "Recount after B. Dudout's review: the first test left out some clear words. With every clear word 18 of 30 groups fit (16 with the second reading) against at most 16 (15) in 20,000 shuffles, and 18 (16) again with windows set by line only. The form under the word for rebels is now taken as not fitting: 19 of 21 pairs, at most 10. 12 groups left over; with merged shapes 3 fit, chance level (stretches.py, chance.py, unexplained.py).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
   }
  ],
  "outcome": {
