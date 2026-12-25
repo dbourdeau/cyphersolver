@@ -1,6 +1,6 @@
 # capilupi1546: Ippolito Capilupi to Ferrante Gonzaga, two cipher letters of May [1546], system Y read with a substitution of 1-2 digit codes (Estense, Autografoteca Campori, cc. 80a-80h; catalogue 1555)
 
-Status: read in part, open avenues (25 Dec 2026). System Y: 652 of 692 cipher words sure (94.2 %); catalogue 2188, in the same key: 194 of 211 (91.9 %); System X (images 03r and 09r): 159 of 185 cipher words sure (85.9 % strict; 03r 98/114 = 86.0 %, 09r 61/71 = 85.9 %). Write-up: `docs/capilupi1546.html`. Contributed by Brice Dudout (12 Nov 2026 on) and, for catalogue 2188, Jason Alan Merchant.
+Status: read in part, open avenues (25 Dec 2026). System Y: 652 of 692 cipher words sure (94.2 %); catalogue 2188, in the same key: 194 of 211 (91.9 %); System X (images 03r and 09r): 159 of 185 cipher words sure (85.9 % strict; 03r 98/114 = 86.0 %, 09r 61/71 = 85.9 %). Write-up: `docs/capilupi1546.html`. Contributed by Brice Dudout (12 Nov 2026 on), for catalogue 2188 Jason Alan Merchant, and for system X joaocpst-code (first solution, issue #3786) and Kosuke Hatai (second solution, PR #3904).
 
 - **Catalogue 2188** (Camillo Capilupi, Bolduch, 11 Dec 1545, cc. 44-47), decoded with this key by Jason Alan Merchant (issue #1650), is filed here in round 34 (10 Dec 2026). It is read in part: 194 of 211 cipher words sure (91.9%), and only 46r-46v are held out of the key build. See the section on catalogue 2188.
 
@@ -254,7 +254,7 @@ Rechecked on 14 Dec 2026 (repo, three web searches; no image was opened).
 
 - [x] siblings: both letters of cc. 80a-80h transcribed. Camillo Capilupi's c. 48 and c. 49r (capilupi1545) identified as the same system; not decoded here. Catalogue 2188 (Camillo, cc. 44-47) decoded with this key by Jason Alan Merchant (issue #1650, 10 Dec 2026): 46r-46v held out, M = 0.821 (re-run here). Blind second transcription of 44r-46v (issue #1650, 10 Dec 2026): 46r 199/199, 46v 148/149, M on the blind 46r+46v 0.808, PASS. The other Gonzaga-circle folders of 1546 (francescoeste1546, marignano1546) are in a different system (shape signs, not digit strings).
 - [x] clear-pages: the second-hand glosses of 03r and 09r recorded (partial, not alignable). No clear text or gloss on the Y folios.
-- [x] known-keys: the tables named in capilupi1545 were tried there: the 1556 table shares only 16 of 48 sign names and scores -14.8 per letter against -10.7 for this key, and the 1560 table is a dotted syllabary that cannot be applied. The keys of gonzaga1542 (consonant signs with a digit above), francescoeste1546 and marignano1546 (shape-sign homophonic tables) are of another kind and do not apply to digit strings. No Ippolito table for system Y is known; system X has no key at all.
+- [x] known-keys: the tables named in capilupi1545 were tried there: the 1556 table shares only 16 of 48 sign names and scores -14.8 per letter against -10.7 for this key, and the 1560 table is a dotted syllabary that cannot be applied. The keys of gonzaga1542 (consonant signs with a digit above), francescoeste1546 and marignano1546 (shape-sign homophonic tables) are of another kind and do not apply to digit strings. No Ippolito table for system Y or system X is known.
 - [x] print: web searches of 14 Dec 2026 (Italian and English). The print source is L. Chiesi's essay on Pope Julius III and the war of Parma and Mirandola from the Ippolito Capilupi-Ferrante Gonzaga correspondence, and Campori 1866 for two letters from Rome; neither is online and neither was seen (a printed edition may give contemporary clear text, workable by a library). Kennedy's Zenodo edition (DOI 10.5281/zenodo.24473020, 23 Nov 2026) covers catalogue 2188 and c. 48-50, not cc. 80a-80h, and gives no key for them; the Zenodo reading of catalogue 2188 uses this key unchanged. Nothing in Tomokiyo, DECODE or Lasry's pages turned up in the searches.
 - [x] key-rebuild: Opus anneals failed (OPUS-ESSAI); Fable key frozen and measured on held-out 05r: PASS.
 - [x] retry: the 'mm' and 'mignor' places and other restored or probable words, 20 digits in all, against the images (blind sheets C and R, 18 Nov 2026). Not rerun on 14 Dec 2026: no new key.
@@ -267,6 +267,8 @@ Brice Dudout's project, with Claude agents directed by Brice Dudout.
 - **Claude Fable 5.2 (API):** the key proposal.
 - **WAINUT (LcCompany, capilupi1545):** the transcriptions of Camillo Capilupi's c. 48 and c. 49r, which were part of the build set, and the Estense manifest of cc. 80a-80h.
 - **Jason Alan Merchant (jasonm-ai):** catalogue 2188 decoded with this key, its reading and counts, and the system X negative control, the blind second transcription of 44r-46v (issue #1650, 10 Dec 2026; with Gemini and Claude Opus 5.5).
+- **joaocpst-code (João Costa):** first complete solution of system X (issue #3786, 25 Dec 2026, 03:46 UTC; with Antigravity, Gemini Neon; CC BY 4.0; archive: https://doi.org/10.5281/zenodo.25619735).
+- **Kosuke Hatai (roiponn):** second solution of system X (PR #3904, 25 Dec 2026, 08:34 UTC; with Gemini and Antigravity), three values corrected (da, di, gli), decoder, word count, reading and translations in `system_x/`.
 - **Daniel Bourdeau:** catalogue 1555.
 - **The Biblioteca Estense Universitaria** holds the originals.
 
@@ -394,6 +396,19 @@ For the write-up the maintainers' agent (Claude) opened images 01v, 04r and 08v 
 - **04r:** pencil 80c and f. 108. The first four lines were compared with `dudout/transcription_04r.txt` by eye and agree.
 
 ## System X, 25 Dec 2026: 3-token syllabary/nomenclator key recovered, read in part (159 of 185 sure, 85.9 %)
+
+**Two solutions on one day.** joaocpst-code posted a full key, reading and translation in issue #3786 at 03:46 UTC. Kosuke Hatai opened PR #3904 at 08:34 UTC (first commit 08:33). Both start from Brice Dudout's transcription of 23 Dec 2026. The PR does not mention the issue. The 18 letters are the same in both, and so are the codes che, non, de, do, ta, te, ti, to, se, si, so, la, er, co, per and quel. The text below and in `system_x/` is the one of PR #3904. The two differ here:
+
+| place | issue #3786 | PR #3904 (kept) | why |
+|---|---|---|---|
+| `17 4-`, 03r.21 | almen[o] buon | almen da buon | the row 17/18/19/10 = da/de/di/do |
+| `19 4-`, 03r.17, 03r.24, 09r.02 | open (particle) | di tocar, di quel, di Como | the same row; fits three times |
+| `64 4-`, 03r.12, 09r.11 | le (consi[le]rei, mostrando le) | gli (consiglierei, mostrandogli) | no letter has to be supplied |
+| 03r.16 | per mandar altri | per man d'altri | the key gives `permandaltri` |
+| 03r.18 | su lui uo | sul uiuo | the same letters, divided otherwise |
+| `15 4-`, 03r.25 | et | open | one place only |
+| `71 4-`, `75 4-` | [V.E.], [S.S./V.S.] | open | persons; not proved |
+| fruits | of the Priory of Barletta (from the context) | of Como (`di Como`, 09r.02-03) | Como is in the text with 19 4- = di; the history was not checked in the review |
 
 See `system_x/README.md`, `system_x/key_X.tsv`, `system_x/key_X.json`, `system_x/decode_X.py`, `system_x/decryption_X.txt`, `system_x/reading_X.md`, and `system_x/translation_X.md`.
 

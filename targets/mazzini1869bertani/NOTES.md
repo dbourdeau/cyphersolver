@@ -47,6 +47,13 @@ The key gives monteone. warrofua reads Mont[el]eone: in line I the letters L and
 so such a slip is possible. The word counts as a hole. (Monte[le]one, as warrofua writes it, and mont[el]eone are the same reading; the second form is used here because the replay script aligns it so.) warrofua takes it as Monteleone di Calabria (now Vibo Valentia), where a republican rising
 broke out in May 1870; a person of that name is also possible, and the letter does not decide.
 
+## A possible fourth letter: to Giuseppe Scarlata, 6 February 1871 (not counted)
+
+VMMMMCCCCXXXIX, to Giuseppe Scarlata in Caltanissetta, [London], 6 February 1871 (vol. XC pp. 266-267; first printed in Rivista d'Italia, May 1907), has two short groups. With this key
+`I.28.2., etc.` gives bo. and `II.13.17.7., etc.` gives pet. (warrofua, with Claude, issue #3935, 25 Dec 2026). "Quanto a bo. lasciate, senza esplicita offesa, il contatto"; "Per essere messo in relazione con
+pet. non avete bisogno che guardare all'indirizzo che sta sul Giornale", where Pet[roni] is probable. Five letters in two groups are too few to show that this is the key of the letter, so it is a lead and
+not part of the counts. The first group was compared with the page image, the second with the scanned text.
+
 ## Transcription doubts
 
 Printed type. The groups were compared number by number with the page images in the review: no difference from the folder's transcription.

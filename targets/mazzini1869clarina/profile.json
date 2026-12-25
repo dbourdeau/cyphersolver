@@ -1,180 +1,257 @@
 {
-  "schema_version": 1,
-  "target": "mazzini1869clarina",
-  "title": "A cipher letter of Giuseppe Mazzini to unnamed 'Fratelli', May 1869 (catalogue 11064): Berchet's Clarina as key; the August rising",
-  "documents": [
-    {
-      "id": "11064",
-      "read": "read in part",
-      "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVII (Epistolario LIV), letter VMMMDCCCXCIII, pp. 335-336; Inedita. L'autografo si conserva nel Museo del Risorgimento di Roma. Non ha indirizzo",
-      "date": "[Lugano, .... maggio 1869]",
-      "year": 1869,
-      "country": "Italy",
-      "route": "Giuseppe Mazzini (Lugano) to unnamed 'Fratelli'",
-      "language": "Italian",
-      "pages": 1,
-      "cleartext_in_document": "interspersed",
-      "plaintext": {
-        "location": [
-          "none"
-        ]
-      },
-      "length": {
-        "tokens": 46,
-        "unit": "symbols",
-        "file": "transcription.txt",
-        "measured": true
-      },
-      "transcription": {
-        "by": "llm from images",
-        "source": "https://archive.org/details/scrittieditiedin87mazz",
-        "notes": "Transcribed from the printed edition's page images independently by Claude Opus 5.5 and by the Gemini agent; the two agree group for group."
-      }
-    }
-  ],
-  "system": {
-    "types": [
-      "homophonic"
-    ],
-    "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1); the line carries over until the next numeral. Key: the first stanza of Giovanni Berchet's Clarina, which Mazzini names as the base for his Naples correspondence in May 1870 (vol. LXXXIX p. 162). Bare numbers are a separate code for people and places.",
-    "symbol_kind": "digits",
-    "diacritics": {
-      "used": false
-    },
-    "homophones": {
-      "used": true
-    },
-    "nomenclator": {
-      "present": false
-    },
-    "nulls": {
-      "present": false
-    },
-    "key_order": "not applicable",
-    "word_division": "kept",
-    "distinct_symbols": 44
-  },
-  "conditions": {
-    "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "used": false,
-      "where": "The edition prints the numbers without decipherment (PRIOR_ART.md)."
-    },
-    "inputs": [
-      "images"
-    ],
-    "attack": "key from archive",
-    "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: the transcription is of clean printed type, checked by two independent readers on the page images.",
-    "tools": [
-      "Python (replay.py, control.py)"
-    ],
-    "models": [
-      "Google Gemini (key found from Mazzini's own letter, first transcription)",
-      "Anthropic Claude Opus 5.5 (independent transcription from the page image, key letter checked, this folder)"
-    ],
-    "first_date": "2026-12-17",
-    "last_date": "2026-12-17"
-  },
-  "solution": [
-    {
-      "date": "2026-12-17",
-      "kind": "hypothesis",
-      "technique": [
-        "repeat/pattern analysis"
-      ],
-      "what": "Mazzini's letter of 3 May 1870 to Le Piane (vol. LXXXIX p. 162) names Berchet's Clarina as a key; stanza 1 applied to the 14 groups of 11064.",
-      "result": "worked"
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "control",
-      "technique": [
-        "statistical test"
-      ],
-      "what": "11/11 checkable words; 2000 line-wise shuffles at most 2.",
-      "result": "worked"
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "verification",
-      "technique": [
-        "exhaustive search"
-      ],
-      "what": "PR review of #2606: every single-number change (each Roman numeral to I-VI, each letter number to 1-21) tried on g01 (V.15.3.5 = vlr) and g14 (II.16.9.VI.2.3 = maod). g01 gives var, ver, vir among others; g14 gives mand, mard, maid among others. Context does not single one out, so both stay holes.",
-      "result": "failed"
-    }
-  ],
-  "outcome": {
-    "validation": {
-      "date": "2026-12-17",
-      "model": "none",
-      "file": "decryption.txt",
-      "tokens": 46,
-      "verdict": "not applicable",
-      "notes": "Short Italian words; control.py is the test"
-    },
-    "class": "read in part",
-    "key": "recovered",
-    "method": "read after matching with key from external sources",
-    "method_basis": "The key text is named by Mazzini for his Naples correspondence (vol. LXXXIX p. 162, May 1870); the system is his known verse index (mazzini1870, mazzini1870giarrizzo).",
-    "key_evidence": "Berchet's Clarina stanza 1 gives 11 of the 14 groups exactly as Italian words or abbreviations fitting their sentences (agosto, Milano, Centro, Salerno, settembre, Nord, popolo, armi), and Gen[ova] with one misprinted number; two groups (vlr, maod) give no word. Control: 11 of 11 checkable words against at most 2 for 2,000 shuffled keys; Mazzini names the Clarina as a key in 1870.",
-    "verification": [
-      "key confirms",
-      "matched control"
-    ],
-    "provenance": "contributed",
-    "credits": [
-      {
-        "who": "williamsv",
-        "role": "solution",
-        "date": "2026-12-17",
-        "note": "William L. L. Williams V, with Google Gemini (key) and Anthropic Claude (transcription, checks)."
-      }
-    ],
-    "contribution": [
-      "key recovered",
-      "transcription"
-    ],
-    "key_file": "key.tsv",
-    "fraction_read": 0.826,
-    "fraction_read_method": "measured",
-    "fraction_read_unit": "tokens",
-    "fraction_read_source": "38 of 46 numbers give the reading's letter exactly (docs/_replay.py). By words: 11 of 14 read with nothing supplied. Mazzini's own ', etc.' abbreviations count as read.",
-    "gaps": [
-      {
-        "item": "11064 g01 (key gives vlr.) and g14 (maod.): two places not identified",
-        "blocker": "needs-physical-access",
-        "detail": "The autograph (Museo del Risorgimento, Rome) would show whether the numbers are misprinted."
-      },
-      {
-        "item": "11064 g05 [g]en. (II.2 printed for III.2)",
-        "blocker": "needs-physical-access",
-        "detail": "Same autograph."
-      },
-      {
-        "item": "Bare code numbers (19., 24.23.25., 40., 41.)",
-        "blocker": "open-codes",
-        "detail": "Mazzini's separate 'Dizionario'; no list found."
-      }
-    ],
-    "texts": [
-      {
-        "doc": "11064",
-        "label": "VMMMDCCCXCIII to unnamed 'Fratelli', [Lugano, .... maggio 1869]",
-        "transcription": "transcription.txt",
-        "decryption": "decryption.txt",
-        "reading": "reading.md",
-        "translation": "translation.md",
-        "language": "it",
-        "state": "read in part",
-        "cipher_words": 14,
-        "holes": 3,
-        "read_share": 0.786,
-        "summary": "Mazzini sets the rising for mid-August 1869, with Genoa, Milan and the Centre to follow, and asks for work in Salerno.",
-        "note": "3 holes in 14 cipher words, one over the short-text floor of 2.",
-        "reading_review": {"grade": "A", "by": "PR review of #2606 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Read reading.md as Italian sentences in the edition's clear text; coherent, three holes marked. Independent decode with Berchet's Clarina stanza 1 (Wikisource, 1849 printing) reproduces all 14 groups; replay and control rerun. Scan not opened."}
-      }
+ "schema_version": 1,
+ "target": "mazzini1869clarina",
+ "title": "Two cipher letters of Giuseppe Mazzini, to unnamed 'Fratelli', May 1869 (catalogue 11064), and to the friends in Naples, May 1870 (VMMMMCCIII): Berchet's Clarina as key; the August rising",
+ "documents": [
+  {
+   "id": "11064",
+   "read": "read in part",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVII (Epistolario LIV), letter VMMMDCCCXCIII, pp. 335-336; Inedita. L'autografo si conserva nel Museo del Risorgimento di Roma. Non ha indirizzo",
+   "date": "[Lugano, .... maggio 1869]",
+   "year": 1869,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini (Lugano) to unnamed 'Fratelli'",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
     ]
+   },
+   "length": {
+    "tokens": 46,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin87mazz",
+    "notes": "Transcribed from the printed edition's page images independently by Claude Opus 5.5 and by the Gemini agent; the two agree group for group."
+   }
+  },
+  {
+   "id": "vmmmmcciii",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXIX, letter VMMMMCCIII, pp. 207-208 (Internet Archive scrittieditiedin89mazz); autograph Museo del Risorgimento, Rome",
+   "date": "[Genoa, May 1870]",
+   "year": 1870,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to the friends in Naples",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 12,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin89mazz",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3935); compared number by number with the page image in the review: no difference."
+   },
+   "places": {
+    "from": "Genoa",
+    "to": "Naples"
+   }
   }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1); the line carries over until the next numeral. Key: the first stanza of Giovanni Berchet's Clarina, which Mazzini names as the base for his Naples correspondence in May 1870 (vol. LXXXIX p. 162). Bare numbers are a separate code for people and places.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "distinct_symbols": 44
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The edition prints the numbers without decipherment (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "key from archive",
+  "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: the transcription is of clean printed type, checked by two independent readers on the page images. warrofua directed the work on VMMMMCCIII (issue #3935).",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Google Gemini (key found from Mazzini's own letter, first transcription)",
+   "Anthropic Claude Opus 5.5 (independent transcription from the page image, key letter checked, this folder)"
+  ],
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-17",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Mazzini's letter of 3 May 1870 to Le Piane (vol. LXXXIX p. 162) names Berchet's Clarina as a key; stanza 1 applied to the 14 groups of 11064.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "11/11 checkable words; 2000 line-wise shuffles at most 2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "PR review of #2606: every single-number change (each Roman numeral to I-VI, each letter number to 1-21) tried on g01 (V.15.3.5 = vlr) and g14 (II.16.9.VI.2.3 = maod). g01 gives var, ver, vir among others; g14 gives mand, mard, maid among others. Context does not single one out, so both stay holes.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Anthropic Claude (issue #3935): the stanza applied to VMMMMCCIII, to the friends in Naples, May 1870: sud, nord, centr., 3 of 3 as printed. control.py over both letters: 14 of 14 checkable words with the real key; 2000 line-wise shuffles give mean 0.01, max 2.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 58,
+   "verdict": "not applicable",
+   "notes": "Short Italian words; control.py is the test"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key text is named by Mazzini for his Naples correspondence (vol. LXXXIX p. 162, May 1870); the system is his known verse index (mazzini1870, mazzini1870giarrizzo).",
+  "key_evidence": "Berchet's Clarina stanza 1 gives 11 of the 14 groups exactly as Italian words or abbreviations fitting their sentences (agosto, Milano, Centro, Salerno, settembre, Nord, popolo, armi), and Gen[ova] with one misprinted number; two groups (vlr, maod) give no word. Control: 11 of 11 checkable words against at most 2 for 2,000 shuffled keys; Mazzini names the Clarina as a key in 1870. In May 1870 the same stanza gives sud, nord and centr[o] in a letter to the friends in Naples (VMMMMCCIII), 3 of 3.",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-17",
+    "note": "William L. L. Williams V, with Google Gemini (key) and Anthropic Claude (transcription, checks)."
+   },
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: VMMMMCCIII, to the friends in Naples, transcribed, decoded and translated (issue #3935; CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3935"
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.862,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "50 of 58 numbers give the reading's letter exactly (docs/_replay.py). By words: 14 of 17 read with nothing supplied (11064 11/14, VMMMMCCIII 3/3). Mazzini's own ', etc.' abbreviations count as read.",
+  "gaps": [
+   {
+    "item": "11064 g01 (key gives vlr.) and g14 (maod.): two places not identified",
+    "blocker": "needs-physical-access",
+    "detail": "The autograph (Museo del Risorgimento, Rome) would show whether the numbers are misprinted."
+   },
+   {
+    "item": "11064 g05 [g]en. (II.2 printed for III.2)",
+    "blocker": "needs-physical-access",
+    "detail": "Same autograph."
+   },
+   {
+    "item": "Bare code numbers (19., 20., 21., 23., 24., 25., 29., 40., 41.)",
+    "blocker": "open-codes",
+    "detail": "Mazzini's separate 'Dizionario'; no list found."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11064",
+    "label": "VMMMDCCCXCIII to unnamed 'Fratelli', [Lugano, .... maggio 1869]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 14,
+    "holes": 3,
+    "read_share": 0.786,
+    "summary": "Mazzini sets the rising for mid-August 1869, with Genoa, Milan and the Centre to follow, and asks for work in Salerno.",
+    "note": "3 holes in 14 cipher words, one over the short-text floor of 2.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2606 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-17",
+     "note": "Read reading.md as Italian sentences in the edition's clear text; coherent, three holes marked. Independent decode with Berchet's Clarina stanza 1 (Wikisource, 1849 printing) reproduces all 14 groups; replay and control rerun. Scan not opened."
+    }
+   },
+   {
+    "doc": "vmmmmcciii",
+    "label": "VMMMMCCIII to the friends in Naples (Agli Amici di Napoli), [Genova, .... maggio 1870]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "29 (a bare code number) is needed in the south and the north, and then in the centre.",
+    "note": "0 holes in 3 cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3935 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "south, north, then centre: the three words complete the sentence together."
+    }
+   }
+  ]
+ }
 }

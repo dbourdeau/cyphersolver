@@ -2,6 +2,8 @@
 
 Status: **read in part, open avenues** — **159 of 185 cipher words sure (85.9 % strict; 90.3 % sure + probable)** across `03r` (98/114 = 86.0 %) and `09r` (61/71 = 85.9 %).
 
+First solved by joaocpst-code (issue #3786, 25 Dec 2026, 03:46 UTC); this folder holds the second solution, by Kosuke Hatai (PR #3904, 08:34 UTC the same day). The differences are in `../NOTES.md`.
+
 ## Why the 23 Dec 2026 attack stopped at M = 0.563
 
 The joint blind transcription (`../system_x_2312/transcription_X.txt`, 1,400/1,408 agreement) is highly accurate. The 23 Dec 2026 attack failed (`M = 0.563`, bar `0.60`) because it modeled System X as a purely 1-2 digit monographic substitution with longest-match parsing, forcing the 78 overlined `4-` signs to be a single letter (`e`).
