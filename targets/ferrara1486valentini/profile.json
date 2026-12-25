@@ -58,7 +58,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "Contemporary decipherment slip no. 9a (Vestigia 1426, DF 294499-a), catalogued as a simple copy",
+    "source": "Slip no. 9a (Vestigia 1426, DF 294499-a), catalogued as a simple copy: a contemporary clear text of the cipher passages; hand attributed to Giovanni Maria Parenti (Valentini's chancellor) by Kuffart, Verbum 23/2 (2022), App. II p. 325; a Ferrarese origin is not excluded (the hand resembles 20a, DF 294575-a); originals at ASMo not seen",
     "partial": false
    },
    "length": {
@@ -131,7 +131,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Este chancery decipherments of 1486: slip 46 on the verso of R1121 (Vestigia 4011) and slip 9a with R1119 (Vestigia 1426). Not printed in MDE III or IV; no key found anywhere (PRIOR_ART.md).",
+   "where": "Contemporary clear texts of 1486: slip 46, the decipherment on the verso of R1121 (Vestigia 4011), and slip 9a with R1119 (Vestigia 1426; hand attributed to Valentini's chancellor G. M. Parenti by Kuffart 2022, a Ferrarese origin not excluded). Not printed in MDE III or IV; no key found anywhere (PRIOR_ART.md).",
    "found": "before attempt",
    "used": true
   },
@@ -233,6 +233,15 @@
    "kind": "literature search",
    "what": "FILE-FER-01: MDE III pp. 110-208 and MDE IV pp. 361-396 read in HathiTrust full text; Cryptiana (24 pages), Lasry's GL.htm and HistoCrypt 2020/2023, Cyphersolver issues, PRs and code, Zenodo, arXiv, GitHub: no key and no printed decipherment of either passage.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Correction: who wrote slip 9a. Kuffart 2022 (Verbum 23/2, App. II p. 325) puts it in the hand of Valentini's chancellor G. M. Parenti; a web-image hand comparison (one reader) was inconclusive and found it close to 20a (DF 294575-a), called Ferrarese by Kuffart 2023. The filed wording 'chancery decipherment made in Ferrara' was an assumption stated as fact (our error) and is withdrawn. Held-out figures unchanged. Kuffart newness check: no work prints slip 9a or uses the cipher content of DF 294499.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -263,7 +272,7 @@
    {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "note": "Este chancery decipherments of 1486: slip 46 on R1121 (Vestigia 4011) and slip 9a with R1119 (Vestigia 1426)",
+    "note": "Contemporary clear texts of 1486: slip 46 on R1121 (Vestigia 4011) and slip 9a with R1119 (Vestigia 1426; hand attributed to G. M. Parenti by Kuffart 2022, a Ferrarese origin not excluded)",
     "date": "1486"
    },
    {
@@ -323,7 +332,7 @@
     "state": "decoded, not read",
     "cipher_words": 25,
     "holes": 13,
-    "summary": "The papal confirmation of Ippolito d'Este as archbishop of Esztergom is said to cost 5,000 ducats; Count Bernardino says the see's revenue does not exceed 20,000 ducats and that Ferrara should put its own man over it. Deciphered at Ferrara in 1486 (slip 9a)."
+    "summary": "The papal confirmation of Ippolito d'Este as archbishop of Esztergom is said to cost 5,000 ducats; Count Bernardino says the see's revenue does not exceed 20,000 ducats and that Ferrara should put its own man over it. Known from the contemporary clear text, slip 9a."
    },
    {
     "doc": "R1121",
