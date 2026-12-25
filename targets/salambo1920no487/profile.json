@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "target": "salambo1920no487",
+  "title": "Viktor Kopp to Georgy Chicherin, SALAMBO radiogram 487 of 13 November 1920 (Catalogue 6906)",
+  "documents": [
+    {
+      "id": "6906",
+      "read": "not read",
+      "date": "1920-11-13",
+      "year": 1920,
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 7, PDF p. 41 (Toruń reception 2707)",
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble survives; intercept ends at 'ogdos ar.' after 376 letters."
+      },
+      "length": {
+        "tokens": 582,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=41",
+        "image_quality": "good",
+        "notes": "Transcribed directly from WBH I.301.8.660/7 p. 41 (376 visible letters + 206 missing-cell masks '?' = 582 cells matching indicator 30582)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 31-column ragged columnar transposition of Latin-transliterated Russian (SALAMBO Family 30, indicator 30582, 582 cells; 376 visible on single surviving sheet).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from origin/main and GitHub PRs; applies frozen Family 30 sibling key from targets/kopp1920no385/key.json."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed triage and verification; AI agent transcribed WBH I.301.8.660/7 p. 41, applied frozen SALAMBO Family 30 key unchanged, documented the surviving Russian fragments, and ran the 5,000-trial random-permutation control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Python 3",
+      "replay.py",
+      "control.py",
+      "docs/_replay.py",
+      "docs/_check_profile.py"
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 7, PDF p. 41 (376 visible letters + 206 missing-cell masks '?' = 582 cells matching indicator 30582).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Applied frozen 31-column SALAMBO Family 30 order from targets/kopp1920no385/key.json unchanged; confirmed key on the 376 surviving cells via 5,000-trial non-circular Russian bigram control (z = +6.05, 0/5000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "Applied frozen 31-column SALAMBO Family 30 order from targets/kopp1920no385/key.json unchanged to Cat. 6906 (30582); key confirmed statistically (z = +6.05, 0/5000) and lexically across surviving Russian strips, but 11 of 31 columns are lost after 'ogdos ar.', so the dispatch remains decoded, not read.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "General Russian Latin-transliteration bigram control (control.py)",
+      "file": "decryption.txt",
+      "tokens": 582,
+      "types": 25,
+      "tokens_per_type": 23.28,
+      "score": 0.57131,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.36872,
+          "sd": 0.0335,
+          "z": 6.05,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular random 31-column permutation control using general Russian Latin-transliteration bigrams (control.py): obs=0.57131 vs null=0.36872+/-0.03350, z=+6.05, 0/5000 ties."
+    },
+    "texts": [
+      {
+        "doc": "6906",
+        "label": "Kopp to Chicherin, SALAMBO radiogram 487 (13 November 1920)",
+        "state": "decoded, not read",
+        "summary": "Truncated intercept (20 of 31 columns / 376 of 582 cells) decoded under frozen SALAMBO Family 30 key; surviving Russian fragments mention powers/plenipotentiaries, Belgium, consideration/decision, telegrams, representative, committee, special, and request for confirmation."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Transcribed Cat. 6906, confirmed frozen SALAMBO Family 30 key, and verified with AI assistance (Gemini)."
+      }
+    ]
+  }
+}
