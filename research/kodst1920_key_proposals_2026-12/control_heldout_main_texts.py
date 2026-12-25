@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
 """
 Held-out permutation control for Kod St I key expansion entries, evaluated
-strictly on the repository's 212 dispatches in ../texts/ against
-../../../lang/lexicons/pl.json.gz.
+strictly on the repository's 212 dispatches in ../../targets/kodst1920/texts/ against
+../../lang/lexicons/pl.json.gz.
 
 Zero-leakage design:
 - All 103 entries (30 in new_key_rows.tsv + 73 in grade_c_promotions.tsv) were
   derived on 113 disjoint CAW-WBH archive dispatches with 0/113 overlap with
-  ../texts/ (212 dispatches).
+  ../../targets/kodst1920/texts/ (212 dispatches).
 - Evaluation reads ONLY repository files via relative paths:
-    ../key.tsv
-    ../texts/*_decryption.txt
-    ../../../lang/lexicons/pl.json.gz
+    ../../targets/kodst1920/key.tsv
+    ../../targets/kodst1920/texts/*_decryption.txt
+    ../../lang/lexicons/pl.json.gz
     ./new_key_rows.tsv
     ./grade_c_promotions.tsv
 - Confirmed neighbor units are restricted strictly to Grade A/B entries in
-  ../key.tsv EXCLUDING all 103 tested units (including the 3 disputed Grade-B
+  ../../targets/kodst1920/key.tsv EXCLUDING all 103 tested units (including the 3 disputed Grade-B
   entries), so no tested unit can validate itself or another tested unit.
 - Standalone words without neighbor combination or ^N cut do NOT score, so the
   value-to-code permutation test is strictly non-trivial.
@@ -30,9 +30,9 @@ import re
 import statistics
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-KEY_TSV = os.path.normpath(os.path.join(HERE, "..", "key.tsv"))
-TEXTS_DIR = os.path.normpath(os.path.join(HERE, "..", "texts"))
-LEX_PATH = os.path.normpath(os.path.join(HERE, "..", "..", "..", "lang", "lexicons", "pl.json.gz"))
+KEY_TSV = os.path.normpath(os.path.join(HERE, "..", "..", "targets", "kodst1920", "key.tsv"))
+TEXTS_DIR = os.path.normpath(os.path.join(HERE, "..", "..", "targets", "kodst1920", "texts"))
+LEX_PATH = os.path.normpath(os.path.join(HERE, "..", "..", "lang", "lexicons", "pl.json.gz"))
 NEW_ROWS_TSV = os.path.join(HERE, "new_key_rows.tsv")
 PROMOS_TSV = os.path.join(HERE, "grade_c_promotions.tsv")
 REPORT_JSON = os.path.join(HERE, "heldout_control_report.json")
@@ -218,25 +218,25 @@ def main():
     tier1_map = {r["unit"]: r["value"] for r in promo_rows}
     all_map = {**tier1_map, **tier2_map}
 
-    # Strict confirmed neighbor set: Grade A/B in ../key.tsv excluding all 103 tested units
+    # Strict confirmed neighbor set: Grade A/B in ../../targets/kodst1920/key.tsv excluding all 103 tested units
     confirmed = {
         r["unit"]: r["value"].strip()
         for r in key_rows
         if r["grade"] in ("A", "B") and r["value"].strip() and r["unit"] not in all_map
     }
 
-    print(f"Loaded {len(streams)} dispatches from ../texts/")
-    print(f"Loaded {len(pl_set)} folded Polish words from ../../../lang/lexicons/pl.json.gz")
+    print(f"Loaded {len(streams)} dispatches from ../../targets/kodst1920/texts/")
+    print(f"Loaded {len(pl_set)} folded Polish words from ../../lang/lexicons/pl.json.gz")
     print(f"Confirmed Grade A/B neighbor units (excluding tested 103): {len(confirmed)}\n")
 
     res_all = run_perm_test("ALL 85 PRESENT ENTRIES (12 New Blank + 73 Grade-C/Disputed-B)", all_map, streams, confirmed, pl_set)
     print()
     res_t1 = run_perm_test("73 GRADE-C / DISPUTED GRADE-B PROMOTIONS (grade_c_promotions.tsv)", tier1_map, streams, confirmed, pl_set)
     print()
-    res_t2 = run_perm_test("12 BRAND-NEW UNVALUED ENTRIES IN ../texts/ (new_key_rows.tsv)", tier2_map, streams, confirmed, pl_set)
+    res_t2 = run_perm_test("12 BRAND-NEW UNVALUED ENTRIES IN ../../targets/kodst1920/texts/ (new_key_rows.tsv)", tier2_map, streams, confirmed, pl_set)
     print()
 
-    # 50/50 split of ../texts/ (first 106 vs second 106 sorted by doc ID)
+    # 50/50 split of ../../targets/kodst1920/texts/ (first 106 vs second 106 sorted by doc ID)
     sorted_docs = sorted(streams.keys())
     mid = len(sorted_docs) // 2
     half1_streams = {d: streams[d] for d in sorted_docs[:mid]}
@@ -246,8 +246,8 @@ def main():
     res_h2 = run_perm_test(f"SPLIT HALF 2 ({len(half2_streams)} dispatches: {sorted_docs[mid]}..{sorted_docs[-1]})", all_map, half2_streams, confirmed, pl_set)
 
     report = {
-        "corpus": "../texts/ (212 dispatches from targets/kodst1920)",
-        "lexicon": "../../../lang/lexicons/pl.json.gz",
+        "corpus": "../../targets/kodst1920/texts/ (212 dispatches from targets/kodst1920)",
+        "lexicon": "../../lang/lexicons/pl.json.gz",
         "lexicon_folded_words": len(pl_set),
         "dispatches_evaluated": len(streams),
         "confirmed_neighbor_units": len(confirmed),
