@@ -12,4 +12,6 @@
 
 From the French government *such a thing* has, however, only been suggested *indirectly*, as perhaps advisable; but I have [?felt] fair hesitation *to go into it before* [...] *knows the mind* of Prussia.
 
-*It is naturally understood* that this would only be a provisional occupation *and could not take place before* the Russian ratification had followed, which *is* still *missing. You will make* no *mention of* the Baden *insinuations, but on the other matters, as soon as you have had information on them, let me have your report by courier. I am, etc.*
+*It is naturally understood* that this would only be a provisional occupation *and could not take place before* the Russian ratification had followed, which still is not *being missed* [1]*. You will make* no *mention of* the Baden *insinuations, but on the other matters, as soon as you have had information on them, let me have your report by courier. I am, etc.*
+
+[1] Literal. The German is *welche immer noch nicht vermißt wird*: *nicht* is in cipher (`mu`, the same in both copies and clear on the image), *vermißt wird* in clear. Taken word for word, the ratification "is still not missed". Whether the Duke means just that, or that it has still not come and a negation slipped in, we cannot tell; the negation is therefore kept.
