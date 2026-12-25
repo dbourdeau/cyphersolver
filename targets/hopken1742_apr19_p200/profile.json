@@ -117,7 +117,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Verified mechanical replay (docs/_replay.py --check: 134/139 exact, 0.0% unmarked) and 5,000-trial non-circular full-key Swedish bigram+trigram permutation control (seed=17420420): z = +4.828, 0/5,000 exceedances, p = 0.0002.",
+      "what": "Verified mechanical replay (docs/_replay.py --check: 134/139 exact = 96.4%, 0.0% unmarked) and 5,000-trial non-circular full-key cross-boundary Swedish trigram permutation control against lang/lexicons/sv.json.gz (20,156 words, seed=17420420): z = +5.366, 0/5,000 exceedances, p = 0.0002.",
       "result": "worked"
     }
   ],
@@ -126,7 +126,7 @@
     "key": "recovered",
     "first_break": true,
     "method": "read with known key",
-    "method_basis": "Applied frozen 665-group Code 3 key (targets/hopken1740_code3/key.tsv) unchanged to bare spread R0003637_00200 (272/275 groups = 98.91% mapped, 134/139 words exact in docs/_replay.py, 0.0% unmarked, 5,000-trial control z = +4.828, 0/5,000).",
+    "method_basis": "Applied frozen 665-group Code 3 key (targets/hopken1740_code3/key.tsv) unchanged to bare spread R0003637_00200 (272/275 groups = 98.91% mapped, 134/139 words exact = 96.4% in docs/_replay.py, 0.0% unmarked, 5,000-trial sv.json.gz cross-boundary trigram control z = +5.366, 0/5,000).",
     "key_file": "key.tsv",
     "contribution": [
       "transcription"
@@ -156,26 +156,26 @@
     ],
     "validation": {
       "date": "2026-12-25",
-      "model": "5,000-trial full-key Swedish bigram+trigram key-permutation control (control.py)",
+      "model": "5,000-trial full-key cross-boundary Swedish trigram key-permutation control against lang/lexicons/sv.json.gz (control.py)",
       "file": "transcription.txt",
       "tokens": 275,
       "types": 131,
       "tokens_per_type": 2.099,
-      "score": -6.636274,
+      "score": -8.769688,
       "nulls": {
         "permutation": {
           "n": 5000,
-          "mean": -6.928739,
-          "sd": 0.060576,
-          "max": -6.702013,
-          "z": 4.828,
+          "mean": -10.08167,
+          "sd": 0.244483,
+          "max": -9.242723,
+          "z": 5.366,
           "p": 0.0002
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial non-circular shuffled-key Swedish bigram+trigram control (seed=17420420, zero target-specific words): z = +4.828, 0/5,000 exceedances, p = 0.0002."
+      "notes": "5,000-trial non-circular full-key cross-boundary Swedish trigram control against lang/lexicons/sv.json.gz (20,156 words, seed=17420420, zero target-specific words): real = -8.769688 vs null = -10.081670 +/- 0.244483, z = +5.366, 0/5,000 exceedances, p = 0.0002."
     },
-    "key_evidence": "Frozen Code 3 key from targets/hopken1740_code3/key.tsv decodes 272/275 groups (98.91%) of bare spread R0003637_00200 into continuous Swedish diplomatic prose on the Khan's talks with the Grand Vizier and Reis Effendi, monetary subsidies for Sweden, and the planned dispatch via Poland and Danzig (z = +4.828, 0/5,000).",
+    "key_evidence": "Frozen Code 3 key from targets/hopken1740_code3/key.tsv decodes 272/275 groups (98.91%) of bare spread R0003637_00200 into continuous Swedish diplomatic prose on the Khan's talks with the Grand Vizier and Reis Effendi, monetary subsidies for Sweden, and the planned dispatch via Poland and Danzig (sv.json.gz cross-boundary control z = +5.366, 0/5,000).",
     "provenance": "contributed",
     "texts": [
       {

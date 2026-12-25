@@ -1,6 +1,6 @@
 # Notes — Höpken & Carlson (Constantinople), 8/19 April 1742, image 00200 (Catalogue #2244)
 
-Status: read (blind application of the unchanged frozen 665-group Code 3 key from `targets/hopken1740_code3/key.tsv` to the completely bare, unglossed spread `R0003637_00200`; 272/275 groups mapped = 98.91%; 134/139 cipher words exact in `docs/_replay.py --check` = 96.4%, 0.0% unmarked; 5,000-trial non-circular Swedish control passes at z = +4.828, 0/5,000, p = 0.0002).
+Status: read (blind application of the unchanged frozen 665-group Code 3 key from `targets/hopken1740_code3/key.tsv` to the completely bare, unglossed spread `R0003637_00200`; 272/275 groups mapped = 98.91%; 134/139 cipher words exact in `docs/_replay.py --check` = 96.4%, 0.0% unmarked; 5,000-trial non-circular cross-boundary Swedish trigram control against `lang/lexicons/sv.json.gz` passes at z = +5.366, 0/5,000, p = 0.0002).
 
 ## Method & provenance
 
@@ -14,7 +14,7 @@ Status: read (blind application of the unchanged frozen 665-group Code 3 key fro
 
 ## Remaining gaps
 
-- 3 unmapped Code 3 groups (`2767` after `sultan`, `1699` in `[me]nagerade`, `2863` after `et dehl timat`) - blocker: open-codes; absent from the 665 gloss-attested groups in `targets/hopken1740_code3/key.tsv`.
+- 3 unmapped Code 3 groups (`2767` after `sultan`, `1699` in `[me]nagerade`, `2863` after `et dehl timat` — the rendering `"a partial report"` for `et dehl timat [2863]` in `translation.md` is an explicit contextual conjecture since `2863` is unmapped) - blocker: open-codes; absent from the 665 gloss-attested groups in `targets/hopken1740_code3/key.tsv`.
 
 ## Escalation
 
@@ -22,5 +22,5 @@ Status: read (blind application of the unchanged frozen 665-group Code 3 key fro
 - [x] clear-pages: transcribed all clear Swedish framing text on `R0003637_00200L`–`00200R`, including header `7. 8/19 April 1742`.
 - [x] known-keys: applied unchanged frozen 665-group `targets/hopken1740_code3/key.tsv` (272/275 groups mapped = 98.91%).
 - [x] print: checked catalogue #2244 and GitHub PRs; no prior reading of `R0003637_00200` found.
-- [x] key-rebuild: verified `docs/_replay.py --check` (0.0% unmarked) and 5,000-trial non-circular Swedish control (`control.py`: z = +4.828, 0/5,000).
+- [x] key-rebuild: verified `docs/_replay.py --check` (134/139 exact = 96.4%, 0.0% unmarked) and 5,000-trial non-circular cross-boundary Swedish trigram control against `lang/lexicons/sv.json.gz` (`control.py`: z = +5.366, 0/5,000, p = 0.0002).
 - [x] retry: re-checked all 3 unmapped groups and `200R20` on 3200 px crops.
