@@ -3316,6 +3316,11 @@ PAGES = [
          blurb='Two letters to F&eacute;lix D&iacute;az hide names and key words in a numbered alphabet that starts at another point in each letter. Chiefs in Guanajuato, Michoac&aacute;n and Zacatecas have promised to rise in arms, and a backer for the money may have been found. The key of the April letter passed a test on its second page; the August letter has pencil notes of the time. All 31 cipher words are clean. Contributed by Brice Dudout.',
          quote='&ldquo;levantarse en armas en los estados de Guanajuato, Michoac&aacute;n y Zacatecas&rdquo;',
          rights='Text only: the CEHM-Carso images (Fondo DCXXI) are linked, not reproduced; transcription, key and texts by Brice Dudout with Claude Opus 5.6 agents (PR #3299)'),
+    dict(slug='hacienda1928', footer_date='December 2026', label='Hacienda five-alphabet cables 1928', year='January 1928, December 1930', y=1928.0, place='Mexico City &harr; New York', st='partial', stt='key from adjacent plaintext, partial',
+         title='The Hacienda five-alphabet cables, January 1928 and December 1930',
+         blurb='Three cables of the Mexican Treasury to its agents in New York in January 1928, on how to put its debt proposals to Lamont, and one of December 1930 from Consul General Ruiz. Their sensitive words go through five mixed alphabets named by an indicator word. Two clear texts of the time give seven of the nine alphabets; 290 of 308 cipher words come out letter for letter, the rest being slips in the cipher.',
+         quote='&ldquo;al estar se&ntilde;or Lamont nuevamente en Nueva York podremos arreglar nuevo viaje nuestro a Nueva York o de &eacute;l a M&eacute;xico&rdquo;',
+         rights='Images linked, not reproduced: CEHM-Carso, Fundaci&oacute;n Carlos Slim (Fondo CMLXXV, Luis Montes de Oca); transcription, key and texts by cyphersolver with Claude Opus 5.5 agents'),
     dict(slug='servin1923', footer_date='December 2026', label='The Clave E letters 1917&ndash;26', year='1917&ndash;1926', y=1926.75, place='Mexico &rarr; F&eacute;lix D&iacute;az and Guillermo Rosas', st='partial', stt='key from adjacent plaintext, partial',
          title='The Clave E letters in the F&eacute;lix D&iacute;az papers, 1917 to 1926',
          blurb='Thirteen letters in one table of two-figure numbers, called &ldquo;Clave E&rdquo; on one sheet: a letter for Pearson, rifles for Campeche, a ship with arms under the Dutch flag, and anger at the Bucareli agreements. The key was rebuilt from another letter that has its own text typed in clear below the numbers. 465 of 491 cipher words are clean in eleven letters, and two more are only decoded; six of the letters were wholly or mostly deciphered at the time. Contributed by Brice Dudout.',
@@ -7256,6 +7261,7 @@ IMAGES['forli1492'] = None
 IMAGES['gobernacion1873dec10'] = None
 IMAGES['leon1922'] = None
 IMAGES['servin1923'] = None
+IMAGES['hacienda1928'] = None
 IMAGES['perez1923'] = None
 IMAGES['mariscal1922'] = None
 IMAGES['duhart1926'] = None
