@@ -698,7 +698,7 @@
    "Google Gemini, as stated in the PR"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -745,6 +745,15 @@
     "key matching"
    ],
    "what": "Second reading of the same seven telegrams, made separately by Brice Dudout with Claude agents and published in PR #3561 (15:52 UTC; PR #3548: 14:31 UTC). The two transcriptions have the same 287 groups after one correction on f. 443 (78084). Both use the same published book, so this checks the copying, not the values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Synced targets/athen1915 Parts 1-3 against live ww1ciphers.com/chapter/satzbuch-mackensen and audited all 90 Mackensen message pages on that site (72 non-Roll-854 across Early Variant, Bukarest/Konstantinopel, Konstantinopel-von Lossow, Sofia, Athens Rolls 694/695, and Galatz; plus 18 Roll 854). 56 previously open lines (61 occurrences: 37 lines / 41 groups in Part 1; 19 lines / 20 groups in Part 2, including 54078 = a785-40 -> b783-40 Lörrach twice) are now in the published table, plus already-exact 67427 (b277-74) updated from genutzt to gesandt(e). Provenance check: of the 56 newly published values, only 26960 (b603-69 = Zukunft) is attested on that site from another telegram (Galatz, 8 Dec 2026); 37153 (b538-71 = überwiesen) appears unread ('?') on Roll 759 f.669 and gets its value from Roll 854 f.477 only; the other 54 newly published values (all 37 in Part 1 and 17 in Part 2) occur only in Roll 854 telegrams added in December 2026 and are not independent checks. Updated gloss 67427 = gesandt(e) is independently attested in Galatz (10 Dec 2026). All 6 open lines of Part 3 (athen1915-14) and 65414 remain unchanged in the chapter table.",
    "result": "worked"
   }
  ],
@@ -801,9 +810,9 @@
   "key_file": "athen1915_key_attested.tsv",
   "gaps": [
    {
-    "item": "42 groups on 38 lines of the book that have no published value",
+    "item": "56284 (b844-62) in telegram 5, one line of the book that has no published value",
     "blocker": "open-codes",
-    "detail": "Each stands between two published words; the words in brackets are proposals."
+    "detail": "Stands before 15308 (drop last three letters) in athen1915-05. The other 37 Part 1 lines (41 occurrences) are counted as published since December 2026; all 37 published entries rest on telegrams of this same roll (Roll 854) and are not independent checks."
    },
    {
     "item": "two groups with exchanged figures (88513, 21438)",
@@ -811,14 +820,9 @@
     "detail": "Read as 88531 and 21348."
    },
    {
-    "item": "part 2: 22 groups on 22 lines of the book that have no published value",
+    "item": "part 2: 4 groups on 4 lines of the book that have no published value",
     "blocker": "open-codes",
-    "detail": "Among them 68336 and the two groups of the place on f. 521. 62714 = Bauer (four times) is counted as published since 24 December 2026; the published entry rests on telegrams of this same roll and is not an independent check."
-   },
-   {
-    "item": "part 2: 54078, a place name, twice on ff. 280-281",
-    "blocker": "open-codes",
-    "detail": "The Athens page 785 is not yet placed in the book."
+    "detail": "68336 and 56068 on ff. 280-281, and the two groups of the place on f. 521 (11448, 03817). 19 other Part 2 lines (20 occurrences, including 54078 = b783-40 Lörrach twice with Athens 785 = Bukarest 783 now in Table 3) plus 62714 = Bauer (four times) are counted as published since December 2026: only 26960 = b603-69 Zukunft is attested on that site from another telegram (Galatz, 8 December 2026); the other 18 newly published values (including 37153 = überwiesen, which appears unread '?' on Roll 759 f. 669) and 62714 rest on telegrams of this same roll and are not independent checks."
    },
    {
     "item": "part 2: two slips of the clerk (47241, 68811)",
@@ -842,16 +846,16 @@
     "translation": "translation_en.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.909,
+    "read_share": 0.992,
     "cipher_words": 121,
-    "holes": 11,
+    "holes": 1,
     "summary": "The station at Piraeus is to watch the coasts from Antivari to Adana and to prepare agents for Syria and Egypt.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3490 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Two full German paragraphs on coast watching and agents; 11 of 121 groups open or slips, one or two in most sentences."
+     "note": "Two full German paragraphs on coast watching and agents. Reviewed with 11 of 121 groups open or slips; 1 (clerk slip 88513) remains open since the 25 December 2026 published-table sync, which took 10 groups on 9 lines from the published table (all 9 rest on Roll 854 only and are not independent checks). The sentences did not change."
     }
    },
    {
@@ -864,16 +868,16 @@
     "translation": "translation_en.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.846,
+    "read_share": 1.0,
     "cipher_words": 91,
-    "holes": 14,
+    "holes": 0,
     "summary": "Agents for the coast of Asia Minor, watching from the Greek islands, a message line over Corfu, a report on Kavala and Milos.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3490 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Full German sentences; 14 of 91 groups are not in the published book, most of them nouns that the sentence fixes only in part."
+     "note": "Full German sentences. Reviewed with 14 of 91 groups not in the published book; 0 remain open since the 25 December 2026 published-table sync, which took all 14 lines from the published table (including 21213 = Ausdehnung and 54868 = albanisch; all 14 rest on Roll 854 only and are not independent checks)."
     }
    },
    {
@@ -886,16 +890,16 @@
     "translation": "translation_en.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.893,
+    "read_share": 0.988,
     "cipher_words": 84,
-    "holes": 9,
+    "holes": 1,
     "summary": "Two agents at Kavala and Drama pass to the intelligence officer at Sofia.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3490 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Three full German sentences with names; 9 of 84 groups open or slips."
+     "note": "Three full German sentences with names. Reviewed with 9 of 84 groups open or slips; 1 (clerk slip 21438) remains open since the 25 December 2026 published-table sync, which took 8 lines from the published table (all 8 rest on Roll 854 only and are not independent checks). The sentences did not change."
     }
    },
    {
@@ -908,16 +912,16 @@
     "translation": "translation_en.md",
     "language": "de",
     "state": "read",
-    "read_share": 0.972,
+    "read_share": 1.0,
     "cipher_words": 36,
-    "holes": 1,
+    "holes": 0,
     "summary": "The names of the harbours in telegram No. 10 arrived garbled; wire them again.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3490 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "One full German sentence; the only open group is \"do\" in dortigem."
+     "note": "One full German sentence. Reviewed with 1 of 36 groups open ('do' in dortigem); 0 remain open since the 25 December 2026 published-table sync, which took 13019 = do from the published table (rests on Roll 854 f. 475 only and is not an independent check). The sentence did not change."
     }
    },
    {
@@ -930,16 +934,16 @@
     "translation": "translation_en.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.886,
+    "read_share": 0.987,
     "cipher_words": 79,
-    "holes": 9,
+    "holes": 1,
     "summary": "Questions on agents in Italy, preparations on Chalkidiki, the occupation of Symi, Budrum and Castellorizo.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3490 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Four questions in full German; 9 of 79 groups open, one of them a place name."
+     "note": "Four questions in full German. Reviewed with 9 of 79 groups open; 1 (56284, a place name) remains open since the 25 December 2026 published-table sync, which took 8 lines from the published table (all 8 rest on Roll 854 f. 488 only and are not independent checks). The sentences did not change."
     }
    },
    {
@@ -952,16 +956,16 @@
     "translation": "translation_en_part2.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.842,
+    "read_share": 0.947,
     "cipher_words": 57,
-    "holes": 9,
-    "summary": "Agent \"Süd 70\" is reliable and has travelled as ordered; make his return possible. His name and the place are open.",
+    "holes": 3,
+    "summary": "Reporting post Lörrach reports that agent \"Süd 70\" is reliable and has travelled as ordered; make his return to Lörrach possible. His surname and hometown remain open.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3548 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "One long German report; 9 of 57 groups open, among them the name of the agent and the place of his return, both of which the message is about."
+     "note": "One long German report. Reviewed with 9 of 57 groups open; 3 remain open (68336, 56068, and clerk slip 47241) since the 25 December 2026 published-table sync, which took 6 groups on 5 lines (including 54078 = Lörrach twice) from the published table (all 5 rest on Roll 854 f. 280 only and are not independent checks)."
     }
    },
    {
@@ -974,16 +978,16 @@
     "translation": "translation_en_part2.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.929,
+    "read_share": 1.0,
     "cipher_words": 14,
-    "holes": 1,
+    "holes": 0,
     "summary": "Telegram No. 9 arrived garbled; a repeat is asked for.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3548 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Two short German sentences; only the verb form (gebeten or erbeten) is open, 1 of 14 groups."
+     "note": "Two short German sentences. Reviewed with 1 of 14 groups open (gebeten or erbeten); 0 remain open since the 25 December 2026 published-table sync, which took 71916 = erbeten from the published table (rests on Roll 854 f. 410 only and is not an independent check). The sentences did not change."
     }
    },
    {
@@ -996,16 +1000,16 @@
     "translation": "translation_en_part2.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.93,
+    "read_share": 0.988,
     "cipher_words": 86,
-    "holes": 6,
+    "holes": 1,
     "summary": "Agent No. 2, Ino Nahama, reports from Switzerland that there must be a traitor in or near the legation; he is ordered to Berlin and then probably goes to Sofia.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3548 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Three full German sentences with names; 6 of 86 groups open or a slip. Two published values (Bescheid, genutzt) fit the sentence badly and are kept as the book has them."
+     "note": "Three full German sentences with names. Reviewed with 6 of 86 groups open or a slip; 1 (clerk slip 68811) remains open since the 25 December 2026 published-table sync, which took 5 lines from the published table (all 5 rest on Roll 854 f. 443 only and are not independent checks). Published value 67427 was also corrected on ww1ciphers.com from genutzt to gesandt(e) (independently attested in Galatz, 10 December 2026), leaving only Bescheid fitting awkwardly."
     }
    },
    {
@@ -1040,16 +1044,16 @@
     "translation": "translation_en_part2.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.949,
+    "read_share": 1.0,
     "cipher_words": 59,
-    "holes": 3,
+    "holes": 0,
     "summary": "Payments to agents 14, 16, 18, 20 and 22, passed to Sofia, are to stop, or they will be paid twice.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3548 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Two full German sentences; 3 of 59 groups open, and the sentence fixes their sense."
+     "note": "Two full German sentences. Reviewed with 3 of 59 groups open; 0 remain open since the 25 December 2026 published-table sync, which took 26960 = Zukunft (independently attested in Galatz, 8 December 2026), 37153 = überwiesen (occurs unread '?' on Roll 759 f. 669; value rests on Roll 854 f. 477 only), and 77354 = unterlassen (Roll 854 f. 477 only) from the published table. The sentences did not change."
     }
    },
    {
@@ -1062,11 +1066,11 @@
     "translation": "translation_en_part2.md",
     "language": "de",
     "state": "decoded, not read",
-    "read_share": 0.643,
+    "read_share": 0.857,
     "cipher_words": 14,
-    "holes": 5,
+    "holes": 2,
     "summary": "A car is to be ready for Bauer at an unread place.",
-    "note": "9 of 14 groups have a value (including 62714 = Bauer, now published on ww1ciphers.com/chapter/satzbuch-mackensen); both sentences still rest on lines without a published value."
+    "note": "12 of 14 groups now have a value in the published table (96115 = bereitstellen, 27340 = Obersten, 10230 = Heeresleitung, plus 62714 = Bauer from PR #3857; all four rest on Roll 854 only and are not independent checks); only the two groups of the place name (11448, 03817) remain open. Kept as decoded, not read pending maintainer reading_review."
    },
    {
     "doc": "athen1915-12",
@@ -1078,16 +1082,16 @@
     "translation": "translation_en_part2.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.95,
+    "read_share": 1.0,
     "cipher_words": 40,
-    "holes": 2,
+    "holes": 0,
     "summary": "It is doubtful whether telegram No. 17 still reached Bauer at Monastir; Bauer has important dispatches and needs protection.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3548 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Three German sentences. Reviewed with 5 of 40 groups open; 2 are open since PR #3857 of 25 December 2026, which took 62714 (three times) from the published table. The sentences did not change."
+     "note": "Three German sentences. Reviewed with 5 of 40 groups open; 2 were open after PR #3857 (62714 = Bauer three times), and 0 remain open since the 25 December 2026 published-table sync, which took 01019 = Depesche(n) and 27526 = geboten from the published table (all three rest on Roll 854 only and are not independent checks). The sentences did not change."
     }
    },
    {
@@ -1225,9 +1229,9 @@
   ],
   "notes": "No image in the repository.",
   "key_evidence": "The code book is published from other telegrams; the same page rule fits these five.",
-  "fraction_read": 0.916,
+  "fraction_read": 0.983,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay_athen1915.py: 367 of 411 groups; replay_athen1915_part2.py: 261 of 287; replay_athen1915_part3.py: 213 of 219, less 65414 (Bedenken in the table, Bedeckung in the reading) = 212. Together 840 of 917 groups (five-figure, four-figure and letter groups); the others are open lines, slips and the corrected word."
+  "fraction_read_source": "replay_athen1915.py: 408 of 411 groups; replay_athen1915_part2.py: 281 of 287; replay_athen1915_part3.py: 213 of 219, less 65414 (Bedenken in the table, Bedeckung in the reading) = 212. Together 901 of 917 groups (five-figure, four-figure and letter groups); the other 16 are open lines (11), slips (4) and the corrected word (1). Note: 55 of the 56 newly synced lines (plus 62714 = Bauer from PR #3857) rest on Roll 854 telegrams only and are not independent checks; only 26960 = Zukunft (and updated gloss 67427 = gesandt(e)) is attested on ww1ciphers.com from another telegram."
  }
 }
