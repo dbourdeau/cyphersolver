@@ -1,0 +1,53 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "trevino1879 H2: the key of 22 Dec 2026 (key_frozen.tsv, unchanged) on two other Treviño telegrams of 1879, against the Ministry's decipherments of the time",
+ "measured_at": "2026-12-25T05:00:36Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "e691d222d550a17fe5720eb527a6232e0ef2a96c1cbd9a6bd93dcc74a3060706",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "1945fabef3674fd600992e315456ad0e2f68db79c15a6ee7468e5c9d41b59f26",
+  "key_frozen.tsv": "aa2520d6b92c74d17907a6329466bacea50f5b935764b662af1be1adac2c7115",
+  "holdout_v2.txt": "aa9596c1aef71b4da032f07f52ecf582364365d6fbdae5e6b2647ecccaa64cab",
+  "reference_v2.txt": "719885a1497d206f8fbd574feda451d33cb9f93f585c150809827bb0f8305054",
+  "../transcription_9925-15.txt": "06f769a79b27ab5a926b990bdbb5f8c58a0a614bac74ed93ed9ed7a0f8827cfb",
+  "../transcription_11652-33.txt": "07bb831453c9fe07efe9d452295719692579db8fc408c92323cc850b74f4e0c9"
+ },
+ "git": {
+  "manifest_commit": "35d7a6d8947d16764c3a67b0d687b0de56e4cb57",
+  "manifest_commit_on_remote": [
+   "origin/claude/happy-hawking-1785zy"
+  ],
+  "issue_comment": null,
+  "rfc3161": null,
+  "head_at_measure": "8195c7494409ba605c2a00b6eca2a563b6ce608f"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.13.18",
+ "metric": "char",
+ "groups": 315,
+ "coverage": 0.9746,
+ "score": 0.9654,
+ "controls": {
+  "n": 200,
+  "seed": 9925011652,
+  "best": 0.2704,
+  "p95": 0.2107,
+  "mean": 0.1478,
+  "sd": 0.0391,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 20.91,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "VALIDATED"
+}
