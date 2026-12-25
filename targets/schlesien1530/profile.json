@@ -22,7 +22,7 @@
     "partial": true
    },
    "length": {
-    "tokens": 702,
+    "tokens": 637,
     "unit": "mixed",
     "measured": true,
     "file": "text.txt"
@@ -31,7 +31,7 @@
     "by": "llm from images",
     "source": "Arcinsys Hessen microfilm images, https://digitalisate-he.arcinsys.de/hstam/3/3054/ (images 0058, 0059, 0060); linked, not reproduced",
     "image_quality": "poor",
-    "notes": "702 tokens in text.txt = clear words, [?] marks, name signs and 191 cipher words (decode.py counts the cipher words). f. 45r and f. 46r lines 22-26 and 30 not transcribed (illegible). Not blind: the lane's key and partial reading were known."
+    "notes": "637 tokens in text.txt, the 65 line labels left out (measured on the file without them) = clear words, [?] marks, name signs and 191 cipher words (decode.py counts the cipher words). f. 45r and f. 46r lines 22-26 and 30 not transcribed (illegible). Not blind: the lane's key and partial reading were known."
    },
    "places": {
     "from": "unknown",
@@ -146,6 +146,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 834 tokens, 22 types, de-1500s order 4: reading -2.086 per letter; random keys -6.673 (z 7.7); key annealed onto shuffled ciphertext best -4.275 (mean -4.32, z 50.5); annealer on the real text -2.086. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review of PR #3822 by B. Dudout (model review): counts and line reading confirmed; f. 46r L1-2 checked on image 0059: no 'nit'; 'an' read as ENHG ane 'without', translation changed from 'had it not been for' to 'had it been without'; token count corrected to 637 without line labels.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -239,9 +245,9 @@
     "holes": 13,
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (this folder's session); not a person",
+     "by": "Claude Opus 5.5 (the authoring session); not a reviewer's record",
      "date": "2026-12-24",
-     "note": "The cipher words read as German with the clear text around them and are translated; the holes in the translation come mostly from the clear words not made out on the microfilm (68 [?]). Not reviewed by a second reader."
+     "note": "Author's self-check only. CONTRIBUTING requires the reviewer to record reading_review; B. Dudout's model review on PR #3822 (25 Dec 2026) proposed grade B after the f. 46r L1 point, and is left for him to record here."
     },
     "summary": "An agent of the exiled Duke Ulrich of Württemberg reports on a mission: a friend [+] has instructions for a treaty in which neither side makes peace without the other and for money for the war; talk of a hundred thousand in advance; the Nassau business and the League. He came back through Silesia, where bridges and fords were guarded, only with the help of Duke Friedrich of Liegnitz, who holds himself an obedient prince of the Empire; he asks for instructions in cipher and a sealed credential, expects to be back in three weeks, and urges Ulrich to stock Hohentwiel. Ulrich sent letters to Philipp of Hesse on 19 May 1530 to decipher."
    }

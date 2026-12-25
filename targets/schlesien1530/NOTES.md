@@ -107,6 +107,7 @@ notice. The site already shows Nr. 1450 crops (eck1532) credited "Hessisches Sta
 ..., via Arcinsys Hessen"; crops here are credited the same way, image by image.
 
 ## Transcription doubts
+- `an` (f. 46r L1, "und war es an herzog friderich ... gewesen") - read: an, as the Early New High German preposition ane/an "without"; checked: image (no "nit" anywhere in L1-L2, 25 Dec 2026, after B. Dudout's review of PR #3822), decode; the sense "had it been without Duke Friedrich" rests on that reading of "an"; an editor could instead read a lost negation
 
 - `gcb3` (f. 45v L15, after "keyser") - read: hole; checked: image, decode; last letter 3-like, the word gives "aef?", perhaps the start of "abge-" over the line end; unresolved.
 - `acwo98gaci` (f. 45v L16) - read: hole ("geschlagen"?); checked: image, decode; the letters give "gewhdlagen", second and fourth letters doubtful; unresolved.
