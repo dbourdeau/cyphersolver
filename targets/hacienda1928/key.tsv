@@ -1,0 +1,195 @@
+# Five mixed alphabets per cable, named by the indicator (E + five alphabet letters, e.g. ECOPIR = C, O, P, I, R).
+# One row per cell: alphabet, clear letter, cipher letter, times seen with that cipher letter, times the clear letter
+# was seen in that alphabet, and where the cell rests. "clear copy 18534" and "clear text 8841" are contemporary
+# clear texts; "context" means the cell is seen only in 8848 or 8912, which have no clear copy, and is unsure.
+# X is the third alphabet of 8844, whose indicator is on a sheet not found. Rebuilt by scripts/build.py.
+alphabet	clear	cipher	seen	of	source
+A	A	N	25	25	clear text 8841; context
+A	B	H	2	2	context
+A	C	J	7	8	clear text 8841
+A	D	M	5	5	clear text 8841
+A	E	B	20	20	clear text 8841; context
+A	G	Q	2	2	clear text 8841; context
+A	H	R	1	1	clear text 8841
+A	I	Z	17	17	clear text 8841; context
+A	L	U	10	10	clear text 8841; context
+A	M	T	8	8	clear text 8841; context
+A	N	C	10	11	clear text 8841; context
+A	O	D	28	28	clear text 8841; context
+A	P	W	5	5	clear text 8841; context
+A	R	Y	14	14	clear text 8841; context
+A	S	K	21	21	clear text 8841; context
+A	T	A	13	13	clear text 8841; context
+A	U	G	5	5	clear text 8841; context
+A	V	O	2	2	clear text 8841; context
+A	Y	L	1	1	clear text 8841
+C	A	L	22	22	clear copy 18534; context
+C	C	G	7	7	clear copy 18534; context
+C	D	H	9	9	clear copy 18534; context
+C	E	Z	25	25	clear copy 18534; context
+C	F	J	2	2	clear copy 18534
+C	G	M	2	2	clear copy 18534
+C	H	P	2	2	clear copy 18534
+C	I	N	10	10	clear copy 18534; context
+C	J	Q	1	1	context
+C	L	O	4	5	clear copy 18534; context
+C	M	R	3	3	clear copy 18534; context
+C	N	U	13	13	clear copy 18534; context
+C	O	B	18	18	clear copy 18534; context
+C	P	S	5	5	clear copy 18534; context
+C	Q	T	1	1	clear copy 18534
+C	R	W	15	15	clear copy 18534; context
+C	S	X	9	10	clear copy 18534; context
+C	T	Y	2	3	clear copy 18534
+C	U	D	6	6	clear copy 18534; context
+C	V	E	1	1	context
+C	X	A	1	1	context
+C	Y	V	1	1	context
+C	Z	C	3	3	clear copy 18534; context
+H	A	B	6	6	context
+H	B	Q	3	3	context
+H	C	R	5	5	context
+H	D	S	1	1	context
+H	E	G	7	7	context
+H	G	W	2	2	context
+H	I	D	2	2	context
+H	J	Y	1	1	context
+H	L	F	1	1	context
+H	M	K	1	1	context
+H	O	J	6	7	context
+H	P	A	1	1	context
+H	R	I	2	2	context
+H	S	L	3	3	context
+H	T	E	2	2	context
+H	U	P	5	5	context
+H	V	C	1	1	context
+H	X	O	1	1	context
+I	A	K	33	35	clear copy 18534; clear text 8841; context
+I	B	U	7	7	clear copy 18534; clear text 8841; context
+I	C	N	13	13	clear copy 18534; clear text 8841; context
+I	D	I	12	12	clear copy 18534; clear text 8841; context
+I	E	F	34	34	clear copy 18534; clear text 8841; context
+I	F	E	1	1	context
+I	G	R	4	4	clear text 8841; context
+I	H	A	1	1	clear copy 18534
+I	I	S	16	16	clear copy 18534; clear text 8841; context
+I	J	V	2	2	clear copy 18534; context
+I	L	L	9	10	clear copy 18534; clear text 8841; context
+I	M	T	13	13	clear copy 18534; clear text 8841; context
+I	N	Z	21	21	clear copy 18534; clear text 8841; context
+I	O	B	26	27	clear copy 18534; clear text 8841; context
+I	P	C	3	3	clear copy 18534; context
+I	Q	D	3	3	clear text 8841; context
+I	R	G	24	25	clear copy 18534; clear text 8841; context
+I	S	H	30	30	clear copy 18534; clear text 8841; context
+I	T	J	12	12	clear copy 18534; clear text 8841; context
+I	U	M	12	12	clear copy 18534; clear text 8841; context
+I	V	P	1	1	clear text 8841
+I	Y	X	1	1	clear text 8841
+O	A	J	26	26	clear copy 18534; context
+O	B	M	1	1	clear copy 18534
+O	C	P	9	10	clear copy 18534; context
+O	D	Q	11	11	clear copy 18534; context
+O	E	W	24	24	clear copy 18534; context
+O	F	X	4	4	clear copy 18534; context
+O	G	Y	5	5	clear copy 18534; context
+O	H	K	2	2	clear copy 18534
+O	I	U	13	14	clear copy 18534; context
+O	K	I	1	1	context
+O	L	F	4	4	clear copy 18534; context
+O	M	E	10	10	clear copy 18534; context
+O	N	R	19	19	clear copy 18534; context
+O	O	A	16	16	clear copy 18534; context
+O	P	S	5	5	clear copy 18534; context
+O	Q	V	1	1	clear copy 18534
+O	R	O	13	13	clear copy 18534; context
+O	S	L	11	11	clear copy 18534; context
+O	T	T	12	12	clear copy 18534; context
+O	U	Z	15	16	clear copy 18534; context
+O	V	B	3	3	context
+O	Y	G	4	4	clear copy 18534; context
+O	Z	H	1	1	clear copy 18534
+P	A	U	34	34	clear copy 18534; clear text 8841; context
+P	B	P	4	4	clear copy 18534; clear text 8841
+P	C	Q	15	15	clear copy 18534; clear text 8841; context
+P	D	R	17	17	clear copy 18534; clear text 8841; context
+P	E	F	40	40	clear copy 18534; clear text 8841; context
+P	F	S	3	3	clear copy 18534; context
+P	G	T	5	5	clear copy 18534; clear text 8841; context
+P	H	W	3	3	clear copy 18534; clear text 8841
+P	I	C	23	23	clear copy 18534; clear text 8841; context
+P	J	X	1	1	context
+P	L	D	24	24	clear copy 18534; clear text 8841; context
+P	M	Y	13	13	clear copy 18534; clear text 8841; context
+P	N	G	21	22	clear copy 18534; clear text 8841; context
+P	O	H	41	41	clear copy 18534; clear text 8841; context
+P	P	K	7	7	clear copy 18534; clear text 8841; context
+P	Q	A	3	3	clear copy 18534; clear text 8841
+P	R	V	34	34	clear copy 18534; clear text 8841; context
+P	S	I	24	24	clear copy 18534; clear text 8841; context
+P	T	L	20	20	clear copy 18534; clear text 8841; context
+P	U	M	9	9	clear copy 18534; clear text 8841; context
+P	V	B	2	2	clear text 8841; context
+P	Z	J	1	1	clear copy 18534
+R	A	W	27	27	clear copy 18534; clear text 8841; context
+R	B	Z	2	2	clear copy 18534; clear text 8841
+R	C	I	23	23	clear copy 18534; clear text 8841; context
+R	D	X	12	12	clear copy 18534; clear text 8841; context
+R	E	T	53	53	clear copy 18534; clear text 8841; context
+R	F	U	1	1	context
+R	G	M	4	4	clear copy 18534; clear text 8841; context
+R	H	A	2	2	clear text 8841; context
+R	I	N	19	19	clear copy 18534; clear text 8841; context
+R	J	O	1	1	context
+R	K	R	1	1	context
+R	L	E	9	10	clear copy 18534; clear text 8841; context
+R	M	V	8	8	clear copy 18534; clear text 8841; context
+R	N	Y	23	23	clear copy 18534; clear text 8841; context
+R	O	B	28	28	clear copy 18534; clear text 8841; context
+R	P	C	8	8	clear copy 18534; clear text 8841
+R	Q	D	2	2	clear text 8841
+R	R	F	18	18	clear copy 18534; clear text 8841; context
+R	S	G	28	28	clear copy 18534; clear text 8841; context
+R	T	H	16	16	clear copy 18534; clear text 8841; context
+R	U	J	6	6	clear copy 18534; clear text 8841
+R	V	K	3	3	clear copy 18534; context
+R	Y	Q	3	3	clear text 8841; context
+S	A	H	8	8	context
+S	B	G	1	1	context
+S	D	L	4	4	context
+S	E	Q	5	5	context
+S	F	X	1	1	context
+S	G	V	1	1	context
+S	I	Z	6	6	context
+S	L	R	4	4	context
+S	M	A	2	2	context
+S	N	N	6	6	context
+S	O	D	4	4	context
+S	P	O	3	3	context
+S	Q	P	2	2	context
+S	R	I	1	1	context
+S	S	S	4	4	context
+S	U	E	1	1	context
+S	Z	B	1	1	context
+X	A	X	6	6	clear text 8841
+X	B	K	1	1	clear text 8841
+X	C	U	4	5	clear text 8841
+X	D	M	7	7	clear text 8841
+X	E	I	15	16	clear text 8841
+X	G	A	3	3	clear text 8841
+X	H	R	3	3	clear text 8841
+X	I	O	11	11	clear text 8841
+X	L	Z	4	4	clear text 8841
+X	M	Y	7	7	clear text 8841
+X	N	T	14	14	clear text 8841
+X	O	B	18	18	clear text 8841
+X	P	C	8	8	clear text 8841
+X	Q	J	1	2	clear text 8841
+X	R	F	9	9	clear text 8841
+X	S	G	6	6	clear text 8841
+X	T	H	6	6	clear text 8841
+X	U	J	4	4	clear text 8841
+X	V	P	2	2	clear text 8841
+X	X	S	1	1	clear text 8841
+X	Y	V	1	1	clear text 8841
+X	Z	W	1	1	clear text 8841
