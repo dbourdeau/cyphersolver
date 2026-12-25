@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "target": "buchanane11",
+ "title": "Bodleian Library, MS. Buchanan e. 11, f. 84r, 16th century (not in the catalogue): \"Je hes ma vie\" in a Book of Hours",
+ "documents": [
+  {
+   "id": "f84r",
+   "read": "read",
+   "shelfmark": "Oxford, Bodleian Library, MS. Buchanan e. 11, f. 84r",
+   "date": "16th century",
+   "year": 1567,
+   "country": "Flanders",
+   "route": "unknown writer, for private use",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 10,
+    "unit": "letters",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_1988",
+    "notes": "Letters from the library record (GitHub copy of the TEI file); the page was not seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Vowels replaced by the next letter of the alphabet.",
+  "symbol_kind": "letters",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "distinct_symbols": 7
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found; see PRIOR_ART.md for what was searched."
+  },
+  "inputs": [
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: the line read (issue #3823).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the page images and decoded again by script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 10,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The usual rule of medieval scribes (each vowel written as the next letter) was tried and gives French words.",
+  "key_evidence": "Je hes ma vie: a whole sentence with no letter changed.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: the line read (issue #3823).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3823"
+   }
+  ],
+  "contribution": [
+   "key recovered"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "3 of 3 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "f84r",
+    "label": "f. 84r, added line, 16th century",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "A line hidden at the end of a prayer book: I hate my life.",
+    "note": "No hole in 3 cipher words.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3823 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A complete sentence, close to the clear words near it (\"cest dure destinee\"), but only ten letters, and the letters rest on an uncertain reading in the record."
+    }
+   }
+  ]
+ }
+}
