@@ -176,6 +176,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 3055 tokens, 68 types, de-1500s order 4: reading -1.992 per letter; random keys -5.147 (z 8.3); key annealed onto shuffled ciphertext best -3.218 (mean -3.245, z 61.6); annealer on the real text -2.155. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Reading review by Brice Dudout (model review, assisted by Claude) on PR #3872: replay confirms 394/433 and 267/278 and the 15 context-only signs; grade B; suggested 'aller bericht endhalten' = abstain from any settlement (adopted in the translation, 'report' kept as the other reading) and a blind transcription of a few lines as the next test. He discloses earlier unvalidated work on the same letters.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -286,9 +292,9 @@
     "summary": "Written the day the Emperor came to Regensburg: the Bavarian dukes approve Philip's dealings through Wilhelm von Haber but will admit no mediation by the two partisan electors; the Emperor and Ferdinand would gain the [Ǝ] (probably the election) and do nothing else; the King of England has sent a trusted bishop; the dukes cannot send councillors to Coburg or Frankfurt and want everything put off to the Reichstag.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (the session that wrote this folder; not a person)",
+     "by": "Brice Dudout (model review, assisted by Claude)",
      "date": "2026-12-25",
-     "note": "Read reading.md as sentences against the translation: coherent German with scattered holes; f.21r is the roughest page (22 of the 39 holes), f.21v and f.22r read nearly throughout. Not compared sign by sign by a person."
+     "note": "Review of PR #3872: key.tsv replayed on transcription.txt, every unmarked word matches the reading; 394/433 and 267/278 as stated; 15 context-only signs; the German reads as sentences. A model review; the archive images were not opened. Disclosure by the reviewer: he has worked on the same letters himself, without a validated result. Earlier self-grade B by the authoring Claude session."
     }
    },
    {
@@ -306,9 +312,9 @@
     "summary": "The dukes have answered Saxony; the agreed diet perhaps can no longer be refused and must be attended by Saxony and Hesse, and the dukes will send councillors (Weissenfelder or Eck); the dukes have sent Eck to Regensburg on the Emperor's letters, and the Emperor has undertaken to settle the long neighbourly disputes between Ferdinand and Bavaria; Eck asks what Saxony intends about the young prince of Württemberg, and in a postscript tells Philip to use the enclosed new cipher, for the present one is to be changed.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (the session that wrote this folder; not a person)",
+     "by": "Brice Dudout (model review, assisted by Claude)",
      "date": "2026-12-25",
-     "note": "Coherent German with 11 holes in 278 words; read as sentences and translated. Not compared sign by sign by a person."
+     "note": "Review of PR #3872: key.tsv replayed on transcription.txt, every unmarked word matches the reading; 394/433 and 267/278 as stated; 15 context-only signs; the German reads as sentences. A model review; the archive images were not opened. Disclosure by the reviewer: he has worked on the same letters himself, without a validated result. Earlier self-grade B by the authoring Claude session."
     }
    }
   ]

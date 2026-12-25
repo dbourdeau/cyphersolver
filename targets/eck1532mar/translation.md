@@ -42,7 +42,7 @@ diet perhaps can no longer be refused with good grounds but must be attended by 
 cannot come in person but are preparing daily to send in as far as possible their councillors, Weissenfelder or me, Your
 Grace will receive further report. My gracious lords have sent me here on several letters of His Imperial Majesty. So
 His Majesty has undertaken to deal with several neighbourly disputes that have long been pending between Ferdinand and
-Bavaria. These matters are such that my lords can with good grounds [?] [?] keep out of every report; but up to this
+Bavaria. These matters are such that my lords can with good grounds [?] [?] abstain from any settlement in them [Bericht taken as settlement, Vergleich, as in FWB "bericht" sense 3; read as "report" it would be "keep out of every report"]; but up to this
 hour not a word has been said about the way [of it], in which my lords would behave as steadfast princes. All of which I
 did not wish to keep from Your Grace in answer to my last letter.
 

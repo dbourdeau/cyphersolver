@@ -192,7 +192,8 @@ What the letters say (translation.md):
 ## Open avenues
 
 - Transcribe f.14v-15v and align them with the copy f.16v-17: it would put the 15 context-only signs (A5, C1, ICH, K2, L2, N3, N4, P3, R3, R4, R5, U3, U4, UND2, W3) on copy evidence and may show NAME_V, NAME_I and NAME_KNOB.
-- A blind second transcription of f.20r-20v and f.21v, or a person's look at the doubtful signs on crops (the eck1532 rounds are the model).
+- A blind transcription of a few lines, made without the key or the expected German, is the useful next test: the transcription here was guided by the plaintext (Brice Dudout's review of PR #3872, 25 Dec 2026). Then a blind second transcription of f.20r-20v and f.21v, or a person's look at the doubtful signs on crops (the eck1532 rounds are the model).
+- f.20r L22 "aller bericht endhalten": taken as abstaining from any settlement (Bericht = Vergleich, FWB "bericht" sense 3, southern German legal usage), as Brice Dudout suggested; "report" is the other reading. The Emperor's offer to settle the Ferdinand-Bavaria disputes just before fits the settlement sense.
 - Deutsche Reichstagsakten, Jüngere Reihe 10 (Aulinger 1992), for the letters or their content.
 - The word glossed with three small letters (f.21r L06 w1) and the [Ǝ] sign.
 
