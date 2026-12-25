@@ -1,48 +1,13 @@
 {
  "schema_version": 1,
  "target": "goslinga1730",
- "title": "Sicco van Goslinga to Reinhard van Reede-Ginkel, 1730 (catalogue 2534): Dutch number code rebuilt from the contemporary decipherment slip of the letter of Compiègne, 23 July 1730, and that letter read; the key does not carry over to the May 1730 page from Fontainebleau",
+ "title": "Sicco van Goslinga to Reinhard van Reede-Ginkel, 1730 (catalogue 2534): letters of 4 May, 21 May, 23 July, 17 August and 16 September, read with the code book of the time",
  "documents": [
   {
-   "id": "compiegne_23jul1730",
+   "id": "fontainebleau_4may1730",
    "read": "read",
-   "shelfmark": "Gelders Archief (Arnhem), 0613 Familie Bentinck / Aldenburg Bentinck, inv. nr. 3889, scans 23, 24, 27 (letter) and 25 (the same page with the decipherment slip lying on it)",
-   "date": "23 July 1730",
-   "year": 1730,
-   "country": "Netherlands",
-   "route": "Sicco van Goslinga, Compiègne -> Reinhard van Reede, heer van Ginkel (address 'A Monsieur de Ginkel')",
-   "places": {
-    "from": "Compiègne",
-    "to": "unknown"
-   },
-   "language": "Dutch",
-   "cleartext_in_document": "interspersed",
-   "pages": 3,
-   "plaintext": {
-    "location": [
-     "separate folio"
-    ],
-    "source": "A loose slip in a second hand, lying on the letter (scan 25), gives the Dutch passages in plain text, with two French phrases copied from the letter. The page without the slip is scan 27."
-   },
-   "length": {
-    "tokens": 253,
-    "distinct": 109,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_goslinga1730.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "archieven.nl viewer screenshots (headless Chromium, device scale 2, 14-15 s tile wait)",
-    "image_quality": "good",
-    "notes": "Two passes (1x crops, then 2x half-line crops); 17 differing lines, all settled on the image (mostly 4 against 7 and 2 against 4 in this hand). A first set of screenshots had blurred tiles and was not used for reading. A blind review on 13 Nov 2026 compared 60 code groups of six lines with the images: 59 agree; the one difference, a caret over 253 in the first line (253^), is corrected."
-   }
-  },
-  {
-   "id": "fontainebleau_may1730",
-   "read": "not read",
-   "shelfmark": "Gelders Archief (Arnhem), 0613 Familie Bentinck / Aldenburg Bentinck, inv. nr. 3889, scan 8 (first 16 written lines tested)",
-   "date": "May 1730 (scan 7 is headed Fontainebleau 6 May 1730; the dateline of scan 8 is faint)",
+   "shelfmark": "Gelders Archief (Arnhem), 0613 Familie Bentinck / Aldenburg Bentinck, inv. nr. 3889, scans 7, 8, 9 (scan 5 shows the page of scan 7 again)",
+   "date": "4 May 1730",
    "year": 1730,
    "country": "Netherlands",
    "route": "Sicco van Goslinga, Fontainebleau -> Reinhard van Reede, heer van Ginkel",
@@ -52,7 +17,7 @@
    },
    "language": "Dutch",
    "cleartext_in_document": "interspersed",
-   "pages": 1,
+   "pages": 3,
    "plaintext": {
     "location": [
      "none"
@@ -60,32 +25,174 @@
     "source": "No decipherment on or with the page."
    },
    "length": {
-    "tokens": 130,
-    "distinct": 96,
+    "tokens": 493,
+    "distinct": 177,
     "unit": "code groups",
     "measured": true,
-    "file": "heldout_fontainebleau1730_transcription.txt"
+    "file": "1730-05-04_transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "archieven.nl viewer screenshots",
+    "source": "scans saved by hand from the archive viewer at full size",
     "image_quality": "good",
-    "notes": "One careful pass of the first 16 written lines, used only as a held-out test of the July key."
+    "notes": "Two copies made without sight of each other; differences settled by the shape before decoding. A third agent compared 231 numbers of the three letters with the images: no difference."
+   }
+  },
+  {
+   "id": "fontainebleau_21may1730",
+   "read": "read",
+   "shelfmark": "Gelders Archief (Arnhem), 0613 Familie Bentinck / Aldenburg Bentinck, inv. nr. 3889, scans 11, 12, 13, 14, 15",
+   "date": "21 May 1730, postscript 30 May 1730",
+   "year": 1730,
+   "country": "Netherlands",
+   "route": "Sicco van Goslinga, Fontainebleau -> Reinhard van Reede, heer van Ginkel",
+   "places": {
+    "from": "Fontainebleau",
+    "to": "unknown"
+   },
+   "language": "Dutch; French",
+   "cleartext_in_document": "interspersed",
+   "pages": 5,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on or with the page."
+   },
+   "length": {
+    "tokens": 550,
+    "distinct": 169,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1730-05-21_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "scans saved by hand from the archive viewer at full size",
+    "image_quality": "good",
+    "notes": "Two copies made without sight of each other; differences settled by the shape before decoding. A third agent compared 231 numbers of the three letters with the images: no difference. Scan 14 was read by a fourth agent: no difference. Strong show-through on scan 14."
+   }
+  },
+  {
+   "id": "compiegne_23jul1730",
+   "read": "read",
+   "shelfmark": "Gelders Archief (Arnhem), 0613 Familie Bentinck / Aldenburg Bentinck, inv. nr. 3889, scans 23, 24, 27, 28 (letter; no numbers on 28) and 25 (the same page with the decipherment slip lying on it)",
+   "date": "23 July 1730",
+   "year": 1730,
+   "country": "Netherlands",
+   "route": "Sicco van Goslinga, Compiègne -> Reinhard van Reede, heer van Ginkel (address 'A Monsieur de Ginkel')",
+   "places": {
+    "from": "Compiègne",
+    "to": "unknown"
+   },
+   "language": "French; Dutch",
+   "cleartext_in_document": "interspersed",
+   "pages": 4,
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "A loose slip in a second hand, lying on the letter (scan 25), gives the Dutch passages in plain text, with two French phrases copied from the letter. The page without the slip is scan 27.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 253,
+    "distinct": 110,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1730-07-23_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "scans saved by hand from the archive viewer at full size",
+    "image_quality": "good",
+    "notes": "Two copies made without sight of each other; differences settled by the shape before decoding. A third agent compared 231 numbers of the three letters with the images: no difference."
+   }
+  },
+  {
+   "id": "compiegne_17aug1730",
+   "read": "read in part",
+   "shelfmark": "Gelders Archief (Arnhem), 0613 Familie Bentinck / Aldenburg Bentinck, inv. nr. 3889, scans 29, 30 (front and back of one leaf; no numbers on 29)",
+   "date": "17 August 1730",
+   "year": 1730,
+   "country": "Netherlands",
+   "route": "Sicco van Goslinga, Compiègne -> Reinhard van Reede, heer van Ginkel",
+   "places": {
+    "from": "Compiègne",
+    "to": "unknown"
+   },
+   "language": "French; Dutch",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on or with the page."
+   },
+   "length": {
+    "tokens": 57,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1730-08-17_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "scans saved by hand from the archive viewer at full size",
+    "image_quality": "good",
+    "notes": "Complete. Two copies made without sight of each other; differences settled by the shape before decoding. A further agent read every number from the image: one difference (793 or 799)."
+   }
+  },
+  {
+   "id": "paris_16sep1730",
+   "read": "read",
+   "shelfmark": "Gelders Archief (Arnhem), 0613 Familie Bentinck / Aldenburg Bentinck, inv. nr. 3889, scans 33, 34, 35, 36 (no numbers on 33 and 34; scan 40 shows the page of 36 again, partly covered, and scan 38 its margin)",
+   "date": "16 September 1730",
+   "year": 1730,
+   "country": "Netherlands",
+   "route": "Sicco van Goslinga, Paris -> Reinhard van Reede, heer van Ginkel",
+   "places": {
+    "from": "Paris",
+    "to": "unknown"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "pages": 4,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on or with the page."
+   },
+   "length": {
+    "tokens": 545,
+    "distinct": 85,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1730-09-16_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "scans saved by hand from the archive viewer at full size",
+    "image_quality": "good",
+    "notes": "Complete. Two copies made without sight of each other: 532 of 545 numbers the same, 13 with more than one option or a gap settled by the shape before decoding. A further agent went through all lines on the images: no difference in the numbers."
    }
   }
  ],
  "system": {
   "types": [
    "homophonic",
-   "nomenclator"
+   "nomenclator",
+   "code"
   ],
-  "summary": "Numbers set into clear Dutch, a point after every group. Groups up to about 160 stand for single letters with several homophones (e 19, 42, 56, 85, 92, 112, 139; o 37, 38, 49, 68, 76, 88, 98, 115; n 10, 58, 79, 105, 153; 91 = ij); a coded stretch has no word division. Groups from about 200 to 970 stand for words in roughly alphabetical order (207 aen, 418 dat, 421 de, 433 dese, 457 dit, 479 een, 491 en, 582 het, 623 ick, 639 in, 669 konnen, 697 maar, 729 met, 806 onse, 809 op, 814 over, 856 saken, 866 seer, 881 sijnde, 888 soo, 937 tusschen, 947 van de, 958 veel). Groups with a caret over the last digit are names and titles (103^ and 109^ the Emperor, 253^ the King of Prussia, 286^ the British minister, 292^ Seckendorff, 342^ the King of Great Britain, 697^ the King of France, 704^ the Keeper of the Seals, 744^ Spain, 914^ Sicily); 697 without the caret is 'maar'. Group 12^ is the word 'werdt'.",
+  "summary": "Dutch code book of 1730 (Nationaal Archief 1.10.29 inv. 1226-1227, \"Cijffer voor de Heer van Ginckel 1730\"). Numbers 1-155 are letters under one of four tables; 156, 157, 158 or 159 in the text names the table that holds until the next such number. Numbers 201-999 and 1-100 with a roof are words in roughly alphabetical order; 101-999 with a roof are names. The numbers stand between clear words, with a point after every number.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
    "separation": "dots"
   },
-  "distinct_symbols": "unknown",
+  "distinct_symbols": 282,
   "diacritics": {
    "used": true
   },
@@ -94,7 +201,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 41,
+   "entries": "unknown",
    "kinds": [
     "common words",
     "names",
@@ -107,31 +214,34 @@
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "notes": "Key: 107 entries, one per group (66 letter groups, 41 word and name groups); the 253 code-group occurrences of the letter are 109 distinct groups, the 107 of the key and the two holes 158 and 478, all from the slip of 23 July 1730. The letter groups give no Dutch on the May 1730 page (scan 8), so that letter uses another letter table, or its low groups mean something else; some word groups seem to fit it (958 veel, 418 dat, 744^ Spain), not tested further. Irregular: 92 for the w of 'waer' (92 is e six times); 158 in the margin before it has no value."
+  "notes": "key_book.tsv is a copy of the whole book. Names are those of 1730; later hands changed some in inv. 1227. Some numbers are blank in the book, among them 914 and 916 with a roof, which are used in the letters."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Contemporary decipherment slip with the letter of 23 July 1730 (scan 25). No modern reading or edition found: web searches on 12 Nov 2026 (Goslinga, Van Reede/Ginkel, 1730, geheimschrift/cijfer) found only the printed Slingelandt-Goslinga correspondence (Van Rappard 1978), another series; the vetting of 11 Nov 2026 found nothing in DECODE, Tomokiyo or Lasry.",
+   "where": "July letter: decipherment slip of the time (scan 25), and WAINUT's reading from it (12 Nov 2026). No reading of the letters of May was found.",
    "found": "before attempt",
    "used": true
   },
   "inputs": [
    "images",
+   "key from archive",
    "known plaintext",
    "cleartext context"
   ],
-  "attack": "known plaintext",
-  "human_role": "WAINUT set the task (catalogue 2534) and the rules; AI language-model agents fetched the images, transcribed, built and froze the key, ran the held-out tests, read and checked. No target-specific human intervention. No human palaeographer checked the text.",
+  "attack": "key from archive",
+  "human_role": "WAINUT set the first task and rules (Nov 2026). Andrew Beling directed the search for the code book and saved the scans by hand; AI agents found and copied the book, copied the letters, read and checked. No person has checked the text.",
   "tools": [
-   "archieven.nl viewer in headless Chromium (Playwright)",
-   "scripts in this folder (viewer screenshots, crops, key build, decryption, held-out test, mark check)"
+   "decode.py",
+   "count.py",
+   "replay.py (docs/_replay.py)",
+   "WAINUT's scripts (scripts/)"
   ],
   "models": [
-   "AI language-model agents (WAINUT), viewing the images"
+   "AI agents (model not named)"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -195,26 +305,75 @@
    ],
    "what": "Dudout, with Claude agents: feasibility of a ciphertext-only attack on the May 1730 page (may1730_attack/). 81 low groups, 49 distinct: on 40 simulated Dutch passages of the same shape the solver gets a median 12% of the letters, on the July letter 7%, so no value is proposed. The May table is not a shift or reversal of the July table (394 of 500 shuffled tables do as well). The solver reads simulated passages from about 800 letters. First solver version discarded after it failed a positive control.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the code book \"Cijffer voor de Heer van Ginckel 1730\" (Nationaal Archief 1.10.29 inv. 1226-1227) found and copied in full. Against the slip of the July letter: 65 of 66 letters and 36 of 41 words agree; wrong tables 0, shifted lists at most 1.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: scans 7, 8, 9, 11, 12, 13, 23, 24 and 27 copied twice without sight of each other: 1,294 numbers each, four places with two options, settled by the shape before decoding. Against the earlier transcription five numbers change in July and 16 on scan 8. Scans 14, 15, 28, 30 and 40 were copied twice in the same way later on the same day: three more places with two options. Scans 33 to 36 followed (545 numbers, 13 places with options or a gap). Scan 29 (no numbers) and the line ends on scan 37 also twice, no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the letters of 4 May, 21 May, 23 July, 17 August and 16 September decoded with the book alone: 489 of 499 cipher words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: test of the book on scans 30 and 40, pass mark written before decoding. Letters under table 157 against French: scan 30 -2.86 (1 of 10,000 shuffles as good), scan 40 -2.41 (none as good); the other tables no better than chance. A judge who did not know the right list found 7 of 7 words of scan 30 to fit, against 4, 2 and 0 for moved lists. Scan 35, seen later, names table 157 for that letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: an agent that had not made the reading counted the words, compared 231 numbers with the images and 80 key entries with the book: no difference. Its count is used. A fourth agent did the same for scans 14, 30 and 40, reading every number from the image: one difference (793 or 799 in 30.13), not counted. A fifth agent counted the letter of 16 September: 120 of 123.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "key": "partial",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key rebuilt from the contemporary decipherment slip that lies with the letter of 23 July 1730 and used to read that letter; the same key does not read the May 1730 page.",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Every value comes from the period code book in the Fagel archive. The July letter was read before from a slip of the time.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.15,
-  "fraction_read_method": "estimated",
-  "fraction_read_source": "The July letter has 253 code groups; the code pages of the folder (about 12 scans by the catalogue's count) hold perhaps 1,500-2,000 groups (scan 8 alone has about 200). A rough estimate from images, not counted groups.",
+  "fraction_read": 0.98,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "count.py: 489 of 499 cipher words in the five letters (154/154, 127/129, 74/76, 14/17, 120/123).",
   "verification": [
    "contemporary decipherment",
    "matched control"
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the code book for Ginckel, 1730 (Nationaal Archief 1.10.29 inv. 1226-1227)",
+    "date": "1730"
+   },
    {
     "who": "contemporary",
     "role": "key or decipherment used",
@@ -225,7 +384,7 @@
    {
     "who": "lccompany",
     "role": "solution",
-    "note": "key rebuilt from the slip, split-tested, letter of 23 July 1730 read; May 1730 page tested and not read",
+    "note": "letter of 23 July 1730 read from the slip, 107 values rebuilt from it and split-tested",
     "date": "2026-11-12"
    },
    {
@@ -239,71 +398,131 @@
     "role": "verification",
     "note": "one independent AI reader, blind: 60 code groups of six lines on the images and the 8 sentences against the slip; no human palaeographer",
     "date": "2026-11-13"
+   },
+   {
+    "who": "ajbeling",
+    "role": "identification",
+    "note": "Andrew Beling, with AI agents: the code book matched with the letters",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Andrew Beling, with AI agents: all five letters",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: letters of 4 and 21 May, 17 August and 16 September 1730, and the July letter anew, with the period code book",
+    "date": "2026-12-25"
    }
   ],
   "texts": [
    {
-    "doc": "compiegne_23jul1730",
-    "label": "Compiègne, 23 July 1730: the Dutch coded passages",
-    "transcription": "transcription_goslinga1730.txt",
-    "decryption": "decryption_goslinga1730.txt",
-    "reading": "reading_goslinga1730.md",
-    "translation": "translation_goslinga1730.md",
+    "doc": "fontainebleau_4may1730",
+    "label": "Fontainebleau, 4 May 1730",
+    "transcription": "1730-05-04_transcription.txt",
+    "decryption": "1730-05-04_decryption.txt",
+    "reading": "1730-05-04_reading.md",
+    "translation": "1730-05-04_translation.md",
     "language": "nl",
     "state": "read",
-    "summary": "Seckendorff's information to the King of Prussia proved true, and the Emperor's answer agrees with it and contains the points then listed in French; a plan of war and operations has been drawn up; if things are settled and carried out in full harmony the Emperor will in all likelihood listen to reason; but the writer fears that the jealousy between the Kings of France and Great Britain, a British letter to Spain and another from 'this court' (probably the French court, where the writer is) about the expedition to Sicily may make all these measures go up in smoke; the Keeper of the Seals told of an incident between the British minister and the King of Prussia, which could hinder 'our affairs'; the writer asks the addressee to tell him whether it is true.",
-    "note": "78 cipher words: 29 spelled from letter groups verbatim, 46 word or name groups whose values come from the slip, 1 marked repair ({e/w}aer), 2 holes (groups 158 and 478, which the slip does not render). 75 of 78 words (96.2%) read from the signs without repair. The letter groups are confirmed by the split test (38 of 38 known part-B groups agree); the word and name groups rest on the slip alone. Dan Bourdeau's reading checker scores the original-spelling sentences 0 of 11 clean and the modern-spelling version 5 of 11: its Dutch word list lacks the period spellings (ick, seer, soo, dese, saken, waer) and also common words (tussen, zo, waarschijnlijkheid); the only real holes are the two groups. The translation scores 22 of 23 clean.",
-    "reading_review": {
-     "grade": "B",
-     "by": "independent AI language-model agent (blind review)",
-     "date": "2026-11-13",
-     "note": "The reviewer read 60 code groups of six lines from the images (59 agree; the missing caret over 253 is now corrected) and found all 8 sentences coherent Dutch with at most one hole each. It corrected group 12^ from 'nie werdt' to 'werdt', which turns the sentence on the Emperor from negative to positive; the word and name groups rest on the slip alone."
-    },
-    "read_share": 0.962
+    "read_share": 1.0,
+    "cipher_words": 154,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "The allies of Seville will appear before Livorno; if the Emperor helps the Grand Duke of Tuscany they turn to Sicily. Naples is dropped for this year, and the Emperor is not to be attacked in the Empire or the Austrian Netherlands. The postscript: no force at Livorno, but straight to Sicily.",
+    "note": "Every number is given by the book."
    },
    {
-    "doc": "fontainebleau_may1730",
-    "label": "Fontainebleau, May 1730 (scan 8): held-out test only",
-    "transcription": "heldout_fontainebleau1730_transcription.txt",
-    "decryption": "heldout_fontainebleau1730_decryption.txt",
+    "doc": "fontainebleau_21may1730",
+    "label": "Fontainebleau, 21 May 1730, postscript 30 May",
+    "transcription": "1730-05-21_transcription.txt",
+    "decryption": "1730-05-21_decryption.txt",
+    "reading": "1730-05-21_reading.md",
+    "translation": "1730-05-21_translation.md",
     "language": "nl",
-    "state": "decoded, not read",
-    "summary": "Not read. The July key applied mechanically to the first 16 lines: its letter groups give no Dutch (for example 'hswlls', 'gtsmb'); a few word groups may fit the context (958 veel after 'geoordeelt dat', 744^ Spain after 'van').",
-    "note": "Held-out test of the July key, not a decipherment of this letter: 130 code-group occurrences, 96 distinct groups; 46 of 82 low-group occurrences and 8 of 48 high or caret-group occurrences are in the key."
+    "state": "read",
+    "read_share": 0.984,
+    "cipher_words": 129,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "The ministers of Spain, Spinola above all, opposed the plan and then approved it. The three allies offer the Emperor a guarantee of his states in Italy, also in the female line, without the words \"Pragmatic Sanction\", because France refuses to guarantee his states in Germany. If the Emperor's answer is delayed, the Allies must give Spain the reins. No step of the King of Prussia towards the old alliances is known.",
+    "note": "Complete on scan 15. Open: 916 with a roof (blank in the book) and 725 (the book has \"men sal\")."
+   },
+   {
+    "doc": "compiegne_23jul1730",
+    "label": "Compiègne, 23 July 1730",
+    "transcription": "1730-07-23_transcription.txt",
+    "decryption": "1730-07-23_decryption.txt",
+    "reading": "1730-07-23_reading.md",
+    "translation": "1730-07-23_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.974,
+    "cipher_words": 76,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "The Emperor's answer would destroy the Treaty of Seville; a plan of war has been sent to The Hague. Goslinga fears that the jealousy between the Kings of France and Great Britain will make it all go up in smoke.",
+    "note": "French letter, complete on scan 28; the numbers stand in Dutch passages. Open: 914 with a roof (blank in the book; \"Sicilien\" on the slip of 1730) and 937 (\"tusschen\", which does not construe). Replaces the reading from the slip."
+   },
+   {
+    "doc": "compiegne_17aug1730",
+    "label": "Compiègne, 17 August 1730",
+    "transcription": "1730-08-17_transcription.txt",
+    "decryption": "1730-08-17_decryption.txt",
+    "reading": "1730-08-17_reading.md",
+    "translation": "1730-08-17_translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.824,
+    "cipher_words": 17,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "The Imperials have had a dry answer and want to drag the talks out all winter; the Spaniards prepare to act even without the French, and the English have sailed to join them. Vigorous measures would get the better of the Emperor, but there is little prospect of them from France, and less from the Republic. Goslinga plans a trip home, with the intention not to come back.",
+    "note": "Complete. Open: \"nw\" and \"biin\" (probably slips for \"ni\" and \"bien\") and 793, which may be 799."
+   },
+   {
+    "doc": "paris_16sep1730",
+    "label": "Paris, 16 September 1730",
+    "transcription": "1730-09-16_transcription.txt",
+    "decryption": "1730-09-16_decryption.txt",
+    "reading": "1730-09-16_reading.md",
+    "translation": "1730-09-16_translation.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.976,
+    "cipher_words": 123,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "Goslinga is as convinced as ever that France does not want war: all she does is \"only comedy\", and she will seize the mediation of the Pope if it offers a way out. Yet the stiffness of the Emperor's court may force her to draw the sword, so as not to break with Spain. A new and great quarrel with Great Britain over the port of Dunkirk makes war less likely. The clear part pities the Prince of Prussia and praises a king who has abdicated.",
+    "note": "Complete. Open: a number under a blot (\"en?or\"), a rubbed-out number (\"rapo?t\") and \"lms\", probably a slip for \"les\"."
    }
   ],
-  "key_file": "key_frozen.tsv",
+  "key_file": "key_book.tsv",
   "gaps": [
    {
-    "item": "Groups 158 and 478 of the letter of 23 July 1730",
-    "blocker": "open-codes",
-    "detail": "Each occurs once; the slip renders neither (158 stands in the left margin before 'waer', 478 before 'volkomene')."
-   },
-   {
-    "item": "The word and name groups of the July letter",
-    "blocker": "too-short",
-    "detail": "Their values rest on the slip only; none is confirmed by a second occurrence outside this letter."
-   },
-   {
-    "item": "The letter table of the May 1730 letters from Fontainebleau (scans 5/7, 8, 9, 11-13)",
+    "item": "Numbers 914 and 916 with a roof",
     "blocker": "no-key-material",
-    "detail": "The July key's letter groups give no Dutch on scan 8 (first 16 lines tested). A ciphertext-only attack on its 81 low groups failed its feasibility test (24 Dec 2026, may1730_attack/RESULTS.md); the solver used needs about 800, a stronger one may need fewer. The other May scans must be transcribed first."
+    "detail": "Blank in both copies of the book. Ginkel's own copy may have them (perhaps inv. 3973, not scanned)."
    },
    {
-    "item": "The French-language number code of scans 30 and 40",
-    "blocker": "not-attempted",
-    "detail": "Another style of code; not examined."
+    "item": "Numbers 725 and 937; \"nw\" and \"biin\" on scan 30; \"lms\" on scan 36",
+    "blocker": "too-short",
+    "detail": "The figures are clear and the book gives something that does not fit; probably slips of the encipherer."
    },
    {
-    "item": "The decipherment slip on scan 69 (dateline read as 1 June 1733, uncertain)",
-    "blocker": "not-attempted",
-    "detail": "Its cipher letter was not found among the scans fetched; not paired."
-   },
-   {
-    "item": "The key Gelders Archief 0613 inv. 3973 ('Sleutel voor geheimschrift')",
+    "item": "The cipher letter of the slip on scans 69 and 70",
     "blocker": "needs-physical-access",
-    "detail": "Not scanned; not compared."
+    "detail": "It fits none of the five letters, and no other page in numbers is in the file (all 79 scans looked at). Where the letter is kept is not known."
+   },
+   {
+    "item": "793 or 799 in 30.13; a number under a blot in 35.18; a rubbed-out number in 36.1",
+    "blocker": "illegible",
+    "detail": "The shape does not settle them on these images; scan 40 shows 36.1 no better."
    }
-  ]
+  ],
+  "key_evidence": "The book gives the letters and words of the slip of 1730 for the July letter (65 of 66 letters, 36 of 41 words); it was copied and frozen before the images of the letters were seen."
  }
 }
