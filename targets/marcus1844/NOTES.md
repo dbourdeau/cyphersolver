@@ -1,6 +1,6 @@
 # marcus1844: whaling journal of the ship Marcus of Fairhaven, 1844-1846, entries in the keeper's digit code
 
-Status: read. All 433 cipher words of the eight coded passages are read; 420 are exactly what the key gives and 13 need a marked emendation of one or two letters (`docs/_replay.py`). Read with the keeper's own key, written on the same leaf.
+Status: read. The eight coded passages hold 438 cipher words: 424 are exactly what the key gives and 14 need a marked emendation of one or two letters (`docs/_replay.py`). Two of the 14 are one-digit slips of the pen and count as read, so the measured share is 426 of 438 (97.3%), and every passage is at 95% or more. Read with the keeper's own key, written on the same leaf.
 Catalogue: none. Found by the whaling-logbooks sweep (`research/sweep_2026-12-24_whaling_logbooks/`, issue #3727, PR #3732).
 
 ## The journal
@@ -25,17 +25,17 @@ The keeper wrote his key at the head of leaf 0013:
 
 and below it the capitals A E I O U Y T N S R numbered 1-10. Every other letter is written as itself, and words are spaced as in plain writing. In the first log entry (document a) he wrote r as 10, from the capital row (*f4510* four, *h45109* hours, *w217h210* weather, *b1022z29* breezes, *f104m* from); everywhere else r is 0 and 10 is *ar* (*D210* dear, *h210* hear, *6108* yarn). `replay.py` treats 10 as one unit in document a only. The key is a common nineteenth-century schoolroom device: the vowels in order, then frequent consonants.
 
-Slips of the pen, marked in `reading.md`: *ot* for *to* (a), *ther* for *the* and *jeesy* for *jessa* (c), *fuew* and *sasm* (d), *rattlitg* (e), *yhat*, *yhese*, *sasm*, *setce* (f), *werry*, *fe* for *be* (g), *founding* for *bounding* (h).
+Slips of the pen, marked in `reading.md`: *ot* for *to* (a), *ther* for *the* and *jeesy* for *jessa* (c), *fuew* and *sasm* (d), *rattlitg* (e), *yhat*, *yhese*, *sasm*, *setce* (f), *werry*, *fe* for *be* (g), *founding* for *bounding*, *throught* for *through* (h).
 
 ## How it was read
 
 1. The coded pages were found from the library's description during the whaling-logbooks sweep.
-2. Leaves 0013 and 0015 were read from the jp2 masters (2972 x 4972 and 2916 x 5004 px), in bands at full resolution, by Anthropic Claude. One reader, not blind. No check by a person.
+2. Leaves 0013 and 0015 were read from the jp2 masters (2972 x 4972 and 2916 x 5004 px), in bands at full resolution, by Anthropic Claude. One reader, not blind. No check by a person. The review of PR #3734 (an AI agent, 25 Dec 2026) compared leaves 0013, 0015 and 0017 with the transcription and changed six places in c and h.
 3. The key on the leaf was applied word by word (`replay.py`); the output is `decryption.txt`. The three songs, whose printed words are known, confirm every value of the key.
 
 ## Transcription doubts
 
-- c / 0 (throughout) - read: by context, 0 in *04ll38g* rolling (h) and *450* our (g), c in *9c17720d* scatterd (h), *938c2* since (d), *p21c2* peace (g), *48c2* once (h); checked: image, decode; the two shapes are nearly the same in this hand.
+- c / 0 (throughout) - read: by context, 0 in *04ll38g* rolling (h) and *450* our (g), c in *9c177202d* scattered (h), *938c2* since (d), *p21c2* peace (g), *48c2* once (h); checked: image, decode; the two shapes are nearly the same in this hand.
 - g / 9 (throughout) - read: g in *23gh7* eight (d) and *948g* song (h); checked: image, decode; g has the longer tail.
 - l / 1 (throughout) - read: l in *04ll38g* (h), *04ll* (c), *913l* sail (h); checked: image, decode; l is the tall loop.
 - 7w2876 (a, word 2) - read: 7, first stroke looped and the 7 rewritten; checked: image, decode; the same word in e has a plain 7.
@@ -48,9 +48,12 @@ Slips of the pen, marked in `reading.md`: *ot* for *to* (a), *ther* for *the* an
 - 927c2 (f, line 5) - read: 9 2 7 c 2, reading *s[in]ce*; checked: image, decode.
 - 6h17, 6h292 (f) - read: 6 (y), reading *[t]hat*, *[t]hese*; checked: image, decode.
 - 0177l37g (e) - read: 7 before g, reading *rattli[n]g*; checked: image, decode.
-- f130 w2ll (h, line 11) - read: f130, *fair well*; checked: image, decode.
-- 48 (h, line 9) - read: 8 written over f, *on*; checked: image, decode.
-- 1f7 (h, line 12) - read: aft, with an extra loop after 1; checked: image, decode.
+- f130 w2ll (h, line 12) - read: f130, *fair well*; checked: image, decode.
+- 48 (h, line 10) - read: 8 written over f, *on*; checked: image, decode.
+- 1b1f7 (h, line 13) - read: *abaft*, as in the printed song; first transcribed 1f7; checked: image, 25 Dec 2026.
+- 7h045ght (h, line 14) - read: one word with a plain t and a small loop at the end, *throught*, reading *throug[h]*; first transcribed 7h04 5gh; checked: image, 25 Dec 2026.
+- heading of h - *A life on the ocean wave*; a pasted cutting hides its middle on leaf 0015, leaf 0017 shows it whole; checked: image, 25 Dec 2026.
+- 29p3d2 (c, line 7) - read: *espide*, where line 4 has 29p32d *espied*; checked: image, 25 Dec 2026.
 
 ## Remaining gaps
 
@@ -58,4 +61,4 @@ None in the coded passages. The two other journals with code found by the same s
 
 ## Statistical validation
 
-`docs/_validate.py` (24 Dec 2026), on `validation.tsv` (1,723 units, the key's own output, corrections not used; written by `mk_validation.py`), model en-modern: **pass**. The key scores -2.111 per letter; 200 random keys of the same kind average -7.655 (z = 9.2); keys fitted to shuffled text reach -4.565 at best (z = 51.3); the annealer from a random start on the real text reaches -2.111, the key's own score. The key was taken from the leaf, so this is a check of the transcription and reading, not a held-out test.
+`docs/_validate.py` (25 Dec 2026), on `validation.tsv` (1,747 units, the key's own output, corrections not used; written by `mk_validation.py`), model en-modern: **pass**. The key scores -2.112 per letter; 200 random keys of the same kind average -7.764 (z = 9.0); keys fitted to shuffled text reach -4.459 at best (z = 40.2); the annealer from a random start on the real text reaches -2.112, the key's own score. The key was taken from the leaf, so this is a check of the transcription and reading, not a held-out test.

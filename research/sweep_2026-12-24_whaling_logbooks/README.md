@@ -22,10 +22,11 @@ names found only one unscreened `ia_meta/filt.txt` line for `journalofgeorgem00g
 ## Rows (`candidates.json`)
 
 1. **Marcus of Fairhaven, 1844-46** (Nicholson, `journalofmarcuss00marc`): two pages of code with the keeper's own key
-   on the leaf (a e i o u y t h s r = 1-9, 0). Letters to "Dear sister" and probably "Dear Isabel", plus two songs used
-   as cribs. Ready to read.
+   on the leaf (a e i o u y t n s r = 1-9, 0). Letters to "Dear sister" and probably "Dear Isabel", plus two songs used
+   as cribs. Read since: `targets/marcus1844/` (PR #3734).
 2. **Moctezuma of New Bedford, 1844-47** (`journalofmoctezu1844moct`): a later slip gives first mate Moses G. Tucker's
-   key (1-9 = a e i o u l m n r); the coded entries still have to be found in the log.
+   key (1-9 = a e i o u l m n r); coded phrases stand inside the log lines from leaf 0014 on
+   (found after the sweep, issue #3727; about 150 phrases by the finder's count, reading in progress).
 3. **George and Martha / Phoenix, 1821-24** (`journalofgeorgem00geor`): "contains entries in code"; not found on the
    low-resolution screen, pp. 33-78 to read.
 4. **Georgia of New London, 1833-35** (`KWM-721`): "occasionally kept in a form of shorthand"; probably abbreviation,
