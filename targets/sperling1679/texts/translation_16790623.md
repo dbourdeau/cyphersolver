@@ -1,0 +1,4 @@
+# Translation: Göran Sperling to King Charles XI, Malmö, 23 June 1679 (R0003391 00220R-00222L)
+# English translation of texts/reading_16790623.md; cipher words between * *, words in [ ] are clear text or explanations.
+
+[... that] *Landskrona should not be covered from the open road*, [and so they] *could hinder Your Royal Majesty from soon* [undertaking] *any design on Landskrona*. [With the guns ... if it were not more useful that] *the same guns could come to Your Royal Majesty somewhere on the march*; [so] *all kinds of trouble would be spared* [by it]. [... time otherwise passes fairly well, and] *our provisions are being used up little by little, so that I cannot but most humbly remind of the further supplying of the magazine for the winter*, [as also] *of more money to pay the garrison*. [Yesterday Lord Johan Gyllenstierna left ...]

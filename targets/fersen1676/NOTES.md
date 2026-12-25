@@ -1,6 +1,6 @@
 # Fabian von Fersen to Karl XI from Malmö, 10-19 July 1676: five letters in the key of fersen1677
 
-Status: in progress. Read in part so far: 1,238 of 1,383 cipher words (89.5%), 85.3% to 91.1% by letter. Open before a write-up: the fully deciphered letter of 8 July and the search in print (`## Escalation`).
+Status: in progress. Read in part so far: 1,292 of 1,402 cipher words (92.2%) in seven texts; the two copies of 11 July and the postscript are read, the others 85.4% to 91.1%. Open before a write-up: the fully deciphered letter of 8 July and the search in print (`## Escalation`).
 
 Stockholm, Riksarkivet, SE/RA/1134/12/1/7, image series R0003389 (the volume of catalogue 5786 and 5787). Transcriptions,
 readings and translations by Gustav Fagerlind with Claude (AI), December 2026, issue #3202. The key is Viktor Kvant's
@@ -11,14 +11,15 @@ readings and translations by Gustav Fagerlind with Claude (AI), December 2026, i
 | letter | images | groups | cipher words | deciphered at the time | read with the key only | holes | read share |
 |---|---|---|---|---|---|---|---|
 | 10 July 1676 | 115R | 1,221 | 241 | 0 | 241 | 25 | 0.896 |
-| 11 July 1676 | 116R | 637 | 143 | 0 | 143 | 21 | 0.853 |
-| 11 July 1676, duplicate | 117R | 602 | 143 | 0 | 143 | 13 | 0.909 |
+| 11 July 1676 | 116R | 637 | 143 | 143 (180R) | 0 | 0 | 1.000 |
+| 11 July 1676, duplicate | 117R | 602 | 143 | 143 (180R) | 0 | 0 | 1.000 |
 | 13 July 1676 | 118R, 119L | 1,652 | 348 | 338 | 4 (+ 6 lost) | 31 | 0.911 |
-| 17 July 1676 | 120L (upside down), 119R | 1,873 | 378 | 11 | 367 | 36 | 0.905 |
+| 17 July 1676 | 120L (upside down), 119R | 1,873 | 378 | 11 | 367 | 35 | 0.907 |
 | 19 July 1676 | 120R, 121L | 651 | 130 | 0 | 130 | 19 | 0.854 |
 
 Words are the words of the reading written in cipher; clear text is not counted. Every probable code, unread code and
-supplied letter is a hole. By that rule all six texts are under 95%, so they are marked "read in part". Most holes are
+supplied letter is a hole, unless a decipherment of the time gives the word. By that rule the two copies of 11 July are read, and the
+other four texts are under 95% and marked "read in part". Most holes are
 single letters that the writer left out or miswrote (*bring[e]n*, *umbg[e]b[e]n*).
 
 ## What is deciphered at the time
@@ -29,7 +30,8 @@ single letters that the writer left out or miswrote (*bring[e]n*, *umbg[e]b[e]n*
   decipherment (an estimate).
 - **17 July:** only the first eleven cipher words, 120L L02-L04: "Landskrona wurd gestern von einem großen Prahm und
   Schiffe starck beschoßen".
-- **10, 11 and 19 July:** nothing.
+- **11 July:** a clear copy on another leaf, 180R (last section).
+- **10 and 19 July:** nothing.
 - The letter of 8 July 1676 (113R-115L) has a complete decipherment. It is not transcribed here, but it is the source of
   some code values.
 
@@ -52,9 +54,9 @@ single letters that the writer left out or miswrote (*bring[e]n*, *umbg[e]b[e]n*
 
 ## Remaining gaps
 
-- Unread codes: 107, 114, 117 (twice), 159, 161, 226 (both copies of 11 July), 300 - blocker: open-codes. In 13 July,
+- Unread codes: 107, 114, 117 (twice), 159, 161, 300 - blocker: open-codes. In 13 July,
   119L L04, `117 74` stands under a faint "wirdt", so 117 may be *wir*; that does not fit 10 July, 115R L30.
-- 16 code values are from context and alphabetical order only and are marked [?word] - blocker: open-codes.
+- 13 code values are from context and alphabetical order only and are marked [?word] - blocker: open-codes.
 - The damaged edge of the letter of 13 July - blocker: illegible.
 - No second independent transcription.
 - Printed editions of the Scanian War letters were not searched.
@@ -85,3 +87,39 @@ single letters that the writer left out or miswrote (*bring[e]n*, *umbg[e]b[e]n*
 
 - Riksarkivet R0003389, images 00113-00121: https://sok.riksarkivet.se/bildvisning/R0003389_00115 and following.
 - `targets/fersen1677/`, issue #1566; issue #3202.
+
+## 25 Dec 2026: a postscript without date (181R), key unchanged
+
+Images saved by hand from the Riksarkivet site by Andrew Beling; none is filed here. Work by AI agents (Claude Opus) for Andrew
+Beling (ajbeling). Two transcriptions were made without sight of each other or of any decode, a third reader looked at the doubtful
+numbers, and the settled text and the key were hashed before the key was applied. Another agent counted the words again without seeing
+our count. No person has checked the numbers.
+
+- **The leaf:** image 181R, a German postscript to the King, "Datum ut in literis", with no date and no signature. The key is
+  Fersen's, so he is very probably the writer; the letter it belongs to has not been found. By its place in the volume it is of 1676,
+  after the letters of July.
+- **Count: 19 of 19 cipher words** (97 groups), by the key alone. The chancery wrote the words above the numbers, and every word agrees.
+- **What it says:** he has no more than 700 healthy foot in Malmö, half of them on watch; the spare houses are full of sick and
+  injured; food is so far used up that hardly any bread or beer can be bought.
+
+## 25 Dec 2026: the clear copy of the letter of 11 July (180R)
+
+Image 180R is a clear copy of this letter made at the time, in German and without cipher (`contemporary_decipherment_0711.txt`). The reading of
+both cipher copies is Gustav Fagerlind's; the clear copy only closes its holes.
+
+| text | cipher words | by the key as it was | + the clear copy |
+|---|---|---|---|
+| 11 July, 116R | 143 | 123 | 143 |
+| 11 July, duplicate, 117R | 143 | 131 | 143 |
+
+- **How it was checked:** the clear copy was transcribed twice, apart. An agent that did not make this count also finds 143 of 143 for each copy;
+  by the key it counts 131 and 134, because it takes *Sturm*, *Obrist* and words short of one letter (*Teutsch*, *Offiziern*, *thon*) as given by the
+  key. The table keeps the stricter rule of this file. No person has checked it.
+- **Code values:** 226 = *Helsingör* ("in Helsingöhr"), new. 135 = *Brandenburg* ("Brandenburgische Völker"), not *Braunschweig*, which was
+  probable in Kvant's key and not marked in the reading. 277 = *Obrist* ("der oberster Vick") and 349 = *Sturm*, now sure.
+- **135 in fersen1677:** it stands there once, in 5786 (371 L06), before 255 (*Lüneburg*, probable) and "undt Münster". Brandenburg fits
+  there too. That folder is not changed here.
+- **Not holes after all:** the cipher spells *Oerenstet* | *eine vocation*, *mainteniren* and *Vick* in full, so the supplied letters are taken out.
+  *solen* is *solten* in the clear copy.
+- **17 July:** *Obrist* Zitzen is closed by 277. In *Obrist[e]n* (twice) the *e* is still supplied.
+- All seven texts: 1,292 of 1,402 cipher words (92.2%).

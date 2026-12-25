@@ -1,6 +1,6 @@
 # Göran Sperling (Malmö) to Charles XI, November 1678 - June 1679: an alphabetical syllabary of 1-358 (Riksarkivet R0003391; catalogue 5871, 5872, 5873, 5891, 5973, 5974)
 
-Status: read in part: 481 of 494 cipher words (97.4%); five of the six letters at 96.3% to 100%, catalogue 5973 at 49 of 52 (94.2%). Written up 22 Dec 2026 (docs/sperling1679.html).
+Status: read in part: 818 of 831 cipher words (98.4%) in fifteen letters; catalogue 5973 at 49 of 52 (94.2%), the others past the bar. The six catalogued letters: 481 of 494 (97.4%). Written up 22 Dec 2026 (docs/sperling1679.html).
 
 Catalogue 5871, 5872, 5873, 5891, 5973, 5974.
 
@@ -313,3 +313,52 @@ Files: `hand_images_2312/second_batch/`. Key v4 and all counts above unchanged.
 - **Confirmed by gloss, not applied:** 291 = *sl*, 132 = *få*, 215 = *mb*, 124 = *fl*, 74 = *bö*, 49 = *ac*, 240 = *ob*. **New:** 347 = *Helsingborg*, 367 = *cavalleriet*, 368 = *infanteriet* (by elimination). 59, 76, 73 and 208 stay open.
 - **00143L** is the end of 00142R, letter of 27 Jan 1679: 31 of 31 words with key v4; its last two passages repeat the glossed 00142L.
 - With 157L left out too, the test on 00142R and 00152R (158 groups) gives 0.6818 against 0.1825; computed after the fact.
+
+## 25 Dec 2026: nine more letters, 4 February to 23 June 1679, key v4 unchanged
+
+Images saved by hand from the Riksarkivet site by Andrew Beling; none is filed here. Work by AI agents (Claude Opus) for Andrew
+Beling (ajbeling). Two transcriptions were made without sight of each other or of any decode; differences were settled by the shape
+of the figures, and the settled text and the key were hashed before the key was applied. Another agent then divided and counted the
+words again from the numbers, the key and the images, without seeing our count; we took over its word division. No person has checked
+the numbers.
+
+| letter | leaves read | groups | cipher words | key alone | + confirmed values | + chancery's words | other copy |
+|---|---|---|---|---|---|---|---|
+| 4 February 1679 | R0003391 00154R-00155L | 32 | 11 | 11 | 11 | 11 | 00155R-00156L ("Dublet"), no words above; same numbers |
+| 12 February 1679, first page | R0003391 00156R, no words above; the end (00157L) is in hand_images_2312/ | 145 | 46 | 43 | 44 | 46 | 00157R (doublet), with the chancery's words above; same numbers |
+| 25 March 1679 | R0003391 00171R-00172L | 83 | 29 | 26 | 29 | 29 | 00170R-00171L, no words above; same numbers |
+| 28 April 1679 | R0003391 00185R (the end carries no cipher: 00193L, doublet) | 30 | 10 | 9 | 9 | 10 | 00192R-00193L ("Doublet"), no words above; same numbers |
+| 4 May 1679 | R0003391 00193R-00194L | 60 | 22 | 21 | 21 | 22 | none seen |
+| 5 May 1679 | R0003391 00189R-00190L | 86 | 27 | 26 | 27 | 27 | 00190R-00191L (doublet), no words above; same numbers |
+| 10 May 1679 | R0003391 00195R-00196L | 263 | 102 | 93 | 98 | 102 | 00194R-00195L (doublet), no words above |
+| 11 June 1679 | R0003391 00215R-00216L | 108 | 32 | 27 | 28 | 32 | none seen |
+| 23 June 1679 | R0003391 00220R-00222L | 180 | 58 | 52 | 53 | 58 | 00218R-00220L (doublet), no words above; 286 there for 268 |
+
+- **The counts.** "Key alone" is key v4 as filed. "+ confirmed values" adds the values that Brice Dudout's agents confirmed on 23 Dec from
+  period glosses on other leaves and did not apply (`hand_images_2312/second_batch/key_status.tsv`): 132 = *få*, 124 = *fl*, 74 =
+  *bö*, 347 = *Helsingborg*, 367 = *cavalleriet*, 291 = *sl*. The last column adds the words the chancery wrote above the numbers.
+- **Who read them before:** the chancery, in 1679. Kvant's agents used the glossed 00172L and 00194L for
+  the key (`glossed_attestations_v4.tsv`); Dudout's agents read the end of 12 February (00157L) and found its deciphered copy (00157R).
+- **12 February:** the first page, bare. The doublet 00157R has the same 145 numbers, with the chancery's words above. With 00157L in
+  `hand_images_2312/` the whole letter is read. Three words do not come from key v4 alone:
+  - *hvad*: 159.16 is *hv-d* in both copies; the *a* rests on the chancery's "hwadh". The first number is underlined on 00157R.
+  - *försuma*: 134.280.321.8; the chancery wrote "försumma", so 321 = *um*. Not in the key, not applied.
+  - *anslag*: 291 = *sl*, a value confirmed on 23 Dec; the chancery's "anslag" agrees.
+- **3 February, not added here:** the principal copy is 00153R-00154L, its first page deciphered by the chancery; the doublet is 00152R-00153L.
+  The chancery's words give 181 = *is* twice: "Isningen" over 181.232.29.21.111, and "1227 gemene friske", 1,227 healthy common
+  soldiers, for 138.217.231.127.181.186. Not in key v4, not applied, not counted.
+- **4 February:** 00155R is dated with a 4 written over a 5 or the reverse; both ends of the letter (00155L, 00156L) are signed 4 February.
+- **25 March:** the chancery wrote "denne dagarne" where the cipher has 74.231.83.136.34.231, with 74 = *bö* *bönedagarne*, "the prayer days".
+- **23 June, one figure:** on the bare copy the first number of 00219L line 9 was first copied as 36. A reader shown only that image,
+  with no decode, read 86, and the other copy (00221R) has a plain 86. 86 stands. On the same leaf 286 is a slip for 268 (*på*).
+- **Three figures settled by the other copy, after decoding:** 28 (*som*) on 00172L line 2, where the two readers had 18 and 28; 24 (under a
+  blot) and 154 (4 and 2 written over each other) on 00196L lines 8 and 9. The bare copies 00171L and 00195L have 28, 24 and 154
+  plainly. On 00196L three struck passages are put back, because 00195L has them in the line. With the other forms three words
+  fewer would be read by the key alone.
+- **Values the chancery's words give for numbers not in key v4, not applied:** 351 = *Carlshamn* (00196L), 356 = *provision* (00222L),
+  369 = *guarnizonen* (00222L), 204 = *lo* (*volontiers*, 00185R), 139 = *gg* (*hoosliggiandhe*, 00216L). 367 is glossed "ryttare" on 00196L,
+  *cavalleriet* on 00158L. The numbers 3-7, 371-407 and 520 that the key does not have stand in 11 and 23 June between or inside words and have no
+  word above them: very probably nulls.
+- **Control:** key v4 against 1,000 shuffles of its own values on the bare copies of 4 February, 25 March, 28 April, 5 and 10 May and 23 June:
+  no shuffle reaches it (z 4.7 to 11.1).
+- No cipher on 00170R, 00184-00185L, 00193L, 00194R, 00214-00215, 00218L and 00222R.
