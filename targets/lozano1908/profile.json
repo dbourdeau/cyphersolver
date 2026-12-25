@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "lozano1908",
- "title": "Lieutenant Leovigildo A. Lozano, Parral and Santa Bárbara, to the commander of the 2nd Military Zone, 27 to 30 June 1908 (Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710): two-figure cipher, decoded, not read; test failed",
+ "title": "Lieutenant Leovigildo A. Lozano, Parral and Santa Bárbara, to the commander of the 2nd Military Zone, 27 to 30 June 1908 (Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710): two-figure cipher, read in part (18 of 23 cipher words over the four telegrams)",
  "documents": [
   {
    "id": "t1",
@@ -10,9 +10,9 @@
    "date": "27 June 1908, 10.05 a.m.",
    "year": 1908,
    "country": "Mexico",
-   "route": "Parral and Santa Bárbara, Chihuahua -> Chihuahua",
+   "route": "Parral, Chihuahua -> Chihuahua",
    "places": {
-    "from": "Parral and Santa Bárbara, Chihuahua",
+    "from": "Parral",
     "to": "Chihuahua"
    },
    "language": "Spanish",
@@ -40,14 +40,14 @@
   },
   {
    "id": "t2",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710, PDF p. 23",
    "date": "27 June 1908, evening",
    "year": 1908,
    "country": "Mexico",
-   "route": "Parral and Santa Bárbara, Chihuahua -> Chihuahua",
+   "route": "Parral, Chihuahua -> Chihuahua",
    "places": {
-    "from": "Parral and Santa Bárbara, Chihuahua",
+    "from": "Parral",
     "to": "Chihuahua"
    },
    "language": "Spanish",
@@ -75,14 +75,14 @@
   },
   {
    "id": "t3",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710, PDF p. 26",
    "date": "29 June 1908, 6.15 p.m.",
    "year": 1908,
    "country": "Mexico",
-   "route": "Parral and Santa Bárbara, Chihuahua -> Chihuahua",
+   "route": "Santa Bárbara, Chihuahua -> Chihuahua",
    "places": {
-    "from": "Parral and Santa Bárbara, Chihuahua",
+    "from": "Santa Bárbara",
     "to": "Chihuahua"
    },
    "language": "Spanish",
@@ -110,14 +110,14 @@
   },
   {
    "id": "t4",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710, PDF p. 30",
    "date": "30 June 1908, 11 a.m.",
    "year": 1908,
    "country": "Mexico",
-   "route": "Parral and Santa Bárbara, Chihuahua -> Chihuahua",
+   "route": "Santa Bárbara, Chihuahua -> Chihuahua",
    "places": {
-    "from": "Parral and Santa Bárbara, Chihuahua",
+    "from": "Santa Bárbara",
     "to": "Chihuahua"
    },
    "language": "Spanish",
@@ -148,7 +148,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Units 0, 9, 8 ... 2 stand for a, b, c, d, e, f, g, h, i when the tens figure is 1, 2 or 3; units 8 to 1 for l, ll, m, n, ñ, o, p, q and unit 9 for r when it is 4, 5 or 6; units 8 to 2 for s, t, u, v, x, y, z when it is 7, 8 or 9. 70 = r breaks the table.",
+  "summary": "A table of three rows of ten cells, each row with three tens figures (homophones), the unit naming the cell, counted 0, 9, 8 ... 1: tens 1-3 a b c d e f g h i j; tens 4-6 (cell 0 unseen) r l ll m n ñ o p q; tens 7-9 r (70) (9 unseen, rr in Noriega's table) s t u v x y z (1 unseen). Noriega's telegrams of 10 July 1908 in the same file (noriega1908) use the same table numbered another way; it gives 76 of the 79 values of this key and 70 = r.",
   "symbol_kind": "digits",
   "word_division": "none",
   "distinct_symbols": 42,
@@ -186,7 +186,7 @@
    "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -216,21 +216,65 @@
    "kind": "verification",
    "what": "Second transcription from the scans alone by the same model: 139 of 139 groups agree.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Ballesteros's key (ballesteros1908, same file, numbers 1-65) tried: it cannot be Lozano's, whose numbers run 10-98 with 67, 69, 70 ... Noriega's key (noriega1908, same file) is a three-row table of the same alphabet; 120 numberings of its rows and cells scored on t1-t3 with es-modern without spaces: best -3.218 per letter, next -5.714 (margin 2.496). It gives 76 of the 79 values of key.tsv, none different, and 70 = r; 49/59/69 fall on a cell empty in Noriega's table. verification/sibling_table.py, sibling_table_out.txt.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out telegram t4 decoded with Noriega's table as renumbered on t1-t3 (not with Lozano's key): seincorporounoficialveintiuiotropa, every one of 34 groups on a cell attested in Noriega's own text. Strict words 5 of 6 (se, incorporo, un, oficial, tropa; veintiuno has 22 for n). Not a pre-registered test: t4 had been decoded before; the key used was not built from it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Looked for more Lozano telegrams or clear copies: every page of exp. 14710 not assigned to a target (1, 8, 18, 24-25, 27, 31, 36-39, 43, 49-50, 53, 60, 64, 73-79, 85, 87, 90-96, 98, 103-108, 110-113, 115-118) viewed: all clear telegrams or letters of other senders, none from Parral or Santa Bárbara, no decipherment of Lozano's numbers. Covers of neighbouring expedientes 14700-14703, 14705, 14706, 14709, 14711-14720 opened: none is Chihuahua 1908 (14708, 262 MB, not opened). Memórica search (Lozano Parral 1908, Leovigildo Lozano, Telegramas en clave 1908 Chihuahua, Santa Bárbara Chihuahua 1908 telegrama): nothing relevant.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Every hole retried with the table: 56 (m) for u, 42 (p) for i, 54 (ñ) for o, 38 (c) for e, 22 (i) for n; no cell of the table gives sense and the key is a rebuild, so the one-digit rule does not apply: they stay holes. Recount by the strict rule: 18 of 23 cipher words; t2, t3, t4 read under the short-text floor, t1 decoded, not read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Claims review of the write-up applied (11 findings): the figure of record stays 18 of 23 over all four telegrams, t1 counted and not read (maintainer decision); Brice Dudout credited for the solution; the t4 label says it was the test telegram (3 of 6 at the test); the 76 of 79 values qualified (32 seen in the telegrams, 44 from the table's order); unused cells listed; one date (24 Dec 2026) for the read-in-part state.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
-  "method": "not solved",
-  "method_basis": "Proposed key, not validated: the held-out test failed. An annealing run on a table model failed to solve the telegrams but printed 'recibi orden de' in the second one. From that phrase the rest was worked out by hand (*regresar*, *mi destino*, *mañana temprano salgo*), then checked on the first and third.",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key worked out by hand from Lozano's telegrams (an annealing run on a table model printed 'recibi orden de' in the second; regresar, mi destino, mañana temprano salgo followed). On 24 Dec 2026 the escalation pass found that Noriega's key (noriega1908, same file, built and tested on Noriega's own telegrams) is the same table numbered another way: of 120 ways to number its rows and cells, the one that scores best on Lozano's t1-t3 gives 76 of the 79 values of this key, none different (32 of them seen in the telegrams, 70 included; the other 44 follow from the table's order), and 70 = r; the held-out telegram t4 decodes the same with it, every one of its 34 groups on a cell attested in Noriega's text.",
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.696,
+  "fraction_read": 0.783,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
-   "matched control"
+   "matched control",
+   "key confirms"
   ],
   "validation": {
    "date": "2026-12-22",
@@ -247,15 +291,31 @@
    },
    {
     "who": "dudout",
-    "role": "transcription",
-    "note": "Transcription, with a proposed key that failed its test, made with a Claude agent (Opus 5.6).",
+    "role": "solution",
+    "note": "Transcription, key (own test failed; borne out 24 Dec 2026 by Noriega's table), readings and test, made with an AI agent",
     "date": "2026-12-22"
    }
   ],
   "gaps": [
    {
-    "item": "7 words carry a slip or a letter restored by sense (in braces in the readings)",
-    "blocker": "workable"
+    "item": "llegué, sin, novedad (t1)",
+    "blocker": "no-key-material",
+    "detail": "One wrong number each (56 for u, 42 for i, 54 for o) on the received form; the sender's draft is not in the file; t1 is decoded, not read."
+   },
+   {
+    "item": "regresar (t2)",
+    "blocker": "no-key-material",
+    "detail": "38 (c) where e is wanted; the sender's draft is not in the file."
+   },
+   {
+    "item": "veintiuno (t4)",
+    "blocker": "no-key-material",
+    "detail": "22 (i) where n is wanted; the sender's draft is not in the file."
+   },
+   {
+    "item": "cells 40/50/60, 71/81/91, 79/89/99",
+    "blocker": "too-short",
+    "detail": "Never used in the four telegrams; 79/89/99 would be rr by Noriega's table; the other two are empty in both tables."
    }
   ],
   "texts": [
@@ -270,10 +330,10 @@
     "state": "decoded, not read",
     "read_share": 0.4,
     "cipher_words": 5,
-    "holes": 0,
+    "holes": 3,
     "cipher_markup": "⟦⟧",
     "summary": "He has arrived with the detachment.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Three of five cipher words have a wrong number (56 for u in llegué, 42 for i in sin, 54 for o in novedad): below the short-text floor: decoded, not read; its 2 of 5 are in the 18 of 23. Second transcription blind, by the same model."
    },
    {
     "doc": "t2",
@@ -283,13 +343,21 @@
     "reading": "texts/t2_reading.md",
     "translation": "texts/t2_translation.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read",
     "read_share": 0.875,
     "cipher_words": 8,
-    "holes": 0,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "He has the order to return to his post and leaves early the next day.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Second transcription blind, by the same model. Read under the short-text floor (under 40 cipher words, at most 2 holes): 1 hole.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "escalation pass of this project (AI agent); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Two plain sentences; regresar has one wrong number (38 for e)."
+    }
    },
    {
     "doc": "t3",
@@ -299,32 +367,49 @@
     "reading": "texts/t3_reading.md",
     "translation": "texts/t3_translation.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read",
     "read_share": 1.0,
     "cipher_words": 4,
     "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "He acknowledges a message.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Second transcription blind, by the same model.",
+    "reading_review": {
+     "grade": "A",
+     "by": "escalation pass of this project (AI agent); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "One plain sentence; every letter from the key."
+    }
    },
    {
     "doc": "t4",
-    "label": "Santa Bárbara no. 2, PDF p. 30 (held out)",
+    "label": "Santa Bárbara no. 2, PDF p. 30 (the test telegram; the test gave 3 of 6)",
     "transcription": "transcription.txt",
     "decryption": "texts/t4_decryption.txt",
     "reading": "texts/t4_reading.md",
     "translation": "texts/t4_translation.md",
     "language": "es",
-    "state": "decoded, not read",
-    "read_share": 0.5,
+    "state": "read",
+    "read_share": 0.833,
     "cipher_words": 6,
-    "holes": 0,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "One officer and 21 men have joined.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Second transcription blind, by the same model. Read under the short-text floor (under 40 cipher words, at most 2 holes): 1 hole.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "escalation pass of this project (AI agent); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "One plain sentence; veintiuno has one wrong number (22 where n is wanted)."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository. The scans are linked."
+  "notes": "No image in the repository. The scans are linked.",
+  "key_evidence": "Sibling table: Noriega's key of 10 July 1908 (targets/noriega1908/key.tsv, its own held-out test passed), renumbered, gives 76 of 79 values and 70 = r; verification/sibling_table.py. The cell r of tens 4-6 (49, 59, 69) is empty in Noriega's table and rests on Lozano's t2 and t3 only.",
+  "fraction_read_source": "Strict count, 24 Dec 2026: 18 of 23 cipher words over the four telegrams, the figure of record, t1 counted; 16 of 18 over the three read ones (t2 7/8, t3 4/4, t4 5/6, each read under the short-text floor); t1 2/5, decoded, not read. A word with a wrong number is a hole (the key is a rebuild, so the one-digit rule does not apply). Before this pass: 16 of 23 (0.696), with incorporo and tropa holes."
  }
 }
