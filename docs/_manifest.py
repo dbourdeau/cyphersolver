@@ -5331,6 +5331,11 @@ PAGES = [
          blurb='Ten telegrams of the Ministry of War during the Palomas rising (SEDENA XI/481.4/14710; catalogue 11488): troops to Casas Grandes, cartridges by rail, a report of a thousand men attacking Ciudad Ju&aacute;rez that the ministry does not believe. Key recovered from the ciphertext alone; a pencil decipherment on one telegram agrees on all 46 letter numbers. 149 of 180 word places read. Contributed by William L. L. Williams V.',
          quote='&ldquo;que esta Secretar&iacute;a cree inveros&iacute;mil&rdquo;',
          rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key, reading and translation by William L. L. Williams V with Anthropic Claude (PR #3158)'),
+    dict(slug='lozano1908', footer_date='December 2026', label='Lozano to the 2nd Military Zone 1908', year='27&ndash;30 June 1908', y=1908.49, place='Parral and Santa B&aacute;rbara &rarr; the 2nd Military Zone', st='partial', stt='key recovered from the ciphertext alone',
+         title='Lieutenant Leovigildo A. Lozano to the commander of the 2nd Military Zone, 27&ndash;30 June 1908',
+         blurb='Four short telegrams from Parral and Santa B&aacute;rbara (SEDENA XI/481.4/14710; catalogue 11492): Lozano has arrived with his detachment, is ordered back to his post, and an officer and twenty-one men have joined him. A table of letters by tens and units, recovered from the ciphertext alone; its own test failed, but Zen&oacute;n Noriega&rsquo;s table in the same file, renumbered, gives 76 of its 79 values. 16 of 18 words sure in the three telegrams counted. Transcription and proposed key by Brice Dudout.',
+         quote='&ldquo;se incorporo un oficial veintiuno tropa&rdquo;',
+         rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, proposed key, readings and translation by Brice Dudout with Claude Opus 5.6 agents (PR #3210)'),
     dict(slug='mazfouquet1652', footer_date='December 2026', label='Mazarin to the abb&eacute; Fouquet 1652', year='5 January 1652', y=1652.01, place='Epernay &rarr; Paris', st='partial', stt='key from adjacent plaintext',
          title='Cardinal Mazarin to the abb&eacute; Fouquet, Epernay, 5 January 1652',
          blurb='The passages an old hand left in cipher in a letter from Mazarin on his way back from exile (BnF fr. 23202, f. 23): he will cross the Seine at M&eacute;ry, and writes from Epernay on 5 January. Ch&eacute;ruel had the place and date from another copy, and Tomokiyo had the table. 48 of 52 words sure. Contributed by Brice Dudout.',
@@ -7191,6 +7196,7 @@ IMAGES['mazfouquet1652'] = ('mazfouquet1652_snip.jpg', 'The end of the letter, f
 IMAGES['molinari1765'] = ('molinari1765_f364r.jpg', 'Image 00364 right, 7 July 1770: the clerk wrote &ldquo;manque d&rsquo;autorit&eacute;&rdquo;, the last row of digits says &ldquo;a toute l&rsquo;autorit&eacute;&rdquo;', 'Riksarkivet, Stockholm, SE/RA/2119/2119.7/2 (R0003585), image 00364, via the Riksarkivet IIIF service')
 IMAGES['celsing1763'] = ('celsing1763_177.jpg', 'The top of image 177: unbroken rows of digits, with the clerk&rsquo;s words above them', 'Riksarkivet, Stockholm, SE/RA/2119/2119.1/I/11/43 (R0003897), image 00177, via the Riksarkivet IIIF service')
 IMAGES['oxenstierna1635'] = ('oxenstierna1635_f133r.jpg', 'Where the cipher begins, on the first page of the letter of 12 February 1635', 'Riksarkivet, Stockholm, SE/RA/1133/1133.08/~/13 (R0001378), image 00133, via the Riksarkivet IIIF service')
+IMAGES['lozano1908'] = None
 IMAGES['nauplion1825'] = None
 IMAGES['noriega1908'] = None
 IMAGES['oransaxony1561oct'] = None
