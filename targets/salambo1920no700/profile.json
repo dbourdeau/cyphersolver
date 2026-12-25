@@ -35,7 +35,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=98",
         "image_quality": "good",
-        "notes": "117 five-letter groups (584 received letters + 1 '?' on geue? = 585 cells) + two 5-char missing-group gaps at exact group boundaries (offsets 280 and 540) = 595 cells."
+        "notes": "117 five-letter groups (584 received letters + 1 '?' on geue? = 585 cells) + two 5-char missing-group gaps at exact group boundaries (offsets 295 and 540) = 595 cells."
       }
     }
   ],
@@ -73,7 +73,7 @@
       "sibling key"
     ],
     "attack": "sibling key",
-    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed cryptanalysis; AI agent transcribed Torun 5064 from WBH PDF part 5 pp. 98-99, aligned two 5-char missing-group gaps under unchanged frozen SALAMBO Key 79 (targets/chicherin1920no7423/key.json), and ran both fixed-mask (5,000 trials) and equal-budget 2-gap (100 trials) non-circular controls.",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed cryptanalysis; AI agent transcribed Torun 5064 from WBH PDF part 5 pp. 98-99, aligned two 5-char missing-group gaps under unchanged frozen SALAMBO Key 79 (targets/chicherin1920no7423/key.json, ajbeling, 2026-12-12), measured whole-word alignment, and ran both fixed-mask (5,000 trials) and equal-budget 2-gap (100 trials) non-circular controls.",
     "models": [
       "Gemini"
     ],
@@ -98,7 +98,7 @@
       "technique": [
         "key matching"
       ],
-      "what": "Applied unchanged frozen 25-column SALAMBO Key 79 (targets/chicherin1920no7423/key.json) with two 5-char group-boundary gaps (offsets 280 and 540), recovering coherent Russian prose across Rows 8-24 on organizing a Russian technical book publishing house and technical library in Germany.",
+      "what": "Applied unchanged frozen 25-column SALAMBO Key 79 (targets/chicherin1920no7423/key.json, ajbeling, 2026-12-12) with two 5-char group-boundary gaps (after group 59 at offset 295 and after group 108 at offset 540), recovering 15/61 exact whole words (46 holes) across Rows 1-24 on organizing a Russian technical book publishing house and technical library in Germany.",
       "result": "worked"
     },
     {
@@ -107,7 +107,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Verified non-circular fixed-mask 5,000-trial control (z=+7.00, 0/5000 ties) AND equal-budget 100-trial 2-gap search null (z=+7.40, 0/100 ties) plus docs/_replay.py --check.",
+      "what": "Verified non-circular fixed-mask 5,000-trial control (z=+7.64, 0/5000 ties) AND equal-budget 100-trial 2-gap search null (z=+7.40, 0/100 ties) plus docs/_replay.py --check.",
       "result": "worked"
     }
   ],
@@ -116,15 +116,14 @@
     "key": "recovered",
     "first_break": false,
     "method": "read with known key",
-    "method_basis": "Applied unchanged frozen 25-column SALAMBO Key 79 (targets/chicherin1920no7423/key.json) with two 5-char group-boundary gaps (offsets 280 and 540).",
+    "method_basis": "Applied unchanged frozen 25-column SALAMBO Key 79 (targets/chicherin1920no7423/key.json, ajbeling, 2026-12-12) with two 5-char group-boundary gaps (offsets 295 and 540); measured 15/61 exact whole words (46 holes).",
     "key_file": "key.json",
     "contribution": [
-      "transcription",
-      "key recovered"
+      "transcription"
     ],
-    "fraction_read": 0.65,
-    "fraction_read_method": "estimated",
-    "fraction_read_unit": "tokens",
+    "fraction_read": 0.245902,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
     "verification": [
       "statistical test"
     ],
@@ -135,25 +134,33 @@
       "tokens": 584,
       "types": 26,
       "tokens_per_type": 22.462,
-      "score": 0.32343,
+      "score": 0.33566,
       "nulls": {
         "random_key": {
           "n": 5000,
-          "mean": 0.21703,
-          "sd": 0.01521,
-          "z": 7.0,
+          "mean": 0.21758,
+          "sd": 0.01545,
+          "z": 7.64,
           "p": 0.0
         }
       },
       "verdict": "pass",
-      "notes": "Fixed-mask 5,000-trial control: z=+7.00 (0/5000 ties). Equal-budget 100-trial 2-gap search null: z=+7.40 (0/100 ties)."
+      "notes": "Fixed-mask 5,000-trial control: obs=0.33566 vs null=0.21758+/-0.01545, z=+7.64 (0/5000 ties). Equal-budget 100-trial 2-gap search null: z=+7.40 (0/100 ties)."
     },
     "texts": [
       {
         "doc": "6638",
         "label": "Kopp to Chicherin, SALAMBO radiogram no. 700 (9 December 1920)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian in Latin transliteration",
         "state": "read in part",
-        "summary": "Unchanged frozen 25-column SALAMBO Key 79 with two 5-char group-boundary gaps (offsets 280, 540) recovers Russian diplomatic prose across Rows 8-24 on organizing a Russian technical book publishing house and technical library in Germany."
+        "read_share": 0.245902,
+        "cipher_words": 61,
+        "holes": 46,
+        "summary": "Unchanged frozen 25-column SALAMBO Key 79 with two 5-char group-boundary gaps (offsets 295, 540) recovers 15/61 exact whole words (46 holes) of Russian diplomatic prose on organizing a Russian technical book publishing house and technical library in Germany."
       }
     ],
     "credits": [
@@ -161,7 +168,13 @@
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-25",
-        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini); applied unchanged frozen SALAMBO Key 79 from targets/chicherin1920no7423/key.json."
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini); transcribed Cat. 6638, aligned gaps, and produced reading and translation."
+      },
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "date": "2026-12-12",
+        "note": "SALAMBO Key 79 from targets/chicherin1920no7423."
       }
     ]
   }

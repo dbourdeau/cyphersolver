@@ -1,34 +1,40 @@
 """Deterministic replay for Viktor Kopp SALAMBO radiogram no. 700 (9 Dec 1920, Cat. #6638).
 
 Applies unchanged frozen 25-column SALAMBO Key 79 (targets/chicherin1920no7423/key.json)
-with two 5-character missing-group gaps inserted at exact group boundaries (after group 56
-at offset 280 and after group 108 at offset 540) to restore the declared 595-cell grid.
+with two 5-character missing-group gaps inserted at exact group boundaries (after group 59
+at offset 295 and after group 108 at offset 540) to restore the declared 595-cell grid.
 """
+from collections import Counter
 from pathlib import Path
+import csv
 import json
+import re
 import sys
 
 HERE = Path(__file__).resolve().parent
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = {
-    "key": "key.json (unchanged frozen SALAMBO Key 79 from targets/chicherin1920no7423)",
+    "key": "key.json",
     "transcription": "ciphertext.txt",
     "reading": "reading.md",
 }
 
 
+def text(name):
+    return (HERE / name).read_text(encoding="utf-8")
+
+
 def build_stream():
-    key = json.loads((HERE / "key.json").read_text(encoding="utf-8"))
+    key = json.loads(text("key.json"))
     raw = "".join(
         c
-        for line in (HERE / "ciphertext.txt").read_text(encoding="utf-8").splitlines()
+        for line in text("ciphertext.txt").splitlines()
         if not line.startswith("#")
         for c in line.lower()
         if c.isalpha() or c == "?"
     )
     assert len(raw) == 585, len(raw)
-    # Insert gaps in descending offset order
     s = raw
     for gap in sorted(key["gap_insertions"], key=lambda g: g["wire_offset"], reverse=True):
         off = gap["wire_offset"]
@@ -67,27 +73,64 @@ def load_grid(write=False):
     return rows
 
 
-def mechanical():
+def measure():
     rows = load_grid()
-    pos = 1
-    for i, row in enumerate(rows, 1):
-        units = [(str(pos + j), ch) for j, ch in enumerate(row) if ch != "?"]
-        pos += len(row)
-        if units:
-            yield f"row_{i:02d}", [units]
+    grid = "".join(rows)
+    arows = list(csv.DictReader(text("alignment.tsv").splitlines(), delimiter="\t"))
+    offset = 0
+    counts = Counter()
+    for row in arows:
+        raw, status = row["received"], row["status"]
+        assert int(row["offset"]) == offset
+        assert grid[offset : offset + len(raw)] == raw
+        offset += len(raw)
+        marked = row["letters"]
+        clean = re.sub(r"[\[\]]", "", marked)
+        if status == "marker":
+            assert clean == "x"
+        elif status == "doubtful":
+            assert marked == "[…]"
+        elif status == "corrected":
+            assert "[" in marked and "]" in marked
+        else:
+            assert status == "exact" and raw == marked and "[" not in marked and "?" not in raw
+        counts[status] += 1
+    assert offset == len(grid)
+    outcome = json.loads(text("profile.json"))["outcome"]
+    entry, = outcome["texts"]
+    holes = counts["corrected"] + counts["doubtful"]
+    total = counts["exact"] + holes
+    assert (entry["cipher_words"], entry["holes"]) == (total, holes)
+    assert entry["read_share"] == outcome["fraction_read"] == round(counts["exact"] / total, 6)
+    return arows, counts
+
+
+def mechanical():
+    for row in measure()[0]:
+        if row["status"] != "marker":
+            i = int(row["offset"])
+            yield str(i), [[(str(i + j + 1), (None if sign == "?" else sign)) for j, sign in enumerate(row["received"])]]
 
 
 def reading():
-    rows = load_grid()
-    out = {}
-    for i, row in enumerate(rows, 1):
-        s = "".join(ch for ch in row if ch != "?")
-        if s:
-            out[f"row_{i:02d}"] = s
-    return out
+    result = {}
+    for row in measure()[0]:
+        if row["status"] == "marker":
+            continue
+        if row["status"] == "doubtful":
+            parts = [p for p in row["received"].split("?") if p]
+            result[row["offset"]] = " ".join("[…]" for _ in parts) if parts else "[…]"
+        else:
+            result[row["offset"]] = row["letters"]
+    return result
 
 
 if __name__ == "__main__":
-    rows = load_grid(write="--write" in sys.argv)
-    known = sum(ch != "?" for r in rows for ch in r)
-    print(f"salambo1920no700: {len(rows)} rows, {known}/595 non-gap cells replayed.")
+    if "--write" in sys.argv:
+        load_grid(write=True)
+    _, counts = measure()
+    total = counts["exact"] + counts["corrected"] + counts["doubtful"]
+    print(
+        f"salambo1920no700: 595 cells replayed. {counts['exact']}/{total} exact whole words, "
+        f"{counts['corrected']} corrected, {counts['doubtful']} doubtful, {counts['marker']} markers."
+    )
