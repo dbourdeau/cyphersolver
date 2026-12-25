@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare blind_transcription.txt with ../transcription/f*.txt, sign by sign.
+"""Compare blind_transcription.txt with before_2026-12-25/transcription/f*.txt, sign by sign.
 usage (from this folder): python compare.py > comparison.txt
 Clear text in brackets is left out. A leading ~ (damaged) is dropped on both sides; holes count as no sign.
 Alignment is by line. The one line shift is declared here: on f. 57v the first transcription gives the signature its
@@ -18,7 +18,7 @@ for l in open(os.path.join(H, 'blind_transcription.txt'), encoding='utf8'):
 T = [0]*5
 for p in B:
     A = {}
-    for l in open(os.path.join(H, '..', 'transcription', f'f{p}.txt'), encoding='utf8'):
+    for l in open(os.path.join(H, 'before_2026-12-25', 'transcription', f'f{p}.txt'), encoding='utf8'):
         n, x = l.rstrip('\n').split('\t'); A[int(n)] = toks(x)
     c = [0]*5
     for n in sorted(set(A) | set(B[p])):

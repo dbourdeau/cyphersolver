@@ -1,6 +1,6 @@
 # Giovanni, cardinal Salviati → Not established, 16 October 1525, BnF Français 2933
 
-Status: read in part, open avenues (22 Dec 2026: 874 of 956 cipher words sure, 91.4%, ff. 54r-57v, with George Lasry's key, extended by Brice Dudout; the added values await George Lasry's yes or no). Key and first reading by George Lasry, presented on docs/salviati1525.html.
+Status: read in part, open avenues (25 Dec 2026: 876 of 956 cipher words sure, 91.6%, ff. 54r-57v; 874 on 22 Dec 2026; with George Lasry's key, extended by Brice Dudout; the added values await George Lasry's yes or no). Key and first reading by George Lasry, presented on docs/salviati1525.html.
 
 **24 Oct 2026, DECODE check** (Claude Opus 5.5): George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 2933): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.
 
@@ -157,7 +157,7 @@ eight pages as shape labels and the extension of his key. His report (`lasry/`) 
 ## Remaining gaps
 
 - Code signs KK.1, KK.6, PP.10, SS.2, SS.3, GG.3, VV.13 - blocker: open-codes; the context does not fix the name.
-- Signs without a value or unclear, and the {probable} words - blocker: workable; second transcriptions are done for all eight pages (f. 56r 0.971; the other seven 0.987, 23 Dec 2026, KubaFracek, `verification_kubafracek/`). The 14 corrections are not yet in the main files. `mx` (value bb by context) should be checked: reader B saw a distinct sign.
+- Signs without a value or unclear, and the {probable} words - blocker: workable; second transcriptions are done for all eight pages (f. 56r 0.971; the other seven 0.987, 23 Dec 2026, KubaFracek, `verification_kubafracek/`). The 14 corrections are in the main files since 25 Dec 2026. `mx` (value bb by context) should be checked: reader B saw a distinct sign.
 - Paper lost or stained (among others f. 56r l. 10-12) - blocker: illegible.
 - Values by grid or by context, and the three sign corrections above - blocker: workable; await George Lasry's yes or no.
 
@@ -229,3 +229,36 @@ in all its places, with an Italian letter model (`it-cinquecento`, order 4). Ran
 **Still open.** The code signs KK.1, KK.6, PP.10, SS.2, SS.3, GG.3 and VV.13: both readings see the same shapes, except the blotted mark
 on f. 54v l. 2, which may or may not be KK.6. No evidence outside the sense was found. Also `pq`, the 3-shape and the plain A of f. 54r l. 6. The gap
 "blind second transcription of the other pages" is done; what is left behind the probable words is lost paper, codes and the writer's slips.
+
+## The 14 corrections taken into the main files (2026-12-25)
+
+By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek), at the maintainers' request on PR #3512. The key
+is George Lasry's, extended by Brice Dudout, and is not changed; no value that awaits George Lasry's answer is touched. No human
+palaeographer has checked this.
+
+- **Images.** All 14 places were looked at once more on the BnF images, with the reading known. None speaks against its correction. The
+  least certain is f. 55r l. 11: only the start of a flat mark is seen over the m, then a flaw of the scan (`~em.2`).
+- **Files.** `transcription/` now equals `verification_kubafracek/transcription_v2.txt` (14 corrections in 13 lines); `decryption.txt` is
+  rebuilt with `decode.py`; the words are changed in `reading_it.md` and `translation_en.md`. The files as they were are in
+  `verification_kubafracek/before_2026-12-25/`, and `compare.py`, `make_v2.py` and `count_words.py` now read that copy, so the figures of
+  23 Dec 2026 still come out. The seven transcription files other than f. 56r had the hashes of `FREEZE.txt` until now; that copy still has them.
+- **Words.** Now sure: *d'epso*, *Desidera*, *n'è*, *sospetti*. No longer sure: {possessione} (f. 57r l. 9) and {diudicata} (f. 57r l. 12).
+  Changed: *discorso*, *da Reggio*, {sigillata}, which stays probable because its end is lost.
+- **Count** (`count.py`; old and new side by side in `verification_kubafracek/check_main_update.txt`):
+
+| page | cipher words | sure | {probable} | [restored] | [?] | strict |
+|---|---|---|---|---|---|---|
+| f54r | 112 | 103 | 6 | 0 | 3 | 92.0 % |
+| f54v | 137 | 120 | 11 | 1 | 5 | 87.6 % |
+| f55r | 138 | 129 | 7 | 0 | 2 | 93.5 % |
+| f55v | 109 | 97 | 8 | 0 | 4 | 89.0 % |
+| f56r | 120 | 115 | 4 | 0 | 1 | 95.8 % |
+| f56v | 92 | 84 | 4 | 0 | 4 | 91.3 % |
+| f57r | 150 | 140 | 6 | 0 | 4 | 93.3 % |
+| f57v | 98 | 88 | 6 | 0 | 4 | 89.8 % |
+| all | 956 | 876 | 52 | 1 | 27 | 91.6 % |
+
+- **Two words to know about.** *suo* (f. 55r l. 8) is still counted as sure, but its first sign is now `gg.3xdd`, which the key gives as so, so
+  `decryption.txt` prints "so o". Counted as probable it would make 875. Before *Borbona* (f. 55v l. 10) the null `xg.4` is now `xg.4d`,
+  which has no value in the key; the word itself is not affected.
+- The signs, counted by script, are now 2,849 with 165 labels (before: 2,848 and 163).

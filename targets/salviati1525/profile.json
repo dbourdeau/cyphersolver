@@ -19,7 +19,7 @@
     "source": "none known to the report or to our spot-check"
    },
    "length": {
-    "tokens": 2848,
+    "tokens": 2849,
     "unit": "symbols",
     "measured": false
    },
@@ -27,7 +27,7 @@
     "by": "mixed",
     "source": "George Lasry, BnF cipher research, 10 Oct 2026 (his report, ff. 54r-54v and part of f. 57v); all eight pages transcribed again as neutral shape labels by Claude Opus 5.6 for Brice Dudout, 22 Dec 2026 (transcription/)",
     "image_quality": "good",
-    "notes": "2848 cipher signs, 163 distinct labels, counted by script in transcription/*.txt (2026-12-22). One transcriber; blind second transcription of f. 56r agrees on 0.971 of signs. Lasry report counts 838 elements for his pages."
+    "notes": "2848 cipher signs, 163 distinct labels, counted by script in transcription/*.txt (2026-12-22); 2849 and 165 after 14 corrections (2026-12-25). One transcriber; blind second transcription of f. 56r agrees on 0.971 of signs. Lasry report counts 838 elements for his pages."
    }
   }
  ],
@@ -38,7 +38,7 @@
   ],
   "summary": "Syllabary: a base sign gives the consonant and a mark above it the vowel; single letters, doubled letters, and code signs (capital letter with a number) for words and names; null signs, mostly at the change between cipher and clear.",
   "symbol_kind": "letters and symbols",
-  "distinct_symbols": 163,
+  "distinct_symbols": 165,
   "diacritics": {
    "used": true,
    "note": "the mark above the base selects the vowel (1 2 7 5 3 = a e i o u for c r t m p; crosses and dots for the other series)"
@@ -79,7 +79,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-10-10",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -186,6 +186,12 @@
    ],
    "what": "Second reading of the shapes of ff. 54r-55v, 56v, 57r and 57v, hashed before the first transcription was opened (George Lasry's key picture had been seen): 2470 of 2503 signs agree (0.987). Of 31 differing places, settled on the images, the first transcription is right in 11, the second in 14, 2 are the same unknown sign, 4 are open. Of 54 probable words 4 become sure (Desidera, sospetti, d'epso, n'e), 49 stay, 1 is weaker; two sure words lose a sign. Grid and context values ranked against all values of equal length in every place: G 5 of 13 and C 10 of 19 at rank 1 (George Lasry's own L 40 of 46, L? 23 of 30). Key, reading and fraction_read unchanged; code signs still open. verification_kubafracek/. Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "The 14 corrections of 23 Dec 2026 taken into transcription/, decryption.txt, reading_it.md and translation_en.md at the maintainers' request (PR #3512), after one more look at each place on the images; none was dropped. Count: 876 of 956 cipher words sure, 52 probable, 1 restored, 27 not read (before: 874, 54, 1, 27). Key unchanged. The earlier files are kept in verification_kubafracek/before_2026-12-25/. Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -211,9 +217,9 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.914,
+  "fraction_read": 0.916,
   "fraction_read_method": "measured",
-  "fraction_read_source": "22 Dec 2026: reading_it.md, count.py: 874 sure of 956 cipher words (probable, restored and [?] count as unread; clear words left out). Second reader on f. 56r shapes only (0.971). Before: 0.758 on the deciphered passages of George Lasry's Readable text.",
+  "fraction_read_source": "25 Dec 2026: reading_it.md, count.py: 876 sure of 956 cipher words (probable, restored and [?] count as unread; clear words left out), after 14 corrections of the transcription. Second reader on all eight pages, shapes only (f. 56r 0.971, the others 0.987). 22 Dec 2026: 874 of 956. Before: 0.758 on the deciphered passages of George Lasry's Readable text.",
   "verification": [
    "independent verification"
   ],
@@ -285,9 +291,9 @@
     "translation": "translation_en.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.914,
+    "read_share": 0.916,
     "cipher_words": 956,
-    "holes": 82,
+    "holes": 80,
     "reading_review": {"grade": "B", "by": "PR review of #3256 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences in Italian and against the English: continuous diplomatic prose on the accord between the Pope and Charles V (Reggio and Modena, Milan, the marriages, the league). 874 of 956 cipher words sure, 54 probable, 1 restored, 27 unread; the holes break some clauses but not the argument. Signs not compared with the images by this reviewer."},
     "summary": "Salviati, legate in Spain, reports, to a recipient not established, on the terms of an accord between the Pope and Charles V: Reggio and Modena, Milan, marriages with the Pope's family, a defensive league, the archbishop of Toledo's cardinalate, and the breakdown of the French talks.",
     "note": "George Lasry's key, extended; every value graded in key.tsv. {word} = probable, [?] = not read. Blind second transcription of f. 56r: 0.971 sign agreement."
