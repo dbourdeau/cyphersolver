@@ -12,7 +12,7 @@ Les boîtes ont été posées sur des recadrages de travail privés (vue/chk*.pn
 - 9/3/1915 (1er formulaire), B03050087700 p. 5 (image 0225) → `img/p0225-0309a-rot90.png` ; 25/2/1915, B03050087600 p. 47 (image 0209)
   → `img/p0209-0225-rot90.png` ; 7/7/1915, B03050087700 p. 50 (image 0270) → `img/p0270-0707-rot90-median5.png` (filtre médian 5 : la
   numérisation est tramée ; le filtre enlève la trame sans toucher au tracé). Extraction `pdfimages -png`, 400 dpi natifs, rotation +90°.
-- Clé réciproque `cryptanalysis/c35/ns/key-rosamonde.json` (SPOF_2 : /Volumes/SPOF_2/Archives-Veille-cyber/wenmi/cryptanalysis/c35/ns/) et
+- Clé réciproque `cryptanalysis/c35/ns/key-rosamonde.json` (SPOF_2 : $WORK/c35/ns/) et
   table `laisaosang1915` (f. 1) : **inchangées**.
 
 ## Deux tranches (plus de 40 questions)

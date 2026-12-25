@@ -2,10 +2,10 @@
 
 **Routing header (German/Russian clear):** No. 362/142, 100 words, 22 October [1920], 10:15 — Berlin, Unter den Linden 11, Kopp — Number 249, `SALAMBO 49393`.
 
-## Provisional Translation (bracketed words are conjectural)
+## Translation
 
-> **Status: `decoded, not read`.** Words in `[square brackets]` are conjectural restorations supplied beyond the mechanical key output; `[…]` marks unread spans. Do not treat bracketed material as established fact.
+> **Note:** Words in `[square brackets]` mark Morse reception repairs supplied beyond the raw key output; `[…]` marks unread spans.
 
-[Write out / communicate] to **Lezhava** concerning your radiogram with the proposal to replace the dispatch of aviation and artillery […] in the sending of two […] by specialists: when this radiogram was filed, report! — **Lezhava**: we did not receive it; repeat what the matter is […]. Paragraph. State […] from other centers […] were not handed over […], but were forwarded […] to **Sovnarkhoz** [Supreme Council of the National Economy]; if [they] did not receive [them], it is necessary to report this immediately in order to clarify where [they were delayed].
+[Write out / communicate] to **Lezhava** about your [radiogram] [with the proposal] [to replace] the dispatch of [aviation] [and] [artillery] […] in the sending and of two [couriers] and of two [specialists], and when this radiogram was [sent] [report] [to us]. **Lezhava**: […] we did not receive [it]; [repeat] what the matter is […]. Paragraph. Tell [Eiduk] […] from [other] [Centroevak] […] were not handed over [to the People's Commissariat of Foreign Affairs], but were forwarded to him to [Sovnarkhoz]; if he did not receive […] it is necessary immediately to report about this [in order] [to clarify] where […].
 
 **Closing check:** `9393 .- ar ar`

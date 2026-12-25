@@ -6,9 +6,9 @@ the images, this brief and your own output folder. Do not decode, do not guess l
 from a key: record what is WRITTEN. No browser, no network, no rm.
 
 Images (full resolution, Koc University, CC BY-NC-ND, never copy them elsewhere):
-/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/mabeyn-yemen-1898/img/HPBK_<id>.jpg
+$WORK/img/HPBK_<id>.jpg
 Crop tool (coords in full-res pixels; writes to .../mabeyn-yemen-1898/v/<out>; then view the crop with Read):
-  python3 "/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/mabeyn-yemen-1898/scripts/crop.py" <id> x0 y0 x1 y1 <out.jpg> [maxdim]
+  python3 "$WORK/scripts/crop.py" <id> x0 y0 x1 y1 <out.jpg> [maxdim]
 Prefix your crop file names with your pass letter (e.g. A541_r1.jpg) to avoid clashes. Use crops of at most
 ~4 grid rows (or ~600 px tall) so the small glosses are legible; zoom tighter on doubtful cells.
 

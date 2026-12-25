@@ -54,6 +54,10 @@ All transcriptions and zoom checks were performed by AI sessions directed by Vik
 - SYM_L, SYM_O, SYM_N, 0 (`0003` L08/L13; `0011` L09/L18; `0021` L03) - read: pre-name and terminal Kurrent signs; checked: image, decode, second reader (`0003`); `SYM_L` precedes *Uggla* in both `0003` and `0011`, `SYM_O`/`0` precedes *Ranken* (*Sven Ranck*) in both `0011` and `0021`; left open as holes rather than guessed.
 - 197, 541, 109 (`0011`–`0012`), 370 540 301 and 200 129 (`0021`), 800 (`0001`–`0002`) - read: as transcribed; checked: image, decode, duplicate `0015` (for `0011`); unattested 3-digit codes left open as holes in the readings rather than forced into `key.tsv`. (109 is the exception: read as s in *Wes[terkiotland]*, `0011` L27, not a hole; Sperling's table has 109 = s, 20 Dec 2026.)
 
+## Three values from Sperling's table (24 Dec 2026)
+
+129 = å, 200 = null and 301 = null are taken from `targets/sperling1677/key.tsv` (rebuilt by Viktor Kvant from the chancery glosses of R0003390), all three marked sure there and absent from this key. Each occurs once, on 0021. `verify_replay.py` goes from 1242 to 1245 of 1298 groups. No word count changes and the frozen holdout files are untouched. Limit: the two tables differ at 128 (z here, å there), so 129 = å rests on Sperling's table alone. The rule was written down and hashed before the key was edited; the three values had been seen when the comparison was chosen.
+
 ## Remaining gaps
 
 - `0001–0002`: `Walfen` (for *Wallen*, L16) - blocker: illegible; curved top hook on `91`/`97` in the manuscript hand, kept as a hole
@@ -61,7 +65,7 @@ All transcriptions and zoom checks were performed by AI sessions directed by Vik
 - `0003`: `[SYM_L]` (L08 before *Ugkla*) and `[SYM_N]` (L13 terminal sign) - blocker: no-key-material; unattested pre-name/terminal Kurrent symbols
 - `0011–0012`: `197` (L01, contextually *Herr FeldMarschall*), `541` (`0012` L02, contextually *und*), and `[SYM_L]`/`[SYM_O]` (`0011` L09/L18 before *Uggla* and *Ranken*) - blocker: no-key-material; unattested sparse nomenclator/title signs with no surviving key table in MS `E 472` (`109`, formerly listed here, is read: s, from context in *Wes[terkiotland]* and confirmed by Sperling's table, 20 Dec 2026; not a hole)
 - `0011–0012`: 4 spine-fold gutter clips on `0012` (`d[i]strict` L01, `[a]n` L02, `aus[g]ang` L03, `[n]ötig` L05, `[üb]eral[l]` L06–07) - blocker: illegible; line-final digits physically clipped into the tight binding gutter of Uppsala UB MS `E 472`
-- `0021`: `370 540 301` (L04 after *han*), `200 129` (L12 before `-iuda`, contextually *påbiuda*), and `[0]` (L03 before *Ranken*) - blocker: no-key-material; unattested 3-digit codes/pre-name marker with no surviving key table
+- `0021`: `370 540` (L04 after *han*; the third code, 301, is a null in Sperling's table), `129-uiuda` (L12; with 129 = å the groups give *åuiuda*; *påbiuda* would need a missing p and u for b, so it stays a contextual guess and a hole), and `[0]` (L03 before *Ranken*) - blocker: no-key-material; no value for 370, 540 or the pre-name marker
 
 ## Escalation
 

@@ -1,0 +1,1 @@
+Puede utilizar **al Ing. Bonilla como** secretario consultor de Jefatura de Armas Juárez, a reserva de proporcionarle cargo mayor importancia. Salúdolo afectuosamente. El Gral. en Jefe, Francisco Villa.

@@ -1,6 +1,6 @@
 # Clave "Damasco" — tentative 2 : clés structurées (54 hypothèses fixes), sans escalade. Python pur. Usage : python3 -I damasco2.py run
 import sys,json,random
-sys.path.insert(0,'/Users/bdudout/Documents/cypher/dechiffrements-europe/clave-damasco-10815')
+sys.path.insert(0,'$WORK/clave-damasco-10815')
 import damasco as d
 ALPHA27='abcdefghijklmnopqrstuvwxyz'  # 27 positions : a..n, ñ(=n), o..z ; on replie ñ en n
 SP27=[ord(c)-97 for c in 'abcdefghijklmnnopqrstuvwxyz']  # a b c d e f g h i j k l m n ñ o p q r s t u v w x y z

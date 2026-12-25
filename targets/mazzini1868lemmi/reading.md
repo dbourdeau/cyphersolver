@@ -26,21 +26,21 @@ Se credete — Dio lo voglia — la cosa fattibile, usate — ho potenti ragioni
 
 ## messina1869: VMMMMXL, to the Committee of Messina, [Lugano], 4 December [1869] (pp. 254)
 
-[..] Bensì, prima di decidere ciò che è grave davvero, ho bisogno di dirvi: Che son *certo* del **seguir.**, etc. **italiano** (seguire italiano); ma a patto che **mot.** etc., (moto) sia **general.** etc., (generale) nell'**isola** (Isola). Che devo dunque chiedervi solenne risposta su questo: **######.** etc., — **mess.**, etc., (seguiranno Messinesi) sulla nuova **mot.**, etc. — **###.**, etc. (del moto Palermitano?) Se la risposta è affermativa, spingete allora gli **animi** (animi) anche **altrove** (altrove). [..] L'inviato vi spiegherà la cifra.
+[..] Bensì, prima di decidere ciò che è grave davvero, ho bisogno di dirvi: Che son *certo* del **seguir.**, etc. **italiano** (seguire italiano); ma a patto che **mot.** etc., (moto) sia **general.** etc., (generale) nell'**isola** (Isola). Che devo dunque chiedervi solenne risposta su questo: **######.** etc., — **mess.**, etc., (seguiranno Messinesi) sulla nuova **mot.**, etc. — **etn.**, etc. (del moto Palermitano?) Se la risposta è affermativa, spingete allora gli **animi** (animi) anche **altrove** (altrove). [..] L'inviato vi spiegherà la cifra.
 
-⟦seguir. italiano mot. general. isola ######. mess. mot. ###. animi altrove⟧
+⟦seguir. italiano mot. general. isola ######. mess. mot. etn. animi altrove⟧
 
 ## campanella1869b: VMMMMXII, to Federico Campanella, Florence, [Lugano], 30 October [1869] (pp. 205)
 
-[..] Come sai, lavoro altrove e se dovessi credere alle promesse, avremmo 22. in **#####.**, etc.; ma per dieci ragioni, sarebbe preferibile **nord**. Nella attuale condizione di cose, il convegno dovrebbe decidere d'aiutare, diffondendo parola d'ordine, **azione** — aiutando di qualche mezzo — provvedendo a un ordinamento in 1. [..]
+[..] Come sai, lavoro altrove e se dovessi credere alle promesse, avremmo 22. in **nove[m].**, etc.; ma per dieci ragioni, sarebbe preferibile **nord**. Nella attuale condizione di cose, il convegno dovrebbe decidere d'aiutare, diffondendo parola d'ordine, **azione** — aiutando di qualche mezzo — provvedendo a un ordinamento in 1. [..]
 
-⟦#####. nord azione⟧
+⟦nove[m]. nord azione⟧
 
 ## palermo1872: VMMMMDCXLIX, to the Nucleo Dirigente of Palermo, [Lugano], 26 January 1872 (pp. 320-321)
 
-[..] Ciò nondimeno, che mi bisogna da voi, è che mi diciate francamente, seriamente se il **lavoro** **vost[r]o** — dato dall'estero e dall'interno il **###################** nella condizione degli animi **tenda** a **inisiativa** o no. Ebbi da voi risposta implicita alla domanda: ma le difficoltà sorte poi in **mess.**, etc., altre cose e un po' anche il vostro stesso linguaggio mi fanno sentire il bisogno di rinnovarle. [..] E il recente passato mi fu legge d'escir dall'incerto e dal timore che manchi a un tratto il **######** — **#####**. Pensate dunque e rispondetemi. [..]
+[..] Ciò nondimeno, che mi bisogna da voi, è che mi diciate francamente, seriamente se il **lavoro** **vost[r]o** — dato dall'estero e dall'interno il **muta[m]entorichiesto** nella condizione degli animi **tenda** a **inisiativa** o no. Ebbi da voi risposta implicita alla domanda: ma le difficoltà sorte poi in **mess.**, etc., altre cose e un po' anche il vostro stesso linguaggio mi fanno sentire il bisogno di rinnovarle. [..] E il recente passato mi fu legge d'escir dall'incerto e dal timore che manchi a un tratto il **######** — **#####**. Pensate dunque e rispondetemi. [..]
 
-⟦lavoro vost[r]o ################### tenda inisiativa mess. ###### #####⟧
+⟦lavoro vost[r]o muta[m]entorichiesto tenda inisiativa mess. ###### #####⟧
 
 ## bagnasco1872: VMMMMDCLXXVII, to Rosario Bagnasco, Palermo, [Pisa], 27 February 1872 (pp. 364)
 

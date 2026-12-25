@@ -1,0 +1,53 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "falces1680 third letter, 10 Aug 1681, f. 760r, April table unchanged",
+ "measured_at": "2026-12-24T22:45:44Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "c947af403483b830bf5bcbe44783bec41b48c9dec46a9c0d28a12289675ff884",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "496b6e2a4479c91f586490568218642a9b43a4bc674ce9b549186bdc78cb41b9",
+  "PROTOCOL.md": "565be3ff1d0e777f78c99ed8dffcb74baf0ea443002ffbd35da66805906e41e3",
+  "key_v2.tsv": "3f98454370b097da2a0e24db475a6b3d2506d494a28ff310eddeab48e72245c8",
+  "holdout_760r.txt": "0a6fb46f54972efe8ed155782e094383cfa52bc5425f0b4a0e94637c0ed54a79",
+  "reference_760r.txt": "32bd7cbea9a7aa08d44feb38ebf6fe41cf85650d4aa510d0ff0d1ce163ad6b2d"
+ },
+ "git": {
+  "manifest_commit": "bb74d29e0ec63a4d0583a6149467637735676092",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-24T22:45:40Z"
+  },
+  "head_at_measure": "bb74d29e0ec63a4d0583a6149467637735676092"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.15.3",
+ "metric": "char",
+ "groups": 361,
+ "coverage": 0.8116,
+ "score": 0.7776,
+ "controls": {
+  "n": 200,
+  "seed": 16810810,
+  "best": 0.2878,
+  "p95": 0.26,
+  "mean": 0.1849,
+  "sd": 0.045,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 13.17,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "NOT VALIDATED"
+}

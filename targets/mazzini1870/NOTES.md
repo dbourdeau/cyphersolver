@@ -1,8 +1,9 @@
-# Catalogue 11039, 11040, 11043-11049, 11062: nine cipher letters of Giuseppe Mazzini to Sara Nathan, 1870, and one to Giuseppe Nathan
+# Catalogue 11039, 11040, 11043-11049, 11062: letters of Giuseppe Mazzini to Sara Nathan, 1870, and to Giuseppe Nathan, with seven more letters not in the catalogue
 
-Status: 120 of 129 cipher words read with nothing supplied (9 holes); 524 of 546 cipher numbers give the reading's
-letter exactly (docs/_replay.py). One cipher word = one printed group, everywhere in this folder. Eight letters are read
-(five with no hole, three by the short-text floor); 11039 and 11048 are read in part. 11062, to Sara's son Giuseppe
+Status: read in part. 139 of 152 cipher words read with nothing supplied (13 holes); 611 of 637 cipher numbers give the reading's
+letter exactly (docs/_replay.py). One cipher word = one printed group, everywhere in this folder. Fourteen letters are read
+(ten with no hole, four by the short-text floor); 11039, 11045 and 11048 are read in part. On 25 Dec 2026 the last four groups of 11045 (pp. 174-175),
+missed before, and seven uncatalogued letters of the same volume were added (warrofua, issue #3618). 11062, to Sara's son Giuseppe
 Nathan, was folded in on 18 Dec 2026 (pull request #2695, Feng-Yi (Hamilton) Wang): 26 of 26 words, 117 of 117 numbers. The holes are misprinted or missing
 single numbers, one disagreement between the English text and the editors' Italian translation, and two short
 groups in 11039 that are not read.
@@ -22,12 +23,23 @@ numeral cipher: dates ("half August", "Wednesday morning"), places ("Sicily", "T
 | 11040 | [Genoa, April ...., 1870] | 7 | 0 | read |
 | 11043 | [Genoa, July ...., 1870] | 8 | 1 | read (floor) |
 | 11044 | [Genova, .... aprile 1870] | 6 | 0 | read |
-| 11045 | [Genova], 16 maggio [1870] | 19 | 1 | read (floor) |
+| 11045 | [Genova], 16 maggio [1870] | 23 | 3 | read in part |
 | 11046 | [Genova, .... maggio 1870] | 4 | 0 | read |
 | 11047 | [Genoa], July 1st, [1870] | 17 | 1 | read (floor) |
 | 11048 | [Genova, .... luglio 1870] | 16 | 3 | read in part |
 | 11049 | [Genoa], July 21st, [1870] | 1 | 0 | read |
 | 11062 | [Genova], 24 maggio [1870] (to Giuseppe Nathan; vol. LXXXVII prints [Londra], 24 maggio [1868]) | 26 | 0 | read |
+| VMMMMCLXVIII | [Genova], 1 May [1870] | 6 | 1 | read (floor) |
+| VMMMMCCXXVI | [Genoa], 26 June [1870] | 2 | 0 | read |
+| VMMMMCCXLV | [Genoa, July], 1870 | 3 | 0 | read |
+| VMMMMCCLII | [Genoa, July], 1870 | 4 | 1 | read (floor) |
+| VMMMMCCLXV | [Genoa, July], 1870 | 1 | 0 | read |
+| VMMMMCCLXXI | [Genoa, July], 1870 | 2 | 0 | read |
+| VMMMMCXLV | [Genova, April], 1870 (to Giuseppe Nathan) | 1 | 0 | read |
+
+The seven letters added on 25 Dec 2026 speak of a delay of one week that will "end in smoke" (1 May), a "failure there" that would ruin his plan
+(26 June), the "last week this month" (July), a "long promised band" (July), and the meeting place from the 25th on: Albergo Europa, proprietor
+Casac[c]ia. warrofua places the hotel in Rapallo, let to Felice Casaccia in 1868 (hotelsrapallo.it, not checked here); that agrees with rapa[llo] in 11048.
 
 Related targets: mazzini1870salvatori (11037, Foscolo key), mazzini1870giarrizzo (11035, 11038, 11041, 11042, 11050,
 Manzoni key), mazzini1869clarina (11064, Berchet key).
@@ -43,7 +55,8 @@ after it (the edition prints this), which the reading gives as the abbreviation 
 Key (KEY_TEXTS.md, key.tsv): Byron, Childe Harold's Pilgrimage III, stanza 1, in Byron's own ten printed lines. Byron
 sets "But with a hope.--" and "Awaking with a start," as two lines (Project Gutenberg #5131), so lines V and VI are short.
 The groups confirm the ten-line count: 11048 VIII.11.5.20.3 = five (joining the two short lines would give ohhi), and no
-group asks more than 12 letters of line V.
+group of the first ten letters asks more than 12 letters of line V. The letter of 1 May 1870 asks for V.16 = k twice: there Mazzini counted on into
+"Awaking with a start" (KEY_TEXTS.md; warrofua, issue #3618). V.13-V.29 were added to key.tsv for it.
 
 How the key was found: the Gemini agent tested verse Mazzini quotes against the groups; Byron matched 11047. Claude then
 transcribed every group from the page images independently and decoded them with its own copy of the stanza.
@@ -75,6 +88,12 @@ from the English text. Each is a hole in the count; none was changed to make the
 Two readers: Claude's image transcription and the Gemini agent's (made separately) agree group for group in all nine
   letters. No blind sheet was used: the text is clean print, not handwriting.
 - 11062 g06 `II.11.10.I 11.34.7.22.13` - read: guidare; checked: image (Feng-Yi (Hamilton) Wang, #2695), decode, transcription; vol. LXXXVII p. 95 prints a space for the point in `I 11`; vol. LXXXIX prints `I.24.7.22.13` (variants listed below).
+- 11045 g21 `I.22.1.2.11.III.20.` - read: risi[n]g; checked: image, decode, transcription; page image p. 174 (leaf n187); key gives risig; the Italian text at the foot has the same numbers but prints `I.22.I.2.`.
+- 11045 g22 `XII.12.I.2.3., etc.` - read: #st.; checked: image, decode, transcription; page image p. 175 (leaf n188), both copies; the stanza has no line XII; only st is given.
+- VMMMMCLXVIII g03 `I.3.24.V.16.` - read: [week]; checked: image, decode, transcription; page image p. 148; key gives tmk; with the first sign as the number 1 and line III carried on from the group before it gives week.
+- VMMMMCCLII g02 `I.3.24.I.12.` - read: [week]; checked: image, decode, transcription; page image p. 306; key gives tmk; the Italian text at the foot prints `1.3.24.I.12.` with an Arabic 1, which with line III carried on gives week. The English text is followed, so it is a hole.
+- VMMMMCCXXVI g01 `I.6.7.1.10.II.10.15., etc.` - read: failur.; checked: image, decode, transcription; the Italian text at the foot prints II.10.16.
+- VMMMMCCLII g04 `I.17.18.III.4.13.14.` - read: month; checked: image, decode, transcription; the Italian text at the foot prints II.4.13.14.
 - none other: every other group gives, with the key, a word that fits its sentence.
 
 ## Remaining gaps
@@ -83,6 +102,9 @@ Two readers: Claude's image transcription and the Gemini agent's (made separatel
   Nathan) would show whether the error is Mazzini's or the 1940 printer's.
 - 11039 groups g12 (key gives wontin) and g13 (aeat) - blocker: needs-physical-access. Context: "the war changes from
   there to the ___ ___ and time".
+- 11045 g21 (risig), g22 (XII.12, no such line), VMMMMCLXVIII g03 and VMMMMCCLII g02 (tmk, read [week]) - blocker: needs-physical-access (autographs, Rome).
+- A short passage on p. 78 ("the friend is at I.18.19.VII.3.25.26") gives oteon with this key (warrofua, issue #3618) - blocker: too-short; not filed here.
+
 ## 11062: the letter to Giuseppe Nathan (folded in 18 Dec 2026)
 
 The Edizione Nazionale prints this letter twice, with no cross-reference and no decipherment:
@@ -122,6 +144,7 @@ Checklist (write-up, 17 Dec 2026):
   11042, 11050 (Manzoni) are separate targets, 11036 open; for the English letters the editors' Italian translation
   is a second witness of every group (below). 11062 (to Giuseppe Nathan, vols. LXXXVII and LXXXIX) uses this key and
   is read in full (above).
+- [x] siblings, 25 Dec 2026: the first sweep missed the end of 11045 and seven letters of the same volume; warrofua found them (issue #3618).
 - [n/a] clear-pages: a printed edition; the clear text is the letter itself and the editors give no decipherment
   (PRIOR_ART.md).
 - [x] known-keys: the holes 11039 g12-g13 decoded with Foscolo, Manzoni and Berchet (below) and, at the write-up, with
@@ -153,17 +176,17 @@ Details:
 
 ## Counting
 
-One cipher word = one printed group (129 in all, 26 of them in 11062). Where a group runs over two words (11047 "act a failure", 11048 "and
+One cipher word = one printed group (152 in all, 26 of them in 11062). Where a group runs over two words (11047 "act a failure", 11048 "and
 Janet") it still counts once. A word abbreviated by Mazzini (", etc.") counts as read when every number gives the letter
-he wrote; 41 of the 120 words read are such abbreviations (44 of the 129 groups carry ", etc."; 16 of them in 11062). Treating every abbreviation as a hole would give 79 of 129.
+he wrote; 48 of the 139 words read are such abbreviations (52 of the 152 groups carry ", etc."; 16 of them in 11062). Treating every abbreviation as a hole would give 91 of 152.
 
 ## Checks
 
-- `python3 replay.py --write`; `python3 docs/_replay.py mazzini1870 --check`: words 129, exact 120; units 546, exact
-  524: reproduces (every difference marked). Before 11062 was added: words 103, exact 94.
-- `python3 control.py`: 120/120 checkable words; 2000 line-wise shuffles of the key: mean 0.31, max 5. Held out
-  (the letters other than 11047 and 11043, where Byron was first tried, 11062 included): 97 words, shuffled max 4
-  (71 words before 11062 was added).
+- `python3 replay.py --write`; `python3 docs/_replay.py mazzini1870 --check`: words 152, exact 139; units 637, exact
+  611: reproduces (every difference marked). Before 11062 was added: words 103, exact 94.
+- `python3 control.py`: 139/139 checkable words (25 Dec 2026); 2000 line-wise shuffles of the key: mean 0.28, max 8. Held out
+  (the letters other than 11047 and 11043, where Byron was first tried, 11062 and the seven letters of issue #3618 included): 116 words, shuffled max 6
+  (71 words before 11062 was added, 97 before issue #3618).
 - `docs/_check_profile.py`: valid. `docs/_check_terms.py`: 0. `docs/_check_reading.py`: last line in the PR.
 
 ## Who
@@ -172,3 +195,6 @@ William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google
 first transcriptions. Anthropic Claude Opus 5.5 (lead) transcribed every group from the page images, swept the volume,
 and wrote this folder. Feng-Yi (Hamilton) Wang (agp1p7, with an AI agent) checked 11062 on the page images of both
 printings and argued its 1870 date (pull request #2695, folded in here at his request on 18 Dec 2026).
+
+The end of 11045 and the seven uncatalogued letters (25 December 2026): found, transcribed, decoded and translated by warrofua, with Anthropic Claude
+(issue #3618; CC BY 4.0, statement in issue #3600). All 23 groups were compared with the page images in the review: no difference.

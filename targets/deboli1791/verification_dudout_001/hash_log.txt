@@ -1,0 +1,14 @@
+# SHA-256 written before the measurements (local only: the freeze did not leave the machine before the run). Paths as they were in the work folder.
+711167cd9a65fa78f107a63311d44f53159d5f813056debbf45320085807c674  PROTOCOL.md
+dc2460d4e25077f0c51c3083d454e62e8ee656d9aff33bc84e1e5876a2e4882b  align.c
+c84256464ccd1b8ce2b651808097d57c0f62e6e1f42392f236408b9f3256a4c7  measure.py
+fd3ba678ace33d9f6db610ab888cbbc1ae0ced0b993f25613079205717132d6f  copie_A.txt
+f9a6acbbfc90f6ec40e824676f77034638761ad3f126ec105d4d9a3e15cb2eb7  copie_B.txt
+3cd513caa2b12e3899d39548843f9526338fa9addac2a5f2d25534dc62cc6a32  groups_001.txt
+f7ed81874fa6885a3634aeb6aa4adac170cceb9f51054be771b1f59eee221af4  pairs_all.tsv
+41adcc1b0355ad464157a08843aa3218b4e1d6d74de27e89de58c4c72f15d24a  key_K4.tsv
+import path fixed, no result had been printed
+cece1e818e82313f1c0129ec39417783bb54b44a4b266e813f7950498a9b7b7e  measure.py
+# PROTOCOL.md above is the text as hashed; in this folder only the file name of the aligner was changed (tools/align.c -> align_dp.c).
+# The first run stopped on an import error before printing anything; the import path of measure.py was fixed (new hash in the work folder) and the run made once.
+# run.py here is measure.py, refine.py and product.py joined, with the keys read without PR #3555; it gives the same M1-M3 numbers.

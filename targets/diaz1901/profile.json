@@ -82,7 +82,7 @@
    "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -110,6 +110,15 @@
    "kind": "verification",
    "what": "The first transcription is by agp1p7 (PR #2588, 182 numbers). A second agent of the same model as the solver then read the scans without key or first reading and found 183. The two differ in seven places; six of the second reader's versions mend a word (indiscrecion, nuestros, ser diplomáticas, fiestas, mes). The seventh is the 21 or 29 in por. The published transcription is the second one.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "By Tarruck Wheeler: Reyes's letter of 3 March 1900 (DLI-1.33.16375) gives nine numbers for a, m and z, all as in key.tsv. The maintainers' review read them on the scan.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -125,7 +134,8 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
-   "matched control"
+   "matched control",
+   "key confirms"
   ],
   "validation": {
    "date": "2026-12-22",
@@ -151,6 +161,13 @@
     "role": "transcription",
     "note": "First transcription of the 182 numbers (PR #2588), on which the key was found and tested.",
     "date": "2026-12-17"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "verification",
+    "note": "Issue #3640: found Reyes's letter of 3 March 1900, which describes the same table; made with Claude; CC BY 4.0.",
+    "date": "2026-12-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3640"
    }
   ],
   "gaps": [
@@ -185,6 +202,7 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository. The scans are linked."
+  "notes": "No image in the repository. The scans are linked.",
+  "key_evidence": "Reyes's letter to Governor Benítez Leal of 3 March 1900 (DLI-1.33.16375) names nine numbers of the same table: 17 37 57 = a, 20 40 60 = m, 78 88 98 = z."
  }
 }

@@ -1,4 +1,14 @@
-# Falces to Villagarcía, Prague and Linz, 1680
+# Falces to Villagarcía, Prague, Linz and Vienna, 1680–81
+
+Status: read in part, open avenues
+
+**Update, 25 December 2026.** fauxnatty's April table, extended, reads three letters in part: 942 of 1,006 cipher words
+(93.6%), counting only words the table gives in full. A frozen test on a page of the third letter, of 10 August 1681,
+passed at 0.8832. The office had already deciphered all three letters, so their content was **already known**. What is
+added is the table, the test, a second copy of the inserts and an image check of doubtful signs. See
+[A third letter and an extended table](#a-third-letter-and-an-extended-table) and
+[Second copy and image check](#second-copy-and-image-check). The sections from *The documents* to
+*The nine unassigned signs* describe the first table of 14 December and are left as fauxnatty wrote them.
 
 **A partial table for two mixed-cipher dispatches.** In the 10 August letter,
 `ec ca eh 139` gives `el duque de mantua`. The corresponding Spanish insert has
@@ -17,8 +27,7 @@ made to the two unknown groups at the start of this line.
 The Biblioteca Nacional de España preserves Spanish office decipherments alongside the cipher
 passages in [MSS/7942, volume 5 of Villagarcía’s correspondence][bne]. These inserts supply
 the comparison text. The proposed assignments come from matching the groups to the inserts.
-No historical key sheet was recovered. The output still has gaps, so every document is
-classified as **decoded, not read**.
+No historical key sheet was recovered.
 
 ## The documents
 
@@ -100,10 +109,10 @@ label shapes in the handwriting. They do not quote plaintext letters.
 
 ## Remaining gaps
 
-- April, 15 unassigned groups - blocker: workable. Compare the nine unassigned signs in key.tsv with the April insert. Both copies of `304` at the line break still count.
-- August, 82 unassigned groups - blocker: workable. Nine positions repeat unresolved April signs. The other 73 use signs outside the table. Compare `4` at 614R02.2 and `el` at 614R02.5 against the August insert.
-- Sign divisions and cancellations - blocker: workable. Check the April gutter, the possible catchword at 571L06 and the disputed slots in [doubts.tsv](doubts.tsv) against the images.
-- Proposed value of `139` - blocker: workable. A human reader should compare 571L03.7 with 614R02.11 on the scans. The single April example supports *Mantua* provisionally.
+- Binding of 757v and 760v, and other line ends, most of the 64 holes - blocker: illegible. The last sign or two is lost in the gutter. The insert has the words.
+- Signs without a value: `304` (twice), `390`, `ahf`, `o` (four times), and the opening `M` of 1681 - blocker: workable. `ahf` looks like two signs, *da* and a cut *s*.
+- Single signs that still disagree, such as `15` or `17` in *j[u]ycio* and *[una]*, and the sign transcribed `eb` before *l* at 574L18 - blocker: workable. The images do not settle them.
+- Signs in words that already read - blocker: workable. Only signs that broke a word were checked on the images, so an independent reading of every cipher sign is still missing.
 
 ## The nine unassigned signs in the April table
 
@@ -127,14 +136,16 @@ with [its insert][insert].
 
 ## Escalation
 
-- [ ] siblings - The adjacent inserts are identified. Check other letters in MSS/7942 and related DECODE records for matching assignments.
+- [x] siblings - The 10 August 1681 letter reads with the extended table. Other letters in MSS/7942 between August 1680 and August 1681 are untried.
 - [x] clear-pages - The Spanish office inserts cover 27 April (ff. 556r–557v) and 10 August (ff. 600r–601r), including the August postscript.
 - [ ] known-keys - The Carpio and Balbases comparisons are limited. Other candidate tables still need checking.
 - [ ] print - The studies below give context. Continue the search for printed editions of these two dispatches.
-- [ ] key-rebuild - Preserve the April table for the third-letter test. Record any later proposals separately.
+- [x] key-rebuild - The April table is kept unchanged in key.tsv; the extended one is key_extended.tsv.
 - [ ] retry - Recheck unresolved and doubtful groups against the scans after any extension, retaining the original outputs.
 
 ## Planned check on a third letter
+
+**Done in another form on 24 December 2026**, see [the frozen test](#a-third-letter-and-an-extended-table). fauxnatty's plan is kept below; its outside check of the pairing and its separate readers were not carried out.
 
 I plan to test the unchanged April table on one more MSS/7942 dispatch with a
 separate insert. The volume was screened previously. I will document prior
@@ -144,6 +155,82 @@ without the table. I will timestamp the locked inputs before applying it.
 The April–August comparison remains retrospective. No third letter has been
 scored for this test. No reading of Leopold's letter is claimed.
 
+## A third letter and an extended table
+
+The third letter is Falces, Vienna, 10 August 1681, ff. 757v, 760r–v, with its insert on ff. 758r–759v. fauxnatty
+transcribed both for [borgomanero1681](../borgomanero1681/NOTES.md), where it serves as a negative control for the
+Vienna table and is said to be in this older system. It had not been decoded. The two files are copied here unchanged.
+The test and the first form of the table rest on fauxnatty's transcriptions alone; the images were consulted afterwards.
+
+**One label per shape.** The three transcriptions name some shapes differently. `10` (April), `l` (August 1680) and
+`lo` (1681, whose legend says the 0 is a small raised o) are taken as one sign, *n*. In 1681 `ij` is taken as `iy`,
+`xo` as `x`, and a barred `t` before digits as `1`. Six second alternatives (`ad|al` and the like) are used where the
+first gives no word; they are in [choices.tsv](choices.tsv), with the signs changed after the image check below.
+
+**The frozen test.** Page 760r (361 groups) was held out. The extended table was built from April 1680, August 1680 and
+f. 757v only. Protocol, both tables, page and reference were hashed and stamped (RFC 3161, 24 December 2026, 22:45 UTC)
+before the one measurement, in [verification](verification/PROTOCOL.md).
+
+| Table | Letters matched | Best of 200 shuffled tables | Bar 0.85 and +0.30 |
+|---|---:|---:|---|
+| April plus signs from the training pages (v1) | **0.8832** | 0.2570 | passed |
+| April alone, unchanged (v2) | 0.7776 | 0.2878 | not passed |
+
+The second row is the check on a third letter that fauxnatty had planned. The April table falls short of the bar,
+mostly because the 1681 letter uses signs April does not have (`f/` *s*, `20` *e*, `77` *que*), but it stands far above
+the shuffled tables. The test was frozen, not blind: cipher and insert were public, and the operator had both open.
+
+**The table.** [key_extended.tsv](key_extended.tsv) has a value for 185 of the 190 signs in the three letters. Its
+`source` column separates the April table, the signs added before the test and those added or changed after it. No
+passage has tested the last group. `9` changes from *s* to *l*, `70` from *ll* to *lla* and `zi` from *tra* to *trat*. A
+new row appears, `al el ol` for *ar er or*, beside `ac ec` for *al el*. 32 valued signs occur once in the three
+letters, so their value rests on that one place in the insert.
+
+**The readings.** `python3 targets/falces1680/extended.py` applies the table, checks that each reading keeps to the
+output and counts the words. Every letter the table does not give is in square brackets, and a word with a bracket is a
+hole, even where the insert has the word.
+
+| Letter | Groups with a value | Words read | Files |
+|---|---:|---:|---|
+| 27 April 1680 | 960 / 965 | 425 / 452 (94.0%) | [Output](texts/1680-04-27/extended.txt) · [Reading](texts/1680-04-27/reading.txt) · [English](texts/1680-04-27/translation.txt) |
+| 10 August 1680 | 535 / 536 | 236 / 246 (95.9%) | [Output](texts/1680-08-10/extended.txt) · [Reading](texts/1680-08-10/reading.txt) · [English](texts/1680-08-10/translation.txt) |
+| 10 August 1681 | 753 / 756 | 281 / 308 (91.2%) | [Output](texts/1681-08-10/extended.txt) · [Reading](texts/1681-08-10/reading.txt) · [English](texts/1681-08-10/translation.txt) |
+
+The table was built from the inserts, so for April and for the training pages these shares describe fit, not proof.
+
+## Second copy and image check
+
+On 25 December 2026 the three inserts were copied a second time from the BNE images, [second_copy.txt](second_copy.txt),
+and the copy was hashed (SHA-256 `15b3e8e8a008…`) before the repository was opened. It is not fully blind: the request
+for it had quoted four of the disputed readings (*leña*, *Albania*, *dieç meses*, *su corriente*). Both copies were made
+with language models. Apart from abbreviations the letters agree at 0.98, 0.97 and 0.96 in the three letters.
+Disagreements that touch the reading were then settled on the image, in
+[insert_check.tsv](insert_check.tsv). The first copies, `period.txt`, are left as they were, with their errors.
+
+**The 13 differences.** At 12 of the 13 places where cipher and copy had differed, the clerk wrote what the cipher says
+and the first copy was at fault: *leña a este incendio*, *asintiendo*, *destreza*, *Florino*, *dividirlas*, *Albania*,
+*diez meses*, *nuestra Corte*, *avisos*, *su corriente*, *con noticias*, *dificultara[n]*. One stays: 0783L01, cipher
+*apetecibles*, insert probably *apetecidas*. The image check shows two more: 574L02, cipher *he conferido*, insert
+*ha*; and 573R16, cipher *mucho*, insert probably *muy*.
+
+**A corrected sense.** At 0780L25 both cipher (*la nu-ve*) and insert have *nuve*, a cloud, where the first copy had
+*naue*, a ship. The Messinese "raised a cloud" in France; the earlier translation, with a ship, was wrong.
+
+**The signs.** Signs that broke a word were looked at on the scans. 54 are changed, each with its reason, in
+[choices.tsv](choices.tsv); fauxnatty's `cipher.txt` files are untouched. Most are pairs that differ by one stroke: `y`
+has an open top and `g` a closed bowl, `es` (*ne*) is `e` with a final stroke, and a long *s* makes `al el ol`. This
+removes the August cases where one label seemed to cover two values. Two cancellations change: 573R02.13 is active and
+0782R08.4 is struck.
+
+| Count, same rules | April 1680 | August 1680 | August 1681 | All |
+|---|---:|---:|---:|---:|
+| Before | 408 / 452 | 214 / 246 | 268 / 308 | 890 / 1,006 (88.5%) |
+| Inserts settled | 410 | 215 | 270 | 895 (89.0%) |
+| Signs settled as well | 425 | 236 | 281 | 942 (93.6%) |
+
+These sign corrections were made knowing the word the insert calls for. They check the transcription; they are not a
+new test of the table. The frozen score stays as measured, on the page as first transcribed.
+
 ## Prior work and credit
 
 CypherSolver's [earlier search of the Villagarcía volumes][sweep] and work on
@@ -152,8 +239,12 @@ Juan Carlos Rodríguez Pérez discusses inserted decipherments in Villagarcía�
 Genoa correspondence in [his study of the Italian embassies][study], pp. 544–545.
 The present contribution proposes specific readings for MSS/7942. Historical priority is open.
 
+The extension of 24 December 2026 and the second copy and image check of 25 December were prepared by Claude agents
+(Claude Opus 5.6) for Brice Dudout, from fauxnatty's transcriptions of all three letters, the 1681 one made with
+Anthropic Claude.
+
 fauxnatty used OpenAI Codex and Python for transcription, analysis and replay.
-Images from the Biblioteca Nacional de España ([CC BY 4.0][cc]). Only transcriptions,
+Images from the Biblioteca Nacional de España ([CC BY 4.0][cc]), consulted and not included. Only transcriptions,
 tables, notes and code are supplied here.
 
 [bne]: https://datos.bne.es/edicion/a5095911.html
