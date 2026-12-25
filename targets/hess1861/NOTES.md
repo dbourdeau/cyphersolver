@@ -170,6 +170,7 @@ Not searched: newspaper databases, and the text of books on ciphers that neither
 - `key.tsv`: the 25 cells, with recovered and predicted ones marked.
 - `decryption_hess1861.txt`: unedited key output. `reading_hess1861.txt`: the reading, slips marked.
 - `scripts/decode.py`, `scripts/check.py`, `replay.py`.
+- `audio/`: the cipher piece played on a sampled violin, and Hess's "Lincoln's Funeral March" of 1865 on a sampled piano, with sources and scripts (`audio/README.md`).
 
 ## Transcription doubts
 

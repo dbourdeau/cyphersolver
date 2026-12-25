@@ -2,9 +2,9 @@
 # programmation dynamique, coupure sur forme sans valeur ou '?'). usage : python3 -I mlex2.py KEY CT [graine] ; témoins : 200 clés,
 # valeurs d'une lettre de KEY mélangées entre formes à valeur d'une lettre (comme mlex.py), mesure bilingue appliquée à l'identique.
 import sys,json,gzip,random,unicodedata
-sys.path.insert(0,'/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/este-bnf-1556-1585')
+sys.path.insert(0,'$WORK/este-bnf-1556-1585')
 from tools_metric import load_key,load_ct
-B='/Users/bdudout/Documents/Veille cyber/_shared/cyphersolver/lang/lexicons/%s.json.gz'
+B='lang/lexicons/%s.json.gz'
 def norm(s):
     s=unicodedata.normalize('NFD',s.lower()); s=''.join(c for c in s if c.isalpha() and ord(c)<128)
     return s.replace('j','i').replace('v','u').replace('y','i')

@@ -1,0 +1,30 @@
+# Clear letter = (small number + shift) mod 26, counted a = 0 ... z = 25; no number = 0.
+# Read down, the cipher letters are the clerk's mixed alphabet and the shifts are the clear alphabet z ... a.
+# A capital without a number stands for nothing and is left out.
+cipher	shift	clear letter at number 0
+m	25	z
+a	24	y
+l	23	x
+b	22	w
+k	21	v
+c	20	u
+j	19	t
+d	18	s
+i	17	r
+e	16	q
+h	15	p
+f	14	o
+g	13	n
+z	12	m
+n	11	l
+y	10	k
+o	9	j
+x	8	i
+p	7	h
+w	6	g
+q	5	f
+v	4	e
+r	3	d
+u	2	c
+s	1	b
+t	0	a

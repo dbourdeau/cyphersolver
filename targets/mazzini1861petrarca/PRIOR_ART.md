@@ -26,3 +26,4 @@ Nazionale vols. LXV and LXVII); they are not part of this entry.
 | The edition, vols. LXV, LXVII | Pilo letters 1859-60 | 2026-12-17 | same key; bracketed meanings (Palamenghi-Crispi) |
 | Cyphersolver catalogue | Quadrio; Guerzoni; Triumphus Mortis | 2026-12-17 | these letters not catalogued |
 | Cyphersolver targets, issues, PRs (repo clone, git grep on main) | Triumphus Mortis; Pallida no, ma; Guerzoni | 2026-12-17 | no target or PR |
+| The edition, vol. LXXVI, VMMCLXXXI and VMMCXLVI | index and notes (warrofua, issue #3625) | 2026-12-24 | printed bare; Greco, Cecovi and Gavirati not indexed for these pages |

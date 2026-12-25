@@ -1,5 +1,5 @@
 import sys,re,csv,random,difflib,importlib.util
-H='/Users/bdudout/Documents/cypher/dechiffrements-europe/na-1675-1693/'
+H='$WORK/na-1675-1693/'
 sp=importlib.util.spec_from_loader('m',None); 
 src=open(H+'mesure_v2.py').read(); assert src.rstrip().endswith('main()')
 g={}; exec(src.rstrip()[:-len('main()')],g); j=g['j'];norm=g['norm']

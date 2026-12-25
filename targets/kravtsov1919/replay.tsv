@@ -1,11 +1,14 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
 A.37	[2]	{[2]}	#	no-value
-A.45	92 24 42 25 65 33 38 43 92 90	infoemaciqk	info[r]maciqk	marked
-A.66	41 25 18 31 62 92 34 65 92	tow{31}riqtei	tow[a]riqtei	marked
-A.79	18 33 78 41 65	wmste	wm[e]ste	marked
-B.7	58 65 62 65 92	perei	pere[da]i	marked
+A.45	92 24 42 25 65 33 38 43 92 90	infoemaciqk	[?informaciqk]	marked
+A.54	58 62 25 29 62 38 41 78 90	probratsqk	##########	unread
+A.65	92 83 89 33 78 21 92 77	izqumskih	#########	unread
+A.66	41 25 18 31 62 92 34 65 92	tow{31}riqtei	[?towariqtei]	marked
+A.79	18 33 78 41 65	wmste	[?wmeste]	marked
+A.91	26 78 41 24 25	ustno	#####	unread
+B.7	58 65 62 65 92	perei	[?peredai]	marked
 B.15	92 25 24 38 78 65 62	ionaser	#	unread
-B.53	38 47 62 38 24 [2…]	agran{[2…]}	[ohrank?]	marked
-B.65	74 65 11 65 56 25 62 25 74 24 45 77	qaeledoroqanqeh	qaele[zno]doroqanqeh	marked
-B.75	78 41 65 58 38 24 25 83	stepanoz	stepano[m?]	marked
+B.53	38 47 62 38 24 [2…] 92	agran{[2…]}i	[?ohranki]	marked
+B.64	74 65 11 65 56 25 62 25 74 24 45 77	qaeledoroqanqeh	[?qaeleznodoroqanqeh]	marked
+B.74	78 41 65 58 38 24 25 83	stepanoz	[?stepanom]	marked

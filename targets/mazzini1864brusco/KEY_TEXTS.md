@@ -8,7 +8,7 @@ Letters only are counted (accents dropped, è = e). Positions are 1-based.
 2. E dar materia al ventesimo canto  (27 letters)
 3. Della prima canzon, ch'è de' sommersi.  (29 letters)
 4. Io era già disposto tutto quanto  (27 letters)
-5. A riguardar nello scoperto fondo,  (28 letters)
+5. A risguardar nello scoverto fondo,  (29 letters)
 6. Che si bagnava d'angoscioso pianto;  (29 letters)
 7. E vidi gente per lo vallon tondo  (26 letters)
 8. Venir, tacendo e lagrimando, al passo  (30 letters)
@@ -21,6 +21,12 @@ Line 12 was added on 24 Dec 2026 (warrofua, issue #3051): one letter uses it, on
 
 
 Mazzini used Dante as a key before: targets/mazzini1859_lugano reads a passage of 1859 with Inferno I.
+
+Line 5 was corrected on 25 Dec 2026 (warrofua, issue #3715) from 'A riguardar nello scoperto fondo' to the text of Mazzini's own edition of the
+Commedia (London, Rolandi, 1842), Inferno p. 197: https://archive.org/details/bub_gb_XUxSEmz49rkC/page/n209 (page image seen). The added s moves
+every later letter of the line by one. Three groups that gave no word then read as printed: 11059 g04 giunse, VMMCCCXCV g07 luglio,
+VMMDCCXCIX g10 guard.; no group read before changes. Lines 1-12 of that page otherwise agree with the lines above, except line 12, which it prints
+'Ciascun tra il mento e il principio del casso' (the one group on line 12, cartuc., has letters 6 and 1 there and reads the same up to letter 7).
 
 Nineteenth-century text: four places differ from the modern (Petrocchi) text, and the cipher follows the older one in
 each: line I 'nuova' (not 'nova'), II 'materia' (not 'matera'), IX 'letanie' (not 'letane'), X 'Come il' (not 'Come 'l').

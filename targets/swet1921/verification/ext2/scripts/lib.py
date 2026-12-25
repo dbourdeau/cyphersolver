@@ -1,13 +1,13 @@
 import sys,re,random,json
 sys.dont_write_bytecode=True
-sys.path.insert(0,'/Users/bdudout/Documents/cypher/_shared/cyphersolver/targets/swet1921')
+sys.path.insert(0,'targets/swet1921')
 import numpy as np
 from collections import defaultdict
 import indicators as I
 from replay import KEY, invert
 TABLE=I.score_table()
 BANK=I.BANK
-ROOT='/Users/bdudout/Documents/cypher/dechiffrements-europe/swet1921-ext2'
+ROOT='$WORK/swet1921-ext2'
 CFG=json.load(open(ROOT+'/scripts/config.json'))
 def groups(n):
     g=" ".join(l for l in open(f'{ROOT}/data/{n}.txt') if not l.startswith('#')).split()

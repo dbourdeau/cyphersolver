@@ -1,0 +1,3 @@
+# Translation: Viktor Kopp (relaying Mikhalsky Nr 92 continuation) to Georgy Chicherin, Berlin to Moscow, 9 April 1921: SWET Radiogram Nr 206 on Polish Centrolew strength, Jan Dabski's bid to replace Sapieha, and failed Polish loan talks in Washington (CAW-WBH I.301.8.660/3 pp. 113-114, catalogue 11260)
+
+Continuation of No. 92: nevertheless, the center-left [Centrolew] combination feels ever stronger; Witos's party leans increasingly to the left, and Dabski seeks to take Sapieha's place. Efforts to persuade Washington to grant a loan to Poland did not succeed, although the conclusion of peace with Russia and adoption of a democratic constitution made a favorable impression in Washington. Mikhalsky.

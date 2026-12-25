@@ -1,6 +1,6 @@
 """Chiffres de charge utile pour le lot B (11199, 11214) : même chaîne que lib.body, avec suppression des doublons de copie (11214)."""
 import sys,re
-ROOT='/Users/bdudout/Documents/cypher/dechiffrements-europe/swet1921-ext2'
+ROOT='$WORK/swet1921-ext2'
 DEL={'11199':[], '11214':['82792','44129']}   # + deuxieme 00242 (traité par indice)
 FILL={'11199':4,'11214':4}
 def groups(n):

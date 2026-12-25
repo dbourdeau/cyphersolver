@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "target": "virdung1488",
+ "title": "Latin notes in Glagolitic letters in Johannes Virdung's notebook, Vatican Library, Pal. lat. 1375",
+ "documents": [
+  {
+   "id": "f1r-44r",
+   "read": "read",
+   "shelfmark": "Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 1375, ff. 1r, 20r and 44r",
+   "year": 1488,
+   "date": "about 1488",
+   "country": "Poland",
+   "language": "Latin",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Schuba 1992 prints the title of f. 44r and the name of f. 1r. F. 20r was not found in print."
+   },
+   "length": {
+    "tokens": 66,
+    "distinct": 20,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Heidelberg and Vatican scans, read by the contributor's model",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Not an invented alphabet: Latin in Glagolitic letters of the Croatian form, one letter for one sound.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "L. Schuba, Die Quadriviums-Handschriften der Codices Palatini Latini (1992), from p. 88: reads the title of f. 44r and the name of f. 1r, does not name the script and gives no reading of f. 20r (as the contributor reports; the Jordanus database is the same). Not seen: B. Lang, Unlocked Books (2008), pp. 130-132.",
+   "found": "during attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3643). No person has compared the signs with the images.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude (version not stated): reading and translation, for the contributor",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Virdung's own table of 1487 in Pal. lat. 1439, f. 39r: the Glagolitic letters above the Cyrillic ones.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Maintainers: the table, ff. 1r, 20r and 44r and the slip f. 284r opened on digi.vatlib.it; the signs and the readings agree.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key is a table of letters by the same hand in another volume, Pal. lat. 1439, f. 39r. The contributor recognised the script and matched the two.",
+  "key_evidence": "The title on f. 44r comes out as the library catalogue reads it, apart from the first letter.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "fraction_read": 0.917,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "11 of 12 words; hole: the last \"it\" on f. 20r (short-text rule); dec for hec is a one-sign slip, marked",
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "A known script with its usual values; there is no key to test."
+  },
+  "parts": [
+   {
+    "label": "ff. 1r and 44r",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "Read in Schuba 1992; the script is identified here"
+   },
+   {
+    "label": "f. 20r",
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "No earlier reading found; the note breaks off"
+   }
+  ],
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Identified the script; reading of f. 20r and of the slip, with Claude (issue #3643)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f. 20r, \"it\" at the end, where the note breaks off",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f1r-44r",
+    "label": "The three notes",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 0.917,
+    "cipher_words": 12,
+    "holes": 1,
+    "summary": "A name, the start of an astrologer's rule and a title on palm reading.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3643 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Three separate notes in sound Latin; the second breaks off, so its end is open. All compared with the scans."
+    }
+   }
+  ]
+ }
+}
