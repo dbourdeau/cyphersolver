@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "grabski1918",
+ "title": "Stanisław Grabski, Warsaw, to the Polish National Committee in Paris, dispatch no. 12, 22 December 1918, Piłsudski Institute of America 701/2/1 pp. 129-133",
+ "documents": [
+  {
+   "id": "no12",
+   "read": "unknown",
+   "shelfmark": "Józef Piłsudski Institute of America, fonds 2 (Adiutantura Generalna Naczelnego Wodza), 701/2/1, pp. 128-135 (cipher pp. 129-133)",
+   "date": "22 Dec 1918",
+   "year": 1918,
+   "country": "Poland",
+   "route": "Warsaw -> Paris",
+   "language": "French",
+   "pages": 5,
+   "cleartext_in_document": "unknown",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The Polish original of the same telegram (dated 16 Dec 1918) is printed in Polskie Dokumenty Dyplomatyczne 1918 listopad-grudzień (PISM 2008), doc. 131, pp. 259-261, from AAN, KNP, 1939; English translation in Polish Documents on Foreign Policy 1918-1919 (PISM), doc. 34. The French wording of this cipher copy is not printed; the editor says the French copies have errors and omissions.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 3628,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "ct.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Hunt lane 'pilsudski', 24 Dec 2026, from the Institute's page images (about 1600 px high) at archiwa.pilsudski.org",
+    "image_quality": "unknown",
+    "notes": "Measured with --letters. Four sheets typed, p. 131 handwritten with doubtful letters (not listed one by one). Not re-checked against the images in the filing session."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution of single letters over French, written in groups of 15 letters, 25 cipher letters in use.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "sibling_key": "none used",
+  "notes": "Key in decode.py. Cipher n gives both b and an accented e in the decode; whether é had its own letter is not settled. IC 0.0756."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Polish original printed in PDD 1918 listopad-grudzień (PISM 2008), doc. 131, and earlier in 'Sprawy polskie' (cited by PDD, not seen); English in PISM's Polish Documents on Foreign Policy 1918-1919, doc. 34. A French decipherment was made at the time (Eiffel Tower intercept, Quai d'Orsay or War Ministry; PDD 1918 introduction), not seen.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Project-level only: the user set up the hunt lanes and their host rules. No person compared the text with the images.",
+  "tools": [
+   "mono.py (hill climbing with lang quadgram models fr-modern, pl-modern, de-modern)",
+   "stats.py (frequencies, IC, repeats)",
+   "decode.py"
+  ],
+  "models": [
+   "Claude (hunt lane of 24 Dec 2026; model id not recorded in the lane's files)",
+   "claude-opus-5-5 (prior-art search and filing, 24 Dec 2026)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Hunt lane paged fonds 2 of the Piłsudski Institute online archive (one request every 3 s, generic client) and found 701/2/1 pp. 129-133 in letters with no decipherment on pp. 128-135.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Transcribed the five sheets into ct.txt (3,628 letters, groups of 15); p. 131 handwritten with doubtful letters.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
+   "what": "stats.py: 25 letters, IC 0.0756, digram and repeat counts, pointing to a substitution of single letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "mono.py: restarts of swap hill climbing scored with French, Polish and German quadgram models, on the text, the reversed text and a shuffled control. French gave -2.59 per letter against -4.86 for the shuffled text and a French decode; the Polish and German scores were not recorded.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Set the values of rare cipher letters b, f, q from the place names (Sztabinki, Porzecze, Wilna) and wrote reading_raw.txt, the unedited key output; typist's errors and doubtful letters left in.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Searched catalogue.json, research/leads.json, the local DECODE dump and Cryptiana: nothing. Opened PDD 1918 listopad-grudzień and the PISM English selection 1918-1919 on digit.pism.pl in Chrome (scripts get an Incapsula page): doc. 131 / doc. 34 is the Polish original of the same telegram, dated 16 Dec 1918, with the same place-name line and every paragraph of the decode.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Compared the decode paragraph by paragraph with the printed Polish text: same content in another order, same place names; a decipherment of the time was made in Paris (PDD 1918 introduction and doc. 145). No page made: the text was in print before.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The substitution key was recovered by hill climbing with French quadgrams on the ciphertext alone; the printed Polish original was found only afterwards and not used.",
+  "first_break": false,
+  "key_file": "decode.py",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": "unknown",
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "reading_raw.txt is the raw key output and was not cleaned or counted",
+  "verification": [
+   "independent clear copy"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "No write-up: plaintext already in print; the key was checked against the printed Polish original paragraph by paragraph, not by a token test."
+  },
+  "credits": [
+   {
+    "who": "pdd1918-pism",
+    "role": "prior solution",
+    "note": "Prints the Polish original of the telegram (doc. 131, pp. 259-261), dated 16 Dec 1918; found after the key was recovered",
+    "source": "https://digit.pism.pl/dlibra/publication/1715",
+    "published": true
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "no12",
+    "transcription": "ct.txt",
+    "decryption": "reading_raw.txt",
+    "state": "decoded, not read",
+    "summary": "Grabski asks the National Committee to tell the French government and Foch that the German evacuation of White Russia exposes it to the Bolsheviks, proposes that the Germans cede the occupied lands to Poland by zones up to a named line of places, with shared railways and a French military mission at Wilno, and reports Piłsudski's agreement with the Committee on foreign policy, the army and the frontiers. The Polish original, dated 16 Dec 1918, is printed in PDD 1918 doc. 131. The decryption is the raw key output, not cleaned or counted."
+   }
+  ]
+ }
+}
