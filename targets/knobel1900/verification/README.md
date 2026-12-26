@@ -38,6 +38,16 @@ Two of the nine, *courant* 5441 and *mon* 4201, stand on pages whose number we h
 - **Ordinary words:** 14 of 14, and 9 of 9 among groups not seen before (best of 200 shufflings: 5 and 5). *Garder* 7448 stands on a page whose number was only inferred.
 - **Names:** the book does not print these five. We had written down beforehand that each should fall on a blank line at the end of its own letter. All five fall on blank lines, where fewer than 8 lines in 100 have no entry. Four are at the end of their letter; *Kiaotschou* 3480 is not, it is on the last blank line before K. For *Weihaiwei* the last figure can be read 0 or 9, and only 1460 is at the end of W. This is weaker than a blind test: we had already seen the book pages where P and W end, with their blank lines, and we took 1460 rather than 1469 knowing this. Only *Tientsin* and *Kiaotschou* were on pages we had not looked at, and one of the two is at the end of its letter.
 
+**1f. Five telegrams of May and August 1900 (added later).** Inventory 10, scans 261 (20 May), 220 (28 May), 406 (3 and 4 August) and 407 (23 August): 103 groups with their words, 79 different. Copied and hashed before the comparison. The first run of the script stopped on an error before giving any result; we fixed how it reads the file, hashed it again, and changed nothing in the copy. Two groups are left out of the count: *Peking* 8946, a blank line of the book, the same group as in scan 113; and *nous espérons*, whose first figure is a 5 and a 6 one over the other. The key is unchanged.
+
+| | Entry = word of the draft | Best of 200 shufflings |
+|---|---|---|
+| All groups | 75 of 77 | 5 |
+| Groups not seen before | 52 of 54 | 5 |
+| Of these, May 1900 only | 19 of 19 | 6 |
+
+The two misses are on the right line, seen on the page images: *étions* 6780 is printed *Etre (imparfait)* and *ferai* 7021 *Faire (futur)*, which our rule did not catch. The doubtful group is *Nous espérons* if read 6712. 9 page numbers that were only inferred are now seen. The strokes after every fifth figure agree with our reading of scans 220, 261 and 407; scan 406 has none.
+
 **Collation.** The drafts were read again on images 2,400 pixels wide. No figure changed. One word did: *indienne* for our earlier "Indes/indienne". The figures of tests 1 and 2 are as measured before this.
 
 **2. The telegram.** The final key was frozen before George Lasry's page was opened, then applied unchanged. Score: mean log10 frequency of the words of each entry in the *Livre jaune* on China, 1899-1900. Controls: 100 readings with the pages shuffled and 100 with the lines shuffled.
@@ -51,4 +61,4 @@ None of the 200 controls reaches the reading in either run. The second line was 
 
 **3. Agreement with print.** Pichon to Delcassé, 9 June 1900 (*Livre jaune*, No. 52), compared after the reading: the British minister, the idea of an audience, the "question of the empire of China", the powers charging themselves with restoring order, the "extreme gravity of the situation", in the same order.
 
-**Limits.** The same AI agent read the drafts twice, on images 900 and then 2,400 pixels wide (scans 19, 21, 39, 43 and 403, and the one in inventory 10, once, at 2,400). No person has collated them. That the units form sentences was judged by the reader, not blind. The book's entries come from the machine-read text of the scan; the doubtful ones were checked on the page images.
+**Limits.** The same AI agent read the drafts twice, on images 900 and then 2,400 pixels wide (scans 19, 21, 39, 43 and 403, and those in inventory 10, once, at 2,400). No person has collated them. That the units form sentences was judged by the reader, not blind. The book's entries come from the machine-read text of the scan; the doubtful ones were checked on the page images.
