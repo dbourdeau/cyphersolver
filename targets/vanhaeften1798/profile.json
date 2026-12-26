@@ -780,7 +780,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "Nationaal Archief public scans, viewed in a browser as IIIF crops; nothing downloaded",
-        "notes": "One reading of the cipher and one of the decipherment by Claude Code, 25 Dec 2026; not checked by a person. One doubtful group (L13.15, mark not seen). Heading, salutation and closing in clear, not transcribed. Used to build the 122-value key of PR #4100, not table v4."
+        "notes": "One reading of the cipher and one of the decipherment by Claude Code, 25 Dec 2026; not checked by a person. One doubtful group (L13.15, mark not seen). Heading, salutation and closing in clear, not transcribed. Used to build the 122-value key of PR #4100, not table v4. Corrected on the scan on 26 Dec 2026: L07.9 is 22o, not 22+ (L06.12 checked too: 22+ as typed); the file is left as typed, with the correction in its last line."
       }
     },
     {
@@ -810,7 +810,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "Nationaal Archief public scans, viewed in a browser as IIIF crops; nothing downloaded",
-        "notes": "One reading of the cipher and one of the decipherment by Claude Code, 24 Dec 2026; not checked by a person. No doubtful group noted; where each mark sits on the number was not recorded. Closing in clear, signed D. van Hogendorp, not transcribed. Used to build the 122-value key of PR #4100, not table v4."
+        "notes": "One reading of the cipher and one of the decipherment by Claude Code, 24 Dec 2026; not checked by a person. No doubtful group noted; where each mark sits on the number was not recorded. Closing in clear, signed D. van Hogendorp, not transcribed. Used to build the 122-value key of PR #4100, not table v4. Corrected on the scan on 26 Dec 2026, where the maintainers had read both places first: L09.4 is 88o, not 88:, and L08.14 is 83+, not 93+; the file is left as typed, with the corrections in its last line."
       }
     },
     {
@@ -840,7 +840,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "Nationaal Archief public scans, viewed in a browser as IIIF crops; nothing downloaded",
-        "notes": "One reading of the cipher and one of the decipherment by Claude Code, 25 Dec 2026; not checked by a person. Four unsure places: L33 144o (mark), L34 800+ (or 900), L42 800o, L45 881v (or 081). Used to build the 122-value key of PR #4100, not table v4."
+        "notes": "One reading of the cipher and one of the decipherment by Claude Code, 25 Dec 2026; not checked by a person. Four unsure places: L33 144o (mark), L34 800+ (or 900), L42 800o, L45 881v (or 081). Used to build the 122-value key of PR #4100, not table v4. Corrected on the scan on 26 Dec 2026: L04.14-15 are 640v 392v, not 640: 392:; the file is left as typed, with the correction in its last line."
       }
     },
     {
@@ -1098,6 +1098,18 @@
       "date": "2026-12-26",
       "kind": "verification",
       "what": "The last cipher pages of N° 8, 40 and 54 of 1804 (inv. 245, views 0435, 0240 left, 0092 right; 643 groups) copied twice apart; protocol and tables hashed locally before (spaen1804/complete/). The 199 sure values added to v5 from the other 1804 pages: 41 codes met, 44 of 51 occurrences in place (0.863; bar 0.60; best of 200 permutations 0.118). The four dispatches are whole (2,395 groups, 1,587 with a sure value in v5, 1,459 of them in place). Decoded, not read; key.tsv unchanged.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Team CIARA (Claude Code; not checked by a person): the 31 values of issue #3908 that differ from table v4 gone through on the five Vienna letters, reading the groups around each place with v4's values (vienna1808/vanhaeften-differences.tsv): 6 the same word spelled or cut differently, 12 where v4's value fits and the line-up behind the 122-value key was a group off or cut the word wrongly, 8 where the 122-value key fits better, 2 under misread marks, 3 open. The 122-value key is left as it was tested.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "Team CIARA (Claude Code; not checked by a person): six groups of the Vienna letters looked at again on the scans, where that comparison pointed or the maintainers had looked again: N° 13 L07.9 is 22o (typed 22+); N° 55 L09.4 is 88o (typed 88:) and L08.14 is 83+ (typed 93+); N° 62 L04.14-15 are 640v 392v (typed 640: 392:); N° 13 L06.12 is 22+ as typed. The files are left as typed, with the corrections at the end of each cipher file.",
       "result": "worked"
     }
   ],

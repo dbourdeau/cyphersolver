@@ -48,16 +48,26 @@ and there is no held-out test.
 ## The telegram of 10 April with the common word list (issue #4237, 26 Dec 2026)
 
 Joshua Farrow (warrofua), with Anthropic Claude, CC BY 4.0. This code is one numbering of a word list that seven correspondents used; the whole table is in
-[ogazon1877](../ogazon1877/NOTES.md) (`key.tsv`, column `P_Patino`). With it 41 of the 62 words of 10 April are sure (66%), 15 are probable by their place in the list and the sense, one has a changed figure,
+[ogazon1877](../ogazon1877/NOTES.md) (`key.tsv`, column `P`). With it 43 of the 62 words of 10 April are sure (69%; 41 with the first table, and *aprehendieron* and *reveló* with the second, issue #4252), 13 are probable by their place in the list and the sense, one has a changed figure,
 5 are open. Still decoded, not read. The counts were recounted in the review from the posted text. [?x] = probable; [n] = open.
 
-*En [?la] [?madrugada] de ayer fue [?asaltada] la [?hacienda] de [7500] de Queréndaro por gavilla de seis [?malhechores]. Perseguidos, se [?aprehendieron] tres, y comunica prefecto de [7501] que al [3040] a uno de los
-[?bandidos] y tomar [?declaración] [?reveló] [?próximo] [?levantamiento] en [7010]. Parece tiene parte General Franco y un oficial de rurales que era en [5187]. [?Suspendida] [?ejecución] [?hasta] [?nuevas] [?declaraciones].*
+*En [?la] [?madrugada] de ayer fue [?asaltada] la [?hacienda] de [7500] de Queréndaro por gavilla de seis [?malhechores]. Perseguidos, se aprehendieron tres, y comunica prefecto de [7501] que al [3040] a uno de los
+[?bandidos] y tomar [?declaración] reveló [?próximo] [?levantamiento] en [7010]. Parece tiene parte General Franco y un oficial de rurales que era en [5187]. [?Suspendida] [?ejecución] [?hasta] [?nuevas] [?declaraciones].*
 
-In English: Before [?dawn] yesterday the [?hacienda] of [7500] at Queréndaro was [?attacked] by a band of six [?criminals]. They were pursued, three were [?caught], and the prefect of [7501] reports that on [3040] one of the
-[?bandits] and taking a [?statement], this [?revealed] a rising [?near] in [7010]. General Franco seems to have a part in it, and an officer of the rural police who was in [5187]. [?Execution] [?suspended] [?until] [?new] [?statements].
+In English: Before [?dawn] yesterday the [?hacienda] of [7500] at Queréndaro was [?attacked] by a band of six [?criminals]. They were pursued, three were caught, and the prefect of [7501] reports that on [3040] one of the
+[?bandits] and taking a [?statement], this revealed a rising [?near] in [7010]. General Franco seems to have a part in it, and an officer of the rural police who was in [5187]. [?Execution] [?suspended] [?until] [?new] [?statements].
 
 `73` in line 1 stands for *la* (173): a changed figure. `5 5 95` is 5595, *ser*. 5444 is *rurales*: the minister's reply asks who "el oficial de rurales" is.
+
+## The telegram of 9 April with the common word list (issue #4252, 26 Dec 2026)
+
+Joshua Farrow, with Anthropic Claude, CC BY 4.0: 15 of 23 words are sure (65%), 6 probable, 2 open. Decoded, not read. The numbers were compared with the scan in the review and agree with `transcription_9920-9.txt`; where the sentences end is a choice.
+
+*Trasmitido á Gral. Jiménez telegrama del día seis. [?Cambio] prefecto de Zitácuaro. Gavillas de [?malhechores] aumentan; [?falta] [?ley] que [532] de una [?manera] franca. [?Preparativos] para el cinco de mayo [8213].*
+
+In English: Your telegram of the sixth passed on to General Jiménez. I am [?changing] the prefect of Zitácuaro. Bands of [?criminals] are growing; a [?law] is [?wanting] that [532] in an open [?manner]. [?Preparations] for the fifth of May [8213].
+
+By the contributor, not seen in the review: the telegram of the 6th (p. 8, in clear) complains of the prefect of Zitácuaro, and the answer of the 10th (p. 10, in clear) asks where the bands are. 8314 is 5 and 8398 is May by counting along the lists.
 
 ## Other codes of the same file
 
@@ -81,10 +91,10 @@ and GL.htm. **Not searched:** live DECODE, HCPortal, Cryptiana's thematic pages.
 
 ## Remaining gaps
 
-- 10 April: 21 of 62 words (15 probable, 5 open, 1 changed figure); 9 April: 16 of 24 numbers in `key.tsv` - blocker: workable; try the table of `ogazon1877` on 9 April, and take more words from telegrams with clear copies
+- 10 April: 19 of 62 words (13 probable, 5 open, 1 changed figure); 9 April: 8 of 23 words (6 probable, 2 open) - blocker: workable; more words from telegrams with clear copies
 - 7901, 6631, 5599, 83 in the telegram of 11 April - blocker: workable; Underlined in pencil in 1878; slips of the sender or numbers the clerk could not read.
 
 ## Credit
 
 The clerk of 1878 (decipherment on p. 2); Daniel Bourdeau's vetting pass (catalogue entry, which points to the pair); dudout (Brice
-Dudout, with Claude agents): transcription; the code values are a proposal, not validated. Joshua Farrow (warrofua, issue #4237): the text of 10 April with the common word list.
+Dudout, with Claude agents): transcription; the code values are a proposal, not validated. Joshua Farrow (warrofua, issues #4237 and #4252): the texts of 10 and 9 April with the common word list.

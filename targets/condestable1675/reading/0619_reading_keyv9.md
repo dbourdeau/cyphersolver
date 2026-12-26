@@ -1,5 +1,7 @@
 # 0619: the Constable to Villahermosa, Madrid, 19 June 1675 (Mss/2410 ff. 304r-307r, images 304 right to 307 right), read with key v9
 
+26 Dec 2026, later: the f with a bar across the stem is a sign of its own, i (key v9b, `verification/FBAR.md`); the words it gives are read here (`transcription/fbar_2026-12-26.tsv`).
+
 26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
 
 Strict count of 22 Dec 2026 (after the independent check): `scripts/judge.py` now aligns each letter as one stream, so every group of a judged line belongs to a word: a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. The departure marks were set again by the judge (8 lines); the words of the reading are unchanged.
@@ -217,7 +219,7 @@ parentheses, written in the cipher text: they are punctuation, not groups.
 
 **306L l25** -nte
 
-**306R l1** de el norte que en mi «juicio»[emend: f = que in key v8; i by sense]
+**306R l1** de el norte que en mi juicio
 
 **306R l2** en lo que menos piensan es «en»[emend: eb = en sg_sbar =  ub = un in key v9; en by sense]
 
@@ -229,7 +231,7 @@ parentheses, written in the cipher text: they are punctuation, not groups.
 
 **306R l6** credito que podemos conse-
 
-**306R l7** «-guir»[emend: as above] entrar† en tantos en-
+**306R l7** -guir entrar† en tantos en-
 
 **306R l8** -penos para no cumplir nada y en
 
@@ -333,7 +335,7 @@ parentheses, written in the cipher text: they are punctuation, not groups.
 
 **307R l10** -ticia [?: si and a group lost at the gutter] para que [?: 17 y = a s] se pueda ha-
 
-**307R l11** -cer el «juicio»[emend: f = que in key v8; i by sense] que «conuiene»[emend: 25 = m in key v8 (key v7: ta); n by sense]
+**307R l11** -cer el juicio que «conuiene»[emend: 25 = m in key v8 (key v7: ta); n by sense]
 
 ## Words resting on the lead's naming (†)
 0619-35 (305R l2, `41 5 up`): "parecen", "mu-"; 0619-72 (306R l7, a scribble left out): "entrar"; 307L6 (`6`): "mio";

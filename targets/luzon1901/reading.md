@@ -231,6 +231,8 @@ R27.7 | ingénito
 ## Entry by entry
 
 Columns: entry; column letter; key output, group by group (decryption.txt, without the stars); reading; state; English.
+`[?word]` is a plausible reading of an entry in which one or two signs are unclear on the film: kept as doubtful, not counted
+(five entries; the competing shapes are in NOTES.md, Transcription doubts).
 
 | entry | col. | key output | reading | state | English |
 |---|---|---|---|---|---|
@@ -260,7 +262,7 @@ Columns: entry; column letter; key output, group by group (decryption.txt, witho
 | R03.7 | C | callllones | [..] | unread |  |
 | R03.8 | C | cardar / lan? | cardar [..] | read | to card (wool) |
 | R03.9 | C | cosaco | cosaco | read | Cossack |
-| R03.10 | C | coanerir / cotejar | [..] cotejar | unread (context: conferir) | to collate, compare |
+| R03.10 | C | coanerir / cotejar | [?conferir] cotejar | doubtful, not counted | to collate, compare |
 | R03.11 | C | comparar | comparar | read | to compare |
 | R03.12 | C | congruencia | congruencia | read | congruence |
 | R04.1 | D | do / mbo | do [..] | read | two letters (see notes) |
@@ -275,7 +277,7 @@ Columns: entry; column letter; key output, group by group (decryption.txt, witho
 | R04.10 | D | denuesto | denuesto | read | insult |
 | R04.11 | D | deaesnable | [..] | unread |  |
 | R04.12 | D | detractor | detractor | read | detractor |
-| R05.1 | E | estmltici? | [..] | unread (context: estulticia) |  |
+| R05.1 | E | estmltici? | [?estulticia] | doubtful, not counted | foolishness |
 | R05.2 | E | execrar | execrar | read | to execrate |
 | R05.3 | E | estigmatisar | [..] | unread |  |
 | R05.4 | E | epilogo | epílogo | read | epilogue |
@@ -317,7 +319,7 @@ Columns: entry; column letter; key output, group by group (decryption.txt, witho
 | R09.2 | T | tacitamente | tácitamente | read | tacitly |
 | R09.3 | T | tecroso? | [..] | unread |  |
 | R09.4 | T | traslllltar | [..] | unread |  |
-| R09.5 | T | titanicml | [..] | unread (context: titánico) |  |
+| R09.5 | T | titanicml | [?titánico] | doubtful, not counted | titanic |
 | R09.6 | T | teociacia | [..] | unread |  |
 | R09.7 | T | transicion | transición | read | transition |
 | R10.1 | D | desdel?ar | [..] | unread |  |
@@ -394,7 +396,7 @@ Columns: entry; column letter; key output, group by group (decryption.txt, witho
 | R19.3 | M | mas / cura / zieta | más cura [..] | read | more; cures |
 | R19.4 | M | alogigatul | [..] | unread |  |
 | R19.5 | M | mlm?cgd?ga | [..] | unread |  |
-| R19.6 | M | mo?ccon | [..] | unread (context: mojicón) |  |
+| R19.6 | M | mo?ccon | [?mojicón] | doubtful, not counted | punch; a kind of cake |
 | R20.1 | P | fmlcrlu | [..] | unread |  |
 | R20.2 | P | politeismo | politeísmo | read | polytheism |
 | R20.3 | P | folilllle | [..] | unread |  |
@@ -405,7 +407,7 @@ Columns: entry; column letter; key output, group by group (decryption.txt, witho
 | R21.2 | R | rapsodia | rapsodia | read | rhapsody |
 | R21.3 | R | raposo / z?rmien | raposo [..] | read | fox |
 | R21.4 | R | risible | risible | read | laughable |
-| R22.1 | F | fanacia | [..] | unread (context: falacia) |  |
+| R22.1 | F | fanacia | [?falacia] | doubtful, not counted | fallacy |
 | R22.2 | F | fustigar | fustigar | read | to whip, castigate |
 | R22.3 | F | fortuito | fortuito | read | fortuitous |
 | R22.4 | F | foitmna / ?ceituna | [..] [..] | unread |  |

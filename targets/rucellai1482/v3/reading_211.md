@@ -1,0 +1,6 @@
+# Bernardo Rucellai to Lionardo Spina, June 1482 (ASF, MAP LXXII, doc. 211): Italian
+
+By Vincent Johansson (OrjanLax345) with Google Gemini, issue #4290, MIT licence; word division and marks revised in the review. 54 of 60 cipher words (90.0%).
+Marks: [ ] = a word changed or supplied, or a value taken from the sense; [...] = not read. Each is a gap in the count. *Italics* = in clear on the paper, as given by the contributor, not counted and not compared with the image; "..." inside them = left out by the contributor. S.Lo = il signor Lodovico (Sforza).
+
+e m' apare [conprendere] *per molti* segni *e quali si possono* meglo notare *in sul fatto* che scriuere che *costoro sono* suti conscii di quanto a fatto [Signori] *& il modo che si tiene ora* di [aconciare] questa *cosa, come vedrai* per *loro* lettere pare che arguisce *questo medesimo. La ragione per quello* poco che *io intendo anchora li move* che presuposto *che il fare netto & non a loro apertenga* dal canto nostro *o non sono* a [gratificarsi] con questi [Signori] *e quali desiderano* con piacere *rispetto* a questa impresa di *o vero nol...* essere in errore *Il che potrebbe essere facilmente,* pure o uoluto dirti [...] o parere *se* *bene incorressi* con teco in opinione di troppo sospettoso

@@ -2,12 +2,18 @@
 
 Status: in progress
 
-Two Warsaw intercepts preserve the same 28 October 1920 body under different numbers. The typescript says **395** and carries Kopp’s signature. The handwritten relay appears to say **385**. Both have the spoken groups for 30917 before the cipher, and the typescript repeats the number at its close. The provisional opening refers to no. 384. The source leaves the relationship between the two wrapper numbers open. See [shelfmarks and exact page links](sources.tsv) and [prior work](PRIOR_ART.md).
+Three Warsaw intercepts preserve the same 28 October 1920 body under different numbers. The typescript says **395** and carries Kopp’s signature. The handwritten relay appears to say **385**. The third, a typed copy of the relay numbered 385, was found on 26 December 2026 (see below). All have the spoken groups for 30917 before the cipher, and the typescript repeats the number at its close. The provisional opening refers to no. 384. The source leaves the relationship between the two wrapper numbers open. See [shelfmarks and exact page links](sources.tsv) and [prior work](PRIOR_ART.md).
 
 | Witness | Leaves | Preserved cipher body |
 | --- | --- | --- |
 | Typescript 395 | Part 6 ff. 702–703, PDF pp. 2–3. The copy records Nauen to Moscow, 31 October at 09:00, and `l. 228`. Blue 195 on the second sheet is a separate mark. | 178 groups with 889 slots, including eight masks. It continues 256 positions beyond the common `EDAPI`. The final `UN` is in the body. The adjoining figure 3 is a separate mark of uncertain function. [Stream](ciphertext.txt) · [Typed rows](evidence/frozen/typed/rows.tsv) · [Exceptions](evidence/frozen/typed/notes.tsv) |
 | Handwritten 385 | Part 6 ff. 715–716, PDF pp. 15–16. Berlin relay 208, 29 October, Polish receipt 2243 on 2 November. The later image review favors W205, while the first header pass records W285. No secure Kopp signature follows this body. The upper reference to Kopp belongs to a separate service note. | 132 groups with 649 slots, including five masks. The body ends at `EDAPI` before `ar` and a further operator mark. [Stream](wires/hand-385.txt) · [First-pass rows](evidence/frozen/ink/cold.rows) · [Header pass](evidence/frozen/ink/cold-header.txt) |
+
+## The third copy (26 December 2026)
+
+Part 1, f. 13, [PDF p. 14](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=14) (catalogue 11185) is a typed copy of the whole message: Berlin 208, 205 words, no. 385 of 28 October 1920, received on 2 November, closed `30917 kopp`. Vincent Johansson (OrjanLax345), with Google Gemini, saw that it is this text and copied it (issue #4291, MIT licence): [typed-385](wires/typed-385.txt). The review looked at the sheet: it has the five groups `VVEGB AIHWY OEMMT NAPRG REOIS` between `WAXHM` and `LAPAI`, where the first copy lacks 25 letters.
+
+This copy was not used when the column order was found. `python third_copy.py` puts its letters into the 36 open places and leaves the order as it is: 32 are filled, 4 stay open ([output](decryption_third_copy.txt), new letters in lower case). They complete Russian words, for example `XPiLSUDSKO`, `XPeTLWRY`, `SKePTICHESLI`, `DEmOBILIZACII`, `ZRASTAWSCeE`, `SOVETSKOIROSSIeI`. So the order and the length now have an outside witness. (The contributor counts one open place; the script is stricter with groups that have a letter too few.) The frozen files and the strict reading above are unchanged; a new reading from the three copies is still to be made.
 
 ## Transcription doubts
 
@@ -23,16 +29,16 @@ The linked ledgers enumerate the other glyph doubts, including the overwritten o
 
 The primary machine stream is the typed-only projection with 36 masks, 25 of them in the modeled omission. The cautious Russian and English readings follow that stream. The transfer projections leave the order fixed and differ only at the manuscript strip’s positions. The original independent transcription preceded reopening the typed tape for collation. The reader already knew the pairing context. The 22-letter visual comparison occurred after the coordinator had fitted the typescript and seen the earlier pairing notes. The reading of the frozen projection preceded the strip comparison. See [recovery and controls](RECOVERY.md) and the [first reading ledger](evidence/frozen/reading/spans.frozen.tsv).
 
-Andrew Beling directed the work. GPT-6.3 Astra (high) coordinated the search, ran the typed-only key fits, recorded the tentative strip and ran the original strip controls. GPT-6.2 Sol (high) reviewed the archive, paired the witnesses, transcribed the typescript and manuscript, independently marked the projection reading, and prepared and replayed this dossier. The Polish intercept clerks preserved the two witnesses. [Earlier related priority](PRIOR_ART.md)
+Andrew Beling directed the work on the first two copies. GPT-6.3 Astra (high) coordinated the search, ran the typed-only key fits, recorded the tentative strip and ran the original strip controls. GPT-6.2 Sol (high) reviewed the archive, paired the witnesses, transcribed the typescript and manuscript, independently marked the projection reading, and prepared and replayed this dossier. The Polish intercept clerks preserved the two witnesses. [Earlier related priority](PRIOR_ART.md)
 
 ## Remaining gaps
 
 Gathered from the section above and the escalation list (maintainer edit, 18 Dec 2026).
 
-- The 36 masked positions, 25 of them in the modelled omission: blocked on a second reception or a clear copy.
-- The 22-letter strip comparison was made after the typescript fit and the pairing notes had been seen, so it is not an independent check: blocked on an independent witness.
+- The 36 masked positions: 32 filled from the third copy, 4 open. Workable: a new reading and word count from the three copies.
+- The 22-letter strip comparison was made after the typescript fit and the pairing notes had been seen, so it is not an independent check. The third copy now has the same five groups, with small differences.
 - No. 384, named in the opening, has not been located: blocked until it is found.
-- The key and layout have no outside witness (second reception, Soviet outgoing copy, HW 12 decrypt): not yet available.
+- No clear copy of the text is known (Soviet outgoing copy, HW 12 decrypt).
 
 ## Escalation
 
@@ -42,4 +48,4 @@ Gathered from the section above and the escalation list (maintainer edit, 18 Dec
 - [x] print — searched the editions named in PRIOR_ART.md; no same-text edition.
 - [x] key-rebuild — ciphertext-only fit on the typescript: all three 892-cell padded variants recover the same width-31 order (RECOVERY.md).
 - [x] retry — two independent image transcriptions, enlarged rereads of the disputed groups, and the fixed order replayed on both transcriptions (see Transcription doubts).
-- [ ] independent witness — a second reception, the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the layout and the key. Not yet available.
+- [x] independent witness — the third copy (part 1, PDF p. 14) confirms the layout and the order. Still not available: the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the text.

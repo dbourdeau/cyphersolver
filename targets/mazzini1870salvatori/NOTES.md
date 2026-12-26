@@ -39,13 +39,9 @@ Two readers: Claude's image transcription and the Gemini agent's agree group for
 
 - g01, g16, g17 - blocker: needs-physical-access. The edition used a copy held by the R. Commissione; that copy or the
   original would show whether VLL. and the digit 1 are the copyist's or the printer's.
-- 11036 (VMMMMXCVIII, to Salvatori, [Genova], 25 Feb 1870, pp. 21-22), not in this target - blocker: no-key-material.
-  Checked at the write-up on the page images (leaves n34-n35): its groups need line I to have at least 38 letters
-  (I.11.10.26.1.2. 15.37.38.18.3.10), line II at least 46 (II.1.2.46.14.2.; II.3.8.2.1.9.21. 6.5. 12.19.40.11.13.16),
-  and lines VIII and IX. Dei Sepolcri is in hendecasyllables (verses 1-7 have 24-31 letters), and an eleven-syllable
-  verse of 46 letters is not to be expected, so the Foscolo key as used in 11037 (one verse a line) does not fit; the
-  Byron (at most 50, but line I has 34), Manzoni and Berchet stanzas do not either. Other verses of the poem were not
-  counted letter by letter. 11036 is not transcribed in full.
+- 11036 (VMMMMXCVIII, to Salvatori, [Genova], 25 Feb 1870, pp. 21-22), not in this target. Read in part on 26 Dec 2026 by
+  Davide Caniatti (issue #4165) with another key, a page of Macchi's *Almanacco istorico d'Italia* for 1870: see
+  `targets/mazzini1870salvatori_feb`.
 
 ## Escalation
 

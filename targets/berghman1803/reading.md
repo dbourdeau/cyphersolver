@@ -2,7 +2,7 @@
 
 Cipher words are between ⟦ ⟧; [?x] marks a cipher word not read strictly (x is the mechanical decode), with its tier in words/<id>.tsv. Clear text abridged with ... where it has no cipher. English: the council letters are translated in the passages with cipher; Berghman's letters are summarised (their full text was already read at the time: clerk's words above the cipher, and his copybook 98B).
 
-Total: 1316 of 1533 cipher words read (85.8%).
+Total: 1350 of 1533 cipher words read (88.1%).
 
 ## C01. J. C. van der Kemp to B. Berghman, The Hague, 5 January 1804 (No 1; Orig., Dupl., Tripl.)
 

@@ -82,10 +82,11 @@ This is not the code of the Dutch legation at Munich (`hogendorp1808`), of Van S
 - Not checked: the other scans, and most of the five deciphered letters behind the key (`siblings/`, PR #4098). Of the letter of
   30 July 1807 (inv. 272), six lines of numbers on scan 26 right and passages of the decipherment on scan 28 right were
   compared with the scan on 26 Dec 2026: they agree.
-- Four numbers of letter No 4 in `siblings/no4-numbers.txt` differ from the scans (Brice Dudout, review of PR #4098, 26 Dec 2026):
+- Four numbers of letter No 4 in `siblings/no4-numbers.txt` differed from the scans (Brice Dudout, review of PR #4098, 26 Dec 2026):
   scan 129 right line 3, last group 540 (typed 510?); scan 132 right line 1, second group 95 (typed 93), and line 7, fifth group 541
-  (typed 511); scan 133 left line 1, last group 407 (typed 607?). The files wait for the contributor, because the alignment and
-  `d-values.tsv` change with them. `key.tsv` already has the right values for 540 and 95.
+  (typed 511); scan 133 left line 1, last group 407 (typed 607?). Team CIARA looked at the four on the scans, agreed, and corrected the
+  numbers, the alignment, `karlsruhe-key.tsv` and `d-values.tsv` (PR #4298). `key.tsv` already had 540, 95 and 407; 541 *mois* is in
+  `siblings/settled-key.tsv` only, and stands in neither No 3 nor No 26. No value and no count of the two letters changes.
 - No person has checked the reading.
 
 ## Transcription doubts

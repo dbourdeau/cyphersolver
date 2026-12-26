@@ -1,6 +1,6 @@
 # SALAMBO 671
 
-Status: in progress. The proposed column order yields fragments of connected Russian. The reading and translation remain provisional.
+Status: in progress. The column order yields fragments of connected Russian. It is confirmed by a second message: without any change it gives Russian for dispatch 504 of 18 November 1920, which has the same key number 01 (`targets/grzhebin1920no504`, Vincent Johansson, issue #4291). The reading and translation remain provisional.
 
 Catalogue 6757 preserves Viktor Kopp’s radiogram 671 to Georgy Chicherin, dated 7 December 1920. The Polish reception copy is held in the Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 7, f. 907 upper, PDF p. 67. The Polish form records a 9 December receipt of the Nauen-to-Moscow transmission and gives the service mark W.70. The spoken check normalizes to `01265`, which also precedes the typed closing `KOPP. AR. AR.` The lower dispatch on the same form is serial 676. [Archive leaf](https://wbh-wyszukiwarka.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=67) · [Catalogue 6757](https://cyphersolver.com/solve/6757.html)
 

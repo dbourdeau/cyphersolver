@@ -122,3 +122,7 @@ William L. L. Williams V directed the work and answered the image questions. Goo
 ## Review of PR #3018, 21 December 2026
 
 The reviewer (AI agent, for the maintainers; not a person) compared f140v.L06 and L11 with the scan and opened f. 142v of the clear copy: both new readings hold. The end of clear_copy.txt was corrected: the copy closes "geschriben Aus Augspurgk den Acht[en] decembris"; the Latin line "Ex augusta octava Decembris Anno xxxij" stands under the cipher on f. 140v, not in the copy.
+
+## The same key in another letter (26 December 2026)
+
+Hieronymus Łaski wrote to Landgrave Philip in this key on 23 May 1532: [`../laski1532`](../laski1532) (Andrew Beling, PR #4280). There the b-shaped 6 (B2) stands twice where the words need i.
