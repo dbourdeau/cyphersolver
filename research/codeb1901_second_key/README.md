@@ -6,6 +6,9 @@
 
 ## Credit
 - **George Lasry**, [The WWI Cipher Repository](https://www.ww1ciphers.com/code/chinese-secret-code-b): the transcriptions, the description of the system and 56 values. All 56 served as fixed points in our alignment. Neither they nor his transcriptions are copied here.
+  His page of the May telegram: [PAAA RZ 201/18444, image 35](https://www.ww1ciphers.com/message/paaa-rz201-18444-img035).
+- **Andrew Sabo** (GitHub lessoteric): first solution, issue #3885.
+- **Brice Dudout**: this second key, prepared with Claude agents.
 - **lessoteric**, issue #3885: the first key and reading, the discovery that the book prints these telegrams, and the correction of one of the 56 values, 7034, from 款 to 銀. We reached the same correction from the print: 8 places out of 8.
 
 **The contents were already known.** A German translation of the April telegram was made in 1901 (RZ 201/18453, images 42-44), and the minister printed both telegrams in his own book.
