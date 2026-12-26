@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "target": "moermann1735",
- "title": "Bavarian drafts from Vienna, 1735 and early 1736 (BayHStA Gesandtschaft Wien 245, 246, 253): the large French code of the envoy Mörmann, key confirmed on words of the time and extended, four drafts of November 1735 and two fragments read in part",
+ "title": "Bavarian drafts from Vienna, 1735 and early 1736 (BayHStA Gesandtschaft Wien 245, 246, 253): the large French code of the envoy Mörmann, key confirmed twice on words of the time and extended, eleven drafts and one fragment read in part",
  "documents": [
   {
    "id": "wien245-image253",
    "read": "read",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 245, image 253 (one opening, fragment)",
-   "date": "1735",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 245, image 253 (one opening of the letter of 29 October 1735)",
+   "date": "1735-10-29",
    "year": 1735,
    "country": "Bavaria",
    "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
@@ -40,8 +40,8 @@
   {
    "id": "wien245-image105",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 245, image 105 (one opening, fragment)",
-   "date": "1735",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 245, image 105 (one opening of the letter of 4 May 1735)",
+   "date": "1735-05-04",
    "year": 1735,
    "country": "Bavaria",
    "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
@@ -69,6 +69,312 @@
     "source": "BayHStA image, 2000 pixels wide; not in this repository",
     "image_quality": "good",
     "notes": "Two copies, the second by an agent without the key; same figures everywhere."
+   }
+  },
+  {
+   "id": "wien245-letter1",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 245, images 101 right to 104, 107 to 112 (whole letter with image 105)",
+   "date": "1735-05-04",
+   "year": 1735,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 798,
+    "distinct": 295,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien245-letter1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies by agents without the key; about ten differences on some 1,500 signs, settled on the image."
+   }
+  },
+  {
+   "id": "wien245-letter2",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 245, images 141 and 142 (whole letter)",
+   "date": "1735-07-04",
+   "year": 1735,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 22,
+    "distinct": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien245-letter2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies by agents without the key; about ten differences on some 1,500 signs, settled on the image."
+   }
+  },
+  {
+   "id": "wien245-letter3",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 245, images 143 right and 144 left (whole letter)",
+   "date": "1735-07-10",
+   "year": 1735,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 109,
+    "distinct": 73,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien245-letter3.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies by agents without the key; about ten differences on some 1,500 signs, settled on the image."
+   }
+  },
+  {
+   "id": "wien245-letter4",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 245, images 149 right and 150 left (whole letter)",
+   "date": "1735-07-13",
+   "year": 1735,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 74,
+    "distinct": 56,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien245-letter4.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies by agents without the key; about ten differences on some 1,500 signs, settled on the image."
+   }
+  },
+  {
+   "id": "wien245-letter5",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 245, images 153 right and 154 left (whole letter)",
+   "date": "1735-08-05",
+   "year": 1735,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 74,
+    "distinct": 55,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien245-letter5.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies by agents without the key; about ten differences on some 1,500 signs, settled on the image."
+   }
+  },
+  {
+   "id": "wien245-letter6",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 245, images 155 right to 157 left (whole letter)",
+   "date": "1735-08-07",
+   "year": 1735,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 179,
+    "distinct": 116,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien245-letter6.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies by agents without the key; about ten differences on some 1,500 signs, settled on the image."
+   }
+  },
+  {
+   "id": "wien245-letter7",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 245, images 157 right (whole short letter)",
+   "date": "1735-08-10",
+   "year": 1735,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 18,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien245-letter7.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies by agents without the key; about ten differences on some 1,500 signs, settled on the image."
+   }
+  },
+  {
+   "id": "wien245-letter8",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 245, images 252 right, 254 to 257 (whole letter with image 253)",
+   "date": "1735-10-29",
+   "year": 1735,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 463,
+    "distinct": 224,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien245-letter8.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies, the second by an agent without the key; differences settled on the image."
+   }
+  },
+  {
+   "id": "wien245-torring",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 245, images 250 and 251 (letter as received, another code)",
+   "date": "1735-10-13",
+   "year": 1735,
+   "country": "Bavaria",
+   "route": "Count Törring -> Franz Hannibal von Mörmann, Vienna",
+   "places": {
+    "from": "unknown",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 162,
+    "distinct": 131,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien245-torring.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies, the second by an agent without the key; differences settled on the image."
    }
   },
   {
@@ -262,7 +568,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 402,
+   "entries": 572,
    "kinds": [
     "syllables",
     "common words",
@@ -280,7 +586,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Wien 245 image 253 has the words written above the numbers at the time. None on the four other openings. The letters as received in Munich were not seen.",
+   "where": "Wien 245 images 252 to 257, 110 and part of 111 have the words written above the numbers at the time, and so has the letter of Törring on 250 and 251. None on the other openings. The letters as received in Munich were not seen.",
    "found": "before attempt",
    "used": true
   },
@@ -298,12 +604,16 @@
    "verification/tools/batir_k7.py",
    "verification/tools/test4.py",
    "verification/tools/test5.py",
-   "verification/tools/build_letters.py"
+   "verification/tools/build_letters.py",
+   "verification/tools/test6c.py",
+   "verification/tools/build245.py",
+   "verification/tools/grade_a.py",
+   "verification/tools/gloss_table.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-26",
   "last_date": "2026-12-26"
  },
@@ -407,19 +717,64 @@
    ],
    "what": "Values that disagreed with the key of moermann1733 seen again on the images of Wien 215, 226 and 227: 303 che, 623 gag (not 629), 1140 roi, 1340 visi, 1346 voi corrected; 4206 il sera and 701 inf confirmed. No word of the letters changes class.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Images 250 to 257 (without 253) and the drafts with cipher of 101 to 157 of Wien 245 copied twice; differences settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "The key of the previous commit, unchanged, against the words written above the numbers on Wien 245 images 252 and 254 to 257: 327 of 346 places exact, best of 5,000 shuffled keys 0.130. On images 110 and 111: 87 of 95, best 0.116.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "The same key on 21 images of letters of May to August 1735 without words above: -1.835 per letter, best of 2,000 shuffled keys -2.092, z 10.42.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "169 lines of key raised, corrected or added from words of the time and 83 from the sense or the rule of the strokes; seven letters read word by word. 730 cipher words of Wien 245: 509 sure, 118 probable, 32 weak or supplied, 71 open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Values found from the sense, hashed, then set beside the key made on Wien 215, 226 and 227 in moermann1733: 14 of 18 common numbers have the same value, two are compatible, two disagree and are graded weak.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.533,
+  "fraction_read": 0.609,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 513/962; probable, weak, supplied and open words are holes. With the probable ones 835/962 = 0.867.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 1004/1648; probable, weak, supplied and open words are holes. With the probable ones 1428/1648 = 0.866. The texts of Wien 246 and 253 were counted with the key of the previous commit.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "Key built earlier by the same contributor on Wien 215, 226 and 227, extended here from words of the time and from the sense.",
   "first_break": false,
-  "key_evidence": "Words written above the numbers at the time on Wien 245 image 253 agree with the earlier key at 75 of 81 places; best of 5,000 shuffled keys 0.247.",
+  "key_evidence": "Words written above the numbers at the time: the earlier key agrees at 75 of 81 places on Wien 245 image 253, and the key of the previous commit, unchanged, at 327 of 346 places on images 252 and 254 to 257; best of 5,000 shuffled keys 0.247 and 0.130.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -441,17 +796,17 @@
    {
     "item": "persons and powers with a letter before the number",
     "blocker": "workable",
-    "detail": "e.91, e.93, e.23, e.25, e.36, e.41, b.13, b.16, b.17, b.31, b.34, b.40, u.78, u.80, u.91, u.138, u.148, O.49, O.106, O.112, O.115, O.126, J.30, J.47, J.85, J.110, J.158 and the man written 224.20.1171.1061; other pages with words above the numbers may name them"
+    "detail": "e.23, e.25, e.36, e.41, e.45, e.57, e.90 to e.93, e.110, e.111, b.31, b.34, b.40, u.78, u.80, u.91, u.105, u.138, u.148, O.49, O.106, O.111, O.112, O.114, O.115, O.126, O.160, J.47, J.110; other pages with words above the numbers may name them"
    },
    {
     "item": "the second code between the brackets of the writer",
     "blocker": "workable",
-    "detail": "words above such numbers stand in Wien 219, 220 and 234"
+    "detail": "fifteen numbers have their word above them in Wien 245; more such words stand in Wien 219, 220 and 234"
    },
    {
     "item": "the other images of Wien 245, 246 and 253",
     "blocker": "workable",
-    "detail": "images 042 to 048 and 053 to 060 of Wien 246 are now read; elsewhere one image in four was seen"
+    "detail": "Wien 245: 101 to 157 and 250 to 257 seen, the German pieces and the letters received in the other code not read; 001 to 100 and 158 to 249 not seen at reading size. Wien 246: 042 to 048 and 053 to 060 read. Elsewhere one image of Wien 253."
    },
    {
     "item": "letters as received in Munich",
@@ -462,18 +817,130 @@
   "texts": [
    {
     "doc": "wien245-image105",
-    "label": "Draft, Wien 245 image 105, 1735",
+    "label": "Image 105, part of the letter of 4 May 1735",
     "transcription": "transcription/wien245-image105.txt",
     "decryption": "decryption/wien245-image105.txt",
     "language": "fr",
     "state": "read in part",
-    "reading": "reading/fragments.md",
-    "translation": "reading/fragments_en.md",
-    "summary": "A project communicated to an unnamed power, and a memory more than thirty years old that two houses ought to unite.",
+    "reading": "reading/letters-wien245.md",
+    "translation": "reading/letters-wien245_en.md",
+    "summary": "The project of the marriage in question communicated to an unnamed power, and a memory more than thirty years old that two houses ought to unite.",
     "cipher_markup": "**",
-    "cipher_words": 44,
-    "holes": 26,
-    "read_share": 0.409,
+    "cipher_words": 47,
+    "holes": 18,
+    "read_share": 0.617,
+    "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien245-letter1",
+    "label": "Letter of 4 May 1735 (without image 105)",
+    "transcription": "transcription/wien245-letter1.txt",
+    "decryption": "decryption/wien245-letter1.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/letters-wien245.md",
+    "translation": "reading/letters-wien245_en.md",
+    "summary": "The marriage of the Duke of Lorraine, the refusal of the Bavarian contingent, troops towards Tyrol, and to whom the two archduchesses will be given.",
+    "cipher_markup": "**",
+    "cipher_words": 382,
+    "holes": 111,
+    "read_share": 0.709,
+    "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien245-letter2",
+    "label": "Letter of 4 July 1735",
+    "transcription": "transcription/wien245-letter2.txt",
+    "decryption": "decryption/wien245-letter2.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/letters-wien245.md",
+    "translation": "reading/letters-wien245_en.md",
+    "summary": "A copy of a report for Munich; he will do what he can to turn aside a march.",
+    "cipher_markup": "**",
+    "cipher_words": 12,
+    "holes": 6,
+    "read_share": 0.5,
+    "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien245-letter3",
+    "label": "Letter of 10 July 1735",
+    "transcription": "transcription/wien245-letter3.txt",
+    "decryption": "decryption/wien245-letter3.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/letters-wien245.md",
+    "translation": "reading/letters-wien245_en.md",
+    "summary": "A courier expected; it will go very badly if the matter goes to open force.",
+    "cipher_markup": "**",
+    "cipher_words": 76,
+    "holes": 20,
+    "read_share": 0.736,
+    "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien245-letter4",
+    "label": "Letter of 13 July 1735",
+    "transcription": "transcription/wien245-letter4.txt",
+    "decryption": "decryption/wien245-letter4.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/letters-wien245.md",
+    "translation": "reading/letters-wien245_en.md",
+    "summary": "The rest of the last report; a full statement given to the court of Vienna.",
+    "cipher_markup": "**",
+    "cipher_words": 48,
+    "holes": 14,
+    "read_share": 0.708,
+    "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien245-letter5",
+    "label": "Letter of 5 August 1735",
+    "transcription": "transcription/wien245-letter5.txt",
+    "decryption": "decryption/wien245-letter5.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/letters-wien245.md",
+    "translation": "reading/letters-wien245_en.md",
+    "summary": "A resolution sent by way of Munich; fear of irritating Count Staremberg again.",
+    "cipher_markup": "**",
+    "cipher_words": 43,
+    "holes": 11,
+    "read_share": 0.744,
+    "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien245-letter6",
+    "label": "Letter of 7 August 1735",
+    "transcription": "transcription/wien245-letter6.txt",
+    "decryption": "decryption/wien245-letter6.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/letters-wien245.md",
+    "translation": "reading/letters-wien245_en.md",
+    "summary": "The Emperor's resolution; the Princess of Brunswick; Törring draws no pension from France; the contingent.",
+    "cipher_markup": "**",
+    "cipher_words": 106,
+    "holes": 39,
+    "read_share": 0.632,
+    "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien245-letter7",
+    "label": "Short letter of 10 August 1735",
+    "transcription": "transcription/wien245-letter7.txt",
+    "decryption": "decryption/wien245-letter7.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/letters-wien245.md",
+    "translation": "reading/letters-wien245_en.md",
+    "summary": "Part of a report and a letter go off.",
+    "cipher_markup": "**",
+    "cipher_words": 16,
+    "holes": 2,
+    "read_share": 0.875,
     "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
