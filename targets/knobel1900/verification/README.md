@@ -33,6 +33,11 @@ The three misses in the drafts are on the right line of the book: *selon toute p
 
 Two of the nine, *courant* 5441 and *mon* 4201, stand on pages whose number we had only filled in from the pattern. We had seen the lines of *long* and *mon* in the book when checking other pages. One group, 8666, is corrected on the list from 8686. The list does not have 0325, so it does not settle that disagreement.
 
+**1e. A draft with place names (added later).** Inventory 10, scan 113, is an undated draft of 19 groups on a journey: Kiaotschou, Weihaiwei and Port Arthur, then a wait for the railway to Peking. The strokes after every fifth figure run through all 19. Copied and hashed before the comparison.
+
+- **Ordinary words:** 14 of 14, and 9 of 9 among groups not seen before (best of 200 shufflings: 5 and 5). *Garder* 7448 stands on a page whose number was only inferred.
+- **Names:** the book does not print these five. We had written down beforehand that each should fall on a blank line at the end of its own letter. All five fall on blank lines, where fewer than 8 lines in 100 have no entry. Four are at the end of their letter; *Kiaotschou* 3480 is not, it is on the last blank line before K. For *Weihaiwei* the last figure can be read 0 or 9, and only 1460 is at the end of W.
+
 **Collation.** The drafts were read again on images 2,400 pixels wide. No figure changed. One word did: *indienne* for our earlier "Indes/indienne". The figures of tests 1 and 2 are as measured before this.
 
 **2. The telegram.** The final key was frozen before George Lasry's page was opened, then applied unchanged. Score: mean log10 frequency of the words of each entry in the *Livre jaune* on China, 1899-1900. Controls: 100 readings with the pages shuffled and 100 with the lines shuffled.
@@ -46,4 +51,4 @@ None of the 200 controls reaches the reading in either run. The second line was 
 
 **3. Agreement with print.** Pichon to Delcassé, 9 June 1900 (*Livre jaune*, No. 52), compared after the reading: the British minister, the idea of an audience, the "question of the empire of China", the powers charging themselves with restoring order, the "extreme gravity of the situation", in the same order.
 
-**Limits.** The same AI agent read the drafts twice, on images 900 and then 2,400 pixels wide (scans 19, 21, 39, 43 and 403 once, at 2,400). No person has collated them. That the units form sentences was judged by the reader, not blind. The book's entries come from the machine-read text of the scan; the doubtful ones were checked on the page images.
+**Limits.** The same AI agent read the drafts twice, on images 900 and then 2,400 pixels wide (scans 19, 21, 39, 43 and 403, and the one in inventory 10, once, at 2,400). No person has collated them. That the units form sentences was judged by the reader, not blind. The book's entries come from the machine-read text of the scan; the doubtful ones were checked on the page images.
