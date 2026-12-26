@@ -110,6 +110,33 @@
         "source": "Two independent cipher-panel readings of inventory 248, scans 14–17.",
         "notes": "One row per physical position in march14/groups21.tsv. The measured count includes every unresolved slot. The full population of distinct underlying groups is unknown."
       }
+    },
+    {
+      "id": "no46",
+      "date": "13 December 1806",
+      "year": 1806,
+      "country": "Kingdom of Holland",
+      "language": "French",
+      "shelfmark": "Nationaal Archief, 2.01.08, inventory 247, scans 545–549",
+      "cleartext_in_document": "unknown",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period clear copy on loose leaves filed with the dispatch, transcribed in v549-1806/n46/clear.txt."
+      },
+      "read": "not read",
+      "length": {
+        "tokens": 1111,
+        "unit": "code groups",
+        "measured": true,
+        "file": "v549-1806/n46/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "One reader, 5,000 px images of scans 545–549.",
+        "notes": "Number and superscript of each group. No second reading."
+      }
     }
   ],
   "system": {
@@ -157,7 +184,8 @@
     "models": [
       "gpt-6.2-astra",
       "gpt-6.1-terra",
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "claude-sonnet-5-6"
     ],
     "human_role": "Andrew Beling directed this project. AI agents transcribed the documents and performed the tests. Models, from the Codex app logs of 19–20 November 2026: reader A of every cipher panel and of the inventory 204A annotations ran on gpt-6.1-terra; reader B on gpt-6.2-astra; the coordinating agent (which transcribed and sealed the French references) and the agent that fitted the table, froze the plans and scored the tests on gpt-6.2-astra. The 14 November survey that located the letters was made by a Claude Opus 5.5 agent with helper agents.",
     "first_date": "2026-11-14",
@@ -215,6 +243,52 @@
       "what": "After both tests, two readers read the later inventory 204A annotations independently (22:16 and 22:18 UTC) and placed the reported 227 in a Munich dispatch. None of the notes entered the Vienna fit.",
       "result": "worked",
       "date": "2026-11-19"
+    },
+    {
+      "kind": "control",
+      "date": "2026-12-26",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "View 549 alone at 900 px, frozen protocol: the 1807 table matched number and mark in 7 of 125 groups (random tables at most 10); the Van Haeften table was at chance.",
+      "result": "failed"
+    },
+    {
+      "kind": "transcription",
+      "date": "2026-12-26",
+      "what": "Claude Sonnet 5.6, one pass: 1,111 groups of N° 46 and its clear copy from 5,000 px images.",
+      "result": "worked"
+    },
+    {
+      "kind": "prediction",
+      "date": "2026-12-26",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Frozen test of the unchanged March 1807 table on N° 46 against its clear copy: 237 of 260 predictions, 610 letters; 1,000 permuted tables at most 290.",
+      "result": "worked"
+    },
+    {
+      "kind": "solver",
+      "date": "2026-12-26",
+      "technique": [
+        "EM alignment"
+      ],
+      "what": "Frozen aligner for a table of this letter stopped on a numerical underflow; two patches gave opposite outcomes. The model was defective and neither figure is used.",
+      "result": "failed"
+    },
+    {
+      "kind": "solver",
+      "date": "2026-12-26",
+      "technique": [
+        "EM alignment",
+        "plaintext matching",
+        "statistical test"
+      ],
+      "what": "Corrected aligner, amendment frozen before its one run: held-out 547L+549R 207 letters (controls at most 102, post hoc), held-out 545R 126 letters (at most 61). Extension to all groups: 158 sure codes, untested.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -248,6 +322,11 @@
         "role": "key or decipherment used",
         "source": "Nationaal Archief, 2.01.08, inv. 248",
         "note": "French clear copies used for training and comparison."
+      },
+      {
+        "who": "dudout",
+        "role": "solution",
+        "note": "N° 46 of December 1806: identification of the code, tests against the period copy and a larger table, with AI agents. The text was known at the time."
       }
     ],
     "key_file": "vienna_contribution/march/key.tsv",
@@ -293,6 +372,17 @@
         "summary": "The period copy reports a conversation with Count Stadion and a request for leave.",
         "decryption": "vienna_contribution/march14/label_coverage21.tsv",
         "note": "Sparse output of the fixed March candidate table, including every slot."
+      },
+      {
+        "doc": "no46",
+        "label": "No. 46, 13 December 1806",
+        "transcription": "v549-1806/n46/cipher.txt",
+        "contemporary": "v549-1806/n46/clear.txt",
+        "state": "decoded, not read",
+        "language": "fr",
+        "summary": "The period copy discusses Austrian anxiety about Galicia after the restoration of Poland, court and military news, and troop movements in Bohemia.",
+        "decryption": "v549-1806/n46/decoded-1807.txt",
+        "note": "Literal output of the March 1807 table."
       }
     ],
     "notes": "The selected predictions use a positional tolerance and count words against historical references. They supply no document-wide read share. Three whole-word candidates matched every opportunity across both held-out letters. Most of the 93 entries remain provisional."
