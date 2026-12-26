@@ -1,0 +1,35 @@
+# Frozen 26 Dec 2026 before any blind reading. Places where the running key AMEN, aligned with Berghman's Translaat (98C 18), needs a cipher form different from our settled reading (berghman1803 settled/M3_S1803f.txt, first alternative).
+# target = the cipher the key would need for the Translaat word at the phase where the neighbouring words decode. span = 1-based positions in target that are doubted; 'len' = the letter count itself is doubted.
+# ACCEPTANCE RULE: two fresh readers, blind to key, Translaat and targets, transcribe every line from enlarged crops (blind/crops). A target is accepted only if BOTH readers' first-choice letters at every doubted position equal the target's AND (for 'len') both readers' letter count for the word equals the target's. If both readers agree on some third form, it is decoded at the same phase and counts only if the decode is itself a word of the lexicon; otherwise the place stays open. One reader alone changes nothing. Words decoding exactly at their phase are the control words: each reader's letter accuracy on them is reported.
+id	word	line	settled	target	span	note
+D01	1	1	tro	ers	1,3	capital E/T; s/o
+D02	4	1	okchyffa	okehyfa	3,len	c/e; ff or f (7 letters)
+D03	5	2	ve	ur	1,2	v/u; e/r
+D04	8	3	rnwonnuwra	qnwonnwwca	1,7,8,9,len	capital Q/R; minim run uw/ww; r/c
+D05	10	3	rkg	qkq	1,3	capital Q/R; g/q
+D06	11	4	nlsrfrw	nlsvfrw	4	r/v
+D07	18	5	vm	rm	1	v/r
+D08	24	6	ets	fts	1	e/f
+D09	30	8	egshfx	eqshfx	2	g/q
+D10	34	8	msmnm	msmrm	4	n/r
+D11	35	9	sorkwe	soukwe	3	r/u
+D12	41	9	ysiaka	yseaka	3	i/c/e
+D13	42	10	uzkspyka	uakxpyka	2,4	z/a; s/x
+D14	46	10	pza	pzx	3	a/x
+D15	47	10	bnfgefryg	bofgefrpg	2,8	n/o; y/p
+D16	53	11	assmtsw	assmtslr	7,8,len	final w/h or lr (8 letters)
+D17	57	12	rbhrgmt	rbhrqml	5,7	g/q; t/d/l
+D18	58	12	fr	fk	2	r/k
+D19	60	12	ybfwtzfa	ybfwtzfz	8	a/z
+D20	63	13	wostemke	wostenrke	5,6,len	m or nr (9 letters)
+D21	67	13	kwogk	kwoqk	4	g/q
+D22	68	13	nsff	nvxpf	2,3,4,len	letter count and letters (5 letters)
+D23	70	14	tagybzi	iaqybzi	1,3	capital I/T; g/q
+D24	75	14	tbmasuf	hbmaswf	1,6	capital H/T; u/w
+D25	78	15	iwiso	isriso	2,3,len	w or sr (6 letters)
+D26	87	16	vm	rm	1	v/r
+D27	94	17	ftmr	fymr	2	t/l/y
+D28	98	18	hrgbwrs	hrqbwrs	3	g/q
+D29	102	18	gka	qka	1	g/q
+D30	106	19	bar	bosr	2,3,len	letter count (4 letters)
+D31	109	19	tkiprgse	tkiprqso	6,8	g/q; e/o
