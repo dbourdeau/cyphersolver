@@ -13,7 +13,7 @@ Status: read (Andrew Beling, with AI agents, 26 Dec 2026). The telegram has 88 t
 ## The document
 
 - FamilySearch, film "Varios: San Luis Potosí. Miscellaneous Records 1879", image 833 of 964, [ark:/61903/3:1:3QS7-L9J7-33BC](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9J7-33BC). FamilySearch shows the film to signed-in users. It was seen in Andrew Beling's own account. No image or crop is copied here.
-- The title of the film does not name the archive that holds the paper, and we have not established it.
+- Holding archive, from FamilySearch's own record for the film: Archivo Histórico del Estado de San Luis Potosí, series *Varios*, vol. 24 (reference "Varios_24_ca. 1879"; image group 100396575).
 - It is a draft: handwriting on a plain sheet, with corrected figures and an addition in the left margin. It lies between the Zacatecas telegram (images 831-832) and Matehuala's answer (834).
 - Images 830 to 836 were opened. The rest of the film was not paged through.
 
@@ -127,7 +127,7 @@ None in the text: every number has a value and every word reads.
 
 ## Escalation
 
-- [x] siblings: the table was put to 13 Mexican folders of 1871-1886 and reads none (see above). In the film only images 830-836 were opened.
+- [x] siblings: the table was put to 13 Mexican folders of 1871-1886 and reads none (see above). In the film only images 830-836 were opened. A word search of FamilySearch's machine text (*clave*, *cifra*, *cifrado*) in this image group and its neighbours 100396573, 574 and 576 to 579 found no other cipher text. Its telegraph accounts for August 1879 (100396579, *Varios* vol. 28, image 537 and one more page) list two cipher telegrams, one of 107 words from C. D[íez] Gutiérrez to Mexico City on 22 August and one to General Treviño, without their texts. A cipher page without one of those words would be missed by such a search.
 - [x] clear-pages: images 831, 832, 834, 835 and 836 transcribed and compared.
 - [x] known-keys: neither San Luis Potosí key of 1878 nor any other of the 13 folders shares this key.
 - [x] print: three web searches and volume 30 (two parts) of the Archivo del General Porfirio Díaz; nothing on the Noriega case.
