@@ -1,7 +1,8 @@
-# Michel de Seure to Henri II, Lisbon, early 1559 (BnF NAF 6638, nos. 4 and 5): seure1558 key family, not read
+# Michel de Seure to Henri II, Lisbon, early 1559 (BnF NAF 6638, nos. 4 and 5): seure1558 key family, read in part
 
-Lead 7045 (our TAMIS report, issue #1519). Work of 9 Dec 2026 (Brice Dudout, with AI agents). Status: attempted, open (not read).
-One small block is already deciphered in the volume itself; the long cipher letter no. 5 is transcribed but not read.
+Lead 7045 (our TAMIS report, issue #1519). Work of 9 Dec 2026 (Brice Dudout, with AI agents). Status: read in part, open avenues
+(26 Dec 2026; see the last section, which corrects the older ones). The clear text of both cipher passages is in the volume
+itself (images 41-46). The sections down to the last one are kept as written on 9 and 21-22 Dec 2026.
 
 ## The manuscript
 - BnF NAF 6638, "Dépêches originales du chevalier de Seure et du S^r de Nicot, ambassadeur de France en Portugal"
@@ -198,3 +199,69 @@ report from Michel de Seure in Lisbon to Henri II, though most lines remain inco
 - 21 Dec 2026 work by `KubaFracek` using **Gemini Helium High** orchestrated by **Gemini Neon**.
 - 9 Dec 2026 prior work by `dudout` (Brice Dudout) using **Claude Opus 5.5 (Anthropic)**.
 
+---
+
+## 26 Dec 2026: No. 5 read in part against its clear text in the same volume (Brice Dudout)
+
+**Correction to the sections above.** They say that the copy has no decipherment of No. 5. It has one: the clear text that
+starts after the cipher block of image 41 and runs to image 46 is the text of the cipher of images 47-55. On 9 Dec it was
+taken for the end of No. 4. **aaymeloglu** pointed this out in issue #3388 (55 of 56 blocks of the older decode in the
+order of the clear text). He also reports there that the two numbers are one letter, dated Lisbon, 12 February 1559; the
+date was not checked here. The text was therefore known in its time and stands in clear in the volume.
+
+**What was done.**
+1. The clear text of images 41-46 was transcribed (`clear_no4_f041-f046.tsv`).
+2. A key was learned automatically from the clear text and the signs of images 41 and 47-52, then applied once to images
+   53-55, with the criteria fixed before the run (`PROTOCOL_clear_v1.md`, `MANIFEST_clear_v1.sha256`; the hashes were kept
+   locally, not timestamped by a third party). Agreement with the clear text, letter by letter:
+
+   | on images 53-55 (1,394 signs, 1,748 clear letters) | accuracy |
+   |---|---|
+   | key learned from the clear text | **0.7511** |
+   | `key.tsv` (edited after seeing these pages) | 0.6968 |
+   | `key_frozen_v1.tsv` | 0.6745 |
+   | seure1558 values alone | 0.3335 |
+   | 200 clear texts with the words shuffled: mean / best | 0.2454 / 0.2574 |
+   | 200 keys with permuted values: mean / best | 0.1772 / 0.2185 |
+
+   All three criteria are met (at least 0.60; best control + 0.30; `key_frozen_v1.tsv` + 0.02). These pages were held out
+   from the fit, not from the reader: they had been decoded on 21-22 Dec and the clear text had been read.
+3. Most of the remaining errors came from the transcription of 9 Dec, which put different signs in one class
+   (`C_tt_gras` = t and *le*; also `S041`, `S042`, `S043`, `S070`, `C_g`, `C_eps`). The nine pages were transcribed again,
+   sign by sign (`transcription2_f047-f055.tsv`), **with the clear text already known**: this is not an independent
+   transcription, and every figure from it is a consistency check. A key from images 47-52 gives 0.8598 on 53-55.
+4. `key_from_clear.tsv` is the key from all nine pages: 3,933 of 4,233 signs (92.9 %) stand on their value.
+   `decryption2.txt` is its unedited output, `alignment2.tsv` the alignment sign by sign.
+
+**Result.** Of the 1,197 words of the clear text that the copied cipher holds, the signs give 951 in full (79.4 %), and
+66 more in another spelling (85.0 % together; that rule was added after the first count). This is under the 95 % bar, so
+No. 5 is graded **read in part**. `reading_no5.md` marks each word; `translation_no5_en.md` is the translation.
+
+**The grade is open to review.** `docs/_check_reading.py` counts 39 of the 95 sentences of the reading as clean (0.41, without
+the file's English header), under the 0.60 or so expected for "read in part". The same text with the `[?]` marks taken off
+scores 0.74, because the word list does not know many spellings and names. "Read in part" was kept because the full clear
+text exists and 79.4 % of its words are given by the signs. No reading review is recorded.
+
+**What the comparison shows about the copy.**
+- f053.31 to f054.01: the copyist wrote "a la Goullette et en Secille par des" twice.
+- f049.01 and f052.29: he skipped "[bu]tin à la ville ou il n'y a quasi [nulle]" and "[asseu]rée qu'il y a grandes et
+  infinyes [richesses]". The clear text has both.
+- Values new or made clear: A = *pour*, tt = *le*, rho = *il*, L2 = *moy*, Res = *perou*, V = *faict*, n = z (sign names of
+  the second transcription; its header describes the shapes).
+
+**Files.** Protocol run: `align_key.py`, `measure_clear.py`, `robinson_values.tsv`, `key_from_clear_v1.tsv`,
+`measure_clear_v1.json`. Second transcription: `align_key2.py` (`split`, `final`), `start_values2.tsv`,
+`measure2_split.json`, `measure2_final.json`, `words2.json`, `make_reading.py`, `reading_counts.json`. `key.tsv` and
+`decryption.txt` of 21-22 Dec are unchanged.
+
+**AI disclosure.** 26 Dec 2026 work by Brice Dudout using Claude Opus 5.6 (Anthropic).
+
+## Transcription doubts (26 Dec 2026)
+- Doubtful signs carry `?` in `transcription2_f047-f055.tsv`.
+- Clear text: "debvoient", "maraus" (for *marrans*), "Valladolic" and "Secille" are written as they look.
+
+## Remaining gaps (26 Dec 2026)
+- **116 words of No. 5 that the signs do not give, and 64 one letter off** (blocker: `workable`): slips of the copyist,
+  doubtful signs, or signs still merged. An independent transcription by someone who has not read the clear text would
+  tell them apart; the original (St Petersburg, ms. 110) would settle the copyist's slips.
+- **Date and numbering**: whether Nos. 4 and 5 are one letter of 12 February 1559 (issue #3388) is to be checked.
