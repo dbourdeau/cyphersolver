@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "delahuerta1924no477",
+ "title": "Adolfo de la Huerta to Juan Manuel Álvarez del Castillo, Washington, radio message no. 477, 7 March 1924",
+ "documents": [
+  {
+   "id": "no. 477",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_1739, PDF p. 24",
+   "date": "1924-03-07",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "Adolfo de la Huerta, Frontera -> Juan Manuel Álvarez del Castillo, Washington",
+   "places": {
+    "from": "Frontera, Tabasco",
+    "to": "Washington, D.C."
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the page or beside it. Heading and close are in clear."
+   },
+   "length": {
+    "tokens": 536,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/downloads/0c483n915?locale=es",
+    "image_quality": "fair",
+    "notes": "Copied by an AI agent, then by another that had not seen the first copy: 533 of 536 letters agree; three settled on an enlargement."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter for one letter. Four blocks of the alphabet without w (a-f, g-l, m-r, s-z), each moved two places. Five rare cipher letters are left open.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "This repository (main ce4a1cf6643) and its issues on 26 Dec 2026: no reading. Web searches and three chapters of Plasencia de la Parra 1998: nothing. Taracena 1960 and Monroy Durán 1924 were not seen. DECODE was not searched."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules. AI agents found the message, copied it, found and tested the key and wrote the folder. No person has checked the image or the reading.",
+  "tools": [
+   "targets/delahuerta1924no477/decode.py",
+   "targets/delahuerta1924no477/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Copied by an AI agent, then by another that had not seen the first copy: 533 of 536 letters agree; three settled on an enlargement.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Search over all substitutions on Spanish four-letter groups; the block rule was seen in the result.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "40 shuffled copies, same free search: best -5.79 against -4.83 for the key (control.py).",
+   "result": "worked"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 520 tokens, 21 types, es-modern order 4: reading -2.455 per letter; random keys -7.464 (z 6.9); key annealed onto shuffled ciphertext best -4.435 (mean -4.529, z 27.4); annealer on the real text -2.455. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-26", "model": "es-modern", "file": "validation.tsv", "tokens": 520, "types": 21, "tokens_per_type": 24.76, "score": -2.455, "nulls": {"random keys": {"n": 200, "mean": -7.464, "sd": 0.722, "max": -5.639, "z": 6.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.529, "sd": 0.076, "max": -4.435, "z": 27.4, "p": 0.1429}}, "power": -2.455, "verdict": "pass", "notes": "claimed per-occurrence score -2.455; polyphony 0.0; 16 unread tokens left out; annealer on the real text from random keys reached -2.455"}, 
+  "class": "read in part",
+  "key": "partial",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A solver on the ciphertext alone. No clear text, crib or other key was used.",
+  "key_file": "key.tsv",
+  "key_evidence": "19 letters found by the solver fall into one simple rule that it did not know. 40 shuffled copies searched the same way stay far below the real text (control.py).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.64,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 64 of 100 cipher words with every letter from the key; a mended or guessed word is a hole.",
+  "verification": ["key confirms", "statistical test", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, key, tests, reading, translation and history."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-12-24",
+    "note": "Named the message in issue #3492 as another substitution worth working on."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "34 mended words and the guess la",
+    "blocker": "needs-physical-access",
+    "detail": "The wrong letters are typed plainly in the only known copy; the sender's draft or another copy would settle them."
+   },
+   {
+    "item": "The name Warren",
+    "blocker": "needs-physical-access",
+    "detail": "Two of six letters are open."
+   },
+   {
+    "item": "Cipher g, s, t, w and z",
+    "blocker": "no-key-material",
+    "detail": "16 occurrences, all in wrong or one-letter words; a second message in the key would fix them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no. 477",
+    "label": "No. 477, 7 March 1924: de la Huerta to Álvarez del Castillo, Washington",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "De la Huerta answers a report that Coolidge has declared the revolt over, asks his envoy to press the rebels' own reports and to send a friend to a Mr Warren, and says that he has no ambition to be president.",
+    "cipher_words": 100,
+    "holes": 36,
+    "read_share": 0.64,
+    "note": "Without the ten words that hold a letter of doubtful shape: 54 of 100."
+   }
+  ]
+ }
+}

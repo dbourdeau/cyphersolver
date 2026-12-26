@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "target": "delahuerta1924no407",
+ "title": "Adolfo de la Huerta to \"Yuco\", radio message no. 407, 5 March 1924: funds for Rafael Zubarán",
+ "documents": [
+  {
+   "id": "no. 407",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_1739, PDF pp. 23-24",
+   "date": "1924-03-05",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "Adolfo de la Huerta, Frontera -> \"Yuco\" (del Río)",
+   "places": {
+    "from": "Frontera, Tabasco",
+    "to": "not stated (probably Cuba)"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the page or beside it. Heading and close are in clear."
+   },
+   "length": {
+    "tokens": 126,
+    "distinct": 58,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/downloads/0c483n915?locale=es",
+    "image_quality": "fair",
+    "notes": "Copied by an AI agent, then by another that had not seen the first copy: 125 of 126 groups agree; one settled on an enlargement."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two figures for one letter. Four rows of the 26-letter alphabet, from B (01-26), T (27-52), X (53-78) and Z (79-00).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 58,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "This repository (main ce4a1cf6643) and its issues on 26 Dec 2026: no reading. Web searches and three chapters of Plasencia de la Parra 1998: nothing. Taracena 1960 and Monroy Durán 1924 were not seen. DECODE was not searched."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules. AI agents found the message, copied it, found and tested the key and wrote the folder. No person has checked the image or the reading.",
+  "tools": [
+   "targets/delahuerta1924no407/decode.py",
+   "targets/delahuerta1924no407/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Copied by an AI agent, then by another that had not seen the first copy: 125 of 126 groups agree; one settled on an enlargement.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Search over the first letters of the four rows, then all 456,976 settings, on Spanish four-letter groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "100 shuffled copies, all settings: best -5.91 against -4.78 for the key; the second-best setting on the real text has -5.22 (control.py).",
+   "result": "worked"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 123 tokens, 57 types, es-modern order 4: reading -2.521 per letter; random keys -6.202 (z 8.2); key annealed onto shuffled ciphertext best -2.363 (mean -2.512, z -0.1); annealer on the real text -2.232. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-26", "model": "es-modern", "file": "validation.tsv", "tokens": 123, "types": 57, "tokens_per_type": 2.16, "score": -2.521, "nulls": {"random keys": {"n": 200, "mean": -6.202, "sd": 0.449, "max": -4.72, "z": 8.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.512, "sd": 0.124, "max": -2.363, "z": -0.1, "p": 0.5714}}, "power": -2.232, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.521; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.232"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A solver on the ciphertext alone, trying the four-row table common in Mexican telegrams of the period. No clear text, crib or other key was used.",
+  "key_file": "key.tsv",
+  "key_evidence": "Best of all 456,976 settings, far above the second; 100 shuffled copies stay far below (control.py).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.6957,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 16 of 23 cipher words with every letter from the key; a mended or guessed word is a hole.",
+  "verification": ["key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, key, tests, reading, translation and history."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Two groups under paper patches",
+    "blocker": "needs-physical-access",
+    "detail": "The r of depositar and the o of operación."
+   },
+   {
+    "item": "Five words with a wrong or lost figure",
+    "blocker": "needs-physical-access",
+    "detail": "Typed plainly in the only known copy; the sender's draft or the copy sent through Hegewisch would settle them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no. 407",
+    "label": "No. 407, 5 March 1924: de la Huerta to \"Yuco\"",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "De la Huerta repeats an order to deposit funds in the name of Rafael Zubarán and to tell him when it is done.",
+    "cipher_words": 23,
+    "holes": 7,
+    "read_share": 0.695652,
+    "note": "No counted word rests on a figure of doubtful shape."
+   }
+  ]
+ }
+}

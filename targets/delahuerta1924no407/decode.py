@@ -1,0 +1,50 @@
+"""Apply key.tsv to transcription.txt and count what is read. Python standard library only.
+
+    python decode.py           writes decryption.txt, the unedited output of the key
+    python decode.py --check   makes it again, compares, and checks words.tsv and reading.md against it
+
+A group that is hidden, or has three digits, is shown as "?". In reading.md a word with [ ] departs from the key or is open:
+it counts as a hole. { } = in clear on the page, not counted."""
+import csv, pathlib, re, sys, unicodedata
+H = pathlib.Path(__file__).resolve().parent
+
+
+def text(name): return (H / name).read_text(encoding='utf-8')
+
+
+def key(): return {l.split('\t')[0]: l.split('\t')[1] for l in text('key.tsv').splitlines()[1:]}
+
+
+def lines(): return [l for l in text('transcription.txt').splitlines() if l and l[0] != '#']
+
+
+def units(s): return s.split()
+
+
+def words(): return list(csv.DictReader(text('words.tsv').splitlines(), delimiter='\t'))
+
+
+def fold(s): return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if 'a' <= c <= 'z')
+
+
+def output():
+    K = key()
+    body = '\n'.join(''.join(K.get(g, '?') for g in units(l)) for l in lines())
+    return '# Output of the key, not corrected. Each line is one line of the transcription.\n' + body + '\n'
+
+
+if __name__ == '__main__':
+    if '--check' not in sys.argv:
+        open(H / 'decryption.txt', 'w', encoding='utf-8', newline='\n').write(output()); sys.exit()
+    K, W = key(), words()
+    assert text('decryption.txt') == output(), 'decryption.txt differs'
+    assert [u for w in W for u in units(w['cipher'])] == [u for l in lines() for u in units(l)], 'words.tsv does not cover the transcription'
+    R = [w for w in re.sub(r'[{][^}]*[}]', ' ', '\n'.join(l for l in text('reading.md').splitlines() if l[:1] != '#')).split() if fold(w)]
+    assert len(R) == len(W), (len(R), len(W))
+    for w, r in zip(W, R):
+        out = ''.join(K.get(u, '?') for u in units(w['cipher']))
+        assert out == w['key output'], w
+        assert fold(r) == fold(w['reading']), (r, w['reading'])
+        assert (out == fold(r)) == (w['status'] == 'read') == ('[' not in r), (r, out, w['status'])
+    n = sum(w['status'] == 'read' for w in W)
+    print(f"{sum(len(units(l)) for l in lines())} groups; {n} of {len(W)} cipher words straight from the key ({n / len(W):.3f}), {len(W) - n} holes")
