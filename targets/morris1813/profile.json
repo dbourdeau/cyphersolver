@@ -1154,7 +1154,8 @@
    "kind": "verification",
    "result": "worked",
    "what": "Added the 17 December and 14 January Triplicates, checked the seven remaining disputed places of 4 January on both additional witnesses, and compared six entries against the original code sheet. No new word from that last inspection. The collated readings give 554/575, 1,949/1,990 and 347/353. See the base counts in NOTES and verify_winter.py. The three Claiborne readings follow the period decipherments, separately. The independent check caught joined candidate strings in copy B. The same one-digit limit now applies to each word in all three letters. Twelve more B words are holes, six supported in the collation. See winter_recheck.tsv."
-  }
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["key matching"], "what": "981 = are (issue #4114, warrofua with Claude): the numerical half of the code sheet gives it, a clerk writes it over 981 in Claiborne's letter and over 681 twice in the J. Q. Adams papers; arc stays the second value (scarcely, 24 March 1815). 'as there are times' in the letter of 4 January 1814 is no longer a hole: 1,950/1,990 across the copies, 1,821/1,991 on copy B. Two further letters with clear copies, 8 and 26 November 1813, noted, not transcribed.", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -1166,7 +1167,7 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "word_share.py counts 5,094 of 5,179 cipher words across fifteen Morris readings, with 85 holes. One text per letter as for No. 27. Keeping only the base copies of the three winter letters gives 4,899 of 5,180, with 281 holes (0.946). The code for a stop in the collated text accounts for the one-word difference. See beling/scripts/verify_winter.py. The three period Claiborne readings are separate.",
+  "fraction_read_source": "word_share.py counts 5,095 of 5,179 cipher words across fifteen Morris readings, with 84 holes. One text per letter as for No. 27. Keeping only the base copies of the three winter letters gives 4,900 of 5,180, with 280 holes (0.946). The code for a stop in the collated text accounts for the one-word difference. See beling/scripts/verify_winter.py. The three period Claiborne readings are separate.",
   "fraction_read": 0.984,
   "parts": [
    {
@@ -1179,7 +1180,7 @@
     "label": "Three Morris letters, 17 December 1813, 4 and 14 January 1814, each read once across its coded copies",
     "method": "read after matching with key from external sources",
     "extent": "complete",
-    "basis": "NARA M31 roll 14, with M37 roll 2 for December. Coded words read 554/575, 1,949/1,990 and 347/353. The base copies give 507/575, 1,820/1,991 and 328/353. See the two counts and the source of each restored word in beling/letters/."
+    "basis": "NARA M31 roll 14, with M37 roll 2 for December. Coded words read 554/575, 1,950/1,990 and 347/353. The base copies give 507/575, 1,821/1,991 and 328/353. See the two counts and the source of each restored word in beling/letters/."
    },
    {
     "label": "Letters of 4 and 11 April and 11 May 1814, 27 January and 24 March 1815 (PR #200)",
@@ -1361,7 +1362,8 @@
     "role": "verification",
     "date": "2026-12-10",
     "note": "Collation with the contemporary decipherment of No. 27 on frames 0206-0207, with OpenAI Codex. Compared two Spanish copies and their period translations with the coded Cevallos note of 20 November 1814. Rechecked the No. 24 clerk, accounted for the three occurrences of relative, and identified the commanders in the Spanish army list. Compared the October and May digits with the two halves of the surviving key. Located and collated the interlinear triplicate of No. 17. Checked two one-digit slips in No. 14 and identified the agreement for the Algiers mission. Collated the two April cipher slips and the Cortes minutes for the tobacco vote preceding the cipher. Checked the competing transcriptions of the last body line of No. 26."
-   }
+   },
+   {"who": "warrofua", "role": "verification", "note": "with Anthropic Claude: 981 = are shown from clerks' words and a clear copy; two further letters of November 1813 located (issue #4114, CC BY 4.0)", "date": "2026-12-26", "source": "https://github.com/dbourdeau/cyphersolver/issues/4114"}
   ],
   "gaps": [
    {
@@ -1500,17 +1502,17 @@
     "reading": "beling/letters/1814-01-04/reading.txt",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.979,
+    "read_share": 0.98,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #2903 (AI agent, for the maintainers); not a person",
      "date": "2026-12-21",
-     "note": "The whole dispatch and the enclosed Keane proposal, read as sentences in the 20 Dec review: coherent, 41 holes marked, 130 carried words listed in carriers.tsv. The base copy alone is 1,820/1,991 (91.4%), so the text stays read in part. Replaces the author's review of 31 Oct, which covered page 0039 only."
+     "note": "The whole dispatch and the enclosed Keane proposal, read as sentences in the 20 Dec review: coherent, 41 holes marked (40 since 26 Dec 2026, 981 = are), 130 carried words listed in carriers.tsv. The base copy alone is 1,821/1,991 (91.5%), so the text stays read in part. Replaces the author's review of 31 Oct, which covered page 0039 only."
     },
     "summary": "Morris sends Monroe an extraordinary proposal made in secret to the Spanish government by R. R. Keane of Maryland, thinks it will not be adopted, and advises a force near Florida against the British. The proposal, whose allegations are its author's, accuses Jefferson and Madison of working to separate Spain's colonies and argues that Louisiana could easily be detached from the United States and made an independent kingdom, guaranteed by Spain, England, Russia and Sweden, as a barrier for Mexico.",
     "cipher_words": 1990,
-    "holes": 41,
-    "note": "Across three coded copies 1,949/1,990, with the sources of 130 words listed in carriers.tsv. Copy B alone 1,820/1,991, 171 holes (0.914). A single doubtful digit or a single qualifying repair is allowed in a word, never both. All 272 image verdicts, the seven later comparisons and the twelve regraded words are documented in checks.md."
+    "holes": 40,
+    "note": "Across three coded copies 1,950/1,990, with the sources of 130 words listed in carriers.tsv. Copy B alone 1,821/1,991, 170 holes (0.915). A single doubtful digit or a single qualifying repair is allowed in a word, never both. All 272 image verdicts, the seven later comparisons and the twelve regraded words are documented in checks.md."
    },
    {
     "doc": "1814-01-14_Triplicate",
