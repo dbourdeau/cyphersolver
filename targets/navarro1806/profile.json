@@ -1,0 +1,198 @@
+{
+ "schema_version": 1,
+ "target": "navarro1806",
+ "title": "Rodrigo Navarro de Andrade, St Petersburg, to António de Araújo de Azevedo, 23/11 December 1806: a letter of the King of Spain found at Charlottenburg",
+ "documents": [
+  {
+   "id": "navarro-1806-12-23",
+   "read": "read",
+   "shelfmark": "Arquivo Distrital de Braga, PT/UM-ADB/FAM/FAA-AAA/E/003169 (item 1411838), image 2",
+   "date": "23/11 December 1806",
+   "year": 1806,
+   "country": "Portugal",
+   "route": "St Petersburg -> Lisbon",
+   "places": {
+    "from": "St Petersburg",
+    "to": "Lisbon"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 1205,
+    "distinct": 69,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Arquivo Distrital de Braga scan, 2778 pixels wide, watermarked",
+    "image_quality": "good",
+    "notes": "Two independent transcriptions by AI agents, 16 differences in 1,213 entries, settled on the image by shape before solving; one sign later split in two after a blind sort by shape. Six signs stay doubtful, one of them a stop."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Homophonic substitution, one sign for one letter, up to five signs for a letter, 69 signs, no word division, two signs for stops.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 69,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 5,
+   "max_per_consonant": 4
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "doubled_letters": "written twice",
+  "notes": "i and j have separate signs. A sister table of the same ministry (FAA-AAA/E/003165) has the same plan and other values."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment, clear copy or print found. The ministry read it at the time: the minister's answer of 9 March 1807 (FAA-AAA/E/003166) repeats its contents. It was opened after the key was fixed.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the search of the Portuguese archives; AI agents found the letter, read the images, found the key and checked it. No person has checked the signs against the images.",
+  "tools": [
+   "solve.py and solve.c (simulated annealing on Portuguese 5-letter statistics)",
+   "decode.py",
+   "count.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: two transcriptions of the 1,205 signs, the second without sight of the first; 16 differences settled by shape and the file hashed before solving.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Andrew Beling, with AI agents: key searched on the cipher alone with letter statistics of Portuguese of 1810: readable in the first run. Only 2 of 20 starts reached the best key at the first settings, against 5 asked for beforehand; with a slower search 40 of 40.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: one sign read as both e and l in the first text was split in two by a blind sort of its 37 places by shape; confirmed by a third agent on 36 of 36.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: 20 copies with the signs shuffled: best -1.249 a letter against -0.756 for the letter. Key from the left page reads 98.1% of the signs of the right page as the full key does, the reverse 95.8%.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Andrew Beling, with AI agents: two stop signs and five rare signs, 22 places in all, set from the words they stand in.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: the minister's answer to this paragraph, 9 March 1807, found among extracts of his dispatches and read after the key was fixed: it repeats the main points of the cipher. No print of the letter found in a short search.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the enciphered signs alone with Portuguese letter statistics (solve.py); seven signs (22 places) set from context. Two related documents of the same ministry were seen before the work; no value was taken from them.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.983,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py on words.tsv: 229 of 233 cipher words given by key.tsv with every sign sure; four words with a sign doubtful on the image are not counted. Word division is ours.",
+  "key_evidence": "Key from one page reads the other (98.1% and 95.8% of the signs). The minister's answer of 9 March 1807 to paragraph 4 of no. 113 (FAA-AAA/E/003166) names the person of credit, the peace with England, the declaration against France and the instructions on neutrality.",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: letter located, transcribed and read; key found"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "four words with a doubtful sign: Budberg (L02), Catolica (L15), quanto (R06), Regente (R16)",
+    "blocker": "needs-physical-access",
+    "detail": "Not settled on the open, watermarked scan; the sheet itself or a scan without watermark would do it. The sense is not in doubt."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "navarro-1806-12-23",
+    "reading_review": {"grade": "A", "by": "PR review of #3968 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Portuguese sentences: connected, 229 of 233 cipher words with every sign sure. Scan not opened."},
+    "label": "Rodrigo Navarro de Andrade to António de Araújo de Azevedo, St Petersburg, 23/11 December 1806, no. 113 § 4 (enciphered part)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.983,
+    "cipher_words": 233,
+    "holes": 4,
+    "cipher_markup": "⟦⟧",
+    "summary": "Lesseps offers to carry Russian peace proposals to Napoleon and Budberg declines; a letter of the King of Spain promising the King of Prussia to turn against France is said to have been found at Charlottenburg; Russia helps Spain towards peace with England; Navarro will keep to Portugal's neutrality.",
+    "note": "Four words with a sign that is doubtful on the image are not counted; their sense is plain."
+   }
+  ],
+  "notes": "No images are included; the scans are open on the site of the Arquivo Distrital de Braga."
+ }
+}
