@@ -38,6 +38,8 @@ No earlier reading found by the contributor in web searches and in this reposito
 
 The scan was opened: the nine groups agree letter by letter.
 
+Second copy (issue #4208, 26 December 2026): Andrew Sabo, with Claude, copied the whole text from the scan before opening our transcription. 62 of 62 letters agree, and the key gives the same reading. The identity of Barrera and the events were not checked. No person has looked at the scan.
+
 ## Provenance and licence
 
 Transcription, key, reading, notes and translation by Luca Di Santo (GitHub: Zelozzzz), with Claude (Claude Code), CC BY 4.0, stated in issue #3487. Filed by the maintainers. No person is recorded as having compared the text with the image.
