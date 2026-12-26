@@ -1,0 +1,46 @@
+table v4: 1364 values with letters (sure 906 )
+marks matched on the odd half: {'double cross': ("'+'", [0, 0, 0, 0, 4]), 'cross': ("'-'", [0, 8, 0, 0, 0]), 'two dots': ("'°'", [0, 0, 0, 1, 0]), 'ring': ('\'"\'', [0, 0, 7, 0, 0]), 'v': ("''", [11, 0, 0, 0, 0]), 'tilde': (None, [0, 0, 0, 0, 0])} columns ['', '-', '"', '°', '+']
+even half: 26 equal of 44 shared codes; 10,000 shuffles: mean 0.05, max 3
+SAME CODE
+
+all rows, same matching
+  absent: 33
+  different probable: 11
+  different sure: 20
+  equal probable: 5
+  equal sure: 52
+  mark not matched: 1
+    | double cross | 73 | 73+ | wordt | s | word | different sure
+    | double cross | 115 | 115+ | gevraagd |  | agen | different sure
+    | double cross | 155 | 155+ | zeker- | s | zekerheid | different sure
+    | double cross | 161 | 161+ | zig |  | zich | different sure
+    | double cross | 240 | 240+ | hof |  | dit | different sure
+    | cross | 22 | 22- | meer- | s | dochdat | different sure
+    | cross | 100 | 100- | door |  | door het | different probable
+    | cross | 736 | 736- | kan |  | caan | different sure
+    | cross | 749 | 749- | af | s | hand | different probable
+    | cross | 776 | 776- | hoog | s | hoo | different probable
+    | cross | 791 | 791- | -ige | c | igen | different sure
+    | cross | 927 | 927- | af- |  | lo | different sure
+    | two dots | 106 | 106° | aan- |  | aanden | different probable
+    | two dots | 163 | 163° | -bie- | c | aanbied | different sure
+    | two dots | 312 | 312° | be- | s | beweeg | different sure
+    | two dots | 324 | 324° | benoeming |  | ben | different probable
+    | two dots | 331 | 331° | van | s | te | different sure
+    | two dots | 332 | 332° | -gen | s | zijn | different sure
+    | two dots | 530 | 530° | dat |  | dat de | different sure
+    | two dots | 640 | 640° | voor- | s | cam | different sure
+    | two dots | 676 | 676° | alles |  | dan | different sure
+    | two dots | 732 | 732° | comp | s | de | different probable
+    | two dots | 820 | 820° | als | s | egter | different probable
+    | ring | 121 | 121" | na- | s | naade | different probable
+    | ring | 195 | 195" | naar- | s | na | different sure
+    | v | 201 | 201 | plan |  | in | different probable
+    | v | 345 | 345 | redenen | s | en | different sure
+    | v | 627 | 627 | vier |  | e | different probable
+    | v | 813 | 813 | vou- |  | v | different probable
+    | v | 837 | 837 | wei- |  | we | different sure
+    | v | 965 | 965 | vrede |  | vreede | different sure
+v4 sure values for codes the issue does not have: 834
+v4 probable values for codes the issue does not have: 442
+same-word pairs in v4 (sure): 248; at multiples of 76: 36; best lengths [(76, 36), (75, 28), (73, 8), (68, 6), (77, 6)]; best of any length in 2,000 shuffles: max 14

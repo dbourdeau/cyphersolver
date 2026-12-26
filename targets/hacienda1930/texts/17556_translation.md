@@ -1,0 +1,3 @@
+# CMLXXV.186.17556, 3 July 1930, Mexico, R. Mancera to L. Montes de Oca, New York: English translation
+
+Your message for the Nacional Revolucionario received too late. I suggest you send future ones directly to the house of Borja, Colima 302, letter B, or if you think it advisable directly to the Nacional Revolucionario, signing them with any name. Borja would arrange for them to be published without alteration as from that paper's correspondent there. REDEX REDEX. Affectionately, the Under-Secretary of Hacienda, Mancera. (The bracketed hole after 'revolucionario' is the letters RECIBI enciphered before the clear RECIBIDO.)

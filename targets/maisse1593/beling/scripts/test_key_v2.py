@@ -84,4 +84,8 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    # 25 Dec 2026: the one held-out test was made on the round-2 files as frozen on 12 Nov 2026. They are kept in
+    # ../beling_2026-11-12/, and the test runs there; the files here now hold the settled signs.
+    import runpy
+    del sys.modules['build_key_v2']; sys.path.remove(str(HERE / 'scripts'))
+    runpy.run_path(str(HERE.parent / 'beling_2026-11-12' / 'scripts' / 'test_key_v2.py'), run_name='__main__')

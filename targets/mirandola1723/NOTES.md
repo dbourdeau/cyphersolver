@@ -55,10 +55,10 @@ No key and no edition found. Searched: this repository, its pull requests and is
 
 ## Escalation
 
-- [ ] siblings: other letters of the legation were not looked at for this key.
+- [x] siblings: fourteen more folders use this code, 1719 to 1726; folders `moermann1719` to `moermann1726e`, `torring1726`.
 - [x] clear-pages: the syllables stand above the numbers on the letter itself.
 - [x] known-keys: catalogue row 582 (Bavarian envoy in Vienna, 1730-1735) has another, larger code.
-- [ ] print: see "Prior art"; editions not searched.
+- [x] print: 26 Dec 2026. DECODE public search, Cryptiana (German page, Habsburg page, code index) and the AI register of HCPortal: nothing on this letter or its code. Not seen: a study of the Bavarian-Austrian talks of 1722-1723.
 - [n/a] key-rebuild: the key comes from the clear text.
 - [n/a] retry: the text is known.
 

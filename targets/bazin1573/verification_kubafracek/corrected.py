@@ -10,7 +10,7 @@ KEY.update({'8': 'a', 'lam': 's', 'wb': 's', '/': '', 'i': '?'})
 M = {r[0]: r[1] for f in ('line_map.tsv', 'heldout_line_map.tsv') for r in rd(f)}
 FIX = {(r[0], int(r[1])): r for r in rd('corrections_after_blind.tsv')}
 def lines():
-    for l in (H.parent / 'pp191_198_transcription.txt').read_text(encoding='utf-8').splitlines():
+    for l in (H.parent / 'main_files_before_2026-12-25/pp191_198_transcription.txt').read_text(encoding='utf-8').splitlines():
         m = re.match(r'(p191\.0\d) \{(.*)\}$', l)
         if m: yield 'p191.c' + m[1][-1], m[1], '|' + m[2] + '|'
     for p in ('191', '192', '193', '194'):

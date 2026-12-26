@@ -77,7 +77,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "online",
-   "where": "Founders Online early-access document 99-01-02-1993 prints the letter decoded, with ten blank gaps; the groups, the key and the decoding route are not given.",
+   "where": "Founders Online early-access document 99-01-02-1993 prints the letter decoded, with ten blank gaps; the groups, the key and the decoding route are not given. Found on 25 Dec 2026 (issue #4054), after this work: the final edition, Papers of James Madison, Secretary of State Series 14 (2025), pp. 504-508 (Founders Online Madison/02-14-02-0491), prints it decoded in full.",
    "found": "before attempt",
    "used": true
   },
@@ -146,7 +146,8 @@
    "result": "partial"
   },
   {"date": "2026-10-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1107 tokens, 390 types, en-modern order 4: reading -2.009 per letter; random keys -3.061 (z 11.0); key annealed onto shuffled ciphertext best -2.145 (mean -2.157, z 16.8); annealer on the real text -2.097. Verdict: pass.", "result": "worked"},
-  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): transcription, group-by-group alignment and the decoded letter (contributor's reading.txt); key = rebuilt Pinckney key key_pinckney.tsv", "result": "worked"}
+  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): transcription, group-by-group alignment and the decoded letter (contributor's reading.txt); key = rebuilt Pinckney key key_pinckney.tsv", "result": "worked"},
+  {"date": "2026-12-25", "kind": "literature search", "what": "warrofua, with Claude, found the letter printed in full in the Papers of James Madison, Secretary of State Series 14 (2025), and words of the time over 15 of the numbers on other pages of M31: ten values corrected, nine added (issue #4054, key_corrections.tsv).", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-10-11", "model": "en-modern", "file": "validation.tsv", "tokens": 1107, "types": 390, "tokens_per_type": 2.84, "score": -2.009, "nulls": {"random keys": {"n": 200, "mean": -3.061, "sd": 0.095, "max": -2.861, "z": 11.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.157, "sd": 0.009, "max": -2.145, "z": 16.8, "p": 0.1429}}, "power": -2.097, "verdict": "pass", "notes": "claimed per-occurrence score -1.967; polyphony 0.041; 38 unread tokens left out; annealer on the real text from random keys reached -2.097"}, 
   "class": "read",
@@ -173,22 +174,22 @@
    {
     "item": "code group 633 ('his [?] intrigues')",
     "blocker": "no-key-material",
-    "detail": "occurs once, over a struck group"
+    "detail": "occurs once, over a struck group; past in the print of 2025 and on another page of the film"
    },
    {
     "item": "code groups 632, 455, 1482 ('destitute of ?-r-i-?-?')",
     "blocker": "no-key-material",
-    "detail": "each occurs once; 'pride' fits but is not decoded"
+    "detail": "each occurs once; patriotism in the print of 2025; 632 pat on another page of the film"
    },
    {
     "item": "code groups 767, 679, 378 ('the vast [?] Spain by the war')",
     "blocker": "no-key-material",
-    "detail": "each occurs once; Founders prints 'costs brought about'"
+    "detail": "each occurs once; distress brought upon in the print of 2025; 679 brought and 378 upon on other pages of the film"
    },
    {
     "item": "one group ending in 4, frame 0364 right, left edge",
     "blocker": "illegible",
-    "detail": "digits lost in the binding"
+    "detail": "digits lost in the binding; but in the print of 2025"
    },
    {
     "item": "916 after 'the Prince of [x47]' in the postscript",
@@ -211,7 +212,9 @@
   "credits": [
     {"who": "feyseel", "role": "solution", "note": "PR #21: transcription, Pinckney legation code rebuilt to 414 rows, letter decoded", "date": "2026-10-04", "source": "https://github.com/dbourdeau/cyphersolver/pull/21"},
     {"who": "founders", "role": "key or decipherment used", "note": "decoded text printed in Founders Online early access 99-01-02-1993, aligned with the code", "source": "Founders Online, Madison/99-01-02-1993"},
-    {"who": "contemporary", "role": "verification", "note": "Jacob Wagner's 1803 decode of Pinckney's despatch: 45 of 47 shared groups agree"}
+    {"who": "contemporary", "role": "verification", "note": "Jacob Wagner's 1803 decode of Pinckney's despatch: 45 of 47 shared groups agree"},
+    {"who": "founders", "role": "prior solution", "note": "The editors of the Papers of James Madison print the letter decoded in full (Secretary of State Series 14, 2025, pp. 504-508)", "source": "https://founders.archives.gov/documents/Madison/02-14-02-0491"},
+    {"who": "warrofua", "role": "key corrected", "note": "with Anthropic Claude: the full print found; ten values corrected and nine added (issue #4054)", "date": "2026-12-25", "source": "https://github.com/dbourdeau/cyphersolver/issues/4054"}
   ],
   "texts": [
    {

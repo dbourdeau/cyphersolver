@@ -1,5 +1,7 @@
 # Reading: Goslinga to Reinhard van Reede-Ginkel, Compiègne 23 July 1730 (catalogue 2534)
 
+> **Superseded on 25 December 2026** by `1730-07-23_reading.md` and `1730-07-23_translation.md`, read with the code book of the time. This file is kept as the reading from the slip.
+
 Proposed state: read. Gelders Archief 0613 inv. 3889, scans 23, 24 and 27; contemporary decipherment slip on scan 25.
 The letter is in French; the Dutch passages below hold the code, with clear Dutch words between the code groups. The
 line-by-line marked text is in `reading_goslinga1730_marked.md`. Square brackets: a word or name group, its value

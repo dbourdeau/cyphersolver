@@ -1,8 +1,8 @@
 # psrnotebook1907: the enciphered address notebook "Б. О." of the Socialist Revolutionary Party, c. 1907
 
-Status: in progress. 27 of the notebook's images are deciphered in part with six rebuilt key pages: 440 of 597 enciphered words (73.7%) come out of the numbers with no letter corrected, supplied or doubtful. The other pages use other key pages and are to follow from the contributor.
+Status: in progress. 37 of the notebook's images are deciphered in part: 597 of 862 enciphered words (69.3%) come out of the numbers with no letter corrected, supplied or doubtful. 27 images use six key pages rebuilt from the numbers (440 of 597 words, 73.7%); ten use six pages of the printed book (157 of 265, 59.2%; image 47 is decoded, not read). The other pages use other key pages and are to follow from the contributors.
 Method: key recovered from ciphertext-only.
-Catalogue: 11847 (stays open for images 21-23, 33-38, 41-43, 45-47, 57 and 64-87).
+Catalogue: 11847 (stays open for images 21, 22, 33, 34, 35 right, 36-38, 41-43, 46, 57, 64, 66-69, 71-74, 76-79, 81-84 and 86).
 
 International Institute of Social History (IISG), Amsterdam, Partija Socialistov-Revoljucionerov Archives, ARCH01038, [inv. 743](https://hdl.handle.net/10622/ARCH01038.743), images 21-87. The scans are linked, not copied. The year is inferred from dated papers of the folder.
 
@@ -14,6 +14,12 @@ International Institute of Social History (IISG), Amsterdam, Partija Socialistov
 | 39, 40 | K | 108 | 337 | 40 | 35 (87.5%) | [numbers](transcription-k.txt), [key](key-k.tsv), [output](decryption-k.txt), [reading](reading-k.md), [English](translation-k.md) |
 | 48-50, 53-56, 60 | X+1 | 128 | 968 | 145 | 93 (64.1%) | [numbers](transcription-x1.txt), [key](key-x1.tsv), [output](decryption-x1.txt), [reading](reading-x1.md), [English](translation-x1.md) |
 | 51, 52, 61-63 | X | 132 | 818 | 133 | 94 (70.7%) | [numbers](transcription-x.txt), [key](key-x.tsv), [output](decryption-x.txt), [reading](reading-x.md), [English](translation-x.md) |
+| 35 (left), 85, 87 (left), 87 (right) | p. 4 | printed page | 571 | 82 | 50 (61.0%) | [numbers](transcription-p4.txt), [key](key-p4.tsv), [output](decryption-p4.txt), [reading](reading-p4.md), [English](translation-p4.md) |
+| 80 | p. 19 | printed page | 200 | 26 | 17 (65.4%) | [numbers](transcription-p19.txt), [key](key-p19.tsv), [output](decryption-p19.txt), [reading](reading-p19.md), [English](translation-p19.md) |
+| 47 | p. 24 | printed page | 180 | 16 | 2 (12.5%) | [numbers](transcription-p24.txt), [key](key-p24.tsv), [output](decryption-p24.txt), [reading](reading-p24.md), [English](translation-p24.md) |
+| 45 | p. 40 | printed page | 169 | 25 | 12 (48.0%) | [numbers](transcription-p40.txt), [key](key-p40.tsv), [output](decryption-p40.txt), [reading](reading-p40.md), [English](translation-p40.md) |
+| 65, 70, 75 | p. 94 | printed page | 650 | 91 | 66 (72.5%) | [numbers](transcription-p94.txt), [key](key-p94.tsv), [output](decryption-p94.txt), [reading](reading-p94.md), [English](translation-p94.md) |
+| 23 | p. 186 | printed page | 183 | 25 | 10 (40.0%) | [numbers](transcription-p186.txt), [key](key-p186.tsv), [output](decryption-p186.txt), [reading](reading-p186.md), [English](translation-p186.md) |
 
 `python verify.py` looks up every number again.
 
@@ -46,7 +52,7 @@ The review of 25 December 2026 tested this with the texts on Wikisource ([Gorky]
 
 So the book is right, and X and K are one page. The printed pages were not seen: the line breaks are inferred, so a place that does not agree may be a wrong letter of the key or a wrong line break here. The lines settle some letters already: on A, 1/1 п, 14/1 э, 15/4 а (not ь), 16/9 б, 18/8 ж and 22/4 т, which gives *Павчинскому*, *Эльцен*, *3 бат.* and *Бужинскому*; on X+1, 1/7 is ъ, so "Крещатикъ" on image 56 has no extra letter; on X, 6/2 is о and 18/3 is у.
 
-The key files here are still the ones rebuilt from the numbers alone, and the counts above have not changed. Issue #3871 also reports readings of images 23, 35, 45, 47, 65, 70, 75, 80, 85 and 87, on key pages 4, 19, 24, 40, 94 and 186; the files are in a Zenodo archive ([10.5281/zenodo.25622373](https://doi.org/10.5281/zenodo.25622373), CC BY 4.0) and have not been checked here.
+The key files here are still the ones rebuilt from the numbers alone, and the counts above have not changed. PR #3969 (25 December 2026) added eleven printed pages as key files (4, 18, 19, 24, 25, 40, 94, 166, 186, 272, 318) and the readings of images 23, 35 (left), 45, 47, 65, 70, 75, 80, 85 and 87. No copy of the 1906 printing was seen: the pages were set out line by line from the digital texts, so a line break can be wrong. The review found 330 of the 360 lines letter for letter in the Wikisource texts (the others differ by spelling or by a gap in the text), and page 18 runs on into 19 and page 24 into 25. The rebuilt pages agree with them on 95 of 132 places (X, page 25), 89 of 108 (K, page 25), 92 of 128 (X+1, page 18), 53 of 84 (T, page 166), 76 of 93 ("318") and 62 of 75 (A, page 272). The readings of images 24-32, 39, 40, 44, 48-56 and 58-63 have not been done again with the printed pages; Jacob Houtrouw has these. The files are also in a Zenodo archive ([10.5281/zenodo.25622373](https://doi.org/10.5281/zenodo.25622373)).
 
 ## Checked in the review of issue #3611 (24 and 25 Dec 2026, an AI agent)
 
@@ -65,11 +71,13 @@ None found: the contributor's web search of 24 December 2026 and the catalogue's
 
 - 3 against 8, 4 against 6 or 7, 0 against 6 after a 1, 12, 13 and 18 against each other - read: as given; checked: image (contributor), decode
 - Numbers changed after the key was known: 45 (images 24-28), 6 (T), 16 ("318"), 0 (K), 1 (X+1), 3 (X); listed in issue #3611 - read: as given; checked: image (contributor), decode
+- Images 60-63: the contributor's second copy differs from the files here in 31 of 688 numbers (issue #3871, 25 Dec 2026); the correction is to follow in issue #3611 - read: as given; checked: image (contributor)
 - Images 24-27 were copied twice, all others once - read: as given; checked: image (contributor)
 
 ## Remaining gaps
 
-- images 21-23, 33-38, 41-43, 45-47, 57 and 64-87 - blocker: not-attempted; other key pages, the contributor is working on them
+- images 21, 22, 33, 34, 35 (right), 36-38, 41-43, 46, 57, 64, 66-69, 71-74, 76-79, 81-84 and 86 - blocker: not-attempted; other key pages, the contributors are working on them; 22, 35 (right) and 46 are copied in `transcription-open.txt`
+- image 47 (key page 24): long stretches do not divide into words - blocker: workable; the line breaks of page 24 need a printed copy
 - places with no letter or a doubtful one on the key pages - blocker: workable; the printed pages of the book identified in issue #3871 give them
 - three numbers under blots (images 30 and 52) - blocker: illegible
 
@@ -78,10 +86,10 @@ None found: the contributor's web search of 24 December 2026 and the catalogue's
 - [ ] siblings: the other pages of the notebook, and catalogue 11846, 11848, 11850-11852 of the same folder
 - [n/a] clear-pages: none in the notebook
 - [x] known-keys: the two books of catalogue 11853 tried by the contributor on seven key pages; neither fits (best 10-17% of the places, chance; controls 94-96%)
-- [ ] print: the book is identified (issue #3871); its pages, line by line, still have to go into the key files
+- [ ] print: the book is identified (issue #3871); eleven pages are set out from the digital texts (PR #3969); a printed copy has not been seen
 - [x] key-rebuild: six key pages, 620 places
 - [x] retry: every number looked up again in the review
 
 ## Credit
 
-Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.5 and Claude Opus 5.6: transcription, keys, readings and translations, issue #3611, CC BY 4.0. João Costa (joaocpst-code), with Antigravity (Gemini): the printed key book, issue #3871, CC BY 4.0. No person has compared the numbers with the scans. Catalogue entry: the maintainers' sweep of December 2026.
+Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.5 and Claude Opus 5.6: transcription, keys, readings and translations, issue #3611, CC BY 4.0. João Costa (joaocpst-code), with Antigravity (Gemini): the printed key book, issue #3871; eleven key pages and the transcription, reading and translation of images 23, 35 (left), 45, 47, 65, 70, 75, 80, 85 and 87, PR #3969; CC BY 4.0. No person has compared the numbers with the scans. Catalogue entry: the maintainers' sweep of December 2026.

@@ -104,6 +104,39 @@
     "image_quality": "good",
     "notes": "Two blind AI readers, adjudicated by the contributor (his agreement figures in NOTES). Compared with the full-size IIIF images here: 5665 every line of 00007L and 00006R and the two margin lines (round 31), 5666 both lines of 00349R (round 31), 5704 lines 1-9 of 00361R (round 28); all agree group for group. Five groups of 5665 sit on altered or doubtful figures (NOTES, Transcription doubts)."
    }
+  },
+  {
+   "id": "malmo_16770822",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/8, R0003390 00008R-00009R",
+   "date": "1677-08-22",
+   "year": 1677,
+   "country": "Sweden",
+   "route": "Göran Sperling, vice-governor and commandant (Malmö) -> King Charles XI (with the army)",
+   "places": {
+    "from": "Malmö",
+    "to": "Charles XI's field army"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The chancery wrote the words above the numbers."
+   },
+   "length": {
+    "tokens": 397,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_16770822.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet images, downloaded by hand",
+    "image_quality": "good",
+    "notes": "Two transcriptions made without sight of each other; differences settled on the image before the key was applied (AI agents, 25 Dec 2026)."
+   }
   }
  ],
  "system": {
@@ -348,7 +381,7 @@
    "contemporary decipherment"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.95,
+  "fraction_read": 0.937,
   "credits": [
    {
     "who": "teamciara",
@@ -384,6 +417,13 @@
     "note": "198 = Konungen i Dannemark (gloss on R0003390_00037) and the clear copy of 5665 on R0003390_00010, with AI agents",
     "date": "2026-12-22",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1567"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1567",
+    "note": "transcription and reading of the letter of 22 August 1677 with the key unchanged and the chancery's decipherment; with AI agents"
    }
   ],
   "gaps": [
@@ -405,7 +445,7 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_5665.txt, reading_5666.txt, reading_5704.txt, cipher words outside ⟨⟩, code 170 (Eders Kongl. Maj:t) counted as one word: 5665 196 of 205 (22 Dec 2026: 198 = Konungen i Dannemark, glossed on 00037 and in the clear copy 00010; 195 before), 5666 8 of 8, 5704 44 of 48 (00361R 28 of 31, 00362L 16 of 17, issue #2518); every [?word] and every word with a supplied letter a hole; 248 of 261 = 0.9502 in all. Not counted: with the words settled by the clear copy 00010, 5665 would be 205 of 205 (NOTES)",
+  "fraction_read_source": "reading_5665.txt, reading_5666.txt, reading_5704.txt, cipher words outside ⟨⟩, code 170 (Eders Kongl. Maj:t) counted as one word: 5665 196 of 205 (22 Dec 2026: 198 = Konungen i Dannemark, glossed on 00037 and in the clear copy 00010; 195 before), 5666 8 of 8, 5704 44 of 48 (00361R 28 of 31, 00362L 16 of 17, issue #2518); every [?word] and every word with a supplied letter a hole; 248 of 261 = 0.9502 in all. Not counted: with the words settled by the clear copy 00010, 5665 would be 205 of 205 (NOTES) Letter of 22 August 1677 (reading_16770822.txt, 25 Dec 2026): 71 of 71 with the words the chancery wrote above the numbers, 63 by the key alone, which is the count used here; 311 of 332 in all.",
   "codes_open": {
    "open": 0,
    "total": 6,
@@ -476,6 +516,22 @@
      "reader_kind": "model",
      "independent": false
     }
+   },
+   {
+    "doc": "malmo_16770822",
+    "label": "Malmö, 22 August 1677 (00008R-00009R)",
+    "transcription": "transcription_16770822.txt",
+    "decryption": "decryption_16770822.txt",
+    "reading": "reading_16770822.txt",
+    "translation": "translation_16770822.txt",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.887,
+    "cipher_words": 71,
+    "holes": 8, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 63 of 71 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
+    "floor_used": false,
+    "summary": "A list of the artillery in Malmö and of the horses needed to move it; the citizens can raise hardly six or eight pairs, and next to nothing has come in to the magazine.",
+    "clear_markup": "⟨⟩"
    }
   ],
   "notes": "Issue #1567 and PR #1610 by Viktor Kvant (Precatio). Round 31 (9 Dec 2026): all three transcriptions compared with the images, the key applied to the glossed leaves, every hole enlarged; written up as read in part (5666 read; 5665 and 5704 under the bar on writer's figures). Round 37 (10 Dec 2026): the volume paged; code 195 glossed Landskrona on 00316R, so 5665 reaches 195 of 205 (95.1%); 231 of 244 in all, 5704 still under the bar. Issue #2518 (17 Dec 2026): the letter's second page 00362L (74 groups, 17 words, 16 sure) added from Brice Dudout's report and re-read here: 5704 44 of 48, 247 of 261 in all. 22 Dec 2026: 198 = Konungen i Dannemark and a clear copy of 5665 found on 00010 (Brice Dudout, with AI agents): 248 of 261, 5704 still under the bar."

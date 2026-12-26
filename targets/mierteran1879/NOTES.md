@@ -3,8 +3,8 @@
 Status: in progress (class read in part; under the 80% floor of the open-avenues tier). Maintainer decision of 24 Dec
 2026 (below): a word is sure only if it is sure on the frozen `transcription.txt` or on an independent transcription;
 words whose figures an AI agent changed or admitted on the scan after the decode was known are holes. Strict count of
-the v2 readings: 151 of 196 cipher words sure (0.770); 27 Feb 1.40 p.m. 27/34, 27 Feb 2.10 p.m. 21/23 (read by the
-short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 79/112, 16 Apr 24/27. Before the decision: 159 of 197
+the v2 readings: 155 of 196 cipher words sure (0.791; 151 before the second copy of 26 Dec 2026, below); 27 Feb 1.40 p.m. 27/34, 27 Feb 2.10 p.m. 21/23 (read by the
+short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 83/112, 16 Apr 24/27. Before the decision: 159 of 197
 (0.807); before the escalation pass: 149 of 198 (0.753). The pre-registered held-out test on the telegram of 16 April
 **failed its absolute bar** (0.806 < 0.85) while clearing the margin over shuffled keys; key K2 of 24 Dec 2026 is not
 covered by it. Scan re-readings are by AI agents, not blind; no person has compared the transcription with the scan.
@@ -83,9 +83,9 @@ half clear and half cipher counting as cipher:
 |---|---|---|---|---|---|
 | T1 | 27 | 7 | 34 | 0.794 | read in part |
 | T2 | 21 | 2 | 23 | 0.913 | read (short-text floor: under 40 words, 2 holes) |
-| T3 | 79 | 33 | 112 | 0.705 | read in part |
+| T3 | 83 | 29 | 112 | 0.741 | read in part |
 | T4 | 24 | 3 | 27 | 0.889 | read in part |
-| all | 151 (77.0%) | 45 | 196 | | read in part (in progress; under the 80% floor) |
+| all | 155 (79.1%) | 41 | 196 | | read in part (in progress; under the 80% floor) |
 
 Counted under the maintainer decision of 24 Dec 2026 (below). Before it (escalation pass of 24 Dec 2026): T3 87 of 113,
 all 159 of 197 (0.807).
@@ -140,6 +140,28 @@ one of them is a hole.
 - first group of p. 28 line 14 (Flores) - read: 86 or 85 under a pencil stroke; checked: image, decode (85 = f gives *Flores*). Unresolved: a hole.
 - `??` (T4, p. 27 line 1) - read: torn corner after 24; one group may be lost; checked: image, decode. Unresolved.
 No second, blind transcription was made; no person compared the transcription with the scan.
+
+## A second copy of the four telegrams (issue #4024, warrofua with Anthropic Claude, 25 Dec 2026)
+
+An AI agent copied all four telegrams again from the scan before it opened this folder or the key. The copy is in `verification/blind_copy_4024/` as posted
+(CC BY 4.0 by the statement in issues #3719 and #3726); the five SHA-256 values were recomputed in the review of 26 Dec 2026 and agree. The order of the steps
+rests on the contributor's word. The agent had been told the names Suárez and Agüero. A second agent of the same model read 188 groups again with the same figures. No
+person has checked it, and the review did not compare it with the scan.
+
+What it would change in the count, with `key_K2.tsv` (decoded again in the review):
+
+| rule | words sure of 196 |
+|---|---|
+| before (without this copy) | 151 (77.0%) |
+| with it, leaving out Suárez and Agüero (names known to the reader) and diez, siete, ayudante, Gutiérrez (both older copies agree against it) | 155 (79.1%): Jefe, Juan, Atanasio, Ruvalcaba |
+| with it, every word without a doubt mark | 161 (82.1%) |
+| with it, doubtful figures settled by another copy (pueden, Jacinto, capitán) | 164 (83.7%) |
+
+**Decision of the maintainer (Daniel Bourdeau, 26 Dec 2026): the blind AI copy counts as an independent transcription, and the cautious count holds, 155 of 196
+(79.1%).** *Jefe*, *Juan* (after the first capitán), *Atanasio* and *Ruvalcaba* in T3 become sure: T3 83 of 112. Still under the 80% floor: in progress, no page.
+
+Names from print, not checked in the review: Cuesta is Colonel Miguel Cuesta, military commander at Veracruz; a second lieutenant Jacinto Robleda of the 23rd Battalion is
+named in a telegram of the War Minister of 11 June 1879 (Carlos Tello Díaz, "Mátalos en caliente", Letras Libres, October 2018, pp. 50-51).
 
 ## The escalation pass of 24 Dec 2026
 

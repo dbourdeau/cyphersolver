@@ -1,0 +1,13 @@
+# Mörmann to the Elector Max Emanuel, Vienna, 2 February 1725 (BayHStA, Gesandtschaft Wien 153, images 251 right-253), in English
+
+Working translation by a Claude agent. **Bold** = in cipher. {word} = probable (a value given here from the context, grade D). [word] = supplied or corrected. [?word] = doubtful. ‹n› = number without a value.
+
+Most gracious lord. I have already humbly reported to Your Electoral Highness that I had **the Empress** told through **her {confessor}** that **the Emperor**, as **{Eugene}** informed me in confidence, wished to speak with **[her]** about the Cifuentes affair. Upon this **the Empress** let me know **today** through **her** said **{confessor}** that **she** had already [heard] this too, and had further learned that **she** was to write to **Your Electoral Highness**, so that **you** might give way in the said Cifuentes affair; but this did not seem fitting to **her, the Empress**.
+
+**She** had also had **the Emperor spoken** to further about it through **the [reigning] Empress**, and **he** had then **let her, the Empress, be told** through **the [reigning] Empress** that **he** would shortly **let the resolution issue** in this matter, with satisfaction to Your Electoral Highness; the particulars of it are now to be awaited.
+
+Although this is only an answer in general terms, and it is thus uncertain how such satisfaction will turn out, one will nevertheless have to wait for the further particulars, as the said **{confessor}** also thinks. But if no resolution is to be heard by the end of the present carnival, I shall try to have a further reminder made **to H.I.M.** through **the Empress**.
+
+When the day before yesterday I again pressed the said Cifuentes affair with the Austrian court chancellor, Count von Sinzendorf, he replied that he could not yet tell me anything; but the best would be if Your Electoral Highness would come somewhat nearer. This is just what he has already given me to understand more than once, and it shows well enough where the proposal is leading. Meanwhile I briefly put to him one thing and another that serves the matter.
+
+When I spoke these days with **Countess Batthyány** about the said Cifuentes affair, **she** told me that **{Sinzendorff}** was again so entangled with **the Spaniards**, in order to secure **the {cardinalate} for his son**, that **he, {Sinzendorff}**, could undertake **nothing** against **the Spaniards**. But at my request **she, the Countess**, will now remind **{Eugene}** to speak further with **the Emperor**, so as to bring this matter to an end at last. All this I humbly report, so that Your Electoral Highness may know how this long and vexing affair is being attended to. Vienna, 2 February 1725.

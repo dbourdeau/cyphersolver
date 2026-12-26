@@ -1,4 +1,4 @@
-# Undated, February 1917, XI/481.5/76, part 1, PDF pp. 160 and 161
+# about 23 February 1917, XI/481.5/76, part 1, PDF pp. 160 and 161
 
 ⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling as sent.
 

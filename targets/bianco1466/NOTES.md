@@ -72,6 +72,12 @@ Status: in progress. **Decoded, not read** (class "not read"; method: read with 
   `{div}`, `:`; `4`, `t`) may stand for another, flagged doubtful; leftover dots, colons and dashes are separators; plain `p`
   decodes as qua although que and non may share it (first entry wins). Details: `verification/freeze/PROTOCOL.md`.
 
+## A decipherment in the same volume, f. 322r (issue #4046, 25 Dec 2026)
+
+Davide Caniatti (AndreottiVIII) found that the two cipher passages are written out in clear on f. 322r of italien 1591 ([Gallica view 332](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100373919/f332/full/max/0/default.jpg)). The review looked at the leaf. It begins *Io dubito che non intervenga qualche cosa sinistra*, tells of Antonio da Romagnano and the three marriages, and ends with the *matrimonio* and a closing phrase. The hand looks of the time; no expert has judged it. The leaf has no date and no signature.
+
+So the text was known when the letter arrived, and the leaf can be used to correct the key. The decode in this folder was made without it and is unchanged.
+
 ## Remaining gaps
 - 26 signs the settled key does not contain (`c~` 5, `c',` 5, `r 4`/`r` 3, `p__` 3, `e_` 2, `e,` 2, and single others) - blocker: workable (a better image of the key page)
 - about 45 hole words whose signs decode to letters that do not make the word (homophone cells misread at the key's resolution) - blocker: workable

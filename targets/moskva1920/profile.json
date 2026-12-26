@@ -6,7 +6,7 @@
   {
    "id": "12220",
    "read": "not read",
-   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 2, PDF pp. 38-45 (typed copies; pencil receptions in part 1 pp. 127-136 and part 2 not yet transcribed)",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 2, PDF pp. 38-45 (typed copies; pencil receptions of part 2 in pencil_receptions.tsv; those in part 1 pp. 127-136 not yet transcribed)",
    "date": "23 December 1920",
    "year": 1920,
    "country": "Soviet Russia",
@@ -20,7 +20,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 649,
+    "tokens": 691,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.tsv"
@@ -110,6 +110,12 @@
    "kind": "verification",
    "what": "Review re-implemented the table rule and the additives from the issue text and reproduced the contributor's decryption exactly; the rule also gives the bureau's Kursk table.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Contributor's agent (PR #4003) restored three typed rows, corrected 14 digits, transcribed the pencil receptions of 664/2 pp. 2-7 and 16-20 and wrote the marked reading: 198 of 287 words whole, 133 of them from the typed copies alone.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -158,7 +164,7 @@
     "decryption": "decryption.txt",
     "state": "decoded, not read",
     "summary": "Numbered order of the 14th Army (for the commander Yakir; Zorin, Terpilovsky, Adamovich, Vasilyev): depots, workshops, armoured trains, veterinary and medical services handed to the military district and the field divisions.",
-    "note": "The decryption builds sentences over long stretches (the contributor's passages in contributor_passages.md), but no reading marked against the decryption and no word count exist yet, and the pencil receptions are not transcribed."
+    "note": "The decryption builds sentences over long stretches (the contributor's passages in contributor_passages.md), and reading.txt marks 198 of 287 words as whole (69%), 65 of them with the pencil receptions. Part 4 has only a key output, and there is no translation of the marked reading yet."
    }
   ],
   "key_file": "key.json",
@@ -166,7 +172,7 @@
    {
     "item": "Garbled and lost groups",
     "blocker": "workable",
-    "detail": "Other receptions of the same message in I.301.8.664/665 not yet collated; corrected figures count as holes because the keyword is rebuilt here."
+    "detail": "The pencil receptions of I.301.8.664 part 2 are collated; those in part 1 pp. 127-136 are not; corrected figures count as holes because the keyword is rebuilt here."
    }
   ]
  }

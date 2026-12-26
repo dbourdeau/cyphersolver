@@ -1,0 +1,5 @@
+# 22 February 1917, XI/481.5/76, part 2, PDF pp. 199 and 200
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling in cipher as sent.
+
+Para su superior conocimiento, tengo el honor de transcribir a Ud. ⟦párrafo de un informe que⟧ {rinde} ⟦a⟧ nuestro Cónsul en El Paso, Tex., ⟦uno de los agentes de aquel Consulado que trabajan entre los⟧ {reaccionarios}: «⟦En una entrevista⟧ que tuvieron ⟦hoy Martínez, Acosta, Díaz y otros, dijeron que⟧ creen que si ⟦el General Murguía logra⟧ llegar ⟦a Casas Grandes y batir a⟧ {Salazar} ⟦la cosa se les pondrá muy⟧ seria, porque ⟦el grueso principal que trae Villa no⟧ tiene ⟦parque y lo van obligando a internarse al sur; que Salazar es⟧ el comisionado ⟦para sacar elementos de la frontera y⟧ proveer⟦los de parque⟧; que de no hacerlo, ⟦y si el General Murguía sigue haciéndole la persecución⟧ {como} hasta hoy ⟦se⟧ {le} ⟦ha hecho, creer que se le desparramará la gente y no⟧ podrá presentar ⟦ni atacar una población en toda forma⟧». Saludo a Ud. muy respetuosamente. El Mayor L. H. Fernández.

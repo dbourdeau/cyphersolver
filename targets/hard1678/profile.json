@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "hard1678",
+ "title": "King Karl XI to Colonel Carl Hård (Helsingborg), headquarters at Ljungby, 22 April 1678 (Riksarkivet, Ericsbergsarkivet Vol. 290, A0040371, images 269-270)",
+ "documents": [
+  {
+   "id": "e290-1678-04-22",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Autografsamlingen, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/290 (IIIF A0040371), images 269 (letter) and 270 (address leaf)",
+   "date": "1678-04-22",
+   "year": 1678,
+   "country": "Sweden",
+   "route": "King Karl XI (Ljungby headquarters) -> Colonel Carl Hård (Helsingborg)",
+   "places": {
+    "from": "Ljungby",
+    "to": "Helsingborg"
+   },
+   "language": "Swedish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Completely bare, unglossed royal cipher letter signed Carolus; no clear copy or contemporary decipherment in Vol. 290 (A0040371)."
+   },
+   "length": {
+    "tokens": 212,
+    "distinct": 69,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_hard1678.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet open IIIF A0040371 images 269-270 (Public Domain Mark 1.0); images not reproduced",
+    "image_quality": "good",
+    "notes": "Two isolated blind AI readers (passA.txt, passB.txt; 200/213 clean identical tokens plus 7 shared [a/b] doubts), adjudicated at 10x zoom into transcription_hard1678.txt with all six clerk-on-paper table slips kept verbatim. No independent human eye-check of every digit."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Karl XI's Scanian War System 2A (identical to targets/sperling1677/key.tsv and shared with targets/ascheberg1677/): 3x9 transposed alphabetical homophonic grid on 27-131 (27-60 and 61-95 step 9, 96-131 step 8 plus Swedish å ä ö extras), written I for och, word-boundary nulls in 10-26 (14, 20); no word division.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 69,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Noted as unglossed and untested in targets/ericsberg289-1674/NOTES.md; no prior decipherment or printed edition found in origin/main, catalogue.json, or web searches.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "tools": [
+   "Riksarkivet IIIF (A0040371)",
+   "sips (10x zoom crops, not kept)",
+   "verify_replay.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25",
+  "human_role": "Viktor Kvant directed the archival sweep of Ericsbergsarkivet Vol. 289-290 and Vol. 155 plus Kungl. handskriftsamlingen Vol. 7, applied his existing targets/sperling1677/key.tsv (System 2A) unchanged, and oversaw the dual blind transcription, 10x zoom adjudication, deterministic replay, and write-up by AI agents.",
+  "models": [
+   "Gemini / Antigravity agents run by Viktor Kvant"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "Swept all 373 images of Ericsbergsarkivet Vol. 290 (A0040371), 474 images of Bengt Oxenstierna Vol. 155 (A0040236), and 393 images of A0069169; located the bare Karl XI letter to Colonel Carl Hård on A0040371 images 269-270 and verified no clear copy or contemporary decipherment accompanies it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two isolated blind AI readers (Pass A and Pass B, zero key contact) transcribed all 13 lines (213 tokens including 1 crossed-out token and 1 written I), agreeing cleanly on 200/213 tokens with 7 shared [a/b] doubts; 10x zoom checks resolved the scribe's hooked-1 serifs (91, 81, 71) and kept all six clerk-on-paper table slips verbatim.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "what": "Applied Viktor Kvant's System 2A key (targets/sperling1677/key.tsv) completely unchanged via verify_replay.py: 212/212 legible tokens map (100%), yielding unbroken 1678 Swedish prose (34/40 cipher words clean = 85.0%, or 35/40 = 87.5% with period spelling omtänte; 40/40 by sense; 6 words carry verified clerk-on-paper 1-cell/1-block slips on the 3x9 table).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "first_break": true,
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Viktor Kvant's System 2A table (targets/sperling1677/key.tsv, rebuilt from 1677-1678 chancery glosses in R0003390) applied completely unchanged to the bare 22 April 1678 letter in Ericsbergsarkivet Vol. 290 (A0040371 image 269); 212/212 legible tokens map and decode directly to coherent Swedish prose.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.85,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_hard1678.md against decryption_hard1678.txt: 34 of 40 cipher words clean (85.0%, or 35/40 = 87.5% counting period spelling omtänte; 40/40 = 100% clear in sense), with 6 words marked {+x} for verified clerk-on-paper table slips (39 twice, 50, 32, 114, 20).",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "Six words on clerk-on-paper table slips checked at 10x zoom ({+g}iören 39, {+p}ersohnens 50, rä{+t}t 32, inwent{+e}rade 114, lä{+g}enheet 39, omtän{+k}te 20)",
+    "blocker": "illegible",
+    "detail": "legible on the scan, written wrong on the 3x9 table by the clerk; no second cipher copy or clear copy found in Vol. 290"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "e290-1678-04-22",
+    "label": "Karl XI to Colonel Carl Hård (Helsingborg), Ljungby, 22 April 1678 (A0040371 images 269-270)",
+    "transcription": "transcription_hard1678.txt",
+    "decryption": "decryption_hard1678.txt",
+    "reading": "reading_hard1678.md",
+    "translation": "translation_hard1678_en.md",
+    "language": "sv",
+    "state": "read in part",
+    "clear_markup": "⟨⟩",
+    "read_share": 0.85,
+    "cipher_words": 40,
+    "holes": 6,
+    "summary": "Karl XI tells Colonel Carl Hård at Helsingborg that his remarks on the confidential informant's memorandum are very well devised, notes that headquarters has no opportunity to send them to that person, and instructs Hård to figure out how the informant may safely obtain the necessary intelligence from him.",
+    "note": "212/212 legible tokens mapped with targets/sperling1677/key.tsv unchanged; 34/40 cipher words strictly clean (85.0%, or 35/40 = 87.5% with omtänte; 40/40 clear in sense). Six words carry verified clerk-on-paper table slips marked {+x}. validation.tsv provided for docs/_validate.py. ",
+    "reading_review": {"grade": "B", "by": "PR review of #3972 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in full as Swedish against the English: a short, connected order. 34 of 40 cipher words come whole from the key of sperling1677; the count was redone. In 12 places both blind passes agreed on another figure than the final text (8 of them 87/97 for 81/91); the notes list each one. Not compared with the image."}
+   }
+  ],
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "Viktor Kvant (with AI-assisted sessions): dual blind transcription, 10x zoom adjudication, application of his own targets/sperling1677/key.tsv unchanged, deterministic replay, Swedish reading, and English translation",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "Brice Dudout noted the unglossed April 1678 letter in Ericsbergsarkivet Vol. 290 (A0040371 image 269) as untested in targets/ericsberg289-1674/NOTES.md",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The 1677-1678 Swedish chancery interlinear decipherments in Riksarkivet R0003390 from which targets/sperling1677/key.tsv (System 2A) was originally rebuilt",
+    "date": "1677-1678",
+    "source": "https://lbiiif.riksarkivet.se/arkis!R0003390/manifest"
+   }
+  ]
+ }
+}

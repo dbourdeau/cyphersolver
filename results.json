@@ -14,6 +14,94 @@
    ],
    "rows": [
     {
+     "target": "**Address on a wrapper to Teodor Wessel, Grand Treasurer of the Crown**, Archiwum Państwowe w Łodzi, 39/592/0/1.4/162, scan 4 (filed with the letter of catalogue 4681; contributed by Vincent Johansson (OrjanLax345), issue #4074)",
+     "date": "1771",
+     "landed": "26 Dec 2026",
+     "extent": "complete (8 of 8 words, 32 letters)",
+     "result": "**Key recovered from ciphertext-only**: one letter for one letter; *Do rak I. W. Podskarbiego W. K. Dobrodzieia*, “Into the hands of the Most Honourable Grand Treasurer of the Crown, my benefactor”. The letter it is filed with (`piasecki1771`, a turning grille) uses another cipher and is not read. Six values are shared with the key of `forbes1760`. The two lines were compared with the scan by an AI reviewer; no person has checked it.",
+     "where": "[`targets/wesselwrapper1771/`](targets/wesselwrapper1771/) · [write-up](https://cyphersolver.com/wesselwrapper1771.html)"
+    },
+    {
+     "target": "**Cipher papers of Leona Vicario’s circle**, a leaf (“Mexico 23 de Mayo”), nine lines of verse and six lines of a letter, in two alphabets, plates in Genaro García, *Leona Vicario, heroína insurgente* (1910), pp. 109-110; originals not located (not a catalogue entry; contributed by Andrew Sabo, issue #3917)",
+     "date": "about 1813 (undated)",
+     "landed": "26 Dec 2026",
+     "extent": "partial (leaf 12 of 18 words, 66.7%; verses and letter 27 of 42, 64.3%)",
+     "result": "**Key recovered from ciphertext-only**, two related alphabets of drawn signs: the letters a to z laid on two rows of signs printed without letters on the plate. The leaf is a verse on hopes that never become possessions, the second piece a rhyme on a hunter; the letter to a brother is decoded, not read (11 of 19 words). Open: words that hang on dots of a coarse plate, and line 9 of the verses. The writer is not established. No test against chance.",
+     "where": "[`targets/vicario1813/`](targets/vicario1813/) · [`targets/vicario1813b/`](targets/vicario1813b/) · [write-up](https://cyphersolver.com/vicario1813.html)"
+    },
+    {
+     "target": "**Pedro Ronquillo (London) → Count of Oropesa (Madrid)**, two cipher passages, BNE Mss/9400, ff. 20v–23v (was catalogue 11988; contributed by Carlos Ortega (coforfe), issue #3943)",
+     "date": "December 1687",
+     "landed": "26 Dec 2026",
+     "extent": "partial (484 of 529 cipher words, 91.5%; open avenues)",
+     "result": "**Key recovered from ciphertext-only**: syllables stand for others with the same vowel, in rows; two-figure numbers for letters and closed syllables, three-figure numbers for words; a bar changes the value. Found by a search restricted to rows on the first passage and tried once on the second (contributor’s record). Ronquillo suspects a rebellion against James II, doubts the army in matters of religion, and proposes to win over the queen through the marquis Cataneo. Open: about twenty code words that rest on the sense; the sign 72 with a bar. Five lines compared with the contributor’s crop of the scan by an AI reviewer; no person has checked it.",
+     "where": "[`targets/ronquillo1687/`](targets/ronquillo1687/) · [write-up](https://cyphersolver.com/ronquillo1687.html)"
+    },
+    {
+     "target": "**Rodrigo Navarro de Andrade (St Petersburg) → António de Araújo de Azevedo**, office no. 113, paragraph 4 in cipher, Arquivo Distrital de Braga, FAA-AAA/E/003169 (not in the catalogue; contributed by Andrew Beling, PR #3968)",
+     "date": "23/11 December 1806",
+     "landed": "26 Dec 2026",
+     "extent": "complete (229 of 233 cipher words, 98.3%)",
+     "result": "**Key recovered from ciphertext-only**: 69 signs, several for the common letters, two stop signs, no word division. The ministry deciphered the letter at the time: the minister’s answer of 9 March 1807, opened after the key was fixed, takes up its points. A letter of the King of Spain promising Prussia to turn against France is said to have been found at Charlottenburg; Portugal wants to stay neutral. Four words have a doubtful sign; 222 without words that need a sign met once. Solver test repeated in the review with another program; scans not opened; AI review only.",
+     "where": "[`targets/navarro1806/`](targets/navarro1806/) · [write-up](https://cyphersolver.com/navarro1806.html)"
+    },
+    {
+     "target": "**General Francisco Murguía → the War Ministry (Generals Obregón and Castro)**, five telegrams, SEDENA, Operaciones Militares, XI/481.5/34, 72 and 76 (not a catalogue entry; contributed by Bernardo Montalvo, issue #3298, PR #4034)",
+     "date": "1 January to 18 November 1917",
+     "landed": "26 Dec 2026",
+     "extent": "complete (248 of 255 cipher words, 97.3%)",
+     "result": "**Key recovered from ciphertext-only**: the alphabet four times over the numbers 1 to 100, starting at U, F, O and Y; found by search over the starting letters, and by us separately on the telegram of 9 January (23 Dec 2026). The pursuit of Villa and Salazar towards Pilar de Conchos, a complaint against General Carlos Ozuna, the garrisons of Saltillo and Piedras Negras. Open: seven words with one letter that does not fit. Not the key of `murguia1917`. Scans read by AI models only; printed works searched in part.",
+     "where": "[`targets/murguia1917b/`](targets/murguia1917b/) · [write-up](https://cyphersolver.com/murguia1917b.html)"
+    },
+    {
+     "target": "**Unnamed informant → Cosimo I de’ Medici**, note in figures, ASF Mediceo del Principato 457, c. 592r (catalogue 2331; key and reading by shimakaze-maker, issue #2171; second transcription by Andrew Beling, issue #3981)",
+     "date": "30 Jan 1557 (1556 Florentine style)",
+     "landed": "26 Dec 2026",
+     "extent": "complete (168 of 171 words, 98.2%)",
+     "result": "**Key recovered from ciphertext-only** by shimakaze-maker (13 Dec 2026), with the inventory’s summary as a clue; confirmed and corrected by the period key, ASF Cifrari II serie, F. III, as published by Mark Vladimir Prizmic with a separate edition of the letter (doi 10.5281/zenodo.25498952). Cardinal Carafa asks Venice for forty galleys and offers Cervia, Ravenna and Ancona; Salvestro Aldobrandini is about to fall into disgrace. 128 of 134 values of the first key agree with the period key. A blind second copy of the signs agrees in 393 of 399 groups. No person on our side has checked the signs.",
+     "where": "[`targets/mediceo457_592r/`](targets/mediceo457_592r/) · [write-up](https://cyphersolver.com/mediceo457-592r.html)"
+    },
+    {
+     "target": "**Giuseppe Mazzini → Vincenzo Brusco Onnis, Milan**, letter VMMMMCXCVI, Ed. Naz. vol. LXXXIX p. 201 (not in the catalogue; contributed by Joshua Farrow, issue #3947)",
+     "date": "[Genoa, May 1870]",
+     "landed": "26 Dec 2026",
+     "extent": "partial (16 of 19 cipher words, 84.2%)",
+     "result": "**Key recovered from ciphertext-only**: the key is Dante, Purgatorio I 1–12, found by trying about four million lines of Italian text (the search was not run again in the review). Missori is stirring up a rising in Lombardy; the watchword is “agir[e] dove si può”, act where you can. The edition prints an old explanation of six groups, which it calls far from exact. Three groups need the autograph. All 19 groups compared with the printed page by an AI agent; no person has checked the reading.",
+     "where": "[`targets/mazzini1870brusco/`](targets/mazzini1870brusco/) · [write-up](https://cyphersolver.com/mazzini1870brusco.html)"
+    },
+    {
+     "target": "**Jan LixRaven (Curaçao) → the Ten of the West India Company**, letter partly in cipher, Nationaal Archief 1.05.01.02 inv. 612, scans 113–117 (not in the catalogue; contributed by Andrew Beling, PR #3961)",
+     "date": "25 May 1782",
+     "landed": "26 Dec 2026",
+     "extent": "complete (209 of 214 cipher words, 97.7%)",
+     "result": "**Key recovered from ciphertext-only**: one letter for one letter, 24 signs. The writer’s own recipe was found afterwards: the letters of a passage in article 15 of the governor’s instruction, in the order in which they first occur, give the same alphabet (23 of 23). At the alarm of 16 April 1782 only 200 burghers and 130 free Black and mixed-race men came under arms; without help the island cannot be defended. Five words have a doubtful sign or a slip. Solver run again in the review; fourteen lines compared with the scan; AI review only.",
+     "where": "[`targets/lixraven1782/`](targets/lixraven1782/) · [write-up](https://cyphersolver.com/lixraven1782.html)"
+    },
+    {
+     "target": "**Griffier François Fagel → Cornelis Hop, Paris**, two coded letters with Jacques Saurin’s opinion on a manuscript, Nationaal Archief 1.10.29 inv. 3796, scans 29–36 (not in the catalogue; contributed by Andrew Beling, PR #3950)",
+     "date": "19–28 Sep 1724",
+     "landed": "26 Dec 2026",
+     "extent": "partial (339 of 359 cipher words, 94.4%)",
+     "result": "**Key recovered from ciphertext-only**: the letter table (six blocks of 24 numbers, 24 switch numbers with rising shifts) was solved from Saurin’s French text alone; the rule was known from `keppel1728`. The words of the two Dutch letters come from the code book made for Hop (inv. 1213). 50 of 50, 35 of 36 and 254 of 273 words. Saurin praises a manuscript on the persecution of the French Protestants and hopes that it will be published. Table solved again in the review, 144 of 144 numbers. Open: 20 slips of the writer; the manuscript itself. A shortened clear slip exists for the first letter. AI review only.",
+     "where": "[`targets/fagel1724/`](targets/fagel1724/) · [write-up](https://cyphersolver.com/fagel1724.html)"
+    },
+    {
+     "target": "**An unnamed agent, over the signature of Lt. Col. Abraham Bandala (Querétaro) → General Mariano Escobedo, Minister of War**, telegram, SEDENA, Operaciones Militares, XI/481.4/11355, PDF p. 293 (catalogue 12189, removed; contributed by warrofua, issue #4021)",
+     "date": "3 November 1876",
+     "landed": "26 Dec 2026",
+     "extent": "complete (7 of 9 words, short text)",
+     "result": "**Key recovered from ciphertext-only**: letters exchanged in pairs, found after two signs that look like t had been told apart. Meléndez has arrived without incident; the sender goes on. Open: one doubtful sign in *habló*; *sige* is written for *sigue*. By letter statistics alone a and e could change places; the words decide. Scan compared by an AI reviewer.",
+     "where": "[`targets/bandala1876/`](targets/bandala1876/) · [write-up](https://cyphersolver.com/bandala1876.html)"
+    },
+    {
+     "target": "**Rafael Mancera, F. Valladares and Luis Montes de Oca (Mexico City) ↔ Luis Montes de Oca and R. Casas Alatriste (New York)**, 24 Treasury cables, CEHM-Carso, Fondo CMLXXV, 185.17481 to 199.18618 (not a catalogue entry; found in the archive hunt of 24 Dec 2026; not on DECODE)",
+     "date": "27 Jun – 25 Dec 1930",
+     "landed": "24 Dec 2026",
+     "extent": "partial (633 of 719 cipher words, 88.0%)",
+     "result": "**Key recovered from ciphertext-only**: the sensitive words of each cable are moved by one Caesar shift (3 to 22), named by a five-letter indicator typed twice in clear (JIOVX 8, ZUPOK/ZUPOX 7, JIREX 17, PODEX 9, REDEX 4, POOVX 22, JIDEX 21, ZUOVX 3); the shifts were found by trying all 26. Fifteen cables have a clear copy of the time in the fonds, and they agree wherever the scan is legible. The scans are smeared carbons: 633 of 719 cipher words in 21 cables come out of the key letter for letter (eight cables transcribed again from the enlarged scans on 26 Dec 2026); three July cables under 60% are decoded, not read, and left out (with them 730 of 910). The other words are known from the clear copies or, in the nine cables of November-December, supplied from sense. The debt talks with Lamont's committee and the agreement of 25 July 1930, the President's statement on foreign capital, the claims question, and the December memorandum on paying the annuities in silver and withdrawing the request for a dollar credit. Open avenues: the cables of June and July to be transcribed again in the same way. Checked by an AI review, not a person.",
+     "where": "[`targets/hacienda1930/`](targets/hacienda1930/) · [write-up](https://cyphersolver.com/hacienda1930.html)"
+    },
+    {
      "target": "**Manuel García Vigil → Álvaro Obregón**, telegram partly in cipher, marked *Indescifrable*, Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca, UNM 2768, pp. 28–29 (catalogue 5520, removed; solved by Lance Skarada, issue #2951)",
      "date": "9 October 1920",
      "landed": "25 Dec 2026",
@@ -106,7 +194,7 @@
      "date": "8 to 23 February 1917",
      "landed": "25 Dec 2026",
      "extent": "complete, five telegrams (369 of 378 cipher words, 97.6%)",
-     "result": "**Key recovered from ciphertext-only** by a search over the starting letters of four rows: the numbers 1 to 100 carry the alphabet four times, starting at T, A, V and D. The best key on one telegram opens the other four. They pass on General Murguía’s orders against the Villistas and a report that Villa is hiding in Rincón de Cerna with a hundred men. Three repeat messages that have a decipherment of 1917 in another key: 132 of 142 words agree. AI agents ran the key and the test again; the scans were not compared by us. Open: nine words with one or two wrong letters. Printed works were not searched, so no claim to a first reading.",
+     "result": "**Key recovered from ciphertext-only** by a search over the starting letters of four rows: the numbers 1 to 100 carry the alphabet four times, starting at T, A, V and D. The best key on one telegram opens the other four. They pass on General Murguía’s orders against the Villistas and a report that Villa is hiding in Rincón de Cerna with a hundred men. Three repeat messages that have a decipherment of 1917 in another key: 132 of 142 words agree. AI agents ran the key and the test again; the scans were not compared by us. Open: nine words with one or two wrong letters. Printed works were searched only in part (Fabela vols. XIII, XV and XVIII by snippets, two articles by R. Narváez); nothing was found. No claim to a first reading.",
      "where": "[`targets/hernandez1917/`](targets/hernandez1917/) · [write-up](https://cyphersolver.com/hernandez1917.html)"
     },
     {
@@ -190,11 +278,11 @@
      "where": "[`targets/wellcome563/`](targets/wellcome563/) · [write-up](https://cyphersolver.com/wellcome563.html)"
     },
     {
-     "target": "**Justo Méndez (El Paso) → Guillermo Rosas Jr. (Los Angeles)**, 3 letters in the Félix Díaz papers, CEHM-Carso, Fondo DCXXI, 13.1244.2, 13.1245.2, 13.1249.2 (not a catalogue entry; found in the archive hunt of 24 Dec 2026; not on DECODE)",
-     "date": "9–23 Jul 1926",
+     "target": "**Justo Méndez (El Paso) → Guillermo Rosas Jr. (Los Angeles)**, ten letters in the Félix Díaz papers, CEHM-Carso, Fondo DCXXI, 13.1244.2, 13.1245.2, 13.1249.2, and seven more of 1926 (not a catalogue entry; found in the archive hunt of 24 Dec 2026; not on DECODE)",
+     "date": "8 Jan – 19 Nov 1926",
      "landed": "25 Dec 2026",
-     "extent": "partial (6 of 7 cipher words, 85.7%)",
-     "result": "**Key recovered from ciphertext-only**: letters exchanged in seven pairs (A-M, E-R, I-L, O-N, D-K, S-U, T-X), read from names the clear text makes likely: Caraveo, named in clear in the letter of 9 July, and Estrada, named in clear beside his cipher name. The plotters wait for General Caraveo to come from Chihuahua to Ciudad Juárez; talk of a union of Félix Díaz and Enrique Estrada. Open: one slip of the writer (Grmi for Gral.); no held-out test. Checked by an AI review, not a person.",
+     "extent": "partial (three letters, 6 of 7 cipher words, 85.7%; seven more, 39 of 48)",
+     "result": "**Key recovered from ciphertext-only**: letters exchanged in seven pairs (A-M, E-R, I-L, O-N, D-K, S-U, T-X), read from names the clear text makes likely: Caraveo, named in clear in the letter of 9 July, and Estrada, named in clear beside his cipher name. The plotters wait for General Caraveo to come from Chihuahua to Ciudad Juárez; talk of a union of Félix Díaz and Enrique Estrada. Open: one slip of the writer (Grmi for Gral.); the pair B-W, proposed later, is not tested. The seven pairs, unchanged, passed a test on a letter not used before (9 June 1926, DCXXI.13.1233.2): 6 of 6 words, and above 200 shuffled keys. Seven more letters added by Brice Dudout (PR #4017): one read, six decoded, not read. Checked by an AI review, not a person.",
      "where": "[`targets/mendez1926/`](targets/mendez1926/) · [write-up](https://cyphersolver.com/mendez1926.html)"
     },
     {
@@ -238,11 +326,11 @@
      "where": "[`targets/psrletter1908/`](targets/psrletter1908/) · [write-up](https://cyphersolver.com/psrletter1908.html)"
     },
     {
-     "target": "**General Francisco Murguía and his command in Chihuahua**, ten cipher telegrams, SEDENA, Operaciones Militares, XI/481.5/34, 76 and 274 (found and contributed by Bernardo Montalvo, issue #3298, PR #3713; not a catalogue entry)",
-     "date": "2 February to 18 November 1917",
+     "target": "**General Francisco Murguía and his command in Chihuahua**, fourteen cipher telegrams, SEDENA, Operaciones Militares, XI/481.5/34, 76 and 274 (found and contributed by Bernardo Montalvo, issue #3298, PRs #3713 and #4035; not a catalogue entry)",
+     "date": "9 January to 21 November 1917",
      "landed": "25 Dec 2026",
-     "extent": "complete, ten telegrams (359 of 369 cipher words, 97.3%)",
-     "result": "**Key recovered from ciphertext-only** by a search over the starting letters of four rows: the numbers 1 to 100 carry the alphabet four times, starting at W, R, Q and C. Three sheets name it as the key of the First Chief, Carranza. The best key on one telegram opens the other nine. The telegrams tell of the evacuation of Camargo and Parral, raids at Aldama, recruiting money, a lack of ammunition, and Murguía’s protest to Carranza about the use of General Amaro’s forces. AI agents decoded all 1,905 groups again and compared one telegram with the scan. Open: ten words with wrong figures on the sheets. Our own sweep of 23 December 2026 had also deciphered the telegram of 2 February to Saltillo. No claim to a first reading.",
+     "extent": "complete, fourteen telegrams (650 of 673 cipher words, 96.6%)",
+     "result": "**Key recovered from ciphertext-only** by a search over the starting letters of four rows: the numbers 1 to 100 carry the alphabet four times, starting at W, R, Q and C. Three sheets name it as the key of the First Chief, Carranza. The best key on one telegram opens the other thirteen. The telegrams tell of the evacuation of Camargo and Parral, raids at Aldama, recruiting money, a lack of ammunition, and Murguía’s protest to Carranza about the use of General Amaro’s forces. AI agents decoded all 3,270 groups again and compared one telegram with the scan. Letters written over the numbers in 1917 on a second sheet of one message agree in 210 of 215 places, and a clear letter of the consul at El Paso has the text of another. Open: 23 words with wrong figures on the sheets. Our own sweep of 23 December 2026 had also deciphered the telegram of 2 February to Saltillo. No claim to a first reading.",
      "where": "[`targets/murguia1917/`](targets/murguia1917/) · [write-up](https://cyphersolver.com/murguia1917.html)"
     },
     {
@@ -338,7 +426,7 @@
      "date": "29 May and 4 June 1900",
      "landed": "24 Dec 2026",
      "extent": "complete (58 of 60 cipher words, 96.7%; the first telegram, 36 of 38, under the floor for short texts)",
-     "result": "**Key recovered from ciphertext-only**: two figures for one kana, a table of 69 signs that follows one rule, the iroha down columns of ten with the p-forms and voiced forms put in. The Boxers have burned two or three stations between Paoting, Peking and Tientsin, cut communications and wounded Westerners; six days later Shiba cannot rule out that foreign troops will be needed to keep the line to Tientsin open. The table built again from the rule alone gives the same kana. On a model of an unrelated kana text it scores −1.66 per kana, the best of 10,000 other tables −2.67. Open: the pair 67 in the word for guards, and トヲチ (this place). The figures are the repository's transcripts, not compared with the forms; no Japanese speaker has checked the reading; JACAR not searched.",
+     "result": "**Key recovered from ciphertext-only**: two figures for one kana, a table of 69 signs that follows one rule, the iroha down columns of ten with the p-forms and voiced forms put in. The Boxers have burned two or three stations between Paoting, Peking and Tientsin, cut communications and wounded Westerners; six days later Shiba cannot rule out that foreign troops will be needed to keep the line to Tientsin open. The table built again from the rule alone gives the same kana. On a model of an unrelated kana text it scores −1.66 per kana, the best of 10,000 other tables −2.67. Open: the pair 67 in the word for guards, and トヲチ (this place). The figures are the repository's transcripts, not compared with the forms; no Japanese speaker has checked the reading; A clear copy of the telegram of 4 June, found after the reading in the Japanese diplomatic archives (JACAR B08090179500) by Brice Dudout’s Claude agents (issue #4091), agrees in all 60 kana; none of 29 May is known.",
      "where": "[`targets/shiba1900/`](targets/shiba1900/) · [write-up](https://cyphersolver.com/shiba1900.html)"
     },
     {
@@ -798,11 +886,11 @@
      "where": "[`targets/fersen1677/`](targets/fersen1677/) · [write-up](https://cyphersolver.com/fersen1677.html)"
     },
     {
-     "target": "**Pedro Duhart (Brooklyn) → Guillermo Rosas and Félix Díaz**, two typed letters, CEHM-Carso, Fondo DCXXI, DCXXI.13.1259.2 and 14.1412.2 (not a catalogue entry; contributed by Brice Dudout, PR #3299; not on DECODE)",
-     "date": "28 Aug 1926 and 15 May 1927",
+     "target": "**Pedro Duhart (Brooklyn) → Guillermo Rosas and Félix Díaz**, three typed letters, CEHM-Carso, Fondo DCXXI, DCXXI.13.1259.2, 13.1283.1 and 14.1412.2 (not a catalogue entry; contributed by Brice Dudout, PRs #3299 and #4020; not on DECODE)",
+     "date": "28 Aug 1926 – 15 May 1927",
      "landed": "23 Dec 2026",
-     "extent": "partial (145 of 164 words, 88.4%; open avenues)",
-     "result": "**Key recovered from ciphertext-only**: letters exchanged in pairs, A-T, B-E, I-S, L-O, N-Z, R-U, in the letter of 1926 also M-X; other pairs than in Duhart’s letter of 1921. No test on unseen text: the page kept for it has no cipher. After the fact, the key of 1927, unchanged, on the 549 letters of 1926: -3.542 against -4.814 for the best of 1,000 shuffled keys, 81 of 105 words, 91 with M-X. A visitor from Mexico claims to speak for all the groups in arms and wants a private interview with Díaz; a Captain Brown Willis offers a ship; money and arms are promised in 1926. Open: a held-out test, for which no further letter is known; 19 words, mostly typing slips. Checked by an AI review, not a person.",
+     "extent": "partial (179 of 204 words, 87.7%; open avenues)",
+     "result": "**Key recovered from ciphertext-only**: letters exchanged in pairs, A-T, B-E, I-S, L-O, N-Z, R-U, in the letter of 28 August 1926 also M-X; other pairs than in Duhart’s letter of 1921. Held-out test on the letter of 13 October 1926, found later: the key unchanged gave 34 of 40 words (32 with M-X) and scored above 200 shuffled keys (-3.229 against -4.906); its cipher words are also typed in clear on the page. The key of 1927, unchanged, on the 549 letters of 1926: -3.542 against -4.814 for the best of 1,000 shuffled keys, 81 of 105 words, 91 with M-X. A visitor from Mexico claims to speak for all the groups in arms and wants a private interview with Díaz; a Captain Brown Willis offers a ship; money and arms are promised in 1926. Open: 25 words, mostly typing slips. Checked by an AI review, not a person.",
      "where": "[`targets/duhart1926/`](targets/duhart1926/) · [write-up](https://cyphersolver.com/duhart1926.html)"
     },
     {
@@ -937,7 +1025,7 @@
      "target": "**Zenón Noriega (La Ascensión) → General José María de la Vega**, two cipher telegrams, SEDENA, Operaciones Militares, XI/481.4/14710, PDF pp. 80–82 (catalogue 11493; contributed by Brice Dudout, PR #3204; not on DECODE)",
      "date": "10 July 1908",
      "landed": "22 Dec 2026",
-     "extent": "25 of 28 cipher words (89.3%): 17 of 19 and, held out, 8 of 9",
+     "extent": "complete (25 of 28 cipher words, 89.3%; short-text floor used, 3 holes)",
      "result": "**Key recovered from ciphertext-only**, from *Palomas* and *Boca Grande* after clear words, then a machine search: the tens figure gives a row of the alphabet (7–9 a–j, 4–6 l–q, 1–3 r–z), the unit the letter. Held-out test passed on the second telegram. After the raid on Palomas the municipal head goes out with 25 men to look for tracks; Noriega leaves for Corralitos with 27 horses too lean to march. Open: *jefe*, *terreno*, *cansan*. Checked by an AI review, not a person.",
      "where": "[`targets/noriega1908/`](targets/noriega1908/) · [write-up](https://cyphersolver.com/noriega1908.html)"
     },
@@ -969,7 +1057,7 @@
      "target": "**General J. Enríquez (Puebla) → Minister of War (Mexico City)**, two cipher telegrams, SEDENA, Operaciones Militares, XI/481.4/9925, PDF pp. 24–25 (catalogue 11487; contributed by Brice Dudout, PR #3207; not on DECODE)",
      "date": "22–23 April 1879",
      "landed": "22 Dec 2026",
-     "extent": "28 of 31 cipher words (90.3%): 20 of 21 and, held out, 8 of 10",
+     "extent": "complete (28 of 31 cipher words, 90.3%; short-text floor used, 3 holes)",
      "result": "**Key recovered from ciphertext-only** by a machine search on the telegram of 23 April, with the table model found in Noriega’s telegrams of 1908: the tens figure gives a row of the alphabet, the unit the letter (order 2 4 6 8 1 3 5 7 9 0). Held-out test passed on the telegram of 22 April; the minister’s draft answer, in clear on the same page, agrees with the sense. Three hundred men ready to leave cannot be paid. Open: *lista*, *verificado*, one word with two single-figure groups. Checked by an AI review, not a person.",
      "where": "[`targets/enriquez1879/`](targets/enriquez1879/) · [write-up](https://cyphersolver.com/enriquez1879.html)"
     },
@@ -1009,7 +1097,7 @@
      "target": "**General Cándido Aguilar (Veracruz) → Colonel M. M. Murrieta (Jalapa)**, cipher telegram on two sheets, SEDENA, Operaciones Militares, XI/481.5/316, vol. I, PDF pp. 95–96 (catalogue 11495; contributed by Brice Dudout, PR #3208; not on DECODE)",
      "date": "20 or 30 March 1915",
      "landed": "22 Dec 2026",
-     "extent": "17 of 18 cipher words (94.4%): 11 of 11 and, held out, 6 of 7",
+     "extent": "complete (17 of 18 cipher words, 94.4%; short-text floor used, 1 hole)",
      "result": "**Key recovered from ciphertext-only** by a machine search on the first sheet: four runs of the alphabet over the numbers 1–99, starting at 1 = e, 27 = n, 53 = u, 79 = i. Held-out test passed on the second sheet (49 new numbers). Aguilar tells Murrieta to report where the main body of a rebel band is and to set up a good spy service. Open: *batirlos* (the numbers give *batiros*) and the day, 20 or 30. Bernardo Montalvo read it separately with the same key (issue #3249). Checked by an AI review, not a person.",
      "where": "[`targets/aguilar1915/`](targets/aguilar1915/) · [write-up](https://cyphersolver.com/aguilar1915.html)"
     },
@@ -1146,7 +1234,7 @@
      "date": "16 Jan 1922 – 2 Jun 1924",
      "landed": "20 Dec 2026",
      "extent": "complete (seven letters, 199 of 208 cipher words, 95.7%; the letter of 16 Jan 1922: 32 of 34)",
-     "result": "**Key recovered from ciphertext-only**: 15 hyphenated runs of figures and capital letters (182 signs, 31 kinds) in a clear Spanish report. A homophonic table (a–e = 33–37, f–n = 9 down to 1, o–z = 11–22, i–n also 04–09, capitals E, A, Z, W, V = a, e, o, r, s) recovered by the contributor from words guessed from the clear sentences around the runs (la Junta, jefe de aviación, movimiento armado, felicistas); one table reads all 15 runs. Replay 180 of 182 signs; contributor's control 0 of 5,000 random tables against Spanish trigrams (pass), not a held-out test. Narváez's Argumedo table of 1921 is a different key. The runs name Manuel Ferrer Vega, Sales Díaz, the chief of aviation, Col. Antonio Tovar, Gen. Miguel Morales, Crisóforo Ocampo and Enríquez de Rivera; *Del 5 al 10 del entrante surgirá un movimiento armado* in Michoacán, Guerrero, Jalisco, Puebla and Veracruz, by felicistas and Catholics. Open: two writer's slips, ca[t]ólicos and a stray n before Ocampo; the November 1921 Mina letters (catalogue 1445) not tried with the table; reading review by an AI agent only. **Six later letters** of the same writer as “Juan Espinosa” (DCXXI.7.666.2, 8.760.2, 8.781.1, 10.951.1, 10.994.1, 10.1026.2; 16 Nov 1922 to 2 Jun 1924), added by Brice Dudout (PR #3299): the same table with B = D, D = B and C = C, 167 of 174 cipher words; test on pages kept apart, 289 signs, -3.319 against -4.607 for the best of 1,000 shuffled keys, 50 of 51 words. Two of the six were deciphered at the time. Nine more letters in the same alphabet not worked on.",
+     "result": "**Key recovered from ciphertext-only**: 15 hyphenated runs of figures and capital letters (182 signs, 31 kinds) in a clear Spanish report. A homophonic table (a–e = 33–37, f–n = 9 down to 1, o–z = 11–22, i–n also 04–09, capitals E, A, Z, W, V = a, e, o, r, s) recovered by the contributor from words guessed from the clear sentences around the runs (la Junta, jefe de aviación, movimiento armado, felicistas); one table reads all 15 runs. Replay 180 of 182 signs; contributor's control 0 of 5,000 random tables against Spanish trigrams (pass), not a held-out test. Narváez's Argumedo table of 1921 is a different key. The runs name Manuel Ferrer Vega, Sales Díaz, the chief of aviation, Col. Antonio Tovar, Gen. Miguel Morales, Crisóforo Ocampo and Enríquez de Rivera; *Del 5 al 10 del entrante surgirá un movimiento armado* in Michoacán, Guerrero, Jalisco, Puebla and Veracruz, by felicistas and Catholics. Open: two writer's slips, ca[t]ólicos and a stray n before Ocampo; the November 1921 Mina letters (catalogue 1445) not tried with the table; reading review by an AI agent only. **Six later letters** of the same writer as “Juan Espinosa” (DCXXI.7.666.2, 8.760.2, 8.781.1, 10.951.1, 10.994.1, 10.1026.2; 16 Nov 1922 to 2 Jun 1924), added by Brice Dudout (PR #3299): the same table with B = D, D = B and C = C, 167 of 174 cipher words; test on pages kept apart, 289 signs, -3.319 against -4.607 for the best of 1,000 shuffled keys, 50 of 51 words. Two of the six were deciphered at the time. Four later letters (8 July 1924 to 1 February 1925; DCXXI.11.1034.1, 11.1059.2, 11.1066.2, 11.1098.1), counted apart, 64 of 75 cipher words: one read, one read in part, two decoded, not read; nearly all their runs were deciphered at the time in the margin (Brice Dudout, PR #4019). Nine earlier letters in the same alphabet not worked on.",
      "where": "[`targets/mina1922/`](targets/mina1922/) · [write-up](https://cyphersolver.com/mina1922.html)"
     },
     {
@@ -1278,11 +1366,11 @@
      "where": "[`targets/figaro1880ga/`](targets/figaro1880ga/) · [write-up](https://cyphersolver.com/figaro1880ga.html)"
     },
     {
-     "target": "**SWET radiograms, Russian table**, Berlin ↔ Moscow, 116 radiograms, NARA RG 59 861.00 (M316) and CAW-WBH I.301.8.660/663 (part of catalogue 669 and the individual Polish records; contributed by Craig Vander Galien; four dispatches added by Brice Dudout and one by David Oranchak), with 81 single radiograms (72 contributed by Feng-Yi (Hamilton) Wang and 9 by Sergio Madrigal Bermúdez)",
+     "target": "**SWET radiograms, Russian table**, Berlin ↔ Moscow, 116 radiograms, NARA RG 59 861.00 (M316) and CAW-WBH I.301.8.660/663 (part of catalogue 669 and the individual Polish records; contributed by Craig Vander Galien; four dispatches added by Brice Dudout and one by David Oranchak), with 82 single radiograms (72 contributed by Feng-Yi (Hamilton) Wang, 9 by Sergio Madrigal Bermúdez and 1 by Brice Dudout)",
      "date": "2 Apr–4 Aug 1921",
      "landed": "14 Dec 2026",
      "extent": "partial",
-     "result": "**Key recovered from the ciphertext alone**: a Russian letter and digraph table (96 values and two punctuation marks) on split digit pairs under column transposition; 6,034 of 7,698 estimated cipher words (78.4%) in 109 messages, 9 at the read bar and 100 partial; 7 more decoded, not read. Nos. 621, 619, 676 and 322 (catalogue 11197, 11213, 11202, 11214) deciphered with the same table by Brice Dudout (PR #2657, 18 Dec 2026), and no. 590 (catalogue 6254) by David Oranchak with Claude (issue #3005, 21 Dec 2026); no. 193 of 5 April (catalogue 11199) not read. The 81 single radiograms, listed on the page with their share and contributor, use the same table: 4 deciphered in full, 69 in part, 8 decoded, not read; 3,768 of 4,957 cipher words (76.0%) in the full and partial ones, not added to the count above. Catalogue entries removed with them: 6335, 6343, 6457, 6486, 6541, 8996, 8997, 8999, 9001, 9003, 9043, 9044, 9046, 9050, 9053, 9055, 9060, 9061, 9067, 9079, 9083, 9087, 9090, 9091, 9092, 9094, 9102, 9105, 9150, 9189, 9198, 11200, 11201, 11259, 11260. Open: damaged and lost groups, names, values 00 and 61.",
+     "result": "**Key recovered from the ciphertext alone**: a Russian letter and digraph table (96 values and two punctuation marks) on split digit pairs under column transposition; 6,034 of 7,698 estimated cipher words (78.4%) in 109 messages, 9 at the read bar and 100 partial; 7 more decoded, not read. Nos. 621, 619, 676 and 322 (catalogue 11197, 11213, 11202, 11214) deciphered with the same table by Brice Dudout (PR #2657, 18 Dec 2026), and no. 590 (catalogue 6254) by David Oranchak with Claude (issue #3005, 21 Dec 2026); no. 193 of 5 April (catalogue 11199) not read. The 82 single radiograms, listed on the page with their share and contributor, use the same table: 4 deciphered in full, 70 in part, 8 decoded, not read; 3,808 of 5,012 cipher words (76.0%) in the full and partial ones, not added to the count above; no. 171 (M316 roll 41, frame 0788; part of catalogue 669) added by Brice Dudout, PR #4073. Catalogue entries removed with them: 6335, 6343, 6457, 6486, 6541, 8996, 8997, 8999, 9001, 9003, 9043, 9044, 9046, 9050, 9053, 9055, 9060, 9061, 9067, 9079, 9083, 9087, 9090, 9091, 9092, 9094, 9102, 9105, 9150, 9189, 9198, 11200, 11201, 11259, 11260. Open: damaged and lost groups, names, values 00 and 61.",
      "where": "[`targets/swet1921/`](targets/swet1921/) · [write-up](https://cyphersolver.com/swet1921.html)"
     },
     {
@@ -2242,7 +2330,7 @@
      "date": "15 Sep 1573",
      "landed": "6 Dec 2026",
      "extent": "partial (pp. 189-190: 114 of 125 cipher words, 91.2%; pp. 191-198: decoded, not read)",
-     "result": "**Key recovered from ciphertext-only** (a 51-sign homophonic key with a small nomenclator; of its two slash signs, taken as nulls, the double one was shown to be c on 24 Dec 2026) by annealing on p. 191 and frozen. A held-out test on p. 189 missed its bar (0.3824 against a best control of 0.1928, bar 0.4500); a second on p. 197 lines 1-15 passed (0.5034 against 0.2782). A contemporary 32-line decipherment in the margin of p. 189, and a 17th-century copy in BnF Français 5806 fols. 87r-89v, confirmed all 45 signs used on pp. 189-190, found after the key was fixed. The letter to Catherine de' Medici reads in part (the Infanta's marriage against the Saxon match; the Emperor has cut the Vienna-Cracow posts). The eight pages to the King (15,496 signs) are decoded but not read: 102 unreadable signs, 6 of 21 nomenclator entries without a value. That letter was printed in clear by the Marquis de Noailles in 1867 (t. III, pp. 475-484; found on 23 Dec 2026). On 24 Dec 2026 Jakub Frąckiewicz (KubaFracek, with Claude, PR #3524) found twelve cipher lines missing from the transcription and made a corrected text of pp. 191-194 (1,885 words sure, 268 probable, 38 unread), not yet in the main files; the shape values passed a held-out test on pp. 193-194 (3,809 of 4,308 letters as in the print). The transcription is a model's, not checked by a person.",
+     "result": "**Key recovered from ciphertext-only** (a 51-sign homophonic key with a small nomenclator; of its two slash signs, taken as nulls, the double one was shown to be c on 24 Dec 2026) by annealing on p. 191 and frozen. A held-out test on p. 189 missed its bar (0.3824 against a best control of 0.1928, bar 0.4500); a second on p. 197 lines 1-15 passed (0.5034 against 0.2782). A contemporary 32-line decipherment in the margin of p. 189, and a 17th-century copy in BnF Français 5806 fols. 87r-89v, confirmed all 45 signs used on pp. 189-190, found after the key was fixed. The letter to Catherine de' Medici reads in part (the Infanta's marriage against the Saxon match; the Emperor has cut the Vienna-Cracow posts). The eight pages to the King (16,269 signs) are decoded but not read: 203 places marked ?, 106 of them at the fold, and 6 of 21 nomenclator entries without a value. That letter was printed in clear by the Marquis de Noailles in 1867 (t. III, pp. 475-484; found on 23 Dec 2026). On 24 Dec 2026 Jakub Frąckiewicz (KubaFracek, with Claude, PR #3524) found twelve cipher lines missing from the transcription and made a corrected text of pp. 191-194 (1,885 words sure, 268 probable, 38 unread), in the main files since 25 Dec 2026 (PR #3977), with 88 codes in the key; pp. 195-198 were not transcribed again; the shape values passed a held-out test on pp. 193-194 (3,809 of 4,308 letters as in the print). The transcription is a model's, not checked by a person.",
      "where": "[`targets/bazin1573/`](targets/bazin1573/) · [write-up](https://cyphersolver.com/bazin1573.html)"
     },
     {
@@ -2857,8 +2945,8 @@
      "target": "Cardinal Giovanni Salviati to an unidentified recipient, 16 October 1525 (Français 2933)",
      "date": "16 October 1525",
      "landed": "13 Oct 2026",
-     "extent": "partial (0.914)",
-     "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): Lasry's 704 of 838 elements is key coverage, not counted as a reading figure. **Deciphered by George Lasry (with ChatGPT Astra 6 and Anthropic Opus 5.5)**, BnF cipher research, 10 Oct 2026: 2/8 pages transcribed; 1 more in part; 3/8 pages deciphered in part. 838 elements, 704 identified; 2 further groups with unresolved boundaries; transcription incomplete. Spot-checked here 13 Oct 2026: partly confirmed. **22 Dec 2026 (Brice Dudout, PR #3256):** all eight pages, ff. 54r-57v, transcribed and read in part with his key, extended: 874 of 956 cipher words (91.4%). Open: 27 words unread, 54 probable, 1 restored; the added key values wait for George Lasry's check. **23 Dec 2026 (Jakub Frąckiewicz, KubaFracek, with Claude, PR #3512):** the signs of the other seven pages read a second time: 98.7% agree, and 14 signs are corrected. The corrections are not yet in the text and the count.",
+     "extent": "partial (0.915)",
+     "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): Lasry's 704 of 838 elements is key coverage, not counted as a reading figure. **Deciphered by George Lasry (with ChatGPT Astra 6 and Anthropic Opus 5.5)**, BnF cipher research, 10 Oct 2026: 2/8 pages transcribed; 1 more in part; 3/8 pages deciphered in part. 838 elements, 704 identified; 2 further groups with unresolved boundaries; transcription incomplete. Spot-checked here 13 Oct 2026: partly confirmed. **22 Dec 2026 (Brice Dudout, PR #3256):** all eight pages, ff. 54r-57v, transcribed and read in part with his key, extended: 874 of 956 cipher words (91.4%). Open: 27 words unread, 54 probable, 1 restored; the added key values wait for George Lasry's check. **23 Dec 2026 (Jakub Frąckiewicz, KubaFracek, with Claude, PR #3512):** the signs of the other seven pages read a second time: 98.7% agree, and 14 signs are corrected. The corrections are in the text and the count since 25 Dec 2026 (PR #3976): 875 of 956 (91.5%), 53 words probable.",
      "where": "[`targets/salviati1525/`](targets/salviati1525/) · [write-up](https://cyphersolver.com/salviati1525.html)"
     },
     {
@@ -2882,7 +2970,7 @@
      "date": "9 June, 18 June and 3 August 1588",
      "landed": "13 Oct 2026",
      "extent": "partial",
-     "result": "**Deciphered by George Lasry (with ChatGPT Astra 6 and Anthropic Opus 5.5)**, BnF cipher research, 10 Oct 2026: 7/30 pages transcribed; 1 more in part; 7/30 pages deciphered; 1 more in part. Transcribed passages: 14,608 elements, 14,306 identified. Spot-checked here 13 Oct 2026: partly confirmed. Since 22 Dec 2026, 20 more pages (ff. 126r-130r, 134r and 135r-139v) are transcribed and decoded with his key by Brice Dudout (PR #3252). Of these, f. 134r is read (242 of 251 cipher words) and ff. 139r-139v are read in part (475 of 546) by Jakub Frąckiewicz (KubaFracek, with Claude, PR #3517, 24 Dec 2026); the other 17 pages are not yet read.",
+     "result": "**Deciphered by George Lasry (with ChatGPT Astra 6 and Anthropic Opus 5.5)**, BnF cipher research, 10 Oct 2026: 7/30 pages transcribed; 1 more in part; 7/30 pages deciphered; 1 more in part. Transcribed passages: 14,608 elements, 14,306 identified. Spot-checked here 13 Oct 2026: partly confirmed. Since 22 Dec 2026, 20 more pages (ff. 126r-130r, 134r and 135r-139v) are transcribed and decoded with his key by Brice Dudout (PR #3252). Of these, f. 134r is read (242 of 251 cipher words) and ff. 139r-139v are read in part (475 of 546) by Jakub Frąckiewicz (KubaFracek, with Claude, PR #3517, 24 Dec 2026), who also read in part the first four pages of the letter of 22 June 1588, ff. 126r-127v (2,141 of 2,480 cipher words, PR #3989, 25 Dec 2026); the other 13 pages are not yet read.",
      "where": "[`targets/lucinge1588/`](targets/lucinge1588/) · [write-up](https://cyphersolver.com/lucinge1588.html)"
     },
     {
@@ -3373,6 +3461,30 @@
    ],
    "rows": [
     {
+     "target": "**Diego de Zúñiga (Paris) → Don John of Austria**, BNE Mss/783, f. 597r-v (one of eight letters of catalogue 11982; contributed by Carlos Ortega (coforfe), issue #3978)",
+     "date": "2 October 1575",
+     "landed": "26 Dec 2026",
+     "extent": "partial (410 of 456 cipher words, 89.9%; open avenues)",
+     "result": "**Key recovered based on plaintext from external sources**: signs with vowel marks and barred numbers for words; the key comes from Zúñiga’s letter of 3 October 1575 in the same volume, whose text of the time is on f. 601 (contributor’s test on 13 lines set aside: likeness 0.84 against 0.28 for the best of 200 shuffled tables). Catherine de’ Medici bargains with Alençon near Blois; he asks for the prisoners, a truce of three months and a safe town; a talk about Genoa. Open: line ends lost in the binding, words from the sense, the other seven letters. Four lines compared with the contributor’s crop of the scan by an AI reviewer; no person has checked it.",
+     "where": "[`targets/zuniga1575/`](targets/zuniga1575/) · [write-up](https://cyphersolver.com/zuniga1575.html)"
+    },
+    {
+     "target": "**The War Department telegraph office (Eckert), Lander, Banks, McClellan, Halleck and others**, seventy-seven route-cipher telegrams, NARA RG 107, M473 rolls 10–12 (not a catalogue entry; contributed by Andrew Beling, PR #4001)",
+     "date": "1 Jan – 11 Mar 1862",
+     "landed": "26 Dec 2026",
+     "extent": "partial (8,239 of 8,567 words, 96.2%; 70 telegrams read, 3 read in part, 4 not read)",
+     "result": "**Key recovered based on plaintext from external sources**: the words are plain and their order is changed, in lines of six sent column by column with a blind word after each. The rule was learned from telegrams of the same rolls that survive in clear, fixed, and tried on ten others: 618 of 648 words in place. The offices of 1862 deciphered them, and 22 of the 77 are in print in the *Official Records* volumes searched; vols. 8 and 10, the Navy volume 22 and Sears (1989) were not searched. Lander against Jackson (“if I dont take Winchester hang me”), the Cairo report after Fort Donelson, Stanton to Scott, Marcy to McClellan on 11 March 1862. Open: faint pencil, lost pages, a few code words. No person has checked the texts.",
+     "where": "[`targets/mcclellan1862/`](targets/mcclellan1862/) · [write-up](https://cyphersolver.com/mcclellan1862.html)"
+    },
+    {
+     "target": "**The War Department telegraph office (Washington) → Grant, Annapolis and Fort Monroe**, 106 ledger entries in Cipher No. 3, Huntington Library, Thomas T. Eckert Papers, mssEC 18 and 19 (not a catalogue entry; contributed by minimumnz, issue #4048)",
+     "date": "26 Dec 1864 – 19 Apr 1865",
+     "landed": "26 Dec 2026",
+     "extent": "partial (3,106 of 3,159 code words, 98.3%; the 11 entries without a printed copy 310 of 342, 90.6%)",
+     "result": "**Key recovered based on plaintext from external sources**: no copy of the No. 3 book is known; 768 code words were rebuilt from the 95 entries that are in print in clear (Official Records, Grant Papers). For those only the key is new. The other 11, for which no print was found, are about steamers, coal and troops for the move of the Twenty-third Corps and Meagher’s division, and the frigate Susquehanna kept for Grant. Open: 53 code words. Two ledger pages compared with the images by an AI agent; no person has checked the readings.",
+     "where": "[`targets/eckertno3/`](targets/eckertno3/) · [write-up](https://cyphersolver.com/eckertno3.html)"
+    },
+    {
      "target": "**S. U. Gronovius (Karlsruhe) → the Dutch foreign minister**, reports No 26 and No 3 in a numerical code, Nationaal Archief, The Hague, 2.01.08 inv. 272, scans 117–119 and 125–127 (catalogue 12246 and 12245, removed; solved by Team CIARA, issue #3738)",
      "date": "29 Dec 1807 and 18 Jan 1808",
      "landed": "25 Dec 2026",
@@ -3409,7 +3521,7 @@
      "date": "20 Nov 1871",
      "landed": "24 Dec 2026",
      "extent": "complete (8 of 9 cipher words; short-text floor)",
-     "result": "**Key recovered based on plaintext from external sources**: the same address stands in clear in Mazzini's letter to G. Libertini of 25 Dec 1870 (vol. XC p. 204). One number = one letter of a running text that is not identified; 26 places known. 14 of 15 repeated numbers agree, 200,000 random word sets at most 8. Giuseppe Pozzi, pharmacy at the Porta Venezia bridge, Milan; Sicily moves towards deeds. Open: the key text, and one letter in vene[z]ia. AI review only.",
+     "result": "**Key recovered based on plaintext from external sources**: the same address stands in clear in Mazzini's letter to G. Libertini of 25 Dec 1870 (vol. XC p. 204). One number = one letter of the ninth stanza of Giovanni Prati's “Gelosia orientale” (1843; issue #3999); 26 places known. 14 of 15 repeated numbers agree, 200,000 random word sets at most 8. Giuseppe Pozzi, pharmacy at the Porta Venezia bridge, Milan; Sicily moves towards deeds. Open: one letter in vene[z]ia. AI review only.",
      "where": "[`targets/mazzini1871marco/`](targets/mazzini1871marco/) · [write-up](https://cyphersolver.com/mazzini1871marco.html)"
     },
     {
@@ -3785,7 +3897,7 @@
      "date": "10 Aug 1807",
      "landed": "4 Oct 2026",
      "extent": "complete",
-     "result": "**Key recovered from the Founders text and the code of the NARA duplicate; contributed by Feyseel Nur (PR #21), with Claude Opus 5.5 subagents; adversarial review by OpenAI Codex.** Founders prints the letter decoded, with ten blank gaps and without the groups; the duplicate on the film has the groups and no decode. 1,145 groups transcribed and aligned with the Founders text: Pinckney's legation code rebuilt to 414 rows, partly alphabetical (870–880 *their … thing*, 1340/1341/1343 *an/ance/and*). Checked against Jacob Wagner's 1803 decode of Pinckney's own despatch (M31 reel 7 frame 0348): 45 of 47 shared groups agree, 584 and 943 undecided. 1,125 of 1,145 groups (98.3%) give sense without the 11 conjectures (1,136 with them); Codex: confirmed but overstated, 716 groups (62.5%) have outside support (Wagner, the March letter), 908 (79.3%) recurrence or outside support, 0 digit errors in 53 sampled groups, and a conservative count without hidden-digit restorations and emendations of 1,081/1,147 (94.25%). Six of Founders' gaps filled from the code (*that government*, *and*, *hostile*, *resort*, *to Hanover and*, *these*), *expectations* plausible, *past* and *pride* guesses; three disagreements (*very [?] authority* for \"best informed persons\", *the vast [3 groups] Spain by the war* for \"costs brought about\", no *with*). Godoy paid for the Hanover bargain \"out of his own funds\", is \"deceived and furious\", and \"as a dernier resort he will make an alliance of some sort with England!\". Open: 633; 632, 455, 1482; 767, 679, 378; one group in the binding; 916 in the postscript; two uncertain positions on frame 0367.",
+     "result": "**Key recovered from the Founders text and the code of the NARA duplicate; contributed by Feyseel Nur (PR #21), with Claude Opus 5.5 subagents; adversarial review by OpenAI Codex.** Founders prints the letter decoded, with ten blank gaps and without the groups; the duplicate on the film has the groups and no decode. 1,145 groups transcribed and aligned with the Founders text: Pinckney's legation code rebuilt to 414 rows, partly alphabetical (870–880 *their … thing*, 1340/1341/1343 *an/ance/and*). Checked against Jacob Wagner's 1803 decode of Pinckney's own despatch (M31 reel 7 frame 0348): 45 of 47 shared groups agree, 584 and 943 undecided. 1,125 of 1,145 groups (98.3%) give sense without the 11 conjectures (1,136 with them); Codex: confirmed but overstated, 716 groups (62.5%) have outside support (Wagner, the March letter), 908 (79.3%) recurrence or outside support, 0 digit errors in 53 sampled groups, and a conservative count without hidden-digit restorations and emendations of 1,081/1,147 (94.25%). Six of Founders' gaps filled from the code (*that government*, *and*, *hostile*, *resort*, *to Hanover and*, *these*), *expectations* plausible, *past* and *pride* guesses; three disagreements (*very [?] authority* for \"best informed persons\", *the vast [3 groups] Spain by the war* for \"costs brought about\", no *with*). Godoy paid for the Hanover bargain \"out of his own funds\", is \"deceived and furious\", and \"as a dernier resort he will make an alliance of some sort with England!\". Open: 633; 632, 455, 1482; 767, 679, 378; one group in the binding; 916 in the postscript; two uncertain positions on frame 0367. The letter is also in print, decoded in full (Papers of James Madison, Secretary of State Series 14, 2025; found by Joshua Farrow, issue #4054).",
      "where": "[`targets/erving1807aug/`](targets/erving1807aug/) · [write-up](https://cyphersolver.com/erving1807aug.html)"
     },
     {
@@ -3952,8 +4064,8 @@
      "target": "**Henri IV → André Hurault de Maisse, ambassador at Venice, 8 Feb and 27 Apr 1593**, BnF fr. 16093 ff. 406, 410 (twins f. 404, f. 412), Maisse's Cipher (1592–1593) (catalogue item 17; Tomokiyo \"undeciphered\"; contributed by Arya Sanketbhai Patel, PR #7, WAINUT and Andrew Beling, PR #446)",
      "date": "Feb–Apr 1593",
      "landed": "19 Sept 2026",
-     "extent": "partial (0.908 of letters)",
-     "result": "**Key rebuilt against the clear copies in Brienne 13** (BnF NAF 6984 fol. 171r-173v, 193v-196r; found through the Harlay pièce numbers 247 and 251): both cipher blocks transcribed blind, 6,238 signs (f. 406: 54 lines, ff. 410-411: 93, not about 18 and 23). Tomokiyo's key, frozen from his image, **failed** its pre-registered test on 58 lines (0.818 against 0.85); a key rebuilt from those lines passed on 84 held-out lines (0.894, best of 200 shuffled keys 0.149; frozen before the lines were transcribed, by the contributor's record). The full key (pi = o, the zeta-sign = et, 13 signs added) gives 0.908 of the decrypted letters as the copy's letters (in-sample); the contributor's 0.989 counts signs that take any value. The French of the ciphered parts is the clear copy, so both letters are read in part, not read: a second blind reading of every cipher line (24 Dec 2026, Jakub Frąckiewicz, KubaFracek, with Claude, PR #3522) agrees on 0.932 of the signs and leaves 54 places open. It shows that the y sign is two signs, that a crossed yy is mm and that a barred 6b is nn; these are not yet in the key and the count. Contributor's tests, re-run and checked at integration (own decoder 0.8939; about 100 groups compared with the Gallica image).",
+     "extent": "partial (0.930 of letters)",
+     "result": "**Key rebuilt against the clear copies in Brienne 13** (BnF NAF 6984 fol. 171r-173v, 193v-196r; found through the Harlay pièce numbers 247 and 251): both cipher blocks transcribed blind, 6,238 signs (f. 406: 54 lines, ff. 410-411: 93, not about 18 and 23). Tomokiyo's key, frozen from his image, **failed** its pre-registered test on 58 lines (0.818 against 0.85); a key rebuilt from those lines passed on 84 held-out lines (0.894, best of 200 shuffled keys 0.149; frozen before the lines were transcribed, by the contributor's record). The full key (pi = o, the zeta-sign = et, 13 signs added) gives 0.930 of the decrypted letters as the copy's letters (in-sample; 0.908 before the signs were settled on 25 Dec 2026); the contributor's 0.989 counts signs that take any value. The French of the ciphered parts is the clear copy, so both letters are read in part, not read: a second blind reading of every cipher line (24 Dec 2026, Jakub Frąckiewicz, KubaFracek, with Claude, PR #3522) agrees on 0.932 of the signs. It shows that the y sign is two signs, that a crossed yy is mm and that a barred 6b is nn; these and the settled signs are in the key and the count since 25 Dec 2026 (PR #3979), with 55 places open. Contributor's tests, re-run and checked at integration (own decoder 0.8939; about 100 groups compared with the Gallica image).",
      "where": "[`targets/maisse1593/`](targets/maisse1593/) · [write-up](https://cyphersolver.com/maisse1593.html)"
     },
     {
@@ -3961,7 +4073,7 @@
      "date": "30 Jul 1803",
      "landed": "20–22 Sept 2026; key 29 Nov 2026",
      "extent": "none (key obtained in part, text not read)",
-     "result": "**Key recovered in part from the decipherments of same-key dispatches**: Croiset's six-series *Correspondentiecijffer* (NA 2.21.045 inv. 34313, not digitised); 457 entries rebuilt from seven St Petersburg dispatches of 1801-1803 with the ministry's decipherments (NA 2.01.08 inv. 317-318); on an eighth kept apart, 60 of 89 decoded words in order against at most 25 for 1,000 shuffled keys (order of events by the contributor's record). R2034: 35 of 67 text groups (0.522; 32 of 63 words), *Rusland*, *Berlyn*, *Nieuw Cijffer*, *secuure ... over te maaken*, *gelegenheid*; 9 groups proposed, 23 open; decoded, not read. Eight of the 35 come from six more dispatches of 1803-1804 (Brice Dudout, 23-24 Dec 2026); on one of them, tested once, 23 of 27 new values fell on the right word. The Berlin R1944-R1946 values (*handen*, *brengen*, *niet*) withdrawn: another code (13 of 14 shared groups disagree). R1035, R1038, R1891 ruled out.",
+     "result": "**Key recovered in part from the decipherments of same-key dispatches**: Croiset's six-series *Correspondentiecijffer* (NA 2.21.045 inv. 34313, not digitised); 457 entries rebuilt from seven St Petersburg dispatches of 1801-1803 with the ministry's decipherments (NA 2.01.08 inv. 317-318); on an eighth kept apart, 60 of 89 decoded words in order against at most 25 for 1,000 shuffled keys (order of events by the contributor's record). R2034: 35 of 67 text groups (0.522; 32 of 63 words), *Rusland*, *Berlyn*, *Nieuw Cijffer*, *secuure ... over te maaken*, *gelegenheid*; 14 groups proposed (five by Team CIARA from the column order, issue #4090), 18 open; decoded, not read. Eight of the 35 come from six more dispatches of 1803-1804 (Brice Dudout, 23-24 Dec 2026); on one of them, tested once, 23 of 27 new values fell on the right word. The Berlin R1944-R1946 values (*handen*, *brengen*, *niet*) withdrawn: another code (13 of 14 shared groups disagree). R1035, R1038, R1891 ruled out.",
      "where": "[`targets/toulon1803/`](targets/toulon1803/) · [write-up](https://cyphersolver.com/toulon1803.html)"
     }
    ]
@@ -3979,6 +4091,78 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Magdalena Rudenschöld (Stockholm) → Gustaf Mauritz Armfelt**, letter no. 97 in a French code, Kansallisarkisto 1430075620 pp. 347–349 (not in the catalogue; contributed by Viktor Kvant, PR #3959)",
+     "date": "21 December 1792",
+     "landed": "26 Dec 2026",
+     "extent": "partial, open avenues (427 of 473 cipher words, 90.3%)",
+     "result": "**Key recovered from adjacent plaintext**: 309 values from letters of the same circle with the meaning written in at the time, 39 more from the order of the code and the sense of this letter. The held-out test missed its own bar (0.4011, bar 0.45; best of 200 shuffled keys 0.0969). Spies, burned letters, how to win over the Duke Regent, Aminoff’s plan of revolution. Open: 40 probable words (look for their values in unopened glossed letters of 1792–1793) and six numbers. AI review only, images not opened.",
+     "where": "[`targets/rudenschold1792/`](targets/rudenschold1792/) · [write-up](https://cyphersolver.com/rudenschold1792.html)"
+    },
+    {
+     "target": "**L. Mario Rio (Yucatán, Campeche) → Pedro Rodríguez and Guillermo Rosas (New Orleans)**, two typed letters, CEHM-Carso, Fondo DCXXI, DCXXI.15.1466.1 and 15.1471.1 (not a catalogue entry; contributed by Brice Dudout, PR #4015)",
+     "date": "25 and 30 August 1927",
+     "landed": "26 Dec 2026",
+     "extent": "partial (74 of 81 cipher words of the first pages, 91.4%; open avenues)",
+     "result": "**Key recovered based on adjacent plaintext**: one sign for each letter, a–l run backwards, figures for m–u; taken from the clear written in at the time beside the cipher words of the first letter and tested once on the second (98.3% of 298 signs agree, best shuffled key 36.9%). The words were already known in clear in 1927. Obregón’s candidacy is being forced and nobody sincerely supports it; the state of things in Yucatán and Campeche. Open: the later pages, opened but not transcribed. Checked by an AI review, not a person.",
+     "where": "[`targets/rosas1927/`](targets/rosas1927/) · [write-up](https://cyphersolver.com/rosas1927.html)"
+    },
+    {
+     "target": "**Johan Isbrants (Stockholm) → Johan de Witt**, two letters with cipher, Nationaal Archief 3.01.17 inv. 2029, scans 3 and 5 (not in the catalogue; contributed by Craig Vander Galien, PR #4039)",
+     "date": "3 and 14/24 June 1665",
+     "landed": "26 Dec 2026",
+     "extent": "partial (26 of 49 cipher words, 53.1%, by the key alone; 45 of 49 with words chosen by sense)",
+     "result": "**Key recovered based on adjacent plaintext**: five letter tables and 45 word codes from the words written between the lines of later letters (inv. 2029–2030). In June 1665 the tables are mixed without a sign, so most numbers stand for four or five letters. The Chancellor of Sweden says that Holland and Sweden would both rather have war than give way over the Elucidation of the Treaty of Elbing. Open, all blocked from outside: 19 words that need the sense, code 551, 560/568, a stray 18, a blot. The letter of 24 June compared with the scan; AI review only.",
+     "where": "[`targets/isbrants1665/`](targets/isbrants1665/) · [write-up](https://cyphersolver.com/isbrants1665.html)"
+    },
+    {
+     "target": "**A. Escobar → an unnamed friend**, typed letter, CEHM-Carso, Fondo DCXXI, DCXXI.17.1718.2 (not a catalogue entry; contributed by Brice Dudout, PR #4016)",
+     "date": "28 November 1928",
+     "landed": "26 Dec 2026",
+     "extent": "complete (187 of 195 cipher words, 95.9%)",
+     "result": "**Key recovered based on adjacent plaintext**: one number for each letter, 1–26 in a mixed order, from *Bustos* and a few letters in red pencil under the first words. A paragraph kept apart gave 80 of 85 words (−3.12 against −4.97 for the best of 200 shuffled keys). A decipherment of the time on pages 3 and 4, opened afterwards, has the same text, so this is not a first reading. People are ready in Chihuahua, Durango and Coahuila; everything is to be spread along the border from Columbus to Brownsville; a meeting is to settle something against “the Turk and his gang”. Not the key of `elpaso1928`. Open: who *Sartuntun* is. Checked by an AI review, not a person.",
+     "where": "[`targets/escobar1928/`](targets/escobar1928/) · [write-up](https://cyphersolver.com/escobar1928.html)"
+    },
+    {
+     "target": "**Julio M. Cervantes (Querétaro) → General Mariano Escobedo, Minister of War (Mexico City)**, telegram with seven cipher passages, SEDENA, Operaciones Militares, XI/481.4/11632, PDF pp. 20-21 (not a catalogue entry; contributed by warrofua, issue #4029)",
+     "date": "1 September 1876",
+     "landed": "26 Dec 2026",
+     "extent": "partial (15 of 18 cipher words, 83.3%)",
+     "result": "**Key recovered based on adjacent plaintext**: an alphabet square of 25 letters, the one of `escobedo1876` with other labels, and three signs for the word space. A suspension has put Cervantes’s party in an awkward position; the minister should order Díaz and Guerra to act with them. Three passages had been read here on 21 Dec 2026. Open: *overa*, *villaseñon*, *nosotrod*, slips in the telegram itself; every sign has a value. Scan p. 20 compared by an AI reviewer.",
+     "where": "[`targets/cervantes1876/`](targets/cervantes1876/) · [write-up](https://cyphersolver.com/cervantes1876.html)"
+    },
+    {
+     "target": "**“Cárlos” (Carlos Moneglia in the archive’s record of 1927) → Félix Díaz (named in the same record)**, eight typed letters, CEHM-Carso, Fondo DCXXI, DCXXI.11.1032.2, 1040.2, 1047.1, 1052.1, 1056.2, 1098.2, 1102.1 and 16.1551.2 (not a catalogue entry; contributed by Brice Dudout, PR #4023)",
+     "date": "4 July 1924 – 27 December 1927",
+     "landed": "26 Dec 2026",
+     "extent": "partial (62 of 67 cipher words in four letters, 92.5%; four letters decoded, not read)",
+     "result": "**Key recovered based on adjacent plaintext**: homophonic two-figure numbers, $ for rr and % for ll, built from the clear written in the margins of three letters at the time. Applied once to the rest: the letter of 27 December 1927 read 9 of 9 (−3.562 against −4.006 for the best shuffled key; not blind, eight of nine words are names), the letter of 2 February 1925 missed the bar (10 of 15) and three letters have one cipher word each on page 1. Tanks to be landed at Nautla, a rising put off to take a convoy of sixteen million pesos, names of friends and generals. Open: the number 46, slips of the typist. Checked by an AI review, not a person.",
+     "where": "[`targets/carlos1924/`](targets/carlos1924/) · [write-up](https://cyphersolver.com/carlos1924.html)"
+    },
+    {
+     "target": "**Coenraad van Beuningen (Copenhagen) → Johan de Witt**, three letters with cipher, Nationaal Archief 3.01.17 inv. 1536–1538 (not in the catalogue; contributed by Craig Vander Galien, PR #4039)",
+     "date": "15 Mar 1656 – 9 Dec 1657",
+     "landed": "26 Dec 2026",
+     "extent": "partial (31 of 35 cipher words, 88.6%; four words with one wrong number)",
+     "result": "**Key recovered based on adjacent plaintext**: 60 letter numbers (4–65, turned alphabet) and 25 codes from the words written between the lines of other Copenhagen letters. The King of Denmark has written to Cromwell on the alliance that Sweden wants; in December 1657 the alliance on offer is England’s with Denmark, not Denmark’s with Sweden as Becker printed in 1847. The four holes are one-number slips, one of them 48 or 46; the parallel letters (1.01.02 inv. 12586.49) are not scanned. The passage of 16 April compared with the scan; AI review only.",
+     "where": "[`targets/beuningen1656/`](targets/beuningen1656/) · [write-up](https://cyphersolver.com/beuningen1656.html)"
+    },
+    {
+     "target": "**Council of the American Colonies (The Hague) ↔ Captain Benedictus Berghman, New York**, 41 papers in the BEST cipher, with one letter of Governor Berranger, Nationaal Archief 2.01.28.02 inv. 98A and 98C (not in the catalogue; contributed by Andrew Beling, PR #4014)",
+     "date": "Dec 1803 – Jan 1806",
+     "landed": "26 Dec 2026",
+     "extent": "partial (1,316 of 1,533 cipher words, 85.8%; council letters 141 of 156; 1,161 without the rules added later)",
+     "result": "**Key recovered based on adjacent plaintext**: Vigenère on 25 letters, key word BEST, from the words the clerk in The Hague wrote above Berghman’s cipher; it starts again after every clear word. Berghman’s own letters were deciphered at the time; the council’s eight letters have no clear copy except a word list for the first. Powder and lead for Suriname and Curaçao, the surrender of Suriname, a cargo for the coast of Guinea. Governor Berranger’s letter (key word AMEN) is decoded, not read: 45 of 109. Open: slips, unclear signs. Two letters compared with scans; AI review only.",
+     "where": "[`targets/berghman1803/`](targets/berghman1803/) · [write-up](https://cyphersolver.com/berghman1803.html)"
+    },
+    {
+     "target": "**\"Chema\" and \"Dr. Martines\" (Laredo, Texas) → the Félix Díaz circle**, 4 letters in the Félix Díaz papers, CEHM-Carso, Fondo DCXXI, 13.1242.2, 13.1250.2, 13.1303.1, 13.1305.2 (not a catalogue entry; found in the archive hunt of 24 Dec 2026; not on DECODE)",
+     "date": "28 Jun – Nov 1926",
+     "landed": "25 Dec 2026",
+     "extent": "partial (58 of 78 cipher words, 74.4%)",
+     "result": "**Key recovered based on adjacent plaintext**: letters exchanged in pairs (A-M, E-L, I-S, O-T, U-R, B-Y, D-X, and H-Z in two of the three letters signed Chema), from pencil glosses of the time and the carbon of a November letter whose news is enciphered almost throughout, with the same news typed below in clear. Five hundred mounted men offered by Carlos Palacios; Robles Domínguez, the Knights of Columbus and the states ready to rise; risings in Oaxaca and Chihuahua under the banner of the Constitution of 1857. Open: 10 words of the carbon whose letters do not give the word (the clear version does), 9 slips or overtyped letters, and MARR ANA, perhaps a name in clear. Checked by an AI review, not a person.",
+     "where": "[`targets/laredo1926/`](targets/laredo1926/) · [write-up](https://cyphersolver.com/laredo1926.html)"
+    },
     {
      "target": "**Prayer to the Virgin in invented signs, Greek**, note in the margin of a copy of the Sayings of the Fathers, Bibliothèque nationale de France, Coislin 126, f. 86r (not a catalogue entry; not in the project's DECODE harvest)",
      "date": "undated (book of the 10th or 11th century)",
@@ -4364,11 +4548,11 @@
      "where": "[`targets/trevino1878/`](targets/trevino1878/) · [write-up](https://cyphersolver.com/trevino1878.html)"
     },
     {
-     "target": "**Antonio Escobar, José María Servín and others → Félix Díaz, Guillermo Rosas and Julio García**, thirteen letters in “Clave E”, CEHM-Carso, Fondo DCXXI, DCXXI.1.115.2, 2.144.1, 2.175.1, 2.206.1, 2.213.1, 3.238.2, 5.489.1, 8.825.1, 9.875.2, 9.915.1, 10.954.1, 10.980.1, 13.1278.2 (not a catalogue entry; contributed by Brice Dudout, PRs #3299 and #3407; not on DECODE)",
-     "date": "9 Jan 1917 – 2 Oct 1926",
+     "target": "**Antonio Escobar, José María Servín and others → Félix Díaz, Guillermo Rosas and Julio García**, forty letters in “Clave E”, CEHM-Carso, Fondo DCXXI, DCXXI.1.115.2, 2.144.1, 2.175.1, 2.206.1, 2.213.1, 3.238.2, 5.489.1, 8.825.1, 9.875.2, 9.915.1, 10.954.1, 10.980.1, 13.1278.2, and 27 later ones in boxes 11 to 16 (not a catalogue entry; contributed by Brice Dudout, PRs #3299, #3407 and #4004; not on DECODE)",
+     "date": "9 Jan 1917 – 26 Nov 1926",
      "landed": "23 Dec 2026",
-     "extent": "partial (465 of 491 cipher words, 94.7%; open avenues)",
-     "result": "**Key recovered based on adjacent plaintext**: two-figure numbers for letters, syllables and some words, rebuilt from DCXXI.8.743.1, a letter with its own text typed in clear on the same sheet (451 of 492 numbers agree). Tested once on the unseen part of DCXXI.10.954.1: 327 numbers, -3.461 against -4.001 for the best of 1,000 shuffled keys, 76 of 91 words; then on six more letters, 214 of 246 words, two of the six below the bar of 80%; then on 21 letters of 1923-1926 with a clear text of the time, 266 of 387 words, against 1.6% for the best of 2,000 shuffled tables. Six of the thirteen letters were wholly or mostly deciphered at the time; those of January 1917, August and October 1923 and October 1926 have no notes. Two (9.875.2 and 10.980.1) missed their control and are decoded, not read; they are not in the count. Rifles for Campeche, a ship with arms under the Dutch flag, rival agents in New York, the price of recognition in 1923, a rising at Texcoco in 1926. Open: DCXXI.2.175.2 and 10.961.2, same key, not transcribed; the values 84 and 98. Checked by an AI review, not a person.",
+     "extent": "partial (thirteen letters, 465 of 491 cipher words, 94.7%; 27 later letters, 1,009 of 1,102, 91.6%; open avenues)",
+     "result": "**Key recovered based on adjacent plaintext**: two-figure numbers for letters, syllables and some words, rebuilt from DCXXI.8.743.1, a letter with its own text typed in clear on the same sheet (451 of 492 numbers agree). Tested once on the unseen part of DCXXI.10.954.1: 327 numbers, -3.461 against -4.001 for the best of 1,000 shuffled keys, 76 of 91 words; then on six more letters, 214 of 246 words, two of the six below the bar of 80%; then on 21 letters of 1923-1926 with a clear text of the time, 266 of 387 words, against 1.6% for the best of 2,000 shuffled tables. Six of the first thirteen letters were wholly or mostly deciphered at the time; those of January 1917, August and October 1923 and October 1926 have no notes. Two (9.875.2 and 10.980.1) missed their control and are decoded, not read; they are not in the count. Rifles for Campeche, a ship with arms under the Dutch flag, rival agents in New York, the price of recognition in 1923, a rising at Texcoco in 1926. Twenty-seven later letters (1924-1927, some without a year) with the same key unchanged: 13 read, 11 read in part, 3 decoded, not read; 24 of them carry a decipherment of the time. Open: DCXXI.2.175.2 and 10.961.2, same key, not transcribed; the value 98, and 84 (probably enviado). Checked by an AI review, not a person.",
      "where": "[`targets/servin1923/`](targets/servin1923/) · [write-up](https://cyphersolver.com/servin1923.html)"
     },
     {
@@ -4415,8 +4599,8 @@
      "target": "**Göran Sperling (Malmö) → Charles XI of Sweden**, six letters with cipher passages, Riksarkivet SE/RA/1134/12/1/9, R0003391 (cat. 5871, 5872, 5873, 5891, 5973, 5974; contributed by Viktor Kvant, issue #1569, PRs #3011 and #3067)",
      "date": "4 Nov 1678 – 1 Jun 1679",
      "landed": "22 Dec 2026",
-     "extent": "partial (481 of 494 cipher words, 97.4%; by letter 66/68, 13/13, 252/257, 23/23, 49/52, 78/81)",
-     "result": "**Key recovered based on adjacent plaintext**: 27 other pages of the volume carry the chancery’s decipherment and give 247 numbers of an almost alphabetical syllabary. The letters tell of Danish ships sent after Königsmarck, a sick and unpaid garrison at Christmas 1678, and the opening of the peace talks at Lund. Five letters are read at 96% or more, that of 25 May 1679 at 94%. Fourteen numbers rest on their place in the order. One passage of 29 Mar 1679, found at the write-up, came out whole with the unchanged key. Statistical test: pass; a held-out test missed its bar narrowly (0.339 against 0.35). William L. L. Williams V corrected two numbers.",
+     "extent": "partial (789 of 831 cipher words in fifteen letters, 94.9%; 481 of 494 in the first six, by letter 66/68, 13/13, 252/257, 23/23, 49/52, 78/81; 308 of 337 by the key alone in nine more)",
+     "result": "**Key recovered based on adjacent plaintext**: 27 other pages of the volume carry the chancery’s decipherment and give 247 numbers of an almost alphabetical syllabary. The letters tell of Danish ships sent after Königsmarck, a sick and unpaid garrison at Christmas 1678, and the opening of the peace talks at Lund. Five letters are read at 96% or more, that of 25 May 1679 at 94%. Fourteen numbers rest on their place in the order. One passage of 29 Mar 1679, found at the write-up, came out whole with the unchanged key. Statistical test: pass; a held-out test missed its bar narrowly (0.339 against 0.35). William L. L. Williams V corrected two numbers. Nine more letters, of 4 February to 23 June 1679, read by the chancery at the time, were added by Andrew Beling (PR #3984): 308 of 337 cipher words by the key alone.",
      "where": "[`targets/sperling1679/`](targets/sperling1679/) · [write-up](https://cyphersolver.com/sperling1679.html)"
     },
     {
@@ -4639,8 +4823,8 @@
      "target": "**&ldquo;Tho. White&rdquo; → John Evelyn (&ldquo;Mons. Smyth&rdquo;), Paris**, two letters printed in Robert Bell, *Memorials of the Civil War* II (1849), pp. 96–98 and 100–102; originals British Library Add MS 15948 ff. 38–52, not seen (uncatalogued; contributed by Craig Vander Galien, PR #2480)",
      "date": "20 Aug and 6 Sept 1649",
      "landed": "15 Dec 2026",
-     "extent": "partial (7 of 17 estimated cipher words of 6 September, 41%; 20 August decoded, not read, not counted)",
-     "result": "**Key recovered based on adjacent plaintext**: Bell prints the 16 August cipher sentence (p. 95) and its clear text (p. 96); the 14 values shared by four alignments, completed along two alphabetical runs, give a 23-entry table (9 entries inferred). After news of a proclamation on French wines the writer warns that “your turne” will be next “to be swalowed”. Statistical test pass (z 6.0 against random keys, 3.0 against six shuffled refits); no held-out test. Open: codes 95, 133, 173, 232, 236, 238, 250, 315 (and 246 on 16 August), short signs 26 and 71–74, broken forms only the manuscripts could settle; the identity of “White” (Peter Eaton or Kenrick Eyton) is disputed.",
+     "extent": "partial (11 of 17 estimated cipher words of 6 September, 65%; 20 August decoded, not read, not counted)",
+     "result": "**Key recovered based on adjacent plaintext**: Bell prints the 16 August cipher sentence (p. 95) and its clear text (p. 96); the 14 values shared by four alignments, completed along two alphabetical runs, give a 23-entry table (9 entries inferred). After news of a proclamation on French wines the writer passes on a warning: “your turne” will be “next, to be swalowed”. Four of the words (busenes, souldiery, next, chaualier) were added by Joshua Farrow (issue #3994). Statistical test pass (z 6.0 against random keys, 3.0 against six shuffled refits); no held-out test. Open: codes 95, 133, 173, 232, 236, 238, 250, 315 (and 246 on 16 August), broken forms only the manuscripts could settle; the identity of “White” (Peter Eaton or Kenrick Eyton) is disputed.",
      "where": "[`targets/eaton1649/`](targets/eaton1649/) · [write-up](https://cyphersolver.com/eaton1649.html)"
     },
     {
@@ -4728,7 +4912,7 @@
      "date": "3 Feb – 20 Mar 1922",
      "landed": "14 Dec 2026",
      "extent": "partial",
-     "result": "9×9 two-digit table of 81 cells rebuilt from the clear Spanish around the figures of #10771 and applied to the other two: 104 of 122 cipher words (58/67, 32/36, 14/19). Open: writer's slips needing a changed letter, one surname, one conjunction, four groups under a watermark. Contributed by Craig Vander Galien with AI agents.",
+     "result": "9×9 two-digit table of 81 cells rebuilt from the clear Spanish around the figures of #10771 and applied to the other two: 105 of 122 cipher words (58/67, 32/36, 15/19). Open: writer's slips needing a changed letter, one surname, one conjunction, four groups under a watermark. Contributed by Craig Vander Galien with AI agents.",
      "where": "[`targets/felicista1922/`](targets/felicista1922/) · [write-up](https://cyphersolver.com/felicista1922.html)"
     },
     {
@@ -4887,8 +5071,8 @@
      "target": "**Göran Sperling (Malmö) → Charles XI**, three cipher letters, Riksarkivet, letters to the King from Skåne, Halland and Blekinge, SE/RA/1134/12/1/8 (R0003390), images 00007L-00006R, 00349R (doublet 00351R) and 00361R (catalogue 5665, 5666 and 5704, removed; contributed by Viktor Kvant, issue #1567; not on DECODE)",
      "date": "15 Aug 1677, 8 and 22 June 1678",
      "landed": "9 Dec 2026",
-     "extent": "partial (0.950: 248 of 261 cipher words; 196 of 205, 8 of 8, 44 of 48)",
-     "result": "**Key rebuilt by Viktor Kvant from the chancery's interlinear decipherments** of two other Sperling dispatches in the same volume (00028R, 00354L; with AI agents): numbers 27-131 in three blocks of letters with a fixed step, 1 or I for och, a few word codes (170 Eders Kongl. Maj:t, 178 Flottan, 179 Guarnizonen) and null runs; applied unchanged to the three bare letters. Replayed here on every group, every cipher line compared with the scans, statistical test pass (−2.839 against −6.023 random, −3.789 shuffled refit). Troops ferried from the Scanian coast to Copenhagen, the snapphanar stopping supplies, the Scanian nobles excusing themselves, half the garrison sick; in 1678 a priest bringing news and the King on the march. Code 195 found glossed Landskrona twice on a sibling dispatch of 14 May 1678 (00316R, 10 Dec 2026), which puts the August 1677 letter at 195 of 205; 198 is the King of Denmark, glossed on 00037 (Brice Dudout, PR #3075, 22 Dec 2026), which makes 196. A clear copy of the August letter stands in the same volume (00010 right); its words are not counted. Open: twelve words on figures the writer wrote wrong, struck or altered, and a 14 that is a date; the 22 June 1678 letter stays under the bar. Its second page (00362L, 74 groups) was found and decoded by Brice Dudout with the same key (issue #2518, 17 Dec 2026).",
+     "extent": "partial (311 of 332 cipher words in four letters, 93.7%; 196 of 205, 8 of 8, 44 of 48, and 63 of 71 by the key alone in the letter of 22 Aug 1677)",
+     "result": "**Key rebuilt by Viktor Kvant from the chancery's interlinear decipherments** of two other Sperling dispatches in the same volume (00028R, 00354L; with AI agents): numbers 27-131 in three blocks of letters with a fixed step, 1 or I for och, a few word codes (170 Eders Kongl. Maj:t, 178 Flottan, 179 Guarnizonen) and null runs; applied unchanged to the three bare letters. Replayed here on every group, every cipher line compared with the scans, statistical test pass (−2.839 against −6.023 random, −3.789 shuffled refit). Troops ferried from the Scanian coast to Copenhagen, the snapphanar stopping supplies, the Scanian nobles excusing themselves, half the garrison sick; in 1678 a priest bringing news and the King on the march. Code 195 found glossed Landskrona twice on a sibling dispatch of 14 May 1678 (00316R, 10 Dec 2026), which puts the August 1677 letter at 195 of 205; 198 is the King of Denmark, glossed on 00037 (Brice Dudout, PR #3075, 22 Dec 2026), which makes 196. A clear copy of the August letter stands in the same volume (00010 right); its words are not counted. Open: twelve words on figures the writer wrote wrong, struck or altered, and a 14 that is a date; the 22 June 1678 letter stays under the bar. Its second page (00362L, 74 groups) was found and decoded by Brice Dudout with the same key (issue #2518, 17 Dec 2026). A fourth letter, of 22 August 1677 (00008R–00009R), deciphered by the chancery at the time, was added by Andrew Beling (PR #3984): 63 of 71 cipher words by the key alone.",
      "where": "[`targets/sperling1677/`](targets/sperling1677/) · [write-up](https://cyphersolver.com/sperling1677.html)"
     },
     {
@@ -4992,7 +5176,7 @@
      "date": "20/31 Oct 1740",
      "landed": "7 Dec 2026",
      "extent": "partial (4,614 of 5,075 cipher words verbatim, 0.909)",
-     "result": "**Key recovered based on adjacent plaintext**: the third Höpken–Carlson code (four-digit groups 1000–2999, a Swedish syllabary with word codes), built by alignment with 10,852 glossed groups of the same code; an earlier frozen key passed two held-out tests on other dispatches (p <= 0.0020 each, the freeze not on the registry) and a language-model check passes. The final 665-value key reads a bare report on the Ottoman empire, the 1739 peace with Russia and the Swedish–Ottoman alliance: 96.04% of groups are in the key. Different from the earlier Höpken–Carlson keys (0 of 99 groups agree with hopken1739, 3 of 151 with hopken1740). Open: 413 group occurrences not in the key (272 words with unread groups, 129 guessed words), 62 repairs, 136 doubtful readings; AI sessions only, no person checked the images. Added 21 Dec 2026 and not in the share: three bare pages of 1742 (R0003637 images 198, 246, 378) in the same code, 118 of 122, 50 of 52 and 42 of 44 words, with the key unchanged (William L. L. Williams V, PR #3016). Added 25 Dec 2026 and not in the share: eleven more bare images of 1742 (R0003637 images 188, 199-202, 247-249, 371-373), 935 of 1,015 words together, three in full and eight in part, with the key unchanged (Feng-Yi (Hamilton) Wang, PRs #3802, #3807, #3808, #3896, #3911).",
+     "result": "**Key recovered based on adjacent plaintext**: the third Höpken–Carlson code (four-digit groups 1000–2999, a Swedish syllabary with word codes), built by alignment with 10,852 glossed groups of the same code; an earlier frozen key passed two held-out tests on other dispatches (p <= 0.0020 each, the freeze not on the registry) and a language-model check passes. The final 665-value key reads a bare report on the Ottoman empire, the 1739 peace with Russia and the Swedish–Ottoman alliance: 96.04% of groups are in the key. Different from the earlier Höpken–Carlson keys (0 of 99 groups agree with hopken1739, 3 of 151 with hopken1740). Open: 413 group occurrences not in the key (272 words with unread groups, 129 guessed words), 62 repairs, 136 doubtful readings; AI sessions only, no person checked the images. Added 21 Dec 2026 and not in the share: three bare pages of 1742 (R0003637 images 198, 246, 378) in the same code, 118 of 122, 50 of 52 and 42 of 44 words, with the key unchanged (William L. L. Williams V, PR #3016). Added 25 Dec 2026 and not in the share: fifteen more bare images of 1742 (R0003637 images 188, 199-202, 231, 236, 240, 244, 247-249, 371-373), 1,281 of 1,389 words together, four in full and eleven in part, with the key unchanged (Feng-Yi (Hamilton) Wang, PRs #3802, #3807, #3808, #3896, #3911, #3921).",
      "where": "[`targets/hopken1740_code3/`](targets/hopken1740_code3/) · [write-up](https://cyphersolver.com/hopken1740-code3.html)"
     },
     {
@@ -5020,11 +5204,11 @@
      "where": "[`targets/hpbk1896/`](targets/hpbk1896/) · [write-up](https://cyphersolver.com/hpbk1896.html)"
     },
     {
-     "target": "**Coenraad van Beuningen → Johan de Witt**, Uppsala, three lines of number cipher in the letter of 2 Dec 1653 with comparison phrases of 18 Oct and 16 Dec 1653, Nationaal Archief 3.01.17 inv. 2011 images 0058, 0041, 0063 (no catalogue entry or lead; contributed by Chen-Yu Chu, issue #1206); also the letters of 10 May 1653 (Brice Dudout, PR #3743) and 9 and 16 January 1654 (warrofua, issue #3756), 16 of 22 cipher words sure over all",
+     "target": "**Coenraad van Beuningen → Johan de Witt**, Uppsala, three lines of number cipher in the letter of 2 Dec 1653 with comparison phrases of 18 Oct and 16 Dec 1653, Nationaal Archief 3.01.17 inv. 2011 images 0058, 0041, 0063 (no catalogue entry or lead; contributed by Chen-Yu Chu, issue #1206); also the letters of 10 May 1653 (Brice Dudout, PR #3743) and 9 and 16 January 1654 (warrofua, issue #3756), 16 of 22 cipher words sure over all; and thirteen letters of 1653–1654 (Craig Vander Galien, PR #4039)",
      "date": "2 Dec 1653",
      "landed": "5 Dec 2026",
-     "extent": "partial (5 of 7 cipher words sure, 71.4%)",
-     "result": "**Key from the clerks' interlinear glosses of sibling letters, partial.** The contributor's table of 57 groups (36 from the earlier table, 12 from other glossed letters, 9 proposed) deciphers the three lines as *alliancie met Polen / dat Rijck / ouverture {soude by} Sweden*, an alliance with Poland, that kingdom, an overture Sweden would take badly. Of the 30 groups 19 are in the earlier table, 7 from other letters and 4 proposed; the two words with proposed values (*alliancie*, *ouverture*) count as probable, below the 95% bar. No image, edition page or gloss was seen in review (hosts answered 403); no held-out test yet; DECODE not searched. Images not committed.",
+     "extent": "partial (149 of 178 cipher words sure in seventeen letters, 83.7%; 5 of 7 in the letter of 2 Dec 1653)",
+     "result": "**Key from the clerks' interlinear glosses of sibling letters, partial.** The contributor's table of 57 groups (36 from the earlier table, 12 from other glossed letters, 9 proposed) deciphers the three lines as *alliancie met Polen / dat Rijck / ouverture {soude by} Sweden*, an alliance with Poland, that kingdom, an overture Sweden would take badly. Of the 30 groups 19 are in the earlier table, 7 from other letters and 4 proposed; the two words with proposed values (*alliancie*, *ouverture*) count as probable, below the 95% bar. No image, edition page or gloss was seen in review (hosts answered 403); no held-out test yet; DECODE not searched. Images not committed. Thirteen more letters of 1653–1654 (inv. 2, 2012 and 1531; Craig Vander Galien, PR #4039): 133 of 156 cipher words sure. Glosses of the time in other letters confirm the nine proposed values (as reported; the letter of 2 Dec 1653 is not counted again). Over all the letters 149 of 178 (83.7%); statistical test pass.",
      "where": "[`targets/beuningen1653/`](targets/beuningen1653/) · [write-up](https://cyphersolver.com/beuningen1653.html)"
     },
     {
@@ -5100,11 +5284,11 @@
      "where": "[`targets/lombard1944/`](targets/lombard1944/) · [write-up](https://cyphersolver.com/lombard1944.html)"
     },
     {
-     "target": "**Cardinal Ercole Gonzaga (Mantua) → Ferrante Gonzaga**, two ciphered letters, Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole, sfasc. III cc. 78r-79r and 174r-175v (catalogue 1556), with seven letters in the same cipher on cc. 113-120 (catalogue 1554); contributed by WAINUT, Andrew Aymeloglu and Brice Dudout",
+     "target": "**Cardinal Ercole Gonzaga (Mantua) → Ferrante Gonzaga**, two ciphered letters, Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole, sfasc. III cc. 78r-79r and 174r-175v (catalogue 1556), with seven letters in the same cipher on cc. 113-120 (catalogue 1554); contributed by WAINUT, Andrew Aymeloglu, Brice Dudout and hoangtrang1717",
      "date": "4 May 1544; 9 Jan 1544",
      "landed": "30 Nov 2026",
      "extent": "partial (1,602 of 2,119 word units sure, 0.756)",
-     "result": "**Letter-for-letter table with figure groups, rebuilt from the clear decipherments on cc. 104r and 107r-v of the same file** and tested blind (83.0% against at most 26.1% for shuffled tables); a second transcription agrees on 94.4% of signs, and the 9 January letter was found in clear in Ercole's register (Vatican, Barb. lat. 5792). 406 more word units are probable, not counted; several codes have no value; the seven letters of catalogue 1554 are decoded, not read except c. 114r (50 of 117 words sure). c. 175r has its own reading (Brice Dudout's blind passes, arbitration and shape plate, PR #1011, 3 Dec 2026): read in part, 290 of 340 words sure (0.853); a second reading of a leaf already inside the January letter's count, so not added to the figure above. AI work; no person has checked a passage against the image.",
+     "result": "**Letter-for-letter table with figure groups, rebuilt from the clear decipherments on cc. 104r and 107r-v of the same file** and tested blind (83.0% against at most 26.1% for shuffled tables); a second transcription agrees on 94.4% of signs, and the 9 January letter was found in clear in Ercole's register (Vatican, Barb. lat. 5792). 406 more word units are probable, not counted; several codes have no value; the seven letters of catalogue 1554 are decoded, not read except c. 114r (50 of 117 words sure) and cc. 117r-118r (6 May 1544, 470 of 764 word units sure; hoangtrang1717, PR #3946). c. 175r has its own reading (Brice Dudout's blind passes, arbitration and shape plate, PR #1011, 3 Dec 2026): read in part, 290 of 340 words sure (0.853); a second reading of a leaf already inside the January letter's count, so not added to the figure above. AI work; no person has checked a passage against the image.",
      "where": "[`targets/ercole1544/`](targets/ercole1544/) · [write-up](https://cyphersolver.com/ercole1544.html)"
     },
     {
@@ -5896,7 +6080,7 @@
      "date": "23 May/2 Jun 1676",
      "landed": "5 Oct 2026",
      "extent": "partial",
-     "result": "**Key recovered based on adjacent plaintext.** No earlier reading found in the sources checked; no contemporary decipherment of this letter; key rebuilt from the clerks’ sibling glosses in inv. 248 (1675), 249 (1676), 250 (1677). Strict H+C+M 264/278 (94.96%) with all glosses and gemelte; 263/278 (94.60%) excluding later hands; 265/278 (95.32%) only with glossed selve and later-hand genomen. Same-code direct gloss support 241/278 (86.7%). Du Plat, bylanders at Bruges, the French dessein on Den Briel and Hellevoetsluis, and a doubtful informer. Twelve residual I tokens, g121 if gemelte is retained, and unread s439; unglossed siblings remain workable. Blind test M 10/10, I 3/6, not cleanly blind. Shuffle: 93% versus 1.2% mean, 11.6% maximum over 1,000 keys. Feyseel Nur (with Claude and Codex); both reviews retained.",
+     "result": "**Key recovered based on adjacent plaintext.** No earlier reading found in the sources checked; no contemporary decipherment of this letter; key rebuilt from the clerks’ sibling glosses in inv. 248 (1675), 249 (1676), 250 (1677). Strict H+C+M 264/278 (94.96%) with all glosses and gemelte; 263/278 (94.60%) excluding later hands; 265/278 (95.32%) only with glossed selve and later-hand genomen. Same-code direct gloss support 241/278 (86.7%). Du Plat, bylanders at Bruges, the French dessein on Den Briel and Hellevoetsluis, and a doubtful informer. Twelve residual I tokens, g121 if gemelte is retained, and unread s439; unglossed siblings remain workable. Blind test M 10/10, I 3/6, not cleanly blind. Shuffle: 93% versus 1.2% mean, 11.6% maximum over 1,000 keys. Feyseel Nur (with Claude and Codex); both reviews retained. Five letters of 1674 (inv. 247) added by ajbeling: 515 of 547 groups by the key alone; four have period decipherments.",
      "where": "[`targets/beuningen1676/`](targets/beuningen1676/) · [write-up](https://cyphersolver.com/beuningen1676.html)"
     },
     {
@@ -6280,7 +6464,7 @@
      "date": "15/26 Jan 1740; 1741; 1742; undated",
      "landed": "10–12 Nov 2026",
      "extent": "partial (1,750 of 2,014 words of the four bare documents)",
-     "result": "**Key recovered based on adjacent plaintext**: the second Höpken-Carlson code (four-digit groups, a syllabary built for Swedish with word codes), its code list rebuilt from the Swedish decipherment of the time over a despatch (235 confirmed values) and frozen, then applied unchanged to Lit. A, a French page of another volume and year with a French gloss: 222 of 282 groups exactly the gloss's letters, against at most 51 for shuffled keys. With 24 values and 2 corrections from that gloss it reads four bare documents in part, counted strictly (guesses, repairs and holes not counted): a letter of Castellane (a general divan at the Porte, an invitation to a kind of congress with \"Monsieur de Romanzof\") 79 of 94 words (84.0%), the reply with its continuation 900 of 997 (90.3%), and, with the same key unchanged, a Latin letter signed Ibrahim Effendi about the frontier islands 113 of 169 (66.9%; 40 words on guessed values, 3 holes), and the envoys' Swedish dispatch of 1/12 Sept 1741 (I/9/27 images 90–95, transcribed and read by Viktor Kvant, 1,825 groups; the convention on Azov and the imperial title, \"each party has it in mind to deceive the other\") 658 of 754 (87.3%; a word on a value guessed from the bare context counted only where a gloss in the folder gives it), 1,750 of 2,014 together (86.9%; the earlier headlines were 188 of 217, 86.6%, the first two only, 301 of 386, 78.0%, before the reply's continuation, and 1,092 of 1,260, 86.7%, before the 1741 dispatch). The despatch (3,411 of 3,450 groups, 98.9%), Lit. A and the Khan of Crimea's 1742 letter to the King of Sweden (256 cipher words, 205 verbatim from the frozen key, 487 of 602 groups agreeing with its gloss, shuffled keys at most 103) are glossed pages, the contemporary decipherment checked, not counted in the headline. Open: 17 groups of the 1741 pages not in the key, Lit. B's guesses, doubtful digits, the reply's continuation (images 50 right to 54, 1,961 groups, contributed by Tommy Marshment-Howell on 16 Nov 2026: 1,894 groups in the key, 63 without value, counted in the reply: 791 of 874 words verbatim, 90.5%; the contributor reports checking eight of its rows against the images); the Khan's letter has 14 unsettled repairs; the dispatch's 13 unseen context values, 2 refuted, 1473 and 1303. `hopken1741a`, `hopken1741b` and `hopken1742` of the pull requests were folded in here (one key, one entry). Added 21 Dec 2026 and not in the share: three bare Swedish pages of early 1741 (R0003635 images 109, 157, 193), 94 of 98, 80 of 86 and 57 of 60 words, with the key unchanged (William L. L. Williams V, PR #3015). Added 25 Dec 2026 and not in the share: four bare Swedish images, in part (R0003636 images 45 and 47, R0003635 image 158, R0003628 image 54), 153 of 167, 58 of 63, 82 of 90 and 94 of 101 words, with the same key and a few more gloss values; a decipherment of the time stands on the duplicate of image 54 (Feng-Yi (Hamilton) Wang, PRs #3746, #3809, #3812).",
+     "result": "**Key recovered based on adjacent plaintext**: the second Höpken-Carlson code (four-digit groups, a syllabary built for Swedish with word codes), its code list rebuilt from the Swedish decipherment of the time over a despatch (235 confirmed values) and frozen, then applied unchanged to Lit. A, a French page of another volume and year with a French gloss: 222 of 282 groups exactly the gloss's letters, against at most 51 for shuffled keys. With 24 values and 2 corrections from that gloss it reads four bare documents in part, counted strictly (guesses, repairs and holes not counted): a letter of Castellane (a general divan at the Porte, an invitation to a kind of congress with \"Monsieur de Romanzof\") 79 of 94 words (84.0%), the reply with its continuation 900 of 997 (90.3%), and, with the same key unchanged, a Latin letter signed Ibrahim Effendi about the frontier islands 113 of 169 (66.9%; 40 words on guessed values, 3 holes), and the envoys' Swedish dispatch of 1/12 Sept 1741 (I/9/27 images 90–95, transcribed and read by Viktor Kvant, 1,825 groups; the convention on Azov and the imperial title, \"each party has it in mind to deceive the other\") 658 of 754 (87.3%; a word on a value guessed from the bare context counted only where a gloss in the folder gives it), 1,750 of 2,014 together (86.9%; the earlier headlines were 188 of 217, 86.6%, the first two only, 301 of 386, 78.0%, before the reply's continuation, and 1,092 of 1,260, 86.7%, before the 1741 dispatch). The despatch (3,411 of 3,450 groups, 98.9%), Lit. A and the Khan of Crimea's 1742 letter to the King of Sweden (256 cipher words, 205 verbatim from the frozen key, 487 of 602 groups agreeing with its gloss, shuffled keys at most 103) are glossed pages, the contemporary decipherment checked, not counted in the headline. Open: 17 groups of the 1741 pages not in the key, Lit. B's guesses, doubtful digits, the reply's continuation (images 50 right to 54, 1,961 groups, contributed by Tommy Marshment-Howell on 16 Nov 2026: 1,894 groups in the key, 63 without value, counted in the reply: 791 of 874 words verbatim, 90.5%; the contributor reports checking eight of its rows against the images); the Khan's letter has 14 unsettled repairs; the dispatch's 13 unseen context values, 2 refuted, 1473 and 1303. `hopken1741a`, `hopken1741b` and `hopken1742` of the pull requests were folded in here (one key, one entry). Added 21 Dec 2026 and not in the share: three bare Swedish pages of early 1741 (R0003635 images 109, 157, 193), 94 of 98, 80 of 86 and 57 of 60 words, with the key unchanged (William L. L. Williams V, PR #3015). Added 25 Dec 2026 and not in the share: four bare Swedish images, in part (R0003636 images 45 and 47, R0003635 image 158, R0003628 image 54), 153 of 167, 58 of 63, 82 of 90 and 94 of 101 words, with the same key and a few more gloss values; a decipherment of the time stands on the duplicate of image 54 (Feng-Yi (Hamilton) Wang, PRs #3746, #3809, #3812). Eight more bare images of early 1741, in part (R0003635 images 110-112, 159, 192, 198-200), 763 of 935 words together, with the key unchanged; signs not compared with the scans (Feng-Yi (Hamilton) Wang, PR #3910).",
      "where": "[`targets/hopken1740/`](targets/hopken1740/) · [write-up](https://cyphersolver.com/hopken1740.html)"
     },
     {
@@ -6391,7 +6575,7 @@
      "date": "27 Apr – 13 Jul 1878",
      "extent": "partial (187 of 215 cipher words: 31/39, 27/32, 38/39, 21/24, 26/26, 44/55)",
      "landed": "22 Dec 2026",
-     "result": "**Key recovered based on adjacent plaintext**: 46 values from the telegram of 30 April and its decipherment of the time (pp. 5–7); their alphabetical order (vowels 1–15, consonants b–z at 16–37 and 38–59) gives all 59. Four more pairs of the time bear out 47 values and contradict none; the telegrams of 14 and 21 June are counted from their decipherments (pp. 27, 45). Pre-registered held-out test on 13 July: 0.811 against a bar of 0.85 (best shuffled key 0.421), failed. Lerdist raids from Texas, no money for the troops, American forces near Piedras Negras. Open avenues: four unread runs and 24 words with a clerk's slip, 11 of them in the telegram of 13 July that the ministry could not read; the Canales telegrams of 1879 in exp. 9925 use another table. Catalogue 11485 removed.",
+     "result": "**Key recovered based on adjacent plaintext**: 46 values from the telegram of 30 April and its decipherment of the time (pp. 5–7); their alphabetical order (vowels 1–15, consonants b–z at 16–37 and 38–59) gives all 59. Four more pairs of the time bear out 47 values and contradict none; the telegrams of 14 and 21 June are counted from their decipherments (pp. 27, 45). Pre-registered held-out test on 13 July: 0.811 against a bar of 0.85 (best shuffled key 0.421), failed. Lerdist raids from Texas, no money for the troops, American forces near Piedras Negras. Open avenues: four unread runs and 24 words with a clerk's slip, 11 of them in the telegram of 13 July that the ministry could not read; the Canales telegrams of 1879 in exp. 9925 use another table. Two more telegrams with the ministry’s decipherment (exp. 9920) fit the key; FRUS 1878, doc. 388, has the telegram of p. 14 shortened in English (issue #4057). Catalogue 11485 removed.",
      "target": "**General Servando Canales (Camargo and Matamoros) → Ministry of War, Mexico City**, six part-cipher telegrams, SEDENA XI/481.4/9921, pp. 13, 14, 29, 40–43, 46 (cat. 11485; Brice Dudout with a Claude agent, PR #3082)",
      "where": "[`targets/canales1878/`](targets/canales1878/) · [write-up](https://cyphersolver.com/canales1878.html)"
     }
@@ -6419,6 +6603,70 @@
      "where": "[`targets/azal1885/`](targets/azal1885/) · [write-up](https://cyphersolver.com/azal1885.html)"
     },
     {
+     "target": "**Thomas Sumter Jr. (Rio de Janeiro) → Joel R. Poinsett (Buenos Aires)**, letter partly in Jefferson’s Code No. 14, NARA RG 59, M121 roll 2, frames 0203–0210 (not in the catalogue; contributed by Joshua Farrow, issues #4040 and #4089)",
+     "date": "15 Apr 1811",
+     "landed": "26 Dec 2026",
+     "extent": "partial (143 of 164 cipher words, 87.2%)",
+     "result": "**Read after matching with key from external sources**: 702 numbers of Code No. 14 were collected, 690 of them from letters of Sumter, Poinsett and Humphreys in which a clerk wrote the words over the numbers. Sumter advises Poinsett to win over General Elio, fears that the certificate for the ship Tulip looks like interference with Spain, and tells him to take care of his person. Poinsett’s note of 5 June 1811 ends in eleven numbers given up at the time: “of [their] agent Saratea, some …” (not counted). Open: 21 words, most with a value from the sense only. One frame compared by an AI agent; no person has checked the reading.",
+     "where": "[`targets/sumter1811/`](targets/sumter1811/) · [write-up](https://cyphersolver.com/sumter1811.html)"
+    },
+    {
+     "target": "**Obadiah Rich (Madrid) → Secretary of State Henry Clay**, coded leaf without name or date (both inferred), NARA RG 59, M31 roll 26, frame 0299 (not in the catalogue; contributed by Joshua Farrow, issue #4078)",
+     "date": "about 22 Aug 1825 (inferred)",
+     "landed": "26 Dec 2026",
+     "extent": "complete (149 of 150 cipher words, 99.3%)",
+     "result": "**Read after matching with key from external sources**: the State Department code sheet (1385 = the), as transcribed by Andrew Beling, fits the leaf unchanged. General Bessières has rebelled and gone towards Aragon; the priests’ party is said to want Don Carlos on the throne and the Inquisition back; the Council of Castile asks the King to return to Madrid. A clerk wrote the words over the last 26 numbers only. No print found; *The Papers of Henry Clay*, vol. 4, searched by word only. Open: one number (70). All 236 numbers compared with the film by an AI agent; no person has checked them.",
+     "where": "[`targets/rich1825/`](targets/rich1825/) · [write-up](https://cyphersolver.com/rich1825.html)"
+    },
+    {
+     "target": "**Roberto Núñez (Mexico City) → José Yves Limantour (Tampico)**, telegram quoting a cable in Lieber’s code, CEHM-Carso, Fondo CDLIV, CDLIV.1a.1883.38.9856 (not a catalogue entry; contributed by tox5tox5, issue #3916)",
+     "date": "28 February 1898",
+     "landed": "26 Dec 2026",
+     "extent": "complete (13 of 13 code words)",
+     "result": "**Read after matching with key from external sources**: *Lieber’s Standard Telegraphic Code* (1896), a printed commercial code. Ambrosia expects to come next week to renew negotiations, with a combination that should satisfy all parties. The book was recognised here on 21 Dec 2026; the telegram was found and copied independently by tox5tox5. Copy compared with the scan by an AI reviewer. Not the Hacienda word code of `nunez1899`.",
+     "where": "[`targets/nunez1898/`](targets/nunez1898/) · [write-up](https://cyphersolver.com/nunez1898.html)"
+    },
+    {
+     "target": "**Sicco van Goslinga (Fontainebleau, Compiègne, Paris) → Reinhard van Reede-Ginkel, Berlin**, five coded letters, Gelders Archief 0613 inv. 3889 (catalogue 2534; contributed by Andrew Beling, PR #3998; July letter first by WAINUT)",
+     "date": "4 May – 16 Sep 1730",
+     "landed": "26 Dec 2026",
+     "extent": "partial (489 of 499 cipher words, 98.0%; the letter of 17 August 14 of 17)",
+     "result": "**Read after matching with key from external sources**: the code book of the time, “Cijffer voor de Heer van Ginckel 1730” (Nationaal Archief 1.10.29 inv. 1226–1227), four letter tables named in the text by 156–159, words and names. The Dutch of the letter of 23 July was known from a slip of 1730 and read from it by WAINUT in November 2026. The allies plan to go to Livorno, then to Sicily; France “does not want war”. Open: ten words, two of them names left blank in the book; the cipher letter that belongs to the slip on scans 69–70 (undated; it lies on a letter of 8 June 1731) is not in the file. An attempt on scan 8 alone, without a key, failed (Brice Dudout, PR #3679). Scans not opened in the review; AI review only.",
+     "where": "[`targets/goslinga1730/`](targets/goslinga1730/) · [write-up](https://cyphersolver.com/goslinga1730.html)"
+    },
+    {
+     "target": "**Frederick V of the Palatinate (The Hague) → Johann Joachim von Rusdorf**, Heidelberg University Library, Urk. Lehmann 593 (was catalogue 858; contributed by Vincent Johansson (OrjanLax345), issue #3944)",
+     "date": "18/28 October 1630",
+     "landed": "26 Dec 2026",
+     "extent": "complete (short text: 5 of 7 cipher words from the key, *van der* a conjecture)",
+     "result": "**Read after matching with key from external sources**: numbers 22–95 for a table of 24 letters taken three times, blanks, and four-figure code words. The key was put together from 25 words deciphered at the time in letters of 1627–1630 to and from Ludwig Camerarius (Munich, Clm 10373 and 10375). The hidden names are Veecken and the Capuchin Alexander d’Ales. Frederick thanks the friar for his offers to the Emperor and refuses to have his children brought up in another religion. The letters stand in the order of George Lasry’s key for `rusdorff1625`, with other numbers. Open: 4931 4879. One Munich page looked at by an AI reviewer; no person has checked it.",
+     "where": "[`targets/frederickv1630/`](targets/frederickv1630/) · [write-up](https://cyphersolver.com/frederickv1630.html)"
+    },
+    {
+     "target": "**Einsiedeln, Stiftsbibliothek, Codex 27(1195)**, f. 49r–v, three passages with dots for the vowels (not in the catalogue; contributed by Joshua Farrow, issue #4081)",
+     "date": "second third of the 9th century",
+     "landed": "26 Dec 2026",
+     "extent": "partial (6 of 9 cipher words, 66.7%; the other three have a slip of the scribe)",
+     "result": "**Read after matching with key from external sources**: the well-known medieval system, one to five dots for a, e, i, o, u, named in the library’s description. “Item Hi[e]ronim[u]s dixit”, “[I]gnatius marti[r]” (“adds a fourth reason as well”, Jerome on Matthew 1:18) and “gira si opus est” (probable). Bischoff (1954) and five other works were not seen and may have a reading. Every sign compared with the e-codices images by an AI agent; no person has checked the reading.",
+     "where": "[`targets/einsiedeln27/`](targets/einsiedeln27/) · [write-up](https://cyphersolver.com/einsiedeln27.html)"
+    },
+    {
+     "target": "**Marcellus de Swart (St Petersburg) ↔ the States General**, four letters and two resolutions in one numbered code, Nationaal Archief 1.10.29 inv. 3893, 3960, 4010 and 1.01.02 inv. 4393, 4415 (not in the catalogue; contributed by Andrew Beling, PRs #3778 and #4000)",
+     "date": "26 Dec 1747 – 6 July 1750",
+     "landed": "26 Dec 2026",
+     "extent": "already deciphered at the time; 2084 of 2130 words (97.8%) from the numbers alone",
+     "result": "**Read after matching with key from external sources**: the code book was found in the Fagel archive (1.10.29 inv. 1267, among “unused” ciphers; probably made for De Dieu’s mission of 1729). All six texts have clear copies of the time, so nothing unknown is read. The Russian corps should march at once; the preliminaries of 1748 are unwelcome in St Petersburg; plea for the Duke of Courland. Open: 43 words with a clerk’s slip, three numbers worn away in the book. Two cipher lines compared with the scan; AI review only.",
+     "where": "[`targets/deswart1748/`](targets/deswart1748/) · [write-up](https://cyphersolver.com/deswart1748.html)"
+    },
+    {
+     "target": "**Willem Buys and Paulus Scheltus (Dutch embassy, Paris) → Griffier Fagel and Anthonie Heinsius**, nine letters in the code book Fagel 1211, Nationaal Archief 1.01.02 inv. 8674 and others (not in the catalogue; contributed by Andrew Beling, PR #3951)",
+     "date": "15 Aug 1714 – 28 May 1717",
+     "landed": "26 Dec 2026",
+     "extent": "partial (529 of 583 word numbers in seven letters to Fagel, six of them known in clear; 6 of 7 and 0 of 8 as printed in two letters to Heinsius)",
+     "result": "**Read after matching with key from external sources**: the code book for France begun in 1713 (Fagel archive, 1.10.29 inv. 1211). Six letters have clear copies of the time in the States General’s registers. New: the postscript of 29 August 1715 (7 of 7; the King of Spain is not mentioned, so the question about the regency falls away) and, probably, the letter to Heinsius of 10 May 1715 on a defensive alliance with France. The letter of 19 August 1715 is decoded, not read. Open: the marks in the letters to Heinsius, which the edition does not print. Seven numbers compared with the scan; AI review only.",
+     "where": "[`targets/buys1715/`](targets/buys1715/) · [write-up](https://cyphersolver.com/buys1715.html)"
+    },
+    {
      "target": "**A love charm and a remedy with words in cipher, Greek**, notes in a volume of Galen, Bibliothèque nationale de France, Supplément grec 636, ff. 133r and 137r (not a catalogue entry; not in the project's DECODE harvest)",
      "date": "undated (volume catalogued 16th century; 17th in Zellmann-Rohrer 2016)",
      "landed": "25 Dec 2026",
@@ -6435,11 +6683,11 @@
      "where": "[`targets/normann1801no74/`](targets/normann1801no74/), [`targets/normann1801no3/`](targets/normann1801no3/) · [write-up](https://cyphersolver.com/normann1801no74.html)"
     },
     {
-     "target": "**William Vans Murray (The Hague) → President John Adams**, private letter partly in the legation code, Library of Congress, William Vans Murray Papers; Founders Online Adams/99-02-02-3901 (not in the catalogue; contributed by warrofua, issue #3781)",
+     "target": "**William Vans Murray (The Hague) → President John Adams**, private letter partly in the legation code, Library of Congress, William Vans Murray Papers; Founders Online Adams/99-02-02-3901 (not in the catalogue; contributed by warrofua, issues #3781, #4030, #4031 and #4032)",
      "date": "21 August 1799",
      "landed": "25 Dec 2026",
-     "extent": "partial (376 of 447 cipher words, 84.1%; open avenues)",
-     "result": "**Read after matching with key from external sources**: warrofua collected the values that a State Department clerk wrote above the numbers in other despatches of Murray (NARA M42, rolls 4 and 5), added a rule from the later list WE025, and applied them to the 681 numbers that Founders Online prints without a decipherment. Six days before the British landing Murray urges a Dutch politician, probably Van der Goes, to bring back the Prince of Orange with a constitution: an hereditary royal executive, an elected branch, independent judges and an amnesty. Despatch no. 94 of 13 September 1799 has the same plan in the clerk’s words. The numbers were compared with the Founders text, not with the manuscript. Open: 14 numbers without a value and values known from the context only.",
+     "extent": "partial (seven documents, 1,476 of 1,656 cipher words, 89.1%; the letter to Adams 376 of 447, 84.1%; open avenues)",
+     "result": "**Read after matching with key from external sources**: warrofua collected the values that a State Department clerk wrote above the numbers in other despatches of Murray (NARA M42, rolls 4 and 5), added a rule from the later list WE025, and applied them to the 681 numbers that Founders Online prints without a decipherment. Six days before the British landing Murray urges a Dutch politician, probably Van der Goes, to bring back the Prince of Orange with a constitution: an hereditary royal executive, an elected branch, independent judges and an amnesty. Despatch no. 94 of 13 September 1799 has the same plan in the clerk’s words. The numbers were compared with the Founders text, not with the manuscript. Six despatches to Timothy Pickering in the same code were added on 26 Dec 2026 (13 Jan 1798 to 1 Oct 1799; Nos. 26, 28 and 35 over 95%): the coup of 22 January 1798, C. C. Pinckney’s complaints about Gerry and Talleyrand, the plan of Daendels, Brune’s wish for a state of siege. Open: 14 numbers without a value and values known from the context only.",
      "where": "[`targets/murray1799adams/`](targets/murray1799adams/) · [write-up](https://cyphersolver.com/murray1799adams.html)"
     },
     {
@@ -7471,7 +7719,7 @@
      "date": "29 Apr 1645",
      "landed": "21 Sept 2026",
      "extent": "complete",
-     "result": "(21 Sept 2026). Holograph, marked Duplicate; DECODE \"Non-decrypted\", no decipherment in print (Warburton 1849 prints only Digby's letters of 27 and 30 April). Read with George Lasry's key TNA SP106-5 (DECODE R929, the King–Queen cipher) applied unchanged: the King cannot convoy his artillery train and asks Rupert to march and fetch it. Groups 81–98 outside the key (95 = my, 98 = artillery from context); about 15 code groups open",
+     "result": "(21 Sept 2026). Holograph, marked Duplicate; DECODE \"Non-decrypted\", no decipherment in print (Warburton 1849 prints only Digby's letters of 27 and 30 April). Read with George Lasry's key TNA SP106-5 (DECODE R929, the King–Queen cipher) applied unchanged: the King cannot convoy his artillery train and has sent for Goring and asks Rupert to get ready to help him; Rupert may come and fetch it. Since 26 Dec 2026 the key of the time (MS. Carte 194, transcribed by Michael Webb), applied by Joshua Farrow (issue #4025), closes the open groups: 99 of 104 cipher words",
      "where": "[`targets/rupert1645/`](targets/rupert1645/) · [write-up](https://cyphersolver.com/rupert1645.html)"
     },
     {
@@ -7662,8 +7910,8 @@
      "target": "**Göran Sperling (Malmö) → Charles XI**, three short cipher passages, Riksarkivet, letters to the King from Skåne, Halland and Blekinge, SE/RA/1134/12/1/9 (R0003391), images 00008L, 00013R and 00016L (catalogue 5519, 5517 and 5518, removed; contributed by Viktor Kvant, issue #1568; not on DECODE)",
      "date": "4, 11 and 13 July 1678",
      "landed": "9 Dec 2026",
-     "extent": "partial (66 of 69 cipher words; 10 of 10, 15 of 15, 41 of 44; the plain figure 2000 not counted)",
-     "result": "**Read after matching with an external key**: Viktor Kvant (with AI agents) matched the letters to Carl Bonde's Paris number table of 1674-1676 lowered by 11-13 row by row, confirmed the shifts on the chancery's interlinear decipherments of two later Sperling dispatches in the same volume (00019L, 00020R) and applied the shifted table to the three bare letters: numbers 6-179, one a letter, a few doubled letters. Checked here against Malcolm McBratney's independent Bonde key (101 of 116 values agree under the shift), replayed on every group, every cipher line compared with the scans, statistical test pass (−2.350 against −5.949 random, −2.850 shuffled refit). A rumour that Bohus had fallen from hunger, roads watched by the enemy, why 2,000 barrels of flour could not be milled, priests who help the enemy. Open: codes 189 and 207, which no gloss gives, and a word the writer left three letters short; the letter of 13 July stays under the bar.",
+     "extent": "partial (194 of 208 cipher words in nine letters, 93.3%; 10 of 10, 15 of 15, 41 of 44 in the first three, and 128 of 139 by the key alone in six more)",
+     "result": "**Read after matching with an external key**: Viktor Kvant (with AI agents) matched the letters to Carl Bonde's Paris number table of 1674-1676 lowered by 11-13 row by row, confirmed the shifts on the chancery's interlinear decipherments of two later Sperling dispatches in the same volume (00019L, 00020R) and applied the shifted table to the three bare letters: numbers 6-179, one a letter, a few doubled letters. Checked here against Malcolm McBratney's independent Bonde key (101 of 116 values agree under the shift), replayed on every group, every cipher line compared with the scans, statistical test pass (−2.350 against −5.949 random, −2.850 shuffled refit). A rumour that Bohus had fallen from hunger, roads watched by the enemy, why 2,000 barrels of flour could not be milled, priests who help the enemy. Open: codes 189 and 207, which no gloss gives, and a word the writer left three letters short; the letter of 13 July stays under the bar. Six more letters, of 8 July to 21 August 1678, read by the chancery at the time, were added by Andrew Beling (PR #3984): 128 of 139 cipher words by the key alone.",
      "where": "[`targets/sperling1678/`](targets/sperling1678/) · [write-up](https://cyphersolver.com/sperling1678.html)"
     }
    ]
@@ -7681,6 +7929,62 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Griffier François Fagel → François van der Meer, Dutch ambassador in Spain**, three letters with coded passages, Nationaal Archief 1.10.29 inv. 3800, 3804 and 3816 (not in the catalogue; contributed by Andrew Beling, PR #3980)",
+     "date": "26 Apr 1725 – 15 Dec 1729",
+     "landed": "26 Dec 2026",
+     "extent": "partial (233 of 246 cipher words, 94.7%)",
+     "result": "**Read with known key**: the words from the code book of 1723 made for Van der Meer (inv. 1219); the letter table, which is not in the book, rebuilt from a resolution of 1734 with its clear copy (223 of 233 words, known in clear). 55 of 55, 140 of 151 and 38 of 40. Van der Meer is to keep out of an alliance of Spain and Prussia; to make the King of Prussia uneasy about the Vienna marriages; the article against the Ostend Company is dropped. Open: 12 words through eight slips of the writer and the name “Ma”. Two cipher lines compared with the scan; AI review only.",
+     "where": "[`targets/vandermeer1729/`](targets/vandermeer1729/) · [write-up](https://cyphersolver.com/vandermeer1729.html)"
+    },
+    {
+     "target": "**The Suriname governors’ cipher, key of 1739**: five military papers, Nationaal Archief 1.05.03 inv. 274 and 337 (not in the catalogue; contributed by Andrew Beling, PR #4069)",
+     "date": "28 Dec 1743 – Nov 1768",
+     "landed": "26 Dec 2026",
+     "extent": "partial (4,373 of 4,608 cipher words, 94.9%)",
+     "result": "**Read with known key**: the Sociëteit van Suriname’s key sheet of 2 December 1739 (inv. 86 scan 3), printed by K. de Leeuw in 1997. Inventory of 1743, musket report of August 1744, two gun lists, and A. Dircks’s report of 1768 on the defence of the colony (3,439 of 3,581 words, of which 1,525 are free of signs with two values). Clerks’ glosses on the first lines of two papers. Open, all blocked from outside: 235 words with merged signs, slips or blots; no clear copy known. The musket report compared with the scan; AI review only.",
+     "where": "[`targets/suriname1743/`](targets/suriname1743/) · [write-up](https://cyphersolver.com/suriname1743.html)"
+    },
+    {
+     "target": "**Charles Pinckney (Madrid) → Thomas Jefferson, and George W. Erving (Madrid) → James Madison**, coded words in two letters, Library of Congress, Jefferson Papers, and NARA RG 59, M31 roll 12, frames 0389–0390 (not in the catalogue; contributed by Joshua Farrow, issues #3776 and #4053)",
+     "date": "4 June 1805; 29 Oct 1807",
+     "landed": "26 Dec 2026",
+     "extent": "complete under the rule for short texts (22 of 25 cipher words, 88%)",
+     "result": "**Read with known key**: the Madrid legation code rebuilt by Feyseel Nur from Erving’s letter of August 1807, with nine values added from words of the time over the numbers. Pinckney: “to take florida and the river brauo im[media]tely”. Erving: Augereau “was formerly fencing [master] at lisbon”, and his source is people close to the Duke of Frias. The editors of the Jefferson Papers gave six numbers and had no key. Two numbers of the printed Erving letter are corrected from the film. Open: three placed values (290, 457, 807). No person has checked the reading.",
+     "where": "[`targets/pinckney1805jefferson/`](targets/pinckney1805jefferson/) · [write-up](https://cyphersolver.com/pinckney1805jefferson.html)"
+    },
+    {
+     "target": "**Karl XI (Ljungby) → Colonel Carl Hård, Helsingborg**, letter in cipher, Riksarkivet, Ericsbergsarkivet vol. 290, A0040371 images 269–270 (not in the catalogue; contributed by Viktor Kvant, PR #3972; pointed out by Brice Dudout)",
+     "date": "22 April 1678",
+     "landed": "26 Dec 2026",
+     "extent": "partial (34 of 40 cipher words, 85.0%)",
+     "result": "**Read with known key**: the table of the king’s chancery of 1677–1678, rebuilt by Viktor Kvant from glosses in the Sperling letters (targets/sperling1677), fits unchanged; all 212 signs have a value. The king praises Hård’s remarks on an informant’s memorandum and asks how the informant can get them. Six words have one wrong number by the clerk; no second copy found. In 12 places both blind copies had another number than the final text; the image server did not answer in the review, so they are not checked. AI review only.",
+     "where": "[`targets/hard1678/`](targets/hard1678/) · [write-up](https://cyphersolver.com/hard1678.html)"
+    },
+    {
+     "target": "**Pedro de Mendoza (Genoa) → Philip II**, AGS, Estado, leg. 1413, no. 183, PARES 3666002 (in catalogue 754; contributed by Brice Dudout, PR #3986)",
+     "date": "27 November 1580",
+     "landed": "26 Dec 2026",
+     "extent": "complete (382 of 389 cipher words, 98.2%)",
+     "result": "**Read with known key**: Philip II’s cipher Cp.30, as published by S. Tomokiyo. On 30 lines kept apart the key scores −2.19 against −3.10 for the best of 400 shuffled keys; 351 of 389 words on the untouched blind copy, 382 after 39 signs were corrected on the image. French troops gather at Saluzzo; the Duke of Parma accuses Count Claudio de Landi of a plot; the Duke of Florence puts men into Bardi and Compiano. A decipherment of the time exists at Estado 1413, 181–182 and was not consulted. Open: the code 88 with a cross, six words. Checked by an AI review, not a person.",
+     "where": "[`targets/genova1580/`](targets/genova1580/) · [write-up](https://cyphersolver.com/genova1580.html)"
+    },
+    {
+     "target": "**L. F. Brock → an unnamed colonel** (Christian Frederik papers), reports of 9 and 10 January 1814, same file (catalogue 11406)",
+     "date": "9–10 Jan 1814",
+     "landed": "26 Dec 2026",
+     "extent": "partial (914 of 1023 cipher words, 89.3%; open avenues)",
+     "result": "**Read with known key**: a codebook of the time in L0221/0003; held-out test passed. Not wholly new: C. Th. Sørensen printed in 1871 the end of the letter of 28 December 1813 that Brock copies.",
+     "where": "[`targets/brock1814b/`](targets/brock1814b/) · [write-up](https://cyphersolver.com/brock1814b.html)"
+    },
+    {
+     "target": "**L. F. Brock → Christian Frederik**, Hindsgavl, 10 January 1814, RA-EA-5938 L0219/0009 (catalogue 11407)",
+     "date": "10 Jan 1814",
+     "landed": "26 Dec 2026",
+     "extent": "partial (89 of 102 cipher words, 87.3%; open avenues)",
+     "result": "**Read with known key**: the key table of the time in the same file. The one pre-registered held-out test failed. No printed text found in the editions searched.",
+     "where": "[`targets/brock1814/`](targets/brock1814/) · [write-up](https://cyphersolver.com/brock1814.html)"
+    },
     {
      "target": "**Twenty-three remedies and love charms in cipher, Greek**, end of a numbered recipe collection, Bibliothèque nationale de France, Grec 2228, ff. 12v-13v (not a catalogue entry; not in the project's DECODE harvest)",
      "date": "second half of the 15th century (Pinakes); catalogued 14th",
@@ -8829,8 +9133,8 @@
      "target": "**Filippo Sega, Bishop of Piacenza → Rome**, Paris, AAV Segreteria di Stato, Francia 32 ff. 17r-v and 71r-v (DECODE R5612, R5616)",
      "date": "26 Nov 1590, 16 Jan 1591",
      "landed": "29 Oct 2026",
-     "extent": "complete",
-     "result": "**Contributed by Brice Dudout** (*Europe chiffrée*, with Claude Opus 5.5; merged 30 Oct 2026). Meister (1906) key no. 65, identified for Sega by George Lasry (sega1591), applied unchanged and tested on a letter with its contemporary decipherment (21 Dec 1590: 0.934 of characters, 0.862 of words, against at most 0.551 / 0.492 for 200 controls). 134 of 136 cipher words read in two letters (26 Nov 1590, 82 of 84; 16 Jan 1591, 52 of 52): Sega's information on a bishop's leaning to the opposite party and his plan to temporise; Mayenne, the Duke of Bavaria and \"quel pomo\". The duplicate of early Jan 1591 (R5615) has its own row (sega1590 → sega1591b). Open: *canonizatorio* and one code letter",
+     "extent": "partial (131 of 136 cipher words, 96.3%; the closing clause of the first letter has no established sense)",
+     "result": "**Contributed by Brice Dudout** (*Europe chiffrée*, with Claude Opus 5.5; merged 30 Oct 2026). Meister (1906) key no. 65, identified for Sega by George Lasry (sega1591), applied unchanged and tested on a letter with its contemporary decipherment (21 Dec 1590: 0.934 of characters, 0.862 of words, against at most 0.551 / 0.492 for 200 controls). 131 of 136 cipher words sure in two letters (26 Nov 1590, 81 of 84; 16 Jan 1591, 50 of 52): Sega's information on a bishop's leaning to the opposite party and his plan to temporise; Mayenne, the Duke of Bavaria and \"quel pomo\". The duplicate of early Jan 1591 (R5615) has its own row (sega1590 → sega1591b). Open: *canonizatorio*, one code letter, and the probable words *qulche*, *questa* and *così*",
      "where": "[`targets/sega1590/`](targets/sega1590/) · [write-up](https://cyphersolver.com/sega1590.html)"
     },
     {
@@ -9689,6 +9993,46 @@
    ],
    "rows": [
     {
+     "target": "**António de Saldanha da Gama (Congress of Vienna) → António de Araújo de Azevedo (Rio de Janeiro)**, two notes in a number code, Arquivo Distrital de Braga, FAA-AAA/002060 and 002064 (not in the catalogue; contributed by Andrew Beling, issue #3982)",
+     "date": "16 Jan and 20 May 1815",
+     "landed": "26 Dec 2026",
+     "extent": "partial (January 58 of 58, May 63 of 67 cipher words; 121 of 125 in all, 96.8%)",
+     "result": "**Read from existing decipherment**: both notes were deciphered in 1815. New are the transcription, values for 119 numbers of the code, words that the decipherers left out (“the treaty of alliance of 1810”, “the boundary of the Oyapock”) and the translation. £300,000 for captured ships, the debt remitted for Guiana, and the alliance treaty of 1810 ended in exchange for the end of the Portuguese slave trade north of the line; in May the trade south of the line stays without a term. Four numbers after the date of the May note have no value. The review did not open the images; no person has checked the numbers.",
+     "where": "[`targets/saldanha1815/`](targets/saldanha1815/) · [write-up](https://cyphersolver.com/saldanha1815.html)"
+    },
+    {
+     "target": "**Giuseppe Mazzini → Andrea Giannelli, Florence**, letter VMMMCCCXXVIII, Ed. Naz. vol. LXXXIV pp. 133–134 (not in the catalogue; contributed by Joshua Farrow, issue #3956)",
+     "date": "15 Dec 1866",
+     "landed": "26 Dec 2026",
+     "extent": "complete (6 of 7 cipher words, 85.7%; short-text floor)",
+     "result": "**Read from existing decipherment**: the edition prints the meaning of most groups from Giannelli’s book of 1888. New are the key, Dante, Inferno II 28–33, and the word concla[ve]. Mazzini refuses to help two men who wanted to throw bombs at Pius IX: it would only prolong the Papacy; the source of the evil is in Paris, not in Rome. One number of the group for Paris does not fit. All groups compared with the printed pages by an AI agent; no person has checked the reading.",
+     "where": "[`targets/mazzini1866giannelli/`](targets/mazzini1866giannelli/) · [write-up](https://cyphersolver.com/mazzini1866giannelli.html)"
+    },
+    {
+     "target": "**Carl Gustav Mandell (Paris) → Frederick I of Sweden**, letter partly in a numbered code, Riksarkivet SE/RA/757/16/C/1/192 b, R0003428 images 329–330 (not in the catalogue; contributed by Andrew Beling, PR #3962)",
+     "date": "14 June 1720",
+     "landed": "26 Dec 2026",
+     "extent": "complete (all 115 cipher words from the words above the lines; 114 by the key made from them)",
+     "result": "**Read from existing decipherment**: a clerk of the time wrote the whole text above the numbers, about four lines ahead of them, so that six lines look bare. New: transcription, a key of 125 entries (41 numbers repeat, each with one value), translation. The pirates of Madagascar want a protector; Morgan asks for new Swedish commissions for his ships. Open: two numbers in one word, the division of four runs; the code book is not known. Scans not opened in the review; AI review only.",
+     "where": "[`targets/mandell1720/`](targets/mandell1720/) · [write-up](https://cyphersolver.com/mandell1720.html)"
+    },
+    {
+     "target": "**Conde da Ega (Madrid) → António de Araújo de Azevedo (Lisbon)**, three undated cipher sheets, Arquivo Distrital de Braga, FAA-AAA/E/003326 (not in the catalogue; contributed by Andrew Beling, issue #3982)",
+     "date": "probably Jul 1805 (inferred)",
+     "landed": "26 Dec 2026",
+     "extent": "complete (284 of 295 cipher words, 96.3%)",
+     "result": "**Read from existing decipherment**: the Portuguese ministry deciphered the three sheets in 1805. New are the transcription of 1,375 signs, the key (about 90 signs), the date from letters in clear, the clerk’s changes and the translation. Godoy no longer speaks of closing the ports; Junot needs firmer orders; “it is necessary to buy the two ambassadors, and to flatter the Prince”. Brice Dudout had listed the item in issue #3966. The review did not open the images; no person has checked the signs.",
+     "where": "[`targets/ega1805/`](targets/ega1805/) · [write-up](https://cyphersolver.com/ega1805.html)"
+    },
+    {
+     "target": "**Francisco José Maria de Brito (Paris) → António de Araújo de Azevedo (Lisbon)**, office no. 10, Arquivo Distrital de Braga, FAA-AAA/E/003481 (not in the catalogue; contributed by Andrew Beling, issue #3982)",
+     "date": "30 Jul 1807",
+     "landed": "26 Dec 2026",
+     "extent": "complete (305 of 314 cipher words, 97.1%)",
+     "result": "**Read from existing decipherment**: the Portuguese ministry deciphered the letter in 1807 and filed the text with it. New are the transcription of 1,366 signs, the key (89 signs, vowel figures over consonants), the clerk’s changes and the translation. The embassy in Paris wants the minister in London warned of Napoleon’s demand on the ports before it is made in Lisbon; Brito offers to carry the despatch to Holland on the pretext of taking the waters at Spa. The review did not open the images; no person has checked the signs.",
+     "where": "[`targets/brito1807/`](targets/brito1807/) · [write-up](https://cyphersolver.com/brito1807.html)"
+    },
+    {
      "target": "**Anonymous advertiser → 243S**, personal notice, Le Figaro, Paris, 5 June 1891, Müller crop 18910605-243S.jpg (catalogue item 6097, removed; readings by Daniel Navarro Leiva and by Feng-Yi (Hamilton) Wang, PR #3805)",
      "date": "5 Jun 1891",
      "landed": "25 Dec 2026",
@@ -10125,7 +10469,7 @@
      "date": "26 Aug 1899",
      "landed": "12 Nov 2026",
      "extent": "partial (111 of 119 words)",
-     "result": "**Read through its contemporary translation**, filed as 9927/9928 although the record says \"sin traducción\" (found by the contributor). A code of Spanish dictionary words: a key frozen from three other glossed telegrams (9922, 9929, 9930) confirms 28 of the 65 code words, 28 of 28 agreeing with the translation (order by the contributor's record); 36 values rest on the translation alone. Strict count 111 of 119 words (units plus the five words the translator supplied; the guess for ampida and two unrendered words are holes), under 95%: read in part; the contributor's figure, 111 of 114 units (97%), counts neither supplied words. Loan of 4 millions from the Banco de Londres, a gold deposit at the Bank of England, the printing of bonds in the United States. Open: ampida (blank in the translation too), te se. Five telegrams of Camacho, London, Oct–Dec 1900 (catalogue 10759–10763), use the same code and each has a translation of the time filed one number away (found by Vincent Johansson, issue #2942); two pairs were aligned here, and they are not yet counted.",
+     "result": "**Read through its contemporary translation**, filed as 9927/9928 although the record says \"sin traducción\" (found by the contributor). A code of Spanish dictionary words: a key frozen from three other glossed telegrams (9922, 9929, 9930) confirms 28 of the 65 code words, 28 of 28 agreeing with the translation (order by the contributor's record); 36 values rest on the translation alone. Strict count 111 of 119 words (units plus the five words the translator supplied; the guess for ampida and two unrendered words are holes), under 95%: read in part; the contributor's figure, 111 of 114 units (97%), counts neither supplied words. Loan of 4 millions from the Banco de Londres, a gold deposit at the Bank of England, the printing of bonds in the United States. Open: ampida (blank in the translation too), te se. Five telegrams of Camacho, London, Oct–Dec 1900 (catalogue 10759–10763), use the same code and each has a translation of the time filed one number away (found by Vincent Johansson, issue #2942); two pairs were aligned here, and they are not yet counted. With the larger tables, telegram 11436 (about 29 April 1896) is read, 13 of 13 code words; 10823, 11430, 11432 and 11437 are read in part; seventeen more of 1893–1899 are decoded, not read (tox5tox5, issues #3915, #3925–#3927). Nine telegrams of May–June 1899 are read from the translations of the time (tox5tox5, #4087).",
      "where": "[`targets/nunez1899/`](targets/nunez1899/) · [write-up](https://cyphersolver.com/nunez1899.html)"
     },
     {
@@ -12285,7 +12629,7 @@
      "date": "1793–1813",
      "landed": "27 Oct 2026",
      "extent": "complete",
-     "result": "Read from decipherments of the time and the Jefferson Papers editors' printed decoding, checked group by group; 96.0% of the words of thirteen texts read (1,750 of 1,823), 96.4% of the first seven. Pinckney 1793: 58 groups, 56 with a reading (H 39, M 17), 30 confirmed from George Taylor's decodings of six other Pinckney letters in the code (all 15 coded frames of M30 roll 2 transcribed) and nine from the later letters; the editors' \"undeciphered 497\" is **447** on the original, a single occurrence, and their [Dunda]s does not fit 668 = at. **Added 11 Nov 2026 (Andrew Beling, PR #399):** Code No. 16 is Weber's \"663\" code and is also the code of six later letters, transcribed with their decipherments of the time (1,723 groups): Pinckney from Spain and Paris 1795, Eaton at Tunis 25 May 1801, 8 Sep/9 Oct and 22 Oct 1802, Lear [Jan] 1813; a key of 537 graded groups (v4); tests with a key frozen beforehand: Pinckney 1795 0.886 (pass), Eaton 1801 0.80 (below the 0.85 bar), Eaton 22 Oct 1802 0.898 on a repeated passage. **Follow-up 11 Nov 2026 (PR #413):** Pinckney's letters of 28 Jan and 26 Feb 1794 transcribed; key v5, 549 groups; a fourth declared test, on Pinckney's page of 25 Nov 1793 (M30 roll 2 frame 0178), **failed**: 0.724 against the 0.85 bar, because the printed text used as truth lacks the last paragraph of the clerk's Explication (post hoc, against the full Explication, 0.948). Open: Pinckney 447 (the number of regiments for Grey's expedition) and ?55 (a general's name); line ends in the binding in Pinckney's letters of Oct–Dec 1795 and six blotted words in Eaton's of 22 Oct 1802 (both read in part); 537 of about 1,600 groups of the code have a value in key v4, 549 in v5, with 598 and 640 then in dispute between the key files. **Added 14 Nov and 22 Dec 2026 (Andrew Beling, PR #3046 for the second):** six coded passages by Lear from Algiers. 8 Nov and 31 Dec 1807, 281 groups, read with key v5 and local values (0.833 and 0.906 of the words; 23 groups without a value); 9 Mar, 26 May, 12 Aug 1808 and 12 Mar 1809, 223 groups, deciphered at the time or in print (key v5 alone gives 172). Thirteen documents: 1,750 of 1,823 words, 96.0%. 58 values added or corrected; 598 = es, 640 = iu (inferred). Split on 11 Nov 2026 from `legation1788` (Short's Code No. 10 and Carmichael's Code No. 13, different codes)",
+     "result": "Read from decipherments of the time and the Jefferson Papers editors' printed decoding, checked group by group; 95.7% of the words of fourteen texts read (1,790 of 1,871; the fourteenth, William Loughton Smith, Lisbon, 18 June 1799, 40 of 48 words, contributed by Joshua Farrow, issue #4038), 96.4% of the first seven. Pinckney 1793: 58 groups, 56 with a reading (H 39, M 17), 30 confirmed from George Taylor's decodings of six other Pinckney letters in the code (all 15 coded frames of M30 roll 2 transcribed) and nine from the later letters; the editors' \"undeciphered 497\" is **447** on the original, a single occurrence, and their [Dunda]s does not fit 668 = at. **Added 11 Nov 2026 (Andrew Beling, PR #399):** Code No. 16 is Weber's \"663\" code and is also the code of six later letters, transcribed with their decipherments of the time (1,723 groups): Pinckney from Spain and Paris 1795, Eaton at Tunis 25 May 1801, 8 Sep/9 Oct and 22 Oct 1802, Lear [Jan] 1813; a key of 537 graded groups (v4); tests with a key frozen beforehand: Pinckney 1795 0.886 (pass), Eaton 1801 0.80 (below the 0.85 bar), Eaton 22 Oct 1802 0.898 on a repeated passage. **Follow-up 11 Nov 2026 (PR #413):** Pinckney's letters of 28 Jan and 26 Feb 1794 transcribed; key v5, 549 groups; a fourth declared test, on Pinckney's page of 25 Nov 1793 (M30 roll 2 frame 0178), **failed**: 0.724 against the 0.85 bar, because the printed text used as truth lacks the last paragraph of the clerk's Explication (post hoc, against the full Explication, 0.948). Open: Pinckney 447 (the number of regiments for Grey's expedition) and ?55 (a general's name); line ends in the binding in Pinckney's letters of Oct–Dec 1795 and six blotted words in Eaton's of 22 Oct 1802 (both read in part); 537 of about 1,600 groups of the code have a value in key v4, 549 in v5, with 598 and 640 then in dispute between the key files. **Added 14 Nov and 22 Dec 2026 (Andrew Beling, PR #3046 for the second):** six coded passages by Lear from Algiers. 8 Nov and 31 Dec 1807, 281 groups, read with key v5 and local values (0.833 and 0.906 of the words; 23 groups without a value); 9 Mar, 26 May, 12 Aug 1808 and 12 Mar 1809, 223 groups, deciphered at the time or in print (key v5 alone gives 172). Thirteen documents: 1,750 of 1,823 words, 96.0%. 58 values added or corrected; 598 = es, 640 = iu (inferred). Split on 11 Nov 2026 from `legation1788` (Short's Code No. 10 and Carmichael's Code No. 13, different codes)",
      "where": "[`targets/pinckney1793/`](targets/pinckney1793/) · [write-up](https://cyphersolver.com/pinckney1793.html)"
     },
     {
@@ -12309,7 +12653,7 @@
      "date": "4 Jan–30 Dec 1791",
      "landed": "27 Oct 2026",
      "extent": "partial",
-     "result": "**Deciphered at the time:** the King's cabinet's fair copies, docketed 'reçu le …', are the items AGAD lists as Deboli's Polish letters of the same dates (99 same-date pairs, 4 more by despatch number). Five despatches (002, 032, 037, 039, 045) transcribed and aligned group by group with them: 3,048 of 3,082 groups take a value (98.9%); translated. Two Polish syllabic codes alternate, code B being Deboli's 1792 Danzig code, switched by marker groups 3283/3285/4000. Despatch 019 (8 March), with no clear copy known, was read from the cipher with the same key and that of 1788 (1,148 of 1,285 words, 89.3%; Jakub Frąckiewicz with Claude, PR #3555, 24 Dec 2026). The other 99 despatches are not read here; 014 has no decipherment found. The pairing also holds for 1788–1792 (catalogue 417–419, 421): 1792 confirmed, 1789–1790 same code, 1788 another code.",
+     "result": "**Deciphered at the time:** the King's cabinet's fair copies, docketed 'reçu le …', are the items AGAD lists as Deboli's Polish letters of the same dates (99 same-date pairs, 4 more by despatch number). Five despatches (002, 032, 037, 039, 045) transcribed and aligned group by group with them: 3,048 of 3,082 groups take a value (98.9%); translated. Two Polish syllabic codes alternate, code B being Deboli's 1792 Danzig code, switched by marker groups 3283/3285/4000. Despatch 019 (8 March), with no clear copy known, was read from the cipher with the same key and that of 1788 (1,167 of 1,285 words, 90.8%; Jakub Frąckiewicz with Claude, PR #3555, 24 Dec 2026, and PR #3993, 25 Dec 2026). The other 99 despatches are not read here; 014 has no decipherment found. The pairing also holds for 1788–1792 (catalogue 417–419, 421): 1792 confirmed, 1789–1790 same code, 1788 another code.",
      "where": "[`targets/deboli1791/`](targets/deboli1791/) · [write-up](https://cyphersolver.com/deboli1791.html)"
     },
     {
@@ -12613,15 +12957,15 @@
      "date": "19/29 July 1645",
      "landed": "19 Sept 2026",
      "extent": "complete",
-     "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): the letter's text is not in the repository (Lasry's files were git-ignored), so nothing reads here (0); class already solved kept. Found on 23 Oct: a covering note in cipher in the margin of f. 217, in no transcription. Solved earlier by George Lasry (DECODE, 23 Oct 2020: key \"TNA SP106-2\" and plaintext). **Deciphered from his existing decipherment; nothing added to the text.** His key, applied here as a check, gives 1538 of 1569 groups a value, all equal to his text. Paris and war news of summer 1645 (Enghien, Piccolomini, Linck, Montrose); writer unknown (Lasry: perhaps Goffe in Holland). Open: 19 nomenclator numbers above 60, including the signature.",
+     "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): the letter's text is not in the repository (Lasry's files were git-ignored), so nothing reads here (0); class already solved kept. Found on 23 Oct: a covering note in cipher in the margin of f. 217, in no transcription. Solved earlier by George Lasry (DECODE, 23 Oct 2020: key \"TNA SP106-2\" and plaintext). **Deciphered from his existing decipherment; nothing added to the text.** His key, applied here as a check, gives 1538 of 1569 groups a value, all equal to his text. London and war news of summer 1645 (the King’s captured letters, an audience before a committee of Parliament, Enghien, Piccolomini, Linck, Montrose); the writer is Melchior de Sabran, French Resident in London (Joshua Farrow, issue #4026; Lasry had thought of Goffe in Holland). Open: the receiver (104) and several nomenclator numbers above 60.",
      "where": "[`targets/sp106r787/`](targets/sp106r787/) · [write-up](https://cyphersolver.com/sp106r787.html)"
     },
     {
      "target": "Henrietta Maria's household (Paris) → Charles I, TNA SP 106/10 ff. 235–236 (DECODE R924, dated 26 June 1646 there; catalogue 59; split 14 Oct 2026 from hm1645, one key per entry)",
      "date": "Jan 1646",
      "landed": "19 Sept 2026",
-     "extent": "complete",
-     "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): R924 was decoded afresh from Lasry's files on 23 Oct (four code values by sense), then went back to decoded, not read at verification (0.597 with those codes as holes). The writer is Henry Jermyn, Paris, 26 Jan 1646 (Eric Sams's 1976 decipherment, *Archivaria* 21). Solved earlier by George Lasry (DECODE, 23 Oct 2020: key \"TNA SP106-8\" and plaintext). **Deciphered from his existing decipherment; nothing added to the text.** His key, applied here as a check, gives 1850 of 2012 groups a value and agrees with his plaintext on every line that can be compared. Against Sir H. Compton's embassy and the Portugal marriage; Montreuil; levies. Same key on R925. Open: 58 three-digit word-list numbers, 11 low figures, the writer \"385\".",
+     "extent": "partial (894 of 953 words, 93.8%)",
+     "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): R924 was decoded afresh from Lasry's files on 23 Oct (four code values by sense), then went back to decoded, not read at verification (0.597 with those codes as holes). The writer is Henry Jermyn, Paris, 26 Jan 1646 (Eric Sams's 1976 decipherment, *Archivaria* 21). Solved earlier by George Lasry (DECODE, 23 Oct 2020: key \"TNA SP106-8\" and plaintext). **Deciphered from his existing decipherment.** Joshua Farrow (issue #4011, 25 Dec 2026) gave values to 50 of the 58 open word numbers and corrected some others: 894 of 953 words are now sure. His key, applied here as a check, gives 1850 of 2012 groups a value and agrees with his plaintext on every line that can be compared. Against Sir H. Compton's embassy and the Portugal marriage; Montreuil; levies. Same key on R925. Open: eight word numbers, and fifteen values that stand in one place only.",
      "where": "[`targets/sp106r924/`](targets/sp106r924/) · [write-up](https://cyphersolver.com/sp106r924.html)"
     },
     {
@@ -13340,7 +13684,7 @@
      "date": "1645–46",
      "landed": "9 Oct 2026",
      "extent": "&mdash;",
-     "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): f. 104 was matched on 22 Oct to George Lasry's key SP106-8 (DECODE R924): 201 of 256 groups take a value unchanged, but it does not read (0.267 clean), so it stays decoded, not read; Trevor's runs were screened against Lasry's five SP 106 keys too. The entry reads 122 of 1,412 tokens (0.086, f. 107). **Not deciphered; none of the keys applied gives sense.** f. 10's key was identified on 14 Nov 2026 (issue #554) as Digby key no. 129, of which only f. 77 survives in the volume: 189 of 715 groups take a value, fragments only. f. 9 (152 groups), f. 10 (721), f. 104 (256) and Trevor's cipher runs (62) transcribed from the DECODE images; Maurice (93 groups) from the 1849 print. All 73 keys of Add MS 72438 (the Digby-coach keys, index f. 25r R8627, numbered 80–139 with their correspondents) screened by range; keys 118 (Ormond–Rupert), 123 (King–Queen), 125 (Mr Browne), Digby–Walsingham (R8724), R8744 and R8741 applied: no sense. The intercepts are of May 1646, seven months after the keys were taken; letter runs too short for a ciphertext-only rebuild, Trevor's 54 letter groups unstable under annealing. DECODE corrections queued (f. 104 is not \"Decrypted\"; R8433's author and date). What was deciphered beside them is f. 107 (row under Read with known key)",
+     "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): f. 104 was matched on 22 Oct to George Lasry's key SP106-8 (DECODE R924): 201 of 256 groups take a value unchanged. Since 26 Dec 2026 it is read in part, 121 of 147 words (82%), with values from Joshua Farrow (issue #4012): Charles I at Newcastle, 2 Feb 1646/7, commands the Prince of Wales not to come into England before he sends for him; Trevor's runs were screened against Lasry's five SP 106 keys too. **Maurice, f. 9 and Trevor are not deciphered; none of the keys applied gives sense.** F. 10 is a letter of Sir Edward Nicholas to the King, Oxford, 13 May 1646. It has the key of the King's letters to Nicholas and is read in part (70%) since 26 December 2026 (Joshua Farrow, issue #4005); see targets/charlesi1646nicholas. f. 9 (152 groups), f. 10 (721), f. 104 (256) and Trevor's cipher runs (62) transcribed from the DECODE images; Maurice (93 groups) from the 1849 print. All 73 keys of Add MS 72438 (the Digby-coach keys, index f. 25r R8627, numbered 80–139 with their correspondents) screened by range; keys 118 (Ormond–Rupert), 123 (King–Queen), 125 (Mr Browne), Digby–Walsingham (R8724), R8744 and R8741 applied: no sense. The intercepts are of May 1646, seven months after the keys were taken; letter runs too short for a ciphertext-only rebuild, Trevor's 54 letter groups unstable under annealing. DECODE corrections queued (f. 104 is not \"Decrypted\"; R8433's author and date). What was deciphered beside them is f. 107 (row under Read with known key)",
      "where": "[`targets/rupert/`](targets/rupert/) · [write-up](https://cyphersolver.com/rupert.html)"
     },
     {

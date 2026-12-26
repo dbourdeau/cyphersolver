@@ -1,0 +1,19 @@
+# Pages with cipher from other drafts of Mörmann to the Elector Karl Albrecht, Vienna, 10, 17 and 20 April 1726 (BayHStA, Gesandtschaft Wien 159, images 033 left-034 left and 042 right-050 left)
+
+**Bold** = in cipher. {word} = probable: it needs a value given from the context (grade D). [word] = supplied or corrected, not what the numbers give. [?word] = doubtful in the clear text. ‹n› = number without a value. A word given by one number is written as one word (Eur_Churf._Drl.). Spelling as in the draft; punctuation, joined words and paragraphs are ours; abbreviated endings of clear words are partly written out. Cancelled words are left out and marginal additions put in their place. Letters that stand alone among the numbers (N, M, K, V. U., A or Ob), without apparent sense, are left out. Only the sentences with cipher and what is needed around them are given here; the whole pages are in the transcription.
+
+10 April, image 033 left. Wormit dan solcher discurs abgebrochen worden; wan nun anheunt noch zu Ihme **Sinzendorff** komme, so werdte per P. S. zu underthenigst melden, waß etwan von demeselben weithers vernimme. Zumahlen auch gestert zu Ihro Drl. dem Prinzen Eugeni: und graffen von Starnberg nit kommen können; so werdte morgens glegenheit nemmen, zu selben mich zuverfuegen; allein weilen im werkh begriffen, einen gahr umbständtlichen bericht wegen **der negotiation mit dem {französischen} Pottschafter und Saint-Saphorin** zuverfassen: und annebens nit möglich, alzeit zu
+
+10 April, image 034 left. zum standt zurichten: und dann selben Eur Churfl. Drl. **bei einem [courier]** underthenigst übersendten.
+
+17 April, image 042 right. Sinzendorff auff [...] zuvernemen geben, daß von dem hierinfalls von Eur Churfl. Drl. beschehenen antrag bereits auch ein anderer außwertiger Minister alhier, wie ich vernommen, nachricht erhalten; also dise sach nit mehr in geheim, wie Er Graff von Sinzendorff selbsten angetragen, verbleibe; worauff derselbe zuwissen verlanget, wer diser außwertige Minister seye? und hat Er Graff von Sinzendorff auff den **Saint-Saphorin**: und dan den hiesigen **gesandtern von pfaltz** gerathen; welches aber ich
+
+17 April, image 043 right. daß die sach wegen **Eur_Churf._Drl. accession zu dem** hiesige**n spannischen friden guet und gar guet gehen** werdte; welches übert nun daß weithere zuerwarten; derentwegen zwar: wie auch sonderbar wegen **der negotiation mit dem Pottschafter von frankreich**: und **Saint-Saphorin** bereitshin an einem umbständlich underthenigsten bericht an Eur Churfl. Drl. angefangen: und hieran bereits viles verfasset
+
+17 April, images 049 right-050 left. neben deme hat **Saint-Saphorin** alß schon lestens bey demselben ich mich befunden, gegen mir deutlich, wie Eur Churfl. Drl. deß mehreren underthenigst berichten werdte, vermeldet, daß wan man **catholischer** seiths **mit I.K.M.** sich **alliere**, so werdten **die {lutherisch}**: und **{reformierte}** sich auch **verbinden**: und wolle man sodann sehen, waß sich darübert ergeben werdte.
+
+20 April, image 047 right. Er Graff von Sinzendorff gegen mir nur zwar in genere: und ohne in einiges speciale sich einzulassen, gegen mir erwehnet, daß solche sach für Eur Churfl. Drl. **guet und gar guet gehe**
+
+20 April, image 048 left, in the margin. ob zwar der hiesige **spannische minister riperta** geraume zeit hero bey mir sich nit befunden: und von zeit, alß **der Saint-Saphorin zu münchen** gewesen, **gegen mir** zimlich unfreundlich bey eraigneter gelegenheit sich bezaiget, so hat Er doch diser tag zum zweytenmahl, da ich aber nit zu Hauß ware, mich besuchen wollen
+
+20 April, image 048 right. alß dißfalls **sein {Vatter}** zuverschidenen mahlen, bereits underthenigst berichter massen mit mir geredet hat; waß nun hierübert **er spannische minister** gegen mir vermeldet, werdte Eur Churfl. Drl. bey besagtem Courier ingleichen underthenigst berichten.

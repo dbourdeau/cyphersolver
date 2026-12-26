@@ -1,6 +1,25 @@
 # A member of Henrietta Maria's household (Paris) to Charles I, January 1646 — Lasry's "SP106-8" key — TNA SP 106/10 ff. 235–236 (DECODE R924) — NOTES
 
-Status: in progress. Read 23 Oct 2026 (b35) from Lasry's key; writer Henry Jermyn (Sams); 85 code tokens open.
+Status: in progress. Read in part, 894 of 953 words (93.8%), with George Lasry's key and 61 added word values (issue #4011, 26 Dec 2026); the writer is Henry Jermyn (Sams).
+
+## 26 December 2026: fuller reading (issue #4011)
+
+Joshua Farrow (warrofua) gave values to 50 of the 58 open word numbers and corrected some of the guesses in Lasry's key file
+(118 *come*, not *bring*; 202 *long*, not *late*; 330 *where*, not *way*; 429 *believe*, not *assume*; 487 *dispatch*, not
+*convince*; 218 *more* and 219 *most*, not *much*). The whole letter now makes sentences. The files are
+`R924_key_additions.tsv`, `R924_decode_2026-12-26.txt`, `R924_reading.md` and `R924_en.md`.
+
+Checked for the maintainers by an AI model on 26 December 2026: the 87 lines in the issue are the 87 lines of `R924_signs.txt`,
+and the key with the added values gives the issue's decipherment on every line. **Count: 894 of 953 words (93.8%).** A value counts only when it
+stands in at least two places of this letter and of BL Add MS 72438 f. 104 (`targets/rupert`), which has the same key. Values
+seen once (142 fit, 151 go, 158 here, 159 hear, 218 more, 219 most, 336 way, 345 yesterday, 385 jermyn, 455 confide, 550 general, 565 honour, 632 mean, 653 occasion, 778 trouble) fit well but are not counted; if they were, the share would be 95.4%.
+Not checked: the images (DECODE login), the Queen's French letter R925, which the contributor used as an outside check, and
+the table of names printed in Clarendon State Papers II (1773), p. 242, which gives 385 as Lord Jermyn. No person has checked the reading.
+
+Prior art: Eric Sams's decipherment of 1976 is unprinted. Sheila Richards, *Secret Writing in the Public Records* (1974), was
+not seen; the contributor reports, from an online edition of Jermyn's letters, that it prints four neighbouring letters of SP
+106/10 (R785, R790, R923, R929) in clear. Whether it prints this one is not known.
+
 
 **24 Oct 2026, Lasry permission** (Claude Opus 5.5): George Lasry gave permission on 24 Oct 2026 to use his DECODE decryptions with attribution. His plaintext (D3090) is now in the repository as `lasry/R924_decryption.txt` (verbatim, attribution header), and the reading and English carry the credit line. read_share re-measured: see profile; state *read in part* (85 code tokens (58 distinct) his key lacks are the holes; four sense-valued codes count as holes). Credit: George Lasry (decryption on DECODE, used with his permission, 24 Oct 2026).
 
@@ -64,10 +83,11 @@ plaintext. 162 groups have no value: 58 distinct three-digit numbers (85 tokens:
 The reveal on the page is the first 120 groups of this run.
 
 ## Remaining gaps
-- R924 as a whole: decoded, not read (verify sweep 23 Oct 2026); the four code values set by sense (168 hope, 116 can, 334 what, 227 new) and 85 open code tokens - blocker: no-key-material; Lasry's key lacks the open codes and gives hold/brought where the sense needs hope/can; Sams's 1976 solution is not printed (needs the Bodleian).
 
-- three-digit word-list numbers with no value (58 distinct, 85 tokens: 324, 428, 321, 532, 208, 797 ...) - blocker: no-key-material; four valued by sense here (R924_reread_log.md); Sams's 1976 solution is unprinted
-- Eric Sams's decipherment (1976) - blocker: needs-physical-access; filed in the Bodleian per his letter to R. A. Sayce (9 Oct 1976)
+- eight numbers with no value, one place each (138, 145, 199, 231, 232, 286, 415, 628), and 324 in "I [324] your Majesty" - blocker: no-key-material; Lasry's key lacks them and no other English letter in this key is known but f. 104.
+- values seen once, probable values and guesses (`placed` in `R924_key_additions.tsv`) - blocker: no-key-material; a further letter in the key would settle them. R925 (French, same key) is not transcribed in this folder.
+- slips (himing, halke, "at an I" and six more) - blocker: needs-physical-access; the images need a DECODE login and were not opened for this check.
+- Eric Sams's decipherment (1976) and Richards 1974, nos. 65-80 - blocker: needs-physical-access; the first is said to be in the Bodleian, the second is a printed book not seen.
 
 ## Escalation
 
@@ -75,7 +95,7 @@ The reveal on the page is the first 120 groups of this run.
 - [x] clear-pages: none; the record holds no clear copy
 - [x] known-keys: Lasry's SP106-8 key is the key; applied here (agrees with his plaintext)
 - [x] print: Lasry's DECODE files; Eric Sams's 1976 solution exists (Archivaria 21) but is unprinted
-- [n/a] key-rebuild: the entry is read from Lasry's existing decipherment; filling his word list (with R925) is new work for a later session
+- [x] key-rebuild: 26 Dec 2026, word list filled from the contexts of R924 and f. 104 (issue #4011)
 - [x] retry: 23 Oct 2026, decoded afresh with his key, nulls and four sense values; read (b35)
 
 ## Assumptions for George's review

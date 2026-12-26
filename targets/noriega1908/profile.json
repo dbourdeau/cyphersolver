@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "no1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710, PDF p. 81-82",
    "date": "10 July 1908, 8.55 a.m.",
    "year": 1908,
@@ -40,7 +40,7 @@
   },
   {
    "id": "no2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710, PDF p. 80",
    "date": "10 July 1908, 10.45 a.m.",
    "year": 1908,
@@ -146,10 +146,16 @@
    "kind": "verification",
    "what": "Second transcription from the scans alone by the same model: 167 of 167 groups agree.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Class only: each document has fewer than 40 cipher words and at most 2 holes (no1 2 of 19; no2 1 of 9), so the short-text floor of README Conventions (19 November 2026) applies. No word is newly read; fraction_read is unchanged. Holes recounted by a second AI agent with its own replay of the key on the filed transcription; images not reopened.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Entered by hand with probable words in no. 1: *Palomas* and *Boca Grande* after 'procedente' and 'pasando por' share the value 71 = a, and *hombres* after 'veinticinco' then fits. An annealing run with these values fixed gave the rest, and the values fell into a regular table.",
@@ -200,10 +206,11 @@
     "reading": "texts/no1_reading.md",
     "translation": "texts/no1_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.895,
     "cipher_words": 19,
     "holes": 2,
+    "floor_used": true,
     "cipher_markup": "⟦⟧",
     "summary": "A municipal head leaves with 25 men to look for tracks; he came the night before from Palomas by Boca Grande.",
     "note": "Second transcription blind, by the same model.",
@@ -223,10 +230,11 @@
     "reading": "texts/no2_reading.md",
     "translation": "texts/no2_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.889,
     "cipher_words": 9,
     "holes": 1,
+    "floor_used": true,
     "cipher_markup": "⟦⟧",
     "summary": "He leaves for Corralitos with 27 lean horses that cannot march.",
     "note": "Second transcription blind, by the same model.",

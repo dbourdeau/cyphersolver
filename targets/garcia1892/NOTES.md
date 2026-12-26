@@ -29,6 +29,12 @@ In 1891 García is ready to arrest three soldiers: Major Ramírez, Captain Cerva
 
 The verbs of the list are in alphabetical order (armar 318, decir 592, estar 942, justificar 1226, montar 1358), so 135 should come before *armar* and 393 between *armar* and *decir*. "que [acab]a de estar conmigo" and "se le [auxili]e con la mitad" would fit both the sense and the order. These are proposals of the review; both words stay open.
 
+## Second copy (issue #4064, 25 Dec 2026)
+
+A second copy, made before this folder was opened, agrees in 50 of 51 numbers (1891) and 208 of 209 (1892). The two differences are slips of that copy, seen on enlargement. It also corrects a clear word at the end of the telegram of 1892: *Suplico*, not *Suplica*, so García asks for the decision himself. An AI agent of the maintainers looked at the scan (image 2) and also sees a final o.
+
+Copy and check: Brice Dudout, with Claude agents. The April 1892 pair was not copied again. No person has compared the numbers with the scans.
+
 ## Transcription doubts
 
 - the word after "y que" on page 2 of the telegram of 1892, in clear - read: *seran* or *serian*; checked: image, decode; the cipher around it does not decide.

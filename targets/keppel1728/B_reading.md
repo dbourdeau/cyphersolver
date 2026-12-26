@@ -1,0 +1,5 @@
+# Letter B: Griffier Francois Fagel to Baron van Keppel, Berlin, The Hague, 8 October 1728 (NL-HaNA 1.01.02 inv. 8727 scans 188-189)
+# ⟦ ⟧ = written in numbers, the rest in clear. The words are the output of key.tsv (B_decryption.txt), letter for letter; word division, capitals,
+# punctuation and v for u are added. { } = one number of the list of names and titles. Nothing is corrected. Abbreviations of the code book are written out (key.tsv), except UE. (U Edele).
+
+Hoogwelgeboren Heer, ⟦de Prins van Beveren, voor weynig tyd van {Weenen} gekomen synde aan {het hof van Pruyssen}, werd gepresumeert aldaer gekomen te syn, om ietwes te negotieren, en specialyk ten opsigte van de differenten, die in {het huys van Wolffenbuttel} syn, ende die schynen van wegen {het Keyserlyke hof} gefoveert te werden, tot nadeel van den regeerenden hertog, sedert dat deselve met de Coning van groot Brittannien een tractaet heeft geslooten. Indien UE. hier van ietwes kan verneemen, versoek ick daer van geinformeert te mogen werden.⟧

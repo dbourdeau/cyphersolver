@@ -259,3 +259,24 @@ The signs were not compared with the scans in the review: the Riksarkivet image 
 - R0003637_00371: 6 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00188-00373/NOTES.md`.
 - R0003637_00372: 9 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00188-00373/NOTES.md`.
 - R0003637_00373: 8 word(s) with an open code or not read as the key gives them - blocker: open-codes; 5 bracketed words and sor, entretipareraden, redeclareratsig, which are not words as the key gives them. See `addendum_2026-12-25_R0003637_00188-00373/NOTES.md`.
+
+## Added spreads of vol. I/9/28, R0003637, Despatch no. 9 (catalogue 2244, F.-Y. Wang / agp1p7, 25 Dec 2026)
+
+Four bare (unglossed) spreads of Edvard Carlson's Constantinople Despatch no. 9 (`Doublette`, `10/21 May 1742`, preceding `00246`), read with `key.tsv` of this folder unchanged (`uppla`, PR #1428). Files live in `addendum_2026-12-25_R0003637_00231-00244/`.
+
+| image | date | groups | words read | state | what it says |
+|---|---|---|---|---|---|
+| 00231 | 10/21 May 1742, despatch no. 9 | 183 | 83 of 86 (96.5 %) | read | The Khan presses the Porte to honor the Swedish alliance; the Grand Vizier pleads the Persian crisis; when alone with the Sultan, the Khan warns against the Vizier's conduct, leading to the Vizier's sudden deposition, exile to Rhodes, and the recall of Ali Pasha; Carlson compliments the Kaymakam and asks him to safeguard Swedish interests. |
+| 00236 | 10/21 May 1742, despatch no. 9 | 224 | 106 of 113 (93.8 %) | read in part | The Khan refuses to strip his own lands to watch Shah Nadir, distrusts Russia, and promises to create occasions for a Porte-Russia rupture; Carlson takes leave of the Khan (receiving a horse); Ali Pasha enters Constantinople and tells Carlson's dragoman that the Swedish friendship is his own handiwork. |
+| 00240 | 10/21 May 1742, despatch no. 9 | 292 | 129 of 142 (90.8 %) | read in part | Carlson informs the French Ambassador of Kalmyk/Cossack orders for Finland; the Ambassador's first audience with Ali Pasha is cut short by the Reis Effendi as purely congratulatory; Carlson reassures him this is rather a good than a bad sign of the Vizier's secrecy, and sounds out his friends before his own audience on the 5th. |
+| 00244 | 10/21 May 1742, despatch no. 9 | 85 | 28 of 33 (84.8 %) | read in part | Assessment of Shah Nadir's designs and Ali Pasha's cautious handling of the Persian frontier, counter-ordering European troops and relying on Asiatic forces while Shah Nadir pushes into Dagestan toward the Black Sea. |
+
+Every word containing brackets counts as not read. All 20 places where the initial reading departed from literal key output were re-checked against the 3000 px scans (`addendum_2026-12-25_R0003637_00231-00244/NOTES.md` lists the 7 scan/segmentation fixes and the 12 places where the scan confirms the digits and the literal key output is kept in brackets with explicit guesses). Replay reproduces: `python3 docs/_replay.py hopken1740_code3/addendum_2026-12-25_R0003637_00231-00244 --check` (`0.0%` unmarked, `768/768` mapped units exact). Control (`control.py`, 5,000 trials against `lang/lexicons/sv.json.gz`, `seed=17420521`): `z = +3.972`, `0/5,000` exceedances (`p = 0.0002`). `outcome.fraction_read` of this target is left unchanged.
+
+For the owner of the key: `2250` has single-gloss value `baschare` in `key.tsv`; on `244L05` (`[1164: ?]li [baschare] anser`) it fits `bascha` alone. `key.tsv` is not changed.
+
+The signs were not compared with the scans in the review of #3921: the Riksarkivet image server answered 503. The scan checks named here are the contributor's.
+
+### Remaining gaps on these four images
+
+- R0003637_00231, 00236, 00240, 00244: 3, 7, 13 and 5 words with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00231-00244/NOTES.md`.

@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "target": "duhart1926/letter_1926-10-13",
+ "title": "A letter of Pedro Duhart to Guillermo Rosas, 13 October 1926 (CEHM-Carso DCXXI.13.1283.1) (addition to duhart1926)",
+ "documents": [
+  {
+   "id": "DCXXI.13.1283.1",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.13.1283.1, page 1",
+   "date": "13 October 1926",
+   "year": 1926,
+   "country": "Mexico",
+   "route": "P. Duhart, Brooklyn -> Guillermo Rosas Jr., New Orleans",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Notes of the time on the page (glosses.tsv)."
+   },
+   "length": {
+    "tokens": 182,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/13/1283/1/DCXXI.13.1283.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "A second agent copied 21 of the 27 runs again: the same signs. Its list showed the neighbouring cipher words, so it was not fully independent."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The pairs of duhart1926: A-T, B-E, I-S, L-O, N-Z, R-U. M stands for itself in this letter, and X is also used for M; both seen after the test.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "during attempt",
+   "used": false,
+   "where": "Notes of the time on the pages give the clear of some or all cipher words. No published reading found in this repository, its pull requests or issues on 25 Dec 2026. HCPortal and Narváez's book of 2019 were not checked."
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "The cipher runs of page 1 copied by agents without the key. A second agent copied 21 of the 27 runs again: the same signs. Its list showed the neighbouring cipher words, so it was not fully independent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key of targets/duhart1926 tried on the letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "prediction",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "The two published forms of the key, hashed, then applied once against 200 shuffled keys: with M-X exchanged -3.25 against -4.944, without -3.229 against -4.906. With M-X, 32 of 40 words are clean (0.8), at the bar; with M as itself 34 (0.85). Pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key of targets/duhart1926, applied unchanged for the test.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.85,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "34 clean cipher words of 40 (scripts/decrypt.py)",
+  "verification": [
+   "matched control",
+   "statistical test",
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "pass",
+   "notes": "The two published forms of the key, hashed, then applied once against 200 shuffled keys: with M-X exchanged -3.25 against -4.944, without -3.229 against -4.906. With M-X, 32 of 40 words are clean (0.8), at the bar; with M as itself 34 (0.85). Pass."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "The key of targets/duhart1926.",
+    "date": "2026-12-23",
+    "source": "PR #3299"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "The unknown hands that wrote the clear of cipher words on the pages; no part in the key or its test.",
+    "date": "1926"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entry 1445 and the sweep of 28 Oct 2026 point to the fonds.",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The cipher runs, with Claude agents.",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "The letters decoded with the published key, with Claude agents.",
+    "date": "2026-12-25"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Six holes (elmentos, puden, caraevo, eie, prisions)",
+    "blocker": "no-key-material",
+    "detail": "The typist's slips: a second copy has the same letters."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.13.1283.1",
+    "label": "DCXXI.13.1283.1, 13 October 1926",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.13.1283.1_decryption.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4020 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish in long runs, agreeing with the English. 34 of 40 words exact; the holes look like typing slips. Scan not opened in the review."
+    },
+    "reading": "texts/DCXXI.13.1283.1_reading.md",
+    "translation": "texts/DCXXI.13.1283.1_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.85,
+    "cipher_words": 40,
+    "holes": 6,
+    "cipher_markup": "⟦⟧",
+    "summary": "The main nucleus would be in Chihuahua, where no fewer than five thousand could be raised, without counting Caraveo; arms and ammunition for them, and how to send them; what Caraveo will do and whether he will head that contingent; he asks for news on the rumours of the arrest or death of A. Obregón in Sonora.",
+    "note": "34 of 40 cipher words clean; 32 with the key as it was before the test. Page 1 only. Clear of the time on the page."
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked. No reading_review: it is for the reviewer."
+ }
+}
