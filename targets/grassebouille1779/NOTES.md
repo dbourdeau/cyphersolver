@@ -1,6 +1,6 @@
 # Grasse and Bouillé 1779: an enciphered war plan for the defence of the French West Indies
 
-Status: in progress, partial decipherment. The open-avenues tier is not claimed: its print step is unfinished. Written up 26 Dec 2026 (docs/grassebouille1779.html). Fol. 196, Bouillé's code, text and tables: 1,158 of 1,223 words written in cipher are sure (94.7%); 12 probable, 41 restored, 12 unresolved. Under the 95% read bar. The print search is not finished (see Escalation). The first count, of 28 Oct 2026 (1,252 of 1,266, 98.9%), took probable and restored words as read.
+Status: in progress, partial decipherment. The open-avenues tier is not claimed: its print step is unfinished. Written up 26 Dec 2026 (docs/grassebouille1779.html). Fol. 196, Bouillé's code, text and tables: 1,156 of 1,223 words written in cipher are sure (94.5%); 12 probable, 43 restored, 12 unresolved. Under the 95% read bar. The print search is not finished (see Escalation). The first count, of 28 Oct 2026 (1,252 of 1,266, 98.9%), took probable and restored words as read.
 
 Fol. 191, the same memorandum in another cipher (the "cipher of 1777"), is a separate entry since 26 Dec 2026: targets/grasse1779 (one key, one entry; Lasry, 14 Oct 2026).
 
@@ -8,7 +8,7 @@ Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Not in the catalogu
 
 ## Document
 
-Archives nationales d'outre-mer, COL C8 A 76 fol. 196, images FRANOM23_C8A_076_0309-0317 (IREL record https://recherche-anom.culture.gouv.fr/ark:/61561/zn401ysttruo; images not included, no reuse licence found). Martinique, 4 August 1779, duplicate. The inventory calls it "Autre chiffre préparé par MM. de Bouillé et de Grasse"; it is in fact a memorandum entirely in cipher, with the enciphered title "Projets remis par M. le comte de Grasse et M. le marquis de Bouillé sur les moyens les plus sûrs de protéger les colonies françoises de l'Amérique et d'attaquer celles des Anglois", signed in autograph "Le comte de Grasse" (image 0313). Images 0314-0317 are the enciphered tables announced in the text (artillery 142,944 livres; park and ammunition, total 1,045,994 livres; landing troops 2,600; squadron 9,220 men); the sums of 0314, 0316 and 0317 check, 0315 is 2,000 livres short of its carry-over (probably one misread value). At the foot of 0317, in clear, in Bouillé's hand: "le 4 août 1779 Bouillé" and "M. de Grasse n'a pu signer ce mémoire, étant absent". No gloss and no contemporary decipherment.
+Archives nationales d'outre-mer, COL C8 A 76 fol. 196, images FRANOM23_C8A_076_0309-0317 (IREL record https://recherche-anom.culture.gouv.fr/ark:/61561/zn401ysttruo; images not included; for reuse see the section of 26 Dec 2026 below). Martinique, 4 August 1779, duplicate. The inventory calls it "Autre chiffre préparé par MM. de Bouillé et de Grasse"; it is in fact a memorandum entirely in cipher, with the enciphered title "Projets remis par M. le comte de Grasse et M. le marquis de Bouillé sur les moyens les plus sûrs de protéger les colonies françoises de l'Amérique et d'attaquer celles des Anglois", signed in autograph "Le comte de Grasse" (image 0313). Images 0314-0317 are the enciphered tables announced in the text (artillery 142,944 livres; park and ammunition, total 1,045,994 livres; landing troops 2,600; squadron 9,220 men); the sums of 0314, 0316 and 0317 check, 0315 is 2,000 livres short of its carry-over (probably one misread value). At the foot of 0317, in clear, in Bouillé's hand: "le 4 août 1779 Bouillé" and "M. de Grasse n'a pu signer ce mémoire, étant absent". No gloss and no contemporary decipherment.
 
 ## Cipher and key
 
@@ -20,7 +20,7 @@ Protocol written before any computation; held-out pair fixed in advance: Bouill�
 
 ## Reading
 
-Daniel Bourdeau's rule (95% of words read in their sense). Current count (26 Dec 2026): text 775 words (746 sure, 9 probable, 18 restored, 2 unresolved), tables 448 words (412 sure, 3 probable, 23 restored, 10 unresolved). A word is split on spaces, apostrophes and hyphens, an unresolved number is one word, and a word with any part marked takes that mark. Earlier counts in the dated sections below (bases 1,264 to 1,266) counted a partly restored word such as "[facil]es" twice, once as restored and once as sure.
+Daniel Bourdeau's rule (95% of words read in their sense). Current count (26 Dec 2026, after review): text 775 words (744 sure, 9 probable, 20 restored, 2 unresolved), tables 448 words (412 sure, 3 probable, 23 restored, 10 unresolved). A word is split on spaces, apostrophes and hyphens, an unresolved number is one word, and a word with any part marked takes that mark. Earlier counts in the dated sections below (bases 1,264 to 1,266) counted a partly restored word such as "[facil]es" twice, once as restored and once as sure.
 
 Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `key.tsv` (K8), `key_additions_2412.tsv` (values of 24 Dec 2026, outside K8).
 
@@ -137,18 +137,27 @@ The images (ANOM IREL) carry no licence and are not included.
 - transcription.txt: the header line saying the tables were not transcribed was stale (they follow in the same file).
 - Not done: `replay.py` (no word-by-word replay of K8 against reading.md), no new look at the images, no human check.
 
+## 26 Dec 2026, after the maintainers' review (PR #4172): glosses, print, licence (Claude Opus 5.6, for Brice Dudout)
+
+- **Date of the glosses.** Looked at on the images again: the pencil glosses on Bouillé's letters of 1779 (C8 A 78 fols. 3, 31, 123, 144) are modern. The note in the same pencil at the end of letter no. 173 (fol. 3, image 0006) says that this letter and the following ones were deciphered with the key at the beginning of the register Marine B4 195, and is signed; we read the signature as "E. Taillemite" and take it to be Étienne Taillemite (1924-2011), whose printed inventory of C8 A 56-121 came out in 1971. The writing of the glosses on images 0006, 0046, 0197, 0242 and 0245 looks like that of the note. So they are a modern archivist's reading made with the period key, not a decipherment of 1779. The sections above that speak of "glossed evidence" are to be read so.
+- **Count.** *occasions* (501) and *avantageux* (396 = avant) were counted as sure on one such gloss each, on fol. 144, and are not in `key.tsv` (K8 gives 396 = retard and has no 501). They now get the same treatment as the six words resting on modern transcriptions: marked restored, not counted. **1,156 of 1,223 = 94.5%** (text 744 of 775, tables 412 of 448); 12 probable, 43 restored, 12 unresolved. With all eight words: 1,164 = 95.2%.
+- **What this means for the key.** Most of K6 comes from the same pencil glosses, so K6 to K8 also rest on that modern reading. The values taken from them stay sure here because the key as a whole was scored on a text with a decipherment of the time (K7, C8 A 80 fols. 113-115). 501 and 396 = avant were outside that test.
+- **Print.** Edmond Lerville, "Rivalité Marine-Armée de terre à la Martinique en 1779 vue à travers les documents chiffrés", Revue historique des Armées 28-3 (1972), pp. 33-52, https://www.persee.fr/doc/rharm_0035-3299_1972_num_28_3_8627 (pointed out by the maintainers). Read on Persée on 26 Dec 2026. It prints the clear text of cipher letters of Bouillé and Grasse of 1779, not this memorandum. Two of them send the version of 31 March 1779: Bouillé's of the same day (pp. 39-40) and Grasse's of 4 April (pp. 40-41). Bouillé's of 24 June (pp. 41-42) refers back to it.
+- **Images.** The earlier "no reuse licence found" was wrong. ANOM allows free reuse of the public data in the documents it holds, with the credit "Archives nationales d'outre-mer (France)", date, reference, author and title, and with the content left unaltered (decision 2018-1, quoted in its letter to the contributor of 23 Nov 2026). The legal notice of the ANOM site puts its contents under the Etalab 2.0 open licence, with a reserve for multimedia. The images are left out by choice.
+- **Squadron table.** Three frigates and four storeships, where the text has four and three. Both make 17 vessels.
+
 ## Remaining gaps
 
 - ‹504› (heading of the quantity column, three tables), ‹818›, ‹410› twice, ‹410.358.50›, ‹733› - blocker: workable; numbers without a value in K8, to be sought in further clear/cipher pairs
 - ‹176› (image 0312) and ‹157› (image 0313) - blocker: workable; met once each
-- 41 restored and 12 probable words - blocker: workable; further pairs, and the maintainer's decision on the 22 words read in the other cipher (16 Dec, Part B)
+- 43 restored and 12 probable words - blocker: workable; further pairs, and the maintainer's decision on the 22 words read in the other cipher (16 Dec, Part B)
 
 ## Escalation
 
 - [x] siblings: the letters of Bouillé's code in ANOM C8 A 78-81 and C8 B 15 were used to build and extend the key (K6, K7, K8, and two pairs on 24 Dec); the isologue fol. 191 was found and read separately
 - [x] clear-pages: no gloss or decipherment on images 0309-0317; only the date and a note on Grasse's absence are in clear at the foot of 0317
 - [x] known-keys: the code is identified; K6 (targets/bouille1778) extended to K8
-- [ ] print: web searches of 28 Oct and 26 Dec 2026 found no printed text or decipherment; the inventories of AN Marine B4, BnF and ANOM (14 Nov 2026) report no plain copy. Not read: Bouillé's Mémoires of his government of the Windward Islands (ed. P. Henrat, Société de l'histoire de France), which could print or summarise the plan, and the naval histories of the war
+- [ ] print: web searches of 28 Oct and 26 Dec 2026 found no printed text or decipherment; the inventories of AN Marine B4, BnF and ANOM (14 Nov 2026) report no plain copy. Lerville 1972 (read 26 Dec 2026) prints covering letters of the March version, not the memorandum. Not read: Bouillé's Mémoires of his government of the Windward Islands (ed. P. Henrat, Société de l'histoire de France), which could print or summarise the plan, and the naval histories of the war
 - [ ] key-rebuild: the unvalued numbers; AN Marine B4 195 (catalogued as holding Bouillé's keys of 1778-1782) has not been seen
 - [ ] retry: after any of the above
 

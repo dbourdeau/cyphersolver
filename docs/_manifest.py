@@ -4992,7 +4992,7 @@ PAGES = [
          rights='Letters: Archives nationales d&rsquo;outre-mer, COL C14 51; reading by Brice Dudout, Europe chiffr&eacute;e'),
     dict(slug='grassebouille1779', label='Grasse &amp; Bouill&eacute; 1779', year='1779', y=1779.6, place='Martinique &rarr; Versailles', st='partial', stt='read in part',
          title='Grasse and Bouill&eacute;, 4 August 1779: an enciphered war plan for the West Indies',
-         blurb='A memorandum written wholly in Bouill&eacute;&rsquo;s numerical code proposes a small squadron at Martinique to guard the French islands and attack the British ones. A key extended from pairs of cipher and clear text and tested on a further memorandum gives 1,158 of 1,223 words as sure; the rest is marked.',
+         blurb='A memorandum written wholly in Bouill&eacute;&rsquo;s numerical code proposes a small squadron at Martinique to guard the French islands and attack the British ones. A key extended from pairs of cipher and clear text and tested on a further memorandum gives 1,156 of 1,223 words as sure; the rest is marked.',
          quote='&laquo;&nbsp;Cette escadre et ces troupes, peu consid&eacute;rables, pourront cependant op&eacute;rer de grandes choses&nbsp;&raquo;',
          rights='Archives nationales d&rsquo;outre-mer, COL C8 A 76; no image reproduced'),
     dict(slug='bouille1780', label='Bouill&eacute; to the Navy, March 1780', year='1780', y=1780.25, place='Martinique &rarr; Versailles', st='solved', stt='known key applied',

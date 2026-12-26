@@ -70,7 +70,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "IREL record gives no summary; not in the catalogue or targets/; web search negative (checked 28 Oct 2026).",
+   "where": "IREL record gives no summary; not in the catalogue or targets/; web search negative (checked 28 Oct 2026). Lerville, Revue historique des Armées 28-3 (1972), pp. 33-52, prints the clear text of other cipher letters of Bouillé and Grasse of 1779, two of them sending the version of 31 March; not this memorandum (read 26 Dec 2026).",
    "found": "not found",
    "used": false
   },
@@ -81,7 +81,7 @@
   ],
   "attack": "sibling key",
   "first_date": "2026-10-28",
-  "last_date": "2026-10-28",
+  "last_date": "2026-12-26",
   "human_role": "Brice Dudout set the rules (frozen key before validation, held-out check fixed in advance, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
@@ -154,6 +154,12 @@
    "kind": "verification",
    "what": "fol. 191 (another cipher) split into targets/grasse1779. Recount of fol. 196: 1,158 of 1,223 sure from reading.md (earlier counts counted a partly restored word twice); one unvalued number (157, after concertés) that the reading had dropped is now shown as unresolved: 1,199 of 1,265 = 0.948. K7 held-out score repeated on the contributor's files with the same figures (0.825 words, 0.889 characters; 200 shuffled keys at most 0.149 / 0.089).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review of PR #4172. The pencil glosses of the 1779 letters are modern (signed note, C8 A 78 image 0006). 501 = occasions and 396 = avant rest on them alone and are outside the tested key: marked restored. 1,158 -> 1,156 of 1,223 = 0.945.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -165,9 +171,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9469,
+  "fraction_read": 0.9452,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (26 Dec 2026, reading.md): 1,158 of 1,223; 12 probable, 41 restored and 12 unresolved are holes; a partly marked word counts once, with its mark. Cipher words only, sure words only (24 Dec 2026, NOTES): fol. 196, 1,199 of 1,264 (text 764 of 792, tables 435 of 472); 12 probable, 41 restored and 11 unresolved are holes; one word now stands for three unresolved numbers. Earlier, 16 Dec 2026, issue #2511: fol. 196, 1,195 of 1,266 cipher words certain (text 760 of 794, tables 435 of 472); 12 probable, 45 restored and 14 unresolved are holes. 18 Nov 2026: 1,194 (text 759); 501 = occasions and 396 = avant from the fol. 144 glosses, opérera moved to probable. Before: 1,252 of 1,266 (0.989).",
+  "fraction_read_source": "Cipher words only, sure words only (26 Dec 2026, reading.md, after review of PR #4172): 1,156 of 1,223; 12 probable, 43 restored and 12 unresolved are holes; 501 = occasions and 396 = avant, known only from modern pencil glosses outside the tested key, are no longer counted (1,158 before). Cipher words only, sure words only (26 Dec 2026, reading.md): 1,158 of 1,223; 12 probable, 41 restored and 12 unresolved are holes; a partly marked word counts once, with its mark. Cipher words only, sure words only (24 Dec 2026, NOTES): fol. 196, 1,199 of 1,264 (text 764 of 792, tables 435 of 472); 12 probable, 41 restored and 11 unresolved are holes; one word now stands for three unresolved numbers. Earlier, 16 Dec 2026, issue #2511: fol. 196, 1,195 of 1,266 cipher words certain (text 760 of 794, tables 435 of 472); 12 probable, 45 restored and 14 unresolved are holes. 18 Nov 2026: 1,194 (text 759); 501 = occasions and 396 = avant from the fol. 144 glosses, opérera moved to probable. Before: 1,252 of 1,266 (0.989).",
   "first_break": "unknown",
   "verification": [
    "statistical test",
@@ -208,15 +214,15 @@
      "date": "2026-11-02",
      "note": "Read as sentences: fol. 196 (Bouillé's code of 25 Apr 1778, key K7) 1,252 of 1,266 words read in their sense (98.9%; 14 unresolved), the four enciphered tables checked by their sums; fol. 191 (cipher of 1777, code M, key K6) 1,299 of 1,326 words (98.0%). K7 validated on a held-out page (words 0.825, characters 0.889; controls at most 0.149); K6 validated with caveats stated in NOTES.md. Grade B rather than A because the word score of K7 on the held-out page is below 0.85."
     },
-    "read_share": 0.9469,
+    "read_share": 0.9452,
     "cipher_words": 1223,
-    "holes": 65,
-    "note": "26 Dec 2026: 1,158 of 1,223 (94.7%): a partly restored word is no longer counted twice; one unvalued group now shown; the K6 caveats cited by the review are now in targets/grasse1779/NOTES.md. 24 Dec 2026: 1,199 of 1,264 (94.86%), two words short of the bar; the reading_review is of 2 Nov 2026 and predates this count. 16 Dec 2026: 1,195 of 1,266 (94.4%; text 760/794 = 95.7%, tables 435/472 = 92.2%), issue #2511 Part A. 18 Nov 2026, cipher words only, sure words only: fol. 196 text and tables, 1,194 of 1,266 words certain (94.3%; text 759/794 = 95.6%, tables 435/472 = 92.2%). Before 0.989."
+    "holes": 67,
+    "note": "26 Dec 2026, after review: 1,156 of 1,223 (94.5%), occasions and avantageux no longer counted. 26 Dec 2026: 1,158 of 1,223 (94.7%): a partly restored word is no longer counted twice; one unvalued group now shown; the K6 caveats cited by the review are now in targets/grasse1779/NOTES.md. 24 Dec 2026: 1,199 of 1,264 (94.86%), two words short of the bar; the reading_review is of 2 Nov 2026 and predates this count. 16 Dec 2026: 1,195 of 1,266 (94.4%; text 760/794 = 95.7%, tables 435/472 = 92.2%), issue #2511 Part A. 18 Nov 2026, cipher words only, sure words only: fol. 196 text and tables, 1,194 of 1,266 words certain (94.3%; text 759/794 = 95.6%, tables 435/472 = 92.2%). Before 0.989."
    }
   ],
   "key_file": "key.tsv",
   "provenance": "contributed",
-  "key_evidence": "Values from glossed letters of 1779-1780 and cipher/plain pairs of 1780-1782 in the same code; K7 frozen and scored on a held-out memorandum of 14 Sept 1781 against its decipherment of the time (words 0.825, characters 0.889; 200 shuffled keys at most 0.149 / 0.089).",
+  "key_evidence": "Values from letters of 1779-1780 glossed in pencil by a modern archivist with the period key and cipher/plain pairs of 1780-1782 in the same code; K7 frozen and scored on a held-out memorandum of 14 Sept 1781 against its decipherment of the time (words 0.825, characters 0.889; 200 shuffled keys at most 0.149 / 0.089).",
   "gaps": [
    {
     "item": "12 unresolved words (ten places in the running text and tables)",
@@ -224,7 +230,7 @@
     "detail": "numbers without a value in K8"
    },
    {
-    "item": "41 restored and 12 probable words",
+    "item": "43 restored and 12 probable words",
     "blocker": "workable",
     "detail": "further clear/cipher pairs; 22 of the restored words are read in the other cipher of fol. 191"
    }

@@ -70,7 +70,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No decipherment on the images; web searches of 28 Oct and 26 Dec 2026 negative; contributor checked the AN Marine B4, BnF and ANOM inventories on 14 Nov 2026. Printed editions not searched.",
+   "where": "No decipherment on the images; web searches of 28 Oct and 26 Dec 2026 negative; contributor checked the AN Marine B4, BnF and ANOM inventories on 14 Nov 2026. Printed editions not searched. Lerville, Revue historique des Armées 28-3 (1972), pp. 39-41, prints the clear text of the two letters that sent this memorandum (Bouillé, 31 March; Grasse, 4 April 1779, in the same code), not the memorandum itself.",
    "found": "not found",
    "used": false
   },
@@ -84,7 +84,8 @@
   "human_role": "Brice Dudout set the rules (frozen key before validation, held-out check fixed in advance, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
-   "Claude Sonnet 5.6 (Anthropic), recount of 26 Dec 2026"
+   "Claude Sonnet 5.6 (Anthropic), recount of 26 Dec 2026",
+   "Claude Opus 5.6 (Anthropic), translation and test of 26 Dec 2026"
   ]
  },
  "solution": [
@@ -129,6 +130,15 @@
    "kind": "verification",
    "what": "Split from grassebouille1779. Recount under the rule of 19 Nov 2026: 20 idem and 3 etc. in clear left out, {octobre} and {intelligences} (numbers without a value) moved to probable: 1,218 of 1,303 = 0.935. 46 groups of the leaf have no value in the published key.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "K6 unchanged on Grasse's letter of 4 April 1779 (C8 A 78 fol. 1, 560 numbers) against the clear text printed by Lerville in 1972: words 0.661, characters 0.723, 200 shuffled keys at most 0.138 / 0.201. Bar of characters 0.85 and words 0.75 not reached. Without the 24 values whose record cites this letter: 0.588 / 0.659.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -149,9 +159,9 @@
    "historical consistency"
   ],
   "validation": {
-   "date": "2026-10-28",
+   "date": "2026-12-26",
    "verdict": "weak",
-   "notes": "Third test on the same held-out page; not independent. See NOTES.md."
+   "notes": "Passed only on the third test on the same held-out page (28 Oct 2026). On a further letter (26 Dec 2026): characters 0.723, words 0.661, far above 200 shuffled keys but under the bar of 0.85 / 0.75. See NOTES.md and validation/."
   },
   "gaps": [
    {
@@ -164,8 +174,9 @@
     "blocker": "workable"
    },
    {
-    "item": "independent held-out test of K6",
-    "blocker": "no-key-material"
+    "item": "an independent test of K6 that passes",
+    "blocker": "workable",
+    "detail": "Grasse's letter of 4 April 1779 did not reach the bar (26 Dec 2026)"
    }
   ],
   "credits": [
@@ -182,6 +193,7 @@
     "label": "Grasse and Bouillé, the plan of 31 March 1779 in the cipher of 1777",
     "transcription": "f191_codeM_transcription.txt",
     "decryption": "f191_codeM_reading.txt",
+    "translation": "f191_translation.md",
     "language": "fr",
     "state": "read in part",
     "summary": "Duplicate of the memorandum on a small mobile squadron based at Martinique, with the returns of troops, artillery and ships.",
