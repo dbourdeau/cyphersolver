@@ -156,5 +156,5 @@ if __name__ == '__main__':
             random.seed(1748)
             best = [count(x, q) for q in (shuffled(k) for _ in range(500))]
             print('  500 shuffled books: at most %d words, mean %.2f' % (max(best), sum(best) / 500))
-    print('all six letters: %d of %d words = %.3f' % (given, total, given / total), '' if letters else '; %d without the corrected figures = %.3f' % (strict, strict / total))
+    print('all letters: %d of %d words = %.3f' % (given, total, given / total), '' if letters else '; %d without the corrected figures = %.3f' % (strict, strict / total))
     sys.exit(bool(bad))
