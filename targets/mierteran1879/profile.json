@@ -296,7 +296,8 @@
    "what": "Maintainer decision (Daniel Bourdeau's delegation of 20 Dec 2026, applied as on marburg1635, ballesteros1908, spinelli1512): a word is sure only if sure on the frozen transcription.txt or on an independent transcription (marcelolacanna's, issue #3198); a word resting on a figure changed or a struck/doubtful group admitted by an AI agent on the scan after the decode was known is a hole. T3 holes added: Juan (24 frozen, 84 on the re-read), ayudante (63 -> 53), Antonio, Suárez, Agüero, capitán before Juan Manuel (struck groups admitted 24 Dec), Jefe and Jacinto (84? settled on the image; 24 in marcelolacanna's). The supplied 'en' in T3 is not in the cipher (58 82 91 | 61 12 58 61 = tán este) and leaves the count. Recount: T3 79 of 112 (was 87 of 113); all 151 of 196 cipher words, 0.770 (was 159 of 197, 0.807; 151 of 197, 0.766, with 'en' as a hole). Under the open-avenues floor of 80%: status in progress, class read in part; page and ledger entries withdrawn. Claims-review fixes recorded in NOTES (header count, K2 cells, T2 floor, slip list, roles, dates, tools). marcelolacanna's T3 was never collated with the frozen one: open avenue.",
    "result": "partial"
   },
-    {"date": "2026-12-26", "kind": "transcription", "what": "Issue #4024 (warrofua, with Anthropic Claude): blind AI copy of the four telegrams, filed in verification/blind_copy_4024 with its hashes. Review: hashes recomputed, copy decoded with key_K2.tsv. It would raise the sure words from 151 to 155 (cautious) or 161 (every word without a doubt mark) of 196. Maintainer decision of 26 Dec 2026: the copy counts as independent, cautious count 155 of 196 (0.791), T3 83 of 112; under the 80% floor, status in progress.", "result": "partial"}
+    {"date": "2026-12-26", "kind": "transcription", "what": "Issue #4024 (warrofua, with Anthropic Claude): blind AI copy of the four telegrams, filed in verification/blind_copy_4024 with its hashes. Review: hashes recomputed, copy decoded with key_K2.tsv. It would raise the sure words from 151 to 155 (cautious) or 161 (every word without a doubt mark) of 196. Maintainer decision of 26 Dec 2026: the copy counts as independent, cautious count 155 of 196 (0.791), T3 83 of 112; under the 80% floor, status in progress.", "result": "partial"},
+    {"date": "2026-12-26", "kind": "transcription", "what": "Issue #4024 (warrofua): a person, the contributor, read the six left-out words of T3 on enlarged pictures of the scan without the figures of any copy. siete and Suárez agree with the second copy and give the word: sure. Agüero, diez, Gutiérrez and ayudante stay holes. 157 of 196 (0.801), T3 85 of 112.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -395,11 +396,11 @@
     "detail": "A group may be lost in the tear after 24; no other copy of the telegram is known."
    }
   ],
-  "notes": "In progress, class read in part: 155 of 196 cipher words sure (0.791; 151 before the blind second copy of issue #4024, decision of 26 Dec 2026), under the 80% floor of the open-avenues tier, after the maintainer decision of 24 Dec 2026 made the words resting on AI re-reads of the scan holes. T2 is read by the short-text floor (21 of 23). The pre-registered test failed its absolute bar (0.806 < 0.85) and is reported as such. Scan re-readings by AI agents, not blind and not a person; no person has compared the transcription with the scan. The page and its ledger entries were withdrawn on 24 Dec 2026.",
-  "fraction_read": 0.791,
+  "notes": "In progress, class read in part: 157 of 196 cipher words sure (0.801; 155 before a person read six words on the scan, 151 before the blind second copy, both issue #4024, 26 Dec 2026), one word over the 80% floor of the open-avenues tier, after the maintainer decision of 24 Dec 2026 made the words resting on AI re-reads of the scan holes. T2 is read by the short-text floor (21 of 23). The pre-registered test failed its absolute bar (0.806 < 0.85) and is reported as such. Scan re-readings by AI agents, not blind and not a person; a person (the contributor of #4024) read six words of T3 on the scan, the rest is not compared. The page and its ledger entries were withdrawn on 24 Dec 2026.",
+  "fraction_read": 0.801,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of the four v2 readings (texts/reading_v2_T*.md) under the maintainer decision of 24 Dec 2026 (a word is sure only if sure on the frozen transcription or on an independent one; words resting on an AI agent's re-read of the scan are holes): sure words (27 + 21 + 83 + 24) of (34 + 23 + 112 + 27) cipher words = 155 of 196 (0.791), with Jefe, Juan, Atanasio and Ruvalcaba in T3 sure on the blind copy of issue #4024 (151, 0.770, before it). The 'en' supplied in T3 is not in the cipher and is not counted (with it as a hole: 151 of 197, 0.766). Before the decision: 159 of 197 (0.807); before the escalation pass: 149 of 198 (0.753).",
+  "fraction_read_source": "Strict count of the four v2 readings (texts/reading_v2_T*.md) under the maintainer decision of 24 Dec 2026 (a word is sure only if sure on the frozen transcription or on an independent one; words resting on an AI agent's re-read of the scan are holes): sure words (27 + 21 + 85 + 24) of (34 + 23 + 112 + 27) cipher words = 157 of 196 (0.801), with Jefe, Juan, Atanasio and Ruvalcaba in T3 sure on the blind copy of issue #4024 (151, 0.770, before it) and siete and Suárez on that copy and a person's reading of the scan (same issue). The 'en' supplied in T3 is not in the cipher and is not counted (with it as a hole: 151 of 197, 0.766). Before the decision: 159 of 197 (0.807); before the escalation pass: 149 of 198 (0.753).",
   "key_file": "key_K2.tsv",
   "texts": [
    {
@@ -457,22 +458,22 @@
     "decryption": "texts/decryption_v2_T3.txt",
     "reading": "texts/reading_v2_T3.md",
     "language": "es",
-    "summary": "How the officers of the 18th were distributed among the 17th, 23rd and 25th battalions and the military command, with their names; asks that they be paid like the garrison. 79 of 112 cipher words sure (24 Dec 2026 maintainer decision; the supplied 'en' is not counted).",
+    "summary": "How the officers of the 18th were distributed among the 17th, 23rd and 25th battalions and the military command, with their names; asks that they be paid like the garrison. 85 of 112 cipher words sure (26 Dec 2026; the supplied 'en' is not counted).",
     "translation": "texts/translation_v2_T3.md",
     "state": "read in part",
     "clear_markup": "⟨⟩",
     "cipher_words": 112,
-    "holes": 29,
-    "read_share": 0.705,
+    "holes": 27,
+    "read_share": 0.759,
     "reading_review": {
      "grade": "B",
      "by": "Claude agent (escalation pass of 24 Dec 2026, the session that wrote the v2 readings); not a person",
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-24",
-     "note": "Read as sentences against decryption_v2_T3.txt: coherent from end to end, every hole marked, hence B. 79 of 112 cipher words sure after the maintainer decision of 24 Dec 2026 (87 of 113 before). No person has read it."
+     "note": "Read as sentences against decryption_v2_T3.txt: coherent from end to end, every hole marked, hence B. 85 of 112 cipher words sure on 26 Dec 2026 (79 after the maintainer decision of 24 Dec 2026). No person has reviewed the sentences."
     },
-    "note": "Counted under the maintainer decision of 24 Dec 2026: Juan, ayudante, Antonio, Suárez, Agüero, capitán (before Juan Manuel), Jefe and Jacinto rest on an AI agent's re-read of the scan and are holes; 'en' before 'este estado' is not in the cipher and is not counted."
+    "note": "Counted under the maintainer decisions of 24 and 26 Dec 2026: ayudante, Antonio, Agüero, capitán (before Juan Manuel) and Jacinto are holes; Jefe and Juan are sure on the second copy of issue #4024, Suárez and siete on that copy and a person's reading; 'en' before 'este estado' is not in the cipher and is not counted."
    },
    {
     "doc": "9925-T4",
