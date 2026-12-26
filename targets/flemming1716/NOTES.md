@@ -308,6 +308,8 @@ What the letters say, in brief:
   Feldman"). Whether he read these letters is not known: his study that uses Loc. 695 ("Geneza konfederacji
   tarnogrodzkiej", Kwartalnik Historyczny 42, 1928) cites Manteuffel's memorial of May 1715 and Flemming to Werthern,
   1 Oct 1716, and no cipher.
+- **The project (Daniel Bourdeau), 19 Dec 2026, PR #2838** built key v2 and re-made the eight older readings with it. The
+  test, the two September letters and key v3 of 26 Dec 2026 (Andrew Beling, with AI agents) start from that key.
 - **Printed and online prior art searched, nothing found** (3-5 Dec 2026): Feldman's works of 1925-1935, the Poznań 1925
   congress volumes (vol. 1 via Polona, vol. 2 via the Wielkopolska Digital Library), Gierowski 1953, Kosińska 1999 and
   2012, Perłakowski, HathiTrust full-text phrase searches, Polish digital libraries; Anne-Simone Rous, "The Keys of
