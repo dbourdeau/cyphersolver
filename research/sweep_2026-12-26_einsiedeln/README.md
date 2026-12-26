@@ -53,7 +53,7 @@ the same day (`vetting_2026-12-26_einsiedeln`): 12332 is a catalogue entry, 1233
   Beccaria 1956 (inside search) and the CEMLM handlist: not listed. Not read: Wickersheimer 1966, Pertz's Archiv 8, Bruckner *Scriptoria* V.
 
 ## Third pass: the likeliest books paged in full
-Every written page viewed at 520 px a page, 15 to a sheet (`allpages.py`), odd spots enlarged (`crops.py`). The books were chosen by content (glosses, computus, medicine,
+Every written page viewed at 520 px a page, 15 to a sheet (`allpages.py`), odd spots enlarged (`crops.py`), and for the last six books in the table the flyleaves too (`flyleaves.py`). The books were chosen by content (glosses, computus, medicine,
 recipes, music, added notes) and age. **No new cipher.** Limit: a word or two in the vowel cipher among dense glosses can still be missed at this size.
 
 | Codex | What was seen |
@@ -74,6 +74,12 @@ recipes, music, added notes) and age. **No new cipher.** Limit: a word or two in
 | 172, pp. 1-216 | Isidore with Latin variants, commentary on Donatus. p. 3, foot: a word or two upside down, not read |
 | 339, pp. 1-319 | Priscian with long Greek quotations, Rufinus, Isidore. p. 140: faded capitals, only bits legible, not read. p. 319: the Greek alphabet (above) with Latin pen trials ("ab ascensam ... usque in" and a Greek abbreviation) |
 | 358, pp. 1-270 | Boethius, geometry, arithmetic and music. The sign tables pp. 223-225 and 252 are his Greek note signs. p. 147 Greek decree with a Latin gloss between the lines. p. 270 four Latin verses ("Est homo divisus per quinos denique sensus"). pp. 210, 211: one short upside-down word each, not read |
+| 236, pp. 1-148 | Rule of St Benedict with dense glosses between the lines, all plain Latin; martyrology with names of the dead in the margin; p. 108b number words over Roman numerals; Heinrich of Würzburg on the Roman curia |
+| 18, pp. 1-335 | Psalm commentary, sayings of the Desert Fathers. Margin notes are plain words cut over several lines. Pen trials pp. 332 (erased) and 333; p. 335 a litany with neumes |
+| 191, ff. 1-233, and flyleaves | Canons and papal letters. The upright margin signs are "NOTA" monograms; the boxed notes are plain Latin. f. 155r: the *Regula formatarum*, the known rule for proving a bishop's letter genuine by a sum of Greek letter-numbers (check total 99 = AMHN): a method, no worked letter with it. f. Ir pen verses; f. 233v kinds of years, with erased lines. No image exists for ff. 81, 203 and 204 |
+| 205, pp. 1-230 | Canons. p. 109 two lines of capitals are a plain Latin scribe's verse; neumes pp. 1, 8-9; p. 100 half erased |
+| 312, pp. 1-296 | Prudentius with dense Latin glosses and the edited vowel-cipher German ones. Upright letters pp. 98 and 249 copy or complete the verse beside them; p. 34 letters give the order of verses; pp. 128, 134 erased glosses |
+| 322, pp. 1-308 | Boethius with minute glosses, Life of St Wolfgang. p. 184 upside down "si deus est animus nobis" (Disticha Catonis). p. 186, foot: a row of neume shapes with a few upside-down letters beside it, not read, taken as pen trials. pp. 112, 158 erased or faded lines, not readable |
 
 The German glosses were not collated one by one against Steinmeyer-Sievers.
 
@@ -85,5 +91,5 @@ The German glosses were not collated one by one against Steinmeyer-Sievers.
 ## What is left
 - **Order the scan of Cod. 186 p. 313** (and pp. 34-35, 70-71, 171-172, 175-176, 179-180, 183-184, 204-206, the same medical additions).
 - Codd. 501-1318: Lang's catalogue (2009) is in print only and was not reached.
-- The inner leaves of the other 63 digitised books (16 are paged in full; in the rest only recipe, charm and note pages named in the catalogues were opened), and every codex not digitised except through Meier.
+- The inner leaves of the other 57 digitised books (22 are paged in full; in the rest only recipe, charm and note pages named in the catalogues were opened), and every codex not digitised except through Meier.
 - The charters themselves: only the regests were searched, no image was opened.
