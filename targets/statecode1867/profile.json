@@ -2328,10 +2328,10 @@
    "independent clear copy",
    "contemporary decipherment"
   ],
-  "fraction_read": 0.856,
+  "fraction_read": 0.857,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decode.py over the counted texts (states read and read in part) only: 749 of 875 cipher groups. The 18 explained texts are not in it. The figure is here because the profile asks for one; the counts per cable in cables.tsv are the result.",
+  "fraction_read_source": "decode.py over the counted texts (states read and read in part) only: 750 of 875 cipher groups (26 Dec 2026: one group settled by context; image alone 749). The 18 explained texts are not in it. The figure is here because the profile asks for one; the counts per cable in cables.tsv are the result.",
   "provenance": "mixed",
   "credits": [
    {
@@ -2527,12 +2527,14 @@
     "transcription": "ciphertext_seward_1867-10-24_sent.txt",
     "decryption": "decryption_seward_1867-10-24_sent.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "summary": "The vote is conceded; Seward asks for a report and whether an agent should go south.",
     "reading": "reading_seward_1867-10-24_sent.txt",
-    "read_share": 0.8,
+    "read_share": 0.867,
     "cipher_words": 15,
-    "holes": 3
+    "note": "26 Dec 2026: hqg (October) settled by context under Andrew Beling's rule: two blind readers allowed g or q for the second letter; of hgg, hqg, kgg, kqg only October makes sense. 13 of 15, read by the short-text floor (2 holes). Image alone: 12 of 15.",
+    "floor_used": true,
+    "holes": 2
    },
    {
     "doc": "yeaman_1867-10-26",
