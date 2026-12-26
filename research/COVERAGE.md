@@ -594,7 +594,12 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 ## BnF Hebrew manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_hebrew`)
 
 - **Swept at catalogue level:** Hébreu and Samaritain, through Zotenberg 1866 (full text, two scans) and 60-odd terms in Archives et manuscrits. **0 candidates.** The only running cipher named is Hébreu 881, 882 and 1294 (c. 1600), already `targets/hebreu881-882`; the "alphabet crypté" of Hébreu 603 ff. 124-126 is seven angel seals (images seen).
-- **Still unswept:** paging (openapi.bnf.fr gave HTTP 429 after about 25 images): Hébreu 633, 632, 326, 763, 394, 851, 1165, 1456 first, then colophons and flyleaves of the dated volumes; Hebrew-language terms. `bnf_am.py` drops hits grouped under one heading, so the 30 Nov Oriental sweep may have gaps.
+- **Still unswept:** paging (openapi.bnf.fr gave HTTP 429 after about 25 images): Hébreu 633, 632, 326, 763, 394, 851, 1165, 1456 first, then colophons and flyleaves of the dated volumes; Hebrew-language terms.
+
+## BnF Arabe, Persan and Turc: catalogue terms (30 Nov 2026, re-run 25 Dec 2026, `sweep_2026-11-30_bnf_oriental`)
+
+- **Swept at catalogue level:** 17 transliterated and French cipher terms in Archives et manuscrits. The first run lost hits grouped under one heading; the re-run with the fixed `bnf_am.py` reads every hit and adds 13 Oriental rows. **0 candidates**, one more alphabet lead (Arabe 2595 ff. 136v-148v).
+- **Still unswept:** paging of Arabe 2680 ff. 16-47 and Arabe 2716 ff. 151v-167 (letter science, like Arabe 2698, whose index entry does not name its cipher page); the shelfmarks in 17 Vajda index rows that the adapter drops by rule.
 
 ## BnF Latin manuscripts, 10th to 13th century (25 Dec 2026, `sweep_2026-12-25_bnf_latin_pilot`)
 
