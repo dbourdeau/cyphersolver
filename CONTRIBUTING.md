@@ -252,6 +252,18 @@ person writing the folder adds the finder's `new cipher` credit, and the maintai
 no such credit when those documents were already in DECODE, the catalogue, a lead or a target, or deciphered in print
 or on Cryptiana, before the lead (issue #969).
 
+### Your page
+
+Everyone credited has a page (`docs/people/<id>.html`, built by `docs/_people_pages.py`). You can choose what it shows, by an issue,
+a pull request on `contributors.json` or email. All of it is optional:
+
+- `highlights`: up to three targets to show first, each a folder name or `{"target": "folder", "why": "one sentence on why it
+  matters"}` (240 characters at most). Without it the page shows your highest-scoring readings.
+- `orcid`, `affiliation`, and `publications` (a list of `{"title", "url"}`).
+- `bio`: one sentence of at most 200 characters.
+
+Maintainers enter only what the person sent. `python tests/test_people.py` checks the fields.
+
 Results contributed from outside are marked as such and are kept out of the figures for the study of how language
 models perform against historical ciphers (`docs/_export_profiles.py` leaves out `contributed`, flags `mixed`).
 
