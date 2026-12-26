@@ -121,13 +121,13 @@
   {
    "date": "2026-12-26",
    "kind": "verification",
-   "what": "Collated typed and pencil witnesses across all 15 non-duplicated segments including Part 4 (alignment.tsv, 909 groups; adding 2-digit 33 end-padding alongside 4-digit 3333), produced fully marked Russian reading (reading_2026-12-26.md) and English translation (translation.md), and verified via docs/_replay.py moskva1920 --check: 279/398 words exact (70.1%; 2,490/2,641 letter-units exact = 94.3%), 117 marked, 0 unmarked (0.0%), 2 unread + 3 open-code holes.",
+   "what": "Collated typed and pencil witnesses across all 15 non-duplicated segments including Part 4 (alignment.tsv, 909 groups; adding 2-digit 33 end-padding alongside 4-digit 3333), produced fully marked Russian reading with sized holes (reading_2026-12-26.md) and English translation (translation.md), and verified via docs/_replay.py moskva1920 --check: 279/403 words exact (69.2%; 2,490/2,711 letter-units exact = 91.8%), 117 marked, 7 unread, 0 open codes, 0 unmarked (0.0%).",
    "result": "worked"
   },
   {
    "date": "2026-12-26",
    "kind": "control",
-   "what": "5,000-trial Monte Carlo controls on alignment.tsv (control.py, seed 20261226): shuffled 29-letter table scored by external Russian bigram LL gives obs -2.9278 vs null mean -3.9100 (sd 0.1546, z = 6.35, 0/5000 beats, p < 0.0002); random 6-digit additive pairs give obs 97.42% in-range 01-29 pairs vs null mean 29.38% (sd 13.46%, z = 5.06, 0/5000 beats, p < 0.0002).",
+   "what": "5,000-trial Monte Carlo controls on alignment.tsv (control.py, seed 20261226): shuffled 29-letter table scored by Russian unigram (Lyashevskaya & Sharov 2009) + hand-set common-bigram LL gives obs -2.9278 vs null mean -3.9100 (sd 0.1546, z = 6.35, 0/5000 beats, p < 0.0002); random 6-digit additive pairs give obs 97.42% in-range 01-29 pairs vs null mean 29.38% (sd 13.46%, z = 5.06, 0/5000 beats, p < 0.0002).",
    "result": "worked"
   }
  ],
@@ -141,7 +141,7 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.701005,
+  "fraction_read": 0.692308,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
   "fraction_read_source": "replay.json",
@@ -190,11 +190,11 @@
     "reading": "reading_2026-12-26.md",
     "translation": "translation.md",
     "state": "read in part",
-    "cipher_words": 398,
-    "holes": 119,
-    "read_share": 0.701005,
+    "cipher_words": 403,
+    "holes": 124,
+    "read_share": 0.692308,
     "summary": "Numbered order of the 14th Army (for the commander Yakir; Zorin, Terpilovsky, Adamovich, Vasilyev, Tsepinsky): UPVOSO, air fleet, armoured units, inspectorates, engineering, supply depots, workshops, technical trains, sanitary, veterinary and medical services, and army treasury disbanded or handed to the Kiev Military District, the Southwestern Front, and the field divisions.",
-    "note": "Key replay (docs/_replay.py moskva1920 --check) reproduces 279/398 words exactly (70.1%; 2,490/2,641 letter-units exact = 94.3%), 117 marked, 0 unmarked (0.0%), 2 unread + 3 open-code holes across all 15 collated segments (Part 4 + Parts 5-7). On Parts 5-7 alone, whole words rise from 198/287 (69.0%) in reading.txt to 200/262 (76.3%), with 77 additional whole words read in Part 4. Tarruck Wheeler's original reading.txt is preserved unchanged."
+    "note": "Key replay (docs/_replay.py moskva1920 --check) reproduces 279/403 words exact (69.2%; 2,490/2,711 letter-units exact = 91.8%), 117 marked, 7 unread (sized holes), 0 open codes, 0 unmarked (0.0%) across all 15 collated segments (Part 4 + Parts 5-7); replay.py strict token tally is 277/403 whole (68.7%), 119 marked, 7 unread. Like-for-like on Parts 5-7 without S5: 187/267 whole (70.0%, 29 unread) in reading.txt vs 200/264 whole (75.8%, 7 unread) here; including S5 (11/20 whole before vs 12/20 whole in P4d_S5 now): 198/287 (69.0%) vs 212/284 (74.6%). Part 4 outside S5 adds 65/119 genuinely new whole words (54.6%, 54 marked, 0 unread; 77/139 including the S5 overlap). Tarruck Wheeler's original reading.txt is preserved unchanged."
    }
   ],
   "key_file": "key.json",
@@ -202,7 +202,7 @@
    {
     "item": "Garbled and lost groups",
     "blocker": "workable",
-    "detail": "The pencil receptions of I.301.8.664 part 2 (including Part 4) are collated into alignment.tsv; those in part 1 pp. 127-136 are not yet transcribed and may resolve the 5 remaining short unread stretches and some bracketed letters."
+    "detail": "The pencil receptions of I.301.8.664 part 2 (including Part 4) are collated into alignment.tsv; those in part 1 pp. 127-136 are not yet transcribed and may resolve the 4 remaining unread stretches (7 estimated words) and some bracketed letters."
    }
   ]
  }

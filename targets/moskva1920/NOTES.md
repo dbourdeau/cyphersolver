@@ -1,6 +1,6 @@
 # Catalogue 12220 · 14th Army order of 23 December 1920, keyword МОСКВА
 
-Status: **read in part**. Key recovered by Tarruck Wheeler (issue #3606, PR #4003); full witness collation (Part 4 + Parts 5–7), marked Russian reading (`reading_2026-12-26.md`), English translation (`translation.md`), key replay (`replay.py`, `replay.json`, `replay.tsv`, `0.0%` unmarked), and 5,000-trial controls (`control.py`) completed on 26 December 2026 (`agp1p7`). Key replay reproduces **279 of 398 words exactly (70.1%)** and **2,490 of 2,641 letter-units exactly (94.3%)**, with 117 marked words, 0 unmarked differences, and 5 short unread stretches.
+Status: **read in part**. Key recovered by Tarruck Wheeler (issue #3606, PR #4003); full witness collation (Part 4 + Parts 5–7), marked Russian reading (`reading_2026-12-26.md`), English translation (`translation.md`), key replay (`replay.py`, `replay.json`, `replay.tsv`, `0.0%` unmarked), and 5,000-trial controls (`control.py`) completed on 26 December 2026 (`agp1p7`). Key replay reproduces **279 of 403 words exact (69.2%)** and **2,490 of 2,711 letter-units exact (91.8%)**, with 117 marked words, 7 unread words across 4 sized holes, 0 open codes, and 0 unmarked differences.
 
 ## The documents
 
@@ -46,7 +46,8 @@ the bureau's sheet 631/1 p. 80; 237821 and the keyword МОСКВА were found b
    other keywords (КУРСК, КУЗНЕЦ, ЗВЕЗДА, ЖУРНАЛ) stay at the mean.
 2. **5,000-trial Monte Carlo controls (`control.py`, 26 Dec 2026, seed 20261226)**:
    - *Shuffled-key control*: 5,000 random permutations of the 29-letter table on the 2,599 valid adjacent pairs of
-     `alignment.tsv`, scored with external Russian bigram log-likelihood: observed `-2.9278` vs null mean `-3.9100`,
+     `alignment.tsv`, scored with Russian unigram frequencies (Lyashevskaya & Sharov, 2009) combined with a hand-set
+     list of common Russian bigrams (`TOP_BI`): observed `-2.9278` vs null mean `-3.9100`,
      sd `0.1546`, max `-3.4161`, **`z = 6.35`**, `0/5000` beats (`p < 0.0002`).
    - *Random-additive control*: 5,000 random 6-digit additive pairs on the 886 full six-figure groups of `alignment.tsv`:
      observed `97.42%` in-range `01–29` pairs vs null mean `29.38%`, sd `13.46%`, max `83.33%`, **`z = 5.06`**,
@@ -67,14 +68,20 @@ In continuous order of its lettered/numbered clauses:
   3 and 5 (`S14`) -> `8)` Put order into effect by telegraph (`S10`) -> Signatures (`S15`).
 
 Tarruck Wheeler's original passages (`contributor_passages.md`) and marked reading (`reading.txt`, 198/287 whole words
-on Parts 5–7) are preserved unchanged. The 26 December 2026 edition (`reading_2026-12-26.md`, `translation.md`,
-`alignment.tsv`, `replay.py`) verifies cleanly under `docs/_replay.py moskva1920 --check`:
-- **All 15 segments (Part 4 + Parts 5–7)**: **279 / 398 words exact (70.1%)**, 117 marked, **0 unmarked (0.0%)**, 2 unread + 3 open-code holes (`2,490 / 2,641` letter-units exact = **94.3%**); strict token tally in `replay.py`: 277 whole, 119 marked, 5 unread holes across 401 tokens.
-- **Parts 5–7 alone (`S1`–`S4`, `S7`–`S8`, `S13`–`S15`)**: **200 / 262 tokens whole (76.3%)**, 57 marked, 5 unread holes (up from 198/287 = 69.0% whole, 57 marked, 32 unread in `reading.txt`), plus **77 additional whole words** read in Part 4.
+on Parts 5–7 including S5) are preserved unchanged. The 26 December 2026 edition (`reading_2026-12-26.md`,
+`translation.md`, `alignment.tsv`, `replay.py`) verifies cleanly under `docs/_replay.py moskva1920 --check`:
+- **All 15 segments (Part 4 + Parts 5–7, 403 words)**: **279 / 403 words exact (69.2%)**, 117 marked, **7 unread**, **0 open codes**, **0 unmarked (0.0%)** (`2,490 / 2,711` letter-units exact = **91.8%**, 193 marked, 28 unread, 0 open codes); strict token tally in `replay.py`: **277 / 403 whole (68.7%)**, 119 marked, 7 unread.
+- **Like-for-like comparison on Parts 5–7 (without S5)**: `reading.txt` (excluding S5's 20 words: 11 whole, 6 marked, 3 unread) had **187 / 267 whole (70.0%)**, 51 marked, 29 unread; `reading_2026-12-26.md` (`S1`–`S4`, `S7`–`S8`, `S13`, `S14`, `S10`, `S15`) has **200 / 264 whole (75.8%)**, 57 marked, 7 unread. Including S5's 20-word overlap (`12 / 20` whole, 8 marked, 0 unread inside `P4d_S5`), Parts 5–7 + S5 moves from **198 / 287 (69.0%, 32 unread)** to **212 / 284 (74.6%, 7 unread)**.
+- **Genuinely new Part 4 (outside S5)**: **65 / 119 whole (54.6%)**, 54 marked, 0 unread (plus 12 / 20 whole from the S5 overlap inside `P4d_S5`, making 77 / 139 whole in `P4a`–`P4e` total).
+- **Sized unread holes (7 estimated words across 4 stretches)**:
+  - `S1` `[… 3]`: `поиюначинжю·зчапа` (17 cipher letters, ≈ 3 words; extent unknown; replaces 4 `…` in `reading.txt`, while the earlier 1 `…` is now read as `е с[к]оба`).
+  - `S7` `[… 1]`: `???еволо` (8 cipher letters, ≈ 1 word, e.g. *полевого*).
+  - `S8` `[… 1]`: `иреор` (5 cipher letters at the truncated end of S8, ≈ 1 word; extent unknown).
+  - `S13` `[… 2]`: `ставасм` (7 cipher letters at the truncated start of S13, ≈ 2 words, matching `… …` in `reading.txt`; extent unknown).
 
 ## Remaining gaps
 
-- 5 short garbled/unread stretches and bracketed letters — blocker: workable; the pencil reception in CAW-WBH I.301.8.664/1 pp. 127-136 is a further witness, not yet transcribed.
+- 4 unread stretches (7 estimated words; extent unknown on `S1`, `S8`, `S13`) and bracketed letters — blocker: workable; the pencil reception in CAW-WBH I.301.8.664/1 pp. 127-136 is a further witness, not yet transcribed.
 
 ## Escalation
 

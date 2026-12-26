@@ -31,7 +31,7 @@ The servicing personnel of the remaining inspectorates…
 
 ### S1
 …by order of the Staff shall be turned to reinforcing the divisions.
-(f) (enciphered `е`) [Personnel subordinate to] the Directorate of the Army Chief Engineer (`nachinarm`) shall go to replenish the military-field construction works […] […].
+(f) (enciphered `е`) [Personnel subordinate to] the Directorate of the Army Chief Engineer (`nachinarm`) shall go to replenish the military-field construction works [… 3].
 (g) (enciphered `ж`) The army supply apparatus, including…
 
 ### S2
@@ -50,17 +50,17 @@ The personnel of the Army Sanitary Directorate are to be used by order of the Ar
 
 ### S7
 -torate of the Army Veterinary Department is to be disbanded by order of the Chief of the Veterinary Department; veterinary-medical personnel are to pass to the disposal of the District Veterinary Directorate (`okrvetupr`); the remaining personnel of the veterinary institution are to be turned by order of the Chief of the Veterinary Department to reinforcing the field divisions.
-(k) The Army Treasury is to conduct its monetary operations until 25 December of this year, after which it is to pass to the disposal of the Front Chief Field Treasurer (`glavpolkaznachey`) for disbandment; from 26 December of this year the Directorate of the Chief […] Treasurer will enter into direct relations with the divisional treasuries.
+(k) The Army Treasury is to conduct its monetary operations until 25 December of this year, after which it is to pass to the disposal of the Front Chief Field Treasurer (`glavpolkaznachey`) for disbandment; from 26 December of this year the Directorate of the Chief [… 1] Treasurer will enter into direct relations with the divisional treasuries.
 
 ### S8
-6) I reaffirm that all (personnel) freed by the disbandment of directorates and institutions […]
+6) I reaffirm that all (personnel) freed by the disbandment of directorates and institutions [… 1]
 
 ---
 
 ## Part 7 (typed `S13`, `S14`, `S10`, `S15`, CAW-WBH I.301.8.664/2 pp. 44–45, collated with repeats `S9`, `S11` and pencil pp. 6–7)
 
 ### S13
-[…] staff and Red Army men, as well as all equipment, must be turned to replenishing and reinforcing the field divisions and brigades.
+[… 2] staff and Red Army men, as well as all equipment, must be turned to replenishing and reinforcing the field divisions and brigades.
 
 ### S14
 7) Report execution of points 3 and 5 within the deadlines prescribed for them.

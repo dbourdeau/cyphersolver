@@ -3,8 +3,9 @@
 
 Two independent null distributions (5,000 trials each, deterministic seed 20261226):
   1. Shuffled-key control: random permutations of the 29-letter cipher table (pairs 01-29)
-     applied to the observed in-range pair sequence of alignment.tsv, scored by external
-     standard Russian letter-bigram log-likelihood.
+     applied to the observed in-range pair sequence of alignment.tsv, scored by a Russian
+     letter-bigram log-likelihood model (Lyashevskaya & Sharov 2009 unigram frequencies
+     combined with a hand-set list of common Russian bigrams).
   2. Random-additive control: random 6-digit additive pairs (a1, a2) mod 1,000,000 applied
      to the 909 six-figure groups of alignment.tsv with the fixed МОСКВА table, scored by
      in-range pair fraction (01-29) and Russian bigram log-likelihood.
@@ -28,7 +29,8 @@ RU_UNI = {
     'ш': 0.0073, 'ю': 0.0064, 'ц': 0.0048, 'щ': 0.0036, 'ф': 0.0026,
 }
 
-# High-frequency standard Russian bigrams (external literary weights; smooth fallback to unigram product)
+# Hand-set multiplier list for common Russian bigrams (not derived from a specific corpus;
+# combined with RU_UNI above as a simple prior for the shuffled-key control).
 TOP_BI = {
     'ст': 4.0, 'но': 3.5, 'то': 3.5, 'на': 3.5, 'ен': 3.5, 'ов': 3.5, 'ни': 3.3, 'ра': 3.2,
     'во': 3.0, 'ко': 3.0, 'ро': 3.0, 'ан': 3.0, 'по': 3.0, 'ер': 2.8, 'ос': 2.8, 'ор': 2.8,
@@ -37,7 +39,7 @@ TOP_BI = {
     'ва': 2.5, 'ло': 2.4, 'од': 2.4, 'ис': 2.4, 'ле': 2.4, 'ет': 2.4, 'ри': 2.4, 'ия': 2.4,
     'ть': 3.5, 'ие': 2.6, 'ии': 2.6, 'ск': 2.5, 'ми': 2.3, 'ар': 2.3, 'да': 2.3, 'ве': 2.3,
     'ла': 2.3, 'ол': 2.3, 'па': 2.2, 'ме': 2.2, 'ти': 2.2, 'си': 2.2, 'со': 2.2, 'до': 2.2,
-    'ви': 2.2, 'ди': 2.2, 'ны': 2.2, 'ны': 2.2, 'ес': 2.2, 'он': 2.2, 'об': 2.2, 'им': 2.2,
+    'ви': 2.2, 'ди': 2.2, 'ны': 2.2, 'ес': 2.2, 'он': 2.2, 'об': 2.2, 'им': 2.2,
 }
 
 def build_log_matrix(alpha):
@@ -139,7 +141,7 @@ def main():
     beats_ir = sum(1 for x in null_ir if x >= obs_inrange)
 
     print(f'=== moskva1920 Monte Carlo Controls ({TRIALS} trials, seed={SEED}) ===')
-    print(f'1. Shuffled-key control ({n_trans} valid adjacent pairs, external Russian bigram LL):')
+    print(f'1. Shuffled-key control ({n_trans} valid adjacent pairs, Russian unigram + hand-set bigram LL):')
     print(f'   observed = {obs_ll:.4f}')
     print(f'   null mean = {mean_ll:.4f}, sd = {sd_ll:.4f}, max = {max(null_ll):.4f}')
     print(f'   z = {z_ll:.2f}, beats = {beats_ll}/{TRIALS} (p < {1/TRIALS:.4f})')

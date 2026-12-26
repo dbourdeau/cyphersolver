@@ -87,17 +87,34 @@ def mechanical():
                 if ch in C2L:
                     units.append((u, C2L[ch]))
                 else:
-                    units.append((u + 'a', None))
-                    units.append((u + 'b', None))
+                    # Damaged / out-of-range (>29) pair: emit width-2 hole placeholder '##'
+                    # (non-None so docs/_replay.py counts it as unread/damaged, not an open code).
+                    units.append((u, '##'))
         out.append((seg, [units]))
     return out
 
+HOLE_RE = re.compile(r'\[\s*(?:\.\.+|…)(?:\s+(\d+))?\s*\]')
+
+def tokenize_reading_line(line):
+    """Split a marked reading line into word tokens, preserving sized holes '[… N]' as single items."""
+    out = []
+    pos = 0
+    for m in HOLE_RE.finditer(line):
+        for tok in line[pos:m.start()].split():
+            out.append((tok, 1))
+        n = int(m.group(1)) if m.group(1) else 1
+        out.append(('[…]', n))
+        pos = m.end()
+    for tok in line[pos:].split():
+        out.append((tok, 1))
+    return out
+
 def encode_marked_line(line):
-    """Convert a marked Russian reading line into the 2-letter ASCII transport while keeping [ ] and […] intact."""
+    """Convert a marked Russian reading line into the 2-letter ASCII transport while keeping [ ] and sized [… N] intact."""
     tokens = []
-    for tok in line.split():
-        if tok in ('[…]', '[...]', '…'):
-            tokens.append('[…]')
+    for tok, n in tokenize_reading_line(line):
+        if tok == '[…]':
+            tokens.extend(['[…]'] * n)
             continue
         buf = []
         for ch in tok:
@@ -131,9 +148,9 @@ def count_words():
     def tally(segs):
         whole = marked = unread = 0
         for s in segs:
-            for tok in raw[s].split():
-                if tok in ('[…]', '[...]', '…'):
-                    unread += 1
+            for tok, n in tokenize_reading_line(raw[s]):
+                if tok == '[…]':
+                    unread += n
                 elif '[' in tok or ']' in tok:
                     marked += 1
                 else:
@@ -141,8 +158,8 @@ def count_words():
         return whole, marked, unread
     w_all, m_all, u_all = tally(list(raw.keys()))
     w_p57, m_p57, u_p57 = tally([s for s in raw if s in p57_segs])
-    print(f'All 15 segments (Part 4 + Parts 5-7): {w_all+m_all+u_all} tokens -> {w_all} whole ({100*w_all/(w_all+m_all+u_all):.1f}%), {m_all} marked, {u_all} unread holes')
-    print(f'Parts 5-7 only (S1-S4, S7-S8, S13-S15): {w_p57+m_p57+u_p57} tokens -> {w_p57} whole ({100*w_p57/(w_p57+m_p57+u_p57):.1f}%), {m_p57} marked, {u_p57} unread holes')
+    print(f'All 15 segments (Part 4 + Parts 5-7): {w_all+m_all+u_all} words -> {w_all} whole ({100*w_all/(w_all+m_all+u_all):.1f}%), {m_all} marked, {u_all} unread')
+    print(f'Parts 5-7 without S5 (S1-S4, S7-S8, S13-S15): {w_p57+m_p57+u_p57} words -> {w_p57} whole ({100*w_p57/(w_p57+m_p57+u_p57):.1f}%), {m_p57} marked, {u_p57} unread')
 
 if __name__ == '__main__':
     rows = verify_sources()
