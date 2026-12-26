@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "grasse1779",
+ "title": "Grasse and Bouillé, 31 March 1779: the war plan for the French West Indies in the cipher of 1777, read in part",
+ "documents": [
+  {
+   "id": "anom-c8a-76-f191",
+   "read": "read in part",
+   "shelfmark": "ANOM, COL C8 A 76, fol. 191 (images 0300-0308)",
+   "date": "31 March 1779",
+   "year": 1779,
+   "country": "France",
+   "route": "Martinique -> Versailles",
+   "places": {
+    "from": "Martinique",
+    "to": "Versailles"
+   },
+   "language": "French",
+   "pages": 9,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the images. The same memorandum is on fol. 196 of the volume in another code (targets/grassebouille1779)."
+   },
+   "length": {
+    "tokens": 2367,
+    "unit": "code groups",
+    "measured": true,
+    "file": "f191_codeM_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IREL images (ANOM)",
+    "image_quality": "good",
+    "notes": "Running text (images 0300-0304) and tables (0304-0308)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numerical syllabary/nomenclator of about 850 numbers, the \"cipher of 1777\"",
+  "symbol_kind": "digits",
+  "distinct_symbols": 359,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment on the images; web searches of 28 Oct and 26 Dec 2026 negative; contributor checked the AN Marine B4, BnF and ANOM inventories on 14 Nov 2026. Printed editions not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "first_date": "2026-10-28",
+  "last_date": "2026-12-26",
+  "human_role": "Brice Dudout set the rules (frozen key before validation, held-out check fixed in advance, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Claude Sonnet 5.6 (Anthropic), recount of 26 Dec 2026"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-10-28",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "K2, 267 values from dispatches of 1778 deciphered between the lines (ANOM C8 A 77 fols. 31 and 43); tested on the held-out page fol. 31 image 0052: words 0.775, characters 0.708.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-10-28",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "K4 = K2 + 81 values from the numbers and sums of the tables of fol. 191; same page: words 0.859, characters 0.790.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-10-28",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "K6 = K4 + 56 values from aligning fol. 191 with the reading of fol. 196; third test on the same page: words 0.887, characters 0.872, 200 shuffled keys at most 0.028 / 0.185. Passed, but the analyst knew the missing values from the earlier tries; without three of them words about 0.845.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-28",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Text and tables read; 1,243 of 1,326 words certain by the count of that day.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Split from grassebouille1779. Recount under the rule of 19 Nov 2026: 20 idem and 3 etc. in clear left out, {octobre} and {intelligences} (numbers without a value) moved to probable: 1,218 of 1,303 = 0.935. 46 groups of the leaf have no value in the published key.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Values taken from deciphered dispatches of 1778 in the same code, from the sums of the leaf's own tables and from the same memorandum in another cipher (fol. 196).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9348,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Words written in cipher, sure words only, f191_codeM_reading.txt (26 Dec 2026): 1,218 of 1,303; 38 probable, 20 restored, 27 unresolved.",
+  "first_break": "unknown",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-10-28",
+   "verdict": "weak",
+   "notes": "Third test on the same held-out page; not independent. See NOTES.md."
+  },
+  "gaps": [
+   {
+    "item": "27 unresolved words",
+    "blocker": "workable",
+    "detail": "mostly numbers met once"
+   },
+   {
+    "item": "38 probable and 20 restored words",
+    "blocker": "workable"
+   },
+   {
+    "item": "independent held-out test of K6",
+    "blocker": "no-key-material"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "fol. 191 transcribed, key rebuilt and text read, with AI agents",
+    "date": "2026-10-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "anom-c8a-76-f191",
+    "label": "Grasse and Bouillé, the plan of 31 March 1779 in the cipher of 1777",
+    "transcription": "f191_codeM_transcription.txt",
+    "decryption": "f191_codeM_reading.txt",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Duplicate of the memorandum on a small mobile squadron based at Martinique, with the returns of troops, artillery and ships.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "date": "2026-11-02",
+     "note": "Carried over from the review recorded on grassebouille1779 before the split: fol. 191 (cipher of 1777, code M, key K6) 1,299 of 1,326 words (98.0%); K6 validated with caveats. It predates the recount of 26 Dec 2026."
+    },
+    "read_share": 0.9348,
+    "cipher_words": 1303,
+    "holes": 85
+   }
+  ],
+  "key_file": "key_codeM_K6.tsv",
+  "provenance": "contributed"
+ }
+}

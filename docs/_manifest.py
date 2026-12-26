@@ -4990,6 +4990,11 @@ PAGES = [
          blurb='Two reports of the governor of French Guiana, of 19 July and 29 August 1779, lie in the archive with no decipherment. Brice Dudout aligned a key on two letters of the same series that survive with their clear text, and had it extended from context; the frozen key passed one weak held-out test (0.703 against 0.644). With certain values 2,384 of the 3,404 cipher words are read (70%). The governor reports a convoy badly fitted out and plans the defence of Cayenne island against a landing.',
          quote='&ldquo;mais nous n&rsquo;auons pas de pareilles troupes&rdquo;',
          rights='Letters: Archives nationales d&rsquo;outre-mer, COL C14 51; reading by Brice Dudout, Europe chiffr&eacute;e'),
+    dict(slug='grassebouille1779', label='Grasse &amp; Bouill&eacute; 1779', year='1779', y=1779.6, place='Martinique &rarr; Versailles', st='partial', stt='read in part',
+         title='Grasse and Bouill&eacute;, 4 August 1779: an enciphered war plan for the West Indies',
+         blurb='A memorandum written wholly in Bouill&eacute;&rsquo;s numerical code proposes a small squadron at Martinique to guard the French islands and attack the British ones. A key extended from pairs of cipher and clear text and tested on a further memorandum gives 1,158 of 1,223 words as sure; the rest is marked.',
+         quote='&laquo;&nbsp;Cette escadre et ces troupes, peu consid&eacute;rables, pourront cependant op&eacute;rer de grandes choses&nbsp;&raquo;',
+         rights='Archives nationales d&rsquo;outre-mer, COL C8 A 76; no image reproduced'),
     dict(slug='bouille1780', label='Bouill&eacute; to the Navy, March 1780', year='1780', y=1780.25, place='Martinique &rarr; Versailles', st='solved', stt='known key applied',
          title='Bouill&eacute; to the minister of the Navy, 29 March 1780: the missed stroke at St Kitts',
          blurb='Two cipher passages of the governor general&rsquo;s letter no. 398, with a ciphered postscript of 11 April. A modern archivist&rsquo;s translation is bound with the letter; AI agents run by Brice Dudout transcribed the 363 numbers and checked them against it with the frozen key K8 of Bouill&eacute;&rsquo;s code: 0.9483 of characters agree, against at most 0.2550 for 200 shuffled keys. Guichen had refused Bouill&eacute; the ships to take St Kitts.',
@@ -7386,6 +7391,7 @@ IMAGES['damas1787'] = None
 IMAGES['bouille1778'] = None
 IMAGES['aragon1676'] = ('aragon1676_lead.jpg', 'Left page of p. 0496: six lines of cipher, with the contemporary decipherment in the margin', 'Biblioteca Nacional de Espa&ntilde;a, Mss/2043, PDF view 0496, via BNE Digital (BDH)')
 IMAGES['bouille1780'] = None
+IMAGES['grassebouille1779'] = None
 IMAGES['martinique1778'] = ('martinique1778_lead.jpg', 'The opening of Bouill&eacute;&rsquo;s letter of 24 May 1780 (no. 415): the clear words J&rsquo;ai l&rsquo;honneur de vous envoyer, then the dotted code numbers', 'Archives nationales d&rsquo;outre-mer, COL C8 A 79 f. 70, via recherche-anom.culture.gouv.fr')
 IMAGES['partyet1721'] = None
 IMAGES['genes1638'] = None

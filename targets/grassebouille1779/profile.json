@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "grassebouille1779",
- "title": "Grasse and Bouillé 1779: an enciphered war plan for the defence of the French West Indies read",
+ "title": "Grasse and Bouillé, 4 August 1779: an enciphered war plan for the defence of the French West Indies, in Bouillé's code",
  "documents": [
   {
    "id": "anom-c8a-76-f196",
@@ -25,7 +25,7 @@
     "source": "IREL record: \"Autre chiffre préparé par MM. de Bouillé et de Grasse\" (no summary); no gloss, no contemporary decipherment found."
    },
    "length": {
-    "tokens": 2292,
+    "tokens": 2284,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -46,7 +46,7 @@
   ],
   "summary": "Numerical syllabary/nomenclator of about 850 numbers, homophones, code names for islands",
   "symbol_kind": "digits",
-  "distinct_symbols": 390,
+  "distinct_symbols": 360,
   "diacritics": {
    "used": false
   },
@@ -62,7 +62,7 @@
    ]
   },
   "nulls": {
-   "present": false
+   "present": true
   },
   "key_order": "random",
   "word_division": "none"
@@ -125,9 +125,36 @@
    "what": "Tables read and checked by their sums; seven gaps of the text restored from the isologue C8 A 76 f. 191 (same memorandum, 31 Mar 1779, other cipher).",
    "result": "worked"
   },
-  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), from the reading's own count for fol. 196: 1,194 of 1,266 (0.943); class read -> read in part.", "result": "partial"},
-  {"date": "2026-12-16", "kind": "key from source", "technique": ["plaintext matching"], "what": "Brice Dudout (issue #2511, Part A): fol. 144 glosses (martinique1778 pairs1779_f144_p3.txt) give 501 = occasions (image 0242) and 396 = avant (image 0245; also retard, image 0240): 'si les occasions sont [favor]ables' replaces the restored [vents], and avantageux becomes sure; 'elle opérera' (234 = opi, unglossed) moves to probable. Before 1,194/1,266 = 0.943, after 1,195/1,266 = 0.944; still read in part (1,203 needed). Part B (22 restored words read in the code M isologue, fol. 191; would give 1,217 = 0.961) not counted, pending a maintainer decision. Glosses checked at review in the martinique1778 pairs file; images not re-opened. Not a measurement.", "result": "partial"},
-  {"date": "2026-12-24", "kind": "key from source", "technique": ["plaintext matching"], "what": "Brice Dudout, with Claude agents: 534 = mouvement(s) and 401 = Europe from two cipher/clear pairs of the time (ANOM C8 A 81 f. 97-99 and f. 104-107): three restored words become sure; décapée (361.102.449.162) read with the K8 values already in decryption.txt, one word in place of three unresolved. 1,195 of 1,266 -> 1,199 of 1,264 = 0.9486; still read in part (1,201 needed). Six more words rest on modern transcriptions only (441, 574, 818) and are not counted; with them 1,205 of 1,264 = 0.9533. Numbers, clear text and alignment read by three fresh model readers under a rule hashed first; {profitant} failed that rule and stays probable.", "result": "partial"}
+  {
+   "date": "2026-11-18",
+   "kind": "verification",
+   "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), from the reading's own count for fol. 196: 1,194 of 1,266 (0.943); class read -> read in part.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Brice Dudout (issue #2511, Part A): fol. 144 glosses (martinique1778 pairs1779_f144_p3.txt) give 501 = occasions (image 0242) and 396 = avant (image 0245; also retard, image 0240): 'si les occasions sont [favor]ables' replaces the restored [vents], and avantageux becomes sure; 'elle opérera' (234 = opi, unglossed) moves to probable. Before 1,194/1,266 = 0.943, after 1,195/1,266 = 0.944; still read in part (1,203 needed). Part B (22 restored words read in the code M isologue, fol. 191; would give 1,217 = 0.961) not counted, pending a maintainer decision. Glosses checked at review in the martinique1778 pairs file; images not re-opened. Not a measurement.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Brice Dudout, with Claude agents: 534 = mouvement(s) and 401 = Europe from two cipher/clear pairs of the time (ANOM C8 A 81 f. 97-99 and f. 104-107): three restored words become sure; décapée (361.102.449.162) read with the K8 values already in decryption.txt, one word in place of three unresolved. 1,195 of 1,266 -> 1,199 of 1,264 = 0.9486; still read in part (1,201 needed). Six more words rest on modern transcriptions only (441, 574, 818) and are not counted; with them 1,205 of 1,264 = 0.9533. Numbers, clear text and alignment read by three fresh model readers under a rule hashed first; {profitant} failed that rule and stays probable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "fol. 191 (another cipher) split into targets/grasse1779. Recount of fol. 196: 1,158 of 1,223 sure from reading.md (earlier counts counted a partly restored word twice); one unvalued number (157, after concertés) that the reading had dropped is now shown as unresolved: 1,199 of 1,265 = 0.948. K7 held-out score repeated on the contributor's files with the same figures (0.825 words, 0.889 characters; 200 shuffled keys at most 0.149 / 0.089).",
+   "result": "partial"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -138,10 +165,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9486,
+  "fraction_read": 0.9469,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (24 Dec 2026, NOTES): fol. 196, 1,199 of 1,264 (text 764 of 792, tables 435 of 472); 12 probable, 42 restored and 11 unresolved are holes; one word now stands for three unresolved numbers. Earlier, 16 Dec 2026, issue #2511: fol. 196, 1,195 of 1,266 cipher words certain (text 760 of 794, tables 435 of 472); 12 probable, 45 restored and 14 unresolved are holes. 18 Nov 2026: 1,194 (text 759); 501 = occasions and 396 = avant from the fol. 144 glosses, opérera moved to probable. Before: 1,252 of 1,266 (0.989).",
-  "first_break": true,
+  "fraction_read_source": "Cipher words only, sure words only (26 Dec 2026, reading.md): 1,158 of 1,223; 12 probable, 41 restored and 12 unresolved are holes; a partly marked word counts once, with its mark. Cipher words only, sure words only (24 Dec 2026, NOTES): fol. 196, 1,199 of 1,264 (text 764 of 792, tables 435 of 472); 12 probable, 41 restored and 11 unresolved are holes; one word now stands for three unresolved numbers. Earlier, 16 Dec 2026, issue #2511: fol. 196, 1,195 of 1,266 cipher words certain (text 760 of 794, tables 435 of 472); 12 probable, 45 restored and 14 unresolved are holes. 18 Nov 2026: 1,194 (text 759); 501 = occasions and 396 = avant from the fol. 144 glosses, opérera moved to probable. Before: 1,252 of 1,266 (0.989).",
+  "first_break": "unknown",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -174,20 +201,33 @@
     "translation": "translation.md",
     "language": "fr",
     "state": "read in part",
-    "summary": "A small mobile squadron (8 ships, 2,500 men) based at Martinique to guard the islands in winter and strike the British elsewhere, from Florida to Newfoundland; Bouillé to command on land, Grasse at sea.",
+    "summary": "A small mobile squadron (8 ships, 2,500 men) based at Martinique to guard the islands in winter and strike the British elsewhere, from Florida to Newfoundland; Bouillé to command on land, especially if Grasse commands at sea.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
      "date": "2026-11-02",
      "note": "Read as sentences: fol. 196 (Bouillé's code of 25 Apr 1778, key K7) 1,252 of 1,266 words read in their sense (98.9%; 14 unresolved), the four enciphered tables checked by their sums; fol. 191 (cipher of 1777, code M, key K6) 1,299 of 1,326 words (98.0%). K7 validated on a held-out page (words 0.825, characters 0.889; controls at most 0.149); K6 validated with caveats stated in NOTES.md. Grade B rather than A because the word score of K7 on the held-out page is below 0.85."
     },
-    "read_share": 0.9486,
-    "cipher_words": 1264,
+    "read_share": 0.9469,
+    "cipher_words": 1223,
     "holes": 65,
-    "note": "24 Dec 2026: 1,199 of 1,264 (94.86%), two words short of the bar; the reading_review is of 2 Nov 2026 and predates this count. 16 Dec 2026: 1,195 of 1,266 (94.4%; text 760/794 = 95.7%, tables 435/472 = 92.2%), issue #2511 Part A. 18 Nov 2026, cipher words only, sure words only: fol. 196 text and tables, 1,194 of 1,266 words certain (94.3%; text 759/794 = 95.6%, tables 435/472 = 92.2%). Before 0.989."
+    "note": "26 Dec 2026: 1,158 of 1,223 (94.7%): a partly restored word is no longer counted twice; one unvalued group now shown; the K6 caveats cited by the review are now in targets/grasse1779/NOTES.md. 24 Dec 2026: 1,199 of 1,264 (94.86%), two words short of the bar; the reading_review is of 2 Nov 2026 and predates this count. 16 Dec 2026: 1,195 of 1,266 (94.4%; text 760/794 = 95.7%, tables 435/472 = 92.2%), issue #2511 Part A. 18 Nov 2026, cipher words only, sure words only: fol. 196 text and tables, 1,194 of 1,266 words certain (94.3%; text 759/794 = 95.6%, tables 435/472 = 92.2%). Before 0.989."
    }
   ],
   "key_file": "key.tsv",
-  "provenance": "contributed"
+  "provenance": "contributed",
+  "key_evidence": "Values from glossed letters of 1779-1780 and cipher/plain pairs of 1780-1782 in the same code; K7 frozen and scored on a held-out memorandum of 14 Sept 1781 against its decipherment of the time (words 0.825, characters 0.889; 200 shuffled keys at most 0.149 / 0.089).",
+  "gaps": [
+   {
+    "item": "12 unresolved words (ten places in the running text and tables)",
+    "blocker": "workable",
+    "detail": "numbers without a value in K8"
+   },
+   {
+    "item": "41 restored and 12 probable words",
+    "blocker": "workable",
+    "detail": "further clear/cipher pairs; 22 of the restored words are read in the other cipher of fol. 191"
+   }
+  ]
  }
 }
