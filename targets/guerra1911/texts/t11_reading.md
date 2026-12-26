@@ -1,0 +1,5 @@
+# 20 June 1911, no. 29, urgent, XI/481.5/67, part 1, PDF pp. 140 and 141
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added.
+
+Enterado mensaje en clave ⟦con observaciones del General Gordillo⟧ {Escudero}. Según datos oficiales y los que arroja la carta geográfica, también oficial, formada por la Secretaría de Fomento, año de 1910, ⟦son inexactos los que se han⟧ suministrado ⟦al General Gordillo Escudero⟧, pues consta ⟦por aquellos datos oficiales⟧ que el camino ⟦para⟧ {Mexicali} ⟦y de este punto a Tijuana, aunque difícil,⟧ es practicable, ⟦pues tropas del Octavo⟧ {Batallón} ⟦lo han transitado. Según la carta citada, de Mexicali a Jacuin hay⟧ setenta y seis kilómetros ⟦y de este a Tijuana⟧ sesenta y cuatro kilómetros, ⟦siguiendo la línea divisoria⟧. Para evitar otras dificultades, ⟦en lugar de una batería de batalla⟧ provéalo Ud. ⟦de⟧ {una} ⟦de montaña, además de la sección que ya está ordenada⟧. Por orden superior ⟦reitero la de que no se cambie el itinerario⟧ indicado y que se procure ⟦vencer las dificultades que se presenten⟧, y sobre todo que no ⟦se demore más la salida⟧.
