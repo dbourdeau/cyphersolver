@@ -1,6 +1,6 @@
-# Marcellus de Swart at St Petersburg, 1747 to 1750: four letters and two resolutions in one numbered code
+# Marcellus de Swart at St Petersburg and Moscow, 1747 to 1750: six letters and two resolutions in one numbered code
 
-Status: read. **All six were already deciphered at the time**: a clear copy of each was kept in The Hague. The code book itself survives as well, and
+Status: read, except the passage of 24 July 1749, which is read in part. **All eight were already deciphered at the time**: a clear copy of each was kept in The Hague. The code book itself survives as well, and
 the readings here are made from it.
 
 **Result.** Marcellus de Swart was the Dutch envoy in Russia. He and the government in The Hague wrote to each other in this code:
@@ -11,11 +11,13 @@ the readings here are made from it.
 | States General, 24 May 1748 | 925 | 454 of 474 (0.958) | He is to give the Empress Elizabeth the preliminary articles of peace and ask her to press Vienna to accede |
 | De Swart, 4 June 1748 | 340 | 213 of 219 (0.973) | The peace is unwelcome in St Petersburg because it guarantees Prussia's possessions. Russia will not join in that guarantee and blames Britain |
 | De Swart, 1 October 1748 | 543 | 362 of 370 (0.978) | Who pays for moving the sick of the Russian corps, and for straw for its horses. The convention, he says, promises chopped straw as fodder and nothing more |
+| De Swart, Moscow, 27 March 1749 (added 26 Dec 2026) | 336 | 228 of 235 (0.970) | Russia asks Saxony to acknowledge the casus foederis and send the 8,000 men of the alliance if Sweden restores royal sovereignty when its king dies. De Swart expects little from Dresden |
+| De Swart, Moscow, 24 July 1749, passage (added 26 Dec 2026) | 128 | 97 of about 110 (0.88), **read in part** | The Russian letters of recall are aimed at Livonian and Estonian subjects in French, Swedish and Prussian service. He will ask express leave for the officers in Dutch service |
 | De Swart, 21 February 1750 | 746 | 522 of 529 (0.987) | Vienna and Dresden support Russia's proposal to Sweden, but Dresden avoids the guarantee of the Swedish succession. Both are annoyed that Denmark was told first |
 | States General, 6 July 1750 | 234 | 155 of 157 (0.987) | He is to plead for the release of the Duke of Courland, whom Russia held |
-| **all six** | **3341** | **2084 of 2130 (0.978)** | |
+| **all eight** | **3805** | **2409 of about 2475 (0.973)** | |
 
-Six of these words have one wrong figure, corrected by the README's rule for one-digit slips. Without them it is 2078 words (0.976), and every letter still passes 0.95.
+Six of these words have one wrong figure, corrected by the README's rule for one-digit slips. Without them it is 2403 words (0.971), and every document but that of 24 July 1749 still passes 0.95. That passage has 101 words on the image, 97 of them read; about nine more are lost with the head of a leaf and count as holes. `count.py` counts only the words on the images (2409 of 2466).
 
 ## How the cipher works
 
@@ -65,6 +67,8 @@ This one is:
   ([Treaty of Aix-la-Chapelle](https://en.wikipedia.org/wiki/Treaty_of_Aix-la-Chapelle_%281748%29), which names only Britain; the letter of 26 December 1747 shows that the Republic had to ratify too). That letter is about the start of the march.
 - France, Britain and the Republic signed preliminary articles on 30 April 1748. They guaranteed Silesia to Prussia (same page). De Swart was told to present them in Russia, and his letter of 4 June 1748 reports how they were taken.
 - The Chancellor is [Alexey Bestuzhev-Ryumin](https://en.wikipedia.org/wiki/Alexey_Bestuzhev-Ryumin), grand chancellor since 1744.
+- The letter of 27 March 1749 reports a Russian memorandum to Saxony on the Swedish succession. Russia feared that at the death of King Frederick I the party allied with France and Prussia would restore royal sovereignty, against the oath of the successor Adolf Frederick; Russia asked its allies, Saxony among them, to declare the casus foederis. *Funke* is the Saxon legation counsellor in Russia, as the letter says. The clear copy leaves out the words *op de frontieren in Finland* that the cipher has. Background: [Frederick I of Sweden](https://en.wikipedia.org/wiki/Frederick_I_of_Sweden) (died 1751) and [Adolf Frederick](https://en.wikipedia.org/wiki/Adolf_Frederick,_King_of_Sweden), successor since 1743; the Russian position is De Swart's report.
+- The letter of 24 July 1749 is about the Russian letters of recall (*avocatorien*) for subjects in foreign service, and the officers from Livonia and Estonia in Dutch service; a note of Bestuzhev of 16 September 1749 in the same folder (scan 19, in clear French) grants the seven officers leave to stay.
 - The letter of February 1750 is about a Russian proposal for a convention with Sweden. *Panin* is [Nikita Panin](https://en.wikipedia.org/wiki/Nikita_Ivanovich_Panin), Russian minister at Stockholm from 1748. *Bernes* is the envoy of Vienna at St Petersburg, as the letter itself shows.
 - De Swart asked for a new cipher on 9 December 1747, because "Goldbach" was deciphering letters in St Petersburg (Nationaal Archief 1.10.29 inv. 3960, scans 22 right and 23 left; that letter is in his older code and is not part of this folder). The oldest letter in this
   code that we know is dated 17 days later. That the complaint led to the change is a guess, and a letter of 20 April 1748 still has the older code.
@@ -80,6 +84,8 @@ A phrase with one number (*haer hoog mogende*) is one word. A word that the numb
 | 24 May 1748 | 474 | 454 | 10 | 284 (0.599) |
 | 4 June 1748 | 219 | 213 | 5 | 161 (0.735) |
 | 1 Oct 1748 | 370 | 362 | 9 | 249 (0.673) |
+| 27 Mar 1749 | 235 | 228 | 5 | 164 (0.698) |
+| 24 Jul 1749 | 101 | 97 | 3 | 69 (0.683) |
 | 21 Feb 1750 | 529 | 522 | 12 | 397 (0.750) |
 | 6 July 1750 | 157 | 155 | 8 | 110 (0.701) |
 
@@ -141,6 +147,8 @@ Nationaal Archief, The Hague; open scans on the archive's site. No images are in
 | 24 May 1748 | 1.01.02 inv. 4393, scans 208 right to 210 left | 1.01.02 inv. 4703, scans 374 left to 376 left |
 | 4 June 1748 | 1.10.29 inv. 4010, scans 14 right, 15 left | same, 15 right, 16 left |
 | 1 October 1748 | 1.10.29 inv. 4010, scans 22 right (clear), 23 left, 27 right | same, 23 right, 24 left, 26 right |
+| 27 March 1749 | 1.10.29 inv. 4041, scans 8 right, 9 left | same, 7 right, 8 left ("Ontcijfferde Missive") |
+| 24 July 1749 | 1.10.29 inv. 4041, scans 11 right, 12 left (inside a clear letter) | same, 12 right, 13 left |
 | 21 February 1750 | 1.10.29 inv. 3893, scans 2 right to 3 right | same, 1 right, 2 left, 4 right |
 | 6 July 1750 | 1.01.02 inv. 4415, scans 44 right, 45 left | 1.01.02 inv. 4707, scans 219 left (foot) to 220 left |
 
@@ -149,8 +157,8 @@ Marcellus de Swart was resident in Russia from 1733 and extraordinary envoy from
 
 ## Who read it before
 
-- **The clerks of the time.** The office of the griffier (secretary) of the States General deciphered De Swart's four letters; each has its "Ontcijfferde Missive" (deciphered letter) beside it. The two resolutions stand in clear
-  in the secret registers. All six clear copies are transcribed in the `*_clear_copy.txt` files.
+- **The clerks of the time.** The office of the griffier (secretary) of the States General deciphered De Swart's six letters; each has its "Ontcijfferde Missive" (deciphered letter) beside it. The two resolutions stand in clear
+  in the secret registers. All eight clear copies are transcribed in the `*_clear_copy.txt` files.
 - No printed edition was found in two short web searches. The literature was not searched systematically.
 
 ## What was checked
@@ -158,20 +166,24 @@ Marcellus de Swart was resident in Russia from 1733 and extraordinary envoy from
 - Every group of cipher was transcribed twice from the images by AI readers, the second without sight of the first. They differed only at three marks. Those were settled by shape on the image; two of them were changed back after
   the clear copies had been opened, and are listed below.
 - A second agent, who had not made the copy of the code book, read 200 of its words (chosen at random) and the four letter tables from the images before opening our copy: all 200 words and all 776 letters that both could read agree. It then
-  recounted the six documents with its own program and got the same figures. It asked for five words to be opened that had been counted with a wrong ending; they are open now.
+  recounted the six documents with its own program and got the same figures (25 Dec 2026). On 26 Dec 2026 another agent that had built nothing recounted the two letters of 1749 with its own program (228 and 97, the same open words), compared all 464 of their groups and every line of their clear copies with the scans (one clear-copy word corrected, outside the cipher: *konnen*), and noted that four of the 228 words in March use values from the other letters where the book is worn (211 twice, A 20, A 24): with the book alone March reads 224 of 235 (0.953). It asked for five words to be opened that had been counted with a wrong ending; they are open now.
 - `python targets/deswart1748/decode.py --check`, `count.py --check` and `python docs/_replay.py deswart1748 --check` all pass.
+- **The two letters of 1749 (26 Dec 2026).** Both transcribed twice blind from the full-size scans (787 groups in the three cipher letters of inv. 4041, with the letter of 7 January 1749, which is in another code: see below). The two copies agreed at 750 of 824 places; every difference was settled on enlarged crops by a third reader before any decoding (the main question was a struck 9 against a struck 0, which matters only in the January letter). The letters were then decoded with the book unchanged. Shuffled books give at most 5 and 3 words.
+- A context test (research method of 26 Dec 2026) was run on the open words after the count, and does not change it: three places in March and one in July are probably marks the image does not show or that the clerk left off (481 for 481^ *soude*, 56^ for 56o *uyterste*, 411 for 411- *komen*, 127 for 127- *groot*); with them the two letters would read 231 of 235 and 98 of 101.
 - No person has checked the transcription or the readings.
 
 ## Remaining gaps
 
-- 43 words with a slip that the one-digit rule does not cover, or with a wrong whole-word number (listed above) - blocker: open-codes; the numbers are plain on the images and the book is legible there, so the clerk's intention can only be taken from the clear copy
-- 3 words with a number that is worn or torn away in the book: 217 (*aangaande*, October 1748), 222 (*aan hem*, February 1750), D 1 (*brengen*, June 1748) - blocker: illegible; a second copy of the book would settle them. De Swart's own copy may be among the ciphers in 1.02.13 inv. 66 (three volumes, 1750 to 1751) or De Dieu's in inv. 84 (1744); neither is scanned
+- 24 July 1749: about nine words (the clear copy: *voor de opgegeve Officieren eene expresse permissie zie te*) are lost with the head of scan 12 left under a water stain; one group beside the loss is {13|15} - blocker: illegible; the original, under better light, might still show the groups. They count as nine holes, an estimate from the clear copy: the letter reads 97 of about 110. The table of `count.py` has only the 101 words on the image
+
+- 53 words with a slip that the one-digit rule does not cover (10 of them in the letters of 1749: *my* written *myn* twice, a stray *n*, *erkonnen* for *erkennen*, the four places of the context test above, a group beside the lost head of a page (13, table B, *y*) and *zo*), or with a wrong whole-word number (listed above) - blocker: open-codes; the numbers are plain on the images and the book is legible there, so the clerk's intention can only be taken from the clear copy
+- 4 words with a number that is worn or torn away in the book: 212 (*aen zijn Ed*, March 1749), 217 (*aangaande*, October 1748), 222 (*aan hem*, February 1750), D 1 (*brengen*, June 1748) - blocker: illegible; a second copy of the book would settle them. De Swart's own copy may be among the ciphers in 1.02.13 inv. 66 (three volumes, 1750 to 1751) or De Dieu's in inv. 84 (1744); neither is scanned
 - 26 other numbers of the book that are not legible - blocker: illegible; no word of these letters is left open by them
 
 ## Escalation
 
 - [x] siblings: the table of each letter was tried on the others; `../deswart1782` has a different code
-- [x] clear-pages: the clear copies of all six found and transcribed
+- [x] clear-pages: the clear copies of all eight found and transcribed
 - [x] known-keys: the volumes of code books in 1.10.29 (inv. 1207 to 1267) searched; the book is inv. 1267
 - [x] print: two web searches only; no edition found
 - [x] key-rebuild: `key.tsv` from the letters, then `key_book.tsv` from the book
@@ -179,6 +191,11 @@ Marcellus de Swart was resident in Russia from 1733 and extraordinary envoy from
 
 ## Transcription doubts
 
+- 13 (4041-0012L line 1) - read: 13; checked: image, transcription (second figure faded on a stain, 3 or 5; table B gives y either way; beside the lost head of the page)
+- 481 (4041-0008R line 7) - read: 481; checked: image, decode, transcription (a hooked stroke above may be a caret, which would give 481^ *soude*, the word of the clear copy; both readers took it for the tail of the 9 above)
+- 56^ (4041-0008R line 13) - read: 56^; checked: image, decode, transcription (caret or small ring; 56o is *uyterste*, the word of the clear copy)
+- 411 (4041-0008R line 14) - read: 411; checked: image, decode, transcription (the stroke above is the tail of 19's 9; 411- is *komen*, the word of the clear copy)
+- 127 (4041-0011R line 5) - read: 127; checked: image, decode, transcription (no bar seen; 127- is *groot*, the word of the clear copy)
 - 76 (4393-0209L line 10) - read: 76; checked: image, decode, transcription (ink strokes above the 7, a struck-out bar or a smudge; *a* in *la Ville*)
 - 34 (4393-0209L line 13) - read: 34; checked: image, decode, transcription (the 3 written over another figure; *o* in *superioriteit*)
 - 770o (4393-0209L line 25) - read: 770o; checked: image, decode, transcription (last figure corrected; *Groot Brittannien*)
@@ -193,5 +210,7 @@ Marcellus de Swart was resident in Russia from 1733 and extraordinary envoy from
 - 571 (3893-0003L line 22) - read: 571; checked: image, decode, transcription (a very pale line above, most likely an erased bar; first taken as 571-, changed back when the clear copy was read; *contrarie*)
 
 ## Related
+
+- The letter of 7 January 1749 in the same folder (inv. 4041, scans 1 right and 2 left, clear copy 2 right and 3 left) is in De Swart's older code, the register of Mr Calkoen (`../deswart1745`). It is not part of this folder.
 
 - `../deswart1782`: Johan Isaac de Swart's despatches from St Petersburg of 1782 and 1787, read there with the 1765 code book of the legation. The system is of the same kind, but the book is another.
