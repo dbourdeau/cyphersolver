@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "target": "conger1900",
+ "title": "Edwin H. Conger, American minister at Peking, to Rear Admiral Kempff, 28 May 1900: fifty guards (PAAA RZ 201/18497)",
+ "documents": [
+  {
+   "id": "img262",
+   "read": "read in part",
+   "shelfmark": "PAAA, RZ 201/18497, image 262",
+   "date": "28 May 1900",
+   "year": 1900,
+   "country": "United States",
+   "route": "Edwin H. Conger, American minister, to Rear Admiral Louis Kempff, U.S.S. Newark",
+   "places": {
+    "from": "Peking",
+    "to": "Tongku"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found in FRUS 1900 (China) or on the web; Navy records not searched."
+   },
+   "length": {
+    "tokens": 164,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "decryption.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img262",
+    "image_quality": "no images",
+    "notes": "George Lasry, The WWI Cipher Repository. Images not seen by us."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Vigenere with ordinary alphabets and the five-letter key CLITZ, one key letter for each place in the group.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The WWI Cipher Repository, this repository, FRUS 1900 (China) and the web. DECODE and Navy records not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the reading.",
+  "tools": [
+   "Python script"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "George Lasry's published transcription, and his observation that letter frequencies depend on the place in the five-letter group.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "hill climbing"
+   ],
+   "what": "Vigenere and Beaufort, periods 1 to 15, scored with four-letter sequences from FRUS 1900: period 5, key CLITZ, running English.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Same search on 200 shuffles: -4.44 for the text, -6.32 for the best shuffle.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "pass",
+   "file": "verification/control.txt",
+   "notes": "Own control, not docs/_validate.py: none of 200 shuffles reaches the score."
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Period and key found from the ciphertext with English letter and sequence statistics; no crib.",
+  "key_evidence": "200 shuffled controls; the key is a surname, and the text is running English.",
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.9032,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 28 of 31 words; each word with a corrected letter is a hole.",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img262",
+    "note": "Published the telegram on The WWI Cipher Repository, marked not deciphered."
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "with Claude agents"
+   },
+   {
+    "who": "lasry",
+    "role": "transcription",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img262",
+    "note": "published transcription, and the observation on letter frequencies by place in the group"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "three words with one wrong letter (situation, advise, answer)",
+    "blocker": "workable",
+    "detail": "the image would show whether the slip is in the transcription or on the form"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "img262",
+    "label": "Conger to Kempff, 28 May 1900",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.903,
+    "cipher_words": 31,
+    "holes": 3,
+    "summary": "Conger asks Admiral Kempff for fifty guards at once. He says permission to land is not needed, advises sharing a train with the British or French, and says the consul at Tientsin has been told to help."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "The transcription is linked, not copied; the image was not seen."
+ }
+}
