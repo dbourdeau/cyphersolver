@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "flemming1716 key v2, held-out letter of '170', 10 Sept 1716 (Loc. 00695/04 files 0109R-0111L)",
+ "measured_at": "2026-12-26T06:13:03Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "bb63a9f96089e84e3b447d975e870fe9586d3251ff8c2fdae3798f49c340295a",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "7e2146cb3d8239fc445defd6b79edadb0ce3259ed50d7f78b8bc466abdea90d1",
+  "key_v2_holdout.tsv": "6e271105464d4b152e68659d81b479f7bfc851f82c059958fc2ed6be78470af2",
+  "holdout_v2.txt": "4fec71f772520160d7331ad9f31ce1376442c142f1bc8bef09be68396af2e96b",
+  "lexicon_fr_v2.txt": "7bd8e0f28047ef302ccc18a403f92874c2db546b013dfbba68e3e39cfb1e128a",
+  "0109_settled.tsv": "4cf8c38f1b7939d98a414ddd13e6a35081afbf4de649e9580d31d7e5248172b5",
+  "PLAN_v2.md": "36475c194828e56d1205910a06b54fb530388fae2c699ba22ccaef84c8faa7e2"
+ },
+ "git": {
+  "manifest_commit": "98faeb332320da05d9597c72783a65c83177d951",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-26T06:12:54Z"
+  },
+  "head_at_measure": "98faeb332320da05d9597c72783a65c83177d951"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.9.6",
+ "metric": "lex",
+ "groups": 1097,
+ "coverage": 0.9553,
+ "score": 0.7146,
+ "controls": {
+  "n": 200,
+  "seed": 1716,
+  "best": 0.1206,
+  "p95": 0.0982,
+  "mean": 0.0606,
+  "sd": 0.0192,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 34.01,
+ "criterion": {
+  "threshold": 0.65,
+  "margin": 0.3,
+  "bar": 0.65
+ },
+ "verdict": "VALIDATED"
+}
