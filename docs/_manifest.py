@@ -6591,7 +6591,7 @@ PAGES = [
          blurb='Below the end of a Greek poem somebody wrote charms, half in plain letters and half in invented signs with a point after every syllable: two to loose a man bound by a spell, one for ague with three cloves of garlic, and a plain one for snakebite. The signs are Greek letters turned over, mirrored and taken apart. 390 of 393 cipher signs have a value. The hand is not dated, and no person who knows medieval Greek has checked the text.',
          quote='For ague: write on 3 cloves of garlic, on each one one verse, and let him eat it',
          rights='Biblioth&egrave;que nationale de France, Grec 1038 (Gallica btv1b107226380)'),
-    dict(slug='grec2228', footer_date='December 2026', label='Love charms, BnF Grec 2228', year='14th century', y=1350.3, place='Unknown (Paris, BnF)', st='solved', stt='known key applied',
+    dict(slug='grec2228', footer_date='December 2026', label='Love charms, BnF Grec 2228', year='second half of the 15th century', y=1475.0, place='Unknown (Paris, BnF)', st='solved', stt='known key applied',
          title='Love charms and remedies in cipher (BnF Grec 2228)',
          blurb='A numbered collection of remedies turns to cipher at recipe 69: how to conceive, how to avoid it, how to be loved, how to stand before a governor. The key, five secret alphabets, is written just above. 3,493 signs on 176 lines, 23 recipes, read and translated. No earlier reading was found, and no person who knows medieval Greek has checked this one.',
          quote='Take an owl and slaughter it with a reed &hellip; whomever you touch will love you',

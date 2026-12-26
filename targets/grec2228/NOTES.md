@@ -2,8 +2,10 @@
 
 Status: finished (read with the period key on the same leaf; write-up `docs/grec2228.html`)
 
-Paris, BnF, Grec 2228 (Gallica `btv1b107221527`, views 17-18). A medical miscellany; the catalogue gives 14th century (paper) with some
-11th-century parchment, and notes of 1402-1403 on f. 91v. Omont: "(9) Anonymi collectio remediorum, fine cryptogr., initio mutila".
+Paris, BnF, Grec 2228 (Gallica `btv1b107221527`, views 17-18). A medical miscellany bound from three parts. **Date of the cipher leaves: second half of the 15th century**, per
+Pinakes (diktyon 51857): ff. 1-31 and 243-248, paper, s. 15 (2/2), which holds ff. 9-14 with the cipher; ff. 32-119, paper, mid 14th c. (the notes of 1402-1403 on f. 91v are here); ff. 120-242,
+parchment, late 11th-12th c. The BnF catalogue gives the 14th century for the whole (with 11th-century parchment); the first version of this record followed it (corrected 25 Dec 2026, pointed out by a parallel session).
+Miguet 2023 (*Galenos* 17, 37-52), not opened, proposes a new dating of the volume or a part of it. Omont: "(9) Anonymi collectio remediorum, fine cryptogr., initio mutila".
 The remedies on ff. 9-12v are numbered. Items 64-68 on f. 12v are five secret alphabets; from item 69 to the end of f. 13v the remedies
 themselves are in cipher: 176 lines in five columns. Found in the sweep `research/sweep_2026-12-25_bnf_greek/`.
 
@@ -18,8 +20,8 @@ Conceiving (R02, R04, R06, R07, R09, R17), begetting boys (R03, R20), not concei
 (R01), winning a case before an emperor or governor (R10), making spells lose their force (R16), binding a tongue (R18). R numbers are ours;
 the manuscript numbers only 69-75 and 85-87. Eleven recipes stand between 75 and 85, where only nine numbers are free.
 
-κεφαλή (R10) beside βασιλεύς, as the person before whom one has a case, is the late Byzantine title of a provincial governor; that fits the
-14th century and does not prove it. Nothing in the text names a place.
+κεφαλή (R10) beside βασιλεύς, as the person before whom one has a case, is the late Byzantine title of a provincial governor, so the
+recipe may be older than the leaves. Nothing in the text names a place.
 
 ## Key
 
@@ -48,6 +50,8 @@ lose their force" (R16; the sign is μ, one stroke more than ν), μετ᾽ ἀ�
 
 Ruelle (1913, no. 5) calls this the longest Greek cryptographic text and matches signs with the alphabets, but prints no reading. Omont only lists it.
 Zellmann-Rohrer (2016) prints a plain charm from f. 28r, not these leaves. The studies in the Pinakes entry concern other texts of the volume (not opened).
+Pinakes cites for ff. 9-14 only Omont. Sonderkamp 1987 and Miguet 2023 (not opened) are the likeliest to discuss these leaves. Berlin, Phillipps 1532, copied from this manuscript according to Sonderkamp, has no recipe
+collection in its catalogue records (Studemund-Cohn 1890, no. 128; Pinakes 9433; checked by a parallel session). A magical manuscript in St Petersburg (RNB gr. 646, 18th c.) is largely in an invented alphabet; not compared.
 The project's harvest of DECODE has no record with this shelfmark. Web searches for the shelfmark and for the ingredients found nothing. This is not a full literature search.
 
 ## Remaining gaps

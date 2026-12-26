@@ -8,12 +8,12 @@ The BnF Greek collections had not been swept before (the Omont passes covered th
 | Shelfmark | What | Result |
 |---|---|---|
 | Grec 1038 f. 152v | charms in invented signs (volume of the 14th c.) | key recovered; `targets/grec1038/` |
-| Grec 2228 ff. 12v-13v | 23 remedies and love charms, 14th c. | read with the five alphabets on f. 12v; `targets/grec2228/` |
+| Grec 2228 ff. 12v-13v | 23 remedies and love charms, second half of the 15th c. (Pinakes; catalogued 14th) | read with the five alphabets on f. 12v; `targets/grec2228/` |
 | Suppl. gr. 223 f. I and f. 64v | two riddles and a letter address in invented signs (volume of the 16th c.) | key recovered; `targets/supplgrec223/`. Not mentioned in any catalogue; found on the end leaves |
 | Coislin 126 f. 86r | a prayer in clear, in the numeral cipher and in invented signs (book of the 11th c.) | key recovered; `targets/coislin126/` |
 | Suppl. gr. 636 ff. 133r, 137r | charm and remedy with words in the numeral cipher (volume of the 16th or 17th c.) | the usual key fits; `targets/supplgrec636/`. Not mentioned in any catalogue |
 
-None of the five notes is dated by itself except as far as its volume is; the dates are the catalogue's.
+None of the five notes is dated by itself except as far as its volume is; the dates are the catalogue's unless noted.
 
 ## Still unread
 
