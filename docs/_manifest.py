@@ -3451,6 +3451,11 @@ PAGES = [
          blurb='Twenty-four cables of the Mexican Treasury during the debt talks with Lamont&rsquo;s bankers, from Mancera, Valladares and Montes de Oca, with the sensitive words moved by one Caesar shift per cable, named by an indicator word typed twice in clear. The shifts were found by trying all twenty-six; fifteen contemporary clear copies agree. The scans are smeared carbons: 609 of 910 counted cipher words come out of the key letter for letter.',
          quote='&ldquo;de todo coraz&oacute;n felic&iacute;tolo por triunfos ha obtenido en arreglos con banqueros&rdquo;',
          rights='Images linked, not reproduced: CEHM-Carso, Fundaci&oacute;n Carlos Slim (Fondo CMLXXV, Luis Montes de Oca); transcription, key and texts by cyphersolver with Claude Opus 5.5 agents'),
+    dict(slug='laredo1926', footer_date='December 2026', label='Laredo letters 1926', year='June&ndash;November 1926', y=1926.7, place='Laredo, Texas', st='partial', stt='key from adjacent plaintext, partial',
+         title='The Laredo letters of &ldquo;Chema&rdquo; and &ldquo;Dr. Martines&rdquo;, 1926',
+         blurb='Four typed letters from Laredo to the F&eacute;lix D&iacute;az circle encipher names and news by exchanging letters in pairs: five hundred mounted men offered by Carlos Palacios, Robles Dom&iacute;nguez and the Knights of Columbus, and in November risings for &ldquo;Don Fernando&rdquo; in Oaxaca and Chihuahua. Pencil glosses and one letter&rsquo;s own clear version give the key; 51 of 76 cipher words come out letter for letter, most of the rest in a faint carbon.',
+         quote='&ldquo;la Bandera es la Constituci&oacute;n 57 reconociendo a Don Fernando&rdquo;',
+         rights='Images linked, not reproduced: CEHM-Carso, Fundaci&oacute;n Carlos Slim (Fondo DCXXI, F&eacute;lix D&iacute;az); transcription, key and texts by cyphersolver with Claude Opus 5.5 agents'),
     dict(slug='hacienda1928', footer_date='December 2026', label='Hacienda five-alphabet cables 1928', year='January 1928, December 1930', y=1928.0, place='Mexico City &harr; New York', st='partial', stt='key from adjacent plaintext, partial',
          title='The Hacienda five-alphabet cables, January 1928 and December 1930',
          blurb='Three cables of the Mexican Treasury to its agents in New York in January 1928, on how to put its debt proposals to Lamont, and one of December 1930 from Consul General Ruiz. Their sensitive words go through five mixed alphabets named by an indicator word. Two clear texts of the time give seven of the nine alphabets; 289 of 308 cipher words come out letter for letter, the rest being slips in the cipher and one overstrike.',
@@ -7574,6 +7579,7 @@ IMAGES['gobernacion1873dec10'] = None
 IMAGES['leon1922'] = None
 IMAGES['servin1923'] = None
 IMAGES['hacienda1930'] = None
+IMAGES['laredo1926'] = None
 IMAGES['hacienda1928'] = None
 IMAGES['mendez1926'] = None
 IMAGES['uriburu1925'] = None

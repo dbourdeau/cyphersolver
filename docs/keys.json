@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-laredo1926", "label": "The Laredo letter pairs, 1926 (\"Chema\" and \"Dr. Martines\")", "kind": "rebuilt here", "by": "cyphersolver (Claude Opus 5.5 agents)", "year": 1926, "note": "Seven pairs exchanged both ways: A-M, E-L, I-S, O-T, U-R, B-Y, D-X; H-Z as well in the letters signed Chema. targets/laredo1926/key.tsv."},
   {"id": "k-roncho1546-glosses", "label": "Five-letter exchange of de Roncho's Vellus aureum, from the glosses in SLUB Mscr.Dresd.App.1599", "kind": "archive key", "by": "An unnamed glossator of the volume (spelled out in red on f. 144v)", "year": null, "note": "a/p, e/q, i/r, o/s, u/t exchanged both ways, the other letters unchanged; the author calls the method 'regula Ziruph hebraica'. targets/roncho1546/key.tsv."},
   {"id": "k-schlesien1530", "label": "Reciprocal letter key of the report to Duke Ulrich, HStAM 3 Nr. 3054 ff. 45r-46r (key.tsv)", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": 1530, "note": "22 letters, reciprocal pairs a/g, b/f, c/e, h/o, i/n, k/m, r/t; q=u/v, x=p, 7=s, 8=l, 9=d; ten person signs without value. targets/schlesien1530/key.tsv."},
   {"id": "k-hacienda1928", "label": "Treasury five-alphabet cipher, Mexico City and New York, 1928-1930: indicator E + five alphabet letters", "kind": "rebuilt here", "by": "cyphersolver (Claude Opus 5.5 agents)", "year": 1928, "note": "Nine mixed alphabets (C, O, P, I, R, S, H, A and an unnamed X), 189 cells; C, O, P, I, R from the clear copy of 18534, X and A from the clear text 8841, S and H from 8912 alone. targets/hacienda1928/key.tsv."},
@@ -10328,6 +10329,7 @@
   }
  ],
  "links": [
+  {"key": "k-laredo1926", "target": "laredo1926", "how": "rebuilt from", "note": "pairs from the pencil glosses and the clear version of DCXXI.13.1305.2; 51 of 76 cipher words exact"},
   {"key": "k-roncho1546-glosses", "target": "roncho1546", "how": "read unchanged", "note": "The glosses decipher ff. 144v, 151r and 154r; the same key, unchanged, reads the unglossed f. 154v. 37 of 38 cipher words."},
   {"key": "k-schlesien1530", "target": "schlesien1530", "how": "rebuilt from", "note": "rebuilt by the hessen lane of 24 Dec 2026, which had seen the struck interlinear decipherment of f. 45r; checked on ff. 45v-46r"},
   {"key": "k-hacienda1928", "target": "hacienda1928", "how": "rebuilt from", "note": "alphabets rebuilt from two clear texts of the time (18534 image 4, 88.8841) and the words of 8848 and 8912; 289 of 308 cipher words exact"},
@@ -17489,6 +17491,7 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-laredo1926"},
   {"source": "s-cyphersolver", "key": "k-schlesien1530"},
   {"source": "s-cyphersolver", "key": "k-eck1532mar"},
   {"source": "s-cyphersolver", "key": "k-hacienda1928"},
@@ -20937,6 +20940,8 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {"key": "k-duhart1926", "target": "laredo1926", "note": "Its letter pairs do not fit these letters."},
+  {"key": "k-duhart1921", "target": "laredo1926", "note": "Its letter pairs do not fit these letters."},
   {"key": "k-calles1927", "target": "hacienda1928", "note": "Same kind of indicator, but the 1927 alphabets share no cell value with these (hunt of 24 Dec 2026)."},
   {"key": "k-duhart1926", "target": "mendez1926", "note": "Its letter pairs do not fit these letters."},
   {"key": "k-duhart1921", "target": "mendez1926", "note": "Its letter pairs do not fit these letters."},
