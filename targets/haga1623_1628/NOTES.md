@@ -17,8 +17,8 @@ here).
 | 4522 (enclosure) | 2 Sep 1625 | 6898_0275 l + r, Latin in cipher: Ferdinand II to Gabriel Bethlen | 221 | 99.1 % | read |
 | 4523 (preceding unit) | 5 Sep 1626 | 6898_0283 r + 0284 l and upper r, collated with 0425 r–0426 r and the Dutch Translaet, 0287 r–0288 r (headed 6 September) | 627 | 99.8 % | read |
 | 4523 | 19 Sep 1626 | 6898_0284 r lower + 0285 l, collated with 0389 r | 217 | 100 % (97.7 % on the main witness alone) | read |
-| 4524 | 3 Oct 1626 | 6898_0390 l | 169 | 99.4 % | read |
-| 4544 | 16 Nov 1627 | 6899_0028 r upper | 192 | 99.0 % | read |
+| 4524 | 3 Oct 1626 | 6898_0390 l | 169 | 100 % | read |
+| 4544 | 16 Nov 1627 | 6899_0028 r upper | 192 | 99.5 % | read |
 | (4544 lower) | 27 Nov 1627 | 6899_0028 r lower + 0029 l, collated with the Translaet, 0030 r + 0031 l; outside the lead | 218 | 98.2 % | read |
 | 4545 | 24 Jun 1628 | 6899_0112 r | 161 | 90.7 % | read in part |
 | 4546 | 22 Jul 1628 | 6899_0118 r | 212 | 99.5 % | read |
@@ -26,7 +26,7 @@ here).
 Words are counted (recount of 11 Dec 2026) as the whitespace tokens of the non-comment lines of each reading file that hold a
 letter, digit, ? or ‹; a token is a hole when it is inside or touches {probable}, [restored] or ‹unresolved› (a span may run
 over several tokens) or is a doubtful code (n?); a word split at a line end counts twice (inflates totals slightly, not
-the share). Catalogued units: 2,542 of 2,573 sure (0.988); the 31 holes are 13 probable (12 words, one doubtful code),
+the share). Catalogued units: 2,544 of 2,573 sure (0.989; 2,542 before the scan check of 26 Dec 2026); the 29 holes are 11 probable (10 words, one doubtful code),
 4 restored and 14 unresolved. Read bar: ≥ 95 % certain
 words over ≥ 300 characters.
 
@@ -98,7 +98,7 @@ a safe conduct through Buda, can now be identified from the contemporary Austria
 ## Open
 
 - 4545, parts of lines 1–10 lost to the tear, with four endings preserved on a narrow strip; the Swedish newsletter listed under this date fits an identifiable passage of the clear cover. The July packet repeats the June cover. A second witness to the torn cipher remains unidentified.
-- 13 tokens remain {probable} across the catalogued units (12 words and one doubtful code); no ‹unresolved› word outside 4545 except the isolated l-shaped sign in 4543.
+- 11 tokens remain {probable} across the catalogued units (10 words and one doubtful code; 13 before the scan check of 26 Dec 2026); no ‹unresolved› word outside 4545 except the isolated l-shaped sign in 4543.
 - Printed parallels: Heeringa's edition and Van Oordt's study checked by Daniel Bourdeau (none for these blocks); Loketkas 12578.14 has no
   public scans.
 
@@ -172,6 +172,8 @@ a safe conduct through Buda, can now be identified from the contemporary Austria
 
 ## Transcription doubts
 
+- *gelycx* (4544 l. 15) last sign - read: x; checked: image (6899_0028 r, blind reader and a second look, 26 Dec 2026), decode, transcription; the two-lobed B, not the 6.
+- *bodem* (4524 l. 09) last sign, retraced - read: m; checked: image (6898_0390 l, blind reader and a second look, 26 Dec 2026), decode, transcription; the 4-shape.
 - `2` plain vs looped (s / l, throughout) - read: by sense; checked: image (the contributor's enlarged strips, where in doubt), decode; the one frequent look-alike pair, as in 1620; not re-checked on the images in review (image server unreachable here), so the doubtful ones stay {probable}.
 - copyists' slips (*groetilic*, *secundes*, *allegder*, *seicentesimo*) - read: see Key observations and the reading for each manuscript; checked: image, decode, transcription (second witness for 4523). The rechecked August copies both give *gesecondeert*.
 
@@ -185,10 +187,34 @@ a safe conduct through Buda, can now be identified from the contemporary Austria
 - Shahin Giray clause (30 Jul, P10–11, P16, P21) - read: {twede}, {paerd}; checked: image, decode; no second witness. Two tokens in the clause concerning Shahin Giray have uncertain division or signs. The English leaves the direction of the request open. The sign readings *wede* and *paere* are retained in the transcription. The Dutch marks the contextual readings {twede} and {paerd}.
 - *heef te*, *waerv-|vyt*, R05 signs (30 Jul, L30–31, R05) - read: {heeft}, {Waer-}, trigesimo Iuly; checked: image, decode; no second witness. The single written t in *heef te* and the repeated v across *waerv-|vyt* give the marked {heeft} and {Waer-}. On R05 the figure 4 gives m as elsewhere in R2118, while looped 2 gives l. The date reads *trigesimo Iuly*.
 
+## 26 Dec 2026: the probable tokens checked on the scans (Nithin Nagarajan with Claude)
+
+Work by Nithin Nagarajan with Claude (Claude Code, Claude Opus 5.5; claim issue #4308). It builds on the transcriptions and readings of Brice Dudout's sessions and minimumnz; nothing else in their files is changed. The review sessions could not reach the Nationaal Archief image server; this session could. The ten scans holding the 13 probable tokens (inv. 6897 0473-0474, inv. 6898 0273, 0275, 0283-0284, 0390, inv. 6899 0028, 0112, 0118) were fetched one at a time from the viewer pages (full JPEG, 5000 px wide; not in the repository). Step log: `WORKLOG.md`; the blind answers: `blindcheck_2026-12-26/`.
+
+**Method.** Two AI readers (Claude Opus 5.5 subagents) could open only the scans, `../haga1620/KEY_ALPHABET.md` and a task file giving each line as transcribed with the doubtful word replaced by [MASK]; no reading, no NOTES, no web. Each calibrated the signs on clear examples of the same page, transcribed the masked signs by shape, and froze its answers by SHA-256 before writing what word they give (reader A 5562dbb1...194f, 20:27:49 UTC; reader B 7065791a...c985, 20:31:48 UTC). Claude then looked at the places where a token could change. No person has looked at the scans.
+
+| Token (unit, line) | Blind reading | Result |
+|---|---|---|
+| *bodem* (4524, 09) | b o d e m, high; the m retraced | **sure**: the retraced sign is the 4-shape, the same as the m of *met* that follows; no other letter fits the shape |
+| *gelycx* (4544, 15) | g e l y c x, high | **sure**: the last sign is the two-lobed B (x), not the 6 (q); the transcription's [q|x] is now x |
+| *groetilic* (4522, 05) | g r o e t i l i c, high | confirmed as written; a copyist's form, stays a hole |
+| *secundes* (4522, 25) | s e c u n d e s, high | confirmed as written; stays a hole |
+| *seicentesimo* (4522 Latin, R13) | s e i c e n t e s i m o, high | confirmed as written; stays a hole |
+| *trant-* (4523 unit A, P17) | t r a n t, high | confirmed as written (t, not s); stays a hole |
+| *wel ken* (4543, A31) | w e l k e n, high (one word to the reader) | signs confirmed; the division stays probable |
+| *nie{t}* (4543, A63) | n i e n, high | confirmed: the fourth sign is n, not t; stays a hole |
+| *thyen* (4522, 20) | t? h y e n | first sign under an opaque ink blot; the visible stroke favours t; not settled |
+| *Cahi-* (4544, 03) | c a h i + a blotted sign at the gutter | c a h i confirmed (the reader listed them as c h a i; the scan shows 8 φ 9 ɛ, c a h i); the last sign not settled |
+| *sub-* (4545, 18) | [s/d]? [u/c/f]? [y/g/b]? | upper halves hidden by a crease; not settled |
+| *in* (4546, 26) | i n? | n in a scuffed patch, most likely n; not settled |
+| (2?) (4543, A33) | an Arabic 2 with an extra rising stroke | not settled on this copy; the duplicate gives (2) |
+
+**Count.** 4524 168 -> 169 of 169; 4544 190 -> 191 of 192. Catalogued units 2,542 -> 2,544 of 2,573 (0.988 -> 0.989); all blocks 3,181 -> 3,183 of 3,222. `recount.py` reproduces both.
+
 ## Remaining gaps
 
 - 4545, parts of lines 1–10 lost to a tear - blocker: illegible; physical loss of the upper-right corner. Four endings survive on the far side. No duplicate found in the checked scan ranges. Line 18 has a separate fold and line 20 has an unexplained mark.
-- 13 tokens marked {probable} across the catalogued units (12 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
+- 11 tokens marked {probable} across the catalogued units (10 words and one doubtful code): five not settled by the public scans (*thyen*, first sign under an ink blot; *Cahi-*, last sign blotted at the gutter; *sub-*, fold; *in*, n in a rubbed patch; the overwritten (2) of A33, whose duplicate gives (2)) - blocker: needs-physical-access; the scans were checked by two blind readers on 26 Dec 2026 (below) and do not show these signs; only the original or a better image can. The other six are copyists' forms confirmed on the scans (*groetilic*, *secundes*, *seicentesimo*, *trant-*, *welken* divided *wel ken*, *nien* for *niet*); they are in the manuscript, stay holes and need no blocker.
 
 ## Escalation
 
@@ -197,7 +223,7 @@ a safe conduct through Buda, can now be identified from the contemporary Austria
 - [x] known-keys: R2118 fits every unit with no change.
 - [x] print: Heeringa's edition and Van Oordt's study checked by Daniel Bourdeau (none for these blocks); Loketkas 12578.14 has no public scans.
 - [n/a] key-rebuild: no sign outside the 1620 key occurs; the (43) numbering is a hypothesis for the key file.
-- [x] retry: the public scans allowed the three outstanding passages to be completed with R2118 and the probable words of 4521, 4523 unit A, 4545 and 4546 to be re-read on the scans (minimumnz, 10-11 Dec 2026); see the dated collations below. The 23 probable tokens at round 33 were not re-checked on the images in review (the image server is refused by this session's proxy).
+- [x] retry: the public scans allowed the three outstanding passages to be completed with R2118 and the probable words of 4521, 4523 unit A, 4545 and 4546 to be re-read on the scans (minimumnz, 10-11 Dec 2026); see the dated collations below. The 23 probable tokens at round 33 were not re-checked on the images in review (the image server is refused by this session's proxy). On 26 Dec 2026 the 13 probable tokens were checked on the scans by two blind readers: two settled (*bodem*, *gelycx*), six confirmed as copyists' forms, five not settled by the scans.
 
 ## Collation of the block of 27 November 1627
 
