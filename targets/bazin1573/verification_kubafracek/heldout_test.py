@@ -18,7 +18,7 @@ PAGES = ('193', '194')
 val = {}
 for l in (H / 'shape_values.tsv').read_text(encoding='utf-8').splitlines()[1:]:
     a = l.split('\t'); val[a[0]] = a[3] if a[3] != 'null' else ''
-KEY = {l.split('\t')[0]: l.split('\t')[1].replace('null', '') for l in (H.parent / 'key_bazin1573.tsv').read_text(encoding='utf-8').splitlines() if l.startswith('G')}
+KEY = {l.split('\t')[0]: l.split('\t')[1].replace('null', '') for l in (H.parent / 'main_files_before_2026-12-25/key_bazin1573.tsv').read_text(encoding='utf-8').splitlines() if l.startswith('G')}
 def norm(s):
     s = unicodedata.normalize('NFD', s.lower().replace('œ', 'oe'))
     return re.sub('[^a-z]', '', s.replace('j', 'i').replace('v', 'u'))

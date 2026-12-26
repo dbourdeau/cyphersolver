@@ -89,6 +89,8 @@ transcription, from two blind copies.
 - The "Traduction" on scans 216-218 is of No 39, 1 September 1808, not of No 38.
 - Rebuilt codes of the same record group (spaen1808, bourdeaux1799, 1806 and 1808, buys1800, dedem1788 and 1799, vanhaeften1798, toulon1803 and
   others) do not fit: 0 or 1 equal value on 15 to 375 shared numbers.
+- The code of the legation at Vienna in 1808-1809 (issue #3908, 122 values) is another code: 1 of 71 shared numbers has the same meaning, as chance gives (shuffles: 0.4 on average,
+  4 at most). No value was borrowed and the counts here do not change. The Vienna code is the one of `vanhaeften1798`.
 - No printed text of the treaty was found in five web searches.
 - Images are not in the repository; they are free on the Nationaal Archief site.
 

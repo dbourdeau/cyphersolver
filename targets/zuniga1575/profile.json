@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "target": "zuniga1575",
+ "title": "Diego de Zúñiga to Don John of Austria, Paris, 2 October 1575 (BNE Mss/783, f. 597)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read in part",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/783, f. 597r-v",
+   "date": "2 October 1575",
+   "year": 1575,
+   "country": "France",
+   "route": "Diego de Zúñiga, ambassador in France -> Don John of Austria",
+   "places": {
+    "from": "Paris",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 825,
+    "distinct": 167,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/card?id=96dbbaf0-f5b9-43f1-aaf8-6f1d35c6fdc2",
+    "image_quality": "good",
+    "notes": "One reader (a model), rechecked with the key known. The inner margin hides signs at many line ends."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "A sign for the consonant and a mark for the vowel; a stroke adds r or l; two dots make a null; barred numbers are words, partly in alphabetical order.",
+  "symbol_kind": "digits and letters",
+  "word_division": "none",
+  "distinct_symbols": 167,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor; not in Pacini, Fonti spagnole (2 vols). Archives and other editions not checked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Carlos Ortega (coforfe) directed the work. No person has checked the signs or the reading.",
+  "tools": [
+   "Python alignment script"
+  ],
+  "models": [
+   "Claude (Claude Code), run by Carlos Ortega"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Letter of 2 October, letter of 3 October (ff. 599r-600r) and its text of the time (f. 601) transcribed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Table built by aligning the letter of 3 October with its text of the time, the last 13 lines set aside.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen table on the 13 lines: similarity 0.84 to the text of the time, best of 200 shuffled tables 0.28. The contributor's own record; not repeated here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Table applied to the letter of 2 October; about 20 values added from the sense and the alphabetical order.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: key applied to all 36 lines, 825 groups, gives the contributor's text; lines 2-5 of f. 597r compared with a published crop of the scan.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The key comes from another letter in the same volume, of 3 October 1575, which has its text written out at the time on f. 601.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.899,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "410 of 456 words of the cipher; letters lost in the margin, words from the sense and slips are holes.",
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "Not run by the maintainers. The contributor reports a test on 13 lines set aside."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11982.",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "note": "Transcription, key, reading and translation, with Claude Code; CC BY 4.0.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3978"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "line ends lost in the inner margin",
+    "blocker": "needs-physical-access",
+    "detail": "about 30 places; a photograph with the volume opened wider"
+   },
+   {
+    "item": "[57^], 25, 49+, [57], [89o], uf, M+- and other values from the sense",
+    "blocker": "no-key-material",
+    "detail": "one or two uses each"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "Letter of 2 October 1575, the part in cipher",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.899,
+    "cipher_words": 456,
+    "holes": 46,
+    "floor_used": false,
+    "summary": "Horse from Germany have crossed at Saverne. Catherine de' Medici has met her son Alençon near Blois; he asks for the release of the prisoners, a truce of three months and a safe town. Zúñiga fears harm to Philip II and reports a talk about Genoa.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3978 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Whole Spanish sentences with known people and events of autumn 1575. Many line ends are supplied and marked."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. Contributor's repository: https://github.com/coforfe/carta-paris-1575",
+  "key_evidence": "The key comes from another letter, of 3 October 1575, whose text of the time is on f. 601; 13 lines of that letter set aside were read with the frozen table (contributor's record, not repeated)."
+ }
+}

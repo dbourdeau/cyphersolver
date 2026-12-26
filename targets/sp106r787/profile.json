@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "sp106r787",
- "title": "A French news letter forwarded to Henrietta Maria's household, 19/29 July 1645, in Lasry's SP106-2 key: TNA SP 106/10 ff. 216-217 (DECODE R787)",
+ "title": "A French letter, probably of Melchior de Sabran, French Resident in London, 19/29 July 1645, in Lasry's SP106-2 key: TNA SP 106/10 ff. 216-217 (DECODE R787)",
  "documents": [
   {
    "id": "R787",
@@ -10,7 +10,7 @@
    "date": "19/29 July 1645 (duplicate)",
    "year": 1645,
    "country": "England",
-   "route": "unknown writer (signed 103 62 A 104; perhaps Dr Stephen Goffe in Holland, per Lasry) -> the Queen or the King",
+   "route": "Melchior de Sabran, French Resident in London (103; identified in issue #4026) -> an unnamed correspondent on the King's side in England (104)",
    "language": "French",
    "pages": 2,
    "cleartext_in_document": "none",
@@ -151,6 +151,13 @@
    "kind": "reading",
    "what": "George Lasry gave permission on 24 Oct 2026 to use his DECODE decryptions with attribution: his plaintext file D3072 saved verbatim with an attribution header as lasry/R787_decryption.txt; credit added to R787_reading.md and R787_en.md; read_share re-measured on the reading (v10_relabel.measure); state read in part.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": ["contextual inference"],
+   "what": "Issue #4026 (warrofua, with Anthropic Claude): writer 103 identified as Melchior de Sabran, 64 the King, 74 the Parliament, 75 London, 121 jour, 102 probably resident, from the Journals, the Venetian calendar and Sabran's letter-book. Review: checked against the text of the letter only; not counted as read.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -172,7 +179,7 @@
    {
     "item": "nomenclator numbers 61-121 with no value (18 distinct, about 30 tokens, besides 116 = lettre by sense)",
     "blocker": "no-key-material",
-    "detail": "Lasry's key lists none; f. 219, the only other letter in the key, gives no values. They fall in most sentences of the reading."
+    "detail": "Lasry's key lists none. 103, 64, 74, 75, 121 and 102 are named from history and sense (issue #4026), not counted; 104, 97, 105 and 72 stay open."
    },
    {
     "item": "'[?quartage]' (P2 l. 6): figures clear, no word fits",
@@ -197,6 +204,13 @@
     "role": "transcription",
     "note": "DECODE ciphertext transcription of ff. 216-217",
     "date": "2019"
+   },
+   {
+    "who": "warrofua",
+    "role": "identification",
+    "note": "with Anthropic Claude: the writer 103 as Melchior de Sabran, 64 as the King, and values for other numbers",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4026"
    }
   ],
   "texts": [
@@ -205,7 +219,7 @@
     "label": "R787, 19/29 July 1645",
     "transcription": ["R787_signs.txt", "R787_margin_signs.txt", "https://de-crypt.org/decrypt-web/RecordsView/787"],
     "decryption": ["https://de-crypt.org/decrypt-web/RecordsView/787", "R787_reading.md", "lasry/R787_decryption.txt"],
-    "summary": "A French news letter (a duplicate) forwarded to Henrietta Maria's household: the Parlement de Paris and the duc d'\u00c9pernon, an envoy refusing to be heard except as ambassador, Enghien taking Heidelberg, the fort of Linck taken, Piccolomini entrenched round Dunkirk, a check to Montrose.",
+    "summary": "A French letter (a duplicate), probably from Melchior de Sabran, French Resident in London: the King's captured letters have been printed, Sabran was heard by a committee of Parliament on peace, trade and the duc d'\u00c9pernon; war news: Enghien taking Heidelberg, the fort of Linck taken, Piccolomini entrenched round Dunkirk, a check to Montrose.",
     "note": "24 Oct 2026: George Lasry gave permission on 24 Oct 2026 to use his DECODE decryptions with attribution; his plaintext is saved verbatim (lasry/R787_decryption.txt) and credited on the reading and English. read_share measured on R787_reading.md (v10): coherent but under the 95% bar, so read in part; the nomenclator numbers his key lacks (64, 103, 61, 62 ...) are the holes.",
     "language": "fr",
     "state": "read in part",

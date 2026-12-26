@@ -1,4 +1,4 @@
-# Prior art: Mazzini letters of 1861-1866 in the Petrarca Triumphus Mortis I key
+# Prior art: Mazzini letters of 1859-1870 in the Petrarca Triumphus Mortis I key
 
 AI work (Claude and the Gemini agent). Searches run 2026-12-17; Sinagra entry added the same evening.
 
@@ -29,3 +29,6 @@ Nazionale vols. LXV and LXVII); they are not part of this entry.
 | The edition, vol. LXXVI, VMMCLXXXI and VMMCXLVI | index and notes (warrofua, issue #3625) | 2026-12-24 | printed bare; Greco, Cecovi and Gavirati not indexed for these pages |
 | The edition, vols. LXXIII, LXXIV, LXXVI and LXXXII, the seven letters added on 25 Dec 2026 | notes on the pages of the letters (issues #3733, #3736, and the review) | 2026-12-25 | verse groups printed bare; no reading |
 | G. Castellini, Pagine garibaldine (1909), pp. 352-354 | VMMMCLIII | 2026-12-25 | reported by warrofua (issue #3736): printed bare, the cipher not known to E. Nathan; not seen in the review |
+| The edition, vol. LXV pp. 357-359 | VDLXIX to Pilo, notes and brackets (issue #3948, and the review) | 2026-12-26 | 16 groups explained in brackets, four left bare |
+| T. Palamenghi-Crispi, Epistolario inedito (1911), pp. 194 n. 1, 253-255, 352 | the key and VDLXIX | 2026-12-25 | reported by warrofua: prints the seven key lines, and marks the four groups with "[?]"; not seen in the review |
+| The edition, vol. LXXXIX pp. 78, 88 | the two letters to Sara Nathan (issue #3947, and the review) | 2026-12-26 | printed bare; a note names the friend as Giuseppe Castiglioni |

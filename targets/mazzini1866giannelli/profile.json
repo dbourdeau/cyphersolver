@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1866giannelli",
+ "title": "Giuseppe Mazzini to Andrea Giannelli, 15 December 1866 (not in the catalogue): the key, Dante, Inferno II 28-33",
+ "documents": [
+  {
+   "id": "vmmmcccxxviii",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXIV, letter VMMMCCCXXVIII, pp. 133-134; autograph: Museo del Risorgimento, Florence, per the edition",
+   "date": "15 December 1866",
+   "year": 1866,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Andrea Giannelli, Florence",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Meanings in brackets from Giannelli's edition of 1888",
+    "partial": true
+   },
+   "length": {
+    "tokens": 29,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/scrittieditiedin84mazz/page/n144/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3956); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Verse book cipher: Roman numeral = line of the poem, Arabic number = letter in the line.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "separator symbol",
+  "distinct_symbols": 19
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "found": "before attempt",
+   "used": true,
+   "where": "The edition prints a meaning in brackets after the groups (from Giannelli, 1888); no key is named."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "crib",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: key found, letter decoded, the word concla[ve] added (issue #3956).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the page images and decoded again by script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 29,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "The meaning of most groups was printed with the letter; the key was found by the contributor from four of these meanings. New are the key and the word concla[ve].",
+  "key_evidence": "Inferno II 28-33 gives pap, concla, int, rom and arm exactly as printed. The contributor reports that ten of the eleven letters used as cribs fall in place.",
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: key found, letter decoded, the word concla[ve] added (issue #3956).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3956"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1888",
+    "note": "Andrea Giannelli's meanings for the groups, reprinted in brackets by the national edition.",
+    "source": "Mazzini, Scritti, Ed. Naz. LXXXIV, pp. 133-134"
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.857,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "6 of 7 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "The last number of the group for Paris, printed 1V.5",
+    "blocker": "needs-physical-access",
+    "detail": "The autograph is in the Museo del Risorgimento, Florence."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "vmmmcccxxviii",
+    "label": "VMMMCCCXXVIII, to Andrea Giannelli, 15 December 1866 (vol. LXXXIV pp. 133-134)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 7,
+    "holes": 1,
+    "read_share": 0.857,
+    "floor_used": true,
+    "summary": "An attack on the Pope would only prolong the Papacy; the source of the evil is in Paris, not in Rome.",
+    "note": "1 hole in 7 cipher words: the last number for Paris does not fit. Read by the short-text floor.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3956 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Five of the seven groups agree with Giannelli's printed meanings; concla[ve] is new, and the edition's phrase there is only a paraphrase. How the cut word interd[...] ends is not settled."
+    }
+   }
+  ]
+ }
+}

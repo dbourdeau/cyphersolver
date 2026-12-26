@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925, PDF p. 24",
    "date": "22 April 1879, 7.13 p.m.",
    "year": 1879,
@@ -40,7 +40,7 @@
   },
   {
    "id": "t2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925, PDF p. 25",
    "date": "23 April 1879, 9.15 a.m.",
    "year": 1879,
@@ -145,10 +145,16 @@
    "kind": "verification",
    "what": "Second transcription from the scans alone by the same model: 155 of 155 groups agree.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Class only: each document has fewer than 40 cipher words and at most 2 holes (t1 2 of 10; t2 1 of 21), so the short-text floor of README Conventions (19 November 2026) applies. No word is newly read; fraction_read is unchanged. Holes recounted by a second AI agent with its own replay of the key on the filed transcription; images not reopened.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Found by machine on the telegram of 23 April alone: annealing over a table of three alphabetical rows (order of the units, row of each tens figure), scored with Spanish five-letter sequences. The model came from the 1908 key of Zenón Noriega (catalogue 11493).",
@@ -204,10 +210,11 @@
     "reading": "texts/t1_reading.md",
     "translation": "texts/t1_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8,
     "cipher_words": 10,
     "holes": 2,
+    "floor_used": true,
     "cipher_markup": "⟦⟧",
     "summary": "The force is ready to leave but there is no money for the next day's pay.",
     "note": "Second transcription blind, by the same model.",
@@ -227,10 +234,11 @@
     "reading": "texts/t2_reading.md",
     "translation": "texts/t2_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.952,
     "cipher_words": 21,
     "holes": 1,
+    "floor_used": true,
     "cipher_markup": "⟦⟧",
     "summary": "Three hundred men ready since the night before have not left for want of money.",
     "note": "Second transcription blind, by the same model.",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "abbott1907",
-  "title": "W. Abbott coded postcards, April–November 1907 (HCPortal 1385, 1389, 1391, 1394, 1396; catalogues 7200–7204)",
+  "title": "W. Abbott coded postcards, April–November 1907 (HCPortal 1372, 1385, 1389, 1391, 1394, 1396; catalogues 7198, 7200–7204)",
   "documents": [
     {
       "id": "7200",
@@ -142,6 +142,34 @@
         "by": "mixed",
         "source": "Visual transcription from HCPortal 1385 scan (see sources.tsv), agreeing with JOPPA5/hcsolve on the unresolved 3-letter group yef (xde) at L03 w1."
       }
+    },
+    {
+      "id": "7198",
+      "read": "read",
+      "shelfmark": "Historical Cryptology Portal 1372, pc_hcp_53 (catalogue 7198)",
+      "date": "1907-07-22",
+      "year": 1907,
+      "country": "England",
+      "language": "English",
+      "route": "Wimborne to Mr. W. Abbott, Stokelake Farm, Chudleigh, Devon",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior reading (all text except L03 vtvbm) in JOPPA5/hcsolve ciphers/hcp-1372/NOTES.md (30 October 2026)."
+      },
+      "length": {
+        "tokens": 56,
+        "distinct": 18,
+        "unit": "letters",
+        "measured": true,
+        "file": "cards/7198/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Visual transcription from HCPortal 1372 scan (pc_hcp_53_adr-large.jpg, rotated 90 deg CCW; see sources.tsv), resolving L03 vtvbm (usual) and verifying L05 M. & L.t: gspn. and L06 zpvs. (your)."
+      }
     }
   ],
   "system": {
@@ -169,7 +197,7 @@
     "prior_solution": {
       "exists": "online",
       "found": "before attempt",
-      "where": "JOPPA5/hcsolve (ciphers/hcp-1385, hcp-1389, hcp-1391, hcp-1394, hcp-1396) by pavuk, establishing the Caesar -1 key and prior partial readings for all five cards.",
+      "where": "JOPPA5/hcsolve (ciphers/hcp-1372, hcp-1385, hcp-1389, hcp-1391, hcp-1394, hcp-1396; 30 October 2026) by pavuk, establishing the Caesar -1 key and prior readings for all six cards.",
       "used": true
     },
     "inputs": [
@@ -199,6 +227,12 @@
       "kind": "verification",
       "what": "Review round 20 (PR #2941, AI agent review): 7204 L03 re-transcribed as the card shows (n l, the ampersand as clear text); the second readings Tea trips (7200) and L. K. (7204) counted as holes; replay rerun, 97/102 words; yef blocker set to too-short; Status no write-up pending a page decision; reading reviews recorded.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "what": "Added card 7198 (HCPortal 1372, 1907-07-22) under cards/7198/ after review of PR #3795: resolved L03 vtvbm (usual), corrected L05 M. & L.t: gspn. and L06 zpvs. (your), treated L04 N. - L. (key M. K., read L. K.) as two holes as on card 7204 (20/22 words = 90.9%), cited pavuk hcsolve hcp-1372 (30 Oct 2026), reran replay across all 6 cards (117/124 words = 94.4%, 0 unmarked), and reran the 5,000-trial shuffled-key English trigram control on 7198 (56 letters, 22 words: z = +6.729, 0/5,000 exceedances, p = 0.0002).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -217,18 +251,18 @@
       {
         "who": "bourdeau",
         "role": "new cipher",
-        "note": "Catalogued as #7200–#7204."
+        "note": "Catalogued as #7198 and #7200–#7204."
       },
       {
         "who": "pavuk",
         "role": "solution",
-        "note": "Established the Caesar -1 key and prior partial readings in JOPPA5/hcsolve (hcp-1385, 1389, 1391, 1394, 1396)."
+        "note": "Established the Caesar -1 key and prior readings in JOPPA5/hcsolve (hcp-1372, 1385, 1389, 1391, 1394, 1396; 30 October 2026)."
       },
       {
         "who": "agp1p7",
         "role": "transcription",
-        "note": "Visual transcriptions completing 7200, 7201, 7202, and 7203, verification of 7204, consolidated key table, and mechanical replay (with AI assistance (Gemini)).",
-        "date": "2026-12-21"
+        "note": "Visual transcriptions completing 7198 (resolving L03 vtvbm = usual), 7200, 7201, 7202, and 7203, verification of 7204, consolidated key table, and mechanical replay (with AI assistance (Gemini)).",
+        "date": "2026-12-25"
       }
     ],
     "texts": [
@@ -312,15 +346,32 @@
         "decryption": "cards/7204/decryption.txt",
         "reading": "cards/7204/reading.md",
         "translation": "cards/7204/translation.md"
+      },
+      {
+        "doc": "7198",
+        "language": "en",
+        "state": "read",
+        "summary": "My Own L. K. Boy, I will try for Usual \"Thursday\" — {L. K.}. L. & K.s from your Own L. K. Girl.",
+        "read_share": 0.9091,
+    "floor_used": true,
+    "reading_review": {"grade": "B", "by": "PR review of #3795 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Plain English love card under Caesar -1, in the same words as the sister cards; 20 of 22 words come whole from the key. The initials after Thursday (key M. K., read L. K.) are two holes. Short-text rule: under 40 words, two holes."},
+        "cipher_words": 22,
+        "holes": 2,
+        "transcription": [
+          "cards/7198/transcription.txt"
+        ],
+        "decryption": "cards/7198/decryption.txt",
+        "reading": "cards/7198/reading.md",
+        "translation": "cards/7198/translation.md"
       }
     ],
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.951,
+    "fraction_read": 0.9435,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "97 of 102 cipher words exact in replay.tsv across 5 cards (5 unread: yef on 7204, and the second readings Tea trips on 7200 and L. K. on 7204, counted as holes; 7200 is 17/19, read under the short-text floor; 7204 is 15/18 = 83.3%).",
+    "fraction_read_source": "117 of 124 cipher words exact in replay.tsv across 6 cards (7 unread: yef on 7204, and the second readings Tea trips on 7200, L. K. on 7204, and L. K. on 7198, counted as holes; 7200 is 17/19, read under the short-text floor; 7204 is 15/18 = 83.3%; 7198 is 20/22 = 90.9%).",
     "gaps": [
       {
         "item": "7204 L03 w1 (yef -> xde)",
@@ -336,13 +387,18 @@
         "item": "7204 L03 w3-w4 (N. & L.)",
         "blocker": "too-short",
         "detail": "The card has N. & L.; the key gives M. K.; read L. K. by analogy with the sister cards; counted as two holes."
+      },
+      {
+        "item": "7198 L04 w2-w3 (N. - L.)",
+        "blocker": "too-short",
+        "detail": "The card has N. - L.; the key gives M. K.; read L. K. by analogy with the sister cards (as on card 7204); counted as two holes."
       }
     ],
     "first_break": false,
     "validation": {
-      "date": "2026-12-21",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "docs/_replay.py --check reproduces all 5 cards under shared key.tsv with 0 unmarked differences."
+      "notes": "docs/_replay.py --check reproduces all 6 cards under shared key.tsv with 0 unmarked differences (117/124 words = 94.4%). 5,000-trial shuffled-key English trigram control on 7198 (56 letters, 22 words, seed=19070722): z = +6.729, 0/5,000 exceedances, p = 0.0002."
     }
   }
 }

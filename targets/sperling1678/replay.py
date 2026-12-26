@@ -7,9 +7,11 @@ import os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = False
-SOURCES = {'key': 'key.tsv', 'transcription': 'transcription_5519.txt, transcription_5517.txt, transcription_5518.txt',
-           'reading': 'reading_5519.txt, reading_5517.txt, reading_5518.txt'}
-DOCS = ('5519', '5517', '5518')
+SOURCES = {'key': 'key.tsv', 'transcription': 'transcription_5519.txt, transcription_5517.txt, transcription_5518.txt, '
+                                               'transcription_16780708.txt, transcription_16780710.txt, transcription_16780717.txt, transcription_16780812.txt, transcription_16780814.txt, transcription_16780821.txt',
+           'reading': 'reading_5519.txt, reading_5517.txt, reading_5518.txt, '
+                      'reading_16780708.txt, reading_16780710.txt, reading_16780717.txt, reading_16780812.txt, reading_16780814.txt, reading_16780821.txt'}
+DOCS = ('5519', '5517', '5518', '16780708', '16780710', '16780717', '16780812', '16780814', '16780821')
 
 
 def _key():

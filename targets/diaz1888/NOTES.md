@@ -29,6 +29,12 @@ The edition with 651 is known from this one telegram. Two other editions are in 
 - The pencil of 7.1387.1 is very faint. The numbers that can be made out in the picture agree with the copy. No person has compared the two.
 - The second copy was made after the clear text was known, so it is not independent. The first copy differed in 9 of 55 numbers and gave the same words (contributor).
 
+## Second copy (issue #4062, 25 Dec 2026)
+
+A second copy of the pencil sheets, made before this folder was opened, agrees with `transcription.txt` in 35 of the 55 numbers. The pencil is too faint for more, so this copy does not confirm the other 20. The clear copy of 1888 has the same words as `reading.md`, in the same order. The shift test gives 42 of 55 numbers at 651 and 22 at the next best shift.
+
+Copy and check: Brice Dudout, with Claude agents. No person has compared the numbers with the scan.
+
 ## Transcription doubts
 
 - 2297 before 7620, 2297 before 4240, 4240, 1822 and 959 - read: as given; checked: image, decode; a figure is faint or lost. The clear copy has *de*, *de*, *los*, *cerca* and *conmiseración*.

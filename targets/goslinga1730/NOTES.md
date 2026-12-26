@@ -1,194 +1,165 @@
 # goslinga1730: Sicco van Goslinga to Reinhard van Reede-Ginkel, 1730 (catalogue 2534)
 
-Gelders Archief (Arnhem), 0613 Familie Bentinck / Aldenburg Bentinck, inv. nr. 3889, 79 scans.
-Permalink: https://proxy.archieven.nl/0/9F5C2770E8A342E0A4384AC604A46608 (viewer on www.archieven.nl).
-Status: in progress (not yet written up). Next step (24 Nov 2026 review): transcribe the May 1730 letters (scans 5/7-13, online) and run a ciphertext-only attack on their letter groups using the July word list; pair the scan 69 slip. The July letter is read from the contemporary slip; the May 1730 letters and the other code scans are workable and untried (see Remaining gaps).
+Status: read in part. All five cipher letters of 1730 in this file are decoded with the code book of the time: 489 of 499 cipher words (98.0%). Four of the letters are over 95%; the shortest (17 August, 17 words) has three open words.
 
-Scans are not in this folder (screenshots kept locally only). Writer and addressee as given by the inventory and the
-catalogue entry; the letter is addressed "A Monsieur de Ginkel".
+Gelders Archief (Arnhem), 0613 Familie Bentinck / Aldenburg Bentinck, inv. 3889, 79 scans.
+Permalink: https://proxy.archieven.nl/0/9F5C2770E8A342E0A4384AC604A46608. No scan is in this folder.
 
-## Documents
+| letter | scans | numbers | cipher words | read | share |
+|---|---|---|---|---|---|
+| Fontainebleau, 4 May 1730 (Dutch) | 7, 8, 9 (5 shows the page of 7 again; 10 is blank) | 493 | 154 | 154 | 1.000 |
+| Fontainebleau, 21 May 1730, postscript of 30 May (Dutch) | 11 to 15 | 550 | 129 | 127 | 0.984 |
+| Compiègne, 23 July 1730 (French, with Dutch in the numbers) | 23, 24, 27, 28 (slip on 25) | 253 | 76 | 74 | 0.974 |
+| Compiègne, 17 August 1730 (French, one clause in Dutch) | 29, 30 | 57 | 17 | 14 | 0.824 |
+| Paris, 16 September 1730, answered 14 October (French) | 33 to 36 (40 and 38 show the last page again, partly covered) | 545 | 123 | 120 | 0.976 |
+| **all five** | | 1,898 | 499 | 489 | 0.980 |
 
-| doc | scans | state proposed | words |
+All five letters are complete. There are no numbers on scans 15, 28, 29, 33 and 34. Two of the 545 numbers of 16 September cannot be read. Scan 7 is dated 4 May, not 6 May as written here before. Reading with a period code book is not an independent solution.
+The count is strict: only what the book gives for the figures as written. Three of the open words are one figure away from a word that fits (13 for 33, 63 for 61, 35 for 31). Under the README rule for one-figure slips in a surviving period key they could count: 492 of 499, and 16 of 17 on 17 August. That is left to the maintainers.
+No person has checked it.
+
+## What the letters say
+
+Goslinga was one of the Republic's envoys in France; Van Reede-Ginkel was at Berlin.
+
+- **4 May.** The allies of Seville have agreed on a plan of operations. They will appear before Livorno and, if the Grand Duke of Tuscany alone resists, take it by
+  force. If the Emperor helps him, they turn to Sicily. An attack on Naples was judged too hazardous and is dropped for this year. The Emperor is not to be attacked in the Empire or in the
+  Austrian Netherlands, although Spain presses for it. The Republic's mediation would have carried weight if Van der Meer had not hastened the accession.
+  The postscript goes further: no force at Livorno, but straight to Sicily. The British ministers are as uncertain as he is about "the marriages".
+- **21 May.** Spinola first opposed the plan fiercely and then approved it. The contingents are nearly settled. At the same time there is an offer to
+  the Emperor: the three allies guarantee his states in Italy, also in the female line. The words "Pragmatic Sanction" are avoided, because France refuses to guarantee his states in Germany. Postscript of
+  30 May: the plan was given to the Imperial ministers on the 27th. If the answer is delayed, the Allies will have to give Spain the reins. In Goslinga's own hand follows: the letter had been held
+  back for a week; the States General have resolved on the proposal to renew the old alliances, but no step of the King of Prussia is known; condolences on the death of Ginkel's brother; and in the margin a greeting to
+  General Bork, whom Goslinga had known at the siege of Bouchain.
+- **23 July.** The Emperor's answer would destroy the Treaty of Seville. A plan of war has gone to The Hague. Goslinga fears that the jealousy between France and Britain will make it all go up in smoke.
+  The end, in clear French: was the minister (Hotham, who had left Berlin in haste) not a little too hasty?
+- **17 August.** The Imperial ministers have had a dry answer and nothing moves. Königsegg has taken a house in Paris, but the aim is to drag the talks out all winter. The Spaniards are preparing their project and will risk it even without the French.
+  The King (probably of Prussia) had a "petite vivacité" (probably the quarrel with Hotham): it should have no consequences. The English have already sailed to join the Spaniards. With measures of vigour one would get the better of the Emperor, but Goslinga sees little prospect of it on the side of France, and less of the Republic. A trip home is
+  planned for the end of next month, "met intentie om niet weder te komen": with the intention not to come back.
+- **16 September.** The first half, in clear French, is about the "misfortune in the person of the Prince" of Prussia (probably the arrest of the Crown Prince, the later Frederick the Great, in August): all Europe is watching, and one can only pray that the father will show mercy.
+  In numbers: a plan of operation for next year is being worked on, but Goslinga is "as convinced as ever that France does not want war. All that she does is only comedy", and she will seize the Pope's mediation if it offers a way out. Ginkel's idea about the King of Poland would be good if Paris were in earnest; "Mr de Hoim" should not be put off.
+  The Emperor's court is so stiff that France may still have to draw the sword, so as not to break with Spain, which her trade cannot do without. A new and great quarrel with Great Britain over the demolition of the port of Dunkirk makes war less likely again. At the end: praise for a king who has abdicated and gone to
+  Chambéry (probably Victor Amadeus II of Sardinia); he saw through the conduct of France.
+
+**Background** (general knowledge, not from these letters). The Treaty of Seville (9 November 1729; France, Great Britain and Spain, the Republic joining the same month) promised Spanish garrisons in Livorno, Porto Ferraio, Parma and
+Piacenza for Don Carlos. The Emperor refused them and wanted the Pragmatic Sanction guaranteed. He gave way in the Treaty of Vienna of March 1731. Frans van der Meer was the Republic's ambassador in Spain. "The marriages" are
+probably the double marriage planned between the houses of Prussia and Hanover, for which Sir Charles Hotham was at Berlin in 1730; the letter does not name them. "Mr de Hoim" is probably Count Karl Heinrich von Hoym, minister of Saxony-Poland and before that envoy in Paris.
+
+## Which sheet is which (scans 29 to 40)
+
+- **Scans 29 and 30 are the front and back of one leaf.** Each shows through on the other, and the text runs on. The date is 17 August 1730.
+- **Scans 33 to 36 are the letter of 16 September 1730**: two leaves, four pages in order; the text runs on from each to the next. The date on scan 33 is "Paris le 16 de Sept 1730", the 6 written over another figure. The letter of 23 September confirms it: "Ma derniere, toute quasi en chifre, fut du 16".
+- **Scan 40 shows page 36 again**, with the last leaf of the letter of 23 September on it, and scan 38 a little more of its margin. An earlier version of this file had only that view. It gave the same numbers wherever the page shows (`1730-09-16_*` replaces it).
+- **Scans 37 and 38 are the letter of 23 September 1730**, Paris, front and back of a small leaf, all in clear French. It has no numbers and is not transcribed here. It pities the "malheureux Prince" and reports that Walpole and Poyntz have taken leave.
+
+## The key
+
+Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 1227: "Cijffer voor de Heer van Ginckel 1730". Inv. 1226 has the names once more. The scans are open on the archive's site. `key_book.tsv` is a copy of the whole book.
+
+- 1-155 are letters, in four tables. **156, 157, 158 or 159 in the text names the table** that holds until the next such number. That is why the July key gave no Dutch in May: 4 May uses 156 and 157, 21 May 158 and 157, July 158, 17 August and 16 September 157.
+- 201-999, and 1-100 with a roof (^), are words. 101^-999^ are names. Some numbers are left blank in the book.
+- Later hands changed names in inv. 1227 (292^ Seckendorff became the Prince of Anhalt-Dessau). The key has the names of 1730, as in inv. 1226.
+- 767^ "tractaet van Seville" was added in another hand in both copies.
+
+**Tests.** The key was frozen before these images were seen.
+
+| test | right book | wrong ones |
+|---|---|---|
+| July, letters against the slip of 1730 | 65 of 66 | tables 156, 157, 159: 0; 10,000 shuffled tables: at most 10 |
+| July, words and names against the slip | 36 of 41 | lists moved by 1 to 60 places: at most 1 |
+| 4 May, letters: likeness to Dutch (higher is better) | -2.62 | best wrong order of tables -2.79; best of 5,000 shuffles -3.82 |
+| 21 May, letters | -2.53 | -3.56; -4.20 |
+| 17 August (scan 30), letters: likeness to French, table 157 (named in the margin) | -2.86 | other tables at best -6.26; 1 of 10,000 shuffles as good |
+| 16 September, last page as seen on scan 40, letters, table 157 (named on scan 35, which was seen only later) | -2.41 | other tables at best -4.47; best of 10,000 shuffles -3.34 |
+| 17 August (scan 30), the seven words and names: how many fit the sentence | 7 of 7 | lists moved by 7, 23 and -11 places: 4, 2 and 0 |
+
+The first two and the last three were planned, with the pass mark, before the run. The judge of the last one did not know which list was the right one. The two for May were run after the letters had been decoded, as a control. The test on scan 40 picked table 157 when no page naming a table had been seen; scan 35 then turned out to name 157 in its third line. Part of 4 May (scan 8) had been decoded before the plan was written, so it was not a blind test.
+
+## Numbers and count
+
+Two AI agents copied every number without sight of each other. In the first three letters there were four places where the second copy left two options. These were settled by the shape on enlarged images before anything was decoded (478 at 8.11, 151 at 9.12, 64 at 12.8, 128 at
+12.16). 151 at 9.12 could still be 751 in shape. On scans 14, 30 and 40 the copies agree but for three places with two options: 30.6 (last number 37), 30.13 (793) and 40.1 (1 after 20; one number rubbed out; last number 37). On scans 33 to 36 the copies agree on 532 of the 545 numbers. At the other 13 one or both left more than one option or a gap; none was read outright differently. The doubts are listed below.
+The clear French of July (scans 23 to 27) was copied once and compared with the images. On scan 14 the writing of scan 13 shows through strongly; 253^ stands over it but is in dark ink of its own, and its 5 is thickened. 744^ is clear.
+
+A third agent, which had not made the reading, divided and counted the words itself; its count is the one above (`*_words.tsv`, `count.py`). It compared 231 numbers with the images and 80 entries of the key with the book: no difference. It
+was strict: two of its four open words are given by the book but do not fit their sentence. For scans 14, 30 and 40 a fourth agent did the same, and read every number from the image before decoding. One differs:
+it saw 799 at 30.13, where we had 793; the shape does not settle it, so the word is not counted. A fifth agent, which had not seen the reading, went through scans 35 and 36, divided and counted the words; its count is used. It differed only on clear words (35.18 "Du"; "bon" in 35.23 is not struck out), and both are now as it read them.
+
+**Changes against the earlier transcription.** Five numbers in July (23.5 `94` for 92, 24.21 `104^` for 109^, 27.5 and 27.7 `45` for 95, 27.13 `42` for 92) and 16 on scan 8, mostly 4 for 9: in this hand the 4 has a small closed loop and a short straight tail. All
+fit the book, though they were settled without it. In July, 158 is the number of the table and 478 is "een", so the two holes of the slip reading are closed. 453 is "dien", where the slip has "deese"; 207 942 is "aen die van".
+
+**Open words**
+
+| place | number | the book has | remark |
 |---|---|---|---|
-| Compiègne, 23 July 1730, to "Monsieur de Ginkel" | 23, 24, 27 (slip on 25) | **read** | 78 cipher words: 29 spelled from letter groups verbatim, 46 word/name groups (values from the slip), 1 marked repair, 2 holes |
-| Fontainebleau, May 1730 (scan 8) | 8 | **not read** | held-out test only (130 groups transcribed, first 16 lines) |
+| 21 May, 11.7 | 916^ | nothing | "the plan against ...". 913^ is Sicily, and the letter of 4 May names Sicily as the aim. Probable, not counted. |
+| 23 July, 27.6 | 914^ | nothing | The slip of 1730 has "Sicilien". So Ginkel's own copy may have had the name there. |
+| 21 May, 11.13 | 725 | men sal | the sentence wants "men" (723) |
+| 23 July, 27.10 | 937 | tusschen (between) | the slip has it too; one side of the "between" is missing |
+| 30.8 | 80 13 | nw | clear on the image; "ni" would be 80 33 |
+| 30.9 | 6 74 63 80 | biin | clear on the image; "bien" would have 61 for 63 |
+| 30.13 | 793 | om | fits, but the last figure may be 9 |
+| 35.18 | 61 8 ? 9 20 | en?or | a 2, then a blot; "encor" with 2 alone or 23 |
+| 36.1 | 20 1 27 71 ? 37 | rapo?t | one number rubbed out; "raport" with 20 |
+| 36.m1 | 4 35 10 | lms | "les" would have 31 for 35; a pen stroke crosses the figure, the flag of a 5 is there |
 
-The July letter is written in French; its Dutch passages carry the code, with clear Dutch words between the code
-groups. A loose slip in a second hand lies on the third page (scan 25; the same page without the slip is scan 27).
-It gives all the coded Dutch passages in plain text, so it is a contemporary decipherment of this letter only.
+An erased word after 401 on line 27.4 looks like "Koning".
 
-## System
+## Transcription doubts
 
-Numbers with a point after every group, set into clear Dutch.
+Settled on enlarged images before decoding, unless it says otherwise.
 
-- Groups up to about 160: single letters, several homophones per letter, no word division inside a coded stretch
-  (e 19, 42, 56, 85, 92, 112, 139; o 37, 38, 49, 68, 76, 88, 98, 115; n 10, 58, 79, 105, 153; 91 = ij).
-- Groups from about 200 to 970: words, in roughly alphabetical order (207 aen, 418 dat, 421 de, 433 dese, 457 dit,
-  479 een, 491 en, 582 het, 623 ick, 639 in, 669 konnen, 697 maar, 729 met, 806 onse, 809 op, 814 over, 856 saken,
-  866 seer, 881 sijnde, 888 soo, 937 tusschen, 947 van de, 958 veel). Common words have two groups (en 491/492, het
-  582/585, dese 433/453).
-- Groups with a caret over the last digit: names and titles (103^ and 109^ the Emperor, 253^ the King of Prussia,
-  286^ the British minister, 292^ Seckendorff, 342^ the King of Great Britain, 697^ the King of France, 704^ the
-  Keeper of the Seals, 744^ Spain, 914^ Sicily; also 12^ "werdt"). 697 without the caret is "maar", so the caret makes
-  a separate group.
+- 478 (8.11) - read: 478; checked: image, decode, transcription; 7 written over another figure
+- 151 (9.12) - read: 151; checked: image, decode, transcription; one stroke with a small flag, 751 possible in shape
+- 64 (12.8) and 128 (12.16) - read: as given; checked: image, decode, transcription; 64 written over another figure
+- 253^ (14.13) - read: 253^; checked: image, decode, transcription; its 5 is thickened
+- last number of 30.6 - read: 37; checked: image, decode, transcription; no dot of a 5
+- 793 (30.13) - read: 793, not counted; checked: image, decode, transcription; the last agent saw 799
+- first number of 35.6 - read: 33; checked: image, decode, transcription; closed top but no long tail, so not 39
+- sixth number of 35.6 - read: 14; checked: image, decode, transcription; a third figure after it is scribbled out
+- sixth number of 35.10 - read: 64; checked: image, decode, transcription; a heavy 4 over a 6
+- tenth number of 35.18 - read: lost; checked: image, decode, transcription; 2 and a blot as wide as one figure
+- 55 (35.22) - read: 55; checked: image, decode, transcription; the two figures stand as close as those of 51 and 54
+- sixth number of 35.23 - read: 4; checked: image, decode, transcription; one figure after it is blotted out
+- number before "avec" (35.26) - read: 31; checked: image, decode, transcription; closed top, no long tail, so not 91
+- next to last number of 36.1 - read: lost; checked: image, decode, transcription; rubbed out here and on scan 40; the last one is 37, repeated above the line
+- second number of 36.10 - read: 7; checked: image, decode, transcription; a blot stands before it
+- 1 added after 51 (36.10) - read: 51 1; checked: image, decode, transcription; it stands above the point between 51 and 3
+- first number of 36.26 - read: 27; checked: image, decode, transcription; half lost in the fold
+- 35 (36.m1) - read: 35; checked: image, decode, transcription; the body could be a 1, the flag is that of a 5
+- places of 46 and 20, added above the line (36.m1) - read: 88 46 20 and 91 20 "oit"; checked: image, decode; the image allows either side; the place of the 20 was fixed after decoding, no figure was changed
 
-## Key source and key
+## The slip on scans 69 and 70
 
-`pairs.tsv` pairs every one of the 253 code groups of the letter, in order, with the slip (`gloss_slip_scan25.txt`);
-`scripts/build_key.py` checks that the pairs cover the transcription group for group and builds `key.tsv` /
-`key_frozen.tsv`: 107 entries, one per group (66 letter groups, 41 word/name groups), no conflicts. The letter has
-253 code-group occurrences of 109 distinct groups: the 107 of the key and the two holes 158 and 478. Where the slip
-and the groups spell a word differently the pair notes it (volkomen / volkomene, onderrigten / onderighten); the
-slip spells group 253^ "de Coning van Pruyssen" once and "de Coning van Pruysse" once, and the key keeps the first
-spelling.
+`gloss_slip_scan69.txt`. A decipherment in Dutch, without numbers: a talk with the Keeper of the Seals about what each ally would contribute if the Emperor made war, England's likely reluctance, the
+expiring treaty with Hesse-Cassel, a new convention, and treaties with Sardinia and the Princes of the Empire. **It fits none of the five letters** (16 September, compared as a whole, has nothing of it). Its cipher letter is not elsewhere in the file either: all 79 scans were looked at, and 1 to 4, 6, 16 to 22, 26, 31, 32, 39, 41 to 67 and 71 to 79 have no page in numbers. It lies on a letter dated "Donjum le 8 de juin 1731". Dongjum was Goslinga's
+home, and he died there in October 1731, so the year is not 1733 as read before. The slip may have been put there later.
 
-## Held-out tests
+## Who read it before
 
-1. **Split test inside the letter** (`scripts/build_key.py`): key built from the pairs up to "verdwinen" (part A)
-   and applied to the last paragraph (part B, from "De 704^ verhaalde", 63 groups, 23 words). Of the 38 part-B
-   groups that the part-A key knows, 38 agree with the slip, 0 wrong; 25 part-B groups are not in the part-A key;
-   4 of 23 words are fully given by it. (Before the 253^ correction below these figures were 37, 26 and 3.) This confirms the letter groups; the word groups of part B are mostly
-   new and rest on the slip.
-2. **Cross-letter test on the May 1730 page** (scan 8, no slip; `heldout_fontainebleau1730_*`): the frozen key gives
-   no Dutch from the letter groups ("hswlls", "gtsmb", "ixe?f?ij"). The 130 code-group occurrences are 96 distinct
-   groups. 46 of the 82 low-group occurrences (23 of 50 distinct low groups) are in the key but give nonsense, so
-   the May letters use another letter table, or their low groups mean something else. Of the 48 high or caret-group
-   occurrences (46 distinct) 8 are in the key and a few fit the context (958 veel after "geoordeelt 418 [dat]", 744^ after
-   "van", 201 and 203 for aen/aan in "yders 201 deel" and "morgen 203"), which suggests the word list may be shared.
-   Not tested further. Result: the key does not read the May letter.
-
-## Transcription
-
-`SIGN_CONVENTIONS.md` was written before the key. Pass 1 from 1x crops, pass 2 from 2x half-line crops
-(`scripts/stack.py`) plus a 4x look at two groups. 17 lines differed; each was settled on the image: 292 vs 292^
-(caret seen), 91 vs 41 (the 4 of this hand), 5 vs 7, 34 vs 37, 21 vs 41 and ?6 vs 76 in "oorlog" (the second group
-there is written over an erasure with 49 above it), 68 vs 66, 103 vs 105, 32 vs 34 (Engelandt), 805 vs 806. A first
-set of screenshots had blurred tiles over part of each page and was not used.
-
-Blind review (13 Nov 2026, an independent AI reader working from the images before opening the transcription):
-60 code groups of six lines (23.1, 23.2, 23.3, 27.6, 27.9, 27.10/27.11) compared, 59 agree. The one difference is a
-caret over 253 in 23.1 ("aan 253^ heeft"), which both passes had missed; it is corrected in
-`transcription_goslinga1730.txt` (the pass files are left as they were). The key therefore no longer holds 253 and
-253^ as two groups for the King of Prussia.
-
-## Reading
-
-`scripts/check_marks.py` rebuilds `decryption_goslinga1730.txt` from the transcription and the frozen key, runs
-`scripts/reading.py check` on `reading_goslinga1730_marked.md` (every departure marked) and re-runs the key build. It
-passes. Counts: 78 cipher words; 29 spelled verbatim from letter groups; 46 word or name groups (value from the slip
-only); 1 marked repair (`{e/w}aer`: the first group of "waer" is 92, which is e in six other places); 2 holes (158,
-in the left margin before "waer", and 478, before "volkomene"; the slip renders neither). 75 of 78 = 96.2% read from
-the signs without repair.
-
-Content: Seckendorff's information to the King of Prussia proved true; the Emperor's answer agrees with it and its
-points follow in French; a plan of war and operations has been drawn up; if things are settled and carried out in
-full harmony, the Emperor will in all likelihood listen to reason; but the jealousy between the Kings of France and
-Great Britain, a British letter to Spain and another from "this court" (probably the French court, where the writer
-is) about the expedition to Sicily may make all these measures go up in smoke; the Keeper of the Seals told of an
-incident between the British minister and the King of Prussia; the writer asks the addressee to tell him whether it
-is true.
-
-Reading checker (`docs/_check_reading.py --file`, origin/main 65cdcd9d5, re-run 13 Nov 2026 after the corrections of
-the blind review):
-
-| file | clean share |
-|---|---|
-| reading_goslinga1730.md (whole file: English header, original spelling, modern spelling, notes) | 14/47 = 0.298 |
-| original-spelling section alone | 0/11 = 0.0 |
-| modern-spelling section alone | 5/11 = 0.455 |
-| translation_goslinga1730.md | 22/23 = 0.957 |
-| decryption_goslinga1730.txt (unspaced letter runs) | 1/18 = 0.056 |
-
-The low Dutch scores come from the checker's Dutch word list (6,771 words), not from holes in the text. In the
-modern-spelling section the only real holes are [#158] and [#478]; the other misses are ordinary Dutch words the
-list does not hold (tussen, zo, informatie, conform, behelst, substantie, operatie, harmonie, gearresteerd,
-waarschijnlijkheid, jaloezie, expeditie, heilzame, conferentie, voorval, belemmering, onderrichten). In the
-original spelling it also misses the period forms (ick, seer, soo, dese, saken, konnen, sullen, waer, aen).
-
-## Correction from the blind review
-
-Group 12^ was first given as "nie werdt", which made the sentence on the Emperor negative ("if it is not settled").
-On the slip, line 7 ends "volkomen eharmoo" and line 8 begins "nie werdt": "nie" is the end of "harmonie", split
-over the line, and the letter groups before 12^ already spell "harmonie" in full (8 7 41 20 98 79 9 85). So 12^ =
-"werdt", and the sentence is positive: "if it is [#478] settled and carried out in full harmony, the Emperor will
-in all likelihood listen to reason". Corrected in `pairs.tsv`, the key, the decryption, both readings and the
-translation; the word counts do not change.
-
-## Prior art (checked 12 Nov 2026)
-
-Two web searches (Goslinga, Compiègne 1730, Ginkel, Seckendorff, gecijferd, Middachten; Goslinga, Van Reede, 1730,
-Soissons, edition, cipher). Found only the edition of the Slingelandt-Goslinga correspondence (W.A. van Rappard,
-1978; another series) and general work on the Congress of Soissons (F. Dhondt). No edition or modern decipherment of
-these letters. The vetting of 11 Nov 2026 found nothing in DECODE, Tomokiyo or Lasry. The slip in the folder is a
-contemporary decipherment and was used as the crib; say so in any write-up. In this repository "Goslinga" also
-occurs in `targets/geertruidenberg/decode/api_2796.json`, a DECODE record of a 1713 document addressed to Buys and
-Goslinga: another document, not this folder.
+- **The writer of the slip (1730)**, for the Dutch of the July letter (`gloss_slip_scan25.txt`).
+- **WAINUT (LcCompany)**, 12 November 2026: read the July letter from the slip, rebuilt 107 values from it and transcribed scan 8 in part. Those files are kept: `NOTES_slip_reading_2026-11.md`, `*_goslinga1730*`, `pairs.tsv`, `key.tsv`, `key_frozen.tsv`, `heldout_*`, `scripts/`.
+- **Brice Dudout**, 24 December 2026: showed that scan 8 alone is too short to be broken without a key (`may1730_attack/`).
+- For the letters of May, 17 August and 16 September no earlier reading was found. WAINUT had noted scans 30 and 40 as a number code not yet examined. The printed letters of Slingelandt and Goslinga (Van Rappard 1978) are another series and were not seen.
 
 ## Remaining gaps
 
-- Groups 158 and 478 of the July letter - blocker: open-codes; each occurs once and the slip renders neither.
-- The word and name groups of the July letter - blocker: too-short; their values rest on the slip only, and none is
-  confirmed by a second occurrence outside this letter.
-- The May 1730 letters from Fontainebleau (scans 5/7, 8, 9, 11-13) - blocker: no-key-material; another letter
-  table, not solved. A ciphertext-only attack on the 81 low groups of scan 8 failed its feasibility test (24 Dec 2026,
-  `may1730_attack/RESULTS.md`): the solver used there needs about 800 low groups; a stronger one may need fewer. Scans 5, 7, 9 and 11-13 must be transcribed first.
-- Scans 30 and 40 - blocker: not-attempted; a number code in French in another style, not examined.
-- The second decipherment slip on scan 69 (dateline read as 1 June 1733, uncertain) - blocker: not-attempted; its
-  cipher letter was not found among the scans fetched, and it was not paired.
-- The key Gelders Archief 0613 inv. 3973 ("Sleutel voor geheimschrift") - blocker: needs-physical-access; not
-  scanned, not compared.
-- A human check of the transcription - blocker: not-attempted; one blind review only (an AI reader, 60 code groups
-  of six lines and the 8 sentences), no human palaeographer. The split test checks the letter table only, since
-  part B is also on the slip.
+- Numbers 914^ and 916^ - blocker: no-key-material; blank in both copies of the book. Ginkel's own copy may have them (perhaps inv. 3973, "Sleutel voor geheimschrift", not scanned).
+- Numbers 725 and 937, "nw" (30.8) and "biin" (30.9) - blocker: too-short; the figures are clear and the book gives something that does not fit. Probably slips of the encipherer.
+- 793 or 799 (30.13), one number under a blot (35.18), one rubbed out (36.1) - blocker: illegible; scan 40 shows 36.1 no better.
+- "lms" for "les" (36.m1) - blocker: too-short; probably a slip of the encipherer (35 for 31).
+- The cipher letter that belongs to the slip on scans 69 and 70 - blocker: needs-physical-access; not among the letters of this file that we saw, and where it is kept is not known. The slip itself is transcribed.
 
 ## Escalation
 
-- [x] siblings: the May 1730 page from Fontainebleau (scan 8) tested with the July key; its letter groups give no
-  Dutch
-- [x] clear-pages: the contemporary slip on scan 25 used as the crib for the July letter; the slip on scan 69 not
-  paired
-- [ ] known-keys: Gelders Archief 0613 inv. 3973 ("Sleutel voor geheimschrift") is not scanned; not seen
-- [x] print: web searches (12 Nov 2026) and the catalogue vetting (DECODE, Tomokiyo, Lasry; 11 Nov 2026) found no
-  edition or decipherment; the printed Slingelandt-Goslinga correspondence (Van Rappard 1978) is another series and
-  was not seen
-- [ ] key-rebuild: the May 1730 letter table not rebuilt; too little text on scan 8 for a ciphertext-only attack
-  (`may1730_attack/`, 24 Dec 2026)
-- [ ] retry: groups 158 and 478 not retried beyond the slip
-
-## Image route
-
-www.archieven.nl search (`miadt=37`, `micode=0613`, term `Goslinga`), open item 3889, click the first thumbnail, type
-the scan number in the viewer frame, screenshot (`scripts/anl_view.py`, after Dan Bourdeau's
-`research/sweep_2026-11-11_dutch_2/anl_view2.js`). Device scale 2 and a wait of 14-15 s per page are needed to get
-sharp tiles. User-Agent WAINUT-research, one page at a time. No block met.
+- [x] siblings: all 79 scans of the file were looked at; every page in numbers is decoded
+- [x] clear-pages: both slips used (scan 25 agrees with the July letter; scan 69 fits none of the letters)
+- [x] known-keys: the code book of the time found in the Fagel archive and copied in full; inv. 3973 is not scanned
+- [x] print: web searches of 12 November and 25 December 2026; no edition of these letters found
+- [x] key-rebuild: not needed; the book is complete but for its blanks
+- [x] retry: every open word looked at again on the image by a second agent
 
 ## Files
 
-`SIGN_CONVENTIONS.md`, `transcription_goslinga1730_pass1.txt`, `..._pass2.txt`, `transcription_goslinga1730.txt`,
-`gloss_slip_scan25.txt`, `pairs.tsv`, `key.tsv`, `key_frozen.tsv`, `decryption_goslinga1730.txt`,
-`reading_goslinga1730.md`, `reading_goslinga1730_marked.md`, `translation_goslinga1730.md`,
-`heldout_fontainebleau1730_transcription.txt`, `heldout_fontainebleau1730_decryption.txt`, `profile.json`,
-`scripts/` (anl_view.py, crop.py, stack.py,
-build_key.py, decrypt.py, reading.py, check_marks.py).
-
-## Integration check (13 Nov 2026)
-
-Re-run and re-checked before integration; nothing in the files was changed except this note and a profile step.
-
-- Reproduced: `scripts/check_marks.py` passes (pairs cover all 253 groups, 107 keys, 0 conflicts, split test 38 of 38
-  known groups agree, 25 unknown, 0 wrong); `docs/_check_profile.py` valid. An independent decoder written from
-  `key_frozen.tsv` and the transcription gives the same text as `decryption_goslinga1730.txt`.
-- Images: scans 23 and 27 fetched on 13 Nov 2026 (Zoomify tiles of the archive viewer, one request at a time) and about
-  70 code groups compared by eye (lines 23.1, 23.2, 27.3, 27.4, 27.10-27.12, carets included): all agree except three
-  glyph doubts the transcriber had already settled on the image (41 or 21 in 23.2, 81 or 61 in 27.11, 888 or 088 in
-  27.10). Scan 24 and the slip on scan 25 were not re-read.
-- What the figure means: the key is the slip aligned with the groups. 29 of the 78 cipher words are spelled out of
-  letter groups alone (confirmed by repeated groups); 46 are word or name groups whose values rest on the slip only.
-  75 of 78 = 96.2% is therefore a reading from the slip, with the letter table cross-checked, not a ciphertext-only
-  result. The split test is internal to a letter the slip covers.
-- Other targets: none shares this code (the Van Reede targets vanreede1787, 1792, 1793, reede1789, reede1796 are Arend
-  Willem van Reede's Berlin despatches 1787-1814 in the Grand Chiffre and in marked 3-digit codes; this is Goslinga to
-  Reinhard van Reede-Ginkel, 1730, another writer, key and archive).
-- The May 1730 letters (another letter table, 130 groups transcribed) are workable by a ciphertext-only attack on
-  the low groups, so the target is not "read in part with outside blockers": it stays in progress with no page.
+For each letter: `*_transcription.txt`, `*_decryption.txt` (unedited output of `decode.py`), `*_words.tsv`, `*_reading.md`, `*_translation.md`. `key_book.tsv`, `decode.py`, `count.py`, `replay.py` (for `docs/_replay.py`). In the readings ⟦ ⟧ marks what stands in numbers; `1730-08-17` and `1730-09-16` keep the faults of the numbers. AI agents did the
+work (model not named).

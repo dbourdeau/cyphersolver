@@ -1,6 +1,6 @@
 # pinckney1793 — Jefferson's Code No. 16 (Thomas Pinckney's London code, Weber's "663" code), 1793-1813
 
-One code, thirteen documents. The first seven: Thomas Pinckney to Jefferson, London, 28 Aug 1793 (part of catalogue no. 484, Founders Online
+One code, fourteen documents. The first seven: Thomas Pinckney to Jefferson, London, 28 Aug 1793 (part of catalogue no. 484, Founders Online
 sweep, `research/founders_emlo/`); Pinckney from Spain and Paris, 1795 (two files); William Eaton at Tunis, 25 May 1801;
 Hammuda Bey to Jefferson, 8 Sep 1802, in Eaton's coded copy with Eaton's postscript; Eaton, 22 Oct 1802; Tobias Lear,
 [Jan] 1813. The 1793 passage was worked on 26-27 Oct 2026 inside `targets/legation1788/`; the six later letters, the
@@ -11,7 +11,8 @@ Since 14 Nov 2026 the folder also holds Tobias Lear's coded passages to Madison 
 key v5, unaltered (this target's Code No. 16 key as revised by Andrew Beling in the round of 11 Nov 2026, already in the
 repository: `beling/round_2026-11-11/code16_key_v5.tsv`) ("Lear's passages of 8 November and 31 December 1807", below; [`beling/round_2026-11-14_lear1807/`](beling/round_2026-11-14_lear1807/README.md)).
 Since 22 Dec 2026 it also holds four short coded passages by Lear of 9 March, 26 May and 12 August 1808 and 12 March 1809, and values and
-corrections drawn from them ("Lear's passages of 1808-09", below): thirteen documents in all.
+corrections drawn from them ("Lear's passages of 1808-09", below). Since 26 Dec 2026 also William Loughton Smith, Lisbon, 18 June 1799 (issue #4038, warrofua): fourteen
+documents in all.
 
 ## What it is
 
@@ -35,6 +36,7 @@ the) and lists as not located.
 | Lear to Madison, Algiers, 26 May 1808 (`lear_18080526`) | M23 roll 10 frames 0044 and 0098 | 39 | pencil at the foot of frame 0044 |
 | Lear to Madison, Algiers, 12 Aug 1808 (`lear_18080812`) | M23 roll 10 frame 0126 | 34 | the clear text on Founders Online |
 | Lear to the Secretary of State, Algiers, 12 Mar 1809 (`lear_18090312`) | M23 roll 10 frame 0165 | 36 | pencil over the numbers |
+| Smith to Pickering, Lisbon, 18 June 1799 (`smith_17990618`) | NARA M43 roll 4 frames 0182-0184 | 83 | none on the page; read with key v5 and a clerk's words in two other letters of Smith |
 
 ## How the cipher works
 
@@ -550,6 +552,24 @@ are one letter each. 1064 = ou, written also where the word needs u.
 **Not done.** Pinckney's bare frames of 1793-95 were not read again as a whole; `m30_image_corrections.tsv` lists the twelve wrong or doubtful groups met on the way,
 and there are surely more.
 
+## William Loughton Smith, Lisbon, No. 22, 18 June 1799 (warrofua, issue #4038, 26 Dec 2026)
+
+Found, transcribed and decoded by warrofua with Anthropic Claude (CC BY 4.0 by the statement in issues #3719 and #3726). Smith was the United States
+minister in Portugal. Pinto, the Portuguese minister, tells him that Portugal is about to treat with the Ottoman Porte, and asks about an
+alliance. Smith had just been named for Constantinople himself.
+
+Files: `ct/smith_17990618.txt`, `texts/smith_17990618_decryption.txt`, `texts/smith_17990618_reading.txt`, `local_values_smith1799.tsv` (82 values that a clerk
+wrote over the numbers in Smith's letters of 25 February and 27 December 1798, and corrections).
+
+Count: 48 cipher words, 40 whole, 8 holes (83.3%): read in part. The holes are 91 (open), four values from the sense (1326, 991, 783, 661), and three
+numbers with one figure off or blotted (641, 373, 1350).
+
+Corrections to the key proposed there, not yet applied to `key.tsv` or key v5: 1326 is not "british" (British = 1346, written three times over the number in Smith);
+1116 = ta, not en; 1142 = f, not ren; 152 = reason, not nor; 775 = lea, not bear; M30 roll 2 frame 0107 line 2 has 391, not 991.
+
+Checked in the review: the numbers on frames 0183 and 0184, both pages, agree with the transcription (373 looks like 873). Frame 0182 and the clerk's words in the two
+letters of 1798 were not opened. No decipherment of the time or print was found by the author; Rogers, *Evolution of a Federalist* (1962), was not opened.
+
 ## Transcription doubts
 
 - 12 Aug 1808, group 6, 1119 or 1179: 1119 by the enlarged image; two readings of three agree; 1179 = rn in Pinckney's letter of 5 Jul 1793.
@@ -567,6 +587,14 @@ and there are surely more.
 - Lear 31 Dec 1807 (0.906), 19 groups with no value (guesses marked in the reading: oblige 313, among 441 twice, af 1477, possib 85, fol-low 1422 715, gle 1108, oon 431, sor 1549, work 268, el 30, natur 201, ph 857, turn 931, event 1031, dou 208, bu 195, out 197) - blocker: no-key-material; none stands clearly in another Code No. 16 text we hold with a decipherment (208 is a doubtful reading under "If" in Eaton, 22 Oct 1802; 85 a doubtful one in Pinckney, 28 Oct 1795). The guesses are elements of Weber's list, but nothing outside the passage shows them. The key sheet (Lear family papers, unprinted), or a decipherment of this letter in a later Madison Papers volume, would settle them
 - Lear 8 Nov 1807 (0.833), 4 groups: 594 (hur), 511, 1356 (fes), 34 - blocker: no-key-material; as above, and no other occurrence of the four numbers
 - Code No. 16 groups without a value (about 1,600 elements; 537 in key v4, 549 in v5; 58 rows added or corrected on 22 Dec 2026) - blocker: no-key-material; the original key (Lear family papers) is unprinted and was sold in 2010 to an unnamed buyer (contributor's notes)
+- smith_17990618 `1326` (meet) - blocker: open-codes: value from the sense, or one figure off or blotted
+- smith_17990618 `91` (#) - blocker: open-codes: no value
+- smith_17990618 `1543.783.642` (sl.ow.ness) - blocker: open-codes: value from the sense, or one figure off or blotted
+- smith_17990618 `1465.1190.558.373` (in.de.ci.sion) - blocker: open-codes: value from the sense, or one figure off or blotted
+- smith_17990618 `641` (bring) - blocker: open-codes: value from the sense, or one figure off or blotted
+- smith_17990618 `991` (promise) - blocker: open-codes: value from the sense, or one figure off or blotted
+- smith_17990618 `1521.661.1116.1448+` (ad.van.ta.ge-s) - blocker: open-codes: value from the sense, or one figure off or blotted
+- smith_17990618 `450.1350.606` (poli.ti.cal) - blocker: open-codes: value from the sense, or one figure off or blotted
 
 ## Escalation
 

@@ -2,6 +2,134 @@
  "note": "Files whose SHA-256 in a hash manifest no longer matches, checked 9 Dec 2026, each with the reason. A manifest is a record of what was frozen: it is not rewritten to fit a later file, and a later deliberate edit is not undone. tools/frozen_attributes.py --verify skips these and fails on any other mismatch.",
  "exceptions": [
   {
+   "manifest": "targets/carlos1924/SHA256SUMS",
+   "file": "targets/carlos1924/profile.json",
+   "sha256": "99b6e7d1b8774334682825e94b45c06be8bf6334c94ae25ffe54c27459f72424",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks added by the maintainers after PR #4023 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/pacheco1926/flowers_letters_1926/SHA256SUMS",
+   "file": "targets/pacheco1926/flowers_letters_1926/profile.json",
+   "sha256": "211880d5f93bab88daedb253f54676be2d088938932bbce1a0335effa4bfe695",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks added by the maintainers after PR #4022 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/duhart1926/letter_1926-10-13/SHA256SUMS",
+   "file": "targets/duhart1926/letter_1926-10-13/profile.json",
+   "sha256": "74a9488e73f2f4cbfc1dbb8ee3a95ec9af39d1f5e5be2ef85ce5a135fdc2a538",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks added by the maintainers after PR #4020 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/mina1922/espinosa_letters_1924-1925/SHA256SUMS",
+   "file": "targets/mina1922/espinosa_letters_1924-1925/profile.json",
+   "sha256": "8d1fcde9c48bb45d5ee29a66f7cffb531f43771488e18d17d08dd111e01b0c07",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks added by the maintainers after PR #4019 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/seavell1923/letters_1924-1926/SHA256SUMS",
+   "file": "targets/seavell1923/letters_1924-1926/profile.json",
+   "sha256": "85a0be7761d0d9934cf9504734c342d487d12bc03ca0aaba5b156b5065d56739",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks added by the maintainers after PR #4018 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/mendez1926/letters_1926_more/SHA256SUMS",
+   "file": "targets/mendez1926/letters_1926_more/profile.json",
+   "sha256": "7a92d75d6342badc3e9e26738a123ff94d7c0cf8a9d2f09a176dcf836108d293",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks added by the maintainers after PR #4017 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/elpaso1928/letter_1928-11-28/SHA256SUMS",
+   "file": "targets/elpaso1928/letter_1928-11-28/profile.json",
+   "sha256": "97bc01204e803cf67e83e0f4e703f71931f402b92838f1b2db63f8b473db477b",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks added by the maintainers after PR #4016 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/rosas1927/SHA256SUMS",
+   "file": "targets/rosas1927/profile.json",
+   "sha256": "28b44f728b7479a3c61d6422cc12220f5a2b1714efd23256fe9bac2d8f32c3a2",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks added by the maintainers after PR #4015 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/servin1923/letters_1924-1927/SHA256SUMS",
+   "file": "targets/servin1923/letters_1924-1927/NOTES.md",
+   "sha256": "6b3c2d35e175aabbe152d62a7877a8f61964a4d2034469a5f9a2207213c0e979",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks, translation paths and three states set by the maintainers after PR #4004 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/servin1923/letters_1924-1927/SHA256SUMS",
+   "file": "targets/servin1923/letters_1924-1927/profile.json",
+   "sha256": "91da07765ba08b5c9f6b2a03ebc315cdf381e81a008398275f7a227f57cbe77e",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks, translation paths and three states set by the maintainers after PR #4004 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/servin1923/letters_1924-1927/SHA256SUMS",
+   "file": "targets/servin1923/letters_1924-1927/texts/DCXXI.12.1214.2_reading.md",
+   "sha256": "4796c65a698d5652f2a11a0139365bc74274d671aeaeb4a4727169f81a514e88",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks, translation paths and three states set by the maintainers after PR #4004 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/duron1911/siblings/luque1354/PREREG.sha256",
+   "file": "targets/duron1911/siblings/luque1354/sweep.py",
+   "sha256": "8fb280dcc24f777a54bdd70b014305212e732a298dcb46d43b26d96ab7f49647",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the hashed version had local folder paths; the PR ships the script with those paths changed (README of the folder). The hashed version is not in the repository"
+  },
+  {
+   "manifest": "targets/duron1911/siblings/luque1354/PREREG.sha256",
+   "file": "targets/duron1911/siblings/luque1354/run.py",
+   "sha256": "c6855d66ac2068904c7b3877bad3e4c9389e9596b887011d472e7ea837addd8c",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the hashed version had local folder paths; the PR ships the script with those paths changed (README of the folder). The hashed version is not in the repository"
+  },
+  {
+   "manifest": "targets/duron1911/siblings/luque1354/PREREG.sha256",
+   "file": "targets/duron1911/siblings/luque1354/run2.py",
+   "sha256": "f478bde1ee70d5a9c14581c7d4914bc04353c8dc4fe9f1b9e69b6273d627e50e",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the hashed version had local folder paths; the PR ships the script with those paths changed (README of the folder). The hashed version is not in the repository"
+  },
+  {
+   "manifest": "targets/duron1911/siblings/luque1354/PREREG.sha256",
+   "file": "targets/duron1911/siblings/luque1354/crib.py",
+   "sha256": "a0e05de757b53bca95b43f9296ebef328492847b522a7d870222406598a8b9ff",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the hashed version had local folder paths; the PR ships the script with those paths changed (README of the folder). The hashed version is not in the repository"
+  },
+  {
+   "manifest": "targets/duron1911/siblings/luque1354/PREREG.sha256",
+   "file": "targets/duron1911/siblings/luque1354/crib_ctrl.py",
+   "sha256": "e6a053ff8a16a602874a18ecaf6544c280763f63521304e2e007788decdab633",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the hashed version had local folder paths; the PR ships the script with those paths changed (README of the folder). The hashed version is not in the repository"
+  },
+  {
    "manifest": "targets/violet1921no947/SHA256SUMS",
    "file": "targets/violet1921no947/NOTES.md",
    "sha256": "ee4ddb08f0dd7996ddddd99960bb0e8a5ec14bc1d8b3b497cfbe102917a75b9f",
@@ -1912,6 +2040,46 @@
    "kind": "edited-after-hashing",
    "matches_commit": "b5366c1aba6",
    "reason": "corrections of 25 Dec 2026 after Jacob Houtrouw's blind copies of the pages (issues #3777 to #3794), applied by the maintainers; the hashed versions are in the git history"
+  },
+  {
+   "manifest": "targets/felicista1922/SHA256SUMS.txt",
+   "file": "targets/felicista1922/transcription_10770.txt",
+   "sha256": "b095c88a4779f8d0d84441f5a8e2428f6359433d9d50b6a37c350f6d07e5c78e",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "one group corrected, 49 to 47, after Brice Dudout's second copy (issue #4065); the hashed version is in the git history"
+  },
+  {
+   "manifest": "targets/felicista1922/FROZEN.sha256",
+   "file": "targets/felicista1922/transcription_10770.txt",
+   "sha256": "b095c88a4779f8d0d84441f5a8e2428f6359433d9d50b6a37c350f6d07e5c78e",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "one group corrected, 49 to 47, after Brice Dudout's second copy (issue #4065); the hashed version is in the git history"
+  },
+  {
+   "manifest": "targets/carlos1924/SHA256SUMS",
+   "file": "targets/carlos1924/NOTES.md",
+   "sha256": "8e1a7a6100d9da29b4e6d72d023f8e34b0daa694344df123edb3ab11bf04b079",
+   "kind": "edited-after-hashing",
+   "matches_commit": "46891323f53",
+   "reason": "maintainers' edit at the write-up of 26 Dec 2026 (PR #4023)"
+  },
+  {
+   "manifest": "targets/elpaso1928/SHA256SUMS",
+   "file": "targets/elpaso1928/NOTES.md",
+   "sha256": "1978e7e743b082c95a75c9d46e29f6798adc90e83825791bd0670514c9682f58",
+   "kind": "edited-after-hashing",
+   "matches_commit": "f695fa1c626",
+   "reason": "pointer to the folder escobar1928 added by the maintainers, 26 Dec 2026 (PR #4016)"
+  },
+  {
+   "manifest": "targets/rosas1927/SHA256SUMS",
+   "file": "targets/rosas1927/NOTES.md",
+   "sha256": "19ad6de5aca067938c0e32189e4dd3ca4554a7a62fc5049127c76867c95c9d8d",
+   "kind": "edited-after-hashing",
+   "matches_commit": "0464b2f0d47",
+   "reason": "maintainers' edit at the write-up of 26 Dec 2026 (PR #4015)"
   }
  ]
 }

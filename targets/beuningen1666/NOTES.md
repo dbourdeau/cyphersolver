@@ -32,6 +32,8 @@ The print has "C." before the numbers, but only E gives words: 14 letters, de he
 - beuningen9jul1666.g01 `13, 4, 23, 9, 24, 18, 13` - read: sid[n]eys; checked: image, decode, transcription; key gives sidoeys; 9 (o) for 8 (n), one digit. Counted as a hole.
 - beuningen15jan1666: the print has the setting letter C; E is needed. C and E are easily confused in handwriting.
 
+- beuningen4dec1665.g02 pos 7 `60` or `68` (`1881:0094R`) - read: unread hole `christ[...]ffel`; checked: image, decode, transcription; Craig Vander Galien read `60` on a tight crop while internal AI models read open-top `68` (comparing `38`/`58` and closed `60` three places later); treated as disputed and not counted as an exact word pending a whole-line eye check.
+
 ## Remaining gaps
 
 - beuningen15jan1666.g01 `334` (#) - blocker: open-codes: a code number for a person or state, open
@@ -51,3 +53,10 @@ The print has "C." before the numbers, but only E gives words: 14 letters, de he
 ## Who
 
 warrofua, with Anthropic Claude: both names, and the rule for the setting (issue #3756). The system: this project (hunt of 23 December 2026). Reviewed for the maintainers by an AI agent.
+
+## Supplement of 25 December 2026: 4 December 1665 (`inv. 1881:0094R`) and 35-code Paris 1665–1667 nomenclator
+
+In an unprinted Paris dispatch of 4 December 1665 marked to be omitted from copies (`Na. dit in copije / wt te laeten.`), Van Beuningen warns of English threats to French Caribbean colonies and proposes a joint Franco-Dutch concert; 1 of 2 bare cipher words is counted exact (`sint` under indicator `T.`), while the second (`christ[...]ffel`) is held disputed pending a whole-line eye check of g02 pos 7 (`60` vs `68`). Contributed by Craig Vander Galien with AI agents. Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs. The rest of the figures and readings were checked only by AI models (internal). Every existing file by warrofua remains untouched; all new files live in [supplement_2026-12-25/](supplement_2026-12-25/README.md).
+
+- **35-code Paris nomenclator (`supplement_2026-12-25/key_paris_1665_1667.tsv`):** Built from contemporary glosses in 14 letters (`inv. 1881, 1882, 1884`; sealed holdouts `1881:0090R` & `1884:0106R–0107L`: `403/405` tokens = `99.51%`, `15/15` codes). Directly resolves `beuningen15jan1666`'s open code **`334 = Engelandt`** (15 glosses), plus `295 = Denemarcken`, `307 = Sweden`, and `599 = vlote`.
+- **Clear-copy audit & checks:** Absent from Scheurleer Vol. 2, *Lettres*, Aitzema Vol. 5 (`bsb11055317`), and `1.01.02 inv. 6781, 11134, 3272, 4847` (`3272:0986L–R` & `4847:0118R` quote the surrounding glossed clause without naming the island); parallel Ruysch copy `1.01.02 inv. 12587.170` not checkable online. Warrofua's `replay.py` passes unchanged; `supplement_2026-12-25/replay_supplement.py --check` reproduces `beuningen4dec1665` (`1/2` exact, `1` unread disputed, `0` unmarked).
