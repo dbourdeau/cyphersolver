@@ -11,7 +11,7 @@ letter of 15 Aug 1716: 0.915 against a bar of 0.85, 1,000 shuffled keys at most 
 written protocol (four clear the bar, one misses it, 0.849); and the frozen held-out test of key v2 on 26 Dec 2026 on a
 letter transcribed after the freeze (copy of a letter of "170", Wusterhausen, 10 Sept 1716): 0.715 against 0.65, best of
 200 shuffled keys 0.121. Three corrections of the 1925 table (11 null, 19 b, 92 w) were frozen before the letter of 11 Sept
-1716 was transcribed and passed their test on it (`key/key_v3.tsv`). Earlier figures (769 of 983 on 5-11 Dec, 1,064 of
+1716 was decoded (11 while its first blind transcriptions were under way) and passed their test on it (`key/key_v3.tsv`). Earlier figures (769 of 983 on 5-11 Dec, 1,064 of
 1,260 on 19 Dec) took the measure's read words as the total and are superseded. Further cipher items of 695/03-04 are
 held locally and await transcription. No printed reading of these letters was found.
 
@@ -200,11 +200,13 @@ were listed. Four boundaries of the 1925 letter table look wrong; with them ever
 |---|---|---|---|---|
 | 19 | c | b | 5 of 5 want b (Meklenburg, hergeben, troubles, approbation, beaucoup) | not met in 10 Sept |
 | 48 | i | k | 2 of 2 (Gollofkin, Gedancken) | not met in 10 Sept |
-| 92-95 | u, v | w | 9 of 9 German or Russian w (Werder, gegenwärtigen, Gollowkin, wohl, wolte, will, weiter) | 92: 2 of 2 w (Wust[erhausen], Gniazdowsky) |
+| 92-95 | u, v | w | 10 of 11 German or Russian w (92: 6 of 6; 93: 3 of 3; 94: 1 of 2, the other place wants "a fait"; 95 not seen) | 92: 2 of 2 w (Wust[erhausen], Gniazdowsky) |
 | 11 | a | null | found in 10 Sept (meil-11-leure, de-11-vroit, du to-11-ut), then most of 47 old places | to be judged in the next letter |
 
 The first three were frozen and stamped (05:24:45 GMT) before the held-out letter was decoded; 11 = null after it
-(06:14:41 GMT), before the letter of 11 Sept was seen. The test on that letter (next section) accepted 11, 19 and 92;
+(06:14:41 GMT). The blind transcribers of the letter of 11 Sept had begun work at about 05:44 GMT and finished at 06:34-06:35
+GMT (local file times), so 11 was frozen while they worked, before either transcription was finished, settled or decoded; the
+session that wrote the freeze records that it had seen neither. Freezes and stamps: `verification/key_v3/`. The test on that letter (next section) accepted 11, 19 and 92;
 48 and 93-95 were not met and stay proposals.
 
 ## The letter of 11 Sept 1716 and the test of the key corrections (26 Dec 2026)
