@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "target": "fegraeus1632",
+  "title": "Johan Fegraeus (Strömfelt) to Ludwig Camerarius, Helsingör, 11 and 21 July 1632 (BSB Munich Clm 10406, scans 284 and 289; lead #2182)",
+  "documents": [
+    {
+      "id": "1632_07_11",
+      "read": "read in part",
+      "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10406 (Collectio Camerariana vol. 56), n. 74, MDZ bsb00116454 scans 283-284 (cipher on scan 284)",
+      "date": "1632-07-11",
+      "year": 1632,
+      "country": "Denmark",
+      "route": "Johan Fegraeus (Swedish resident, Helsingör) -> Ludwig Camerarius (The Hague)",
+      "places": {
+        "from": "Helsingör",
+        "to": "The Hague"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary interlinear German glosses by recipient Ludwig Camerarius cover 52 of 108 cipher tokens on scan 284; 56 cipher tokens are completely bare (unglossed).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 108,
+        "distinct": 69,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_1632_07_11.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Two independent blind AI readers (transcription_passA.txt, transcription_passB.txt) on 2400px MDZ IIIF scans bsb00116454 p284/p289 (374/406 = 92.12% raw agreement across both leaves), adjudicated on 5x crops; images not reproduced",
+        "image_quality": "fair"
+      }
+    },
+    {
+      "id": "1632_07_21",
+      "read": "read",
+      "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10406 (Collectio Camerariana vol. 56), n. 77, MDZ bsb00116454 scan 289 (scan 290 is blank verso)",
+      "date": "1632-07-21",
+      "year": 1632,
+      "country": "Denmark",
+      "route": "Johan Fegraeus (Swedish resident, Helsingör) -> Ludwig Camerarius (The Hague)",
+      "places": {
+        "from": "Helsingör",
+        "to": "The Hague"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary interlinear German glosses by recipient Ludwig Camerarius cover 151 of 296 cipher tokens on scan 289; 145 cipher tokens are completely bare (unglossed).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 296,
+        "distinct": 107,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_1632_07_21.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Two independent blind AI readers (transcription_passA.txt, transcription_passB.txt) on 2400px MDZ IIIF scan bsb00116454 p289 (374/406 = 92.12% raw agreement across both leaves), adjudicated on 5x crops; images not reproduced",
+        "image_quality": "fair"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Shared 1632-1633 Swedish royal chancery cipher: exact 4x6 boustrophedon homophonic two-digit letter matrix (12-83, 3 consecutive homophones per letter, z=12-14 to t=81-83), null block (84-99), 16 function/title signs (rr, aa, ll, mm, nn, n, dg, t, Q, O, OO, W, M, C, p, H), and a German-alphabetical 3-to-4-digit nomenclator (159-3906, with half-number entries 2066 1/2 and 2591 1/2). Spelled words are enciphered in 17th-century Swedish inside German/Latin host letters.",
+    "symbol_kind": "digits and letters",
+    "digit_groups": {
+      "width": "1-4",
+      "separation": "dots"
+    },
+    "distinct_symbols": 128,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 3,
+      "max_per_consonant": 3
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 43,
+      "kinds": [
+        "common words",
+        "names",
+        "places",
+        "phrases"
+      ],
+      "unread_groups": 1
+    },
+    "nulls": {
+      "present": true,
+      "count": 3
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "doubled_letters": "written twice",
+    "sibling_key": "targets/oxenstierna1633/key.tsv, targets/delagardie1632/key.tsv, and targets/grubbe1632/dudout/key.tsv (exact same 12-83 letter matrix, 84-99 null block, function signs, and German-alphabetical 3-4 digit nomenclator; 6 shared nomenclator codes 199, 1420, 1745, 1825, 1917, 2106 plus 37 newly attested codes)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Contemporary interlinear German glosses by recipient Ludwig Camerarius cover 203 of 404 active cipher tokens (50.2%) across BSB Munich Clm 10406 scans 284 and 289, leaving 201 cipher tokens (49.8%) completely bare (unglossed). No printed edition of these two letters was located; the underlying 1632-1633 Swedish chancery key family is also attested in targets/oxenstierna1633, targets/delagardie1632, and targets/grubbe1632.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext",
+      "sibling key"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Selected Lead #2182 and reviewed the research workflow; AI vision sessions fetched the MDZ IIIF scans, performed independent blind Pass A and Pass B transcriptions, harvested the glossed key, matched the 1632-1633 Swedish chancery sibling key, reconciled all 31 raw disagreements on 5x crops, and ran deterministic replay and matched-control verification.",
+    "tools": [
+      "decode.py (deterministic decoder)",
+      "verify_replay.py (replay and bare-run matched-control check)"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-26",
+    "last_date": "2026-12-26"
+  },
+  "solution": [
+    {
+      "date": "2026-12-26",
+      "kind": "access",
+      "what": "Fetched 2400px MDZ IIIF scans bsb00116454 pages 283, 284, 289, and 290 of BSB Munich Clm 10406 (Public Domain).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "Two independent blind AI vision readers transcribed all cipher lines on scans 284 and 289 (374/406 = 92.12% exact raw token agreement), followed by 5x crop adjudication of all 31 disagreements.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "sibling key",
+      "technique": [
+        "crib testing",
+        "key matching"
+      ],
+      "what": "Harvested all glossed spelled runs, function signs, and 43 German-alphabetical nomenclator codes; recovered the exact 4x6 boustrophedon matrix (12-83) and matched it 100% against the shared 1632-1633 Swedish chancery sibling keys (oxenstierna1633, delagardie1632, grubbe1632), resolving 201 bare (unglossed) tokens into 17th-century Swedish prose.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Verified deterministic mechanical replay (397/404 = 98.27% tokens mapped) and matched-control lexical fit of the unglossed Swedish spelled runs against lang/lexicons/sv.json.gz and 200 shuffled-key controls.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "method": "key recovered based on adjacent plaintext",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "key extended or corrected"
+    ],
+    "fraction_read": 0.942,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Cipher words read as sense across both dispatches: (46-6) + (125-4) = 161 of 171 (94.15%), from per-text cipher_words and holes. Mechanical token coverage via decode.py is 397 of 404 (98.27%).",
+    "verification": [
+      "independent verification",
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "Lead #2182 (BSB Clm 10406 scans 283-284, 289): dual blind AI transcription (92.12% agreement) + 5x crop adjudication, full 4x6 boustrophedon matrix and 43-code nomenclator harvest (37 newly attested codes), sibling-key match to 1632-1633 Swedish chancery family, decoding of 201 unglossed Swedish/German cipher tokens, and German/English readings (AI-assisted; no human palaeographer eye-check).",
+        "date": "2026-12-26"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1632_07_11",
+        "label": "Johan Fegraeus to Ludwig Camerarius, Helsingör, 11 July 1632 (BSB Clm 10406 n. 74, scan 284)",
+        "transcription": "transcription_1632_07_11.txt",
+        "decryption": "decryption_1632_07_11.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "de",
+        "state": "read in part",
+        "cipher_words": 46,
+        "holes": 6,
+        "read_share": 0.87,
+        "summary": "Reports on the Muscovite embassy's warm praise of Sweden vs. its malcontent departure from Denmark, the Danish Councillors' secret deliberations with Christian IV, and Sound/Ruden/Swine toll matters.",
+        "note": "103/108 (95.37%) tokens mapped; 6 holes remain from gutter clipping (187?), unclear short spans flanking erbodig wåga, unattested single digits (4, 7), and two unglossed signs (L, a)."
+      },
+      {
+        "doc": "1632_07_21",
+        "label": "Johan Fegraeus to Ludwig Camerarius, Helsingör, 21 July 1632 (BSB Clm 10406 n. 77, scan 289)",
+        "transcription": "transcription_1632_07_21.txt",
+        "decryption": "decryption_1632_07_21.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 125,
+        "holes": 4,
+        "read_share": 0.968,
+        "summary": "Reports rumors of Electoral Saxony's accommodation with the Emperor, Danish instigation aimed at halting Gustav II Adolf's progress, Christian IV's correspondence with Wallenstein and the Emperor, Holstein mediation (Enhusen), Christian IV's hopes of keeping the bishoprics for his sons, and prayers that God grant Gustav II Adolf victory.",
+        "note": "294/296 (99.32%) tokens mapped; 4 holes remain (two garbled bare spelled runs ecknnhg and wglllediniagh, single digit 6, and curved sign V?)."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "gaps": [
+      {
+        "item": "Gutter-clipped code 187? (284_L05) and garbled bare run wglllediniagh with three consecutive l-homophones (289_L26-27)",
+        "blocker": "illegible",
+        "detail": "187? is cut at the right binding edge of scan 284; 27 28 29 26 45 53 80 53 73 77 66 is clearly inked as a scribal garble."
+      },
+      {
+        "item": "Unattested single digits (4, 6, 7), three unglossed signs (L, a, V?), and three short/garbled spans (56? ll, 14 55, ecknnhg)",
+        "blocker": "needs-physical-access",
+        "detail": "Not attested under glosses in Clm 10406 or in the three 1632-1633 Swedish chancery sibling targets; resolving them requires an original 1632 key sheet."
+      }
+    ]
+  }
+}
