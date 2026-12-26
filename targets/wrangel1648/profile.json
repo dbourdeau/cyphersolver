@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "target": "wrangel1648",
+  "title": "Field Marshal Carl Gustaf Wrangel to Queen Kristina, March 1648 (Riksarkivet R0001371, images 94-99): 352-code German Grand Nomenclator reconstructed from contemporary interlinear glosses",
+  "documents": [
+    {
+      "id": "1648_03_wrangel",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen: Drottning Kristina, SE/RA/1133/1133.08/~/6, image series R0001371, images 00094-00099",
+      "date": "1648-03",
+      "year": 1648,
+      "country": "Germany",
+      "route": "Field Marshal Carl Gustaf Wrangel (Franconia / Windsheim) -> Queen Kristina of Sweden (Stockholm)",
+      "places": {
+        "from": "Windsheim",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 6,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary Stockholm chancery German interlinear glosses across 172 cipher lines; glosses drift 1-2 lines ahead of the wide dotted cipher rows on 00095R and 00098R, leaving parts of B4 (00096L) and B6 (00098L) unglossed.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 256,
+        "distinct": 132,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Dual blind AI vision transcription of the 9 visually unglossed gap blocks B1-B7c (256 tokens, 98.4% exact raw Pass A / Pass B agreement) plus full 172-line gloss harvest on Riksarkivet IIIF scans R0001371_00094-00099; images not reproduced",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Four-tier German Grand Nomenclator (352 verified codes, zero nulls): homophonic letters, umlauts, and digraphs (1-127, 97 codes), alphabetical Nomenclator Part 1 A-G (131-297, 20 codes), strictly alphabetical German core syllables and function words A-Z (301-585, 199 codes), and alphabetical Nomenclator Part 2 H-Z (604-897, 36 codes).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-3",
+      "separation": "dots"
+    },
+    "distinct_symbols": 352,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 5,
+      "max_per_consonant": 6
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 255,
+      "kinds": [
+        "common words",
+        "names",
+        "places",
+        "word parts"
+      ],
+      "unread_groups": 0
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "doubled_letters": "special signs"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Contemporary Stockholm chancery interlinear German glosses appear across the 172 cipher lines of R0001371 images 00094-00099 (drifting 1-2 lines ahead of the cipher rows on 00095R and 00098R; parts of B4 and B6 lack direct glosses).",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Selected volume R0001371 and reviewed methodology; AI vision sessions harvested all 172 glossed lines into the 352-code table, performed dual blind transcription of blocks B1-B7c (98.4% agreement), verified gloss drift honestly, and ran deterministic replay and German lexicon matched-control verification.",
+    "tools": [
+      "verify_replay.py (deterministic decoder and matched-control check)"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-26"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "access",
+      "what": "Located six-leaf cipher dispatch of Carl Gustaf Wrangel (March 1648) in Riksarkivet SE/RA/1133/1133.08/~/6 (R0001371 images 00094-00099) during OCR sweep.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Two independent blind AI readers transcribed the 9 visually unglossed blocks B1-B7c (256 tokens, 98.4% agreement) while two harvesters extracted all 172 glossed lines.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "key from source",
+      "technique": [
+        "manual reconstruction",
+        "plaintext matching"
+      ],
+      "what": "Reconstructed Wrangel's complete 352-code four-tier German Grand Nomenclator (letters/digraphs 1-127, A-G names 131-297, A-Z syllables 301-585, H-Z names 604-897) and documented 1-2 line interlinear gloss drift.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Verified deterministic mechanical replay (256/256 = 100.00%) and German lexicon matched-control coverage against lang/lexicons/de.json.gz and 200 shuffled-key controls.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "method": "key recovered based on adjacent plaintext",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "All 72 of 72 cipher words (100.0%) and 256 of 256 tokens (100.00%) mechanically decoded across the 9 verified blocks B1-B7c via verify_replay.py.",
+    "verification": [
+      "independent verification",
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "new cipher with solution",
+        "note": "Archival discovery in R0001371 (images 94-99), complete 352-code four-tier German Grand Nomenclator reconstruction from 172 lines, dual blind transcription of blocks B1-B7c (98.4% agreement), transparent gloss-drift documentation, deterministic replay (256/256 = 100.00%), and German/English readings (AI-assisted; no human palaeographer eye-check).",
+        "date": "2026-12-26"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1648_03_wrangel",
+        "label": "Field Marshal Carl Gustaf Wrangel to Queen Kristina, March 1648 (Riksarkivet R0001371 images 94-99, blocks B1-B7c)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 72,
+        "holes": 0,
+        "read_share": 1.0,
+        "summary": "Wrangel reports on the Windsheim storming, tense negotiations with Marshal Turenne over devastated Danube supply areas, cutting off imperial cavalry/recruits, and his contingency plan to march into the Upper Palatinate and Bohemia.",
+        "note": "256/256 (100.00%) tokens mechanically decoded; 581 (zu) in B3_L01 confirmed against glossed_lines_p1.txt L15 and high-resolution scan."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ]
+  }
+}
