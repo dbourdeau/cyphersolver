@@ -39,6 +39,8 @@ def load_key(p):
 def prep(t):
     if t in ('.', ',', '=', '-', ':', ';', '(', ')', '#lpar', '#rpar', '#paren', '\\(/', '\\)/'): return None
     if t.startswith('~') and t[1:].isdigit() and not os.environ.get('KEEP_TILDE'): return None
+    if t in ('[cancelled]', '#insert', '~') or re.fullmatch(r'~[a-z]{1,2}', t) and t not in ('~x', '~z', '~e', '~o', '~t', '~al', '~ar'): return None   # a passage struck out by the writer; the mark that places an insertion
+    if t.startswith('~(') and t.endswith(')'): return None   # ~(g): the group g, cancelled by a blank sign written above it (verification/KEY_V9C.md)
     t = t.replace('?', '') if t != '??' else t
     if t in ('[lost]', '??', ''): return '?'
     if t == '0': t = 'o'
@@ -72,6 +74,13 @@ def load_groups(p):
         g[gk] = [t for t in toks if t]
         order.append(gk)
         edge[gk] = (bool(raw) and raw[0].startswith('{'), bool(raw) and raw[-1].startswith('{'))
+    # #rep, a z or 7 with a bar through it, repeats the group before it, also across a line end (verification/KEY_V9D.md); after a lost
+    # or doubtful group it has no value. Blank signs in between are passed over.
+    prev = '?'
+    for gk in order:
+        for i, t in enumerate(g[gk]):
+            if t == 'sg_rep': g[gk][i] = prev
+            elif not t.startswith('sg_') or t in ('sg_fbar', 'sg_theta', 'sg_delta', 'sg_cross', 'sg_oo'): prev = t
     joins = set()
     for a, b in zip(order, order[1:]):
         if g[a] and g[b] and not edge[a][1] and not edge[b][0]: joins.add((a, b))
@@ -129,7 +138,7 @@ def judge_stream(G, V, its, lo, hi):
     for k in range(m - 1, -1, -1):
         i, hit = backs[k][j]; res[k] = hit; spans[k] = (i, j); j = i
     return res, spans
-KEYNAME = os.environ.get('KEYNAME', 'key v8')
+KEYNAME = os.environ.get('KEYNAME', 'key v9d')
 def rewrite_line(text, its, res, spans, toks, vals):
     """Mark plain words the key does not give; unmark departure items whose every word the key gives."""
     out, pos, idx = [], 0, 0

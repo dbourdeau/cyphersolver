@@ -1,4 +1,6 @@
-# 0828: the Constable to Villahermosa, Madrid, 28 August 1675 (Mss/2410 ff. 169r-170r, images 169 right, 170 left), read with key v9
+# 0828: the Constable to Villahermosa, Madrid, 28 August 1675 (Mss/2410 ff. 169r-170r, images 169 right, 170 left), read with key v9d (the file keeps its old name)
+
+**Night of 26 Dec 2026: this is the reading with key v9d, 179 of 183 words (0.978).** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/0828_keyv9d.txt`. The notes below were written for earlier states.
 
 Strict count of 22 Dec 2026 (after the independent check): `scripts/judge.py` now aligns each letter as one stream, so every group of a judged line belongs to a word: a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. The departure marks were set again by the judge (5 lines); the words of the reading are unchanged.
 
@@ -34,21 +36,21 @@ under the table).
 
 **169R l11** opinion que V.E. juzga puede in-
 
-**169R l12** -fluyr la [?: y l 79 20 = s e tu d; perhaps "quietud"] en que se man-
+**169R l12** -fluyr la quietud en que se mantien-
 
-**169R l13** «-tienen»[emend: z = r in key v8; en by sense] por esa parte nuestras ar-
+**169R l13** -en por esa parte nuestras ar-
 
 **169R l14** mas y obseruancia en que se es-
 
-**169R l15** -«ta»[emend: 74 = iu 75 = ta in key v9; ta by sense] de los mouimientos de «franceses»[emend: pan = eses in key v8, the end of a nation's name; franceses by sense]
+**169R l15** -ta de los mouimientos de franceses
 
 **169R l16** de todo quedo enterado y «auisa-»[emend: 28 = u in key v8 (key v7: ui); aui by sense]
 
-**169R l17** -re de estas noticias si «conui-»[emend: 25 = m in key v8 (key v7: ta); n by sense]
+**169R l17** -re de estas noticias si combi-
 
 **169R l18** -niere como V.E. me preuiene y pa-
 
-**169R l19** -sare a decir [?: ab id 38 p y 52 eb = an si do a s ui en] re-
+**169R l19** -sare a decir an sido aqui uien re-
 
 **169R l20** -ciuidas las de los buenos su-
 
@@ -58,9 +60,9 @@ under the table).
 
 **170L l1** asta aora la confirmacion ya
 
-**170L l2** que por «ambas»[emend: ab = an in key v8; am by sense] partes se a logra-
+**170L l2** que por anbas partes se a logra-
 
-**170L l3** -do el descalabro de «franceses»[emend: pan = eses in key v8; franceses by sense] espe-
+**170L l3** -do el descalabro de franceses espe-
 
 **170L l4** -ramos que el principe de Ora-
 
@@ -76,11 +78,13 @@ under the table).
 
 **170L l10** -rauaio que a costado a V.E. el ma-
 
-**170L l11** -ntenerse en la «postura»[supplied: 29 not in key v8; tu by sense] que se ha [?: 170L l12 uy = por, then the closing signs]
+**170L l11** -ntenerse en la «postura» que se ha-
+**170L l12** -lla
 
 {clear, 170L l13-20}
 
-**170L l22** «el»[emend: no group of this line gives it in key v8; el by sense] «Consejo»[supplied: tres = conde in key v8 (key v7: seio), the end of "Consejo" in training]† de Flandes ha hecho consulta con-
+**170L l21** el
+**170L l22** Consejo de Flandes ha hecho consulta con-
 
 **170L l23** -tra esto
 

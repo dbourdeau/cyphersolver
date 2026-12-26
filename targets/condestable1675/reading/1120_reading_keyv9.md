@@ -1,4 +1,6 @@
-# 1120: the Constable to Villahermosa, Madrid, 20 November 1675 (Mss/2410 ff. 78r-80r, images 78 right to 80 right), read with key v9
+# 1120: the Constable to Villahermosa, Madrid, 20 November 1675 (Mss/2410 ff. 78r-80r, images 78 right to 80 right), read with key v9d (the file keeps its old name)
+
+**Night of 26 Dec 2026: this is the reading with key v9d, 464 of 487 words (0.953).** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/1120_keyv9d.txt`. The notes below were written for earlier states.
 
 Strict count of 22 Dec 2026 (after the independent check): `scripts/judge.py` now aligns each letter as one stream, so every group of a judged line belongs to a word: a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. The departure marks were set again by the judge (5 lines); the words of the reading are unchanged.
 
@@ -22,11 +24,11 @@ Conventions as in `0828_reading_keyv9.md`; † = a word resting on a place the l
 
 {clear, 78R l1-2}
 
-**78R l3** [?: 52 l on 5 = ui e ro n, after the opening signs] se en el «Consejo»[supplied: tres = conde in key v8 (key v7: seio)]† los «despa-»[emend: nen = acho in key v8, the code stands for "despacho" (training: desp-acho, -achos)]
+**78R l3** uieronse en el Consejo los despacho-
 
-**78R l4** -«chos»[emend: 10 = s in key v8; chos by sense] de V.E. y en ellos y por lo que con-
+**78R l4** -s de V.E. y en ellos y por lo que con-
 
-**78R l5** -tiene la carta de [?: 30 = fa, a date] de el pasado que
+**78R l5** -tiene la carta de 30 de el pasado que
 
 **78R l6** he reciuido en este correo ueo cuan
 
@@ -34,7 +36,7 @@ Conventions as in `0828_reading_keyv9.md`; † = a word resting on a place the l
 
 **78R l8** a V.E. en el cuidado que le asiste de el
 
-**78R l9** mal estado en que se «halla»[emend: 55 = ha uy = por in key v9; halla by sense] eso de-
+**78R l9** mal estado en que se halla eso de-
 
 **78R l10** -uiendo asegurar que los mas de
 
@@ -42,11 +44,11 @@ Conventions as in `0828_reading_keyv9.md`; † = a word resting on a place the l
 
 **78R l12** aun mucho peor de lo que V.E. lo po-
 
-**78R l13** -ndera y aunque [?: 3 = l] se a deseado
+**78R l13** -ndera y aunque se a deseado
 
-**78R l14** esforzar la «puntualidad»[emend: p = a in key v8 stands between "puntuali" and "dad"; null by sense]†
+**78R l14** esforzar la puntualidad
 
-**78R l15** de esas «asistencias»[emend: bon = cias in key v8; asisten- by sense] no se a podido mas
+**78R l15** de esas asistencias no se a podido mas
 
 **78R l16** porque como tengo repetido a V.E. el
 
@@ -64,11 +66,11 @@ Conventions as in `0828_reading_keyv9.md`; † = a word resting on a place the l
 
 **78R l23** -te correo
 
-**79L l1** la tercera que toca a [?: pi s no ti and a group lost at the gutter]
+**79L l1** la tercera que toca a Piquinoti [?: a group lost at the gutter]
 
 **79L l2** para mas seguridad de esta se han
 
-**79L l3** aplicado [?: o y u] mil reales
+**79L l3** aplicado [?: o y] mil reales
 
 **79L l4** de a ocho y estando esperando
 
@@ -76,21 +78,21 @@ Conventions as in `0828_reading_keyv9.md`; † = a word resting on a place the l
 
 **79L l6** -ones sera lo primero la «satis-»[emend: 7 = p in key v8; ti by sense]
 
-**79L l7** -facion de esto y procurar [?: 4 18 in 9 = m b ri r]
+**79L l7** -facion de esto y procurar «cu-»
 
-**79L l8** a los enteramente a los
+**79L l8** -brir enteramente a los
 
-**79L l9** hombres de negocios y asi V.E. [?: 4 5 51 5 20 an = m n ue n d ra]
+**79L l9** hombres de negocios y asi «co-»
 
-**79L l10** que V.E. ponga su ma-
+**79L l10** -nuendra que V.E. ponga su ma-
 
 **79L l11** -«r»[emend: o = y 9 = r in key v9; r by sense] cuidado y actiuidad en mantene-
 
-**79L l12** -r al [?: ~z mi ra n ta r z go = r mi ra n ta r r go; perhaps "Almirantazgo", the Admiralty of Amsterdam]† de Anster-
+**79L l12** -r al Almirantazgo de Anster-
 
 **79L l13** -dan por cuantos medios se pu-
 
-**79L l14** -diere aunque se a enpenando V.E. [?: u = e]
+**79L l14** -diere aunque sea enpenando V.E. [?: u = e]
 
 **79L l15** persona y cuanto ay para que «sub-»[emend: ud = su 18 = b i = not in key in key v9; sub by sense]
 
@@ -102,19 +104,19 @@ Conventions as in `0828_reading_keyv9.md`; † = a word resting on a place the l
 
 **79L l19** y lo demas nesesario porque en
 
-**79L l20** el estado presente conozco [?: e = l]
+**79L l20** el estado presente conozco «es»
 
-**79L l21** «que»[?: a struck 7 before it] [?: 78 = to] lo mas principal a que se de-
+**79L l21** «esto» lo mas principal a que se de-
 
 **79L l22** -ue atender pudiendose rece-
 
-**79L l23** -lar enuien «orden»[emend: 100 = ordene in key v9; orden by sense] a Ruyter para que se
+**79L l23** -lar enuien orden a Ruyter para que se
 
 **79L l24** retire
 
 **79R l1** y si esto precediese seria la
 
-**79R l2** mayor «fatalidad»[emend: 19 = c in key v8; null by sense] «y»[emend: y = s in key v8; the conjunction by sense] nos «po-»[emend: am = pa in key v8; po by sense]
+**79R l2** mayor «fatalidad»[emend: 19 = c in key v8; null by sense] «y»[emend: y = s in key v8; the conjunction by sense] nos po-
 
 **79R l3** -dia suceder y todo el tien-
 
@@ -122,7 +124,7 @@ Conventions as in `0828_reading_keyv9.md`; † = a word resting on a place the l
 
 **79R l5** -uios conforme a lo ajustado
 
-**79R l6** por D.† Manuel de «Lira»[emend: am = pa in key v8; ra by sense] sera puntu-
+**79R l6** por Don Manuel de Lira sera puntu-
 
 **79R l7** -al la satisfacion de los† pa-†
 
@@ -142,7 +144,7 @@ Conventions as in `0828_reading_keyv9.md`; † = a word resting on a place the l
 
 **79R l15** y es que en un despacho de V.E. ui-
 
-**79R l16** «-enen»[emend: z = r in key v8; en by sense] comprehendidos muchos
+**79R l16** -enen comprehendidos muchos
 
 **79R l17** negocios «y»[emend: y = s in key v8; the conjunction by sense] sirue de confusi-
 
@@ -186,7 +188,7 @@ Conventions as in `0828_reading_keyv9.md`; † = a word resting on a place the l
 
 **80R l10** me afir-
 
-**80R l11** -mo hiran las ordenes para los pagame-
+**80R l11** -mo hiran las «ordenes»[emend: 100 = orden y = s in key v9d; ordenes by sense] para los pagame-
 
 **80R l12** -ntos que refiero y que serian segu-
 

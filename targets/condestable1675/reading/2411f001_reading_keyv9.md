@@ -1,4 +1,6 @@
-# 2411f001: the Constable of Castile to the Duke of Villahermosa, undated, 1676 (bound at the head of Mss/2411), Mss/2411 f. 1r-v (vol. 4 images 3 R, 4 L), read with key v9
+# 2411f001: the Constable of Castile to the Duke of Villahermosa, undated, 1676 (bound at the head of Mss/2411), Mss/2411 f. 1r-v (vol. 4 images 3 R, 4 L), read with key v9d (the file keeps its old name)
+
+**Night of 26 Dec 2026: this is the reading with key v9d, 253 of 264 words (0.958).** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/2411f001_keyv9d.txt`. The notes below were written for earlier states.
 
 26 Dec 2026, later: the f with a bar across the stem is a sign of its own, i (key v9b, `verification/FBAR.md`); the words it gives are read here (`transcription/fbar_2026-12-26.tsv`).
 
@@ -22,11 +24,11 @@ once per half.
 
 **3R l2** y por lo que mira a la subminist-
 
-**3R l3** -racion de midios para las preuenciones
+**3R l3** -racion de «medios» para las preuenciones
 
-**3R l4** de la «proxima»[emend: 7 = p on = ro 13 = x 2 = r ap = ma in key v8; proxima by sense] campana [?: marks above the line, 28 v or 28 x, readers differ] para
+**3R l4** de la «proxima» campana 28 y para
 
-**3R l5** que se «logre»[emend: ol = no h = g en = re in key v8; logre by sense] el [?: tres or tros] de V.E. en procu-
+**3R l5** que se «logre» el cuydado de V.E. en procu-
 
 **3R l6** -rar se mantenga la escuadra de
 
@@ -34,13 +36,13 @@ once per half.
 
 **3R l8** -criui en el correo pasado en que V.E.
 
-**3R l9** habra [?: en or on]conocido el esfuerzo
+**3R l9** habra reconocido el esfuerzo
 
-**3R l10** tan considerable que «consiguio»[emend: no group of this line gives it in key v9; consiguio by sense]
+**3R l10** tan considerable que consigio
 
 **3R l11** pues se enuiaron a V.E. letras de
 
-**3R l12** [?: ~8 800] y [?: ~6] ta mil reales de a ocho con la-
+**3R l12** 800 y 75 mil reales de a ocho con la-
 
 **3R l13** -s aplicaciones que V.E. habra ui-
 
@@ -58,19 +60,19 @@ once per half.
 
 **3R l20** para que siruan unidas con las nues-
 
-**3R l21** -tras en ese exercito a «orden»[emend: 100 = ordene in key v9; orden by sense] de V.E. y tam-
+**3R l21** -tras en ese exercito a orden de V.E. y tam-
 
 **3R l22** -uien que tropas de aliados se pa-
 
 **3R l23** [?: ue ra n]
 
-**4L l1** en «campana»[emend: 40 = ca 25 = m am = pa \^/al = not in key in key v8; campana by sense] para darse la mano con
+**4L l1** en campana para darse la mano con
 
-**4L l2** nuestro exercito y con el de «Holanda»[emend: no group of this line gives it in key v8; Holanda by sense] por que yo
+**4L l2** nuestro exercito y con el de holandeses por que yo
 
-**4L l3** «creo»[emend: 17 = a en = re 6 = o in key v8; creo by sense] que toda la fuerza «de»[emend: de = not in key in key v8; de by sense] «Fran-»[emend: no group of this line gives it in key v9; Fran by sense]
+**4L l3** creo que toda la fuerza {de} Francia
 
-**4L l4** -«cia»[emend: no group of this line gives it in key v8; cia by sense] ha de cargar a esos paises
+**4L l4** ha de cargar a esos paises
 
 **4L l5** no ceso en procurar se enuien
 
@@ -82,7 +84,7 @@ once per half.
 
 **4L l9** -sas considerables
 
-**4L l10** por si no se enuiare a V.E. por esta de
+**4L l10** por si no se enuiare a V.E. por «Estado»
 
 **4L l11** noticia de lo que ha propuesto el en-
 
@@ -90,7 +92,7 @@ once per half.
 
 **4L l13** -ego estos dias remito a V.E. copia
 
-**4L l14** de el oficio que de «orden»[emend: 100 = ordene in key v9; orden by sense] de S.M. he pa-
+**4L l14** de el oficio que de orden de S.M. he pa-
 
 **4L l15** -sado con el por donde entendera V.E.
 

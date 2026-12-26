@@ -16,7 +16,8 @@ python3 -I scripts/compare.py transcription/raw/${BARE}_cipher_RA.tsv transcript
 printf '# no image decisions; pivot A\n' > $W/nodec.tsv; python3 -I scripts/settle.py transcription/raw/${BARE}_cipher_RA.tsv $W/nodec.tsv $W/bs0.tsv 2>/dev/null
 # 22 Dec 2026: the five third calls the 13 Sep reading used were applied to the settled file (transcription/0913_decisions_2026-12-22.tsv)
 if [ -f transcription/${BARE}_decisions_2026-12-22.tsv ]; then python3 -I scripts/apply_decisions.py $W/bs0.tsv transcription/${BARE}_decisions_2026-12-22.tsv > $W/bs.tsv; else cp $W/bs0.tsv $W/bs.tsv; fi
-cmp $W/bs.tsv transcription/${BARE}_cipher_settled.tsv
+if [ -f transcription/${BARE}_decisions_2026-12-26.tsv ]; then python3 -I scripts/apply_decisions.py $W/bs.tsv transcription/${BARE}_decisions_2026-12-26.tsv > $W/bs2.tsv; else cp $W/bs.tsv $W/bs2.tsv; fi
+cmp $W/bs2.tsv transcription/${BARE}_cipher_settled.tsv
 # the key v2 and key v3 decodes of 3 and 6 Dec were made from the settled file before those calls ($W/bs0.tsv)
 python3 -I scripts/decode.py verification/key_v2.tsv $W/bs0.tsv transcription/${BARE}_disputes.tsv | cmp - decryption/${BARE}.txt
 SYSTEM=$SYS python3 -I scripts/aligned.py verification/key_v2.tsv transcription/raw/${BARE}_cipher_RA.tsv transcription/raw/${BARE}_cipher_RB.tsv $W/al.tsv; cmp $W/al.tsv reading/${BARE}_aligned_keyv2.tsv; echo "   identical"

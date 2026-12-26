@@ -1,4 +1,8 @@
-# 2409n123: the Constable of Castile to the Duke of Villahermosa, 1672 (Inventario; the clear close was not transcribed), Mss/2409 no. 123 (vol. 2 image 195 R), read with key v9
+# 2409n123: the Constable of Castile to the Duke of Villahermosa, 1672 (Inventario; the clear close was not transcribed), Mss/2409 no. 123 (vol. 2 image 195 R), read with key v9d (the file keeps its old name)
+
+**Night of 26 Dec 2026: this is the reading with key v9d, 115 of 119 words (0.966).** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/2409n123_keyv9d.txt`. The notes below were written for earlier states.
+
+26 Dec 2026, last: three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone. No other word changed.
 
 26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
 
@@ -18,7 +22,7 @@ once per half.
 
 ## Text
 
-**195R l8** [?: #vbar] y en [?: 27] uanto a lo
+**195R l8** y en [?: 27] uanto a lo
 
 **195R l9** uien reciuida que ha sido en Bruxelas la elec-
 
@@ -44,6 +48,6 @@ once per half.
 
 **195R l20** con que la accion de nonbrarle por se-
 
-**195R l21** -gunda persona de el general Montecurli
+**195R l21** -gunda persona de el general Montecuculi
 
 **195R l22** ha sido absoluta de S.M.Cesárea
