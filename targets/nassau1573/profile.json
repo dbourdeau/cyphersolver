@@ -68,7 +68,7 @@
     "titles",
     "common words"
    ],
-   "unread_groups": 0
+   "unread_groups": 7
   },
   "nulls": {
    "present": true,
@@ -148,7 +148,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Original Key A sheet located at Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, S. 17-18 (Arcinsys Hessen). Confirms 1-139 letter-for-letter (with 118=Y on S. 17 vs 118=Z in Jan VI's dispatched copy) and resolves all 23 nomenclator codes (16 exact matches 140-316 [25 occurrences] + 7 uniform -1 shifted military/supply entries 335-345 [9 occurrences]), raising strict coverage to 108/116 cipher words (93.1%; 99/116 = 85.3% exact-number matches only).",
+   "what": "Original Key A sheet located at Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, S. 17-18 (Arcinsys Hessen; full transcription in k569_key_a_pp17_18.txt). Confirms 1-139 letter-for-letter (with 118=Y on S. 17 vs 118=Z in Jan VI's dispatched copy), fixes 16 exact-number nomenclator codes (140-316, 25 occurrences), and identifies 7 uniform -1 shifted military/supply entries (335-345, 9 occurrences, standing at 336-346 on S. 18; marked probable and [?word] as holes), raising strict coverage to 99/116 cipher words (85.3%, read in part).",
    "result": "worked"
   },
   {
@@ -175,7 +175,7 @@
    {
     "label": "nomenclator (140-345)",
     "method": "read after matching with key from external sources",
-    "extent": "complete"
+    "extent": "partial"
    }
   ],
   "first_break": true,
@@ -184,10 +184,10 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "fraction_read": 0.931,
+  "fraction_read": 0.853,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "108 of 116 cipher words (without nulls) by count_words.py (COUNTS.json); all 23 Key A nomenclator codes (34 occurrences) resolved from HHStAW Abt. 171 Nr. K 569, S. 17-18 (99/116 = 85.3% counting exact-number matches 140-316 only); 8 verified scribal slips count as holes.",
+  "fraction_read_source": "99 of 116 cipher words (without nulls) by count_words.py (COUNTS.json); 16 exact-number Key A nomenclator codes (140-316, 25 occurrences) are fixed from HHStAW Abt. 171 Nr. K 569, S. 17-18 (k569_key_a_pp17_18.txt), while 7 uniform -1 shifted codes (335-345, 9 occurrences) are marked [?word] and counted as holes alongside 8 verified scribal slips (17 holes total).",
   "verification": [
    "statistical test",
    "historical consistency",
@@ -197,9 +197,14 @@
   "validation": {
    "date": "2026-12-25",
    "verdict": "pass",
-   "notes": "Confirmed against original key sheet HHStAW Abt. 171 Nr. K 569, S. 17-18; independent 2,000-trial lexicon shuffle control (control.py): z = +31.75 sigma (sign-shuffled) and z = +23.57 sigma (block-shuffled), 0/2000; deterministic replay via docs/_replay.py reproduces with 0 unmarked differences and 0 open codes."
+   "notes": "Confirmed against original key sheet HHStAW Abt. 171 Nr. K 569, S. 17-18 (k569_key_a_pp17_18.txt); independent 2,000-trial lexicon shuffle control (control.py): z = +31.75 sigma (sign-shuffled) and z = +23.57 sigma (block-shuffled), 0/2000; deterministic replay via docs/_replay.py reproduces with 0 unmarked differences (9 shifted-code occurrences marked [?word])."
   },
   "gaps": [
+   {
+    "item": "7 military/supply nomenclator codes (335, 336, 340, 342, 343, 344, 345; 9 occurrences)",
+    "blocker": "no-key-material",
+    "detail": "On HHStAW Abt. 171 Nr. K 569, S. 18 these seven entries stand one number higher (336-346), consistent with a uniform -1 shift in Jan VI's working copy after the brace at 324-325; marked [?word] and counted as holes until confirmed by Jan VI's own dispatched key copy or a deciphered sibling."
+   },
    {
     "item": "8 scribe slips or omissions in alphabetic cipher words",
     "blocker": "needs-physical-access",
@@ -217,7 +222,7 @@
    {
     "who": "hatai",
     "role": "key corrected",
-    "note": "Kosuke Hatai (https://github.com/roiponn), with Antigravity / Gemini: located the original Key A sheet in HHStAW Abt. 171 Nr. K 569 (S. 17-18), resolved all 23 nomenclator codes (raising coverage from 63.8% to 93.1% with 0 open codes), completed the exhaustive 1573-1575 WVO sibling sweep, and added the independent shuffle control (control.py; CC BY 4.0 / MIT).",
+    "note": "Kosuke Hatai (https://github.com/roiponn), with Antigravity / Gemini: located the original Key A sheet in HHStAW Abt. 171 Nr. K 569 (S. 17-18, full transcription in k569_key_a_pp17_18.txt), fixed 16 exact-number nomenclator codes (raising coverage from 63.8% to 85.3%) and identified the 7 -1 shifted entries (335-345, marked [?word]), completed the exhaustive 1573-1575 WVO sibling sweep, and added the independent shuffle control (control.py; CC BY 4.0 / MIT).",
     "date": "2026-12-25"
    },
    {
@@ -244,9 +249,9 @@
     },
     "language": "de",
     "state": "read in part",
-    "read_share": 0.931,
+    "read_share": 0.853,
     "cipher_words": 116,
-    "holes": 8,
+    "holes": 17,
     "summary": "Confidential Eighty Years' War intelligence from Dillenburg, now with all 23 Key A nomenclator codes resolved from the original key sheet HHStAW Abt. 171 Nr. K 569, S. 17-18: French money (Argent) in the Palatinate (Pfaltz), Marshal de Retz withholding 48 (thousand?) francs and Duke Casimir retaining money for Strasbourg cannons; Governor of Milan (Requesens) marching through Gray into Burgundy with money and 400 light horsemen while Count Louis of Nassau departs to Duke Christoph with 400 reiters planned to strike near Metz; gunpowder (Pouldre) held at Frankfurt; negotiations with the Archbishop-Elector of Cologne and grain shortages across Germany; warning that the Emperor and King of Spain are intriguing through the Duke of Bavaria and 'die beckantte alte' (Christina of Denmark) with Peder Oxe to obtain Danish sailors, countered via Elector of Saxony and Landgrave Wilhelm; and proposed sea cooperation between Strozzi and La Noue for arquebusiers and foot soldiers.",
     "clear_markup": "{}"
    }

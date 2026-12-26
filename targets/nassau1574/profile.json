@@ -361,7 +361,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Original contemporary Key B key sheet located in Hessisches Hauptstaatsarchiv Wiesbaden (HHStAW Abt. 171 Nr. K 569, S. 11-13; also S. 16), resolving the last two open nomenclator codes in WVO 5549 pp. 4-5: 271 = Gueldres and 291 = Nurnberg (S. 12; in naval context possibly a scribal slip for 241 Zelande or interference from Key A 291 Strasburgk). WVO 5549_ps rises from 47/50 (94.0%) to 49/50 (98.0%, read).",
+   "what": "Original contemporary Key B key sheet located in Hessisches Hauptstaatsarchiv Wiesbaden (HHStAW Abt. 171 Nr. K 569, S. 11-13; also S. 16; full transcription in k569_key_b_pp11_13_16.txt), resolving 271 = Gueldres and attesting 291 = Nurnberg on S. 12 (marked [?Nurnberg] as a hole in 5549_ps due to the naval context, possibly a scribal slip for 241 Zelande or interference from Key A 291 Strasburgk). WVO 5549_ps rises from 47/50 (94.0%) to 48/50 (96.0%, read).",
    "result": "worked"
   }
  ],
@@ -404,10 +404,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.969,
+  "fraction_read": 0.968,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "878 of 906 cipher words by count_words.py (COUNTS.json: 548/570), check_4612.py (COUNTS_4612.json: 275/280), and check_11563.py (COUNTS_11563.json: 6/6 in 5551, 49/50 in 5549_ps); a word with a lost, wrong or inferred part is a hole.",
+  "fraction_read_source": "877 of 906 cipher words by count_words.py (COUNTS.json: 548/570), check_4612.py (COUNTS_4612.json: 275/280), and check_11563.py (COUNTS_11563.json: 6/6 in 5551, 48/50 in 5549_ps); a word with a lost, wrong or inferred part is a hole.",
   "verification": [
    "key confirms",
    "statistical test",
@@ -453,9 +453,9 @@
     "detail": "The original or a better scan."
    },
    {
-    "item": "5549_ps: 1 scribe omission (no[ch])",
+    "item": "5549_ps: 1 scribe omission (no[ch]) and 1 contextually doubtful code ([?Nurnberg] for 291)",
     "blocker": "needs-physical-access",
-    "detail": "The original contemporary Key B sheet in HHStAW Abt. 171 Nr. K 569, S. 12 resolves both previously open nomenclator codes (271 = Gueldres, 291 = Nurnberg). Only the single scribal omission no[ch] remains."
+    "detail": "The original contemporary Key B sheet in HHStAW Abt. 171 Nr. K 569, S. 12 resolves 271 = Gueldres and attests 291 = Nurnberg, but 291 is marked [?Nurnberg] as a hole given the naval context (likely a scribal slip for 241 Zelande or interference from Key A 291 Strasburgk), alongside the scribal omission no[ch]."
    }
   ],
   "credits": [
@@ -488,7 +488,7 @@
    {
     "who": "hatai",
     "role": "key corrected",
-    "note": "Kosuke Hatai (https://github.com/roiponn), with Antigravity / Gemini: located the original Key B sheet in HHStAW Abt. 171 Nr. K 569, S. 11-13, resolving 271 = Gueldres and 291 = Nurnberg in WVO 5549 pp. 4-5 (49/50 = 98.0%; CC BY 4.0).",
+    "note": "Kosuke Hatai (https://github.com/roiponn), with Antigravity / Gemini: located the original Key B sheet in HHStAW Abt. 171 Nr. K 569, S. 11-13, 16 (full transcription in k569_key_b_pp11_13_16.txt), resolving 271 = Gueldres and documenting 291 = [?Nurnberg] in WVO 5549 pp. 4-5 (48/50 = 96.0%, read; CC BY 4.0).",
     "date": "2026-12-25"
    }
   ],
@@ -619,9 +619,9 @@
     },
     "language": "de",
     "state": "read",
-    "read_share": 0.98,
+    "read_share": 0.96,
     "cipher_words": 50,
-    "holes": 1,
+    "holes": 2,
     "summary": "Postscript in Key B after Jan switched back by mistake from Key A: the King of France (code 192; inferred: Charles IX) eagerly seeks regular news from Orange; 700-800 French arquebusiers (339, 202), infantry discharged by the Archbishop of Cologne (336, 157), and volunteers wishing to march into Holland (221) are available; proposals regarding La Noue, Strozzi, Lumbres, and Zuleger from the Elector Palatine (153).",
     "clear_markup": "{}"
    }
