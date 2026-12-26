@@ -1,6 +1,14 @@
-# vienna1808: D. van Hogendorp at Vienna, 1808-1809 (Nationaal Archief 2.01.08 inv. 249-250)
+# D. van Hogendorp at Vienna, 1808-1809 (Nationaal Archief 2.01.08 inv. 249-250)
 
-Status: in progress (contributed by Team CIARA for issue #3908, 25 Dec 2026; awaiting maintainer review; no write-up yet).
+Contributed by Team CIARA (issue #3908, PR #4100, 25 December 2026). Part of `targets/vanhaeften1798`.
+
+**Maintainer's note (26 December 2026).** This is the code of `vanhaeften1798`, so the folder stands inside that one: one
+key, one entry. The record of the five letters is in `../profile.json`. The text below is Team CIARA's, unchanged except for the
+title and this status. Three things are newer than it: `no48-decipher.txt` and `translation_no48.md` (the slip
+of No 48, read from the scan at the review, so where the text below says that it is not typed here, it now is);
+`coverage_v4.py` (table v4 of `../key.tsv` on the five letters: 55 to 69 percent of the groups have a sure value); and
+two places looked at again on scan 239R of No 55: L09.4, typed `88:`, stands as 88 with a ring, and L08.14, typed `93+`,
+may be `83+`. The transcription is left as typed, because the alignment and the key depend on it.
 
 Dispatches of the Dutch envoy at Vienna, in a Croiset-style marked numerical code. Every coded letter found in the
 two volumes has a decipherment of the time filed with it, so the texts are not new: the class proposed is **already

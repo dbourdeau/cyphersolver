@@ -50,7 +50,7 @@ To run the scripts from `validation/src/pairs-2312/` : `ln -s .. anciens; ln -s 
 
 ## The same code at Vienna in 1808-1809 (25 December 2026)
 
-Issue #3908 (JeetuSK0808, Team CIARA) lists 122 values of the code used by the Dutch legation at Vienna in 1808-1809 (Van Hogendorp, inv. 249 and 250),
+Issue #3908 (Team CIARA) lists 122 values of the code used by the Dutch legation at Vienna in 1808-1809 (Van Hogendorp, inv. 249 and 250),
 rebuilt from other letters and other decipherments. **It is Van Haeften's code, still in use ten years later**: the dated letters now run from November 1796 to April 1809.
 Made by a Claude Opus agent; not checked by a person. Files: `vienna1808/`.
 
@@ -68,13 +68,26 @@ The marks were matched on one half of the 122 values and tested on the other hal
 
 - **Of the 31 values that differ**, 19 are the same word spelled or cut in another way (*wordt* / *word*, *zig* / *zich*, *vrede* / *vreede*, *hoog* / *hoo*). Twelve do not fit together (`vienna1808/shared_codes.tsv`). None is settled here.
 - **Two dots is the weak row.** Its match rests on one value in the first half. The issue's only tilde value, 887 *eene*, is `887°` here, so tilde and two dots may be one mark. This was seen after the test.
-- **Three values of the issue, each seen once, may carry the wrong mark** (also seen after the test): cross 22 *meer* is `22"` here, two dots 88 *maar* is `88"`, two dots 640 *voor* is `640`. The images were not opened.
+- **Three values of the issue, each seen once, may carry the wrong mark** (also seen after the test): cross 22 *meer* is `22"` here, two dots 88 *maar* is `88"`, two dots 640 *voor* is `640`. The images were not opened then; for 88 see below.
 - **Columns of 76 numbers.** The issue found that equal words stand multiples of 76 apart (5 of 9 pairs). In table v4 it is 36 of 248 pairs; the best of any length from 60 to 90 in 2,000 shuffled tables is 14.
 
 **What it changes here.** 52 sure values of table v4 are found again by an alignment made apart. Five probable values are also confirmed (`96-` *doch*, `102"` *men*, `240` *stel*, `560-` *jaar*, `628` *vijf*); made sure, they would
-cover one more group of the eleven pages (934 of 1,213, still 0.769). `key.tsv` stays table v4, as tested. The issue has 33 values for codes with no entry here; they are not copied, since the issue gives no licence yet.
+cover one more group of the eleven pages (934 of 1,213, still 0.769). `key.tsv` stays table v4, as tested. The issue has 33 values for codes with no entry here; they are in `vienna1808/key-stage1.tsv` (CC BY 4.0, PR #4100) and are not merged into `key.tsv`.
 
-**What it gives the other letters.** Table v4 has 834 sure and 442 probable values for codes the issue does not have. Their use on the letters of 1808-1809 is not measured: the numbers of those letters are not published.
+**What it gives the other letters.** Table v4 has 834 sure and 442 probable values for codes the issue does not have. Since 26 December 2026 the numbers are published, and it is measured (next paragraph).
+
+**The letters themselves (PR #4100, Team CIARA, 25 December 2026; measured at review, 26 December).** `vienna1808/` now holds the cipher, the ministry's decipherment and a translation of
+five letters of Van Hogendorp: N° 13, 48, 55 and 62 (inv. 249) and N° 27 (inv. 250). Table v4, built only on letters of 1796-1798, was applied unchanged (`vienna1808/coverage_v4.py`). Every letter has its decipherment, so nothing is newly read.
+
+| letter | groups with a sure value of v4 | letters placed in order in the decipherment | best of 100 shuffled orders |
+|---|---:|---:|---:|
+| N° 13, 16 Apr 1808 | 197 of 359 (0.549) | 515 of 639 | 193 |
+| N° 48, 10 Sep 1808 | 88 of 155 (0.568) | 241 of 269 | 101 |
+| N° 55, 15 Oct 1808 | 119 of 195 (0.610) | 344 of 406 | 123 |
+| N° 62, 26 Nov 1808 | 443 of 739 (0.599) | 1,100 of 1,306 | 377 |
+| N° 27, 1 Apr 1809 | 158 of 228 (0.693) | 420 of 502 | 151 |
+
+This confirms that the code is the same. The measure was not registered beforehand. Of the three marks doubted above, one is settled: on scan 239R of inv. 249, N° 55 L09.4 (*maar*) stands as 88 with a ring, which is `88"` here.
 
 To run it: `python issue_key.py issue3908.md > issue3908_key.tsv`, then `python compare_vienna.py ../key.tsv issue3908_key.tsv` (the first lines of `issue_key.py` say how to get the text of the issue).
 
