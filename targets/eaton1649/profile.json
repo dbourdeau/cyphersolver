@@ -121,7 +121,7 @@
    "Anthropic Claude Opus"
   ],
   "first_date": "2026-12-07",
-  "last_date": "2026-12-16"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -180,6 +180,16 @@
    "kind": "reading",
    "what": "Keep the five words of A20 as a frame. Only S06 gives a partial reading in connected prose.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: more words with the known key, and marked proposals (issue #3994). The review counts seven of them, given whole by key.tsv.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -224,8 +234,8 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read": 0.411765,
-  "fraction_read_source": "S06_reading.md, cipher spans marked ⟦ ⟧ only. Seven of 17 estimated cipher words read, with ten holes. A20 is decoded, not read. The 16 August comparison and clear prose are excluded.",
+  "fraction_read": 0.647,
+  "fraction_read_source": "S06_reading.md, cipher spans marked ⟦ ⟧ only. 11 of 17 estimated cipher words read, with six holes. A20 (8 of 16) is decoded, not read. The 16 August comparison and clear prose are excluded.",
   "codes_open": {
    "open": 8,
    "total": 8,
@@ -248,6 +258,13 @@
     "role": "key or decipherment used",
     "source": "https://archive.org/details/memorialsofcivil02belluoft/page/96/mode/1up",
     "note": "Robert Bell printed the figures and the clear 16 August sentence used to derive the key."
+   },
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: seven more words with the same key and marked proposals (issue #3994; CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3994"
    }
   ],
   "gaps": [
@@ -259,7 +276,7 @@
    {
     "item": "Signs 26 and 71–74, plus 13 in the comparison",
     "blocker": "too-short",
-    "detail": "Too few contexts to establish their functions or the adjoining word boundaries."
+    "detail": "They stand after a finished word and are taken as word-end marks; what each means is open."
    },
    {
     "item": "Incomplete or anomalous forms in both letters",
@@ -278,10 +295,10 @@
     "state": "decoded, not read",
     "cipher_markup": "⟦⟧",
     "cipher_words": 16,
-    "holes": 11,
-    "read_share": 0.3125,
-    "summary": "White discusses the fighting near Dublin, confiscated estates and negotiations with Scotland. In the passage on a purchase the cipher gives the grammatical frame. Its object and location remain open.",
-    "note": "The five isolated words form a grammatical frame only. Excluded from the reading total."
+    "holes": 8,
+    "read_share": 0.5,
+    "summary": "White discusses the fighting near Dublin, confiscated estates and negotiations with Scotland. In cipher: money is to buy some of the good towns in a place that is probably Munster.",
+    "note": "8 of 16 words. The other words need a changed, added or guessed sign and are shown as [?word]. Excluded from the reading total."
    },
    {
     "doc": "S06",
@@ -291,12 +308,18 @@
     "reading": "S06_reading.md",
     "language": "en",
     "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #2480 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Read the 6 September decryption inside Bell's clear sentences: 'if wee doe our [...], in [...], say your turne, will be [...], to be swalowed', and 'are the sole persons, to be confounded'. The seven recovered words are English, fit the printed context (a proclamation on French wines) and agree with the key from the 16 August gloss. Only 7 of 17 estimated cipher words are read; the rest are open codes."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3994 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read inside Bell's clear sentences: 'if wee doe our busenes, in [133], [the] souldiery, say your turne, will be next, to be swalowed'; '[the] [papists and] chaualier are the sole persons, to be confounded'. The four new words are the key's output and complete the sentences. 6 of 17 words are open or proposals."
+    },
     "cipher_markup": "⟦⟧",
     "cipher_words": 17,
-    "holes": 10,
-    "read_share": 0.411765,
-    "summary": "After news of Ireland, White mentions a proclamation on French wines and reports a warning to the recipient. A later passage names a message about the Covenant. Who is to be confounded remains uncertain."
+    "holes": 6,
+    "read_share": 0.647,
+    "summary": "After news of Ireland, White mentions a proclamation on French wines and reports a warning: if we do our business there, the soldiers say, your turn will be next to be swallowed. Later: the cavalier and one other party are to be confounded."
    }
   ],
   "key_file": "key.tsv",

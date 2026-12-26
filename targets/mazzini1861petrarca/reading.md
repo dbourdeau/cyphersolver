@@ -1,4 +1,4 @@
-# Reading, twenty-eight Mazzini letters 1861-1866, key Petrarca Triumphus Mortis I 166-172
+# Reading, thirty-one Mazzini letters 1859-1870, key Petrarca Triumphus Mortis I 166-172
 #
 # Each letter: the clear text around the cipher as printed, cipher words in bold, then the cipher words in order (the line
 # replay.py checks). A cipher word is given as the key spells it; a final '.' marks Mazzini's own abbreviation; [x] is a
@@ -172,3 +172,21 @@ Penso che invece di M. la vecchia **belinz.** sarebbe meglio al caso. La persona
 Se potete far giungere l'unita, benché arretrata e probabilmente inutile oggi, fatelo **doman** Odo del matrimonio pel 12.
 
 ⟦doman⟧
+
+## vdlxix: VDLXIX, to Rosolino Pilo, a Genova, [Zurigo], 23 dicembre 1859 (vol. LXV pp. 357-359)
+
+Bisogna mandare direttamente in **[mess]** e generalmente in [Sicilia]. [..] Anche W[illiam] [Shaen] - 8 - a **bedfordro**W. - [Holborn] è indice buono. [..] È tardi ora per mutare e venire in **gen** Ma non dubitate: farò breve fermata. [..] Se gli amici che mi nominate si convincessero di questo, aiuterebbero a danaro per **v[i]ag.**
+
+⟦[mess] bedfordro gen v[i]ag.⟧
+
+## vmmmmcxxxi: VMMMMCXXXI, to Sara Nathan, 8 April [1870] (vol. LXXXIX p. 78)
+
+You know by this time, dear, that the friend is at **nervi** Calling him back [..]
+
+⟦nervi⟧
+
+## vmmmmcxxxvii: VMMMMCXXXVII, to Sara Nathan, 13 aprile [1870] (vol. LXXXIX p. 88)
+
+all'amico, ch'è, come sapete, ora in **sturla**
+
+⟦sturla⟧

@@ -1,4 +1,4 @@
-# Reading, Giuseppe Mazzini to Raffaele Petroni ('Marco'), Rome, 20 November 1871 (catalogue 11067); key: a running text of at least 60 letters, not identified
+# Reading, Giuseppe Mazzini to Raffaele Petroni ('Marco'), Rome, 20 November 1871 (catalogue 11067); key: Giovanni Prati, 'Gelosia orientale', ninth stanza
 #
 # The passage with the cipher words in bold and the clear text as printed, then the cipher words in order (the line
 # replay.py checks). A cipher word is given as the key spells it; a final '.' marks a word Mazzini abbreviated himself

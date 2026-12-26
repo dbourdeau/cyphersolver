@@ -12,13 +12,13 @@ no value in the key; `[?word]` = a word whose figures carry it except for one en
 
 ## Reading
 
-[103] [71] a [104].
+[Sabran] [71] a [104].
 
 Duplicata envoié l[?e] 19/29 juillet par autre voie.
 
-[72] Il i a 9 [121]s que j'ai receu la vre du 1 & les deux jointes qui sont parti; une [?heure] [?apres] l'on a faict [?imprimer] les [lettres] & copies de [lettres] du [64], & veulu faire cognoistre a [103] que [64] avoit moins de fiance en lui qu'au [102] de Portugal.
+[72] Il i a 9 [jour]s que j'ai receu la vre du 1 & les deux jointes qui sont parti[es] une [?heure] [?apres]. L'on a faict [?imprimer] les [lettres] & copies de [lettres] du [Roi], & veulu faire cognoistre a [Sabran] que [le Roi] avoit moins de fiance en lui qu'au [?resident] de Portugal.
 
-J'en suis bien aise, parce que la deffiance que le [?Parlement] a eu [61] de [?lui] cessera, & son affection & service vers [64] n'en sera jamais moindre [73], & il pourra se rendre [?utile] a l'advenir [61].
+J'en suis bien aise, parce que la deffiance que le [?Parlement] a eu [61] de [?lui] cessera, & son affection & service vers [le Roi] n'en sera jamais moindre [73], & il pourra se rendre [?utile] a l'advenir [61].
 
 Il a demandé audiance de la part du Roi; on la lui a offerte, mais il a refusé de proceder avec le mesme qu'il rend au Roi, qu'il a dict ne pouvoir rendre qu'a sa personne.
 
@@ -38,21 +38,25 @@ Le duc d'Enguien a [61] pris Heildeberg, poursuit les Bavarois pour leur donner 
 
 Picolomini est retranché autour de Dunckerque; Lorraine & Lamboi l'ont joinct.
 
-Harcourt, apres avoir passé deux rivieres & battu deux fois, tient assiegé le reste des ennemis dans Ba[83]aguiers.
+Harcourt, apres avoir passé deux rivieres & battu deux fois, tient assiegé le reste des ennemis dans Ba[l]aguiers.
 
-On parle de sommer [64] pour la [?paix], mais je ne vois pas que ce soit pour [?la] faire.
+On parle de sommer [le Roi] pour la [?paix], mais je ne vois pas que ce soit pour [?la] faire.
 
-[75] prevault dans [74] & prend soing de la levée & de la [?distribution] des deniers.
+[Londres] prevault dans [le Parlement] & prend soing de la levée & de la [?distribution] des deniers.
 
-Il est a propos de scavoir confidemment l'estat du [64] & ce qui se peult pour son contentement.
+Il est a propos de scavoir confidemment l'estat du [Roi] & ce qui se peult pour son contentement.
 
-Rien n'i sera jamais espargné de mes soings & de mon service, & je suis vre serviteur [103] [62] a [104]. 19/29 juillet.
+Rien n'i sera jamais espargné de mes soings & de mon service, & je suis vre serviteur [Sabran] [62] a [104]. 19/29 juillet.
 
 Celle ici est un duplicata, auquel je joins le pacquet ci-enclos que j'ai receu de la cour.
 
-A [75] ce vint e[t] trois aoust, sty. vet.
+A [Londres] ce vint e[t] trois aoust, sty. vet.
 
 ## Notes
+
+- 26 Dec 2026 (issue #4026, warrofua with Anthropic Claude): words in [ ] for the numbers 103 Sabran, 64 the King (of England), 74 the Parliament, 75 London, 121 jour and
+  102 résident are not on Lasry's key. They come from history and from f. 219, and are not counted as read. 104 (the receiver), 97, 105, 72 stay open; 61, 62, 63, 71, 73
+  look like empty numbers. The full stop now stands after "une heure apres": the two enclosed letters went off an hour later.
 
 - The last two sentences are the covering note in the margins of f. 217 (four lines in dot-separated figures, the
   same key): the duplicate was forwarded with a packet "from the court" on 23 August Old Style, from the place coded

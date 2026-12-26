@@ -14,14 +14,19 @@ Malcolm McBratney's census (research/mazzini_epistolario_census_2026-12).
 
 Raffaele Petroni, whose name in the conspiracy was Marco (edition's note), is addressed in Rome. In the clear text Mazzini asks the republicans to
 close ranks around their programme, and says that the initiative can come only from them, not from the International. This is not the verse cipher with line numerals: every number
-from 1 to 60 is a place in one running text.
+from 1 to 60 is a place in one running text, a stanza by Giovanni Prati.
 
 A Milanese pharmacist Giuseppe Pozzi is known to the editors too: a note in vol. XC p. 90 says that Mazzini gives the address of the
 man's house in the letter to Libertini of December 1870.
 
 ## The system and the key
 
-One number stands for one letter: its place in a running text (KEY_TEXTS.md). 
+One number stands for one letter: its place in a running text (KEY_TEXTS.md).
+
+The text is the ninth stanza of Giovanni Prati's ballad "Gelosia orientale" (Canti lirici, canti per il popolo e ballate, vol. II, Milan 1843, p. 139),
+counted straight through from "Or dunque fu donna!". warrofua found it on 25 Dec 2026 (issue #3999). 25 of the 26 letters recovered before stand exactly at their places.
+The one miss is 60: the stanza has l there, and the g of "gel" is letter 61. The review compared the stanza with the page image and decoded all nine groups again.
+The key had been recovered from the address before the poem was known, so the poem is an independent check. The count of words read does not change.
 
 warrofua, with Claude, found the address in clear in another letter and set groups 1-7 against it (issue #3605, 24 Dec 2026). An earlier
 attempt with four known Mazzini keys had failed (PR #2606).
@@ -36,11 +41,10 @@ Printed type. warrofua's transcription was compared number by number with the pa
 
 - g06 `50.8.5.17.2.36.15.` - read: vene[z]ia; checked: image, decode, transcription; 2 is r in farmacia and porta, so the table gives veneria. Counted as a hole.
 - g02 `18.1.29.31.28.` - read: possi, that is Pozzi; checked: image, decode, transcription; 29 and 31 are both s. Mazzini's next sentence tells the reader to put a double Z; the edition prints a double stroke there.
-- g09 `9.15.21.44.49.` - read: fatti; checked: image, decode, transcription; 44 and 49 occur only here, so t and i rest on the sense.
+- g09 `9.15.21.44.49.` - read: fatti; checked: image, decode, transcription; 44 and 49 occur only here. They first rested on the sense; the stanza by Prati has t and i at these places (issue #3999).
 
 ## Remaining gaps
 
-- the key text (26 of at least 60 letters known) - blocker: no-key-material (or.un..ef..o.na.ep..te...l.is.sma..i..c....t...tiv.........g: no text with these letters was found (warrofua, 4.9 million lines of verse). The letter can be deciphered without it.)
 - g06 (veneria, read vene[z]ia) - blocker: needs-physical-access (17-2 gives r in farmacia and porta; the autograph (Fratini family, Terni) would show whose slip it is.)
 
 ## Escalation
@@ -49,8 +53,8 @@ Printed type. warrofua's transcription was compared number by number with the pa
 - [x] clear-pages: the clear text around the cipher fits the decoded words.
 - [x] known-keys: the Mazzini verse keys need line numerals; four of them were tried in PR #2606.
 - [x] print: the edition prints the numbers without a reading; no other reading was found (PRIOR_ART.md).
-- [x] key-rebuild: 26 letters recovered; a search for the text found nothing (KEY_TEXTS.md).
-- [x] retry: group 6 needs a letter z that the table does not have.
+- [x] key-rebuild: 26 letters recovered; the text was then found (Prati, issue #3999, 25 Dec 2026).
+- [x] retry: group 6 needs a letter z. The stanza has no z in its first 60 letters. 29 (s, written for z as in Pozzi) for the printed 2 would give venesia; this is a guess.
 - [ ] physical: the autograph was not seen.
 
 ## Checks
@@ -61,4 +65,4 @@ Printed type. warrofua's transcription was compared number by number with the pa
 
 ## Who
 
-warrofua (GitHub), with Claude (Anthropic): search, key, transcription, reading and translation. The review and this folder: Claude, for the maintainers.
+warrofua (GitHub), with Claude (Anthropic): search, key, transcription, reading and translation; key text found (issue #3999). The review and this folder: Claude, for the maintainers.

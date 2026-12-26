@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "charlesi1646nicholas",
- "title": "Charles I to Sir Edward Nicholas, Newcastle, 16 August 1646 (not in the catalogue): the erased passage on Hertford and Southampton",
+ "title": "Charles I and Sir Edward Nicholas, 1646 (not in the catalogue): the letter from besieged Oxford of 13 May, and the erased passage of 16 August on Hertford and Southampton",
  "documents": [
   {
    "id": "charles16aug1646",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Probably British Library, Add MS 78264 (issue #3761, leaf not checked); Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV, pp. 178-179",
    "date": "16 August 1646 O.S.",
    "year": 1646,
@@ -30,6 +30,34 @@
     "source": "https://archive.org/details/diarycorresponde41evel/page/179/mode/1up",
     "notes": "warrofua, with Anthropic Claude, from the page images (issue #3761); compared number by number with the page image in the review: no difference."
    }
+  },
+  {
+   "id": "nicholas13may1646",
+   "read": "read in part",
+   "shelfmark": "British Library, Add MS 72438, f. 10 (DECODE R8624)",
+   "date": "13 May 1646",
+   "year": 1646,
+   "country": "United Kingdom",
+   "route": "Sir Edward Nicholas, Oxford, to Charles I",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 721,
+    "unit": "mixed",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/8624",
+    "notes": "The project's transcription of 9 October 2026 (targets/rupert). Not compared with the scan again; the contributor also used Andrew Aymeloglu's transcription."
+   }
   }
  ],
  "system": {
@@ -37,7 +65,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Numbers below 100 for letters and one alphabetical run of numbers for words and syllables from about 107 to 431; names above 500; some plain letters and short words also serve as signs.",
+  "summary": "Numbers below 100 for letters; an alphabetical list of words and syllables from about 104 to 431; persons, places and things from 447 to 639; figures and days from 643; many empty numbers.",
   "symbol_kind": "digits",
   "diacritics": {
    "used": false
@@ -49,18 +77,18 @@
    "present": true
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "distinct_symbols": 36
+  "distinct_symbols": 248
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
    "found": "before attempt",
    "used": true,
-   "where": "Nicholas's solutions of a postscript of 24 June 1646 and of the first part of this passage, printed by Bray; none for the 33 numbers."
+   "where": "Nicholas's solutions of a postscript of 24 June 1646 and of the first part of the passage of 16 August, printed by Bray; none for the 33 numbers there or for the letter of 13 May."
   },
   "inputs": [
    "images",
@@ -77,7 +105,7 @@
    "Anthropic Claude Opus 5.6 (review, this folder)"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -108,22 +136,50 @@
    ],
    "what": "Review: numbers compared with the page image and decoded again.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Aymeloglu: Add MS 72438 f. 10 is in the cipher of the printed letters; 430 your, 543 Majesty, 370 -tion (issue #554).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: the letter of 13 May 1646 read from the printed values, the values of issue #3761 and the clear words (issue #4005).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: the project's transcription decoded again with the table of the issue. 280 of 399 words come from values in print or seen at least twice.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "model": "none",
    "file": "decryption.txt",
-   "tokens": 39,
+   "tokens": 760,
    "verdict": "not applicable",
    "notes": "Short text; see NOTES.md, Checks"
   },
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The proved values come from Nicholas's solutions printed over other numbers of this cipher. They give 7 of 19 words; the others are proposed.",
-  "key_evidence": "Honnor, my, of, and, to come from proved values; the rest fits the alphabetical order.",
+  "method_basis": "The first values come from Nicholas's solutions printed over other numbers of this cipher; the rest from the clear words between the numbers of the letter of 13 May 1646.",
+  "key_evidence": "The letter of 13 May 1646 becomes continuous English that joins its clear words, and it confirms values proposed earlier for the passage of 16 August.",
   "verification": [
    "historical consistency"
   ],
@@ -142,6 +198,20 @@
     "date": "1646",
     "note": "Sir Edward Nicholas's solutions, printed by Bray over the numbers of other passages; they give the key values.",
     "source": "Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV"
+   },
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: key and reading of the letter of 13 May 1646 (issue #4005; CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4005"
+   },
+   {
+    "who": "aymeloglu",
+    "role": "identification",
+    "date": "2026-11-14",
+    "note": "Matched the cipher of f. 10 with the printed letters and gave 430 your, 543 Majesty, 370 -tion (issue #554).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/554"
    }
   ],
   "contribution": [
@@ -149,20 +219,25 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.368,
+  "fraction_read": 0.703,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "7 of 19 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "fraction_read_source": "294 of 418 cipher words given whole by values that are in print or stand in at least two places; words with a number seen once, corrected or open are holes.",
   "gaps": [
    {
-    "item": "Eleven words with a placed value",
+    "item": "16 August 1646: care, yield, up, two syllables of rebells, and the name at the foot",
     "blocker": "open-codes",
-    "detail": "They fit the alphabet and the events; no printed solution shows them."
+    "detail": "Placed by order and sense, seen once."
    },
    {
-    "item": "The name at the foot (14 47 he 68 21 35 6)",
-    "blocker": "open-codes",
-    "detail": "Its letter values are not known."
+    "item": "13 May 1646: numbers without a value (0, 87, 95, 108, 240, 264, 375, 384, 447, 620, 639) and 85 numbers seen only once",
+    "blocker": "workable",
+    "detail": "Another letter in this cipher would confirm or correct them."
+   },
+   {
+    "item": "13 May 1646: about ten words that need a corrected number",
+    "blocker": "workable",
+    "detail": "The scan (DECODE R8624) was not compared; it needs a login."
    }
   ],
   "texts": [
@@ -174,12 +249,41 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "en",
-    "state": "decoded, not read",
+    "state": "read in part",
     "cipher_words": 19,
-    "holes": 12,
-    "read_share": 0.368,
+    "holes": 5,
+    "read_share": 0.737,
     "summary": "Proposed: the King will not write to Hertford and Southampton because they cared more for themselves than for his honour when they gave up his seals and sword.",
-    "note": "12 holes in 19 cipher words: 11 words with a placed value, and the name at the foot."
+    "note": "5 holes in 19 cipher words: care, yield, up, rebells and a name.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4005 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "more [care] of themselves there then of my honnor by [yield]ing [up] my seales and sword to the [reb]ells: a full sentence; most of its values now also stand in the letter of 13 May 1646."
+    }
+   },
+   {
+    "doc": "nicholas13may1646",
+    "label": "Sir Edward Nicholas, Oxford, to Charles I, 13 May 1646 (Add MS 72438 f. 10)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 399,
+    "holes": 119,
+    "read_share": 0.702,
+    "summary": "Nicholas tells the King how the siege of Oxford stands: Fairfax's bridge, lines and summons, the refusal to let a messenger go to the King, hopes of the Scots, Prince Rupert's flesh wound and the first shots from Headington Hill.",
+    "note": "119 holes in 399 cipher words, most of them words written with a number seen only once.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4005 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Continuous English across both pages that joins the clear words between the numbers; names and events fit Oxford in May 1646. The words in [ ] rest on single places or corrected numbers."
+    }
    }
   ]
  }
