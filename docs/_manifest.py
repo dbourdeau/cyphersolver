@@ -6156,7 +6156,7 @@ PAGES = [
     dict(slug='visser1917', label='Kolbeck and de Visser 1917', year='1917', y=1917.12, place='Mexico City &rarr; San Antonio', st='partial', stt='read in part',
          title='Kolbeck and de Visser&rsquo;s symbol message, February 1917',
          blurb='A short message in handwritten symbols, said to come from the Austro-Hungarian Legation in Mexico City for Joe Bolner in San Antonio, seized when Henry Kolbeck and Olga de Visser were detained at Laredo on 14 February 1917. From the one word the Bureau of Investigation quoted and the legible end of a torn key strip, minimumnz proposed Spanish for 13 of 16 words in December 2026: submarines are to supply the port. Kolbeck confessed he wrote the note himself.',
-         quote='&ldquo;avantaceran&rdquo;, for abastecer&aacute;n, &ldquo;will supply&rdquo;',
+         quote='&ldquo;avasteceran&rdquo;, for abastecer&aacute;n, &ldquo;will supply&rdquo;',
          rights='National Archives (US), RG 65, M1085, via the National Archives Catalog'),
     dict(slug='ferreiragil1916', footer_date='December 2026', label='Ferreira Gil to Lisbon 1916', year='25 October 1916', y=1916.82, place='Palma, Mozambique &rarr; Lisbon', st='partial', stt='key from the ciphertext, partial',
          title='General Ferreira Gil to the Ministry of the Colonies, 25 October 1916',
