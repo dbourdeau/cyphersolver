@@ -603,5 +603,5 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 
 ## BnF Latin manuscripts, 10th to 13th century (25 Dec 2026, `sweep_2026-12-25_bnf_latin_pilot`)
 
-- **Sampled:** 50 digitised books, first and last leaves (481 page images), and the head and foot margins of NAL 239 and Latin 2987 throughout. **No new cipher.** 2 rows, both from the BnF catalogue: Latin 2335 f. 106r (vowel cipher, read here) and Latin 2819 f. 84v (30 red letters, unread).
+- **Sampled:** 50 digitised books, first and last leaves (481 page images), and the head and foot margins of NAL 239 and Latin 2987 throughout. **No new cipher.** 2 rows, both from the BnF catalogue: Latin 2335 f. 106r (vowel cipher, already deciphered in print in 1961: `targets/latin2335/`) and Latin 2819 f. 84v (30 red letters, unread).
 - **Still unswept:** the other books of the period, and the inner pages of these. Paging them is not recommended on this result; the catalogue's own cryptography entries are the better route.
