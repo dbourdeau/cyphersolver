@@ -1,0 +1,285 @@
+{
+ "schema_version": 1,
+ "target": "tolentino1875",
+ "title": "General Francisco Tolentino, Tepic, to the Minister of War, telegrams of 6 and 14 September 1875",
+ "documents": [
+  {
+   "id": "6 September 1875",
+   "read": "read in part",
+   "shelfmark": "AHSEDENA, exp. XI/481.4/10844, PDF p. 31",
+   "date": "1875-09-06",
+   "year": 1875,
+   "country": "Mexico",
+   "route": "General Francisco Tolentino, Tepic -> Minister of War, Mexico City",
+   "places": {
+    "from": "Tepic",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the page or beside it."
+   },
+   "length": {
+    "tokens": 81,
+    "distinct": 15,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_0906.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10844.pdf",
+    "image_quality": "good",
+    "notes": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement."
+   }
+  },
+  {
+   "id": "14 September 1875",
+   "read": "read in part",
+   "shelfmark": "AHSEDENA, exp. XI/481.4/10844, PDF pp. 28-29",
+   "date": "1875-09-14",
+   "year": 1875,
+   "country": "Mexico",
+   "route": "General Francisco Tolentino, Tepic -> Minister of War, Mexico City",
+   "places": {
+    "from": "Tepic",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the page or beside it."
+   },
+   "length": {
+    "tokens": 146,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_0914.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10844.pdf",
+    "image_quality": "good",
+    "notes": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter for one letter, in no visible order; the letter for i also stands for y. The clear part has cover words. The clerk's copies have many wrong letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "This repository (main e18c193ba73) and its issues on 26 Dec 2026: nothing on these telegrams. Newspapers of 1875-1876 in the Hemeroteca Nacional Digital de México: a clear telegram and an official letter by Tolentino on the same fight, but not these telegrams. Web searches: nothing. DECODE was not searched."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules. AI agents found the telegrams, copied them, found and tested the key and wrote the folder. No person has checked the images or the reading.",
+  "tools": [
+   "targets/tolentino1875/decode.py",
+   "targets/tolentino1875/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "contextual inference"
+   ],
+   "what": "Search over all substitutions on Spanish four-letter groups, then the sense of each word.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "40 shuffled copies, same free search: best -5.31 against -4.79 on the real letters (control.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Eleven words of 6 September against the repeat of 21 September: one key fits 57 of 70 letters, 26 at most when shuffled. Three words of 14 September against the printed clear telegram of 13 September: 25 of 27, 17 at most (control.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Newspapers of 1875-1876 searched for the fight at Santiago: a clear telegram and an official letter of 13 September on the same fight were found; they explain three cover words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 220 tokens, 18 types, es-modern order 4: reading -2.992 per letter; random keys -7.182 (z 5.4); key annealed onto shuffled ciphertext best -3.922 (mean -4.081, z 7.6); annealer on the real text -2.948. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 220,
+   "types": 18,
+   "tokens_per_type": 12.22,
+   "score": -2.992,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.182,
+     "sd": 0.773,
+     "max": -5.319,
+     "z": 5.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.081,
+     "sd": 0.143,
+     "max": -3.922,
+     "z": 7.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.948,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.992; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.948"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A solver on the ciphertext alone, then the sense. The parallel texts were used afterwards, as a test and to explain the cover words.",
+  "key_file": "key.tsv",
+  "key_evidence": "The free search on shuffled letters stays far below the real text, and two parallel texts fit one single key (control.py). Four of the 18 values rest on mended words only and are marked in key.tsv.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.3333,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 11 of 33 cipher words with every letter from the key (4 of 14 and 7 of 19); a mended or open word is a hole.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, key, tests, reading, translation and history."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "21 mended words",
+    "blocker": "needs-physical-access",
+    "detail": "The wrong letters stand on the only known copies; the sender's drafts would settle them."
+   },
+   {
+    "item": "The place name axmbdle",
+    "blocker": "needs-physical-access",
+    "detail": "Ixcatán, Ocotán, Peyotán and Jocotán fit equally well."
+   },
+   {
+    "item": "Cover words cuidado, víctimas, mgos, ruido; number pairs 20, 14 and 19, 15",
+    "blocker": "no-key-material",
+    "detail": "In the clear part; another telegram in the key, or the key, would explain them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6 September 1875",
+    "label": "6 September 1875: Colonel Yparra asks to leave the 23rd",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_0906.txt",
+    "decryption": "decryption_0906.txt",
+    "reading": "reading_0906.md",
+    "translation": "translation_0906.md",
+    "summary": "Colonel Yparra asks to be separated from the 23rd; if the Government refuses, it had better summon the colonel to Mexico City.",
+    "cipher_words": 14,
+    "holes": 10,
+    "read_share": 0.285714,
+    "note": "2 of 14 without the words that hold a letter of doubtful shape. The repeat of 21 September gives nine of the ten mended words whole."
+   },
+   {
+    "doc": "14 September 1875",
+    "label": "14 September 1875: the attack on Santiago",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_0914.txt",
+    "decryption": "decryption_0914.txt",
+    "reading": "reading_0914.md",
+    "translation": "translation_0914.md",
+    "summary": "An auxiliary force from the sierra attacked the garrison of Santiago and was beaten; Tolentino asks for troops by way of La Yesca.",
+    "cipher_words": 19,
+    "holes": 12,
+    "read_share": 0.368421,
+    "note": "5 of 19 without the words that hold a letter of doubtful shape."
+   }
+  ]
+ }
+}

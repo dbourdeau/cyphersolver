@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "target": "tolentino1875b",
+ "title": "General Francisco Tolentino, Tepic, to the Minister of War, telegram of 21 September 1875",
+ "documents": [
+  {
+   "id": "21 September 1875",
+   "read": "read in part",
+   "shelfmark": "AHSEDENA, exp. XI/481.4/10844, PDF p. 30",
+   "date": "1875-09-21",
+   "year": 1875,
+   "country": "Mexico",
+   "route": "General Francisco Tolentino, Tepic -> Minister of War, Mexico City",
+   "places": {
+    "from": "Tepic",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the page or beside it."
+   },
+   "length": {
+    "tokens": 63,
+    "distinct": 15,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10844.pdf",
+    "image_quality": "good",
+    "notes": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement. ll is counted as one letter."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter for one letter; ll is a letter of its own.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "This repository (main e18c193ba73) and its issues on 26 Dec 2026: nothing on these telegrams. Newspapers of 1875-1876 in the Hemeroteca Nacional Digital de México: nothing on this telegram. Web searches: nothing. DECODE was not searched."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules. AI agents found the telegrams, copied them, found and tested the key and wrote the folder. No person has checked the images or the reading.",
+  "tools": [
+   "targets/tolentino1875b/decode.py",
+   "targets/tolentino1875b/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "contextual inference"
+   ],
+   "what": "Search over all substitutions on Spanish letter groups, then the sense of each word.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "60 shuffled copies, same free search with word ends: best -1.22 against -0.98 on the real letters (control.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Eight words against the telegram of 6 September, in another key: one key fits 33 of 40 letters, 20 at most when shuffled (control.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Newspapers of 1875-1876 searched for the colonel and the 23rd battalion: nothing on his request.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 63 tokens, 15 types, es-modern order 4: reading -2.313 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 63,
+   "types": 15,
+   "tokens_per_type": 4.2,
+   "score": -2.313,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.313; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A solver on the ciphertext alone, then the sense. The telegram of 6 September in the other key was used afterwards, as a test.",
+  "key_file": "key.tsv",
+  "key_evidence": "The free search on shuffled letters stays below the real text, and the parallel text of 6 September fits one single key (control.py). Two of the 15 values rest on a mended word only and are marked in key.tsv.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.7692,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 10 of 13 cipher words with every letter from the key; a mended word is a hole.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, key, tests, reading, translation and history."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Three words with one wrong letter each",
+    "blocker": "needs-physical-access",
+    "detail": "Parra, separación, veintitrés; the wrong letters stand on the only known copy."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "21 September 1875",
+    "label": "21 September 1875: the telegram of 6 September repeated in the President's key",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Colonel Yparra asks to be separated from the 23rd; if the Government refuses, it had better summon the colonel to Mexico City.",
+    "cipher_words": 13,
+    "holes": 3,
+    "read_share": 0.769231,
+    "note": "9 of 13 without the one word that holds a letter of doubtful shape."
+   }
+  ]
+ }
+}
