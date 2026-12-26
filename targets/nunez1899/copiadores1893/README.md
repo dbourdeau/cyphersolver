@@ -1,6 +1,6 @@
 # Limantour to the financial agent in London, 1893 and 1895 (catalogue 10820, 10823, 10824, 10825)
 
-Data taken in from issue #2976 (Vincent Johansson) in review round 21, 21 December 2026. **Decoded in part, not read.** Nothing here is
+Data taken in from issue #2976 (Vincent Johansson) in review round 21, 21 December 2026. **10823 is read in part; the other three are decoded, not read** (26 December 2026). Nothing here is
 a document of the profile of `nunez1899`, and no reading is counted.
 
 The four telegrams are press copies in Limantour's letter books at CEHM-Carso (Fondo CDLIV, Copiadores). `telegrams.tsv` has the text as
@@ -31,7 +31,39 @@ imprimale have the stem of imprimen = hablan (seen on 17333: "Casas Italianas ha
 - November 1895: not shown. Its one match is the four-letter word baba. Harvest also occurs in the telegram of 14 December 1900
   (catalogue 10763, "harvest colonial" = 5% anual).
 - The span from August 1893 to December 1900 is a little over seven years. The issue says eight.
-- Seven of about 65 words that are not function words have a value, impulsar included, so the messages cannot be followed.
+- With the tables of 1899 and 1900 alone, seven of about 65 words that are not function words have a value, impulsar included. The larger tables change this: see the next section.
+
+## With the tables of 1910, 1899 (May-June) and 1902
+
+tox5tox5 (issue #3927, 25-26 December 2026, CC BY 4.0) set the four telegrams against the table of 1910 and looked at the scans again. The values of May-June 1899 (`../may_june1899/`) and of 1902 (`research/hunt_2026-12-23/mexico5/`) were added in the review. Every word is in [words.tsv](words.tsv); `python ../ministro1894_99/count.py words.tsv` gives the counts.
+
+| catalogue | in the tables of 1899, 1900, 1910 | new values | other endings | open | code words | state |
+|---|---|---|---|---|---|---|
+| 10820 | 7 | 1 | 4 | 7 | 19 | decoded, not read |
+| 10823 | 14 | 2 | 3 | 5 | 24 | read in part |
+| 10824 | 3 | 0 | 1 | 3 | 7 | decoded, not read |
+| 10825 | 2 | 2 | 0 | 3 | 7 | decoded, not read |
+
+- 10823: the scan can be read *traste* (su), without the dot of an i. *majestad* in 10820 is *magestad* (juicio) of 1910, with j for g.
+- The values of 1902 were set two days before the issue and agree with its guesses: *coracha* ausente, *penado* oído (so *penar* oír), *recontar* poner (so *reconto* pongo).
+
+**10820** (decoded, not read)
+
+> Estando aún [procintos] negociaciones [embajadas], hable Ud. con [Crossing], y [detengo: ?confío] en juicio de Ud. para publicar ni mensaje del [desinfect: a date] ó el del [disparity: a date] ó guardar [tomador: ?silencio] según convenga.
+
+**10823** (read in part)
+
+> Si [Crossing] está ausente, háblele por conducto su secretario, pues pendiendo asunto de Berlín conviene oír su opinión antes de hacer [ropilla: ?publicación]. Dígame si conoce [verdugos] informe [boomerang] Bleichröder [cadet] aluden periódicos.
+
+If [Crossing] is away, speak to him through his secretary, for with the Berlin matter pending it is best to hear his opinion before making a [?statement]. Tell me whether you know [...] report [...] Bleichröder [...] to which the newspapers allude.
+
+**10824** (decoded, not read)
+
+> Suspenda [ropilla] mientras pongo en claro [embreadura] situación. Puede Ud. obrar con nuevos certificados de [craunch] como con anteriores.
+
+**10825** (decoded, not read)
+
+> [Fattiness] son diversos á ciento diez [relajo] [engraso] 5%.
 
 ## Not checked
 

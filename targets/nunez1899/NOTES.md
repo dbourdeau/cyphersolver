@@ -170,8 +170,21 @@ their readings, and open the two pairs not yet seen (17324 with 17323/17325, 173
 
 Vincent Johansson found words of the 1899 tables in four press copies from Limantour to the financial agent in London. Five words match
 exactly (abrego, desvario, consulto, tornaguia, baba). The same code is probable for August 1893; the one match of November 1895 is too
-little to show it. Decoded in part, not read: seven of about 65 words have a value (impulsar = hacer from the 1900 table). The texts and the check are in `copiadores1893/`. They are
-not documents of this profile.
+little to show it. Since 26 December 2026 the larger tables give more (tox5tox5, issue #3927): 10823 is read in part (19 of 24 code words), 10820 (12 of 19), 10824
+(4 of 7) and 10825 (4 of 7) are decoded, not read. The texts and the check are in `copiadores1893/`. They are not documents of this profile.
+
+## Telegrams of 1894 to 1899 (cat. 11423-11440, issues #3915, #3925, #3926)
+
+Transcription, values and readings by tox5tox5 (CC BY 4.0), in `ministro1894_99/`. Seventeen telegrams from Limantour to Camacho and one from Núñez
+(11440, 2 March 1898). 164 of 249 code words have a value, other endings included. **11436 is read** (13 of 13): "Doy orden para que se le
+remitan mil libras por cable. Informe cuánto más necesita." It is a document of this profile. 11430 (4 of 5), 11432 (15 of 19) and 11437 (8 of 10)
+are read in part. The other fourteen are decoded, not read. The code is now seen in 1893 to 1900, 1902 and 1910.
+
+## Nine telegrams of May and June 1899 with translations (issue #4087)
+
+Found by tox5tox5 (CC BY 4.0), in `may_june1899/`: CDLIV.1a.1883.38.9873 to 9909, Núñez to Limantour, read from the translations, clear copies and
+glosses of the time. They give 91 values, 86 of them new; the five others agree with the tables. 9873, 9897 and 9909 were compared with the scans
+(*coquina*, not *cogulina*, in 9873). They are not documents of this profile and do not change the figures for 9926.
 
 ## Remaining gaps
 
