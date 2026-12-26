@@ -1,18 +1,22 @@
-# Dispatch 367 to Litvinov, Moscow to Copenhagen, 20 February 1920 (ROSSIA 22910, catalogue 12227): column order recovered from the ciphertext alone, read in part
+# Dispatch 367 to Litvinov, Moscow to Copenhagen, 20 February 1920 (ROSSIA 22910, catalogue 12227): column order recovered from the ciphertext alone, read in part (scan-collated)
 
-Status: in progress (read in part: 57 of 147 words sure, 38.8%; the doubtful groups still have to be checked against the scan).
+Status: in progress (read in part: 72 of 148 words sure = 48.6% on the raw scan-collated decryption, 80 of 148 = 54.1% after aligning the 11 remaining scan-defective groups, 123 of 148 = 83.1% read as sense, 0 unresolved; upgraded from 57 of 147 sure = 38.8% and 10 unresolved after collation against the archival scan).
 
-**Column order recovered from the ciphertext alone and tested once, under a protocol hashed before any computation
-on this dispatch. Read in part: 57 of 147 words sure (38.8%); 49 probable, 31 restored, 10 unresolved. With the
-probable words, 106 of 147 (72.1%).** No earlier reading was found in this repository, its issues and pull requests.
-The Soviet and British papers named under Escalation were not searched.
+**Column order recovered from the ciphertext alone and tested once by Brice Dudout (24 December 2026), under a protocol
+hashed before any computation on this dispatch. Scan collation against CAW-WBH I.301.8.653 part 3, PDF p. 10 (26 December
+2026) corrected 26 groups, raised sure words from 57/147 (38.8%) to 72/148 (48.6%; 80/148 = 54.1% with the 11 remaining
+scan-defective groups aligned), and resolved all 10 formerly unresolved words (0 remaining).** No earlier reading was
+found in this repository, its issues and pull requests. The Soviet and British papers named under Escalation were not
+searched.
 
-Contributed by Brice Dudout, with Claude agents. No person has checked the transcription against the scan or the
-reading against the Russian. The order is new; the method and conventions follow the rossia1920 family.
+Original solution contributed by Brice Dudout, with Claude agents; scan collation and updated reading/replay by
+Feng-Yi (Hamilton) Wang (`agp1p7`). All original files of Dudout's pre-registered test and `check.py` are preserved
+verbatim. The order is new; the method and conventions follow the `rossia1920` family.
 
-[Reading](reading.md) · [Word table](reading.tsv) · [English](translation.md) · [Decryption](decryption.txt) ·
-[Fitted decryption](fitted_decryption.txt) · [Transcription](transcription.txt) · [Column order](key.json) ·
-[Protocol (French)](verification/PROTOCOLE.md)
+[Collated reading](collated_reading.md) · [Original reading](reading.md) · [Collated word table](collated_reading.tsv) · [Collation log](collation.tsv) · [Collated English](collated_translation.md) · [Original English](translation.md) ·
+[Collated decryption](collated_decryption.txt) · [Collated aligned decryption](collated_aligned_decryption.txt) ·
+[Collated transcription](collated_transcription.txt) · [Column order](key.json) · [Replay](replay.py) ·
+[Original decryption](decryption.txt) · [Original transcription](transcription.txt) · [Protocol (French)](verification/PROTOCOLE.md)
 
 ## The document
 
@@ -25,12 +29,23 @@ reading against the Russian. The order is new; the method and conventions follow
 - Indicator 22910 read as key 22 and 910 cells, as agp1p7 read 43975 and 9986 in #3351. The cleaned ciphertext has
   exactly 910 letters.
 
-## Transcription
+## Transcription and scan collation
 
-`transcription.txt` is the wbh_x1 lane's transcription (research/hunt_2026-12-23/wbh_x1/transcriptions.py, '367'),
-unchanged: 182 groups, six of 6 letters and eight of 4. Frozen cleaning (in the protocol): the 6th letter of each
-6-letter group is dropped and the '.' of each short group stays as a joker. Result `verification/ct367.txt`,
-910 letters, SHA-256 863e14c090db748e537a5db89aa9f392c00535596ad9fda5a9ea98e3396265d3.
+- **Original (`transcription.txt`, preserved verbatim)**: the `wbh_x1` lane's transcription
+  (`research/hunt_2026-12-23/wbh_x1/transcriptions.py`, `'367'`), unchanged: 182 groups, six of 6 letters and eight of 4.
+  Frozen cleaning (in the protocol): the 6th letter of each 6-letter group is dropped and the `.` of each short group
+  stays as a joker. Result `verification/ct367.txt`, 910 letters, SHA-256
+  `863e14c090db748e537a5db89aa9f392c00535596ad9fda5a9ea98e3396265d3`.
+- **Scan-collated (`collated_transcription.txt`, logged in `collation.tsv`)**: on 26 December 2026 all 182 groups were
+  collated against high-resolution (300 DPI) crops of PDF p. 10. The Polish operator placed a breve (`ŭ`) over every `u`
+  and wrote closed-loop `e` against open `c`, which settled 26 groups:
+  - 4 of the 6 formerly 6-letter groups are actually 5-letter groups on the scan: `ponmo` (g2), `idnga` (g90, `n`
+    crossed out on the sheet), `posuf` (g123, ink blot over a struck letter), and `emxht` (g163, split across a line
+    break as `em-` / `xht`).
+  - `iooau` (g14) has only 4 letters (`iooŭ`) on the scan, recorded as `ioou.`.
+  - 21 letter misreadings were corrected from the handwriting (`c`/`e`, `u`/`n` by breve check, `m`/`n`, `v`/`w`, `g`/`q`).
+  - 11 groups remain genuinely defective on the scan (2 of 6 letters: `elximt`, `tmonit`; 9 of 4 letters, two of which
+    carry the operator's own `?` mark: `lami ?` and `xpoi ?`).
 
 ## The system and the key
 
@@ -76,27 +91,28 @@ protocol (`tr.c`, `ct367.txt`) and the protocol itself are untouched.
 
 ## Reading
 
-`reading.md` (Latin and Cyrillic), word by word in `reading.tsv`, English in `translation.md`. Made after the test.
-`fit.py` is a reading aid made after the test: in the 14 defective groups it tries every position for the extra or
-missing letter, with the order fixed, and keeps the best by the same language model (`fit_choice.json`,
-`fitted_decryption.txt`; 38 cells change). Words that depend on it are graded probable at best. `check.py` rebuilds
-the ciphertext from the transcription, checks it against the frozen file, rebuilds both decryptions, checks that every
-letter of `decryption.txt` is in a word or a separator, and counts the grades.
+`collated_reading.md` (Latin and Cyrillic), word by word in `collated_reading.tsv`, English in `collated_translation.md`. Dudout's
+original `reading.md`, `translation.md`, `SHA256SUMS.txt`, `check.py`, `fit.py`, `fit_choice.json`, `fitted_decryption.txt`, and `reading.tsv` remain untouched and pass
+unchanged. `replay.py` verifies `collation.tsv` (`transcription.txt` -> `collated_transcription.txt`), reproduces
+`collated_decryption.txt` and `collated_aligned_decryption.txt` from `key.json`, verifies `collated_reading.tsv`, and
+exposes the standard `docs/_replay.py` interface (0% unmarked).
 
-Content: recognition of Kopp as plenipotentiary for prisoner-of-war affairs; Müller asked to confirm the telegram;
-Kopp to be declared plenipotentiary for all matters, with the right to use cipher; agreement to admit a Frankfurter
-Zeitung correspondent to Moscow and a Soviet one to Germany, on condition of the use of radio; acceptance of
-Litvinov's proposal to unify the philanthropic missions; the visitors cannot be looked after, the houses are in a
-terrible state, the guests go hungry, Sukharevka is too dear. "To be continued." The identifications (Viktor Kopp,
-Hermann Müller) are analysis and were not checked in print.
+Content: recognition of Kopp as plenipotentiary for prisoner-of-war affairs; Müller asked for confirmation of the
+telegram, so Chicherin confined himself to confirming receipt and asks whether there is an agreement between Müller and
+Kopp requiring an answer in that exact form; Kopp to be declared plenipotentiary for all matters, with the right to use
+cipher; agreement to admit a Frankfurter Zeitung correspondent to Moscow and a Soviet one to Germany, on condition of
+the use of radio; acceptance of Litvinov's proposal to unify the philanthropic missions ("Inform them. Stop."); one
+cannot refuse those bringing medicines and milk, but many visitors cannot be looked after, the houses are in a terrible
+state, the guests go hungry, Sukharevka is too dear, and hundreds of thousands a day would have to be spent even with
+a few guests. "To be continued." The identifications (Viktor Kopp, Hermann Müller) are analysis and were not checked
+in print.
 
 ## Remaining gaps
 
-- 10 unresolved and 31 restored words (`reading.md`, section Unresolved). Blocker: illegible (single reception;
-  the slips are those of the copy). Workable in part by a collation of the 14 defective groups and of the doubtful
-  letters (u/n, c/e) against the scan.
+- 76 non-sure words (51 probable, 25 restored; 0 unresolved) on the raw scan-collated decryption (`collated_reading.tsv`).
+  Blocker: illegible (single reception; the remaining slips and 11 defective groups are present on the manuscript sheet
+  itself).
 - Widths 27 to 29 and shuffles 4 to 7 not run. Workable; it does not change the order found.
-- The transcription was not collated again against the scan for this target, and no person has read the Russian.
 
 ## Escalation
 
@@ -106,10 +122,11 @@ Hermann Müller) are analysis and were not checked in print.
 
 ## Credits
 
-- Brice Dudout (Claude agents): protocol, test, reading and translation.
-- The wbh_x1 lane (Claude Opus 5.6 swarm, project): transcription and vetting of catalogue entry 12227.
+- Brice Dudout (Claude agents): protocol, test, column order, controls, initial reading and translation.
+- Feng-Yi (Hamilton) Wang (`agp1p7`): scan collation against CAW-WBH I.301.8.653 part 3 PDF p. 10, resolution of all
+  10 formerly unresolved words, replay integration; earlier reading of ROSSIA indicators as key number and cell count
+  (#3351) and ciphertext-only columnar breaks of the family (#3351, #3334).
+- The wbh_x1 lane (Claude Opus 5.6 swarm, project): initial transcription and vetting of catalogue entry 12227.
 - Daniel Bourdeau: the CAW-WBH series and the catalogue.
 - Craig Vander Galien (CraigVG): targets/rossia1920, whose published orders of 6608 and 9497 served as positive
   controls, and its key convention.
-- Feng-Yi (Hamilton) Wang (agp1p7): the reading of ROSSIA indicators as key number and cell count (#3351) and the
-  ciphertext-only columnar breaks of the family (#3351, #3334).
