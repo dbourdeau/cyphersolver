@@ -67,6 +67,11 @@ One correction to the text of the book in issue #3885: on page 97, third column,
 
 The transcriptions are not copied here. Each telegram is linked above.
 
+## Transcription doubts
+
+- end of image 117 (last three groups) - read: 徑, 儒, 儉; checked: decode (image not seen by the project); one figure is missing in the transcription, and 9 was supplied.
+- the 48 slips and 27 open groups - read: as in `slips.tsv` and `reading.md`; checked: decode, printed text (images not seen by the project); whether a slip stands on the form or in the transcription is not known.
+
 ## Remaining gaps
 
 - image 160, five groups (6593, 2876, 6698, 2943, 5433) - blocker: no-key-material; each number occurs only here, and the telegram is not in the printed book

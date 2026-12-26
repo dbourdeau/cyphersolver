@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Count Jan of Nassau to William of Orange, 21 November 1573: the changed cipher</title>
+<meta name="description" content="Jan of Nassau warns his brother William of Orange that Spain wants a fleet from Denmark. Three pages in a new cipher, solved from the numbers alone; a key sheet in Wiesbaden then gave sixteen names. 99 of 116 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">140 &middot; 142 &middot; 168 &middot; 79 67 7 28 74 &middot; 146<br>L&rsquo;Empereur &middot; le Roy d&rsquo;Espagne &middot; Duc de Baviere &middot; Ochse &middot; le Roy de Dennemarck</div>
+  <p class="kicker">Dillenburg &rarr; Holland &middot; numbers for letters and names &middot; 21 November 1573 &middot; key from the cipher alone, partial</p>
+  <h1>Count Jan of Nassau to William of Orange, 21 November 1573: the changed cipher</h1>
+  <p class="sub">The family has just changed its cipher. Jan fills three pages with secret news from Germany, then forgets and slips back into the old one.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only; names from the key sheet &middot; partial, 99 of 116 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Count Jan VI of Nassau-Dillenburg to his brother William of Orange, Dillenburg, 21 November 1573, pages 1&ndash;3. German, with words and names in numbers: 537 numbers, 116 cipher words.</dd>
+  <dt>Where</dt><dd>Koninklijk Huisarchief, The Hague, A 11/XIV A/5-18; <a href="https://resources.huygens.knaw.nl/wvo/app/brief?nr=5549" rel="noopener">letter 5549</a> of the WVO edition of Orange&rsquo;s letters.</dd>
+  <dt>The cipher</dt><dd>Five numbers for each letter, many numbers that mean nothing, and numbers from 140 up for names and words.</dd>
+  <dt>How it was deciphered</dt><dd>Letters and empty numbers from the letter alone. Sixteen names then came from the original key sheet in Wiesbaden.</dd>
+  <dt>What it says</dt><dd>French money for the war is on its way; the Emperor and the King of Spain are trying to get sailors and ships from Denmark.</dd>
+  <dt>Read before</dt><dd>Not found. Groen van Prinsterer printed the letter in 1847 with the numbers unsolved.</dd>
+  <dt>Still open</dt><dd>17 words: nine with a number that stands one place off on the key sheet, and eight slips of the writer.</dd>
+  <dt>Credit</dt><dd>Sergio Madrigal Berm&uacute;dez, with Antigravity / Gemini: transcription and key of the letters (<a href="https://github.com/dbourdeau/cyphersolver/issues/3277" rel="noopener">issue #3277</a>). Kosuke Hatai, with Antigravity / Gemini: the key sheet, the names and a control test (<a href="https://github.com/dbourdeau/cyphersolver/pull/4028" rel="noopener">PR #4028</a>).</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> What the letter says</h2>
+<p>William of Orange leads the revolt against Spain in Holland. His brother Jan, at home in Dillenburg, collects news and money for him. Most of the letter is in clear German; the names and the delicate words are in cipher.</p>
+<ul>
+<li><b>Money.</b> The [money] from France has reached the Palatinate. Jan asks how much of it to send on.</li>
+<li><b>The new governor.</b> The governor of Milan is on his way to the Netherlands. (He is Requesens, Spain&rsquo;s new governor there; the letter gives no name.) Count Louis of Nassau has left for Duke Christoph of the Palatinate, hoping to do something useful.</li>
+<li><b>Cologne and Spain.</b> From what the bishop of Cologne says, the King of Spain&rsquo;s affairs in Italy, Spain and elsewhere do not go well, and nothing would please him more than peace.</li>
+<li><b>Hunger.</b> There is great want in all Germany.</li>
+</ul>
+<p>The most striking passage is a warning:</p>
+<figure class="creveal" data-src="reveal/nassau1573.json"></figure>
+<blockquote><p>We have warning that the Emperor and the King of Spain are actively intriguing through the Duke of Bavaria and the well-known old woman with Peter Ochsen, and would gladly obtain from the King of Denmark sailors and whatever belongs to shipping.</p></blockquote>
+<p>If the governor cannot get a peace, Jan goes on, they will try all their might at sea. &ldquo;Peter Ochsen&rdquo; is taken to be Peder Oxe, steward of the Danish realm. The &ldquo;old woman&rdquo; may be Christina of Denmark, dowager duchess of Lorraine. Both are inferences of the contributors.</p>
+<p>On page 4 Jan notes in the margin that he has gone back to &ldquo;the old cipher&rdquo; by mistake and kept it to the end. Those pages are deciphered with <a href="nassau1574.html">the brothers&rsquo; older key</a>.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The numbers 1 to 124 are laid out in five blocks. Inside a block every fifth number is the same letter:</p>
+<table>
+<thead><tr><th>Block</th><th>Letters</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>1&ndash;24</td><td>f, g, h, i, and numbers without meaning</td><td>f = 1, 5, 10, 15, 20</td></tr>
+<tr><td>25&ndash;49</td><td>p, q, r, s, t</td><td>p = 25, 30, 35, 40, 45</td></tr>
+<tr><td>50&ndash;74</td><td>a, b, c, d, e</td><td>a = 50, 55, 60, 65, 70</td></tr>
+<tr><td>75&ndash;99</td><td>k, l, m, n, o</td><td>k = 75, 80, 85, 90, 95</td></tr>
+<tr><td>100&ndash;124</td><td>u, w, x, y, z</td><td>u = 100, 105, 110, 115, 120</td></tr>
+</tbody>
+</table>
+<p>125 to 139 mean nothing either. Of the 537 numbers in these pages, 144 are empty. Names and words start at 140, the Emperor.</p>
+
+<h2 id="how"><span class="num">03</span> How the key was found</h2>
+<ol>
+<li><b>The letters, from the numbers alone.</b> Sergio Madrigal Berm&uacute;dez found that the numbers repeat in steps of five, and a computer search with a model of German of the time gave the letters. That made 74 of 116 words.</li>
+<li><b>The names, from the key sheet.</b> Kosuke Hatai found the chancery&rsquo;s own copy of the key in Wiesbaden (Hessisches Hauptstaatsarchiv, Abt. 171 Nr. K 569, pp. 17&ndash;18). It confirms the letters, with one difference: 118 is <i>y</i> on the sheet and <i>z</i> in the letter. It also gives 16 of the 23 names and words used here.</li>
+</ol>
+<div class="callout">
+<p><strong>How the key sheets were read.</strong> On 25 December 2026 an AI agent (Antigravity / Gemini) run by Kosuke Hatai downloaded the page images with a script (<code>curl</code>) from the public image server of the Hessian State Archives. No login was needed and no bot check was passed. The agent read the sheets from the images. Kosuke Hatai also opened the archive&rsquo;s catalogue in a browser. The notes name the archive&rsquo;s terms of use that this relied on; we did not check those terms, and we did not open the sheets ourselves. No image is shown here. No person trained in old handwriting has checked the <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/nassau1573/k569_key_a_pp17_18.txt">transcription of the sheet</a>.</p>
+</div>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>99 of 116 cipher words come from the key alone (85.3%). By number, the sheet and the solved letters agree throughout, but for 118.</li>
+<li>With the letter key, 221 of 359 cipher letters fall in German words of four letters or more. In 2,000 mixed keys the best gives 44; 2,000 mixed keys that keep the blocks give 53 at best.</li>
+<li>The contributors compared the numbers with the scan and corrected Groen&rsquo;s print in eight places. For this project an AI agent ran the counts again. It opened neither the letter nor the key sheet, and no person on our side has checked the text.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<ul>
+<li><b>Seven numbers, in nine places</b> (335, 336, 340 and 342&ndash;345). On the sheet the words that fit stand one number higher: <i>Argent</i> (money) is 336 there and 335 in the letter, <i>Pouldre</i> (gunpowder) 337 and 336, and so on to <i>Chevaulx legiers</i> (light horse). Jan&rsquo;s own copy of the key probably left out one entry. The words fit the sentences, but we count them as open.</li>
+<li><b>Eight slips of the writer</b>, such as <i>abganen</i> for <i>abgangen</i>. Only another copy of the letter could settle them.</li>
+<li><b>No other letter in this cipher was found.</b> Kosuke Hatai went through all 54 cipher letters of 1573&ndash;1575 in the WVO edition.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Koninklijk Huisarchief, The Hague, A 11/XIV A/5-18: <a href="https://resources.huygens.knaw.nl/wvo/app/brief?nr=5549" rel="noopener">WVO 5549</a> and its <a href="https://resources.huygens.knaw.nl/media/wvo/images/05000-05999/05549.pdf" rel="noopener">scan</a> (Huygens Institute). The scan has a copyright stamp and is not reproduced.</li>
+<li>Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, pp. 17&ndash;18: the key sheet.</li>
+<li>G. Groen van Prinsterer, <i>Archives ou correspondance in&eacute;dite de la maison d&rsquo;Orange-Nassau</i>, Suppl&eacute;ment (1847), <a href="https://www.dbnl.org/tekst/groe009arch09_01/groe009arch09_01_0048.php" rel="noopener">no. 45</a>.</li>
+<li>Sergio Madrigal Berm&uacute;dez, <a href="https://github.com/dbourdeau/cyphersolver/issues/3277" rel="noopener">issue #3277</a> and <a href="https://github.com/dbourdeau/cyphersolver/pull/3718" rel="noopener">PR #3718</a>; Kosuke Hatai, <a href="https://github.com/dbourdeau/cyphersolver/pull/4028" rel="noopener">PR #4028</a> (texts CC BY 4.0, scripts MIT).</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nassau1573">targets/nassau1573</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
