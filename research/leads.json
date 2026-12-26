@@ -85030,6 +85030,80 @@
    "access_note": "transcripts on George Lasry's site; reuse only on his terms",
    "ark": "",
    "scored": "sweep"
+  },
+  {
+   "id": 12316,
+   "counted": true,
+   "region": "France",
+   "source": "BnF Latin pilot, 10th-13th century (25 Dec 2026, research/sweep_2026-12-25_bnf_latin_pilot)",
+   "correspondents": "unknown scribe",
+   "period": "unknown",
+   "place": "unknown",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "cls": "C",
+   "title": "Vowel-cipher hexameter at the foot of a leaf of notes (BnF Latin 2335, f. 106r)",
+   "year": 1050,
+   "date": "11th century part of the volume (BnF notice); the hand of the line is not dated separately",
+   "language": "Latin",
+   "shelfmark": "BnF, Latin 2335, f. 106r",
+   "folio_note": "One faint line at the foot of the page, view 112 of btv1b90778717: [l]kttfrb cflbtps hfc mxtb fbtftxr bmprfs.",
+   "status": "The BnF notice says only \"note en cryptographie\" and gives no reading. Read here from the image: \"Littera celatos hec muta fatetur amores\" (this mute letter confesses hidden loves), a hexameter, by the common vowel cipher (b=a, f=e, k=i, p=o, x=u).",
+   "why": "No printed reading was found. Read in this sweep, so what is left is a second reader, the source of the verse and a write-up.",
+   "importance": 2,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Scored after reading the line on the black-and-white Gallica image; the year is a mid-century placeholder",
+   "verify": "Better image or autopsy for the initial l (only its top shows) and for the ends of words 5 and 6; search Walther, Initia and Proverbia, and the literature on Latin 2335 for the verse.",
+   "links": [
+    {
+     "label": "Gallica, view 112",
+     "href": "https://gallica.bnf.fr/ark:/12148/btv1b90778717/f112.item"
+    },
+    {
+     "label": "Bischoff 1954 (MGH PDF)",
+     "href": "https://www.mgh-bibliothek.de/dokumente/b/b023446.pdf"
+    }
+   ],
+   "prior_art": "Not in Bischoff 1954 (MIOeG 62, read through); known.py: no other entry; one web search for the verse: nothing (25 Dec 2026). Not checked: DECODE, Tomokiyo and Lasry directly, Walther, the literature on the codex",
+   "access_note": "Microfilm-quality scan through openapi.bnf.fr; asking for more than the native size returns error 400",
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 12317,
+   "counted": true,
+   "region": "France",
+   "source": "BnF Latin pilot, 10th-13th century (25 Dec 2026, research/sweep_2026-12-25_bnf_latin_pilot)",
+   "correspondents": "unknown scribe",
+   "period": "unknown",
+   "place": "unknown",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "cls": "C",
+   "title": "Column of thirty red letters in the margin of a chant book (BnF Latin 2819, f. 84v)",
+   "year": 1250,
+   "date": "13th century addition (BnF notice)",
+   "language": "unknown",
+   "shelfmark": "BnF, Latin 2819, f. 84v",
+   "folio_note": "Thirty single red letters down the outer margin, view 180 of the colour scan btv1b84272311 (view 87 of the film scan btv1b100734386): e R a v a d a F/P a s c a n t a z s e i o n/r h(x?) e e/F f/e s t a e/f s.",
+   "status": "Unread. The BnF notice calls it \"probablement formule magique cryptographique\".",
+   "why": "Clear red letters on a colour scan, noted by the BnF and not explained there. The vowels stand in place, so it is not the common vowel cipher; it may be a charm, a spelled-out phrase or a pen trial and not a cipher at all.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Scored after seeing the leaf in colour; thirty letters are too few for a blind solution; the year is a mid-century placeholder",
+   "verify": "Settle letters 8, 20, 21, 23, 24 and 29 at full size; compare with printed collections of Latin and Romance charms; look for a vernacular reading.",
+   "links": [
+    {
+     "label": "Gallica, colour scan, view 180",
+     "href": "https://gallica.bnf.fr/ark:/12148/btv1b84272311/f180.item"
+    }
+   ],
+   "prior_art": "Not in Bischoff 1954 (read through); known.py: no entry; one web search: nothing (25 Dec 2026). Not checked: DECODE, Tomokiyo and Lasry directly, charm collections, the literature on the codex",
+   "access_note": "Colour scan through openapi.bnf.fr. The openings before and after (ff. 83v-84r, 85v-86r) have no matching column",
+   "ark": "",
+   "scored": "sweep"
   }
  ]
 }
