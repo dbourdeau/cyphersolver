@@ -1,0 +1,5 @@
+# Text D: Griffier François Fagel, The Hague, to François van der Meer, ambassador in Spain, 26 April 1725 (Nationaal Archief 1.10.29 inv. 3800, scan 12 right, end on scan 13 left)
+# ⟦ ⟧ = written in numbers. The words are the output of key.tsv (D_decryption.txt); word division, capitals, punctuation and v for u are added.
+# { } = one number of the code book that stands for more than one word. ... = clear text left out here.
+
+Myn Heer en Neef, Ick vinde my vereert met U Excell.es missive van den 2 deser, ick hebbe den brief die daer by was in het cyffer gecommuniceert aen den Heer Raed-Pensionaris, en verder daer het nodigh was. ⟦Men oordeel⟧t ⟦alhier best te wesen dat U Excellentie beleefdelijck declineren om sigh te laten gebruijcken in het menageren van een Alliantie tusschen Spagne en Pruijssen, en dat U Excellentie aen den heere van Gromkouw soude kunnen antwoorden, dat U Excellentie sonder kennisse en goedvinden van {haer Ho: Mo:} sig in sodanige saecken niet soude derven mesleren.⟧ Wat aenbelangt het volgen van het Hof na St. Ildefonse en elders, kan ick aen U Excell.e in myn particulier niets daer op seggen ... Hage den 26 April 1725. F. Fagel.
