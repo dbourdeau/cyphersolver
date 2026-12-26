@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "wssmith1787",
+ "title": "William Stephens Smith to Abigail Adams Smith, Aranjuez, 18 June 1787: one sentence in cypher",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read",
+   "shelfmark": "Journal and Correspondence of Miss Adams (1841), letters, p. 172; manuscript not located",
+   "date": "18 June 1787",
+   "year": 1787,
+   "country": "United States",
+   "route": "Aranjuez -> London",
+   "places": {
+    "from": "Aranjuez",
+    "to": "London"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none found"
+   },
+   "length": {
+    "tokens": 32,
+    "distinct": 15,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/journalcorrespon01smit/page/172/mode/1up",
+    "image_quality": "good",
+    "notes": "From the edition of 1841. The review compared all signs with the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One figure or small letter for each letter; a stop after each word.",
+  "symbol_kind": "digits and letters",
+  "word_division": "kept",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading in the edition of 1841 or in Roof 1929; none found on the web.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Joshua Farrow directed Claude. No person has checked it.",
+  "tools": [
+   "Python scripts"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "All rows of common English words that fit the pattern of the ten groups: \"in her letter I a. very civil to the .in.\".",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Am and king chosen by grammar and by the clear text, which speaks of the king of Spain.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search",
+    "statistical test"
+   ],
+   "what": "Maintainers' review: signs compared with the page; search repeated with another word list: the 21 best rows have the same form; 1 of 40 shuffled texts gives any row, far worse.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The word patterns alone fix eight of the ten words; the clear text around fixes the other two.",
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 10 words (python decode.py --check)",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "too short",
+   "notes": "32 letters. search.py: 21 best rows share eight of ten words; 1 of 40 shuffled texts gives any row."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "note": "Find, key and reading, with Claude; CC BY 4.0.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4254"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "The sentence in cypher, p. 172",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 10,
+    "holes": 0,
+    "summary": "In her letter I am very civil to the king.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4254 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "A whole sentence that fits the clear words before and after it."
+    }
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "Every sign has one value in all its places; the search finds no other sentence.",
+  "notes": "No image in the repository."
+ }
+}
