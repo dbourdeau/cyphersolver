@@ -1,6 +1,17 @@
 # Duplessis-Mornay to Walsingham, May 1583: "L'Estat du Roy de Navarre et de son party en France" (ff. 263r-264r) and the end of his "Discours" (f. 264v) (BL Harley MS 1582 ff. 263-264; DECODE R8505)
 
-Status: read in part, open avenues (24 Dec 2026: ff. 264r-264v 632 of 663 cipher words, 0.953, after blind shape tests; ff. 263r-263v 129 of 159 cipher words; four sides 761 of 822, 0.926)
+Status: read in part, open avenues (26 Dec 2026: 793 of 822 cipher words, 0.965: ff. 263r-263v 151 of 159, ff. 264r-264v 642 of 663; print-guided, signs checked by the same AI agent that re-read them, no person)
+
+**26 Dec 2026, the holes re-read (`holes_2612/`).** All 61 holes were looked at again on R8010. Most came from the inherited
+transcription, not from the key: missing or mislabelled signs (Rosne et, Agde, Leucathe, bas, haut, sont, couuertement, plusieurs ...).
+Two signs had no name of their own: the **lone upright bar is s** (`I1`; 7 of 8 places need s in the print, the eighth, Pezenas, has z)
+and **two uprights on one long foot are x** (`XX`; 10 of 10 places). The rule for accepting a value was hashed before the five and
+eight places not yet seen were opened; none of 10,000 random draws from the print reaches either score. The square open to the
+right is the known g (`Br`: religion, Gascongne, d'Agde, desdaing). 87 signs were then read in random order among 180 controls
+(178 exact): 80 as expected. Words with a failed or untested sign stay holes, also where the signs seem to give the word (14 of
+the 29 holes). In au[x] 3.11, ceu[x] 3.23 and perple[x] 2.7 the writer put the sign for o. **761 -> 793 of 822.** Limits: the print
+is external plaintext; the shuffled reading was made by the agent that chose the places, so it guards against slips and is not
+an independent or blind human check; hashes are local.
 
 **24 Dec 2026, ff. 263r-263v re-read (`reread_263/`).** The two inherited transcriptions were aligned with no. XLIX of the 1824 print, disputed places looked at on R8010, and 21 changed or doubtful signs put to a blind AI reader among 158 control signs (156 exact), with protocol, word list and scoring script hashed before (local hashes only; not a held-out test). **129 of 159 cipher words** (263r 67/77, 263v 62/82); key unchanged. Four sides together 761 of 822 (0.926): still read in part. The inherited transcriptions were wrong in places the clear image settles (e.g. 263r 1.12 opens 'devant'; 263v 4.3 'ou trois'). No second hostile review of the words counted on the base.
 
@@ -242,11 +253,10 @@ braces (his 96 probable words; a few braced words also carry a restored letter),
 
 ## Remaining gaps
 
-- 30 words of ff. 263r-263v not counted (`reread_263/reading_263.tsv`) - blocker: workable; signs with no chart in the blind test (Gh of seneschaussee, the q of Navarre and qu'ils), a dot chart below the bar (fors, fonde), written doubts not tested, and places where the signs seen do not give the printed word (Pezenas, Adge, Leucate, couvertement, principaulte, Orange)
-- sauoir 3.48, tenoit 3.11, laissee and traitee 3.39, estats 3.11, armee 3.27, emploie[e] and ai[l]leurs 3.46: holes since 24 Dec 2026 - blocker: workable; the lone-bar sign may be s (conseils, desquels, estats, laisses, traites in the print): a key change suggested by the print, not applied
-- unresolved words of f. 264v (‹exices›, ‹pernumieuq›, ‹Beluevre›, ‹roa›, ‹parta›, ‹eu›, ‹deefie›, ‹aparende›, ‹tau›, ‹suoset›, ‹baones›, ‹simcomoder›, ‹ces›) - blocker: workable; most sit in clauses the print omits or rewords (3.1-3.5, 3.24, 3.39-3.47); signs seen, the decode gives no word
-- the x-sign and the writer's slips (perple[x], au[x], ceu[x], l'e[x]ecuteur; conseil[s], desquel[s], [d]emeure, esloigne[r], [d]issuada, s[e]ul) - blocker: illegible; slips of the writer and signs lost in the gutter, seen on the image; the x look-alikes cannot be told from Pi or the ne bar at the image's resolution
-- doubtful names and words in the clear text of all four sides, marked [?…] - blocker: illegible; fine secretary hand at the photograph's resolution
+- 14 words whose signs seem to give the word but where one sign failed the shuffled reading or was not put to it: quils 1.1, canes 1.11, barbets 1.12, plusieurs 4.8, Navarre 4.9, principaute 4.11, esloigner 2.17, desquels 2.24, Belieure 3.10, defie 3.26, armee 3.27, n'y 3.27, bagues 3.44, sauoir 3.48 - blocker: workable; a second reader on the images would settle most
+- 13 words where the manuscript itself does not give the printed letters: quil 1.3b (puil), Pezenas 4.5 (pesena), perplex 2.7, demeure 2.15, aux 3.11, dissuada 3.12, ceux 3.23, seul 3.29, au 3.30, s'osent 3.41, emploiee and ailleurs 3.46, s'incommoder 3.49 - blocker: illegible; slips or spellings of the writer, seen on the image
+- exercices 3.1 (one unknown sign) and pernicieux 3.5 (one effaced sign) - blocker: illegible; one sign each
+- doubtful names and words in the clear text of all four sides, marked [?...] - blocker: illegible; fine secretary hand at the photograph's resolution
 - code 6 ("[6] doit remedier", 3.24, one token) - blocker: no-key-material; probable the Queen, but the clause is not in the print and nothing else fixes it. The other codes are fixed by the print (81, 21, 51, 72, 99, 36, 57), and 26 and 721 are not codes (see "The nomenclator numbers")
 
 ## Escalation
@@ -276,7 +286,8 @@ The doubtful signs of the 20 Dec re-reading, each checked on the R8010 image (no
 - Gh against G (2.2 gentilhome; 263v seneschaussee) - read: Gh (h), a separate sign; checked: image, decode, transcription (print)
 - F (three places) - read: x; checked: image, decode, transcription (print); 3 of 3 against the print, after the held-out test
 - bx (2.5 conseils) - read: c; checked: image, decode, transcription (print); a single occurrence, open to doubt
-- the x look-alikes in perplex, aux, ceux, eux, pernicieux, executeur - read: holes; checked: image, decode, transcription (print); not separable from Pi, the ne bar or a double U at this resolution, so not given a value
+- the x look-alikes - read: XX (x) in ceux 2.11, 2.23, 3.8, 3.25, 3.34, trauaux 3.1, executeur 3.5, qu'eux 3.41, onereux 1.10, deux 4.3; F (x) at the end of pernicieux 3.5; Pi (o), a slip, in perplex, aux 3.11, ceux 3.23; checked: image, decode, transcription (print) (26 Dec 2026)
+- the lone bar (conseils 2.5, desquels 2.24, estats 3.11, laisses and traites 3.39, edicts 1.10, barbets 1.12, Pezenas 4.5) - read: I1 (s); checked: image, decode, transcription (print) (26 Dec 2026)
 - 3.1 a Pi joined to a square U (‹exices›) - read: unresolved; checked: image, decode, transcription (print); one sign, found nowhere else
 
 ## Files
