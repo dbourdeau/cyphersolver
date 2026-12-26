@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "carleton07jul1617",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Letters from and to Sir Dudley Carleton, Knt. (London 1775), p. 147",
    "date": "7 July 1617",
    "year": 1617,
@@ -155,7 +155,7 @@
   },
   {
    "id": "carleton20sep1617",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Letters from and to Sir Dudley Carleton, Knt. (London 1775), p. 180",
    "date": "20 September 1617",
    "year": 1617,
@@ -249,6 +249,16 @@
    ],
    "what": "Review: signs compared with the page images and decoded again by script.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Joshua Farrow (warrofua), with Claude: passages of five more letters of September and October 1617 and clear letters of the same book prove six numbers used here (100, 180, 182, 184, 189, 214); 45 words become 56 (issue #3992, comment). The review found the passages in the machine-read text of the book.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -264,7 +274,7 @@
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The letters were found from the patterns and the sense; no key was known. The names of some persons are printed in the edition.",
-  "key_evidence": "The figures for the letters stand in alphabetical order. faction, soldiers, assistants, provinces and algier come out of one table and fit the clear sentences.",
+  "key_evidence": "The figures for the letters stand in alphabetical order. faction, soldiers, assistants, provinces and algier come out of one table and fit the clear sentences. The King, the synod, Guelderland, Zealand, Utrecht and The Hague are proved by letters in clear on the same matters in the same book.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -275,7 +285,7 @@
     "who": "warrofua",
     "role": "new cipher with solution",
     "date": "2026-12-25",
-    "note": "warrofua, with Anthropic Claude: letter table found, passages of six letters read (issue #3992).",
+    "note": "warrofua, with Anthropic Claude: letter table found, passages of six letters read, numbers for persons and places proved from other letters (issue #3992).",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3992"
    },
    {
@@ -291,15 +301,15 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.57,
+  "fraction_read": 0.709,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "45 of 79 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "fraction_read_source": "56 of 79 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
   "gaps": [
    {
-    "item": "Numbers for persons and places: 12, 100, 114, 127, 173, 176-182, 184, 189, 195, 212, 214-216",
+    "item": "Numbers for persons: 12, 114, 127, 173, 176-179, 181, 195, 212, 215, 216",
     "blocker": "no-key-material",
-    "detail": "The edition prints no name for them. 100 (the King) and 214 (the synod) are probable by the sense. The originals (probably TNA, SP 84/77-78) may carry a decipherment."
+    "detail": "The edition prints no name for them. 177 (Grotius), 178 (Uytenbogaert), 181 (Holland) and 215 (Mathenesse) are probable by the sense. The originals (probably TNA, SP 84/77-78) may carry a decipherment."
    },
    {
     "item": "Five words with a missing or wrong figure",
@@ -316,12 +326,19 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "en",
-    "state": "decoded, not read",
+    "state": "read in part",
     "cipher_words": 7,
-    "holes": 6,
-    "read_share": 0.143,
-    "summary": "Someone has tried to turn a province away from asking for a synod.",
-    "note": "6 holes in 7 cipher words: numbers for persons and places, and one missing letter."
+    "holes": 2,
+    "read_share": 0.714,
+    "summary": "A man, probably Grotius, has been in Zealand to turn that province away from asking for a synod; the same was tried with Guelderland. Both will send to The Hague all the same.",
+    "note": "2 holes in 7 cipher words: 177 (by the sense Grotius) and one missing letter.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3992 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Plain English; Grotius's journey to Zealand and the deputies of the provinces are told in clear in other letters."
+    }
    },
    {
     "doc": "carleton21jul1617",
@@ -333,10 +350,10 @@
     "language": "en",
     "state": "read in part",
     "cipher_words": 33,
-    "holes": 10,
-    "read_share": 0.697,
+    "holes": 7,
+    "read_share": 0.788,
     "summary": "Barnevelt used a letter to discredit the King's last letter on the synod, and wants a new letter from King James for the States of Holland; it is hoped he will fail of his ends.",
-    "note": "10 holes in 33 cipher words: numbers for persons without a printed name, and one wrong figure in letter.",
+    "note": "7 holes in 33 cipher words: numbers for persons without a proved name, and one wrong figure in letter.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3992 (AI agent, for the maintainers); not a person",
@@ -399,10 +416,10 @@
     "language": "en",
     "state": "decoded, not read",
     "cipher_words": 12,
-    "holes": 9,
-    "read_share": 0.25,
+    "holes": 8,
+    "read_share": 0.333,
     "summary": "Hogerbeets and Mathenesse were at the meeting of the Arminian party at Utrecht.",
-    "note": "9 holes in 12 cipher words: eight numbers for persons, and one name with two unknown figures."
+    "note": "8 holes in 12 cipher words: seven numbers for persons, and one name with two unknown figures."
    },
    {
     "doc": "carleton20sep1617",
@@ -412,12 +429,19 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "en",
-    "state": "decoded, not read",
+    "state": "read",
     "cipher_words": 7,
-    "holes": 3,
-    "read_share": 0.571,
+    "holes": 0,
+    "read_share": 1.0,
     "summary": "The King means to send assistants to the synod; the provinces or Maurice will ask for it.",
-    "note": "3 holes in 7 cipher words: 100 and 214 are known only by the sense."
+    "note": "No hole in 7 cipher words. 100 and 214 are proved by the letter of 27 August that this one answers.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3992 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Plain English, and it answers Winwood's clear letter of 27 August point by point."
+    }
    }
   ]
  }

@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "target": "morsztyn1660",
+ "title": "Jan Andrzej Morsztyn to Jerzy Sebastian Lubomirski, [Warsaw, after 20 July 1660]: a court faction and the remedies, in a three-alphabet number cipher with person numbers (DECODE R7517; lead 441)",
+ "documents": [
+  {
+   "id": "R7517",
+   "read": "read in part",
+   "shelfmark": "Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 247/13, ff. 145-147 (DECODE R7517, 2 images)",
+   "year": 1660,
+   "date": "undated; after 20 July 1660 (the King's departure from Warsaw, which the letter describes; date as in the 2002 edition, no. 117)",
+   "country": "Polish-Lithuanian Commonwealth",
+   "route": "Warsaw -> Lubomirski (Janowiec or in the field)",
+   "language": "Polish, with Latin",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "printed edition"
+    ],
+    "partial": true,
+    "source": "Glosses of the time over 53 of the 115 groups (page 2 and the foot of page 1); the 2002 edition prints the same words, 51 groups, from the copy BPAN Kraków 1065, pp. 217-218."
+   },
+   "length": {
+    "tokens": 115,
+    "distinct": 86,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/R7517.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE images of R7517 (not shipped)",
+    "image_quality": "good",
+    "notes": "Two transcriptions by AI agents, the second made blind from the images alone (no key, notes or reading seen): all 115 groups agree digit for digit. Marks compared one by one and settled on enlarged crops (NOTES.md, Transcription doubts)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Two-digit numbers written run together. Plain numbers: 00-21 nulls; 22-99 three runs of one 26-letter alphabet in order (a ą b c d e ę f g h i k l m n o p q r s t u w x y z at 22-47, 48-73, 74-99). Two dots over a number make it a syllable (bo 06, bu 07 ... prze 90), a bar another syllable (se 07, si 08 ... za 48), both lists rising alphabetically; a circle over a number, or a bar from 63 up, marks a person.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 86,
+  "diacritics": {
+   "used": true,
+   "note": "ą and ę have their own places; no ł, ó, ś, ż (written l, o, s, z). Marks over the numbers (two dots, bar, circle) change the table."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "The key sheet is lost. Lubomirski's other cipher correspondence with Morsztyn of Nov 1660-Jan 1661 (targets/morsztyn1661 and the 2002 edition nos. 119-121) uses other keys. 86 distinct signs counting the marks (67 distinct digit pairs)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Glosses of the time on the original over 53 groups; the same words printed from the copy BPAN Kraków 1065 in S. Ochmann-Staniszewska (ed.), Listy Jana Andrzeja Morstina (Wrocław 2002), no. 117, pp. 175-176. Mark Vladimir Prizmic published the key and 37 of the 52 words on Zenodo on 24 Dec 2026 (https://zenodo.org/records/25615698). Our agents did not see that paper while they worked (25 Dec 2026); we read it on 26 Dec 2026, after the maintainers named it."
+  },
+  "inputs": [
+   "images",
+   "published reading"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling chose the work; it was done by AI agents for him. No person has checked the groups against the images.",
+  "tools": [
+   "scripts/build_key.py",
+   "scripts/count.py",
+   "scripts/order_test.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: all 115 groups transcribed from the DECODE images, then again by a second agent that saw only the images; the two agree on every digit; marks settled on enlarged crops before decoding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: 23 of the 24 plain numbers glossed at the time fall into one alphabet repeated every 26 numbers (the 24th is glossed e for ę; best of 100,000 shuffled assignments fits 10), and the 20 glossed syllables rise alphabetically; the unglossed places filled from that order.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Andrew Beling, with AI agents: the runs no gloss touches read as factia przeciwko, cnota ma, y (six times between person numbers), dissimulare cum, on musi partes ... sequi, po sobie krola, sobie gwaltu. Four syllables (ko, kro, re, sobie) are placed by loose order and context. The person numbers stay unread.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: the 2002 edition of Morsztyn's letters prints this letter (no. 117) with the glossed words solved and every other number bare; its notes name none of the persons.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: Prizmic's Zenodo paper and data file of 24 Dec 2026 compared with this folder by script: the same 115 groups and marks; two key values differ (¯38 wi / wie; °25 Królowa / unread).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "key_file": [
+   "key/key.tsv"
+  ],
+  "key_evidence": "Glosses of the time fix 24 plain numbers and 20 syllables; 23 of the 24 plain values fit one alphabet repeated every 26 (the 24th, 28, is glossed e where the table has ę; period shown by six letters glossed 26 or 52 apart), and the 13 dotted and 7 barred syllables rise alphabetically (test/order_test_output.txt). The values taken from that order give Latin and Polish words in runs no gloss touches.",
+  "method": "read from existing decipherment",
+  "method_basis": "The period glossator deciphered 53 of the 115 groups (18 of the 52 cipher words whole, 19 with °25). The key was rebuilt from those glosses and from the alphabetical order of the table (scripts/build_key.py); that order gives 17 more words, all of them already published by Prizmic (24 Dec 2026). No language model was used. The person numbers have no gloss except °25, glossed 'Królową' but made masculine by the letter itself, so it is counted as unread.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.673,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "scripts/count.py on transcription/R7517_words.txt with key/key.tsv: 35 of 52 cipher words read; 17 unread, all person numbers (15 places of 11 numbers, and °25 twice). With the glossator's 'Królową' for °25: 37 of 52 (71.2%). Without the five words that rest on a loosely ordered syllable (ko, kro, re, sobie twice): 30 of 52 (57.7%). By groups: 98 of 115 (85.2%), 11 of them nulls.",
+  "provenance": "contributed",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the glosses over 53 groups on the original (hand not identified)"
+   },
+   {
+    "who": "ochmann",
+    "role": "prior solution",
+    "note": "Listy Jana Andrzeja Morstina (Wrocław 2002), no. 117: prints the letter with the 51 glossed groups solved (from the copy BPAN Kraków 1065) and dates it after 20 July 1660"
+   },
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "note": "published the key and the reading of the 18 unglossed words first: Zenodo, 24 Dec 2026, https://zenodo.org/records/25615698",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "separate rebuild of the key from the glosses and the order of the table, after Prizmic's publication and without sight of it; shuffle tests, reading and translation, with AI agents",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "all 115 groups, twice (the second blind, from the images only), marks settled on the image, with AI agents",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "decode",
+    "role": "pointer",
+    "note": "images and metadata of R7517"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R7517",
+     "reading_review": {"grade": "B", "by": "PR review of #4093 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Polish and Latin sentences that hold together with the clear text around them; the 17 holes are all person numbers, so who is meant stays open. 35 of 52 cipher words come whole from the key. Not compared with the image in this review. No person has checked the signs."},
+    "transcription": "transcription/R7517.txt",
+    "decryption": "reading/decryption.txt",
+    "reading": "reading/reading.pl.md",
+    "translation": "reading/translation.en.md",
+    "language": "pl",
+    "state": "read in part",
+    "read_share": 0.673,
+    "cipher_words": 52,
+    "holes": 17,
+    "note": "Words counted on transcription/R7517_words.txt (the division is ours): 52 cipher words, of which 15 are person numbers and 2 are °25. reading/reading_lines.txt gives the reading in the cipher's spelling for docs/_replay.py.",
+    "summary": "Someone told Morsztyn that he had been warned of a great faction forming against a person; Morsztyn lists that person's enemies by number and proposes remedies: to dissemble with one of them until the great council settles everything, since otherwise he will follow another's party and 'have the King on his side'; and to write some letter to another, who wants it. Unless Lubomirski overcomes his feelings, Morsztyn cannot vouch even for [the Queen?], for whoever breaks her designs will be her enemy."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Eleven person numbers in 15 places (°15 °21 °24 °37 °45 °84 °85, ¯63 ¯64 ¯76 ¯77): no gloss, and no other letter in this key is known, in the archive file, in DECODE or in the 2002 edition.",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "°25 (twice): glossed 'Królową' at run 2.7, but run 1.1 has 'Powiadał mi °25, że go przestrzegał' (masculine), so the gloss is doubtful; counted as unread.",
+    "blocker": "no-key-material"
+   }
+  ]
+ }
+}

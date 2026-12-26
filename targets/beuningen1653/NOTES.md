@@ -146,6 +146,43 @@ Thirteen bare-on-manuscript letters in this same 1653–1654 cipher (133 of 156 
 - **Counts across the 13 letters (`133/156`, 85.3%):** Five complete (`100%`): `1653-01-25` (Nanningh Keyser, `2/2`, corroborated bare on `1.01.02 inv. 8464:0200R`), `1653-03-17b` (`7/7`), `1653-08-19` (`3/3`), `1653-11-18` (`8/8`, 3 strictly new), `1653-03-17a` (`12/12`, lifted from `10/12` after blind eye check confirmed `w08` ends in `33` and `w10` has `26`). Eight partial: `1654-03-20` (`12/13`, `133` open), `1653-04-14` (`24/28`), `1653-04-07` (`27/32`, `w25 = rhitmr` confirmed uncancelled by blind eye check), `1653-03-31` (`5/6`, `inv. 2:0094R–0095R`), `1653-02-16` (`4/5`), `1653-09-02` (`13/17`, open `321–334`), `1653-03-24` (`4/6`), and `1653-07-22` (`12/17`, lifted from `11/17` after blind eye check confirmed `w12` ends in `19` -> *nieuwe*).
 - **Clear-copy audit & checks:** No clear copy found in digitized `1.01.02 inv. 8464, 8478, 8474, 8472, 8483, 8484, 8487, 11890`; `3.01.04.01 inv. 1377, 2999`, `1.10.110 inv. 64–65`, and `1.01.02 inv. 12589.71, 12586.41, 12586.38, 7174–7175, 7249, 11121` not checkable online. `docs/_replay.py beuningen1653 --check` reproduces all 13 supplement letters (`0` unmarked); `docs/_validate.py beuningen1653 --write` passes (`714` read tokens).
 
+## Nineteen letters of Keyser and Van Beuningen, 1652-1653: added 26 Dec 2026
+
+Contributed by ajbeling with AI agents. Nanningh Keyser wrote from Copenhagen (15 letters), Coenraad van Beuningen from Stockholm (4), during the first war with England. The cipher is the one of this folder. Files: `keyser_1652_1653/`.
+
+**249 of 250 cipher words are read (99.6%)**, every number from the key; 234 (93.6%) from one copy of the letter alone, 15 with a doubtful figure that a second copy or the original settles (`doubts.tsv`). The one open code is **109**, in "stift van 109" (12 December 1652). It stands between 108 *Lubeck* and 110 *Hamburch*, so it may be *Bremen*, a bishopric then in Swedish hands. That is a guess and is not counted.
+
+| Date | Writer | Copy transcribed | Read | With a gloss of the time |
+|---|---|---|---:|---:|
+| September-October 1652 | Van Beuningen, Stockholm | 1.01.02 inv. 8478 scan 32 | 8/8 | 0 |
+| autumn 1652 | Van Beuningen, Stockholm | 1.01.02 inv. 8478 scan 34 | 16/16 | 0 |
+| 19 October 1652 | Keyser, Copenhagen | 1.01.02 inv. 8464 scan 94 | 25/25 | 25 |
+| 26 October 1652 | Van Beuningen, Stockholm | 1.01.02 inv. 8478 scan 58 | 21/21 | 0 |
+| 7 December 1652 | Keyser, Copenhagen | 1.01.02 inv. 8464 scans 158-159 | 9/9 | 8 |
+| 12 December 1652 | Keyser, Copenhagen | 1.01.02 inv. 8464 scan 162 | 34/35 | 0 |
+| 21 December 1652 | Keyser, Copenhagen | 1.01.02 inv. 8464 scan 170 | 34/34 | 0 |
+| 23 December 1652 | Keyser, Copenhagen | 1.01.02 inv. 8464 scan 175 | 8/8 | 0 |
+| 4 January 1653 | Van Beuningen, Stockholm | 1.01.02 inv. 8478 scans 82-83 | 11/11 | 0 |
+| 23 January 1653 | Keyser, Copenhagen | 1.01.02 inv. 8464 scan 199 | 4/4 | 0 |
+| 25 January 1653 | Keyser, Copenhagen | 1.01.02 inv. 8464 scan 200 | 5/5 | 5 |
+| 30 January 1653 | Keyser, Copenhagen | 1.01.02 inv. 8464 scan 201 | 2/2 | 0 |
+| 1 February 1653 | Keyser, Copenhagen | 1.01.02 inv. 8464 scans 202-203 | 10/10 | 9 |
+| 6 February 1653 | Keyser, Copenhagen | 1.01.02 inv. 8464 scan 205 | 1/1 | 0 |
+| 8 February 1653 | Keyser, Copenhagen | 1.01.02 inv. 8464 scans 212-213 | 24/24 | 23 |
+| 16 August 1653 | Keyser, Copenhagen | 3.01.17 inv. 1531 scan 38 right | 4/4 | 0 |
+| 23 August 1653 (date of the parallel letter) | Keyser, Copenhagen | 1.01.02 inv. 8475 scans 31-32 | 5/5 | 0 |
+| 30 August 1653 | Keyser, Copenhagen | 1.01.02 inv. 8474 scan 27 | 17/17 | 17 |
+| 4 October 1653 | Keyser, Copenhagen | 1.01.02 inv. 8474 scan 59 | 11/11 | 11 |
+
+- **What was known at the time.** Seven of the letters have glosses in one of their copies, over 98 of the 250 words. For these this is a confirmed transcription. The other twelve have no gloss that we know of; their 149 words (148 read) are read here for the first time as far as we know.
+- **The edition of 1725.** *Brieven ... Johan de Witt*, deel 5 prints the letters to and from De Witt; ten of the twelve are addressed to others, and two of Keyser (23 December 1652, 30 January 1653) have no address noted. Van Beuningen's four: the two undated letters address the States General (*u Ho: Mo:*), and the register (inv. 8478 scan 58) says that the letter of 26 October 1652 went to the States General and the States of Holland, and to Amsterdam without the passage in cipher. His letters to De Witt of 5, 12, 19 and 26 October 1652 (3.01.17 inv. 2009 scans 11-18) and 4 January 1653 (inv. 2010 scan 1) are other letters, in another cipher, and do not have these passages; in the first he says that he had not written since he left German soil. Keyser's six of 12, 21 and 23 December 1652, 23 and 30 January and 6 February 1653: Early Modern Letters Online (Oxford) lists no letter from him to De Witt before 11 May 1653. Keyser's two of 16 and 23 August 1653 are addressed to the States, but it lists a letter to De Witt of each date, printed on pp. 359-360 and 364-365. The page images (Google Books, opened 26 December 2026) show two other letters, private ones to De Witt, printed without a gap or dots; neither has our passages.
+- **Key.** The letters and most codes are Craig Vander Galien's table `supplement_2026-12-25/key_1653_1654.tsv` unchanged, which extends Chen-Yu Chu's; R. Fruin printed the alphabet in 1906. **13 word codes are added** (`key_additions.tsv`), each from a gloss of the time: 97, 108, 110, 117, 128, 129, 131, 132, 133, 137, 138, 140, 163. 133 is *de Sont* in Denmark; it stays open in the letter of 20 March 1654, where it does not fit.
+- **135 in one place.** On 25 January 1653 the original has 135 with the gloss *Sweden*; the code otherwise means the Queen of Sweden. The reading follows the gloss. Apart from this and spelling, the key gives what the glosses give.
+- **The first paragraph of 25 January 1653** (*de Elve*, 2 words) is in the supplement already and is not counted again.
+- **A new passage** turned up in 3.01.17 inv. 1531 scan 38 right, 16 August 1653: *ordinaris wech van Fehril*. We take Fehril for Fair Isle, north of Scotland. The same volume, scan 40 right, dates the text of inv. 8475 scan 31 to 23 August 1653.
+- **Checks.** Every passage was copied by two AI agents, the second without the first copy or the key; differences were settled on the image or a second copy. No person has checked the images. `python3 targets/beuningen1653/keyser_1652_1653/decode.py` rebuilds the decode and the counts.
+- **Counts of the folder.** 16 of 22, 133 of 156 and 249 of 250: together 398 of 428 (93.0%).
+
 ## Prior art
 
 None found by the contributor in this repository's ledger, leads or the public issues and PRs; other Van Beuningen
@@ -162,6 +199,8 @@ not searched in the review. The letter is in no catalogue entry or lead of this 
 - The rest of inv. 2011 and the fourth run of dots on p. 277 of the edition: any further cipher beyond the three lines was not transcribed - blocker: no-key-material; the contributor claims only the passages listed
 
 - Supplement 1653 letters: 16 fold/gutter-obscured words, 1 ink blot (uogel[BLOT]ang), and 2 scribal slips (aenbiediege, rhitmr) - blocker: illegible; physically obscured in the binding gutter of 3.01.17 inv. 2, blotted, or written with an uncancelled scribal slip
+- Keyser, 12 December 1652: 109 - blocker: no-key-material; perhaps Bremen; no gloss in 3.01.17 inv. 1531 scans 6-77, inv. 1529-1530 or the registers seen; one glossed letter with 109 would settle it
+- Keyser, 21 December 1652: 286 in inv. 8464, 226 in the second copy (inv. 8465 scan 204) - blocker: needs-physical-access; 286 *Ambassadeurs* has a gloss and suits the sentence, 226 has no value; the original letter was not found
 - Supplement open codes 133 (1654-03-20) and 321, 322, 323, 334 (1653-09-02) - blocker: open-codes; no contemporary gloss found (Keyser's Denmark-theater 133 = de Sont does not fit plural 'kunnen')
 
 ## Escalation
@@ -191,6 +230,8 @@ Source of the checks: the contributor only (issue #1206); no image was seen in t
 - `285` (`1654-03-20` w05, `2012:0025L`) - read: `285` (`Ambassadeur`); checked: image, decode, transcription; confirmed `285:` (`sure`) by internal blind reader (`VC07`) and independently glossed across Van Beuningen (`2010:0011R`) and Boreel (`1832:0030L`).
 - `190` (`1653-07-22` w14, `2:0284L`) - read: `190` (`de Coninck van Spagnien`); checked: image, decode, transcription; single direct contemporary gloss on Keyser `1530:0019R` (flagged openly as single-gloss nomenclator).
 - `17,33,[crossed-out],56,16` (`1653-01-25` w02, Nanningh Keyser, `1531:0019R` L6–7) - read: `17, 33, 56, 16` (`elue`); checked: image, decode, transcription; `1531:0019R` has a struck-out smudge at the end of line 6 between `33,` and `56,16;`, and the parallel States General witness `1.01.02 inv. 8464:0200R` L17 writes `13,19; 17,33,56,16;` cleanly with zero smudge, confirmed by internal blind check (Gemini 4 Carbon).
+- Keyser letters of 1652-1653 (15 words) - read: as in `keyser_1652_1653/transcription.txt`; checked: image, decode, transcription (second copy or original); evidence: listed one by one in `keyser_1652_1653/doubts.tsv`
+- 131 (12 December 1652, `8464:0162R` L8) - read: 131; checked: image, decode, transcription (second copy); evidence: inv. 8465 scan 197 has a clear 131; the third figure has a foot and no cross-bar
 
 ## Files
 

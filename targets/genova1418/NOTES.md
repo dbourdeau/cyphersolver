@@ -1,6 +1,8 @@
-# genova1418: Pedro de Mendoza, Spanish ambassador at Genoa, to Philip II, May 1585 (AGS Estado 1418, nos. 9, 10 and 14)
+# genova1418: Pedro de Mendoza, Spanish ambassador at Genoa, to Philip II, May 1585 (AGS Estado 1418, nos. 9, 10, 14 and 15)
 
 Status: in progress. **Three letters read in part with Philip II's general cipher Cg.12**, the key published in `targets/sfondrati1583`, unchanged. The rule written before the run is passed on the pages held out of all three. Certain words for two independent readers (both AI models): 75.8 % of no. 9, 88.1 % of no. 10, 72.0 % of the cipher part of no. 14. This is under the 95 % needed to say "read": the code words are open. For no. 10, only three lines were held out; the rest of its figure comes from image 1, which was copied with the key at hand.
+
+**No. 15 (added 26 December 2026) is the other dispatch of no. 14**: read in part, 272 of 388 cipher words certain (70.1 %). On it the published key alone does not meet the rule (77.5 % of signs valued, 80 % required); with the next-letter rule it does. The pair gives values for six code words, among them 53 = *Argel* and po = *liga*. Everything on it is in `no15/README.md`, `reading_15.md`, `translation_15.md`; the text below is about nos. 9, 10 and 14, as written on 25 December.
 
 Origen de los datos: Ministerio de Cultura (PARES). No image is in this folder, only transcriptions of signs.
 
@@ -58,7 +60,7 @@ Cipher words only; a code word counts as a word and is never "certain". Rates ar
 
 **Checks inside the documents.** In no. 14 the cipher gives *Luys do ua ri* where the clear text of image 1 names "luis douara" on the same business, and in no. 9 *conde de Oliuares*, whom the clear text of no. 14 names as the man in Rome. The PARES notice of no. 14 (Cardona, Sixtus V, Piombino, Tuscany, bread at Naples) agrees with the clear text and does not contradict the cipher.
 
-**Code values proposed by both readers** (hypotheses, not in any key): 58= Duque; ful para; rum V.Md.; 95 como; sa mas; nul principe; 77 cardenal; fol Papa; xel Reyna; xal Rey; xil reyno; com seruicio; pum^ hereges; 99= Francia; Co gente; Ma instancia; 55 armas; dul orden; quie^ lugares; sole^ razones; vil resolucion; hem Su Santidad; yel Roma; 78= estado; 48= dinero; 71= escudo; 84 catolico; 21= correo; va mucho; xa muy; 57 assi; 51 aqui; 85^ caballos. Several (58=, rum, xal, xel, 78=, ful, xa, 95) were proposed before in `sfondrato1582`. The readers differ on yu (señor / negocio; `sfondrato1582` has negocio, used in the translation) and po (liga / empresa).
+**Code values proposed by both readers** (hypotheses, not in any key): 58= Duque; ful para; rum V.Md.; 95 como; sa mas; nul principe; 77 cardenal; fol Papa; xel Reyna; xal Rey; xil reyno; com seruicio; pum^ hereges; 99= Francia; Co gente; Ma instancia; 55 armas; dul orden; quie^ lugares; sole^ razones; vil resolucion; hem Su Santidad; yel Roma; 78= estado; 48= dinero; 71= escudo; 84 catolico; 21= correo; va mucho; xa muy; 57 assi; 51 aqui; 85^ caballos. Several (58=, rum, xal, xel, 78=, ful, xa, 95) were proposed before in `sfondrato1582`. Settled since by no. 15: po = *liga* (`no15/TWIN-VALUES.tsv`). The readers differ on yu (señor / negocio; `sfondrato1582` has negocio, used in the translation).
 
 ## Deviations, stated plainly
 1. **Flaw in the list of shapes.** It said that most numbers were 1 to 36, so both copyists often split numbers such as 95. The arbiters were told, before any decoding, that numbers up to 99 exist (`AMENDMENT-3.md`). Three pairs `9 5` were joined to `95` in `scripts/merge.py` on the arbiter's written report.
@@ -84,6 +86,7 @@ Cipher words only; a code word counts as a word and is never "certain". Rates ar
 
 ## Escalation
 
+- [x] siblings: no. 15, the other dispatch of no. 14 (`no15/`)
 - [ ] siblings: Estado 1418,81 and Mendoza's other letters of 1585 not tried
 - [ ] clear-pages: no decipherment is named in the PARES notices; the rest of the legajo was not searched
 - [x] known-keys: Cg.12 (`targets/sfondrati1583`) fits all three letters

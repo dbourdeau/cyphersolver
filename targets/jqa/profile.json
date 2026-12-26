@@ -155,7 +155,7 @@
   },
   {
    "id": "no29",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA M35 reel 2 frames 0185 right, 0186 left, 0188, 0189 left (No. 29, coded passages)",
    "date": "19/31 October 1810",
    "year": 1810,
@@ -180,7 +180,7 @@
     "by": "llm from images",
     "source": "NARA M35 reel 2 (issue #4123), compared with the two blind copies in beling1810/",
     "image_quality": "fair",
-    "notes": "At 85 numbers both blind copies agree with each other against the number given; chosen with the key known. The maintainers compared lines 1-17 of frame 0189 with the film."
+    "notes": "At 85 numbers both blind copies agree with each other against the number given; chosen with the key known. A second pair of blind copies (26 Dec 2026) gives our number at 78 of the 85. The maintainers compared lines 1-17 of frame 0189 with the film."
    }
   }
  ],
@@ -635,6 +635,15 @@
    ],
    "what": "No. 29 (19/31 Oct 1810): third copy of the numbers from the film, decoded with the State Department's code sheet, by Joshua Farrow with Claude (issue #4123), after Andrew Beling's partial reading of 22 Nov 2026 (PR #904). Maintainers: 1,168 numbers looked up again; 744 of 772 words without a mark, 679 when the words on the 85 disputed numbers count as holes.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "No. 29: blind check of the 85 disputed numbers (Andrew Beling, PR #904). Two AI agents read them from the film separately, from a list of places by Joshua Farrow, without the key and without issue #4123: they agree with each other at 79 and give our number at 78 of these. Andrew Beling looked at 13 places by eye and read another number at 1, 2, 20, 36, 46 and 75. 73 places settled, 12 open (1, 2, 14, 15, 20, 23, 27, 36, 40, 46, 67, 75): 745 of 772 words (0.965). The two copies of November had another number at all 85.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -679,8 +688,8 @@
   "key": "partial",
   "key_evidence": "A surviving State Department code sheet (NARA M97 roll 13, frames 1056-1057, Weber's WE028) agrees with the clerk's interlinear decodes at 0.932 (shuffled keys at most 0.044) and, on a check written down first, with the clerk's decipherment of Nos. 85 and 74 at 0.911 to 0.935 (controls at most 0.131).",
   "fraction_read_method": "measured",
-  "fraction_read_source": "26 Dec 2026, words over the six counted passages in outcome.texts: 1,025 of 1,144 = 0.896 (No. 29: 679 of 772). Before that, groups of No. 88 only: python measure.py (22 Sept 2026, third pass): 380 of 390 code groups of No. 88 read as sense = 0.974 (gap88 133/133 = 1.000, rem88 247/257 = 0.961; the 7 gutter-cut groups counted unread); 382/390 valued; 362/390 = 0.928 without the grade-I values. JQA's copying slips 1112 1433 read as intended (im-pa-ir-ed) per his catchword 1102 and No. 83's un-im-pa-ir-ed (sense88.tsv header). Second pass: 355/390 = 0.910. 14 Nov 2026, with the M97 code sheet (we028_no88.tsv): 384 of 390 groups sure or probable (0.985); words: remainder 172/177 = 0.972, gap 98/99 = 0.990. Image check of 14 Nov 2026 with the one-digit rule (README Conventions): words, remainder 164/177 = 0.927, nine lines 97/100 = 0.970. python measure.py after the files were brought into line with the sheet: 379 of 390 groups (927 has no value). 17 Dec 2026: rem88 l.11 570 read as 500 (was) on the image after issue #2016 (two AI looks, no person): remainder 165/177 = 0.932 (words, counted by hand from texts/no88_remainder_reading.md); measure.py not rerun.",
-  "fraction_read": 0.896,
+  "fraction_read_source": "26 Dec 2026, words over the six counted passages in outcome.texts: 1,091 of 1,144 = 0.954 (No. 29: 745 of 772, after the blind check of 85 numbers; 679 before it). Before that, groups of No. 88 only: python measure.py (22 Sept 2026, third pass): 380 of 390 code groups of No. 88 read as sense = 0.974 (gap88 133/133 = 1.000, rem88 247/257 = 0.961; the 7 gutter-cut groups counted unread); 382/390 valued; 362/390 = 0.928 without the grade-I values. JQA's copying slips 1112 1433 read as intended (im-pa-ir-ed) per his catchword 1102 and No. 83's un-im-pa-ir-ed (sense88.tsv header). Second pass: 355/390 = 0.910. 14 Nov 2026, with the M97 code sheet (we028_no88.tsv): 384 of 390 groups sure or probable (0.985); words: remainder 172/177 = 0.972, gap 98/99 = 0.990. Image check of 14 Nov 2026 with the one-digit rule (README Conventions): words, remainder 164/177 = 0.927, nine lines 97/100 = 0.970. python measure.py after the files were brought into line with the sheet: 379 of 390 groups (927 has no value). 17 Dec 2026: rem88 l.11 570 read as 500 (was) on the image after issue #2016 (two AI looks, no person): remainder 165/177 = 0.932 (words, counted by hand from texts/no88_remainder_reading.md); measure.py not rerun.",
+  "fraction_read": 0.954,
   "fraction_read_unit": "words",
   "codes_open": {
    "open": 2,
@@ -749,12 +758,7 @@
     "blocker": "illegible"
    },
    {
-    "item": "No. 29: 65 words on the 85 numbers where both blind copies agree against the number given",
-    "blocker": "workable",
-    "detail": "Andrew Beling offered a blind check of these places on 26 Dec 2026."
-   },
-   {
-    "item": "No. 29: 22 doubtful words on blotted, faint or gutter-cut numbers",
+    "item": "No. 29: 21 doubtful words, 12 on places the blind check of 26 Dec 2026 left open and 9 on other blotted, faint or gutter-cut numbers",
     "blocker": "illegible"
    },
    {
@@ -830,13 +834,20 @@
     "who": "warrofua",
     "role": "solution",
     "date": "2026-12-26",
-    "note": "No. 29 (19/31 Oct 1810): full reading of the coded passages, 679 to 744 of 772 words, with a third copy of the numbers. With Claude; no person has checked it (issue #4123)"
+    "note": "No. 29 (19/31 Oct 1810): full reading of the coded passages, 745 of 772 words, with a third copy of the numbers. With Claude; no person has checked it (issue #4123)"
    },
    {
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-11-22",
     "note": "No. 29: earlier, partial reading (PR #904, 22 Nov 2026) and two blind copies of its numbers. With AI agents (Claude Opus 5.5)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-26",
+    "note": "No. 29: blind check of the 85 disputed numbers by two AI agents, without the key or the reading, and a look by eye at 13 of them. 73 settled, 12 open. The other 72 were not looked at by a person (PR #904)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/904"
    }
   ],
   "texts": [
@@ -951,12 +962,12 @@
     "decryption": "texts/no29_decryption.md",
     "reading": "texts/no29_reading.md",
     "language": "en",
-    "state": "read in part",
-    "read_share": 0.88,
+    "state": "read",
+    "read_share": 0.965,
     "cipher_words": 772,
-    "holes": 93,
+    "holes": 27,
     "summary": "French pressure on Russia in 1810 to shut out American ships or colonial goods; the ban on refined sugar proposed in the Council by Romanzoff and rejected by all the others; the Emperor's refusal, and what Romanzoff meant by Russia's 'obstinate' attachment to the United States.",
-    "note": "772 words in code, 744 without a mark (0.964). 65 of them rest on numbers where both blind copies agree on another number, and count as holes until the blind check: 679 of 772.",
+    "note": "772 words in code, 745 without a mark, 21 doubtful, 6 on a slip. The blind check of 85 disputed numbers (PR #904, 26 Dec 2026) settled 73; the 12 open ones are among the doubtful words.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4123 (AI agent, for the maintainers); not a person",

@@ -173,18 +173,26 @@ exactly (abrego, desvario, consulto, tornaguia, baba). The same code is probable
 little to show it. Since 26 December 2026 the larger tables give more (tox5tox5, issue #3927): 10823 is read in part (19 of 24 code words), 10820 (12 of 19), 10824
 (4 of 7) and 10825 (4 of 7) are decoded, not read. The texts and the check are in `copiadores1893/`. They are not documents of this profile.
 
-## Telegrams of 1894 to 1899 (cat. 11423-11440, issues #3915, #3925, #3926)
+## Telegrams of 1894 to 1899 (cat. 11423-11440, issues #3915, #3925, #3926, #4128, #4190)
 
-Transcription, values and readings by tox5tox5 (CC BY 4.0), in `ministro1894_99/`. Seventeen telegrams from Limantour to Camacho and one from Núñez
-(11440, 2 March 1898). 164 of 249 code words have a value, other endings included. **11436 is read** (13 of 13): "Doy orden para que se le
-remitan mil libras por cable. Informe cuánto más necesita." It is a document of this profile. 11430 (4 of 5), 11432 (15 of 19) and 11437 (8 of 10)
-are read in part. The other fourteen are decoded, not read. The code is now seen in 1893 to 1900, 1902 and 1910.
+In `ministro1894_99/`. Seventeen telegrams from Limantour to Camacho and one from Núñez (11440, 2 March 1898). Transcription, values and first
+readings by tox5tox5; fuller readings of 11423-11439, spellings and five plain texts of the time by Charlie Dalton (issue #4128); both CC BY 4.0.
+216 of 248 code words have a value, other endings included. **Ten are read**: 11423, 11424, 11425, 11426, 11430, 11432, 11433, 11434, 11436, 11437; 11423, 11425, 11426 and 11433 have one open
+word each, under the floor for short texts. Five are read in part: 11427 (13 of 16), 11428 (16 of 19), 11435 (37 of 40), 11438 (7 of 9), 11439 (27 of 33). Three are decoded, not read:
+11429 (3 of 5), 11431 (4 of 7), 11440 (7 of 13). The fifteen read or read in part are documents of this profile. Values whose source
+scan was not seen in the review (13 words, basis D) count as open.
 
 ## Nine telegrams of May and June 1899 with translations (issue #4087)
 
 Found by tox5tox5 (CC BY 4.0), in `may_june1899/`: CDLIV.1a.1883.38.9873 to 9909, Núñez to Limantour, read from the translations, clear copies and
 glosses of the time. They give 91 values, 86 of them new; the five others agree with the tables. 9873, 9897 and 9909 were compared with the scans
 (*coquina*, not *cogulina*, in 9873). They are not documents of this profile and do not change the figures for 9926.
+
+## Telegrams of 1899 to 1909 with translations (issues #4190, #4193, #4198, #4199)
+
+Found by tox5tox5 (CC BY 4.0), in `camacho1902_09/`: records 1a.1883.13.3146, 2a.1902.8, 2a.1904.14, 2a.1906.11, 2a.1908.16 and 2a.1909.15, read from
+the translations of the time. They give 1481 code words. The code is now seen from 1893 to 1910. They are not documents of this profile and do not
+change the figures for 9926.
 
 ## Remaining gaps
 
@@ -200,6 +208,15 @@ glosses of the time. They give 91 values, 86 of them new; the five others agree 
   with no other occurrence.
 - 36 code values rest on the one contemporary translation, with no second source - blocker: no-key-material; no
   codebook of this clave was found in the file.
+- 11423: ladró - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; no source for them was seen in the review.
+- 11425: descendant - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; no source for them was seen in the review.
+- 11426: huespede - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; no source for them was seen in the review.
+- 11433: acacia - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; no source for them was seen in the review.
+- 11427: marcador, proceres, picaporte - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; no source for them was seen in the review.
+- 11428: horambre, entupo, headwork - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; no source for them was seen in the review.
+- 11435: rempujo, excavan, discurso - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; no source for them was seen in the review.
+- 11438: humbleness, hablados - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; no source for them was seen in the review.
+- 11439: empajados, copaiba, solido, dwarf, inheritor, sonroseo - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; no source for them was seen in the review.
 
 Not reading gaps: other telegrams of 1899 in file 38 may share the code (9906-9908 Núñez with translations, 9923
 Limantour from Karlsbad with a coded second part); images were fetched for 9906-9908 and not used, because they could
@@ -227,6 +244,8 @@ applied to 9926 or to the copiadores of 1893.
 - [n/a] key-rebuild: the 36 values not in the frozen key are set from the translation, which is the reading source
   itself; no other text of the code is read here to extend it.
 - [x] retry: every code word decrypted again with key.tsv; check_marks.py passes (22 lines, 0 mismatches).
+- [x] siblings, 1899-1909 (issues #4190, #4193, #4198, #4199): 1481 code words from telegrams with translations, applied to 11423-11440 on
+  26 December 2026.
 - [x] siblings, 1900 (issue #2942): five Camacho telegrams of Oct-Dec 1900 with their contemporary translations
   (17323-17343); two pairs (17326/17327, 17343 p. 1/17342) aligned on the viewer in review round 19, 17334 p. 1/17333 opened in
   round 22; two not opened. Transcriptions, table and replay in `camacho1900/`.

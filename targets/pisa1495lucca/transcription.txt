@@ -1,0 +1,71 @@
+# Package copy, 26 Dec 2026: line labels L01-L13 added, one per manuscript line in page order (the cipher stands in L02-L07).
+# P10 — Archivio di Stato di Pisa, f. 257 (modern folio number "257" top right). Image photograph P10 (brightened copy) (4368x2912).
+# Letter to the Anziani of Pisa, Lucca, 28 August 1495. Transcribed by an AI agent from the image, 25 Dec 2026, working crops (not included)
+# Conventions (DECRYPT): # = metadata; cipher signs separated by spaces; groups by " / "; clear text in {}; clerk's gloss in [] after its group;
+#   ? after a doubtful sign or gloss letter; (...) inside {} = expansion of an abbreviation; <del>...</del> = struck by the writer.
+# One output line per manuscript line (12 lines + signature). Crops: working crops (not included) ; scripts crop.py, sep.py, montage.py.
+#
+# LEGEND OF SIGN NAMES (shape descriptions)
+#   10 13 14 15 20 24 30  digit pairs, each ONE sign. Evidence: (a) written tight, with a wider gap to the next sign;
+#                         (b) the clerk writes ONE gloss letter over each pair (e.g. "i" over 13 in Livorna, guardia, contrasegni;
+#                         "r" over 14 in fortezza, guardia); (c) every word comes out with exactly as many letters as pairs+signs
+#                         (Fiorensa 8/8, guardia 7/7, vegliare 8/8); (d) "0" alone is a different sign (= l), so 30 is not 3+0.
+#                         15 in Livorna is written with the 1 joined/curved into the 5; same sign. 24 in vegliare is crossed by the
+#                         descender and bar of the clear-text "p(er)" above it (checked in z07c), the sign itself is 2+4.
+#   4                     the digit four, closed small triangle, long cross-stroke
+#   t                     a cross like the letter t with a hooked foot (cittadella only); no triangle; possibly a careless 4
+#   0                     a small round circle (zero/o), alone; in "0 ℊ" (line 3) it is joined to the ℊ by the ℊ's crossbar
+#   B                     capital B
+#   m                     small m
+#   β                     b-like sign with a long descender (bowl at the bottom, like a German sharp s/beta)
+#   Ɛ                     epsilon/reversed-3 with a descending tail to the left
+#   ℊ                     looped sign: small loop on top, crossbar, stem ending in a lower loop (an "8" crossed). All 15 cases (and the ℊ‡) have the
+#                         lower loop when cropped tall enough (montage_B.jpg); no separate 9-shaped sign exists.
+#   ℊ‡                    the same looped sign with TWO crossbars (torre only)
+#   ₤                     E-like sign: upright with two/three horizontal bars (like a pound sign); delle, cittadella
+#   K                     letter k with a long tail (fortezza, fortezze)
+#   ʒ                     long z / "3" with a descender, top hooked like a 5 (contrasegni, guardia, vegliare)
+#   (C                    a large open bracket "(" holding a small c — read as ONE sign (one gloss "tt" over it)
+#   6                     round 6-like sign with an inner hook (line 3, twice, both under one horizontal stroke)
+#   oH                    small circle joined to two uprights with a crossbar (looks like "ott"); Pisa only
+#   Θ—                    circle with a vertical bar inside and a long horizontal tail: a code sign (gloss "Com°")
+#
+# CLERK'S GLOSS: small letters between the lines in a lighter (brown/grey-brown) ink, at least two ink tones ("Com°" is red-brown,
+#   R-B about 52; "uanno" grey-brown, R-B about 16). The clerk writes e as a short stroke plus a detached tick ("ı'"), i as a single
+#   stroke, r as a 2-shaped r. Gloss letters printed below as read; only those seen are given; [-] = no gloss over that sign.
+#
+L01 {Mag(nifi)ci D(omi)ni mei sing(ularissi)mi. In q(ue)sto puncto semo a 23 hore e giunto .A.}   # .A. between points: clear abbreviation or a sign? not glossed in line; brown note top right "Annunt...?" unread
+L02 {& Franc(esc)o da} β 13 30 14 ℊ 20 B m [F i? o r e n z a] {. Em(mi)? stato detto d(e)l? suo luogo} {<del>one word, heavily struck</del>}   # gloss "lucs°?" in brown above "& Franc(esc)o", unread
+L03 {<del>one word struck</del>} Θ— [Com°] / 0 ℊ [-] / 4 30 B ℊ [c o s e] / 15 m 6 6 30 [u a n n o] / B Ɛ ℊ (C ℊ [s? t e tt e] {et da la sono}   # the two 6 signs are under one horizontal stroke (deletion stroke or bar?); clerk glosses them "n n"
+L04 {stati dati} 4 30 20 Ɛ 14 m B ℊ ʒ 20 13 [c o n t r a s e - n i] {della} t 13 Ɛ m 10 ℊ ₤ m [c i t a d e ll a] {di} oH 13 B m [p i s a]
+L05 {et della} β 30 14 Ɛ ℊ K m [f o r t e z? a?] {sua. Item simil(ite)r} 10 ℊ ₤ ℊ [d e ll e] / Ɛ 30 ℊ‡ ℊ [t? o rr e] {et}
+L06 β 30 14 Ɛ ℊ K ℊ [f o r t e z? e] {di?} 0 13 15 30 14 20 m [L i u o r n a] {: p(er) la qual cosa e da stare co(n)}   # "di?" = clear word under an ink blot (z06c)
+L07 {grande} ʒ 15 m 14 10 13 m [- u a r d i a] {et} 15 ℊ ʒ 24 13 m 14 ℊ [u e - - i a? r e] {. me parso de}   # gloss over 14 in guardia blotted
+L08 {far mio debito <del>p</del>? p(er) fante proprio mandarvi tale aviso}
+L09 {V. M. S. provedino al bisogno. Confidatevi nello altissimo}
+L10 {<del>et fate p(er)?... sollecitamente</del> Dio a s(er)viti? de V(ostre)? S(ignorie)? p(er) lo}   # line 10 partly unread: "Dio a Smeti Su? Suq?"
+L11 {bisogno. Bene valete. Ex Luca 28 Augusti 1495. Il fante <del>.</del> e pagato}
+L12 {E? M. D. V.}   {Servitor Pet(ru)s d'Ar?iano}   # signature: "Servitor pet° d'Ar(c/s)iano" — the 4th letter of the surname is not sure (c? s?)
+#
+# CIPHER GROUPS: 16 (counting Θ— and "0 ℊ" as separate groups); CIPHER UNITS: 92 (Θ— = 1 code unit).
+# DECODED (key in key.tsv): Fiorensa / [Com°] / le / cose / vanno / stette / contrasegni / citadella / pisa /
+#   forteza / delle / torre / forteze / livorna / guardia / vegliare
+#
+# FULL TEXT (cipher replaced by the key's reading, in CAPITALS; doubtful parts marked ?)
+# Mag(nifi)ci D(omi)ni mei sing(ularissi)mi. In questo puncto, semo a 23 hore, è giunto .A. et Franc(esc)o da FIORENSA. Em(m)i? stato
+# detto d(e)l? suo luogo [struck] [struck] [Θ = Com°: COME?] LE COSE VANNO STETTE (for strette?), et da là sono stati dati CONTRASEGNI
+# della CITADELLA di PISA et della FORTEZA sua; item similiter DELLE TORRE et FORTEZE di LIVORNA: per la qual cosa è da stare con
+# grande GUARDIA et VEGLIARE. Me parso de far mio debito per fante proprio mandarvi tale aviso. V. M. S. provedino al bisogno.
+# Confidatevi nello altissimo [struck: et fate ... sollecitamente] Dio, a servitii? de V. S.? per lo bisogno. Bene valete. Ex Luca
+# 28 Augusti 1495. Il fante è pagato. E? M. D. V. Servitor Petrus d'Ar?iano.
+#
+# ENGLISH
+# Magnificent and most singular lords. At this moment, at the 23rd hour, A. and Francesco have arrived from FLORENCE. I have been told
+# of(?) his place [two words struck out]. [Code sign, glossed "Com°", probably "how"] THINGS ARE GOING TIGHT(?), and from there the
+# COUNTERSIGNS (handover tokens) have been given for the CITADEL of PISA and for its FORTRESS, and likewise for the TOWERS and FORTRESSES
+# of LIVORNO; for which reason one must stand on great GUARD and KEEP WATCH. It seemed to me my duty to send you this news by a courier
+# of my own. Let Your Magnificent Lordships provide for the need. Trust in the Most High God, [at the service of Your Lordships?] for
+# the need. Farewell. From Lucca, 28 August 1495. The courier is paid. Your Excellent(?) Magnificent Lordships' servant, Pietro
+# d'Ar?iano.
+# (Context, inferred, not from the page: in August 1495 Charles VIII ordered the French castellans to hand the Pisa citadel and the
+#  Livorno fortresses back to Florence; "contrasegni" are the tokens for such a handover.)

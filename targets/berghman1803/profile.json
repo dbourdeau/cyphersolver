@@ -270,7 +270,7 @@
   },
   {
    "id": "S1803",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "The Hague, Nationaal Archief, 2.01.28.02, inv. 98C, scan 17 (Translaat on scans 18-19)",
    "date": "23 Dec 1803",
    "year": 1803,
@@ -287,7 +287,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "Berghman's Translaat, 98C scans 18-19"
+    "source": "Berranger's own clear version, 98C scan 3 (26 Dec 1803), and Berghman's Translaat, 98C scan 18; both reworded in places, used only to locate the key slips"
    },
    "length": {
     "tokens": 450,
@@ -299,7 +299,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans (IIIF), no licence stated; images not included",
     "image_quality": "good",
-    "notes": "two transcriptions (council letters: second one blind); differences settled on the image or kept as alternatives fixed before decoding; see transcription/S1803.txt"
+    "notes": "two transcriptions (council letters: second one blind); differences settled on the image or kept as alternatives fixed before decoding; see transcription/S1803.txt; 26 Dec 2026: 31 doubtful places re-read by two fresh blind readers, two changed (transcription/S1803_readerA.txt, S1803_readerB.txt)"
    }
   },
   {
@@ -1493,7 +1493,7 @@
    "Claude (Anthropic), agents run by Andrew Beling"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -1516,6 +1516,15 @@
    "kind": "verification",
    "what": "Independent re-decode and recount by an agent that built none of the counts (check files not included; summary in NOTES); agreement with the receiving clerk's words measured (NOTES).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Berranger's letter (S1803): the cipher lined up word by word with Berranger's clear version (98C 3) and Berghman's Translaat showed five places where the writer lost his place in the key AMEN; 31 doubtful places re-read by two fresh blind readers (two changed); a slip rule chosen on half the lines and tested on the other half against 1,000 wrong keys; the key by itself then reads 79 of 109 words (45 before).",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "polyalphabetic: a four-letter key word; the control with 1,000 wrong keys is in NOTES.md"}, 
@@ -1523,7 +1532,7 @@
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key word recovered from Berghman's letters with the clerk's clear words above; applied unchanged to the council's letters, which have no clear text.",
-  "fraction_read": 0.858,
+  "fraction_read": 0.881,
   "fraction_read_method": "measured",
   "fraction_read_source": "words/*.tsv: cipher words, tiers R and B counted read",
   "fraction_read_unit": "words",
@@ -1635,14 +1644,15 @@
    {
     "doc": "S1803",
     "label": "S1803 (23 Dec 1803)",
+    "reading_review": {"grade": "B", "by": "PR review of #4152 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "The Dutch can be followed from the counted words: the short time he has been here, a list by the first opportunity, the colony, the war as if it were not there. 79 of 109 cipher words are counted, with the key taken up again at nine places; 30 holes break several sentences. Count made again with final_count.py. The clear version of the time confirms the sense. Not compared with the scan in this review. No person has checked the signs."},
     "transcription": "transcription/S1803.txt",
     "decryption": "decryption/S1803.txt",
     "reading": "reading/S1803.md",
     "translation": "reading/S1803.md",
     "cipher_markup": "⟦⟧",
     "language": "nl",
-    "state": "decoded, not read",
-    "read_share": 0.413
+    "state": "read in part",
+    "read_share": 0.725
    },
    {
     "doc": "B03",
@@ -2056,7 +2066,7 @@
     "detail": "signs of his hand (c/x, k/h, D/O, minim counts, curled capitals) that three or four AI readers (including one last blind re-reading of all 212 open words) did not read as the key needs; the text is known from the clerk's words and his copybook 98B; a person's reading of the flagged signs would settle many"
    },
    {
-    "item": "Berranger's letter (98C 17): 64 cipher words",
+    "item": "Berranger's letter (98C 17): 30 cipher words",
     "blocker": "illegible",
     "detail": "letter counts in long s, raised hooks and minim runs (three readers) break the running key; Berghman's Translaat gives the text"
    }

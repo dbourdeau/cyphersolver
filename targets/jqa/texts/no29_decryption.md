@@ -2,13 +2,13 @@
 
 # J. Q. Adams, No. 29, 19/31 October 1810: the numbers, line by line
 
-`^` arrow, `*` triangle, `+` cross, `v` tick, `?` doubtful, `!` taken for a slip of the writer, `#` one of the 85 places where both blind copies of November 2026 agree with each other against the number given here, `~` the same doubt or slip in the words. Words in quotation marks stand in clear. 185R 01 to 186L 08 is passage A, 186L 09 to 13 B, 186L 14 to 188 22 C, 188 23 to 189L 06 D, 189L 07 to 10 E, 189L 11 to 21 F.
+`^` arrow, `*` triangle, `+` cross, `v` tick, `?` doubtful, `!` taken for a slip of the writer, `#` one of the 85 places where both blind copies of November 2026 agree with each other against the number given here (blind check of 26 Dec 2026, PR #904: 73 of the 85 settled; the 12 left open carry `?`), `~` the same doubt or slip in the words. Words in quotation marks stand in clear. 185R 01 to 186L 08 is passage A, 186L 09 to 13 B, 186L 14 to 188 22 C, 188 23 to 189L 06 D, 189L 07 to 10 E, 189L 11 to 21 F.
 
 ```
-185R 01  663 1006# 360 302 1421 569# 1259 731 620^ 1426 1385 1507?# 1049 1576 167# 1457 113
-          you-can-not-fa-il-to-have-re-mark-in-the-ac~-count-of-my-last-confer
-185R 02  546# 1190 1385 1025 1016# 890+v?# 184 297 1433 569# 628 1384 1385 699 1362?# 1023 637 1576#
-          ence-with-the-chan-ce-llor~-his-express-ion-to-me-that-the-at-ta~-ch-ment-of
+185R 01  663 1006?# 360 302 1421 569?# 1259 731 620^ 1426 1385 1507# 1049 1576 167# 1457 113
+          you-can~-not-fa-il-to~-have-re-mark-in-the-ac-count-of-my-last-confer
+185R 02  546# 1190 1385 1025 1016# 890+v# 184 297 1433 569# 628 1384 1385 699 1362# 1023 637 1576#
+          ence-with-the-chan-ce-llor-his-express-ion-to-me-that-the-at-ta-ch-ment-of
 185R 03  1399 1229 637 569 1385 49 500 1561 380 402 1372 151 1561 380 402 1372 1383 169
           this-govern-ment-to-the-united states-was-ob-sti-na-te-more-ob-sti-na-te-than-he
 185R 04  1310 885v 1412 1401 500 870 684 1576 668 663 1186 1259 1123 1018^ 1426 167 1046
@@ -67,10 +67,10 @@
           measure-or-rather-that-if-af-fect-ed-at-al-it-would-be-"advantageously"
 188  01  999 1385 49 1073 680 1016 897 674 731 330 422 383 1204* 1244 1317 1424 1153 520#
           from-the-united states-sc-ar-ce-ly-any-re-fi-ned-su-gar-had-been-im-port-ed
-188  02  668 792 1501 219 179 1332 565 1576# 1399 680 560# 1035 169 393# 1154 520 1384
-          and-by-a-pro-hi-bi-tion-of-this-ar-ti-cle-he-sup-pos-ed-that
-188  03  1386 1424 1153 864 1576 714 496 383 1204* 366 45 897 779 178 792 65*?# 402 458
-          their-im-port-ation-of-ra-w-su-gar-now-principal-ly-brought-here-by-america~-na-ve
+188  02  668 792 1501 219 179 1332 565 1576# 1399 680 560# 1035 169 393?# 1154 520 1384
+          and-by-a-pro-hi-bi-tion-of-this-ar-ti-cle-he-sup~-pos-ed-that
+188  03  1386 1424 1153 864 1576 714 496 383 1204* 366 45 897 779 178 792 65*# 402 458
+          their-im-port-ation-of-ra-w-su-gar-now-principal-ly-brought-here-by-america-na-ve
 188  04  1080+* 1199 1310 162 1426 1054# 692 520 790 1385 219 179 1332 560# 949 219
           sel-would-be-much-in-cre-as-ed-but-the-pro-hi-bi-ti-ry-pro
 188  05  1411 500 792 352 630*# 1044 341 520 569 1385 680 560 1035 1576 731# 341 520
@@ -85,8 +85,8 @@
           ods-and-st-u-ffs~-co-ton-co-coa~-and-ap-oth-e-ca-ry-dru
 188  10  1201* 558 1541 1355 401 1289* 1499 601 258 1464 763 937 880 711 1497 668
           g-thus-also-bra-n-dy-ru-m-spi-ri-tu-ous-li-quo-rs-and
-188  11  392 1272 653 925 680 560 1035* 1576?# 894 651# 451 949 668 1576 30* 1440 500
-          sun-dr-y-other-ar-ti-cle-of~-lu-x-u-ry-and-of-manufacture-it-was
+188  11  392 1272 653 925 680 560 1035* 1576# 894 651# 451 949 668 1576 30* 1440 500
+          sun-dr-y-other-ar-ti-cle-of-lu-x-u-ry-and-of-manufacture-it-was
 188  12  1426 1385 404 1576 1501 1042 639# 1028 1535 186 492 1179 1244 731# 1019 897
           in-the-name-of-a-com-mer-ci-al-ho-use-who-had-re-cent-ly
 188  13  675 1145 1501 464 1456 1009 1401 1366 569 1385 273 637 1576 1501 383 1204
@@ -111,22 +111,22 @@
           o-man-z-of-against-the-pro-hi-bi-tion
 188  23  1385 16 500 731# 894 1060 673
           the-emperor-was-re-lu-ct-ant
-189L 01  282 699 1385# 1075 458 1464# 776# 1176 1254 1317 289 1300 1028 1075^ 1190 731#
-          even-at-the-se-ve-ri-ty-which-has-been-ex-er-ci-se-with-re
+189L 01  282 699 1385?# 1075 458 1464# 776# 1176 1254 1317 289 1300 1028 1075^ 1190 731#
+          even-at-the~-se-ve-ri-ty-which-has-been-ex-er-ci-se-with-re
 189L 02  1202 730# 569 1385 1012 1225* 1385 1048 692 1084 520 569 1440 1523 1385
           ga-rd-to-the-car-go-the-council-as-sent-ed-to-it-against-the
 189L 03  "inclination" 1576 284 653 1594 1576# 1440* 634 1325* 668 1385 230 1501!
           "inclination"-of-ever-y-one-of-it-mem-ber-and-the-publi-c~
 189L 04  906 178 1176 1436# "universally" 1523# 1385 1510 1501 1074 1401 1326 1440 692
           opinion-here-which-is-"universally"-against-the-act-a-scr-I-bes-it-as
-189L 05  "universally" 569 1385 1430# 327 546 1576 1385 995 1544 1308+ 1513 908 792 630*
-          "universally"-to-the-inter-fer-ence-of-the-french-am-bas-ad-or-by-mean
+189L 05  "universally" 569 1385 1430?# 327 546 1576 1385 995 1544 1308+ 1513 908 792 630*
+          "universally"-to-the-inter~-fer-ence-of-the-french-am-bas-ad-or-by-mean
 189L 06  1576 184 1125 1535# 1430 469* 1190 1385 16
           of-his-person-al-inter-view-with-the-emperor
 189L 07  1384 1385 995 1544
           that-the-french-am
-189L 08  1308+ 1513?# 908 1244 1388 605 352 844 518 822 981 1385 289 1001 894 236 1576
-          bas-ad~-or-had-then-made-no-dir-ect-demand-for-the-ex-c-lu-sion-of
+189L 08  1308+ 1513# 908 1244 1388 605 352 844 518 822 981 1385 289 1001 894 236 1576
+          bas-ad-or-had-then-made-no-dir-ect-demand-for-the-ex-c-lu-sion-of
 189L 09  65 401 458 1080+* 999 1385 948 401 1153* 790 1384 1401 675 208 169 416 520
           america-n-ve-sel-from-the-russia-n-port-but-that-I-ap-pre-he-nd-ed
 189L 10  31 1501 822 1199 360 162 888 1300 1310 809 585 520

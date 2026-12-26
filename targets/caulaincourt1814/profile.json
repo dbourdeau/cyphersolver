@@ -208,7 +208,12 @@
    "what": "Integration of PR #411 after an independent verification. Reproduced from the committed files: the three consensus files, the key table and alignment (aligner_multi.py, 2 minutes), the trial decode. No image exists outside the contributor's phone, so no transcription could be checked. Corrections: no. 131 has 465 groups, not 481 (tokenizer fixed); 443 glosses, not 440; no. 171 has 949 words, not 970; the no. 130 position lines around 669 corrected by one group and the aligner rerun: 581 numbers aligned, 108 with a firm value (582 and 105 as sent). Of the 108, 45 are seen exactly twice and 21 are contradicted by the only direct evidence there is (a pencil gloss or a no. 130 position); on the table as sent the verifier found 82 of 105 surviving a 170-only run with anchors and 25 of 105 a run without the glosses, so the key is carried by the glosses and positions, and a realistic firm core is about 40 to 60 numbers, mostly function words. Nos. 130 and 170-171 recorded as existing decipherments transcribed, not as readings made here. Catalogue entry 534 and archive requests ar-240 to ar-242 updated with what the visit found, marked as from the contributor's visit and not checked here.",
    "result": "partial"
   },
-  {"date": "2026-11-14", "kind": "literature search", "what": "Issue #612 (Brice Dudout): from the FranceArchives inventory of AF/IV/1676 he lists no. 144 (27 Feb 1814, f. 912, lettre chiffree, no decipherment named) and eleven cipher and decipherment pairs of 20 Feb to 2 Mar (103-105, 114-115, 125-126, 128-129, 136-137, 145-146, 140-141, 149-150, 151-152, 153-154, 155-156), none of them in the escalation list. The inventory could not be opened here (the site requires JavaScript and cookies; no browser in this session), so the list is recorded as his. His second point was checked on the OCR text of Houssaye, 1814 (archive.org 1814houssaye00housuoft): Houssaye cites Arch. des affaires etrangeres, fonds France 668, 669 and 670 for the Chatillon letters, not 668 alone. Nothing transcribed; nothing of no. 131 read.", "result": "partial"},
+  {
+   "date": "2026-11-14",
+   "kind": "literature search",
+   "what": "Issue #612 (Brice Dudout): from the FranceArchives inventory of AF/IV/1676 he lists no. 144 (27 Feb 1814, f. 912, lettre chiffree, no decipherment named) and eleven cipher and decipherment pairs of 20 Feb to 2 Mar (103-105, 114-115, 125-126, 128-129, 136-137, 145-146, 140-141, 149-150, 151-152, 153-154, 155-156), none of them in the escalation list. The inventory could not be opened here (the site requires JavaScript and cookies; no browser in this session), so the list is recorded as his. His second point was checked on the OCR text of Houssaye, 1814 (archive.org 1814houssaye00housuoft): Houssaye cites Arch. des affaires etrangeres, fonds France 668, 669 and 670 for the Chatillon letters, not 668 alone. Nothing transcribed; nothing of no. 131 read.",
+   "result": "partial"
+  },
   {
    "date": "2026-12-13",
    "kind": "solver",
@@ -224,6 +229,15 @@
    "kind": "literature search",
    "what": "FranceArchives inventory of plaquette 4/III read in a browser: no. 132 (continuation of no. 131, f. 893-894), no. 135 and the cipher/decipherment pairs around 25 Feb confirmed; no online images.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "MIN-AN CHU (issue #4161): contested codes of key v2 checked line by line against nos. 130 and 171. Integration looked up every place again and took 14 of 15 changes (424 armée for anglaise, 12 contested codes confirmed, 1083 ma); 28 = u not taken, because it needs 970 = lc where 970 is vers in four places. key_v3/: 177 of 229 codes active, 361 of 440 firm groups of no. 131 (82.0%). No sentence builds.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -274,7 +288,11 @@
     "blocker": "illegible",
     "detail": "phone photographs of the reader screen; 17% of slots uncertain (2/7, 4/8, 3/5). Exporting images from the reader should settle most"
    },
-   {"item": "No. 144 (27 Feb 1814) and the eleven cipher and decipherment pairs of 20 Feb to 2 Mar (103-105 to 155-156)", "blocker": "needs-physical-access", "detail": "known from Brice Dudout's reading of the FranceArchives inventory (issue #612); not photographed; the inventory was read in a browser on 13 Dec 2026 and confirms them (NOTES.md)"}
+   {
+    "item": "No. 144 (27 Feb 1814) and the eleven cipher and decipherment pairs of 20 Feb to 2 Mar (103-105 to 155-156)",
+    "blocker": "needs-physical-access",
+    "detail": "known from Brice Dudout's reading of the FranceArchives inventory (issue #612); not photographed; the inventory was read in a browser on 13 Dec 2026 and confirms them (NOTES.md)"
+   }
   ],
   "notes": "Attempted, open (relabelled 7 Dec 2026 from in progress): no. 131 not read; archive request ar-240 is open for the remaining photographs. Nothing of no. 131 is read.",
   "credits": [
@@ -290,12 +308,26 @@
     "role": "key or decipherment used",
     "note": "the interlinear decipherment of no. 130, the pencil glosses of no. 170 and its separate decipherment no. 171 (AF/IV/1676), transcribed by the contributor"
    },
-   {"who": "dudout", "role": "pointer", "note": "AF/IV/1676 no. 144 and eleven cipher and decipherment pairs of 20 Feb to 2 Mar 1814 from the inventory; Houssaye's France 670", "date": "2026-11-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/612", "published": true},
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "AF/IV/1676 no. 144 and eleven cipher and decipherment pairs of 20 Feb to 2 Mar 1814 from the inventory; Houssaye's France 670",
+    "date": "2026-11-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/612",
+    "published": true
+   },
    {
     "who": "williamsv",
     "role": "key corrected",
     "date": "2026-12-13",
     "note": "key v2 of no. 131 (key_v2/), with Google Gemini and Claude; FranceArchives inventory of plaquette 4/III"
+   },
+   {
+    "who": "syberfisherman",
+    "role": "key corrected",
+    "date": "2026-12-26",
+    "note": "key v3 of no. 131 (key_v3/): 424 armée and 13 contested or open codes settled against nos. 130, 170 and 171 (Zenodo 10.5281/zenodo.25605807, CC BY 4.0)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4161"
    }
   ],
   "provenance": "mixed",

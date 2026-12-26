@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "genova1418",
- "title": "Pedro de Mendoza, ambassador at Genoa, to Philip II, 10 and 25 May 1585 (AGS Estado 1418, nos. 9, 10, 14; catalogue 754): Cg.12 applied unchanged, held-out test passed, three letters read in part",
+ "title": "Pedro de Mendoza, ambassador at Genoa, to Philip II, 10 and 25 May 1585 (AGS Estado 1418, nos. 9, 10, 14, 15; catalogue 754): Cg.12 applied unchanged, four letters read in part; no. 15 is the other dispatch of no. 14",
  "documents": [
   {
    "id": "ags_est_1418_9",
@@ -107,6 +107,41 @@
     "image_quality": "fair",
     "notes": "Blind copies by model copyists (shapes only), two passes per held-out page and a third blind copyist for the differences; hashed before decoding (FREEZE-3.txt). Images 1 and 4 are in clear. Length: all sign groups of the letter's copies, clear text left out."
    }
+  },
+  {
+   "id": "ags_est_1418_15",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1418, no. 15 (PARES 6697827)",
+   "date": "1585-05-25",
+   "year": 1585,
+   "country": "Spain",
+   "route": "Pedro de Mendoza, Spanish ambassador at Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "pages": 6,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the images or named in the PARES notice; none found. Other dispatch of no. 14, whose image 4 has in clear one sentence that is in cipher here."
+   },
+   "length": {
+    "tokens": 598,
+    "distinct": 246,
+    "unit": "symbols",
+    "measured": true,
+    "file": "no15/copies/final/D02.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer JPEGs, about 1000 x 1400 px, saved in Brice Dudout's browser on 26 Dec 2026 (private)",
+    "image_quality": "fair",
+    "notes": "Two blind copies per page and a third blind copyist for the 37 differences; hashed before decoding (no15/FREEZE-3.txt). Images 1 and 4 are in clear and were not transcribed. Length: sign groups of images 2-3."
+   }
   }
  ],
  "system": {
@@ -136,7 +171,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Nos. 9 and 10 only in catalogue 754; no target or PR. PARES notices name no decipherment. Three web searches. DECODE, CODOIN, Devos 1950 and Jensen 1964 not consulted.",
+   "where": "Nos. 9 and 10 only in catalogue 754; no target or PR. PARES notices name no decipherment. Three web searches. DECODE, CODOIN, Devos 1950 and Jensen 1964 not consulted. No. 15 was in the raw PARES sweep lists and in the leads of issue #3966, never started.",
    "used": false
   },
   "inputs": [
@@ -154,7 +189,7 @@
    "Claude Opus (Anthropic), for Brice Dudout: copyists, arbiters, readers and the run"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -187,20 +222,39 @@
    "kind": "literature search",
    "what": "cyphersolver catalogue, PRs and issues; PARES notices; three web searches. DECODE, CODOIN, Devos, Jensen not consulted.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "No. 15, one run (no15/MEASURE.txt): published key unchanged above all 400 shuffled keys but only 77.5 % of signs valued, under the 80 % required, so the rule fails; with the next-letter rule 89.0 % and pass. Most signs are those of no. 14, so not independent evidence.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "No. 15: two independent model readers, 272 of 388 cipher words certain for both (no15/COUNT.txt). Collation with no. 14 gives po = liga, dum^ = soldados, gel = parte, 78 = cargo, 53 = Argel, 24^= = Cossarios (no15/TWIN-VALUES.tsv).",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "not applicable",
   "method": "read with known key",
-  "method_basis": "The published Cg.12 key (tttzqw with Gemini 4 Carbon; addendum by Brice Dudout) applied unchanged to blind copies; a held-out run passes the rule written before it.",
+  "method_basis": "The published Cg.12 key (tttzqw with Gemini 4 Carbon; addendum by Brice Dudout) applied unchanged to blind copies; a held-out run passes the rule written before it. On no. 15 the published key alone misses the coverage rule (77.5 % of signs valued, 80 % required); with the next-letter rule it passes.",
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.77,
+  "fraction_read": 0.75,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "COUNT.txt, consensus of two readers: 1,426 of 1,850 cipher words certain (no. 9 919/1,211, no. 10 254/288, no. 14 253/351); image 1 of nos. 9 and 10 included, which was copied with the key at hand. Held-out pages only: 1,009 of 1,357.",
+  "fraction_read_source": "COUNT.txt and no15/COUNT.txt, consensus of two readers: 1,698 of 2,238 cipher words certain (no. 9 919/1,211, no. 10 254/288, no. 14 253/351, no. 15 272/388); image 1 of nos. 9 and 10 included, which was copied with the key at hand. Nos. 14 and 15 are two dispatches of one letter.",
   "verification": [
    "statistical test",
    "matched control",
@@ -211,7 +265,7 @@
    "date": "2026-12-25",
    "file": "MEASURE.txt",
    "verdict": "pass",
-   "notes": "Rule hashed before the held-out pages were copied: at least 80 % of signs valued, above all controls in both families, consonant z >= 4, vowel gap >= 0.30; short-text rule for no. 10. First launch crashed before any output and was repaired (AMENDMENT-4.md)."
+   "notes": "Rule hashed before the held-out pages were copied: at least 80 % of signs valued, above all controls in both families, consonant z >= 4, vowel gap >= 0.30; short-text rule for no. 10. First launch crashed before any output and was repaired (AMENDMENT-4.md). This verdict is for nos. 9, 10 and 14. No. 15 (no15/MEASURE.txt, 26 Dec 2026): fail with the published key alone (coverage 77.5 %), pass with the next-letter rule."
   },
   "credits": [
    {
@@ -242,6 +296,27 @@
     "role": "transcription",
     "note": "blind copies, hashed held-out run and two independent readings, with Claude Opus agents",
     "date": "2026-12-25"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "no. 15, issue #3966 (25 Dec 2026)",
+    "date": "2026-12-25",
+    "covers": "no. 15"
+   },
+   {
+    "who": "lccompany",
+    "role": "pointer",
+    "note": "PARES sweep that first listed no. 15 (research/pares_ags)",
+    "date": "2026-10-27",
+    "covers": "no. 15"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "no. 15: blind copies, hashed run, two readings and collation with no. 14, with Claude Opus agents",
+    "date": "2026-12-26",
+    "covers": "no. 15"
    }
   ],
   "texts": [
@@ -257,7 +332,13 @@
     ],
     "decryption": "decoded/",
     "reading": "reading_9.md",
-    "reading_review": {"grade": "B", "by": "PR review of #3988 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish on the Duke of Nevers and the League; the many open code words leave holes in most sentences. The count was run again; the images were not seen."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3988 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish on the Duke of Nevers and the League; the many open code words leave holes in most sentences. The count was run again; the images were not seen."
+    },
     "translation": "translation_9.md",
     "language": "es",
     "state": "read in part",
@@ -276,7 +357,13 @@
     ],
     "decryption": "decoded/",
     "reading": "reading_10.md",
-    "reading_review": {"grade": "B", "by": "PR review of #3988 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish; open code words leave some sentences incomplete. The count was run again; the images were not seen."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3988 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish; open code words leave some sentences incomplete. The count was run again; the images were not seen."
+    },
     "translation": "translation_10.md",
     "language": "es",
     "state": "read in part",
@@ -295,7 +382,13 @@
     ],
     "decryption": "decoded/",
     "reading": "reading_14.md",
-    "reading_review": {"grade": "B", "by": "PR review of #3988 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish in the cipher parts; about a quarter of the words are open. The count was run again; the images were not seen."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3988 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish in the cipher parts; about a quarter of the words are open. The count was run again; the images were not seen."
+    },
     "translation": "translation_14.md",
     "language": "es",
     "state": "read in part",
@@ -304,13 +397,32 @@
     "cipher_markup": "‹›",
     "clear_markup": "<>",
     "note": "Consensus of two independent model readers (reading/A, reading/B; COUNT.txt): 253 of 351 cipher words certain in both; code words counted as words. All held out. Images 1 and 4 are in clear."
+   },
+   {
+    "doc": "ags_est_1418_15",
+    "label": "AGS Estado 1418,15, cipher on images 2-3",
+    "reading_review": {"grade": "B", "by": "PR review of #4166 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish on Nevers at Pisa, the Corsicans and the League, and it agrees with the other dispatch, no. 14. Open code words leave holes in most sentences, and 30 closing signs give no sense. Decoder and count were run again; the images were not seen."},
+    "transcription": [
+     "no15/copies/final/D02.txt",
+     "no15/copies/final/D03.txt"
+    ],
+    "decryption": "no15/decoded/",
+    "reading": "reading_15.md",
+    "translation": "translation_15.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.701,
+    "cipher_words": 388,
+    "cipher_markup": "‹›",
+    "clear_markup": "<>",
+    "note": "Other dispatch of no. 14. Consensus of two independent model readers (no15/reading/A, no15/reading/B): 272 of 388 cipher words certain in both; code words counted as words. With the 9 code words valued by no. 14: 281."
    }
   ],
   "gaps": [
    {
     "item": "code words",
     "blocker": "open-codes",
-    "detail": "Values proposed by the readers are hypotheses (NOTES.md), not added to the key."
+    "detail": "The pair 14/15 gives po, dum^, gel, 78, 53 and 24^= (no15/TWIN-VALUES.tsv); the other values proposed by the readers are hypotheses (NOTES.md). None added to the key."
    },
    {
     "item": "other pieces of AGS Estado 1418",

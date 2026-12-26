@@ -17,6 +17,7 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 NEW_PLACES = {
     'Famagusta': [35.125, 33.941],  # azal1885
     'Cambridge': [52.205, 0.119],  # azal1885
+    'Wuchang': [30.545, 114.305],  # codeb1901
     'Frontera, Tabasco': [18.533, -92.647],  # ramirez1924
     'Salt Lake City': [40.761, -111.891],  # wells1871
     'St. George, Utah': [37.108, -113.583],  # wells1871

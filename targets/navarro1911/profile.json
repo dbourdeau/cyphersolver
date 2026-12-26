@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "target": "navarro1911",
+ "title": "Gen. Juan J. Navarro and the command at Chihuahua, three telegrams, December 1910 to February 1911 (AHSEDENA, exp. XI/481.5/60, 61 and 62): numbers for letters and whole words, read",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/60, part 1, PDF pp. 162 and 163",
+   "date": "7 December 1910",
+   "year": 1910,
+   "country": "Mexico",
+   "route": "Carretas -> Chihuahua",
+   "places": {
+    "from": "Carretas",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 43,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_60_1.pdf#page=162",
+    "image_quality": "good",
+    "notes": "Telephone message of the State Government lines, in pencil, 92 words, with no name of a key. A small \"s\" in ink stands over the first group (42), which is its value; no other letters over or under the numbers. The third run is on p. 163."
+   }
+  },
+  {
+   "id": "t2",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/61, part 2, PDF pp. 357 and 358",
+   "date": "12 January 1911",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "C. Guerrero -> Chihuahua",
+   "places": {
+    "from": "C. Guerrero",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_61_2.pdf#page=357",
+    "image_quality": "good",
+    "notes": "\"Mensaje oficial\" form of the federal telegraphs, by hand, two sheets; all the cipher is on the second. No name of a key. Dots in pencil under the groups, but no letters over or under the numbers."
+   }
+  },
+  {
+   "id": "t3",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/62, part 3, PDF pp. 222 and 223",
+   "date": "14 February 1911",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Samalayuca -> Chihuahua",
+   "places": {
+    "from": "Samalayuca",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 130,
+    "distinct": 36,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t3.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_3.pdf#page=222",
+    "image_quality": "good",
+    "notes": "By hand on two \"Mensaje oficial\" forms, signed; all the cipher is on the first. No name of a key. No letters over or under the numbers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Numbers 1 to 44 for letters, one to three numbers for each letter in no visible order; from 45 on mostly whole words and one ending; one of them a whole opening phrase.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 43,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "The maintainers list \"Gen. Juan J. Navarro and Gen. Hernández, column key, 7 to 15 December 1910\" (60 vol. 1, PDF pp. 141, 162-163 and 312, among others) and \"Navarro to Gen. Hernández, 1911\" (62 vol. 3, PDF p. 222) as held (research/hunt_2026-12-23/mexico3 and mexico4); t1 and t3 are on those pages. Their note says that the letters on 1 to 44 were read from the cipher alone, with rr on 17 and 84 for the enemy, and gives running text of pp. 141 and 312; for p. 222 it says that the key was recovered. What this folder adds is the values of the words from 45 on, t2, and the full texts of the three. Searched on 25 Dec 2026 in this repository for t2: the shelfmark and the name; nothing found. Not checked: DECODE and Cryptiana live, HCPortal, printed collections of documents on the Revolution, R. Narváez's articles and book on Mexican keys.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Bernardo Montalvo directed the work. No person has checked the transcriptions or the readings.",
+  "tools": [
+   "Node.js alignment of number groups with the period decipherments of other telegrams in the same key"
+  ],
+  "models": [
+   "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Ten telegrams in this key with a period decipherment aligned number by number with their text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Score of the three telegrams -2.234; best of 2000 shuffled keys -4.428.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Alignment of ten other telegrams in the same key with their period decipherments.",
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": 0.95,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "57 of 60 cipher words in three telegrams with every letter from the key as written.",
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "pass",
+   "notes": "Contributor check, not docs/_validate.py: see verification/."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "montalvo",
+    "role": "new cipher with solution",
+    "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25595075, CC BY 4.0.",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "note": "Letters on 1 to 44 recovered independently from the cipher alone, with running text of 60 vol. 1, PDF pp. 141 and 312 (research/hunt_2026-12-23/mexico3/held.json, on main 24 Dec 2026, 09:07 UTC). Not used here; the two tables agree.",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Guerrero (t1)",
+    "blocker": "no-key-material",
+    "detail": "a code word without a period decipherment"
+   },
+   {
+    "item": "reparación, deber (t3)",
+    "blocker": "no-key-material",
+    "detail": "one or two letters each; the figures on the sheets do not give the word"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram, 7 December 1910, XI/481.5/60, part 1, PDF pp. 162 and 163",
+    "transcription": "transcriptions/t1.txt",
+    "decryption": "texts/t1_decryption.txt",
+    "reading": "texts/t1_reading.md",
+    "translation": "texts/t1_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.889,
+    "cipher_words": 9,
+    "holes": 1,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "Navarro reports that he goes on with his march on Guerrero and asks to take the road by Barraganes, since the set route is long and without supplies.",
+    "reading_review": {"grade": "A", "by": "PR review of #4143 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "The clear words carry the sentence; sobre, Barraganes and 'venir fuerza del Doce algo destroncada' fit it. Guerrero is a code word restored by sense."}
+   },
+   {
+    "doc": "t2",
+    "label": "Telegram, 12 January 1911, XI/481.5/61, part 2, PDF pp. 357 and 358",
+    "transcription": "transcriptions/t2.txt",
+    "decryption": "texts/t2_decryption.txt",
+    "reading": "texts/t2_reading.md",
+    "translation": "texts/t2_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1,
+    "cipher_words": 24,
+    "holes": 0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Navarro reports that García Cuéllar found no enemy at Tonachic, and plans to surprise the rebels who are gathering at Pacheras.",
+    "reading_review": {"grade": "A", "by": "PR review of #4143 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish from end to end; no hole. 'Trucy' is in clear on the form."}
+   },
+   {
+    "doc": "t3",
+    "label": "Telegram, 14 February 1911, XI/481.5/62, part 3, PDF pp. 222 and 223",
+    "transcription": "transcriptions/t3.txt",
+    "decryption": "texts/t3_decryption.txt",
+    "reading": "texts/t3_reading.md",
+    "translation": "texts/t3_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.926,
+    "cipher_words": 27,
+    "holes": 2,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "Navarro reports that fifteen bridges have been repaired by work day and night, and asks for a reward for the men.",
+    "reading_review": {"grade": "A", "by": "PR review of #4143 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "The clear text is a formal report; every cipher word fits its place. reparación and deber have a slip and are restored."}
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scan is linked."
+ }
+}

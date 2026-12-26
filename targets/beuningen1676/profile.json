@@ -218,6 +218,42 @@
         "image_quality": "good",
         "notes": "Cipher groups transcribed twice, independently, by AI agents; differences settled on the image before decoding. No person checked the images."
       }
+    },
+    {
+      "id": "1676-10-30",
+      "read": "read in part",
+      "shelfmark": "Nationaal Archief 3.01.18 inv. 249, scans 254R-256L",
+      "date": "October 1676 (dossier date 30 October)",
+      "year": 1676,
+      "country": "Dutch Republic",
+      "route": "Westminster -> The Hague",
+      "places": {
+        "from": "Westminster",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 4,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "no period reading known; read with this folder's key",
+        "partial": false
+      },
+      "length": {
+        "tokens": 35,
+        "distinct": 26,
+        "unit": "mixed",
+        "measured": true,
+        "file": "letter_1676-10-30/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief 3.01.18 inv. 249, scans 254R and 255L.",
+        "image_quality": "good",
+        "notes": "Transcribed by an AI agent; the numbers copied again by a second agent without sight of the first copy. No person checked the images."
+      }
     }
   ],
   "system": {
@@ -370,6 +406,12 @@
       "kind": "sibling key",
       "what": "104 codes and colon words and eleven letter numbers added in letters1674/, and 90 more values from glosses in inv. 248-250. About sixty glossed scans searched without finding a gloss of any code the 1676 letter still lacks. Three published glosses (m161, g121, v274) were re-read as meer, geene and vernemen; a blind reader with five controls confirmed none of the three (and missed two controls), so the published readings stand and the doubt is recorded in NOTES. The 1676 letter is unchanged: 0.946, read in part.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "sibling key",
+      "what": "The key applied to Van Beuningen's unglossed letter of October 1676 (letter_1676-10-30/), 35 cipher words: 29 from the key as published, 2 more with C.349 continueren and E.169 het Parlement, added from period glosses in sibling letters; one word with a wrong figure; V.495 (twice) and R.517 have no value. voorspoedigh is proposed for V.495 and not counted.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -441,12 +483,17 @@
         "detail": "Published as mede, selve and verwondert; re-read as meer, geene and vernemen; a blind reader confirmed neither. See NOTES, Transcription doubts."
       },
       {
-        "item": "Unglossed siblings: 1676 scans 118, 218–219, 254–255; 1677 scan 86; 1675 scans 190, 238–239",
+        "item": "October 1676 letter: V.495 (two words) and R.517 (one word)",
+        "blocker": "no-key-material",
+        "detail": "No gloss found on the scans listed in NOTES; voorspoedigh is proposed for V.495 and not counted."
+      },
+      {
+        "item": "Unglossed siblings: 1676 scans 118, 218–219; 1677 scan 86; 1675 scans 190, 238–239",
         "blocker": "no-key-material",
         "detail": "Inventoried and still workable with the rebuilt key; no complete reading claimed."
       }
     ],
-    "notes": "PARTIAL: counted on the key alone, two letters of 1674 are read (17/27 November 56 of 58, December 10 of 10) and three are read in part (June 77 of 86, September 97 of 103, 27 November 275 of 290); the period words give the full text of the first four. The 1676 letter is read in part. 1676 letter: strict fractions are 94.96%, 94.60% and conditional 95.32%; same-code direct gloss support 241/278 (86.7%). Twelve residual I tokens and one unread s439 remain under selve; gemelte adds a thirteenth I token. Historical H/C/M/I bands are not repository-grade totals. Coverage does not establish coherent sense; mede remains awkward and v274 conflicts. No contemporary decipherment of this letter; controls were not rerun for this addition.",
+    "notes": "PARTIAL: counted on the key alone, two letters of 1674 are read (17/27 November 56 of 58, December 10 of 10) and three are read in part (June 77 of 86, September 97 of 103, 27 November 275 of 290); the period words give the full text of the first four. The letter of October 1676 is read in part, 31 of 35. The letter of June 1676 is read in part. June 1676 letter: strict fractions are 94.96%, 94.60% and conditional 95.32%; same-code direct gloss support 241/278 (86.7%). Twelve residual I tokens and one unread s439 remain under selve; gemelte adds a thirteenth I token. Historical H/C/M/I bands are not repository-grade totals. Coverage does not establish coherent sense; mede remains awkward and v274 conflicts. No contemporary decipherment of this letter; controls were not rerun for this addition.",
     "provenance": "contributed",
     "credits": [
       {
@@ -484,6 +531,12 @@
         "who": "contemporary",
         "role": "key or decipherment used",
         "note": "Fagel's clerk, 1674: clear copies of the June and September letters and glosses of the two November letters, NA 3.01.18 inv. 247"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-26",
+        "note": "With AI agents: the letter of October 1676 (letter_1676-10-30/) transcribed, read in part with this folder's key and translated; two codes added from glosses"
       }
     ],
     "texts": [
@@ -584,6 +637,22 @@
         "cipher_words": 10,
         "holes": 0,
         "summary": "Two sentences in cipher: the Duke of York is strongly against any counsel that could offend France, and only the pressing for a peace could stir the King."
+      },
+      {
+        "doc": "1676-10-30",
+        "reading_review": {"grade": "B", "by": "PR review of #4224 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch, but three of the four holes are words that carry the sense (V.495 twice, R.517). 31 of 35 cipher words come from the key. The cipher of scan 255 left, lines 1 to 14, was compared with the scan: it agrees. No person has checked the signs."},
+        "state": "read in part",
+        "read_share": 0.886,
+        "label": "Westminster, October 1676 (dossier 30 October), NA 3.01.18 inv. 249 scans 254R-255L",
+        "transcription": "letter_1676-10-30/transcription.txt",
+        "decryption": "letter_1676-10-30/decryption.txt",
+        "reading": "letter_1676-10-30/reading.md",
+        "translation": "letter_1676-10-30/reading_en.md",
+        "language": "nl",
+        "cipher_words": 35,
+        "holes": 4,
+        "note": "31 of 35 words from the key with the figures as written; 32 with one wrong figure of the writer mended (querelle). V.495 (twice) and R.517 are holes; the word proposed for V.495 is not counted.",
+        "summary": "Charles II will back the allies only if their affairs go badly; the English wish the war on the mainland to go on for their own profit; France alone has reason to want peace."
       }
     ],
     "key_file": [
@@ -593,7 +662,8 @@
       "key/corrections.tsv",
       "letters1674/key_1674.tsv",
       "letters1674/glosses_1675_77.tsv",
-      "letters1674/letters_1674.tsv"
+      "letters1674/letters_1674.tsv",
+      "letter_1676-10-30/key_additions.tsv"
     ]
   }
 }

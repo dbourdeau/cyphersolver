@@ -51,6 +51,7 @@ def read_with_slip(letter, word, gs, k):
 def spans(letter):
     """the text in cipher; {+n} marks what a corrected figure gives"""
     txt = re.sub(r'\{\+(\w+)\}', r'\1', (HERE / (letter + '_reading.md')).read_text(encoding='utf-8'))
+    txt = re.sub(r'\[\.\.\. \d+\]', '', txt)  # words lost with the paper have no groups to count; they are holes in profile.json and NOTES.md
     return ' '.join(re.findall(r'⟦(.*?)⟧', '\n'.join(l for l in txt.splitlines() if not l.startswith('#')), re.S))
 
 
@@ -156,5 +157,5 @@ if __name__ == '__main__':
             random.seed(1748)
             best = [count(x, q) for q in (shuffled(k) for _ in range(500))]
             print('  500 shuffled books: at most %d words, mean %.2f' % (max(best), sum(best) / 500))
-    print('all six letters: %d of %d words = %.3f' % (given, total, given / total), '' if letters else '; %d without the corrected figures = %.3f' % (strict, strict / total))
+    print('all letters: %d of %d words = %.3f' % (given, total, given / total), '' if letters else '; %d without the corrected figures = %.3f' % (strict, strict / total))
     sys.exit(bool(bad))

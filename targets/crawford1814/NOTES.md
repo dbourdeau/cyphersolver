@@ -182,6 +182,8 @@ independent solution, and it is used here only to check the table and the marks.
   written 1512 are no better explained; nothing bears on 812. No pair contradicts any of the nine supplied groups.
 - **The letter of 16 December 1814** (frames 0129R-0131L, WE025), read from its decipherment of the time by warrofua with Claude (issue #4113, 26 Dec 2026):
   [`letter_16dec1814/`](letter_16dec1814/README.md). It is not counted in the share of this target.
+  - The 47 numbers that have no row in our table have their sources in its values.tsv since 26 Dec 2026 (second comment on #4113): 32 a clerk's word elsewhere, 1 the WE028 sheet, 8 Murray's
+    related code, 6 only the words on the duplicate. Ten of the 32 were seen on M34 roll 17, frame 0157. The clerk there writes *our* over 1512 and *a* over 1215, as in the table, so 1512 in November is a slip of the writer and not an error of the table.
   - 1215 = a stands there correctly in the numbers ("a man", "a transaction"). This supports [a] for the four groups 1512 of November. 1556 = e is written in full
     ("conjuncture"), which goes with Rom[e] for 556.
   - It does not contain 1512, 1276, 1474, 361 or 812, so none of the nine supplied groups is settled by it, and the share stays as it is.

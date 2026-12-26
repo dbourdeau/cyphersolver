@@ -605,3 +605,12 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 
 - **Sampled:** 50 digitised books, first and last leaves (481 page images), and the head and foot margins of NAL 239 and Latin 2987 throughout. **No new cipher.** 2 rows, both from the BnF catalogue: Latin 2335 f. 106r (vowel cipher, already deciphered in print in 1961: `targets/latin2335/`) and Latin 2819 f. 84v (30 red letters, unread).
 - **Still unswept:** the other books of the period, and the inner pages of these. Paging them is not recommended on this result; the catalogue's own cryptography entries are the better route.
+
+## Early medieval books outside the BnF: plan (26 Dec 2026, `strategy_2026-12-26_early_medieval`)
+
+- **Still unswept, 7th to 11th century:** Bischoff's eight unread or doubtful pages the project does not hold; the early books of the Vatican, Munich, St. Gallen, Bern and Karlsruhe; Spanish charters before 1100. The plan ranks them, gives tested routes and splits them into sessions. Check it before starting one, so that two sessions do not take the same library.
+
+## Einsiedeln, Stiftsbibliothek and Klosterarchiv (26 Dec 2026, `sweep_2026-12-26_einsiedeln`)
+
+- **Swept:** Meier 1899 (codd. 1-500), e-codices full text, vHMML, BStK Online, cipher terms in the Klosterarchiv database; all 79 e-codices descriptions, outer leaves of all 79 digitised codices, 22 of them paged in full (18, 27, 29, 149, 172, 179, 191, 199, 205, 236, 281, 298, 302, 304, 312, 313, 319, 321, 322, 326, 339, 358), charter regests. 2 rows: Cod. 186 p. 313 (vowel cipher, three words in print, needs a scan) and Cod. 298 p. 1 (unread line, perhaps a pen trial). Cod. 27 f. 49 is already target `einsiedeln27`.
+- **Still unswept:** codd. 501-1318 (Lang 2009, print only), codices not digitised beyond Meier's notes, inner leaves of the other 57 digitised books, the charter images.

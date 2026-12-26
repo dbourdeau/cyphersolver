@@ -1,52 +1,66 @@
 # Limantour's code telegrams of 1894 to 1899 (catalogue 11423-11440)
 
-Seventeen telegrams from Limantour to Luis Camacho, London, and one from Roberto Núñez to Limantour (11440). All are in the Hacienda word code of this folder. One is read, three are read in part, fourteen are decoded but not read. Transcription, values and readings by tox5tox5 (issues #3915, #3925 and #3926, 25-26 December 2026, CC BY 4.0).
+Seventeen telegrams from Limantour to Luis Camacho, London, and one from Roberto Núñez to Limantour (11440). All are in the Hacienda word code of this folder. Ten are read, five are read in part, three are decoded but not read. Transcription, values and first readings by tox5tox5 (issues #3915, #3925 and #3926, 25-26 December 2026, CC BY 4.0). Fuller readings of 11423-11439 by Charlie Dalton (issue #4128, 26 December 2026, CC BY 4.0).
 
 - [telegrams.tsv](telegrams.tsv): the text of the eighteen telegrams
 - [words.tsv](words.tsv): every code word with its value and where the value comes from
-- [readings.md](readings.md): Spanish and English
+- [readings.md](readings.md): Spanish and English, with the proposals for the open words
+- `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`: the fourteen new texts of 26 December; 11436 has its own files
 - `python count.py`: the counts below
 
 ## Counts
-T: in the tables of 1899, 1900 or 1910. N: in the values of May-June 1899 or of 1902. E: another ending of a word with a value. Clear words are not counted. A word placed only between its neighbours is open.
+T: in the tables of 1899, 1900 or 1910. N: in the values of May-June 1899 or of September 1902. W: in the values of 1899-1909 ([../camacho1902_09](../camacho1902_09/README.md)). E: another ending or spelling of a word with a value. P: the plain text of the same telegram, or a letter about it, seen in the review. D: a value of issue #4128 whose source was not seen in the review; it counts as open. Clear words are not counted.
 
-| catalogue | T | N | E | open | code words | state |
-|---|---|---|---|---|---|---|
-| 11423 | 2 | 1 | 2 | 3 | 8 | decoded, not read |
-| 11424 | 3 | 0 | 2 | 2 | 7 | decoded, not read |
-| 11425 | 6 | 3 | 2 | 3 | 14 | decoded, not read |
-| 11426 | 3 | 1 | 0 | 4 | 8 | decoded, not read |
-| 11427 | 5 | 2 | 3 | 7 | 17 | decoded, not read |
-| 11428 | 10 | 0 | 3 | 8 | 21 | decoded, not read |
-| 11429 | 1 | 0 | 0 | 4 | 5 | decoded, not read |
-| 11430 | 4 | 0 | 0 | 1 | 5 | read in part |
-| 11431 | 1 | 0 | 1 | 5 | 7 | decoded, not read |
-| 11432 | 9 | 2 | 4 | 4 | 19 | read in part |
-| 11433 | 2 | 0 | 1 | 3 | 6 | decoded, not read |
-| 11434 | 11 | 0 | 0 | 5 | 16 | decoded, not read |
-| 11435 | 21 | 2 | 5 | 11 | 39 | decoded, not read |
-| 11436 | 11 | 0 | 2 | 0 | 13 | read |
-| 11437 | 6 | 0 | 2 | 2 | 10 | read in part |
-| 11438 | 3 | 0 | 2 | 4 | 9 | decoded, not read |
-| 11439 | 12 | 2 | 7 | 11 | 32 | decoded, not read |
-| 11440 | 5 | 0 | 0 | 8 | 13 | decoded, not read |
-| all | 115 | 13 | 36 | 85 | 249 | |
+| catalogue | T | N | W | E | P | D | open | code words | state |
+|---|---|---|---|---|---|---|---|---|---|
+| 11423 | 2 | 1 | 0 | 4 | 0 | 0 | 1 | 8 | read |
+| 11424 | 3 | 0 | 2 | 2 | 0 | 0 | 0 | 7 | read |
+| 11425 | 5 | 3 | 2 | 2 | 0 | 1 | 0 | 13 | read |
+| 11426 | 3 | 1 | 2 | 0 | 0 | 0 | 1 | 7 | read |
+| 11427 | 5 | 2 | 1 | 5 | 0 | 0 | 3 | 16 | read in part |
+| 11428 | 8 | 0 | 2 | 3 | 3 | 2 | 1 | 19 | read in part |
+| 11429 | 1 | 0 | 1 | 0 | 1 | 1 | 1 | 5 | decoded, not read |
+| 11430 | 4 | 0 | 1 | 0 | 0 | 0 | 0 | 5 | read |
+| 11431 | 1 | 0 | 2 | 1 | 0 | 2 | 1 | 7 | decoded, not read |
+| 11432 | 9 | 2 | 4 | 5 | 0 | 0 | 0 | 20 | read |
+| 11433 | 2 | 0 | 1 | 1 | 0 | 1 | 0 | 5 | read |
+| 11434 | 9 | 0 | 0 | 0 | 9 | 0 | 0 | 18 | read |
+| 11435 | 21 | 2 | 4 | 7 | 3 | 2 | 1 | 40 | read in part |
+| 11436 | 11 | 0 | 0 | 2 | 0 | 0 | 0 | 13 | read |
+| 11437 | 6 | 0 | 0 | 2 | 2 | 0 | 0 | 10 | read |
+| 11438 | 3 | 0 | 1 | 3 | 0 | 1 | 1 | 9 | read in part |
+| 11439 | 12 | 2 | 1 | 12 | 0 | 3 | 3 | 33 | read in part |
+| 11440 | 5 | 0 | 2 | 0 | 0 | 0 | 6 | 13 | decoded, not read |
+| all | 110 | 13 | 26 | 49 | 18 | 13 | 19 | 248 |  |
 
-With the new values, 11423, 11424, 11425, 11428, 11434, 11435 and 11439 have values for 60% to 80% of their code words. They stay "decoded, not read" until a reader has judged whether they carry whole sentences. 11425, 11435 and 11439 come closest.
+A telegram of fewer than 40 code words may have two open words and still be read (the floor for short texts). It was used for 11423, 11425, 11426 and 11433, with one open word each. 11429 and 11438 have two, but in each case the open words carry the sentence, so 11429 stays decoded and 11438 is read in part. If the sources of the D words are confirmed, 11428, 11429, 11431, 11435 and 11438 can be read too.
 
-## Corrections made in the review
-- 11436: *matorrales* (libras), not *naturales*; *sonsaquen*. With this every code word has a value.
-- 11439: *empajados*, not *empapados*.
-- 11426: *huespede*, not *huesped* (tox5tox5, second look).
-- 11428: *grabado* after *placa* is left open. It may be clear ("engraved plate") or code (*grabado* = exceptuando).
-- 11435: *hasta* is counted as an open word. It may be clear.
-- 11438: *mega* rests on a bounded word (*megos*) and is open.
+## Plain texts of the time
+Charlie Dalton found them in the same archive (issue #4128). Opened in the review:
+- 11434: 1a.1883.10.2504, the whole telegram in Spanish and in code, 13 March 1896
+- 11435: 1a.1883.10.2516, London, 15 April 1896, most of it in English. It does not name the 3% debt.
+- 11436: 1a.1883.10.2523, the whole telegram in Spanish, 29 April 1896
+- 11437: 1a.1883.10.2574, the whole telegram in Spanish, 22 October 1896
+- 11428: 1a.1883.10.2475, pages 3 and 4, Camacho's answer of September 1895: machines, engraved plate, J. Voirin, plates of more than three millimetres. It also has the $80,000 of Monterrey bonds of 11429.
+- 11439: 1a.1883.13.3146, Camacho's answer of 21 December 1899 (tox5tox5, issue #4190)
 
-Compared with the scans: 11430, 11432, 11436, 11439 and 11440. The other thirteen were copied by one AI reader and not compared. No person has checked any of them.
+## Who gave which value first (UTC)
+- tox5tox5, #3925 and #3926, 25 December 2026, 11:27 and 11:33: all seventeen telegrams of Limantour, with guesses for 18 of the open words, among them *ropilla, inutil, traje, doblo, remango, lisonja, pisome, mega, callo, oraculos, repletos* and *megos*. All of them agree with the values found later.
+- Charlie Dalton, #4128, 26 December, 05:22: first with a source for *injustice, carols, infamas, emir, rata, saltadora, nitrosos, doblo, victima, inutiles, divisiones, garlopa, tabardillo, harping* and the words of the plain texts above. The issue says that the readings were made before #3925 and #3926 were seen.
+- tox5tox5, #4190, #4193, #4198 and #4199, 26 December, 10:06 to 11:29: the same values again from telegrams of 1899 to 1909, found separately and written out in the issue. The W column rests on these.
+No value of one contradicts a value of the other.
+
+## Corrections
+- 11436: *matorrales* (libras), not *naturales*; *sonsaquen*.
+- 11439: *empajados*, not *empapados*. 11426: *huespede*.
+- After #4128, seen on the scans: 11431 *faenas*; 11434 *perecido, tiñe, garlopa, Emáneme*; 11435 *harta, ejerza, dicho*.
+- Clear words, no longer counted: *el* (11425), *Jefe* (11426), *prescribe* (11427), *Voiring* and *grabado* (11428), *tintas* (11433).
+- Code words that were taken as clear: *rescate* probable (11432), *Pondérole* and *tiñe* (11434), *discurso* (11435), *formarse* (11439).
 
 ## Notes
-- 11439 opens "Remero callo oraculo". In 9926 the same place has *caflo* acordó, and a telegram of 1910 has *obaculo* nombramiento, typed. They are probably *callo* and *oraculo* garbled on the way. The two words are still counted as open.
-- 11439 has no date. The delegates who sign the bonds and the name Morgan fit the loan of 1899, so it is probably of September to December 1899.
-- 11440 shows the code in use in March 1898.
+- 11439 opens "Remero callo oraculo". In 9926 the same place has *caflo* acordó, and a telegram of 1910 has *obaculo* nombramiento, typed. They are probably *callo* and *oraculo* garbled on the way.
+- 11440 shows the code in use in March 1898. *Crewell* is the War and Navy Office and *ve* is "tiene" (tox5tox5, #3915). The coded part still does not build a sentence.
+
+Compared with the scans: 11430, 11432, 11436, 11439 and 11440; the words in doubt of 11425, 11431, 11434 and 11435. The others were copied by one AI reader each for tox5tox5 and Charlie Dalton. No person has checked any of them.
 
 Images: links in the catalogue. Not copied.
