@@ -24,7 +24,7 @@
     "source": "No key or decipherment in the volume."
    },
    "length": {
-    "tokens": 422,
+    "tokens": 423,
     "distinct": 29,
     "unit": "mixed",
     "measured": true,
@@ -61,7 +61,7 @@
   },
   "word_division": "kept",
   "key_order": "partly alphabetical",
-  "notes": "No key in the volume. The values come from the coded words (1b457 about, 30489 irons, 91m52l Samuel, w297p407 Westport). Two groups of capital letters (E O, E P) stand where a number is expected and are not read."
+  "notes": "No key in the volume. The values come from the coded words (1b457 about, 30489 irons, 91m52l Samuel, w297p407 Westport). Two groups of capital letters stand where a number is expected: E O read as 24 with the key turned round (E = 2, O = 4); E Po is not settled."
  },
  "conditions": {
   "prior_solution": {
@@ -85,7 +85,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -113,36 +113,42 @@
    ],
    "what": "docs/_validate.py: 422 units, en-modern: reading -2.024; random keys -7.804 (z 8.9); shuffled refit best -4.091 (z 13.6); annealer -3.503. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Review round (PR #4094): three words corrected against the scan (c18429 canoes, p20ch1c2 perchace, c1lc5l172d); E O read as 24 with the key turned round; E Po rechecked by the contributor (Po, not R) and left unread.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "model": "en-modern",
    "file": "validation.tsv",
-   "tokens": 422,
-   "types": 29,
-   "tokens_per_type": 14.55,
-   "score": -2.024,
+   "tokens": 423,
+   "types": 28,
+   "tokens_per_type": 15.11,
+   "score": -2.018,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -7.804,
-     "sd": 0.652,
-     "max": -5.964,
-     "z": 8.9,
+     "mean": -7.797,
+     "sd": 0.612,
+     "max": -6.1,
+     "z": 9.4,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -4.338,
-     "sd": 0.17,
-     "max": -4.091,
-     "z": 13.6,
+     "mean": -4.381,
+     "sd": 0.133,
+     "max": -4.251,
+     "z": 17.8,
      "p": 0.1429
     }
    },
-   "power": -3.503,
+   "power": -2.007,
    "verdict": "pass",
    "notes": "key output, corrections not used; plain letters carry themselves; E O and E Po left out"
   },
@@ -155,10 +161,10 @@
    "key recovered"
   ],
   "key_evidence": "One fixed value per digit reads all three passages as English; his name and town (Samuel T. Sanford of Westport, Mass.) come out of the code after his plain signature; _validate.py pass.",
-  "fraction_read": 0.922,
+  "fraction_read": 0.931,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "research/reading_audit/v10_relabel.py on reading.md: 94 cipher words, 8 holes (4 emendations and 4 unread capital letters), read share 0.922. docs/_replay.py: 102 cipher words, 94 exact, 4 marked, 4 unread, none unmarked.",
+  "fraction_read_source": "research/reading_audit/v10_relabel.py on reading.md: 95 cipher words, 7 holes (E Po, emendations, the plain abbreviation Dr), read share 0.931. Over the 97 words that hold a code digit only 2 are marked (0.979), but the unread E Po keeps the text under the bar. docs/_replay.py: 102 cipher words, 95 exact, 5 marked, 2 unread, none unmarked.",
   "verification": [
    "historical consistency",
    "statistical test"
@@ -175,14 +181,14 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "s0015a E O, s0023a E Po",
-    "blocker": "too-short",
-    "detail": "capital letters where a number (hours, canoes) is expected; two pairs are too few to find a number code"
-   },
-   {
     "item": "continuation of s0023a",
     "blocker": "needs-physical-access",
     "detail": "the passage runs on to pages 11-13, which are not in the digitised volume"
+   },
+   {
+    "item": "s0023a E Po",
+    "blocker": "too-short",
+    "detail": "capitals for a number; E = 2 by the turned-round key, P is not a key letter; the contributor reads Po, not R"
    }
   ],
   "texts": [
@@ -197,16 +203,16 @@
     "state": "read in part",
     "language": "en",
     "cipher_markup": "**",
-    "cipher_words": 94,
-    "holes": 8,
-    "read_share": 0.922,
-    "summary": "A young whaleman's private asides: at Maio in 1822 he was put in irons for a sow brought aboard; at Lahaina, Maui, about 1823, canoes of women came out as 'bedfellows for the crew', a wife for a dollar and an old shirt, every night of their stay; the passage runs on to leaves now missing. After his signature he wrote his name and town in code.",
+    "cipher_words": 95,
+    "holes": 7,
+    "read_share": 0.931,
+    "summary": "A young whaleman's private asides: at Maio in 1822 he was put in irons for 24 hours for a sow brought aboard; at Lahaina, Maui, about 1823, canoes of women came out as 'bedfellows for the crew', a wife for a dollar and an old shirt, every night of their stay; the passage runs on to leaves now missing. After his signature he wrote his name and town in code.",
     "reading_review": {
      "grade": "A",
      "by": "Anthropic Claude Opus 5.5, the contributor's model; not a person",
      "reader_kind": "model",
      "date": "2026-12-25",
-     "note": "Connected English; four emendations (a dropped or wrong sign, abbreviations), his spellings kept; two pairs of capital letters left unread."
+     "note": "Connected English; four emendations and the number 24 read from capitals; one pair of capitals (E Po) left unread."
     }
    }
   ],
