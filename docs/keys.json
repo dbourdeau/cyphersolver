@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-nliheb2550", "label": "English sign alphabet of the Hebrew lexicon NLI Ms. Heb. 8° 2550=28", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "One sign for one letter; u and v share a sign; a point is the article a. targets/nliheb2550/key.tsv."},
   {"id": "k-madrid1628", "label": "Key to the Madrid newsletters of 1628 in Vatican Urb. lat. 1114", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": 1628, "note": "20 letters, one sign each, and a second sign for o. targets/madrid1628/key.tsv."},
   {"id": "k-greek-numeral-sums", "label": "Greek letters written as two numbers that add up to their value", "kind": "contemporary key", "by": "Greek scribal convention, described by Carl Wessely, 1904", "year": null, "note": "Dated uses of 1020, 1105 and 1107 in V. Gardthausen, Griechische Palaeographie II (1913), pp. 314-316."},
   {"id": "k-vatgr308", "label": "Key to the invented signs in Vatican Vat. gr. 308, f. 361r", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "11 of 15 signs have a value; spelled by sound. targets/vatgr308/key.tsv."},
@@ -10436,6 +10437,7 @@
   }
  ],
  "links": [
+  {"key": "k-nliheb2550", "target": "nliheb2550", "how": "rebuilt from", "note": "From the Hebrew headwords beside the glosses and their King James renderings."},
   {"key": "k-madrid1628", "target": "madrid1628", "how": "rebuilt from", "note": "From f. 695r and the decipherment of the time on f. 696r."},
   {"key": "k-greek-numeral-sums", "target": "vatgr909", "how": "read unchanged", "note": "All 14 pairs."},
   {"key": "k-vatgr308", "target": "vatgr308", "how": "rebuilt from", "note": "From the repeated signs of the note itself."},
@@ -17719,6 +17721,7 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-nliheb2550"},
   {"source": "s-cyphersolver", "key": "k-madrid1628"},
   {"source": "s-cyphersolver", "key": "k-vatgr308"},
   {"source": "s-cyphersolver", "key": "k-palgr385"},

@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "nliheb2550",
- "title": "Hebrew–English Bible lexicon with glosses in a private alphabet, Ribeauvillé, 19th century (NLI Ms. Heb. 8° 2550=28)",
+ "title": "Hebrew–English Bible lexicon with its English in a private alphabet, shortened from William Robertson's lexicon (NLI Ms. Heb. 8° 2550=28)",
  "documents": [
   {
-   "id": "leaf4-left",
-   "shelfmark": "National Library of Israel, Ms. Heb. 8° 2550=28, leaf 4, left page (IIIF FL79716125)",
+   "id": "lexicon",
+   "shelfmark": "National Library of Israel, Ms. Heb. 8° 2550=28, leaves 4-37 (IIIF FL79716125-FL79716161)",
    "date": "19th century (NLI record)",
    "year": "unknown",
    "country": "France",
@@ -19,55 +19,27 @@
     "source": "The Hebrew headword of each line stands in clear in the margin column; the cipher is its English gloss."
    },
    "length": {
-    "tokens": 110,
-    "unit": "mixed",
+    "tokens": 35525,
+    "unit": "letters",
     "measured": true,
-    "file": "reading_leaf4.md"
+    "file": "signs.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "https://iiif.nli.org.il/IIIFv21/FL79716125/full/full/0/default.jpg",
     "image_quality": "good",
-    "notes": "No sign-level transcription. The page was read word by word from IIIF crops (12% x 8% and 22% x 14% of the opening at 800 px) shown in a browser. Length: Words, not signs: 62 read, 13 doubtful, 35 unread, counted from the reading table (two holes are estimates). No sign count exists."
+    "notes": "69 pages, 2,367 lines, 6,454 words and 1,620 points. The signs column gives one letter for each sign as written. The length is the count of letters a-z in it; joined signs are counted by their letters. Four pages were also transcribed as bare shapes by agents given no letter values (verification/shapes/, 2,314 signs)."
    },
-   "read": "read in part"
-  },
-  {
-   "id": "leaf37",
-   "shelfmark": "National Library of Israel, Ms. Heb. 8° 2550=28, leaf 37 (IIIF FL79716161)",
-   "date": "19th century (NLI record)",
-   "year": "unknown",
-   "country": "France",
-   "route": "unknown",
-   "language": "English",
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "margin"
-    ],
-    "source": "Hebrew headwords in clear beside each gloss."
-   },
-   "length": {
-    "tokens": "unknown",
-    "unit": "mixed",
-    "measured": false
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "https://iiif.nli.org.il/IIIFv21/FL79716161/full/full/0/default.jpg",
-    "image_quality": "good",
-    "notes": "9 of about 30 entries read from 9% x 3% crops. An earlier stroke-code transcription merged similar strokes and is not kept."
-   },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
   "types": [
    "monoalphabetic"
   ],
-  "summary": "One invented stroke sign for each English letter, written left to right, with joined forms for -ed, rn, of and the article a.",
+  "summary": "One invented stroke sign for each English letter, written left to right, with some joined forms; a point stands for the article a.",
   "symbol_kind": "symbols",
-  "distinct_symbols": "unknown",
+  "distinct_symbols": 28,
   "diacritics": {
    "used": false
   },
@@ -82,14 +54,14 @@
   },
   "key_order": "not applicable",
   "word_division": "kept",
-  "doubled_letters": "unknown",
+  "doubled_letters": "written twice",
   "sibling_key": "unknown",
-  "notes": "22 letters have values; a and i were not told apart in the crops used; u, v, w differ in size only; j, q, x, z not seen. Leaves 1-3 of the volume are a clear index of the headwords, not a cipher."
+  "notes": "24 letter values: i serves for j, one sign for u and v, x written with the sign of ch. a and i are a short and a longer dash. The 28 symbols are the 27 shapes and the point found on the four pages transcribed as shapes; key.tsv has a few rare ones more. Leaves 1-3 are a clear index of the headwords, not a cipher."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "None found. Searched: the NLI record (cites only the 1960 acquisitions list, not opened), known.py over the repository ledgers, the unsolved.htm snapshot. Not searched: DECODE, Cryptiana, Lasry, HistoCrypt, the literature.",
+   "where": "None found. Searched: the NLI record (it cites the library's 1960 acquisitions list, not opened), the repository ledgers, the unsolved.htm snapshot, DECODE by keyword, the web for the alphabet as a shorthand.",
    "found": "not found",
    "used": false
   },
@@ -105,11 +77,12 @@
    "browser"
   ],
   "models": [
-   "claude-fable-5-2"
+   "claude-fable-5-2",
+   "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-04",
-  "last_date": "2026-12-05"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -178,7 +151,7 @@
     "plaintext matching",
     "manual reconstruction"
    ],
-   "what": "King James renderings of rare headwords on leaf 37 (nettle, sprig, to appertain, almug tree, offering) written under the signs: consistent values, English, left to right.",
+   "what": "King James renderings of rare headwords on leaf 37 (nettle, sprig, to appertain, almug tree, offering) written under the signs: consistent values, English, left to right. Three of the five words were later found misread (branch, to desist, to acquiesce); the values held on leaves 4-7.",
    "result": "worked"
   },
   {
@@ -228,7 +201,7 @@
     "plaintext matching",
     "automated search (unspecified)"
    ],
-   "what": "Internet Archive search for Hebrew-English lexicons 1750-1860; OCR grepped for the leaf 4 glosses. Samuel Pike's Compendious Hebrew Lexicon (1766; 1811 printing) has the alef roots in the same order with close senses; Frey 1839, Parkhurst 1813 and Gibbs 1827 do not match the order.",
+   "what": "Internet Archive search for Hebrew-English lexicons 1750-1860; OCR grepped for the leaf 4 glosses. Samuel Pike's Compendious Hebrew Lexicon (1766; 1811 printing) has the alef roots in the same order with close senses; Frey 1839, Parkhurst 1813 and Gibbs 1827 do not match the order. Replaced on 26 Dec 2026: Robertson's lexicon fits twice as well.",
    "result": "worked"
   },
   {
@@ -240,82 +213,139 @@
    ],
    "what": "Sign-by-sign transcription of leaf 4 and leaves 5-6 (172 rows) by parallel LLM agents from enlarged IIIF crops, with Pike as expected order; openings FL79716128-131 gave all-doubtful skeletons and were discarded.",
    "result": "partial"
-  }
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "a and i separated on full-size images: a short dash and a longer one. 27 shapes and their letters fixed in verification/key_v1.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out test v1: four page sides drawn at random and transcribed as shapes by agents given no letter values, frozen and pushed before measuring. Share of letters in King James words 0.6741; best of 200 shuffled keys 0.0350.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "All 69 pages read from enlarged line images by eight agents with the alphabet and a King James word list by headword.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Index of leaves 1-3 transcribed in full and expanded to 2,251 headwords, without the lexicon at hand; 2,176 of 2,341 lexicon headwords are in it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "plaintext matching"
+   ],
+   "what": "Glosses against the King James renderings of their own headword: 73.5% of 2,250 lines share a word; best of 200 shuffles 2.4%.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "technique": [
+    "plaintext matching",
+    "automated search (unspecified)"
+   ],
+   "what": "William Robertson's compendious Hebrew lexicon (1654/55, seen in the Bath reprint of 1814) found as the printed model: 82.1% of the longer gloss words stand in the matching entry, 0.8% in a shifted one.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The point read as the article a, from Robertson's wording and its place before consonants. Doubtful lines compared again with Robertson: ten marks of doubt removed.",
+   "result": "worked"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2286 tokens, 28 types, en-1640s order 4: reading -2.458 per letter; random keys -6.961 (z 8.6); key annealed onto shuffled ciphertext best -4.6 (mean -4.63, z 113.1); annealer on the real text -2.458. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-26", "model": "en-1640s", "file": "validation.tsv", "tokens": 2286, "types": 28, "tokens_per_type": 81.64, "score": -2.458, "nulls": {"random keys": {"n": 200, "mean": -6.961, "sd": 0.523, "max": -5.585, "z": 8.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.63, "sd": 0.019, "max": -4.6, "z": 113.1, "p": 0.1429}}, "power": -2.458, "verdict": "pass", "notes": "claimed per-occurrence score -2.412; polyphony 0.02; 28 unread tokens left out; annealer on the real text from random keys reached -2.458"}, 
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The sign values were fixed from the Hebrew headwords that stand in clear beside each gloss, through their King James renderings.",
   "contribution": [
+   "transcription",
    "key recovered",
    "catalogue correction"
   ],
-  "class": "read in part",
-  "key": "partial",
-  "fraction_read": 0.56,
+  "class": "read",
+  "key": "recovered",
+  "fraction_read": 0.985,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_leaf4.md: 62 of 110 words of the left page of leaf 4, with [...] and [?word] counted as unread; the other 33 leaves of the lexicon are not in the figure",
-  "verification": [
-   "historical consistency"
-  ],
-  "notes": "In progress. The figure covers one page of about seventy. Leaves 5-36 are not transcribed and nothing outside the session blocks them.",
+  "fraction_read_source": "lexicon.tsv: 6,356 of 6,454 words; 7 unread, 52 probable and 39 corrected words count as holes. Points for the article a are not counted.",
+  "verification": ["matched control", "statistical test", "historical consistency"],
+  "notes": "All pages read by one model, Claude. No person has yet compared the reading with the manuscript.",
   "gaps": [
    {
-    "item": "leaves 5-6 (FL79716126, FL79716127), transcribed in tr/, not decoded or counted",
-    "blocker": "open-codes",
-    "detail": "137 rows, 23 sure, 75 likely, 39 doubtful; a/i and u/v/w not separated."
-   },
-   {
-    "item": "leaves 7-10 (FL79716128-131)",
+    "item": "7 unread words",
     "blocker": "illegible",
-    "detail": "Two first-pass transcriptions had every row doubtful: taped patch, show-through, fast cursive."
+    "detail": "Blots, wet-ink offset, half-erased or unfinished words; one with clear letters and no sense."
    },
    {
-    "item": "leaves 11-36 (FL79716132-161)",
-    "blocker": "not-attempted",
-    "detail": "No transcription."
-   },
-   {
-    "item": "leaf 4, left page, 35 unread and 13 doubtful words of 110",
+    "item": "52 probable words, marked [?...]",
     "blocker": "open-codes",
-    "detail": "Signs are clear; the a/i, u/v/w and s/t groups leave several words open."
+    "detail": "Letters smudged, abbreviated, or not quite spelling the word the sense wants."
    },
    {
-    "item": "leaf 37, about 21 of 30 entries",
-    "blocker": "open-codes",
-    "detail": "Looked at, not read."
-   },
-   {
-    "item": "index, paragraphs gimel to tav and the closing line",
-    "blocker": "not-attempted",
-    "detail": "System established on the first groups of alef and bet only."
-   },
-   {
-    "item": "letters j, q, x, z",
-    "blocker": "open-codes",
-    "detail": "Not met in the words read."
+    "item": "2 glosses rubbed out by the writer (23v 19 and 31)",
+    "blocker": "illegible",
+    "detail": "Only traces are left."
    }
   ],
   "texts": [
    {
-    "doc": "leaf4-left",
-    "label": "Leaf 4, left page: אב to אוי",
-    "decryption": [
-     "reading_leaf4.md"
+    "doc": "lexicon",
+    "label": "The lexicon, leaves 4 to 37",
+    "transcription": [
+     "lexicon.tsv"
     ],
-    "state": "not prose",
-    "summary": "The first page of the lexicon: 35 lines of English glosses for Hebrew headwords from אב (father) to אוי (ah, woe, alas), in the wording of the King James Bible."
-   },
-   {
-    "doc": "leaf37",
-    "label": "Leaf 37: addenda, entries read",
     "decryption": [
-     "reading_leaf37.md"
+     "signs.txt"
     ],
-    "state": "not prose",
-    "summary": "Nine confirmed entries of the addenda page, among them חרול nettle, זלזל sprig, יאת to appertain and אלמגים almug tree."
+    "reading": [
+     "reading.md"
+    ],
+    "language": "en",
+    "state": "read",
+    "read_share": 0.985,
+    "cipher_words": 6454,
+    "holes": 98,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (claude-opus-5-6), the model that made the reading; not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-26",
+     "note": "Dictionary glosses, not sentences: each line was read as the gloss of its headword and compared with the matching entry in Robertson. Holes are scattered."
+    },
+    "summary": "A Hebrew-English lexicon of the Bible: 2,344 headwords from אב (a father) to תתח, with short English glosses, and 23 further entries on leaf 37. It is a shortened copy of William Robertson's seventeenth-century Hebrew lexicon, in older English spelling."
    }
   ],
-  "key_file": "key.md"
+  "key_file": "key.tsv",
+  "key_evidence": "Held-out test v1 on four pages (0.6741 against 0.0350). On those pages 63% of the longer words that the frozen key gives stand in Robertson's entry for the line, against 0.4% for shifted entries; Robertson was found after the reading was made."
  }
 }

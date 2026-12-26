@@ -1,0 +1,51 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "nliheb2550 v1: four pages transcribed as shapes by readers who were given no letter values, no language and no headwords",
+ "measured_at": "2026-12-26T21:30:38Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "57b2a3921715d3258d5c8a26c69866a7afbf32f85db4e9f1f5d3bee3025b52cb",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "10736d820e3f3dbf353fea23b518519f1799479a13f2761511d21d5af542cfbb",
+  "key_v1.tsv": "51dbf6d9d66384acfa5c95c36a631eacd206d407a89a6d06cc5386c0eb2445a1",
+  "holdout_v1.txt": "8c802641539c5e6a69d4aa8b9bcbc80e8ede9b848d86875cbc376f76bc6e6dd5",
+  "kjv_words_v1.txt": "99bd752c37154b07b550d834717c1f04b003577a461e9efd3160d44723d75989"
+ },
+ "git": {
+  "manifest_commit": "b2d8da3ca7d11f3c73863fca0ec03d26c97ddef4",
+  "manifest_commit_on_remote": [
+   "origin/nliheb2550-finish"
+  ],
+  "issue_comment": null,
+  "rfc3161": null,
+  "head_at_measure": "b2d8da3ca7d11f3c73863fca0ec03d26c97ddef4"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 2314,
+ "coverage": 0.9987,
+ "score": 0.6741,
+ "controls": {
+  "n": 200,
+  "seed": 20261226,
+  "best": 0.035,
+  "p95": 0.022,
+  "mean": 0.009,
+  "sd": 0.0068,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 98.41,
+ "criterion": {
+  "threshold": 0.5,
+  "margin": 0.3,
+  "bar": 0.5
+ },
+ "verdict": "VALIDATED"
+}
