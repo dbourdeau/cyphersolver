@@ -2,7 +2,7 @@
 
 Goal: unsolved ciphertext in Einsiedeln (Stiftsbibliothek and Klosterarchiv), oldest sources first. Claude session, model
 claude-opus-5-6. Two rows in `candidates.json`, one key lead in `key_leads.json`; merged as leads 12331 (Cod. 186) and 12332 (Cod. 298). Vetted
-the same day (`vetting_2026-12-26_einsiedeln`): 12331 is a catalogue entry, 12332 stays a lead. A second pass the same day (below) found no further row.
+the same day (`vetting_2026-12-26_einsiedeln`): 12331 is a catalogue entry, 12332 stays a lead. A second and a third pass the same day (below) found no further row.
 
 ## Rows, best first
 1. **Cod. 186 (1129), p. 313**, 10th/11th-c. addition in a Jerome codex. Meier 1899, p. 147: "varia addita sunt partim scriptura
@@ -52,6 +52,31 @@ the same day (`vetting_2026-12-26_einsiedeln`): 12331 is a catalogue entry, 1233
 - **Prior art for Cod. 186:** DECODE 0 rows for "Einsiedeln" and "Einsidlensis"; repo, catalogue and leads: none; web searches (medical catalogues, Tomokiyo, Lasry, HistoCrypt): nothing.
   Beccaria 1956 (inside search) and the CEMLM handlist: not listed. Not read: Wickersheimer 1966, Pertz's Archiv 8, Bruckner *Scriptoria* V.
 
+## Third pass: the likeliest books paged in full
+Every written page viewed at 520 px a page, 15 to a sheet (`allpages.py`), odd spots enlarged (`crops.py`). The books were chosen by content (glosses, computus, medicine,
+recipes, music, added notes) and age. **No new cipher.** Limit: a word or two in the vowel cipher among dense glosses can still be missed at this size.
+
+| Codex | What was seen |
+|---|---|
+| 298, pp. 1-146 | Apart from lead 12332 (p. 1): Greek note signs of the music treatise (p. 131, p. 146), pen trials pp. 3 and 143, number ratios p. 57 |
+| 321, pp. 1-198 | The letter grids are moon and Easter tables. p. 73: a jotted "sol uenus mercurius luna" with two or three unread words, too short to be a lead. p. 131: Bede on finger numbers and letters |
+| 319, pp. 1-300 | p. 63: the GEBIHARDVS grid (above). Its ten letters are all different, so it could serve as a letter-for-number key (G=1, E=2, B=3 ...) or be an unfinished table: not decided, no text using it found (`key_leads.json`). pp. 166-171: Hraban on letters as numbers |
+| 29, pp. 1-239 | pp. 136-140: circles with strange words, catalogued only as "Circuli astrologici". The text beside them ("a Deo regi Salomoni mistica sacramenta ... ad restitutionem memorie") reads as **Ars notoria** figures and prayers: magic names, not a cipher. Identified here from the wording; two web searches found no notice of it, Véronèse's edition was not checked. pp. 110, 113, 119, 124: ornamental drawings |
+| 313, pp. 1-222 | Medical commentary; plain Latin additions p. 222 |
+| 326, ff. 1r-105v | Abbreviation lists ff. 1-10, letters as numbers f. 10; f. 102r the made-up Hebrew prayer of Judas in the Finding of the Cross, a known text |
+| 302, pp. 1-144 | The edited vowel-cipher German glosses (e.g. p. 31, over "inuenit"); other additions plain Latin |
+| 304, pp. 1-233 | Greek-Latin medical word list, Galen, horse medicine |
+| 149, pp. 1-178 | Glossed Boethius with the edited vowel-cipher German glosses; diagrams of the elements and of number ratios pp. 51, 172 |
+| 179, pp. 4-193 | Gregory's letters; Boethius commentary with the edited vowel-cipher German glosses; p. 94 pen trials ("probatio pennae", "probate spiritus si ex Deo") |
+| 199, pp. 1-526 | Canons, lists of bishops, papal letters; from p. 431 sermons, prayers, Pirmin. Pen trials pp. 80, 463, 464 (Virgil, Ecl. 3.57), 480 (faint, not fully read), 481; p. 465 erased |
+| 281, pp. 1-314 | Sermons, Ioca monachorum, penitential with interlinear glosses from p. 271: glosses sampled on five pages, all plain Latin synonyms. Upside-down jottings p. 312, not read in full |
+| 27, ff. 1-140 | Only the known dot-for-vowel words on f. 49r-v (target `einsiedeln27`). Dot groups on ff. 96r and 99r are section dividers. f. 140v: a jotting of a few letters, not read |
+| 172, pp. 1-216 | Isidore with Latin variants, commentary on Donatus. p. 3, foot: a word or two upside down, not read |
+| 339, pp. 1-319 | Priscian with long Greek quotations, Rufinus, Isidore. p. 140: faded capitals, only bits legible, not read. p. 319: the Greek alphabet (above) with Latin pen trials ("ab ascensam ... usque in" and a Greek abbreviation) |
+| 358, pp. 1-270 | Boethius, geometry, arithmetic and music. The sign tables pp. 223-225 and 252 are his Greek note signs. p. 147 Greek decree with a Latin gloss between the lines. p. 270 four Latin verses ("Est homo divisus per quinos denique sensus"). pp. 210, 211: one short upside-down word each, not read |
+
+The German glosses were not collated one by one against Steinmeyer-Sievers.
+
 ## Routes
 - e-codices IIIF works by script (`metadata/iiif/sbe-NNNN/manifest.json`). Keep to about two books per call.
 - vHMML: Cloudflare in the built-in browser, passes in Chrome. ACDH viewer: bot check, use archive.org.
@@ -60,5 +85,5 @@ the same day (`vetting_2026-12-26_einsiedeln`): 12331 is a catalogue entry, 1233
 ## What is left
 - **Order the scan of Cod. 186 p. 313** (and pp. 34-35, 70-71, 171-172, 175-176, 179-180, 183-184, 204-206, the same medical additions).
 - Codd. 501-1318: Lang's catalogue (2009) is in print only and was not reached.
-- The inner leaves of the digitised books (only recipe, charm and note pages named in the catalogues were opened), and every codex not digitised except through Meier.
+- The inner leaves of the other 63 digitised books (16 are paged in full; in the rest only recipe, charm and note pages named in the catalogues were opened), and every codex not digitised except through Meier.
 - The charters themselves: only the regests were searched, no image was opened.

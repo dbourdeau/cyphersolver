@@ -608,5 +608,5 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 
 ## Einsiedeln, Stiftsbibliothek and Klosterarchiv (26 Dec 2026, `sweep_2026-12-26_einsiedeln`)
 
-- **Swept:** Meier 1899 (codd. 1-500), e-codices full text, vHMML, BStK Online, cipher terms in the Klosterarchiv database; all 79 e-codices descriptions, outer leaves of all 79 digitised codices, charter regests. 2 rows: Cod. 186 p. 313 (vowel cipher, three words in print, needs a scan) and Cod. 298 p. 1 (unread line, perhaps a pen trial). Cod. 27 f. 49 is already target `einsiedeln27`.
-- **Still unswept:** codd. 501-1318 (Lang 2009, print only), codices not digitised beyond Meier's notes, inner leaves of the digitised books, the charter images.
+- **Swept:** Meier 1899 (codd. 1-500), e-codices full text, vHMML, BStK Online, cipher terms in the Klosterarchiv database; all 79 e-codices descriptions, outer leaves of all 79 digitised codices, 16 of them paged in full (27, 29, 149, 172, 179, 199, 281, 298, 302, 304, 313, 319, 321, 326, 339, 358), charter regests. 2 rows: Cod. 186 p. 313 (vowel cipher, three words in print, needs a scan) and Cod. 298 p. 1 (unread line, perhaps a pen trial). Cod. 27 f. 49 is already target `einsiedeln27`.
+- **Still unswept:** codd. 501-1318 (Lang 2009, print only), codices not digitised beyond Meier's notes, inner leaves of the other 63 digitised books, the charter images.
