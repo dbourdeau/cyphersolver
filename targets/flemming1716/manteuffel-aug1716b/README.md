@@ -133,6 +133,6 @@ OPEN: the two groups the first copy decides (107, 87) are not in the settled fil
 
 **Key v3 (26 Dec 2026).** The readings were re-made with key v3 (`decryption_v3/`, made by `../scripts/decode.py`; the
 frozen key v1 output stays in `decryption/`), removing only brackets that key v3 explains (`unbracket_v3.py`).
-`python3 count_strict.py` now checks against `decryption_v3/`: 03-0321 144 of 157, 03-0356 106 of 131, 03-0363 43 of 48,
-03-0368 32 of 39, 03-0377 43 of 61 (image alone). With the counting rule of 26 Dec 2026, 10 more words of the first four
-count (NOTES.md of the target, "Key v3 and the counting rule").
+`python3 count_strict.py` now checks against `decryption_v3/` (its word figures are whitespace tokens). By the
+repository's measure (`../scripts/totals.py`): 03-0321 165 of 181, 03-0356 123 of 151, 03-0363 51 of 56, 03-0368 35 of 43
+read from the image alone; 12 more words count under the counting rule of 26 Dec 2026 (`../counting_rule.tsv`).

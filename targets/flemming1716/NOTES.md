@@ -1,23 +1,19 @@
 # flemming1716: Flemming-Manteuffel cipher letters of 1716 (HStA Dresden 10026 Geheimes Kabinett Loc. 00695/03-04)
 
-Status: in progress. Seven cipher letters and enclosures of 1716 from the correspondence of Jacob Heinrich von
-Flemming with Ernst Christoph von Manteuffel, Saxon envoy in Berlin, are read in part with the key slip of 1925 filed
-in the volume ("erschlossen durch Dr. Feldman in Krakau, 1925") and a second alphabet completed here. **The registered
-result is the frozen held-out test of 5 Dec 2026**, timestamped by FreeTSA before it was run: on a copy of Count Loss's
-letter from Copenhagen of 15 Aug 1716 the key gives a strict word cover of **0.915 against a bar of 0.85**, where 1,000
-shuffled keys reach at most 0.733. Six further passages were then decoded with the key unchanged under a protocol
-written before decoding (its order rests on local file times only): five clear the same bar (0.909 to 0.960), and
-**one misses it, 0.849 against 0.85** (Loss to Wackerbarth, 5 Sept 1716), because 20 transcription disagreements were
-left as gaps (25 of the 32 doubtful groups of three passages were later settled on the image by a blind reading
-under a rule written first, 6 Dec 2026; the test figures were not re-scored). Over the eight readings, 769 of 983 cipher words were read strictly (0.782, the figure of 5-11 Dec 2026). **Key v2
-(19 Dec 2026, below) and 36 doubtful groups settled on the decode raise this to 776 of 885 cipher words (0.877)** over the same eight; with the four Manteuffel papers of August
-1716 (03-0321, 03-0356, 03-0363, 03-0368: 288 of 375) **every counted reading together gives 1,064 of 1,260 (0.844)**, by
-`scripts/count.py` with the repository's measure (`research/reading_audit/v10_relabel.py`); the same measure on the
-readings as they stood before gives 555 of 769 (0.722), the difference from 0.782 being the word counts of the older
-measure. Every supplied or corrected letter, guessed word, unvalued code and doubtful group is still a hole. Key v2
-came after every held-out test of 5 Dec 2026; **on 26 Dec 2026 it passed its own frozen held-out test** on a letter transcribed after the freeze (copy of a letter of "170", Wusterhausen, 10 Sept 1716): word cover 0.715 against a bar of 0.65, best of 200 shuffled keys 0.121 (section below). With that letter (171 of 198 words under the counting rule of 26 Dec 2026; 152 from the image alone) every counted reading gives 1,235 of 1,458 (0.847; 1,216, 0.834, from the image alone; the rule is not yet applied to the older readings). Three corrections of the 1925 table (11 null, 19 b, 92 w) then passed their frozen test on the letter of 11 Sept 1716 and are written as `key/key_v3.tsv`; **all counted readings were re-made with key v3 and counted under the rule: 1,804 of 1,996 cipher words (0.904), 1,760 (0.882) from the image alone** (section Key v3 and the counting rule, below). Without the letter of 11 Sept, which tested the corrections: 1,295 of 1,464 (0.885). Further cipher items in both volumes await transcription:
-the archive's image server reset every connection from this session's network (19 Dec 2026), so no image could be
-checked or transcribed this round. No printed reading of these letters was found.
+Status: in progress. Nine cipher letters and enclosures of 1716 from the correspondence of Jacob Heinrich von
+Flemming with Ernst Christoph von Manteuffel, Saxon envoy in Berlin, and with Count Loss in Copenhagen, are read in part
+with the key slip of 1925 filed in the volume ("erschlossen durch Dr. Feldman in Krakau, 1925"), a second alphabet completed
+here, and the later corrections of key v2 and key v3. **Current figures (26 Dec 2026):** every counted reading (fourteen)
+re-made with key v3 gives **2,042 of 2,236 cipher words (0.913) under the counting rule of 26 Dec 2026, 1,996 (0.893) from
+the image alone**; without the letter of 11 Sept 1716, on which the key v3 corrections were tested, 1,496 of 1,667 (0.897)
+(section Key v3 and the counting rule). **Tests:** the frozen held-out test of 5 Dec 2026 (key v1 on a copy of Loss's
+letter of 15 Aug 1716: 0.915 against a bar of 0.85, 1,000 shuffled keys at most 0.733) and five further passages under a
+written protocol (four clear the bar, one misses it, 0.849); and the frozen held-out test of key v2 on 26 Dec 2026 on a
+letter transcribed after the freeze (copy of a letter of "170", Wusterhausen, 10 Sept 1716): 0.715 against 0.65, best of
+200 shuffled keys 0.121. Three corrections of the 1925 table (11 null, 19 b, 92 w) were frozen before the letter of 11 Sept
+1716 was transcribed and passed their test on it (`key/key_v3.tsv`). Earlier figures (769 of 983 on 5-11 Dec, 1,064 of
+1,260 on 19 Dec) took the measure's read words as the total and are superseded. Further cipher items of 695/03-04 are
+held locally and await transcription. No printed reading of these letters was found.
 
 ## Parallel manuscripts, 27 and 28 May 1716
 
@@ -180,15 +176,15 @@ hash, checks the round-1 manifest, and reruns all seven tests: every figure abov
   The heading's four groups were looked up by the session in its head after the freeze; nothing else was decoded first.
 - **Measurement, once** (`tools/holdout/measure.py`, manifest stamped 06:12:54 GMT, `RESULT_v2.json`): share of decoded
   letters covered by lexicon words, 0.7146; 200 keys with the passage's values shuffled: best 0.1206, mean 0.0606
-  (z 34.0); pass mark 0.65 and best control + 0.30: **passed**. On the eight training readings the same measure gave
+  (z 34.0); pass mark 0.65 and best control + 0.30: **passed**. The score uses the tool's default cap of 8 groups per
+  word, which the plan and protocol do not name; without the cap it is 0.7178 (independent recount); the verdict is the same. On the eight training readings the same measure gave
   0.70-0.84 (calibration on training data only, `verification/holdout_v2/calibrate.py`; the key file for the tool is made by `mk_holdout_key.py`), so the letter reads as well as the training letters.
-- **Reading** (`reading/04-0109.md`, made after the measurement): 152 of 198 cipher words by the repository's measure
-  (0.768). Holes: 8 codes with no value (170, 199, 424, 479, 480, 481, 497, 498), 22 words at doubtful groups, and slips.
-  **Under the counting rule of 26 Dec 2026** (a doubtful group counts when the reading that gives the word is in both
+- **Reading** (`reading/04-0109.md`, made after the measurement; key v3 since): 200 of 243 cipher words from the image
+  alone (0.823). Holes: 8 codes with no value (170, 199, 424, 479, 480, 481, 497, 498), words at doubtful groups, and
+  slips. **Under the counting rule of 26 Dec 2026** (a doubtful group counts when the reading that gives the word is in both
   blind readers' shapes, written before decoding, and no other shape fits; key v2 frozen beforehand) 19 more words count:
-  **171 of 198 (0.864)**; from the image alone 152 of 198 (0.768). The table is in `reading/04-0109.md`. Three further
-  words fit only a shape that one reader gave, and t[o]ur and [l]uy are one-stroke readings with no frozen shortlist: they
-  stay holes.
+  **219 of 243 (0.901)**. The table is in `reading/04-0109.md`. Three further words fit only a shape that one reader gave,
+  and t[o]ur and [l]uy are one-stroke readings with no frozen shortlist: they stay holes.
 - **What it says.** The writer hunts with Frederick William I at Königs Wusterhausen and presses him about the raids of the
   Polish confederates on Prussian land. The king has ordered the Dörffling dragoons to double their posts, will not
   "write to that rabble", has had Lölhöffel write to Gniazdowski, and threatens reprisals; he wants the feeding of horses and
@@ -215,9 +211,9 @@ The first three were frozen and stamped (05:24:45 GMT) before the held-out lette
 
 - **The letter** (Loc. 00695/04 files 0117R-0119R, pp. 91-93, "Lettre à [struck word] de 170, ce 11. Sept."): transcribed
   twice blind (2,333 and 2,335 tokens), settled on the image by a third reader who wrote a shortlist for each of the 19
-  groups left doubtful, before decoding. Read with key v2 unchanged (`reading/04-0117.md`): **483 of 526 cipher words from
-  the image alone (0.918); 497 of 526 (0.945) under the counting rule of 26 Dec 2026** (14 doubtful groups whose fitting
-  reading both blind readers gave). With key v3, 503 of 526 (0.956).
+  groups left doubtful, before decoding. Read first with key v2 unchanged (`reading/04-0117.md`): **526 of 569 cipher words from
+  the image alone (0.924); 540 of 569 (0.949) under the counting rule of 26 Dec 2026** (14 doubtful groups whose fitting
+  reading both blind readers gave); with key v3, 532 and 546 of 569 (0.935, 0.960).
 - **What it says.** Ilgen comes with a letter of Frederick William I: the Saxon side has asked for three Prussian regiments
   to cover its frontiers against the Polish confederates. Ilgen asks why Prussia should do it and what it would gain,
   suspects a design to draw Prussia into the war, says the King will not offend the confederates or meddle in Poland
@@ -239,8 +235,8 @@ The first three were frozen and stamped (05:24:45 GMT) before the held-out lette
 - **Re-made with key v3.** `scripts/decode.py` now applies `key/key_v3.tsv` (`--v2`, `--v1` for the older keys);
   `decryption/` holds the v3 output. `scripts/unbracket_v3.py` removed only the brackets that key v3 explains (a stretch of
   plain letters equal to the bracket, an empty stretch for a `[.]`, a code the key names); `scripts/check_reading.py`
-  passes on all ten readings. Two places where 11 stood for a wanted *a* became holes (04-0096 run 5 "[a] ordres",
-  04-0109 run 26), so 11 is not a null everywhere: in a few old places it is "a" or "à" (inferred). The four counted
+  passes on all ten readings. In 04-0096 run 5 key v3 gives "celuy de Riga aux ordres du [287]", and in 04-0109 run 26
+  the last group gives nothing where nothing is wanted; neither needs 11 to be a (independent recount). The four counted
   papers of `manteuffel-aug1716b/` were on key v1; they now have `decryption_v3/` beside the frozen v1 output and were
   re-made the same way (`manteuffel-aug1716b/unbracket_v3.py`, `count_strict.py`), so they gain key v2's codes and
   x/y/z as well as the v3 values.
@@ -248,22 +244,27 @@ The first three were frozen and stamped (05:24:45 GMT) before the held-out lette
   counts when the reading that gives the word is in both blind readers' shapes, written before decoding, and no other shape
   fits. Applied from the raw blind transcriptions (`transcription/raw/`, `manteuffel-aug1716b/transcription/raw/`): in the
   older eight readings one place (03-0390 run 3, A 80 or 800, B 800 or 80: the null 800 gives "de la part"); in
-  manteuffel-aug1716b ten words (03-0321: d'aparences 107, dont 87, est 81; 03-0356: contre 3/5 null, au moins 3/8 null,
-  comme 118, tremblant 61; 03-0363: nous 66, pas 70; 03-0368: nous 64/67); 19 in 04-0109 and 14 in 04-0117 (tables in their
+  manteuffel-aug1716b twelve words (03-0321: d'aparences 107, dont 87, est 81; 03-0356: contre 3/5 null, nos 80, au moins 3/8
+  null, m'eût, comme 118, tremblant 61; 03-0363: nous 66, pas 70; 03-0368: nous 64/67); 19 in 04-0109 and 14 in 04-0117 (tables in their
   readings). Not counted: groups with "?" as a shape, struck or illegible groups, and places where the fitting shape is in
   only one reader's transcription (04-0248 run 13 o; 03-0321 run 2 o; 03-0363 run 5 n). In 03-0356 run 9 the doubt
   settles as t, but *Chat[e]auneuf* still lacks its e.
 
 | texts | key v3, image alone | key v3, under the rule |
 |---|---|---|
-| the older eight (03-0137 to 04-0248) | 784 of 889 | 785 of 889 (0.883) |
-| manteuffel-aug1716b, four papers | 325 of 375 | 335 of 375 (0.893) |
-| 10 Sept 1716 (04-0109, held-out letter of key v2) | 156 of 200 | 175 of 200 (0.875) |
-| 11 Sept 1716 (04-0117, test letter of the v3 corrections) | 495 of 532 | 509 of 532 (0.957) |
-| **all fourteen** | **1,760 of 1,996 (0.882)** | **1,804 of 1,996 (0.904)** |
+| the older eight (03-0137 to 04-0248) | 890 of 993 | 891 of 993 (0.897) |
+| manteuffel-aug1716b, four papers | 374 of 431 | 386 of 431 (0.896) |
+| 10 Sept 1716 (04-0109, held-out letter of key v2) | 200 of 243 | 219 of 243 (0.901) |
+| 11 Sept 1716 (04-0117, test letter of the v3 corrections) | 532 of 569 | 546 of 569 (0.960) |
+| **all fourteen** | **1,996 of 2,236 (0.893)** | **2,042 of 2,236 (0.913)** |
 
-  The letter of 11 Sept tested the corrections, so under key v2 it is also given: 483 of 526 image alone, 497 of 526 under
-  the rule (0.945). Repository measure; word totals differ by a few between keys because the measure splits bracketed words.
+  The letter of 11 Sept tested the corrections, so it is also given under key v2: 526 of 569 image alone, 540 under the
+  rule (0.949). `python scripts/totals.py` prints the table (the words counted under the rule are listed in
+  `counting_rule.tsv`). Repository measure (`research/reading_audit/v10_relabel.py`): its `words` are the words read, and a text has
+  words + holes cipher words. **Correction:** the figures given before 26 Dec 2026, and for a few hours on that day, took
+  `words` as the total and so subtracted each hole twice (an independent recount found it); the four papers of
+  manteuffel-aug1716b were counted by whitespace tokens and their readings now declare the cipher markup.
+
 
 ## The reading
 
@@ -336,16 +337,16 @@ What the letters say, in brief:
 
 ## Remaining gaps
 
-- Other cipher items of Loc. 00695/03-04 (695/04 files 0103-0108 and 0111R-0142, Sept 1716, the German papers of 695/03 files 0365-0367, 0370-0376 and 0378R-0379) - blocker: workable; key v2 reads every item tried and the images are now held locally; transcription is the only cost. The letters of 10 and 11 Sept (0109R-0111L, 0117R-0119R) are read (04-0109, 04-0117).
-- The letter of 10 Sept 1716 (04-0109): 8 codes with no value, 31 doubtful groups (most under later pen lines; 22 of the words they affect are settled by context, not counted) and a few slips - blocker: no-key-material for the codes; illegible for the groups under the lines
+- Other cipher items of Loc. 00695/03-04 (695/04 files 0103-0108, 0111R-0116 and 0120-0142, Sept 1716; the German papers of 695/03 files 0365-0367, 0370-0376 and 0378R-0379) - blocker: workable; key v3 reads every item tried and the images are held locally; transcription is the only cost. The letters of 10 and 11 Sept (0109R-0111L, 0117R-0119R) are read (04-0109, 04-0117).
+- The letters of 10 and 11 Sept 1716: 8 and 3 codes with no value; doubtful groups not counted under the counting rule (12 in 04-0109, most under later pen lines, 5 in 04-0117) - blocker: no-key-material for the codes; illegible for the groups, or the fitting shape is in only one blind reader's transcription; a better image would settle them.
 - The rest of the 7 June 1716 enclosures (files 0146, 0148-0149) and files 0392-0396 after the 29 Aug Duplicat - blocker: workable; same key, same image block (19 Dec 2026). The Duplicat's files 0387-0389 hold the body of the 29 Aug letter read from the original in `manteuffel-aug1716b/` (03-0356); they were not transcribed.
 - 48 = k and 93-95 = w, proposed with key v3, not met in a newly transcribed letter - blocker: workable; test them on the next letters of 695/04.
 - Name codes with no value: in the eight readings 135, 159, 175, 176, 177, 207, 214, 215, 226, 280, 287 and 488 (12 codes, 18 occurrences; 177 the Emperor and 214 Sweden are contextual guesses); in the other papers of this folder also 143, 150, 162, 167, 168, 169, 194, 200, 283, 284, 365, 424, 445, 449, 474, 480, 481 and 485 - blocker: no-key-material; the 1925 slip names five codes, DECODE 7854-7856 are other tables, and no clear copy of the passages that use them has been found.
-- About 70 words of the eight readings where the key gives a wrong or missing letter for a group read with certainty (Meklen[b]urg for c, app[r]ouve for q, the clerk's omissions in ma[l]gré, Vi[r]mond) - blocker: workable; each group can be looked at again on the image to tell a misreading here from the clerk's slip (key v1/v2 is a 1925 reconstruction, so the one-digit rule does not apply).
-- 9 doubtful groups left after the image checks and the decode (03-0139 run 3 {31|?} and run 4 {46-struck}, 03-0147 runs 9 and 12 {?}, 03-0331 runs 8 and 10 {?}, 03-0390 run 3 {80|800}, 04-0096 run 5 {120|129}, 04-0248 run 13 {68|66|60}) - blocker: illegible; blots or overwriting, or the blind reader disagreed with both transcriptions, and neither alternative gives a word.
+- About 60 words of the older readings where the key gives a wrong or missing letter for a group read with certainty (app[r]ouve for q, the clerk's omissions in ma[l]gré, Vi[r]mond) - blocker: open-codes; the pattern that a wrong key value would explain was found and corrected (key v3: 11 null, 19 b, 92 w; 48 k and 93-95 w proposed); the rest are scattered and look like clerk's slips (each could still be looked at on the image).
+- 8 doubtful groups of the older readings left after the image checks (03-0139 run 3 {31|?} and run 4 {46-struck}, 03-0147 runs 9 and 12 {?}, 03-0331 runs 8 and 10 {?}, 04-0096 run 5 {120|129}, 04-0248 run 13 {68|66|60}, where only one reader gave 66); 03-0390 run 3 {80|800} counts under the counting rule - blocker: illegible; blots or overwriting, or the shape that fits is in only one reader's transcription.
 - The readings in `may/`, `july/`, `september/`, `loss-aug1716/`, `manteuffel-aug1716/` and `loss-25aug1716/` are not re-read with key v3 and not counted on the read bar (the four counted papers of `manteuffel-aug1716b/` were re-made with key v3 on 26 Dec 2026; 03-0377 stays decoded, not read) - blocker: workable; their frozen decryptions are kept as they are; a v3 decryption beside each and a count are the next step.
 - Two groups of the 20 Aug Duplicat left open in `manteuffel-aug1716b/` (run 4 {107|102}, run 8 {87|82}) that its first copy (files 0295-0302, transcribed once, blind) gives as 107 and 87 - blocker: illegible; listed, not applied, because the settled file was frozen before the collation.
-- 26 groups of the five papers of `manteuffel-aug1716b/` left open after settlement on the image (23 where the two readers disagreed, 3 that both marked doubtful), and 2 illegible under later strokes (`manteuffel-aug1716b/transcription/settlement/decisions.tsv`) - blocker: illegible; most lie under the later pen strokes and bars or are overwritten.
+- 26 groups of the five papers of `manteuffel-aug1716b/` left open after settlement on the image (23 where the two readers disagreed, 3 that both marked doubtful), and 2 illegible under later strokes (`manteuffel-aug1716b/transcription/settlement/decisions.tsv`) - blocker: illegible; most lie under the later pen strokes and bars or are overwritten. (12 of the words they affect in the four counted papers count under the counting rule of 26 Dec 2026; NOTES section Key v3 and the counting rule)
 
 Not a gap of this target: the Loc. 00695/05 (Dec 1716-Jan 1717) items of "131" are not in key v1. Andrew Beling (PR
 #1618) found them in DECODE key R5075 with its struck-number cancel rule; split at review into `targets/kirchmann1717`.
