@@ -15,22 +15,22 @@
 10: md=mensis_december h=horas x=x s=signum kprc? qiunc? ic? es? sl? qnus? qd? es? e? d? gnuum=genuum
 11: mi=mensis_ianuarius h=horas ix=ix s=signum aq=aquarii eg? ipr? ic? unt? ue? emd? ussa? eurla? qnus?
 12: mf=mensis_februarius h=horas x=x ps=pisces qnus? qd? ic? es? emd? pd=pedes e=et plne=plantae
-## characters (117r, lines 13-17): one word for each of 30 moons, probably of the child born on it
-13: L=luna p=prima iu? is? fl? L=luna t=tertia anmi? L=luna q=quarta fr? L=luna q=quinta ifms~infirmus L=luna s=sexta adcs? L=luna s=septima prd~prudens L=luna o=octaua ignt?
-14: ingrami? L=luna d=decima ngl~neglegens L=luna u=undecima amb? L=luna d=duodecima bnama? L=luna t=tertiadecima ncs? L=luna q=quartadecima mrct~mercator L=luna q=quintadecima pridi?
-15: L=luna sd=sextadecima spt? L=luna spt=septimadecima eri? L=luna otd=octauadecima iuc~iucundus L=luna nd=nonadecima fd~fidelis L=luna uc=uicesima agrcl~agricola L=luna ucp=uicesima_prima
-16: iuci? L=luna ucs=uicesima_secunda mnd~mundus L=luna uct=uicesima_tertia pplr~popularis L=luna ucq=uicesima_quarta pqns? L=luna ucq=uicesima_quinta cptl? L=luna ucs=uicesima_sexta mmnti?
-17: L=luna ucsp=uicesima_septima prd~prudens L=luna uco=uicesima_octaua crdns~credens lpi? L=luna ucn=uicesima_nona erdt~eruditus emmi? L=luna tc=tricesima flc?
-## dreams (117r, lines 18-26): the dream lunar of Cambridge, CCCC 391
-moon1: L=luna p=prima qq=quicquid u=uideris i=in g=gaudium cur=conuertitur nh? db? s? nb~nec_bonum nm~nec_malum
+## characters (117r, lines 13-17): one word for each of 30 moons, from the "puer natus" clauses of the collective lunar
+13: L=luna p=prima iu=inlustris L=luna s=secunda fl~felix L=luna t=tertia anm~animosus L=luna q=quarta fr=fornicator L=luna q=quinta ifms? L=luna s=sexta ad~audax L=luna s=septima prd=prudens L=luna o=octaua ignt=ignotus
+14: L=luna n=nona gran~granosus L=luna d=decima ngl=neglegens L=luna u=undecima amb=amicabilis L=luna d=duodecima bn=bonus ama=amabilis L=luna t=tertiadecima ncs? L=luna q=quartadecima mrct=mercator L=luna q=quintadecima pricl~periculosus
+15: L=luna sd=sextadecima spt~hospitalis L=luna spt=septimadecima peri~periculosus L=luna otd=octauadecima iuc=inuictus L=luna nd=nonadecima fd=fidelis L=luna uc=uicesima agrcl=agricola L=luna ucp=uicesima_prima
+16: iuci? L=luna ucs=uicesima_secunda mnd=mendicus L=luna uct=uicesima_tertia pplr=popularis L=luna ucq=uicesima_quarta pgns~pugnans L=luna ucq=uicesima_quinta cpd~cupidus L=luna ucs=uicesima_sexta mmnt~momentosus
+17: L=luna ucsp=uicesima_septima prd=prudens L=luna uco=uicesima_octaua crdls~credulus lpi? L=luna ucn=uicesima_nona erdt=eruditus emn~eminens L=luna tc=tricesima flc=felicissimus
+## dreams (117r, lines 18-26): CCCC 391, and the dream clauses of the collective lunar (Tiberius A.iii, Sloane 475)
+moon1: L=luna p=prima qq=quicquid u=uideris i=in g=gaudium cur=conuertitur nh=nihil db=dubius s=sis nb=neque_bonum nm=neque_malum
 moon2-3: L=luna s=secunda e=et t=tertia nl=nullum ef=effectum ho? ni=nec_in an=animo pon=ponas nb~nec_bonum nm~nec_malum
-moon4-5: L=luna q=quarta et=et q=quinta ef=effectum h=habent s=sed nh=nihil nc=nocent spm? er? md? e? ac? h?
-moon6: L=luna s=sexta qq=quicquid u=uideris crt=certissimum er~erit cui? eo? inc? oso? to=tuo eao? npr?
+moon4-5: L=luna q=quarta et=et q=quinta ef=effectum h=habent s=sed nh=nihil nc=nocent spm~suspensum er~erit md? e? ac? h?
+moon6: L=luna s=sexta qq=quicquid u=uideris crt=certissimum er=erit cu~cautus eo=esto in=in coso=consilio to=tuo eao=et_alio npr=ne_prodas
 moon7: L=luna sp=septima qq=quicquid ud=uideris crt=certissimum e=est mt? est? fr? t?
 moon8-9: et=et n=nona c=cito f=fiet qq=quicquid ud=uideris or? m?
 moon10: L=luna d=decima un~uanum e~est qq=quicquid ud=uideris
-moon11: L=luna ud=undecima intr=intra d=dies uii=uii f=fiet s=somnium t=tuum c? e?
-moon12: L=luna dd=duodecima qq=quicquid ud=uideris c=certissimum e=esse s=scias c=caue e?
+moon11: L=luna ud=undecima intr=intra d=dies uii=uii f=fiet s=somnium t=tuum c=cautus e=esto
+moon12: L=luna dd=duodecima qq=quicquid ud=uideris c=certum e=erit sc=securus e=esto
 moon13: L=luna td=tertiadecima i=intra d=dies uiiii=uiiii f=fiet s=somnium t=tuum
 moon14-15: L=luna qd=quartadecima et=et qd=quintadecima ef=effectum h=habent et=et br=breui tmpr=tempore
 moon16: L=luna sd=sextadecima pt=post ml=multum t=tempus f=fiet s=somnium e~et d=dolus e=erit
@@ -39,9 +39,9 @@ moon18-19: L=luna otd=octauadecima et=et nd=nonadecima i=intra d=dies x=x f=fiet
 moon20-21: L=luna uc=uicesima et=et ucp=uicesima_prima nl=nihil cg=cogites ns? q=quod u=uideris
 moon22: q=quod u=uideris c=certissimum e=est
 moon23-24: L=luna uct=uicesima_tertia et=et ucq=uicesima_quarta un=uanissimum e=est ni~nec_in am~animo p~ponas q~quod u~uideris irs? e?
-moon25-26: L=luna ucq=uicesima_quinta et=et ucs=uicesima_sexta p? h? pc? uig? q=quod u=uideris i=intra d=dies uiiii=uiiii f=fiet
-moon27-29: L=luna ucsp=uicesima_septima et=et uco=uicesima_octaua ef=effectum h=habent n=non n=nocent es? ac? ft? e?
-moon30: L=luna tc=tricesima i=in tri=triduum f=fiet som=somnium q~quod u~uideris caue=caue age~age
+moon25-26: L=luna ucq=uicesima_quinta et=et ucs=uicesima_sexta p=per h=homines pe~peregrinos iug~iniunguntur q=quod u=uideris i=intra d=dies uiiii=uiiii f=fiet
+moon27-29: L=luna ucsp=uicesima_septima et=et uco=uicesima_octaua ef=effectum h=habent n=non n=nocent es=et_scias ac=actum ft=futurum e=esse
+moon30: L=luna tc=tricesima i=in tri=triduum f=fiet som=somnium q~quod u~uideris cau=caute age=agendum
 ## formula A (117v, lines 1-14): letter asking for prayers
 1: almfc=almificus ae=atque sms=summus clst=celestis ds=deus i=in scre=sacre rlgn=religionis uuilts? crds? acnu? plrm?
 2: ad=ad irdgn? pr? x? dmnc~dominicum grg~gregem ole? p? l? t? xuls? ansmu? fmlrum~famulorum x~xristi trnl~eternalem frltsa? ae?

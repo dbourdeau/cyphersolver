@@ -21,7 +21,7 @@ could not be opened. It is the first thing to check for every row.
 
 | # | Page | Outcome |
 |---|---|---|
-| 4 | Reg. lat. 314 | **Dream lunar read** against the edited text of Cambridge, Corpus Christi College 391; the month notes are a zodiac-man text; the list above the lunar gives one word for each moon. Charter and most of the two formulas still unread. Now `targets/reglat314/` |
+| 4 | Reg. lat. 314 | **Dream list and character list read** against edited texts (Cambridge, CCCC 391, and the collective lunar of Tiberius A.iii and Sloane 475); the month notes are a zodiac-man text. Charter and most of the two formulas still unread; no source for them in 9.8 million words of printed letters and formulas. Now `targets/reglat314/` |
 | 5 | Pal. lat. 216 | Prior reading found: W. Levison in Krusch's edition of the *Vita Landiberti*, MGH SS rer. Merov. VI (1913) p. 312, "+ Ego enhm(?) in dei nomen", last word unread. Nothing to add but the place of a name; the line ends are in the binding |
 | 7 | Weiss. 14 | Red signs look like Greek minuscule letters (delta, iota, rho, sigma), which supports `?udinfridus`. The first sign looks like eta, so *Hudinfridus* is my proposal. No such name in the Weissenburg charters (Zeuss), the Weissenburg list in the *Libri confraternitatum*, or Förstemann |
 | 3 | Sang. 270 | Steffens (pl. 53, French edition) calls it a writing exercise in another hand. Proposal: *... et dilectio assidue sit inter me uosque*, with c/e and u/n confused. Not a cipher |

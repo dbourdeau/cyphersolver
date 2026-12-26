@@ -11,25 +11,26 @@ named the parts and resolved the opening of one formula. He was not sure that se
 | Part | Place | State |
 |---|---|---|
 | Months | 117r, lines 1-12 | Month, hours of daylight and sign read; **a zodiac-man text**: each sign ends with its part of the body. The words between are unread |
-| Characters | 117r, lines 13-17 | One word for each of 30 moons, probably the character of a child born on it. 12 of 33 words have a proposed reading (*mercator*, *agricola*, *eruditus* ...); none is checked against a parallel |
-| Dreams | 117r, lines 18-26 | **Read against a known text**: the dream lunar of Cambridge, Corpus Christi College 391, moon by moon |
+| Characters | 117r, lines 13-17 | **Read against a known text**: one word for the boy born on each moon, from the *puer natus* clauses of the collective lunar. Moons 5, 13 and 21 still open |
+| Dreams | 117r, lines 18-26 | **Read against known texts**: the dream lunar of Cambridge, CCCC 391, and the dream clauses of the same collective lunar |
 | Charter | 117r, foot | Not read; badly rubbed. Opens *In nomine sancte ...* |
 | Formula A | 117v, lines 1-14 | Letter asking for prayers. Some clauses proposed |
 | Formula B | 117v, lines 15-22 | Thanks for an ornate letter. Some clauses proposed |
 
 `python check_reading.py` counts `reading.txt` token by token (charter not included). Moon numbers and hours count as tokens, so
-the share for the first three parts is higher than the share of their real words.
+the share for the first three parts is higher than the share of their real words: of the 33 character words, 17 are supported,
+12 proposed and 4 unread.
 
     section      supported proposed unread  share supported / with proposals
     months              62        7    121  33% / 36%  of 190
-    characters          56       12     21  63% / 76%  of 89
-    dreams             146       16     36  74% / 82%  of 198
+    characters          77       12      4  83% / 96%  of 93
+    dreams             166       17     14  84% / 93%  of 197
     formula A           13       43    139  7% / 29%  of 195
     formula B            0       46     63  0% / 42%  of 109
-    all                277      124    380  35% / 51%  of 781
+    all                318      125    341  41% / 57%  of 784
 
 - **Supported** (`=`): given by a parallel text, a fixed list (months, signs, moon numbers) or a set phrase.
-- **Proposed** (`~`): fits the letters and the context, nothing more. Not a reading.
+- **Proposed** (`~`): fits the letters and the context only, or fits a parallel after a letter was corrected with the parallel in view.
 
 ## The dream lunar
 
@@ -51,6 +52,31 @@ pp. 718-720. Examples:
 - **Independence.** The letters of moons 1 to 5 were transcribed and committed (3232cc2fbb4) before the edition was opened, with one
   letter different (`nb ef`, now `nl ef`). The rest were transcribed or re-read with the edition known, so the score is not blind.
 - **It is not the same copy.** Moon 10 differs, moons 27-29 are grouped where CCCC 391 has 27-28, and the leaf has no psalm verses.
+
+## The collective lunar: characters and the rest of the dreams
+
+The second parallel is the collective lunar edited in the same thesis as 9.1/1 (London, Cotton Tiberius A.iii) and 9.1/3 (Sloane 475).
+For each moon it says what to do, what a boy and a girl born on it will be like, how the sick will fare, and what dreams mean. The leaf
+has the boy's character and the dream as two separate lists.
+
+| Moon | Leaf, characters | Edition | Moon | Leaf, dreams | Edition |
+|---|---|---|---|---|---|
+| 8 | `ignt` | ignotus | 1 | `nh db s nb nm` | nihil dubius sis quia neque bonum neque malum erit |
+| 10 | `ngl` | neglegens | 6 | `cu eo in coso to eao npr` | cautus esto utere consilio tuo & alio eum ne prodas |
+| 12 | `bn ama` | bonus amabilis | 11 | `c e` | cautus esto |
+| 14 | `mrct` | mercator | 12 | `c e sc e` | certum securus esto |
+| 20 | `agrcl` | agricola | 25 | `p h pe iug` | per omines peregrinos iniunguntur |
+| 23 | `pplr` | popularis | 27 | `es ac ft e` | & scias eum actum esse futurum |
+| 30 | `flc` | felicissimus | 30 | `cau age` | caute agendum est |
+
+- **Check.** `char_check.py` uses the letters exactly as committed in 052063bacf8, before this parallel was known. 15 of 28 moons fit the
+  edition strictly. With the moons shuffled the mean is 0.9 and the best of 100,000 is 7.
+- **Letters corrected with the edition known** are marked `~` in `reading.txt` (for example moon 24, committed as `pqns`, now `pgns` pugnans;
+  moon 25 `cptl`, now `cpd` cupidus). They are not independent evidence.
+- **Moon 9** reads `gran.`. Both manuscripts of the edition have *granosus*, a copying error for *gratiosus*. If the leaf has it too, it
+  shares their error; the letters after *n* are not certain.
+- An earlier note here said the birth lunars in Chardonnens were a different text. That was true of his separate birth lunars (9.2.2), and I
+  had not compared the collective ones.
 
 ## How letters are dropped
 
@@ -79,13 +105,14 @@ Not verified by any parallel. `...` marks what is skipped.
 ## Remaining gaps
 
 - Month notes, the words between sign and body part: `workable`, no parallel text found yet.
-- Character list, 21 of the 33 words: `workable`, needs a birth lunar in single words.
+- Character list, moons 5, 13 and 21 and `lpi` in moon 28: `workable`, other copies of the collective lunar may have the words.
+- Dreams, 14 tokens (moons 2-5, 7-9, 20-21, 23-24): `workable`, the same.
 - Formulas A and B, most words: `workable`, need a parallel in a Carolingian letter collection.
 - Charter at the foot of f. 117r: `illegible` on the normal and ultraviolet images.
 
 ## Escalation
 
-- Siblings: Cambridge 391 used. Other dream and birth lunars not searched one by one (Svenberg, Weisser).
+- Siblings: Cambridge 391, Tiberius A.iii and Sloane 475 used. Continental copies not searched (Svenberg 1936 and 1963, Weisser 1982).
 - Clear pages: the Festus glosses on f. 117v are plain Latin and unrelated. Ff. 116 and 118 not viewed.
 - Print: Bischoff 1954 read; Bischoff 1981, Wilmart and Bethmann not opened.
 
@@ -93,15 +120,28 @@ Not verified by any parallel. `...` marks what is skipped.
 
 - Substitution and next-letter methods: not applicable, letters are missing and not changed.
 - Web searches for *almificus atque summus*, for the month text and for the character list: no source found (26 Dec 2026).
-- The birth lunars in Chardonnens 9.2.2 against the character list: a different text (*Luna iii infirmus erit* there, moon 5 here).
+- **Formulas A and B in printed collections: no source found.** `skeleton_search.py` was run on 33 texts, 9.8 million words of
+  archive.org OCR and openMGH files:
+  - Rozière, *Recueil général des formules*, part 2 (letters and church formulas), and his *Formules inédites* from St. Gallen; the *Formelbuch* of
+    Salomo III of Constance;
+  - MGH *Epistolae* II (Gregory), IV (Alcuin and others), V, VII and VIII; Lupus of Ferrières (Paris edition);
+  - Migne PL 88, 89, 96, 98, 99, 106, 112, 119, 121, 124, 126 and 129; openMGH Fortunatus, Symmachus, Avitus, Ennodius, Sidonius, Cassiodorus,
+    Dracontius and Eugenius, Aldhelm, and three volumes of Merovingian lives.
+  - Best scores: A 38, B 39. The same letters in shuffled order reach 41 and 37. B's best is a letter of recommendation in Salomo's book that
+    shares only *redolentium ... flagrantissimorum aromatum*: chance.
+  - The search does find what is there: it scores 220 on the dream lunar, and finds 10 of 10 test passages of 100 words even with 60% of the
+    tokens misread. The test drops letters as the lunar does; formula B may drop more.
+- Charter: 86 rough tokens against Rozière part 2, Salomo's book, *Leechdoms* III and Chardonnens: 44, shuffled 43. Nothing.
+- Months against *Leechdoms* III and Chardonnens: 58, shuffled 55. Nothing.
 - A word-by-word expansion of all of A and B by a language model was not attempted: without a parallel it could not be checked.
 
 ## Next
 
 1. Wilmart, *Codices Reginenses Latini* II 190, and Bethmann, *Archiv* 12, 274: may print more. Not opened.
 2. Bischoff, *Mittelalterliche Studien* III (1981) 120-148, for additions to no. 7. Not opened.
-3. Svenberg 1936 and Weisser 1982 for a birth lunar in single words and a closer dream lunar.
-4. Carolingian letter collections (MGH Epistolae, Formulae) for *gemmis ... insertam*, *apicibus decoratam*.
+3. Svenberg 1936 and 1963 and Weisser 1982 for a copy of the collective lunar closer to the leaf.
+4. For the formulas: Zeumer's *Formulae* (MGH), Rozière part 1 and *Epistolae* III and VI were not available as text and are the first to try,
+   with `python skeleton_search.py A <text>` and `B`.
 5. Ff. 116r-v and 118r-v on DigiVatLib have special images: check for more of the same hand.
 
 ## Images
