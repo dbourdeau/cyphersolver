@@ -55,3 +55,18 @@ Scope: a picture detector run on 398,072 stored page images of the BnF's Arabic 
 - M. Mohammadi Fesharaki and M. Shirani, "Khatt-e mo'amma" (Univ. of Isfahan, 1390/2011, rpll.ui.ac.ir/article_19305.html): names shajari, mushajjar, sarwak, sarwi, nakhli; "one of the most used" secret scripts; mim = three right (abjad, hawwaz,
   hutti), three left; the parties may swap the sides. Note 10 quotes, through Kasa'i ("Khatt-e shajari", 1387/2008, not seen), a claim by Hushang Javid about old inscriptions and carpets. Untested here.
 - P. Casanova, "Alphabets magiques arabes", JA July-Sept 1921, 37-55: read for the work on Arabe 2676 and 2703 (see `targets/arabe2703/NOTES.md`); second part (JA 1922): first half read, the rest searched as machine-made text, nothing on trees.
+
+## Greek origin (checked 25 Dec 2026)
+Model readings; no reader of Greek or Arabic has checked them. Verdict: not confirmed, not ruled out.
+- Polybius 10.45-47 (English, LacusCurtius): five groups of up to five letters; left torches = group, right = place. Devised by Cleoxenus and Democleitus, "perfected by myself".
+- Kestoi, under the name of Julius Africanus: Greek and German in Riepl 1913, pp. 107-108 (page images read). Left alpha-theta, middle iota-pi, right rho-omega; raises = place in the range. The Romans do it.
+  Against the number rule with 24 letters: 21 of 24 counts agree; zeta, eta, theta are 6, 7, 8 against 7, 8, 9 (the text does not say if stigma was counted). An earlier count of "27 of 27" came from misread machine text (iota-koppa, rho-sampi) and is wrong.
+  Riepl p. 107 n. 1 reports Koechly and Ruestow: good source, probably a considerably later writer; he leaves it open himself. Pp. 109, 111: he doubts either system was ever really used.
+- Gardthausen, Griechische Palaeographie II (2nd ed.), 298-319: machine text searched for branch, tree, rune, stroke, dot: no branch signs. He cites Montfaucon pp. 375-376 for unread signs in Greek magical manuscripts. Not looked at.
+- Fihrist (OpenITI, Shamela0007642): Greek scripts partly from a Greek informant; samiya shorthand, learned by kings and leading secretaries, kept from others; no tree script. Mushajjar of books: Quwayra's commentaries on Aristotle's logic, a book on fevers, al-Razi's medical handbook, summaries of the Categories.
+- Dioscorides: Vienna codex, c. 512, Greek uncials (Wikipedia). Burton p. 29: perhaps the Arabic version was in the cryptogram and credited to the author by confusion.
+- The last two abjad words hold the six added Arabic letters. Burton's no. IV (Hums) has only the 22 older Semitic letters.
+- Not seen: Toral-Niehoff and Sundermeyer on the Shawq (2018), only summaries. Arabic versions of the two Greek passages: one search, nothing.
+- Fihrist, alchemy section (after Ibn Wahshiyya's books): Ibn al-Nadim read, in Ibn Wahshiyya's hand, the scripts used for books of alchemy and magic, and the same scripts in the hand of Ibn al-Kufi. Letters named: al-Faqitus, al-Musnad, al-'Anbath. No tree script. He adds that such writings
+  may be in the language of the people concerned, or may be ciphers (tarajim) that lead to Arabic. The shapes are not in the electronic text.
+- Fihrist: Muhammad b. Habib also has a Kitab al-Mushajjar (genealogy and history), against tying the word only to philosophers.
