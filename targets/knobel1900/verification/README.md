@@ -13,6 +13,10 @@ Transcription, protocol and key were written down and hashed on our machine befo
 
 The four misses are not wrong values. *Gouvernement* was missing from the machine-read text of the book and is there on the page image. *V. E.* is printed so in the book, and our comparison rule did not foresee it. *Accuser réception* was missed because the Google scan repeats two pages, which had put our count of the first eleven pages out by two. *Li Hung Chang* is on a blank line. The final key has the count corrected; that correction was made after the test.
 
+**1b. The hidden part of a draft (added later the same day).** On scan 110 a telegraph form covers part of the draft of 10 February 1901; scan 111 shows the whole leaf. It adds six groups we had not seen: *discussions* 6122, *sur* 0484, *combien* 5036, *réclame* 9278, *navires* 4355, *colonel* 5025. We wrote them down and hashed them, then looked them up with the key unchanged: 6 of 6 fall on the word. In *réclame* the first letter is written over; we had noted that doubt before the look-up. They are not added to the 29 of 33 above. The clerk's strokes after every fifth figure agree with our reading of all 18 groups of this draft.
+
+**Collation.** The drafts were read again on images 2,400 pixels wide (scan 38 excepted). No figure changed. One word did: *indienne* for our earlier "Indes/indienne". The figures of tests 1 and 2 are as measured before this.
+
 **2. The telegram.** The final key was frozen before George Lasry's page was opened, then applied unchanged. Score: mean log10 frequency of the words of each entry in the *Livre jaune* on China, 1899-1900. Controls: 100 readings with the pages shuffled and 100 with the lines shuffled.
 
 | | Reading | Best of 200 controls | Mean |
@@ -24,4 +28,4 @@ None of the 200 controls reaches the reading in either run. The second line was 
 
 **3. Agreement with print.** Pichon to Delcassé, 9 June 1900 (*Livre jaune*, No. 52), compared after the reading: the British minister, the idea of an audience, the "question of the empire of China", the powers charging themselves with restoring order, the "extreme gravity of the situation", in the same order.
 
-**Limits.** An AI agent read the drafts, once, on images 900 pixels wide, and nobody has collated them. That the units form sentences was judged by the reader, not blind. The book's entries come from the machine-read text of the scan; the doubtful ones were checked on the page images.
+**Limits.** The same AI agent read the drafts twice, on images 900 and then 2,400 pixels wide (scan 38 only at 900). No person has collated them. That the units form sentences was judged by the reader, not blind. The book's entries come from the machine-read text of the scan; the doubtful ones were checked on the page images.

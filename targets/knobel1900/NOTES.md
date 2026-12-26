@@ -16,9 +16,9 @@ The book is F.-J. Sittler, *Dictionnaire abréviatif chiffré*, 4th edition, 187
 | 48-66 | 31-49 |
 | 67-100 | 81-99, then 00-14 |
 
-So the count starts at 15, and pages 17-47 change places with 48-66. All 100 are in [key.tsv](key.tsv): 64 are seen in the drafts or the telegram, and 36 are filled in from the pattern. Among those 36 are pages 48, 65, 66 and 67, next to the cuts, so the exact place of the cuts is inferred.
+So the count starts at 15, and pages 17-47 change places with 48-66. All 100 are in [key.tsv](key.tsv): 65 are seen in the drafts or the telegram, and 35 are filled in from the pattern. Among those 35 are pages 48, 65, 66 and 67, next to the cuts, so the exact place of the cuts is inferred.
 
-**Where it comes from.** The legation's own drafts of 1900-1901 (Nationaal Archief 2.05.90) have the French words with the groups written under them: 72 pairs, 67 different groups, in [drafts.tsv](drafts.tsv). In every one the printed entry is the word of the draft or a form of it, except 3744, *Li Hung Chang*: that is a blank line at the end of L, and Sittler left such lines for names to be written in. The clerks drew a stroke after every fifth figure, which is why the telegram is in fives.
+**Where it comes from.** The legation's own drafts of 1900-1901 (Nationaal Archief 2.05.90) have the French words with the groups written under them: 79 pairs, 73 different groups, in [drafts.tsv](drafts.tsv). In every one the printed entry is the word of the draft or a form of it, except 3744, *Li Hung Chang*: that is a blank line at the end of L, and Sittler left such lines for names to be written in. The clerks drew a stroke after every fifth figure, which is why the telegram is in fives.
 
 ## Reading
 [Reading](reading.md), in French; [translation](translation.md); [output of the key](decryption.txt). The key was applied as it stood, with no change for this telegram.
@@ -30,6 +30,7 @@ We found no printed text of this telegram. Its first part is nearly word for wor
 
 ## Transcription doubts
 - none in the telegram: George Lasry's figures were used as they stand, and every unit falls on an entry that fits
+- 9278 (draft of 10 February 1901, *réclame*) - read: *réclame*, the first letter written over; checked: image, decode; the book has *Réclamer* there
 - 4125 (draft of 22 March 1901, *ministre*) - read: 4125; checked: image, decode; the same unit opens the telegram
 
 ## Remaining gaps
