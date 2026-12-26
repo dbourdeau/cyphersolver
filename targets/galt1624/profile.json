@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "target": "galt1624",
+  "title": "Peder Galt to the Danish Chancery, Stockholm, 1624 (Rigsarkivet Copenhagen, TKUA Sverige B.84, images 545, 549, 587, 609): Danish geometric symbol cipher with three completely bare espionage passages",
+  "documents": [
+    {
+      "id": "1624_galt_bare",
+      "read": "read",
+      "shelfmark": "Copenhagen, Rigsarkivet, Tyske Kancellis Udenrigske Afdeling (TKUA), Sverige B.84, Peder Galts indberetninger 1622-1624, images 549 (lower half), 587, and 609 (key from images 545 and 549 upper half)",
+      "date": "1624",
+      "year": 1624,
+      "country": "Denmark",
+      "route": "Peder Galt (Danish resident in Stockholm) -> Danish Chancery (Copenhagen)",
+      "places": {
+        "from": "Stockholm",
+        "to": "Copenhagen"
+      },
+      "language": "Danish",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "margin"
+        ],
+        "source": "Images 545 and 549 (upper half) carry contemporary Danish marginal decipherments used to recover the 31-sign Rosetta key; images 549 (lower half), 587, and 609 are 100% bare (completely unglossed).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 599,
+        "distinct": 30,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Dual blind AI vision transcription of all 34 bare lines (599 signs; 91.85% exact raw sign agreement) using only the purely visual sign_legend.md (zero letter values), reconciled on high-res Rigsarkivet scans; images not reproduced",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "Monoalphabetic Danish geometric symbol cipher (20 alphabetic signs: modified triangles for vowels/h/s, 1-to-5-tooth slanted rakes for b/c/d/f/g, cursive letter-like signs for k..t), 5 null/boundary signs (u, f, double-f, y, double-cross), and 8 nomenclator word signs (UD, DU, UP, US, T-bar=fodfolk, cross=ryttere, square=skibe/søes) with explicit word spacing.",
+    "symbol_kind": "letters and symbols",
+    "distinct_symbols": 33,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 8,
+      "kinds": [
+        "names",
+        "common words"
+      ],
+      "unread_groups": 0
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "kept",
+    "doubled_letters": "repeated"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Contemporary Danish marginal decipherments on images 545 and 549 (upper half) of TKUA Sverige B.84; the three decoded passages on 549 (lower half), 587, and 609 have no contemporary decipherment.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Selected Cyphersolver Lead #2552 (TKUA Sverige B.84) and directed 1600s Scandinavian cipher campaign; AI vision sessions built the blind visual sign legend, recovered the 31-sign Rosetta key from images 545/549a (83/83 = 100% aligned), performed dual blind transcription of the three completely bare passages (91.85% agreement), and ran deterministic replay and Danish lexicon matched-control verification.",
+    "tools": [
+      "verify_replay.py (deterministic decoder and Danish lexicon matched-control check)"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-26",
+    "last_date": "2026-12-26"
+  },
+  "solution": [
+    {
+      "date": "2026-12-26",
+      "kind": "access",
+      "what": "Downloaded four full-resolution Rigsarkivet Copenhagen scans from TKUA Sverige B.84 (images 545, 549, 587, 609; Lead #2552) and confirmed absence from origin/main.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "key from source",
+      "technique": [
+        "manual reconstruction",
+        "plaintext matching"
+      ],
+      "what": "Reconstructed Peder Galt's 31-sign geometric symbol key from marginal decipherments on images 545 and 549 (upper half) with 83/83 (100.0%) word alignment, plus NEW_LY (null) and SQ (skibe) from bare contexts.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "Two independent blind AI readers transcribed all 34 lines (599 signs) of the three completely bare passages (549 lower, 587, 609) using only the purely visual sign_legend.md (91.85% raw sign agreement).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Verified deterministic replay (599/599 = 100.00% bare signs) and Danish lexicon matched-control scoring against lang/lexicons/da.json.gz and 200 shuffled-key controls.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "method": "key recovered based on adjacent plaintext",
+    "first_break": true,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "All 144 of 144 completely bare cipher words (599/599 = 100.00% signs) across images 549 (lower half), 587, and 609 decoded deterministically via verify_replay.py into continuous 1624 Danish prose.",
+    "verification": [
+      "independent verification",
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "new cipher with solution",
+        "note": "Full reconstruction of Peder Galt's 1624 geometric symbol key (33 signs) from TKUA Sverige B.84 images 545/549a (83/83 = 100% aligned), strictly blind dual transcription of the three completely bare passages on images 549b, 587, and 609 (599 signs, 91.85% agreement), deterministic replay (100.00%), Danish lexicon matched-control verification, and Danish/English readings (AI-assisted; no human palaeographer eye-check).",
+        "date": "2026-12-26"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1624_galt_bare",
+        "label": "Peder Galt to the Danish Chancery, Stockholm, 1624 (TKUA Sverige B.84 images 549b, 587, 609 — three bare passages)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "da",
+        "state": "read",
+        "cipher_words": 144,
+        "holes": 0,
+        "read_share": 1.0,
+        "summary": "Warns Copenhagen of Gustav II Adolf's 40-ship fleet and 3,000-man army buildup (549b), exposes Johan Skytte's brother (Ericus Schroderus) as author of the anti-Danish translation and Hemming Gadh paraphrases (587), and reports on treachery, Johan Sparre's mission, a 7-ship Sound fleet, 400 foreign sailors, and clerical resistance to Swedish parsonage reforms (609).",
+        "note": "599/599 (100.00%) completely bare signs decoded deterministically; first reading of the three unglossed passages."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ]
+  }
+}
