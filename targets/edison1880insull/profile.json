@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "target": "edison1880insull",
+ "title": "Edison to Insull, share cable, 28 July 1880 (catalogue 11891)",
+ "documents": [
+  {
+   "id": "telegram",
+   "read": "read",
+   "shelfmark": "Thomas Edison National Historical Park, letterbook LB006, p. 241 (Edison Papers LB006241)",
+   "date": "28 July 1880 (year from the edition)",
+   "year": 1880,
+   "country": "United States",
+   "route": "Menlo Park to London",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt",
+    "distinct": 21
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://edisondigital.rutgers.edu/document/LB006241",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent (issue #4293). Not compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Dictionary words that stand for phrases, dates and numbers in the printed General Telegraph Code of H. R. Meyer (1874); mixed with clear English.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 21,
+   "kinds": [
+    "phrases",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "None found: the Edison Papers describe it only as a \"coded cable\"; web search of 21 December 2026.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Vincent Johansson directed the work (Google Gemini). No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "22 code groups and the clear words copied from the scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The code words were found in a printed code of 1874, used without a change.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: every group looked up again with the committed table; The code words stand in strict alphabetical order with the pages of the printed book, and the meanings fit the clear words around them.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The code words were found in a printed code of 1874, used without a change.",
+  "key_evidence": "The code words stand in strict alphabetical order with the pages of the printed book, and the meanings fit the clear words around them.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "the words come from a printed code book, not from a fitted key"
+  },
+  "fraction_read": 0.9545,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "21 of 22 code words (95.5%)",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11891."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Transcription, identification of the code book and reading, with Google Gemini; MIT licence.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4293"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "telegram"
+    ],
+    "label": "Edison to Insull, share cable, 28 July 1880",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 22,
+    "holes": 1,
+    "read_share": 0.9545,
+    "floor_used": false,
+    "summary": "Edison's office reports to Insull on share dealings: 1000 bought, 400 sold at 73, high prices expected for Denvers, and Pennsylvania shares recommended.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4293 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Terse business English; the code words fit the clear words around them. One code word is open. The code book was not opened in the review."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "terrific",
+    "blocker": "no-key-material",
+    "detail": "blank line in the printed code; the meaning was private"
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked. No person has checked the reading."
+ }
+}
