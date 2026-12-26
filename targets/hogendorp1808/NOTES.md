@@ -55,6 +55,7 @@ which has only grand cordons, is the one they exchange, with that of the Lion of
 - The clerk wrote three of the letter's own groups under his text (210; 937 322 556), so the copy belongs to this letter.
 - Test in the review: the values of grade A, B and N09 with two letters or more cover 100 of the 201 groups; 84 of them stand in the copy in the right order.
   500 shuffles give 28 on average and 34 at most. These values were made without this copy.
+- `clear_copy_N05.txt` was compared again with scan 0254 (2,000 pixels wide) after the count, with the transcription in view: no word differs.
 - `alignment_N05.tsv` sets all 201 groups against the copy. It was made by hand after the copy was seen, so it is not a test.
 - `key_from_clear_copy_N05.tsv` is minimumnz's list of 20 new values and 6 changed ones. They are now in `key.tsv`, with the changes below.
 - `reading_N05.md` has the reading made from the key alone, before the copy was found, and the reading with the copy.
