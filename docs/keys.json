@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-ors1964", "label": "Örs's key to the two Topkapı scrolls: 27 signs, one for each letter", "kind": "scholar's key", "by": "Hayrullah Örs", "year": null, "found": 1964, "note": "Belleten 28/109 (1964), plate 3; found by counting the signs of the Turkish and the Persian scroll. Numbered copy in targets/ors1964/key.tsv."},
   {"id": "k-medieval-next-letter-vowels", "label": "Medieval vowel cipher: a e i o u written b f k p x (Bischoff no. 11a)", "kind": "contemporary key", "by": "Medieval scribal convention, described by Bischoff (1954)", "year": null, "note": "Each vowel is written as the letter after it; the other letters stand for themselves. A Carolingian treatise ascribes it to Boniface. Bischoff, MIÖG 62 (1954), p. 4, no. 11a."},
   {"id": "k-laredo1926", "label": "The Laredo letter pairs, 1926 (\"Chema\" and \"Dr. Martines\")", "kind": "rebuilt here", "by": "cyphersolver (Claude Opus 5.5 agents)", "year": 1926, "note": "Seven pairs exchanged both ways: A-M, E-L, I-S, O-T, U-R, B-Y, D-X; H-Z as well in the letters signed Chema. targets/laredo1926/key.tsv."},
   {"id": "k-coislin126", "label": "Key to the invented signs in BnF Coislin 126, f. 86r", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "20 signs, some of them turned or disguised Greek letters. targets/coislin126/key.tsv."},
@@ -10374,6 +10375,7 @@
   }
  ],
  "links": [
+  {"key": "k-ors1964", "target": "ors1964", "how": "read unchanged", "note": "the key printed with the scroll; the sign for gh also has to stand for dh once"},
   {"key": "k-abjad-eastern", "target": "azal1885", "how": "adapted", "note": "the same values with the zeros left out, so each digit stands for three or four letters; written in digits from right to left"},
   {"key": "k-medieval-next-letter-vowels", "target": "latin2335", "how": "read unchanged", "note": "All 33 letters; one f stands for itself."},
   {"key": "k-laredo1926", "target": "laredo1926", "how": "rebuilt from", "note": "pairs from the pencil glosses and the clear version of DCXXI.13.1305.2; 58 of 78 cipher words exact"},
