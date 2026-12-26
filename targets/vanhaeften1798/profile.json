@@ -931,6 +931,12 @@
       "kind": "verification",
       "what": "Table v5 on four pages of G. C. van Spaen's Dutch dispatches from Vienna, 1804 (inv. 245; spaen1804/). Protocol hashed locally before the transcription. On the page beside its clear copy, 31 neighbouring pairs of values found letter for letter (at most 4 in 1,000 permuted tables, 18 for another match of the marks): same code. A second test, a letter model on three pages without clear copy at hand, did not pass (-2.650, best permuted table -2.639). Decoded, not read; key.tsv unchanged.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Van Spaen's dispatches N° 8, 32, 40 and 54 of 1804 (inv. 245, 1,752 groups) copied again from 5,000-pixel images and aligned with their clear copies; protocol and tables hashed locally before the transcription (spaen1804/full/). 1,049 of 1,134 sure values of v5 in place (best permuted table 0.253 or less per dispatch). The 57 values proposed from one page of N° 8, tested on the other pages: 25 of 33 occurrences in place (0.758; bar 0.60; 99th percentile of 200 permutations 0.273). 14 of the 57 codes had been misread on the small image. The same rule on all four dispatches, left out in turn: 107 of 119. Decoded, not read; key.tsv unchanged.",
+      "result": "worked"
     }
   ],
   "outcome": {

@@ -2,6 +2,8 @@
 
 Status: in progress. The code is identified; the four pages are **decoded, not read**. Made by Claude Opus 5.6 agents for Brice Dudout, 26 December 2026; no person has checked it.
 
+**Update, same day: `full/NOTES.md`.** From images of 5,000 pixels, four whole or nearly whole dispatches (N° 8, 32, 40, 54) were copied again with their clear copies, and the 57 candidates below were tested: passed, 25 of 33 occurrences in place. Fourteen of the 57 codes were misread here and should not be used. Where the two notes differ, `full/` is right.
+
 **Result.** The marked numbers in Van Spaen's Dutch dispatches of February to August 1804 are Van Haeften's code of 1796-1798, whose table is in this folder.
 On the one page that lies beside its clear copy, 77 of the 82 groups with a sure value in table v5 fall at their place in the clear text; the best of 200 permuted tables has 25.
 The later use of the code at Vienna, in 1808-1809, was already established (`../NOTES.md`, from the values of Team CIARA). This puts 1804 between the two.
