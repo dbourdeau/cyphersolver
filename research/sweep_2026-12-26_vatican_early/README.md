@@ -11,9 +11,12 @@ the readings has been checked by a second reader, and none is from before 1100.*
 | Urb. lat. 1114 pt. 3, f. 712r | Madrid newsletter of 29 April 1628, 315 signs | Read in full with the key of the sibling letters |
 | Vat. gr. 909, f. 295r | 15th-century note in doubled numerals at the foot of codex V of Euripides | Read in full: "Ananias, monk" |
 | Pal. gr. 385, f. 114v | A line and two words in arbitrary signs under Aristotle's Categories, 14th-century paper | Read except the first word: "... the dyad, so that we may find the triad" |
-| Vat. gr. 308 pt. 2, f. 361r | Three lines in arbitrary signs, 14th-century codex | Read in part: "Book of George ..." |
+| Vat. gr. 308 pt. 2, f. 361r | Three lines in arbitrary signs, 14th-century codex | Read in part: "Book of George Merkourios ..." |
 
 Rows are in `candidates.json` (9: these four and five seen in a catalogue only).
+
+**The four are written up as targets** (`targets/madrid1628/`, `targets/vatgr909/`, `targets/palgr385/`, `targets/vatgr308/`). Their NOTES hold the
+later, corrected counts and readings; what stands under Finds is the state of the sweep, corrected where it was wrong.
 
 ## Finds
 
@@ -21,7 +24,7 @@ Rows are in `candidates.json` (9: these four and five seen in a catalogue only).
 
 Stornajolo's catalogue marks three letters "litteris secretioribus". The volume is digitised in three parts; all of part 3 (ff. 496-776) was
 paged. Cipher stands on ff. 695r, 712r, 714r and 715r-v. Three of the four have a decipherment of the time beside them, which the catalogue does not
-mention: f. 696r for 695r, the slip 713a for 714r, f. 716r for 715r-v. The passage on f. 712r has none in the volume.
+mention: f. 696r for 695r, the slip 713a for 714r, f. 716r for 715r-v. The passage on f. 712r has none in the volume; a pencil note at its foot, "v. cifre p. 613", points to the decipherment on f. 696r (old p. 613).
 
 It is a simple substitution of 20 signs. `urblat1114.py` holds the transcription, takes the key from f. 695r against f. 696r (208 signs, no sign with two
 values) and applies it to f. 712r. One sign of 315 is malformed (the t of "menester").
@@ -42,24 +45,25 @@ that add up to its value:
 
 `+ λε λε | ϛ″ ϛ″ | κε κε | ϛ″ ϛ″ | κε κε | ε ε | ϛ″ ϛ″ | ρ ρ / κ κ | κ λ | ϛ″ ϛ″ | τ τ | λε λε | ρ ρ +` (ϛ″ is the sign for one half)
 
-35+35 = ο, ½+½ = α, 25+25 = ν, 5+5 = ι, 100+100 = ς; 20+20 = μ, 20+30 = ν, 300+300 = χ: **ὁ Ἀνανίας μναχός**, with the missing ο corrected above
-the line: "Ananias, monk". Two other strings by the same hand on the page (upper right, and after a blot) are not explained; Schreiner calls them pen trials.
+35+35 = ο, ½+½ = α, 25+25 = ν, 5+5 = ι, 100+100 = ς; 20+20 = μ, 20+30 = ν, 300+300 = χ: **ὁ Ἀνανίας μναχός**, "Ananias, monk", with
+one ο left out; the letters μνο above the first line may concern it. Two other strings by the same hand on the page (upper right, and after a blot) are not explained; Schreiner calls them pen trials.
 
 ### Vat. gr. 308 pt. 2, f. 361r (image 373)
 
-Mercati and Franchi de' Cavalieri (1923): "subscriptio signis arcanis, quae legere nescio". 43 signs, 13 different, one letter for each sign:
+Mercati and Franchi de' Cavalieri (1923): "subscriptio signis arcanis, quae legere nescio". 40 signs, 15 different, one letter for each sign (first counted as 43, with the crosses
+and one joined sign split in two; a blind second transcription by another AI agent has the same 40):
 
 ```
-+ a b a c d e f g d h f b d r l q g h
++ a b a c d e f g d h f b d r q g h
   p d r h b d r p c g b k l m d r p d r
   n l c b +
-a=β b=ι c=λ d=ο e=σ f=γ g=ε h=ρ r=υ p=κ q=μ l=α    k, m, n (once each): open
+a=β b=ι c=λ d=ο e=σ f=γ g=ε h=ρ r=υ p=κ q=μ    k, l, m, n: open
 ```
 
-**βιβλος γεοργιου αμερκουριου κλει.α.ου κου.αλι**: "Book of George (A)merkourios ...", probably an owner. The end of the name is not settled. Grounds:
-the repeats in βιβλος γεοργιο- are met by the signs, and the key then gives -ερκουριου. A blind solver (`solve_vatgr308.py`, Greek phonetic
-model) returns the same opening as its best solution in 3 of 4 runs (-1.94 a letter); four shuffles of the signs scored -2.07 to -2.50
-(`control_vatgr308.py`).
+**βιβλος γεοργιου μερκουριου κλει?? ?ου κου??λι**: "Book of George Merkourios ...", probably an owner. The end of the name is not settled. Grounds:
+the repeats in βιβλος γεοργιο- are met by the signs, and the key then gives -ερκουριου. A blind solver (Greek phonetic model) returns the same opening in
+2 of 4 runs on the 40 signs (best -1.91 a letter); four shuffles scored -2.05 to -2.35 (`targets/vatgr308/control.py`). On the first transcription it was 3 of 4
+(-1.94; shuffles -2.07 to -2.50; `solve_vatgr308.py`, `control_vatgr308.py`).
 
 ### Pal. gr. 385, f. 114v, foot (image 236)
 
@@ -297,7 +301,7 @@ A star is an extra exposure of the same page (ultraviolet, detail). "Film" is a 
 
 - The first word of the note in Pal. gr. 385, and a search for its sentence in the commentaries on the Categories.
 - The shortlisted books over the limit (listed under Books seen).
-- A Greek palaeographer's check of the last ten signs of Vat. gr. 308 and a search for George (A)merkourios and for Ananias in PLP and RGK.
+- A Greek palaeographer's check of the last twelve signs of Vat. gr. 308 and a search for George Merkourios and for Ananias in PLP and RGK.
 - Colour photograph of Vat. gr. 803 f. 3; Vat. gr. 798, 776, 644, 925 and 464 when digitised.
 - Wilmart's catalogue of Reg. lat. 1-500 and the missing Vat. gr. catalogues.
 - Other letters of the Madrid newswriter: Urb. lat. 1111-1119 were not paged except 1114 part 3.
