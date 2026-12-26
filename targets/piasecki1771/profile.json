@@ -171,7 +171,7 @@
       },
       "length": {
         "tokens": 800,
-        "distinct": 446,
+        "distinct": 440,
         "unit": "code groups",
         "measured": true,
         "file": "transcription_4681.txt"
@@ -180,7 +180,7 @@
         "by": "llm from images",
         "source": "Public Domain scans of Archiwum Państwowe w Łodzi (https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537311), logged in frames.tsv",
         "image_quality": "good",
-        "notes": "First pass in transcription_4681_blind.txt, followed by image collation after projection. See wessel_changes.tsv and wessel_gaps.tsv. Counts omit blanks and cancellations."
+        "notes": "First pass in transcription_4681_blind.txt, followed by image collation after projection and a 2026-12-26 38-cell 4x paleographic audit (37 cells differing from blind, 4681_p1_R13C04 restoring blind szy, sense known when re-inspecting; 3 unclear p. 1 cells marked doubtful). See cell_changes_4681_audit.tsv, wessel_changes.tsv, and wessel_gaps.tsv. Counts omit blanks and cancellations."
       }
     }
   ],
@@ -233,7 +233,7 @@
       "OpenAI Codex"
     ],
     "first_date": "2026-12-10",
-    "last_date": "2026-12-21"
+    "last_date": "2026-12-26"
   },
   "solution": [
     {
@@ -351,6 +351,15 @@
       ],
       "what": "Independent paleographic audit of #4938 and #4980 (claim #2712, KubaFracek) on 3x-5x Lanczos crops of the AP Lodz scans plus reproducible C4_CCW grille verification (verify_grille.py, pl-modern o4 ns, N=500: v16=-2.71885, v26d=-2.54266, v27=-2.54958, blind4=-2.79973; random_C4_CCW z=+14.18 v16 / +16.93 blind4, within_row_perm z=+14.70 / +18.02, 0/300 single-orbit perturbations improve both). Logged 19 cell departures from restored transcription_v26d.txt in cell_changes_v26d_to_v27.tsv and saved the corrected text in transcription_v27.txt (replay.py and decodes point at v27): #4938 [?] spans 16->9 (self-decode replay 286/310=92.26% -> 298/315=94.60%, incl. reverting post-fit 4938_p1_R14_c12 tys.->zJW), #4980 [?] spans 86->76 (561/661=84.87% -> 572/662=86.40%), and confirmed 4980_p3 R04 ink (senatorskiey, konfidencya,). Kept honest decoded, not read status.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "technique": [
+        "other"
+      ],
+      "what": "38-cell 4x paleographic audit of #4681 (20 cells on p. 1, 18 on p. 2; issue #4074, Vincent Johansson with Google Gemini (via Google Antigravity)), logged in cell_changes_4681_audit.tsv and synced to transcription_4681.txt and wessel_changes.tsv (37 of 38 cells differ from transcription_4681_blind.txt; 4681_p1_R13C04 bszy->szy restores blind szy; sense was known when re-inspecting the scans). Three unclear Page 1 cells (R05C20 pier, R08C04 sta, R13C02 stra) are explicitly marked doubtful ([?pierwy], [?starać], [?straszy]); Page 2 remains unchecked by the maintainers. Updated #4681 strict words 170->187 (first-pass) and 235->278 (collated), minimum holes 71->78, masked alphabetic cells 378->304/800, unparsed runs 37->36; kept honest decoded, not read status.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -413,6 +422,13 @@
         "role": "verification",
         "date": "2026-12-21",
         "note": "Independent 3x-5x Lanczos paleographic audit of #4938 (16->9 [?] spans, 9 cell departures from transcription_v26d.txt into transcription_v27.txt) and #4980 (86->76 [?] spans, 10 cell departures, R04 check) plus reproducible C4_CCW grille verification (verify_grille.py), claim #2712."
+      },
+      {
+        "who": "johansson",
+        "role": "transcription",
+        "date": "2026-12-26",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4074",
+        "note": "38-cell 4x paleographic audit of #4681 (cell_changes_4681_audit.tsv; 37 cells differing from transcription_4681_blind.txt, 4681_p1_R13C04 restoring blind szy, sense known when re-inspecting; 3 unclear Page 1 cells R05C20 pier, R08C04 sta, R13C02 stra marked doubtful), with Google Gemini (via Google Antigravity)."
       }
     ],
     "gaps": [
@@ -530,12 +546,12 @@
         "translation": "translation_4681.md",
         "language": "pl",
         "state": "decoded, not read",
-        "cipher_words": 306,
-        "holes": 71,
+        "cipher_words": 356,
+        "holes": 78,
         "read_share": "unknown",
         "cipher_markup": "⟦⟧",
-        "summary": "Excerpts only. A letter of the sixteenth, opposition to Dzierżanowski and a warning about correspondence. Page 2 is fragmentary.",
-        "note": "Read after matching with key from external sources (method only). Unchanged Stage 24 table. Strict words at the proposed divisions, 170 on unflagged first-pass cells and 235 including collation. 71 minimum holes. Replay masks 378 alphabetic cells. 37 unparsed stretches. Words and holes are minimum counts under the repository convention. Whole-document share unknown."
+        "summary": "Excerpts only. A letter of the sixteenth, opposition to Dzierżanowski, Dumouriez's travel via Cieszyn and verbal promises, private interest and distrust on Page 2, and a warning about correspondence.",
+        "note": "Read after matching with key from external sources (method only). Unchanged Stage 24 table. Strict words at the proposed divisions, 187 on unflagged first-pass cells and 278 including collation (after the 2026-12-26 38-cell 4x audit in cell_changes_4681_audit.tsv: 37 differing from blind, 4681_p1_R13C04 restoring blind szy, sense known when re-inspecting; 3 unclear p. 1 cells R05C20 pier, R08C04 sta, R13C02 stra marked doubtful). 78 minimum holes. Replay masks 304 alphabetic cells. 36 unparsed stretches. Words and holes are minimum counts under the repository convention. Whole-document share unknown."
       }
     ],
     "key_file": "key.tsv"
