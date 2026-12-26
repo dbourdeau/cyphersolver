@@ -1,0 +1,230 @@
+{
+ "schema_version": 1,
+ "target": "pera1726",
+ "title": "The French embassy at Pera to Prince Rákóczi, 21 December 1726 (CADN 166PO/A/130): read in part with a key rebuilt from glosses of 1725",
+ "documents": [
+  {
+   "id": "166po-a-130-m87-88",
+   "read": "read in part",
+   "shelfmark": "Centre des Archives diplomatiques de Nantes, 166PO/A/130, media 87-88",
+   "date": "21 December 1726",
+   "year": 1726,
+   "country": "France",
+   "route": "Pera (Constantinople) -> Prince Rákóczi",
+   "places": {
+    "from": "Constantinople",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves. The key comes from interlinear glosses of the time on other letters, 166PO/A/129, media 64, 93, 94, 107, 108."
+   },
+   "length": {
+    "tokens": 176,
+    "distinct": 98,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Archives diplomatiques online viewer, screen captures, not reproduced",
+    "image_quality": "good",
+    "notes": "Two copies by AI readers, the second blind to the first: no difference in the 176 groups. Both from the same captures. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic",
+   "homophonic"
+  ],
+  "summary": "Numerical code of syllables, letters, common words, names and titles; numbers seen from 10 to 534, no alphabetical order seen, several numbers for common letters",
+  "symbol_kind": "digits",
+  "distinct_symbols": 98,
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "titles",
+    "names",
+    "places"
+   ],
+   "unread_groups": 8
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Köpeczi (ed.), D'Andrezel vicomte és Rákóczi levelezése, Vaja, 1984, prints selected letters of the two men in Hungarian; not seen, so it is not known whether this letter or its clear text is in it.",
+   "found": "during attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "human_role": "Brice Dudout set the rules (plan hashed before calculation, held-out page, shuffled controls, no claim of priority) and gave the letter to the agents; Claude agents found the glosses, copied, tested and wrote. No person has checked the figures on the image.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Target and glosses copied from the archive's viewer; a second, blind copy of the target gives the same 176 groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "98 values from the interlinear glosses of media 64, 93 and 94 of 166PO/A/129, frozen before media 107 was opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Held-out media 107, one measure: 76 of 106 aligned groups covered, letters agreeing 0.955, best of 200 shuffled keys 0.315.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Trigram score of this letter's decoded stretches against 5,000 shuffled keys: p = 0.0132, the plan asked for 0.001 or less.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Media 107 and 108 added: 151 glossed values cover 143 of 176 groups. 17 values drawn from context, 6 of them at two or three places. 78 of 94 cipher words sure or probable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "A clear draft of 25 December 1726 in the same volume (media 89-90) names Doctor Fonseca in connection with the same baron.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Repository, pull requests and Cryptiana index: nothing on these volumes. Tóth (Lymbus 2024) cites Köpeczi's 1984 Hungarian edition of selected letters: not seen. DECODE not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Values come from glosses of the time on other letters of the same correspondence (166PO/A/129); the cut of word glosses into groups is ours; 17 values come from the context of this letter.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.83,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "78 of 94 cipher words sure (63) or probable (15); 8 rest on a value guessed once, 8 are open. controls/mots.tsv, counted by controls/cle_finale.py.",
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "tokens": 176,
+   "notes": "docs/_validate.py not run: the key is drawn from glosses of the time. Held-out page: 0.955 against 0.315 for the best of 200 shuffled keys. The planned test on the letter itself missed its mark (p = 0.0132, mark 0.001)."
+  },
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the clerks who wrote the clear text above the figures in 166PO/A/129",
+    "date": "1725"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "letter and glosses found in the online archive, transcription, partial key and partial reading; Claude agents run by Brice Dudout",
+    "date": "2026-12-26"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "8 open numbers, 11 values guessed from one place",
+    "blocker": "open-codes",
+    "detail": "other ciphered or glossed letters in 166PO/A/129-130 would settle them; neither volume was gone through in full"
+   },
+   {
+    "item": "Köpeczi 1984 not seen",
+    "blocker": "needs-physical-access",
+    "detail": "Hungarian edition of selected letters; may print this letter"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "166po-a-130-m87-88",
+    "label": "The French embassy at Pera to Prince Rákóczi, 21 December 1726",
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "The writer asks Rákóczi to warn the Grand Vizier and to help him learn, through a safe go-between, whether the suspicions about the dragoman Le Noir are true; Doctor Fonseca is named.",
+    "note": "78 of 94 cipher words sure or probable; the clear text of the letter is included."
+   }
+  ],
+  "key_file": "key.tsv",
+  "provenance": "contributed"
+ }
+}
