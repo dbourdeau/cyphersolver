@@ -24,6 +24,15 @@ The four misses are not wrong values. *Gouvernement* was missing from the machin
 
 The three misses in the drafts are on the right line of the book: *selon toute probabilité* and *z* were missing from its machine-read text, which also had the wrong line for 8923, *Grandes puissances de l'Europe*. In the telegram received, *pourraient* is printed *Pouvoir (conditionnel)*, which our rule did not catch, and 0325 is a real disagreement: *Sous* in the book, *spéciale* written by the legation.
 
+**1d. A pencil list (added later).** Scan 403 has an undated list, in pencil, of groups each with its word: 14 lines, 13 different groups. We copied it and hashed the copy before comparing it with the key.
+
+| | Entry = word on the list | Best of 200 shufflings |
+|---|---|---|
+| All groups | 13 of 13 | 6 |
+| Groups not seen before | 9 of 9 | 4 |
+
+Two of the nine, *courant* 5441 and *mon* 4201, stand on pages whose number we had only filled in from the pattern. We had seen the lines of *long* and *mon* in the book when checking other pages. One group, 8666, is corrected on the list from 8686. The list does not have 0325, so it does not settle that disagreement.
+
 **Collation.** The drafts were read again on images 2,400 pixels wide. No figure changed. One word did: *indienne* for our earlier "Indes/indienne". The figures of tests 1 and 2 are as measured before this.
 
 **2. The telegram.** The final key was frozen before George Lasry's page was opened, then applied unchanged. Score: mean log10 frequency of the words of each entry in the *Livre jaune* on China, 1899-1900. Controls: 100 readings with the pages shuffled and 100 with the lines shuffled.
@@ -37,4 +46,4 @@ None of the 200 controls reaches the reading in either run. The second line was 
 
 **3. Agreement with print.** Pichon to Delcassé, 9 June 1900 (*Livre jaune*, No. 52), compared after the reading: the British minister, the idea of an audience, the "question of the empire of China", the powers charging themselves with restoring order, the "extreme gravity of the situation", in the same order.
 
-**Limits.** The same AI agent read the drafts twice, on images 900 and then 2,400 pixels wide (scans 19, 21, 39 and 43 once, at 2,400). No person has collated them. That the units form sentences was judged by the reader, not blind. The book's entries come from the machine-read text of the scan; the doubtful ones were checked on the page images.
+**Limits.** The same AI agent read the drafts twice, on images 900 and then 2,400 pixels wide (scans 19, 21, 39, 43 and 403 once, at 2,400). No person has collated them. That the units form sentences was judged by the reader, not blind. The book's entries come from the machine-read text of the scan; the doubtful ones were checked on the page images.
