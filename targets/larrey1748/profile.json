@@ -249,6 +249,41 @@
    }
   },
   {
+   "id": "larrey-1749oct06",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4410, scans 28 right and 29 left",
+   "date": "6 Oct 1749",
+   "year": 1749,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Paris",
+   "places": {
+    "from": "The Hague",
+    "to": "Paris"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, secret register of the States General, 1.01.02 inv. 4705, scan 412 (resolution_1749oct06/1749oct06_clear_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 420,
+    "distinct": 283,
+    "unit": "code groups",
+    "measured": true,
+    "file": "resolution_1749oct06/1749oct06_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 5000 pixels wide",
+    "image_quality": "good",
+    "notes": "Brice Dudout, with Claude agents. Three AI copies made apart, two from images 1100 pixels wide and one from images 5000 pixels wide; the six differences were settled on the large image. The sign for the letter table is not counted in the tokens. No person has checked the numbers."
+   }
+  },
+  {
    "id": "larrey-1749nov09",
    "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel papers), inv. 4051, scan 113 right",
@@ -1026,7 +1061,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "27 of the 28 letters have their clear text of the time in the same folders, 1.10.29 inv. 3983, 4051, 4093 and 5133. For the letter of 4 and 5 March 1750 none was found. No printed edition was found in a short web search.",
+   "where": "27 of the 28 letters have their clear text of the time in the same folders, 1.10.29 inv. 3983, 4051, 4093 and 5133. For the letter of 4 and 5 March 1750 none was found. No printed edition was found in a short web search. The resolution of 6 October 1749 stands in clear in the secret register of the States General (1.01.02 inv. 4705, scan 412).",
    "found": "before attempt",
    "used": true
   },
@@ -1036,14 +1071,15 @@
    "known plaintext"
   ],
   "attack": "key from archive",
-  "human_role": "Andrew Beling directed the search of the archive. AI agents found the letters, the clear copies and the code book, read the images and made the count. No person has checked the numbers against the images.",
+  "human_role": "Andrew Beling directed the search of the archive. AI agents found the letters, the clear copies and the code book, read the images and made the count. No person has checked the numbers against the images. Brice Dudout directed the work on the resolution of 6 October 1749, done by Claude agents.",
   "tools": [
    "decode.py",
    "count.py",
    "replay.py (docs/_replay.py)"
   ],
   "models": [
-   "AI agents (model not named)"
+   "AI agents (model not named)",
+   "Claude Opus 5.6"
   ],
   "sessions": 3,
   "first_date": "2026-12-26",
@@ -1103,6 +1139,24 @@
    ],
    "what": "Andrew Beling, with AI agents: separate readers compared numbers, clear words, clear copies and translations with the images; one word was taken out of the count and one number corrected.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Brice Dudout, with Claude agents (#4174), before the book was known to him: 283 numbers of the code rebuilt from the resolution of 6 October 1749 and its clear copy. A first table from lines 28.01-28.20, applied once to lines 28.21-29.05: 60 of 145 numbers have a value, 144 of 152 letters right (best of 200 shuffled tables 0.614). The held-out clear text had been seen as a thumbnail; no outside time stamp.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Brice Dudout, with Claude agents: the same resolution decoded again with the values of the book that are in this folder: 173 of 232 words (best of 500 shuffled books: 8). 46 numbers still have to be looked up in the book; 3 words are not given by the numbers as written. The rebuilt key against the book: 204 the same, 20 other spelling or ending, 13 different, 46 to look up (resolution_1749oct06/compare.tsv).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1135,7 +1189,7 @@
   "fraction_read": 0.983,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 4295 of 4370 cipher words in 28 letters, with the values of the surviving code book and the figures as written; 4226 (0.967) with every sign plain on the image. The letter of 4 and 5 March 1750: 695 of 714 (0.973); the lowest is 13 March 1749, 206 of 222 (0.928).",
+  "fraction_read_source": "count.py: 4295 of 4370 cipher words in 28 letters, with the values of the surviving code book and the figures as written; 4226 (0.967) with every sign plain on the image. The letter of 4 and 5 March 1750: 695 of 714 (0.973); the lowest is 13 March 1749, 206 of 222 (0.928). The resolution of 6 October 1749 is not in these figures: 173 of 232 (0.746), with 46 numbers still to be looked up in the book.",
   "codes_open": {
    "open": 0,
    "total": 1730,
@@ -1172,6 +1226,30 @@
     "role": "key or decipherment used",
     "date": "2026-12-26",
     "note": "Andrew Beling, with AI agents: the code book of 1748, inv. 1241 (key.tsv)"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "clerks of the States General: clear copy of the resolution of 6 October 1749 (1.01.02 inv. 4705)",
+    "date": "1749"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "Brice Dudout, with Claude agents: the resolution of 6 October 1749 and its clear copy located"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "Brice Dudout, with Claude agents: the resolution and its clear copy"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-26",
+    "note": "Brice Dudout, with Claude agents: 283 numbers rebuilt from the clear copy without the book, kept as a check on it"
    }
   ],
   "gaps": [
@@ -1194,10 +1272,21 @@
     "item": "58 words with a slip of the writer, 16 of them in the letter of 13 March 1749",
     "blocker": "open-codes",
     "detail": "The numbers are plain on the images and the book is legible there; what was meant is known only from the clear copy. All are in slips.tsv."
+   },
+   {
+    "item": "56 words of the resolution of 6 October 1749",
+    "blocker": "not-attempted",
+    "detail": "They need 46 numbers of the book that none of the 28 letters uses. The scans of the book are open; they were not opened for this text. List: resolution_1749oct06/compare.tsv."
+   },
+   {
+    "item": "3 words of the same resolution (met, gebrande, wijnen)",
+    "blocker": "open-codes",
+    "detail": "The numbers are plain on the image and give something else: 498 capaciteit, gebande, wijnaa."
    }
   ],
   "key_file": [
-   "key.tsv"
+   "key.tsv",
+   "resolution_1749oct06/book_quoted.tsv"
   ],
   "texts": [
    {
@@ -1325,6 +1414,23 @@
     "cipher_markup": "⟦⟧",
     "summary": "D'Argenson is on good terms with Madame de Pompadour and his credit grows. Whether he works with Belle-Isle is unknown.",
     "note": "Could be read at the time. Read here with the surviving code book; words in brackets are from the clear copy of the time."
+   },
+   {
+    "doc": "larrey-1749oct06",
+    "label": "States General to Marselis and De Larrey, Paris, resolution of 6 October 1749",
+    "transcription": "resolution_1749oct06/1749oct06_transcription.txt",
+    "decryption": "resolution_1749oct06/1749oct06_decryption.txt",
+    "reading": "resolution_1749oct06/1749oct06_reading.md",
+    "contemporary": "resolution_1749oct06/1749oct06_clear_copy.txt",
+    "translation": "resolution_1749oct06/1749oct06_translation.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.746,
+    "cipher_words": 232,
+    "holes": 59,
+    "cipher_markup": "⟦⟧",
+    "summary": "If the French court does not give way, French wine and brandy will pay 100 guilders a cask; the Prince of Orange is to have the orders ready, and the envoys may use this only in the utmost necessity.",
+    "note": "Already in clear in the secret register of the time. 173 of 232 cipher words come from the values of the code book at hand; 56 of the 59 words in brackets wait for a number to be looked up in the book. Not in the figures for the 28 letters."
    },
    {
     "doc": "larrey-1749nov09",
@@ -1704,6 +1810,6 @@
     "note": "Could be read at the time. Read here with the surviving code book; words in brackets are from the clear copy of the time."
    }
   ],
-  "notes": "Brice Dudout's larrey1749 (pull request #4174) has part of the same code, rebuilt from a resolution of 6 October 1749 and its clear copy; NOTES.md compares it with the book. No images are included; the scans are open on the site of the Nationaal Archief."
+  "notes": "Brice Dudout's rebuilt key (pull request #4174, first sent as larrey1749) covers part of the same code; it was made from a resolution of 6 October 1749 and its clear copy and is kept in resolution_1749oct06 as a check on the book. No images are included; the scans are open on the site of the Nationaal Archief."
  }
 }

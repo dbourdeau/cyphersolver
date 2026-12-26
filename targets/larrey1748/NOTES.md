@@ -39,6 +39,9 @@ The code book survives (Nationaal Archief 1.10.29 inv. 1241), and all the readin
 | 28 June 1750, Compiègne | 149 | 78 of 80 (0.975) | Unrest at Court: D'Argenson wants to be first minister |
 | **all 28** | **7503** | **4295 of 4370 (0.983)** | |
 
+**A 29th text, counted apart.** The States General sent Marselis and De Larrey a resolution in the same code on 6 October 1749. It is in [`resolution_1749oct06/`](resolution_1749oct06/NOTES.md) (Brice Dudout, #4174).
+The values at hand give 173 of its 232 cipher words (0.746); 56 more wait for 46 numbers that have to be looked up in the book. Its text is known from a clear copy of the time. The figures for "all 28" on this page do not include it.
+
 **The letter of 4 and 5 March 1750.** Russia was threatening Sweden, and a new war in the North seemed near. At Versailles the Swedish envoy, Baron Scheffer, took De Larrey aside. He defended his court, read him the papers exchanged with the Russian envoy Panin, and named a way out:
 Sweden would give the strongest assurance that she would neither disturb the peace nor change her form of government, France and Russia's allies would guarantee it, Russia would declare herself satisfied, and the troops would leave Finland. De Larrey believed that the French ministers knew of this talk.
 He took it as a hint, meant for The Hague and London, of how a break could be avoided. He told the British ministers. He also noticed that Puisieux, when he told Lord Albemarle about Tessin's talk with the Austrian secretary, had left out the clause that kept the door open.
@@ -81,10 +84,10 @@ Worked line, 13 April 1750, line 4 of scan 69 right (a letter table is in use fo
 
 The scans of the book are open on the archive's site. `key.tsv` has **only the 1763 numbers that occur here**, with the other shapes that a doubtful sign could have. For the rest see the scans.
 
-**The same code in `larrey1749`.** Brice Dudout has rebuilt part of this code without the book: the open pull request #4174 (`targets/larrey1749`) recovers 283 values from one resolution of the States General of 6 October 1749 and its clear copy, and says that no code book was found.
-Inv. 1241 is that book. We compared the two, and the rebuilt key stands up very well: 248 of its 283 values are the book's own, about 22 more differ only in spelling or ending, and 13 differ:
+**A key rebuilt without the book.** Before inv. 1241 was known to him, Brice Dudout rebuilt 283 values of this code from one resolution of the States General of 6 October 1749 and its clear copy (#4174, first sent as `larrey1749`). It is now in `resolution_1749oct06/`.
+Inv. 1241 is the book of that code. We compared the two, and the rebuilt key stands up very well: 248 of its 283 values are the book's own, about 22 more differ only in spelling or ending, and 13 differ:
 7 is *den* (there *d*), 12 *oo* (*o*), 35 *ee* (*e*), 80 *ende* (*en*), 142 *aa* (*en*), 177 *t* (*en*), 233 *e* (*o*), 256 *aen* (*aan het*), ^491 *tot de* (*tot*), '163 *de Heer* (*Heere*), =310 *Prins van Orange en Nassau* and =314 *als Admirael Generael* (both narrower there), and 498 *capaciteit*
-(there *met*, which is '498: the stroke was forgotten, as that entry suspected). Its unexplained 673 is the sign for letter table 673. That folder was not changed or copied here.
+(there *met*, which is '498: the stroke was forgotten, as that entry suspected). Its unexplained 673 is the sign for letter table 673. `resolution_1749oct06/compare.tsv` has the comparison number by number, as far as the values are in this folder; 46 are marked "to look up".
 
 ## What was happening
 
@@ -216,7 +219,7 @@ Nationaal Archief, The Hague, 1.10.29 (Fagel papers): [inv. 3983](https://www.na
 
 - **The office of the griffier at the time**: 27 letters, as shown above. The `*_clear_copy.txt` files have these texts. They are not decipherments of ours.
 - **The letter of 4 and 5 March 1750**: very probably deciphered at the time, because it was answered. No decipherment and no print is known to us.
-- **Brice Dudout** (pull request #4174, `larrey1749`) read a resolution of the States General in the same code from its clear copy. None of these 28 letters is in that entry.
+- **The resolution of 6 October 1749**: the States General kept a clear copy in their secret register (1.01.02 inv. 4705, scan 412). Brice Dudout (#4174) rebuilt part of the code from it, before the book was known to him.
 
 ## What was checked
 
@@ -234,6 +237,8 @@ Nationaal Archief, The Hague, 1.10.29 (Fagel papers): [inv. 3983](https://www.na
 - 5 words in the washed first lines of the same letter, where the number stands without a mark (*vijfde*, *te*, *vreede*, *Muscovien*, *het*) - blocker: illegible; whether the marks were washed off or never written cannot be seen on the scan
 - a clear copy of that letter - blocker: needs-physical-access; the papers where it could still lie are not scanned: De Larrey's own drafts for 1746 to 1755 (1.01.50 inv. 1955), the Paris legation (1.02.14 inv. 6, 17 and 37), 1.10.29 inv. 1369 and 1549, and the letters to the Prince in the Royal House Archive
 - 58 words with a slip of the writer, 16 of them in the letter of 13 March 1749 - blocker: open-codes; the numbers are plain on the images and the book is legible there, so what was meant can only be taken from the clear copy
+- 56 words of the resolution of 6 October 1749 - blocker: not-attempted; they need 46 numbers of the book that no letter here uses (`resolution_1749oct06/compare.tsv`, "to look up"). The book is open on the archive's site
+- 3 words of the same resolution where the numbers give something else (498 *capaciteit* for '498 *met*, *gebande*, *wijnaa*) - blocker: open-codes; the numbers are plain on the image
 
 ## Escalation
 
@@ -254,6 +259,20 @@ All 66 are in `doubts.tsv`. Those that matter most:
 - =57 (4093-0059L line 1) - read: =57; checked: image, decode, transcription (only a trace of the bar; *Maert*)
 - =430 (4051-0032L line 13) - read: =430; checked: image, decode, transcription (or =480, *zijne Cath:e Majesteit*; *de Marquis de Puisieux*)
 - 538 (4093-0004L line 4) - read: 538; checked: image, decode, transcription (written over another number)
+
+In the resolution of 6 October 1749 (inv. 4410; settled on images 5000 pixels wide):
+
+- 84 (28R.11, 9th) - read: 84; checked: image, decode, transcription (the first two copies had 34; *wijnen* needs *en*)
+- ^527 (28R.19, 9th) - read: ^527; checked: image, decode, transcription (or ^547 *veel*; *van*)
+- '814 (28R.23, 8th) - read: '814; checked: image, decode, transcription (or '214 *hooge*; *ordres*)
+- 156 (28R.27, 1st) - read: 156; checked: image, decode, transcription (or 186; both are *n* in the rebuilt key)
+- ^778 (28R.27, 6th) - read: ^778; checked: image, decode, transcription (or ^776; *voornoemde*)
+- '675 (29L.01, 8th) - read: '675; checked: image, decode, transcription (or '679; *om*)
+- 796 (28R.05, 10th) - read: 796; checked: image, decode, transcription (a faint trace left of the 7, not a mark; *eerlang*)
+- 635 (28R.14, 6th) - read: 635; checked: image, decode, transcription (pale last figure; *dat*)
+- 216 (28R.19, 10th) - read: 216; checked: image, decode, transcription (heavy top stroke, not a mark; *r*)
+- 498 (28R.09, 1st) - read: 498; checked: image, decode, transcription (no mark is on the image; a hole)
+- 142 (28R.17, 8th) - read: 142; checked: image, decode, transcription (122 *en* would fit; the figure is plain; a hole)
 
 ## Related
 
