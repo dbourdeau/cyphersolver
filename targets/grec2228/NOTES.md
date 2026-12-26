@@ -51,7 +51,7 @@ lose their force" (R16; the sign is μ, one stroke more than ν), μετ᾽ ἀ�
 Ruelle (1913, no. 5) calls this the longest Greek cryptographic text and matches signs with the alphabets, but prints no reading. Omont only lists it.
 Zellmann-Rohrer (2016) prints a plain charm from f. 28r, not these leaves. The studies in the Pinakes entry concern other texts of the volume (not opened).
 Pinakes cites for ff. 9-14 only Omont. Sonderkamp 1987 and Miguet 2023 (not opened) are the likeliest to discuss these leaves. Berlin, Phillipps 1532, copied from this manuscript according to Sonderkamp, has no recipe
-collection in its catalogue records (Studemund-Cohn 1890, no. 128; Pinakes 9433; checked by a parallel session). A magical manuscript in St Petersburg (RNB gr. 646, 18th c.) is largely in an invented alphabet; not compared.
+collection in its catalogue records (Studemund-Cohn 1890, no. 128; Pinakes 9433; checked by a parallel session). A magical manuscript in St Petersburg (RNB gr. 646) is said to be largely in a cryptographic alphabet (Zellmann-Rohrer, DOP 72, n. 15; reported by a parallel session, not opened here); not compared.
 The project's harvest of DECODE has no record with this shelfmark. Web searches for the shelfmark and for the ingredients found nothing. This is not a full literature search.
 
 ## Remaining gaps
