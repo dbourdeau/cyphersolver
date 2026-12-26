@@ -677,9 +677,11 @@
   ],
   "class": "read in part",
   "key": "partial",
+  "key_evidence": "A surviving State Department code sheet (NARA M97 roll 13, frames 1056-1057, Weber's WE028) agrees with the clerk's interlinear decodes at 0.932 (shuffled keys at most 0.044) and, on a check written down first, with the clerk's decipherment of Nos. 85 and 74 at 0.911 to 0.935 (controls at most 0.131).",
   "fraction_read_method": "measured",
-  "fraction_read_source": "python measure.py (22 Sept 2026, third pass): 380 of 390 code groups of No. 88 read as sense = 0.974 (gap88 133/133 = 1.000, rem88 247/257 = 0.961; the 7 gutter-cut groups counted unread); 382/390 valued; 362/390 = 0.928 without the grade-I values. JQA's copying slips 1112 1433 read as intended (im-pa-ir-ed) per his catchword 1102 and No. 83's un-im-pa-ir-ed (sense88.tsv header). Second pass: 355/390 = 0.910. 14 Nov 2026, with the M97 code sheet (we028_no88.tsv): 384 of 390 groups sure or probable (0.985); words: remainder 172/177 = 0.972, gap 98/99 = 0.990. Image check of 14 Nov 2026 with the one-digit rule (README Conventions): words, remainder 164/177 = 0.927, nine lines 97/100 = 0.970. python measure.py after the files were brought into line with the sheet: 379 of 390 groups (927 has no value). 17 Dec 2026: rem88 l.11 570 read as 500 (was) on the image after issue #2016 (two AI looks, no person): remainder 165/177 = 0.932 (words, counted by hand from texts/no88_remainder_reading.md); measure.py not rerun.",
-  "fraction_read": 0.974,
+  "fraction_read_source": "26 Dec 2026, words over the six counted passages in outcome.texts: 1,025 of 1,144 = 0.896 (No. 29: 679 of 772). Before that, groups of No. 88 only: python measure.py (22 Sept 2026, third pass): 380 of 390 code groups of No. 88 read as sense = 0.974 (gap88 133/133 = 1.000, rem88 247/257 = 0.961; the 7 gutter-cut groups counted unread); 382/390 valued; 362/390 = 0.928 without the grade-I values. JQA's copying slips 1112 1433 read as intended (im-pa-ir-ed) per his catchword 1102 and No. 83's un-im-pa-ir-ed (sense88.tsv header). Second pass: 355/390 = 0.910. 14 Nov 2026, with the M97 code sheet (we028_no88.tsv): 384 of 390 groups sure or probable (0.985); words: remainder 172/177 = 0.972, gap 98/99 = 0.990. Image check of 14 Nov 2026 with the one-digit rule (README Conventions): words, remainder 164/177 = 0.927, nine lines 97/100 = 0.970. python measure.py after the files were brought into line with the sheet: 379 of 390 groups (927 has no value). 17 Dec 2026: rem88 l.11 570 read as 500 (was) on the image after issue #2016 (two AI looks, no person): remainder 165/177 = 0.932 (words, counted by hand from texts/no88_remainder_reading.md); measure.py not rerun.",
+  "fraction_read": 0.896,
+  "fraction_read_unit": "words",
   "codes_open": {
    "open": 2,
    "total": 1600,
@@ -854,6 +856,8 @@
     "reading": "texts/no88_gap_reading.md",
     "state": "read",
     "read_share": 0.97,
+    "cipher_words": 100,
+    "holes": 3,
     "note": "14 Nov 2026: with the M97 code sheet, 98 of 99 words by Brice Dudout's count (0.990); 'thither' (grade I) withdrawn, 1398 is thirty on the sheet, the word is restored as [there]. Strict count: the three words on one-digit slips (expectation, advice, Alexander) and [there] are holes, 95 of 99 = 0.960; impaired is kept as read on the evidence of the catchword 1102. Image check and one-digit rule, 14 Nov 2026: 818 (exp-ect-ation) and 1575 (adv-ice) are one-digit slips inside words read from the surviving sheet and count as read; 1585 (Alexander) has an overwritten digit and lacks ex, a hole; a group cut by the gutter after Chancellor's is counted as one lost word. 97 of 100 words = 0.970 (97 of 99 = 0.980 without the lost word)."
    },
    {
@@ -872,6 +876,8 @@
     "reading": "texts/no88_remainder_reading.md",
     "state": "read in part",
     "read_share": 0.932,
+    "cipher_words": 177,
+    "holes": 12,
     "note": "14 Nov 2026, with the M97 code sheet: 177 words, 161 sure, 11 probable, 2 restored, 3 unresolved (1508, 1185, 570). Brice Dudout's count takes sure and probable as read: 172 of 177 = 0.972. By the strict rule of this project only the sure words count: 161 of 177 = 0.910 (the v10 tool gives 0.905, since it also counts the marker of the clear passage); under the 95% bar, so read in part. It was 0.938 on 24 Oct 2026, when the words on gutter-cut groups and one-digit slips were not marked. Image check and one-digit rule, 14 Nov 2026: certainly (1864 for 1364), battle (588 or 568) and directly (508 for 518) count as read; to (669 for 569) is a whole word and stays a hole. 164 of 177 = 0.927, still under 95%: read in part. 17 Dec 2026: 570 on l. 11 read as 500 (was) after issue #2016 (two AI looks at the crop, no person): 165 of 177 = 0.932, still under 95%: read in part."
    },
    {
@@ -905,6 +911,8 @@
     "language": "en",
     "state": "read in part",
     "read_share": 0.826,
+    "cipher_words": 23,
+    "holes": 4,
     "summary": "Adams's comment on Swedish neutrality: if the Regent's new proclamation on the Orders in Council shows what England means by neutrality, and Sweden's meaning of it is shown by her hope of being indemnified with Norway for the loss of Finland, the roots of that neutrality are not very deep.",
     "note": "21 Nov 2026 (Andrew Beling, with AI agents): 23 words, 19 read = 0.826 (recounted 22 Nov 2026: los[s], with its s supplied, is a hole). Holes: los[s], [?expounded] (116x, last figure blotted; pound 1160 or plain 1138), [?in] (1626, not a number of the code), [?for] (9x, cut by the gutter). indemnified counts under the one-digit rule (1436 for 1426). Reading review recorded at the integration of PR #885, 23 Nov 2026.",
     "reading_review": {
@@ -924,6 +932,8 @@
     "language": "en",
     "state": "read in part",
     "read_share": 0.909,
+    "cipher_words": 55,
+    "holes": 5,
     "summary": "The end of the Swedish chargé's assurances to the Emperor Alexander: Finland is separated from the rest of Sweden by a wide gulph, and for its loss Sweden might hope to be indemnified eventually by the acquisition of Norway; the Emperor assured him he would have no objections and make no opposition.",
     "note": "21 Nov 2026 (Andrew Beling, with AI agents): a second reading, with the code sheet, of the lines first read with the rebuilt table on 22 Sept 2026 (ford1812b_notes.md). 55 words, 50 read = 0.909 (recounted 22 Nov 2026: objection[s], with its s supplied, is a hole). Holes: [?extensive] and [?loss] (groups cut by the gutter), [?Sweden] (49, United States on the sheet), [?be] (1501, A on the sheet). gulph, province and indemnified count under the one-digit rule (1236, 209, 820). Reading review recorded at the integration of PR #885, 23 Nov 2026.",
     "reading_review": {

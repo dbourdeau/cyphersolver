@@ -35,8 +35,9 @@ Nine of the 50 words use a value seen once: either, side, wished, federal, appro
 
 ## Transcription doubts
 
-- `1607` and `1543` in line 2: blotted. 1543 stands again, clear, in line 13.
-- `104` in line 3: a stroke runs along its foot. The contributor takes it for the dash that fills the line; one of the copies takes it for a deletion. *Although* is needed.
+- `1607` (line 2) - read: 1607 "to"; checked: image, decode, transcription; blotted on the film, the contributor's two further copies agree and "to the president's" needs it.
+- `1543` (line 2) - read: 1543 "spe"; checked: image, decode, transcription; blotted here, but the same word stands again, clear, in line 13.
+- `104` (line 3) - read: 104 "although"; checked: image, decode, transcription; a stroke runs along its foot. The contributor takes it for the dash that fills the line; one of the copies takes it for a deletion. "Although" is needed by the sentence.
 
 ## Remaining gaps
 

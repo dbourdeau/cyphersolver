@@ -1,6 +1,6 @@
 # Henri IV to the baron du Tour, Monglat, 14 April 1603 (BnF, Français 20651, f. 81v)
 
-**Status: read in part (91.7 % of the cipher words; open avenues).** Reading by Joshua Farrow (warrofua) with Claude, issue #3974, CC BY 4.0. No person has checked it.
+**Status: read in part, open avenues.** 200 of 218 cipher words (91.7 %). Reading by Joshua Farrow (warrofua) with Claude, issue #3974, CC BY 4.0. No person has checked it.
 
 The King writes to his ambassador with James VI of Scotland, eleven days after the death of Elizabeth I. The baron du Tour is to find out, if the
 moment is right, whether James still wants a marriage of his eldest son with Henri's daughter, and to ask the sieur de Beaumont first.
@@ -17,8 +17,15 @@ moment is right, whether James still wants a marriage of his eldest son with Hen
 one kind of sign cancels the sign before it, another repeats it.
 
 The values come from the words written over the cipher in 1603 on the next pages, ff. 82r-82v (76 shapes, 619 signs), and on f. 81v itself (4 shapes, 10 signs).
-Eleven shapes (21 signs) have a value from the sense only: *luy* (six places), *f*, *tant*, *comme*, *occasion*, and *il, quand, nous, rien, i* once each; 46 is open.
-Satoshi Tomokiyo had already reconstructed this cipher ("Maupas du Tour 1602-1603", from fr. 15972). The contributor did not use his table, and it was not compared here.
+Ten shapes (20 signs) have a value from the sense only: *luy* (six places), *f*, *tant*, *comme*, *occasion*, and *il, quand, nous, rien, i* once each; 46 (one sign) is open.
+Satoshi Tomokiyo had already reconstructed this cipher ("Maupas du Tour 1602-1603", from fr. 15972). The contributor did not use his table.
+**Compared on 26 Dec 2026** (his picture henryiv_Tour.png on [henryiv.htm](https://cryptiana.web.fc2.com/code/henryiv.htm#Tour), by an AI agent): it is the same cipher.
+
+- 46 is not in his table, so it stays open.
+- Four of the ten values taken from the sense are in it: *luy*, *comme* (60), *il* (W) and, with his question mark, *tant*. They cover 11 of the 20 signs.
+- Not in it: *rien, nous, occasion, i*, and the figure 5 for *f*. For the inverted T he has "grand?", here it is *quand*.
+- Small differences: the double cross is *faire* in his table and *faict* here; the sign like a pi is *se* there and *si* here; the figure 9 is *c* there and *d* here;
+  he takes the 8 with an open top for a null, here it is *y* (one place). The words of 1603 over this letter support the values used here for the first three signs. No count changes.
 
 170 of the 650 signs of f. 81v carry a letter of 1603 ([glosses_f81v.tsv](glosses_f81v.tsv)); 154 agree with the key. The other places are explained in that file and in the reading.
 
@@ -43,6 +50,19 @@ No printing or decipherment of this letter found by the contributor (Berger de X
 The King's letter to Beaumont of the same day gives the same instruction in short (Laffleur de Kermaingant, *Mission de Beaumont*, 1895, pièces justificatives, p. 109).
 Not checked: CSP Scotland XIII, BnF fr. 15972-15976, DECODE.
 
+## Transcription doubts
+
+- s29 or s20 (line 9, sign 5) - read: s29 "s"; checked: image, decode, transcription; the top is like s29, the tail is a blotted loop; second reader s20 "r"; "soit" needs s; counted as a hole.
+- s77 or s39 (line 9, sign 32) - read: s77 "de"; checked: image, decode, transcription; half lost in the gutter; second reader s39 "l"; "desire" needs de; counted as a hole.
+- blot (line 14, sign 27) - read: s13 "o"; checked: image, decode, transcription; second reader nothing; "filz" follows; counted as a hole.
+- s88 (line 15, sign 2) - read: a blotted sign taken for "is"; checked: image, decode, transcription; second reader nothing; "filz aisné" stands in the King's letter to Beaumont of the same day; counted as a hole.
+- s21 or s40 (line 15, sign 10) - read: s21 "re"; checked: image, decode, transcription; second reader s40 "l", which "fille" needs; counted as a hole.
+- s28 (line 17, sign 1) - read: s28 "t"; checked: image, decode, transcription; a single letter, no word found; counted as a hole.
+- s04 (line 23, sign 20) - read: s04 "n"; checked: image, decode, transcription; in the gutter, second reader nothing; "personnes"; counted as a hole.
+- s35 or s33 (line 25, sign 9) - read: s35 "f"; checked: image, decode, transcription; second reader s33 "c", which "indiscretion" needs; counted as a hole.
+
+All other places where the two transcriptions differ give the same value (`differences.tsv`).
+
 ## Remaining gaps
 
 - 46, after *audit* (*royaume* would fit) - blocker: no-key-material
@@ -51,15 +71,14 @@ Not checked: CSP Scotland XIII, BnF fr. 15972-15976, DECODE.
 
 ## Open avenues
 
-- Tomokiyo's table for the sign 46 and for the eleven values from the sense.
+- A second copy of this letter, for the thirteen words with a wrong or missing sign and for 46.
 - The other letters of the King and Villeroy in this volume, mostly without words over the cipher (views 34, 72-73, 82-84, 87-89).
 
 ## Escalation
 
-- [x] siblings: ff. 82r-82v, with the words of 1603, gave the key
-- [ ] siblings: the other letters of the volume in this cipher not read
+- [x] siblings: ff. 82r-82v, with the words of 1603, gave the key; the other letters of the volume in this cipher are not read (open avenue)
 - [x] clear-pages: ff. 81r-82v, the clear parts of this letter
-- [x] known-keys: the cipher is on Tomokiyo's site; table not compared
+- [x] known-keys: Tomokiyo's table compared on 26 Dec 2026: same cipher, 46 not in it, four of the ten values from the sense confirmed
 - [x] print: see Prior work
 - [x] key-rebuild: 90 of 91 shapes have a value
 - [x] retry: second transcription, 19 differences, none changes a word that is counted as whole

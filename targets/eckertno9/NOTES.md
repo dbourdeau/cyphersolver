@@ -45,9 +45,9 @@ These are accusations and rumours of the time. They prove nothing against the pe
 
 ## Transcription doubts
 
-- T1 `pass` - read: pass; checked: image (item 8275); the volunteers' text has "pop"
-- N1 `within` - read: within; checked: image by the contributor's AI model only, and the clear copy; the volunteers' text has "another"
-- N3 `tend` - read: tend, for "send"; checked: image by the contributor's AI model only
+- T1 `pass` - read: pass; checked: image (item 8275), decode ("that some of the parties may not pass under that guise"); the volunteers' text has "pop"
+- N1 `within` - read: within; checked: image (by the contributor's AI model only), decode, the clear copy; the volunteers' text has "another"
+- N3 `tend` - read: tend, for "send"; checked: image (by the contributor's AI model only), decode ("send me short message")
 
 ## Images checked
 

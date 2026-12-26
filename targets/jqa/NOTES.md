@@ -6,7 +6,7 @@ Page split, 14 Oct 2026 (one key, one entry): this entry was shown on the combin
 pages: this one is `docs/jqa.html`; Erving's letter, a different cipher with its own page, is `docs/erving1807.html`
 (folder `../erving1807/`). `legation.html` is a stub pointing to both.
 
-Status: read in part (24 Oct 2026; kept on 14 Nov 2026, see "Integration check" and "Image check of the seven one-digit groups": remainder 164 of 177 words, 0.927; nine lines 97 of 100, 0.970; 17 Dec 2026: 570 on rem88 l.11 read as 500, *was*, after issue #2016: remainder 165 of 177, 0.932, still read in part). The paragraph below is the group count of 22 Sept 2026 (third pass). No. 88, measured with `measure.py`: **380 of 390 code groups read as sense
+Status: read in part, open avenues (since 26 Dec 2026: the blind check of 85 numbers in No. 29 is still to come; over the six counted passages 1,025 of 1,144 words, 0.896; read in part since 24 Oct 2026; kept on 14 Nov 2026, see "Integration check" and "Image check of the seven one-digit groups": remainder 164 of 177 words, 0.927; nine lines 97 of 100, 0.970; 17 Dec 2026: 570 on rem88 l.11 read as 500, *was*, after issue #2016: remainder 165 of 177, 0.932, still read in part). The paragraph below is the group count of 22 Sept 2026 (third pass). No. 88, measured with `measure.py`: **380 of 390 code groups read as sense
 (0.974)**; the nine lines Ford left out 133/133 (1.000), the remainder 247/257 (0.961). 382/390 groups have a value;
 362/390 (0.928) without the grade-I values. Still open: 7 groups cut by the microfilm gutter (needs the original)
 and 3 single code groups (1508, 1185, 570; 570 read as 500 on 17 Dec 2026, see "570 read as 500" below, so two remain).

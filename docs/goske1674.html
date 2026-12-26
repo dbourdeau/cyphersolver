@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A flagstaff signal in cipher: Isbrand Goske at the Cape, 1674</title>
+<meta name="description" content="In June 1674 the governor of the Cape of Good Hope told the Dutch East India Company, in cipher, how a ship could see from far out whether the Cape was safe. The key was recovered from the numbers alone: 46 of 58 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">A 10 1 55 &middot; B 49 73 &middot; C 25 67 31 13 &middot; E 70 1 &middot; F 37 40 70 22 4 7<br>Dat s[o] lang de stengh</div>
+  <p class="kicker">Cape of Good Hope &rarr; the Dutch Republic &middot; shifting alphabet in numbers &middot; 2 June 1674 &middot; key from the cipher alone, partial</p>
+  <h1>A flagstaff signal in cipher: Isbrand Goske at the Cape, 1674</h1>
+  <p class="sub">How could a ship tell from the open sea that the Cape was safe? The governor put the answer in cipher, and kept the key from his own council.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only &middot; partial, 46 of 58 words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Governor Isbrand Goske and his council, Fort de Goede Hoop, to the Heren XVII, the directors of the Dutch East India Company (VOC), 2 June 1674. Twenty lines of it hold words in cipher.</dd>
+  <dt>Where</dt><dd>Nationaal Archief, The Hague, 1.04.02 (VOC), inv. 4010, scans <a href="https://service.archief.nl/iip/iipsrv?IIIF=5b/f3/08/73/e9/f8/4c/fc/b4/ab/ff/08/14/15/b9/39/ee3fa075-e26f-4028-a6f2-03dad616652c.jp2/full/full/0/default.jpg" rel="noopener">1046</a> and <a href="https://service.archief.nl/iip/iipsrv?IIIF=5b/f3/08/73/e9/f8/4c/fc/b4/ab/ff/08/14/15/b9/39/447d8544-2f99-44fb-bf96-6ed1674a42b1.jp2/full/full/0/default.jpg" rel="noopener">1047</a>, fols. 900r&ndash;901r.</dd>
+  <dt>The cipher</dt><dd>A capital letter, then numbers. The capital says where the alphabet starts for that one word, and each letter has three numbers in a row.</dd>
+  <dt>How it was deciphered</dt><dd>From the numbers alone. The rule was fixed on the first 25 words and then tried on the other 33.</dd>
+  <dt>What it says</dt><dd>As long as the flagstaff stands on Lion&rsquo;s Head, all is well. If it is gone, things are bad.</dd>
+  <dt>Still open</dt><dd>Twelve words: eleven slips of the writer and one doubtful capital. What each should be is fairly plain, but no key sheet or clear copy proves it.</dd>
+  <dt>Credit</dt><dd>Craig Vander Galien, with AI agents: found the letter, transcription, key and decipherment (<a href="https://github.com/dbourdeau/cyphersolver/pull/4117" rel="noopener">PR #4117</a>).</dd>
+</dl>
+</div>
+
+<h2 id="signal"><span class="num">01</span> The signal</h2>
+<p>Ships from the Netherlands were ordered to stop at the Cape for fresh food and water. In this time of war, the governor writes, a captain might sail past and say afterwards that the Cape had not looked safe. So he names a sign that can be seen from out of gunshot.</p>
+<figure data-credit="Nationaal Archief, The Hague, 1.04.02 (VOC), inv. 4010, scan 1046, fol. 900r (public domain)"><img src="goske1674_scan1046.jpg" width="1200" height="358" alt="Six lines of numbers separated by colons, with a large capital letter before each group" loading="lazy"><figcaption>The first six lines of the cipher. Each capital letter starts a new word.</figcaption></figure>
+<figure class="creveal" data-src="reveal/goske1674.json"></figure>
+<p>In English, with the marked words in brackets:</p>
+<blockquote><p>That [so] long as the flagstaff is seen [set up] on Lion&rsquo;s Head, [with] or without a flag, it shall be a [sure] sign of [good condition], but if it is gone, of things going [badly]. Because of the [return] fleet no ordinary [flag] can fly all the time.</p></blockquote>
+<p>The same holds for the flagstaff and flag on Robben Island. A flag can fail, he goes on; a flagstaff that has been cut down can be put back only with great trouble. He has sent the same notice to Batavia and Ceylon.</p>
+<p>Under the date Goske added a note in his own hand: the council members do not know the ciphers in this letter, and he answers for that himself.</p>
+
+<h2 id="key"><span class="num">02</span> How the cipher works</h2>
+<p>The alphabet has 24 letters; I and J are one letter, and so are U and V. Under the capital A, the numbers 1, 2, 3 mean <i>a</i>, 4, 5, 6 mean <i>b</i>, and so on up to 72. Under B the whole row moves by one: 1, 2, 3 mean <i>b</i>.</p>
+<table>
+<thead><tr><th>Capital</th><th>Numbers</th><th>Counted from the capital</th><th>Word</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>10, 1, 55</td><td>4th, 1st and 19th letter from A</td><td><i>dat</i> (that)</td></tr>
+<tr><td>E</td><td>70, 1</td><td>24th and 1st letter from E</td><td><i>de</i> (the)</td></tr>
+<tr><td>L</td><td>70, 10, 13</td><td>24th, 4th and 5th letter from L</td><td><i>kop</i> (head)</td></tr>
+</tbody>
+</table>
+<p>When a letter comes twice in a word, the writer takes its second number, then its third. Of the 268 numbers, 263 follow this habit exactly.</p>
+<p>The habit gave the cipher away. The first number of every one of the 58 words is the first of a set of three. With the sets known, words with the same capital behave like plain Dutch, and words with different capitals do not. Lining them up showed that the capitals only move the alphabet. Nothing else is left to choose in the key.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The key was fixed on words 1 to 25. On words 26 to 58 it gives 26 of 33 words exactly; on the first 25 it gives 20. That the second part was kept apart rests on the contributor&rsquo;s own record.</li>
+<li>Our review mixed up the capitals 10,000 times. The real order gives 28 words found in our Dutch word list; the best mixed order gives 10.</li>
+<li>Later company letters agree. In 1675 the ship <i>de Vrije Zee</i> sailed past the Cape after seeing no flagstaffs or flags on Lion&rsquo;s Head or Robben Island. The Cape answered in January 1676 that both staffs had been standing.</li>
+<li>An AI model compared the first ten cipher lines with scan 1046 for the review, and they agree. Craig Vander Galien looked at 12 single signs by eye, without seeing the reading. No person has checked the full reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> The twelve open words</h2>
+<table>
+<thead><tr><th>Word</th><th>What the key gives</th><th>Probably meant</th><th>What went wrong</th></tr></thead>
+<tbody>
+<tr><td>2</td><td>s?</td><td><i>so</i></td><td>73 for 37</td></tr>
+<tr><td>10</td><td>npgerict</td><td><i>opgerict</i></td><td>10 for 13</td></tr>
+<tr><td>14</td><td>mct</td><td><i>met</i></td><td>60 for 64</td></tr>
+<tr><td>19</td><td>eqwqd</td><td><i>seker</i>, uncertain</td><td>the capital looks like L; only Z gives a word</td></tr>
+<tr><td>24</td><td>whlstant</td><td><i>welstant</i></td><td>43 for 34</td></tr>
+<tr><td>28</td><td>qvdlick</td><td><i>qvalick</i></td><td>43 for 34</td></tr>
+<tr><td>32</td><td>retovv</td><td><i>retovr</i></td><td>32 for 23</td></tr>
+<tr><td>38</td><td>vlg</td><td><i>vlag</i></td><td>37 left out</td></tr>
+<tr><td>41</td><td>vlah</td><td><i>vlag</i></td><td>64 for 61</td></tr>
+<tr><td>45</td><td>eilanx</td><td><i>Eilant</i></td><td>43 for 34</td></tr>
+<tr><td>46</td><td>zaltn</td><td><i>steng</i>, uncertain</td><td>capital Q for K</td></tr>
+<tr><td>48</td><td>oer</td><td><i>over</i>, uncertain</td><td>22 left out</td></tr>
+</tbody>
+</table>
+<p>Five of the slips are two figures the wrong way round. In Dutch 34 is said &ldquo;four and thirty&rdquo;, so a writer who hears the number may put down 43. A clear copy may survive in the Cape letter books in Cape Town (C 496&ndash;498), which are not online.</p>
+<p>No clear text or earlier decipherment of the passage was found: not in the machine-read volumes of the company, not in the printed Cape journals and resolutions, and not in the literature on Dutch ciphers that could be searched. Several modern books were not seen.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Nationaal Archief, The Hague, 1.04.02 (VOC), inv. 4010, <a href="https://service.archief.nl/iip/iipsrv?IIIF=5b/f3/08/73/e9/f8/4c/fc/b4/ab/ff/08/14/15/b9/39/ee3fa075-e26f-4028-a6f2-03dad616652c.jp2/full/full/0/default.jpg" rel="noopener">scan 1046</a> and <a href="https://service.archief.nl/iip/iipsrv?IIIF=5b/f3/08/73/e9/f8/4c/fc/b4/ab/ff/08/14/15/b9/39/447d8544-2f99-44fb-bf96-6ed1674a42b1.jp2/full/full/0/default.jpg" rel="noopener">scan 1047</a>.</li>
+<li>The later letters on the signal: the same archive, inv. 1314, scans 343&ndash;344, and inv. 1321, scan 778. The Batavia letter of the same day, without the cipher: inv. 1302, scans 1685&ndash;1688.</li>
+<li>Craig Vander Galien, transcription, key and reading, <a href="https://github.com/dbourdeau/cyphersolver/pull/4117" rel="noopener">PR #4117</a>. The searches in print are listed in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/goske1674/PRIOR_ART.md">PRIOR_ART.md</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/goske1674">targets/goske1674</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

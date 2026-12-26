@@ -1,4 +1,4 @@
-# Henrietta Maria's household (St Germain) to Charles I, September 1645 — Lasry's "TNA SP 106" key — TNA SP 106/10 — NOTES
+# Henry Jermyn (St Germain) to Lord Digby, September 1645 — Lasry's "TNA SP 106" key — TNA SP 106/10 — NOTES
 
 Status: read from existing decipherment; also in print (26 Dec 2026). The three readings in texts/ are from the key decode (22 Oct 2026, b14).
 
@@ -61,9 +61,9 @@ DECODE's and Lasry's work):
 
 | record | folios | date (Lasry) | language | groups (measured) |
 |---|---|---|---|---|
-| R785 | 213–215 | St Germain, 1 Sept 1645 ("the Queen is perfectly recovered"), signed 120 | English | 1882 (172 distinct) |
+| R785 | 213–215 | St Germain, 1 Sept 1645 ("the Queen is perfectly recovered") | English | 1882 (172 distinct) |
 | R790 | 230–232 | St Germain, 22 Sept 1645 (penal laws, Sir Kenelm Digby at Rome) | English | 769 (121 distinct) |
-| R923 | 233–234 | St Germains, 29 Sept 1645 (the Duke of Lorraine's "little remote hopes"), signed 120 | English | 722 (119 distinct) |
+| R923 | 233–234 | St Germains, 29 Sept 1645 (the Duke of Lorraine's "little remote hopes") | English | 722 (119 distinct) |
 
 Counts: `python docs/_check_profile.py --measure targets/hm1645/decode/R<id>_ciphertext.txt` over the cipher lines
 of Lasry's interlinear file (`decode/`, not committed).
