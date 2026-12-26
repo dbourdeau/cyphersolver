@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "target": "supplgrec223",
+ "title": "BnF Supplément grec 223: two riddles and a letter address in invented signs",
+ "documents": [
+  {
+   "id": "end-leaves",
+   "read": "read",
+   "shelfmark": "Paris, BnF, Supplément grec 223, first front leaf (I) recto and f. 64v (Gallica btv1b11005068p, views 3 and 72)",
+   "date": "volume catalogued 16th century; the notes are not dated",
+   "year": 1550,
+   "country": "unknown",
+   "language": "Greek",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate paragraph"
+    ],
+    "source": "Small Greek above part of line A3; the opening of the letter address in ordinary letters two lines above it.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 197,
+    "distinct": 25,
+    "unit": "symbols",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF, native-size crops of a black-and-white microfilm",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "A blind second transcription by a separate AI agent has the same signs in 193 of 197 places, counted by line."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution with invented signs, spelled by sound, vowels stacked on consonants, with a few variant signs.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "doubled_letters": "written single",
+  "sibling_key": "none",
+  "notes": "Variants: two signs for kappa, three for sigma, two for iota, one for the pair sigma-tau. Accents and breathings are written as in Greek."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "None found: BnF catalogue, Pinakes, the project's DECODE harvest and web searches have nothing on the notes. Riddle collections and Filimon 2019 not opened.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Asked for a sweep of old Greek ciphers in the BnF, to break and write up what was found. No hint on this target.",
+  "tools": [
+   "decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "Found among opening and closing leaves of 258 volumes; IIIF crops of views 3 and 72 at native size.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The small Greek above line A3, 'out of a white rock a man', laid on the signs gave twelve values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The other values from the words they complete: teacher, there where I ran, had; two sign shapes (iota, final sigma) separated only then.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "f. 64v decoded with the key gives the same opening words as the clear line above it, not used for the key; three signs occur only on f. 64v.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Blind second transcription by a separate AI agent: 193 of 197 signs the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key replay: 189 of 193 units exact, 4 marked, none unmarked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Neither riddle found in print; two folk parallels online; main riddle collections not opened.",
+   "result": "partial"
+  },
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 197 tokens, 25 types, el-phonetic order 4: reading -2.676 per letter; random keys -6.755 (z 5.0); key annealed onto shuffled ciphertext best -3.156 (mean -3.386, z 4.5); annealer on the real text -2.367. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-25", "model": "el-phonetic", "file": "validation.tsv", "tokens": 197, "types": 25, "tokens_per_type": 7.88, "score": -2.676, "nulls": {"random keys": {"n": 200, "mean": -6.755, "sd": 0.816, "max": -4.756, "z": 5.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.386, "sd": 0.158, "max": -3.156, "z": 4.5, "p": 0.1429}}, "power": -2.367, "verdict": "pass", "notes": "claimed per-occurrence score -2.676; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.367"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Small Greek written above part of the cipher gave the first twelve values; a clear copy of another passage confirmed the key.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.96,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "cipher.txt: 197 signs, less 8 at the dark end of line A1 and the smudged end of line A3 that are read only by sense",
+  "fraction_read_unit": "tokens",
+  "verification": ["independent clear copy", "statistical test"],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "end of line A1, signs before τη",
+    "blocker": "illegible",
+    "detail": "dark edge of the microfilm"
+   },
+   {
+    "item": "line A3, end of ἐξελήλυθε",
+    "blocker": "illegible",
+    "detail": "smudged and corrected"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "end-leaves",
+    "label": "First front leaf and f. 64v",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "state": "read",
+    "language": "Greek",
+    "translation": "translation.txt",
+    "summary": "Two riddles, one headed 'about the dead', and the opening of a model letter, added on the end leaves of a 16th-century volume. The second riddle goes on in Greek written with Latin letters.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6",
+     "date": "2026-12-25",
+     "note": "Coherent sentences; one verb and one participle rest on damaged signs."
+    }
+   }
+  ],
+  "notes": "Counted by the model; the second transcriber was another agent of the same model family, not a person."
+ }
+}
