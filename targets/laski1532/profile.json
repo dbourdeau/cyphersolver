@@ -1,0 +1,259 @@
+{
+ "schema_version": 1,
+ "target": "laski1532",
+ "title": "Hieronymus Łaski to Landgrave Philip of Hesse, Königsberg, 23 May 1532, for the Kings of France and Hungary: three pages in the cipher of the Bavarian chancellor Eck (key of 11 February 1532)",
+ "documents": [
+  {
+   "id": "hstam-3-2985-f40",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) Nr. 2985, ff. 40r-41r (images 0036 right, 0037 left and right)",
+   "date": "23 May 1532",
+   "year": 1532,
+   "country": "Germany",
+   "route": "Hieronymus Łaski, envoy of King John Zápolya, at Königsberg -> Landgrave Philip of Hesse",
+   "places": {
+    "from": "Königsberg",
+    "to": "Kassel"
+   },
+   "language": "Latin",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Łaski's own clear letter, f. 42 (clear_letter.txt); German translation of the time, ff. 44-45; decipherment made in the archive in 1878, f. 39 (copy_1878.txt); pencilled letters above the signs.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1533,
+    "distinct": 45,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Hessisches Staatsarchiv Marburg, public viewer, images saved by hand; not reproduced",
+    "image_quality": "fair",
+    "notes": "Two separate AI copies, made without key or clear text from images cleaned of the pencilled solution; 53 differences settled by a third AI reader on the untouched images. 22 words with a doubtful sign, or one that the key does not explain, in doubts.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution with invented signs: one to three signs for a letter here, signs for ll, ss, rr, nn, ch and sc, and one sign each for Ferdinand, the King of France and the King of Hungary. The writer leaves gaps between words. Same key as eck1532.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 45,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 3,
+   "kinds": [
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "notes": "Key sheet: HStAM Best. 3 Nr. 1450, images 0006 and 0008-0010, dated 11 February 1532, published in targets/eck1532. The sheet was not seen by us; signs were matched by its description there."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear letter (f. 42), German translation (ff. 44-45) and archive decipherment of 10 January 1878 (f. 39), all in Nr. 2985. No printed edition was found in a web search.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext"
+  ],
+  "attack": "sibling key",
+  "human_role": "Andrew Beling directed the work and saved the images from the archive's viewer. AI agents did the rest. No person has checked the signs against the images.",
+  "tools": [
+   "decode.py",
+   "count.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Andrew Beling, with AI agents: the file is online; it was read image by image, and the cipher letter, the clear letter, the German translation and the copy of 1878 were found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: two separate copies of the signs; 1502 of 1546 agreed outright.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Andrew Beling, with AI agents: a program found most letter values from the signs with a Latin language model. Traces of the pencilled solution were left on the images, so this is not claimed as a solution from the ciphertext alone.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the key was recognised as that of eck1532: 31 of the 33 values found before agree, two were wrong. The sheet settled seven more signs, among them Ferdinand, France and Hungary.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: 264 of 298 words from the image alone, 284 with a doubtful sign settled by the sentence; English translation.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: 1000 keys with the letter values shuffled give at most 27 words (count.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: compared word by word with the clear letter and the copy of 1878; one value corrected (OO = n, for nam). A last check on the image recovered two faded signs and a second \"etc.\" flourish.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key is that of 11 February 1532, published in targets/eck1532 from the key sheet in HStAM Best. 3 Nr. 1450. Most values had been found by a program and from the Latin before the key was recognised, but on images with traces of a pencilled solution. The value i of the b-shaped 6 is known only from the clear letter, and its two words are counted as holes.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "first_break": false,
+  "fraction_read": 0.886,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 264 of 298 cipher words with every sign plain on the image; 284 (0.953) with 20 words in which only one of the possible shapes of a doubtful sign makes sense; 12 words misspelled by the writer; 2 with a plain sign to which the key gives another letter.",
+  "verification": [
+   "independent clear copy",
+   "contemporary decipherment",
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "A key sheet of 11 February 1532 in another file of the same archive (targets/eck1532), and the clear letter of the writer himself (f. 42). 1000 shuffled keys give at most 27 of the words.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1532",
+    "note": "Łaski's own clear letter (f. 42) and the Hessian chancery's German translation (ff. 44-45)"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1878-01-10",
+    "note": "decipherment in the archive at Marburg, 10 January 1878 (f. 39); the signature is not certain, perhaps Wyss"
+   },
+   {
+    "who": "williamsv",
+    "role": "key or decipherment used",
+    "date": "2026-12-19",
+    "note": "William L. L. Williams V: the key of 11 February 1532, targets/eck1532"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-21",
+    "note": "Brice Dudout: separate reading of the key sheet (PR #2804); its looped cross for r is used here"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: the letter located in the online images of Nr. 2985 (catalogue 562 has it as not digitised)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, comparison with the period texts, reading and translation"
+   },
+   {
+    "who": "ajbeling",
+    "role": "identification",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: the letter recognised as written in the key of eck1532"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the b-shaped 6 in pecuniis and maii",
+    "blocker": "needs-physical-access",
+    "detail": "The published key sheet has it as b, the words need i. Only the sheet itself, in Nr. 1450, can show whether it also stands for i. The words are certain from the clear letter."
+   },
+   {
+    "item": "20 words with a doubtful sign",
+    "blocker": "needs-physical-access",
+    "detail": "Blots and broken strokes on a black and white film image; the leaf or a colour photograph could show more. The words are certain from the clear letter."
+   },
+   {
+    "item": "12 words misspelled by the writer",
+    "blocker": "open-codes",
+    "detail": "The signs are plain; the clear letter shows what was meant."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "hstam-3-2985-f40",
+    "label": "Hieronymus Łaski to Philip of Hesse, 23 May 1532",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "contemporary": "clear_letter.txt",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.886,
+    "cipher_words": 298,
+    "holes": 34,
+    "summary": "Łaski, for the Kings of France and Hungary, asks Philip to bring about the league that is being negotiated in Munich. The Sultan is coming with a great army, and Philip must tell nobody.",
+    "note": "Could be read at the time. 0.886 is the count from the image alone: the holes are 20 words with a doubtful sign, 12 misspelled by the writer and 2 where the key gives another letter. With the doubtful signs settled by the sentence it is 284 of 298 (0.953)."
+   }
+  ]
+ }
+}

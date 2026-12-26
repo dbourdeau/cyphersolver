@@ -1,0 +1,142 @@
+# Hieronymus Łaski to Landgrave Philip of Hesse, Königsberg, 23 May 1532: three pages in cipher
+
+Status: read in part by the image alone (264 of 298 cipher words, 0.886); 284 of 298 (0.953) when a doubtful sign is settled by the sentence. **It could be read long before us:** Łaski's own clear letter with the same text lies next to it, the Hessian chancery translated it into German at the time, and the archive deciphered it in 1878.
+
+**Two findings are new.** The key is one that is already in this repository: the key of 11 February 1532 between the Bavarian chancellor Leonhard von Eck and Landgrave Philip ([`../eck1532`](../eck1532)). And the file is online; catalogue 562 says "Not digitised".
+
+## What it says
+
+Łaski writes from Königsberg for two kings at once, Francis I of France and John Zápolya of Hungary. In this letter:
+
+- Nothing has been settled between Zápolya and Ferdinand of Habsburg.
+- His plans in Silesia fell through when the Duke of Opole died. Margrave George of Brandenburg had some of the castles; Ferdinand took the rest, with the money.
+- So he went to Duke Albert of Prussia, to bring him into **the league that was being negotiated in Munich**. He presses Philip to bring that league about.
+- Zápolya's chamberlain reached him two days earlier. The king is marching from Transylvania to Buda with 12,000 horse. The Sultan is coming, and was at Adrianople on 24 April.
+- **Philip must tell nobody about the Turks.** It could harm "our affairs, and most of all those that your lordship desires", probably the league.
+
+## The key is Eck's key of 11 February 1532
+
+`eck1532/key.tsv` describes a key sheet in another file of the same archive (HStAM Best. 3 Nr. 1450, images 0006 and 0008 to 0010). William L. L. Williams V published it here, and Brice Dudout read the sheet separately (PR #2804).
+
+| | |
+|---|---|
+| signs whose value we had before we compared the keys | 33 |
+| of these, the value agrees with the sheet | 31 (once *sch* on the sheet for our *sc*) |
+| wrong before, corrected | `L` is z, not s; `OO` is n, not i |
+| open before, settled by the sheet | `13` Ferdinand, `H` France, `T~` Hungary, `8` t, `Γ` rr, `+` r, `‡` nn |
+| does not fit | `6b`, see below |
+
+`key.tsv` gives the entry of `eck1532` for every sign and says how well it fits. **We compared descriptions, and the page of Eck's letter shown on this site. We have not seen the sheet itself.** For `Om` (e), `W8` (ch) and `ZD` (s) the value agrees, but the shape is not certain to be the one on the sheet.
+
+**One sign goes against it.** `6b` looks like the *b* of the sheet, but the two words where it stands need *i*: *pecuniis* and *maii*. The *i* of the sheet has a cross over the 6. Both words are counted as not given by the key.
+
+So in May 1532 Łaski wrote to Philip with the key that Philip shared with the Bavarian chancellor. How he came to have it, the letter does not say.
+
+It is **not** the key of Łaski's letters of 1529 to 1531 in [`../kaa4591b`](../kaa4591b), which catalogue 562 proposed to test: of 10 shapes that both have, none has the same value. The keys of `kaa4591`, `sperantio1534` and `wardein1537` do not fit either.
+
+## How the cipher works
+
+Letters have one to three signs in this letter. Double letters (ll, ss, rr, nn) and ch, sc have their own. Names of rulers are one sign. The writer leaves gaps between the words.
+
+    f40r.L07:   mu m V 4 U    3 g    Zt m 4 π    ne 3 M    mu m U    O 3 d U M 4 π    h 4 M
+                d  u b i o    e t    q  u i a    h  e c    d  u o    n e g o c i a    s i c
+
+## The count
+
+| of 298 cipher words | | |
+|---|---|---|
+| every sign is plain on the image, and the key gives the word | **264** | **0.886** |
+| one sign (once two) is doubtful, and only one of the possible shapes makes sense | 20 | |
+| together | **284** | **0.953** |
+| the signs are plain, but the writer misspelled the word | 12 | |
+| the sign is plain, but the key does not give the word (*pecuniis*, *maii*) | 2 | |
+
+- In 232 of the 264 words the two blind copies agreed from the start. In the other 32 a third look at the untouched image settled the sign.
+- The 20 doubtful words are marked `[?word]` in `reading.md`. **The writing is unclear there.** `doubts.tsv` lists every shape and what it would give: for example *nam* ("for") or *tam*, *Budam* or *bunam* or *butam*.
+- With the letter values shuffled 1000 times, no key gives more than 27 words (`count.py`).
+- Four figures in clear (12000, 24, 23, 32), a spiral flourish for "etc." that stands twice (f40r.L01, f40v.L12; the clear letter has ".etc." at the second place), five groups struck out by the writer and a bold stroke are not counted.
+
+**Misspelled words** (the reading mends them in brackets): *constiturum* for constitutum, *Scesia* for Slesia, *ommia* for omnia, *ascie* for ascire, *nihelominus* for nihilominus, *quecunqe* for quecunque, *Transilua* for Transiluania, *Andrinoaoli* for Andrinopoli, *nim* for nam, *aosset* for posset, *nostis* for nostris, *scribim* for scribam. He also left out *inter* after "de concordia".
+
+## How the key was found
+
+1. Two AI readers copied the signs separately. They did not have the clear letter, the copy of 1878 or a key.
+2. A program found most of the letter values from the signs, with a language model of Latin. The rest came from the Latin words.
+3. The result was compared with the clear texts, and then with the keys in this repository. That is when `eck1532` was recognised.
+
+**This is not a clean solution from the ciphertext alone.** Someone, probably the archivist of 1878, pencilled the solution letter by letter above every line. The readers worked on images from which the pencil had been removed, but traces were left. The third reader worked on cut-outs of the untouched images. So no claim is made for step 2; the values rest on the key sheet.
+
+One value was wrong until the comparison: the large round O (f40r.L11, f40v.L10) was taken for *i*. It is the capital form of the sign for *n*; the word is *nam*, as in the clear letter.
+
+## The other texts of this letter
+
+All in the same file:
+
+| what | where |
+|---|---|
+| Łaski's clear letter, signed with his titles | f. 42, images 0038 right and 0039 left (`clear_letter.txt`) |
+| German translation of the time, by the Hessian chancery, signed for him "hie. Lasky" | ff. 44-45, images 0040 right and 0041 (not transcribed) |
+| decipherment of 1878 | f. 39, images 0035 right and 0036 left (`copy_1878.txt`) |
+
+- The clear letter has the words that the signs shorten or spoil. It says *Rex Francie* and *princeps meus Hungarie Rex* where the cipher has one sign each; the archivist of 1878 copied the three signs for names and left them open. It has *tractatur* where the cipher has *tractantur*.
+- The day of the chamberlain's arrival is *pridie* in Latin, "vorgestern" (the day before yesterday) in the German translation. Our translation follows the German.
+- The archivist's signature is not certain; it may be "Wyss". The date is 10 January 1878.
+
+## What was happening
+
+- **Hungary had two kings** after 1526, [John Zápolya](https://en.wikipedia.org/wiki/John_Z%C3%A1polya) and Ferdinand of Habsburg. [Hieronymus Łaski](https://en.wikipedia.org/wiki/Hieronymus_%C5%81aski), a Polish nobleman, was Zápolya's envoy and had won him the Sultan's support in 1528. He signs as palatine of Sieradz and voivode of Transylvania.
+- **The league.** In 1532 Bavaria, Hesse and Saxony worked with France against Ferdinand's election as King of the Romans. `eck1532` sets Eck's letters in the same months, after the Treaty of Scheyern (May 1532). Łaski's letter of 23 May shows the talks "in Monacho" while they were still open. That they are the talks that led to Scheyern is our inference from the date and the place.
+- **Opole.** Duke [Jan II of Opole](https://en.wikipedia.org/wiki/Jan_II_the_Good) died on 27 March 1532 without an heir.
+- **The Sultan** besieged [Kőszeg](https://en.wikipedia.org/wiki/Siege_of_K%C5%91szeg) in August 1532. The date in Łaski's letter, Adrianople on 24 April, was not checked against another source.
+
+## Source
+
+Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv des Landgrafen Philipp) Nr. 2985, ff. 40r, 40v and 41r; images 0036 right, 0037 left and 0037 right of the archive's public viewer (digitalisate-he.arcinsys.de/hstam/3/2985/). No image is reproduced here. The images are black and white, from a film. A statement of the licence for this file was not looked up.
+
+## Who read it before
+
+- The recipient, in 1532: clear letter and German translation in the same file.
+- An archivist in Marburg, in 1878.
+- In print: no edition was found in a web search. A. Hirschberg, *Hieronim Łaski* (Lwów 1888), F. Küch, *Politisches Archiv des Landgrafen Philipp*, and J. Wille, *Philipp der Großmüthige von Hessen und die Restitution Ulrichs von Wirtemberg* (1882) are the places to look. **We could not see their text.**
+
+## What was checked
+
+- Two separate copies of the signs before the last corrections: 1502 of 1546 signs agreed outright. The 53 places with a difference were settled on enlarged cut-outs of the untouched images.
+- The count, the transcription and the reading agree (`count.py --check`, `decode.py --check`, `docs/_replay.py laski1532 --check`).
+- The reading was compared word by word with the clear letter and with the copy of 1878.
+- An AI agent that had not built this folder copied 22 lines of `laski1532` afresh (532 signs, none with another value) and looked at about 115 of the 187 words of `cracow1532` again. It recounted both letters with its own program and compared the texts and translations. Its corrections are worked in.
+- No person has checked the transcription.
+
+## Remaining gaps
+
+- the sign `6b` in *pecuniis* and *maii* (f40r.L13, f41r.L15) - blocker: needs-physical-access; the sheet as published has it as b. Whether the sheet also allows it for i can be seen only on the sheet itself, in Nr. 1450. The words are certain from the clear letter
+- 20 words with a doubtful sign - blocker: needs-physical-access; the film shows blots and broken strokes, and only the leaf or a colour photograph can show more. The words themselves are certain from the clear letter
+- 12 words misspelled by the writer - blocker: open-codes; the signs are plain on the image, and the clear letter shows what was meant. Nothing is left to settle
+
+## Escalation
+
+- [x] siblings: all 65 images of the file looked at; the other cipher letter is in `../cracow1532`, in another key
+- [x] clear-pages: clear letter, German translation and copy of 1878 found; two are transcribed here
+- [x] known-keys: the key is that of `../eck1532`
+- [x] print: web search; the three books named above were not seen
+- [x] key-rebuild: not needed
+- [x] retry: every doubtful and open word looked at again, enlarged, after the key was recognised
+
+## Transcription doubts
+
+All 22 are in `doubts.tsv`. Those that matter most:
+
+- `+` (f40r.L18, *declararem*) - read: + (r); checked: image, decode, transcription; or a plain cross (i), or a cross over a loop (e). The middle is a blot; the r on the sheet is said to have a small loop there
+- `n'` (f40r.L16, *dominum*) - read: n' (d); checked: image, decode, transcription; or a small square (h)
+- `6b` (f40r.L13 *pecuniis*, f41r.L15 *maii*) - read: 6b (b); checked: image, decode, transcription; the word needs i, no cross is seen
+- *dominacionem* (f40r.L20) - read: Z 4 (m i); checked: image, decode, transcription; the ink of the two signs has gone but for traces; without them *donacionem*
+- `8` (f40r.L21, *tractantur*) - read: 8 (t); checked: image, decode, transcription; or B (r)
+- `OO` (f40v.L10, *nam*) - read: OO (n); checked: image, decode, transcription; broken; or g (*tam*)
+- `‡` (f41r.L16, *anno*) - read: ‡ (nn); checked: image, decode, transcription; bars over a round d; with d it is *ago*, as in the copy of 1878
+- *doi* (f41r.L12) - read: do.i for dominacioni; checked: image, decode, transcription; the writer struck out one sign between o and i
+
+## Related
+
+- [`../eck1532`](../eck1532): the same key, used by the Bavarian chancellor. Maintainers may wish to add a line there that points here.
+- [`../cracow1532`](../cracow1532): the second cipher letter of this file, in another key.
+- [`../kaa4591b`](../kaa4591b): Łaski's earlier letters, in another key.
