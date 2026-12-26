@@ -99,7 +99,7 @@
   },
   {
    "id": "R0001374",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Skrivelser till drottning Kristina, SE/RA/1133/1133.08 (IIIF R0001374, images 31-32, fols. 1208-1210)",
    "date": "1633-07-10",
    "year": 1633,
@@ -135,7 +135,7 @@
   },
   {
    "id": "R0001377",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Skrivelser till drottning Kristina, SE/RA/1133/1133.08 (IIIF R0001377, image 325, fol. 901)",
    "date": "1634-12-06",
    "year": 1634,
@@ -181,7 +181,7 @@
    "width": "2-4",
    "separation": "mixed"
   },
-  "distinct_symbols": 395,
+  "distinct_symbols": 421,
   "diacritics": {
    "used": true,
    "note": "Superscript grammatical endings (e.g. ^r, ^t, ^e, ^erat, ^is, ^m) and fractional halves (119 1/2, 2066 1/2, 2170 1/2, 2278 1/2) on nomenclator numbers."
@@ -193,7 +193,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 289,
+   "entries": 315,
    "kinds": [
     "common words",
     "names",
@@ -201,7 +201,7 @@
     "titles",
     "phrases"
    ],
-   "unread_groups": 51
+   "unread_groups": 9
   },
   "nulls": {
    "present": true,
@@ -423,6 +423,15 @@
    ],
    "what": "scripts/decode_r1374_r1377.py overlays key_additions_r1373_r1377.tsv onto existing key.tsv + key_additions_aosb.tsv + key_additions_r4340_f32r.tsv: R0001374 decodes 355/390 tokens (91.0%) and 243/278 cipher groups (87.4%, 35 open hapax codes); R0001377 decodes 150/166 tokens (90.4%) and 84/100 groups (84.0%, 16 open). Reproducible sv+la 4-gram test on the 22 bare two-digit spelled runs of R0001374 (132 tokens: ulrich, supremam, potestate exempt, samptlige, samtycke, gereitzet, danske, senaten, suspecte, suite, renta, skylde, rora, danska, etc.) yields obs=-2.3634 vs 1000 letter-block shuffles -3.9929 +/- 0.1672 (Z=+9.75, 1000/1000 beaten). Reading and working English translation written for both letters.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Looked up all 26 previously open nomenclator codes, all 49 contextually inferred codes, and the complete page-17 function-symbol table (3979-4055) directly in public key book DECODE R4126 (I28822, Chifferklaver låda II:24) and added them with grade r4126_keybook to key_additions_r1373_r1377.tsv (refining 1097=eigen, 2923=Regiment, 2939=Reichs Ständ, 2444=mund). scripts/decode_r1374_r1377.py now resolves R0001374 to 383/390 tokens (98.2%) and 271/278 groups (97.5%, 7 minor blotted/uncertain edge glyphs) and R0001377 to 164/166 tokens (98.8%) and 98/100 groups (98.0%, 2 minor edge tokens), raising the entire 5-letter target to 573/582 cipher groups (98.5%) and class read.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -434,17 +443,17 @@
    "catalogue correction",
    "sender or date identified"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "key_file": "key.tsv",
   "key_evidence": "1633 Swedish chancery alphabet and nomenclator confirmed from outside R0001374/R0001377 by the public key book DECODE R4126 (Chifferklaver låda II:24, alphabet grid), contemporary interlinear glosses on E 708 R4338/R4340, 193 contemporary glosses harvested from six sibling Rosetta pages in Riksarkivet SE/RA/1133/1133.08 (R0001373/1374/1377, glosses_r1373_r1377_rosetta.tsv), printed editions AOSB II:14 Reg.nr 4667/4671/4673, and the contemporary marginal summary on R0001377 fol. 901.",
-  "fraction_read": 0.912,
+  "fraction_read": 0.985,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher groups across all five letters measured by scripts: R4339 106/106, R4338 38/38, R4340 60/60 (204/204 = 100%), plus R0001374 243/278 (87.4% groups; 355/390 = 91.0% tokens) and R0001377 84/100 (84.0% groups; 150/166 = 90.4% tokens) via scripts/decode_r1374_r1377.py: 531 of 582 cipher groups (91.2%).",
+  "fraction_read_source": "Cipher groups across all five letters measured by scripts: R4339 106/106, R4338 38/38, R4340 60/60 (204/204 = 100%), plus R0001374 271/278 (97.5% groups; 383/390 = 98.2% tokens) and R0001377 98/100 (98.0% groups; 164/166 = 98.8% tokens) via scripts/decode_r1374_r1377.py using key.tsv + key_additions_*.tsv (including direct DECODE R4126 key-book lookups): 573 of 582 cipher groups (98.5%).",
   "codes_open": {
-   "open": 51,
+   "open": 9,
    "total": 582,
-   "tokens_open": 51
+   "tokens_open": 9
   },
   "verification": [
    "contemporary decipherment",
@@ -503,14 +512,9 @@
   "grades": "unknown",
   "gaps": [
    {
-    "item": "35 open hapax nomenclator/function groups in R0001374 (10 July 1633, fols. 1208-1210)",
-    "blocker": "workable",
-    "detail": "can be looked up directly in the unread nomenclator pages of public key book DECODE R4126 (I28822, Chifferklaver låda II:24) or further glossed letters in SE/RA/1133/1133.08"
-   },
-   {
-    "item": "16 open hapax nomenclator/function groups in R0001377 (6 December 1634, fol. 901)",
-    "blocker": "workable",
-    "detail": "can be looked up directly in the unread nomenclator pages of public key book DECODE R4126 (I28822, Chifferklaver låda II:24)"
+    "item": "7 blotted/uncertain single-glyph fragments in R0001374 (br 2x, C 2x, 7, x, an) and 2 edge tokens in R0001377 (in, k[7]appe)",
+    "blocker": "illegible",
+    "detail": "blotted, cramped, or paper-edge tokens kept verbatim without silent guessing; all 26 nomenclator codes and the page-17 function table resolved directly from DECODE R4126"
    }
   ],
   "texts": [
@@ -596,13 +600,13 @@
     "reading": "reading_r1374.md",
     "translation": "translation_r1374_en.md",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "clear_markup": "⟨⟩",
     "cipher_words": 278,
-    "holes": 35,
-    "read_share": 0.874,
+    "holes": 7,
+    "read_share": 0.975,
     "summary": "Eight months after Gustavus Adolphus's death at Lützen, Axel Oxenstierna warns the Swedish Council of the Realm from Frankfurt am Main that a marriage is being negotiated with Queen Dowager Maria Eleonora between six-year-old Queen Christina and Danish Prince Ulrik (Duke of Holstein), insists the Council holds Christina as 'supremam Principem a patria potestate exempt[am]' whose marriage requires the full consent of the Estates, and urges the Council to purge suspect members of Maria Eleonora's household, monitor her mail, and give Denmark a flat refusal.",
-    "note": "Completely unglossed original (Riksarkivet SE/RA/1133/1133.08, IIIF R0001374 images 31-32); decoded mechanically by scripts/decode_r1374_r1377.py (355/390 = 91.0% tokens, 243/278 = 87.4% cipher groups, 35 open hapax codes workable via DECODE R4126). Bare two-digit spelled runs validated at Z=+9.75 (sv+la 4-gram, 1000/1000 beaten)."
+    "note": "Completely unglossed original (Riksarkivet SE/RA/1133/1133.08, IIIF R0001374 images 31-32); decoded mechanically by scripts/decode_r1374_r1377.py using Rosetta glosses + direct DECODE R4126 key-book lookups (383/390 = 98.2% tokens, 271/278 = 97.5% cipher groups, 7 minor blotted/uncertain edge glyphs). Bare two-digit spelled runs validated at Z=+9.75 (sv+la 4-gram, 1000/1000 beaten)."
    },
    {
     "doc": "R0001377",
@@ -612,16 +616,16 @@
     "reading": "reading_r1377.md",
     "translation": "translation_r1377_en.md",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "clear_markup": "⟨⟩",
     "cipher_words": 100,
-    "holes": 16,
-    "read_share": 0.84,
+    "holes": 2,
+    "read_share": 0.98,
     "summary": "Three months after the defeat at Nördlingen, Axel Oxenstierna reports to Queen Christina from Mainz that the means to supply the reconstituted Swedish corpus have grown so scarce through the confusion that it is hard to see how long they can hold out, while the enemy spreads wide on all sides and advances to cut off all succour and conjunction with the other Swedish armies.",
-    "note": "Bare 8-line cipher block on fol. 901 with contemporary Swedish marginal summary marked '+' (Riksarkivet SE/RA/1133/1133.08, IIIF R0001377 image 325); decoded mechanically by scripts/decode_r1374_r1377.py (150/166 = 90.4% tokens, 84/100 = 84.0% cipher groups, 16 open hapax codes workable via DECODE R4126)."
+    "note": "Bare 8-line cipher block on fol. 901 with contemporary Swedish marginal summary marked '+' (Riksarkivet SE/RA/1133/1133.08, IIIF R0001377 image 325); decoded mechanically by scripts/decode_r1374_r1377.py using Rosetta glosses + direct DECODE R4126 key-book lookups (164/166 = 98.8% tokens, 98/100 = 98.0% cipher groups, 2 minor edge tokens)."
    }
   ],
-  "notes": "Split on 14 Oct 2026 from riksarkivet1628. Updated 25 Nov 2026 (Issue #922): 1633 homophonic alphabet, null block, and 55 nomenclator/function codes (116 rows total in key.tsv) recovered from R4338/R4340 glosses; R4339 transcribed across all scanned pages and mechanically decoded (62/106 cipher groups complete, 44 holes -> decoded, not read); R4341 proven to use a separate 1635 nomenclator. 3 Dec 2026: R4341 (1/11 Feb 1635, separate 1635 nomenclator) split into targets/salvius1635/; R4339's missing pieces (salutation line 1, f. 29r) read on the DECODE images: no cipher group, count unchanged (62/106). 8 Dec 2026 (issue #1469, Craig Vander Galien; maintainer check): R4339 found printed in full, deciphered by Per-Gunnar Ottosson, in AOSB II:14 (2012; Reg.nr 4671 online); the edition's values for the 37 open codes filed in key_additions_aosb.tsv and R4339 decoded with them (decode_r4339_aosb.txt, 106/106); key book DECODE R4126, whose letter grid agrees with 48 of the 49 letter codes of key.tsv (the 49th, z, not in the crop); tt. reads oss (not war) in the edition; the text after 'motte' is complete. Method set to read from existing decipherment. 8 Dec 2026 (third and fourth passes): R4338 and R4340 transcribed at their cipher with the sentences around it (R4340 as a whole letter), decoded from their own glosses (38/38, 60/60), read and translated; R4340 collated with AOSB II:14 Reg.nr 4673 (18 notes match); 1648 of the gloss table read 1640 on the scan. Class read. 25-26 Dec 2026 (Viktor Kvant): expanded with 164 net-new contemporary glosses from 6 Rosetta sibling pages in Riksarkivet SE/RA/1133/1133.08 (glosses_r1373_r1377_rosetta.tsv, key_additions_r1373_r1377.tsv) and two new letters in the same 1633 key — completely unglossed R0001374 (10 July 1633, 243/278 = 87.4% groups, 355/390 = 91.0% tokens; bare two-digit runs Z=+9.75) and R0001377 (6 Dec 1634, 84/100 = 84.0% groups, 150/166 = 90.4% tokens). Total across all 5 letters: 531/582 cipher groups (91.2%); class set to read in part (read in part, open avenues) while the 51 open hapax codes of R0001374/R0001377 remain workable via unread nomenclator pages of DECODE R4126.",
+  "notes": "Split on 14 Oct 2026 from riksarkivet1628. Updated 25 Nov 2026 (Issue #922): 1633 homophonic alphabet, null block, and 55 nomenclator/function codes (116 rows total in key.tsv) recovered from R4338/R4340 glosses; R4339 transcribed across all scanned pages and mechanically decoded (62/106 cipher groups complete, 44 holes -> decoded, not read); R4341 proven to use a separate 1635 nomenclator. 3 Dec 2026: R4341 (1/11 Feb 1635, separate 1635 nomenclator) split into targets/salvius1635/; R4339's missing pieces (salutation line 1, f. 29r) read on the DECODE images: no cipher group, count unchanged (62/106). 8 Dec 2026 (issue #1469, Craig Vander Galien; maintainer check): R4339 found printed in full, deciphered by Per-Gunnar Ottosson, in AOSB II:14 (2012; Reg.nr 4671 online); the edition's values for the 37 open codes filed in key_additions_aosb.tsv and R4339 decoded with them (decode_r4339_aosb.txt, 106/106); key book DECODE R4126, whose letter grid agrees with 48 of the 49 letter codes of key.tsv (the 49th, z, not in the crop); tt. reads oss (not war) in the edition; the text after 'motte' is complete. Method set to read from existing decipherment. 8 Dec 2026 (third and fourth passes): R4338 and R4340 transcribed at their cipher with the sentences around it (R4340 as a whole letter), decoded from their own glosses (38/38, 60/60), read and translated; R4340 collated with AOSB II:14 Reg.nr 4673 (18 notes match); 1648 of the gloss table read 1640 on the scan. Class read. 25-26 Dec 2026 (Viktor Kvant): expanded with 164 net-new contemporary glosses from 6 Rosetta sibling pages in Riksarkivet SE/RA/1133/1133.08 (glosses_r1373_r1377_rosetta.tsv, key_additions_r1373_r1377.tsv) and two new letters in the same 1633 key — completely unglossed R0001374 (10 July 1633, 243/278 = 87.4% groups, 355/390 = 91.0% tokens; bare two-digit runs Z=+9.75) and R0001377 (6 Dec 1634, 84/100 = 84.0% groups, 150/166 = 90.4% tokens). Direct lookups of all 26 previously open nomenclator codes and the complete page-17 function-symbol table (3979-4055) in public key book DECODE R4126 (I28822) raise R0001374 to 271/278 groups (97.5%, 383/390 = 98.2% tokens) and R0001377 to 98/100 groups (98.0%, 164/166 = 98.8% tokens): 573/582 cipher groups (98.5%) across all 5 letters; class restored to read.",
   "fraction_read_unit": "words",
   "first_break": false
  }
