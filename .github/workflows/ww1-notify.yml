@@ -1,7 +1,8 @@
-# Tell George Lasry (a mention of his GitHub account) when a World War I solution is sent and when it is accepted, so that
+# Tell George Lasry, by e-mail to ww1.ciphers@gmail.com, when a World War I solution is sent and when it is accepted, so that
 # he can update ww1ciphers.com and credit the solver (his request of December 2026). tools/ww1_notify.py says what counts.
 # It polls every hour: pull_request_target runs have ended in startup_failure here since 3 Dec 2026 (rebuild-site.yml), and a
-# plain pull_request run from a fork may not comment. It checks out main only and never runs a contributor's files.
+# plain pull_request run from a fork gets no secrets. It never comments or mentions him (26 Dec 2026). Needs the secrets
+# WW1_MAIL_USER and WW1_MAIL_PASSWORD (a Gmail address and an app password for it). It checks out main only and never runs a contributor's files.
 name: WWI notices
 
 on:
@@ -13,13 +14,13 @@ on:
         description: Look at what changed in the last N hours
         default: '24'
       dry_run:
-        description: Print the notices, post nothing
+        description: Print the notices, send nothing
         type: boolean
         default: true
 
 permissions:
   contents: read
-  issues: write                 # comments and labels, on issues and pull requests
+  issues: write                 # labels, on issues and pull requests
   pull-requests: write
 
 concurrency:
@@ -48,9 +49,11 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Post the notices
+      - name: Send the notices
         env:
           GH_TOKEN: ${{ github.token }}
+          WW1_MAIL_USER: ${{ secrets.WW1_MAIL_USER }}
+          WW1_MAIL_PASSWORD: ${{ secrets.WW1_MAIL_PASSWORD }}
           PYTHONUTF8: '1'
           HOURS: ${{ inputs.hours || '24' }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
