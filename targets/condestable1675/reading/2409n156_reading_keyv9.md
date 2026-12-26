@@ -24,7 +24,7 @@ once per half.
 
 ## Text
 
-**274R l1** con esta remito «a»[emend: p|f = readings differ in key v9d; a by sense] V.E. un «dupli-»[emend: 39 = du 7 = p ix|id = readings differ in key v9d; dupli by sense]
+**274R l1** con esta remito a V.E. un «dupli-»[emend: 39 = du 7 = p ix|id = readings differ in key v9d; dupli by sense]
 
 **274R l2** -cado de la carta que entregue a Don
 

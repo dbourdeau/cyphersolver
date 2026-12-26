@@ -52,7 +52,7 @@ once per half.
 
 **3R l16** -uien para que V.E. se uaya preuiniendo
 
-**3R l17** que «añadiendo»[emend: al = na p = a 37 = di eb = en 38 = do in key v8; añadiendo by sense] aora hauer hecha-
+**3R l17** «añadiendo»[emend: al = na p = a 37 = di eb = en 38 = do in key v8; añadiendo by sense] aora hauer hecha-
 
 **3R l18** -do menos el que V.E. no ha [?: ae] propuesto
 
@@ -76,7 +76,7 @@ once per half.
 
 **4L l5** no ceso en procurar se enuien
 
-**4L l6** a V.E. medios «lo»[emend: or = lo f = que in key v9; lo by sense] mas que se pueda
+**4L l6** a V.E. medios los mas que se pueda
 
 **4L l7** hasta uenida de galeones y que en-
 

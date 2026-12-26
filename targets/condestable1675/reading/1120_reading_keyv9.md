@@ -54,9 +54,9 @@ Conventions as in `0828_reading_keyv9.md`; † = a word resting on a place the l
 
 **78R l17** cuidado de las cosas de Mecina lo en-
 
-**78R l18** -uaraza y consume todo [?: on o, 78R l18 end]
+**78R l18** -uaraza y consume todo «no»[emend: ob = on in key v9d; no by sense] o-
 
-**78R l19** [?: 18 f 75 5 76 = b que ta n te; perhaps "obstante"] se esta solicitando el
+**78R l19** -bstante se esta solicitando el
 
 **78R l20** que se asegure la segunda de el
 
