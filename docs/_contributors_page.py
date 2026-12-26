@@ -208,8 +208,8 @@ def further(pages):
 
 # Progress over time: the results-table rows solved, day by day, split between the project's own results and those with outside
 # contributors, against every row taken on. The unit and the rule are the landing page's (_build_stats.py): a row of the README
-# results tables counts when its key was recovered or an existing key or decipherment was applied, so the totals here equal the
-# landing page's two headline figures added together.
+# results tables counts when its text was read in full or in part (_counts.py), whatever the method. That is the README's
+# number of entries that report a reading; a key whose text does not read is taken on, not solved.
 START = '2026-09-01'      # the work began in September 2026; an older date in a log is a document's or a source's, not the work's
 BREAK_KINDS = {'reading', 'sibling key', 'key from source', 'crib', 'solver'}
 SOLVED_CATS = ('ct', 'extpt', 'adjpt', 'extkey', 'known', 'deciph')     # _build_stats.py: keys recovered + existing key or decipherment
@@ -223,7 +223,7 @@ PG = {'wide': dict(W=900, H=340, L=44, R=130, T=22, B=30, tick=7),
 
 def solve_group(row):
     """The band a results-table row goes in, by the landing page's rule; None when it is not solved."""
-    if row['cat'] not in SOLVED_CATS: return None
+    if row['cat'] not in SOLVED_CATS or row['read'] == 'none': return None
     return 'con' if row['outside'] else 'prj'
 
 
@@ -538,7 +538,7 @@ def page(pages, profiles, reg, dates, version, today, sponsors=()):
 {dash}
 
 <h2 id="who"><span class="num">02</span> Who has contributed</h2>
-<p>{"".join(e(c["name"]) + " runs the project (" + str(len(own)) + " of its own targets). " for c in lead)}{len(ranked)} people are credited on {len(credited)} targets; {n_overlap} of those are also among the project&rsquo;s own, credited because a reading there used their key, decipherment or pointer, so the two figures overlap and do not add up to the total. {n_direct} of the credits are direct contributions (a solution, a new cipher, a verification, a key correction, a transcription, an identification, historical research or a pointer to a source); the rest record whose key, decipherment or earlier solution a reading used. The table is ranked by <a href="#points">points</a>, which weight full solves by how they were obtained and by their score on the solved ranking. A count is the number of targets; click it for the write-ups, or a name for that person&rsquo;s page. <i>Models</i> are the AI models their credits name most often; <i>Last credit</i> is the date of their latest direct contribution. Checks and key corrections have their own table below.</p>
+<p>{"".join(e(c["name"]) + " runs the project (" + str(len(own)) + " of its own targets). " for c in lead)}{len(ranked)} people are credited on {len(credited)} targets; {n_overlap} of those are also among the project&rsquo;s own, credited because a reading there used their key, decipherment or pointer, so the two figures overlap and do not add up to the total. {n_direct} of the credits are direct contributions (a solution, a new cipher, a verification, a key correction, a transcription, an identification, historical research or a pointer to a source); the rest record whose key, decipherment or earlier solution a reading used. These figures count target folders, including those still in progress or not written up, so they run higher than the entries of the results tables. The table is ranked by <a href="#points">points</a>, which weight full solves by how they were obtained and by their score on the solved ranking. A count is the number of targets; click it for the write-ups, or a name for that person&rsquo;s page. <i>Models</i> are the AI models their credits name most often; <i>Last credit</i> is the date of their latest direct contribution. Checks and key corrections have their own table below.</p>
 {table_html(ranked, reg, ''.join(lead_row(c, lead_ents[c["id"]], lead_models, PP.day(lead_last[c["id"]], year=False), lead_sts[c["id"]], today, ctx['lead_points'].get(c["id"])) for c in lead), ctx['models'], last, sts, today, ctx['points'])}
 <p class="cmuted">The project lead is scored in the same columns, from three sources: the credits that name them; the project&rsquo;s {len(own)} own targets, done with Claude (a solution when the key was recovered here or a known or matched key was applied, a key correction, transcription or identification when the profile records one as the project&rsquo;s contribution); and the {n_verified} outside solutions checked and filed here, as verifications. Those outside solutions are also counted under their contributors. Catalogue corrections, and readings taken from an existing decipherment, are not scored in any column.</p>
 {('<h3 class="listhead">Direct contributions by month</h3>' + hist) if hist else ''}
@@ -546,7 +546,7 @@ def page(pages, profiles, reg, dates, version, today, sponsors=()):
 {P.rules_html()}
 
 <h2 id="progress"><span class="num">03</span> Progress</h2>
-<p>Every entry solved since the work began, day by day. The count is the <a href="index.html#scoreboard">landing page&rsquo;s</a>: an entry is a row of the results tables, and it counts as solved when its key was recovered or an existing key or decipherment was applied, so the total equals the landing page&rsquo;s two headline figures added together. The bands say whether an outside contributor had a part in the result. The day is the first step in the solution log that broke or read it, or the day its page went up when the log has no dates. The dashed line is every entry taken on, solved or not. Hover or use the arrow keys to read a day; switch to <i>Per day</i> to see the bursts.</p>
+<p>Every entry solved since the work began, day by day. An entry is a row of the results tables, as in the <a href="index.html#scoreboard">landing page&rsquo;s chart</a>, and it counts as solved when its text was read in full or in part, whether the key was recovered here or already existed. An entry whose key was obtained but whose text does not read is not counted. The bands say whether an outside contributor had a part in the result. The day is the first step in the solution log that broke or read it, or the day its page went up when the log has no dates. The dashed line is every entry taken on, solved or not. Hover or use the arrow keys to read a day; switch to <i>Per day</i> to see the bursts.</p>
 {pg}
 
 <h2 id="checkers"><span class="num">04</span> Checkers</h2>
@@ -599,7 +599,7 @@ def helpband(pages, profiles, dates=None, today=None):
     if dates is not None and today:
         tot, taken, last7, nxt = momentum(pages, profiles, dates, today)
         mom = (f'<p class="momentum"><span class="live" aria-hidden="true"></span><a href="contributors.html#progress"><b>{last7:,}</b> solved in the last seven days</a>'
-               f'<span><b>{tot:,}</b> of {taken:,} taken on so far</span><span>next milestone <b>{nxt:,}</b>: {nxt - tot:,} to go</span></p>\n')
+               f'<span><b>{tot:,}</b> of {taken:,} entries read in full or in part</span><span>next milestone <b>{nxt:,}</b>: {nxt - tot:,} to go</span></p>\n')
     # each card leads with what to do; the count follows in the text, since the hero strip already carries the headline numbers
     def way(href, sticker, cls, verb, count, what, how):
         return (f'<a class="hb-way" href="{href}"><span class="sticker{cls}" aria-hidden="true"><span><b>{sticker}</b></span></span>'
