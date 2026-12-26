@@ -6583,7 +6583,7 @@
    "kind": "rebuilt here",
    "by": "Andrew Beling",
    "year": 1593,
-   "note": "Tomokiyo's Cipher 2 table corrected (the pi-shaped sign is o, the zeta-shaped sign is et) and extended by 13 signs, rebuilt from 6,238 transcribed signs of ff. 406 and 410-411 against the clear copies; key v2 (round-1 lines only) scored 0.894 on 84 held-out lines, the full key gives 0.908 of letters (in-sample); 72 signs have no value and about 200 are not reliably told apart."
+   "note": "Tomokiyo's Cipher 2 table corrected (the pi-shaped sign is o, the zeta-shaped sign is et) and extended by 13 signs, rebuilt from 6,238 transcribed signs of ff. 406 and 410-411 against the clear copies; key v2 (round-1 lines only) scored 0.894 on 84 held-out lines, the full key gives 0.930 of letters since the signs were settled on 25 Dec 2026 (in-sample; 0.908 before); 72 signs have no value and about 200 are not reliably told apart."
   },
   {
    "id": "k-cmxv-clavega",
@@ -7701,11 +7701,11 @@
   },
   {
    "id": "k-bazin1573-cracow",
-   "label": "Jean Bazin's cipher, Cracow 1573: 49 letter signs for 21 letters, two slash signs and a small nomenclator (key_bazin1573.tsv)",
+   "label": "Jean Bazin's cipher, Cracow 1573: 73 sign shapes on pp. 191-194 for 21 letters and one null, and a small nomenclator; 88 codes in the key file (key_bazin1573.tsv)",
    "kind": "rebuilt here",
    "by": "tttzqw with Gemini 4 Carbon",
    "year": 1573,
-   "note": "Recovered by regularised 5-gram annealing on p. 191 of Colbert 338 and frozen, then tested on p. 189 (0.3824 against a best control of 0.1928, below its bar of 0.4500) and on p. 197 lines 1-15 (0.5034 against 0.2782, passed); all 45 signs occurring on pp. 189-190 confirmed afterwards by the contemporary 32-line margin decipherment of p. 189 and by BnF Francais 5806 item 28. Four nomenclator entries glossed, 11 more taken from the edition of 1867 (Noailles, t. III), 6 open. Of the two slash signs, taken as nulls, the double one was shown to be c on 24 Dec 2026 (Jakub Frąckiewicz, with Claude). targets/bazin1573/key_bazin1573.tsv."
+   "note": "Recovered by regularised 5-gram annealing on p. 191 of Colbert 338 and frozen, then tested on p. 189 (0.3824 against a best control of 0.1928, below its bar of 0.4500) and on p. 197 lines 1-15 (0.5034 against 0.2782, passed); all 45 signs occurring on pp. 189-190 confirmed afterwards by the contemporary 32-line margin decipherment of p. 189 and by BnF Francais 5806 item 28. Four nomenclator entries glossed, 11 more taken from the edition of 1867 (Noailles, t. III), 6 open. Of the two slash signs, taken as nulls, the double one was shown to be c on 24 Dec 2026 (Jakub Frąckiewicz, with Claude), who also gave 37 shapes codes of their own (G52-G88, 25 Dec 2026); nine values were fitted with the 1867 print open. targets/bazin1573/key_bazin1573.tsv."
   },
   {"id": "k-ronquillo1687", "label": "Ronquillo, December 1687: syllables in rows, numbers, barred signs", "kind": "rebuilt here", "by": "Carlos Ortega (coforfe, with Claude)", "year": 1687, "note": "161 signs; code words partly from the sense. targets/ronquillo1687/key.tsv."},
   {"id": "k-rosas1927", "label": "Mario Rio, August 1927: alphabet run backwards, with figures", "kind": "rebuilt here", "by": "Brice Dudout (with Claude)", "year": 1927, "note": "a-l for l-a, 9 8 6-0 for m-u, v-z for z-v. targets/rosas1927/key.tsv."},
