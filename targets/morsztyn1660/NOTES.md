@@ -8,7 +8,8 @@ numbers, and no key sheet or other letter in this key is known. Every letter and
   in order. Marked numbers (two dots, a bar) are syllables, also in alphabetical order. Numbers with a circle, and barred
   numbers from 63 up, are persons.
 - A reader of the time wrote the clear words over 53 of the 115 groups. From those glosses and the order of the table
-  we rebuilt the key and read the rest of the letters and syllables: **factia przeciwko** ... (a faction against ...),
+  the key can be rebuilt and the rest of the letters and syllables read (Mark Vladimir Prizmic published this first, on
+  24 Dec 2026; our agents did it separately on 25 Dec, see Prior readers): **factia przeciwko** ... (a faction against ...),
   **cnota ma** (virtue has [enemies]), six times **y** (and) between the names, **dissimulare cum** (to dissemble with),
   **sequi** (to follow), **po sobie krola** (the King on his side), **sobie gwałtu** (do violence to yourself).
 - Count by words: 35 of 52 (67.3%). If the glossator's "Królową" (the Queen) is accepted for °25, 37 of 52 (71.2%).
@@ -22,10 +23,24 @@ numbers, and no key sheet or other letter in this key is known. Every letter and
   this letter from the original and from a copy (Biblioteka PAN w Krakowie, MS 1065, pp. 217-218). It gives the same
   words in brackets for 51 groups (the copy's solutions; *a* and *di* are not printed) and prints every other number bare.
   Its notes name none of the persons. The edition dates the letter after 20 July 1660.
-- New here: the key, and 17 words the glosses do not give: *factia, przeciwko, cnota, ma*, six times *y*, *dissimulare,
-  cum, sequi, po, sobie, krola* in the unglossed runs, and *sobie* unglossed at the head of run 2.7. (The glosses give
-  18 of the counted words, 19 with "Królową" for °25, which is counted as unread.) DECODE lists R7517 with no key or
-  decipherment.
+- **Mark Vladimir Prizmic**, *"Factia przeciwko": the key of Jan Andrzej Morsztyn's cipher letter to Jerzy Sebastian
+  Lubomirski, after 20 July 1660, and its unglossed words*, Zenodo, 24 Dec 2026, https://zenodo.org/records/25615698
+  (CC BY 4.0), published the key and the reading of the unglossed words first: 37 of 52 words, 18 of them without a gloss.
+  Our agents worked on this letter from 25 Dec 2026 and did not see the paper. A search of their session records finds no
+  mention of it before the maintainers named it on PR #4093 (26 Dec 2026, 05:33 UTC). We read it and its data file after
+  that. The key and the reading here are therefore a separate second result, not a first one.
+- What this folder adds: the order tests with shuffles, a second transcription made blind from the images, the list of
+  nine places where the 2002 print differs from the manuscript, and the open question about °25. DECODE lists R7517 with
+  no key or decipherment.
+
+**Comparison with Prizmic's data file** (`transcription.txt`, `key.py`, `words.tsv`; compared by script, 26 Dec 2026):
+- Transcription: the same 115 groups, with the same digits and the same marks. No difference.
+- Key: of the 86 different signs, two differ. ¯38 is *wi* in his table and *wie* here (*przerwie*, glossed at the time;
+  he reads the word the same way). °25 is *Królowa* in his table and unread here, because run 1.1 makes it masculine; he
+  notes the same difficulty in his section 6.
+- Counts: his 37 words are our 35 and the two places of °25. His 18 words without a gloss are our 17 and °25 in run 1.1.
+- Print: he lists two differences from the 2002 edition (the missing 72, and ¨77 for ¯77). Both are among our nine.
+- His table also fills syllable places that the letter does not use. We give only the signs that occur.
 
 Related folders, other keys of the same correspondence: `targets/morsztyn1661` (R7518, Jan 1661) and
 `targets/lubomirski1663` (R7519, Nov 1663). R7517's key reads neither of them, and neither of their keys reads R7517.
@@ -112,8 +127,8 @@ What each value rests on (`key/key.tsv`, column basis):
   spells *nie* as ¨70 27 (ni + e). The word is counted as read in the cipher's spelling, as glossed. A stricter count
   that takes *chętni* as a hole gives 34 of 52.
 
-The key was rebuilt here from the glosses and the order (`scripts/build_key.py`), not taken from an earlier file. The
-first reader had read the runs before freezing a key, so there is no blind held-out test. The evidence is the order
+The key was rebuilt here from the glosses and the order (`scripts/build_key.py`), not copied from the first reader's
+working key, our own file of a few hours earlier on 25 Dec 2026 (not shipped). No outside key file was used. The first reader had read the runs before freezing a key, so there is no blind held-out test. The evidence is the order
 test above and the sense of the unglossed runs.
 
 ## Reading

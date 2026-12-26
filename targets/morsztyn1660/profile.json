@@ -75,7 +75,7 @@
    "exists": "in archive",
    "found": "before attempt",
    "used": true,
-   "where": "Glosses of the time on the original over 53 groups; the same words printed from the copy BPAN Kraków 1065 in S. Ochmann-Staniszewska (ed.), Listy Jana Andrzeja Morstina (Wrocław 2002), no. 117, pp. 175-176."
+   "where": "Glosses of the time on the original over 53 groups; the same words printed from the copy BPAN Kraków 1065 in S. Ochmann-Staniszewska (ed.), Listy Jana Andrzeja Morstina (Wrocław 2002), no. 117, pp. 175-176. Mark Vladimir Prizmic published the key and 37 of the 52 words on Zenodo on 24 Dec 2026 (https://zenodo.org/records/25615698). Our agents did not see that paper while they worked (25 Dec 2026); we read it on 26 Dec 2026, after the maintainers named it."
   },
   "inputs": [
    "images",
@@ -94,7 +94,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -127,6 +127,12 @@
    "kind": "literature search",
    "what": "Andrew Beling, with AI agents: the 2002 edition of Morsztyn's letters prints this letter (no. 117) with the glossed words solved and every other number bare; its notes name none of the persons.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: Prizmic's Zenodo paper and data file of 24 Dec 2026 compared with this folder by script: the same 115 groups and marks; two key values differ (¯38 wi / wie; °25 Królowa / unread).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -137,7 +143,7 @@
   ],
   "key_evidence": "Glosses of the time fix 24 plain numbers and 20 syllables; 23 of the 24 plain values fit one alphabet repeated every 26 (the 24th, 28, is glossed e where the table has ę; period shown by six letters glossed 26 or 52 apart), and the 13 dotted and 7 barred syllables rise alphabetically (test/order_test_output.txt). The values taken from that order give Latin and Polish words in runs no gloss touches.",
   "method": "read from existing decipherment",
-  "method_basis": "The period glossator deciphered 53 of the 115 groups (18 of the 52 cipher words whole, 19 with °25). The key was rebuilt from those glosses and from the alphabetical order of the table (scripts/build_key.py); that order gives 17 more words. No language model was used. The person numbers have no gloss except °25, glossed 'Królową' but made masculine by the letter itself, so it is counted as unread.",
+  "method_basis": "The period glossator deciphered 53 of the 115 groups (18 of the 52 cipher words whole, 19 with °25). The key was rebuilt from those glosses and from the alphabetical order of the table (scripts/build_key.py); that order gives 17 more words, all of them already published by Prizmic (24 Dec 2026). No language model was used. The person numbers have no gloss except °25, glossed 'Królową' but made masculine by the letter itself, so it is counted as unread.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -162,9 +168,15 @@
     "note": "Listy Jana Andrzeja Morstina (Wrocław 2002), no. 117: prints the letter with the 51 glossed groups solved (from the copy BPAN Kraków 1065) and dates it after 20 July 1660"
    },
    {
+    "who": "prizmic",
+    "role": "prior solution",
+    "note": "published the key and the reading of the 18 unglossed words first: Zenodo, 24 Dec 2026, https://zenodo.org/records/25615698",
+    "date": "2026-12-24"
+   },
+   {
     "who": "ajbeling",
     "role": "solution",
-    "note": "key rebuilt from the glosses and the order of the table with shuffle tests, 17 cipher words not read before, reading and translation, with AI agents",
+    "note": "separate rebuild of the key from the glosses and the order of the table, after Prizmic's publication and without sight of it; shuffle tests, reading and translation, with AI agents",
     "date": "2026-12-25"
    },
    {
