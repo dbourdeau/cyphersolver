@@ -30,7 +30,37 @@
     "image_quality": "good",
     "notes": "Two blind passes (A and B) from the Alvin images by Brice Dudout's agents (frozen in dudout/frozen/gel/CT-test.txt), adjudicated in transcription_v834-835_adjudicated.txt with two image-verified fixes on the Alvin high-resolution scans (restoring initial '6' on v835.10 and 228->828 on v834R.22)."
    },
-   "read": "read"
+   "read": "read in part"
+  },
+  {
+   "id": "Astia1430327911_img162_1791-06-21",
+   "shelfmark": "Finnish National Archives, Astia 1430327911, image 162 (copy of the original at Uppsala UB)",
+   "date": "1791-06-21",
+   "year": 1791,
+   "country": "Sweden",
+   "route": "Gustaf Mauritz Armfelt, Stockholm -> Gustav III",
+   "language": "French",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "margin"
+    ],
+    "source": "glosses on the copy, ink and pencil, writers not known",
+    "partial": true
+   },
+   "length": {
+    "tokens": 57,
+    "unit": "code groups",
+    "measured": true,
+    "file": "nagarajan/test_21jun1791/CT-21jun1791.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Two passes by the same AI reader, with the glosses in view; not independent. Three groups checked by Nithin Nagarajan, one left unsure."
+   },
+   "read": "read in part"
   }
  ],
  "system": {
@@ -83,13 +113,15 @@
    "frozen-key decoder (dudout/frozen/tools/decode.py)",
    "v2 replay verifier (verify_replay.py)"
   ],
-  "sessions": 3,
+  "sessions": 11,
   "first_date": "2026-11-30",
-  "last_date": "2026-12-25",
-  "human_role": "Brice Dudout chose the target and set the v1 rules (two blind transcription passes, key frozen and registered on issue #1023 before the single held-out measurement, Daniel Bourdeau's 95 % rule, images kept private); Viktor Kvant directed the v2 key expansion from F 493 views 427-429, Gustav III's Aachen letter of 7 July 1791, and high-resolution image checks on views 834-835; AI agents transcribed, built/expanded the key, decoded, verified, and wrote up.",
+  "last_date": "2026-12-26",
+  "human_role": "Brice Dudout chose the target and set the v1 rules (two blind transcription passes, key frozen and registered on issue #1023 before the single held-out measurement, Daniel Bourdeau's 95 % rule, images kept private); Viktor Kvant directed the v2 key expansion from F 493 views 427-429, Gustav III's Aachen letter of 7 July 1791, and high-resolution image checks on views 834-835; AI agents transcribed, built/expanded the key, decoded, verified, and wrote up. Letter of 21 June 1791: Nithin Nagarajan directed the work, approved the two registry posts and checked three groups of the test passage.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
-   "Gemini / Antigravity agents run by Viktor Kvant"
+   "Gemini / Antigravity agents run by Viktor Kvant",
+   "ChatGPT, GPT-6.2 Sol as named in issue #4135 (OpenAI), sessions 1-7 of the December 2026 work, run by Nithin Nagarajan",
+   "Claude Opus 5.6 (Anthropic), Claude Code, run by Nithin Nagarajan"
   ]
  },
  "solution": [
@@ -181,16 +213,63 @@
   {
    "date": "2026-12-25",
    "kind": "reading",
-   "what": "Adjudicated transcription (restoring image-verified initial '6' on v835.10 for 'ni-on avec la Russie' and 228->828 on v834R.22 for 'détruisant') and deterministic v2 replay (verify_replay.py): 214/215 code groups (99.5%) and 84/85 cipher words (98.8%) read coherently, leaving only 392 open.",
+   "what": "Adjudicated transcription (restoring image-verified initial '6' on v835.10 for 'ni-on avec la Russie' and 228->828 on v834R.22 for 'détruisant') and deterministic v2 replay (verify_replay.py): 214 of 215 code groups have a value, leaving only 392 open; 39 values rest on this letter only.",
    "result": "worked",
    "technique": [
     "contextual inference",
     "key-structure hypothesis"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "Second witness found: Finnish National Archives, Astia 1430327911, 19th-century copies from the Uppsala originals; letters of 21 June, 19 July and 29 July 1791 with figures. The training letter is dated 19 July 1791, not June.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "what": "Own key v2, from v1, the letters of 19 and 29 July 1791, the alphabetical order and the translation of 1852; hash posted on #1023 before the test passage was transcribed.",
+   "result": "partial",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "prediction",
+   "what": "Held-out test of key v2 on the glossed letter of 21 June 1791: 32 of 48 groups agree with the glosses (66.7 %), pass line 80 %; best of 1,000 shuffled keys 10. Failed; nine of the 16 misses have no value in v2.",
+   "result": "failed",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "what": "Eight values taken from the glosses of 21 June 1791 (key v3), all in alphabetical place; six are not in the key of PR #3967. Not tested on unseen text.",
+   "result": "partial",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Search for another glossed letter in this code in four volumes of the Armfelt archive in Helsinki (Astia 1430327911, 1430320576, 1430033622, 1430045966; ranges in nagarajan/README.md): none found.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Merge of PR #3967 and PR #4185: words of the letter of 29 July counted by the source of their values (count_words.py): 46 of 85 sure (54.1%), 38 probable, 1 open; 42 sure without the values that the letter of 21 June and the second copy of 19 July support.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "first_break": false,
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -202,8 +281,8 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "verify_replay.py + reading_v834-835_v2.md (84/85 cipher words = 98.8%, 214/215 code groups = 99.5%; only 392 open; frozen v1 baseline 41% sure / 86.7% by sense preserved untouched in dudout/measure/FICHE-v1.md)",
-  "fraction_read": 0.988,
+  "fraction_read_source": "count_words.py, words_v2.tsv: 46 of 85 cipher words of the letter of 29 July 1791 have only values attested outside that letter; 38 more give sense with values known from it alone; 392 open. Not a test on unseen text: the frozen v1 test gave 41.0% sure (dudout/measure/FICHE-v1.md).",
+  "fraction_read": 0.541,
   "verification": [
    "key confirms",
    "historical consistency"
@@ -211,31 +290,84 @@
   "validation": {
    "date": "2026-11-30",
    "verdict": "not applicable",
-   "notes": "Frozen v1 pre-registered held-out measurement (30 Nov 2026, manifest posted on issue #1023) scored 86.7% by sense (34 sure, 38 probable, 11 unresolved) before the 1852 printed translation was found on 1 Dec 2026. The 25 Dec 2026 v2 key expansion (key_v2.tsv, 228 values) and adjudicated replay resolve 214/215 groups (99.5%) and 84/85 words (98.8%), cross-checked against Schinkel & Bergman (1852) and Gustav III's Aachen 7 July 1791 letter; because v834-835 was already opened on 30 Nov 2026, v2 is a post-measurement reading rather than a blind holdout validation."
+   "notes": "Frozen v1 pre-registered held-out measurement (30 Nov 2026, manifest posted on issue #1023) scored 86.7% by sense (34 sure, 38 probable, 11 unresolved) before the 1852 printed translation was found on 1 Dec 2026. The 25 Dec 2026 v2 key expansion (key_v2.tsv, 228 values) and adjudicated replay give a value to 214 of 215 groups, checked against Schinkel & Bergman (1852) and Gustav III's Aachen 7 July 1791 letter; because v834-835 was already opened on 30 Nov 2026, v2 is a post-measurement reading rather than a blind holdout validation. A held-out test of another key (Nithin Nagarajan's key v2) on the glossed letter of 21 June 1791 failed on 26 Dec 2026: 32 of 48 groups, 66.7%, line 80%. key_v2.tsv was not tested."
   },
   "key_file": [
    "key_v2.tsv",
-   "dudout/frozen/gel/KEY-v1.tsv"
+   "dudout/frozen/gel/KEY-v1.tsv",
+   "nagarajan/KEY-v3.tsv"
   ],
   "gaps": [
    {
-    "item": "v834R.04 code 392 ('Le Successeur de [392]'): 1/215 code groups (0.5%) and 1/85 cipher words (1.2%) unattested in recovered key; Schinkel (1852) renders the phrase as 'Håkanson'",
+    "item": "Code 392 ('Le Successeur de [392]', letters of 29 July and 21 June 1791) has no value; the print of 1852 has 'Håkanson' for the whole phrase, a pencil note on the copy of 21 June 'Ruuth'",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "38 words of the letter of 29 July 1791 need a value known from this letter only; 486 in the letter of 21 June gives no sense",
     "blocker": "open-codes"
    }
   ],
   "texts": [
    {
     "doc": "F508_v834-835_1791-07-29",
-    "label": "29 July 1791, letter and cipher runs of views 834R-835 (v2 full reading)",
+    "label": "29 July 1791, cipher runs and clear text of views 834R-835 (key v2)",
     "transcription": "transcription_v834-835_adjudicated.txt",
     "decryption": "decryption_v834-835_v2.txt",
     "reading": "reading_v834-835_v2.md",
     "translation": "translation_v834-835_en.md",
     "language": "fr",
-    "state": "read",
-    "read_share": 0.988,
+    "state": "read in part",
+    "read_share": 0.541,
     "summary": "Armfelt writes to Gustav III on the opposition's talk of calling a Diet over the state debts (mentioning Frietzcky), the Bank plan, the rumour in Stockholm, the police, and Håkansson; he urges that this last blow destroy the 'infernal faction', put the finances in order, protect the king's power from the Estates, and put the restoration of France and union with Russia before everything.",
-    "note": "Upgraded v2 reading using key_v2.tsv (228 codes) and two image-verified transcription fixes (restoring initial '6' on v835.10 and 228->828 on v834R.22): 214/215 code groups (99.5%) and 84/85 cipher words (98.8%) read coherently, leaving only 392 open. Matches Schinkel & Bergman (1852) Bilagor no. 26 word for word. Brice Dudout's frozen v1 partial reading (41% sure, 86.7% by sense) is preserved untouched under dudout/. Independent maintainer reading_review pending."
+    "note": "key_v2.tsv (228 values) and two corrections of the transcription: 46 of 85 cipher words sure, 38 probable (marked [?word]: a value known from this letter only), 392 open. The sentences follow the Swedish translation printed in 1852, which also helped to set the probable values.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3967 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected French sentences that keep to the clear text and to the Swedish translation of 1852. 38 of 85 cipher words are marked as probable because a value is known from this letter only. Not compared with the image in this review. No person has checked the reading."
+    }
+   },
+   {
+    "doc": "F508_v834-835_1791-07-29_v1",
+    "label": "29 July 1791, the same runs as measured with the frozen key v1 (30 Nov 2026)",
+    "transcription": "dudout/frozen/gel/CT-test.txt",
+    "decryption": "dudout/measure/mesure-decode-v1.txt",
+    "reading": "dudout/reading_29jul1791.md",
+    "translation": "dudout/reading_29jul1791.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.41,
+    "summary": "Armfelt to the king on the plan to call a Diet over the state debts, the rumour in Stockholm, the police and Håkansson; he urges that the 'infernal faction' be destroyed, the finances set right and the king's power never limited by the Estates.",
+    "note": "Partial reading, below the 95 % rule: 34 sure, 38 probable, 11 unresolved of 83 words (86.7 % by sense, 41 % sure). The clear text of the letter is transcribed only around the runs. A Swedish translation printed in 1852 (print/schinkel1852_bil26_ocr.txt) agrees with the reading; see NOTES.md.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Brice Dudout",
+     "reader_kind": "person assisted by model",
+     "independent": false,
+     "date": "2026-11-30",
+     "note": "Recorded at Brice Dudout's request: coherent sentences with many marked probables; kept as read in part. The other maintainer may regrade."
+    }
+   },
+   {
+    "doc": "Astia1430327911_img162_1791-06-21",
+    "label": "21 June 1791, passage in cipher",
+    "transcription": "nagarajan/test_21jun1791/CT-21jun1791.txt",
+    "decryption": "nagarajan/test_21jun1791/decode-21jun1791-v3.txt",
+    "reading": "nagarajan/test_21jun1791/reading.md",
+    "translation": "nagarajan/test_21jun1791/reading.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Armfelt defends his calculation of the subsidies Russia was to give for the regeneration of France, and says he kept silent about French affairs to the successor of 392, who dislikes anything that might lead Sweden to help the so-called aristocrats.",
+    "note": "Decoded with key v3, which takes eight values from the glosses of this page. The held-out test with key v2 failed (66.7 %). 24 of 27 cipher words; 486 and 392 are open, the first group of à aider is doubtful.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4185 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected French that joins the clear text around the runs, and agrees with the glosses on the copy except for small differences (les / du). Eight values come from these same glosses, so it is not a test of the key. 486 and 392 are open. Not compared with the image in this review. No person has checked the whole reading."
+    },
+    "read_share": 0.889
    }
   ],
   "credits": [
@@ -248,7 +380,7 @@
    {
     "who": "kvant",
     "role": "solution",
-    "note": "Viktor Kvant (with AI-assisted sessions): v2 key expansion and corrections (key_v2.tsv, 228 values) from Uppsala UB F 493 views 427-429 and Gustav III's Aachen letter of 7 July 1791 (Kansallisarkisto), image-verified transcription fixes on views 834R-835, and full v2 reading (98.8% words, 99.5% groups)",
+    "note": "Viktor Kvant (with AI-assisted sessions): key v2 (228 values, five corrections) from Uppsala UB F 493 views 427-429 and Gustav III's Aachen letter of 7 July 1791 (Kansallisarkisto), two corrections of the transcription (6 at v835.10, 828 at v834R.22), running reading and translation",
     "date": "2026-12-25"
    },
    {
@@ -268,6 +400,12 @@
     "role": "pointer",
     "note": "E. Tegnér (Elof Tegnér, as on the title page of the volume), Gustaf Mauritz Armfelt I (1883), p. 425 note: identifies the cipher letter of 29 July 1791 and points to its printed translation",
     "date": "2026-12-01"
+   },
+   {
+    "who": "nithinnagarajan",
+    "role": "key corrected",
+    "note": "Second glossed letter (21 June 1791), date of the training letter, failed held-out test, values from the glosses (with Claude Opus 5.6 and ChatGPT)",
+    "date": "2026-12-26"
    }
   ],
   "provenance": "contributed"

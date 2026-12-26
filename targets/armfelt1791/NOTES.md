@@ -1,13 +1,13 @@
 # Armfelt to Gustav III, cipher letters of 1791 (Uppsala UB, Alvin F 508)
 
-Status: read (98.8% of cipher words, 99.5% of code groups, 2026-12-25 v2 update). The cipher runs of the mixed letter of
-29 July 1791 (view 834 right page and view 835) were initially decoded partially by Brice Dudout in a single pre-registered
-measurement on 30 Nov 2026 (83 words: 34 sure, 38 probable, 0 restored, 11 unresolved; 86.7% by sense, 41.0% sure). In the
-25 Dec 2026 v2 update (`key_v2.tsv`, 228 codes), additional contemporary interlinear glosses from Uppsala UB `F 493` no. 106
-(views 427-429), independent sibling evidence from Gustav III's autograph cipher letter to Armfelt from Aachen on 7 July 1791
-(Kansallisarkisto, Helsinki), two image-verified transcription fixes on views 834R and 835, and alphabetical bracketing
-cross-checked against the 1852 printed Swedish translation resolve **214 of 215 code groups (99.5%)** and **84 of 85 cipher
-words (98.8%)**, leaving only code `392` open.
+Status: read in part (46 of 85 cipher words, 54.1%, rest on values attested outside this letter; 26 Dec 2026). With the 38 words
+whose values are known from this letter only, 84 of 85 words give sense. The cipher runs of the mixed letter of 29 July 1791
+(view 834 right page and view 835) were first decoded in part by Brice Dudout in a single pre-registered measurement on
+30 Nov 2026 (83 words: 34 sure, 38 probable, 11 unresolved; 41.0% sure, 86.7% by sense). On 25 Dec 2026 Viktor Kvant extended the
+key to 228 values (`key_v2.tsv`, PR #3967) from more glosses of Uppsala UB `F 493` no. 106 (views 427-429) and Gustav III's
+cipher letter from Aachen of 7 July 1791 (Kansallisarkisto, Helsinki), and corrected two places of the transcription. On
+26 Dec 2026 Nithin Nagarajan found a second glossed letter in the code, 21 June 1791 (PR #4185, `nagarajan/`), which supports
+some of those values. 214 of 215 code groups have a value; code `392` is open.
 
 The fully enciphered letter of the same day (views 836-840) is in another system, is not read, and was split off on 1 Dec 2026
 to its own folder, `targets/armfelt1791b/` (one key, one entry). A Swedish translation of this letter was printed in 1852
@@ -15,12 +15,13 @@ to its own folder, `targets/armfelt1791b/` (one key, one entry). A Swedish trans
 frozen v1 measurement, and is preserved in `print/schinkel1852_bil26_ocr.txt`.
 
 Originally contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5
-agents; key expanded, corrected, and upgraded to full reading (v2) by Viktor Kvant (with AI-assisted sessions).
+agents; key extended and corrected, running reading and translation (v2) by Viktor Kvant (with AI-assisted sessions);
+second glossed letter, second copies in Helsinki and a held-out test by Nithin Nagarajan (with ChatGPT and Claude Opus 5.6).
 
 ## Source and images
 Uppsala universitetsbibliotek, Gustavianska samlingen, **F 508** (letters of Gustaf Mauritz Armfelt to Gustav III),
 Alvin record `alvin-record:581329`: https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:581329 .
-Views used: 823 (letter of June 1791, with a contemporary decipherment on its p. 3), 834 (letter of 29 July 1791, left
+Views used: 823 (letter of 19 July 1791 by the copy in Helsinki, earlier given as June; contemporary decipherment on its p. 3), 834 (letter of 29 July 1791, left
 page in Swedish, right page in French with cipher runs), 835 (continuation), 836-840 (fully enciphered letter, copyist's
 hand). Additional sibling key sources:
 - Uppsala UB, **F 493** no. 106 (`alvin-record:568979`, views 427-429): Cazal to Gustav III, Breslau, 18 Aug 1790, with
@@ -81,8 +82,7 @@ was spent on 30 Nov 2026 and compared against the 1852 printed Swedish translati
 Declared v1 deviation: the v1 decode was run once just after the manifest was sent and before its posting on #1023 was
 confirmed (comment at 08:16:40Z).
 
-## Key v2 expansion, corrections, and full reading (2026-12-25)
-To move `targets/armfelt1791/` from the v1 partial reading (86.7% by sense, 41% sure) to a complete, verified reading,
+## Key v2: extension, corrections and running reading (Viktor Kvant, 2026-12-25)
 `key_v2.tsv` expands `KEY-v1.tsv` from 161 to **228 code values** and `transcription_v834-835_adjudicated.txt` fixes two
 manuscript-level transcription issues. Because the v834-835 portion was already opened and compared with the 1852 printed
 translation on 1 Dec 2026, v2 is explicitly documented as a **post-measurement key expansion and reading**, not a blind
@@ -118,12 +118,15 @@ autograph) and independently confirms `138 = France` (`la régence de 138 pourra
 `465 octobre`, `467 décembre`, `469 mois`), `586 = da` and `704 = ol` (`587 514 514 704 586 514` = `des soldats`),
 `884 = nce`, `9052 = choisi`, `9182 = même|me`, `9191 = mon`, `9234 = plein`, `9247 = pouvoir`, and `9299 = traité|traiter`.
 
-### 4. Resolution of the 11 v1 unresolved words (and omitted `[615 522]`) on `v834R-v835`
-Every formerly unresolved run except `392` is now resolved by deterministic replay (`verify_replay.py` ->
-`decryption_v834-835_v2.txt`, 214/215 groups = 99.5%, 84/85 cipher words = 98.8%):
+### 4. The 11 v1 unresolved words (and the omitted `[615 522]`) on `v834R-v835`
+Every formerly unresolved run except `392` now has a value for each group (`verify_replay.py` -> `decryption_v834-835_v2.txt`,
+214 of 215 groups). **39 of the 228 values have only this letter as their source** (`v834-835` in `key_v2.tsv`): they were set by
+their place in the alphabet and by the Swedish translation of 1852, so words that need them are probable, not sure:
 - `v834R.10` `620 569 873 632 516 514 499 523` = `fa-cti-eux Fri-t-s-k-y` -> **factieux ; Fritsky** (Claes De Frietzcky;
   `499 = k` between `497 i/j` and `501 l`; `569 = chi/cti` also in `chicané`; `632 = fri` between `623 fo` and `636 ge`).
-  Matches Schinkel's `"af partimännen. Frietsky"`.
+  Matches Schinkel's `"af partimännen. Frietsky"`. **Doubtful:** the place of 569 (between 568 che and 578 clu) gives `chi` or `ch`,
+  as in `chicané`, not `cti`; `faction` is written 620 486 9004. By the values alone the word is `fâ-ch(i)-eux`, *les fâcheux*. Only
+  the Swedish translation speaks for *factieux*. Both readings stay open.
 - `v834R.11` `482 9319` = `a vu` (`9319 = vu` after `9315 vos`; Schinkel `"har sett"`).
 - `v834R.19` `542 744 677 9304` = `au-ra-it une` (`677 = it` directly after `675 ir`, `676 is`; the same code `677`
   simultaneously resolves `dro-it-s` on `v835.13`, proving both words together).
@@ -146,6 +149,17 @@ Every formerly unresolved run except `392` is now resolved by deterministic repl
   name.
 
 ## The reading
+Share of the 85 cipher words by the source of their values (`count_words.py`, `words_v2.tsv`; added at the merge, 26 Dec 2026):
+
+| | words | share |
+|---|---|---|
+| sure (every value attested outside this letter) | 46 | 54.1% |
+| probable (a value known from this letter only; `[?word]` in the reading) | 38 | 44.7% |
+| open (392) | 1 | 1.2% |
+
+Without the support of the letter of 21 June and the second copy of 19 July (562, 739, 746, 9004, 488) 42 words would be sure
+(49.4%). These figures are not a measurement on unseen text; the only ones are the v1 test above and the failed test below.
+
 Full running French reading in `reading_v834-835_v2.md`, English translation in `translation_v834-835_en.md`, and deterministic
 mechanical replay in `decryption_v834-835_v2.txt` (verified by `verify_replay.py`). Brice Dudout's original v1 partial reading
 is preserved in `dudout/reading_29jul1791.md`.
@@ -157,6 +171,23 @@ give the finances a true form and the king's power the certainty of never being 
 whims of the Estates, and that the restoration of France and the union with Russia come before everything — after which he will
 brave everything to uphold the king's rights and authority by force or by consent. This is the immediate prelude to the Diet
 that met at Gävle in January 1792.
+
+## A second glossed letter, 21 June 1791 (Nithin Nagarajan with Claude Opus 5.6, 26 Dec 2026)
+Files and details: `nagarajan/README.md`. Tools: ChatGPT, GPT-6.2 Sol (survey of sources), Claude Opus 5.6 (the rest).
+- Witness: Finnish National Archives, Astia 1430327911, 19th-century copies from the Uppsala originals. Image 162 holds a letter of
+  21 June 1791 in this code with glosses by unknown writers. Images 173-174 date the training letter (view 823) to 19 July 1791.
+- Held-out test of Nagarajan's own key v2 (not `key_v2.tsv`) on the letter of 21 June: **failed**, 32 of 48 glossed groups, 66.7%,
+  line 80% (#1023, comments 8087929642 and 8088043004). `key_v2.tsv` was not tested. The passage is now spent.
+- The glosses give six values that `key_v2.tsv` does not have: 531 ai, 566 cu, 581 cra, 807 sto, 9125 fut, 9289 subside. They support
+  four values known before from the letter of 29 July only: 562 ca, 739 que, 746 ri, 9004 tion. The second copy of the letter of 19 July
+  supports a fifth, 488 d. For 435 é the gloss "arangé" is possible support, not shown (a-ra-n-ge-é; the scorer counts a miss).
+- Readings of the copy that differ from the training text: 371 > 871 and 483 > 488 (commandent), 482 > 488 (d'octobre),
+  345 > 845 (traverse), 432 > 482 (va), 9242 > 9248 (pour). So 371 = Comte (`key_v2.tsv`) and 871 = ent can both hold. The scan of
+  view 823 was not seen again for these.
+- The copy of the letter of 29 July (image 177) has 828 at v834R.22 and the 6 before 937069 at v835.10, as `key_v2.tsv` and Viktor
+  Kvant's transcription have them.
+- A pencil note at "successeur du 392" says "Ruuth"; the print of 1852 has "Håkanson" for the whole phrase. This agrees with the
+  guess that 392 stands for Eric Ruuth; it is a note of unknown hand, not a value.
 
 ## The fully enciphered letter of 29 July 1791 (views 836-840): split off
 Another system (four-figure blocks in a fixed phase, a personal key), not broken. Since 1 Dec 2026 it has its own
@@ -189,6 +220,7 @@ individual digit.
 - 228/828 (v834R.22, second group) - read: 828 (`trui`); checked: image, decode, transcription; the ink on view 834R shows an
   open-top `8` resembling `2` (or a scribal slip for `8`), while `828 = trui` is attested in `T1` (`détruire`) and `v835.01`
   (`détruira`), giving `détruisant`.
+  A second copy of the letter (Astia 1430327911, image 177) has 828 (Nithin Nagarajan, 26 Dec 2026).
 - 9352/9358 (v835.01) - read: 9358 (`Votre Majesté`); checked: image, decode, transcription (passes A and B); `9358` is in the key.
 - 277/877 (v835.07, first group) - read: 277 (`arme`); checked: image, decode, transcription (passes A and B); `277` is glossed in T1.
 - 881/281 (v835.09) - read: 881 (`ment`); checked: image, decode, transcription (passes A and B); `rétablissement`, matching the
@@ -196,20 +228,31 @@ individual digit.
 - 693/93 (v835.10, line start) - read: 693 (`ni`); checked: image, decode, transcription; the Alvin high-resolution scan of
   view 835 line 10 shows the leading `6` written on the page beneath the descender of `f` in `faut` on line 9 (previously
   discarded in pass B as a stray `0`, which shifted `693 706 9024 9171 196` into `9370 690 249 171 196`).
+  The second copy (image 177) also has the 6 (Nithin Nagarajan, 26 Dec 2026).
+- 435/438 (v835.09, second group) - read: 435; checked: decode, transcription (passes A and B); `l'union` needs the apostrophe, which is 438
+  elsewhere (v834R.18, v834R.22), and 435 is `é`; a slip of the writer or a misread figure, not looked up on the image; still open.
 - 485/435 (v835.13, last group, overwritten figure) - read: 435 (`é`); checked: image, decode, transcription (pass A read `5`,
   pass B `8/3`); matches `435 = é` in `tranquillité`, `limité`, `chicané`, `gré`, giving `autorité`.
 - v835.01 and v835.02 extra 7 in pass A - read: pass B (no extra 7); checked: image, decode, transcription (B checked three times).
+- 486 (21 June 1791, after "1789") - read: 486; checked: image (Claude, Nithin Nagarajan), decode; gives no sense there, still open.
+- 482/484 (21 June 1791, first group after "nous porter", overwritten) - read: 482?; checked: image (Nithin Nagarajan unsure, perhaps
+  changed to 484, Claude sees a 2), decode; the margin gloss has "à aider"; still open.
 
 ## Remaining gaps
-- v834R.04 code `392` ("Le Successeur de [392]"): 1 of 215 code groups (0.5%) and 1 of 85 cipher words (1.2%) remains
-  unattested in the recovered key - blocker: open-codes; Schinkel (1852) translates the phrase directly as "Håkanson",
+- v834R.04 code `392` ("Le Successeur de [392]"): 1 of 215 code groups (0.5%) and 1 of 85 cipher words (1.2%) has no value
+  in the recovered key - blocker: open-codes; Schinkel (1852) translates the phrase directly as "Håkanson",
   indicating a sobriquet for Anders af Håkansson's predecessor or office, but no independent glossed occurrence of `392` has
   yet been located in F 508, F 493, or Kansallisarkisto.
 
+- 38 words of the letter of 29 July need one of 34 values known from this letter only - blocker: open-codes; a further glossed
+  letter in the code would settle them. Parts of four volumes of the Armfelt archive in Helsinki were searched without another one
+  (ranges in `nagarajan/README.md`); 1430045966 images 210-721 were only sampled.
+- 486 and 392 in the letter of 21 June 1791 - blocker: open-codes; the original at Uppsala was not seen.
+
 ## Escalation
 - [x] siblings: views 823 and 834-840 of F 508, views 427-429 of F 493 no. 106 (Cazal 1790), and Gustav III's Aachen letter of
-  7 July 1791 in Kansallisarkisto (`1430033622` pp. 367-368 / `1430320576` pp. 288-289) examined; all share the exact same
-  1790-1791 code.
+  7 July 1791 in Kansallisarkisto (`1430033622` pp. 367-368 / `1430320576` pp. 288-289) examined; all share the same
+  1790-1791 code. 26 Dec 2026: copies in Astia 1430327911 (21 June, 19 July and 29 July 1791); glosses of 21 June used.
 - [x] clear-pages: view 823 p. 3 identified as the contemporary decipherment of p. 2; view 834 left page (Swedish, clear)
   announces the personal cipher (`armfelt1791b`); no contemporary decipherment found with views 834-840.
 - [x] known-keys: the Gustavian code of 1790 (`F 493` no. 106) fits views 823 and 834-835 (and Aachen 7 July 1791), not views
@@ -220,5 +263,5 @@ individual digit.
 - [x] key-rebuild: alphabetical bracketing of `482-523` letters, `530-889` syllables/endings, `9xxx` words, and `1xx-4xx`
   blocks combined with contemporary glosses from `F 493` views 427-429 and Gustav III's Aachen 7 July 1791 letter (`key_v2.tsv`,
   228 values).
-- [x] retry: v2 deterministic replay (`verify_replay.py`) resolves 214/215 code groups (99.5%) and 84/85 cipher words (98.8%),
-  clearing 95% with only `392` open; Dudout's frozen v1 files and figures are preserved untouched.
+- [x] retry: v2 deterministic replay (`verify_replay.py`) gives a value to 214 of 215 code groups; 46 of 85 words (54.1%) rest on values attested outside
+  this letter; Dudout's frozen v1 files and figures are preserved untouched.
