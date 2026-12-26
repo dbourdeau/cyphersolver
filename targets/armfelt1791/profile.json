@@ -31,6 +31,36 @@
     "notes": "Two blind passes (A and B) from the Alvin images; consensus in gel/CT-test.txt, divergences kept as [x/y]."
    },
    "read": "read in part"
+  },
+  {
+   "id": "Astia1430327911_img162_1791-06-21",
+   "shelfmark": "Finnish National Archives, Astia 1430327911, image 162 (copy of the original at Uppsala UB)",
+   "date": "1791-06-21",
+   "year": 1791,
+   "country": "Sweden",
+   "route": "Gustaf Mauritz Armfelt, Stockholm -> Gustav III",
+   "language": "French",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "margin"
+    ],
+    "source": "glosses on the copy, ink and pencil, writers not known",
+    "partial": true
+   },
+   "length": {
+    "tokens": 57,
+    "unit": "code groups",
+    "measured": true,
+    "file": "nagarajan/test_21jun1791/CT-21jun1791.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Two passes by the same AI reader, with the glosses in view; not independent. Three groups checked by Nithin Nagarajan, one left unsure."
+   },
+   "read": "read in part"
   }
  ],
  "system": {
@@ -81,12 +111,14 @@
    "Alvin (Uppsala UB)",
    "frozen-key decoder (dudout/frozen/tools/decode.py)"
   ],
-  "sessions": 2,
+  "sessions": 10,
   "first_date": "2026-11-30",
-  "last_date": "2026-12-01",
-  "human_role": "Brice Dudout chose the target and set the rules (two blind transcription passes, key frozen and registered on issue #1023 before the single held-out measurement, Daniel Bourdeau's 95 % rule, images kept private); AI agents transcribed, built the key, decoded, measured and wrote up.",
+  "last_date": "2026-12-26",
+  "human_role": "Brice Dudout chose the target and set the rules (two blind transcription passes, key frozen and registered on issue #1023 before the single held-out measurement, Daniel Bourdeau's 95 % rule, images kept private); AI agents transcribed, built the key, decoded, measured and wrote up. December 2026 (letter of 21 June): Nithin Nagarajan directed the work, approved the two registry posts and checked three groups of the test passage.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "ChatGPT, GPT-6.2 Sol as named in issue #4135 (OpenAI), sessions 1-7 of the December 2026 work, run by Nithin Nagarajan",
+   "Claude Opus 5.6 (Anthropic), Claude Code, run by Nithin Nagarajan"
   ]
  },
  "solution": [
@@ -170,6 +202,47 @@
    "kind": "verification",
    "what": "Outcome method set to 'key recovered based on adjacent plaintext' (decision by Daniel Bourdeau, 1 Dec 2026): the key was rebuilt from view 823 p. 3, the contemporary decipherment of another letter in F 508, plus the F 493 glosses, then extended by alphabetical order; 'read with known key' does not fit. Claims review of the page done.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "Second witness found: Finnish National Archives, Astia 1430327911, 19th-century copies from the Uppsala originals; letters of 21 June, 19 July and 29 July 1791 with figures. The training letter is dated 19 July 1791, not June.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "what": "Own key v2, from v1, the letters of 19 and 29 July 1791, the alphabetical order and the translation of 1852; hash posted on #1023 before the test passage was transcribed.",
+   "result": "partial",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "prediction",
+   "what": "Held-out test of key v2 on the glossed letter of 21 June 1791: 32 of 48 groups agree with the glosses (66.7 %), pass line 80 %; best of 1,000 shuffled keys 10. Failed; nine of the 16 misses have no value in v2.",
+   "result": "failed",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "what": "Eight values taken from the glosses of 21 June 1791 (key v3), all in alphabetical place; six are not in the key of PR #3967. Not tested on unseen text.",
+   "result": "partial",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Search for another glossed letter in this code in four volumes of the Armfelt archive in Helsinki (Astia 1430327911, 1430320576, 1430033622, 1430045966; ranges in nagarajan/README.md): none found.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -199,6 +272,10 @@
    {
     "item": "Views 834-835: 11 unresolved words and 38 probable values outside the frozen key; the 1852 printed translation gives the sense of 9 of the 11 and agrees with 36 of the 38, so a new key version can be set from it and tested on a fresh portion; 392 and 677 have no counterpart in the print",
     "blocker": "open-codes"
+   },
+   {
+    "item": "486 and 392 in the letter of 21 June 1791",
+    "blocker": "open-codes"
    }
   ],
   "texts": [
@@ -222,6 +299,18 @@
      "date": "2026-11-30",
      "note": "Recorded at Brice Dudout's request: coherent sentences with many marked probables; kept as read in part. The other maintainer may regrade."
     }
+   },
+   {
+    "doc": "Astia1430327911_img162_1791-06-21",
+    "label": "21 June 1791, passage in cipher",
+    "transcription": "nagarajan/test_21jun1791/CT-21jun1791.txt",
+    "decryption": "nagarajan/test_21jun1791/decode-21jun1791-v3.txt",
+    "reading": "nagarajan/test_21jun1791/reading.md",
+    "translation": "nagarajan/test_21jun1791/reading.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Armfelt defends his calculation of the subsidies Russia was to give for the regeneration of France, and says he kept silent about French affairs to the successor of 392, who dislikes anything that might lead Sweden to help the so-called aristocrats.",
+    "note": "Decoded with key v3, which takes eight values from the glosses of this page. The held-out test with key v2 failed (66.7 %)."
    }
   ],
   "credits": [
@@ -248,6 +337,12 @@
     "role": "pointer",
     "note": "E. Tegnér (Elof Tegnér, as on the title page of the volume), Gustaf Mauritz Armfelt I (1883), p. 425 note: identifies the cipher letter of 29 July 1791 and points to its printed translation",
     "date": "2026-12-01"
+   },
+   {
+    "who": "nithinnagarajan",
+    "role": "key corrected",
+    "note": "Second glossed letter (21 June 1791), date of the training letter, failed held-out test, values from the glosses (with Claude Opus 5.6 and ChatGPT)",
+    "date": "2026-12-26"
    }
   ],
   "provenance": "contributed"

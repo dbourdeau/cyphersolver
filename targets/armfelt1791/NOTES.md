@@ -75,6 +75,14 @@ Another system (four-figure blocks in a fixed phase, a personal key), not broken
 folder, `targets/armfelt1791b/` (one key, one entry; the contributor's transcription passes stay in
 `dudout/frozen/transcription/` here because they are covered by the freeze manifest). Statistics and status are there.
 
+## A second glossed letter, 21 June 1791 (Nithin Nagarajan with Claude Opus 5.6, 26 Dec 2026)
+Files and details: `nagarajan/README.md`. Tools: ChatGPT, GPT-6.2 Sol (survey of sources), Claude Opus 5.6 (the rest). The status and the measured figures of this folder do not change.
+- Witness: Finnish National Archives, Astia 1430327911, copies from the Uppsala originals. Image 162 holds a letter of 21 June 1791 in this code with glosses. Images 173-174 date the training letter (view 823) to 19 July 1791, not June.
+- Held-out test of our key v2 on the letter of 21 June: **failed**, 32 of 48 glossed groups, 66.7 %, line 80 % (#1023, comments 8087929642 and 8088043004).
+- The glosses give six values not in the key of PR #3967 (531, 566, 581, 807, 9125, 9289) and support others: `nagarajan/values_21jun1791.tsv`.
+- Readings of the copy that differ from the training text: 371 > 871 and 483 > 488 (commandent), 482 > 488 (d'octobre), 345 > 845 (traverse), 432 > 482 (va), 9242 > 9248 (pour). The scan of view 823 was not seen again for these.
+- The copy of the letter of 29 July (image 177) has 828 at v834R.22 and the 6 before 937069 at v835.10, as PR #3967 reads them.
+
 ## Prior work checked (30 Nov 2026; print searched 1 Dec 2026)
 This repository: `catalogue.json`, the lead files under `research/`, pull requests and issues searched for "Armfelt",
 "581329" and "F 508": nothing. Our own folders: only the sweep of 30 Nov 2026 that found the volume. Not in DECODE as
@@ -132,9 +140,12 @@ Unresolved words (11): 9 get their sense from the translation and 2 do not.
 - 485/435 (v835.13, last group, overwritten figure) - read: 435 (é) open; checked: image, decode, transcription (pass A read 5, pass B 8/3); no effect on "autorité", still open.
 - v835.01 and v835.02 extra 7 in pass A - read: pass B (no extra 7); checked: image, decode, transcription (B checked three times).
 - v835.10 initial 0 in pass B - read: no 0 (a stroke of the f of the line above); checked: image, decode, transcription.
+- 486 (21 June 1791, after "1789") - read: 486; checked: image (Claude, Nithin Nagarajan), decode; gives no sense there, still open.
+- 482/484 (21 June 1791, first group after "nous porter", overwritten) - read: 482?; checked: image (Nithin Nagarajan unsure, perhaps changed to 484, Claude sees a 2), decode; the margin gloss has "à aider"; still open.
 
 ## Remaining gaps
 - v834-835 cipher runs: 11 unresolved words (392, the name after "par les", 9319, 677, dé-228-isant, 138, l-435-u, 9370 690 249 171, 322, dé-651-é, 597-677-s) and 38 probable values outside the frozen key - blocker: open-codes; not blocked from outside: the printed translation (1 Dec 2026) gives the sense of 9 of the 11 and agrees with 36 of the 38 probables, so the next step is a new key version set from it and from more glossed letters in the same code (other letters of F 508, F 493), tested on a fresh held-out portion. Only 392 and 677 (and the uncounted [615 522]) have no counterpart in the print.
+- 486 and 392 in the letter of 21 June 1791 - blocker: open-codes; the original at Uppsala was not seen.
 
 ## Escalation
 - [x] siblings: views 823 and 834-840 of F 508 opened, and F 493 no. 106 (same code) used for the key; the other letters of F 508 are not yet opened page by page (first next step).
