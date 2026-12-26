@@ -168,7 +168,8 @@
   {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: no document qualifies; class stays read in part.", "result": "partial"},
   {"date": "2026-12-14", "kind": "verification", "what": "Issue #2186 (Jason Yao, 14 Dec 2026): 4 proposed rows in this target (1 letter change, 3 status-only); old values matched. The change is applied as douteux. Count unchanged: 91 of 100.", "result": "partial"},
   {"date": "2026-12-16", "kind": "verification", "what": "PR #2558 (Brice Dudout, bdudout; issue #2532): 0382 group 14 (soli = 0579 = 卄) now read 卄 in reading.md and translation.md (210,000 yen, not 110,000), following decryption.txt; still marked doubtful. Blind but non-independent human reading of the group on JACAR B03050088100 p. 47. Count unchanged.", "result": "partial"},
-  {"date": "2026-12-16", "kind": "verification", "what": "Issue #2532 (Brice Dudout, bdudout): blind shape sheet, 8 of 8 controls correct, reader not independent. 0382 #14 (l, 卄), #20 梓, #21 琴 agree with Jason Yao's status-only rows of issue #2186: confirmed, 210,000 yen. 0382 #6 disagrees (bida/bidu), kept. 0348's four letters confirmed but the codes give characters the reading emends (割 田 汀 淅): kept as holes. Review of 17 Dec 2026: 94 of 100 (0.94).", "result": "partial"}
+  {"date": "2026-12-16", "kind": "verification", "what": "Issue #2532 (Brice Dudout, bdudout): blind shape sheet, 8 of 8 controls correct, reader not independent. 0382 #14 (l, 卄), #20 梓, #21 琴 agree with Jason Yao's status-only rows of issue #2186: confirmed, 210,000 yen. 0382 #6 disagrees (bida/bidu), kept. 0348's four letters confirmed but the codes give characters the reading emends (割 田 汀 淅): kept as holes. Review of 17 Dec 2026: 94 of 100 (0.94).", "result": "partial"},
+  {"date": "2026-12-27", "kind": "verification", "what": "Letter sheet 231 v3, a different person who had not seen the reading (not named), 8 of 8 controls right. Examples and frames chosen by an AI agent that knew the expected letters. 0382 #6 read a, as Brice Dudout on 16 Dec 2026: transcription bidu -> bida (隔), code kept doubtful, reading 電 kept as an emendation. Count unchanged: 94 of 100.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-10-27", "verdict": "not applicable", "notes": "Chinese plaintext through the telegraph code: the letter n-gram test cannot run on Chinese characters; the readings were checked by sense"}, 
   "class": "read in part",
@@ -197,7 +198,7 @@
     "blocker": "illegible",
     "detail": "copying and transmission errors on the Japanese copies"
    },
-   {"item": "Issue #2186: four proposed upgrades held as douteux until a second reader has checked the scans", "blocker": "workable"}
+   {"item": "0382 #6: two persons read bida (隔) where the sense wants bidu (電)", "blocker": "illegible"}
   ],
   "texts": [
    {
