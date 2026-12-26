@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "target": "delagardie1628",
+  "title": "Field Marshal Jacob De la Gardie to King Gustav II Adolf, Riga, 29 January 1628 (Riksarkivet R0000625, images 240R-241L): 5-column homophonic letter grid and +646 dual-homophone Swedish nomenclator",
+  "documents": [
+    {
+      "id": "1628_01_29_delagardie",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen: Gustav II Adolf, SE/RA/1133/1133.07/~/5, image series R0000625, images 00240R-00241L",
+      "date": "1628-01-29",
+      "year": 1628,
+      "country": "Sweden",
+      "route": "Field Marshal Jacob De la Gardie (Riga) -> King Gustav II Adolf (Stockholm)",
+      "places": {
+        "from": "Riga",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary Stockholm chancery interlinear Swedish glosses cover 980 of 1,491 cipher tokens (65.7%); 511 cipher tokens (34.3%) across both leaves are completely bare (unglossed).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 1491,
+        "distinct": 114,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Dual blind AI vision transcription of all 65 cipher lines (1,491 tokens; 98.80% exact raw aligned Pass A / Pass B agreement) from 3200px Riksarkivet IIIF scans R0000625_00240-00241; images not reproduced",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Exact 5-column mathematical homophonic letter grid (1..116, 4 homophones per letter for a..y and 3 for z, zero nulls; umlauts/rings marked directly on a/o digits) paired with a strictly alphabetical dual-homophone nomenclator (349..1520) using an exact +646 constant offset between high and low homophone pairs.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-4",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 139,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 4,
+      "max_per_consonant": 4
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 44,
+      "kinds": [
+        "names",
+        "places",
+        "common words"
+      ],
+      "unread_groups": 1
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "separator symbol",
+    "doubled_letters": "repeated"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Contemporary Stockholm chancery interlinear Swedish glosses cover 980 of 1,491 cipher tokens across R0000625 images 00240R-00241L; 511 cipher tokens (34.3%) are completely bare.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Selected volume R0000625 and directed 1600s Swedish cipher focus; AI vision sessions performed dual blind transcription (98.80% agreement), discovered the 5-column mathematical grid and +646 dual nomenclator law, and ran deterministic replay and bare-span Swedish lexicon matched-control checks.",
+    "tools": [
+      "verify_replay.py (deterministic decoder and bare-span matched-control check)"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-26",
+    "last_date": "2026-12-26"
+  },
+  "solution": [
+    {
+      "date": "2026-12-26",
+      "kind": "access",
+      "what": "Located dense two-page 1628 Swedish cipher dispatch of Field Marshal Jacob De la Gardie in Riksarkivet SE/RA/1133/1133.07/~/5 (R0000625 images 00240R-00241L) and verified absence from origin/main.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "Two independent blind AI readers transcribed all 65 cipher lines (1,491 tokens, 511 bare) from 3200px crops with 98.80% exact raw aligned agreement.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "key from source",
+      "technique": [
+        "manual reconstruction",
+        "plaintext matching"
+      ],
+      "what": "Reconstructed the exact 5-column mathematical letter grid (1..116, 85 attested + 10 grid-predicted, 0 contradictions) and exact +646 dual-homophone alphabetical nomenclator (27 attested + 17 dual-predicted).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Verified deterministic replay (1,489/1,491 = 99.87% total; 510/511 = 99.80% bare) and bare-span Swedish lexicon matched-control coverage against lang/lexicons/sv.json.gz and 200 shuffled-key controls.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "method": "key recovered based on adjacent plaintext",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.996,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "275 of 276 cipher words read as sense (99.6%; single unglossed nomenclator code 1282 on 240R_L27, base slot 636 matching Kokenhusen). Deterministic replay maps 1,489/1,491 total tokens (99.87%) and 510/511 completely bare tokens (99.80%).",
+    "verification": [
+      "independent verification",
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "new cipher with solution",
+        "note": "Archival discovery in R0000625 (images 240R-241L), dual blind transcription (1,491 tokens, 98.80% agreement), discovery of the exact 5-column mathematical letter grid and +646 dual-homophone alphabetical nomenclator (139 codes), deterministic replay (510/511 = 99.80% bare tokens), bare-span matched-control verification, and Swedish/English readings (AI-assisted; no human palaeographer eye-check).",
+        "date": "2026-12-26"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1628_01_29_delagardie",
+        "label": "Field Marshal Jacob De la Gardie to King Gustav II Adolf, Riga, 29 January 1628 (Riksarkivet R0000625 images 240R-241L)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "sv",
+        "state": "read",
+        "cipher_words": 276,
+        "holes": 1,
+        "read_share": 0.996,
+        "summary": "De la Gardie reports on Riga's grain reserves until May 1628, burgher loans nearing desperation, over 1,000 sick soldiers, provisioning of Livonian fortresses, enemy plans to camp at Mühlgraben to cut river supplies, discontented foreign regiments, and severe winter firewood shortages.",
+        "note": "1,489/1,491 (99.87%) total tokens and 510/511 (99.80%) completely bare tokens mechanically decoded; single open nomenclator code 1282 (base 636, between Junium and Krigsfolket)."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "gaps": [
+      {
+        "item": "Single unglossed nomenclator code 1282 (240R_L27, fortress name before ähr provianteret til mit in Maium)",
+        "blocker": "needs-physical-access",
+        "detail": "By the exact -646 dual law its base slot is 636, directly between 633 (Junium) and 657 (Krigsfolket), strongly pointing to Kokenhusen; confirming it requires the original 1628 key sheet or another witness."
+      }
+    ]
+  }
+}
