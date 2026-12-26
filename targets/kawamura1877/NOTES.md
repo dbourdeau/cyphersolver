@@ -22,7 +22,7 @@ A kana followed by a Japanese figure 1-9.
 
 ## Test on another telegram
 
-C09081891200, Kawamura to Torio, 12 March 1877, was named as the test before we opened it. Its record also holds a clear copy (訳文, frame 0525). The rule, the protocol and the scripts were hashed first (`verification/FREEZE-1.sha256`, on our machine, no outside timestamp), and another model copied the sheet without being given the rule.
+C09081891200, Kawamura to Torio, 12 March 1877, was named as the test before it was opened in this work. An agent of ours had opened it in October 2026 and set it aside as another system; the model that found the grid had seen only that note, which quotes three groups without their values. Its record also holds a clear copy (訳文, frame 0525). The rule, the protocol and the scripts were hashed first (`verification/FREEZE-1.sha256`, on our machine, no outside timestamp), and another model copied the sheet without being given the rule.
 
 | | result |
 |---|---|
