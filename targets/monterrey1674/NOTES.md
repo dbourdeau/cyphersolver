@@ -1,6 +1,13 @@
 # monterrey1674: the Count of Monterrey to the Duke of Villahermosa, Brussels 1674 (BNE Mss/2408, lead 2253)
 
-Status (22 Dec 2026): **read in part; not at the 95% bar.** Letters read by the key alone (one definition for the three Villahermosa targets, 22 Dec 2026): the six bare letters judged word by word against key v5 (passed H6) by scripts/judge.py: 607 strict words of 784 (0.774; run with KEEP_TILDE=1, because in this cipher a tilde marks a barred code, not a cancelled group): 9 May 178/239, 29 Jun 40/45, April f. 337 103/132, September f. 247 227/299, 29 Apr (image 343 R) 31/39, May f. 332r 28/30 (KEEP_TILDE=1 python3 -I scripts/count_judge.py). Transcriptions for the judge are the two blind readers' files with their disputes kept as a|b and 76 of the fifth round's 88 third calls applied where they match (scripts/build_m1674.py); a word with an unsettled dispute counts only if both readings give the same value. Shown separately and not in the share: 1,015 of 1,045 words read from clears of the time (16 Sep, 23 Sep copy 2, 1 Sep memorandum). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole; with it, nine more third calls applied and two older faults corrected that the independent rerun found, the count is 607 of 784, was 598 of 797 (see `## Checks`). Earlier key-alone figure by hand: 607/779 (0.779). The status paragraphs below are as written at the time.
+Status (26 Dec 2026): **read in part; 753 of 822 cipher words (0.916), not at the 95% bar.** The six letters with no clear of the time were
+transcribed again and judged word by word against key v6, from the image alone: 9 May 238/252, 29 Jun 43/46, April f. 337 125/146,
+September f. 247 278/304, 29 Apr (image 343 R) 37/42, May f. 332r 32/32 (`python3 -I scripts/count_keyv6.py`). It was 607 of 784. Four of
+the 753 words are plain numbers marked with a caret, known only from the sense. At the binding four more words have one figure of a cut
+group left, and only one value fits; with them it is 757 of 822 (0.921), a second figure that is not the headline. AI agents did the
+readings and no person has checked them. See `## Follow-up of 26 Dec 2026`.
+
+Status (22 Dec 2026): read in part; not at the 95% bar. Letters read by the key alone (one definition for the three Villahermosa targets, 22 Dec 2026): the six bare letters judged word by word against key v5 (passed H6) by scripts/judge.py: 607 strict words of 784 (0.774; run with KEEP_TILDE=1, because in this cipher a tilde marks a barred code, not a cancelled group): 9 May 178/239, 29 Jun 40/45, April f. 337 103/132, September f. 247 227/299, 29 Apr (image 343 R) 31/39, May f. 332r 28/30 (KEEP_TILDE=1 python3 -I scripts/count_judge.py). Transcriptions for the judge are the two blind readers' files with their disputes kept as a|b and 76 of the fifth round's 88 third calls applied where they match (scripts/build_m1674.py); a word with an unsettled dispute counts only if both readings give the same value. Shown separately and not in the share: 1,015 of 1,045 words read from clears of the time (16 Sep, 23 Sep copy 2, 1 Sep memorandum). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole; with it, nine more third calls applied and two older faults corrected that the independent rerun found, the count is 607 of 784, was 598 of 797 (see `## Checks`). Earlier key-alone figure by hand: 607/779 (0.779). The status paragraphs below are as written at the time.
 
 Earlier status, before the write-up of 22 Dec 2026 (write-up held by Daniel Bourdeau at the integration of PR #1199 until the translated letters were aligned and the bare letters re-decoded; both are done in the follow-up of 3 Dec 2026, see "Follow-up of 3 Dec 2026"; the 1 Sep cipher was read and the volume paged in the follow-up of 6 Dec 2026, see "Follow-up of 6 Dec 2026"). Read in part: the key was recovered from the decipherments and translations of the time in the same volume ("key recovered based on adjacent plaintext") and passed three frozen held-out tests on letters it was not built from (H1 key v1, H2 key v2, H3 key v3: 0.9041 against a best control of 0.3342). Ten readings made with key v3 give 1,243 strict words out of 1,779 (0.699). This includes the 23 September letter, for which a contemporary clear was found after the reading. Among the other nine, 994 of 1,462 words (0.680) are strict. The May passage on f. 332r contributes 28 of 30 words, and the French memorandum associated with 1 September contributes 309 of 463.
 
@@ -46,26 +53,45 @@ The images relied on are pages 194-199, 253-254, 257-258, 275-278, 286-291, 300-
 
 ## The cipher
 
-- A syllabic nomenclator with homophones: 184 codes in key v2, 16 of them nulls (key v5, the counted key, 282 codes). Numbers stand for letters or syllables (58 n, 67 r, 87 de, 47 que), some for words or names (172 regimiento, 152 Ypre, 120 Bruxas, 159 para). Letter-like signs are codes too (x s, g a, t to, t^ mo).
+- A syllabic nomenclator with homophones: 184 codes in key v2, 16 of them nulls (key v5, 282 codes; key v6, the counted key, 298 entries). Numbers stand for letters or syllables (58 n, 67 r, 87 de, 47 que), some for words or names (172 regimiento, 152 Ypre, 120 Bruxas, 159 para). Letter-like signs are codes too (x s, g a, t to, t^ mo).
 - A bar through a number usually marks another code (~36 la, ~39 lo, ~87 Neoporte, ~90 holand-, ~53 Dixmuda); a few barred groups are nulls. 8 is a null. Several letters open with nulls (7 . 9 . 8).
 - The two copies of 23 Sep were enciphered separately: only 81% of their groups are the same, yet their decodes agree on 91.8% of letters. The differing groups are homophones that decode to the same text.
 - All these statements are inferred from the alignment, not from a key sheet of the time; none was found.
 
 ## How the cipher works
 
-A syllabary nomenclator with homophones, decoded with key v5 (`verification/key_v5.tsv`, passed held-out H6). Numbers stand for letters
-or syllables (58 n, 67 r, 87 de); letter-like signs are codes too (x s, f ma, t to); a bar through a sign makes another code (~36 la,
-~37 le, ~14 cho, ~x te; in this cipher a tilde in the transcription marks a barred code, not a struck group, which is why the count runs
-with `KEEP_TILDE=1`); some codes are whole words (`mer` marcha, 126 cauall-). The groups run on without word breaks.
+A syllabary nomenclator with homophones, decoded with key v6 (`verification/key_v6.tsv`). The groups run on without word breaks. As now
+understood it has five parts.
 
-A worked line, 9 May 1674, Mss/2408 f. 156r, image 160 R line 9 (`transcription/judge/0509_merged.tsv`):
+- **Numbers** stand for letters or syllables (58 n, 67 r, 87 de) or whole words (142 cuydado, 163 plaza). A bar over the number makes
+  another code: 36 ya, ~36 la; 42 ce, ~42 el. In this cipher a tilde in the transcription marks that bar, not a struck group.
+- **Letter-like signs** are codes too (x s, r y, u t). Three of them have several forms with different values:
 
-| groups | ~21 | 51 | f | 58 | 86 | 67 | ~36 | ~37 | 87 | x | t | ~14 | y | ~x | y | 60 | 12 | 19 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| key v5 | ga | a | ma | n | da | r | la | le | de | s | to | cho | es | te | es | p | re | so |
+| sign | form | value |
+|---|---|---|
+| g | loop, no bar (`gP`) | a |
+| g | loop and bar (`gT`) | me |
+| g | straight tail and bar (`gB`) | ta |
+| f | small, one bar (`fS1`) | ti |
+| f | long, two bars (`fL2`) | ma |
+| t | two bars (`t2`) | to |
+| t | one bar and a dot (`t1.`) | mo |
+| t | tall and thin (`t1H`, also `#tl`) | pa |
 
-*[uen]ga a mandarla le des[pa]cho este espreso*, "[that Your Excellency come] to command it, I send you this express". `~21` ends
-"uenga" from the line before; `t` = to where the sense wants pa, so "despacho" is counted as a hole (the readers also differ there).
+- **4 and 9 look alike in this hand**, and they make different codes: 94 co / 99 fo, 47 que / 97 fe, 54 d / 59 o, 14 ro / 19 so,
+  46 qua / 96 fa, 48 qui / 98 fi.
+- **A vowel digit after a code word** changes its ending: 2 a, 3 e, 4 i, 5 o. The code is then only a stem: 153 principe, but
+  153 2 l = princip-a-l; ~94 otro, but ~94 2 = otr-a.
+- **~8 repeats the group before it.** A figure with a caret is a plain number (5 with a caret = five).
+
+A worked line, September 1674, Mss/2408 f. 247r, image 251 R line 11 (`transcription/reread_2026-12-26/09xx_f247_prepared.tsv`):
+
+| groups | ~34 | ~a | 36 | 87 | 68 | gB | 91 | 89 | ~39 | x | 5^ | ~h | 56 | 146 | 68 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| key v6 | no | ha | ya | de | s | ta | ca | do | lo | s | cinco | mi | l | hombre | s |
+
+*no haya destacado los cinco mil hombres*, "has not detached the five thousand men". With key v5 the third group read "la" and the caret
+number had no value.
 
 ## What was happening
 
@@ -183,6 +209,16 @@ Done 20 Dec 2026 (about 20:55-21:30 UTC) by a lead AI agent (Claude Opus 5.5) th
 
 Spring and summer 1674: troop moves between Ypres, Nieuwpoort, Dixmude, Bruges, Ghent and Dendermonde as Dutch regiments arrive; the Prince of Condé at Tournai; news of the French in Franche-Comté (Besançon); the imperial army under Souches and the Marquis of Grana; the Prince of Orange. September 1674: the Spanish tercios to be taken from the allied army for Flanders and Brabant; Monterrey's quarrel with the Prince of Orange (27 Sep, in the period clear: a copy of the Prince's letter sent so that Villahermosa and the Baron of Hoensbroeck, as eyewitnesses, may say in secret whether it fits the facts). Per-letter summaries are at the head of each file in `translation/`. Identifications in round brackets there are ours and are not checked against a printed source.
 
+New with the reading of 26 Dec 2026 (full English and lists of the changes in `translation/`):
+
+- **9 May:** Condé camps towards "the bridge of Needra", a place not identified (it was read as "bridge of stone"). Aluelda writes that he holds the open country,
+  that Vaudémont has the defence of Besançon and Bourgomayne that of Dole. The trench will not be opened before the fourth, so Monterrey
+  hopes that the Duke of Lorraine has time to enter the province.
+- **April:** couriers go to the prince with news that he is made general of the cavalry. Grana comes to settle the operations of the
+  campaign, not "rations". Dutch troops arrive every day. Regiments go to Mons, Valenciennes and Cambrai.
+- **September:** the Prince of Orange has not detached the five thousand men he spoke of, and the help is reduced to six squadrons. Monterrey will go to Ghent if
+  the reports on Condé ask it. The Duke of Arschot's second letter is about wounded soldiers left in a town.
+
 ## Follow-up of 21 Dec 2026: fresh third calls on reader disputes
 
 The fifth Villahermosa round (lead Claude Opus 5.6, stopped by a safeguard) had a blind helper agent, reader T, make a fresh
@@ -194,9 +230,68 @@ are the 97/47 and 93/43 naming of the same codes). Recount (`scripts/count_v4.py
 was 1,574 (0.863). Calls that matched neither reading leave their places open; nothing else changed. No agent other than the
 one that applied them has checked these changes.
 
+## Follow-up of 26 Dec 2026
+
+**What was wrong.** Many holes came from the transcription, not from missing codes. The old readers had one name for signs with different values: three forms of g, two
+of f, three of t. They also mixed 4 and 9. Key v5 therefore had wrong values for two codes: 97 was "que" (it is fe) and 99 was
+"co" (it is fo).
+
+**New transcription.** Two AI agents (F1, F2) read the counted pages again from the images, mixed with translated control pages. They had neither the
+key nor the text and described shapes only. Their readings were joined with the old one by a rule written and hashed first (`verification/RULE_reread.md`). The letter
+of May (335R) was read by one agent only.
+
+**Key v6.** The translated letters were aligned again with their translations, letting one group stand for up to ten letters
+(`key_build/v6/`). Suspect codes were left out of the starting values. Thirteen values changed, 21 entries are new, and five old sign
+names are gone. `verification/key_v6_evidence.tsv` lists every change with its evidence.
+
+**The blind test.** The values of the look-alike signs were predicted and hashed before the control pages were read (`verification/PREDICTION_1674.md` and
+its addendum). The rule for adopting a sign was at least 85% of at least four translated places. On the first three control pages no
+value was contradicted, but some signs had too few places, so a third blind reader (V2) listed the signs on eight more
+(`scripts/test_signs.py`):
+
+| sign | value | V2, places as predicted | F1 and F2 |
+|---|---|---|---|
+| g, loop, no bar | a | 46 of 47 | 9 of 9 |
+| g, loop and bar | me | 13 of 13, and 12 of 13 marked doubtful | 1 of 1 |
+| g, straight tail and bar | ta | 31 of 33 | none |
+| f long, two bars | ma | 28 of 29 | 6 of 6 |
+| f small, one bar | ti | 23 of 24 | 2 of 2 |
+| t two bars | to | 27 of 27 | 7 of 7 |
+| t one bar and dot | mo | 20 of 20 | 2 of 2 |
+| t tall, thin | pa | 16 of 16 | 1 of 1 |
+| 59 | o | 19 of 21 | 3 of 3 |
+| 97, 98, 96, 99 | fe, fi, fa, fo | 5 of 5, 8 of 8, 6 of 6, 9 of 9 | 99: 1 of 1 |
+
+The repeat sign ~8 fits all seven of its translated places (counted by the agent that made key v6). The hashes were made on our own computer and have no outside time
+stamp. The original hash files named a working path; only the file name in them was changed.
+
+**What failed or was corrected.**
+- The hashed prediction told the two barred g signs apart by the place of the bar. That was wrong. The blind readers show that the tail
+  decides: loop = me, straight = ta. The values were right, the description was not.
+- A g with a straight tail and no bar was i in only 7 of about 10 places. It was not adopted. In the April letter (340R l18) it stands where "Bourgomayne" wants y, so that word stays a hole.
+- ~7 is used here as a repeat sign like ~8 (two places, 252L l7 and 341L l8), because it looks and stands the same. This is not proven. One counted word rests on it, "manana" at 341L l8.
+- The check found one g with two bars that had been taken for the sign with one (251R l8). It has no value.
+- The bar that tells 42 from ~42 and 36 from ~36 was often missed in the old transcription. It was looked at again on the image at every counted place of 42 and 36.
+
+**The check.** An AI agent that had not made the reading counted it again with a counter of its own and looked at six lines
+on the images. It did not check the blind readers' files line by line, the control tests, or 335R, 340R and 252L group by group.
+
+**The count, and the second figure.** Image alone: **753 of 822 (0.916)**. A word broken at a line end counts as two words, as before; with the
+halves joined the share is a little lower (0.909, worked out by the checking agent just before its corrections). At four places the binding has left one figure of a
+group, and only one code that begins with it makes a word that fits: "en" and "para" and "a" in the September letter, "a" in the April letter. For "para" the figure is a 1,
+and 52 codes begin with 1, so the sentence carries more of the weight there. `scripts/cut_groups.py` lists the codes for each place and the
+places turned down. With these four: 757 of 822 (0.921). This rests on the sentence as well as the image, so it is kept apart.
+
+**Added after the check.** ~70 is gouernador. The letter of 23 Sept. 1674 (copy 2, 267L l7) has ~70 + y for "gouernadores", and its clear of the time (285L l3) says so. Key v5 had only
+"goue", the beginning. With it "los gouernadores de esa prouincia" on 9 May (160R l14) is given by the key; it adds one word.
+
 ## Remaining gaps
 
-- Six letters with no clear of the time (9 May, 29 Jun, April f. 337, September f. 247, 29 Apr f. 340r, May f. 332r): 177 holes in 784 words with key v5 - blocker: open-codes; scripts/count_judge.py. No clear is listed for them in the Inventario (VII, Mss/2408-2415, searched by date, writer and subject on 20 Dec 2026). Counted with key v5 (passed H6, 0.8622) under the one rule for all three targets: 607 strict (strict count of 22 Dec 2026). Blocker: the holes are codes absent from or seen once in every training letter; only a clear of these letters (none listed) or another 1674 letter of this system with its clear (none listed in Mss/2408-2415) would close them (needs-new-source). The reader disputes that the third call did not settle (K0509 3, K04xx 3, Kf247 6 places) stay open.
+69 of the 822 words of the six letters are holes (9 May 14, 29 Jun 3, April 21, September 26, 29 Apr 5, May none).
+
+- 27 words cut by the binding at the line ends (9 May 4, April 13, September 10) - blocker: needs-physical-access; the volume, or images taken with the binding opened, would settle them. For four of them one figure is left and only one value fits (`scripts/cut_groups.py`).
+- 26 words with a code that has no value: 74 (in "fixo", "Dixon", "axustar"), 123 (campana), ~80, ~102, ~111, ~361, 144, 158, 234, 480, 581, ~45, ~e, ~u, 6, `mir`, `yuz`, the double f sign and the g with two bars - blocker: no-key-material; none has a settled value in the letters with a clear or a translation of the time. The Inventario lists no clear for these six letters. A key sheet or another 1674 letter in this cipher with its clear would settle them.
+- 17 words whose groups are legible but do not spell the word the sentence wants, among them the names "Lineuhe" and "Anape" - blocker: no-key-material; slips of the clerk, codes seen once, or bars that did not come out in the image. The sender's draft or a decipherment of the time would settle them. None is known. One of them, "gouernadores", is explained above.
 - 30 holes in the three letters read from clears (16 Sep 2, 23 Sep 9, 1 Sep memorandum 19): words lost in the binding of f. 175r, f. 166v and f. 281v, and words on which the two readers of a clear differ - blocker: needs-physical-access; a gutter-safe image or the volume.
 - 16 Sep, f. 176r, the faded copy - blocker: illegible; the fresh copy f. 177r and the translation f. 175r carry the text.
 
@@ -206,8 +301,8 @@ one that applied them has checked these changes.
 - [x] clear-pages: clears of 27 Sep (H2), 7 Sep, 6 Sep and both 2 Apr letters found and used (3 Dec 2026); the 23 Sep clear on f. 281r-v (6 Dec 2026); the f. 174 translation on f. 175r and the French memorandum's clear on f. 166r-v (20 Dec 2026); the Inventario lists no clear for the six remaining letters
 - [n/a] known-keys: no key of this system is known in DECODE, the repository or print (upstream vetting of 6 Nov)
 - [x] print: no edition found (vetting of 6 Nov; two web searches and a full-text search of the Colección de documentos inéditos vol. 67, 3 Dec 2026); not exhaustive
-- [x] key-rebuild: key v3 from seven letters (eight cipher texts), tested on a held-out letter (H3, passed)
-- [x] retry: the eight bare letters re-read with key v3 (3 Dec 2026); the 1 Sep cipher read with key v3 (6 Dec 2026)
+- [x] key-rebuild: key v3 from seven letters (eight cipher texts), tested on a held-out letter (H3, passed); key v5 (20 Dec 2026, H6, passed); key v6 (26 Dec 2026) from a new alignment, its look-alike signs tested by blind readers on translated pages, not on a new letter
+- [x] retry: the six letters with no clear transcribed again and read with key v6 (26 Dec 2026); the eight bare letters re-read with key v3 (3 Dec 2026); the 1 Sep cipher read with key v3 (6 Dec 2026)
 
 ## Maintainer review (3 Dec 2026, PR #1199)
 Integrated from PR #1199 (Andrew Beling) with these fixups, each a decision by Daniel Bourdeau, 3 Dec 2026, applied by
@@ -264,6 +359,13 @@ Integrated from PR #1334 (Andrew Beling) by Claude (AI agent) for Daniel Bourdea
 
 ## Transcription doubts
 
+- forms of g, f and t (all six letters, 26 Dec) - read: by the form of the tail and the number of bars; checked: image, decode, transcription; `transcription/reread_2026-12-26/disputes.tsv` lists each place where the two blind readers used different names.
+- 4 / 9 (all six letters, 26 Dec) - read: as both new blind readers wrote them; checked: image, decode, transcription; tested on translated pages.
+- 251R l8, g with two bars - read: a separate sign, no value; checked: image, decode; one blind reader also wrote two bars.
+- 252L l16, 59 or ~59 - read: 59; checked: image, decode; the faint line is show-through.
+- barred x at 341L l6 and l10 - read: as; checked: image, decode, transcription; one blind reader told it from ~x = te, and only "dias" (l6) is counted on it.
+- 343R l2, ampersand-like sign - read: 82, a hole; checked: image, decode; it is not a number.
+
 - date of the 6 Sep 1674 cipher (image 303 L) - read: 6 Sep; checked: image, decode, transcription; reader RA read "6 de Feb.o", reader RB2 "6 de 8bre?"; its translation (image 300 R) is dated 6 Sep 1674 and pairs with it (key v2 decode 0.586 against shuffled keys up to 0.19). Read: 6 Sep.
 
 The 7 Sep copies (one reader each) were not settled; where the copies differ the alignment takes each as read.
@@ -283,11 +385,13 @@ Round 5 settler notes (`transcription/settling/`, `verification/settler_notes.md
 
 ## Credit
 
+- **Follow-up of 26 Dec 2026.** Andrew Beling, with AI agents: three blind readers, one lead who made key v6 and the readings, one checker.
 - **Lead.** Brice Dudout found lead 2253 (4 Nov 2026, issue #254), with the period translations noted for the 30 Mar and 8 Apr letters.
 - **Period readings.** The Duke of Villahermosa's decipherment of 30 Mar, the clear copies of 8 Apr and 27 Sep, and the translations or decipherments of 7 Sep (ff. 283r-284r), 6 Sep (ff. 297r-298r) and both letters of 2 Apr (f. 303r-v and f. 333r) are readings made at the time. Every word of those seven letters rests on them, not on our key; the keys were rebuilt from them. The clear text of 23 Sep on f. 281r-v is also of the time; it was not used for the key or the reading, only to check key v3 (6 Dec 2026).
 
 ## Checks
 
+- **26 Dec 2026.** `sh scripts/check_reread.sh`: rebuilds the merge, the group files, the key, the decryptions, the test of the signs and both counts from the blind readings, and checks the hashes of the rule and the predictions. An AI agent that had not made the reading reproduced the count with its own counter; its corrections are in the figures above. The older keys, frozen files and `key.tsv` (key v3) are unchanged.
 - **Independent check of 22 Dec 2026 (after the profiles and translations were brought up to date).** An AI agent of ours that built none of it reran the count scripts and reproduced every count; compared the profile with these NOTES field by field and the new English with the counted Spanish word by word. Its corrections to the profile, the English and these NOTES are applied. It also found that three of the fifth round's third calls match a reading but were not applied, because the calls file and the merged files write joined groups and "no group" differently (9 May 161R l11, K0509-47; 29 Jun K0629-03 and K0629-05), and that at 9 May 160R l11 the judge credited «de» from the tail of "uizconde"; it estimated 599-600 of 797. **Corrected the same day.** `scripts/build_m1674.py` now matches a call of two groups written "14 47" to the side "14+47" and a call of "-" (nothing written) to the side "_": nine more calls are applied, 76 of 88 (the six of "-" settle "[lost]|_" and similar disputes as nothing written); the calls files are now in `transcription/judge/third_calls/`. The word judge was made stricter for all three targets: `scripts/judge.py` now aligns each letter as one stream: every group of a judged line belongs to a word, so a word whose group was dropped at a line edge is a hole; the last word of a line and the first of the next may share the groups around the line end (only where the two lines follow each other in the transcription with no clear text between them), so a word broken across a line end, whether the reading writes it in halves or whole on one line, is judged with the groups on both sides; a final m is read as n only before the next half of a broken word; a reader dispute between punctuation and nothing gives no letters; where two alignments give the same count, the one whose strict words spell more groups is listed. «de» at 160R l11 is now a hole. Count: 616 of 797; with the two corrections of the independent rerun (next entry), 607 of 784 (0.774). The rise from 598 is mostly words broken across a line end that these readings write whole on one line (e.g. "con" at the end of 161R l10, whose n is the first group of l11), which the earlier judge could only count as holes: 8 words became holes and 25 strict, and two unread stretches of April that had been read as 15 words are one hole each (`reading/strict_count_changes_2026-12-22.tsv`). The 12 third calls that match neither reading (9 May 3, April 3, f. 247 6) stay open, as under `## Remaining gaps`.
 - **Independent rerun of the strict count (22 Dec 2026).** An AI agent of ours (Claude Opus 5.5) that built none of it reran the count scripts and the 1674 merge and checked every letter with a verifier of its own (its own token preparation, key lookup and alignment): no strict word is left unspelled by its groups, every group of a judged line is taken exactly once, only the last word of a line and the first of the next share groups across a line end, and its own optimum equals the judge's count in every letter. It checked every 1674 and 1675 change and 27 of the Constable's against the reading, the transcription and the key and found them right under the rule; several are same-count swaps chosen by the tie-break, none a net gain. It found two faults older than the strict count, both corrected: in the April reading two unread stretches hold square brackets (341L l7 "[38]", l10 "[\~8/]") and the judge ended each at the first "]", reading the rest of the note as words (8 false strict, 5 false holes); the judge now takes one level of brackets inside an unread stretch (April 103/132, was 111/145). And the third call K0509-07 ("t") had been applied to the first dispute on 160R l5 that could take it (t|t^) instead of the one its context names (#tl|t after "t 86 68"); `scripts/build_m1674.py` now chooses by the call sheet's before and after groups (9 May 178/239, was 179/239; no other call moves, and its result is byte-identical to the checker's own corrected file). Count after both: **607 of 784 (0.774)**. It also noted two runs that cross a line end where clear text lies between the two lines but the transcription leaves the clear rows out (20 Nov 1675 80L l11 to 80R l10; in 1674 the merged files drop clear rows, so the rule cannot see them); only null groups cross there and no count changes.
 - `sh scripts/check_all.sh`: reruns the settling of 30 Mar and 8 Apr from the raw readings, the H1, H2 and H3 held-out and reference files, the H2 and H3 settling, the settling of the new training letters (6 Sep, 2 Apr) from their raw readings and the settler's decisions, all manifests, the key v2 and key v3 alignment inputs, key.tsv against the frozen key v3, and the decryptions, and compares each with the file kept here; then prints the counts (`scripts/count.py`).
@@ -300,12 +404,13 @@ Round 5 settler notes (`transcription/settling/`, `verification/settler_notes.md
 
 ## Files
 
-- `key.tsv`: key v3 (code, value, occurrences, agreeing, other values). `verification/key_v1.tsv` to `key_v5.tsv`: the frozen keys; key v5 (passed H6) is the counted key.
+- Follow-up of 26 Dec 2026: `transcription/reread_2026-12-26/` (blind readings, merge, corrections, prepared groups; its README explains each); `verification/key_v6.tsv`, `key_v6_evidence.tsv`, `RULE_reread.md`, `PREDICTION_1674.md`, `PREDICTION_1674_ADD.md` and their hashes; `key_build/v6/`; `reading/*_keyv6_reading.md`; `decryption/*_keyv6.txt`; the English of the six letters in `translation/`; `scripts/check_reread.sh`, `merge_reread.py`, `prepare_keyv6.py`, `build_key_v6.py`, `decode_keyv6.py`, `test_signs.py`, `count_keyv6.py`, `cut_groups.py`.
+- `key.tsv`: key v3 (code, value, occurrences, agreeing, other values). `verification/key_v1.tsv` to `key_v5.tsv`: the frozen keys; key v5 passed H6. The counted key is now key v6 (`verification/key_v6.tsv`).
 - Counted share (22 Dec 2026): `scripts/judge.py`, `scripts/count_judge.py`, `scripts/build_m1674.py`; `transcription/judge/*_merged.tsv` (the two blind readings with disputes kept as a|b), `transcription/judge/third_calls/` (the fifth round's call sheet and calls, which `scripts/build_m1674.py` applies), `reading/strict_count_changes_2026-12-22.tsv` (the words whose judgement the strict count of 22 Dec 2026 and the nine further calls changed), `reading/judge/*.md` (the readings judged), `reading/keyv5_reread/` (key v5 decodes and the list of changes from key v3).
 - `verification/`: protocols, addenda, manifests with RFC 3161 stamps, held-out and reference files, results, settling scripts; `h2_readings/` and `h3_readings/` the blind readings of the 27 Sep and second 2 Apr held-out letters; `training/` the files frozen with key v3.
 - `transcription/`: the settled 30 Mar, 6 Sep and 2 Apr (first letter) ciphers and the 30 Mar decipherment; `settling/` the disputes and image decisions of the 3 Dec letters; `raw/` every blind reading (`<date>_<image or part>_<reader>.tsv`).
 - `decryption/`: unedited output of key v3 on the bare letters and on the 27 Sep letter (the key v2 output is in the git history; the key v5 output is in `reading/keyv5_reread/`).
 - `reading/`: the readings as sentences, re-read with key v3 by W3a and W3b (23 Sep copy 1 still the key v2 reading of W2); `reading/W3/` their aligned v2/v3 code tables and counting scripts. In the older text (W1, W2), with the decode beside each line where W2 read it. Paths inside them (`reading/0509.txt`, `bare_R1/...`) are those of the working folder: `reading/X.txt` is `decryption/X.txt` here, and `bare_Rn/<file>.tsv` is `transcription/raw/<file>_Rn.tsv`.
 - `transcription/0901_cipher_settled.tsv`, `transcription/settling/0901_*_H.tsv`, `0901_settled_3dec.tsv`, `transcription/raw/0901_cipher_H.tsv`, `0923_clear_f281_H.tsv`, `reading/0901_reading.md`, `decryption/0901.txt`, `translation/0901.md`, `scripts/compare_readers_0901.py`, `apply_settler_0901_H.py`, `decode_lines_0901.py`, `check_0923_clear.py`: the follow-up of 6 Dec 2026.
-- `translation/`: English translations. Those of the six bare letters follow the key v3 readings of 3 Dec, whose words are the ones the key v5 count judges (`reading/judge/`); the departure marks of the count are not repeated in them.
+- `translation/`: English translations. Those of the six bare letters follow the key v6 readings of 26 Dec (`reading/*_keyv6_reading.md`).
 - `scripts/`, `key_build/`.
