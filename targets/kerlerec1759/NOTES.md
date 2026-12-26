@@ -500,7 +500,7 @@ From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contrib
   the order of the strokes nor the reason for the extra ink can be established from this image.
   The key gives *si* for 325. It remains a hole. A different exposure or a second copy is needed.
 - 289 (215 f. 111r l. 17 g. 1, under a blot) - read: 289; checked: image, decode, transcription (both passes).
-- 268 or 258 (215 f. 111r l. 11 g. 3, pen stroke across the first digit) - read: 258 (u, *traiteurs*), settled 26 Dec 2026 under the context rule: two blind readers who had not seen the decode allowed 258 (both preferred it) or 268, and 3 for the first figure; of 258 *u*, 268 *enfin*, 358 *general* and 368 *lors* only 258 gives a word; counted read. Image-only count: a hole. checked: image (two blind readers, 26 Dec 2026), decode, transcription.
+- 268 or 258 (215 f. 111r l. 11 g. 3, pen stroke across the first digit) - read: 258 (*u*, *traiteurs*); checked: image, decode, transcription; the writing is unclear. Two blind readers (26 Dec 2026) wrote 258 first, both with doubt; one also allowed 6 for the second figure and 3 for the first. Of 258 *u*, 268 *enfin*, 358 *general* and 368 *lors* only 258 gives a word. Counted as read (177 of 186); from the image alone it is a hole (176).
 - 666 and 636 (207 f. 97r l. 4 g. 2 and l. 12 g. 2, retouched digits) - read: as written; checked: image, decode, transcription; both need 636 (voi), restored in the reading and counted as holes.
 - 229, 408, 344 (207 f. 97r l. 12 g. 8 and g. 10, l. 13 g. 6, digits gone over in darker ink) - read: as written; checked: image, decode, transcription; the readings fit the sense.
 - "3oo" (206 f. 81v l. 8, line end, cramped) - read: 300, the numeral (settled 18 Dec 2026 from the clerks' practice with numerals; readings/DOUBTS.md); checked: image (full size, view 0163), decode, transcription; counted read.
@@ -523,6 +523,14 @@ Of the shapes they allowed, 258 gives *u* (*trai-te-u-r-s*, *traiteurs*), 268 *e
 makes a word. The word now counts: **no. 215, 177 of 186 (95.2%); image alone, 176 of 186.** The three despatches: 538 of
 578 (0.931). Files: `transcriptions/no215_reconciled.txt` (268/258), `no215_groups.txt`, `readings/word_spans.tsv`,
 `readings/key_output_215.txt` (remade by `scripts/verify_spans.py --write`; the group is written 258 in the reconciled transcription, with the doubt in the line above it), the reading. Work by AI agents for Andrew Beling.
+
+**What the count rests on.** The writing is unclear at this place. The rule written and hashed before the readers started asked
+for 258 from both with no doubt, and both marked the tile doubtful, so under that rule nothing would change. The three conditions above were adopted later
+the same day, when the answers were known. From the image alone no. 215 is 176 of 186 and the three despatches 537 of 578; with this sign, 177 and 538.
+In the review of
+#4149 the maintainers, with both counts known, counted the sign as read under the README rule of 20 Nov 2026 (a doubtful sign may be
+settled on the image together with the decoded text); they did not compare the signs with the images. The readers' brief, tile list and complete answers are in
+`verification/blind_look_2026-12-26/`.
 
 ## Remaining gaps
 
