@@ -26,7 +26,7 @@ Cette escadre et cette armée, de retour aux îles du Vent dans le mois de novem
 
 À son départ de France et dès qu'elle aura décapée, on détachera une corvette pour avertir M. de Bouillé, qui se chargera avec plaisir du commandement de l'armée de terre et de diriger ses opérations, surtout si M. le comte de Grasse est chargé de diriger celle de mer, et qui, sur la nouvelle de la [prochain]e arrivée de l'escadre, pourra commencer à opérer et annoncer l'arrivée des forces par quelques coups d'éclat. Il aura d'avance, par ses [intelligence]s dans les îles angloises et par les lumières qu'il se sera procurées, préparé le plan d'opération que les forces devront exécuter.
 
-Tels sont les moyens que MM. de Grasse et de Bouil[l]é ont concertés et qu'ils jugent les plus propres, et peut-être les seuls capables de {garantir} nos colonies, de secourir et protéger puissamment et efficacement nos [allié]s et de rendre à nos [armes] l'éclat qu'elles ont perdu récemment en Amérique.
+Tels sont les moyens que MM. de Grasse et de Bouil[l]é ont concertés ‹157› et qu'ils jugent les plus propres, et peut-être les seuls capables de {garantir} nos colonies, de secourir et protéger puissamment et efficacement nos [allié]s et de rendre à nos [armes] l'éclat qu'elles ont perdu récemment en Amérique.
 
 ## Tables (images 0314-0317)
 

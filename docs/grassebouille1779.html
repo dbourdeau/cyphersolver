@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grasse and Bouill&eacute;, 4 August 1779: an enciphered war plan for the West Indies</title>
+<meta name="description" content="A memorandum of the comte de Grasse and the marquis de Bouill&eacute; on defending the French West Indies, written entirely in Bouill&eacute;&rsquo;s numerical code at Martinique on 4 August 1779: 1,158 of 1,223 words are sure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">351 705 320 817 503 533 607 243 135 398 361 748 817 305 266 &hellip;<br>projets re&middot;mi&middot;s par M. le co&middot;m&middot;te de Gra&middot;s&middot;se &hellip;</div>
+  <p class="kicker">Martinique &rarr; Versailles &middot; numerical nomenclator &middot; 4 August 1779 &middot; known key applied, partial</p>
+  <h1>Grasse and Bouill&eacute;: a war plan in cipher, 4 August 1779</h1>
+  <p class="sub">A memorandum entirely in figures proposes a small squadron at Martinique to guard the French islands and attack the British ones, deciphered in part with Bouill&eacute;&rsquo;s code.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; partial &middot; 1,158 of 1,223 words</span></p>
+<dl>
+  <dt>The document</dt><dd>A memorandum of the comte de Grasse and the marquis de Bouill&eacute;, Martinique, 4 August 1779 (a duplicate), with four tables of artillery, stores, troops and ships, all enciphered.</dd>
+  <dt>Where</dt><dd>Archives nationales d&rsquo;outre-mer, COL C8 A 76 fol. 196, images FRANOM23_C8A_076_0309&ndash;0317. Not in the catalogue.</dd>
+  <dt>The cipher</dt><dd>Bouill&eacute;&rsquo;s numerical code, the &ldquo;chiffre du 25 avril 1778&rdquo;: about 850 numbers for letters, syllables, words and names.</dd>
+  <dt>How it was deciphered</dt><dd>A key rebuilt from Bouill&eacute;&rsquo;s deciphered letters was extended with pairs of cipher and clear text, frozen, and scored on a further memorandum against its decipherment of the time.</dd>
+  <dt>What it says</dt><dd>Send eight ships of the line and some 2,500 men to Martinique, hold the Windward Islands in winter, strike the British from there the rest of the time.</dd>
+  <dt>Still open</dt><dd>12 words unresolved, 41 restored by sense and 12 probable. The printed memoirs of Bouill&eacute; have not been checked for this text. No person has compared the transcription with the images.</dd>
+  <dt>Credit</dt><dd>Brice Dudout brought the document and set the rules of the work; AI agents run by him transcribed, extended the key and deciphered. Not a claim of priority.</dd>
+</dl>
+</div>
+
+<h2 id="the-document"><span class="num">01</span> The document</h2>
+<p>The inventory of the Archives nationales d&rsquo;outre-mer calls fol. 196 &ldquo;Autre chiffre pr&eacute;par&eacute; par MM. de Bouill&eacute; et de Grasse&rdquo;. It is in fact a memorandum written wholly in cipher, title included. The working notes record a signature &ldquo;Le comte de Grasse&rdquo; on image 0313 and, at the foot of image 0317, a line in clear in Bouill&eacute;&rsquo;s hand: &ldquo;M. de Grasse n&rsquo;a pu signer ce m&eacute;moire, &eacute;tant absent&rdquo;. The two have not been reconciled here. No gloss or decipherment was found on images 0309&ndash;0317.</p>
+<p>The same memorandum, dated 31 March 1779, is on fol. 191 of the volume in another cipher, the &ldquo;cipher of 1777&rdquo;. That is a different key, so it is kept apart, with its own notes and no write-up yet: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/grasse1779">targets/grasse1779</a>. Other letters in Bouill&eacute;&rsquo;s code have their own pages: <a href="bouille1778.html">Bouill&eacute; 1778</a>, <a href="bouille1780.html">Bouill&eacute;, March 1780</a> and <a href="martinique1778.html">Bouill&eacute; 1780&ndash;82</a>.</p>
+
+<h2 id="the-key"><span class="num">02</span> The key and its test</h2>
+<p>The starting key, K6, was rebuilt for <a href="bouille1778.html">Bouill&eacute;&rsquo;s letters of 1778&ndash;1780</a> from letters deciphered between the lines at the time (490 numbers). Three pairs of cipher and clear text of 1780&ndash;1782 (ANOM COL C8 A 79 ff. 3 and 5, C8 A 81 ff. 212&ndash;213 and 55&ndash;56) extended it to K7, 509 numbers, which was frozen.</p>
+<p>The test text was fixed in advance: Bouill&eacute;&rsquo;s &ldquo;M&eacute;moire sur la campagne prochaine&rdquo; of 14 September 1781 (C8 A 80 ff. 113&ndash;115), 485 numbers, with a decipherment of the time. K7 gives <strong>0.825 of the words and 0.889 of the characters</strong>; 200 keys made by shuffling its values reach at most 0.149 and 0.089. The bar set beforehand (characters at least 0.85, words at least 0.75, above every shuffled key) was passed. The figures were obtained again from the contributor&rsquo;s files on 26 December 2026. Those files (the test transcription, the reference and the protocol) are not in the repository, so the order &ldquo;frozen, then measured&rdquo; rests on the contributor&rsquo;s record.</p>
+<p>After the test the held-out pair was added, giving K8 (<code translate="no">key.tsv</code>), used here. The test therefore scores K7, not the values added since. The reading also uses values outside <code translate="no">key.tsv</code>: from a letter deciphered at the time, 501 = <em>occasions</em>, and <em>avant</em> for 396 (which the key gives as <em>retard</em>); from two pairs of cipher and clear of 1782, 534 = <em>mouvement</em> and 401 = <em>Europe</em> (listed in <code translate="no">key_additions_2412.tsv</code>).</p>
+
+<h2 id="the-reading"><span class="num">03</span> What the memorandum says</h2>
+<figure class="creveal" data-src="reveal/grassebouille1779.json"></figure>
+<p>The title reads: <span lang="fr" translate="no">Projets remis par M. le comte de Grasse et M. le marquis de Bouill&eacute; sur les moyens les plus s&ucirc;rs de prot&eacute;ger les colonies fran&ccedil;oises de l&rsquo;Am&eacute;rique et d&rsquo;attaquer celles des Anglois</span>.</p>
+<p>The Windward Islands, the authors say, have to fear British attacks only in winter, from December to March or April; the Leeward Islands are exposed all year. The British islands cannot all be defended either. France should therefore keep in America a squadron and an army of modest size, able to relieve an attacked colony and to attack in turn without stripping its own.</p>
+<p>The squadron, of eight ships of the line, four frigates, two corvettes and three storeships, with 2,500 to 2,600 men, artillery and six months&rsquo; provisions, should leave Europe by the end of October and be based at Martinique, the best point from which to protect the French colonies, and those of Spain if Spain is at war. It could then act against the British, after the dangerous season or even during it if the occasion is favourable, in the islands, New England, Florida (St Augustine, Pensacola) and on the Newfoundland banks, where the fishery could be destroyed. The word for October is only probable, and &ldquo;Florida&rdquo; and the &ldquo;banks&rdquo; of Newfoundland are partly restored.</p>
+<p>A small force is easier to move (the word for &ldquo;easier&rdquo; is partly restored): <span lang="fr" translate="no">&laquo;&nbsp;Cette escadre et ces troupes, peu consid&eacute;rables, pourront cependant op&eacute;rer de grandes choses&nbsp;&raquo;</span>. Bouill&eacute; would gladly command the army ashore, especially if Grasse is charged with the fleet at sea, and would prepare the plan of operations in advance from his informants in the British islands (the word <em>intelligences</em> is restored).</p>
+
+<h2 id="the-tables"><span class="num">04</span> The four tables</h2>
+<p>Images 0314&ndash;0317 list the siege and field artillery, the park and ammunition, the landing troops and the squadron. Quantities and weights are partly in clear figures, the descriptions in cipher. The amounts give a check on the reading of the numbers:</p>
+<ul>
+<li>Image 0314: the rows add to the total written, 142,944 pounds.</li>
+<li>Image 0315: the rows added to the figure brought forward give 695,194, which is 2,000 short of the 697,194 carried over; probably one misread value.</li>
+<li>Image 0316: the rows add to the total written, 1,045,994 pounds.</li>
+<li>Image 0316, landing troops: 2,200 infantry, 200 grenadiers and 200 gunners, 2,600 men.</li>
+<li>Image 0317: the rows of the squadron add to 9,220 men. The storeship row, as read, has four storeships and 300 men at 100 each, while the text of the memorandum says three storeships.</li>
+</ul>
+
+<h2 id="uncertain"><span class="num">05</span> How sure it is</h2>
+<p>The count is over words written in cipher, and only words the key or a clear text of the time gives, with nothing supplied, are sure.</p>
+<table>
+<tr><th>Part</th><th>Sure</th><th>Probable</th><th>Restored</th><th>Unresolved</th><th>Words</th></tr>
+<tr><td>Running text</td><td>746</td><td>9</td><td>18</td><td>2</td><td>775</td></tr>
+<tr><td>Tables</td><td>412</td><td>3</td><td>23</td><td>10</td><td>448</td></tr>
+<tr><td>Both</td><td>1,158</td><td>12</td><td>41</td><td>12</td><td>1,223</td></tr>
+</table>
+<p>A word with any part marked counts with that mark. 1,158 of 1,223 is 94.7%, under the 95% this site asks before calling a text complete, so the decipherment is partial. The first count, of 28 October 2026 (98.9%), took probable and restored words as read, and counts up to 26 December 2026 counted a partly restored word twice. Six of the restored or unresolved words are supported only by modern transcriptions of unknown authorship in the same code; counting them would give 95.2%. They are not counted.</p>
+<ul>
+<li>57 occurrences of 43 numbers in the transcription have no value in K8. Where a word is still supplied there, it is marked probable or restored, apart from those taken from the further sources named in section 02 and in the notes.</li>
+<li>Restored words come from the sense, and seven gaps of the running text were first filled with the help of fol. 191, the same text in the other cipher. Those still marked are not counted as read.</li>
+<li>No word-by-word replay of the key against the reading has been run.</li>
+<li>The transcription was made once, by AI agents, from the archive&rsquo;s online images. No person has compared it with them, and the images were not looked at again for this page.</li>
+<li>A reading review (grade B, by an AI model, 2 November 2026) predates the present count.</li>
+<li>No crop of the cipher is shown: no reuse licence was found for these images.</li>
+</ul>
+
+<h2 id="open-avenues">Open avenues</h2>
+<ul>
+<li>Read Bouill&eacute;&rsquo;s memoirs of his government of the Windward Islands (ed. P. Henrat, Soci&eacute;t&eacute; de l&rsquo;histoire de France), which were not read and could print or summarise the plan.</li>
+<li>Look for further pairs of cipher and clear in Bouill&eacute;&rsquo;s code to settle the unvalued numbers.</li>
+<li>Consult Archives nationales, Marine B4 195, catalogued as holding Bouill&eacute;&rsquo;s keys of 1778&ndash;1782; it has not been seen.</li>
+<li>Have a person check the transcription against the images.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Archives nationales d&rsquo;outre-mer, COL C8 A 76 fol. 196, <a href="https://recherche-anom.culture.gouv.fr/ark:/61561/zn401ysttruo">IREL record</a>.</li>
+<li>Keys K6 to K8 of Bouill&eacute;&rsquo;s code, Brice Dudout, 2026: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/grassebouille1779/key.tsv">targets/grassebouille1779/key.tsv</a>.</li>
+<li>The contributor&rsquo;s own write-up in French: <a href="https://bdudout.github.io/europe-chiffree/en/documents.html#grasse-bouille-1779">Europe chiffr&eacute;e</a>.</li>
+<li>Prior work: web searches of 28 October and 26 December 2026 found no printed text or decipherment of this memorandum; the contributor found no plain copy reported in the inventories consulted. A British copy of an earlier letter of Bouill&eacute; (8 July 1779, TNA CO 166/1/31) is catalogued as partly deciphered and has not been seen.</li>
+</ul>
+<p class="muted">Files and working notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/grassebouille1779">targets/grassebouille1779</a>.</p>
+<!-- site:footer -->
+</main>
+</body>
+</html>

@@ -1,8 +1,10 @@
 # Grasse and Bouillé 1779: an enciphered war plan for the defence of the French West Indies
 
-Status: in progress. Not yet written up: fol. 191 (code M, key_codeM_K6.tsv) is a different cipher from fol. 196 and must be split into its own folder first (one key per entry, Lasry 14 Oct 2026). Read (Brice Dudout, 28 Oct 2026; fol. 196, Bouillé's code, text and tables: 1,252 of 1,266 words read in their sense, 1,194 certain, 12 probable, 46 restored, 14 unresolved; fol. 191, cipher of 1777, text and tables: 1299 of 1326 words read in their sense, 1243 certain, 36 probable, 20 restored, 27 unresolved; Daniel Bourdeau's 95% rule).
+Status: in progress, partial decipherment. The open-avenues tier is not claimed: its print step is unfinished. Written up 26 Dec 2026 (docs/grassebouille1779.html). Fol. 196, Bouillé's code, text and tables: 1,158 of 1,223 words written in cipher are sure (94.7%); 12 probable, 41 restored, 12 unresolved. Under the 95% read bar. The print search is not finished (see Escalation). The first count, of 28 Oct 2026 (1,252 of 1,266, 98.9%), took probable and restored words as read.
 
-Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Not in the catalogue. Write-up prepared for https://bdudout.github.io/europe-chiffree/en/documents.html#grasse-bouille-1779 (published).
+Fol. 191, the same memorandum in another cipher (the "cipher of 1777"), is a separate entry since 26 Dec 2026: targets/grasse1779 (one key, one entry; Lasry, 14 Oct 2026).
+
+Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Not in the catalogue. The contributor's French write-up is at https://bdudout.github.io/europe-chiffree/en/documents.html#grasse-bouille-1779.
 
 ## Document
 
@@ -18,32 +20,21 @@ Protocol written before any computation; held-out pair fixed in advance: Bouill�
 
 ## Reading
 
-First published decipherment, to our knowledge. Daniel Bourdeau's rule (95% of words read in their sense): text 794 words (760 certain, 9 probable, 21 restored, 4 unresolved; 99.5%; 759/9/22/4 until 16 Dec 2026), tables 472 words (435 certain, 3 probable, 24 restored, 10 unresolved; 97.9%); together 1,266 words, 1,195 certain (94.4%), 12 probable (0.9%), 45 restored (3.6%), 14 unresolved (1.1%) -> 98.9%. Since 24 Dec 2026: 1,199 certain of 1,264 (94.9%), last section.
+Daniel Bourdeau's rule (95% of words read in their sense). Current count (26 Dec 2026): text 775 words (746 sure, 9 probable, 18 restored, 2 unresolved), tables 448 words (412 sure, 3 probable, 23 restored, 10 unresolved). A word is split on spaces, apostrophes and hyphens, an unresolved number is one word, and a word with any part marked takes that mark. Earlier counts in the dated sections below (bases 1,264 to 1,266) counted a partly restored word such as "[facil]es" twice, once as restored and once as sure.
 
 Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `key.tsv` (K8), `key_additions_2412.tsv` (values of 24 Dec 2026, outside K8).
 
 ## Notes
 
-- Content. A month after the capture of Grenada, Grasse and Bouillé propose a small mobile squadron (8 ships of the line, 4 frigates, 2 corvettes, 3 storeships, 2,500-2,600 men, artillery, six months' provisions) to leave France by the end of October, based at Martinique: it would guard the Windward Islands in the winter season and strike the British elsewhere (Leeward Islands, New England, Florida with St Augustine and Pensacola, the Newfoundland banks and fishery), serving the Spanish ally; Bouillé to command on land, Grasse at sea.
+- Content. A month after the capture of Grenada, Grasse and Bouillé propose a small mobile squadron (8 ships of the line, 4 frigates, 2 corvettes, 3 storeships, 2,500-2,600 men, artillery, six months' provisions) to leave France by the end of October, based at Martinique: it would guard the Windward Islands in the winter season and strike the British elsewhere (Leeward Islands, New England, Florida with St Augustine and Pensacola, the Newfoundland banks and fishery), serving the Spanish ally; Bouillé to command on land, especially if Grasse commands at sea.
 - Probable words {x}, with justification (the key gives a near form, the sense requires the word): {opérer} (234, learned on "l'opi·nion", gives "opi·é·rer"); {donc}; {octobre} ("oc·m·bre"); {composition} ("co·m·ser·si·tion"); {contre} (294 = "contraire"; corrected 16 Dec 2026, it was written 396); {opérera} (234, as {opérer}; sure until 16 Dec 2026); {profitant} (762 "xtant", learned on "hôpi·taux tant"); {connoissance} ("con·267·is·sa·n·ce"; 267 is elsewhere "la Martinique"); {garantir} ("donn·ran·ti·r").
 - Words restored [x], with justification: [po]uvant (336, "ne ‹336›u·vant être toutes défendues"); [détail]lés (574, "des états ‹574›·lés"); [Flo]ride (168, next to Saint-Augustin and Pensacola); [ban]c de Terre-Neuve (76); [abon]dance (324, "une ‹324›·da·n·ce inattendue"); [mouvemens] twice (534: "des forces et des ‹534› de l'ennemi", "les ‹534› inattendus"); [im]proviste (667); su[b]sister (481); [prochain]e (603, "la nouvelle de la ‹603›·e arrivée"); Bouil[l]é (785); [armes] (word left out by the encipherer: "rendre à nos l'éclat qu'elles ont perdu").
-- Unresolved: 445, 209 ("que les forces soient ‹445›es de ‹209› à pouvoir…"), 401 ("faire partir d'‹401›"), 246.806 and 540.276 ("les ‹…› ‹…›es"), 501, 258 ("si les ‹501› sont ‹258›ables"), 51 ("plus ‹51›es à remuer"), 176 ("un ‹176› dans l'exécution"), 102.449.162 ("dès qu'elle aura …"), 375 ("par ses ‹375›s dans les îles angloises"), 363 ("nos ‹363›es").
+- Unresolved as of 28 Oct 2026 (several since restored or read; current list under "Remaining gaps"): 445, 209 ("que les forces soient ‹445›es de ‹209› à pouvoir…"), 401 ("faire partir d'‹401›"), 246.806 and 540.276 ("les ‹…› ‹…›es"), 501, 258 ("si les ‹501› sont ‹258›ables"), 51 ("plus ‹51›es à remuer"), 176 ("un ‹176› dans l'exécution"), 102.449.162 ("dès qu'elle aura …"), 375 ("par ses ‹375›s dans les îles angloises"), 363 ("nos ‹363›es").
 - Prior work: IREL gives no summary; no decipherment on the images or neighbouring pieces; nothing in this repository; web search negative (28 Oct 2026). A plain copy might survive among Bouillé's papers or in Marine B4 (Archives nationales); not checked.
 
-## The same plan in the "cipher of 1777": ANOM COL C8 A 76 fol. 191 (31 March 1779) — isologue
+## Fol. 191, the same plan in the "cipher of 1777": moved
 
-Added by Brice Dudout, 28 Oct 2026.
-
-Fol. 191 (images FRANOM23_C8A_076_0300-0308; IREL https://recherche-anom.culture.gouv.fr/ark:/61561/zn401eyzzxyw; images not included, no reuse licence found) is the duplicate of 31 March 1779 of the same memorandum, in another code: the margin reads "Chiffre de 1777 — La Martinique" and "C'est le duplicata du projet de MM. de Grasse et de Bouillé". Fol. 196 (4 August 1779) is the same text re-enciphered in Bouillé's code. The two keys share no value, so the pair is an isologue: plain text identical apart from small edits ("Projet remis à la cour par" / "Projets remis par"; "des entreprises des Anglois" / "des entreprises angloises"). Fol. 191 also keeps the returns announced in the text: troops (2,600), siege and field artillery with weights in clear (sums 142,464; 669,094; 1,034,494 pounds, all exact), and the composition of the squadron (17 vessels, 9,330 men, numbers spelled out in cipher; A + B = C and C × ships = D check on every row).
-
-Key ("cipher of 1777", code M, about 850 groups; 688 = de, 656 = le, 508 = s): K2, 267 values learned only from the minister's dispatches glossed at the time (C8 A 77 fol. 31, 20 March 1778, images 0049-0051; fol. 43, image 0072); K4 = K2 + 81 values from the numbers and sums of the tables of fol. 191, each attested at least twice; K6 = K4 + 56 values from aligning fol. 191 with the reading of fol. 196 (certain words only), and one correction (119 = "o"). 404 values, frozen before the test (SHA-256 f6b50eea74d91b08d45fb64ea1588da24f7e90be256674e5f8960c32ac15a1b2): key_codeM_K6.tsv.
-
-Validation on a held-out text fixed in advance: last glossed page of the dispatch of 20 March 1778 (fol. 31, image 0052, 71 groups), never used for learning. K6: words 88.7%, characters 87.2%; 200 control keys (permutations, seed 20261028) at most 2.8% and 18.5%; criterion (both ≥ 85%, above controls) passed. Caveats: third test on the same page (K2 77.5/70.8 and K4 85.9/79.0 failed and are recorded); three values that make it pass (370 "mu", 788 "ac", 670 "circonstances") were already known to the analyst from the two earlier tests; they were admitted only because they align with certain words of fol. 196, but without them the words score would be about 84.5%, below the threshold. Four numbers of the test page (314, 837, 315, 678) are still missing from the table.
-
-Files: f191_codeM_transcription.txt, f191_codeM_reading.txt ({x} probable, [x] restored by sense, ‹n› unresolved, one word per number), key_codeM_K6.tsv. Justification of every probable and restored word: see the French write-up (section "Le même projet en « chiffre de 1777 »").
-
-- Isologue. ANOM C8 A 76 fol. 191 (31 March 1779) is the same memorandum in another cipher (the minister's "chiffre de 1777"), read separately. It supplies seven words left open in our text: [placé]es de [manière] (445, 209), [Europe] (401), qui ser[oient] [attaqu]ées (540, 276), [vents] / [favor]ables (501, 258), [facil]es (51), [intelligence]s (375), [allié]s (363). The August tables are revised: 64-gun ships (fol. 191: 60), corvettes 195 men (200), storeships 300 (400), total 9,220 (9,330).
-- Tables, words restored [x]: Obu[si]ers (308), Af[fû]ts (90), [Cra]pauds (702), [car]touches x3 (441), [lan]ces (532), [bri]coles / [bri]sées (562), [Fer] (567), [Ob]us x2 (111), [fusil] x2 (559), gar[go]usses x2 (154), [Poudre] (686), [Bro]uettes (253), [bataillons] (714.389), [compagnie]s (521), [tonneaux] (9), trois [cent] septante (omitted; 260 + 110 = 370). Probable: {mortiers}, {signaux}, {livres}. Unresolved: 504 x3 (heading of the quantity column), 818, 410 x2, 410.358.50, 733.
+ANOM COL C8 A 76 fol. 191 (31 March 1779) is the same memorandum in another cipher. Its transcription, reading, key and notes are in targets/grasse1779 (moved on 26 Dec 2026; the text of this section as it stood is in the git history of this file). This entry uses it in two ways only: the reading of fol. 196 took restored words from it (they stay counted as holes), and the August tables revise those of March (64-gun ships: fol. 191 has 60; corvettes 195 men for 200; storeships 300 for 400; total 9,220 for 9,330).
 
 ## Read share over cipher words only, sure words only (18 Nov 2026)
 
@@ -132,3 +123,38 @@ and haut as certain, car as likely, 803 as undecidable. The preparation and the 
 knew the proposals. Model readings; no person has read these passages. No `reading_review` is changed.
 
 The images (ANOM IREL) carry no licence and are not included.
+
+## 26 Dec 2026: split, recount, write-up (Claude Sonnet 5.6, for Brice Dudout)
+
+- fol. 191 moved to targets/grasse1779.
+- Recount from reading.md. The claims review of the page showed that the counts of 16 to 24 Dec split a word at a bracket and counted it twice. With one word per word: **1,158 of 1,223 = 94.7%** (under the bar, as before). One group with no value in K8, 157 (image 0313, after "con·cer·te"), had been dropped from the reading; it is now shown as ‹157›.
+- The six words resting on modern transcriptions only (24 Dec, above) would now give 1,164 of 1,223 = 95.2%, over the bar. They stay uncounted: their author and date are not known.
+- translation.md: the sentence on when the squadron may attack now keeps "or even during that season".
+- K7's held-out score was repeated on the contributor's files: 0.825 of words, 0.889 of characters, 200 shuffled keys at most 0.149 / 0.089. The held-out transcription, the reference and the protocol are not in this repository, so the order "frozen, then measured" rests on the contributor's record. SHA-256 of the contributor's K7 file matches the one quoted above.
+- 57 occurrences of 43 numbers in transcription.txt (2,284 numbers, row labels and clear figures left out) have no value in K8 (`key.tsv`).
+- The clear amounts of the tables were added again: image 0314 gives 142,944 exactly; 0316 gives 1,045,994 exactly; 0315 gives 695,194 against 697,194 carried over (2,000 short).
+- In the squadron table (image 0317) the storeship row reads four storeships and 300 men at 100 each; the text of the memorandum says three storeships. Left as read.
+- transcription.txt: the header line saying the tables were not transcribed was stale (they follow in the same file).
+- Not done: `replay.py` (no word-by-word replay of K8 against reading.md), no new look at the images, no human check.
+
+## Remaining gaps
+
+- ‹504› (heading of the quantity column, three tables), ‹818›, ‹410› twice, ‹410.358.50›, ‹733› - blocker: workable; numbers without a value in K8, to be sought in further clear/cipher pairs
+- ‹176› (image 0312) and ‹157› (image 0313) - blocker: workable; met once each
+- 41 restored and 12 probable words - blocker: workable; further pairs, and the maintainer's decision on the 22 words read in the other cipher (16 Dec, Part B)
+
+## Escalation
+
+- [x] siblings: the letters of Bouillé's code in ANOM C8 A 78-81 and C8 B 15 were used to build and extend the key (K6, K7, K8, and two pairs on 24 Dec); the isologue fol. 191 was found and read separately
+- [x] clear-pages: no gloss or decipherment on images 0309-0317; only the date and a note on Grasse's absence are in clear at the foot of 0317
+- [x] known-keys: the code is identified; K6 (targets/bouille1778) extended to K8
+- [ ] print: web searches of 28 Oct and 26 Dec 2026 found no printed text or decipherment; the inventories of AN Marine B4, BnF and ANOM (14 Nov 2026) report no plain copy. Not read: Bouillé's Mémoires of his government of the Windward Islands (ed. P. Henrat, Société de l'histoire de France), which could print or summarise the plan, and the naval histories of the war
+- [ ] key-rebuild: the unvalued numbers; AN Marine B4 195 (catalogued as holding Bouillé's keys of 1778-1782) has not been seen
+- [ ] retry: after any of the above
+
+TNA CO 166/1/31 (Bouillé to Sartine, 8 July 1779, "partly deciphered", catalogue no. 867) predates this memorandum and has not been seen.
+
+## Transcription doubts
+
+- none: transcription.txt carries no doubtful-sign mark. It was made once by AI agents from the images, without an independent second transcription of fol. 196 or a check by a person against the images
+
