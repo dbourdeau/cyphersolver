@@ -6596,7 +6596,7 @@ PAGES = [
          blurb='A numbered collection of remedies turns to cipher at recipe 69: how to conceive, how to avoid it, how to be loved, how to stand before a governor. The key, five secret alphabets, is written just above. 3,493 signs on 176 lines, 23 recipes, read and translated. No earlier reading was found, and no person who knows medieval Greek has checked this one.',
          quote='Take an owl and slaughter it with a reed &hellip; whomever you touch will love you',
          rights='Biblioth&egrave;que nationale de France, Grec 2228 (Gallica btv1b107221527)'),
-    dict(slug='coislin126', footer_date='December 2026', label='Prayer to the Virgin, BnF Coislin 126', year='undated (book of the 11th century)', y=1050.5, place='Unknown (Paris, BnF)', st='solved', stt='key from adjacent plaintext &middot; partial',
+    dict(slug='coislin126', footer_date='December 2026', label='Prayer to the Virgin, BnF Coislin 126', year='undated (book of the 10th or 11th century)', y=1050.5, place='Unknown (Paris, BnF)', st='solved', stt='key from adjacent plaintext &middot; partial',
          title='A prayer in invented signs in a Greek book (BnF Coislin 126)',
          blurb='In the lower margin of an 11th-century copy of the Sayings of the Fathers the same prayer to the Virgin stands three times: in clear, in the common Byzantine numeral cipher and in invented signs. The clear copy gave the key, 20 signs. The note is not dated, and no specialist has checked the reading.',
          quote='We have you, Mother of God, as our hope and protection',
