@@ -73,10 +73,12 @@ before a commit that touches `catalogue.json`. The SessionStart audit (section L
 
 ## World War I messages and George Lasry's WWI Cipher Repository
 
-- He is told of every World War I result by `tools/ww1_notify.py` (hourly workflow `ww1-notify.yml`: a comment that mentions
-  him when it is sent and when it is merged or closed). This is his condition for letting us copy more than 50 of his cases
+- He is told of every World War I result by `tools/ww1_notify.py` (hourly workflow `ww1-notify.yml`: an e-mail to
+  ww1.ciphers@gmail.com when it is sent and when it is merged or closed). This is his condition for letting us copy more than 50 of his cases
   (`research/ww1ciphers_full_cases/README.md`); if the workflow fails, fix it before adding a case. A result committed to main
   without a pull request or an issue is not seen by it: tell Daniel, so that he can write to George.
+- Everything on World War I ciphers or his website goes to ww1.ciphers@gmail.com, never to his own address (his request, 26 Dec
+  2026). Never write `@` and his GitHub login in a World War I issue, pull request or comment: GitHub mails his own address.
 - `python tools/ww1_sync.py` compares our entries with his Undeciphered page (one request) and dates them; `--look N --write`
   records what left the list, with his credit line. Run it before a batch of World War I work and before adding a case. Never
   retrieve his message pages in bulk: his terms ask for written permission. Messages of his we do not hold are reported, not added.

@@ -8,7 +8,7 @@ catalogue's solve pages, instead of a bare link. His terms:
 - transcriptions may be copied; keys, codebook analysis, codebook reconstructions and decryptions are his and are
   only linked;
 - every result goes to him, and he alone updates his site. In December 2026 he lifted the limit of 50 on condition that he is
-  notified: `tools/ww1_notify.py` mentions him on GitHub when a World War I result is sent and when it is accepted. A result
+  notified: `tools/ww1_notify.py` e-mails ww1.ciphers@gmail.com when a World War I result is sent and when it is accepted. A result
   that comes in by e-mail is still forwarded to ww1.ciphers@gmail.com. If the notices stop working, add no more cases.
 
 Files:
