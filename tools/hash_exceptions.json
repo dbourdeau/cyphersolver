@@ -2,6 +2,46 @@
  "note": "Files whose SHA-256 in a hash manifest no longer matches, checked 9 Dec 2026, each with the reason. A manifest is a record of what was frozen: it is not rewritten to fit a later file, and a later deliberate edit is not undone. tools/frozen_attributes.py --verify skips these and fails on any other mismatch.",
  "exceptions": [
   {
+   "manifest": "targets/duron1911/siblings/luque1354/PREREG.sha256",
+   "file": "targets/duron1911/siblings/luque1354/sweep.py",
+   "sha256": "8fb280dcc24f777a54bdd70b014305212e732a298dcb46d43b26d96ab7f49647",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the hashed version had local folder paths; the PR ships the script with those paths changed (README of the folder). The hashed version is not in the repository"
+  },
+  {
+   "manifest": "targets/duron1911/siblings/luque1354/PREREG.sha256",
+   "file": "targets/duron1911/siblings/luque1354/run.py",
+   "sha256": "c6855d66ac2068904c7b3877bad3e4c9389e9596b887011d472e7ea837addd8c",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the hashed version had local folder paths; the PR ships the script with those paths changed (README of the folder). The hashed version is not in the repository"
+  },
+  {
+   "manifest": "targets/duron1911/siblings/luque1354/PREREG.sha256",
+   "file": "targets/duron1911/siblings/luque1354/run2.py",
+   "sha256": "f478bde1ee70d5a9c14581c7d4914bc04353c8dc4fe9f1b9e69b6273d627e50e",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the hashed version had local folder paths; the PR ships the script with those paths changed (README of the folder). The hashed version is not in the repository"
+  },
+  {
+   "manifest": "targets/duron1911/siblings/luque1354/PREREG.sha256",
+   "file": "targets/duron1911/siblings/luque1354/crib.py",
+   "sha256": "a0e05de757b53bca95b43f9296ebef328492847b522a7d870222406598a8b9ff",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the hashed version had local folder paths; the PR ships the script with those paths changed (README of the folder). The hashed version is not in the repository"
+  },
+  {
+   "manifest": "targets/duron1911/siblings/luque1354/PREREG.sha256",
+   "file": "targets/duron1911/siblings/luque1354/crib_ctrl.py",
+   "sha256": "e6a053ff8a16a602874a18ecaf6544c280763f63521304e2e007788decdab633",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "the hashed version had local folder paths; the PR ships the script with those paths changed (README of the folder). The hashed version is not in the repository"
+  },
+  {
    "manifest": "targets/violet1921no947/SHA256SUMS",
    "file": "targets/violet1921no947/NOTES.md",
    "sha256": "ee4ddb08f0dd7996ddddd99960bb0e8a5ec14bc1d8b3b497cfbe102917a75b9f",
