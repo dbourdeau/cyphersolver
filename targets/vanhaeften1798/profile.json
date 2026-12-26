@@ -937,7 +937,7 @@
     },
     "key_order": "partly alphabetical",
     "word_division": "none",
-    "sibling_key": "A Berlin 1796-1800 table of the same ministry (named only « table de Berlin 1796-1800 » in the working notes; presumably the one of targets/bourdeaux1799, folder dudout/berlin-table, not verified), applied to N° 34 of this volume, matched 5 of 374 groups as they stand (24 ignoring the marks): not this code. DECODE records cited by targets/dedem1788 mention a four-digit codebook used by Kroll, Wasmuht, Schenck and Van Haeften in 1776-85: not compared, not consulted. Same code: Van Hogendorp at Vienna, 1808-1809 (inv. 249-250; issue #3908, Team CIARA): 57 of 88 shared codes have the same value, 26 of 44 on the tested half against 3 at most in 10,000 shuffles (vienna1808/).",
+    "sibling_key": "A Berlin 1796-1800 table of the same ministry (named only « table de Berlin 1796-1800 » in the working notes; presumably the one of targets/bourdeaux1799, folder dudout/berlin-table, not verified), applied to N° 34 of this volume, matched 5 of 374 groups as they stand (24 ignoring the marks): not this code. DECODE records cited by targets/dedem1788 mention a four-digit codebook used by Kroll, Wasmuht, Schenck and Van Haeften in 1776-85: not compared, not consulted. Same code: Van Hogendorp at Vienna, 1808-1809 (inv. 249-250; issue #3908, Team CIARA): 57 of 88 shared codes have the same value, 26 of 44 on the tested half against 3 at most in 10,000 shuffles (vienna1808/). Same code: Van Spaen at Vienna, in Dutch in 1804 (spaen1804/) and in French in 1806-1807 (targets/spaen1807; merged/).",
     "notes": "distinct_symbols = rows of key.tsv (a number with its mark is one code). The table is partial: 907 sure values, 460 probable, 41 null, 11 without a value, against about 5 000 possible cells."
   },
   "conditions": {
@@ -1074,6 +1074,12 @@
       "date": "2026-12-25",
       "kind": "verification",
       "what": "Table v4 compared with the 122 values of issue #3908 (Team CIARA) for the Dutch legation at Vienna, 1808-1809. Rules hashed locally before the run, marks matched on one half and tested on the other: 26 of 44 shared codes equal, at most 3 in 10,000 shuffles. Same code. The table is unchanged (vienna1808/).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "sibling key",
+      "what": "merged/: the French code of Van Spaen, 1806-1807 (targets/spaen1807, Andrew Beling; N° 46, PR #4281) is this code: 20 of 34 codes shared with table v5 have the same value (at most 3 in 1,000 shuffles). All published tables joined by a rule hashed locally before it was run (sources: B. Dudout, Andrew Beling, Team CIARA): 1,728 sure values, 56 of 191 disagreements left open. One test on four letters kept out (1808 N° 48, 1809 N° 27, 1807 N° 21 and 26; 1,170 groups): sure values for 820 groups against 423 with v5; values added to v5 in place in 364 of 407 occurrences (0.894; bar 0.60; best of 200 permutations 0.150). Decoded, not read; key.tsv unchanged.",
       "result": "worked"
     },
     {
