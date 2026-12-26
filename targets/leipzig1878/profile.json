@@ -1,0 +1,319 @@
+{
+ "schema_version": 1,
+ "target": "leipzig1878",
+ "title": "Felix, Annchen and Mox: three enciphered private notices in the Leipziger Tageblatt, 15, 22 and 23 March 1878",
+ "documents": [
+  {
+   "id": "1878-03-15",
+   "read": "read in part",
+   "shelfmark": "Leipziger Tageblatt und Anzeiger, 15 March 1878, p. 1342 (image 14), column 3",
+   "year": 1878,
+   "date": "15 March 1878",
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 127,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1878-03-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "SLUB Dresden, https://digital.slub-dresden.de/id453042023-18780315 (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second made before the first was opened: every letter the same."
+   }
+  },
+  {
+   "id": "1878-03-22",
+   "read": "read",
+   "shelfmark": "Leipziger Tageblatt und Anzeiger, 22 March 1878, p. 1476 (image 14), column 2",
+   "year": 1878,
+   "date": "22 March 1878",
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 46,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1878-03-22.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "SLUB Dresden, https://digital.slub-dresden.de/id453042023-18780322 (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second blind: every letter the same. Checked once more on the scan."
+   }
+  },
+  {
+   "id": "1878-03-23",
+   "read": "read in part",
+   "shelfmark": "Leipziger Tageblatt und Anzeiger, 23 March 1878, third supplement, first page (image 11, p. 1493), column 3",
+   "year": 1878,
+   "date": "23 March 1878",
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 237,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1878-03-23.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "SLUB Dresden, https://digital.slub-dresden.de/id453042023-18780323 (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second blind: every letter the same, one count of dots corrected. Checked once more on the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution by rule: each vowel is replaced by the next vowel (a e i o u, round to a), each consonant by the next consonant (j left out, z to b). Word division, stops and capitals are kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "notes": "23 of the 25 cipher letters occur; r and z (plain q and y) do not. Umlauts are written ae or e, oe, ue; sz stands for ß."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Read in 1878: the notice of 23 March, signed Mox, answers in the same cipher and says others can decipher the writing; the editor's note of 24 March 1878 (p. 1524) says the key had probably been found already. No printed decipherment of the time and no modern publication found (web searches, 26 Dec 2026, not exhaustive).",
+   "found": "during attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules (blind second transcriptions, counts). AI agents searched the paper, transcribed, solved, checked and wrote. No person has compared the letters with the scans.",
+  "tools": [
+   "Apple Vision text recognition (to find the notices)",
+   "decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (third transcription, checks, this folder)",
+   "AI agents, model not recorded (first and second transcription and solution)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "The notices of 22 and 23 March transcribed from the library's full-size scans by one AI agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Vowels stand for vowels and consonants for consonants, each moved one place in its own series: found from the letters alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "A second AI agent transcribed and solved both notices without seeing the first reading: letters and rule the same; the dots after E on 23 March are eight, not nine. It found the notice of 15 March, and the rule reads it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "A third AI agent transcribed the notice of 15 March before opening the earlier text (it had been told the rule): every letter the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "More notices searched for in the 27 issues of 1 to 27 March 1878: the private-notice pages by eye, all 518 pages by a text reader and a test for simple ciphers. No fourth notice on the pages looked at. Earlier and later issues were not looked at.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 410 tokens, 23 types, de-modern order 4: reading -2.623 per letter; random keys -7.618 (z 10.8); key annealed onto shuffled ciphertext best -4.898 (mean -5.031, z 20.3); annealer on the real text -3.232. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 410,
+   "types": 23,
+   "tokens_per_type": 17.83,
+   "score": -2.623,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.618,
+     "sd": 0.465,
+     "max": -6.216,
+     "z": 10.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -5.031,
+     "sd": 0.119,
+     "max": -4.898,
+     "z": 20.3,
+     "p": 0.1429
+    }
+   },
+   "power": -3.232,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.623; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.232"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The rule was found from the letters of the notices of 22 and 23 March, with no key and no clear text, by two AI agents separately. The notice of 15 March was found afterwards and the unchanged key reads it.",
+  "key_evidence": "One rule for the whole alphabet with no free choices. The notice of 15 March was found after the rule was fixed and reads with it (23 of 26 words as printed).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8571,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 66 of 77 cipher words are given by the key as printed; the other 11 are legible and read after a marked correction of the print, and are counted as holes. Names cut short with stars or dots are not counted.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: finding, transcription, key, reading, translation, notes"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1878-03-23",
+    "note": "Mox, who answered in the same cipher in the paper of 23 March 1878; the editor's note of 24 March says others had probably found the key too",
+    "published": false
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Covoi, femov, tdxesbip (3 words, 15 March 1878)",
+    "blocker": "needs-physical-access",
+    "detail": "read only after a one-letter correction of the print (Bitte, damit, schwarzen); the scan shows each slip clearly; only the copy handed in at the newspaper could show what was written, and none is known"
+   },
+   {
+    "item": "Qgav, opcotlsiv, fiap, fudh, gasdkees, ipvboggasp, ep, Wassodkvaph (8 words, 23 March 1878)",
+    "blocker": "needs-physical-access",
+    "detail": "read only after a correction of the print (Pfui, indiskret, dein, doch, furchtbar, entziffern, in, Verrichtung); the scan shows each slip clearly; the copy handed in at the newspaper is not known; for gasdkees another copy of the issue would show whether the small v-shaped mark is print or pen"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1878-03-15",
+    "label": "Felix to Annchen, 15 March 1878",
+    "transcription": "transcription_1878-03-15.txt",
+    "decryption": "decryption_1878-03-15.txt",
+    "reading": "reading_1878-03-15.md",
+    "translation": "translation_1878-03-15.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.8846,
+    "cipher_words": 26,
+    "holes": 3,
+    "floor_used": false,
+    "summary": "Felix thanks Annchen for her letter and asks her to fetch him that evening, so that he can give her the black fan. A million kisses.",
+    "note": "26 of 26 words read when three slips of the print are corrected. The cut name I****** is not counted."
+   },
+   {
+    "doc": "1878-03-22",
+    "label": "Felix to Annchen, 22 March 1878",
+    "transcription": "transcription_1878-03-22.txt",
+    "decryption": "decryption_1878-03-22.txt",
+    "reading": "reading_1878-03-22.md",
+    "translation": "translation_1878-03-22.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 9,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Annchen, I am terribly stiff. Come. Signed Felix, Wolfram v. E.......ch.",
+    "note": "The cut names are not counted."
+   },
+   {
+    "doc": "1878-03-23",
+    "label": "Mox to Felix, 23 March 1878",
+    "transcription": "transcription_1878-03-23.txt",
+    "decryption": "decryption_1878-03-23.txt",
+    "reading": "reading_1878-03-23.md",
+    "translation": "translation_1878-03-23.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.8095,
+    "cipher_words": 42,
+    "holes": 8,
+    "floor_used": false,
+    "summary": "A stranger scolds Felix in his own cipher for telling Annchen this in public, warns him that others can decipher his writing, and wishes them well.",
+    "note": "42 of 42 words read when eight slips of the print are corrected. The cut name E........ch is not counted."
+   }
+  ]
+ }
+}
