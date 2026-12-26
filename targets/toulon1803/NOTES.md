@@ -321,6 +321,8 @@ So the order narrows a word but does not prove it: about one in four falls outsi
 
 A deciphered dispatch with one of these codes would settle it. Analysis: Team CIARA, with Claude Opus 5.5. No person has checked it.
 
+The four scripts are in `order77/` (Team CIARA, CC BY 4.0, comment of 26 December 2026). The maintainers changed one thing: they read the files of this folder and not the copies on GitHub. Run here on 26 December 2026, `order77_test.py` gives the same 0.888 of 1,385 pairs, 61 of 79 and 59 of 65. Its shuffle test is another one than ours (words exchanged only within one mark): 14.6% on average and 26.6% at most in 2,000 runs.
+
 ## Transcription doubts
 - `120^` (`ciphertext.txt` line 1, group 7) - read: `120^`; checked: image, decode; enlarged inspection of `R2034` shows a pointed caret `^` distinct from the rounded wave of `120~` (`dus` on `318_0369_L` line 11 group 1), so `120^` is kept open rather than decoded as `dus`
 - `528-` (`ciphertext.txt` line 3, group 6) - read: `528-`; checked: image, decode; horizontal overbar confirmed at zoom against `22 Sept 2026` correction (`320-` -> `528-`), matching `528=` = `er` (`318_R1942@264`) in `wanneer er [...] is`

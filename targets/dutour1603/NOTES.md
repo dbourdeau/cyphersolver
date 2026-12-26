@@ -1,15 +1,15 @@
 # Henri IV and Villeroy to the baron du Tour, October 1602 to April 1603 (BnF, Français 20651)
 
-**Status: read in part, open avenues.** 2,970 of 3,487 cipher words in five letters (85.2 %). Readings by Joshua Farrow (warrofua) with Claude and
+**Status: read in part, open avenues.** 2,983 of 3,487 cipher words in five letters (85.5 %). Readings by Joshua Farrow (warrofua) with Claude and
 Gemini, issues #3974, #4131, #4132, #4133, #4134, CC BY 4.0. No person has checked them.
 
 | letter | leaves | cipher signs | cipher words | whole | share | files |
 |---|---|---|---|---|---|---|
 | Henri IV, Paris, 5 Oct 1602 | ff. 25r-26v | 1,425 | 425 | 385 | 90.6 % | `*_f25.*` |
-| Henri IV, Moulins, 13 Mar 1603 | ff. 60r-62r | 3,032 | 1,071 | 1,011 | 94.4 % | `*_f60.*` |
+| Henri IV, Moulins, 13 Mar 1603 | ff. 60r-62r | 3,031 | 1,071 | 1,017 | 94.96 % | `*_f60.*` |
 | Henri IV, Nancy, 4 Apr 1603 | ff. 69r-71r | 3,091 | 1,011 | 738 | 73.0 % | `*_f69.*` |
-| Villeroy, Nancy, 4 Apr 1603 | ff. 74r-74v | 1,321 | 448 | 374 | 83.5 % | `*_f74.*` |
-| the same letter | ff. 75r-75v (f. 76r is in clear) | 937 | 314 | 262 | 83.4 % | `*_f75.*` |
+| Villeroy, Nancy, 4 Apr 1603 | ff. 74r-74v | 1,321 | 448 | 375 | 83.7 % | `*_f74.*` |
+| the same letter | ff. 75r-75v (f. 76r is in clear) | 937 | 314 | 268 | 85.4 % | `*_f75.*` |
 | Henri IV, Monglat, 14 Apr 1603 | f. 81v | 650 | 218 | 200 | 91.7 % | `*_f81v.*` |
 
 ## The four letters added on 26 December 2026 (#4131-#4134)
@@ -25,7 +25,7 @@ Elizabeth had died on 24 March (3 April new style). Neither letter of 4 April kn
 **Key.** The same cipher as f. 81v, written by other clerks, so each letter has its own list of signs with its values and their source: `key_f25.tsv`, `key_f60.tsv`,
 `key_f69.tsv` (with `choices_f69.tsv`), `key_f74.tsv`, `key_f75.tsv`. G82 = the value stands over the sign on ff. 82r-82v; O81 = from the sense on ff. 81v-82v;
 GL = a letter of 1603 over the sign in this letter; OWN = from the words of this letter; TOM = Tomokiyo's table. Sign names are not the same from list to list.
-By the lists, G82 covers 1,148 of 1,425 signs on ff. 25-26, 2,562 of 3,032 on ff. 60-62, 2,004 of 3,091 on ff. 69-71, 1,045 of 1,321 on f. 74 and about 800 of 937 on f. 75.
+By the lists, G82 covers 1,148 of 1,425 signs on ff. 25-26, 2,559 of 3,031 on ff. 60-62, 2,004 of 3,091 on ff. 69-71, 1,045 of 1,321 on f. 74 and about 800 of 937 on f. 75.
 `python3 decode_letters.py transcription_f25.txt key_f25.tsv` gives `raw_f25.txt`, and so on (ff. 69-71 with `choices_f69.tsv` as third argument).
 
 **Numbers for names and words** are in `names.tsv` with the reason for each. New in the review of 26 December 2026:
@@ -41,6 +41,16 @@ By the lists, G82 covers 1,148 of 1,425 signs on ff. 25-26, 2,562 of 3,032 on ff
 
 These places are changed in the transcriptions; on ff. 60r (lines 6 and 20) the contributor's own later reading xxxiiij is put in.
 
+**Second look at the images, 26 December 2026.** The contributor went back to the scans (views 72-74, 87-89), and the review checked each proposed change on the same scans (an AI agent, enlarged crops).
+
+- Taken in, ff. 60-62: *prince* (60r16, the sign LETA), *degrez* (60r31, a cancel sign with two bars), *foy* (60v17), *veulx* (61r28). *Demonstrant* (61r26) and *balencer* (60v33) follow from the signs as they stand; the reading had changed their spelling.
+- Not taken in: 60r17/29 (*mefyance*). The sign is a closed 8 with a flat top, not the open 8 of 60r22. 61v19/17 (*apres*): the sign has the tail to the left, as in *premier* on the same line, so it is *p* and not *a*.
+- Left open: 60v25/28 (*causes*). It is not 15. A tall stroke runs into the gutter; Bu (*u*) fits, but half of the sign is hidden. With this word the letter would stand at 1,018 of 1,071 (95.05 %).
+- The sign 15 where the word needs *u* or *v* (60r18, 60r25, 60r26, 60v26, 61v05, 62r16) is the same 15 as elsewhere (contributor; the review saw it at 62r16 only). These are slips of the clerk and stay holes.
+- Taken in, f. 74: *tous* (74r25), *quoy* (74v25). At 74v05 the sign is OU, not EN, so *en* is now a hole. 74r24/3 is probably a hurried LA; it stays a hole.
+- Taken in, f. 75v: *a* (line 4), *premieres* (line 7; the sign is the long-tailed m of the list of ff. 60-62, not pq as proposed), *tousjours* (line 12), *grand* (line 13), *moyens* (line 15), *lequel* (line 19).
+  In line 13 the number is xxij and not xxj: the King speaks about the Lord Treasurer, not the Pope.
+
 **The number 46** (open on f. 81v) stands again on f. 25r: "ministres dudit 46 d'Escosse". *Royaume* fits both places. It is in no table, so it stays open.
 The other 17 open words of f. 81v are slips, blots and unclear signs of that page. These letters do not settle them.
 
@@ -52,9 +62,11 @@ The contributor proposed "read" (about 99 %) for ff. 25-26 and 60-62: that count
 chosen from the words and not from the shape; the other 119 stay double. So the 73 % leans on the sense more than in the other letters. A new transcription that keeps the shapes apart is the next step.
 
 **Second transcriptions** (contributor's counts, not repeated here): ff. 25-26 whole, 1,364 of 1,423 signs agree; ff. 60-62, 36 of 157 lines, 819 of 833; ff. 69-71, 51 of 109 lines, 1,460 of 1,465
-(this second copy uses the same double names); f. 74r lines 13-18, 154 of 166; f. 75r whole; f. 74v and f. 75v have no second transcription. The copies and difference lists are in the issues.
+(this second copy uses the same double names); f. 74r lines 13-18, 154 of 166; f. 75r whole. The copies and difference lists are in the issues.
+F. 74v and f. 75v were copied a second time on 26 December 2026 ([second_f74v.txt](second_f74v.txt), [second_f75v.txt](second_f75v.txt)). Compared by script with the first copies, 703 of 708 and 496 of 506 signs agree;
+with the corrected copies, 705 and 503.
 
-**Checked with the image in the review** (an AI agent): f. 25v lines 2-5, 7 and 8 against the transcription (about 130 signs, no difference in value), and the places listed above. The rest was not compared.
+**Checked with the image in the review** (an AI agent): f. 25v lines 2-5, 7 and 8 against the transcription (about 130 signs, no difference in value), and the places listed above on ff. 60-62 and 74-75. The rest was not compared.
 
 ## The letter of 14 April 1603 (f. 81v)
 
@@ -126,14 +138,14 @@ All other places where the two transcriptions differ give the same value (`diffe
 - 46 (ff. 25r, 81v; *royaume* would fit), 52, 55, 24, 23 (*duc* would fit) and the person xxxiiij - blocker: no-key-material
 - single letter at line 17, sign 1, and the blots in lines 14 and 15 - blocker: illegible
 - ff. 69r-71r: 43 passages not read and 119 signs with two values - blocker: workable (a new transcription that keeps the look-alike shapes apart)
-- ff. 74r-75v: 31 passages not read - blocker: workable (a second transcription of ff. 74v and 75v)
+- ff. 74r-75v: 27 passages not read - blocker: workable (the second transcriptions of ff. 74v and 75v are done; next, the open signs u1, u2, kk and q_bar against the other letters)
 - ff. 25r-26v and 60r-62r: about 100 words with a slip of the clerk or a missing sign - blocker: workable (a second copy of the letters)
 - f. 81v: 14 words where the clerk's sign gives another letter than the word needs, or none - blocker: workable (a second copy of the letter, if one is in fr. 15972-15976)
 
 ## Open avenues
 
 - A second copy of this letter, for the fourteen words with a wrong or missing sign and for 46.
-- A new transcription of ff. 69r-71r, and a second one of ff. 74v and 75v.
+- A new transcription of ff. 69r-71r.
 - The letters of 1602-1603 in cipher on views 12-13 and 96 of this volume, not read.
 - Du Tour's own letters in fr. 15972, with words over the cipher, for 46, 52, 55, 24 and xxxiiij.
 
@@ -144,7 +156,7 @@ All other places where the two transcriptions differ give the same value (`diffe
 - [x] known-keys: Tomokiyo's table compared on 26 Dec 2026: same cipher, 46, 52, 55, 24, 23 and lj not in it, four of the ten values from the sense confirmed; 26, 27 and 49 taken from it
 - [x] print: see Prior work
 - [x] key-rebuild: f. 81v 90 of 91 shapes have a value; the other lists say "open" where none is proved
-- [x] retry: f. 81v second transcription, 19 differences, none changes a word that is counted as whole; the other letters in part, see above
+- [x] retry: f. 81v second transcription, 19 differences, none changes a word that is counted as whole; ff. 60-62 and 74-75 looked at again on 26 Dec 2026, 13 words more; the other letters in part, see above
 
 ## Provenance and licence
 
