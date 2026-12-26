@@ -3,11 +3,14 @@
 Status: in progress (contributed by Team CIARA for issue #3908, 25 Dec 2026; awaiting maintainer review; no write-up yet).
 
 Dispatches of the Dutch envoy at Vienna, in a Croiset-style marked numerical code. Every coded letter found in the
-two volumes has a decipherment of the time filed with it (for one, No 48, only a French extract), so the texts are
-not new: the class proposed is **already solved**, method **read from existing decipherment**. What this folder adds: the cipher and the decipherment
-of four letters (inv. 249 Nos 13, 55 and 62; inv. 250 No 27), a partial key of 122 values rebuilt from the first
-three, the place in the letters each value comes from, and a hold-out test of that key on No 27, which was typed
-after the key was fixed. English translations of the four decipherments are included.
+two volumes has a decipherment of the time filed with it, so the texts are not new: the class proposed is **already
+solved**, method **read from existing decipherment**. What this folder adds: the cipher and the decipherment of four
+letters (inv. 249 Nos 13, 55 and 62; inv. 250 No 27), a partial key of 122 values rebuilt from the first three, the
+place in the letters each value comes from, and a hold-out test of that key on No 27, which was typed after the key
+was fixed. English translations of the four decipherments are included.
+
+A fifth letter, inv. 249 No 48, is here as its cipher only. Our submission described its decipherment of the time as
+a French extract. That was wrong: it is a full Dutch decipherment. We corrected it ourselves (see "No 48" below).
 
 All of it was done by Claude Code (Claude Opus 5.5), an AI agent from Anthropic, for Team CIARA, from the archive's
 public scans viewed in a browser. No person has checked the transcriptions, the alignments or the key.
@@ -53,6 +56,7 @@ not been done.
   together at 04:37 (6fb3eae). The key used is `key-stage1.tsv` as committed at 04:27 (9953e50), values unchanged
   here. That repository is private and local, with no public timestamp, so this order rests on our own record. Git
   shows the order of the commits; that No 27 was typed after the bar is our working record.
+- No 48 (below) is not a test of any kind. Its cipher was typed after its decipherment had been read.
 - The three leave-one-out rows are not blind. The key was built with all three letters in view. For each row, values
   that occur only in the held-out letter were dropped; values that occur in it and elsewhere keep the class, and so
   the seed weight, they got from all three letters.
@@ -75,8 +79,10 @@ and 19.2%, No 55 53.9% and 46.9%.
 | No 55 | 15 Oct 1808 (Exh 29 Oct 1808, 2845) | 249: 239R | 195 | 128 | 238R, Dutch ("ont Cyffert") | key |
 | No 62 | Vienna 26 Nov 1808 (Exh 9 Dec 1808, 3215) | 249: 268R (L01-L14), 269L (L15-L32), 272R (L33-L49) | 739 | 487 | 269R-270R, Dutch ("Getrokken uit het Cyffer") | key |
 | No 27 | Vienna 1 Apr 1809 (Exh 13 Grasmaand 1809, 908) | 250: 127R | 228 | 153 | 128R-129L, Dutch | hold-out |
+| No 48 | Vienna 10 Sep 1808 (Exh 22 Sep 1808, 2469) | 249: 191R | 155 | 84 | 192R, Dutch, a slip pasted over a French translation; not typed here | none: typed after its decipherment was read (see "No 48") |
 
-Groups are counted on our transcriptions; words are the words of the clerk's decipherment as the aligner counts them.
+Groups are counted on our transcriptions; words are the words of the clerk's decipherment as the aligner counts them,
+except for No 48, whose 84 words were counted on the slip by eye.
 Heading, salutation ("Hoog Edele Gestrenge Heer"), closing and signature are in clear Dutch and are not in the
 transcriptions. The closings are signed D. van Hogendorp; our first survey read No 13's signature only as "J. van H..."
 (doubtful), and no later reading of it is recorded in our notes.
@@ -92,15 +98,68 @@ spells them): No 13, Napoleon's demand that the court at Vienna recall Count van
 dinner Meerfeld gave for Ambassador Caullincourt to which the Comte de Lille's agent was also invited, and who is to be
 the King of Westphalia's minister at Vienna; No 55 and No 62, the envoy's negotiation with the Austrian court over the
 interest payments on its loans from Dutch lenders (Hope & Co., the offers made through Voute and Feltz); No 27, the
-Austrian troops moving to the borders of West Galicia, and the confusion in the army, with war expected.
+Austrian troops moving to the borders of West Galicia, and the confusion in the army, with war expected. No 48, from
+the first and last lines of its decipherment only: the envoy has heard, fairly surely, that a courier arrived at
+Vienna the day before, and there is little enthusiasm among the magnates for arming, still less for financial
+sacrifices.
+
+## No 48: a fifth letter, and our correction
+
+**We described this letter wrongly in our original submission and corrected it ourselves.** Our submission in #3908
+said that No 48 (10 Sep 1808) has only a French extract of the time, in its table and again in its text. In fact it
+has a full Dutch decipherment:
+- **The slip.** At 192R, a slip is pasted over the French page, headed "Ontcijfferde brief van den Minister v.
+  Hogendorp, Weenen 10 September 1808". It has two paragraphs and 84 words.
+- **The French page beneath** is headed "Traduction d'une lettre en chiffre", with "Traduction tirée du Chiffre"
+  struck out above it. Our survey of 24 Dec misread "Traduction" as "Extrait".
+- **The group count.** Our count for this letter was a machine estimate, 154. Typed, it has 155.
+
+The correction was posted on the issue on 26 Dec 2026 at 02:21 UTC, before this folder was changed:
+https://github.com/dbourdeau/cyphersolver/issues/3908#issuecomment-8082332682
+
+What is here and who made it:
+- **The cipher.** `no48-cipher.txt` holds 155 groups in 10 lines, from scan 191R; the closing is in clear and not
+  typed. It is copied unchanged from the folder of the Claude Code session that typed it, on 25 Dec 2026 at about
+  21:00-21:15 EST, from the scans in a browser.
+- **The slip.** That session also read the slip on the scan. Its text is not typed in this folder. The heading, the
+  first words ("Ik heb vrij zeker vernomen dat een courier gisteren hier aangekomen ...") and the last words ("...
+  doch enthousiasmus tot wapening en vooral tot financiële opofferingen is er bij de magnaten weinig.") are quoted
+  from that reading.
+- **No person has checked any of it.**
+
+**No 48's cipher was typed after its decipherment had been read, so it is not blind and it is not a held-out test.**
+With that said, the key's values (from Nos 13, 55 and 62, fixed before No 48 was typed) give these groups words that
+stand in the slip in the same order, from its fourth word to its 84th and last:
+
+| Group (counted from 1) | Line.position | Number | Value in the key | Word of the slip (its number) |
+|---:|---|---|---|---|
+| 9 | L01.9 | 80# | zeker | zeker (4) |
+| 17 | L01.17 | 621+ | hier | hier (10) |
+| 98 | L07.1 | 227+ | der | der (59) |
+| 100 | L07.3 | 831+ | en | en (61) |
+| 110 | L07.13 | 756v | veel | veel (66) |
+| 125 | L08.13 | 586v | tot | tot (72) |
+| 130 | L09.3 | 586v | tot | tot (76) |
+| 144-146 | L10.2-4 | 837v 109+ 715+ | wei-, none, -ig | weinig (84) |
+
+Notes on the table:
+- **109+ has no value in the key.** No 27 and No 62 write weinig as 837v 109# 715+, and the key reads 109# as "in".
+- **Groups outside the slip's span:** 8 groups stand before "zeker" and must also hold "Ik heb vrij"; 9 stand after
+  "weinig".
+- **What the table does not cover.** The key gives a value to 19 of No 48's 155 groups (`decryption.txt`). The table
+  holds the nine groups that the reading session placed in the slip. The other ten were not compared with the slip in
+  what that session recorded: 57: ambr, 73# wordt, 564v voor-, 240v stel, 800+ -ing- (twice), 831+ en, 351v en,
+  108# en, 22+ meer-. With the slip not typed here, they are not checked.
+- **The key is unchanged.** No 48 was not used to build it, and it was not changed after No 48 was typed.
 
 ## Files
 
 - `noNN-cipher.txt`: the numbers as typed, one manuscript line per line (L01, L02 ...). Marks are written after the
   number: `o` ring, `+` cross, `#` double cross, `v`, `:` two dots, `~` tilde; `?` = mark not seen. Line-end fillers
-  are left out.
+  are left out. `no48-cipher.txt` also has one `.` dot (see "Transcription doubts").
 - `noNN-decipher.txt`: our transcription of the ministry's decipherment, spelling as written. No 55 is line by line
-  (D01 ...); the others are paragraphs. Closing formulas are not transcribed.
+  (D01 ...); the others are paragraphs. Closing formulas are not transcribed. There is none for No 48: its
+  decipherment is not typed here.
 - `translation_noNN.md`: English translations of those decipherments (Claude Code; not checked by a person).
 - `no13-align.tsv`, `no55-align.tsv`, `no62-align.tsv`: the stage-one alignments, word by word. Columns: first group
   (0-based index), groups, the clerk's word(s), flag: `K` a group carries a key value that fits the word, `c` placed by
@@ -111,9 +170,10 @@ Austrian troops moving to the borders of West Galicia, and the confusion in the 
 - `key-stage1.tsv`: the 122 values: value, key, class, evidence (letter:word at each place).
 - `key-places.tsv`: the same 122 values with every place each comes from: letter, scan, line and position in our
   transcription, the clerk's word there, and `+` where the value fits it or `-` where it clashes (309 places).
-- `decryption.txt`: the key applied to all four transcriptions, group by group, unedited (`decode.py`). The key gives a
-  value to 77 of No 13's 359 groups (21%), 84 of No 55's 195 (43%), 184 of No 62's 739 (25%) and 35 of No 27's 228
-  (15%). It is the key's output, not a reading: the text of each letter is the decipherment.
+- `decryption.txt`: the key applied to all five transcriptions, group by group, unedited (`decode.py`). The key gives a
+  value to 77 of No 13's 359 groups (21%), 84 of No 55's 195 (43%), 184 of No 62's 739 (25%), 35 of No 27's 228
+  (15%) and 19 of No 48's 155 (12%). It is the key's output, not a reading: the text of each letter is the
+  decipherment.
 - `tools/align.py`: the aligner. `tools/seed-stage1.tsv`: the seed of the last stage-one round. `tools/realign.py`:
   re-runs the aligner with that seed. `tools/places.py`: writes `key-places.tsv` and checks it against the key.
   `tools/probe.py`: the hold-out and leave-one-out runs. `decode.py`: writes `decryption.txt`.
@@ -126,7 +186,9 @@ two seed files in `tools/` (`seed-probe.tsv`, `seed-loo.tsv`) that are not part 
 
 Changes from our working files: `tools/align.py` takes the folder from its own location (line 2) instead of a path
 on our machine; the class line in the header of `key-stage1.tsv` said X- values clash "once" and now says "at least
-once" (two clash more often, below), with no value changed. Everything else was copied as it was.
+once" (two clash more often, below), with no value changed. Everything else was copied as it was. Added after the
+correction on No 48: `no48-cipher.txt`, copied unchanged from the folder of the session that typed it, and No 48 in
+`decode.py`, so `decryption.txt` now ends with it; the four other letters' output is unchanged.
 
 ## The code
 
@@ -188,8 +250,8 @@ confirms a value 76 away from a known one; it does not fill gaps.
 Checked 24-25 Dec 2026, reading online only: this ledger (CATALOGUE.md, SOLVED_CATALOGUE.md, docs/keys.json and a code
 search), its issues, DECODE, and HistoCrypt and Cryptologia by web search. No publication of this code or of a key for
 it was found; the nearest work, on the Six van Oterleek codebook (St Petersburg 1806-1810; Van Kampen, HistoCrypt
-2026), was seen only as an abstract. The four letters here have the ministry's decipherments of the time, so their
-texts were never unknown.
+2026), was seen only as an abstract. The five letters here have the ministry's decipherments of the time (No 48's not
+typed here), so their texts were never unknown.
 
 - Not Croiset's 1803 St Petersburg key (NA 2.21.045 inv. 34313; its partial key is in `targets/toulon1803`): No 55
   shares 13 numbers with it, and none agrees in meaning (194v het here, 194^ "over" there; 80# zeker here, 80
@@ -199,23 +261,27 @@ texts were never unknown.
 
 ## Other letters in this code
 
-Eight coded letters are known in this code, all in inv. 249-250: the four above and these four, not transcribed.
+Eight coded letters are known in this code, all in inv. 249-250: the five above (No 48 as its cipher only) and these
+three, not transcribed.
 
 | Letter | Scans | Groups | Decipherment of the time |
 |---|---|---|---|
-| 249 No 48, 10 Sep 1808 | 191R | 154 (machine count) | French extract only, 192R |
 | 250 No 10, 18 Feb 1809 | 48R-52L | 1,031 (machine count) | Dutch |
 | 250 No 17, 4 Mar 1809 | 62R-63L | 465 (machine count) | Dutch, 63R on |
 | 250 No 19, 11 Mar 1809 | 77R-81L | 834 (machine count) | Dutch |
 
-Machine counts run about 10 percent low on left-hand pages. Every coded letter found has a decipherment of the time;
-No 48 has only a French extract, and whether it covers the whole cipher was not checked. No letter in this code without
-a decipherment has been found in inv. 249-250. A French extract at 249/271R-272L, dated 26 Nov 1808, is probably of
-No 62 (not read).
+Machine counts run about 10 percent low on left-hand pages. Every coded letter found has a decipherment of the time.
+No letter in this code without a decipherment has been found in inv. 249-250.
+
+The French page at 249/271R-272L, dated 26 Nov 1808, is probably a translation or an extract of No 62 (not read). Our
+24 Dec survey read its heading as "Extrait du Chiffre". The same survey misread "Traduction" as "Extrait" on No 48's
+French page, so this label is not reliable until the page is looked at again. No 62's own Dutch decipherment (269R-270R)
+is complete either way.
 
 ## Transcription doubts
 
-The transcriptions are single readings by the agent from the scans; none of these places was looked at again.
+The transcriptions are single readings by the agent from the scans. None of these places was looked at again, except
+the No 48 marks noted below.
 
 - 53? (No 13, 91R L13.15) - read: 53, mark not seen; checked: not on the image again; not a key value.
 - 418: (No 27, 127R L05.5), 407v (L06.3), 104: (L09.7), 162v (L09.10) - read: as typed, mark unsure; checked: not on
@@ -227,6 +293,13 @@ The transcriptions are single readings by the agent from the scans; none of thes
 - 800o (No 62, 272R L42.11) - read: as typed, unsure; not a key value.
 - 881v (No 62, 272R L45.6) - read: 881v, or 081; not a key value.
 - No 55: no doubtful group was noted; where each mark sits on the number was not recorded.
+- No 48 (typed by another session of ours, header of `no48-cipher.txt`):
+  - Four groups were typed with no mark seen: L05.1 828?, L05.11 10?, L06.6 140? and L10.1 587?.
+  - One group has a dot, L09.15 435.. The other four letters show only the six marks under "The code"; whether the
+    dot is a seventh or a misreading is not checked.
+  - Marks were re-checked at higher zoom at L01 708o, 641+, 818v and 80#, and at L10 109+ (a cross, not a double
+    cross).
+  - None of these groups is a key value.
 - Decipherments: no word is marked doubtful. "(door)" in No 13 is the clerk's own insertion in the margin.
 
 ## Remaining gaps
@@ -234,8 +307,9 @@ The transcriptions are single readings by the agent from the scans; none of thes
 - Inv. 250 Nos 10, 17 and 19 (about 2,330 groups by machine count), each with a Dutch decipherment - blocker: workable.
   Not transcribed or aligned. By the hold-out, each would share about 15 percent of its groups with the key and add
   values of its own.
-- Inv. 249 No 48 (154 groups by machine count) - blocker: workable. Only a French extract of the time; not transcribed;
-  coverage of the extract not checked.
+- Inv. 249 No 48's decipherment (the Dutch slip on 192R, 84 words) - blocker: workable. Not typed here. Its cipher
+  (155 groups, typed) is lined up with the slip only at the nine groups in "No 48". Ten more groups with key values
+  were not compared with the slip.
 - Groups the clerk did not render at the edges of the letters - blocker: open-codes. What they hold is open.
 - The 46 class-S values rest on one place each, and the 9 class-X- values clash at least once - blocker: workable.
   More letters would test them.
@@ -243,8 +317,10 @@ The transcriptions are single readings by the agent from the scans; none of thes
 
 ## Escalation
 
-- [x] siblings: inv. 248-250 surveyed; eight coded letters in this code; four transcribed, Nos 10, 17, 19 and 48 not
-- [x] clear-pages: every coded letter found has a decipherment of the time (No 48 a French extract only)
+- [x] siblings: inv. 248-250 surveyed; eight coded letters in this code; four transcribed with their decipherments,
+  No 48's cipher typed (its decipherment not typed), Nos 10, 17 and 19 not
+- [x] clear-pages: every coded letter found has a decipherment of the time. No 48's is a full Dutch decipherment; we
+  first misread it as a French extract only, and corrected that on 26 Dec
 - [x] known-keys: Croiset's 1803 St Petersburg key (item 34313) and the codebook R1035 compared: neither is this key
 - [ ] print: HistoCrypt and Cryptologia searched; no edition of the dispatches searched
 - [x] key-rebuild: 122 values from Nos 13, 55 and 62; hold-out on No 27 (12.4 percent letter for letter)

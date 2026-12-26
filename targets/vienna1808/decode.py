@@ -1,5 +1,6 @@
-"""Apply key-stage1.tsv (122 values) to the four transcriptions and write decryption.txt: the unedited output of the key,
-line by line against the numbers. Claude Code (Claude Opus 5.5) for Team CIARA, 25 Dec 2026. Run: python decode.py"""
+"""Apply key-stage1.tsv (122 values) to the five transcriptions and write decryption.txt: the unedited output of the key,
+line by line against the numbers. Claude Code (Claude Opus 5.5) for Team CIARA, 25 Dec 2026 (No 48 added the same
+evening). Run: python decode.py"""
 import pathlib
 H = pathlib.Path(__file__).resolve().parent
 K = {}
@@ -10,7 +11,9 @@ for l in open(H / 'key-stage1.tsv', encoding='utf-8'):
 DOCS = [('13', 'No 13, Vienna 16 Apr 1808, NA 2.01.08 inv. 249 scans 91R-92L'),
         ('55', 'No 55, Vienna 15 Oct 1808, inv. 249 scan 239R'),
         ('62', 'No 62, Vienna 26 Nov 1808, inv. 249 scans 268R, 269L, 272R'),
-        ('27', 'No 27, Vienna 1 Apr 1809, inv. 250 scan 127R (not used to build the key: the hold-out letter)')]
+        ('27', 'No 27, Vienna 1 Apr 1809, inv. 250 scan 127R (not used to build the key: the hold-out letter)'),
+        ('48', 'No 48, Vienna 10 Sep 1808, inv. 249 scan 191R (not used to build the key; typed after its decipherment '
+               'had been read, so not blind and not a held-out test)')]
 out = ['# The unedited output of key-stage1.tsv (122 values, from Nos 13, 55 and 62) on our transcriptions, line by line.',
        '# Each group is followed by = and its value in the key; "(s)" = a value seen once, "(c)" = a value that clashes at least once',
        '# (classes S and X- of key-stage1.tsv); a hyphen marks a syllable; · = no value in the key. Not a reading: the text of',

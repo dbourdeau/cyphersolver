@@ -77,7 +77,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "the ministry's decipherment of the time (inv. 249, scans 269R-270R); a French extract of the same date at 271R-272L, probably of this letter, was not read",
+    "source": "the ministry's decipherment of the time (inv. 249, scans 269R-270R); a French page of the same date at 271R-272L, probably a translation or an extract of this letter, was not read (our 24 Dec survey read its heading as 'Extrait du Chiffre', but the same survey misread 'Traduction' as 'Extrait' on No 48's French page)",
     "partial": false
    },
    "length": {
@@ -122,6 +122,36 @@
     "source": "Nationaal Archief public scans, viewed in a browser as IIIF crops; nothing downloaded",
     "notes": "One reading of the cipher and one of the decipherment by Claude Code, 25 Dec 2026, after the key was fixed; not checked by a person. Four unsure marks: L05 418:, L06 407v, L09 104: and 162v. Closing in clear, not transcribed. Not used to build the key: the hold-out letter."
    }
+  },
+  {
+   "id": "no48",
+   "read": "read",
+   "shelfmark": "The Hague, Nationaal Archief, 2.01.08 (Buitenlandse Zaken 1795-1813), inv. 249: No 48, cipher scan 191R; the ministry's decipherment of the time, a Dutch slip pasted over a French translation at scan 192R",
+   "date": "10 Sep 1808",
+   "year": 1808,
+   "country": "Kingdom of Holland",
+   "route": "D. van Hogendorp, Dutch envoy at Vienna -> the Department of Foreign Affairs of the Kingdom of Holland (addressed 'UWe Excellentie')",
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "the ministry's decipherment of the time: a Dutch slip at scan 192R headed 'Ontcijfferde brief van den Minister v. Hogendorp, Weenen 10 September 1808', two paragraphs, 84 words, pasted over a French page headed 'Traduction d'une lettre en chiffre'. Read on the scan by Claude Code, 25 Dec 2026; not typed in this folder. Our #3908 submission called it a French extract only; corrected on the issue on 26 Dec 2026 (https://github.com/dbourdeau/cyphersolver/issues/3908#issuecomment-8082332682).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 155,
+    "distinct": 145,
+    "unit": "code groups",
+    "measured": true,
+    "file": "no48-cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief public scans, viewed in a browser as IIIF crops; nothing downloaded",
+    "notes": "One reading of the cipher by Claude Code (Claude Opus 5.5), 25 Dec 2026, about 21:00-21:15 EST, typed after the decipherment of the time (the slip on 192R) had been read, so it is not blind and it is not a held-out test. Not checked by a person. Four groups with no mark seen (L05 828?, L05 10?, L06 140?, L10 587?) and one dot mark (L09 435.). Closing in clear, not transcribed. Not used to build the key. Our survey's machine count was 154 groups; typed, 155."
+   }
   }
  ],
  "system": {
@@ -160,7 +190,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Every coded letter found in inv. 249-250 has the ministry's decipherment of the time filed with it (No 48 a French extract only). No publication of this code or of a key for it in this ledger, its issues, DECODE, HistoCrypt or Cryptologia (checked 24-25 Dec 2026).",
+   "where": "Every coded letter found in inv. 249-250 has the ministry's decipherment of the time filed with it (No 48's is a full Dutch decipherment, on a slip at 192R; our #3908 submission first called it a French extract only, corrected 26 Dec 2026). No publication of this code or of a key for it in this ledger, its issues, DECODE, HistoCrypt or Cryptologia (checked 24-25 Dec 2026).",
    "found": "before attempt",
    "used": true
   },
@@ -261,6 +291,21 @@
    "kind": "verification",
    "what": "Folder checks: tools/realign.py re-runs the aligner with the last seed and gives the three stage-one alignments row for row; tools/places.py re-derives every value's places, evidence and class from them (122 of 122 as in key-stage1.tsv); tools/probe.py re-run gives the hold-out figures and no27-align-probe.tsv byte for byte.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "249/192R looked at again on the scan by another Claude Code session of ours (about 21:00 EST): No 48's decipherment of the time is a full Dutch slip (two paragraphs, 84 words) pasted over a French page headed 'Traduction d'une lettre en chiffre', not a French extract only; our 24 Dec survey had misread 'Traduction' as 'Extrait'. No 48's cipher (191R) typed by that session after the slip had been read: 155 groups (the survey's machine count was 154). The correction was posted on #3908 (comment 8082332682, 26 Dec 2026 02:21 UTC), and NOTES.md and profile.json were corrected after it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "key-stage1.tsv applied to No 48 (decode.py): 19 of its 155 groups get a value. Nine of them stand in the slip's word order, from its 4th word (80# zeker) to its 84th and last (837v 109+ 715+ weinig; 109+ has no value in the key), as the reading session recorded; the other ten were not compared with the slip. Not blind: No 48's cipher was typed after its decipherment had been read, so this is not a held-out test. The key was not changed.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -276,7 +321,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read": 1.0,
-  "fraction_read_source": "Counted on noNN-decipher.txt: the ministry's decipherments, as we transcribed them, have no word marked unread or doubtful (1,029 words in the four letters). The cipher also has groups the clerk did not render at the start or end of letters; what they hold is open. The key alone does not decipher a letter: on No 27, typed after the key was fixed, it gives 12.4% of the words letter for letter.",
+  "fraction_read_source": "Counted on noNN-decipher.txt: the ministry's decipherments, as we transcribed them, have no word marked unread or doubtful (1,029 words in the four letters). The cipher also has groups the clerk did not render at the start or end of letters; what they hold is open. The key alone does not decipher a letter: on No 27, typed after the key was fixed, it gives 12.4% of the words letter for letter. No 48 is not counted: its decipherment of the time (the slip on 192R, 84 words) is complete but not typed here.",
   "verification": [
    "contemporary decipherment"
   ],
@@ -309,14 +354,14 @@
     "detail": "not transcribed or aligned; by the hold-out each would share about 15 percent of its groups with the key"
    },
    {
-    "item": "inv. 249 No 48 (10 Sep 1808, 191R, 154 groups by machine count)",
+    "item": "inv. 249 No 48's decipherment of the time (the Dutch slip on 192R, 84 words)",
     "blocker": "workable",
-    "detail": "only a French extract of the time (192R); not transcribed; coverage of the extract not checked"
+    "detail": "not typed here; the cipher (155 groups, typed after the slip was read) is lined up with it only at nine groups; ten more groups with key values not compared with it"
    },
    {
     "item": "groups the clerk did not render at the start and end of letters",
     "blocker": "open-codes",
-    "detail": "9 at the start of No 13, 12 at each end of No 55, about 15 at the end of No 62; nulls or a date line, open"
+    "detail": "9 at the start of No 13, 12 at each end of No 55, about 15 at the end of No 62, 8 at the start and 9 at the end of No 48; nulls or a date line, open"
    },
    {
     "item": "46 class-S values (one place each) and 9 class-X- values (clash at least once)",
@@ -381,9 +426,19 @@
     "read_share": 1.0,
     "summary": "Letters say all the troops in Austrian Poland are moving to the borders of West Galicia, but those best placed to know are sure Russia is not on Austria's side, and the concentration near Krackau only lets the army move in strength where it is needed. If war breaks out, great events are likely there. There is great confusion in the orders for marches, the troops often lack provisions, and matters are expected to go badly for Austria.",
     "note": "Text from the ministry's decipherment of the time (no27-decipher.txt, our transcription). decryption.txt is the key's unedited output, for comparison only: the key gives a value to 35 of the 228 groups. Not used to build the key: typed after the key was fixed, as its hold-out test (17.0% of words direct, 12.4% letter for letter; NOTES.md)."
+   },
+   {
+    "doc": "no48",
+    "label": "No 48, Vienna 10 Sep 1808: cipher and the key's output (the decipherment of the time is not typed here)",
+    "transcription": "no48-cipher.txt",
+    "decryption": "decryption.txt",
+    "language": "nl",
+    "state": "decoded, not read",
+    "summary": "From the first and last lines of the decipherment of the time only (its text is not typed here): the envoy has heard, fairly surely, that a courier arrived at Vienna the day before; among the magnates there is little enthusiasm for arming, still less for financial sacrifices.",
+    "note": "decryption.txt is the key's unedited output: the key gives a value to 19 of the 155 groups. The ministry's decipherment of the time is complete (the Dutch slip on 192R, 84 words) but not typed here, so this entry is not counted as a reading. No 48's cipher was typed after its decipherment had been read, so it is not blind and it is not a held-out test. Nine of the groups with key values stand in the slip's word order, from its 4th word to its 84th and last (NOTES.md, 'No 48'); the other ten were not compared with the slip. Our #3908 submission described this letter's decipherment as a French extract only; we corrected that on the issue (https://github.com/dbourdeau/cyphersolver/issues/3908#issuecomment-8082332682)."
    }
   ],
   "key_file": "key-stage1.tsv",
-  "notes": "Contributed by Team CIARA (issue #3908). Already solved: every letter has the ministry's decipherment of the time, and the texts come from those. The contribution is the cipher, four transcribed letters with their decipherments and translations, a partial key of 122 values with every place each comes from, and a hold-out test on a letter typed after the key was fixed. All work by Claude Code (Claude Opus 5.5); no person has checked it. No image in this tree; originals in the Nationaal Archief, The Hague."
+  "notes": "Contributed by Team CIARA (issue #3908). Already solved: every letter has the ministry's decipherment of the time, and the texts come from those. The contribution is the cipher, four transcribed letters with their decipherments and translations, a partial key of 122 values with every place each comes from, and a hold-out test on a letter typed after the key was fixed. A fifth letter, No 48, is included as its cipher only, typed after its decipherment had been read, so not blind and not a held-out test. Our submission described No 48's decipherment as a French extract only; it is a full Dutch decipherment, and we corrected that on the issue on 26 Dec 2026. All work by Claude Code (Claude Opus 5.5); no person has checked it. No image in this tree; originals in the Nationaal Archief, The Hague."
  }
 }
