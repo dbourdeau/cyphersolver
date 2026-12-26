@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "guerra1911",
- "title": "Mexican War Ministry to the commander of the 2nd Zone, Chihuahua, nine telegrams, January to June 1911 (AHSEDENA, exp. XI/481.5/61, 62 and 67): syllabary of 160 numbers (\"clave 2\"), read",
+ "title": "Mexican War Ministry to the commander of the 2nd Zone, Chihuahua, eleven telegrams, January to June 1911 (AHSEDENA, exp. XI/481.5/61, 62 and 67): syllabary of 160 numbers (\"clave 2\"), read",
  "documents": [
   {
    "id": "t1",
@@ -317,16 +317,86 @@
     "image_quality": "good",
     "notes": "Telegraph form in ink. Two forms, with ink marks of checking on almost every group. No letters over or under the numbers."
    }
+  },
+  {
+   "id": "t10",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/62, part 1, PDF pp. 329 and 330",
+   "date": "3 February 1911",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Mexico City -> Chihuahua",
+   "places": {
+    "from": "Mexico City",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 155,
+    "distinct": 58,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t10.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_1.pdf#page=329",
+    "image_quality": "good",
+    "notes": "Telegraph form in ink. Two forms. No letters over or under the numbers; small marks under the groups."
+   }
+  },
+  {
+   "id": "t11",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/67, part 1, PDF pp. 140 and 141",
+   "date": "20 June 1911",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Mexico City -> Chihuahua",
+   "places": {
+    "from": "Mexico City",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 255,
+    "distinct": 80,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t11.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_67_1.pdf#page=140",
+    "image_quality": "good",
+    "notes": "Telegraph form in ink. Two forms. Syllables in pencil at the last four runs (10 to 13), a partial decipherment without date or name; none at runs 1 to 9, where a few groups are underlined."
+   }
   }
  ],
  "system": {
   "types": [
    "syllabic"
   ],
-  "summary": "Numbers 1 to 160 for letters, syllables and some whole words. Vowels have three numbers each (1-3 e, 13-14 u, 25-27 i, 37-39 a, 49-51 o); syllables run in groups by vowel; words include coronel, fuerza, general, para, tropa, Secretaría, Ud. 135 of the 160 values are known.",
+  "summary": "Numbers 1 to 160 for letters, syllables and some whole words. Vowels have three numbers each (1-3 e, 13-14 u, 25-27 i, 37-39 a, 49-51 o); syllables run in groups by vowel; words include coronel, oficial, fuerza, general, para, tropa, Secretaría, Ud. 136 of the 160 values are known.",
   "symbol_kind": "digits",
   "word_division": "none",
-  "distinct_symbols": 111,
+  "distinct_symbols": 117,
   "diacritics": {
    "used": false
   },
@@ -344,7 +414,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
-   "where": "Searched on 24 Dec 2026: the shelfmarks in every targets/*/profile.json of this repository and its open pull requests; nothing on these telegrams besides issue #3298. Not checked: DECODE and Cryptiana live, HCPortal, Isidro Fabela's Documentos históricos de la Revolución Mexicana, Sánchez Lamego's Historia militar de la Revolución Mexicana en la época maderista, R. Narváez's articles and book on Mexican keys.",
+   "where": "Searched on 24 Dec 2026: the shelfmarks in every targets/*/profile.json of this repository and its open pull requests; nothing on these telegrams besides issue #3298. The maintainers list 62 vol. 1 pp. 157-158 and 329-330 (the second is t10) as held in research/hunt_2026-12-23/mexico4 (held.json, messages.json; seen on 25 Dec 2026). Not checked: DECODE and Cryptiana live, HCPortal. Printed works and newspapers were searched online on 25 Dec 2026. The Spanish texts of the Zenodo collection (442 of its 473 documents had a usable text) were compared by program with the full text of, among others, M. A. Sánchez Lamego, *Historia militar de la Revolución mexicana en la época maderista*, vol. I, R. Puente, *Pascual Orozco y la revuelta de Chihuahua* (1912), and *Papers Relating to the Foreign Relations of the United States, 1911*, and with 273 newspaper pages of the Hemeroteca Nacional Digital de México, 174 of them of 1910 and 1911. None of the eleven telegrams was found. Most of these texts are OCR of poor quality, so this does not show that they are unpublished. Vols. II and III of Sánchez Lamego, the *Diario Oficial* of 1910 and 1911 and R. Narváez's book *Criptografía diplomática, política y militar en México (1813-1926)* (2019) were not available. Isidro Fabela's *Documentos históricos de la Revolución Mexicana* was not searched for these telegrams.",
    "found": "not found",
    "used": false
   },
@@ -352,7 +422,7 @@
    "images"
   ],
   "attack": "known plaintext",
-  "human_role": "Bernardo Montalvo directed the work and compared the transcription of t3 with the scan (not blind; see outcome.human_check). No person other than the author has checked them.",
+  "human_role": "Bernardo Montalvo directed the work and compared the transcription of t3 with the scan (not blind; see outcome.human_check). No person other than the author has checked t1 to t9, and no person has checked t10 and t11.",
   "tools": [
    "Node.js alignment of number groups with the clear text of the time, with random restarts and a consistency score (silab3.js of the Zenodo record)"
   ],
@@ -360,7 +430,7 @@
    "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -391,20 +461,38 @@
    ],
    "what": "11 sheets never used for the key, with a decipherment or clear text of the time: 90.1 % of 1063 letters agree.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Values of the key compared again with the sheets that have a text of the time: 8 oficial, 131 hombre and 134 part corrected, 20 rumbo added, and a second value u noted for 15. The output for t1 to t9 does not change.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "key matching"
+   ],
+   "what": "t10 and t11 read again blind by an AI model: 410 groups, no difference. The pencil syllables on the second form of t11: 66 of the 67 read without doubt are the value of the key; the other is u over 15, its second value.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Alignment of six other telegrams of the same key with their clear text; the nine texts of this folder were not used for it, except as context for doubtful values.",
+  "method_basis": "Alignment of six other telegrams of the same key with their clear text; the texts of this folder were not used for it, except as context for doubtful values.",
   "contribution": [
    "none"
   ],
-  "fraction_read": 0.968,
+  "fraction_read": 0.965,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "304 of 314 cipher words in nine telegrams with every letter from the key as written.",
+  "fraction_read_source": "443 of 459 cipher words in eleven telegrams with every letter from the key as written.",
   "verification": [
    "key confirms"
   ],
@@ -437,6 +525,16 @@
     "item": "t5, two groups before dando",
     "blocker": "no-key-material",
     "detail": "120 100 give naro, which makes no sense."
+   },
+   {
+    "item": "t10 Alesio, Navarro; t11 Escudero, Mexicali, Batallón",
+    "blocker": "no-key-material",
+    "detail": "In Escudero the group for de is missing; in the others one group does not give the syllable the sense wants. In Alesio 7 and 8 may be one group, 78, which would give le."
+   },
+   {
+    "item": "t11 una",
+    "blocker": "no-key-material",
+    "detail": "15 gives ll with the table; its second value u, which the pencil on the sheet has, gives una."
    }
   ],
   "texts": [
@@ -592,6 +690,40 @@
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "After the fall of Díaz, the Ministry tells the Zone that there is a promise that forces will not enter the town, that the escort of the governor must be admitted, and that the departure of its own troops is being considered."
+   },
+   {
+    "doc": "t10",
+    "label": "Telegram of 3 February 1911, no. 37, urgent, XI/481.5/62, part 1, PDF pp. 329 and 330",
+    "transcription": "transcriptions/t10.txt",
+    "decryption": "texts/t10_decryption.txt",
+    "reading": "texts/t10_reading.md",
+    "translation": "texts/t10_translation.md",
+    "reading_review": {"grade": "A", "by": "PR review of #4304 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish, 48 of 50 cipher words; Alesio and Navarro are restored. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "language": "es",
+    "state": "read",
+    "read_share": 0.96,
+    "cipher_words": 50,
+    "holes": 2,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "I. Salamanca gives orders for the train of General Navarro: two repair gangs are to go ahead of each other from bridge to bridge, one of them in hand-cars, making provisional repairs with crates."
+   },
+   {
+    "doc": "t11",
+    "label": "Telegram of 20 June 1911, no. 29, urgent, XI/481.5/67, part 1, PDF pp. 140 and 141",
+    "transcription": "transcriptions/t11.txt",
+    "decryption": "texts/t11_decryption.txt",
+    "reading": "texts/t11_reading.md",
+    "translation": "texts/t11_translation.md",
+    "reading_review": {"grade": "A", "by": "PR review of #4304 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish, 91 of 95 cipher words; Escudero, Mexicali, Batallón and una are restored. The place Jacuin is as the key gives it, not identified. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "language": "es",
+    "state": "read",
+    "read_share": 0.958,
+    "cipher_words": 95,
+    "holes": 4,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Rascón rejects the objections of General Gordillo Escudero to the march to Mexicali and Tijuana: the road can be used, the route stands, and the departure must not be delayed any longer."
    }
   ],
   "key_file": "key.tsv",
@@ -601,7 +733,7 @@
    "by": "montalvo",
    "passage": "t3: every group against the scan",
    "result": "confirmed",
-   "note": "Bernardo Montalvo compared every group with the page image and changed none. Not a blind reading: the sheet showed each group as transcribed, with the value of the key, beside the page. t1, t2, t4, t5, t6, t7, t8, t9 were compared group by group by AI models only; on 24 Dec 2026 he looked them over beside the scans, and read one doubtful group (t4, 49)."
+   "note": "Bernardo Montalvo compared every group with the page image and changed none. Not a blind reading: the sheet showed each group as transcribed, with the value of the key, beside the page. t1, t2, t4, t5, t6, t7, t8, t9 were compared group by group by AI models only; on 24 Dec 2026 he looked them over beside the scans, and read one doubtful group (t4, 49). No person has checked t10 and t11."
   }
  }
 }
