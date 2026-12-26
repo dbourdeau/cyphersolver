@@ -1,0 +1,16 @@
+{
+ "name": "nliheb2550 v1: four pages transcribed as shapes by readers who were given no letter values, no language and no headwords",
+ "manifest": "MANIFEST_v1.sha256",
+ "key": "key_v1.tsv",
+ "holdout": "holdout_v1.txt",
+ "lexicon": "kjv_words_v1.txt",
+ "metric": "lex",
+ "min_word": 4,
+ "min_groups": 2,
+ "threshold": 0.5,
+ "margin": 0.3,
+ "controls": 200,
+ "seed": 20261226,
+ "result": "RESULT_v1.json",
+ "note": "Pages 134R, 151L, 153L, 158R drawn with random.seed(20261226) from the 60 page sides of images 129-160. The key was fixed on images 125-128. Threshold 0.50 because words under four letters, the scribe's own spelling, h/th and x/ch (one code each) count against the key. Word list: every King James word of four letters or more not capitalised (Project Gutenberg 10), v and w folded to u because the script has one shape for the three."
+}
