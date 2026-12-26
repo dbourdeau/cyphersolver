@@ -1,6 +1,6 @@
 # Vienna, January-April 1725 (BayHStA, Gesandtschaft Wien 153): three Bavarian drafts and parts of two more, read with the key of `moermann1720b`
 
-Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). The key frozen in `targets/moermann1720b` was tested on this volume before anything was read. It passes on pages without any decipherment (score -2.513 on 124 pairs, best of 200 shuffled keys -3.080). It also agrees with **224 of 245** syllables and words written above the numbers in a letter of 30 December 1725 (0.914; best shuffled key 0.069). Five drafts, two of them only in part, then give 452 cipher words: 372 sure, 54 resting on a value given from the context, 16 supplied, 10 open.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key frozen in `targets/moermann1720b` was tested on this volume before anything was read. It passes on pages without any decipherment (score -2.513 on 124 pairs, best of 200 shuffled keys -3.080). It also agrees with **224 of 245** syllables and words written above the numbers in a letter of 30 December 1725 (0.914; best shuffled key 0.069). Five drafts, two of them only in part, then give 452 cipher words: 372 sure, 54 resting on a value given from the context, 16 supplied, 10 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `moermann1720b` (PR #3960) and through it on `mirandola1723` (PR #3366).
 
@@ -114,7 +114,7 @@ The doubtful numbers, each looked at on the enlarged image after two blind copie
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [x] clear-pages: one image in four of the volume looked at; none gives a clear text of the five drafts. The letter of 30 December 1725, with words above the numbers, was used.
+- [ ] clear-pages: not finished, the volume was seen only in part. one image in four of the volume looked at; none gives a clear text of the five drafts. The letter of 30 December 1725, with words above the numbers, was used.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
 - [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Rosenlehner, *Kurfürst Karl Philipp von der Pfalz und die jülichsche Frage 1725–1729* (1906, archive.org, poor OCR), uses the originals received in Munich: it cites a report of Mörmann of 31 October 1725 as partly in cipher and tells of the talks with Saint-Saphorin and Richelieu. So part of the contents of 1725-26 has been known to historians since 1906. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: extended from the letter of 30 December 1725.

@@ -1,6 +1,6 @@
 # Vienna, May 1726 (BayHStA, Gesandtschaft Wien 161): a glossed rescript confirms the key of `moermann1726c`; four Bavarian drafts, one read, three read in part
 
-Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). Of 68 numbers with a value written above them at the time, 67 agree with a key frozen before any image of this volume was opened (best of 200 shuffled keys: 0.132). On four drafts without such help the key beats every shuffled key. Five pieces give 496 cipher words: 460 sure (0.927), 26 probable, 7 supplied, 3 open.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. Of 68 numbers with a value written above them at the time, 67 agree with a key frozen before any image of this volume was opened (best of 200 shuffled keys: 0.132). On four drafts without such help the key beats every shuffled key. Five pieces give 496 cipher words: 460 sure (0.927), 26 probable, 7 supplied, 3 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. The key comes from `moermann1726c` (PR #4010) with values of `moermann1726b` (#4009) and `moermann1726d`, and through them from `moermann1726` (#3996), `torring1726` (#3991) and the older folders of the same code.
 
@@ -100,7 +100,7 @@ Taken from the lists of settled places under `verification/`; the key was known 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [x] clear-pages: the words above the numbers of the rescript were used; the dispatches received in Munich are not online.
+- [ ] clear-pages: not finished, the volume was seen only in part. the words above the numbers of the rescript were used; the dispatches received in Munich are not online.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
 - [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Rosenlehner, *Kurfürst Karl Philipp von der Pfalz und die jülichsche Frage 1725–1729* (1906, archive.org, poor OCR), uses the originals received in Munich: it cites a report of Mörmann of 31 October 1725 as partly in cipher and tells of the talks with Saint-Saphorin and Richelieu. So part of the contents of 1725-26 has been known to historians since 1906. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: values added from words above the numbers and from the context; the latter count as holes.

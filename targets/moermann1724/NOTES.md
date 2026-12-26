@@ -1,6 +1,6 @@
 # Vienna, June to December 1724 (BayHStA, Gesandtschaft Wien 147): the Cifuentes affair in the key of `mirandola1723`, four whole drafts read in part
 
-Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). Four drafts are whole: 10 June 1724 (314 cipher words, 0.891 sure), 23 September (95, 0.947), 18 November (39, 0.897) and 9 December (32, 0.812). None reaches the 95% we ask for. The Elector's rescript of 13 June (image 128) has three cipher words, all sure.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. Four drafts are whole: 10 June 1724 (314 cipher words, 0.891 sure), 23 September (95, 0.947), 18 November (39, 0.897) and 9 December (32, 0.812). None reaches the 95% we ask for. The Elector's rescript of 13 June (image 128) has three cipher words, all sure.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
@@ -149,7 +149,7 @@ Taken from the lists of settled places under `verification/`; the key was known 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [x] clear-pages: none on the images used; the rest of the volume seen only in part, on small images. Clear text for this code came from other volumes (Wien 138, 152, 153, 154, 156).
+- [ ] clear-pages: not finished, the volume was seen only in part. none on the images used; the rest of the volume seen only in part, on small images. Clear text for this code came from other volumes (Wien 138, 152, 153, 154, 156).
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
 - [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. One search on the Cifuentes affair: nothing. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: two values added from the context.

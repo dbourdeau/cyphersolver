@@ -1,6 +1,6 @@
 # Vienna, 1719-1720 (BayHStA, Gesandtschaft Wien 136): two short cipher passages read with the key of `moermann1725`
 
-Status: in progress; **read in part**, and very short (4 of 6 cipher words sure, so under the 80% of the "open avenues" tier; named on the [page on this code](https://cyphersolver.com/moermann1726.html)): 32 cipher numbers on three images, 16 of them with the words written above at the time. The frozen key of `moermann1725` fits. It gives "{England} and Hanover" in a draft of November 1719 and "the offered alliance" in a draft of June 1720. The second was **already known in clear** from the rescript it answers.
+Status: in progress; **read in part**, and very short (4 of 6 cipher words sure, so under the 80% of the "open avenues" tier): 32 cipher numbers on three images, 16 of them with the words written above at the time. The frozen key of `moermann1725` fits. It gives "{England} and Hanover" in a draft of November 1719 and "the offered alliance" in a draft of June 1720. The second was **already known in clear** from the rescript it answers.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `moermann1725` (PR #3965), and through it on `moermann1720b` (PR #3960) and `mirandola1723` (PR #3366). `moermann1720` (PR #3790) holds the neighbouring volume, Wien 137.
 

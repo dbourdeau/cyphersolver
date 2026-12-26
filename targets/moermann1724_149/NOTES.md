@@ -1,6 +1,6 @@
 # Vienna, December 1723 and January 1724 (BayHStA, Gesandtschaft Wien 149): the Prince of Lorraine and the Emperor's daughter, in the key of `mirandola1723`, two drafts read in part
 
-Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). Two whole drafts, 186 cipher words: 154 sure, 15 probable, 15 supplied, 2 open.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. Two whole drafts, 186 cipher words: 154 sure, 15 probable, 15 supplied, 2 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
@@ -99,7 +99,7 @@ Taken from the lists of settled places under `verification/`; the key was known 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [x] clear-pages: the clear draft of 18 December 1723 agrees; the rest of the volume seen only in part, on small images.
+- [ ] clear-pages: not finished, the volume was seen only in part. the clear draft of 18 December 1723 agrees; the rest of the volume seen only in part, on small images.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
 - [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Nothing in print was found on these two drafts. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: three values added from the context.

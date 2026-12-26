@@ -1,6 +1,6 @@
 # Vienna, January-March 1720 and June 1725 (BayHStA, Gesandtschaft Wien 138, 151 and 152): the key of `mirandola1723` tested on syllables written at the time, completed from them, and used on three letters without them
 
-Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). The key published in `targets/mirandola1723` (PR #3366), unchanged, gives the syllable written above the number at the time in **888 of 909 places** (0.976). These syllables add 75 numbers and correct 3. The key so completed was then tested on rescripts of autumn 1725 with syllables (Wien 152): **368 of 388** (0.948). Three drafts of 2, 6 and 9 March 1720, which have no syllables above the numbers, are then read in part: 282 of 344 cipher words are sure, 55 rest on a value given from the context, 7 are supplied or corrected.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key published in `targets/mirandola1723` (PR #3366), unchanged, gives the syllable written above the number at the time in **888 of 909 places** (0.976). These syllables add 75 numbers and correct 3. The key so completed was then tested on rescripts of autumn 1725 with syllables (Wien 152): **368 of 388** (0.948). Three drafts of 2, 6 and 9 March 1720, which have no syllables above the numbers, are then read in part: 282 of 344 cipher words are sure, 55 rest on a value given from the context, 7 are supplied or corrected.
 
 Contributed by Brice Dudout, with Claude agents. The key of #3366 is his work with Claude agents too. No person has checked the copies against the images.
 
@@ -110,7 +110,7 @@ Searched: this repository, its catalogue and leads, pull requests and issues, op
 ## Escalation
 
 - [x] siblings: same code as `mirandola1723` (1723) and, in open pull requests, `moermann1723` and `moermann1720`.
-- [x] clear-pages: syllables of the time on images 008-010, 015-022, 045-047 and 103-104 of Wien 138 and on five of Wien 152, all copied twice.
+- [ ] clear-pages: not finished, the volume was seen only in part. syllables of the time on images 008-010, 015-022, 045-047 and 103-104 of Wien 138 and on five of Wien 152, all copied twice.
 - [x] known-keys: `mirandola1723` fits; `moermann1698` and Madrid 1698 do not.
 - [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. For 1720 nothing in print was found. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: from the syllables, tested on two images kept out and on Wien 152.
