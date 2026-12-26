@@ -438,3 +438,14 @@ Native-resolution IIIF crops were checked for the three Forni letters and the tw
 - **Ottonelli 1647:** the underlined `176` remains unidentified. The three `37` groups may delimit phrases, but no value or secure punctuation function is assigned. The Naples setting and Modena's 1647 turn from Spain to France supply context, not proof that `176` means France or Masaniello.
 
 The Naples inventory at `https://asmo.cultura.gov.it/fileadmin/risorse/strumenti_di_corredo/ASE_Cancelleria_ambasciatori_napoli.pdf` could not be reached from this environment (connection failure). Capasso's *La casa e la famiglia di Masaniello* confirms Ottonelli's Naples reporting in July 1647 but gives no matching negotiation or payment. Laura Turchi's abstract on the 1647 turn to France was also checked. These sources do not identify `176`.
+
+## 25 Dec 2026: proposals of issue #3945 (Forni and Ottonelli), not yet adopted
+
+Vincent Johansson (OrjanLax345), with Google Gemini, looked again at enlarged crops of the leaves. The review ran the script but did not compare anything with the scans. Keys, counts and classes are unchanged.
+
+- **c. 54r (Forni, 1634), `dimorato`:** proposed *dicifrato*. The clear line above is read *ed'io stesso ho di Cifratto la sua lettera*: Forni says that he deciphered the letter himself. This makes good sense. The signs give *dizirato*, so one syllable would be missing in the cipher.
+- **c. 54r, other places:** *sarei*, *discorssi*, *per servirla*; in the clear part *assicurare*. *Curequi* would be the duke of Créquy, French ambassador in Rome until July 1634.
+- **c. 53r:** *dovete* for `diuete`.
+- **Ottonelli 1642, line A3:** *che* (23 31 10) for a doubtful sign. This would make 20 of 35 words instead of 19.
+- **Ottonelli, nulls:** 37, 38, 39, 40 and 48 stand mostly at the ends of cipher runs and may be nulls. The probabilities given in the issue were worked out after the pattern was seen.
+- `176` and `51` stay open.

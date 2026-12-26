@@ -5,7 +5,7 @@ Catalogue 5517, 5518, 5519.
 Stockholm, Riksarkivet, *Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne,
 Halland och Blekinge*, SE/RA/1134/12/1/9 (image series R0003391, public domain mark; manifest
 `https://lbiiif.riksarkivet.se/arkis!R0003391/manifest`). Göran Sperling, commandant of Malmö, to Charles XI with the army.
-Three letters with short numerical cipher passages, all bare:
+Three letters with short numerical cipher passages, all bare (six more were added on 25 Dec 2026; see the last section):
 
 | catalogue | date | images | cipher tokens (counted here) |
 |---|---|---|---|
@@ -161,3 +161,38 @@ From his file, settled between his two readers; all seven checked on the image h
 Viktor Kvant (Precatio), with AI agents (Google Gemini, his own Python scripts): transcription, the key and its match with
 Bonde's table, the decode, readings and translations. Malcolm McBratney's Bonde key (`bonde1676`) is the independent check of
 the shift.
+
+## 25 Dec 2026: six more letters, 8 July to 21 August 1678 (R0003391), key unchanged
+
+Images saved by hand from the Riksarkivet site by Andrew Beling; none is filed here. Work by AI agents (Claude Opus) for Andrew
+Beling (ajbeling). Two transcriptions were made without sight of each other or of any decode; differences were settled by the shape
+of the figures, and the settled text and the key were hashed before the key was applied. Another agent then divided and counted the
+words again from the numbers, the key and the images, without seeing our count; we took over its word division. No person has checked
+the numbers.
+
+| letter | leaves read | groups | cipher words | key alone | + chancery's words | other copy |
+|---|---|---|---|---|---|---|
+| 8 July 1678 | R0003391 00009R-00010L, "Doublet" | 174 | 40 | 36 | 40 | 00011R-00012L, no words above; the same numbers, with the same two slips |
+| 10 July 1678 | R0003391 00010R-00011L | 217 | 41 | 34 | 40 | 00012R-00013L (doublet), no words above; same numbers but one, 85 for 86 in the word att |
+| 17 July 1678 | R0003391 00019L | 72 | 16 | 16 | 16 | 00019R-00020L (doublet), no words above; same numbers |
+| 12 August 1678 | R0003391 00031R-00032L, no words above | 118 | 23 | 23 | 23 | 00030R-00031L, with the chancery's words above; five slips there are right here |
+| 14 August 1678 | R0003391 00032R-00033L, cipher on 00032R | 54 | 10 | 10 | 10 | none seen |
+| 21 August 1678 | R0003391 00042R-00043L, cipher on 00043L | 58 | 9 | 9 | 9 | none seen |
+
+- **Who read them before:** the chancery, in 1678. Viktor Kvant's agents transcribed the glossed 00019L of 17 July
+  (`contributor_kvant/r29_2026-12-09/`), used here to check the key but not filed as a letter. For the others we know of no
+  transcription.
+- **8 July:** both copies have the same two slips, 8 (*f*) for 6 (*h*) in *hindra* and 13 (*p*) for an *o* in *boskap*. On 00009R the
+  chancery wrote the passage out in the left margin: "at hindra oss i wårt höslagh och lura på wår boskap". So both words are read.
+- **10 July and its correction:** the chancery could not read 156 130 122 107 71 164 146 189 177 and noted "NB är orätt satt i Chiffror".
+  On 17 July Sperling answers in clear (00019R): "i stellet för 122 skulle wara 126 och för 71. 61", and in one place 6 is not
+  the letter but the number six. With that the key gives *een präs*, then 189 and 177, which it does not have: *een präst*, "a
+  priest", by the sense only, and counted as open. The figures 6 and 3 ("6 månader", "3 månader") are followed by a colon.
+- **189** stands here after *präs* and before 177. In catalogue 5518 it stands before 207 and "2000 tunnor miöl". Not settled.
+- **12 August:** the copy 00030R has 18 for 28, 57 for 51 and 157 for 151; 00031L leaves out an 85 and has 155 for the last 105. The
+  bare copy is right in each place. The chancery's words confirm *Sven Erlandsson*.
+- **14 August:** the cipher is on the first page only, and is read in full. The end (00033L) is in clear and is not copied here.
+- **The doublet of 10 July** (00012R-00013L) has the slips of *utgå*, *och* and *knapt* too, so they were in Sperling's draft. In *att* it has the
+  right 85 where 00011L has 86.
+- **An address leaf** (00042L) shows under the paper edge a scrap of another cipher letter in this key: 21 61 11(7?) / 116 136 131, with
+  "ingen" written between the lines. Not enough to place it.

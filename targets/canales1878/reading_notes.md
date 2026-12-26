@@ -32,7 +32,7 @@ left out of the first transcription as a struck figure, is not struck; it ends *
 Notes. In this hand the figure 5 is written like an S. *pasarán mañana su convinaciones* has one a only, so the *a* before
 *su* is supplied. *un golpe* is 4 28 20 1 45 59 9 ("upgolze"); the next run 2 33 13 ("oti") is not read. 64 5 7 before
 *operación* is not read: 64 is confirmed as written and is outside the table. *listos* is 45 3 22 55 2 54 ("lojtos").
-*Convinaciones* is the spelling of the cipher. No 7 was read as 4 here.
+Since 25 Dec 2026 the run is read *su convinación es* (FRUS 1878: "their plan is"; issue #4057), so no *a* is supplied, and 64 5 7 is given as probable *a la* (6 45 7; FRUS: "in the operation"). *Convinación* is the spelling of the cipher. No 7 was read as 4 here.
 
 ## S29
 

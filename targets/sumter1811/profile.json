@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "sumter1811",
+ "title": "Jefferson's Code No. 14: Thomas Sumter Jr., Rio de Janeiro, to Joel R. Poinsett, Buenos Aires, 15 April 1811 (not in the catalogue)",
+ "documents": [
+  {
+   "id": "sumter15apr1811",
+   "read": "read in part",
+   "shelfmark": "NARA RG 59, Despatches from US Ministers to Brazil, M121 roll 2, frames 0203R-0210L",
+   "date": "15 April 1811",
+   "year": 1811,
+   "country": "Brazil",
+   "route": "Thomas Sumter Jr. (Rio de Janeiro) to Joel R. Poinsett (Buenos Aires)",
+   "language": "English",
+   "pages": "unknown",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 235,
+    "distinct": 163,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/188313925",
+    "notes": "By the contributor with Anthropic Claude; two copies, 231 of 235 alike at first sight. Frame 0204 compared in the review."
+   },
+   "places": {
+    "from": "Rio de Janeiro",
+    "to": "Buenos Aires"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "List of about 1,600 numbers for words, syllables and marks in mixed order (Jefferson's Code No. 14).",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "distinct_symbols": 163
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Not found in print or in the project (Manning 1925, Stille 1888, calendar of the Poinsett papers searched by the contributor; web search in the review)."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (decode.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: code identified as Code No. 14, 702 values collected from letters with a clerk's words over the numbers, letter transcribed and decoded (issue #4040).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: decoded again by script with the clerk's values only (143 of 164 words whole), one frame of the letter and one of the key pages compared.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Copy of the eleven unread numbers of 5 June 1811 by another AI model (Gemini Neon), reported by warrofua in issue #4089: same numbers, but 939 for 339 at the end. The two notes on the frame were looked at again in the review; the lower one is signed \"D Bt\".",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 235,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The code was matched with other letters in which a clerk or secretary wrote the words over the numbers (Sumter 1810-13, Poinsett 1811, Humphreys 1793-94).",
+  "key_evidence": "Connected English that joins the clear text of the letter.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: letter and key pages found, code identified, letter transcribed and decoded (issue #4040).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4040"
+   },
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: the end of Poinsett's note of 5 June 1811, given up in 1811, read as 'of [their] agent Saratea, some ...' (issue #4089; not counted in the share).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4089"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1793-1813",
+    "note": "Clerks and secretaries: words over the numbers in other letters.",
+    "source": "NARA M121 rolls 2 and 3, M43 rolls 2 and 3"
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.872,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "143 of 164 cipher words whole with the values of grade clerk in key.tsv (decode.py); values from the sense, open numbers and the cut number are holes.",
+  "gaps": [
+   {
+    "item": "21 words with a value from the sense only, an open number, or a cut number (list in NOTES.md)",
+    "blocker": "open-codes",
+    "detail": "No clerk's word found for these numbers yet."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "sumter15apr1811",
+    "label": "Thomas Sumter Jr. to Joel R. Poinsett, Rio de Janeiro, 15 April 1811, the coded parts",
+    "summary": "Sumter advises Poinsett to win over General Elio, doubts the certificate given to the ship Tulip, and warns Poinsett to take care of his person and to write in cipher.",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 164,
+    "holes": 21,
+    "read_share": 0.872,
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "note": "The holes are values from the sense, open numbers and one number cut at the page edge.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4040 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected English that joins the clear text; a few words are guesses and are marked."
+    }
+   }
+  ]
+ }
+}

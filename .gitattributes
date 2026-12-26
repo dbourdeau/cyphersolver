@@ -1,3 +1,6 @@
+# frozen test files have recorded SHA-256 sums: check them out byte for byte, so Windows does not turn LF into CRLF
+# (the site build stops on such a mismatch in delastelle1893); later rules for one folder still win
+**/frozen/** -text
 
 # bosch1622: the hashed gloss table has rows ending in a tab
 targets/bosch1622/H-bosch/releve-gloses.tsv whitespace=-blank-at-eol
@@ -268,6 +271,10 @@ targets/carleton1782/carleton_1782-09-25/preclear/* -text
 targets/carleton1782/carleton_1782-09-25/preclear/evidence/* -text
 targets/carleton1782/clinton_1779-10-22/p121/* -text
 targets/carleton1782/followup_2026-11-14/structure_test/* -text
+targets/carlos1924/* -text
+targets/carlos1924/scripts/* -text
+targets/carlos1924/texts/* -text
+targets/carlos1924/verification/* -text
 targets/carpi1515/verification/r1_2026-11-28/* -text
 targets/carpi1515/verification/r1_2026-11-28/scripts/* -text
 targets/carpi1515/verification/r2_2026-11-28/* -text
@@ -415,6 +422,10 @@ targets/duben1764/dudout/system_a/validation/controls/* -text
 targets/duben1764/sysA_1616/blind_digit_sheet_1711/* -text
 targets/duhart1921/* -text
 targets/duhart1926/* -text
+targets/duhart1926/letter_1926-10-13/* -text
+targets/duhart1926/letter_1926-10-13/scripts/* -text
+targets/duhart1926/letter_1926-10-13/texts/* -text
+targets/duhart1926/letter_1926-10-13/verification/* -text
 targets/duhart1926/scripts/* -text
 targets/duhart1926/texts/* -text
 targets/duhart1926/verification/* -text
@@ -422,6 +433,7 @@ targets/duhart1926/verification/cross_letter/* -text
 targets/duhart1926/verification/round1/* -text
 targets/dumaurier1615/verification/avenants/* -text
 targets/dumaurier1615/verification/measure-B/* -text
+targets/duron1911/siblings/luque1354/* -text
 targets/eaglepass1917/* -text
 targets/eaglepass1917/review/* -text
 targets/eaglepass1917/work/* -text
@@ -447,6 +459,10 @@ targets/eckert1862/addition_2026-12-23/lecture/* -text
 targets/eckert1862/addition_2026-12-23/lecture/pour_lecteur2/* -text
 targets/eckert1862/addition_2026-12-23/outils/* -text
 targets/elpaso1928/* -text
+targets/elpaso1928/letter_1928-11-28/* -text
+targets/elpaso1928/letter_1928-11-28/scripts/* -text
+targets/elpaso1928/letter_1928-11-28/texts/* -text
+targets/elpaso1928/letter_1928-11-28/verification/* -text
 targets/elpaso1928/scripts/* -text
 targets/elpaso1928/texts/* -text
 targets/elphin1921/work/* -text
@@ -468,6 +484,7 @@ targets/ericsberg289-1674/measurement_E/sortie/* -text
 targets/ericsberg289-1674/measurement_P112_inconclusive/* -text
 targets/ericsberg289-1674/measurement_P112_inconclusive/inputs/* -text
 targets/ericsberg289-1674/measurement_P112_inconclusive/sortie/* -text
+targets/escobar1928/verification/* -text
 targets/escudero1891/* -text
 targets/exiles1736/verification_kubafracek/* -text
 targets/falces1680/verification/* -text
@@ -526,6 +543,7 @@ targets/fuentes1605/v5/transcriptions/* -text
 targets/funck_perman1711/verification/* -text
 targets/garciaguerra1871/verification/11477/* -text
 targets/garciaguerra1871/verification/scripts/* -text
+targets/genova1418/* -text
 targets/gerlach1252/* -text
 targets/gerlach1252/dudout/p188-207/plate-0312/* -text
 targets/gerlach1252/dudout/p188-207/plate-0312/scripts/* -text
@@ -843,6 +861,10 @@ targets/mazfouquet1652/measure/* -text
 targets/mazfouquet1652/verification_kubafracek/* -text
 targets/medici1460_2353/verification/* -text
 targets/medici_2310/verification/* -text
+targets/mendez1926/letters_1926_more/* -text
+targets/mendez1926/letters_1926_more/scripts/* -text
+targets/mendez1926/letters_1926_more/texts/* -text
+targets/mendez1926/letters_1926_more/verification/* -text
 targets/mendoza1549/dudout/sign_check_2311/* -text
 targets/mendoza1549/dudout/sign_check_2511/* -text
 targets/menzel1633/validation/* -text
@@ -878,6 +900,10 @@ targets/mina1922/ariza_letters/verification/* -text
 targets/mina1922/ariza_letters/verification/period_clear/* -text
 targets/mina1922/ariza_letters/verification/round1/* -text
 targets/mina1922/ariza_letters/verification/second_copy/* -text
+targets/mina1922/espinosa_letters_1924-1925/* -text
+targets/mina1922/espinosa_letters_1924-1925/scripts/* -text
+targets/mina1922/espinosa_letters_1924-1925/texts/* -text
+targets/mina1922/espinosa_letters_1924-1925/verification/* -text
 targets/moderados1856/gel/* -text
 targets/moderados1856/verification/* -text
 targets/moderados1856/verification/tools/* -text
@@ -976,6 +1002,10 @@ targets/pacheco1879/verification/* -text
 targets/pacheco1879/verification/scripts/* -text
 targets/pacheco1879/verification/transcriptions/* -text
 targets/pacheco1926/* -text
+targets/pacheco1926/flowers_letters_1926/* -text
+targets/pacheco1926/flowers_letters_1926/scripts/* -text
+targets/pacheco1926/flowers_letters_1926/texts/* -text
+targets/pacheco1926/flowers_letters_1926/verification/* -text
 targets/pacheco1926/scripts/* -text
 targets/pacheco1926/texts/* -text
 targets/pacheco1926/verification/* -text
@@ -1050,6 +1080,10 @@ targets/ronquillo1675b/key/* -text
 targets/rosamonde1915/dudout/00304/plates-3011-0112/* -text
 targets/rosamonde1915/dudout/1915-0212/* -text
 targets/rosamonde1915/dudout/1915-0212/lettres-0212/* -text
+targets/rosas1927/* -text
+targets/rosas1927/scripts/* -text
+targets/rosas1927/texts/* -text
+targets/rosas1927/verification/* -text
 targets/ross1570/validation/transcription/* -text
 targets/ross1570/validation/v1-failed/* -text
 targets/ross1570/validation/v2-not-measured/* -text
@@ -1057,6 +1091,8 @@ targets/ross1570/validation/v3/* -text
 targets/rossi1537/dudout/* -text
 targets/rossi1537/dudout/sign_check_2511/* -text
 targets/rossia1920no367/verification/* -text
+targets/rudenschold1792/transcription/* -text
+targets/rudenschold1792/verification/* -text
 targets/ruggieri1543/verification/* -text
 targets/rupert/carte194/* -text
 targets/rupert/carte194/texts/* -text
@@ -1078,11 +1114,18 @@ targets/sanguszkowna1790/test/* -text
 targets/sapieha1733/protocol/* -text
 targets/sapieha1733/verification/* -text
 targets/seavell1923/* -text
+targets/seavell1923/letters_1924-1926/* -text
+targets/seavell1923/letters_1924-1926/scripts/* -text
+targets/seavell1923/letters_1924-1926/texts/* -text
+targets/seavell1923/letters_1924-1926/verification/* -text
 targets/seavell1923/scripts/* -text
 targets/seavell1923/texts/* -text
 targets/seavell1923/verification/* -text
 targets/seavell1923/verification/round1/* -text
 targets/servin1923/* -text
+targets/servin1923/letters_1924-1927/* -text
+targets/servin1923/letters_1924-1927/texts/* -text
+targets/servin1923/letters_1924-1927/verification/* -text
 targets/servin1923/scripts/* -text
 targets/servin1923/texts/* -text
 targets/servin1923/verification/* -text
@@ -1384,3 +1427,12 @@ targets/moermann1698/verification/** -text -whitespace
 
 # normann1801no3: protocol, copies, clears, tables and program kept as hashed
 targets/normann1801no3/verification/** -text -whitespace
+
+# torring1720: protocols, hashes, blind copies and programs kept as hashed
+targets/torring1720/verification/** -text -whitespace
+
+# torring1722: protocol, hashes, blind copies and programs kept as hashed
+targets/torring1722/verification/** -text -whitespace
+
+# genova1418: hashed protocol, copies, programs and results stay as hashed
+targets/genova1418/** -text -whitespace

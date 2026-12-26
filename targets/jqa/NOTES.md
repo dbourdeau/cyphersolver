@@ -6,7 +6,7 @@ Page split, 14 Oct 2026 (one key, one entry): this entry was shown on the combin
 pages: this one is `docs/jqa.html`; Erving's letter, a different cipher with its own page, is `docs/erving1807.html`
 (folder `../erving1807/`). `legation.html` is a stub pointing to both.
 
-Status: read in part (24 Oct 2026; kept on 14 Nov 2026, see "Integration check" and "Image check of the seven one-digit groups": remainder 164 of 177 words, 0.927; nine lines 97 of 100, 0.970; 17 Dec 2026: 570 on rem88 l.11 read as 500, *was*, after issue #2016: remainder 165 of 177, 0.932, still read in part). The paragraph below is the group count of 22 Sept 2026 (third pass). No. 88, measured with `measure.py`: **380 of 390 code groups read as sense
+Status: read in part, open avenues (since 26 Dec 2026: the blind check of 85 numbers in No. 29 is still to come; over the six counted passages 1,025 of 1,144 words, 0.896; read in part since 24 Oct 2026; kept on 14 Nov 2026, see "Integration check" and "Image check of the seven one-digit groups": remainder 164 of 177 words, 0.927; nine lines 97 of 100, 0.970; 17 Dec 2026: 570 on rem88 l.11 read as 500, *was*, after issue #2016: remainder 165 of 177, 0.932, still read in part). The paragraph below is the group count of 22 Sept 2026 (third pass). No. 88, measured with `measure.py`: **380 of 390 code groups read as sense
 (0.974)**; the nine lines Ford left out 133/133 (1.000), the remainder 247/257 (0.961). 382/390 groups have a value;
 362/390 (0.928) without the grade-I values. Still open: 7 groups cut by the microfilm gutter (needs the original)
 and 3 single code groups (1508, 1185, 570; 570 read as 500 on 17 Dec 2026, see "570 read as 500" below, so two remain).
@@ -436,8 +436,8 @@ the clerk files or the readings of No. 88.
 0155. Seven have coded passages. Six can be paired with an independent plaintext: No. 21 with Ford 3:469, and Nos. 23,
 24, 25, 27 and 28 with the decipherments made in the Department and filed with them (frames 156-159, 169-172,
 178-179, 184). No 1810 material went into `code_table.tsv`, so these 22 passages, 3,083 groups, are a held-out test of
-it. No. 29 (19/31 Oct 1810, frames 185R-189L) has no decipherment. It is not scored and not read here; its two
-transcriptions are used only to measure how far blind readers agree.
+it. No. 29 (19/31 Oct 1810, frames 185R-189L) has no decipherment. It is not scored in this test (read in part since 26 Dec 2026, section below); its two
+transcriptions are used here only to measure how far blind readers agree.
 
 **In print.** Ford vol. 3 prints Nos. 21, 23 and 24 with their coded passages in clear and in italics (3:469,
 3:486-496, 3:503-507), and No. 22, which has no code. The 1980 documentary volume *The United States and Russia: The
@@ -485,10 +485,9 @@ Most of the differences are 0/6/8, 3/8 and 5/0. Scored on its blind second trans
 words (`heldout_no24_second.txt`). So much of the shortfall is our reading of the film, not the table. Nos. 23 and 25
 have one transcription, and Nos. 27 and 28 one made after the witness had been read. No. 28-A is largely washed out.
 
-**No. 29 is not read here.** A decode of No. 29 with the key sheet alone, and sentences a model wrote from it, were
-made on 22 Nov 2026. With no witness and no person's check they are not a reading this folder records, and they are
-left out of it (working files kept locally). `PLAN.md` and `PLAN2.md` mention them; the plans are left unchanged so that
-their hashes hold.
+**No. 29 was not read in this test.** A decode of No. 29 with the key sheet alone, and sentences a model wrote from it, were
+made on 22 Nov 2026 and left out of this folder on 23 Nov, for want of a witness. `PLAN.md` and `PLAN2.md` mention them; the plans
+are unchanged so that their hashes hold. A fuller reading was filed on 26 Dec 2026: see "Dispatch No. 29, 19/31 October 1810" below.
 
 **Two single values met in passing** (alignment output, not checked on the film):
 - 570, which the table has as *tol* (H, 11x) and which No. 88 writes where *was* is wanted, aligns with *was* in No. 25-A
@@ -562,6 +561,34 @@ the middle stroke could be a 7's top bar, though both judge a 7 less likely. The
 likely our misreading, but the frame does not exclude 570. It gives no clear second example of 570 for *was*, and the
 open 570 in No. 88 is unaffected.
 
+## Dispatch No. 29, 19/31 October 1810 (issue #4123, 26 Dec 2026)
+
+Joshua Farrow, with Claude; earlier partial reading by Andrew Beling, with AI agents (22 Nov 2026, PR #904). Files: `no29.txt`,
+`texts/no29_decryption.md`, `texts/no29_reading.md`. NARA M35 reel 2, frames 0185 right, 0186 left, 0188, 0189 left.
+
+**What it says.** France had pressed Russia since February to shut out American ships, or at least colonial goods. A ban on refined
+sugar was proposed in the Council in April, with Count Romanzoff's support, and rejected by all the others. The Emperor and Romanzoff
+refused the French demand; that is what Romanzoff meant when he called the Russian attachment to the United States "obstinate".
+
+**Key.** The State Department's code sheet (WE028) as transcribed by Andrew Beling, unchanged.
+
+**Count.** 1,168 numbers, 772 words in code. 744 words carry no mark (0.964), 22 are doubtful, 6 rest on a slip of the writer. At 85
+numbers both blind copies of November agree with each other against the number now given. The contributor chose there with the key
+known; 65 words without another mark rest on one of these numbers. They are holes until the blind check: **679 of 772, 0.880, read in part**.
+
+**What the maintainers checked (an AI agent, not a person).** All 1,168 numbers looked up again on the sheet by script: every value is the
+sheet's, apart from the marked slips and one doubtful number (30, 188 line 9). The counts above were made again by script. Lines 1 to 17
+of frame 0189 were read against the film and agree; the eight-or-zero places cannot all be settled by eye. Ford and the frame of No. 27 were not opened again.
+
+**Outside support, by the contributor.** Content, not wording: No. 27 of 12 October (frame 0178, "obstinate - more obstinate than you are aware of")
+for A and F; No. 19 of 3 August (Ford 3:464-465) for E; No. 23 of 5 September (Ford 3:494) for F; No. 33 of 1 December (Ford 3:547).
+B, C and D have no witness.
+
+**In print.** Not found by the contributor (Ford vol. 3; the 1980 documentary volume and Crosby 1965 by search; Internet Archive and
+HathiTrust full text). Not seen: Adams's letterbook at the Massachusetts Historical Society.
+
+**Still to come.** Andrew Beling offered (PR #904, 26 Dec 2026) to have the 85 places read by an agent that has seen neither the key nor the reading.
+
 ## Codes 251 and 257 corrected (1 Dec 2026)
 
 Decision by Daniel Bourdeau, 1 Dec 2026, on Andrew Beling's proposal (morris1813 PR #200; `../morris1813/NOTES.md`,
@@ -629,6 +656,9 @@ The image check of 22 Sept 2026 ("570 confirmed", Escalation) is superseded for 
 - no85_foot l.1 23x (exten-), l.2 89x (the lo..), cut by the gutter - blocker: needs-physical-access (21 Nov 2026)
 - no85_foot l.3 49 (United States on the sheet, Sweden 39 wanted) and 1501 (A on the sheet, 'be' wanted) - blocker: needs-physical-access; the numbers are clear on the duplicate (21 Nov 2026)
 - no51 closing cipher (frame 0085, the line and a half Ford left undeciphered): the end of line 1 after 221 and of line 2 after 12.. lost in the dark right edge; 73/78 and 1318/1310 disputed - blocker: illegible; [section below](#dispatch-no-51-26-may-1811), PR #1860 (11 Dec 2026)
+- no29, 65 words on the 85 numbers where both blind copies of November 2026 agree against the number given - blocker: workable; the blind check offered by Andrew Beling settles them (26 Dec 2026)
+- no29, 22 doubtful words on blotted, faint or gutter-cut numbers (among them account, attachment, exclusion, stuffs, cocoa) - blocker: illegible; the letterbook copy (MHS) is not online (26 Dec 2026)
+- no29, 6 words on numbers taken as the writer's slips (784, 289, 1435, 1501, 1588, 1535) - blocker: needs-physical-access; only the letterbook copy could show what was meant (26 Dec 2026)
 
 ## Escalation
 

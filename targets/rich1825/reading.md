@@ -1,0 +1,10 @@
+# Reading: the coded leaf on the revolt of General Bessières, Madrid, August 1825
+#
+# Capitals, most stops and the 's after Ferdinand are the reader's. [..] = not read (70 with a lozenge: "necessary" on the sheet, no sense here). The pieces mar-shall and assembly-ed are given as marshal and assembled, St Iago is the form of the leaf. The lines in double brackets are the same for the checker, one word per cipher word.
+
+George Bessieres, a violent partisan chief in the Royal cause during the Constitution, and for his services to the King made marshal de camp, has raised the standard of rebellion and retired with part of the regiment of cavalry of St Iago which was quartered at Getafe, a few leagues from this, toward Aragon. It is said with an understanding with the party headed by the priests, who, discontented with Ferdinand['s] lenient [..], wish to dethrone him and place his more devout brother Charles on the throne, and thus attain their darling object of re-establishing the Inquisition in all its terrors. It is said that troops are joining him from other places and even from hence. The Council of Castille have assembled and have requested the King to return to Madrid.
+
+Addition. The newspaper herewith appeared after the cypher was made and the copy sent to Liverpool put into the post.
+
+⟦george bessieres a violent partisan chief in the royal cause during the constitution and for his services to the king made marshall de camp has raised the standard of rebellion and retired with part of the regiment of cavalry of st iago which was quartered at getafe a few leagues from this toward aragon it is said with an understanding with the party headed by the priests who discontented with ferdinand lenient # wish to dethrone him and place his more devout brother charles on the throne and thus attain their darling object of reestablishing the inquisition in all its terrors it is said that troops are joining him from other places and even from hence the council of castille have assemblyed and have requested the king to return to madrid⟧
+⟦the newspaper herewith appeared after the cypher was made and the copy sent to liverpool put into the post⟧

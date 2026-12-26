@@ -1,0 +1,5 @@
+# 21 November 1917, XI/481.5/34, part 1, PDF p. 225
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling in cipher as sent.
+
+Suplícole ver de mi parte al Corl. Gabriel Ruelas y preguntarle si obtuvo contestación al mensaje que puso en nombre de ⟦mi suegro⟧ a la Sría. de Hacienda avisando del ⟦ganado que para⟧ con⟦sumo lleva⟧ Piedras Negras, y en caso contrario ruego a Ud. ⟦cubrir el importe de un⟧ nuevo telegrama en el que, haciéndose referencia al anterior, se diga a Hacienda que no habiendo recibido contestación al primero y siendo muchas y crecidas las erogaciones que se han estado haciendo ⟦en el cuidado y atención del ganado en cuestión⟧, verificará su ⟦embarque y⟧ con⟦ducción a⟧ Piedras Negras, en cuyo lugar dará aviso a la Aduana ⟦y a⟧ {las} ⟦autoridades municipales⟧ para demostrar que lo destina⟦rá al abasto público⟧; recomiéndole que esta gestión se haga hoy mismo y que el mensaje relativo se suscriba a nombre ⟦de mi padre⟧, dándome aviso de haberlo efectuado para comunicárselo al interesado. Afectuosamente. El Coronel Jefe de E. M.

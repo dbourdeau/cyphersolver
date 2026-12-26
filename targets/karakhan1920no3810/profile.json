@@ -1,0 +1,214 @@
+{
+ "schema_version": 1,
+ "target": "karakhan1920no3810",
+ "title": "Lev Karakhan to Viktor Kopp, SALAMBO radiogram no. 3810, 28 November 1920 (catalogue 6673)",
+ "documents": [
+  {
+   "id": "6673",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 5, PDF pp. 76-77 (Toruń file 3025), original no. 3810",
+   "date": "28 November 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Lev Karakhan, Moscow → Viktor Kopp, Berlin",
+   "places": {
+    "from": "Moscow",
+    "to": "Berlin"
+   },
+   "language": "Russian in Latin transliteration, with a German paragraph",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 349,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=76",
+    "image_quality": "fair",
+    "notes": "Transcribed by the contributor with an AI model; not compared with the scan by the review. 349 letters for 363 cells; the places of the 15 lost letters are fitted."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of Latin-transliterated Russian (SALAMBO), width 26, 363 cells.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26",
+  "human_role": "minimumnz directed the work with AI models. No person has compared the letters with the scan or checked the reading.",
+  "models": [
+   "Claude Opus 5.6 (transcription, decoding, write-up)"
+  ],
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Contributor: no earlier reading found; printed Politburo papers and Lenin's collected works not checked. Review: repository only."
+  },
+  "attack": "sibling key",
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "tools": [
+   "Contributor's own scripts (not seen by the review)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Contributor: 349 letters transcribed from the page images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "what": "Column order of kopp1920no627 (same key number 50) applied unchanged; the lost letters placed by fitting.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: losses fitted on rows 1-7 only; rows 8-14 score -0.073 against -1.167 for the best of 40 random orders. Longest common run 314 letters against 189 for the best of 200 random orders.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Russian and German text with uncertain words marked, and translation. A second AI reader without the reading recovered the Grzhebin, Narkompros, Berlin and Frauenabteilung passages, not the sentence about Lunacharsky.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: order equals kopp1920no627; the grid gives back 348 of 349 received letters, 312 agree with the text; 18 of 46 words whole. The contributor marked every restored letter.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The column order recovered by Andrew Beling for kopp1920no627 (key number 50) was applied unchanged; only the places of the lost letters were fitted.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.391304,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 18 of 46 words whole as received; transmitted stops and name markers not counted; 28 words with a lost or changed letter are holes.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control steps."
+  },
+  "credits": [
+   {
+    "who": "minimumnz",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "With Claude. Match of the key, reading and translation (issue #4049, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4049"
+   },
+   {
+    "who": "minimumnz",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "The 349 received letters.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4049"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-20",
+    "note": "The column order, recovered for kopp1920no627.",
+    "source": "targets/kopp1920no627/key.json"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-08",
+    "note": "Catalogue 6673."
+   }
+  ],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "28 words with a lost or changed letter",
+    "blocker": "workable",
+    "detail": "51 cells (15 lost, 36 different) to be compared with the scan."
+   },
+   {
+    "item": "Sentence about Lunacharsky; Iakubovich, Edda, ZK RKP",
+    "blocker": "workable",
+    "detail": "Rest on restored letters or on a guess; look for a second reception."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6673",
+    "label": "catalogue 6673",
+    "transcription": [
+     "ciphertext.txt",
+     "ciphertext_placed.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "Karakhan calls the publisher Grzhebin to Moscow on the order of a special commission of the Central Committee; a German paragraph for Clara Zetkin names a delegate to a women's conference.",
+    "cipher_words": 46,
+    "holes": 28,
+    "read_share": 0.391304,
+    "note": "Every word with a lost or changed letter is a hole; stops and name markers are not counted.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #4049 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The call of Grzhebin to Moscow, the relations between Narkompros and Gosizdat and the German paragraph can be followed as sentences in the grid. The sentence about Lunacharsky rests almost wholly on restored letters, and four names or abbreviations are uncertain; the translation marks them."
+    }
+   }
+  ],
+  "key_evidence": "The order is identical to the one recovered from kopp1920no627, another message with the same key number."
+ }
+}

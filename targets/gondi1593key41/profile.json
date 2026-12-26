@@ -1,0 +1,314 @@
+{
+ "schema_version": 1,
+ "target": "gondi1593key41",
+ "title": "The Duke of Retz (Albert de Gondi) to the Duke of Nevers, March, October and December 1593 (BnF fr. 3983 f. 178, fr. 3986 f. 189, fr. 3988 f. 79), Nevers key no. 41",
+ "documents": [
+  {
+   "id": "f178",
+   "read": "read in part",
+   "shelfmark": "BnF, MS Français 3983, no. 86, f. 178r (Gallica btv1b9059406b f310, address f311)",
+   "date": "24 March 1593",
+   "year": 1593,
+   "country": "France",
+   "route": "Desenzano -> Duke of Nevers",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "decipherment of the time between the lines",
+    "partial": false
+   },
+   "length": {
+    "tokens": 376,
+    "distinct": 47,
+    "unit": "mixed"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF openapi IIIF, full resolution",
+    "image_quality": "fair"
+   }
+  },
+  {
+   "id": "f189",
+   "read": "read in part",
+   "shelfmark": "BnF, MS Français 3986, no. 96, f. 189r (Gallica btv1b9060631k f375, address f376)",
+   "date": "21 October 1593",
+   "year": 1593,
+   "country": "France",
+   "route": "Solothurn -> Duke of Nevers",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "decipherment of the time between the lines",
+    "partial": false
+   },
+   "length": {
+    "tokens": 79,
+    "distinct": 29,
+    "unit": "mixed"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF openapi IIIF, full resolution",
+    "image_quality": "fair"
+   }
+  },
+  {
+   "id": "f79",
+   "read": "read in part",
+   "shelfmark": "BnF, MS Français 3988, f. 79r (Gallica btv1b9060634t f169)",
+   "date": "19 December 1593",
+   "year": 1593,
+   "country": "France",
+   "route": "Solothurn -> Duke of Nevers",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "decipherment of the time between the lines",
+    "partial": false
+   },
+   "length": {
+    "tokens": 88,
+    "distinct": 40,
+    "unit": "mixed"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF openapi IIIF, full resolution",
+    "image_quality": "fair"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Nevers cipher no. 41 (BnF fr. 3995 f. 76v): letters by 1 to 4 two-figure numbers each, eight nulls; the same numbers with a bar for persons, provinces and ranks, with two dots for common words.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 206,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true,
+   "count": 8
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment of the time between the lines of all three letters; the key sheet is BnF fr. 3995 f. 76v. Satoshi Tomokiyo (cryptiana.web.fc2.com/code/nevers.htm no. 41, league.htm) pairs the key with the three letters, without text",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "cleartext context"
+  ],
+  "attack": "key from archive",
+  "human_role": "Jakub Frackiewicz directed the work.",
+  "models": [
+   "Claude (Anthropic) through Claude Code"
+  ],
+  "tools": [
+   "decode.py",
+   "control.py"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Cipher of the three letters transcribed before the key sheet was opened (passes/blind_transcription.txt, hash in NOTES.md); the gloss between the lines was in view.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "what": "Key no. 41 transcribed once from BnF fr. 3995 f. 76v: 206 entries.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Key applied by decode.py and compared with the gloss of the time: 126 of 147 glossed words the same, 21 differ (slips of the writer, spelling, and one word, et against que).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: the sheet's key gives 61 of 76 spelled words in the period word list and 63 equal to the gloss; 5,000 shuffled keys give 13 and 1 at best.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Tomokiyo's pages, project files and one web search: no printed text found. The Memoires de Nevers (1665) could not be reached.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 541 tokens, 57 types, fr-1600-letters: reading -2.061 per letter, random keys -4.252, shuffled refit -2.778, annealer -2.314. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "fr-1600-letters",
+   "file": "validation.tsv",
+   "tokens": 541,
+   "types": 57,
+   "tokens_per_type": 9.49,
+   "score": -2.061,
+   "nulls": {},
+   "verdict": "pass",
+   "notes": "2 unread tokens left out; random keys -4.252, shuffled refit -2.778, annealer from random start -2.314"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Key no. 41 of the Nevers collection, a period sheet paired with these letters by Tomokiyo, transcribed here from BnF fr. 3995 f. 76v and applied by script; the gloss of the time agrees.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.852,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Cipher words given whole by the key sheet: 127 of 149 (f178 99 of 109, f189 8 of 16, f79 20 of 24). Not counted: words with a doubtful sign or a sign not on the sheet, 'dd', 'dmnde e ples' in f189, and nine words where the writer left out a letter and the reading supplies it (pusse, fass, resol, l; negtiation, d, lmbassade, draiz; dcy). The gloss of the time supports most of the 22.",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "notes": "The period decipherment and the key both existed; the work is a transcription, a reading and a translation.",
+  "gaps": [
+   {
+    "item": "f189 l. 26, sign 21 without gloss (the Pope, if barred)",
+    "blocker": "needs-physical-access",
+    "detail": "mark over the figure not certain on the microfilm copy"
+   },
+   {
+    "item": "f189, clear text: about ten working readings",
+    "blocker": "illegible",
+    "detail": "hard hand on a microfilm copy"
+   }
+  ],
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Transcription of the three letters and of the key sheet, reading and translation, with Claude (Anthropic) through Claude Code."
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Letters and key no. 41."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Nevers key no. 41, BnF fr. 3995 f. 76v, August 1591, and the decipherment between the lines of the letters."
+   },
+   {
+    "who": "tomokiyo",
+    "role": "identification",
+    "note": "Paired key no. 41 with the three letters.",
+    "source": "cryptiana nevers.htm, league.htm"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f178",
+    "label": "Duke of Retz to Nevers, Desenzano, 24 March 1593, BnF fr. 3983 f. 178",
+    "language": "fr",
+    "transcription": "transcription_f178.txt",
+    "decryption": "decryption_f178.txt",
+    "reading": "reading_f178.md",
+    "translation": "translation_f178.md",
+    "state": "read in part",
+    "cipher_words": 109,
+    "holes": 10,
+    "read_share": 0.908,
+    "reading_review": {"grade": "A", "by": "PR review of #3985 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in full as French against the English: connected and clear. 99 of 109 cipher words come whole from the key sheet; the gloss of the time agrees. Decode and gloss read in the files, not on the image."},
+    "summary": "Retz warns that the Pope is persuaded the King will never be a Catholic and that peace will not come from Rome."
+   },
+   {
+    "doc": "f189",
+    "label": "Duke of Retz to Nevers, Solothurn, 21 October 1593, BnF fr. 3986 f. 189",
+    "language": "fr",
+    "transcription": "transcription_f189.txt",
+    "decryption": "decryption_f189.txt",
+    "reading": "reading_f189.md",
+    "translation": "translation_f189.md",
+    "state": "read in part",
+    "cipher_words": 16,
+    "holes": 8,
+    "read_share": 0.5,
+    "reading_review": {"grade": "B", "by": "PR review of #3985 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in full: the letter can be followed, but several places of the clear hand are working readings, and 8 of the 16 cipher words lack a letter or have a sign that is not on the sheet. The gloss of the time supports most of them. Not compared with the image."},
+    "summary": "Lyon against Nemours, Sillery's negotiation, the truce of Savoy and Lesdiguieres, a new demand concerning the Spaniards in the five cantons; signed in cipher."
+   },
+   {
+    "doc": "f79",
+    "label": "Duke of Retz to Nevers, Solothurn, 19 December 1593, BnF fr. 3988 f. 79",
+    "language": "fr",
+    "transcription": "transcription_f79.txt",
+    "decryption": "decryption_f79.txt",
+    "reading": "reading_f79.md",
+    "translation": "translation_f79.md",
+    "state": "read in part",
+    "cipher_words": 24,
+    "holes": 4,
+    "read_share": 0.833,
+    "reading_review": {"grade": "B", "by": "PR review of #3985 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in full as French against the English: connected; some words at the edge and in the postscript are not read. 20 of 24 cipher words come whole from the key sheet. Not compared with the image."},
+    "summary": "The King will be in Champagne and has ordered Retz to bring him all he expects from Switzerland; news of Lyon, Mayenne and Nemours."
+   }
+  ]
+ }
+}

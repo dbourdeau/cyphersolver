@@ -1,6 +1,6 @@
 # Toulon to Van Hogendorp, 30 July 1803 — DECODE R2034
 
-Status: decoded, not read (`35 / 67` active cipher groups = `0.522` sure; `32 / 63` = `0.508` whole cipher-word slots; `9` groups proposed, `23` open `[...]`; counts of 24 Dec 2026, see the last sections. The first count, of 29 Nov 2026, was `27 / 67`). Reconstructed from St Petersburg Legation dispatches paired with contemporary Foreign Ministry decipherments in Nationaal Archief `2.01.08` inv. `317` (1801) and `318` (1802–1803), including `DECODE R1942` (5 July 1803, exhibited at The Hague 28 July 1803 — two days before Toulon wrote `R2034`). Etienne Bourdeaux's 1801 Berlin dispatches (`R1944–R1946`) are proved to use a different Croiset codebook (`13 / 14` = `92.9%` of shared marked codes disagree), superseding the three words tentatively carried on 22 September 2026.
+Status: decoded, not read (`35 / 67` active cipher groups = `0.522` sure; `32 / 63` = `0.508` whole cipher-word slots; `14` groups proposed, `18` open `[...]`; sure counts of 24 Dec 2026, proposals of 26 Dec 2026, see the last sections. The first count, of 29 Nov 2026, was `27 / 67`). Reconstructed from St Petersburg Legation dispatches paired with contemporary Foreign Ministry decipherments in Nationaal Archief `2.01.08` inv. `317` (1801) and `318` (1802–1803), including `DECODE R1942` (5 July 1803, exhibited at The Hague 28 July 1803 — two days before Toulon wrote `R2034`). Etienne Bourdeaux's 1801 Berlin dispatches (`R1944–R1946`) are proved to use a different Croiset codebook (`13 / 14` = `92.9%` of shared marked codes disagree), superseding the three words tentatively carried on 22 September 2026.
 
 ## Source
 
@@ -211,6 +211,11 @@ Sweeping inventories `317` and `318` located **eight St Petersburg ciphered disp
 
 Other Batavian legation files mentioned in the `34313` archival note were also inspected in `NA 2.01.08` and ruled out as different codebooks: Paris (`inv. 214`, Schimmelpenninck: per-digit marked code `34312`), Madrid (`inv. 328`, Meyners: five-series code lacking `^` and `"`), and Constantinople (`inv. 347`, Dedem 1803: first described here as a seven-series code with double overbars; the pre-registered PREREG-347b test of PR #1575 (Brice Dudout, 9 Dec 2026, pass 0.886) shows it is the five-series marked nomenclator of `dedem1799` (DECODE R1895), extended; see `targets/dedem1799/NOTES.md` section 5). Either way it is not item `34313`.
 
+**One more dispatch with its plain text, not aligned (minimumnz, issue #4122, 26 Dec 2026).** `NL-HaNA_2.01.08_318`, scans `0313` right and `0314`: Willem Buys,
+No. 10, St Petersburg, 1 April 1803, about `176` groups, in French, with the plain text beside it. The review opened scan `0313`: number, date and marked groups are as
+described; scan `0314` was not opened. Also `inv. 124`, scan `0067` left: the minister's own letter to Hogendorp of 30 July 1803, in clear, which mentions Toulon's enclosed letter (contributor's
+note, not checked).
+
 ### 2. Refutation of Berlin `R1944–R1946` and Sillem's `R1942` paraphrase conjecture
 
 Four blind alignment passes across the seven St Petersburg training dispatches (`3,340` groups; `stpetersburg_alignments.tsv`, containing zero rows from `R2034` or the September 1802 holdout) yielded `121 / 128` (`94.5%`) stem agreement across multi-dispatch `HIGH` codes; excluding the `7` discordant codes leaves **`457` conflict-free `HIGH` lexical entries** (`100%` internal stem agreement). Comparing those `457` St Petersburg lexical entries against Etienne Bourdeaux's 1801 Berlin alignments (`R1944_alignment.tsv`, `R1946_alignment.tsv`, in their native `=` overbar notation) shows **`13` disagreements out of `14` shared marked codes (`92.9%` mismatch; only `912^ = geen` coincides)**:
@@ -290,8 +295,31 @@ Prior art checked 23 Dec 2026: DECODE's public list (search "Hogendorp") shows R
 Team CIARA (issue #3907) noticed that the numbers of words that belong together often lie a multiple of 77 apart under the same mark. Counted again
 here from `key_item34313_stpetersburg.tsv` (457 values of class HIGH): of 168 pairs of related values under one mark, 22 lie at a multiple of 77.
 The next best spacing gives 11, and 2,000 shuffles of the numbers give 2.8 on average and 10 at most. Between different marks there is nothing to see
-(47 of 693). So the code book was very probably written in columns of 77 rows. The series are still not alphabetical (see the session of 21 Sept), so
-this gives no new values by itself; it can test a proposed value. It changes nothing in the reading or the count of R2034.
+(47 of 693). So the code book was very probably written in columns of 77 rows. In number order the series are not alphabetical (see the session of 21 Sept);
+inside a column they are (next section). It changes nothing in the reading or the count of R2034.
+
+## Alphabetical order inside the columns (issue #4090, 26 Dec 2026)
+
+Team CIARA found that the words run in alphabetical order down each column of 77 rows, in rows 1 to about 61. The rows below hold short common words. The list starts again at an earlier word at the top of each column, which is why a series looks unordered when it is read by number. This corrects the statement of 21 September that the order cannot be used.
+
+Counted again by the maintainers' AI agent from the 457 values of class HIGH and the 201 SURE values:
+
+- Pairs of words in one column (rows 1-61) that stand in alphabetical order: 0.888 of 1,385 at a length of 77. The next best lengths are 76 (0.781) and 78 (0.755); half would be chance.
+- SURE values against the nearest HIGH values above and below them in the column: 61 of 79 lie between the two (77%), against 11% on average and 22% at most in 500 shuffles. With a neighbour on one side only, 59 of 65 are on the right side.
+
+So the order narrows a word but does not prove it: about one in four falls outside. The limit of 61 rows was chosen after looking at the values.
+
+**Five proposals for R2034.** The order and the sense agree. They are written `[?...]` and count as holes; the sure count stays 35 of 67.
+
+| code | column, row | neighbours in the column | proposal |
+|---|---|---|---|
+| `897"` | 11, 50 | *mogelyk* (40), *naúw* (51) | `[?naar]` |
+| `51` | 0, 51 | *zeide* (50), *zelve* (52) | `[?zelden]` |
+| `859~` | 11, 12 | *geval* (10), *geweest* (14); column 12, row 12 is *gevonden* | `[?gevonden]` |
+| `585^` | 7, 46 | *Raad* (37), *reeds* (47); column 6, row 47 is *reedenen* | `[?reden]` |
+| `877-` | 11, 30 | *verspreidt* (28), *voeden* (45); column 10, row 30 is *vertrouw* | `[?vertrouwen]` |
+
+A deciphered dispatch with one of these codes would settle it. Analysis: Team CIARA, with Claude Opus 5.5. No person has checked it.
 
 ## Transcription doubts
 - `120^` (`ciphertext.txt` line 1, group 7) - read: `120^`; checked: image, decode; enlarged inspection of `R2034` shows a pointed caret `^` distinct from the rounded wave of `120~` (`dus` on `318_0369_L` line 11 group 1), so `120^` is kept open rather than decoded as `dus`
@@ -300,13 +328,13 @@ this gives no new values by itself; it can test a proposed value. It changes not
 - `727"_` (`ciphertext.txt` line 6, group 4) - read: `727"_`; checked: image, decode; double stroke above `727` and trailing inflectional dash after the figure confirmed on the image (`[?Ministers]` after `tusschen eenige`)
 
 ## Remaining gaps
-- 23 open text groups (`336~`, `501`, `1+`, `120^`, `897"`, `406`, `274`, `459`, `11`, `51`, `859~`, `585^`, `445-`, `851~`, `44`, `877-`, `518+`, `616+`, `411^`, `351"`, `99~`, `693~`, `123"`) - blocker: needs-physical-access; the fourteen St Petersburg dispatches compared so far do not settle them; the booklet `NA 2.21.045 inv. 34313` (or `NA 2.21.227 inv. 335` / Museum voor Communicatie `B1 392`) would
-- 9 proposed groups (`739` `[?eene]`, `37` `[?wijze]`, `326-` `[?tegenwoordige]`, `461-` `[?stellen]`, `824-` `[?voor]`, `222-` `[?-s]`, `519~` `[?ge-]`, `924+` `[?-bru-]`, `727"_` `[?Ministers]`) - blocker: needs-physical-access; counted as holes until the booklet or another dispatch confirms them
+- 18 open text groups (`336~`, `501`, `1+`, `120^`, `406`, `274`, `459`, `11`, `445-`, `851~`, `44`, `518+`, `616+`, `411^`, `351"`, `99~`, `693~`, `123"`) - blocker: needs-physical-access; the fourteen St Petersburg dispatches compared so far do not settle them; the booklet `NA 2.21.045 inv. 34313` (or `NA 2.21.227 inv. 335` / Museum voor Communicatie `B1 392`) would
+- 14 proposed groups (`897"` `[?naar]`, `51` `[?zelden]`, `859~` `[?gevonden]`, `585^` `[?reden]`, `877-` `[?vertrouwen]`, `739` `[?eene]`, `37` `[?wijze]`, `326-` `[?tegenwoordige]`, `461-` `[?stellen]`, `824-` `[?voor]`, `222-` `[?-s]`, `519~` `[?ge-]`, `924+` `[?-bru-]`, `727"_` `[?Ministers]`) - blocker: needs-physical-access; counted as holes until the booklet or another dispatch confirms them
 
 ## Escalation
 - [x] siblings: swept all digitized Batavian diplomatic files of the `34313` network (`NA 2.01.08` inv. `214` Paris, `317–318` St Petersburg, `328` Madrid, `347` Constantinople, plus Berlin `R1944–R1946`); aligned 7 St Petersburg training dispatches (`3,340` groups) and tested on held-out 8th dispatch (`373` groups)
 - [x] clear-pages: located and transcribed the contemporary Foreign Ministry decipherments bound beside all 8 St Petersburg dispatches in `NA 2.01.08` inv. `317–318` (including `R1942` on `318_0370–0371`); `R2034` itself has only clear date, salutation and signature
 - [x] known-keys: tested `DECODE R1035` (`inv. 228`, all `2,520` mark permutations), `R1038` (`1765`), `R1891` (`inv. 34312`), `R1943`, and Berlin `R1944–R1946` (`13/14` mismatch); all ruled out
 - [x] print: checked Sillem 1890, Colenbrander *Gedenkstukken* IV, the 1943 *Correspondentie van Dirk van Hogendorp*, Tomokiyo's Cryptiana, and Van Kampen (HistoCrypt 2026); no prior decipherment of `R2034` exists
-- [x] key-rebuild: reconstructed `476` entries (`457` conflict-free `HIGH` words, `10` `[?...]` unlocked-span proposals, `9` controls in `key_item34313_stpetersburg.tsv`) from the St Petersburg dispatches; series are non-alphabetical so unattested cells cannot be interpolated
+- [x] key-rebuild: reconstructed `476` entries (`457` conflict-free `HIGH` words, `10` `[?...]` unlocked-span proposals, `9` controls in `key_item34313_stpetersburg.tsv`) from the St Petersburg dispatches; the order inside the columns narrows open cells but does not prove a word (issue #4090)
 - [x] retry: re-checked all `110` groups of `R2034` against the full St Petersburg corpus; kept only the `27` conflict-free `HIGH` matches as sure tokens and marked all `10` unlocked-span proposals as `[?...]` holes (`decoded, not read`)

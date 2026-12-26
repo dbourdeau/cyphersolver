@@ -54,7 +54,7 @@ def solve(S, V, lp):
 if __name__ == '__main__':
     lp = model(norm(open(sys.argv[1], encoding='utf-8').read()))
     A = dict(c.own()); key = {}
-    for l in (H.parent / 'key_bazin1573.tsv').read_text(encoding='utf-8').splitlines():
+    for l in (H.parent / 'main_files_before_2026-12-25/key_bazin1573.tsv').read_text(encoding='utf-8').splitlines():
         if l and l[0] != '#': a = l.split('\t'); key[a[0]] = '' if a[2] == 'null' or a[3] == 'null' else a[1]
     start = {}
     for l in (H / 'crosstab.tsv').read_text(encoding='utf-8').splitlines()[1:]:

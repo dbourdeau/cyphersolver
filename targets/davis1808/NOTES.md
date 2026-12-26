@@ -89,10 +89,17 @@ Clear words are in `{ }`. The words are what the key gives, so *sacrafice* is Da
 | 0595L | 1153-1045, *he-turn* | 1353-1045, *return* | 1153 clear; the Madison Papers note the same |
 | 0750L | 1267-584-1487, *dis-gra-self* | 1267-584-1457, *disgrace* | 1487 clear; the clerk wrote "in dis gra self" |
 
+## Second copy (issue #4047, 25 Dec 2026)
+
+The first 40 code numbers of the roll (0551L, 8; 0552R, 10; 0573R, 22), with the clerks' words, were copied again before this folder was opened. 36 of 40 numbers agree, all 22 on 0573R among them. The four others: 67 on 0551L (87 in the new copy, blotted; 67 stands), 1006 on 0552R (last figure left unread), 1501 on 0552R (1561, taken by the author as a misreading), and the second 1190 on 0551L (1196; see Transcription doubts). The clerks' words agree at all 30 numbers that have one. All 38 numbers with a value belong to class G, so this does not test the values from the order of the book.
+
+Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. The rest of 0573R, 0574, 0575 and the years 1808 to 1810 were not copied again.
+
 ## Transcription doubts
 Every code word was copied from the image. A second AI reader copied the 26 half-pages with words left bare, without the key or any notes: 602 of 603 numbers agree. The line of 7 March 1808 was added after that; a second AI reader, who already knew the figures, copied it from the image and has the same. The rest of the pages have the clerks' words, and the tests above show that numbers and words fit.
 - 351 (0696L) - read: 351; checked: image, decoded text, transcription; the first figure is blotted and the second reader has 251. The clerk wrote "against". 351 is clear on 0593R, where it stands before "all powers", and falls between 347 *British* and 357 *appear*; 251 falls between *hundred* and *French*.
 - 67 (0551L) - read: 67; checked: image, decoded text; the first figure is blotted at the top, 87 is possible. Only 67 fits the order for "Emperor".
+- 1190, second time (0551L, over a blotted word) - read: 1190; checked: image, decoded text, transcription; the last figure has a stroke rising at the left and may be a 6 (issue #4047; seen again by the maintainers' AI agent, not settled). The clerk wrote "Hamet", which wants 1190 *et*; 1196 is *c*. If it is a 6, it is a slip of the writer and one more hole (850 of 878).
 - 1434 (0574L) - read: 1434; checked: image, decoded text, transcription; the last figure is lost in the fold. It is clear on the second copy (0590L). *Pos* in "opposing".
 - 95 (0712L) - read: 95; checked: image, decoded text, transcription; the 5 is under a blot, 93 is possible. The word is a hole anyway.
 - 996 (0552R) - read: 996; checked: image, decoded text (no value either way), transcription; 990 is possible. The ink shows through on the back (0553L), and there the last figure has the open form of the 6 in 1006.

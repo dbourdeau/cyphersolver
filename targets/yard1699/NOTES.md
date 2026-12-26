@@ -111,6 +111,26 @@ the contemporary template, transcribed here, and was checked on the 5 Oct letter
 check does not rest on these two letters. research/reading_audit/v2_score.py on `texts/plaintext.md`: explicit-hole
 score 0.905 before the brackets, 0.881 after (hole rate 0.030 to 0.046, 526 words).
 
+## Another letter in this cipher: the Earl of Manchester to the Earl of Jersey, Paris, 13 January 1700 N.S. (issue #4007, 26 Dec 2026)
+
+HMC, Marquess of Bath III (Prior Papers, 1908), p. 390, prints a letter in the Earl of Manchester's cipher with the editor's decipherment. Three groups are left
+open: "... of several other persons to a 1402 1063 2161". Legg (Matthew Prior, 1921, p. 302 n. 4; reported, not seen) also leaves them.
+warrofua, with Claude, applied `key_raw.txt`: 1402 = consider, 1063 = able, 2161 = unwilling, 2162 = value. So the phrase is
+"to a considerable [value]": a Scots priest named Clerk had run away with money of the late King's and of other persons.
+
+*considerable* is the key's output. *[value]* is a correction of one figure (2162 for the printed 2161), not a reading; the same page has other slips of this kind,
+shown by the printed decipherment (reported in the issue). The review compared the three numbers with the page image and looked them up in the key again.
+
+*More from the same volume* (warrofua, second comment on issue #4007, 26 Dec 2026; compared for this repository with the archive.org text of HMC Bath III and with
+`key_raw.txt`):
+- 1904 = **fresh**. The slot is hidden in the fold of the Yale sheet (section 2). The edition glosses 1904 twice in this letter ("fresh-coloured face", "fresh
+  complexion", p. 390), and the word fits its place among the F words, between 1903 *favour* and 1906 *few*. `key_raw.txt` is a copy of the sheet and keeps the "?".
+- 880 = **use** ("to make 880 of it", p. 391), left bare in the edition; the key gives *use*. The same number stands in 276 880, glossed "Rouse" (p. 397).
+- 680 402 130 = pro-mis-t, **promis't** (p. 391), where the edition has "proffered".
+- 1982 is *Scotland* in this letter, as in the key. 1082 for Scotland is a slip in another letter (p. 398), not in this one.
+
+The manuscript at Longleat was not seen. This letter is not one of the two texts of this target and is not counted. No person has checked it.
+
 ## 5. Files
 
 `key_raw.txt` (key transcription; `python key.py` expands and checks it), `dec.py` (decoder: `python

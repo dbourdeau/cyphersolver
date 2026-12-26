@@ -1,9 +1,12 @@
 """Tell George Lasry about World War I solutions, so that he can update ww1ciphers.com and credit the solvers.
 
 He asked for this by e-mail in December 2026, as the condition for lifting the 50-case limit (research/ww1ciphers_full_cases/).
-GitHub cannot copy an e-mail address on a pull request, so the notice is a comment that mentions his GitHub account.
+The notices go by e-mail to ww1.ciphers@gmail.com, one message per run, and nowhere else: on 26 Dec 2026 he asked for that
+address for everything on World War I, to keep his own free of it. Never mention his GitHub account for this and post no comment:
+GitHub writes to his own address for a mention, and for every later comment in a thread that once mentioned him.
 
-Two notices, each posted once per pull request or issue (claims, attempt notes and his own are left out):
+Two notices, each sent once per pull request or issue (claims, attempt notes and his own are left out). The labels
+"ww1-emailed-submitted" and "ww1-emailed-accepted" record what was sent; a label notifies nobody:
 
   submitted   when it is opened (not reviewed yet)
   accepted    when the pull request is merged; it carries the extent, the credits and the write-up of each World War I
@@ -18,8 +21,11 @@ repository, or the label "ww1ciphers" put on by hand. An issue needs one of thes
 pull_request_target run in this repository has ended in startup_failure since 3 Dec 2026 (see rebuild-site.yml). It reads
 main only and never checks out or runs a contributor's files.
 
-    python tools/ww1_notify.py --dry-run             print the notices, post nothing (GH_TOKEN optional)
-    python tools/ww1_notify.py --hours 24            post them (needs GH_TOKEN)
+The mail leaves from a Gmail account: the repository secrets WW1_MAIL_USER (its address) and WW1_MAIL_PASSWORD (an app password).
+Without them nothing is sent or labelled and the run fails; once they are set, run it by hand with --hours covering the gap.
+
+    python tools/ww1_notify.py --dry-run             print the notices, send nothing (GH_TOKEN optional)
+    python tools/ww1_notify.py --hours 24            send them (needs GH_TOKEN and the two mail variables)
 """
 import argparse
 import datetime
@@ -27,17 +33,21 @@ import json
 import os
 import pathlib
 import re
+import smtplib
 import subprocess
 import sys
 import urllib.error
 import urllib.request
+from email.message import EmailMessage
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REPO = os.environ.get('GITHUB_REPOSITORY') or 'dbourdeau/cyphersolver'
 SITE = 'https://cyphersolver.com/'
-LOGIN = 'GeorgeLasry'
+TO = 'ww1.ciphers@gmail.com'
+LOGIN = 'GeorgeLasry'            # only to leave out his own pull requests; never to mention him
 LABEL = 'ww1ciphers'
-MARK = '<!-- ww1-notify:{} -->'
+SENT = 'ww1-emailed-{}'
+MARK = '<!-- ww1-notify:{} -->'     # in the comments that carried the notices until 26 Dec 2026
 YEARS = range(1914, 1919)
 
 MESSAGE = re.compile(r'https?://(?:www\.)?ww1ciphers\.com/message/([a-z0-9]+(?:-[a-z0-9]+)*)', re.I)
@@ -103,7 +113,7 @@ def capped(items, n=15):
 
 def folder_line(folder, prof, names, has_page):
     out = (prof or {}).get('outcome') or {}
-    bits = [f'`targets/{folder}`']
+    bits = [f'targets/{folder}']
     if out.get('class'):
         share = out.get('fraction_read')
         bits.append(str(out['class']) + (f' ({share:.1%} of the text)' if isinstance(share, (int, float)) else ''))
@@ -115,31 +125,48 @@ def folder_line(folder, prof, names, has_page):
     if who:
         bits.append('credit: ' + ', '.join(who))
     if has_page:
-        bits.append(f'[write-up]({SITE}{folder}.html)')
+        bits.append(f'write-up: {SITE}{folder}.html')
     return ' · '.join(bits)
 
 
-def notice(kind, item, found, describe=lambda f: f'`targets/{f}`'):
+def notice(kind, item, found, describe=lambda f: f'targets/{f}'):
     is_pr = 'pull_request' in item
     author = (item.get('user') or {}).get('login') or 'unknown'
     if kind == 'submitted':
-        head = (f'@{LOGIN} a World War I {"pull request" if is_pr else "report"} was sent by `{author}`. '
-                'It has **not been reviewed** yet; a second notice follows ' + ('if it is merged.' if is_pr else 'when it is closed.'))
+        head = (f'A World War I {"pull request" if is_pr else "report"} was sent by {author}. '
+                'It has NOT been reviewed yet; a second notice follows ' + ('if it is merged.' if is_pr else 'when it is closed.'))
     elif is_pr:
-        head = (f'@{LOGIN} this World War I pull request by `{author}` was **reviewed and merged**. '
+        head = (f'This World War I pull request by {author} was reviewed and merged. '
                 'What is recorded for it on main is below, for your site and the credit there.')
     else:
-        head = (f'@{LOGIN} this World War I report by `{author}` was reviewed and closed. '
+        head = (f'This World War I report by {author} was reviewed and closed. '
                 'Closing it does not mean the solution was accepted: the last comments say what was, if anything.')
-    out = [MARK.format(kind), head, '']
+    out = [f'https://github.com/{REPO}/{"pull" if is_pr else "issues"}/{item["number"]}', head]
     out += [f'- On ww1ciphers.com: {p}' for p in capped(found['pages'])]
     out += [f'- {describe(f) if not f.startswith("and ") else f}' for f in capped(found['folders'])]
     if found['catalogue']:
         out.append('- Catalogue: ' + ', '.join(
-            f'[{n}]({SITE}solve/{n}.html)' if isinstance(n, int) else n for n in capped(found['catalogue'])))
+            f'{n} ({SITE}solve/{n}.html)' if isinstance(n, int) else n for n in capped(found['catalogue'])))
     if not found['pages']:
-        out.append('- No ww1ciphers.com page was given. If you know one for this message, please add it here.')
+        out.append('- No ww1ciphers.com page was given. If you know one for this message, please reply with it.')
     return '\n'.join(out) + '\n'
+
+
+def compose(notices, sender):
+    """One message for a run: [(kind, text)], what was accepted first."""
+    done, new = ([t for k, t in notices if k == kind] for kind in ('accepted', 'submitted'))
+    msg = EmailMessage()
+    msg['From'], msg['To'] = sender, TO
+    msg['Subject'] = 'World War I ciphers on cyphersolver: ' + ', '.join(
+        f'{len(x)} {word}' for x, word in ((done, 'merged or closed'), (new, 'new, not reviewed')) if x)
+    msg.set_content('\n\n'.join(done + new) + '\n\n-- \nSent automatically by cyphersolver.com. Reply to reach Daniel Bourdeau.\n')
+    return msg
+
+
+def send(msg, user, password):
+    with smtplib.SMTP_SSL('smtp.gmail.com', 465, timeout=60) as s:
+        s.login(user, password)
+        s.send_message(msg)
 
 
 # ---- GitHub ----
@@ -170,9 +197,13 @@ def tracked(path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--hours', type=float, default=24, help='look at what changed in the last N hours')
-    ap.add_argument('--dry-run', action='store_true', help='print the notices, post nothing')
+    ap.add_argument('--dry-run', action='store_true', help='print the notices, send nothing')
     ap.add_argument('--only', type=int, nargs='*', help='only these numbers')
     a = ap.parse_args()
+    user, password = os.environ.get('WW1_MAIL_USER'), os.environ.get('WW1_MAIL_PASSWORD')
+    if not a.dry_run and not (user and password):
+        print('WW1_MAIL_USER and WW1_MAIL_PASSWORD are not set: nothing sent, nothing labelled', file=sys.stderr)
+        return 1
 
     ww1 = ww1_entries(json.loads((ROOT / 'catalogue.json').read_text(encoding='utf-8'))['entries'])
     names = {c['id']: c['name'] for c in json.loads((ROOT / 'contributors.json').read_text(encoding='utf-8'))['contributors']}
@@ -185,11 +216,12 @@ def main():
     since = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=a.hours)).strftime('%Y-%m-%dT%H:%M:%SZ')
     items = ([api(f'/repos/{REPO}/issues/{n}') for n in a.only] if a.only else
              pages_of(f'/repos/{REPO}/issues?state=all&sort=updated&direction=desc&since={since}'))
-    sent = failed = 0
+    failed, ready = 0, []             # ready: (number, kind, text)
     for item in items:
         num, kind = item['number'], stage(item)
-        by_hand = LABEL in {l['name'] for l in item.get('labels') or []}
-        if not kind or not (by_hand or reports_a_result(item)):
+        labels = {l['name'] for l in item.get('labels') or []}
+        by_hand = LABEL in labels
+        if not kind or SENT.format(kind) in labels or not (by_hand or reports_a_result(item)):
             continue
         try:
             files = [f['filename'] for f in pages_of(f'/repos/{REPO}/pulls/{num}/files', 30)] if 'pull_request' in item else []
@@ -199,20 +231,23 @@ def main():
             seen = '' if a.dry_run else '\n'.join(c.get('body') or '' for c in pages_of(f'/repos/{REPO}/issues/{num}/comments'))
             if MARK.format(kind) in seen:
                 continue
-            text = notice(kind, item, found, describe if kind == 'accepted' else lambda f: f'`targets/{f}`')
+            text = notice(kind, item, found, describe if kind == 'accepted' else lambda f: f'targets/{f}')
             if a.dry_run:
                 print(f'--- #{num} {kind}\n{text}')
-            else:
-                api(f'/repos/{REPO}/issues/{num}/comments', {'body': text})
-                if not by_hand:
-                    api(f'/repos/{REPO}/issues/{num}/labels', {'labels': [LABEL]})
-                print(f'#{num}: {kind} notice posted')
-            sent += 1
+            ready.append((num, kind, text))
         except urllib.error.HTTPError as e:      # one item must not stop the rest; the next hour tries it again
             print(f'#{num}: {e}', file=sys.stderr); failed += 1
             if e.code in (403, 429):
                 break
-    print(f'{sent} notice(s){" (dry run)" if a.dry_run else ""}, {failed} failure(s)')
+    if ready and not a.dry_run:
+        send(compose([(kind, text) for _, kind, text in ready], user), user, password)   # if this fails nothing is labelled
+        for num, kind, _ in ready:
+            try:
+                api(f'/repos/{REPO}/issues/{num}/labels', {'labels': [LABEL, SENT.format(kind)]})
+                print(f'#{num}: {kind} notice sent')
+            except urllib.error.HTTPError as e:
+                print(f'#{num}: sent but not labelled, so it will be sent again: {e}', file=sys.stderr); failed += 1
+    print(f'{len(ready)} notice(s){" (dry run)" if a.dry_run else ""}, {failed} failure(s)')
     return 1 if failed else 0
 
 

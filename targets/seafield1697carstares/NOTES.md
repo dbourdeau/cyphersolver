@@ -26,7 +26,22 @@ A simple substitution with letters and figures. Fifteen or more signs were known
 
 ## Persons
 
-The notes are not always right: p. 302 has 47 as Carstares and p. 357 has 120 as the Advocate, but in the same letters 47 is Argyle and 120 is Ogilvy himself. 127 is Fountainhall in the notes; the author first followed this and then withdrew it, because Fountainhall presided only for the first fortnight of June. Whitelaw is probable. "NEW" for 65 in the letter of 8 June is only possible.
+The notes are not always right: p. 302 has 47 as Carstares and p. 357 has 120 as the Advocate, but in the same letters 47 is Argyle and 120 is Ogilvy himself. "NEW" for 65 in the letter of 8 June is only possible.
+
+The author posted every place of seven numbers in these letters (issue #3928, 25 Dec 2026). The values rest on the sense and on clear text elsewhere in the book, so the numbers stay holes in the count. The quotations were not compared with the page images again.
+
+| number | value | grade by the author |
+|---|---|---|
+| 12 | Earl of Arran, from August 1698 Duke of Hamilton | probable |
+| 31 | Privy Council (Pringle's list of 1698 has 124 for it; the Treasury is not quite excluded) | probable |
+| 74 | - | open |
+| 115 | Scotland or Edinburgh, a place | probable |
+| 127, and 128 in 1697 | Lord Whitelaw; the note on p. 309 has Fountainhall, who presided only for the first fortnight of June | probable |
+| 129 | the Lord Justice-Clerk, Cockburn of Ormiston, also as an office | probable (strong) |
+| 139 | Sir Hugh Dalrymple, President of the Session from 1698 | probable |
+| 159, 162 | perhaps Kelburn; perhaps the King's Solicitor | guess |
+
+`K2n92` (8 June, "washa") is now taken as Hamilton of Wishaw, a confidant of 12, and no longer as Wisha[rt]. One weak point for 12: the letter of 1 October 1697 has Queensberry (11) in London "this day", but on 5 October Ogilvy writes that both "are arrived this night" (p. 352).
 
 ## A second cipher, 1704-05 (not counted here)
 
@@ -94,7 +109,7 @@ In Seafield's letters of 21 December 1704 and 25 January 1705 (pp. 732-734) thre
 - [x] known-keys: the editor's notes.
 - [x] print: the edition of 1774; Riley 1979 not seen.
 - [x] key-rebuild: alphabet complete for these letters.
-- [ ] retry: the numbers, with all letters of 1697-98.
+- [x] retry: the numbers, with all letters of 1697-98 (table by the author, 25 Dec 2026); proposals only, 74 open.
 - [ ] physical: the manuscripts are not located.
 
 ## Who

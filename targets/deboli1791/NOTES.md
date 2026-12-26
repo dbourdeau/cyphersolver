@@ -261,3 +261,65 @@ Brice Dudout with Claude agents (PR #3642) aligned groups 626-2201 of 001 with i
 is exact at 868 of 1,156 valued groups (0.751; shuffles at most 0.056); a key learned on groups 626-1571 is exact at 275 of 334 in the last
 630 groups (0.823). The groups valued only by the 1788 key are exact at 120 of 223 (0.538), under the bar of 0.60 set in advance. 3 new
 values and 17 corrections are listed there and are not yet in a key file; 312 loose groups were not checked by hand.
+
+## Front of despatch 001 against ZbPop 421 item 088, and new values for 019 (25 December 2026, KubaFracek)
+
+Work by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). Files: `verification_kubafracek/001_front/`. The step
+named in the sections above, 001 against item 039, had been done by Brice Dudout (PR #3642) for groups 626-2201. This section does the part
+he left, groups 0-625, whose clear text is item 088 (k. 301-301v, img 0378-0379). No human palaeographer has checked it.
+
+**Order of work** (our own record, `hash_log.txt`). Images 0002 and 0003 (861 groups) were transcribed by shape and hashed (ddb1b4f4...) before
+`groups_001.txt` was opened. The protocol (410be9eb...) was hashed before the clear copy was opened, and our copy of the clear text (934b125b...)
+before any decode or alignment. Not fully blind: this NOTES.md and the evidence columns of the earlier value lists had been read, and an
+earlier session of ours had looked at item 088 to match it. The first two runs of the test stopped before the first score was printed;
+the method was not changed.
+
+**Held-out test** (`front.py`, Dudout's score and normalisation, his aligner rewritten in Python; pass: 0.60 and 0.30 above the best shuffle):
+
+| key, no value taken from these pages | exact | best of 500 shuffles | |
+|---|---|---|---|
+| F1 the 1791 key alone | 377 of 481 (0.784) | 0.065 | passes |
+| F2 with K4 and our 20 additions, as merged | 432 of 579 (0.746) | 0.051 | passes |
+| F3 only the values of groups 626-2201 of 001 | 357 of 420 (0.850) | 0.100 | passes |
+
+With the end left free, the clear text ends at group 625 or 626, where Dudout's alignment begins. Item 088 and item 039 together are the whole of 001.
+
+**`groups_001.txt` needs correction.** On these two images it differs from our transcription at 151 places in 861 groups (`compare.py -v`); 73 are 9
+against 4 and 25 are 8 against 0. In the scribe's hand the 4 is open and the 9 is a q. Under the same merged key, groups_001.txt gives 392 exact groups and
+ours 432. In two places it was right and we were wrong (`corrections_001.tsv`: 1117, 2004). Not every difference was re-read singly; 624/68 (token 422) and
+1324/1314 (token 536) stay open. The file itself is unchanged. The rest of 001 was not re-read and probably has the same confusions.
+- Two of Dudout's three new values are known groups at the places we read: `?60` (token 761) is 360 = ie, and 1305 (token 785) is 1385 = st.
+- His 483 = kra, 109 = e, 117 = ego, 1054 = owa and 870 = nas fit the front. 1488 = bo, 1307 = stro and 1367 = wi do not: here the older values tylko, Rossya and
+  śl fit. *bo* is probably 1988, read as 1488.
+
+**483 = kra and 1490 = tz.** Both are shown three times in the front (Ro-ze-n-kra-n-tz). On the images, the other values are misreadings:
+- 1490 = by came from 002. The image has **1990** at all seven places, and 1990 is *by* (K4, 79 of 79). The note above, "1990 in 032 is 1490 (= by)",
+  is wrong: they are two groups. 1490 = tz also stands in 002 (Rozenkrantz, transcribed 1440), 032 (Schultz, Goltz twice, Potzdamie), 039 and 045 (Goltz).
+- 483 = iednak came from 032 (img 0158, last line). The image has **403**, which is *iednak* in K4.
+
+**Key additions** (`key_additions_001.tsv`; `key_additions_019.tsv` and `align/` are unchanged): 51 values, each with its count and places.
+12 stand at two or more places of the front, 36 at one place (weaker), 3 by the run of numbers. The numerals run as 1791 + n: 1812 = 21 and 1813 = 22 are the dates in item 088, and
+1792-1809, 1815, 1816 and 1820 fit in K4. So 1811 = 20 and 1814 = 23, which no pair shows. `align_001_front.tsv` gives the 626 groups with their
+clear letters; 81 are marked "differs", mostly a syllable cut one letter earlier or later. That alignment uses the new values and is not a test.
+
+**Despatch 019, counted again** (`apply_019.py`; changes in `reading_changes_019_v2.tsv`, the text before in `019_pl_before.txt`):
+
+| text | sure | probable | unread | sure with every letter in the decode |
+|---|---|---|---|---|
+| as merged | 1,148 of 1,285 (89.3%) | 97 | 40 | 1,008 (78.4%) |
+| with 483 and 1490 only | 1,153 (89.7%) | 92 | 40 | 1,013 (78.8%) |
+| with the values of 001 as well | 1,167 (90.8%) | 82 | 36 | 1,029 (80.1%) |
+
+- Of the seventeen words marked down in review, five are sure again: *Rozenkrantz* four times and *Goltz*. The other twelve stay probable, because the
+  decode still does not give them (*woyska*, *1ma*, *2do*, *3tio*, *6to*, *prawa*, *prawo*, *Krol*, *Polszcze*, *y* twice, *a*).
+- The values of 001 make eleven probable words and three unread ones sure (*mieliśmy nawet*, *po staremu*, *Bułhakow* twice, *nastręcili*, *formy*, ...).
+- They also correct words that we had marked **sure and wrong**: *u* is *ten* (twice), *naybardziey* is *nadto*, *się* is *siebie*, *czasem* is *czasu*.
+- The end changes its sense. There is no Sweden in it: 1395 is *swe*, so Goltz offers "his own" (*swego*) alliance, and "today they would abandon the
+  Turks [?], if they gained [?] their end". *Turkow* and *dopięli* are probable only: the cipher gives *Tur* and *do..li*.
+- Two of the sure words, *20* and *23*, rest on the run of numbers.
+
+`decode_019.py` and its figures are unchanged. `support_019.py` reads the current text with the older keys, so its count follows the new text and it now lists *ten* and
+*Bułhakowa*; `apply_019.py` prints the old count from the old text.
+
+**Left undone.** Images 0004-0007 of 001 (groups 861-2201) re-read by shape, and the alignment of 626-2201 run again on corrected numbers; the same check for
+002; a second reader for 019; despatch 014.

@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "target": "dutour1603",
+ "title": "Henri IV to the baron du Tour, ambassador in Scotland, Monglat, 14 April 1603 (BnF, Français 20651, f. 81v)",
+ "documents": [
+  {
+   "id": "f81v",
+   "read": "read in part",
+   "shelfmark": "Paris, BnF, Français 20651, f. 81v, lines 7-29",
+   "date": "14 April 1603",
+   "year": 1603,
+   "country": "France",
+   "route": "Henri IV -> Charles Cauchon de Maupas, baron du Tour, ambassador to James VI",
+   "places": {
+    "from": "Monglat",
+    "to": "Edinburgh"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Letters written in 1603 over 170 of the 650 signs; ff. 82r-82v of the same letter have them throughout",
+    "partial": true
+   },
+   "length": {
+    "tokens": 650,
+    "distinct": 91,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_f81v.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b9062224p/f95.item",
+    "image_quality": "good",
+    "notes": "By warrofua with Claude, two runs (631 of 650 signs agree). Six lines compared with the image in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Several signs for each common letter, signs for syllables and short words, numbers and Roman numerals for words and names; one sign cancels and one repeats the sign before it.",
+  "symbol_kind": "digits and symbols",
+  "word_division": "none",
+  "distinct_symbols": 91,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Letters of 1603 over a quarter of the signs. The cipher itself was reconstructed before by Satoshi Tomokiyo (Maupas du Tour 1602-1603, from fr. 15972). No reading of this page found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "warrofua directed Claude and submitted the work. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Values taken from the words written in 1603 over the cipher on ff. 82r-82v; four more from f. 81v; ten from the sense; 46 open.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Letter values shuffled 3,000 times: best -4.94 bits per letter against -3.14. The contributor's own record; not repeated here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Sign-by-sign transcription, key table, glosses, corrections and script supplied (issue #3974).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: decode.py rerun with the same output; lines 14-17, 28 and 29 compared with the Gallica image; 200 of 218 cipher words whole.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tomokiyo's table for this cipher (cryptiana, henryiv.htm, Maupas du Tour 1602-1603) compared with key_f81v.tsv, for the one open sign and the ten values from the sense: same cipher, 46 not in it, four of the ten confirmed (luy, il, comme, tant).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The values come from the words written over the cipher in 1603 on the following pages of the same letter (ff. 82r-82v).",
+  "key_evidence": "The words written in 1603 over ff. 82r-82v, outside the text read here, give 76 of the 91 shapes (619 of 650 signs); 154 of the 170 letters written over f. 81v agree with the key; Tomokiyo's table for the same cipher (from fr. 15972) was compared on 26 Dec 2026.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.917,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "200 of 218 cipher words in reading.md; words with a supplied, corrected or open letter are holes.",
+  "codes_open": {
+   "open": 1,
+   "tokens_open": 1
+  },
+  "verification": [
+   "key confirms",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "Key from the words written over the cipher at the time; not run by the maintainers."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "Page found, transcription, key table and reading, with Anthropic Claude (CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3974"
+   },
+   {
+     "who": "tomokiyo",
+     "role": "prior solution",
+     "note": "Reconstructed this cipher earlier from du Tour's own letters in BnF fr. 15972; his table was compared after the reading. He does not list this page.",
+     "source": "https://cryptiana.web.fc2.com/code/henryiv.htm#Tour"
+    },
+    {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The words written over the cipher in 1603 on ff. 81v-82v."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "46, after audit",
+    "blocker": "no-key-material",
+    "detail": "royaume would fit; one place"
+   },
+   {
+    "item": "line 17 sign 1, blots in lines 14 and 15",
+    "blocker": "illegible",
+    "detail": "three places"
+   },
+   {
+    "item": "14 words where the sign gives another letter than the word needs, or none",
+    "blocker": "workable",
+    "detail": "a second copy of the letter may be in fr. 15972-15976; Tomokiyo's table (compared 26 Dec 2026) does not have 46"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f81v",
+    "label": "F. 81v, lines 7-29",
+    "transcription": "transcription_f81v.tsv",
+    "decryption": "raw_f81v.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.917,
+    "cipher_words": 218,
+    "holes": 18,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Henri IV asks his ambassador to find out, if the moment is right, whether James still wants a marriage of his eldest son with Henri's daughter, and to consult Beaumont first.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3974 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Whole French sentences of 1603, joined to the clear parts, on the marriage of James's eldest son with Henri's daughter. 18 of 218 cipher words hold a letter the signs do not give; all are marked."
+    }
+   }
+  ],
+  "key_file": "key_f81v.tsv",
+  "notes": "No image in the repository."
+ }
+}

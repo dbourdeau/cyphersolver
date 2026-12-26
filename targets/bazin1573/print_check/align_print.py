@@ -3,13 +3,20 @@
     python3 -I -B targets/bazin1573/print_check/align_print.py            # needs a C compiler (cc); prints the figures
     python3 -I -B targets/bazin1573/print_check/align_print.py --write    # also writes the four .tsv files
 
-Reads ../key_bazin1573.tsv and ../pp191_198_transcription.txt, which it does not change.
+    python3 -I -B targets/bazin1573/print_check/align_print.py --main     # the figures for the main files as they are now
+
+Without --main it reads the key and transcription it was made for (23 Dec 2026), kept since 25 Dec 2026 in
+../main_files_before_2026-12-25/; the .tsv files here belong to those. Reads only, changes neither. Without a C compiler
+a slower numpy copy of align_print.c is used (added 25 Dec 2026).
 """
-import random, re, subprocess, sys, tempfile, unicodedata
+import random, re, shutil, subprocess, sys, tempfile, unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+MAIN = '--main' in sys.argv
+if MAIN and '--write' in sys.argv: sys.exit('--write is for the files of 23 Dec 2026 only')
+SRC = HERE.parent if MAIN else HERE.parent / 'main_files_before_2026-12-25'
 ORDER = ['p191', 'p192', 'p195', 'p196', 'p193', 'p194', 'p197', 'p198']
 CHAFF = {'quintus', 'Quintus', 'subsistet', 'melius', 'donec', 'tutum', 'totum', 'sit', 'perfectum', 'Quod', 'nihil'}
 FUNCTION = set('le la les l de du des d a au aux et en que qui ce ledict dudict audict ladicte'.split())
@@ -29,10 +36,10 @@ def norm(s):
 
 
 KEY = {}
-for l in (HERE.parent / 'key_bazin1573.tsv').read_text(encoding='utf-8').splitlines():
+for l in (SRC / 'key_bazin1573.tsv').read_text(encoding='utf-8').splitlines():
     if not l.startswith('#'):
         c = l.split('\t')
-        KEY[c[0]] = c[1]
+        KEY[c[0]] = c[1]          # one sign can stand for two letters (main files since 25 Dec 2026)
 letters, words, page = [], [], None            # printed letters as (letter, word index); words as (word, page)
 for l in (HERE / 'noailles1867_print.txt').read_text(encoding='utf-8').splitlines():
     m = re.match(r'\[p\. (\d+)\]', l)
@@ -44,7 +51,7 @@ for l in (HERE / 'noailles1867_print.txt').read_text(encoding='utf-8').splitline
             words.append((w, page))
 PRINT = ''.join(c for c, _ in letters)
 pages = defaultdict(list)
-for l in (HERE.parent / 'pp191_198_transcription.txt').read_text(encoding='utf-8').splitlines():
+for l in (SRC / 'pp191_198_transcription.txt').read_text(encoding='utf-8').splitlines():
     m = re.match(r'(p\d+)(\.\w+) (.*)', l)
     if m: pages[m[1]].append((m[1] + m[2], re.findall(r'\{[^}]*\}|<[^>]*>|G\d\d|\?', m[3])))
 let, cover, lines = [], defaultdict(list), []  # decoded letters (line, kind, sign, letter); cover words by position
@@ -56,15 +63,64 @@ for p in ORDER:
             elif t[0] == '<':
                 if t[1:-1] not in CHAFF: cover[len(let)].append((line, t[1:-1]))
             elif t == '?': let.append((line, 'unread', '?', '?'))
-            elif KEY[t]: let.append((line, 'sign', t, KEY[t]))
+            elif KEY[t]: let += [(line, 'sign', t, c) for c in KEY[t]]
 S = ''.join(x[3] for x in let)
+
+
+def align_numpy(C, F, P):
+    """align_print.c in numpy: same scores and the same order of choice at a tie."""
+    import numpy as np
+    m, n = len(C), len(P)
+    J, Pn = np.arange(n + 1, dtype=np.float64), np.frombuffer(P.encode(), np.uint8)
+    T, SK = np.zeros((m + 1, n + 1), np.uint8), {}
+    a = None
+    for i in range(m + 1):
+        if i:
+            up = a - 1
+            dg = np.full(n + 1, -1e9)
+            dg[1:] = a[:-1] + (0 if C[i - 1] == '?' else np.where(Pn == ord(C[i - 1]), 2, -1))
+            E, k = np.maximum(dg, up), np.where(dg >= up, 1, 2)
+        else:
+            E, k = np.full(n + 1, -1e9), np.zeros(n + 1, int)
+            E[0] = 0
+        b = np.maximum.accumulate(E + J) - J
+        k = np.where(b > E + 1e-6, 3, k)
+        T[i] = k
+        if F[i] == '1':
+            g, s = b.copy(), np.zeros(n + 1, np.uint8)
+            for l in range(1, 61):
+                q = g[:-l] - 0.1 * l
+                up = q > b[l:] + 1e-4
+                b[l:][up] = q[up]
+                s[l:][up] = l
+            SK[i] = s
+        a = b
+    i, j, M, S0, S1 = m, n, [-1] * (m + 1), [-1] * (m + 1), [-1] * (m + 1)
+    while i or j:
+        if S0[i] < 0 and i in SK and SK[i][j]:
+            S1[i] = j
+            j -= int(SK[i][j])
+            S0[i] = j
+        k = T[i, j]
+        if k == 1:
+            i, j = i - 1, j - 1
+            M[i] = j
+        elif k == 2: i -= 1
+        elif k == 3: j -= 1
+        else: break
+    return [(x, M[x], S0[x], S1[x]) for x in range(m + 1)]
+
+
 with tempfile.TemporaryDirectory() as d:
     d = Path(d)
-    subprocess.run(['cc', '-O2', '-o', d / 'a', HERE / 'align_print.c'], check=True)
+    flags = ''.join('1' if i in cover else '0' for i in range(len(let) + 1))
+    if shutil.which('cc'): subprocess.run(['cc', '-O2', '-o', d / 'a', HERE / 'align_print.c'], check=True)
     (d / 'c').write_text(S); (d / 'p').write_text(PRINT)
-    (d / 'f').write_text(''.join('1' if i in cover else '0' for i in range(len(let) + 1)))
-    out = subprocess.run([d / 'a', d / 'c', d / 'f', d / 'p'], capture_output=True, text=True, check=True).stdout
-rows = [tuple(map(int, l.split())) for l in out.splitlines()]
+    (d / 'f').write_text(flags)
+    if shutil.which('cc'):
+        out = subprocess.run([d / 'a', d / 'c', d / 'f', d / 'p'], capture_output=True, text=True, check=True).stdout
+        rows = [tuple(map(int, l.split())) for l in out.splitlines()]
+    else: rows = align_numpy(S, flags, PRINT)
 M, SKIP = [r[1] for r in rows], [(r[2], r[3]) for r in rows]
 good = [M[i] >= 0 and PRINT[M[i]] == S[i] for i in range(len(let))]
 signs = [i for i in range(len(let)) if let[i][1] == 'sign']
@@ -138,7 +194,7 @@ for i in signs:
         if 0 <= k < len(PRINT) and PRINT[k] == PRINT[j] and letters[k][1] == letters[j][1] \
                 and (k not in back or S[back[k]] != PRINT[j]): v = PRINT[j] * 2
     dbl[let[i][2]][v] += 1
-quest = [c for c in sorted(one) if max((x for x in one[c] if x != '-'), key=lambda x: one[c][x]) != KEY[c]]
+quest = [c for c in sorted(one) if len(KEY[c]) == 1 and max((x for x in one[c] if x != '-'), key=lambda x: one[c][x], default='-') != KEY[c]]
 print('letter signs whose key value is not the most frequent printed letter:', ' '.join(quest))
 for c in ('G16', 'G50', 'G19', 'G17'): print(c, KEY[c], sum(dbl[c].values()), dbl[c].most_common(4))
 

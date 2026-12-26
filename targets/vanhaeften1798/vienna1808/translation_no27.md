@@ -1,0 +1,5 @@
+# No 27, Vienna, 1 April 1809: English
+
+Translation by Team CIARA (Claude Code, Claude Opus 5.5) of our transcription of the ministry's Dutch decipherment (`no27-decipher.txt`); not checked by a person; CC BY 4.0. Names are spelled as the clerk wrote them. Words in round brackets are the translator's notes.
+
+Letters assure us that all the troops in Austrian Poland are moving towards the borders of West Galicia; but those who are best placed to know how things stand with Russia remain certain that that Power is not for this side (not on Austria's side), and that the concentration of the Austrian troops near Krackau has no other aim than to be able to move in strength to wherever it is most needed, since they are too weak to occupy and defend the frontiers with Russia with an adequate force. Should the war break out, great events are likely to take place in those regions. There is no doubt that they are in great difficulty here; the greatest confusion reigns in the orders for marches and counter-marches, and the troops often suffer from a lack of provisions; it is foreseen more and more that matters can only go badly for this side.

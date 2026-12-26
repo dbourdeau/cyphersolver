@@ -1,0 +1,48 @@
+M2-fr corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 191 avec valeur 177 jonctions 156 score -2.079
+M2-fr  200 temoins : meilleur -3.442 ; meme longueur -3.534 ; 5000 : -3.313 -3.358
+M2-fr  REUSSITE
+M2-fr corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 191 avec valeur 183 jonctions 168 score -2.094
+M2-fr  200 temoins : meilleur -3.396 ; meme longueur -3.661 ; 5000 : -3.367 -3.385
+M2-fr  REUSSITE
+M2-de corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 191 avec valeur 177 jonctions 156 score -3.045
+M2-de  200 temoins : meilleur -3.044 ; meme longueur -3.481 ; 5000 : -2.876 -3.324
+M2-de  ECHEC
+M2-de corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 191 avec valeur 183 jonctions 168 score -3.069
+M2-de  200 temoins : meilleur -3.142 ; meme longueur -3.477 ; 5000 : -3.01 -3.343
+M2-de  REUSSITE
+M2b-fr corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 142 avec valeur 116 jonctions 74 score -2.692
+M2b-fr  200 temoins : meilleur -3.184 ; meme longueur -3.234 ; 5000 : -2.918 -3.234
+M2b-fr  REUSSITE
+M2b-fr corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 142 avec valeur 121 jonctions 78 score -2.641
+M2b-fr  200 temoins : meilleur -3.14 ; meme longueur -3.3 ; 5000 : -2.99 -3.188
+M2b-fr  REUSSITE
+M2b-de corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 142 avec valeur 116 jonctions 74 score -3.083
+M2b-de  200 temoins : meilleur -2.944 ; meme longueur -3.063 ; 5000 : -2.782 -3.063
+M2b-de  ECHEC
+M2b-de corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 142 avec valeur 121 jonctions 78 score -3.059
+M2b-de  200 temoins : meilleur -2.898 ; meme longueur -3.147 ; 5000 : -2.87 -3.093
+M2b-de  ECHEC
+== M3 129,130,131
+nombres communs 625 copies 625 625 ; gloses d accord 593 en desaccord 18
+S 554 sur 580 0.955 meilleur temoin 0.093 REUSSITE
+ecarts [(('15', 'r', 'e'), 5), (('885', 'pfalz', 'pfaltz'), 4), (('471', 'dz', 'das'), 4), (('425', 'churfurst', 'elector'), 3), (('588', 'gesandt', 'gesandter'), 3), (('1062', 'spanisch', 'spannisch'), 2), (('218', 'so', 'ta'), 1), (('473', 'denen', 'den'), 1), (('727', 'en', 'krieg'), 1), (('20', 'g', 'i'), 1), (('206', 'se', 'sa'), 1)]
+valeurs D, gloses d accord {('225', 'ua', 'ua'): 1, ('752', 'leben', 'leben'): 1, ('265', 'ar', 'ar'): 1, ('1082', 'sinzendorff', 'sinzendorff'): 1} 
+   en desaccord [('250', 'zi?', '', 'zi', 'W154_130G')]
+nouveaux {'80': {'x': 1}, '116': {'cu': 1}, '155': {'ki': 1}, '351': {'ux': 1}, '623': {'herr': 1}, '661': {'ische': 1}, '712': {'konne': 1}, '754': {'lieb': 1}, '1111': {'trier': 1}}
+nouveaux en desaccord [('455', 'craiß?', 'eraus?', 'W154_129G'), ('717', 'kaÿserleopold', 'Kayser', 'W154_129D'), ('326', 'ot?', 'of?', 'W154_129D'), ('712', 'könen', 'komen?', 'W154_131D')]
+deja en cle, desaccord [('470', 'die', 'dir', 'die'), ('470', 'die', 'dir', 'die'), ('238', 'ze', 're', 'ze'), ('888', 'Preüß?', 'Preussen?', 'preussen'), ('470', 'die', 'dir', 'die'), ('626', 'hauß', 'Haus', 'hauss'), ('626', 'hauß', 'Haus', 'hauss'), ('238', 'ze', 're', 'ze'), ('670', 'IhroKaylM', 'Ihro', 'ikm'), ('202', 'ti?', 'ri?', 'ri'), ('722', 'kaÿl?', 'khayl?', 'kaiserlich'), ('470', 'die', 'dir', 'die'), ('670', 'IhroK.M', 'Ihro', 'ikm')]
+== M3 049,050
+nombres communs 461 copies 461 465 ; gloses d accord 440 en desaccord 8
+S 400 sur 403 0.992 meilleur temoin 0.042 REUSSITE
+ecarts [(('1061', 'espagne', 'spanien'), 1), (('160', 'les', 'le'), 1), (('61', 's', 't'), 1)]
+valeurs D, gloses d accord {('275', 'el', 'el'): 3, ('150', 'ho', 'ho'): 2, ('37', 'l', 'l'): 5, ('100', 'i', 'i'): 2} 
+   en desaccord []
+nouveaux {'68': {'q': 3}, '76': {'u': 4}, '85': {'u': 4}, '88': {'x': 1}, '177': {'pa': 3}, '185': {'que': 5}, '187': {'quo': 1}, '268': {'ax': 1}, '333': {'ul': 1}, '351': {'ux': 1}, '800': {'monsr': 1}}
+nouveaux en desaccord [('800', 'monsr', 'monr', 'W154_050G'), ('800', 'mons', 'Monsr', 'W154_050G'), ('1152', 'uxerte?', 'Unertl?', 'W154_050G')]
+deja en cle, desaccord [('428', 'S.E', 'P', 'kurprinz'), ('428', 'S.?', 'P', 'kurprinz'), ('113', 'ci?', 'di?', 'ci'), ('13', 'il?', 'd', 'd'), ('65', 'n', '', 'n')]
+M1 corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 212 avec valeur 193 jonctions 123 score -2.711
+M1  200 temoins : meilleur -3.023 ; meme longueur -3.084 ; 5000 : -2.916 -3.006
+M1  REUSSITE
+M1 corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 212 avec valeur 203 jonctions 142 score -2.748
+M1  200 temoins : meilleur -3.035 ; meme longueur -3.085 ; 5000 : -2.886 -3.06
+M1  REUSSITE

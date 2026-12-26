@@ -10,6 +10,6 @@ En {svensk} Coureer har i Dag bragt Depecher fra {Wetterstedt} og har villet gaa
 
 {Naadigste} Herre! {Vær} betænkt paa at skrive til [Prinds Regenten af England] og {de} andre Hoffer; men vent intet deraf; {vær} mere betænkt paa at ‹knusom› [Prinds Regenten af England].
 
-Det gjelder om alt hvad der er kjert for {hver} Mand, {hvert} Barn og hver Kvinde.
+Det gjelder om alt hvad der er kjert for {hver} Mand, {hvert} Barn {og} hver Kvinde.
 
 Brock

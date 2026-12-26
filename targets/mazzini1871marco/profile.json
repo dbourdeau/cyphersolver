@@ -42,7 +42,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "One number, one letter: the number is a place in a running text of at least 60 letters, which is not identified.",
+  "summary": "One number, one letter: the number is a place in a running text, the ninth stanza of Giovanni Prati's ballad 'Gelosia orientale'.",
   "symbol_kind": "digits",
   "diacritics": {
    "used": false
@@ -111,6 +111,15 @@
    ],
    "what": "In groups 1-7, 14 of 15 repeated numbers agree on the letter; 200,000 random word sets of the same lengths give at most 8 (mean 1.27).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, found the key text (Prati, Gelosia orientale; issue #3999). 25 of the 26 letters recovered before stand at their places; compared with the page image and decoded again in the review.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -139,6 +148,13 @@
     "date": "2026-12-24",
     "note": "warrofua, with Claude: key, transcription, reading and translation (issue #3605; CC BY 4.0).",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3605"
+   },
+   {
+    "who": "warrofua",
+    "role": "identification",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: the key text found, Giovanni Prati, 'Gelosia orientale', ninth stanza (issue #3999; CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3999"
    }
   ],
   "contribution": [
@@ -151,11 +167,6 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "8 of 9 cipher words read with nothing supplied; 1 with a marked letter. Mazzini's own abbreviations count as read.",
   "gaps": [
-   {
-    "item": "the key text (26 of at least 60 letters known)",
-    "blocker": "no-key-material",
-    "detail": "or.un..ef..o.na.ep..te...l.is.sma..i..c....t...tiv.........g: no text with these letters was found (warrofua, 4.9 million lines of verse). The letter can be deciphered without it."
-   },
    {
     "item": "g06 (veneria, read vene[z]ia)",
     "blocker": "needs-physical-access",

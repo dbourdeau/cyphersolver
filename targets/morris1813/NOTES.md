@@ -1,19 +1,20 @@
 # Anthony Morris to James Monroe, Cadiz/Madrid 1813-15: the State Department code with its blocks reversed
 
-Status: read in part (20 Dec 2026: 5,094 of 5,179 cipher words, 98.4%, across the coded copies; 4,899 of 5,180, 94.6%, on the base copies alone); written up 12 Nov 2026 (docs/morris1813.html).
+Status: read in part (26 Dec 2026: 5,095 of 5,179 cipher words, 98.4%, across the coded copies; 4,900 of 5,180, 94.6%, on the base copies alone); written up 12 Nov 2026 (docs/morris1813.html).
 
-The fifteen Morris texts give **5,094 of 5,179 cipher words (98.4%)**, with 85 holes. The profile counts a letter once across its
-coded copies, following No. 27. If only the base copy of each of the three winter letters counts, the figure is **4,899 of 5,180
-(94.6%)**, with 281 holes. Each of those three copies falls short of 95% on its own, so the class stays *read in part* and the
+The fifteen Morris texts give **5,095 of 5,179 cipher words (98.4%)**, with 84 holes. The profile counts a letter once across its
+coded copies, following No. 27. If only the base copy of each of the three winter letters counts, the figure is **4,900 of 5,180
+(94.6%)**, with 280 holes. Each of those three copies falls short of 95% on its own, so the class stays *read in part* and the
 three letters are recorded as read in part (maintainers' review of PR #2903, 20 Dec 2026). The table gives both counts.
+One hole fewer since 26 December 2026: 981 = *are* (issue #4114; see "The number 981" below).
 
 | Morris text | Base copy | Across the coded copies | Additional evidence |
 |---|---:|---:|---|
 | [17 December 1813](beling/letters/1813-12-17_Triplicate/reading.txt) | 507/575 (88.2%) | 554/575 (96.3%) | 47 words from M37 |
-| [4 January 1814 and proposal](beling/letters/1814-01-04/reading.txt) | 1,820/1,991 (91.4%) | 1,949/1,990 (97.9%) | 120 from C, 3 from A, 7 combining B and C |
+| [4 January 1814 and proposal](beling/letters/1814-01-04/reading.txt) | 1,821/1,991 (91.5%) | 1,950/1,990 (98.0%) | 120 from C, 3 from A, 7 combining B and C |
 | [14 January 1814 and postscript](beling/letters/1814-01-14_Triplicate/reading.txt) | 328/353 (92.9%) | 347/353 (98.3%) | 16 from the Duplicate and 3 from the original |
 | Twelve previous texts, unchanged | 2,244/2,261 | 2,244/2,261 | Their existing readings |
-| **Total** | **4,899/5,180 (94.6%)** | **5,094/5,179 (98.4%)** | 196 fewer holes, including one punctuation group |
+| **Total** | **4,900/5,180 (94.6%)** | **5,095/5,179 (98.4%)** | 196 fewer holes, including one punctuation group |
 
 The winter letters come from the US National Archives (NARA), Record Group 59, M31 roll 14. WAINUT found the block reversal
 and read part of frame 0039 (PR #114). Andrew Beling and AI agents contributed the period key sheet WE028 and earlier readings
@@ -651,9 +652,9 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
 - No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: no-key-material; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md) (further tests: issue #1855).
 - No. 27: the first word after “while”, provisionally “those”, overinked in C and not settled by A/B - blocker: illegible. A clearer image of the original is needed.
 - No. 27: “lose [no] time” has no group in A, B or C (the word is confirmed by Erving's own copy but Morris coded nothing for it), and the coded number 1520 gives “seventeen” where C's clear heading gives No. 27 - blocker: no-key-material; both are slips of the encoder and stay holes.
-- 4 January 1814, 41 holes - blocker: illegible (17 of them) and no-key-material (24, missing or faulty groups in the surviving copies), split below. The exact places and the attempts in each copy are in [checks.md](beling/letters/1814-01-04/checks.md).
-  - Missing or faulty groups in the surviving copies (24) - blocker: no-key-material. Enclosed, unknown, presented, adoption, now,
-    thing, sensibility, prudent, 1763, August, by, causes, not, his, collected, declare, named, [264], are, case, sheltered, efforts,
+- 4 January 1814, 40 holes - blocker: illegible (17 of them) and no-key-material (23, missing or faulty groups in the surviving copies), split below. The exact places and the attempts in each copy are in [checks.md](beling/letters/1814-01-04/checks.md).
+  - Missing or faulty groups in the surviving copies (23) - blocker: no-key-material. Enclosed, unknown, presented, adoption, now,
+    thing, sensibility, prudent, 1763, August, by, causes, not, his, collected, declare, named, [264], case, sheltered, efforts,
     anti and whose. A further correctly coded copy could settle them.
   - Blots and competing digits (4) - blocker: illegible. Is (0038 L2), those twice (0053R L11 and 0054L L17) and place (0054L L24).
     A better image of the paper is needed. Clear words over C cannot settle the cipher groups.
@@ -977,6 +978,24 @@ blind helper, Claude Opus 5.5). The work through 19 December was checked only by
 - The seven remaining comparisons in A and C are now done. See the table under Transcription doubts. Where a 1 and 7 differ
   we retain the image verdict and apply the one-digit rule only within words as described in `checks.md`. The clear interlinear
   words on C do not enter the count.
+
+## The number 981: *are* and *arc* (26 December 2026, issue #4114)
+
+Pointed out by Joshua Farrow (warrofua) with Claude, CC BY 4.0. Row 681 of the code sheet (Morris 981) has no value in
+`beling/key/codebook_M97_13_transcription.csv`, because the numerical half has *are* and the alphabetical half *arc*. Writers used it for both:
+
+- *are*: a clerk's word over 981 in Claiborne's letter ("three hundred men are ordered", `claiborne/transcription.txt`), and a clerk's word over
+  681 twice in the papers of J. Q. Adams (`../jqa/code_table.tsv`, the same code in its usual numbering).
+- *are*: Morris to Monroe, Sanlucar, 8 November 1813, "and the americans without the walls are of the sa[me] opinion", against a clear copy
+  of the time (M31 roll 14 frames 0032 and 0020; both frames opened in the review: 285 1197.152 981 76 285 stands over against "the walls are of the").
+- *arc*: Morris, 24 March 1815, 573.981.1034.953 "scarcely".
+
+So "as there are times" in the letter of 4 January 1814 (0053 left, line 10; 981 in B and C, and 981 as read, not settled, in A) is read from the sheet, and is no
+longer a hole. The csv file is left as it was, because `beling/SHA256SUMS.txt` fixes it; the two values are recorded here.
+
+Two more coded letters of Morris are not in this folder. Both have a clear copy of the time: Sanlucar, 8 November 1813 (M37 roll 2 frames 0389-0390,
+0393-0394 and M31 roll 14 frame 0032; clear copy M31 roll 14 frames 0020-0023), and Puerto de Santa Maria, 26 November 1813 (M37 roll 2 frames 0391 left and
+0394; clear copy M31 roll 14 frames 0023-0025). Not transcribed, not counted.
 
 ## Two more letters of the series: 17 December 1813 and 14 January 1814 (Triplicates), 19 December 2026 (round 2)
 

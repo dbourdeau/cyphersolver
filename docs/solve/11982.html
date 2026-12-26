@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Letters of the Spanish ministers around Don John from Lepanto to the Genoese troubles of 1575, in one volume that also holds cipher letters with their transcriptions. An unread cipher of 16 December 1571 - 26 October 1575, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 11982","item":"https://cyphersolver.com/solve/11982.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=135e542b">
+<link rel="stylesheet" href="style.css?v=8a770904">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -89,19 +89,20 @@ THE CIPHER
     - Printed inventory, archive.org: https://archive.org/details/invgenmss02_202610
 
 WHAT IS KNOWN
-  Status: Known only from the printed description, which says: "27. Del [Duque de Alba]. Carta cifrada con la cortesía autógrafa y sin firma. Bruselas, 16 diciembre 1571 (fol. 145). ... 38. De Don Juan de Zúñiga. Carta cifrada. Roma, 9 marzo 1573 (folio 324). ... 1. De Don Diego de Zúñiga. Carta cifrada. París, 2 octubre 1575 (fol. 597). ... 8. Del Duque de Gandía. Carta cifrada con nota autógrafa interesándose por su salud. Bosco, 26 octubre 1575 (fol. 612).". No decipherment is mentioned there. The original was not seen.
+  Status: Known only from the printed description, which says: "27. Del [Duque de Alba]. Carta cifrada con la cortesía autógrafa y sin firma. Bruselas, 16 diciembre 1571 (fol. 145). ... 38. De Don Juan de Zúñiga. Carta cifrada. Roma, 9 marzo 1573 (folio 324). ... 1. De Don Diego de Zúñiga. Carta cifrada. París, 2 octubre 1575 (fol. 597). ... 8. Del Duque de Gandía. Carta cifrada con nota autógrafa interesándose por su salud. Bosco, 26 octubre 1575 (fol. 612).". No decipherment is mentioned there. The original was not seen. Fol. 597 (Diego de Zúñiga, 2 Oct 1575) is read in part: 410 of 456 words, targets/zuniga1575 (Carlos Ortega, issue #3978, 26 Dec 2026). The key comes from a letter of 3 October 1575 on ff. 599-600, with its text of the time on f. 601. Still open: fols. 145, 259, 324, 497, 504, 566 and 612, not yet tried with this key.
   Outcome so far: not yet attempted by the project
   Check first: Order fols. 560-562 and 597-616 first: the transcribed letters should give a key to try on the rest.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/zuniga1575/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/zuniga1575/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/zuniga1575/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -141,7 +142,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/zuniga1575/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11982&amp;target=catalogue+11982
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,11 +160,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <div class="callout"><p><strong>First step: obtain the document.</strong> The ciphertext is not online. Ask the archive to digitise it, or photograph it in the reading room, and send the images in.</p></div>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Known only from the printed description, which says: "27. Del [Duque de Alba]. Carta cifrada con la cortesía autógrafa y sin firma. Bruselas, 16 diciembre 1571 (fol. 145). ... 38. De Don Juan de Zúñiga. Carta cifrada. Roma, 9 marzo 1573 (folio 324). ... 1. De Don Diego de Zúñiga. Carta cifrada. París, 2 octubre 1575 (fol. 597). ... 8. Del Duque de Gandía. Carta cifrada con nota autógrafa interesándose por su salud. Bosco, 26 octubre 1575 (fol. 612).". No decipherment is mentioned there. The original was not seen.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="zuniga1575.html" title="Diego de Zúñiga (Paris) → Don John of Austria, BNE Mss/783, f. 597r-v">zuniga1575</a></span></p>
+<p><b>Status and prior art.</b> Known only from the printed description, which says: "27. Del [Duque de Alba]. Carta cifrada con la cortesía autógrafa y sin firma. Bruselas, 16 diciembre 1571 (fol. 145). ... 38. De Don Juan de Zúñiga. Carta cifrada. Roma, 9 marzo 1573 (folio 324). ... 1. De Don Diego de Zúñiga. Carta cifrada. París, 2 octubre 1575 (fol. 597). ... 8. Del Duque de Gandía. Carta cifrada con nota autógrafa interesándose por su salud. Bosco, 26 octubre 1575 (fol. 612).". No decipherment is mentioned there. The original was not seen. Fol. 597 (Diego de Zúñiga, 2 Oct 1575) is read in part: 410 of 456 words, targets/zuniga1575 (Carlos Ortega, issue #3978, 26 Dec 2026). The key comes from a letter of 3 October 1575 on ff. 599-600, with its text of the time on f. 601. Still open: fols. 145, 259, 324, 497, 504, 566 and 612, not yet tried with this key.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Order fols. 560-562 and 597-616 first: the transcribed letters should give a key to try on the rest.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/zuniga1575/NOTES.md" rel="noopener">targets/zuniga1575/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1575" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +187,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=f7209de3"></script>
-<script src="site.js?v=135e542b"></script>
+<script src="catalogue-data.js?v=5cc8c303"></script>
+<script src="site.js?v=8a770904"></script>
 </body>
 </html>

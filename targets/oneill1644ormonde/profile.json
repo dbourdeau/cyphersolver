@@ -1,0 +1,238 @@
+{
+ "schema_version": 1,
+ "target": "oneill1644ormonde",
+ "title": "Daniel O'Neill to Ormonde, August 1644 (not in the catalogue): additions to the printed decipherment",
+ "documents": [
+  {
+   "id": "oneill13aug1644",
+   "read": "read in part",
+   "shelfmark": "Bodleian Library, Oxford, Carte Papers, xii, p. 47 (as cited in print); Gilbert, Contemporary History of Affairs in Ireland, I, part II (1879), pp. 594-598",
+   "date": "13 August 1644",
+   "year": 1644,
+   "country": "England",
+   "route": "Boconnoc -> Ireland",
+   "language": "English",
+   "pages": 5,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "printed edition"
+    ],
+    "source": "Words are printed above most of the numbers",
+    "partial": true
+   },
+   "length": {
+    "tokens": 662,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/contemporaryhistv1p2gilb",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #4125); compared with the page images in the review for the maintainers."
+   }
+  },
+  {
+   "id": "propositions1644",
+   "read": "read",
+   "shelfmark": "Bodleian Library, Oxford, Carte Papers, xii, p. 107 (as cited in print); Gilbert, I, part II (1879), pp. 598-599",
+   "date": "August 1644",
+   "year": 1644,
+   "country": "England",
+   "route": "Daniel O'Neill -> Charles I",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The edition gives the numbers without words",
+    "partial": false
+   },
+   "length": {
+    "tokens": 12,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/contemporaryhistv1p2gilb",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #4125); compared with the page images in the review for the maintainers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two alphabets of 24 letters in order, 42 to 65 and 66 to 89; a letter with a figure for small words; three-figure numbers for names in alphabetical order; 30 to 41 and 90 to 99 are nulls.",
+  "symbol_kind": "digits and letters",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 89
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "found": "before attempt",
+   "used": true,
+   "where": "Gilbert, Contemporary History of Affairs in Ireland, I, part II (1879), pp. 595-597; not for the three words on p. 599."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Anthropic Claude: key put together from the printed words; \"that can bee\" in the propositions, which the edition leaves in numbers; slips and nulls sorted out (issue #4125).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: 674 numbers compared with the page images as far as they can be read, and decoded again by script; the signature on p. 653 decoded with the same key.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 674,
+   "verdict": "not applicable",
+   "notes": "Rests on the decipherment of the time, not on a search; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "Gilbert (1879) prints a decipherment above most numbers of the letter; the key was put together from it and gives the three words the edition leaves in numbers.",
+  "key_evidence": "Two alphabets in plain order give \"that can bee\" and the signature \"Daniel O Neile\" of 12 April 1645 (Gilbert, p. 653).",
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "warrofua, with Anthropic Claude: key put together from the printed words; \"that can bee\" in the propositions, which the edition leaves in numbers; slips and nulls sorted out (issue #4125).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4125"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "",
+    "note": "Decipherment above the numbers, printed by J. T. Gilbert in 1879; its writer and date are not stated there.",
+    "source": "Gilbert, I, part II, pp. 595-597"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.875,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "175 of 200 cipher words given whole by key.tsv; a word with a number of another value, or without one, is a hole.",
+  "gaps": [
+   {
+    "item": "words with one wrong or missing figure in the print",
+    "blocker": "needs-physical-access",
+    "detail": "The manuscript would show whether the slips are the writer's or the printer's."
+   },
+   {
+    "item": "183 and 3",
+    "blocker": "open-codes",
+    "detail": "183 stands between Ireland (182) and the King (199); Gilbert supposed Lord Jermyn. 3 has no value."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "oneill13aug1644",
+    "label": "Daniel O'Neill to Ormonde, 13 August 1644",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 197,
+    "holes": 25,
+    "read_share": 0.873,
+    "summary": "Advice to Ormonde: little help is to be hoped for; the King's enemies ask that bishops go and that Digby and others leave the court.",
+    "note": "25 holes in 197 cipher words: words with a wrong or missing figure, and two numbers without a value.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4125 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The printed decipherment with its slips marked; good sense throughout."
+    }
+   },
+   {
+    "doc": "propositions1644",
+    "label": "O'Neill's propositions to the King, answer to no. 10",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Answer to the request to supply Duncannon fort: that can be.",
+    "note": "3 cipher words, all given by the key.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4125 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Three words, a fitting answer to the proposition."
+    }
+   }
+  ]
+ }
+}

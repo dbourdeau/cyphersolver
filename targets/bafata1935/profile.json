@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://casacomum.org/visualizador?cota=10430.089",
     "image_quality": "unknown",
-    "notes": "Copy from issue #3722; the image was not seen by the maintainers."
+    "notes": "Copy from issue #3722, line by line since 26 Dec 2026; the image was not seen by the maintainers."
    }
   },
   {
@@ -70,7 +70,7 @@
     "by": "llm from images",
     "source": "https://casacomum.org/visualizador?cota=10430.089",
     "image_quality": "unknown",
-    "notes": "Copy from issue #3722; the image was not seen by the maintainers."
+    "notes": "Copy from issue #3722, line by line since 26 Dec 2026; the image was not seen by the maintainers."
    }
   }
  ],
@@ -162,6 +162,15 @@
    ],
    "what": "Maintainers' review: the rule in a separate script gives the stated page and line for every group; 7 of the 18 different entries were already in this repository from other telegrams, and all agree; the others stand in alphabetical order between known entries. The images and these pages of the book were not opened.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "The contributor compared both pages with the scans again and gave headings, line breaks and closing blocks. All 18 groups are unchanged; 66502 is clear on the scan.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -192,8 +201,8 @@
   "gaps": [
    {
     "item": "10430-089-p3: 66502",
-    "blocker": "illegible",
-    "detail": "as sent Sua; page 4 has incumbir there; a slip of the clerk or of the copy"
+    "blocker": "open-codes",
+    "detail": "as sent Sua; page 4 has incumbir there; the figures are clear on the scan (contributor), so a slip of the sender"
    }
   ],
   "credits": [

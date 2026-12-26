@@ -118,6 +118,15 @@
    ],
    "what": "Review: the key page found in the 1906 Znanie miscellany named in issue #3871 (Gorky, Мои интервью): 100 of 144 places agree with the text, score 90 against 44 elsewhere and 44 for shuffled letters.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: the 144 places fitted to the printed text (Wikisource, hard signs put back): the hard sign is counted, six key letters corrected. \"Орудаобку\" becomes \"подпоруч. Собку\"; полк, Игнатенко and Арутинову get a wrong letter. Count 24 of 29, before 26. The fit was not repeated in the review, and the page of 1906 was not seen.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -135,10 +144,10 @@
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
-  "fraction_read": 0.897,
+  "fraction_read": 0.828,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "26 of 29 enciphered words of image 6; the other pages are not counted",
+  "fraction_read_source": "24 of 29 enciphered words of image 6, with the key letters corrected from the printed text; the other pages are not counted",
   "gaps": [
    {
     "item": "Images 7-20 (pages 2-15)",
@@ -146,9 +155,9 @@
     "detail": "The contributor posts further pages when they read as well; the claim (issue #3576) runs to 7 January 2027."
    },
    {
-    "item": "юнк. (17/2), Гарпагри, Орудаобку",
+    "item": "юнк. (17/2), Гарпаге (?), полк (19/1), Игнатенко (18/8), Арутинову (18/2)",
     "blocker": "workable",
-    "detail": "the printed key page, now identified, can settle every letter"
+    "detail": "A wrong letter by the text as fitted, or no sure name. The printed page of 1906 with its own line breaks can settle them."
    }
   ],
   "credits": [
@@ -182,9 +191,9 @@
     "translation": "translation.md",
     "language": "ru",
     "state": "read in part",
-    "read_share": 0.897,
+    "read_share": 0.828,
     "cipher_words": 29,
-    "holes": 3,
+    "holes": 5,
     "summary": "Party contacts in the junker school of Tiflis, a battalion in Baku and four regiments in Kutais.",
     "reading_review": {
      "grade": "B",
