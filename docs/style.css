@@ -2151,3 +2151,5 @@ ol.ptop li{margin:.25rem 0}
 }
 @media (prefers-reduced-motion:reduce){.bearcard{animation:none}}
 @media print{.bearcard{display:none}}
+/* Greek with breathings and graves: the web font has no such letters, and Georgia draws the grave beside the vowel */
+:lang(grc),:lang(el){font-family:"Source Serif 4","Palatino Linotype",Palatino,Cambria,Georgia,serif}

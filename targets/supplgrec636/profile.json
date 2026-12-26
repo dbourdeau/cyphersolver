@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "supplgrec636",
+ "title": "BnF Supplément grec 636, ff. 133r and 137r: a love charm and a remedy with words in the numeral cipher",
+ "documents": [
+  {
+   "id": "f133r-137r",
+   "read": "read",
+   "shelfmark": "Paris, BnF, Supplément grec 636, ff. 133r and 137r (Gallica btv1b11004190c, views 134 and 138)",
+   "date": "volume 16th century (BnF) or 17th (Zellmann-Rohrer 2016); the notes are not dated",
+   "year": 1550,
+   "country": "unknown",
+   "language": "Greek",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the cipher words; the sentences around them are in ordinary letters.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 33,
+    "distinct": 14,
+    "unit": "letters",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF, native-size crops of a black-and-white microfilm",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Counted by decode.py."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The usual Byzantine numeral cipher: Greek letters as numbers, reversed within units, tens and hundreds.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "not applicable",
+  "sibling_key": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "None found: BnF catalogue, the project's DECODE harvest, Zellmann-Rohrer 2016 (prints other charms of the volume). Other studies not searched for.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Asked for a sweep of old Greek ciphers in the BnF, to break and write up what was found. No hint on this target.",
+  "tools": [
+   "decode.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "f. 137r noticed among the closing leaves; f. 133r on reading the leaves around it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The usual numeral cipher tried on f. 137r: 'give him the fox's ... or the raven's'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Same key on f. 133r: 'love of a widow'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The plain words around the cipher complete the sentences: for, brain to eat, or the, brain.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Zellmann-Rohrer's thesis of 2016 searched in full text: charms from ff. 1v, 130v and 131r, nothing on these two notes.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The usual Byzantine numeral cipher, long published, was tried and fits unchanged; no earlier mention of cipher in this volume was found.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "cipher.txt with key.tsv, 33 of 33 letters",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the numeral cipher commonly used by Byzantine scribes"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "f133r-137r",
+    "label": "ff. 133r and 137r",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "state": "read",
+    "language": "Greek",
+    "translation": "translation.txt",
+    "summary": "Two short notes added to a medical book of the 16th or 17th century: a charm for the love of a widow, and a remedy that feeds the patient the brain of a fox or a raven. Only the telling words are in cipher.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6",
+     "date": "2026-12-25",
+     "note": "The cipher words fit the plain words around them; the heading of the remedy is not expanded."
+    }
+   }
+  ]
+ }
+}

@@ -6591,6 +6591,26 @@ PAGES = [
          blurb='Below the end of a Greek poem somebody wrote charms, half in plain letters and half in invented signs with a point after every syllable: two to loose a man bound by a spell, one for ague with three cloves of garlic, and a plain one for snakebite. The signs are Greek letters turned over, mirrored and taken apart. 390 of 393 cipher signs have a value. The hand is not dated, and no person who knows medieval Greek has checked the text.',
          quote='For ague: write on 3 cloves of garlic, on each one one verse, and let him eat it',
          rights='Biblioth&egrave;que nationale de France, Grec 1038 (Gallica btv1b107226380)'),
+    dict(slug='grec2228', footer_date='December 2026', label='Love charms, BnF Grec 2228', year='14th century', y=1350.3, place='Unknown (Paris, BnF)', st='solved', stt='known key applied',
+         title='Love charms and remedies in cipher (BnF Grec 2228)',
+         blurb='A numbered collection of remedies turns to cipher at recipe 69: how to conceive, how to avoid it, how to be loved, how to stand before a governor. The key, five secret alphabets, is written just above. 3,493 signs on 176 lines, 23 recipes, read and translated. No earlier reading was found, and no person who knows medieval Greek has checked this one.',
+         quote='Take an owl and slaughter it with a reed &hellip; whomever you touch will love you',
+         rights='Biblioth&egrave;que nationale de France, Grec 2228 (Gallica btv1b107221527)'),
+    dict(slug='coislin126', footer_date='December 2026', label='Prayer to the Virgin, BnF Coislin 126', year='undated (book of the 11th century)', y=1050.5, place='Unknown (Paris, BnF)', st='solved', stt='key from adjacent plaintext &middot; partial',
+         title='A prayer in invented signs in a Greek book (BnF Coislin 126)',
+         blurb='In the lower margin of an 11th-century copy of the Sayings of the Fathers the same prayer to the Virgin stands three times: in clear, in the common Byzantine numeral cipher and in invented signs. The clear copy gave the key, 20 signs. The note is not dated, and no specialist has checked the reading.',
+         quote='We have you, Mother of God, as our hope and protection',
+         rights='Biblioth&egrave;que nationale de France, Coislin 126 (Gallica btv1b10038025d)'),
+    dict(slug='supplgrec223', footer_date='December 2026', label='Greek riddles, BnF Suppl. grec 223', year='undated (volume of the 16th century)', y=1550.2, place='Unknown (Paris, BnF)', st='solved', stt='key from adjacent plaintext',
+         title='Two riddles in cipher in a Greek book (BnF Suppl&eacute;ment grec 223)',
+         blurb='On the end leaves of a volume of fortune-telling rules and prayers somebody wrote two riddles and the opening of a letter in invented signs, vowels stacked on consonants. Small Greek letters above one line gave the way in, and a clear copy of the letter&rsquo;s opening words confirmed the key. 197 signs, 25 kinds. The notes are not dated, and no person who knows medieval Greek has checked the text.',
+         quote='It had five heads and four breaths',
+         rights='Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 223 (Gallica btv1b11005068p)'),
+    dict(slug='supplgrec636', footer_date='December 2026', label='Widow charm and fox remedy, BnF Suppl. grec 636', year='undated (volume of the 16th or 17th century)', y=1550.4, place='Unknown (Paris, BnF)', st='solved', stt='key matched',
+         title='The widow and the fox: words in cipher (BnF Suppl&eacute;ment grec 636)',
+         blurb='Two notes in a volume of Galen of the 16th or 17th century hide only their telling words in the common Byzantine numeral cipher: a charm &ldquo;for the love of a widow&rdquo;, and a remedy that feeds the patient the brain of a fox or a raven. 33 cipher letters, all read. The notes are not dated.',
+         quote='Give him the fox&rsquo;s brain to eat, or the raven&rsquo;s',
+         rights='Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 636 (Gallica btv1b11004190c)'),
     dict(slug='averroes1350', footer_date='December 2026', label='Averroes recipes 14th c.', year='undated (manuscript of the 14th century)', y=1350.0, place='Unknown (Pal. lat. 1110)', st='partial', stt='key recovered from the ciphertext alone &middot; partial',
          title='Recipes for marvels in cipher, after an Averroes of the 14th century',
          blurb='Below the end of a treatise by Averroes somebody noted tricks: red lilies, drowned bees brought back to life, vinegar in a moment, dogs that do not bark. Many words are in numerals with dots. 138 of 156 cipher words; the rest are mostly too faint. Contributed by Tarruck Wheeler.',
@@ -7846,3 +7866,7 @@ IMAGES['arabe3048'] = ('arabe3048_lead.jpg', 'F. 63r: the incense written as tre
 IMAGES['arabe2698'] = ('arabe2698_lead.jpg', 'F. 75v: the message in invented signs', 'Bibliothèque nationale de France, Arabe 2698 f. 75v, via Gallica (btv1b11001880k, view 78)')
 IMAGES['roncho1546'] = ('roncho1546_lead.jpg', 'F. 154v: the fire regimen in cipher, with the clear words ignis sit between', 'SLUB Dresden, Mscr.Dresd.App.1599 f. 154v, digital.slub-dresden.de/id494040572 (Public Domain Mark 1.0), via the SLUB IIIF image server')
 IMAGES['grec1038'] = ('grec1038_first.jpg', 'The first charm, lines 1&ndash;4: signs in groups of a syllable, divided by points', 'Biblioth&egrave;que nationale de France, Grec 1038 f. 152v, via Gallica')
+IMAGES['grec2228'] = ('grec2228_lead.jpg', 'Three lines of the recipes, mostly in the first of the five alphabets', 'Biblioth&egrave;que nationale de France, Grec 2228 f. 13r, via Gallica')
+IMAGES['coislin126'] = ('coislin126_signs.jpg', 'The prayer in invented signs, nine short lines', 'Biblioth&egrave;que nationale de France, Coislin 126 f. 86r, via Gallica')
+IMAGES['supplgrec223'] = ('supplgrec223_lead.jpg', 'The first riddle, lines 1 and 2, left part', 'Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 223 f. I, via Gallica')
+IMAGES['supplgrec636'] = ('supplgrec636_fox.jpg', 'The remedy on f. 137r, with the animals in cipher', 'Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 636 f. 137r, via Gallica')
