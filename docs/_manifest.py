@@ -6801,6 +6801,11 @@ PAGES = [
          blurb='A numbered collection of remedies turns to cipher at recipe 69: how to conceive, how to avoid it, how to be loved, how to stand before a governor. The key, five secret alphabets, is written just above. 3,493 signs on 176 lines, 23 recipes, read and translated. No earlier reading was found, and no person who knows medieval Greek has checked this one.',
          quote='Take an owl and slaughter it with a reed &hellip; whomever you touch will love you',
          rights='Biblioth&egrave;que nationale de France, Grec 2228 (Gallica btv1b107221527)'),
+    dict(slug='latin2335', footer_date='December 2026', label='A line after Ovid, BnF Latin 2335', year='11th century', y=1050.4, place='Unknown (Paris, BnF)', st='found', stt='printed 1961; re-read',
+         title='A silent letter: a line after Ovid in cipher (BnF Latin 2335)',
+         blurb='At the foot of an 11th-century page of short notes stands one faint line without vowels, which the library lists only as a note in cryptography. In the common medieval vowel cipher it is a hexameter, close to the line in which Ovid&rsquo;s Byblis decides to write to her brother. &Eacute;lisabeth Pellegrin printed the reading in 1961; ours was made without it and agrees word for word.',
+         quote='This silent letter confesses hidden loves',
+         rights='Biblioth&egrave;que nationale de France, Latin 2335 (Gallica btv1b90778717)'),
     dict(slug='coislin126', footer_date='December 2026', label='Prayer to the Virgin, BnF Coislin 126', year='undated (book of the 10th or 11th century)', y=1050.5, place='Unknown (Paris, BnF)', st='solved', stt='key from adjacent plaintext &middot; partial',
          title='A prayer in invented signs in a Greek book (BnF Coislin 126)',
          blurb='In the lower margin of an 11th-century copy of the Sayings of the Fathers the same prayer to the Virgin stands three times: in clear, in the common Byzantine numeral cipher and in invented signs. The clear copy gave the key, 20 signs. The note is not dated, and no specialist has checked the reading.',
@@ -8129,6 +8134,7 @@ IMAGES['brock1814'] = None
 IMAGES['brock1814b'] = None
 IMAGES['grec1038'] = ('grec1038_first.jpg', 'The first charm, lines 1&ndash;4: signs in groups of a syllable, divided by points', 'Biblioth&egrave;que nationale de France, Grec 1038 f. 152v, via Gallica')
 IMAGES['grec2228'] = ('grec2228_lead.jpg', 'Three lines of the recipes, mostly in the first of the five alphabets', 'Biblioth&egrave;que nationale de France, Grec 2228 f. 13r, via Gallica')
+IMAGES['latin2335'] = ('latin2335_line.jpg', 'The coded line at the foot of f. 106r', 'Biblioth&egrave;que nationale de France, Latin 2335 f. 106r, via Gallica')
 IMAGES['coislin126'] = ('coislin126_signs.jpg', 'The prayer in invented signs, nine short lines', 'Biblioth&egrave;que nationale de France, Coislin 126 f. 86r, via Gallica')
 IMAGES['supplgrec223'] = ('supplgrec223_lead.jpg', 'The first riddle, lines 1 and 2, left part', 'Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 223 f. I, via Gallica')
 IMAGES['supplgrec636'] = ('supplgrec636_fox.jpg', 'The remedy on f. 137r, with the animals in cipher', 'Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 636 f. 137r, via Gallica')

@@ -11,12 +11,13 @@ Claude session, model claude-opus-5-6. Sister sweep for the 5th to 9th centuries
 (MIOeG 62, 1954, p. 22) also calls the 12th century a lull in medieval cipher use, and 30 of the 50 books are 12th century.
 
 ## Rows
-1. **Latin 2335 f. 106r** (11th c. part). One faint line at the foot: `[l]kttfrb cflbtps hfc mxtb fbtftxr bmprfs`. The BnF notice says only "note en
-   cryptographie". Vowel cipher (b=a, f=e, k=i, p=o, x=u): **"Littera celatos hec muta fatetur amores"**, a hexameter ("this mute letter confesses hidden loves").
-   Clear on the image: `ktt.rb cflbtps hfc mxtb fbtf`. Faint: the f of word 1, the end of word 5, the middle of word 6. Of the initial l only the top shows.
-   No printed reading found, on a short search (see Prior art).
+1. **Latin 2335 f. 106r** (11th c. part). One faint line at the foot: `kttfrb cflbtps hfc mxtb fbtftxr bmprfs`. The BnF notice says only "note en
+   cryptographie". Vowel cipher (b=a, f=e, k=i, p=o, x=u): **"[L]ittera celatos hec muta fatetur amores"**, a hexameter ("this silent letter confesses hidden loves").
+   Made after Ovid, *Metamorphoses* 9.516 ("littera celatos arcana fatebitur ignes"). Written up as [`targets/latin2335/`](../../targets/latin2335/). The initial L is not visible: the stroke
+   first taken for its top is the upright of the k.
+   **Already deciphered in print:** É. Pellegrin, *Bulletin d'information de l'IRHT* 9 (1960), 1961, pp. 31-32, found after the reading here (see Prior art).
 2. **Latin 2819 f. 84v** (13th c. addition). Thirty single red letters down the margin: `e R a v a d a F/P a s c a n t a z s e i o n/r h(x?) e e/F f/e s t a e/f s`.
-   The BnF notice: "probablement formule magique cryptographique". **Unread**, and perhaps not a cipher. The openings before and after have no
+   The BnF notice: "probablement formule magique cryptographique : Era, vada, pascant [...]". **Unread**, and perhaps not a cipher. The openings before and after have no
    matching column, so it is not a text split over neighbouring margins as in Bischoff no. 4.
 
 ## What was read
@@ -55,8 +56,10 @@ known to be visible at this size. It shows that the readers looked, not that the
 ## Prior art
 - Bischoff, "Uebersicht ueber die nichtdiplomatischen Geheimschriften des Mittelalters", MIOeG 62 (1954), read through: neither row is in it.
 - `archive_sweep_2026-10/known.py`: Latin 2335 only in the sister sweep's list of items too late for it; Latin 2819 nowhere.
-- One web search for each row: nothing.
-- **Not checked:** DECODE, Tomokiyo and Lasry directly, Walther's *Initia* and *Proverbia*, the literature on the two codices.
+- Web searches for both rows: nothing. **Pellegrin's decipherment of Latin 2335 was found through the BnF's scanned bibliography cards** ("Consulter la fiche bibliographique numérisée", linked from the notice in
+  Archives et manuscrits). Open those cards for every BnF item before calling it unread. The notice of Latin 2819 links none.
+- For Latin 2335 the project's DECODE harvest and Tomokiyo's index were searched later: nothing.
+- **Not checked:** DECODE and Lasry directly, Tomokiyo for Latin 2819, Walther's *Initia* and *Proverbia*, the literature on Latin 2819.
 
 ## Routes
 - Archives et manuscrits search: open a session, POST `resultatRechercheSimple.html`, then page the results. Accented words must be percent-encoded as UTF-8, or they return 0.
