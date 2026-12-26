@@ -1,5 +1,9 @@
 {
  "keys": [
+  {"id": "k-lasry-code97-1219-jul1918", "label": "Code 97 (9700) with additive 04960823457091720, indicator 1219, Berlin to Stockholm, 26–27 July 1918 (Lasry, WWI Cipher Repository)", "kind": "scholar's key", "by": "George Lasry", "year": 1918, "found": 2026, "note": "German Foreign Office code with an additive subtracted figure by figure, running on over the groups after 1219. Additive recovered on 8 Dec 2026 against the Foreign Office plaintext drafts of Nr. 1010 and 1012 (PAAA RZ 201/6138). Code values and additive are relative: one constant may shift all of them. ww1ciphers.com/code/hat-97."},
+  {"id": "k-lasry-code4401-1918", "label": "Code 4401, German Foreign Office, a repaginated variant of 13040 (Lasry, WWI Cipher Repository)", "kind": "scholar's key", "by": "George Lasry", "year": 1918, "found": 2026, "note": "The groups are turned into those of 13040 through page tables (TNA ADM 223/764–765). ww1ciphers.com/code/4401."},
+  {"id": "k-lasry-code12900-1918", "label": "Code 12900, German Foreign Office, a repaginated variant of 18470 (Lasry, WWI Cipher Repository)", "kind": "scholar's key", "by": "George Lasry", "year": 1918, "found": 2026, "note": "The groups are turned into those of 18470 through page tables (TNA ADM 223/764–765). ww1ciphers.com/code/12900."},
+  {"id": "k-minimumnz-visser1917", "label": "Kolbeck and de Visser’s symbol message, February 1917: 23 signs with their letters (minimumnz)", "kind": "scholar's key", "by": "minimumnz (with OpenAI Codex GPT-6)", "year": 1917, "found": 2026, "note": "One sign for each letter. Placed from the word avasteceran quoted by the Bureau, the right end of the filed key strip, alphabetical order, repeated signs and Spanish context. W and K occur only in the signature; the strip confirms K. targets/visser1917/minimumnz/key.tsv."},
   {"id": "k-ors1964", "label": "Örs's key to the two Topkapı scrolls: 27 signs, one for each letter", "kind": "scholar's key", "by": "Hayrullah Örs", "year": null, "found": 1964, "note": "Belleten 28/109 (1964), plate 3; found by counting the signs of the Turkish and the Persian scroll. Numbered copy in targets/ors1964/key.tsv."},
   {"id": "k-medieval-next-letter-vowels", "label": "Medieval vowel cipher: a e i o u written b f k p x (Bischoff no. 11a)", "kind": "contemporary key", "by": "Medieval scribal convention, described by Bischoff (1954)", "year": null, "note": "Each vowel is written as the letter after it; the other letters stand for themselves. A Carolingian treatise ascribes it to Boniface. Bischoff, MIÖG 62 (1954), p. 4, no. 11a."},
   {"id": "k-laredo1926", "label": "The Laredo letter pairs, 1926 (\"Chema\" and \"Dr. Martines\")", "kind": "rebuilt here", "by": "cyphersolver (Claude Opus 5.5 agents)", "year": 1926, "note": "Seven pairs exchanged both ways: A-M, E-L, I-S, O-T, U-R, B-Y, D-X; H-Z as well in the letters signed Chema. targets/laredo1926/key.tsv."},
@@ -8007,7 +8011,7 @@
    "kind": "archive key",
    "by": "",
    "year": 1917,
-   "note": "Torn strip of two rows of cells, a Latin letter above a sign in each (LL in its own cell, so a Spanish alphabet); only the right end legible on NARA M1085 roll 302 frames 42 and 59. May be Olga de Visser's private family key, Kolbeck's key, or the Bureau's April 1917 copy."
+   "note": "Torn strip of two rows of cells, a Latin letter above a sign in each (LL in its own cell, so a Spanish alphabet); complete on NARA M1085 roll 301 frame 2844, apart from damage at the folds; on roll 302 frames 42 and 59 only the right end is legible. May be Olga de Visser's private family key, Kolbeck's key, or the Bureau's April 1917 copy."
   },
   {
    "id": "k-entick1795-jones",
@@ -10375,6 +10379,11 @@
   }
  ],
  "links": [
+  {"key": "k-lasry-code97-1219-jul1918", "target": "stockholm1918", "how": "partial", "note": "w763 and w765 deciphered in part (82% and 78% of the code groups have a meaning); w735 gives one word; w2635, with the same indicator, is not deciphered, the additive of 2 July being unknown"},
+  {"key": "k-lasry-code4401-1918", "target": "stockholm1918", "how": "read unchanged", "note": "w749, w746 and w512 deciphered, w513 in part"},
+  {"key": "k-lasry-code12900-1918", "target": "stockholm1918", "how": "read unchanged", "note": "w752, of which only 73 of 120 groups survive"},
+  {"key": "k-minimumnz-visser1917", "target": "visser1917", "how": "rebuilt from", "note": "13 of 16 words; ACETO, FRONTE and HOROTSWISCHKA stay tentative"},
+  {"key": "k-visser1917-strip", "target": "visser1917", "how": "partial", "note": "19 of the 23 letters used have a legible cell on the photostat on M1085 roll 301 frame 2844; the cells for B, Q and S are damaged and the letter over the sign used for W is faint. The reading was first built from the right end (K, L, LL) and context. Jacob Houtrouw’s annealed Spanish key of November 2026 disagreed with its two sure pairs (class 4 = u, class X = x)"},
   {"key": "k-ors1964", "target": "ors1964", "how": "read unchanged", "note": "the key printed with the scroll; the sign for gh also has to stand for dh once"},
   {"key": "k-abjad-eastern", "target": "azal1885", "how": "adapted", "note": "the same values with the zeros left out, so each digit stands for three or four letters; written in digits from right to left"},
   {"key": "k-medieval-next-letter-vowels", "target": "latin2335", "how": "read unchanged", "note": "All 33 letters; one f stands for itself."},
@@ -17590,6 +17599,9 @@
   }
  ],
  "source_links": [
+  {"source": "s-lasry", "key": "k-lasry-code97-1219-jul1918"},
+  {"source": "s-lasry", "key": "k-lasry-code4401-1918"},
+  {"source": "s-lasry", "key": "k-lasry-code12900-1918"},
   {"source": "s-cyphersolver", "key": "k-laredo1926"},
   {"source": "s-cyphersolver", "key": "k-coislin126"},
   {"source": "s-cyphersolver", "key": "k-supplgrec223"},
@@ -22942,11 +22954,6 @@
    "key": "k-reede1789",
    "target": "reede1789",
    "note": "the 1789-92 table under every offset -2000..2000 on the first 23 groups of the 17 Jan 1792 solid page: best 9 of 23, nonsense"
-  },
-  {
-   "key": "k-visser1917-strip",
-   "target": "visser1917",
-   "note": "the key strip in OG 2889, used as the check on Houtrouw's annealed keys (Nov 2026): its two sure pairs (class 4 = u, class X = x) disagree with the best Spanish key (4 = n, X = m); not applied as a key, only the right end legible, and not shown to be this message's key"
   },
   {
    "key": "k-entick1776",
