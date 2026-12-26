@@ -2,7 +2,7 @@
 
 Goal: unsolved ciphertext in Einsiedeln (Stiftsbibliothek and Klosterarchiv), oldest sources first. Claude session, model
 claude-opus-5-6. Two rows in `candidates.json`, one key lead in `key_leads.json`; merged as leads 12331 (Cod. 186) and 12332 (Cod. 298). Vetted
-the same day (`vetting_2026-12-26_einsiedeln`): 12331 is a catalogue entry, 12332 stays a lead.
+the same day (`vetting_2026-12-26_einsiedeln`): 12331 is a catalogue entry, 12332 stays a lead. A second pass the same day (below) found no further row.
 
 ## Rows, best first
 1. **Cod. 186 (1129), p. 313**, 10th/11th-c. addition in a Jerome codex. Meier 1899, p. 147: "varia addita sunt partim scriptura
@@ -25,6 +25,10 @@ the same day (`vetting_2026-12-26_einsiedeln`): 12331 is a catalogue entry, 1233
 | Cod. 298 p. 146 | Faint stepped grid of Greek letters and signs, in pairs. Meier calls the page blank. Identified here by its shape and signs as the table of Greek note signs for the modes (Boethius, De musica IV); not collated cell by cell |
 | Cod. 339 p. 319; 29 p. 238 | Greek alphabet with names and number values |
 | Cod. 326 f. 1r-2r | List of Latin abbreviations with their meanings |
+| Cod. 321 p. 26 | Three lines in a larger script among computus tables and recipes: `Pur illo expur illo erugo inopia aest inpullo inpullis apare fregneont eregneont`. The letters are clear; the sense was not found. Rhymed, repeated forms, so more like a charm or a verse tag than a cipher. Meier's notice and the e-codices description do not mention it; two web searches found nothing. Unexplained, not a lead |
+| Cod. 36 p. 260; 250 pp. 424-425 | Small signs over the text: neumes, over plain Latin chant |
+| Cod. 310 f. 76v | Pen trials, Latin tags |
+| Cod. 285 pp. 23-27; 177 p. 351; 319 pp. 280-282; 29 pp. 101-102 | "Karacter Leonis pape", a poison charm, recipes, a blood charm: plain Latin, no signs |
 | Cod. 157 p. 1; 152 pp. 329-330; 149 end leaf; 79 p. 1; 324 first leaf; 27 ff. 1r, 140v | Pen trials: alphabets, minims, Latin tags, loose letters |
 
 ## What was searched
@@ -34,10 +38,16 @@ the same day (`vetting_2026-12-26_einsiedeln`): 12331 is a catalogue entry, 1233
 - **vHMML with "Einsiedeln" (580 records):** cipher 0, cryptography 0, secret 0, runes 0, pulsibus 1 (Cod. 32), Hieronymus 2, "Cod. 186" 2.
 - **BStK Online:** the Einsiedeln gloss records; none marked undeciphered.
 - **Klosterarchiv database (full text):** Geheimschrift, chiffriert, Chiffre, Chiffren, chiffr, verschlüsselt, cifra, Zifer, Deckname, Runen: 0 each. Ziffern 17,
-  entziffer 23, krypto 1, Kurzschrift 13: titles read, nothing. Geheim, Schlüssel, unleserlich, Alphabet (to 1800): first page of hits read only, nothing.
-- **Paged at contact-sheet size, first five and last five leaves each, odd spots enlarged** (`first_last_leaves.py`, `zoom.py`), 45 of the 79 digitised codices:
+  entziffer 23, krypto 1, Kurzschrift 13: titles read, nothing. Second pass, to 1800, all titles read: Geheim 32, Schlüssel 53, unleserlich 15, Alphabet 176,
+  Buchstaben 31 (six records opened), Zauber 2, Alchem 1; any date: Schriftzeichen 7, Steganogr 1 (a 1994 file). Nothing.
+- **Charters site** (`/charter`, 2,935 entries, regest field): hiffr, entziffer, unleserlich, tironisch, Schriftzeichen, griechisch 0; Geheim 1, Schlüssel 3, ordinary words. A regest
+  need not mention odd writing on the charter, so this is a weak negative.
+- **Second pass on Meier (full OCR, wider terms):** secret, occult, ignot, enigm, legi nequit, difficil, runic, hebraic, character, magic, incantat, Greek letters, alphabet, sator. No new secret writing.
+- **All 79 e-codices descriptions read by script:** Geheimschrift only for 27, 149, 179, 302; every "nicht zu entziffern" note is faded or erased plain text.
+- **Paged at contact-sheet size, first five and last five leaves each, odd spots enlarged** (`first_last_leaves.py`, `pages.py`, `zoom.py`), all 79 digitised codices. First pass, 45:
   the 28 oldest (8th/9th c. to c. 900) 18, 27, 29, 60, 126, 134, 152, 157, 169, 172, 177, 182, 191, 199, 205, 236, 253, 262, 264, 281, 302, 304, 318, 321, 326, 339,
-  346, 347; then, mostly 10th c., 17, 38, 40, 79, 121, 149, 179, 255, 298, 301, 313, 315, 322, 323, 324, 358, 362.
+  346, 347; then, mostly 10th c., 17, 38, 40, 79, 121, 149, 179, 255, 298, 301, 313, 315, 322, 323, 324, 358, 362. Second pass, the other 34, 10th to 15th c.: 28, 32, 36, 83, 109, 110, 117, 131, 166, 193, 196, 206, 214, 240, 250, 266, 277, 278, 285,
+  295, 299, 310, 312, 319, 357, 360, 366, 610, 611, 620, 629, 671, 689, 710. Nothing beyond the table above.
   Weak negative: in many books several of the ten are modern flyleaves, and the vowel cipher can pass for plain text at that size.
 - **Prior art for Cod. 186:** DECODE 0 rows for "Einsiedeln" and "Einsidlensis"; repo, catalogue and leads: none; web searches (medical catalogues, Tomokiyo, Lasry, HistoCrypt): nothing.
   Beccaria 1956 (inside search) and the CEMLM handlist: not listed. Not read: Wickersheimer 1966, Pertz's Archiv 8, Bruckner *Scriptoria* V.
@@ -50,5 +60,5 @@ the same day (`vetting_2026-12-26_einsiedeln`): 12331 is a catalogue entry, 1233
 ## What is left
 - **Order the scan of Cod. 186 p. 313** (and pp. 34-35, 70-71, 171-172, 175-176, 179-180, 183-184, 204-206, the same medical additions).
 - Codd. 501-1318: Lang's catalogue (2009) is in print only and was not reached.
-- The inner leaves of the digitised books, the 34 digitised books not paged, and every codex not digitised except through Meier.
-- The charters site `urkunden.kloster-einsiedeln.ch` (only the front page opened).
+- The inner leaves of the digitised books (only recipe, charm and note pages named in the catalogues were opened), and every codex not digitised except through Meier.
+- The charters themselves: only the regests were searched, no image was opened.
