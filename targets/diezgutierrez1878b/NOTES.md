@@ -1,6 +1,6 @@
 # diezgutierrez1878b: Carlos Díez Gutiérrez, San Luis Potosí, to the Secretary of War, 25 July 1878: telegram in a key the ministry had lost (catalogue 11480) [decoded, not read; held-out test met]
 
-**State: decoded, not read; held-out test met.** There is no reading_review. 29 of 36 cipher words come from the key without a slip (81%); 7 have one wrong number. Counting those as sure, as the table does, gives 36 of 37. The held-out test **met** its criterion (0.949; best of 200 shuffled keys 0.407). No person has checked the images or the reading.
+**State: decoded, not read; held-out test met.** There is no reading_review. 29 of 36 cipher words come from the key without a slip (81%); 7 have one wrong number. Counting those as sure, as the table does, gives 35 of 36, one word still open. The held-out test **met** its criterion (0.949; best of 200 shuffled keys 0.407). No person has checked the images or the reading.
 
 ## The documents
 
@@ -8,7 +8,7 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 
 | id | PDF pages | date | route | numbers | sure | probable | open | words |
 |---|---|---|---|---|---|---|---|---|
-| 9920-66 | [exp. 9920, p. 66-67](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=66) | 25 Jul 1878 | Carlos Díez Gutiérrez (San Luis Potosí) -> Secretary of War (Mexico City) | 206 | 36 | 0 | 1 | 37 |
+| 9920-66 | [exp. 9920, p. 66-67](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=66) | 25 Jul 1878 | Carlos Díez Gutiérrez (San Luis Potosí) -> Secretary of War (Mexico City) | 206 | 35 | 0 | 1 | 36 |
 
 PDF of exp. XI/481.4/9920: SHA-256 `51c94668f51116acd7c3755711539f36231de2c03974db8091e4fe6757ad6cfc`, downloaded 22 Dec 2026.
 Memórica serves the PDF without an account. We did not find the reuse licence of the item, so no image or crop is here, only links.
