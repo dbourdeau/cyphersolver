@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "target": "hume1730",
+ "title": "Alexander Hume (Ostend Company, Bengal) to Captain Perrenot, 4 October 1730: captured letter with code numbers, in two Dutch copies, one with the meanings written above the numbers",
+ "documents": [
+  {
+   "id": "hume-1730oct04",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.04.02 (Dutch East India Company), inv. 8765, scans 1555-1562 (bare numbers), and inv. 2166, scans 359-366 (meanings above the numbers)",
+   "date": "4 Oct 1730",
+   "year": 1730,
+   "country": "Austrian Netherlands",
+   "route": "Banquibazar -> the ship Phoenix, near Balasore",
+   "places": {
+    "from": "Banquibazar",
+    "to": "Balasore"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Meanings written above 21 of the 22 numbers in the copy inv. 2166 (glosses.tsv).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 22,
+    "distinct": 19,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans",
+    "image_quality": "good",
+    "notes": "Copied by one AI reader; a second copied more than a third afresh, with every number and meaning, and compared the rest line by line with both copies."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Number code for words and short phrases inside a letter in clear. The letter was written in French and survives in a Dutch translation of 1730 that keeps the numbers.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 19,
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "phrases",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "word_division": "partial",
+  "notes": "Only the 19 numbers of this letter are known (38 to 250). The code list has not been found."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Nationaal Archief 1.04.02 inv. 2166, scans 359-366: the meanings of 21 of the 22 numbers written above them at the time.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling directed the search of the archive. AI agents found the second copy and read the images. No person has checked the transcription.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "access",
+   "what": "Muthana03 (lead 3973, PR #2826): the copy in inv. 8765 found and its 22 numbers listed; no key.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Andrew Beling, with AI agents: a second copy found in inv. 2166, with the meanings above the numbers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: both copies read from the images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: the meanings written at the time put in place of the numbers: 21 of 22; 141 has none.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Andrew Beling, with AI agents: numbers, meanings and more than a third of the text copied afresh by a second reader, the rest compared line by line: no number changed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: no printed text found; Parmentier 1992, Hallman, Dermigny and Huisman not seen.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "All 21 meanings are those written above the numbers at the time in the copy inv. 2166. None was found by us, from the other copy or from the sentence.",
+  "contribution": [
+   "transcription"
+  ],
+  "first_break": false,
+  "fraction_read": 0.955,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decode.py: 21 of 22 code numbers have a meaning written above them at the time; 18 of 19 different numbers.",
+  "codes_open": {
+   "open": 1,
+   "total": 19,
+   "tokens_open": 1
+  },
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the meanings above the numbers in the copy of the Dutch East India Company, inv. 2166",
+    "date": "1730-1731"
+   },
+   {
+    "who": "muthana03",
+    "role": "new cipher",
+    "note": "found the copy with bare numbers, inv. 8765, and named IC 5781 at Antwerp (lead 3973)",
+    "date": "2026-12-19",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2826"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "note": "Andrew Beling, with AI agents: found the second copy with the meanings, inv. 2166 (key.tsv, glosses.tsv)",
+    "date": "2026-12-26"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Andrew Beling, with AI agents: both copies transcribed and translated",
+    "date": "2026-12-26"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the number 141 (1 place)",
+    "blocker": "no-key-material",
+    "detail": "Neither copy gives a meaning. The code list or the French original would settle it; the likeliest place is FelixArchief, Antwerp, Generale Indische Compagnie, IC 5781 (letters in cipher of 1731, with key), named by Muthana03 in lead 3973; not online, and whether its key is this code is not known."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "hume-1730oct04",
+    "label": "Alexander Hume to Captain Perrenot, 4 October 1730",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "contemporary": "glosses.tsv",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.955,
+    "cipher_words": 22,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Hume warns Perrenot of two English galleys sent out from the Hooghly, advises the captain to keep out to the east of the roads of Balasore, sends a sloop with water, food and men, and promises to begin loading from the twenty-fifth of November. If the ship needs repairs, it would be best to buy a sloop.",
+    "note": "Read at the time: the words for the numbers are the meanings written above them in inv. 2166."
+   }
+  ],
+  "notes": "No images are included; the scans are open on the site of the Nationaal Archief and marked as public domain in its data files."
+ }
+}
