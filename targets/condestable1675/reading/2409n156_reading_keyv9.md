@@ -1,4 +1,6 @@
-# 2409n156: the Constable of Castile to the Duke of Villahermosa, 2 Jan 1675, Mss/2409 no. 156 (vol. 2 images 274 R-277 R), the duplicate of no. 144, read with key v9
+# 2409n156: the Constable of Castile to the Duke of Villahermosa, 2 Jan 1675, Mss/2409 no. 156 (vol. 2 images 274 R-277 R), the duplicate of no. 144, read with key v9d (the file keeps its old name)
+
+**Night of 26 Dec 2026: this is the reading with key v9d, 735 of 830 words (0.886).** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/2409n156_keyv9d.txt`. Together with the original, no. 144, 750 of the 774 words of the letter are read in at least one copy (`verification/LOOK_2409n144_156.md`). The notes below were written for earlier states.
 
 26 Dec 2026, last: three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone. No other word changed.
 
@@ -22,31 +24,31 @@ once per half.
 
 ## Text
 
-**274R l1** con esta remito [?: p or f] V.E. un dup[?: ix or in]-
+**274R l1** con esta remito «a»[emend: p|f = readings differ in key v9d; a by sense] V.E. un «dupli-»[emend: 39 = du 7 = p ix|id = readings differ in key v9d; dupli by sense]
 
-**274R l2** -cado de la carta que entregue a «Don»[emend: no group of this line gives it in key v8; Don by sense]
+**274R l2** -cado de la carta que entregue a Don
 
 **274R l3** Iuan Enriquez con la noticia de la
 
-**274R l4** promocion de V.E. al [?: 82] de esos
+**274R l4** promocion de V.E. al gouierno de esos
 
 **274R l5** Estados cuyas circunstancias omi-
 
-**274R l6** -ti entonces por la [?: in] «breuedad»[emend: ar = la 26 = in en = re 51 = ue 35 = da 20 = d in key v8; breuedad by sense] co-
+**274R l6** -ti entonces por la breuedad co-
 
-**274R l7** -n que [?: in] «iuzgue»[emend: 16 = in t =  15 = z 23 = g 12 = u l = e in key v8; iuzgue by sense] V.E. anticipado
+**274R l7** -n que «iuzgue»[emend: 16 = in t =  15 = z 23 = g 12 = u l = e in key v9d; iuzgue by sense] V.E. anticipado
 
-**274R l8** el [?: cin] en «ella»[emend: 21 = e uy = por in key v9; ella by sense] me remitia a
+**274R l8** el auiso en ella me remitia a
 
 **274R l9** esta ofreciendo daria mas
 
-**274R l10** [?: a group lost] diuiduales noticias de las
+**274R l10** «indiuiduales»[emend: ib|id = readings differ 37 = di 52 = ui 39 = du 17 = a er = le 10 = s in key v9d; indiuiduales by sense] noticias de las
 
 **274R l11** circunstancias que han ocurido
 
 **274R l12** para esta resolucion por que iuzgo co-
 
-**274R l13** -nuiene este V.E. enterado de todo
+**274R l13** -nbiene este V.E. enterado de todo
 
 **274R l14** despues de hauerse tomado
 
@@ -54,7 +56,7 @@ once per half.
 
 **274R l16** Conde de Monterey en que fue meneste-
 
-**274R l17** -r todo lo sucedido [?: de] en la campana
+**274R l17** -r todo lo sucedido en la campana
 
 **274R l18** pasada para [?: s ta r] la fuerca a sus pa-
 
@@ -62,71 +64,71 @@ once per half.
 
 **274R l20** -rentes medios de que se ualian para su
 
-**274R l21** conseruacion hauiendo reco-
+**274R l21** conseruacion hauiendo recono-
 
-**274R l22** -cido estos mis[?: op or none]s que hauia pu-
+**274R l22** -cido estos mismos que hauia pu-
 
-**274R l23** [?: a group lost] to
+**274R l23** -«esto»[emend: et|el = readings differ 78 = to in key v9d; esto by sense]
 
-**275L l1** el Conde en tar estado su credi-
+**275L l1** el Conde en tal estado su «credito»[emend: 19 = c en = re 37 = di in key v9d; credito by sense]
 
-**275L l2** que ni «ellos»[emend: 21 = e uy = lla ot = os in key v8; ellos by sense] se atreuian a [?: l]
+**275L l2** que ni «ellos»[emend: 21 = e uuy = lla ot = os in key v9d; ellos by sense] se atreuian a «de-»[emend: ? = lost in key v9d; de by sense]
 
-**275L l3** -fenderle se paso a conce[?: l]-
+**275L l3** -fenderle se paso a «concede-»[emend: 43 = co 5 = n 41 = ce ? = lost in key v9d; concede by sense]
 
 **275L l4** -rle licencia siendo esta la
 
-**275L l5** quarta consulta hecha [?: para, with a blank sign above it] por «el»[emend: no group of this line gives it in key v8; el by sense]
+**275L l5** quarta consulta hecha por «el»[emend: ? = lost in key v9d; el by sense]
 
-**275L l6** Consejo de Estado con mayor par[?: p]
+**275L l6** Consejo de Estado con mayor «parte»[emend: am = pa 9 = r 7 = p in key v9d; parte by sense]
 
-**275L l7** de uotos y de la Iunta meno[?: a group lost]
+**275L l7** de uotos y de la Iunta «menos»[emend: ep = me ol = no ? = lost in key v9d; menos by sense]
 
 **275L l8** uno
 
-**275L l9** con esta [?: 101] como en otra
+**275L l9** con esta ocassion como en otra
 
-**275L l10** que se ha tratado de proueer e[?: a group lost]
+**275L l10** que se ha tratado de proueer «ese»[emend: l = e ? = lost in key v9d; ese by sense]
 
-**275L l11** cargo [?: null or f] se hico la proposi[?: r y]
+**275L l11** cargo se hico la «proposicion»[emend: 7 = p on = ro om = po id = si ~z = r ? = lost in key v9d; proposicion by sense]
 
-**275L l12** al señor «Don»[emend: 20 = d in key v8; Don by sense] Iuan sobre si [?: a group lost]
+**275L l12** al señor Don Iuan sobre si «su»[emend: ? = lost in key v9d; su by sense]
 
-**275L l13** Alteca estaria dispuesto [?: mu]
+**275L l13** Alteca estaria dispuesto «a»[emend: no group of this line gives it in key v9d; a by sense] «pa-»[emend: ? = lost in key v9d; pa by sense]
 
-**275L l14** -sar a esos [?: p in or 5 in] a que respon-
+**275L l14** -sar a esos «Estados»[emend: gin|bin = readings differ in key v9d; Estados by sense] a que respon-
 
-**275L l15** -[?: o] «aceptando»[emend: 6 = o 17 = a 41 = ce 75 = ta 5 = n 38 = do in key v8; aceptando by sense] pasando a pro[?: y]-
+**275L l15** -«dio»[emend: 6 = o in key v9d; dio by sense] acetando pasando a «propo-»[emend: 7 = p on = ro ? = lost in key v9d; propo by sense]
 
-**275L l16** -ner diferentes medios que pu[?: a group lost]-
+**275L l16** -ner diferentes medios que «pudi-»[emend: um = pu ? = lost in key v9d; pudi by sense]
 
-**275L l17** -esen [?: fa go] litar su iorna[?: a group lost]
+**275L l17** -esen «facilitar»[emend: 30 = fa 48 = go ir = li 75 = ta 9 = r in key v9d; facilitar by sense] su «iornada»[emend: 73 = io 9 = r al = na ? = lost in key v9d; iornada by sense]
 
-**275L l18** en «orden»[emend: 100 = ordene in key v9; orden by sense] a las [?: cias] y otras ci[?: a group lost]-
+**275L l18** en orden a las asistencias y otras «cir-»[emend: 42 = ci ? = lost in key v9d; cir by sense]
 
-**275L l19** -cunstancias concerniente-
+**275L l19** -cunstancias «concernientes»
 
-**275L l20** a la meior disposi[?: on] de los
+**275L l20** a la meior «disposicion»[emend: 37 = di 10 = s om = po id = si sg_7bar = not in key ob = on in key v9d; disposicion by sense] de los «ne-»[emend: no group of this line gives it in key v9d; ne by sense]
 
-**275L l21** [?: go] cios segun el estado presen[?: a group lost]
+**275L l21** -gocios segun el estado «presente»[emend: 7 = p en = re ed = se 5 = n ? = lost in key v9d; presente by sense]
 
-**275L l22** de las cosas en que se esta ente[?: e]-
+**275L l22** de las cosas en que se esta «entendi-»[emend: eb = en 76 = te ? = lost in key v9d; entendi by sense]
 
 **275L l23** -endo
 
-**275L l24** el decreto en que S.M. nonbro [?: a group lost]
+**275L l24** el decreto en que S.M. nonbro «a»[emend: no group of this line gives it in key v9d; a by sense] «V.E.»[emend: ? = lost in key v9d; V.E. by sense]
 
-**275R l1** en ese [?: 82] es en el interin que llega
+**275R l1** en ese gouierno es en el interin que llega
 
-**275R l2** su Alteca y [?: m] unque to[?: 88]s deuemo-
+**275R l2** su Alteca y «aunque»[emend: 4|17 = readings differ ub = un f = que in key v9d; aunque by sense] todos deuemo-
 
-**275R l3** -[?: y or ~d] confesar quanto inporta-
+**275R l3** -s confesar quanto inporta-
 
-**275R l4** -ria el que esto fuese a[?: d] mien-
+**275R l4** -ria el que esto fuese «asi»[emend: 17 = a id|20 = readings differ in key v9d; asi by sense] mien-
 
 **275R l5** -tras llega el caso tendra
 
-**275R l6** V.E. [?: so di re] sus «onbros»[emend: 58 = o sg_delta = m 18 = b on = ro 10 = s in key v8; onbros by sense] el pe-
+**275R l6** V.E. «sobre»[emend: od = so n = di en = re in key v9d; sobre by sense] sus ombros el pe-
 
 **275R l7** -so de tantos y tan grandes ne-
 
@@ -136,15 +138,15 @@ once per half.
 
 **275R l10** -ro espero nos desenpenara
 
-**275R l11** a todos el celo y [?: conde] con que V.E.
+**275R l11** a todos el celo y cuydado con que V.E.
 
-**275R l12** atendera a quanto [?: du]ere el
+**275R l12** atendera a quanto fuere el
 
 **275R l13** mayor seruicio de el rey
 
-**275R l14** si V.E. fuere asisti[?: de] como lo
+**275R l14** si V.E. fuere «asistido»[emend: 17 = a id = si y = s 77 = ti 38|36 = readings differ in key v9d; asistido by sense] como lo
 
-**275R l15** espe[?: lo] no dexara de preuenir-
+**275R l15** espero no dexara de preuenir-
 
 **275R l16** -se para la futura campana y si no
 
@@ -156,61 +158,61 @@ once per half.
 
 **275R l20** aunque V.E. sabra meior que yo
 
-**275R l21** lo que «conuiene»[emend: 43 = co 4 = m 52 = ui eb = en l = e in key v8; conuiene by sense] hacer [?: cu, then ab or ad] do se en-
+**275R l21** lo que combiene hacer cuando se en-
 
-**275R l22** -tra a encargar de un [?: 82] tan enre-
+**275R l22** -tra a encargar de un gouierno tan enre-
 
 **275R l23** -dado en un desconcierto conti-
 
-**275R l24** -nuado de cinco anos de que ni el [?: conde]
+**275R l24** -nuado de cinco anos de que ni el
 
 **276L l1** Consejo de Estado ni la Reyna tien-
 
-**276L l2** -n la menor noticia sera muy
+**276L l2** -«nen» la menor noticia sera muy
 
-**276L l3** proposito y parecera muy
+**276L l3** «aproposito» y parecera muy
 
-**276L l4** [?: en] que estos señores sepan [?: l]
+**276L l4** «bien»[emend: eb = en in key v9d; bien by sense] que estos señores sepan «de»[emend: ? = lost in key v9d; de by sense]
 
 **276L l5** lo que V.E. se encarga y asi en-
 
-**276L l6** -[?: ga a ra] en[?: ui sa an] do a mano-
+**276L l6** -«pezara» enuiando a manos «de»
 
-**276L l7** -s la Reyna relaciones de los o-
+**276L l7** la Reyna relaciones de los o-
 
-**276L l8** -[?: ci os] de la infanteria cauall-
+**276L l8** -«ficios»[emend: 42 = ci ot = os in key v9d; ficios by sense] de la infanteria cauall-
 
-**276L l9** -a companias sueltas y de las
+**276L l9** -«eria» companias sueltas y de las
 
-**276L l10** [?: a r] niciones fixas con toda di[?: a group lost]-
+**276L l10** «guarniciones»[emend: 17 = a 9 = r il = ni 42 = ci ob = on et = es in key v9d; guarniciones by sense] fixas con toda «dis-»[emend: 37 = di ? = lost in key v9d; dis by sense]
 
-**276L l11** -tincion otra relacion de [?: a group lost]
+**276L l11** -tincion otra relacion de «lo»[emend: ? = lost in key v9d; lo by sense]
 
-**276L l12** que mira a la artilleria o-
+**276L l12** que mira a la artilleria «o-»[emend: ? = lost in key v9d; o by sense]
 
 **276L l13** -tra de todos los tratados
 
-**276L l14** el estado en que oy estan los que es[?: a group lost]-
+**276L l14** el estado en que oy estan los que «esta-»[emend: et = es ? = lost in key v9d; esta by sense]
 
-**276L l15** -n ratificados los que no lo es[?: p]-
+**276L l15** -n ratificados los que no lo «estu-»[emend: et = es ? = lost in key v9d; estu by sense]
 
-**276L l16** -uieren los [?: un] bsidios que [?: a group lost]
+**276L l16** -uieren los «subsidios»[emend: ub|ud = readings differ 18 = b id = si 37 = di ot = os in key v9d; subsidios by sense] que «es-»[emend: ? = lost in key v9d; es by sense]
 
-**276L l17** [?: ta mo s] obligados a pagar
+**276L l17** -tamos obligados a pagar «a»
 
 **276L l18** los aliados los pagamen-
 
-**276L l19** -s que [?: p ro di xe re n] de los aius-
+**276L l19** -«tos» que «produxeren» de los aius-
 
-**276L l20** -s de las prouincias las [?: a group lost]
+**276L l20** -«tes» de las prouincias las «asistencias»
 
-**276L l21** que de España fueren meneste[?: a group lost]
+**276L l21** que de España fueren «menester»[emend: ep = me el = ne y = s 76 = te ? = lost in key v9d; menester by sense]
 
-**276L l22** para el presupuesto de exercito que [?: a group lost]
+**276L l22** para el presupuesto de exercito que «se»[emend: ? = lost in key v9d; se by sense]
 
 **276L l23** huuiere de formar para la «proxima»[emend: no group of this line gives it in key v8; proxima by sense]
 
-**276L l24** campana escriuien[?: a group lost, m]
+**276L l24** campana «escriuiendo»[emend: et = es in key v9d; escriuiendo by sense] «con»[emend: 19 = c in = ri 52 = ui eb = en 38|36 = readings differ ? = lost in key v9d; con by sense]
 
 **276R l1** toda instancia y claridad a
 
@@ -218,23 +220,23 @@ once per half.
 
 **276R l3** -do a que eso esta reducido
 
-**276R l4** «tanuien»[emend: sg_Abar =  75 = ta 4 = m 52 = ui eb = en in key v8; tanuien by sense] no puedo dexar de[?: #chain] ci-
+**276R l4** tambien no puedo dexar de deci-
 
-**276R l5** -r a V.E. el [?: conde] con que se deue tratar
+**276R l5** -r a V.E. el cuydado con que se deue tratar
 
-**276R l6** con «Holanda»[emend: 87 = hola in key v8; Holanda by sense] y quanto «conuiene»[emend: 43 = co sg_delta = m 52 = ui eb = en l = e in key v8; conuiene by sense] tene-
+**276R l6** con holandeses y quanto combiene tene-
 
-**276R l7** -r los [?: ca m fi a do s] [?: pe lo] esto no
+**276R l7** -rlos «confiados»[emend: 40 = ca in key v9d; confiados by sense] «pero»[emend: 4 = m 32 = fi 17 = a 38 = do y = s em = pe or = lo in key v9d; pero by sense] esto no
 
 **276R l8** ha de ser de manera que lo pade-
 
-**276R l9** -zca el seruicio de el rey [?: ci]
+**276R l9** -zca el seruicio de el rey
 
 **276R l10** como en muchas cosas que se podian
 
-**276R l11** hauer escusado lo ha padecido [?: a group lost]
+**276R l11** hauer escusado lo ha padecido
 
-**276R l12** [?: ca n] el rey de «Ingalaterra»[emend: ib = in 45 = ga ar = la 76 = te an = ra in key v8; Ingalaterra by sense] ha u-
+**276R l12** «con»[emend: 40 = ca 5 = n in key v9d; con by sense] el rey de Ingalatera ha u-
 
 **276R l13** -sado el Conde de Monterey alguna-
 
@@ -250,60 +252,60 @@ once per half.
 
 **276R l19** pudiere confiar a este rey
 
-**276R l20** y «uorrar»[emend: 53 = uo an = ra 9 = r in key v8; uorrar by sense] las malas inpresi-
+**276R l20** y borar las malas inpresi-
 
-**276R l21** -ones que ha concebido con el [?: 82] pa-
+**276R l21** -ones que ha concebido con el gouierno pa-
 
 **276R l22** -sado creo hara V.E. el seruicio
 
 **277L l1** a nuestro amo
 
-**277L l2** a «Don»[emend: 20 = d in key v8; Don by sense] Manuel de Lira es menes[?: a group lost]
+**277L l2** a Don Manuel de Lira es «menester»[emend: ep = me el = ne y = s ? = lost in key v9d; menester by sense]
 
-**277L l3** estarle muy encima por que se ha pa[?: p]
+**277L l3** estarle muy encima por que se ha «pasado»[emend: am = pa ? = lost in key v9d; pasado by sense]
 
-**277L l4** con el seguro de secretario [?: mu e]
+**277L l4** con el seguro de secretario «muerto»[emend: up = mu ? = lost in key v9d; muerto by sense]
 
-**277L l5** a enpenos y determinaciones [?: a group lost] que [?: a group lost]
+**277L l5** a enpenos y determinaciones «que»[emend: ? = lost in key v9d; que by sense] «todo»[emend: f = que ? = lost in key v9d; todo by sense]
 
-**277L l6** el Consejo de Estado hiciera repa[?: p]
+**277L l6** el Consejo de Estado hiciera «reparo»[emend: en = re in key v9d; reparo by sense] «de»[emend: am = pa ? = lost in key v9d; de by sense]
 
 **277L l7** proponerlas
 
-**277L l8** [?: a, cancelled by the sign above it] todas estas racones creo la[?: a group lost]
+**277L l8** todas estas racones creo «las»[emend: ar = la ? = lost in key v9d; las by sense]
 
-**277L l9** tendra V.E. mui presentes [?: po ro, a group lost]
+**277L l9** tendra V.E. mui presentes «pero»[emend: om = po in key v9d; pero by sense] «nu-»[emend: on = ro ? = lost in key v9d; nu by sense]
 
-**277L l10** [?: es t ra] amistad y el de[?: ed or ex]o de lo[?: a group lost]
+**277L l10** -estra amistad y el deseo de «los»[emend: or = lo in key v9d; los by sense] «a-»[emend: ? = lost in key v9d; a by sense]
 
-**277L l11** -ciertos de V.E. me han dado alien[?: a group lost]
+**277L l11** -ciertos de V.E. me han dado «aliento»[emend: 17 = a ix = li eb = en ? = lost in key v9d; aliento by sense]
 
-**277L l12** a proponerselas y asi en lo que yo en-
+**277L l12** a proponerselas y asi en lo que yo «ente-»[emend: eb = en in key v9d; ente by sense]
 
-**277L l13** -[?: n]diere como en la solicitud [?: l]
+**277L l13** -ndiere como en la solicitud «de»[emend: no group of this line gives it in key v9d; de by sense] «que»[emend: ? = lost in key v9d; que by sense]
 
-**277L l14** V.E. sea asistido se hara todo lo
+**277L l14** V.E. sea asistido se hara todo lo «po-»
 
-**277L l15** -sible V.E. tenga buen animo que para [?: l]
+**277L l15** -sible V.E. tenga buen animo que para «esta-»[emend: ? = lost in key v9d; esta by sense]
 
-**277L l16** [?: s n] casiones son los «onbres»[emend: no group of this line gives it in key v8; onbres by sense] [?: a group lost]
+**277L l16** -s «ocasiones»[emend: 5 = n 40 = ca id = si ob = on et = es in key v9d; ocasiones by sense] son los ombres «gran-»[emend: ? = lost in key v9d; gran by sense]
 
 **277L l17** -ndes
 
-**277L l18** [?: opening sign] aora es ocasion [?: l]
+**277L l18** aora es ocasion «de» «que»
 
-**277L l19** V.E. pueda fauorecer a [?: x]
+**277L l19** V.E. pueda fauorecer a «Don»[emend: ? = lost in key v9d; Don by sense]
 
-**277L l20** Pedro de Oreytia si[?: a group lost]
+**277L l20** Pedro de Oreytia «sigu-»[emend: id = si ? = lost in key v9d; sigu by sense]
 
-**277L l21** [?: i en do, the end of a word begun in the lost group] mi exemplar pu-
+**277L l21** -iendo mi exemplar pu-
 
-**277L l22** -[?: de s] desde ahi consulte la
+**277L l22** -«es»[emend: no group of this line gives it in key v9d; es by sense] desde ahi consulte la «p-»[emend: no group of this line gives it in key v9d; p by sense]
 
-**277L l23** [?: la z a] de hacienda a [?: 38 or 88, a group lost]
+**277L l23** -laza de hacienda a «Don»[emend: 38 = do ? = lost in key v9d; Don by sense]
 
-**277L l24** Agustin Espinola que con[?: a group lost]
+**277L l24** Agustin Espinola que «consiguio»[emend: 43 = co 5 = n ? = lost in key v9d; consiguio by sense]
 
-**277R l1** y despues que [?: l l g u e] a s le-
+**277R l1** y despues que «llegue»[emend: 3 = l e = l h = g 12 = u l = e in key v9d; llegue by sense] aqui le
 
-**277R l2** -sa que la de «erra»[emend: no group of this line gives it in key v9; erra by sense]
+**277R l2** saque la de guerra [?: 8]

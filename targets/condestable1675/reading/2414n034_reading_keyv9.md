@@ -1,4 +1,6 @@
-# 2414n034: the Constable of Castile to the Duke of Villahermosa, 28 Feb 1675, Mss/2414 no. 34 (vol. 7 images 94 R-95 R), read with key v9
+# 2414n034: the Constable of Castile to the Duke of Villahermosa, 28 Feb 1675, Mss/2414 no. 34 (vol. 7 images 94 R-95 R), read with key v9d (the file keeps its old name)
+
+**Night of 26 Dec 2026: this is the reading with key v9d, 265 of 273 words (0.971).** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/2414n034_keyv9d.txt`. The notes below were written for earlier states.
 
 26 Dec 2026, last: **265 of 273 words (0.971) from the image alone; 269 (0.985) with the sentence as well.** Read with key v9c (`verification/KEY_V9C.md`). *la suya* (94R l10) and
 *solo* (95L l1) are corrected on the image; *Conde*, *tenido*, *negocios* and *planta* stay marked, because the ink leaves a second shape open in one sign of each (`verification/LOOK_2414n034.md`).
