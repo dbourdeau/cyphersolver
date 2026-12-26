@@ -1,8 +1,7 @@
 # Ferdinand II to Garcilaso de la Vega, 31 August 1498: the passages in Garcilaso's cipher (catalogue no. 349)
 
-Status: attempted, open. The two passages in the second cipher are located, transcribed and attacked; every key
-reachable online was tested and excluded. The likely key is in RAH Colección Salazar y Castro A-11, which is not
-digitised.
+Status: in progress. The ten lines are read in part: 64 of 111 words (57.7%) stand on sure signs. The letter key was found by Andrew Sabo in December 2026 (issue #4217). The word signs are mostly proposals, and the head line is not read.
+Key state: partial (letters recovered; two word signs sure, the others proposed or open).
 
 ## The target
 
@@ -15,12 +14,36 @@ The letter is in two hands and two systems (Parisi n. 13, n. 71, n. 89):
 
 | part | where | cipher | state |
 |---|---|---|---|
-| head, 1 line + 4 signs | image P5, above "Copia" | Garcilaso's cipher (the "fourth variant") | unread |
+| head, 1 line + 4 signs | image P5, above "Copia" | Garcilaso's cipher (the "fourth variant") | not read |
 | "Copia" (the Escrivà letter) | P5–P7, P1–P4 | Escrivà cipher no. 2 | printed by Parisi 2004, pp. 105–109 |
-| ten lines before the date | foot of P4, then "xxxi de agosto de xcviij" in clear and two rubricas | Garcilaso's cipher | unread |
+| ten lines before the date | foot of P4, then "xxxi de agosto de xcviij" in clear and two rubricas | Garcilaso's cipher | read in part, 26 Dec 2026 |
 
 Parisi printed the body and left both Garcilaso passages as "[...]": "este sistema no ha sido todavía descifrado"
 (n. 13). The DECODE image order is not the folio order: P5 (with "N 83" and "Copia") is the first page.
+
+## The reading of December 2026
+
+Andrew Sabo (lessoteric), with Claude agents, issue #4217; texts CC BY 4.0, code MIT.
+[Signs](sabo/ct_ours.txt) · [key](sabo/KEY.tsv) · [script](decode.py) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md) · [blind run](sabo/blind/)
+
+**What it says.** The king writes of "nuestro muy santo padre", "la dicha paz" and the Church. Seeing that [no ambassador is needed in Italy] "saluo ahy" (at Rome), Lorenzo Suárez, Don Juan Manuel, "el racional" (Joan Escrivà) and Claver are to come away, and Garcilaso is told "tened [mucho] cuydado daqui adelante". These are the king's envoys at Venice, Genoa, Naples and Milan (Parisi 2004, p. 57). The words in brackets are proposals.
+
+**The key.** 43 letter shapes stand for 19 letters. Other signs, mostly a small letter with a second letter above it, stand for words. *a^q* = que and *.^e* = el are sure. The rest are proposed from the sense or open.
+
+**Why the letters are right.**
+- A second agent, which had only the transcription, gave the same letter to 220 of 225 letter signs; its solver alone gave 206 to 211.
+- Our transcription of 26 October was made before anybody had a reading. Aligned with the new one, with one letter for each of our signs, 202 of 219 letter signs agree, and it gives "nuestro muy santo", "a lorenço suarez y a don iu", "y al racional y a clauer" by itself (review of 26 December).
+- The posted files have the stated SHA-256, and the script gives the stated counts (276 signs, 76 different, 225 letter signs). The review did not run the blind solver again.
+
+**The count.** 64 of 111 words stand on letter signs and the two sure word signs. The review comment said "about 68"; that count also took in *a^r* = que and *h^n* = nos, which are good but not sure.
+
+**Weak places.** "ec[e]p[t]ado" rests on a sign used once. The signs *arar* and *erer* (read -emos, -remos) may be delimiters instead (Jason Yao, issue #2177); then the verbs in brackets fall.
+
+**A second letter in probably the same cipher.** Miguel Vázquez-Prada Baillet published a key for RAH Salazar y Castro A-11, ff. 121r-122v, on the same day ([Zenodo](https://doi.org/10.5281/zenodo.25657018), 26 Dec 2026, CC BY 4.0). The two keys were found separately. Compared by description only (Andrew Sabo), 20 signs have the same shape and letter, 8 more probably, and one differs: the chi-like sign is z here ("paz", "Suarez") and t there. The images were not compared.
+
+**A correction to the notes below.** The letter of 3 October 1496 (A-11, f. 111), which Parisi took for the likely key, is in another cipher. Ff. 121r-122v have no clear text beside them (Vázquez-Prada Baillet 2026, as reported in issue #4217).
+
+No person has checked the signs or the reading. A reader of old Spanish should look at lines 2 to 6.
 
 ## What was checked first (26 Oct 2026)
 
@@ -89,15 +112,17 @@ Results (26 Oct 2026, `run_merge.log`, `run_control.log`):
   homophones are below what this method can break even with a perfect transcription and no nomenclator. The real text
   also has code groups, name signs and transcription doubt.
 
-Conclusion: the passages cannot be read ciphertext-only at this length. They need the key, or more text in the same
-cipher.
+Conclusion in October: the passages cannot be read ciphertext-only at this length. **This was wrong** (26 Dec 2026): a solver that lets a sign be a whole word, on a transcription that keeps the signs apart, found the letters. Our solver had no place for word signs.
+
+## Transcription doubts
+
+- `J?`, `H?`, `?^p` and the two `?` of line 2 - read: doubtful signs in sabo/ct_ours.txt; checked: image (the plate in Parisi 2004, a small half-tone), decode; open, to be looked at on a full-size image
+- `5` (L3, once) - read: t; checked: image, decode; doubtful, the blind run gave i
 
 ## Remaining gaps
 
-- Head line (H0, H0b; about 35 signs) - blocker: no-key-material; Garcilaso's own cipher, whose deciphered specimens
-  are in RAH Salazar A-11 (ff. 109–111 and 121–125), not digitised
-- Ten-line postscript (L1–L10; about 280 signs) - blocker: no-key-material; same key; ciphertext-only fails at this
-  length (see control)
+- Word signs of the ten lines, and words in holes (47 of 111 words) - blocker: workable; compare with RAH Salazar A-11 ff. 121r-122v, sign by sign, on the images
+- Head line (H0, H0b; about 35 signs) - blocker: workable; the letter key has not been tried on it on the image
 
 ## Escalation
 
@@ -108,15 +133,15 @@ cipher.
 - [x] key rebuild: ciphertext-only homophonic annealing with an in-domain model; failed (control below the bar)
 - [ ] print/archive (next): AGS Patronato Real on PARES may hold Garcilaso's own Rome despatches of 1494-99 with their decipherments; the PARES search returned HTTP 429 (rate limit) on 26 Oct 2026, both scripted and in the browser, so it is untried. Search `catalogo/find?texto=Garcilaso de la Vega&anio1=1494&anio2=1500` first
 - [x] print (later, 26 Oct): BNE holds five Garcilaso letters (datos.bne.es XX1338429: to the Monarchs 8 Nov [1496], to Cisneros, to Ferdinand 25 Aug 1500, to Almazán [1493]), none described as ciphered. Usoz printed his clear letter to the Monarchs of April 1498 (San Sebastián 1842, IA `cartalosreyesdf00spaigoog`): Cesare Borgia's Neapolitan marriage, the Calahorra bishop's trial, the infanta María and the duke of Calabria. Topics only, no crib that aligns with the postscript signs
-- [ ] retry: needs images of RAH Salazar A-11 ff. 109–111 and 121–125 (Garcilaso's cipher letters with their
-  decipherments); request from the RAH, then rebuild the alphabet and code from the 1496 letters and apply it here
+- [ ] retry: the word signs against RAH Salazar A-11 ff. 121r-122v (Vázquez-Prada Baillet 2026), and the head line with the letter key
 
 ## Files
 
-- `ct.txt` transcription; `solve.py`, `control.py`, `run_*.log` solver runs
+- `sabo/` transcription, key and script of December 2026, unchanged; `sabo/blind/` the blind run; `decode.py`, `decryption.txt`, `reading.md`, `translation.md`
+- `ct.txt` our transcription of October; `solve.py`, `control.py`, `run_*.log` solver runs
 - `lit/parisi2004.txt` (the model corpus); the Parisi and Villanueva Morte PDFs and the Tomokiyo pages are kept locally, git-ignored
 - `img/`, `key/` DECODE images (git-ignored; not public domain)
 
 ## Dudout corrections, 29 Oct 2026
 - ct.txt checked sign by sign on the full-resolution R10180 P4/P5 images: about 310 of 315 tokens agree. Suggested: H0 token 28 g^n is the same sign as L6 y^n (so y^n); L1 has a superscript 'oto' over S8 b (not noted); L5 ends with an extra division mark after BB; L7 has a three-dot mark between B and BB; L2 opening '? i' is more likely '- TA'. No key found: the Gran Capitan keys cover only 45% / 37% of tokens by shape.
-(Brice Dudout, research/dudout_2026-10-29/; his findings, not re-checked here.)
+(Brice Dudout, research/dudout_2026-10-29/; findings not re-checked here.)
