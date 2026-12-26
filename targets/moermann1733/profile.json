@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "target": "moermann1733",
+ "title": "Bavarian drafts from Vienna, August 1733 to July 1734 (BayHStA Gesandtschaft Wien 215, 226, 227): the large French code of the envoy Mörmann, copied again and read in part",
+ "documents": [
+  {
+   "id": "wien215",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 215, images 067-068, 154-160",
+   "date": "August-October 1733",
+   "year": 1733,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 816,
+    "distinct": 284,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/numbers-wien215.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, CC0, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Copied again by agents without the key; the copies of October and November 2026 misread the open 8."
+   }
+  },
+  {
+   "id": "wien226",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 226, images 004, 006-011, 024-026, 029, 031, 034",
+   "date": "January-February 1734",
+   "year": 1734,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 869,
+    "distinct": 298,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/numbers-wien226.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, CC0, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Copied again by agents without the key; the copies of October and November 2026 misread the open 8."
+   }
+  },
+  {
+   "id": "wien227",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 227, images 009-011, 013, 033, 050, 062, 070, 085, 086, 094, 095",
+   "date": "May-July 1734",
+   "year": 1734,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 630,
+    "distinct": 236,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/numbers-wien227.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, CC0, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Copied again by agents without the key; the copies of October and November 2026 misread the open 8."
+   }
+  },
+  {
+   "id": "wien227-control",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 227, images 096-099, 107, 116, 118, 123, 124",
+   "date": "July 1734",
+   "year": 1734,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 442,
+    "distinct": 200,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/numbers-wien227-control.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, CC0, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies by agents without the key; same figures everywhere."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "A one-part French code with numbers up to about 4,300: letters, syllables and words in alphabetical blocks, names with a letter before the number; strokes under a figure drop letters at the start or the end of the word.",
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 584,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 461,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": 165
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "entries counts the lines of key.tsv, among them the forms with strokes and numbers seen only in Wien 245 to 253. Numbers of the second code are counted among the numbers without a value."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Some words are written above the numbers at the time on Wien 215 and 226. The letters as received in Munich were not seen.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "tools/compter.py",
+   "tools/compter_new.py",
+   "tools/epreuve4.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "All pages copied again without the key. The older copies gave the open form of the figure 8 as 00, 0 or 01; words written above the numbers at the time settle it. Of 2,027 numbers 315 differ only by that.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key of moermann1735 (285 entries) on the new copies: 709 of 1,346 words sure, against 568 with the old copies and the key of 3 December. These drafts built that key, so this is no independent control.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "187 numbers added from the sense and the alphabetical order; 712 words sure, 405 probable, 45 weak, 184 open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Key frozen, then tried once on nine openings that never served it (Wien 227, images 096 to 124): rank 1 of 2,001 for the whole key of moermann1735 (z 9.2), for its added values alone (z 7.0) and for the values added here alone (35 places, z 6.4).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "fraction_read": 0.517,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 847/1637; probable, weak and open words are holes. With the probable ones 1316/1637 = 0.803.",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Key built by the same contributor on these drafts and extended on Wien 245, 246 and 253; corrected and extended here.",
+  "first_break": false,
+  "key_evidence": "On nine openings that never served the key: -1.876 per letter, best of 2,000 shuffled keys -2.244.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "volumes found and brought in; copies, tests and reading by Claude agents run by Brice Dudout; the earlier key began with an independent reading by Fable (Anthropic API)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "persons and powers",
+    "blocker": "workable",
+    "detail": "most names with a letter before the number, and 372, 1512, 1536, 3026; pages with words above the numbers may name them"
+   },
+   {
+    "item": "disagreements between the old and the new copies",
+    "blocker": "workable",
+    "detail": "46 numbers differ by a figure other than the 8; only some were seen again on the image"
+   },
+   {
+    "item": "other pages of the three volumes",
+    "blocker": "workable",
+    "detail": "not read here"
+   },
+   {
+    "item": "letters as received in Munich",
+    "blocker": "needs-physical-access",
+    "detail": "not seen; may carry a decipherment"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wien215",
+    "transcription": [
+     "transcription/wien215-067.txt",
+     "transcription/wien215-068.txt",
+     "transcription/wien215-154.txt",
+     "transcription/wien215-155.txt",
+     "transcription/wien215-156.txt",
+     "transcription/wien215-157.txt",
+     "transcription/wien215-158.txt",
+     "transcription/wien215-159.txt",
+     "transcription/wien215-160.txt"
+    ],
+    "decryption": [
+     "decryption/wien215-067.txt",
+     "decryption/wien215-068.txt",
+     "decryption/wien215-154.txt",
+     "decryption/wien215-155.txt",
+     "decryption/wien215-156.txt",
+     "decryption/wien215-157.txt",
+     "decryption/wien215-158.txt",
+     "decryption/wien215-159.txt",
+     "decryption/wien215-160.txt"
+    ],
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/drafts.md",
+    "translation": "reading/drafts_en.md",
+    "summary": "Talk that the Emperor will attack the Elector; a man called 1512 on a division of the States of the Emperor after his death, on the agent Hart, dangerous and paid by others, and on an alliance between France and another power.",
+    "cipher_markup": "**",
+    "cipher_words": 469,
+    "holes": 258,
+    "read_share": 0.449,
+    "note": "Every word that needs a value found from the sense, is weak or is open counts as a hole. The English version is condensed. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien226",
+    "transcription": [
+     "transcription/wien226-004.txt",
+     "transcription/wien226-006.txt",
+     "transcription/wien226-007.txt",
+     "transcription/wien226-008.txt",
+     "transcription/wien226-009.txt",
+     "transcription/wien226-010.txt",
+     "transcription/wien226-011.txt",
+     "transcription/wien226-024.txt",
+     "transcription/wien226-025.txt",
+     "transcription/wien226-026.txt",
+     "transcription/wien226-029.txt",
+     "transcription/wien226-031.txt",
+     "transcription/wien226-034.txt"
+    ],
+    "decryption": [
+     "decryption/wien226-004.txt",
+     "decryption/wien226-006.txt",
+     "decryption/wien226-007.txt",
+     "decryption/wien226-008.txt",
+     "decryption/wien226-009.txt",
+     "decryption/wien226-010.txt",
+     "decryption/wien226-011.txt",
+     "decryption/wien226-024.txt",
+     "decryption/wien226-025.txt",
+     "decryption/wien226-026.txt",
+     "decryption/wien226-029.txt",
+     "decryption/wien226-031.txt",
+     "decryption/wien226-034.txt"
+    ],
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/drafts.md",
+    "translation": "reading/drafts_en.md",
+    "summary": "The Princess of Brunswick repeats the talk that Törring draws a French pension that came as a dowry; the Elector is said to do himself wrong by his mistresses; Hart cannot always be trusted.",
+    "cipher_markup": "**",
+    "cipher_words": 496,
+    "holes": 226,
+    "read_share": 0.544,
+    "note": "Every word that needs a value found from the sense, is weak or is open counts as a hole. The English version is condensed. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien227",
+    "transcription": [
+     "transcription/wien227-009.txt",
+     "transcription/wien227-010.txt",
+     "transcription/wien227-011.txt",
+     "transcription/wien227-013.txt",
+     "transcription/wien227-033.txt",
+     "transcription/wien227-050.txt",
+     "transcription/wien227-062.txt",
+     "transcription/wien227-070.txt",
+     "transcription/wien227-085.txt",
+     "transcription/wien227-086.txt",
+     "transcription/wien227-094.txt",
+     "transcription/wien227-095.txt"
+    ],
+    "decryption": [
+     "decryption/wien227-009.txt",
+     "decryption/wien227-010.txt",
+     "decryption/wien227-011.txt",
+     "decryption/wien227-013.txt",
+     "decryption/wien227-033.txt",
+     "decryption/wien227-050.txt",
+     "decryption/wien227-062.txt",
+     "decryption/wien227-070.txt",
+     "decryption/wien227-085.txt",
+     "decryption/wien227-086.txt",
+     "decryption/wien227-094.txt",
+     "decryption/wien227-095.txt"
+    ],
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/drafts.md",
+    "translation": "reading/drafts_en.md",
+    "summary": "An interview Törring is thought to have had, its day and place known in Vienna; letters of the Emperor and other papers procured through Hart.",
+    "cipher_markup": "**",
+    "cipher_words": 381,
+    "holes": 150,
+    "read_share": 0.606,
+    "note": "Every word that needs a value found from the sense, is weak or is open counts as a hole. The English version is condensed. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien227-control",
+    "transcription": [
+     "transcription/wien227-096.txt",
+     "transcription/wien227-097.txt",
+     "transcription/wien227-098.txt",
+     "transcription/wien227-099.txt",
+     "transcription/wien227-107.txt",
+     "transcription/wien227-116.txt",
+     "transcription/wien227-118.txt",
+     "transcription/wien227-123.txt",
+     "transcription/wien227-124.txt"
+    ],
+    "decryption": [
+     "decryption/wien227-096.txt",
+     "decryption/wien227-097.txt",
+     "decryption/wien227-098.txt",
+     "decryption/wien227-099.txt",
+     "decryption/wien227-107.txt",
+     "decryption/wien227-116.txt",
+     "decryption/wien227-118.txt",
+     "decryption/wien227-123.txt",
+     "decryption/wien227-124.txt"
+    ],
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/control-pages.md",
+    "translation": "reading/drafts_en.md",
+    "summary": "A letter to the Emperor of which a copy is hoped for; whether ministers should be told; an affair to be kept secret. Pages that never served the key.",
+    "cipher_markup": "**",
+    "cipher_words": 291,
+    "holes": 156,
+    "read_share": 0.463,
+    "note": "Every word that needs a value found from the sense, is weak or is open counts as a hole. The English version is condensed. reading_review is left to the reviewer."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

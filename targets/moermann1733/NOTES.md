@@ -1,0 +1,88 @@
+# Vienna, August 1733 to July 1734 (BayHStA, Gesandtschaft Wien 215, 226, 227): French drafts of the Bavarian envoy Mörmann, copied again and read in part
+
+Status: in progress; read in part. 847 of 1,637 cipher words are sure (0.517); with the probable ones 1,316 (0.803).
+
+Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
+
+**The key was built on these same drafts.** The key of 3 December 2026 (160 entries) came from Wien 215, 226 and 227; it was then extended to 285 entries on Wien 245, 246 and 253 (`moermann1735`, PR #4189, open). Reading 215, 226 and 227 again with it is no independent control. The only pages here that never served the key are Wien 227, images 096 to 124; the tests below use those alone.
+
+## Documents
+
+Bayerisches Hauptstaatsarchiv (BayHStA), München, Gesandtschaft Wien 215, 226 and 227. Drafts of Franz Hannibal von Mörmann, Vienna, to Count Törring, Munich, in French, numbers and clear text mixed. Images: BayHStA, CC0, 2000 pixels wide; not in this repository.
+
+| Pages | Date | Cipher words | Sure | Probable | Weak | Open |
+|---|---|---|---|---|---|---|
+| Wien 215, images 067-068, 154-160 | 19 August; 17 October 1733 | 469 | 211 | 172 | 16 | 70 |
+| Wien 226, images 004, 006-011, 024-026, 029, 031, 034 | January-February 1734 | 496 | 270 | 137 | 19 | 70 |
+| Wien 227, images 009-011, 013, 033, 050, 062, 070, 085, 086, 094, 095 | May-July 1734 | 381 | 231 | 96 | 10 | 44 |
+| Wien 227, images 096-099, 107, 116, 118, 123, 124 | July 1734 | 291 | 135 | 64 | 8 | 84 |
+
+Images 113, 121 and 122 of Wien 227 were copied too; they have no cipher. The other pages of the volumes were not read here. Catalogue entry 582 (Wien 201 and 215) covers more than these pages and stays open.
+
+## Rules for the words
+
+*Sure*: every number has grade A (word written above it at the time) or B (value of the first key, probable before this work), and the sense holds. *Probable*: all numbers have a value, at least one of grade C or D. *Weak*: one number lacks a value but the word can be supplied, or the word is doubtful. *Open*: the rest. A value found here from the sense gets C or D, so it can never make a word sure. Two groups of the second code are not counted.
+
+## What changed
+
+**1. A misread figure.** In Wien 226 and 227 the figure 8 often has an open form, two small loops side by side. The copies of October and November 2026 gave it as 00, 0 or 01. Words written above the numbers at the time, on Wien 226 image 007, settle it: *m* stands over 68 (copied 60), *t* over 78 (701), *de* over 382 (3012), *tie* over 1281 (1201), *re* over 1085 (1005), *il a été* over 4188 (41000). All pages were copied again by agents without key or reading. Of 2,027 numbers, 1,554 are the same in the old copy, 315 differ only by that open 8, 22 have the 8 copied in another way, 46 differ by another figure and 90 were missing.
+
+**2. Words, before and after,** on the 1,346 cipher words read before:
+
+| | Sure | Probable | Weak | Open | Sure, share | With probable |
+|---|---|---|---|---|---|---|
+| old copies, key of 3 December | 568 | 108 | 61 | 609 | 0.421 | 0.502 |
+| new copies, key of `moermann1735` unchanged | 709 | 193 | 79 | 365 | 0.526 | 0.670 |
+| new copies, with the values added here | 712 | 405 | 45 | 184 | 0.528 | 0.829 |
+
+The two causes were separated afterwards, outside the protocol (`tools/compter_croise.py`): the new copies with the key of 3 December give 607 sure words, the old copies with the key of `moermann1735` 615, both together 709. The values added here bring only 3 more sure words; their gain is in the probable ones, which rest on the sense.
+
+**3. The key.** `key.tsv` has 461 entries (106 A, 33 B, 253 C, 69 D): 187 numbers were added, almost all from the sense and the alphabetical order.
+
+Withdrawn, since the number does not exist and came only from the misread 8 or 9: 629, 700, 1001, 1005, 3002, 3012, 7500, 10005, 10015, 10100, 41000.
+
+**4. Contradictions with the key of `moermann1735`.** That folder should take these over:
+
+| Number | There | Here | Why |
+|---|---|---|---|
+| 4206 | a (D) | il sera (C) | *elle sera informée*, *sera préféré*, with strokes for *il* |
+| 1140 | ri (D) | roi, ro (C) | *l'end-roi-t*, *p-ro-curer* |
+| 303 | chez (B) | che (C) | *che-z*; the following 84 had been missed |
+| 701 | t (A) | inf (C) | *inf-or-mer* four times; the *t* of the time stands over 78 |
+| 1340 | voi (A) | visi (C) | *des visi-tes*; the *voi* of the time stands over 1346 |
+| 629 | gag (A) | withdrawn; 623 gag (A) | copied wrong |
+
+60 keeps the value null; the *m* once seen above it stands over 68.
+
+## Control
+
+The protocol was hashed before any count (`verification/PROTOCOLE.md`, `PROTOCOLE-2.md`, `GEL-*.txt`, in French). The key was frozen before the reader of these pages opened Wien 227, images 096 to 124. Two agents without key copied those images; their figures agree everywhere, with doubts marked on six numbers and small differences in notation. One measurement, order-5 French letter model, 2,000 keys shuffled within the same number series, pass mark set in advance (rank 1 for the whole key, best 1 % for the added values, z at least 3):
+
+| Values shuffled | Places | Per letter | Shuffled mean | Best | Rank | z |
+|---|---|---|---|---|---|---|
+| whole key of `moermann1735` | 300 | -1.899 | -2.321 | -2.177 | 1 of 2,001 | 9.2 |
+| only the values added in `moermann1735` | 46 | -1.904 | -2.001 | -1.957 | 1 of 2,001 | 7.0 |
+| only the values added here | 35 | -1.876 | -1.950 | -1.910 | 1 of 2,001 | 6.4 |
+| whole new key (not in the protocol) | 334 | -1.876 | -2.372 | -2.244 | 1 of 2,001 | 11.0 |
+
+The third line rests on 29 of the 191 tested additions; the others are not tested by it. On these pages the unchanged key of `moermann1735` gives 135 sure and 44 probable words of 291, the new key 135 and 64.
+
+## Limits
+
+- The copies, the word division and the reading are by Claude agents. The word division was made with the reading in view and is the same for all three lines of the before-and-after table.
+- Departure from the protocol: it asked that every disagreement other than the open 8 be seen again on the image. Only some were; for the rest the new copy is kept.
+- Most persons and powers with a letter before the number, and code words such as 372, 1512, 1536 and 3026, are open.
+- Grade C and D values are readings from the sense. A second reader may well correct some.
+- `tools/epreuve4.py` had one fallback path of the working computer removed after the run; its hash therefore differs from `GEL-3.txt`, and it gives the same output.
+
+## Reading, in short
+
+August 1733: talk that the Emperor will attack the Elector, and a report to Munich. October 1733: a man called 1512 says that after the death of the Emperor his States would be divided, warns that the agent Hart is dangerous and paid by others, and reports that the alliance between France and another power is concluded. January 1734: the Princess of Brunswick repeats the talk that Törring draws a French pension that came as a dowry. February 1734: the Elector is said to do himself wrong by his mistresses. June and July 1734: letters and papers procured through Hart and others, an interview Törring is thought to have had, and caution about secrets.
+
+## Files
+
+- `key.tsv`: the key, with grade and source of each value.
+- `transcription/`: the new copies. `decryption/`: unedited output of the key.
+- `reading/drafts.md`, `reading/control-pages.md`: French reading. `reading/drafts_en.md`: condensed English version.
+- `copies/`: the new copies as hashed, the old ones (`anciennes`), the two copies of the control pages (`inedites-A`, `inedites-B`).
+- `verification/`: protocols, hashes, word tables, results; `K6.tsv` is the key of 3 December, `key.tsv` there is the key of `moermann1735`, `key-2.tsv` the new key as hashed. `tools/`: the programs.
