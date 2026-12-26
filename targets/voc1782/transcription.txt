@@ -1,16 +1,18 @@
-# Three 1782 cipher letters of the Dutch East India Company (VOC) Secret Committee
-# Archive: Nationaal Archief, The Hague, 1.04.02 (VOC), inv. 4537, scans 235-244, 251-254, 275-277.
+# Four documents in the 1749 Dutch East India Company (VOC) Secret Committee key:
+#   - Three 1782 cipher letters: Nationaal Archief, The Hague, 1.04.02 (VOC), inv. 4537, scans 235-244, 251-254, 275-277
+#     (clear fair copies: inv. 4538, scans 127-133, 135-138, 143-148).
+#   - One 9 September 1756 wartime recognition signal: inv. 4532, scan 0073 (verso 0074, docket 0076; no separate clear copy).
 # Key: 20 August 1749 Generaale Sleutel N° 1, inv. 4532, scans 49-50, 53, 55-57.
-# Clear fair copies: inv. 4538, scans 127-133, 135-138, 143-148.
 #
 # Diplomatic pre-key transcription (zero post-clear-copy alterations):
-#   N.             = cipher numeral 1-26 (bidirectional: numbers encode letters, letters encode numbers)
-#   ^N.            = 1782 clerk interlinear caret insertion
-#   +N.            = 1782 clerk marginal insertion keyed to an in-line caret
-#   [SYM_...]      = 1749 graphic nomenclator character (5 distinct signs used in 1782)
-#   [?N] / [?A/B]  = visually doubtful digit marked before reading the key/clear copy
-#   [DEL]          = crossed-out token(s) on the manuscript (excluded from decoding)
-#   [MARGIN:9.]    = left-margin note without an in-line caret (excluded from in-line stream)
+#   N.                  = cipher numeral 1-26 (bidirectional: numbers encode letters, letters encode numbers)
+#   a. .. z.            = reverse letter-as-numeral token (c. misread for l.=17 in 1782-01-25; i., k., o., s., v., ij. in 1756-09-09)
+#   ^N.                 = 1782 clerk interlinear caret insertion
+#   +N.                 = 1782 clerk marginal insertion keyed to an in-line caret
+#   [SYM_...] / SIGN_*  = 1749 graphic nomenclator character (29 distinct signs used across the four documents)
+#   [?N] / [?A/B]       = visually doubtful digit marked before reading the key/clear copy
+#   [DEL]               = crossed-out token(s) on the manuscript (excluded from decoding)
+#   [MARGIN:9.]         = left-margin note without an in-line caret (excluded from in-line stream)
 
 == 1782-01-17 ==
 # 17 January 1782 — Joint Secret Committee & Geheime Commissie (The Hague) to Governor and Secunde at the Cape of Good Hope (NL-HaNA 1.04.02 inv. 4537, scans 235-244; clear copy inv. 4538, scans 127-133)
@@ -551,7 +553,7 @@ s276.L12: 7. 13. 9. 19. 19. 22. 4. 25. 9. 14. 22. 11. 14.
 s276.L13: 18. 22. 6. 13. 14. 25. 9. 14. [?7/15] 21. 21. 14. 22. 5.
 s276.L14: 4. 4. 22. 9. 14. 14. 17. 14. 25. 12. 6. 9. 19. 10.
 s276.L15: 7. 25. 23. 14. 10. 10. 14. 18. 14. 25. 12. 4. 4. 22.
-s276.L16: 9. 7. 10. 10. 6. 9. ^5. 18. 14. 12. 22. 7. 26. 23. 10.
+s276.L16: 9. 7. 18. 10. 6. 9. ^5. 18. 14. 12. 22. 7. 26. 23. 10.
 s276.L17: 26. 4. 21. 13. 19. 18. 25. 7. 14. 5. 5. 26. 23.
 s276.L18: 14. 14. 13. 14. 25. 3. 4. 4. 22. [?7/15] 25. 9. 7. 14. 25.
 s276.L19: 3. 19. 25. 10. 14. 18. 22. 4. 4. 10. 25. 24. 10.
@@ -591,3 +593,49 @@ s277.L12: 21. 14. 10. 13. 19. 22. 10. 7. 26. 24. 17. 7. 14. 22. 14.
 s277.L13: 5. 26. 23. 14. 14. 13. 14. 25. 3. 19. 25. 9. 14. 18. 4.
 s277.L14: 14. 9. 14. 22. 14. 25. 9. 7. 14. 14. 22. 19. 19. 25.
 s277.L15: 9. 14. 2. 19. 19. 13. 17. 14. 18. 18. 14. 25.
+
+== 1756-09-09 ==
+# 9 September 1756 — Secret Committee wartime recognition signal for the 1757 fleet, signed C. Van der Hoop (NL-HaNA 1.04.02 inv. 4532, scan 0073; clear sailing order on verso scan 0074; docket on scan 0076)
+# [scan 0073]
+# LINE s0073.L01: <seijn> <bij dag> om bij <de Rethourscheepen> te doen op het
+s0073.L01: SIGN_W01 SIGN_W02 [SYM_BARBELL]
+# LINE s0073.L02: <ontdekken> van eenige <scheepen>
+s0073.L02: SIGN_W04 [SYM_TRI_CROSS]
+# LINE s0073.L03: <de Rethourscheepen> zullen <5> <schooten> <schieten> met <grof Canon> en dat <langsaam> item
+s0073.L03: [SYM_BARBELL] s. SIGN_W06 SIGN_W07 SIGN_W08 SIGN_W09
+# LINE s0073.L04: een <wimpel> van de <groote steng> en die <5> maal <op en nederhalen>
+s0073.L04: SIGN_W10 SIGN_W15 s. SIGN_W12
+# LINE s0073.L05: waar op <de kruijssers of Oorlogschepen> zullen <antwoorden> met <7> <schooten> uyt <grof Canon> en dat <langsaam>
+s0073.L05: SIGN_W13 SIGN_W14 i. SIGN_W06 SIGN_W08 SIGN_W09
+# LINE s0073.L06: als meede een <wimpel> van de <voorsteng> laaten <waaijen> en die
+s0073.L06: SIGN_W10 SIGN_W11 SIGN_W16
+# LINE s0073.L07: <3> maal <op en nederhalen>
+s0073.L07: v. SIGN_W12
+# LINE s0073.L08: <seijn> <bij nagt> om bij <de Rethourscheepen> te doen op
+s0073.L08: SIGN_W01 SIGN_W17 [SYM_BARBELL]
+# LINE s0073.L09: het <ontdekken> van eenige <scheepen>
+s0073.L09: SIGN_W04 [SYM_TRI_CROSS]
+# LINE s0073.L10: <3> <lantaarns> onder den anderen doen of onder malkanderen
+s0073.L10: v. SIGN_W18
+# LINE s0073.L11: en die <4> maal <op en nederhalen> aan de <groote steng> en dat <langsaam> daar
+s0073.L11: o. SIGN_W12 SIGN_W15 SIGN_W09
+# LINE s0073.L12: bij <5> <schooten> doen met <grof Canon> meede <langsaam>
+s0073.L12: s. SIGN_W06 SIGN_W08 SIGN_W09
+# LINE s0073.L13: Waar op <de kruijssers of Oorlogschepen> zullen <antwoorden> met <6> <lantaarns> als <4> aan
+s0073.L13: SIGN_W13 SIGN_W14 ij. SIGN_W18 o.
+# LINE s0073.L14: de <groote steng> en <2> aan de <voorsteng> mitsgaders <3> <schooten> <schieten>
+s0073.L14: SIGN_W15 k. SIGN_W11 v. SIGN_W06 SIGN_W07
+# LINE s0073.L15: <seijn> om te <praaijen>
+s0073.L15: SIGN_W01 SIGN_W19
+# LINE s0073.L16: De <scheepen> malkanderen <in zee> <ontmoetende> zal <de loefwaarste> <3> en <de lijwaarste> <5>
+s0073.L16: [SYM_TRI_CROSS] SIGN_W20 SIGN_W21 SIGN_W23 v. SIGN_W24 s.
+# LINE s0073.L17: <schooten> <schieten> en malkanderen zien te <praaijen> en zal
+s0073.L17: SIGN_W06 SIGN_W07 SIGN_W19
+# LINE s0073.L18: <de loefwaarste> <roepen> van waar het <schip> waar op <de lijwaarste> zal <antwoorden>
+s0073.L18: SIGN_W23 SIGN_W22 [SYM_TREFOIL_T] SIGN_W24 SIGN_W14
+# LINE s0073.L19: van <Hoorn> en de <de loefwaarste> gevraagt zijnde zal <antwoorden>
+s0073.L19: SIGN_P07 SIGN_W23 SIGN_W14
+# LINE s0073.L20: van <Rotterdam> daar aan zij malkanderen
+s0073.L20: SIGN_P06
+# LINE s0073.L21: zullen kunnen kennen,
+# FOOTER: aldus geresolveert bij de Heeren daar toe gecommitteert en gevolmachtigt bij de vergaadering van seeventienen en bij den ondergeschreeve geteekent in 's Hage den 9 September 1756. C. Van der Hoop. Verte. [Verso scan 0074: 1st dispatch leaves the Cape 15-25 Feb, 2nd dispatch 10-20 Apr, sailing north-about between Zuidhoek van Hitland and Faijerhil. Docket scan 0076: gevulde seijn voor den Jaare 1757. gearresteert in 's Hage den [blank] September 1756.]

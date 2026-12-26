@@ -39,7 +39,16 @@ Two isolated blind AI readers (Pass A and Pass B, zero key or plaintext contact;
 and 1 crossed-out token on L05 #2). Raw blind agreement between Pass A and Pass B was 200/213 clean identical tokens (plus
 7 shared `[a/b]` visual doubts where both readers flagged the exact same two digits!).
 
-Subsequent 10× zoom inspection of the Riksarkivet scan resolved every paleographic `1`/`7` serif and `3`/`2`/`8` ambiguity
+**Open question (issue #4244, 26 Dec 2026).** Team CIARA (Claude Opus 5.5, no person) copied all 212 groups from the scan
+before opening this folder. At 11 of the 12 places where Pass A and Pass B have the same number and the final text another, this
+third copy has the number of the passes: 87 for 81 (four times), 97 for 91 (four times), 126 for 116, 120 for 123, 77 for 71. At
+the twelfth (L06 #3) it has 31, as the final text, and leans to 51 on a second look. The same reader sees in these figures the 7
+that the final text keeps in 37 (L01 #1) and 27 (L03 #18). So **at these places the number in `transcription_hard1678.txt` follows
+the key and the sense, and three copies are against it**. The reading does not change: the words are the only ones that make
+sense. But if the paper has 87, 97 and so on, these are wrong numbers by the clerk like the six below, and the words that come
+whole from the key are 21 to 23 of 40 (52 to 58%), not 34. The maintainers could not open the scan (server 503).
+
+The contributor's account: 10× zoom inspection of the Riksarkivet scan resolved the `1`/`7` serif and `3`/`2`/`8` ambiguities
 into `transcription_hard1678.txt`. As in `targets/sperling1677/` and `targets/ascheberg1677/`, this chancery hand adds a
 strong top-left serif to `1` (making `91`, `81`, `71` resemble `97`, `87`, `77` to blind readers) and writes `4` with a
 horizontal crossbar (`84` vs `87`). All six clerk-on-paper table slips (`39` twice for `38 g`, `50` for `100 p`, `32` for
@@ -88,6 +97,7 @@ without an independent human eye-check of every individual digit.
 - 9[3/8] (L13 #16) - read: 93 (`r` in `eder`); checked: image, decode, transcription; Pass A flagged `9[3/8]`, Pass B read `98`; `93` completes `eder`.
 
 ## Remaining gaps
+- 12 numbers where the final text differs from all or most blind copies (L03 #7, L04 #1, L04 #12, L05 #14, L06 #2, L06 #3, L06 #11, L07 #11, L08 #3, L11 #6, L11 #15, L12 #14) - blocker: illegible; the shapes of 1 and 7 (and 3, 0, 5) are disputed between AI readers; a person should look at the scan. See the open question above.
 - Six words on clerk-on-paper table slips (`{+g}iören` 39, `{+p}ersohnens` 50, `rä{+t}t` 32, `inwent{+e}rade` 114, `lä{+g}enheet` 39, and `omtän{+k}te` 20) - blocker: illegible; every figure is legible on the scan and verified at 10× zoom, but written wrong on the paper by the clerk; no second cipher copy or clear copy exists in Ericsbergsarkivet Vol. 290 (`A0040371`).
 
 ## Escalation

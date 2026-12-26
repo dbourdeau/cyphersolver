@@ -79,8 +79,8 @@ def decode(doc):
         copies = table(doc+'/copies.tsv')
         assert [row['edition'] for row in copies] == cipher
         for i, row in enumerate(copies, 1):
-            n, a, b, chosen = row.values()
-            assert i == int(n) and chosen.rstrip('?') in (a.rstrip('?'), b.rstrip('?'))
+            n, *seen, chosen = row.values()
+            assert i == int(n) and chosen.rstrip('?') in [g.rstrip('?') for g in seen]
     return tokens
 
 

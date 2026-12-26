@@ -101,26 +101,27 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "One web search (Barlow, Grenville, 1807, ecclesiastical establishment, Buchanan, Vellore, cipher) found the catalogue record and context only (Buchanan's 1805 Memoir, the 1807 printed papers on the Bengal government). The Dropmore papers and the India Office records were not searched, so a clear copy in London is possible. No target or open PR for Barlow or Grenville in this repository (3 Nov 2026).",
-   "found": "not found",
-   "used": false
+   "exists": "in print",
+   "where": "A clear copy of the letter (not a decipherment, no cipher mentioned): National Records of Scotland, GD51/3/132, ff. 490-493 (catalogue entry read, manuscript not seen), printed in Dharampal (comp.), Some Documents on Christianisation of India, Archival Compilations vol. XIV, 2000, item 9, pp. 22-24. Found 26 Dec 2026 at 13:27 IST, after WAINUT's and Harumi-Matsuba's readings and after the key of 26 Dec 2026 was written. Used for the outside test and for the values of the codes 4087, 5089 and 4600 (and to confirm 4845); the person who settled the last transcription differences had seen it, the blind readers had not. Not in HMC Dropmore VIII-X; HathiTrust, Google Books, TNA Discovery, the BL catalogue and DECODE were blocked; Mss Eur F176 and Add MS 41851-41859 not searched.",
+   "found": "during attempt",
+   "used": true
   },
   "inputs": [
    "images",
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "WAINUT set the task (catalogue 1245) and the rules; AI language-model agents transcribed, built the key, read and checked. No target-specific human intervention. No human palaeographer checked the text.",
+  "human_role": "WAINUT set the task (catalogue 1245) and the rules; AI language-model agents transcribed, built the key, read and checked. No target-specific human intervention. No human palaeographer checked the text. 26 Dec 2026: shwetank gupta set the rules (blind second reading, a sign is changed only if the image shows it, independent check) and the order of work, and judged five doubtful signs on enlarged crops (not blind; all five agreed with the value in use); not a palaeographer.",
   "tools": [
    "Wikimedia Commons images of the DPLA item",
    "scripts in this folder (A/B diff, patch log, simulated annealing against an English corpus, held-out count, mark check)"
   ],
   "models": [
-   "AI language-model agents (WAINUT), viewing the images"
+   "AI language-model agents (WAINUT), viewing the images",
+   "Claude Opus 5.6 (claude-opus-5-6) in Claude Code, 26 Dec 2026"
   ],
   "first_date": "2026-11-03",
-  "last_date": "2026-11-03"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -213,6 +214,68 @@
    ],
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026: the 24 places where both of Harumi-Matsuba's image readers side with his transcription (matsuba/data/image_check_wainut.tsv) adopted as a dated corrections layer, corrections_2026-12-01.tsv, located by aligning his tr1.txt with trans_final/; 14 affected words re-marked in WAINUT's conventions; WAINUT's and his files untouched. Recount with scripts/corrections_2026-12-01.py: 1192 -> 1196 of 1379 words with no letter changed (0.864 -> 0.867); clean 315 -> 317, drops only 164 -> 166, changed 119 -> 116, doubtful 68 -> 67; read as sense 1311 -> 1312. Class unchanged (read in part). Images not looked at here.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Null-digit rule: the digits 1 and 2 mean nothing inside any number and a 0 left alone is null. It joins the signs of both earlier keys (3, 13, 23, 31, 32 = c ...) and explains the probable nulls. Same transcription (1 Dec layer), new key: 1196/1379 -> 1318/1377 words with no letter changed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "scripts/null_digit_test.py on Harumi-Matsuba's letters (set without the rule): 63 of 82 sign pairs that fall together carry the same letter for the digits 1 and 2 (0.77); next best pair of digits 0.45.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "A clear copy found in print and in an Edinburgh archive (see conditions.prior_solution). No decipherment and no key found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind second transcription of images 1-7, 9-15, 17, 18 by four AI agents (images only); all differences and all \"?\" settled on enlarged crops; corrections_2026-12-26.tsv, 88 rows, 21 marked doubt. The holes of images 8 and 18 closed, image 3 reads.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Independent AI checker: 59 blind questions on crops (47 changed numbers, 12 decoys): 44 of 47 supported, 1 refused, 2 not visible; decoys 11 of 12. Two changes taken back, one stop added, one word more counted as changed. Final 1366/1385 (98.6%), cipher words 653/672 (97.2%); without the doubtful changes 1349/1385 (97.4%), cipher words 636/672 (94.6%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Outside test with the clear copy (scripts/clear_copy_test.py): 3406 of 3464 signs fit its words (98.3%); 20 shuffled keys 16.7-26.2%. The key was fixed before the copy was found; the layer was not.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "A person (shwetank gupta, not a palaeographer) judged the five most doubtful signs on enlarged crops: all five agree with the values in use. Not blind (the values and words were known), so no doubt mark was removed and no count changed. Strict count of README Conventions (19 Nov 2026) added: 274 of 672 cipher words given in full by the key (40.8%).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -222,17 +285,26 @@
   "method_basis": "The key was annealed on the number runs against an English language model, with the clear words of the letter as context; no decipherment, clear copy or sister key was used. Frozen after images 1-13 and tested on images 14-19.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
-  "fraction_read": 0.867,
+  "fraction_read": 0.408,
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/corrections_2026-12-01.py over images 1-19 of the letter of 12 Feb 1807, with the corrections layer corrections_2026-12-01.tsv (24 places of Harumi-Matsuba's image check, 1 Dec 2026): 1196 of 1379 words (713 clear, 666 cipher) read with no letter changed; dropped nulls and supplied omitted letters allowed. Code groups are outside the 1379. 1312 (95.1%) only if the 116 words with a letter changed from context are counted. Before the layer (WAINUT, 3 Nov 2026, check_marks.py): 1192 (0.864) and 1311.",
+  "fraction_read_source": "274 of 672 cipher words given in full by the key, no letter supplied (scripts/strict_count_2026-12-26.py; README Conventions of 19 Nov 2026: a letter supplied inside a word is a hole). The clerk leaves out letters in more than half of the cipher words. With those letters supplied and no letter changed, the method of this folder until 26 Dec 2026, it is 653 of 672 (0.972), and 636 (0.946) without the number changes marked doubt; with the clear words 1366 of 1385 (0.986; 1 Dec 2026: 1196 of 1379, 0.867). 638 of 672 cipher words are the same in the clear copy found in print.",
   "verification": [
    "independent verification",
-   "historical consistency"
+   "historical consistency",
+   "independent clear copy",
+   "matched control"
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "shwetankg07",
+    "role": "key corrected",
+    "note": "shwetank gupta, with Claude: digits 1 and 2 as nulls, corrected key, blind second transcription, the reading of 26 Dec 2026, and the clear copy in print (PR #4195)",
+    "date": "2026-12-26"
+   },
    {
     "who": "lccompany",
     "role": "solution",
@@ -270,20 +342,20 @@
    {
     "doc": "feb12",
     "label": "Barlow to Grenville, 12 Feb 1807, images 15-18, 1-14, 19-20",
-    "transcription": "transcription_12feb1807.txt",
-    "decryption": "decryption_12feb1807.txt",
-    "reading": "reading_12feb1807.md",
+    "transcription": "transcription_2026-12-26.txt",
+    "decryption": "decryption_2026-12-26.txt",
+    "reading": [
+     "reading_2026-12-26_marked.txt",
+     "reading_2026-12-26.md"
+    ],
     "language": "en",
     "state": "read in part",
-    "read_share": 0.864,
+    "read_share": 0.408,
+    "cipher_words": 672,
+    "holes": 398,
     "summary": "Barlow, acting Governor-General, argues against the plan, reported in the newspapers and urged in Claudius Buchanan's Memoir, for an ecclesiastical establishment in India. After the recent troubles among the native troops on the coast, a church backed by the state would raise religious alarm, give the discontented a weapon and endanger British rule; government has already had to stop religious disputes at the college. He proposes instead to name respectable clergymen to the existing clerical offices at the presidencies, with adequate allowances.",
-    "note": "Words 1379 on images 1-19: 1192 read with no letter changed (86.4%); 1311 read as sense if the 119 words with a letter changed from context are counted; 68 cipher words doubtful. Image 3 is in effect not read. The letter is in English, so no translation is given.",
-    "reading_review": {
-     "grade": "B",
-     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
-     "date": "2026-11-03",
-     "note": "Read as sentences 3 Nov 2026. The argument can be followed from start to end: Barlow opposes Buchanan's proposed ecclesiastical establishment because it risks religious alarm after the troubles on the coast, and proposes respectable clergymen with adequate allowances instead. Image 3 does not parse and is not read (grade C for that page). Holes of four or more words remain on images 8 and 18. Three words the review found wrong or doubtful against the sense ('convention' for 'conviction', 'or' for 'of', 'it' for 'with') have since been corrected and are counted as changed letters."
-    }
+    "note": "26 Dec 2026: 653 of 672 cipher words read with no letter changed (97.2%), by the method of this folder, where letters that the clerk left out are supplied; 636 (94.6%) without the doubtful changes. By the strict rule of README Conventions (19 Nov 2026, a supplied letter is a hole) the key alone gives 274 of 672 (40.8%). With the clear words: 1366 of 1385 (98.6%). Three codes are read only from the clear copy, and Fort William too. The earlier files (3 Nov 2026: transcription_12feb1807.txt, decryption_12feb1807.txt, reading_12feb1807.md, 1192 of 1379 words) are kept. The letter is in English, so no translation is given.",
+    "reading_review": {"grade": "A", "by": "PR review of #4195 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "The reading of 26 Dec 2026 read in full: connected English from the address to the close, one argument. Letters that the clerk left out are supplied in more than half of the cipher words and are marked in the marked file; 19 words have one changed letter; four codes are taken from the clear copy. Counts and the test against the clear copy rerun; the images were not opened here. It replaces the review of 3 Nov 2026 (grade B), which was of the earlier reading."}
    },
    {
     "doc": "jun15",
@@ -297,53 +369,38 @@
     "note": "No cipher: the letter is in clear, so the transcription is the letter as written and decryption_15jun1807.txt only states that there is nothing to decipher. Listed so the document is covered; it is not counted as a reading."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key_2026-12-26.tsv",
+   "codes_2026-12-26.tsv"
+  ],
   "gaps": [
    {
-    "item": "Image 3",
-    "blocker": "illegible",
-    "detail": "Holes are marked, but the page does not parse ('[?ato310] to contemplate without [?emotion] ...'); not read."
+    "item": "379 cipher words read, but not given in full by the key: the clerk left out letters in 375, and in 4 a sign without a value is dropped",
+    "blocker": "no-key-material",
+    "detail": "The clear copy in print has the same words almost everywhere."
    },
    {
-    "item": "Image 8, four-word hole",
+    "item": "19 words with one letter that does not fit (list in NOTES.md, 26 Dec 2026)",
+    "blocker": "illegible"
+   },
+   {
+    "item": "Sign 6 without a value (3 places) and sign 56 as w (3 places)",
+    "blocker": "too-short"
+   },
+   {
+    "item": "Codes 4087, 5089, 4600, 4845: one place each, values only from the clear copy",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "21 changed numbers marked doubt, and 96/56 on image 14 and 77/97 on image 11: a check of the paper by a palaeographer",
+    "blocker": "needs-physical-access"
+   },
+   {
+    "item": "Prior art: HathiTrust, Google Books, TNA Discovery, the British Library catalogue and the DECODE search were blocked; Mss Eur F176, Add MS 41851-41859, Huntington Stowe, NLS Minto and Duke (Barlow) not searched",
     "blocker": "not-attempted",
-    "detail": "'auowed [?dotr] [?snrt] [?sntmies] of the [?shtratrpsdimployd]', the subject of 'to excite it'."
-   },
-   {
-    "item": "Image 18, four-word hole",
-    "blocker": "not-attempted",
-    "detail": "'[?mfap] [?iit] [?oott] [?accomplishing]'."
-   },
-   {
-    "item": "Code groups 4845, 4600, 4087, 5089",
-    "blocker": "open-codes",
-    "detail": "One place each. Fort William fits 4845, but one place proves nothing."
-   },
-   {
-    "item": "Key errors at signs 80, 99 and 58",
-    "blocker": "too-short",
-    "detail": "Shown by the held-out pages. A corrected key is not made, because no unseen cipher text is left to test it on."
-   },
-   {
-    "item": "Nulls 10, 11, 12, 20, 21, 22",
-    "blocker": "not-attempted",
-    "detail": "Read as nulls by one stated rule (NOTES.md); not proved for every place."
-   },
-   {
-    "item": "Blind reading beyond images 8, 16 and 19",
-    "blocker": "not-attempted",
-    "detail": "The other pages were settled by one reader who knew the key for pages 7-19."
-   },
-   {
-    "item": "Prior art",
-    "blocker": "not-attempted",
-    "detail": "The Dropmore (Grenville) papers and the India Office records were not searched; a clear copy may exist."
-   },
-   {
-    "item": "24 places of Harumi-Matsuba's image check, applied 1 Dec 2026 (corrections_2026-12-01.tsv)",
-    "blocker": "needs-physical-access",
-    "detail": "two AI readers' judgments, not a human check; the images were not looked at here; the 30 split and 3 neither places are open"
+    "detail": "A key could still be there. A clear copy in print is found (NRS GD51/3/132)."
    }
-  ]
+  ],
+  "key_evidence": "A parallel clear copy (NRS GD51/3/132, printed 2000), found after the key of 26 Dec 2026 was fixed: 3406 of 3464 signs fit its words, shuffled keys 16.7-26.2%."
  }
 }

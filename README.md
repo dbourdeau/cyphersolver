@@ -18,19 +18,19 @@ reading was reached, which sources the model saw, and what remains uncertain.
 ## Results
 
 <!-- glance:start -->
-**1,664** entries report a full or partial reading. The site has **1,675** [write-ups](https://cyphersolver.com/writeups.html) and **7,683** [open targets](https://cyphersolver.com/catalogue.html).
+**1,666** entries report a full or partial reading; in 45 more the key was obtained but the text does not read. The site has **1,708** [write-ups](https://cyphersolver.com/writeups.html) and **7,670** [open targets](https://cyphersolver.com/catalogue.html).
 
-| Outcome | Entries | Complete |
-|---|---:|---:|
-| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 430 | 144 |
-| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 78 | 27 |
-| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 313 | 91 |
-| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 167 | 59 |
-| [Read with known key](RESULTS.md#read-with-known-key) | 259 | 113 |
-| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 417 | 341 |
-| [Not solved](RESULTS.md#not-solved) | 106 | &mdash; |
-| [Not applicable](RESULTS.md#not-applicable) | 31 | &mdash; |
-| [In progress](RESULTS.md#in-progress) | 7 | &mdash; |
+| Outcome | Entries | Complete | Partial | Key only |
+|---|---:|---:|---:|---:|
+| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 446 | 154 | 277 | 15 |
+| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 84 | 30 | 52 | 2 |
+| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 319 | 97 | 210 | 12 |
+| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 172 | 66 | 102 | 4 |
+| [Read with known key](RESULTS.md#read-with-known-key) | 263 | 117 | 135 | 11 |
+| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 427 | 358 | 68 | 1 |
+| [Not solved](RESULTS.md#not-solved) | 101 | &mdash; | &mdash; | &mdash; |
+| [Not applicable](RESULTS.md#not-applicable) | 31 | &mdash; | &mdash; | &mdash; |
+| [In progress](RESULTS.md#in-progress) | 7 | &mdash; | &mdash; | &mdash; |
 <!-- glance:end -->
 
 One entry can cover several letters. **Complete** describes how much of the text was read.

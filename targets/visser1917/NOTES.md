@@ -5,6 +5,8 @@
 tentative. WAINUT located the message and strip in October 2026. Jacob
 Houtrouw's November blind attempt is preserved in houtrouw2026/.
 The December reconstruction by minimumnz used the Bureau's known clue.
+On 26 December 2026 further photostats turned up on roll 301, one of them with the whole key strip
+(section "26 December 2026" below); they correct several statements in sections 1, 3 and 4.
 
 Catalogue 698. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents.
 The frames were downloaded twice, the second time independently, and the message and key strip were looked at on the
@@ -14,14 +16,16 @@ and checked a second time.
 ## 1. The document
 
 - **Where it is.** NARA RG 65, Bureau of Investigation, Investigative Case Files 1908-1922, "Old German Files"
-  (microfilm M1085), case **OG 2889** (Olga Visser). The case runs over the end of roll 301 (M1085-301C) and the start
+  (microfilm M1085), case **OG 2889** (Olga Visser). The case runs from frame 2815 of roll 301 (M1085-301C) and the start
   of roll 302 (M1085-302A, pages 1 to about 250; catalogue [naId 369492294](https://catalog.archives.gov/id/369492294)).
   The cover card "#2889" is frame 40 of roll 302, the name card frame 41.
-- **The message.** Two photostats of the same sheet, roll 302 frames
+- **The message.** Photostats of the same sheet on roll 302 frames 39 and 58, and (found 26 Dec 2026) two each on roll 301
+  frames 2836 and 2845. Roll 302 frames
   [39](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0039.jpg) and
   [58](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0058.jpg). Both show the
   same punch hole, the same tear and the same line breaks.
-- **The key strip.** A torn strip, two photostats: frames
+- **The key strip.** A torn strip. The best photostats are the two on roll 301 frame 2844 (found 26 Dec 2026); others are on
+  301/2822, 2823 and 2841. On roll 302, frames
   [42](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0042.jpg) (fair) and
   [59](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0059.jpg) (poor).
 - **Image size.** The single frames are 992x1328 (39), 1240x600 (42), 1048x1344 (58) and 1296x576 (59) pixels. They
@@ -87,7 +91,7 @@ From the BI reports (NARA OCR, M1085 rolls 301, 302 and 308):
   The last pair is uncertain. In the lower row, under the K cell, a large dark V stands at the height of the letters,
   with a faint sign below it. It may be the letter v with that faint sign, or a ✓-shaped sign. A few letters further
   left (perhaps c and d) are faintly visible, but their signs are not safely legible. The left half of the strip is
-  too faint to read. Frame 59 is a poorer photostat of the same strip.
+  too faint to read on this frame (it is legible on 301/2844, see 26 December 2026). Frame 59 is a poorer photostat of the same strip.
 - **LL has its own cell.** That points to a Spanish alphabet (ch, ll, ñ, rr), which fits the language of the message
   (section 4).
 - The October examination left the relationship of the strip to the
@@ -100,7 +104,7 @@ The Bureau read the message in 1917, and it was in **Spanish**. In OG 3410 Swift
 of the note, you will note that he spells one word 'avantaceran' [OCR] which is correctly spelled 'abasteceran' being
 the Spanish for 'will supply'". He uses this as evidence of Kolbeck's hand, because Kolbeck wrote v for b. In another
 report Swift adds that Kolbeck, among all of them at the Laredo jail when the document was received, was the only
-one who knew what that word meant. Beyond this one word, the content of the message is not known.
+one who knew what that word meant. Beyond this one word, the case file as filmed does not give the content.
 
 Note: Swift's report of 2 April 1917 (OG 3410) says a letter would state "just how many men and guns and how much
 ammunition they would supply for a certain amount of money which Horotwischka should send". That passage is about a
@@ -110,7 +114,7 @@ Bolner would sign it. It is not about the content of the February 1917 symbol me
 The full plaintext was not found in the OCR searched (OG 2889, OG 3410, OG 2864). It may be on pages the OCR garbled,
 or in MID files 9140-103 and 4131-44, which are not digitised. A web search (Olga Visser, Kolbeck, Laredo, code;
 27 Oct 2026) found no printed treatment. Tuchman (*The Zimmermann Telegram*) and Boghardt (*The Zimmermann Telegram*,
-2012) were not checked.
+2012) were not checked. **Corrected 26 Dec 2026:** there is a printed treatment, Burdick 1966; see below.
 
 ## 5. What was tried
 
@@ -151,22 +155,34 @@ His "human review" is his own check with AI tools, not a second independent read
 
 ## Remaining gaps
 
-- ACETO on L2, FRONTE across the damaged edge and HOROTSWISCHKA on L8 - blocker: illegible. Check the L2 wedge, the end of L5 and the uncertain W and K in the signature against a clearer copy.
-- The left half of the key strip - blocker: needs-physical-access. Too faint on the film; the photostats in RG 65 or
-  a new scan would settle it.
-- The 1917 Bureau reading in MID 9140-103 / 4131-44 - blocker: needs-physical-access (RG 165, not digitised).
-- Full Bureau plaintext in OG 2889 and OG 3410 - blocker: not-attempted. Houtrouw read roll 302 frames 30–70 by eye. The new OCR and selected frame checks below leave the page-by-page search unfinished.
-- Authenticity - open. Kolbeck's confession says he wrote it himself; the agent in charge still thought it genuine.
+The extent of the text is not in question: 13 of 16 words are counted as read. What is left:
+
+- The end of FRONTE at the torn edge of L5, and whether *-ra* followed - blocker: illegible. All six photostats (302/39, 302/58,
+  301/2836 twice, 301/2845 twice) show the same torn sheet. Part of an E is visible on 302/58 and nothing after it.
+- The letter above the sign used for W in the signature - blocker: illegible. The sign itself is a cell of the strip, between Z and V
+  on 301/2844. The letter written over it is too faint (w or rr). ACETO/ACEPTO is no longer open as a sign (see 26 December 2026),
+  but the count is left as minimumnz filed it.
+- The strip's cells for B, Q and S - blocker: illegible. They lie on the folds of the strip. Their values rest on the message.
+- The Bureau's own text of 1917 - blocker: needs-physical-access. It is not in the filmed case files (OG 2889 and OG 3410 were gone
+  through page by page, apart from the exceptions listed below). Swift's reports of 21, 22 and 24 February 1917, the DOJ file
+  9-5-231 and MID 9140-103 / 4131-44 (RG 165) are the places left; none is digitised.
+- Burdick's 1966 article, which very probably prints the decipherment in English - blocker: needs-physical-access. On JSTOR behind a login,
+  or in a library; only its index and keyword searches were seen here.
+
+Authenticity is a historical question and not a gap in the reading. Kolbeck's confession says he wrote the note himself. Swift, a
+special employee, thought on 17 April 1917 that he did (308/2040), and on 3 January 1918 that the note was genuine (308/2005 to 2008).
 
 ## Escalation
 
-- [x] siblings: OG 2889, OG 3410 and OG 2864 searched (OCR); no second copy of the message beyond frames 39 and 58
+- [x] siblings: OG 2889 and OG 3410 gone through page by page (26 Dec 2026), OG 2864 in OCR; four more photostats of the message and
+  a complete one of the strip found on roll 301
 - [x] clear-pages: the Bureau reports give the language (Spanish), one word (abastecerán, written avastecerán); the
   rest of the content is not given (the "men and guns" passage of 2 April 1917 is about a different, planned letter)
-- [x] known-keys: compared frames 42 and 59 with the two photostats of the message. The left side of the strip remains faint.
-- [ ] print: the initial search did not locate a full text. Tuchman and Boghardt remain unchecked.
+- [x] known-keys: the strip on 301/2844 applied to the message by two readers working from the images alone (26 Dec 2026)
+- [x] print: searched 26 Dec 2026. Burdick 1966 is a printed treatment with a picture of the message; its text was not read (login).
+  Gilderhus, Boghardt and Tuchman searched as far as archive.org's full-text search allows
 - [x] key-rebuild: used the Spanish clue, alphabet order and repeated shapes to propose 23 values for 121 positions.
-- [x] retry: checked fresh OCR of roll 301 frames 2794–2893 and roll 302 frames 1–252 and inspected selected frames by eye. A complete visual search remains open.
+- [x] retry: checked fresh OCR of roll 301 frames 2794–2893 and roll 302 frames 1–252 and inspected selected frames by eye. The page-by-page search was completed on 26 Dec 2026.
 
 ## Files
 
@@ -262,31 +278,37 @@ the small marks above the text. A leading ? in the sign file flags a
 proposed class. The replay prints the selected value even at those
 positions. The word file separately grades the sense of each word.
 
-* L1–2, 7, 14, 17 and 26. The G resembles a filled P. The M cap
-  can be mistaken for L or O. At 26 a rounded head on the slant
-  suggests T as at 415 on L4. A small wedge above it may matter.
-  The five main signs give ACETO. I supply a p in *[?aceptó]*.
-  I cannot separate an additional full sign here.
-* L3–4, 43, 52 and 58. The fork for B in SUBMARINOS is faint on
-  the strip. V differs from the open flag at R by its small oval
-  and detached mark. At x502 on L4 the angular form looks more
-  like an arc or kite than a typical E. Swift's spelling guides the
-  E here. The Spanish edition keeps the nonstandard v and adds accents.
-* L5, 77, 80 and 85. The flag at Q is a singleton. Initial F of
-  FRONTE is reconstructed from the angular loop. At the torn right
-  edge frame 58 shows part of a jagged sign after T, provisionally E.
-  I supply *ra* in *[?frontera]*. No separate signs for those letters
-  are claimed. The extent of any further loss at the edge is unknown.
-* L6, 86 and 98. The first sign is blotted. The three H groups and
-  intervening I, U and A signs support *Chihuahua*. At x646 the proposed
-  E in ESPEREN is damaged. The last visible roof gives N. There is no
-  secure further sign on that line. L7 reads ORDENES.
-* L8, 115 and 120. W depends on the lower right of the strip and the
-  expected name. K could resemble X. The 13-sign proposal gives
-  HOROTSWISCHKA, with S between T and W. I retain that extra letter
-  and mark the entire name uncertain rather than silently regularize it.
+Each was looked at again on 26 December 2026 on enlargements of 302/39, 302/58, 301/2836 and 301/2845 and against the strip on
+301/2844. "Transcription" means the two readings made from those images alone.
 
-### Reproduction and controls
+- G (L1, 7) - read: G; checked: image, decode, transcription; it resembles a filled P, but the strip has a blob joined to a slash under g,
+  and DELEGADO needs it. Both readers gave G.
+- M (L1, 14; L2, 17) - read: M; checked: image, decode, transcription; the slanting cap can be mistaken for L or O. The strip has the
+  same slanting arm under m. Both readers gave M in both places.
+- T of ACETO (L2, 26) - read: T; checked: image, decode, transcription; a filled round head joined to a slash, like T elsewhere. One
+  reader noted G as possible by shape.
+- the wedge above the line in ACETO (L2, between 25 and 26) - read: P; checked: image, decode, transcription; a small dark triangle with
+  a tail, on all four copies compared. Both readers took it for a small P written in afterwards, so the word is ACEPTO. It is not one of
+  the 121 positions.
+- B (L3, 43) - read: B; checked: image, decode, transcription; a fork on a straight stem. The strip's b cell is torn at the
+  fold and keeps only the two upper arms, so SUBMARINOS decides.
+- V (L4, 52) - read: V; checked: image, decode, transcription; a slash with a rounder bowl than R and a dot below. The strip's v cell is
+  faint. Swift quotes the word with v.
+- the eighth sign of L4 (58) - read: E; checked: image, decode, transcription; the shape is nearer A than any other E on the sheet, and
+  both readers wrote A by shape. Sense and Swift's quotation ("avasteceran") want E. Possibly the writer's slip.
+- Q (L5, 77) - read: Q; checked: image, decode, transcription; occurs once, and the strip's cell lies on a fold. ATAQUE decides.
+- F (L5, 80) - read: F; checked: image, decode, transcription; the strip on 301/2844 has the same looped sign under f. Both readers gave F.
+- the last sign of L5 (85) - read: E; checked: image, decode, transcription; cut by the tear. The upper and lower strokes on 302/58 fit E;
+  S is not excluded. Nothing legible follows, so *-ra* in *[?frontera]* is supplied.
+- C (L6, 86) - read: C; checked: image, decode, transcription; blotted, its top visible above the blot.
+- E in ESPEREN (L6, 98) - read: E; checked: image, decode, transcription; damaged. Both readers gave E.
+- W (L8, 115) - read: W; checked: image, decode, transcription; a comb-like stroke and a looped slash, the same as the strip's cell
+  between Z and V. The letter over that cell is faint: one reader preferred w, the other rr. W rests on the expected name.
+- K (L8, 120) - read: K; checked: image, decode, transcription; matches the strip's K, whose letter is clear. It is not X, which has its own cell.
+- S between T and W (L8, 114) - read: S; checked: image, decode, transcription; both readers saw 13 signs with S here, one S more than in
+  Horotwischka's name. Kept as written.
+
+## Reproduction and controls
 
 Run `python targets/visser1917/minimumnz/replay.py` from the repository
 root. The script checks all [word spans](minimumnz/words.tsv), the
@@ -359,7 +381,60 @@ The number fits the range in the [NARA guide to RG 85, Entry A1 9](https://www.a
 This is a lead for the Laredo enclosures. I have not established that
 this individual file survives or contains any copy of the cipher.
 [Swift's report, roll 301 frame 2858](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-301/M1085-301-2858.jpg)
-refers to his reports of 22 and 24 February and expressly questions
-the validity of the document and key. [Barnes's telegram, roll 302 frame 85](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0085.jpg)
+refers to his reports of 22 and 24 February. He told the two that it was up to them to
+substantiate the validity of the document and key, and thought their story now "practically true" (frames 2858 and 2859; corrected 26 Dec 2026). [Barnes's telegram, roll 302 frame 85](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0085.jpg)
 concerns a key for correspondence with DeCourcy. It does not identify
 the particular strip in the photographs.
+
+## 26 December 2026: the whole key strip, four more photostats, and print
+
+Claude agents, working from the public NARA frames (432 downloaded, cleaned and enlarged). The reading and its count are minimumnz's and are unchanged.
+
+**New photostats on roll 301.** Case OG 2889 begins at [frame 2815](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-301/M1085-301-2815.jpg)
+(the card "OG 2889"); frames 2812 to 2814 are case 2888. The message is also on frames
+[2836](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-301/M1085-301-2836.jpg) and
+[2845](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-301/M1085-301-2845.jpg), two photostats on each. The strip is on
+2822, 2823, 2841 and best on [2844](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-301/M1085-301-2844.jpg), where the left half,
+too faint on 302/42, can be read.
+
+**The strip on 301/2844.** Upper row: a b c d e f g h i j k l ll m n. Lower row: o p q r s t u x y z, a cell with one or two faint letters (w or rr), v.
+B, Q and S lie on the folds and their signs are damaged. Of the 23 letters used in the reading, 19 have a cell whose letter and
+sign can both be seen: all but B, Q, S and W. So the table that minimumnz put together from the right end, alphabetical order and context
+is now borne out by the strip itself. Strip and message stand side by side in the file (301/2836 to 2845), a few frames before
+Bielaski's letter of 16 March 1917 (2850) that sends photostats of the documents in the case. That makes the later Bureau copy of April less likely
+for this strip, but does not exclude it: the papers around it are not in order of date.
+
+**Test from the images alone.** Two model readers (Claude) were given only enlargements of the strip (301/2844) and of the message (302/39, 302/58,
+301/2836, 301/2845), were told neither the language nor the case, and matched signs to cells by shape before reading. Compared
+with minimumnz's 121 positions, their first choices agree at 119 and at 120. They flagged 9 and 5 positions as unsure. Both differ at 58 (A for E),
+one also at 115 (rr for W). Both read the wedge above ACETO as an inserted P. Limits: both reported that Spanish words became plain
+while they were still matching shapes; B, Q and S were partly chosen by elimination; both are models of one family, not people.
+
+**Statistics.** `validation.tsv` pairs Houtrouw's v3 primary classes, made before any value was known, with minimumnz's letters.
+`python docs/_validate.py visser1917`: 118 read tokens, 17 types, polyphony 0.153, verdict **not applicable**, because his classes merge
+signs that the strip keeps apart (P, T and G). With the polyphony limit lifted the reading scores -3.425 per letter, random keys -6.871 (z 4.0),
+the best key fitted to shuffled signs -3.801 (z 6.3): **weak**, short of the pass mark on random keys. On minimumnz's own sign labels the
+test passes (z 7.0 and 8.1), but those labels were chosen with the text in view, so that run is not used.
+
+**The case files, page by page.** Roll 301 frames 2812 to 2893, roll 302 frames 30 to 200 and roll 308 frames 1988 to 2067 were looked at on
+enlarged sheets, and roll 302 frames 201 to 252 in OCR (from about 225 they are other cases). Frames 1 to 29 of roll 302 are title cards, two retakes from the case (6 and 7, looked at) and other cases. **No page gives the text of the message.**
+Unreadable in part: 308/1992, 2026, 2028, 2042, 2060 and 2066. Points found on the way:
+- Barnes to Bielaski, 5 March 1917 (301/2865 and 2882): he encloses a "photographic copy of the message and key mentioned in the report of Special
+  Employee Swift for February 21st, 1917", and "the letters on this message were neatly erased before the delivery thereof". This suggests that a decipherment had been
+  written on the sheet itself. Swift's reports of 21, 22 and 24 February are not among the filmed pages.
+- Kolbeck's statement of 16 April 1917 (308/2039): having no document, he asked for paper, pen and ink in the Laredo jail, took the
+  seal of the Austrian Legation off a letter he carried, and wrote the document with the key he had made to write to his family.
+- Swift, 17 April 1917 (308/2040): the word "abasteceran" had escaped him "until today". Kolbeck was the only one at the Laredo jail who
+  knew what it meant when the document was received.
+- The key: Franz de Visser said that Olga had sent a code to Kolbeck with instructions to tear it up (Needham, 2 April 1917, 302/87);
+  Barnes's telegram (302/85) has it mailed to de Courcy. The two accounts differ.
+- The note that Olga carried a cipher message "to the then German Consul" (302/179) comes from Naval Intelligence in 1919.
+
+**Print.** There is a published treatment, and the statements of October and December that none was found are superseded:
+- Charles B. Burdick, "A House on Navidad Street: The Celebrated Zimmermann Note on the Texas Border?", *Arizona and the West* 8/1 (Spring 1966),
+  pp. 19-34. The volume's index lists a picture of the message opposite p. 25. The article was **not read** (JSTOR, login). JSTOR's keyword search finds the phrases
+  "to the German delegate" and "await orders" in it, and the words propositions, submarines and Chihuahua, which very probably means that it prints
+  the decipherment in English. It does not find "Mexico accepts".
+- Mark T. Gilderhus, *Diplomacy and Revolution* (1977), pp. 61-62, tells the case; Boghardt (2012) lists Burdick's article in the bibliography. In Tuchman the
+  full-text search failed for both names, so the book remains unchecked.
+- The FBI's file on Burdick's enquiries of 1961 and 1966 (archive.org, "Hoover Institution", HQ-1) names Department of Justice file **9-5-231** for the case.

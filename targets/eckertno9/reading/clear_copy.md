@@ -1,6 +1,26 @@
-# Ten telegrams in Book No. 9 that also survive in clear
+# Twenty-one telegrams in Book No. 9 that also survive in clear
 
-Sentences made from the look-up of `decode.py`. Punctuation is added; [ ] marks a word that the book does not give. T, C, O, A, G, N and R are the numbers of the issues.
+Sentences made from the look-up of `decode.py`. Punctuation is added; [ ] marks a word that the book does not give. T, C, O, A, G, N and R are the numbers of the issues; W1-W8 were added from issues #4227 and #4249.
+
+## T1. Stanton to Colonel Fish, Baltimore, 6 June 1863 (mssEC 16, p. 205, item 8275)
+
+Colonel Fish: I have just seen a telegram to you from Colonel Schley respecting deserters from his command and a trunk to his address. I would suggest care in sending the deserters, that some of the parties may not pass under that guise. The trunk should also be looked after. If Schley is at Winchester the effort may be made to pass in that direction. Secretary of War.
+
+## T2. J. B. Fry to General Schenck, Baltimore, 25 September 1863 (mssEC 16, p. 302-303, item 8372)
+
+For General Schenck: I am directed by the Secretary of War to call your attention to a letter of which the following is a copy, to wit: "Baltimore, Sept. twenty-fourth, eighteen sixty-three. Genl. G. C. Thomas, Washington, D.C. Dear Sir, Your favor of the twenty-first instant reached me last evening. I should be most happy to receive your son, but think it only proper to inform you that in the unhappy differences which now distract the country all my pupils this year, without exception, advocate the Southern side. In view of this I fear your son would not find it pleasant here. Yours very respectfully, signed Fred. Gibson." The school is the Chestnut Hill Seminary, three miles from Baltimore, Rev. Frederick Gibson, principal. The Secretary of War directs me to say that he desires you to have a list of the pupils and other persons connected with this Seminary taken and then close the establishment, and unless you find something to exonerate the writer of the letter from the disloyalty which that document indicates, let him be dealt with as a disloyal person. Jas. B. Fry, Provost Marshal General.
+
+## T3. J. A. Hardie to General Kelley, Clarksburg, 27 September 1863 (mssEC 16, p. 305, item 8375)
+
+3.30 p.m., for Kelley: The Secretary of War directs that you send Colonel McReynolds, commanding at Martinsburg, in close arrest to Washington to report to the Adjutant General. By order of the Secretary of War, Jas. A. Hardie, Assistant Adjutant General.
+
+## T4. Halleck to Generals Kelley and Sullivan, 16 November 1863 (mssEC 17, p. 292, item 9600)
+
+Washington, Nov. 16, 3 p.m., for Generals Kelley and Sullivan: It is reported a Mrs. Brady and daughter came through our lines and Martinsburg from Lexington, Virginia, and will attempt to return today. They should be arrested. Complaints are received of great neglect of duty along our lines on the Potomac in permitting rebel spies and smugglers to pass to and fro. Such passage must be prevented in the future. Halleck.
+
+## T5. Halleck to General Sullivan, Harpers Ferry, 18 November 1863 (mssEC 17, p. 293, item 9601)
+
+Washington, Nov. 18, 11 a.m., for General Sullivan: You will report by whose authority Mrs. Brady and daughter crossed our lines to come north, what passes, if any, they have to go back. You will institute a strict examination and report what they are carrying with them south. The Secretary of War will then decide what disposition is to be made of the case. Halleck.
 
 ## C1. Dix to Stanton, 3 April 1863 (mssEC 04, p. 63-64, item 4212)
 
@@ -41,3 +61,27 @@ To C. C. Rogers, Boston Journal: Home Tuesday. Full account. Great failure. Flee
 ## R2. J. C. Rowe to Fulton and Craig, 15 April 1863 (mssEC 04, p. 92, item 4241)
 
 For Fulton and Craig, Baltimore and New York: The enemy, five thousand strong, attacked our left wing at Suffolk this morning and were shelled back by Fort Dix and retreated five miles. About the same time an effort was made to cross the Nansemond, which was frustrated, and the enemy driven back by our gunboats. The secesh citizens of Suffolk accused of aiding the enemy were sent to Fort Norfolk today, over thirty in number. Signed J. C. Rowe, 8 p.m.
+
+## W2. Sheldon, Fort Monroe, to Major Eckert, 16 October 1863 (mssEC 04, p. 255, item 4404)
+
+Major General Foster wishes to know if [there is] any truth in [the] report that Meade has resigned and Sickles [been] appointed to command of [the] Army of [the] Potomac. There is such report here. Please answer if so. Geo. D. Sheldon.
+
+## W3. Halleck to General Schofield, St. Louis, 18 October 1863 (mssEC 16, p. 335, item 8405)
+
+Schofield: Brigadier General Sanborn was ordered to your Department for such duty as you may see fit to give him. The President has expressed no wishes in regard to any changes of command in that Department. You are at liberty to make such changes as you deem advisable. Halleck.
+
+## W4. Halleck to General Thomas, Chattanooga, 14 January 1864 (mssEC 16, p. 388, item 8454)
+
+Washington, January 14, 3 p.m., for Major General Thomas: You are authorized to suspend J. B. Anderson if you deem it a pressing and immediate necessity. If there is no immediate necessity for such action, written reports should be sent by you and Colonel McCallum to the Secretary of War for his action. I think the latter course should be adopted, unless you think the public service will suffer thereby. Halleck.
+
+## W5. P. H. Watson to General Dix, Fort Monroe, 24 April 1863 (mssEC 16, p. 173, item 8243)
+
+General Dix: Can you, with a due regard to the exigencies of the military service, send Victor Dumas, a bearer of dispatches, across the lines within a few days? P. H. Watson.
+
+## W6. J. A. Hardie to General Rosecrans, 3 September 1863 (mssEC 17, p. 316, item 9624)
+
+For Rosecrans: The requisition drawn by the Secretary of War for secret service fund is in the Treasury, and the funds will be transmitted to Cincinnati as soon as the requisition shall have passed the Treasury. By order of the Secretary of War, James A. Hardie.
+
+## W8. Halleck to General Thomas, Chattanooga, 12 January 1864 (mssEC 16, p. 387, item 8453)
+
+Washington, January 12, 12.30 p.m., for Major General Thomas: No portion of your official report has been furnished for publication from these Headquarters. It is supposed that the extracts published were copied clandestinely before the report reached here. Halleck.

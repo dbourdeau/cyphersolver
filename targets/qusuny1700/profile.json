@@ -21,7 +21,7 @@
     "source": "None. The surrounding clear text on f. 1a consists of the treatise title, a botanical gloss, and separate clear recipes."
    },
    "length": {
-    "tokens": 111,
+    "tokens": 110,
     "distinct": 34,
     "unit": "symbols",
     "measured": true,
@@ -31,7 +31,7 @@
     "by": "llm from images",
     "source": "Wellcome Collection IIIF native scan b20297191_WMS_Arabic_449_0002.jp2 (6640 x 4586 px), 4x line crops",
     "image_quality": "good",
-    "notes": "111 unified full-page Eastern Abjad tokens across 12 lines: 97/98 read in upper block U_L01..U_L10 (incl. 10x-confirmed interlinear 6..^=kh and 20x-confirmed single 8=h on U_L07), 4/7 read in L_ING1 (?مر?ي?ه), and 6/6 read in L_ING2 (حصلبان)."
+    "notes": "110 unified full-page Eastern Abjad tokens across 12 lines (two signs corrected on 26 Dec 2026, issue #4192): 96/97 read in upper block U_L01..U_L10 (incl. interlinear 6..^=kh and single 8=h on U_L07, both open to doubt), 4/7 read in L_ING1 (?مر?ي?ه), and 6/6 read in L_ING2 (حصلبان)."
    }
   },
   {
@@ -291,6 +291,12 @@
    "kind": "verification",
    "what": "Claims review by a separate model reader, then a recount: a wrong dot count is now a fault too (paris/words_2718.py), and a seven-sign group before the blot of view 93, dropped in the first copy, was restored from the image. Arabe 2718 went from 73 of 93 to 65 of 94 words.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Issue #4192 (Brice Dudout, AI agent): blind second copy of the ten-line London block, 91 of 99 aligned places agree. The PR review compared the seven disputed places with the Wellcome image: two signs changed (line 3 last sign 6. for 6; no alif before line 5), five places open. 20 of 25 words unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -335,7 +341,7 @@
   "fraction_read": 0.784,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Words written in cipher: Wellcome leaf 20 of 25 (reading.md), Arabe 2728 72 of 76, Arabe 2718 65 of 94, Arabe 2702 14 of 23 (paris/count_words.py); together 171 of 218. By signs the Wellcome leaf has 107 of 111 numeral tokens with a value (0.964).",
+  "fraction_read_source": "Words written in cipher: Wellcome leaf 20 of 25 (reading.md), Arabe 2728 72 of 76, Arabe 2718 65 of 94, Arabe 2702 14 of 23 (paris/count_words.py); together 171 of 218. By signs the Wellcome leaf has 106 of 110 numeral tokens with a value (0.964).",
   "verification": [
    "historical consistency"
   ],
@@ -360,6 +366,13 @@
     "role": "solution",
     "covers": "BnF Arabe 2728, 2718 and 2702",
     "note": "Paris volumes read with the known key in this project's sweep of the BnF Arabic scans, 23-24 Dec 2026 (model readings)."
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "covers": "Wellcome MS Arabic 449",
+    "note": "Issue #4192: blind second copy of the ten-line block by an AI agent; two signs corrected, five marked open.",
+    "date": "2026-12-26"
    }
   ],
   "gaps": [
@@ -371,7 +384,7 @@
    {
     "item": "3 mechanically decoded upper strings lacking lexical parallels: U_L01 (نت), U_L02 (رزيقم), U_L03-U_L04 (كوزوت)",
     "blocker": "open-codes",
-    "detail": "Lexical, not a key problem: every letter's abjad value is certain but the words are not identified. 25x check (PR #1513, confirmed on the image in review): U_L01 is 5. 4.. = نت, not a plain number ٤٥٠; whether it is the abjad number 450 or a scribal abbreviation is open. Contributor's search of OpenITI, Arabic, Persian and Ottoman lexica and Decknamen lists for رزيقم, كوزوت and [*]كوزوت found nothing. Left: a specialist reader of Arabic alchemical cover names, and the printed lexica not online."
+    "detail": "The key is certain, but some signs of lines 2 to 4 are not (issue #4192): the last sign of line 3 is s, not w, and the first of line 4 may be a dot. The words are not identified. 25x check (PR #1513, confirmed on the image in review): U_L01 is 5. 4.. = نت, not a plain number ٤٥٠; whether it is the abjad number 450 or a scribal abbreviation is open. Contributor's search of OpenITI, Arabic, Persian and Ottoman lexica and Decknamen lists for رزيقم, كوزوت and [*]كوزوت found nothing. Left: a specialist reader of Arabic alchemical cover names, and the printed lexica not online."
    },
    {
     "item": "Arabe 2728: two groups 5 1 1 5 (view 151); the word for 'oven' (view 150) and 'egg' (view 69) not certain",
@@ -489,7 +502,7 @@
   ],
   "codes_open": {
    "open": 4,
-   "total": 111,
+   "total": 110,
    "tokens_open": 4
   },
   "parts": [

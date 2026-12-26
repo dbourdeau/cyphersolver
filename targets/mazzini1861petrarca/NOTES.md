@@ -127,7 +127,7 @@ All numbers were compared with the page images in the review, with no difference
 
 - VDLXIX (23 December 1859, to Rosolino Pilo, vol. LXV pp. 357-359). The edition explains 16 groups in brackets and leaves four bare; warrofua reports that the first printing (1911) marks these
   four with "[?]". Only the four are counted here. Two come out exactly: bedfordro + W in clear (between "8" and "Holborn": the address of William Shaen) and gen. (Genoa).
-  Mess[ina] needs 11 where the national edition has II; warrofua reports 11 in the printing of 1911. Viag[gio] needs a changed number. Both stay holes. The letter uses line IV of scheme a.
+  Mess[ina] needs 11 where the national edition has II; warrofua reports 11 in the printing of 1911 and gives the page (p. 253, lines 7-9, https://babel.hathitrust.org/cgi/pt?id=mdp.39015076847360&seq=285; HathiTrust stopped the review's script, so it was not compared). Viag[gio] needs a changed number. Both stay holes. The letter uses line IV of scheme a.
 - VMMMMCXXXI (8 April 1870, in English) and VMMMMCXXXVII (13 April 1870), both to Sara Nathan, vol. LXXXIX pp. 78 and 88: one place name each, nervi and sturla, exact. They show the key in use nine years after
   the first letters to Quadrio. Neither uses line IV.
 
@@ -192,8 +192,8 @@ VMDCCCCXXII g05, VMDCCXXIV g07). The review of issue #3626 corrected VMMDLXXIII 
 
 Letters added on 26 Dec 2026:
 
-- vdlxix.g01 `IV.II.7.3.16.` - read: [mess]; checked: image, decode, transcription; key gives zeu; the national edition prints II; warrofua reports 11 in the first printing of 1911 (not seen in the review), which gives mess, Mess[ina] (warrofua, issue #3948). Counted as a hole.
-- vdlxix.g04 `I.20.45.2.IV.22., etc.` - read: v[i]ag.; checked: image, decode, transcription; key gives v#ag; no line has 45 letters; 5 gives i (viag[gio]) (warrofua, issue #3948). Counted as a hole.
+- vdlxix.g01 `IV.II.7.3.16.` - read: [mess]; checked: image, decode, transcription; key gives zeu; the national edition prints II; warrofua reports 11 in the first printing of 1911 (p. 253; link under "Letters of 1859 and 1870"; not seen in the review), which gives mess, Mess[ina] (warrofua, issue #3948). Counted as a hole until the page is seen.
+- vdlxix.g04 `I.20.45.2.IV.22., etc.` - read: v[i]ag.; checked: image, decode, transcription; key gives v#ag; no line has 45 letters; 5 gives i (viag[gio]); the first printing of 1911, p. 254, has 45 too (warrofua, issue #3948). Counted as a hole.
 
 ## Remaining gaps
 

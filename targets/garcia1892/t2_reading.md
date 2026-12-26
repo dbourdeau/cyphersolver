@@ -1,5 +1,5 @@
 # García to Reyes, 29 December 1892
 
-⟦ ⟧: in cipher. [number]: a code word that is not known. { }: a slip corrected. Text by Tarruck Wheeler (issue #3724).
+⟦ ⟧: in cipher. Code words have the form that the clear text gives. { }: a slip corrected. Text by Tarruck Wheeler (issue #3724); the six words *acaba*, *perseguir*, *bandidos*, *recibirá*, *ayude* and *vencen* come from the clear text of the time (DLI.17.3348.2, image 2).
 
-⟦Manuel Guerra⟧, por con⟦ducto de su hermano Victorino⟧, que ⟦[135]⟧a de ⟦estar⟧ con⟦migo, me propone organizar⟧ en ⟦Territorio Americano veinticinco rancheros⟧ para ⟦[2088] a los [3000]s⟧; que ⟦el jefe⟧ de ⟦ellos [1580]⟧ará ⟦órdenes mías⟧ y que serían ⟦paga⟧dos ⟦a un peso diario cada uno⟧. Pero que desea se le ⟦[393]⟧e con la ⟦mitad⟧ de ⟦lo que [2024]⟧an ⟦mensu⟧al⟦mente los⟧ veinticinco ⟦hombres⟧. Pide para ⟦jef{e} de ellos a Martín Ramírez⟧, que está empleado actualmente en ⟦la Gendarmería Fiscal⟧. Suplico á Ud. se sirva resolver lo que á bien tenga. Lorenzo García.
+⟦Manuel Guerra⟧, por con⟦ducto de su hermano Victorino⟧, que ⟦acaba⟧ de ⟦estar⟧ con⟦migo, me propone organizar⟧ en ⟦Territorio Americano veinticinco rancheros⟧ para ⟦perseguir a los bandidos⟧; que ⟦el jefe⟧ de ⟦ellos recibirá órdenes mías⟧ y que serán ⟦paga⟧dos ⟦a un peso diario cada uno⟧. Pero que desea se le ⟦ayude⟧ con la ⟦mitad⟧ de ⟦lo que vencen mensu⟧al⟦mente los⟧ veinticinco ⟦hombres⟧. Pide para ⟦jef{e} de ellos a Martín Ramírez⟧, que está empleado actualmente en ⟦la Gendarmería Fiscal⟧. Suplico á Ud. se sirva resolver lo que á bien tenga. Lorenzo García.

@@ -303,3 +303,17 @@ and the comments of 2 and 3 Dec 2026 on the PR asked for five changes that the a
 Left to the author, as asked on the PR: regenerate `rows_R849*.tsv`, `decode_scan_checked.txt`, `word_audit.tsv`, `reading.md`
 and `key.tsv` with the closed rho under its own label (m, grade B), one label for Gamma (value e/a), Brice's reading restored
 at the six places and the 18 undecided places marked doubtful.
+
+## Proposals of 26 Dec 2026 (Andrew Sabo, with Claude, issue #4201), not counted
+
+From the transcribed rows only; nobody opened the images for this. We checked each against the rows and `prabal_addendum/key.tsv`.
+The values allow all of them, and no count or class changes until someone compares the signs on the scan (DECODE login).
+
+| place | signs | proposed | for and against |
+|---|---|---|---|
+| R8495 R09a, after "on Monday last" | `7 A h R A` | *shot* | A h R A = s-h-o-t. The 7 (= e) before it stays unexplained: "to be" would need more signs |
+| R8495 R11, last word | `L V 7 + n T` or `L V 7 I n T` | *preise* (praise) | uses the last sign as Γ = e, where *preist* needs a t. Against it: "to thee preise" has no "of" after it; *preist* is spelled `L V 7 X A A` in R8496 (C04c) |
+| R8492 E19b, after "entised" | `c A 8 R A` | *a Scot* | c = a is firm but rare (usually o). The clear goes on "whoo have", a plural |
+| R8492 E09b-c | `I A Q L I U N A` / `A Q V u I N G` | *Italians sarving* (serving) | with the word break one sign later, every sign is used; *starving* takes both A |
+| R8492 E18, last word | `M 7 + O` | *meid* (made) | needs + read as I; as written the row gives *mebd* |
+

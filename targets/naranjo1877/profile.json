@@ -1,0 +1,241 @@
+{
+ "schema_version": 1,
+ "target": "naranjo1877",
+ "title": "Naranjo, 5 November 1877, and Treviño, 29 November 1877, to the Minister of War: two telegrams on Amador's rising in Tamaulipas, in one key of one number per letter",
+ "documents": [
+  {
+   "id": "11685-85",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11685, PDF p. 85-86",
+   "date": "5 Nov 1877",
+   "year": 1877,
+   "country": "Mexico",
+   "route": "Francisco Naranjo (Monterrey) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of this telegram is filed. The key comes from Naranjo's telegram of 10 November 1877 (PDF p. 103) and its clear copy (p. 104)."
+   },
+   "length": {
+    "tokens": 211,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_11685-85.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=85",
+    "image_quality": "good",
+    "notes": "Copied from the scan by an AI agent in the review of issue #4238 (26 Dec 2026), because the issue gives the letters and not the numbers; the decode agrees with the contributor's in every sign. No person has checked it."
+   }
+  },
+  {
+   "id": "11685-137",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11685, PDF p. 137-138",
+   "date": "29 Nov 1877",
+   "year": 1877,
+   "country": "Mexico",
+   "route": "Gerónimo Treviño (San José Iturbide) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "San José Iturbide",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of this telegram is filed. The key comes from Naranjo's telegram of 10 November 1877 (PDF p. 103) and its clear copy (p. 104)."
+   },
+   "length": {
+    "tokens": 121,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_11685-137.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=137",
+    "image_quality": "good",
+    "notes": "Copied from the scan by an AI agent in the review of issue #4238 (26 Dec 2026), because the issue gives the letters and not the numbers; the decode agrees with the contributor's in every sign. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One number from 1 to 41 for each letter; some words in clear.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Naranjo's telegram of 10 November 1877 in the same key has a clear copy of the time (PDF p. 103-104); it gives 15 of the 24 values. The Ministry read the telegram of 5 November at the time (clerk's word strokes, answer of 9 November on p. 86), but no clear copy of it or of the second telegram is filed. The contributor found no printed reading."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Joshua Farrow directed the work; Claude Opus 5.6 did the search, copying and checks. No person has checked it.",
+  "tools": [
+   "scripts/decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "15 values from Naranjo's telegram of 10 November 1877 and its clear copy (PDF p. 103-104); 9 more from the two telegrams by context (issue #4238).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "By the contributor: none of 1,000 shuffled copies of the key reaches the score of either telegram on a three-letter model of Spanish. Not rerun in the review.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "24 of 34 and 15 of 19 cipher words sure; every hole is a wrong, extra or missing number on the form. Second copy and decode in the review.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "pass",
+   "notes": "The key comes from a clear copy of the time; the two texts are connected Spanish and agree with the other papers of the file and, by the contributor's account, with Canales's letters to Díaz of 18 November and 2 December 1877."
+  },
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "recovered",
+  "method_basis": "A telegram of the same sender with its clear copy of the time in the same file.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "note": "Issue #4238, with Anthropic Claude. CC BY 4.0.",
+    "date": "2026-12-26"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy of the telegram of 10 November 1877 (PDF p. 104).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=104"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "14 words with a wrong, extra or missing number on the form",
+    "blocker": "no-key-material",
+    "detail": "The figures are clear on the scan; the slips are the sender's or the telegraph's. The key is rebuilt, so a corrected word stays a hole. No second copy of either telegram is known."
+   }
+  ],
+  "key_evidence": "The clear copy of the time of Naranjo's telegram of 10 November 1877 (PDF p. 103-104) gives 15 of the 24 values.",
+  "notes": "39 of 53 cipher words sure (73.6%).",
+  "fraction_read": 0.736,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Strict count of texts/reading_*.md: (24 + 15) of (34 + 19) cipher words.",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "11685-85",
+    "label": "5 November 1877: Amador takes the customs guard at Méndez",
+    "transcription": "transcription_11685-85.txt",
+    "decryption": "texts/decryption_11685-85.txt",
+    "reading": "texts/reading_11685-85.md",
+    "translation": "texts/translation_11685-85.md",
+    "language": "es",
+    "summary": "Amador has taken the customs guard section at Méndez; Colonel Mier goes to Linares with cavalry and infantry; money is needed. 24 of 34 cipher words sure.",
+    "state": "read in part",
+    "clear_markup": "⟨⟩",
+    "cipher_words": 34,
+    "holes": 10,
+    "read_share": 0.706,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4238 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Coherent telegram Spanish from end to end; the ten holes are single wrong numbers on the form and each word is plain from the rest."
+    }
+   },
+   {
+    "doc": "11685-137",
+    "label": "29 November 1877: strangers at Brownsville with Escobedo",
+    "transcription": "transcription_11685-137.txt",
+    "decryption": "texts/decryption_11685-137.txt",
+    "reading": "texts/reading_11685-137.md",
+    "translation": "texts/translation_11685-137.md",
+    "language": "es",
+    "summary": "Arrests go on; strangers from New Orleans have come to Brownsville and lodge with Escobedo. 15 of 19 cipher words sure.",
+    "state": "read in part",
+    "clear_markup": "⟨⟩",
+    "cipher_words": 19,
+    "holes": 4,
+    "read_share": 0.789,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4238 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Coherent sentences that join the clear words of the telegram; four words with a slip."
+    }
+   }
+  ]
+ }
+}

@@ -474,6 +474,21 @@ Folder [`addition_2026-12-22/`](addition_2026-12-22/README.md); its README has t
   Lincoln Papers near item 20219, and the telegram of 31 May 1865 in the Andrew Johnson Papers (Library of Congress).
   Blocker: the site asks for a check that a person has to pass.
 
+(26 Dec 2026: Roland, lamb, lady, white, reward and youth now have a clear text, and romance follows from reward; Opal, Irving, Growl and Topple stay
+open. See the section of 26 Dec below.)
+
+## 26 Dec 2026: values of No. 10 from the War Department's drafts, and how Book No. 9 was corrected (Joshua Farrow, with Claude)
+
+Folder [`addition_2026-12-26/`](addition_2026-12-26/README.md); issues #4227, #4229 and #4249.
+
+- **Drafts on National Archives film M473** prove fourteen words of Cipher No. 10. New: Roland = Paymaster, Snow = steamers, Lamb and Lady = Norfolk, Reward = Lieutenant, White = arrest.
+  Now with a further text: Flint, Madrid, Rusty, Ruffle, Quitman, Springs, Abner, and Youth (a word of No. 9). Romance follows from Reward by the printed pair.
+- **Eight of the twelve holes** in the nine telegrams "read in part" of 22 December are closed, and five of the nine have every code word (`addition_2026-12-26/readings.md`).
+  The counts in `profile.json` are those of 22 December.
+- **Three more telegrams in No. 10**: Burnside on the wharf at Aquia Creek, 5 September 1862; Halleck sends Burnside to Indianapolis, 21 March 1863; Halleck asks for steamers for Grant, 7 December 1862.
+- **Book No. 9.** Eight telegrams of July 1862 to June 1863 show words being given out by wire and a printing error, Jasper for both Culpeper and Chattanooga, that was never corrected in the surviving copy (mssEC 67).
+- Telegrams in Book No. 9 from the same issues are in `../eckertno9`; those in the books of May and autumn 1863 in `../eckertdana1864`.
+
 ## 23 Dec 2026: Cipher Book No. 5 (Brice Dudout, with Claude agents)
 
 Folder `addition_2026-12-23/`; its README has the test, the two readers and the limits. Book No. 5 (copy mssEC 51) is

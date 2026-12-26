@@ -1,5 +1,7 @@
 # 2409n144: the Constable of Castile to the Duke of Villahermosa, 2 Jan 1675, Mss/2409 no. 144 (vol. 2 images 244 R-247 L), read with key v9
 
+26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
+
 Strict count of 22 Dec 2026 (after the independent check): `scripts/judge.py` now aligns each letter as one stream, so every group of a judged line belongs to a word: a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. The departure marks were set again by the judge (3 lines); the words of the reading are unchanged.
 
 Recount of 22 Dec 2026, later (eighth round): judged again word by word against **key v9** (`verification/key_v9.tsv`, passed held-out C12: char 0.9071 against a best control of 0.2194) with `scripts/judge.py`, whichever way each word moved; departure marks whose words key v9 gives were removed, words it does not give were marked. Notes that cite key v8 are from the key v8 reading.
@@ -108,7 +110,7 @@ once per half.
 
 **245L l23** -«s»[emend: no group of this line gives it in key v8; s by sense] cosas en que se esta entendien[?: a group lost]
 
-**245R l1** [?: an opening sign] el decreto en que «Estado»[emend: 108 = stad in key v8; Estado by sense] nonbro
+**245R l1** [?: an opening sign] el decreto en que S.M. nonbro
 
 **245R l2** a V.E. en ese [?: 82] es en el interi-
 

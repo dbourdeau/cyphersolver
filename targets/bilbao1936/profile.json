@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "bilbao1936",
+ "title": "Telegram stamped at Bilbao, 7 August 1936: twenty million pesetas by air to Llanes (not in the catalogue)",
+ "documents": [
+  {
+   "id": "bilbao7aug1936",
+   "read": "read",
+   "shelfmark": "Fundación Sabino Arana, Archivo del Nacionalismo, shelfmark not seen; published by Klaus Schmeh, Cipherbrain, 23 May 2015",
+   "date": "7 August 1936",
+   "year": 1936,
+   "country": "Spain",
+   "route": "Madrid (inferred) to Bilbao",
+   "places": {
+    "from": "Madrid",
+    "to": "Bilbao"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 142,
+    "distinct": 55,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://scienceblogs.de/klausis-krypto-kolumne/2015/05/23/wer-knackt-dieses-telegramm-aus-dem-spanischen-buergerkrieg/",
+    "image_quality": "fair",
+    "notes": "Numbers of the Cipherbrain post, compared with its image by the contributor and in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-figure numbers, one to four for each letter; LL and Ñ are letters of their own (Spanish strip cipher).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 55,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "MysteryTwister lists no solution (contributor); web searches by the contributor and in the review."
+  },
+  "inputs": [
+   "transcription",
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Sabo directed Claude agents and submitted the solution. The review was done by an AI agent.",
+  "tools": [
+   "Python (decode.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring",
+    "automated search (unspecified)"
+   ],
+   "what": "Andrew Sabo, with Claude: a solver on the ciphertext alone with a Spanish letter model and a word list of the period, 128 of 142 letters; 12 numbers corrected by the sense (issue #4202).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: numbers compared with the image; key applied by script, one letter for each number.",
+   "result": "worked"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 142 tokens, 55 types, es-modern order 4: reading -2.263 per letter; random keys -6.211 (z 8.8); key annealed onto shuffled ciphertext best -2.458 (mean -2.689, z 2.7); annealer on the real text -2.399. Verdict: weak.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-26", "model": "es-modern", "file": "validation.tsv", "tokens": 142, "types": 55, "tokens_per_type": 2.58, "score": -2.263, "nulls": {"random keys": {"n": 200, "mean": -6.211, "sd": 0.448, "max": -4.877, "z": 8.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.689, "sd": 0.16, "max": -2.458, "z": 2.7, "p": 0.1429}}, "power": -2.399, "verdict": "weak", "notes": "claimed per-occurrence score -2.263; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.399"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solver on the numbers alone, then twelve numbers by the sense; no key or plaintext was known.",
+  "contribution": [
+   "key recovered"
+  ],
+  "first_break": true,
+  "verification": ["key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.962,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "25 of 26 words of reading.md; the last D is a hole",
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Sabo, with Anthropic Claude: key and reading (CC BY 4.0)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4202"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The last sign, D",
+    "blocker": "too-short",
+    "detail": "The next sheet or a filler."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "bilbao7aug1936",
+    "label": "Telegram stamped at Bilbao, 7 August 1936",
+    "summary": "An aeroplane leaves at four in the afternoon for Llanes with twenty million pesetas in small banknotes for the Bank of Spain branches in Bilbao and San Sebastián.",
+    "language": "es",
+    "state": "read",
+    "cipher_words": 26,
+    "holes": 1,
+    "read_share": 0.962,
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4202 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "One connected Spanish sentence in telegram style; the end is cut."
+    }
+   }
+  ]
+ }
+}

@@ -11,7 +11,11 @@ Prince of Wales, and its first line gives place and day: Newcastle, Candlemas da
 was taken south. "Bring in to [502]" is now "come into England" (118 *come*, 502 *England*; both also fit R924). Checked for the
 maintainers by an AI model: the key with the added values gives the issue's text on every group of `f104_transcription.txt`.
 **121 of 147 words (82.3%) are read** (`f104_words.tsv`): an added value counts only when it stands in two or more places of R924 and this letter.
-With every value the contributor calls sure, it would be 134 of 147 (91.2%). State now *read in part*. The image was not opened
+With every value the contributor calls sure, it would be 134 of 147 (91.2%).
+In a comment of 26 December the contributor corrects 131 to *el* ("Candelmas") and reports that the numbers of George Lasry's key SP106-8 run in order: words by first
+letter, letters in four blocks. The values seen once stand in the right place, except 79 *y* (in "stay") and 859 *ten*. The words were chosen with the order in view, and a fairer test by
+the contributor does not separate this short letter from chance, so the order is support and not a second place: the count stays at 121. The key was in use in 1646:
+*Clarendon State Papers* II (1773), p. 248, prints one phrase in it (107 71 241 82 ...), which Lasry's values give as "any on precedent". No second place was found in R924 or R925. State now *read in part*. The image was not opened
 again, and no person has checked the reading. The figure 0.267 below counted clean sentences, not words.
 
 **f. 10 (R8624).** Its key is that of the King's letters to Nicholas of 1646, and it is not Digby key no. 129. The writer is Sir

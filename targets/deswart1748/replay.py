@@ -4,7 +4,7 @@ stands for a phrase (haer_hoog_mogende) is one word on both sides.
 
 A word in [ ] in the reading is one that the numbers do not give; it is
 taken from the clear copy. The groups of such a
-word are passed as one open unit and the word as a hole: 46 words, listed with what the book gives by count.py. {+n}, a corrected
+word are passed as one open unit and the word as a hole: 57 words, listed with what the book gives by count.py. {+n}, a corrected
 figure (slips.tsv), is passed as a marked letter."""
 import os, re, sys
 
@@ -38,6 +38,7 @@ def reading():
         with open(os.path.join(HERE, x + '_reading.md'), encoding='utf-8') as f:
             text = ''.join(l for l in f if not l.startswith('#'))
         s = re.findall(r'\[[^\]]*\]|(?:\w|\{\+\w+\})+', ' '.join(re.findall(r'⟦(.*?)⟧', text, re.S)))
+        s = [w for w in s if not w.startswith('[...')]          # words lost with the paper: no groups, so not in the words file
         i, line = 0, []
         for w, _ in _c.words(x):          # the words of the reading, phrases joined
             if s[i][0] == '[':

@@ -35,7 +35,7 @@ Status: read in part, open avenues. Fifty-two cables between American ministers 
 | 13 Sept 1867 | Seward, to Adams, London | explained | 12/19 | 14/19 | 11/19; 13/19 (as sent) | Adams, but not the end; the Department explained it on 8 October |
 | 21 Sept 1867 | Seward, to Adams, London | explained | not seen | 6/7 | 6/7 | Adams, who saw that eh was meant for cs |
 | 5 Oct 1867 | Seward, to Yeaman, Copenhagen | read, from the cable as sent | 3/5 | 5/5 | 1/5; 2/5 (as sent) | Yeaman, by comparing four copies |
-| 24 Oct 1867 | Seward, to Yeaman, Copenhagen | read in part, from the cable as sent | not seen | 12/15 | 8/15 | the Department; Yeaman had the sense from Seward's No. 66 by 11 November |
+| 24 Oct 1867 | Seward, to Yeaman, Copenhagen | read, short text, from the cable as sent (one group settled by context; image alone 12/15) | not seen | 13/15 | 9/15 | the Department; Yeaman had the sense from Seward's No. 66 by 11 November |
 | 26 Oct 1867 | Yeaman, Copenhagen, to Seward | read in part | 23/27 | - | 20/27 | the Department |
 | 16 Dec 1867 | Seward, to Yeaman, Copenhagen | read, short text, from the repeated copy | 15/19; repeated copy 18/19 | - | 13/19; 15/19 (repeat) | Yeaman, but "proposed" for "declined" until January |
 | 23 Dec 1867 | Hale, Madrid, to Seward | read, short text | 4/5 | - | 3/5 | the Department |
@@ -159,7 +159,7 @@ The reading of each cable is in `reading_<cable>.txt`; brackets there mark every
 
 Five of the seven words are wrong in the Department's own copy. That copy was written out in October, so some of the slips may be the copyist's; but where London has the same letters (alyhcy, and, c) the cable most likely left Washington so. Of the 14 groups that London marked as not intelligible, ten had arrived right. For three of these the book may be to blame (our explanation, not in the papers): m is printed only as *This*, mog is also *Paradox*, aig is also *Necessity*.
 
-**Copenhagen, 1867-1868.** "[In] no [case] must vote be [mentioned] in treaty" (3 September, read in part); "Fourth received. Concede popular vote" (5 October, read from the copy as sent; it arrived with khfn for khm and ane for anl, so as received it is explained only); "Concede question of vote as instructed [October] Fifth" (24 October, read in part). In the cable of 28 August we take "third part" for Santa Cruz.
+**Copenhagen, 1867-1868.** "[In] no [case] must vote be [mentioned] in treaty" (3 September, read in part); "Fourth received. Concede popular vote" (5 October, read from the copy as sent; it arrived with khfn for khm and ane for anl, so as received it is explained only); "Concede question of vote as instructed October Fifth" (24 October, read, short text; *October* settled by context on 26 Dec 2026). In the cable of 28 August we take "third part" for Santa Cruz.
 
 **Hale, 1868-1869.** The three holes of 5 October 1868 (established, remains, business) are slips in the Department's own copy. On 14 October the letters give *beneficent* at best, where the clear text has "beneficial".
 
@@ -341,7 +341,7 @@ Each sheet was copied by one AI agent and again by a second from the picture. Th
 - eq (telegram of 1873) or eqf, egf - read: eq; checked: image, decode, transcription; the clerk read it so.
 - BE (7 April 1869, line 1) - read: be; checked: image, decode, transcription; the looped E of the single groups E below, not the C of BCL. *You* is bc, so a hole.
 - frak (3 September 1867, received) - read: frak; checked: image, decode, transcription; damaged in any case.
-- hgg (24 October 1867) or hqg - read: hgg; checked: image, decode, transcription; the two last letters are alike. A hole.
+- hgg (24 October 1867) or hqg - read: hqg, settled 26 Dec 2026 by context under Andrew Beling's rule: two blind readers who had not seen the decode allowed g or q for the second letter (one marked q doubtful) and k for the first; of hgg *Occasional*, hqg *October*, kgg *Oriental* and kqg *Oust* (p. 116) only *October* makes sense in "as instructed [ ] Fifth"; counted read. Image alone: a hole. checked: image (two blind readers), decode, transcription.
 - ymi (24 October 1867) or zmi - read: not settled; checked: image, decode, transcription; ymi is *Solitarily*. A hole.
 - n and a blot (24 October 1867) - read: n?; checked: image, decode, transcription; the clear text has *go*, nu.
 - hbf (26 October 1867) or kbf - read: not settled; checked: image, decode, transcription; kbf is *Loth*. A hole.
@@ -351,6 +351,20 @@ Each sheet was copied by one AI agent and again by a second from the picture. Th
 - d?? (22 April 1869) - read: d and two blotted letters; checked: image, decode, transcription; nearest to ee; *promise* is du.
 - gt (27 October 1868) - read: gt; checked: image, decode, transcription; as the g of "Washington" above it.
 - KGL (12 November 1868) - read: KGL; checked: image, decode, transcription; three copies agree; an open bowl with a foot and no tail.
+
+## 26 Dec 2026: one group settled by context
+
+Andrew Beling's counting rule of 26 Dec 2026: a doubtful sign counts as read when the image limits it to a few shapes,
+written down before decoding by a reader who had not seen the decode, the key is independent of the passage, and only one of
+those shapes makes sense. Seward to Yeaman, 24 October 1867, the second group of line 2 (hgg or hqg): two fresh blind readers,
+given enlarged tiles mixed with controls and no key, decode or wanted word, read h q g (one marked the q doubtful; one allowed
+k for the h); their answers were hashed before scoring and both read the controls with g, q, y and z right. The key is the
+printed book of 1867. Of hgg *Occasional*, hqg *October*, kgg *Oriental* and kqg *Oust* (p. 116), only *October* makes sense in
+"Concede question of vote as instructed [ ] Fifth". The cable is now **13 of 15, read by the short-text floor; image alone,
+12 of 15**. The other doubtful group, ymi (*South* is zmi), stays a hole: the readers allowed z or j and m, n or u; p. 128
+gives *South*, *Southern* and *Spain* for zmi, zni and zui, and p. 125 *Sadness* for jmi; "go South" and "go Spain" both read, so
+the place stays open.
+Work by AI agents for Andrew Beling.
 
 ## Remaining gaps
 

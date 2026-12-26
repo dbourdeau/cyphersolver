@@ -175,6 +175,15 @@
    "kind": "verification",
    "what": "Review round 22 (PR #3030, AI agent review): every file rebuilt by the scripts; counts, hashes and time stamp of the frozen test hold (scorer not rerun); ledger pp. 20 and 95 and Book No. 2 p. 28 compared with the images, no difference. D01-D04 recorded apart as read from existing clear texts; the three inferred words of D01-D03 now count as holes (19 of 22; 798 of 801 overall).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Issues #4227 and #4249 (Joshua Farrow with Claude): eight values of the November 1863 book from War Department drafts on film M473; three telegrams to Albany of May 1863 moved to another book, in which Claudius and Clarence are Seward and Coburg and Cognac Stanton. No code word of the twenty telegrams is touched; the counts stay.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -316,6 +325,12 @@
     "role": "pointer",
     "date": "2026-11-09",
     "note": "Showed that the Official Records print the ledgers' telegrams and give code values (issue #352)"
+   },
+   {
+    "who": "warrofua",
+    "role": "key corrected",
+    "date": "2026-12-26",
+    "note": "Joshua Farrow with Claude: the telegrams to Albany belong to another book; values from the drafts on M473; four telegrams of other ledgers (issues #4103, #4227, #4249)"
    }
   ],
   "notes": "One folder for three code books, an exception approved for this ledger on 22 Dec 2026, as in eckert1862. D01-D04 could be read only because their clear texts survive. John (twice) and Judah = Washington are a match by place in the heading, not word for word; without them 798 of 801, and 19 of 22 in D01-D03."

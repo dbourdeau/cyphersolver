@@ -44,7 +44,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Key A (verendertte Ciffer): 1-124 are five 25-number blocks transposed vertically with step +5 (five homophones per letter, 24-letter alphabet without J/V; 9, 14, 19, 24 are nulls); 125-139 are nulls; 140-345 is a modified nomenclator distinct from Key B (nassau1574).",
+  "summary": "Key A (verendertte Ciffer): 1-124 are five 25-number blocks transposed vertically with step +5 (five homophones per letter, 24-letter alphabet without J/V; 9, 14, 19, 24 are nulls); 125-139 are nulls; 140-345 is a modified nomenclator whose original key sheet survives in HHStAW Abt. 171 Nr. K 569, S. 17-18.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
@@ -68,7 +68,7 @@
     "titles",
     "common words"
    ],
-   "unread_groups": 23
+   "unread_groups": 7
   },
   "nulls": {
    "present": true,
@@ -84,21 +84,23 @@
   },
   "inputs": [
    "images",
-   "cleartext context"
+   "cleartext context",
+   "key from archive"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Sergio Madrigal Bermúdez directed the target selection, review, and publication under CC BY 4.0; AI agents (Antigravity / Gemini) ran Python cryptanalysis scripts, transcribed against the Huygens WVO scans, counted, and drafted the texts.",
+  "human_role": "Sergio Madrigal Bermúdez directed the initial ciphertext-only recovery, transcription, and publication under CC BY 4.0; Kosuke Hatai located the original Key A sheet in HHStAW Abt. 171 Nr. K 569 (S. 17-18), took 16 of the 23 name numbers from it and inferred the other 7 by a shift of one, and added the independent shuffle control (control.py); AI agents (Antigravity / Gemini) assisted with cryptanalysis, archival verification, and independent paleographic audit.",
   "tools": [
    "decrypt.py",
    "count_words.py",
    "replay.py",
+   "control.py",
    "docs/_replay.py"
   ],
   "models": [
    "Gemini (Antigravity)"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -108,7 +110,7 @@
     "repeat/pattern analysis",
     "statistical test"
    ],
-   "what": "Mod-5 periodicity test on numbers 1-124 yielded chi-squared = 165.0 and revealed the 5-block vertical step-+5 transposition.",
+   "what": "Mod-5 periodicity test on numbers 1-124 yielded chi-squared = 165.0 (178.4 across the five blocks in control.py) and revealed the 5-block vertical step-+5 transposition.",
    "result": "worked"
   },
   {
@@ -139,11 +141,29 @@
    ],
    "what": "359/359 alphabetic tokens decoded; 74/116 cipher words (63.8%, without nulls) read cleanly by the key alone; 23 Key A nomenclator codes (34 occurrences) and 8 scribe slips kept open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Original Key A sheet located at Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, S. 17-18 (Arcinsys Hessen; full transcription in k569_key_a_pp17_18.txt). Confirms 1-139 letter-for-letter (with 118=Y on S. 17 vs 118=Z in Jan VI's dispatched copy), fixes 16 exact-number nomenclator codes (140-316, 25 occurrences), and identifies 7 uniform -1 shifted military/supply entries (335-345, 9 occurrences, standing at 336-346 on S. 18; marked probable and [?word] as holes), raising strict coverage to 99/116 cipher words (85.3%, read in part).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Independent repository-lexicon shuffle control (control.py, seed 5549, 2,000 trials on 359 alphabetic tokens): real Key A covers 221/359 letters (61.6%) vs 11.0 +/- 6.6 sign-shuffled (z = +31.75 sigma, 0/2000) and 11.9 +/- 8.9 block-shuffled (z = +23.57 sigma, 0/2000); chi-squared = 178.4.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "key": "partial",
+  "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
   "parts": [
@@ -154,48 +174,62 @@
    },
    {
     "label": "nomenclator (140-345)",
-    "method": "not solved",
-    "extent": "none"
+    "method": "read after matching with key from external sources",
+    "extent": "partial"
    }
   ],
   "first_break": true,
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
-  "fraction_read": 0.638,
+  "fraction_read": 0.853,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "74 of 116 cipher words (without nulls) by count_words.py (COUNTS.json); 34 occurrences of 23 open/probable Key A nomenclator codes and 8 scribe slips count as holes.",
+  "fraction_read_source": "99 of 116 cipher words (without nulls) by count_words.py (COUNTS.json); 16 exact-number Key A nomenclator codes (140-316, 25 occurrences) are fixed from HHStAW Abt. 171 Nr. K 569, S. 17-18 (k569_key_a_pp17_18.txt), while 7 uniform -1 shifted codes (335-345, 9 occurrences) are marked [?word] and counted as holes alongside 8 verified scribal slips (17 holes total).",
   "verification": [
    "statistical test",
-   "historical consistency"
+   "historical consistency",
+   "key confirms"
   ],
   "provenance": "contributed",
   "validation": {
-   "date": "2026-12-23",
+   "date": "2026-12-25",
    "verdict": "pass",
-   "notes": "1,000-trial Monte Carlo random 5-homophone block key test: -12.5702 vs -17.1821 +/- 0.2019 (z = +22.84 sigma); deterministic replay via docs/_replay.py reproduces with 0 unmarked differences."
+   "notes": "Confirmed against original key sheet HHStAW Abt. 171 Nr. K 569, S. 17-18 (k569_key_a_pp17_18.txt); independent 2,000-trial lexicon shuffle control (control.py): z = +31.75 sigma (sign-shuffled) and z = +23.57 sigma (block-shuffled), 0/2000; deterministic replay via docs/_replay.py reproduces with 0 unmarked differences (9 shifted-code occurrences marked [?word])."
   },
   "gaps": [
    {
-    "item": "23 Key A nomenclator codes (34 occurrences): 140, 142, 146, 157 (probable), 168, 178, 181, 182, 183, 201, 290, 291, 295, 302, 311, 316, 335, 336, 340, 342, 343, 344, 345",
-    "blocker": "open-codes",
-    "detail": "Key A uses a modified nomenclator distinct from Key B (nassau1574); no other surviving Key A letter or key sheet has been located online."
+    "item": "7 military/supply nomenclator codes (335, 336, 340, 342, 343, 344, 345; 9 occurrences)",
+    "blocker": "no-key-material",
+    "detail": "On HHStAW Abt. 171 Nr. K 569, S. 18 these seven entries stand one number higher (336-346), consistent with a uniform -1 shift in Jan VI's working copy after the brace at 324-325; marked [?word] and counted as holes until confirmed by Jan VI's own dispatched key copy or a deciphered sibling."
    },
    {
     "item": "8 scribe slips or omissions in alphabetic cipher words",
-    "blocker": "workable",
-    "detail": "abgan[g]en, vierhun{d}er[t], si[ch], [e]r, g{e}[z]{ogen}, volg[e]n, ei[n]en, [s]ehe{wa}[r]ts — verified in ink on 05549.pdf."
+    "blocker": "needs-physical-access",
+    "detail": "abgan[g]en, vierhun{d}er[t], si[ch], [e]r, g{e}[z]{ogen}, volg[e]n, ei[n]en, [s]ehe{wa}[r]ts — verified in ink on 05549.pdf; only an independent contemporary draft or copy could show them without scribal error."
    }
   ],
   "credits": [
    {
     "who": "smadrigalb",
     "role": "solution",
-    "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: ciphertext-only recovery of Key A, scan-verified transcription, and partial reading of WVO 5549 pp. 1-3 (catalogue 11563, CC BY 4.0).",
+    "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: ciphertext-only recovery of Key A, scan-verified transcription, and initial partial reading of WVO 5549 pp. 1-3 (catalogue 11563, CC BY 4.0).",
     "date": "2026-12-23",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3277"
+   },
+   {
+    "who": "hatai",
+    "role": "key corrected",
+    "note": "Kosuke Hatai (https://github.com/roiponn), with Antigravity / Gemini: located the original Key A sheet in HHStAW Abt. 171 Nr. K 569 (S. 17-18, full transcription in k569_key_a_pp17_18.txt), fixed 16 exact-number nomenclator codes (raising coverage from 63.8% to 85.3%) and identified the 7 -1 shifted entries (335-345, marked [?word]), completed the exhaustive 1573-1575 WVO sibling sweep, and added the independent shuffle control (control.py; CC BY 4.0 / MIT).",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Original Nassau-Orange Key A sheet preserved in the Dillenburg chancery key book, HHStAW Abt. 171 Nr. K 569, S. 17-18 (Wiesbaden).",
+    "date": "1573"
    }
   ],
   "texts": [
@@ -208,17 +242,17 @@
     "translation": "translation_5549.md",
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #3718 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #4028 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-25",
-     "note": "Read in full: the German builds sentences in most of the letter, 74 of 116 words sure; the bracketed names and words are marked as inferred. Decoding rerun with the key; the scan could not be reached."
+     "date": "2026-12-26",
+     "note": "Read in full: the German builds sentences in most of the letter, 99 of 116 words sure; the sixteen names from the key sheet fit the sentences. The nine words of the shifted numbers 335-345 are marked as inferred, and eight words have a slip of the writer. Count rerun; the key sheet and the letter were not opened here."
     },
     "language": "de",
     "state": "read in part",
-    "read_share": 0.638,
+    "read_share": 0.853,
     "cipher_words": 116,
-    "holes": 42,
-    "summary": "Confidential Eighty Years' War intelligence from Dillenburg: secret tracking of the Governor of Milan (inferred: Requesens) marching through Gray into Burgundy with a planned 400-man attack near Metz; warning of Habsburg intrigues through Denmark's Peter Ochsen (inferred: Peder Oxe) to hire sailors and ships for an all-out naval offensive; Marshal de Retz withholding 48 (thousand?) francs; proposed sea cooperation between Strozzi and La Noue; and negotiations with [157] (probable: Archbishop of Cologne).",
+    "holes": 17,
+    "summary": "Confidential Eighty Years' War intelligence from Dillenburg, with 16 of the 23 Key A name numbers taken from the original key sheet HHStAW Abt. 171 Nr. K 569, S. 17-18, and the other 7 inferred from it by a shift of one: French money (Argent) in the Palatinate (Pfaltz), Marshal de Retz withholding 48 (thousand?) francs and Duke Casimir retaining money for Strasbourg cannons; Governor of Milan (Requesens) marching through Gray into Burgundy with money and 400 light horsemen while Count Louis of Nassau departs to Duke Christoph with 400 reiters planned to strike near Metz; gunpowder (Pouldre) held at Frankfurt; negotiations with the Archbishop-Elector of Cologne and grain shortages across Germany; warning that the Emperor and King of Spain are intriguing through the Duke of Bavaria and 'die beckantte alte' (Christina of Denmark) with Peder Oxe to obtain Danish sailors, countered via Elector of Saxony and Landgrave Wilhelm; and proposed sea cooperation between Strozzi and La Noue for arquebusiers and foot soldiers.",
     "clear_markup": "{}"
    }
   ]

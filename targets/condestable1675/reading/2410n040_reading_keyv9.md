@@ -1,5 +1,7 @@
 # 2410n040: the Constable of Castile to the Duke of Villahermosa, 11 Sep 1675, Mss/2410 no. 40 (vol. 3 images 123 R-126 R), read with key v9
 
+26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
+
 Strict count of 22 Dec 2026 (after the independent check): `scripts/judge.py` now aligns each letter as one stream, so every group of a judged line belongs to a word: a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. The departure marks were set again by the judge (2 lines); the words of the reading are unchanged.
 
 Recount of 22 Dec 2026, later (eighth round): judged again word by word against **key v9** (`verification/key_v9.tsv`, passed held-out C12: char 0.9071 against a best control of 0.2194) with `scripts/judge.py`, whichever way each word moved; departure marks whose words key v9 gives were removed, words it does not give were marked. Notes that cite key v8 are from the key v8 reading.
@@ -210,7 +212,7 @@ once per half.
 
 **125R l1** en este correo reciuira V.E. un des-
 
-**125R l2** -pacho de «Estado»[emend: 108 = stad in key v8; Estado by sense] sobre las cosas de
+**125R l2** -pacho de S.M. sobre las cosas de
 
 **125R l3** Bretana en cuya disposicion
 
@@ -246,7 +248,7 @@ once per half.
 
 **125R l19** -tificacion de este suceso y he
 
-**125R l20** deseado «hallar»[emend: 55 = ha uy = por z = r in key v9; hallar by sense] camino para que «Estado»[emend: 108 = stad in key v8; Estado by sense] fa-
+**125R l20** deseado «hallar»[emend: 55 = ha uy = por z = r in key v9; hallar by sense] camino para que S.M. fa-
 
 **125R l21** -uorezca a los que han quedado es-
 
@@ -258,13 +260,13 @@ once per half.
 
 **125R l25** los achaques de «Don»[emend: no group of this line gives it in key v8; Don by sense] [?: ge ra si oz] de
 
-**126L l1** [?: s no ne s] propuse a «Estado»[emend: no group of this line gives it in key v8; Estado by sense] «conuen-»[emend: no group of this line gives it in key v8; conuen by sense]
+**126L l1** [?: s no ne s] propuse a S.M. «conuen-»[emend: no group of this line gives it in key v8; conuen by sense]
 
 **126L l2** -dria aumentar un maestre
 
 **126L l3** de «canpo»[emend: no group of this line gives it in key v8; canpo by sense] general mas en ese exercito co-
 
-**126L l4** -n que hauiendose «Estado»[emend: 108 = stad in key v8; Estado by sense] conformado
+**126L l4** -n que hauiendose S.M. conformado
 
 **126L l5** ha uaxado decreto al Consejo de Es-
 
@@ -292,7 +294,7 @@ once per half.
 
 **126L l17** -sicion V.E. tenga esto rese-
 
-**126L l18** -ruado para si hasta que «Estado»[emend: 108 = stad in key v8; Estado by sense] de [?: cin]
+**126L l18** -ruado para si hasta que S.M. de [?: cin]
 
 **126L l19** a V.E. de lo que en esto se resolui-
 

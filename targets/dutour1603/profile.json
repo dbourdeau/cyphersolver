@@ -1,8 +1,188 @@
 {
  "schema_version": 1,
  "target": "dutour1603",
- "title": "Henri IV to the baron du Tour, ambassador in Scotland, Monglat, 14 April 1603 (BnF, Français 20651, f. 81v)",
+ "title": "Henri IV and Villeroy to the baron du Tour, ambassador in Scotland, October 1602 to April 1603 (BnF, Français 20651)",
  "documents": [
+  {
+   "id": "f25",
+   "read": "read in part",
+   "shelfmark": "Paris, BnF, Français 20651, ff. 25r-26v",
+   "date": "5 October 1602",
+   "year": 1602,
+   "country": "France",
+   "route": "Henri IV -> Charles Cauchon de Maupas, baron du Tour, ambassador to James VI",
+   "places": {
+    "from": "Paris",
+    "to": "Edinburgh"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none for the cipher passages; the key comes mainly from the words over the cipher on ff. 82r-82v",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1425,
+    "distinct": 123,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_f25.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b9062224p/f33.item",
+    "image_quality": "good",
+    "notes": "For warrofua two runs by Claude and Gemini; 1,364 of 1,423 signs agree. Lines 2-5, 7 and 8 of f. 25v compared with the image in the review."
+   }
+  },
+  {
+   "id": "f60",
+   "read": "read in part",
+   "shelfmark": "Paris, BnF, Français 20651, ff. 60r-62r",
+   "date": "13 March 1603",
+   "year": 1603,
+   "country": "France",
+   "route": "Henri IV -> Charles Cauchon de Maupas, baron du Tour, ambassador to James VI",
+   "places": {
+    "from": "Moulins",
+    "to": "Edinburgh"
+   },
+   "language": "French",
+   "pages": 5,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A few letters or words of 1603 over the signs; the key comes mainly from ff. 82r-82v",
+    "partial": true
+   },
+   "length": {
+    "tokens": 3032,
+    "distinct": 148,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_f60.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b9062224p/f72.item",
+    "image_quality": "good",
+    "notes": "For warrofua by Claude; 36 of 157 lines a second time, 819 of 833 signs agree. Not compared with the image in the review."
+   }
+  },
+  {
+   "id": "f69",
+   "read": "read in part",
+   "shelfmark": "Paris, BnF, Français 20651, ff. 69r-71r",
+   "date": "4 April 1603",
+   "year": 1603,
+   "country": "France",
+   "route": "Henri IV -> Charles Cauchon de Maupas, baron du Tour, ambassador to James VI",
+   "places": {
+    "from": "Nancy",
+    "to": "Edinburgh"
+   },
+   "language": "French",
+   "pages": 5,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A few letters or words of 1603 over the signs; the key comes mainly from ff. 82r-82v",
+    "partial": true
+   },
+   "length": {
+    "tokens": 3091,
+    "distinct": 133,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_f69.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b9062224p/f82.item",
+    "image_quality": "good",
+    "notes": "For warrofua by Gemini; 51 of 109 lines a second time, 1,460 of 1,465 signs agree. Eleven sign names cover look-alike shapes (399 signs). One place on f. 70r compared with the image."
+   }
+  },
+  {
+   "id": "f74",
+   "read": "read in part",
+   "shelfmark": "Paris, BnF, Français 20651, ff. 74r-74v",
+   "date": "4 April 1603",
+   "year": 1603,
+   "country": "France",
+   "route": "Villeroy -> Charles Cauchon de Maupas, baron du Tour, ambassador to James VI",
+   "places": {
+    "from": "Nancy",
+    "to": "Edinburgh"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none for the cipher passages; the key comes mainly from the words over the cipher on ff. 82r-82v",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1321,
+    "distinct": 137,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_f74.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b9062224p/f87.item",
+    "image_quality": "good",
+    "notes": "For warrofua by Claude; f. 74r lines 13-18 a second time by Gemini, 154 of 166 signs. Three places changed from the image in the review."
+   }
+  },
+  {
+   "id": "f75",
+   "read": "read in part",
+   "shelfmark": "Paris, BnF, Français 20651, ff. 75r-76r (f. 76r in clear)",
+   "date": "4 April 1603",
+   "year": 1603,
+   "country": "France",
+   "route": "Villeroy -> Charles Cauchon de Maupas, baron du Tour, ambassador to James VI",
+   "places": {
+    "from": "Nancy",
+    "to": "Edinburgh"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A few letters or words of 1603 over the signs; the key comes mainly from ff. 82r-82v",
+    "partial": true
+   },
+   "length": {
+    "tokens": 937,
+    "distinct": 114,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_f75.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b9062224p/f88.item",
+    "image_quality": "good",
+    "notes": "For warrofua by Gemini; f. 75r copied again in a separate run, f. 75v once. Two places changed from the image in the review."
+   }
+  },
   {
    "id": "f81v",
    "read": "read in part",
@@ -82,10 +262,13 @@
   "attack": "known plaintext",
   "human_role": "warrofua directed Claude and submitted the work. The review for the maintainers was done by an AI agent.",
   "tools": [
-   "decode.py"
+   "decode.py",
+   "decode_letters.py",
+   "check_words.py"
   ],
   "models": [
-   "Anthropic Claude (contributor; model version not stated)"
+   "Anthropic Claude (contributor; model version not stated)",
+   "Google Gemini (contributor; model version not stated)"
   ],
   "first_date": "2026-12-25",
   "last_date": "2026-12-26"
@@ -135,25 +318,43 @@
    ],
    "what": "Tomokiyo's table for this cipher (cryptiana, henryiv.htm, Maupas du Tour 1602-1603) compared with key_f81v.tsv, for the one open sign and the ten values from the sense: same cipher, 46 not in it, four of the ten confirmed (luy, il, comme, tant).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Values of ff. 82r-82v used for ff. 25-26, 60-62, 69-71 and 74-75 of the same volume (issues #4131-#4134), with new values for each clerk's own shapes from the words of the letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: decode_letters.py rerun for all five files with the contributor's output; words counted by script from the raw decode; 26, 27 and 49 found in Tomokiyo's table; lj (Escosse), xxj and one x corrected from the image.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The values come from the words written over the cipher in 1603 on the following pages of the same letter (ff. 82r-82v).",
-  "key_evidence": "The words written in 1603 over ff. 82r-82v, outside the text read here, give 76 of the 91 shapes (619 of 650 signs); 154 of the 170 letters written over f. 81v agree with the key; Tomokiyo's table for the same cipher (from fr. 15972) was compared on 26 Dec 2026.",
+  "method_basis": "The values come mainly from the words written over the cipher in 1603 on ff. 82r-82v, the following pages of the letter of 14 April 1603; the other letters of the volume are in the same cipher.",
+  "key_evidence": "The words written in 1603 over ff. 82r-82v, outside the text read here, give 76 of the 91 shapes (619 of 650 signs); 154 of the 170 letters written over f. 81v agree with the key; Tomokiyo's table for the same cipher (from fr. 15972) was compared on 26 Dec 2026. For ff. 25-75 the same glosses give 7,558 of 9,806 signs; Tomokiyo's table, made from other letters, gives three number words (26, 27, 49) that fit their places.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.917,
+  "fraction_read": 0.852,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "200 of 218 cipher words in reading.md; words with a supplied, corrected or open letter are holes.",
+  "fraction_read_source": "2,970 of 3,487 cipher words in the six reading files (check_words.py and f. 81v); words with a supplied, corrected or open letter are holes.",
   "codes_open": {
-   "open": 1,
-   "tokens_open": 1
+   "open": 6,
+   "tokens_open": 14
   },
   "verification": [
    "key confirms",
@@ -171,16 +372,23 @@
     "who": "warrofua",
     "role": "new cipher with solution",
     "date": "2026-12-25",
-    "note": "Page found, transcription, key table and reading, with Anthropic Claude (CC BY 4.0).",
+    "note": "F. 81v: page found, transcription, key table and reading, with Anthropic Claude (CC BY 4.0).",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3974"
    },
    {
-     "who": "tomokiyo",
-     "role": "prior solution",
-     "note": "Reconstructed this cipher earlier from du Tour's own letters in BnF fr. 15972; his table was compared after the reading. He does not list this page.",
-     "source": "https://cryptiana.web.fc2.com/code/henryiv.htm#Tour"
-    },
-    {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Ff. 25-26, 60-62, 69-71 and 74-76: transcriptions, key tables and readings, with Anthropic Claude and Google Gemini (CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4131"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "prior solution",
+    "note": "Reconstructed this cipher earlier from du Tour's own letters in BnF fr. 15972; his table was compared after the readings and gives 26, 27 and 49. He does not list these letters.",
+    "source": "https://cryptiana.web.fc2.com/code/henryiv.htm#Tour"
+   },
+   {
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "The words written over the cipher in 1603 on ff. 81v-82v."
@@ -188,22 +396,147 @@
   ],
   "gaps": [
    {
-    "item": "46, after audit",
+    "item": "46, 52, 55, 24, 23 and the person xxxiiij",
     "blocker": "no-key-material",
-    "detail": "royaume would fit; one place"
+    "detail": "royaume fits 46 (ff. 25r, 81v), duc fits 23 (f. 26r)"
    },
    {
-    "item": "line 17 sign 1, blots in lines 14 and 15",
+    "item": "f. 81v line 17 sign 1, blots in lines 14 and 15",
     "blocker": "illegible",
     "detail": "three places"
    },
    {
-    "item": "14 words where the sign gives another letter than the word needs, or none",
+    "item": "ff. 69r-71r: 43 passages and 119 signs with two values",
     "blocker": "workable",
-    "detail": "a second copy of the letter may be in fr. 15972-15976; Tomokiyo's table (compared 26 Dec 2026) does not have 46"
+    "detail": "needs a new transcription that keeps the look-alike shapes apart"
+   },
+   {
+    "item": "ff. 74r-75v: 31 passages",
+    "blocker": "workable",
+    "detail": "needs a second transcription of ff. 74v and 75v"
+   },
+   {
+    "item": "words where the sign gives another letter than the word needs, or none (all letters)",
+    "blocker": "workable",
+    "detail": "a second copy of the letters may be in fr. 15972-15976"
    }
   ],
   "texts": [
+   {
+    "doc": "f25",
+    "label": "Ff. 25r-26v, Henri IV, 5 October 1602",
+    "transcription": "transcription_f25.txt",
+    "decryption": "raw_f25.txt",
+    "reading": "reading_f25.md",
+    "translation": "translation_f25.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.906,
+    "cipher_words": 425,
+    "holes": 40,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Henri IV tells his ambassador to be patient after a cold welcome in Scotland, to learn whom he can trust, and to find out what James VI is negotiating in Spain.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4131 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Whole French sentences of 1602 joined to the clear parts. 40 of 425 cipher words hold a letter the signs do not give, most of them plain slips of the clerk."
+    }
+   },
+   {
+    "doc": "f60",
+    "label": "Ff. 60r-62r, Henri IV, 13 March 1603",
+    "transcription": "transcription_f60.txt",
+    "decryption": "raw_f60.txt",
+    "reading": "reading_f60.md",
+    "translation": "translation_f60.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.944,
+    "cipher_words": 1071,
+    "holes": 60,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Henri IV on the league with James VI, Elizabeth's jealousy, the Pope's wish to join the Catholic princes against James, the quarrel between James and his wife, and the bishop of Vaison.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4132 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Whole French sentences over five pages. 60 of 1,071 cipher words are holes, most of them plain slips; six short passages are odd or not read."
+    }
+   },
+   {
+    "doc": "f69",
+    "label": "Ff. 69r-71r, Henri IV, 4 April 1603",
+    "transcription": "transcription_f69.txt",
+    "decryption": "raw_f69.txt",
+    "reading": "reading_f69.md",
+    "translation": "translation_f69.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.73,
+    "cipher_words": 1011,
+    "holes": 273,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "With Elizabeth ill, Henri IV offers James VI help in the English succession, denies rumours, and tells du Tour to go with James if he leaves for England.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4133 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected French with 43 passages not read, in most of the long sentences; the sense of each paragraph is clear. Many values of look-alike signs were chosen from the words. The weakest of the letters."
+    }
+   },
+   {
+    "doc": "f74",
+    "label": "Ff. 74r-74v, Villeroy, 4 April 1603",
+    "transcription": "transcription_f74.txt",
+    "decryption": "raw_f74.txt",
+    "reading": "reading_f74.md",
+    "translation": "translation_f74.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.835,
+    "cipher_words": 448,
+    "holes": 74,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Villeroy on the news of Elizabeth's illness: the King refused the Pope's plan against James VI, and others may try to sow discord.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4134 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected French with 15 passages not read. 74 of 448 cipher words are holes."
+    }
+   },
+   {
+    "doc": "f75",
+    "label": "Ff. 75r-76r (f. 76r in clear), Villeroy, 4 April 1603",
+    "transcription": "transcription_f75.txt",
+    "decryption": "raw_f75.txt",
+    "reading": "reading_f75.md",
+    "translation": "translation_f75.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.834,
+    "cipher_words": 314,
+    "holes": 52,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Villeroy tells du Tour to go with James VI if Elizabeth has died, fears for James's safety, and discusses who will govern Scotland.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4134 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected French, good on f. 75r (90 %), with more gaps on f. 75v (78 %). 52 of 314 cipher words are holes."
+    }
+   },
    {
     "doc": "f81v",
     "label": "F. 81v, lines 7-29",

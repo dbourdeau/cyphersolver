@@ -1081,6 +1081,24 @@
       "kind": "verification",
       "what": "PR #4100 (Team CIARA): cipher of five letters of Van Hogendorp, Vienna 1808-1809 (inv. 249-250), with the ministry's decipherments. Table v4 applied unchanged gives a sure value to 1,005 of 1,676 groups (0.549 to 0.693 by letter), and its values fall in order in the decipherments (for N° 27, 420 of 502 letters; at most 151 for 100 shuffled orders). Not registered beforehand.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Table v5 on four pages of G. C. van Spaen's Dutch dispatches from Vienna, 1804 (inv. 245; spaen1804/). Protocol hashed locally before the transcription. On the page beside its clear copy, 31 neighbouring pairs of values found letter for letter (at most 4 in 1,000 permuted tables, 18 for another match of the marks): same code. A second test, a letter model on three pages without clear copy at hand, did not pass (-2.650, best permuted table -2.639). Decoded, not read; key.tsv unchanged.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Van Spaen's dispatches N° 8, 32, 40 and 54 of 1804 (inv. 245, 1,752 groups) copied again from 5,000-pixel images and aligned with their clear copies; protocol and tables hashed locally before the transcription (spaen1804/full/). 1,049 of 1,134 sure values of v5 in place (best permuted table 0.253 or less per dispatch). The 57 values proposed from one page of N° 8, tested on the other pages: 25 of 33 occurrences in place (0.758; bar 0.60; 99th percentile of 200 permutations 0.273). 14 of the 57 codes had been misread on the small image. The same rule on all four dispatches, left out in turn: 107 of 119. Decoded, not read; key.tsv unchanged.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "The last cipher pages of N° 8, 40 and 54 of 1804 (inv. 245, views 0435, 0240 left, 0092 right; 643 groups) copied twice apart; protocol and tables hashed locally before (spaen1804/complete/). The 199 sure values added to v5 from the other 1804 pages: 41 codes met, 44 of 51 occurrences in place (0.863; bar 0.60; best of 200 permutations 0.118). The four dispatches are whole (2,395 groups, 1,587 with a sure value in v5, 1,459 of them in place). Decoded, not read; key.tsv unchanged.",
+      "result": "worked"
     }
   ],
   "outcome": {

@@ -1,6 +1,6 @@
 # Five minutes of the Bavarian legation in Vienna, 1718-1719, read with the code table in The Hague
 
-Status: **read in part** (four minutes raised, one new): 4 January 1719 passes 95% (272 of 286 words), the other four stand between 0.927 and 0.943. Added to [torring1718](../NOTES.md), which Brice Dudout found, copied, tested and read in part; nothing in his files is changed. By Andrew Beling (ajbeling), with AI agents, 25 December 2026. No person has checked the readings against the images.
+Status: **read in part** (four minutes raised, one new): 4 January 1719 stands at 272 of 286 words (0.951), but three of these rest on a number with a doubtful figure in both copies (without them 269, 0.941), so it stays read in part until those numbers are checked on the images; the other four stand between 0.927 and 0.943. Added to [torring1718](../NOTES.md), which Brice Dudout found, copied, tested and read in part; nothing in his files is changed. By Andrew Beling (ajbeling), with AI agents, 25 December 2026. No person has checked the readings against the images.
 
 **What is new.** The code of these letters stands, almost whole, on a sheet in The Hague on which d'Alonne rebuilt it in 1707 (Nationaal Archief 1.02.20 inv. 17, scan 94; see [dalonne1712keys](../../dalonne1712keys/NOTES.md)). Its number is the number of 1718-1719 plus 27. With it the words that rested on a deduced value now rest on a second, independent witness, and most open numbers get a value. The minute of 25 January 1719, copied by Brice Dudout's agents but "not read, not published", is read here for the first time as far as we know: [French](minute-25jan1719/reading_fr.md), [English](minute-25jan1719/reading_en.md).
 
@@ -19,6 +19,8 @@ One word = the numbers written for one word. A person's number counts as a word.
 `python count.py` gives the first four, `python decode.py` the last. Slips of the writer count as not read even where the meant word is plain. `words_added.tsv` lists every word that did not already rest on glossed values, with both witnesses. The word division of the four older minutes is Brice Dudout's; two groups fewer than in his count of 29 January and one fewer in that of 19 January come from the way we join and drop struck groups.
 
 **Independent recount.** A second agent counted all six texts with a script of its own, wrote down which words it held to be unread before it saw our list, and compared afterwards. It took two words back that we had counted (371.692 on 29 January, 68.47 on 19 January); its other classes agree after it had corrected its own list in six places. It also checked the readings of 25 January and of the leaf against transcription and key, and nine lines on images 031 and 032; its corrections are in.
+
+**Proposed texts of the four older minutes** (26 December 2026, asked for in the review of #3983): [readings_proposed](readings_proposed/CHANGES.md) has Brice Dudout's French and English with the words the table adds, a list of every change, and `check_texts.py`, which compares the texts with the numbers and with `count.py`. They are for Brice Dudout to accept, change or refuse; `../reading/` is as it was.
 
 ## How the cipher works
 

@@ -37,13 +37,13 @@
     {
       "id": "no1",
       "read": "read in part",
-      "shelfmark": "CAW-WBH I.301.8.666/2, PDF pp. 129–130 and 139–140",
+      "shelfmark": "CAW-WBH I.301.8.666/2, PDF pp. 129–130 and 139–140; I.301.8.660/2, PDF p. 35",
       "date": "1920-05-29",
       "year": 1920,
       "country": "Soviet Russia",
-      "route": "0QU → 4OÜ (no. 1, Stations 3 and 20)",
+      "route": "0QU → 4OÜ (no. 1, Stations 3, 20 and 10)",
       "language": "Russian",
-      "pages": 4,
+      "pages": 5,
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
@@ -62,7 +62,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704051310id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_2.pdf#page=129",
         "image_quality": "fair",
-        "notes": "Both copies aligned in copies.tsv. The edition selects whole groups from the two receptions."
+        "notes": "Three copies aligned in copies.tsv. The edition selects whole groups from the receptions; group 66 follows the third (catalogue 12106)."
       }
     },
     {
@@ -331,6 +331,12 @@
       "kind": "verification",
       "what": "Claims review: no16 (mostly numbers and broken station data) and the OCA order are marked decoded, not read, and left out of the word count, which is now 48/91.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Third copy of no. 1 (I.301.8.660/2 p. 35, catalogue 12106) matched in issue #4183; its group 66, sähichu, gives сту with the key. The table shares 19 of 21 syllables with targets/station22no3. Word counts unchanged.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -424,6 +430,13 @@
         "who": "gemini4carbon",
         "role": "pointer",
         "note": "tttzqw with Gemini 4 Carbon supplied the Russian Wikipedia corpus in stomoniakov1921 used for validation."
+      },
+      {
+        "who": "johansson",
+        "role": "identification",
+        "date": "2026-12-26",
+        "note": "Third copy of no. 1 and the key shared with station22no3, with Google Gemini (issue #4183, MIT licence).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4183"
       }
     ],
     "fraction_read": 0.52747,

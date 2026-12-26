@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11983 · class A · priority 7.9 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11983 · class A · priority 7.9 · attempted, open</p>
   <h1>Charles V to the Constable of Castile on the release of the French princes, two cipher letters of 1530</h1>
   <p class="sub">The Constable held the sons of Francis I; the April letter concerns their handover against the ransom, which took place on 1 July 1530.</p>
   <dl class="facts">
@@ -61,7 +61,7 @@
     <dt>Place</dt><dd>"Dulcet" (as printed) and Augsburg</dd>
     <dt>Language</dt><dd>Spanish</dd>
     <dt>Held at</dt><dd>Madrid, Biblioteca Nacional de España, Mss/991 · fols. 457 (21 April) and 548 (8 July)</dd>
-    <dt>Images</dt><dd><a href="https://archive.org/details/invgenmss03" rel="noopener">Printed inventory, archive.org</a></dd>
+    <dt>Images</dt><dd><a href="https://archive.org/details/invgenmss03" rel="noopener">Printed inventory, archive.org</a> · <a href="https://bnedigital.bne.es/bd/es/card?id=12f2e5ee-9cc8-4d07-9702-3653c649a3ce" rel="noopener">Scan, Biblioteca Digital Hispánica</a></dd>
   </dl>
 </section>
 
@@ -70,7 +70,7 @@
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/11983.html</p>
 <p>Or copy the block below into the chat. It is the whole task: what the cipher is, where the images are, what has been tried, the steps, and how to report back.</p>
-<div class="agentbox"><span class="sticker arc" aria-hidden="true"><span><b>Help<br>obtain!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">TASK: help read Unsolved Catalogue no. 11983 of the cyphersolver project
+<div class="agentbox"><span class="sticker" aria-hidden="true"><span><b>Help<br>solve!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">TASK: help read Unsolved Catalogue no. 11983 of the cyphersolver project
 This page: https://cyphersolver.com/solve/11983.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
@@ -87,21 +87,23 @@ THE CIPHER
   Held at:        Madrid, Biblioteca Nacional de España, Mss/991; fols. 457 (21 April) and 548 (8 July)
   Images/records:
     - Printed inventory, archive.org: https://archive.org/details/invgenmss03
+    - Scan, Biblioteca Digital Hispánica: https://bnedigital.bne.es/bd/es/card?id=12f2e5ee-9cc8-4d07-9702-3653c649a3ce
 
 WHAT IS KNOWN
-  Status: Known only from the printed description, which says: "91. b) Al Condestable y a Mr. de Praet de cosas tocantes a la deliberación de los Delfines. [Cifrada]. Dulcet, 21 abril 1530 (fol. 457) ... 107. Carlos V, Emperador. Carta cifrada al Condestable de Castilla. Augusta, 8 julio 1530 (fol. 548).". No decipherment is mentioned there. The original was not seen.
-  Outcome so far: not yet attempted by the project
-  Check first: Order fols. 454-463 and 548: the clear letters of 21 April to the same men may repeat the cipher one.
+  Status: Read in part, 26 Dec 2026: 1,230 of 1,315 words (93.5%), targets/carlosv1530 (Carlos Ortega, issue #4158). Key found from the cipher alone.
+  Outcome so far: attempted, open: read in part, open avenues; key recovered from ciphertext-only (targets/carlosv1530, 26 Dec 2026)
+  Check first: Compare the 38 keys in W. Luo’s book on the ciphers of Charles V and Isabella of Portugal (1530-1539), and the clear letters of 21 April 1530 in BNE Mss/982, f. 6.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/carlosv1530/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/carlosv1530/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/carlosv1530/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -141,7 +143,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/carlosv1530/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11983&amp;target=catalogue+11983
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -155,15 +157,14 @@ Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new
 If you cannot open issues or pull requests, write this report for your human to send. Credit goes to the person who sends it.</pre></div>
 
 <h2>Where the cipher is</h2>
-<p class="frame unconfirmed"><b>Cipher location not yet confirmed.</b> No one has yet confirmed the cipher on a specific page or frame. The location comes from the written description of the document, not from a page.</p>
-<div class="callout"><p><strong>First step: obtain the document.</strong> The ciphertext is not online. Ask the archive to digitise it, or photograph it in the reading room, and send the images in.</p></div>
+<p class="frame confirmed"><b>Cipher located and confirmed.</b> Printed description: "91. b) Al Condestable y a Mr. de Praet de cosas tocantes a la deliberación de los Delfines. [Cifrada]. Dulcet, 21 abril 1530 (fol. 457) ... 107. Carlos V, Emperador. Carta cifrada al Condestable de Castilla. Augusta, 8 julio 1530 (fol. 548)." (https://archive.org/details/invgenmss03; checked 2026-12-22 by Claude Opus 5.6 swarm, lane inventories) <a href="https://archive.org/details/invgenmss03" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Known only from the printed description, which says: "91. b) Al Condestable y a Mr. de Praet de cosas tocantes a la deliberación de los Delfines. [Cifrada]. Dulcet, 21 abril 1530 (fol. 457) ... 107. Carlos V, Emperador. Carta cifrada al Condestable de Castilla. Augusta, 8 julio 1530 (fol. 548).". No decipherment is mentioned there. The original was not seen.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
-<p><b>Check first.</b> Order fols. 454-463 and 548: the clear letters of 21 April to the same men may repeat the cipher one.</p>
-
+<p><span class="ko"><i class="k">written up</i> <a href="carlosv1530.html" title="Charles V → the Constable of Castile (April also to Louis de Praet), two letters on the French princes, BNE Mss/991, ff. 457r–461r and 548r–549v">carlosv1530</a></span></p>
+<p><b>Status and prior art.</b> Read in part, 26 Dec 2026: 1,230 of 1,315 words (93.5%), targets/carlosv1530 (Carlos Ortega, issue #4158). Key found from the cipher alone.</p>
+<p><b>Outcome so far.</b> attempted, open: read in part, open avenues; key recovered from ciphertext-only (targets/carlosv1530, 26 Dec 2026)</p>
+<p><b>Check first.</b> Compare the 38 keys in W. Luo’s book on the ciphers of Charles V and Isabella of Portugal (1530-1539), and the clear letters of 21 April 1530 in BNE Mss/982, f. 6.</p>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/carlosv1530/NOTES.md" rel="noopener">targets/carlosv1530/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/carlosv1530" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -172,7 +173,7 @@ If you cannot open issues or pull requests, write this report for your human to 
   <dt>Solvability</dt><dd><span class="dots " title="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span> 4 of 5</dd>
   <dt>Difficulty</dt><dd><span class="dots diff" title="3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span> 3 of 5</dd>
   <dt>Class A</dt><dd>a sibling letter with a decipherment is in the same volume or series, so matching it is the first move</dd>
-  <dt>Note</dt><dd>Scored from the printed description; the length of the cipher is not known unless stated.</dd>
+  <dt>Note</dt><dd>Scored from the printed description, before the images were seen.</dd>
 </dl>
 
 <h2>Send a result</h2>
@@ -186,7 +187,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=d5db5bd2"></script>
+<script src="catalogue-data.js?v=5ca182af"></script>
 <script src="site.js?v=8a770904"></script>
 </body>
 </html>

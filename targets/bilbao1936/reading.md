@@ -1,0 +1,5 @@
+# Reading
+
+As deciphered; word division is ours, accents are left out as in the cipher. [x] = not explained.
+
+CUATRO TARDE SALE AVION PARA LLANES CONDUCIENDO VEINTE MILLONES PESETAS EN BILLETES PEQUEÑOS PARA SUCURSALES BANCO ESPAÑA BILBAO SAN SEBASTIAN LA CUSTODIA DE CUYO ENVIO [D]

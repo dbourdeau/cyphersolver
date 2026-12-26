@@ -139,7 +139,7 @@
    "shelfmark": "Archiwum Narodowe w Krakowie, Archiwum Sanguszków (ASang), teka 247/13 (DECODE R7517)",
    "folio_note": "three records, 2-4 pp.; cleartext Polish with cipher",
    "cls": "C",
-   "status": "DECODE R7517, R7518, R7519 (status N/A, cipher type unknown, private ciphertext, uploaded by the Archiwum Narodowe w Krakowie 2023; no key or decryption file on the records). Not in repo (known.py on each R-number: no hits). Narrowed to the unread part and restored 2 Nov 2026.",
+   "status": "Closed for R7518 and R7519, read in part for R7517 (Andrew Beling, PR #4093, 26 Dec 2026). R7517: targets/morsztyn1660, 35 of 52 cipher words, first read by Mark Vladimir Prizmic (Zenodo, 24 Dec 2026); the person numbers have no key material. R7518: targets/morsztyn1661, printed solved in the edition of 2002. R7519: targets/lubomirski1663, deciphered at the time.",
    "why": "The poet and later Crown treasurer, a French-party courtier, writing to the Crown marshal before the rokosz.",
    "importance": 4,
    "solvability": 3,
@@ -61541,7 +61541,7 @@
    "shelfmark": "Nationaal Archief, The Hague, VOC 1.04.02 inv. 8765 (Bengal, 30 Nov 1730), scans 1555-1561 (old ff. 381-387): Dutch translation with 22 code numbers; mentions on inv. 8765 scan 1197 and inv. 8772 scan 389",
    "folio_note": "Translation of the letter on inv. 8765 scans 1555-1561 (ff. 381-387), code numbers on scans 1555, 1559 and 1560 only; followed by a list, the instructions for Johannes Pattou of the sloop Postillon (scans 1562-1565) and other captured letters. The report (scan 1196) says the English sent the originals to be read and that copy and translation ('afschrift en translaat') go with the enclosures; the French text was not found in the scans opened.",
    "cls": "C",
-   "status": "Seen as image: the Dutch report says Hume wrote the letter in French, in cipher, to the captain of the Phenix (an 'interloper' Ostend ship). Whether a copy of the cipher letter, or a translation, was enclosed in the Bengal papers is not known; the HTR search of inv. 8772 and 8765 for Hume, Peerenat and Lorrendraaijer found only the report text. The 1730 mention (inv. 8765) says Hume's letter to a ship's captain was 'partly in cipher'. Not on DECODE (known.py: no hit). Found in the earlier 14 Nov Dutch sweep (README) and not opened as a row there.",
+   "status": "Found deciphered at the time: a second copy, Nationaal Archief 1.04.02 inv. 2166 scans 359-366, has the meanings above the numbers (Andrew Beling, PR #4242, targets/hume1730). Open: 141.",
    "why": "An Ostend Company private cipher used against the Dutch and English at Bengal in 1730-33; the letter would show how the Ostend factory coordinated with its ships.",
    "importance": 2,
    "solvability": 1,
@@ -61566,7 +61566,7 @@
    "vetting": {
     "date": "2026-12-19",
     "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
-    "verdict": "open",
+    "verdict": "read",
     "supersedes": "The block of 18 Dec called this not_cipher because only the report's sentence that the letter was written 'in Cijffer' was seen. This pass found the letter itself: a clerk's copy of the Dutch translation of Hume's letter to Perrenot (Banquibazaar, 4 Oct 1730) in NA VOC 1.04.02 inv. 8765, scans 1555-1561 (old ff. 381-387), with the code numbers left in the running text, e.g. 182, 41, 38 and 136 on scan 1555 (seen on scan 1555 in the review of #2826, an AI agent for the maintainers), and more on scans 1559 and 1560. Nothing is written over or beside the numbers and no key is copied. It is 22 scattered code numbers (19 distinct), so it may be held as too short for the catalogue rather than promoted.",
     "seen": {
      "kind": "scan",
@@ -61646,7 +61646,7 @@
     "date": "2026-12-18",
     "by": "dbourdeau with Claude (online leads vetting)"
    },
-   "vetting_note": "Held: too short to analyse (22 code numbers, 19 distinct), as 2220/2222 on 19 Dec."
+   "vetting_note": "Do not promote: read from the second copy (targets/hume1730, 26 Dec 2026)."
   },
   {
    "id": 3974,
@@ -74485,7 +74485,7 @@
    "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa (Divisione A or C, 1494-95 series), letter of Rome, 1495 (DECODE 'Pisa', image 80)",
    "folio_note": "Page one of eleven photographs: letter with a clear Italian opening, a cipher block of about 8 lines of invented signs (Greek-like, with 7, 8, 9, x), a clear Italian close, date 'Rome die xxx ... 1495', signed by two envoys; the verso is the superscription 'Magnificis ... Dominis Antianis et Consilio civitatis pisarum'",
    "cls": "B",
-   "status": "Not read as far as checked: the cipher block has no decipherment written above it. This is the first of 18 pages in DECODE 'Pisa' (11 photographs listed); only P1 was viewed, so the other 17 pages are not vetted, and the year of the day-date (1495) was read from the photograph.",
+   "status": "F. 80 was first read by Mark Vladimir Prizmic (Zenodo 25643750, 26 Dec 2026); with the envoys’ key in targets/pisa1495 it is decoded, not read (18 of 76 groups); the whole of R1924 is worked in targets/pisa1495, targets/leoli1495 and targets/pisa1495lucca (Andrew Beling, PR #4099).",
    "why": "Not read as far as checked: the cipher block has no decipherment written above it. This is the first of 18 pages in DECODE 'Pisa' (11 photographs listed); only P1 was viewed, so the other 17 pages are not vetted, and the year of the day-date (1495) was read from the photograph.",
    "importance": 4,
    "solvability": 4,
@@ -81102,7 +81102,7 @@
    "shelfmark": "Providence Public Library, Nicholson Whaling Collection (archive.org journalofgeorgem00geor)",
    "folio_note": "146 images; log pp. 9-78 (1821-24), later reused for 1839-41 store accounts (pp. 79-142). Code entries not found on a 30 dpi screen; need a page-by-page look at pp. 33-78.",
    "cls": "C",
-   "status": "Catalogue: 'Also, on the ship PHOENIX, New Bedford, May 8, 1822-July 9, 1824. Contains entries in code.' Not seen yet; no key known.",
+   "status": "Read in part, 95 of 102 coded words: targets/sanford1822 (William L. L. Williams V, PR #4094, 26 Dec 2026). Code on leaves 0015, 0023 and 0028 only.",
    "why": "Private coded remarks from a New Bedford whaleman of the early 1820s Pacific grounds.",
    "importance": 2,
    "solvability": 3,
@@ -82781,7 +82781,7 @@
    "shelfmark": "PAAA RZ 201/18442, image 204; RZ 201/18443, images 74, 102, 117, 160, 162, 164, 171; RZ 201/18444, images 7, 10, 35, 50, 52, 68",
    "folio_note": "14 message(s): PAAA RZ 201/18442, image 204, October 5, 1900; PAAA RZ 201/18443, image 117, February 16, 1901 (received in Berlin); PAAA RZ 201/18443, image 160, March 11, 1901 (received in Berlin); PAAA RZ 201/18443, image 162, March 11, 1901 (received in Berlin); PAAA RZ 201/18443, image 164, March 14, 1901 (received in Berlin); PAAA RZ 201/18443, image 171, March 25, 1901 (received in Berlin); PAAA RZ 201/18444, image 7, April 14, 1901 (received in Berlin); dated April 13, 1901; PAAA RZ 201/18444, image 10, April 14, 1901 (received in Berlin); PAAA RZ 201/18444, image 35, May 7, 1901 (received in Berlin); PAAA RZ 201/18444, image 50, May 9, 1901 (received in Berlin); PAAA RZ 201/18444, image 52, May 16, 1901 (received in Berlin); PAAA RZ 201/18444, image 68, May 30, 1901 (received in Berlin); PAAA RZ 201/18443, image 74, December 16, 1900 (received in Berlin); PAAA RZ 201/18443, image 102, December 30, 1900 (received in Berlin)",
    "cls": "B",
-   "status": "Listed as undeciphered by the WWI Cipher Repository (list read 25 Dec 2026). In progress elsewhere: issue 3885 (lessoteric, 25 Dec 2026) reads 13 telegrams in secret code B from RZ 201/18443-18444 in part. ",
+   "status": "Listed as undeciphered by the WWI Cipher Repository (list read 25 Dec 2026). 26 Dec 2026: the 11 messages in code B are deciphered in `targets/codeb1901` (issue #3885, PR #4045). Left: 18442 image 204 and 18443 images 74 and 102, in code A.",
    "why": "Chinese secret code A (legations in Europe, 1900–1901)",
    "importance": 3,
    "solvability": 5,
@@ -85413,7 +85413,7 @@
    "shelfmark": "JACAR, C09083745600",
    "folio_note": "76 characters.",
    "cls": "C",
-   "status": "Never started.",
+   "status": "In progress: `targets/armykana1877`",
    "why": "Dated in the first days of the Satsuma rebellion.",
    "importance": 3,
    "solvability": 3,
@@ -85441,7 +85441,7 @@
    "id": 12327,
    "counted": true,
    "year": 1877,
-   "date": "1877",
+   "date": "17 February 1877",
    "title": "Army telegram, 1877, about 50 characters (JACAR C09083745700)",
    "correspondents": "unknown",
    "place": "Japan",
@@ -85451,7 +85451,7 @@
    "shelfmark": "JACAR, C09083745700",
    "folio_note": "About 50 characters.",
    "cls": "C",
-   "status": "Never started.",
+   "status": "In progress: `targets/armykana1877`",
    "why": "Next file to C09083745600.",
    "importance": 2,
    "solvability": 3,
@@ -85489,7 +85489,7 @@
    "shelfmark": "JACAR, C08052416600",
    "folio_note": "110 characters.",
    "cls": "C",
-   "status": "Never started.",
+   "status": "In progress: `targets/armykana1877`",
    "why": "A Japanese official cipher after the rebellion.",
    "importance": 2,
    "solvability": 3,
@@ -85517,7 +85517,7 @@
    "id": 12329,
    "counted": true,
    "year": 1877,
-   "date": "about 1877",
+   "date": "16 December 1877",
    "title": "Army kana cipher (JACAR C09084923400)",
    "correspondents": "unknown",
    "place": "Japan",
@@ -85527,13 +85527,13 @@
    "shelfmark": "JACAR, C09084923400",
    "folio_note": "Described in the record as an army kana cipher.",
    "cls": "C",
-   "status": "Never started; the finder has not looked at the images.",
+   "status": "In progress: `targets/armykana1877`; a message with its decryption on the form, not a key",
    "why": "May be a key or a message.",
    "importance": 2,
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Scored from the finder's description in issue #3966; the image was not opened for this record.",
-   "verify": "Open the images: key or message? Search DECODE, Cryptiana and the printed editions first: not done.",
+   "verify": "See the target’s notes: neighbouring records and the printed literature.",
    "links": [
     {
      "label": "JACAR",
@@ -85629,6 +85629,46 @@
    "ark": "",
    "access": "archive",
    "scored": "sweep"
+  },
+  {
+   "id": 12333,
+   "counted": true,
+   "region": "Central Europe",
+   "score_note": "Scored after the Einsiedeln sweep, 26 Dec 2026 (research/sweep_2026-12-26_einsiedeln/)",
+   "source": "Einsiedeln sweep",
+   "correspondents": "unknown scribe",
+   "language": "Latin",
+   "period": "unknown",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "year": 1000,
+   "date": "undated hand on a codex of the first two thirds of the 10th century",
+   "title": "Unread line of Latin letters along the top edge of a Boethius (Geometria, Musica); perhaps a pen trial",
+   "place": "Einsiedeln (codex from France or Lotharingia)",
+   "shelfmark": "Einsiedeln, Stiftsbibliothek, Cod. 298 (119), p. 1, top margin",
+   "folio_note": "One line above the title. By eye, uncertain: iubbrianinan. s.bartisgtoratirnumyabeuolus tusi... gtoiniai regla atos teoqfams.",
+   "cls": "C",
+   "status": "Not transcribed in Meier 1899 or Lang 2015. Whether it is a cipher, a garbled formula or a pen trial is open.",
+   "why": "Does not read as Latin and is not noted in the two catalogues, but its share of vowels is that of ordinary speech, which points away from a simple substitution.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 4,
+   "verify": "Read Bischoff, Elementarunterricht und Probationes Pennae (Mittelalterliche Studien I, 79, 82, 85, 87), which cites this codex; second reader for the letters",
+   "links": [
+    {
+     "label": "e-codices p. 1",
+     "href": "https://www.e-codices.unifr.ch/en/sbe/0298/1"
+    },
+    {
+     "label": "Lang 2015 description",
+     "href": "https://www.e-codices.unifr.ch/en/description/sbe/0298"
+    }
+   ],
+   "prior_art": "Meier 1899 and Lang 2015: line not mentioned. Bischoff's essay on pen trials cites the codex and was not reachable (26 Dec 2026)",
+   "access_note": "Colour scan on e-codices, IIIF",
+   "ark": "",
+   "scored": "sweep",
+   "vetting_note": "Not shown to be a cipher: the line (seen on the e-codices scan) is in ordinary letters, 47% of them vowels, and may be a pen trial. Read Bischoff, Elementarunterricht und Probationes Pennae (Mittelalterliche Studien I, 1966, pp. 74-87), which cites this codex on pp. 79, 82, 85 and 87; volume I was not found online. (research/vetting_2026-12-26_einsiedeln/vetting.json)"
   }
  ]
 }

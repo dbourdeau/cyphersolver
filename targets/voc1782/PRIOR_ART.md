@@ -1,4 +1,4 @@
-# Prior Art Check: VOC Secret Committee Wartime Ciphers, 1782 (`voc1782`)
+# Prior Art Check: VOC Secret Committee Wartime Ciphers, 1756 and 1782 (`voc1782`)
 
 Date of check: 25 December 2026.
 
@@ -6,7 +6,9 @@ Date of check: 25 December 2026.
 
 Clear contemporary fair copies of all three 1782 cipher letters exist in the Nationaal Archief, The Hague (`NL-HaNA 1.04.02 inv. 4538`, scans 127–133, 135–138, 143–148), and clear drafts of the 25 January and 22 March letters sit in `inv. 4537` (scans 247–250, 268–272). The Cape Political Council minute of 10 December 1782 (`inv. 4304:0378–0379`) is already available in the TANAP / eGGSA public online transcription (`C163.p0262-0299`), where the dates of the two deciphered letters are left blank (`gedateerd [.....]`). Historians have cited `VOC 4537` for other 1781 correspondence (Potgieter 2006) and discussed the Saldanha Bay ships and wartime neutral charters (Van Niekerk 2015).
 
-We found no printed account linking the 20 August 1749 *Generaale Sleutel N° 1* (`inv. 4532`, scans 49–50, 53, 55–57), the three 1782 ciphertexts (`inv. 4537`), their clear fair copies (`inv. 4538`), and Batavia's June 1783 record (`inv. 7603:0116`, `inv. 3607:0234`) that it had not yet received the key to the ciphered passage in the 22 March 1782 dispatch. **Schutte 1974 and Jeffreys, *Kaapse Archiefstukken* 1782, were not seen.**
+The 9 September 1756 wartime recognition signal (`inv. 4532`, scan `0073`, clear verso sailing order `0074`, docket `0076`; signed `C. Van der Hoop`) sits directly after the 1749 key (`scans 0055–0056`) and its interlinear worked examples (`0059–0061`, `0067–0068`) in the same volume (`inv. 4532`); reading it is therefore reading with a known key in the same volume, not a break. Searches across Cyphersolver, DECODE, HistoCrypt proceedings (including Dinnissen & Kopal 2021 on `inv. 1292`), Karl de Leeuw (2000), and open-web indices returned 0 published transcriptions of the 1756 signal or `Cornelis van der Hoop` / `Sleutel der Caracters`.
+
+We found no printed account linking the 20 August 1749 *Generaale Sleutel N° 1* (`inv. 4532`, scans 49–50, 53, 55–57), the 1756 signal (`inv. 4532`), the three 1782 ciphertexts (`inv. 4537`), their clear fair copies (`inv. 4538`), and Batavia's June 1783 record (`inv. 7603:0116`, `inv. 3607:0234`) that it had not yet received the key to the ciphered passage in the 22 March 1782 dispatch. **Schutte 1974, Jeffreys (*Kaapse Archiefstukken* 1782), and Bruijn, Gaastra & Schöffer (*Dutch-Asiatic Shipping*, 1987) were not seen.**
 
 ## Sources Searched
 
@@ -29,4 +31,5 @@ We found no printed account linking the 20 August 1749 *Generaale Sleutel N° 1*
 - **G. J. Schutte** (1974), *De Nederlandse Patriotten en de koloniën. Een onderzoek naar hun denkbeelden en optreden, 1770–1800* (Groningen): full print monograph not seen online.
 - **K. M. Jeffreys** (ed.), *Kaapse Archiefstukken* **1782**, Vols. I (Cape Town, 1931) and II (Pretoria, 1935, annexures and incoming secret correspondence): full print volumes not seen online; Vol. II may print Cape copies of the January 1782 dispatches or their covering letter.
 - **Un-transcribed `NL-HaNA 1.04.02` volumes** (694 digitized 1780–1786 items lack GLOBALISE HTR text, including Batavia secret resolutions `inv. 844–846`, secret outgoing/incoming European series `inv. 217, 219, 340–341, 4531–4535, 7429`): only spot-checked, not read page by page.
-- **Off-site archives:** Western Cape Archives (`KAB`, Cape Town), Arsip Nasional Republik Indonesia (`ANRI`, Jakarta), Sri Lanka National Archives (`SLNA`, Colombo), and Tamil Nadu Archives (Chennai) were not searched.
+- **J. R. Bruijn, F. S. Gaastra & I. Schöffer** (1987), *Dutch-Asiatic Shipping in the 17th and 18th Centuries* (Vol. I): print volume not seen online (relevant to VOC return-fleet convoy and recognition-signal instructions).
+- **Off-site archives:** Western Cape Archives (`KAB`, Cape Town, including *Raad van Politie* secret packets for 1749–1782), Arsip Nasional Republik Indonesia (`ANRI`, Jakarta), Sri Lanka National Archives (`SLNA`, Colombo), and Tamil Nadu Archives (Chennai) were not searched.
