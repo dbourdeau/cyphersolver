@@ -1,5 +1,7 @@
 # 2409n123: the Constable of Castile to the Duke of Villahermosa, 1672 (Inventario; the clear close was not transcribed), Mss/2409 no. 123 (vol. 2 image 195 R), read with key v9
 
+26 Dec 2026, last: three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone. No other word changed.
+
 26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
 
 26 Dec 2026, later: read with key v9b (`verification/key_v9b.tsv`). The last group of line 19 is 71 (*xe*), not 51: *uiaxe* (`verification/LOOK_195R_l19.md`). The f with a bar on line 15 is i: *Reina* (`verification/FBAR.md`). 150 on line 14 has no known value and is a hole. 114 of 119 words, with *quanto* counted once and as a hole.
@@ -18,7 +20,7 @@ once per half.
 
 ## Text
 
-**195R l8** [?: #vbar] y en [?: 27] uanto a lo
+**195R l8** y en [?: 27] uanto a lo
 
 **195R l9** uien reciuida que ha sido en Bruxelas la elec-
 

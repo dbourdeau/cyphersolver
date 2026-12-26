@@ -1,6 +1,6 @@
 # condestable1675: the Constable of Castile to the Duke of Villahermosa, Madrid 1672-1677 (BNE Mss/2408-2414, lead 3981)
 
-Status (22 Dec 2026; 26 Dec 2026: 5,059 of 5,728 with key v9b, and the 1672 letter is read, 114 of 119; see the two follow-ups of 26 Dec 2026): **read in part; every bare letter located is now read; not at the 95% bar.** Counted share, one definition for every counted letter (the bare cipher letters read by the key alone, each word judged by `scripts/judge.py` against the counted key, key v9): **5,027 of 5,728 words (0.878)** over thirteen letters of 1672-1676 (`scripts/count_all.py`, table under `## Follow-up of 22 Dec 2026, second part`). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole (5,023 before; see under the table). Key v9 passed held-out C12 (13 Jan 1677 letter, char 0.9071 against a best control of 0.2194); key v8 passed C11 (0.8688). Shown separately and **not** in the share: the letters read from their translations of the time (11 Sep and 9 Oct 1675, 25 Oct 1673 and its postscript, 9 May 1674), whose words rest on those translations. Before this round: 1,543/1,770 (0.872) over four letters with key v7, counted by hand.
+Status (22 Dec 2026; 26 Dec 2026: 5,070 of 5,704 with key v9c; the 1672 letter is read, 115 of 119, and so is that of 28 Feb 1675, 265 of 273; see the three follow-ups of 26 Dec 2026): **read in part; every bare letter located is now read; not at the 95% bar.** Counted share, one definition for every counted letter (the bare cipher letters read by the key alone, each word judged by `scripts/judge.py` against the counted key, key v9): **5,027 of 5,728 words (0.878)** over thirteen letters of 1672-1676 (`scripts/count_all.py`, table under `## Follow-up of 22 Dec 2026, second part`). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole (5,023 before; see under the table). Key v9 passed held-out C12 (13 Jan 1677 letter, char 0.9071 against a best control of 0.2194); key v8 passed C11 (0.8688). Shown separately and **not** in the share: the letters read from their translations of the time (11 Sep and 9 Oct 1675, 25 Oct 1673 and its postscript, 9 May 1674), whose words rest on those translations. Before this round: 1,543/1,770 (0.872) over four letters with key v7, counted by hand.
 
 History in brief: key v2 missed its 1673 held-out test (C2, 0.6134) and keys v3 and v4 failed C5 and C6 (0.6083, 0.6683); keys v1, v3 (C3, C4), v4 (C8), v5 (C7), v7 (C9), v8 (C11) and v9 (C12) passed theirs (table under `## Held-out tests`). The earlier status paragraphs follow, as written at the time.
 
@@ -260,12 +260,12 @@ Eighth Villahermosa round; lead agent Claude Opus 5.5, one blind helper (reader 
 | 19 Jun 1675 (Mss/2410 ff. 304r-307r) | 880 | 95 | 975 | 0.903 |
 | 28 Aug 1675 (Mss/2410 ff. 169r-170r) | 165 | 15 | 180 | 0.917 |
 | 20 Nov 1675 (Mss/2410 ff. 78r-80r) | 455 | 37 | 492 | 0.925 |
-| 1672 (Mss/2409 no. 123) | 113 | 7 | 120 | 0.942 (26 Dec 2026, key v9a: 114, 6; 113 of 119 with *quanto* counted once; later that day 114 of 119 with key v9b, see the second follow-up) |
+| 1672 (Mss/2409 no. 123) | 113 | 7 | 120 | 0.942 (26 Dec 2026, key v9a: 114, 6; 113 of 119 with *quanto* counted once; later that day 114 of 119 with key v9b and 115 of 119 with key v9c, see the second and third follow-ups) |
 | 1 Feb 1673 (Mss/2409 no. 54) | 23 | 5 | 28 | 0.821 |
 | 2 Jan 1675 (Mss/2409 no. 144) | 730 | 149 | 879 | 0.830 |
 | 2 Jan 1675, duplicate (Mss/2409 no. 156) | 752 | 134 | 886 | 0.849 |
 | 13 Feb 1675 (Mss/2414 no. 73) | 215 | 40 | 255 | 0.843 |
-| 28 Feb 1675 (Mss/2414 no. 34) | 260 | 17 | 277 | 0.939 |
+| 28 Feb 1675 (Mss/2414 no. 34) | 260 | 17 | 277 | 0.939 (26 Dec 2026: 265 of 273, 0.971, see the third follow-up) |
 | 8 May 1675 (Mss/2414 no. 89) | 267 | 38 | 305 | 0.875 |
 | 11 Sep 1675 (Mss/2410 no. 40) | 827 | 108 | 935 | 0.884 |
 | 1676 (Mss/2411 f. 1r-v) | 244 | 27 | 271 | 0.900 |
@@ -368,17 +368,37 @@ trailing 51, later read as 71). The count was checked by an AI agent that had no
 - **Stamped files.** The seven settled files changed today are listed as they stood before in the manifests of `transcription/bare8/`
   (19 Jun 1675: `transcription/settling/`); with the changes of `fbar_2026-12-26.tsv` and the group 51 put back they are the files of that day.
 
+## Third follow-up of 26 Dec 2026: the letter of 28 February 1675 is read; three blank signs; 68 = hol
+
+**The letter of 28 Feb 1675 (Mss/2414 no. 34): 265 of 273 words (0.971) from the image alone, read.** It was 261 of 277 (0.942). With the
+sentence as well, 269 of 273 (0.985). All thirteen letters: 5,070 of 5,704 (0.889); it was 5,059 of 5,728 (fewer words, because blank
+signs no longer count as words). Counted with key v9c.
+
+- **Three ornamental signs are blanks** (#vbar, #ploop, #tbar). The letter of 2 Jan 1675 survives in two copies, and where one has such a sign
+  the other has a blank the key already knew, or nothing. A blank above a group cancels the group; no count uses that yet. The
+  1672 letter opens with one of these signs, so it is now 115 of 119 (0.966).
+- **68 is *hol***. Its empty value came from the number in "año de 1668" and from an 18 misread as 68 in *Brunsuic*. The value is inferred
+  from three letters without a translation of the time (*holgareme*, *no oluidando*, *me holge*), and reads *holgareme* here.
+- **Two groups corrected on the image**: *la suya* (94R l10) and *solo* (95L l1). The first blind reader had both right on 22 Dec.
+- **Three words were already given by the groups**: *tamuien* (we had written *tanuien*), *comviene* (blanks after it had been joined to it)
+  and, from the key change, *holgareme*.
+- **Four words stay holes in the main count** because one sign in each leaves a second shape open: *Conde*, *tenido*, *negocios*, *planta*.
+- Four holes no reading of ours closes: *te-ga* for *tenga*, a *li* in the margin, *que* written twice, a 12 among the closing blanks.
+
+Records: `verification/KEY_V9C.md`, `verification/LOOK_2414n034.md`. The settled file of this letter is listed as it stood before in the
+manifests of `transcription/bare8/`. Work by AI agents for Andrew Beling; no person has checked it.
+
 ## Remaining gaps
 
-669 holes in the 5,728 counted words (key v9b; 701 with key v9). Outside blockers only:
-- codes whose value no passage of the time fixes - blocker: open-codes; codes not in key v9 (27, 82, 101, 150, ec, 29, 92, con, sou, i, 62, cin, #vbar, #ploop) and codes with two uses the key cannot separate (`uy`
+634 holes in the 5,704 counted words (key v9c; 701 with key v9). Outside blockers only:
+- codes whose value no passage of the time fixes - blocker: open-codes; codes not in the key (27, 82, 101, 150, ec, 29, 92, con, sou, i, 62, cin) and codes with two uses the key cannot separate (`uy`
   por/lla, `tres` Conde/Consejo, `25` m/ta). Every translated Constable item in Inventario VII has now been looked at (all items with "tradu" listed with "El mismo" resolved,
   22 Dec; `key_build/v9/inventario_translated.tsv`): all are in key v9 except three fragments, looked at on 22 Dec: Mss/2414 no. 37
   (13 Mar 1675) is entirely in clear, with no cipher group; no. 79 (3 Jul 1675) has 101 groups, all with key v9 values and none of the
   missing codes; Mss/2411 no. 18 (8 Sep 1676) has its groups inked over at the time, illegible (`verification/C13_RESULT.md`). What would
   settle them: a decipherment of the time of the bare letters, or a key sheet; none is listed. Untranslated passages cannot help.
-- 39 places where the two blind readers name a sign differently and the image does not settle it at this resolution - blocker: needs-physical-access; a sharper image or the volume.
-- groups cut in the gutter or lost - blocker: needs-physical-access; on ff. 305r, 306r, 307r, 79r and 79 places in the nine bare letters of Mss/2409-2414
+- 41 places where the two blind readers name a sign differently and the image does not settle it at this resolution - blocker: needs-physical-access; a sharper image or the volume.
+- groups cut in the gutter or lost - blocker: needs-physical-access; on ff. 305r, 306r, 307r, 79r and 77 places in the nine bare letters of Mss/2409-2414
   (needs-physical-access: a gutter-safe image or the volume), and three lines of Mss/2410 no. 40
   (f. 124r, lines 13-15) inked over at the time.
 

@@ -990,7 +990,7 @@
     },
     "key_order": "unknown",
     "word_division": "none",
-    "notes": "distinct_symbols = codes in key v9 (verification/key_v9.tsv), the counted key until 26 Dec 2026 (now key v9b: 108 and 109 revalued, the barred f added as i, 150 without a value); codes not seen in any deciphered passage are not counted. Key v9 was built from every passage of this cipher deciphered at the time that we hold (1673-1677) and passed held-out C12; the 1673 letters use the same key (C3, C4 passed). A few codes have two uses the key cannot separate (uy por/lla, tres Conde/Consejo, 25 m/ta). No key sheet of the time was found; everything here is inferred from the alignments."
+    "notes": "distinct_symbols = codes in key v9 (verification/key_v9.tsv), the counted key until 26 Dec 2026 (now key v9c: 108 and 109 revalued, the barred f added as i, 150 without a value, three blank signs added, 68 = hol); codes not seen in any deciphered passage are not counted. Key v9 was built from every passage of this cipher deciphered at the time that we hold (1673-1677) and passed held-out C12; the 1673 letters use the same key (C3, C4 passed). A few codes have two uses the key cannot separate (uy por/lla, tres Conde/Consejo, 25 m/ta). No key sheet of the time was found; everything here is inferred from the alignments."
   },
   "conditions": {
     "prior_solution": {
@@ -1322,6 +1322,24 @@
       "kind": "verification",
       "what": "An AI agent that built none of it recounted the 1672 letter with its own script. It found that the empty value of 150 came from a place where 150 is the number (1 Jul 1676), so 150 is a hole, and that the f of Reyna has a bar. Both are corrected in key v9b.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "key from source",
+      "what": "Two copies of the letter of 2 Jan 1675 compared sign by sign: where one has the ornamental signs #vbar, #ploop or #tbar the other has a blank the key already knew, or nothing, so the three are blanks. A blank written above a group cancels it (o-ra-n-ge in the letter of 9 Oct 1675, absent from its translation of the time). verification/KEY_V9C.md, key v9c.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "reading",
+      "what": "68 had an empty value from two false places (the number in 'año de 1668'; an 18 misread as 68 in Brunsuic). hol inferred from three letters without a translation (holgareme, no oluidando, me holge). verification/KEY_V9C.md, key v9c.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "The letter of 28 Feb 1675: doubtful groups read again blind by two AI readers on 35 shuffled tiles with controls. Two corrected (la suya, solo); four left open as holes (Conde, tenido, negocios, planta). 265 of 273 words from the image alone, 269 with context. verification/LOOK_2414n034.md.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -1366,8 +1384,8 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "26 Dec 2026, later: key v9b (verification/key_v9b.tsv) = key v9a with the barred f as a sign of its own, i (verification/FBAR.md), and no value for 150: 5,059 of 5,728 (0.883); the 1672 letter (Mss/2409 no. 123) 114 of 119 (0.958) with quanto counted once and as a hole: read. scripts/count_all.py. Before that: 26 Dec 2026: key v9a (verification/key_v9a.tsv) = key v9 with two values changed: 109 = S.M.Cesárea, from the translations of the time of 25 Oct 1673 (f. 118r) and 30 Jan 1676 (Mss/2411 138L), and 108 = S.M., aligned with \"su magestad\" in the key v9 training (22 times directly, once in a misaligned stretch): 5,045 of 5,728 (0.881); the 1672 letter (Mss/2409 no. 123) 114 of 120 by the judge, 113 of 119 (0.9496) with quanto counted once: read in part. scripts/count_all.py. Before: scripts/count_all.py (22 Dec 2026, eighth Villahermosa round): one definition for every counted letter, the bare cipher letters read by the key alone: 5,027 strict words of 5,728 (0.878) over thirteen letters (1672-1676), every bare cipher letter of the Constable to Villahermosa that we located. Each word judged by scripts/judge.py against key v9 (verification/key_v9.tsv): a word is strict only where the key values of its groups spell it; every other word and every unread stretch is a hole. Strict count (22 Dec 2026): every group of a judged line belongs to a word, so a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. Key v9, built from every passage of this cipher deciphered at the time that we hold (1673-1677), passed held-out C12 on the 13 Jan 1677 letter (char 0.9071, best of 200 shuffled controls 0.2194, z 23.03); key v8 passed C11 (0.8688). Shown separately and not in this figure: the letters read from their translations of the time (11 Sep, 9 Oct 1675; 25 Oct 1673 and its postscript; 9 May 1674), whose words rest on those translations. Earlier: 5,023/5,728 with the judge before the strict count; 4,936/5,728 with key v8; 1,552/1,772 over four letters (key v8, first recount); 1,543/1,770 by hand (21 Dec, key v7).",
-    "fraction_read": 0.883,
+    "fraction_read_source": "26 Dec 2026, last: key v9c (verification/key_v9c.tsv, verification/KEY_V9C.md) = key v9b with three ornamental signs as blanks and 68 = hol: 5,070 of 5,704 (0.889); the letter of 28 Feb 1675 (Mss/2414 no. 34) 265 of 273 (0.971) from the image alone, 269 with context: read; the 1672 letter 115 of 119 (0.966). scripts/count_all.py. Before that: 26 Dec 2026, later: key v9b (verification/key_v9b.tsv) = key v9a with the barred f as a sign of its own, i (verification/FBAR.md), and no value for 150: 5,059 of 5,728 (0.883); the 1672 letter (Mss/2409 no. 123) 114 of 119 (0.958) with quanto counted once and as a hole: read. scripts/count_all.py. Before that: 26 Dec 2026: key v9a (verification/key_v9a.tsv) = key v9 with two values changed: 109 = S.M.Cesárea, from the translations of the time of 25 Oct 1673 (f. 118r) and 30 Jan 1676 (Mss/2411 138L), and 108 = S.M., aligned with \"su magestad\" in the key v9 training (22 times directly, once in a misaligned stretch): 5,045 of 5,728 (0.881); the 1672 letter (Mss/2409 no. 123) 114 of 120 by the judge, 113 of 119 (0.9496) with quanto counted once: read in part. scripts/count_all.py. Before: scripts/count_all.py (22 Dec 2026, eighth Villahermosa round): one definition for every counted letter, the bare cipher letters read by the key alone: 5,027 strict words of 5,728 (0.878) over thirteen letters (1672-1676), every bare cipher letter of the Constable to Villahermosa that we located. Each word judged by scripts/judge.py against key v9 (verification/key_v9.tsv): a word is strict only where the key values of its groups spell it; every other word and every unread stretch is a hole. Strict count (22 Dec 2026): every group of a judged line belongs to a word, so a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. Key v9, built from every passage of this cipher deciphered at the time that we hold (1673-1677), passed held-out C12 on the 13 Jan 1677 letter (char 0.9071, best of 200 shuffled controls 0.2194, z 23.03); key v8 passed C11 (0.8688). Shown separately and not in this figure: the letters read from their translations of the time (11 Sep, 9 Oct 1675; 25 Oct 1673 and its postscript; 9 May 1674), whose words rest on those translations. Earlier: 5,023/5,728 with the judge before the strict count; 4,936/5,728 with key v8; 1,552/1,772 over four letters (key v8, first recount); 1,543/1,770 by hand (21 Dec, key v7).",
+    "fraction_read": 0.889,
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
@@ -1421,17 +1439,17 @@
     ],
     "gaps": [
       {
-        "item": "669 holes in the 5,728 counted words of the thirteen bare letters (701 with key v9) (departures and unread stretches, listed in each reading)",
+        "item": "634 holes in the 5,704 counted words of the thirteen bare letters (701 with key v9) (departures and unread stretches, listed in each reading)",
         "blocker": "open-codes",
-        "detail": "Codes not in key v9, among them 82, 101, ec, 29, 92, con, sou, i, 62, cin, #vbar, #ploop, #tbar, 27, 83, 130, 150, 400, xu, aun and ben, and codes with two uses the key cannot separate (uy por/lla, tres Conde/Consejo, 25 m/ta). Every translated Constable item in Inventario VII has been looked at (key_build/v9/inventario_translated.tsv; verification/C13_RESULT.md): all are in key v9 except three fragments, none of which holds a missing code. What would settle them: a decipherment of the time of the bare letters, or a key sheet; none is listed."
+        "detail": "Codes not in key v9, among them 82, 101, ec, 29, 92, con, sou, i, 62, cin, 27, 83, 130, 150, 400, xu, aun and ben, and codes with two uses the key cannot separate (uy por/lla, tres Conde/Consejo, 25 m/ta). Every translated Constable item in Inventario VII has been looked at (key_build/v9/inventario_translated.tsv; verification/C13_RESULT.md): all are in key v9 except three fragments, none of which holds a missing code. What would settle them: a decipherment of the time of the bare letters, or a key sheet; none is listed."
       },
       {
-        "item": "39 places where the two blind readers name a sign differently and the image does not settle it at this resolution",
+        "item": "41 places where the two blind readers name a sign differently and the image does not settle it at this resolution",
         "blocker": "needs-physical-access",
         "detail": "a sharper image or the volume; each counts as a hole unless both readings give the same value."
       },
       {
-        "item": "groups cut in the gutter on ff. 305r, 306r, 307r (19 Jun 1675), 79r (20 Nov 1675) and 79 places in the nine bare letters of Mss/2409-2414; three lines of Mss/2410 no. 40 (f. 124r, lines 13-15) inked over at the time",
+        "item": "groups cut in the gutter on ff. 305r, 306r, 307r (19 Jun 1675), 79r (20 Nov 1675) and 77 places in the nine bare letters of Mss/2409-2414; three lines of Mss/2410 no. 40 (f. 124r, lines 13-15) inked over at the time",
         "blocker": "needs-physical-access",
         "detail": "a gutter-safe image or the volume; the inked-over lines are illegible."
       }
@@ -1570,20 +1588,20 @@
           "date": "2026-12-22",
           "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 885 of 975 words by key v9a (count rerun in the review of PR #4148; grade of PR #3229 kept). Scan not compared."
         },
-        "label": "19 Jun 1675 (key v9b)",
+        "label": "19 Jun 1675 (key v9c)",
         "transcription": [
           "transcription/0619_cipher_settled.tsv"
         ],
-        "decryption": "decryption/0619_keyv9b.txt",
+        "decryption": "decryption/0619_keyv9c.txt",
         "reading": "reading/0619_reading_keyv9.md",
         "translation": "translation/0619.md",
         "language": "es",
         "state": "read in part",
         "summary": "The Constable's advice on a warning from the Council of State: share military decisions with the commanders; the Prince of Orange; the Danish rupture treaty and the Baltic ships; Denmark and Sweden; ships for Messina and Don Manuel de Lira; the Marques de Osera; troop returns wanted by every post.",
-        "note": "No decipherment of the time is known: every counted word rests on key v9 (judged word by word by scripts/judge.py). Two blind readers and a third blind call at every differing place. 26 Dec 2026: 888 of 975 with key v9b (the barred f is i, verification/FBAR.md); before, 885 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 95 holes).",
+        "note": "No decipherment of the time is known: every counted word rests on key v9 (judged word by word by scripts/judge.py). Two blind readers and a third blind call at every differing place. 26 Dec 2026: 888 of 975 with key v9b (the barred f is i, verification/FBAR.md); before, 885 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 95 holes). Last, with key v9c, 889 of 975 (three blank signs, 68 = hol; verification/KEY_V9C.md).",
         "read_share": 0.911,
         "cipher_words": 975,
-        "holes": 87
+        "holes": 86
       },
       {
         "doc": "0828",
@@ -1642,20 +1660,20 @@
           "date": "2026-12-26",
           "note": "Read in Spanish: connected sentences on Bournonville's appointment. Holes do not break the sense. 113 of 119 words by key v9a, with quanto ([27] uanto) counted once and as a hole. Scan not compared."
         },
-        "label": "1672 (Mss/2409 no. 123) (key v9b)",
+        "label": "1672 (Mss/2409 no. 123) (key v9c)",
         "transcription": [
           "transcription/2409n123_cipher_settled.tsv"
         ],
-        "decryption": "decryption/2409n123_keyv9b.txt",
+        "decryption": "decryption/2409n123_keyv9c.txt",
         "reading": "reading/2409n123_reading_keyv9.md",
         "translation": "translation/2409n123.md",
         "language": "es",
         "state": "read",
         "summary": "The Duke of Bournonville named second to Montecuccoli at the Emperor's wish; the appointment was the Emperor's own act.",
-        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 114 of 120 words with key v9a (109 = S.M.Cesárea, from the translations of 25 Oct 1673, f. 118r, and 30 Jan 1676, Mss/2411 138L) as scripts/judge.py counts. It takes [27] uanto (quanto) as one hole and one word read; counted once, as a hole, the letter was at 113 of 119. Later that day, with key v9b, 114 of 119 (0.958): the last group of line 19 is 71 (xe), not 51, by two new blind readers (uiaxe, viaje); the barred f of line 15 is i (Reina); 150 on line 14 has no known value and is a hole. Five holes: the opening mark, 27 (quanto by sense), ban, 150, nra^.",
-        "read_share": 0.958,
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 114 of 120 words with key v9a (109 = S.M.Cesárea, from the translations of 25 Oct 1673, f. 118r, and 30 Jan 1676, Mss/2411 138L) as scripts/judge.py counts. It takes [27] uanto (quanto) as one hole and one word read; counted once, as a hole, the letter was at 113 of 119. Later that day, with key v9b, 114 of 119 (0.958): the last group of line 19 is 71 (xe), not 51, by two new blind readers (uiaxe, viaje); the barred f of line 15 is i (Reina); 150 on line 14 has no known value and is a hole. Five holes: the opening mark, 27 (quanto by sense), ban, 150, nra^. Last, with key v9c, 115 of 119 (0.966): the opening mark is a blank (verification/KEY_V9C.md). Four holes: 27, ban, 150, nra^.",
+        "read_share": 0.966,
         "cipher_words": 119,
-        "holes": 5
+        "holes": 4
       },
       {
         "doc": "2409n054",
@@ -1666,20 +1684,20 @@
           "date": "2026-12-22",
           "note": "Read in Spanish: A few lines, one sentence. 23 of 28 words by key v9 (count rerun). Scan not compared."
         },
-        "label": "1 Feb 1673 (Mss/2409 no. 54) (key v9b)",
+        "label": "1 Feb 1673 (Mss/2409 no. 54) (key v9c)",
         "transcription": [
           "transcription/2409n054_cipher_settled.tsv"
         ],
-        "decryption": "decryption/2409n054_keyv9b.txt",
+        "decryption": "decryption/2409n054_keyv9c.txt",
         "reading": "reading/2409n054_reading_keyv9.md",
         "translation": "translation/2409n054.md",
         "language": "es",
         "state": "read in part",
         "summary": "A few cipher lines: Monterrey's providence will make up the defects of the commanders.",
-        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding.",
-        "read_share": 0.857,
-        "cipher_words": 28,
-        "holes": 4
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. Last, with key v9c, 24 of 27 (three blank signs, 68 = hol; verification/KEY_V9C.md).",
+        "read_share": 0.888,
+        "cipher_words": 27,
+        "holes": 3
       },
       {
         "doc": "2409n144",
@@ -1690,20 +1708,20 @@
           "date": "2026-12-22",
           "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 731 of 879 words by key v9a (count rerun in the review of PR #4148; grade of PR #3229 kept). Scan not compared."
         },
-        "label": "2 Jan 1675 (Mss/2409 no. 144) (key v9b)",
+        "label": "2 Jan 1675 (Mss/2409 no. 144) (key v9c)",
         "transcription": [
           "transcription/2409n144_cipher_settled.tsv"
         ],
-        "decryption": "decryption/2409n144_keyv9b.txt",
+        "decryption": "decryption/2409n144_keyv9c.txt",
         "reading": "reading/2409n144_reading_keyv9.md",
         "translation": "translation/2409n144.md",
         "language": "es",
         "state": "read in part",
         "summary": "How Monterrey was recalled and Villahermosa named interim governor until Don Juan arrives; what to report to the Queen; England, Holland, Don Manuel de Lira.",
-        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 735 of 879 with key v9b (the barred f is i, verification/FBAR.md); before, 731 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 149 holes).",
-        "read_share": 0.836,
-        "cipher_words": 879,
-        "holes": 144
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 735 of 879 with key v9b (the barred f is i, verification/FBAR.md); before, 731 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 149 holes). Last, with key v9c, 736 of 870 (three blank signs, 68 = hol; verification/KEY_V9C.md).",
+        "read_share": 0.845,
+        "cipher_words": 870,
+        "holes": 134
       },
       {
         "doc": "2409n156",
@@ -1714,20 +1732,20 @@
           "date": "2026-12-22",
           "note": "Opening read in Spanish and English: Duplicate of no. 144, read separately; the text agrees with it. 753 of 886 words by key v9a (count rerun in the review of PR #4148; grade of PR #3229 kept). Scan not compared."
         },
-        "label": "2 Jan 1675, duplicate (Mss/2409 no. 156) (key v9b)",
+        "label": "2 Jan 1675, duplicate (Mss/2409 no. 156) (key v9c)",
         "transcription": [
           "transcription/2409n156_cipher_settled.tsv"
         ],
-        "decryption": "decryption/2409n156_keyv9b.txt",
+        "decryption": "decryption/2409n156_keyv9c.txt",
         "reading": "reading/2409n156_reading_keyv9.md",
         "translation": "translation/2409n156.md",
         "language": "es",
         "state": "read in part",
         "summary": "The duplicate of no. 144, read independently.",
-        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 755 of 886 with key v9b (the barred f is i, verification/FBAR.md); before, 753 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 134 holes).",
-        "read_share": 0.852,
-        "cipher_words": 886,
-        "holes": 131
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 755 of 886 with key v9b (the barred f is i, verification/FBAR.md); before, 753 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 134 holes). Last, with key v9c, 758 of 879 (three blank signs, 68 = hol; verification/KEY_V9C.md).",
+        "read_share": 0.862,
+        "cipher_words": 879,
+        "holes": 121
       },
       {
         "doc": "2414n073",
@@ -1738,20 +1756,20 @@
           "date": "2026-12-22",
           "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 215 of 255 words by key v9 (count rerun). Scan not compared."
         },
-        "label": "13 Feb 1675 (Mss/2414 no. 73) (key v9)",
+        "label": "13 Feb 1675 (Mss/2414 no. 73) (key v9c)",
         "transcription": [
           "transcription/2414n073_cipher_settled.tsv"
         ],
-        "decryption": "decryption/2414n073_keyv9.txt",
+        "decryption": "decryption/2414n073_keyv9c.txt",
         "reading": "reading/2414n073_reading_keyv9.md",
         "translation": "translation/2414n073.md",
         "language": "es",
         "state": "read in part",
         "summary": "Bills for 800,000 reales; French preparations at Cambrai; magazines at Valenciennes; the Faro of Messina.",
-        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding.",
-        "read_share": 0.843,
-        "cipher_words": 255,
-        "holes": 40
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. Last, with key v9c, 216 of 254 (three blank signs, 68 = hol; verification/KEY_V9C.md).",
+        "read_share": 0.85,
+        "cipher_words": 254,
+        "holes": 38
       },
       {
         "doc": "2414n034",
@@ -1762,20 +1780,20 @@
           "date": "2026-12-22",
           "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Holes do not break the sense. 261 of 277 words by key v9a (count rerun in the review of PR #4148; grade of PR #3229 kept). Scan not compared."
         },
-        "label": "28 Feb 1675 (Mss/2414 no. 34) (key v9a)",
+        "label": "28 Feb 1675 (Mss/2414 no. 34) (key v9c)",
         "transcription": [
           "transcription/2414n034_cipher_settled.tsv"
         ],
-        "decryption": "decryption/2414n034_keyv9a.txt",
+        "decryption": "decryption/2414n034_keyv9c.txt",
         "reading": "reading/2414n034_reading_keyv9.md",
         "translation": "translation/2414n034.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "summary": "Monterrey's accounts doubted; the Constable's own trouble with Castel Rodrigo; Don Juan to Messina.",
-        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 261 of 277 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 17 holes).",
-        "read_share": 0.942,
-        "cipher_words": 277,
-        "holes": 16
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 261 of 277 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 17 holes). 26 Dec 2026, last, with key v9c: 265 of 273 (0.971) from the image alone, 269 with context (verification/LOOK_2414n034.md, KEY_V9C.md). Holes: Conde, tenido, negocios and planta, each with one sign the ink leaves open; te-ga for tenga; li in the margin; que written twice; a 12 among the closing blanks.",
+        "read_share": 0.97,
+        "cipher_words": 273,
+        "holes": 8
       },
       {
         "doc": "2414n089",
@@ -1786,20 +1804,20 @@
           "date": "2026-12-22",
           "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 268 of 305 words by key v9a (count rerun in the review of PR #4148; grade of PR #3229 kept). Scan not compared."
         },
-        "label": "8 May 1675 (Mss/2414 no. 89) (key v9a)",
+        "label": "8 May 1675 (Mss/2414 no. 89) (key v9c)",
         "transcription": [
           "transcription/2414n089_cipher_settled.tsv"
         ],
-        "decryption": "decryption/2414n089_keyv9a.txt",
+        "decryption": "decryption/2414n089_keyv9c.txt",
         "reading": "reading/2414n089_reading_keyv9.md",
         "translation": "translation/2414n089.md",
         "language": "es",
         "state": "read in part",
         "summary": "The plan of the Marqués de los Balbases criticised; Dutch ships for the Mediterranean.",
-        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 268 of 305 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 38 holes).",
-        "read_share": 0.879,
-        "cipher_words": 305,
-        "holes": 37
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding. 26 Dec 2026: 268 of 305 with key v9a (108 = S.M., 109 = S.M.Cesárea; was 38 holes). Last, with key v9c, 269 of 304 (three blank signs, 68 = hol; verification/KEY_V9C.md).",
+        "read_share": 0.884,
+        "cipher_words": 304,
+        "holes": 35
       },
       {
         "doc": "2410n040",
@@ -1967,7 +1985,8 @@
       "verification/key_v8.tsv",
       "verification/key_v9.tsv",
       "verification/key_v9a.tsv",
-      "verification/key_v9b.tsv"
+      "verification/key_v9b.tsv",
+      "verification/key_v9c.tsv"
     ],
     "notes": "Held-out tests: C1 pass, C2 miss, C3, C4 pass, C5 and C6 fail, C7, C8, C9, C11, C12 pass (registered in solution). The counts were checked on 22 Dec 2026 by AI agents that did not build them (output/constable_check9_2026-12-21). On 22 Dec 2026 an AI agent that built none of it reran the counts and reproduced them; it found that the word judge counted a few words at line edges as given by the key where the key does not spell them. Corrected the same day by the strict count (every group of a judged line belongs to a word): 5,027 of 5,728, 20 words lost and 24 gained (reading/strict_count_changes_2026-12-22.tsv). The estimate of about 5,012-5,015 left out the words broken across a line end, which the earlier judge could only count as holes. No person has checked the transcriptions, keys or readings. Images: BNE Digital, licence CC BY 4.0 as given on the record; no image is in this folder."
   }

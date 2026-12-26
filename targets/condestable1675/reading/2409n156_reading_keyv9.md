@@ -1,5 +1,7 @@
 # 2409n156: the Constable of Castile to the Duke of Villahermosa, 2 Jan 1675, Mss/2409 no. 156 (vol. 2 images 274 R-277 R), the duplicate of no. 144, read with key v9
 
+26 Dec 2026, last: three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone. No other word changed.
+
 26 Dec 2026, later: the f with a bar across the stem is a sign of its own, i (key v9b, `verification/FBAR.md`); the words it gives are read here (`transcription/fbar_2026-12-26.tsv`).
 
 26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
@@ -34,7 +36,7 @@ once per half.
 
 **274R l7** -n que [?: in] «iuzgue»[emend: 16 = in t =  15 = z 23 = g 12 = u l = e in key v8; iuzgue by sense] V.E. anticipado
 
-**274R l8** el [?: cin] [?: #vbar] en «ella»[emend: 21 = e uy = por in key v9; ella by sense] me remitia a
+**274R l8** el [?: cin] en «ella»[emend: 21 = e uy = por in key v9; ella by sense] me remitia a
 
 **274R l9** esta ofreciendo daria mas
 
@@ -44,7 +46,7 @@ once per half.
 
 **274R l12** para esta resolucion por que iuzgo co-
 
-**274R l13** -nuiene este V.E. enterado de «todo»[emend: 78 = to 38 = do sg_tbar = not in key sg_vbar = not in key in key v9; todo by sense]
+**274R l13** -nuiene este V.E. enterado de todo
 
 **274R l14** despues de hauerse tomado
 
@@ -52,11 +54,11 @@ once per half.
 
 **274R l16** Conde de Monterey en que fue meneste-
 
-**274R l17** -r todo lo sucedido [?: #vbar de] en la campana
+**274R l17** -r todo lo sucedido [?: de] en la campana
 
 **274R l18** pasada para [?: s ta r] la fuerca a sus pa-
 
-**274R l19** -rientes [?: #vbar] pensionarios y dife-
+**274R l19** -rientes pensionarios y dife-
 
 **274R l20** -rentes medios de que se ualian para su
 
@@ -74,15 +76,15 @@ once per half.
 
 **275L l4** -rle licencia siendo esta la
 
-**275L l5** quarta consulta hecha [?: #vbar] por «el»[emend: no group of this line gives it in key v8; el by sense]
+**275L l5** quarta consulta hecha [?: para, with a blank sign above it] por «el»[emend: no group of this line gives it in key v8; el by sense]
 
 **275L l6** Consejo de Estado con mayor par[?: p]
 
 **275L l7** de uotos y de la Iunta meno[?: a group lost]
 
-**275L l8** uno [?: #vbar]
+**275L l8** uno
 
-**275L l9** [?: opening signs] con esta [?: 101] como en otra
+**275L l9** con esta [?: 101] como en otra
 
 **275L l10** que se ha tratado de proueer e[?: a group lost]
 
@@ -112,7 +114,7 @@ once per half.
 
 **275L l23** -endo
 
-**275L l24** «el»[emend: sg_vbar = not in key sg_dbar =  sg_Abar =  sg_cbar =  sg_ploop = not in key 66 = el in key v9; el by sense] decreto en que S.M. nonbro [?: a group lost]
+**275L l24** el decreto en que S.M. nonbro [?: a group lost]
 
 **275R l1** en ese [?: 82] es en el interin que llega
 
@@ -150,9 +152,9 @@ once per half.
 
 **275R l18** -ga la residencia de sus ope-
 
-**275R l19** -raciones [?: #ploop]
+**275R l19** -raciones
 
-**275R l20** [?: #vbar] aunque V.E. sabra meior que yo
+**275R l20** aunque V.E. sabra meior que yo
 
 **275R l21** lo que «conuiene»[emend: 43 = co 4 = m 52 = ui eb = en l = e in key v8; conuiene by sense] hacer [?: cu, then ab or ad] do se en-
 
@@ -256,7 +258,7 @@ once per half.
 
 **277L l1** a nuestro amo
 
-**277L l2** [?: opening sign] a «Don»[emend: 20 = d in key v8; Don by sense] Manuel de Lira es menes[?: a group lost]
+**277L l2** a «Don»[emend: 20 = d in key v8; Don by sense] Manuel de Lira es menes[?: a group lost]
 
 **277L l3** estarle muy encima por que se ha pa[?: p]
 
@@ -268,7 +270,7 @@ once per half.
 
 **277L l7** proponerlas
 
-**277L l8** «a»[emend: sg_vbar = not in key 17 = a in key v9; a by sense] todas estas racones creo la[?: a group lost]
+**277L l8** a todas estas racones creo la[?: a group lost]
 
 **277L l9** tendra V.E. mui presentes [?: po ro, a group lost]
 

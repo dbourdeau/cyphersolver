@@ -1,5 +1,7 @@
 # 0619: the Constable to Villahermosa, Madrid, 19 June 1675 (Mss/2410 ff. 304r-307r, images 304 right to 307 right), read with key v9
 
+26 Dec 2026, last: 68 = *hol* (key v9c, `verification/KEY_V9C.md`) gives *holgareme* on 305R l20. No other word changed.
+
 26 Dec 2026, later: the f with a bar across the stem is a sign of its own, i (key v9b, `verification/FBAR.md`); the words it gives are read here (`transcription/fbar_2026-12-26.tsv`).
 
 26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
@@ -157,7 +159,7 @@ parentheses, written in the cipher text: they are punctuation, not groups.
 
 **305R l19** -dar la «villa»[emend: 52 = ui uy = por in key v9; villa by sense] de [?: sou not in key v8; a place name] para «cualquier»[?: cu al s e ra]
 
-**305R l20** accidente «holgareme»[emend: 68 = w in key v8; hol by sense] se haya
+**305R l20** accidente holgareme se haya
 
 **305R l21** ajustado la forma de la con-
 

@@ -1,5 +1,7 @@
 # 2414n073: the Constable of Castile to the Duke of Villahermosa, 13 Feb 1675, Mss/2414 no. 73 (vol. 7 images 220 R-221 R), read with key v9
 
+26 Dec 2026, last: three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone. No other word changed.
+
 Strict count of 22 Dec 2026 (after the independent check): `scripts/judge.py` now aligns each letter as one stream, so every group of a judged line belongs to a word: a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. The departure marks were set again by the judge (2 lines); the words of the reading are unchanged.
 
 Recount of 22 Dec 2026, later (eighth round): judged again word by word against **key v9** (`verification/key_v9.tsv`, passed held-out C12: char 0.9071 against a best control of 0.2194) with `scripts/judge.py`, whichever way each word moved; departure marks whose words key v9 gives were removed, words it does not give were marked. Notes that cite key v8 are from the key v8 reading.
@@ -16,13 +18,13 @@ once per half.
 
 ## Text
 
-**220R l6** [?: opening null] «ahora»[emend: sg_sbar =  17 = a 6 = o in key v8; ahora by sense] que el contratien-
+**220R l6** «ahora»[emend: sg_sbar =  17 = a 6 = o in key v8; ahora by sense] que el contratien-
 
 **220R l7** -po de Mecina enuaraca «mucho»[emend: an = ra up = mu 63 = cho in key v8; mucho by sense] el
 
 **220R l8** poder socorer eso como se deui-
 
-**220R l9** -era «no»[emend: sg_vbar = not in key ol = no in key v8; no by sense] obstante estan ya a-
+**220R l9** -era no obstante estan ya a-
 
 **220R l10** -«lla»[emend: uy = por in key v9; lla by sense] letras de ochocientos [?: re r a]
 

@@ -1,5 +1,7 @@
 # 2409n054: the Constable of Castile to the Duke of Villahermosa, 1 Feb 1673, Mss/2409 no. 54 (vol. 2 image 84 R), read with key v9
 
+26 Dec 2026, last: three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone. No other word changed.
+
 26 Dec 2026, later: the f with a bar across the stem is a sign of its own, i (key v9b, `verification/FBAR.md`); the words it gives are read here (`transcription/fbar_2026-12-26.tsv`).
 
 Recount of 22 Dec 2026, later (eighth round): judged again word by word against **key v9** (`verification/key_v9.tsv`, passed held-out C12: char 0.9071 against a best control of 0.2194) with `scripts/judge.py`, whichever way each word moved; departure marks whose words key v9 gives were removed, words it does not give were marked. Notes that cite key v8 are from the key v8 reading.
@@ -16,7 +18,7 @@ once per half.
 
 ## Text
 
-**84R l5** [?: #vbar]
+**84R l5**
 
 **84R l6** a los cauos de «el»[emend: no group of this line gives it in key v8; el by sense] exercito la prouiden-
 

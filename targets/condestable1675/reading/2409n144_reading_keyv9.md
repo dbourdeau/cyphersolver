@@ -1,5 +1,7 @@
 # 2409n144: the Constable of Castile to the Duke of Villahermosa, 2 Jan 1675, Mss/2409 no. 144 (vol. 2 images 244 R-247 L), read with key v9
 
+26 Dec 2026, last: three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone. No other word changed.
+
 26 Dec 2026, later: the f with a bar across the stem is a sign of its own, i (key v9b, `verification/FBAR.md`); the words it gives are read here (`transcription/fbar_2026-12-26.tsv`).
 
 26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
@@ -20,7 +22,7 @@ once per half.
 
 ## Text
 
-**244R l1** [?: #vbar] con esta remito a V.E. [?: xu] un
+**244R l1** con esta remito a V.E. [?: xu] un
 
 **244R l2** [?: a group lost, then p and ix or 21] cado de la carta que entre-
 
@@ -44,13 +46,13 @@ once per half.
 
 **244R l12** -«s»[emend: at = as in key v8; s by sense] de las circunstancias
 
-**244R l13** [?: a group lost] han ocurido para es[?: #vbar] [?: bu] ta reso-
+**244R l13** [?: a group lost] han ocurido para es [?: bu] ta reso-
 
 **244R l14** -lucion por que iuzgo conuiene
 
 **244R l15** este V.E. enterado de todo
 
-**244R l16** [?: #vbar] despues de hauerse tomado
+**244R l16** despues de hauerse tomado
 
 **244R l17** resolucion de sacar de ay
 
@@ -150,9 +152,9 @@ once per half.
 
 **245R l19** -ra sobre que caiga la residenci-
 
-**245R l20** -a de sus operaciones [?: #vbar]
+**245R l20** -a de sus operaciones
 
-**245R l21** [?: opening sign] a su que V.E. sabra «meior»[emend: ep = me 53 = uo 9 = r in key v8; meior by sense] que yo
+**245R l21** a su que V.E. sabra «meior»[emend: ep = me 53 = uo 9 = r in key v8; meior by sense] que yo
 
 **245R l22** lo que co[?: 4 or 9]uiene hacer [?: cu sa do]
 
@@ -198,7 +200,7 @@ once per half.
 
 **246L l17** [?: b] «sidios»[emend: 18 = b id = si 35 = da ot = os in key v8; sidios by sense] que estamos obligado[?: mu]
 
-**246L l18** a pagar a los aliados [?: #vbar] lo-
+**246L l18** a pagar a los aliados lo-
 
 **246L l19** -«s»[emend: no group of this line gives it in key v8; s by sense] pagamentos que produxeren de lo-
 
@@ -214,7 +216,7 @@ once per half.
 
 **246L l25** -a
 
-**246R l1** [?: #vbar] y claridad a la Reyna po-
+**246R l1** y claridad a la Reyna po-
 
 **246R l2** -nderando el estado a que eso
 
@@ -238,7 +240,7 @@ once per half.
 
 **246R l12** -do lo a padecido
 
-**246R l13** [?: #vbar] con el rey de «Ingalaterra»[emend: no group of this line gives it in key v8; Ingalaterra by sense] [?: 17 or 15] u-
+**246R l13** con el rey de «Ingalaterra»[emend: no group of this line gives it in key v8; Ingalaterra by sense] [?: 17 or 15] u-
 
 **246R l14** -sado el Conde de «Monterey»[emend: no group of this line gives it in key v8; Monterey by sense] [?: cu] algunas
 
@@ -262,7 +264,7 @@ once per half.
 
 **247L l1** a nuestro amo
 
-**247L l2** [?: #vbar] [?: r] a «Don»[emend: 20 = d in key v8; Don by sense] Manuel de Lira es menes-
+**247L l2** [?: r] a «Don»[emend: 20 = d in key v8; Don by sense] Manuel de Lira es menes-
 
 **247L l3** -«ter»[emend: no group of this line gives it in key v8; ter by sense] estarle muy encima por que se ha pasa-
 
@@ -272,7 +274,7 @@ once per half.
 
 **247L l6** [?: es s] que todo el Consejo de Estado [?: n]
 
-**247L l7** [?: ci e ra] reparo de proponer «las»[emend: ar = la 10 = s sg_vbar = not in key in key v9; las by sense]
+**247L l7** [?: ci e ra] reparo de proponer las
 
 **247L l8** todas estas racones creo [?: p]
 
