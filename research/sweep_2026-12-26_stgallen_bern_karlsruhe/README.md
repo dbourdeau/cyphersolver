@@ -125,7 +125,7 @@ The edition (Dumas and Deshusses, CCSL 159, 1981) was not opened; it may print t
 - `known.py`: 340 appears only as a comparison piece for Clm 6411; no hit for Aug. perg. 176, Cod. Sang. 28, 552, 731, 899. DECODE: no record under St. Gallen, Bern or Karlsruhe names.
 - Derolez, *Runica manuscripta*: only as cited by e-codices.
 
-Pages opened: 36 (21 St. Gallen, 7 Bern, 8 Karlsruhe) 11 of Vienna 2223, five of them only to find the leaf numbers, and 1 of Paris lat. 12048. Limit 60.
+Pages opened: 36 (21 St. Gallen, 7 Bern, 8 Karlsruhe), 11 of Vienna 2223, five of them only to find the leaf numbers, and 1 of Paris lat. 12048. Limit 60.
 
 ## Routes
 
@@ -139,6 +139,6 @@ Scripts: `fetch.py`, `ecimg.py` (e-codices pages), `blbimg.py` (BLB pages), `blb
 
 1. Bischoff in *Libri Sancti Kyliani* (1952) 52 f.: does he print the Karlsruhe text? Must be answered before the reading is called new.
 2. The Vienna alphabet was tried the same day on the two other pages that Bischoff places near it: Clm 6411, f. 1r, no reading
-   (`research/clm6411/NOTES.md`), and Paris lat. 12048, f. 264r (next section).
+   (`research/clm6411/NOTES.md`), and Paris lat. 12048, f. 264r (own section above).
 3. Bischoff's reprint with additions (*Mittelalterliche Studien* III, 1981) and Nievergelt's book on scratched runes were not opened.
 4. The hand of the strip in Aug. perg. 176 needs a date from a palaeographer.
