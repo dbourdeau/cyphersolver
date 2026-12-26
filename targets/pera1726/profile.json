@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "pera1726",
- "title": "The French embassy at Pera to Prince Rákóczi, 21 December 1726 (CADN 166PO/A/130): read in part with a key rebuilt from glosses of 1725",
+ "title": "The French embassy at Pera to Prince Rákóczi, 15 July and 21 December 1726 (CADN 166PO/A/130): read in part with a key rebuilt from glosses of 1725 and 1727",
  "documents": [
   {
    "id": "166po-a-130-m87-88",
@@ -22,7 +22,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment on the leaves. The key comes from interlinear glosses of the time on other letters, 166PO/A/129, media 64, 93, 94, 107, 108."
+    "source": "No decipherment on the leaves. The key comes from interlinear glosses of the time on other letters, 166PO/A/129, media 64, 93, 94, 107, 108, and 166PO/A/130, media 110-112."
    },
    "length": {
     "tokens": 176,
@@ -37,6 +37,41 @@
     "image_quality": "good",
     "notes": "Two copies by AI readers, the second blind to the first: no difference in the 176 groups. Both from the same captures. No person has checked it."
    }
+  },
+  {
+   "id": "166po-a-130-m45",
+   "read": "read in part",
+   "shelfmark": "Centre des Archives diplomatiques de Nantes, 166PO/A/130, media 45 (f. 62)",
+   "date": "15 July 1726",
+   "year": 1726,
+   "country": "France",
+   "route": "Pera (Constantinople) -> Prince Rákóczi",
+   "places": {
+    "from": "Constantinople",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves. The key comes from interlinear glosses of the time on other letters, 166PO/A/129, media 64, 93, 94, 107, 108, and 166PO/A/130, media 110-112."
+   },
+   "length": {
+    "tokens": 59,
+    "distinct": 50,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext-1726-07-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Archives diplomatiques online viewer, one small screen capture (360 x 534 pixels), not reproduced",
+    "image_quality": "poor",
+    "notes": "One copy by one AI reader who knew the key; no blind second copy. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -45,7 +80,7 @@
    "syllabic",
    "homophonic"
   ],
-  "summary": "Numerical code of syllables, letters, common words, names and titles; numbers seen from 10 to 534, no alphabetical order seen, several numbers for common letters",
+  "summary": "Numerical code of syllables, letters, common words, names and titles; numbers seen from 10 to 534, no alphabetical order seen, several numbers for common letters. A short bar under a number seems to mean that only the beginning of the word is used (inference)",
   "symbol_kind": "digits",
   "distinct_symbols": 98,
   "digit_groups": {
@@ -69,7 +104,7 @@
     "names",
     "places"
    ],
-   "unread_groups": 8
+   "unread_groups": 7
   },
   "nulls": {
    "present": "unknown"
@@ -157,22 +192,61 @@
    "kind": "literature search",
    "what": "Repository, pull requests and Cryptiana index: nothing on these volumes. Tóth (Lymbus 2024) cites Köpeczi's 1984 Hungarian edition of selected letters: not seen. DECODE not searched.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "The published key (151 glossed values of 1725) tested on glosses never used before: draft of 24 January 1727, 166PO/A/130, media 110-112. 113 of 141 aligned groups covered, all 113 agree (1.000); best of 200 shuffled keys 0.323.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "18 glossed values added from media 110-112: 12 new numbers and 6 that had been drawn from context (383, 393, 85, 374 confirmed; 412 corrected from doc to do, 259 from ex to x).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Supplement of 15 July 1726, trigram score against 5,000 shuffled keys: p = 0.0030, the plan asked for 0.001 or less.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Supplement of 15 July 1726: 50 of 59 groups have a glossed value; 22 of 28 words sure or probable. Letter of 21 December: 82 of 94, from 78.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Values come from glosses of the time on other letters of the same correspondence (166PO/A/129); the cut of word glosses into groups is ours; 17 values come from the context of this letter.",
+  "method_basis": "Values come from glosses of the time on other letters of the same correspondence (166PO/A/129 and, for 1727, 166PO/A/130 media 110-112); the cut of word glosses into groups is ours; 18 values come from the context of the two letters.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "first_break": false,
-  "fraction_read": 0.67,
+  "fraction_read": 0.721,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "63 of 94 cipher words sure (README read bar: values drawn from the context are holes). With the 15 probable words 78 of 94 (0.830); 8 rest on a value guessed once, 8 are open. controls/mots.tsv, counted by controls/cle_finale.py.",
+  "fraction_read_source": "88 of 122 cipher words sure in the two letters (71 of 94 and 17 of 28; README read bar: values drawn from the context are holes). With the 16 probable words 104 of 122 (0.852); 11 rest on a value guessed once, 7 are open. controls/mots-2.tsv and mots-45.tsv, counted by controls/cle_finale_2.py.",
   "verification": [
    "key confirms",
    "historical consistency",
@@ -181,15 +255,15 @@
   "validation": {
    "date": "2026-12-26",
    "verdict": "not applicable",
-   "tokens": 176,
-   "notes": "docs/_validate.py not run: the key is drawn from glosses of the time. Held-out page: 0.955 against 0.315 for the best of 200 shuffled keys. The planned test on the letter itself missed its mark (p = 0.0132, mark 0.001)."
+   "tokens": 235,
+   "notes": "docs/_validate.py not run: the key is drawn from glosses of the time. Held-out page of 1725: 0.955 against 0.315 for the best of 200 shuffled keys; draft of 1727, not used for the key: 1.000 against 0.323. The planned tests on the unglossed letters missed their mark of 0.001 (p = 0.0132 and p = 0.0030)."
   },
   "credits": [
    {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "note": "the clerks who wrote the clear text above the figures in 166PO/A/129",
-    "date": "1725"
+    "note": "the clerks who wrote clear text and figures one above the other in 166PO/A/129 and 166PO/A/130",
+    "date": "1725-1727"
    },
    {
     "who": "dudout",
@@ -200,9 +274,9 @@
   ],
   "gaps": [
    {
-    "item": "8 open numbers, 11 values guessed from one place",
+    "item": "7 open numbers, 12 values guessed from one place",
     "blocker": "open-codes",
-    "detail": "other ciphered or glossed letters in 166PO/A/129-130 would settle them; neither volume was gone through in full"
+    "detail": "other ciphered or glossed letters would settle them; 166PO/A/130 was paged through in full on small views, 166PO/A/129 was not"
    },
    {
     "item": "Köpeczi 1984 not seen",
@@ -214,10 +288,16 @@
    {
     "doc": "166po-a-130-m87-88",
     "label": "The French embassy at Pera to Prince Rákóczi, 21 December 1726",
-    "read_share": 0.67,
+    "read_share": 0.755,
     "cipher_words": 94,
-    "holes": 31,
-    "reading_review": {"grade": "B", "by": "PR review of #4215 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected French that runs on from the clear text of the letter on both sides of each passage. 63 of 94 cipher words come from glosses of the time; the 31 others are probable, guessed or open, and some sentences miss their main word. Key and counts were run again; the images were not seen."},
+    "holes": 23,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4215 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected French that runs on from the clear text of the letter on both sides of each passage. 63 of 94 cipher words come from glosses of the time; the 31 others are probable, guessed or open, and some sentences miss their main word. Key and counts were run again; the images were not seen."
+    },
     "transcription": "ciphertext.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
@@ -225,7 +305,22 @@
     "language": "fr",
     "state": "read in part",
     "summary": "The writer asks Rákóczi to warn the Grand Vizier and to help him learn, through a safe go-between, whether the suspicions about the dragoman Le Noir are true; Doctor Fonseca is named.",
-    "note": "63 of 94 cipher words sure, 15 probable, 8 guessed, 8 open; the clear text of the letter is included."
+    "note": "71 of 94 cipher words sure, 11 probable, 6 guessed, 6 open; the clear text of the letter is included. The review recorded here was made on the first version (63 sure)."
+   },
+   {
+    "doc": "166po-a-130-m45",
+    "label": "Supplement to the letter for Prince Rákóczi, 15 July 1726",
+    "read_share": 0.607,
+    "cipher_words": 28,
+    "holes": 11,
+    "transcription": "ciphertext-1726-07-15.txt",
+    "decryption": "decryption-45.txt",
+    "reading": "reading-1726-07-15.md",
+    "translation": "translation-1726-07-15.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "On a letter sent to the Porte by Shah Tahmasp: the prince seems to ask for peace on a condition that concerns the intervention of the Muscovites, and Mustafa Effendi is to work on that principle.",
+    "note": "17 of 28 cipher words sure, 5 probable, 5 guessed, 1 open. The open number (317) stands before \"l'intervention des Moscovites\": whether the text says with or without it is not known."
    }
   ],
   "key_file": "key.tsv",
