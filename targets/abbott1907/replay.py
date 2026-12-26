@@ -1,4 +1,4 @@
-"""Reapply shared Caesar +1 key.tsv across the 5 W. Abbott 1907 postcards (cat. 7200-7204)."""
+"""Reapply shared Caesar +1 key.tsv across the 6 W. Abbott 1907 postcards (cat. 7198, 7200-7204)."""
 from pathlib import Path
 import re
 
@@ -10,7 +10,7 @@ SOURCES = dict(
 )
 DIVIDED = True
 POLYPHONY = {}
-DOCS = ["7200", "7201", "7202", "7203", "7204"]
+DOCS = ["7200", "7201", "7202", "7203", "7204", "7198"]
 
 
 def load_key():
