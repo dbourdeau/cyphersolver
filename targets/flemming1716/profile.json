@@ -876,6 +876,15 @@
    ],
    "what": "Andrew Beling, with AI agents: the frozen key corrections judged on the letter of 11 Sept 1716 as written in the freeze: 11 stands where no letter is wanted 4 times of 4, 19 where b is wanted 2 of 2, 92 is w once (3 of 3 with 10 Sept); 48 and 93-95 not met. 11 = null, 19 = b and 92 = w accepted and written as key/key_v3.tsv; the readings are not yet re-made with it.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the ten readings of reading/ and the four counted papers of manteuffel-aug1716b/ re-made with key v3 (scripts/unbracket_v3.py removes only brackets the key now explains; two places where 11 stood for a wanted a became holes); the counting rule of 26 Dec 2026 applied from the blind readers' frozen shapes: 1 place in the older eight readings, 10 in manteuffel-aug1716b, 19 in 10 Sept, 14 in 11 Sept. All counted texts: 1,803 of 1,996 (0.903), image alone 1,759 (0.881).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -921,8 +930,8 @@
   "first_break": false,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Every counted entry of outcome.texts with a word count: 1,732 of 1,984 cipher words (0.873; 1,699, 0.856, from the image alone), by the repository's measure (research/reading_audit/v10_relabel.py through scripts/count.py): the earlier 1,064 of 1,260 and the held-out letter of 10 Sept 1716 (04-0109), 171 of 198 under the counting rule of 26 Dec 2026 (19 doubtful groups whose fitting reading both blind readers gave before decoding), 152 from the image alone; and the letter of 11 Sept 1716 (04-0117), 497 of 526 (483 from the image alone). With key v3 (tested on 04-0117) 14 more words of the readings in reading/ would be read. 03-0377 is decoded, not read, and left out. The eight: scripts/count.py with research/reading_audit/v10_relabel.py over the eight readings (cipher words inside the ⟦⟧ marks), after key v2 and the doubt settlements of 19 Dec 2026: 776 of 885 cipher words read (109 holes); every bracketed letter, guessed word, unvalued code and doubtful group a hole. Before (11 Dec 2026): 769 of 983 by the older count, 555 of 769 by the same measure on the readings as they then stood. Measured over the passages read only; about 60 cipher items of Loc. 00695/03-04 are not transcribed (gaps). The May, July and September additions have no word count and are outside this measurement.",
-  "fraction_read": 0.873,
+  "fraction_read_source": "Every counted entry of outcome.texts (14 readings) with key v3 and the counting rule of 26 Dec 2026 (a doubtful group counts when the reading that gives the word is in both blind readers' shapes, written before decoding, and no other shape fits): 1,803 of 1,996 cipher words (0.903); from the image alone 1,759 (0.881). Without the letter of 11 Sept 1716, on which the key v3 corrections were tested: 1,294 of 1,464 (0.884), image alone 1,264. Words by the repository's measure (research/reading_audit/v10_relabel.py through scripts/count.py and manteuffel-aug1716b/count_strict.py). 03-0377 is decoded, not read, and left out. The papers of may/, july/, september/, loss-aug1716/, manteuffel-aug1716/ and loss-25aug1716/ keep their frozen decryptions and are not counted.",
+  "fraction_read": 0.903,
   "codes_open": {
    "open": 12,
    "total": 21,
@@ -980,9 +989,9 @@
     "detail": "same key, same image block (19 Dec 2026)"
    },
    {
-    "item": "key v3 (11 null, 19 b, 92 w) tested and written (key/key_v3.tsv) but not yet carried into the readings; 48 = k and 93-95 = w not met in a new letter",
+    "item": "48 = k and 93-95 = w (proposed with key v3) not met in a new letter",
     "blocker": "workable",
-    "detail": "Frozen before the letter of 11 Sept 1716 was seen; on it 11 stands four times where no letter is wanted, 19 twice where b is wanted, 92 once for w (and twice in 10 Sept): accepted by the frozen test. The readings still follow key v2; with v3, 14 more words of reading/ read (v3recount). 48 and 93-95 stay proposals until a new letter meets them."
+    "detail": "Frozen 26 Dec 2026 with 11 = null, 19 = b and 92 = w, which passed their test on the letter of 11 Sept 1716 and are in key/key_v3.tsv; these two stay proposals until a newly transcribed letter meets them."
    },
    {
     "item": "name codes without a value: 135, 159, 175, 176, 177, 207, 214, 215, 226, 280, 287, 488 in the eight readings (18 occurrences), and 18 more in the other papers",
@@ -1000,9 +1009,9 @@
     "detail": "blots or overwriting, or the blind reader disagreed with both transcriptions, and no alternative gives a word"
    },
    {
-    "item": "the readings of may/, july/, september/, loss-aug1716/, manteuffel-aug1716/, loss-25aug1716/ and manteuffel-aug1716b/ not re-read with key v2 (and, except manteuffel-aug1716b, not counted)",
+    "item": "the readings of may/, july/, september/, loss-aug1716/, manteuffel-aug1716/ and loss-25aug1716/ not re-read with key v3 and not counted",
     "blocker": "workable",
-    "detail": "frozen decryptions kept; a v2 decryption beside each and a strict count are the next step"
+    "detail": "frozen decryptions kept; the eight readings of reading/, the two September letters and the four counted papers of manteuffel-aug1716b/ were re-made with key v3 on 26 Dec 2026 (manteuffel-aug1716b/decryption_v3/)."
    },
    {
     "item": "two groups of the 20 Aug Duplicat left open (manteuffel-aug1716b run 4 {107|102}, run 8 {87|82}) that the first copy (files 0295-0302) gives as 107 and 87",
@@ -1027,9 +1036,9 @@
     "translation": "translation/03-0390.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.906,
+    "read_share": 0.917,
     "cipher_words": 96,
-    "holes": 9,
+    "holes": 8,
     "cipher_markup": "⟦⟧",
     "summary": "Manteuffel reports a stormy interview at the Prussian court: the Prussian side has changed its old maxims since Frederick William came to the throne and has alienated the Poles; he kept his composure although the conversation left him 'as cold as ice and trembling hand and foot'.",
     "reading_review": {
@@ -1123,9 +1132,9 @@
     "translation": "translation/03-0139.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.915,
-    "cipher_words": 378,
-    "holes": 32,
+    "read_share": 0.918,
+    "cipher_words": 379,
+    "holes": 31,
     "cipher_markup": "⟦⟧",
     "summary": "Ilgen wants a private letter of exhortation from Augustus, drafted secretly in Berlin, to bring Frederick William round; Frederick William's answer to his council on the Römermonate, quoted in German ('Ich bin König und will mich von keinem [Kaiser] scheren lassen ... nicht einen Thaler'); Prussia has taken no measures; Ilgen's secret project would give Saxony peace with Sweden without making it.",
     "note": "Run 4 is German (the King of Prussia's words).",
@@ -1172,9 +1181,9 @@
     "translation": "translation/04-0096.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.742,
-    "cipher_words": 66,
-    "holes": 17,
+    "read_share": 0.723,
+    "cipher_words": 65,
+    "holes": 18,
     "cipher_markup": "⟦⟧",
     "summary": "The Czar approves all his ambassador has done to bring the confederates to peace, orders the general to follow the ambassador, and sends orders to Petersburg, Smolensk and Riga to send troops at the ambassador's first request.",
     "reading_review": {
@@ -1187,7 +1196,7 @@
    },
    {
     "doc": "04-0109",
-    "label": "10 Sept 1716, '170' [Manteuffel] at Wusterhausen: held-out letter of key v2 (passed, 0.715); 171 of 198 words under the counting rule of 26 Dec 2026, 152 from the image alone",
+    "label": "10 Sept 1716, '170' [Manteuffel] at Wusterhausen: held-out letter of key v2 (passed, 0.715); key v3: 175 of 200 words under the counting rule of 26 Dec 2026, 156 from the image alone",
     "transcription": [
      "transcription/04-0109_settled.tsv"
     ],
@@ -1196,15 +1205,15 @@
     "translation": "translation/04-0109.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.864,
-    "cipher_words": 198,
-    "holes": 27,
+    "read_share": 0.875,
+    "cipher_words": 200,
+    "holes": 25,
     "cipher_markup": "⟦⟧",
     "summary": "Hunting with the King of Prussia at Wusterhausen, the writer presses him over the Polish confederates' raids; the king will not write to 'that rabble', may make reprisals, wants payment and fodder for any troops, and speaks of a peace offer that would give him Stettin."
    },
    {
     "doc": "04-0117",
-    "label": "11 Sept 1716, '170' [Manteuffel] to [Flemming]: Ilgen on the three regiments; 497 of 526 words under the counting rule of 26 Dec 2026, 483 from the image alone (key v2)",
+    "label": "11 Sept 1716, '170' [Manteuffel] to [Flemming]: the test letter of the key v3 corrections; key v3 509 of 532 under the counting rule (495 image alone), key v2 497 of 526 (483)",
     "transcription": [
      "transcription/04-0117_settled.tsv"
     ],
@@ -1213,9 +1222,9 @@
     "translation": "translation/04-0117.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.945,
-    "cipher_words": 526,
-    "holes": 29,
+    "read_share": 0.957,
+    "cipher_words": 532,
+    "holes": 23,
     "cipher_markup": "⟦⟧",
     "summary": "Ilgen, reading a letter of the King of Prussia, asks why Prussia should lend Saxony three regiments against the Polish confederates and what it would gain; he suspects a design to draw Prussia into the war, says the King will not offend the confederates or meddle in Poland, and hints that a piece of Saxony would be the price."
    },
@@ -1230,9 +1239,9 @@
     "translation": "translation/04-0248.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.819,
-    "cipher_words": 72,
-    "holes": 13,
+    "read_share": 0.882,
+    "cipher_words": 76,
+    "holes": 9,
     "cipher_markup": "⟦⟧",
     "summary": "Arguments that Rügen and Stralsund belong to the allies, that the Czar is as much Saxony's ally as Denmark's, and that the Danes, leaving the league, should lose its advantages; the Czar wants to keep an army corps in Germany, not all in Mecklenburg.",
     "reading_review": {
@@ -1668,9 +1677,9 @@
     "translation": "manteuffel-aug1716b/README.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.809,
+    "read_share": 0.93,
     "cipher_words": 157,
-    "holes": 30,
+    "holes": 11,
     "cipher_markup": "⟦⟧",
     "summary": "Rönne's corps is to pass through Poland to Mecklenburg on the pretext of the Polish troubles; few signs of the peace said to be made; Count Golovkin; [177] would rather send Hungarian regiments than give good words to [196]. The last cipher run of the P.S. calls the clear sentence before it a decoy for interceptors.",
     "note": "Key v1 unchanged; strict word cover 0.923 (574/622) against a shuffled maximum of 0.660. The first copy (files 0295-0302) has the same groups in the body: 493 of 499 agree.",
@@ -1694,9 +1703,9 @@
     "translation": "manteuffel-aug1716b/README.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.733,
+    "read_share": 0.84,
     "cipher_words": 131,
-    "holes": 35,
+    "holes": 21,
     "cipher_markup": "⟦⟧",
     "summary": "Fears that the project fails if [196] meddles openly against the Confederates; [195] suspected of a secret negotiation; Ilgen's sudden aversion to Polish affairs. The P.S. (the passage of 03-0390, enciphered afresh) tells of the stormy interview and Manteuffel's composure.",
     "note": "Key v1 unchanged; strict word cover 0.958 (522/545) against a shuffled maximum of 0.655. Runs 16-32 are a second encipherment of the passage read as 03-0390 and decode to the same wording; six inked blots left out.",
@@ -1720,9 +1729,9 @@
     "translation": "manteuffel-aug1716b/README.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.771,
+    "read_share": 0.938,
     "cipher_words": 48,
-    "holes": 11,
+    "holes": 3,
     "cipher_markup": "⟦⟧",
     "summary": "Orders to obtain cavalry regiments from [196], who may ask hard conditions; the plan to ask the court of Hanover for [480] or [481] cavalry regiments in case of need.",
     "note": "Key v1 unchanged; strict word cover 0.967 (207/214) against a shuffled maximum of 0.736.",
@@ -1746,9 +1755,9 @@
     "translation": "manteuffel-aug1716b/README.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.718,
+    "read_share": 0.846,
     "cipher_words": 39,
-    "holes": 11,
+    "holes": 6,
     "cipher_markup": "⟦⟧",
     "summary": "Points to press on the court of Hanover: write to [196] and [279]; have [480] or [481] cavalry regiments ready to march to Saxony if needed.",
     "note": "Key v1 unchanged; strict word cover 0.898 (132/147) against a shuffled maximum of 0.693.",

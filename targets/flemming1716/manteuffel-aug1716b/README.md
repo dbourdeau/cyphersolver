@@ -130,3 +130,9 @@ Dr. Feldman (Kraków, 1925) recovered the main alphabet; the second alphabet was
 
 OPEN: the two groups the first copy decides (107, 87) are not in the settled file; the name codes 128, 131, 167, 177,
 195, 196, 214, 215, 279, 284, 288, 445, 449, 480, 481 stay without values under key v1 here.
+
+**Key v3 (26 Dec 2026).** The readings were re-made with key v3 (`decryption_v3/`, made by `../scripts/decode.py`; the
+frozen key v1 output stays in `decryption/`), removing only brackets that key v3 explains (`unbracket_v3.py`).
+`python3 count_strict.py` now checks against `decryption_v3/`: 03-0321 143 of 157, 03-0356 106 of 131, 03-0363 43 of 48,
+03-0368 32 of 39, 03-0377 43 of 61 (image alone). With the counting rule of 26 Dec 2026, 10 more words of the first four
+count (NOTES.md of the target, "Key v3 and the counting rule").
