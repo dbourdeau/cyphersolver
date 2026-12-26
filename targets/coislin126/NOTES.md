@@ -69,7 +69,11 @@ read. The project's harvest of DECODE has no record with this shelfmark. One web
 
 ## Escalation
 
-- [x] siblings: f. 86r is the only leaf the catalogue marks; the other clear invocation, "f. 192v, to St Michael in favour of the emperor", is not on f. 192v (view 387; the numbers 191-194 are legible on views 384-390).
+- [x] siblings: f. 86r is the only leaf the catalogue marks; the other clear invocation, "f. 192v, to St Michael in favour of the emperor", is not on f. 192v (view 387) but on **f. 122v** (view 246, upper left margin; the numbers 122 and 123 are legible on views 245 and 247), so the
+  catalogue's number looks like a slip. It is in ordinary letters, about eleven short lines, faded at the edge; legible are παντοκράτωρ, κατ' ἐχθρῶν and βασιλεῖ τῷ φιλοχρίστῳ ("for the Christ-loving emperor"). No emperor's name was made out, so it
+  dates nothing yet. It looks more practised than the writing on f. 86r; whether one person wrote both was not settled.
+  The whole book was fetched (707 of 710 views); only the 40 lower margins and 32 other pages with the most ink were looked at. No second cipher seen. A line at the foot of f. 141v (view 284), after a cross, is not Greek; it looks like Georgian
+  handwriting (by eye, not confirmed, not read).
 - [x] clear-pages: the clear copy stands between the two blocks and gave the key.
 - [x] known-keys: the numeral cipher fits the left block and not the right; the keys of Grec 1038 and 2228 do not fit.
 - [x] print: Devreesse, Pinakes, one web search: no reading.
