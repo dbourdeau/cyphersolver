@@ -21,7 +21,7 @@ Shelfmark: Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lett
 | c. 175r | 332 | **decoded, not read** | 61 (18%) | 61 (18%) | 297 (89%) |
 | cc. 174r-175v together | 1,355 | | 260 (19%) | 697 (51%) | 1,240 (92%) |
 | cc. 103r, 109r-v | | transcription jobs, not breaks: contemporary decipherments on cc. 104r and 107r-v cover them | | | |
-| catalogue 1554, cc. 113-120, seven letters | 2,224 | six **decoded, not read**; c. 114r read in part, 50 of 117 words sure (42.7%, dudout/) | see section | see section | 1,182 (53%) |
+| catalogue 1554, cc. 113-120, seven letters | 2,224 | five **decoded, not read**; c. 114r read in part, 50 of 117 words sure (42.7%, dudout/); cc. 117r-118r read in part, 470 of 764 word units sure (61.5%, opus56_c117/) | see section | see section | 1,182 (53%) |
 
 Neither letter meets the 95% rule. Counts for cc. 78-79 and 174-175 are from `scripts/count_words.py`, run on the third state of the files.
 
@@ -45,11 +45,11 @@ Per leaf (a block counts on the leaf where it starts):
 
 Doubtful words: 22 and 43. Unread stretches: 16 and 23. Unknown codes: 6 and 10.
 
-## Catalogue 1554: seven letters in the same cipher, six decoded not read, c. 114r read in part
+## Catalogue 1554: seven letters in the same cipher, five decoded not read, c. 114r and cc. 117r-118r read in part
 
 Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole (cardinale), sfasc. I, cc. 113-120. Each of the seven pieces starts on a fresh recto, in cipher from the first sign. No leaf has a docket, address, signature, date or clear word. cc. 113v-116v, 118v and 119v show only show-through and the library stamp.
 
-**Six of the seven are decoded, not read, and no reading is claimed for them; letter 2 (c. 114r) is read in part, see the last section.** The counts below are WAINUT's, made before that second transcription. Parts make sense, but almost no sentence is free of holes: **only 1 of 51 sentence blocks has no hole**, the heading of c. 113r ("Copia di auisi della duchessa di Castro al conte di Pitigliano suo fratello di sette di nouembre"). This folder holds the transcriptions and decryptions. The working block-by-block readings behind the counts below are not finished and are not included.
+**Five of the seven are decoded, not read, and no reading is claimed for them; letter 2 (c. 114r) and letter 5 (cc. 117r-118r) are read in part, each in its own section below.** The counts below are WAINUT's, made before that second transcription. Parts make sense, but almost no sentence is free of holes: **only 1 of 51 sentence blocks has no hole**, the heading of c. 113r ("Copia di auisi della duchessa di Castro al conte di Pitigliano suo fratello di sette di nouembre"). This folder holds the transcriptions and decryptions. The working block-by-block readings behind the counts below are not finished and are not included.
 
 | letter | leaf | signs | words (est.) | plain words, ceiling | in runs of 8+ between holes or doubts | holes and codes | status |
 |---|---|---|---|---|---|---|---|
@@ -57,7 +57,7 @@ Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonz
 | 2 | c. 114r | 422 | 117 | 77 (66%) | 25 (21%) | 15 | read in part (Dudout: 50 of 117 words sure, 42.7%; WAINUT's counts here predate it) |
 | 3 | c. 115r | 753 | 189 | 69 (37%) | 22 (12%) | 17 | decoded, not read |
 | 4 | c. 116r | 601 | 171 | 75 (44%) | 0 | 18 | decoded, not read |
-| 5 | cc. 117r-118r | 2,919 | 787 | 342 (43%) | 115 (15%) | 74 | decoded, not read |
+| 5 | cc. 117r-118r | 2,919 | 787 | 342 (43%) | 115 (15%) | 74 | read in part (opus56_c117/: 470 of 764 word units sure, 61.5%; WAINUT's counts here predate it) |
 | 6 | c. 119r | 648 | 159 | 110 (69%) | 34 (21%) | 18 | decoded, not read |
 | 7 | cc. 120r-v | 1,740 | 474 | 289 (61%) | 92 (19%) | 47 | decoded, not read |
 | all | | 8,299 | 2,224 | 1,182 (53%) | 355 (16%) | 218 | |
@@ -283,10 +283,12 @@ checked: the signs against the images, and whether each `[?word]` proposal is so
 - Fuller reading (aymeloglu/), cc. 174r-175v: 10 word units unread (G06-G07 among them) and 42 with a supplied letter; D07 reads 55 (*ben*) to a blind reader where the sense and the register want 53 (*non*) - blocker: illegible; the shapes do not settle them.
 - Fuller reading (aymeloglu/): L^30 inferred as the marchese del Vasto, 63 open, the name code at B08, F07 and F24 doubtful between L^9, L^10 and L^11 - blocker: open-codes; the register names the persons but not the figures.
 - Fuller reading (aymeloglu/): 406 word units probable, 130 on cc. 78r-79r and 276 on cc. 174r-175v: 401 hold a sign that an AI editor or reread changed from the frozen shape reading (`aymeloglu/departures.tsv`), and 5 only a code valued from the register - blocker: illegible; a blind shape check by a person would decide them.
-- Catalogue 1554, letters 1 and 3-7: decoded, not read; letter 2 (c. 114r): 46 probable and 21 unread words; the 128 differences between the two transcriptions and the 429 pass disagreements have not been settled on crops (a workable settling pass) - blocker: open-codes; the 1554 codes below also hold the letters back, so the pass is listed as workable.
+- Catalogue 1554, letter 5 (cc. 117r-118r, opus56_c117/): codes 46 (E12) and 54 (F10) open; 36, 56, 63, 65, 66 and 75 stay in brackets - blocker: open-codes; the register minute has nothing for the first two, and the others have one or two uses each.
+- Catalogue 1554, letter 5 (opus56_c117/): 264 verbatim words rest on signs where the two transcriptions differ - blocker: illegible; look-alike signs, and the second transcription was not blind. A blind third reading of those signs would settle most of them.
+- Catalogue 1554, letters 1, 3, 4, 6 and 7: decoded, not read; letter 2 (c. 114r): 46 probable and 21 unread words; the 128 differences between the two transcriptions and the 429 pass disagreements have not been settled on crops (a workable settling pass) - blocker: open-codes; the 1554 codes below also hold the letters back, so the pass is listed as workable.
 - Catalogue 1554, error rate: 20.6% of signs wrong on five lines of the worst page, the five lines then corrected; Dudout's second transcription of c. 114r agrees with the first on 72.8% of 470 aligned positions before settling - blocker: open-codes; a workable settling pass would measure it.
 - Catalogue 1554, codes: 13, 26, 29, 36, L^3, L^7, L^8, the shared 43, 46, 95, L^22, L^54, the group z5 and the blot `L^?` at A08 - blocker: open-codes; no key sheet found.
-- Catalogue 1554, sender, dates, the year of letter 1 and the order of the seven pieces: proposals only - blocker: open-codes; the letters name persons by code and no clear copy of these seven is known.
+- Catalogue 1554, sender, dates, the year of letter 1 and the order of the seven pieces: proposals only - blocker: open-codes; the letters name persons by code and no clear copy is known except for letter 5, whose minute is in the register, Barb. lat. 5792, ff. 53r-54v (Mantua, 6 May 1544).
 - Catalogue 1554, unsettled in the sample: H03 `a r`, H12 `e` before `h x`, H16 `h r e` - blocker: illegible; the crops do not decide them.
 
 - Siblings and known keys, run 30 Nov 2026: no other Gonzaga key fits; c. 89r fits the ercole1544 table (see Escalation). Still open: cc. 88r, 91-92 and 93-98 untranscribed, and the clear on cc. 90-91 is not aligned to c. 89r (it would give a second pair and could extend the code list) - blocker: open-codes; the sample shows the table holds, and what keeps these leaves from a reading is the remaining codes, which only an aligned pair of 89r with cc. 90-91 could value.
@@ -327,7 +329,25 @@ Andrew Aymeloglu, with Claude (Anthropic) and OpenAI Codex, made a second transc
 - Blind crop readings moved 26 words to supplied or doubtful: the six *ge* places, ten rereads in the May letter and ten in the January letter.
 - Tools: Claude (Anthropic) for the transcriptions, the edition, the blind readings and the write-up; OpenAI Codex for the register search, the collation and the revised readings. No person has checked a passage against the image without AI.
 
+## Catalogue 1554, cc. 117r-118r: second transcription and reading in part (Claude Opus 5.6, 25 Dec 2026)
+
+Claude Opus 5.6 (Anthropic), run at the contributor's request, made a second transcription of letter 5 from the
+Estense images, a reading in sentences and an English translation (`opus56_c117/`). The key is WAINUT's, applied
+unchanged; 55 *ben* and 69 *cosi* are Aymeloglu's; the rule for sure words follows Dudout's. 764 word units: 470 sure
+(61.5%, both transcriptions give the signs), 734 verbatim from the second transcription (96.1%), 19 repaired,
+9 proposed, 2 open codes. **It is read in part.** The transcription was not blind: the key was known and sense helped
+to choose between look-alike signs.
+
+A clear minute of the letter stands in Ercole's register, Barb. lat. 5792, ff. 53r-54v, to Don Ferrante, Mantua, 6 May
+1544. It is worded differently. A frozen copy of the reading matched 246 of its 403 words of four letters or more in
+order (61.0%), against at most 12.7% when the minute's words are shuffled. The freezing was not witnessed, and the
+minute was read by the same model. After it was opened, three places were changed (E19, E23, E26), so the current
+reading is no longer independent of it. One sentence of the letter was already in print (Brunelli, DBI). No person has
+checked the reading. Details: `opus56_c117/README.md`.
+
 ## Transcription doubts
+
+For cc. 117r-118r (letter 5) the doubts are listed in `opus56_c117/README.md`.
 
 These are the doubts of the second transcription (`aymeloglu/transcription_*.txt`); the places WAINUT's transcription leaves unsettled are under Remaining gaps. Each sign the editor supplied against the frozen shape reading, each sign left between two shapes, and each unread sign is listed; `aymeloglu/open_signs.tsv` has the doubtful and unread signs as a table, and `aymeloglu/departures.tsv` every edit of the frozen reading, the supplied signs among them. "transcription" in a check means the two other shape transcriptions made before decoding.
 
