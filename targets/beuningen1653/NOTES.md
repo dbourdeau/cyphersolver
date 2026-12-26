@@ -138,6 +138,14 @@ table (8 = a would fit beside 6 and 7). *alliantie* of 9 January is an independe
 It has the same value for every one of the 51 letter numbers of `key.tsv`, the proposed ones included, and gives 1-8 = a and 60 = w (targets/beverningk1653). We have not
 seen Fruin's page. If it is confirmed, the values marked "proposed" here have a source and the counts of all the letters can be raised.
 
+## Supplement of 25 December 2026: 13 letters from `3.01.17 inv. 2` (1653), `inv. 2012` (20 March 1654), and `inv. 1531` (Nanningh Keyser, 25 January 1653)
+
+Thirteen bare-on-manuscript letters in this same 1653–1654 cipher (133 of 156 bare cipher words read strictly from the key, 85.3%; 117 strictly new vs print) cover secret Anglo-Dutch peace channels through Doolman (`1653-03-17b`, `04-07`, `04-14`), Beverningk's report of Cromwell being offered either the crown or a perpetual dictatorship and Spain's offer to Parliament to break with the Republic (`1653-07-22`), Polish alliance talks (`1653-11-18`, `1654-03-20`), naval shortages and fleet orders (`1653-08-19`, `09-02`), Vice-Admiral Hendrick Gerritsoon (`1653-03-17a`), and Nanningh Keyser's Baltic naval-stores blockade before the Elbe (`1653-01-25`, *de elue*). Contributed by Craig Vander Galien with AI agents. Craig Vander Galien checked eleven disputed signs by eye, blind, with four hidden control signs. The rest of the figures and readings were checked only by AI models (internal). All existing files in this folder by Chen-Yu Chu, Andrew Beling, Brice Dudout, and warrofua remain untouched; new files live in [supplement_2026-12-25/](supplement_2026-12-25/README.md).
+
+- **Proposed values anchored by direct glosses (`supplement_2026-12-25/key_1653_1654.tsv`):** Contemporary glosses in `inv. 2010–2012`, Boreel `1832:0027R–0030L`, Keyser `1530:0011R–0019R`, and De Witt `2:0077R` confirm `4, 5, 8, 20, 21, 32, 46, 55, 57, 58, 60` plus `285 = Ambassadeur` (4×), `289 = Resident / minister` (5×), and `190 = de Coninck van Spagnien` (1× single gloss on `1530:0019R`). Five values (`46, 58, 60, 289, 190`) were added from contemporary glosses after the bare `inv. 2` passages were seen (`46, 58, 60` were already in Fruin 1906 p. 72).
+- **Counts across the 13 letters (`133/156`, 85.3%):** Five complete (`100%`): `1653-01-25` (Nanningh Keyser, `2/2`, corroborated bare on `1.01.02 inv. 8464:0200R`), `1653-03-17b` (`7/7`), `1653-08-19` (`3/3`), `1653-11-18` (`8/8`, 3 strictly new), `1653-03-17a` (`12/12`, lifted from `10/12` after blind eye check confirmed `w08` ends in `33` and `w10` has `26`). Eight partial: `1654-03-20` (`12/13`, `133` open), `1653-04-14` (`24/28`), `1653-04-07` (`27/32`, `w25 = rhitmr` confirmed uncancelled by blind eye check), `1653-03-31` (`5/6`, `inv. 2:0094R–0095R`), `1653-02-16` (`4/5`), `1653-09-02` (`13/17`, open `321–334`), `1653-03-24` (`4/6`), and `1653-07-22` (`12/17`, lifted from `11/17` after blind eye check confirmed `w12` ends in `19` -> *nieuwe*).
+- **Clear-copy audit & checks:** No clear copy found in digitized `1.01.02 inv. 8464, 8478, 8474, 8472, 8483, 8484, 8487, 11890`; `3.01.04.01 inv. 1377, 2999`, `1.10.110 inv. 64–65`, and `1.01.02 inv. 12589.71, 12586.41, 12586.38, 7174–7175, 7249, 11121` not checkable online. `docs/_replay.py beuningen1653 --check` reproduces all 13 supplement letters (`0` unmarked); `docs/_validate.py beuningen1653 --write` passes (`714` read tokens).
+
 ## Prior art
 
 None found by the contributor in this repository's ledger, leads or the public issues and PRs; other Van Beuningen
@@ -152,6 +160,9 @@ not searched in the review. The letter is in no catalogue entry or lead of this 
 - 16 January 1654, alli[a]ncie: 5 is a proposed value and 8 is not in the table - blocker: no-key-material; Fruin's table (1906, p. 72), if confirmed, gives both
 - 16 Dec qualijck: the last group 32 or 82 - blocker: illegible; 59/54 settled as 54 (issue #1907)
 - The rest of inv. 2011 and the fourth run of dots on p. 277 of the edition: any further cipher beyond the three lines was not transcribed - blocker: no-key-material; the contributor claims only the passages listed
+
+- Supplement 1653 letters: 16 fold/gutter-obscured words, 1 ink blot (uogel[BLOT]ang), and 2 scribal slips (aenbiediege, rhitmr) - blocker: illegible; physically obscured in the binding gutter of 3.01.17 inv. 2, blotted, or written with an uncancelled scribal slip
+- Supplement open codes 133 (1654-03-20) and 321, 322, 323, 334 (1653-09-02) - blocker: open-codes; no contemporary gloss found (Keyser's Denmark-theater 133 = de Sont does not fit plural 'kunnen')
 
 ## Escalation
 
@@ -171,6 +182,15 @@ Source of the checks: the contributor only (issue #1206); no image was seen in t
 - 54 (16 Dec, second word) - read: 54; checked: image (issue #1907, two AI readers), print, decode; the contributor read 59. In this hand a closed bowl on 4 looks like 9 (the reporter misread 34 as 39 and 134 as 139 for that reason)
 - 32 or 82 (16 Dec, last group of the second word) - read: 32; checked: image (contributor), decode; the handwritten shape may be 82, the print has 32
 - 57 (2 Dec, line 3) - read: v (u/v); checked: image (contributor), decode; the value is a normalization of ouverture and not a settled homophone
+
+- `37` (`1653-04-07` w29, `2:0107R` L08) - read: `37` (`n` in `naeste`); checked: image, decode, transcription; Round 3 2x zoom confirmed descender of `7` matching adjacent `7,17` and `37`, correcting earlier `34` (`laeste`).
+- `48,25,26,52,35,48` (`1653-04-07` w25, `2:0107R` L05) - read: unread hole `[...]` (`rhitmr`); checked: image, decode, transcription; blind eye check by Craig Vander Galien confirmed `25` is not crossed out, so held unread as a scribal slip.
+- `33` and `26` (`1653-03-17a` w08 & w10, `2:0077L`) - read: `33` (`l` in `uiceadmirael`) and `26` (`i` in `viceadmirael`); checked: image, decode, transcription; blind eye check by Craig Vander Galien confirmed `w08` ends in `33` and `w10` has `26` (with hidden control `26` right), bringing `1653-03-17a` to `12/12`.
+- `19` (`1653-07-22` w12, `2:0284L` L18) - read: `19` (`e` in `nieuwe`); checked: image, decode, transcription; blind eye check by Craig Vander Galien confirmed the fold-edge final figure is `19`, bringing `1653-07-22` to `12/17`.
+- `18` (`1653-02-16` w02, `2:0054R`) - read: unread hole `[...]` (`aenbiediege`); checked: image, decode, transcription; 3600 px crop and internal blind check confirmed literal `18` (`e`) for `38` (`n`), held unread as scribal slip.
+- `285` (`1654-03-20` w05, `2012:0025L`) - read: `285` (`Ambassadeur`); checked: image, decode, transcription; confirmed `285:` (`sure`) by internal blind reader (`VC07`) and independently glossed across Van Beuningen (`2010:0011R`) and Boreel (`1832:0030L`).
+- `190` (`1653-07-22` w14, `2:0284L`) - read: `190` (`de Coninck van Spagnien`); checked: image, decode, transcription; single direct contemporary gloss on Keyser `1530:0019R` (flagged openly as single-gloss nomenclator).
+- `17,33,[crossed-out],56,16` (`1653-01-25` w02, Nanningh Keyser, `1531:0019R` L6–7) - read: `17, 33, 56, 16` (`elue`); checked: image, decode, transcription; `1531:0019R` has a struck-out smudge at the end of line 6 between `33,` and `56,16;`, and the parallel States General witness `1.01.02 inv. 8464:0200R` L17 writes `13,19; 17,33,56,16;` cleanly with zero smudge, confirmed by internal blind check (Gemini 4 Carbon).
 
 ## Files
 
