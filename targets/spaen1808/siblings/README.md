@@ -37,8 +37,9 @@ decipherments that we read the key from, and a table that says for every value w
 
 ## What each value rests on
 
-For each of 613 numbers, `key-provenance.tsv` gives the value, one of six classes, the evidence, and how often the
-number occurs in these thirteen letters.
+For each of the 613 numbers we used, `key-provenance.tsv` gives the value, one of six classes, the evidence, and how
+often the number occurs in these thirteen letters. They are not every number in the letters: 79 groups have no value
+at all (see "Numbers with no value" below).
 
 - **D (509):** read from a decipherment of 1808-1809. The table names the letters and words.
 - **Dc (40):** the letters are read from a decipherment, but the cut between two groups was set by the alphabetical
@@ -46,13 +47,26 @@ number occurs in these thirteen letters.
 - **Dg (29):** placed in a decipherment, but the placement is uncertain. Not counted as read.
 - **O (22):** from the alphabetical order and the sense, not from any decipherment (the ledger's grade I). Every word
   that needs one is a hole in the count in #3666.
-- **S (1):** 621 "laiss", from the sense only.
+- **S (1):** 621 "laiss", from the sense only. The value of 621 that stands is "le" (below).
 - **P (12):** stops, by the order. They carry no word.
 
-In the thirteen letters themselves, every value rests on a decipherment except two. 621 (class S) occurs once, in K21,
-where "le" (in lequel) fits as well. 422 (class P), a stop, also occurs once in K21, at a sentence break in the
-decipherment ("besoins. Il a été"), where our first alignment had marked it "(stop?) / Il" as uncertain. The 22
-class-O values and the other 11 stops do not occur in these letters at all, only in the two Van Spaen texts.
+In the thirteen letters themselves, every value rests on a decipherment except two. 621 occurs once, in K21, where
+the decipherment has "lequel" and 621 stands for its "le" (scan checked). 422 (class P), a stop, also occurs once in
+K21, at a sentence break in the decipherment ("besoins. Il a été"), where our first alignment had marked it "(stop?) /
+Il" as uncertain. The 22 class-O values and the other 11 stops do not occur in these letters at all, only in the two
+Van Spaen texts.
+
+**621 is "le", not "laiss".** "Le" is the only value a decipherment gives for 621 (K21, "lequel"). It is in
+`align/manual-values.tsv` and in `../key.tsv`. "Laiss" was our guess from the sense of the Van Spaen letter, where 621
+444 could make "laissera" (`../words.tsv` counts that place as a hole). `reading/alphabet-values.tsv` records the
+guess, and `make_package.py` lets that file's rows win, which is why `key-provenance.tsv` shows "laiss", class S. No
+decipherment supports "laiss". (Added 26 Dec, after the review of the pull request.)
+
+**Numbers with no value.** 79 of the 2,000 groups, 70 distinct numbers, have no value in `key-provenance.tsv`, nor in
+`align/manual-values.tsv`, `reading/alphabet-values.tsv` or `../key.tsv`. By letter: K21 22, No7 21, O04 14, O22 12,
+M26 3, J12 2, J24 2, O24 2, A25 1. Seven of the 79 are typed with "?". We read no value for them; where they stand,
+the text is known from the decipherment, not from the key. (The review of the pull request found these figures; we
+counted again on 26 Dec and got the same.)
 
 ## The three slips in the letter of 12 January 1808, restated
 
@@ -66,9 +80,13 @@ are our inference, and the three words are holes in the count.
   over: 744 or 747.
 - **O04's count, now settled: no groups are missing.** Its header first said 186 numbers, while the file holds 181. On
   25 Dec we re-counted scan 273/413 r row by row: 20 rows and 181 numbers, every row as in the file, and blank paper
-  below the last row. Decoded with the key, the 181 numbers run through the whole decipherment in order with no words
-  missing, and end with 1106 971 361 1120 845 = réf-roi-dis-se-ment, its last word. The 186 was a slip in the header,
-  now corrected.
+  below the last row. The 186 was a slip in the header, now corrected. Read against the decipherment, the 181 numbers
+  follow it from its first word to its last, 1106 971 361 1120 845 = réf-roi-dis-se-ment, and leave no stretch of it
+  without numbers. That cannot be checked from the key alone: 14 of the 181 have no value in these files (215, 344,
+  1221 twice, 648, 601, 915, 1054?, 586, 1182, 89, 433, 259, 897). At those places the text comes from the
+  decipherment; 1221, for example, stands both times where it has "trop". (Corrected 26 Dec: this point first said
+  "decoded with the key, the 181 numbers run through the whole decipherment in order with no words missing", which
+  these files do not support. The check itself was not recorded.)
 - **O04, one doubtful group the decipherment points to.** The last group of line 6 is typed "1032?" (1032 or 1092).
   The scan does not settle it, but the decipherment has "réproches" there, and 1174 1092 375 gives ré-proch-es at
   line 14. So 1092 is the likelier reading. The file keeps the "?" because the choice rests on the sense, not the scan.
