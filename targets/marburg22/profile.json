@@ -100,6 +100,12 @@
    "kind": "verification",
    "what": "Maintainers: key applied again by script (decode.py --check). The slip on image 216 was read next to the transcription: the coded words agree. The deleted words are left out of the text.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Independent blind transcription from the full-resolution UB Marburg scan (Image00216.jpg) by Jakub Frąckiewicz with Gemini: confirms the vowel-shift key, overall reading, both struck words and both open holes (decode.py --check reproduces 52/54 words), and flags three palaeographic refinements in NOTES.md (line 3 gbnz x̄ sp sprbch; line 9 kst = ist for kfr; line 5 currency mark).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -118,7 +124,8 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "decode.py --check: 52 of 54 words; a word that needs a mended letter, or is doubtful or open, is a hole",
   "verification": [
-   "key confirms"
+   "key confirms",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-12-24",
@@ -132,6 +139,12 @@
     "role": "new cipher with solution",
     "date": "2026-12-23",
     "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3457)"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-26",
+    "note": "Independent blind verification against full-resolution UB Marburg scan (Image00216.jpg) with three palaeographic refinements noted in NOTES.md, with Gemini"
    }
   ],
   "gaps": [],
