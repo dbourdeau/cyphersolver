@@ -1,7 +1,8 @@
 # Einsiedeln sweep (26 Dec 2026)
 
 Goal: unsolved ciphertext in Einsiedeln (Stiftsbibliothek and Klosterarchiv), oldest sources first. Claude session, model
-claude-opus-5-6. Two rows in `candidates.json`, one key lead in `key_leads.json`; merged as leads 12331 (Cod. 186) and 12332 (Cod. 298); not vetted or promoted.
+claude-opus-5-6. Two rows in `candidates.json`, one key lead in `key_leads.json`; merged as leads 12331 (Cod. 186) and 12332 (Cod. 298). Vetted
+the same day (`vetting_2026-12-26_einsiedeln`): 12331 is a catalogue entry, 12332 stays a lead.
 
 ## Rows, best first
 1. **Cod. 186 (1129), p. 313**, 10th/11th-c. addition in a Jerome codex. Meier 1899, p. 147: "varia addita sunt partim scriptura
@@ -39,7 +40,7 @@ claude-opus-5-6. Two rows in `candidates.json`, one key lead in `key_leads.json`
   346, 347; then, mostly 10th c., 17, 38, 40, 79, 121, 149, 179, 255, 298, 301, 313, 315, 322, 323, 324, 358, 362.
   Weak negative: in many books several of the ten are modern flyleaves, and the vowel cipher can pass for plain text at that size.
 - **Prior art for Cod. 186:** DECODE 0 rows for "Einsiedeln" and "Einsidlensis"; repo, catalogue and leads: none; web searches (medical catalogues, Tomokiyo, Lasry, HistoCrypt): nothing.
-  Not read: Beccaria 1956, Wickersheimer 1966, Pertz's Archiv 8, Bruckner *Scriptoria* V.
+  Beccaria 1956 (inside search) and the CEMLM handlist: not listed. Not read: Wickersheimer 1966, Pertz's Archiv 8, Bruckner *Scriptoria* V.
 
 ## Routes
 - e-codices IIIF works by script (`metadata/iiif/sbe-NNNN/manifest.json`). Keep to about two books per call.
