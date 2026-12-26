@@ -85,6 +85,8 @@ A second test, on three pages without clear copy at hand, did not pass. Those pa
 
 With larger images, N° 8, 32, 40 and 54 were then compared with their clear copies: 1,049 of 1,134 sure values of v5 fall in place (at most 0.25 for permuted tables). The 57 values proposed from the first page passed a test on the other pages, 25 of 33 occurrences in place. The dispatches stay decoded, not read: their text is the clear copy of the time. See `spaen1804/full/NOTES.md`.
 
+The last four cipher pages complete these dispatches (2,395 groups). The 199 sure values added from the earlier pages passed a test on them: 44 of 51 occurrences in place, at most 6 for permuted values. See `spaen1804/complete/NOTES.md`.
+
 ## Maintainer review (8 Dec 2026, round 24)
 
 - The 19 RFC 3161 tokens were re-read (status granted, times as stated; chain not verified); test 4 was replayed with the frozen script and files and gives the stamped figures (coverage 0.4128, runs 22/24, control q99 0.3462); the counts of `key.tsv` and the eleven-page share (626 of 1 213 groups) were re-measured with `decode_key.py`. inv. 241 is not in the local DECODE list (`research/nationaal_archief/decode_dutch.json`).

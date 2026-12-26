@@ -2,6 +2,8 @@
 
 Status: in progress. The four dispatches are **decoded, not read**. Their text was already known: the ministry's clear copy of the time lies beside each one. Made by Claude Opus 5.6 agents for Brice Dudout, 26 December 2026; no person has checked it.
 
+**Update, same day: `../complete/NOTES.md`.** The three missing views were found where expected, the dispatches are whole, and the 199 sure values added here passed a test on the new pages (44 of 51 occurrences in place).
+
 **Result.** The 57 values proposed from one page of N° 8 passed the test on the other pages: 25 of their 33 occurrences fall at their place in the clear copies; the best of 200 permutations has 10.
 Only 20 of the 57 codes occur on those pages, so 37 remain untested. Fourteen of the 57 codes are not on the page they came from: they were misread on the small image, and should not be used.
 
