@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "hiroshima1877",
+ "title": "Hiroshima to the Ministry of the Army, 16 December 1877: a partly enciphered telegram in Army kana table no. 1, with its decryption written beside the signs",
+ "documents": [
+  {
+   "id": "jacar-c09084923400",
+   "read": "read in part",
+   "shelfmark": "JACAR C09084923400 (NIDS, Ministry of Defense), 陸軍省-西南戦役第３旅団-M10-11-403, frame 0963",
+   "date": "16 Dec 1877, 12.25 pm (on the form)",
+   "year": 1877,
+   "country": "Japan",
+   "route": "Major Kawamura (Hiroshima) -> Captain Hiraga, Hiroshima garrison staff, at the Ministry of the Army",
+   "places": {
+    "from": "Hiroshima",
+    "to": "Tokyo (Ministry of the Army)"
+   },
+   "language": "Japanese",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "contemporary decryption in small kana beside each enciphered sign, on the same form"
+   },
+   "length": {
+    "tokens": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "JACAR PDF, 3310 x 4680 px bitonal page image; two copies by models, the second blind",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Army kana substitution table no. 1 of 1877 (隠語表 第一号), named in the clear header; 23 enciphered signs followed by 46 kana in clear",
+  "symbol_kind": "letters",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decryption of the 23 signs written beside them on the form by a hand of the time. No later reading found in this repository, on Cryptiana (meijiarmy.htm, opened 26 Dec 2026) or by one Japanese web search. Nagata 1989, the National Diet Library and DECODE were not checked.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "human_role": "Brice Dudout chose the target and set the rules; Claude agents copied the signs, ran the test and wrote the reading. No human has checked the signs or the Japanese.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic): first copy, test, reading",
+   "Claude Sonnet (Anthropic): blind second copy of the signs and gloss",
+   "Claude Opus (Anthropic): blind second reading of the kana"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Signs and small kana copied from the page image before any table was applied; a second model copied both blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "All 22 tables compared with the gloss, one run on hashed files. Table 1, the one the header names, agrees on 18 of 23 signs of the blind copy (22 of 23 of the first copy); no other table on more than 1; best of 5,000 random alphabets 9 (10). p = 0.0002; the bar was 0.01.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Table output and clear text divided into words; 7 of 9 enciphered words sure. Another model, given the raw kana, made the same division.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Cryptiana meijiarmy.htm does not cite this record. One Japanese web search found no text of it.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "Archive table applied, no key fitted. Agreement with the gloss on the form was tested separately: verification/."
+  },
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read with known key",
+  "key_evidence": "The clear header names table 1; the table output agrees with the contemporary gloss on 22 of 23 signs (18 of 23 on the blind copy).",
+  "method_basis": "The Army's 1877 kana table no. 1 (JACAR C09084568800; rule published by S. Tomokiyo) applied to the copied signs, checked against the decryption on the form.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.778,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Sure enciphered words only, from reading.md: 7/9.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "listed the telegram (issue #3966, lead 12329)",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3966"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "transcription, check of the table against the gloss, and reading, with Claude agents",
+    "date": "2026-12-26"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "describes the Army's 1877 kana tables 第一号-第二十二号 on Cryptiana",
+    "date": "2014",
+    "source": "https://cryptiana.web.fc2.com/code/meijiarmy.htm"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "jacar-c09084923400",
+    "label": "Kawamura to Hiraga, 16 Dec 1877: how to endorse ordinary merit records (table 1)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ja",
+    "state": "read in part",
+    "cipher_words": 9,
+    "holes": 2,
+    "read_share": 0.778,
+    "summary": "Hiroshima asks how to word the endorsement on the merit records of captains who were not wounded and did nothing exceptional, and wants an urgent reply."
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "負傷 (wounded)",
+    "blocker": "workable",
+    "detail": "kana certain, word chosen from context"
+   },
+   {
+    "item": "勲功 (merit)",
+    "blocker": "workable",
+    "detail": "the table gives ク; the small kana beside it looks like リ or a ク without its top bar"
+   }
+  ]
+ }
+}
