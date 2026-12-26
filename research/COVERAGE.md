@@ -590,3 +590,13 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 
 - **Swept:** cipher terms in Archives et manuscrits (0 hits); Copte 102, 132 (1), 151, 155, 156, 161 (6), 161 (9), 162, 163, 164 and 166 viewed whole at contact-sheet size; the colophons of 129 (12) f. 42, 131 (7) f. 35v and 132 (1) enlarged. **No cipher, 0 candidates.** Weak negative: the usual Coptic cipher uses ordinary Coptic letters and can pass for plain text at that size. The magic words of PGM IV (Suppl. grec 574) and the other PGM were tested against that cipher: nothing above chance (`magic_words_test.py`).
 - **Still unswept:** Copte 165 (II) and 174.82 (unpublished magical papyri, not digitised), Copte 133 and 161 (1) (mostly unviewed), 129, 130 and 131 beyond the leaves above, the bound books; Doresse, Wisse 1979 and Delattre 2023 (lists of Coptic cryptograms, not accessible online).
+
+## BnF Hebrew manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_hebrew`)
+
+- **Swept at catalogue level:** Hébreu and Samaritain, through Zotenberg 1866 (full text, two scans) and 60-odd terms in Archives et manuscrits. **0 candidates.** The only running cipher named is Hébreu 881, 882 and 1294 (c. 1600), already `targets/hebreu881-882`; the "alphabet crypté" of Hébreu 603 ff. 124-126 is seven angel seals (images seen).
+- **Still unswept:** paging (openapi.bnf.fr gave HTTP 429 after about 25 images): Hébreu 633, 632, 326, 763, 394, 851, 1165, 1456 first, then colophons and flyleaves of the dated volumes; Hebrew-language terms. `bnf_am.py` drops hits grouped under one heading, so the 30 Nov Oriental sweep may have gaps.
+
+## BnF Latin manuscripts, 10th to 13th century (25 Dec 2026, `sweep_2026-12-25_bnf_latin_pilot`)
+
+- **Sampled:** 50 digitised books, first and last leaves (481 page images), and the head and foot margins of NAL 239 and Latin 2987 throughout. **No new cipher.** 2 rows, both from the BnF catalogue: Latin 2335 f. 106r (vowel cipher, read here) and Latin 2819 f. 84v (30 red letters, unread).
+- **Still unswept:** the other books of the period, and the inner pages of these. Paging them is not recommended on this result; the catalogue's own cryptography entries are the better route.

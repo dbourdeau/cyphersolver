@@ -2,8 +2,10 @@
 
 Status: finished (key recovered from the clear copy beside it; 69 of 73 signs, the rest on damaged parchment; write-up `docs/coislin126.html`)
 
-Paris, BnF, Coislin 126 (Gallica `btv1b10038025d`, view 173), lower margin. The book (Sayings of the Fathers) is catalogued as 11th century.
-The note is a later addition or a contemporary one: nobody has dated the hand, so the 11th century is only the earliest date.
+Paris, BnF, Coislin 126 (Gallica `btv1b10038025d`, view 173), lower margin. The book (Sayings of the Fathers) is catalogued as 11th century;
+Pinakes (diktyon 49270) gives "10-11" for most of its texts and "11" for others, and Wortley (De monacho superbo: BHG 1450x, *Florilegium*) lists it as 10th-11th century.
+The note is a later addition or a contemporary one: no published dating of the hand was found, so the date of the book is only the earliest date.
+Not opened: Guy 1984, pp. 16-41 (detailed description of the book according to Pinakes), Olivier 2011, p. 64.
 Devreesse's catalogue (1945) lists "F. 86 invocation à la Vierge" and "f. 86 quelques lignes qui semblent des cryptogrammes" (a few lines
 that look like cryptograms). Found in the sweep `research/sweep_2026-12-25_bnf_greek/`.
 
@@ -67,7 +69,7 @@ read. The project's harvest of DECODE has no record with this shelfmark. One web
 
 ## Escalation
 
-- [x] siblings: f. 86r is the only leaf the catalogue marks; the other clear invocation, f. 192v, was not opened.
+- [x] siblings: f. 86r is the only leaf the catalogue marks; the other clear invocation, "f. 192v, to St Michael in favour of the emperor", is not on f. 192v (view 387; the numbers 191-194 are legible on views 384-390).
 - [x] clear-pages: the clear copy stands between the two blocks and gave the key.
 - [x] known-keys: the numeral cipher fits the left block and not the right; the keys of Grec 1038 and 2228 do not fit.
 - [x] print: Devreesse, Pinakes, one web search: no reading.
