@@ -258,3 +258,21 @@ from the volume's glossed dispatches, the decode, readings and translations. The
 of other Sperling dispatches in the volume are the plaintext the key rests on.
 Brice Dudout (with AI agents, issue #2518): found the second page of 5704 (00362L), transcribed it and decoded it with
 Kvant's key unchanged.
+
+## 25 Dec 2026: a fourth letter, 22 August 1677 (R0003390 00008R-00009R), key unchanged
+
+Images saved by hand from the Riksarkivet site by Andrew Beling; none is filed here. Work by AI agents (Claude Opus) for Andrew
+Beling (ajbeling). Two transcriptions were made without sight of each other or of any decode; differences were settled by the shape
+of the figures, and the settled text and the key were hashed before the key was applied. Another agent then divided and counted the
+words again from the numbers, the key and the images, without seeing our count; we took over its word division. No person has checked
+the numbers.
+
+| letter | leaves read | groups | cipher words | key alone | + chancery's words | other copy |
+|---|---|---|---|---|---|---|
+| 22 August 1677 | R0003390 00008R-00009R | 397 | 71 | 63 | 71 | none seen |
+
+- The chancery wrote the words above the numbers on both pages, so this is not a first reading.
+- **What it says:** Sperling sends a list of the artillery and of the horses needed to move it. The citizens can raise hardly six or
+  eight pairs of horses; what came in from the country went to the dismounted troopers; next to nothing has reached the magazine.
+- **Where the key fails:** underd (E); hästar (63 120 126 51 27 93); illa (106 73 97 54); är (83 93); åtta (103 73 51 27); deel (28 62 71 97); erkleckeligt (62 84 48 97 80 104 39 89 64 115 29 42); ännu (103 40 58 94). All are slips of the
+  writer but the first, a sign like a capital E where the chancery has "underd:" (*underdånig*, most humble).
