@@ -90,3 +90,55 @@ groups for the codes. The 17 ADFGX messages are written out with background in `
 | 48 | 3469 | 29 September 1918 | [NARA, RG 59, M336, roll 59, frame 0688, September 29, 1918](https://www.ww1ciphers.com/message/nara-rg59-m336-r59-0688-19180929-unidentified) | 10 codegroups Unidentified – 5-letter |
 | 49 | 3156 | 13 June 1917 | [NARA, RG 242, T1022, roll 1249, frames 0512–0513, June 13, 1917](https://www.ww1ciphers.com/message/nara-rg242-t1022-r1249-0512-afb) | 25 letter groups AFB γg |
 | 50 | 3610 | 11 April 1917 | [NARA, RG 165, M1024, roll 183, frame 0982, April 11, 1917](https://www.ww1ciphers.com/message/nara-rg165-m1024-r183-0982-unidentified) | 10 codegroups War Dept. 1915 book groups |
+
+# Second batch (24 Dec 2026)
+
+Copied after George Lasry lifted the limit of 50. Same terms, same checks. 3101 and 3103 were left out: his pages call them not solvable.
+
+## ADFGX and ADFGVX, 1918 (3)
+
+| # | cat. | date | message | size |
+|---|---|---|---|---|
+| 51 | 3100 | 26 October 1918 | [Childs, October 26, 1918 (POT v NKJ, p. 73 A)](https://www.ww1ciphers.com/message/childs-ef-p73a-adfgvx) | 36 groups |
+| 52 | 3102 | 9 November 1918 | [Childs, November 9, 1918 (p. 170 A)](https://www.ww1ciphers.com/message/childs-ef-p170a-adfgvx) | 22 groups |
+| 53 | 3104 | 15 November 1918 | [Childs, November 15, 1918 (PZU v CM, p. 198 D)](https://www.ww1ciphers.com/message/childs-ef-p198d-adfgvx) | 33 groups |
+
+## ÜBCHI double transposition, Western Front 1915 (6)
+
+| # | cat. | date | message | size |
+|---|---|---|---|---|
+| 54 | 3122 | 9 January 1915 | [SHD 1K686, January 9, 1915 (NZ v CF, 1855)](https://www.ww1ciphers.com/message/shd-1k686-134-19150109-nz-v-cf-1855-double-transposition) | 39 letters in 8 groups |
+| 55 | 3128 | 3 March 1915 | [SHD 1K686, March 3, 1915 (1740)](https://www.ww1ciphers.com/message/shd-1k686-134-19150303-1740-double-transposition) | 92 letters in 19 groups |
+| 56 | 3130 | 4 March 1915 | [SHD 1K686, March 4, 1915 (WS v BF, 1605)](https://www.ww1ciphers.com/message/shd-1k686-134-19150304-ws-v-bf-1605-double-transposition) | 87 letters in 18 groups |
+| 57 | 3132 | 6 March 1915 | [SHD 1K686, March 6, 1915 (HR v HU, 1530)](https://www.ww1ciphers.com/message/shd-1k686-134-19150306-hr-v-hu-1530-double-transposition) | 40 letters in 8 groups |
+| 58 | 3139 | 20 March 1915 | [SHD 1K686, March 20, 1915 (SA v SD, 0230)](https://www.ww1ciphers.com/message/shd-1k686-134-19150320-sa-v-sd-0230-double-transposition) | 75 letters in 15 groups |
+| 59 | 3140 | 3 June 1915 | [SHD 1K686, June 3, 1915 (WV WS v BF, 1045)](https://www.ww1ciphers.com/message/shd-1k686-134-19150603-wv-ws-v-bf-1045-double-transposition) | 106 letters in 22 groups |
+
+## Other German Army ciphers (ALACHI, ABC) (1)
+
+| # | cat. | date | message | size |
+|---|---|---|---|---|
+| 60 | 3098 | 4 March 1915 | [SHD 1K686, March 4, 1915 (HU v HR, 1045)](https://www.ww1ciphers.com/message/shd-1k686-134-19150304-hu-v-hr-1045-abc) | 43 letters in 9 groups |
+
+## Bulgarian legations, Berlin and Kiev, 1918 (10)
+
+| # | cat. | date | message | size |
+|---|---|---|---|---|
+| 61 | 4096 | 14 May 1918 | [PAAA RZ 201/20273, A 20528, May 14, 1918](https://www.ww1ciphers.com/message/paaa-rz201-20273-a20528-kiew-bulgarian) | 189 codegroups |
+| 62 | 4097 | 15 May 1918 | [PAAA RZ 201/20273, A 20562, May 15, 1918](https://www.ww1ciphers.com/message/paaa-rz201-20273-a20562-kiew-bulgarian) | 26 codegroups |
+| 63 | 4098 | 22 May 1918 | [PAAA RZ 201/20273, A 21602, May 22, 1918](https://www.ww1ciphers.com/message/paaa-rz201-20273-a21602-kiew-bulgarian) | 24 codegroups |
+| 64 | 4099 | 31 May 1918 | [PAAA RZ 201/20273, A 22933, May 31, 1918](https://www.ww1ciphers.com/message/paaa-rz201-20273-a22933-kiew-bulgarian) | 26 codegroups |
+| 65 | 4100 | 19 July 1918 | [PAAA RZ 201/20275, A 30686, July 19, 1918](https://www.ww1ciphers.com/message/paaa-rz201-20275-a30686-kiew-bulgarian) | 21 codegroups |
+| 66 | 4101 | 16 May 1918 | [PAAA RZ 201/20273, image 22, May 16, 1918](https://www.ww1ciphers.com/message/paaa-rz201-20273-img022-sofia-bulgarian) | 8 codegroups |
+| 67 | 4102 | 25 May 1918 | [PAAA RZ 201/20273, images 81–82, May 25, 1918](https://www.ww1ciphers.com/message/paaa-rz201-20273-img081-sofia-bulgarian) | 175 codegroups |
+| 68 | 10792 | 9 October 1918 | [PAAA RZ 201/14384, A 42601, telegram No. 509, October 1918](https://www.ww1ciphers.com/message/paaa-rz201-14384-img017-509-bulgarian) | 95 codegroups |
+| 69 | 10793 | 9 October 1918 | [PAAA RZ 201/14384, A 42601, telegram No. 511, October 1918](https://www.ww1ciphers.com/message/paaa-rz201-14384-img018-511-bulgarian) | 113 codegroups |
+| 70 | 4103 | 5 November 1918 | [PAAA RZ 201/20278, A 47221, November 5, 1918](https://www.ww1ciphers.com/message/paaa-rz201-20278-a47221-sofia-bulgarian) | 46 codegroups |
+
+## Apostolic Delegate, Constantinople, 1917 (3)
+
+| # | cat. | date | message | size |
+|---|---|---|---|---|
+| 71 | 4106 | 2 March 1917 | [PAAA RZ 201/20262, images 163–164, March 2, 1917](https://www.ww1ciphers.com/message/paaa-rz201-20262-img163-vatican) | 103 codegroups |
+| 72 | 4107 | 5 March 1917 | [PAAA RZ 201/20262, image 171, March 5, 1917](https://www.ww1ciphers.com/message/paaa-rz201-20262-img171-vatican) | 27 codegroups |
+| 73 | 4108 | 21 March 1917 | [PAAA RZ 201/20263, images 39 and 41, March 21, 1917](https://www.ww1ciphers.com/message/paaa-rz201-20263-img039-vatican) | 120 codegroups |
