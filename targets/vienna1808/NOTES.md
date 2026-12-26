@@ -146,11 +146,14 @@ Notes on the table:
 - **109+ has no value in the key.** No 27 and No 62 write weinig as 837v 109# 715+, and the key reads 109# as "in".
 - **Groups outside the slip's span:** 8 groups stand before "zeker" and must also hold "Ik heb vrij"; 9 stand after
   "weinig".
-- **What the table does not cover.** The key gives a value to 19 of No 48's 155 groups (`decryption.txt`). The table
-  holds the nine groups that the reading session placed in the slip. The other ten were not compared with the slip in
-  what that session recorded: 57: ambr, 73# wordt, 564v voor-, 240v stel, 800+ -ing- (twice), 831+ en, 351v en,
-  108# en, 22+ meer-. With the slip not typed here, they are not checked.
+- **What the table does not cover.** The key gives a value to 19 of No 48's 155 groups (`decryption.txt`). Nine of
+  them are in the table, placed in the slip by the reading session; the table's tenth group, 109+, has no value. The
+  other ten were not compared with the slip in what that session recorded: 57: ambr, 73# wordt, 564v voor-, 240v stel,
+  800+ -ing- (twice), 831+ en, 351v en, 108# en, 22+ meer-. With the slip not typed here, they are not checked.
 - **The key is unchanged.** No 48 was not used to build it, and it was not changed after No 48 was typed.
+- **How it is counted.** Until the slip is typed and lined up, No 48 is not counted as a reading. In `profile.json`
+  the document is "read in part" and its text entry "decoded, not read". The share of words read is counted on the
+  four typed letters only.
 
 ## Files
 
@@ -308,8 +311,8 @@ the No 48 marks noted below.
   Not transcribed or aligned. By the hold-out, each would share about 15 percent of its groups with the key and add
   values of its own.
 - Inv. 249 No 48's decipherment (the Dutch slip on 192R, 84 words) - blocker: workable. Not typed here. Its cipher
-  (155 groups, typed) is lined up with the slip only at the nine groups in "No 48". Ten more groups with key values
-  were not compared with the slip.
+  (155 groups, typed) is lined up with the slip only at the eight words in the table in "No 48" (nine groups with key
+  values). Ten more groups with key values were not compared with the slip.
 - Groups the clerk did not render at the edges of the letters - blocker: open-codes. What they hold is open.
 - The 46 class-S values rest on one place each, and the 9 class-X- values clash at least once - blocker: workable.
   More letters would test them.
