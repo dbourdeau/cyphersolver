@@ -941,6 +941,7 @@ Add a rule or an `OVERRIDE` entry in `_index.py` for these.
 | [`gotha_a2758/`](gotha_a2758/) | &mdash; | Gotha, Ms. orient. A 2758, f. 120v: tree-script page |
 | [`greenhow_shuters_hill_1861/`](greenhow_shuters_hill_1861/) | &mdash; | Rose Greenhow’s message accompanying a map of Shuter’s Hill, 16 August 1861 |
 | [`issue2460_sastago193_r10176/`](issue2460_sastago193_r10176/) | &mdash; | DECODE R10176 (ACA Sástago 193, lío B, nº 79/71): working notes from issue #2460 |
+| [`japan1900_consul_crib/`](japan1900_consul_crib/) | &mdash; | Japanese legation, Peking 1900: no telegram to the consul in Tientsin matched with a clear copy sent to Tokyo |
 | [`japan1900_nishi_values/`](japan1900_nishi_values/) | &mdash; | Japanese legation, Peking 1900: telegram No. 44 matched with its clear copy, and 29 more values for George Lasry's code |
 | [`magdeburg1647/`](magdeburg1647/) | &mdash; |  |
 | [`molina1809/`](molina1809/) | &mdash; | The Molina musical cipher, 1809 |
