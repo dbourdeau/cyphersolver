@@ -64,6 +64,31 @@ The clear extract of the letter has an empty space after "ende dat wy met" (scan
 
 The key, unchanged, reads nine more pieces of the embassy (inv. 8563 and 8564, December 1671 to November 1672), all already known in clear at the time: 517 of 685 test words found in the clear copies, 9 at most with 400 shuffled keys. 28 word codes were added to `key.tsv` from those clear copies. See `addition_2026-12-24/NOTES.md` (Brice Dudout, 24 Dec 2026).
 
+## Six more pieces with the decipherment of the time, 26 December 2026
+
+Contributed by ajbeling with AI agents; files in `addition_2026-12-26/`. **This is a confirmed transcription and 29 added code values, not a new solution.** All six pieces were deciphered at the time, with the words written above or beside the numbers.
+
+| Piece | Where | Cipher words | Whole from the published key, figures as written |
+|---|---|---:|---:|
+| States General, secret resolution sent to Amerongen at Cologne, 19 October 1671 | 1.01.02 inv. 8558 scan 158 | 73 | 62 (84.9%) |
+| States General to Amerongen, The Hague, 5 November 1671: letter and resolution on help for the city of Cologne | 1.01.02 inv. 8558 scans 181-185 | 375 | 316 (84.3%) |
+| Amerongen to H. Fagel, Berlin, 28/29 February 1672 | inv. 8563 scans 350-351 | 42 | 41 (97.6%) |
+| Amerongen to H. Fagel, Halberstadt, 8 September 1672 | inv. 8564 scans 85-86 | 71 | 55 (77.5%) |
+| Vrijbergen to the ambassadors at Cologne, Brussels, 9 November 1673 | inv. 8567 scans 611-612 | 26 | 21 (80.8%) |
+| Vrijbergen to the same, 20 November 1673 | inv. 8567 scan 671 | 23 | 21 (91.3%) |
+| Together | | 610 | 516 (84.6%) |
+
+- **The text of 5 November 1671 is also in clear**, in two registers whose pages we opened: the secret resolutions, inv. 4570 scans 208 right to 210 left (ff. 171-173), have the resolution and the letter; inv. 3916 scans 59 right to 61 left is the draft of the resolution, with its last changes in the margin. Every one of the 375 words is known from the gloss or from these. The published key alone gives 316; the other 59 are 28 words with one of 14 codes that the key lacked and 31 words with a wrong, lost or run-together figure.
+- **So is the resolution of 19 October 1671**: inv. 4570 scan 190 right (f. 153, page opened) and inv. 3916 scan 20 (seen only in the archive's machine text). It needs no new code. In 11 of its 73 words the figures as written give something else; three times a 13, which is t in table 39, stands for t under table 37.
+- **In the letter of 8 September 1672** the 16 other words are 12 with one of nine codes that the key lacked or 303, and 4 with a figure cut by the gutter (*advis*, *diversie*, *soude*) or written over (*getracteert*).
+- **29 codes added** to `key.tsv`, each from a gloss of the time: 14 from the text of 5 November 1671 and 15 from the four letters (`codes.tsv` names the place). The added codes are not used in the counts above. 303, *princen* in 1673, is *Prince* (van Anhalt) in 1672.
+- **Glosses and registers differ in places.** The clerk wrote *Stadt* over numbers that spell *staet*, and both registers have *vanden Staet*; he wrote *concerteren* where numbers and registers have *concipieren*. 54, published as *Staten Generael*, is glossed *Haer Ho: Mo:* here, the same body.
+- **One gloss is unclear**, that of 296; inv. 4570 has *Extra-ordinaris Envoyé* at the place and inv. 3916 *Extr: Envoyé*.
+- The four letters and the resolution of 19 October were copied twice, the second time without sight of the first copy or the key. In the letter of 8 September the copies differed only in figures cut by the gutter and in the one written over; in the resolution they agreed on all figures but one that the first copy had doubled. The text of 5 November 1671 was also copied twice: all 155 lines with numbers, the second time without the first copy, the key or the reading (40 lines by one agent, 115 by another from crops with the gloss lines left out). In those 115 lines the copies differed in four places: two figures cut by the gutter, which stay lost, one figure at the edge of a cancelled passage, and "309", written as one group for 30 9 *bij* and now not counted as read. No person has checked the images.
+- `python3 targets/fagel1673/addition_2026-12-26/decode.py` rebuilds the decode and the counts.
+
+**What they say.** In October 1671 the States General ask Amerongen to arrange in secret, through friends in Cologne, that the city should ask them for more Dutch troops. In November they resolve to help the city of Cologne if the Elector attacks it unlawfully, together with the Emperor and Spain, ask Sweden to join, and plan a flying army near Meppel. Amerongen reports that the ministers in Berlin quarrel, one French and the other Dutch in feeling; in September 1672 he passes on an offer, made to the Prince of Anhalt in Vienna, that thirty thousand men in Poitou would rise against the French government if Brandenburg came to the frontier with an army. Vrijbergen reports on the treaty with Denmark, Brandenburg and Lunenburg, and that Spain has not yet ratified its own; then on the English terms for a separate peace.
+
 ## Prior art, 23 December 2026
 
 - This repository, its issues and pull requests: nothing on inv. 8564 or on Amerongen in 1672-1673. `research/sweep_2026-11-11_dutch_oai/na_hits.jsonl` has no line for inv. 8564.
@@ -75,6 +100,12 @@ Photographs: Nationaal Archief, public domain. No image is copied here.
 
 ## Remaining gaps
 
-- 6 slips of the clerk - blocker: needs-physical-access; the clear copy shows what was meant.
-- 8 words with a doubtful number - blocker: workable; a person could compare them with the images.
+- 6 slips of the clerk in the pieces of 1673 - blocker: needs-physical-access; the clear copy shows what was meant.
+- 1 word with a figure written over: *comen* (scan 813 left, 26 or 28) - blocker: illegible; the clear copy has *comen*. The seven other words with a doubtful number were looked at again on the scans on 26 December 2026 by an AI agent who knew the key: *groot*, *geelogneert*, *geabandonneert*, *strecken*, *des*, *consenteren* and *hoochstgem* have the numbers of `transcription.txt`. The count above still leaves all eight out; with the seven it would be 154 of 190.
 - Letters w, x, z in table 38 and z in tables 33 and 43 - blocker: no-key-material; not used here.
+- Text of 5 November 1671: 31 words with a wrong, lost or run-together figure (list in `addition_2026-12-26/count_output.txt`) - blocker: illegible; the clerk's slips and worn places; gloss and registers show what was meant.
+- Resolution of 19 October 1671, 11 words, and letter of 8 September 1672, 4 words, of the same kind - blocker: illegible; gloss, and for the resolution the register, show what was meant.
+- Text of 5 November 1671: the gloss of 296 - blocker: illegible; the registers have *Extra-ordinaris Envoyé*, a second gloss would confirm it.
+- Codes that rest on one gloss: 63, 92, 108, 123, 141, 152, 180, 296, 301, 323, 326, 327, 338, 351, 354, 372, 388, 421 - blocker: no-key-material; another glossed letter would confirm them. The archive's machine text of inv. 8558, 8563, 8564 and 8567 was searched for lines of numbers on 26 December 2026: no other page in this cipher, except second copies. The leaves were not looked at one by one.
+
+The other glossed cipher in inv. 8564 named on 24 December (scans 191, 670-671 and 686-688) is not in this cipher. These are letters of Amerongen to the Prince of Orange in the letter rule of `crommon1672`; see `targets/crommon1672/addition_2026-12-26/`.
