@@ -1,4 +1,4 @@
-# Russian Legation, Peking 1900: figure code 1, tests with three texts (26 December 2026)
+# Russian Legation, Peking 1900: figure code 1, tests with four printed or known texts (26 December 2026)
 
 **Not read. No codegroup value is proposed.** Lead: "Russian Legation Peking, May-June 1900, figure code" (PAAA RZ 201/18497). A record of what was tried, so that it is not repeated.
 
@@ -23,6 +23,7 @@ Each unit covers one to eleven signs of the text, in order, with nothing skipped
 | 686 and 705 with their printed texts | passed: -2366.5 against -2387.0 for the best of 200 shuffles, p = 0.005 |
 | 663 with the joint telegram | **failed**: p = 0.18 against 200 shuffles, 0.049 against 60 other Russian texts (threshold 0.005) |
 | the same without its opening words | **failed**: p = 0.15 |
+| [673](https://www.ww1ciphers.com/message/paaa-rz201-18497-img673) with the joint telegram (second round) | **failed**: p = 0.46 |
 | key from 686 alone, tried on 705 | **failed**: 5 of 16 shared units agree; best of 200 shuffled keys 7; p = 0.20 |
 
 - The first line supports George Lasry's identification of the two texts by a separate route: the order of the units.
@@ -30,9 +31,22 @@ Each unit covers one to eleven signs of the text, in order, with nothing skipped
 - **A warning:** single alignments look convincing (*ение*, *что*, *не*), because the method prefers word limits. They change from one search to the next.
 - For 663 the length fits (3.0 letters a unit, as in the other two), and nothing else does. In simulations the test found the right text in 18 to 20 cases of 20, with up to 10% of the words replaced. The telegram to St Petersburg may still carry the request in other words.
 
+## Second round: a fourth text and three more telegrams
+
+*Krasny Arkhiv* 14 also prints, as no. 5 (p. 12), a telegram of Giers of 14 (27) May: 897 letters, so about 300 units at the rate of the two matched telegrams. The rule was fixed before the pages were opened: a telegram is kept only if its length is within 20% of the forecast.
+
+| Telegram | Units | Tried for | Outcome |
+|---|---|---|---|
+| [image 620](https://www.ww1ciphers.com/message/paaa-rz201-18497-img620), 28 May | 35 | no. 5, about 300 expected | ruled out by length |
+| [image 621](https://www.ww1ciphers.com/message/paaa-rz201-18497-img621), 28 May | not opened | no. 5 | addressed to the Consul in Tientsin: figure code 2, by George Lasry's division |
+| [image 656](https://www.ww1ciphers.com/message/paaa-rz201-18497-img656), 4 June | 270 | joint telegram, about 122 expected | ruled out by length |
+| [image 673](https://www.ww1ciphers.com/message/paaa-rz201-18497-img673), 4 June | 123 | joint telegram, about 122 expected | length fits, alignment failed: p = 0.46 |
+
+No telegram was found for no. 5. The volume begins on 28 May, the day after its date.
+
 ## What would help
 
-A third exact text in this code. *Krasny Arkhiv* mentions a telegram of Giers of 23 May (5 June) without printing it; the Russian foreign ministry archive was not consulted.
+The exact text of one more telegram in this code that is in the volume. *Krasny Arkhiv* mentions a telegram of Giers of 23 May (5 June) without printing it; the Russian foreign ministry archive was not consulted.
 
 ## The Russo-Chinese Bank's commercial code
 
