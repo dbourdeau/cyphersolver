@@ -70,8 +70,47 @@ Codes where the reading emends the code's character stay holes even where both r
 | 0152b | 25 | 23 | 0.920 | read |
 | 0160a | 40 | 35 | 0.875 | read in part |
 
+## Letter sheet read by one person (27 Dec 2026)
+
+**Sheet 230 v3** (34 questions, 10 of them controls; valid at 9 controls right). Reader: Brice Dudout, who had already seen an
+earlier version of the sheet and is not an independent reader on these cells. Controls 9 of 10: the missed one is a q
+(0091a `toqo`) that he answered g. So one of the two q controls failed, in the direction q to g; the three g controls were right.
+
+The example letters and the frames of the sheets were chosen by an AI agent that knew the expected letters. Rules, keys and
+answers are in `sheets-2026-12-27/`; the order "rule first, answers after" rests on our own record.
+
+Rule: a doubtful code becomes sure only if every letter asked for it gets the transcription's letter and `reading.md` takes the
+code's own character. Nothing is downgraded.
+
+- Up: 0131b #9 `qexu` 當 and 0145 #9 `dalo` 千. **2 codes become sure.** On 26 December both model readers read these two codes
+  otherwise (`gexu`, `dala`).
+- 0160a #36 `toqo`: the letter q is confirmed, but `reading.md` shows 懸, the character of the older letters `taqo`, and not the
+  code's own 急. By the letter of the rule the code stays doubtful. 應急需 ("to meet urgent needs") makes sense; if the reading is
+  changed the code could be counted, 238 of 266, with no change of class.
+- Not confirmed, nothing changed: 0091a #12, 0115b #23, #24, #29, #40, #50, 0144a #4, 0145 #47, 0160a #15.
+
+Where the answer differs, the other letter gives these characters (proposed, not applied): 0091a #12 `jeko` 欲, which is what the
+reading already takes; 0115b #23 `qeqo` 用, #24 `dugu` 但, #29 `sugu` 逝, #40 `baru` 已; 0144a #4 `cicu` 吹; 0145 #47 `nicu` 腥;
+0160a #15 `huze` 捍. Both model readers of 26 December gave the same letters for 0091a #12, 0115b #24, #29, #40 and 0145 #47.
+
+**Count: 235 -> 237 of 266 codes sure (89.1 %).** The class stays read in part.
+
+| telegram | codes | sure | share | state |
+|---|---|---|---|---|
+| 0091a | 20 | 18 | 0.900 | read (floor, 2 holes) |
+| 0095a | 20 | 18 | 0.900 | read (floor, 2 holes) |
+| 0115b | 55 | 44 | 0.800 | read in part |
+| 0130b | 24 | 24 | 1.000 | read |
+| 0131b | 20 | 19 | 0.950 | read |
+| 0144a | 15 | 12 | 0.800 | read in part |
+| 0145 | 47 | 44 | 0.936 | read in part |
+| 0152b | 25 | 23 | 0.920 | read (floor, 2 holes) |
+| 0160a | 40 | 35 | 0.875 | read in part |
+
+No `sign_check` record, because one control was missed.
+
 ## Remaining gaps
-- Issue #2185: after the second reading of 26 December, 0115b #26, #33, #36 and 0145 #41, #42 count as sure; 0144a #4 and 0160a #36 were not confirmed by both readers and stay douteux - blocker: workable
+- Issue #2185: after the second reading of 26 December, 0115b #26, #33, #36 and 0145 #41, #42 count as sure; 0144a #4 and 0160a #36 were not confirmed by both readers and stay douteux (27 December: 0160a #36 has its letters confirmed by one person, but the reading still shows 懸) - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
 
