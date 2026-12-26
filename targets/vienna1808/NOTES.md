@@ -100,7 +100,7 @@ the King of Westphalia's minister at Vienna; No 55 and No 62, the envoy's negoti
 interest payments on its loans from Dutch lenders (Hope & Co., the offers made through Voute and Feltz); No 27, the
 Austrian troops moving to the borders of West Galicia, and the confusion in the army, with war expected. No 48, from
 the first and last lines of its decipherment only: the envoy has heard, fairly surely, that a courier arrived at
-Vienna the day before, and there is little enthusiasm among the magnates for arming, still less for financial
+Vienna the day before, and there is little enthusiasm among the magnates for arming, and above all for financial
 sacrifices.
 
 ## No 48: a fifth letter, and our correction
