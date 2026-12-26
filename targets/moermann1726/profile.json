@@ -1,0 +1,325 @@
+{
+ "schema_version": 1,
+ "target": "moermann1726",
+ "title": "Bavarian drafts from Vienna, March 1726 (BayHStA Gesandtschaft Wien 158): the key of moermann1725b tested and extended; Bavaria and the alliance of Hanover, read in part",
+ "documents": [
+  {
+   "id": "wien158-24mar1726",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 158, images 019 right-046 right",
+   "date": "24 Mar 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 1476,
+    "distinct": 215,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien158-24mar1726.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien158-27mar1726",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 158, images 051 right-066 left",
+   "date": "27 Mar 1726 (28 Mar on the first sheet)",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 762,
+    "distinct": 191,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien158-27mar1726.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien158-29mar1726",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 158, images 074 right-075 left",
+   "date": "29 Mar 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien158-29mar1726.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "The code of mirandola1723, moermann1720b, moermann1725, moermann1725b and torring1726: a syllabary in alphabetical order, numbers of two to four figures for letters, syllables, common words and names.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 256,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 369,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": 4
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "moermann1725b and torring1726 (used)",
+  "notes": "entries counts key.tsv: 344 values of the sibling folders, 25 new. A lying knot in the numbers is an 8."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No words above the numbers and no decipherment among images 017-080. The dispatches received in Munich were not seen.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/tools/lire.py",
+   "verification/tools/mesurer.py",
+   "verification/tools/mesures158.py",
+   "verification/tools/batir158.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two blind copies of 87 page sides: 2299 numbers agree. 34 places settled on the image or by the sense, listed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Key of moermann1725b and torring1726, frozen before the images were opened: score -2.404 on the first 107 pairs of neighbours (best of 200 shuffled keys -3.078); -2.541 on 988 pairs of the draft of 24 March (-3.337); -2.505 on 562 pairs of the draft of 27 March (-3.320).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The draft of 29 March gives 27 pairs, 40 required: not tested on its own.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Three whole drafts: 1221 cipher words, 1090 sure, 116 probable, 11 supplied, 4 open. 25 values given from the context.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, one web search: archive finding aids, and a book whose notes cite reports of Mörmann of 1726, not consulted. DECODE and Cryptiana not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "fraction_read": 0.892,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 1090/1221; probable, supplied and open words are holes.",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "344 of 369 values from moermann1725b and torring1726; 25 new from the context.",
+  "first_break": false,
+  "key_evidence": "The frozen key, without its guessed values, scores -2.541 on 988 pairs and -2.505 on 562 pairs of numbers without decipherment (best of 200 shuffled keys -3.337 and -3.320). The 25 values from context have no such evidence.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "codes_open": {
+   "open": 4,
+   "total": 256,
+   "tokens_open": 5
+  },
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "volume found and brought in; copies, tests and reading by Claude agents run by Brice Dudout"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "values given from the context (Geld, Trouppen, französisch, Holland, Buol ...)",
+    "blocker": "workable",
+    "detail": "letters with words above the numbers may confirm them"
+   },
+   {
+    "item": "9, 4, 242, 1181",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "images 067-073, and the volume outside images 017-080",
+    "blocker": "workable",
+    "detail": "not transcribed"
+   },
+   {
+    "item": "dispatches as received in Munich",
+    "blocker": "needs-physical-access",
+    "detail": "not online; may carry a decipherment"
+   },
+   {
+    "item": "DECODE, Cryptiana, printed works",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wien158-24mar1726",
+    "label": "Mörmann to Karl Albrecht, 24 March 1726",
+    "transcription": "transcription/wien158-24mar1726.txt",
+    "decryption": "decryption/wien158-24mar1726.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien158-24mar1726.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3996 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected chancery German, clear and cipher joined; 751 of 835 words sure, long sentences broken by braces. First part read closely."},
+    "translation": "reading/wien158-24mar1726_en.md",
+    "summary": "Saint-Saphorin on the breaking off of the talks over the alliance of Hanover: {subsidies}, {troops}, no fortress against Austria, the second treaty with Spain and Gibraltar, couriers held at Belgrade, the Duke of Wharton. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 835,
+    "holes": 84,
+    "read_share": 0.899,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien158-27mar1726",
+    "label": "Mörmann to Karl Albrecht, postscript, 27 March 1726",
+    "transcription": "transcription/wien158-27mar1726.txt",
+    "decryption": "decryption/wien158-27mar1726.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien158-27mar1726.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3996 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected chancery German on the French ambassador and the two millions; 325 of 370 words sure, many braces. First part read closely."},
+    "translation": "reading/wien158-27mar1726_en.md",
+    "summary": "The {French} ambassador on the same matter: two million German {guilders} a pure impossibility; the Dutch envoy on Ripperda; a quarrel with {Buol}. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 370,
+    "holes": 45,
+    "read_share": 0.878,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien158-29mar1726",
+    "label": "Mörmann to Karl Albrecht, postscript, 29 March 1726",
+    "transcription": "transcription/wien158-29mar1726.txt",
+    "decryption": "decryption/wien158-29mar1726.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien158-29mar1726.md",
+    "reading_review": {"grade": "A", "by": "PR review of #3996 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Short connected German postscript, mostly clear text; 14 of 16 cipher words sure."},
+    "translation": "reading/wien158-29mar1726_en.md",
+    "summary": "The imperial physician Garelli met at the {French} ambassador's. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 16,
+    "holes": 2,
+    "read_share": 0.875,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
