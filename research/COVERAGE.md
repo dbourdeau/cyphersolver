@@ -608,7 +608,14 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 
 ## Early medieval books outside the BnF: plan (26 Dec 2026, `strategy_2026-12-26_early_medieval`)
 
-- **Still unswept, 7th to 11th century:** Bischoff's eight unread or doubtful pages the project does not hold; the early books of the Vatican, Munich, St. Gallen, Bern and Karlsruhe; Spanish charters before 1100. The plan ranks them, gives tested routes and splits them into sessions. Check it before starting one, so that two sessions do not take the same library.
+- **First wave done (26 Dec 2026), three sweeps, leads 12334-12344.** No new unread ciphertext from before 1100 turned up on the outer leaves of 300 books. The pages Bischoff had already named gave the results.
+  - **Bischoff's eight unread or doubtful pages** (`sweep_2026-12-26_bischoff_unread`): 6 rows, 2 not leads. Reg. lat. 314 f. 117 (9th c.) is read in part, `targets/reglat314`. Not opened: Bischoff's 1981 reprint, Wilmart on Reg. lat. 314.
+  - **Vatican** (`sweep_2026-12-26_vatican_early`): outer leaves of 150 books. Four later passages read and written up (`madrid1628`, `vatgr909`, `vatgr308`, `palgr385`); 5 rows known from catalogues only.
+  - **Munich** (`sweep_2026-12-26_munich_early`): outer leaves of 150 Clm (Freising, Tegernsee, St. Emmeram, Benediktbeuern), 0 rows.
+- **Still unswept, 7th to 11th century:** St. Gallen, Bern and Karlsruhe (for these, take the pages already flagged in print first); Spanish charters before 1100; Heidelberg's Palatine books (the site refuses scripts and Chrome).
+  - **Vatican:** Wilmart's Reg. lat. catalogue, CLA I, Bischoff *Katalog* III, Codices Burghesiani, the Vat. gr. catalogues for 933-1484, 1684-1744, 1963-2161 and 2255-2643, and the inner leaves of the books seen.
+  - **Munich:** about 270 of Halm's 378 books before 1100 in the four ranges (no known scan number), and inner leaves. Later lead, not seen: Clm 19550 f. 244 (c. 1425, a remedy "literis secretis").
+- The plan ranks the libraries and gives tested routes. Check it before starting one, so that two sessions do not take the same library.
 
 ## Einsiedeln, Stiftsbibliothek and Klosterarchiv (26 Dec 2026, `sweep_2026-12-26_einsiedeln`)
 
