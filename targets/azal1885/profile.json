@@ -1,0 +1,132 @@
+{
+ "schema_version": 1,
+ "target": "azal1885",
+ "title": "Subh-i Azal's numbers: the closing formula of his manuscripts (Browne F. 43 and F. 39, Cambridge) and the copyist's signature in the BnF copies, abjad digits without zeros; read",
+ "documents": [
+  {
+   "id": "formula",
+   "read": "read",
+   "shelfmark": "Cambridge University Library, E. G. Browne Collection, F. 43 (BBF. 4), ff. 101b and 203a, and F. 39 (BBF. 5), end, as printed by E. G. Browne, JRAS 1892, pp. 489 and 493; the same digits in BnF Arabe 6252, view 410",
+   "year": 1885,
+   "date": "F. 39 is dated 1302 AH (1884-85); F. 43 was sent on 4 February 1890",
+   "country": "Cyprus",
+   "route": "Subh-i Azal, Famagusta -> E. G. Browne, Cambridge",
+   "places": {"from": "Famagusta", "to": "Cambridge"},
+   "language": "Arabic",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": ["separate collection"],
+    "source": "The words stand in ordinary letters in BnF Arabe 6531, view 281 (1911), where other volumes of the same copyist have the digits."
+   },
+   "length": {"tokens": 17, "distinct": 7, "unit": "symbols", "measured": true, "file": "transcription.txt"},
+   "transcription": {"by": "published", "source": "Browne 1892, pp. 489 and 493, printed digits, compared with BnF Arabe 6252 v. 410", "image_quality": "good", "notes": "The Cambridge manuscripts were not seen."}
+  },
+  {
+   "id": "signature",
+   "read": "read",
+   "shelfmark": "Bibliothèque nationale de France, Arabe 6252, view 410, and other volumes of 1903-1914",
+   "year": 1906,
+   "date": "1906 (Arabe 6252); the volumes run from 1903 to 1914",
+   "country": "Cyprus",
+   "route": "copyist's signature, Larnaca",
+   "language": "Persian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": ["unrelated source"],
+    "source": "The copyist's name is given by the BnF notices and by Vajda."
+   },
+   "length": {"tokens": 14, "distinct": 9, "unit": "symbols", "measured": true, "file": "transcription.txt"},
+   "transcription": {"by": "llm from images", "source": "Gallica images", "image_quality": "good", "notes": "No reader of Arabic or Persian has checked it."}
+  }
+ ],
+ "system": {
+  "types": ["polyphonic"],
+  "summary": "Each letter is written as its abjad value with the zeros left out, so one digit can be three or four letters; read from right to left.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 9,
+  "diacritics": {"used": false},
+  "homophones": {"used": false},
+  "nomenclator": {"present": false},
+  "nulls": {"present": false},
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "sibling_key": "The same digits close 18 volumes copied by Rizwan Ali for the BnF.",
+  "notes": "Two groups in the formula, two in the signature; the first group of each holds two words."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Browne 1892, Nicholson 1932, Fihrist and web searches; MacEoin 1992 and the surveys of the Bayani manuscripts not read",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": ["images", "transcription", "cleartext context", "known plaintext"],
+  "attack": "known plaintext",
+  "human_role": "Daniel Bourdeau asked for the sweep of the BnF Arabic manuscripts, for the next target and for this write-up; did not work on the digits. No reader of Arabic or Persian has checked the reading.",
+  "tools": ["check.py", "decode.py"],
+  "models": ["claude-opus-5-6"],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {"date": "2026-12-24", "kind": "access", "what": "The sweep of BnF Arabic manuscripts found digit groups at the ends of 24 volumes copied by Rizwan Ali at Larnaca.", "result": "worked"},
+  {"date": "2026-12-24", "kind": "hypothesis", "technique": ["key-structure hypothesis", "plaintext matching"], "what": "The copyist's known name, Rizwan Ali, Subh-i Azal, gives the signature digits when abjad values are written without zeros, right to left: 14 of 14.", "result": "worked"},
+  {"date": "2026-12-24", "kind": "reading", "technique": ["contextual inference"], "what": "The same key proposed the words of the closing formula. A letter model could not decide them: 17 digits are too few.", "result": "partial"},
+  {"date": "2026-12-24", "kind": "verification", "technique": ["plaintext matching"], "what": "Arabe 6531 v. 281 has the words of the formula in ordinary letters in the same place: 17 of 17 digits.", "result": "worked"},
+  {"date": "2026-12-24", "kind": "literature search", "technique": ["repeat/pattern analysis"], "what": "The numbers Browne printed in 1892 without a reading (catalogue 2895) are the same 17 digits.", "result": "worked"},
+  {"date": "2026-12-24", "kind": "control", "technique": ["statistical test"], "what": "Among 7,073,817 stretches of 17 letters in works of Ibn Arabi the best agreement with the digits is 13 of 17.", "result": "worked"},
+  {"date": "2026-12-24", "kind": "hypothesis", "technique": ["contextual inference"], "what": "The number 51092 in Browne F. 16, which has a zero, may be two sums, 92 Muhammad and 510 Taqi. No scribe of that name identified.", "result": "partial"}
+ ],
+ "outcome": {
+  "validation": {"date": "2026-12-24", "verdict": "not applicable", "notes": "31 digits, polyphonic: too short for the letter model. The words in ordinary letters in Arabe 6531 are the test (check.log)."},
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key is the public abjad letter values with the zeros left out. It gives the copyist's known name in the Paris volumes and the words of the formula, which stand in ordinary letters in another of his volumes.",
+  "contribution": ["transcription"],
+  "provenance": "project",
+  "first_break": true,
+  "key_evidence": "The words of the formula stand in ordinary letters in BnF Arabe 6531 v. 281; the signature gives the copyist's name as the BnF has it.",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt: 8 of 8 words, 31 of 31 digits",
+  "verification": ["independent clear copy", "key confirms"],
+  "credits": [{"who": "contemporary", "role": "key or decipherment used", "note": "The abjad letter values, and the words of the formula in ordinary letters by the copyist Rizwan Ali (BnF Arabe 6531 v. 281)."}],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "formula",
+    "label": "The closing formula (Browne F. 43 and F. 39; BnF Arabe 6252 v. 410)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "ar",
+    "read_share": 1.0,
+    "cipher_words": 4,
+    "holes": 0,
+    "summary": "The two numbers at the end of Subh-i Azal's writings spell \"and Ali the Nabil, the soul of God\", probably a veiled name of the Bab, Ali Muhammad.",
+    "reading_review": {"grade": "A", "by": "Claude (Opus 5.6), the model that made the reading", "reader_kind": "model", "independent": false, "date": "2026-12-24", "note": "Self-review by the model that made the reading, not a second reader's. B. Dudout (PR #3660, 26 Dec 2026) recorded no review, because theirs was also a model's check; one by a person who reads the language is still needed. Four words, all complete, the same as in ordinary letters in Arabe 6531 v. 281. The first word can also be read \"and upon\". No reader of Arabic has checked it."}
+   },
+   {
+    "doc": "signature",
+    "label": "The copyist's signature (BnF Arabe 6252 v. 410)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fa",
+    "read_share": 1.0,
+    "cipher_words": 4,
+    "holes": 0,
+    "summary": "The copyist signs as Rizwan Ali, Subh-i Azal, with his father's name after his own.",
+    "reading_review": {"grade": "A", "by": "Claude (Opus 5.6), the model that made the reading", "reader_kind": "model", "independent": false, "date": "2026-12-24", "note": "Self-review by the model that made the reading, not a second reader's. B. Dudout (PR #3660, 26 Dec 2026) recorded no review, because theirs was also a model's check; one by a person who reads the language is still needed. Two names, all letters given by the digits. No reader of Persian has checked it."}
+   }
+  ]
+ }
+}
