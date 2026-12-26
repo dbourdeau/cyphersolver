@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "armykana1877",
- "title": "Three Japanese Army telegrams, 1877-1878, in the Army's kana tables nos. 1, 9 and 2: Kumamoto on the eve of the siege, and a visit to Osaka",
+ "title": "Seven Japanese Army telegrams of 1877-1878 in the Army's kana tables nos. 1, 2, 5, 9 and 18",
  "documents": [
   {
    "id": "jacar-c09083745600",
@@ -101,13 +101,145 @@
     "source": "JACAR PDF, 3310 x 4680 px bitonal page image; two copies by models, the second blind",
     "image_quality": "fair"
    }
+  },
+  {
+   "id": "jacar-c09081642500",
+   "read": "read",
+   "shelfmark": "JACAR C09081642500 (NIDS, Ministry of Defense), 陸軍省-西南戦役陸軍参謀部-M10-4-223, frames 0295-0297 (0298 blank)",
+   "date": "13 Mar - 4 Apr 1877 (dates of the volume)",
+   "year": 1877,
+   "country": "Japan",
+   "route": "an unnamed officer -> not read (volume 電信其他原稿 大阪三橋楼)",
+   "places": {
+    "from": "not on the sheet",
+    "to": "not on the sheet"
+   },
+   "language": "Japanese",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none"
+   },
+   "length": {
+    "tokens": 389,
+    "unit": "letters",
+    "measured": true,
+    "file": "seinan/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "JACAR PDF, 3310 x 4680 px bitonal page images; two copies by models, the second blind",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "jacar-c09082601100",
+   "read": "read in part",
+   "shelfmark": "JACAR C09082601100 (NIDS, Ministry of Defense), 陸軍省-西南戦役軍団本営-M10-33-276",
+   "date": "3 Mar - 1 Apr 1877 (dates of the volume)",
+   "year": 1877,
+   "country": "Japan",
+   "route": "corps headquarters (軍団本営), outgoing -> not named",
+   "places": {
+    "from": "not on the sheet",
+    "to": "not on the sheet"
+   },
+   "language": "Japanese",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none"
+   },
+   "length": {
+    "tokens": 59,
+    "unit": "letters",
+    "measured": true,
+    "file": "seinan/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "JACAR PDF, 3310 x 4680 px bitonal page images; two copies by models, the second blind",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "jacar-c09082601200",
+   "read": "read in part",
+   "shelfmark": "JACAR C09082601200 (NIDS, Ministry of Defense), 陸軍省-西南戦役軍団本営-M10-33-276",
+   "date": "3 Mar - 1 Apr 1877 (dates of the volume)",
+   "year": 1877,
+   "country": "Japan",
+   "route": "corps headquarters (軍団本営), outgoing -> not named",
+   "places": {
+    "from": "not on the sheet",
+    "to": "not on the sheet"
+   },
+   "language": "Japanese",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "plain text of the time in bold columns beside the cipher columns, on the same sheet"
+   },
+   "length": {
+    "tokens": 43,
+    "unit": "letters",
+    "measured": true,
+    "file": "seinan/no9_pairs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "JACAR PDF, 3310 x 4680 px bitonal page images; two copies by models, the second blind",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "jacar-c09084923400",
+   "read": "read in part",
+   "shelfmark": "JACAR C09084923400 (NIDS, Ministry of Defense), 陸軍省-西南戦役第３旅団-M10-11-403, frame 0963",
+   "date": "16 Dec 1877, 12.25 pm (on the form)",
+   "year": 1877,
+   "country": "Japan",
+   "route": "Major Kawamura (Hiroshima) -> Captain Hiraga, Hiroshima garrison staff, at the Ministry of the Army",
+   "places": {
+    "from": "Hiroshima",
+    "to": "Tokyo (Ministry of the Army)"
+   },
+   "language": "Japanese",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "contemporary decryption in small kana beside each enciphered sign, on the same form"
+   },
+   "length": {
+    "tokens": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "hiroshima/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "JACAR PDF, 3310 x 4680 px bitonal page image; two copies by models, the second blind",
+    "image_quality": "good"
+   }
   }
  ],
  "system": {
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Army kana substitution tables of 1877 (隠語表 第一号-第二十二号): 22 shifts of the reversed iroha; table 1 (A), 9 (B), 2 (C, named in its clear header)",
+  "summary": "Army kana substitution tables of 1877 (隠語表 第一号-第二十二号): one alphabet, the iroha against its reverse, in 22 shifts; tables 1, 2, 5, 9 and 18 are used here",
   "symbol_kind": "letters",
   "distinct_symbols": 45,
   "diacritics": {
@@ -127,19 +259,20 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No reading of these three telegrams found in this repository, on Cryptiana (meijiarmy.htm, opened 26 Dec 2026) or by one Japanese web search. Nagata 1989, the National Diet Library, DECODE and the printed papers of Tani and Kabayama were not checked. The tables are in the archive (C09084568800) and their rule is published by Satoshi Tomokiyo.",
-   "found": "not found",
+   "exists": "partial",
+   "where": "Two of the seven carry their plain text on the sheet, written at the time (C09082601200, C09084923400). research/sweep_2026-12-12_jacar_kana in this repository applied table 18 to the opening of C09081642500 and table 5 to that of C09082601100, without a text. No reading found on Cryptiana (meijiarmy.htm, opened 26 Dec 2026) or by a Japanese web search. Nagata 1989, the National Diet Library, DECODE and the printed papers of Tani, Kabayama, Kido and Ōkubo were not checked.",
+   "found": "before attempt",
    "used": true
   },
   "inputs": [
    "images",
-   "key from archive"
+   "key from archive",
+   "known plaintext"
   ],
   "attack": "key from archive",
   "first_date": "2026-12-26",
   "last_date": "2026-12-26",
-  "human_role": "Brice Dudout chose the targets and set the rules; Claude agents copied the signs, ran the test and wrote the reading. No human has checked the signs or the Japanese.",
+  "human_role": "Brice Dudout chose the targets and set the rules; Claude agents copied the signs, ran the test and wrote the readings. No human has checked the signs or the Japanese.",
   "models": [
    "Claude Opus 5.6 (Anthropic): first copy, test, reading",
    "Claude Sonnet (Anthropic): blind second copy of the signs",
@@ -150,7 +283,7 @@
   {
    "date": "2026-12-26",
    "kind": "transcription",
-   "what": "Signs copied from the page images before any table was applied; a second model copied the same images blind. Counts match the sheets: 76 (A), 35 (B), 110 with the header (C, leaving out the circle after the header).",
+   "what": "First three telegrams (tables 1, 9, 2): Signs copied from the page images before any table was applied; a second model copied the same images blind. Counts match the sheets: 76 (A), 35 (B), 110 with the header (C, leaving out the circle after the header).",
    "result": "worked"
   },
   {
@@ -161,7 +294,7 @@
     "language-model scoring",
     "statistical test"
    ],
-   "what": "All 22 tables scored blind on each telegram, one run on hashed files. Best: table 1 (A), 9 (B), 2 (C, as its header says). Family-wise p = 0.0002 each against 5,000 random alphabets maximised over the same 22 shifts; the bar was 0.0033.",
+   "what": "First three telegrams (tables 1, 9, 2): All 22 tables scored blind on each telegram, one run on hashed files. Best: table 1 (A), 9 (B), 2 (C, as its header says). Family-wise p = 0.0002 each against 5,000 random alphabets maximised over the same 22 shifts; the bar was 0.0033.",
    "result": "worked"
   },
   {
@@ -170,13 +303,84 @@
    "technique": [
     "contextual inference"
    ],
-   "what": "Table output divided into words; 57 of 72 words sure, 15 probable or corrected. A second model read the raw kana without seeing this reading.",
+   "what": "First three telegrams (tables 1, 9, 2): Table output divided into words; 57 of 72 words sure, 15 probable or corrected. A second model read the raw kana without seeing this reading.",
    "result": "partial"
   },
   {
    "date": "2026-12-26",
    "kind": "literature search",
-   "what": "Cryptiana meijiarmy.htm describes the tables and does not list these three records. One Japanese web search found no text of them.",
+   "what": "First three telegrams (tables 1, 9, 2): Cryptiana meijiarmy.htm describes the tables and does not list these three records. One Japanese web search found no text of them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Tables 18, 5 and 9 of spring 1877: Signs copied from the page images before we applied any table; a second model copied the same images blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Tables 18, 5 and 9 of spring 1877: All 22 tables on each sheet, one run on hashed files. Best: table 18, 5 and 9, the numbers written on the sheets. Family-wise p = 0.0002 each against 5,000 random alphabets given their best of the same 22 shifts; the bar was 0.0033. On C09082601200 table 9 gives 35 of 37 plain signs of the blind copy (37 of 37 of the first copy).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Tables 18, 5 and 9 of spring 1877: Table output divided into words; 170 of 178 enciphered words sure. Another model, given the raw kana, reached the same sense.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Tables 18, 5 and 9 of spring 1877: This repository searched for the three record numbers: only the sweep of 12 Dec 2026 names them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Hiroshima, December 1877: Signs and small kana copied from the page image before any table was applied; a second model copied both blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Hiroshima, December 1877: All 22 tables compared with the gloss, one run on hashed files. Table 1, the one the header names, agrees on 18 of 23 signs of the blind copy (22 of 23 of the first copy); no other table on more than 1; best of 5,000 random alphabets 9 (10). p = 0.0002; the bar was 0.01.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Hiroshima, December 1877: Table output and clear text divided into words; 7 of 9 enciphered words sure. Another model, given the raw kana, made the same division.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Hiroshima, December 1877: Cryptiana meijiarmy.htm does not cite this record. One Japanese web search found no text of it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: the three folders of PRs #4162, #4169 and #4164 joined in one, because the 22 tables are one published key. All scripts rerun with the same output.",
    "result": "worked"
   }
  ],
@@ -189,18 +393,19 @@
   "class": "read in part",
   "key": "not applicable",
   "method": "read with known key",
-  "key_evidence": "Tables nos. 1, 2 and 9 seen on the images of JACAR C09084568800 (frames 0193 and 0197); C names table 2 in clear; A and B chosen among 22 by a hashed test.",
+  "key_evidence": "The tables are in the archive (JACAR C09084568800). Five of the seven sheets name their table; for the other two it was chosen among 22 by a hashed test. On two sheets the table reproduces plain text written beside the cipher at the time.",
   "method_basis": "The Army's 1877 kana tables (JACAR C09084568800; rule published by S. Tomokiyo) applied to the copied signs.",
   "contribution": [
    "transcription",
    "catalogue correction",
    "sender or date identified"
   ],
-  "fraction_read": 0.792,
+  "fraction_read": 0.903,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Sure words only, from reading_a.md, reading_b.md, reading_c.md: A 24/27, B 11/13, C 22/32 = 57/72.",
+  "fraction_read_source": "Sure enciphered words only, from the reading files: 24/27, 11/13, 22/32, 137/142, 19/21, 14/15, 7/9 = 234/259.",
   "verification": [
+   "contemporary decipherment",
    "key confirms",
    "matched control"
   ],
@@ -209,14 +414,14 @@
    {
     "who": "dudout",
     "role": "new cipher",
-    "note": "listed the three telegrams (issue #3966, leads 12326-12328)",
+    "note": "listed four of the seven telegrams (issue #3966, leads 12326-12329)",
     "date": "2026-12-25",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3966"
    },
    {
     "who": "dudout",
     "role": "solution",
-    "note": "transcription, choice of the tables and partial reading, with Claude agents",
+    "note": "transcription, choice and test of the tables, readings, with Claude agents (PRs #4162, #4164, #4169)",
     "date": "2026-12-26"
    },
    {
@@ -240,7 +445,14 @@
     "cipher_words": 27,
     "holes": 3,
     "read_share": 0.889,
-    "summary": "Kumamoto leaves the Kuma River area, stakes the day on the garrison and plans to draw the enemy in and catch him in a pincer with the Kokura troops."
+    "summary": "Kumamoto leaves the Kuma River area, stakes the day on the garrison and plans to draw the enemy in and catch him in a pincer with the Kokura troops.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4162 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "coherent military telegram; 鎮台, 十分 and 誘キ入レ stay open"
+    }
    },
    {
     "doc": "jacar-c09083745700",
@@ -254,7 +466,14 @@
     "cipher_words": 13,
     "holes": 2,
     "read_share": 0.846,
-    "summary": "A report of a move out by land is not yet certain; all is well at Kumamoto for the present."
+    "summary": "A report of a move out by land is not yet certain; all is well at Kumamoto for the present.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4162 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "two short sentences, coherent; ヨリ needs a changed sign and 突キ is chosen from the sense"
+    }
    },
    {
     "doc": "jacar-c08052416600",
@@ -268,7 +487,98 @@
     "cipher_words": 32,
     "holes": 10,
     "read_share": 0.688,
-    "summary": "A senior visitor, probably the Minister of the Army, is coming about the 12th; Ibi is asked to have quiet and secure lodgings ready."
+    "summary": "A senior visitor, probably the Minister of the Army, is coming about the 12th; Ibi is asked to have quiet and secure lodgings ready.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4162 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "the sense carries (a visit about the 12th, lodgings to be made ready), but ten of 32 words need a changed sign or are uncertain"
+    }
+   },
+   {
+    "doc": "jacar-c09081642500",
+    "label": "An officer on the anxiety of Sanjō and Kido, spring 1877 (table 18)",
+    "transcription": "seinan/transcription.txt",
+    "decryption": "seinan/decryption.txt",
+    "reading": "seinan/reading_18.md",
+    "translation": "seinan/translation_18.md",
+    "language": "ja",
+    "state": "read",
+    "cipher_words": 142,
+    "holes": 5,
+    "read_share": 0.965,
+    "summary": "An unnamed officer sounds Ōkubo in confidence: no sign of unrest, but great worry that Kumamoto cannot be reached; the castle has rice, and he sees nothing unusual in the ministers.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4169 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "connected report in ordinary Japanese of the time; five scattered holes in 142 words"
+    }
+   },
+   {
+    "doc": "jacar-c09082601100",
+    "label": "Corps headquarters: a second brigade to strike from behind (table 5)",
+    "transcription": "seinan/transcription.txt",
+    "decryption": "seinan/decryption.txt",
+    "reading": "seinan/reading_5.md",
+    "translation": "seinan/translation_5.md",
+    "language": "ja",
+    "state": "read in part",
+    "cipher_words": 21,
+    "holes": 2,
+    "read_share": 0.905,
+    "summary": "Headquarters asks for a second brigade to be formed quickly and sent to Nagasaki to strike the rebels from behind; the landing place will be decided on the spot.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4169 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "coherent with the part in clear; 別働隊 and マデ need a changed sign, one verb in clear is blotted"
+    }
+   },
+   {
+    "doc": "jacar-c09082601200",
+    "label": "Corps headquarters: about 800 dead and wounded (table 9)",
+    "transcription": "seinan/no9_pairs.txt",
+    "decryption": "seinan/decryption.txt",
+    "reading": "seinan/reading_9.md",
+    "translation": "seinan/translation_9.md",
+    "language": "ja",
+    "state": "read in part",
+    "cipher_words": 15,
+    "holes": 1,
+    "read_share": 0.933,
+    "summary": "The dead and wounded up to the day before come to about eight hundred, reported for the addressee's own information.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4169 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "one plain sentence, confirmed by the plain text on the sheet; 貴官 left open"
+    }
+   },
+   {
+    "doc": "jacar-c09084923400",
+    "label": "Kawamura to Hiraga, 16 Dec 1877: how to endorse ordinary merit records (table 1)",
+    "transcription": "hiroshima/transcription.txt",
+    "decryption": "hiroshima/decryption.txt",
+    "reading": "hiroshima/reading.md",
+    "translation": "hiroshima/translation.md",
+    "language": "ja",
+    "state": "read in part",
+    "cipher_words": 9,
+    "holes": 2,
+    "read_share": 0.778,
+    "summary": "Hiroshima asks how to word the endorsement on the merit records of captains who were not wounded and did nothing exceptional, and wants an urgent reply.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4164 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "coherent with the part in clear; loose syntax at the opening, 負傷 and 勲功 not counted"
+    }
    }
   ],
   "key_file": "key.tsv",
@@ -292,6 +602,47 @@
     "item": "A: who signed 川山",
     "blocker": "workable",
     "detail": "possibly 樺山 (Kabayama, chief of staff at Kumamoto) taken down by sound; not proved"
+   },
+   {
+    "item": "C09081642500: 処, 県官, 十五日, 内務卿, 取リ敢エズ; the cursive heading",
+    "blocker": "workable",
+    "detail": "signs listed in reading_18.md; a Japanese reader on the page image could settle them"
+   },
+   {
+    "item": "C09082601100: 別働隊, マデ, one blotted verb in clear",
+    "blocker": "workable",
+    "detail": "one sign off each; a printed copy would decide"
+   },
+   {
+    "item": "C09082601200: 貴官",
+    "blocker": "workable",
+    "detail": "the cipher sign beside キ is written over"
+   },
+   {
+    "item": "Hiroshima: 負傷 (wounded)",
+    "blocker": "workable",
+    "detail": "kana certain, word chosen from context"
+   },
+   {
+    "item": "Hiroshima: 勲功 (merit)",
+    "blocker": "workable",
+    "detail": "the table gives ク; the small kana beside it looks like リ or a ク without its top bar"
+   }
+  ],
+  "parts": [
+   {
+    "label": "Five telegrams without plain text beside the cipher",
+    "records": "JACAR C09083745600, C09083745700, C08052416600, C09081642500, C09082601100",
+    "method": "read with known key",
+    "extent": "partial",
+    "basis": "the Army's 1877 kana tables"
+   },
+   {
+    "label": "Two telegrams with their plain text on the sheet",
+    "records": "JACAR C09082601200, C09084923400",
+    "method": "read from existing decipherment",
+    "extent": "partial",
+    "basis": "kana of the time beside the cipher signs; the table was checked against them"
    }
   ]
  }
