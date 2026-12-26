@@ -1,0 +1,12 @@
+# Tjeerd van Aylva to the griffier Fagel, Munich, 26 January 1747 (NL-HaNA 1.10.29 inv. 3952, scans 5 right to 7 left, 9 right, 10 left)
+# ⟦ ⟧ = written in numbers, the rest in clear. Inside ⟦ ⟧ the words stand as the code book gives them (key.tsv, decode.py), in its spelling;
+# abbreviations are written out. [word] = the numbers do not give this word; it is taken from the clear copy of the time (1747jan26_clear_copy.txt)
+# and is a hole in the count. {+x} = one figure is a slip and is corrected (slips.tsv). [?] = a stray number. Punctuation and paragraphs are ours.
+
+Wel Edele Gestrenge Heer,
+
+Maendag avond, ⟦ten Hoven synde, riep de croone Princesse van Beyeren my⟧ apart, en na van deese en geene indifferente saken te hebben gesproken, vond ⟦hare Koninglyke Hoogheid goed, van [my], onder beding van het geheym te behouden, kennisse te geeven, dat men tracteerde over een huwelyk tuschen den Prins Xavier van Saxen en eene der Princesse van Vrankryck, en [?] de conditie daar van syn soude, dat van nu af aan de Coningen van Vrankryck en van Polen sig souden vereenigen, om te tragten ter syner tyd dese tot koning van Polen te doen verkiesen. Hare Koninglyke Hoogheid voegde daar by, dat, schoon sy niet oordeelde dat het geluk van eene Ceurfurstin van Saxen af hing van te gelyk de koninginne van Polen te syn, sy egter niet af konde weesen van gevoelig te syn aan dese despotyke en geprecipiteerde schikkinge, die wederom tot Versailles gesmeed wierden⟧ (ik gebruyk haer eyge woorden). ⟦Na hare Koninglyke Hoogheid voor dese confidentie bedankt te hebben, nam ik de vryheid van aen haer te seggen, dat dese anecdote een nieuw motif was, om gebruik te maaken van het credit, dat sy onvermydelyk staat te bekomen op den geest van den Prins haer⟧ toekomende ⟦gemaal, om dien Heer over te halen in de belangen van de Hoven van Petersburg en Weenen, [de] twee magtigste en bequaamste om de partye van den CeurPrins van Saxen in Polen te ondersteunen. Hare Koninglyke Hoogheid seyde my hier op, dat [sy] niet wiste, in hoe verre het haer betamen soude van sig met politycque saaken te bemoeyen; dog dat daar nu haere inclinatie door haer eygen interest nog bevestigt wierde, ik lichtelyk konde oordeelen, soo sy eenig credit bekomt, van het gebruik dat sy daar van [sal] maaken.⟧
+
+Ik heb d'eere met de alderdiepste Eerbied te verblyven, Wel Edele Gestrenge Heer, U Wel Edele Gestrenges onderdanige en seer gehoorsame Dienaer T. van Aylva.
+
+Munchen, den 26. January 1747.
