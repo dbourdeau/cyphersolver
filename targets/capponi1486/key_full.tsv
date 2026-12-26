@@ -1,0 +1,50 @@
+# Capponi 1486 (cat. 2554): Full unified key for Piero Capponi to Lorenzo de' Medici, 22 June 1486 (ASF MAP XLIII doc. 8, pos_030-033)
+# Combines the 32 contemporary gloss-attested entries from key.tsv (docs 6 & 13) with ASF Gabbrielli vol. 1 Key 21
+# (Ilardi reel 58 frame 58-25, Yale Dataverse doi:10.60600/YU/XKVOWE, CC0) and 2 additional doc 13 (pos_048) gloss attestations.
+# Corrections vs original key.tsv: C=t (Gabbrielli col. T row 2; was misread as c=z), M=l (Gabbrielli col. L row 2; distinct from u=ll),
+# a=b (Gabbrielli col. B row 2), S_I2/I=i (Gabbrielli col. I row 2), nulls N_33/N_100/S_TTT (Gabbrielli Nulle row),
+# S_DIV=nn (doc 13 pos_048 bottom line 'si farano'), S_DUCA=duca (doc 13 pos_048 L08 'Il .S. Duca di Calabria').
+# Unvalued signs kept strictly as holes (not in this table): UNK, S_K, S_EF, S_OBAR_DEG, S_ODOT, S_BPLUS, S_OCURL, S_NOM5.
+8	a	gloss	doc6 L01 quanto/tanto; doc13 L03 quando (Gabbrielli col. A row 1)
+S_II	a	gloss	doc6 L03 uostra/signata; doc13 L02 auisare (a homophone ||, Gabbrielli col. A row 2)
+0	b	gloss	doc6 L05 habbi; doc13 L02 sarebe, L04 absolutione (standalone circle o = b, Gabbrielli col. B row 1)
+a	b	gabbrielli_key21	ASF Gabbrielli vol. 1 key 21 col. B row 2 cursive a = b (obseruare, potrebe, farebe, habiate, sarebe)
+b_f	b	gabbrielli_key21	Cursive variant of Gabbrielli col. B row 2 = b (bonbarda pos_030 L16, buoni pos_030 L25)
+5	c	gloss	doc6 L04 credo, L06 conosco; doc13 L03 qualche/cosa (Gabbrielli col. C)
+n	d	gloss	doc6 L03 duca, L04 credo/di; doc13 L03 quando/accordate (Gabbrielli col. D)
+9	e	gloss	doc6 L04 et/che; doc13 L02 esendo, L03 qualche (e homophone, Gabbrielli col. E)
+z	e	gloss	doc6 L02 pare, L04 letera/ne; doc13 L03 fusse/se (primary e, Gabbrielli col. E)
+S_TRI	e	gabbrielli_key21	ASF Gabbrielli vol. 1 key 21 col. E row 2 downward triangle = e
+S_EQ	f	gloss	doc6 L03 facenda, L06 facta, L08 fare; doc13 L03 fusse (=, Gabbrielli col. F)
+g	g	gloss	doc6 L01 maneggio/signore/virginio (single-token g)
+S_GE	g	gloss	doc6 L03 signata; doc13 L02 ageuole, L06 ognuno (2-stroke g+e digraph)
+S_OP	h	gloss	doc6 L02 huomo, L03 che, L06 harei; doc13 L03 qualche (2-stroke o+ digraph)
+3	i	gloss	doc6 L01 piu, L02 amico, L04 scriuera/di; doc13 L02 imposto (primary i)
+I	i	gabbrielli_key21	ASF Gabbrielli vol. 1 key 21 col. I row 2 cursive loop/stroke = i
+S_I2	i	gabbrielli_key21	ASF Gabbrielli vol. 1 key 21 col. I row 2 wavy/loop i homophone (same sign class as I)
+p	l	gloss	doc6 L02 uolerlo, L04 letera/molto, L06 la/ala (primary l, Gabbrielli col. L row 1)
+M	l	gabbrielli_key21	ASF Gabbrielli vol. 1 key 21 col. L row 2 cursive M = l (mile, queli, dela, dala)
+u	ll	gloss	doc13 L07/L09/L11 nella (b z u 8; cursive twin-stroke ll)
+S_TO	m	gloss	doc6 L01 maneggio, L02 me/huomo/amico, L04 mano/ma/molto (2-stroke t+o digraph)
+b	n	gloss	doc6 L01 quanto/tanto, L04 ne/una/mano; doc13 L03 quando/non (primary n)
+q_n	n	gabbrielli_key21	ASF Gabbrielli vol. 1 key 21 col. N row 2 straight-stemmed q = n (also glossed 12x in docs 6 & 13)
+S_OM	o	gloss	doc6 L01 quanto, L02 huomo, L04 credo; doc13 L03 quando/cosa (omega)
+S_PI	o	gloss	doc6 L01 maneggio, L02 amico, L04 mano/molto, L07 lorenzo (pi)
+7	p	gloss	doc6 L01 piu, L02 pare/per, L08 parola; doc13 L02 imposto/piu
+H	q	gloss	doc6 L01 quanto/questo, L08 questo; doc13 L03 quando/qualche
+q	r	gloss	doc6 L02 pare/per, L04 credo/scriuera/letera; doc13 L02 sarebe (curled-tail q = r)
+S_LAM	s	gloss	doc6 L02 sia/sapio/cosa, L04 scriuera/sua; doc13 L02 sarebe/sendo (lambda)
+6	s	gloss	doc6 L03 guardauasi, L05 fussi/meser, L07 sapesse; doc13 L02 esendo (s/ss homophone)
+e	t	gloss	doc6 L01 quanto/tanto, L04 et/letera/molto; doc13 L02 imposto (primary t)
+C	t	gabbrielli_key21	ASF Gabbrielli vol. 1 key 21 col. T row 2 rounded C = t (also glossed in doc 6 amicitia/reputatione; replaces misassigned c=z)
+x	u	gloss	doc6 L01 quanto/piu, L02 huomo/uolerlo, L04 scriuera/sua (15th-c. u/v)
+y	u	gloss	doc6 L01 questo/virginio, L03 sula/guardauasi/duca, L04 una (u/v homophone)
+S_ZZ	z	gloss	doc6 L07 Lorenzo (p S_PI q z b S_ZZ S_OM; 2-stroke oo digraph for z)
+S_DIV	nn	gloss	doc13 pos_048 bottom line 'si farano' (1 z = 8 q || S_DIV S_OM); also pos_030 L05 hanno, L16 haranno
+S_DEL	pace	gloss	doc13 L05/L07/L09 pace (ornate cursive d/partial nomenclator sign)
+S_CIR	papa	gloss	doc13 pos_048 bottom il papa (barred/dotted circle theta nomenclator sign)
+S_DEG	uirginio	gloss	doc6 L07 il .S. Virginio (circle with superscript degree ring nomenclator sign)
+S_DUCA	duca	gloss	doc13 pos_048 L08 'Il .S. Duca di Calabria' (5 z nomenclator sign, bracketed by nulls in doc 8)
+N_33	NULL	gabbrielli_key21	ASF Gabbrielli vol. 1 key 21 Nulle row: 33 = null
+N_100	NULL	gabbrielli_key21	ASF Gabbrielli vol. 1 key 21 Nulle row: 100 = null
+S_TTT	NULL	gabbrielli_key21	ASF Gabbrielli vol. 1 key 21 Nulle row: pi-pi / TTT = null
