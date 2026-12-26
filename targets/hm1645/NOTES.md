@@ -1,6 +1,24 @@
 # Henrietta Maria's household (St Germain) to Charles I, September 1645 — Lasry's "TNA SP 106" key — TNA SP 106/10 — NOTES
 
-Status: in progress. Re-read 22 Oct 2026 (b14): all three letters read from the key decode (texts/); the site page and ledgers are not updated yet.
+Status: read from existing decipherment; also in print (26 Dec 2026). The three readings in texts/ are from the key decode (22 Oct 2026, b14).
+
+**26 Dec 2026, the letters are in print** (Joshua Farrow, issue #4011). Anthony Adolph (ed.), The Collected Letters of Henry Jermyn, Earl of St Alban (PDF, 2023), pp. 33-36, https://anthonyadolph.co.uk/wp-content/uploads/2023/07/The-Collected-Letters-of-Jermyn.pdf, whose source notes give Sheila Richards's decipherments (Secret Writing in the Public Records, 1974), prints R785, R790 and R923 in
+clear. The PDF was opened and pp. 33-36 compared with texts/ (a model's comparison; Richards 1974 itself was not seen).
+
+- *Which letters.* R785 = 1 Sept 1645 (S.P. 106/10 no. 6), R790 = 22 Sept (no. 10), R923 = 29 Sept (no. 11). All three are
+  headed Jermyn to Lord Digby. They were never letters to Charles I: they say "your lordship" and speak of the King in the
+  third person. R923 names Lord Digby (120) in the third person, so its addressee rests on the print's heading alone.
+- *120 is not a signature.* In the print it is Lord Digby. It stands once in the three readings, inside R923.
+- *R785, order of the leaves.* The print goes on from "resolved to send D. Wyatt to him" straight to the text of f. 215. So
+  f. 215 continues f. 214 and is not a second letter. The lines signed "A Cowley" close another letter, Cowley for Jermyn to
+  Digby, 15 Sept (no. 8).
+- *R923, the postscript* about the Prince of Wales and Goring stands under 22 Sept (no. 10) in the print, but on the record of
+  R923 on DECODE. Which letter it belongs to was not settled.
+- *Values.* The print gives a word for 24 of the 28 open three-figure numbers (texts/hm1645_print_values.tsv). 541, 535, 545
+  and 350 stay open; 85 is open in the print too; 60 would be z ("ceaz").
+- *Where print and decode differ, to check on the images:* "not yet of opinion" (R785; the print has no "not"); "more" in
+  our text where the print has "nothing" (R785 "more is so like"; R923 "there is more to add", "will receive more").
+- The readings in texts/ are left as they were: they show what the key gives, not what the print gives.
 
 **22 Oct 2026, reading audit** (George Lasry's test): Lasry's plaintexts of R785, R790 and R923 are on the DECODE records only; the git-ignored copies are no longer in any checkout, so nothing could be read. All three are *decoded, not read* in profile.json; class already solved is kept (his decipherment exists), fraction_read 0.9099 -> 0.
 
@@ -26,7 +44,7 @@ Split on 14 Oct 2026 from the former `hm1645` under the one-key rule (George Las
 - [`targets/sp106r929/`](../sp106r929/NOTES.md), R929 (f. 247, Paris, 26 January 1646), key SP106-5, the one
   letter where his key was applied here before his plaintext was compared.
 
-**Outcome: read from existing decipherment.** George Lasry's key and his interlinear plaintext of ff. 207–234 are on
+**Outcome: read from existing decipherment** (and in print before that, see the top). George Lasry's key and his interlinear plaintext of ff. 207–234 are on
 the DECODE records (uploaded 23 Oct 2020). Nothing about the text is added here. Sessions 2026-09-19 and 2026-10-14.
 
 ## What DECODE holds for these three letters
@@ -91,7 +109,7 @@ They look like word dividers or nulls, against the "no nulls" of his key file; n
 
 ## Remaining gaps
 
-- three-figure nomenclator groups still open (28: 120, 148, 208, 212, 228, 234, 237, 257, 300, 334, 344, 348, 350, 353, 424, 469, 486, 488, 489, 500, 507, 522, 525, 529, 535, 541, 543, 545; 40 tokens in the three readings) and the two-figure 85 (a place) and 60 - blocker: no-key-material; seen once or twice in the six letters of the key, no context fixes them (31 others fixed on 22 Oct, texts/hm1645_codes.tsv)
+- three-figure nomenclator groups still open (4: 350, 535, 541, 545; 7 tokens in the three readings), the two-figure 85 (a place, 2 tokens) and 60 (z?, 1 token) - blocker: no-key-material; the printed text does not settle them (24 others have a word in print, texts/hm1645_print_values.tsv; 31 were fixed on 22 Oct, texts/hm1645_codes.tsv)
 - one- and two-digit figures with no value in the key (11 distinct, 205 tokens) - blocker: no-key-material; between words throughout, read as separators; nothing on the records says whether they are nulls
 
 ## Escalation
@@ -99,13 +117,13 @@ They look like word dividers or nulls, against the "no nulls" of his key file; n
 - [x] siblings: R752, R754, R788 are in the same key (Lasry's interlinear file); not documents of this entry
 - [x] clear-pages: none; the records hold no clear copy
 - [x] known-keys: Lasry's TNA SP 106 key is the key; applied here to all three letters (agrees with his plaintext)
-- [x] print: Lasry's DECODE files are the decipherment; Tomokiyo's unsolved list still carries the SP 106 letters
+- [x] print: Adolph 2023, pp. 33-36, after Richards 1974 (found 26 Dec 2026, issue #4011; Richards not seen); Lasry's DECODE files are the decipherment used; Tomokiyo's unsolved list still carries the SP 106 letters
 - [x] key-rebuild: 22 Oct 2026, 31 nomenclator groups fixed from the codebook's alphabetical bands and context; 292 and 435 corrected
 - [x] retry: 22 Oct 2026, all three re-read from the key decode, doubtful figures checked on the images (texts/hm1645_corrections.tsv)
 
 ## Open (not pursued)
 
-- The writers: "120" at St Germain, probably of the queen's secretariat.
+- The writer is Henry Jermyn in print (Adolph 2023). 120 is Lord Digby, not a writer.
 - Tomokiyo's unsolved list still carries the Henrietta Maria SP 106 letters; Lasry's DECODE readings answer it.
 
 ## Assumptions for George's review

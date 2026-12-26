@@ -1377,7 +1377,7 @@ Ranked by how firmly the negative is established and how prominent the item was.
 
 **Sebastiano Foscarini (Paris) → the Doge (1680; catalogue 264, DECODE R1871)**: deciphered by Paolo Bonavoglia (crittologia.eu), whose decipherment was offline during the attempt here and was retrieved on 27 Oct 2026 (pointer from Brice Dudout); the project's ciphertext-only attempt failed, key not rebuilt. Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/r1871.html).
 
-**Henrietta Maria's household (St Germain) → Charles I (Sept 1645; catalogue 59, DECODE R785, R790, R923)**: deciphered by George Lasry on DECODE (2020, key "TNA SP 106"); his plaintext taken as it is and his key applied only as a check. Split on 14 Oct 2026 from the joint entry of six letters in four keys. Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/hm1645.html).
+**Henry Jermyn (St Germain) → Lord Digby (Sept 1645; catalogue 59, DECODE R785, R790, R923)**: in print (Adolph 2023, after Richards 1974) and deciphered by George Lasry on DECODE (2020, key "TNA SP 106"); his plaintext taken as it is and his key applied only as a check. Split on 14 Oct 2026 from the joint entry of six letters in four keys. Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/hm1645.html).
 
 **French news letter among Henrietta Maria's household letters (19/29 July 1645; catalogue 59, DECODE R787)**: deciphered by George Lasry on DECODE (2020, key "TNA SP106-2"); his plaintext taken as it is, key applied as a check. Split from hm1645 on 14 Oct 2026. Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/sp106r787.html).
 

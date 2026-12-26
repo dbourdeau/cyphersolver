@@ -18,7 +18,8 @@ the table of names printed in Clarendon State Papers II (1773), p. 242, which gi
 
 Prior art: Eric Sams's decipherment of 1976 is unprinted. Sheila Richards, *Secret Writing in the Public Records* (1974), was
 not seen; the contributor reports, from an online edition of Jermyn's letters, that it prints four neighbouring letters of SP
-106/10 (R785, R790, R923, R929) in clear. Whether it prints this one is not known.
+106/10 (R785, R790, R923, R929) in clear. The edition (Adolph 2023, a PDF, pp. 33-36) was opened on 26 Dec 2026: it has those four and not this
+letter. Whether Richards's book prints this one is not known.
 
 
 **24 Oct 2026, Lasry permission** (Claude Opus 5.5): George Lasry gave permission on 24 Oct 2026 to use his DECODE decryptions with attribution. His plaintext (D3090) is now in the repository as `lasry/R924_decryption.txt` (verbatim, attribution header), and the reading and English carry the credit line. read_share re-measured: see profile; state *read in part* (85 code tokens (58 distinct) his key lacks are the holes; four sense-valued codes count as holes). Credit: George Lasry (decryption on DECODE, used with his permission, 24 Oct 2026).
