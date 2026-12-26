@@ -47,7 +47,11 @@ clear copy, and the first readings of them. The readings are being finished: the
   35 measured pieces clear 0.65 (0.745 to 0.922), none reaches 0.95, the slip to No 298 fails (0.622), and Nos 271, 272, 289 and 291 fail the lint and
   count as not read. Eight decoys scored 0.000 to 0.619, so the share overstates understanding. The contributor withdraws the pooled 0.796 and 0.773.
   The state of every piece stays `decoded, not read` until the maintainers rule. See section Near-miss pass.
-- **Key v9.6 released** (24 Dec 2026, `key/v9_6/`): the refinement of v8 built after the v7/v8 pre-registration,
+- **Correction, 26 Dec 2026: use key v8, not v9.6.** Against clear copies, v9.6 matches fewer groups than v8 in all 47
+  despatches tested, of 1789 to 1793, ten of them of 1792 (sure and probable values, the rule's line). Two changed values are wrong: 3018 is *-s* (v9.6: *-et*) and 485 is
+  *-ni* (v9.6: *-ne*). v9.6 stays filed only as a record. Our own error, found with the clear copies of 1789 and the rule
+  published by Brice Dudout. See section Key v9.6.
+- **Key v9.6 released** (24 Dec 2026, `key/v9_6/`): a revision of v8 built after the v7/v8 pre-registration,
   withheld on Zenodo 10.5281/zenodo.25448421 v1.0 (hashes only) and now filed byte for byte; its SHA-256 matches the
   committed hash (`scripts/check_v9_6_hashes.py`). It fails the contributor's own 65% line: fresh test of v9.4, J2
   62.43%; leave-one-letter-out of v9.6, J2 63.45%. See section Key v9.6.
@@ -525,9 +529,25 @@ Open doubts:
 - 90 differing groups between first and blind second transcriptions (Nos 248, 258, 289, 301, 309, 70) - read: first transcription kept, difference open; checked: transcription (blind second: 4,323 of 4,413 groups agree, 98.0%: No 248 992/993, 258 508/510, 289 540/547, 301 431/433, 309 728/755, 70 1124/1175); image not yet checked; `transcriptions/blind_comparisons/`
 - Transcription doubts listed in each training pair's NOTES (`transcriptions/training/pairs/P*/NOTES.md`) and in `OTHER_DOUBTS_v5.tsv` - read: as listed there; checked: transcription, decode; not settled on the image.
 
-## Key v9.6 (released 24 Dec 2026)
+## Key v9.6 (released 24 Dec 2026; corrected 26 Dec 2026: key v8 is better)
 
-- **What it is.** Keys v9 to v9.6 refine key v8 (19 and 20 Dec 2026, Claude Opus 5.5 and Fable 5.2 agents for Malcolm
+### Correction, 26 December 2026
+
+- **Key v8 is the better key, for 1789 and for every other year we can check. Key v9.6 stays only as a record.** The mistake is ours.
+- Brice Dudout found Warsaw clear copies of sixteen despatches of 1789 and compared key v8 with them (`targets/zablocki1789/verification/clear423/`).
+  With his rule and his files, v8 matches 80.1 to 87.2% of the groups and v9.6 72.8 to 80.6%: lower in all sixteen.
+- The same holds for our own 25 held-out despatches of June 1790 to October 1793 and for six more of 1792 used to build v8: lower in all
+  (sure and probable values).
+  With tentative values counted too, v9.6 is lower in 46 of the 47, by at most 22 groups.
+- Two changed values do most of the harm among the values: 3018 (*-s* made *-et*) and 485 (*-ni* made *-ne*). The clear copies never
+  have *et* or *ne* there, and neither does the evidence column of v9.6. Keys v9.4 and v9.6r carry the same two values. A further loss comes from 22 codes
+  moved from S or P to T.
+- One row per despatch, the script and its limits: `verification/v9_6_clear/RESULTS.md`. AI-checked; no person has checked this by hand.
+- The frozen key files are not changed. No reading, state or share changes: none was made with v9.6.
+
+### As released
+
+- **What it is.** Keys v9 to v9.6 revise key v8 (19 and 20 Dec 2026, Claude Opus 5.5 and Fable 5.2 agents for Malcolm
   McBratney). They were built after the v7/v8 pre-registration, which allowed no further key (section Key v7), so they
   sit outside that protocol and have no held-out test under it. Their own tests are in Zenodo 10.5281/zenodo.25448421.
 - **Files** (`key/v9_6/`, its `README.md`): `key_v9_6.tsv` (figure of record), `key_v9_6r.tsv` (reading-led variant) and
@@ -549,7 +569,7 @@ Open doubts:
 - **Seal.** A separate blind test holds some 1792 material under seal. No decode is filed with this key. The evidence
   columns of the three keys cite no position in Nos 266, 267 or 270 and none in the 11 FRESH2 letters (0 references,
   by script); the key was not run on them for this release.
-- **Reuse.** Text CC BY 4.0, scripts MIT. Issue 1023 builds on keys v8 and key B v3; anyone may build on v9.6 with credit.
+- **Reuse.** Text CC BY 4.0, scripts MIT. Issue 1023 builds on keys v8 and key B v3; for new work please use v8.
 - The 1792 readings and every profile state are unchanged by this release: the 37 stay `decoded, not read`.
 
 ## Remaining gaps
@@ -601,6 +621,8 @@ Steps of the writeup skill, section 0a. `[x]` done, `[ ]` open.
 - The independent audit of PR #1237 and reading review of 4 Dec 2026 (a separate AI session for Malcolm McBratney:
   Claude Opus 5.5 and Claude Fable) found the unmarked changes and the method question fixed in the Review marks
   section and the Bottom line.
+- Brice Dudout: the Warsaw clear copies of the sixteen despatches of 1789 and the comparison rule, which showed that key v9.6
+  is worse than v8 (26 Dec 2026).
 
 ## Prior art
 
@@ -626,11 +648,11 @@ the script as filed; on the same 270 files turned to CRLF: 269 MISMATCH, each wi
 
 ## Folder map
 
-- `key/`: KEY.tsv, frozen keys v6.2, v6.3, v6.4 with evidence, earlier keys; `key/v7/` and `key/v8/` (with the v8 gate). `key/v9_6/`: keys v9.4, v9.6, v9.6r as frozen, with the evidence table (released 24 Dec 2026).
+- `key/`: KEY.tsv, frozen keys v6.2, v6.3, v6.4 with evidence, earlier keys; `key/v7/` and `key/v8/` (with the v8 gate). `key/v9_6/`: keys v9.4, v9.6, v9.6r as frozen, with the evidence table (released 24 Dec 2026; a record only, use v8).
 - `prereg_v7/`: the pre-registration of keys v7 and v8 and of the H1/H2 draw.
 - `transcription/`: blind copies for keys v7 and v8 (`blind_T1T2/`, `blind_T3T4/`) and for H1 and H2 (`blind_H1/`,
   `blind_H2/` with briefs and pack notes).
-- `verification/`: the H1 test (`tools/holdout` format, manifest `MANIFEST_v7_H1.sha256`); `verification/v8_H2/`: the H2 test.
+- `verification/`: the H1 test (`tools/holdout` format, manifest `MANIFEST_v7_H1.sha256`); `verification/v8_H2/`: the H2 test; `verification/v9_6_clear/`: keys v8 and v9.6 against clear copies (26 Dec 2026).
 - `transcriptions/`: training (glossed pages, pairs), held-out (cipher, clear, blind, adjudication), 1792 targets
   (freezes, blind second), blind comparisons, `DOUBTS_1792.md`.
 - `tests/`: every held-out test (inputs, conversion, outputs with controls, manifests), draws, early tests, results table,
