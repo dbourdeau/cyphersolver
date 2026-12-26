@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "moscow1920tchk",
+ "title": "Moscow to Tashkent, five-figure telegram on foreign policy, spring 1920 (CAW-WBH I.301.8.657, catalogue 12166)",
+ "documents": [
+  {
+   "id": "telegram",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.657, part 2, PDF pp. 118 and 130-135",
+   "date": "undated; spring 1920 by the content",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Moscow (MSK) to Tashkent (TCHK)",
+   "language": "Russian",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 750,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=130",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent (issue #4288). Not compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two figures for each letter, one to five numbers for a letter, 98 of 100 pairs used; sent in groups of five, the pairs run on over the groups.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "where": "The Polish bureau wrote the letters over sheet 8 (p. 135) at the time; no reading of sheets 2-7 is known.",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Vincent Johansson directed the work (Google Gemini). No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "750 groups on seven sheets copied from the scans by the contributor's agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The Polish bureau's letters on sheet 8 set against the pairs, counted from the right start: 71 values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: the 71 values alone, on the six sheets without a gloss, cover 1,364 of 1,634 pairs; Russian letter pairs 614 of 1,126, best of 10,000 shuffled keys 361.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: pairs formed again from the groups, same output; 226 of 322 words exact. Scans not compared.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "71 pairs from the Polish letters on the last sheet, the others from the text of the six sheets without a gloss.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "fraction_read": 0.7019,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 226 of 322 words exact in the output of the key.",
+  "key_evidence": "The values from the glossed sheet 8 read the six sheets without a gloss.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 12166.",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Transcription, key, reading and translation, with Google Gemini; MIT licence.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4288"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "telegram"
+    ],
+    "label": "Sheets 2 to 8",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read in part",
+    "cipher_words": 322,
+    "holes": 96,
+    "read_share": 0.7019,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4288 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Russian from the first sheet to the last; the sense of nearly every sentence is clear. Three words in ten carry a wrong or missing letter, mostly one. Pairs formed again from the groups; scans not compared."
+    },
+    "summary": "Moscow reproves Tashkent for a foreign policy of its own in Persia, Khiva, Afghanistan and towards England, and orders it to carry out the policy of the centre. The Viceroy of India is the example."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "96 words with a wrong or missing letter",
+    "blocker": "workable",
+    "detail": "compare the figures with the scans"
+   },
+   {
+    "item": "groups with a figure missed by the operator",
+    "blocker": "illegible",
+    "detail": "one reception known"
+   },
+   {
+    "item": "sheet 1",
+    "blocker": "needs-physical-access",
+    "detail": "not in this file"
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked. No person has checked the reading."
+ }
+}

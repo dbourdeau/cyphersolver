@@ -3,9 +3,9 @@ scripts/judge.py takes "[?: 27] uanto" (quanto) as one hole and one strict word.
 reading/split_words_2026-12-26.tsv are one word, strict only if every piece is. Three counts are printed per letter: as judge.py
 counts; with the split words joined; and with the halves of words broken at a line end joined as well (judge.py counts them
 once per half). The judge, the keys, the transcriptions and the readings are not changed.
-Usage (from the target folder): python3 -I scripts/count_whole_words.py [KEY for condestable1675, default verification/key_v9a.tsv; the figures of PR #4213 are for key_v9.tsv]"""
+Usage (from the target folder): python3 -I scripts/count_whole_words.py [KEY for condestable1675, default verification/key_v9b.tsv; the figures of PR #4213 are for key_v9.tsv]"""
 import os, subprocess, sys
-KEY = sys.argv[1] if len(sys.argv) > 1 else 'verification/key_v9a.tsv'
+KEY = sys.argv[1] if len(sys.argv) > 1 else 'verification/key_v9b.tsv'
 SETS = [('condestable1675', KEY, 'transcription/%s_cipher_settled.tsv', 'reading/%s_reading_keyv9.md',
          '0913 0619 0828 1120 2409n123 2409n054 2409n144 2409n156 2414n073 2414n034 2414n089 2410n040 2411f001', {}),
         ('monterrey1674', 'verification/key_v5.tsv', 'transcription/judge/%s_merged.tsv', 'reading/judge/%s.md',

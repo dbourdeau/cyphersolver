@@ -15,6 +15,8 @@ because our round-18 comment named that folder by mistake; they were moved here 
 with the two scripts renamed `replay_rakoczi1704b.py` and `permutation_control_rakoczi1704b.py` and the README's
 folder references updated.
 
+The same table fits the sign passages of János Pápai's letter to Rákóczi, Belgrade, 6 March 1710 (Andrew Sabo, issue #4216): [`targets/papai1710/`](../papai1710/), decoded in part, not read.
+
 ## Contributed
 
 Vincent Johansson (OrjanLax345, with Gemini/Antigravity): issue #2793 (19 Dec 2026, the decipherment, the segmented

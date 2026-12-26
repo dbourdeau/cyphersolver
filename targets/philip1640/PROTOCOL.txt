@@ -1,0 +1,20 @@
+PROTOCOL, 26 Dec 2026. ACA, Colecciones, Autografos, I,4,I (25 May 1640) and I,4,J (27 May 1640).
+Hashed before measure.py is run for the first time.
+
+Question. Does the published key of targets/philip1638 (key_K3k_read.tsv, unchanged) read these two letters?
+Key: taken as it stands on origin/main; no value added, removed or changed for this test.
+Transcriptions: transcription_I4I.txt and transcription_I4J.txt, copied from the PARES images (1163 x 1562 and 1152 x 1576 px).
+
+Already seen before this protocol (declared). Line 1 of I,4,I was read by eye with K3k on the first screen view, and line 2 when the
+images were enlarged; these two lines served to match the sign shapes with the labels of K3k. They are NOT scored.
+While copying, a few words further on in I,4,I (lines 3 and 4) were also recognised by eye. No other line was decoded on purpose.
+The test is therefore not fully blind for I,4,I; I,4,J was not decoded.
+
+Labels. chevron ^ = K3k's null chevron; slanted stroke = K3k's s sign; barred long s = f (r); looped H = H (t); p with barred tail = n sign;
+hooked e/rho = the large looped C sign; backward 2 = the cursive z/3 (a). m has two values in the key (s, p): p is fixed for the score.
+
+Score. Mean log-probability of 4-letter sequences, model from Don Quijote, spelling normalised (h dropped, v=u, j=y=i); tokens without
+a value cut the text. Controls: 2000 keys with the values permuted among the tokens used, inside three length classes.
+Pass: z >= 5 AND no control reaches the key, on "I4J all" and on "both". One run. Reported whatever it gives.
+A pass says that the key fits. It does not by itself make any word sure: words are graded one by one in the reading.
+Limit: the hashes stay on this machine until the pull request; they are not timestamped by a third party.

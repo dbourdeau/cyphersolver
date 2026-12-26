@@ -11,7 +11,9 @@ Cipher words as the key gives them (decryption.txt), then the reading. [ ] in th
 | L07 | [Preterea] remectendose [V. Ex.] nel re cato lic? | Preterea, remectendose V. Ex. nel Re Catolic[o], |
 | L08 | per essere lui un pucto e tano quanto | per essere lui un pucto, è tan[t]o quanto |
 | L09 | remectersi in monsignor de ceura | remectersi in Monsignor de Ceura, |
-| L10 | [che e il magior] inimico [che habbia ...] | che è il magior inimico che l'habbia; però voglia considerar ben a' casi soi ... |
+| L10 | [che e il magior] inimico [che lhabbia ...] | che è il magior inimico che l'habbia; però voglia considerar ben a' casi soi ... |
+
+*[frate]* and *[ha]* (L01) are not counted as read: each rests on a sign that occurs only once in the letter (notes below). *lic?* (L07) and *tano* (L08) are not counted either.
 
 Notes on the reading:
 - "frate" (L01): the first sign occurs only here and has no value from elsewhere; *frate* is the only word that fits "El ?rate ne scrive che". Settled by context only.

@@ -1,0 +1,38 @@
+# The 31 values of key-stage1.tsv that differ from the Van Haeften key v4 (../key.tsv), as B. Dudout's PR #4013 counted them on 26 Dec 2026 (20 sure in v4, 11 probable; result.txt and shared_codes.tsv in this folder).
+# Gone through on 26 Dec 2026 by Claude Code (Claude Opus 5.5) for Team CIARA: each place of our value was read again in our alignments, with v4's values for the groups around it. No person has checked it.
+# Marks as PR #4013 matched them: our # = v4 +, our + = v4 -, our : = v4 °, our o = v4 ", our v = no mark.
+# Columns: our code; v4's code; our value; its class in key-stage1.tsv; v4's value; v4's status and the count column of ../key.tsv; verdict; evidence.
+# Verdicts: "same word" = the two values are spellings or cuts of the same word, and either reads our letters; "v4 fits" = read with v4's values around it, our letters take v4's value, and our stage-one line-up was a group off or cut the word in the wrong place; "ours fits" = our value fits between v4's values and v4's own is weaker here; "mark misread" = the scan shows a different mark, under which our value and v4's agree; "open" = not settled.
+# Places are letter, scan, line and position in our transcriptions, as in key-places.tsv. "(v4)" after a value: that value is v4's. key-stage1.tsv is left as it was tested; see NOTES.md.
+code	v4_code	ours	class	v4	v4_status	verdict	evidence
+73#	73+	wordt	S	word	sure, 1	same word	Spelling. No 13 91R L13.1.
+161#	161+	zig	X	zich	sure, 10	same word	Spelling. No 55 239R L09.8; No 62 268R L08.8.
+736+	736-	kan	X	caan	sure, 1	same word	Spelling. No 62 269L L16.5 and L20.8.
+965v	965	vrede	X	vreede	sure, 3	same word	Spelling. No 55 239R L09.15; No 62 269L L26.10.
+791+	791-	-ige	X-	igen	sure, 8	same word	With or without the final n: our four places read -ige (weinige, gewigtige, heilige twice; No 55 239R L07.2, No 62 272R L36.5, L43.9, L43.11).
+195o	195"	naar-	S	na	sure, 1	same word	The clerk wrote "naarkoming" at No 62 272R L43.12, where 195o 667+ 800+ = naar/na-kom-ing (667- kom and 800- ing in v4; our alignment left 800+ as a null there).
+240#	240+	hof	X	dit	sure, 2	v4 fits	One group off at both places: No 13 92L L16 129o aan (v4), 240# dit, 485# hof; No 62 269L L18 512o zal (v4), 240# dit, 485# hof, then 312: 21: 332: beweeg-en zyn (v4). So 485# would be hof (it has no value in v4).
+927+	927-	af-	X	lo	sure, 4	v4 fits	No 62 269L L22: 135o 927+ 677+ 800+ 831+ = af-lo-?-ing-en (135" af, probable; 800- ing; 831- en; all v4). At 268R L12 the af would be the group before, 271:, which v4 has as bataafsc (probable).
+331:	331°	van	S	te	sure, 10	v4 fits	One group off at No 55 239R L04: 526v van (v4), 271: af?, 331: te, then dingen (800+ ing, 831+ en). Our second place, No 62 269L L32.8, already reads te in our alignment (it is marked as a clash there).
+312:	312°	be-	S	beweeg	sure, 2	v4 fits	No 62 269L L18: 312: 21: 332: = beweeg-en zyn (312° beweeg, 21° en, 332° zijn; all v4), where our stage-one cut bewegen into three groups and left zyn without one. L23-24: 517o 312: 21: = te beweeg-en (517" te in v4).
+332:	332°	-gen	S	zijn	sure, 3	v4 fits	As 312:. At No 62 269L L24 our line-up then moves one group: 257: zal, 332: zyn, ..., 820: egter (v4), 129o aan-nemen (129" aan in v4).
+820:	820°	als	S	egter	probable, 1	v4 fits	One group off at all three places: No 55 239R L05 820: echter, 53: als (v4), 983o politiek(e), 20v reden (v4), 345v en (v4); No 62 269L L23 877v het (v4), 820: egter, 113o moeyelyk (113" moeielyk in v4), 517o te (v4); L24 820: egter.
+345v	345	redenen	S	en	sure, 4	v4 fits	No 55 239R L05: 20v reden (v4) + 345v en (v4). Our stage-one gave 345v the whole word and 20v to "politieke".
+530:	530°	dat	X	dat de	sure, 7	v4 fits	The de is in 530: at both places: No 13 91R L15 530: 40v 165v = dat de, be, st(emming) (40 be; 165 st, probable; v4); No 62 269L L20 530: dat de, then voorwaardens (884 en and 804 s in v4).
+324:	324°	benoeming	X	ben	probable, 2	v4 fits	No 13 92L L17: 324: 974: 800+ 941v = ben-oem-ing zoude (974° oem, probable; 800- ing; 941 zoude; all v4). At L20 the same word (324: 95: 179: 800+) is not resolved.
+155#	155+	zeker-	S	zekerheid	sure, 1	v4 fits	155# alone is zekerheid at both places: No 62 268R L10 155# 147# (147+ is a full stop in v4, probable); 269L L31 121o 214o 155# = nade-re zekerheid.
+837v	837	wei-	X	we	sure, 5	v4 fits	Both places read 837v 109# 715+ or 791+ = we-in-ig(e) (No 55 239R L06.17; No 62 269L L21.6). Our own key has 109# in, so our wei- would spell weiinig.
+121o	121"	na-	S	naade	probable, 3	v4 fits	No 62 269L L31: 121o 214o 155# = nade-re zekerheid. Since 155# alone is zekerheid, 121o carries nade (v4 naade), not na-.
+100+	100-	door	X	door het	probable, 2	ours fits	door alone at three places: No 55 239R L02.14 and No 62 268R L06.13 (door de, with de given no group in our alignment) and 268R L12.13 (door middel van).
+106:	106°	aan-	X	aanden	probable, 3	ours fits	aan-biedingen at No 55 239R L01 and No 62 268R L07 (106: 163: 800+ 831+). v4's aanden would read aan den bied-.
+163:	163°	-bie-	X-	aanbied	sure, 2	ours fits	The group is bied: 106: 163: 800+ 831+ = aan-bied-ing-en (No 55 239R L01; No 62 268R L07), and at No 62 269L L21 555: 163: 21: = aan-bied-en with v4's own 555° aan and 21° en. Ours is a letter short; v4's takes in the aan of the group before.
+201v	201	plan	X	in	probable, 2	ours fits	plan at both places between v4's values: No 62 269L L19 dit plan ge-e-ischt (484- ge, 524- e); L25 oostenryksch plan aan te raden (817" aan, 272 te). 904o stands before it both times.
+627v	627	vier	X	e	probable, 1	ours fits	No 62 268R L14 586v 627v 108# = tot vier en (twintig) (586 tot, 108+ en; v4); 269L L15 805: 586v 627v = drie tot vier (tonnen) (805° drie, 586 tot; v4).
+732:	732°	comp	S	de	probable, 1	ours fits	No 62 268R L05: 831+ 732: 154# = en comp zeer, for Hope en Comp. (831- en, 154+ zeer; v4). v4's one place stands before "compli".
+776+	776-	hoog	S	hoo	probable, 1	ours fits	No 62 268R L05: 154# 776+ 484+ = zeer hoog ge(spannen) (154+ zeer, 484- ge; v4). hoo would leave out the g.
+813v	813	vou-	X	v	probable, 1	ours fits	vou- at three places: voute = 813v 30# or 36# (30+ and 36+ te in v4) at No 55 239R L02.4 and No 62 268R L06.9; eenvoudig at 269L L22.3 (16- dig, probable, in v4).
+22+	22-	meer-	S	dochdat	sure, 1	mark misread	Its one place, No 13 91R L07.9, is 22o on the scan (a ring; checked 26 Dec). 22o meer- is already in our key (from L15.10) and agrees with v4's 22" meer. The cross 22+ at No 13 L06.12 (checked: a cross) follows 136# was where the clerk wrote "was doch" (136+ was, 22- dochdat; v4).
+640:	640°	voor-	S	cam	sure, 5	mark misread	Its one place, No 62 268R L04.14, is 640v on the scan, and the next group is 392v, not 392: (checked 26 Dec): 640v 392v = voor-stellen (640 voor, 392 stellen; v4). 640v voor- is already in our key.
+676:	676°	alles	X	dan	sure, 4	open	Read with v4, No 55 239R L08 gives 21: en, 676: dan, 476: is and 609v 927+ 875o ver-lo-ren in the clerk's order (en dan is alles verlooren). At No 62 269L L32.6 (dit alles cordaat te melden, with 331° te and 100" meld- in v4) dan does not fit.
+749+	749-	af	S	hand	probable, 6	open	With 331: = te (above), the af of No 55 239R L04 moves to 271:, and 749+ begins dingen. hand does not fit there either.
+115#	115+	gevraagd	X	agen	sure, 2	open	The same verb cut differently: at both places (No 13 91R L06.10 and L12.15) 650v ge (v4) stands before 115#, so ours takes in the ge- and 115# would be -vraagd; v4's two places read vra + agen. Around L06.10 v4 gives 361v rij (of Savary), 136# was, 22+ doch, 448o nog; around L12.15, 73# word, 803v men, 844v wil.

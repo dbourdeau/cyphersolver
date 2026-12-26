@@ -11,15 +11,26 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Viktor Kopp, Berlin to Georgy Chicherin, Moscow, as relayed through Nauen",
-      "places": {"from": "Berlin", "to": "Moscow"},
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 2,
       "cleartext_in_document": "separate passages",
       "plaintext": {
-        "location": ["none"],
+        "location": [
+          "none"
+        ],
         "source": "Clear routing and signature fields surround the cipher body. No exact earlier reading of the body was found in the local evidence."
       },
-      "length": {"tokens": 881, "distinct": 26, "unit": "letters", "measured": true, "file": "ciphertext.txt"},
+      "length": {
+        "tokens": 881,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=2",
@@ -35,15 +46,26 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Berlin relay 208 to Georgy Chicherin, Moscow. Paired with the signed typed copy.",
-      "places": {"from": "Berlin", "to": "Moscow"},
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 2,
       "cleartext_in_document": "separate passages",
       "plaintext": {
-        "location": ["none"],
+        "location": [
+          "none"
+        ],
         "source": "The header and service marks surround a parallel ciphertext. The body ends at EDAPI."
       },
-      "length": {"tokens": 644, "distinct": 26, "unit": "letters", "measured": true, "file": "wires/hand-385.txt"},
+      "length": {
+        "tokens": 644,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "wires/hand-385.txt"
+      },
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=15",
@@ -53,31 +75,51 @@
     }
   ],
   "system": {
-    "types": ["transposition"],
+    "types": [
+      "transposition"
+    ],
     "summary": "Provisional ragged columnar transposition at width 31 on a modeled 917-cell frame.",
     "symbol_kind": "letters",
     "distinct_symbols": 26,
-    "diacritics": {"used": false},
-    "homophones": {"used": false},
-    "nomenclator": {"present": false},
-    "nulls": {"present": "unknown"},
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
     "key_order": "not applicable",
     "word_division": "partial"
   },
   "conditions": {
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12",
+    "last_date": "2026-12-26",
     "human_role": "Andrew Beling directed the research. GPT-6.3 Astra (high) coordinated the work, ran the typed-only key searches and original controls, and recorded the tentative 22-letter strip. GPT-6.2 Sol (high) traced and transcribed the archive witnesses, independently read the frozen projection, and prepared and replayed the dossier.",
-    "models": ["GPT-6.2 Sol (high)", "GPT-6.3 Astra (high)"],
+    "models": [
+      "GPT-6.2 Sol (high)",
+      "GPT-6.3 Astra (high)"
+    ],
     "attack": "ciphertext-only",
-    "inputs": ["images", "transcription"],
+    "inputs": [
+      "images",
+      "transcription"
+    ],
     "prior_solution": {
       "exists": "unknown",
       "found": "not found",
       "used": false,
       "where": "No exact earlier priority appears in the checked local catalogues, profiles, claims or PR records. Earlier partially related Kopp readings contribute context and reference model material."
     },
-    "tools": ["Seeded simulated annealing", "Russian transliteration four-gram scoring", "Fixed-rank witness transfer"]
+    "tools": [
+      "Seeded simulated annealing",
+      "Russian transliteration four-gram scoring",
+      "Fixed-rank witness transfer"
+    ]
   },
   "solution": [
     {
@@ -89,14 +131,20 @@
     {
       "date": "2026-12-12",
       "kind": "solver",
-      "technique": ["simulated annealing", "language-model scoring"],
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
       "result": "failed",
       "what": "The width-19–34 literal and padded screens without a fitted gap, and the raw 28-mask insertion trial, produced much weaker alternatives."
     },
     {
       "date": "2026-12-12",
       "kind": "solver",
-      "technique": ["simulated annealing", "language-model scoring"],
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
       "result": "partial",
       "what": "The three padded typescript variants recover the same 31-column rank on a 917-cell frame and place the 25-mask insertion after working slot 180."
     },
@@ -117,6 +165,15 @@
       "kind": "reading",
       "result": "partial",
       "what": "The frozen masked projection suggests a continuation of number 384 from Łapiński and a commentary on Polish party politics. The bilingual rendering records unresolved words, serial interpretation and closing."
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Third copy of the message (part 1, PDF p. 14, catalogue 11185), found by Vincent Johansson: its letters put into the 36 open places of the frozen projection, column order unchanged; 32 filled, and they complete Russian words.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -124,10 +181,17 @@
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "The trial order and gap came from typed ciphertext and a general corpus, under an explicit frame hypothesis. The manuscript provided a later parallel-ciphertext check at fixed order.",
-    "key_file": ["key.json"],
+    "key_file": [
+      "key.json"
+    ],
     "key_evidence": "Three normalizations agree on width, rank and gap. The selected typed result exceeds the 39 matched refits. An image-derived 23-letter strip strengthens the frozen projection under separate permutation and shift controls. The tests condition on the chosen layout and compare copies of one dispatch.",
-    "contribution": ["transcription", "key recovered"],
-    "verification": ["matched control"],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
     "validation": {
       "date": "2026-12-12",
       "verdict": "weak",
@@ -137,16 +201,63 @@
     },
     "provenance": "contributed",
     "credits": [
-      {"who": "bourdeau", "role": "pointer", "note": "Catalogue work on the related Warsaw Kopp series supplies comparison records.", "source": "PRIOR_ART.md"},
-      {"who": "vandergalien", "role": "pointer", "note": "Earlier related Kopp readings contribute context and reference-corpus material. The December Kopp no. 673 reading has prior priority for its analogous continuation formula.", "source": "https://cyphersolver.com/kopp1920.html"},
-      {"who": "gemini4carbon", "role": "pointer", "note": "tttzqw with Gemini 4 Carbon supplied reference corpus and controls precedent.", "source": "https://cyphersolver.com/stomoniakov1921.html"},
-      {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed and compared the two October Warsaw intercepts.", "source": "NOTES.md"},
-      {"who": "ajbeling", "role": "new cipher with solution", "date": "2026-12-12", "note": "With AI agents, identified the October witness pair and recovered and tested the provisional width-31 order from the typescript and documented the manuscript comparison.", "covers": "provisional order for the 917-cell typed frame of the October 385/395 dispatch", "source": "RECOVERY.md"}
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue work on the related Warsaw Kopp series supplies comparison records.",
+        "source": "PRIOR_ART.md"
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Earlier related Kopp readings contribute context and reference-corpus material. The December Kopp no. 673 reading has prior priority for its analogous continuation formula.",
+        "source": "https://cyphersolver.com/kopp1920.html"
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "pointer",
+        "note": "tttzqw with Gemini 4 Carbon supplied reference corpus and controls precedent.",
+        "source": "https://cyphersolver.com/stomoniakov1921.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, transcribed and compared the two October Warsaw intercepts.",
+        "source": "NOTES.md"
+      },
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, identified the October witness pair and recovered and tested the provisional width-31 order from the typescript and documented the manuscript comparison.",
+        "covers": "provisional order for the 917-cell typed frame of the October 385/395 dispatch",
+        "source": "RECOVERY.md"
+      },
+      {
+        "who": "johansson",
+        "role": "verification",
+        "note": "Found and copied the complete third copy, which confirms the column order and the missing 25 letters; with Google Gemini, MIT licence.",
+        "date": "2026-12-26",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4291"
+      }
     ],
     "gaps": [
-      {"item": "Serial and adjacent installments", "blocker": "workable", "detail": "The typed 395 and apparent handwritten 385 are both preserved. Neither the projected antecedent 384 nor the successor has been identified."},
-      {"item": "Glyph and projection uncertainty", "blocker": "workable", "detail": "The manuscript leaves G/Q and P/F open in the strip. The fit conditions on three local pads and an inferred gap. Multiple passages and the closing remain editorial."},
-      {"item": "Independent reuse", "blocker": "not-attempted", "detail": "A separate dispatch or historical key sheet has yet to corroborate this candidate order."}
+      {
+        "item": "Serial and adjacent installments",
+        "blocker": "workable",
+        "detail": "The typed 395 and apparent handwritten 385 are both preserved. Neither the projected antecedent 384 nor the successor has been identified."
+      },
+      {
+        "item": "Glyph and projection uncertainty",
+        "blocker": "workable",
+        "detail": "The manuscript leaves G/Q and P/F open in the strip. The fit conditions on three local pads and an inferred gap. Multiple passages and the closing remain editorial."
+      },
+      {
+        "item": "Independent reuse",
+        "blocker": "not-attempted",
+        "detail": "A separate dispatch or historical key sheet has yet to corroborate this candidate order."
+      }
     ],
     "texts": [
       {

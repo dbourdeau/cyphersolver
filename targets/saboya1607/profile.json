@@ -1,0 +1,259 @@
+{
+ "schema_version": 1,
+ "target": "saboya1607",
+ "title": "The Duke of Savoy to Philip III, Rivoli, 28 April 1607 (BNE Mss/1492, f. 299)",
+ "documents": [
+  {
+   "id": "f299r",
+   "read": "read in part",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/1492, f. 299r",
+   "date": "28 April 1607",
+   "year": 1607,
+   "country": "Italy",
+   "route": "Charles Emmanuel I, Duke of Savoy -> Philip III of Spain",
+   "places": {
+    "from": "Rivoli (\"Ribol\")",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 888,
+    "distinct": 29,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=f2a609a2-4b06-4c18-8437-000108900d64&page=302",
+    "image_quality": "fair",
+    "notes": "A chronicler's copy, not the original. One reader (a model). Small, similar signs; copying errors and misreadings cannot be told apart yet."
+   }
+  },
+  {
+   "id": "f299v",
+   "read": "not read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/1492, f. 299v",
+   "date": "28 April 1607",
+   "year": 1607,
+   "country": "Italy",
+   "route": "Charles Emmanuel I, Duke of Savoy -> Philip III of Spain",
+   "places": {
+    "from": "Rivoli (\"Ribol\")",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 473,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=f2a609a2-4b06-4c18-8437-000108900d64&page=302",
+    "image_quality": "fair",
+    "notes": "A chronicler's copy, not the original. One reader (a model). Small, similar signs; copying errors and misreadings cannot be told apart yet."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "One sign for each letter, with two or three signs for a, e, l, n, o, r, s and u; 29 signs; words run on. Some words are in clear among the signs, one of them (Jusepe, ten times) perhaps a cover name for the king.",
+  "symbol_kind": "digits and symbols",
+  "word_division": "none",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor; archives and printed editions not checked. The duke's cipher of 28 December 1606 to the Duke of Nemours, described by S. Tomokiyo (cryptiana, savoy2.htm), is another system: numbers for syllables and words.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Carlos Ortega (coforfe) directed the work. No person has checked the signs or the reading.",
+  "tools": [
+   "Python scripts"
+  ],
+  "models": [
+   "Claude (Claude Code), run by Carlos Ortega"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "39 lines of cipher transcribed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Letter tables annealed on f. 299r with four-letter statistics of Don Quixote, then checked by hand on the photographs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Table tried once on f. 299v: 0 of 473 signs without a value; -1.15 per letter, best of 1,000 shuffled tables -1.57 (contributor's record).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "F. 299r read in part; f. 299v gives phrases only.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "language-model scoring"
+   ],
+   "what": "Maintainers' review: the key gives the contributor's output on all 39 lines; repository model es-golden-age-nospace: -2.57 (f. 299r) and -2.99 (f. 299v) per letter, best of 500 shuffled tables -4.65 and -4.53.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solved from f. 299r by annealing over letter tables with a Spanish letter model, then checked sign by sign; tried on f. 299v.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.541,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "Counted in letters, f. 299r only: 480 of 888 letters stand in 127 words that the key gives whole. F. 299v (473 letters) is decoded, not read, and is not counted.",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11984.",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "note": "Transcription, key, reading and translation, with Claude Code; CC BY 4.0.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4274"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f. 299r: about 100 words not understood or put right",
+    "blocker": "workable",
+    "detail": "compare the similar small signs again on enlarged images; a second reading blind to the first"
+   },
+   {
+    "item": "f. 299v: phrases only",
+    "blocker": "workable",
+    "detail": "the same; the key gives a value to every sign, but the text is too faulty to build sentences"
+   },
+   {
+    "item": "the words in clear (Jusepe, aumenta, a cuenta, azer, ples, quan)",
+    "blocker": "open-codes",
+    "detail": "cover names or fillers, not explained"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f299r",
+    "label": "f. 299r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "f. 299r",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.541,
+    "floor_used": false,
+    "summary": "The duke seems to write about the choice of a pope: Serafino, Verona and Baronio are of the party against the king's. Cardinal Aldobrandino is in bed with a continuous fever. Among those put forward, creatures of Aldobrandino, one could easily be chosen, and Cardinal Ginnasi would have his support.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4274 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish in stretches, with cardinals of 1607 named in full; about half of the letters are in words put right or not understood."
+    },
+    "note": "Share by letters: 480 of 888."
+   },
+   {
+    "doc": "f299v",
+    "label": "f. 299v",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "f. 299v",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "Phrases only: so many interests, some who are not of the Germans, others of other factions."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. Contributor's repository: https://github.com/coforfe/carta-saboya-1607",
+  "key_evidence": "The table made on f. 299r was tried once on f. 299v, set aside before: every sign had a value and the letters score as faulty Spanish, far above shuffled tables. The names Aldobrandino, Baronio, Serafino, Verona and Gimnasio are cardinals of 1607."
+ }
+}
