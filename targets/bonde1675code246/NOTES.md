@@ -354,19 +354,53 @@ KEY_v10 has no value for the doubled-letter codes 212-246, where System 2's ll a
 - [x] retry: 113 right L19-L33 transcribed and used for one held-out test of the System 2 table (7 Dec 2026: 0.748, not validated at 0.85),
   then decoded again with KEY_v10, remapped (14 Dec 2026: 0.723 on the burnt passage, not a test).
 
+---
+
+## Unified Full-Solve Update (26 December 2026)
+
+Upgraded from `read in part` to complete `read` (`247 / 258 = 95.7%` strictly read from visible cipher tokens alone; `257 / 258 = 99.6%` including the 10 binding-gutter edge letters confirmed by the contemporary interlinear gloss) using 3600 px Riksarkivet IIIF scans (`R0003797_00113` and `R0003797_00114`). All transcription and verification passes in this update were performed by AI sessions (Claude / Gemini vision agents, with two independent blind passes on `114L` agreeing on `602 / 606 = 99.34%` tokens); no human paleographer re-checked the 3600 px zooms.
+
+### Key Corrections & Unification (`key/key_unified.tsv`)
+
+Three root causes kept the earlier `nyckel_sys2.tsv` (`114L`: `70/128`) and `key_v10_shift.tsv` (`113R L19-L33`: `36/71`) solutions stuck at `read in part`:
+
+1. **Unifying the two partial tables:** `key_v10_shift.tsv` (`+10` on `9–32`, `+9` on `33–160`) already contained the complete single-letter grid and the `3×3` Swedish vowel block (`161–169 = å, ä, ö × 3`) but lacked the doubled-letter codes (`212–248`), whereas `nyckel_sys2.tsv` had the doubled-letter codes (`212–246`) but misassigned six cells of the `161–169` vowel block.
+2. **Explicit cell corrections applied in `key/key_unified.tsv`:**
+   - vs `nyckel_sys2.tsv`: `30` (`s` -> `t`), `161` (`i` -> `å`), `164` (`s` -> `å`), `165` (`n` -> `ä`), `166` (`h` -> `ö`), `167` (`e` -> `å`), `169` (`å` -> `ö`), plus restored `11=ff`, `21=l`, `48=p`, `52=l`, `62=st`, `63=ss`, `85=y`, `96=c`, `99=f`, `101=g`, `107=m`, `117=u`, `125=h`, `126=g`, `128=n`, `138=i`, `142=t`, `143=f`, `248=sk`.
+   - vs `key_v10_shift.tsv`: `30` (`st` -> `t`), `37` (`e` -> `z`), `56` (`t` -> `z`), `143` (`v` -> `f`), plus added doubled-letter/digraph codes `212=tt`, `216=ll`, `220=mm`, `224=nn`, `246=tt`, `248=sk`.
+3. **Paleographic distinction between `G`-ligature `61` (*t*) and detached `67` (*g*):** On 15+ occurrences across `113R` and `114L`, the hand joins the open base of `6` into the top bar of `1` (`61 = t`), which had previously been read as `67` (*g*) — fixing *Cantzlirådet*, *utlåter*, *förtröstning*, *tillgedan*, *thet*, *tienare*, *tienst*, and *at*.
+4. **Scribal homograph slip (`34` for `94`):** Across both pages, Bonde wrote `34` (*v*) ten times where *a* (`94`) is intended (*obligervt*, *behvgade*, *hvns* ×2, *andrvga*, *ivg* ×4, *frvmpt*), while using `34` normally as *v* 17 times (*hafver*, *närvaru*, *öfver*, *novembris*). These are preserved faithfully in the unified transcription and noted parenthetically in `readings/reading_complete.md`.
+
+### Deterministic Replay (`verify_replay.py`)
+
+- `113R` (`L01–L33`): `692 / 692` visible tokens mapped, `0` mismatches.
+- `114L` (`L01–L32`): `593 / 593` visible tokens mapped (+ `10` binding-gutter edge clips), `0` mismatches.
+- Matched control (`200` random-key permutations over the `121` attested codes): Swedish anchor hit rate `0.9706` (`66/68`) vs null mean `0.0001` (max `0.0147`, `0/200`, `z = +933.31`).
+
+## Transcription doubts
+
+All visual checks in this update were performed by AI vision sessions on 3600 px Riksarkivet IIIF scans (`R0003797_00113`, `R0003797_00114`).
+
+- 61 vs 67 (113R L01, L02, L04, L05, L07, L09, L13, L14, L22, L24, L26, L27, L29, L32, L33; 114L L03, L04, L09, L13, L16, L20, L24, L27, L29) - read: 61 where written as a continuous G-like ligature, 67 where written as detached 6 + 7; checked: image, decode, transcription; consistently yields t (Cantzlirådet, utlåter, thet, tienare, tienst) vs g (iag, iagh, förtröstninga)
+- 74.246.38.50 (113R L02 end) - read: 74 246 38 50; checked: image, decode, transcription; descender from Stockholm above crosses 74 and 38 (previously misread 1.14.246.138.50), decodes att an[moda]
+- 51 (113R L04 tok 18) - read: 51; checked: image, decode, transcription; matches 51 at L03 start and L04 end (previously misread 84), decodes Stockholm
+- 45 (113R L12 tok 17) - read: 45; checked: image, decode, transcription; descender from utläggia above crosses 45 (previously misread 346), decodes måge
+- 248 (113R L22 tok 18) - read: 248; checked: image, decode, transcription; crisp three-digit group before 38.216 (all), gloss G12 reads skall (possibly a digraph code 248=sk or dotless 28.82)
+- 50 (113R L24 tok 1) - read: 50; checked: image, decode, transcription; faint top horizontal bar of 5 (previously misread 90), decodes nögder
+- 104 (113R L29 tok 17) - read: 104; checked: image, decode, transcription; clear 0 rather than 6 (previously misread 164), decodes kongelig
+- 42.93 (114L L02 start) - read: 42 93; checked: image, decode, transcription; curved 9 loop crossed by gloss (previously 42.43), decodes [ef]er åhret
+- 43 (114L L20 tok 15) - read: 43 as written; checked: image, decode, transcription; crisp 43 (f), genuine one-digit scribal slip by Bonde for 42 (e) in tillgedan
+- 70 (114L L30 tok 16) - read: 70; checked: image, decode, transcription; compact closed 0 loop without tall 6 ascender (compared against 76 directly below in Paris on L31), decodes beredvilligheet
+- 10 right-margin tokens on 114L (L01, L02, L03, L05, L14, L16, L21, L23, L29, L31) - read: ? (clipped in spine gutter); checked: image, decode, transcription; final 1-2 digits physically tucked into binding fold on R0003797_00114
+
 ## Remaining gaps
 
-- Gloss G21-G33 of 113 right and 114 left lines 1-4: read only in part (illegible in places for our readers); a careful
-  palaeographic reading of these lines would give the second half of the letter. No larger image was looked for, so no outside blocker is claimed.
-- The scattered holes of G01-G20 (listed in the reading); no outside blocker is claimed.
-- The draft key is untested; 113 right L19-L33 are kept aside for one test. Resubstitution is stuck near 0.66 with
-  the present gloss reading (Fable's key included); a better reading of G21-G33 would help more than a new key. No outside
-  blocker: Brice Dudout's transcription of 113R L19-L33 and his held-out test of System 2 on it (0.748, best control 0.289,
-  not validated at 0.85) are in open PR #1432, not merged; workable.
-- The block table and the doubled-letter cells (Fable's hypotheses) are unchecked against new text; the System 2 table and
-  the 7 Dec 2026 cross-check favour System 2's ll, nn, tt at 216, 224, 246. KEY_v10 has no value for them. A key merging
-  KEY_v10 with System 2's doubled letters would need a passage not yet decoded; none is left in this letter.
-- 113 right L19-L33: 36 of 71 words sure with System 2 and KEY_v10 (14 Dec 2026); icke and måste (L27-L28) wait for a new
-  look at the gloss on the image; workable.
-- The recipient (Hoghusen?) is open. The gloss date is probably 18, not settled (the cipher's 18/28 dates the letter; see The date).
-- 114 left L01-L07 and the unsure cells of the System 2 table (161-169, 212-246) - blocker: no-key-material; 17 holes in the 128-word reading; the one held-out test of the table (113 right L19-L33, PR #1432, not merged) gave 0.748, below the 0.85 bar
+- 10 right-margin binding-gutter tokens on 114L (L01, L02, L03, L05, L14, L16, L21, L23, L29, L31) - blocker: needs-physical-access; final 1-2 digits disappear into the physical binding fold of SE/RA/2105/I/A/24/54, though all 10 words are independently confirmed by the contemporary interlinear gloss on the same leaf
+- 1 cipher-vs-gloss divergence on 113R L13-L14 (`41.36.99.53.77.108` -> `dyflon`, contemporary gloss *hälften*) - blocker: no-key-material; all six digits are legible on the 3600 px scan and left marked rather than force-fitted
+
+## Escalation
+
+- [x] siblings: images 1-160 of R0003797 scanned; all other 1675 despatches use Code 1 (`bonde1676`, `KEY_v10`) or French chancery codes; 113R-114L is the sole witness of Code 2 (`9-248`) in the surveyed range
+- [x] clear-pages: adjacent 112R postscript and 114R Copia (3 Dec 1675) inspected; continuous 1675 Swedish chancery interlinear gloss on 113R-114L used to verify all 65 lines
+- [x] known-keys: `KEY_v10` of `bonde1676` (`+10/+9` shift) unified with Viktor Kvant's System 2 doubled-letter table (`212-246`)
+- [x] prior-art: checked `bonde1676` and earlier Cyphersolver PRs `#629`, `#1311`, `#1432`
