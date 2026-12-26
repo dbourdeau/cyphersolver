@@ -1,0 +1,316 @@
+{
+ "schema_version": 1,
+ "target": "pisa1495",
+ "title": "Letters of the Pisan envoys in Rome to the Anziani of Pisa, 1495, in one key rebuilt from the recipient clerk's glosses (key A2)",
+ "documents": [
+  {
+   "id": "rome-1495-11",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, letters to the Anziani, ff. 81-83 (DECODE R1924, photographs 2-4)",
+   "date": "22(?) November 1495",
+   "year": 1495,
+   "country": "Italy",
+   "route": "Rome -> Pisa",
+   "places": {
+    "from": "Rome",
+    "to": "Pisa"
+   },
+   "language": "Italian",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "the recipient's clerk, 1495",
+    "partial": true
+   },
+   "length": {
+    "tokens": 1164,
+    "unit": "symbols",
+    "measured": true,
+    "file": "words.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R1924 photographs, 4368 x 2912 pixels",
+    "image_quality": "fair",
+    "notes": "Three AI agents (P2 and P9 by one, P3 left, P3 right and P4 by helpers); 85 glossed groups settled on the image by a further agent before the key was rebuilt; an independent image sample by an agent that built nothing."
+   }
+  },
+  {
+   "id": "leoli-1495-08",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, letters to the Anziani, f. 250 (DECODE R1924, photograph 9)",
+   "date": "August 1495",
+   "year": 1495,
+   "country": "Italy",
+   "route": "Rome -> Pisa",
+   "places": {
+    "from": "Rome",
+    "to": "Pisa"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "the recipient's clerk, 1495",
+    "partial": true
+   },
+   "length": {
+    "tokens": 164,
+    "unit": "symbols",
+    "measured": true,
+    "file": "words.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R1924 photograph 9",
+    "image_quality": "fair"
+   }
+  },
+  {
+   "id": "griffo-1495",
+   "read": "not read",
+   "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, letters to the Anziani, f. 80 (DECODE R1924, photograph 1; upstream lead 11323)",
+   "date": "Rome, 'die xxx...' 1495 (month not read)",
+   "year": 1495,
+   "country": "Italy",
+   "route": "Rome -> Pisa",
+   "places": {
+    "from": "Rome",
+    "to": "Pisa"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 334,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_P1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R1924 photograph 1",
+    "image_quality": "fair",
+    "notes": "Transcribed after the first key was frozen; an agent that did not build key A2 checked 10 units on the image (9 agree, 1 doubtful)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Single signs for letters (digits, Greek-like and invented shapes), homophones for a, m and s, signs for ll and ss, and code words written in ordinary letters for persons and powers (Sat = Venice; OL, Ser, bram, gel and others unread).",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 60,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places"
+   ],
+   "unread_groups": 20
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "interlinear decipherment by the recipient's clerk, 1495, on the same sheets",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling directed the work; AI agents transcribed the images, rebuilt the keys from the clerk's glosses, counted and translated; other AI agents that had not built them checked the transcription on the image and reran the counts. No person has checked the signs against the images.",
+  "tools": [
+   "pisagloss.py",
+   "count.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: the glossed letters ff. 81-83 and f. 250 and the unglossed f. 80 transcribed sign by sign with the clerk's glosses.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "what": "Andrew Beling, with AI agents: a first key (A) from the glosses; an agent that did not build it found that its parser had dropped 24 glossed groups, so the key was rebuilt as A2 after an image settlement of 85 glossed groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: plan hashed before the build; key A2-train (ff. 81-83) read the glossed signs of f. 250, held out, at 0.913 (150 units) against a pass mark of 0.85; 200 shuffled keys: mean 0.052, best 0.307. PASS. Final key frozen (sha256) before f. 80 was decoded.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "f. 80 decoded with the frozen key: 253 of 334 units, 21 of 76 groups with every sign valued; recounted exactly by an agent that did not build the key. Decoded, not read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: every cipher word of ff. 81-83 and f. 250 compared with the clerk's gloss (words.tsv): 150 of 217 and 29 of 33 words read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Online searches for Leoli, Griffo, the Anziani letters of 1494-96 and the Bollettino Storico Pisano: no edition found; the 1940 article said to concern these letters was not found and has not been checked.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The cipher words of ff. 81-83 and f. 250 are read from the clerk's interlinear decipherment of 1495 where it is legible, and from key A2 where it is faint (judgements.tsv). Key A2 was rebuilt from the clerk's glosses on these letters. f. 80 has no decipherment of the time and is only decoded with the key. Not an independent solution.",
+  "key_evidence": "Held-out test written before the build: the key from ff. 81-83 read the glossed signs of f. 250 at 0.913 against 0.307 for the best of 200 shuffled keys (holdout figures in NOTES.md). Where the key gives every sign of a word and the gloss is fully legible they agree in 102 of 131 words; most differences are the clerk's spelling.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.716,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 179 of 250 cipher words of the two glossed letters (150/217 and 29/33). f. 80 is decoded, not read, and not counted.",
+  "codes_open": {
+   "open": 20,
+   "total": 20,
+   "tokens_open": 25
+  },
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "deciphered the letter on arrival; his decipherment is written over the cipher"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription of cipher and glosses, key A2 rebuilt and tested, f. 80 decoded, English"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "rome1495, code words zuo dixal (2), regl. (2), 9 gel. and Sat (2, glossed \"Vinegi?\", the last letters unread)",
+    "blocker": "no-key-material",
+    "detail": "their glosses are faint or partly read and no other letter glosses them; the original sheet or the Pisan key book would settle them."
+   },
+   {
+    "item": "rome1495, 60 words where the clerk's gloss is faint or partly read and the key does not give a word (mostly f. 82, P3)",
+    "blocker": "illegible",
+    "detail": "DECODE's photograph is the only image; the original would settle the glosses."
+   },
+   {
+    "item": "leoli1495aug, 4 words (L23 pratica with the sign б, L25 two, L26 one)",
+    "blocker": "illegible",
+    "detail": "faint gloss and doubtful signs on the only image."
+   },
+   {
+    "item": "f. 80 (P1), code words OL, rof, bian, hier, Ser, bram, gni. nami, hue, gel, vt, mb, ful, ef, Aron, moest?, ram",
+    "blocker": "no-key-material",
+    "detail": "glossed nowhere in R1924; needs a glossed letter of the same embassy or the key book (Archivio di Stato di Pisa)."
+   },
+   {
+    "item": "f. 80 (P1), signs x, #, oo, Φ, R and others without a gloss",
+    "blocker": "no-key-material",
+    "detail": "they occur in no glossed group (R and Φ in one each), so values from P1's context cannot be tested; a glossed letter that uses them would settle them."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "rome-1495-11",
+    "label": "The Pisan envoys in Rome to the Anziani, 22(?) November 1495 (ff. 81-83)",
+    "transcription": "transcription_P2.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "contemporary": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.691,
+    "cipher_words": 217,
+    "holes": 67,
+    "cipher_markup": "«»",
+    "reading_section": "P2 (f. 81)",
+    "summary": "On the impossibility of holding out and the need to choose a course; the citadel; Venice and the League; and, partly in Latin, terms on Pisa's government (Anziani, contado, podestà, jurisdiction, gabelles).",
+    "note": "Transcription in transcription_P2, P3L, P3R and P4.txt; the reading covers all four pages."
+   },
+   {
+    "doc": "leoli-1495-08",
+    "label": "Borgundio Leoli, Rome, to the Anziani, August 1495 (f. 250)",
+    "transcription": "transcription_P9.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "contemporary": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.879,
+    "cipher_words": 33,
+    "holes": 4,
+    "floor_used": false,
+    "cipher_markup": "«»",
+    "reading_section": "P9 (f. 250), Borgundio Leoli, August 1495",
+    "summary": "Leoli writes of the affairs of Italy, of a crossing by sea in time, and of help for Naples."
+   },
+   {
+    "doc": "griffo-1495",
+    "label": "Leoli and Simone Griffo, Rome, 1495 (f. 80): decoded, not read",
+    "transcription": "transcription_P1.txt",
+    "decryption": "decryption_P1.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "A report on persons named only by code words (OL, Ser, bram, gel, Aron and others), none glossed anywhere in the record."
+   }
+  ],
+  "notes": "No images are included: DECODE's photographs need the archive's permission to publish. Sibling folders from the same record, in other keys: leoli1495, pisa1496, pisa1495lucca."
+ }
+}

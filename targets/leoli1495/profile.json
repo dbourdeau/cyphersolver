@@ -1,0 +1,272 @@
+{
+ "schema_version": 1,
+ "target": "leoli1495",
+ "title": "Borgundio Leoli, Pisan envoy in Rome, 16 August 1495: a harbour kept ready for the Pisans and the Florentines' agreement over Pisa, read in part from the cipher alone",
+ "documents": [
+  {
+   "id": "leoli-1495-08-16",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, letters to the Anziani, f. 243 (DECODE R1924, photograph 8)",
+   "date": "16 August 1495",
+   "year": 1495,
+   "country": "Italy",
+   "route": "Rome -> Pisa",
+   "places": {
+    "from": "Rome",
+    "to": "Pisa"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 855,
+    "distinct": 57,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R1924 photograph 8, 4368 x 2912 pixels",
+    "corrections": 32,
+    "image_quality": "fair",
+    "notes": "One AI agent, hashed before decoding was trusted (v1); 19 corrections on the image (v2); a blind sample of 40 groups by a second agent (38 agree) and a blind sweep of all 53 circles after a 4 led to 7 more (v3); 6 more settled on the image by an independent checker for this package (a barred b, two e, a 9, an Ω, a φ)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution: 43 signs for 19 letters and 2 not identified (digits, two-digit numbers written as one sign, Latin-letter shapes, circles with a dot, cross or bar inside, triangles, a crossed Z), points between words, and 12 kinds of single code signs for persons or powers (43 places), none read.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 57,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 5
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 12,
+   "kinds": [
+    "names",
+    "common words"
+   ],
+   "unread_groups": 12
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment on the page; none found in print or online (the 1940 Bollettino Storico Pisano article has not been checked).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the work; AI agents transcribed the page, ran the solver, recovered the key and read the letter; other AI agents that had not built them made blind transcription checks and recounted. No person has checked the signs against the image.",
+  "tools": [
+   "solver/solve8.py (simulated annealing with word divisions and an Italian five-letter model)",
+   "count.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: sign-by-sign transcription, hashed before decoding was trusted; corrections settled on the image; blind sample (38 of 40 groups agree) and blind sweep of the circles by a second agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Andrew Beling, with AI agents: an unattended solver with word divisions and an Italian five-letter model, no cribs, returned P = i, 4 = a, 9 = l, O = m, 8 = e, t = o, 4o = n, V = c and readable phrases; on two shuffles of the same signs it gave degenerate output (-2231, -2234 against -2056).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "Andrew Beling, with AI agents: the remaining values fixed by hand from the cipher words and the sense of the letter's own clear sentences; key and reading frozen (sha256) before any gloss of the record was transcribed or read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Code signs tested against 28 candidate words by a hashed plan (values proposed from half the places, checked at the rest): only S' passed, as e/et, a value from context; not counted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "docs/_validate.py on the 661 signs of the read words: the reading scores -2.083 per letter against -4.84 for 200 random keys and -2.881 for keys refitted to shuffled text (best -2.838); verdict pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "An AI agent that built nothing reran the count with its own parser and compared the reading with the key word by word; unmarked supplied letters it found are now marked and counted as holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: 129 of 195 cipher words read under the strict rule.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Online searches for Leoli, the Anziani letters of 1494-96 and the Bollettino Storico Pisano: no edition found; the 1940 article said to concern these letters was not found and has not been checked.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key comes from this page's cipher: a solver given no cribs found the commonest values, and the rest were fixed from the cipher words and the sense of the letter's own clear sentences around them. No other text, gloss or key was used; the key was frozen before any gloss of the record was transcribed or read.",
+  "key_evidence": "The solver's values without cribs read as Italian at once; the same solver on two shuffles of the signs gave degenerate output. docs/_validate.py on the read words (validation.tsv): reading -2.083 per letter, random keys -4.84 (best -3.73), a key refitted to shuffled text -2.881 (best -2.838): pass. A blind sample of the transcription agreed in 38 of 40 groups. No second letter in this key has been found, so no held-out test was possible.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.662,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py on transcription.txt and reading_words.tsv: 129 of 195 cipher words (152 in letter cipher, 43 code signs) read with nothing supplied; 661 of 855 units stand in read words. The value S' = e/et from context is not counted.",
+  "codes_open": {
+   "open": 12,
+   "total": 12,
+   "tokens_open": 43
+  },
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, key recovered from the cipher alone, reading and English"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The 43 code signs (12 kinds: S' 9, 7° 9, y° 6, ‡ 5, R̄ 3, 6° 3, α 2, OL 2, barred y, barred b, underlined iii, f°)",
+    "blocker": "no-key-material",
+    "detail": "no gloss in R1924 explains them and no sibling letter in this key was found; Leoli's other letters of August-September 1495 in the Archivio di Stato di Pisa, a decipherment of one of them, or the Pisan key book would settle them."
+   },
+   {
+    "item": "Sign 2 (three words) and sign G (one word)",
+    "blocker": "too-short",
+    "detail": "four occurrences in all, too few to fix a value from this page; a sibling in the same key would settle them."
+   },
+   {
+    "item": "Words with a sign doubtful on the image (spacciato, a Basilio, cinquanta, Idio, ogni)",
+    "blocker": "illegible",
+    "detail": "DECODE's photograph is the only image; the original would settle them."
+   },
+   {
+    "item": "Words where the key gives a letter the sense does not want or no word (male, in mano, parlate, conferire, stringendo, milia, d'arme, soccorre, aperto, bugie, esclusa, aatoli, caca, domandava ipo)",
+    "blocker": "no-key-material",
+    "detail": "they are the writer's or the copyist's slips or second values of a sign that this page alone cannot prove; a second letter in the same key, or the writer's own copy, would show which."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "leoli-1495-08-16",
+    "label": "Borgundio Leoli, Rome, 16 August 1495 (copy, f. 243)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.662,
+    "cipher_words": 195,
+    "holes": 66,
+    "cipher_markup": "«»",
+    "reading_section": "Italian, line by line",
+    "summary": "Leoli has sent a courier by a safe road and keeps a harbour ready for the Pisans while they are in need; the Kingdom of Naples is turning against the French; the League's army at Novara is very large; the Florentines have [opened] an agreement with an unread code party (OL), paying a hundred and [fifty] thousand over Pisa, and 'San Dionisi' (probably the Cardinal of Saint-Denis) says so openly. Words in square brackets rest on holes.",
+    "note": "Code signs are holes; the reading marks every letter the key does not give."
+   }
+  ],
+  "notes": "No images are included: DECODE's photograph needs the archive's permission to publish. Sibling folders from the same record, in other keys: pisa1495, pisa1496, pisa1495lucca.",
+  "validation": {
+   "date": "2026-12-25",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 661,
+   "types": 40,
+   "tokens_per_type": 16.52,
+   "score": -2.083,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.839,
+     "sd": 0.48,
+     "max": -3.731,
+     "z": 5.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.881,
+     "sd": 0.026,
+     "max": -2.838,
+     "z": 30.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.444,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.083; polyphony 0.0; 194 unread tokens left out; annealer on the real text from random keys reached -2.444"
+  }
+ }
+}
