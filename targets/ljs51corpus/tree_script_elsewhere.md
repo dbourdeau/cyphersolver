@@ -73,3 +73,11 @@ Model readings; no reader of Greek or Arabic has checked them. Verdict: not conf
 - Fihrist, alchemy section (after Ibn Wahshiyya's books): Ibn al-Nadim read, in Ibn Wahshiyya's hand, the scripts used for books of alchemy and magic, and the same scripts in the hand of Ibn al-Kufi. Letters named: al-Faqitus, al-Musnad, al-'Anbath. No tree script. He adds that such writings
   may be in the language of the people concerned, or may be ciphers (tarajim) that lead to Arabic. The shapes are not in the electronic text.
 - Fihrist: Muhammad b. Habib also has a Kitab al-Mushajjar (genealogy and history), against tying the word only to philosophers.
+
+## European parallel: hahalruna (checked 26 Dec 2026)
+Model reading of the page image (3,000 px); no specialist has checked it. Verdict: same idea, no link established.
+- St. Gallen, Stiftsbibliothek, Cod. Sang. 270, p. 52 (Isruna tract), second half of the 9th c. (e-codices description). Images CC BY-NC 4.0; crop `docs/ljs51-tree-script_csg270.jpg`.
+- Rule: "hahalruna dicuntur istae quae in sinistra parte quotus versus ostenditur et in dextera quota littera ipsius versus sit" (abbreviations expanded). Left = group, right = place: the reverse of LJS 51, the same way round as Polybius and the Tuhfat al-mu'minin.
+- Groups: the rune row at the head of the page, 24 names, three eights. Example *corvi*, left/right: c 1/6, o 3/(8), r 1/5, u 1/2, i 2/3.
+  The o tree has seven right branches joined to the stem and one loose stroke; the *iisruna* row for the same word has a clear eight, and *odil* is eighth in the third group.
+- Nothing on the page mentions Arabic script. An earlier date does not show direction.
