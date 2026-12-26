@@ -134,7 +134,7 @@
     "source": "A clear version typed below the cipher on the same sheet."
    },
    "length": {
-    "tokens": 206,
+    "tokens": 211,
     "distinct": 21,
     "unit": "letters",
     "measured": true,
@@ -187,10 +187,11 @@
    "Python scripts in this folder"
   ],
   "models": [
-   "Claude Opus 5.5 (claude-opus-5-5)"
+   "Claude Opus 5.5 (claude-opus-5-5)",
+   "Claude Opus 5.6 (claude-opus-5-6)"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -247,13 +248,22 @@
    ],
    "what": "Review by Brice Dudout (PR 3894): his recount gives 51 of 76 exact and the eight pairs consistent; the status line wrongly said every other word is known, MARR ANA is not; corrected. His reading_review (B) recorded.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Review of PR 3894: the 15 unread words of the carbon 1305.2 read again on the enlarged CEHM scan, against clean letters of the same sheet. Five now come out exactly (glnol gente, 4th letter doubtful; Glfl gefe; Gume Gral.; Cmvmhti Cavazos; Flunmnxt Fernando) and two short cipher words had not been counted (m = a, as = mi): 31 of 41, total 58 of 78. The other ten have legible letters that do not give the word. The clear version keeps cipher letters and has struck-out attempts, so it looks like a decipherment of the time; it has Cuellar where the cipher has Cavazos.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
    "date": "2026-12-25",
    "verdict": "not applicable",
-   "notes": "Letter-pair key checked by the pencil glosses of the time and the clear version of DCXXI.13.1305.2; 454 cipher letters, many in names"
+   "notes": "Letter-pair key checked by the pencil glosses of the time and the clear version of DCXXI.13.1305.2; 459 cipher letters, many in names"
   },
   "class": "read in part",
   "key": "recovered",
@@ -291,9 +301,9 @@
   ],
   "gaps": [
    {
-    "item": "15 words of the carbon DCXXI.13.1305.2",
-    "blocker": "illegible",
-    "detail": "Eleven are too faint to read letter for letter (the carbon is in lower case and some letters cannot be told apart); four have a slip of the writer (URIST, NMYMUULSL, oums, Flumnxt). The clear version typed below gives every word."
+    "item": "10 words of the carbon DCXXI.13.1305.2",
+    "blocker": "no-key-material",
+    "detail": "Legible on the enlarged scan, but the letters do not give the word: slips of the writer or overtyped letters. The clear version typed below gives every word."
    },
    {
     "item": "9 words with a slip of the writer or an overtyped letter (1242.2, 1250.2, 1303.1)",
@@ -301,15 +311,15 @@
     "detail": "The letters are clear on the sheet but wrong; the gloss or the sense gives the word."
    },
    {
-    "item": "MARR ANA (1303.1), a name after \"Coronel\"",
+    "item": "MARR ANA (1303.1), after \"Coronel\"",
     "blocker": "no-key-material",
-    "detail": "Decodes AMUU MNM; the glosser wrote the same letters; no reading."
+    "detail": "Decodes AMUU MNM; the glosser wrote the same letters; no reading. May be a name typed in clear."
    }
   ],
-  "fraction_read": 0.671,
+  "fraction_read": 0.744,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "51 of 76 cipher words exact under the key, counted in texts/*_reading.md (⟦⟧ marks the cipher words; [?word] and [?... 1] are holes)",
+  "fraction_read_source": "58 of 78 cipher words exact under the key, counted in texts/*_reading.md (⟦⟧ marks the cipher words; [?word] and [?... 1] are holes)",
   "key_file": "key.tsv",
   "key_evidence": "Eight pairs read every gloss and the clear version of 1305.2; H-Z appears only in letters signed Chema (1242.2 and 1305.2; 1303.1 has no H or Z) (CZLAM = Chema, GTNHMELI = Gonzales, ZRMZRM = huahua, Mztum = Ahora); in the letter signed by Dr. Martines H stands for itself (HTAYULI = hombres).",
   "notes": "No image in the repository. The CEHM-Carso scans are linked.",
@@ -386,16 +396,17 @@
     "translation": "texts/DCXXI.13.1305.2_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.615,
-    "cipher_words": 39,
-    "holes": 15,
+    "read_share": 0.756,
+    "cipher_words": 41,
+    "holes": 10,
     "cipher_markup": "⟦⟧",
-    "summary": "The carbon of a letter whose news is enciphered almost throughout, with the same news typed below in clear: in Oaxaca General Fernando González has appeared, with General Rubio Navarrete as second in command and two thousand horsemen; six hundred follow Gallegos, and the Knight of Columbus in Durango has as many; in Chihuahua the sierra has begun to arm; Lara has men in \"Sampas\"; García Cuéllar is chief; the banner is the Constitution of 1857, recognising Don Fernando. \"Ahora o nunca.\"",
+    "summary": "The carbon of a letter whose news is enciphered almost throughout, with the same news typed below in clear: in Oaxaca General Fernando González has appeared, with General Rubio Navarrete as second in command and two thousand horsemen; six hundred follow Gallegos, and the Knight of Columbus in Durango has as many; in Chihuahua the sierra has begun to arm; Lara has men in \"Sampas\"; García Cavazos (so the cipher; the clear version has García Cuéllar) is chief; the banner is the Constitution of 1857, recognising Don Fernando. The writer sends \"our adhesion to my General\" (the clear version: \"to the Chief\"). \"Ahora o nunca.\"",
     "reading_review": {
      "grade": "B",
-     "by": "Brice Dudout (model review, assisted by Claude)",
-     "date": "2026-12-25",
-     "note": "24 of 39 cipher words exact; the others are slips with the word known from the sense, a gloss or the clear copy. Review on PR 3894: recount agrees (51 of 76 overall), the eight pairs consistent; scans not opened."
+     "by": "PR review of #3894 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "31 of 41 cipher words exact after a second reading on the enlarged scan; the other ten are slips or overtyped letters, each word known from the clear version. One counted word (gln[o/e]l, gente) hangs on a doubtful letter. Replaces the B of Brice Dudout's model review of 25 Dec 2026, which was of the earlier transcription (24 of 39)."
     }
    }
   ]

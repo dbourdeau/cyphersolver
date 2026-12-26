@@ -3,4 +3,4 @@
 <!-- measure: cipher_markup=⟦⟧ -->
 <!-- Reading. Words written in cipher stand between ⟦ ⟧, in lower case; the clear words of the cable are in capitals, as typed. Accents are not added. [?word] is a word the key output does not give letter for letter (a letter misread here or mistyped by the clerk, or a word supplied from the clear copy or from the sense); [?... n] is n words that do not read. A word joined by underscores (deuda_publica) is one code word of the private code, sent after the clear word APARTE; its value is taken from the clear draft. -->
 
-RUEGOLE COMUNICAR LAMONT VERBAL ⟦e incidentalmente que [?... 2] expulsado [?en] [?uso] facultad⟧ CONSTITUCIONAL C PRESIDENTE JIOVX JIOVX AFECTUOSAMENTE SECRETARIO HACIENDA MDEOCA
+RUEGOLE COMUNICAR LAMONT VERBAL ⟦e incidentalmente que gallopin fue expulsado uso facultad⟧ CONSTITUCIONAL C PRESIDENTE JIOVX JIOVX AFECTUOSAMENTE SECRETARIO HACIENDA MDEOCA

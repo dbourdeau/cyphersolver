@@ -14,7 +14,7 @@
 | l.9 | clear copy: General Rubio Navarrete | NMYMUULSL | ⟦[?navarrete]⟧ |
 | l.9 | clear copy: dos mil ginltes | xti | ⟦dos⟧ |
 | l.9 | clear copy: dos mil ginltes | ase | ⟦mil⟧ |
-| l.10 | clear copy: dos mil ginltes | gnlsli | ⟦[?ginetes]⟧ |
+| l.10 | clear copy: dos mil ginltes | gsnlsli | ⟦[?ginetes]⟧ |
 | l.10 | clear copy: Que a Gallegos lo siguen | Gmeelgti | ⟦gallegos⟧ |
 | l.10 | clear copy: Que a Gallegos lo siguen | isgrln | ⟦siguen⟧ |
 | l.10 | clear copy: seis cientos | ilsi | ⟦seis⟧ |
@@ -22,27 +22,29 @@
 | l.11 | clear copy: en Durango trae igual numero | oums | ⟦[?trae]⟧ |
 | l.11 | clear copy: trae igual numero | sgrme | ⟦igual⟧ |
 | l.11 | clear copy: Que en Chihuahua ya | Czs ZRMZRM | ⟦chihuahua⟧ |
-| l.11 | clear copy: ya empezó a armar la sierra | lamplnt | ⟦[?empezó]⟧ |
+| l.11 | clear copy: ya empezó a armar la sierra | lamplht | ⟦[?empezó]⟧ |
 | l.11 | clear copy: empezó a armar la sierra | muzlu | ⟦[?armar]⟧ |
-| l.12 | clear copy: Que Lde Lara tiene | zi | ⟦[?de]⟧ |
+| l.12 | clear copy: Que Lde Lara tiene | zl | ⟦[?de]⟧ |
 | l.12 | clear copy: Que Lde Lara tiene | Emum | ⟦lara⟧ |
-| l.12 | clear copy: tiene … gente en | ginel | ⟦[?gente]⟧ |
-| l.12 | clear copy: gente en … Sampas | Smapni | ⟦[?sampas]⟧ |
+| l.12 | clear copy: tiene … gente en | gln[o/e]l | ⟦gente⟧ |
+| l.12 | clear copy: gente en … Sampas | Smap[n/m]i | ⟦[?sampas]⟧ |
 | l.12 | clear copy: el martes último paso 25 | pmit | ⟦paso⟧ |
-| l.13 | clear copy: siendo Jefe García Cuellar | Gifi | ⟦[?jefe]⟧ |
+| l.13 | clear copy: siendo Jefe García Cuellar | Glfl | ⟦gefe⟧ |
 | l.13 | clear copy: Jefe García Cuellar | Gmucsm | ⟦garcía⟧ |
-| l.13 | clear copy: Jefe García Cuellar | Cuvmhti | ⟦[?cuéllar]⟧ |
+| l.13 | clear copy: Jefe García Cuellar | Cmvmhti | ⟦cavazos⟧ |
 | l.13 | clear copy: se rumora con insistencia | uratum | ⟦rumora⟧ |
 | l.14 | clear copy: la Bandera es la Constitución 57 | Ymnxlum | ⟦bandera⟧ |
 | l.14 | clear copy: la Constitución 57 | Csn[c/o]t | ⟦cinco⟧ |
 | l.14 | clear copy: la Constitución 57 | Islol | ⟦siete⟧ |
 | l.14 | clear copy: reconociendo a Don Fernando | XTN | ⟦don⟧ |
-| l.14 | clear copy: reconociendo a Don Fernando | Flumnxt | ⟦[?fernando]⟧ |
+| l.14 | clear copy: reconociendo a Don Fernando | Flunmnxt | ⟦fernando⟧ |
 | l.15 | clear copy: El Dr. como yo lo saludamos | XU | ⟦dr.⟧ |
-| l.16 | clear copy: nuestra adhesión al Jefe | alxlestn | ⟦[?adhesión]⟧ |
-| l.16 | clear copy: nuestra adhesión al Jefe | uume | ⟦[?jefe]⟧ |
+| l.16 | clear copy: nuestra adhesión al Jefe | a[l/m]xlcstn | ⟦[?adhesión]⟧ |
+| l.16 | clear copy: nuestra adhesión al Jefe | m | ⟦a⟧ |
+| l.16 | clear copy: nuestra adhesión al Jefe | as | ⟦mi⟧ |
+| l.16 | clear copy: nuestra adhesión al Jefe | Gume | ⟦gral.⟧ |
 | l.17 | clear copy: Ahora o nunca | Mztum | ⟦ahora⟧ |
 | l.17 | clear copy: Ahora o nunca | t | ⟦o⟧ |
 | l.17 | clear copy: Ahora o nunca | nrn[c/e]m | ⟦nunca⟧ |
 
-39 cipher words, 15 holes.
+41 cipher words, 10 holes.
