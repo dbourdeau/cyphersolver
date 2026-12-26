@@ -1,0 +1,9 @@
+# Malcolm to the Secret Committee, Koushk-i-zurd, 22 May 1810 (BL IOR/L/PS/9/67/74), images 1 to 3: reading of the passage without a clerk's words
+
+By Joshua Farrow, with Claude, issue #4258, CC BY 4.0. ⟦ ⟧ = words in figures. [word] = the figures give another letter; corrected by the sense. The other words are clear on the page, as given in the issue; some are left out there (...).
+
+... parts of these dispatches as seem best calculated to ⟦shew⟧ the ⟦disposition of the Court of Teheran towards⟧ this ⟦mission⟧. Mr Jukes reached ⟦Teheran⟧ on the 25th of March and had an immediate interview with the ⟦principal Ministers Hajee Mohomed Hoossein Khan⟧ and ⟦Meerza Shuffee⟧ who expressed their great satisfaction at ⟦my arrival⟧. He ⟦was admitted⟧ on the 28th to ⟦an audience of the⟧ ⟦[King]⟧ who repeated the same sentiments with an addition that he must always ⟦consider me⟧ as one of his oldest and best friends and ... had ordered ⟦an⟧ ⟦[Omrah]⟧ of the first ⟦rank and⟧ consequence to ⟦attend⟧ ⟦[me]⟧ ⟦as Mehmandar⟧. ⟦In a secret⟧ dispatch under date the 28th ⟦instant Mr Jukes⟧ reports a long ⟦conference⟧ which he had with the ⟦Prime Minister Hajee Mahommed Hoossein Khan⟧ at which that ⟦[Minister]⟧ ⟦urged⟧ several acrimonious complaints against the ⟦temper⟧ and ⟦conduct of Sir Harford Jones⟧. ⟦Mr Jukes⟧ very properly thought this a fit occasion to ⟦[explain]⟧ ⟦to the Minister⟧ the intelligence I had received of ⟦that gentleman's renewed⟧ ⟦[powers]⟧. ⟦Mr⟧ ⟦[Jukes]⟧ ... ⟦the Ameen ud Dowlah the renewal of Sir Harford's diplomatic⟧ ⟦[powers]⟧ ⟦from England⟧ ... ⟦my duty to⟧ ... ⟦him that⟧ ... ⟦overtaken at Isfahan⟧ ...
+
+From "from you with dispatches" on, a clerk of 1810 wrote the words over the figures.
+
+The seven words: kini = King, onrah = Omrah, me (one figure smudged, 33 or 35), ministet = Minister, bxplain = explain, iukess = Jukes, powgrs = powers.

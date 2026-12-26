@@ -24,7 +24,7 @@ Huntington Library, San Marino, Thomas T. Eckert Papers, ledgers of telegrams se
 | K12 | 9862 | 7 Oct 1864 | "Quiver" to the Governor of California | 7 | 5 | none found |
 | K13 | 9089-9090 | 9 Oct 1864 | Dana to McDowell | 12 | 11 | draft, M473 87/413-414; Official Records I/50/2, p. 1008 |
 
-K3 is the telegram P1 of issue #4103. K4 (item 9445, 30 March 1863) has the code words Berlin, Raven and Lucy. Its text is left out, because it accuses a named person and no one has followed how the case ended. For the same reason names are left out of K1, K11 and K13.
+K3 is the telegram P1 of issue #4103. K4, and some names in K1, K11 and K13, are left out at the contributor's wish.
 
 M473 = National Archives film M473, Record Group 107, roll/frame.
 
@@ -50,6 +50,11 @@ The contributor wrote down 27 expected meanings before opening a draft or a prin
 ## Prior art
 
 K6, K7, K8 and K13 are in print in clear. For K1, K9 and K12 the contributor found no print (HathiTrust, Official Records I/50). No copy or list of this code is known. Not searched: the letter books of the Treasury, newspapers.
+
+## Transcription doubts
+
+- negus (K8) - read: negus, not "negro" as in the volunteers' text; checked: image, decode, transcription; the print has Oregon
+- mogul, Hero mentor (K11) - read: as in the ledger; checked: image, decode, transcription; the draft has Fort Lafayette, New York Harbor
 
 ## Remaining gaps
 
