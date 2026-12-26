@@ -100,6 +100,12 @@ With larger images, N° 8, 32, 40 and 54 were then compared with their clear cop
 
 The last four cipher pages complete these dispatches (2,395 groups). The 199 sure values added from the earlier pages passed a test on them: 44 of 51 occurrences in place, at most 6 for permuted values. See `spaen1804/complete/NOTES.md`.
 
+## One table for 1796-1809, Dutch and French (26 December 2026)
+
+The French dispatches of Van Spaen of 1806-1807 (`../spaen1807/`, Andrew Beling) use this code too: 20 of the 34 codes shared with table v5 have the same value, against at most 3 in 1,000 shuffles.
+`merged/merged_key.tsv` joins all the published tables, those of Andrew Beling and of Team CIARA included: 1,728 sure values, each with its sources, and 56 codes left open where the sources differ.
+On four letters kept out of it, the groups with a sure value rise from 0.362 (v5) to 0.701, and 364 of 407 occurrences of the added values are in place. The letters stay decoded, not read. `key.tsv` is unchanged. See `merged/NOTES.md`.
+
 ## Maintainer review (8 Dec 2026, round 24)
 
 - The 19 RFC 3161 tokens were re-read (status granted, times as stated; chain not verified); test 4 was replayed with the frozen script and files and gives the stamped figures (coverage 0.4128, runs 22/24, control q99 0.3462); the counts of `key.tsv` and the eleven-page share (626 of 1 213 groups) were re-measured with `decode_key.py`. inv. 241 is not in the local DECODE list (`research/nationaal_archief/decode_dutch.json`).
