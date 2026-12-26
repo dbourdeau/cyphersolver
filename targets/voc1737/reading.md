@@ -1,6 +1,6 @@
-# Diplomatic readings: VOC Secret Committee wartime recognition signals (1744–1756)
+# Diplomatic readings: VOC Secret Committee wartime recognition signals (1744–1748)
 
-Source: Nationaal Archief, The Hague, `1.04.02` (VOC), `inv. 4532`, scans `0033–0048` and `0073–0076`.
+Source: Nationaal Archief, The Hague, `1.04.02` (VOC), `inv. 4532`, scans `0033–0048`.
 Cipher tokens are enclosed in `⟦...⟧`; clear words stand unmarked as written on the page.
 
 ## 1744-09-20
@@ -42,13 +42,3 @@ Cipher tokens are enclosed in `⟦...⟧`; clear words stand unmarked as written
 ⟦{Seijn}⟧ om te ⟦{preijen}⟧ De ⟦{Scheepen}⟧ malkanderen in ⟦{Zee}⟧ ⟦{Ontmoeten}⟧ zal ⟦{loefwaart}⟧ ⟦{5}⟧ en de ⟦{leijwaarste}⟧ ⟦{3}⟧ ⟦{Schoten}⟧ ⟦{schieten}⟧ en malkanderen zien te ⟦{preijen}⟧ en zal de ⟦{loefwaart}⟧ ⟦{roepen}⟧ van waar het ⟦{Scheepen}⟧ waar op de ⟦{leijwaarste}⟧ zal ⟦{antwoorden}⟧ van ⟦{Delff}⟧ en de ⟦{loefwaart}⟧ gevraagt zijnde zal ⟦{antwoorden}⟧ van ⟦{Rotterdam}⟧ daar aan zij malkanderen zullen kunnen kennen.
 
 *(Aldus geresolveert bij de Heeren daar toe gecommitteert en gevolmagtigt bij de Vergadering van Seventiene en bij den ondergeschreve getekent. In 's Hage den [blank]. [Docket on scan 0048: Gevulde Minuut Seijn met Caracters. / 8 October 1745. / 23 7ber 1748.])*
-
-## 1756-09-09
-
-⟦{Seijn}⟧ ⟦{bij dag}⟧ om bij ⟦{de Rethourscheepen}⟧ te doen op het ⟦{ontdekken}⟧ van eenige ⟦{scheepen}⟧ ⟦{de Rethourscheepen}⟧ zullen ⟦{5}⟧ ⟦{schooten}⟧ ⟦{schieten}⟧ met ⟦{grof Canon}⟧ en dat ⟦{langsaam}⟧ item een ⟦{wimpel}⟧ van de ⟦{groote Steng}⟧ en die ⟦{5}⟧ maal ⟦{op en nederhalen}⟧ waar op ⟦{de kruijssers of Oorlogschepen}⟧ zullen ⟦{antwoorden}⟧ met ⟦{7}⟧ ⟦{schooten}⟧ uyt ⟦{grof Canon}⟧ en dat ⟦{langsaam}⟧ als meede een ⟦{wimpel}⟧ van de ⟦{voorsteng}⟧ laaten ⟦{waaijen}⟧ en die ⟦{3}⟧ maal ⟦{op en nederhalen}⟧
-
-⟦{Seijn}⟧ ⟦{bij nagt}⟧ om bij ⟦{de Rethourscheepen}⟧ te doen op het ⟦{ontdekken}⟧ van eenige ⟦{scheepen}⟧ ⟦{3}⟧ ⟦{lantaarns}⟧ onder den anderen doen of onder malkanderen en die ⟦{4}⟧ maal ⟦{op en nederhalen}⟧ aan de ⟦{groote Steng}⟧ en dat ⟦{langsaam}⟧ daar bij ⟦{5}⟧ ⟦{schooten}⟧ doen met ⟦{grof Canon}⟧ meede ⟦{langsaam}⟧ Waar op ⟦{de kruijssers of Oorlogschepen}⟧ zullen ⟦{antwoorden}⟧ met ⟦{6}⟧ ⟦{lantaarns}⟧ als ⟦{4}⟧ aan de ⟦{groote Steng}⟧ en ⟦{2}⟧ aan de ⟦{voorsteng}⟧ mitsgaders ⟦{3}⟧ ⟦{schooten}⟧ ⟦{schieten}⟧
-
-⟦{Seijn}⟧ om te ⟦{praaijen}⟧ De ⟦{scheepen}⟧ malkanderen ⟦{in zee}⟧ ⟦{ontmoetende}⟧ zal ⟦{de loefwaarste}⟧ ⟦{3}⟧ en ⟦{de lijwaarste}⟧ ⟦{5}⟧ ⟦{schooten}⟧ ⟦{schieten}⟧ en malkanderen zien te ⟦{praaijen}⟧ en zal ⟦{de loefwaarste}⟧ ⟦{roepen}⟧ van waar het ⟦{schip}⟧ waar op ⟦{de lijwaarste}⟧ zal ⟦{antwoorden}⟧ van ⟦{Hoorn}⟧ en de ⟦{de loefwaarste}⟧ gevraagt zijnde zal ⟦{antwoorden}⟧ van ⟦{Rotterdam}⟧ daar aan zij malkanderen zullen kunnen kennen,
-
-*(aldus geresolveert bij de Heeren daar toe gecommitteert en gevolmachtigt bij de vergaadering van seeventienen en bij den ondergeschreeve geteekent in 's Hage den 9 September 1756. C. Van der Hoop. Verte. [Verso scan 0074: 1st dispatch leaves the Cape 15-25 Feb, 2nd dispatch 10-20 Apr, sailing north-about between Zuidhoek van Hitland and Faijerhil. Docket scan 0076: gevulde seijn voor den Jaare 1757. gearresteert in 's Hage den [blank] September 1756.])*

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "voc1782",
- "title": "Dutch East India Company (VOC) Secret Committee wartime letters to the Cape and Batavia, January–March 1782 (Nationaal Archief 1.04.02, inv. 4537; 1749 key in inv. 4532)",
+ "title": "Dutch East India Company (VOC) Secret Committee wartime letters (January–March 1782) and recognition signal (9 September 1756) in the 1749 key (Nationaal Archief 1.04.02, inv. 4537 and inv. 4532)",
  "documents": [
   {
    "id": "1782-01-17",
@@ -104,6 +104,41 @@
     "image_quality": "good",
     "notes": "1,226 non-deleted cipher tokens across 93 lines. Internal blind review of scan 276 matched 516/521 tokens (3 pinched 18. vs 10. disputes + 2 [?7/15] vs 15.). Copybook scans 145-146 were opened during archival triage before transcription. On 25 December 2026 Craig Vander Galien checked 3 target signs here blind by eye (read 15. on w133, 7. on w64-w65, 10 on w140) and 2 controls (agreed on 10. at w93, read 10 on clear 18. control w78): all 3 disputed 18./10. words on scan 276 stay marked and uncounted under the cautious count (228/239 = 95.40%). Craig has not reviewed the full reading."
    }
+  },
+  {
+   "id": "1756-09-09",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), 1.04.02 (VOC), inv. 4532, scan 0073 (clear sailing order on verso scan 0074; docket on scan 0076)",
+   "date": "9 September 1756",
+   "year": 1756,
+   "country": "Netherlands",
+   "route": "The Hague -> Cape of Good Hope",
+   "places": {
+    "from": "The Hague",
+    "to": "Cape of Good Hope"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 73,
+    "distinct": 33,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief 1.04.02 inv. 4532, scan 0073 (clear sailing order on verso scan 0074; docket on scan 0076) (2000 px color IIIF)",
+    "image_quality": "good",
+    "notes": "73 cipher tokens (60 drawn word/place signs + 13 reverse single-letter number codes = 89 lettered cipher words). Internal blind re-transcription agreed on 73/73 cipher tokens (100%). Human review: none (Craig Vander Galien checked single signs only in the three 1782 letters, and none in the 1756 signal)."
+   }
   }
  ],
  "system": {
@@ -139,12 +174,12 @@
   "key_order": "random",
   "word_division": "none",
   "doubled_letters": "written twice",
-  "notes": "Physical key sheet in NL-HaNA 1.04.02 inv. 4532 scans 49-50, 53, 55-57 (dated 20 August 1749). Thirty of the 120 key entries appear in the three 1782 letters (25 letters 1-26 excluding x=16, plus 5 graphic signs: de Rethourscheepen, scheepen, schip, oorlog, Caap de goede hoop; plus reverse letter-as-numeral l.=17 on 1782-01-25 s251.L05). Two unused key entries (W30 [?Galjods], P35 [?Fulo/Tulo]) are marked doubtful after Craig Vander Galien's blind eye check."
+  "notes": "Physical key sheet in NL-HaNA 1.04.02 inv. 4532 scans 49-50, 53, 55-57 (dated 20 August 1749). Fifty-four of the 120 key entries appear across the four documents: 25 letters 1-26 excluding x=16 (6 of them also used in reverse as letter-numerals in 1756-09-09 — i=7, k=2, o=4, s=5, v=3, ij=6 — plus reverse l.=17 on 1782-01-25 s251.L05) and 29 graphic signs (5 in the three 1782 letters — de Rethourscheepen, scheepen, schip, oorlog, Caap de goede hoop — and 27 in the 1756 signal, sharing de Rethourscheepen, scheepen, and schip). Two unused key entries (W30 [?Galjods], P35 [?Fulo/Tulo]) remain marked doubtful after Craig Vander Galien's blind eye check."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear contemporary fair copies of all three letters sit in NL-HaNA 1.04.02 inv. 4538 (scans 127-133, 135-138, 143-148), plus clear drafts of 25 Jan and 22 Mar in inv. 4537 (scans 247-250, 268-272). TANAP/eGGSA C163 prints the 10 Dec 1782 Cape Council minute with blank dates; Potgieter (2006) cited VOC 4537 for a 1781 letter. We found no printed account linking the 1749 key, the 1782 ciphertexts, and Batavia's June 1783 report; Schutte 1974 and Jeffreys, Kaapse Archiefstukken 1782, not seen.",
+   "where": "Clear contemporary fair copies of all three 1782 letters sit in NL-HaNA 1.04.02 inv. 4538 (scans 127-133, 135-138, 143-148), plus clear drafts of 25 Jan and 22 Mar in inv. 4537 (scans 247-250, 268-272). The 9 September 1756 recognition signal (inv. 4532 scan 0073) has no separate clear copy but sits in the same volume directly after the 1749 key (scans 0055-0056) and its interlinear worked examples (scans 0059-0061, 0067-0068). TANAP/eGGSA C163 prints the 10 Dec 1782 Cape Council minute with blank dates; Potgieter (2006) cited VOC 4537 for a 1781 letter. We found no printed account linking the 1749 key, the 1756 signal or 1782 ciphertexts, and Batavia's June 1783 report; Schutte 1974, Jeffreys Kaapse Archiefstukken 1782, and Bruijn/Gaastra/Schoeffer 1987 not seen.",
    "found": "before attempt",
    "used": false
   },
@@ -154,7 +189,7 @@
    "key from archive"
   ],
   "attack": "key from archive",
-  "human_role": "Craig Vander Galien directed the work, checked 27 single signs blind by eye across goske1674 and voc1782 (15 signs in voc1782: 3 of 10 targets agreed, 5 read differently including four 18./10. places and P35=Tulo, 2 undecided including W30; 3 of 5 controls agreed, 1 clear 18. control read as 10, 1 clear 8. control undecided), and takes responsibility for the submission. Craig has not reviewed the full readings.",
+  "human_role": "Craig Vander Galien directed the work, checked 27 single signs blind by eye across goske1674 and voc1782 (15 signs in the 1782 letters and unused 1749 key entries: 3 of 10 targets agreed, 5 read differently including four 18./10. places and P35=Tulo, 2 undecided including W30; 3 of 5 controls agreed, 1 clear 18. control read as 10, 1 clear 8. control undecided), and takes responsibility for the submission. Craig Vander Galien checked single signs only in the three 1782 letters (and unused key entries), and none in the 1756 signal. Craig has not reviewed the full readings.",
   "tools": [
    "Python (replay.py, build_voc1782.py)",
    "docs/_replay.py",
@@ -213,22 +248,31 @@
    "what": "Blind single-sign human eye check by Craig Vander Galien (27 signs across goske1674 and voc1782; 15 in voc1782: 10 targets + 5 controls). Craig agreed on 3 targets (V01=l., V04=15., V15=7.), read 5 differently (V02/V09/V10/V11=10 vs 18; V12=Tulo vs Fulo), and could not decide 2 (V05=8., already uncounted; V07=W30 Galjods). On 5 controls he agreed on 3 (V06=10, V08=10, V14=Haarlem), read clear 18. control V13 as 10, and could not decide clear 8. control V03. Cautious count applied: all 8 disputed 18./10. places marked and uncounted (1,323/1,360 = 97.28%), and unused key entries W30 ([?Galjods]) and P35 ([?Fulo/Tulo]) marked doubtful. Craig has not reviewed the full readings.",
    "result": "partial"
   },
-  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 6770 tokens, 30 types, nl-modern order 4: reading -2.105 per letter; random keys -7.122 (z 7.7); key annealed onto shuffled ciphertext best -4.689 (mean -4.752, z 82.3); annealer on the real text -2.101. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Added the 9 September 1756 wartime recognition signal (NL-HaNA 1.04.02 inv. 4532 scan 0073, verso 0074, docket 0076; signed C. Van der Hoop) to voc1782 so all texts using the 20 August 1749 key sit in one folder. Two independent blind AI transcriptions agreed on 73/73 cipher tokens (60 drawn signs matching 27 existing rows of key.tsv + 13 reverse letter-numerals; 89/89 strict lettered words, 0 holes; night-lantern check 4+2=6). Combined totals across all four documents: 1,412/1,449 strict words (97.45%). Human review: none on the 1756 signal (Craig Vander Galien checked single signs only in the 1782 letters).",
+   "result": "worked"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 6843 tokens, 60 types, nl-modern order 4: reading -2.105 per letter; random keys -7.035 (z 7.3); key annealed onto shuffled ciphertext best -4.73 (mean -4.763, z 153.3); annealer on the real text -2.091. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-25", "model": "nl-modern", "file": "validation.tsv", "tokens": 6770, "types": 30, "tokens_per_type": 225.67, "score": -2.105, "nulls": {"random keys": {"n": 200, "mean": -7.122, "sd": 0.65, "max": -5.453, "z": 7.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.752, "sd": 0.032, "max": -4.689, "z": 82.3, "p": 0.1429}}, "power": -2.101, "verdict": "pass", "notes": "claimed per-occurrence score -2.102; polyphony 0.0; 108 unread tokens left out; annealer on the real text from random keys reached -2.101"},
+ "outcome": {"validation": {"date": "2026-12-26", "model": "nl-modern", "file": "validation.tsv", "tokens": 6843, "types": 60, "tokens_per_type": 114.05, "score": -2.105, "nulls": {"random keys": {"n": 200, "mean": -7.035, "sd": 0.672, "max": -5.288, "z": 7.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.763, "sd": 0.017, "max": -4.73, "z": 153.3, "p": 0.1429}}, "power": -2.091, "verdict": "pass", "notes": "claimed per-occurrence score -2.12; polyphony 0.0; 108 unread tokens left out; annealer on the real text from random keys reached -2.091"}, 
   "class": "already solved",
   "key": "recovered",
   "method": "read after matching with key from external sources",
-  "method_basis": "Read by matching the three 1782 ciphertexts in inv. 4537 with the surviving 20 August 1749 Generaale Sleutel N° 1 filed separately in inv. 4532; clear contemporary fair copies of all three letters exist in inv. 4538, so this is not a break.",
-  "key_evidence": "Physical 1749 key sheet in NL-HaNA 1.04.02 inv. 4532 scans 55-56 (ratified 20 August 1749) reproduces all three 1782 ciphertexts into continuous 18th-century Dutch matching the fair copies in inv. 4538 (1,323 of 1,360 words strict under the cautious 18./10. count; 0 unmarked replay differences).",
+  "method_basis": "Read by matching the three 1782 ciphertexts in inv. 4537 and the 9 September 1756 recognition signal in inv. 4532 with the surviving 20 August 1749 Generaale Sleutel N° 1 in inv. 4532; clear contemporary fair copies of all three 1782 letters exist in inv. 4538 and the 1756 signal sits beside the key in inv. 4532, so this is not a break.",
+  "key_evidence": "Physical 1749 key sheet in NL-HaNA 1.04.02 inv. 4532 scans 55-56 (ratified 20 August 1749) reproduces all three 1782 ciphertexts into continuous 18th-century Dutch matching the fair copies in inv. 4538 (1,323 of 1,360 words strict under the cautious 18./10. count) and decodes the 9 September 1756 recognition signal (89 of 89 strict lettered words, 73/73 cipher tokens, satisfying the night-lantern check 4+2=6), giving 1,412 of 1,449 strict words overall with 0 unmarked replay differences.",
   "contribution": [
    "transcription",
    "sender or date identified"
   ],
-  "fraction_read": 0.9728,
+  "fraction_read": 0.9745,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "words.tsv and replay.py: 1,323 of 1,360 cipher words exact from transcription.txt + key.tsv alone under the cautious round-9 count (688/702 on 1782-01-17, 407/419 on 1782-01-25, 228/239 on 1782-03-22); all 37 pre-key doubtful signs, clerk slips, pre-key misreadings, and 8 disputed 18./10. places stay marked and uncounted.",
+  "fraction_read_source": "words.tsv and replay.py: 1,412 of 1,449 cipher words exact from transcription.txt + key.tsv alone (688/702 on 1782-01-17, 407/419 on 1782-01-25, 228/239 on 1782-03-22 under the cautious round-9 count, plus 89/89 on 1756-09-09); all 37 uncounted words in the three 1782 letters (pre-key doubtful signs, clerk slips, pre-key misreadings, and 8 disputed 18./10. places) stay marked and uncounted.",
   "verification": ["independent clear copy", "key confirms", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
@@ -248,13 +292,13 @@
     "who": "vandergalien",
     "role": "new cipher",
     "date": "2026-12-25",
-    "note": "Craig Vander Galien, with AI agents: located and contributed the three 1782 VOC cipher letters (inv. 4537) and their 1749 key (inv. 4532), linking them to the inv. 4538 fair copies and Batavia's June 1783 report. Craig checked 15 single signs in voc1782 blind by eye (part of a 27-sign check with goske1674) on 25 December 2026; he has not reviewed the full readings."
+    "note": "Craig Vander Galien, with AI agents: located and contributed the three 1782 VOC cipher letters (inv. 4537), the 9 September 1756 recognition signal (inv. 4532 scan 0073), and their 1749 key (inv. 4532), linking the 1782 letters to the inv. 4538 fair copies and Batavia's June 1783 report. Craig checked 15 single signs in the 1782 letters and unused 1749 key entries blind by eye (part of a 27-sign check with goske1674) on 25 December 2026, and none in the 1756 signal; he has not reviewed the full readings."
    },
    {
     "who": "vandergalien",
     "role": "transcription",
     "date": "2026-12-25",
-    "note": "Craig Vander Galien, with AI agents: transcribed the 1749 key (inv. 4532) and all three 1782 ciphertexts (inv. 4537), followed by Craig's blind eye check of 10 target signs and 5 hidden controls on 25 December 2026 (full readings not human-reviewed)."
+    "note": "Craig Vander Galien, with AI agents: transcribed the 1749 key (inv. 4532), all three 1782 ciphertexts (inv. 4537), and the 9 September 1756 recognition signal (inv. 4532 scan 0073; 73/73 tokens agreed across two blind AI transcriptions), followed by Craig's blind eye check of 10 target signs and 5 hidden controls in the 1782 letters and key on 25 December 2026 (none in the 1756 signal; full readings not human-reviewed)."
    },
    {
     "who": "vandergalien",
@@ -275,14 +319,14 @@
     "detail": "Overwritten/gutter-clipped figures and pinched 18./10. signs (Craig read 10 on V11 w177 and on clear 18. control V13, so all 5 disputed scan 252 cases stay marked and uncounted); wording confirmed by clear copy inv. 4538:135-138."
    },
    {
-    "item": "1782-03-22: 11 uncounted words (2 faint [?23], 3 [?7/15], 2 words from omitted 7. on s275.L26, 1 clerk slip tegenwoordi[ge] on s276.L16, plus 3 disputed 18./10. words on scan 276: w105, w140, w191)",
+    "item": "1782-03-22: 11 uncounted words (2 faint [?23], 3 [?7/15], 2 words from omitted 7. on s275.L26, 1 word corrected after the maintainers' review, tegenwoordi[?g] on s276.L16, plus 3 disputed 18./10. words on scan 276: w105, w140, w191)",
     "blocker": "illegible",
-    "detail": "Faint digits, clerk slip, pre-key omission, and pinched 18./10. signs (Craig read 10 on V10 w140 and on clear 18. control V13, so all 3 disputed scan 276 cases stay marked and uncounted); wording confirmed by clear copy inv. 4538:145-146."
+    "detail": "Faint digits, pre-key omission, and pinched 18./10. signs (Craig read 10 on V10 w140 and on clear 18. control V13, so all 3 disputed scan 276 cases stay marked and uncounted); wording confirmed by clear copy inv. 4538:145-146."
    },
    {
-    "item": "Key entries W30 ([?Galjods]) and P35 ([?Fulo/Tulo]) in inv. 4532 scans 55-56 (unused in 1782)",
+    "item": "Key entries W30 ([?Galjods]) and P35 ([?Fulo/Tulo]) in inv. 4532 scans 55-56 (unused in 1756 or 1782)",
     "blocker": "illegible",
-    "detail": "Craig Vander Galien could not decide W30 (V07) and read Tulo for P35 (V12); both marked doubtful in key.tsv. Neither entry occurs in the three 1782 letters."
+    "detail": "Craig Vander Galien could not decide W30 (V07) and read Tulo for P35 (V12); both marked doubtful in key.tsv. Neither entry occurs in the 1756 signal or the three 1782 letters."
    },
    {
     "item": "Schutte (1974), Jeffreys Kaapse Archiefstukken 1782 Vols. I-II, and un-transcribed Batavia secret resolutions inv. 844-846",
@@ -345,8 +389,25 @@
     "read_share": 0.954,
     "summary": "Endorses Batavia's hesitation to send two 150-foot ships and their escort home (saving 400-500 European seamen), expresses the same wish for the Ceylon and Coromandel ships while State convoys are unavailable, and reports neutral-shipping negotiations and private contracts to fetch cargoes lying at the Cape — the exact passage Batavia reported unread for lack of the key in June 1783.",
     "note": "228 of 239 cipher words exact under the cautious count (95.40%; all 3 disputed 18./10. words on scan 276 marked and uncounted after Craig Vander Galien's blind eye check read 18./10. targets and clear 18. control V13 as 10); clear fair copy exists in inv. 4538:145-146. Craig has not reviewed the full reading; maintainer reading review pending."
+   },
+   {
+    "doc": "1756-09-09",
+    "label": "9 September 1756 — Secret Committee wartime recognition signal for the 1757 fleet, signed C. Van der Hoop (inv. 4532, scan 0073, verso 0074, docket 0076)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "⟦⟧",
+    "reading_section": "1756-09-09",
+    "cipher_words": 89,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Signed wartime recognition signal for the 1757 return fleet encoded with the 1749 key: by day return ships fire 5 slow heavy-cannon shots and dip a main-topmast pennant 5 times (cruisers reply with 7 slow shots and dip a fore-topmast pennant 3 times); by night return ships show 3 stacked lanterns, dip them 4 times at the main topmast, and fire 5 slow shots (cruisers reply with 6 lanterns — 4 at the main topmast and 2 at the fore topmast — and 3 shots); when hailing at sea the weatherward ship fires 3 shots and the leeward 5, the leeward answers 'from Hoorn', and the weatherward answers 'from Rotterdam'.",
+    "note": "89 of 89 strict lettered cipher words exact (100.0%; 73/73 cipher tokens: 60 drawn signs + 13 reverse letter-numerals), read directly with the 1749 key in the same volume (inv. 4532). Human review: none (Craig Vander Galien checked single signs only in the three 1782 letters, and none in the 1756 signal); maintainer reading review pending."
    }
   ],
-  "notes": "Read with the 20 August 1749 key (inv. 4532); clear fair copies of all three letters exist in inv. 4538, so this is not a break. What is new is linking the 1749 key, the three 1782 ciphertexts, their clear copies, and Batavia's June 1783 report that it had not yet received the key. Total 6,878 non-deleted cipher tokens across transcription.txt (6,898 whitespace tokens including 19 [DEL] and 1 [MARGIN:9.] marks); 1,323/1,360 strict words (97.28%) under the cautious 18./10. count after Craig Vander Galien's 27-sign blind eye check. Craig has not reviewed the full readings."
+  "notes": "Read with the 20 August 1749 key (inv. 4532); clear fair copies of all three 1782 letters exist in inv. 4538 and the 9 September 1756 recognition signal sits beside the key in inv. 4532, so this is not a break. What is new is linking the 1749 key, the 1756 signal and three 1782 ciphertexts, the 1782 clear copies, and Batavia's June 1783 report that it had not yet received the key. Total 6,951 non-deleted cipher tokens across transcription.txt (6,878 in 1782 + 73 in 1756; 6,971 whitespace tokens including 19 [DEL] and 1 [MARGIN:9.] marks); 1,412/1,449 strict words (97.45%: 1,323/1,360 in 1782 under the cautious 18./10. count + 89/89 in 1756). Craig Vander Galien checked single signs only in the three 1782 letters (and unused key entries), and none in the 1756 signal; he has not reviewed the full readings."
  }
 }

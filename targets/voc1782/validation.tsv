@@ -1,6 +1,6 @@
 # model: nl-modern
 # source: transcription.txt + key.tsv (NL-HaNA 1.04.02 inv. 4532 scans 55-56, 20 August 1749)
-# note: all three 1782 letters (1782-01-17, 1782-01-25, 1782-03-22); blind-uncertain tokens, blind misreadings, clerk slips, and 8 disputed 18./10. tokens marked ? (unread)
+# note: three 1782 letters (1782-01-17, 1782-01-25, 1782-03-22) plus 1756-09-09 recognition signal (inv. 4532 scan 0073); in 1782, blind-uncertain tokens, blind misreadings, clerk slips, and 8 disputed 18./10. tokens are marked ? (unread); reverse letter-as-numeral tokens in 1756 (LET:*) decode to Arabic digits and have no letters
 # 1782-01-17 passage 1
 4	o
 21	m
@@ -6369,7 +6369,7 @@ LET:c	?
 22	?
 9	?
 7	?
-10	?
+18	?
 10	t
 6	ij
 9	d
@@ -6890,3 +6890,77 @@ LET:c	?
 18	g
 14	e
 25	n
+# 1756-09-09
+SIGN_W01	seijn
+SIGN_W02	bij dag
+[SYM_BARBELL]	de Rethourscheepen
+SIGN_W04	ontdekken
+[SYM_TRI_CROSS]	scheepen
+[SYM_BARBELL]	de Rethourscheepen
+LET:s	5
+SIGN_W06	schooten
+SIGN_W07	schieten
+SIGN_W08	grof Canon
+SIGN_W09	langsaam
+SIGN_W10	wimpel
+SIGN_W15	groote steng
+LET:s	5
+SIGN_W12	op en nederhalen
+SIGN_W13	de kruijssers of Oorlogschepen
+SIGN_W14	antwoorden
+LET:i	7
+SIGN_W06	schooten
+SIGN_W08	grof Canon
+SIGN_W09	langsaam
+SIGN_W10	wimpel
+SIGN_W11	voorsteng
+SIGN_W16	waaijen
+LET:v	3
+SIGN_W12	op en nederhalen
+SIGN_W01	seijn
+SIGN_W17	bij nagt
+[SYM_BARBELL]	de Rethourscheepen
+SIGN_W04	ontdekken
+[SYM_TRI_CROSS]	scheepen
+LET:v	3
+SIGN_W18	lantaarns
+LET:o	4
+SIGN_W12	op en nederhalen
+SIGN_W15	groote steng
+SIGN_W09	langsaam
+LET:s	5
+SIGN_W06	schooten
+SIGN_W08	grof Canon
+SIGN_W09	langsaam
+SIGN_W13	de kruijssers of Oorlogschepen
+SIGN_W14	antwoorden
+LET:ij	6
+SIGN_W18	lantaarns
+LET:o	4
+SIGN_W15	groote steng
+LET:k	2
+SIGN_W11	voorsteng
+LET:v	3
+SIGN_W06	schooten
+SIGN_W07	schieten
+SIGN_W01	seijn
+SIGN_W19	praaijen
+[SYM_TRI_CROSS]	scheepen
+SIGN_W20	in zee
+SIGN_W21	ontmoetende
+SIGN_W23	de loefwaarste
+LET:v	3
+SIGN_W24	de lijwaarste
+LET:s	5
+SIGN_W06	schooten
+SIGN_W07	schieten
+SIGN_W19	praaijen
+SIGN_W23	de loefwaarste
+SIGN_W22	roepen
+[SYM_TREFOIL_T]	schip
+SIGN_W24	de lijwaarste
+SIGN_W14	antwoorden
+SIGN_P07	Hoorn
+SIGN_W23	de loefwaarste
+SIGN_W14	antwoorden
+SIGN_P06	Rotterdam

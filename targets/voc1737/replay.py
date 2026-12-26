@@ -1,4 +1,4 @@
-"""VOC Secret Committee wartime recognition signals, 1744-1756 (NL-HaNA 1.04.02 inv. 4532; 1737 and 1749 keys).
+"""VOC Secret Committee wartime recognition signals, 1744-1748 (NL-HaNA 1.04.02 inv. 4532; 1737 key).
 Run via: python docs/_replay.py voc1737 --check"""
 import csv
 import re

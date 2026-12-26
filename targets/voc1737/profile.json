@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "voc1737",
- "title": "Dutch East India Company (VOC) Secret Committee wartime sea-recognition signals, 1744–1756, and sign keys of 1737 and 1749 (Nationaal Archief 1.04.02, inv. 4532)",
+ "title": "Dutch East India Company (VOC) Secret Committee wartime sea-recognition signals, 1744–1748, and sign key of 1737 (Nationaal Archief 1.04.02, inv. 4532)",
  "documents": [
   {
    "id": "1744-09-20",
@@ -142,41 +142,6 @@
     "image_quality": "good",
     "notes": "73 cipher tokens (60 drawn word/place signs + 13 single-letter number codes = 75 lettered cipher words). Internal blind re-transcription agreed on 73/73 cipher tokens (100%). Human review: none yet."
    }
-  },
-  {
-   "id": "1756-09-09",
-   "read": "read",
-   "shelfmark": "Nationaal Archief (The Hague), 1.04.02 (VOC), inv. 4532, scan 0073 (clear sailing order on scan 0074; docket on scan 0076)",
-   "date": "9 September 1756",
-   "year": 1756,
-   "country": "Netherlands",
-   "route": "The Hague -> Cape of Good Hope",
-   "places": {
-    "from": "The Hague",
-    "to": "Cape of Good Hope"
-   },
-   "language": "Dutch",
-   "pages": 1,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "partial": false
-   },
-   "length": {
-    "tokens": 73,
-    "distinct": 33,
-    "unit": "mixed",
-    "measured": true,
-    "file": "transcription.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Nationaal Archief 1.04.02 inv. 4532, scan 0073 (clear sailing order on scan 0074; docket on scan 0076) (2000 px color IIIF)",
-    "image_quality": "good",
-    "notes": "73 cipher tokens (60 drawn word/place signs + 13 single-letter number codes = 89 lettered cipher words). Internal blind re-transcription agreed on 73/73 cipher tokens (100%). Human review: none yet."
-   }
   }
  ],
  "system": {
@@ -184,9 +149,9 @@
    "nomenclator",
    "monoalphabetic"
   ],
-  "summary": "Two related VOC Secret Committee hand ciphers combining drawn graphic symbols for naval words and ports/sea-landmarks with single-letter codes for Arabic numbers (Caracters van getallen): the 25 September 1737 key (64 drawn signs + 24 letter-numerals 1-24, used in 1744-1748) and the 20 August 1749 key (94 drawn signs + 26 bidirectional letter-numerals 1-26, used in 1756).",
+  "summary": "VOC Secret Committee hand cipher of 25 September 1737 combining 64 drawn graphic symbols for naval words and ports/sea-landmarks with 24 single-letter codes for Arabic numbers 1-24 (Caracters van getallen), used in the 1744-1748 wartime recognition signals.",
   "symbol_kind": "letters and symbols",
-  "distinct_symbols": 208,
+  "distinct_symbols": 88,
   "diacritics": {
    "used": false
   },
@@ -195,7 +160,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 158,
+   "entries": 64,
    "kinds": [
     "common words",
     "places",
@@ -208,12 +173,12 @@
   "key_order": "partly alphabetical",
   "word_division": "kept",
   "doubled_letters": "written twice",
-  "notes": "Both physical key tables sit in NL-HaNA 1.04.02 inv. 4532 alongside the signals: the 25 September 1737 key on scans 0021-0022 (ratified on scan 0023 by Ewout van Dishoeck van Domburg, Balthasar Boreel, Nicolaas Boogaert van Beloys, Gillis van Hoven, Dirk Haak, Abraham Westerveen, and Nicolaas Hartman; 88 entries) and the 20 August 1749 key on scans 0055-0056 (ratified on scan 0057; 120 entries, scrambling the 1737 symbols and expanding the North-about route). Each signal contains 60 drawn word/place signs and 13 single-letter number codes (73 cipher tokens per signal, 365 total). Note on key grouping: the 1756 signal uses the 1749 key also used by our companion target voc1782, submitted separately (inv. 4537, 1782 letters) and is included here to keep the five inv. 4532 recognition signals together; maintainers may move 1756-09-09 into voc1782 if strict single-key folder grouping is preferred."
+  "notes": "The physical key table sits in NL-HaNA 1.04.02 inv. 4532 alongside the signals: the 25 September 1737 key on scans 0021-0022 (ratified on scan 0023 by Ewout van Dishoeck van Domburg, Balthasar Boreel, Nicolaas Boogaert van Beloys, Gillis van Hoven, Dirk Haak, Abraham Westerveen, and Nicolaas Hartman; 88 entries: 30 naval word signs, 34 place signs, and 24 letter-numerals). Each of the four 1744-1748 signals contains 60 drawn word/place signs and 13 single-letter number codes (73 cipher tokens per signal, 292 total; 36 distinct key entries used)."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Both keys sit directly beside the five signal sheets in NL-HaNA 1.04.02 inv. 4532 (1737 key on scans 0021-0022 with interlinear exemplar on 0029-0030; 1749 key on scans 0055-0056 with interlinear exemplars on 0059-0061 and 0067-0068). We found no earlier published transcription in Cyphersolver, DECODE, HistoCrypt proceedings (including Dinnissen & Kopal 2021 on inv. 1292), or web searches; print texts of Karl de Leeuw (2000), Bruijn/Gaastra/Schoeffer (1987), and Cape Town archival holdings stayed closed.",
+   "where": "The physical 25 September 1737 key sits directly beside the four signal sheets in NL-HaNA 1.04.02 inv. 4532 (scans 0021-0022, with interlinear exemplar on scans 0029-0030). We found no earlier published transcription in Cyphersolver, DECODE, HistoCrypt proceedings (including Dinnissen & Kopal 2021 on inv. 1292), or web searches; print texts of Karl de Leeuw (2000), Bruijn/Gaastra/Schoeffer (1987), and Cape Town archival holdings stayed closed.",
    "found": "before attempt",
    "used": true
   },
@@ -240,7 +205,7 @@
   {
    "date": "2026-12-25",
    "kind": "access",
-   "what": "Surveyed NL-HaNA 1.04.02 inv. 4532 scans 0020-0076 (2000 px IIIF), locating the 25 September 1737 sign key (scans 0021-0022), four War of the Austrian Succession ciphered recognition signals of 1744-1748 (scans 0033-0048), and one Seven Years' War ciphered recognition signal of 9 September 1756 (scans 0073-0076) following the 20 August 1749 sign key (scans 0055-0056).",
+   "what": "Surveyed NL-HaNA 1.04.02 inv. 4532 scans 0020-0048 (2000 px IIIF), locating the 25 September 1737 sign key (scans 0021-0022) and four War of the Austrian Succession ciphered recognition signals of 1744-1748 (scans 0033-0048).",
    "result": "worked"
   },
   {
@@ -249,15 +214,15 @@
    "technique": [
     "key matching"
    ],
-   "what": "Applied the 1737 key (scans 0021-0022) to the 1744-1748 signals and the 1749 key (scans 0055-0056) to the 1756 signal, verifying every night-lantern sum (2+1=3, 3+2=5, 2+2=4, 4+2=6) and performing an independent blind re-transcription of both keys and all five signals from the 2000 px scans (208/208 key meanings and 365/365 document cipher tokens agreed).",
+   "what": "Applied the 1737 key (scans 0021-0022) to the four 1744-1748 signals, verifying every night-lantern sum (2+2=4, 2+1=3, 3+2=5) and performing an independent blind re-transcription of the 1737 key and all four signals from the 2000 px scans (88/88 key meanings and 292/292 document cipher tokens agreed).",
    "result": "worked"
   },
-  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 365 tokens, 69 types, nl-modern order 4: reading -2.495 per letter; random keys -2.532 (z 0.4); key annealed onto shuffled ciphertext best -2.075 (mean -2.09, z -46.8); annealer on the real text -2.055. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 292 tokens, 36 types, nl-modern order 4: reading -2.535 per letter; random keys -2.684 (z 1.2); key annealed onto shuffled ciphertext best -2.346 (mean -2.365, z -14.4); annealer on the real text -2.322. Verdict: underdetermined.", "result": "partial"}
  ],
- "outcome": {"validation": {"date": "2026-12-25", "model": "nl-modern", "file": "validation.tsv", "tokens": 365, "types": 69, "tokens_per_type": 5.29, "score": -2.495, "nulls": {"random keys": {"n": 200, "mean": -2.532, "sd": 0.105, "max": -2.236, "z": 0.4, "p": 0.3831}, "shuffled refit": {"n": 6, "mean": -2.09, "sd": 0.009, "max": -2.075, "z": -46.8, "p": 1.0}}, "power": -2.055, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.495; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.055"}, 
+ "outcome": {"validation": {"date": "2026-12-26", "model": "nl-modern", "file": "validation.tsv", "tokens": 292, "types": 36, "tokens_per_type": 8.11, "score": -2.535, "nulls": {"random keys": {"n": 200, "mean": -2.684, "sd": 0.12, "max": -2.365, "z": 1.2, "p": 0.1294}, "shuffled refit": {"n": 6, "mean": -2.365, "sd": 0.012, "max": -2.346, "z": -14.4, "p": 1.0}}, "power": -2.322, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.535; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.322"}, 
   "class": "already solved",
   "method": "read with known key",
-  "key_evidence": "Physical key tables in the same volume (inv. 4532 scans 0021-0022 and 0055-0056) and companion interlinear demonstration sheets (scans 0029-0030, 0059-0061) decode 365 of 365 cipher tokens (392 of 392 strict lettered cipher words) across all five signals into grammatical 18th-century Dutch naval instructions and satisfy all five internal lantern-addition equations (2+1=3 in 1745 and 1748, 3+2=5 in 1746, 2+2=4 in 1744/1747, and 4+2=6 in 1756).",
+  "key_evidence": "The physical 1737 key table in the same volume (inv. 4532 scans 0021-0022) and companion interlinear demonstration sheet (scans 0029-0030) decode 292 of 292 cipher tokens (303 of 303 strict lettered cipher words) across all four signals into grammatical 18th-century Dutch naval instructions and satisfy all four internal lantern-addition equations (2+2=4 in 1744/1747, 2+1=3 in 1745 and 1748, and 3+2=5 in 1746).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -266,7 +231,7 @@
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "words.tsv and replay.py: 392 of 392 letter-bearing cipher words exact across all five signals (76/76 on 1744-09-20, 75/75 on 1745-10-08, 77/77 on 1746-09-26, 75/75 on 1748-09-23, 89/89 on 1756-09-09), plus 65 of 65 single-letter numeral tokens (365/365 cipher tokens total); 0 words settled after viewing the first worker's reading.",
+  "fraction_read_source": "words.tsv and replay.py: 303 of 303 letter-bearing cipher words exact across all four signals (76/76 on 1744-09-20, 75/75 on 1745-10-08, 77/77 on 1746-09-26, 75/75 on 1748-09-23), plus 52 of 52 single-letter numeral tokens (292/292 cipher tokens total); 0 words settled after viewing the first transcription.",
   "verification": ["key confirms", "historical consistency"],
   "provenance": "contributed",
   "texts": [
@@ -337,23 +302,6 @@
     "read_share": 1.0,
     "summary": "Draft minute originally prepared for 8 October 1745 and re-adopted on 23 September 1748 with the same parameters: by day 6 slow shots and 6 dips at the fore topmast (cruisers reply with 5 slow shots and 4 dips at the main topmast); by night 4 lanterns dipped 6 times at the fore topmast and 7 slow shots (cruisers reply with 3 lanterns — 2 at the main topmast and 1 at the fore topmast — and 5 shots); when hailing at sea 5 and 3 shots, answering 'from Delff' and 'from Rotterdam'.",
     "note": "75 of 75 strict lettered cipher words exact (100.0%; 73/73 cipher tokens including 13 letter-numerals), read directly with the 1737 key in the same volume (inv. 4532). Human review: none yet; maintainer reading review pending."
-   },
-   {
-    "doc": "1756-09-09",
-    "label": "9 September 1756 — Seven Years' War recognition signal for the 1757 fleet, signed C. Van der Hoop (inv. 4532, scan 0073, verso 0074, docket 0076)",
-    "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
-    "reading": "reading.md",
-    "translation": "translation.md",
-    "language": "nl",
-    "state": "read",
-    "cipher_markup": "⟦⟧",
-    "reading_section": "1756-09-09",
-    "cipher_words": 89,
-    "holes": 0,
-    "read_share": 1.0,
-    "summary": "Signed resolution for the 1757 return fleet encoded with the 1749 key: by day return ships fire 5 slow heavy-cannon shots and dip a main-topmast pennant 5 times (cruisers reply with 7 slow shots and dip a fore-topmast pennant 3 times); by night return ships show 3 stacked lanterns, dip them 4 times at the main topmast, and fire 5 slow shots (cruisers reply with 6 lanterns — 4 at the main topmast and 2 at the fore topmast — and 3 shots); when hailing at sea the weatherward ship fires 3 shots and the leeward 5, the leeward answers 'from Hoorn', and the weatherward answers 'from Rotterdam'.",
-    "note": "89 of 89 strict lettered cipher words exact (100.0%; 73/73 cipher tokens including 13 letter-numerals), read directly with the 1749 key in the same volume (inv. 4532). Human review: none yet; maintainer reading review pending."
    }
   ],
   "credits": [
@@ -361,19 +309,19 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1737-09-25",
-    "note": "Sleutel der Caracters N. 1 of 25 September 1737 (NL-HaNA 1.04.02 inv. 4532, scans 0020-0023) and Sleutel der Caracters N. 1 of 20 August 1749 (scans 0049-0057), issued by the Commissie tot de Secrete Zaken of the VOC."
+    "note": "Sleutel der Caracters N. 1 of 25 September 1737 (NL-HaNA 1.04.02 inv. 4532, scans 0020-0023), issued by the Commissie tot de Secrete Zaken of the VOC."
    },
    {
     "who": "vandergalien",
     "role": "new cipher",
     "date": "2026-12-25",
-    "note": "Craig Vander Galien, with AI agents: located and contributed the 1737 VOC sign key and the five 1744-1756 wartime recognition signals in NL-HaNA 1.04.02 inv. 4532. Human review: none yet."
+    "note": "Craig Vander Galien, with AI agents: located and contributed the 1737 VOC sign key and the four 1744-1748 wartime recognition signals in NL-HaNA 1.04.02 inv. 4532. Human review: none yet."
    },
    {
     "who": "vandergalien",
     "role": "transcription",
     "date": "2026-12-26",
-    "note": "Craig Vander Galien, with AI agents: two independent blind AI transcriptions of the 1737 and 1749 keys (208 entries) and all five signals (365 cipher tokens) from 2000 px Nationaal Archief scans. Human review: none yet."
+    "note": "Craig Vander Galien, with AI agents: two independent blind AI transcriptions of the 1737 key (88 entries) and all four signals (292 cipher tokens) from 2000 px Nationaal Archief scans. Human review: none yet."
    },
    {
     "who": "vandergalien",
