@@ -234,6 +234,40 @@
    }
   },
   {
+   "id": "04-0109",
+   "read": "read in part",
+   "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/04, files 0109 right page to 0111 left page, pp. 84-86 (copy filed with Manteuffel's papers, note 'au journal de Mant. du 9e 7bre')",
+   "date": "10 Sept 1716",
+   "year": 1716,
+   "country": "Germany",
+   "route": "'170' [Manteuffel, inferred] -> [Flemming, inferred] (copy)",
+   "places": {
+    "from": "Königs Wusterhausen",
+    "to": "unknown"
+   },
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 1096,
+    "distinct": 127,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/groups/04-0109.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Hauptstaatsarchiv Dresden digital copies (local frames of Loc. 00695/04)",
+    "image_quality": "fair",
+    "notes": "Two blind AI transcriptions (1,099 and 1,098 tokens; 1,043 alike), every difference and doubt settled on the image by a third AI reader with an exemplar sheet of the copyist's hand, before any decoding; 31 groups left doubtful, mostly under later pen lines."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time on the pages seen; no clear copy found."
+   }
+  },
+  {
    "id": "04-0248",
    "read": "read in part",
    "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/04 (archiv.sachsen.de digital copy, guid see NOTES.md), file 0248 right page, p. 204 (copy)",
@@ -751,6 +785,39 @@
     "statistical test"
    ],
    "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: key v2 frozen with a written test plan and pass mark (lex word cover >= 0.65 and >= best of 200 shuffled keys + 0.30), FreeTSA stamp 26 Dec 2026 05:22:39 GMT, before the held-out letter (copy of a letter of '170', 10 Sept 1716, files 0109R-0111L) was transcribed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: the held-out letter transcribed twice blind (1,099 and 1,098 tokens) and settled on the image by a third reader with an exemplar sheet of the hand, before decoding; 31 groups left doubtful.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: tools/holdout/measure.py on the frozen manifest (FreeTSA stamp 06:12:54 GMT): lex score 0.7146; best of 200 shuffled keys 0.1206, mean 0.0606, z 34.0; bar 0.65: passed (verification/holdout_v2/RESULT_v2.json).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Andrew Beling, with AI agents: from the marked departures of the old readings, 19 = b (5 of 5 places), 48 = k (2 of 2), 92-95 = w (9 of 9 German or Russian w) proposed and frozen (FreeTSA 05:24:45 GMT) before the held-out letter was decoded; after it, 11 = null proposed (3 places in that letter, most of 47 in the old ones) and frozen (06:14:41 GMT) before the next letter was seen. Not applied to key v2.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -796,8 +863,8 @@
   "first_break": false,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Every counted entry of outcome.texts with a word count: 1,064 of 1,260 cipher words (0.844), the eight readings of the held-out series 776 of 885 (0.877) and four Manteuffel papers of August 1716 (03-0321, 03-0356, 03-0363, 03-0368) 288 of 375 (0.768); 03-0377 is decoded, not read, and left out. The eight: scripts/count.py with research/reading_audit/v10_relabel.py over the eight readings (cipher words inside the ⟦⟧ marks), after key v2 and the doubt settlements of 19 Dec 2026: 776 of 885 cipher words read (109 holes); every bracketed letter, guessed word, unvalued code and doubtful group a hole. Before (11 Dec 2026): 769 of 983 by the older count, 555 of 769 by the same measure on the readings as they then stood. Measured over the passages read only; about 60 cipher items of Loc. 00695/03-04 are not transcribed (gaps). The May, July and September additions have no word count and are outside this measurement.",
-  "fraction_read": 0.844,
+  "fraction_read_source": "Every counted entry of outcome.texts with a word count: 1,216 of 1,458 cipher words (0.834), by the repository's measure (research/reading_audit/v10_relabel.py through scripts/count.py): the earlier 1,064 of 1,260 and the held-out letter of 10 Sept 1716 (04-0109), 152 of 198. 03-0377 is decoded, not read, and left out. The eight: scripts/count.py with research/reading_audit/v10_relabel.py over the eight readings (cipher words inside the ⟦⟧ marks), after key v2 and the doubt settlements of 19 Dec 2026: 776 of 885 cipher words read (109 holes); every bracketed letter, guessed word, unvalued code and doubtful group a hole. Before (11 Dec 2026): 769 of 983 by the older count, 555 of 769 by the same measure on the readings as they then stood. Measured over the passages read only; about 60 cipher items of Loc. 00695/03-04 are not transcribed (gaps). The May, July and September additions have no word count and are outside this measurement.",
+  "fraction_read": 0.834,
   "codes_open": {
    "open": 12,
    "total": 21,
@@ -845,9 +912,9 @@
   ],
   "gaps": [
    {
-    "item": "Other cipher items of Loc. 00695/03-04 (695/04 files 0103-0142, Sept 1716; German papers of 695/03 files 0365-0367, 0370-0376, 0378R-0379)",
+    "item": "Other cipher items of Loc. 00695/03-04 (695/04 files 0103-0108 and 0111R-0142, Sept 1716; German papers of 695/03 files 0365-0367, 0370-0376, 0378R-0379)",
     "blocker": "workable",
-    "detail": "key v1/v2 reads every item tried; transcription is the only cost; attempted 19 Dec 2026, the archive image server reset every connection from the session network"
+    "detail": "key v2 reads every item tried; transcription is the only cost. The images are now held locally; the letter of 10 Sept (files 0109R-0111L) is read (04-0109), and the letter of 11 Sept (0117R-0119R) was being transcribed on 26 Dec 2026."
    },
    {
     "item": "the rest of the 7 June 1716 enclosures (files 0146, 0148-0149) and files 0392-0396 after the 29 Aug 1716 Duplicat",
@@ -855,9 +922,9 @@
     "detail": "same key, same image block (19 Dec 2026)"
    },
    {
-    "item": "key v2 (x, y, z, null rule, seven codes) not covered by a held-out test",
+    "item": "key v2 corrections proposed after its held-out test: 19 = b, 48 = k, 92-95 = w, 11 = null",
     "blocker": "workable",
-    "detail": "freeze v2 and measure it on a letter transcribed after the freeze (tools/holdout/); needs the images"
+    "detail": "Key v2 passed its frozen held-out test on the letter of 10 Sept 1716 (verification/holdout_v2/, 0.715 against 0.65). The four corrections were frozen and stamped before the next letter was seen (NOTES.md, Key v3 proposals); 92 = w met two w and nothing against in the letter of 10 Sept; the others await the letter of 11 Sept (files 0117-0119), whose two blind transcriptions were under way on 26 Dec 2026."
    },
    {
     "item": "name codes without a value: 135, 159, 175, 176, 177, 207, 214, 215, 226, 280, 287, 488 in the eight readings (18 occurrences), and 18 more in the other papers",
@@ -1059,6 +1126,23 @@
      "reader_kind": "model",
      "note": "Passage that missed its frozen bar (0.849 against 0.85). Read as French sentences against the reading file and its translation: runs of coherent French between clear words, with names and some codes left as marked holes. Grade B (holes and probables), not A. Transcription and readings are not checked by a person. The text still reads as continuous French; the governor clause is damaged and two groups stay unsettled."
     }
+   },
+   {
+    "doc": "04-0109",
+    "label": "10 Sept 1716, '170' [Manteuffel] at Wusterhausen: held-out letter of key v2 (passed, 0.715)",
+    "transcription": [
+     "transcription/04-0109_settled.tsv"
+    ],
+    "decryption": "decryption/04-0109.txt",
+    "reading": "reading/04-0109.md",
+    "translation": "translation/04-0109.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.768,
+    "cipher_words": 198,
+    "holes": 46,
+    "cipher_markup": "⟦⟧",
+    "summary": "Hunting with the King of Prussia at Wusterhausen, the writer presses him over the Polish confederates' raids; the king will not write to 'that rabble', may make reprisals, wants payment and fodder for any troops, and speaks of a peace offer that would give him Stettin."
    },
    {
     "doc": "04-0248",

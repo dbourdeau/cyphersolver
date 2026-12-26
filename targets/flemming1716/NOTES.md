@@ -15,7 +15,7 @@ under a rule written first, 6 Dec 2026; the test figures were not re-scored). Ov
 `scripts/count.py` with the repository's measure (`research/reading_audit/v10_relabel.py`); the same measure on the
 readings as they stood before gives 555 of 769 (0.722), the difference from 0.782 being the word counts of the older
 measure. Every supplied or corrected letter, guessed word, unvalued code and doubtful group is still a hole. Key v2
-came after every held-out test and is not covered by them. Further cipher items in both volumes await transcription:
+came after every held-out test of 5 Dec 2026; **on 26 Dec 2026 it passed its own frozen held-out test** on a letter transcribed after the freeze (copy of a letter of "170", Wusterhausen, 10 Sept 1716): word cover 0.715 against a bar of 0.65, best of 200 shuffled keys 0.121 (section below). With that letter (152 of 198 words) every counted reading gives 1,216 of 1,458 (0.834). Further cipher items in both volumes await transcription:
 the archive's image server reset every connection from this session's network (19 Dec 2026), so no image could be
 checked or transcribed this round. No printed reading of these letters was found.
 
@@ -168,6 +168,48 @@ key of this correspondence, and none gives a value for the open codes.
 `python verification/rerun.py` rebuilds the frozen layout in a temporary folder, fetches the lexicon and checks its
 hash, checks the round-1 manifest, and reruns all seven tests: every figure above is reproduced exactly.
 
+## Held-out test of key v2 and the letter of 10 Sept 1716 (26 Dec 2026, Andrew Beling with AI agents)
+
+- **Freeze first.** Key v2, a written plan and the pass mark were frozen and stamped by FreeTSA (26 Dec 2026 05:22:39 GMT)
+  before any group of the chosen letter was transcribed: `verification/holdout_v2/PLAN_v2.md`, `PRE_MANIFEST_v2.sha256`
+  and its `.tsr`. The passage was chosen by frames only: the longest bare French letter of files 0103-0142, the copy of a
+  letter of "Monsr 170" dated at [Wust] 10 Sept 1716 (Loc. 00695/04 files 0109R-0111L, pp. 84-86).
+- **Transcription.** Two AI readers transcribed it blind (1,099 and 1,098 tokens, 1,043 alike); a third settled every
+  difference and doubt on the image from an exemplar sheet of the copyist's hand, before any decoding (in this hand a 7
+  goes below the line and a 1 does not; the hooked "6r" form is 62). 31 groups stay doubtful, most under later pen lines.
+  The heading's four groups were looked up by the session in its head after the freeze; nothing else was decoded first.
+- **Measurement, once** (`tools/holdout/measure.py`, manifest stamped 06:12:54 GMT, `RESULT_v2.json`): share of decoded
+  letters covered by lexicon words, 0.7146; 200 keys with the passage's values shuffled: best 0.1206, mean 0.0606
+  (z 34.0); pass mark 0.65 and best control + 0.30: **passed**. On the eight training readings the same measure gave
+  0.70-0.84 (calibration on training data only, `verification/holdout_v2/calibrate.py`; the key file for the tool is made by `mk_holdout_key.py`), so the letter reads as well as the training letters.
+- **Reading** (`reading/04-0109.md`, made after the measurement): 152 of 198 cipher words by the repository's measure
+  (0.768). Holes: 8 codes with no value (170, 199, 424, 479, 480, 481, 497, 498), 22 words at doubtful groups, and slips.
+  A context test (after the count, not counted) settles 22 of the doubtful words where exactly one reading the image
+  allows gives the wanted letter; with them, and the two one-stroke places t[o]ur (61/67) and [l]uy (112/117), it would be
+  176 of 198 (0.889).
+- **What it says.** The writer hunts with Frederick William I at Königs Wusterhausen and presses him about the raids of the
+  Polish confederates on Prussian land. The king has ordered the Dörffling dragoons to double their posts, will not
+  "write to that rabble", has had Lölhöffel write to Gniazdowski, and threatens reprisals; he wants the feeding of horses and
+  men for any troops he sends, and mentions peace proposals that would give him Stettin for ever. Ilgen "had lost all
+  appetite" for the last campaign. That 170 is Manteuffel is a guess (filing note "au journal de Mant. du 9e 7bre").
+
+## Key v3 proposals, frozen before testing (26 Dec 2026)
+
+The marked departures of the old readings (`brackets`) and every occurrence of each group in all settled transcriptions
+were listed. Four boundaries of the 1925 letter table look wrong; with them every letter from b to w has four numbers:
+
+| group | key v2 | proposed | evidence (old letters, used to find it) | new letters (the test) |
+|---|---|---|---|---|
+| 19 | c | b | 5 of 5 want b (Meklenburg, hergeben, troubles, approbation, beaucoup) | not met in 10 Sept |
+| 48 | i | k | 2 of 2 (Gollofkin, Gedancken) | not met in 10 Sept |
+| 92-95 | u, v | w | 9 of 9 German or Russian w (Werder, gegenwärtigen, Gollowkin, wohl, wolte, will, weiter) | 92: 2 of 2 w (Wust[erhausen], Gniazdowsky) |
+| 11 | a | null | found in 10 Sept (meil-11-leure, de-11-vroit, du to-11-ut), then most of 47 old places | to be judged in the next letter |
+
+The first three were frozen and stamped (05:24:45 GMT) before the held-out letter was decoded; 11 = null after it
+(06:14:41 GMT), before the letter of 11 Sept was seen. **None is applied**: key v2 stays the key of every reading and count
+until the letter of 11 Sept (files 0117-0119) has been read and the test written in the freeze is done. With 11 = null,
+three holes of 04-0109 and many of the old readings (S[.]tralsund, pré[.]sents, l[.]es, conqu[ê]tes) would be read.
+
 ## The reading
 
 `decryption/<doc>.txt` is the key applied to `transcription/<doc>_settled.tsv`, unedited (`scripts/decode.py --all`).
@@ -239,9 +281,10 @@ What the letters say, in brief:
 
 ## Remaining gaps
 
-- Other cipher items of Loc. 00695/03-04 (among them 695/04 files 0103-0142, Sept 1716, and the German papers of 695/03 files 0365-0367, 0370-0376 and 0378R-0379) - blocker: workable; key v1 reads every item tried, transcription is the only cost; attempted 19 Dec 2026: the archive's image server (www.archiv.sachsen.de) reset every connection from this session's network, so nothing could be fetched. Next step: transcribe from the images in a browser session. The French papers of files 0356-0378 are read in `manteuffel-aug1716b/` (11 Dec 2026).
+- Other cipher items of Loc. 00695/03-04 (695/04 files 0103-0108 and 0111R-0142, Sept 1716, among them the letter of 11 Sept 0117R-0119R in transcription; the German papers of 695/03 files 0365-0367, 0370-0376 and 0378R-0379) - blocker: workable; key v2 reads every item tried and the images are now held locally; transcription is the only cost. The letter of 10 Sept (0109R-0111L) is read (04-0109).
+- The letter of 10 Sept 1716 (04-0109): 8 codes with no value, 31 doubtful groups (most under later pen lines; 22 of the words they affect are settled by context, not counted) and a few slips - blocker: no-key-material for the codes; illegible for the groups under the lines
 - The rest of the 7 June 1716 enclosures (files 0146, 0148-0149) and files 0392-0396 after the 29 Aug Duplicat - blocker: workable; same key, same image block (19 Dec 2026). The Duplicat's files 0387-0389 hold the body of the 29 Aug letter read from the original in `manteuffel-aug1716b/` (03-0356); they were not transcribed.
-- Key v2 (x, y, z, the null rule and seven codes) is not covered by a held-out test - blocker: workable; freeze it and measure it on a letter transcribed after the freeze (`tools/holdout/`), which needs the images.
+- Key v3 proposals (19 = b, 48 = k, 92-95 = w, 11 = null) not yet tested on a letter not used to find them - blocker: workable; frozen 26 Dec 2026 (section Key v3 proposals); the test is the letter of 11 Sept 1716 (files 0117R-0119R), whose two blind transcriptions were under way.
 - Name codes with no value: in the eight readings 135, 159, 175, 176, 177, 207, 214, 215, 226, 280, 287 and 488 (12 codes, 18 occurrences; 177 the Emperor and 214 Sweden are contextual guesses); in the other papers of this folder also 143, 150, 162, 167, 168, 169, 194, 200, 283, 284, 365, 424, 445, 449, 474, 480, 481 and 485 - blocker: no-key-material; the 1925 slip names five codes, DECODE 7854-7856 are other tables, and no clear copy of the passages that use them has been found.
 - About 70 words of the eight readings where the key gives a wrong or missing letter for a group read with certainty (Meklen[b]urg for c, app[r]ouve for q, the clerk's omissions in ma[l]gré, Vi[r]mond) - blocker: workable; each group can be looked at again on the image to tell a misreading here from the clerk's slip (key v1/v2 is a 1925 reconstruction, so the one-digit rule does not apply).
 - 9 doubtful groups left after the image checks and the decode (03-0139 run 3 {31|?} and run 4 {46-struck}, 03-0147 runs 9 and 12 {?}, 03-0331 runs 8 and 10 {?}, 03-0390 run 3 {80|800}, 04-0096 run 5 {120|129}, 04-0248 run 13 {68|66|60}) - blocker: illegible; blots or overwriting, or the blind reader disagreed with both transcriptions, and neither alternative gives a word.
