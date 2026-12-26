@@ -84,6 +84,7 @@ Letter to Count Törring, Munich, 17 February 1722 (views 318 right to 320), in 
 
 ## Escalation
 
+- [x] print: 26 Dec 2026. DECODE public search (Törring, Max Emanuel, Karl Albrecht, Gesandtschaft Wien, Alonne and others), Cryptiana (German page, Habsburg page, code index) and the AI register of HCPortal: nothing on these letters. In print the marriage talks are known in outline: the *Allgemeine Deutsche Biographie* article on Törring, and A. Philipp, *August der Starke und die pragmatische Sanktion* (1907), pp. 11-12. Neither quotes these letters. Not seen: Hüttl, *Max Emanuel* (1976); Braubach, *Prinz Eugen von Savoyen*; De Leeuw on the d'Alonne keys was used through `dalonne1712keys` only.
 - Known keys: torring1721, torring1718, mirandola1723 and the sheet of 1707, tried on all pieces and on view 319.
 - Clear pages: the two versions of the minute of 4 April, and the margin of view 258, used for the persons.
 - Not tried: a rebuild of the code of view 319 from 31 numbers; too short.
@@ -98,7 +99,7 @@ Letter to Count Törring, Munich, 17 February 1722 (views 318 right to 320), in 
 
 ## Prior art (25 and 26 December 2026)
 
-Searched: this repository, its leads and catalogue, pull requests and issues. Wien 143 appears only in torring1721, for views 055-056 and 062-067, which carry the decipherment of the time. Nothing on the views used here. For the code see torring1721 and pull request 3983 (open on this date). **Not searched:** DECODE and printed studies; torring1721 reports a DECODE search of 24 December for this archive without result. Fair copies of the minutes, perhaps with their decipherment, may lie in Munich.
+Searched: this repository, its leads and catalogue, pull requests and issues. Wien 143 appears only in torring1721, for views 055-056 and 062-067, which carry the decipherment of the time. Nothing on the views used here. For the code see torring1721 and pull request 3983 (open on this date). **Not searched in the contributor's work, done on 26 Dec 2026 (see Escalation, print):** DECODE and printed studies; torring1721 reports a DECODE search of 24 December for this archive without result. Fair copies of the minutes, perhaps with their decipherment, may lie in Munich.
 
 ## Source and credits
 

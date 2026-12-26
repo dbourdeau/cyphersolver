@@ -2,6 +2,8 @@
 
 Status: **decoded, not read.** There is no test. 17 of 21 cipher words are clean under a key that is proposed, not validated.
 
+The letter of 28 November 1928 has another key. Since 26 December 2026 it has its own folder, [escobar1928](../escobar1928/NOTES.md); `letter_1928-11-28/` stays here as the frozen copy of PR #4016.
+
 CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). One typed page in clear, with one run of 112 numbers. The signature is illegible.
 
 [Transcription](transcription.txt) · [key](key.tsv) · readings and English in [texts/](texts/)

@@ -92,9 +92,25 @@ short, and the literature on Godoy's policy in 1806 was not read through). Nothi
 None found. The other records under Navarro's name in the collection were looked at on the images: E/001838, 001842, 001843, 001844, I/001839 and I/001841 are his later letters (1810, 1816, 1817), and E/003166, 003167, 003168 and 004944 are the minister's dispatches or drafts; all are in clear.
 The other dispatches of the legation are in the Torre do Tombo, Lisbon (Ministério dos Negócios Estrangeiros, Legação de Portugal na Rússia), not scanned. This key should open them if they are in the same cipher.
 
+## Transcription doubts
+
+- the *b* sign (r) of *Budberg* (L02) - read: r (b); checked: image, decode, transcription (two AI transcriptions); the arch is rounder; not counted
+- last sign of *Catolica* (L15) - read: gb (a); checked: image, decode, transcription; written over at the edge; not counted
+- the *n* of *quanto* (R06) - read: s (n); checked: image, decode, transcription; small strokes across the top; not counted
+- *Regente* (R16), q and ep - read: e and n; checked: image, decode, transcription; watermark and retouching; not counted
+
 ## Remaining gaps
 
-- **Four words with a doubtful sign** (*Budberg*, *Catolica*, *quanto*, *Regente*): the open scan has a watermark and is about 2,800 pixels wide. The sheet itself, or a scan without watermark, would settle them. Outside blocker: physical access.
+- **Four words with a doubtful sign** (*Budberg*, *Catolica*, *quanto*, *Regente*) - blocker: needs-physical-access; the open scan has a watermark and is about 2,800 pixels wide. The sheet itself, or a scan without watermark, would settle them. Outside blocker: physical access.
+
+## Escalation
+
+- [x] siblings: the other records under Navarro's name in the collection looked at; all in clear
+- [x] clear-pages: the minister's answer of 9 March 1807 (E/003166) agrees; no clear copy found
+- [x] known-keys: the table "Cifra com Navarro, Branco, e Brito" (E/003165) is another key
+- [x] print: a short web search; no print found
+- [x] key-rebuild: from the signs alone (solve.py), 40 of 40 starts
+- [x] retry: every sign compared with the image again by an independent AI agent
 
 ## Files
 

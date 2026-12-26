@@ -33,7 +33,7 @@ Of the 210 numbers of the body, both halves of the sheet agree for 59, the numer
 
 ## Transcription doubts
 
-- r16.01 `1002.380.586+`: the 8 of 380 is damaged on the film; 390 (*sul*) gives no word.
+- 380 in `1002.380.586+` (r16.01) - read: 380 (*sti*, in *castille*); checked: image, decode; the 8 is damaged on the film; 390 (*sul*) gives no word.
 
 ## Remaining gaps
 

@@ -105,11 +105,30 @@ Fagel's letters to Van der Meer are the first part of each year in the series "B
 
 A script tried the letter table on all machine-read pages of 1.01.02. Only the two pages of text B stand out. Letters badly read by the machine could be missed.
 
+## Transcription doubts
+
+- 63 (switch number, 1726) - read: 63; checked: image (second AI agent), decode; the second figure is broken, by its shape a 3, a 6 is not excluded; 66 gives the words, which count as holes
+- 140 with a line under it (1726, *groot*) - read: 140; checked: image, decode; the line has no known meaning; hole
+- ^900 (1726) - read: ^900; checked: image (show-through on both sides of the leaf), decode; under a folded corner
+- struck 404 (1726, 66L.11) - read: struck; checked: image (shape), decode; the one difference between the two AI readers, settled after decoding
+- /999 (1725, line 5) - read: /999; checked: image, decode, transcription (two AI readers the same); faded
+- the mark over 182 (1729) - read: as in the transcription; checked: image (shape), decode; settled before the look-up
+- the struck number in line 1 of 1734 - read: 203, not 208; checked: image, decode, transcription (clear copy); settled after decoding
+
 ## Remaining gaps
 
-- **Twelve words lost through eight slips of the writer** (table above). A better image will not help. A clear copy or draft of the letters would prove the corrections; none is in these folders.
-- ***Ma*** (1726). A clear copy, or the letters that came to the King of Prussia from Spain in the autumn of 1726, would settle the name.
-- **Letter values that rest on one letter alone** (listed by `count.py`). The period letter table, or another letter in this code, would test them. The table is not in the code book.
+- **Twelve words lost through eight slips of the writer** (table above) - blocker: no-key-material; a better image will not help. A clear copy or draft of the letters would prove the corrections; none is in these folders.
+- ***Ma*** (1726) - blocker: no-key-material; a clear copy, or the letters that came to the King of Prussia from Spain in the autumn of 1726, would settle the name.
+- **Letter values that rest on one letter alone** (listed by `count.py`) - blocker: no-key-material; the period letter table, or another letter in this code, would test them. The table is not in the code book.
+
+## Escalation
+
+- [x] siblings: all of Fagel's letters to Van der Meer, 1724 to 1738, looked through on the scans (15 inventory numbers); only these three have cipher
+- [x] clear-pages: no clear copy of the three letters; the resolution of 1734 has one (inv. 4675) and gave the letter table
+- [x] known-keys: code books inv. 1211, 1219 and 1227 compared blind; only 1219 fits; the tables of `keppel1728` and `fagel1724` are of the same kind with other numbers
+- [x] print: machine-read pages of 1.01.02 and the web searched; no edition found
+- [x] key-rebuild: letter table from the text of 1734, extended with 1729, 1726 and 1725; 14 numbers of the last two blocks never met
+- [x] retry: a second AI agent decoded and counted all texts with its own program and looked at the doubtful numbers again
 
 ## Files
 

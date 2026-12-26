@@ -106,6 +106,21 @@ the answers, a = two dots, b = circumflex, c = bar, d = cross, e = small 2, f = 
 - {questa} (16 Jan 1591, B4) - blocker: no-key-material; Meister prints the triangle as "questi", the text wants "questa"
 - {così} (16 Jan 1591, B4) - blocker: illegible; one digit too many before the null 9, copied by both blind readers too
 
+## Escalation
+
+Written on 26 Dec 2026 from what is recorded in these notes.
+
+- [x] siblings: Sega's other letters in Francia 32 with key 65 (21 December 1590, 9 January 1591 and the duplicate of early January 1591, `sega1591b`) were worked on; the letter of 2 July 1591 is in another system
+- [x] clear-pages: the letter of 21 December 1590 has its contemporary decipherment, used for the test. A note on f. 71r shows that the letter of 16 January was deciphered too; that sheet is not among the DECODE images
+- [x] known-keys: Meister's key no. 65, applied unchanged
+- [x] print: no edition of Sega's despatches of 1590-1591 found
+- [n/a] key-rebuild: the key is in print and fits
+- [x] retry: blind copies on 24 December and review sheet 229 on 25 December 2026
+
+## Transcription doubts
+
+- `9?` (f. 17v, line P4) - read: 9 with a dot, a null; checked: image, decode; f. 17v was not part of the copies of 24 December or of sheet 229
+
 ## contributed Francia 32 transcriptions
 
 [Prabal Gupta's Francia 32 files](francia32/README.md) ([PR #823](https://github.com/dbourdeau/cyphersolver/pull/823)) contain the sign rows, the literal output and the two checks against contemporary decipherments. R5612 and R5616 ff. 71r–71v supply alternate transcriptions of the two letters read here. R5614, R5616 ff. 61v–63v, R5617 and R5621 are supplementary mechanical decodes. They need readings in sentences and have no measured word share. R5618 and R5620 remain undecoded under key 65 and belong with catalogue 881. The percentage for this target covers its two original readings.

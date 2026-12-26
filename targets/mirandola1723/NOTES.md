@@ -1,6 +1,6 @@
 # Elector Max Emanuel to his envoy in Vienna, 12 February 1723, on Mirandola and Concordia (BayHStA, Gesandtschaft Wien 144): deciphered at the time; key rebuilt and tested
 
-Status: **already known in clear; nothing is deciphered here**. The syllables stand above the numbers, in a hand of the time. What is new is the key, taken from six pages and **tested on the seventh: 103 of 114**.
+Status: **already known in clear; nothing is deciphered here**. The syllables stand above the numbers, in a hand of the time. What is new is the key, taken from six pages and **tested on the seventh: 103 of 114**. The page on this code is [moermann1726](https://cyphersolver.com/moermann1726.html).
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
@@ -55,10 +55,10 @@ No key and no edition found. Searched: this repository, its pull requests and is
 
 ## Escalation
 
-- [ ] siblings: other letters of the legation were not looked at for this key.
+- [x] siblings: fourteen more folders use this code, 1719 to 1726; see the page [moermann1726](https://cyphersolver.com/moermann1726.html).
 - [x] clear-pages: the syllables stand above the numbers on the letter itself.
 - [x] known-keys: catalogue row 582 (Bavarian envoy in Vienna, 1730-1735) has another, larger code.
-- [ ] print: see "Prior art"; editions not searched.
+- [x] print: 26 Dec 2026. DECODE public search, Cryptiana (German page, Habsburg page, code index) and the AI register of HCPortal: nothing on this letter or its code. Not seen: a study of the Bavarian-Austrian talks of 1722-1723.
 - [n/a] key-rebuild: the key comes from the clear text.
 - [n/a] retry: the text is known.
 

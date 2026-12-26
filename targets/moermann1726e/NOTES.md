@@ -1,6 +1,6 @@
 # Vienna, May 1726 (BayHStA, Gesandtschaft Wien 161): a glossed rescript confirms the key of `moermann1726c`; four Bavarian drafts, one read, three read in part
 
-Status: in progress; **read in part**. Of 68 numbers with a value written above them at the time, 67 agree with a key frozen before any image of this volume was opened (best of 200 shuffled keys: 0.132). On four drafts without such help the key beats every shuffled key. Five pieces give 496 cipher words: 460 sure (0.927), 26 probable, 7 supplied, 3 open.
+Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). Of 68 numbers with a value written above them at the time, 67 agree with a key frozen before any image of this volume was opened (best of 200 shuffled keys: 0.132). On four drafts without such help the key beats every shuffled key. Five pieces give 496 cipher words: 460 sure (0.927), 26 probable, 7 supplied, 3 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. The key comes from `moermann1726c` (PR #4010) with values of `moermann1726b` (#4009) and `moermann1726d`, and through them from `moermann1726` (#3996), `torring1726` (#3991) and the older folders of the same code.
 
@@ -81,7 +81,13 @@ In `reading/`, words in bold are in cipher. Every probable or supplied word is c
 ## Prior work
 
 - In this repository: the folders named above. A search of the files found nothing on Wien 161.
-- **Not consulted:** DECODE, Cryptiana, printed works on the Bavarian legation, and *Der Staatsmann* (ISBN 9783205157632), whose notes cite reports of Mörmann of 1726.
+- **Not consulted in the contributor's work; searched on 26 Dec 2026, see Escalation, print:** DECODE, Cryptiana, printed works on the Bavarian legation, and *Der Staatsmann* (ISBN 9783205157632), whose notes cite reports of Mörmann of 1726.
+
+## Transcription doubts
+
+Taken from the lists of settled places under `verification/`; the key was known when they were settled.
+
+- 282 (067 right, line 21) - read: *et*; checked: image, decode; 282 with a doubt sign in one copy.
 
 ## Remaining gaps
 
@@ -89,14 +95,14 @@ In `reading/`, words in bold are in cipher. Every probable or supplied word is c
 - values given from the context (freind, Befelch, ich, niemahls, kayserisch ...) - blocker: workable; other letters with words above the numbers may confirm them.
 - the rest of Gesandtschaft Wien 161, with the later pages of the rescript of 16 May - blocker: workable; 235 images; only 067, 103-105, 135-144 are copied here.
 - dispatches as received in Munich - blocker: needs-physical-access; not online; may carry a decipherment.
-- DECODE, Cryptiana, printed works - blocker: not-attempted.
+- Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [ ] clear-pages: the words above the numbers of the rescript were used; the dispatches received in Munich are not online.
+- [x] clear-pages: the words above the numbers of the rescript were used; the dispatches received in Munich are not online.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
-- [ ] print: DECODE, Cryptiana and printed works not searched.
+- [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Rosenlehner, *Kurfürst Karl Philipp von der Pfalz und die jülichsche Frage 1725–1729* (1906, archive.org, poor OCR), uses the originals received in Munich: it cites a report of Mörmann of 31 October 1725 as partly in cipher and tells of the talks with Saint-Saphorin and Richelieu. So part of the contents of 1725-26 has been known to historians since 1906. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: values added from words above the numbers and from the context; the latter count as holes.
 - [ ] retry: the rest of the volume not seen.
 

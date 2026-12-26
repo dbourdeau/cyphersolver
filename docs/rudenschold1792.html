@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magdalena Rudensch&ouml;ld to Armfelt, Stockholm, 21 December 1792</title>
+<meta name="description" content="A conspirator in Stockholm writes in cipher to Armfelt: spies, burned letters, a plan of revolution. 427 of 473 cipher words, with a key from sibling letters.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">443 468 252 153 267 542 365 358 542 252 365 325 230 541 752 443<br>je ne t&#x27;ai rien ecrit en chiffre car je</div>
+  <p class="kicker">Stockholm &rarr; Armfelt &middot; French code of 348 known numbers &middot; 21 December 1792</p>
+  <h1>Magdalena Rudensch&ouml;ld to Armfelt, Stockholm, 21 December 1792</h1>
+  <p class="sub">Spies are everywhere, the papers are buried, and a friend has a plan of revolution. A secret letter from the circle that wanted to bring down the Swedish regency.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from letters deciphered at the time &middot; partial, 427 of 473 cipher words</span></p>
+<dl>
+  <dt>The document</dt><dd>Letter no. 97 from Magdalena Rudensch&ouml;ld to Gustaf Mauritz Armfelt, 21 December 1792. Four pages in French, partly in clear, with 927 groups of numbers.</dd>
+  <dt>Where</dt><dd>National Archives of Finland (Kansallisarkisto), papers of G. M. Armfelt, 1430075620, pp. 347&ndash;349.</dd>
+  <dt>The cipher</dt><dd>A code in alphabetical order: numbers of three figures for letters, syllables and common words, numbers of four figures for more words and for names.</dd>
+  <dt>How it was deciphered</dt><dd>Other letters of the same circle have their meaning written above the numbers. They gave 309 values; 39 more were added from the order of the code and the sense of this letter.</dd>
+  <dt>Read before</dt><dd>No decipherment found, in the papers or in print. Only two words, <i>m&ecirc;me temps</i>, are written in pencil above their numbers.</dd>
+  <dt>What it says</dt><dd>Who is with whom at court, how to win over the Duke Regent, and that Aminoff has a plan of revolution and wants to go to Petersburg.</dd>
+  <dt>Still open</dt><dd>40 probable words and six numbers.</dd>
+  <dt>Credit</dt><dd>Viktor Kvant, with AI sessions: found the letter, transcription, key, decipherment and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/3959" rel="noopener">PR #3959</a>). The key rests on the decipherments of 1792 and 1793.</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<p>King Gustav III of Sweden was murdered in March 1792. Duke Karl and Reuterholm now governed for the young Gustav IV Adolf, and Armfelt had been sent away as envoy to Naples. Rudensch&ouml;ld stayed in Stockholm and wrote what was going on:</p>
+<figure class="creveal" data-src="reveal/rudenschold1792.json"></figure>
+<blockquote><p>I therefore have the cipher kept by someone else, and all the letters that could compromise you I have burned [probable word], and the others are buried.</p></blockquote>
+<p>Then comes the politics:</p>
+<ul>
+<li><b>The young king.</b> A letter from Armfelt goes to the king&rsquo;s governor Gyldenstolpe, in secret, because &ldquo;we are watched&rdquo;.</li>
+<li><b>The Duke.</b> Stackelberg says that Rudensch&ouml;ld should win over the Duke, who is &ldquo;more in love with you than ever&rdquo;. It is not necessary to become his mistress, only to seem to care for his glory. Then Engestr&ouml;m must go, and Zibet must come (&ldquo;dismissed&rdquo; and &ldquo;Zibet&rdquo; are probable words). Rudensch&ouml;ld promises nothing and listens.</li>
+<li><b>The plan.</b> Aminoff will hand over &ldquo;a plan of revolution&rdquo;, and asks if a summer journey to Petersburg would be a good idea.</li>
+</ul>
+<p>The end is in clear: &ldquo;Hell is for me here, and Paradise would be in your arms.&rdquo;</p>
+
+<h2 id="key"><span class="num">02</span> Where the key comes from</h2>
+<p>Armfelt&rsquo;s papers hold other letters in the same code, with the meaning written between the lines: a draft by Armfelt of September 1792, a letter from Ehrenstr&ouml;m, and letters from Rudensch&ouml;ld of November 1792 to February 1793. From these pages alone Viktor Kvant built a table of 309 numbers, and fixed it before letter 97 was decoded.</p>
+<table>
+<thead><tr><th>Numbers</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>219&ndash;260</td><td>single and double letters, a to z</td></tr>
+<tr><td>261&ndash;659</td><td>syllables, ab to zi</td></tr>
+<tr><td>664&ndash;724</td><td>word endings: -ance, -ment, -tion</td></tr>
+<tr><td>731&ndash;885, 9011&ndash;9152</td><td>common words, accorder to vu</td></tr>
+<tr><td>9187&ndash;9273</td><td>people and places: 9210 Gyldenstolpe, 9224 Reuterholm, 9258 P&eacute;tersbourg</td></tr>
+</tbody>
+</table>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li><b>The test missed its bar.</b> Before decoding, a score of 0.45 was set as a pass. The table of 309 values scored 0.4011, so by its own rule the test failed, and it was published as failed.</li>
+<li><b>The key is still far better than chance.</b> The best of 200 shuffled keys scored 0.0969.</li>
+<li><b>The count is strict.</b> 37 words need a value that was set from this same letter, and in three more the text departs from the key. These 40 words are marked as probable and not counted. With the six open numbers, 427 of 473 words (90.3%) remain.</li>
+<li>Two AI readers copied the pages without the key; AI settled the differences on the images after the first decoding, and in some places changed a number on which both copies agreed. Our review read the French and the English in full, but did not open the images. No person has checked the numbers.</li>
+</ul>
+
+<h2 id="open-avenues">Open avenues</h2>
+<ul>
+<li><b>The 40 probable words.</b> Next step: look for the 39 late values in glossed letters of the 1792&ndash;1793 volumes that were not opened. Every value found there makes its words sure.</li>
+<li><b>Six numbers.</b> 9022, 9160, 9242, 9234, 157 and 175 each come once. 9234 is part of a name (&ldquo;&hellip;dye&rdquo;) of somebody close to the young king. 175 is a month or a time: &ldquo;at the end of &hellip; a plan of revolution&rdquo;.</li>
+<li><b>The trial.</b> The papers of the treason trial of 1794 in the Riksarkivet, Stockholm, may hold deciphered letters. They were not checked.</li>
+</ul>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Kansallisarkisto, Helsinki, <i>Gustaf Mauritz Armfeltin arkisto</i>, 1430075620, pp. 347&ndash;349 (the letter). For the key: 1430075620, pp. 7&ndash;8, 321, 359; 1430061546, pp. 244, 245, 248; 1430086498, pp. 265, 280, 284, 292.</li>
+<li>Searched for a print of the letter, without result: Tegn&eacute;r (1883), Schinkel-Bergman, and Swedish literature online.</li>
+<li>Armfelt&rsquo;s earlier letters on this site are in other systems: <a href="armfelt1791.html">Armfelt to Gustav III, 1791</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rudenschold1792">targets/rudenschold1792</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

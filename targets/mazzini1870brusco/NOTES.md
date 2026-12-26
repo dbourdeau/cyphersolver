@@ -30,7 +30,7 @@ Two more names from the same issue, Nervi and Sturla in letters of April 1870 to
 
 ## Transcription doubts
 
-- the manuscript was not seen; the signs are those of the edition.
+- none in the print: every group is clear on the page image. The manuscript was not seen; the signs are those of the edition.
 
 ## Remaining gaps
 

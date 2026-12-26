@@ -72,13 +72,13 @@
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete</span></p>
 <dl>
-<dt>The letters</dt><dd>&ldquo;Jos&eacute; Mina&rdquo; (Pablo Ariza), Mexico City, to &ldquo;R. W. Greer&rdquo; (General F&eacute;lix D&iacute;az), New Orleans, 16 January 1922: two typed pages in Spanish. Six more letters by the same writer as &ldquo;Juan Espinosa&rdquo;, 16 November 1922 to 2 June 1924.</dd>
+<dt>The letters</dt><dd>&ldquo;Jos&eacute; Mina&rdquo; (Pablo Ariza), Mexico City, to &ldquo;R. W. Greer&rdquo; (General F&eacute;lix D&iacute;az), New Orleans, 16 January 1922: two typed pages in Spanish. Six more letters by the same writer as &ldquo;Juan Espinosa&rdquo;, 16 November 1922 to 2 June 1924. Four later ones, 8 July 1924 to 1 February 1925, are counted apart.</dd>
 <dt>Where</dt><dd>CEHM-Carso, Archivo de F&eacute;lix D&iacute;az, DCXXI.3.328.1 (record 91132) and six other numbers, listed under Sources. Catalogue 10742; not on DECODE.</dd>
 <dt>The cipher</dt><dd>Runs of hyphenated figures and capital letters inside the clear text: in the first letter 15 runs, 182 signs of 31 kinds. Each letter of the alphabet has a number from one of several blocks; five capital letters stand for frequent letters.</dd>
 <dt>How it was done</dt><dd>Feng-Yi (Hamilton) Wang, with Google Gemini, guessed words from the clear sentences around the runs (<i>la Junta</i>, <i>jefe de aviaci&oacute;n</i>, <i>movimiento armado</i>, <i>felicistas</i>), and the values they gave fit as a regular table. The same table fits all 15 runs. A survey of the archive in December 2026 noted that a later letter uses the same alphabet; Brice Dudout then worked out six of them with it, adding three values.</dd>
 <dt>What it says</dt><dd>Mina has passed on a supporter&rsquo;s offer, given the agreed signal to the chief of aviation, and reports an armed rising of felicistas and Catholics planned for 5 to 10 February in Michoac&aacute;n, Guerrero, Jalisco, Puebla and Veracruz. The later letters tell of talks with the archbishop, Catholic circles and generals.</dd>
-<dt>Still open</dt><dd>Nine words, nearly all with a slip by the writer; two of them are in the first letter. Nine more letters in the same alphabet have not been worked on here.</dd>
-<dt>Credit</dt><dd>First letter: transcription, key and reading by Feng-Yi (Hamilton) Wang with Google Gemini (pull request #2860). Six later letters: transcription, texts and three added key values by Brice Dudout with Claude Opus 5.6 agents (pull request #3299).</dd>
+<dt>Still open</dt><dd>Nine words, nearly all with a slip by the writer; two of them are in the first letter. Nine earlier letters in the same alphabet have not been worked on here.</dd>
+<dt>Credit</dt><dd>First letter: transcription, key and reading by Feng-Yi (Hamilton) Wang with Google Gemini (pull request #2860). Six later letters: transcription, texts and three added key values by Brice Dudout with Claude Opus 5.6 agents (pull request #3299); so were the four of 1924 and 1925 (#4019).</dd>
 </dl>
 </div>
 
@@ -117,6 +117,13 @@
 </ul>
 <p>Two of the six have an old decipherment with them, undated but probably of the time. The letter of June 1924 has a pencil note beside each of its 13 runs. That of February 1923 has a <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/8/760/2/DCXXI.8.760.2.0003.jpg" rel="noopener">handwritten sheet</a> with its nine runs in clear, which came to light only while this page was being revised. It agrees with the table and confirms <i>Antonio</i> and <i>Panuncio</i>, two words with a slip that are still counted as open.</p>
 
+<p>Four later letters, 8 July 1924 to 1 February 1925, are in the repository (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/mina1922/espinosa_letters_1924-1925">targets/mina1922/espinosa_letters_1924-1925</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/4019" rel="noopener">PR #4019</a>): one read, one read in part, two decoded, not read. They go from Mexico City to &ldquo;Richard Williams&rdquo; in New York and New Orleans, and the key was used unchanged. Only page 1 of each was seen. A hand of the time wrote the clear text of nearly every run in the margin.</p>
+<ul>
+<li><b><a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1059/2/DCXXI.11.1059.2.0001.jpg" rel="noopener">25 October 1924</a></b>, read, 24 of 24. An engineer, Cacho, has left for Sinaloa; the two groups, felicistas and supporters of Flores, are to join.</li>
+<li><b><a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1034/1/DCXXI.11.1034.1.0001.jpg" rel="noopener">8 July 1924</a></b>, read in part, 19 of 21. Many men remain under arms and wait for orders.</li>
+<li><b><a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1066/2/DCXXI.11.1066.2.0001.jpg" rel="noopener">23 November 1924</a></b> (6 of 11) and <b><a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1098/1/DCXXI.11.1098.1.0001.jpg" rel="noopener">1 February 1925</a></b> (15 of 19), decoded, not read. The typist often has 35 for 37, <i>c</i> for <i>e</i>.</li>
+</ul>
+
 <h2 id="checks"><span class="num">05</span> Checks</h2>
 <p>In the first letter, of the 34 cipher words (counting the stray 1 before Ocampo as one), 32 come out of the table as read. The project&rsquo;s replay of the table over the transcription gives 180 of the 182 signs, with the two slips marked. As a control, the contributor scored the decodes of 5,000 random rearrangements of the table against Spanish letter triples: none scored as well as the real table (verdict pass). The table was found and tested on the same letter, so this is not a held-out test.</p>
 <p>The later letters allowed one. With the three added values the key was fixed before the second pages of the letters of March and October 1923 were downloaded, and then applied once. The 289 signs scored &minus;3.319 on a scale of Spanish letter triples, against &minus;4.607 for the best of 1,000 shuffled keys, and 50 of 51 words were clean. That the key was fixed first rests on the contributor&rsquo;s own record.</p>
@@ -126,7 +133,7 @@
 <li><b>ca[t]&oacute;licos</b> (L12): the table gives <i>cauolicos</i>. 17 (<i>u</i>) stands where 16 (<i>t</i>) is wanted, a slip of one figure.</li>
 <li><b>Cris&oacute;foro [O]campo</b> (L13): the table gives <i>crisoforonocampo</i>, with a stray 1 (<i>n</i>) before <i>Ocampo</i>. It could also be a middle initial N.</li>
 <li><b>Seven words in the later letters</b>: Antonio, Panuncio, Silva, Agust&iacute;n, <i>Gral</i> twice, and <i>damas</i>, whose first sign is typed over. The sense is plain in each case; the cipher has a slip.</li>
-<li><b>Nine more letters</b> in the same alphabet are known from an earlier survey of the archive and were not worked on here.</li>
+<li><b>Nine earlier letters</b> in the same alphabet are known from an earlier survey of the archive and were not worked on here.</li>
 <li>Two letters signed Mina, of 8 and 30 November 1921 (DCXXI.3.263.1 and 3.278.1), are part of catalogue item 1445 and were not tried with this table.</li>
 </ul>
 <p>The transcriptions were made by AI models from the scans; no person has checked the runs against the image without AI. The identifications of the people named are the contributors&rsquo; and were not checked here.</p>

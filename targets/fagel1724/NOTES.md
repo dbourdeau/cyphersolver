@@ -119,12 +119,27 @@ General's archive (1.01.02) for the names, and the web. The literature on Saurin
 All machine-read pages of 1.01.02 were searched by script for numbers that this letter table turns into Dutch or French: none. Letters badly read by the machine could be missed. All 38 scans of
 inv. 3796 were looked at: no other cipher. The folders of letters to Hop of 1721, 1722, 1723 and 1725 (inv. 3787, 3790, 3793, 3801) were looked at in every second or third scan only: no cipher seen.
 
+## Transcription doubts
+
+- the second struck number of B (553, first read 558) and 985 (first read 988) - read: 553, 985; checked: image (second AI reader, by the shape of the ten struck figures), decode; "likely"; with the first readings letter B has 33 of 36 words
+- the last figure of 140 (C 23, d'erudition) - read: 0; checked: image (second AI reader, enlarged), decode; an 8 is unlikely; the word counts as not read
+- the wrong numbers of the 20 words not read (table above) - read: as written; checked: image (second AI reader, enlarged), decode; slips of the writer, the words are holes
+
 ## Remaining gaps
 
-- **Nineteen words of text C** (table above). The figures are clear, so a better image will not help. What would settle them: the letter table sent to Hop, which was not found in inv. 1213 (48 of its 57 scans seen; the others lie inside the word list), or another copy of Saurin's opinion. Neither was found.
-- ***nevensgaende* in letter B** (30 for a number that gives n): the same.
-- **Bada**, and whether the manuscript is Guitton's book: open. A copy of the 1725 *Lettres* would allow a check against Saurin's remarks. Hop's own copybook of letters to the States General and the griffier, 1722-1725 (Nationaal Archief 1.10.97, Hop family, inv. 65), and the
+- **Nineteen words of text C** (table above) - blocker: no-key-material; the figures are clear, so a better image will not help. What would settle them: the letter table sent to Hop, which was not found in inv. 1213 (48 of its 57 scans seen; the others lie inside the word list), or another copy of Saurin's opinion. Neither was found.
+- ***nevensgaende* in letter B** (30 for a number that gives n) - blocker: no-key-material; the same.
+- **Bada**, and whether the manuscript is Guitton's book - blocker: needs-physical-access; open. A copy of the 1725 *Lettres* would allow a check against Saurin's remarks. Hop's own copybook of letters to the States General and the griffier, 1722-1725 (Nationaal Archief 1.10.97, Hop family, inv. 65), and the
   enclosures of the embassy report (inv. 57-63) may say who wrote the memorandum. No scans of inv. 60, 61 or 65 were found online.
+
+## Escalation
+
+- [x] siblings: all 38 scans of inv. 3796 looked at, no other cipher; inv. 3787, 3790, 3793, 3801 in every second or third scan; machine-read pages of 1.01.02 searched by script
+- [x] clear-pages: the slip on scan 30 is letter A in clear, shortened; none for letter B or text C
+- [x] known-keys: code books inv. 1211 (does not fit) and inv. 1213 (gives the words); the rule of `keppel1728` gives the kind of table, not its values
+- [x] print: Van Langeraad 1893 searched by word; web searches; nothing on the opinion
+- [x] key-rebuild: solved by annealing, again by a second agent (143 of 144 numbers) and in the review (144 of 144)
+- [x] retry: every number that fails was read again, enlarged; all are as written
 
 ## Files
 

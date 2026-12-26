@@ -96,11 +96,26 @@ the register (inv. 41C) goes from April 1781 on scan 16 straight to 26 April 178
 September 1780 to October 1782. The other enclosures were only sampled.
 All machine-read pages of 1.05.01.02 were searched for text in this alphabet; only this letter came up.
 
+## Transcription doubts
+
+- 4th sign of *convooy* (R03) - read: c, or e; checked: image, decode, transcription (three AI transcriptions); not counted
+- 2nd sign of *overige* (R13) - read: c, or e; checked: image, decode, transcription (three AI transcriptions); not counted
+- last sign of *zull* (R16), for *zulk* - read: o, or a drawn triangle; checked: image, decode, transcription; blotted or corrected; not counted
+
 ## Remaining gaps
 
-- **Two doubtful signs** (*convooy*, *overige*) and **one blotted sign** (*zulk*): the letter in the binding would have to be looked at. Outside blocker: physical access.
-- **Two slips of the writer** (*zyn*, *defensie*): the signs are clear, so no better image will help. A second copy would settle them; letters from the West Indies went out in duplicate, but none was found.
+- **Two doubtful signs** (*convooy*, *overige*) and **one blotted sign** (*zulk*) - blocker: needs-physical-access; the letter in the binding would have to be looked at.
+- **Two slips of the writer** (*zyn*, *defensie*) - blocker: too-short; the signs are clear, so no better image will help. A second copy would settle them; letters from the West Indies went out in duplicate, but none was found.
 - **The secret letter of 26 November 1781** is not part of this target. It should open with this key.
+
+## Escalation
+
+- [x] siblings: all machine-read pages of 1.05.01.02 searched for this alphabet; only this letter came up; the secret letter of 26 November 1781 was not found
+- [x] clear-pages: no clear copy of the enciphered part found (inv. 20 and 322)
+- [x] known-keys: the writer's own recipe (inv. 611 scan 501, inv. 94 scan 271) gives the same alphabet
+- [x] print: Jordaan 2012; Hamelberg could not be consulted
+- [x] key-rebuild: from the cipher alone (solve.py), 24 of 24 signs
+- [x] retry: every difference between three transcriptions settled on the image
 
 ## Files
 

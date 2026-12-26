@@ -32,6 +32,12 @@ No person has checked the signs or the reading.
 
 No reading found by the contributor. The letter is not in Pacini, *Fonti spagnole sulla crisi genovese del 1575-1576*. Other editions and archives were not checked.
 
+## Transcription doubts
+
+- *concerta[r]on* - read: concertaton; checked: image, decode (by the contributor); r by the sense
+- *v[e]ras* - read: vreras; checked: image, decode (by the contributor); by the sense
+- the last signs of about 30 lines - read: not read; checked: image, decode; lost in the inner margin, open
+
 ## Remaining gaps
 
 - line ends lost in the inner margin - blocker: needs-physical-access (a photograph with the volume opened wider)
@@ -44,7 +50,7 @@ The other seven cipher letters in the volume have not been tried with this key.
 ## Escalation
 
 - [x] siblings: the letter of 3 October, with its text of the time, gave the key
-- [ ] siblings: the seven other cipher letters of the catalogue entry not looked at
+- siblings still open: the seven other cipher letters of the catalogue entry, not tried with this key
 - [x] clear-pages: f. 601 used
 - [x] known-keys: not needed
 - [x] print: not in Pacini; other editions not checked

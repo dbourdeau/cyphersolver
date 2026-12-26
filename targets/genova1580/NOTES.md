@@ -39,13 +39,13 @@ Repeat it from the repository root: `python3 -I -B targets/genova1580/scripts/me
 - Main correction: the copyists wrote 22 (r) for a second shape, 12 (h). A further AI reader, given only the positions and the shapes, sorted all 50 signs concerned: it put all 18 signs corrected to 12 in the short-stem class, and none of the signs left as 22. Two more fell in that class, in *va* and *segura*; both words are counted as doubtful (`shape_test.txt`, `shape_answers.txt`; V = 12, Z = 22, X = r).
 
 ## Transcription doubts
-- p1_01 `24+` (*desbaratado*): cross with an ink-filled loop, could be 24@ (ti). Enlarged; a blind reader saw both marks. Left doubtful.
-- p2_01 *porfie*: the signs give *pofie*, no mark above 20e. Enlarged. r supplied.
-- p2_04 *algo*: the signs give *ango* (caret over a). Enlarged. l supplied.
-- p2_04-05 *occasion*: the signs give *occabion* (8@). Enlarged. s supplied.
-- p2_22 `v+` (*va*): could be `12+` (*ha*). Copyist B and a blind shape test differ. Left doubtful.
-- p4_03 *segura*: the third sign is cramped, 22, r or 12. Left doubtful.
-- p4_05: a second `20e` was lost at the join of two half-images and restored; a blind reader confirms two.
+- p1_01 `24+` (*desbaratado*) - read: ta; the cross has an ink-filled loop and could be 24@ (ti); checked: image (enlarged, a blind reader saw both marks), decode; left doubtful.
+- p2_01 *porfie* - read: pofie, no mark above 20e; r supplied; checked: image (enlarged), decode.
+- p2_04 *algo* - read: ango (caret over a); l supplied; checked: image (enlarged), decode.
+- p2_04-05 *occasion* - read: occabion (8@); s supplied; checked: image (enlarged), decode.
+- p2_22 `v+` (*va*) - read: va; could be `12+` (*ha*); checked: image (copyist B and a blind shape test differ), decode; left doubtful.
+- p4_03 *segura* - read: segura; the third sign is cramped, 22, r or 12; checked: image, decode; left doubtful.
+- p4_05, a second `20e` lost at the join of two half-images - read: restored; checked: image (a blind reader confirms two), decode.
 
 ## Remaining gaps
 - One code, 88 with a cross above (p2_05): "queda aduertida de mi esta [88]". The feminine and the sense suggest *Señoria* or *Republica*; `idiaquez1577` has 8 with a hook and a cross for Señoria - blocker: no-key-material; the decipherment at Estado 1413, 181-182 should give it.

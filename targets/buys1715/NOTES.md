@@ -87,12 +87,29 @@ The clear copies were read on the page images as well as in the archive's machin
 
 Buys to Fagel, 31 October 1715 (1.01.02 inv. 4213 scans 211-213) and 5 November 1715 (inv. 4214 scan 25), both with clear copies in inv. 4638. They support the letter tables and are not included here.
 
+## Transcription doubts
+
+- |525 (10 May 1715 to Fagel) - read: |525; checked: image, decode, transcription (clear copy, two AI copies); the middle figure is thick, 2 or 3; a hole in the count
+- /907 (letters to Fagel) - read: /907; checked: image, decode, transcription (clear copy); the first figure is blotted, 1, 3 or 9; a hole in the count
+- /344 (6 September 1715) - read: /344; checked: image, decode, transcription (clear copy, blind copies); altered first figure, one blind copy read /244
+- |13 (6 September 1715) - read: 13 without the stroke; checked: image, decode, transcription (blind copy, which read the stroke); counts as a missing mark
+- signs marked ? or = in the transcriptions, and numbers cut by the binding [g] - read: as marked; checked: image, decode, transcription (clear copies); the cut ones are holes (corrections.tsv)
+
 ## Remaining gaps
 
 - The marks in the letters to Heinsius, one on 10 May and all eight on 19 August: 3.01.19 inv. 1894 is not scanned (blocker: needs-physical-access). An image of the two letters would settle them.
 - Twelve numbers cut by the binding or not to be divided in the letters to Fagel (blocker: needs-physical-access). A photograph with the volume opened wide would settle most.
 - 36 missing marks and six wrong numbers in the letters to Fagel (blocker: too-short): slips of the encipherer. The sheets are clear, except |525 and /907, and no better image will change that. The clear copies give the words.
 - 12 letter signs without a value in the tables 30, 70 and 90 (blocker: no-key-material). The tables used have not been found; the words are known from the clear copies.
+
+## Escalation
+
+- [x] siblings: 1.01.02 inv. 4213 (31 October 1715) and 4214 (5 November 1715) are in the same code, both with clear copies; they gave letter values
+- [x] clear-pages: clear copies of six letters in the secret registers inv. 11726, 11727 and 11729; the register leaves out the passage of 29 August 1715
+- [x] known-keys: code book inv. 1211 fits; the same book moved by 7 or 23 places and two other books of the office do not
+- [x] print: Briefwisseling Heinsius 17 nos. 22, 33 and 334 read on the page images; the numbers are printed there as not solved
+- [x] key-rebuild: the letter tables 30, 70 and 90 rebuilt from clear copies, 155 of 167 signs have a value
+- [x] retry: every number that the key does not give was looked at again (corrections.tsv); blind copies of five letters compared
 
 ## Files
 

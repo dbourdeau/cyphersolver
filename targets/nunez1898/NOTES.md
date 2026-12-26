@@ -25,10 +25,10 @@ Ten words stand with their phrase on one line of the OCR. *Attributor*, *Adaly* 
 
 ## Transcription doubts
 
-- line 7, arthonie - read: arthonie (the contributor's copy had arthome); checked: image, code book.
-- line 8, bazzicassi - read: [.]azzicassi, first letter in the punch hole; checked: image, code book.
-- line 8, blendzeng, afftandis - read as written; the book has Blendzeug, Afflandis: slips of the telegraph or the clerk; checked: image.
-- line 10, abmitatote - read as written; the book has Abnutatote; checked: image, code book.
+- line 7, arthonie - read: arthonie (the contributor's copy had arthome); checked: image, decode (code book).
+- line 8, bazzicassi - read: [.]azzicassi, first letter in the punch hole; checked: image, decode (code book).
+- line 8, blendzeng, afftandis - read: blendzeng, afftandis, as written; the book has Blendzeug, Afflandis: slips of the telegraph or the clerk; checked: image, decode (code book).
+- line 10, abmitatote - read: abmitatote, as written; the book has Abnutatote; checked: image, decode (code book).
 
 Pencil lines stand under two or three letters of most code words, and a cross above *afftandis*. Their purpose is not known. No person has checked the copy.
 

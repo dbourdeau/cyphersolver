@@ -74,7 +74,7 @@ without an independent human eye-check of every individual digit.
 - 97/91 (L04 #1, L04 #12, L08 #3, L11 #6) - read: 91 (`l` in `memorial`, `wäl`, `tillsända`, `huruledes`); checked: image, decode, transcription; same top-left serif on `1` seen in `targets/sperling1677` and `targets/ascheberg1677`.
 - 8[7/4] (L04 #6 and L12 #1) - read: 84 (`r` in `rätt` and `dherom`); checked: image, decode, transcription; both blind passes flagged `[7/4]` noting the horizontal middle crossbar of `4`, confirmed at 10× zoom.
 - 32 (L04 #8) - read: 32 (`q`, kept verbatim; intended `33 t` in `rä{+t}t`); checked: image, decode, transcription; both blind passes agreed on `32`.
-- [crossed] (L05 #2) - read: `[crossed]` (omitted from decode); checked: image, transcription; heavily crossed-out token between `58` (`n`) and `60` (`t`).
+- [crossed] (L05 #2) - read: `[crossed]` (omitted from the decode); checked: image, decode (left out), transcription; heavily crossed-out token between `58` (`n`) and `60` (`t`).
 - 114 (L05 #4) - read: 114 (`f`, kept verbatim; intended `80 e` in `inwent{+e}rade`); checked: image, decode, transcription; 10× zoom confirms clear `114` on the paper.
 - 9[8/2/0] (L05 #9) - read: 99 (`m` in `men`); checked: image, decode, transcription; heavily blotted second digit flagged by both blind passes; 10× zoom shows curved `9` with bleed-through speckles.
 - 126/116 (L05 #14) - read: 116 (`m` in `som`); checked: image, decode, transcription; 10× zoom shows two straight `1` strokes before `6` (`116`).

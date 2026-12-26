@@ -1,6 +1,6 @@
 # Vienna, 1719-1720 (BayHStA, Gesandtschaft Wien 136): two short cipher passages read with the key of `moermann1725`
 
-Status: in progress; **read in part**, and very short: 32 cipher numbers on three images, 16 of them with the words written above at the time. The frozen key of `moermann1725` fits. It gives "{England} and Hanover" in a draft of November 1719 and "the offered alliance" in a draft of June 1720. The second was **already known in clear** from the rescript it answers.
+Status: in progress; **read in part**, and very short (4 of 6 cipher words sure, so under the 80% of the "open avenues" tier; named on the [page on this code](https://cyphersolver.com/moermann1726.html)): 32 cipher numbers on three images, 16 of them with the words written above at the time. The frozen key of `moermann1725` fits. It gives "{England} and Hanover" in a draft of November 1719 and "the offered alliance" in a draft of June 1720. The second was **already known in clear** from the rescript it answers.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `moermann1725` (PR #3965), and through it on `moermann1720b` (PR #3960) and `mirandola1723` (PR #3366). `moermann1720` (PR #3790) holds the neighbouring volume, Wien 137.
 
@@ -49,7 +49,7 @@ Six cipher words: 4 sure, 1 probable (*Engelland*), 1 corrected (*al[li]anz*); s
 
 - In this repository: the targets named above, and the pull requests #3366, #3779, #3790, #3960, #3965. Nothing on Wien 136 was found in the files, pull requests or issues.
 - Web: only the searches made for the neighbouring volumes of 1725; they gave archive finding aids.
-- **Not consulted:** DECODE, Cryptiana, printed works.
+- **Not consulted in the contributor's work; searched on 26 Dec 2026, see Escalation, print:** DECODE, Cryptiana, printed works.
 
 ## Transcription doubts
 
@@ -62,13 +62,13 @@ Six cipher words: 4 sure, 1 probable (*Engelland*), 1 corrected (*al[li]anz*); s
 
 - 523 *Engelland* - blocker: workable; a letter with words above the numbers may confirm it.
 - Rest of Wien 136, and the beginning of the draft of 14 November 1719 - blocker: workable; only images 010, 028 and 030 were fetched.
-- DECODE, Cryptiana, printed works - blocker: not-attempted.
+- Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
 - [ ] clear-pages: only three images of the volume seen.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
-- [ ] print: not searched; AI register of HCPortal and two web searches gave nothing on these letters (review of the pull request, 26 Dec 2026).
+- [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. For 1719: Arneth, *Prinz Eugen* III, cites a report of Mörmann of that year on another affair. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: one value added from the word above 576.
 - [ ] retry: open numbers and doubtful clear words not tried again.

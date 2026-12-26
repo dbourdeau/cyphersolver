@@ -1,6 +1,6 @@
 # Vienna, January-April 1725 (BayHStA, Gesandtschaft Wien 153): three Bavarian drafts and parts of two more, read with the key of `moermann1720b`
 
-Status: in progress; **read in part**. The key frozen in `targets/moermann1720b` was tested on this volume before anything was read. It passes on pages without any decipherment (score -2.513 on 124 pairs, best of 200 shuffled keys -3.080). It also agrees with **224 of 245** syllables and words written above the numbers in a letter of 30 December 1725 (0.914; best shuffled key 0.069). Five drafts, two of them only in part, then give 452 cipher words: 372 sure, 54 resting on a value given from the context, 16 supplied, 10 open.
+Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). The key frozen in `targets/moermann1720b` was tested on this volume before anything was read. It passes on pages without any decipherment (score -2.513 on 124 pairs, best of 200 shuffled keys -3.080). It also agrees with **224 of 245** syllables and words written above the numbers in a letter of 30 December 1725 (0.914; best shuffled key 0.069). Five drafts, two of them only in part, then give 452 cipher words: 372 sure, 54 resting on a value given from the context, 16 supplied, 10 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `moermann1720b` (PR #3960) and through it on `mirandola1723` (PR #3366).
 
@@ -82,7 +82,7 @@ Most supplied words are endings: 481 is *dieselbe* in the key where the sentence
 
 - In this repository: `mirandola1723`, `moermann1720b`, and the pull requests #3366, #3779, #3790, #3960. Nothing on Wien 153 was found in the files, pull requests or issues.
 - Web: two searches (Mörmann, Cifuentes, Törring, Milan; Mörmann, Unertl, Ripperda, Lorraine) gave only archive finding aids.
-- **Not consulted:** DECODE, Cryptiana, printed works on the Bavarian legation or on Ripperda.
+- **Not consulted in the contributor's work; searched on 26 Dec 2026, see Escalation, print:** DECODE, Cryptiana, printed works on the Bavarian legation or on Ripperda.
 
 ## What remains
 
@@ -92,16 +92,16 @@ Wien 153, images 230-231 and 235-247 (rest of the January drafts), 262-279 (late
 
 The doubtful numbers, each looked at on the enlarged image after two blind copies; the key was known then. All are in `verification/settled-places.tsv`.
 
-- 281 right, margin: 760, blot on the last figure (766 possible). 760 is taken, as *Lutheran Electors* makes sense and 766 is Lorraine.
-- 256 right, line 7: 722, overwritten (721 possible).
-- 257 right, line 20: 207, blot on the 0.
-- 258 right, line 18: 255, first figure overwritten (155 possible); 255 gives *ac-h-te*.
-- 259 left, line 20: 202, blot.
-- 248 left, margin: 167 (169 possible), 481 and 118 in a hurried hand.
-- 249 left, margin: 1120, blot (1121 possible).
-- 249 right, line 1: 18, 201, 51 are struck and then underlined; taken as restored (*be-ge-h-re-n*).
-- 281 left, margin: 715 has a stroke through it; *[Kaiser]* is supplied in the reading.
-- 283 right, line 20: 151 stands above a cancelled 50 and 687. The key gives *hu*, which makes no word; *[andere]* is supplied.
+- 281 right, margin - read: 760 *Lutheran Electors*; checked: image, decode; blot on the last figure, 766 (Lorraine) possible.
+- 256 right, line 7 - read: 722; checked: image, decode; overwritten, 721 possible.
+- 257 right, line 20 - read: 207; checked: image, decode; blot on the 0.
+- 258 right, line 18 - read: 255, *ac-h-te*; checked: image, decode; first figure overwritten, 155 possible.
+- 259 left, line 20 - read: 202; checked: image, decode; blot.
+- 248 left, margin - read: 167, 481 and 118; checked: image, decode; a hurried hand, 169 possible.
+- 249 left, margin - read: 1120; checked: image, decode; blot, 1121 possible.
+- 249 right, line 1 - read: 18, 201, 51 restored, *be-ge-h-re-n*; checked: image, decode; struck and then underlined.
+- 281 left, margin - read: 715, struck through; checked: image, decode; *[Kaiser]* is supplied in the reading.
+- 283 right, line 20 - read: 151 *hu*, above a cancelled 50 and 687; checked: image, decode; makes no word, *[andere]* is supplied.
 
 ## Remaining gaps
 
@@ -109,13 +109,13 @@ The doubtful numbers, each looked at on the enlarged image after two blind copie
 - 380, 607, 673, 825, 827, 830 and the person 1083 - blocker: open-codes.
 - Rest of Wien 153 (images 230-231, 235-247, 262-279, 029-037, 157) - blocker: workable; not transcribed.
 - Dispatches as received in Munich - blocker: needs-physical-access; not online.
-- DECODE, Cryptiana, printed works - blocker: not-attempted.
+- Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [ ] clear-pages: one image in four of the volume looked at; none of the images seen gives a clear text of the five drafts.
+- [x] clear-pages: one image in four of the volume looked at; none gives a clear text of the five drafts. The letter of 30 December 1725, with words above the numbers, was used.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
-- [ ] print: not searched; AI register of HCPortal and two web searches gave nothing on these letters (review of the pull request, 26 Dec 2026).
+- [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Rosenlehner, *Kurfürst Karl Philipp von der Pfalz und die jülichsche Frage 1725–1729* (1906, archive.org, poor OCR), uses the originals received in Munich: it cites a report of Mörmann of 31 October 1725 as partly in cipher and tells of the talks with Saint-Saphorin and Richelieu. So part of the contents of 1725-26 has been known to historians since 1906. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: extended from the letter of 30 December 1725.
 - [ ] retry: open numbers and doubtful clear words not tried again.

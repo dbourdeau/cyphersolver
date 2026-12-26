@@ -25,6 +25,10 @@ Vincent Johansson, with Google Gemini, from the address alone and the usual form
 
 No person has checked the letters or the reading.
 
+## Transcription doubts
+
+- crossed ł and plain t, close in shape - read: as transcribed; checked: image (contributor and AI reviewer), decode, all eight words come out
+
 ## Prior work
 
 The notes of piasecki1771 mention the wrapper without a reading. No other reading found by the contributor.

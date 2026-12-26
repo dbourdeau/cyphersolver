@@ -1,6 +1,6 @@
 # Vienna, June to December 1724 (BayHStA, Gesandtschaft Wien 147): the Cifuentes affair in the key of `mirandola1723`, four whole drafts read in part
 
-Status: in progress; **read in part**. Four drafts are whole: 10 June 1724 (314 cipher words, 0.891 sure), 23 September (95, 0.947), 18 November (39, 0.897) and 9 December (32, 0.812). None reaches the 95% we ask for. The Elector's rescript of 13 June (image 128) has three cipher words, all sure.
+Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). Four drafts are whole: 10 June 1724 (314 cipher words, 0.891 sure), 23 September (95, 0.947), 18 November (39, 0.897) and 9 December (32, 0.812). None reaches the 95% we ask for. The Elector's rescript of 13 June (image 128) has three cipher words, all sure.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
@@ -121,7 +121,7 @@ The 407 numbers of `moermann1726e` (PR #4033), unchanged, and two new ones, both
 ## Prior work
 
 - In this repository: `mirandola1723` (key, PR #3366) and the folders of the same code from 1719 to 1726. A search of files, issues and pull requests found nothing on Wien 147.
-- **Not consulted:** DECODE, Cryptiana, printed works on the Bavarian legation and on Cifuentes.
+- **Not consulted in the contributor's work; searched on 26 Dec 2026, see Escalation, print:** DECODE, Cryptiana, printed works on the Bavarian legation and on Cifuentes.
 
 ## What remains
 
@@ -130,19 +130,27 @@ The 407 numbers of `moermann1726e` (PR #4033), unchanged, and two new ones, both
 - Small images of every sixth opening show cipher on more than 30 of 70, in German drafts from February to December 1724.
 - An outside check of the grade D values, above all 667 *ich*.
 
+## Transcription doubts
+
+Taken from the lists of settled places under `verification/`; the key was known when they were settled.
+
+- 280 (image 133 right, line 17) - read: *er* in *ervolge*; checked: image, decode; a blot between 2 and the knot.
+- 160 (278 left, line 2) - read: *le* in *ablegen*; checked: image, decode; a blotted 0, 168 in one copy.
+- 32 (277 right, line 7) - read: *g* at the end of *gering*; checked: image, decode; the first figure is doubtful in one copy.
+
 ## Remaining gaps
 
 - Values given from the context (ich, befelch, underthenigst, conferenz, freund, meinung and others) - blocker: workable; other letters with words above the numbers may confirm them.
 - 607 (9 December) and 728 (18 November) - blocker: workable; 607 comes back in the drafts of October 1724.
 - The other cipher drafts of Wien 147 - blocker: workable; not transcribed, listed under "What remains".
 - Dispatches as received in Munich - blocker: needs-physical-access; not seen.
-- DECODE, Cryptiana, printed works - blocker: not-attempted.
+- Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [ ] clear-pages: no clear text on the images used; the rest of the volume seen only in part, on small images.
+- [x] clear-pages: none on the images used; the rest of the volume seen only in part, on small images. Clear text for this code came from other volumes (Wien 138, 152, 153, 154, 156).
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
-- [ ] print: not searched; AI register of HCPortal and two web searches gave nothing on these letters (review of the pull request, 26 Dec 2026).
+- [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. One search on the Cifuentes affair: nothing. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: two values added from the context.
 - [ ] retry: open numbers and doubtful clear words not tried again.

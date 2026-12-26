@@ -65,7 +65,7 @@ The last is not certain. The word is 817 73 622 289, and 289 is *ra* in three ot
 
 ## Transcription doubts
 
-None that touches a word. All numbers of both letters are clear on the images.
+- none: no doubt touches a word. All numbers of both letters are clear on the images.
 
 ## Who read it before
 
@@ -84,8 +84,17 @@ An AI agent that had not worked on the letters was given the transcription and t
 
 ## Remaining gaps
 
-- **1317, 1415, 1433, 2394** at the end of the May letter. Only the code book, or another letter in this code with numbers above 1205, would settle them. Neither was found. Outside blocker: no key material.
-- **The division of *su* between 73 and 622**, and with it the certainty of *clausura*: the same blocker.
+- **1317, 1415, 1433, 2394** at the end of the May letter. Only the code book, or another letter in this code with numbers above 1205, would settle them. Neither was found - blocker: no-key-material
+- **The division of *su* between 73 and 622**, and with it the certainty of *clausura* - blocker: no-key-material: only the code book would show it
+
+## Escalation
+
+- [x] siblings: Saldanha's other letters of 1814-1817 in the collection looked at by the contributor: all in clear.
+- [x] clear-pages: the decipherments of 1815 and the letters in clear of 17 and 26 January 1815.
+- [x] known-keys: the keys of `brito1807` and `ega1805` are letter ciphers and do not apply; no other key of this code is known.
+- [x] print: a web search by the contributor, nothing found; the Portuguese literature on the Congress not seen.
+- [x] key-rebuild: 119 values, from both letters.
+- [x] retry: the four numbers after the date occur once each and have no context to test a value.
 
 ## Files
 

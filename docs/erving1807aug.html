@@ -75,11 +75,11 @@
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from external plaintext &middot; complete</span></p>
 <dl>
   <dt>The letter</dt><dd>George W. Erving, American charg&eacute; d&rsquo;affaires at Madrid, to Secretary of State James Madison, 10 August 1807, with a postscript of the 11th: private letter No. 24, the duplicate, headed &ldquo;In Mr Pinkneys Cypher, the Cypher of ye Legation&rdquo;.</dd>
-  <dt>Where</dt><dd>National Archives, RG 59, Diplomatic Despatches, Spain, vol. 10, on microfilm M31 reel 12, frames 0362&ndash;0367 (catalog NAID 188605361). Founders Online prints the letter decoded, without the code groups (early access 99-01-02-1993). Not in the catalogue and not on DECODE.</dd>
+  <dt>Where</dt><dd>National Archives, RG 59, Diplomatic Despatches, Spain, vol. 10, on microfilm M31 reel 12, frames 0362&ndash;0367 (catalog NAID 188605361). It is in print, decoded in full: <i>Papers of James Madison</i>, Secretary of State Series 14 (2025), pp. 504&ndash;508, as reported by Joshua Farrow (<a href="https://github.com/dbourdeau/cyphersolver/issues/4054" rel="noopener">issue #4054</a>). This work used the earlier Founders Online text with ten blanks (early access 99-01-02-1993). Not in the catalogue and not on DECODE.</dd>
   <dt>The cipher</dt><dd>The legation code Charles Pinckney used at Madrid: numbers up to about 1,700 for words, syllables and letters, partly in alphabetical runs, written between dots inside the clear text. A caret over a group makes it plural.</dd>
   <dt>How it was deciphered</dt><dd>The 1,145 groups were transcribed from the film and lined up with the Founders text, which gave 414 rows of the code. Of the 47 groups it shares with Jacob Wagner&rsquo;s 1803 decode of Pinckney&rsquo;s own despatch, 45 agree and two stay undecided.</dd>
   <dt>What it says</dt><dd>Godoy paid for the Hanover bargain out of his own funds, sees Hanover handed to Westphalia, &ldquo;believes that he has been deceived and is furious&rdquo;, and plans, &ldquo;as a dernier resort&rdquo;, an alliance with England.</dd>
-  <dt>Still open</dt><dd>Eight groups that occur only once (633; 632, 455, 1482; 767, 679, 378; one lost in the binding) and 916 in the postscript. Counting conservatively, with hidden digits and emendations also set aside, 94.25% of the groups stand.</dd>
+  <dt>Still open</dt><dd>By our key, eight groups that occur only once (633; 632, 455, 1482; 767, 679, 378; one lost in the binding) and 916 in the postscript. The edition of 2025 has a word for each. Counting conservatively, with hidden digits and emendations also set aside, 94.25% of the groups stand.</dd>
   <dt>Credit</dt><dd>Feyseel Nur, with Claude Opus 5.5 subagents (transcription, key rebuild, decode); key check against Wagner&rsquo;s 1803 decode; adversarial review by OpenAI Codex. Contributed in PR #21.</dd>
 </dl>
 </div>
@@ -105,7 +105,7 @@
 <tr><td>884, 887</td><td>this, tho&rsquo;</td></tr>
 <tr><td>1340, 1341, 1343</td><td>an, ance, and</td></tr>
 </table>
-<p>Higher up the order breaks (1661 <em>Prince</em>, 1680 <em>can</em>, 1686 <em>by</em>, 1688 <em>but</em>), so the code is only partly alphabetical. Erving made slips of his own: 66 (<em>ing</em>) for <em>in</em> three times, 665 for 605 in <em>change</em>, 870 <em>their</em> for <em>they</em>, and in <em>Hanover</em> he wrote 724.&nbsp;549.&nbsp;943 twice and 724.&nbsp;549.&nbsp;934 once, while 943 is <em>ly</em> in <em>un-friend-ly</em>. In March he had written <em>Hanover</em> 724.&nbsp;529.&nbsp;934.</p>
+<p>Higher up the order breaks (1661 <em>Prince</em>, 1680 <em>can</em>, 1686 <em>by</em>, 1688 <em>but</em>), so the code is only partly alphabetical. Erving made slips of his own: 66 (<em>ing</em>) for <em>in</em> three times, 665 for 605 in <em>change</em>, 870 <em>their</em> for <em>they</em>, and in <em>Hanover</em> he wrote 724.&nbsp;549.&nbsp;943 twice and 724.&nbsp;549.&nbsp;934 once, while 943 is <em>end</em> (<em>fri-end</em>), and <em>unfriendly</em> lacks its <em>ly</em>. In March he had written <em>Hanover</em> 724.&nbsp;529.&nbsp;934.</p>
 <p>The rebuilt list (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/erving1807aug/key_pinckney.tsv">key_pinckney.tsv</a>) has 414 rows: the 395 numbers that occur in this letter and 19 more from Wagner&rsquo;s page, each with where it is attested.</p>
 
 <h2 id="counter"><span class="num">03</span> The decoded text: Hanover, Portugal and Godoy&rsquo;s counter-project</h2>
@@ -128,14 +128,14 @@ A NARROW LOW INTRIGUING POLITICIAN, AFFECTING CANDOR, [?] perfectly false, assum
 <p>The sixth page ends on the thought that France may drive &ldquo;THE ROYAL family OF SPAIN AS WELL AS OF PORTUGAL TO ESTABLISH THEIR EMPIRES ON THE OTHER SIDE OF THE ATLANTIC&rdquo;. The rest of the letter is in clear. The postscript of the 11th goes back into code: Spain is to send an army into Portugal and French troops will take its place; the Emperor has written to the King, advising him to take the Prince of Asturias into his confidence; and Godoy, talking to the Prussian charg&eacute; d&rsquo;affaires, says that &ldquo;IF THE KING HAD NO successOR HE THE PRINCE WOULD risque EVERY THING TO KEEP BUONAPARTE OUT OF THE COUNTRY&rdquo;, but that, unpopular and blamed for every distress of the country, he has &ldquo;NO course &hellip; BUT IMPLICITLY TO SUBMIT to all THAT MAY BE DEMANDED&rdquo;. Eleven weeks later the treaty of Fontainebleau (27 October 1807) divided Portugal and promised Godoy a principality in the south of it.</p>
 
 <h2 id="founders"><span class="num">04</span> The code against the Founders text</h2>
-<p>Founders leaves ten blanks in the coded passages. The code fills six of them with values that recur elsewhere in the letter outside the gaps. Grades follow the adversarial review (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/erving1807aug/codex_review/gaps.md">codex_review/gaps.md</a>):</p>
+<p>Founders leaves ten blanks in the coded passages. These are the blanks of the early-access text; the edition of 2025 fills them, and has the priority. Its words are given here as the issue quotes them. The code fills six of them with values that recur elsewhere in the letter outside the gaps. Grades follow the adversarial review (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/erving1807aug/codex_review/gaps.md">codex_review/gaps.md</a>):</p>
 <table>
 <tr><th>Founders</th><th>Groups</th><th>The code</th><th>Grade</th></tr>
 <tr><td>&#10216;&nbsp;&#10217; has been informed</td><td>[15]78. 1010. 284</td><td>THAT GOVERNMENT (Portugal&rsquo;s); the first digits of 1578 are in the binding</td><td>solid</td></tr>
 <tr><td>flattered with &#10216;&nbsp;&#10217; of personal</td><td>176. 979. 1593^</td><td>EXPECTATIONS; 979 and 1593 occur only here</td><td>plausible</td></tr>
-<tr><td>given for &#10216;&nbsp;&#10217;</td><td>408. 633. 69. 191. 728^</td><td>for-GIVEN for HIS [?] INTRIGUES; 633 has no value (<em>past</em> is a guess)</td><td>speculative</td></tr>
+<tr><td>given for &#10216;&nbsp;&#10217;</td><td>408. 633. 69. 191. 728^</td><td>for-GIVEN for HIS [?] INTRIGUES; 633 is <em>past</em>: in the print, and over 633 on another page of the film</td><td>confirmed by the print</td></tr>
 <tr><td>deceive him &#10216;&nbsp;&#10217; (to do him</td><td>[1]343</td><td>AND</td><td>solid</td></tr>
-<tr><td>not destitute of &#10216;&nbsp;&#10217;</td><td>632. 849. 1147. 455. 1482</td><td>?-r-i-?-?; <em>pride</em> is a guess</td><td>open</td></tr>
+<tr><td>not destitute of &#10216;&nbsp;&#10217;</td><td>632. 849. 1147. 455. 1482</td><td><em>patriotism</em> in the print; our guess <em>pride</em> was wrong</td><td>open</td></tr>
 <tr><td>France &#10216;&nbsp;&#10217; to England</td><td>1544. 251</td><td>HOSTILE, the same pair as in &ldquo;in fact hostile or unfriendly&rdquo;</td><td>solid</td></tr>
 <tr><td>as a dernier &#10216;&nbsp;&#10217;</td><td>1154. 691. 111</td><td>RESORT (1154 as in <em>res-is-t</em>)</td><td>solid</td></tr>
 <tr><td>his troops &#10216;&nbsp;&#10217; has no expectation</td><td>244. 724. 549. 934. 1343</td><td>TO HANOVER AND</td><td>solid</td></tr>
@@ -144,8 +144,8 @@ A NARROW LOW INTRIGUING POLITICIAN, AFFECTING CANDOR, [?] perfectly false, assum
 </table>
 <p>Words Founders supplies in brackets are confirmed by the code: &#10216;must&#10217; (1250. 1203), &#10216;see&#10217; (with NOW before <em>begins</em>, 429), &#10216;character&#10217; (603), &#10216;Prince&#10217; (1661); &ldquo;the troops to &#10216;be&#10217; employed&rdquo; is THE TROOPS SO employed (1219), and &ldquo;Embassador here &#10216;are&#10217;&rdquo; has IS (1484). In three places the code says something else:</p>
 <ul>
-<li>&ldquo;from the very best informed &#10216;persons&#10217;&rdquo;: the code has VERY [368] AU-THO-RI-TY (748. 887. 137. 1362). <em>Best</em> for 368 is a guess, since 368 is <em>ni</em> in Ca-ta-lo-<em>ni</em>-a.</li>
-<li>&ldquo;the vast costs brought about by the war&rdquo;: the code has the vast [767. 679. 378] SPAIN BY THE WAR. The three groups occur once; <em>Spain</em> (1210) is certain.</li>
+<li>&ldquo;from the very best informed &#10216;persons&#10217;&rdquo;: the code has VERY [368] AU-THO-RI-TY (748. 887. 137. 1362). 368 is <em>best</em> on another page of the film; in <em>Catalonia</em> it is Erving&rsquo;s slip for 868.</li>
+<li>&ldquo;the vast costs brought about by the war&rdquo;: the code has the vast [767. 679. 378] SPAIN BY THE WAR. The print has <em>distress brought upon</em>; <em>brought</em> and <em>upon</em> stand over 679 and 378 on other pages of the film.</li>
 <li>&ldquo;the character of that with which his recommendation&rdquo;: the code has CHARACTER OF THAT WHICH HIS, with no <em>with</em>.</li>
 </ul>
 
@@ -166,7 +166,7 @@ A NARROW LOW INTRIGUING POLITICIAN, AFFECTING CANDOR, [?] perfectly false, assum
 <li><strong>M</strong>: 368 <em>best</em>; 586. 1424 <em>narrow low</em> (Founders has the words, the split between the two groups is assumed); 66 <em>West</em> in West-ph-al-ia (66 is <em>ing</em> elsewhere); 169. 80. 115 <em>d&rsquo;af-fai-res</em>; [x]47 <em>Asturias</em>; 1543 <em>t</em> in <em>except</em>; 310, which is <em>ceiv</em> in <em>deceived</em> and <em>liev</em> in <em>believed</em>; and the emendations of Erving&rsquo;s slips (943 twice, 66 three times, 665, 870).</li>
 <li><strong>I</strong>: EXPECTATIONS (176. 979. 1593^, fitted inside a Founders gap); 878. 1394 <em>they are</em>, placed by the alphabetical run after 877 <em>these</em> (Founders: &ldquo;whatever these are&rdquo;); and the 37 groups whose first digits are hidden in the binding, restored from context (among them the 1578 of THAT GOVERNMENT and 13[?] in <em>alarms</em>).</li>
 <li><strong>The conservative count.</strong> Setting aside the conjectures, the 37 restored groups and nine emended occurrences, the review counts 1,081 of 1,147 positions (94.25%). That is a sensitivity count, not a measured error rate; the excluded groups mostly give sense.</li>
-<li><strong>The Founders source.</strong> How the editors decoded the letter, and from which copy, is not known; the ten blanks may reflect the binding of this duplicate or the state of another copy.</li>
+<li><strong>The Founders source.</strong> By issue #4054 the editors used a partly rebuilt key and Madison&rsquo;s own decoding on the first copy, in the Winthrop Family Papers. The ten blanks of the early text may reflect the binding of this duplicate or the state of another copy.</li>
 </ul>
 
 <!-- texts:start -->

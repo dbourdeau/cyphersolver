@@ -1,6 +1,6 @@
 # Vienna, June-November 1725 (BayHStA, Gesandtschaft Wien 154): four Bavarian drafts read in part with the key of `moermann1725`
 
-Status: in progress; **read in part**. The key frozen in `targets/moermann1725` was tested on this volume before anything was read. It passes on German pages without decipherment (-2.711 on 123 pairs, best of 200 shuffled keys -3.023) and on a French draft without decipherment (-2.692 on 74 pairs, best shuffled key -3.184). It agrees with **554 of 580** words and syllables written above the numbers in a German rescript and with **400 of 403** in a French letter. The four drafts give 835 cipher words: 763 sure, 42 probable, 6 supplied, 24 open. Before the update of 25 December 2026, which came after the tests, the sure words were 704.
+Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). The key frozen in `targets/moermann1725` was tested on this volume before anything was read. It passes on German pages without decipherment (-2.711 on 123 pairs, best of 200 shuffled keys -3.023) and on a French draft without decipherment (-2.692 on 74 pairs, best shuffled key -3.184). It agrees with **554 of 580** words and syllables written above the numbers in a German rescript and with **400 of 403** in a French letter. The four drafts give 835 cipher words: 763 sure, 42 probable, 6 supplied, 24 open. Before the update of 25 December 2026, which came after the tests, the sure words were 704.
 
 **The French is in the same code.** With a French model the frozen key passes; with a German one it fails. The French letter with words above its numbers settles it: the same numbers stand for the same syllables in both languages.
 
@@ -100,7 +100,7 @@ In `reading/`, words in bold are in cipher. Every probable or supplied word is c
 
 - In this repository: `mirandola1723`, `moermann1720b`, `moermann1725`, and the pull requests #3366, #3779, #3790, #3960, #3965, #3991. Nothing on Wien 154 was found in the files, pull requests or issues.
 - Web: two searches (Mörmann with Saint-Saphorin, Don Carlos, Sinzendorff; Mörmann with Malknecht, Törring, the Palatinate) gave only archive finding aids and a list of envoys.
-- **Not consulted:** DECODE, Cryptiana, printed works on the Bavarian legation or on the peace of Vienna.
+- **Not consulted in the contributor's work; searched on 26 Dec 2026, see Escalation, print:** DECODE, Cryptiana, printed works on the Bavarian legation or on the peace of Vienna.
 
 ## What remains
 
@@ -110,16 +110,18 @@ Wien 154, images 001-022, 026-033, 155 right-156 (rescript of 6 November, partly
 
 The doubtful numbers, each looked at on the enlarged image after two blind copies; the key was known then. All are in `verification/settled-places.tsv`.
 
-- 041 left, line 8: the image has 1221; 1121 *von* is taken from the sense and given as supplied.
-- 035 right, line 17: 111, overwritten (211 possible); *Ca-pi-t-l*.
-- 043 right, line 6: 51 (91 possible). Line 9: 252, blot on the last figure.
-- 045 left, line 1: 608 above a cancelled word (600 possible); open in either case.
-- 041 right, margin: 880 (888 in copy B).
-- 043 left, line 19, and 024 right, line 10: 1011, overwritten or blotted.
-- 059 right, line 27: 9 and 4 stand apart. Line 29: 75 (95 possible).
-- 060 left, line 20: 118 (116 possible).
-- 152 left, line 14: 517 (513 possible, *Erz-*); the sense wants the Elector.
-- 024 left, line 21: 201, overwritten (101 possible).
+- 041 left, line 8 - read: 1221; checked: image, decode; 1121 *von* is taken from the sense and given as supplied.
+- 035 right, line 17 - read: 111, *Ca-pi-t-l*; checked: image, decode; overwritten, 211 possible.
+- 043 right, line 6 - read: 51; checked: image, decode; 91 possible.
+- 043 right, line 9 - read: 252; checked: image, decode; blot on the last figure.
+- 045 left, line 1 - read: 608 above a cancelled word; checked: image, decode; 600 possible, open in either case.
+- 041 right, margin - read: 880; checked: image, decode; 888 in copy B.
+- 043 left, line 19, and 024 right, line 10 - read: 1011; checked: image, decode; overwritten or blotted.
+- 059 right, line 27 - read: 9 and 4 apart; checked: image, decode.
+- 059 right, line 29 - read: 75; checked: image, decode; 95 possible.
+- 060 left, line 20 - read: 118; checked: image, decode; 116 possible.
+- 152 left, line 14 - read: 517; checked: image, decode; 513 *Erz-* possible, the sense wants the Elector.
+- 024 left, line 21 - read: 201; checked: image, decode; overwritten, 101 possible.
 
 ## Remaining gaps
 
@@ -128,13 +130,13 @@ The doubtful numbers, each looked at on the enlarged image after two blind copie
 - 381, 386, 405, 462, 563, 608, 653, 678, 680, 772, 787, 827, 828, 1065, and 4 and 9 - blocker: open-codes.
 - Rest of Wien 154 (images 001-022, 026-033, 155 right-156, 157-193) - blocker: workable; not transcribed.
 - Dispatches as received in Munich - blocker: needs-physical-access; not online.
-- DECODE, Cryptiana, printed works - blocker: not-attempted.
+- Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [ ] clear-pages: one image in four of the volume looked at, and the 41 images used; no clear text of the four drafts among them.
+- [x] clear-pages: one image in four of the volume and the 41 images used; no clear text of the four drafts. A rescript and a French letter with words above the numbers were used.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
-- [ ] print: not searched; AI register of HCPortal and two web searches gave nothing on these letters (review of the pull request, 26 Dec 2026).
+- [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Rosenlehner, *Kurfürst Karl Philipp von der Pfalz und die jülichsche Frage 1725–1729* (1906, archive.org, poor OCR), uses the originals received in Munich: it cites a report of Mörmann of 31 October 1725 as partly in cipher and tells of the talks with Saint-Saphorin and Richelieu. So part of the contents of 1725-26 has been known to historians since 1906. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: extended from the words above the numbers here and in Wien 156.
 - [ ] retry: open numbers and doubtful clear words not tried again.

@@ -29,10 +29,10 @@ Vincent Johansson, with Google Gemini, took the key from letters of 1627-1630 to
 
 No person has checked the numbers or the reading.
 
-## Doubts
+## Transcription doubts
 
-- 4931 4879 *van der*: Johann van der Veecken was the agent of the Elector of Cologne at The Hague, by the contributor's account. No gloss gives either code.
-- recto, last null before 1274: 13 or 23. As 23 it would be a *g* with no sense.
+- 4931 4879 - read: *van der*, a conjecture; checked: image, decode (by the contributor), transcription (ours of 2 Nov 2026 agrees). Johann van der Veecken was the agent of the Elector of Cologne at The Hague, by the contributor's account. No gloss gives either code.
+- recto, last null before 1274 - read: 13, could be 23; checked: image, decode (by the contributor). As 23 it would be a *g* with no sense.
 
 ## Prior work
 

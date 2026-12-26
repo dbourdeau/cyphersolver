@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rodrigo Navarro de Andrade, St Petersburg, 23 December 1806</title>
+<meta name="description" content="A Portuguese diplomat reports a letter of the King of Spain found in a palace near Berlin. The key was found from the signs alone, 229 of 233 words; Lisbon read the letter in 1807.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">✚ ·· ɣb Bs u̇ k ↑ ~ u ʕ· β ⨳ s g<br>hua pessoa digna</div>
+  <p class="kicker">St Petersburg &rarr; Lisbon &middot; 69 signs, no spaces between words &middot; 1806 &middot; key found from the cipher alone</p>
+  <h1>Rodrigo Navarro de Andrade, St Petersburg, 23 December 1806</h1>
+  <p class="sub">Somebody forgot a letter in a palace. It may cost Portugal its neutrality.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 229 of 233 cipher words</span></p>
+<dl>
+  <dt>The document</dt><dd>Office no. 113 of Rodrigo Navarro de Andrade, Portuguese charg&eacute; d&rsquo;affaires in St Petersburg, to the foreign minister Ant&oacute;nio de Ara&uacute;jo de Azevedo, 23 December 1806 (11 December in the Russian calendar). In Portuguese; forty lines are in cipher.</dd>
+  <dt>Where</dt><dd>Arquivo Distrital de Braga, papers of the Ara&uacute;jo de Azevedo family, PT/UM-ADB/FAM/FAA-AAA/E/003169.</dd>
+  <dt>The cipher</dt><dd>69 drawn signs. A common letter has several; <i>a</i>, <i>d</i> and <i>o</i> have four or five. Two signs are full stops. There are no spaces between words.</dd>
+  <dt>How it was deciphered</dt><dd>By a computer program from the signs alone, with the letter statistics of Portuguese of the time.</dd>
+  <dt>Read before</dt><dd>Yes, in Lisbon in 1807: the minister answers this very paragraph on 9 March. No decipherment was found, in the archive or in print. The answer was opened only after the key was fixed.</dd>
+  <dt>What it says</dt><dd>The King of Spain is said to have promised Prussia to turn against France. The letter with the promise is said to have been found at Charlottenburg.</dd>
+  <dt>Still open</dt><dd>Four words with a doubtful sign, one of them with two. Their sense is plain.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents: found the letter, transcription, key and decipherment (<a href="https://github.com/dbourdeau/cyphersolver/pull/3968" rel="noopener">PR #3968</a>).</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> A letter in the palace of Charlottenburg</h2>
+<p>In October 1806 Napoleon had beaten Prussia and entered Berlin. (This background is not from the letter.) Two months later Navarro writes from St Petersburg. First comes the French consul Lesseps, who offers to carry a Russian peace proposal to Napoleon. Baron Budberg, the Russian foreign minister, answers that these good wishes are &ldquo;of little or no use&rdquo;. Then this:</p>
+<figure class="creveal" data-src="reveal/navarro1806.json"></figure>
+<blockquote><p>A person worthy of all credit has assured me that among other important papers left behind by oversight at the royal residence of Charlottenburg there was found a letter from His Catholic Majesty to the King of Prussia, in which that Sovereign promised to declare himself against France as soon as Prussia began hostilities.</p></blockquote>
+<p>His Catholic Majesty is the King of Spain, at that time an ally of France. The find explains why Spain has been arming, Navarro writes. &ldquo;God grant that Portugal may not find itself innocently involved.&rdquo;</p>
+<p>The Russian court hears that Madrid wants peace with England, and tells its minister in London to help. Portugal, they think, will follow Spain. If anybody asks, Navarro will speak of neutrality, as instructed.</p>
+<p>Did the letter of the King of Spain exist? This one does not prove it. Navarro reports what somebody said.</p>
+
+<h2 id="answer"><span class="num">02</span> The answer from Lisbon</h2>
+<p>On 9 March 1807 the minister replies to &ldquo;paragraph 4 of no. 113&rdquo;, the one in cipher. It is certain, Ara&uacute;jo writes, that Spain offered England peace and a declaration against France. But the Spanish ministry deserved little trust, and the offer was rejected. &ldquo;You do very well to keep to your instructions on our neutrality.&rdquo;</p>
+<p>So Lisbon had deciphered the letter. All the points that the answer takes up are in the cipher, and none in the clear part.</p>
+
+<h2 id="key"><span class="num">03</span> The signs</h2>
+<table>
+<thead><tr><th>Letter</th><th>Different signs</th><th>Letter</th><th>Different signs</th></tr></thead>
+<tbody>
+<tr><td>a</td><td>5</td><td>o</td><td>4</td></tr>
+<tr><td>e</td><td>5</td><td>r</td><td>4</td></tr>
+<tr><td>d</td><td>4</td><td>s</td><td>4</td></tr>
+<tr><td>n</td><td>4</td><td>u</td><td>5</td></tr>
+</tbody>
+</table>
+<p>One sign gave trouble: a ball on a stem stood for both <i>e</i> and <i>l</i>. The 37 places were cut out and shuffled, and a second AI reader sorted them by shape without knowing the text. There were two signs, one with a single foot and one with a double foot, and one odd one.</p>
+<p>The same papers hold a table headed &ldquo;Cifra com Navarro, Branco, e Brito&rdquo;. It works in the same way, but it is another key.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>In our review another program with another Portuguese text started from the signs alone. Four of four random starts gave this key, for 1,182 of the 1,205 signs. Shuffled signs gave nothing.</li>
+<li>A key made from the left page alone opens the right page: 98 signs in 100 are the same.</li>
+<li>Seven signs that occur seldom, or mark a stop, were set by hand from the words they stand in. Seven words need a sign that comes only once. Without these it is 222 of 233 words.</li>
+<li>An AI agent of the contributor compared all signs with the image. Our review did not open the scans in Braga, so the signs, the table and the minister&rsquo;s answer rest on the contributor&rsquo;s description. No person has checked them.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<p>&ldquo;Budberg&rdquo;, &ldquo;Catolica&rdquo;, &ldquo;quanto&rdquo; and &ldquo;Regente&rdquo; each have a sign that is not clear on the scan, which has a watermark. The other letters of the legation are in the Torre do Tombo in Lisbon and are not scanned. This key may open them.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Arquivo Distrital de Braga, FAA-AAA/E/003169, <a href="http://pesquisa.adb.uminho.pt/descriptions/1411838" rel="noopener">item 1411838</a>, image 2. The scan is linked, not shown: no licence is stated here for its reuse.</li>
+<li>The minister&rsquo;s answer: FAA-AAA/E/003166, item 1411835. The other cipher table: E/003165.</li>
+<li>Searched for an earlier print: a short web search only. The literature on Spanish policy in 1806 was not gone through, and DECODE was not searched live.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/navarro1806">targets/navarro1806</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

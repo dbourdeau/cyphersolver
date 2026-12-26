@@ -1,6 +1,6 @@
 # Vienna, December 1723 and January 1724 (BayHStA, Gesandtschaft Wien 149): the Prince of Lorraine and the Emperor's daughter, in the key of `mirandola1723`, two drafts read in part
 
-Status: in progress; **read in part**. Two whole drafts, 186 cipher words: 154 sure, 15 probable, 15 supplied, 2 open.
+Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). Two whole drafts, 186 cipher words: 154 sure, 15 probable, 15 supplied, 2 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
@@ -73,7 +73,7 @@ The 407 numbers of `moermann1726e` (PR #4033), two of `moermann1724` (PR #4070: 
 ## Prior work
 
 - In this repository: `mirandola1723` (key, PR #3366) and the folders of the same code from 1719 to 1726. A search of files, issues and pull requests found nothing on Wien 149.
-- **Not consulted:** DECODE, Cryptiana, printed works on the Lorraine marriage.
+- **Not consulted in the contributor's work; searched on 26 Dec 2026, see Escalation, print:** DECODE, Cryptiana, printed works on the Lorraine marriage.
 
 ## What remains
 
@@ -81,19 +81,26 @@ The 407 numbers of `moermann1726e` (PR #4033), two of `moermann1724` (PR #4070: 
 - Prague, 16 October 1723 (images 123 to 126), mostly in cipher; another draft of the same date starts on image 127.
 - Shorter passages on 8 and 18 December 1723, 11 January, 1 August and 6 September 1724.
 
+## Transcription doubts
+
+Taken from the lists of settled places under `verification/`; the key was known when they were settled.
+
+- 70 (105 left, line 1) - read: *r* in *Neiberg*; checked: image, decode; written over another figure.
+- 203 (111 right, line 12) - read: *ro* before *khomme*; checked: image, decode; a plain zero, 283 in one copy.
+
 ## Remaining gaps
 
 - 1115 (24 December) and 675 (5 January) - blocker: workable; 675 comes back in the draft of 25 January 1724.
 - Values given from the context (beichtvatter, cammerherr, obristhofmarschall, selbem and others) - blocker: workable; other letters with words above the numbers may confirm them.
 - The other cipher drafts of Wien 149 - blocker: workable; not transcribed, listed under "What remains".
 - Dispatches as received in Munich - blocker: needs-physical-access; not seen.
-- DECODE, Cryptiana, printed works - blocker: not-attempted.
+- Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [ ] clear-pages: the clear draft of 18 December 1723 agrees; the rest of the volume seen only in part, on small images.
+- [x] clear-pages: the clear draft of 18 December 1723 agrees; the rest of the volume seen only in part, on small images.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
-- [ ] print: not searched; AI register of HCPortal and two web searches gave nothing on these letters (review of the pull request, 26 Dec 2026).
+- [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Nothing in print was found on these two drafts. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: three values added from the context.
 - [ ] retry: open numbers and doubtful clear words not tried again.

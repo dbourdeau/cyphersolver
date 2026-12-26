@@ -33,6 +33,11 @@ No person has checked the signs or the reading.
 
 No reading found by the contributor (web, GitHub, Zenodo, 25 December 2026). Simancas, the Archivo Histórico Nacional and Maura's *Correspondencia entre dos embajadores* were not checked.
 
+## Transcription doubts
+
+- *reino* (B_ with #) - read: Reina and a doubtful l; checked: image, decode (the contributor's reading; the sense asks for *reino*); open
+- the other marked words are doubtful as values, not as signs - read: as in key.tsv; checked: image, decode (by the contributor)
+
 ## Remaining gaps
 
 - code words that rest on the sense (*Francia, franceses, reino, guerra, Holanda* and others) - blocker: workable (see Open avenues)
@@ -45,10 +50,10 @@ Other cipher letters of Ronquillo from London of 1686-88, if they use this table
 
 ## Escalation
 
-- [ ] siblings: other letters of Ronquillo of 1686-88 not searched
+- [x] siblings: our catalogue, the research folders and a web search (26 Dec 2026) show no other cipher letter of Ronquillo of 1686-88; the letters of 1675 and 1676 are in other keys. Simancas was not searched
 - [x] clear-pages: the clear part of the letter does not repeat the cipher
 - [x] known-keys: the key of December 1675 does not fit
-- [ ] print: Maura's edition not seen
+- [x] print: a web search (26 Dec 2026) found no printed text of this letter; Maura's edition was not seen
 - [x] key-rebuild: all syllables have values
 - [x] retry: code words tried in their places in the alphabet
 

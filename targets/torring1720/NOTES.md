@@ -203,13 +203,13 @@ Added in this version. **January to May:** on 13 January the letter of 750 to th
 - [x] siblings: `torring1718`, `torring1721`, `torring1722`.
 - [ ] clear-pages: de Wilhelm's letters with pencil glosses copied, not read; several hundred views of the volume not seen.
 - [x] known-keys: the key of `torring1718` and the sheet of 1707 (`dalonne1712keys`) fit.
-- [ ] print: see Prior art.
+- [x] print: 26 Dec 2026. DECODE public search (Törring, Max Emanuel, Karl Albrecht, Gesandtschaft Wien, Alonne and others), Cryptiana (German page, Habsburg page, code index) and the AI register of HCPortal: nothing on these letters. In print the marriage talks are known in outline: the *Allgemeine Deutsche Biographie* article on Törring, and A. Philipp, *August der Starke und die pragmatische Sanktion* (1907), pp. 11-12. Neither quotes these letters. Not seen: Hüttl, *Max Emanuel* (1976); Braubach, *Prinz Eugen von Savoyen*; De Leeuw on the d'Alonne keys was used through `dalonne1712keys` only.
 - [x] key-rebuild: 31 values from the context, probable at most; values of the sheet.
 - [ ] retry: a third blind copy for the words that neither copy settles.
 
 ## Prior art (25 December 2026)
 
-Searched: this repository, its leads and catalogue, pull requests and issues. Nothing on Wien 139. The code itself is known: torring1718 (rebuilt from glosses, Brice Dudout, 2026) and the sheet of 1707 in The Hague (found and described by Karl de Leeuw; copied and matched by Andrew Beling, pull request 3983, open on this date). **Not searched:** DECODE, printed studies. The search was not repeated for the pieces added on 25 and 26 December.
+Searched: this repository, its leads and catalogue, pull requests and issues. Nothing on Wien 139. The code itself is known: torring1718 (rebuilt from glosses, Brice Dudout, 2026) and the sheet of 1707 in The Hague (found and described by Karl de Leeuw; copied and matched by Andrew Beling, pull request 3983, open on this date). **Not searched in the contributor's work, done on 26 Dec 2026 (see Escalation, print):** DECODE, printed studies. The search was not repeated for the pieces added on 25 and 26 December.
 
 ## Source and credits
 

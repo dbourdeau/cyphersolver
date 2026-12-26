@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Griffier Fagel to Van der Meer in Spain, 1725&ndash;1729</title>
+<meta name="description" content="Three coded letters to the Dutch ambassador in Spain, read with the code book made for that embassy. Keep out of an alliance with Prussia; drop the article on the Ostend Company.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">-441 d563 596 ^144 12 18 8 23 47 3 67 10<br>men oordeelt alhier best te wesen</div>
+  <p class="kicker">The Hague &rarr; Spain &middot; code book for words, numbers for letters &middot; 1725 to 1729 &middot; known key applied</p>
+  <h1>Griffier Fagel to Fran&ccedil;ois van der Meer in Spain, 1725&ndash;1729</h1>
+  <p class="sub">An ambassador is told to keep out of other people&rsquo;s alliances, and then to stir up a little trouble without being noticed.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; partial, 233 of 246 cipher words</span></p>
+<dl>
+  <dt>The documents</dt><dd>Three letters from Fran&ccedil;ois Fagel, griffier of the States General, to the ambassador Fran&ccedil;ois van der Meer: 26 April 1725, 26 December 1726 and 15 December 1729. In each, one passage is in numbers.</dd>
+  <dt>Where</dt><dd>Nationaal Archief, The Hague, 1.10.29 (Fagel family), inv. 3800, 3804 and 3816.</dd>
+  <dt>The cipher</dt><dd>Numbers with small marks, and plain numbers from 180 on, stand for words. Numbers up to 150 spell letters, with 25 switch numbers that change the alphabet.</dd>
+  <dt>How it was deciphered</dt><dd>The words are in the code book made for Van der Meer in 1723. The letter table is not in the book; it was rebuilt from a letter of 1734 whose clear copy survives.</dd>
+  <dt>What it says</dt><dd>Do not help to arrange an alliance of Spain and Prussia. Make the King of Prussia uneasy about Spain. An article against the Ostend Company is to be dropped.</dd>
+  <dt>Still open</dt><dd>Thirteen words. Twelve are slips of the writer that the sentence puts right; one is a name, &ldquo;Ma&rdquo;.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents: found, transcribed and deciphered (<a href="https://github.com/dbourdeau/cyphersolver/pull/3980" rel="noopener">PR #3980</a>).</dd>
+</dl>
+</div>
+
+<h2 id="letters"><span class="num">01</span> What the letters say</h2>
+<h3>26 April 1725</h3>
+<figure data-credit="Nationaal Archief, The Hague, 1.10.29 (Fagel family), inv. 3800, scan 12 (CC0)"><img src="vandermeer1729_1725.jpg" width="1100" height="467" alt="A letter in Dutch that passes into six lines of numbers with small marks above them, then back into words" loading="lazy">
+<figcaption>The passage of 1725. The clear text runs on into the numbers and out of them again.</figcaption></figure>
+<figure class="creveal" data-src="reveal/vandermeer1729.json"></figure>
+<blockquote><p>It is thought best here that Your Excellency should politely decline to be used in the managing of an alliance between Spain and Prussia, and that Your Excellency could answer Mr von Grumbkow that, without the knowledge and approval of Their High Mightinesses, Your Excellency would not dare to meddle in such matters.</p></blockquote>
+<p>Grumbkow was a minister of the King of Prussia.</p>
+<h3>26 December 1726</h3>
+<p>A man named Maillet writes from Spain to the Prussian court, and the last letters have already &ldquo;given a good deal to think about&rdquo; to the King. More could be done. The King might be told that the Emperor and Spain mean, through the marriages behind the treaty of Vienna, to make the Emperor, and after him a Spanish prince, &ldquo;as [great] and despotic as Charles the Fifth&rdquo;. If Van der Meer could get this into Maillet&rsquo;s letters, &ldquo;without its being noticed with what aim&rdquo;, it might have some good effect.</p>
+<p>Maillet was probably Prussia&rsquo;s agent in Madrid. That is an inference; Prussian records were not searched.</p>
+<h3>15 December 1729</h3>
+<p>The article on abolishing the &ldquo;chartered Company in the Austrian Netherlands&rdquo;, the Ostend Company, is thought somewhat too strong in France &ldquo;and here too&rdquo;. It could offend the Emperor, and so &ldquo;it has been judged best to suppress that article&rdquo;. The registers of the States General show the decision, taken the day before. New is Fagel&rsquo;s own word that The Hague found the article too strong as well.</p>
+
+<h2 id="key"><span class="num">02</span> The code book and the letters</h2>
+<p>The code book is headed &ldquo;for the ambassador Van der Meer, going to Spain&rdquo; and dates from 1723. It is one alphabetical list. A small mark over or through a number sends the reader to another part of it.</p>
+<p>The numbers for single letters are not in the book. They were worked out from a resolution of the States General of 21 October 1734 to the same ambassador, half in numbers, whose clear copy is in the register. Sixteen more values were filled in from the sense of the letter of 1729. That key was then fixed. It opened the letter of 1726, which gave 23 more values and corrected one, and then the letter of 1725, which gave one more.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<table>
+<thead><tr><th>Letter</th><th>Words given by the key</th></tr></thead>
+<tbody>
+<tr><td>26 April 1725</td><td>55 of 55</td></tr>
+<tr><td>26 December 1726</td><td>140 of 151</td></tr>
+<tr><td>15 December 1729</td><td>38 of 40</td></tr>
+<tr><td><b>Together</b></td><td><b>233 of 246</b></td></tr>
+<tr><td>21 October 1734 (known in clear)</td><td>223 of 233</td></tr>
+</tbody>
+</table>
+<ul>
+<li>An AI agent got thirteen lists of words for the letter of 1729 without knowing which was right: this one, the same book shifted by 1 to 20 places, and two other code books. It picked this one as the only list that reads as Dutch.</li>
+<li>Some letter values rest only on the letter in which they are read. Without the words that depend on them, the counts are 52, 123 and 32.</li>
+<li>Every text was copied from the image by two AI readers. Our review compared the first two cipher lines of 1725 with the scan, and they agree, marks included. No person has checked the numbers.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>Twelve words, eight slips.</b> In 1726 the writer set the switch number 15 where 14 was needed, and four words came out as nonsense: <i>nz</i> for <i>my</i>, for example. A clear copy would prove the corrections; none was found.</li>
+<li><b>&ldquo;Ma&rdquo;</b> in 1726 is perhaps short for Maillet.</li>
+<li>The ambassador&rsquo;s own letters in cipher, which Fagel mentions, were not found in these folders.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Nationaal Archief, The Hague, 1.10.29: inv. 3800 <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3800/file/NL-HaNA_1.10.29_3800_0012" rel="noopener">scan 12</a> (1725), inv. 3804 <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3804/file/NL-HaNA_1.10.29_3804_0065" rel="noopener">scans 65&ndash;66</a> (1726), inv. 3816 <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3816/file/NL-HaNA_1.10.29_3816_0011" rel="noopener">scans 11&ndash;12</a> (1729). The code book: inv. 1219.</li>
+<li>The letter of 1734: 1.01.02 (States General), inv. 4299, scans 158&ndash;159; clear copy in inv. 4675, scans 201&ndash;202.</li>
+<li>Other codes of the same office: <a href="fagel1724.html">Fagel to Hop in Paris, 1724</a>. DECODE record 2804, a &ldquo;van der Meer 1723&rdquo; key, is probably the same book; it was not seen.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/vandermeer1729">targets/vandermeer1729</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

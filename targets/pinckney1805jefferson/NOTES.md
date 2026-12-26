@@ -35,7 +35,7 @@ Erving names the Duke of Frias in clear in the next sentence: he had been sent t
 
 ## Transcription doubts
 
-- the manuscript of the letter of 1805 was not seen; its numbers are those of the edition.
+- none: all 30 numbers of the letter of 1807 are clear on the film (read twice). The manuscript of the letter of 1805 was not seen; its numbers are those of the edition.
 
 ## Remaining gaps
 

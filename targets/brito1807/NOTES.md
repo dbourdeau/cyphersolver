@@ -74,6 +74,11 @@ The rest is spelling (*rezoens*, *Brezil*, *embaixador de Hespanha*, single l in
 
 One sign under an ink blot and one struck out by the writer are left out of the transcription; no letter is missing at either place. In each of the slips the sign on the page is clear; in *eocarregado* and *loodres* the angle that stands for n is turned the other way, which makes it o. The nine words are not counted.
 
+The same in the house form; the image checks are the contributor's, the review did not open the images:
+
+- sign after q in *aquele* (P2.11) - read: the stroke for u, doubtful; checked: image, decode, transcription (the contributor's two copies); over-inked or corrected, looks more like the arrow for z
+- the eight slips in the table - read: as the signs stand; checked: image, decode, transcription (the contributor's two copies); clear on the page, wrong for the word
+
 ## Who read it before
 
 The clerks of the ministry in 1807, whose decipherment is with the letter. No print or modern reading was found in a search of the web for the letter, its people and its phrases. Not seen: A. Fugier, *Napoléon et l'Espagne* II (1930), and the older histories of Portuguese diplomacy, which are the likeliest places. Nothing on it was in this repository on 25 December 2026.

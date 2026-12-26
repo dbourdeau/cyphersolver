@@ -135,9 +135,10 @@
    "kind": "literature search",
    "what": "Andrew Beling, with AI agents: the minister's answer to this paragraph, 9 March 1807, found among extracts of his dispatches and read after the key was fixed: it repeats the main points of the cipher. No print of the letter found in a short search.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1189 tokens, 67 types, pt-modern order 4: reading -2.028 per letter; random keys -6.646 (z 10.3); key annealed onto shuffled ciphertext best -3.45 (mean -3.532, z 28.1); annealer on the real text -2.156. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-25", "model": "pt-modern", "file": "validation.tsv", "tokens": 1189, "types": 67, "tokens_per_type": 17.75, "score": -2.028, "nulls": {"random keys": {"n": 200, "mean": -6.646, "sd": 0.447, "max": -5.574, "z": 10.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.532, "sd": 0.054, "max": -3.45, "z": 28.1, "p": 0.1429}}, "power": -2.156, "verdict": "pass", "notes": "claimed per-occurrence score -2.028; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.156"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -151,10 +152,7 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "count.py on words.tsv: 229 of 233 cipher words given by key.tsv with every sign sure; four words with a sign doubtful on the image are not counted. Word division is ours.",
   "key_evidence": "Key from one page reads the other (98.1% and 95.8% of the signs). The minister's answer of 9 March 1807 to paragraph 4 of no. 113 (FAA-AAA/E/003166) names the person of credit, the peace with England, the declaration against France and the instructions on neutrality.",
-  "verification": [
-   "matched control",
-   "historical consistency"
-  ],
+  "verification": ["matched control", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {

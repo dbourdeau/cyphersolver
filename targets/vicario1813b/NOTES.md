@@ -37,11 +37,11 @@ García prints no reading. The plate has been shown online without a solution (s
 
 ## Transcription doubts
 
-- C1, signs 8-13: *que en* with u and e exchanged and a spare a, or *que ven a* - read: Yq Vd Vb Vd N V; checked: independent transcription; open.
-- C4, sign 5: a blot in *caces* - checked: independent transcription; open.
-- C7, signs 7, 11 and 15, and C8, signs 1-4: *en las cumbres* - read: un lae cum? baes; checked: independent transcription (differs at C8, signs 1 and 4); open.
-- C9: about 11 signs, no record; the second reader takes them for an alphabet written upside down.
-- A6, signs 2-4: *deseo de* - read: Wo N Vd against Vbx X Vdd; checked: independent transcription; open.
+- C1, signs 8-13: *que en* with u and e exchanged and a spare a, or *que ven a* - read: Yq Vd Vb Vd N V; checked: image (second AI reader), decode, independent transcription; open.
+- C4, sign 5: a blot in *caces* - read: not read; checked: image (second AI reader), decode, independent transcription; open.
+- C7, signs 7, 11 and 15, and C8, signs 1-4: *en las cumbres* - read: un lae cum? baes; checked: image (second AI reader), decode, independent transcription (differs at C8, signs 1 and 4); open.
+- C9: about 11 signs - read: not read; the second reader takes them for an alphabet written upside down; checked: image (second AI reader), decode (nothing readable); open.
+- A6, signs 2-4: *deseo de* - read: Wo N Vd against Vbx X Vdd; checked: image (second AI reader), decode, independent transcription; open.
 
 ## Remaining gaps
 

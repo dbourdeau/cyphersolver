@@ -10,7 +10,7 @@
    "date": "4 July 1924",
    "year": 1924,
    "country": "Mexico",
-   "route": "unsigned on page 1 -> \"Muy querido amigo\"",
+   "route": "\"Cárlos\" -> \"Muy querido amigo\"",
    "places": {
     "from": "unknown",
     "to": "unknown"
@@ -46,7 +46,7 @@
    "date": "15 August 1924",
    "year": 1924,
    "country": "Mexico",
-   "route": "unsigned on page 1 -> \"Querido Caudillo\"",
+   "route": "\"Cárlos\" -> \"Querido Caudillo\"",
    "places": {
     "from": "unknown",
     "to": "unknown"
@@ -82,7 +82,7 @@
    "date": "10 September 1924",
    "year": 1924,
    "country": "Mexico",
-   "route": "unsigned on page 1 -> \"Querido General\"",
+   "route": "\"Cárlos\" -> \"Querido General\"",
    "places": {
     "from": "unknown",
     "to": "unknown"
@@ -118,7 +118,7 @@
    "date": "30 September 1924",
    "year": 1924,
    "country": "Mexico",
-   "route": "unsigned on page 1 -> \"Muy estimado y querido General\"",
+   "route": "\"Cárlos\" -> \"Muy estimado y querido General\"",
    "places": {
     "from": "unknown",
     "to": "unknown"
@@ -154,7 +154,7 @@
    "date": "10 October 1924",
    "year": 1924,
    "country": "Mexico",
-   "route": "unsigned on page 1 -> \"Muy estimado y querido Caudillo\"",
+   "route": "\"Cárlos\" -> \"Muy estimado y querido Caudillo\"",
    "places": {
     "from": "unknown",
     "to": "unknown"
@@ -334,7 +334,7 @@
    "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -416,14 +416,19 @@
   ],
   "gaps": [
    {
-    "item": "46 and 81",
+    "item": "46 (11.1098.2)",
     "blocker": "no-key-material",
-    "detail": "One occurrence each."
+    "detail": "One occurrence; y by the sense."
    },
    {
-    "item": "Later pages",
-    "blocker": "workable",
-    "detail": "Only page 1 of each letter was seen."
+    "item": "tanks, twice (11.1032.2, 11.1040.2)",
+    "blocker": "too-short",
+    "detail": "One word each."
+   },
+   {
+    "item": "Laredo, diez y, millones, Veracruz, y",
+    "blocker": "no-key-material",
+    "detail": "Slips of the typist or odd signs."
    }
   ],
   "key_file": "key.tsv",
@@ -586,6 +591,7 @@
    }
   ],
   "notes": "No image in the repository; the scans are linked. No reading_review: it is for the reviewer.",
-  "first_break": false
+  "first_break": false,
+  "key_evidence": "The clear of the time in the margins; the hashed table read 9 of 9 words of a letter not used for it."
  }
 }

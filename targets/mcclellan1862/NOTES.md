@@ -154,27 +154,29 @@ Code names: `codewords.tsv`, with the source of each meaning (the key of 1862 in
 
 Each doubtful word, as noted on the transcription; settled on the enlarged image where possible, never by the decoded sense. A second AI copy made without sight of ours or of the decodes agrees on 3,275 of 3,494 words (0.937) over the 45 telegrams both cover in full; most differences are spellings of the same word, and several clerks write capital J and Y alike (jon / you).
 
-- 010-0077: Doubtful: 'all' (first;
-- 010-0182: Lost words (XX) and doubtful 'sutton/suffolk' block a clean order. Doubtful: column 2 (felt, XX, today, widow, time): 'widow' and 'lank' are probably code words;
-- 010-0444: 1 is doubtful (a capital C or O and t).
-- 010-0456: Doubtful in the plain text, not in the order: "from Head ...
-- 010-0467: Doubtful on the image: Command (last letters unclear), following (written Gallowing-like), Mary (no c seen), he, F (written like "of"), Brig (written "bring").
-- 010-0864: 0868: 'in a' is written as one run, "ira" (doubtful; 'army' written "anns"/"amos" (doubtful); 0869: 'bins' doubtful.
-- 010-1114: operator "284 DH" (first digit unclear;
-- 010-1129: many words doubtful.
-- 011-0151: 'Kenna' doubtful (Renna?).
-- 011-0200: M473-011-0200 + 0201: Wheeling, received [Feb] ?4 1862 (day digit unclear), to Thos T Eckert; Doubtful: 'engineers' (line 5), 'in' (line 7), 'ult' (line 10). Still doubtful; "ult" (line 7, under the scrawl) left as transcribed, doubtful.
-- 011-0601: 'lamb' (Lamb = Kansas?) and 'can' (written 'Cin'?) doubtful.
-- 011-0720: The word after "charge" read "Sirut" (doubtful).
-- 011-1120: 1099 (read): first line under tape 'my big just have turkey guns' (doubtful: big, guns); 'keep' (written 'keep'/'kief'?) doubtful.
-- 012-0244: The word after "bridge" read "fund" (doubtful: pond? found?).
-- 012-0365: Doubtful readings (settled on the image as far as possible): 0365 'W' (line 6) is written like "N" or "It" (machine text "It");
-- 012-0488: Indicator written like "Chick" or "Chink" (doubtful on the image); Next word written "+d" (doubtful: perhaps "I" or "2d").
-- 012-0700: 0701: signed with a flourish read as "J B A David" (doubtful: the surname is small and looped, perhaps "Lard");
-- 012-0702: 0702 head: the hour before "pm" is a flourish (read "5"? doubtful). 'erect' doubtful (written "erect"/"enct").
-- 012-0718: the middle figure is unclear). 0720: the word before "worthy" is a sign like "4" or a crossed F, transcribed F (doubtful); the word after "worthy" is a circled c, transcribed C (doubtful). 0718: "have" after "defeat" ends under a stain: "have" or "hard" (doubtful;
-- 012-0840: 'ethorne' (line 9) doubtful, written like "ethorus"/"ethorne".
-- 012-1081: Doubtful: 1081 'skaming' and 'chug' as written;
+- 010-0077 - read: as transcribed. Doubtful: 'all' (first; checked: image, decode (word kept as transcribed)
+- 010-0182 - read: as transcribed. Lost words (XX) and doubtful 'sutton/suffolk' block a clean order. Doubtful: column 2 (felt, XX, today, widow, time): 'widow' and 'lank' are probably code words; checked: image, decode (word kept as transcribed)
+- 010-0444 - read: as transcribed. 1 is doubtful (a capital C or O and t); checked: image, decode (word kept as transcribed)
+- 010-0456 - read: as transcribed. Doubtful in the plain text, not in the order: "from Head ..; checked: image, decode (word kept as transcribed)
+- 010-0467 - read: as transcribed. Doubtful on the image: Command (last letters unclear), following (written Gallowing-like), Mary (no c seen), he, F (written like "of"), Brig (written "bring"); checked: image, decode (word kept as transcribed)
+- 010-0864 - read: as transcribed. 0868: 'in a' is written as one run, "ira" (doubtful; 'army' written "anns"/"amos" (doubtful); 0869: 'bins' doubtful; checked: image, decode (word kept as transcribed)
+- 010-1114 - read: as transcribed. operator "284 DH" (first digit unclear; checked: image, decode (word kept as transcribed)
+- 010-1129 - read: as transcribed. many words doubtful; checked: image, decode (the telegram does not read)
+- 011-0151 - read: as transcribed. 'Kenna' doubtful (Renna?); checked: image, decode (word kept as transcribed)
+- 011-0200 - read: as transcribed. M473-011-0200 + 0201: Wheeling, received [Feb] ?4 1862 (day digit unclear), to Thos T Eckert; Doubtful: 'engineers' (line 5), 'in' (line 7), 'ult' (line 10). Still doubtful; "ult" (line 7, under the scrawl) left as transcribed, doubtful; checked: image, decode (word kept as transcribed)
+- 011-0601 - read: as transcribed. 'lamb' (Lamb = Kansas?) and 'can' (written 'Cin'?) doubtful; checked: image, decode (word kept as transcribed)
+- 011-0720 - read: as transcribed. The word after "charge" read "Sirut" (doubtful); checked: image, decode (word kept as transcribed)
+- 011-1120 - read: as transcribed. 1099 (read): first line under tape 'my big just have turkey guns' (doubtful: big, guns); 'keep' (written 'keep'/'kief'?) doubtful; checked: image, decode (word kept as transcribed)
+- 012-0244 - read: as transcribed. The word after "bridge" read "fund" (doubtful: pond? found?); checked: image, decode (word kept as transcribed)
+- 012-0365 - read: as transcribed. Doubtful readings (settled on the image as far as possible): 0365 'W' (line 6) is written like "N" or "It" (machine text "It"); checked: image, decode (word kept as transcribed)
+- 012-0488 - read: as transcribed. Indicator written like "Chick" or "Chink" (doubtful on the image); Next word written "+d" (doubtful: perhaps "I" or "2d"); checked: image, decode (word kept as transcribed)
+- 012-0700 - read: as transcribed. 0701: signed with a flourish read as "J B A David" (doubtful: the surname is small and looped, perhaps "Lard"); checked: image, decode (word kept as transcribed)
+- 012-0702 - read: as transcribed. 0702 head: the hour before "pm" is a flourish (read "5"? doubtful). 'erect' doubtful (written "erect"/"enct"); checked: image, decode (word kept as transcribed)
+- 012-0718 - read: as transcribed. the middle figure is unclear). 0720: the word before "worthy" is a sign like "4" or a crossed F, transcribed F (doubtful); the word after "worthy" is a circled c, transcribed C (doubtful). 0718: "have" after "defeat" ends under a stain: "have" or "hard" (doubtful; checked: image, decode (word kept as transcribed)
+- 012-0840 - read: as transcribed. 'ethorne' (line 9) doubtful, written like "ethorus"/"ethorne"; checked: image, decode (word kept as transcribed)
+- 012-1081 - read: as transcribed. Doubtful: 1081 'skaming' and 'chug' as written; checked: image, decode (word kept as transcribed)
+
+(Lines put in the house form by the maintainers on 26 Dec 2026; no new check of the images.)
 
 ## Remaining gaps
 
@@ -194,13 +196,15 @@ Each doubtful word, as noted on the transcription; settled on the enlarged image
 
 ## Escalation
 
-- siblings: neighbouring frames of each telegram opened for missing pages (stamped folio numbers checked);
-- print: Official Records ser. 1 vols. 5, 7, 51 pt 1 and 52 pt 1 searched on disk; vol. 8 and the Navy Official
+- [x] siblings: neighbouring frames of each telegram opened for missing pages (stamped folio numbers checked);
+- [x] clear-pages: the pages with a clear text in the ledgers or in print were matched first; this folder holds those
+  for which none was found when the rolls were matched
+- [x] print: Official Records ser. 1 vols. 5, 7, 51 pt 1 and 52 pt 1 searched on disk; vol. 8 and the Navy Official
   Records not available to us today;
-- known keys: the 1862 key (mssEC 24) for code names; the routes of mcclellan1861 tried;
-- key rebuild: ciphertext-only search over column orders (dynamic programming over column sets, exhaustive for six
+- [x] known-keys: the 1862 key (mssEC 24) for code names; the routes of mcclellan1861 tried;
+- [x] key-rebuild: ciphertext-only search over column orders (dynamic programming over column sets, exhaustive for six
   columns, half-column forms of 12, 22, 24 and 48 lines);
-- retry: every unread section retried with the extended tables.
+- [x] retry: every unread section retried with the extended tables.
 
 ## Files
 

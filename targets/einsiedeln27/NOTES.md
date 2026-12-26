@@ -29,8 +29,8 @@ The text around the passages is Jerome on Matthew 1,18: why Christ was born of a
 
 ## Transcription doubts
 
-- f. 49r, second vowel of the name: 3 dots, the third a little apart; it could be 2 dots (e) and a divider.
-- f. 49v, line 5, last letter: the shape of n, where the sense wants r.
+- second vowel of the name (f. 49r) - read: 3 dots (i), the third a little apart; checked: image, decode; it could be 2 dots (e) and a divider.
+- last letter of *martir* (f. 49v, line 5) - read: n; checked: image, decode; it has the shape of n, where the sense wants r.
 
 ## Remaining gaps
 

@@ -1,6 +1,6 @@
 # Vienna, 24 April 1726 (BayHStA, Gesandtschaft Wien 159): a long Bavarian draft on the alliance of Hanover, read in part with the key of `torring1726` and `moermann1726`
 
-Status: in progress; **read in part**. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). A third postscript, of 26 April (images 168-174), has only 17 pairs, too few to test. Sheets 2 to 55 and the three postscripts give 2,414 cipher words: 2,211 sure (0.915), 150 probable, 43 supplied, 10 open.
+Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). A third postscript, of 26 April (images 168-174), has only 17 pairs, too few to test. Sheets 2 to 55 and the three postscripts give 2,414 cipher words: 2,211 sure (0.915), 150 probable, 43 supplied, 10 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder follows `moermann1726b` (PR #4009, images 019-054 of the same volume), which holds sheet 1 of this draft. The key comes from `torring1726` (PR #3991) and `moermann1726` (PR #3996), and through them from `moermann1725b` (#3970), `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -188,7 +188,17 @@ The postscript of 25 April is a piece of its own and is marked *read*. The repor
 
 - In this repository: the folders above. Nothing else on Wien 159 was found in the files, pull requests or issues.
 - Web: one search, nothing on this report. A book, *Der Staatsmann* (ISBN 9783205157632), has notes that cite reports of Mörmann of 1726. It was not consulted. It may rest on the dispatches received in Munich, so some of this may already be known to historians.
-- **Not consulted:** DECODE, Cryptiana, other printed works on the Bavarian legation.
+- **Not consulted in the contributor's work; searched on 26 Dec 2026, see Escalation, print:** DECODE, Cryptiana, other printed works on the Bavarian legation.
+
+## Transcription doubts
+
+Taken from the lists of settled places under `verification/`; the key was known when they were settled.
+
+- 136 (117 right, line 6) - read: *ha* in *beizubehalten*; checked: image, decode; under a blot.
+- 60 (155 left, line 22) - read: *s* in *eines*; checked: image, decode; under a blot.
+- 20 (173 left, line 3) - read: *i*; checked: image, decode; a small closed ring, doubtful in both copies.
+- 222 58 (074 left, line 19) - read: no word found; checked: image, decode; the last figure of 222 is blotted. Open.
+- 153 (079 right, margin) - read: *ke* in *verdencken*; checked: image, decode; faint, taken from the sense.
 
 ## Remaining gaps
 
@@ -196,14 +206,14 @@ The postscript of 25 April is a piece of its own and is marked *read*. The repor
 - 9, 90, 1065, 1175 - blocker: open-codes.
 - the piece that begins on image 174 right - blocker: workable; a title page on the points of Cologne and Bavaria for joining the peace made at Vienna; what follows it, after image 174, was not seen.
 - dispatch as received in Munich - blocker: needs-physical-access; not online; may carry a decipherment.
-- DECODE, Cryptiana, printed works - blocker: not-attempted.
+- Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [ ] clear-pages: no clear text of this draft found in the images used; the dispatches received in Munich are not online.
+- [x] clear-pages: none on the images used; the pages with words above the numbers in Wien 156 (`torring1726`) were used. The dispatches received in Munich are not online.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
-- [ ] print: DECODE, Cryptiana and printed works not searched.
+- [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Rosenlehner, *Kurfürst Karl Philipp von der Pfalz und die jülichsche Frage 1725–1729* (1906, archive.org, poor OCR), uses the originals received in Munich: it cites a report of Mörmann of 31 October 1725 as partly in cipher and tells of the talks with Saint-Saphorin and Richelieu. So part of the contents of 1725-26 has been known to historians since 1906. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: values added from words above the numbers and from the context; the latter count as holes.
 - [ ] retry: open numbers not tried again.
 

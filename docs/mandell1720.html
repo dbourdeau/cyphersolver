@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carl Gustav Mandell to Frederick I of Sweden, Paris, 14 June 1720</title>
+<meta name="description" content="The pirates of Madagascar ask for Swedish protection. A letter in numbers, deciphered in Stockholm at the time; new are the key behind it, for 114 of 115 words, and a translation.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">4162 3963 724 2433 3621 3741 3314 3896<br>som mig också för dagar enhäll</div>
+  <p class="kicker">Paris &rarr; Stockholm &middot; numbers for words, syllables and letters &middot; 14 June 1720 &middot; deciphered at the time</p>
+  <h1>Carl Gustav Mandell to Frederick I of Sweden, Paris, 14 June 1720</h1>
+  <p class="sub">The pirates of Madagascar are rich, and they are looking for a king who will protect them. So says a Swedish agent in Paris.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Read from the decipherment of the time &middot; all 115 cipher words</span></p>
+<dl>
+  <dt>The document</dt><dd>A letter in Swedish from the agent Carl Gustav Mandell in Paris to King Frederick I, 14 June 1720. In 220 groups of numbers it hides 115 words; the rest is in clear.</dd>
+  <dt>Where</dt><dd>Riksarkivet, Stockholm, SE/RA/757/16/C/1/192 b, papers on the expedition to Madagascar, image volume R0003428, images 329 and 330.</dd>
+  <dt>The cipher</dt><dd>Numbers from 30 to 4821 for words, syllables and letters. The code book is not known.</dd>
+  <dt>Read before</dt><dd>Yes. A clerk, very probably in the Swedish chancery, wrote the whole meaning above the lines in 1720 or 1721.</dd>
+  <dt>What is new</dt><dd>The transcription, a key of 125 entries, an English translation, and the finding that the clerk&rsquo;s text is complete although six lines have nothing above them.</dd>
+  <dt>What it says</dt><dd>The pirates still hold their old nest and want protection. Morgan has ships ready in France and England, and needs new papers from the new king.</dd>
+  <dt>Still open</dt><dd>Two numbers in one word, and how four runs of numbers divide. The words themselves are all known.</dd>
+  <dt>Credit</dt><dd>The clerk of 1720. Andrew Beling, with AI agents: found the letter, transcription, key and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/3962" rel="noopener">PR #3962</a>).</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> What Mandell reports</h2>
+<p>Sweden was losing the Great Northern War and needed money. (This is background, not from the letter.) In 1718 William Morgan had offered King Charles XII the submission of the pirates of Madagascar. Two years later the king is dead, but the plan is not. Mandell writes in clear until it matters:</p>
+<figure class="creveal" data-src="reveal/mandell1720.json"></figure>
+<blockquote><p>&hellip; which also some days ago unanimously confirmed to me that the pirates not only still possess and hold their former nest, but also that they still daily heap up countless riches by robberies committed up and down there, and no less greatly desire to come under the protection of some power that suits them.</p></blockquote>
+<p>Mandell has seen the proof: a copy of a letter &ldquo;written to the English admiral Littleton by the head of the pirates&rdquo;. If this is James Littleton, who was sent to Madagascar about 1699, then the fresh proof was some twenty years old. That is an inference; the letter itself was not found.</p>
+<p>Morgan has given the Swedish ambassador, Count Erik Sparre, a memorial with a list of ships. The late king had granted the pirates protection, and the queen had confirmed it. Now King Frederick should confirm it too, with new commissions &ldquo;for each and every ship&rdquo;. Ships and men cost a great deal every day, and the season to sail draws near.</p>
+<p>The commissions were granted in August 1720. An account in the same volume says that they came to Paris in November, when Morgan&rsquo;s money was gone. The expedition that sailed later failed.</p>
+
+<h2 id="lines"><span class="num">02</span> Six lines without words</h2>
+<p>At first sight the clerk seems to have given up, because six lines have no words above them. But the clerk wrote the text closely, as running words, and got about four lines ahead of the numbers. The empty lines had already been dealt with.</p>
+<p>The numbers prove it. Put to the words in order, 41 numbers come more than once, and each keeps the same meaning. In the six lines, 25 of the 45 numbers are known from other lines, and they fit.</p>
+<p>One word above has no number: &ldquo;seen&rdquo;. Mandell forgot the verb, and the clerk supplied it.</p>
+
+<h2 id="key"><span class="num">03</span> The code</h2>
+<table>
+<thead><tr><th>Number</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>103</td><td>England</td></tr>
+<tr><td>187</td><td>Morgan</td></tr>
+<tr><td>209</td><td>Erich Sparre</td></tr>
+<tr><td>3164</td><td>ammiral</td></tr>
+<tr><td>3765 3762</td><td>siö-r&ouml;f, sea robbers</td></tr>
+<tr><td>4544</td><td>skepp, ship</td></tr>
+</tbody>
+</table>
+<p>Which code it is, nobody has found out. In 1718 Mandell&rsquo;s colleague Klinckowstr&ouml;m had thrown a cipher overboard at sea and used &ldquo;Baron G&ouml;rtz&rsquo;s key&rdquo; after that. Another code of that circle in our files, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/goertz1717">targets/goertz1717</a>, stops at 848 and does not fit.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>The meaning comes from the clerk. The key was made from the clerk&rsquo;s words, so 114 of 115 shows that it is consistent, and no more.</li>
+<li>Three AI readers copied all 220 numbers and agree. Our review did not open the scans, and no person has checked the numbers.</li>
+<li>No print of the letter was found. Three studies of the Madagascar affair that might have it were not seen (below).</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<p>In the word for &ldquo;pirates&rdquo; the numbers 3766 and 4821 cannot be fixed: the writer slipped, or the word is divided in another way. Six more words are written in runs of numbers whose division is not certain. The code book, or another letter in this code, would settle both.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Riksarkivet, Stockholm, SE/RA/757/16/C/1/192 b, image volume R0003428, images 329&ndash;330 (the letter), 323&ndash;336 (letters beside it, in clear), 70&ndash;73 (the account of the affair, from machine-read text only).</li>
+<li>H. M. Lewis, &ldquo;International Irish Jacobite Networks and the Madagascar Project&rdquo;, <i>Northern Studies</i> 52 (2021). Lewis argues that Morgan&rsquo;s ties with the pirates were invented.</li>
+<li>Not seen: C. K. S. Sprinchorn, in <i>Karolinska f&ouml;rbundets &aring;rsbok</i> 1921; C. Dawson, &ldquo;The Madagascar Affair&rdquo; (1995); M. Wanner, <i>Prague Papers</i> 2008. DECODE was not searched live.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/mandell1720">targets/mandell1720</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

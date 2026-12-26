@@ -1,6 +1,6 @@
 # Vienna, January to March 1726 (BayHStA, Gesandtschaft Wien 160): Bavarian drafts on a marriage with the Emperor's first daughter, read in part with the key of `moermann1726c`
 
-Status: in progress; **read in part**. A key frozen before any image of this volume was opened scores -2.434 on 1,003 pairs of neighbouring numbers of the draft of 7 January (best of 200 shuffled keys -3.325). A second batch of images, tested afresh in the same way, scores between -2.225 and -2.470 (best of 200: -3.069 to -3.327). Six pieces give 1,917 cipher words: 1,775 sure (0.925), 103 probable, 38 supplied, 1 open.
+Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). A key frozen before any image of this volume was opened scores -2.434 on 1,003 pairs of neighbouring numbers of the draft of 7 January (best of 200 shuffled keys -3.325). A second batch of images, tested afresh in the same way, scores between -2.225 and -2.470 (best of 200: -3.069 to -3.327). Six pieces give 1,917 cipher words: 1,775 sure (0.925), 103 probable, 38 supplied, 1 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. The key comes from `moermann1726c` (PR #4010), with three values of `moermann1726b` (#4009), and through them from `moermann1726` (#3996), `torring1726` (#3991), `moermann1725b` (#3970), `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -109,21 +109,29 @@ In `reading/`, words in bold are in cipher. Every probable or supplied word is c
 
 - In this repository: the folders above. Nothing on Wien 160 was found in the files, pull requests or issues.
 - Web: one search, nothing on these drafts. That the houses of Bavaria and Austria spoke of such a marriage may well be known to historians. A book, *Der Staatsmann* (ISBN 9783205157632), has notes that cite reports of Mörmann of 1726. It was not consulted.
-- **Not consulted:** DECODE, Cryptiana, printed works on the Bavarian legation or on the marriage of Maria Theresa.
+- **Not consulted in the contributor's work; searched on 26 Dec 2026, see Escalation, print:** DECODE, Cryptiana, printed works on the Bavarian legation or on the marriage of Maria Theresa.
+
+## Transcription doubts
+
+Taken from the lists of settled places under `verification/`; the key was known when they were settled.
+
+- 51 (140 left, line 2) - read: *n* in *gesandten*; checked: image, decode; 51, 52 or 57 on the image, taken from the sense.
+- 305 (142 left, line 16) - read: *in* in *indessen*; checked: image, decode; the first sign is a flourish.
+- 536 (099 right, line 6) - read: *frid* in *fridens*; checked: image, decode; the first figure is written over, 1 or 5.
 
 ## Remaining gaps
 
 - values given from the context (frau, eines, Befelch, umb, sehr ...) - blocker: workable; letters with words above the numbers may confirm them.
 - images 001-029, 104-136, 147-186, 205-207 - blocker: workable; not at hand; small images show further cipher; the postscript of no. 29 goes on at image 147.
 - dispatches as received in Munich - blocker: needs-physical-access; not online; may carry a decipherment.
-- DECODE, Cryptiana, printed works - blocker: not-attempted.
+- Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [ ] clear-pages: no clear text of these drafts found in the images used; the dispatches received in Munich are not online.
+- [x] clear-pages: none on the images used; the pages with words above the numbers in Wien 156 (`torring1726`) were used. The dispatches received in Munich are not online.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
-- [ ] print: DECODE, Cryptiana and printed works not searched.
+- [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Rosenlehner, *Kurfürst Karl Philipp von der Pfalz und die jülichsche Frage 1725–1729* (1906, archive.org, poor OCR), uses the originals received in Munich: it cites a report of Mörmann of 31 October 1725 as partly in cipher and tells of the talks with Saint-Saphorin and Richelieu. So part of the contents of 1725-26 has been known to historians since 1906. A. Philipp, *August der Starke und die pragmatische Sanktion* (archive.org), pp. 46-48, gives the instruction to Mörmann of 29 December 1725 on the marriage of an archduchess with an unborn Bavarian prince: the plan itself is known. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: values added from words above the numbers and from the context; the latter count as holes.
 - [ ] retry: images 001-029, 104-136, 147-186 and 205-207 not seen.
 

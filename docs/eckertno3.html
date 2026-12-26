@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>War Department telegrams in Cipher No. 3 (1864&ndash;65)</title>
+<meta name="description" content="A lost Union code book of the last winter of the Civil War, rebuilt from telegrams that are also in print: 106 ledger entries, eleven of them without a printed copy, about ships, coal and troops for the last campaign. 3,106 of 3,159 code words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Katie Lawrence Neighbor gendered toby kitten abuse epsom pink<br>3 p.m., 25th. Grant: the frigate Susquehanna at Hampton Roads is ordered to be at your disposal tonight</div>
+  <p class="kicker">Washington &rarr; City Point, Annapolis &middot; code words &middot; December 1864 to April 1865 &middot; key recovered from printed copies, partial</p>
+  <h1>The lost cipher book No. 3: War Department telegrams, winter 1864&ndash;65</h1>
+  <p class="sub">No copy of this Union code book is known. Its words come back from telegrams that were later printed in clear.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered based on outside plaintext &middot; partial, 3,106 of 3,159 code words</span></p>
+<dl>
+  <dt>The telegrams</dt><dd>106 entries in two ledgers of the Washington telegraph office, 26 December 1864 to 9 March 1865, and one of 19 April 1865. Seven telegrams fill two entries each, so there are 99.</dd>
+  <dt>Where</dt><dd>Huntington Library, San Marino, Thomas T. Eckert Papers, mssEC 18 and 19 (&ldquo;Ciphers Sent&rdquo;).</dd>
+  <dt>The cipher</dt><dd>Code words for names, places, hours, numbers and common words. The other words stand in clear, and in the ledger all are in reading order.</dd>
+  <dt>Known before</dt><dd>95 of the 106 entries were already in print in clear, most of them in the <i>Official Records</i>. For these only the key is new. For the other 11 no printed copy was found.</dd>
+  <dt>How the key was found</dt><dd>By laying the printed copies beside the ledger, word by word. That gives 768 code words.</dd>
+  <dt>What the 11 say</dt><dd>Steamers, coal, horses and men for the move of an army corps by sea, and a warship kept ready for General Grant.</dd>
+  <dt>Still open</dt><dd>53 code words, 32 of them in the 11 telegrams without a printed copy.</dd>
+  <dt>Credit</dt><dd>minimumnz, with Claude: matching, key, tests and readings (<a href="https://github.com/dbourdeau/cyphersolver/issues/4048" rel="noopener">#4048</a>). Volunteers of Decoding the Civil War: the ledger text.</dd>
+</dl>
+</div>
+
+<h2 id="eleven"><span class="num">01</span> The eleven without a copy</h2>
+<p>In the winter of 1864&ndash;65 the Twenty-third Corps came east to be shipped to North Carolina, with a provisional division under General Meagher. Ice held the ships in the rivers. Most of the eleven telegrams, from 31 December to 9 February, are the daily work behind that move. Quartermaster Daniel Rucker wrote on 9 February:</p>
+<blockquote><p>There are still here waiting transportation two divisions of the Twenty-third Corps, consisting of about ten thousand men &hellip; Twenty-five hundred of these troops will sail from here tonight, and the remainder as soon as the ships arrive and are prepared and loaded.</p></blockquote>
+<p>On 5 February Chief of Staff Halleck refused Meagher a ship of his own. On 31 January Quartermaster General Meigs ordered stores for &ldquo;a party of eight gentlemen&rdquo; to be put on the steamer <i>River Queen</i> by the next morning; the telegram does not name them.</p>
+<p>Gustavus Fox of the Navy Department told Grant on 25 January that he had missed his train:</p>
+<blockquote><p>The frigate &ldquo;Susquehanna&rdquo; at Hampton Roads is ordered to be at your disposal tonight, provided the tempest does not hinder, as she was sent up the bay after the &ldquo;Saugus&rdquo; iron-clad. It is now too late for me to reach Hampton Roads tomorrow, as the afternoon train has gone.</p></blockquote>
+
+<h2 id="printed"><span class="num">02</span> The ninety-five in print</h2>
+<p>The other entries were known in clear. One is the order of 3 March 1865 to Grant, that the President &ldquo;wishes you to have no conference with Lee unless it be for the capitulation of Lee&rsquo;s army&rdquo;. Others concern the attack on Fort Fisher and the Confederate peace commissioners. They are here because they give the key.</p>
+
+<h2 id="key"><span class="num">03</span> How the key was rebuilt</h2>
+<figure class="creveal" data-src="reveal/eckertno3.json"></figure>
+<p>The ledger gives the words in order, so a code word can be read off the printed copy that stands beside it: <i>Neighbor</i> is Grant, <i>toby</i> is to be. Of the 768 words in the key, 284 agree with print twice or more and 243 once. Of the other 241, 111 rest on the printed copy of the same telegram, 110 on the sense or on a looser match with the print, and 20 are punctuation.</p>
+<p>Other books of the same office survive. They opened <a href="eckertsent1864.html">the telegrams of 1864</a> and <a href="eckertsent1865.html">of 1865</a>, which use other keys.</p>
+
+<h2 id="sure"><span class="num">04</span> How sure it is</h2>
+<table>
+<thead><tr><th>Entries</th><th>Code words</th><th>Given by the key</th><th>Share</th></tr></thead>
+<tbody>
+<tr><td>95 with a printed copy</td><td>2,817</td><td>2,796</td><td>99.3%</td></tr>
+<tr><td>11 without one</td><td>342</td><td>310</td><td>90.6%</td></tr>
+</tbody>
+</table>
+<ul>
+<li>Only code words are counted. Words supplied from the sense count as open.</li>
+<li>The contributor made a first key of 357 words from one ledger and tried it on the other: 249 of 318 code words were right (78%). The best of 200 shuffled keys gave 4.4%. The first key was not published before the test, and we did not run the test again.</li>
+<li>For this project an AI agent looked up every word again and compared two ledger pages with the images; they agree. The comparison with the printed volumes was not repeated. No person has checked the readings.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<ul>
+<li>Twenty words in the eleven telegrams, such as <i>Nabot</i>, <i>jargon</i>, <i>muss</i> and <i>harewal</i>. They stand in square brackets in the text.</li>
+<li>Seventeen words read from the sense only, among them the name Blodgett.</li>
+<li>Sixteen words in the printed group, mostly hours, dates and addresses that the print leaves out.</li>
+</ul>
+<p>A copy of the book would settle them. So could a press copy of one of the eleven: those of the War Department (National Archives, M473) and the letter books of Meigs and Rucker were not checked.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Huntington Library, Thomas T. Eckert Papers, mssEC 18 and 19, for example <a href="https://hdl.huntington.org/digital/collection/p16003coll11/id/9945" rel="noopener">Fox to Grant</a> and <a href="https://hdl.huntington.org/digital/collection/p16003coll11/id/9957" rel="noopener">Rucker, 9 February</a>. The item of every entry is in the folder.</li>
+<li>Printed copies: <i>Official Records</i>, series 1, volumes 42 and 44 to 49; <i>Official Records</i> of the Navies, series 1, volumes 11 and 12; <i>The Papers of Ulysses S. Grant</i>, volume 14.</li>
+<li>About 17 words of this book had been worked out before, at Undeciphered.ca (prabal-rje/undeciphered-canada, issue 2).</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/eckertno3">targets/eckertno3</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

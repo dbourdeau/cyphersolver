@@ -235,7 +235,7 @@
    "result": "partial"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "polyalphabetic: the value of a letter number depends on the last switch number, so one number has up to 24 values; the table was tested instead by solving it again (143 and 144 of 144 numbers), against 2,000 shuffled tables on letters A and B, and on shuffled text (NOTES.md, The key)"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",

@@ -138,9 +138,10 @@
    "kind": "literature search",
    "what": "Andrew Beling, with AI agents: no clear copy, decipherment, answer or edition found; the secret letter of 26 November 1781 in cipher is recorded in the resolutions but was not found.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1036 tokens, 24 types, nl-modern order 4: reading -2.733 per letter; random keys -7.169 (z 8.3); key annealed onto shuffled ciphertext best -4.752 (mean -4.848, z 43.7); annealer on the real text -2.613. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-25", "model": "nl-modern", "file": "validation.tsv", "tokens": 1036, "types": 24, "tokens_per_type": 43.17, "score": -2.733, "nulls": {"random keys": {"n": 200, "mean": -7.169, "sd": 0.532, "max": -5.818, "z": 8.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.848, "sd": 0.048, "max": -4.752, "z": 43.7, "p": 0.1429}}, "power": -2.613, "verdict": "pass", "notes": "claimed per-occurrence score -2.733; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.613"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -154,10 +155,7 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "count.py on words.tsv: 209 of 214 cipher words given by key.tsv with every sign sure; two words with a sign that can be c or e, one blotted sign and two slips of the writer are not counted.",
   "key_evidence": "The writer's own description of the cipher (inv. 611 scan 501) and the passage it names (inv. 94 scan 271, key_source.txt) give the same alphabet, 23 letters of 23 (derive_key.py).",
-  "verification": [
-   "matched control",
-   "key confirms"
-  ],
+  "verification": ["matched control", "key confirms", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {

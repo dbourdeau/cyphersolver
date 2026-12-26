@@ -1,6 +1,6 @@
 # carlos1924: eight letters in the number table of "Carlos", 1924 to 1927
 
-Status: 1 read, 3 read in part, 4 decoded, not read. 76 of 85 cipher words are clean. Only page 1 was seen.
+Status: 1 read, 3 read in part, 4 decoded, not read. 76 of 85 cipher words are clean, all on first pages. The later pages, where there are any, were opened on 26 December 2026.
 
 CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Letters in clear with some words in cipher.
 
@@ -8,11 +8,11 @@ CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Letters in clear with some wo
 
 | Letter | Date | From, to | Clean cipher words | State |
 |---|---|---|---|---|
-| [DCXXI.11.1032.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1032/2/DCXXI.11.1032.2.0001.jpg) | 4 July 1924 | unsigned on page 1 -> "Muy querido amigo" | 0 of 1 | decoded, not read |
-| [DCXXI.11.1040.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1040/2/DCXXI.11.1040.2.0001.jpg) | 15 August 1924 | unsigned on page 1 -> "Querido Caudillo" | 0 of 1 | decoded, not read |
-| [DCXXI.11.1047.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1047/1/DCXXI.11.1047.1.0001.jpg) | 10 September 1924 | unsigned on page 1 -> "Querido General" | 1 of 1 | decoded, not read |
-| [DCXXI.11.1052.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1052/1/DCXXI.11.1052.1.0001.jpg) | 30 September 1924 | unsigned on page 1 -> "Muy estimado y querido General" | 10 of 11 | read in part |
-| [DCXXI.11.1056.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1056/2/DCXXI.11.1056.2.0001.jpg) | 10 October 1924 | unsigned on page 1 -> "Muy estimado y querido Caudillo" | 18 of 18 | read in part |
+| [DCXXI.11.1032.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1032/2/DCXXI.11.1032.2.0001.jpg) | 4 July 1924 | "Cárlos" (signature on page 3) -> "Muy querido amigo" | 0 of 1 | decoded, not read |
+| [DCXXI.11.1040.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1040/2/DCXXI.11.1040.2.0001.jpg) | 15 August 1924 | "Cárlos" (signature on page 4) -> "Querido Caudillo" | 0 of 1 | decoded, not read |
+| [DCXXI.11.1047.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1047/1/DCXXI.11.1047.1.0001.jpg) | 10 September 1924 | "Cárlos" (signature on page 3) -> "Querido General" | 1 of 1 | decoded, not read |
+| [DCXXI.11.1052.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1052/1/DCXXI.11.1052.1.0001.jpg) | 30 September 1924 | "Cárlos" (signature on page 2) -> "Muy estimado y querido General" | 10 of 11 | read in part |
+| [DCXXI.11.1056.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1056/2/DCXXI.11.1056.2.0001.jpg) | 10 October 1924 | "Cárlos" (signature on page 2) -> "Muy estimado y querido Caudillo" | 18 of 18 | read in part |
 | [DCXXI.11.1098.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1098/2/DCXXI.11.1098.2.0001.jpg) | 2 February 1925 | "Cárlos" -> "Muy querido Caudillo" | 13 of 15 | decoded, not read |
 | [DCXXI.11.1102.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1102/1/DCXXI.11.1102.1.0001.jpg) | 28 February [1925? by its place in the box; no year on the page] | "Charles" -> "Muy estimado amigo" | 25 of 29 | read in part |
 | [DCXXI.16.1551.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/16/1551/2/DCXXI.16.1551.2.0001.jpg) | 27 December 1927 | Carlos ([Carlos Moneglia] in the CEHM record) -> "Muy querido y noble amigo" ([Félix Díaz] in the CEHM record) | 9 of 9 | read |
@@ -37,25 +37,39 @@ Applied once to the letters not used. 16.1551.2: -3.562 against -4.006 for the b
 
 These are short accounts of the cipher words and the clear words next to them. The people named were not looked up; nothing is claimed about them or the events beyond the text.
 
+## Later pages (opened 26 December 2026 by the maintainers' write-up agent, AI)
+Not in the counts. The key is unchanged. Except on 1040.2, the clear of the time stands in the margin and agrees.
+- 11.1032.2, pages 2 and 3: *tanks* three times, with 81, 21 and 71 for the K; *en la barra de Nautla* (the bar of Nautla, where they are to be landed); *Camilo*, the name under which letters are to come; *Nautla*; *Ernesto Zorrilla*. Signed "Cárlos".
+- 11.1040.2, pages 2 to 4: *tanks* twice (81 for K). The writer calls himself a foreigner. Signed "Cárlos".
+- 11.1047.1, pages 2 and 3: *alianza* (typed *aliamza*), *tanks* (71 for K). Signed "Cárlos".
+- So 21, 71 and 81 are K, each fixed by the English word *tanks*; page 1 of 1032.2 has 77, which is J in the table.
+- [DCXXI.11.1052.1, page 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1052/1/DCXXI.11.1052.1.0002.jpg): 94-55-75-97-44-19-29-37 twice, *de Nautla*. Signed "Cárlos".
+- [DCXXI.11.1056.2, page 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1056/2/DCXXI.11.1056.2.0002.jpg): *Juchitan* (58 has no value in the key; the word asks for H), *Oaxaca*, *L. Pineda* (written *pinede*), *el Istmo*, *Vasconcelos*, *Maqueo Castellanos* (82 has no value in the key; the word asks for Q), *C. Gabay*, *P.*, *Pablo* twice, *G. Pous*. Signed "Cárlos".
+- 11.1098.2, 11.1102.1 and 16.1551.2 have one page in the viewer.
+
 ## Limits
 - The main agent had read names in 16.1551.2 by eye with the training values before the protocol was hashed, so that test was not blind; the table takes nothing from it.
 - Six of the letters carry the clear of some or all runs in the margin or below, so those words were already known in clear then. 11.1040.2 and 16.1551.2 have none.
 - 11.1102.1, 11.1052.1 and 11.1056.2 gave the table and have no test of their own; their reading rests on the period notes.
 - 46 (11.1098.2, *galletas · latas*) has no value; 81, in 11.1040.2, may be K. 94 in 11.1102.1, p1.06, is D by the table where the word asks for E.
-- The CEHM names the writer of 16.1551.2; the other letters are signed Carlos or Charles or not at all on page 1.
+- The CEHM names the writer of 16.1551.2; the other letters are signed Cárlos or Charles, five of them on a later page.
 - Only the cipher runs are given, with a few clear words around them.
 - No person has checked the transcription or the reading. All readers are the same model.
 
 ## Remaining gaps
-- 46 and 81 - blocker: no-key-material; One occurrence each.
-- Later pages - blocker: workable; Only page 1 of each letter was seen.
+- 46 (11.1098.2) - blocker: no-key-material; one occurrence; *y* by the sense
+- tanks, twice (11.1032.2, 11.1040.2) - blocker: too-short; one word each
+- Laredo, diez y, millones, Veracruz, *x* for *y* - blocker: no-key-material; slips of the typist or odd signs
+
+## Transcription doubts
+- none: a second blind copy gave the same 436 signs on all eight pages
 
 ## Escalation
 - [x] siblings: the letters of boxes 11 to 17 that our survey of the fonds found in this key are all here; other boxes were not gone through again
-- [ ] clear-pages: only page 1 of each letter was opened
+- [x] clear-pages: all later pages opened on 26 Dec 2026, with the clear of the time in the margin
 - [x] known-keys: the keys of the other Félix Díaz targets were compared; none has these signs and values
 - [x] print: this repository, its pull requests and issues: nothing on these shelfmarks. HCPortal and Narváez's book of 2019 were not checked
-- [x] key-rebuild: every sign that occurs has a value, except 46 and 81
+- [x] key-rebuild: every sign that occurs has a value, except 46; 81 is K by page 2 of 11.1032.2
 - [x] retry: the runs with holes were copied a second time
 - [n/a] physical: the public scans are legible
 

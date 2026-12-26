@@ -54,10 +54,10 @@ García prints no reading. Klaus Schmeh showed the leaf in 2021 without a soluti
 
 ## Transcription doubts
 
-- line 1, signs 3 and 5: *quanto* needs a and t - read: T and qq or t; checked: independent transcription, image looked at; open.
-- line 2, signs 3 and 7: *quando* needs a, *querran* needs q - read: ci, bb or rr; checked: independent transcription, a person's look (above); open.
-- line 5: the t of *todas* is not on the plate - read: odas; checked: independent transcription, a person's look (three dots only).
-- line 7: an extra v before *nunca*, and its first n read as A or H - read: v A or v H; checked: independent transcription; open.
+- line 1, signs 3 and 5: *quanto* needs a and t - read: T and qq or t; checked: image, decode, independent transcription; open.
+- line 2, signs 3 and 7: *quando* needs a, *querran* needs q - read: ci, bb or rr; checked: image (a person's look, above), decode, independent transcription; open.
+- line 5: the t of *todas* is not on the plate - read: odas; checked: image (a person's look: three dots only), decode, independent transcription.
+- line 7: an extra v before *nunca*, and its first n read as A or H - read: v A or v H; checked: image (second AI reader), decode, independent transcription; open.
 
 ## Remaining gaps
 

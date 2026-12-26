@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jan LixRaven, Cura&ccedil;ao, 25 May 1782</title>
+<meta name="description" content="The governor of Cura&ccedil;ao hides in cipher that the island cannot defend itself. The key was found from the cipher alone, 209 of 214 words; the recipe for it turned up afterwards.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">zdriiu gvu etnhv eth rvh spmbzzvpz zimev kvvfvu<br>schoon men dagte dat het kruyssers soude weezen</div>
+  <p class="kicker">Cura&ccedil;ao &rarr; the Dutch Republic &middot; one letter for one letter &middot; 25 May 1782 &middot; key found from the cipher alone</p>
+  <h1>Jan LixRaven, Cura&ccedil;ao, 25 May 1782</h1>
+  <p class="sub">An alarm, seven ships, and only 330 people under arms. The governor would rather not put that in plain Dutch.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 209 of 214 cipher words</span></p>
+<dl>
+  <dt>The document</dt><dd>A letter in Dutch from Jan LixRaven, who governed Cura&ccedil;ao, to the Ten, the directors of the West India Company, 25 May 1782. Part of the first two pages is in cipher.</dd>
+  <dt>Where</dt><dd>Nationaal Archief, The Hague, 1.05.01.02, inv. 612, scans 113&ndash;117.</dd>
+  <dt>The cipher</dt><dd>One letter for another, always the same, with the spaces left in. A small drawn triangle is <i>j</i>.</dd>
+  <dt>How it was deciphered</dt><dd>From the letter frequencies of the cipher alone, by a computer program.</dd>
+  <dt>The recipe</dt><dd>Found afterwards. Both sides could make the alphabet from a passage in the governor&rsquo;s instruction. It gives the same alphabet, 23 letters of 23.</dd>
+  <dt>Read before</dt><dd>No decipherment was found in the archive, in print or online. The directors had the instruction, so they could read it.</dd>
+  <dt>What it says</dt><dd>The alarm brought out 200 burghers and 130 free Black and mixed-race men. Without help from Europe there is no defence.</dd>
+  <dt>Still open</dt><dd>Five words with a doubtful sign or a slip of the pen. Their sense is plain.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents: found the letter, transcription, key and its source (<a href="https://github.com/dbourdeau/cyphersolver/pull/3961" rel="noopener">PR #3961</a>).</dd>
+</dl>
+</div>
+
+<h2 id="alarm"><span class="num">01</span> What the governor hid</h2>
+<p>The Republic was at war with Britain. On 16 April 1782 a rider reported seven heavy ships under French flags, but people took them for English. The alarm guns were fired. Then the letter goes into cipher:</p>
+<figure data-credit="Nationaal Archief, The Hague, 1.05.01.02 (Second West India Company), inv. 612, scan 113 (public domain)"><img src="lixraven1782_page.jpg" width="1100" height="1026" alt="A page in a clear Dutch hand; from the seventh line the words turn into strings of letters such as zdriiu gvu etnhv" loading="lazy">
+<figcaption>The cipher begins after the first lines, at the end of a line: zdriiu, that is &ldquo;schoon&rdquo;, although.</figcaption></figure>
+<figure class="creveal" data-src="reveal/lixraven1782.json"></figure>
+<blockquote><p>I then found, to my sorrow, how little hope or trust can be placed in our burghers, or in the free negroes and mulattoes, since at the very most only two hundred burghers and a hundred and thirty negroes and mulattoes came under arms.</p></blockquote>
+<p>With a third at sea there should have been about four hundred and five hundred. The others hid. A proclamation was issued, &ldquo;but what can such a thing help?&rdquo; The best men are away looking for a living, because the island has no trade. LixRaven also writes with contempt about the many Jews among those who are left. And then:</p>
+<blockquote><p>[You] can easily consider the poor state of this island, which in Europe is probably thought to be quite different from what it really is.</p></blockquote>
+<p>Once the merchant ships leave, nobody is there to serve the guns. After that LixRaven goes back to plain Dutch. The ships were four French warships, damaged in the battle against Rodney off Dominica a few days before.</p>
+
+<h2 id="recipe"><span class="num">02</span> The recipe</h2>
+<p>In November 1781 LixRaven had written to the directors about ciphers sent by the Company&rsquo;s advocate. The rules were too hard to follow. So the governor would use only the alphabet that begins with the words &ldquo;Zo wel in&rdquo; and ends before &ldquo;in de Fortresse&rdquo;.</p>
+<p>These words are in article 15 of the instruction for the director of Cura&ccedil;ao. Write down the letters of the passage, leaving out every repeat, and the cipher alphabet appears:</p>
+<table>
+<thead><tr><th>Plain</th><th>Cipher</th></tr></thead>
+<tbody>
+<tr><td>a b c d e f g h i k l m</td><td>t y d e v a n r l s o g</td></tr>
+<tr><td>n o p r s t u v w y z</td><td>u i w p z h m c k b f</td></tr>
+</tbody>
+</table>
+<p>So no secret paper was needed, only a book that both offices had. This was found after the letter had been deciphered, and it changed nothing in the key.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The contributor ran the program from 40 random starts, and all gave this key. Shuffled copies of the letter gave nothing.</li>
+<li>In our review the same program with another Dutch text found the key in 2 of 42 starts, 24 signs of 24. The other starts stopped at much worse results. With a much smaller text the search failed.</li>
+<li>The key made from the first half alone gives 105 of the other 107 words the same.</li>
+<li>Our review compared 14 of the cipher lines on the first page with the scan; they agree. The second page and the two scans with the recipe were not opened. No person has checked the signs.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>In &ldquo;convooy&rdquo; and &ldquo;overige&rdquo; one sign can be c or e, in &ldquo;zulk&rdquo; the last one is blotted. In &ldquo;zyn&rdquo; and &ldquo;defensie&rdquo; the writer slipped. Another secret letter, of 26 November 1781, should open with the same key. The directors received it, but it was not found.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Nationaal Archief, The Hague, 1.05.01.02: inv. 612, <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/612/file/NL-HaNA_1.05.01.02_612_0113" rel="noopener">scan 113</a> and <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/612/file/NL-HaNA_1.05.01.02_612_0115" rel="noopener">scan 115</a> (the letter); inv. 611, <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/611/file/NL-HaNA_1.05.01.02_611_0501" rel="noopener">scan 501</a> (the recipe); inv. 94, <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/94/file/NL-HaNA_1.05.01.02_94_0271" rel="noopener">scan 271</a> (article 15).</li>
+<li>H. R. Jordaan, <i>Slavernij en vrijheid op Cura&ccedil;ao</i>, thesis, Leiden 2012 (<a href="https://hdl.handle.net/1887/19083" rel="noopener">online</a>). It uses other letters from the same volume and does not mention this one.</li>
+<li>J. H. J. Hamelberg&rsquo;s history of the islands could not be consulted. DECODE was not searched live.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/lixraven1782">targets/lixraven1782</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

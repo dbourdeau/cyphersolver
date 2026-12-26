@@ -1,6 +1,6 @@
 # Vienna, January-March 1720 and June 1725 (BayHStA, Gesandtschaft Wien 138, 151 and 152): the key of `mirandola1723` tested on syllables written at the time, completed from them, and used on three letters without them
 
-Status: in progress; **read in part**. The key published in `targets/mirandola1723` (PR #3366), unchanged, gives the syllable written above the number at the time in **888 of 909 places** (0.976). These syllables add 75 numbers and correct 3. The key so completed was then tested on rescripts of autumn 1725 with syllables (Wien 152): **368 of 388** (0.948). Three drafts of 2, 6 and 9 March 1720, which have no syllables above the numbers, are then read in part: 282 of 344 cipher words are sure, 55 rest on a value given from the context, 7 are supplied or corrected.
+Status: read in part, open avenues ([page](https://cyphersolver.com/moermann1726.html)). The key published in `targets/mirandola1723` (PR #3366), unchanged, gives the syllable written above the number at the time in **888 of 909 places** (0.976). These syllables add 75 numbers and correct 3. The key so completed was then tested on rescripts of autumn 1725 with syllables (Wien 152): **368 of 388** (0.948). Three drafts of 2, 6 and 9 March 1720, which have no syllables above the numbers, are then read in part: 282 of 344 cipher words are sure, 55 rest on a value given from the context, 7 are supplied or corrected.
 
 Contributed by Brice Dudout, with Claude agents. The key of #3366 is his work with Claude agents too. No person has checked the copies against the images.
 
@@ -82,13 +82,13 @@ By numbers, the three letters have 709: 652 take a value from #3366 or from a sy
 
 ## Transcription doubts
 
-- 111 (032 left, line 12) - read: 111 *ca* after "the Emperor's eldest"; checked: image, clear; "princess" is wanted. Supplied in the reading.
-- 131 (035 left, line 15) - read: 17 131 57 220 56, *g-ge-s-te-r*; checked: image, clear; *gröster* is wanted. Supplied.
-- 281 (032 right, line 6) - read: *di-s-es succession*; checked: image, both copies; *diser* is wanted.
-- 587 (Wien 151, 081 left) - read: 587, a general in #3790; checked: both copies; 582 *gestorben* is wanted. Supplied.
-- 272 (105 left, line 2) - read: 272; checked: image; 277 *en* is wanted.
-- The first clear word of 030 right, line 9 - read: "sonnb" and "hanns" in the copies, perhaps "samb"; checked: image; open.
-- 22 places settled after the measures, by the coordinator, who then knew the key: `verification/settled-places.tsv`.
+- 111 (032 left, line 12) - read: 111 *ca*; checked: image, decode; "princess" is wanted after "the Emperor's eldest". Supplied in the reading.
+- 131 (035 left, line 15) - read: 17 131 57 220 56, *g-ge-s-te-r*; checked: image, decode; *gröster* is wanted. Supplied.
+- 281 (032 right, line 6) - read: *di-s-es succession*; checked: image, decode, both copies; *diser* is wanted.
+- 587 (Wien 151, 081 left) - read: 587, a general in #3790; checked: both copies, decode, image not looked at again; 582 *gestorben* is wanted. Supplied.
+- 272 (105 left, line 2) - read: 272; checked: image, decode; 277 *en* is wanted.
+- The first clear word of 030 right, line 9 - read: "sonnb" and "hanns" in the copies, perhaps "samb"; checked: image, decode of the cipher beside it; open.
+- 22 places settled after the measures (`verification/settled-places.tsv`) - read: as in the transcription; checked: image, decode; by the coordinator, who then knew the key.
 
 ## Images
 
@@ -96,7 +96,7 @@ Taken from the archive's own viewer at full size, 60 images, one at a time and a
 
 ## Prior art (25 Dec 2026)
 
-Searched: this repository, its catalogue and leads, pull requests and issues, open and closed (Mörmann, Gesandtschaft Wien, 138, 151, 152): nothing on these volumes. Two web searches: archive finding aids only. **Not consulted:** DECODE, Cryptiana, printed editions and studies of the Pragmatic Sanction.
+Searched: this repository, its catalogue and leads, pull requests and issues, open and closed (Mörmann, Gesandtschaft Wien, 138, 151, 152): nothing on these volumes. Two web searches: archive finding aids only. **Not consulted in the contributor's work; searched on 26 Dec 2026, see Escalation, print:** DECODE, Cryptiana, printed editions and studies of the Pragmatic Sanction.
 
 ## Remaining gaps
 
@@ -105,14 +105,14 @@ Searched: this repository, its catalogue and leads, pull requests and issues, op
 - The rest of Wien 138 (images 038-044, 049-057, 069-102, 106-285), among it a long letter of 6 April 1720 - blocker: workable; not transcribed.
 - The clear text of the 1725 draft around the copied lines - blocker: workable; not transcribed.
 - The dispatches as received in Munich - blocker: needs-physical-access; not online.
-- DECODE, Cryptiana, printed works - blocker: not-attempted.
+- Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## Escalation
 
 - [x] siblings: same code as `mirandola1723` (1723) and, in open pull requests, `moermann1723` and `moermann1720`.
 - [x] clear-pages: syllables of the time on images 008-010, 015-022, 045-047 and 103-104 of Wien 138 and on five of Wien 152, all copied twice.
 - [x] known-keys: `mirandola1723` fits; `moermann1698` and Madrid 1698 do not.
-- [ ] print: not searched.
+- [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. For 1720 nothing in print was found. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: from the syllables, tested on two images kept out and on Wien 152.
 - [ ] retry: a second pass on the clear words in doubt.
 

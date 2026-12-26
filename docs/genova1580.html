@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro de Mendoza to Philip II, Genoa, 27 November 1580</title>
+<meta name="description" content="The ambassador in Genoa warns of French troops at Saluzzo and of the Grand Duke of Tuscany in Bardi and Compiano. 382 of 389 cipher words with a published key.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">s. 12+^ 6._ 8+ 22+ 24+ 6e y 6.<br>se han desbaratado</div>
+  <p class="kicker">Genoa &rarr; Spain &middot; numbers with vowel marks &middot; 27 November 1580 &middot; published key</p>
+  <h1>Pedro de Mendoza to Philip II, Genoa, 27 November 1580</h1>
+  <p class="sub">With Portugal won, the king&rsquo;s ambassador in Genoa puts his worries in cipher: Frenchmen gathering at Saluzzo, and the Duke of Florence taking over two small places in the Apennines.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Read with known key &middot; complete, 382 of 389 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Pedro de Mendoza, ambassador in Genoa, to King Philip II of Spain. Forty-five lines are wholly or partly in cipher, between paragraphs in clear.</dd>
+  <dt>Where</dt><dd>Archivo General de Simancas, Estado, leg. 1413, no. 183 (<a href="https://pares.mcu.es/ParesBusquedas20/catalogo/description/3666002" rel="noopener">PARES 3666002</a>). It belongs to our catalogue entry 754.</dd>
+  <dt>The cipher</dt><dd>Philip II&rsquo;s cipher Cp.30. A number or a letter is a consonant, and a small mark after it gives the vowel.</dd>
+  <dt>How it was deciphered</dt><dd>With the table of Cp.30 that Satoshi Tomokiyo published on Cryptiana. A test on 30 lines kept apart confirmed it.</dd>
+  <dt>What it says</dt><dd>French troops at Saluzzo may try something. The Duke of Parma accuses Count Claudio de Landi of a plot. The Duke of Florence has put men in Bardi and Compiano.</dd>
+  <dt>Still open</dt><dd>One code sign and six words with a slip or a doubtful sign.</dd>
+  <dt>Credit</dt><dd>Brice Dudout, with Claude agents: transcription, match with the key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/3986" rel="noopener">PR #3986</a>). The key table is Tomokiyo&rsquo;s. The letter was deciphered in its own time.</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What the letter says</h2>
+<p>By the PARES notice, a decipherment of the time is kept beside the letter, at nos. 181&ndash;182. It was not looked at, before or after this reading, so the text below is not new to the archive but was made without it.</p>
+<figure class="creveal" data-src="reveal/genova1580.json"></figure>
+<p>The cipher passages in English. The words in angle brackets are in clear in the letter.</p>
+<blockquote>
+<p>&lt;With the good outcome of Portugal&gt; all the talk and schemes that went about here have been broken and undone, that the French would try to attempt some things to divert Your Majesty from those of that kingdom, and nothing is now spoken of but in our favour. For all that, the French still go on sending men to Saluzzo, under colour of wishing to punish Anselmo in case he persists in refusing to give back the strongholds he holds; and from what I understand, with the men now gathered there they may try something if the occasion offers. This [?Signoria] has been warned of it by me, so that it is not careless.</p>
+<p>&lt;The Duke of Parma has sent to this Signoria and to me a gentleman called Count Ybertino Caracciolo&gt; to inform us of the plot that he says Count Claudio de Landi was weaving against his person &hellip; and he has asked this Senate to be content to have him arrested if he puts in here. They have given him hope of it with fair words, and in secret have let the count know that he should not be found in these parts. I answered him, thanking him for the courtesy, and assuring him that Your Majesty would take little pleasure in the count&rsquo;s ill conduct and would be glad to learn that the duke had been delivered from such a danger &hellip; with which the said man went back very content.</p>
+<p>The Duke of Florence has for the last ten days been sending men into Bardi and Compiano, with orders not to receive or let in anyone at all, and much less the said Count Claudio, to whom, as I understand, he has newly lent ten thousand escudos. He is on the way to keeping the said places, because with this sum and the expenses he has had until now they will come to about 48,000 escudos &hellip; It causes concern here that the Grand Duke should set himself in such a position, and it is not without importance for the State of Milan.</p>
+<p>&lt;&hellip; they think of sending a company of infantry to surround [the bandits], in which I do not think they will succeed&gt; in what they intend, since they have food for many months and a safe way out for their villainies. I shall inform Your Majesty of what they go on to do, for it is a matter which, if they do not remedy it in time, could give trouble because of their black factions of Adornos and Fregosos.</p>
+</blockquote>
+<p>The paragraphs wholly in clear speak of the victory in Portugal and the death of the queen, of the galleys gone to Naples, and of the plague. The <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/genova1580/reading.md">full Spanish text</a> and the <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/genova1580/translation.md">full English text</a> are in the repository. The people are given as the letter names them.</p>
+
+<h2 id="key"><span class="num">02</span> How the cipher works</h2>
+<table>
+<thead><tr><th>Part of a sign</th><th>What it adds</th></tr></thead>
+<tbody>
+<tr><td>number or letter</td><td>a consonant or a pair: 24 or t is <i>t</i>, 35 is <i>pr</i></td></tr>
+<tr><td>mark after it</td><td>the vowel: cross <i>a</i>, dot <i>e</i>, loop <i>i</i>, hook <i>o</i>, stroke <i>u</i></td></tr>
+<tr><td>mark above it</td><td>caret <i>n</i>, bar <i>s</i>, breve <i>r</i>, tick <i>l</i></td></tr>
+<tr><td>small 2 above it</td><td>the clerk cancelled the sign</td></tr>
+<tr><td>145 with a cross</td><td><i>V.Md.</i>, Your Majesty</td></tr>
+</tbody>
+</table>
+<p>So 24 with a cross is <i>ta</i>. The table is that of Tomokiyo, after Devos. One value was corrected on the first 15 lines: a lone <i>v</i> is <i>u</i>, not <i>r</i>. The code for <i>V.Md.</i> comes from <a href="idiaquez1577.html">letters of the same embassy in 1577</a>.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>Two AI copyists transcribed the lines without the key, and a third settled their differences on the image. On that copy, untouched, 351 of 389 words come out letter for letter.</li>
+<li>Thirty lines were kept apart for one test. The key gives a value to 494 of 499 signs and scores &minus;2.19 for Spanish. The best of 400 shuffled keys scores &minus;3.10.</li>
+<li>Then 39 signs were corrected on the image, with the sense already known. That brings the count to 382. Most were one figure, 12, taken for 22.</li>
+<li>No person has checked the copy or the reading. An AI reviewer ran the test and the count again, but did not open the scans.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li>The code 88 with a cross above, in &ldquo;this [?Signoria]&rdquo;.</li>
+<li>Six words with a slip or a doubtful sign: <i>desbaratado</i>, <i>porfie</i>, <i>algo</i>, <i>occasion</i>, <i>va</i> and <i>segura</i>.</li>
+</ul>
+<p>The decipherment of the time should settle all of them. The duplicate of the letter, no. 184, was not seen either.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Espa&ntilde;a, Ministerio de Cultura, Archivo General de Simancas, EST,LEG,1413,183, <a href="https://pares.mcu.es/ParesBusquedas20/catalogo/description/3666002" rel="noopener">PARES 3666002</a>. The scans are linked, not shown.</li>
+<li>S. Tomokiyo, <a href="https://cryptiana.web.fc2.com/code/spanish3.htm" rel="noopener">Spanish Ciphers during the Reign of Philip II</a>, for Cp.30.</li>
+<li>Brice Dudout, transcription, reading and translation, <a href="https://github.com/dbourdeau/cyphersolver/pull/3986" rel="noopener">PR #3986</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580">targets/genova1580</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -1,6 +1,6 @@
 # rosas1927: two typed letters of August 1927, one of them to Guillermo Rosas
 
-Status: **read in part**. 74 of 81 cipher words are clean. Only page 1 was seen.
+Status: read in part, open avenues. 74 of 81 cipher words are clean on the first pages. The later pages were opened on 26 December 2026 and are not transcribed.
 
 CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Letters in clear with some words in cipher.
 
@@ -8,8 +8,8 @@ CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Letters in clear with some wo
 
 | Letter | Date | From, to | Clean cipher words | State |
 |---|---|---|---|---|
-| [DCXXI.15.1466.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1466/1/DCXXI.15.1466.1.0001.jpg) | 25 August 1927 | unnamed (page 1 only) -> Pedro Rodriguez, "Mi Querido Chgh" (Jefe) | 35 of 39 | read in part |
-| [DCXXI.15.1471.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1471/1/DCXXI.15.1471.1.0001.jpg) | 30 August 1927 | unnamed (page 1 only) -> Guillermo Rosas, New Orleans (address in cipher) | 39 of 42 | read in part |
+| [DCXXI.15.1466.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1466/1/DCXXI.15.1466.1.0001.jpg) | 25 August 1927 | L. Mario Rio (signature on page 3) -> Pedro Rodriguez, "Mi Querido Chgh" (Jefe) | 35 of 39 | read in part |
+| [DCXXI.15.1471.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1471/1/DCXXI.15.1471.1.0001.jpg) | 30 August 1927 | L. Mario Rio (signature on page 2) -> Guillermo Rosas, New Orleans (address in cipher) | 39 of 42 | read in part |
 
 "Read" needs 0.95 clean words and a passed test, "read in part" 0.80. A word is clean when the key gives it letter for letter; every slip of the typist is a hole. Where a letter gave the key and so has no test, its state rests on the notes of the time.
 
@@ -25,6 +25,10 @@ Applied once to DCXXI.15.1471.1: 0.983 of 298 signs agree with the period notes 
 
 These are short accounts of the cipher words and the clear words next to them. The people named were not looked up; nothing is claimed about them or the events beyond the text.
 
+## Later pages (opened 26 December 2026 by the maintainers' write-up agent, AI)
+- DCXXI.15.1466.1 has [page 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1466/1/DCXXI.15.1466.1.0002.jpg) and [page 3](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1466/1/DCXXI.15.1466.1.0003.jpg), DCXXI.15.1471.1 has [page 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1471/1/DCXXI.15.1471.1.0002.jpg). All have many cipher words, nearly all with the clear typed below or above them. Both letters are signed "L. Mario Rio".
+- Tried with the key, not counted: *nombrado chgh del partido felicista* (the writer says he was named chief of the Felicista party in Yucatán and Campeche), *mi conducto*, *subordinado*. In 1466.1 the typed clear is not always the cipher word: *circulan* and *vigilancia* stand in cipher where the clear has *entran* and *sensura*.
+
 ## Limits
 - Both letters were already known in clear at the time: the words are written over or under the cipher. What is given here is the key and the transcription, not a first reading.
 - DCXXI.15.1466.1 gave the key, so it has no test of its own; its reading rests on the period notes.
@@ -35,12 +39,16 @@ These are short accounts of the cipher words and the clear words next to them. T
 - No person has checked the transcription or the reading. All readers are the same model.
 
 ## Remaining gaps
-- Later pages of both letters - blocker: workable; Only page 1 was seen.
-- Last words of DCXXI.15.1471.1 - blocker: illegible; The last sign of p1.41 is not legible and p1.42 stops at the page end.
+- Later pages of both letters - blocker: workable; opened, not transcribed; the clear of the time stands with nearly every cipher word.
+- Last words of DCXXI.15.1471.1, page 1 - blocker: illegible; The last sign of p1.41 is not legible; p1.42 stops at the page end, and page 2 goes on with *correligionarios*.
+
+## Transcription doubts
+- last sign of p1.41 of DCXXI.15.1471.1 - read: not read; checked: image, decode, transcription (second blind copy); open
+- lower-case l in p1.02 to p1.04 of DCXXI.15.1466.1, the same type as 1 - read: 1; checked: image, decode, transcription (second blind copy); the word asks for L, which is a
 
 ## Escalation
 - [x] siblings: both letters of the group are used
-- [ ] clear-pages: only page 1 of each letter was opened
+- [x] clear-pages: all pages opened on 26 Dec 2026; the clear of the time is typed between the lines
 - [x] known-keys: the keys of the other Félix Díaz targets were compared; none has these signs and values
 - [x] print: this repository, its pull requests and issues: nothing on these shelfmarks. HCPortal and Narváez's book of 2019 were not checked
 - [x] key-rebuild: every sign that occurs has a value

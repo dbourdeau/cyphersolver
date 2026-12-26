@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Griffier Fagel to Cornelis Hop in Paris, September 1724</title>
+<meta name="description" content="Two coded letters and an opinion of the preacher Jacques Saurin on a manuscript about persecuted Protestants. The letter table was solved from the cipher alone; 339 of 359 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">21 17 15 57 12 9 30 54 14<br>J&#x27;ai lu avec</div>
+  <p class="kicker">The Hague &rarr; Paris &middot; numbers for letters, code book for words &middot; September 1724 &middot; key recovered from the ciphertext alone</p>
+  <h1>Griffier Fagel to Cornelis Hop in Paris, September 1724</h1>
+  <p class="sub">A manuscript on the persecution of the French Protestants is passed round in cipher, and a famous preacher says what he thinks of it.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; partial, 339 of 359 cipher words</span></p>
+<dl>
+  <dt>The documents</dt><dd>Two letters of Fran&ccedil;ois Fagel, griffier (secretary) of the States General, to the Dutch ambassador Cornelis Hop, 19 and 28 September 1724, in Dutch. With them an undated opinion in French, signed Saurin.</dd>
+  <dt>Where</dt><dd>Nationaal Archief, The Hague, 1.10.29 (Fagel family), inv. 3796, scans 29 to 36.</dd>
+  <dt>The cipher</dt><dd>Numbers 1 to 168 for letters, with 24 switch numbers that change the alphabet. Other numbers, many with small marks, stand for whole words.</dd>
+  <dt>How it was deciphered</dt><dd>The letter table was solved from Saurin&rsquo;s text alone. The words of the two letters are in a code book made for Hop, kept in the same archive. A short, undated version of the first letter in clear lies with it; for the other two texts none was found.</dd>
+  <dt>What it says</dt><dd>Saurin finds the manuscript solid and learned, and hopes that it will be published.</dd>
+  <dt>Still open</dt><dd>Nineteen words of the opinion and one of the second letter, where the writer took a wrong number.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents: found, transcribed and deciphered (<a href="https://github.com/dbourdeau/cyphersolver/pull/3950" rel="noopener">PR #3950</a>).</dd>
+</dl>
+</div>
+
+<h2 id="letters"><span class="num">01</span> Two short letters</h2>
+<p>On 19 September 1724 Fagel writes that a man called Bada has brought a packet with a memorandum. Mr Chion is away, so Fagel has given it to Mr Saurin. Their opinion will go to Hop &ldquo;in cipher or by way of England&rdquo;.</p>
+<p>On 28 September Chion is home from Zeeland, but with the fever, and could not be told of it. &ldquo;The enclosed contains the considerations of Mr Saurin.&rdquo;</p>
+<p>The folder holds only Fagel&rsquo;s letters to one ambassador, and the opinion names &ldquo;M. le Greffier Fagel&rdquo;. That is how the writer is known; the two letters are not signed outside the cipher.</p>
+
+<h2 id="saurin"><span class="num">02</span> Saurin&rsquo;s opinion</h2>
+<figure data-credit="Nationaal Archief, The Hague, 1.10.29 (Fagel family), inv. 3796, scan 34 (CC0)"><img src="fagel1724_saurin.jpg" width="1100" height="595" alt="Eight lines of small numbers divided by points, beginning 21.17.15.57.12.9.30.54" loading="lazy">
+<figcaption>The first eight lines of the opinion. The page has no clear text at all.</figcaption></figure>
+<figure class="creveal" data-src="reveal/fagel1724.json"></figure>
+<blockquote><p>I have read with attention the manuscript that was communicated to me by the Griffier, Mr Fagel. I found in it great solidity, much learning and much force. It seemed to me very fit to open the eyes of the Nicodemites, and to make known to all Christians the injustices and the cruelties of which the Roman Catholics are capable for the advancement of their religion.</p></blockquote>
+<p>Nicodemites were Protestants who conformed outwardly and hid their belief. Saurin advises on the plan of the work, article by article. One article asks about the edicts that forbid leaving France:</p>
+<blockquote><p>The scruple &hellip; has always gone round in my mind, and has sometimes made the pens fall from my hands when I wanted to work on this subject. It seems to me, however, that since the security continues, it must be attacked, and the rest left to Providence.</p></blockquote>
+<p>Saurin offers a few remarks of their own if the manuscript is published, &ldquo;as I wish it may be&rdquo;.</p>
+<p>This is Jacques Saurin (1677&ndash;1730), minister of the Walloon church at The Hague. The manuscript may be the <i>Lettres &agrave; un protestant fran&ccedil;ois</i> of 1725, which catalogues give to Marc Guitton, chaplain of the Dutch embassy in Paris. That is only an inference: the book was not seen.</p>
+
+<h2 id="method"><span class="num">03</span> How the table was found</h2>
+<p>The kind of cipher was known. Another code of the same office, worked out from letters with clear text (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/keppel1728">keppel1728</a>), has 24 switch numbers, each of which moves the alphabet one step further. That gave the rule, but not one letter of this table.</p>
+<p>The rest came from the numbers of the opinion itself. A computer search tried tables and kept those that looked most like French. Three searches from different starts ended in the same table. A second AI agent wrote its own program and got the same table in 143 of 144 numbers.</p>
+<p>The words of the two letters could then be looked up. The code book, &ldquo;for Mr Hop in France&rdquo;, is inv. 1213 of the same archive.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<table>
+<thead><tr><th>Text</th><th>Words</th><th>Clear text</th></tr></thead>
+<tbody>
+<tr><td>Fagel, 19 September</td><td>50 of 50</td><td>a shortened slip, undated</td></tr>
+<tr><td>Fagel, 28 September</td><td>35 of 36</td><td>none found</td></tr>
+<tr><td>Saurin&rsquo;s opinion</td><td>254 of 273</td><td>none found</td></tr>
+<tr><td><b>Together</b></td><td><b>339 of 359</b></td><td></td></tr>
+</tbody>
+</table>
+<ul>
+<li>The table made from the French text also spells Dutch in the two letters: <i>bada heeft aen my</i>, <i>koortse</i>. The best of 2,000 shuffled tables scores far lower.</li>
+<li>The code book gives the word of the clear slip, or a fuller form of it, in 25 of 25 places.</li>
+<li>At our review an AI agent solved the table again with a program of its own: four starts, the same 144 numbers. It was given the switch numbers and the six blocks.</li>
+<li>Two AI readers copied the pages; of 1,573 groups two differed. Our review compared the first eight lines of the opinion with the scan, and they agree. No person has checked the numbers.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<ul>
+<li>The twenty missing words are slips of the writer: the figures are clear on the page. Most give the letter next to the right one. The table that Hop used, or another copy of the opinion, would settle them. Neither was found.</li>
+<li>Bada is not identified. Chion is probably Jacobus Chion, Walloon minister at The Hague.</li>
+<li>Somebody deciphered the first letter before us: the slip kept with it has the same news in clear, shortened. Who and when is not known.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Nationaal Archief, The Hague, 1.10.29, inv. 3796: <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3796/file/NL-HaNA_1.10.29_3796_0029" rel="noopener">scan 29</a>, <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3796/file/NL-HaNA_1.10.29_3796_0030" rel="noopener">30 (the slip)</a>, <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3796/file/NL-HaNA_1.10.29_3796_0032" rel="noopener">32</a>, <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3796/file/NL-HaNA_1.10.29_3796_0034" rel="noopener">34 to 36</a>. The archive&rsquo;s index gives this number to the letters to Van der Meer in Madrid; it and inv. 3797 are changed round.</li>
+<li>The code book: the same archive, inv. 1213, &ldquo;Voor d&rsquo;hr. Hop in Vranckrijck&rdquo;.</li>
+<li>L. A. van Langeraad, <i>De Nederlandsche ambassade-kapel te Parijs</i> (1893), for Guitton; searched by word, not read through. DECODE was not searched live.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/fagel1724">targets/fagel1724</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

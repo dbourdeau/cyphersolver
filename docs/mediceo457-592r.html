@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A note to Cosimo I, 1557: Carafa, Venice and forty galleys</title>
+<meta name="description" content="A cipher note of January 1557 tells Cosimo I that Cardinal Carafa offers Venice Cervia, Ravenna and Ancona for forty galleys. The key was recovered from the ciphertext, then confirmed by the period key. 168 of 171 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">56^v &nbsp; 73^v &nbsp; 10^2 &nbsp; 63^. &nbsp; 30^c &nbsp; 78^v<br>quaranta galere, forty galleys</div>
+  <p class="kicker">[Rome?] &rarr; Florence &middot; cipher in figures with marks &middot; 30 January 1557 &middot; key recovered, complete</p>
+  <h1>A note to Cosimo I de&rsquo; Medici, 30 January 1557</h1>
+  <p class="sub">An unnamed informant writes of a cardinal&rsquo;s gossip and of what the Pope&rsquo;s nephew offers Venice.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only &middot; complete, 168 of 171 words</span></p>
+<dl>
+  <dt>The document</dt><dd>A note without a name to Cosimo I, dated 30 January 1556, which is 1557 by our calendar. Two blocks of figures, 399 groups, in Italian.</dd>
+  <dt>Where</dt><dd>Archivio di Stato di Firenze, Mediceo del Principato 457, <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=625000&amp;ua=1016" rel="noopener">c. 592r</a>.</dd>
+  <dt>The cipher</dt><dd>Numbers with small marks above or below stand for letters, syllables, words and nulls. 138 different signs occur.</dd>
+  <dt>How it was deciphered</dt><dd>shimakaze-maker fitted a key to the text on 13 December 2026, with the inventory&rsquo;s summary of the letter as a clue.</dd>
+  <dt>The period key</dt><dd>Mark Vladimir Prizmic published the letter separately from 16 December 2026, with the key of the time from a later copy in the same archive. It agrees with 128 of the 134 values found by shimakaze-maker and corrects the rest.</dd>
+  <dt>What it says</dt><dd>Salvestro Aldobrandini is about to fall into disgrace with the Pope. Cardinal Carafa asks Venice for forty galleys and offers three towns.</dd>
+  <dt>Still open</dt><dd>Three words are one digit away from the key. Their sense is plain.</dd>
+  <dt>Credit</dt><dd>shimakaze-maker, with Gemini, OpenAI Codex and ChatGPT: transcription, key and decipherment (<a href="https://github.com/dbourdeau/cyphersolver/issues/2171" rel="noopener">#2171</a>). Andrew Beling, with AI agents: second transcription, comparison of the keys and corrections (<a href="https://github.com/dbourdeau/cyphersolver/issues/3981" rel="noopener">#3981</a>). Mark Vladimir Prizmic: the period key and an edition of his own.</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What the note says</h2>
+<figure class="creveal" data-src="reveal/mediceo457-592r.json"></figure>
+<p>The first block is gossip from a Sunday visit to the Cardinal of Carpi:</p>
+<blockquote><p>On Sunday evening I visited the Cardinal of Carpi, who told me that I should write to you that Your Excellency would soon hear how Messer Salvestro Aldobrandini would take a fall and would find himself in disgrace with the Pope, because his wicked works so deserve; and he tells me that Benevento is his greatest enemy, as one who must have known him.</p></blockquote>
+<p>The second is news. The informant was in the room when someone read out a letter from Venice:</p>
+<blockquote><p>The Ambassador of Portugal read a letter from Venice to the Cardinal of Carpi, and I was present, which said that Cardinal Carafa had asked the Venetians for forty galleys and offered to give Cervia and Ravenna as their security, and Ancona besides, if they would enter this dance.</p></blockquote>
+<p>The &ldquo;dance&rdquo; is the war that Pope Paul IV, Carafa&rsquo;s uncle, was fighting against Spain. A Colonel Lorenzo da Castiglone had come from Ancona and gone back on Monday the 25th, sent by the Pope. The writer takes this as a sign that the offer is real, &ldquo;but the business has gone very secretly&rdquo;.</p>
+<p>A Venetian despatch from Rome of 9 January 1557, printed by Santarelli, also has Carafa offering Ravenna and Cervia. It is cited here from the contributor&rsquo;s notes.</p>
+
+<h2 id="key"><span class="num">02</span> Two routes to the key</h2>
+<p>The archive&rsquo;s inventory says that Bongianni Gianfigliazzi and Giordano Orsini used this cipher, and names the key sheet. shimakaze-maker did not have the sheet. The working key came from the text itself, and it gave 155 of 171 words when its weakest signs are left out, and 114 on its best-graded signs alone.</p>
+<p>Prizmic worked on the same letter with images of the key that the archive had supplied: a nineteenth-century copy titled &ldquo;Cifra Gianfigliazzi Buongiovanni Ambasciatore a Roma&rdquo;. The preprint, now in its second version of 21 December 2026 (<a href="https://doi.org/10.5281/zenodo.25498952" rel="noopener">10.5281/zenodo.25498952</a>), is a second, separately published decipherment. It does not mention the issue in which shimakaze-maker&rsquo;s solution stands.</p>
+<p>The text here follows the period key. It turned <i>Gentiglone</i> into <i>Castiglone</i> and closed several doubtful words.</p>
+
+<h2 id="sure"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The period key gives 168 of 171 words (98.2%) for the signs as written.</li>
+<li>Beling&rsquo;s agent copied the signs again from the scan without seeing the earlier copy: 393 of 399 groups agree. The six others were settled on the shape of the sign.</li>
+<li>Prizmic&rsquo;s own copy agrees with that second copy in 398 of 399 groups.</li>
+<li>No person on our side has checked the signs one by one, and we have not seen the key sheet itself.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><i>Po[r]togallo</i>, <i>ha[ve]va</i> and <i>colo[n]nello</i> each have one sign that is a digit off. The key sheet of the time could show for the first whether the writer or the later copyist slipped.</li>
+<li>Who the informant was is not known.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Archivio di Stato di Firenze, Mediceo del Principato 457, c. 592r, and the inventory, volume VIII, p. 305.</li>
+<li>M. V. Prizmic, preprint, version 2, 21 December 2026, <a href="https://doi.org/10.5281/zenodo.25498952" rel="noopener">10.5281/zenodo.25498952</a>, CC BY 4.0. Version 1 (16 December) was withdrawn by its author because of a misread passage; one key value is taken from it.</li>
+<li>B. Navagero, despatch no. 207, Rome, 9 January 1557, ed. D. Santarelli, pp. 345&ndash;346 (not opened here).</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/mediceo457_592r">targets/mediceo457_592r</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

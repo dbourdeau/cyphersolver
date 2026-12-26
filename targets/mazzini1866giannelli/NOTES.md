@@ -27,7 +27,7 @@ The word that begins interd is given by the key exactly, but its end is cut by "
 
 ## Transcription doubts
 
-- the manuscript was not seen; the signs are those of the edition.
+- none in the print: every group is clear on the page image. The manuscript was not seen; the signs are those of the edition.
 
 ## Remaining gaps
 

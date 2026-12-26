@@ -35,6 +35,10 @@ The contributor's test: a key of 357 words made from mssEC 18 (`work/first_froze
 
 N006 Meigs to Ingalls, 31 December 1864; N014 Rucker to Ingalls, 21 January 1865; N018 Fox to Grant, 25 January; N023 Meigs for Blodgett, 31 January; N027 probably Rucker, 3 February; N030 Halleck to Scott, 5 February; N033 Rucker to Ingalls, 9 February; N079, N081, N083, N085 Rucker to Annapolis, 1 to 4 February. They are about ships, coal, horses and troops for the move of the Twenty-third Corps and Meagher's division. N018 fits the telegrams that Grant and Fox exchanged the same day, which are in print.
 
+## Transcription doubts
+
+- none: the ledger text is the volunteers' transcription, used as published, and it marks no doubtful word in these entries as filed here. Two pages (mssEC 18 item 9950, mssEC 19 item 9175) were compared with the images by the maintainers' AI agent and agree; the other pages were not compared.
+
 ## Remaining gaps
 
 - **The unread words of the 11 telegrams without a printed copy (20 words)** (blocker: no-key-material). jargon, Watkins (N006); Nabot (N018); muss (N027); distress (N030); Alfred, giles, harewal, insanitys, "send lithographs and mahomet" (N033); "regents influence milliner", barter (N081); Storm (N083); oblige, Glocis (N085). The book is not known to survive.

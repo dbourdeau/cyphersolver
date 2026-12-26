@@ -91,6 +91,12 @@ The five words with the sign for m or q: *que* (sheet 1, twice; sheet 3, twice) 
 
 These eleven are not counted. *Faser* rests on a sign that occurs once (a W with a bar, S1.04), and its value f comes from the decipherment alone.
 
+The same in the house form; the image checks are the contributor's, the review did not open the images:
+
+- the small T with a curl - read: m (seven places; the sense wants q in five); checked: image, decode, transcription (the contributor's two copies); two of the m signs cannot be told from q
+- one sign in *convem* (S2.04) - read: none, under a smudge; checked: image, decode, transcription (the contributor's two copies); the decipherment gives n
+- the five slips in the table - read: as the signs stand; checked: image, decode, transcription (the contributor's two copies)
+
 ## Who read it before
 
 Brice Dudout listed this item (E/003326) and the decipherments E/003322 and E/003325 as key material in issue #3966 on 25 December 2026, before this folder was posted; he had not located the enciphered originals and did not transcribe or read them. We had found the letter separately the same day.

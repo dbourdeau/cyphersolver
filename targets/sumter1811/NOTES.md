@@ -43,7 +43,7 @@ So the sentence goes on: "of [their] agent Saratea, some [...]". Manuel de Sarra
 
 ## Transcription doubts
 
-- 0203R.a 871 and 0204L.21 686 - read: 871, 686; checked: decode; one figure is written over in each.
+- 0203R.a 871 and 0204L.21 686 - read: 871, 686; checked: image, decode; one figure is written over in each (enlarged by the maintainers' AI agent, 26 Dec 2026: the last figure of 871 is overwritten and not clear by itself, "hope" fits; 686 stands).
 - 0204L.21 1[1..] - read: cut; checked: image, decode; the end of "justify".
 
 ## Remaining gaps
