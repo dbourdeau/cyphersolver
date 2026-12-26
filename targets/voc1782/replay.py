@@ -1,4 +1,4 @@
-"""VOC Secret Committee wartime cipher letters, January-March 1782 (NL-HaNA 1.04.02 inv. 4537; 1749 key in inv. 4532).
+"""VOC Secret Committee wartime cipher letters (January-March 1782, inv. 4537) and recognition signal (9 September 1756, inv. 4532) in the 1749 key (inv. 4532).
 Run via: python docs/_replay.py voc1782 --check"""
 import csv
 import re
@@ -61,7 +61,7 @@ def mechanical():
                     n = m.group(1)
                     units.append((n, table.get(n)))
                 elif re.match(r"^[a-zA-Z]+\.$", tok):
-                    # Reverse letter-as-numeral token (c. misread for l.=17 on 1782-01-25 s251.L05);
+                    # Reverse letter-as-numeral tokens (c. misread for l.=17 on 1782-01-25 s251.L05; i., k., o., s., v., ij. in 1756-09-09);
                     # digits fold to empty in docs/_replay.py, so emit empty string to keep alignment exact.
                     units.append((tok, ""))
                 else:
