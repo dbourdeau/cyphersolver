@@ -2,8 +2,8 @@
 
 Part of `larrey1748`; the code, the book and the 28 letters are in [`../NOTES.md`](../NOTES.md).
 
-**The text was already known:** the States General kept a clear copy in their secret register. **With the values of the code book at hand, 173 of the 232 cipher words are read (0.746).**
-Another 56 words wait for 46 numbers whose values in the book are not in this folder. In the last 3 the numbers, as written, give something else.
+**The text was already known:** the States General kept a clear copy in their secret register. **With the code book of the time, 229 of the 232 cipher words are read (0.987).**
+In the other 3 the numbers, as written, give something else.
 
 **The resolution.** Marselis and De Larrey were in Paris for the Dutch Republic, negotiating with France about renewing the commercial treaty and tariff of 1739. The resolution
 tells them, in the part before the cipher, to ask the French court for a final answer. The part in cipher says what the Republic will do if their representations fail:
@@ -22,21 +22,13 @@ The cover of the cipher (scan 28 left) has a summary of the time, with the tax o
 
 ## The count with the code book
 
-`resolution.py` uses the rules of `../count.py`. The values come from the book only: `../key.tsv` (Andrew Beling, #4221) and six more that `../NOTES.md` quotes from the book (`book_quoted.tsv`).
+`resolution.py` uses the rules of `../count.py`. The values come from the book only: `../key.tsv` (Andrew Beling, #4221), and 52 numbers that the 28 letters do not use, read from the scans of the book for this text (`book_looked_up.tsv`, with the scan of each).
 
 | | words |
 |---|---|
-| given by the book | 173 of 232 (0.746) |
-| with at least one number still to be looked up | 56 |
+| given by the book | 229 of 232 (0.987) |
 | the book gives something else | 3 |
-| best of 500 shuffled books | 8 |
-
-- **What is missing is a look-up, not a reading.** 46 different numbers (60 places) occur in none of the 28 letters, so they are not in `../key.tsv`. The scans of the book were not opened for this folder.
-  The numbers are marked "to look up" in `compare.tsv`: 28 stand for words (book scans 3 to 13, and 14, 15 and 23 to 25 for titles and countries), 18 for letters of table 673 (book scan 17 right).
-- **What to expect.** #4221 compared all 283 values of the rebuilt key with the book and lists 13 that differ in substance. None of the 46 is among them. If that holds, the count becomes 229 of 232 (0.987).
-  This figure is an expectation, not a measurement, and it is not used anywhere as the read share.
-- **A partial check that needs no scan.** All 28 word numbers fall where the order of the book wants them: '106 *guldens* between '104 *grootste* and '107 *gunste*, 881 *extract* between 880 *expressie* and 883 *extraordinaris*.
-  The 18 letters have no order, so nothing can be said about them this way.
+| best of 500 shuffled books | 10 |
 
 **The three words that the numbers do not give:**
 
@@ -48,16 +40,25 @@ The cover of the cipher (scan 28 left) has a summary of the time, with the tax o
 
 All three were looked at again on the image: no mark above 498, and 142 is plain.
 
+**The values of #4221 checked on the scans.** The reader had seen `key.tsv` before, so this check is not blind. Scans 3 to 13, 17, 23 and 24 of the book, 5000 pixels wide:
+
+| compared with `../key.tsv` | entries | errors in `key.tsv` |
+|---|---|---|
+| letter table 673, all the numbers that `key.tsv` has | 191 | 0 |
+| words used in this resolution | 107 | 0 |
+| other words, drawn at random | 40 | 0 |
+
+One of the 40 was first read here as *February*; enlarged, the book has *Februarij*, as in `key.tsv`.
+
 ## The rebuilt key against the book
 
 Before the book was known to us, 283 numbers had been given a value from the cipher and the clear copy alone (`rebuilt_key/`, first sent as `larrey1749` in #4174). `compare.tsv` sets each beside the book:
 
 | | numbers |
 |---|---|
-| the same, apart from capitals and y/ij | 204 |
-| other spelling or ending (*worden*, book *werden*; *sulx*, *Sulks*) | 20 |
+| the same, apart from capitals and y/ij | 240 |
+| other spelling, ending or abbreviation (*worden*, book *werden*; *guldens*, *gulden*) | 30 |
 | different | 13 |
-| to look up | 46 |
 
 The 13 that differ:
 
@@ -70,10 +71,10 @@ The 13 that differ:
 | 80 | *en* | *ende* | |
 | 233 | *o* | *e* | *werd*, not *word* |
 | 142 | *en* | *aa* | a slip in the cipher, see above; the rebuilt key had hidden it |
-| 256 | *aan het* | *aen* | the clear copy has *aan het*; the *het* is not in this number |
+| 256 | *aan het* | *aen* | the *het* belongs to the next number: =427 is *het Hof van Vrankrijk*, not *Hof van Vrankryk* |
 | 498 | *met* | *capaciteit* | a slip in the cipher, see above; suspected then, because it broke the alphabet |
 | '163 | *Heere* | *de Heer* | |
-| ^491 | *tot* | *tot de* | *tot de prompte*, as in the clear copy |
+| ^491 | *tot* | *tot de* | *tot de promte*; the clear copy too has the *de* |
 | =310 | *Prince van Orange* | *Prins van Orange en Nassau* | the clear copy has the longer form |
 | =314 | *Admiraal Generaal* | *als Admirael Generael* | the same |
 
@@ -100,14 +101,14 @@ The doubtful numbers are in `../NOTES.md` under Transcription doubts.
 ## Who did what
 
 - The clerks of the States General: the clear copy, 1749.
-- Andrew Beling (#4221), with AI agents: found and copied the code book, and compared the rebuilt key with it.
-- Brice Dudout (#4174), with Claude agents: found the resolution and its clear copy, transcription, rebuilt key, and the count with the book.
+- Andrew Beling (#4221), with AI agents: found the code book, copied the values in `../key.tsv`, and compared the rebuilt key with the book.
+- Brice Dudout (#4174), with Claude agents: found the resolution and its clear copy, transcription, rebuilt key, the 52 further values of the book, and the count with it.
 
 No image is included; the scans are open on the site of the Nationaal Archief. DECODE and printed editions were not searched for this resolution.
 
 ## Files
 
 - `1749oct06_*`: transcription, decryption (unedited output), words, reading, translation, clear copy.
-- `resolution.py` (`--check`), `book_quoted.tsv`, `compare.tsv`.
+- `resolution.py` (`--check`), `book_looked_up.tsv`, `compare.tsv`.
 - `rebuilt_key/`: `key.tsv`, `key_frozen_before_test.tsv` (the first table), `words.tsv`, `transcription.txt`, `count.py` and `verification/` (protocol, hashes, the output of the one run, and `score.py`, which repeats it).
   In the hash lists `key_train.tsv` is `key_frozen_before_test.tsv`, byte for byte; the other names are working files that are not included.

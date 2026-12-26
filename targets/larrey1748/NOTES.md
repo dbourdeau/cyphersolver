@@ -40,7 +40,7 @@ The code book survives (Nationaal Archief 1.10.29 inv. 1241), and all the readin
 | **all 28** | **7503** | **4295 of 4370 (0.983)** | |
 
 **A 29th text, counted apart.** The States General sent Marselis and De Larrey a resolution in the same code on 6 October 1749. It is in [`resolution_1749oct06/`](resolution_1749oct06/NOTES.md) (Brice Dudout, #4174).
-The values at hand give 173 of its 232 cipher words (0.746); 56 more wait for 46 numbers that have to be looked up in the book. Its text is known from a clear copy of the time. The figures for "all 28" on this page do not include it.
+The book gives 229 of its 232 cipher words (0.987). Its text is known from a clear copy of the time. The figures for "all 28" on this page do not include it.
 
 **The letter of 4 and 5 March 1750.** Russia was threatening Sweden, and a new war in the North seemed near. At Versailles the Swedish envoy, Baron Scheffer, took De Larrey aside. He defended his court, read him the papers exchanged with the Russian envoy Panin, and named a way out:
 Sweden would give the strongest assurance that she would neither disturb the peace nor change her form of government, France and Russia's allies would guarantee it, Russia would declare herself satisfied, and the troops would leave Finland. De Larrey believed that the French ministers knew of this talk.
@@ -87,7 +87,7 @@ The scans of the book are open on the archive's site. `key.tsv` has **only the 1
 **A key rebuilt without the book.** Before inv. 1241 was known to him, Brice Dudout rebuilt 283 values of this code from one resolution of the States General of 6 October 1749 and its clear copy (#4174, first sent as `larrey1749`). It is now in `resolution_1749oct06/`.
 Inv. 1241 is the book of that code. We compared the two, and the rebuilt key stands up very well: 248 of its 283 values are the book's own, about 22 more differ only in spelling or ending, and 13 differ:
 7 is *den* (there *d*), 12 *oo* (*o*), 35 *ee* (*e*), 80 *ende* (*en*), 142 *aa* (*en*), 177 *t* (*en*), 233 *e* (*o*), 256 *aen* (*aan het*), ^491 *tot de* (*tot*), '163 *de Heer* (*Heere*), =310 *Prins van Orange en Nassau* and =314 *als Admirael Generael* (both narrower there), and 498 *capaciteit*
-(there *met*, which is '498: the stroke was forgotten, as that entry suspected). Its unexplained 673 is the sign for letter table 673. `resolution_1749oct06/compare.tsv` has the comparison number by number, as far as the values are in this folder; 46 are marked "to look up".
+(there *met*, which is '498: the stroke was forgotten, as that entry suspected). Its unexplained 673 is the sign for letter table 673. `resolution_1749oct06/compare.tsv` has the comparison number by number.
 
 ## What was happening
 
@@ -229,6 +229,7 @@ Nationaal Archief, The Hague, 1.10.29 (Fagel papers): [inv. 3983](https://www.na
 - Two readers who had not built this folder compared the words in clear, the clear copies and the translations of all 28 with the images. What they found is corrected here: *independentie van Sweeden* (independence of Sweden) had been split into "in dependentie", which turned the sense round; a number of 27 April 1750 is '57s *gevoelens*, not '575; and eight places in the translations and four in the clear copies were mended.
 - Another compared 200 entries of `key.tsv`, drawn at random, with the book (no error), and made the count again with a separate program (same totals, before the change to 422).
 - `decode.py --check`, `count.py --check` and `python docs/_replay.py larrey1748 --check` pass.
+- For the resolution of 6 October 1749, 338 entries of `key.tsv` were compared with the scans of the book (the 191 of letter table 673 and 147 words): no error. The reader was a Claude agent of Brice Dudout and had seen `key.tsv` before.
 - No person has checked the transcription or the readings.
 
 ## Remaining gaps
@@ -237,8 +238,7 @@ Nationaal Archief, The Hague, 1.10.29 (Fagel papers): [inv. 3983](https://www.na
 - 5 words in the washed first lines of the same letter, where the number stands without a mark (*vijfde*, *te*, *vreede*, *Muscovien*, *het*) - blocker: illegible; whether the marks were washed off or never written cannot be seen on the scan
 - a clear copy of that letter - blocker: needs-physical-access; the papers where it could still lie are not scanned: De Larrey's own drafts for 1746 to 1755 (1.01.50 inv. 1955), the Paris legation (1.02.14 inv. 6, 17 and 37), 1.10.29 inv. 1369 and 1549, and the letters to the Prince in the Royal House Archive
 - 58 words with a slip of the writer, 16 of them in the letter of 13 March 1749 - blocker: open-codes; the numbers are plain on the images and the book is legible there, so what was meant can only be taken from the clear copy
-- 56 words of the resolution of 6 October 1749 - blocker: not-attempted; they need 46 numbers of the book that no letter here uses (`resolution_1749oct06/compare.tsv`, "to look up"). The book is open on the archive's site
-- 3 words of the same resolution where the numbers give something else (498 *capaciteit* for '498 *met*, *gebande*, *wijnaa*) - blocker: open-codes; the numbers are plain on the image
+- 3 words of the resolution of 6 October 1749 where the numbers give something else (498 *capaciteit* for '498 *met*, *gebande*, *wijnaa*) - blocker: open-codes; the numbers are plain on the image
 
 ## Escalation
 
@@ -265,7 +265,7 @@ In the resolution of 6 October 1749 (inv. 4410; settled on images 5000 pixels wi
 - 84 (28R.11, 9th) - read: 84; checked: image, decode, transcription (the first two copies had 34; *wijnen* needs *en*)
 - ^527 (28R.19, 9th) - read: ^527; checked: image, decode, transcription (or ^547 *veel*; *van*)
 - '814 (28R.23, 8th) - read: '814; checked: image, decode, transcription (or '214 *hooge*; *ordres*)
-- 156 (28R.27, 1st) - read: 156; checked: image, decode, transcription (or 186; both are *n* in the rebuilt key)
+- 156 (28R.27, 1st) - read: 156; checked: image, decode, transcription (or 186; both are *n*)
 - ^778 (28R.27, 6th) - read: ^778; checked: image, decode, transcription (or ^776; *voornoemde*)
 - '675 (29L.01, 8th) - read: '675; checked: image, decode, transcription (or '679; *om*)
 - 796 (28R.05, 10th) - read: 796; checked: image, decode, transcription (a faint trace left of the 7, not a mark; *eerlang*)

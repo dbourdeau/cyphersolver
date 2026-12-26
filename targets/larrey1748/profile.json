@@ -250,7 +250,7 @@
   },
   {
    "id": "larrey-1749oct06",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4410, scans 28 right and 29 left",
    "date": "6 Oct 1749",
    "year": 1749,
@@ -1155,8 +1155,8 @@
    "technique": [
     "key matching"
    ],
-   "what": "Brice Dudout, with Claude agents: the same resolution decoded again with the values of the book that are in this folder: 173 of 232 words (best of 500 shuffled books: 8). 46 numbers still have to be looked up in the book; 3 words are not given by the numbers as written. The rebuilt key against the book: 204 the same, 20 other spelling or ending, 13 different, 46 to look up (resolution_1749oct06/compare.tsv).",
-   "result": "partial"
+   "what": "Brice Dudout, with Claude agents: the same resolution decoded with the code book: 229 of 232 words (best of 500 shuffled books: 10); 3 words are not given by the numbers as written. 52 values that key.tsv does not have were read from the scans of the book (resolution_1749oct06/book_looked_up.tsv). The rebuilt key against the book: 240 the same, 30 other spelling, ending or abbreviation, 13 different (compare.tsv). 338 entries of key.tsv compared with the scans, not blind: no error.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1189,7 +1189,7 @@
   "fraction_read": 0.983,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 4295 of 4370 cipher words in 28 letters, with the values of the surviving code book and the figures as written; 4226 (0.967) with every sign plain on the image. The letter of 4 and 5 March 1750: 695 of 714 (0.973); the lowest is 13 March 1749, 206 of 222 (0.928). The resolution of 6 October 1749 is not in these figures: 173 of 232 (0.746), with 46 numbers still to be looked up in the book.",
+  "fraction_read_source": "count.py: 4295 of 4370 cipher words in 28 letters, with the values of the surviving code book and the figures as written; 4226 (0.967) with every sign plain on the image. The letter of 4 and 5 March 1750: 695 of 714 (0.973); the lowest is 13 March 1749, 206 of 222 (0.928). The resolution of 6 October 1749 is not in these figures: 229 of 232 (0.987; resolution_1749oct06/resolution.py).",
   "codes_open": {
    "open": 0,
    "total": 1730,
@@ -1274,19 +1274,14 @@
     "detail": "The numbers are plain on the images and the book is legible there; what was meant is known only from the clear copy. All are in slips.tsv."
    },
    {
-    "item": "56 words of the resolution of 6 October 1749",
-    "blocker": "not-attempted",
-    "detail": "They need 46 numbers of the book that none of the 28 letters uses. The scans of the book are open; they were not opened for this text. List: resolution_1749oct06/compare.tsv."
-   },
-   {
-    "item": "3 words of the same resolution (met, gebrande, wijnen)",
+    "item": "3 words of the resolution of 6 October 1749 (met, gebrande, wijnen)",
     "blocker": "open-codes",
     "detail": "The numbers are plain on the image and give something else: 498 capaciteit, gebande, wijnaa."
    }
   ],
   "key_file": [
    "key.tsv",
-   "resolution_1749oct06/book_quoted.tsv"
+   "resolution_1749oct06/book_looked_up.tsv"
   ],
   "texts": [
    {
@@ -1424,13 +1419,13 @@
     "contemporary": "resolution_1749oct06/1749oct06_clear_copy.txt",
     "translation": "resolution_1749oct06/1749oct06_translation.md",
     "language": "nl",
-    "state": "read in part",
-    "read_share": 0.746,
+    "state": "read",
+    "read_share": 0.987,
     "cipher_words": 232,
-    "holes": 59,
+    "holes": 3,
     "cipher_markup": "⟦⟧",
     "summary": "If the French court does not give way, French wine and brandy will pay 100 guilders a cask; the Prince of Orange is to have the orders ready, and the envoys may use this only in the utmost necessity.",
-    "note": "Already in clear in the secret register of the time. 173 of 232 cipher words come from the values of the code book at hand; 56 of the 59 words in brackets wait for a number to be looked up in the book. Not in the figures for the 28 letters."
+    "note": "Already in clear in the secret register of the time. Read here with the surviving code book: 229 of 232 cipher words; the three words in brackets are from the clear copy. Not in the figures for the 28 letters."
    },
    {
     "doc": "larrey-1749nov09",
