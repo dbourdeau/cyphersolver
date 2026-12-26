@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "target": "sanluis1879",
+ "title": "The Government of San Luis Potosí to the jefe político of Matehuala, 30 April 1879: draft telegram in part cipher on the kidnapper Santiago Luna",
+ "documents": [
+  {
+   "id": "1879-04-30",
+   "read": "read",
+   "shelfmark": "FamilySearch, film \"Varios: San Luis Potosí. Miscellaneous Records 1879\", image 833 of 964, ark:/61903/3:1:3QS7-L9J7-33BC; Archivo Histórico del Estado de San Luis Potosí, Varios, vol. 24",
+   "date": "30 Apr 1879",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Government of San Luis Potosí -> jefe político of Matehuala",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Matehuala"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "No decipherment was found. A telegram in clear from the Governor of Zacatecas, 29 April 1879 (images 831-832 of the same film), gives the substance in other words."
+   },
+   "length": {
+    "tokens": 88,
+    "distinct": 36,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9J7-33BC",
+    "image_quality": "fair",
+    "notes": "Transcribed by an AI agent from screen views of the film; a second AI agent transcribed the numbers from enlarged crops before opening the first version: 88 of 88 agree. 82 have one possible shape on the image, six are doubtful (NOTES.md, Transcription doubts). No person has checked it. The film is shown to signed-in users; no image is copied here."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers 10-99, one letter each, in a table of three alphabetical rows: tens 1, 3, 5 = a-j; tens 2, 4, 6 = k l ll m n ñ o p q r; tens 7, 8, 9 = s t u v x y z from the second column. The units digit gives the column, in the order 5 7 4 3 1 2 0 9 8 6. Names and telling words in cipher, the rest in clear. 36 numbers occur in the telegram; 45 more are inferred from the table.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment on or beside the draft (images 830-836) and nothing in this repository (main 8c3eb5033e1, catalogue, leads, issues, open pull requests, 26 Dec 2026). The clear Zacatecas telegram of 29 April on images 831-832 gives the substance; it was opened after the key and reading were frozen. DECODE, HCPortal and Cryptiana were not searched."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "crib",
+  "human_role": "Andrew Beling set the task and the rules. AI agents found the paper, transcribed it, recovered the key, tested it and wrote the folder. No person has checked the images or the reading.",
+  "tools": [
+   "targets/sanluis1879/decode.py",
+   "targets/sanluis1879/verification/table_test.py",
+   "targets/sanluis1879/verification/table_search.py",
+   "targets/sanluis1879/verification/sibling_test.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "88 numbers from the image; a second transcription by another agent before comparison: 88 of 88 agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "aprehensión from its place in the clear sentence, then Zacatecas; Luna and Santiago Luna from the clear letter visible below the sheet (image 835); the other words from these.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Transcription, key and reading hashed before images 831, 832, 835 and 836 were opened (the order rests on our own record). Image 831 has Jaquis, Santiago Luna and niño Noriega in clear.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "After the key was made: all 36 values fit one table of three straight alphabets; 0 of 200,000 random deals of the same letters fit any such table. A search for such a table on the numbers alone ends on the same key, 88 of 88 letters; best of 30 shuffles -3.302 against -2.547.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The full table put to 13 other Mexican folders of 1871-1886 (5,614 numbers): it deciphers none.",
+   "result": "ruled out"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 88 tokens, 36 types, es-modern order 4: reading -2.547 per letter; random keys -6.903 (z 5.5); key annealed onto shuffled ciphertext best -2.513 (mean -2.684, z 0.9); annealer on the real text -2.34. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-26", "model": "es-modern", "file": "validation.tsv", "tokens": 88, "types": 36, "tokens_per_type": 2.44, "score": -2.547, "nulls": {"random keys": {"n": 200, "mean": -6.903, "sd": 0.786, "max": -4.572, "z": 5.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.684, "sd": 0.155, "max": -2.513, "z": 0.9, "p": 0.2857}}, "power": -2.34, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.547; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.34"}, 
+  "class": "read",
+  "verification": ["historical consistency", "independent verification"],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "recovered",
+  "method_basis": "The clear words of the draft gave aprehensión and Zacatecas; the clear letter of the same day visible below it gave Luna and Santiago Luna; the rest followed.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "first_break": true,
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: found the telegram, transcription, key, tests, reading, translation and history.",
+    "date": "2026-12-26"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The 45 numbers of the table that the telegram does not use, and the use of the nine empty places",
+    "blocker": "no-key-material",
+    "detail": "The key sheet posted to Matehuala on 30 April 1879, or another message in this key, would settle them. No word of this telegram depends on them."
+   }
+  ],
+  "notes": "16 of 16 cipher words. From the image alone 11 of 16: six numbers in the other five words are doubtful on the image and settled by the key and the sentence.",
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "decode.py on transcription.txt with key.tsv: 88 of 88 numbers, 16 of 16 cipher words.",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "1879-04-30",
+    "label": "30 April 1879: Santiago Luna is at Jaquis; arrest him discreetly",
+    "transcription": "transcription.txt",
+    "decryption": "texts/decryption.txt",
+    "reading": "texts/reading.md",
+    "translation": "texts/translation.md",
+    "language": "es",
+    "cipher_markup": "⟦⟧",
+    "summary": "The Governor of Zacatecas has word that the kidnapper Santiago Luna is at Jaquis; the Noriega boy will be eight or nine and his family is going to look for him; arrest Luna discreetly and report often.",
+    "cipher_words": 16,
+    "holes": 0,
+    "read_share": 1.0
+   }
+  ]
+ }
+}
