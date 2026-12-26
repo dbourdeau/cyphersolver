@@ -1,0 +1,13 @@
+# Job D (2026-12-24 17:43 EST): values fixed by elimination, i.e. the only unknown number in a decipherment row whose other numbers
+# are fixed elsewhere (s or l). Proposed by the competitions session and checked here row by row (resolve.py, and by hand for 653, 1088, 356, 540).
+# number	value	row(s)	the fixed parts
+1238	sen	1807:17 'sentir' = 1238 1124; no4:146 'sentit' = 1238 1192	1124 = tir (no4 l); 1192 = ti (A l, B s, No 7 l)
+1274	veill	no4:314 'veiller' = 1274 266	266 = er (A l, No 7 s)
+653	jusqu'	no4:236-238 'terme jusqu'au' = 1191 653 280	1191 = terme (A l, No 4 s); 280 = au (No 4 s). Row 236 had wrapped 653 into 'terme'.
+1110	som	no7:227 'somme' = 1110 604	604 = me (A s; also mé)
+1088	résult	no4:21 'résultat ultérieur' = 1088 349 1133	349 = at (A s, B s); 'at' occurs once in the word, so 1088 = résult and 1133 = ultérieur
+1133	ultérieur	(same row)	(not in No 3)
+1023	ront	no4:373 'seront' = 1236 1023	1236 = se (A l, A s, B s; also sse, sé, sei)
+1170	secrét	no4:212 and no7:134 'Secrétaire' = 1170 203	203 = aire (A l)
+356	Bade	no4:96 'Louis de Bade que' = 174 356 867	174 = de (No 4 s); 867 = que (1807, No 7, A, B). A name, from a Karlsruhe letter
+540	mission	A:77-78 'la permission que' = 1056 540	1056 = per (A s/l)

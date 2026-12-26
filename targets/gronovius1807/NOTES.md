@@ -59,6 +59,12 @@ The decipherments behind class D, all French, with the marks used in `key.tsv`:
 The figure after `@` in the evidence column is a row of Team CIARA's working table, which is not here. Team CIARA tested the T class on Stuttgart letter A:
 a blind reader filled 90 gaps without the decipherment and had 31 of 31 T words right.
 
+`siblings/` holds the five deciphered letters behind class D: Team CIARA's transcriptions of their numbers and of the
+ministry's decipherments, the group-by-group alignments, in which the figure after `@` names a row (the index of its first
+group), and `d-values.tsv`, which gives every place of each class-D number (for #3738, 25 Dec 2026; CC BY 4.0; not checked
+by a person). For No 4, No 7, A and B the scans in the "code" column above are those of the decipherments;
+`siblings/README.md` gives the scans of the numbers.
+
 This is not the code of the Dutch legation at Munich (`hogendorp1808`), of Van Spaen (`spaen1808`) or of Vienna.
 
 ## What supports the reading
@@ -73,7 +79,9 @@ This is not the code of the Dutch legation at Munich (`hogendorp1808`), of Van S
 
 - The printed decipherment follows from the printed key for all 838 text groups, and all counts above were made again from `key.tsv` and `words.tsv`.
 - Scan 118 left, ten lines of No 26 (lines 9-18, 100 groups) were compared by eye with the archive's scan: all agree.
-- Not checked: the other scans, and the five deciphered letters behind the key, which are not in the issue.
+- Not checked: the other scans, and most of the five deciphered letters behind the key (`siblings/`, PR #4098). Of the letter of
+  30 July 1807 (inv. 272), six lines of numbers on scan 26 right and passages of the decipherment on scan 28 right were
+  compared with the scan on 26 Dec 2026: they agree.
 - No person has checked the reading.
 
 ## Transcription doubts
