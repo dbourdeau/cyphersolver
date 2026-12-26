@@ -503,6 +503,9 @@
   "diaz1911": {
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298, PRs #3591 and #3712)."
   },
+  "malbran1741": {
+   "skip": "Not a DECODE record: CADN, 1AE/164, views 5–6; the text is the decipherment of the time. Key and transcription by Brice Dudout (PR #4186)."
+  },
   "r5457": {
    "writeup": "https://cyphersolver.com/r5457.html",
    "key": {
@@ -655,6 +658,10 @@
    "skip": "Not on DECODE (CEHM-Carso, Mexico): a public search found no record for Limantour, Reyes or CDLIV, so there is no record to edit.",
    "consent": "Brice Dudout agreed on 23 December 2026 (issue #3450) that transcriptions, keys and readings of their own may go to DECODE; no images",
    "hold": "HOLD for the three telegrams of 1906 (2a.1906.3.98, .99, .101): do not send until the contributor agrees (tox5tox5, issue #3445)."
+  },
+  "eckertno9": {
+   "skip": "Not a DECODE item: Huntington Library ledgers. HOLD: do not send until the contributor agrees (Joshua Farrow, issues #4096, #4103 and #4104).",
+   "writeup": "https://cyphersolver.com/eckertno9.html"
   },
   "evora1913": {
    "writeup": "https://cyphersolver.com/evora1913.html",
@@ -1179,6 +1186,10 @@
     }
    ]
   },
+  "gaddi1482": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Vincent Johansson, OrjanLax345, issue #4245).",
+   "writeup": "https://cyphersolver.com/gaddi1482.html"
+  },
   "delvezzo1539": {
    "writeup": null,
    "hold": "DO NOT SEND: the contributor (Yassin En Naimi, issue #3013) wrote on 22 Dec 2026 that the transcriptions, keys and readings went to DECODE directly.",
@@ -1300,14 +1311,14 @@
    "hold": "HOLD: contributed work (Brice Dudout, PR #753; Jakub Frąckiewicz, PR #2986) not cleared for DECODE. Do not send the transcriptions or decodes until the contributor agrees; metadata corrections may go."
   },
   "bianco1466": {
-   "writeup": null,
-   "skip": "The letter, BnF italien 1591 f. 348 (catalogue 1321), is not a DECODE record. Its key sheet, Cremona, Biblioteca Statale, ms. Albertoni 97 f. 150v ('Zifra cum Johanne Blanco ducali cancellario', 31 Aug 1465), is in R2853/R10067: a note that it reads this letter in part can go there once the letter is read. Decoded, not read.",
-   "hold": "HOLD: contributed work (Andrew Beling; Jakub Frąckiewicz, PR #2992) not cleared for DECODE. Do not send the transcription, key or decode until the contributor agrees; metadata corrections may go."
+   "skip": "The letter, BnF italien 1591 f. 348 (catalogue 1321), is not a DECODE record. Its key sheet, Cremona, Biblioteca Statale, ms. Albertoni 97 f. 150v ('Zifra cum Johanne Blanco ducali cancellario', 31 Aug 1465), is in R2853/R10067: a note that it reads this letter (252 of 254 words, issue #4046) can go there.",
+   "hold": "HOLD: contributed work (Andrew Beling; Jakub Frąckiewicz, PR #2992; Davide Caniatti, issue #4046, CC BY 4.0) not cleared for DECODE. Do not send the transcription, key or decode until the contributors agree; metadata corrections may go.",
+   "writeup": "https://cyphersolver.com/bianco1466.html"
   },
   "trezzo1464": {
-   "writeup": null,
-   "skip": "The letters, BnF italien 1590 ff. 283r-284r and 392 (catalogue 1320), are not DECODE records. Their key sheet, Cremona, Biblioteca Statale, ms. Albertoni 97 f. 101v ('Zifra novissima cum Antonio de Trezo', 26 Aug 1460), is DECODE R9981: a note that it matches these letters of 1464 can go there. Decoded, not read.",
-   "hold": "HOLD: contributed work (Arya Sanketbhai Patel, Brice Dudout, Andrew Beling; Jakub Frąckiewicz, PR #2993) not cleared for DECODE. Do not send the transcriptions, key or decode until the contributor agrees; metadata corrections may go."
+   "skip": "The letters, BnF italien 1590 ff. 283r-284r and 392 (catalogue 1320), are not DECODE records. Their key sheet, Cremona, Biblioteca Statale, ms. Albertoni 97 f. 101v ('Zifra novissima cum Antonio de Trezo', 26 Aug 1460), is DECODE R9981: a note that it matches these letters of 1464 can go there. f. 392 is read in part, 136 of 150 words (issue #4041).",
+   "hold": "HOLD: contributed work (Davide Caniatti, issue #4041, CC BY 4.0; Arya Sanketbhai Patel, Brice Dudout, Andrew Beling; Jakub Frąckiewicz, PR #2993) not cleared for DECODE. Do not send the transcriptions, key or decode until the contributors agree; metadata corrections may go.",
+   "writeup": "https://cyphersolver.com/trezzo1464.html"
   },
   "meyerfeldt1713": {
    "writeup": null,
@@ -2351,7 +2362,7 @@
     "R785": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Deciphered by George Lasry (key 'TNA SP 106' and interlinear plaintext on this record, 23 Oct 2020); his key reproduces his plaintext group for group (checked 14 Oct 2026). Open: three-digit name codes and the low figures 16, 30, 39, 49, 59, 77, 78, 79, which fall between words. The record note ('Undecrypted', 'dating, Hanoverian, based on the handwriting alone') is out of date: Lasry dates the run from its content to 1 Sept 1645. Same key: R752, R754, R788 (ff. 218, 220-221), R790, R923; R787, R924, R929 are in other keys.",
+     "note": "Deciphered by George Lasry (key 'TNA SP 106' and interlinear plaintext on this record, 23 Oct 2020); his key reproduces his plaintext group for group (checked 14 Oct 2026). Open: three-digit name codes and the low figures 16, 30, 39, 49, 59, 77, 78, 79, which fall between words. Sender Henry Jermyn, receiver Lord Digby (in print: Adolph 2023, pp. 33-34, after Richards 1974, S.P. 106/10 no. 6). The record note ('Undecrypted', 'dating, Hanoverian, based on the handwriting alone') is out of date: Lasry dates the run from its content to 1 Sept 1645. Same key: R752, R754, R788 (ff. 218, 220-221), R790, R923; R787, R924, R929 are in other keys.",
      "reading": null,
      "sent": false,
      "reading_not_needed": true
@@ -2359,7 +2370,7 @@
     "R790": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Deciphered by George Lasry (key 'TNA SP 106' and interlinear plaintext on this record, 23 Oct 2020); his key reproduces his plaintext group for group (checked 14 Oct 2026). Open: three-digit name codes and low figures between words. The record note ('Undecrypted', Hanoverian dating) is out of date: 22 Sept 1645 per Lasry.",
+     "note": "Deciphered by George Lasry (key 'TNA SP 106' and interlinear plaintext on this record, 23 Oct 2020); his key reproduces his plaintext group for group (checked 14 Oct 2026). Open: three-digit name codes and low figures between words. Sender Henry Jermyn, receiver Lord Digby (in print: Adolph 2023, p. 35, after Richards 1974, no. 10). The record note ('Undecrypted', Hanoverian dating) is out of date: 22 Sept 1645 per Lasry.",
      "reading": null,
      "sent": false,
      "reading_not_needed": true
@@ -2367,7 +2378,7 @@
     "R923": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Deciphered by George Lasry (key 'TNA SP 106' and interlinear plaintext on this record, 23 Oct 2020); his key reproduces his plaintext group for group (checked 14 Oct 2026). The record note is out of date: not 'probably ... plaintext in French' but English (as the plaintext-language field already says), and not Hanoverian but 29 Sept 1645 per Lasry.",
+     "note": "Deciphered by George Lasry (key 'TNA SP 106' and interlinear plaintext on this record, 23 Oct 2020); his key reproduces his plaintext group for group (checked 14 Oct 2026). The record note is out of date: not 'probably ... plaintext in French' but English (as the plaintext-language field already says), and not Hanoverian but 29 Sept 1645 per Lasry. Sender Henry Jermyn, receiver Lord Digby (in print: Adolph 2023, pp. 35-36, after Richards 1974, no. 11).",
      "reading": null,
      "sent": false,
      "reading_not_needed": true
@@ -2405,7 +2416,7 @@
     "R924": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Deciphered by George Lasry (key 'TNA SP106-8' and interlinear plaintext on this record, 23 Oct 2020); his key reproduces his plaintext group for group (checked 14 Oct 2026). Date: the letter is headed 'Paris Jan' (Lasry: January 1646); DECODE's start date 26 June 1646 should be January 1646, day unknown. Open: three-digit word-list numbers and low figures. Same key: R925. 23 Oct 2026 (reading audit): the writer is Henry Jermyn, Paris, 26 Jan 1646: Eric Sams deciphered this letter in 1976 (Archivaria 21, 1985-86, pp. 89-90; Bodleian), unprinted. Same key as R925. 26 Dec 2026 (issue #4011, Joshua Farrow): values for 50 of the 58 open word numbers and some corrections, targets/sp106r924/R924_key_additions.tsv; 894 of 953 words. HOLD: do not send until the contributor agrees.",
+     "note": "Deciphered by George Lasry (key 'TNA SP106-8' and interlinear plaintext on this record, 23 Oct 2020); his key reproduces his plaintext group for group (checked 14 Oct 2026). Date: the letter is headed 'Paris Jan' (Lasry: January 1646); DECODE's start date 26 June 1646 should be January 1646, day unknown. Open: three-digit word-list numbers and low figures. Same key: R925. 23 Oct 2026 (reading audit): the writer is Henry Jermyn, Paris, 26 Jan 1646: Eric Sams deciphered this letter in 1976 (Archivaria 21, 1985-86, pp. 89-90; Bodleian), unprinted. Same key as R925. 26 Dec 2026 (issue #4011, Joshua Farrow): values for 50 of the 58 open word numbers and some corrections, targets/sp106r924/R924_key_additions.tsv; 899 of 953 words. HOLD: do not send until the contributor agrees.",
      "reading": null,
      "sent": false,
      "reading_not_needed": true,
@@ -2431,7 +2442,7 @@
     "R929": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Deciphered by George Lasry (key 'TNA SP106-5' and plaintext on this record, 23 Oct 2020); the key, applied to Pettersson's transcription without his plaintext (Sept and Oct 2026), gives 293 of 348 groups, all equal to his text. Open: 17 three-digit name codes, the figures 81-90 between words. Receiver: the letter is written from Paris, where the Queen was, to 'Sir', who sends weekly news of the King's affairs, so the receiver 'Henrietta-Maria ... and Charles I' is doubtful (not changed: the person is not identified). Same key: R928.",
+     "note": "Deciphered by George Lasry (key 'TNA SP106-5' and plaintext on this record, 23 Oct 2020); the key, applied to Pettersson's transcription without his plaintext (Sept and Oct 2026), gives 293 of 348 groups, all equal to his text. Open: the codes 566, 554, 620; the figures 81-90 stand between words. In print as Henry Jermyn to Nicholas (Adolph 2023, p. 36, after Richards 1974, S.P. 106/10 no. 15), so the receiver 'Henrietta-Maria ... and Charles I' looks wrong. Same key: R928.",
      "reading": null,
      "sent": false,
      "reading_not_needed": true
@@ -5043,6 +5054,10 @@
     }
    }
   },
+  "dutour1603": {
+   "skip": "No DECODE record is named; DECODE was not searched. HOLD: do not send until the contributor agrees (Joshua Farrow, issue #3974). The same holds for the four letters of ff. 25-26, 60-62, 69-71 and 74-76 (issues #4131-#4134).",
+   "writeup": "https://cyphersolver.com/dutour1603.html"
+  },
   "dandini1580r73": {
    "writeup": "https://cyphersolver.com/dandini1580r73.html",
    "key": {
@@ -5210,6 +5225,9 @@
      "sent": false
     }
    }
+  },
+  "barlow1807": {
+   "skip": "No DECODE record (known.py, 28 Oct 2026). Would be a new record: Cleveland Public Library, Zamboni note no. 159, Barlow to Thomas Grenville, 12 Feb 1807; transcription targets/barlow1807/transcription_2026-12-26.txt, key key_2026-12-26.tsv and codes_2026-12-26.tsv; a clear copy is in print (NRS GD51/3/132, Dharampal 2000). HOLD: do not send until the contributors agree (WAINUT; Harumi-Matsuba, issue #253; shwetank gupta, PR #4195)."
   },
   "r1892": {
    "writeup": "https://cyphersolver.com/r1892.html",
@@ -6580,6 +6598,10 @@
     }
    }
   },
+  "pickering1800": {
+   "skip": "Not a DECODE item: National Archives film; DECODE was not searched. HOLD: do not send until the contributor agrees (Joshua Farrow, issue #4095).",
+   "writeup": "https://cyphersolver.com/pickering1800.html"
+  },
   "percy1559": {
    "writeup": "https://cyphersolver.com/percy1559.html",
    "key": {
@@ -6698,6 +6720,10 @@
     }
    }
   },
+  "zuniga1573": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Carlos Ortega, coforfe, issue #4196).",
+   "writeup": "https://cyphersolver.com/zuniga1573.html"
+  },
   "vanreede1792": {
    "writeup": "https://cyphersolver.com/vanreede1792.html",
    "key": {
@@ -6770,6 +6796,10 @@
      }
     }
    }
+  },
+  "christina1666": {
+   "skip": "No DECODE record for Riksarkivet A0040364 is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Viktor Kvant, PR #4175).",
+   "writeup": "https://cyphersolver.com/christina1666.html"
   },
   "charles1536": {
    "writeup": "https://cyphersolver.com/charles1536.html",
@@ -8914,6 +8944,10 @@
     }
    }
   },
+  "haga1635": {
+   "skip": "No DECODE record for these letters is named in the notes; the key is R2118. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4220).",
+   "writeup": "https://cyphersolver.com/haga1635.html"
+  },
   "hereditary1796": {
    "writeup": "https://cyphersolver.com/hereditary1796.html",
    "key": {
@@ -9516,6 +9550,10 @@
      }
     }
    }
+  },
+  "larrey1748": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4221).",
+   "writeup": "https://cyphersolver.com/larrey1748.html"
   },
   "lebel1593": {
    "skip": "No DECODE record for BnF fr. 3983 nos. 11, 62, 100 (DECODE searched, none found; see NOTES); nothing on DECODE to correct."
@@ -10244,6 +10282,9 @@
     }
    }
   },
+  "hume1730": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4242; Muthana03, lead 3973)."
+  },
   "harley7001": {
    "writeup": "https://cyphersolver.com/harley7001.html",
    "key": {
@@ -10874,6 +10915,10 @@
     }
    }
   },
+  "naranjo1877": {
+   "skip": "No DECODE record known; DECODE was not searched live. HOLD: do not send until the contributor agrees (warrofua, issue #4238).",
+   "writeup": "https://cyphersolver.com/naranjo1877.html"
+  },
   "nevers1587": {
    "writeup": "https://cyphersolver.com/nevers1587.html",
    "key": {
@@ -11171,6 +11216,9 @@
     "origin_city": "Rome",
     "date": "15 Apr 1542 (DECODE's 1538/1612 is the span of the volume)"
    }
+  },
+  "vanhaeften1798": {
+   "skip": "No DECODE record for these letters (R2132 and R2134 are other letters of Van Haeften). HOLD: do not send until the contributors agree (the Vienna letters of 1808: Team CIARA, PR #4100)."
   },
   "vieuville1587": {
    "writeup": "https://cyphersolver.com/vieuville1587.html",
@@ -12463,6 +12511,10 @@
     }
    }
   },
+  "gandia1575": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Carlos Ortega, coforfe, issue #4171).",
+   "writeup": "https://cyphersolver.com/gandia1575.html"
+  },
   "ghinucci1527": {
    "writeup": "https://cyphersolver.com/ghinucci1527.html",
    "key": {
@@ -13434,6 +13486,10 @@
     }
    }
   },
+  "sanderson1648": {
+   "skip": "Known only from print; no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Joshua Farrow, issue #4219).",
+   "writeup": "https://cyphersolver.com/sanderson1648.html"
+  },
   "sp106r722": {
    "writeup": "https://cyphersolver.com/sp106r722.html",
    "key": {
@@ -14202,6 +14258,10 @@
     }
    }
   },
+  "voc1782": {
+   "skip": "The contributor searched DECODE and found no record for these letters; we did not repeat the search. HOLD: do not send until the contributor agrees (Craig Vander Galien, PRs #4118 and #4119).",
+   "writeup": "https://cyphersolver.com/voc1782.html"
+  },
   "vanreede1793": {
    "writeup": "https://cyphersolver.com/vanreede1793.html",
    "key": {
@@ -14869,6 +14929,10 @@
   "saintluc1586": {
    "skip": "BnF fr. 15572 f. 43 has no DECODE record (Gallica only); nothing to update on DECODE"
   },
+  "eleonora1517": {
+   "skip": "No DECODE record for Vat. lat. 8213 f. 112 is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4150).",
+   "writeup": "https://cyphersolver.com/eleonora1517.html"
+  },
   "esp318no95": {
    "skip": "BnF Espagnol 318 f. 122 has no DECODE record (Gallica only); nothing to update on DECODE"
   },
@@ -15050,6 +15114,9 @@
      "sent": false
     }
    }
+  },
+  "pisa1495": {
+   "skip": "DECODE R1924 is queued under leoli1495 with all its letters. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4099)."
   },
   "pallotto1629": {
    "writeup": "https://cyphersolver.com/pallotto1629.html",
@@ -16655,6 +16722,29 @@
   "saintluc1586b": {
    "skip": "BnF fr. 15572 f. 260r-v and f. 245r-v have no DECODE record (Gallica only; not found on DECODE); nothing to update on DECODE"
   },
+  "morsztyn1661": {
+   "writeup": null,
+   "hold": "HOLD: do not send until the contributor agrees (Andrew Beling, PR #4093).",
+   "cite": "Andrew Beling, with AI agents, cyphersolver PR #4093.",
+   "key": {
+    "file": "targets/morsztyn1661/key/key.tsv",
+    "lang": "PL",
+    "how": "rebuilt from the decipherment of the time"
+   },
+   "records": {
+    "R7518": {
+     "decode_status": "not checked here",
+     "proposed": "Decrypted",
+     "note": "Jan Andrzej Morsztyn to Jerzy Sebastian Lubomirski, Kraków, between 25 December 1660 and 22 January 1661. Deciphered on the original at the time; printed solved in Ochmann-Staniszewska 2002, no. 121. Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 247/13, ff. 161-163.",
+     "transcription": [],
+     "reading": null,
+     "fields": {
+      "Plaintext Language": "Polish"
+     },
+     "sent": false
+    }
+   }
+  },
   "matignon1586tuple": {
    "skip": "BnF fr. 15572 ff. 234r-238v (Matignon's tuple cipher, May 1586) has no DECODE record found (Gallica only; no fr. 15572 record in the repository's DECODE harvests); nothing to update on DECODE. If a record is created, the transcription (transcription/), legend.md and per-page readings are ready to attach."
   },
@@ -16974,6 +17064,9 @@
     }
    }
   },
+  "pisa1495lucca": {
+   "skip": "DECODE R1924 is queued under leoli1495 with all its letters. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4099)."
+  },
   "poinsett1813": {
    "skip": "Not a DECODE target: NARA RG 59 M37 roll 2 (Unsolved Catalogue 639/651); no DECODE record exists, so there is nothing to correct or add there."
   },
@@ -17224,6 +17317,9 @@
   "stockholm1918": {
    "skip": "Not on DECODE: NARA M367 telegrams with no DECODE record, so nothing to correct there."
   },
+  "luzon1901": {
+   "skip": "Not a DECODE record: US National Archives microfilm. HOLD: do not propose a record until the contributor agrees (Andrew Beling, PR #4151)."
+  },
   "ludendorff1918": {
    "skip": "Not on DECODE: NARA M367 roll 141 f. 1264 has no DECODE record, so there is no status or field to correct; deciphered 7 Dec 2026 in SBi by Craig Vander Galien and George Lasry (WWI Cipher Repository), and the transcription, key and reading are in targets/ludendorff1918/ if a record is ever created."
   },
@@ -17262,6 +17358,10 @@
   "aragon1676": {
    "skip": "No DECODE record exists for BNE Mss/2043 (Brice Dudout and our searches of 4-5 Nov 2026 found none), so there is no status, language, date or sender field to correct; the page and key are new to the project and nothing is on DECODE to attach a reading or transcription to."
   },
+  "goske1674": {
+   "skip": "No DECODE record was found by the contributor; a National Archives item. HOLD: do not send until the contributor agrees (Craig Vander Galien, PR #4117).",
+   "writeup": "https://cyphersolver.com/goske1674.html"
+  },
   "guarna1447": {
    "skip": "No DECODE record is known for BnF italien 1584 ff. 153-154 or for the Guarna letters of this volume (the profile names none; Daniel's survey of the ital. 1584 copies and lead 1315 list no R-number), so there is no record to correct or attach to; the transcription, the partial key and the reading are in targets/guarna1447/ and should be offered to DECODE if a record is created."
   },
@@ -17294,11 +17394,18 @@
   "casimir1629": {
    "skip": "Not on DECODE: BSB Clm 10382 has no DECODE record; the key, the group list with glosses and the validation are in targets/casimir1629/ and can be offered if a record is created."
   },
+  "deswart1745": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4127)."
+  },
   "dormer1694": {
    "skip": "Not on DECODE: BNE MSS/8387 has no DECODE record; transcriptions, key and readings are in targets/dormer1694/ and can be offered if a record is created."
   },
   "pawel1624": {
    "skip": "Not on DECODE: BSB Clm 10382 n. 46 has no DECODE record; the key, the run list with glosses and the validation are in targets/pawel1624/ and can be offered if a record is created."
+  },
+  "smythe1918": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Andrew Sabo, issue #4137).",
+   "writeup": "https://cyphersolver.com/smythe1918.html"
   },
   "smolensk1633": {
    "writeup": "https://cyphersolver.com/smolensk1633.html",
@@ -17419,6 +17526,32 @@
      "note": "Key sheet headed 'Angelus cum cifra Vincentij' and 'Johannes de Stavolis, Augustinus, Baptista, Matheus, et Vincentius', Sforza's envoys at Venice in 1446. It reads BnF italien 1583 f. 148 (R7911, Contucio, 7 Dec 1446) and f. 89 (R7900, 30 Sept 1446). The record's date 1450-1555 can be narrowed to 1446. Add to the code column: pec = Cosimo (from the gloss on f. 148v).",
      "reading": null,
      "reading_not_needed": true,
+     "sent": false
+    }
+   }
+  },
+  "leoli1495": {
+   "writeup": "https://cyphersolver.com/leoli1495.html",
+   "hold": "HOLD: do not send until the contributor agrees (Andrew Beling, PR #4099).",
+   "cite": "Andrew Beling, with AI agents, cyphersolver PR #4099.",
+   "key": {
+    "file": "targets/leoli1495/key.tsv",
+    "lang": "IT",
+    "how": "recovered from the ciphertext of f. 243; the other keys in targets/pisa1495 and targets/pisa1495lucca"
+   },
+   "records": {
+    "R1924": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Eleven photographs with letters in four keys. Photograph 8 (f. 243): Borgundio Leoli, Rome, 16 August 1495, a copy; key recovered from the ciphertext, 129 of 195 words. Photographs 2-4 (ff. 81-83), 5-7 (ff. 230-231) and 9 (f. 250): the Pisan envoys in Rome, 1495-1496, deciphered between the lines at the time (targets/pisa1495). Photograph 1 (f. 80): Leoli and Pietro Griffi, end of January 1495, cipher lines first read by Mark Vladimir Prizmic (https://zenodo.org/records/25643750). Photograph 10 (f. 257): from Lucca, 28 August 1495, deciphered at the time (targets/pisa1495lucca). Archivio di Stato di Pisa, Comune di Pisa, letters to the Anziani.",
+     "transcription": [
+      "targets/leoli1495/transcription.txt"
+     ],
+     "reading": "targets/leoli1495/reading.md",
+     "fields": {
+      "Date": "January 1495 to March 1496, by letter",
+      "Plaintext Language": "Italian"
+     },
      "sent": false
     }
    }
@@ -17822,6 +17955,10 @@
   "flak1940": {
    "skip": "Not on DECODE: NARA RG 242 T405 roll 9 has no DECODE records for these messages; keys, transcriptions and reading are in targets/flak1940/ (Harumi-Matsuba; the message of 4 June 1940, frames 0863-0867, added by Brice Dudout)."
   },
+  "talleyrand1807": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. CADN 166PO/B/42, transcription and partial key by Brice Dudout (PR #4197).",
+   "writeup": "https://cyphersolver.com/talleyrand1807.html"
+  },
   "toledo1479": {
    "skip": "Not on DECODE: ASF Mediceo avanti il Principato LXXII doc. 171 has no DECODE record; key, transcription and reading are in targets/toledo1479/ (Prabal Gupta)."
   },
@@ -17845,6 +17982,10 @@
   },
   "deboli1786": {
    "skip": "Not on DECODE: AGAD Zbiór Popielów 2 and AKP 269 have no DECODE records; key K3, transcription, decoding and reading are in targets/deboli1786/ (Brice Dudout)."
+  },
+  "moroz1922": {
+   "skip": "No DECODE record known: Central Military Archive, Warsaw, Polish intercepts. HOLD: do not send until the contributor agrees (Vincent Johansson, issue #4181).",
+   "writeup": "https://cyphersolver.com/moroz1922.html"
   },
   "mediceo1483": {
    "skip": "Not on DECODE: ASF Mediceo avanti il Principato XLVIII 214 and 294 have no DECODE records (Daniel's vetting); Lasry's Siena no. 11 key (R4800) is applied unchanged and nothing on R4800 needs changing; transcription, decoding and reading are in targets/mediceo1483/ (Brice Dudout)."
@@ -17897,6 +18038,9 @@
   "army1901": {
    "skip": "Not on DECODE: the five drafts are JACAR records (NIDS) with no DECODE record, so there is no DECODE status or metadata to correct; a new-record submission could carry ct_outgoing1901.txt and the readings"
   },
+  "aylva1745": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4222)."
+  },
   "army1901in": {
    "skip": "Not on DECODE: the seven telegrams are JACAR records (NIDS) with no DECODE record, so there is no DECODE status or metadata to correct"
   },
@@ -17925,6 +18069,9 @@
   },
   "lee1813": {
    "skip": "Not on DECODE: NARA RG 59, Despatches from US Consuls in Bordeaux, microfilm T164 roll 3 frames 0099-0110, has no DECODE record; transcriptions, key and readings are in targets/lee1813/ (Andrew Beling, PR #397)."
+  },
+  "karakhan1920no3810": {
+   "skip": "No DECODE record known: Central Military Archive, Warsaw, I.301.8.660, a Polish intercept linked from the Wayback Machine. HOLD: a new DECODE record from this contributed transcription (minimumnz, issue #4049) needs the contributor’s agreement first."
   },
   "king1797": {
    "skip": "Not on DECODE: NARA RG 59 M30 (King's despatches from London) has no DECODE record (contributor's search, 11 Nov 2026: no King record); key, corpus, test and reading are in targets/king1797/ (Andrew Beling, PR #398)."
@@ -17968,6 +18115,10 @@
   "morris1813": {
    "skip": "Not on DECODE: NARA RG 59 M31 roll 14 (Morris's despatches from Spain) has no DECODE record (catalogue vetting of 3 Nov 2026: known.py on the harvested DECODE dump found none); transcriptions, key and readings are in targets/morris1813/. Likewise NARA T260 rolls 7-8 (Claiborne to Madison 1805-06, folded in under claiborne/ on 14 Nov 2026; Brice Dudout, PR #564): no Claiborne or T260 hit in the dump."
   },
+  "codeb1901": {
+   "skip": "PAAA RZ 201/18443–18444, published on George Lasry’s WWI Cipher Repository; DECODE was not searched. HOLD: do not send until the contributors agree (George Lasry; Andrew Sabo, issue #3885).",
+   "writeup": "https://cyphersolver.com/codeb1901.html"
+  },
   "caulaincourt1814": {
    "skip": "Not a DECODE record: Archives nationales AF/IV/1676 nos. 130, 131, 170-171; no DECODE record was found for the shelfmark or the writer (catalogue vetting, 2 Nov 2026), so there is nothing on DECODE to correct."
   },
@@ -17985,7 +18136,7 @@
   },
   "nunez1899": {
    "skip": "Not on DECODE (CEHM-Carso, Mexico); no DECODE record, so no edit to send. The same holds for the press copies of 1893 and 1895 (catalogue 10820, 10823-10825) in copiadores1893/.",
-   "hold": "HOLD: contributed work (WAINUT; Vincent Johansson, issues #2942 and #2976) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees."
+   "hold": "HOLD: contributed work (WAINUT; Vincent Johansson, issues #2942 and #2976; tox5tox5, issues #3915, #3925-#3927, #4190, #4193, #4198 and #4199; Charlie Dalton, issue #4128) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees."
   },
   "riva1722": {
    "skip": "not on DECODE: no DECODE record covers these letters (lead 1568 and catalogue 1569 are Estense catalogue records, not DECODE; known.py found no hits); nothing to correct or send"
@@ -18077,6 +18228,10 @@
   },
   "fuentes1914": {
    "skip": "Not on DECODE as far as the notes show (CEHM-Carso, Mexico; no DECODE record is cited), so there is no status or field to correct and nothing to send."
+  },
+  "chihuahua1903": {
+   "skip": "No DECODE record known; CEHM-Carso, linked and not copied. HOLD: do not send until the contributor agrees (tox5tox5, issue #4250).",
+   "writeup": "https://cyphersolver.com/chihuahua1903.html"
   },
   "carranza1914": {
    "skip": "Not on DECODE as far as the notes show (CEHM-Carso, Mexico; no DECODE record is cited), so there is no status or field to correct and nothing to send."
@@ -18178,6 +18333,9 @@
      "sent": false
     }
    ]
+  },
+  "griesheim1791": {
+   "skip": "Not a cipher: numbers for show, with the text in invisible ink. No DECODE record known. HOLD: do not send until the contributor agrees (minimumnz, issue #4108)."
   },
   "graham1806": {
    "skip": "No DECODE record known for John Graham to Madison, 12 Nov and [22 Nov] 1806 (Library of Congress, Burr Conspiracy Collection; catalogue 482): the NOTES and profile cite none and a grep of the local DECODE harvest (research/catalogue_harvest/decode) of 23 Nov 2026 for 'John Graham' and 'Burr Conspiracy' finds none; DECODE itself was not searched again. Attempted and open, not read. Owed if a record appears: the corrected metadata (the code is not Weber's WE023, not the Pinckney legation cipher and not Armstrong's code; 12 groups unread and 6 conjectured in the [22 Nov] extract) and the sibling note (Graham's 2 Jan 1806 letter, NARA T260 roll 8, naId 221215877, frames 0006-0012, is in Weber's WE023 and does not share the extract's code). HOLD: targets/graham1806/beling/transcription_2jan1806.txt is Andrew Beling's (ajbeling, pull request #899); it is not sent to DECODE before he agrees."
@@ -19399,6 +19557,10 @@
     }
    }
   },
+  "malcolm1810": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributors agree (Brice Dudout, PR #3020; Joshua Farrow, issue #4218).",
+   "writeup": "https://cyphersolver.com/malcolm1810.html"
+  },
   "montcalm1758i": {
    "skip": "No DECODE record cited by the NOTES or profile: the Marine key table is ANOM COL C11E 10 f. 288 (LAC e001295272) and the Levis copy LAC MG18-K8 vol. 3, both seen on LAC, not on DECODE; not searched on DECODE in the review of PR #805 (21 Nov 2026). If a DECODE key record is found, queue it with its metadata, and Andrew Beling's readings of the Levis copy only with a hold note until he agrees."
   },
@@ -19488,8 +19650,16 @@
   "lee1779": {
    "skip": "Not a DECODE record: Arthur Lee's letter book (NARA PCC M247 item 102 vol. 3) and the Lee Family Papers are not on DECODE; no record to correct or add to."
   },
+  "luque1911": {
+   "skip": "No DECODE record known; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, PR #4142).",
+   "writeup": "https://cyphersolver.com/luque1911.html"
+  },
   "lopezmendez1819": {
    "skip": "Not a DECODE record: AGN Colombia letter not on DECODE (known.py, vetting 28 Oct 2026); nothing to correct there"
+  },
+  "carlosv1530": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Carlos Ortega, coforfe, issue #4158).",
+   "writeup": "https://cyphersolver.com/carlosv1530.html"
   },
   "claudiamedici1646": {
    "skip": "No DECODE record: the SOA Zamrsk Piccolomini letters inv. 24793 and 24800 and their glossed siblings were not found in the DECODE dumps (catalogue check, 6 Nov 2026); nothing to correct or add."
@@ -19581,6 +19751,9 @@
   "argumedo1921": {
    "skip": "No DECODE record for CEHM-Carso DCXXI.3.244.1 or 3.250.2 (known.py on the DECODE harvest dumps, 25 Nov 2026: no hit for Argumedo or DCXXI); nothing on DECODE to correct. The contributed transcription is held until Brice Dudout agrees to its being sent. 1 Dec 2026: the period decipherment slips CEHM-Carso DCXXI.3.306.1 (images 0004-0006, found by Andrew Beling, issue #1035) are not on DECODE either; if records are made for the two letters, the slips are their contemporary decipherment on a separate folio."
   },
+  "fagel1673": {
+   "skip": "DECODE was searched in public for Amerongen (no record) and Fagel (keys without date or destination, not opened). HOLD: do not send until the contributors agree (Brice Dudout, PRs #3376 and #3544; Andrew Beling, PR #4225)."
+  },
   "francia346b": {
    "writeup": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/francia346b/NOTES.md (notes only, no site page)",
    "key": {
@@ -19641,6 +19814,10 @@
      "what": "Arabic, c. 1330-1361 (copy 15th c.): the first-person casebook of a Mamluk secretary, very probably Ibn al-Durayhim, with about 200 ciphers (one sign alphabet each, a tashifi run, a maqlub text, a tree script), each followed by its solution; patron 'Ala' al-Din Ibn Fadl Allah, kātib al-sirr in Cairo. LJS 51 has no DECODE record: suggested as new records (one per cipher or one for the volume), with the transcriptions in texts/cipher_*.md and the decipherments in texts/arabic_*.md of targets/ljs51corpus (OPenn images, public domain)."
     }
    ]
+  },
+  "creel1903": {
+   "skip": "No DECODE record known; CEHM-Carso, linked and not copied. HOLD: do not send until the contributor agrees (tox5tox5, issue #4250).",
+   "writeup": "https://cyphersolver.com/creel1903.html"
   },
   "conde1651": {
    "skip": "No DECODE record for AD Dordogne, 2 E 1841/18 (not on DECODE, per catalogue 1213 and NOTES); nothing on DECODE to correct. A new record would need the photographs, which are not cleared for reuse (no written conditions from the photographer, the SHAP or the AD Dordogne), and Brianson's unpublished typescript, which no one agreed to reproduce."
@@ -19718,6 +19895,10 @@
     }
    ]
   },
+  "navarro1911": {
+   "skip": "No DECODE record known; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, PR #4143).",
+   "writeup": "https://cyphersolver.com/navarro1911.html"
+  },
   "nucci1549": {
    "skip": "No DECODE record for ASF Mediceo del Principato 394 A, 395, 401, 413 or 427 (lead 2325 vetting of 6 Nov 2026: known.py on the filze, carte and correspondent finds none; DECODE's ASFi Governo Mediceo cipher volumes R5687-R7459 are 17th-18th c.); nothing on DECODE to correct. A new record for the Nucci letters could be proposed once DECODE takes submissions."
   },
@@ -19774,6 +19955,9 @@
   },
   "vaudreuil1760b": {
    "skip": "Not on DECODE: no record for this despatch (ANOM COL F3 16 ff.115-119; lead 1208 vetting, decode_search 'Vaudreuil' and 'Moreau', 14 Nov 2026: 0 records); nothing to correct or transcribe for DECODE. Transcription, gloss and table test are in targets/vaudreuil1760b/ (Brice Dudout)."
+  },
+  "voc1737": {
+   "skip": "No DECODE record is named for these signals; the search was not repeated in review. HOLD: do not send until the contributor agrees (Craig Vander Galien, PR #4119)."
   },
   "villeneuve1737maurepas": {
    "skip": "Not on DECODE: no record for Archives nationales AE/B/I/414 (Villeneuve to Maurepas, 18 Feb and 2 Apr 1737) or for its glossed letters of 9 and 29 Jul 1737 (catalogue 538 vetting, 2 Nov 2026: DECODE harvest list and known.py searched); nothing to correct. Candidate new records only with the Archives nationales' leave: the reproduction is private (not distributed). The two letters are decoded, not read (key K2 from the volume's period decipherments, not validated: held-out test of K1 0.661 against 0.85); transcription in targets/villeneuve1737maurepas/transcription.txt."
@@ -19872,6 +20056,33 @@
   "gotha1160": {
    "skip": "Not on DECODE: Forschungsbibliothek Gotha Chart. A 40 (catalogue 1160, decode_ids empty; vetting of 3 Nov 2026 and Dudout's check of 4 Dec 2026 found no DECODE record), so there is no status or field to correct; the key table (Bl. 186a), measures and corrections are in research/dudout_gotha_2026-12-04/A_chartA40_cat1160/ (Brice Dudout with Claude; library study photographs, not reproduced). B (Chart. A 142) and D (Chart. A 380) are leads only, with no DECODE record either."
   },
+  "lubomirski1663": {
+   "writeup": "https://cyphersolver.com/lubomirski1663.html",
+   "hold": "HOLD: do not send until the contributor agrees (Andrew Beling, PR #4093).",
+   "cite": "Andrew Beling, with AI agents, cyphersolver PR #4093.",
+   "key": {
+    "file": "targets/lubomirski1663/key/key.tsv",
+    "lang": "PL",
+    "how": "rebuilt from the decipherment of the time"
+   },
+   "records": {
+    "R7519": {
+     "decode_status": "not checked here",
+     "proposed": "Decrypted",
+     "note": "Unsigned, not in Morsztyn’s hand; probably Stanisław Jan Wojeński to Jerzy Sebastian Lubomirski, Warsaw, Saturday 24 November 1663 (an inference from Morsztyn’s letters of 20 and 24 November 1663). The decipherment of the time stands over every cipher line. Page order: image 1, image 3 left, image 3 right, image 2. Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 247/13, ff. 171-173.",
+     "transcription": [
+      "targets/lubomirski1663/transcription/R7519.txt"
+     ],
+     "reading": "targets/lubomirski1663/reading/reading.pl.md",
+     "fields": {
+      "Sender": "Probably Stanisław Jan Wojeński (inference)",
+      "Date": "24 November 1663 (inferred)",
+      "Plaintext Language": "Polish, with Latin"
+     },
+     "sent": false
+    }
+   }
+  },
   "luxembourg1710": {
    "skip": "No DECODE record exists for this letter (Cambrai, Le LABO, Ms 49; DECODE and the public search were checked on 3 Dec 2026 and nothing was found); nothing on DECODE to correct. Scans are for private use, so no image or derivative can be attached; a new record could carry the transcription (targets/luxembourg1710/luxembourg-1710-05-23_transcription.txt), the key proposal (key.tsv, not tested blind) and the reading (reading.md) if DECODE accepts submissions of Cambrai items, with the figure of record 0.60 and the contributor's 0.822."
   },
@@ -19883,6 +20094,10 @@
   },
   "todenwarth1643": {
    "skip": "No DECODE record: HStAD E 8 A 208/3 is not on DECODE (catalogue 2031 vetting, known.py: no hit; archive request ar-900), so nothing there to correct. The date correction (15 and 22 Nov 1643, not Oct) is in the catalogue entry and on the write-up."
+  },
+  "trinityo146": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Joshua Farrow, issue #4234).",
+   "writeup": "https://cyphersolver.com/trinityo146.html"
   },
   "todenwarth1643b": {
    "skip": "No DECODE record: HStAD E 8 A 208/3 is not on DECODE; sibling of todenwarth1643 (another table). Nothing there to correct; the date correction is in the catalogue entry and on the write-up."
@@ -19898,6 +20113,10 @@
   },
   "boissiran1726": {
    "skip": "No DECODE record exists for AD Charente-Maritime 4 J 1524 (Boissiran): catalogue 369 recorded none on DECODE list.json and the notes of 26 Nov 2026 found none, so there is no status, language or metadata on DECODE to correct. Lead 1963 and archive request ar-147 are duplicates of catalogue 369. A new record with the key sheet, the transcriptions and the readings of letters A and B could be offered if DECODE takes new records, but the photographs are private and cannot be sent."
+  },
+  "breze1635": {
+   "skip": "No DECODE record known: letters in private hands, seen in sale catalogues. HOLD: do not send until the contributor agrees (Andrew Sabo, issue #3681).",
+   "writeup": "https://cyphersolver.com/breze1635.html"
   },
   "birago": {
    "skip": "No DECODE record is named in the notes, and DECODE was not searched. The two letters (BnF fr. 3251 f. 119, fr. 3252 f. 100) could be new records with key and transcriptions. HOLD: do not send until the contributor agrees (fvs274, issue #3692).",
@@ -19927,6 +20146,10 @@
   "beverningk1653": {"skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (warrofua, issue #3730).", "writeup": "https://cyphersolver.com/beverningk1653.html"},
   "beuningen1653": {
    "skip": "No DECODE record is named in the notes or the profile for Nationaal Archief 3.01.17 inv. 2011 (images 0058, 0041, 0063), and DECODE was not searched in this write-up (the notes say it was not opened), so whether a record exists to correct is not checked. A record, if there is one, would take targets/beuningen1653/key.tsv, transcription.txt and the three-line reading (5 of 7 cipher words sure, partial)."
+  },
+  "hm64": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributors agree (Brice Dudout, PR #1591; Joshua Farrow, issue #4240).",
+   "writeup": "https://cyphersolver.com/hm64.html"
   },
   "hpbk1896": {
    "skip": "no DECODE record exists for these Koc University HPBK sheets (the profile and catalogue entries 2646, 2647, 2575, 2577 name none), so there is no status, metadata or sibling record to correct; the key table (impossiblebearclaw/key.tsv) and transcription (transcription_v1.txt) are in targets/hpbk1896/ and linked from the write-up, for DECODE if it ever opens records for the HPBK items"
@@ -20132,6 +20355,32 @@
   "danzay1557": {
    "skip": "Not a DECODE record: BnF fr. 20140 is not on DECODE (no record for the volume or for Danzay's 1557 letters), so there is no status or field to correct."
   },
+  "morsztyn1660": {
+   "writeup": "https://cyphersolver.com/morsztyn1660.html",
+   "hold": "HOLD: do not send until the contributor agrees (Andrew Beling, PR #4093).",
+   "cite": "Mark Vladimir Prizmic, Zenodo, 24 Dec 2026, https://zenodo.org/records/25615698; Ochmann-Staniszewska 2002, no. 117; Andrew Beling, with AI agents, cyphersolver PR #4093.",
+   "key": {
+    "file": "targets/morsztyn1660/key/key.tsv",
+    "lang": "PL",
+    "how": "rebuilt from the words of the time and the order of the table"
+   },
+   "records": {
+    "R7517": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Jan Andrzej Morsztyn to Jerzy Sebastian Lubomirski, Warsaw, after 20 July 1660. Printed with the words of the time in Ochmann-Staniszewska 2002, no. 117. Key and unglossed words first published by Mark Vladimir Prizmic, https://zenodo.org/records/25615698 (24 Dec 2026). The person numbers are not known. Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 247/13, ff. 145-147.",
+     "transcription": [
+      "targets/morsztyn1660/transcription/R7517.txt"
+     ],
+     "reading": "targets/morsztyn1660/reading/reading.pl.md",
+     "fields": {
+      "Date": "after 20 July 1660",
+      "Plaintext Language": "Polish, with Latin"
+     },
+     "sent": false
+    }
+   }
+  },
   "moronus1514": {
    "skip": "Not a DECODE record: the cipher (HHStA RK Maximiliana 42-1-9-3) and its clear-text slip (42-1-9-2) are not on DECODE, so there is no record to correct."
   },
@@ -20146,6 +20395,10 @@
   },
   "jones1802": {
    "skip": "Not a DECODE record: British Library IOR/L/PS/9/76/49, 51, 212, 217 on the Qatar Digital Library; no DECODE record found for Harford Jones's code letters."
+  },
+  "bilbao1936": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Andrew Sabo, issue #4202).",
+   "writeup": "https://cyphersolver.com/bilbao1936.html"
   },
   "borch1778": {
    "skip": "not on DECODE (Ossolineum fond 13, rkps 90; searched by the contributor and here)"
@@ -20168,6 +20421,10 @@
   },
   "borch1777": {
    "skip": "not on DECODE (Ossolineum fond 13, rkps 96; searched in the catalogue vetting and by the contributor)"
+  },
+  "conger1900": {
+   "skip": "PAAA RZ 201/18497, published on George Lasry’s WWI Cipher Repository; DECODE was not searched, and the transcription is his.",
+   "writeup": "https://cyphersolver.com/conger1900.html"
   },
   "charles1677": {
    "skip": "not on DECODE (searched by the contributor 9 Dec 2026 and in the catalogue vetting of entry 454: Nijmegen, Nimwegen, Olivecrantz, Karl XI give nothing); no record to correct"
@@ -20258,6 +20515,10 @@
      "sent": false
     }
    ]
+  },
+  "sanford1822": {
+   "skip": "Not a DECODE item: a journal of the Providence Public Library. HOLD: do not propose a record until the contributor agrees (William L. L. Williams V, PR #4094).",
+   "writeup": "https://cyphersolver.com/sanford1822.html"
   },
   "strasbourg1642": {
    "skip": "not on DECODE (no Strasbourg AVES record found by the contributor, 9 Dec 2026); no record to correct"
@@ -22142,6 +22403,10 @@
   "targets/crommon1672": {
    "skip": "No DECODE record for NA 1.01.02 inv. 11670 scan 0569 in the harvested record list (10,106 records), checked 22 Dec 2026. Write-up https://cyphersolver.com/crommon1672.html. HOLD: a new DECODE record from this contributed transcription (Andrew Beling, PR #3045) needs the contributor's agreement first."
   },
+  "radziwill1758": {
+   "skip": "Not a DECODE record: AGAD 1/336 is not named there in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4146; key by Prabal Gupta).",
+   "writeup": "https://cyphersolver.com/radziwill1758.html"
+  },
   "rauchhaupt1580": {
    "skip": "Not a DECODE target: catalogue 4590 came from the Saxon State Archives (Dresden) and its vetting of 7 Dec 2026 found no DECODE record; the profile has no R-number, so there is no DECODE record whose status, language or metadata this work could correct. The transcription and key are in the target folder if DECODE wants them."
   },
@@ -22642,7 +22907,8 @@
    "skip": "No DECODE record is named in the notes for these letters (BNE MSS/7942). HOLD: transcriptions, table and readings by fauxnatty and Brice Dudout (PR #3711); do not send until the contributors agree."
   },
   "nassau1573": {
-   "skip": "No DECODE record was found for this letter in the harvested DECODE dumps (catalogue vetting, 21 Dec 2026); the live site was not searched. HOLD: transcription, key and reading by Sergio Madrigal Bermúdez (PR #3718, CC BY 4.0); do not send until the contributor agrees."
+   "skip": "No DECODE record was found for this letter in the harvested DECODE dumps (catalogue vetting, 21 Dec 2026); the live site was not searched. HOLD: transcription, key and reading by Sergio Madrigal Bermúdez (issue #3277, PR #3718, CC BY 4.0), key sheet and names by Kosuke Hatai (PR #4028); do not send until both contributors agree.",
+   "writeup": "https://cyphersolver.com/nassau1573.html"
   },
   "nieupoort1655": {
    "skip": "No DECODE record known for these passages (catalogue 12209, DECODE dumps searched 23 Dec 2026). HOLD: key and readings by Brice Dudout (PR #3723); do not send until the contributor agrees."

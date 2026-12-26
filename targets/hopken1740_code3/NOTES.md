@@ -244,7 +244,7 @@ Transcribed, read and translated by agp1p7 with AI agents, with the key of this 
 | R0003637_00372 | 1742-07-21 | 111 of 120 (92.5%) | read in part | `addendum_2026-12-25_R0003637_00188-00373/` | #3911 |
 | R0003637_00373 | 1742-07-21 | 76 of 84 (90.5%) | read in part | `addendum_2026-12-25_R0003637_00188-00373/` | #3911 |
 
-The signs were not compared with the scans in the review: the Riksarkivet image server answered 503. The transcription doubts are in the NOTES of each addendum.
+The signs were not compared with the scans in the review: the Riksarkivet image server answered 503. Team CIARA (Claude Opus 5.5, no person; issue #4129, 26 Dec 2026) then copied the first 40 groups of image 00371 and the first 40 of 00372 from the scans before opening this folder: 79 of 80 agree. At 372L03, group 14, that copy has 1508 with 1502 as second reading; on a second look 1502 stands. No other group was compared. The transcription doubts are in the NOTES of each addendum.
 
 ### Remaining gaps on the images added on 25 December
 

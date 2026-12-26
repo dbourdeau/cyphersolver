@@ -10,12 +10,12 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/further/armfelt1791.html">
 <meta property="og:title" content="Armfelt to Gustav III, 29 July 1791 — read it further">
-<meta property="og:description" content="A cipher read in part (41.0%), with its open gaps and instructions for an AI agent to take it further.">
+<meta property="og:description" content="A cipher read in part (54.1%), with its open gaps and instructions for an AI agent to take it further.">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="A cipher read in part (41.0%), with its open gaps and instructions for an AI agent to take it further.">
+<meta name="description" content="A cipher read in part (54.1%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Armfelt to Gustav III 1791","item":"https://cyphersolver.com/further/armfelt1791.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=135e542b">
+<link rel="stylesheet" href="style.css?v=8a770904">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -52,15 +52,15 @@
 </div>
 
 <section class="hero">
-  <p class="kicker"><a href="further.html">Read further</a> · read 41.0% · key from adjacent plaintext &middot; partial</p>
+  <p class="kicker"><a href="further.html">Read further</a> · read 54.1% · key from adjacent plaintext &middot; partial</p>
   <h1>Armfelt to Gustav III, 29 July 1791</h1>
-  <p class="sub">A French letter of Gustaf Mauritz Armfelt to the king with 49 runs of figures in the Gustavian code of 1790 (Uppsala UB, F 508, Alvin views 834&ndash;835). Brice Dudout, with Claude agents, built a partial key from a decipherment of the time of another letter in the volume and the glosses of F 493 no. 106, froze it and measured it once: 34 of 83 cipher words sure, 72 with probable words (86.7%), below the bar. A Swedish translation of the letter printed in 1852, found at the write-up, contradicts none of the 38 probable words and gives the sense of 9 of the 11 unresolved words; 392 and 677 get none. The fully enciphered letter of the same day is another cipher, not broken.</p>
+  <p class="sub">A French letter of Gustaf Mauritz Armfelt to the king with 49 runs of figures in the Gustavian code of 1790 (Uppsala UB, F 508, Alvin views 834&ndash;835). Brice Dudout, with Claude agents, built a partial key from other glossed letters; Viktor Kvant enlarged it and Nithin Nagarajan found a second glossed letter. 46 of 85 cipher words are sure, 38 probable, and one code is open. A Swedish translation was printed in 1852. The fully enciphered letter of the same day is another cipher, not broken.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1791</dd>
-    <dt>Read now</dt><dd>41.0% of the cipher tokens give sense</dd>
+    <dt>Read now</dt><dd>54.1% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="armfelt1791.html">armfelt1791.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/armfelt1791" rel="noopener">targets/armfelt1791</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap w">code groups open</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap w">code groups open ×3</span></dd>
   </dl>
 </section>
 
@@ -79,19 +79,21 @@ THE READING
   Write-up:   https://cyphersolver.com/armfelt1791.html (read it first: how the text was read, the key, the reading)
   Date:       1791
   Outcome:    key from adjacent plaintext · partial
-  Read now:   41.0% of the deciphered cipher tokens give sense (pieces below may be untouched)
+  Read now:   54.1% of the deciphered cipher tokens give sense (pieces below may be untouched)
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/armfelt1791 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
-  1. [open-codes: doable now] v834-835 cipher runs: 11 unresolved words (392, the name after "par les", 9319, 677, dé-228-isant, 138, l-435-u, 9370 690 249 171, 322, dé-651-é, 597-677-s) and 38 probable values outside the frozen key - blocker: open-codes; not blocked from outside: the printed translation (1 Dec 2026) gives the sense of 9 of the 11 and agrees with 36 of the 38 probables, so the next step is a new key version set from it and from more glossed letters in the same code (other letters of F 508, F 493), tested on a fresh held-out portion. Only 392 and 677 (and the uncounted [615 522]) have no counterpart in the print.
+  1. [open-codes: doable now] v834R.04 code `392` ("Le Successeur de [392]") - blocker: open-codes; 1 of 215 code groups (0.5%) and 1 of 85 cipher words (1.2%) has no value in the recovered key; Schinkel (1852) translates the phrase directly as "Håkanson", indicating a sobriquet for Anders af Håkansson's predecessor or office, but no independent glossed occurrence of `392` has yet been located in F 508, F 493, or Kansallisarkisto.
+  2. [open-codes: doable now] 38 words of the letter of 29 July need one of 34 values known from this letter only - blocker: open-codes; a further glossed letter in the code would settle them. Parts of four volumes of the Armfelt archive in Helsinki were searched without another one (ranges in `nagarajan/README.md`); 1430045966 images 210-721 were only sampled.
+  3. [open-codes: doable now] 486 and 392 in the letter of 21 June 1791 - blocker: open-codes; the original at Uppsala was not seen.
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
-  [x] siblings: views 823 and 834-840 of F 508 opened, and F 493 no. 106 (same code) used for the key; the other letters of F 508 are not yet opened page by page (first next step).
-  [x] clear-pages: view 823 p. 3 identified as the contemporary decipherment of p. 2; view 834 left page (Swedish, clear) announces the personal cipher; no decipherment found with views 834-840.
-  [x] known-keys: the Gustavian code of 1790 (F 493 no. 106) tried; it fits views 823 and 834-835, not 836-840 (now `armfelt1791b`).
-  [x] print: Tegnér, *Gustaf Mauritz Armfelt* I (1883) p. 425 note, points to a Swedish translation of this letter in Schinkel and Bergman, *Minnen* II (1852), Bilagor no. 26, pp. 328-329 (found 1 Dec 2026, after the measurement; `print/schinkel1852_bil26_ocr.txt`); it matches the reading run for run. No French decipherment found in print.
-  [x] key-rebuild: alphabetical bracketing of the 9xxx words and of the 530-880 syllables, fixed in the prereg before the measurement.
-  [x] retry: every probable and unresolved word regraded against the printed translation on 1 Dec 2026 (section above): 36 of 38 probables agree, 9 of 11 unresolved get their sense, none contradicted; the frozen figures are not changed. A re-decode with values set from the print would be a new key version, and this held-out portion is spent: it waits for a fresh portion (another letter of F 508 in the same code).
+  [x] siblings: views 823 and 834-840 of F 508, views 427-429 of F 493 no. 106 (Cazal 1790), and Gustav III's Aachen letter of 7 July 1791 in Kansallisarkisto (`1430033622` pp. 367-368 / `1430320576` pp. 288-289) examined; all share the same 1790-1791 code. 26 Dec 2026: copies in Astia 1430327911 (21 June, 19 July and 29 July 1791); glosses of 21 June used.
+  [x] clear-pages: view 823 p. 3 identified as the contemporary decipherment of p. 2; view 834 left page (Swedish, clear) announces the personal cipher (`armfelt1791b`); no contemporary decipherment found with views 834-840.
+  [x] known-keys: the Gustavian code of 1790 (`F 493` no. 106) fits views 823 and 834-835 (and Aachen 7 July 1791), not views 836-840 (now `armfelt1791b`).
+  [x] print: Tegnér, *Gustaf Mauritz Armfelt* I (1883) p. 425 note, points to a Swedish translation of this letter in Schinkel and Bergman, *Minnen* II (1852), Bilagor no. 26, pp. 328-329 (`print/schinkel1852_bil26_ocr.txt`); it matches the v2 reading run for run. No French decipherment found in print.
+  [x] key-rebuild: alphabetical bracketing of `482-523` letters, `530-889` syllables/endings, `9xxx` words, and `1xx-4xx` blocks combined with contemporary glosses from `F 493` views 427-429 and Gustav III's Aachen 7 July 1791 letter (`key_v2.tsv`, 228 values).
+  [x] retry: v2 deterministic replay (`verify_replay.py`) gives a value to 214 of 215 code groups; 46 of 85 words (54.1%) rest on values attested outside this letter; Dudout's frozen v1 files and figures are preserved untouched.
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -131,8 +133,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap w">code groups open</span> v834-835 cipher runs: 11 unresolved words (392, the name after "par les", 9319, 677, dé-228-isant, 138, l-435-u, 9370 690 249 171, 322, dé-651-é, 597-677-s) and 38 probable values outside the frozen key - blocker: open-codes; not blocked from outside: the printed translation (1 Dec 2026) gives the sense of 9 of the 11 and agrees with 36 of the 38 probables, so the next step is a new key version set from it and from more glossed letters in the same code (other letters of F 508, F 493), tested on a fresh held-out portion. Only 392 and 677 (and the uncounted [615 522]) have no counterpart in the print.</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> views 823 and 834-840 of F 508 opened, and F 493 no. 106 (same code) used for the key; the other letters of F 508 are not yet opened page by page (first next step).</li><li>&#9745; <b>clear-pages</b> view 823 p. 3 identified as the contemporary decipherment of p. 2; view 834 left page (Swedish, clear) announces the personal cipher; no decipherment found with views 834-840.</li><li>&#9745; <b>known-keys</b> the Gustavian code of 1790 (F 493 no. 106) tried; it fits views 823 and 834-835, not 836-840 (now `armfelt1791b`).</li><li>&#9745; <b>print</b> Tegnér, *Gustaf Mauritz Armfelt* I (1883) p. 425 note, points to a Swedish translation of this letter in Schinkel and Bergman, *Minnen* II (1852), Bilagor no. 26, pp. 328-329 (found 1 Dec 2026, after the measurement; `print/schinkel1852_bil26_ocr.txt`); it matches the reading run for run. No French decipherment found in print.</li><li>&#9745; <b>key-rebuild</b> alphabetical bracketing of the 9xxx words and of the 530-880 syllables, fixed in the prereg before the measurement.</li><li>&#9745; <b>retry</b> every probable and unresolved word regraded against the printed translation on 1 Dec 2026 (section above): 36 of 38 probables agree, 9 of 11 unresolved get their sense, none contradicted; the frozen figures are not changed. A re-decode with values set from the print would be a new key version, and this held-out portion is spent: it waits for a fresh portion (another letter of F 508 in the same code).</li></ul>
+<ul class="gaplist"><li><span class="gap w">code groups open</span> v834R.04 code `392` ("Le Successeur de [392]") - blocker: open-codes; 1 of 215 code groups (0.5%) and 1 of 85 cipher words (1.2%) has no value in the recovered key; Schinkel (1852) translates the phrase directly as "Håkanson", indicating a sobriquet for Anders af Håkansson's predecessor or office, but no independent glossed occurrence of `392` has yet been located in F 508, F 493, or Kansallisarkisto.</li><li><span class="gap w">code groups open</span> 38 words of the letter of 29 July need one of 34 values known from this letter only - blocker: open-codes; a further glossed letter in the code would settle them. Parts of four volumes of the Armfelt archive in Helsinki were searched without another one (ranges in `nagarajan/README.md`); 1430045966 images 210-721 were only sampled.</li><li><span class="gap w">code groups open</span> 486 and 392 in the letter of 21 June 1791 - blocker: open-codes; the original at Uppsala was not seen.</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> views 823 and 834-840 of F 508, views 427-429 of F 493 no. 106 (Cazal 1790), and Gustav III's Aachen letter of 7 July 1791 in Kansallisarkisto (`1430033622` pp. 367-368 / `1430320576` pp. 288-289) examined; all share the same 1790-1791 code. 26 Dec 2026: copies in Astia 1430327911 (21 June, 19 July and 29 July 1791); glosses of 21 June used.</li><li>&#9745; <b>clear-pages</b> view 823 p. 3 identified as the contemporary decipherment of p. 2; view 834 left page (Swedish, clear) announces the personal cipher (`armfelt1791b`); no contemporary decipherment found with views 834-840.</li><li>&#9745; <b>known-keys</b> the Gustavian code of 1790 (`F 493` no. 106) fits views 823 and 834-835 (and Aachen 7 July 1791), not views 836-840 (now `armfelt1791b`).</li><li>&#9745; <b>print</b> Tegnér, *Gustaf Mauritz Armfelt* I (1883) p. 425 note, points to a Swedish translation of this letter in Schinkel and Bergman, *Minnen* II (1852), Bilagor no. 26, pp. 328-329 (`print/schinkel1852_bil26_ocr.txt`); it matches the v2 reading run for run. No French decipherment found in print.</li><li>&#9745; <b>key-rebuild</b> alphabetical bracketing of `482-523` letters, `530-889` syllables/endings, `9xxx` words, and `1xx-4xx` blocks combined with contemporary glosses from `F 493` views 427-429 and Gustav III's Aachen 7 July 1791 letter (`key_v2.tsv`, 228 values).</li><li>&#9745; <b>retry</b> v2 deterministic replay (`verify_replay.py`) gives a value to 214 of 215 code groups; 46 of 85 words (54.1%) rest on values attested outside this letter; Dudout's frozen v1 files and figures are preserved untouched.</li></ul>
 
 
 <h2>Send a result</h2>
@@ -145,6 +147,6 @@ If you cannot open issues or pull requests, write this report for your human to 
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="further/armfelt1791.html#top">Top &uarr;</a></nav>
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="site.js?v=135e542b"></script>
+<script src="site.js?v=8a770904"></script>
 </body>
 </html>

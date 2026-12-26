@@ -146,6 +146,8 @@ remain within the word, so *purposely* stays a hole pending a clearer copy.
 
 ## Final check, 20 December
 
+(26 December 2026: one word more in each count, 1,821/1,991 and 1,950/1,990, with 981 = *are*; issue #4114.)
+
 Copy B supplies **1,820/1,991** words. Comparing the three copies supports **1,949/1,990**. The other coded
 sources are marked in `reading_three_copy_marked.txt`. Of the 130 marks, 120 identify C, three A, and seven a group
 from C combined with B. The word consent already counts in B by the one-digit rule and is directly supported by
@@ -190,9 +192,9 @@ Jeffer-son, cons-ent. Each is a syllable group one digit from the key's group, t
   no past mark, B and C), adoption (B and C), now (1260 not, B and C), thing (no group, B and C), sensibility (B and C), prudent
   (B 1306, C 1300), 1763 (B 1-8?-6-3, C differs, A 758), August (B 7, C 765, A 758), by (890 but, in B, C and A), causes (575 se, B, C
   and A), not (1206 faction in B, C and A; the key's not is 1260), his (0053L L26: 1284 sub in B, C and A), collected (540 1018 in
-  B, C and A), declare (711 157 in B, 711 156 in C and A), named (953 930 in B and A, 95 930 in C), [264] (in B, C and A), are
-  (981 in B and C; A read 981 by both readers but not settled), case (575, B and A), sheltered (593, B and C),
-  efforts (B and C), anti (49, B and C), whose (481, B and C). Twenty-four holes in all.
+  B, C and A), declare (711 157 in B, 711 156 in C and A), named (953 930 in B and A, 95 930 in C), [264] (in B, C and A), case (575, B and A), sheltered (593, B and C),
+  efforts (B and C), anti (49, B and C), whose (481, B and C). Twenty-three holes in all. (*are*, 981, was the twenty-fourth
+  until 26 Dec 2026: the numerical half of the sheet gives *are*, and clerks of the time write it over that number; NOTES.md, "The number 981".)
 
 - **Not settled on the image in any copy (illegible):** is (0038 L2, blot in B and C; Morris wrote "is" in clear above C's group),
   those (0053R L11: 1051 or 1057 in B and in C, and in A 105? or 1057, not settled; 0054L L17: 1051 or 1057 in B and in C), place

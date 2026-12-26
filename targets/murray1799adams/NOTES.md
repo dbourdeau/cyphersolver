@@ -1,6 +1,6 @@
 # William Vans Murray, The Hague: letter to President John Adams, 21 August 1799, and six despatches to Timothy Pickering, 1798-1799 (not in the catalogue)
 
-Status: read in part, open avenues. Seven documents, 1,476 of 1,656 cipher words whole (89.1%). Three despatches (Nos. 26, 28, 35) are over 95%. Letter to Adams: 376 of 447 cipher words come whole from the attested key (84%). The plan and the conversation are clear. The holes are 14 numbers without a value and values that come only from the context. (The author counts 11 open numbers; 206, 477 and 1483 have a value there from the context only.)
+Status: read in part, open avenues. Seven documents, 1,520 of 1,656 cipher words whole (91.8%). Three despatches (Nos. 26, 28, 35) are over 95%. Letter to Adams: 420 of 447 cipher words come whole from the attested key (94.0%; 376 until 26 Dec 2026). The plan and the conversation are clear. The holes are six numbers without a value (597, 802, 1066, 1156, 1164, 1419), printed numbers that are one figure away from the value the sentence wants, and values that come only from the context.
 
 Contributed by warrofua (issue #3781, and #4030, #4031 and #4032 for the despatches to Pickering; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026).
 
@@ -14,7 +14,7 @@ Murray's legation code, about 1,600 numbers for words and syllables, the same as
 
 | document | words whole / all | share | state |
 |---|---|---|---|
-| murray21aug1799: William Vans Murray, The Hague, to President John Adams, 21 August 1799, private | 376/447 | 84.1% | read in part |
+| murray21aug1799: William Vans Murray, The Hague, to President John Adams, 21 August 1799, private | 420/447 | 94.0% | read in part |
 | no26: Murray to Timothy Pickering, No. 26, 13 January 1798 (duplicate), M42 roll and frame 4/0189 (#4030) | 29/30 | 96.7% | read |
 | no28: Murray to Timothy Pickering, No. 28, 23 January 1798, M42 roll and frame 4/0204-0212 (#4030) | 216/220 | 98.2% | read |
 | no35: Murray to Timothy Pickering, No. 35, 12 March 1798, with a postscript of 13 March (duplicate), M42 roll and frame 4/0295-0300 (#4030) | 132/137 | 96.4% | read |
@@ -33,9 +33,18 @@ Files: `pickering/transcription.txt`, `key.tsv`, `decode.py` (prints the counts)
 - No. 44, 28 May 1798: the plan of Daendels, De Winter and the moderates, two weeks before the coup of 12 June.
 - No. 97, 1 Oct 1799: Brune wanted a state of siege; Fouche stopped it.
 
-The plaintext stands on none of these pages. Four film pages were compared with the numbers in the review (roll 4 frames 0210 left, 0328 and 0371 left; roll 5 frame 0239 right): the numbers agree. Small notes: on 0371 left a clear "s" stands after 856 twice ("themselves") and a clear "e" after 830 ("free"); on 0239 right the clear word before "ignorance" may be "impenetrable", not "inimitable".
+The plaintext stands on none of these pages. Four film pages were compared with the numbers in the review (roll 4 frames 0210 left, 0328 and 0371 left; roll 5 frame 0239 right): the numbers agree. Small notes, settled by warrofua on the film on 26 Dec 2026 (issue #4032): on 0371 left (No. 44) a clear "s" stands after 856 in rows 0371L.02 and 0371L.03 ("themselves") and a clear "e" after 830 in row 0371L.04 ("free"); `transcription.txt` lists numbers only and leaves these letters out. On 0239 right (No. 97), line 2, the clear word before "ignorance" is "impenetrable", not "inimitable": "..netrable" is visible, the start is lost in the gutter. No number and no share changes.
 
-The later tables of the author (#3781, 25 Dec) also fill words of the letter to Adams (the author counts 410 of 447, then more). They are not applied to that letter yet; the count 376 stands.
+## The later tables applied to the letter to Adams (26 Dec 2026)
+
+The author posted two more lists in #3781 on 25 Dec: 230 numbers of the letter with the clerk's value and the film frame, and rows of WE025 from J. Q. Adams at Berlin (1800) and W. H. Crawford at Paris (1814). They are now in `key.tsv`; each new row names its frame or its row.
+
+- 30 values that stood as "placed" have the clerk's word. Corrected on the way: 1436 is "ence" (not "rence") and 1064 is "pa" (not "pat").
+- Nine values come from the block rule: 44 monarch, 206 rea, 506 rela (the author gives "relat"; in Crawford's "relation" and here the next number is "tion"), 580 ded, 603 did, 648 extrem, 893 after, 1107 we, 1208 pu.
+- Not counted: 83 "minister" and 1239 "not" (one figure changed), 1382 "thought" and 31 "objection" (one row from the place that the rule gives), and the values from the sense.
+- Count: 420 of 447 words whole. The author's own count after the first list was 410; for the second list the author gives numbers, not words.
+- Seen in the review: roll 4, frames 0191 right, 0214 left, 0216 left and 0302 right (252, 333, 461, 811, 1133, 1212, 1376 and 1474 are as the author gives them); M34 roll 17, frames 0156, 0157 and 0159 (Crawford's 189 did, 306 rela, 380 ded, 508 after, 144 extrem, 784 thought). The other frames were not opened. Most of the values also stand in `pickering/key.tsv` with the grade "clerk".
+- The new sentence: "a monarchical [minister] would [not] be attended to on Such a point". "Monarchical" is well supported; the other two words each need one figure changed.
 
 ## What was corrected
 
@@ -43,94 +52,52 @@ The first post had 1313 give, 847 not used, 322 ger, 213 who, 769 ffer, 1582 for
 
 ## The man he met
 
-The name is spelled 1074.1276 1133.705.1235.894. The key gives "m" and "der"; the rest is from the context. In despatch No. 88 of 21 August (the date was given as 31 August here until 26 Dec 2026; corrected by warrofua from M42 roll 5, frames 0210 and 0212, not seen in the review) Murray names "M. Vandergoes" for the same remark about Prussia, and spells the name in other numbers. This makes Van der Goes, agent for foreign affairs, very probable.
+The name is spelled 1074.1276 1133.705.1235.894. The key gives "mr", "van", "der" and "es"; "go" is from the context. In despatch No. 88 of 21 August (the date was given as 31 August here until 26 Dec 2026; corrected by warrofua from M42 roll 5, frames 0210 and 0212, not seen in the review) Murray names "M. Vandergoes" for the same remark about Prussia, and spells the name in other numbers. This makes Van der Goes, agent for foreign affairs, very probable. The clerk also has 1133 "van" (roll 4, frame 0216 left, seen in the review) and 894 "es", so only 1235 "go" is still from the context (the clerk has 1285).
+
+The author adds (26 Dec, frames and book not opened in the review): despatch No. 93 of 7 September 1799 (roll 5, frame 0224 left) has the same plan, "a royal executive in the House of Orange". Colenbrander, Gedenkstukken III (1907), prints a very similar proposal that J. H. Mollerus took to the Hereditary Prince in September 1799, after talks with Van der Goes. No source seen by the author names Murray as its origin.
 
 ## Checks
 
 - All 681 numbers of the Founders text (Wayback copy) stand in the same order as the values of the issue.
 - Film frames of M42 roll 5 (0208, 0211, 0213, 0225) and roll 4 (0407) viewed: they show the corrected values 21, 258, 322, 526, 585, 608, 674, 847, 1056, 1174, 1313 and 1582, and 14 values that the first post had from the context.
 - Despatch No. 94 (frame 0225) has the same plan: "a royal executive hereditary in the house of Orange", "a house of representatives", an independent judiciary.
-- Not checked: the other clerk values one by one, and the shuffle test of the issue.
+- Not checked: the clerk values one by one (apart from the frames named above), and the shuffle test of the issue.
 
 ## Transcription doubts
 
 - 1[6]7[9] (in "indivisibility") - read: 1079; checked: decode (image of the manuscript not seen; the brackets are those of the edition); 1079 is "bi", which the word needs.
-- 94[3] ("in") and 154[3] (end of "senate") - read: 943, 1543; checked: decode (image of the manuscript not seen); both values come only from the context and count as holes.
-- 1123, 1235, 1393, 1573, 838, 878, 1163, 322 - read: as printed; checked: decode (image of the manuscript not seen); the author reports that each is one figure away from a value written by the clerk (1128, 1285, 1398, 1578, 238, 879, 463, 822). Only the manuscript can settle them.
+- 94[3] ("in") and 154[3] (end of "senate") - read: 943, 1543; checked: decode (image of the manuscript not seen); both values come only from the context and count as holes (the clerk has 948 "in" and 1548 "e").
+- 83, 1123, 1235, 1239, 1393, 1573, 838, 878, 1163, 322 - read: as printed; checked: decode (image of the manuscript not seen); the author reports that each is one figure away from a value written by the clerk (88, 1128, 1285, 1289, 1398, 1578, 238, 879, 463, 822). Only the manuscript can settle them.
 
 ## Remaining gaps
 
 - murray21aug1799.g03 `1419` (#) - blocker: open-codes: no value for 1419
-- murray21aug1799.g04 `1573` ([had]) - blocker: open-codes: value of 1573 from the context only
-- murray21aug1799.g08 `1074.1276` (m[r]) - blocker: open-codes: value of 1276 from the context only
-- murray21aug1799.g09 `1133.705.1235.894` ([van]der[goes]) - blocker: open-codes: value of 1133, 1235, 894 from the context only
-- murray21aug1799.g18 `506.1399` ([rela]tion) - blocker: open-codes: value of 506 from the context only
-- murray21aug1799.g34 `1107.977.1152` ([we]aken) - blocker: open-codes: value of 1107 from the context only
-- murray21aug1799.g39 `1109.676.772` (const[ant]) - blocker: open-codes: value of 772 from the context only
+- murray21aug1799.g04 `1573` ([had]) - blocker: open-codes: printed 1573; the clerk has 1578 "had"
+- murray21aug1799.g09 `1133.705.1235.894` (vander[go]es) - blocker: open-codes: 1235 "go" from the context; the clerk has 1285
 - murray21aug1799.g40 `802` (#) - blocker: open-codes: no value for 802
-- murray21aug1799.g50 `1360.779` ([driven]) - blocker: open-codes: value of 1360, 779 from the context only
-- murray21aug1799.g56 `1064.712.941.227` ([pat]triots) - blocker: open-codes: value of 1064 from the context only
-- murray21aug1799.g57 `756.842.892.894` (themselu[es]) - blocker: open-codes: value of 894 from the context only
+- murray21aug1799.g50 `1360.779` ([driven]) - blocker: open-codes: 1360 "dri" from the context; the block rule points to "vention"
 - murray21aug1799.g61 `1156` (#) - blocker: open-codes: no value for 1156
 - murray21aug1799.g67 `1066` (#) - blocker: open-codes: no value for 1066
-- murray21aug1799.g69 `1212.1528.499.1132.1245` ([affi]liated) - blocker: open-codes: value of 1212, 1528 from the context only
-- murray21aug1799.g82 `1064.712.941.227` ([pat]triots) - blocker: open-codes: value of 1064 from the context only
-- murray21aug1799.g89 `727.461.1436` (ab[horrence]) - blocker: open-codes: value of 461, 1436 from the context only
-- murray21aug1799.g95 `948.580` (in[deed]) - blocker: open-codes: value of 580 from the context only
-- murray21aug1799.g105 `779.1376.1548` ([ventur]e) - blocker: open-codes: value of 779, 1376 from the context only
-- murray21aug1799.g114 `44.1308.1432` (#ical) - blocker: open-codes: no value for 44
-- murray21aug1799.g115 `83` (#) - blocker: open-codes: no value for 83
-- murray21aug1799.g119 `1271.1004` ([advis]ed) - blocker: open-codes: value of 1271 from the context only
-- murray21aug1799.g127 `1382` (#) - blocker: open-codes: no value for 1382
-- murray21aug1799.g130 `603` ([did]) - blocker: open-codes: value of 603 from the context only
-- murray21aug1799.g136 `493` ([plan]) - blocker: open-codes: value of 493 from the context only
-- murray21aug1799.g139 `353` ([before]) - blocker: open-codes: value of 353 from the context only
-- murray21aug1799.g141 `1115.420.1003.1276.1253.1251.1308.1548` (aberc[rom]bie) - blocker: open-codes: value of 1276, 1253 from the context only
-- murray21aug1799.g152 `738.529.494` (o[ran]ge) - blocker: open-codes: value of 529 from the context only
-- murray21aug1799.g158 `838` ([with]) - blocker: open-codes: value of 838 from the context only
-- murray21aug1799.g160 `943.1482.1027.705.517` ([in] surrendering) - blocker: open-codes: value of 943 from the context only
-- murray21aug1799.g175 `954.1123.631.1255.590` (he[re]ditary) - blocker: open-codes: value of 954, 1123, 631, 1255, 590 from the context only
+- murray21aug1799.g115 `83` ([minister]) - blocker: open-codes: printed 83; the clerk has 88 "minister"
+- murray21aug1799.g117 `1239` ([not]) - blocker: open-codes: printed 1239, which is "those" for the clerk; the sentence wants 1289 "not"
+- murray21aug1799.g119 `1271.1004` ([advis]ed) - blocker: open-codes: value of 1271 from the context only ("advis" or "beg")
+- murray21aug1799.g127 `1382` ([thought]) - blocker: open-codes: "thought" stands one row from the place that the block rule gives
+- murray21aug1799.g158 `838` ([with]) - blocker: open-codes: printed 838; the clerk has 238
+- murray21aug1799.g160 `943.1482.1027.705.517` ([in] surrendering) - blocker: open-codes: printed 943; the clerk has 948; 1027 is "renewal" for the clerk, "ren" fits here
+- murray21aug1799.g175 `954.1123.631.1255.590` (he[re]ditary) - blocker: open-codes: 1123 is "va" for the clerk; "re" is 1128
 - murray21aug1799.g180 `1530.303.704` (h[ou]se) - blocker: open-codes: value of 303 from the context only
-- murray21aug1799.g189 `1184.751.1260.227` ([appointments]) - blocker: open-codes: value of 751 from the context only
-- murray21aug1799.g197 `892.570` (u[nity]) - blocker: open-codes: value of 570 from the context only
-- murray21aug1799.g200 `631.828.1308.1079.499.295` ([divisibility]) - blocker: open-codes: value of 828 from the context only
-- murray21aug1799.g204 `948.478.618` ([independent]) - blocker: open-codes: value of 478 from the context only
-- murray21aug1799.g211 `1115.420.1003.1276.738.1074.1079.1548` (aberc[r]ombie) - blocker: open-codes: value of 1276 from the context only
-- murray21aug1799.g223 `1393` ([their]) - blocker: open-codes: value of 1393 from the context only
-- murray21aug1799.g224 `854.573.1297.181` ([ca]pitulation) - blocker: open-codes: value of 854 from the context only
-- murray21aug1799.g229 `878` ([and]) - blocker: open-codes: value of 878 from the context only
-- murray21aug1799.g234 `704.1161.1543` (senat[e]) - blocker: open-codes: value of 1543 from the context only
+- murray21aug1799.g223 `1393` ([their]) - blocker: open-codes: printed 1393; the clerk has 1398
+- murray21aug1799.g229 `878` ([and]) - blocker: open-codes: printed 878; the clerk has 879
+- murray21aug1799.g234 `704.1161.1543` (senat[e]) - blocker: open-codes: printed 1543; the clerk has 1548
 - murray21aug1799.g239 `1164` (#) - blocker: open-codes: no value for 1164
-- murray21aug1799.g242 `892.570` (u[nity]) - blocker: open-codes: value of 570 from the context only
-- murray21aug1799.g244 `1158.1021.1102.676.252` ([administration]) - blocker: open-codes: value of 252 from the context only
-- murray21aug1799.g280 `603` ([did]) - blocker: open-codes: value of 603 from the context only
-- murray21aug1799.g282 `1444` ([come]) - blocker: open-codes: value of 1444 from the context only
-- murray21aug1799.g300 `893` ([after]) - blocker: open-codes: value of 893 from the context only
-- murray21aug1799.g312 `1108.738.1276` ([f]o[r]) - blocker: open-codes: value of 1108, 1276 from the context only
-- murray21aug1799.g322 `31` (#) - blocker: open-codes: no value for 31
-- murray21aug1799.g325 `493` ([plan]) - blocker: open-codes: value of 493 from the context only
-- murray21aug1799.g327 `1013.738.1474` (vio[lent]) - blocker: open-codes: value of 1474 from the context only
+- murray21aug1799.g322 `31` ([objection]) - blocker: open-codes: "objection" stands one row from the place that the block rule gives
 - murray21aug1799.g331 `990.597` (for#) - blocker: open-codes: no value for 597
-- murray21aug1799.g333 `1444` ([come]) - blocker: open-codes: value of 1444 from the context only
-- murray21aug1799.g338 `648` (#) - blocker: open-codes: no value for 648
-- murray21aug1799.g339 `1155.1228.818` (haz[ard]) - blocker: open-codes: value of 818 from the context only
-- murray21aug1799.g354 `1208.672.704.227` ([pu]lses) - blocker: open-codes: value of 1208 from the context only
-- murray21aug1799.g360 `668` ([were]) - blocker: open-codes: value of 668 from the context only
-- murray21aug1799.g365 `1163` ([be]) - blocker: open-codes: value of 1163 from the context only
-- murray21aug1799.g367 `1108.1276.1115.710.1075` ([fr]an[ce]) - blocker: open-codes: value of 1108, 1276, 1075 from the context only
-- murray21aug1799.g369 `493` ([plan]) - blocker: open-codes: value of 493 from the context only
-- murray21aug1799.g374 `333.580` ([landeed]) - blocker: open-codes: value of 333, 580 from the context only
-- murray21aug1799.g377 `668` ([were]) - blocker: open-codes: value of 668 from the context only
-- murray21aug1799.g378 `997.834` ([bea]ten) - blocker: open-codes: value of 997 from the context only
-- murray21aug1799.g380 `1482.692.227` (sur[ance]s) - blocker: open-codes: value of 692 from the context only
-- murray21aug1799.g381 `668` ([were]) - blocker: open-codes: value of 668 from the context only
-- murray21aug1799.g387 `751` ([point]) - blocker: open-codes: value of 751 from the context only
-- murray21aug1799.g409 `601.763.811` (terri[ble]) - blocker: open-codes: value of 811 from the context only
-- murray21aug1799.g417 `477.300.710` (#russian) - blocker: open-codes: no value for 477
-- murray21aug1799.g421 `1483` (#) - blocker: open-codes: no value for 1483
-- murray21aug1799.g430 `1482.1142.710.580` ([surroundeed]) - blocker: open-codes: value of 1142, 580 from the context only
-- murray21aug1799.g436 `1145.322.462` ([dangerous]) - blocker: open-codes: 322 has the value "sent" on film; probably 822 "ger" was meant
-- murray21aug1799.g443 `206.672` (#l) - blocker: open-codes: no value for 206
+- murray21aug1799.g365 `1163` ([be]) - blocker: open-codes: printed 1163; the clerk has 463
+- murray21aug1799.g378 `997.834` ([beaten]) - blocker: open-codes: value of 997 from the context only
+- murray21aug1799.g417 `477.300.710` ([glo]russian) - blocker: open-codes: value of 477 from the context only
+- murray21aug1799.g421 `1483` ([else]) - blocker: open-codes: value of 1483 from the context only
+- murray21aug1799.g430 `1482.1142.710.580` ([surrounded]) - blocker: open-codes: value of 1142 from the context only
+- murray21aug1799.g436 `1145.322.462` (dan[ger]ous) - blocker: open-codes: 322 is "sent" for the clerk; probably 822 "ger" was meant
 - no26 0189L.15 `679.1047` (commit.te) - blocker: open-codes: value from the sense, a parallel or a changed figure
 - no28 0209R.16 `756.842.850.227` (them.sel.ve.s) - blocker: open-codes: value from the sense, a parallel or a changed figure
 - no28 0210L.10 `127` (france) - blocker: open-codes: value from the sense, a parallel or a changed figure
@@ -247,8 +214,9 @@ The name is spelled 1074.1276 1133.705.1235.894. The key gives "m" and "der"; th
 - [x] clear-pages: the clear parts of the letter.
 - [x] known-keys: the clerk values and WE025.
 - [x] print: Ford 1912 used by the author; Hill 1971 and Van der Jagt 2008 not seen.
-- [ ] key-rebuild: the author posted more clerk values (issue #3781, 25 Dec); used for the despatches, not yet for the letter to Adams.
-- [ ] retry: after that.
+- [x] key-rebuild: the later clerk values and WE025 rows of the author (issue #3781, 25 Dec) applied to all seven documents.
+- [x] retry: letter to Adams 376 to 420 of 447 words (26 Dec 2026).
+- [ ] siblings, again: the six open numbers and eight values from the sense may stand under a clerk's word in other despatches of rolls 4 and 5.
 - [ ] physical: the manuscript is not online as far as known.
 
 ## Who

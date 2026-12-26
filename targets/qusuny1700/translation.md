@@ -3,7 +3,7 @@
 ## 1. Upper Cipher Block (`U_L02` to `U_L10`, Alchemical Recipe)
 
 > **Recipe for [alchemical amalgam / *rzīqm*]:**
-> Namely, that you take *[smudged: ...zūt?]*, a dirham;
+> Namely, that you take *[smudged; not read]*, a dirham (or perhaps: six dirhams);
 > and sal ammoniac (*nushādir*), a dirham;
 > and corrosive sublimate (*sulaymānī*), a dirham;
 > and silver (*qamar*, "the Moon"), a dirham;

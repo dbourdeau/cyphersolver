@@ -26,7 +26,9 @@ Spelling: the key has 24 letters and no umlaut; the umlauts of the plain text (C
 - **Probable (4)**: {Erfordensibus} (the cipher gives "erfordenisbus", a copyist's si/is metathesis; Erfordensis = of Erfurt); {behüten} (first sign of L6 at the binding edge); {seinen} (the cipher gives "neinen": s enciphered for i); {Zeugen} (first sign of L9 at the binding edge).
 - **Restored (2)**: ge[w]onnen (a letter lost in the binding at the start of L5; "ge[s]onnen", demanded, is also possible); [T]eufel (first letter in the binding).
 - **Unresolved (1)**: ‹diengs› (cipher "buxswi" read with certainty; sense "Dings" = things? or a slip for "dienst").
-- **Read by sense, restored excluded: 29/32 = 90.6%**; with the 2 restored words 31/32 = 97%. Under Daniel's 95% rule (restored words are not read as sense): **read in part**.
+- **Read (sure words only, README read bar): 25/32 = 78.1%**; 7 holes (4 probable, 2 restored, 1 unresolved). With the
+  probable words 29/32 = 90.6%, with the restored words too 31/32 = 97%: **read in part**. Recounted 26 Dec 2026: the
+  90.6% first filed as the read share counted the probable words.
 
 ## Translation
 

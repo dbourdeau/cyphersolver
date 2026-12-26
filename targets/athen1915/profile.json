@@ -698,7 +698,7 @@
    "Google Gemini, as stated in the PR"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -746,6 +746,15 @@
    ],
    "what": "Second reading of the same seven telegrams, made separately by Brice Dudout with Claude agents and published in PR #3561 (15:52 UTC; PR #3548: 14:31 UTC). The two transcriptions have the same 287 groups after one correction on f. 443 (78084). Both use the same published book, so this checks the copying, not the values.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Synced targets/athen1915 Parts 1-3 against live ww1ciphers.com/chapter/satzbuch-mackensen and audited all 90 Mackensen message pages on that site (72 non-Roll-854 across Early Variant, Bukarest/Konstantinopel, Konstantinopel-von Lossow, Sofia, Athens Rolls 694/695, and Galatz; plus 18 Roll 854). 56 previously open lines (61 occurrences: 37 lines / 41 groups in Part 1; 19 lines / 20 groups in Part 2, including 54078 = a785-40 -> b783-40 Lörrach twice) are now in the published table, plus already-exact 67427 (b277-74) updated from genutzt to gesandt(e). Provenance check: of the 56 newly published values, only 26960 (b603-69 = Zukunft) is attested on that site from another telegram (Galatz, 8 Dec 2026); 37153 (b538-71 = überwiesen) appears unread ('?') on Roll 759 f.669 and gets its value from Roll 854 f.477 only; the other 54 newly published values (all 37 in Part 1 and 17 in Part 2) occur only in Roll 854 telegrams added in December 2026 and are not independent checks. Updated gloss 67427 = gesandt(e) is independently attested in Galatz (10 Dec 2026). All 6 open lines of Part 3 (athen1915-14) and 65414 remain unchanged in the chapter table.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -771,7 +780,8 @@
    {
     "who": "lasry",
     "role": "key or decipherment used",
-    "note": "The Yellow \"Mackensen\" Satzbuch and its letter groups, The WWI Cipher Repository."
+    "note": "The Yellow \"Mackensen\" Satzbuch and its letter groups, The WWI Cipher Repository. George Lasry agreed on 26 December 2026 (PR #4042) that the values used in these telegrams stay in this folder, with name and link.",
+    "source": "https://www.ww1ciphers.com/chapter/satzbuch-mackensen"
    },
    {
     "who": "johansson",
@@ -801,9 +811,14 @@
   "key_file": "athen1915_key_attested.tsv",
   "gaps": [
    {
-    "item": "42 groups on 38 lines of the book that have no published value",
+    "item": "60 groups on 55 lines whose published value rests only on telegrams of this same roll",
     "blocker": "open-codes",
-    "detail": "Each stands between two published words; the words in brackets are proposals."
+    "detail": "The published table and the contributor read them alike, but no other telegram supports them yet. They stand in the reading and are not counted as read. Another telegram with the same group would settle each one."
+   },
+   {
+    "item": "56284 (b844-62) in telegram 5, one line of the book that has no published value",
+    "blocker": "open-codes",
+    "detail": "Stands before 15308 (drop last three letters) in athen1915-05. The other 37 Part 1 lines (41 occurrences) are counted as published since December 2026; all 37 published entries rest on telegrams of this same roll (Roll 854) and are not independent checks."
    },
    {
     "item": "two groups with exchanged figures (88513, 21438)",
@@ -811,14 +826,9 @@
     "detail": "Read as 88531 and 21348."
    },
    {
-    "item": "part 2: 22 groups on 22 lines of the book that have no published value",
+    "item": "part 2: 4 groups on 4 lines of the book that have no published value",
     "blocker": "open-codes",
-    "detail": "Among them 68336 and the two groups of the place on f. 521. 62714 = Bauer (four times) is counted as published since 24 December 2026; the published entry rests on telegrams of this same roll and is not an independent check."
-   },
-   {
-    "item": "part 2: 54078, a place name, twice on ff. 280-281",
-    "blocker": "open-codes",
-    "detail": "The Athens page 785 is not yet placed in the book."
+    "detail": "68336 and 56068 on ff. 280-281, and the two groups of the place on f. 521 (11448, 03817). 19 other Part 2 lines (20 occurrences, including 54078 = b783-40 Lörrach twice with Athens 785 = Bukarest 783 now in Table 3) plus 62714 = Bauer (four times) are counted as published since December 2026: only 26960 = b603-69 Zukunft is attested on that site from another telegram (Galatz, 8 December 2026); the other 18 newly published values (including 37153 = überwiesen, which appears unread '?' on Roll 759 f. 669) and 62714 rest on telegrams of this same roll and are not independent checks."
    },
    {
     "item": "part 2: two slips of the clerk (47241, 68811)",
@@ -955,7 +965,7 @@
     "read_share": 0.842,
     "cipher_words": 57,
     "holes": 9,
-    "summary": "Agent \"Süd 70\" is reliable and has travelled as ordered; make his return possible. His name and the place are open.",
+    "summary": "Reporting post Lörrach reports that agent \"Süd 70\" is reliable and has travelled as ordered; make his return to Lörrach possible. His surname and hometown remain open.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3548 (AI agent, for the maintainers); not a person",
@@ -1040,16 +1050,16 @@
     "translation": "translation_en_part2.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.949,
+    "read_share": 0.966,
     "cipher_words": 59,
-    "holes": 3,
+    "holes": 2,
     "summary": "Payments to agents 14, 16, 18, 20 and 22, passed to Sofia, are to stop, or they will be paid twice.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3548 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Two full German sentences; 3 of 59 groups open, and the sentence fixes their sense."
+     "note": "Two full German sentences. Reviewed with 3 of 59 groups open; since PR #4042 Zukunft (26960) has a published value from another telegram, and 2 stay open."
     }
    },
    {
@@ -1066,7 +1076,7 @@
     "cipher_words": 14,
     "holes": 5,
     "summary": "A car is to be ready for Bauer at an unread place.",
-    "note": "9 of 14 groups have a value (including 62714 = Bauer, now published on ww1ciphers.com/chapter/satzbuch-mackensen); both sentences still rest on lines without a published value."
+    "note": "12 of 14 groups now have a value in the published table (96115 = bereitstellen, 27340 = Obersten, 10230 = Heeresleitung, plus 62714 = Bauer from PR #3857; all four rest on Roll 854 only and are not independent checks); only the two groups of the place name (11448, 03817) remain open. Kept as decoded, not read pending maintainer reading_review."
    },
    {
     "doc": "athen1915-12",
@@ -1225,9 +1235,9 @@
   ],
   "notes": "No image in the repository.",
   "key_evidence": "The code book is published from other telegrams; the same page rule fits these five.",
-  "fraction_read": 0.916,
+  "fraction_read": 0.917,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay_athen1915.py: 367 of 411 groups; replay_athen1915_part2.py: 261 of 287; replay_athen1915_part3.py: 213 of 219, less 65414 (Bedenken in the table, Bedeckung in the reading) = 212. Together 840 of 917 groups (five-figure, four-figure and letter groups); the others are open lines, slips and the corrected word."
+  "fraction_read_source": "841 of 917 groups (five-figure, four-figure and letter groups). The three replay scripts give 408 of 411, 281 of 287 and 213 of 219 groups a value from the published table; less 65414 (Bedenken in the table, Bedeckung in the reading) that is 901 of 917 (98.3%). Of these, 60 groups on 55 lines came into the table in December 2026 from telegrams of this same roll only (PR #4042). They are no separate evidence and are not counted as read. 26960 = Zukunft is counted: another telegram (Galatz) has it."
  }
 }

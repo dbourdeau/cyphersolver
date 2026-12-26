@@ -19,31 +19,33 @@
     "source": "none"
    },
    "length": {
-    "tokens": 20,
-    "distinct": 4,
+    "tokens": 54,
+    "distinct": 6,
     "unit": "symbols",
-    "measured": false
+    "measured": true,
+    "file": "words.tsv"
    },
    "transcription": {
     "by": "llm from images",
     "source": "HDL IIIF images: all 392 pages at 1100 px, cipher words at full resolution",
     "image_quality": "good",
-    "notes": "10 certain cipher words (about 20 numeral signs among clear consonants) + 3 doubtful words on f. 50r; see transcription.txt"
-   }
+    "notes": "24 cipher words; the tokens are the numeral and hook signs in words.tsv, consonants not counted. The first list of 9 Dec 2026 is transcription.txt."
+   },
+   "read": "read in part"
   }
  ],
  "system": {
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Vowel-only substitution: single English words with vowels replaced by the scribe's own numerals counted from 2 (a=2, e=3, i=4 inferred, o=5, u/v=6), consonants in clear; used in recipe and charm headings.",
+  "summary": "Vowel-only substitution: English words with the vowels written as the scribe's own numerals (2 or a hook = a, 3 = e, 4 = i, 5 = o, 6 = u/v, 66 = w), consonants in clear; used for single words and once for a whole sentence.",
   "symbol_kind": "digits and letters",
-  "distinct_symbols": 4,
+  "distinct_symbols": 6,
   "diacritics": {
    "used": false
   },
   "homophones": {
-   "used": false
+   "used": true
   },
   "nomenclator": {
    "present": false
@@ -55,7 +57,7 @@
   "word_division": "kept",
   "doubled_letters": "written twice",
   "sibling_key": "none",
-  "notes": "Numeral shapes match the red item numbers 28-37 on f. 50r (same scribe). A display form of 2 on f. 163r looks like a hooked n."
+  "notes": "Numeral shapes match the scribe's red item numbers on ff. 49v-50r. The hook (ff. 50r, 163r) is a second form of a."
  },
  "conditions": {
   "prior_solution": {
@@ -69,7 +71,7 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Brice Dudout set the task (target from the 'Easiest to try' list) and the rules; no reading input.",
+  "human_role": "Brice Dudout set the task (target from the 'Easiest to try' list) and the rules; no reading input. Joshua Farrow directed the further reading of 26 Dec 2026 (issue #4240).",
   "tools": [
    "HDL IIIF image fetch",
    "Pillow crops",
@@ -78,11 +80,12 @@
   ],
   "models": [
    "claude-sonnet-5-5",
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-10-28",
-  "last_date": "2026-12-09"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -143,45 +146,66 @@
    "technique": [
     "manual reconstruction"
    ]
+  },
+  {
+   "kind": "reading",
+   "date": "2026-12-26",
+   "what": "Joshua Farrow (issue #4240): the hook read as a second a, 4 = i shown from the scribe's item numbers; 13 more sure words on ff. 50r and 163r, 3 probable, 1 open.",
+   "result": "worked",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "kind": "verification",
+   "date": "2026-12-26",
+   "what": "Review of #4240: ff. 50r, 111r, 143r and 163r compared with the Huntington images; the loop also numbers the 4th experiment on f. 143r. 20 of 24 words sure.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The cipher signs are the scribe's own numerals (shapes from the red item numbers on f. 50r); one vowel key a=2, e=3, o=5, u=6 gives English words that fit every recipe or charm heading; the f. 158r heading, found after the key was fixed, fits it (e=3 three times) and is confirmed by the clear blood charm that follows it, which f. 102v gives under the clear heading 'To staunche blode'. No shuffled-key test: too few words.",
+  "method_basis": "The cipher signs are the scribe's own numerals (item numbers on ff. 49v-50r and 143r). One vowel key gives English words in every place; the sentence on f. 163r and the heading on f. 158r have parallels in clear in the same book.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "class": "read in part",
   "key": "recovered",
-  "fraction_read": 0.7,
+  "fraction_read": 0.833,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/hm64_reading.md, recounted at maintainer review 9 Dec 2026: 7 read of 10 certain cipher words (mesell, ceruse, mesel, charme, stanche, blode, cherme). Holes: 'traveleth' (163r; its first vowel sign, a display form found only here, is read 2 from context alone, marked probable by the contributor), 111r SC6e6NT and 143r 2B2?d2?. The contributor counted 8 of 10, with traveleth read. The three doubtful f. 50r words are not counted (not shown to be cipher).",
+  "fraction_read_source": "words.tsv: 20 of 24 cipher words sure; holes: swewenge, maris, swiv[i]ng (probable) and f. 143r (open).",
   "verification": [
    "historical consistency"
   ],
-  "notes": "Read in part (9 Dec 2026, Brice Dudout, PR #1591; recounted at review: 7 of 10). Whole volume swept; 111r and 143r unresolved; traveleth's display sign probable; f. 50r odd words may not be cipher. The Huntington's Verso commentary had already said that vowels are swapped for numbers on f. 163r (no table or reading).",
+  "notes": "Read in part, open avenues. Key and first seven words Brice Dudout (PR #1591); thirteen more words Joshua Farrow (issue #4240).",
   "gaps": [
    {
-    "item": "f. 163r TRɲ63LETH ('traveleth'): the first vowel sign",
-    "blocker": "too-short",
-    "detail": "a display form found only here; read 2 = a from context; an enlarged image check of the sign against the scribe's display 2 could make it sure (images not reachable from the review session)"
-   },
-   {
-    "item": "f. 111r SC6e6NT",
-    "blocker": "too-short",
-    "detail": "the key gives 'scueunt', no word; single occurrence, no repeat or parallel; 'sweven(ing)' fits the sense, not the signs"
-   },
-   {
-    "item": "f. 143r 2B2?d2?",
+    "item": "f. 143r a, B 2 ? d r y",
     "blocker": "illegible",
-    "detail": "small cursive after 'kepe the from lecherye'; two signs not read; may be a note, not cipher; a closer reading of the hand is still possible"
+    "detail": "one crossed stroke, t or l"
    },
    {
-    "item": "f. 50r items 35-36, three odd words",
-    "blocker": "illegible",
-    "detail": "dots and loops, not the numerals; whether they are cipher at all is open; not counted"
+    "item": "f. 111r b, swiv[i]ng",
+    "blocker": "too-short",
+    "detail": "one i is not written"
+   },
+   {
+    "item": "f. 50r a, swewenge",
+    "blocker": "too-short",
+    "detail": "every sign has a value; the spelling is not found elsewhere"
+   },
+   {
+    "item": "f. 50r b, maris",
+    "blocker": "workable",
+    "detail": "the 4 needs a larger image"
+   },
+   {
+    "item": "possible missed words with the looped 4",
+    "blocker": "workable",
+    "detail": "a second sweep of the volume"
    }
   ],
   "credits": [
@@ -190,30 +214,45 @@
     "role": "solution",
     "note": "Brice Dudout, with AI agents: full-volume sweep, transcription, key a=2 e=3 o=5 u=6 and the reading of the cipher words (dudout/); PR #1591",
     "date": "2026-12-09"
+   },
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "Thirteen more sure words, 4 = i and the hook = a, with Anthropic Claude (CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4240"
    }
   ],
-  "key_file": "dudout/hm64_key.json",
+  "key_file": "key.json",
   "texts": [
    {
     "doc": "HM64",
-    "label": "HM 64, cipher words in recipe and charm headings, ff. 102v, 111r, 143r, 158r, 163r",
-    "transcription": "transcription.txt",
-    "reading": "dudout/hm64_reading.md",
+    "label": "HM 64, cipher words on ff. 50r, 102v, 111r, 143r, 158r, 163r",
+    "transcription": "words.tsv",
+    "reading": "reading.md",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.7,
-    "summary": "Cipher hides the key word of recipe and charm headings: how to make a man seem a leper ('seme a mesell', with ceruse in his pottage), 'a good charme to stanche blode', a charm 'for a woman that traveleth of childe', 'a cherme for wicked wights'.",
-    "note": "Recount at review (9 Dec 2026): 7 read of 10 cipher words; traveleth is a hole because its first vowel sign is read from context only (contributor: 8 of 10). The floor for short texts (2 holes) does not hold with 3 holes.",
+    "read_share": 0.833,
+    "summary": "Cipher hides words about sex, childbirth and charms: a trick to look like a leper, a charm to stop bleeding, a charm for evil beings, and a birth charm to be tied to a woman's right thigh.",
+    "note": "The floor for short texts (2 holes) does not hold with 4 holes.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "by": "PR review of #4240 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-09",
-     "note": "Read the transcription and the reading table: the seven read words each complete their heading as ordinary Middle English ('for to make won to seme a mesell', 'take ceruse & do hit in thy potages', 'a good charme to stanche blode', 'here is a cherme for wicked wights'); 158r is backed by the clear blood charm that follows it. Holes are scattered single words (traveleth probable, 111r and 143r unread). Images not seen by this reviewer."
+     "date": "2026-12-26",
+     "note": "Each word completes its clear sentence in ordinary late Middle English; f. 163r gives one whole sentence. Ff. 50r, 111r, 143r and 163r compared with the images. Holes: three probable words and one unread."
     },
-    "cipher_words": 10,
-    "holes": 3
+    "cipher_words": 24,
+    "holes": 4,
+    "decryption": "decryption.txt",
+    "cipher_markup": "⟦⟧"
    }
-  ]
+  ],
+  "key_evidence": "The numerals are attested as numbers in clear by the same scribe (24, 34 and the 4th experiment for 4 = i). F. 102v has the charm of f. 158r under the clear heading 'To staunche blode'; f. 111v has 'a woman that travelithe for childe' in clear.",
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "too short",
+   "notes": "54 signs in 24 single words. Instead the contributor tried all 120 ways to give a, e, i, o, u to the five numerals against ten words that stand in clear elsewhere in the book: the key gives all ten, the next best five. Not run again at review."
+  }
  }
 }

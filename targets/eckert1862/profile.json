@@ -587,6 +587,15 @@
    "kind": "verification",
    "what": "Comparison with print, sample fixed beforehand (hashed locally): Claude agents compared 72 telegrams with 19 texts, 16 in print, 56 not found in the texts listed in SOURCES.tsv, which does not mean unpublished. Added afterwards, outside the rule: 927 of 1,009 printed words of 21 telegrams agree with the reading. One date heading corrected (21-56, 30 Nov 1866).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Issues #4227, #4229 and #4249 (Joshua Farrow with Claude): War Department drafts on film M473 prove fourteen words of Cipher No. 10, six of them new; eight of the twelve holes of 22 December are closed; three more telegrams; eight telegrams on the making of Book No. 9.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -738,6 +747,12 @@
     "role": "key or decipherment used",
     "source": "https://hdl.huntington.org/digital/collection/p16003coll11/id/1167",
     "note": "Cipher Book No. 5, meanings filled in by hand (mssEC 49-66)."
+   },
+   {
+    "who": "warrofua",
+    "role": "key corrected",
+    "date": "2026-12-26",
+    "note": "Joshua Farrow with Claude: words of Cipher No. 10 from the drafts on M473, three telegrams, and the wires on Book No. 9 (issues #4227, #4229, #4249)"
    }
   ],
   "texts": [
@@ -794,7 +809,13 @@
    {
     "doc": "mssEC19-p1-7",
     "label": "U3: Cipher No. 10 (mssEC19 p7)",
-    "reading_review": {"grade": "A", "by": "PR review of #3217 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "5 of 5 code words with the rebuilt No. 10 table. Read in full: a connected telegram. Ledger images not opened."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3217 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "5 of 5 code words with the rebuilt No. 10 table. Read in full: a connected telegram. Ledger images not opened."
+    },
     "transcription": "addition_2026-11-12/transcription/U3.txt",
     "decryption": "addition_2026-12-22/decoded/U3.txt",
     "reading": "addition_2026-12-22/reading/U3.md",
@@ -848,7 +869,13 @@
    {
     "doc": "mssEC16-22-no10",
     "label": "56 telegrams in Cipher No. 10 with no printed or online text found",
-    "reading_review": {"grade": "A", "by": "PR review of #3217 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "336 value words, no hole; decode_no10.py --check rerun. The opening of each telegram was read: connected English. Ledger images not opened."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3217 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "336 value words, no hole; decode_no10.py --check rerun. The opening of each telegram was read: connected English. Ledger images not opened."
+    },
     "transcription": "addition_2026-12-22/transcription/no10_no_print.txt",
     "decryption": "addition_2026-12-22/decoded/no10_no_print.txt",
     "reading": "addition_2026-12-22/reading/no10_read.md",
@@ -864,7 +891,13 @@
    {
     "doc": "mssEC16-22-no10",
     "label": "Nine telegrams in Cipher No. 10, one to three open words each",
-    "reading_review": {"grade": "B", "by": "PR review of #3217 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "85 of 97 value words. All nine read: the sense is clear, the open words are marked. Ledger images not opened."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3217 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "85 of 97 value words. All nine read: the sense is clear, the open words are marked. Ledger images not opened."
+    },
     "transcription": "addition_2026-12-22/transcription/no10_no_print.txt",
     "decryption": "addition_2026-12-22/decoded/no10_no_print.txt",
     "reading": "addition_2026-12-22/reading/no10_in_part.md",
@@ -875,12 +908,18 @@
     "holes": 12,
     "cipher_markup": "**",
     "summary": "Hooker's defence of General Butterfield, sent to Senators Morgan and Harris; Meigs on water, troops and the railroads in 1863; Stanton orders the arrest of a Mrs. Smith; an escort to New Mexico; a railroad guard; and Dana's order that General Carrington be held in custody.",
-    "note": "Code words only, marked ** in the reading file and counted by v10_relabel.py (words of their values); the rest of each telegram stands in clear in the ledger. Counted by code word 59 of 71. Open: Opal, Roland, lamb, lady, white, youth, irving, growl, reward (twice), romance, topple; guesses are given in the notes and counted as holes. The allowance for short texts is not used."
+    "note": "Code words only, marked ** in the reading file and counted by v10_relabel.py (words of their values); the rest of each telegram stands in clear in the ledger. Counted by code word 59 of 71. Open: Opal, Roland, lamb, lady, white, youth, irving, growl, reward (twice), romance, topple; guesses are given in the notes and counted as holes. The allowance for short texts is not used. On 26 Dec 2026 eight of the twelve holes were closed from the drafts on film M473 (addition_2026-12-26/readings.md); the count here is still that of 22 Dec."
    },
    {
     "doc": "mssEC16-22-no9",
     "label": "Five telegrams in Cipher No. 9 with no printed text found",
-    "reading_review": {"grade": "A", "by": "PR review of #3217 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "47 of 47 value words. Read: connected telegrams. Ledger images not opened."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3217 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "47 of 47 value words. Read: connected telegrams. Ledger images not opened."
+    },
     "transcription": "addition_2026-12-22/transcription/no9_no_print.txt",
     "decryption": "addition_2026-12-22/decoded/no9_no_print.txt",
     "reading": "addition_2026-12-22/reading/no9_read.md",
@@ -902,7 +941,13 @@
     "language": "en",
     "state": "read",
     "read_share": 0.999,
-    "reading_review": {"grade": "B", "by": "PR review of #3253 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "About 50 of the 133 telegrams read in the plain text: connected English; grammar rough where the first of several book forms is used, and a few word splits of the clerks left as written. final.py rerun: 2,734 of 2,736. Images not opened."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3253 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "About 50 of the 133 telegrams read in the plain text: connected English; grammar rough where the first of several book forms is used, and a few word splits of the clerks left as written. final.py rerun: 2,734 of 2,736. Images not opened."
+    },
     "summary": "War Department telegrams of early Reconstruction: Sheridan on the Rio Grande and at New Orleans, the suspected slaver Virgin in May 1866, the Memphis election of August 1867, the removal of state officers in Louisiana, Treasury inquiries at New Orleans.",
     "note": "Share over code words only: 2,734 of 2,736. reading.md is the literal decode, reading_plain.md writes out the clerks' split words and puns. One six-word service telegram is under 0.95. Reading grade left to a reviewer."
    }

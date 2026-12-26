@@ -216,7 +216,7 @@ def cabinet_html(st, honours=()):
     head = (f'<div class="cab-h"><p><b>{n}</b> of {len(TRACKS)} badges earned <span class="cmuted">&middot; {pts} of {NT * len(TRACKS)} tiers</span></p>'
             f'<p class="cab-leg">' + ''.join(f'<span>{medal("top", i + 1, 18, "md")}{TIERS[i]}</span>' for i in range(NT)) + '</p></div>')
     return (head + (f'<ul class="honours">{hon}</ul>' if hon else '') + (f'<ul class="cabinet">{"".join(lis)}</ul>' if lis else '')
-            + (f'<p class="lock-h">Still to earn</p><ul class="locked">{lock}</ul>' if lock else ''))
+            + (f'<details class="lock-h"><summary>Still to earn</summary><ul class="locked">{lock}</ul></details>' if lock else ''))
 
 
 def medal_strip(st, n=4, size=22):

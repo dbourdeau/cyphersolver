@@ -28,6 +28,7 @@ Of the 210 numbers of the body, both halves of the sheet agree for 59, the numer
 ## Checks
 
 - All 236 numbers compared with the frame in the review: no difference.
+- A copy by another AI model (Gemini Neon, told only to copy; reported by the contributor on 26 Dec 2026, the copy itself is not in the folder) has the same 236 numbers and the same marks. It leaves two figures open at six places, and the figure read here is one of the two each time: 713, 1320, 1239 and 213 (3 or 8), 380 in line 16 (8 or 9), and 520 in line 16 (written over).
 - `replay.py` gives the reading from `key.tsv` and `transcription.txt`.
 - No person has checked the reading.
 

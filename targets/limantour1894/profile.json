@@ -122,7 +122,8 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "decode.py --check: 13 of 13 words; a word that needs a mended letter, or is doubtful or open, is a hole",
   "verification": [
-   "key confirms"
+   "key confirms",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-12-24",
@@ -142,6 +143,13 @@
     "role": "new cipher",
     "date": "2026-12-22",
     "note": "Catalogue entry 11955"
+   },
+   {
+    "who": "sabo",
+    "role": "verification",
+    "date": "2026-12-26",
+    "note": "Whole text copied from the scan before opening the transcription: 62 of 62 letters and the reading agree; made by Claude for Andrew Sabo; no person looked at the scan (issue #4208)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4208"
    }
   ],
   "gaps": [],

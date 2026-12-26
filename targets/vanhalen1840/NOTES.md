@@ -1,6 +1,6 @@
 # vanhalen1840: Juan Van Halen to the acting commander of the Division auxiliar del Norte, Igualada, 6 May 1840 (catalogue 2423, AHN DIVERSOS-COLECCIONES,195,N.14)
 
-Status: read in part (Brice Dudout, 11 Nov 2026; integration check 12 Nov 2026). 28 of 30 cipher words read without correction = 93.3% by the README read bar (1 more word needs one number read otherwise, 1 needs a number supplied; 27/30 until 16 Dec 2026, issue #2505). Key proposed from the ciphertext of runs S1-S6; the contributor's pre-registered test on the held-out runs S7-S8 FAILED (condition C3 missed by 0.027; the original rule also not met), so the key is partial under the contributor's own frozen protocol. Open: two doubtful numbers (S8 no. 4, the omitted 2 of S1; S2 no. 5 settled as 3 on 16 Dec 2026) and the transcription as a whole, not checked on the images.
+Status: read in part (Brice Dudout, 11 Nov 2026; integration check 12 Nov 2026). 27 of 30 cipher words read without correction = 90.0% by the README read bar (2 more words need one number read otherwise, 1 needs a number supplied; 28/30 was claimed from 16 Dec 2026, issue #2505, and withdrawn after a second human check of 18 Dec 2026). Key proposed from the ciphertext of runs S1-S6; the contributor's pre-registered test on the held-out runs S7-S8 FAILED (condition C3 missed by 0.027; the original rule also not met), so the key is partial under the contributor's own frozen protocol. Open: two doubtful numbers (S8 no. 4, the omitted 2 of S1; S2 no. 5, read 3 on one blind sheet and 13 on a later one) and the transcription as a whole, not checked on the images.
 
 Contributed by Brice Dudout (Europe chiffrée), pull request #408. Key proposed by Claude Fable 5.2 (Anthropic) from the training runs; protocol
 addendum, held-out measurement, reading of the held-out runs and first notes by Claude Opus 5.5 agents. Catalogue entry
@@ -164,8 +164,28 @@ probable 29/30 either way. Class unchanged (read in part); the key is unchanged 
 measurement (S2 is a training run). The sheet files are Brice Dudout's (not in this folder). Not re-checked on the
 image at review (PARES answered HTTP 403 to scripts on 17 Dec 2026).
 
+## 18 Dec 2026: S2 no. 5 read 13 again, custodiar back to probable (downgrade after a human check)
+
+Fact observed. A new sign sheet (rule written and hashed before the sheet was built, SHA-256 49ffe7b0...402d; answer key
+kept outside the sheet; four witnesses of known answer across the sheet, all four answered correctly) was put to one
+human reader, Brice Dudout, who declared that they had not seen the expected reading. For S2 no. 5 they chose "13" over
+"3". By the rule fixed beforehand, that makes the sign a 13, as in transcription passes 1-2, and not the 3 set on 16 Dec
+2026 from the blind sheet of 18 Nov 2026 (issue #2505). The same reader's two answers to the same sign therefore differ
+(3 on 18 Nov, 13 on 18 Dec); neither is counted as settling it.
+
+Effect (our change, a step back, entered on 26 Dec 2026). transcription.txt S2 no. 5 = 13 again (b), the key gives
+"custbdiar", and "custodiar" needs the 13 read as 3: {custodiar} is probable again. Occurrence counts in key.tsv follow
+(3: 14 -> 13; 13: 5 -> 6). Read counts, sure words only: before 28/30 = 93.3%, after 27/30 = 90.0% (2 probable:
+{custodiar}, {dichosa}; 1 restored: ve[n]ir). Certain + probable stays 29/30. Class unchanged (read in part). The key
+values and the held-out runs are not touched (S2 is a training run).
+
+Limits (analysis, not fact). One human reader, whose two answers disagree; a 13 can also be a slip of the clerk, so the
+reading the sense calls for, "custodiar", is kept as probable and not dropped. The sheet's crops are not republished;
+PARES was not re-opened here.
+
 ## Remaining gaps
 
+- S2 no. 5 (13 on the blind sheet of 18 Dec 2026, 3 on that of 18 Nov 2026; "custodiar" needs 3) - blocker: illegible; one reader whose answers differ; a second reader or a better image would settle it
 - S8 no. 4 (13 in pass 1, 18 in pass 2, read 19 = h for "dichosa") - blocker: illegible; the sign was already doubtful on Brice Dudout's blind sheet of 9 Nov 2026 at 531x648 px; a re-reading on a better image would settle it; PARES refused scripted access (HTTP 429) on 12 Nov 2026
 - the 2 missing in S1 ("ve[n]ir") - blocker: illegible; the image shows "9. 16. 20. 6.", a single point and no 2 (Brice Dudout, 16 Dec 2026); a slip of the cipher clerk or a number lost at the resolution PARES serves
 - the transcription of all eight runs against the images - blocker: illegible; made by an AI agent from 531x648 px images with one blind human check of 12 signs; not checked at integration because PARES answered HTTP 429 and no browser was available
@@ -181,7 +201,7 @@ Not a gap, noted as a doubt: the two "58" (caso, Barcelona) are read as one numb
 - [x] known-keys: none known for the Army of Catalonia 1839-40
 - [x] print: no edition found (catalogue 2423 vetting, 9 Nov 2026)
 - [x] key-rebuild: key proposed ciphertext-only on S1-S6, frozen, measured once on held-out S7-S8: the test failed (C1, C2 passed; C3 missed by 0.027)
-- [n/a] retry: the three doubtful numbers can only be settled on a better image, and PARES refused scripted access (HTTP 429) on 12 Nov 2026; nothing else is unread
+- [n/a] retry: the doubtful numbers can only be settled on a better image, and PARES refused scripted access (HTTP 429) on 12 Nov 2026; nothing else is unread
 
 ## Files
 

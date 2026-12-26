@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "target": "browne1656hyde",
+ "title": "Sir Richard Browne and Sir Edward Hyde, 1652-1656: \"668 : 192 : 95\", numbers left bare in the Evelyn correspondence",
+ "documents": [
+  {
+   "id": "browne1656hyde",
+   "read": "read",
+   "shelfmark": "Printed: Diary and Correspondence of John Evelyn IV (London 1881), pp. 251, 261, 310-311; manuscripts not seen",
+   "date": "August 1652 to 26 May 1656",
+   "year": 1656,
+   "country": "France",
+   "route": "Browne, Paris <-> Hyde",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The edition prints the old decipherment over other numbers of the same letters, not over these (only over 4, 726 and 573)",
+    "partial": true
+   },
+   "length": {
+    "tokens": 14,
+    "distinct": 7,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/b28034818_0004",
+    "image_quality": "good",
+    "notes": "Compared with the scan text of the volume by the maintainers, not with the images."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Numbers for words in alphabetical order, with numbers for letters below; only the word numbers matter here.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 7,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown"
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading of the 1656 numbers found; the key is the old decipherment printed in the same volume.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Joshua Farrow directed Claude and sent the work. No person has checked it.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated, for Joshua Farrow",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The decipherment printed over the same numbers in the letters of 1652 applied to the places left bare (issue #4106).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Maintainers: numbers and glosses found again in the scan text of the volume; decoded by script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The values are printed over the same numbers in other letters of the same correspondence in the same volume.",
+  "key_evidence": "668, 95 and 192 have several glosses each; Hyde names the same man in clear in October 1656 (p. 320).",
+  "contribution": [
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 14 of 14 cipher words",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "14 words, all with a printed gloss."
+  },
+  "gaps": [],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Joshua Farrow with Claude: the bare places found and read (issue #4106)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4106"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The old decipherment printed over the numbers in the letters of 1652"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "browne1656hyde",
+    "label": "Browne and Hyde, 1652-1656: five places left bare (Evelyn IV, pp. 251, 261, 310-311)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 14,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Browne asks how to behave towards the Holland Ambassador in Paris; Hyde advises him to keep the old friendship.",
+    "note": "Counts cipher words; three of them (a, weeke, man) already have their gloss in the print.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4106 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The words complete the printed sentences in all five places."
+    }
+   }
+  ]
+ }
+}

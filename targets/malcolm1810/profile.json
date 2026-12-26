@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "88",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BL IOR/L/PS/9/67/88 (Qatar Digital Library, 12 images; BL catalogue record 041-003356385)",
    "date": "15 Jul 1810 (received 31 Dec 1810)",
    "year": 1810,
@@ -20,16 +20,16 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "The BL record says that part of the letter is written in code and has not been deciphered. No decipherment on the leaves or in print found (searched 21 Dec 2026, see NOTES.md)."
+    "source": "IOR/L/PS/9/68/57, the same letter to Sir Harford Jones, all in clear (found by Joshua Farrow, issue #4218, after the reading; not seen by the maintainers)."
    },
    "length": {
-    "tokens": 3853,
+    "tokens": 3842,
     "distinct": 79,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription/A/"
+    "file": "transcription_farrow.txt"
    },
    "transcription": {
     "by": "llm from images",
@@ -44,7 +44,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "The system of Morier 1808 (targets/morier1808): letters replaced by figures 2-99 with several figures per letter (u/v and i/j merged), a point ending a word and a comma joining figures inside it, clear words mixed in, and a few 4-figure code words (8674 = Persia, 4087 probably English/British). Nulls 11, 12, 20, 22 (and 2, 1).",
+  "summary": "The system of Morier 1808 (targets/morier1808): letters replaced by figures, several per letter (u/v and i/j merged), a point ending a word and a comma joining figures inside it, clear words mixed in. The digits 1 and 2 are blinds, a dot above a figure doubles its letter, and 4-figure numbers are code words (8674 = Persia, 4087 = English).",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "variable",
@@ -52,8 +52,8 @@
   },
   "distinct_symbols": 79,
   "diacritics": {
-   "used": "unknown",
-   "note": "dots above some figures; the hypothesis that they double the letter failed a blind test"
+   "used": true,
+   "note": "a dot above a figure doubles its letter (108 dots)"
   },
   "homophones": {
    "used": true
@@ -71,29 +71,29 @@
   "key_order": "random",
   "word_division": "kept",
   "sibling_key": "targets/morier1808 (Harford Jones to Minto, 1808): 59 of the 78 figures here carry the same value",
-  "notes": "17 figures are not in the Morier key and 2 differ (6 = k, 38 = q); most of the new ones occur 1-6 times and are weak. The copyist cuts and joins words and drops double letters."
+  "notes": "Key values attested by the clerk's own words in IOR/L/PS/9/67/75, 67/77 and 67/91, except 38 = q (contributor)."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "BL record: 'Part of the letter is written in code and has not been deciphered'. Searched 21 Dec 2026 on origin/main 38c9790: catalogue.json, research/leads.json, targets/*/NOTES.md, research/qdl, gh PR and issue search ('Malcolm', '67/88', 'IOR/L/PS/9/67'): nothing on this item. Not searched: Cryptiana, DECODE, Kaye's Life of Malcolm (1856), Mss Eur Malcolm papers. Not a guarantee that none exists.",
-   "found": "before attempt",
+   "exists": "in archive",
+   "where": "IOR/L/PS/9/68/57: the same letter to Sir Harford Jones, all in clear (contributor, issue #4218). No printed text found (contributor). The library record says that the figures have not been deciphered.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
    "images"
   ],
   "attack": "sibling key",
-  "human_role": "Brice Dudout found the item on the Qatar Digital Library (his Chrome, 20-21 Dec 2026), chose it and directed the work. Claude agents wrote the blind transcriptions (two readers), the two pre-registered held-out tests, the key extension and the reading. He read 26 cropped positions blind; no person has checked the whole transcription or reading against the images.",
+  "human_role": "Brice Dudout found the item on the Qatar Digital Library (his Chrome, 20-21 Dec 2026), chose it and directed the work. Claude agents wrote the blind transcriptions (two readers), the two pre-registered held-out tests, the key extension and the reading. He read 26 cropped positions blind; no person has checked the whole transcription or reading against the images. Joshua Farrow directed the second reading (issue #4218).",
   "tools": [
    "tools in verification/p0010/scripts and verification/p0007/scripts (simulated annealing over figure values with a character 5-gram model, word-list score)"
   ],
   "models": [
    "Claude Opus 5.5, Opus 5.6, Sonnet and Fable agents run by Brice Dudout"
   ],
-  "sessions": 5,
+  "sessions": 6,
   "first_date": "2026-12-21",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -153,45 +153,71 @@
    "what": "Hypothesis that a dot above a figure doubles its letter. Test 1, blind list of dots on images 0007-0009: 20 of 28 words (0.714), control 0.034, bar 0.70 met only just. Test 2, new blind reader on images 0003, 0006, 0010, 0011: 13 of 21 (0.619), control 0.020, bar 0.70 NOT met. Not confirmed; not used in the reading.",
    "result": "failed"
   },
-  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3846 tokens, 76 types, en-modern order 4: reading -2.293 per letter; random keys -7.116 (z 12.5); key annealed onto shuffled ciphertext best -4.435 (mean -4.495, z 61.0); annealer on the real text -2.668. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-22", "kind": "verification", "what": "Review round 22 (PR #3020, AI agent review): the reading is English sentences that join the clear text on every page (grade B). The read share is stated by the strict rule, sure words only: 554 of 848 (65.3%); 730 (86.1%) with the probable words. Six words are printed as they decode (suces twice, roten, cofers, poses, horor), so 54 are restored and 64 unresolved. The images were not compared (the QDL refuses scripts).", "result": "worked"}
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 3846 tokens, 76 types, en-modern order 4: reading -2.293 per letter; random keys -7.116 (z 12.5); key annealed onto shuffled ciphertext best -4.435 (mean -4.495, z 61.0); annealer on the real text -2.668. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3020, AI agent review): the reading is English sentences that join the clear text on every page (grade B). The read share is stated by the strict rule, sure words only: 554 of 848 (65.3%); 730 (86.1%) with the probable words. Six words are printed as they decode (suces twice, roten, cofers, poses, horor), so 54 are restored and 64 unresolved. The images were not compared (the QDL refuses scripts).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "what": "Joshua Farrow (issue #4218): the clerk's words over the struck-out figures in IOR/L/PS/9/67/75, 67/77 and 67/91 attest every figure but 38. In 775 copied words the table gives 700 letter for letter, 749 with doubles written once allowed; K2 gives 495; best of 200 shuffled keys 1.4%.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "67/88 copied again with its dots and read to the end: 836 of 855 cipher words letter for letter, 19 with a slip of the copyist. The clear copy IOR/L/PS/9/68/57, opened after the decode was written, has 804 of the 855 words in the same place.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review of #4218: decode.py reproduces 855 words, 3,842 figures and 108 dots; the figures agree with the two blind copies of 21 Dec 2026 in 98.4% each. Images and sister letters not seen (the library's site stops scripts).",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-22", "model": "en-modern", "file": "validation.tsv", "tokens": 3846, "types": 76, "tokens_per_type": 50.61, "score": -2.293, "nulls": {"random keys": {"n": 200, "mean": -7.116, "sd": 0.386, "max": -6.173, "z": 12.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.495, "sd": 0.036, "max": -4.435, "z": 61.0, "p": 0.1429}}, "power": -2.668, "verdict": "pass", "notes": "claimed per-occurrence score -2.293; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.668"},
-  "class": "read in part",
-  "key": "partial",
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
   "method": "read after matching with key from external sources",
-  "method_basis": "The key of Morier 1808 (targets/morier1808, a sibling letter of the same bundle and mission) was found to fit and was applied, then extended with 17 figures and 2 changed values estimated from the text. The extension was measured only as K1 (two held-out pages, below); K2, the key used for the reading, was fitted afterwards on every page.",
-  "key_evidence": "Held-out page, K1 frozen before: S_words 0.729 / 0.734 (readers A / B) against best of 400 controls 0.125 / 0.128 (bar met, fragile). Replication on a second page, new freeze and clean word list: 0.583 / 0.680 against 0.083 / 0.068 (bar not met for reader A). Both pages decode far above their controls.",
+  "method_basis": "The key of Morier 1808, a sibling letter of the same mission, was found to fit. It was corrected with the clerk's words in three sister letters (67/75, 67/77, 67/91) and the blind-digit rule of Malcolm 1800.",
+  "key_evidence": "The clerk's own words over the figures in IOR/L/PS/9/67/75, 67/77 and 67/91 (775 words: 90.3% letter for letter, 96.6% with doubles written once allowed) and the clear copy IOR/L/PS/9/68/57 (contributor's counts).",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.653,
+  "fraction_read": 0.978,
   "fraction_read_method": "measured",
-  "fraction_read_source": "sure words only, 554 of 848; 730 (86.1%) with the probable words (reading.md, images 0002-0011); two blind transcriptions, then figures re-read on the images by a model re-reader who was not blind (knew the key). Restored (54) and unresolved (64) not counted. First published: 705 of 851 (0.828). 22 Dec 2026.",
-  "verification": ["statistical test", "historical consistency"],
+  "fraction_read_source": "decryption.txt: 836 of 855 cipher words letter for letter; 19 words with a slip of the copyist count as holes.",
+  "verification": [
+   "key confirms",
+   "independent clear copy",
+   "historical consistency"
+  ],
   "provenance": "project",
-  "notes": "Two pre-registered held-out tests: one met its bar (fragile), one did not (reader A under 0.65). K2 itself is unmeasured. The reading review (grade B) is by an AI agent for the maintainers and did not use the images.",
+  "notes": "First reading Brice Dudout (22 Dec 2026, 65.3% sure words); read to the end by Joshua Farrow (26 Dec 2026). The two held-out tests of 21 Dec 2026 concern the first key.",
   "gaps": [
    {
-    "item": "64 unresolved cipher words (7.5 %), 54 restored and 176 probable words",
-    "blocker": "workable",
-    "detail": "mostly short spellings, copyist's slips and a few ambiguous figures; the dots above some figures are not explained"
+    "item": "19 words with a slip of the copyist",
+    "blocker": "needs-physical-access",
+    "detail": "the figures themselves are wrong; the clear copy gives the words"
    },
    {
-    "item": "4087 (code word, twice)",
-    "blocker": "open-codes",
-    "detail": "probably 'English'/'British'; not established"
-   },
-   {
-    "item": "weak figures 10, 13, 14, 22, 27, 41, 52, 71, 88, 94 (1-8 occurrences each)",
+    "item": "38 = q",
     "blocker": "too-short",
-    "detail": "values rest on one to eight occurrences; 15 = h or w is not settled"
-   },
-   {
-    "item": "a clear copy or a parallel: IOR/L/PS/9/67/2 (copies of Malcolm's letters, 1810-11) and 9/68/57 (Malcolm to Jones, 15 July 1810)",
-    "blocker": "workable",
-    "detail": "both on the Qatar Digital Library; not opened"
+    "detail": "rests on this letter alone (acquired, equally)"
    }
   ],
   "credits": [
@@ -218,57 +244,49 @@
     "role": "key or decipherment used",
     "date": "2026-11-14",
     "note": "the key of Morier 1808 (catalogue 2649, Daniel Bourdeau's lead and maintainer of that folder), applied here as the starting key"
+   },
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "reading to the end, corrected key, the dots and the clear copy IOR/L/PS/9/68/57, with Anthropic Claude (CC BY 4.0)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4218"
+   },
+   {
+    "who": "houtrouw",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "note": "the rule that the digits 1 and 2 are blinds (targets/malcolm1800, issue #3659)"
    }
   ],
-  "key_file": "key_K2.tsv",
+  "key_file": "key.tsv",
   "texts": [
    {
     "doc": "88",
     "label": "IOR/L/PS/9/67/88, Malcolm to the Secret Committee, 15 Jul 1810 (images 0001-0012)",
-    "transcription": [
-     "transcription/A/P0001.txt",
-     "transcription/A/P0002.txt",
-     "transcription/A/P0003.txt",
-     "transcription/A/P0004.txt",
-     "transcription/A/P0005.txt",
-     "transcription/A/P0006.txt",
-     "transcription/A/P0007.txt",
-     "transcription/A/P0008.txt",
-     "transcription/A/P0009.txt",
-     "transcription/A/P0010.txt",
-     "transcription/A/P0011.txt",
-     "transcription/A/P0012.txt",
-     "transcription/B/P0001.txt",
-     "transcription/B/P0002.txt",
-     "transcription/B/P0003.txt",
-     "transcription/B/P0004.txt",
-     "transcription/B/P0005.txt",
-     "transcription/B/P0006.txt",
-     "transcription/B/P0007.txt",
-     "transcription/B/P0008.txt",
-     "transcription/B/P0009.txt",
-     "transcription/B/P0010.txt",
-     "transcription/B/P0011.txt",
-     "transcription/B/P0012.txt"
-    ],
-    "decryption": [
-     "decryption_A.txt",
-     "decryption_B.txt"
-    ],
+    "transcription": "transcription_farrow.txt",
+    "decryption": "decryption.txt",
     "reading": "reading.md",
     "language": "en",
-    "state": "read in part",
-    "read_share": 0.653,
-    "cipher_words": 848,
-    "holes": 294,
+    "state": "read",
+    "read_share": 0.978,
+    "cipher_words": 855,
+    "holes": 19,
     "reading_review": {
-     "grade": "B",
-     "by": "PR review of #3020 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-22",
-     "note": "The output of K2 reads as continuous English that joins the clear text on every page. The clerk's short spellings and split words remain, and 118 of 848 cipher words are restored or unresolved. Not compared with the images (QDL refuses scripts)."
+     "grade": "A",
+     "by": "PR review of #4218 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Continuous English that joins the clear words on every page. 19 of 855 cipher words carry a slip of the copyist and are marked. Images and the clear copy not seen."
     },
-    "summary": "Malcolm, with the Persian court near Tabriz, gives his private opinion on the definitive treaty: Britain should pay for and officer a regular Persian infantry corps out of the subsidy, make the subsidy permanent, and consider making Abbas Mirza a party to the treaty and securing his succession, while warning of the king's character, of Russia, and of the risks of entanglement; he also suggests a post at Kharg or Kishm."
+    "summary": "Malcolm, with the Persian court near Tabriz, gives his private opinion on the definitive treaty: Britain should pay for and officer a regular Persian infantry corps out of the subsidy, make the subsidy permanent, and consider making Abbas Mirza a party to the treaty and securing his succession, while warning of the king's character, of Russia, and of the risks of entanglement; he also suggests a post at Kharg or Kishm.",
+    "cipher_markup": "⟦⟧"
    }
-  ]
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "Key attested by the clerk's words in three sister letters and the text by a clear copy (contributor). The statistical test of 22 Dec 2026 was run on key K2 and is in validation.tsv."
+  }
  }
 }

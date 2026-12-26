@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "pickering1800",
+ "title": "Timothy Pickering to Oliver Ellsworth, private, Philadelphia, 6 January 1800 (not in the catalogue), in the State Department code with 910 = the",
+ "documents": [
+  {
+   "id": "pickering1800",
+   "read": "read in part",
+   "shelfmark": "National Archives, RG 59, Despatches from US Ministers to France, microfilm M34 roll 9 (catalog 188669701), frame 0053, right page",
+   "date": "6 January 1800",
+   "year": 1800,
+   "country": "United States",
+   "route": "Philadelphia -> Oliver Ellsworth, envoy to France",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Pickering's own copy, Massachusetts Historical Society, listed in the Historical Index to the Pickering Papers (1896), p. 129; not seen",
+    "partial": false
+   },
+   "length": {
+    "tokens": 103,
+    "unit": "code groups",
+    "file": "numbers.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M34/M34-009/M34-009-0053.jpg",
+    "notes": "By warrofua with Anthropic Claude (issue #4095); compared with the frame in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "State Department code of 1,678 numbers for words, syllables and letters (910 = the; Weber's WE026). In 1800 the numbers 1-600 are swapped by hundreds against the later papers.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 67,
+  "sibling_key": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "after reading",
+   "used": false,
+   "where": "The 1896 index of the Pickering Papers sums up the letter from Pickering's copy in Boston; the Documentary History of the Supreme Court, vol. 1 part 2 p. 885, seems to print only the clear sentence on Alfred Moore (issue #4095; neither seen here)."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "sibling key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude Opus 5.6 (contributor)",
+   "Gemini Neon (contributor, blind second copy of the numbers)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, rebuilt 860 numbers of the code from clerks' words over the numbers in papers of 1800 and 1816-1823, found that 1-600 are swapped by hundreds in 1800, and applied the key to this letter (issue #4095).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: all 103 numbers compared with the frame, no difference; the key applied by script: 50 of 56 cipher words whole, 6 with a value from the sense. Two other frames opened (M30 roll 17 frame 0007, M31 roll 15 frame 0118): the clerk's words agree with the key.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "warrofua, with Claude: list of the places (film, frame, page) behind 855 of the 860 values, now key_places.tsv (issue #4095). Review: numbers and values compared by script with key.tsv, one page (M31 roll 15, frame 0119, right) read against the list, 37 numbers, no difference. The count of the letter does not change.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 103,
+   "verdict": "not applicable",
+   "notes": "Values taken from clerks' words on other papers; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The letter has no words over its numbers. The code was matched with other papers of the State Department where clerks wrote the words above the numbers.",
+  "key_evidence": "97 of the 103 places have a value from clerks' words on other papers (issue #4095); 6 places are from the sense. 86 of them rest on values seen twice or more.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "note": "Joshua Farrow (warrofua), with Anthropic Claude: the letter found, copied and read; the key rebuilt from clerks' words.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4095"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clerks of the State Department who wrote the words over the numbers in the other papers, 1800-1823"
+   }
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.893,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "50 of 56 cipher words given whole by values from other papers (replay.py); 9 of the 50 use a value seen once.",
+  "gaps": [
+   {
+    "item": "1144 'dra' in draughting (with 1524 's' where t is needed), 950 'feat' in feature, 762 'c' in speech (twice)",
+    "blocker": "no-key-material",
+    "detail": "No clerk's word over these numbers was found in the papers used. Weber's printed table (1979, pp. 455-466) or a further paper in the code would settle them."
+   },
+   {
+    "item": "198 'promise' (compromise) and 548 'three'",
+    "blocker": "no-key-material",
+    "detail": "From the sense. By issue #4095 search lines of Weber's table have promise between produce and propose, and three just after sive, where these numbers fall. The table was not seen."
+   },
+   {
+    "item": "the copy in Boston",
+    "blocker": "needs-physical-access",
+    "detail": "Massachusetts Historical Society, Pickering Papers vol. 13 pp. 23-24 (reel 13), probably in clear. It would settle all six holes."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "pickering1800",
+    "label": "Pickering to Ellsworth, private, 6 January 1800",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 56,
+    "holes": 6,
+    "read_share": 0.893,
+    "summary": "Pickering, the Secretary of State, tells Ellsworth, one of the envoys to France, that the House's polite answer to the President's speech on the mission was a compromise made in the committee, and that the Senate marked its disapproval by the way it noticed the mission.",
+    "note": "6 holes in 56 cipher words: speech (twice), compromise, three, draughting, feature.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4095 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected English from start to end, and the coded words fit the clear words between them; the six holes are bracketed."
+    }
+   }
+  ]
+ }
+}

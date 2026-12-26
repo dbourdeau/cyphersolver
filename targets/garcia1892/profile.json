@@ -40,7 +40,7 @@
   },
   {
    "id": "t2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo DLI, DLI.17.3348.1",
    "date": "29 December 1892",
    "year": 1892,
@@ -55,9 +55,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "No decipherment of this telegram. A clear copy exists for another telegram in the same key (DLI.16.3130.2)."
+    "source": "Clear text of the time without heading or date, DLI.17.3348.2, image 2, found after the letters were read."
    },
    "length": {
     "tokens": 208,
@@ -98,8 +98,7 @@
     "common words",
     "places",
     "titles"
-   ],
-   "unread_groups": 6
+   ]
   },
   "nulls": {
    "present": "unknown"
@@ -108,9 +107,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "The archive's card sums up the 1892 telegram; no wording and no decipherment on the scan.",
-   "found": "before attempt",
+   "exists": "in archive",
+   "where": "DLI.17.3348.2, image 2: the clear text of the 1892 telegram; the archive's card sums the telegram up.",
+   "found": "after reading",
    "used": true
   },
   "inputs": [
@@ -128,7 +127,7 @@
    "Claude (Anthropic), run by Tarruck Wheeler; exact model not recorded"
   ],
   "first_date": "unknown",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -167,6 +166,15 @@
    ],
    "what": "Maintainers' review: both telegrams compared with the scans; the clear copy replayed; the note DLI-1.10.6165 gives \"nuestros ... a Territorio Americano\" with the same table.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "By the contributor: the clear text of the 1892 telegram found in DLI.17.3348.2; it agrees with the 43 words read before and gives the six open code words. Checked on the scans in the review.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -175,11 +183,11 @@
    "verdict": "not applicable",
    "notes": "The key is confirmed by a period clear copy of another telegram. The contributor's shuffle test was not repeated."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Table built from the 1891 telegram with one guessed word; code words from the clear copy of another telegram.",
-  "key_evidence": "The telegram of 14 April 1892 (DLI.16.3130.1) and its period clear copy (DLI.16.3130.2) agree with the table; so does Reyes's note of 12 December 1892 (DLI-1.10.6165).",
+  "method_basis": "Table built from the 1891 telegram with one guessed word; 43 of 50 cipher words of the 1892 telegram read with it. Fifteen code words from two clear copies of the time.",
+  "key_evidence": "The telegram of 14 April 1892 (DLI.16.3130.1) and its period clear copy (DLI.16.3130.2) agree with the table; so does Reyes's note of 12 December 1892 (DLI-1.10.6165). The clear text of the 1892 telegram (DLI.17.3348.2), found later, agrees with every word read before.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -192,16 +200,11 @@
   "provenance": "contributed",
   "key_file": "key.tsv",
   "first_break": true,
-  "fraction_read": 0.8793,
+  "fraction_read": 0.9828,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "51 of 58 cipher words: 8 of 8 and 43 of 50",
+  "fraction_read_source": "57 of 58 cipher words: 8 of 8 and 49 of 50",
   "gaps": [
-   {
-    "item": "code words 135, 393, 1580, 2024, 2088, 3000",
-    "blocker": "workable",
-    "detail": "Other telegrams between García and Reyes in the same archive may give them."
-   },
    {
     "item": "71-95-78-28 (jefe)",
     "blocker": "illegible",
@@ -212,7 +215,7 @@
    {
     "who": "tarruckwheeler",
     "role": "new cipher with solution",
-    "note": "Issue #3724: both telegrams, key, readings and translations, made with Claude; CC BY 4.0.",
+    "note": "Issue #3724: both telegrams, key, readings and translations, made with Claude; CC BY 4.0. The clear text of the 1892 telegram and six code words, 26 December 2026.",
     "date": "2026-12-25",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3724"
    },
@@ -254,17 +257,17 @@
     "reading": "t2_reading.md",
     "translation": "t2_translation.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.86,
+    "state": "read",
+    "read_share": 0.98,
     "cipher_words": 50,
-    "holes": 7,
-    "summary": "Manuel Guerra offers to raise twenty-five ranchers in American territory at a peso a day each.",
+    "holes": 1,
+    "summary": "Manuel Guerra offers to raise twenty-five ranchers in American territory to pursue the bandits, at a peso a day each.",
     "reading_review": {
-     "grade": "B",
+     "grade": "A",
      "by": "PR review of #3724 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-25",
-     "note": "Connected Spanish from start to end. Six code words are open, among them what the men are to do; the numbers were compared with the scan."
+     "date": "2026-12-26",
+     "note": "Connected Spanish from start to end, the same text as the clear sheet of the time. Compared with the scans of the telegram and the sheet."
     }
    }
   ],

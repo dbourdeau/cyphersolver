@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "target": "sztgen1921",
+ "title": "Polish General Staff telegrams to the military attachés, Ref. S, October and November [1921] (CAW-WBH, catalogue 12238): the substitution over the code found, code not known",
+ "documents": [
+  {
+   "id": "12238",
+   "read": "not read",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.632, part 3, PDF pp. 54-72 (pencil folios 311-329)",
+   "date": "2 October to 7 November, year not stated (1921 inferred)",
+   "year": 1921,
+   "country": "Poland",
+   "route": "General Staff, Warsaw, to the military attachés at Moscow, Bucharest, Tokyo, Belgrade, Paris, Helsinki and Berlin",
+   "language": "Polish (expected)",
+   "pages": 19,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 567,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703133342id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_632_3.pdf#page=54",
+    "image_quality": "good",
+    "notes": "Copied once by the hunt of 23 December 2026; not collated."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "superencipherment"
+  ],
+  "summary": "Code groups of five different figures from 1 to 9; in each telegram the nine figures are replaced by a fixed substitution of its own.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 9,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown"
+ },
+ "conditions": {
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "where": "Repository and hunt notes; no network search was made for these telegrams."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Not stated: the issue names Google Gemini (Google Antigravity) for the work.",
+  "models": [
+   "Claude (Anthropic)",
+   "Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Hunt lane wbh_x3 copied the 18 telegrams from the scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "what": "Kod St I of 1920 tried by the hunt: no fit.",
+   "result": "failed",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "what": "Contributor: search over all substitutions of nine figures for every pair of telegrams; three links (pp. 56-71, 68-71, 59-60), the first confirmed by the worksheet of p. 57.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review, check_links.py: worksheet 45 of 45 groups; ten and six common groups reproduced; own search over all 153 pairs gives pp. 68-71 first with ten groups, the next with six.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "The substitution over the code is found for three pairs of telegrams; no code group has a meaning.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0,
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "identification",
+    "date": "2026-12-26",
+    "note": "Substitution of the figures, three links between telegrams, and the worksheet of p. 57, with Google Gemini (issue #4182, MIT licence).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4182"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 12238."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The code book and the clear text",
+    "blocker": "no-key-material",
+    "detail": "No draft or code book is known."
+   },
+   {
+    "item": "The substitutions of the other 13 telegrams",
+    "blocker": "workable",
+    "detail": "Overlaps not above chance."
+   },
+   {
+    "item": "Transcription made once",
+    "blocker": "workable",
+    "detail": "Collate with the scans."
+   }
+  ],
+  "notes": "Nothing is read. No image in the repository."
+ }
+}

@@ -915,7 +915,7 @@ Transcribed, read and translated by agp1p7 with AI agents, with the key of this 
 | R0003635_00158 | early 1741 | 82 of 90 (91.1%) | read in part | `addendum_2026-12-25_R0003635_00158/` | #3809 |
 | R0003628_00054 | 1740-02-09 | 94 of 101 (93.1%) | read in part | `addendum_2026-12-25_R0003628_00054/` | #3812 |
 
-The signs were not compared with the scans in the review: the Riksarkivet image server answered 503. The transcription doubts are in the NOTES of each addendum.
+The signs were not compared with the scans in the review: the Riksarkivet image server answered 503. Team CIARA (Claude Opus 5.5, no person; issue #4136, 26 Dec 2026) then copied all 78 groups of the right half of R0003635_00158 from the full-size scan before opening that folder: 76 agree. At 158R_01, group 6, our 1868 stands. At 158R_02, group 3, that copy has a sure 1585 where ours has 1525 (see that folder's NOTES). The transcription doubts are in the NOTES of each addendum.
 
 ### Remaining gaps on the images added on 25 December
 

@@ -87,7 +87,14 @@
         "soria1523/R9497"
       ]
     },
-    "source": "Duplicate witnesses identified together in profile outcome.texts and documents."
+    "source": "Duplicate witnesses identified together in profile outcome.texts and documents.",
+    "solutions": [
+      "soria1523"
+    ],
+    "solution_reason": "Key A was broken from the ciphertext by annealing. Key B, rebuilt from the court's decipherment, is not a ciphertext-only solve.",
+    "solution_extents": {
+      "soria1523": "complete"
+    }
   },
   "ferdinand3": {
     "keys": [
@@ -111,7 +118,9 @@
       "ferdinand3/brussels1635": "complete",
       "ferdinand3/vienna1640": "complete",
       "ferdinand3/stuttgart1634": "partial"
-    }
+    },
+    "solutions": [],
+    "solution_reason": "The 1640 letter was solved on top of the 1635 alphabet, which came from the draft of that letter and covers 424 of its 784 tokens."
   },
   "transylvania1645": {
     "keys": [
@@ -1049,7 +1058,11 @@
         "eugenie1859/f30": "partial",
         "eugenie1859/f35": "partial"
       }
-    }
+    },
+    "solutions": [
+      "eugenie1859"
+    ],
+    "solution_reason": "George Lasry recovered the code from the ciphertext. The 1870 draft only adds seven probable values."
   },
   "feuquieres1678": {
     "key_state": "partial",
@@ -1117,7 +1130,11 @@
   },
   "salviati1525": {
     "key_state": "partial",
-    "reason": "Contributed by George Lasry. targets/salviati1525/lasry/report/report.json. 78 symbols: 18 letters, 54 syllables, 3 doubled letters, 3 words · 838 elements, 704 identified; 2 further groups with unresolved boundaries; transcription incomplete. Lasry PDF pp. 1, 3–4. Question marks flag tentative syllable assignments in the table. Gaps also appear between deciphered passages."
+    "reason": "Contributed by George Lasry. targets/salviati1525/lasry/report/report.json. 78 symbols: 18 letters, 54 syllables, 3 doubled letters, 3 words · 838 elements, 704 identified; 2 further groups with unresolved boundaries; transcription incomplete. Lasry PDF pp. 1, 3–4. Question marks flag tentative syllable assignments in the table. Gaps also appear between deciphered passages.",
+    "solutions": [
+      "salviati1525"
+    ],
+    "solution_reason": "George Lasry recovered the key from the ciphertext; the later pages were read with it."
   },
   "scipion1585": {
     "key_state": "partial",
@@ -1206,10 +1223,6 @@
       "CCCXVII": [],
       "CCCXXXII": []
     }
-  },
-  "figaro1893chav": {
-    "reason": "The ledger and profile disagree on the reconstruction method. Both describe a partial key.",
-    "allow_method_mismatch": true
   },
   "conti1649": {
     "items": {
@@ -1453,7 +1466,11 @@
         "r9416/R9416"
       ]
     },
-    "source": " Profile outcome.parts and method_basis. Retain key-based readings once, omit pure transcriptions, duplicate witnesses and failed attempts."
+    "source": " Profile outcome.parts and method_basis. Retain key-based readings once, omit pure transcriptions, duplicate witnesses and failed attempts.",
+    "solutions": [
+      "r9416"
+    ],
+    "solution_reason": "The substitution of f. 263 was broken by annealing; f. 262 has its own decipherment of the time and another key."
   },
   "siguenza1554": {
     "messages": {
@@ -1785,7 +1802,9 @@
         "marburg1635/R4500"
       ]
     },
-    "source": "Lines 8–14 read with the rebuilt key, lines 1–7 with the period alphabet of the second copy (R4536); one report. Count it once."
+    "source": "Lines 8–14 read with the rebuilt key, lines 1–7 with the period alphabet of the second copy (R4536); one report. Count it once.",
+    "solutions": [],
+    "solution_reason": "The decipherment of the time over lines 1-4 fixed two values of the annealed key; the profile files that part under adjacent plaintext."
   },
   "lanssac": {
     "source": "outcome.texts counts both sides of nos. 60 and 61 together (162/171 and 220/249 sure words). Nos. 63, 65 and 70 are separate letters.",
@@ -2204,5 +2223,106 @@
       }
     },
     "source": "Document and later individual reading both grade R8490 partial (35/43 words by sense). Other documents retain only mechanical decodes despite document flags."
+  },
+  "fagel1724": {
+    "solutions": [
+      "fagel1724"
+    ],
+    "solution_reason": "The letter table was solved from text C (Saurin) alone; the code book made for Hop only adds words in letters A and B."
+  },
+  "eck1533": {
+    "solutions": [
+      "eck1533"
+    ],
+    "solution_reason": "The key was made from the August letter without clear text; the October letter was then read with it."
+  },
+  "harley1582r8505": {
+    "solutions": [
+      "harley1582r8505"
+    ],
+    "solution_reason": "The sign alphabet was rebuilt by annealing and read ff. 264r-264v unchanged before the 1824 print was found. The print later changed three values and gave seven codes."
+  },
+  "martelli1496": {
+    "solutions": [
+      "martelli1496"
+    ],
+    "solution_reason": "The key of c. 62r came from the ciphertext alone. The key from the clear of c. 64r is a separate recovery."
+  },
+  "gonzalez1916": {
+    "solutions": [
+      "gonzalez1916"
+    ],
+    "solution_reason": "The table was fitted to telegram 5760 alone and passed on its held-out groups; four more telegrams were read with it."
+  },
+  "carranza1916": {
+    "solutions": [
+      "carranza1916"
+    ],
+    "solution_reason": "The table was fitted to telegram 5527 alone and passed on 5653; the further telegrams were read with it."
+  },
+  "chicherin1920no53": {
+    "solutions": [
+      "chicherin1920no53"
+    ],
+    "solution_reason": "The column order was found on dispatch 53 without a crib, then applied unchanged to two more texts."
+  },
+  "chicherin1919no1499": {
+    "solutions": [
+      "chicherin1919no1499"
+    ],
+    "solution_reason": "The column order was found on dispatch 1499 alone, then applied unchanged to the opening of 1577."
+  },
+  "briggs1905": {
+    "solutions": [
+      "briggs1905"
+    ],
+    "solution_reason": "The digit values were found on the 1905 card alone; two later cards were read with them."
+  },
+  "ljs51f48r": {
+    "solutions": [
+      "ljs51f48r"
+    ],
+    "solution_reason": "Blind annealing on ff. 48r-48v reached the text before the clear copy was found; the ending on f. 21r was read with that key."
+  },
+  "ariosto1559": {
+    "solutions": [
+      "ariosto1559"
+    ],
+    "solution_reason": "The April key was found by annealing and tested on held-out lines; the July letter was only decoded with it."
+  },
+  "rusdorff1625": {
+    "solutions": [
+      "rusdorff1625"
+    ],
+    "solution_reason": "The key came from the two February letters without clear text; the April letter was read with it."
+  },
+  "rusdorff1628": {
+    "solutions": [
+      "rusdorff1628"
+    ],
+    "solution_reason": "The one-letter shift of R4334 and R4335 was found on the salutation. R4333 is another cipher and is not solved.",
+    "messages": {
+      "R4334": [
+        "rusdorff1628/R4334"
+      ],
+      "R4335": [
+        "rusdorff1628/R4335"
+      ]
+    },
+    "source": "Profile documents: two letters read, the third a different cipher, not read."
+  },
+  "oginski1772": {
+    "solutions": [],
+    "solution_reason": "A word list of the time was used as a crib on the training scans, so the French code was not recovered from the ciphertext alone."
+  },
+  "stockholm1918": {
+    "solutions": [],
+    "solution_reason": "George Lasry's codebooks rest on page tables of TNA ADM 223 and on other traffic, and the code 97 additive on the Foreign Office drafts."
+  },
+  "nassau1573": {
+    "solutions": [
+      "nassau1573"
+    ],
+    "solution_reason": "Key A, the letter signs of November 1573, was recovered from the ciphertext alone. The original key sheet, found later, confirmed it and gave name numbers only."
   }
 }

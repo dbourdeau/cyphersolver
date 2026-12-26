@@ -694,6 +694,9 @@ counts above. File: `life_1829/groups.tsv`.
 - **What is new: two words, sold (345b22) and English (145b22).** The typed notes on cipher of roll 1 (attributed to Edmund C. Burnett) already
   read the whole letter of 1778 and have "prizes?", "ships?" and "war?" for 1777. They have 354 for 345 with "steady? steadfast?", and no word
   at 145 b XXII. The contributor said this in a correction of the same day.
+- The b behind the printer's 6: Ralph E. Weber, *United States Diplomatic Codes and Ciphers* (1979), p. 53, quotes the sentence of 4 October 1777 with
+  "345 b xxii" (reported by warrofua, 26 Dec 2026, from the search lines of archive.org only; the page was not seen, here or by the author). It is not
+  known if Weber took the b from the manuscript or corrected the print. The lines seen give no solution of the group.
 - Checked in review (25 Dec 2026): all 18 groups on the page images of 1829; 345b22 = Sold and 145b22 = English counted on the pages of the 1776
   dictionary; the typed notes in the scanned text of the film. The other look-ups are the contributor's or this folder's.
 - Lee added on 25 November 1777 that he had sent "a book by Capt. Wickes, by which we may communicate our thoughts": the dictionary.

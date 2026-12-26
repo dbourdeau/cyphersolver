@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "clarendon1649ireland",
+ "title": "A relation from Ireland, 13 April 1649 (not in the catalogue): corrections to the printed decipherment",
+ "documents": [
+  {
+   "id": "relation1649",
+   "read": "read",
+   "shelfmark": "Bodleian Library, Oxford, Clarendon Papers, 1649, no. 40 (as cited in print); Gilbert, Contemporary History of Affairs in Ireland, II (1880), pp. 204-208",
+   "date": "13 April 1649",
+   "year": 1649,
+   "country": "Ireland",
+   "route": "Le Havre; news from Ireland",
+   "language": "English",
+   "pages": 5,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "printed edition"
+    ],
+    "source": "A decipherment is printed above the numbers",
+    "partial": true
+   },
+   "length": {
+    "tokens": 856,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/contemporaryhist02gilbuoft",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #4126); compared with the page images in the review for the maintainers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 1 to 72 for letters, two to four for each; 76 to 86 and 390 and higher are nulls; between them words, syllables and names in alphabetical order.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 188
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "found": "before attempt",
+   "used": true,
+   "where": "Gilbert, Contemporary History of Affairs in Ireland, II (1880), pp. 205-208."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Anthropic Claude: key put together from the printed decipherment; \"Coll. Traffords\" for the printed \"coppy\"; slips and nulls sorted out (issue #4126).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: 856 numbers compared with the page images and decoded again by script; two numbers at the inner margin of p. 207 could not be seen in the copy used.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 856,
+   "verdict": "not applicable",
+   "notes": "Rests on the decipherment of the time, not on a search; see NOTES.md, Checks"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "Gilbert (1880) prints the decipherment above the numbers; the key was put together from it and one title is corrected here.",
+  "key_evidence": "The Clarendon calendar gives the endorsement \"Col. Traford's\"; the numbers say \"coll traffords relation\".",
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "warrofua, with Anthropic Claude: key put together from the printed decipherment; \"Coll. Traffords\" for the printed \"coppy\"; slips and nulls sorted out (issue #4126).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4126"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "",
+    "note": "Decipherment above the numbers, printed by J. T. Gilbert in 1880; its writer and date are not stated there.",
+    "source": "Gilbert, II, pp. 205-208"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected",
+   "sender or date identified"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.976,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "290 of 297 cipher words given whole by key.tsv; a word with a number of another value, or without one, is a hole.",
+  "gaps": [
+   {
+    "item": "six words with one number of another value, and 189 38 (minds)",
+    "blocker": "needs-physical-access",
+    "detail": "The manuscript would show whether the slips are the writer's or the printer's."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "relation1649",
+    "label": "A relation taken at Havre de Grace, 13 April 1649",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 297,
+    "holes": 7,
+    "read_share": 0.976,
+    "summary": "News of Ireland from Colonel Trafford: the Catholics keep their garrisons and churches until the King confirms the peace; a landing by the King would settle Dublin and the forces.",
+    "note": "7 holes in 297 cipher words: six with one number of another value, one that is not explained.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4126 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The printed decipherment with one title corrected; good sense throughout."
+    }
+   }
+  ]
+ }
+}

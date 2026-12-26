@@ -1,6 +1,6 @@
 # bourdeaux1799: Bourdeaux (Berlin) to Agent Van der Goes, 1799-1800 (Nationaal Archief, 2.01.08, inv. 363)
 
-Status: key rebuilt and validated barely on one letter; the one letter without a clear copy (0224R) is read **in part, about 22 % of words sure. This is not a claim of reading.** Contributed by Brice Dudout (L'Europe chiffrée), 4 Dec 2026.
+Status: key rebuilt and validated barely on one letter. The key gives about 22 % of the words of 0224R; **its text is known from a clear copy found on 26 Dec 2026 in inv. 204A (issue #4110), not from the key.** Contributed by Brice Dudout (L'Europe chiffrée), 4 Dec 2026.
 
 **The transcriptions, the alignments, the key, the measurements and the reading were made by AI agents (Claude Opus 5.5; Fable 5.2 through the API for the key proposal and the 0224R reading) run by Brice Dudout. No person has checked them.**
 
@@ -52,6 +52,18 @@ Each rule was hashed and timestamped before the clear copy was opened. R4 used a
 ## Reading of 0224R (see `reading-0224R.md`)
 
 Berlin, 1 July 1800, "Confidentieel", 78 groups, no clear copy. The first 36 groups read as a notice: the inner faces are written with lemon juice, please hold them to the heat; the figures that follow are of no value. The second part (42 groups) builds no sentence. About 22 % of the words are sure (31 % in the first part). The next scan, 0225, is a letter in French in invisible ink (lemon) naming Lombard and Haugwitz: this fits, **as a hypothesis only**. To check: whether the inner faces of the sheet show browned writing.
+
+### The clear copy (26 Dec 2026, issue #4110)
+
+minimumnz found the code clerk's copy of this letter in 2.01.08 inv. 204A, scan 0237 right to 0238 left (`clairs/L0224-clair.txt`,
+word by word in `alignements/L0224-align.tsv`). It has the same date and the heading "Confidentieel". Groups 1-36 say: "de twee binnen zyden
+zyn met Citroen geschreven. Ik verzoek dezelve over heete koolen te willen houden. de volgende cyffers zyn van géen waarde." So groups 37-81
+are padding, as the letter says itself, and the hypothesis above is confirmed. The copy goes on with the French text written in lemon juice, which
+the contributor compared with scan 0225 (the review did not): a talk with the Cabinet Councillor Lombard about Dutch neutrality.
+
+Test with the key of 4 December, which was made without this copy: 12 of groups 1-36 have a value of two letters or more, and all 12 stand
+in the copy in the right order. Shuffled values reach 10 at most (5,000 tries, mean 6.7). In the padding 3 of 9 fit, no more than shuffled
+values reach. The review looked at scans 0237 and 0238 and at 0224; the word-by-word table is an alignment, not a test. No person has checked it.
 
 ## Berlin table extended to inv. 255 and 256 (7 Dec 2026, `dudout/berlin-table/`)
 
@@ -125,6 +137,12 @@ Berlin table under a pre-registration (104 predictions, 53 right, best of 200 pe
 bar of 0.70): **same dictionary, different edition (53 agreements against 1), not validated as a basis for extending
 the table.** The book is not in this repository.
 
+## Possible clear drafts, not searched (issue #4122, 26 Dec 2026)
+
+minimumnz points to 2.01.08 inv. 119 (June to December 1798): the ministry's secret outgoing letters in clear, with "In Cyffer" in the margin of
+those sent in code. Scan 0090 left, opened in the review, is such a letter to Bourdeaux, No 144, 23 October 1798. Inv. 120 to 125 go on to 1804. If the coded
+letters sent to Berlin survive, these books would give more pairs for the key. Nobody has looked for them yet.
+
 ## Related codes
 
 - **R1944** (inv. 257, 31 Jan 1801, read by Daniel, `targets/R1944`): in an exploratory comparison (not pre-registered), 7 of 10 shared codes agree. A hint of one Berlin code in 1799-1801, not a proof.
@@ -147,7 +165,7 @@ Re-checked in the maintainer review of 8 Dec 2026 (issue #1516): inv. 363 and in
 
 ## Remaining gaps
 
-- 0224R, second part (42 groups) builds no sentence: blocker `too-short` (no clear copy, 78 groups, many codes absent from the key).
+- 0224R, second part (groups 37-81) builds no sentence: padding by the letter's own words (clear copy in inv. 204A, issue #4110). Nothing left to read there.
 - 0224R sure-word count: settled 6 Dec 2026 at 15 of about 67 word units (0.22, not the 0.09 of review round 10). The nine words behind `fable-HIGH` labels (zyn, met, geschreven, ik, dezelve, te, ter, van, der) use codes that also stand with the same value in `validation/TABLE-entrainement-v3.tsv` (aligned from the clear copies, rule H), so the key gives them. Still below the read bar. Blocker for more: `no-key-material` (more aligned pairs to test codes that rest on one occurrence).
 - The key is validated on one short letter (L0198, 171 groups, passed barely). A second held-out test with the extended Berlin table (`dudout/berlin-table/`, N° 26 of inv. 256, 7 Dec 2026) also passed barely (40 words, at the minimum). A longer held-out passage, the end of N° 27 of inv. 256 (scans 0325R-0327L), was measured on 23 December 2026 when its clear copy was found next to it: 0.848 on the main part (bar 0.85, failed by one word), 0.885 on the whole (122 words).
 - The physical check (do the inner faces of the sheet show browned lemon-juice writing?) needs the original: blocker `physical-access`.
@@ -155,7 +173,7 @@ Re-checked in the maintainer review of 8 Dec 2026 (issue #1516): inv. 363 and in
 
 ## Escalation
 
-- Siblings: the other cipher letters of inv. 363 have clear copies and were aligned (about 19 pairs); 0224R is the only one without.
+- Siblings: the other cipher letters of inv. 363 have clear copies and were aligned (about 19 pairs); 0224R is the only one without one in this volume. Its clear copy is in inv. 204A (issue #4110).
 - Known keys: R1944 (inv. 257, 1801) shares 7 of 10 codes in an exploratory comparison; toulon1803 (Croiset) does not match. Not yet used to extend the key.
 - Retry: a second held-out letter, and an independent re-run of the HIGH codes, are untried.
 

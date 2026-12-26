@@ -1,0 +1,147 @@
+{
+ "schema_version": 1,
+ "target": "bernadotte1798",
+ "title": "Bernadotte (Vienna) to Ruffin (Constantinople), 14 germinal an VI (3 April 1798) (CADN 166PO/B/15): transcription and key tests, not read",
+ "documents": [
+  {
+   "id": "166po-b-15-v4",
+   "read": "not read",
+   "shelfmark": "Centre des Archives diplomatiques de Nantes, 166PO/B/15, views 3-4 of 4",
+   "date": "3 April 1798",
+   "year": 1798,
+   "country": "France",
+   "route": "Vienna -> Constantinople",
+   "places": {
+    "from": "Vienna",
+    "to": "Constantinople"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter"
+   },
+   "length": {
+    "tokens": 399,
+    "distinct": 231,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Archives diplomatiques online viewer, screen captures, not reproduced",
+    "image_quality": "fair",
+    "notes": "399 places, 386 firm. Two copies by AI readers, the second blind to the first; two firm groups differed and were settled on the image. distinct = firm groups only. Foot of the page torn and stained."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Numerical code, numbers seen from 11 to 1183; no value known. The letter says the minister supplied it for writing to Constantinople.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 231,
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Nothing in this repository, Tomokiyo's list or one web search; DECODE and the printed correspondence not searched",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "human_role": "Brice Dudout set the rules (figures copied before any table is opened, plan hashed before the test, shuffled controls, no claim of priority) and sent the documents to the agents; Claude agents found them, copied, tested and wrote. No person has checked the figures on the image.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout",
+   "Claude Sonnet (Anthropic), second copy, run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Two copies, the second blind: 399 places, 386 firm, 231 different numbers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "language-model scoring"
+   ],
+   "what": "Plan hashed before the table was opened. Embassy table of 1806-1808 (166PO/B/42): covers 8 % of the groups, no better than its shuffled versions (z 0.46).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring"
+   ],
+   "what": "215 other numeric tables of 1775-1815 in the repository: none above all its shuffled controls. Positive control afterwards: delacroix1797's table on its own letter beats all 2,000 controls (z 3.19), so the z mark of 5 set beforehand was too strict; no table passes without it either.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "No key found; ciphertext-only not tried.",
+  "contribution": [
+   "transcription"
+  ],
+  "first_break": false,
+  "fraction_read": 0,
+  "fraction_read_method": "measured",
+  "verification": [
+   "none"
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "letter found in the online archive, transcription and key tests; Claude agents run by Brice Dudout",
+    "date": "2026-12-26"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the whole cipher passage",
+    "blocker": "no-key-material",
+    "detail": "the minister's code for Constantinople of 1797-1798 was not found; glossed letters may survive in 166PO/B or at La Courneuve"
+   }
+  ],
+  "provenance": "contributed"
+ }
+}

@@ -1,6 +1,6 @@
 # condestable1675: the Constable of Castile to the Duke of Villahermosa, Madrid 1672-1677 (BNE Mss/2408-2414, lead 3981)
 
-Status (22 Dec 2026): **read in part; every bare letter located is now read; not at the 95% bar.** Counted share, one definition for every counted letter (the bare cipher letters read by the key alone, each word judged by `scripts/judge.py` against the counted key, key v9): **5,027 of 5,728 words (0.878)** over thirteen letters of 1672-1676 (`scripts/count_all.py`, table under `## Follow-up of 22 Dec 2026, second part`). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole (5,023 before; see under the table). Key v9 passed held-out C12 (13 Jan 1677 letter, char 0.9071 against a best control of 0.2194); key v8 passed C11 (0.8688). Shown separately and **not** in the share: the letters read from their translations of the time (11 Sep and 9 Oct 1675, 25 Oct 1673 and its postscript, 9 May 1674), whose words rest on those translations. Before this round: 1,543/1,770 (0.872) over four letters with key v7, counted by hand.
+Status (22 Dec 2026; 26 Dec 2026: 5,045 of 5,728 with key v9a, and the 1672 letter is just under the bar, 113 of 119; see "Follow-up of 26 Dec 2026"): **read in part; every bare letter located is now read; not at the 95% bar.** Counted share, one definition for every counted letter (the bare cipher letters read by the key alone, each word judged by `scripts/judge.py` against the counted key, key v9): **5,027 of 5,728 words (0.878)** over thirteen letters of 1672-1676 (`scripts/count_all.py`, table under `## Follow-up of 22 Dec 2026, second part`). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole (5,023 before; see under the table). Key v9 passed held-out C12 (13 Jan 1677 letter, char 0.9071 against a best control of 0.2194); key v8 passed C11 (0.8688). Shown separately and **not** in the share: the letters read from their translations of the time (11 Sep and 9 Oct 1675, 25 Oct 1673 and its postscript, 9 May 1674), whose words rest on those translations. Before this round: 1,543/1,770 (0.872) over four letters with key v7, counted by hand.
 
 History in brief: key v2 missed its 1673 held-out test (C2, 0.6134) and keys v3 and v4 failed C5 and C6 (0.6083, 0.6683); keys v1, v3 (C3, C4), v4 (C8), v5 (C7), v7 (C9), v8 (C11) and v9 (C12) passed theirs (table under `## Held-out tests`). The earlier status paragraphs follow, as written at the time.
 
@@ -260,7 +260,7 @@ Eighth Villahermosa round; lead agent Claude Opus 5.5, one blind helper (reader 
 | 19 Jun 1675 (Mss/2410 ff. 304r-307r) | 880 | 95 | 975 | 0.903 |
 | 28 Aug 1675 (Mss/2410 ff. 169r-170r) | 165 | 15 | 180 | 0.917 |
 | 20 Nov 1675 (Mss/2410 ff. 78r-80r) | 455 | 37 | 492 | 0.925 |
-| 1672 (Mss/2409 no. 123) | 113 | 7 | 120 | 0.942 |
+| 1672 (Mss/2409 no. 123) | 113 | 7 | 120 | 0.942 (26 Dec 2026, key v9a: 114, 6; 113 of 119 with *quanto* counted once) |
 | 1 Feb 1673 (Mss/2409 no. 54) | 23 | 5 | 28 | 0.821 |
 | 2 Jan 1675 (Mss/2409 no. 144) | 730 | 149 | 879 | 0.830 |
 | 2 Jan 1675, duplicate (Mss/2409 no. 156) | 752 | 134 | 886 | 0.849 |
@@ -291,9 +291,53 @@ Eighth Villahermosa round; lead agent Claude Opus 5.5, one blind helper (reader 
   `key_build/v9/*_ranked.tsv` and `*_contexts.txt`. For the Constable the top ones are now given by key v9 (uy, 108, gan, van, 87, tris, 93,
   81, tros, nen, 94, 86); those left (82, 101, ec, #vbar, #ploop, ~6) occur in no deciphered passage we hold.
 
+## Follow-up of 26 Dec 2026: codes 109 (the Emperor) and 108 (the King), key v9a
+
+Key v9 gave 109 as "stadces" and 108 as "stad", slices of the phrases the alignment met them in; the readings had *Estado* at
+those places by sense, marked as holes. Key v9a (`verification/key_v9a.tsv`) is key v9 with these two values changed, and it
+is now the counted key (the name key v10 stays with PROTOCOL_C13, below, which did not build one). No other value changed and
+no new held-out test was run.
+
+- **109 = S. M. Cesárea** (Su Majestad Cesárea, the Emperor). Two translations of the time: the cipher of 25 Oct 1673
+  (Mss/2409 f. 117r, image 121 R line 17, both blind readers `10 . 36 109 .`, by key v9 "... antes que los tropas de [109]")
+  against its translation (f. 118r, image 122 R: "antes que las tropas de S. M. Cesª huviesen empezado"; after "S. M." one
+  capital with a superscript a); and the cipher of 30 Jan 1676 (Mss/2411 no. 36, image 142 R line 15, `... p 109 v ...`,
+  "que se embio de [109] y no") against its translation (image 138 L line 17: "de S. Mag.d cessarea, y no hemos oydo"),
+  found by the independent check.
+- **108 = S. M.** (Su Magestad, the King). In the key v9 training alignment (`key_build/v9/em_v9_viterbi.tsv` against
+  `pairs_v9.json`) 108 stands 23 times: 22 times on "su magestad" in the translations ("de su magestad", "ordenes de su
+  magestad", "de la casa de S. M."), and once in a misaligned stretch of 26 Feb 1676 where the cipher "para que 108 las
+  enuie a Ruyter" stands against "para que su magestad las embie a Ruyter". No code stands for *Estado* except gin
+  (*estados*); "Consejo de Estado" is spelled out. The two are a pair: 108 the King, 109 the Emperor.
+
+The eighteen places (sixteen of 108, two of 109) read naturally: "despacho de S. M." (19 Jun 1675, 11 Sep 1675), "las ordenes de S. M." (19 Jun 1675),
+"el decreto en que S. M. nonbro a V.E." (both copies of 2 Jan 1675), "hauiendose S. M. conformado", "propuse a S. M."
+(11 Sep 1675), "los despachos de S. M." (28 Feb and 8 May 1675), "de orden de S. M." and "lo que S. M. a mandado" (1676),
+"ha sido absoluta de S. M. Cesárea" (1672), "se pidan a S. M. Cesárea algunas tropas" (1676).
+
+| letter | key v9 | key v9a |
+|---|---|---|
+| 1672 (Mss/2409 no. 123) | 113 of 120 (0.942) | 114 of 120 as the judge counts; **113 of 119 (0.9496) with *quanto* counted once: read in part** |
+| 19 Jun 1675 | 880 of 975 | 885 of 975 |
+| 2 Jan 1675 (no. 144) and duplicate (no. 156) | 730 of 879; 752 of 886 | 731 of 879; 753 of 886 |
+| 28 Feb 1675 (Mss/2414 no. 34) | 260 of 277 | 261 of 277 |
+| 8 May 1675 (Mss/2414 no. 89) | 267 of 305 | 268 of 305 |
+| 11 Sep 1675 (Mss/2410 no. 40) | 827 of 935 | 832 of 935 |
+| 1676 (Mss/2411 f. 1r-v) | 244 of 271 | 247 of 271 |
+| all thirteen counted letters | 5,027 of 5,728 (0.878) | 5,045 of 5,728 (0.881) |
+
+Seen on the images: 109 plain at 121R l17, 195R l22, 2411 3R l19 and 142R l15 (where the independent checker found the last
+figure close to a 3; 103 = *pays* gives no sense there). The 108 values rest on the training alignment, not on a fresh look.
+Decryptions `decryption/<letter>_keyv9a.txt` (key v9 output with the two values changed); readings and translations corrected
+in place; `scripts/count_all.py` counts with key v9a. The 1672 letter is just under the bar. `scripts/judge.py` takes `[?: 27] uanto` (*quanto*) as one hole and one word read; a word
+with a letter missing is one hole, so the letter is at 113 of 119 (Brice Dudout's agents, reviews of PR #4148 and PR #4213). The six holes stay (the
+opening mark #vbar, a mark or a group, not settled; 27, ban and nra^ with no value; Reyna, where f stands for *que*; the
+trailing 51). The count was checked by an AI agent that had not built it (word list by its own script; it agrees: 114 of
+120, 5,029 before the 108 step). Work by AI agents for Andrew Beling.
+
 ## Remaining gaps
 
-701 holes in the 5,728 counted words. Outside blockers only:
+683 holes in the 5,728 counted words (key v9a; 701 with key v9). Outside blockers only:
 - codes whose value no passage of the time fixes - blocker: open-codes; codes not in key v9 (82, 101, ec, 29, 92, con, sou, i, 62, cin, #vbar, #ploop) and codes with two uses the key cannot separate (`uy`
   por/lla, `tres` Conde/Consejo, `25` m/ta). Every translated Constable item in Inventario VII has now been looked at (all items with "tradu" listed with "El mismo" resolved,
   22 Dec; `key_build/v9/inventario_translated.tsv`): all are in key v9 except three fragments, looked at on 22 Dec: Mss/2414 no. 37

@@ -1,6 +1,6 @@
 """Export the keys used by secret.html ("write your own letter") from the targets' own key files.
 Run from anywhere:  python docs/_build_secret_keys.py   ->  docs/secret-keys.json
-Each key: id, name, who, year, slug (write-up), kind (letters | code | pigpen), enc {plain: [groups]}, dec {group: plain},
+Each key: id, name, who, year, slug (write-up), kind (letters | code | pigpen | trees), script (what to call it when it is not "the cipher of" someone), enc {plain: [groups]}, dec {group: plain},
 and fold {letter: substitute} for letters the key has no sign for."""
 import json, re, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -26,6 +26,14 @@ def load_py(path, name):
     return m
 
 keys = []
+# 0. The English tree script, the page's default: our groups for the English alphabet under the branch rule of the Miftah
+#    al-kunuz (signs written left/right branches; drawn by docs/tree-script.js, which holds the same groups)
+dec = {f'{i}/{g}': c for g, w in enumerate('abcd efgh ijkl mnop qrst uvwx yz'.split(), 1) for i, c in enumerate(w, 1)}
+keys.append(dict(id='trees', seal='D', name='The tree script', who='English version of Ibn al-Durayhim’s rule', year=2026,
+                 slug='ljs51-tree-script', hash='#english', script='the English tree script, after Ibn al-Durayhim',
+                 kind='trees', dec=dec, enc=inv(dec), fold={},
+                 note='Each tree is a letter. The branches on the right count the group (ABCD, EFGH, IJKL, MNOP, QRST, UVWX, YZ) and those on '
+                      'the left the place in it. The rule is from a fourteenth-century Arabic treatise; the English groups are ours.'))
 # 1. Garcia de Toledo to Philip II, 1565: two-digit homophones 12-43 in alphabetical order
 tol = json.loads((ROOT / 'targets' / 'toledo1565' / 'key.json').read_text(encoding='utf-8'))['codes']
 keys.append(dict(id='toledo', seal='T', name='The viceroy of Sicily', who='García de Toledo to Philip II, Messina', year=1565, slug='toledo1565',
@@ -73,5 +81,9 @@ dec = {g: p for g, p in kd.items() if isinstance(p, str) and re.fullmatch(r'[a-z
 keys.append(dict(id='kauderbach', seal='K', name='The Saxon resident', who='Kauderbach to Friedrich August II, The Hague', year=1755, slug='kauderbach1754',
                  kind='letters', dec=dec, enc=inv(dec), fold={'j': 'i', 'v': 'u', 'w': 'u', 'q': 'k', 'k': 'c'},
                  note='Two-digit figures for letters and common syllables (02 de, 41 la, 62 que), written in the originals without breaks between the groups.'))
+# values the page used until 26 Dec 2026, corrected since: a sealed link without v=2 was written with these and is read with them
+WAS = {'richelieu': {'39': 'a'}, 'kauderbach': {'49': 'sa'}}
+for k in keys:
+    if k['id'] in WAS: k['was'] = WAS[k['id']]
 OUT.write_text(json.dumps(dict(keys=keys), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(OUT, [(k['id'], len(k['dec'])) for k in keys])

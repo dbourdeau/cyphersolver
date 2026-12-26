@@ -569,7 +569,7 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
   Riksarkivet volumes (`nordic`, `nordic2`); Romanian archives online, Risorgimento museum, Czartoryski volumes (`southeast`).
 - **Sampled, not closed:** CEHM-Carso cards that do not mention cipher (about 1% of the XXI cards opened hide one; confirmation letters from consuls and agents are the best vein, `cehm5`);
   the 413 consul and agent cards gave none (`mexico5`). Nationaal Archief 2.01.08 inv. 301, 315, 326 and 358 were viewed at every fourth scan.
-- **Left, listed in the lane READMEs:** 20 Penn volumes (`penn4`); about 17 Fagel numbers and most of 2.01.08 (`nordic2`; inv. 269, 271 and 272 were paged in full and 249, 250 in part by Team CIARA, 24 Dec 2026, issue #3636; still open: 245-247, 268, 302-305, 314, 316, 327-331, 344, 356, 363A, 395, 417, 221-225, 306-308, 330-332 and 88-91); DCXXI boxes 11-17 (`mexico5`).
+- **Left, listed in the lane READMEs:** 20 Penn volumes (`penn4`); about 17 Fagel numbers and most of 2.01.08 (`nordic2`; inv. 269, 271 and 272 were paged in full and 249, 250 in part by Team CIARA, 24 Dec 2026, issue #3636; still open: 245-247, 268, 302-305, 314, 316, 327-331, 344, 356, 363A, 395, 417, 221-225, 306-308, 330-332 and 88-91; minimumnz, issue #4122, 26 Dec 2026, by small images: inv. 318 all scans, inv. 395 the pages with numbers, inv. 348 and 330 every 3rd to 6th scan with no pages of numbers seen, inv. 50, 52, 119 and 124 in part); DCXXI boxes 11-17 (`mexico5`).
 - **Not done:** US newspapers (Library of Congress refusals); the Italian state archives (closed to scripts).
 
 ## BnF Greek manuscripts, 25 Dec 2026 (`sweep_2026-12-25_bnf_greek`)
@@ -605,3 +605,12 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 
 - **Sampled:** 50 digitised books, first and last leaves (481 page images), and the head and foot margins of NAL 239 and Latin 2987 throughout. **No new cipher.** 2 rows, both from the BnF catalogue: Latin 2335 f. 106r (vowel cipher, already deciphered in print in 1961: `targets/latin2335/`) and Latin 2819 f. 84v (30 red letters, unread).
 - **Still unswept:** the other books of the period, and the inner pages of these. Paging them is not recommended on this result; the catalogue's own cryptography entries are the better route.
+
+## Early medieval books outside the BnF: plan (26 Dec 2026, `strategy_2026-12-26_early_medieval`)
+
+- **Still unswept, 7th to 11th century:** Bischoff's eight unread or doubtful pages the project does not hold; the early books of the Vatican, Munich, St. Gallen, Bern and Karlsruhe; Spanish charters before 1100. The plan ranks them, gives tested routes and splits them into sessions. Check it before starting one, so that two sessions do not take the same library.
+
+## Einsiedeln, Stiftsbibliothek and Klosterarchiv (26 Dec 2026, `sweep_2026-12-26_einsiedeln`)
+
+- **Swept:** Meier 1899 (codd. 1-500), e-codices full text, vHMML, BStK Online, cipher terms in the Klosterarchiv database; all 79 e-codices descriptions, outer leaves of all 79 digitised codices, 22 of them paged in full (18, 27, 29, 149, 172, 179, 191, 199, 205, 236, 281, 298, 302, 304, 312, 313, 319, 321, 322, 326, 339, 358), charter regests. 2 rows: Cod. 186 p. 313 (vowel cipher, three words in print, needs a scan) and Cod. 298 p. 1 (unread line, perhaps a pen trial). Cod. 27 f. 49 is already target `einsiedeln27`.
+- **Still unswept:** codd. 501-1318 (Lang 2009, print only), codices not digitised beyond Meier's notes, inner leaves of the other 57 digitised books, the charter images.

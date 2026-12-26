@@ -211,6 +211,11 @@ Sweeping inventories `317` and `318` located **eight St Petersburg ciphered disp
 
 Other Batavian legation files mentioned in the `34313` archival note were also inspected in `NA 2.01.08` and ruled out as different codebooks: Paris (`inv. 214`, Schimmelpenninck: per-digit marked code `34312`), Madrid (`inv. 328`, Meyners: five-series code lacking `^` and `"`), and Constantinople (`inv. 347`, Dedem 1803: first described here as a seven-series code with double overbars; the pre-registered PREREG-347b test of PR #1575 (Brice Dudout, 9 Dec 2026, pass 0.886) shows it is the five-series marked nomenclator of `dedem1799` (DECODE R1895), extended; see `targets/dedem1799/NOTES.md` section 5). Either way it is not item `34313`.
 
+**One more dispatch with its plain text, not aligned (minimumnz, issue #4122, 26 Dec 2026).** `NL-HaNA_2.01.08_318`, scans `0313` right and `0314`: Willem Buys,
+No. 10, St Petersburg, 1 April 1803, about `176` groups, in French, with the plain text beside it. The review opened scan `0313`: number, date and marked groups are as
+described; scan `0314` was not opened. Also `inv. 124`, scan `0067` left: the minister's own letter to Hogendorp of 30 July 1803, in clear, which mentions Toulon's enclosed letter (contributor's
+note, not checked).
+
 ### 2. Refutation of Berlin `R1944–R1946` and Sillem's `R1942` paraphrase conjecture
 
 Four blind alignment passes across the seven St Petersburg training dispatches (`3,340` groups; `stpetersburg_alignments.tsv`, containing zero rows from `R2034` or the September 1802 holdout) yielded `121 / 128` (`94.5%`) stem agreement across multi-dispatch `HIGH` codes; excluding the `7` discordant codes leaves **`457` conflict-free `HIGH` lexical entries** (`100%` internal stem agreement). Comparing those `457` St Petersburg lexical entries against Etienne Bourdeaux's 1801 Berlin alignments (`R1944_alignment.tsv`, `R1946_alignment.tsv`, in their native `=` overbar notation) shows **`13` disagreements out of `14` shared marked codes (`92.9%` mismatch; only `912^ = geen` coincides)**:
@@ -281,7 +286,7 @@ R2034 stays at 34 of 67 groups at this stage.
 
 To run it again: put the scripts and `clairs/` of `pairs_2026-12-23/` beside `pairs_2026-12-24/transcriptions/` in one folder inside this target, then `test_code.py n21 n27 n35 avr04 sep04 n39`, `geler.py`, `test_n39.py`, `geler_e2.py`, `cible.py`.
 
-Not done: W. Buys's dispatch of April 1803 (clear text in French) was not read; inv. 318 was not searched in full for other cipher pages; no edition was searched for these six dispatches, and nothing is claimed about their being known.
+Not done: W. Buys's dispatch of April 1803 (clear text in French) was not read; inv. 318 was looked through at small size on 26 Dec 2026 by minimumnz (issue #4122) and by Team CIARA (issue #4090, 706 scans): besides Buys's No 10 only a half-sheet on scan 0432 right turned up, 24 groups and the close of a letter by Van Hogendorp, with no decipherment seen; a line or two of cipher inside a clear letter can have been missed; no further place was found for `859~`, `877-`, `585^`, `51` or `897"`; no edition was searched for these six dispatches, and nothing is claimed about their being known.
 
 Prior art checked 23 Dec 2026: DECODE's public list (search "Hogendorp") shows R2034 and R1942 as non-decrypted; no open pull request touches this folder; `na_hits.jsonl` has no line for 2.01.08 inv. 318 or 1.02.13 inv. 208 (line 4108 is 1.02.13 inv. 226).
 
@@ -309,7 +314,7 @@ So the order narrows a word but does not prove it: about one in four falls outsi
 | code | column, row | neighbours in the column | proposal |
 |---|---|---|---|
 | `897"` | 11, 50 | *mogelyk* (40), *naúw* (51) | `[?naar]` |
-| `51` | 0, 51 | *zeide* (50), *zelve* (52) | `[?zelden]` |
+| `51` | 0, 51 | *zeide* (50), *zelve* (52) | `[?zelden]` (rests on a bare 51; with a wave, `51~`, it would be *van*) |
 | `859~` | 11, 12 | *geval* (10), *geweest* (14); column 12, row 12 is *gevonden* | `[?gevonden]` |
 | `585^` | 7, 46 | *Raad* (37), *reeds* (47); column 6, row 47 is *reedenen* | `[?reden]` |
 | `877-` | 11, 30 | *verspreidt* (28), *voeden* (45); column 10, row 30 is *vertrouw* | `[?vertrouwen]` |

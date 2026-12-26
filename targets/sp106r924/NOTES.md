@@ -1,6 +1,22 @@
 # A member of Henrietta Maria's household (Paris) to Charles I, January 1646 — Lasry's "SP106-8" key — TNA SP 106/10 ff. 235–236 (DECODE R924) — NOTES
 
-Status: in progress. Read in part, 894 of 953 words (93.8%), with George Lasry's key and 61 added word values (issue #4011, 26 Dec 2026); the writer is Henry Jermyn (Sams).
+Status: in progress. Read in part, 899 of 953 words (94.3%), with George Lasry's key and 61 added word values (issue #4011, 26 Dec 2026); the writer is Henry Jermyn (Sams).
+
+## 26 December 2026, later: second places from R925 (issue #4011, comment of 05:45)
+
+Joshua Farrow looked for the open numbers in George Lasry's text of the Queen's letter R925 (`lasry/R924_decryption.txt`, where a number
+without a value is left standing). Five more words count, so the letter goes from 894 to **899 of 953 words (94.3%)**:
+
+- 550 *general*: R925 "des particularites de son voyage sinon en [550]".
+- 744 *Scots* (Lasry's own value): three places in R925, one of them "l'[405]e [744]se", the army.
+- 385 *Jermyn*: the key printed in *Clarendon State Papers* II (1773), p. 242, gives 385 Lord Jermyn and 352 the Queen Regent of France.
+- 328 *would*: two places in this letter, and it fits both.
+
+360 *the Prince of Orange* and 357 *Cardinal Mazarin* also stand in R925 and fit, but only by the sense: they stay in brackets.
+The contributor reports that the word list is in alphabetical order by first letter (Lasry's values alone), and that all fourteen other single values stand in the right place. The contributor
+chose the words with this order in view, so it is support and not a second place. If eleven of them counted by the order, the share would be 95.5%.
+565 *honour* and 653 *occasion* are lowered to probable by the contributor: other words fit as well.
+Checked by an AI model: the lines of R925 in Lasry's file, and the machine-read text of the print of 1773. No person has checked it.
 
 ## 26 December 2026: fuller reading (issue #4011)
 
@@ -10,15 +26,15 @@ Joshua Farrow (warrofua) gave values to 50 of the 58 open word numbers and corre
 `R924_key_additions.tsv`, `R924_decode_2026-12-26.txt`, `R924_reading.md` and `R924_en.md`.
 
 Checked for the maintainers by an AI model on 26 December 2026: the 87 lines in the issue are the 87 lines of `R924_signs.txt`,
-and the key with the added values gives the issue's decipherment on every line. **Count: 894 of 953 words (93.8%).** A value counts only when it
+and the key with the added values gives the issue's decipherment on every line. **First count: 894 of 953 words (93.8%); now 899, see above.** A value counts only when it
 stands in at least two places of this letter and of BL Add MS 72438 f. 104 (`targets/rupert`), which has the same key. Values
 seen once (142 fit, 151 go, 158 here, 159 hear, 218 more, 219 most, 336 way, 345 yesterday, 385 jermyn, 455 confide, 550 general, 565 honour, 632 mean, 653 occasion, 778 trouble) fit well but are not counted; if they were, the share would be 95.4%.
-Not checked: the images (DECODE login), the Queen's French letter R925, which the contributor used as an outside check, and
-the table of names printed in Clarendon State Papers II (1773), p. 242, which gives 385 as Lord Jermyn. No person has checked the reading.
+Not checked: the images (DECODE login). No person has checked the reading.
 
 Prior art: Eric Sams's decipherment of 1976 is unprinted. Sheila Richards, *Secret Writing in the Public Records* (1974), was
 not seen; the contributor reports, from an online edition of Jermyn's letters, that it prints four neighbouring letters of SP
-106/10 (R785, R790, R923, R929) in clear. Whether it prints this one is not known.
+106/10 (R785, R790, R923, R929) in clear. The edition (Adolph 2023, a PDF, pp. 33-36) was opened on 26 Dec 2026: it has those four and not this
+letter. Whether Richards's book prints this one is not known.
 
 
 **24 Oct 2026, Lasry permission** (Claude Opus 5.5): George Lasry gave permission on 24 Oct 2026 to use his DECODE decryptions with attribution. His plaintext (D3090) is now in the repository as `lasry/R924_decryption.txt` (verbatim, attribution header), and the reading and English carry the credit line. read_share re-measured: see profile; state *read in part* (85 code tokens (58 distinct) his key lacks are the holes; four sense-valued codes count as holes). Credit: George Lasry (decryption on DECODE, used with his permission, 24 Oct 2026).

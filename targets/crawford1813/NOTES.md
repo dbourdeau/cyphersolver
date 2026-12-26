@@ -151,10 +151,31 @@ from the foreign ministry, Barlow's arrangement with capitalists and "the silly 
 The two transcriptions differ in length by three groups; they have not been compared group by group. His values that
 differ from the table are listed in `../jqa/overlay_dudout.tsv`. Catalogue 652 was removed on 27 Oct 2026 as read.
 
+## Enclosure No. 6, the "Secret Note" (26 Dec 2026, issue #4124)
+
+The legation register lists with this letter a "Secret convention with the French Government in cypher". Joshua Farrow (warrofua)
+found it on frames 0213R-0214R of the same roll. It is bound out of place, among papers of 1814. The docket on frame 0217L says:
+"No 6 / Cyphered / Convention in Cypher / Enclosed in Mr. Crawford's 15th Augt 1813".
+
+- **Cipher.** The same code, WE028 (1385 = the). 65 lines, 944 groups, all with a value on the code sheet
+  (`../morris1813/beling/key/codebook_M97_13_transcription.csv`). `python enclosure6/decode.py` gives the text.
+- **It has a decipherment of the time.** A clear copy is on frames 0215-0217L, and frame 0214R has words between the lines. The
+  contributor transcribed the numbers before looking at the clear copy.
+- **Read.** 666 of 673 cipher words come whole from the sheet (98.9%). The seven others are named in `enclosure6/reading.md`.
+- **The cipher has more than the clear copy.** The export must be made "within two years"; the copy leaves the number blank. The copy
+  also lacks "such cargoes after discharging", "him or" and "thereof".
+- **Contents.** Eighty import licences, exports of the same value from France or Italy, and a United States commission that
+  pays the ship owners up to six million dollars. It is probably the "plan of indemnity" of which the letter speaks.
+- **Corrected in the review.** On the image of frame 0214 the groups are 231 with a mark (computed) and 684 (are), not 238 and 484, and 94
+  (therefore) agrees with the interlinear and the clear copy. So the text has none of the three slips named in the issue.
+- **Proposed for the code sheet, not applied:** 846 = dise, 24 = struct.
+- The transcription was made with Gemini (Google), directed by the contributor. The review compared samples on frames 0213, 0214, 0216 and 0217
+  with it. No person has checked it. No printed text was found by the contributor.
+
 ## Remaining gaps
 
 - comparison with Brice Dudout's transcription and reading (1,371 groups against 1,368 here; group 9 of the heading) - blocker: not-attempted; his pull request will carry his files.
-- about 40 context words marked [?] and the open groups ([102], [267], [343], [366], [529], [58], [104], [531], [665], [700], [909], [1204], [1313], [1444] and others) - blocker: open-codes; most occur once here. Crawford's other coded despatches in the same volume (frames 0031-0033, 0047-0049, 0065-0067, 0072, 0086-0090, 0199-0201, 0213-0214) are workable siblings, not yet transcribed, and the next source of occurrences.
+- about 40 context words marked [?] and the open groups ([102], [267], [343], [366], [529], [58], [104], [531], [665], [700], [909], [1204], [1313], [1444] and others) - blocker: open-codes; most occur once here. Crawford's other coded despatches in the same volume (frames 0031-0033, 0047-0049, 0065-0067, 0072, 0086-0090, 0199-0201) are workable siblings, not yet transcribed (frames 0213-0214 were read on 26 Dec 2026, `enclosure6/`), and the next source of occurrences.
 - 33 groups not settled by four readings (`dudout/second_reading_2212/collation.tsv`) - blocker: illegible; the second full reading was done on 22 Dec 2026, 1,335 of 1,368 groups are settled, 54 of them against `crawford1813_transcription.txt` (not applied yet)
 
 ## Escalation

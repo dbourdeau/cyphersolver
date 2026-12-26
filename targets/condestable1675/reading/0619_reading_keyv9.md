@@ -1,5 +1,7 @@
 # 0619: the Constable to Villahermosa, Madrid, 19 June 1675 (Mss/2410 ff. 304r-307r, images 304 right to 307 right), read with key v9
 
+26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
+
 Strict count of 22 Dec 2026 (after the independent check): `scripts/judge.py` now aligns each letter as one stream, so every group of a judged line belongs to a word: a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. The departure marks were set again by the judge (8 lines); the words of the reading are unchanged.
 
 Recount of 22 Dec 2026, later (eighth round): judged again word by word against **key v9** (`verification/key_v9.tsv`, passed held-out C12: char 0.9071 against a best control of 0.2194) with `scripts/judge.py`, whichever way each word moved; departure marks whose words key v9 gives were removed, words it does not give were marked. Notes that cite key v8 are from the key v8 reading.
@@ -29,7 +31,7 @@ parentheses, written in the cipher text: they are punctuation, not groups.
 
 **304R l5** -r mi parecer «cuanto»[?: cu an do to; do stands before to] a la ad-
 
-**304R l6** -uertencia que en despacho de «Estado»[emend: 108 = stad in key v8; Estado by sense] se hizo
+**304R l6** -uertencia que en despacho de S.M. se hizo
 
 **304R l7** a V.E. que si mal no me acuerdo fu-
 
@@ -75,7 +77,7 @@ parentheses, written in the cipher text: they are punctuation, not groups.
 
 **305L l5** de reprehension y yo me «halle»[?: ha l en] [?: 305L l5 end]
 
-**305L l6** con imfinitos «despachos»[emend: nen = acho in key v8] de «Estado»[emend: 108 = stad in key v8] con esta-
+**305L l6** con imfinitos «despachos»[emend: nen = acho in key v8] de S.M. con esta-
 
 **305L l7** -s preuenciones en que yo huuie-
 
@@ -173,7 +175,7 @@ parentheses, written in the cipher text: they are punctuation, not groups.
 
 **306L l4** «-mitir»[emend: 72 = sar in key v8; ti by sense] en todo a las ordenes que V.E. «tuuie-»[?: first group lost at the gutter]
 
-**306L l5** -re de «Estado»[emend: 108 = stad in key v8]
+**306L l5** -re de S.M.
 
 **306L l6** el tratado de el ronpimien-
 
@@ -277,7 +279,7 @@ parentheses, written in the cipher text: they are punctuation, not groups.
 
 **307L l7** «siempre»[?: en p re; si missing] el remitirme en todo
 
-**307L l8** «a»[emend: no group of this line gives it in key v8; a by sense] las ordenes de «Estado»[emend: 108 = stad in key v8]
+**307L l8** «a»[emend: no group of this line gives it in key v8; a by sense] las ordenes de S.M.
 
 **307L l9** ueo la «instancia»[?: im n s ta n ci a] que hiz-
 
@@ -327,7 +329,7 @@ parentheses, written in the cipher text: they are punctuation, not groups.
 
 **307R l8** esta inteligencia importa mu-
 
-**307R l9** -cho no «solo»[emend: ud = su in key v8; so by sense] para que «Estado»[emend: 108 = stad in key v8] tenga esta no-
+**307R l9** -cho no «solo»[emend: ud = su in key v8; so by sense] para que S.M. tenga esta no-
 
 **307R l10** -ticia [?: si and a group lost at the gutter] para que [?: 17 y = a s] se pueda ha-
 

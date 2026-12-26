@@ -242,8 +242,8 @@
   },
   {
    "id": "malmo_16790212",
-   "read": "read in part",
-   "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/9, R0003391 00156R, no words above; the end (00157L) is in hand_images_2312/",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/9, R0003391 00156R (no words above) and 00157L (the end, with the postscript; bare: the chancery's words are on the doublet 00157R and 00158L)",
    "date": "1679-02-12",
    "year": 1679,
    "country": "Sweden",
@@ -275,7 +275,7 @@
   },
   {
    "id": "malmo_16790325",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/9, R0003391 00171R-00172L",
    "date": "1679-03-25",
    "year": 1679,
@@ -743,8 +743,8 @@
    "statistical test"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.949,
-  "key_file": "key_sperling1679_v4.tsv",
+  "fraction_read": 0.958,
+  "key_file": "key_sperling1679_v5.tsv",
   "credits": [
    {
     "who": "kvant",
@@ -764,7 +764,7 @@
     "who": "dudout",
     "role": "verification",
     "date": "2026-12-23",
-    "note": "key v4 tested unchanged on images 134, 142R, 152R and 157L (hand_images_2312/), then compared with the glossed copies on 135R-136R and 158L; proposed values not applied; with Claude agents",
+    "note": "key v4 tested unchanged on images 134, 142R, 152R and 157L (hand_images_2312/), then compared with the glossed copies on 135R-136R and 158L; the values proposed there from glosses were not applied then; five of them (291, 132, 124, 74, 215) were applied on 26 Dec 2026 as key v5 (PR #4145); the end of the letter of 12 February was also transcribed there; with Claude agents",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/3280"
    },
    {
@@ -779,7 +779,7 @@
     "role": "solution",
     "date": "2026-12-25",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1569",
-    "note": "transcription and reading of nine letters of February to June 1679 with key v4 unchanged and the chancery's decipherments; with AI agents"
+    "note": "transcription and reading of nine letters of February to June 1679 with key v4 unchanged and the chancery's decipherments; on 26 Dec 2026 key v5, five values from the chancery's glosses on other letters, first proposed by Brice Dudout's agents (PR #4145); with AI agents"
    }
   ],
   "gaps": [
@@ -938,16 +938,16 @@
    },
    {
     "doc": "malmo_16790212",
-    "label": "Malmö, 12 February 1679, first page (00156R)",
+    "label": "Malmö, 12 February 1679 (00156R, and the end with the postscript, 00157L)",
     "transcription": "texts/transcription_16790212.txt",
     "decryption": "texts/decryption_16790212.txt",
     "reading": "texts/reading_16790212.md",
     "translation": "texts/translation_16790212.md",
     "language": "sv",
-    "state": "read in part",
-    "read_share": 0.935,
-    "cipher_words": 46,
-    "holes": 3, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 43 of 46 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
+    "state": "read",
+    "read_share": 0.951,
+    "cipher_words": 143,
+    "holes": 7, "reading_review": {"grade": "B", "by": "PR review of #4145 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish, now with the end and the postscript. 136 of 143 cipher words come whole from key v5, which is exactly at the 95% bar; one of them (blir) rests on a value from context (180 = ir). Four words with 347, 367 or 368 are open, and clear words between the groups of the end are not transcribed. Letters or words in brackets count as holes. Not compared with the scan in this review. No person has checked the signs."},
     "floor_used": false,
     "summary": "Sperling will go on reporting what he learns of the enemy's undertakings and neglect nothing that can keep the town, should it be attacked."
    },
@@ -959,10 +959,10 @@
     "reading": "texts/reading_16790325.md",
     "translation": "texts/translation_16790325.md",
     "language": "sv",
-    "state": "read in part",
-    "read_share": 0.897,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 29,
-    "holes": 3, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 26 of 29 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
+    "holes": 0, "reading_review": {"grade": "A", "by": "PR review of #4145 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 29 of 29 cipher words come whole from key v5. Not compared with the scan in this review. No person has checked the signs."},
     "floor_used": false,
     "summary": "Enemy movements are feints and will not turn him from securing the town."
    },
@@ -1020,9 +1020,9 @@
     "translation": "texts/translation_16790510.md",
     "language": "sv",
     "state": "read in part",
-    "read_share": 0.912,
+    "read_share": 0.941,
     "cipher_words": 102,
-    "holes": 9, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 93 of 102 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
+    "holes": 6, "reading_review": {"grade": "A", "by": "PR review of #4145 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 96 of 102 cipher words come whole from key v5. Letters or words in brackets count as holes. Not compared with the scan in this review. No person has checked the signs."},
     "floor_used": false,
     "summary": "News of a ship from Holland off Skanör; the enemy seeks a pretext to burn the country and stop the sowing; 300 more horsemen within three weeks could keep him shut in at Landskrona and Helsingborg."
    },
@@ -1050,9 +1050,9 @@
     "translation": "texts/translation_16790623.md",
     "language": "sv",
     "state": "read in part",
-    "read_share": 0.897,
+    "read_share": 0.914,
     "cipher_words": 58,
-    "holes": 6, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 52 of 58 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
+    "holes": 5, "reading_review": {"grade": "A", "by": "PR review of #4145 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 53 of 58 cipher words come whole from key v5. Letters or words in brackets count as holes. Not compared with the scan in this review. No person has checked the signs."},
     "floor_used": false,
     "summary": "The road to Landskrona, the guns for the field army, and the need of provisions for the winter and money for the garrison."
    }

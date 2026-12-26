@@ -976,20 +976,22 @@ def readme_glance():
     p = HERE.parent / 'README.md'
     text = p.read_text(encoding='utf-8')
     if '<!-- glance:start -->' not in text: return None
-    counts = [[s['heading'], len(s['rows']), sum(r.get('extent', '').startswith('complete') for r in s['rows'])]
-              for s in data['sections']]
+    import _counts as CN
+    s_ = CN.summary()
+    counts = [(s['heading'], s_['methods'][s['key']]) for s in data['sections']]
     import _catalogue_page as C
     open_n = sum(1 for e in C.DATA['entries'] if C.is_open(e))
     pages = sum(1 for p_ in LISTED_WRITEUPS if p_['slug'] not in SURVEYS)
     anchor = lambda h: re.sub(r'[^\w\- ]', '', h.lower()).replace(' ', '-')
-    rows = '\n'.join(f'| [{s}](RESULTS.md#{anchor(s)}) | {n} | {c if s not in ("Not solved", "Not applicable", "In progress") else "&mdash;"} |'
-                     for s, n, c in counts)
-    readings = sum(n for s, n, _ in counts if s not in ("Not solved", "Not applicable", "In progress"))
+    cell = lambda h, c, k: '&mdash;' if h in ('Not solved', 'Not applicable', 'In progress') else c[k]
+    rows = '\n'.join(f'| [{h}](RESULTS.md#{anchor(h)}) | {c["entries"]} | {cell(h, c, "complete")} | {cell(h, c, "partial")} | {cell(h, c, "none")} |'
+                     for h, c in counts)
     block = ('<!-- glance:start -->\n'
-             f'**{readings:,}** entries report a full or partial reading. The site has '
+             f'**{s_["read"]:,}** entries report a full or partial reading; in {s_["unread"]} more the key was obtained but the '
+             'text does not read. The site has '
              f'**{pages:,}** [write-ups](https://cyphersolver.com/writeups.html) and '
              f'**{open_n:,}** [open targets](https://cyphersolver.com/catalogue.html).\n\n'
-             '| Outcome | Entries | Complete |\n|---|---:|---:|\n' + rows + '\n<!-- glance:end -->')
+             '| Outcome | Entries | Complete | Partial | Key only |\n|---|---:|---:|---:|---:|\n' + rows + '\n<!-- glance:end -->')
     new = re.sub(r'<!-- glance:start -->.*?<!-- glance:end -->', lambda m: block, text, flags=re.S)
     if new != text: p.write_text(new, encoding='utf-8', newline='\n')
     return len(counts)
@@ -1077,7 +1079,7 @@ def writeups_html():
 # glossary.html: the outcome methods (with a count of write-ups under each, linked into the filtered index) and the
 # cryptologic terms the write-ups use.  Generated from _methods.py, the same vocabulary the badges and checkers use.
 def glossary_html():
-    counts = {m: sum(1 for p in LISTED_WRITEUPS if p.get('method') == m) for m in M.METHODS}
+    counts = {m: sum(1 for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS and p.get('method') == m) for m in M.METHODS}
     meth = ''.join(
         f'<dt id="{M.KEY[m]}"><span class="st {M.status_class(m, "complete")}">{M.LABEL[m]}</span> {m[0].upper() + m[1:]}</dt>\n'
         f'<dd>{html.escape(M.DEFINE[m])} <a href="writeups.html#kind={M.KEY[m]}">{counts[m]} write-up{"s" if counts[m] != 1 else ""} &rarr;</a></dd>\n'
@@ -1501,11 +1503,11 @@ def browse_html():
     cents = Counter(century_of(p['y']) for p in shown)
     langs = Counter(x for p in shown for x in langs_of(p.get('folders') or []).split())
     top = [l for l, _ in langs.most_common() if l not in ('other', 'unknown')][:BROWSE_LANGS]
-    return ('<!-- browse:start -->\n<section class="browse" aria-labelledby="writeups">\n<h2 id="writeups">Browse the write-ups</h2>\n<div class="br-grid">'
+    return ('<!-- browse:start -->\n<section class="browse" aria-labelledby="writeups">\n<h2 id="writeups">Browse the write-ups</h2>\n<p class="sb-note">These lists count write-ups, one per page. The chart above counts ledger entries.</p>\n<div class="br-grid">'
             + col('By how the text was obtained', [('kind', k, l[0].upper() + l[1:], kinds[k]) for k, l in KINDS if k not in ('active', 'other', 'survey')])
             + col('By century', [('century', k, l, cents[k]) for k, l in CENTURIES if k != 'undated'])
             + col('By language', [('lang', l, l.capitalize(), langs[l]) for l in top])
-            + f'</div>\n<p class="allws"><a href="writeups.html">All {len(LISTED_WRITEUPS)} write-ups, with filters and search &rarr;</a> &middot; '
+            + f'</div>\n<p class="allws"><a href="writeups.html">All {N_WRITEUPS:,} write-ups, with filters and search &rarr;</a> &middot; '
               '<a href="atlas.html">the atlas</a> &middot; <a href="keys.html">the key web</a> &middot; <a href="glossary.html">what the methods mean</a></p>\n</section>\n<!-- browse:end -->')
 
 # The larger of them keep their rules in a sheet of their own, docs/pg-<slug>.css, linked after style.css on that page
@@ -1937,7 +1939,7 @@ def process(path):
     s = re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>\n?', '', s)
     s = s.replace('</head>', ICONS + '</head>', 1)
     # page scripts carry a hash of their own content, so an edit reaches browsers without a VERSION bump
-    s = re.sub(r'<script src="(secret|cipher-reveal|atlas|archmap|catmap|herovid|hero-dial|catalogue-data|iceberg-try|iceberg|voynich-replicas)\.js(?:\?[^"]*)?"',
+    s = re.sub(r'<script src="(secret|tree-script|cipher-reveal|atlas|archmap|catmap|herovid|hero-dial|catalogue-data|iceberg-try|iceberg|voynich-replicas)\.js(?:\?[^"]*)?"',
                lambda m: f'<script src="{m.group(1)}.js?v={hashlib.sha1((HERE / (m.group(1) + ".js")).read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]}"', s)
     s = re.sub(r'<script src="site.js[^"]*"></script>\s*', '', s)
     s = s.replace('</body>', f'<script src="site.js?v={VERSION}"></script>\n</body>', 1)

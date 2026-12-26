@@ -3,6 +3,7 @@ from collections import Counter, defaultdict
 import json
 from pathlib import Path
 
+import _counts as C
 import _methods as M
 import _reconciliation as R
 
@@ -128,8 +129,12 @@ def measure(items, profiles, rules):
             raise ValueError(f'Invalid key extent in {name}')
         for uid in entry['keys']:
             record(keys, [uid], overrides.get(uid, key_state))
-        if entry['solutions']:
-            record(solves, entry['solutions'], READ[o['class']])
+        # A split target's class covers all its parts: the extent of its ciphertext-only part can be given apart.
+        extents = rule.get('solution_extents', {})
+        if extents.keys() - set(entry['solutions']) or any(v not in READ.values() for v in extents.values()):
+            raise ValueError(f'Invalid solution extent in {name}')
+        for uid in entry['solutions']:
+            record(solves, [uid], extents.get(uid, READ[o['class']]))
     indexes = dict(messages=messages, keys=keys, solutions=solves)
     totals = {metric: len(index) for metric, index in indexes.items()}
     breakdown = {}
@@ -151,6 +156,8 @@ def render(items, profiles, open_ciphers):
     R.write_report(rows)
     R.write_messages(data, rules)
     R.write_profiles(data, profiles, rules)
+    bridge = C.bridge(items, data)
+    data['ciphertext_only'] = bridge
     data['recovery_rows'] = dict(Counter(row['status'] for row in rows))
     (HERE / 'progress.json').write_text(json.dumps(data, ensure_ascii=False, sort_keys=True,
         separators=(',', ':')) + '\n', encoding='utf-8', newline='\n')
@@ -173,7 +180,8 @@ def render(items, profiles, open_ciphers):
             summaries.append(
                 '<p>A solve counts when someone recovers a key from the encrypted text alone '
                 'and reads at least part of a message with it. Complete and partial describe '
-                'how much of the text was read.</p>')
+                'how much of the text was read.</p>'
+                f'<p>{C.bridge_text(bridge)}</p>')
     hero = f'''<p class="herostats">
 {''.join(cards)}
 <a href="catalogue.html"><b>{open_ciphers:,}</b> open ciphers<small>Find a cipher to try &rarr;</small></a>
@@ -183,10 +191,10 @@ def render(items, profiles, open_ciphers):
 <details><summary>How we count and why some totals are estimates</summary>
 <p>We count letters and telegrams separately where the records identify them. We include messages read with known keys. We leave out transcriptions of earlier solutions. We merge copies and pages of the same message and exclude mechanical decodes with no readable text. Some collections have only a group score or unclear message boundaries, so the count and breakdown are estimates. <a href="message-audit.csv">Review individual messages (CSV)</a> or <a href="profile-audit.csv">trace all {len(data["profiles"]):,} profiles and exclusions (CSV)</a>.</p>
 <p><strong>Keys.</strong> We count a reused key once. If a message uses two separately recovered keys, we count both. We assume one key per case unless the records show otherwise. Complete replaces partial for the same key. Unclassified keys have evidence of recovery but no reliable extent. We include credited contributors. <a href="recovery-audit.csv">Trace all {len(rows):,} ledger entries (CSV)</a>.</p>
-<p><strong>Ciphertext-only solves.</strong> We usually count one solve per case. A fresh solve of a previously deciphered message counts if it starts from the ciphertext alone.</p>
+<p><strong>Ciphertext-only solves.</strong> We usually count one solve per case. When a case mixes methods, we count it only after a review, and only if the key itself came from the ciphertext. A fresh solve of a previously deciphered message counts if it starts from the ciphertext alone.</p>
 <p>The three totals overlap. For example, the eight Sarzana letters count as eight partial readings, one complete key and one partial ciphertext-only solve.</p>
 <p><a href="progress.json">Download the counts and source IDs (JSON)</a> · <a href="https://github.com/dbourdeau/cyphersolver/blob/main/PROGRESS.md">Counting rules</a></p>
 </details></div>
 <h3>Results by method</h3>
-<p class="sb-lede">The charts count entries in the results ledger. One entry can cover several messages.</p>'''
+<p class="sb-lede">The charts count entries in the results ledger, not solves or messages. One entry can cover several messages.</p>'''
     return hero, details

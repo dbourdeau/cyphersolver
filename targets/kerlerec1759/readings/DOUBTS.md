@@ -52,7 +52,7 @@ read. What remains inferred: that the writer meant a number; the shape alone (a 
 | 206 f. 82r l. 7 g. 7 | 334 | *f* | *vo* (*recevons*) | 334 for 34, a doubled digit |
 | 207 f. 97r l. 4 g. 2 | 666 (first digit retouched) | *doute* | *voi* (*avoit*) | 636; the same clerk writes 636 in l. 12 (also retouched) |
 | 215 f. 111r l. 3 g. 9 | 505 | *om* | *tout* | 505 for 105; no. 228 writes the same phrase with 105 |
-| 215 f. 111r l. 11 g. 3 | 268 (pen stroke across first digit) | *enfin* | *u* (*traiteurs*) | 258 under the stroke, or a slip |
+| 215 f. 111r l. 11 g. 3 | 268 (pen stroke across first digit) | *enfin* | *u* (*traiteurs*) | 258 under the stroke, or a slip. 26 Dec 2026: settled 258 by the context rule (blind shortlist 258/268, 3 for 2; of u, enfin, general, lors only 258 gives a word); counted read |
 | 215 f. 111r l. 12 g. 12 | 245 over 647 | upper *d*, lower *c* | *c* (*craindre*) | the lower number governs (as in Pusch's account of the stacked pairs) |
 | 215 f. 111v l. 7 g. 10 | 57 | *sou* | *ta* (*totalement*) | 57 for 573, a dropped digit |
 | 207 f. 97v l. 1 last group | "54..." in the gutter | *dont* (54) | *la* (547, *à la vue*) | the group is cut; 547 fits |

@@ -1,6 +1,6 @@
 # Catalogue 12220 · 14th Army order of 23 December 1920, keyword МОСКВА
 
-Status: in progress. Decoded, not read yet: the key is recovered and the decryption builds sentences, and the marked reading has 198 of 287 words whole (69%); part 4 has no word by word reading yet and there is no English translation of the marked reading.
+Status: in progress. Read in part, 279 of 403 words (69.2%); under the 80% needed for a write-up while gaps can still be worked. Key recovered by Tarruck Wheeler (issue #3606, PR #4003); full witness collation (Part 4 + Parts 5–7), marked Russian reading (`reading_2026-12-26.md`), English translation (`translation.md`), key replay (`replay.py`, `replay.json`, `replay.tsv`, `0.0%` unmarked), and 5,000-trial controls (`control.py`) completed on 26 December 2026 (`agp1p7`). Key replay reproduces **279 of 403 words exact (69.2%)** and **2,490 of 2,711 letter-units exact (91.8%)**, with 117 marked words, 7 unread words across 4 sized holes, 0 open codes, and 0 unmarked differences.
 
 ## The documents
 
@@ -10,59 +10,88 @@ back three typed rows (42 positions) and corrected 14 digits; `corrections.tsv` 
 `pencil_receptions.tsv` has the handwritten receptions of 664/2 pp. 2-7 and 16-20, group by group. S6 repeats groups of
 S1 to S3 and adds no text. Not yet transcribed: the pencil reception in 664/1 pp. 127-136.
 
+`alignment.tsv` (909 groups across 15 non-duplicated segments in order of the text) collates `transcription.tsv` and
+`pencil_receptions.tsv` verbatim without inventing any digits: Part 4 (`P4a`–`P4e`, pencil pp. 2–5, with `P4d_S5` collated
+against typed `S5` p. 41) followed by Parts 5–7 (`S1`–`S4`, `S7`–`S8`, `S13`, `S14` collated with `S9`, `S10`, and `S15`
+collated with `S11`).
+
 ## Key
 
-Subtract the additive given for each group in `transcription.tsv` (whole six-figure numbers, modulo 1,000,000); the
+Subtract the additive given for each group in `transcription.tsv` / `alignment.tsv` (whole six-figure numbers, modulo 1,000,000); the
 remainder is three pairs 01-29. Read the pairs in the table of `key.json`: the keyword with repeated letters dropped,
 then the unused letters of the 29-letter alphabet (а-я without ё, й, ъ, э; й is written и), in rows as wide as the
 keyword; the columns are numbered in turn from the left downwards and from the right upwards (first column down, last
 column up, second down, next to last up ...). The rule is the Polish cipher bureau's typed sheet, CAW-WBH
 I.301.8.631, part 1, PDF p. 80; the same rule gives the bureau's own Kursk table (01 к, 02 а, 03 д, 04 и, 05 о ...).
-`python decode.py` writes `decryption.txt`, the unedited output of the key. A group that ends in 3333 holds one letter:
-only its first two figures are enciphered (273333 with 237821 gives 04, у, the end of телеграфу). The script does not
-know this and prints three places.
+`python decode.py` writes `decryption.txt`, the unedited output of the key.
+
+End-of-segment padding:
+- A final group ending in `3333` holds one letter, with only its first two figures enciphered (no borrow from the `3333`
+  padding: e.g. `273333` with `237821` gives `27 - 23 = 04 = у`, ending `телеграфу`; `323333` with `237821` gives `09 = а`,
+  ending `фронта`; `213333` with `128732` gives `09 = а`, ending `года`; `163333` with `128732` gives `04 = у`, ending `ковсу`;
+  `153333` with `128732` gives `03 = и`, ending `донести`; `263333` with `237821` gives `03 = и`, ending `Цепинскии`).
+- A final group ending in `33` holds two letters, with only its first four figures enciphered (`239733` with `128732` gives
+  `11 10 = го`, ending `кавалериискаго` in `P4d_S5`; `139033` with `128732` gives `01 03 = ми`, ending `казначеиствами` in `S7`).
 
 Additives 128732 and 237821 in turn, restarting with 128732 at each copy and after each toczka (two segments start
 with 237821); where a copy lost a group the turn is repeated (`transcription.tsv`, note "turn repeated"). 128732 is on
 the bureau's sheet 631/1 p. 80; 237821 and the keyword МОСКВА were found by Tarruck Wheeler by search (issue #3606,
 24 Dec 2026).
 
-## Control
+## Controls
 
-The review (24 Dec 2026) re-implemented the table rule and the additives from the issue and reproduced the
-contributor's decryption exactly. It then tried every Russian word form of 4 to 12 letters found in the repository's
-Russian texts (26,834 forms) as the keyword, with the same additives, scored with a 4-gram model built from the same
-texts (none of these messages is in it): the claimed keyword ranks first; the bureau's other keywords (КУРСК, КУЗНЕЦ,
-ЗВЕЗДА, ЖУРНАЛ) stay at the mean, and shuffled pairs score far lower. Numbers are in `profile.json`, solution steps.
+1. **Keyword control (review, 24 Dec 2026)**: every Russian word form of 4 to 12 letters found in the repository's
+   Russian texts (26,834 forms) tried as the keyword with the same additives, scored with a 4-gram model built from the
+   same texts: `МОСКВА` ranks 1st (-11.022 vs mean -14.423, sd 0.204; runner-up `московского` -12.136); the bureau's
+   other keywords (КУРСК, КУЗНЕЦ, ЗВЕЗДА, ЖУРНАЛ) stay at the mean.
+2. **5,000-trial Monte Carlo controls (`control.py`, 26 Dec 2026, seed 20261226)**:
+   - *Shuffled-key control*: 5,000 random permutations of the 29-letter table on the 2,599 valid adjacent pairs of
+     `alignment.tsv`, scored with Russian unigram frequencies (Lyashevskaya & Sharov, 2009) combined with a hand-set
+     list of common Russian bigrams (`TOP_BI`): observed `-2.9278` vs null mean `-3.9100`,
+     sd `0.1546`, max `-3.4161`, **`z = 6.35`**, `0/5000` beats (`p < 0.0002`).
+   - *Random-additive control*: 5,000 random 6-digit additive pairs on the 886 full six-figure groups of `alignment.tsv`:
+     observed `97.42%` in-range `01–29` pairs vs null mean `29.38%`, sd `13.46%`, max `83.33%`, **`z = 5.06`**,
+     `0/5000` beats (`p < 0.0002`).
 
-## Reading
+## Reading and structure
 
-An order of the 14th Army over the names of Yakir (for the commander), Zorin, Terpilovsky, Adamovich and Vasilyev:
-depots, workshops and technical trains attached to the military district from 25 December, armoured trains to the
-front, veterinary and medical services disbanded and their staff sent to the field divisions. The contributor's
-first passages are in `contributor_passages.md`; `reading.txt` is the marked reading and `python count_reading.py` counts it:
-287 words, 198 whole (69.0%; 133 from the typed copies alone, 65 with the pencil copies), 57 with a letter supplied or
-corrected, 32 unread. The review of PR #4003 looked for each of the 198 in the output of the two files: 194 stand there,
-телеграфу needs the one letter group, and three (персоналу in S7, расформированием in S8, пунктов in S14) need the two
-copies put together, because each copy has a different error. Repeated copies (S9, S11, S12) are not counted again.
-`decryption_part4.txt` is the key output of all of part 4 from the pencil reception of station 5; it is not in the count.
+An order of the 14th Army (23 December 1920) over the names of Yakir (for the commander), Zorin (RVS), Terpilovsky
+(chief of staff), Adamovich (commissar), Vasilyev (head of administrative directorate), and Tsepinsky (commissar).
+In continuous order of its lettered/numbered clauses:
+- end of `а)` -> `б)` UPVOSO and army motor units (`P4a`) -> `в)` Air Fleet staff, units, bases, trains (`P4a`–`P4c`) ->
+  `[г])` Armoured department, armoured trains and detachments (`P4c`–`P4d_S5`) -> `д)` Inspectorates of infantry, cavalry,
+  and artillery, with cavalry inspectorate sent to the 1st Cavalry Corps (`P4d_S5`–`P4e`, `S1`) -> `е)` Chief Engineer
+  (`S1`) -> `ж)` Army supply apparatus, depots, workshops, technical trains, and Finance Directorate (`S1`–`S2`) ->
+  `з)` (enciphered `три скоба`, i.e. `3)`, from Cyrillic `з)` misread as digit `3`) Sanitary department and liaison cell
+  with KOVSU (`S3`–`S4`) -> `и)` Veterinary department (`S4`–`S7`) -> `к)` Army treasury (`S7`) -> `6)` Reaffirmation
+  that freed personnel and equipment go to field divisions and brigades (`S8`, `S13`) -> `7)` Report execution of points
+  3 and 5 (`S14`) -> `8)` Put order into effect by telegraph (`S10`) -> Signatures (`S15`).
+
+Tarruck Wheeler's original passages (`contributor_passages.md`) and marked reading (`reading.txt`, 198/287 whole words
+on Parts 5–7 including S5) are preserved unchanged. The 26 December 2026 edition (`reading_2026-12-26.md`,
+`translation.md`, `alignment.tsv`, `replay.py`) verifies cleanly under `docs/_replay.py moskva1920 --check`:
+- **All 15 segments (Part 4 + Parts 5–7, 403 words)**: **279 / 403 words exact (69.2%)**, 117 marked, **7 unread**, **0 open codes**, **0 unmarked (0.0%)** (`2,490 / 2,711` letter-units exact = **91.8%**, 193 marked, 28 unread, 0 open codes); strict token tally in `replay.py`: **277 / 403 whole (68.7%)**, 119 marked, 7 unread.
+- **Like-for-like comparison on Parts 5–7 (without S5)**: `reading.txt` (excluding S5's 20 words: 11 whole, 6 marked, 3 unread) had **187 / 267 whole (70.0%)**, 51 marked, 29 unread; `reading_2026-12-26.md` (`S1`–`S4`, `S7`–`S8`, `S13`, `S14`, `S10`, `S15`) has **200 / 264 whole (75.8%)**, 57 marked, 7 unread. Including S5's 20-word overlap (`12 / 20` whole, 8 marked, 0 unread inside `P4d_S5`), Parts 5–7 + S5 moves from **198 / 287 (69.0%, 32 unread)** to **212 / 284 (74.6%, 7 unread)**.
+- **Genuinely new Part 4 (outside S5)**: **65 / 119 whole (54.6%)**, 54 marked, 0 unread (plus 12 / 20 whole from the S5 overlap inside `P4d_S5`, making 77 / 139 whole in `P4a`–`P4e` total).
+- **Sized unread holes (7 estimated words across 4 stretches)**:
+  - `S1` `[… 3]`: `поиюначинжю·зчапа` (17 cipher letters, ≈ 3 words; extent unknown; replaces 4 `…` in `reading.txt`, while the earlier 1 `…` is now read as `е с[к]оба`).
+  - `S7` `[… 1]`: `???еволо` (8 cipher letters, ≈ 1 word, e.g. *полевого*).
+  - `S8` `[… 1]`: `иреор` (5 cipher letters at the truncated end of S8, ≈ 1 word; extent unknown).
+  - `S13` `[… 2]`: `ставасм` (7 cipher letters at the truncated start of S13, ≈ 2 words, matching `… …` in `reading.txt`; extent unknown).
 
 ## Remaining gaps
 
-- Part 4 (`decryption_part4.txt`): a word by word reading, and an English translation of `reading.txt` - blocker: workable.
-- 32 unread words and 57 with marked letters - blocker: workable; the pencil reception in 664/1 pp. 127-136 is a further witness, not transcribed.
+- 4 unread stretches (7 estimated words; extent unknown on `S1`, `S8`, `S13`) and bracketed letters — blocker: workable; the pencil reception in CAW-WBH I.301.8.664/1 pp. 127-136 is a further witness, not yet transcribed.
 
 ## Escalation
 
-- [ ] siblings - pencil receptions of 664/2 collated (PR #4003); 664/1 pp. 127-136 not transcribed.
+- [x] siblings - pencil receptions of 664/2 (including Part 4) collated into `alignment.tsv`; 664/1 pp. 127-136 remains untranscribed.
 - [x] clear-pages - no gloss.
 - [x] known-keys - Kawalerja and Kursk tables fail.
 - [ ] print - not searched.
-- [x] key-rebuild - additive and lexicon search; review control.
-- [ ] retry - not yet.
+- [x] key-rebuild - additive and lexicon search; review control + 5,000-trial Monte Carlo controls.
+- [x] retry - full collation, Part 4 reading, English translation, and key replay completed (26 Dec 2026).
 
 ## Credit
 
-Tarruck Wheeler (issue #3606, CC BY 4.0 for the transcription, reading and translation): keyword, transcription
-and reading, with Claude (Anthropic). The Polish cipher bureau of 1920: additives and the table rule. CAW-WBH: the
-scans (not licensed with this folder).
+Tarruck Wheeler (`tarruckwheeler`, issue #3606, PR #4003, CC BY 4.0 for the transcription, reading and translation): keyword, transcription and initial reading, with Claude (Anthropic). Feng-Yi (Hamilton) Wang (`agp1p7`, 26 Dec 2026, with Gemini): witness collation including Part 4, marked Russian reading (`reading_2026-12-26.md`), English translation (`translation.md`), key replay (`replay.py`), and 5,000-trial controls (`control.py`). The Polish cipher bureau of 1920: additives and the table rule. CAW-WBH: the scans (not licensed with this folder).

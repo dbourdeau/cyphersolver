@@ -130,7 +130,7 @@
   "fraction_read": 0.85,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_hard1678.md against decryption_hard1678.txt: 34 of 40 cipher words clean (85.0%, or 35/40 = 87.5% counting period spelling omtänte; 40/40 = 100% clear in sense), with 6 words marked {+x} for verified clerk-on-paper table slips (39 twice, 50, 32, 114, 20).",
+  "fraction_read_source": "Depends on 12 disputed numbers: 21 to 23 of 40 if the blind copies are right (NOTES.md, open question, issue #4244). reading_hard1678.md against decryption_hard1678.txt: 34 of 40 cipher words clean (85.0%, or 35/40 = 87.5% counting period spelling omtänte; 40/40 = 100% clear in sense), with 6 words marked {+x} for verified clerk-on-paper table slips (39 twice, 50, 32, 114, 20).",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -160,7 +160,7 @@
     "holes": 6,
     "summary": "Karl XI tells Colonel Carl Hård at Helsingborg that his remarks on the confidential informant's memorandum are very well devised, notes that headquarters has no opportunity to send them to that person, and instructs Hård to figure out how the informant may safely obtain the necessary intelligence from him.",
     "note": "212/212 legible tokens mapped with targets/sperling1677/key.tsv unchanged; 34/40 cipher words strictly clean (85.0%, or 35/40 = 87.5% with omtänte; 40/40 clear in sense). Six words carry verified clerk-on-paper table slips marked {+x}. validation.tsv provided for docs/_validate.py. ",
-    "reading_review": {"grade": "B", "by": "PR review of #3972 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in full as Swedish against the English: a short, connected order. 34 of 40 cipher words come whole from the key of sperling1677; the count was redone. In 12 places both blind passes agreed on another figure than the final text (8 of them 87/97 for 81/91); the notes list each one. Not compared with the image."}
+    "reading_review": {"grade": "B", "by": "PR review of #3972 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in full as Swedish against the English: a short, connected order. 34 of 40 cipher words come whole from the key of sperling1677; the count was redone. In 12 places both blind passes agreed on another figure than the final text (8 of them 87/97 for 81/91); the notes list each one. Not compared with the image in the review. A third blind copy (issue #4244, Team CIARA) agrees with the passes at 11 of the 12; if they are right, 21 to 23 of 40 words come whole from the key."}
    }
   ],
   "credits": [
@@ -182,6 +182,13 @@
     "note": "The 1677-1678 Swedish chancery interlinear decipherments in Riksarkivet R0003390 from which targets/sperling1677/key.tsv (System 2A) was originally rebuilt",
     "date": "1677-1678",
     "source": "https://lbiiif.riksarkivet.se/arkis!R0003390/manifest"
+   },
+   {
+    "who": "teamciara",
+    "role": "verification",
+    "note": "All 212 groups copied from the scan before opening this folder: 187 agree with the final text; at 11 of the 12 places where both blind passes differ from the final text this copy agrees with the passes; made by Claude Opus 5.5, no person took part (issue #4244)",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4244"
    }
   ]
  }

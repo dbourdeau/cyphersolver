@@ -54,6 +54,18 @@ Where the points go in the second pass, seen after the fact:
 
 The files as they were frozen are in `verification/` (protocols in French): the first pass in `travail/` and `lecteurs/`, the second in `passe2/`.
 
+## A paragraph of 31 August 1704 (added 26 December 2026)
+
+**Already read at the time.** De la Palma's letter of the last day of August 1704 to the Presiding Chamber of Amsterdam (inv. 484, scans 258-266) has one paragraph in this cipher, on scan 260 left. The words stand under it in a hand of the time. The same paragraph is in clear in the sister letter of the same date (inv. 917, scan 226 left), where the clerk noted in the margin: "Dese periode is in d'origineele missive in caracters gest[elt]". Neither page is cited elsewhere in this repository.
+
+The key of this folder reads it without any change: **57 of 58 cipher words** (268 signs). In the last one, *en*, the clerk wrote the sign for *t* instead of a sign for *e*. This confirms the key sixteen months after the three letters; it is not a new solution.
+
+The clear copy is worded a little differently: *possideren* for *possideerde*, *werden* for *waren*, and at the end *geinvadeert* (invaded) for *geenporteert* (carried off).
+
+The paragraph says that the coast was held with 105 men in eleven forts, without provisions or ammunition, "with not so much as a flag halyard in the store". The words around it, in clear, do not say why this one paragraph was put in cipher.
+
+The files are in `addition_2026-12-26/`; `decrypt.py` there gives the output of the key and the count. Two AI agents copied the signs, the second without the key or the first copy, and they agree on all 268. No person has checked them.
+
 ## Transcription doubts
 
 - 6 or b, 5 or s (throughout) - read: as in transcription.txt, `?` where a copyist marked it; checked: image, decode; not settled sign by sign.
@@ -63,6 +75,8 @@ The files as they were frozen are in `verification/` (protocols in French): the 
 - Letter 2, line C2.09 - read: [?on]; checked: image, decode; the cipher has *on ontfangen*, perhaps a repeated syllable.
 - Letter 2, line C3.07 - read: Weeteringe; checked: image, decode; the cipher spells it out, the clerk's word looks like *Wetsringe*.
 - Letter 2, lines C3.14-C3.15 - read: [?segen] en gelukken [... 2]; checked: image; words added in the margin run into the edge.
+- 31 August 1704, line D1.06, *god* - read: s (d); checked: image, decode; the last sign is written over another.
+- 31 August 1704, line D1.07 - read: tn; checked: image, decode; the first sign is a clear e, which stands for *t*; *en* needs q or v: a slip of the cipher clerk.
 
 ## Prior art, 25 December 2026
 

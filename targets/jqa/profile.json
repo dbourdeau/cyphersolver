@@ -152,6 +152,36 @@
     "image_quality": "poor",
     "notes": "Two blind transcriptions by AI agents on 21 Nov 2026, merged, and compared afterwards with the transcription of 22 Sept 2026 in ford1812b_notes.md (the same numbers except its 84+ for 89x and 23? for 23x). 23x and 89x are cut by the binding gutter. python docs/_check_profile.py --measure: 75 tokens."
    }
+  },
+  {
+   "id": "no29",
+   "read": "read",
+   "shelfmark": "NARA M35 reel 2 frames 0185 right, 0186 left, 0188, 0189 left (No. 29, coded passages)",
+   "date": "19/31 October 1810",
+   "year": 1810,
+   "country": "United States",
+   "route": "St Petersburg -> Washington",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found on the reel or in print"
+   },
+   "length": {
+    "tokens": 1168,
+    "distinct": 378,
+    "unit": "code groups",
+    "measured": true,
+    "file": "no29.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA M35 reel 2 (issue #4123), compared with the two blind copies in beling1810/",
+    "image_quality": "fair",
+    "notes": "At 85 numbers both blind copies agree with each other against the number given; chosen with the key known. A second pair of blind copies (26 Dec 2026) gives our number at 78 of the 85. The maintainers compared lines 1-17 of frame 0189 with the film."
+   }
   }
  ],
  "system": {
@@ -596,6 +626,24 @@
    ],
    "what": "rem88 l.11: 1440 570 169 -> 1440 500 169 (500 = was on the M97 sheet, WE028), after shimakaze-maker's report (issue #2016, 12 Dec 2026). Two AI looks at frame 0207 (x1650-2220, y1080-1240) against the glossed 500 (0206, x930-1110, y1590-1710) and the 570 (0206, x925-1140, y1350-1465), the review of round 10 and the decisions agent of 17 Dec 2026, both Claude, agree with him: joined zeros like the glossed 500, no stroke below the baseline like the 7 of the 570. No person has checked the crop. The profile step of 22 Sept 2026 that recorded 570 as confirmed is superseded for this group. The table value of 570 (tol) is unchanged. Reading: it was, he {?said}, such a proposal. Remainder of No. 88: 165 of 177 words (0.932, was 164, 0.927), still under 95%: read in part. 118 52[0] (l. 9) and 1374 (l. 17) stay candidates.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "No. 29 (19/31 Oct 1810): third copy of the numbers from the film, decoded with the State Department's code sheet, by Joshua Farrow with Claude (issue #4123), after Andrew Beling's partial reading of 22 Nov 2026 (PR #904). Maintainers: 1,168 numbers looked up again; 744 of 772 words without a mark, 679 when the words on the 85 disputed numbers count as holes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "No. 29: blind check of the 85 disputed numbers (Andrew Beling, PR #904). Two AI agents read them from the film separately, from a list of places by Joshua Farrow, without the key and without issue #4123: they agree with each other at 79 and give our number at 78 of these. Andrew Beling looked at 13 places by eye and read another number at 1, 2, 20, 36, 46 and 75. 73 places settled, 12 open (1, 2, 14, 15, 20, 23, 27, 36, 40, 46, 67, 75): 745 of 772 words (0.965). The two copies of November had another number at all 85.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -638,9 +686,11 @@
   ],
   "class": "read in part",
   "key": "partial",
+  "key_evidence": "A surviving State Department code sheet (NARA M97 roll 13, frames 1056-1057, Weber's WE028) agrees with the clerk's interlinear decodes at 0.932 (shuffled keys at most 0.044) and, on a check written down first, with the clerk's decipherment of Nos. 85 and 74 at 0.911 to 0.935 (controls at most 0.131).",
   "fraction_read_method": "measured",
-  "fraction_read_source": "python measure.py (22 Sept 2026, third pass): 380 of 390 code groups of No. 88 read as sense = 0.974 (gap88 133/133 = 1.000, rem88 247/257 = 0.961; the 7 gutter-cut groups counted unread); 382/390 valued; 362/390 = 0.928 without the grade-I values. JQA's copying slips 1112 1433 read as intended (im-pa-ir-ed) per his catchword 1102 and No. 83's un-im-pa-ir-ed (sense88.tsv header). Second pass: 355/390 = 0.910. 14 Nov 2026, with the M97 code sheet (we028_no88.tsv): 384 of 390 groups sure or probable (0.985); words: remainder 172/177 = 0.972, gap 98/99 = 0.990. Image check of 14 Nov 2026 with the one-digit rule (README Conventions): words, remainder 164/177 = 0.927, nine lines 97/100 = 0.970. python measure.py after the files were brought into line with the sheet: 379 of 390 groups (927 has no value). 17 Dec 2026: rem88 l.11 570 read as 500 (was) on the image after issue #2016 (two AI looks, no person): remainder 165/177 = 0.932 (words, counted by hand from texts/no88_remainder_reading.md); measure.py not rerun.",
-  "fraction_read": 0.974,
+  "fraction_read_source": "26 Dec 2026, words over the six counted passages in outcome.texts: 1,091 of 1,144 = 0.954 (No. 29: 745 of 772, after the blind check of 85 numbers; 679 before it). Before that, groups of No. 88 only: python measure.py (22 Sept 2026, third pass): 380 of 390 code groups of No. 88 read as sense = 0.974 (gap88 133/133 = 1.000, rem88 247/257 = 0.961; the 7 gutter-cut groups counted unread); 382/390 valued; 362/390 = 0.928 without the grade-I values. JQA's copying slips 1112 1433 read as intended (im-pa-ir-ed) per his catchword 1102 and No. 83's un-im-pa-ir-ed (sense88.tsv header). Second pass: 355/390 = 0.910. 14 Nov 2026, with the M97 code sheet (we028_no88.tsv): 384 of 390 groups sure or probable (0.985); words: remainder 172/177 = 0.972, gap 98/99 = 0.990. Image check of 14 Nov 2026 with the one-digit rule (README Conventions): words, remainder 164/177 = 0.927, nine lines 97/100 = 0.970. python measure.py after the files were brought into line with the sheet: 379 of 390 groups (927 has no value). 17 Dec 2026: rem88 l.11 570 read as 500 (was) on the image after issue #2016 (two AI looks, no person): remainder 165/177 = 0.932 (words, counted by hand from texts/no88_remainder_reading.md); measure.py not rerun.",
+  "fraction_read": 0.954,
+  "fraction_read_unit": "words",
   "codes_open": {
    "open": 2,
    "total": 1600,
@@ -706,6 +756,14 @@
    {
     "item": "No. 51 closing cipher (frame 0085, the line and a half Ford left undeciphered): the words after 221 proceed- on line 1 and the end of 12.. (England 1290?) on line 2 are lost in the dark right edge; 73 (Bermuda) / 78 (president) and 1318 (before) / 1310 (be) are disputed readings of the figures (PR #1860)",
     "blocker": "illegible"
+   },
+   {
+    "item": "No. 29: 21 doubtful words, 12 on places the blind check of 26 Dec 2026 left open and 9 on other blotted, faint or gutter-cut numbers",
+    "blocker": "illegible"
+   },
+   {
+    "item": "No. 29: 6 words on numbers taken as the writer's slips (784, 289, 1435, 1501, 1588, 1535)",
+    "blocker": "needs-physical-access"
    }
   ],
   "notes": "14 Nov 2026, image check: the seven one-digit groups Brice Dudout proposed to correct were looked at on frames 0206-0207; by the one-digit rule (owner's decision of 14 Nov 2026, README Conventions) five count as read, 669 (a whole word) and 1585 (digit overwritten, word incomplete) stay holes. Remainder 0.927, nine lines 0.970: read in part kept, the remainder is under 95%. 22 Sept 2026, third pass: the code table grew from 962 to 1,070 numbers with the clerk decodes on 0047, 0048, 0210-0211, 0247 and eight 1811-1812 despatches aligned with Ford (No. 95 against the Department's clear copy); No. 88 re-read against the image a third time (792, 1061, 588, 1384 corrected). 0.910 -> 0.974: meets the read bar; both parts of the letter (Ford's nine lines 0.970, the remainder 0.957) read. Grades counted over the 375 sense groups by measure.py. 22 Sept 2026: code rebuilt from eight more clerk-decoded frames and 39 Ford-aligned 1811 blocks; No. 88 re-read and measured for sense. Below the 95% read bar overall (0.910), so read in part; Ford's nine lines alone reach 0.955 counting grade-I values (0.895 without). More interlinear pages remain on reel 3 (0047, 0056-57, 0211, 0228-29, 0233, 0247) and Ford prints the 1812 decipherments; these are the route to the open groups. Model ids: claude-opus-5 (18 Sept), claude-opus-5-5 (22 Sept). outcome.grades counts the 355 No. 88 groups read as sense (gap 101 H 7 C 11 M 8 I; remainder 184 H 17 C 16 M 11 I).",
@@ -771,6 +829,25 @@
     "date": "2026-12-12",
     "note": "Issue #2016: proposed that the group between 1440 and 169 on rem88 l. 11 (frame 0207) is 500 (was), not 570; applied 17 Dec 2026 after two AI looks at the crop agreed (no person checked it): 'it was, he said, such a proposal'. His other proposals (118 52[0], 1374, modifier marks, gutter prefixes) kept as candidates or conjectures.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2016"
+   },
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "No. 29 (19/31 Oct 1810): full reading of the coded passages, 745 of 772 words, with a third copy of the numbers. With Claude; no person has checked it (issue #4123)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-11-22",
+    "note": "No. 29: earlier, partial reading (PR #904, 22 Nov 2026) and two blind copies of its numbers. With AI agents (Claude Opus 5.5)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-26",
+    "note": "No. 29: blind check of the 85 disputed numbers by two AI agents, without the key or the reading, and a look by eye at 13 of them. 73 settled, 12 open. The other 72 were not looked at by a person (PR #904)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/904"
    }
   ],
   "texts": [
@@ -790,6 +867,8 @@
     "reading": "texts/no88_gap_reading.md",
     "state": "read",
     "read_share": 0.97,
+    "cipher_words": 100,
+    "holes": 3,
     "note": "14 Nov 2026: with the M97 code sheet, 98 of 99 words by Brice Dudout's count (0.990); 'thither' (grade I) withdrawn, 1398 is thirty on the sheet, the word is restored as [there]. Strict count: the three words on one-digit slips (expectation, advice, Alexander) and [there] are holes, 95 of 99 = 0.960; impaired is kept as read on the evidence of the catchword 1102. Image check and one-digit rule, 14 Nov 2026: 818 (exp-ect-ation) and 1575 (adv-ice) are one-digit slips inside words read from the surviving sheet and count as read; 1585 (Alexander) has an overwritten digit and lacks ex, a hole; a group cut by the gutter after Chancellor's is counted as one lost word. 97 of 100 words = 0.970 (97 of 99 = 0.980 without the lost word)."
    },
    {
@@ -808,6 +887,8 @@
     "reading": "texts/no88_remainder_reading.md",
     "state": "read in part",
     "read_share": 0.932,
+    "cipher_words": 177,
+    "holes": 12,
     "note": "14 Nov 2026, with the M97 code sheet: 177 words, 161 sure, 11 probable, 2 restored, 3 unresolved (1508, 1185, 570). Brice Dudout's count takes sure and probable as read: 172 of 177 = 0.972. By the strict rule of this project only the sure words count: 161 of 177 = 0.910 (the v10 tool gives 0.905, since it also counts the marker of the clear passage); under the 95% bar, so read in part. It was 0.938 on 24 Oct 2026, when the words on gutter-cut groups and one-digit slips were not marked. Image check and one-digit rule, 14 Nov 2026: certainly (1864 for 1364), battle (588 or 568) and directly (508 for 518) count as read; to (669 for 569) is a whole word and stays a hole. 164 of 177 = 0.927, still under 95%: read in part. 17 Dec 2026: 570 on l. 11 read as 500 (was) after issue #2016 (two AI looks at the crop, no person): 165 of 177 = 0.932, still under 95%: read in part."
    },
    {
@@ -841,6 +922,8 @@
     "language": "en",
     "state": "read in part",
     "read_share": 0.826,
+    "cipher_words": 23,
+    "holes": 4,
     "summary": "Adams's comment on Swedish neutrality: if the Regent's new proclamation on the Orders in Council shows what England means by neutrality, and Sweden's meaning of it is shown by her hope of being indemnified with Norway for the loss of Finland, the roots of that neutrality are not very deep.",
     "note": "21 Nov 2026 (Andrew Beling, with AI agents): 23 words, 19 read = 0.826 (recounted 22 Nov 2026: los[s], with its s supplied, is a hole). Holes: los[s], [?expounded] (116x, last figure blotted; pound 1160 or plain 1138), [?in] (1626, not a number of the code), [?for] (9x, cut by the gutter). indemnified counts under the one-digit rule (1436 for 1426). Reading review recorded at the integration of PR #885, 23 Nov 2026.",
     "reading_review": {
@@ -860,6 +943,8 @@
     "language": "en",
     "state": "read in part",
     "read_share": 0.909,
+    "cipher_words": 55,
+    "holes": 5,
     "summary": "The end of the Swedish chargé's assurances to the Emperor Alexander: Finland is separated from the rest of Sweden by a wide gulph, and for its loss Sweden might hope to be indemnified eventually by the acquisition of Norway; the Emperor assured him he would have no objections and make no opposition.",
     "note": "21 Nov 2026 (Andrew Beling, with AI agents): a second reading, with the code sheet, of the lines first read with the rebuilt table on 22 Sept 2026 (ford1812b_notes.md). 55 words, 50 read = 0.909 (recounted 22 Nov 2026: objection[s], with its s supplied, is a hole). Holes: [?extensive] and [?loss] (groups cut by the gutter), [?Sweden] (49, United States on the sheet), [?be] (1501, A on the sheet). gulph, province and indemnified count under the one-digit rule (1236, 209, 820). Reading review recorded at the integration of PR #885, 23 Nov 2026.",
     "reading_review": {
@@ -868,6 +953,27 @@
      "date": "2026-11-23",
      "reader_kind": "model",
      "note": "Decryption recomputed at integration: the 75 groups of no85_foot.txt looked up in the M97 sheet transcription give the code-sheet block of the decryption file group for group (23x and 89x have no value; 1236 ground, 209 pres, 49 United States, 1501 A, 820 delegate as the sheet has them). Read as a sentence: it continues the sentence Ford prints to 'dominions' and runs coherently to its end (Finland separated by a wide gulph from the rest of Sweden; indemnity by the acquisition of Norway; the Emperor's assurance of no objection and no opposition). Count 50 of 55 confirmed; read in part. Grade B: syllable groups joined, three words on one-digit slips and four supplied from the sense. Frame 0196 was not looked at, in this pass or in the PR review: the five numbers that do not fit and the doubt on 352 rest on the contributor's transcriptions."
+    }
+   },
+   {
+    "doc": "no29",
+    "label": "No. 29, 19/31 October 1810: the coded passages (frames 0185-0189)",
+    "transcription": "no29.txt",
+    "decryption": "texts/no29_decryption.md",
+    "reading": "texts/no29_reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.965,
+    "cipher_words": 772,
+    "holes": 27,
+    "summary": "French pressure on Russia in 1810 to shut out American ships or colonial goods; the ban on refined sugar proposed in the Council by Romanzoff and rejected by all the others; the Emperor's refusal, and what Romanzoff meant by Russia's 'obstinate' attachment to the United States.",
+    "note": "772 words in code, 745 without a mark, 21 doubtful, 6 on a slip. The blind check of 85 disputed numbers (PR #904, 26 Dec 2026) settled 73; the 12 open ones are among the doubtful words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4123 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences: connected English in Adams's manner throughout, apart from 'I have thence copy of a memorial'. All numbers looked up again on the sheet. Lines 1-17 of frame 0189 compared with the film and agree."
     }
    }
   ],

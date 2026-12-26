@@ -5,18 +5,19 @@
  "documents": [
   {
    "id": "a-beverning-1653",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Bodleian Rawlinson A (Thurloe papers) vol. v p. 240; printed TSP i.435",
    "date": "22 Aug/1 Sept 1653",
    "year": 1653,
    "country": "Dutch Republic",
    "route": "Westminster -> Paris (Beverning and Vande Perre to Boreel)",
-   "language": "unknown",
+   "language": "Dutch",
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "none"
-    ]
+     "printed edition"
+    ],
+    "source": "The Dutch minute of the letter: Verbael gehouden door de Heeren H. van Beverningk ... (The Hague 1725), pp. 97-99, no. 6."
    },
    "length": {
     "tokens": 136,
@@ -31,47 +32,75 @@
     "image_quality": "no images",
     "notes": "Measured with --digits --skip '^(?!\\d)' (cipher lines only). NOTES and analyze_out.txt give 33 distinct; the measure's 36 counts a few dot-joined runs (e.g. '22.13.', '6.20.24.') as tokens. Three passages; letters 6-33 plus codes 113 117 211 222 327 329 519 527. Plaintext Dutch or French per NOTES."
    }
+  },
+  {
+   "id": "c-boreel-1653",
+   "read": "read",
+   "shelfmark": "Bodleian Rawlinson A (Thurloe papers) vol. vi p. 58; printed TSP i.454",
+   "date": "13 Sept 1653",
+   "year": 1653,
+   "country": "Dutch Republic",
+   "route": "Paris -> London (Boreel to the Dutch ambassadors)",
+   "language": "Dutch",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 12,
+    "distinct": 12,
+    "unit": "code groups",
+    "measured": true,
+    "file": "c_boreel_1653-09-13.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Birch, Thurloe State Papers I (1742), p. 454, copied by Joshua Farrow",
+    "image_quality": "no images"
+   }
   }
  ],
  "system": {
   "types": [
-   "undetermined",
-   "nomenclator"
+   "polyalphabetic",
+   "code"
   ],
-  "summary": "Figures 6-33 for letters (25 symbols) with eight 3-digit code groups for words, from the new code Boreel sent.",
+  "summary": "Five shifted alphabets on a ring of the numbers 10-33. The first figure of a three-figure number names the table and the other two give a letter; the two-figure numbers after it stay in that table. A few numbers above 100 are words.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
    "separation": "dots"
   },
-  "distinct_symbols": "unknown",
+  "distinct_symbols": 24,
   "diacritics": {
    "used": false
   },
   "homophones": {
-   "used": "unknown"
+   "used": false
   },
   "nomenclator": {
    "present": true,
-   "entries": 8,
-   "kinds": "unknown",
-   "unread_groups": 8
+   "kinds": [
+    "names",
+    "places"
+   ]
   },
   "nulls": {
-   "present": "unknown"
+   "present": false
   },
-  "key_order": "unknown",
-  "word_division": "unknown",
-  "doubled_letters": "unknown",
+  "key_order": "alphabetical",
+  "word_division": "none",
   "sibling_key": "Every 1653-60 royalist and Commonwealth key on cryptiana (Marshall, Barwick-Hyde, Stamford, Butler, Charles II intercepted, Kingston, Westrope, Hague agent/Blake) tried; none fits.",
-  "notes": "NOTES read (a) as monoalphabetic letters plus a small code (8 code groups); the matched control shows a plain or 2-homophone Dutch/French letter cipher of this layout would have been read, so the letter part is something else (syllables, nulls, more homophones) or Birch's print is corrupt. Split on 14 Oct 2026 from the four-piece thurloe entry."
+  "notes": "Key of Paolo Rosson, October 2026. The analysis of September 2026 took the three-figure numbers for words."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Listed as undeciphered by Tomokiyo (cryptiana item #9); Birch's transcriptions are the only online witness and carry no decipherment.",
-   "found": "not found",
-   "used": false
+   "exists": "online",
+   "where": "Paolo Rosson, https://github.com/pangoleen/cipher-readings, dutch-1653 (4 Oct 2026); announced by Satoshi Tomokiyo on 11 Oct 2026.",
+   "found": "during attempt",
+   "used": true
   },
   "inputs": [
    "transcription",
@@ -90,7 +119,7 @@
   "models": "unknown",
   "sessions": 1,
   "first_date": "2026-09-15",
-  "last_date": "2026-09-22"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -145,26 +174,38 @@
    "kind": "verification",
    "what": "Split under the one-key rule: pieces (b), (c), (d), each in its own cipher, moved to dugard1656, copinger1656 and waddall1656 with their ciphertext files; this entry keeps piece (a) (Beverning 1653). Shared scripts stay here.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "what": "Joshua Farrow (issue #4243) pointed out Paolo Rosson's solution of October 2026 and checked it. Our review applied the key to the numbers in this folder: 127 of 135 letter numbers on p. 435 fit the printed Dutch minute.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "Every 1653-60 key on cryptiana fails on piece (a) and quadgram annealing does not read it; a matched control shows the text is long enough for the solver, so the system is not the one modelled.",
+  "method": "read from existing decipherment",
+  "method_basis": "Solved by Paolo Rosson in October 2026 with the Dutch minute printed in 1725. The project's own attempt of September 2026 failed.",
   "contribution": [
    "none"
   ],
-  "class": "not read",
-  "key": "none",
-  "fraction_read": 0,
+  "class": "already solved",
+  "key": "recovered",
+  "fraction_read": 1.0,
   "verification": [
-   "none"
+   "independent clear copy",
+   "key confirms"
   ],
-  "notes": "Originals in Bodleian Rawlinson A, not digitised; a deciphered sibling despatch would be in the Nationaal Archief (Staten-Generaal liassen Engeland), not online. Matched control run 2026-09-22 (control.py): the solver recovers synthetic texts of (a)'s layout (simple substitution 95-100%, 25-symbol homophonic 43-65% of trials), so the failure is meaningful, not a length artefact. Split on 14 Oct 2026: (b)-(d) are now dugard1656, copinger1656, waddall1656. The only commit (347fef4b5, 2026-09-15) has no model trailer.",
+  "notes": "Already solved: Paolo Rosson, October 2026. The failed attempt of September 2026 is kept in NOTES.md. Split on 14 Oct 2026: (b)-(d) are now dugard1656, copinger1656, waddall1656.",
   "gaps": [
    {
-    "item": "(a) Beverning 1653, 136 groups",
-    "blocker": "no-key-material",
-    "detail": "Matched control shows the length suffices for the solver, which still fails: system not the one modelled. Needs the key or a deciphered sibling despatch (Nationaal Archief), and Boreel's new code for the 8 code groups."
+    "item": "117",
+    "blocker": "open-codes",
+    "detail": "the fleet of the States General, from the minute only"
+   },
+   {
+    "item": "three numbers 29 29 26 (x x d) where the minute has eene",
+    "blocker": "needs-physical-access",
+    "detail": "the manuscript in the Bodleian could settle the printed figures"
    }
   ],
   "credits": [
@@ -173,6 +214,68 @@
     "role": "transcription",
     "note": "Thurloe State Papers (1742): the only witness of the four intercepts",
     "date": "1742"
+   },
+   {
+    "who": "rosson",
+    "role": "prior solution",
+    "date": "2026-10-04",
+    "note": "key of the cipher and both readings, with Claude; dutch-1653",
+    "source": "https://github.com/pangoleen/cipher-readings"
+   },
+   {
+    "who": "warrofua",
+    "role": "pointer",
+    "date": "2026-12-26",
+    "note": "pointed out the solution, checked it on the 1742 pages and sent the script, with Anthropic Claude and Google Gemini (CC BY 4.0)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4243"
+   }
+  ],
+  "first_break": false,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "All words are given by the key or by the printed Dutch minute; 127 of the 135 letter numbers on p. 435 fit as printed.",
+  "key_file": "key_rosson.tsv",
+  "texts": [
+   {
+    "doc": "a-beverning-1653",
+    "label": "Beverning and Vande Perre to Boreel, 1 Sept 1653 (Thurloe I, p. 435)",
+    "transcription": "a_beverning_1653.txt",
+    "decryption": "decryption_rosson.txt",
+    "reading": "reading_rosson.md",
+    "translation": "reading_rosson.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 1.0,
+    "summary": "The envoys tell Boreel that they have had the English fleets scouted, hope that the Dutch fleet has sailed north with the merchant ships and will bring back the ships lying in the Sound, and mention a private instruction from Denmark.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4243 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The decoded letters give the Dutch of the printed minute of 1725, word by word; the few wrong figures of the print are marked."
+    }
+   },
+   {
+    "doc": "c-boreel-1653",
+    "label": "Boreel to the Dutch ambassadors, 13 Sept 1653 (Thurloe I, p. 454)",
+    "transcription": "c_boreel_1653-09-13.txt",
+    "decryption": "decryption_rosson.txt",
+    "reading": "reading_rosson.md",
+    "translation": "reading_rosson.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.8,
+    "cipher_words": 5,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "One line: Beverning is said to have spoken alone with General Cromwell in St James's Park.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4243 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Four words, in iames p[a]rc, after the printed gloss general Cromwell; one wrong figure."
+    }
    }
   ]
  }

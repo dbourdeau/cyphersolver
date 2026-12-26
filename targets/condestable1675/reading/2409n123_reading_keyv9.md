@@ -1,5 +1,7 @@
 # 2409n123: the Constable of Castile to the Duke of Villahermosa, 1672 (Inventario; the clear close was not transcribed), Mss/2409 no. 123 (vol. 2 image 195 R), read with key v9
 
+26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
+
 Recount of 22 Dec 2026, later (eighth round): judged again word by word against **key v9** (`verification/key_v9.tsv`, passed held-out C12: char 0.9071 against a best control of 0.2194) with `scripts/judge.py`, whichever way each word moved; departure marks whose words key v9 gives were removed, words it does not give were marked. Notes that cite key v8 are from the key v8 reading.
 
 Draft reading by an AI agent (Claude Opus 5.5, lead of the eighth Villahermosa round), 22 Dec 2026; no person has checked it.
@@ -42,4 +44,4 @@ once per half.
 
 **195R l21** -gunda persona de el general Montecurli
 
-**195R l22** ha sido absoluta de «Estado»[emend: no group of this line gives it in key v8; Estado by sense]
+**195R l22** ha sido absoluta de S.M.Cesárea

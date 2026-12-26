@@ -98,16 +98,16 @@
  },
  "conditions": {
   "first_date": "2026-12-24",
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-26",
   "human_role": "Andrew Sabo directed the work with AI agents. No specialist has checked the hands or the reading.",
   "models": [
    "Claude (version not stated)"
   ],
   "prior_solution": {
-   "exists": "unknown",
-   "found": "not found",
+   "exists": "partial",
+   "found": "after reading",
    "used": false,
-   "where": "Cipherbrain comments (one word, ferré = frère) and Tomokiyo's provisional transcription; no reading found."
+   "where": "E. W. Marvick, 'Writing in Tongues', Proceedings of the Western Society for French History, 1991, pp. 15-25: first sentence of 6 April 1635 and two closing formulas. Cipherbrain comments (ferré = frère); Tomokiyo's provisional transcription."
   },
   "attack": "ciphertext-only",
   "inputs": [
@@ -115,7 +115,8 @@
   ],
   "tools": [
    "decode.py",
-   "reproduce.py (contributor's)"
+   "reproduce.py (contributor's)",
+   "reproduce_5.py (contributor's)"
   ]
  },
  "solution": [
@@ -150,13 +151,29 @@
    "kind": "verification",
    "what": "Review: decoding and counts repeated (142 of 216 grade A); letter of 1635 compared by eye with the images on Cipherbrain.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "plaintext matching"
+   ],
+   "what": "Contributor: seven more texts in the jargon found in print and in sale catalogues; fifth issue of the key; plaire corrected to aimer; Marvick's earlier partial reading found and credited. 142 to 178 of 216 code words.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review of #3681: contributor's script run, and decode.py with the new key; both give 178 of 216. Sources of the seven texts not opened.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Values found from the grammar and the repeated phrases of the two letters; no key or clear text.",
+  "method_basis": "Values found from the grammar and the repeated phrases of nine texts in the same jargon, two of them counted here; no key.",
   "key_file": [
    "key.tsv"
   ],
@@ -164,10 +181,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.657,
+  "fraction_read": 0.824,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "decode.py: grade A words, 99 of 147 and 43 of 69 code words. Grade B words, names and unread words are holes.",
+  "fraction_read_source": "decode.py: grade A words, 117 of 147 and 61 of 69 code words. Grade B words, names and unread words are holes.",
   "verification": [
    "statistical test"
   ],
@@ -181,21 +198,27 @@
     "who": "sabo",
     "role": "solution",
     "date": "2026-12-24",
-    "note": "With AI tools (issue #3681, CC BY 4.0).",
+    "note": "With AI tools (issue #3681, CC BY 4.0); fifth issue of the key, 26 Dec 2026.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3681"
+   },
+   {
+    "who": "marvick",
+    "role": "prior solution",
+    "date": "1991",
+    "note": "First sentence of 6 April 1635 and two closing formulas; found by the contributor after the reading, not opened in the review."
    }
   ],
   "provenance": "contributed",
   "gaps": [
    {
-    "item": "40 unread code words and 27 chosen by sense",
+    "item": "14 unread code words and 18 chosen by sense or by a stock phrase",
     "blocker": "workable",
-    "detail": "A third letter in the same jargon would settle many."
+    "detail": "The letters of 7 June and 9 September 1635 (Marvick 1991, Collection Charavay) would settle many; not found."
    },
    {
-    "item": "names Capitulo, Astolfe, Stercol, Stellée",
+    "item": "names Capitulo, Astolfe, Stellée",
     "blocker": "workable",
-    "detail": "Brézé's correspondence of spring 1635 not searched."
+    "detail": "Not identified; no hit in Avenel, Topin, Beauchamp or Griselle."
    }
   ],
   "texts": [
@@ -208,17 +231,17 @@
     "translation": "translation.md",
     "state": "read in part",
     "language": "fr",
-    "summary": "The King thanks Brézé for something at Spire and speaks of a person called Capitulo, whom he has warned and wants kept away from a brother.",
+    "summary": "The King thanks Brézé for something at Spire and speaks of a person called Capitulo, whom he has warned through his brother and thinks no friend of his.",
     "cipher_words": 147,
-    "holes": 48,
-    "read_share": 0.673,
+    "holes": 30,
+    "read_share": 0.796,
     "note": "Code words only; grade B words, names and unread words are holes.",
     "reading_review": {
      "grade": "B",
      "by": "Issue review of #3681 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-25",
-     "note": "Read in full: the frame of each sentence is connected French, and most verbs and nouns are open or chosen by sense. Compared with the images by eye."
+     "date": "2026-12-26",
+     "note": "Read again with the fifth key: connected French from end to end, with single verbs and nouns open; who and what is meant stays unclear."
     }
    },
    {
@@ -230,19 +253,20 @@
     "translation": "translation.md",
     "state": "read in part",
     "language": "fr",
-    "summary": "The King is pleased with the good will of Brézé and asks for letters to be watched and seized.",
+    "summary": "The King is pleased with the good will of Brézé, asks for letters of people who do not like him to be seized, and is glad to write in 'our language'.",
     "cipher_words": 69,
-    "holes": 26,
-    "read_share": 0.623,
+    "holes": 8,
+    "read_share": 0.884,
     "note": "Code words only; grade B words, names and unread words are holes.",
     "reading_review": {
      "grade": "B",
      "by": "Issue review of #3681 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-25",
-     "note": "Read in full: connected in the first half, with whole clauses open in the second. Image not opened."
+     "date": "2026-12-26",
+     "note": "Read again with the fifth key: plain connected French; three words open. Image not opened."
     }
    }
-  ]
+  ],
+  "key_evidence": "Outside support: Saint-Simon's clear letter of 5 Nov 1631 has the phrase of his jargon letter of 1632 ('tout ce que vous aimez en bonne santé'); the King calls the jargon 'nostre langue' in clear in 1635; Marvick (1991) had read the first sentence and the closing formulas with the same values."
  }
 }
