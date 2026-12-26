@@ -83,9 +83,9 @@ The Huntington's Verso commentary says that f. 163r swaps vowels for numbers; it
 
 ## Transcription doubts
 
-- f. 50r b, `M ɲ R 4 S` - read: maris {probable}; checked: image; small loop without a clear tail
-- f. 111r b, `S 6 6 4 6 N g` - read: swiv[i]ng {probable}; checked: image; first 6 partly hidden, no sign for the second i
-- f. 143r a, `B 2 ? d r y` - read: open; checked: image; crossed stroke, t or l
+- f. 50r b, `M ɲ R 4 S` - read: maris {probable}; checked: image, decode; small loop without a clear tail
+- f. 111r b, `S 6 6 4 6 N g` - read: swiv[i]ng {probable}; checked: image, decode; first 6 partly hidden, no sign for the second i
+- f. 143r a, `B 2 ? d r y` - read: open; checked: image, decode; crossed stroke, t or l
 
 ## Credit
 

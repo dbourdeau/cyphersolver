@@ -90,10 +90,19 @@ The decryption files are the unedited output of key K2 on each reader's transcri
 
 ## Transcription doubts
 
-- Two blind passes by Claude agents (readers A and B), each with a revision pass; the final files are the revised ones, with alternatives kept as `{a|b}?`. Notes of each reader are in `transcription/A/` and `transcription/B/`. The intermediate pass files (pass1_*, pass2_*) stay with the author.
-- The main doubt is the separator, point versus comma (readers A and B disagree on 3.8 % of the separator positions of the learning pages; reader A says another pair of eyes is needed). Digit confusions: 1/7 (a barred 7 looks like a 1), 3/8, 5/6, 4/9, 50/56, 57/37, 64/84, 90/96. `tould` (twice in image 0010) is 56 on the image, so would (re-reader only).
-- Both readers transcribed without decoding, and their files are unchanged; the later corrections are in `word_changes.tsv` only. The words that did not read, and those where a third blind reader differed, were re-read on the images by a Claude agent who knew the key. Brice Dudout read 26 cropped positions blind (22 doubtful, 4 controls); he and reader A see a point, not a comma, after the 4 of 4,9,34,8 (make, image 0008), which is counted as read here.
-- 20 lines of image 0007 are listed to be re-read (`verification/p0007/LIGNES-A-RELIRE.md`); `verification/p0007/FIGURES.md` lists the figures with their values and doubts.
+- the 19 words of `reading.md` with a wrong figure - read: the word of the clear copy 68/57; checked: image (contributor, readers A and B), decode; the copyist's own slips
+- point or comma, where readers A and B differ - read: as in `transcription_farrow.txt`; checked: image (contributor), decode; every word but the 19 comes out whole
+- figures 1/7, 3/8, 5/6, 4/9 where readers A and B differ - read: as in `transcription_farrow.txt`; checked: image (contributor), decode, two blind transcriptions
+
+How the two copies of December were made:
+
+Two blind passes by Claude agents (readers A and B), each with a revision pass; the final files are the revised ones, with alternatives kept as `{a|b}?`. Notes of each reader are in `transcription/A/` and `transcription/B/`. The intermediate pass files (pass1_*, pass2_*) stay with the author.
+
+The main doubt is the separator, point versus comma (readers A and B disagree on 3.8 % of the separator positions of the learning pages; reader A says another pair of eyes is needed). Digit confusions: 1/7 (a barred 7 looks like a 1), 3/8, 5/6, 4/9, 50/56, 57/37, 64/84, 90/96. `tould` (twice in image 0010) is 56 on the image, so would (re-reader only).
+
+Both readers transcribed without decoding, and their files are unchanged; the later corrections are in `word_changes.tsv` only. The words that did not read, and those where a third blind reader differed, were re-read on the images by a Claude agent who knew the key. Brice Dudout read 26 cropped positions blind (22 doubtful, 4 controls); he and reader A see a point, not a comma, after the 4 of 4,9,34,8 (make, image 0008), which is counted as read here.
+
+20 lines of image 0007 are listed to be re-read (`verification/p0007/LIGNES-A-RELIRE.md`); `verification/p0007/FIGURES.md` lists the figures with their values and doubts.
 
 ## Remaining gaps
 

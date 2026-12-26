@@ -22,7 +22,7 @@ Letters change places in pairs: a-c, e-t, i-m, o-d, s-v (u = v). All others stay
 
 ## Checked at review (AI agent for the maintainers)
 
-- The printed words in the text of both editions (Internet Archive, machine-read).
+- The printed words in the text of both editions (Internet Archive, machine-read). At the write-up (26 Dec 2026, AI agent) all 17 were compared with the scan of p. 25 of *The Genealogist*: they stand as in `words.tsv`. "Image" below means that printed page, not the manuscript.
 - All 945 ways to put the ten letters in five pairs were run: this key alone gives all the words that Beazley read; the next best gives two fewer. It also gives witnes and Will.
 - "Colonell Carleton" needs three changed letters in two words. It is a good guess, not a reading of the print.
 
@@ -30,9 +30,9 @@ A web search found no earlier reading of the unread words.
 
 ## Transcription doubts
 
-- `ffcl` - read: F[e]l; checked: decode, both editions; the key gives Ffal
-- `Adldntes` - read: Colone[ll]; checked: decode; "es" printed for "ll"
-- `Acrbtedn` - read: Car[l]eton; checked: decode; "b" printed for "l"
+- `ffcl` - read: F[e]l; checked: image, decode, both editions; the key gives Ffal
+- `Adldntes` - read: Colone[ll]; checked: image, decode; "es" printed for "ll"
+- `Acrbtedn` - read: Car[l]eton; checked: image, decode; "b" printed for "l"
 
 ## Remaining gaps
 

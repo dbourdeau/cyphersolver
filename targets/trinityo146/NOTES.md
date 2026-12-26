@@ -33,10 +33,10 @@ Prior readings: none found by the contributor. The note in Greek letters on f. 1
 
 ## Transcription doubts
 
-- O.1.46, Humfre[i], last sign - read: lost; checked: image; in the shadow at the edge
+- O.1.46, Humfre[i], last sign - read: lost; checked: image, decode; in the shadow at the edge
 - O.1.46, 3 1 7 5 s - read: {Iamus}; checked: image, decode; the signs are clear, the spelling is odd
 - O.1.46, 55 7 f 9 2 3 - read: {Wmfrei}; checked: image, decode; the signs are clear, the name is a guess
-- O.7.23 l. 2, the bars - read: vowels as in line 1; checked: image; smeared
+- O.7.23 l. 2, the bars - read: vowels as in line 1; checked: image, decode; smeared
 
 ## Remaining gaps
 

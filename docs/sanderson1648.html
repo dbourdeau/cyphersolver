@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who cursed the cavaliers? Christopher Sanderson&rsquo;s cipher notes, 1648&ndash;1649</title>
+<meta name="description" content="In the English Civil War a man of Barnard Castle wrote down who had cursed the king&rsquo;s men, with the telling words in cipher. F. C. Beazley read most of it in 1906. New: the name of a witness.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">I htcro Rcpht ffcl vcy god adnfound cll the acualeers<br>I heard Raphe Fel say god confound all the cavaleers</div>
+  <p class="kicker">Barnard Castle &middot; letters changing places in pairs &middot; 1648&ndash;1649 &middot; read with a known key, partial</p>
+  <h1>Who cursed the cavaliers? Christopher Sanderson&rsquo;s cipher notes, 1648&ndash;1649</h1>
+  <p class="sub">Christopher Sanderson was arrested twice within four months. At the end of his diary he noted who had cursed the king&rsquo;s party and the prince, and he put the words that mattered in cipher.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Read with a known key &middot; partial, 14 of 17 words</span></p>
+<dl>
+  <dt>The notes</dt><dd>Three short notes at the end of the diary of Christopher Sanderson, of Barnard Castle and Eggleston in County Durham. They are in English, mostly in clear.</dd>
+  <dt>Where</dt><dd>Printed by F. C. Beazley in <i>The Genealogist</i> in 1906 (<a href="https://archive.org/details/genealogist22lond/page/n40/mode/1up" rel="noopener">page 25</a>). The manuscript was then in private hands. Where it is now is not known.</dd>
+  <dt>The cipher</dt><dd>Five pairs of letters change places. The other letters stay as they are.</dd>
+  <dt>Who read it</dt><dd>Beazley read most of the first two notes in 1906. He left the end of the second note and the two words of the third.</dd>
+  <dt>What is new</dt><dd>&ldquo;Witnes: Will Wright&rdquo; is sure. &ldquo;Colonell Carleton&rdquo; is probable.</dd>
+  <dt>Still open</dt><dd>Three words, where the printed letters do not fit the key. Only the manuscript could settle them.</dd>
+  <dt>Credit</dt><dd>F. C. Beazley (1906) for the notes he read. Joshua Farrow, with Claude, for the key table and the remaining words (<a href="https://github.com/dbourdeau/cyphersolver/issues/4219" rel="noopener">issue #4219</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="notes"><span class="num">01</span> The notes</h2>
+<figure data-credit="The Genealogist, new series, vol. XXII (1906), p. 25, Internet Archive (public domain)"><img src="sanderson1648_p25.jpg" width="1300" height="431" alt="Printed page with the two memoranda, their cipher words, and the editor&rsquo;s reading in square brackets" loading="lazy"><figcaption>The two notes as Beazley printed them, with his readings in brackets. He adds: &ldquo;The simplicity of this cypher is amusing.&rdquo;</figcaption></figure>
+<figure class="creveal" data-src="reveal/sanderson1648.json"></figure>
+<p>The words from the cipher are in bold. [x] is a letter that the key does not give.</p>
+<ol>
+<li><b>August 1648.</b> When ye Kinges party marched through Barnard Castle I <b>heard Raphe F[e]l say</b> god <b>confound all</b> the <b>cavaleers</b>.</li>
+<li><b>24 May 1649.</b> I <b>heard William</b> W <b>say</b> that if <b>prince Cha</b> came into England in a hostile manner he hoped they would give him the same sauce they gave his father for he deserved it better &amp;c. <b>Witnes Will Wright</b>.</li>
+<li><b>After the notes of October 1648.</b> <b>Colone[ll] Car[l]eton</b>.</li>
+</ol>
+<p>&ldquo;Prince Cha&rdquo; is Charles, the later Charles II. His father had been beheaded in January 1649, four months before the second note.</p>
+<p>By his own memoranda, Sanderson was taken on a warrant on 25 October 1648, the day after Cromwell came to Barnard Castle, and again on 10 February 1649. So he had reason to keep such words, and the name of a witness, for later. That is our guess at the purpose; he does not say it.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<table>
+<thead><tr><th>These change places</th><th>a and c</th><th>e and t</th><th>i and m</th><th>o and d</th><th>s and v</th></tr></thead>
+<tbody><tr><td>Example</td><td>cll = all</td><td>htcro = heard</td><td>wmllmci = William</td><td>adnfound = confound</td><td>vcy = say</td></tr></tbody>
+</table>
+<p>Often only the first part of a word is changed: in &ldquo;adnfound&rdquo; the end, &ldquo;found&rdquo;, is in clear. The letter <i>w</i> is written as two <i>v</i>s and so becomes <i>ss</i>. That is what hid the witness: &ldquo;ss, me ntu; ssmll; ssright&rdquo;.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>We tried all 945 ways to put the ten letters into five pairs. Only this one gives every word that Beazley read. The next best gives two fewer. It also gives &ldquo;witnes&rdquo; and &ldquo;Will&rdquo;, which played no part in finding it.</li>
+<li>&ldquo;Colonell Carleton&rdquo; needs three printed letters changed in two words. It is a good guess. Who he was is not known.</li>
+<li>For &ldquo;ffcl&rdquo; the key gives Ffal. Beazley and a second editor in 1910 both have Fel, which needs another letter.</li>
+<li>An AI agent compared the 17 words with the scan of the printed page. The manuscript was not seen, and no person has checked the reading.</li>
+</ul>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>F. C. Beazley, &ldquo;The Diary and Pedigree of Christopher Sanderson, of Eggleston&rdquo;, <a href="https://archive.org/details/genealogist22lond/page/n40/mode/1up" rel="noopener"><i>The Genealogist</i>, new series, XXII (1906), p. 25</a>.</li>
+<li>J. C. Hodgson, <i>Six North Country Diaries</i>, Surtees Society 118 (1910), p. 37: the note of August 1648 only.</li>
+<li>Joshua Farrow, <a href="https://github.com/dbourdeau/cyphersolver/issues/4219" rel="noopener">issue #4219</a>, CC BY 4.0. A web search found no earlier reading of the remaining words.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanderson1648">targets/sanderson1648</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

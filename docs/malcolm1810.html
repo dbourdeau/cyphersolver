@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John Malcolm on Persia, 15 July 1810 &mdash; a letter partly in figures</title>
+<meta name="description" content="John Malcolm tells the East India Company what he thinks of the new treaty with Persia, and puts the dangerous parts in figures. 836 of 855 cipher words come from the key.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">50, 60, 74. &middot; 55, 54, 77, 8, 79, 90, 9, 68. &middot; 86, 74&#775;, 93, 75, 70, 64, 39.<br>the paternal feelings</div>
+  <p class="kicker">Near Tabriz &rarr; London &middot; figures for letters, with blinds &middot; 15 July 1810 &middot; read after matching with an external key</p>
+  <h1>John Malcolm on Persia, 15 July 1810</h1>
+  <p class="sub">Britain is settling a treaty with the King of Persia. In a private letter, its envoy says in figures what he would not say in clear: that the king is greedy and timid, and that the crown prince is the man to back.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">External key matched &middot; read, 836 of 855 words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Colonel John Malcolm, at the royal camp near Tabriz, to the Secret Committee of the East India Company. It is in English, part in clear and part in figures.</dd>
+  <dt>Where</dt><dd>British Library, India Office Records, IOR/L/PS/9/67/88, twelve images on the <a href="https://www.qdl.qa/" rel="noopener">Qatar Digital Library</a>. The <a href="https://searcharchives.bl.uk/catalog/041-003356385" rel="noopener">library&rsquo;s notice</a> says that the code &ldquo;has not been deciphered&rdquo;.</dd>
+  <dt>The cipher</dt><dd>One or more figures for each letter. The digits 1 and 2 mean nothing. A dot above a figure doubles its letter. Two numbers stand for Persia and English.</dd>
+  <dt>How it was deciphered</dt><dd>With the key of <a href="morier1808.html">James Morier&rsquo;s letters of 1808</a>, corrected from three letters in which a clerk wrote the words above the figures.</dd>
+  <dt>What it says</dt><dd>Pay for a corps of regular troops, with English officers. Make the subsidy permanent. Get Abbas Mirza, the crown prince, into the treaty.</dd>
+  <dt>Still open</dt><dd>Nineteen words with a slip of the copyist. Each has a plain meaning, but the figures as written do not give it.</dd>
+  <dt>Credit</dt><dd>Brice Dudout: found the letter, first transcription, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/3020" rel="noopener">PR #3020</a>). Joshua Farrow, with Claude: the reading to the end, the corrected key, the dots and the clear copy (<a href="https://github.com/dbourdeau/cyphersolver/issues/4218" rel="noopener">issue #4218</a>, CC BY 4.0). Jacob Houtrouw: the rule of the blind digits.</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What Malcolm put in figures</h2>
+<figure class="creveal" data-src="reveal/malcolm1810.json"></figure>
+<p>The clear parts are polite and general. The figures carry the judgements. Here are some of them, in his words; square brackets mark words with a slip of the copyist.</p>
+<ul>
+<li><b>Money.</b> &ldquo;The revenues of Persia are not great&rdquo;, and the king is &ldquo;not disposed to disbursement&rdquo;, even when &ldquo;the security of his empire&rdquo; is at stake. The British subsidy could keep &ldquo;a body of six thousand regular infantry with a proportion of artillery&rdquo;, &ldquo;commanded by English officers regularly paid&rdquo;.</li>
+<li><b>The army.</b> It is &ldquo;almost useless&rdquo; to the government, and the infantry would be, in the hands of an invading enemy, &ldquo;admirable raw materials for conquest and establishment&rdquo;.</li>
+<li><b>The government.</b> &ldquo;Weak venal and unsettled in all its branches&rdquo;. He knows no country &ldquo;where truth is so totally disregarded&rdquo; and the ruled are &ldquo;so oppressed and depraved&rdquo;.</li>
+<li><b>The king.</b> &ldquo;Equally avaritious and timid&rdquo;. He will like no arrangement that &ldquo;does not bring money to his coffers&rdquo;.</li>
+<li><b>The crown prince.</b> &ldquo;Abbas Meerza is certainly the first character in the country&rdquo;. Malcolm would make him &ldquo;a party to the definitive treaty&rdquo; and bind Britain to support his succession. But the prince must want it himself, or the plan might &ldquo;end in his ruin&rdquo;.</li>
+<li><b>An island in the Gulf.</b> Persia should give up &ldquo;either Kharrak or Kishma&rdquo; as a post, to keep Baghdad in check and to protect ships from pirates.</li>
+</ul>
+<p>In clear he ends with Russia. If that power is ever used in earnest, he does not see how Britain can resist it.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The key has 63 figures between 3 and 99 for 24 letters; <i>u</i> and <i>v</i> are one letter, and so are <i>i</i> and <i>j</i>. A comma joins the figures of a word, and a point ends it.</p>
+<table>
+<thead><tr><th>Rule</th><th>Example</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td>Strike out 1 and 2, also inside a number</td><td>15 and 2189</td><td>5 and 89</td></tr>
+<tr><td>A dot doubles the letter</td><td>86, 74&#775;, 93</td><td><i>feel</i></td></tr>
+<tr><td>Four figures are a word</td><td>8674, 4087</td><td>Persia, English</td></tr>
+</tbody>
+</table>
+<p>The blind digits were first seen in <a href="malcolm1800.html">Malcolm&rsquo;s letter of 1800</a>, which uses the same system.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>We applied the key and the three rules to the contributor&rsquo;s figures with our own script. The same text comes out: 836 of 855 cipher words, letter for letter. The other 19 have a wrong figure, such as <i>kilg</i> for <i>king</i>.</li>
+<li>Between the clear words, the letter reads as plain English from the first page to the last.</li>
+<li>The figures agree in 98.4% of places with each of two older copies, which AI agents made without seeing any key.</li>
+<li>Three letters of the same months have a clerk&rsquo;s words above the figures (IOR/L/PS/9/67/75, 77 and 91). By the contributor&rsquo;s count the key gives 700 of 775 of those words exactly. The best of 200 shuffled keys gives 1.4%.</li>
+<li>The same letter, sent to Sir Harford Jones all in clear, is IOR/L/PS/9/68/57 (contributor). It has 804 of the 855 words in the same place. The 19 corrected words are taken from it.</li>
+<li>On 22 December 2026 a test of the dots had missed its bar here, and the reading did not use them. The clerk&rsquo;s words and the clear copy now settle it: 107 of 108 dots double a letter that the word needs.</li>
+</ul>
+<p>We have not seen the images, the clear copy or the three letters with the clerk&rsquo;s words, because the library&rsquo;s site stops scripts. No person has checked the reading.</p>
+<p>The value 38 = <i>q</i> rests on this letter alone. Four more letters in the bundle (IOR/L/PS/9/67/74, 89, 90 and 92) also have the clerk&rsquo;s words between the lines and have not been copied.</p>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>British Library, <a href="https://searcharchives.bl.uk/catalog/041-003356385" rel="noopener">IOR/L/PS/9/67/88</a>; the images are on the Qatar Digital Library and are linked, not reproduced.</li>
+<li>Joshua Farrow, <a href="https://github.com/dbourdeau/cyphersolver/issues/4218" rel="noopener">issue #4218</a>, CC BY 4.0; Brice Dudout, <a href="https://github.com/dbourdeau/cyphersolver/pull/3020" rel="noopener">PR #3020</a>; Jacob Houtrouw, <a href="https://github.com/dbourdeau/cyphersolver/issues/3659" rel="noopener">issue #3659</a>, CC BY 4.0.</li>
+<li>No printed text of the letter was found; the contributor searched the web and J. W. Kaye&rsquo;s <i>Life</i> of Malcolm (1856).</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/malcolm1810">targets/malcolm1810</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

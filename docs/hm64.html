@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cipher words in a medical book, England, about 1490 (Huntington HM 64)</title>
+<meta name="description" content="A scribe of the 1480s or 1490s hid single words about sex, childbirth and charms by writing numerals for the vowels. 20 of the 24 cipher words found are sure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">T R &#626; 6 3 L 4 T h 3 &middot; f 5 R &middot; C h 4 l d 3<br>travelithe for childe</div>
+  <p class="kicker">England &middot; vowels as numerals &middot; about 1490 &middot; key from the cipher alone, partial</p>
+  <h1>Cipher words in a medical book, about 1490</h1>
+  <p class="sub">A book of medicine and astrology hides a few words here and there: how to look like a leper, a charm for a woman in labour, the names of private parts.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only &middot; partial, 20 of 24 words</span></p>
+<dl>
+  <dt>The book</dt><dd>A compilation in Latin and English on astrology and medicine, written in England after 1485. It has 196 paper leaves.</dd>
+  <dt>Where</dt><dd>Huntington Library, San Marino, mssHM 64 (<a href="https://hdl.huntington.org/digital/collection/p16003coll14/id/1503" rel="noopener">scans</a>). Catalogue entry 835.</dd>
+  <dt>The cipher</dt><dd>The vowels a, e, i, o, u are the numerals 2 to 6 in the scribe&rsquo;s own hand. Consonants stay as they are.</dd>
+  <dt>How it was deciphered</dt><dd>From the words themselves. The odd signs turned out to be the numerals that the same scribe uses to number his items.</dd>
+  <dt>What it says</dt><dd>Single words in recipes and charms, most of them about sex, birth and bleeding.</dd>
+  <dt>Still open</dt><dd>Three words are probable and one is not read. See <a href="#open-avenues">Open avenues</a>.</dd>
+  <dt>Credit</dt><dd>Brice Dudout, with AI agents: the key and the first seven words (<a href="https://github.com/dbourdeau/cyphersolver/pull/1591" rel="noopener">PR #1591</a>). Joshua Farrow, with Claude: thirteen more words, the sign for i and the second sign for a (<a href="https://github.com/dbourdeau/cyphersolver/issues/4240" rel="noopener">issue #4240</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="words"><span class="num">01</span> The words</h2>
+<figure class="creveal" data-src="reveal/hm64.json"></figure>
+<p>Here are all the places. Words in cipher are in bold, probable ones in braces; [x] is a letter that is not written.</p>
+<table>
+<thead><tr><th>Leaf</th><th>Text</th><th>In modern English</th></tr></thead>
+<tbody>
+<tr><td>50r</td><td>Signifiethe late <b>{swewenge}</b></td><td>Shows recent sexual intercourse</td></tr>
+<tr><td>50r</td><td>The urine of a <b>woman</b> trobelid as bestis urine signifiethe sikenys of the <b>cownte</b> and of the <b>{maris}</b></td><td>A woman&rsquo;s urine, cloudy like an animal&rsquo;s, shows sickness of the vulva and of the womb</td></tr>
+<tr><td>102v</td><td>For to make won to seme a <b>mesell</b></td><td>To make someone look like a leper</td></tr>
+<tr><td>102v</td><td>Take <b>ceruse</b> and do hit in thy potages whiles hit is hoote and ete hit and he shall seme <b>mesel</b></td><td>Take white lead, put it in your soup while it is hot and eat it, and he will look leprous</td></tr>
+<tr><td>111r</td><td>For to make a restoratiffe for man or woman that hathe loste here kynde by sykenys or by <b>{swiv[i]ng}</b></td><td>To restore a man or woman who has lost their potency by sickness or by sexual intercourse</td></tr>
+<tr><td>143r</td><td>Hit schall kepe the from lecherye. <b>[not read]</b></td><td>It will keep you from lechery</td></tr>
+<tr><td>158r</td><td>A good <b>charme</b> to <b>stanche blode</b></td><td>A good charm to stop bleeding</td></tr>
+<tr><td>163r</td><td>Her is a <b>cherme</b> for <b>wycked wightes</b></td><td>Here is a charm against evil beings</td></tr>
+<tr><td>163r</td><td>For a woman that <b>travelithe for childe. Binde this to hur righte thie</b> and giffe hur thus to dryngke of a cuppe that this is wreten in</td><td>For a woman in labour. Tie this to her right thigh, and give her a drink from a cup in which this is written</td></tr>
+</tbody>
+</table>
+<p>White lead is a poison. The recipe is quoted as history, not as advice.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<table>
+<thead><tr><th>Vowel</th><th>a</th><th>e</th><th>i</th><th>o</th><th>u or v</th></tr></thead>
+<tbody><tr><td>Sign</td><td>2, or a hook</td><td>3</td><td>4</td><td>5</td><td>6; 66 is w</td></tr></tbody>
+</table>
+<p>The numerals have the shapes of their time: 2 looks like a <i>z</i>, 5 like an <i>h</i>, 4 like a loop with a tail. A first try here in October 2026 took them for odd letters and found nothing.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The same scribe numbers his items with these signs. The loop that means <i>i</i> stands for 4 in &ldquo;34&rdquo; on f. 50r and in &ldquo;The 4the Experimente&rdquo; on f. 143r.</li>
+<li>The hook gives a word in all three places: woman, maris, travelithe.</li>
+<li>Ten of the cipher words also stand in clear elsewhere in the book. The contributor tried all 120 ways to give five vowels to five numerals: this one gives all ten words, and the next best gives five. We have not run that test.</li>
+<li>An AI review compared ff. 50r, 111r, 143r and 163r with the library&rsquo;s images. Ff. 102v and 158r were not compared again. No person has checked the reading.</li>
+</ul>
+
+<h2 id="open-avenues">Open avenues</h2>
+<p>Read in part: 20 of 24 cipher words.</p>
+<ul>
+<li><b>A second look through the whole book.</b> The looped 4 is easy to take for an <i>e</i>, so words with no other numeral may have been missed.</li>
+<li><b>Maris on f. 50r.</b> The 4 is a small loop without a clear tail. The largest image of column b, line 1, should decide it.</li>
+</ul>
+<p>The word on f. 143r has one crossed stroke that can be <i>t</i> or <i>l</i>. In swiv[i]ng an <i>i</i> is not written, and the spelling &ldquo;swewenge&rdquo; was not found elsewhere.</p>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Huntington Library, San Marino, <a href="https://hdl.huntington.org/digital/collection/p16003coll14/id/1503" rel="noopener">mssHM 64</a>. The catalogue notes &ldquo;occasional words written in cipher&rdquo;. A post on the library&rsquo;s blog <i>Verso</i> says that f. 163r changes vowels to numbers; it gives no table and no reading.</li>
+<li>Brice Dudout, <a href="https://github.com/dbourdeau/cyphersolver/pull/1591" rel="noopener">PR #1591</a>; Joshua Farrow, <a href="https://github.com/dbourdeau/cyphersolver/issues/4240" rel="noopener">issue #4240</a>, CC BY 4.0.</li>
+<li>Not seen: Hanna&rsquo;s handlist and the printed catalogue by Dutschke.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/hm64">targets/hm64</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

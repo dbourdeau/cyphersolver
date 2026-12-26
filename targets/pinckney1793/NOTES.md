@@ -1,6 +1,6 @@
 # pinckney1793 — Jefferson's Code No. 16 (Thomas Pinckney's London code, Weber's "663" code), 1793-1813
 
-One code, fourteen documents. The first seven: Thomas Pinckney to Jefferson, London, 28 Aug 1793 (part of catalogue no. 484, Founders Online
+One code, fifteen documents. The first seven: Thomas Pinckney to Jefferson, London, 28 Aug 1793 (part of catalogue no. 484, Founders Online
 sweep, `research/founders_emlo/`); Pinckney from Spain and Paris, 1795 (two files); William Eaton at Tunis, 25 May 1801;
 Hammuda Bey to Jefferson, 8 Sep 1802, in Eaton's coded copy with Eaton's postscript; Eaton, 22 Oct 1802; Tobias Lear,
 [Jan] 1813. The 1793 passage was worked on 26-27 Oct 2026 inside `targets/legation1788/`; the six later letters, the
@@ -11,7 +11,7 @@ Since 14 Nov 2026 the folder also holds Tobias Lear's coded passages to Madison 
 key v5, unaltered (this target's Code No. 16 key as revised by Andrew Beling in the round of 11 Nov 2026, already in the
 repository: `beling/round_2026-11-11/code16_key_v5.tsv`) ("Lear's passages of 8 November and 31 December 1807", below; [`beling/round_2026-11-14_lear1807/`](beling/round_2026-11-14_lear1807/README.md)).
 Since 22 Dec 2026 it also holds four short coded passages by Lear of 9 March, 26 May and 12 August 1808 and 12 March 1809, and values and
-corrections drawn from them ("Lear's passages of 1808-09", below). Since 26 Dec 2026 also William Loughton Smith, Lisbon, 18 June 1799 (issue #4038, warrofua): fourteen
+corrections drawn from them ("Lear's passages of 1808-09", below). Since 26 Dec 2026 also William Loughton Smith, Lisbon, 18 June 1799 (issue #4038, warrofua), and William Eaton, Tunis, 2 September 1800 (issue #4141, warrofua): fifteen
 documents in all. On 26 Dec 2026 79 further values were added (issues #4235 and #4038, `local_values_1800.tsv`, below): 447 is *twelve*.
 
 ## What it is

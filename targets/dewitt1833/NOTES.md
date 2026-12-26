@@ -2,6 +2,8 @@
 
 Status: read. 12 of 13 cipher words come whole from the State Department's code sheet; one hole (199). The floor for short texts is used.
 
+Status: no write-up. Two coded lines; the result is recorded in `results.json` without a page of its own.
+
 Found, copied and read by warrofua with Anthropic Claude (issue #4138; CC BY 4.0). First named as a by-product in issue #4078.
 
 ## What it is
