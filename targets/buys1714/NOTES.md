@@ -43,7 +43,7 @@ Nobody, as far as found. The editor says that the codes are not solved. No Buys 
 ## Remaining gaps
 
 - 25.74, 22.73 and 29.91 are open, and five words need a corrected number (blocker: needs-physical-access; inv. 1837 and 1894).
-- Three figure codes of 10 May and 19 August 1715 are another cipher (blocker: no-key-material).
+- The figure codes of 10 May and 19 August 1715 are another cipher and have their own target, [`buys1715`](../buys1715/NOTES.md): the code book was found, and 10 May is read in part, 19 August decoded, not read (blocker: needs-physical-access; inv. 1894).
 
 ## Escalation
 

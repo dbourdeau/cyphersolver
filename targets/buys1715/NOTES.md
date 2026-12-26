@@ -1,0 +1,100 @@
+# Willem Buys and Paulus Scheltus, Dutch embassy in Paris, 1714-1717: nine letters in the code book Fagel 1211
+
+Status: read in part, each letter with its own status (table below). The code book of the time was found. It opens seven letters to the griffier Fagel; for six of them
+the States General's own clear copy survives, so nothing unknown is read there. New are a postscript of 29 August 1715 (seven numbers) and, in part, a letter
+to Heinsius of 10 May 1715. A second letter to Heinsius, of 19 August 1715, is decoded, not read: none of its eight numbers fits as printed. **For both letters to Heinsius the match with the book is probable, not proven.**
+
+| letter | word numbers | given by the key | mark missing on the sheet | wrong number | cut or damaged | status |
+|---|---|---|---|---|---|---|
+| 15 August 1714, Buys to Fagel | 68 | 64 (0.941) | 4 | 0 | 0 | already known in clear |
+| 24 August 1714, Buys to Fagel | 32 | 31 (0.969) | 0 | 0 | 1 | already known in clear |
+| 10 May 1715, Buys to Fagel, N. 196 and 197 | 76 | 67 (0.882) | 4 | 2 | 3 | already known in clear |
+| 26 August 1715, Buys to Fagel | 22 | 19 (0.864) | 2 | 0 | 1 | already known in clear |
+| 29 August 1715, Buys to Fagel, postscript | 7 | 7 | 0 | 0 | 0 | read with the period key; no earlier reading found |
+| 6 September 1715, Buys to Fagel | 155 | 137 (0.884) | 12 | 2 | 4 | already known in clear |
+| 28 May 1717, Scheltus to Fagel | 223 | 204 (0.915) | 14 | 2 | 3 | already known in clear |
+| 10 May 1715, Buys to Heinsius | 7 | 6 as printed | 1 mark chosen by the sense | | | read in part |
+| 19 August 1715, Buys to Heinsius | 8 | 0 as printed | 8 marks chosen by the sense | | | decoded, not read |
+
+No share is given for the whole target, because the letters differ too much. A person has not checked any of this.
+
+## What the letters without a clear copy say
+
+- **29 August 1715, postscript.** "I cannot see that the King of Spain is mentioned in all this, by which (which would please me very much) my question of last Monday would
+  fall away." The question of Monday 26 August is the letter of that day: what is Buys to do if the testament of Louis XIV calls the King of Spain to the regency?
+- **10 May 1715, to Heinsius.** Buys hopes to have relieved Heinsius for now of a deliberation on a defensive alliance with this crown (France), which would worry him and which he has so far avoided.
+- **19 August 1715, to Heinsius (decoded, not read).** If the marks are as supposed, the book would give: the King of England and his German ministers were not for war, but the present English ministry and the Whigs were. The speaker is
+  Baron von Imhoff (the editor's identification).
+
+## The key
+
+**Words.** Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 1211: a code book for France, begun in 1713. It is an alphabetical Dutch list numbered from 201, and then the same numbers again with
+marks: first figure struck, middle figure struck, last figure struck, two dots, bar above. `key.tsv` has 841 entries, copied from the scans: those needed here and others on the same pages. The book has more.
+
+A later hand changed entries in the book. The key has the words of the first hand. The changes met in these letters: 662 *gedelibereert* (struck, *deliberatie* above),
+|984 (struck, *Vorst* above), /145 and /146 *hebben* (*wij* and *zij* added), -227 *Sijne Con: Ht*. Under |984 the struck word can be *vrage* or *vraagt*; the clear copy has *Vraage*.
+All entries used in the nine letters were looked at again on the scans for such changes.
+
+**Letters.** An underlined number (30, 70 or 90) names a table, and the numbers after it are letters. The book has four letter tables (50, 60, 70, 80; scans 3, 4, 7 and 8), but
+**they do not fit these letters**: they agree with the tables rebuilt here no better than chance. So the tables used are rebuilt from clear copies, and `key.tsv` says for each value which one supports it: two other letters in this code
+(inv. 4213 and 4214, clear copies in inv. 4638), the resolution of 30 August 1715 with its period decipherment (inv. 8674 scan 872), or this very letter of 1717. Of 167 letter signs, 155 have a value, and 95 have it from another document. The
+other 60 rest on the letter's own clear copy; they show that the table holds together, not more.
+
+## The count
+
+`count.py` counts each word number that `key.tsv` gives as it stands on the sheet. `corrections.tsv` has every other one:
+
+- **mark**: the encipherer left out or misplaced a stroke, dot or bar. The number with the right mark is in the book and gives the word of the clear copy.
+- **wrong**: another number stands on the sheet. |524, |714, |139 and \283 are clear on the image. In |525 the middle figure is thick (2 or 3), and in /907 the first figure is blotted (1, 3 or 9).
+- **cut**: lost in the binding, or not to be divided; the word is from the clear copy.
+
+None of these counts as read. The seven letters to Fagel together: 529 of 583 word numbers. With the marks and wrong numbers put right, every gap is known from the clear copies; that is not a reading of the code.
+
+**The clear copies differ from the cipher** here and there. In 1717 the cipher spells *etrees* where the copy has *d'Uxelles*. On 29 August 1715 the register copy leaves out the passage in numbers without saying so.
+
+**A clerk at work.** On inv. 8674 scan 226 (15 August 1714) the last lines stand in clear, and somebody wrote the cipher numbers above the words. `1714-08-15_glossed.tsv` has the 38 pairs: 32 agree with the key, 2 do not, 4 have no copied entry. Not in the count.
+
+## The two letters to Heinsius: how strong is it?
+
+Nationaal Archief 3.01.19 inv. 1894 is not scanned. The numbers come from the print (Briefwisseling Heinsius 17 no. 22, p. 15, and no. 334, p. 256); the page images were read, and the print has no stroke, dot or bar anywhere.
+
+- **As printed**, 6 of 7 numbers fit on 10 May (663 860 315 685 610 397 822; not 860) and 0 of 8 on 19 August.
+- **With a mark chosen by the sense**, among the three or four entries under each number, the seventh number of 10 May fits too, and so do all eight of 19 August. `heinsius_marks.tsv` has every entry, so the choice can be repeated.
+- **Test** (`heinsius_controls.tsv`): from this book the two AI judges, who were not told which set was which, filled all 7 places of 10 May and all 8 of 19 August (one judge 7 of 8, if a doubled *het* counts against it). From the same book moved by 7 or 23 places, or from two other books, they filled none in either letter, except that one judge filled 2 places in one moved set (its record does not say in which letter).
+- **From outside**: the editor of the correspondence guessed *defensieve alliantie* for 315 from the context (note to no. 22). The book has exactly that. Heinsius's answer of 15 May 1715 (no. 33) fits.
+
+The test shows that the book has fitting words and wrong books do not. It does not show which marks stood in the letters, and for 19 August everything depends on them. An image of inv. 1894 would settle it.
+
+## Transcription
+
+Read from the scans. Two AI transcriptions were made of each letter to Fagel. The first was decoded before the differences between the two were settled; they were then settled on the image by the second reader without the key, so that
+is a second look and not a third reader. Some letter values were noticed while copying. The key was extended after decoding, always from the page of the book, for numbers met in the letters.
+
+Two blind copies came later, by agents that had not seen the others. The first covers 24 August 1714, 10, 26 and 29 August 1715 and the beginnings of 6 September 1715 and 28 May 1717: about 255 of 272 signs the same, and of ten real differences nine were settled on the image for the text
+here. The tenth, |13 of 6 September, was read there with its stroke; here it counts as missing. The second covers the rest of the two long letters: 118 of 122 and 303 of 304 signs the same, with every letter sign the same.
+
+Doubtful places are marked `?` and `=` in the transcriptions. /344 (6 September) has an altered first figure; a blind copy read /244.
+The clear copies were read on the page images as well as in the archive's machine text.
+
+## Who read it before
+
+- **Six letters to Fagel:** the clerks of the States General, in the secret registers 1.01.02 inv. 11726, 11727 and 11729 (`*_clear_copy.txt`).
+- **29 August 1715:** nobody, as far as found.
+- **The letters to Heinsius:** nobody, as far as found. The editor says that the numbers are not solved, and made the guess about 315 above.
+- **`buys1714`:** four other letters from Buys to Heinsius, in another cipher, solved in part by Tarruck Wheeler (issue #3541). That target listed the numbers of 10 May and 19 August 1715 as open.
+
+## Same code
+
+Buys to Fagel, 31 October 1715 (1.01.02 inv. 4213 scans 211-213) and 5 November 1715 (inv. 4214 scan 25), both with clear copies in inv. 4638. They support the letter tables and are not included here.
+
+## Remaining gaps
+
+- The marks in the letters to Heinsius, one on 10 May and all eight on 19 August: 3.01.19 inv. 1894 is not scanned (blocker: needs-physical-access). An image of the two letters would settle them.
+- Twelve numbers cut by the binding or not to be divided in the letters to Fagel (blocker: needs-physical-access). A photograph with the volume opened wide would settle most.
+- 36 missing marks and six wrong numbers in the letters to Fagel (blocker: too-short): slips of the encipherer. The sheets are clear, except |525 and /907, and no better image will change that. The clear copies give the words.
+- 12 letter signs without a value in the tables 30, 70 and 90 (blocker: no-key-material). The tables used have not been found; the words are known from the clear copies.
+
+## Files
+
+For each letter: `*_transcription.txt`, `*_decryption.txt` (unedited output of `decode.py`), `*_reading.md`, `*_translation.md`, and `*_clear_copy.txt` where there is one. `key.tsv`, `corrections.tsv`, `count.py`, `decode.py`, `replay.py` (for `docs/_replay.py`);
+`heinsius_marks.tsv`, `heinsius_controls.tsv`, `1714-08-15_glossed.tsv`. AI agents did the work (model not named). No images are included; the scans of 1.01.02 and 1.10.29 are open on the site of the Nationaal Archief.
