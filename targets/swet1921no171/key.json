@@ -1,0 +1,55 @@
+{
+ "system": "SWET (1921 dinome substitution + columnar transposition)",
+ "parent_target": "targets/swet1921",
+ "table": "targets/swet1921/key.tsv (unchanged)",
+ "order_code": "077",
+ "order_source": "targets/lutovinov1921no349 (PR #3097)",
+ "width": 23,
+ "order": [
+  5,
+  11,
+  0,
+  19,
+  12,
+  7,
+  9,
+  21,
+  15,
+  14,
+  2,
+  4,
+  6,
+  10,
+  16,
+  8,
+  18,
+  3,
+  20,
+  13,
+  17,
+  22,
+  1
+ ],
+ "indicators": {
+  "a": "077",
+  "b": "077",
+  "c": "489",
+  "e": "489"
+ },
+ "payload_digits": 490,
+ "framing": "first group = opener; 3rd digit of the next ten groups and the two groups before the last = indicators; service counters 00025, 00050, 00075, 00100 removed",
+ "repairs": [
+  {
+   "kind": "copy",
+   "where": "cipher stream after framing, between digits 276 and 282 (best 277)",
+   "what": "one digit lost; filled with an unknown sign",
+   "status": "measured (one-fault search of the protocol)"
+  },
+  {
+   "kind": "encipherment",
+   "where": "digit 179 of the untransposed plaintext digit string (in pair 90, near \"выда[ла в]\")",
+   "what": "one digit too many in the clerk grid; removed",
+   "status": "descriptive (outside the pre-registered protocol)"
+  }
+ ]
+}
