@@ -1,5 +1,6 @@
 # Karlsruhe, unnumbered letter of 30 July 1807 (2.01.08/272, 26r-27l): groups lined up by hand with the ministry's decipherment (28r). 24 Dec 2026.
 # Columns as in no4-alignment.tsv. The decipherment's text starts at group 11; the 11 groups before it are not in the decipherment (an opening run, as in No 3, No 4 and No 7).
+# CORRECTED 2026-12-25 20:43 EST, after a public correction on dbourdeau/cyphersolver issue 3738 (comment of 26 Dec 01:34 UTC): rows 47-49 'épousera' now 188 é, 995 pou, 1306 sera (was 995 pouse, 1306 ra); rows 59-63 'l'Impératrice sera' now 457 787 1264 l'Impératri, 226 ce (l), 1306 sera (was 457 787 1264 l'Impératrice, 226 se (g), 1306 ra). The key already had 1306 = sera (it stands between 1303 se and 1307 seul; settled-key.tsv, rebuild-resplit.tsv), and 226 is ce/cé in all 16 rows where the other four letters have it alone; this file had kept the first split.
 0	589 160 593 1125 407 125 1061 381 991 437 241	[11 groups before the decipherment's first word: opening run, not text?]	X
 11	664	L'on	l
 12	859-	prétend	l
@@ -33,8 +34,8 @@
 45	963	Napoléon	s
 46	938	qui	l
 47	188	é	l
-48	995	pouse	l
-49	1306	ra	s
+48	995	pou	l
+49	1306	sera	s
 50	1406	une	l
 51	633-	Grande	l
 52	117	Du	s
@@ -44,9 +45,9 @@
 56	886	Russie	l
 57	407	et	l
 58	936	que	l
-59	457 787 1264	l'Impératrice	l
-62	226	se	g
-63	1306	ra	s
+59	457 787 1264	l'Impératri	l
+62	226	ce	l
+63	1306	sera	s
 64	313 1013	déclarée	l
 66	701 333-	Gouvernante	l
 68	174	d'	s
