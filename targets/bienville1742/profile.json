@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "target": "bienville1742",
+  "title": "Bienville to Maurepas, New Orleans, 18 June 1742: the passage in cipher on the empty warehouses of Louisiana",
+  "documents": [
+    {
+      "id": "1742-06-18",
+      "read": "read",
+      "shelfmark": "Archives nationales d'outre-mer (ANOM), Aix-en-Provence, COL C13A 27, ff. 75-77; cipher on f. 76v",
+      "date": "18 Jun 1742",
+      "year": 1742,
+      "country": "France",
+      "route": "Bienville, governor of Louisiana -> comte de Maurepas, secretary of state for the navy",
+      "places": {
+        "from": "New Orleans",
+        "to": "Versailles"
+      },
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No decipherment on or beside the passage. Mississippi Provincial Archives, French Dominion III, p. 770 n. 1, reports the copyist's statement that it has not been deciphered."
+      },
+      "length": {
+        "tokens": 32,
+        "distinct": 23,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://recherche-anom.culture.gouv.fr/ark:/61561/664435.2269367/daogrp/0",
+        "image_quality": "good",
+        "notes": "Copied by an AI agent from the open viewer. Two more AI agents copied the lines without seeing the first copy: the 30 whole numbers agree. Two numbers run into the binding. No person has checked it. No image is copied here."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "syllabic"
+    ],
+    "summary": "Code of numbers from 1 to about 499 for letters, syllables and words. 187 values recovered from deciphered letters in the same volume; 23 occur in this passage. Most of a letter stays in clear.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "The ministry had the code and probably read the passage, but no decipherment is on this copy. The printed edition of 1932 reports the copyist's statement that it has not been deciphered. Web searches and this repository (main ce4a1cf6643) on 26 Dec 2026: nothing. DECODE and HCPortal were not searched."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Andrew Beling set the task and the rules. AI agents found the lead, read the pages, made and tested the key and wrote the folder. No person has checked the images or the reading.",
+    "tools": [
+      "targets/bienville1742/decode.py",
+      "targets/bienville1742/verification/align.py",
+      "targets/bienville1742/verification/heldout.py",
+      "targets/bienville1742/verification/later_letter_test.py"
+    ],
+    "models": [
+      "AI agents (model not named)"
+    ],
+    "first_date": "2026-12-26",
+    "last_date": "2026-12-26"
+  },
+  "solution": [
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "The 32 numbers of f. 76v, copied three times by separate agents; the deciphered letter of 18 Feb 1742 (ff. 38v-42v, 1,598 numbers), copied twice.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching",
+        "manual reconstruction"
+      ],
+      "what": "Values taken by dividing the period decipherment of the February letter over its numbers.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "technique": [
+        "EM alignment"
+      ],
+      "what": "A program given only numbers and decipherment finds the same 23 values for the numbers of f. 76v.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "The February key on a later deciphered letter, ff. 83r-83v: 129 of 135 numbers have a value, 125 agree, four of them loosely. An agent that had not seen the key made the same values, reading and count.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "method": "key recovered based on adjacent plaintext",
+    "key": "partial",
+    "method_basis": "All 23 values used come from the period decipherment written by clerks beside Bienville's letter of 18 Feb 1742 in the same volume. No word of this passage has a gloss. The words de and chaudrons are completed from two numbers cut by the binding.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "note": "Andrew Beling, with AI agents: found the passage through the printed note, transcription, key, tests, reading, translation and history.",
+        "date": "2026-12-26"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "The hidden digits of the two numbers cut by the binding (3.. and 24.)",
+        "blocker": "needs-physical-access",
+        "detail": "The leaf seen with the binding opened, or a duplicate of the letter, would show them. Both are settled by the key and the sentence."
+      },
+      {
+        "item": "About 310 numbers of the code that do not occur in the deciphered letters",
+        "blocker": "no-key-material",
+        "detail": "The code book, or more deciphered letters of these years, would give them. The passage does not need them."
+      }
+    ],
+    "notes": "7 of 7 cipher words. From the image alone 5 of 7: de and chaudrons each have a number cut by the binding, settled by the visible digits, the key and the sentence.",
+    "fraction_read": 1.0,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "decode.py on transcription.txt with key.tsv: 7 of 7 cipher words; 30 of 32 numbers whole on the image.",
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "1742-06-18",
+        "label": "18 June 1742: the warehouses are bare of guns, shirts, kettles and blankets",
+        "transcription": "transcription.txt",
+        "decryption": "texts/decryption.txt",
+        "reading": "texts/reading.md",
+        "translation": "texts/translation.md",
+        "language": "fr",
+        "cipher_markup": "⟦⟧",
+        "summary": "The Andromède with the trade goods is late, and the warehouses of Louisiana lack guns, shirts, kettles and blankets.",
+        "cipher_words": 7,
+        "holes": 0,
+        "read_share": 1.0
+      }
+    ]
+  }
+}
