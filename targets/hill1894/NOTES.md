@@ -158,7 +158,7 @@ text and has not been transcribed.
 - newly (5127, line 2) - read: newly. Checked: image, decode, transcription; a first transcription had *nearly*. The gap is one letter wide. *Newly* gives *my*.
 - descend (5135c, p. 2) - read: descend. Checked: image, decode, transcription; the independent transcription had *ascend*. There are seven letter spaces. *Descend* gives *delegation*.
 - marlstone (5138, line 4) - read: marlstone. Checked: image, decode, transcription; *rl* is visible, and *millstone* is not in the book. It gives *made*.
-- large (5139, last line) - read: large. Checked: image, decode, transcription; as code it gives *kneeling*, and as a clear word it makes no sense. *Liable*, one word away in look, would give *law*, but the sheet has *large*. Left as a hole.
+- large (5139, last line) - read: large. Checked: image, decode, transcription; as code it gives *kneeling*, and as a clear word it makes no sense. Left as a hole.
 - betide (5135b, line 4) - read: betide. Checked: image, decode, transcription; it gives *bee*, before the clear word *ten*. Left as a hole.
 - latitude (5135a, line 2) - read: latitude. Checked: image, decode; it gives *knowledge* where the sentence needs *known*, the next entry in the book. Probably the clerk’s slip.
 
