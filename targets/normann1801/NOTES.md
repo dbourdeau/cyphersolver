@@ -66,7 +66,7 @@ Fetched one at a time by a declared program (`private-research-fetch/1.0`). The 
 - Group `aps` in report I (Bild 4), between *so* and *groß*, is not in the table; probably a null, not proved - blocker: open-codes
 - `gh` and `anw` in report I are corrected on the sheet; read by sense and by the gloss - blocker: illegible
 - The supplement of the table (Bild 22-25) is copied once, from the smaller images, and untested - blocker: not-attempted
-- Other bundles where the table may serve (A 16 a Bü 405, 711, 715, 716) were not opened - blocker: not-attempted. Bü 707 (April and May 1801): three pieces read with this table, see `targets/normann1801ligny`. Bü 713: one passage of 22 July 1801 read with this table, see `targets/seckendorf1801`. Bü 710 (from 28 Oct 1801) uses another table, see `targets/normann1801ligny`
+- Other bundles where the table may serve (A 16 a Bü 711, 715, 716) were not opened - blocker: not-attempted. Bü 405: one view tried, see below; its other views were seen mostly at thumbnail size. Bü 707 (April and May 1801): three pieces read with this table, see `targets/normann1801ligny`. Bü 713: one passage of 22 July 1801 read with this table, see `targets/seckendorf1801`. Bü 710 (from 28 Oct 1801) uses another table, see `targets/normann1801ligny`
 
 ## Escalation
 
@@ -76,3 +76,12 @@ Fetched one at a time by a declared program (`private-research-fetch/1.0`). The 
 - [ ] print: Hölzle 1937 not seen
 - [n/a] key-rebuild: the original key survives
 - [x] retry: every doubtful group compared with a second copy
+
+## Bü 405, view 169 (Batz, Berlin, August 1802): glossed at the time, same table (25 Dec 2026)
+
+Folder `bu405`. The double page mixes German in clear with groups of this table. At the size seen (about 440 pixels for a quarter of the opening) every ciphered run has either words written above it or a stroke. The text is therefore already known in clear; it is not transcribed here.
+
+- **The table applies.** 22 codes with a legible gloss were copied and hashed before the word part of the table was opened: 15 agree (68.2 %), best of 200 shuffled tables 13.6 %. Required: 50 % and 30 points; 50 % was set low because of the image size, and is no threshold for a reading. Five codes of the supplement are among those that agree: `azw`, `ark`, `atv`, `axz`, `aue`.
+- Of the seven misses, `afk` (twice) is *Französ. Gouvernement* in the table, which is what the gloss says. Others look like slips of the copy: `lw` *Monat* for `tw`, `ge` *sich* for `gc`. The figure is left as measured.
+- **The strokes.** They seem to send the reader to the gloss of the line before. On seven groups: 4 agree with the words expected there (57.1 %), best control 28.6 %, so 28.5 points where 30 were required: **not established**. One of the four is a chance likeness (*erläutern* for *erlangen*).
+- Whether every group near the fold is glossed cannot be said at this size.
