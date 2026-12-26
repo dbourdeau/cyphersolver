@@ -15,7 +15,7 @@ under a rule written first, 6 Dec 2026; the test figures were not re-scored). Ov
 `scripts/count.py` with the repository's measure (`research/reading_audit/v10_relabel.py`); the same measure on the
 readings as they stood before gives 555 of 769 (0.722), the difference from 0.782 being the word counts of the older
 measure. Every supplied or corrected letter, guessed word, unvalued code and doubtful group is still a hole. Key v2
-came after every held-out test of 5 Dec 2026; **on 26 Dec 2026 it passed its own frozen held-out test** on a letter transcribed after the freeze (copy of a letter of "170", Wusterhausen, 10 Sept 1716): word cover 0.715 against a bar of 0.65, best of 200 shuffled keys 0.121 (section below). With that letter (171 of 198 words under the counting rule of 26 Dec 2026; 152 from the image alone) every counted reading gives 1,235 of 1,458 (0.847; 1,216, 0.834, from the image alone; the rule is not yet applied to the older readings). Three corrections of the 1925 table (11 null, 19 b, 92 w) then passed their frozen test on the letter of 11 Sept 1716 and are written as `key/key_v3.tsv`; **all counted readings were re-made with key v3 and counted under the rule: 1,803 of 1,996 cipher words (0.903), 1,759 (0.881) from the image alone** (section Key v3 and the counting rule, below). Without the letter of 11 Sept, which tested the corrections: 1,294 of 1,464 (0.884). Further cipher items in both volumes await transcription:
+came after every held-out test of 5 Dec 2026; **on 26 Dec 2026 it passed its own frozen held-out test** on a letter transcribed after the freeze (copy of a letter of "170", Wusterhausen, 10 Sept 1716): word cover 0.715 against a bar of 0.65, best of 200 shuffled keys 0.121 (section below). With that letter (171 of 198 words under the counting rule of 26 Dec 2026; 152 from the image alone) every counted reading gives 1,235 of 1,458 (0.847; 1,216, 0.834, from the image alone; the rule is not yet applied to the older readings). Three corrections of the 1925 table (11 null, 19 b, 92 w) then passed their frozen test on the letter of 11 Sept 1716 and are written as `key/key_v3.tsv`; **all counted readings were re-made with key v3 and counted under the rule: 1,804 of 1,996 cipher words (0.904), 1,760 (0.882) from the image alone** (section Key v3 and the counting rule, below). Without the letter of 11 Sept, which tested the corrections: 1,295 of 1,464 (0.885). Further cipher items in both volumes await transcription:
 the archive's image server reset every connection from this session's network (19 Dec 2026), so no image could be
 checked or transcribed this round. No printed reading of these letters was found.
 
@@ -257,10 +257,10 @@ The first three were frozen and stamped (05:24:45 GMT) before the held-out lette
 | texts | key v3, image alone | key v3, under the rule |
 |---|---|---|
 | the older eight (03-0137 to 04-0248) | 784 of 889 | 785 of 889 (0.883) |
-| manteuffel-aug1716b, four papers | 324 of 375 | 334 of 375 (0.891) |
+| manteuffel-aug1716b, four papers | 325 of 375 | 335 of 375 (0.893) |
 | 10 Sept 1716 (04-0109, held-out letter of key v2) | 156 of 200 | 175 of 200 (0.875) |
 | 11 Sept 1716 (04-0117, test letter of the v3 corrections) | 495 of 532 | 509 of 532 (0.957) |
-| **all fourteen** | **1,759 of 1,996 (0.881)** | **1,803 of 1,996 (0.903)** |
+| **all fourteen** | **1,760 of 1,996 (0.882)** | **1,804 of 1,996 (0.904)** |
 
   The letter of 11 Sept tested the corrections, so under key v2 it is also given: 483 of 526 image alone, 497 of 526 under
   the rule (0.945). Repository measure; word totals differ by a few between keys because the measure splits bracketed words.
