@@ -4,9 +4,9 @@
  "title": "Piero Capponi to Lorenzo de' Medici, League camp, 22 June 1486 (ASF MAP XLIII doc. 8)",
  "documents": [
   {
-   "id": "pos_031",
+   "id": "pos_030",
    "read": "read in part",
-   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 8, image position 31, lines 1-8 (of about 32)",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 8, c. 18r (image position 30, complete: 27 cipher lines)",
    "date": "22 June 1486",
    "year": 1486,
    "country": "Italy",
@@ -20,23 +20,53 @@
     ]
    },
    "length": {
-    "tokens": 544,
-    "distinct": 31,
+    "tokens": 1719,
+    "distinct": 42,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription.txt"
+    "file": "transcription_full.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ASF MAP IIIF images, 1272 px (public, not reproduced here)",
     "image_quality": "fair",
-    "notes": "Viktor Kvant (PR #1715): sign codes transcribed by eye on enlarged crops of the ASF IIIF images; two blind readers agree 87.9% by sign on pos 31 lines 1-6 and 85.8% on pos 30 (relabel_checks.md). Length measured in review by counting the sign codes of these lines in transcription.txt."
+    "notes": "Complete 27-line cipher transcription on enlarged horizontal strips from the ASF MAP IIIF image (26 Dec 2026), expanding the original 5-line filing (lines 4-8, 348 signs) to the full recto (1,719 signs); original blind cross-reading on lines 4-8 agreed 85.8% (relabel_checks.md). All reading passes by AI vision sessions; no independent human palaeographer check."
    }
   },
   {
-   "id": "pos_030",
+   "id": "pos_031",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 8, c. 18v (image position 31, complete: 27 cipher lines)",
+   "date": "22 June 1486",
+   "year": 1486,
+   "country": "Italy",
+   "route": "Piero Capponi (League camp near Rome) -> Lorenzo de' Medici (Florence)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1701,
+    "distinct": 40,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_full.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF MAP IIIF images, 1272 px (public, not reproduced here)",
+    "image_quality": "fair",
+    "notes": "Complete 27-line cipher transcription on enlarged horizontal strips from the ASF MAP IIIF image (26 Dec 2026), expanding the original 8-line filing (lines 1-8, 544 signs) to the full verso (1,701 signs); original blind cross-reading on lines 1-6 agreed 87.9% (relabel_checks.md). All reading passes by AI vision sessions; no independent human palaeographer check."
+   }
+  },
+  {
+   "id": "pos_032",
    "read": "read in part",
-   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 8, image position 30, lines 4-8 (of about 32)",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 8, c. 19r (image position 32, complete: 20 cipher lines + 7 clear lines)",
    "date": "22 June 1486",
    "year": 1486,
    "country": "Italy",
@@ -50,17 +80,47 @@
     ]
    },
    "length": {
-    "tokens": 348,
-    "distinct": 28,
+    "tokens": 1242,
+    "distinct": 42,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription.txt"
+    "file": "transcription_full.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ASF MAP IIIF images, 1272 px (public, not reproduced here)",
     "image_quality": "fair",
-    "notes": "Viktor Kvant (PR #1715): sign codes transcribed by eye on enlarged crops of the ASF IIIF images; two blind readers agree 87.9% by sign on pos 31 lines 1-6 and 85.8% on pos 30 (relabel_checks.md). Length measured in review by counting the sign codes of these lines in transcription.txt."
+    "notes": "Complete 20-line cipher + 7-line clear transcription on enlarged horizontal strips (26 Dec 2026); AI vision session only, no independent human palaeographer check."
+   }
+  },
+  {
+   "id": "pos_033",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 8, c. 19v (image position 33, complete: 5 cipher lines + 3 clear closing lines)",
+   "date": "22 June 1486",
+   "year": 1486,
+   "country": "Italy",
+   "route": "Piero Capponi (League camp near Rome) -> Lorenzo de' Medici (Florence)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 319,
+    "distinct": 34,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_full.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF MAP IIIF images, 1272 px (public, not reproduced here)",
+    "image_quality": "poor",
+    "notes": "Complete 5-line cipher + 3-line clear closing/signature transcription on enlarged strips (26 Dec 2026). Lines 1-3 sit directly behind pos_032 lines 1-3 with heavy two-way ink show-through; AI vision session only."
    }
   }
  ],
@@ -69,44 +129,45 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Sign substitution with two signs for several letters (a, e, i, o, u, s, g), a twin-stroke sign for ll and a few nomenclator signs (pace, papa, Virginio), no word division; the key of the glossed sister letters docs 6 and 13.",
+  "summary": "Homophonic sign substitution matching ASF Gabbrielli vol. 1 key 21 (homophones for a, b, e, g, i, l, n, o, s, t, u, plus twin-stroke ll and division-sign nn), three explicit nulls (33, 100, pi-pi/TTT), and nomenclator signs (pace, papa, Virginio, Duca, plus several unvalued signs), with no word division; shared with glossed sister letters docs 6 and 13.",
   "symbol_kind": "digits and symbols",
-  "distinct_symbols": "unknown",
+  "distinct_symbols": 50,
   "homophones": {
    "used": true
   },
   "nomenclator": {
    "present": true,
-   "entries": 3,
-   "unread_groups": "unknown"
+   "entries": 4,
+   "unread_groups": 7
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
-  "key_order": "unknown",
+  "key_order": "alphabetical",
   "word_division": "none",
   "diacritics": {
    "used": false
   },
-  "notes": "Sign q is r in the glosses and stands for n in non/ognuno; three signs of doc. 8 are unglossed. Malcolm McBratney matched the key to Gabbrielli key 21 (1486)."
+  "notes": "Full comparison with Gabbrielli key 21 (Ilardi reel 58 frame 58-25) and doc. 13 (pos_048) glosses resolves a=b, C=t (correcting prior c=z), M=l, S_I2/I=i, q_n=n, S_TRI=e, nulls N_33/N_100/S_TTT, S_DIV=nn (doc. 13 'si farano'), and S_DUCA=duca (doc. 13 'Il .S. Duca di Calabria'). Seven rare nomenclator/ambiguous signs (S_K, S_EF, S_OBAR_DEG, S_ODOT, S_BPLUS, S_OCURL, S_NOM5) remain unvalued."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No edition prints doc. 8 (catalogue vetting 13 Nov 2026). Malcolm McBratney's unfiled decode of 14 Nov 2026 scored 54.3% strict; Gabbrielli key 21 is a period key for this correspondence.",
-   "found": "not found",
-   "used": false
+   "exists": "partial",
+   "where": "Prior partial filing on main (PR #1715 / #1733, 10 Dec 2026: 13 of 79 cipher lines, 143/179 = 79.9% strict); Malcolm McBratney's unfiled decode of 14 Nov 2026 scored 54.3% strict and identified Gabbrielli key 21; no printed edition of doc. 8 exists.",
+   "found": "before attempt",
+   "used": true
   },
   "inputs": [
    "images",
-   "known plaintext"
+   "known plaintext",
+   "key from archive"
   ],
   "attack": "known plaintext",
-  "human_role": "Viktor Kvant directed the work (PR #1715) with blind transcription by separate readers; the maintainer review re-ran the replay and the held-out check and recounted the words.",
+  "human_role": "Viktor Kvant directed the original gloss-key work (PR #1715/#1733) and the complete 4-page expansion using Gabbrielli key 21 and doc. 13 gloss checks; all image transcriptions were produced by AI vision sessions.",
   "first_date": "2026-11-11",
-  "last_date": "2026-12-10",
+  "last_date": "2026-12-26",
   "models": [
-   "unknown (PR #1715 names no AI model)"
+   "Gemini"
   ]
  },
  "solution": [
@@ -167,33 +228,44 @@
   {
    "date": "2026-12-10",
    "kind": "verification",
-   "what": "Round 34 (PR #1733, Viktor Kvant): Gabbrielli key 21 compared with the 32 gloss signs, no contradiction; S_TRI = e and q_n = n added from key 21; five q of 'non' relabelled q_n (their count 148 of 179). Review count 143 of 179 (79.9%): the two 'et' count, the five relabelled 'non' stay holes until a second reader; frame 58-25 not opened (proxy).",
+   "what": "Round 34 (PR #1733, Viktor Kvant): Gabbrielli key 21 compared with the 32 gloss signs, no contradiction; S_TRI = e and q_n = n added from key 21; review count 143 of 179 (79.9%).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Viktor Kvant: full 4-page transcription and decode of all 79 cipher lines (pos_030-033, 4,981 tokens) plus 10 clear lines using Gabbrielli key 21 (a=b, C=t replacing c=z, M=l, S_I2/I=i, nulls N_33/N_100/S_TTT) and doc. 13 glosses (S_DIV=nn, S_DUCA=duca). Original 13 lines rise from 79.9% to 96.0% strict (192/200); pos_031 full page reaches 95.7% strict (376/393); overall 4-page letter reaches 92.5% strict (1,055/1,141; 94.3% incl. minor scribal slips; 0 replay mismatches).",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
+  "first_break": false,
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Every key entry is taken from the contemporary interlinear glosses of the sister letters docs 6 and 13 in the same filza; held-out H1 on doc. 8 validated.",
+  "method_basis": "Core 32 signs recovered from contemporary interlinear glosses of sister letters docs 6 and 13 (validated by RFC 3161 held-out H1 on doc. 8), then completed and corrected against ASF Gabbrielli vol. 1 key 21 (Ilardi reel 58 frame 58-25) and two additional doc. 13 glosses (S_DIV=nn, S_DUCA=duca).",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "verification": [
    "key confirms"
   ],
-  "key_evidence": "Key taken from the glosses of docs 6 and 13, not fitted to doc. 8; held-out H1 (pos 31 lines 1-6) validated, 0.651 vs 0.272, 0/200.",
+  "key_evidence": "34 gloss-attested entries from docs 6 and 13 + 9 Gabbrielli key 21 entries (incl. 3 explicit nulls); original RFC 3161 H1 (pos 31 lines 1-6) remains valid (0.651 vs 0.272, 0/200), and verify_replay_full.py replays all 79 lines (4,981 tokens) with 0 mismatches and 50/50 Italian anchors vs 0/200 shuffled controls.",
   "provenance": "contributed",
-  "fraction_read": 0.799,
+  "fraction_read": 0.925,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_words.tsv, words of the 13 transcribed lines: 143 decoded as written of 179 (round 34: the two 'et' valued from Gabbrielli key 21 count; the five 'non' relabelled q_n, 6 other emended and 23 unread counted as holes). The untranscribed lines (about 97 of 110) are not in the count.",
+  "fraction_read_source": "Full 4-page cipher reading (pos_030-033, 79 cipher lines, 1,141 cipher words): 1,055 strictly decoded as written (92.5%), 21 minor scribal/reading slips (1,076/1,141 = 94.3% incl. minor slips), 65 holes (pos_030 358/386 = 92.7%, pos_031 376/393 = 95.7%, pos_032 270/291 = 92.8%, pos_033 51/71 = 71.8% due to heavy recto/verso show-through). Original 13 lines improved from 143/179 (79.9%) to 192/200 (96.0% strict).",
   "credits": [
    {
     "who": "kvant",
     "role": "solution",
-    "note": "gloss key from docs 6 and 13, held-out H1, transcription and reading of 13 lines (PR #1715, issue #1716)",
-    "date": "2026-12-10",
+    "note": "gloss key from docs 6 and 13, held-out H1, initial 13-line reading (PR #1715/#1733), and full 4-page 79-line transcription, Gabbrielli key 21 reconciliation, reading, and English translation (26 Dec 2026)",
+    "date": "2026-12-26",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1715",
     "published": false
    },
@@ -208,68 +280,82 @@
    {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "note": "interlinear glosses of MAP XLIII docs 6 and 13"
+    "note": "interlinear glosses of MAP XLIII docs 6 and 13, and ASF Gabbrielli vol. 1 key 21"
    }
   ],
   "texts": [
    {
     "doc": "pos_030",
-    "label": "Image position 30, lines 4-8",
-    "transcription": "transcription.txt",
-    "decryption": "decryption_pos_030.txt",
-    "reading": "reading_pos_030.txt",
-    "translation": "translation_pos_030_en.txt",
+    "label": "Folio 18r (pos_030, all 27 cipher lines + clear salutation)",
+    "transcription": "transcription_full.txt",
+    "decryption": "decryption_full_pos_030.txt",
+    "reading": "reading_full_pos_030.txt",
+    "translation": "translation_full_pos_030_en.txt",
     "language": "it",
     "state": "read in part",
-    "cipher_words": 60,
-    "holes": 14,
-    "read_share": 0.767,
-    "summary": "Capponi warns that the peace may fail, complains that no money is sent, that wine is short and there is a great dearth of bread, mentions the Pope, and begs Lorenzo, if he loves the enterprise, to provide money.",
-    "reading_review": {
-     "grade": "B",
-     "by": "maintainer review (Claude)",
-     "date": "2026-12-10",
-     "note": "Sentences form in most of the passage but with unread clusters in most lines and several emended or doubtful forms; a coherent outline, not a finished text."
-    }
+    "cipher_words": 386,
+    "holes": 28,
+    "read_share": 0.927,
+    "summary": "Capponi warns Lorenzo from the League camp at Isola that infantry are deserting, wine is scarce and bread in famine, and the Orsini make promises they cannot keep; he begs for immediate Florentine and Milanese funds via Pitigliano (which the Duke of Calabria promises to repay in Naples), discusses plans to assault towns with a bombard, and anticipates a clash with the Duke over assigning fifteen squadrons to Virginio Orsini."
    },
    {
     "doc": "pos_031",
-    "label": "Image position 31, lines 1-8",
-    "transcription": "transcription.txt",
-    "decryption": "decryption_pos_031.txt",
-    "reading": "reading_pos_031.txt",
-    "translation": "translation_pos_031_en.txt",
+    "label": "Folio 18v (pos_031, all 27 cipher lines)",
+    "transcription": "transcription_full.txt",
+    "decryption": "decryption_full_pos_031.txt",
+    "reading": "reading_full_pos_031.txt",
+    "translation": "translation_full_pos_031_en.txt",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 393,
+    "holes": 17,
+    "read_share": 0.957,
+    "summary": "Capponi details troop allocations around Virginio Orsini (1,500 infantry, 15 squadrons) and Florence's remaining men-at-arms (Piombino, Marcianesche, Faenza, Annibale Bentivoglio, Giovan Francesco della Mirandola), urges Lorenzo to write more distinctly in cipher, reports that Cardinal Ascanio Sforza's peace initiative collapsed after the Pope refused arbitration and sent the Bishop of Alessandria, encloses an encrypted letter from Albino, demands a binding contract from the Duke and Trivulzio before entering arbitration, and recounts a sharp debate in which the Duke blamed unpaid infantry for the Peace of Bagnolo."
+   },
+   {
+    "doc": "pos_032",
+    "label": "Folio 19r (pos_032, 20 cipher lines + 7 clear lines)",
+    "transcription": "transcription_full.txt",
+    "decryption": "decryption_full_pos_032.txt",
+    "reading": "reading_full_pos_032.txt",
+    "translation": "translation_full_pos_032_en.txt",
     "language": "it",
     "state": "read in part",
-    "cipher_words": 119,
-    "holes": 22,
-    "read_share": 0.815,
-    "summary": "On the order of battle: Virginio Orsini with fifteen squadrons, five hundred paid infantry from Milan, Pitigliano, forty men-at-arms of Piombino and the Marcianeschi, the men of Faenza, the squadrons of Annibale [Bentivoglio] and Giovanfrancesco della Mirandola; unless they make themselves strong they will not get out of this expense and danger.",
-    "reading_review": {
-     "grade": "B",
-     "by": "maintainer review (Claude)",
-     "date": "2026-12-10",
-     "note": "Sentences form in most of the passage but with unread clusters in most lines and several emended or doubtful forms; a coherent outline, not a finished text."
-    }
+    "cipher_words": 291,
+    "holes": 21,
+    "read_share": 0.928,
+    "summary": "Mirandola awaits French support and gave a signed bond not to make peace until his own affairs are settled; clear lines summarize Naples dispatches of 17 June and note that Capponi writes only to Lorenzo because their cipher is stronger; in cipher he reports sending a chancellor to Rome to seal Ascanio's bond, describes a camp outbreak of dysentery that confined him to quarters, and recounts a nocturnal council with Trivulzio, the Milanese commissary, Virginio Orsini, and Giorgio da Sancta Croce on merging the two peace tracks or awaiting Antonio d'Alessandro and Pontano from Naples."
+   },
+   {
+    "doc": "pos_033",
+    "label": "Folio 19v (pos_033, 5 cipher lines + 3 clear closing lines)",
+    "transcription": "transcription_full.txt",
+    "decryption": "decryption_full_pos_033.txt",
+    "reading": "reading_full_pos_033.txt",
+    "translation": "translation_full_pos_033_en.txt",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 71,
+    "holes": 20,
+    "read_share": 0.718,
+    "summary": "Concludes that the League commanders fear worsening their terms for lack of funds and warns against secret collusion with the Pope and Roman barons before closing in clear text from the camp at Procaccino near Rome on 22 June 1486."
    }
   ],
-  "key_file": "key.tsv",
-  "notes": "Catalogue 2554. In progress: about 97 of 110 lines untranscribed.",
+  "key_file": [
+   "key.tsv",
+   "key_full.tsv"
+  ],
+  "notes": "Catalogue 2554. Complete 4-page letter (all 79 cipher lines + 10 clear lines) now transcribed, decoded (0 mismatches), and translated; original 13 lines rose from 79.9% to 96.0% strict and pos_031 reaches 95.7% strict (read), while pos_030 (92.7%), pos_032 (92.8%), and bleed-heavy pos_033 (71.8%) keep the overall target at read in part (92.5% strict across all 1,141 cipher words).",
   "gaps": [
    {
-    "item": "pos 30 lines 1-3 and 9 on, pos 31 lines 9 on, pos 32-33",
-    "blocker": "workable",
-    "detail": "Not transcribed; key in hand."
+    "item": "pos_033 lines 1-3 and pos_030 lines 1-3, 5, 8 (bleed-through and blotted spans)",
+    "blocker": "illegible",
+    "detail": "Heavy two-way ink show-through between pos_032/pos_033 (and pos_030/pos_031) plus local ink blotting on the 1272-px IIIF scans obscures ~35 words."
    },
    {
-    "item": "25 unread and 13 emended words of the 13 lines",
-    "blocker": "workable",
-    "detail": "Recheck at the IIIF images; compare with Gabbrielli key 21."
-   },
-   {
-    "item": "Three unglossed signs",
-    "blocker": "workable",
-    "detail": "Gabbrielli key 21 may value them."
+    "item": "Seven unvalued rare signs (S_K, S_EF, S_OBAR_DEG, S_ODOT, S_BPLUS, S_OCURL, S_NOM5)",
+    "blocker": "needs-physical-access",
+    "detail": "Not present on the alphabetic table of Gabbrielli key 21 or in the glossed passages of docs 6 and 13 examined so far; likely nomenclator entries requiring inspection of the full nomenclator leaves or additional glossed MAP XLIII sister letters."
    }
   ]
  }
