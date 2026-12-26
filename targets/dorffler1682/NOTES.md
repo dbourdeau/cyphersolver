@@ -526,7 +526,7 @@ Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0.
 - **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/100` (`R0003594`, catalogue 1772), 12 cipher lines, dated on image 278 left.
 - **Count:** 47 cipher words: 34 as the key gives them (72.3%), 13 holes, of which 8 are cut or lost at the binding of image 277 and 5 are number slips. Read in part. Not in the headline count.
 - **What it says:** the Imperial Resident reports that the King of Poland means to keep good relations because of the state of Hungary and to come closer to Moscow, and that neither the King nor the Emperor thinks of a union against Moscow.
-- **Credit:** agp1p7 with AI agents (PR #3796). Brice Dudout had transcribed and decoded image 277 left before (`research/dudout_dorffler1773/c05`, 14 Nov 2026) and corrected six places in the PR. The signs were not compared with the scan in the review.
+- **Credit:** agp1p7 with AI agents (PR #3796). Brice Dudout had transcribed and decoded image 277 left before (`research/dudout_dorffler1773/c05`, 14 Nov 2026) and corrected six places in the PR. The signs were not compared with the scan in the review. Team CIARA (Claude Opus 5.5, no person; issue #4200, 26 Dec 2026) then copied the 52 groups of image 276 right from the full-size scan before opening `p276/`: 51 agree, and the one difference (24 for 28) was a slip of that copy. 13 of the 52 were known to that reader from our NOTES. The clerk's line above the numbers has *König in Pohlen* and *pressiones sic stantibus rebus in Hungaria nicht al-*, in agreement with the key.
 
 ## 19/101 image 277 right, the despatch of 9 March 1685 (`v101p277/`, added 18 Dec 2026)
 

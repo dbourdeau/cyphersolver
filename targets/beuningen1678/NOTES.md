@@ -21,7 +21,8 @@ The Portuguese ambassador has talked with him about peace: the King of France wa
 ## Checks
 
 - `python -I -B decode.py` decodes `transcription.txt` with `key.tsv`, compares every word with `reading_nl.md` and writes `decryption.txt`: 129 numbers, 81 of 83 words.
-- The review looked at the sheet and at two places of the code book (d 561 *verhoogd*, d 861 *den Con: van Vrankr:*). The other values and the 82 glossed words were not compared.
+- The review looked at the sheet and at two places of the code book (d 561 *verhoogd*, d 861 *den Con: van Vrankr:*). The 82 glossed words were not compared.
+- Team CIARA (Claude Opus 5.5, no person; issue #4210, 26 Dec 2026) copied the 129 numbers from the scan before opening this folder and looked up every word code in the code book before opening `key.tsv`: 128 of 129 numbers agree (the other is b58, see Transcription doubts); all 98 letters, the 23 codes of the loose sheet and the 27 of the book agree after a second look. The count of 129 was known to that reader. All copies are by Claude models.
 - Both copies of the numbers were made by the same reader. The writer's 4 and 9 are much alike. No person has checked them.
 - In clear, "jae" (line 12) could be "soo", and "plight" (line 14) is not sure.
 
@@ -36,6 +37,8 @@ The Portuguese ambassador has talked with him about peace: the King of France wa
 - d 561 (line 2) - read: d 561; checked: image, decode; the book has *verhoogd*, the sense asks for d 861, the King of France
 - 62 (line 3, *kond[e]*) - read: 62; checked: image, decode; the key gives *kondi*, 26 would give *konde*
 - 4 and 9, much alike in this hand - read: as in `transcription.txt`; checked: image, decode; the words come out with the figures as copied
+
+- b58 (line 4, *Geven*) - read: b58; checked: decode, image (Team CIARA, issue #4210); the sign before 58 has the shape of this writer's 6, not of the six other b's, but 658 is *Behooren*, which gives no sense; b58 stays because of the sense. If it is a slip like d 561, the count is 80 of 83
 
 ## Remaining gaps
 
