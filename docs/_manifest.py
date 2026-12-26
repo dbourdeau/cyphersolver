@@ -204,6 +204,11 @@ PAGES = [
          blurb='The last cipher in a Mamluk secretary&rsquo;s book of cipher verses (University of Pennsylvania, LJS 51, f. 106v) lost its solution with the end of the manuscript. Its 22-sign alphabet was recovered from a red gloss over the first five signs, the word for eyelids repeated three times, and the &#7789;aw&#299;l metre. The seven lines are two Arabic love verses; one damaged word is not read. Corrected on 23 November 2026 after Alan Elbaum&rsquo;s review (the sender&rsquo;s name and seven points of reading).',
          quote='I lay awake, though my eyelids are sound, and did not sleep; she slept and did not lie awake, though her eyelids are sick',
          rights='Images: University of Pennsylvania Libraries, LJS 51, public domain, via OPenn'),
+    dict(slug='nliheb2550', footer_date='December 2026', label='Hebrew lexicon in private signs', year='19th century (library&rsquo;s date)', y=1850.6, place='Ribeauvill&eacute;, Alsace (by the library&rsquo;s record)', st='solved', stt='key from adjacent plaintext',
+         title='A Hebrew&ndash;English lexicon in a private alphabet, Jerusalem Ms. Heb. 8&deg; 2550=28',
+         blurb='The National Library of Israel lists it as secret writing for Hebrew words. It is a Hebrew&ndash;English lexicon of the Bible with the English in invented signs, shortened from William Robertson&rsquo;s lexicon of the 1650s. 6,356 of 6,454 words read. No person has checked the reading.',
+         quote='&ldquo;some body I know not who&rdquo;',
+         rights='National Library of Israel, Ms. Heb. 8&deg; 2550=28 (images linked, not reproduced: the library points to its &ldquo;copying prohibited&rdquo; terms)'),
     dict(slug='vatgr308', footer_date='December 2026', label='George Merkourios, Vat. gr. 308', year='undated (volume of the 14th century)', y=1350.4, place='Unknown (Vatican Library)', st='partial', stt='key from ciphertext only, partial',
          title='The book of George Merkourios: a note in secret signs (Vat. gr. 308)',
          blurb='Three lines of invented signs close a Greek volume of commentaries on hymns. The catalogue of 1923 could not read them. The repeated signs give &ldquo;Book of George Merkourios&rdquo;; five signs in the names that follow stay open. No person has checked the reading.',
@@ -8386,3 +8391,4 @@ IMAGES['latin2335'] = ('latin2335_line.jpg', 'The coded line at the foot of f. 1
 IMAGES['coislin126'] = ('coislin126_signs.jpg', 'The prayer in invented signs, nine short lines', 'Biblioth&egrave;que nationale de France, Coislin 126 f. 86r, via Gallica')
 IMAGES['supplgrec223'] = ('supplgrec223_lead.jpg', 'The first riddle, lines 1 and 2, left part', 'Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 223 f. I, via Gallica')
 IMAGES['supplgrec636'] = ('supplgrec636_fox.jpg', 'The remedy on f. 137r, with the animals in cipher', 'Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 636 f. 137r, via Gallica')
+IMAGES['nliheb2550'] = None

@@ -1,8 +1,9 @@
 # NLI Ms. Heb. 8° 2550=28: the lexicon, leaves 4r to 37r, as read
 
 Read from the scans on 26 Dec 2026 by Claude (Anthropic). Hebrew headword, then its English gloss. The letters exactly as the
-signs give them are in the `signs` column of `lexicon.tsv`; this is the same text with modern spelling, which is the only change
-not marked (iudge > judge, staffe > staff, vertue > virtue). The point that stands for the article is written `a`.
+signs give them are in the `signs` column of `lexicon.tsv`; this is the same text with modern spelling. Old
+spellings (iudge > judge, staffe > staff, vertue > virtue) and small misspellings (sacret > secret, tre > tree) are changed
+without a mark. The point that stands for the article is written `a`.
 
 - `[word]` a word whose letters the writer got wrong or left out, corrected here; `[?word]` a probable reading; `[...]` a word not read.
 - A word ending in a point (`fornic.`) is abbreviated in the manuscript. `.` alone is a point that is not the article.
@@ -203,7 +204,7 @@ not marked (iudge > judge, staffe > staff, vertue > virtue). The point that stan
 3. בדא — lied an astrologer  
 4. בדד — solitary  
 5. בדל — [separated] himself a particle divided [?time]  
-6. בדלח — a precious stone the same of a tree  
+6. בדלח — a precious stone the name of a tree  
 7. בדק — searched out made a breach clave asunder  
 8. בדר — dispersed abroad  
 9. בהו — void empty  

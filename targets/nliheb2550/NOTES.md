@@ -54,7 +54,7 @@ openings were photographed twice (FL79716135/136, 139/140, 143/144), and FL79716
    renderings; writing those English words under the signs gave one consistent letter for each sign. The key therefore
    comes from plain text in the same volume.
 2. (5 Dec) The alphabet was extended on leaves 4 to 7.
-3. (26 Dec) Twenty-five sign shapes and their letters were written down and fixed (`verification/key_v1.tsv`). Four page
+3. (26 Dec) Twenty-seven sign shapes and their letters (23 different values) were written down and fixed (`verification/key_v1.tsv`). Four page
    sides were drawn at random from the 60 sides of images 129 to 160 and transcribed as shapes only, by two agents that
    were given no letter values, no language and no headwords. The test was frozen and pushed before it was measured.
 4. (26 Dec) All 69 pages were read from enlarged line images by eight agents (Claude), each given the alphabet and a list
@@ -64,9 +64,11 @@ openings were photographed twice (FL79716135/136, 139/140, 143/144), and FL79716
    words. Ten marks of doubt were removed where the signs already spelled the word Robertson has; where the signs do not
    spell it, the word stays marked and counts as a hole. The `note` column quotes Robertson in each case.
 6. (26 Dec) A last comparison looked for words read with confidence that neither Robertson nor the King James Bible
-   supports. About 450 lines had one; the list was read through and 23 lines were compared with the image again. Three
+   supports. About 450 lines had one; the list was read through and 23 lines were compared with the image again. Four
    words were wrong and are corrected, each on the signs: פלה "a feigned name" (read "same"), שוב "rested" (read
-   "renewed"), שבח "silent" (read "talent"). The first two were found by the frozen
+   "renewed"), שבח "silent" (read "talent"), בדלח "the name of a tree" (read "same";
+   found by the claims reviewer). A search for every word that one swapped sign would turn into a word of Robertson's
+   entry then found no other. The first two were found by the frozen
    key on the blind pages. So a few such slips between near-equal strokes (s and t, a and i, n and m) must be expected
    among the words that no outside text supports.
 
@@ -78,9 +80,18 @@ openings were photographed twice (FL79716135/136, 139/140, 143/144), and FL79716
 | The same four pages: words of four or more letters straight from the frozen key, found in Robertson's entry for that line | 197 of 312, 63% | 0.4% on average, 1.9% at best, for 20 shifted entries |
 | The same four pages: frozen key against the letters of the page readers | 96.9% of letters, 360 of 432 words identical | |
 | Glosses against the King James renderings of their own headword | 73.5% of 2,250 lines share a word | best of 200 shuffles 2.4% |
-| Glosses against Robertson's entries aligned in order | 3,909 of 4,761 words, 82.1% | 0.8% against the seventh entry on |
+| Glosses against Robertson's entries aligned in order | 3,910 of 4,761 words, 82.1%, on the 2,032 lines that could be aligned | 0.8% against the seventh entry on |
 | Headwords of the lexicon found in the index of leaves 1 to 3, read separately | 2,176 of 2,341 lines, 93.0% | |
 | `docs/_validate.py` on the four blind pages | pass | |
+
+The page readers had the list of King James renderings before them for the first half of the alphabet (Method 4), so the
+fourth row is not independent of the reading. Robertson was found after it, and was then used for the corrections in
+Method 5 and 6. A match in the Robertson row means the same first five letters.
+
+**How slips are counted.** 39 words are bracketed because a letter is wrong or missing and the word is not what the signs
+spell; they count as not read. Other odd spellings (miditated, blisphamed, sacret, filicity, tthe, tre, highlinder) are
+counted as read and given in modern spelling in `reading.md` without a mark; the line between an old spelling and a slip
+is a judgement. The `signs` column always has the letters as written.
 
 The alignment used in the second row was made from the page readers' text, so that row tests the key, not the
 alignment. The page readers, the shape transcribers and the author of the key are all the same model, Claude. **No
@@ -99,8 +110,8 @@ was not seen** (the Internet Archive has Robertson's *First Gate*, 1654, a gramm
 no copy of the *Second Gate* was found there), so it is not known which edition the writer used.
 
 - Entries run in the same order with the same senses, often the odd ones: גלב "a barber, or a chirurgeon" (manuscript
-  "a barber a surgeon"); גלה "exile ... looking-glasses" ("exile a looking glass"); גזז "mown grass"; הרר "mountaineer, or
-  highlander" ("highlander"); דוכיפת "a lapwing, or woodcock"; אשר "a wall, a myrrh tree"; יבל "a ram; also the year of
+  "a barber a surgeon"); גלה "exile ... looking-glasses" ("exile a looking glass"); גזז "mown grass"; הר "mountaineer, or
+  highlander" ("highlander"); דכף "a lapwing, or woodcock" ("a lapwing a cuckoo a bittern"); אשר "a wall, a myrrh tree"; יבל "a ram; also the year of
   jubilee"; אבן "stools for women's travail, and potter's wheels" ("a potters wheel stools").
 - Measured on word order: the longest run of gloss words that appear in the same order is about 1,800 in Robertson 1814,
   908 in Pike 1811 and 693 in the dictionary at the end of Udall's *Key of the Holy Tongue* (1593); shuffled glosses give
@@ -112,7 +123,7 @@ no copy of the *Second Gate* was found there), so it is not known which edition 
 **This replaces the finding of 5 Dec 2026** that Samuel Pike's *Compendious Hebrew Lexicon* (1766) was the model. Pike has
 many of the same roots in the same order, as any root lexicon does, but fits half as well.
 
-**Spelling and date.** The glosses use older spelling throughout: iudge, ioy, vertue, staffe, musick, panick, rubie,
+**Spelling and date.** The glosses use older spelling throughout: iudge, ioy, vertue, staffe, musickal, panick, rubie,
 dromedarie, murtherer. The alphabet has no separate j and does not separate u from v. This could come from the printed
 model or from the writer. The library dates the manuscript to the 19th century; nothing here tests that date, and the
 question is open.
@@ -123,7 +134,7 @@ question is open.
   entry taken for חרול "nettle" is חדל "to desist"; יאת is "to acquiesce", not "to appertain". "The almug tree" (not "a")
   and "offering" stand. The alphabet itself held, because leaves 4 to 7 fixed it independently.
 - The **point is the article "a"**, not a divider between senses. Of 1,602 points followed by a word, about ten stand
-  before a vowel, while "an" is written out 152 times before a vowel or h; "the . trunk of . tree", "set in . row"; and it
+  before a vowel, while "an" is written out 152 times before a vowel or h; "the . trunk of . tre", "set in . row"; and it
   serves inside words (". gate" agate, ". bundence" abundance). It is read as "a" 1,605 times and left as a point 15 times,
   where the article makes no sense.
 - a and i **are** separate signs: a short dash and a longer one.
@@ -153,7 +164,7 @@ question is open.
 - צהר, 28v 5, "chimest" - read: [?chemist]; checked: image, decode; no support in Robertson
 - רנב, 32r 19, "starr" - read: [?star]; checked: image, decode; no link with the headword found
 - חרס, 14v 21, "otion" - read: [...]; checked: image, decode; letters clear, no word found
-- the other words marked [?...] or [...] - read: as marked; checked: image; each has its reason in the `note` column of `lexicon.tsv`
+- the other words marked [?...] or [...] - read: as marked; checked: image, decode (the `signs` column is the letter-by-letter decode); each has its reason in the `note` column of `lexicon.tsv`
 - 39 words with a letter wrong or left out by the writer - read: corrected in [ ]; checked: image, decode; the letters as written stay in the `signs` column
 
 ## Remaining gaps
@@ -170,7 +181,7 @@ not counted as words.
 - [x] siblings: one volume, no companion named in the NLI record; none found
 - [x] clear-pages: the headwords and the index on leaves 1 to 3 are the clear text; both transcribed in full
 - [x] known-keys: web search for the alphabet as a published shorthand, nothing found; no key of the same hand known
-- [x] print: Robertson's lexicon found as the model and every line aligned with it; the library's 1960 acquisitions list not opened
+- [x] print: Robertson's lexicon found as the model and the lines aligned with it (312 of 2,344 found no match); the library's 1960 acquisitions list not opened
 - [x] key-rebuild: q, z, x and the joined forms added from the full reading; a and i separated
 - [x] retry: every doubtful line compared again with Robertson's entry on 26 Dec 2026; ten doubts settled
 

@@ -2,7 +2,7 @@
 
 One sign for each English letter, written left to right, words separated. `key.tsv` has the same values against the shape
 codes used in the blind transcription (`verification/shapes/`). The frozen version that was tested is
-`verification/key_v1.tsv`; it has 25 of the shapes below and was not changed afterwards.
+`verification/key_v1.tsv`; it has 27 shapes (23 values) and was not changed afterwards.
 
 | Letter | Sign | Notes |
 |---|---|---|
@@ -36,7 +36,7 @@ Other signs:
 
 | Sign | Value | Evidence |
 |---|---|---|
-| point | the article **a** before a consonant | "the . trunk of . tree", "set in . row"; also inside words: ". gate" agate, ". bundence" abundance, ".way" away |
+| point | the article **a** before a consonant | "the . trunk of . tre", "set in . row"; also inside words: ". gate" agate, ". bundence" abundance, ".way" away |
 | tall hook with a curl | of | |
 | 6-shape alone | a | early leaves only |
 | V | rn; at a word end rs, rt or ts | corn; fetters |

@@ -19,7 +19,7 @@
     "source": "The Hebrew headword of each line stands in clear in the margin column; the cipher is its English gloss."
    },
    "length": {
-    "tokens": 35526,
+    "tokens": 35525,
     "unit": "letters",
     "measured": true,
     "file": "signs.txt"
@@ -56,7 +56,7 @@
   "word_division": "kept",
   "doubled_letters": "written twice",
   "sibling_key": "unknown",
-  "notes": "24 letter values: i serves for j, one sign for u and v, x written with the sign of ch. a and i are a short and a longer dash. The 28 symbols are the shapes in key.tsv. Leaves 1-3 are a clear index of the headwords, not a cipher."
+  "notes": "24 letter values: i serves for j, one sign for u and v, x written with the sign of ch. a and i are a short and a longer dash. The 28 symbols are the 27 shapes and the point found on the four pages transcribed as shapes; key.tsv has a few rare ones more. Leaves 1-3 are a clear index of the headwords, not a cipher."
  },
  "conditions": {
   "prior_solution": {
@@ -221,7 +221,7 @@
     "key-structure hypothesis",
     "manual reconstruction"
    ],
-   "what": "a and i separated on full-size images: a short dash and a longer one. 25 shapes and their letters fixed in verification/key_v1.tsv.",
+   "what": "a and i separated on full-size images: a short dash and a longer one. 27 shapes and their letters fixed in verification/key_v1.tsv.",
    "result": "worked"
   },
   {
@@ -281,9 +281,9 @@
    "what": "The point read as the article a, from Robertson's wording and its place before consonants. Doubtful lines compared again with Robertson: ten marks of doubt removed.",
    "result": "worked"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2285 tokens, 28 types, en-1640s order 4: reading -2.457 per letter; random keys -6.96 (z 8.6); key annealed onto shuffled ciphertext best -4.536 (mean -4.612, z 52.2); annealer on the real text -2.457. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2286 tokens, 28 types, en-1640s order 4: reading -2.458 per letter; random keys -6.961 (z 8.6); key annealed onto shuffled ciphertext best -4.6 (mean -4.63, z 113.1); annealer on the real text -2.458. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-26", "model": "en-1640s", "file": "validation.tsv", "tokens": 2285, "types": 28, "tokens_per_type": 81.61, "score": -2.457, "nulls": {"random keys": {"n": 200, "mean": -6.96, "sd": 0.524, "max": -5.582, "z": 8.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.612, "sd": 0.041, "max": -4.536, "z": 52.2, "p": 0.1429}}, "power": -2.457, "verdict": "pass", "notes": "claimed per-occurrence score -2.412; polyphony 0.019; 29 unread tokens left out; annealer on the real text from random keys reached -2.457"}, 
+ "outcome": {"validation": {"date": "2026-12-26", "model": "en-1640s", "file": "validation.tsv", "tokens": 2286, "types": 28, "tokens_per_type": 81.64, "score": -2.458, "nulls": {"random keys": {"n": 200, "mean": -6.961, "sd": 0.523, "max": -5.585, "z": 8.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.63, "sd": 0.019, "max": -4.6, "z": 113.1, "p": 0.1429}}, "power": -2.458, "verdict": "pass", "notes": "claimed per-occurrence score -2.412; polyphony 0.02; 28 unread tokens left out; annealer on the real text from random keys reached -2.458"}, 
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The sign values were fixed from the Hebrew headwords that stand in clear beside each gloss, through their King James renderings.",
   "contribution": [
