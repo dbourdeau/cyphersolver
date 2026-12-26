@@ -1,11 +1,11 @@
 # moctezuma1844: journal of the whaleship Moctezuma of New Bedford, 1844-1847, and a second voyage 1847-1848, private passages in the keeper's digit code
 
-Status: read. 298 coded passages, 4,394 cipher words: 4,218 exactly what the key gives, 152 with a marked emendation, 22 left unread (`docs/_replay.py`). Read share 0.959 (`research/reading_audit/v10_relabel.py`). Read with the keeper's own key, on a slip in the volume.
+Status: read in part. 299 coded passages, 4,394 cipher words (plain words among them included): 4,219 exactly what the key gives, 151 with a marked emendation, 22 left unread (`docs/_replay.py`). Over the 3,116 words that hold at least one code digit, 170 are marked or unread: read share 0.945, just under the 0.95 for "read". Read with a later reader's key, on a slip in the volume. Second sign-by-sign pass against the scans done 26 Dec 2026 (see How it was read).
 Catalogue: none. Found by the whaling-logbooks sweep (`research/sweep_2026-12-24_whaling_logbooks/`, issue #3727, PR #3732).
 
 ## The journal
 
-Providence Public Library, Nicholson Whaling Collection: *Journal of the Moctezuma (Ship), out of New Bedford, Mass., mastered by William E. Tower ... on a whaling voyage, 1844 Jul 10-1847 Jan 9* (agent West & Paine; AOWV AV09937; Sherman #3284). Digitised on the Internet Archive as [journalofmoctezu1844moct](https://archive.org/details/journalofmoctezu1844moct) (160 images). The record notes "on yellow slip, translation key to the personal code used in log".
+New Bedford Free Public Library (archive.org collection newbedfordfreemaritimelogbooksandjournals): *Journal of the Moctezuma (Ship), out of New Bedford, Mass., mastered by William E. Tower ... on a whaling voyage, 1844 Jul 10-1847 Jan 9* (agent West & Paine; AOWV AV09937; Sherman #3284). Digitised on the Internet Archive as [journalofmoctezu1844moct](https://archive.org/details/journalofmoctezu1844moct) (160 images). The record notes "on yellow slip, translation key to the personal code used in log". The slip is in a later hand: "Translation key to code (personal) used in journal of ship Moctezuma by Moses G. [Tucker] 1844-47", then the table and the examples "lonesome" and "some". So someone had worked the code out before us; no reading of the passages from that work is known.
 
 The voyage went round the world: Cape Verde, Tristan da Cunha, St Paul's, the Northwest and Kamchatka grounds, Honolulu, New Zealand, Cape Horn, the Falklands, home in April 1847. The keeper wrote a plain daily log and dropped into code for what he did not want his shipmates to read, from a single word (*lonesome*, *lazy*, *Holy*) to whole pages. Leaves 0143-0157 hold a short second voyage in the same hand (Oct 1847 - Jan 1848; ship not named).
 
@@ -17,7 +17,7 @@ The library's record is not consistent: its title says "kept by Moses G. Tucker"
 - He is not the first mate: he records "the mate considered himself abused ... by me" (m0085a) and that "the mate" told him off (m0133d); in 1844 he "took the second mate's watch" (m0014z).
 - His grandmother was a Howland (m0015b). In the second voyage he writes "Sarah J. Howland ; Sarah J. Tucker" beside his navigation (m0153b), and speaks of "my little wife" and "my little girl" and her miniature, which fits a Tucker newly married to a Sarah J. Howland.
 
-- Moses G. Tucker's own later journal, as master of the Petrel and the Isabella 1853-63 (same collection, archive.org [journalofisabell00isab](https://archive.org/details/journalofisabell00isab)), is in a hand that looks the same (letter forms, the log formula "fine wind ... Middle part fine, Latter do"), and on 6 Feb 1854 he writes "home sweet girl dear wife". Compared by eye on a few pages only; no code was seen on them.
+- Moses G. Tucker's own later journal, as master of the Petrel and the Isabella 1853-63 (Providence Public Library, archive.org [journalofisabell00isab](https://archive.org/details/journalofisabell00isab)), is in a hand that looks the same (letter forms, the log formula "fine wind ... Middle part fine, Latter do"), and on 6 Feb 1854 he writes "home sweet girl dear wife". Compared by eye on a few pages only; no code was seen on them.
 
 This points to Moses G. Tucker, born 8 Sep 1820, as the keeper; Bartholomew West's name in the record looks like a slip (West & Paine were the agents). Crew lists and a marriage record would confirm it; not checked here.
 
@@ -27,7 +27,7 @@ The code holds the private side of the voyage. Homesickness runs through it: lon
 
 ## The code
 
-The keeper's key, on the yellow slip at leaf 0008:
+A later reader's key, on the yellow slip at leaf 0008 (not in the keeper's hand):
 
 | a | e | i | o | u | l | m | n | r |
 |---|---|---|---|---|---|---|---|---|
@@ -37,8 +37,9 @@ Every other letter is written as itself; words are spaced as in plain writing. H
 
 ## How it was read
 
-1. All 160 leaves were screened; every coded passage on leaves 0013-0157 was located (298 passages, labelled m<leaf><letter> in the order they stand on the leaf).
-2. Each passage was copied sign by sign from the jp2 masters at full resolution by Anthropic Claude. One reader, not blind. No check by a person yet. A first draft rebuilt from a reading was discarded and replaced by this copy, so that the transcription is what is on the page.
+1. All 160 leaves were screened; every coded passage on leaves 0013-0157 was located (298 passages in the first pass, 299 after the second, labelled m<leaf><letter> in the order they stand on the leaf).
+2. Each passage was copied sign by sign from the jp2 masters at full resolution by Anthropic Claude. One reader, not blind. A first draft rebuilt from a reading was discarded and replaced by this copy, so that the transcription is what is on the page.
+   Second pass (26 Dec 2026, after review): every coded leaf was compared again with the scan, line by line, with the copy but not the reading in view. 43 changes, among them the five the maintainers found (m0122a S58d1y wh1638g, W1sh38g; m0122b Why 3s 718; m0022a th1t 3s 1s w266; m0022b thus 28ds); others: m0094a 9263945s f226 (religious feel[ings], not peace), m0129c 4f p92v345s 7483t348s (previous monitions), m0026d c49ps2, m0043b h1d, m0025c 486y, plain words that are coded (th2, d1y, tw4, y219, 4f), numbers restored (=1000, =2, =75), and one new coded word, m0014e bl4cks.
 3. The key was applied word by word (`replay.py`); its output is `decryption.txt`. `reading.md` normalises it: slips of the pen are emended in brackets, unread groups are `[..]`.
 
 ## Transcription doubts
@@ -118,10 +119,10 @@ Every other letter is written as itself; words are spaced as in plain writing. H
 - m0131a (leaf 0131, Tue 9th Feb 1847) - read: word read with doubt: W boat almost not got [fast?] ... ship drove the whale off; checked: image, decode.
 - m0134b (leaf 0134, Mon 8th) - read: word read with doubt: Thoughts of what I should do when I get home. What strange thoughts of apostasy cross my mind. Renewed resolut; checked: image, decode.
 - m0138b (leaf 0138, Sun 4th end) - read: names as written; checked: image, decode.
-- m0147b (leaf 0147, Mon 8th Nov 1847) - read: first word written 844k2d, n for l; checked: image, decode.
+- m0147b (leaf 0147, Mon 8th Nov 1847) - read: first word 644k2d (looked); the first pass had 844k2d; checked: image, decode.
 - m0153c (leaf 0153, Thu 16th Dec 1847) - read: last word partly struck; checked: image, decode.
 
-- m0026d (leaf 0026, Fri 27th Sep 1844) - read: c499s2 = corpse; the sense is clear ("dreamed that I was married and that I saw my wife a corpse") but the middle signs are crowded; a person checking the image could not tell; checked: image, decode.
+- m0026d (leaf 0026, Fri 27th Sep 1844) - read: c49ps2 = corpse (second pass: the fourth sign is a plain p, so no emendation); a person checking the image earlier could not tell; checked: image, decode.
 
 ## Human check
 
@@ -129,7 +130,19 @@ On 25 Dec 2026 William L. L. Williams V looked at four words on the page images 
 
 ## Remaining gaps
 
-22 cipher words are left unread rather than guessed: m0014d s4s8 22 p; m0020c 1 s41d; m0020g c41826 th2 t944ps; m0025c 186y (and f491st, part of the same hole); m0029x f442 p1w; m0029b 18 h564 b569; m0041c 1862s; m0042a d9c939g; m0118c b4k2 w332; m0127b f45d, 92q5395t, b4983g; m0133d h2v2. Most are at a cut edge, under a whale stamp, or written over. The keeper's identity (above) needs the crew list.
+- 22 cipher words left unread rather than guessed (m0014d s4s8 22 p; m0020c 1 s41d; m0020g c41826 th2 t944ps; m0025c 186y (and f491st, part of the same hole); m0029x f442 p1w; m0029b 18 h564 b569; m0041c 1862s; m0042a d9c939g; m0118c b4k2 w332; m0127b f45d, 92q5395t, b4983g; m0133d h2v2) - blocker: illegible; most are at a cut edge, under a whale stamp or written over, and no better image exists.
+- 149 marked emendations in coded words (with 21 unread coded words, 170 of the 3,116 coded words) - blocker: illegible; they are the keeper's own slips (dropped or doubled letters, n for l, 5 for 8), confirmed in the second pass; no other copy exists to check them against.
+
+The keeper's identity (above) needs the crew list.
+
+## Escalation
+
+- [x] siblings: Moses G. Tucker's later journal (Isabella/Petrel 1853-63) opened; no code seen on the pages compared.
+- [x] clear-pages: all 160 leaves screened; no plain copy of any coded passage.
+- [x] known-keys: the key slip at leaf 0008 is used.
+- [n/a] print: no edition or study of the journal found.
+- [n/a] key-rebuild: the key is complete and reads every passage; the holes are slips of the pen and damaged words, not unknown signs.
+- [x] retry: second sign-by-sign pass against the scans (26 Dec 2026); the remaining marks are the keeper's own slips.
 
 ## Statistical validation
 

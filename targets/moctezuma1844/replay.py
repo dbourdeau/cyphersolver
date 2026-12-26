@@ -1,4 +1,4 @@
-"""Replay for docs/_replay.py: key.tsv (digits 1-9 for nine letters, from the keeper's slip at leaf 0008) on
+"""Replay for docs/_replay.py: key.tsv (digits 1-9 for nine letters, from a later reader's slip at leaf 0008) on
 transcription.txt against reading.md. The code keeps word division. Letters that are not in the key are written as
 themselves, so a plain letter of the transcription is its own value. A number the keeper wrote as a number in a
 coded run (a date, a count, '2 years') is written with a leading = and is one plain unit: its value is its letters."""

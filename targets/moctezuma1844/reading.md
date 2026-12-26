@@ -1,6 +1,6 @@
 # Reading: moctezuma1844
 
-English, as the key gives it. Letters in [ ] are emendations of the key's output (a slip of the keeper's pen, a sign misread, or a letter supplied); every other letter is the key's output. Punctuation and capitals are editorial. Dates and context are in NOTES.md and code_lines.tsv.
+English, as the key gives it. Letters in [ ] are emendations of the key's output (a slip of the keeper's pen, a sign misread, or a letter supplied); every other letter is the key's output. Punctuation and capitals are editorial. Dates and context are in NOTES.md.
 
 ## m0013a
 **lessons on [heaving] up close ly [anothers] l[a]st**
@@ -21,13 +21,16 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **indications of [great] knowledge**
 
 ## m0014b
-**ot 10 smoked my first cigar commenced [arming] ship**
+**at 10 smoked my first cigar commenced [arming] ship**
 
 ## m0014c
 **mr w says he is a coon for a sperm whale**
 
 ## m0014d
 **took a mast head for the first time got [..] [..] [..]**
+
+## m0014e
+**blocks**
 
 ## m0015x
 **took a mast head the first chance that i have had to think of home**
@@ -111,10 +114,10 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **thoughts tomorrow is the 8th of sept 44 from the 8th of sept 1820 will make me 24 years old**
 
 ## m0022a
-**the first that i ever saw but who stands next on the list perhaps i a remark by capt tower that ii as well as i want to be lashed**
+**the first that i ever saw but who stands next on the list perhaps i a remark by capt tower that is as well as i want to be lashed**
 
 ## m0022b
-**thus ended twenty four years of a misspent life a life spent in sin and [rebellion] rebellion against the commandments of my god but i wish that i may have a [different] [heart] and never have a bag of sand lashed to my feet oh that my mind were at rest that i could be converted but i fear that it is to late**
+**thus [ended] twenty four years of a misspent life a life spent in sin and [rebellion] rebellion against the commandments of my god but i wish that i may have a [different] [heart] and never have a bag of sand lashed to my feet oh that my mind were at rest that i could be converted but i fear that it is to late**
 
 ## m0023a
 **all hands for the first set a table in**
@@ -141,7 +144,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **lonesome**
 
 ## m0025c
-**boat steerer[s] grumbling about their grub [sorry] [..] [..] breeds discontent an[d] dissatisfaction only**
+**boat steerer[s] grumbling about their grub [sorry] [..] only breeds discontent an[d] dissatisfaction only**
 
 ## m0025d
 **sent word to mr k that i saw his wife before we sailed that she was very well**
@@ -159,7 +162,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **thoughts of what i will do when i get home**
 
 ## m0026d
-**dreamed that i was married and that i saw my wife a cor[p]se also that i saw david hart and he i thought brought me a rin[g] from s s**
+**dreamed that i was married and that i saw my wife a corpse also that i saw david hart and he i thought brought me a rin[g] from s s**
 
 ## m0027a
 **lessons on whaling very good homesick lame lazy**
@@ -285,7 +288,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **w b struck 1/2 past twelve**
 
 ## m0043b
-**was very much [worried] for fear that i ld got sto[v]e but i had an invisible life preserver**
+**was very much [worried] for fear that i had got sto[v]e but i had an invisible life preserver**
 
 ## m0043c
 **every in good humour to day and very much pleased to think that we got the whales**
@@ -453,7 +456,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **read my letters and overhauled my presents from miss r h s and h looked at ruths minature**
 
 ## m0077a
-**o for the company of the pious**
+**for the company of the pious**
 
 ## m0078a
 **every one discontented strange**
@@ -513,7 +516,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **stormy and dull for one kind and s[y]mpathising friend**
 
 ## m0094a
-**i here record the death to [all] my [religious] peace**
+**i here record the death to [all] my [religious] [feelings]**
 
 ## m0097a
 **read hellens and henriettas note[s]**
@@ -555,7 +558,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **o a sabbath at sea**
 
 ## m0105a
-**if we are prospered to get bbls more i here dedicate one dollar for every one hundred to be paid in part one half to the bible society the other to the american seamens friends society**
+**if we are prospered to get 1000 bbls more i here dedicate one dollar for every one hundred to be paid in part one half to the bible society the other to the american seamens friends society**
 
 ## m0106a
 **read hellens and henriettas note[s] washed [off]**
@@ -636,7 +639,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **got entangled in a foolish argument to day and bet a blue jacket used great vehemence since that i have got involved in it i am going to carry it to its greatest extent for proof a man told me to day that i would not be convinced by all the world come against me that i would not admit of myself [being] in the wrong or yield to all the arguments however positive the proof**
 
 ## m0120a
-**sold pairs of stockings cts per pair**
+**sold 2 pairs of stockings 75 cts per pair**
 
 ## m0120b
 **sunday whaling i am sick of**
@@ -651,7 +654,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **without any accident**
 
 ## m0121b
-**another a[r]gument to day about a water laid rope**
+**another [argument] to day about a water laid rope**
 
 ## m0121c
 **have been engaged in frivolous arguments**
@@ -660,10 +663,10 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **every body wants to leave**
 
 ## m0122a
-**sunday whiskey whiskey**
+**sunday whaling washing**
 
 ## m0122b
-**why ii man so opposed to revelation**
+**why is man so opposed to revelation**
 
 ## m0123a
 **thus are we consuming our time in idleness unable to do any thing through stress of weather yet our capt obstinately refuses to leave how often i am grieved by the filthy and disgusting conversation of those [around] it is strange that a man will be so foolish after he has arrived to the years of understanding**
@@ -747,7 +750,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **oh what crimes are lurking in this hideous sinful heart of [man]**
 
 ## m0129c
-**this week there has been one of spiritual desertion i believe the cause of it to be [unnecessary] self indulgence at table my mind has been very inactive went on board of a ship the other day a gossiping i have been admonished by that faithful monitor within several times but regardless of its admonitions i went oh how often my heart bled to hear such horrid blasphemies as i heard one of the gentlemen visited me the next day when i carefully checked him**
+**this week there has been one of spiritual desertion i believe the cause of it to be [unnecessary] self indulgence at table my mind has been very inactive went on board of a ship the other day a gossiping i have been admonished by that faithful monitor within several times but regardless of previous monitions i went oh how often my heart bled to hear such horrid blasphemies as i heard one of the gentlemen visited me the next day when i carefully checked him**
 
 ## m0129d
 **what does a man wis[h] to live for after he has given up the world desires no pleasure from any thing in it stands in constant fear of doing something wrong going around mourning crying i should wis[h] to die such was the conversation to night at table**
@@ -756,7 +759,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **blowing strong in trying to wear ship**
 
 ## m0130a
-**i i to have become one of those glo[o]my superstitious bigoted [beings] one of those excessive unsocial fanatics who seclude themselves from all society one of those [mourning] hypocrites that call themselves reli[g]ious one of those dull distrustful creatures who live in constant fear of doing or saying something for which they shall be sorry so people think**
+**i to have become one of those glo[o]my superstitious bigoted [beings] one of those excessive unsocial fanatics who seclude themselves from all society one of those [mourning] hypocrites that call themselves reli[g]ious one of those dull distrustful creatures who live in constant fear of doing or saying something for which they shall be sorry so people think**
 
 ## m0130b
 **may i never more doubt thy providence nor murmur at thy dispensations**
@@ -774,7 +777,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **plenty to do aloft you do the other side**
 
 ## m0133a
-**my old enemy the sick headache**
+**my old enemy of the sick headache**
 
 ## m0133b
 **o what sluggishness cold formality**
@@ -798,7 +801,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **have felt some slight pulsations of revival returning life cooling refreshing showers**
 
 ## m0135a
-**fancy is busy in painting scenes whispering hopes of happiness of bein[g] home with those i love what would i not give for the companion ship of one my mind is often engaged with the warm kindly greetings salutations of friends**
+**fancy is busy in painting scenes whispering hopes of happiness of [being] home with those i love what would i not give for the companion ship of one my mind is often engaged with the warm kindly greetings salutations of friends**
 
 ## m0135b
 **anger thou art a tyrant**
@@ -813,7 +816,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **i have thought several times that if i get home on a sunday of going to the house of god there among his professed followers to return thanks to him for his mercies to us**
 
 ## m0137x
-**just so with every thing**
+**every thing**
 
 ## m0137a
 **how often does a man enflame the vile passions lusts of his heart by unw[a]tched thought**
@@ -849,7 +852,7 @@ English, as the key gives it. Letters in [ ] are emendations of the key's output
 **thoughts of home friends of my own bosom friend**
 
 ## m0147b
-**[l]ooked at my little wifes miniture**
+**looked at my little wifes miniture**
 
 ## m0149a
 **looked at my little girls miniture looked at my little girls miniture ate some of her cake sweet little girl looked at my little girls miniture lonesome**
