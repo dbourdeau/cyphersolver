@@ -35,6 +35,22 @@ L06 clear: both readers wrote "sia vecchio di quella"; "verso" is my reading and
 ## Earlier readings
 None found. No decipherment on the leaf, between the lines or on ff. 111v-113r. Searched: the catalogue, targets, open pull requests and issues (shelfmark and names); the web (shelfmark; the duchess, 1517, cifra; Zenodo by web search). A. Mercati, "Lettere di Elisabetta e di Leonora Gonzaga a Francesco Maria della Rovere (dicembre 1521-aprile 1522)", *Atti e Memorie della R. Accademia Virgiliana* n.s. XXVI (1943), edits other letters of the same household (Archivio Apostolico Vaticano, Arm. LX t. 12, ff. 129-168), several in a cipher deciphered between the lines; his plate (letter XI) shows a different sign set (6, 7, pi, g). Not checked: A. Luzio and R. Renier, *Mantova e Urbino* (1893); the Archivio Gonzaga at Mantua.
 
+## Transcription doubts
+Line and word numbers as in `transcription.txt`. "Image" = what the enlarged full-size image allows (two blind readers and the independent check); "decode" = what the key gives. Settled places were decided on the image before decoding; none was changed to fit the sense (`verification/CONTEXT_IMAGE.tsv`, frozen first).
+- L01 w1 - read: cipher B G 4 M d (reader A took it for clear "Ill.mo"; reader B and the independent check: cipher); checked: image, independent check; B occurs only here, so "frate" is by context only and not counted.
+- L01 w7 (z o q M l) - read: one free minim + a joined pair, written M (both readers saw the join); checked: image; a convention, decode "dicto".
+- L01 w6 (f 4) - read: phi; checked: image (both readers); occurs only here, "ha" by context only, not counted.
+- L02 w4 (M d W) - read: d (reader A: d or o, ascender light); checked: image; decode "ten" (with o: "tin").
+- L03 w1 (M 4 G d) - read: 4 and G (readers queried T for each); checked: image; decode "tare".
+- L07 w1 - read: d (reader B: faint ascender); checked: image; decode "remectendose".
+- L07 last sign - read: open, i (reader A) or lambda (reader B), the rest in the binding; checked: image; "Catolic[o]" by context only, not counted.
+- L08 w2 first sign - read: L (o without a joining stroke, curl at top left); checked: image, independent check; decode "lui".
+- L08 w4 and w7, sign c - read: c (closed 9); checked: image; decode "pucto", "quanto".
+- L08 w6 (M 4 W l) - read: as written, no sign missing (both readers); checked: image; "tano" for tanto, a writer's slip, not counted.
+- L09 between w1 and w2 - read: two signs struck through (epsilon and S, 4 or T); checked: image (both readers); left out as the writer's correction.
+- L10 last sign - read: small x (reader A: or a mirrored lambda); checked: image; both values give o, decode "inimico".
+- o with and without a joining stroke, large and small x - read: different signs (seven unjoined o's in the same places in both readers; two x shapes); checked: image, independent check.
+
 ## Remaining gaps
 - "tano" (L08) - blocker: writer's slip; no source can add the missing letter unless a clear copy survives (Archivio Gonzaga, Mantua, not online).
 - "Catolic[o]" (L07) - blocker: needs-physical-access; the end of the word is in the binding.
