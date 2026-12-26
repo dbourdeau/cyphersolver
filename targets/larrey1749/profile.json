@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "target": "larrey1749",
+ "title": "States General to Marselis and De Larrey, Paris, 6 October 1749: a tax of 100 guilders a cask on French wine held in reserve, in a numbered code; key rebuilt from the clear copy in the secret register",
+ "documents": [
+  {
+   "id": "larrey-1749oct",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4410, scans 28-29",
+   "date": "6 Oct 1749",
+   "year": 1749,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Paris",
+   "places": {
+    "from": "The Hague",
+    "to": "Paris"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, secret register of the States General, 1.01.02 inv. 4705, scan 412 (clear_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 421,
+    "distinct": 284,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 5000 pixels wide",
+    "image_quality": "good",
+    "notes": "Three AI copies made apart, two from images 1100 pixels wide and one from images 5000 pixels wide; the six differences were settled on the large image. No person has checked the numbers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "Dutch code: numbers above 240 and all numbers with an acute, a circumflex or a bar above are words and phrases, in four series that follow the alphabet one after the other, with numerals, names and titles at the end of the bar series; numbers up to 240 without a mark are letters and the syllables en, de, eeren, with many numbers for one letter.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 284,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "titles",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "Words in alphabetical order, letters in no visible order."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The text stands in clear in the States General's own secret register (Nationaal Archief 1.01.02 inv. 4705, scan 412). DECODE and printed editions were not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work and supplied the images; AI agents read them, rebuilt the key and ran the test. No person has checked the numbers against the images.",
+  "tools": [
+   "decode.py",
+   "count.py",
+   "verification/score.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Brice Dudout, with Claude agents: 421 numbers copied three times apart, the third time from images 5000 pixels wide; six differences settled on the image. The clear copy copied twice apart.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "what": "Brice Dudout, with Claude agents: four Dutch keys of this repository (deswart1748, goslinga1730, keppel1728, deswart1745) tried unchanged: no sense.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Brice Dudout, with Claude agents: lines 28.01-28.20 set against the clear copy: 206 numbers with one value each, no contradiction.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Brice Dudout, with Claude agents: that table, hashed locally, applied once to lines 28.21-29.05: 60 of 145 numbers have a value, 144 of 152 letters right (0.947); best of 200 shuffled tables 0.614. The held-out clear text had been seen as a thumbnail. No outside time stamp.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Brice Dudout, with Claude agents: the table extended with the held-out lines (77 numbers) and corrected in 11 (wy-n-en, not wyn-e-n; so for soo).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The clear text of the whole passage stands in the secret register of the time; the key was rebuilt from it. No code book was found.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.987,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 230 of 233 cipher words given by key.tsv, which was made from this same text; not a measure of what the key reads elsewhere. Held-out words with only numbers known from the first lines: 32 of 97, 29 right.",
+  "codes_open": {
+   "open": 1,
+   "total": 284,
+   "tokens_open": 1
+  },
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "Held-out test of the first table: 144 of 152 letters right on the 60 numbers with a value, best of 200 shuffled tables 0.614; freeze local only. The four word series come out in alphabetical order, which was not used to build the key (one exception, 498).",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "clerks of the States General (clear copy in the secret register, inv. 4705)",
+    "date": "1749"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "Brice Dudout, with Claude agents: the ciphered resolution and its clear copy located"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "Brice Dudout, with Claude agents"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-26",
+    "note": "Brice Dudout, with Claude agents: the key rebuilt from the clear copy"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "673-, one place, between in and cas",
+    "blocker": "too-short",
+    "detail": "The clear copy has no word there; perhaps a null. Seen once."
+   },
+   {
+    "item": "gebrande (28.11) and prudentie (29.02), one letter missing in each",
+    "blocker": "too-short",
+    "detail": "The numbers are clear on the image; the clear copy gives the words."
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "key_frozen_before_test.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "larrey-1749oct",
+    "label": "States General to Marselis and De Larrey, 6 October 1749",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "contemporary": "clear_copy.txt",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.987,
+    "cipher_words": 233,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "If the French court does not give way, French wine and brandy will pay 100 guilders a cask; the Prince of Orange is to have the orders ready, and the envoys may use this only in the utmost necessity.",
+    "note": "Already in clear in the secret register of the time (inv. 4705). The key was made from that text."
+   }
+  ],
+  "notes": "No images are included; the scans are open on the site of the Nationaal Archief."
+ }
+}
