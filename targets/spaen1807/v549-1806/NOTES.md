@@ -1,5 +1,7 @@
 # A dispatch of Van Spaen in the 1806 volume (Nationaal Archief, 2.01.08 inv. 247, view 549)
 
+**Superseded the same day: see `n46/NOTES.md`.** With 5,000 px images, view 549 is the last page of N° 46 of 13 December 1806; the pasted slip is the last leaf of its period clear copy. The 900 px test below stands as recorded.
+
 Status: in progress. **Nothing is read.** Made by a Claude Sonnet 5.6 agent for Brice Dudout, 26 December 2026; no person has checked it.
 
 ## The page
