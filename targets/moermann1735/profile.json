@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "moermann1735",
- "title": "Bavarian drafts from Vienna, 1735 and early 1736 (BayHStA Gesandtschaft Wien 245, 246, 253): the large French code of the envoy Mörmann, key confirmed on words of the time and extended, four openings read in part",
+ "title": "Bavarian drafts from Vienna, 1735 and early 1736 (BayHStA Gesandtschaft Wien 245, 246, 253): the large French code of the envoy Mörmann, key confirmed on words of the time and extended, four drafts of November 1735 and two fragments read in part",
  "documents": [
   {
    "id": "wien245-image253",
@@ -72,10 +72,10 @@
    }
   },
   {
-   "id": "wien246-image045",
+   "id": "wien246-letter1",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 246, image 045 (one opening, fragment)",
-   "date": "about November 1735",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 246, images 042 to 048 left (whole letter)",
+   "date": "1735-11-09",
    "year": 1735,
    "country": "Bavaria",
    "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
@@ -92,24 +92,24 @@
     "partial": false
    },
    "length": {
-    "tokens": 83,
-    "distinct": 65,
+    "tokens": 619,
+    "distinct": 253,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription/wien246-image045.txt"
+    "file": "transcription/wien246-letter1.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "BayHStA image, 2000 pixels wide; not in this repository",
     "image_quality": "good",
-    "notes": "Two copies, the second by an agent without the key; same figures everywhere."
+    "notes": "Two copies, the second by an agent without the key; four differences, settled on the image before any decoding. Image 045 comes from the earlier copies."
    }
   },
   {
-   "id": "wien246-image057",
+   "id": "wien246-letter2",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 246, image 057 (one opening, fragment)",
-   "date": "about November 1735",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 246, image 048 right (whole short letter)",
+   "date": "1735-11-09",
    "year": 1735,
    "country": "Bavaria",
    "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
@@ -126,17 +126,85 @@
     "partial": false
    },
    "length": {
-    "tokens": 125,
-    "distinct": 82,
+    "tokens": 59,
+    "distinct": 46,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription/wien246-image057.txt"
+    "file": "transcription/wien246-letter2.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "BayHStA image, 2000 pixels wide; not in this repository",
     "image_quality": "good",
-    "notes": "Two copies, the second by an agent without the key; same figures everywhere."
+    "notes": "Two copies, the second by an agent without the key; four differences, settled on the image before any decoding."
+   }
+  },
+  {
+   "id": "wien246-letter3",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 246, images 053 right and 054 left (whole short letter with a postscript)",
+   "date": "1735-11-12",
+   "year": 1735,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 42,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien246-letter3.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies, the second by an agent without the key; four differences, settled on the image before any decoding."
+   }
+  },
+  {
+   "id": "wien246-letter4",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 246, images 055 right to 060 left (long postscript with its own postscript)",
+   "date": "1735-11-12",
+   "year": 1735,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 555,
+    "distinct": 234,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien246-letter4.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies, the second by an agent without the key; four differences, settled on the image before any decoding. Image 057 comes from the earlier copies."
    }
   },
   {
@@ -194,7 +262,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 285,
+   "entries": 402,
    "kinds": [
     "syllables",
     "common words",
@@ -207,7 +275,7 @@
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "notes": "entries counts the lines of key.tsv, among them the forms with strokes. Numbers of the second code, between the brackets of the writer, are counted among the numbers without a value."
+  "notes": "entries counts the lines of key.tsv, among them the forms with strokes. Numbers of the second code, between the brackets of the writer, are not in the key."
  },
  "conditions": {
   "prior_solution": {
@@ -227,12 +295,15 @@
    "verification/tools/epreuve1.py",
    "verification/tools/epreuve2.py",
    "verification/tools/epreuve3.py",
-   "verification/tools/batir_k7.py"
+   "verification/tools/batir_k7.py",
+   "verification/tools/test4.py",
+   "verification/tools/test5.py",
+   "verification/tools/build_letters.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-26",
   "last_date": "2026-12-26"
  },
@@ -282,14 +353,59 @@
    ],
    "what": "The added values tried on older copies of Wien 215, 226 and 227: rank 1 of 2,001 when only the added values are shuffled, z 8.4.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Thirteen more images of Wien 246 copied twice, the second time by an agent without the key, about 1,080 signs; four differences, settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "The key of the first commit, unchanged, on these thirteen images, from which none of its values comes: -2.078 per letter, best of 2,000 shuffled keys -2.388, z 6.81.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "Four drafts of 9 and 12 November 1735 read word by word, 1,235 numbers aligned; 127 new lines of key. 825 cipher words: 452 sure, 270 probable, 25 weak or supplied, 78 open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "The added values on older copies of Wien 215, 226 and 227 (75 places): rank 1 of 2,001 when only they are shuffled, z 3.87, by a very small margin over the best control.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Image 007 of Wien 226 seen again: the first hand writes 8 as a lying 8, copied earlier as 00 or 01. Ten lines of the key were ghosts and are taken out; \"il a été\" stands above 4188.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.511,
+  "fraction_read": 0.533,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 136/266; probable, weak, supplied and open words are holes. With the probable ones 220/266 = 0.827.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 513/962; probable, weak, supplied and open words are holes. With the probable ones 835/962 = 0.867.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "Key built earlier by the same contributor on Wien 215, 226 and 227, extended here from words of the time and from the sense.",
@@ -316,7 +432,7 @@
    {
     "item": "persons and powers with a letter before the number",
     "blocker": "workable",
-    "detail": "e.91, e.93, e.23, b.13, b.31, u.80, u.91, u.148, O.115, O.126, J.47; other pages with words above the numbers may name them"
+    "detail": "e.91, e.93, e.23, e.25, e.36, e.41, b.13, b.16, b.17, b.31, b.34, b.40, u.78, u.80, u.91, u.138, u.148, O.49, O.106, O.112, O.115, O.126, J.30, J.47, J.85, J.110, J.158 and the man written 224.20.1171.1061; other pages with words above the numbers may name them"
    },
    {
     "item": "the second code between the brackets of the writer",
@@ -324,9 +440,9 @@
     "detail": "words above such numbers stand in Wien 219, 220 and 234"
    },
    {
-    "item": "the pages between the openings",
+    "item": "the other images of Wien 245, 246 and 253",
     "blocker": "workable",
-    "detail": "one image in four of the volumes was seen"
+    "detail": "images 042 to 048 and 053 to 060 of Wien 246 are now read; elsewhere one image in four was seen"
    },
    {
     "item": "letters as received in Munich",
@@ -352,35 +468,67 @@
     "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien246-image045",
-    "label": "Draft, Wien 246 image 045, about November 1735",
-    "transcription": "transcription/wien246-image045.txt",
-    "decryption": "decryption/wien246-image045.txt",
+    "doc": "wien246-letter1",
+    "label": "Letter of 9 November 1735",
+    "transcription": "transcription/wien246-letter1.txt",
+    "decryption": "decryption/wien246-letter1.txt",
     "language": "fr",
     "state": "read in part",
-    "reading": "reading/fragments.md",
-    "translation": "reading/fragments_en.md",
-    "summary": "The court of Vienna has sent a courier to Switzerland; the answer of France is still awaited; the resolution of the Emperor.",
+    "reading": "reading/letters-wien246.md",
+    "translation": "reading/letters-wien246_en.md",
+    "summary": "Talks at Vienna on the coming peace: a conference at the Emperor's, the conditions reported for a grant by J.47, a marriage plan partly in the second code, and the journal sent to Munich.",
     "cipher_markup": "**",
-    "cipher_words": 45,
-    "holes": 22,
-    "read_share": 0.511,
+    "cipher_words": 382,
+    "holes": 181,
+    "read_share": 0.526,
     "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien246-image057",
-    "label": "Draft, Wien 246 image 057, about November 1735",
-    "transcription": "transcription/wien246-image057.txt",
-    "decryption": "decryption/wien246-image057.txt",
+    "doc": "wien246-letter2",
+    "label": "Short letter of 9 November 1735",
+    "transcription": "transcription/wien246-letter2.txt",
+    "decryption": "decryption/wien246-letter2.txt",
     "language": "fr",
     "state": "read in part",
-    "reading": "reading/fragments.md",
-    "translation": "reading/fragments_en.md",
-    "summary": "After the last courier from France the peace is said to be made; the Emperor has had an answer given to France, whose own answer is awaited.",
+    "reading": "reading/letters-wien246.md",
+    "translation": "reading/letters-wien246_en.md",
+    "summary": "A letter goes by the post and another by Nocker.",
     "cipher_markup": "**",
-    "cipher_words": 84,
-    "holes": 32,
-    "read_share": 0.619,
+    "cipher_words": 38,
+    "holes": 15,
+    "read_share": 0.605,
+    "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien246-letter3",
+    "label": "Short letter of 12 November 1735, with a postscript",
+    "transcription": "transcription/wien246-letter3.txt",
+    "decryption": "decryption/wien246-letter3.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/letters-wien246.md",
+    "translation": "reading/letters-wien246_en.md",
+    "summary": "A packet by the post and a letter by the postmaster at Altenötting.",
+    "cipher_markup": "**",
+    "cipher_words": 36,
+    "holes": 12,
+    "read_share": 0.666,
+    "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien246-letter4",
+    "label": "Postscript of 12 November 1735",
+    "transcription": "transcription/wien246-letter4.txt",
+    "decryption": "decryption/wien246-letter4.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/letters-wien246.md",
+    "translation": "reading/letters-wien246_en.md",
+    "summary": "Whether the letter of the 9th was opened; the peace said to be made; the Elector would have done well to accept Flanders.",
+    "cipher_markup": "**",
+    "cipher_words": 369,
+    "holes": 165,
+    "read_share": 0.552,
     "note": "Every word that needs a value found from the sense, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
