@@ -73,7 +73,7 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Andrew Beling set the task and the rules. AI agents (models in conditions.models) found the telegrams, copied them, found and tested the keys and wrote the folders; another AI agent reviewed them. No person has checked the images or the reading.",
+  "human_role": "Andrew Beling set the task and the rules. AI agents (models in conditions.models) found the telegrams, copied them, found and tested the keys and wrote the folders; other AI agents reviewed them and checked the images. No person has checked the images or the reading.",
   "tools": [
    "targets/tolentino1875b/decode.py",
    "targets/tolentino1875b/control.py",
@@ -82,7 +82,8 @@
   "models": [
    "Claude Opus 5.6 (Anthropic), 26 Dec 2026: first copy of the three telegrams from the images, key search, tests, reading, translation and folder",
    "Claude Opus 5.6 (Anthropic), 26 Dec 2026: blind second copy from the images, made before it saw the first copy, the keys or the readings",
-   "Claude Opus 5.5 (Anthropic), 26 Dec 2026: a cold review of the folders, and the fixes that followed it (re-examination of doubtful letters on enlargements, controls rerun)"
+   "Claude Opus 5.5 (Anthropic), 26 Dec 2026: a cold review of the folders, and the fixes that followed it (re-examination of doubtful letters on enlargements, controls rerun)",
+   "Claude Opus 5.5 (Anthropic), 26 Dec 2026: a cold check of the doubtful places on its own enlargements, with its readings written down before it saw the package; the text fixes that followed"
   ],
   "first_date": "2026-12-26",
   "last_date": "2026-12-26"
@@ -102,8 +103,8 @@
     "language-model scoring",
     "contextual inference"
    ],
-   "what": "Search over all substitutions on Spanish letter groups, then the sense of each word.",
-   "result": "worked"
+   "what": "Search over all substitutions on Spanish letter groups, then the sense of each word. On the letters as written the search gives 9 of the 15 values (47 of 63 signs) and scores slightly better than the true key (-1.07 against -1.08); the sense of the words and the repeat of 6 September give the other six (c, t, m, n, i, ll).",
+   "result": "partial"
   },
   {
    "date": "2026-12-26",
@@ -111,7 +112,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "60 shuffled copies, the same free search with word ends and the same effort (30 starts each): best -1.21 (mean -1.35, sd 0.07) against -1.07 on the real letters (control.py). With 8 starts the search no longer found the key on the corrected transcription; the true key scores -1.08.",
+   "what": "60 shuffled copies, the same free search with word ends and the same effort (30 starts each): best -1.21 (mean -1.35, sd 0.07) against -1.07 on the real letters (control.py). With 8 starts the search no longer found the key on the corrected transcription; the true key scores -1.08. The real text beats the best shuffled copy by only about 1.9 sd (3.9 sd above the mean): weak evidence on its own; the key rests mainly on the repeat of 6 September.",
    "result": "worked"
   },
   {
@@ -166,9 +167,9 @@
   "key": "partial",
   "first_break": true,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "A solver on the ciphertext alone, then the sense. The telegram of 6 September in the other key was used afterwards, as a test.",
+  "method_basis": "A solver on the ciphertext alone gives 9 of the 15 values (47 of 63 signs); the sense of the words and the repeat of 6 September in the other key give the rest, so the key rests mainly on that repeat.",
   "key_file": "key.tsv",
-  "key_evidence": "The free search on shuffled letters stays below the real text (best -1.21 against -1.07), and the words of 6 September, as the first key gives them, fit one single key (32 of 40; control.py). The two keys support each other; the first key also rests on evidence of its own (the clear words of this telegram, the print, docs/_validate.py). This text is too short for docs/_validate.py. Two of the 15 values rest on mended words only and are marked in key.tsv.",
+  "key_evidence": "The free search on the letters as written gets only 9 of the 15 values (47 of 63 signs) and scores slightly better than the true key (-1.07 against -1.08); it beats the best of 60 shuffled copies (-1.21) by only about 1.9 sd, so on its own it is weak evidence. The other six values (c, t, m, n, i, ll) come from the sense of the words and are confirmed by the repeat: the key rests mainly on it. The words of 6 September, as the first key gives them, fit one single key (32 of 40; control.py). The two keys support each other; the first key also rests on evidence of its own (the clear words of this telegram, the print, docs/_validate.py). This text is too short for docs/_validate.py. Two of the 15 values rest on mended words only and are marked in key.tsv.",
   "contribution": [
    "transcription",
    "key recovered"

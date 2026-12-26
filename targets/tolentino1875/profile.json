@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10844.pdf",
     "image_quality": "good",
-    "notes": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement. Not letters: a small cross above two o's (lines 3 and 4) and a capital M in the left margin of line 4."
+    "notes": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement. Not letters: a small cross above and to the right of two o's (the 3rd letter of line 3 and the 10th of line 4) and a capital M in the left margin of line 4."
    }
   },
   {
@@ -108,7 +108,7 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Andrew Beling set the task and the rules. AI agents (models in conditions.models) found the telegrams, copied them, found and tested the keys and wrote the folders; another AI agent reviewed them. No person has checked the images or the reading.",
+  "human_role": "Andrew Beling set the task and the rules. AI agents (models in conditions.models) found the telegrams, copied them, found and tested the keys and wrote the folders; other AI agents reviewed them and checked the images. No person has checked the images or the reading.",
   "tools": [
    "targets/tolentino1875/decode.py",
    "targets/tolentino1875/control.py",
@@ -119,7 +119,8 @@
   "models": [
    "Claude Opus 5.6 (Anthropic), 26 Dec 2026: first copy of the three telegrams from the images, key search, tests, reading, translation and folder",
    "Claude Opus 5.6 (Anthropic), 26 Dec 2026: blind second copy from the images, made before it saw the first copy, the keys or the readings",
-   "Claude Opus 5.5 (Anthropic), 26 Dec 2026: a cold review of the folders, and the fixes that followed it (re-examination of doubtful letters on enlargements, controls rerun)"
+   "Claude Opus 5.5 (Anthropic), 26 Dec 2026: a cold review of the folders, and the fixes that followed it (re-examination of doubtful letters on enlargements, controls rerun)",
+   "Claude Opus 5.5 (Anthropic), 26 Dec 2026: a cold check of the doubtful places on its own enlargements, with its readings written down before it saw the package; the text fixes that followed"
   ],
   "first_date": "2026-12-26",
   "last_date": "2026-12-26"
@@ -148,7 +149,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "40 shuffled copies, the same free search with the same effort (12 starts each): best -5.25 (mean -5.47, sd 0.09) against -4.79 on the real letters (control.py).",
+   "what": "40 shuffled copies, the same free search with the same effort (12 starts each): best -5.25 (mean -5.47, sd 0.09) against -4.79 on the real letters (control.py). The real text is about 4.9 sd above the best shuffled copy (7.4 sd above the mean).",
    "result": "worked"
   },
   {

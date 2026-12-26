@@ -18,7 +18,7 @@ Status: read in part (Andrew Beling, with AI agents, 26 Dec 2026). 9 of 13 ciphe
 
 ## Why it was sent
 
-On 6 September Tolentino had asked the same thing in another key. The Minister of War, Mejía, answered on the 14th that this key "se ha extraviado" (has been mislaid) and that Tolentino should repeat the telegram in the key that Tolentino had with the President. This is the repeat. The first telegram, the minister's draft and the story are in [tolentino1875](../tolentino1875/NOTES.md). The new key was therefore in the hands of President Lerdo de Tejada's office, and the telegram was presumably read there; no decipherment stands on the page.
+On 6 September Tolentino had asked the same thing in another key. The Minister of War, Mejía, answered on the 14th that this key "se ha estraviado" (has been mislaid; one of our readers read the second letter as x, so the draft may have *extraviado*) and that Tolentino should repeat the telegram in the key that Tolentino had with the President. This is the repeat. The first telegram, the minister's draft and the story are in [tolentino1875](../tolentino1875/NOTES.md). The new key was therefore in the hands of President Lerdo de Tejada's office, and the telegram was presumably read there; no decipherment stands on the page.
 
 ## How the cipher works
 
@@ -34,9 +34,9 @@ Example: `r o g t o` = c-a-r-t-a, *carta*.
 
 ## How it was found, and could it be an accident?
 
-From the ciphertext alone. [control.py](control.py) repeats it.
+From the ciphertext, with the sense of the words; the key rests mainly on the repeat of 6 September. [control.py](control.py) repeats the search and the tests.
 
-1. **Search.** 63 signs are few, but the word ends help. The best key of a free search gives *por*, *sale*, *del*, *se*, *a*, *esa* outright and near misses for the rest (*jarfa*, *tababa*, *jorvbel*, *separajfob*, *vegbfafres*): our value for 47 of 63 signs, score -1.07 (our key itself scores -1.08). On 60 shuffled copies, searched with the same effort (30 starts each), the best is -1.21 (mean -1.35, sd 0.07). With 8 starts, as at first, the search no longer found the key once *coronel* was corrected to the letters as written; so the effort was raised, the same for the real and the shuffled letters.
+1. **Search.** 63 signs are few, but the word ends help. The best key of a free search gives *por*, *sale*, *del*, *se*, *a*, *esa* outright and near misses for the rest (*jarfa*, *tababa*, *jorvbel*, *separajfob*, *vegbfafres*). It has 9 of the 15 values of our key right (plain a, d, e, l, o, p, r, s, v), which give our value for 47 of 63 signs, and 6 wrong (c, t, m, n, i, ll). It scores -1.07, slightly better than our key itself (-1.08). On 60 shuffled copies, searched with the same effort (30 starts each), the best is -1.21 (mean -1.35, sd 0.07). The real text beats all of them, but only narrowly: about 1.9 sd above the best and 3.9 sd above the mean. So the search on its own is weak evidence. The other six values come from the sense of the words, and the repeat of 6 September confirms them (point 2): this key rests mainly on that repeat, and through it on the first key, which has wide evidence of its own (about 4.9 sd above the best of its shuffled copies). With 8 starts, as at first, the search no longer found the key once *coronel* was corrected to the letters as written; so the effort was raised, the same for the real and the shuffled letters.
 2. **Parallel text.** Eight words can be set letter against letter with the words that the telegram of 6 September gives in its own key, with all the wrong letters of that copy left in. One single key satisfies 32 of 40 letters. With the letters shuffled 1,000 times it never satisfies more than 20. This is not independent of the first key, which is tested in its turn against this telegram; the first key also has evidence of its own (the clear words of this telegram, the print, `docs/_validate.py`; see [tolentino1875](../tolentino1875/NOTES.md)).
 
 `docs/_validate.py` finds the text too short for a verdict (63 letters).
@@ -47,7 +47,7 @@ The two telegrams are set side by side, word by word, in [tolentino1875](../tole
 
 | word | cipher | the key gives | what is wrong | support |
 |---|---|---|---|---|
-| coronel | reglcsa | corvnel | l for e; the l is written over another letter that cannot be made out | *coronel* exact on 6 September (`mbobekr`) |
+| coronel | reglcsa | corvnel | l for e; the letter as it stands is l (e is not among its possible shapes), written over another letter that cannot be made out | *coronel* exact on 6 September (`mbobekr`) |
 | (Y)parra | goggo | rarra | g for p | *iparra* exact on 6 September; here the Y stands in clear, like the word "y" |
 | separación | ispogortec | separacton | t for x | *senaracion* on 6 September, wrong in another place |
 | veintitrés | lsxctotgsi | veintatres | o for x | the first telegram has the number pair 19, 16 here |
@@ -56,14 +56,14 @@ The two telegrams are set side by side, word by word, in [tolentino1875](../tole
 
 ## Transcription doubts
 
-- *reglcsa*, fourth letter - read: l, written over another letter; a tall looped letter like this hand's l, with heavy ink at its foot. The first copy read l, the second r or l, corrected; neither saw e, and this hand's small e is not among the shapes the image allows. So the word is a mend (l for e), not a doubtful sign; checked: image, decode, independent transcription.
+- *reglcsa*, fourth letter - read: l, written over another letter; a tall looped letter like this hand's l, with heavy ink at its foot. The first copy read l, the second r or l, corrected; neither saw e. The letter as it stands is l, and this hand's small e is not among its possible shapes; the letter it covers cannot be made out. So the word is a mend (l for e), not a doubtful sign; checked: image, decode, independent transcription.
 - *lsxctotgsi*, third letter - read: x; s or z possible; checked: image, decode, independent transcription. The word is a hole in any case.
 - *lsxctotgsi*, sixth letter - read: o; i possible, not x; checked: image, decode, independent transcription. The word is a hole in any case.
 - *goggo*, first letter - read: g; q possible, not p; checked: image, decode, independent transcription. The word is a hole.
 
 ## What was checked
 
-Models: the first copy, the key, the tests, the reading and this folder were made by Claude Opus 5.6 (Anthropic) on 26 Dec 2026; a second agent, also Claude Opus 5.6, copied the telegram from the image before it saw the first copy, the key or the reading ([transcription_second.txt](transcription_second.txt)). Another agent, Claude Opus 5.5, reviewed the folder cold and made the fixes that followed (*coronel* corrected to the letter as written, the control rerun with equal effort). These are AI checks; no person has checked the image.
+Models: the first copy, the key, the tests, the reading and this folder were made by Claude Opus 5.6 (Anthropic) on 26 Dec 2026; a second agent, also Claude Opus 5.6, copied the telegram from the image before it saw the first copy, the key or the reading ([transcription_second.txt](transcription_second.txt)). Another agent, Claude Opus 5.5, reviewed the folder cold and made the fixes that followed (*coronel* corrected to the letter as written, the control rerun with equal effort). A third agent, also Claude Opus 5.5, then checked the doubtful places on its own enlargements before it saw ours, and reran the control; its points were applied (the weakness of the free search stated, *estraviado* restored). These are AI checks; no person has checked the image.
 
 ## Remaining gaps
 
@@ -75,5 +75,5 @@ Models: the first copy, the key, the tests, the reading and this folder were mad
 - [x] clear-pages: pp. 27-31 have no decipherment.
 - [x] known-keys: no other telegram in this key is known to us. The other Tolentino items in the catalogue are codes of 1877 and 1878 (11497, 11498, 11482) and a telegram of 3 June 1879 (11503) ending in the letter groups *joksgs, pljlxge, Gsgav*; this key gives *?a?ere pv?viro rerl?* for them, so it is not that key ([control.py](control.py)).
 - [x] print: newspapers of 1875-1876 (Hemeroteca Nacional Digital de México) and web searches; nothing on Yparra's request. Details in [tolentino1875](../tolentino1875/NOTES.md).
-- [x] key-rebuild: free search and shuffled controls (control.py).
+- [x] key-rebuild: free search and shuffled controls (control.py); the search alone gives 9 of the 15 values, the sense and the repeat the rest.
 - [x] retry: second copy from the image; the doubtful letters looked at again on an enlargement, twice (at the build and after the cold review).
