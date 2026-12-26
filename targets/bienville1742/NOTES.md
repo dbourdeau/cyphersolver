@@ -10,7 +10,7 @@ Status: read (Andrew Beling, with AI agents, 26 Dec 2026). Three lines, 32 numbe
 
 (Bold = in cipher.)
 
-**What is new and what is not.** The clear text already says that the warehouses were short of goods. The cipher says which: the four things the colony could least do without in dealing with its Indian allies. The printed English edition stops at this point and notes a passage in cipher that has not been deciphered. The key is not our discovery in the sense of a code broken from its numbers: clerks of the ministry wrote the decipherment beside other letters in the same volume, and we took the values from there.
+**What is new and what is not.** The clear text already says that the warehouses were short of goods. The cipher names them. The printed English edition leaves the passage out; its note says that, according to the copyist, there is a passage in cipher here that has not been deciphered. The key is not our discovery in the sense of a code broken from its numbers: clerks of the ministry wrote the decipherment beside other letters in the same volume, and we took the values from there.
 
 ## The document
 
@@ -23,52 +23,52 @@ Status: read (Andrew Beling, with AI agents, 26 Dec 2026). Three lines, 32 numbe
 
 A code of numbers from 1 to about 499. A number stands for a letter (366 s, 61 t, 71 n), a syllable (151 re, 327 co, 270 ch) or a word (333 homme, 481 commandant, 490 la Caroline). Points divide the numbers; nothing divides the words. The writer leaves most of a letter in clear and turns to numbers for what matters. *Et* is often left in clear, as `&`.
 
-187 values are recovered. Some common letters have two numbers (353 and 366 s, 61 and 352 t, 60 and 354 p). Sorted by number the values show no alphabetical order, so the ministry must have had one list for writing and another for reading. No null was found.
+187 values are recovered. Some common letters have two numbers (353 and 366 s, 61 and 352 t, 60 and 354 p). Sorted by number the values show no alphabetical order, so the ministry probably had one list for writing and another for reading. No null was found.
 
 ## Where the key comes from
 
 Bienville's letter of 18 February 1742 (same volume, ff. 38-42) has 132 lines in this code, ff. 38v-42v, with a decipherment in another hand beside or above every line but one. MPA III prints it in English (from p. 758) from that decipherment.
 
-1. **Two transcriptions.** Two AI agents copied the numbers separately. All 1,555 whole numbers agree. They differ only in how much they saw of numbers that run into the binding ([key_source](key_source/feb_18_1742.tsv), [the other copy](verification/feb_18_1742_other_transcription.tsv)).
-2. **Values.** The words of the decipherment were divided over the numbers. Of the 1,556 whole numbers, 1,551 have a value that fits at every place where the number stands. Four are slips of the writer, plain on the image: 229 *te* where *avec* (225) is meant (f. 39r, line 5), a second 219 *al* where 215 *li* is needed in *alliés* (f. 40v, 15), 71 *n* for 195 *i* in *Illinois* (f. 41r, 16), an *s* too many in *convoy* (f. 41v, 16). The fifth, 221 in *alliés*, has no value. 251, once, stands for *on*, elsewhere 231.
-3. **The same values by program.** `verification/align.py` is given only the numbers and the decipherment, no value. It divides the words by itself. It finds all 23 values used on f. 76v, the same as ours (`verification/align.txt`).
+1. **Two transcriptions.** Two AI agents copied the numbers separately. The 1,555 numbers that are whole in both copies all agree. They differ only in how much they saw of numbers that run into the binding ([key_source](key_source/feb_18_1742.tsv), [the other copy](verification/feb_18_1742_other_transcription.tsv)).
+2. **Values.** The words of the decipherment were divided over the numbers. 1,556 numbers are whole in the copy used. For 1,552 of them the key has a value that agrees with the decipherment, apart from spelling and two places where the clerk's wording is freer than the numbers (f. 40v, 17, *pust* for *put*; f. 41v, 16, *ces convoys* for *leur convoy*). Three are slips of the writer, plain on the image: 229 *te* where *avec* (225) is meant (f. 39r, 5), a second 219 *al* where 215 *li* is needed in *alliés* (f. 40v, 15), 71 *n* for 195 *i* in *Illinois* (f. 41r, 16). 221 in *alliés* has no value. 251, once, stands for *on*, elsewhere 231.
+3. **The same values by program.** `verification/align.py` is given only the numbers and the decipherment, no value. It divides the words by itself. It finds all 23 values used on f. 76v, the same as ours. Over the whole key it agrees in 152 of 187 values, and in 97 of the 99 that occur three times or more; the rest are mostly numbers used once, where it cuts the words at another letter (`verification/align.txt`).
 4. **Page by page.** A key made by that program from eight pages decodes the ninth (`verification/heldout.py`). Over the nine pages it needs 904 corrections in 3,110 letters, cut numbers and abbreviations included; the same keys with their values shuffled need 3,399 on average. The values carry from page to page.
-5. **A later letter.** ff. 83r-83v of the volume have 135 whole numbers in the same code, also deciphered. The February key has a value for 129 of them. By the strict count of the checker 125 agree. The other four: two slips of the writer (142 *fo* for 182 *ri*, 400 *fa* for 490 *la Caroline*), one faint figure (140 or 146), and *en* where the clerk wrote *et*. Examples: *vi-r-..-ni-e*, *in-fo-r-ma-tion-s*, *p-re-te-n-da-n-t que leur li-mi-te-s* (`verification/later_letter_test.txt`).
+5. **A later letter.** ff. 83r-83v of the volume have 135 whole numbers in the same code, also deciphered. The February key has a value for 129 of them. By the checker's count 125 agree, among them four loose matches (209 *ce* twice in *cinq*, 447 *na* in *reconnoitre*, 172 *si* for *s'y*); without these it is 121. The four that do not agree: two slips of the writer (142 *fo* for 182 *ri*, 400 *fa* for 490 *la Caroline*), one faint figure (140 or 146), and *en* where the clerk wrote *et*. Examples: *vi-r-..-ni-e*, *in-fo-r-ma-tion-s*, *p-re-te-n-da-n-t que leur li-mi-te-s* (`verification/later_letter_test.txt`).
 
-6. **A checker who had not seen the key.** Another AI agent worked out the values from the February letter, copied and decoded f. 76v, and counted ([its report](verification/key_check.md)). It has the same 23 values, the same reading and the same count, 5 of 7 from the image alone and 7 of 7 with the sentence. It corrected two rare values (69 *ruine*, 296 *commerce*).
+6. **A checker who had not seen the key.** Another AI agent worked out the values from the February letter, copied and decoded f. 76v, and counted ([its report](verification/key_check.md)). It has the same 23 values, the same reading and the same count, 5 of 7 from the image alone and 7 of 7 with the sentence. It corrected two rare values (69 *ruine*, 296 *commerce*). The program had led us to correct five others (133, 159, 243, 362, 400). The passage uses none of the seven.
 
 These are checks made by us after the key, on texts whose decipherment we had seen. They were not frozen and published beforehand. f. 76v itself was read with values from the February letter only.
 
 ## The two cut numbers
 
-- **End of line 1: `3`, the rest in the binding.** Of the 39 known values that begin with 3, only 30 *de* gives a phrase: *entr'autres de fusils*. More than half of the numbers from 300 to 399 are unknown to us, so the image does not exclude a one-number noun for a further article (*entr'autres ..., fusils*). Nothing points to one. On f. 38v, line 1, the same writer ends a line with the same cut `3`, and the clerk's text there has *de*.
+- **End of line 1: `3`, the rest in the binding.** Of the 39 known values that begin with 3, only 30 *de* gives a phrase: *entr'autres de fusils*. More than half of the numbers from 300 to 399 are unknown to us, so the image does not exclude a one-number noun for a further article (*entr'autres ..., fusils*). Nothing points to one.
 - **End of line 2: `24`, a third digit in the binding.** 243 *quitte*, 245 *ro* and 246 *vo* are the only values known. *chaud-ro-n-s* is the one word; *chaudières* is excluded by the 71 *n* that follows. If the second digit were a 1, which is barely possible, no value from 210 to 219 fits.
 - Up to two more digits per line could be hidden. The sentence runs on without them.
 
 ## What was happening
 
-**The ship.** On 18 June the Andromède, with the additional goods for the Indian trade, was overdue. On 5 August Bienville wrote that word of its arrival had just come and that it ended a serious shortage of goods for the Indians (MPA III, p. 771). That letter bears out the passage from outside.
+**The ship.** On 18 June the Andromède, with the additional goods for the Indian trade, was overdue. On 5 August Bienville wrote that word of its arrival had just come and that it ended a serious shortage of goods for the Indians (MPA III, p. 771). That agrees with the sentence here, clear and cipher. It does not name the four articles.
 
 **Why these goods.** Guns, shirts, kettles and blankets were what the French gave and sold to their Indian allies. Bienville's policy was to hold the Choctaw to the French side against the Chickasaw, who traded with the English. His weak point was that France could not match English goods in supply or price (C. E. O'Neill, ["Le Moyne de Bienville"](https://www.biographi.ca/en/bio/le_moyne_de_bienville_jean_baptiste_3E.html), *Dictionary of Canadian Biography* III; Kevin Harrell, ["Chickasaw Wars"](https://64parishes.org/entry/chickasaw-wars), *64 Parishes*, 2024). In the same letter he tells Maurepas that an epidemic had kept the Choctaw from marching in force that spring, and that English traders were quarrelling with the Indians near the Alabama post.
 
-**Why in cipher.** He does not say. Two readers had to be kept from it: the English, at war with Spain and with Admiral Vernon's fleet at Jamaica, as the next paragraph reports, and whoever might tell the Choctaw. That is our inference. France and Britain were not yet at war with each other.
+**Why in cipher.** He does not say. We suppose that he feared the letter might be taken at sea: England and Spain were at war, and the next paragraph reports Admiral Vernon's fleet at Jamaica at the end of March. A colony without guns for its allies was also worth hiding from those allies. France and Britain were not yet at war with each other.
 
 **The governor.** Bienville had asked in 1740 to go home for his health. Maurepas agreed in October 1741, and in March 1742 Bienville learned that he would be replaced. Vaudreuil arrived in May 1743 (O'Neill).
 
-**The February letter.** Its cipher tells of the raids that Bienville had set the Choctaw to make on the Chickasaw, the neutrality of the Alabama nations, the presents they refused from Carolina, a Cherokee attack on French boats near the Ohio, and his order to the Choctaw to waylay an English convoy in return.
+**The February letter.** Its cipher tells of the raids that Bienville had set the Choctaw to make on the Chickasaw, the neutrality of the Alabama nations, the presents from Carolina that the Kawita refused, a Cherokee attack on a French boat near the mouth of the *ouabache* (the printed edition has Wabash), and his order to the Choctaw to waylay an English convoy in return.
 
-**The later letter.** ff. 83r-83v report five Englishmen taken above Natchez in two bark canoes, sent to explore the rivers from Virginia to the Mississippi. This is very likely the party of John Howard, 1742. We did not follow it up.
+**The later letter.** ff. 83r-83v report five Englishmen taken above Natchez in two bark canoes, sent to explore the rivers from Virginia to the Mississippi. We take them for the party of John Howard of Virginia, but have not checked it. We opened only this leaf of that letter and do not give its date or writer.
 
 ## Other codes compared
 
 - The key is not Kerlérec's of 1759 ([kerlerec1759](../kerlerec1759/NOTES.md)) nor either of Villeneuve's of 1737 ([villeneuve1737](../villeneuve1737/NOTES.md), [villeneuve1737maurepas](../villeneuve1737maurepas/NOTES.md)): the same numbers have other values.
-- It is not the code Maurepas used to Spain in October 1733, rebuilt by Alexandre Pillon and S. Tomokiyo ([Cryptiana](https://cryptiana.web.fc2.com/code/maurepas.htm)). That one also has 500 numbers, but its syllables stand in alphabetical order by tens.
-- The 20 commonest values were put to every number key in this repository that has at least 8 of these numbers (246 files, 26 Dec 2026). The best match is 3 of 19, which is chance.
+- It is not the code Maurepas used to Spain in October 1733, published by S. Tomokiyo from letters and a reconstruction supplied by Alexandre Pillon ([Cryptiana](https://cryptiana.web.fc2.com/code/maurepas.htm)). That one also has 500 numbers, but its syllables stand in alphabetical order by tens.
+- The 20 commonest values were put to the key files of this repository that hold at least 8 of these numbers (246 files with *key* in their path and under 300 KB, 26 Dec 2026; `verification/compare_keys.py`). The best match is 3 of 19, which is chance.
 
 ## Prior work
 
 - No decipherment is written on or beside the passage on this copy.
-- MPA III, p. 770 n. 1: not deciphered.
+- MPA III, p. 770 n. 1, reports the copyist's statement that the passage has not been deciphered.
 - Maurepas's office had the code and very probably read the passage. We have not found its decipherment.
 - Web searches on 26 Dec 2026 found no later reading. In this repository (main ce4a1cf6643, targets, leads, catalogue, issues, open pull requests) nothing on this letter. DECODE and HCPortal were not searched. We make no claim of priority.
 

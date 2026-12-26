@@ -23,7 +23,7 @@
           "none"
         ],
         "partial": false,
-        "source": "No decipherment on or beside the passage. Mississippi Provincial Archives, French Dominion III, p. 770 n. 1, says that it has not been deciphered."
+        "source": "No decipherment on or beside the passage. Mississippi Provincial Archives, French Dominion III, p. 770 n. 1, reports the copyist's statement that it has not been deciphered."
       },
       "length": {
         "tokens": 32,
@@ -68,7 +68,7 @@
       "exists": "unknown",
       "found": "not found",
       "used": false,
-      "where": "The ministry had the code and probably read the passage, but no decipherment is on this copy. The printed edition of 1932 says it has not been deciphered. Web searches and this repository (main ce4a1cf6643) on 26 Dec 2026: nothing. DECODE and HCPortal were not searched."
+      "where": "The ministry had the code and probably read the passage, but no decipherment is on this copy. The printed edition of 1932 reports the copyist's statement that it has not been deciphered. Web searches and this repository (main ce4a1cf6643) on 26 Dec 2026: nothing. DECODE and HCPortal were not searched."
     },
     "inputs": [
       "images",
@@ -121,7 +121,7 @@
       "technique": [
         "key matching"
       ],
-      "what": "The February key on a later deciphered letter, ff. 83r-83v: 129 of 135 numbers have a value, 125 agree by a strict count. An agent that had not seen the key made the same values, reading and count.",
+      "what": "The February key on a later deciphered letter, ff. 83r-83v: 129 of 135 numbers have a value, 125 agree, four of them loosely. An agent that had not seen the key made the same values, reading and count.",
       "result": "worked"
     }
   ],
@@ -129,7 +129,6 @@
     "class": "read",
     "verification": [
       "key confirms",
-      "independent verification",
       "historical consistency"
     ],
     "method": "key recovered based on adjacent plaintext",
@@ -140,7 +139,6 @@
       "key recovered"
     ],
     "provenance": "contributed",
-    "first_break": true,
     "credits": [
       {
         "who": "ajbeling",
