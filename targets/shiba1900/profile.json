@@ -22,7 +22,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear copy seen; JACAR not searched."
+    "source": "No clear copy found: not in JACAR B08090179500 (41 frames, 26 Dec 2026); the rest of JACAR not searched."
    },
    "length": {
     "tokens": 123,
@@ -55,9 +55,9 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "No clear copy seen; JACAR not searched."
+    "source": "JACAR B08090179500, Diplomatic Archives of the Ministry of Foreign Affairs of Japan, volume 5-1315, frame 0012: copy sent by the Chief of the General Staff to the foreign minister, 5 June 1900. Found on 26 Dec 2026, after the reading."
    },
    "length": {
     "tokens": 61,
@@ -121,7 +121,7 @@
    "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -172,6 +172,15 @@
    ],
    "what": "control.py: -1.657 per kana under a model of an unrelated kana text; best of 5,000 shuffled tables -2.714, best of 5,000 shuffled syllabaries -2.667, best of 68 shifts -2.820.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Clear copy of 4 June found in JACAR (B08090179500, frame 0012) by Brice Dudout's Claude agents. Prediction (the published reading), criteria and program hashed before it was opened: 60 of 60 kana agree, best of 200 shuffles 23 of 60; the characters chosen by the contributor are the same. 34 of the 48 cells confirmed; pair 67 and 13 others occur only on 29 May.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -188,7 +197,8 @@
   "fraction_read_source": "58 of 60 cipher words, as divided in reading_ja.md: 36 of 38 (29 May) and 22 of 22 (4 June).",
   "verification": [
    "key confirms",
-   "statistical test"
+   "statistical test",
+   "independent clear copy"
   ],
   "validation": {
    "date": "2026-12-24",
