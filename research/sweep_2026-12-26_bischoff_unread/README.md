@@ -17,6 +17,32 @@ Geheimschriften des Mittelalters" (MIÖG 62, 1954, pp. 1-27). Each leaf was open
 No row has a `vetting` block, because Bischoff's reprint with additions (*Mittelalterliche Studien* III, 1981, 120-148)
 could not be opened. It is the first thing to check for every row.
 
+## Second pass: trying to solve them (same day)
+
+| # | Page | Outcome |
+|---|---|---|
+| 4 | Reg. lat. 314 | **Dream lunar read** against the edited text of Cambridge, Corpus Christi College 391; the month notes are a zodiac-man text; the list above the lunar gives one word for each moon. Charter and most of the two formulas still unread. Now `targets/reglat314/` |
+| 5 | Pal. lat. 216 | Prior reading found: W. Levison in Krusch's edition of the *Vita Landiberti*, MGH SS rer. Merov. VI (1913) p. 312, "+ Ego enhm(?) in dei nomen", last word unread. Nothing to add but the place of a name; the line ends are in the binding |
+| 7 | Weiss. 14 | Red signs look like Greek minuscule letters (delta, iota, rho, sigma), which supports `?udinfridus`. The first sign looks like eta, so *Hudinfridus* is my proposal. No such name in the Weissenburg charters (Zeuss), the Weissenburg list in the *Libri confraternitatum*, or Förstemann |
+| 3 | Sang. 270 | Steffens (pl. 53, French edition) calls it a writing exercise in another hand. Proposal: *... et dilectio assidue sit inter me uosque*, with c/e and u/n confused. Not a cipher |
+| 8 | Clm 14763 | No change: *casus* stays my proposal for one word |
+| 6 | Vat. lat. 3833 | Not solved. The sum on f. 89v cannot fix a sign: see below |
+| 2 | Cologne 43 | Not solved, and cannot be from these signs alone: see below |
+| 1 | VLQ 63 | Not solved. No match with the alphabets tried: see below |
+
+- **The sum on f. 89v.** Two whole-solidus figures are missing, and a marginal note adds *Teganellum* at `ð Q2 auri sol`, a second
+  unknown sign. With `UR` as a number of siliquae (24 to the solidus) and the two missing figures as whole solidi, 22 of the 23
+  values from 1 to 23 still balance. Without the marginal item the sum would give 12, which is therefore not a result.
+- **Editions of the leases.** Volumes 00 and 01 of the archive.org scans of the *Liber Censuum* were searched for the leases: no hit.
+- **Cologne.** Among 3,433 seven-letter forms seen three times or more in two Latin editions, 1,025 have seven different letters and 87
+  have the pattern with signs 1 and 3 equal. Any of them would fit, so no reading could be tested.
+- **Sign alphabets.** St. Gallen, Cod. Sang. 876 pp. 278-280 (seen in Chrome) has Hebrew, Greek, Latin and Aethicus alphabets with letter
+  names. Leiden: the first sign resembles the Aethicus *becah* and the Φ its *iosithu*, but the order and the other signs do not follow
+  any of the four. Cologne: only the Φ matches. Other invented alphabets (Derolez) were not compared.
+- **Routes.** e-codices now resets curl and opens in Chrome. The HAB catalogue page for Weiss. 14 gave a 504 and later did not load.
+
+The sections below are the first pass; where they differ, this one holds.
+
 ## Routes
 
 | Host | Leaves | How |
@@ -193,8 +219,8 @@ Transcription. `ð` is a crossed d, `ſ` a long s, `Q` a q- or a-like sign, `UR`
 
 **Proposals, not readings.** `ð` is probably not a figure but a word such as *numero*: it stands before *quinque* written in full and
 before ordinary i, ii, iii, u and x. `ſ` may be *semis*. `Q`, `2Q`, `rQ` and `UR` are the real unknowns. The entry with
-several items and a total at the foot of f. 89v is the one place where a value could be checked by adding; I have not done that sum,
-since the item list needs to be read against the edition first.
+several items and a total at the foot of f. 89v is the one place where a value could be checked by adding; the second pass above did it, and it does not fix
+a value.
 
 ## 7. Wolfenbüttel, Weiss. 14, f. 40v
 
@@ -221,5 +247,5 @@ dots is uncertain at this size. The system is known and the text is read, so it 
 1. Bischoff 1981 for all eight, then CLA I 86 (Pal. lat. 216), Butzmann (Weiss. 14) and De Meyier (VLQ 63).
 2. Reg. lat. 314: a careful transcription from the UV images, Wilmart's description, and a match against edited dream lunars and
    formulas. Ff. 116r-v and 118r-v also have special images on DigiVatLib, not viewed.
-3. Vat. lat. 3833: compare with Fabre and Duchesne on the leases, then test the total on f. 89v.
+3. Vat. lat. 3833: compare with Fabre and Duchesne on the leases, and with the copies in Albinus and Cencius.
 4. Seen in passing, not followed up: Cologne Cod. 43 f. 70r has a runic scratching according to the Handschriftencensus Rheinland.

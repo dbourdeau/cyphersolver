@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "target": "reglat314",
+  "title": "Vatican, Reg. lat. 314, f. 117r-v: Latin texts with most letters left out",
+  "documents": [
+    {
+      "id": "f117",
+      "read": "read in part",
+      "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat. 314, f. 117r-v",
+      "date": "9th century",
+      "year": 850,
+      "country": "unknown",
+      "language": "Latin",
+      "pages": 2,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The dream lunar has an edited parallel in Cambridge, Corpus Christi College 391 (Chardonnens 2006, 9.2.4/6); no copy of the other parts was found.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 781,
+        "unit": "code groups",
+        "measured": true,
+        "file": "reading.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DigiVatLib, normal and ultraviolet images",
+        "image_quality": "fair",
+        "notes": "Tokens are abbreviated words, counted by check_reading.py. The charter at the foot of f. 117r is not transcribed in reading.txt."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "other"
+    ],
+    "summary": "Omission of letters: each word keeps its first letter and a few later ones, mostly consonants; nothing is replaced. Bischoff was not sure secrecy was meant.",
+    "symbol_kind": "letters",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Bischoff, MIÖG 62 (1954) p. 4 no. 7: names the parts and resolves the opening words of the first formula",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Daniel Bourdeau asked for the attempt; no reading supplied",
+    "tools": [
+      "Python",
+      "PIL"
+    ],
+    "models": [
+      "Claude Opus 5.6"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-26",
+    "last_date": "2026-12-26"
+  },
+  "solution": [
+    {
+      "date": "2026-12-26",
+      "kind": "access",
+      "what": "Opened the leaf on DigiVatLib in normal and ultraviolet light",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "Transcribed both sides from the ultraviolet images; the charter is too rubbed to follow",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "literature search",
+      "what": "Web searches for the formula opening, the month text and the character list",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "crib",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Matched the dream lunar with the edited text of CCCC 391 in Chardonnens 2006",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "lunar_check.py: true moon order scores 0.220, best of 20,000 shuffles 0.127",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "The month notes name the parts of the body in zodiac order (ceruix, brachia, pectus, umbilicus, genua, pedes)",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Expanded single clauses of the two letter formulas; no parallel to check them",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The dream lunar was read by matching it with an edited copy of the same text; months and signs by their fixed order.",
+    "fraction_read": 0.35,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "check_reading.py on reading.txt: supported tokens only, proposals counted as unread; moon numbers and hours are tokens; charter not included",
+    "fraction_read_unit": "tokens",
+    "verification": [
+      "matched control"
+    ],
+    "provenance": "project",
+    "gaps": [
+      {
+        "item": "Words between sign and body part in the month notes",
+        "blocker": "workable",
+        "detail": "no parallel text found yet"
+      },
+      {
+        "item": "21 of the 33 words of the character list",
+        "blocker": "workable",
+        "detail": "needs a birth lunar in single words"
+      },
+      {
+        "item": "Charter at the foot of f. 117r",
+        "blocker": "illegible"
+      },
+      {
+        "item": "Most of formulas A and B",
+        "blocker": "workable",
+        "detail": "needs a parallel in a Carolingian letter collection"
+      }
+    ],
+    "credits": [
+      {
+        "who": "chardonnens",
+        "role": "key or decipherment used",
+        "note": "edition of the Cambridge dream lunar, Anglo-Saxon Prognostics, thesis Leiden 2006, text 9.2.4/6"
+      },
+      {
+        "who": "bischoff",
+        "role": "prior solution",
+        "note": "named the parts of the leaf and resolved the opening of formula A, MIÖG 62 (1954) p. 4 no. 7"
+      }
+    ]
+  }
+}
