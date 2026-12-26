@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 95",
    "date": "20 or 30 March 1915",
    "year": 1915,
@@ -40,7 +40,7 @@
   },
   {
    "id": "t2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 96",
    "date": "20 or 30 March 1915",
    "year": 1915,
@@ -145,10 +145,16 @@
    "kind": "verification",
    "what": "Second transcription from the scans alone by the same model: 111 of 111 groups agree.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Class only: each document has fewer than 40 cipher words and at most 2 holes (t1 0 of 11; t2 1 of 7), so the short-text floor of README Conventions (19 November 2026) applies. No word is newly read; fraction_read is unchanged. Holes recounted by a second AI agent with its own replay of the key on the filed transcription; images not reopened.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Found by machine on the first sheet: search over the starting letter of each band, for several alphabets and band lengths, scored with Spanish five-letter sequences.",
@@ -205,10 +211,11 @@
     "reading": "texts/t1_reading.md",
     "translation": "texts/t1_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 1.0,
     "cipher_words": 11,
     "holes": 0,
+    "floor_used": true,
     "cipher_markup": "⟦⟧",
     "summary": "Aguilar asks where the main body of the band is, for the forces that will go out against it.",
     "note": "Second transcription blind, by the same model.",
@@ -228,10 +235,11 @@
     "reading": "texts/t2_reading.md",
     "translation": "texts/t2_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.857,
     "cipher_words": 7,
     "holes": 1,
+    "floor_used": true,
     "cipher_markup": "⟦⟧",
     "summary": "He orders a good spy service.",
     "note": "Second transcription blind, by the same model.",
