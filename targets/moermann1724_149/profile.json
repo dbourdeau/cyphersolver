@@ -1,0 +1,247 @@
+{
+ "schema_version": 1,
+ "target": "moermann1724_149",
+ "title": "Bavarian legation in Vienna, December 1723 and January 1724 (BayHStA Gesandtschaft Wien 149): two whole drafts on the Prince of Lorraine and the Emperor's daughter, with the key of mirandola1723",
+ "documents": [
+  {
+   "id": "wien149-image111-112-1723-12-24",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 149, images 111 and 112 (whole draft, 2 pages and a postscript in clear)",
+   "date": "1723-12-24",
+   "year": 1723,
+   "country": "Bavaria",
+   "route": "Mörmann, Bavarian envoy, Vienna -> the Elector Maximilian Emanuel",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 96,
+    "distinct": 63,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien149-image111-112-1723-12-24.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien149-image104-106-1724-01-05",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 149, images 104 to 106 (whole draft, 5 pages)",
+   "date": "1724-01-05",
+   "year": 1724,
+   "country": "Bavaria",
+   "route": "Mörmann, Bavarian envoy, Vienna -> the Elector Maximilian Emanuel",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 286,
+    "distinct": 108,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien149-image104-106-1724-01-05.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "The code of mirandola1723 and of the moermann folders of 1719 to 1726: a syllabary in alphabetical order, numbers of two to four figures for letters, syllables, common words and names.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 130,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 412,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": 2
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "mirandola1723 and moermann1726e (used)",
+  "notes": "entries counts key.tsv: the 407 values of moermann1726e, two of moermann1724 (551, 782) and three new ones from the context (433 cammerherr, 858 obristhofmarschall, 1033 selbem), all five grade D. 1115 and 675 have no value. A lying knot in the numbers is an 8."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None known. No words above the numbers on these images. The dispatches received in Munich were not seen.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/tools/lire.py",
+   "verification/tools/mesurer.py",
+   "verification/tools/batir147.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Two blind copies of eight page sides, the second in reverse order. Every cipher number has a common reading. The places settled on the image are listed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Values of mirandola1723 alone (156 numbers), frozen before the copies: score -2.511 on 184 pairs of neighbours (best of 200 shuffled keys -3.092). Values of moermann1726e without grade D: -2.526 on 286 pairs (best -3.294). Each draft alone also passes with the second key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "186 cipher words: 154 sure, 15 probable, 15 supplied, 2 open. A second agent, who did not see the reading, found the same names and proposed the same senses for 433, 858 and 1033. After its remarks 675 was left open and two more words were counted as supplied.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Values from the sibling folders; three new ones from the context, all grade D.",
+  "first_break": false,
+  "key_evidence": "Frozen values of mirandola1723 alone score -2.511 on 184 pairs of numbers, without decipherment; best of 200 shuffled keys -3.092. A clear draft of 18 December 1723 in the same volume (images 107 and 108) tells of the same appointments.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "volume found and brought in; copies, tests and reading by Claude agents run by Brice Dudout"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "1115 (draft of 24 December) and 675 (draft of 5 January)",
+    "blocker": "workable",
+    "detail": "1115 is a person named beside Prince Eugene, between teutsch 1112 and ver 1120, perhaps Trautson; 675, between Ihro 673 and jalousie 676, comes back in the draft of 25 January 1724 (images 114, 116)"
+   },
+   {
+    "item": "values given from the context (beichtvatter, cammerherr, obristhofmarschall, selbem and others)",
+    "blocker": "workable",
+    "detail": "other letters with words above the numbers may confirm them"
+   },
+   {
+    "item": "the other cipher drafts of Gesandtschaft Wien 149",
+    "blocker": "workable",
+    "detail": "25 January 1724 (images 113 to 122) and Prague, 16 October 1723 (images 123 to 126) are long and mostly in cipher; shorter passages on 8 and 18 December 1723, 11 January, 1 August and 6 September 1724"
+   },
+   {
+    "item": "dispatches as received in Munich",
+    "blocker": "needs-physical-access",
+    "detail": "not seen; may carry a decipherment"
+   },
+   {
+    "item": "DECODE, Cryptiana, printed works",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wien149-image111-112-1723-12-24",
+    "label": "Draft to the Elector of Bavaria, Vienna, 24 December 1723",
+    "transcription": "transcription/wien149-image111-112-1723-12-24.txt",
+    "decryption": "decryption/wien149-image111-112-1723-12-24.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien149-image111-112-1723-12-24.md",
+    "translation": "reading/wien149-image111-112-1723-12-24_en.md",
+    "summary": "The Emperor's {confessor} finds that lodging the Prince of Lorraine at court amounts to a public declaration that the Emperor means to marry his elder daughter to him. Sinzendorff brought it about; the opinion of Eugene is not known.",
+    "cipher_markup": "**",
+    "cipher_words": 55,
+    "holes": 8,
+    "read_share": 0.854,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien149-image104-106-1724-01-05",
+    "label": "Draft to the Elector of Bavaria, Vienna, 5 January 1724",
+    "transcription": "transcription/wien149-image104-106-1724-01-05.txt",
+    "decryption": "decryption/wien149-image104-106-1724-01-05.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien149-image104-106-1724-01-05.md",
+    "translation": "reading/wien149-image104-106-1724-01-05_en.md",
+    "summary": "Sinzendorff is mortified because the inspection over the Prince of Lorraine went to Count Cobenzl. The Prince's cavaliers are not yet named; he must learn Latin before law. The Marquis de Craon will pass through Munich.",
+    "cipher_markup": "**",
+    "cipher_words": 131,
+    "holes": 24,
+    "read_share": 0.816,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
