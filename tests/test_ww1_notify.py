@@ -1,7 +1,10 @@
 """tools/ww1_notify.py: which pull requests and issues George Lasry is told about, and what the notice says."""
+import contextlib
+import io
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 import ww1_notify as W  # noqa: E402
@@ -71,10 +74,14 @@ class Stage(unittest.TestCase):
 class Notice(unittest.TestCase):
     def test_a_submission_is_never_presented_as_accepted(self):
         t = W.notice('submitted', pr(), {'pages': [], 'folders': ['msb1917'], 'catalogue': []})
-        self.assertIn('@GeorgeLasry', t)
-        self.assertIn('not been reviewed', t)
-        self.assertIn(W.MARK.format('submitted'), t)
-        self.assertNotIn(W.MARK.format('accepted'), t)
+        self.assertIn('NOT been reviewed', t)
+        self.assertNotIn('reviewed and merged', t)
+        self.assertIn('/pull/1', t)
+
+    def test_his_github_account_is_never_mentioned(self):
+        for kind in ('submitted', 'accepted'):
+            for item in (pr(), issue()):
+                self.assertNotIn('@', W.notice(kind, item, {'pages': [], 'folders': ['msb1917'], 'catalogue': [3413]}))
 
     def test_a_closed_issue_is_not_called_accepted(self):
         t = W.notice('accepted', issue(state='closed', reason='completed'), {'pages': [PAGE], 'folders': [], 'catalogue': []})
@@ -99,6 +106,58 @@ class Notice(unittest.TestCase):
     def test_long_lists_are_capped(self):
         t = W.notice('accepted', pr(), {'pages': [PAGE], 'folders': [f'x{n}' for n in range(40)], 'catalogue': list(range(40))})
         self.assertEqual(t.count('and 25 more'), 2)
+
+
+class Mail(unittest.TestCase):
+    ITEM = dict(pr(f'see {PAGE}'), number=7)
+
+    def run_main(self, item, env, comments=(), fail=False):
+        """main() with GitHub and the mail server replaced: (exit code, messages sent, [(path, data) written])."""
+        sent, written = [], []
+
+        def api(path, data=None):
+            if data is not None:
+                written.append((path, data))
+                return {}
+            return item if path.endswith(f"/issues/{item['number']}") else list(comments) if '/comments' in path else []
+
+        def send(msg, user, password):
+            if fail:
+                raise OSError('mail server')
+            sent.append(msg)
+        with mock.patch.object(W, 'api', api), mock.patch.object(W, 'send', send), \
+                mock.patch.dict(W.os.environ, env, clear=False), mock.patch.object(sys, 'argv', ['x', '--only', '7']), \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            try:
+                code = W.main()
+            except OSError:
+                code = 'raised'
+        return code, sent, written
+
+    ENV = {'WW1_MAIL_USER': 'sender@example.org', 'WW1_MAIL_PASSWORD': 'x'}
+
+    def test_sent_to_the_ww1_address_and_recorded_by_labels_only(self):
+        code, sent, written = self.run_main(self.ITEM, self.ENV)
+        self.assertEqual((code, len(sent), sent[0]['To']), (0, 1, 'ww1.ciphers@gmail.com'))
+        self.assertIn(PAGE, sent[0].get_content())
+        self.assertEqual([(p.rsplit('/', 1)[1], d) for p, d in written],
+                         [('labels', {'labels': ['ww1ciphers', 'ww1-emailed-submitted']})])
+
+    def test_sent_once(self):
+        done = dict(self.ITEM, labels=[{'name': 'ww1ciphers'}, {'name': 'ww1-emailed-submitted'}])
+        self.assertEqual(self.run_main(done, self.ENV), (0, [], []))
+        old = [{'body': W.MARK.format('submitted') + ' an earlier comment'}]
+        self.assertEqual(self.run_main(self.ITEM, self.ENV, old), (0, [], []))
+
+    def test_accepted_follows_submitted(self):
+        merged = dict(self.ITEM, state='closed', pull_request={'merged_at': '2026-12-26'}, labels=[{'name': 'ww1-emailed-submitted'}])
+        code, sent, _ = self.run_main(merged, self.ENV)
+        self.assertEqual((code, len(sent)), (0, 1))
+        self.assertIn('1 merged or closed', sent[0]['Subject'])
+
+    def test_nothing_is_recorded_when_the_mail_does_not_go(self):
+        self.assertEqual(self.run_main(self.ITEM, self.ENV, fail=True), ('raised', [], []))
+        self.assertEqual(self.run_main(self.ITEM, {'WW1_MAIL_USER': '', 'WW1_MAIL_PASSWORD': ''}), (1, [], []))
 
 
 if __name__ == '__main__':
