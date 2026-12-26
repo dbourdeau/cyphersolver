@@ -2,6 +2,18 @@
  "_note": "Press and blog coverage of the project, newest last; the home page shows them newest first. docs/_build_site.py prints the entries that have a url on the home page hero (\"As seen in\", between <!-- press:start/end -->). An announced piece stays here with \"url\": null and is not shown until it is published: add its url, title and date, then rebuild. \"checked\" is the day the link was opened and the title read; null means the title was not checked against the page. \"label\" replaces the outlet's name in the line. \"logo\" names a file in docs/ (press_<outlet>.svg) shown in place of the name; it is drawn in one colour unless \"logo_colours\" is true. Use a logo only with a source and the right to show it recorded in \"logo_source\".",
  "items": [
   {
+   "outlet": "Res Obscura",
+   "kind": "blog",
+   "country": "United States",
+   "lang": "en",
+   "title": "AI labs need to start funding historical research",
+   "url": "https://resobscura.substack.com/p/ai-labs-need-to-start-funding-historical",
+   "date": "2026-09-24",
+   "checked": "2026-12-26",
+   "note": "Benjamin Breen's newsletter; names the project's author and links the site.",
+   "logo": null
+  },
+  {
    "outlet": "Klaus Schmeh",
    "kind": "blog",
    "country": "Germany",
@@ -61,6 +73,18 @@
    "checked": "2026-12-13",
    "logo": "press_brut.svg",
    "logo_source": "Wikimedia Commons, File:Brut_logo.svg (512 x 185, 2 KB), marked public domain (text logo) and trademarked; fetched 13 Dec 2026. Drawn in the hero ink. Shown only to name the outlet and link to its video; permission from Brut not asked."
+  },
+  {
+   "outlet": "Schneier on Security",
+   "kind": "blog",
+   "country": "United States",
+   "lang": "en",
+   "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+   "date": "2026-12-14",
+   "checked": "2026-12-26",
+   "note": "Links mauborgne1915.html; does not name the project in the text. Title spelled as published.",
+   "logo": null
   },
   {
    "outlet": "Le Devoir",
