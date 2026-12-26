@@ -255,6 +255,22 @@ crops: nine glosses of the three codes and five controls. It read the controls *
 *goeden*, and missed *vrede* and *vigeur*. Of the three codes it confirmed neither the published reading nor the proposed
 one. The test is weak, since it missed two controls and the crops were cut close, but it is no confirmation.
 
+## A letter of October 1676 (added 26 December 2026, ajbeling with AI agents)
+
+One of the unglossed siblings listed under Remaining gaps: Van Beuningen to Fagel, Westminster, NA 3.01.18 inv. 249 scans 254R to 256L, in his own hand. The page has a later pencil note "Dat.. Octob 1676"; the dossier gives 30 October 1676. The cipher is on 254R and 255L only: **35 cipher words**. Nothing is written above them, and we know of no clear copy or earlier reading. The files are in `letter_1676-10-30/`.
+
+**It is read in part: 31 of 35 words (0.886).** 29 come from the key of this folder as it stood; two need a code added now from period glosses in sibling letters (`key_additions.tsv`): **C.349 continueren** (inv. 248 scan 161L, one witness) and **E.169 het Parlement** (inv. 249 scans 252L and 245L, inv. 248 scan 89R, inv. 250 scan 305R). The four others:
+
+- *querelle*: the figures give *quepelle*, with a clear 75 (p) where r is wanted. One wrong figure of the writer; with it the count is 32 of 35 (0.914).
+- **V.495**, twice, has no gloss on any page searched. We propose *voorspoedigh*: the word list has V.493 *voorslagh*, V.494 *voorslagen* and V.503 *vorderen* around it, the letter has it once plain and once with *heit* written above, and both sentences ask for it. **This is a proposal, not a reading, and it is not counted.** If it were accepted, the letter would stand at 34 of 35 with the slip.
+- **R.517** is open. It stands just before R.519 *ruine* and R.520 *ruineuse*, so perhaps *ruineren*; one sentence is no proof.
+
+Two of the words read have a figure that is doubtful on the image: G.270 (the last figure looks like an a; *groote*, and "al te groote progressen" is glossed in full on inv. 248 scan 161L with the same code) and E.169 (thin second figure). Without these two the image alone gives 29 of 35.
+
+**What it says.** Charles II will support the allies only when their affairs go so badly that the Spanish Netherlands are in danger. When things go well, the English wish the war to go on, so that the mainland wears itself out and "this kingdom overflows with luxury". The King is milder than Parliament. The one advantage to be had from England is that France has the more reason to want peace.
+
+**How it was done.** An AI agent transcribed the two pages; a second one copied the numbers without sight of the first copy or of a decode and found the same numbers, with the doubts listed. A third looked at both pages again when the files were made and corrected two clear words (*al te*, *derselver*). No person has checked the images. `python3 targets/beuningen1676/letter_1676-10-30/check.py` gives the decode and the count.
+
 ## Transcription doubts
 - Hoff, last two signs (247 28L.13) - read: 42,43; checked: image, clerk's copy, decode (*hof_* before 43 had a value); evidence: blotted, the clerk writes Hoff
 - G.120 (247 28L.07) - read: g120; checked: image, clerk's copy, key, decode (gives *geen*); evidence: the figure is a 2, the clerk writes *generael* (G.170 in the key), so a slip of the writer
@@ -268,12 +284,18 @@ one. The test is weak, since it missed two controls and the crops were cut close
 - M.161 (1676 letter, 131R.19) - read: *mede*, as published; checked: image, decode, blind reading; evidence: one agent read the glosses as *meer* on inv. 248 scans 214R (twice), 311R (three times), 312R and inv. 250 scan 105R, which would give "meer proeven ... als woorden ende parolen"; the blind reader read neither word (*midelen* on five crops, *vreeden* and *vreden* on 214R), low confidence throughout; open
 - G.121 (1676 letter) - read: *gemelte*, as published, inferred; checked: image, decode, blind reading; evidence: the gloss on inv. 250 scan 104L was published as *selve*; two agents read it as *geene* ("de naem vande geene op den welcken het pas staet"), the blind reader could not read it; open
 - V.274 (1676 letter) - read: *vernemen*, as published, inferred; checked: image, decode, blind reading; evidence: the gloss on inv. 250 scan 103R was published as *verwondert*; two agents read it as *vernemen*, which would remove the conflict, the blind reader read *Nederlands*; open
+- G.270 (October 1676, 254R.29) - read: g270; checked: image, decode, blind copy; evidence: the last figure is written like an a; "groote progressen" is glossed over the same code on inv. 248 scan 161L
+- E.169 (October 1676, 255L.10) - read: e169; checked: image, decode, blind copy; evidence: the second figure is thin; E.163 (the King) is excluded by the sentence, which sets the two against each other
+- R.534 (October 1676, 255L.05) - read: r534; checked: image, decode, blind copy; evidence: the key of the letters of 1674 has *rycken*; period glosses on inv. 250 scans 304R and 305L and inv. 249 scans 250R and 252R have *Ryck*, which the sentence wants ("om dit Ryck")
+- 76,25,10,75,9,56,57,10 (October 1676, 255L.08) - read: as written, *quepelle*; checked: image, decode, blind copy; evidence: the 75 is clear; *querelle* is meant
 
 ## Remaining gaps
 - 1676 letter: twelve residual I tokens (c324, d210, e274, o211, p113, p122, s254, t218, v111, v274, w141, w204), plus g121 when *gemelte* is retained, and unread s439 - blocker: no-key-material; context and alphabetical position do not establish these readings, and s439 lies in the sup- range. A gloss of the same code in another letter would settle each. Searched on 25 Dec 2026 on full-size images, code by code, without finding a further gloss of any of them (nor one of the twelve codes of the next item): inv. 248 scans 5, 29–31, 34, 89, 136–139, 159–161, 167–169, 183–184, 202–203, 214–216, 225–227, 292–293; inv. 249 scans 207, 241–245, 250–252, 260, 264–265, 302–303; inv. 250 scans 11–12, 20, 25–27, 57–59, 92–94, 100–101, 103–104, 121, 124, 138, 140, 142, 144, 148, 304, 306. Glossed letters on other scans of inv. 248–250 and in later volumes were not searched for them.
 - 1676 letter: sixteen tokens of twelve codes read from context without a gloss (listed under "The 1676 letter, looked at again") - blocker: no-key-material; the same kind of gloss would settle them
 - 1676 letter: the glosses of m161, g121 and v274 in doubt (see Transcription doubts) - blocker: illegible; a reader who knows these secretaries' hands has to look at inv. 248 scans 214, 311, 312 and inv. 250 scans 103–105
-- Unglossed siblings: inv. 249 (1676) scans 118, 218–219, 254R–255L (30 Oct 1676, about thirty-five groups, no glosses though evidence/inv_notes.txt says partly glossed; not transcribed; the key lacks G.274, V.495, C.349 and R.517); inv. 250 (1677) scan 86; inv. 248 (1675) scans 190, 238–239 - blocker: no-key-material; inventoried and still workable with the reconstructed key, without a complete reading claimed here
+- October 1676 letter: V.495 (two words) and R.517 (one word) - blocker: no-key-material; a gloss of either code in another letter would settle it. Searched without finding one, on the glossed pages: inv. 248 scans 29, 31, 34, 89, 136, 139, 160, 161, 168, 169, 183, 202, 203, 215, 216, 225, 227, 292, 293, 311-313; inv. 249 scans 242-245, 250-252, 260, 264, 265, 302, 303; inv. 250 scans 11, 26, 27, 57-59, 93, 94, 101, 103-105, 121, 124, 138, 140, 142-144, 148, 304, 305. Other glossed letters of inv. 248-250 were not searched for them
+- October 1676 letter: the wrong figure in *querelle* - blocker: needs-physical-access; the slip is in the letter itself, only another copy or a draft could show the right figure
+- Unglossed siblings: inv. 249 (1676) scans 118, 218–219; inv. 250 (1677) scan 86; inv. 248 (1675) scans 190, 238–239 - blocker: no-key-material; inventoried and still workable with the reconstructed key, without a complete reading claimed here
 
 ## Escalation
 - [x] siblings: all 117 scans of inv. 247 looked at on 25 Dec 2026, five letters read (`letters1674/`); inv. 248–250 inventoried in evidence/inv_notes.txt; thirty glossed transcription files compared; the unglossed siblings above remain workable
