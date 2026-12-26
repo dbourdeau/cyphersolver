@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "isabella1523",
+ "title": "Cipher postscript from Mantua, September 1523 (ASMn, Archivio Gonzaga, b. 2127 c. 574): key taken from the clear text of the time (c. 573)",
+ "documents": [
+  {
+   "id": "c574",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Mantova, Archivio Gonzaga, b. 2127, c. 574 (cipher) and c. 573 (clear)",
+   "date": "undated; probably mid-September 1523, from its place in the file",
+   "year": 1523,
+   "country": "Mantua",
+   "route": "probably Isabella d'Este, Mantua -> Federico II Gonzaga",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The same postscript in clear on c. 573, with small differences of wording.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 434,
+    "distinct": 35,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IDEA Letters (Isabella d'Este Archive, CINECA), screen captures; not in this repository",
+    "image_quality": "good",
+    "notes": "Second copy by another agent from shapes alone; eight signs blotted or doubtful."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "One sign per letter, two each for a, e, i and o, separate signs for doubled letters (ll, gg, nn, bb, mm, rr, uu, ff, cch, ct), one stop sign; clear words between, one of them (infinito) apparently a cover word for signor.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 35,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear text of the time on c. 573. No key found in the repository or on Tomokiyo's page on Isabella d'Este; the Mantuan key sheets on DECODE (b. 423) were seen only as thumbnails and are not excluded.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the rules and the lead. AI agents transcribed, aligned and wrote; no person has checked the signs against the images.",
+  "tools": [
+   "verification/frozen/measure.py",
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "claude-sonnet (second copies)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Repository, issues, pull requests, Tomokiyo's page on Isabella d'Este, 26 DECODE records of b. 423 (thumbnails only), one web search: nothing on this leaf. Editions not read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Both leaves copied by one agent with both in view, then each copied again by another agent who saw that leaf only. Differences looked at again enlarged; first copies hashed before the comparison and unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Key learned by a program from lines 1-8 against c. 573, from an empty table: 33 signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Frozen key on lines 9-15, bar 0.85 and 0.30 over the controls set before: 130 of 139 letters, 0.935; best of 200 shuffled keys 0.305. Met. The copyist had seen these lines matched before; hashes are local.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Eight values corrected and two added after the test from c. 573, most of them seen once.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key taken from the clear text of the same postscript on the leaf before, c. 573.",
+  "first_break": false,
+  "key_evidence": "Key learned on lines 1-8 and frozen gives 0.935 of the letters on lines 9-15 (bar 0.85; best shuffled key 0.305); ten values set or corrected afterwards are not covered by the test.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1523",
+    "note": "clear text on c. 573; the key was taken from it"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "both leaves transcribed and aligned, key set out; by Claude agents run by Brice Dudout"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "ten signs whose values were set or corrected after the test",
+    "blocker": "workable",
+    "detail": "another letter in this cipher or the key sheet would settle them"
+   },
+   {
+    "item": "original key sheet",
+    "blocker": "workable",
+    "detail": "DECODE b. 423 with a login, or bb. 423-425 at Mantua"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "c574",
+    "label": "b. 2127 c. 574, with the clear text of c. 573",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "contemporary_c573.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "summary": "Leonello has secretly warned that Renzo and the others in Carpi mean to raid the Mantuan territory and are raising infantry; written in cipher to protect his name.",
+    "note": "The text was known in clear at the time; this is not a new reading. The decryption file is the unedited output of the key."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
