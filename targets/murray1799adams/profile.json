@@ -284,6 +284,15 @@
    ],
    "what": "Review: key table rebuilt from the threads, words counted by script (1100 of 1209 whole), numbers of four film pages compared with the transcription.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The later lists of warrofua (issue #3781: clerk values with film frames, and rows of WE025) applied to the letter to Adams by script: 420 of 447 words whole, before 376. Four frames of M42 roll 4 and three of M34 roll 17 viewed; the values looked up there agree.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -333,20 +342,20 @@
    "key extended or corrected"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.891,
+  "fraction_read": 0.918,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "1476 of 1656 cipher words whole in seven documents: 376 of 447 in the letter to Adams (key.tsv), 1100 of 1209 in the six despatches to Pickering (pickering/key.tsv, grades clerk and rule; pickering/decode.py). Words with a placed, corrected, doubtful or open number are holes.",
+  "fraction_read_source": "1520 of 1656 cipher words whole in seven documents: 420 of 447 in the letter to Adams (key.tsv), 1100 of 1209 in the six despatches to Pickering (pickering/key.tsv, grades clerk and rule; pickering/decode.py). Words with a placed, corrected, doubtful or open number are holes.",
   "gaps": [
    {
-    "item": "14 numbers without a value: 31, 44, 83, 206, 477, 597, 648, 802, 1066, 1156, 1164, 1382, 1419, 1483",
+    "item": "Six numbers without a value in the letter to Adams: 597, 802, 1066, 1156, 1164, 1419",
     "blocker": "open-codes",
-    "detail": "No clerk value found, or one that does not fit."
+    "detail": "No clerk value found and no sure place by the block rule."
    },
    {
-    "item": "Words with a value from the context",
-    "blocker": "workable",
-    "detail": "The author says that the films give most of them; the list by number is asked for in the issue."
+    "item": "21 more words in the letter to Adams (list in NOTES.md)",
+    "blocker": "open-codes",
+    "detail": "Values from the context, one row off the block rule, or one figure away from a value written by the clerk. Only the manuscript or more words by the clerk can settle them."
    },
    {
     "item": "109 words in the six despatches to Pickering (list in NOTES.md)",
@@ -365,10 +374,10 @@
     "language": "en",
     "state": "read in part",
     "cipher_words": 447,
-    "holes": 71,
-    "read_share": 0.841,
+    "holes": 27,
+    "read_share": 0.94,
     "summary": "Murray proposes to a Dutch politician a plan for an hereditary executive in the House of Orange, and reports it to the President.",
-    "note": "71 holes in 447 cipher words: open numbers and values from the context only.",
+    "note": "27 holes in 447 cipher words: open numbers, printed numbers one figure away from the value the sentence wants, and values from the context only.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3781 (AI agent, for the maintainers); not a person",

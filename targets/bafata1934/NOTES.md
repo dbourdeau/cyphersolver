@@ -19,25 +19,26 @@ Rule: the first two figures are the line, turned round. Take 11 from the rest an
 
 ## How the rule was found
 
-The contributor found the reply of Bafatá of 6 September 1934 in the same archive (10428.200, no. 616, "Ref 396"), with the meanings of sixteen groups written above them in pencil at the time (Indigena, Queixar, Razão, Mesmo, Propriedade, Expulsar ...). Set beside the book of 1890, they give the rule.
+The contributor found the reply of Bafatá of 6 September 1934 in the same archive (10428.200, no. 616, "Ref 396"), with the meanings written above all 23 groups at the time (Indigena, Queixar, Razão, Mesmo, Propriedade, Expulsar ...), eight in grey pencil and the rest in darker ink or pencil. Set beside the book of 1890, they give the rule. The full reply with its 23 meanings is in [key_evidence/10428-200.md](key_evidence/10428-200.md) (posted by the contributor on 25 December 2026). The rule gives the right entry for 19 of its 23 groups as sent. The reply is not counted, because it was deciphered at the time.
 
-The letters of 7 September in the same packet name Francisco Quadros and Nha Bidjon in clear (reported by the contributor; not seen here).
+The letters of 7 September in the same packet name Francisco Quadros and Nha Bidjon in clear (reported by the contributor; not seen here). By the same report page 1 of 10428.200, a letter in clear of 7 September, has "um individuo de nome Chico, que se supõe ser Francisco Quadros".
 
 ## Checks
 
 - The rule was run in a separate script: every group gives the stated page and line.
-- 1 of the 18 different entries is already in this repository from another telegram (108.00 *Fugido*, evora1913), as are two of the pencil decodes (122.19 *Indigena*, 143.89 *Mesmo*). All agree. The other entries stand in the right alphabetical place between entries known here.
+- 1 of the 18 different entries is already in this repository from another telegram (108.00 *Fugido*, evora1913), as are three of the meanings on the reply (122.19 *Indigena*, 143.89 *Mesmo*, 106.19 *Força*). All agree. The other entries stand in the right alphabetical place between entries known here.
 - Google Books refused our requests on 25 December 2026, so these pages of the book were not opened here.
+- On 26 December 2026 the contributor compared the telegram with the scan again and gave the lines, address and closing block; all 23 groups stayed the same.
 - The image was not seen by the maintainers: the archive does not admit AI agents.
 
 ## Transcription doubts
 
-- 80718 - read: 80718; checked: decode (image not seen by the project); it gives no page of the book. 80712 is *Francisco*.
+- 80718 - read: 80718; checked: decode, and the scan by the contributor at 3x (image not seen by the project); it gives no page of the book. 80712 is *Francisco*.
 - 64932 5214 66062 - read: as sent; checked: decode (image not seen by the project); *Nha Bijon*, spelled *Nha Bidjon* in the letters of 7 September.
 
 ## Remaining gaps
 
-- 10428-198: 80718 - blocker: illegible; no such page as sent; 80712 is Francisco; one figure
+- 10428-198: 80718 - blocker: open-codes; no such page as sent; 80712 is Francisco; the figures are clear on the scan (contributor), so a slip of the sender
 
 ## Escalation
 

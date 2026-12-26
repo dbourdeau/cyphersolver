@@ -12,6 +12,8 @@ A letter from court to a friend in Dublin. "She" stands for a man, as elsewhere 
 
 A regular number alphabet: three numbers for each consonant and five for each vowel, mostly in alphabetical order; numbers for words from 111 up; empty numbers. warrofua collected 46 values from the printed glosses. Four letters (39, 40 n; 69 o; 73 u) have no gloss and come from the regular blocks.
 
+The vowels run a 50-54, e 55-59, i 60-64, o 65-69, u 70-74 (corrected by warrofua, 26 Dec 2026; the first post had e 55-60). The print of the Radcliffe letter of 28 October 1639 (Whitaker p. 184) glosses 82 60 33 34 as "well"; the author now reads "will", because all five numbers of e are glossed elsewhere and 61 is the i of "with" (Carte p. 220). The passage then runs "L. Tre'r will [164] be offered". "Will" is probable, "be offered" comes from the key, 164 is open. The author points to p. 229 of the same book, "ye Keepers & Treasurers places of England were offered him". Pages 184, 220 and 229 were not opened again for this correction. No number of the letter of 1636 is touched: 60 and 82 do not occur in it.
+
 | document | words whole / all | share | state |
 |---|---|---|---|
 | wentworth25jul1636: Thomas Wentworth, London, to Christopher Wandesford, 25 July 1636 | 10/14 | 71.4% | read in part |
