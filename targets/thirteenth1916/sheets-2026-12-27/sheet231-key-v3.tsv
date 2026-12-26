@@ -1,0 +1,25 @@
+number	item	expected_or_transcribed	offered_in_order	page	frame_x0_y0_x1_y1
+1	control 0095a_03_cequ	q	1=g,2=q	B891-36.jpg	1252 1143 1322 1236
+2	target 0616_43_zuqa	q	1=g,2=q	B886-12.jpg	1414 1396 1470 1479
+3	control 0152b_17_cuge	g	1=g,2=q	B892-35.jpg	880 2466 960 2554
+4	control 0145_24_dogu	g	1=g,2=q	B892-28.jpg	1516 1353 1568 1430
+5	target 0616_31_xequ	q	1=q,2=g	B886-12.jpg	619 1351 672 1420
+6	target 0629b_14_gudi	g	1=q,2=g	B886-25.jpg	754 2550 805 2621
+7	control 0130b_19_bege	g	1=q,2=g	B892-13.jpg	1398 2526 1474 2600
+8	target 0616_28_qoca	q	1=g,2=q	B886-12.jpg	1283 1279 1345 1358
+9	control 0145_37_vaqi	q	1=g,2=q	B892-28.jpg	917 2382 990 2480
+10	target 0603_10_zuqa	q	1=q,2=g	B885-53.jpg	878 1233 935 1311
+11	target 0382_06_bidu	u	1=a,2=u	r0088-47.png	3317 2210 3400 2264
+12	control 0152b_08_qefi	q	1=g,2=q	B892-35.jpg	1715 2336 1762 2413
+13	target 0616_17_huqe	q	1=q,2=g	B886-12.jpg	788 1226 846 1301
+14	target 0592_02_qeza	q	1=q,2=g	B885-42.jpg	1417 1123 1467 1199
+15	target 0629b_12_biqo	q	1=q,2=g	B886-25.jpg	1546 2479 1612 2567
+16	target 0616_30_qere	q	1=g,2=q	B886-12.jpg	1653 1268 1711 1354
+17	control 0382_22_daja	a	1=a,2=u	r0088-47.png	3476 2484 3560 2534
+18	control 0382_15_muno	u	1=a,2=u	r0088-47.png	3502 2360 3570 2406
+
+example	page	source	crop_then_blanked
+A	r0088-47.png	0382 vaja	(2707, 2478, 2786, 2538) blanked [[(2700, 2474), (2739, 2474), (2736, 2490), (2722, 2500), (2700, 2500)]]
+U	r0088-47.png	0382 mudu	(1344, 2200, 1424, 2262) blanked []
+g	B885-53.jpg	0603 c25 toge	(860, 1360, 932, 1444) blanked [[(856, 1356), (880, 1356), (880, 1386), (856, 1386)]]
+q	B885-53.jpg	0603 c1 xequ	(640, 1167, 690, 1248) blanked [[(636, 1163), (653, 1163), (653, 1190), (636, 1190)], [(661, 1232), (672, 1222), (694, 1206), (694, 1252), (655, 1252)]]
