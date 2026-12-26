@@ -19,7 +19,7 @@
     "source": "The Hebrew headword of each line stands in clear in the margin column; the cipher is its English gloss."
    },
    "length": {
-    "tokens": 35527,
+    "tokens": 35526,
     "unit": "letters",
     "measured": true,
     "file": "signs.txt"
@@ -281,9 +281,9 @@
    "what": "The point read as the article a, from Robertson's wording and its place before consonants. Doubtful lines compared again with Robertson: ten marks of doubt removed.",
    "result": "worked"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2283 tokens, 28 types, en-1640s order 4: reading -2.457 per letter; random keys -6.96 (z 8.6); key annealed onto shuffled ciphertext best -4.576 (mean -4.633, z 37.0); annealer on the real text -2.457. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2285 tokens, 28 types, en-1640s order 4: reading -2.457 per letter; random keys -6.96 (z 8.6); key annealed onto shuffled ciphertext best -4.536 (mean -4.612, z 52.2); annealer on the real text -2.457. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-26", "model": "en-1640s", "file": "validation.tsv", "tokens": 2283, "types": 28, "tokens_per_type": 81.54, "score": -2.457, "nulls": {"random keys": {"n": 200, "mean": -6.96, "sd": 0.523, "max": -5.582, "z": 8.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.633, "sd": 0.059, "max": -4.576, "z": 37.0, "p": 0.1429}}, "power": -2.457, "verdict": "pass", "notes": "claimed per-occurrence score -2.413; polyphony 0.02; 31 unread tokens left out; annealer on the real text from random keys reached -2.457"}, 
+ "outcome": {"validation": {"date": "2026-12-26", "model": "en-1640s", "file": "validation.tsv", "tokens": 2285, "types": 28, "tokens_per_type": 81.61, "score": -2.457, "nulls": {"random keys": {"n": 200, "mean": -6.96, "sd": 0.524, "max": -5.582, "z": 8.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.612, "sd": 0.041, "max": -4.536, "z": 52.2, "p": 0.1429}}, "power": -2.457, "verdict": "pass", "notes": "claimed per-occurrence score -2.412; polyphony 0.019; 29 unread tokens left out; annealer on the real text from random keys reached -2.457"}, 
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The sign values were fixed from the Hebrew headwords that stand in clear beside each gloss, through their King James renderings.",
   "contribution": [
@@ -296,7 +296,7 @@
   "fraction_read": 0.985,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "lexicon.tsv: 6,355 of 6,454 words; 7 unread, 53 probable and 39 corrected words count as holes. Points for the article a are not counted.",
+  "fraction_read_source": "lexicon.tsv: 6,356 of 6,454 words; 7 unread, 52 probable and 39 corrected words count as holes. Points for the article a are not counted.",
   "verification": ["matched control", "statistical test", "historical consistency"],
   "notes": "All pages read by one model, Claude. No person has yet compared the reading with the manuscript.",
   "gaps": [
@@ -306,7 +306,7 @@
     "detail": "Blots, wet-ink offset, half-erased or unfinished words; one with clear letters and no sense."
    },
    {
-    "item": "53 probable words, marked [?...]",
+    "item": "52 probable words, marked [?...]",
     "blocker": "open-codes",
     "detail": "Letters smudged, abbreviated, or not quite spelling the word the sense wants."
    },
@@ -333,7 +333,7 @@
     "state": "read",
     "read_share": 0.985,
     "cipher_words": 6454,
-    "holes": 99,
+    "holes": 98,
     "reading_review": {
      "grade": "A",
      "by": "Claude (claude-opus-5-6), the model that made the reading; not a person",

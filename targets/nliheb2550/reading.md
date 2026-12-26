@@ -8,7 +8,6 @@ not marked (iudge > judge, staffe > staff, vertue > virtue). The point that stan
 - A word ending in a point (`fornic.`) is abbreviated in the manuscript. `.` alone is a point that is not the article.
 - Page numbers: r is the side that carries the leaf number. The leaf after 27 has no number and is called 27bis here.
 
-
 ## Leaf 4r
 
 1. אב — a father  
@@ -1828,7 +1827,7 @@ not marked (iudge > judge, staffe > staff, vertue > virtue). The point that stan
 10. פלג — a class a river  
 11. פלגש — a concubine  
 12. פלד — a torch a flame  
-13. פלה — separated a [?feigned] same  
+13. פלה — separated a feigned name  
 14. פלח — a piece worshipped service  
 15. פלט — escaped a remnant  
 16. פלך — a staff a distaff a tract of ground  
@@ -2276,7 +2275,7 @@ not marked (iudge > judge, staffe > staff, vertue > virtue). The point that stan
 6. שבב — a fragment a flame  
 7. שבה — led captive  
 8. שבו — a topaz  
-9. שבח — celebrated suppressed praise talent  
+9. שבח — celebrated suppressed praise silent  
 10. שבט — a sceptre a tribe a pen February  
 11. שבך — folded a thicket wreathen work a net  
 12. שבל — a path a flowing an ear of corn a snail a branch  
@@ -2311,7 +2310,7 @@ not marked (iudge > judge, staffe > staff, vertue > virtue). The point that stan
 3. שהם — the onyx stone  
 4. שהר — round ornaments a ring a half moon  
 5. שוא — vanity falsehood  
-6. שוב — returned renewed perverted restored answered an apostate old age  
+6. שוב — returned rested perverted restored answered an apostate old age  
 7. שוג — erred went back  
 8. שוד — daubed laid waste a devil  
 9. שוה — equal compared levelled profit convenient order  

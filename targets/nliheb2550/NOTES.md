@@ -1,4 +1,4 @@
-Status: read. 6,355 of 6,454 words (98.5%), leaves 4 to 37; key recovered from the Hebrew headwords beside the glosses (26 Dec 2026). Awaiting verification by Brice Dudout.
+Status: read. 6,356 of 6,454 words (98.5%), leaves 4 to 37; key recovered from the Hebrew headwords beside the glosses (26 Dec 2026). Awaiting verification by Brice Dudout.
 
 # NLI Ms. Heb. 8° 2550=28: a Hebrew–English Bible lexicon with its English written in a private alphabet
 
@@ -37,7 +37,7 @@ openings were photographed twice (FL79716135/136, 139/140, 143/144), and FL79716
 | `index_transcription.txt`, `index.tsv` | leaves 1 to 3 |
 | `validation.tsv` | the four blind pages, shape by shape, with the letter the page reader has there |
 | `verification/` | the frozen key, the blind shape transcriptions, the held-out test |
-| `tools/` | the check scripts, for reference; they expect outside files named in their headers |
+| `tools/` | the check scripts, for reference; they were run in a working folder on per-page tables (`out/<page>.tsv`), the OCR text of Robertson and a list of King James renderings, none of them in the repository, so they do not run from here as they stand |
 | `first_pass/` | the files of 4–5 Dec 2026, superseded and wrong in places |
 
 ## Access
@@ -63,6 +63,12 @@ openings were photographed twice (FL79716135/136, 139/140, 143/144), and FL79716
 5. (26 Dec) Robertson's lexicon was found **after** the reading was finished. It was then used to recheck the doubtful
    words. Ten marks of doubt were removed where the signs already spelled the word Robertson has; where the signs do not
    spell it, the word stays marked and counts as a hole. The `note` column quotes Robertson in each case.
+6. (26 Dec) A last comparison looked for words read with confidence that neither Robertson nor the King James Bible
+   supports. About 450 lines had one; the list was read through and 23 lines were compared with the image again. Three
+   words were wrong and are corrected, each on the signs: פלה "a feigned name" (read "same"), שוב "rested" (read
+   "renewed"), שבח "silent" (read "talent"). The first two were found by the frozen
+   key on the blind pages. So a few such slips between near-equal strokes (s and t, a and i, n and m) must be expected
+   among the words that no outside text supports.
 
 ## Checks
 
@@ -70,9 +76,9 @@ openings were photographed twice (FL79716135/136, 139/140, 143/144), and FL79716
 |---|---|---|
 | Held-out test v1: frozen key on four pages transcribed blind, share of letters in King James words | 0.6741 | best of 200 shuffled keys 0.0350 (`verification/RESULT_v1.json`, VALIDATED; `python tools/holdout/check.py nliheb2550`) |
 | The same four pages: words of four or more letters straight from the frozen key, found in Robertson's entry for that line | 197 of 312, 63% | 0.4% on average, 1.9% at best, for 20 shifted entries |
-| The same four pages: frozen key against the letters of the page readers | 96.7% of letters, 357 of 432 words identical | |
+| The same four pages: frozen key against the letters of the page readers | 96.9% of letters, 360 of 432 words identical | |
 | Glosses against the King James renderings of their own headword | 73.5% of 2,250 lines share a word | best of 200 shuffles 2.4% |
-| Glosses against Robertson's entries aligned in order | 3,907 of 4,760 words, 82.1% | 0.8% against the seventh entry on |
+| Glosses against Robertson's entries aligned in order | 3,909 of 4,761 words, 82.1% | 0.8% against the seventh entry on |
 | Headwords of the lexicon found in the index of leaves 1 to 3, read separately | 2,176 of 2,341 lines, 93.0% | |
 | `docs/_validate.py` on the four blind pages | pass | |
 
@@ -89,7 +95,8 @@ Found on 26 Dec 2026 from the old spelling of the glosses. William Robertson (d.
 lexicon in English in London; the catalogues give 1655 for *The Second Gate, or the Inner Door to the Holy Tongue*, and
 the preface of the reprint gives 1654. The copy used here is the reprint: *Robertson's Compendious Hebrew Dictionary*,
 corrected by Nahum Joseph, Bath 1814 (archive.org `robertsonscompen00roberich`), read in its OCR text. **The first edition
-was not seen**, so it is not known which edition the writer used.
+was not seen** (the Internet Archive has Robertson's *First Gate*, 1654, a grammar, and his *Key to the Hebrew Bible*, 1656, but
+no copy of the *Second Gate* was found there), so it is not known which edition the writer used.
 
 - Entries run in the same order with the same senses, often the odd ones: גלב "a barber, or a chirurgeon" (manuscript
   "a barber a surgeon"); גלה "exile ... looking-glasses" ("exile a looking glass"); גזז "mown grass"; הרר "mountaineer, or
@@ -151,11 +158,11 @@ question is open.
 
 ## Remaining gaps
 
-Holes by the strict count: 99 of 6,454 words (7 unread, 53 probable, 39 corrected slips). The points for the article are
+Holes by the strict count: 98 of 6,454 words (7 unread, 52 probable, 39 corrected slips). The points for the article are
 not counted as words.
 
 - 7 unread words (14v 21, 15v 20, 19r 27, 19v 3, 24r 30, 24r 34, 25r 2) - blocker: illegible; blots, wet-ink offset, half-erased or unfinished words, one with clear letters and no sense
-- 53 probable words, marked [?...] - blocker: open-codes; the letters are smudged, abbreviated or do not quite spell the word the sense wants
+- 52 probable words, marked [?...] - blocker: open-codes; the letters are smudged, abbreviated or do not quite spell the word the sense wants
 - 2 glosses rubbed out by the writer (נשל and נתע, 23v 19 and 31) - blocker: illegible; only traces are left
 
 ## Escalation
