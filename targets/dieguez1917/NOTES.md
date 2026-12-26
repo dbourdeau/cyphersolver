@@ -47,7 +47,7 @@ Bernardo Montalvo searched for the starting letters of the four rows on each tel
 - All 456,976 keys of this kind were tried on t5 alone. The best is L, T, R, L. With nothing changed it reads the other five.
 - Score of the six with the key: -2.262. Best of 2000 keys with random starting letters: -5.048. Best of 2000 shuffled keys: -7.147.
 Details in [verification/MEASURE.txt](verification/MEASURE.txt).
-- To repeat it: `python verification/key_test.py quijote.txt` (Python with numpy, a few seconds).
+- To repeat it: `python verification/key_test.py quijote.txt` (Python with numpy, a few seconds). The maintainers' AI reviewer ran it again on 26 December 2026, with the same figures.
 
 ## Transcription doubts
 - t1: 52 19 98 54 18 16 07 51 (eleventh run, groups 5 to 12) - read: as given, under the printed word TELEGRAMA; 54 could be 34, 18 could be 13 or 48; checked: image, blind second reading, decode; they give the end of *les* and *descarr* of *descarriló*

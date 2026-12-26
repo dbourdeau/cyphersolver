@@ -266,7 +266,7 @@ decipherment named. No images are offered online.
 
 ## Remaining gaps
 
-- No. 131, the whole cipher (465 groups) - blocker: needs-physical-access; key v3 gives 82.0% of the firm groups an active value but builds no sentence; 47 codes occur only in no. 131; more decipherments in the same key are in the same carton (see Escalation; no. 132 and 128-129 first)
+- No. 131, the whole cipher (465 groups) - blocker: needs-physical-access; key v3 gives 82.0% of the firm groups an active value but builds no sentence; 46 codes occur only in no. 131; more decipherments in the same key are in the same carton (see Escalation; no. 132 and 128-129 first)
 - The photographs: every transcription here (nos. 130, 131, 170, 171) is unverified - blocker: needs-physical-access; no image exists outside the contributor's phone (48 photographs of the microfilm reader screen, not committed; the AN record has no public images). To do: ask the contributor for the photographs, or for reader exports at the next visit, so that at least a sample of groups can be checked (not yet asked)
 - The no. 131 consensus does not rebuild from the committed files - blocker: needs-physical-access; the cipher-only extracts it was made from are with the contributor, not in the pull request; the 465 groups were confirmed by an independent count
 - No. 172 (6 Mar 1814) - blocker: needs-physical-access; not photographed, starts at f. 977; Fain no. 29 is a candidate for its plaintext

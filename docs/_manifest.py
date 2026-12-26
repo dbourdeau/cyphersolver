@@ -3971,7 +3971,7 @@ PAGES = [
     dict(slug='caulaincourt1814', label='Caulaincourt to Napoleon 1814', year='1814', y=1814.15, place='Ch&acirc;tillon-sur-Seine &rarr; Napoleon', st='stuck', stt='not solved',
          title='Caulaincourt&rsquo;s cipher letter to Napoleon from Ch&acirc;tillon, 25 February 1814',
          blurb='Caulaincourt&rsquo;s report to Napoleon of 25 February 1814 from the Congress of Ch&acirc;tillon is mostly in a numeric nomenclator, with no decipherment. A volunteer photographed it on microfilm with two sibling letters in the same key that carry decipherments of the time, and a partial key was rebuilt from them. Applied to the letter it gives firm values for 132 of 465 groups and no sentence. Not solved.',
-         quote='&ldquo;d &middot; une &middot; [1013] &middot; [231] &middot; qui &middot; etait?&rdquo; &middot; 132 of 465 groups',
+         quote='361 of 440 firm groups have a value, but no sentence builds',
          rights='Archives nationales, AF/IV/1676 (transcriptions from a volunteer&rsquo;s photographs; no public images)'),
     dict(slug='canterac1824', footer_date='December 2026', label='Canterac, Abancay 1824', year='12 September 1824', y=1824.7, place='Abancay &rarr; Peru', st='partial', stt='key recovered, partial',
          title='To the rear of Cuzco: Canterac to Manuel S&aacute;nchez, Abancay, 12 September 1824',
