@@ -112,6 +112,7 @@ Scripts: `fetch.py`, `ecimg.py` (e-codices pages), `blbimg.py` (BLB pages), `blb
 ## Left
 
 1. Bischoff in *Libri Sancti Kyliani* (1952) 52 f.: does he print the Karlsruhe text? Must be answered before the reading is called new.
-2. Proposal: try the Vienna alphabet on Clm 6411, f. 1r (catalogue entry blocked for want of any sign value) and on Paris lat. 12048, f. 264r.
+2. The Vienna alphabet was tried on Clm 6411, f. 1r the same day: no reading (`research/clm6411/NOTES.md`). Proposal: try it on Paris
+   lat. 12048, f. 264r.
 3. Bischoff's reprint with additions (*Mittelalterliche Studien* III, 1981) and Nievergelt's book on scratched runes were not opened.
 4. The hand of the strip in Aug. perg. 176 needs a date from a palaeographer.
