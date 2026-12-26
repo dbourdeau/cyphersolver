@@ -107,6 +107,7 @@ Matehuala could not read the telegram. Its answer reached San Luis Potosí the s
 
 - In the file: the clear telegram of image 831 gives the substance; no decipherment is on or beside the draft in images 830-836.
 - In this repository, 26 Dec 2026 (main 8c3eb5033e1, catalogue, leads, targets, issues and open pull requests): nothing on this telegram.
+- Roberto Narváez has published Mexican army ciphers of these years from the archive of the defence ministry: "Algunos ejemplos de criptografía militar mexicana (1860-1879)", *Historia Mexicana* 65/2 (2015), pp. 841-886, and the matching chapter of his book *Criptografía diplomática, política y militar en México (1813-1926)* (2019), pp. 181-211. We searched the text of both for 1879, San Luis Potosí, Matehuala and Zacatecas on 26 Dec 2026. Neither has this telegram. Two of its cases come close. General Larrañaga's three telegrams from San Luis Potosí of September 1869 also use two-figure numbers, with another key: there 16, 57, 12, 22, 27, 44 are L, O, S, A, R, D; here they are J, B, F, Ñ, L, LL. The telegram of B. Dávalos from Mazatlán, 28 July 1879, uses three-figure numbers and code words.
 - DECODE, HCPortal and Cryptiana were not searched. We make no claim of priority.
 
 ## Transcription doubts
