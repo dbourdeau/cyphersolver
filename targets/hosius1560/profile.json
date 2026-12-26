@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "target": "hosius1560",
+ "title": "Stanislaus Hosius to Pius IV, Vienna, 2 May 1560: cipher passage (ASV Nunz. Germania 64 f. 117; Nuntiaturberichte II,1 no. 4b; catalogue 11843)",
+ "documents": [
+  {
+   "id": "4b",
+   "read": "not read",
+   "shelfmark": "Archivio Segreto Vaticano, Nunziatura di Germania 64, f. 117 (original, autograph)",
+   "date": "2 May 1560",
+   "year": 1560,
+   "country": "Papal States",
+   "route": "Vienna -> Rome",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The edition (Nuntiaturberichte II,1, 1897, p. 22 n. 1) prints the figures and says the Vatican and Vienna cipher offices could not decipher them."
+   },
+   "length": {
+    "tokens": 165,
+    "distinct": 11,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Nuntiaturberichte aus Deutschland II,1 (1897) p. 22 note 1, page image archive.org nuntiaturberich00kommgoog leaf n136; read by Claude from the image",
+    "image_quality": "good",
+    "notes": "Print only; the manuscript has not been seen. A sign printed as T occurs 8 times."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "summary": "Figures run together, with some groups set off by points and a sign printed as T; the key of the Hosius-Borromeo correspondence is lost. Four kinds of system tested ciphertext-only with controls (two-figure homophones, the alphabetical-column design of Meister's 1560s keys, single-figure vowels after the Delfino key, Elio-type polyphony): none gave a reading.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 11,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "doubled_letters": "unknown",
+  "sibling_key": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Deciphered in Rome in May 1560 (Borromeo 18 May 1560; Hosius 5 June 1560, Nuntiaturberichte II,1 nos. 6 and 10a); no copy of that decipherment is known, and the edition (1897) says the key is lost. Its existence was found during the attempt; the decipherment itself was not found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Nithin Nagarajan asked for a ciphertext-only attempt; Claude chose the target from the join.txt list.",
+  "tools": [
+   "archive.org page images and OCR text",
+   "Meister 1906 (archive.org)",
+   "Python",
+   "lang la-letters and it-cinquecento models"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Page images and OCR text of Nuntiaturberichte II,1 from archive.org.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Five printed lines of figures read from the page image (p. 22 n. 1): 165 signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Meister 1906, sections II-IV (keys 1539-1570): no key for Hosius or the bishop of Ermland.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Meister's key for Zaccaria Delfino, nuncio at the imperial court before 1564 (same family of system), applied with a parse allowing the null 6 and single-figure vowels: no sense.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "statistics",
+   "what": "Figure counts: 6 and 8 are the most frequent (27 each of 157); no single figure, removed as a null, leaves even-length groups.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "what": "Meister-family design (a null figure that occurs in no other number) tested against the groups set off by points: 6 and 8 both occur inside such groups, so neither is a null of that kind.",
+   "result": "ruled out",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "what": "Found a 29-figure name string in Borromeo's letter to Hosius of 13 Jan 1561 (same volume, p. 187), very probably in the same key; its referent (someone in France opposing the council bull) is a possible crib.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Free homophonic annealing (la-letters, order 4, unspaced) on pairs cut from each group, each figure tried as a null; shuffled-token controls (work/homsolve.py).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "key-structure hypothesis"
+   ],
+   "what": "Annealing under the alphabetical-column rule of Meister's 1560s keys, Latin and Italian models, every null choice; real scores inside the range of 5 shuffled controls each (work/colsolve.py).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "Each solver run repeated on 5 shuffles of the same tokens; no real run beat its controls.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Lasry's 1568 polyphonic papal key (alessandrino1568) applied by beam search: -3.02 per figure, gibberish.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "beam/DP decoding"
+   ],
+   "what": "Flexible split after the Delfino key (single-figure vowels and null, column rule for pairs), six null choices, shuffled controls (work/flexsolve.py): degenerate optima or below controls.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "beam/DP decoding"
+   ],
+   "what": "Polyphonic (Elio type) assignment annealed with beam decoding, Latin (la-letters, la) and Italian (it-cinquecento), 4 shuffled controls each (work/polysolve.py): real -2.08 to -2.12 per figure vs controls -2.06 to -2.17.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "The volume shows the passage was deciphered in Rome in 1560 (Borromeo 18 May 1560 postscript; Hosius 5 June 1560: 'lecta sunt et intellecta'); a 16th-c. copy of the decipherment of Hosius's cipher letter of 2 April 1561 is in Modena (edition p. 238).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "Ciphertext-only attempt with shuffled controls under four system hypotheses gave no reading; the key is lost and the key material (Rome's 1560 decipherment, the figures of Hosius's 2 April 1561 letter with its Modena decipherment) is not online.",
+  "contribution": [
+   "transcription"
+  ],
+  "class": "not read",
+  "fraction_read": 0,
+  "verification": [],
+  "gaps": [
+   {
+    "blocker": "no-key-material",
+    "item": "The whole passage, 165 signs: key lost; Rome's 1560 decipherment and the 2 April 1561 figures (decipherment in Modena) not online."
+   },
+   {
+    "blocker": "needs-physical-access",
+    "item": "The figures and the sign printed as T: a photograph of fol. 117 is needed."
+   }
+  ],
+  "notes": "Not read. Claim #4327. Attempt closed for now on 26 Dec 2026; the passage stays open on archival key material."
+ }
+}
