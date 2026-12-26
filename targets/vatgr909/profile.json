@@ -1,0 +1,193 @@
+{
+ "schema_version": 1,
+ "target": "vatgr909",
+ "title": "Vat. gr. 909, f. 295r: the monk Ananias, a note in doubled numerals in a manuscript of Euripides",
+ "documents": [
+  {
+   "id": "f295r",
+   "read": "read",
+   "shelfmark": "Vatican Library, Vat. gr. 909, f. 295r (image 593)",
+   "date": "note of the 15th century (Schreiner 1988) in a book of the late 13th",
+   "year": 1450,
+   "country": "unknown",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 14,
+    "distinct": 8,
+    "unit": "code groups",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DigiVatLib (digi.vatlib.it), full-size IIIF images",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Counted by decode.py."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each Greek letter is written as two numbers that add up to its value as a numeral.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 8,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 1,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "not applicable",
+  "sibling_key": "none",
+  "notes": "Nu is written both 25 + 25 and 20 + 30. Distinct symbols counts pairs."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "None found: Schreiner 1988 names the system and says the sense escapes him; Mastronarde on the hands of V, DECODE and web searches have nothing.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Asked for a sweep of the Vatican Library for unread ciphertext, then for the four readings to be written up as targets. No hint on this target.",
+  "tools": [
+   "decode.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Note found through the phrase \"sensus me effugit\" in the printed catalogue; full-size image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "what": "Catalogue points to the doubled letters of Gardthausen II, p. 315 (Wessely 1904): two numbers whose sum is the letter.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "14 pairs give \"ho Ananias mnachos\", Ananias, monk; one letter left out by the writer.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "what": "The two other strings on the page tried as pairs of the same system: no sense.",
+   "result": "failed",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "No earlier reading found; prosopographies (PLP, RGK) not seen.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "Published system applied unchanged; 14 letters, too short for a letter model"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The catalogue of 1988 names the system and its description in Gardthausen but could not read the text; the system was applied unchanged.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "cipher.txt with key.tsv: 14 of 14 pairs",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "wessely",
+    "role": "key or decipherment used",
+    "note": "explained the two-number system in 1904 (Wiener Studien 26, p. 185); described by Gardthausen in 1913"
+   },
+   {
+    "who": "schreinerp",
+    "role": "pointer",
+    "note": "named the system in his catalogue of 1988, pp. 106-108"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "f295r",
+    "label": "f. 295r, foot",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "read",
+    "language": "Greek",
+    "cipher_words": 3,
+    "holes": 1,
+    "floor_used": true,
+    "read_share": 0.667,
+    "summary": "A note in doubled numerals under the end of the Trojan Women gives a name, 'Ananias, monk'. The hand is of the 15th century (Schreiner). A prayer in ordinary letters stands above it.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-26",
+     "note": "A name and a title; one letter of the title was left out by the writer."
+    }
+   }
+  ],
+  "notes": "Three words, one with a supplied letter: read under the rule for texts of fewer than 40 words (at most two holes). No person has checked it."
+ }
+}

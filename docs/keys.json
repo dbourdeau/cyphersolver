@@ -1,5 +1,9 @@
 {
  "keys": [
+  {"id": "k-madrid1628", "label": "Key to the Madrid newsletters of 1628 in Vatican Urb. lat. 1114", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": 1628, "note": "20 letters, one sign each, and a second sign for o. targets/madrid1628/key.tsv."},
+  {"id": "k-greek-numeral-sums", "label": "Greek letters written as two numbers that add up to their value", "kind": "contemporary key", "by": "Greek scribal convention, described by Carl Wessely, 1904", "year": null, "note": "Dated uses of 1020, 1105 and 1107 in V. Gardthausen, Griechische Palaeographie II (1913), pp. 314-316."},
+  {"id": "k-vatgr308", "label": "Key to the invented signs in Vatican Vat. gr. 308, f. 361r", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "11 of 15 signs have a value; spelled by sound. targets/vatgr308/key.tsv."},
+  {"id": "k-palgr385", "label": "Key to the invented signs in Vatican Pal. gr. 385, f. 114v", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "17 of 19 signs have a value, three of them shortened endings. targets/palgr385/key.tsv."},
   {"id": "k-lasry-code97-1219-jul1918", "label": "Code 97 (9700) with additive 04960823457091720, indicator 1219, Berlin to Stockholm, 26–27 July 1918 (Lasry, WWI Cipher Repository)", "kind": "scholar's key", "by": "George Lasry", "year": 1918, "found": 2026, "note": "German Foreign Office code with an additive subtracted figure by figure, running on over the groups after 1219. Additive recovered on 8 Dec 2026 against the Foreign Office plaintext drafts of Nr. 1010 and 1012 (PAAA RZ 201/6138). Code values and additive are relative: one constant may shift all of them. ww1ciphers.com/code/hat-97."},
   {"id": "k-lasry-code4401-1918", "label": "Code 4401, German Foreign Office, a repaginated variant of 13040 (Lasry, WWI Cipher Repository)", "kind": "scholar's key", "by": "George Lasry", "year": 1918, "found": 2026, "note": "The groups are turned into those of 13040 through page tables (TNA ADM 223/764–765). ww1ciphers.com/code/4401."},
   {"id": "k-lasry-code12900-1918", "label": "Code 12900, German Foreign Office, a repaginated variant of 18470 (Lasry, WWI Cipher Repository)", "kind": "scholar's key", "by": "George Lasry", "year": 1918, "found": 2026, "note": "The groups are turned into those of 18470 through page tables (TNA ADM 223/764–765). ww1ciphers.com/code/12900."},
@@ -10432,6 +10436,10 @@
   }
  ],
  "links": [
+  {"key": "k-madrid1628", "target": "madrid1628", "how": "rebuilt from", "note": "From f. 695r and the decipherment of the time on f. 696r."},
+  {"key": "k-greek-numeral-sums", "target": "vatgr909", "how": "read unchanged", "note": "All 14 pairs."},
+  {"key": "k-vatgr308", "target": "vatgr308", "how": "rebuilt from", "note": "From the repeated signs of the note itself."},
+  {"key": "k-palgr385", "target": "palgr385", "how": "rebuilt from", "note": "From the repeated signs of the note itself."},
   {"key": "k-lasry-code97-1219-jul1918", "target": "stockholm1918", "how": "partial", "note": "w763 and w765 deciphered in part (82% and 78% of the code groups have a meaning); w735 gives one word; w2635, with the same indicator, is not deciphered, the additive of 2 July being unknown"},
   {"key": "k-lasry-code4401-1918", "target": "stockholm1918", "how": "read unchanged", "note": "w749, w746 and w512 deciphered, w513 in part"},
   {"key": "k-lasry-code12900-1918", "target": "stockholm1918", "how": "read unchanged", "note": "w752, of which only 73 of 120 groups survive"},
@@ -17711,6 +17719,9 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-madrid1628"},
+  {"source": "s-cyphersolver", "key": "k-vatgr308"},
+  {"source": "s-cyphersolver", "key": "k-palgr385"},
   {"source": "s-lasry", "key": "k-lasry-code97-1219-jul1918"},
   {"source": "s-lasry", "key": "k-lasry-code4401-1918"},
   {"source": "s-lasry", "key": "k-lasry-code12900-1918"},
@@ -21238,6 +21249,13 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {"key": "k-greek-numeral-complement", "target": "vatgr308", "note": "not this cipher; the signs are invented"},
+  {"key": "k-coislin126", "target": "vatgr308", "note": "tried; the signs are different"},
+  {"key": "k-supplgrec223", "target": "vatgr308", "note": "tried; the signs are different"},
+  {"key": "k-greek-numeral-complement", "target": "palgr385", "note": "not this cipher; the signs are invented"},
+  {"key": "k-coislin126", "target": "palgr385", "note": "tried; the signs are different"},
+  {"key": "k-supplgrec223", "target": "palgr385", "note": "tried; the signs are different"},
+  {"key": "k-vatgr308", "target": "palgr385", "note": "tried; the signs are different"},
   {"key": "k-duhart1926", "target": "laredo1926", "note": "Its letter pairs do not fit these letters."},
   {"key": "k-duhart1921", "target": "laredo1926", "note": "Its letter pairs do not fit these letters."},
   {"key": "k-reyes-border1890", "target": "hernandez1891", "note": "Tried on the 13 numbers without a result; Hernández had his own key."},
