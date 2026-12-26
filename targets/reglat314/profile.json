@@ -21,7 +21,7 @@
         "partial": true
       },
       "length": {
-        "tokens": 784,
+        "tokens": 788,
         "unit": "code groups",
         "measured": true,
         "file": "reading.txt"
@@ -193,6 +193,22 @@
       ],
       "what": "Rough tokens of the charter against 5,207 early medieval charters (1.3 million words): 35, shuffled 44",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "Compared the transcription with Bethmann's (Archiv 12, p. 274, notes of 1854) and corrected formula A l. 1 and formula B ll. 15-17; formula B's opening now makes connected sense",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "solver",
+      "technique": [
+        "plaintext matching",
+        "automated search (unspecified)"
+      ],
+      "what": "Both formulas against Bischoff, Salzburger Formelbücher und Briefe (1973), which lists the leaf without a source, and formula B again, corrected, against all 37 texts: best 43 on the three scent words already ruled out, shuffled 36; formula A 31, shuffled 27, on a letter that does not agree with the leaf",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -239,6 +255,11 @@
         "who": "bischoff",
         "role": "prior solution",
         "note": "named the parts of the leaf and resolved the opening of formula A, MIÖG 62 (1954) p. 4 no. 7"
+      },
+      {
+        "who": "bethmann",
+        "role": "transcription",
+        "note": "first printed transcription of parts of the leaf, Archiv 12, p. 274"
       }
     ]
   }
