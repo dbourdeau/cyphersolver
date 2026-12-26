@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "target": "polad1921",
+ "title": "Telegram \"To Polad O Dublin\" from Limerick, copied by I.R.A. intelligence, December 1921",
+ "documents": [
+  {
+   "id": "polad",
+   "read": "read in part",
+   "shelfmark": "Military Archives (Ireland), Collins Papers, IE/MA/CP/5/2/1 (xciv), PDF p. 94, para. 6(b)",
+   "date": "on or before 6 December 1921",
+   "year": 1921,
+   "country": "Ireland",
+   "route": "\"Forker\", Limerick -> \"Polad\", Dublin",
+   "places": {
+    "from": "Limerick",
+    "to": "Dublin"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 105,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_01.pdf#page=94",
+    "image_quality": "good",
+    "notes": "All 105 letters compared with the page by the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition, 16 columns, keyword IRISHPARLIAMENTS, last row not filled.",
+  "symbol_kind": "letters",
+  "word_division": "none",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "keyword-derived"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading in the file or found by web search (contributor). Mahon and Gillogly, Decoding the IRA, was not checked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Sabo directed the work. No person has checked the reading.",
+  "tools": [
+   "Python scripts"
+  ],
+  "models": [
+   "Claude Opus and Claude Fable 5.2, run by Andrew Sabo"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis"
+   ],
+   "what": "Letter counts of plain English, no period: a transposition.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "automated search (unspecified)",
+    "language-model scoring"
+   ],
+   "what": "Single columnar transpositions of widths 2 to 30: readable English at width 16 only. The score alone does not single it out (20 shuffles did as well or better); the share of letters in long English words does (38% against 16% at best).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Phrases of 16 letters in one to three words: only IRISH PARLIAMENTS has the recovered column order.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Maintainers' review: 105 letters compared with the page; 99 of 105 letters and 16 of 23 words by the key alone; seven words looked for are all there, at most two in 20,000 random column orders.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Column order found by a search on the ciphertext; the keyword found afterwards gives the same order.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.696,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "16 of 23 cipher words by the key alone, AAA counted as a word (python decode.py --check gives 17 with YE). Six words have one wrong letter in the typed copy; YE is open. By letters 99 of 105.",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "file": "transcription.txt",
+   "verdict": "pass",
+   "notes": "The keyword is a phrase that gives exactly the order found by the search. Seven words looked for: all with the key, at most two in 20,000 random orders."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "new cipher with solution",
+    "note": "Transcription, key and reading, with Claude; CC BY 4.0, script MIT.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4302"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "one letter each in evidence, both, you, yesterday, Harrisons, proved",
+    "blocker": "needs-physical-access",
+    "detail": "wrong in the I.R.A. typed copy, the only one known"
+   },
+   {
+    "item": "YE at the end",
+    "blocker": "too-short",
+    "detail": "perhaps filling"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "polad",
+    "label": "Telegram to Polad, Dublin",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.696,
+    "cipher_words": 23,
+    "holes": 7,
+    "floor_used": false,
+    "summary": "Most damning evidence was found on \"both\" and sent yesterday; Harrison's papers go today; Hehir is proved to be a Brigade I.O.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4302 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Three complete English messages in telegram style. Six single letters are corrected; no word is supplied."
+    }
+   }
+  ],
+  "key_file": [
+   "key.txt"
+  ],
+  "key_evidence": "A meaningful phrase of 16 letters gives exactly the column order found from the ciphertext.",
+  "notes": "No image in the repository."
+ }
+}
