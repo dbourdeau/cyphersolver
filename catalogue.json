@@ -578177,6 +578177,82 @@
    "difficulty": 4,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12267 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed."
+  },
+  {
+   "id": 12799,
+   "counted": true,
+   "year": 1450,
+   "date": "15th-century note",
+   "title": "Vat. gr. 925, f. 1v: one cipher-like word the catalogue could not explain",
+   "correspondents": "unknown",
+   "place": "unknown (Byzantine)",
+   "language": "Greek",
+   "region": "Other",
+   "period": "15th century",
+   "shelfmark": "Vatican City, BAV, Vat. gr. 925",
+   "folio_note": "f. 1v",
+   "cls": "C",
+   "status": "Schreiner 1988 p. 157 prints an eight-letter word in cipher and says 'nescimus quid hoc sibi voluerit'. Simple Greek systems tried here give no word.",
+   "why": "one cipher-like word the catalogue could not explain",
+   "importance": 2,
+   "solvability": 1,
+   "difficulty": 4,
+   "score_note": "Vetted 26 Dec 2026: eight letters, so a reading can hardly be proved without the second note on f. 202",
+   "verify": "Order images of f. 1v and f. 202. The signs of the note on f. 202, which Schreiner read, would give the system to try on f. 1v",
+   "links": [
+    {
+     "label": "DigiVatLib",
+     "href": "https://digi.vatlib.it/mss/Vat.gr"
+    }
+   ],
+   "seen": "transcription",
+   "prior_art": "Schreiner 1988 prints it and gives no reading; Pinakes, DBBE and DECODE: nothing further (26 Dec 2026)",
+   "needs_archive_scan": "yes",
+   "access_note": "Not digitised at digi.vatlib.it on 26 Dec 2026",
+   "source": "Vatican early books sweep, 26 Dec 2026 (research/sweep_2026-12-26_vatican_early/)",
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-26",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "Schreiner, Codices Vaticani Graeci 867-932 (1988), p. 157, read on the page image at archive.org (item 01-giovanni-mercati-ed.-codices-vaticani-graeci-1-329, volume 04)",
+     "extent": "One word of eight letters between two crosses, printed in full; the leaf (f. 1v) is not digitised",
+     "cipher": "ωβοψχωψσ between crosses. Schreiner: 'In f. 1v litteris cryptographicis scriptum est + ωβοψχωψσ + sed nescimus quid hoc sibi voluerit' (we do not know what it means). He reports no gloss."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search for Vat. gr. 925, Maurianos and Vaticanus graecus: no relevant record (26 Dec 2026; the search is shallow).",
+     "tomokiyo": "Cryptiana: Greek and Byzantine items and Vat. gr. are not named on the articles index or the unsolved list.",
+     "lasry": "No Vat. gr. codex is named on GL.htm.",
+     "edition": "Schreiner 1988, pp. 155-157, is the catalogue that covers the codex. It prints the word and says it is not understood; its index has 'Cryptographice scripta: non intellegitur 925'.",
+     "literature": "Pinakes 67556 and the DBBE entry on Emmanuel Maurianos (persons/1286) opened: no mention of the word. Not opened: Giannachi 2018, 2019 and 2023, Irigoin 1952 and 1958 and Cariou 2014, which use the codex for its texts."
+    },
+    "key_check": "The common Byzantine reversal within alpha-theta, iota-koppa and rho-sampi gives σηλτυστω, no word forwards or backwards. All 23 shifts and the reversal of the 24-letter alphabet give no word either.",
+    "key_in_volume": "Schreiner read a second cipher note in the same codex, ff. 202 and 202v: 'ἐτοῦτο τὸ χαρτὴν ἔνε Μανουὴλ τοῦ Μαυριανοῦ' (this book belongs to Manuel Maurianos). He does not print its signs or name its system, so that key could not be tested.",
+    "duplicates": "known.py on Vat. gr. 925: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "web: Manouel Maurianos copyist Vaticanus graecus 925 Oppian Pindar cryptogram f. 1v f. 202 Repertorium",
+      "result": "nothing on either cipher note"
+     },
+     {
+      "query": "web: Vat. gr. 925 Pindaro Oppiano nota crittografica Giannachi codice E",
+      "result": "only the Pinakes record, which names the copyist and not the note"
+     },
+     {
+      "query": "Schreiner 1988 full text: cryptographice, nescimus",
+      "result": "the word on p. 157 and the index entry non intellegitur"
+     },
+     {
+      "query": "DBBE persons/1286, Emmanuel Maurianos",
+      "result": "lists Salamanca 280 and Vat. gr. 58, no cipher note"
+     }
+    ],
+    "verdict": "open"
+   },
+   "repository": "bav"
   }
  ]
 }

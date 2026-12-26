@@ -86008,7 +86008,8 @@
    "needs_archive_scan": "no",
    "access_note": "free on DigiVatLib, canvases 0246-0249, with UV images",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Being read in pull request #4329 (targets/reglat314, 41% to 57% of the words so far); the verdict follows that work. Bethmann (Archiv 12, p. 274), Wilmart 1945 p. 190, Bischoff 1954 no. 7 and Bischoff 1973 p. 63 give no reading beyond one opening. Not opened: Bischoff, Mittelalterliche Studien III (1981), pp. 120-148, no. 7. (research/vetting_2026-12-26_early_medieval/vetting.json)"
   },
   {
    "id": 12793,
@@ -86047,7 +86048,42 @@
    "needs_archive_scan": "no",
    "access_note": "free on DigiVatLib",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-26",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "https://digi.vatlib.it/view/MSS_Vat.lat.3833, ff. 88v-90r; Wolf von Glanvell, Die Kanonessammlung des Kardinals Deusdedit (1905), Book III cc. 214 ff.",
+     "extent": "About 60 rent entries on four pages, viewed at 1,767 px or more by the sweep session",
+     "cipher": "No message in cipher. The leases are in plain Latin; four or five unexplained signs stand only where a sum of rent belongs, beside ordinary numerals and before \"sol\" or \"siliquas\"."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search for Vat. lat. 3833 and Deusdedit: no relevant record (26 Dec 2026).",
+     "tomokiyo": "Cryptiana: Deusdedit and Vat. lat. are not named on the articles index or the unsolved list.",
+     "lasry": "Deusdedit is not named on GL.htm.",
+     "edition": "Wolf von Glanvell 1905 prints dots for the signs and reports that Stevenson took them for Roman cursive numerals, fractions among them.",
+     "literature": "Fabre, Etude sur le Liber censuum (1892), and the Fabre-Duchesne Liber censuum scans on archive.org were searched by word: no reading of the signs found. The OCR is poor, so this is weak evidence."
+    },
+    "key_check": "No key is involved. The sum on f. 89v was tested by the sweep session and does not fix the value of any sign.",
+    "duplicates": "known.py on Vat. lat. 3833 and Deusdedit: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "archive.org full text, Fabre, Etude sur le Liber censuum: Deusdedit, siliqua, Zacharias",
+      "result": "mentions of the collection, nothing on the signs"
+     },
+     {
+      "query": "archive.org full text, Liber censuum (Fabre-Duchesne), two scans: Pelagiana, Glanvell, Stevenson, chiffre",
+      "result": "the lease of the massa Pelagiana is indexed; no comment on the numerals"
+     },
+     {
+      "query": "web: Deusdedit Collectio canonum numerals signs leases Gregory II Liber censuum fractions",
+      "result": "no study that gives the values"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "A numeral notation, not secret writing: the signs replace only the figures of rents in plain Latin leases, and the 1905 editor reports Stevenson's view that they are Roman cursive numerals with fractions. Their values are still unknown, which is a question for palaeographers."
+   }
   },
   {
    "id": 12794,
@@ -86082,7 +86118,8 @@
    "needs_archive_scan": "no",
    "access_note": "free online; the site blocks scripts, open it in a browser",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Not shown to be a message: Bischoff 1954 no. 57 says 'Ungelesen; etwa ein Zeichenalphabet' (unread, perhaps a sign alphabet), and the leaf shows one faint row of 12 to 14 signs with no sure repeat. Not opened: Bischoff, Mittelalterliche Studien III (1981), no. 57; De Meyier, Codices Vossiani Latini II (1975), on VLQ 63; Derolez, Runica Manuscripta. (research/vetting_2026-12-26_early_medieval/vetting.json)"
   },
   {
    "id": 12795,
@@ -86121,7 +86158,8 @@
    "needs_archive_scan": "no",
    "access_note": "free online",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Ornament is not excluded: seven signs in the shaft of an initial, none repeated. The library's description (Anderson and Black) calls them 'Undeciphered cryptographs' and refers to Bischoff, Mittelalterliche Studien III (1981), p. 132 no. 58 and Taf. III, which could not be opened; CLA VIII 1148 was not opened either. (research/vetting_2026-12-26_early_medieval/vetting.json)"
   },
   {
    "id": 12796,
@@ -86156,7 +86194,42 @@
    "needs_archive_scan": "partly",
    "access_note": "free online, but the line ends are hidden by the binding",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-26",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "https://bibliotheca-laureshamensis-digital.de/bav/bav_pal_lat_216/0146/image (f. 70v), with MGH SS rer. Merov. VI (1913), p. 312, and Bischoff 1954 p. 5 no. 11e",
+     "extent": "Two short red lines between chapters of the Life of St Lambert; the line ends run into the binding",
+     "cipher": "\"+ FGPFN ha.. / RMDN NPMFN : cuoa..\": each vowel written as the next letter of the alphabet."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search for Pal. lat. 216 and Lorsch: no relevant record (26 Dec 2026).",
+     "tomokiyo": "Cryptiana: Lorsch and Pal. lat. are not named on the articles index or the unsolved list.",
+     "lasry": "Lorsch and Pal. lat. are not named on GL.htm.",
+     "edition": "MGH SS rer. Merov. VI (1913), p. 312, text read: 'Ego enhm(?) in di nomen, interpretante W. Levison' (di for dei), with the last word left unread.",
+     "literature": "Bischoff 1954 no. 11e: perhaps '+ Ego enim in (?) dei nomen'."
+    },
+    "key_check": "The known system (vowel replaced by the next letter) gives ego and nomen. The rest is a physical gap in the gutter.",
+    "duplicates": "known.py on Pal. lat. 216: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "MGH SS rer. Merov. VI full text on archive.org: Palatinae lat. n. 216",
+      "result": "the edition prints the entry and Levison's reading, p. 312"
+     },
+     {
+      "query": "Bischoff 1954, page image, no. 11e",
+      "result": "a tentative reading, the same but for one word"
+     },
+     {
+      "query": "web: Pal. lat. 216 f. 70v cryptogram Ego enim in dei nomen Lorsch",
+      "result": "nothing later found"
+     }
+    ],
+    "verdict": "partly_read",
+    "closed": "Read in print in 1913: W. Levison in MGH SS rer. Merov. VI, p. 312, 'Ego enhm(?) in di nomen', last word unread; Bischoff 1954 no. 11e agrees but for one word. What is missing is hidden in the binding."
+   }
   },
   {
    "id": 12797,
@@ -86191,7 +86264,42 @@
    "needs_archive_scan": "no",
    "access_note": "free online",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-26",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "http://diglib.hab.de/mss/14-weiss/start.htm?image=00086 (f. 40v), with Bischoff 1954 p. 9 no. 37 and his drawing on p. 24",
+     "extent": "One name of eleven signs in red, after the black name Adallandus",
+     "cipher": "Eleven signs in an invented or Greek-like alphabet, signs 3 and 9 alike, 4 and 8 alike, 2 and 10 alike."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search for Weissenburg and Wolfenbuttel: no record of this codex (26 Dec 2026).",
+     "tomokiyo": "Cryptiana: Weissenburg is not named on the articles index or the unsolved list.",
+     "lasry": "Weissenburg is not named on GL.htm.",
+     "edition": "Butzmann, Die Weissenburger Handschriften (1964), was not found online, so it may read the name more fully.",
+     "literature": "Bischoff 1954 no. 37, page image read: beside 'adallandus' in another system, in red, the name '. . dinfridus (?)'."
+    },
+    "key_check": "Bischoff's values repeat consistently; sign 2 equals sign 10 (u), which leaves only the first letter open.",
+    "duplicates": "known.py on 14 Weiss.: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Google Books: \"Weiss. 14\" \"adallandus\" Butzmann",
+      "result": "no exact hit; Kleiber 1971 and the HAB 1972 volume name Adallandus only"
+     },
+     {
+      "query": "web: Weissenburg 14 Adallandus dinfridus scribe cipher Butzmann",
+      "result": "nothing on the second name"
+     },
+     {
+      "query": "Zeuss, Forstemann and the Weissenburg list in the Libri confraternitatum (sweep session): -udinfrid",
+      "result": "no such name"
+     }
+    ],
+    "verdict": "partly_read",
+    "closed": "Read in print but for its start: Bischoff 1954, p. 9 no. 37, '. . dinfridus (?)'. The sweep adds the second letter (u), so one letter of a name is open."
+   }
   },
   {
    "id": 12798,
@@ -86226,43 +86334,8 @@
    "access_note": "Digitised from microfilm only (image 6); needs a colour photograph",
    "source": "Vatican early books sweep, 26 Dec 2026 (research/sweep_2026-12-26_vatican_early/)",
    "ark": "",
-   "scored": "sweep"
-  },
-  {
-   "id": 12799,
-   "counted": true,
-   "year": 1450,
-   "date": "15th-century note",
-   "title": "Vat. gr. 925, f. 1v: one cipher-like word the catalogue could not explain",
-   "correspondents": "unknown",
-   "place": "unknown (Byzantine)",
-   "language": "Greek",
-   "region": "Other",
-   "period": "15th century",
-   "shelfmark": "Vatican City, BAV, Vat. gr. 925",
-   "folio_note": "f. 1v",
-   "cls": "C",
-   "status": "Catalogue prints a ten-letter word and says 'nescimus quid hoc sibi voluerit'. The common reversal was tried here and gives no sense.",
-   "why": "one cipher-like word the catalogue could not explain",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Length unknown or very short; may be a simple system",
-   "verify": "Order or wait for a photograph; try the common Greek reversal and doubled numerals first.",
-   "links": [
-    {
-     "label": "DigiVatLib",
-     "href": "https://digi.vatlib.it/mss/Vat.gr"
-    }
-   ],
-   "seen": "catalogue",
-   "prior_art": "known.py: no hits. DECODE not searched for this shelfmark.",
-   "needs_archive_scan": "yes",
-   "access_note": "Not digitised at digi.vatlib.it on 26 Dec 2026",
-   "source": "Vatican early books sweep, 26 Dec 2026 (research/sweep_2026-12-26_vatican_early/)",
-   "ark": "",
-   "access": "archive",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Ciphertext not legible: Devreesse 1950 (pp. 334-336) says only 'F. 3 imo arcana quaedam', without calling it cipher letters. DigiVatLib image 6, seen at 2,368 px, is a black-and-white microfilm with two broken, faint lines at the foot of f. 3, and no letter is certain. It needs a photograph from the Vatican Library, best in UV light. (research/vetting_2026-12-26_early_medieval/vetting.json)"
   },
   {
    "id": 12800,
@@ -86298,7 +86371,8 @@
    "source": "Vatican early books sweep, 26 Dec 2026 (research/sweep_2026-12-26_vatican_early/)",
    "ark": "",
    "access": "archive",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Schreiner, Texte zur spaetbyzantinischen Finanz- und Wirtschaftsgeschichte (Studi e testi 344, 1991), edits account notes in Vatican manuscripts and Pinakes lists it for this codex; only a paid PDF was found, so it was not opened. Devreesse 1950, pp. 325-326, calls the notes on ff. 6 and 7v expenses and those on ff. 92v and 198v 'cryptographica', cf. ff. 173v, 174, 200v. Not digitised on 26 Dec 2026. The last four places may stay unread even if Schreiner reads the accounts. (research/vetting_2026-12-26_early_medieval/vetting.json)"
   },
   {
    "id": 12801,
@@ -86334,7 +86408,8 @@
    "source": "Vatican early books sweep, 26 Dec 2026 (research/sweep_2026-12-26_vatican_early/)",
    "ark": "",
    "access": "archive",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Not shown to be cipher: Devreesse 1950, pp. 290-292, writes 'in ff. 205 et 209v imis notae chemicae ni fallor signis arcanis descriptae' (chemical notes, if I am not mistaken), which fits ordinary alchemical symbols. Isidore of Kiev wrote these leaves. Not opened: Mercati, Scritti d'Isidoro (1926); Bianconi and Gioffreda in Profili di copisti (2025), pp. 3-31. Not digitised. The folio is 205, not 205v as the lead has it. (research/vetting_2026-12-26_early_medieval/vetting.json)"
   },
   {
    "id": 12802,
@@ -86370,7 +86445,42 @@
    "source": "Vatican early books sweep, 26 Dec 2026 (research/sweep_2026-12-26_vatican_early/)",
    "ark": "",
    "access": "archive",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-26",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "Turyn, Codices Graeci Vaticani saeculis XIII et XIV scripti (1964), p. 57, read in the archive.org preview (codicesgraecivat0003bibl_j8x6); he reproduces the leaf on plate 169",
+     "extent": "One line in the subscription of Theodore Hagiopetrites, 1279/80, on f. 348v",
+     "cipher": "Turyn: 'oratio et linea cryptographica'. It is a verse cut down to a few letters of each word, not a substitution."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search for Vat. gr. 644: no relevant record (26 Dec 2026).",
+     "tomokiyo": "Cryptiana: Hagiopetrites is not named on the articles index or the unsolved list.",
+     "lasry": "Hagiopetrites is not named on GL.htm.",
+     "edition": "Turyn 1964, p. 57, expands the whole line. Devreesse 1950 gave no reading.",
+     "literature": "Vogel-Gardthausen 1909, pp. 135-136, lists the codex without the line. Nelson 1991 on Hagiopetrites was not opened."
+    },
+    "key_check": "No key: Turyn supplies the missing letters, and the result scans as a twelve-syllable verse.",
+    "duplicates": "known.py on Vat. gr. 644: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Turyn 1964, archive.org inside search: 644",
+      "result": "12 hits; p. 57 prints and expands the line"
+     },
+     {
+      "query": "Vogel-Gardthausen 1909 full text: 644, Hagiopetrites",
+      "result": "the codex is listed, no word on the line"
+     },
+     {
+      "query": "web: Theodore Hagiopetrites Vaticanus graecus 644 subscription cryptographic",
+      "result": "nothing beyond Turyn"
+     }
+    ],
+    "verdict": "read",
+    "closed": "Expanded in print by Turyn 1964, p. 57: '+ μ(έμνησ)θ(ε) κ(ἀ)μ(οῦ) τ(οῦ) τ(α)π(ε)ι(νοῦ) γ(ρα)φ(έως)' (remember me too, the humble scribe). He offers it with a caution ('haud scio an')."
+   }
   }
  ]
 }
