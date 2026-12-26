@@ -1,12 +1,14 @@
-# pera1726: the French embassy at Pera to Prince Rákóczi, 15 July and 21 December 1726: deciphered in part with a key rebuilt from glosses of 1725 and 1727
+# pera1726: the French embassy at Pera to Prince Rákóczi, 15 July and 21 December 1726: December letter deciphered in part with a key rebuilt from glosses of 1725 and 1727; clear draft of the July supplement in the same volume
 
-Status: in progress. Over the two letters 88 of 122 cipher words (0.721) are sure, that is, given by glosses of the time; 16 are probable (104 of 122, 0.852, with them), 11 are guesses from one context, 7 are open.
-Under the 80 % of sure words needed for "read in part, open avenues". No write-up page yet.
+Status: in progress. The July supplement has a **clear draft of the time on the next media (46)**: its text is known from that draft and we claim no first reading of it. The December letter has no clear text that we know of:
+73 of its 94 cipher words (0.777) are sure, that is, given by texts of the time; 9 are probable (82 of 94, 0.872, with them), 6 are guesses from one context, 6 are open. No write-up page yet.
+Over both letters 101 of 122 words are sure (0.828), but 28 of these are the July supplement, given in full by its draft.
 
 | Letter | groups | words | sure | probable | guessed once | open |
 |---|---|---|---|---|---|---|
-| 15 July 1726 (supplement, media 45) | 59 | 28 | 17 | 5 | 5 | 1 |
-| 21 December 1726 (media 87-88) | 176 | 94 | 71 (first version 63) | 11 (15) | 6 (8) | 6 (8) |
+| 15 July 1726 (supplement, media 45-46), read before the draft was used | 59 | 28 | 17 | 5 | 5 | 1 |
+| the same, with the clear draft of media 46 | 65 | 28 | 28 | 0 | 0 | 0 |
+| 21 December 1726 (media 87-88) | 176 | 94 | 73 (first version 63, second 71) | 9 (15, 11) | 6 (8, 6) | 6 (8, 6) |
 
 A Hungarian edition of selected letters between d'Andrezel and Rákóczi exists (Köpeczi, 1984) and **we have not seen it**: these letters, or their clear text, may be in it.
 
@@ -22,7 +24,9 @@ Clear text with three passages in figures, 176 groups, 98 different, from 12 to 
 
 **Supplement of 15 July 1726** (added on the same day, second version):
 [media 45](https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/4bf9lnt230jq/17cfe802-8701-4eb6-ab2e-1d56e740e8b0), f. 62, "Suplement a la lettre pour M. le prince Ragotsky du 15 juillet 1726": a few lines of
-clear text, then 59 groups, 50 different, with no decipherment on the leaf. In the margin: "N[ot]a qu'il faut mettre les barres marquées sous certains chiffres".
+clear text, then 59 groups with no decipherment on the leaf. In the margin: "N[ot]a qu'il faut mettre les barres marquées sous certains chiffres". It goes on at the top of
+[media 46](https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/4bf9lnt230jq/aca0bf17-30d2-4516-aee5-4ae7ada6e947) with 6 more groups (65 in all, 53 different), then clear: "et que le G. V. en faisant part aux Russes de la destination de ce nouveau —".
+Below, on the same page of media 46, is a **draft in clear of the whole supplement**, much corrected, with the words to be put in figures underlined. See `reading-1726-07-15.md`. A small "229. s." stands under the draft: 229 is s in our key.
 
 **Draft of 24 January 1727**, media [110](https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/4bf9lnt230jq/c226ac38-d1f9-4fed-87da-1b29ed92351c) to
 [112](https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/4bf9lnt230jq/854dee6d-33bd-48d5-83ff-fe7d403d7802): clear text whose underlined words have the figures written above them (17 runs, 142 groups, 74 different). It is a
@@ -36,30 +40,35 @@ Baron Vigouroux leaves for Rákóczi's residence in spite of a bad shoulder. Rá
 on his guard against what may come to him from "their" side. As people seem to want to make the writer suspect the loyalty of M. Le Noir, first dragoman, he would like to know where he
 stands, through someone he could trust, and to have the Grand Vizier told of it by Rákóczi himself. See `reading.md` and `translation.md`.
 
-The supplement of 15 July: a letter of Shah Tahmasp sent on to the Porte, by which "this prince" seems to ask for peace on a condition about the intervention of the Muscovites; Mustafa Effendi is to work on that principle.
-The preposition before "l'intervention" (317) is not read, so **we cannot say whether the condition is with or without them**. See `reading-1726-07-15.md`.
+The supplement of 15 July: a letter of Shah Tahmasp sent on to the Porte, by which he asks for peace provided that it be **without** the intervention of the Muscovites; Mustafa Effendi is to work on that principle as
+plenipotentiary. The draft adds that the Grand Vizier, telling the Russians of this appointment, ordered him to confer with Prince Dolgorukov, but to let nothing be seen of the secret negotiation with Shah Tahmasp.
 
 ## Key
 
-`key.tsv`, 187 numbers: syllables, letters, common words, names and titles, several numbers for one value (s: 180, 229; e: 50, 59; a: 10, 19); no order seen.
+`key.tsv`, 188 numbers: syllables, letters, common words, names and titles, several numbers for one value (s: 180, 229; e: 50, 59; a: 10, 19); no order seen.
 
-- **gloss** (169): the 151 of 1725 described here, and 18 from the draft of 24 January 1727 (media 110-112 of 166PO/A/130, `controls/gloses-1727.tsv`; 12 numbers are new, 6 had been drawn from context). As before the cut of
+- **gloss** (177): the 151 of 1725 described here, 8 from the clear draft of media 46 (`controls/clair-46.tsv`: 317 sans, new; 442 demande, 236 paix, 128 ter, 115 mu, 415 ni, 416 prince, 377 soit, drawn from context before), and 18 from the draft of 24 January 1727 (media 110-112 of 166PO/A/130, `controls/gloses-1727.tsv`; 12 numbers are new, 6 had been drawn from context). As before the cut of
   words into groups is ours. In the first version: from clear text written above the figures at the time, in 166PO/A/129 (April 1725 - February 1726), media 64, 93, 94, 107, 108. On media 64 the gloss is group by group; on the
   others it is word by word and the cut into groups is ours.
-- **context, repeated** (6): 218 tre, 357 sieur, 239 t, 255 même; 377 soit ("qu'il soit en garde" in December, "que ce soit" in July); 416 prince, and with a bar "princ" in "principe".
-- **context, once** (12): 395 na, 44 garde, 407 sou, 299 ns, 215 premier, 484 loi, 95 mi; in the July supplement 442 demande, 236 paix, 128 ter, 115 mu, 415 ni.
-- **open** (7, one use each): 61, 245, 276, 286, 391, 445; 317 in July.
+- **context, repeated** (4): 218 tre, 357 sieur, 239 t, 255 même.
+- **context, once** (7): 395 na, 44 garde, 407 sou, 299 ns, 215 premier, 484 loi, 95 mi.
+- **open** (6, one use each, all in the December letter): 61, 245, 276, 286, 391, 445.
 - **What the glosses of 1727 did to our guesses**: 383 fo, 393 fu, 85 me and 374 in are confirmed; 412 is "do", not "doc" ("do-c-te-u-r"), and 259 is "x", not "ex" ("me x-p-li-que-r"): the words we had read stand. 55, open before, is
-  "liberté". The other 11 guesses are not tested by these pages.
+  "liberté". The other 11 guesses are not tested by these pages; one of them, 377 soit, is confirmed by media 46.
 
-- `controls/cle_finale_2.py` builds `key.tsv` and both decryptions and counts the words; `cle_finale.py`, `mots.tsv` belong to the first version. `controls/mesure_1727.py` tests the key of commit 3221f12ee8b, not the present one.
+- `controls/cle_finale_3.py` builds `key.tsv` and both decryptions and counts the words; `cle_finale.py`, `mots.tsv` belong to the first version, `cle_finale_2.py`, `mots-2.tsv`, `mots-45.tsv`, `cible-45.txt` to the second. `controls/mesure_1727.py` tests the key of commit 3221f12ee8b, not the present one.
 
-### The bar under some numbers (inference)
+### The bar under some numbers
 
-A short bar seems to say: take only the beginning of the word. Cases where the same number is seen with and without it: 112 has a bar in "com-mun" (1725) and "com-mun-s" (1727) and none where the sense wants
-"comme" (July and December 1726); 416 has none in "ce prince" and one in "princ-i-pe". The other barred numbers agree with it but do not test it: 128 ter, 473 fre in "fre-re", 218 tre, 378 vou, 407 sou, 101 an, 122 con. Two of these four
-values of 112 and both values of 416 are read from the sense, so this is a proposal, not a rule shown. In 1725 two more
-numbers are marked, 413 (fait) and 475 (nouvele, in "renouveler"); the first does not show a shortened word, and our copy of 1725 does not say which uses are marked.
+A short bar seems to say: take only the beginning of the word. Two numbers are seen with and without it, and texts of the time now give the word in every one of these cases but one:
+
+| number | with a bar | without |
+|---|---|---|
+| 416 prince | "princ-i-pe" (July 1726) | "ce prince" (July 1726) |
+| 112 comme | "com-mun" (1725), "com-mun-s" (1727) | "comme" (July 1726); "comme" (December 1726, from the sense) |
+
+The other barred numbers agree with it but do not test it: 128 ter in "l'in-ter-ve-n-tion", 473 fre in "fre-re", 218 tre, 378 vou, 407 sou, 101 an, 122 con. In 1725 two more numbers are marked, 413 (fait) and 475 (nouvele, in
+"renouveler"); the first does not show a shortened word, and our copy of 1725 does not say which uses are marked. So: a rule that fits, on two numbers only.
 
 ## Tests
 
@@ -87,12 +96,25 @@ Second version, plan hashed before the figures were copied closely and before an
 4. **Same cipher for the July supplement, by the letter of the plan: not passed.** Letter-trigram score against 5,000 shuffled keys: p = 0.0030, mark 0.001. 59 groups, 9 without a value at that time. The mark was not changed.
    What supports the reading is the sentence itself, with "Moscovites" (6 groups) and "effendi" (5) given by glosses alone.
 
+Third version, not planned beforehand:
+
+5. **The July reading against the clear draft of media 46.** The reading was committed (e9922f3f4f2, local) before it was compared with the draft. Of its 28 words **27 are right, none is wrong, 1 was left open** (`controls/test-46.txt`,
+   `controls/confront_46.py`). By class: sure 17 of 17, probable 5 of 5 (laquelle, prince, soit, principe, comme), guessed 5 of 5 (demande, paix, l'intervention, Mustapha, plénipo-). The open one, 317, is **"sans"**: our notes had said that "sans", "sous" or
+   "par" would fit and leaned to "sans", without choosing. By groups: 48 of the 50 glossed ones have the same value, and 17 and 112 are the same word in a longer form (quel/quelle, com/comme); 7 of the 8 context values are the same, and 416 is "princ" under its bar.
+   The key of that commit also gives the 6 groups of media 46, all glossed: te-n-ti-a-i-re, the end of "plénipotentiaire".
+   Limits: the notes of that version say that the next leaf had not been seen by the reader, but the volume had been paged through on small views by another agent of ours, and nothing outside our machine dates the commit. The July supplement tests the key; it is not a new text.
+6. **What media 46 gives for the December letter: little.** Of the 8 values it settles only 377 occurs there: "soit" is now sure, and so is "comme" (112 without a bar). 71 to 73 sure words, still 82 of 94 with the probable ones. None of its 6 open numbers and none of its other 11
+   context values occurs in the supplement.
+
 ## Transcription doubts
 
-- The July supplement and the draft of 1727 were copied by one AI reader, who knew the key, from small captures (media 45: 360 x 534 pixels for the frame). **No blind second copy was made**, of the figures or of the clear text, and nobody has checked them
-  on a full-size image. No figure of media 45 looked doubtful at six times enlargement. In 1727: 412 (media 110) and 413 (media 111) are crossed by letters; the 16th group of "a l'augmentation du Tain de son altesse" is 180 or 184.
+- The July supplement (media 45) and the draft of 1727 (media 110-112) were copied twice: once by an AI reader who knew the key, from small captures, and once by a second AI reader from larger views of the same viewer, who had not opened the first copy, the
+  key or the reading (`controls/copy-2-blind.tsv`, hashed before the comparison). **Media 45: 59 of 59 groups the same. Media 110-112: 141 of 142.** The clear words agree too. No person has checked them. 412 (media 110), 413 (media 111) and 504 (media 112) are crossed by letters; both readers give the same.
+- The one difference is the 16th group of "a l'augmentation du Tain de son altesse" (media 112): 180 for the first copy, 184 for the second. The last figure lies under the stroke of an ss and cannot be told on the image. "al-te-s-se" asks for 180 (s); 184 is "homme". It stays unused.
+- Bars: both copies have those under 128 and 416 (media 45). The second reader saw the one under 473 with doubt and missed the one under 112 in "communs"; it is there on the enlarged image. The long tail of the 7 in 17 (media 45) is not counted as a bar.
+- The 6 groups at the top of media 46 and the clear draft were copied once, by the second reader, after the comparison. Some struck words of the draft are uncertain.
 
-- none open in the figures of the target: a second AI reader, who did not see the first copy or the decode, gave the same 176 groups. Several 7s have lost their tail in the scan (27, 377, 87, 357, 437, 267, 172, 77);
+- December letter: none open in the figures: a second AI reader, who did not see the first copy or the decode, gave the same 176 groups. Several 7s have lost their tail in the scan (27, 377, 87, 357, 437, 267, 172, 77);
   both readers read them as 7. 351 (media 87) has a damaged first figure. Both copies were made from the same captures of the viewer (page about 600 to 1,000 pixels high), so a fault of the captures would escape both.
 - the glosses of 1725 were copied the same way; the two copies give the same figures. The name above 478 on media 64 ("cudirling"/"endirling") is uncertain and not used here.
 
@@ -105,8 +127,8 @@ Second version, plan hashed before the figures were copied closely and before an
 
 ## Remaining gaps
 
-- 7 open numbers and 12 values from one context: blocker open-codes. 166PO/A/130 has now been paged through in full on small views (no other figures seen; a short run may have been missed); 166PO/A/129 has not.
-- Full-size views of media 45 and 110-112, for a second copy by another reader; the leaf after media 45, for the end of "plénipo".
+- 6 open numbers and 7 values from one context, all in the December letter: blocker open-codes. 166PO/A/130 has been paged through in full on small views (no other figures seen; a short run may have been missed); 166PO/A/129 has not.
+- The end of the July supplement in figures: the draft underlines more words ("en luy recommandant ... la negociation secrette ..."), whose figures were not seen on media 45-46.
 - Köpeczi 1984: to be consulted in a library (needs-physical-access).
 
 ## Escalation
