@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "moermann1724",
- "title": "Bavarian legation in Vienna, June to October 1724 (BayHStA Gesandtschaft Wien 147): a whole draft of 10 June and a rescript of 13 June on the Cifuentes affair, and one isolated opening, with the key of mirandola1723",
+ "title": "Bavarian legation in Vienna, June to December 1724 (BayHStA Gesandtschaft Wien 147): four whole drafts of 10 June, 23 September, 18 November and 9 December and a rescript of 13 June on the Cifuentes affair, with the key of mirandola1723",
  "documents": [
   {
    "id": "wien147-image130-136-1724-06-10",
@@ -72,13 +72,13 @@
    }
   },
   {
-   "id": "wien147-image277-1724",
+   "id": "wien147-image270-278-1724-09-23",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 147, image 277 (two pages from the middle of a draft)",
-   "date": "between 9 August and 22 October 1724",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 147, images 270 to 278 (whole draft, 17 pages)",
+   "date": "1724-09-23",
    "year": 1724,
    "country": "Bavaria",
-   "route": "Bavarian legation, Vienna -> probably Munich (address not on these pages)",
+   "route": "Bavarian legation, Vienna -> the Elector Maximilian Emanuel",
    "places": {
     "from": "Vienna",
     "to": "Munich"
@@ -92,17 +92,85 @@
     "partial": false
    },
    "length": {
-    "tokens": 34,
-    "distinct": 25,
+    "tokens": 171,
+    "distinct": 74,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription/wien147-image277-1724.txt"
+    "file": "transcription/wien147-image270-278-1724-09-23.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "BayHStA image, 2000 pixels wide; not in this repository",
     "image_quality": "good",
-    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/images270-400/settled-places.tsv. Image 277 was copied and settled earlier (verification/copies/P1-a.txt and P1-b.txt)."
+   }
+  },
+  {
+   "id": "wien147-image367-368-1724-11-18",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 147, images 367 and 368 (whole draft, 3 pages)",
+   "date": "1724-11-18",
+   "year": 1724,
+   "country": "Bavaria",
+   "route": "Bavarian legation, Vienna -> the Elector Maximilian Emanuel",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 76,
+    "distinct": 51,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien147-image367-368-1724-11-18.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/images270-400/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien147-image397-400-1724-12-09",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 147, images 397 to 400 (whole draft, 7 pages, with a postscript)",
+   "date": "1724-12-09",
+   "year": 1724,
+   "country": "Bavaria",
+   "route": "Bavarian legation, Vienna -> the Elector Maximilian Emanuel",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 57,
+    "distinct": 42,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien147-image397-400-1724-12-09.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/images270-400/settled-places.tsv."
    }
   }
  ],
@@ -117,7 +185,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 135,
+  "distinct_symbols": 161,
   "diacritics": {
    "used": false
   },
@@ -132,7 +200,7 @@
     "common words",
     "names"
    ],
-   "unread_groups": 0
+   "unread_groups": 2
   },
   "nulls": {
    "present": "unknown"
@@ -140,12 +208,12 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "sibling_key": "mirandola1723 and moermann1726e (used)",
-  "notes": "entries counts key.tsv: the 407 values of moermann1726e and two new ones from the context (551 freund, 782 meinung, both grade D). All 135 different numbers here have a value. A lying knot in the numbers is an 8."
+  "notes": "entries counts key.tsv: the 407 values of moermann1726e and two from the context (551 freund, 782 meinung, both grade D). Of the 161 different numbers here, two have no value: 607 and 728. A lying knot in the numbers is an 8."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "None known. No words above the numbers on images 128 to 136 and 277. The dispatches received in Munich were not seen.",
+   "where": "None known. No words above the numbers on images 128 to 136, 270 to 278, 367, 368 and 397 to 400. The dispatches received in Munich were not seen.",
    "used": false
   },
   "inputs": [
@@ -162,7 +230,7 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-26",
   "last_date": "2026-12-26"
  },
@@ -236,6 +304,38 @@
    ],
    "what": "Draft of 10 June, 314 cipher words: 280 sure, 19 probable, 15 supplied, none open. A second agent, who did not see the reading, found the same names; three words it doubted were marked down.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Images 270 to 276, 278, 367, 368 and 397 to 400: two blind copies of 25 page sides. No cipher number has two different clear readings; a few carried a question mark or two readings and were settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Third frozen test, on the 25 new page sides together (image 277 left out): mirandola1723 alone -2.157 on 120 pairs (best of 200 shuffled keys -3.049); moermann1726e without grade D -2.437 on 191 pairs (best -3.345).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "The draft of 9 December alone, for information: -2.275 on 32 pairs, above every shuffled key (best of 200 -2.977) but short of the 40 pairs required. Not conclusive alone. The drafts of 23 September (104 pairs) and 18 November (55 pairs) pass alone.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Drafts of 23 September, 18 November and 9 December, 166 cipher words: 151 sure, 7 probable, 6 supplied, 2 open. A second agent, who did not see the reading, found the same names and the same two open numbers; one word it doubted was marked down, which took the draft of 23 September from 0.957 to 0.947.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -267,9 +367,14 @@
     "detail": "other letters with words above the numbers may confirm them; ich alone accounts for 8 of the 19 probable words"
    },
    {
-    "item": "the pages before and after image 277, and the other cipher drafts of Gesandtschaft Wien 147",
+    "item": "607 (draft of 9 December) and 728 (draft of 18 November)",
     "blocker": "workable",
-    "detail": "the next ones are the draft of 13 June (from image 138) and a long one with sheets numbered 2 to 11 (images 157 to 177 and beyond)"
+    "detail": "607 is a man at court, between graefin 602 and gnedigst 610; 728 a woman near the dowager Empress, between krieg 727 and lich 737. 607 comes back in the drafts of October 1724."
+   },
+   {
+    "item": "the other cipher drafts of Gesandtschaft Wien 147",
+    "blocker": "workable",
+    "detail": "whole drafts of 30 September, early October, 20 October, 3, 15 and 20 December follow the ones read here; also 13 June (from image 138) and a long one with sheets numbered 2 to 11 (images 157 to 177 and beyond)"
    },
    {
     "item": "dispatches as received in Munich",
@@ -315,20 +420,52 @@
     "note": "Only three cipher words, in a clear letter that names the Cifuentes affair itself. One short clear word and the signature are not read. The second reader did not see this piece. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien147-image277-1724",
-    "label": "Draft of the Bavarian legation in Vienna, August to October 1724, image 277",
-    "transcription": "transcription/wien147-image277-1724.txt",
-    "decryption": "decryption/wien147-image277-1724.txt",
+    "doc": "wien147-image270-278-1724-09-23",
+    "label": "Draft to the Elector of Bavaria, Vienna, 23 September 1724",
+    "transcription": "transcription/wien147-image270-278-1724-09-23.txt",
+    "decryption": "decryption/wien147-image270-278-1724-09-23.txt",
     "language": "de",
     "state": "read in part",
-    "reading": "reading/wien147-image277-1724.md",
-    "translation": "reading/wien147-image277-1724_en.md",
-    "summary": "The envoy thanks an Empress; the satisfaction would be small, but he hopes that something {better} will follow by the grace of the two Empresses. Words in braces rest on context.",
+    "reading": "reading/wien147-image270-278-1724-09-23.md",
+    "translation": "reading/wien147-image270-278-1724-09-23_en.md",
+    "summary": "Prince Eugene has the Cifuentes affair in hand again. The dowager Empress Amalia has spoken with Eugene and the president of the Aulic Council and had Sinzendorff reminded. A compliment of apology by Cifuentes and a letter of Eugene are proposed; the envoy finds this too little.",
     "cipher_markup": "**",
-    "cipher_words": 17,
-    "holes": 3,
-    "read_share": 0.823,
+    "cipher_words": 95,
+    "holes": 5,
+    "read_share": 0.947,
+    "note": "Mostly in clear; a marginal passage in clear is not read. Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien147-image367-368-1724-11-18",
+    "label": "Draft to the Elector of Bavaria, Vienna, 18 November 1724",
+    "transcription": "transcription/wien147-image367-368-1724-11-18.txt",
+    "decryption": "decryption/wien147-image367-368-1724-11-18.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien147-image367-368-1724-11-18.md",
+    "translation": "reading/wien147-image367-368-1724-11-18_en.md",
+    "summary": "So as not to irritate Eugene the envoy asks Countess Badiani to remind him. She advises waiting eight days, the whole court being in confusion. He will ask the dowager Empress to speak with the reigning one.",
+    "cipher_markup": "**",
+    "cipher_words": 39,
+    "holes": 4,
+    "read_share": 0.897,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien147-image397-400-1724-12-09",
+    "label": "Draft to the Elector of Bavaria, Vienna, 9 December 1724",
+    "transcription": "transcription/wien147-image397-400-1724-12-09.txt",
+    "decryption": "decryption/wien147-image397-400-1724-12-09.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien147-image397-400-1724-12-09.md",
+    "translation": "reading/wien147-image397-400-1724-12-09_en.md",
+    "summary": "Sinzendorff suggests drawing a line through the matter; Eugene shakes his head. The envoy has spoken with the Landmarschall Count {Harrach}. A postscript speaks of a possible negotiation about Eichstaett.",
+    "cipher_markup": "**",
+    "cipher_words": 32,
+    "holes": 6,
+    "read_share": 0.812,
+    "note": "Too short to be tested alone. The name Harrach rests on a grade D value. Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    }
   ],
   "key_file": "key.tsv"

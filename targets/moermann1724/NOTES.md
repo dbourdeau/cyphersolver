@@ -1,6 +1,6 @@
-# Vienna, June to October 1724 (BayHStA, Gesandtschaft Wien 147): the Cifuentes affair in the key of `mirandola1723`, a whole draft of 10 June read in part
+# Vienna, June to December 1724 (BayHStA, Gesandtschaft Wien 147): the Cifuentes affair in the key of `mirandola1723`, four whole drafts read in part
 
-Status: **read in part**. The draft of 10 June 1724 is whole (images 130 to 136). 314 cipher words: 280 sure (0.891), 19 probable, 15 supplied, none open. The Elector's rescript of 13 June (image 128) has three cipher words, all sure. Image 277 is still an isolated opening.
+Status: **read in part**. Four drafts are whole: 10 June 1724 (314 cipher words, 0.891 sure), 23 September (95, 0.947), 18 November (39, 0.897) and 9 December (32, 0.812). None reaches the 95% we ask for. The Elector's rescript of 13 June (image 128) has three cipher words, all sure.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
@@ -12,11 +12,15 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, Gesandtschaft Wien 147, dated
 |---|---|---|---|
 | 130 to 136 | Vienna, 10 June 1724 (at the end of the text) | whole draft to the Elector, 13 pages, headed *Ciffuentes* | read in part |
 | 128, address 129 | Munich, 13 June 1724 | rescript of the Elector to Franz Hannibal von Mörmann | read |
-| 277 left and right | between 9 August (image 241) and 22 October 1724 (pencil date, image 313) | two pages from the middle of a draft | read in part |
+| 270 right to 278 right | Vienna, 23 September 1724 (at the end of the text) | whole draft to the Elector, 17 pages, headed *Graf Ciffuentes*; image 277 belongs to it | read in part |
+| 367 right to 368 right | Vienna, 18 November 1724 (at the end of the text) | whole draft to the Elector, 3 pages | read in part |
+| 397 right to 400 right | Vienna, 9 December 1724 (at the end of the text) | whole draft to the Elector, 6 pages, and one page of postscript | read in part |
 
 The draft does not name its writer. The rescript, three days later, is addressed to Mörmann, envoy at the Imperial court, and answers his report of 7 June; the draft too recalls a report of 7 June. We take Mörmann as the writer.
 
 Image 133 was first published here as a fragment. Its files (`transcription/`, `decryption/`, `reading/` `wien147-image133-june1724*`) are kept as they were; the whole draft replaces them. The word left open there, *er* at the top of the page, now follows *wan* on image 132 and is sure, and the sentence cut at the end of the page runs on to image 134.
+
+Image 277 was also first published here as a fragment. Its files (`wien147-image277-1724*`) are kept as they were; the whole draft of 23 September replaces them. The sentence cut at its start begins on image 276, and the one cut at its end runs on to image 278.
 
 **Is there a clear text of the time?** None on these images. The dispatches received in Munich were not seen.
 
@@ -28,11 +32,14 @@ An envoy's report of talks, not established facts. Words in {braces} rest on con
 - Amalia expects Eugene to do nothing unless the Emperor {orders} it. She would rather go through the {conference}, and has spoken with Sinzendorff, who is to say something to the Emperor.
 - The envoy thinks of approaching Countess Badiani. Amalia agrees that he may tell the Countess of her wish that Eugene settle the matter, but not that she allowed it. He ends by asking for the Elector's {orders}.
 - **13 June.** The Elector will await what the Empress's intervention brings. Cifuentes has had a new pension from the Emperor, but the Elector still hopes for satisfaction.
-- **Image 277.** The envoy gives thanks for what has been done. The satisfaction, he remarks, would be rather small, but he hopes that by the grace of the two Empresses something {better} will follow. He is told that there are several projects for settling the matter.
+- **23 September.** Prince Eugene has reminded the Emperor of the affair. A note in the margin, without a main verb, refers to what Unertl wrote on 21 July about what the Elector finally proposes; the envoy has so far kept from speaking of it.
+- Amalia, back from her convent, has pressed the matter with the reigning Empress, Eugene and the president of the Aulic Council, and has had Sinzendorff reminded. A compliment of apology by Cifuentes to the envoy is proposed, without foreign ministers present and without a letter of the Emperor; Eugene might write instead. The envoy calls this a rather small satisfaction.
+- **18 November.** So as not to irritate Eugene, the envoy asks Countess Badiani to remind him. She advises waiting eight days: the whole court is in confusion over another matter. He will ask Amalia to speak with the reigning Empress.
+- **9 December.** Sinzendorff has suggested drawing a line through the affair. Eugene shakes his head at this, and Amalia, if we read a doubtful clear word rightly, does not want it. The Landmarschall, Count {Harrach}, fears it will not be settled {soon}. The postscript speaks of a possible negotiation about Eichstätt.
 
-**Two Empresses.** The key has *kayserin* for both 718 and 721. Words written above the numbers in 1720 give "regierende" (the reigning one) for 718 and "Kayserin Amalia" for 721 (`moermann1720b`, PR #3960). The draft of 10 June needs two persons and agrees with this. The German text does not mark the difference; the translation does.
+**Two Empresses.** The key has *kayserin* for both 718 and 721. Words written above the numbers in 1720 give "regierende" (the reigning one) for 718 and "Kayserin Amalia" for 721 (`moermann1720b`, PR #3960). The drafts of 10 June, 23 September and 18 November need two persons and agree with this; on image 276 the writer strikes out 721 three times and puts 718. The German text does not mark the difference; the translation does.
 
-**Names.** *Laxenburg*, *Perlas*, *Badiani* and *Ciffuentes* are spelled out in syllables; *Eugeni* and *Sinzendorff* are values of the sibling folders. No name here rests on the context alone. Who the persons are is our analysis and was not checked: Perlas is probably Ramon de Vilana Perlas, marquis of Rialp, and Countess Badiani probably Countess Batthyány.
+**Names.** *Laxenburg*, *Perlas*, *Badiani*, *Ciffuentes* and *Eichstet* are spelled out in syllables; *Eugeni*, *Sinzendorff* and *Unertl* are values of the sibling folders outside grade D. One name rests on a grade D value: {Harrach} (635), called *landmarschall* here. We count it apart and never as sure. No name was given from the context of these drafts. Who the persons are is our analysis and was not checked: Perlas is probably Ramon de Vilana Perlas, marquis of Rialp, and Countess Badiani probably Countess Batthyány.
 
 ## Test of the draft of 10 June
 
@@ -49,6 +56,22 @@ The counts include a few dates and sheet numbers copied as numbers. None of 5,00
 **Known before the test.** The coordinator had seen small images of all these pages and had recognised, with the key in mind, *graf Cifuentes*, *gräfin Badiani* and some common words. The test covers the whole run of numbers, not these passages.
 
 The two blind copies give a common reading for every cipher number. A few carried a question mark in one copy or both, such as the middle figure of 131 on image 132, which is clear on the image, and the knot of 128 on image 128. The places settled on the image are nearly all clear words; the coordinator then knew the key.
+
+## Test of the drafts of 23 September, 18 November and 9 December
+
+Third protocol (`verification/images270-400/PROTOCOLE-3.md`), frozen in the same way; one run. The keys are those of the first two tests and hold nothing from Wien 147. Image 277 is left out, because it had been measured before.
+
+| Test | Numbers with a value | Pairs | Score | Best of 200 shuffled | 200, equal length | |
+|---|---|---|---|---|---|---|
+| 1. **`mirandola1723` alone**, 25 new page sides | 195 of 288 | 120 | **-2.157** | -3.049 | -3.208 | passed |
+| 2. `moermann1726e` without grade D, the same | 268 of 288 | 191 | **-2.437** | -3.345 | -3.453 | passed |
+| 23 September alone, for information | 140 of 146 | 104 | -2.434 | -3.278 | -3.466 | passed |
+| 18 November alone, for information | 75 of 80 | 55 | -2.538 | -3.077 | -3.131 | passed |
+| 9 December alone, for information | 53 of 62 | 32 | -2.275 | -2.977 | -3.235 | too short |
+
+The counts include a few dates and sheet numbers. None of 5,000 shuffled keys comes near in tests 1 and 2 (best -2.913 and -3.154). With a French model test 2 gives -3.124. The draft of 9 December has fewer than the 40 pairs required, so alone it does not pass; it rests on the common key and on the sense.
+
+**Known before the test.** The coordinator had seen small images of all these pages and one strip of image 275, and had recognised *mit der gräfin Badiani* and some common words.
 
 ## First test (images 133 and 277)
 
@@ -73,20 +96,27 @@ The two blind copies agree on all 148 numbers. Of the 29 places settled on the i
 |---|---|---|---|---|---|---|---|
 | draft of 10 June | 314 | 280 | 19 | 15 | 0 | 0.891 | 0.952 |
 | rescript of 13 June | 3 | 3 | 0 | 0 | 0 | 1.000 | 1.000 |
-| image 277 | 17 | 14 | 2 | 1 | 0 | 0.823 | 0.941 |
+| draft of 23 September | 95 | 90 | 2 | 3 | 0 | 0.947 | 0.968 |
+| draft of 18 November | 39 | 35 | 2 | 1 | 1 | 0.897 | 0.948 |
+| draft of 9 December | 32 | 26 | 3 | 2 | 1 | 0.812 | 0.906 |
 
-"Sure" means that every number has a value of the sibling folders outside grade D and that the word is whole. The draft stays "read in part": only the sure words count towards 95%. Names given by the context alone: none.
+"Sure" means that every number has a value of the sibling folders outside grade D and that the word is whole. The drafts stay "read in part": only the sure words count towards 95%. Names that rest on a grade D value: one, {Harrach}.
 
 - **Probable, draft of 10 June** (grade D): 667 *ich* (8 times), 415 *befelch* (3), 1123 *underthenigst* (2), 356 *aller*, 1166 *wie*, 102 *z* in *conferenz*, 776 *mahl* in *dissmahl*, and the two new values 551 *freund* and 782 *meinung*.
 - **Supplied, draft of 10 June:** what the numbers give is listed at the head of the reading. Most are slips of one number: 70 *r* for 75 *t* in *vermeldet*, 25 *a* for 75 *t* in *zuthuen*, 221 *ti* for 201 *re* in *reden*, 1121 *von* for 1120 *ver*. The numbers are plain on the image, so the slips are the writer's if the reading is right.
-- **481** has *dieselbe* in the key, but here (twice) and on image 277 the sentence wants a dative, *derselben*. The value may need correcting in the sibling folders; we have not changed it.
+- **Probable, later drafts** (grade D): 23 September 1122 *unter* and 380 *besser*; 18 November 356 *aller* and 1123 *underthenigst*; 9 December 635 *Harrach*, 377 *bald* and 102 *z* in *vortsezung*.
+- **Supplied, later drafts:** 23 September *derselben* twice (481) and a second *sie* that is one too many; 18 November *bitten* (the numbers give *bitt*); 9 December *landmarschall* (217 *schu* where 212 *scha* is wanted) and *derselbe* (475 *den*; 477 is wanted). The numbers are plain on the image.
+- **Open:** 728 on image 368, *die 728*, a woman near the dowager Empress; 607 on image 399, *der 607*, a man who speaks with her. By the order of the key 728 should begin with K or L and 607 with G. We propose no value.
+- **481** has *dieselbe* in the key, but on 10 June and on 23 September (twice each) the sentence wants a dative, *derselben*. The value may need correcting in the sibling folders; we have not changed it.
 - **Doubtful sense:** *wan er von diser sache könne* has no second verb; *bei ihme gebliben* (image 135) may refer to the matter or to the Empress; the marginal note on image 136 is awkward.
 
-**Second reader.** Another agent read the settled numbers with the key, without seeing our reading (`verification/images128-136/second_reader.txt`). It split the words a little differently: 306, of which 273 sure, 16 probable, 15 corrected and 2 open. The two open ones are 551 and 782, for which it proposed the same words as we did, *freund* and *meinung*. It found the same names. Three words it doubted were marked down (*thuen*, *allem*, *dissmahl*). It counts 481 *dieselbe* as sure; we do not. It did not see the rescript. For image 277, see `verification/second_reader.txt`.
+**Second reader.** Another agent read the settled numbers with the key, without seeing our reading (`verification/images128-136/second_reader.txt`). It split the words a little differently: 306, of which 273 sure, 16 probable, 15 corrected and 2 open. The two open ones are 551 and 782, for which it proposed the same words as we did, *freund* and *meinung*. It found the same names. Three words it doubted were marked down (*thuen*, *allem*, *dissmahl*). It counts 481 *dieselbe* as sure; we do not. It did not see the rescript.
+
+**Second reader, later drafts.** Another agent read the three drafts in the same way (`verification/images270-400/second_reader.txt`). It counts 161 words: 148 sure, 6 probable, 5 corrected and 2 open, the same two numbers. It found the same names. The second *sie* on image 275 was marked down on its advice, which by the rule written beforehand takes the draft of 23 September from 0.957 to 0.947, below the 95% line. It takes *dieselbe* on image 275 as sure; we do not.
 
 ## Key (`key.tsv`)
 
-The 407 numbers of `moermann1726e` (PR #4033), unchanged, and two new ones, both from the context and grade D: 551 *freund* and 782 *meinung*. The last column but one counts the places in the draft of 10 June, the rescript and image 277, which hold 135 different numbers. `verification/key-frozen.tsv` is the copy that was hashed.
+The 407 numbers of `moermann1726e` (PR #4033), unchanged, and two new ones, both from the context and grade D: 551 *freund* and 782 *meinung*. The last column but one counts the places in the four drafts and the rescript, which hold 161 different numbers; 607 and 728 are not in the key. `verification/key-frozen.tsv` is the copy that was hashed.
 
 ## Prior work
 
@@ -96,5 +126,6 @@ The 407 numbers of `moermann1726e` (PR #4033), unchanged, and two new ones, both
 ## What remains
 
 - The next cipher drafts of the volume, on the same affair: one of 13 June 1724 (from image 138) and a long, much corrected one with sheets numbered 2 to 11 (images 157 to 177 and beyond).
+- Later whole drafts on the same affair: 30 September (images 279 to 285), early October (286 to 291), 20 October (300 to 312), 3 December (369 to 384), 15 December (401 to 407) and 20 December (408 to 419). 607 comes back in October and may be settled there.
 - Small images of every sixth opening show cipher on more than 30 of 70, in German drafts from February to December 1724.
 - An outside check of the grade D values, above all 667 *ich*.
