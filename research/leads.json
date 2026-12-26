@@ -85044,18 +85044,22 @@
    "cls": "C",
    "title": "Vowel-cipher hexameter at the foot of a leaf of notes (BnF Latin 2335, f. 106r)",
    "year": 1050,
-   "date": "11th century part of the volume (BnF notice); the hand of the line is not dated separately",
+   "date": "11th century (BnF notice, for the notes on f. 106 with the coded one)",
    "language": "Latin",
    "shelfmark": "BnF, Latin 2335, f. 106r",
-   "folio_note": "One faint line at the foot of the page, view 112 of btv1b90778717: [l]kttfrb cflbtps hfc mxtb fbtftxr bmprfs.",
-   "status": "The BnF notice says only \"note en cryptographie\" and gives no reading. Read here from the image: \"Littera celatos hec muta fatetur amores\" (this mute letter confesses hidden loves), a hexameter, by the common vowel cipher (b=a, f=e, k=i, p=o, x=u).",
-   "why": "No printed reading was found. Read in this sweep, so what is left is a second reader, the source of the verse and a write-up.",
+   "folio_note": "One faint line at the foot of the page, view 112 of btv1b90778717: kttfrb cflbtps hfc mxtb fbtftxr bmprfs.",
+   "status": "Already deciphered in print: É. Pellegrin, Bulletin d'information de l'IRHT 9 (1960), 1961, pp. 31-32, found after an independent reading here (25 Dec 2026, targets/latin2335/). \"[L]ittera celatos hec muta fatetur amores\" (this silent letter confesses hidden loves), a hexameter after Ovid, Metamorphoses 9.516, in the common vowel cipher (b=a, f=e, k=i, p=o, x=u). The BnF notice says only \"note en cryptographie\".",
+   "why": "Already deciphered in print (1961); kept as a record.",
    "importance": 2,
    "solvability": 5,
    "difficulty": 1,
    "score_note": "Scored after reading the line on the black-and-white Gallica image; the year is a mid-century placeholder",
-   "verify": "Better image or autopsy for the initial l (only its top shows) and for the ends of words 5 and 6; search Walther, Initia and Proverbia, and the literature on Latin 2335 for the verse.",
+   "verify": "Autopsy for the initial L, which is not visible on the film scan.",
    "links": [
+    {
+     "label": "Pellegrin 1961, pp. 31-32 (Persée)",
+     "href": "https://www.persee.fr/doc/rht_0073-8204_1961_num_9_1960_974"
+    },
     {
      "label": "Gallica, view 112",
      "href": "https://gallica.bnf.fr/ark:/12148/btv1b90778717/f112.item"
@@ -85065,10 +85069,15 @@
      "href": "https://www.mgh-bibliothek.de/dokumente/b/b023446.pdf"
     }
    ],
-   "prior_art": "Not in Bischoff 1954 (MIOeG 62, read through); known.py: no other entry; one web search for the verse: nothing (25 Dec 2026). Not checked: DECODE, Tomokiyo and Lasry directly, Walther, the literature on the codex",
+   "prior_art": "Deciphered by É. Pellegrin, Bulletin d'information de l'IRHT 9 (1960), 1961, pp. 31-32 (Persée), cited on a scanned bibliography card linked from the BnF notice. Not in Bischoff 1954 (read through), the DECODE harvest or Tomokiyo; four web searches had missed her article",
    "access_note": "Microfilm-quality scan through openapi.bnf.fr; asking for more than the native size returns error 400",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "verdict": "read",
+    "closed": "Already deciphered in print by É. Pellegrin (1961); read again here 25 Dec 2026, targets/latin2335/ and docs/latin2335.html",
+    "date": "2026-12-25"
+   }
   },
   {
    "id": 12317,

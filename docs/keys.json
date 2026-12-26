@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-medieval-next-letter-vowels", "label": "Medieval vowel cipher: a e i o u written b f k p x (Bischoff no. 11a)", "kind": "contemporary key", "by": "Medieval scribal convention, described by Bischoff (1954)", "year": null, "note": "Each vowel is written as the letter after it; the other letters stand for themselves. A Carolingian treatise ascribes it to Boniface. Bischoff, MIÖG 62 (1954), p. 4, no. 11a."},
   {"id": "k-coislin126", "label": "Key to the invented signs in BnF Coislin 126, f. 86r", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "20 signs, some of them turned or disguised Greek letters. targets/coislin126/key.tsv."},
   {"id": "k-supplgrec223", "label": "Key to the invented signs in BnF Supplément grec 223, f. I and f. 64v", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "25 signs, spelled by sound, vowels stacked on consonants. targets/supplgrec223/key.tsv."},
   {"id": "k-grec1038", "label": "Key to the invented signs in BnF Grec 1038, f. 152v", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "23 signs, one for each sound of spoken Greek; many are Greek letters turned over, mirrored or taken apart. targets/grec1038/key.tsv."},
@@ -10324,6 +10325,7 @@
   }
  ],
  "links": [
+  {"key": "k-medieval-next-letter-vowels", "target": "latin2335", "how": "read unchanged", "note": "All 33 letters; one f stands for itself."},
   {"key": "k-greek-numeral-complement", "target": "supplgrec636", "how": "read unchanged", "note": "All 33 cipher letters."},
   {"key": "k-grec2228", "target": "grec2228", "how": "adapted", "note": "Written just above the text; one value corrected from the text, two unlisted signs added."},
   {"key": "k-coislin126", "target": "coislin126", "how": "rebuilt from", "note": "From the clear copy of the prayer beside the signs; 69 of 73 signs."},
