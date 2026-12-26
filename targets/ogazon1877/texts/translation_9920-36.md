@@ -2,4 +2,4 @@
 
 Probable words in [?brackets].
 
-Your telegram in cipher received. It [?will be] strictly [?carried out].
+Your telegram in cipher received. It will be strictly [?carried out].

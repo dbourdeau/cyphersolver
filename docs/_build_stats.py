@@ -189,7 +189,7 @@ def timeline_svg(items):
         dec = {b: len(v) for (l, b), v in stacks.items() if l == lane and b not in ('early', 'ljs51')}
         if not dec: continue
         most = max(dec.values())
-        peaks = [b for b in dec if dec[b] == most]
+        peaks = sorted(b for b in dec if dec[b] == most)
         depth = -(-most // COLS) * PITCH
         if lane == 'key':                                    # in words, in the empty space left of the first of them
             its = [it for b in peaks for it in stacks[lane, b]]

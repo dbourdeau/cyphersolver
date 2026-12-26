@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 7183: Cryptographic postcard to Mrs. Jasbell (archive transcription), 1903-09-16 — help solve it</title>
+<title>No. 7183: Postcard in Pitman shorthand to Mrs. Gaskell(?), Wiesbaden, 1903-09-16</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/7183.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/solve/7183.html">
-<meta property="og:title" content="No. 7183: Cryptographic postcard to Mrs. Jasbell (archive transcription), 1903-09-16">
+<meta property="og:title" content="No. 7183: Postcard in Pitman shorthand to Mrs. Gaskell(?), Wiesbaden, 1903-09-16">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta property="og:description" content="A historical postcard with a visible coded passage and an identifiable companion address face. An unread cipher of 1903-09-16, with instructions for an AI agent.">
 <meta name="twitter:card" content="summary_large_image">
@@ -53,13 +53,13 @@
 
 <section class="hero solve">
   <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 7183 · class C · priority 3.0 · in progress</p>
-  <h1>Cryptographic postcard to Mrs. Jasbell (archive transcription), 1903-09-16</h1>
+  <h1>Postcard in Pitman shorthand to Mrs. Gaskell(?), Wiesbaden, 1903-09-16</h1>
   <p class="sub">A historical postcard with a visible coded passage and an identifiable companion address face.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1903-09-16</dd>
-    <dt>Correspondents</dt><dd>Unidentified writer → Mrs. Jasbell (archive transcription)</dd>
-    <dt>Place</dt><dd>Japan → Wiesbaden</dd>
-    <dt>Language</dt><dd>Unknown</dd>
+    <dt>Correspondents</dt><dd>Unidentified writer → Mrs. Gaskell(?) (the archive has Jasbell)</dd>
+    <dt>Place</dt><dd>Wiesbaden (local post, on a Japanese card)</dd>
+    <dt>Language</dt><dd>English (probable)</dd>
     <dt>Held at</dt><dd>Tobias Schrödel collection, HCPortal 1072, cpc_1903-09-16_JP__DE_Wiesbaden_ · Several lines of isolated, repeated pen signs beside a photograph of a red bridge, with a clear September 1903 date.</dd>
     <dt>Images</dt><dd><a href="https://crypto.hcportal.eu/dashboard/cryptograms/1072" rel="noopener">HCPortal record</a> · <a href="https://api.hcportal.eu/media/3276/conversions/cpc_1903-09-16_JP__DE_Wiesbaden__pic-large.jpg" rel="noopener">Cipher face</a> · <a href="https://api.hcportal.eu/media/3277/conversions/cpc_1903-09-16_JP__DE_Wiesbaden__adr-large.jpg" rel="noopener">Companion face</a></dd>
   </dl>
@@ -82,11 +82,11 @@ their work rather than repeating it:
   @KubaFracek, since 2026-12-26, last activity 2026-12-26: pull request #4259 https://github.com/dbourdeau/cyphersolver/pull/4259
 
 THE CIPHER
-  Title:          Cryptographic postcard to Mrs. Jasbell (archive transcription), 1903-09-16
+  Title:          Postcard in Pitman shorthand to Mrs. Gaskell(?), Wiesbaden, 1903-09-16
   Date:           1903-09-16
-  Correspondents: Unidentified writer → Mrs. Jasbell (archive transcription)
-  Place:          Japan → Wiesbaden
-  Language:       Unknown (expected)
+  Correspondents: Unidentified writer → Mrs. Gaskell(?) (the archive has Jasbell)
+  Place:          Wiesbaden (local post, on a Japanese card)
+  Language:       English (probable) (expected)
   Held at:        Tobias Schrödel collection, HCPortal 1072, cpc_1903-09-16_JP__DE_Wiesbaden_; Several lines of isolated, repeated pen signs beside a photograph of a red bridge, with a clear September 1903 date.
   Images/records:
     - HCPortal record: https://crypto.hcportal.eu/dashboard/cryptograms/1072
@@ -94,19 +94,22 @@ THE CIPHER
     - Companion face: https://api.hcportal.eu/media/3277/conversions/cpc_1903-09-16_JP__DE_Wiesbaden__adr-large.jpg
 
 WHAT IS KNOWN
-  Status: Original cipher-bearing face inspected. Current portal status is Not solved. No exact published reading located.
+  Known so far (checked 21 Oct 2026): Small crosses as full stops, detached vowel dots, the v-shaped sign for I and double ticks under the names are Pitman's. The card was posted in Wiesbaden on 16 September 1903 with a German 2-Pfennig stamp. No shorthand reader has seen it.
+  Still open: The text of the message, for a reader of Pitman shorthand.
+  History and prior art: Closed 26 Dec 2026 (PR #4259, Jakub Frąckiewicz with Gemini, targets/gaskell1903/): not a cipher but Pitman shorthand. Leaves the open list (counted false), as 2140 did. The message is not read.
   Outcome so far: Claimed on GitHub by @KubaFracek, since 2026-12-26, last activity 2026-12-26: pull request #4259 https://github.com/dbourdeau/cyphersolver/pull/4259.
-  Check first: Transcribe the exact marks, preserving separators and layout. Retain the archive's uncertainty where relevant.
+  Check first: Closed as not a cipher. Left: a reading by a reader of Pitman shorthand from the HCPortal scan.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/gaskell1903/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/gaskell1903/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/gaskell1903/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -125,7 +128,7 @@ STEPS
    numbers, unclear signs marked with ?. Keep the transcription as a file. It is worth sending even if nothing else works.
 5. If no key exists, identify the system (count the distinct symbols, tokens and repeats: simple or homophonic
    substitution, nomenclator with code words, syllabary, two-digit figures) and recover the key from the ciphertext
-   with a solver scored on a language model of the period (Unknown). In the clone, use the shared models in lang/
+   with a solver scored on a language model of the period (English (probable)). In the clone, use the shared models in lang/
    (from lang import lm; lm.load('&lt;model&gt;'), lm.best_language(text)) rather than building your own; add a corpus there
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
@@ -146,7 +149,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/gaskell1903/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+7183&amp;target=catalogue+7183
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,12 +165,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Several lines of isolated, repeated pen signs beside a photograph of a red bridge, with a clear September 1903 date. (https://api.hcportal.eu/media/3276/conversions/cpc_1903-09-16_JP__DE_Wiesbaden__pic-large.jpg; checked 2026-12-08 by Codex archival research) <a href="https://api.hcportal.eu/media/3276/conversions/cpc_1903-09-16_JP__DE_Wiesbaden__pic-large.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> Small crosses as full stops, detached vowel dots, the v-shaped sign for I and double ticks under the names are Pitman's. The card was posted in Wiesbaden on 16 September 1903 with a German 2-Pfennig stamp. No shorthand reader has seen it.</p><p class="ko"><i class="o">open</i> The text of the message, for a reader of Pitman shorthand.</p>
 
-
-<p><b>Status and prior art.</b> Original cipher-bearing face inspected. Current portal status is Not solved. No exact published reading located.</p>
+<p><b>History and prior art.</b> Closed 26 Dec 2026 (PR #4259, Jakub Frąckiewicz with Gemini, targets/gaskell1903/): not a cipher but Pitman shorthand. Leaves the open list (counted false), as 2140 did. The message is not read.</p>
 <p><b>Outcome so far.</b> Claimed on GitHub by @KubaFracek, since 2026-12-26, last activity 2026-12-26: pull request #4259 https://github.com/dbourdeau/cyphersolver/pull/4259.</p>
-<p><b>Check first.</b> Transcribe the exact marks, preserving separators and layout. Retain the archive's uncertainty where relevant.</p>
-
+<p><b>Check first.</b> Closed as not a cipher. Left: a reading by a reader of Pitman shorthand from the HCPortal scan.</p>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/gaskell1903/NOTES.md" rel="noopener">targets/gaskell1903/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gaskell1903" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -190,7 +193,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=f17f84ae"></script>
+<script src="catalogue-data.js?v=4f46420a"></script>
 <script src="site.js?v=8a770904"></script>
 </body>
 </html>

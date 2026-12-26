@@ -126,7 +126,8 @@ their place in the alphabet and by the Swedish translation of 1852, so words tha
   `499 = k` between `497 i/j` and `501 l`; `569 = chi/cti` also in `chicané`; `632 = fri` between `623 fo` and `636 ge`).
   Matches Schinkel's `"af partimännen. Frietsky"`. **Doubtful:** the place of 569 (between 568 che and 578 clu) gives `chi` or `ch`,
   as in `chicané`, not `cti`; `faction` is written 620 486 9004. By the values alone the word is `fâ-ch(i)-eux`, *les fâcheux*. Only
-  the Swedish translation speaks for *factieux*. Both readings stay open.
+  the Swedish translation speaks for *factieux*. Both readings stay open. Both contributors looked at 569 on the image (26 December 2026): the
+  digits are clear and no word stands over them.
 - `v834R.11` `482 9319` = `a vu` (`9319 = vu` after `9315 vos`; Schinkel `"har sett"`).
 - `v834R.19` `542 744 677 9304` = `au-ra-it une` (`677 = it` directly after `675 ir`, `676 is`; the same code `677`
   simultaneously resolves `dro-it-s` on `v835.13`, proving both words together).
@@ -229,8 +230,9 @@ individual digit.
   view 835 line 10 shows the leading `6` written on the page beneath the descender of `f` in `faut` on line 9 (previously
   discarded in pass B as a stray `0`, which shifted `693 706 9024 9171 196` into `9370 690 249 171 196`).
   The second copy (image 177) also has the 6 (Nithin Nagarajan, 26 Dec 2026).
-- 435/438 (v835.09, second group) - read: 435; checked: decode, transcription (passes A and B); `l'union` needs the apostrophe, which is 438
-  elsewhere (v834R.18, v834R.22), and 435 is `é`; a slip of the writer or a misread figure, not looked up on the image; still open.
+- 435/438 (v835.09, second group) - read: 435; checked: image, decode, transcription (passes A and B); `l'union` needs the apostrophe, which is 438
+  elsewhere (v834R.18, v834R.22), and 435 is `é`. Two contributors looked at the image on 26 December 2026 (Nithin Nagarajan, #4185, and Precatio, #3967):
+  the 5 is clear on the original and on the Helsinki copy. So it is probably a slip of the writer for 438, and not a misread figure; that is an inference.
 - 485/435 (v835.13, last group, overwritten figure) - read: 435 (`é`); checked: image, decode, transcription (pass A read `5`,
   pass B `8/3`); matches `435 = é` in `tranquillité`, `limité`, `chicané`, `gré`, giving `autorité`.
 - v835.01 and v835.02 extra 7 in pass A - read: pass B (no extra 7); checked: image, decode, transcription (B checked three times).

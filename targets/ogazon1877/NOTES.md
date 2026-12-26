@@ -1,9 +1,9 @@
-# ogazon1877: the word code of the Mexican War Ministry, 1877-1879, and three telegrams (catalogue 11497, 11498, 11484 p. 36)
+# ogazon1877: the word code of the Mexican War Ministry, 1877-1879, and nine telegrams (catalogue 11497, 11498, 11482, 11484 p. 36 and others)
 
-Status: in progress. Decoded, not read: 18 of 38 cipher words sure (47.4%); the other 20 are probable, by their place in an alphabetical list and by the sense.
+Status: in progress. Decoded, not read: 141 of 203 cipher words sure (69.5%) in nine telegrams; the others are probable, by their place in an alphabetical list and by the sense, or open.
 The key itself rests on clear copies of the time. No person has checked the images or the texts.
 
-From issue #4237 by Joshua Farrow (warrofua) with Anthropic Claude, 26 Dec 2026, CC BY 4.0.
+From issues #4237 and #4252 by Joshua Farrow (warrofua) with Anthropic Claude, 26 Dec 2026, CC BY 4.0.
 
 ## The documents
 
@@ -11,23 +11,33 @@ AHSEDENA, Fondo Operaciones Militares, on Memórica México. The scans are linke
 
 | id | shelfmark | date | from, to | catalogue | words sure |
 |---|---|---|---|---|---|
-| 11826-107 | exp. XI/481.4/11826, [PDF p. 107](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11826.pdf#page=107) | 9 July 1877 | Minister Ogazón to General Tolentino, Tepic | 11497 | 12 of 26 |
+| 11826-107 | exp. XI/481.4/11826, [PDF p. 107](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11826.pdf#page=107) | 9 July 1877 | Minister Ogazón to General Tolentino, Tepic | 11497 | 13 of 26 |
 | 11826-108 | the same, p. 108 (answer p. 109) | 9 July 1877 | the same | 11498 | 5 of 9 |
-| 9920-36 | exp. XI/481.4/9920, p. 36 | 26 May 1878 | Mier y Terán, Veracruz, to the Minister | 11484, one of three | 1 of 3 |
+| 9920-36 | exp. XI/481.4/9920, p. 36 | 26 May 1878 | Mier y Terán, Veracruz, to the Minister | 11484, one of three | 2 of 3 |
+| 12075-9 | exp. XI/481.4/12075, [PDF p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12075.pdf#page=9) | 18 Jul 1878 | Gen. Francisco Tolentino (Guadalajara, by way of León) to Minister of War (Mexico City) | 11482 | 24 of 27 |
+| 9920-19 | exp. XI/481.4/9920, [PDF p. 19](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=19) | 21 Apr 1878 | Gen. Francisco Tolentino (Guadalajara) to Minister of War (Mexico City) | 11482 | 10 of 15 |
+| 12075-4 | exp. XI/481.4/12075, [PDF p. 4](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12075.pdf#page=4) | 27 Mar 1878 | Gen. Francisco Tolentino (Guadalajara, by way of León) to Minister of War (Mexico City) | - | 6 of 8 |
+| 11837-14 | exp. XI/481.4/11837, [PDF p. 14](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=14) | 25 Jan 1878 | Luis Mier y Terán (Veracruz) to Minister of War (Mexico City) | - | 48 of 63 |
+| 11838-42 | exp. XI/481.4/11838, [PDF p. 42-43](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11838.pdf#page=42) | 18 Aug 1878 | Luis Mier y Terán to Minister of War (Mexico City) | - | 27 of 35 |
+| 11686-53 | exp. XI/481.4/11686, [PDF p. 53](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=53) | 7 Sep 1878 | J. Alonso Flores (Tampico) to Minister of War (Mexico City) | - | 6 of 17 |
 
-Patiño's telegram of 10 April 1878 (catalogue 11483) is in [patino1878](../patino1878/NOTES.md), Treviño's of 1878 in [trevino1878b](../trevino1878b/NOTES.md): the same list, other numberings.
+12075-9 repeats the telegram of 15 July 1878 (exp. 9920 p. 55, catalogue 11482), which the Minister found "incomprensible". A clerk deciphered it in pencil on 22 July 1878 and left two gaps; it is read from his text (24 of 27 words).
+The answer to 11826-108 (p. 109, 14 July 1877), with six pencil glosses of the time, is copied in `witness_11826-109.txt` (PR #4265).
+
+Patiño's telegrams of 9 and 10 April 1878 (catalogue 11483) are in [patino1878](../patino1878/NOTES.md), Treviño's of 1878 in [trevino1878b](../trevino1878b/NOTES.md): the same list, other numberings.
 
 ## The code
 
-One alphabetical word list, numbered differently for each correspondent. `key.tsv` has seven columns: Patiño, Treviño, Mier y Terán, Tolentino, Flores, Guerrero, Guanajuato (Mena). A star marks a number
+One alphabetical word list, numbered differently for each correspondent. `key.tsv` has eight columns: P Patiño, T Treviño, M Mier y Terán, TL Tolentino, F Flores, CH Guerrero, GU Guanajuato (Mena), AC Cuéllar at Acapulco (proposed only, no clear copy). A star marks a number
 computed from the shift and not seen.
 
 - **Words.** Between two numberings the difference is one constant for each first letter. Tolentino against Mier y Terán: c +1150, d +1130, f +1074, m +922, p +869, s +688.
-- **Syllables** are one list with one constant: Tolentino = Patiño - 25, Mier y Terán = Patiño - 10, Treviño = 328 - Patiño (reverse order).
+- **Syllables** are one list with one constant: Tolentino = Patiño - 25, Mier y Terán = Patiño - 10, Treviño = 328 - Patiño (reverse order), so Tolentino = 303 - Treviño (found independently in PR #4265).
 - **Numerals, ordinals, states** are lists too: 1 is 8310 for Patiño, 8315 for Mier y Terán, 1456 for Tolentino; the ordinals start 40 places later; 314 Guanajuato, 319 Michoacán, so 326 Sinaloa.
+- **Months** stand before the days of the week: 8412 is *domingo* for Patiño, so 8398 is May. By count only.
 - A small number with *cs* is a verb ending; *qs qs* is the plural.
 
-Grades in `key.tsv`: A and A2 from a clear copy or gloss of the time, B by counting along a list, C by place and sense (probable), D conjecture. Only A, A2 and B count as read.
+Grades in `key.tsv`: A and A2 from a clear copy or gloss of the time, B by counting along a list, C by place and sense (probable), D conjecture. C+ and C2 are C with a second support. Only A, A2 and B count as read.
 
 ## How far to trust it
 
@@ -35,34 +45,41 @@ Grades in `key.tsv`: A and A2 from a clear copy or gloss of the time, B by count
   made; it is not a pre-registered test. These figures were not rerun in the review: the pairs are not posted one by one.
 - In the review (26 Dec 2026, an AI agent): in the posted table the numbers seen are in alphabetical order, without exception in six numberings and with 5 of 5,995 pairs out of order in Patiño's. The shift is constant for each letter,
   except h and r of Tolentino, which are one or two off. The numbers of the three telegrams and of Patiño's telegram of 10 April agree with the scan.
-- The probable words are not tested. Between the two known neighbours stand 11 to about 700 Spanish word forms, by the contributor's count.
+- Second table (issue #4252), by the contributor: 42 of its words met again in telegrams found later, 37 exact and 5 off by one or two. 71 words set by place and sense alone were written down before a clear copy was opened: 65 right, 3 half right, 3 wrong.
+  So a probable word can be wrong. The pairs are not posted, so these figures were not rerun.
+- In the review of #4252: the numbers of 12075-9, 12075-4, 9920-19 and 11837-14 agree with the scan, and so does the clerk's text of 12075-9. 11838-42 and 11686-53 were not compared.
+- For the probable words, between the two known neighbours stand 11 to about 700 Spanish word forms, by the contributor's count.
 
 ## Who found what
 
 1. Brice Dudout, 22-23 Dec 2026: partial keys for Patiño and Treviño; the remark that the two are one list numbered twice, with a difference that depends on the first letter.
 2. Vincent Johansson, issue #3559 (reviewed 24 Dec 2026): the same rule for catalogue 11484; Flores's telegram matched with its clear copy; three of nine numbers of p. 36.
-3. Joshua Farrow, issue #4237, 26 Dec 2026, 14:14 UTC: seven numberings, the lists of numerals, ordinals and states, and the first texts of catalogue 11497, 11498, 11484 p. 36 and 11483 (10 April).
+3. Joshua Farrow, issue #4237, 26 Dec 2026, 14:14 UTC, and #4252, 15:10 UTC: eight numberings, the lists of numerals, ordinals and states, and the first texts of catalogue 11497, 11498, 11484 p. 36 and 11483 (10 April); then 11482, 11483 (9 April) and four telegrams outside the catalogue.
+4. Jakub Frąckiewicz with Gemini, PR #4265, 26 Dec 2026, 16:01 UTC: the reversed syllable list between Tolentino and Treviño, found without #4237; the names Pablo Peres, San Ignacio and Verde; the answer on p. 109 with its glosses. The PR names First Lieutenant Juan B. Verde,
+   commander of the war steamers at San Blas, from a letter of 8 June 1877 in the Archivo del General Porfirio Díaz (UNAM); that letter was not seen in the review.
 
 ## Transcription doubts
 
-- `5349` (11826-108) - read: 5349; the contributor's second copy allows 5342
+- `5349` (11826-108) - read: 5349; PR #4265 agrees; the contributor's second copy allows 5342
 - `2123` (11826-107) - read: 2123, clear on the scan; the sense wants 3123, *dicte*: a conjecture, a hole
+- `6028`, `50`, `73`, `6935` (11826-108) - read: as here; PR #4265 has 5028, *lo*, 43 and 6938. Seen again on the scan on 26 Dec 2026: 6028, 50, 73 and 6935. With 50 the run is *dejándoles*
+- `3303 / 961 / 2971` (12075-9) - read: 961, as on the form; the first sending has 2971, by the contributor
 - `177` (9920-36) - read: 177; the note in trevino1878b had 147 or 177; 177 is *me*, which the word needs
 
 ## Remaining gaps
 
-- 19 words known only by place and sense, and *dicte* with a changed figure - blocker: workable; each needs a telegram with a clear copy that has the word
-- Tolentino's two telegrams of 1878 (catalogue 11482), López's of 11 June 1878 (11484, p. 42), Patiño's of 9 April 1878 - blocker: workable; not tried with the full table
+- 62 words known only by place and sense, with a changed figure, or without a value - blocker: workable; each needs a telegram with a clear copy that has the word (*parque*, *tiro*, *pieza*, *gobernador*, *castigar*, *justicia*, *rebelde* ...)
+- López's telegram of 11 June 1878 (11484, p. 42) and Cuéllar's of 7 February 1878 (exp. 11676 p. 34) - blocker: workable; two more numberings, one short telegram each; the text proposed for Cuéllar is in issue #4252 and is not taken in
 
 ## Escalation
 
-- [x] siblings: 17 telegrams with clear copies in exps. 9920, 9924, 11676, 11816, 11826, 11958 used
+- [x] siblings: 17 telegrams with clear copies in exps. 9920, 9924, 11676, 11816, 11826, 11958 used, then telegrams of exps. 11837, 11838, 12074 and 12075
 - [x] clear-pages: the answer of 14 July 1877 (exp. 11826 p. 109) used
 - [x] known-keys: patino1878, trevino1878b
 - [ ] print: Archivo del General Porfirio Díaz vols. 25 and 29 asked through a reading tool, not page by page
-- [ ] key-rebuild: the remaining clear copies of exps. 11816, 11826 and 11958
+- [ ] key-rebuild: the remaining clear copies: exps. 11836 and 12076 and the second half of 12075 were not opened
 - [ ] retry: after the next clear copies
 
 ## Credit
 
-Joshua Farrow (warrofua) with Anthropic Claude: seven numberings, transcription, texts. Brice Dudout and Vincent Johansson: the partial keys and the rule it starts from. Daniel Bourdeau: catalogue entries. The clerks of the Ministry: the clear copies.
+Joshua Farrow (warrofua) with Anthropic Claude: eight numberings, transcription, texts. Jakub Frąckiewicz with Gemini: the answer on p. 109, and an independent finding of the syllable list. Brice Dudout and Vincent Johansson: the partial keys and the rule it starts from. Daniel Bourdeau: catalogue entries. The clerks of the Ministry: the clear copies.

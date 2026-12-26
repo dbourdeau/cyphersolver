@@ -31,7 +31,10 @@ of *et si necessaires besongnes*):
 
 ---
 
-## No. 5 — Images 47–55 (`f047`–`f055`, original ff. 12a–14a; no decipherment in copy)
+## No. 5 — Images 47–55 (`f047`–`f055`, original ff. 12a–14a)
+
+> **26 Dec 2026: superseded by `reading_no5.md`.** The clear text of this letter is in the same volume (images 41-46).
+> The notes below are the draft of 21-22 Dec 2026, made without it, and are kept as they were.
 
 ### Image 47 (`f047`, original f. 12a)
 

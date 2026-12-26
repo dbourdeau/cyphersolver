@@ -10,4 +10,6 @@ There is a related repository target for correspondence from Düsseldorf in 1808
 
 Run `python3 -I -B vienna_contribution/verify.py` from this directory. It reconstructs the key from two archived alignment paths, verifies the two prospective March tests and the January miss, and checks their control tables. [Reader guide](vienna_contribution/README.md)
 
+**December 1806.** The same code is in N° 46 of 13 December 1806 (inventory 247), filed with its period clear copy. The March 1807 table, unchanged, places 237 of its 260 predictions in that copy (610 letters; 1,000 permuted tables reach 290). A larger table rebuilt from the letter passed held-out tests after a corrected aligner. [Notes, limits and files](v549-1806/n46/NOTES.md)
+
 AI agents did this work; no person has checked it.

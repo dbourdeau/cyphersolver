@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "kopp1920no565",
+ "title": "Berlin mission to Chicherin, no. 565, 24 November 1920 (CAW-WBH I.301.8.660, catalogue 11188)",
+ "documents": [
+  {
+   "id": "telegram",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF p. 38, upper message",
+   "date": "24 November 1920 (the first figure of the day is faint)",
+   "year": 1920,
+   "country": "Germany",
+   "route": "Berlin (Nauen) to Moscow",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 440,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=38",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent (issue #4291). The typed sheet was compared with the transcription in the review: the lines looked at agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "SALAMBO: Russian in Latin letters, one columnar transposition of 24 columns with an incomplete last row.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Catalogue search of 16 December 2026; HW 12 and the printed Soviet documents not searched."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Vincent Johansson directed the work (Google Gemini). No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "440 letters copied by the contributor's agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Column order of targets/kopp1920/supplement-771-772/data/772.key, unchanged, tried on the message whose heading gives the same key number: Russian.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: 10,000 random column orders, none scores as well.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: grid built again, same output; 29 of 68 words exact.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": "key.json",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The column order had been found on another message (targets/kopp1920/supplement-771-772/data/772.key); the number in the heading pointed to it.",
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "fraction_read": 0.4265,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 29 of 68 words exact in the output of the key.",
+  "key_evidence": "The order was found on another message and used here without a change.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11188.",
+    "date": "2026-12-16"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "note": "Column order, targets/kopp1920/supplement-771-772/data/772.key."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Transcription, match with the key, reading and translation, with Google Gemini; MIT licence.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4291"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "telegram"
+    ],
+    "label": "Berlin mission to Chicherin, no. 565, 24 November 1920",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read in part",
+    "cipher_words": 68,
+    "holes": 39,
+    "read_share": 0.4265,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4291 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Two short reports in connected Russian; the sense is clear. Fewer than half of the words are exact, most of the others have one wrong letter. Three of the names are doubtful."
+    },
+    "summary": "Two Hungarian communists have been arrested in Vienna and Hungary demands them; Moscow is asked to intervene. A postscript asks whether a German citizen should have a visa."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "39 words with a wrong or missing letter",
+    "blocker": "workable",
+    "detail": "compare each letter with the scan"
+   },
+   {
+    "item": "19 letters lost in the reception",
+    "blocker": "illegible",
+    "detail": "one reception known"
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked. No person has checked the reading."
+ }
+}

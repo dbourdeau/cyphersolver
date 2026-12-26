@@ -1,6 +1,6 @@
 # condestable1675: the Constable of Castile to the Duke of Villahermosa, Madrid 1672-1677 (BNE Mss/2408-2414, lead 3981)
 
-Status (22 Dec 2026; 26 Dec 2026: 5,045 of 5,728 with key v9a, and the 1672 letter is just under the bar, 113 of 119; see "Follow-up of 26 Dec 2026"): **read in part; every bare letter located is now read; not at the 95% bar.** Counted share, one definition for every counted letter (the bare cipher letters read by the key alone, each word judged by `scripts/judge.py` against the counted key, key v9): **5,027 of 5,728 words (0.878)** over thirteen letters of 1672-1676 (`scripts/count_all.py`, table under `## Follow-up of 22 Dec 2026, second part`). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole (5,023 before; see under the table). Key v9 passed held-out C12 (13 Jan 1677 letter, char 0.9071 against a best control of 0.2194); key v8 passed C11 (0.8688). Shown separately and **not** in the share: the letters read from their translations of the time (11 Sep and 9 Oct 1675, 25 Oct 1673 and its postscript, 9 May 1674), whose words rest on those translations. Before this round: 1,543/1,770 (0.872) over four letters with key v7, counted by hand.
+Status (22 Dec 2026; 26 Dec 2026: 5,059 of 5,728 with key v9b, and the 1672 letter is read, 114 of 119; see the two follow-ups of 26 Dec 2026): **read in part; every bare letter located is now read; not at the 95% bar.** Counted share, one definition for every counted letter (the bare cipher letters read by the key alone, each word judged by `scripts/judge.py` against the counted key, key v9): **5,027 of 5,728 words (0.878)** over thirteen letters of 1672-1676 (`scripts/count_all.py`, table under `## Follow-up of 22 Dec 2026, second part`). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole (5,023 before; see under the table). Key v9 passed held-out C12 (13 Jan 1677 letter, char 0.9071 against a best control of 0.2194); key v8 passed C11 (0.8688). Shown separately and **not** in the share: the letters read from their translations of the time (11 Sep and 9 Oct 1675, 25 Oct 1673 and its postscript, 9 May 1674), whose words rest on those translations. Before this round: 1,543/1,770 (0.872) over four letters with key v7, counted by hand.
 
 History in brief: key v2 missed its 1673 held-out test (C2, 0.6134) and keys v3 and v4 failed C5 and C6 (0.6083, 0.6683); keys v1, v3 (C3, C4), v4 (C8), v5 (C7), v7 (C9), v8 (C11) and v9 (C12) passed theirs (table under `## Held-out tests`). The earlier status paragraphs follow, as written at the time.
 
@@ -260,7 +260,7 @@ Eighth Villahermosa round; lead agent Claude Opus 5.5, one blind helper (reader 
 | 19 Jun 1675 (Mss/2410 ff. 304r-307r) | 880 | 95 | 975 | 0.903 |
 | 28 Aug 1675 (Mss/2410 ff. 169r-170r) | 165 | 15 | 180 | 0.917 |
 | 20 Nov 1675 (Mss/2410 ff. 78r-80r) | 455 | 37 | 492 | 0.925 |
-| 1672 (Mss/2409 no. 123) | 113 | 7 | 120 | 0.942 (26 Dec 2026, key v9a: 114, 6; 113 of 119 with *quanto* counted once) |
+| 1672 (Mss/2409 no. 123) | 113 | 7 | 120 | 0.942 (26 Dec 2026, key v9a: 114, 6; 113 of 119 with *quanto* counted once; later that day 114 of 119 with key v9b, see the second follow-up) |
 | 1 Feb 1673 (Mss/2409 no. 54) | 23 | 5 | 28 | 0.821 |
 | 2 Jan 1675 (Mss/2409 no. 144) | 730 | 149 | 879 | 0.830 |
 | 2 Jan 1675, duplicate (Mss/2409 no. 156) | 752 | 134 | 886 | 0.849 |
@@ -329,16 +329,49 @@ The eighteen places (sixteen of 108, two of 109) read naturally: "despacho de S.
 Seen on the images: 109 plain at 121R l17, 195R l22, 2411 3R l19 and 142R l15 (where the independent checker found the last
 figure close to a 3; 103 = *pays* gives no sense there). The 108 values rest on the training alignment, not on a fresh look.
 Decryptions `decryption/<letter>_keyv9a.txt` (key v9 output with the two values changed); readings and translations corrected
-in place; `scripts/count_all.py` counts with key v9a. The 1672 letter is just under the bar. `scripts/judge.py` takes `[?: 27] uanto` (*quanto*) as one hole and one word read; a word
+in place; `scripts/count_all.py` counts with key v9a. The 1672 letter was then just under the bar. `scripts/judge.py` takes `[?: 27] uanto` (*quanto*) as one hole and one word read; a word
 with a letter missing is one hole, so the letter is at 113 of 119 (Brice Dudout's agents, reviews of PR #4148 and PR #4213). The six holes stay (the
 opening mark #vbar, a mark or a group, not settled; 27, ban and nra^ with no value; Reyna, where f stands for *que*; the
-trailing 51). The count was checked by an AI agent that had not built it (word list by its own script; it agrees: 114 of
+trailing 51, later read as 71). The count was checked by an AI agent that had not built it (word list by its own script; it agrees: 114 of
 120, 5,029 before the 108 step). Work by AI agents for Andrew Beling.
+
+## Second follow-up of 26 Dec 2026: the 1672 letter is read; a sign for i hidden under f; code 27
+
+**The 1672 letter (Mss/2409 no. 123): 114 of 119 words (0.958), read.** It was 113 of 119 (0.9496). All thirteen letters:
+5,059 of 5,728 (0.883); it was 5,045. Counted with key v9b (`verification/key_v9b.tsv`).
+
+- **Line 19 ends in 71, not 51.** The two first blind readers differed (V 71?, W 51) and the crop was settled as 51 before
+  decoding. The foot of the *p* of "ip" at the end of line 18 runs into the head of the figure and gives it the top of a 5.
+  Two new AI readers, who saw only eight unnamed tiles of this page and knew neither the key nor the text, both gave 71 first
+  and 51 second. The 1 has the shape of the 1 in 21, 41 and 81 on the same page. Key v9 has 71 = *xe* from the translations of
+  the time (seven places in the training alignment: xe 3, ge 2, ie 1, se 1), so `52 p 71` gives *ui-a-xe*: "librar seis mil
+  reales de a ocho para hacer su uiaxe" (viaje). The other readings the two allowed give no word (51 *ue*, 74 *iu*, 54 *bu*).
+  Record: `verification/LOOK_195R_l19.md`.
+- **The f with a bar is i.** The readers had written two signs as f: a plain one, *que*, and one with a bar across the stem. Twelve
+  places in letters with a translation of the time give the second i or y (*conseguir*, *maxima*, *imaginaria*, *accidentes*). Two blind readers
+  sorted 25 tiles, ten of these places among them, into the same two kinds without an error. On line 15, `en #fbar al` is *re-i-na*, given by the key. In the
+  other letters it gives thirteen more words, among them *cuidado*, *juicio*, *paises*, and in the letter of
+  11 Sep 1675 "letras ... de los correspondientes de los Coimans de cuenta de el asiento de los negros": bills from the
+  correspondents of the Coimans (probably the Coymans, merchants of Amsterdam), on account of the contract for the slave trade. Record: `verification/FBAR.md`; every changed
+  group: `transcription/fbar_2026-12-26.tsv`.
+- **150 is a hole.** Key v9 had 150 with an empty value, so "en Flandes 150 en esto" (line 14) counted without a hole. That empty value
+  came from one place in the letter of 1 Jul 1676 (Mss/2413) where it is the number ("se valga de 150 mil"). Here it is a code with no
+  known value. It stands nowhere else in the counted letters. Found by the independent checker.
+- **Count of the 1672 letter.** From 113 of 119: *Reina* is one hole less and one word more; *uia* and the group after it are one word,
+  not a word and a hole; 150 is one hole more. 119 words with *quanto* counted once and as a hole. Five holes: the opening mark #vbar; 27 (*quanto* by
+  sense); ban; 150; nra^ (*nuestra* by sense; it looks like the usual abbreviation written in clear). `scripts/judge.py`, which takes
+  `[?: 27] uanto` as a hole and a word, gives 115 of 120. With the halves of words broken at a line end joined as well: 106 of 111 (0.955).
+- **Code 27 stays a hole.** The maintainers asked whether a translation of the time shows its value. It does not: 27 stands
+  once in all the cipher of the Constable that we have transcribed, here, in a letter with no translation. *q* or *qu* is the
+  sense of the sentence and nothing more. So the letter does not pass because of 27, which is still counted as a hole. It passes
+  because the key now gives two other words: *uiaxe* (71) and *Reina* (the barred f).
+- **Stamped files.** The seven settled files changed today are listed as they stood before in the manifests of `transcription/bare8/`
+  (19 Jun 1675: `transcription/settling/`); with the changes of `fbar_2026-12-26.tsv` and the group 51 put back they are the files of that day.
 
 ## Remaining gaps
 
-683 holes in the 5,728 counted words (key v9a; 701 with key v9). Outside blockers only:
-- codes whose value no passage of the time fixes - blocker: open-codes; codes not in key v9 (82, 101, ec, 29, 92, con, sou, i, 62, cin, #vbar, #ploop) and codes with two uses the key cannot separate (`uy`
+669 holes in the 5,728 counted words (key v9b; 701 with key v9). Outside blockers only:
+- codes whose value no passage of the time fixes - blocker: open-codes; codes not in key v9 (27, 82, 101, 150, ec, 29, 92, con, sou, i, 62, cin, #vbar, #ploop) and codes with two uses the key cannot separate (`uy`
   por/lla, `tres` Conde/Consejo, `25` m/ta). Every translated Constable item in Inventario VII has now been looked at (all items with "tradu" listed with "El mismo" resolved,
   22 Dec; `key_build/v9/inventario_translated.tsv`): all are in key v9 except three fragments, looked at on 22 Dec: Mss/2414 no. 37
   (13 Mar 1675) is entirely in clear, with no cipher group; no. 79 (3 Jul 1675) has 101 groups, all with key v9 values and none of the

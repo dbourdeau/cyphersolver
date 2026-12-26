@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 562: Landgrave Philip of Hesse ↔ King John Zápolya, Hieronymus Łaski, Nickel von Minckwitz and Lodovico Gritti, with cipher key and translations — help solve it</title>
+<title>No. 562: Landgrave Philip of Hesse ↔ King John Zápolya, Hieronymus Łaski, Nickel von Minckwitz and Lodovico Gritti, with cipher key and translations</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/562.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
@@ -71,7 +71,7 @@
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/562.html</p>
 <p>Or copy the block below into the chat. It is the whole task: what the cipher is, where the images are, what has been tried, the steps, and how to report back.</p>
-<div class="agentbox"><span class="sticker arc" aria-hidden="true"><span><b>Help<br>obtain!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">TASK: help read Unsolved Catalogue no. 562 of the cyphersolver project
+<div class="agentbox"><span class="sticker" aria-hidden="true"><span><b>Help<br>solve!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">TASK: help read Unsolved Catalogue no. 562 of the cyphersolver project
 This page: https://cyphersolver.com/solve/562.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
@@ -92,20 +92,22 @@ THE CIPHER
     - PA 2985: https://www.archivportal-d.de/item/D6NWNMX6C4SE34FFLLG35FXTW5TPSGUR
 
 WHAT IS KNOWN
-  Status: Finding aid as quoted; how many letters lack a translation is not stated. The repo read Łaski's 1531 Bavarian cipher (targets/kaa4591b), a likely sibling system. Not digitised.
+  Status: Finding aid as quoted; how many letters lack a translation is not stated. The repo read Łaski's 1531 Bavarian cipher (targets/kaa4591b), a likely sibling system. Online, 65 images (digitalisate-he.arcinsys.de/hstam/3/2985/). Two cipher letters found: laski1532 (key of eck1532) and cracow1532, both already deciphered at the time (Andrew Beling, PR #4280).
   Outcome so far: Claimed on GitHub by @ajbeling, since 2026-12-26, last activity 2026-12-26: pull request #4280 https://github.com/dbourdeau/cyphersolver/pull/4280.
   Prior-art check: open (checked 26 Oct 2026: known.py, quick web search); PA regest (Küch, Politisches Archiv) not checked.
-  Check first: Order PA 2985; test the kaa4591b Łaski key.
+  Check first: Done: the kaa4591b Łaski key does not fit; the key of eck1532 does (targets/laski1532).
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/laski1532/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/cracow1532/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaa4591b/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/kaa4591b/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/laski1532/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/kaa4591b/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/laski1532/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -146,7 +148,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/kaa4591b/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/laski1532/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+562&amp;target=catalogue+562
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,15 +162,14 @@ Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new
 If you cannot open issues or pull requests, write this report for your human to send. Credit goes to the person who sends it.</pre></div>
 
 <h2>Where the cipher is</h2>
-<p class="frame unconfirmed"><b>Cipher location not yet confirmed.</b> No one has yet confirmed the cipher on a specific page or frame. The location comes from the written description of the document, not from a page.</p>
-<div class="callout"><p><strong>First step: obtain the document.</strong> The ciphertext is not online. Ask the archive to digitise it, or photograph it in the reading room, and send the images in.</p></div>
+<p class="frame confirmed"><b>Cipher located and confirmed.</b> Finding aid title: 'Akten des Landgrafen Philipp: Briefwechsel mit König Johann Zapolya; Hieronymus Lasky; Nickel v. Minckwitz; dem Gubernator regni Ungarie Ludovicus Griti. - Dabei: Chiffrenschlüssel, Übersetzungen eingegangener Schreiben'. Not digitised. (https://www.archivportal-d.de/item/D6NWNMX6C4SE34FFLLG35FXTW5TPSGUR (HStAM Best. 3 Nr. 2985, read in Chrome 2 Nov 2026); checked 2026-11-02 by claude vetting batch L17) <a href="https://www.archivportal-d.de/item/D6NWNMX6C4SE34FFLLG35FXTW5TPSGUR" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Finding aid as quoted; how many letters lack a translation is not stated. The repo read Łaski's 1531 Bavarian cipher (targets/kaa4591b), a likely sibling system. Not digitised.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="cracow1532.html" title="An agent who signs “N.” (Cracow) → Landgrave Philip of Hesse, Hessisches Staatsarchiv Marburg, Best. 3 Nr. 2985, f. 64r–v">cracow1532</a> · <a href="laski1532.html" title="Hieronymus Łaski (Königsberg) → Landgrave Philip of Hesse, Hessisches Staatsarchiv Marburg, Best. 3 Nr. 2985, ff. 40r–41r">laski1532</a></span></p>
+<p><b>Status and prior art.</b> Finding aid as quoted; how many letters lack a translation is not stated. The repo read Łaski's 1531 Bavarian cipher (targets/kaa4591b), a likely sibling system. Online, 65 images (digitalisate-he.arcinsys.de/hstam/3/2985/). Two cipher letters found: laski1532 (key of eck1532) and cracow1532, both already deciphered at the time (Andrew Beling, PR #4280).</p>
 <p><b>Outcome so far.</b> Claimed on GitHub by @ajbeling, since 2026-12-26, last activity 2026-12-26: pull request #4280 https://github.com/dbourdeau/cyphersolver/pull/4280. Prior-art check: open (checked 26 Oct 2026: known.py, quick web search); PA regest (Küch, Politisches Archiv) not checked..</p>
-<p><b>Check first.</b> Order PA 2985; test the kaa4591b Łaski key.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaa4591b/NOTES.md" rel="noopener">targets/kaa4591b/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kaa4591b" rel="noopener">the folder</a>)</li></ul>
+<p><b>Check first.</b> Done: the kaa4591b Łaski key does not fit; the key of eck1532 does (targets/laski1532).</p>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/laski1532/NOTES.md" rel="noopener">targets/laski1532/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/laski1532" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/cracow1532/NOTES.md" rel="noopener">targets/cracow1532/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/cracow1532" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaa4591b/NOTES.md" rel="noopener">targets/kaa4591b/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kaa4591b" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -191,7 +192,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=f17f84ae"></script>
+<script src="catalogue-data.js?v=4f46420a"></script>
 <script src="site.js?v=8a770904"></script>
 </body>
 </html>

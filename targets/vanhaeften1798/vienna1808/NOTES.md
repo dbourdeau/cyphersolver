@@ -159,15 +159,22 @@ Notes on the table:
   other ten were not compared with the slip in what that session recorded: 57: ambr, 73# wordt, 564v voor-, 240v stel,
   800+ -ing- (twice), 831+ en, 351v en, 108# en, 22+ meer-. With the slip not typed here, they are not checked.
 - **The key is unchanged.** No 48 was not used to build it, and it was not changed after No 48 was typed.
-- **How it is counted.** Until the slip is typed and lined up, No 48 is not counted as a reading. In `profile.json`
-  the document is "read in part" and its text entry "decoded, not read". The share of words read is counted on the
-  four typed letters only.
+- **How it is counted.** Until the slip is lined up with the cipher, No 48 is not counted as a reading. The record of
+  the five letters is now in `../profile.json`.
+
+**22+ in No 48 (26 Dec 2026).** The value the key gives 22+, meer-, rests on a misread mark: at its one place,
+No 13 L07.9, the scan shows 22o, which already has meer- in the key (see "Transcription doubts"). In v4 the cross
+22+ (their 22-) is "dochdat". In No 48 it stands at L08.6, between 756v veel (the slip's word 66) and 586v tot (word
+72), and the slip's word 70 is "doch". We looked at this only after the review of the pull request had compared the
+key with the slip, so it is not a test.
 
 ## Files
 
 - `noNN-cipher.txt`: the numbers as typed, one manuscript line per line (L01, L02 ...). Marks are written after the
   number: `o` ring, `+` cross, `#` double cross, `v`, `:` two dots, `~` tilde; `?` = mark not seen. Line-end fillers
-  are left out. `no48-cipher.txt` also has one `.` dot (see "Transcription doubts").
+  are left out. `no48-cipher.txt` also has one `.` dot (see "Transcription doubts"). `no13-cipher.txt`,
+  `no55-cipher.txt` and `no62-cipher.txt` each end with a line giving a mark or a digit that was misread, corrected on
+  the scan on 26 Dec; the groups themselves are left as typed (see "Transcription doubts").
 - `noNN-decipher.txt`: our transcription of the ministry's decipherment, spelling as written. No 55 is line by line
   (D01 ...); the others are paragraphs. Closing formulas are not transcribed. There is none for No 48: its
   decipherment is not typed here.
@@ -181,6 +188,8 @@ Notes on the table:
 - `key-stage1.tsv`: the 122 values: value, key, class, evidence (letter:word at each place).
 - `key-places.tsv`: the same 122 values with every place each comes from: letter, scan, line and position in our
   transcription, the clerk's word there, and `+` where the value fits it or `-` where it clashes (309 places).
+- `vanhaeften-differences.tsv`: the 31 values where `key-stage1.tsv` and v4 differ, one per row: both codes and
+  values, the class of ours, v4's status, a verdict and the evidence (26 Dec 2026). Not written by a script.
 - `decryption.txt`: the key applied to all five transcriptions, group by group, unedited (`decode.py`). The key gives a
   value to 77 of No 13's 359 groups (21%), 84 of No 55's 195 (43%), 184 of No 62's 739 (25%), 35 of No 27's 228
   (15%) and 19 of No 48's 155 (12%). It is the key's output, not a reading: the text of each letter is the
@@ -199,7 +208,11 @@ Changes from our working files: `tools/align.py` takes the folder from its own l
 on our machine; the class line in the header of `key-stage1.tsv` said X- values clash "once" and now says "at least
 once" (two clash more often, below), with no value changed. Everything else was copied as it was. Added after the
 correction on No 48: `no48-cipher.txt`, copied unchanged from the folder of the session that typed it, and No 48 in
-`decode.py`, so `decryption.txt` now ends with it; the four other letters' output is unchanged.
+`decode.py`, so `decryption.txt` now ends with it; the four other letters' output is unchanged. On 26 Dec the
+maintainers moved the folder from `targets/vienna1808` to `targets/vanhaeften1798/vienna1808`; no script needed a
+change, since each finds its files from its own location, and the record of the five letters is now in
+`../profile.json`. Added by us afterwards: `vanhaeften-differences.tsv` and the correction lines at the end of three
+cipher files.
 
 ## The code
 
@@ -259,10 +272,16 @@ confirms a value 76 away from a known one; it does not fill gaps.
 ## Prior solution and known keys
 
 Checked 24-25 Dec 2026, reading online only: this ledger (CATALOGUE.md, SOLVED_CATALOGUE.md, docs/keys.json and a code
-search), its issues, DECODE, and HistoCrypt and Cryptologia by web search. No publication of this code or of a key for
-it was found; the nearest work, on the Six van Oterleek codebook (St Petersburg 1806-1810; Van Kampen, HistoCrypt
+search), its issues, DECODE, and HistoCrypt and Cryptologia by web search. We reported that no publication of this
+code or of a key for it was found. That was wrong: this ledger already held a key for the code, in this entry (first
+bullet below). The nearest work, on the Six van Oterleek codebook (St Petersburg 1806-1810; Van Kampen, HistoCrypt
 2026), was seen only as an abstract. The five letters here have the ministry's decipherments of the time (No 48's not
 typed here), so their texts were never unknown.
+
+- **The Van Haeften code (this entry, `../key.tsv`, v4): the same code.** B. Dudout's PR #4013 found this on 26 Dec
+  2026, after our submission (see the next section). Our search of 24-25 Dec saw vanhaeften1798 among the ledger's
+  hits for Wenen/Weenen and set it aside as another target, without comparing its key with ours. Comparing the keys
+  was the check that mattered, and we did not make it.
 
 - Not Croiset's 1803 St Petersburg key (NA 2.21.045 inv. 34313; its partial key is in `targets/toulon1803`): No 55
   shares 13 numbers with it, and none agrees in meaning (194v het here, 194^ "over" there; 80# zeker here, 80
@@ -270,10 +289,57 @@ typed here), so their texts were never unknown.
 - Not the codebook R1035 of 5 Aug 1803: none of its start controls (404~, 27", 847", 713^, 325, 17+) occurs in No 55's
   first 48 groups, and it has seven series to Vienna's six marks.
 
+## Our key and v4: the 31 values that differ
+
+**What PR #4013 found** (its files are in this folder: `PROTOCOL.md`, `issue_key.py`, `compare_vienna.py`,
+`result.txt`, `shared_codes.tsv`). It took our 122 values from issue #3908 and matched our six marks to v4's columns on half of
+the shared numbers (the two dots on one value). On the other half, 26 of 44 values agree, against at most 3 in 10,000
+shuffles. Over all 122, with the same matching:
+
+| | Values |
+|---|---:|
+| Equal, sure in v4 | 52 |
+| Equal, probable in v4 | 5 |
+| Different, sure in v4 | 20 |
+| Different, probable in v4 | 11 |
+| Not in v4 | 33 |
+| Mark not matched (our one tilde) | 1 |
+
+The marks as matched: our double cross is v4's `+`, our cross `-`, our two dots `°`, our ring `"`, our `v` no mark.
+
+**What the 31 are.** We read each place of the 31 again in our alignments, this time with v4's values for the groups
+around it (26 Dec 2026, Claude Code; no person has checked it). `vanhaeften-differences.tsv` has one row per value,
+with the evidence. In short:
+
+| Verdict | Values | Codes (ours) |
+|---|---:|---|
+| Same word, spelled or cut differently; either reads our letters | 6 | 73#, 161#, 195o, 736+, 791+, 965v |
+| v4 fits: read with v4's values around it, our letters take v4's value; our stage-one line-up was a group off or cut the word in the wrong place | 12 | 121o, 155#, 240#, 312:, 324:, 331:, 332:, 345v, 530:, 820:, 837v, 927+ |
+| Ours fits between v4's values, and v4's own is weaker here (probable in v4 for all but one) | 8 | 100+, 106:, 163:, 201v, 627v, 732:, 776+, 813v |
+| Mark misread: the scan shows another mark, under which our value and v4's agree | 2 | 22+ (is 22o), 640: (is 640v) |
+| Open | 3 | 115#, 676:, 749+ |
+
+What this means:
+- **At least 15 of our 122 values are wrong as they stand:** the 12 where v4 fits, and 3 entered under misread marks
+  (22+ and 640:, and 88: maar, which is not among the 31 because v4 has no 88°; on the scan it is 88o, and v4 has 88"
+  maar). 115# (it takes in the ge- of 650v) and 749+ are probably wrong too. See "Transcription doubts" for the marks.
+- **Eight of v4's values look weaker than ours on these letters.** Four rest on one place in v4, probable: 627 (vier,
+  not e), 732 (comp, not de), 776 (hoog, not hoo) and 813 (vou-, not v). 201 is plan, not in (probable), and 106 aan-,
+  not aanden (probable). 100 is door alone at our three places (v4: door het, probable). 163 is bied, between our
+  -bie- and v4's aanbied (sure).
+- **Our two dots and v4's `°`.** PR #4013 matched them on one value. Eleven of our 22 two-dots values are among the 31.
+  For six of them (312, 324, 331, 332, 530, 820) v4's `°` value fits our letters once the line-up is corrected, which
+  bears that match out. One more, 640:, is a misread v, and 88:, outside the 31, is a misread ring.
+- **The 33 values not in v4** (32, leaving 88: aside) could be added to it; like the rest of this folder they are CC
+  BY 4.0. By the shared values, about one in six of ours is a group off or under a misread mark, so some of these will
+  be wrong too. The places each comes from are in `key-places.tsv`.
+- **`key-stage1.tsv` is not changed.** It is the key the hold-out test was run with, and its 122 values are the ones
+  of issue #3908 that PR #4013 compared. A key merging ours with v4 has not been made.
+
 ## Other letters in this code
 
-Eight coded letters are known in this code, all in inv. 249-250: the five above (No 48 as its cipher only) and these
-three, not transcribed.
+Eight coded letters from Vienna, 1808-1809, are known in this code, all in inv. 249-250: the five above (No 48 as its
+cipher only) and these three, not transcribed. Van Haeften's own letters, the rest of this entry, are not counted here.
 
 | Letter | Scans | Groups | Decipherment of the time |
 |---|---|---|---|
@@ -292,7 +358,28 @@ is complete either way.
 ## Transcription doubts
 
 The transcriptions are single readings by the agent from the scans. None of these places was looked at again, except
-the No 48 marks noted below.
+the No 48 marks noted below and the six groups checked on 26 Dec.
+
+**Checked on the scans on 26 Dec 2026**, where the comparison with v4 pointed or the maintainers had looked again. Each was checked on an enlarged IIIF crop
+of the scan, in a browser, by Claude Code; no person has checked them. Three marks and one digit were misread:
+- No 13, 91R L07.9: typed 22+; the scan shows a ring, 22o. The value meer- that `key-stage1.tsv` gives 22+ comes from
+  this place alone, and 22o already has meer- from L15.10 (v4: 22" meer). The other 22 of the line before, L06.12,
+  was checked too: a cross, as typed.
+- No 55, 239R L09.4: typed 88:; the scan shows a ring centred above the number, as on 515o beside it, so 88o. Two
+  small dots at its upper left are no bigger than the specks below the separators nearby, and were probably what was
+  typed as two dots. The key's 88: maar comes from this place alone (v4: 88" maar). The maintainers read the ring first
+  (their note at the top); we agree.
+- No 55, 239R L08.14: typed 93+; the scan shows 83+. Its first digit is drawn like the 8 of 854 beside it and sits on
+  the line, while the 9s of this hand (591 in the same line, 759 in the next) have a tail below it. The maintainers saw
+  this first ("may be 83+"); we looked again and read 83+. 93+ has no value in our key; the clerk has "kritiek, en
+  men" there, and v4's 83- is "en" (sure, 16 places).
+- No 62, 268R L04.14-15: typed 640: 392:; the scan shows 640v 392v. The key's 640: voor- comes from this place alone,
+  and 640v already has voor- (v4: 640 voor, 392 stellen). 392 has no value in our key.
+
+The cipher files, the alignments, `key-stage1.tsv`, `key-places.tsv` and `decryption.txt` are left as typed and
+tested, since the figures in these notes were made from them; each of the three cipher files ends with a line giving
+its correction. Corrected, the key would lose 22+ and 640:, its 88: would become 88o, and 22o and 640v would each gain
+a place: 120 values. No other mark was looked at again.
 
 - 53? (No 13, 91R L13.15) - read: 53, mark not seen; checked: not on the image again; not a key value.
 - 418: (No 27, 127R L05.5), 407v (L06.3), 104: (L09.7), 162v (L09.10) - read: as typed, mark unsure; checked: not on
@@ -318,13 +405,18 @@ the No 48 marks noted below.
 - Inv. 250 Nos 10, 17 and 19 (about 2,330 groups by machine count), each with a Dutch decipherment - blocker: workable.
   Not transcribed or aligned. By the hold-out, each would share about 15 percent of its groups with the key and add
   values of its own.
-- Inv. 249 No 48's decipherment (the Dutch slip on 192R, 84 words) - blocker: workable. Not typed here. Its cipher
-  (155 groups, typed) is lined up with the slip only at the eight words in the table in "No 48" (nine groups with key
-  values). Ten more groups with key values were not compared with the slip.
+- Inv. 249 No 48's decipherment (the Dutch slip on 192R, 84 words) - blocker: workable. Typed since 26 Dec in
+  `no48-decipher.txt`, from the review of the pull request, not by us. Our cipher (155 groups, typed) is lined up with
+  the slip only at the eight words in the table in "No 48" (nine groups with key values); the other ten groups with
+  key values were not compared with it by us.
 - Groups the clerk did not render at the edges of the letters - blocker: open-codes. What they hold is open.
 - The 46 class-S values rest on one place each, and the 9 class-X- values clash at least once - blocker: workable.
   More letters would test them.
-- Transcriptions - blocker: workable. Single AI readings, no second reading, no check by a person.
+- The 31 values where our key and v4 differ (`vanhaeften-differences.tsv`) - blocker: workable. Three are open (115#,
+  676:, 749+). `key-stage1.tsv` is not corrected, and no key merging ours with v4 has been made.
+- Transcriptions - blocker: workable. Single AI readings, no second reading, no check by a person. Three misread marks
+  and one misread digit were found on 26 Dec, where the comparison with v4 pointed or the maintainers had looked
+  again; the other groups have not been looked at again.
 
 ## Escalation
 
@@ -332,7 +424,9 @@ the No 48 marks noted below.
   No 48's cipher typed (its decipherment not typed), Nos 10, 17 and 19 not
 - [x] clear-pages: every coded letter found has a decipherment of the time. No 48's is a full Dutch decipherment; we
   first misread it as a French extract only, and corrected that on 26 Dec
-- [x] known-keys: Croiset's 1803 St Petersburg key (item 34313) and the codebook R1035 compared: neither is this key
+- [x] known-keys: Croiset's 1803 St Petersburg key (item 34313) and the codebook R1035 compared: neither is this key.
+  The Van Haeften key v4 (`../key.tsv`) is this key, as B. Dudout's PR #4013 found on 26 Dec; our search had set that
+  entry aside without comparing keys. Its 31 values that differ from ours are gone through (26 Dec)
 - [ ] print: HistoCrypt and Cryptologia searched; no edition of the dispatches searched
 - [x] key-rebuild: 122 values from Nos 13, 55 and 62; hold-out on No 27 (12.4 percent letter for letter)
 - [ ] retry: the rest of inv. 250 not aligned (the hold-out fell in the "report, then decide" band)
@@ -345,6 +439,8 @@ anyone. No image is in this folder.
 
 ## Credit and licence
 
-Credit: Team CIARA. The transcriptions, alignments, key, tests, translations, scripts and these notes were made by
-Claude Code (Claude Opus 5.5) for Team CIARA on 24-25 Dec 2026, and no person has checked them. Licence: CC BY 4.0.
+Credit: Team CIARA. The transcriptions, alignments, key, tests, translations, scripts, the comparison of the 31 values
+and these notes were made by Claude Code (Claude Opus 5.5) for Team CIARA on 24-26 Dec 2026, and no person has checked
+them. That the code is the Van Haeften code was found by B. Dudout (PR #4013, with the counts quoted above), and
+the two places on No 55 were first read again by the maintainers. Licence: CC BY 4.0.
 The letters and their decipherments are documents of 1808-1809 in the Nationaal Archief, The Hague.

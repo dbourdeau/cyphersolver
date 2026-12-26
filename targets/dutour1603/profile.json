@@ -62,7 +62,7 @@
     "partial": true
    },
    "length": {
-    "tokens": 3032,
+    "tokens": 3031,
     "distinct": 148,
     "unit": "symbols",
     "measured": true,
@@ -72,7 +72,7 @@
     "by": "llm from images",
     "source": "https://gallica.bnf.fr/ark:/12148/btv1b9062224p/f72.item",
     "image_quality": "good",
-    "notes": "For warrofua by Claude; 36 of 157 lines a second time, 819 of 833 signs agree. Not compared with the image in the review."
+    "notes": "For warrofua by Claude; 36 of 157 lines a second time, 819 of 833 signs agree. Eight places compared with the image in the review."
    }
   },
   {
@@ -135,7 +135,7 @@
    },
    "length": {
     "tokens": 1321,
-    "distinct": 137,
+    "distinct": 135,
     "unit": "symbols",
     "measured": true,
     "file": "signs_f74.txt"
@@ -144,7 +144,7 @@
     "by": "llm from images",
     "source": "https://gallica.bnf.fr/ark:/12148/btv1b9062224p/f87.item",
     "image_quality": "good",
-    "notes": "For warrofua by Claude; f. 74r lines 13-18 a second time by Gemini, 154 of 166 signs. Three places changed from the image in the review."
+    "notes": "For warrofua by Claude; f. 74r lines 13-18 a second time by Gemini, 154 of 166 signs; f. 74v a second time by Gemini, 703 of 708. Seven places changed or confirmed on the image in the review."
    }
   },
   {
@@ -171,7 +171,7 @@
    },
    "length": {
     "tokens": 937,
-    "distinct": 114,
+    "distinct": 117,
     "unit": "symbols",
     "measured": true,
     "file": "signs_f75.txt"
@@ -180,7 +180,7 @@
     "by": "llm from images",
     "source": "https://gallica.bnf.fr/ark:/12148/btv1b9062224p/f88.item",
     "image_quality": "good",
-    "notes": "For warrofua by Gemini; f. 75r copied again in a separate run, f. 75v once. Two places changed from the image in the review."
+    "notes": "For warrofua by Gemini; f. 75r and f. 75v copied again in separate runs (f. 75v: 496 of 506 signs agree). Ten places changed from the image in the review."
    }
   },
   {
@@ -336,6 +336,12 @@
    ],
    "what": "Review: decode_letters.py rerun for all five files with the contributor's output; words counted by script from the raw decode; 26, 27 and 49 found in Tomokiyo's table; lj (Escosse), xxj and one x corrected from the image.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Second look at the scans of ff. 60-62 and 74-75 by the contributor (Gemini), with second copies of ff. 74v and 75v. The review checked each proposed change on the images: most taken in, two refused (60r17 mefyance, 61v19 apres), one left open (60v25 causes). 13 words more.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -348,10 +354,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.852,
+  "fraction_read": 0.855,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "2,970 of 3,487 cipher words in the six reading files (check_words.py and f. 81v); words with a supplied, corrected or open letter are holes.",
+  "fraction_read_source": "2,983 of 3,487 cipher words in the six reading files (check_words.py and f. 81v); words with a supplied, corrected or open letter are holes.",
   "codes_open": {
    "open": 6,
    "tokens_open": 14
@@ -411,9 +417,9 @@
     "detail": "needs a new transcription that keeps the look-alike shapes apart"
    },
    {
-    "item": "ff. 74r-75v: 31 passages",
+    "item": "ff. 74r-75v: 27 passages",
     "blocker": "workable",
-    "detail": "needs a second transcription of ff. 74v and 75v"
+    "detail": "second transcriptions are done; the open signs u1, u2, kk and q_bar need places in other letters"
    },
    {
     "item": "words where the sign gives another letter than the word needs, or none (all letters)",
@@ -454,9 +460,9 @@
     "translation": "translation_f60.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.944,
+    "read_share": 0.9496,
     "cipher_words": 1071,
-    "holes": 60,
+    "holes": 54,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "Henri IV on the league with James VI, Elizabeth's jealousy, the Pope's wish to join the Catholic princes against James, the quarrel between James and his wife, and the bishop of Vaison.",
@@ -465,7 +471,7 @@
      "by": "PR review of #4132 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Whole French sentences over five pages. 60 of 1,071 cipher words are holes, most of them plain slips; six short passages are odd or not read."
+     "note": "Whole French sentences over five pages. 54 of 1,071 cipher words are holes, most of them plain slips; six short passages are odd or not read."
     }
    },
    {
@@ -500,9 +506,9 @@
     "translation": "translation_f74.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.835,
+    "read_share": 0.837,
     "cipher_words": 448,
-    "holes": 74,
+    "holes": 73,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "Villeroy on the news of Elizabeth's illness: the King refused the Pope's plan against James VI, and others may try to sow discord.",
@@ -511,7 +517,7 @@
      "by": "PR review of #4134 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected French with 15 passages not read. 74 of 448 cipher words are holes."
+     "note": "Connected French with 13 passages not read. 73 of 448 cipher words are holes."
     }
    },
    {
@@ -523,9 +529,9 @@
     "translation": "translation_f75.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.834,
+    "read_share": 0.854,
     "cipher_words": 314,
-    "holes": 52,
+    "holes": 46,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "Villeroy tells du Tour to go with James VI if Elizabeth has died, fears for James's safety, and discusses who will govern Scotland.",
@@ -534,7 +540,7 @@
      "by": "PR review of #4134 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected French, good on f. 75r (90 %), with more gaps on f. 75v (78 %). 52 of 314 cipher words are holes."
+     "note": "Connected French, good on f. 75r (90 %), with more gaps on f. 75v. 46 of 314 cipher words are holes."
     }
    },
    {
