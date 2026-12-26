@@ -12,11 +12,14 @@ photograph 1 of the record; Daniel Bourdeau's vetting row "R1924-249" (research/
 page as unvetted. That row gives the folio as 249 and the page as wholly in cipher; on the photograph the folio number
 reads 243, and about half the text is in clear.
 
-Sibling folders from the same DECODE record, in other keys, read with the period decipherments: `targets/pisa1495`
-(key A2, 1495; it includes Leoli's letter of August 1495, f. 250), `targets/pisa1496` (keys B1 and B2, 1 March 1496) and
-`targets/pisa1495lucca` (key B3, 28 Aug 1495). The key of this page is none of them: several shapes recur with other
-values (here 4 = a, 9 = l, 7 = b, 8 = e; in key A2 9 = a, 4 = l, 7 = c, 8 = n); only P = i and 6 = d are shared with A2.
-The code word "OL" recurs, unread, in the f. 80 letter of Leoli and Simone Griffo (`targets/pisa1495`).
+Sibling folders from the same DECODE record, read with the period decipherments: `targets/pisa1495` and
+`targets/pisa1495lucca`. The record holds four keys: the key of this page; key A, the envoys' key of 1495-96 (the Rome
+letter of November 1495, Leoli's letter of August 1495 on f. 250, and the second part of the letter of 1 March 1496;
+`targets/pisa1495`, which also holds the unglossed f. 80 letter); key B1, the first part of the 1496 letter (same folder,
+`key_B1.tsv`); and key B3 (Lucca, 28 Aug 1495, `targets/pisa1495lucca`). The key of this page is none of the others:
+several shapes recur with other values (here 4 = a, 9 = l, 7 = b, 8 = e; in key A 9 = a, 4 = l, 7 = c, 8 = n); only
+P = i and 6 = d are shared with key A. The code word "OL" recurs, unread, in the f. 80 letter of Leoli and Pietro Griffi
+(`targets/pisa1495`).
 
 ## The letter
 
@@ -88,7 +91,7 @@ Lagraulas, Cardinal of Saint-Denis, Charles VIII's ambassador in Rome; "Ascanio"
 "cardinale di Siena" of the clear text is Francesco Todeschini Piccolomini; "il signor Fabritio" is Fabrizio Colonna,
 who with Prospero Colonna left the French side in 1495. **"OL" is not read.** That the Florentines' agreement "with OL"
 is the negotiation with Charles VIII is our inference from the date and the circumstances; the same code word stands,
-also unread, in the letter of Leoli and Griffo on f. 80 (`targets/pisa1495`). "Basilio" is not identified.
+also unread, in the letter of Leoli and Griffi on f. 80 (`targets/pisa1495`). "Basilio" is not identified.
 
 ## How it was read and counted
 
@@ -113,8 +116,8 @@ sign's value was proposed from half its places by a character model scored on th
 held-back places against 28 candidate words. Only S' (an S with a hooked tail, nine places) passed, as e or et ("and").
 That value comes from context, not from a key or a gloss, so it is a hole here; with it the count would be 138 of
 195 words. Nearly passing: y° = che (one doubtful sign away). Not counted either: f° ("fo", once), which in the
-1496 letter's key B2 is a code word glossed "pp" (papa) twice, and R̄, close to the barred signs glossed "Re" in keys B1
-and B2.
+1496 letter's second part (key A) is a code word glossed "pp" (papa) twice, and R̄, close to the barred signs glossed "Re"
+once each in the two parts of the 1496 letter (keys B1 and A).
 
 ## Transcription doubts
 
@@ -142,9 +145,9 @@ and B2.
 
 ## Escalation
 
-- [x] siblings: all eleven photographs of DECODE R1924 opened; the glossed letters use four other keys (A2, B1, B2, B3), worked in their own folders; none is this key, and none glosses its code signs (only "OL" recurs, unread).
+- [x] siblings: all eleven photographs of DECODE R1924 opened; the glossed letters use three other keys (key A, which joins the tables first built as A2 and B2; B1; B3), worked in their own folders; none is this key, and none glosses its code signs (only "OL" recurs, unread).
 - [x] clear-pages: the clear half of this copy frames the cipher; no decipherment is on or with the page.
-- [x] known-keys: keys A2, B1, B2 and B3 compared sign by sign; two shared values (P = i, 6 = d), the rest different.
+- [x] known-keys: keys A, B1 and B3 compared sign by sign; two shared values (P = i, 6 = d), the rest different.
 - [x] print: online searches (25 Dec 2026) for Leoli, the Anziani letters of 1494-96 and the Bollettino Storico Pisano found no edition; a 1940 Bollettino Storico Pisano article said to concern these letters was not found and **has not been checked** (upstream lead 11323 records the same).
 - [x] key-rebuild: solver from the cipher alone, then values by hand from the cipher words and the clear sense; key frozen before any glossed page was opened.
 - [x] retry: every hole retried with the frozen key; the code signs tested against 28 candidate words by a hashed plan (only S' passed, from context, not counted); a blind transcription sample and a blind sweep of the circles.

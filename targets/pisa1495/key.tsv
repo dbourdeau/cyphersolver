@@ -1,29 +1,59 @@
-# Key A2: the letter key of the Pisan envoys in Rome, 1495, rebuilt from the recipient clerk's glosses on ff. 81-83 (P2-P4) and f. 250 (P9).
-# A value is kept when it is the sign's majority value with at least 2 glossed alignments (plan hashed before the build). Frozen 25 Dec 2026 23:27 UTC.
-# alignments = glossed places where the sign aligns to this value; other = alignments to other values (clerk's slips, misread glosses or second values).
-# Not given a value (fewer than 2 alignments): R (q 1, i 1), Φ (h 1) and the signs that never occur under a gloss (x, #, oo, Z, f, m, ꝗꝗ).
-sign	value	alignments	other
-p	i	122	a 1
-9	a	108	m 1; n 1
-2	e	90	i 12; r 1; c 1; o 1; n 1
-o	o	83	t 2
-8	n	72	r 2
-4	l	61	t 1
-δ	t	51	tt 1; n 1
-π	r	46	z 2
-y	u	44	v 1; m 1; o 1
-6	d	38	
-7	c	34	n 1; t 1
-3	p	33	m 1
-5	g	17	s 2; z 1; b 1
-ʃ	s	21	
-X	ss	9	s 1; gg 1; x 1
-n	b	12	
-√	m	10	u 1
-B	f	9	b 1
-Ꝃ	ll	10	
-9'	a	8	
-b'	s	7	
-~	m	5	
-X-	ss	4	
-2o	a	2	
+# Key A (joined): the letter key of the Pisan envoys in Rome, 1495-96. One key, rebuilt from the recipient clerk's glosses:
+# key A2 (letters of 1495: ff. 81-83 and f. 250; frozen 25 Dec 2026 23:27 UTC before it was applied) joined with key B2
+# (letter of 1 March 1496 from "per piu cautela //" on f. 231r to the end of f. 231v). The 14 labels the two tables share have
+# the same value; 7 further signs were written with different labels in the two tables and are the same sign on the images
+# (column same_as; NOTES.md, section One key). A value is used when it is the majority value with at least 2
+# glossed alignments, pooled over both letters; a value ending in ? is no value. n_1495 / n_1496 = alignments with the value.
+# Built by build_key.py. The sign written on f. 80 as ‡ (one upright, two bars) is not the # of 1496 (two uprights, one bar)
+# and has no value here; nor have x, oo, 9_, 2a, y°, m, z, p- (they never stand under a gloss).
+sign	value	n_1495	n_1496	other	same_as	shape
+p	i	122	70	a 1		
+2	e	90	68	i 12; r 1; c 1; o 1; n 1		
+9	a	108	45	m 1; n 1		
+o	o	83	19	t 2		o with a bar on top (B2 θ: small oval with a crossbar)
+θ	o	83	19	t 2	same sign as o	o with a bar on top (B2 θ: small oval with a crossbar)
+8	n	72	29	r 2		
+4	l	61	32	t 1		
+δ	t	51	34	tt 1; n 1		
+π	r	46	39	z 2		
+y	u	44	27	v 1; m 1; o 1		
+7	c	34	29	n 1; t 1		
+6	d	38	20			
+3	p	33	18	m 1		
+b'	s	7	28			tall stem, foot curling right and back (open b / h)
+h	s	7	28		same sign as b'	tall stem, foot curling right and back (open b / h)
+#	o	0	33			two uprights crossed by one bar
+5	g	17	7	s 2; z 1; b 1		
+v	m	10	11	u 1	same sign as √	v-shaped, right arm long
+ʃ	s	21	0			tall 3 reaching above the line
+√	m	10	11	u 1		v-shaped, right arm long
+A	ll	10	8		same sign as Ꝃ	triangle (A-like) with a bar below
+Ꝃ	ll	10	8			triangle (A-like) with a bar below
+n	b	12	5			
+2o	a	2	12			2 with a small raised circle
+2°	a	2	12		same sign as 2o	2 with a small raised circle
+B	f	9	5	b 1		
+X-	ss	4	8			9-like loop on a straight descender crossed by a bar
+ϕ	ss	4	8		same sign as X-	9-like loop on a straight descender crossed by a bar
+X	ss	9	0	s 1; gg 1; x 1		the same loop on a straight descender, bar faint or missing
+9'	a	8	0			
+R	q	1	4	i 1		R
+~	m	5	0			
+ǂ	e	0	4			long J-like stroke with one crossbar
+Φ	h	1	3			circle with an upright stroke through it
+φ	h	1	3		same sign as Φ	circle with an upright stroke through it
+g	e	0	3			9-like bowl with a looped tail (no stroke)
+£	tt?	0	1			long f with a crossbar
+ƶ	mm?	0	1			Z with a stroke through it
+⁊	a?	0	1			Tironian-et shape
+m	m?	0	0			
+ɀ	u?	0	0			
+@Sat	Vinegia	3	0			code word in letters: P3L L15, L19, L25 (glossed Vinegi, Vina, Vinegi; L09 and L13 partly read)
+@Pilos	Appiano	0	2			code word: 231r L02; 231v V04 | word in letters | gloss Appiano both times
+@Caf	Pisa?	0	1			code word: 231r L03 | word in letters | gloss pisa
+@fo	papa	0	2			code word: 231r L05, L11 | word in letters | gloss pp
+@P8	papa?	0	1			code word: 231r L08 | tall p joined to 8 | gloss pp~; same shapes read 'in' elsewhere
+@8bar9	Re?	0	1			code word: 231r L09 | 8 with bar and box base, then 9, underlined | gloss R'
+@Gel	?	0	1			code word: 231r L02 | word in letters | not glossed
+@oL9f	?	0	1			code word: 231r L04 | letters o L 9 f | not glossed
+@Þ4	?	0	1			code word: 231r L04 | D-shaped sign + 4 | gloss 'Lu' only

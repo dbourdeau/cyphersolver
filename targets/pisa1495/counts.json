@@ -1,41 +1,64 @@
 {
  "rome1495": {
-  "units": 1164,
-  "cipher_words": 217,
-  "read": 150,
-  "holes": 67,
-  "share": 0.691,
+  "units": 1171,
+  "cipher_words": 220,
+  "read": 125,
+  "holes": 95,
+  "share": 0.568,
+  "read_with_gloss": 152,
+  "share_with_gloss": 0.691,
   "statuses": {
-   "AGREE": 80,
-   "OPEN": 36,
-   "KEYONLY": 58,
+   "AGREE": 81,
+   "OPEN": 34,
+   "KEYONLY": 63,
    "GLOSS": 13,
-   "GLOSS-KEYDIFF": 30
-  },
-  "key_full_legible_gloss": 106,
-  "key_agrees": 80
+   "KEYDIFF": 29
+  }
  },
  "leoli1495aug": {
   "units": 164,
   "cipher_words": 33,
-  "read": 29,
-  "holes": 4,
-  "share": 0.879,
+  "read": 25,
+  "holes": 8,
+  "share": 0.758,
+  "read_with_gloss": 29,
+  "share_with_gloss": 0.879,
   "statuses": {
-   "GLOSS-KEYDIFF": 3,
+   "KEYDIFF": 3,
    "AGREE": 22,
    "KEYONLY": 3,
    "OPEN": 3,
    "GLOSS": 2
-  },
-  "key_full_legible_gloss": 25,
-  "key_agrees": 22
+  }
+ },
+ "rome1496": {
+  "units": 1212,
+  "cipher_words": 282,
+  "read": 226,
+  "holes": 56,
+  "share": 0.801,
+  "read_with_gloss": 250,
+  "share_with_gloss": 0.887,
+  "statuses": {
+   "KEYDIFF": 13,
+   "KEYONLY": 43,
+   "AGREE": 174,
+   "GLOSS": 23,
+   "OPEN": 29
+  }
  },
  "p1": {
   "groups": 76,
-  "groups_all_valued": 21,
-  "units": 334,
-  "units_valued": 253,
-  "code_units": 18
+  "groups_all_valued": 18,
+  "letter_groups": 54,
+  "units": 332,
+  "units_valued": 241
+ },
+ "p1_context": {
+  "groups": 76,
+  "groups_all_valued": 51,
+  "letter_groups": 54,
+  "units": 332,
+  "units_valued": 307
  }
 }

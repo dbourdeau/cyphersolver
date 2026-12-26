@@ -9,7 +9,9 @@ letter by letter over the cipher. The readings are his. What is new here: the tr
 glosses (`key.tsv`), a check of his glosses against it, and the English. No edition was found. Not an independent
 solution.
 
-Sibling folders from the same DECODE record, in other keys: `targets/leoli1495`, `targets/pisa1495`, `targets/pisa1496`.
+Sibling folders from the same DECODE record, in other keys: `targets/leoli1495` (the key of f. 243) and `targets/pisa1495`
+(key A, the envoys' key of 1495-96, and key B1, the first part of the letter of 1 March 1496). With this letter's key B3
+the record holds four keys.
 
 ## The letter
 
@@ -24,7 +26,7 @@ A substitution of signs for letters, with digit pairs written close together as 
 letter over each pair), a few homophones and signs for doubled letters: m = a, 13 = i, 30 = o, ℊ = e, 14 = r, Ɛ = t,
 B = s, 20 and 6 = n, 15 = u, β = f, 10 = d, 0 and 24 = l, 4 and t = c, K = z, oH = p; ʒ is never glossed (g only from the
 word fit, so key.tsv gives it no value), ₤ = ll, ℊ‡ = rr, (C = tt; one code sign, Θ— glossed "Com°". The sign shapes are of the same family as key B1
-of the 1496 letter (`targets/pisa1496`), but every shared shape has another value.
+of the 1496 letter (`targets/pisa1495`, `key_B1.tsv`), but every shared shape has another value.
 
 A worked line, L04:
 
@@ -62,7 +64,7 @@ with the unglossed sign ʒ (contrasegni, guardia, vegliare), whose value g comes
 
 ## Escalation
 
-- [x] siblings: all eleven photographs of DECODE R1924 opened; keys A2, B1, B2 and the P8 key compared; none uses ʒ with a gloss.
+- [x] siblings: all eleven photographs of DECODE R1924 opened; keys A (the tables first built as A2 and B2), B1 and the P8 key compared; none uses ʒ with a gloss.
 - [x] clear-pages: the clear text of the letter frames the cipher; the clerk's gloss is the period reading.
 - [x] known-keys: key B1 has the same sign family with other values; it does not give ʒ.
 - [x] print: online searches (25 Dec 2026) found no edition; a 1940 Bollettino Storico Pisano article said to concern the Anziani letters of 1494-96 was not found and **has not been checked**.

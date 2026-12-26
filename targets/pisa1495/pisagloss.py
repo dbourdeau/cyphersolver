@@ -6,13 +6,16 @@ gloss in [] after the group it glosses, groups separated by " / " or " · " (a g
 doubtful sign, code words as <...>, <code:...> or @... (one unit each). The parser follows the one written by the cold
 checker of these files (countcheck/recount.py in the working folder).
 
-A cipher word counts as READ when
-  - the clerk's gloss over it is legible (letters only once notes in round brackets are removed) - the gloss is the
-    period decipherment, plain text written beside the cipher; or
-  - there is no legible gloss, the key gives every sign a value, and judgements.tsv accepts the result as the word
-    (each such decision is listed there with its reason).
-Everything else is a hole: unglossed or partly read code words, groups with an unvalued or doubtful sign and no legible
-gloss, and key outputs that judgements.tsv rejects. A value marked '?' in a key file is no value.
+A cipher word counts as READ (the strict count, as the repository counts letters with a period decipherment) only when
+the key gives the whole word: every sign has a value and none is doubtful on the image, and
+  - the key output agrees with the clerk's gloss (status AGREE), or
+  - it differs from a legible gloss only in spelling (status KEYDIFF, accepted in judgements.tsv, e.g. salute / saluti), or
+  - there is no legible gloss and judgements.tsv accepts the output as the word (status KEYONLY).
+Everything else is a hole: a word where the key leaves a sign without a value (status GLOSS when the clerk's gloss gives
+it, OPEN when not), a KEYDIFF that is not a spelling variant, unglossed code words, and key outputs that judgements.tsv
+rejects. A value ending in '?' in a key file is no value.
+A second figure, 'read with the clerk's gloss', also counts GLOSS and every KEYDIFF word (the gloss is the period
+decipherment); it is reported beside the strict count, never in its place.
 Spelling is compared after folding: case, u/v, i/j/y, h dropped, z=s, x=s, doubled letters single.
 """
 import re, csv, os, collections
@@ -125,21 +128,21 @@ def words(page, path, keys, switch=None):
                 key = keys
             parts, allv = decode(units, key)
             dec = ''.join(parts)
-            single_code = len(units) == 1 and units[0][0] == 'C'
             g = clean_gloss(gl)
-            if single_code and not allv:
-                st = 'GLOSS' if legible(gl) else 'OPEN'
-            elif legible(gl):
-                if allv and fold(dec.strip('<>')) == fold(g): st = 'AGREE'
-                elif wild_match(parts, g): st = 'GLOSS'
-                else: st = 'GLOSS-KEYDIFF'
+            if legible(gl):
+                if allv: st = 'AGREE' if fold(dec.replace('<', '').replace('>', '')) == fold(g) else 'KEYDIFF'
+                else: st = 'GLOSS'
             else:
                 st = 'KEYONLY' if allv else 'OPEN'
             rows.append(dict(page=page, line=lab, group=gi + 1, signs=' '.join(t for _, t in units), decoded=dec,
                              gloss=gl or '', status=st, units=len(units)))
     return rows
 
+WHY = {'AGREE': 'key and gloss agree', 'GLOSS': "the key leaves a sign without a value; the clerk's gloss gives the word",
+       'OPEN': 'hole'}
+
 def judge(rows, jpath):
+    """Decisions in judgements.tsv apply to KEYONLY and KEYDIFF words only (is the key output the word?)."""
     J = {}
     if os.path.exists(jpath):
         for r in csv.DictReader(open(jpath, encoding='utf-8'), delimiter='\t'):
@@ -147,21 +150,20 @@ def judge(rows, jpath):
     used, missing = set(), []
     for r in rows:
         k = (r['page'], r['line'], str(r['group']))
-        if k in J:      # a decision overrides the status (KEYONLY rows, and a few glossed code words)
-            r['read'] = J[k][0]; r['why'] = J[k][1]; used.add(k)
-        elif r['status'] == 'KEYONLY':
-            r['read'] = 0; r['why'] = 'no decision'; missing.append(k)
+        if r['status'] in ('KEYONLY', 'KEYDIFF'):
+            if k in J:
+                r['read'] = J[k][0]; r['why'] = J[k][1]; used.add(k)
+            else:
+                r['read'] = 0; r['why'] = 'no decision'; missing.append(k)
         else:
-            r['read'] = int(r['status'] in ('AGREE', 'GLOSS', 'GLOSS-KEYDIFF'))
-            r['why'] = {'AGREE': 'key and gloss agree', 'GLOSS': 'clerk\'s gloss; the key gives no value to some sign',
-                        'GLOSS-KEYDIFF': 'clerk\'s gloss; the key output differs', 'OPEN': 'hole'}[r['status']]
+            r['read'] = int(r['status'] == 'AGREE'); r['why'] = WHY[r['status']]
+        r['read_with_gloss'] = int(r['read'] == 1 or r['status'] in ('GLOSS', 'KEYDIFF'))
     return missing, set(J) - used
-
 def write_words(rows, path):
     with open(path, 'w', encoding='utf-8') as f:
-        f.write('page\tline\tgroup\tsigns\tunits\tdecoded\tgloss\tstatus\tread\twhy\n')
+        f.write('page\tline\tgroup\tsigns\tunits\tdecoded\tgloss\tstatus\tread\tread_with_gloss\twhy\n')
         for r in rows:
-            f.write('\t'.join(str(r[k]) for k in ('page', 'line', 'group', 'signs', 'units', 'decoded', 'gloss', 'status', 'read', 'why')) + '\n')
+            f.write('\t'.join(str(r[k]) for k in ('page', 'line', 'group', 'signs', 'units', 'decoded', 'gloss', 'status', 'read', 'read_with_gloss', 'why')) + '\n')
 
 def write_decryption(rows, path, header):
     with open(path, 'w', encoding='utf-8') as f:
