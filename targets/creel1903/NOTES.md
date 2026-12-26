@@ -30,7 +30,10 @@ It is not the Hacienda word code of `nunez1899`: 137 of the first 139 words are 
 - *Zapuzar* and *zaque* stand against one meaning in the letter ("En pliego certificado remitimos hoy"); which of the two has it is open.
 
 ## What was checked
-Scans opened in the review: the letter (record 4), pages 1 and 7; 17.3 with its translation 17.5; 10.11 with 10.12. No other difference was found. The other 30 cables and the lists of record 18 were not compared. No person has checked the texts.
+Scans opened in the review: the letter (record 4), pages 1 and 7; 17.3 with its translation 17.5; 10.11 with 10.12. No other difference was found. The second sheet of 9.1 was opened for the write-up. The other cables and the lists of record 18 were not compared. No person has checked the texts.
+
+## Transcription doubts
+- encalon (9.1, second sheet) - read: encalon, "espera"; checked: image, decode; the form can also be read *eneulon*, and somebody underlined the letters. The translation of the time gives the meaning.
 
 ## Remaining gaps
 None in the 32 cables. The rest of Código X - blocker: no-key-material (the book is not in the folder).

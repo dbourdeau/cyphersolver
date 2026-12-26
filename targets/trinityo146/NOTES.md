@@ -11,7 +11,7 @@ Both came with the Gale collection. The images are CC BY-NC 4.0, The Master and 
 
 ## Key
 
-1 a, 2 e, 3 i, 4 o, 5 u, 6 l, 7 m, 8 n, 9 r; 55 = w; the other letters are plain. In O.7.23 the same vowels are also written with one to five bars or one to five dots. O.7.23 teaches these systems itself on f. 8r (contributor). The kind of key is not new: Black's catalogue of the Ashmole manuscripts (1845) describes it for Ashmole 38.
+1 a, 2 e, 3 i, 4 o, 5 u, 6 l, 7 m, 8 n, 9 r; 55 = w; the other letters are plain. In O.7.23 the same vowels are also written with one to five bars or one to five dots. F. 8r of O.7.23 itself teaches the dots and the figures 1 to 5 (contributor); the bars are not named there. The kind of key is not new: Black's catalogue of the Ashmole manuscripts (1845) describes it for Ashmole 38.
 
 | | words from the key / all |
 |---|---|

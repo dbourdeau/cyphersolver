@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samuel T. Sanford, whaleman: coded passages in his journal, 1822&ndash;1824</title>
+<meta name="description" content="A whaleman of Westport, Massachusetts, kept a journal in the Pacific and wrote three passages of it in a digit code: put in irons over a pig, and what came out to the ship at Lahaina. 95 of 102 coded words, with the key from the words themselves.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">18d 38 7h2 1f7208448 w2 h1d 1 9m1ll 94w<br>and in the afternoon we had a small sow</div>
+  <p class="kicker">Whaleship <i>Phoenix</i> of New Bedford &middot; digits for ten letters &middot; 1822&ndash;1824 &middot; key from the cipher alone, partial</p>
+  <h1>Samuel T. Sanford, whaleman: coded passages in his journal, 1822&ndash;1824</h1>
+  <p class="sub">A whaleman writes his voyage down for anyone to read. For three passages he turns to digits: a punishment, the nights at Lahaina, and his own name.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only &middot; partial, 95 of 102 words</span></p>
+<dl>
+  <dt>The document</dt><dd>The journal of Samuel T. Sanford of Westport, Massachusetts, on the whaleship <i>Phoenix</i>, May 1822 to July 1824. Three passages are in code.</dd>
+  <dt>Where</dt><dd>Providence Public Library, Nicholson Whaling Collection; <a href="https://archive.org/details/journalofgeorgem00geor" rel="noopener">scan on the Internet Archive</a>, leaves 0015, 0023 and 0028.</dd>
+  <dt>The cipher</dt><dd>Ten letters are written as digits, the rest as themselves.</dd>
+  <dt>How it was deciphered</dt><dd>From the coded words alone. There is no key in the volume.</dd>
+  <dt>What it says</dt><dd>He spent a day in irons over a sow. At Lahaina canoes full of women came out to the ship every night.</dd>
+  <dt>Still open</dt><dd>One number written as capital letters. The Lahaina passage also runs on to pages that are missing.</dd>
+  <dt>Credit</dt><dd>William L. L. Williams V, with Anthropic Claude: found the passages, transcription, key and decipherment (<a href="https://github.com/dbourdeau/cyphersolver/pull/4094" rel="noopener">PR #4094</a>).</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> The three passages</h2>
+<h3>In irons</h3>
+<p>In June 1822 the <i>Phoenix</i> took on hogs, goats and fowls at Maio in the Cape Verde Islands. The next lines are in code:</p>
+<figure data-credit="Providence Public Library, Nicholson Whaling Collection, journal of Samuel T. Sanford, leaf 0015, via the Internet Archive, CC BY 4.0"><img src="sanford1822_leaf15.jpg" width="1200" height="226" alt="Three lines of handwriting in which most vowels and some consonants are digits" loading="lazy"><figcaption>After &ldquo;fowls&rdquo; the code begins; after &ldquo;h4509&rdquo; (<i>hours</i>) he goes on in clear.</figcaption></figure>
+<figure class="creveal" data-src="reveal/sanford1822.json"></figure>
+<h3>Lahaina</h3>
+<p>In early 1823 the ship lay at Lahaina on Maui. The natives, he writes in clear, showed &ldquo;the greatest civility&rdquo;. Then, in code:</p>
+<blockquote><p>Our anchor had not been down an hour before we were surrou[n]ded by about [&hellip;] canoes, loaded with the merchandise of the country; which consisted princip[al]ly of females, calculated as partners or bedfellows for the crew. One could perchace a wife for d[olla]r and an old shirt dureing the time we lay here; and they came off regular every night. Consequently our forecastle and other parts of the ship were</p></blockquote>
+<p>There the page ends. The next leaf in the volume is numbered 14, so pages 11 to 13 are not in it.</p>
+<h3>His name</h3>
+<p>Under his plain signature he put it once more in digits: <span translate="no">91m52l 7 918f40d 4f w297p407 M199</span>, Samuel T. Sanford of Westport, Mass.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<table>
+<thead><tr><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>0</th></tr></thead>
+<tbody><tr><td>a</td><td>e</td><td>i</td><td>o</td><td>u</td><td>y</td><td>t</td><td>n</td><td>s</td><td>r</td></tr></tbody>
+</table>
+<p>Vowels come first, then common consonants. Words are spaced as usual, so <span translate="no">18d</span> (<i>and</i>), <span translate="no">h1d</span> (<i>had</i>) and <span translate="no">wh3ch</span> (<i>which</i>) give the key away. The journal of the whaler <a href="marcus1844.html"><i>Marcus</i></a> of 1844 has a code of the same kind with other values.</p>
+
+<h2 id="check"><span class="num">03</span> What is not certain</h2>
+<ul>
+<li><b>24 hours.</b> The number is written E O. If the key is turned round, E is 2 and O is 4. That is an inference.</li>
+<li><b>The canoes.</b> Their number is written E Po, underlined. P is not in the key. If the second sign were an R, the number would be 20, but Williams looked twice and reads Po. It stays open.</li>
+<li><b>Three words.</b> In <i>surrounded</i> he wrote a wrong digit. <i>Principally</i> and <i>dollar</i> are shortened.</li>
+</ul>
+<p>Of 102 coded words, the key gives 95 exactly, 5 are marked and 2 are unread. An AI model compared the three pages with the scan for our review, and its three corrections are in the text. Williams looked at four doubtful signs, with Claude&rsquo;s reading in front of him. No person has checked the rest.</p>
+<p>All 148 images of the volume were looked at, the later accounts only as small images. The library&rsquo;s description says that the journal &ldquo;contains entries in code&rdquo;. No transcription or edition was found.</p>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Providence Public Library, Nicholson Whaling Collection, <a href="https://archive.org/details/journalofgeorgem00geor" rel="noopener"><i>Journal of the George and Martha (Ship) and Phenix (Phoenix) (Ship)</i></a>, 1821&ndash;1824, CC BY 4.0 on the Internet Archive.</li>
+<li>William L. L. Williams V, transcription, key and reading, <a href="https://github.com/dbourdeau/cyphersolver/pull/4094" rel="noopener">PR #4094</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanford1822">targets/sanford1822</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

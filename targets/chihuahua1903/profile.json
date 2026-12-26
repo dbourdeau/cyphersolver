@@ -61,7 +61,7 @@
    },
    "length": {
     "tokens": 26,
-    "distinct": 21,
+    "distinct": 20,
     "unit": "code groups",
     "measured": false,
     "file": "transcription.txt"
@@ -70,7 +70,7 @@
     "by": "llm from images",
     "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1903/11/29/CDLIV.2a.1903.11.29.0001.jpg",
     "image_quality": "good",
-    "notes": "Numbers not compared with the scan in the review."
+    "notes": "Compared with the scan for the write-up; one number changed (115 for 116)."
    }
   },
   {
@@ -105,7 +105,7 @@
     "by": "llm from images",
     "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1903/11/38/CDLIV.2a.1903.11.38.0001.jpg",
     "image_quality": "good",
-    "notes": "Numbers not compared with the scan in the review."
+    "notes": "Compared with the scan for the write-up; one number changed (211 for 271)."
    }
   },
   {
@@ -131,7 +131,7 @@
    },
    "length": {
     "tokens": 159,
-    "distinct": 88,
+    "distinct": 87,
     "unit": "code groups",
     "measured": false,
     "file": "transcription.txt"
@@ -140,7 +140,7 @@
     "by": "llm from images",
     "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1903/11/38/CDLIV.2a.1903.11.38.0007.jpg",
     "image_quality": "good",
-    "notes": "First of two sheets compared with the scan in the review."
+    "notes": "First sheet compared with the scan in the review, the second for the write-up (two numbers changed)."
    }
   }
  ],
@@ -151,7 +151,7 @@
   ],
   "summary": "One number for a letter, a syllable, an ending, a word or a name. Four blocks, each in alphabetical order.",
   "symbol_kind": "digits",
-  "distinct_symbols": 133,
+  "distinct_symbols": 131,
   "diacritics": {
    "used": false
   },
@@ -199,13 +199,19 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "By the contributor: the four telegrams matched with their decipherments number by number; 133 numbers.",
+   "what": "By the contributor: the four telegrams matched with their decipherments number by number; 133 numbers (131 after the corrections below).",
    "result": "worked"
   },
   {
    "date": "2026-12-26",
    "kind": "verification",
    "what": "Review: 27.1, the first sheet of 38.7 and the decipherments 29.2 and 38.9 compared with the scans; no difference. A script confirmed that a number has one value in all its places, apart from 271.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Write-up: the number sheets 29.1, 38.1 and 38.8 compared with the scans. Four numbers of the copy corrected (115 for 116, 211 for 271, 249 for 241, 276 for 271). Every number now has one value.",
    "result": "worked"
   }
  ],
@@ -225,7 +231,7 @@
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "All 294 numbers match the decipherments of the time; four are probable slips of the copy or the telegraph (19, 261, 271, 582).",
+  "fraction_read_source": "All 294 numbers match the decipherments of the time; three are probable slips of the telegraph (19, 261, 582).",
   "credits": [
    {
     "who": "tox5tox5",

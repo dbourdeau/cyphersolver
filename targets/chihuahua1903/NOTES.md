@@ -1,7 +1,7 @@
 # Four telegrams in numbers between Limantour and Creel, February 1903 (CEHM-Carso, CDLIV.2a.1903.11)
 
 Status: read. Each telegram has its decipherment of the time on the same record.
-Key state: partial. 133 numbers are known, from these four telegrams.
+Key state: partial. 131 numbers are known, from these four telegrams.
 
 Found by tox5tox5 (issue #4250, comment of 26 December 2026). No cipher was broken: the readings come from the decipherments of the time.
 
@@ -15,13 +15,14 @@ One number stands for a letter, a syllable, an ending, a word or a name. The num
 `transcription.txt`, `decryption.txt`, `reading.md` (decipherments of the time), `translation.md` (English), `key.tsv`.
 
 ## Transcription doubts
-- 19 (38.1) - read: "le", 193 expected; checked: decode only.
-- 271 (38.1 and 38.7) - read: "ne" in *planes* (211 expected) and "se" in *seis* (276 expected); checked: decode only.
-- 261 (29.1) - read: the "a" of *estaré*; checked: decode only.
-- 582 (27.1) - read: "Ud", 562 expected; checked: image, decode.
+- 19 (38.1) - read: 19, "le", where 193 is expected; checked: image, decode; the form has 19.
+- 261 (29.1) - read: 261, where 281 "ta" is expected; checked: image, decode; the form has 261. With the 115 "es" before it the word is *es-ta-ré*.
+- 582 (27.1) - read: 582, "Ud", where 562 is expected; checked: image, decode.
+- 249 (38.8) - read: 249, "pu"; checked: image, decode; the last figure lies under the archive's watermark, but 249 also fits the order (248 *po*, 250 *pla*).
+- 276 (38.8) - read: 276, the "se" of *seis*; checked: image, decode; the last figure lies partly under the watermark.
 
 ## What was checked
-Scans opened in the review: 27.1; 29.2; the first of the two number sheets of 38.7, and 38.9. No difference was found. The numbers of 29.1, 38.1 and the second sheet of 38.7 were not compared. No person has checked the texts.
+All five number sheets were compared with the scans by AI agents: 27.1 and the first sheet of 38.7 in the review, 29.1, 38.1 and the second sheet of 38.7 (38.8) for the write-up, 26 December 2026. The decipherments 29.2 and 38.9 were also compared. The second comparison changed four numbers of the copy: 115 for 116 (29.1), 211 for 271 (38.1), 249 for 241 and 276 for 271 (38.8). With these changes every number has one value. No person has checked the texts.
 
 ## Remaining gaps
 None in the four telegrams. The other numbers of the list - blocker: no-key-material.

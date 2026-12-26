@@ -32,6 +32,10 @@ By the contributor, from the ciphertext alone: a solver with a Spanish letter mo
 - Background, by the contributor and not checked here: Llanes had an airfield in Republican hands; other sources name money sent by air to San Sebastián and twenty million pesetas reaching Bilbao in August 1936. None names this flight.
 - No earlier reading was found by the contributor or by a web search in the review.
 
+## Transcription doubts
+
+- none: all 142 numbers were compared with the image in the review and agree, and every number has one value.
+
 ## Remaining gaps
 
 - The last sign D - blocker: too-short; it may begin the next sheet or fill the last group. The last sentence has no verb.

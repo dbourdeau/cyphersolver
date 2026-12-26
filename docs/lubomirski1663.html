@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To Jerzy Lubomirski, Warsaw, November 1663 &mdash; cipher letter on the Queen of Poland</title>
+<meta name="description" content="An unsigned letter from Warsaw tells the magnate Jerzy Sebastian Lubomirski in cipher that the Queen of Poland wants peace with him, and on what terms. It was deciphered when it arrived; the key rebuilt from that text gives 156 of 159 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">49 37 &middot; 42 22 28 &middot; 79 &middot; 30 18 47 27 62 &middot; 57 56 24 27 28<br>bo iey Kr&oacute;lowa widz&#281; &#380;yczy</div>
+  <p class="kicker">Warsaw &rarr; Jerzy Sebastian Lubomirski &middot; numbers for letters &middot; November 1663 &middot; deciphered at the time</p>
+  <h1>To Jerzy Lubomirski, Warsaw, November 1663</h1>
+  <p class="sub">The Queen of Poland wants peace with a powerful nobleman, and nobody is to know. A go-between puts her terms in cipher: come in person, and send a man secretly to France.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Deciphered at the time &middot; 156 of 159 words by the key</span></p>
+<dl>
+  <dt>The letter</dt><dd>An unsigned letter in Polish and Latin to Jerzy Sebastian Lubomirski. It has 15 passages in cipher. The contributor dates it Warsaw, Saturday 24 November 1663.</dd>
+  <dt>Where</dt><dd>Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w, teka 247/13, ff. 171&ndash;173 (<a href="https://de-crypt.org/decrypt-web/RecordsView/7519" rel="noopener">DECODE R7519</a>). DECODE names the writer as Morsztyn and lists no key.</dd>
+  <dt>The writer</dt><dd>Probably Stanis&#322;aw Jan Woje&#324;ski, a priest whom Lubomirski trusted. This is an inference; no signed letter in his hand was compared.</dd>
+  <dt>The cipher</dt><dd>One number for each letter, more numbers for the vowels, and two signs for the King and the Queen.</dd>
+  <dt>How it was read</dt><dd>A reader of the time wrote the words over every line of numbers. The key was rebuilt from them.</dd>
+  <dt>What it says</dt><dd>The Queen wishes to be reconciled with Lubomirski and to join her interests with his. The King, the writer gathers, will give up the crown after all.</dd>
+  <dt>Still open</dt><dd>Three words: two slips of the writer, and one with a number lost in a hole in the paper.</dd>
+  <dt>Credit</dt><dd>The unknown reader of the time. Andrew Beling, with AI agents: transcription, key, translation, date and probable writer (<a href="https://github.com/dbourdeau/cyphersolver/pull/4093" rel="noopener">PR #4093</a>).</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What the letter says</h2>
+<p>The writer reached Warsaw on a Wednesday, fell ill, and could barely pay his respects to the Queen on Friday after dinner. On Saturday morning he sends this report. He has spent two days with &ldquo;Pan Refferendarz&rdquo;, the Crown Referendary Jan Andrzej Morsztyn.</p>
+<figure class="creveal" data-src="reveal/lubomirski1663.json"></figure>
+<p>The cipher passages in English, with the clear text between them shortened:</p>
+<blockquote>
+<p>&hellip; for the Queen, I see, wishes it as she wishes her soul&rsquo;s salvation. &hellip; When things have now leaned so well towards peace between your lordships, it is best that you come. &hellip; So that it should not seem that you came here to the Queen, the Archbishop will write, asking you here to him &hellip; for a council about the Sejm.</p>
+<p>&hellip; The proposal of secret negotiation through us is liked. &hellip; About the manner of the election they will not say plainly, but I gather from conjecture that it is a resignation after all.</p>
+<p>&hellip; The hardest matter is certainty of promises between your lordships. The Queen, among other conditions, asks you to send secretly a man of yours to France with what is agreed here. &hellip; The Queen wants to go to Lithuania to the King and, resting on your friendship, act regardless of anyone, and wants to join her interests with yours. &hellip; All three of us have sworn secrecy.</p>
+<p>&hellip; The Master of the Horse had audience of the Queen three times, asking what I came with, and that she should not let herself be fooled, or she will lose friends; the Lady Chancellor of Lithuania did the same.</p>
+</blockquote>
+<p>At the end the Queen and the writer both ask that Lubomirski&rsquo;s people should not &ldquo;spoil the election&rdquo; with loose talk at a coming funeral. There will be spies enough there, he adds in clear.</p>
+<p>The election is that of a successor to King Jan Kazimierz. The Queen had pushed since 1660 for one to be chosen while he was alive. The writer now expects the King to resign instead.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The alphabet runs backwards, twice, and then five vowels get four extra numbers each. <i>I</i> and <i>j</i> are one letter.</p>
+<table>
+<thead><tr><th>Numbers</th><th>Letters</th></tr></thead>
+<tbody>
+<tr><td>10&ndash;26, 27&ndash;33</td><td>r q p o n m l k i h g f e d c b a, then z y x w u t s</td></tr>
+<tr><td>34&ndash;50, 51&ndash;57</td><td>r back to a again, then s t u w x y z forwards</td></tr>
+<tr><td>58&ndash;61, 62&ndash;65, 66&ndash;69, 70&ndash;73, 74&ndash;77</td><td>a, e, i, o, u</td></tr>
+<tr><td>78, 79</td><td>the King, the Queen</td></tr>
+</tbody>
+</table>
+<p>The letter uses 65 of these numbers. The numbers 11, 35, 45, 75 and 76 do not occur, and their letters come from the order of the table alone.</p>
+<p>Two other letters to Lubomirski in the same file have other keys: <a href="morsztyn1660.html">Morsztyn&rsquo;s letter of 1660</a>, where some words have no text above them, and a short one of 1661, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/morsztyn1661">targets/morsztyn1661</a>, whose passages are in print.</p>
+
+<h2 id="writer"><span class="num">03</span> Who wrote it, and when</h2>
+<ul>
+<li>It is not in Morsztyn&rsquo;s hand, and it speaks of the Referendary, who was Morsztyn, as another person.</li>
+<li>On 20 November 1663 Morsztyn tells Lubomirski that he expects &ldquo;Father Woi&#324;ski any minute&rdquo;. The editor of his letters takes this to be Stanis&#322;aw Jan Woje&#324;ski, archdeacon of Pilica and canon of Krak&oacute;w.</li>
+<li>On 24 November he writes that &ldquo;the Father Canon&rdquo; has arrived and &ldquo;writes everything at length in cipher&rdquo;.</li>
+<li>That day was a Saturday, and the Wednesday before it falls between the two letters.</li>
+</ul>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>The reader of the time deciphered the whole letter, so the text was never in doubt. The rebuilt key gives 806 of 847 letters exactly as he wrote them. The rest are mostly clear syllables and word endings.</li>
+<li>He left out one word, <i>trzei</i>, &ldquo;three&rdquo;, in &ldquo;all three of us&rdquo;. The key supplies it.</li>
+<li>One AI agent transcribed all 794 numbers from the images. A second one copied 113 of them without seeing the first copy, and they differed at one.</li>
+<li>The three open words are <i>dobrze</i> and <i>psowali</i>, where the writer put a wrong number, and <i>reconciliatiey</i>, where the paper has a hole.</li>
+<li>The maintainers&rsquo; review did not compare the numbers with the images, and no person has checked them.</li>
+</ul>
+<p>The letter is not in the 2002 edition of Morsztyn&rsquo;s letters. No other print of it was found.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w, teka 247/13, ff. 171&ndash;173; images on <a href="https://de-crypt.org/decrypt-web/RecordsView/7519" rel="noopener">DECODE R7519</a> (login needed). They are not reproduced here.</li>
+<li>Stefania Ochmann-Staniszewska (ed.), <i>Listy Jana Andrzeja Morstina</i> (Wroc&#322;aw 2002), nos. 44, 151 and 152, and pp. 16&ndash;19 on the election.</li>
+<li>Andrew Beling, transcription, key and reading, <a href="https://github.com/dbourdeau/cyphersolver/pull/4093" rel="noopener">PR #4093</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/lubomirski1663">targets/lubomirski1663</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -34,7 +34,7 @@ Doubtful in sense but counted, because the key gives them and the sentence choos
 
 ## Transcription doubts
 
-- `ntitft`, `hteu`, `Ctt`, `utlftulhp`, `titfefte`, `ohih`, `uith`, `uhel`, `weflhp`, `rhy` - read: street, a girl, Met, Wednesday, evening, back, with, said, Monday, up; checked: decode; one or two letters off the key in each. Typing slips or the writer's own: only the original can tell.
+- `ntitft`, `hteu`, `Ctt`, `utlftulhp`, `titfefte`, `ohih`, `uith`, `uhel`, `weflhp`, `rhy` - read: street, a girl, Met, Wednesday, evening, back, with, said, Monday, up; checked: decode (no image seen, only the typed text); one or two letters off the key in each. Typing slips or the writer's own: only the original can tell.
 
 ## Remaining gaps
 

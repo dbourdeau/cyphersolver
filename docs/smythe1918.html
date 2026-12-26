@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Percy Smythe&rsquo;s coded diary entries, Cambridge, January 1918</title>
+<meta name="description" content="Four coded entries in the diary of Percy Smythe, an Australian soldier at an officer cadet battalion in Cambridge in January 1918. The key is a line of verse: 42 of 55 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Iwil uhih &middot; nihitl otfit<br>Cold walk &middot; scaled fence</div>
+  <p class="kicker">Cambridge &middot; private diary &middot; one letter for several &middot; 7 to 11 January 1918 &middot; key from the cipher alone, partial</p>
+  <h1>Percy Smythe&rsquo;s coded diary entries, Cambridge, January 1918</h1>
+  <p class="sub">An Australian soldier in training put a few lines of his diary in code. The key turned out to be a line of verse.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only &middot; partial, 42 of 55 cipher words</span></p>
+<dl>
+  <dt>The document</dt><dd>Coded sentences in four entries of Percy Smythe&rsquo;s diary: 7, 9, 10 and 11 January 1918. They make 55 cipher words.</dd>
+  <dt>Where</dt><dd>Typed by Percy&rsquo;s daughter, Betty Smythe, and published by the family: <a href="https://smythe.id.au/diary/ch11.htm" rel="noopener">smythe.id.au, chapter 11</a>. The original was given to the Australian War Memorial. It was not seen for this page.</dd>
+  <dt>The cipher</dt><dd>The alphabet written over the first 26 letters of a line of verse. One cipher letter can stand for up to five letters.</dd>
+  <dt>How it was deciphered</dt><dd>From the coded words alone. Part of the letter table spelled the start of the line.</dd>
+  <dt>What it says</dt><dd>What Smythe did on four evenings in Cambridge.</dd>
+  <dt>Still open</dt><dd>Thirteen words: ten with a letter that the key does not give, and two doubtful places.</dd>
+  <dt>Credit</dt><dd>Andrew Sabo, with Anthropic Claude: key and reading (<a href="https://github.com/dbourdeau/cyphersolver/issues/4137" rel="noopener">issue #4137</a>).</dd>
+</dl>
+</div>
+
+<h2 id="entries"><span class="num">01</span> The four entries</h2>
+<p>In January 1918 Percy Smythe was at an officer cadet battalion in Cambridge. Most of the diary is in clear. The family&rsquo;s introduction says that nobody had deciphered the coded sentences. According to the contributor, the Smythe family was told of the solution first and agreed that it may be shared.</p>
+<figure class="creveal" data-src="reveal/smythe1918.json"></figure>
+<p>Square brackets mark a letter or word that the key does not give for the text as typed; a question mark is a doubtful word. Capitals and punctuation are partly ours.</p>
+<table>
+<thead><tr><th>Day</th><th>Reading</th></tr></thead>
+<tbody>
+<tr><td>Monday 7 January</td><td>[?H.T.], walked up and down the st[r]eet to find a [girl]. [M]et two, Flo Orton &amp; chum. Meet Flo again Wed[n]esday [evening].</td></tr>
+<tr><td>Wednesday 9 January</td><td>Met Flo Orton this evening. Cold walk. Offended Flo. Late [b]ack, scaled fence.</td></tr>
+<tr><td>Thursday 10 January</td><td>Picked up w[i]th a girl who [s]aid she was a nurserymaid. Meet her again [Mo]nday evenings.</td></tr>
+<tr><td>Friday 11 January</td><td>[?Billy] did not turn [up] this evening.</td></tr>
+</tbody>
+</table>
+<p>For the rest of the diary, please see <a href="https://smythe.id.au/diary/ch11.htm" rel="noopener">the family&rsquo;s own pages</a>.</p>
+
+<h2 id="key"><span class="num">02</span> The key is a line of verse</h2>
+<p>The line is &ldquo;Hail to the Chief who in triumph advances&rdquo;, from Walter Scott&rsquo;s poem <i>The Lady of the Lake</i>. Its first 26 letters stand under the alphabet:</p>
+<pre translate="no">a b c d e f g h i j k l m n o p q r s t u v w x y z
+H A I L T O T H E C H I E F W H O I N T R I U M P H</pre>
+<p>So <i>met</i> is written ETT, and <i>Flo</i> is OIW. Letters repeat in the verse, so one cipher letter can have several values:</p>
+<table>
+<thead><tr><th>Cipher letter</th><th>H</th><th>I</th><th>T</th><th>E</th><th>O</th></tr></thead>
+<tbody><tr><th>Can be</th><td>a, h, k, p, z</td><td>c, l, r, v</td><td>e, g, t</td><td>i, m</td><td>f, q</td></tr></tbody>
+</table>
+<p>The writer can encipher quickly, but a reader has to choose by the sense. The spaces between words are kept, and that helps.</p>
+<p>Andrew Sabo and Claude fitted a table to the coded words, with a model of English letters, and let one cipher letter have several values. Part of the table, put in the order of the alphabet, spelled the start of the line. The line then gave the rest.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>45 of the 55 words are exactly what the key gives. We count 42 (76.4%), because <i>H.T.</i> (two letters) and <i>Billy</i> stay doubtful. By letters, 229 of 240 agree.</li>
+<li>Our review tested the key on the 34 coded words of four letters or more. With it, 19 can be a common English word. With 300 keys made of the same letters in another order it is 2.2 on average and 7 at best.</li>
+<li>The key also allows other words in a few places that we count: <i>lord</i> or <i>cord</i> for <i>cold</i>, <i>scared</i> for <i>scaled</i>, <i>Fro</i> for <i>Flo</i>, <i>Olton</i> for <i>Orton</i>. The sentence chooses.</li>
+<li>The coded text was compared with the family&rsquo;s page by an AI agent, and it is the same. No person has checked the reading.</li>
+<li>No earlier solution was found by the contributor or in our web search. The contributor mentions a forum topic of 2017 that guessed another cipher, Playfair; we did not open it.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>Ten words with one or two letters off the key</b>, such as <i>ohih</i> for <i>back</i>. They are slips in typing or in the diary itself. Only the original can tell, and no online copy of it was found.</li>
+<li><b>H.T.</b>, on 7 January: the first letter is a, h, k, p or z, and the second e, g or t.</li>
+<li><b>Aeiip</b>, on 11 January: <i>Billy</i> fits the key, and so does <i>bivvy</i>.</li>
+<li>Only chapter 11 was searched for coded entries.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>The Smythe family, <a href="https://smythe.id.au/diary/ch11.htm" rel="noopener">Percy Smythe&rsquo;s diary, chapter 11</a>, typed by Betty Smythe.</li>
+<li>Andrew Sabo, key and reading, <a href="https://github.com/dbourdeau/cyphersolver/issues/4137" rel="noopener">issue #4137</a> (text CC BY 4.0, code MIT).</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/smythe1918">targets/smythe1918</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
