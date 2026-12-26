@@ -33,7 +33,7 @@ Files: `pickering/transcription.txt`, `key.tsv`, `decode.py` (prints the counts)
 - No. 44, 28 May 1798: the plan of Daendels, De Winter and the moderates, two weeks before the coup of 12 June.
 - No. 97, 1 Oct 1799: Brune wanted a state of siege; Fouche stopped it.
 
-The plaintext stands on none of these pages. Four film pages were compared with the numbers in the review (roll 4 frames 0210 left, 0328 and 0371 left; roll 5 frame 0239 right): the numbers agree. Small notes: on 0371 left a clear "s" stands after 856 twice ("themselves") and a clear "e" after 830 ("free"); on 0239 right the clear word before "ignorance" may be "impenetrable", not "inimitable".
+The plaintext stands on none of these pages. Four film pages were compared with the numbers in the review (roll 4 frames 0210 left, 0328 and 0371 left; roll 5 frame 0239 right): the numbers agree. Small notes, settled by warrofua on the film on 26 Dec 2026 (issue #4032): on 0371 left (No. 44) a clear "s" stands after 856 in rows 0371L.02 and 0371L.03 ("themselves") and a clear "e" after 830 in row 0371L.04 ("free"); `transcription.txt` lists numbers only and leaves these letters out. On 0239 right (No. 97), line 2, the clear word before "ignorance" is "impenetrable", not "inimitable": "..netrable" is visible, the start is lost in the gutter. No number and no share changes.
 
 ## The later tables applied to the letter to Adams (26 Dec 2026)
 
