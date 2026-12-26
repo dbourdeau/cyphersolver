@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "morsztyn1661",
+ "title": "Jan Andrzej Morsztyn to Jerzy Sebastian Lubomirski, [Kraków, between 25 Dec 1660 and 22 Jan 1661]: Bogusław Radziwiłł's offer to come over in case of war, deciphered at the time (DECODE R7518; lead 441)",
+ "documents": [
+  {
+   "id": "R7518",
+   "read": "read",
+   "shelfmark": "Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 247/13, ff. 161-163 (DECODE R7518, 2 images)",
+   "year": 1661,
+   "date": "undated; between 25 December 1660 and 22 January 1661 (the 2002 edition, no. 121; the letter answers one of 25 Dec and announces the court's departure on 22 Jan)",
+   "country": "Polish-Lithuanian Commonwealth",
+   "route": "Kraków -> Lubomirski",
+   "language": "Polish, with Latin",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "printed edition"
+    ],
+    "partial": false,
+    "source": "Gloss of the time over every run; the 2002 edition prints the same words from the copy BPAN Kraków 1065, pp. 185-186."
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/R7518.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE images of R7518 (not shipped)",
+    "image_quality": "good",
+    "notes": "First reader: all 52 groups. Second reader, blind from the images: runs 2.1-2.4 (30 groups, a random sample), same digits throughout; three marks under gloss ink differ (NOTES.md, Transcription doubts)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic"
+  ],
+  "summary": "Two-digit numbers divided by strokes. Plain numbers are letters of a 24-letter alphabet (no ą, ę) in order, at 22-45 and again at 02-13 and 46-57, with a few values outside the order (17 d, 18 b, 81 o, 60 ad); two dots, a bar or a wedge over a number make a syllable (¨46 przy, ¯30 do, ^33 za).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 41,
+  "diacritics": {
+   "used": true,
+   "note": "ł appears only inside syllables (¨17 ła); plain l stands for ł. Marks over the numbers change the table."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "Probably one of the 'two kinds' of cipher that Woiński (Stanisław Jan Wojeński) left Lubomirski, as this letter says (inference)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Gloss of the time over every run; S. Ochmann-Staniszewska (ed.), Listy Jana Andrzeja Morstina (Wrocław 2002), no. 121, pp. 185-186, prints the passages solved."
+  },
+  "inputs": [
+   "images",
+   "published reading"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling chose the work; it was done by AI agents for him. No person has checked the groups against the images.",
+  "tools": [
+   "scripts/count.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: 52 groups transcribed from the DECODE images; 30 of them again, blind, by a second agent: same digits.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: key values taken from the gloss over each run; the key gives every run's letters back.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: the 2002 edition prints the letter (no. 121) with the cipher passages solved; nothing new in the reading.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "key_file": [
+   "key/key.tsv"
+  ],
+  "key_evidence": "Every group carries a gloss of the time; the table of glossed values is consistent with two runs of one alphabet in order, and the 2002 edition gives the same words from an independent copy (BPAN Kraków 1065).",
+  "method": "read from existing decipherment",
+  "method_basis": "All 16 cipher words come from the gloss of the time, through a key table built from it (key/key.tsv). No language model was used.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading/reading_lines.txt and docs/_replay.py: 16 of 16 cipher words exact (replay.json).",
+  "provenance": "contributed",
+  "verification": [
+   "contemporary decipherment",
+   "independent clear copy"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the gloss over every cipher run (hand not identified)"
+   },
+   {
+    "who": "ochmann",
+    "role": "prior solution",
+    "note": "Listy Jana Andrzeja Morstina (Wrocław 2002), no. 121: prints the cipher passages solved from the copy BPAN Kraków 1065, and dates the letter"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "transcription with the marks (part checked blind), key table from the glosses, explanation and translation, with AI agents",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "decode",
+    "role": "pointer",
+    "note": "images and metadata of R7518"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R7518",
+    "transcription": "transcription/R7518.txt",
+    "decryption": "reading/decryption.txt",
+    "reading": "reading/reading.pl.md",
+    "translation": "reading/translation.en.md",
+    "language": "pl",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 16,
+    "holes": 0,
+    "note": "Words counted on reading/reading_lines.txt; clear text not counted.",
+    "summary": "Morsztyn reports that the Standard-bearer of Sandomierz signed only the first 'script', as all are now admitted; and that Bogusław Radziwiłł has sent word that if it comes to war he will at once come over to them, which Morsztyn asks Lubomirski to keep secret."
+   }
+  ],
+  "gaps": []
+ }
+}
