@@ -1,6 +1,6 @@
 # Jefferson's Code No. 14: Thomas Sumter Jr., Rio de Janeiro, to Joel R. Poinsett, Buenos Aires, 15 April 1811 (not in the catalogue)
 
-Status: read in part, open avenues. 143 of 164 cipher words whole (87.2%) from words that a clerk of the time wrote over the numbers in other letters. The other values come from the sense only.
+Status: read in part, open avenues. 148 of 164 cipher words whole (90.2%) from words that a clerk of the time wrote over the numbers in other letters, and for 244 and 366 from the two copies of one letter; 146 (89.0%) without these two. The other values come from the sense only.
 
 Found, transcribed and decoded by warrofua with Anthropic Claude (issue #4040; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026).
 
@@ -14,7 +14,17 @@ Sumter, the American minister in Rio, warns Poinsett: win over General Elio, the
 
 About 1,600 words, syllables and marks in mixed order: the = 798, of = 1399, to = 990, in = 1145, and = 1260. The editors of the Papers of Thomas Jefferson call it Code No. 14. Thomas Barclay used it at Cadiz in 1792; that letter is in [jefferson1793/code14](../jefferson1793/code14). David Humphreys used it in 1793-94, Sumter in 1810-13, Poinsett in 1811.
 
-`key.tsv` has 702 numbers, collected by the contributor. Grades: `clerk` (words over the numbers in letters of Sumter 1810-13, Poinsett 1811 and Humphreys 1793-94: M121 rolls 2 and 3, M43 rolls 2 and 3); `placed` (from the sense of this letter; not counted); `barclay` (only from Barclay's letter); `doubtful`. The values not used in this letter were copied once and only partly checked by the contributor.
+`key.tsv` has 707 numbers with a value from outside this letter, collected by the contributor. Grades: `clerk` (words over the numbers in letters of Sumter 1810-13, Poinsett 1811 and Humphreys 1793-94: M121 rolls 2 and 3, M43 rolls 2 and 3; and Hill 1810, T432 roll 1); `duplicate` (244 and 366, below); `placed` (from the sense of this letter; not counted); `barclay` (only from Barclay's letter); `doubtful`. The values not used in this letter were copied once and only partly checked by the contributor.
+
+### Five values from a letter of Henry Hill (issue #4040, comment of 26 Dec 2026)
+
+Henry Hill, consul, to Robert Smith, Rio de Janeiro, 17 October 1810, NARA T432 roll 1 ([catalogue item 212195668](https://catalog.archives.gov/id/212195668)), frames 0262-0266, has words of the time over the numbers. A duplicate on frames 0284-0287 has no such words, but puts other parts of the letter in code.
+
+- 667 attempt (0265 left, line 1), 736 cause (0266 right, line 3) and 1117 tri (0266 right, line 2, pa-tri-ot-ic, and five more places) stand under written words.
+- 244.366: the duplicate has "1024 244-366 148 798 874 1399" (0287) where the other copy has in clear "I suggest therefore the plan of" (0266 left). The cut into sug and gest is inferred.
+- Review: the maintainers' AI agent looked at frames 0265, 0266 and 0287 and found all five as described.
+- By the contributor, not checked: 180 clerk's values of `key.tsv` agree with Hill's letter, and seven differ, six of them only in the cut or the spelling. The seventh is 444: "ot" (Elliot) in Hill, "parti" in 1811. Hill spells *pay* 617-1507, so 1366 stays a guess. Hill's letter gives 35 more numbers, not yet posted.
+- Searched without result for the other numbers (contributor): the known pages with words on M121 rolls 2-3 and M43 rolls 2-3, and the catalogue's machine-read text of about 250 films to 1819. The film of the special agents was not searched.
 
 This folder is the place for further letters in Code No. 14 (one key, one entry).
 
@@ -36,7 +46,7 @@ So the sentence goes on: "of [their] agent Saratea, some [...]". Manuel de Sarra
 
 ## Checks
 
-- `decode.py` applies the clerk's values and prints the count and the holes.
+- `decode.py` applies the values of the grades `clerk` and `duplicate` and prints the count and the holes.
 - Frame 0204, both pages, was compared with the numbers in the review: they agree. Frame 0036 of roll 3 was viewed: the clerk's words stand over the numbers (for example 798 the, 1024 I, 209 America, 120 English, 238 letter, 75 minister, 1145 in, 1399 of, 1156 re, 1010 her, 1339 dent, 1201 u). The other frames were not opened.
 - Poinsett's answer of 30 May 1811, as quoted by the contributor from frame 0218R, says that this letter "suggest[s] the policy of conciliating Elio", with the clerk's words. Not seen in the review.
 - Print: not found by the contributor in Manning 1925, Stille 1888 or the calendar of the Poinsett papers. Rippy 1935, Parton 1934, Whitaker and Putnam 1935 were not opened. A web search in the review found no print.
@@ -48,9 +58,6 @@ So the sentence goes on: "of [their] agent Saratea, some [...]". Manuel de Sarra
 
 ## Remaining gaps
 
-- 0203R-0210L `244` (#) - blocker: open-codes: 244 sug from the sense only
-- 0203R-0210L `366.1005` (#.ed) - blocker: open-codes: 366 gest from the sense only
-- 0203R-0210L `667` (#) - blocker: open-codes: 667 attempt from the sense only
 - 0203R-0210L `418` (#) - blocker: open-codes: 418 made from the sense only
 - 0203R-0210L `818.ed` (#.ed) - blocker: open-codes: 818 express from the sense only
 - 0203R-0210L `659.741.452` (dis.#.#) - blocker: open-codes: 741 satis from the sense only, 452 faction from the sense only
@@ -61,13 +68,11 @@ So the sentence goes on: "of [their] agent Saratea, some [...]". Manuel de Sarra
 - 0203R-0210L `905.782.1[1..]` (ju.sti.#) - blocker: needs-physical-access: last number cut at the page edge
 - 0203R-0210L `1195.1514.1024.586` (#.#.I.ous) - blocker: open-codes: 1195 no value, 1514 no value
 - 0203R-0210L `1366.772` (#.ing) - blocker: open-codes: 1366 pay from the sense only
-- 0203R-0210L `736` (#) - blocker: open-codes: 736 cause from the sense only
 - 0203R-0210L `229.782.342.113` (sub.sti.#.tion) - blocker: open-codes: 342 tu from the sense only
 - 0203R-0210L `752.1318.s` (pass.#.s) - blocker: open-codes: 1318 sion from the sense only
 - 0203R-0210L `219.776.1318.s` (pre.ten.#.s) - blocker: open-codes: 1318 sion from the sense only
 - 0203R-0210L `1491` (#) - blocker: open-codes: 1491 side from the sense only
 - 0203R-0210L `755` (#) - blocker: open-codes: 755 under from the sense only
-- 0203R-0210L `807.1117.1430` (con.#.ve) - blocker: open-codes: 1117 tri from the sense only
 - 0203R-0210L `755` (#) - blocker: open-codes: 755 under from the sense only
 
 ## Escalation
@@ -76,6 +81,6 @@ So the sentence goes on: "of [their] agent Saratea, some [...]". Manuel de Sarra
 - [x] clear-pages: the clear parts of the letter and despatch No. 11.
 - [x] known-keys: Barclay's Code No. 14 is the same code.
 - [x] print: see Checks; four books not opened.
-- [x] key-rebuild: 702 values.
+- [x] key-rebuild: 707 values.
 - [ ] retry: more letters in this code would give the values that are now from the sense (Poinsett's despatches of 20 March and 11 April 1811 in Philadelphia look like this code; see poinsett1813).
 - [ ] physical: the letter as Poinsett received it may be in his papers in Philadelphia.

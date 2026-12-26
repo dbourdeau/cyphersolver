@@ -16,7 +16,11 @@ The State Department code with 910 = the; Weber's WE026, by the contributor's id
 
 **Two numberings.** In 1800 the numbers 1-600 are swapped by hundreds (1-100 with 101-200, 201-300 with 301-400, 401-500 with 501-600). `key.tsv` has both columns. All 13 different numbers under 601 in this letter need the swap.
 
-The list of places behind each value is not in the issue, so the counts "seen twice", "seen once" are the contributor's.
+**Places.** `key_places.tsv` gives the film and page behind 855 of the 860 values (contributor's list, 26 Dec 2026, about 4,490 places). The other five (98, 448, 762, 950, 1144 in the later numbering) rest on the sense of this letter; the contributor found no clerk's word over them in any paper read.
+
+- Compared by script in the review: the 860 numbers and values are those of `key.tsv`. Six marks differ: 45, 877, 959, 1262, 1558 and 1645 are marked "2+" but have one place. None of them is in this letter.
+- 26 values have no word over the number, only the letterbook, a slip or print (for example 26 custom, 163 virginia). None of them is in this letter.
+- M31 roll 15, frame 0119, right page, was read against the list: the same 37 numbers, with the same words.
 
 | document | words whole / all | share | state |
 |---|---|---|---|
@@ -28,7 +32,7 @@ Nine of the 50 words use a value seen once: either, side, wished, federal, appro
 
 - All 103 numbers compared with the frame in the review: no difference. The 3 and the 8 look alike in places on the film; the contributor's two further copies (Claude; Gemini Neon, which did not see the text) give the same numbers.
 - `replay.py` applies `key.tsv` to `transcription.txt`; the output is `decryption.txt`.
-- Two of the papers behind the key were opened. M30 roll 17 frame 0007: 1390 and, 701 a, 1430 new, 697 under, 907 ver. M31 roll 15 frame 0118: 910 the, 1477 of, 1622 with, 489 sub, 1039 ti, 1085 pro, 630 exp. All agree with `key.tsv`.
+- Two of the papers behind the key were opened at first. M30 roll 17 frame 0007: 1390 and, 701 a, 1430 new, 697 under, 907 ver. M31 roll 15 frame 0118: 910 the, 1477 of, 1622 with, 489 sub, 1039 ti, 1085 pro, 630 exp. All agree with `key.tsv`.
 - By the contributor: 23 papers held back one at a time, 98.5% of the known numbers right; 19 numbers in two letters of Gallatin agree with *The Writings of Albert Gallatin* (1879). Not repeated here.
 - The committee of the House for the answer had three Federalists and two Republicans (House Journal, by the contributor; not checked here). That fits "the three federal members" and "the other two".
 - No person has checked the reading.
@@ -41,7 +45,7 @@ Nine of the 50 words use a value seen once: either, side, wished, federal, appro
 
 ## Remaining gaps
 
-- 1144 *dra* and 1524 (*s*, where *t* is needed) in "draughting" - blocker: no-key-material: no clerk's word over 1144 was found; 1524 is a slip of the writer.
+- 1144 *dra* and 1524 (*s*, where *t* is needed) in "draughting" - blocker: no-key-material: no clerk's word over 1144 in any paper that the contributor read; 1524 is a slip of the writer.
 - 950 *feat* in "feature", 762 *c* in "speech" (twice; the usual number for *c* is 743) - blocker: no-key-material.
 - 198 *promise* in "compromise" and 548 *three* - blocker: no-key-material: the contributor saw search lines of Weber's table with these words at the right places in the order; the table itself was not seen.
 - The copy in Boston - blocker: needs-physical-access: Pickering Papers vol. 13 pp. 23-24 (reel 13).

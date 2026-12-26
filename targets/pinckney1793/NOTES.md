@@ -12,7 +12,7 @@ key v5, unaltered (this target's Code No. 16 key as revised by Andrew Beling in 
 repository: `beling/round_2026-11-11/code16_key_v5.tsv`) ("Lear's passages of 8 November and 31 December 1807", below; [`beling/round_2026-11-14_lear1807/`](beling/round_2026-11-14_lear1807/README.md)).
 Since 22 Dec 2026 it also holds four short coded passages by Lear of 9 March, 26 May and 12 August 1808 and 12 March 1809, and values and
 corrections drawn from them ("Lear's passages of 1808-09", below). Since 26 Dec 2026 also William Loughton Smith, Lisbon, 18 June 1799 (issue #4038, warrofua): fourteen
-documents in all.
+documents in all. On 26 Dec 2026 79 further values were added (issues #4235 and #4038, `local_values_1800.tsv`, below): 447 is *twelve*.
 
 ## What it is
 
@@ -117,8 +117,9 @@ O = open.
 |---|---|---|---|---|---|
 | 27 Oct 2026 (Pinckney's letters of 1793-94 only) | 58 | 30 | 23 | 4 | 1 (447) |
 | 11 Nov 2026 (with the six later letters, PR #399) | 58 | 39 | 17 | 0 | 2 (447, ?55) |
+| 26 Dec 2026 (with `local_values_smith1799.tsv` and `local_values_1800.tsv`) | 58 | 48 | 9 | 0 | 1 (?55) |
 
-56 of 58 groups (96.6%) carry a reading (recounted from the file on 11 Nov 2026 after the split). Until the split these
+57 of 58 groups (98.3%) carry a reading since 26 Dec 2026; 56 (96.6%) before (recounted from the file on 11 Nov 2026 after the split). Until the split these
 58 groups were counted with Short's and Carmichael's in `../legation1788/reading.tsv` (737 groups).
 
 ## The six later letters in Code No. 16 (PR #399, Andrew Beling, 11 Nov 2026)
@@ -561,14 +562,30 @@ alliance. Smith had just been named for Constantinople himself.
 Files: `ct/smith_17990618.txt`, `texts/smith_17990618_decryption.txt`, `texts/smith_17990618_reading.txt`, `local_values_smith1799.tsv` (82 values that a clerk
 wrote over the numbers in Smith's letters of 25 February and 27 December 1798, and corrections).
 
-Count: 48 cipher words, 40 whole, 8 holes (83.3%): read in part. The holes are 91 (open), four values from the sense (1326, 991, 783, 661), and three
-numbers with one figure off or blotted (641, 373, 1350).
+Count: 48 cipher words, 41 whole, 7 holes (85.4%): read in part. The holes are 91 (open), three values from the sense (1326, 991, 783), and three
+numbers with one figure off or blotted (641, 373, 1350). 661 = van was from the sense until 26 Dec 2026 (40 of 48); see the next section.
 
 Corrections to the key proposed there, not yet applied to `key.tsv` or key v5: 1326 is not "british" (British = 1346, written three times over the number in Smith);
 1116 = ta, not en; 1142 = f, not ren; 152 = reason, not nor; 775 = lea, not bear; M30 roll 2 frame 0107 line 2 has 391, not 991.
 
 Checked in the review: the numbers on frames 0183 and 0184, both pages, agree with the transcription (373 looks like 873). Frame 0182 and the clerk's words in the two
 letters of 1798 were not opened. No decipherment of the time or print was found by the author; Rogers, *Evolution of a Federalist* (1962), was not opened.
+
+## Values from Cathcart, O'Brien, Eaton and Pinckney's own letters (warrofua, issues #4235 and #4038, 26 Dec 2026)
+
+`local_values_1800.tsv`: 79 values that key v5 and the older local lists lack or have otherwise, by warrofua with Anthropic Claude (CC BY 4.0). 49 stand by a word of the time, 30 come from the printed
+clear text of the same letter. Sources: NARA M466 roll 1 (Tripoli, [catalog 211287554](https://catalog.archives.gov/id/211287554)) frames 0362-0364, 0459, 0460; T303 roll 1 (Tunis, [211976506](https://catalog.archives.gov/id/211976506))
+frames 0019-0068, 0350; T217 roll 1 (Malaga, [211837893](https://catalog.archives.gov/id/211837893)) frame 0130; M30 roll 2; M31 roll 7; Newkirk, *Tripoli* (1901), pp. 152-154; Founders Online. Corrections to `key.tsv` and key v5 are listed at the end
+of the file and not applied to the key files. The key is Andrew Beling's; these values add to it.
+
+- **Pinckney, 28 August 1793:** 447 = twelve ("a 12 pounder" in Cathcart), so "Twelve regiments". 1846 on the first line is 1546+ (ment-s). Sir Char-les Gre-y is 672-1426 417-1258; before, 672 was taken for *Charles* and 1426 for *Gre*.
+  By the key alone, without the editors' print, 35 of the 40 words are whole (29 before; counted again in the review). Not whole: em-bar-[k], [sho]rt, com-[man]-ded, the name ?55-at-s, [the]: three numbers cut in the fold, 305, and the name.
+- **Smith, 18 June 1799:** 661 = van, "advance" over 1521.661.1369 (T217 frame 0130). William Eaton deciphered the same postscript with "advance" (28 April 1801, Founders Online). 41 of 48.
+- **Lear, 31 December 1807:** oblige 313, sor 1549, work 268, bu 195, out 197 were guesses and now have a source. 178 of 191 (0.932).
+- **Eaton, 25 May 1801:** "discriminate", not "distinguish" (957 1112 1093 1465 782).
+- By the contributor, not repeated here: over 29 texts and frames, 4,970 numbers, 4,390 had a value before and 4,459 have one now. Words closed in Pinckney's letters of 5 July and 15 August 1793, and frame 0305 (23 February 1795) with one number open.
+- Seen on the film in the review: M466 frames 0362 (partly, the page is blotted), 0363 (left) and 0459; T303 frame 0350; T217 frame 0130; M30 roll 2 frame 0140. The numbers marked "seen" in the file agree. The other places, Newkirk and Founders Online were not opened.
+- Not settled: 1326 (*met*, sense only), 991, 783, 946, 89, 258.
 
 ## Transcription doubts
 
@@ -580,11 +597,10 @@ letters of 1798 were not opened. No decipherment of the time or print was found 
 
 ## Remaining gaps
 
-- Pinckney 28 Aug 1793, group 447 (first word of the passage, before "regiments") - blocker: too-short; single occurrence in all 15 coded Pinckney frames on M30 roll 2 and in none of the six other Code No. 16 letters, no decoding; Pinckney's own copy (PrC, Pinckney Family Papers, South Carolina Historical Society) not online
 - Pinckney 28 Aug 1793, ?55 668 800 (a general's name ending -at-s; the editors' [Dunda]s) - blocker: illegible; the first digits of ?55 are in the binding gutter, and 668 = at in Eaton 1801, Pinckney 1795 and the Bey's letter of 1802, so the groups do not spell Dundas (234 time and 501 secret are closed: attested in Lear 1813)
 - Pinckney 28 Oct and 18 Dec 1795 (M31 roll 7 frames 0111, 0177), line ends and several groups - blocker: illegible; binding gutter and a shadowed last line, the NARA JPEG is the only image
 - Eaton 22 Oct 1802 (T303 roll 2 frame 0320), six interlinear words - blocker: illegible; blotted on the film; the passage repeats the 9 Oct postscript, which reads
-- Lear 31 Dec 1807 (0.906), 19 groups with no value (guesses marked in the reading: oblige 313, among 441 twice, af 1477, possib 85, fol-low 1422 715, gle 1108, oon 431, sor 1549, work 268, el 30, natur 201, ph 857, turn 931, event 1031, dou 208, bu 195, out 197) - blocker: no-key-material; none stands clearly in another Code No. 16 text we hold with a decipherment (208 is a doubtful reading under "If" in Eaton, 22 Oct 1802; 85 a doubtful one in Pinckney, 28 Oct 1795). The guesses are elements of Weber's list, but nothing outside the passage shows them. The key sheet (Lear family papers, unprinted), or a decipherment of this letter in a later Madison Papers volume, would settle them
+- Lear 31 Dec 1807 (0.932), 14 groups with no value (guesses marked in the reading: among 441 twice, af 1477, possib 85, fol-low 1422 715, gle 1108, oon 431, el 30, natur 201, ph 857, turn 931, event 1031, dou 208) - blocker: no-key-material; none stands clearly in another Code No. 16 text we hold with a decipherment (208 is a doubtful reading under "If" in Eaton, 22 Oct 1802; 85 a doubtful one in Pinckney, 28 Oct 1795). The guesses are elements of Weber's list, but nothing outside the passage shows them. The key sheet (Lear family papers, unprinted), or a decipherment of this letter in a later Madison Papers volume, would settle them
 - Lear 8 Nov 1807 (0.833), 4 groups: 594 (hur), 511, 1356 (fes), 34 - blocker: no-key-material; as above, and no other occurrence of the four numbers
 - Code No. 16 groups without a value (about 1,600 elements; 537 in key v4, 549 in v5; 58 rows added or corrected on 22 Dec 2026) - blocker: no-key-material; the original key (Lear family papers) is unprinted and was sold in 2010 to an unnamed buyer (contributor's notes)
 - smith_17990618 `1326` (meet) - blocker: open-codes: value from the sense, or one figure off or blotted
@@ -593,7 +609,6 @@ letters of 1798 were not opened. No decipherment of the time or print was found 
 - smith_17990618 `1465.1190.558.373` (in.de.ci.sion) - blocker: open-codes: value from the sense, or one figure off or blotted
 - smith_17990618 `641` (bring) - blocker: open-codes: value from the sense, or one figure off or blotted
 - smith_17990618 `991` (promise) - blocker: open-codes: value from the sense, or one figure off or blotted
-- smith_17990618 `1521.661.1116.1448+` (ad.van.ta.ge-s) - blocker: open-codes: value from the sense, or one figure off or blotted
 - smith_17990618 `450.1350.606` (poli.ti.cal) - blocker: open-codes: value from the sense, or one figure off or blotted
 
 ## Escalation
