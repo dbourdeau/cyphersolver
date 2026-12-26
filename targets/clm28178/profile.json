@@ -30,7 +30,7 @@
     "by": "llm from images",
     "source": "BSB scan bsb00105141 (f. 51r: image 105).",
     "image_quality": "good",
-    "notes": "Five of the copies; others (ff. 134r, 226v and more) are rubbed and not given."
+    "notes": "Five of the twelve copies. The other seven (ff. 37v, 89v, 134r, 171r, 192v, 226v, 229v) are rubbed or stained; what can be seen is in NOTES.md and is not counted."
    }
   }
  ],
@@ -59,7 +59,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "The name Jacomina was already known: a hand on f. 229v partly solves the words, and the catalogue notes it. For \"de lue, bela dona\" the contributor found no earlier reading. Not checked: Manuscripta juridica.",
+   "where": "The name Jacomina was already known: a hand on f. 229v partly solves the words, and the catalogue notes it. For \"de lue, bela dona\" the contributor found no earlier reading. Manuscripta juridica lists owners' names that may be attempts at these lines (issue #4105).",
    "found": "after reading",
    "used": false
   },
@@ -76,7 +76,7 @@
    "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -100,6 +100,12 @@
    "kind": "verification",
    "what": "Maintainers: key applied again by script (decode.py --check). The copy on f. 51r was compared with the scan and agrees; the other four copies were not opened.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Issue #4105, Joshua Farrow with Claude: the seven other places of Hauke's list copied twice from the scans, six of them a third time by Gemini. All are damaged; they fit the key and are not counted.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -144,6 +150,14 @@
     "note": "second copy of all five places, 69 of 70 letters agree; the r of lxfr confirmed (issue #3777)",
     "date": "2026-12-24",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3777",
+    "published": false
+   },
+   {
+    "who": "warrofua",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "Joshua Farrow with Claude and Gemini: seven more, damaged copies of the phrase and the clear words 'hebraych[a] quodammodo' on f. 171r (issue #4105)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4105",
     "published": false
    }
   ],

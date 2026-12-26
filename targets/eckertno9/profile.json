@@ -1,0 +1,243 @@
+{
+ "schema_version": 1,
+ "target": "eckertno9",
+ "title": "War Department telegrams of 1863-64 in Cipher Book No. 9 (Eckert Papers, mssEC 04, 16 and 17)",
+ "documents": [
+  {
+   "id": "eckertno9-noclear",
+   "read": "read",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers: mssEC 04 items 4223, 4418; mssEC 16 items 8275, 8370, 8372, 8375, 8383; mssEC 17 items 9556, 9600, 9601",
+   "date": "1863-04-12 to 1864-01-28",
+   "year": 1863,
+   "country": "United States",
+   "route": "War Department, Washington, and Fort Monroe -> army commands and newspapers",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found by the contributor; see NOTES.md, Prior art"
+   },
+   "length": {
+    "tokens": 54,
+    "distinct": 40,
+    "unit": "code groups",
+    "measured": true,
+    "file": "work/ledger_noclear.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Decoding the Civil War volunteers (Huntington Library), read again on the images by the contributor's AI models",
+    "image_quality": "good",
+    "notes": "Tokens are the code words (work/counts.tsv). The maintainers compared items 8275, 4418 and 4241 with the images: they agree."
+   }
+  },
+  {
+   "id": "eckertno9-copy",
+   "read": "read",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers: mssEC 04 items 4212, 4214, 4225, 4226, 4241, 4398, 4399, 4400; mssEC 16 items 8402",
+   "date": "1863-04-03 to 1863-10-16",
+   "year": 1863,
+   "country": "United States",
+   "route": "War Department, Washington, and Fort Monroe -> army commands and newspapers",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Clear copies in mssEC 06, 07, 08 and 09 of the same papers; for G2 Stanton's draft, NARA RG 107, M473 roll 83 frame 770"
+   },
+   "length": {
+    "tokens": 105,
+    "distinct": 78,
+    "unit": "code groups",
+    "measured": true,
+    "file": "work/ledger_copy.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Decoding the Civil War volunteers (Huntington Library), read again on the images by the contributor's AI models",
+    "image_quality": "good",
+    "notes": "Tokens are the code words (work/counts.tsv). The maintainers compared items 8275, 4418 and 4241 with the images: they agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Union telegraph code (Cipher Book No. 9): code words for names, places, ranks, hours and some common words, usually two for each meaning; nine words in ten are in clear. The words of the ledger are in reading order.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 102,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "notes": "The book was printed by Plum in 1882; a copy is mssEC 67. work/key.tsv holds the words used here. Idle words stand at the end of many telegrams."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Ten of the 21 survive in clear copies or a draft in the archives. No print found of the other eleven.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "transcription",
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Joshua Farrow directed Claude and sent the work. No person has checked it.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), for Joshua Farrow",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Plum's printed list of Cipher Book No. 9 applied to telegrams of the ledgers (issues #4096, #4103, #4104).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Ten telegrams with a clear copy or draft: every code word agrees with it (contributor; the maintainers read the ten copies against the look-up).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers: every code word looked for in the scan text of Plum; ledger text compared with the item records; three pages and one draft seen on the image; counts made again: 158 of 159 code words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Cipher Book No. 9 was printed whole by Plum in 1882, and a copy survives (mssEC 67).",
+  "key_evidence": "All words but Argus stand in the book; the ten telegrams with a clear copy or draft agree with it at every code word.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.994,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "work/counts.tsv: code words given by the book, of all code words (158 of 159)",
+  "fraction_read_unit": "words",
+  "verification": [
+   "key confirms",
+   "independent clear copy"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "No key was fitted to the text; every value is printed in the code book."
+  },
+  "gaps": [
+   {
+    "item": "Argus (T2), the person addressed at Baltimore",
+    "blocker": "no-key-material",
+    "detail": "Not in the book; General Schenck by a printed telegram to the same cover name."
+   }
+  ],
+  "key_file": "work/key.tsv",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Joshua Farrow with Claude: telegrams found, read and set in context (issues #4096, #4103, #4104)"
+   },
+   {
+    "who": "decodingcivilwar",
+    "role": "transcription",
+    "note": "Volunteer transcription of the ledgers"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "eckertno9-noclear",
+    "label": "11 telegrams without a clear copy, 12 April 1863 to 28 January 1864",
+    "transcription": "work/ledger_noclear.txt",
+    "decryption": "work/decoded_noclear.txt",
+    "reading": "reading/no_clear_copy.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.981,
+    "cipher_words": 54,
+    "holes": 1,
+    "floor_used": false,
+    "summary": "Stanton, Halleck, Fry and Butler on suspected persons: the colonel at Martinsburg, Mrs. Brady and her daughter, a Baltimore school to be closed; two Black regiments offered for Fort Monroe; railway cars to be altered in secret.",
+    "note": "Counts code words only. The hole is Argus (T2).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4096, #4103 and #4104 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "All 11 read against the look-up: plain, connected orders. T1 and T6 were compared with the page images and agree."
+    }
+   },
+   {
+    "doc": "eckertno9-copy",
+    "label": "10 telegrams that also survive in clear, 3 April to 16 October 1863",
+    "transcription": "work/ledger_copy.txt",
+    "decryption": "work/decoded_copy.txt",
+    "reading": "reading/clear_copy.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 105,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Dix on his spy Crawford, paid by the profit on tobacco; Foster and Rosecrans on Celeste Swartz; two newspapermen on the failed attack on Charleston; Stanton's message to Meigs before he met Grant.",
+    "note": "Counts code words only. Their text was already readable in the clear copies.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4096, #4103 and #4104 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "All ten read against the look-up and the clear copies: they agree. R2 was compared with the page image, G2 with Stanton's draft."
+    }
+   }
+  ],
+  "notes": "One folder for one code book in these ledgers. Single telegrams in Book No. 9 are also in eckert1862, eckertsent1864 and eckertsent1865."
+ }
+}
