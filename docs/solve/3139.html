@@ -65,12 +65,22 @@
   </dl>
 </section>
 <main>
-  <p>George Lasry’s <a href="https://www.ww1ciphers.com/messages/undeciphered">Undeciphered list</a> showed this message as unsolved when checked on 22 Nov 2026.</p>
+  <p>George Lasry’s <a href="https://www.ww1ciphers.com/messages/undeciphered">Undeciphered list</a> showed this message as unsolved when checked on 24 Dec 2026.</p>
   <div class="btns">
     <a href="https://github.com/dbourdeau/cyphersolver/issues?q=is%3Aissue+in%3Atitle+%22catalogue+3139%22">View reports and discussion</a>
     <a class="primary" href="https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+3139&amp;target=catalogue+3139&amp;documents=SHD+1K686%2C+March+20%2C+1915+%28SA+v+SD%2C+0230%29%0Ahttps%3A%2F%2Fwww.ww1ciphers.com%2Fmessage%2Fshd-1k686-134-19150320-sa-v-sd-0230-double-transposition">Report a result</a>
   </div>
-  <p>See the source case for the transcript, cipher background and archive links where available.</p>
+  <h2>The case</h2>
+  <p>SD sends SA a message that the French left without translation.</p>
+  <dl class="facts"><dt>Cipher</dt><dd>ÜBCHI double transposition (key missing)</dd><dt>Size</dt><dd>75 letters in 15 groups</dd><dt>From / to</dt><dd>Station SD → Station SA</dd><dt>Route</dt><dd>Western Front (German Army wireless, intercepted at Belfort)</dd><dt>Archive reference</dt><dd>SHD 1K686</dd></dl>
+  <h3>Ciphertext</h3>
+  <pre class="ct">20 MARS 3 h 27 ( BELFORT ) SA v SD 0230 CHI 77
+XHFEN NTEEN TERTD HNRFG ??EOU TUXNX XGNXA EEEEN MXSTR IUINH SXGAL EEABG DACVM RELRI KE[…]</pre>
+  <h3>Notes on the transcription</h3><ul><li>The last seven letters were not received.</li><li>His page gives the size as 75 letters; the transcript as it stands there has 72 places before the break.</li></ul>
+  <h3>The cipher</h3>
+  <p><strong>&Uuml;bchi double transposition.</strong> A German Army transposition cipher of the first months of the war: the plaintext letters are written into rows under a keyword and read out by columns, twice. Messages sent on one day share the key, so messages of the same length from one day can be worked together. (<a href="https://www.ww1ciphers.com/code/double-transposition" rel="noopener">his page on &Uuml;bchi double transposition</a>)</p>
+  <div class="callout"><p><strong>Source and credit.</strong> Transcription and metadata by George Lasry, <a href="https://www.ww1ciphers.com/">The WWI Cipher Repository</a>, copied here with his permission (24 Dec 2026). The scans are not reproduced: see the archive. Not copied here, and to be read on <a href="https://www.ww1ciphers.com/message/shd-1k686-134-19150320-sa-v-sd-0230-double-transposition" rel="noopener">his page for this message</a>: his remarks on the letter frequencies; the keys, codebook analysis and decryptions of this cipher. A result reported here is passed on to him, and he updates his own site.</p></div>
+
   <p>Include your preferred credit when submitting a result.</p>
   <h2>Priority score</h2>
   <dl class="facts">
@@ -88,7 +98,7 @@
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=c607a1dd"></script>
+<script src="catalogue-data.js?v=e378f079"></script>
 <script src="site.js?v=f354ef3b"></script>
 </body>
 </html>
