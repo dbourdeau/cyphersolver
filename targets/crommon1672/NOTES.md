@@ -1,6 +1,6 @@
 # Van Crommon and Van der Nijenburgh, Maastricht, 27 June 1672: an escort for the five regiments (Nationaal Archief 1.01.02, inv. 11670)
 
-Status: read, with the six code words glossed by the register's clear copy of the same letter: 52 of 54 cipher words (96.3%). By the key alone, without those code words: 43 of 54 (79.6%). The two holes are slips in the cipher. Not in the catalogue before.
+Status: read in part (three letters counted, 220 of 269 cipher words, 81.8%, without the letter of 23 February 1673). The Maastricht letter of 27 June 1672 is read, with the six code words glossed by the register's clear copy of the same letter: 52 of 54 cipher words (96.3%). By the key alone, without those code words: 43 of 54 (79.6%). The two holes are slips in the cipher. Not in the catalogue before.
 Key state: the letter alphabet recovered from the ciphertext; the six code words known only from the clear copy.
 
 ## How the cipher works
@@ -55,6 +55,8 @@ The clear words at the edges of the passages differ slightly between them and ar
 
 ## Remaining gaps
 - [o]f (P2) and r[e]nfort (P6), slips in the cipher - blocker: nothing outside can change what was written; the clear copy shows what was meant.
+- Letters to the Prince of Orange (`addition_2026-12-26/`): 7 words with a missing, doubtful or lost figure - blocker: illegible; the clear words show what was meant.
+- The same: 30 of 46 codes stand on one place - blocker: no-key-material; other letters of this correspondence with clear words would confirm them.
 
 ## Escalation
 - [x] siblings: the 64 register pages that name Crommon (58 in inv. 11670, 6 in 11671), in the archive's machine-read text (21 Dec 2026): no other passage in cipher; searches for each code number find them nowhere else.
@@ -64,6 +66,8 @@ The clear words at the edges of the passages differ slightly between them and ar
 
 ## The same rule in another letter
 Amerongen to the Prince of Orange, 13 October 1672 (inv. 8564, scan 0226): the rule reads its 19 letter words unchanged, against the draft in clear on the facing scan. 20 new word codes. See `addition_2026-12-23/NOTES.md` (Brice Dudout, 23 Dec 2026).
+
+Three more letters of Amerongen to the Prince, 4 October 1672 and 20 and 23 February 1673 (inv. 8564, scans 191, 670-671, 686-688), have the clear words of the time beside the numbers: the rule gives 161 of their 168 letter words whole, and 46 more word codes come from the clear words. Their word list is not that of the Maastricht letter (*van* is 750 in the letters to the Prince, 573 in the Maastricht letter). See `addition_2026-12-26/NOTES.md`.
 
 ## Provenance and licence
 Images: Nationaal Archief, The Hague, open viewing, not included. Machine-read text of the clear copy: the archive's handwriting-recognition transcription, as published at openarchieven.nl. The register pages behind the letter model are the same archive's transcriptions; `settings_test/` holds their page numbers, checksums and 4-letter counts, not their text, and a script that rebuilds the counts. Reading, key and notes: Andrew Beling (ajbeling), with AI agents.
