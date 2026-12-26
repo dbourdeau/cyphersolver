@@ -2669,6 +2669,7 @@
    "found": 2026,
    "note": "Rebuilt from the ciphertext of R8572 with Italian cribs, repeated patterns and the ordered syllable rows, with Codex assistance; research notes of 7 Oct 2026. The same key as the Sforza sheet R5258: 101 of 106 shared numbered signs agree. targets/gilino1527/lasry/key.json."
   },
+  {"id": "k-we026", "label": "State Department code with 910 = the (Weber’s WE026)", "kind": "rebuilt here", "by": "Joshua Farrow (warrofua), with Anthropic Claude", "year": 1800, "note": "860 of 1,678 numbers, from clerks’ words on papers of 1800–1823; in 1800 the numbers up to 600 are swapped by hundreds. targets/pickering1800/key.tsv."},
   {
    "id": "k-r5258",
    "label": "DECODE R5258 Sforza key 'Cum equite Bilie'",
@@ -2955,6 +2956,7 @@
    "year": 1632,
    "note": "Reconstructed 24 Oct 2020, on the DECODE records."
   },
+  {"id": "k-dutour1603", "label": "Henri IV and du Tour, Scotland, 1602–1603: signs, numbers and words", "kind": "rebuilt here", "by": "Joshua Farrow (warrofua), with Anthropic Claude", "year": 1603, "note": "90 of 91 shapes, 80 from the words written over ff. 81v–82v in 1603. Tomokiyo reconstructed the same cipher earlier from BnF fr. 15972 (cryptiana, henryiv.htm). targets/dutour1603/key_f81v.tsv."},
   {
    "id": "k-lasry-dandini",
    "label": "Lasry's key D3190 (R73)",
@@ -5740,6 +5742,7 @@
    "year": 1559,
    "note": "Consonant signs with a raised digit for the following vowel, a raised ring for doubling, dot null, & = qu; learned by annealing with an Italian five-gram model on the build lines only, frozen, and measured once on held-out lines (M5 0.605 against 0.155 for the best of 200 permuted keys). One value changed after the test (double loop n to f), outside it. Code numbers 22, 24 and 25-27 open."
   },
+  {"id": "k-goske1674", "label": "Cape of Good Hope, 1674: shifting alphabet in numbers 1–72", "kind": "rebuilt here", "by": "Craig Vander Galien, with AI agents", "year": 1674, "note": "24 letters, three numbers each; the capital before a word moves the alphabet. Solved from the numbers alone. targets/goske1674/key.tsv."},
   {
    "id": "k-guarna1447-k3",
    "label": "Guarna to Sforza 1447, homophonic substitution with nulls, decoy words and a small code (key K3, key.tsv)",
@@ -12067,6 +12070,7 @@
    "how": "rebuilt from",
    "note": "alphabet recovered ciphertext-only by Michael Brackx with Claude Code (issue #262, PR #264), the frequent code groups read by context; confirmed by the names Borghese Petrucci (1517) and Giampaolo Baglioni (1520); key partial, text decoded, not read"
   },
+  {"key": "k-we026", "target": "pickering1800", "how": "partial", "note": "50 of 56 cipher words; the numbering of 1800."},
   {
    "key": "k-r5258",
    "target": "bilia1527",
@@ -12449,6 +12453,7 @@
    "how": "partial",
    "note": "23 codes open"
   },
+  {"key": "k-gronovius1807", "target": "gronovius1807", "how": "rebuilt from", "note": "From five deciphered letters of Karlsruhe and Stuttgart, 1807–09; 472 of 563 words."},
   {"key": "k-spaen1808", "target": "spaen1808", "how": "rebuilt from", "note": "From thirteen deciphered Kassel letters and the annex’s own decipherment; 151 of 184 words, 105 of 138 in the letter alone."},
   {
    "key": "k-r725",
@@ -12546,6 +12551,7 @@
    "how": "rebuilt from",
    "note": "letter key annealed in Lasry's frame, confirmed on the clerk's decipherment"
   },
+  {"key": "k-dutour1603", "target": "dutour1603", "how": "rebuilt from", "note": "From ff. 82r–82v of the same letter; 200 of 218 words whole."},
   {
    "key": "k-lasry-dandini",
    "target": "dandini1580r73",
@@ -14130,6 +14136,7 @@
    "how": "rebuilt from",
    "note": "key recovered from the ciphertext alone by annealing on the build lines, frozen and measured once on held-out lines; double loop corrected from n to f after the test"
   },
+  {"key": "k-goske1674", "target": "goske1674", "how": "rebuilt from", "note": "Fixed on words 1–25; 46 of 58 words exact."},
   {
    "key": "k-guarna1447-k3",
    "target": "guarna1447",
@@ -14481,6 +14488,7 @@
    "how": "read unchanged",
    "note": "Applied unchanged (targets/vaudreuil1760/cat1388/dudout/key.tsv) to the 561 groups of ff.115r-v of the despatch of 29 Aug 1760, against the period decipherment: 0.9739 of characters agree, best of 200 shuffled tables 0.2221 (Brice Dudout, protocol hashed first, 23 Nov 2026). The text itself is the clerk's decipherment."
   },
+  {"key": "k-eckert-book9", "target": "eckertno9", "how": "read unchanged", "note": "21 telegrams, 158 of 159 code words."},
   {
    "key": "k-tomokiyo-este",
    "target": "este1585",
@@ -15476,7 +15484,7 @@
    "key": "k-bourdeaux1799",
    "target": "bourdeaux1799",
    "how": "rebuilt from",
-   "note": "table rebuilt from the clear copies of inv. 363 (154 codes) and extended with 355 proposals from Fable; validated barely on L0198, applied to 0224R, which has no clear copy"
+   "note": "table rebuilt from the clear copies of inv. 363 (154 codes) and extended with 355 proposals from Fable; validated barely on L0198, applied to 0224R, whose clear copy was found later in inv. 204A (issue #4110): the 12 values of two letters or more in groups 1-36 all stand in it in order"
   },
   {
    "key": "k-ross1570-f474",
@@ -18617,6 +18625,7 @@
    "source": "s-cyphersolver",
    "key": "k-worcester1527"
   },
+  {"source": "s-cyphersolver", "key": "k-we026"},
   {
    "source": "s-decode",
    "key": "k-r5258"
@@ -18694,6 +18703,7 @@
    "source": "s-lasry",
    "key": "k-lasry-ceva"
   },
+  {"source": "s-cyphersolver", "key": "k-dutour1603"},
   {
    "source": "s-lasry",
    "key": "k-lasry-dandini"
@@ -19438,6 +19448,7 @@
    "source": "s-cyphersolver",
    "key": "k-ariosto1559-k"
   },
+  {"source": "s-cyphersolver", "key": "k-goske1674"},
   {
    "source": "s-cyphersolver",
    "key": "k-guarna1447-k3"
@@ -21369,7 +21380,6 @@
    "target": "duhart1921",
    "note": "Narváez's Argumedo number table does not fit: the Duhart runs are letters, a swap of five letter pairs"
   },
-  {"key": "k-gronovius1807", "target": "gronovius1807", "how": "rebuilt from", "note": "From five deciphered letters of Karlsruhe and Stuttgart, 1807–09; 472 of 563 words."},
   {
    "key": "k-guiana1757",
    "target": "fiedmond1779",

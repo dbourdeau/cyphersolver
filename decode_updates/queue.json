@@ -656,6 +656,10 @@
    "consent": "Brice Dudout agreed on 23 December 2026 (issue #3450) that transcriptions, keys and readings of their own may go to DECODE; no images",
    "hold": "HOLD for the three telegrams of 1906 (2a.1906.3.98, .99, .101): do not send until the contributor agrees (tox5tox5, issue #3445)."
   },
+  "eckertno9": {
+   "skip": "Not a DECODE item: Huntington Library ledgers. HOLD: do not send until the contributor agrees (Joshua Farrow, issues #4096, #4103 and #4104).",
+   "writeup": "https://cyphersolver.com/eckertno9.html"
+  },
   "evora1913": {
    "writeup": "https://cyphersolver.com/evora1913.html",
    "skip": "No DECODE record is named in the notes; the catalogue vetting of 6 Dec 2026 found no matching record in public DECODE searches. HOLD: do not send until the contributor agrees (joaocpst-code, issue #3318)."
@@ -2431,7 +2435,7 @@
     "R929": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Deciphered by George Lasry (key 'TNA SP106-5' and plaintext on this record, 23 Oct 2020); the key, applied to Pettersson's transcription without his plaintext (Sept and Oct 2026), gives 293 of 348 groups, all equal to his text. Open: 17 three-digit name codes, the figures 81-90 between words. Receiver: the letter is written from Paris, where the Queen was, to 'Sir', who sends weekly news of the King's affairs, so the receiver 'Henrietta-Maria ... and Charles I' is doubtful (not changed: the person is not identified). Same key: R928.",
+     "note": "Deciphered by George Lasry (key 'TNA SP106-5' and plaintext on this record, 23 Oct 2020); the key, applied to Pettersson's transcription without his plaintext (Sept and Oct 2026), gives 293 of 348 groups, all equal to his text. Open: the codes 566, 554, 620; the figures 81-90 stand between words. In print as Henry Jermyn to Nicholas (Adolph 2023, p. 36, after Richards 1974, S.P. 106/10 no. 15), so the receiver 'Henrietta-Maria ... and Charles I' looks wrong. Same key: R928.",
      "reading": null,
      "sent": false,
      "reading_not_needed": true
@@ -5043,6 +5047,10 @@
     }
    }
   },
+  "dutour1603": {
+   "skip": "No DECODE record is named; DECODE was not searched. HOLD: do not send until the contributor agrees (Joshua Farrow, issue #3974).",
+   "writeup": "https://cyphersolver.com/dutour1603.html"
+  },
   "dandini1580r73": {
    "writeup": "https://cyphersolver.com/dandini1580r73.html",
    "key": {
@@ -6579,6 +6587,10 @@
      "sent": false
     }
    }
+  },
+  "pickering1800": {
+   "skip": "Not a DECODE item: National Archives film; DECODE was not searched. HOLD: do not send until the contributor agrees (Joshua Farrow, issue #4095).",
+   "writeup": "https://cyphersolver.com/pickering1800.html"
   },
   "percy1559": {
    "writeup": "https://cyphersolver.com/percy1559.html",
@@ -11172,6 +11184,9 @@
     "date": "15 Apr 1542 (DECODE's 1538/1612 is the span of the volume)"
    }
   },
+  "vanhaeften1798": {
+   "skip": "No DECODE record for these letters (R2132 and R2134 are other letters of Van Haeften). HOLD: do not send until the contributors agree (the Vienna letters of 1808: Team CIARA, PR #4100)."
+  },
   "vieuville1587": {
    "writeup": "https://cyphersolver.com/vieuville1587.html",
    "key": {
@@ -14201,6 +14216,9 @@
      "sent": false
     }
    }
+  },
+  "voc1782": {
+   "skip": "The contributor searched DECODE and found no record for these letters; we did not repeat the search. HOLD: do not send until the contributor agrees (Craig Vander Galien, PR #4118)."
   },
   "vanreede1793": {
    "writeup": "https://cyphersolver.com/vanreede1793.html",
@@ -17262,6 +17280,10 @@
   "aragon1676": {
    "skip": "No DECODE record exists for BNE Mss/2043 (Brice Dudout and our searches of 4-5 Nov 2026 found none), so there is no status, language, date or sender field to correct; the page and key are new to the project and nothing is on DECODE to attach a reading or transcription to."
   },
+  "goske1674": {
+   "skip": "No DECODE record was found by the contributor; a National Archives item. HOLD: do not send until the contributor agrees (Craig Vander Galien, PR #4117).",
+   "writeup": "https://cyphersolver.com/goske1674.html"
+  },
   "guarna1447": {
    "skip": "No DECODE record is known for BnF italien 1584 ff. 153-154 or for the Guarna letters of this volume (the profile names none; Daniel's survey of the ital. 1584 copies and lead 1315 list no R-number), so there is no record to correct or attach to; the transcription, the partial key and the reading are in targets/guarna1447/ and should be offered to DECODE if a record is created."
   },
@@ -17293,6 +17315,9 @@
   },
   "casimir1629": {
    "skip": "Not on DECODE: BSB Clm 10382 has no DECODE record; the key, the group list with glosses and the validation are in targets/casimir1629/ and can be offered if a record is created."
+  },
+  "deswart1745": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4127)."
   },
   "dormer1694": {
    "skip": "Not on DECODE: BNE MSS/8387 has no DECODE record; transcriptions, key and readings are in targets/dormer1694/ and can be offered if a record is created."
@@ -17926,6 +17951,9 @@
   "lee1813": {
    "skip": "Not on DECODE: NARA RG 59, Despatches from US Consuls in Bordeaux, microfilm T164 roll 3 frames 0099-0110, has no DECODE record; transcriptions, key and readings are in targets/lee1813/ (Andrew Beling, PR #397)."
   },
+  "karakhan1920no3810": {
+   "skip": "No DECODE record known: Central Military Archive, Warsaw, I.301.8.660, a Polish intercept linked from the Wayback Machine. HOLD: a new DECODE record from this contributed transcription (minimumnz, issue #4049) needs the contributor’s agreement first."
+  },
   "king1797": {
    "skip": "Not on DECODE: NARA RG 59 M30 (King's despatches from London) has no DECODE record (contributor's search, 11 Nov 2026: no King record); key, corpus, test and reading are in targets/king1797/ (Andrew Beling, PR #398)."
   },
@@ -18178,6 +18206,9 @@
      "sent": false
     }
    ]
+  },
+  "griesheim1791": {
+   "skip": "Not a cipher: numbers for show, with the text in invisible ink. No DECODE record known. HOLD: do not send until the contributor agrees (minimumnz, issue #4108)."
   },
   "graham1806": {
    "skip": "No DECODE record known for John Graham to Madison, 12 Nov and [22 Nov] 1806 (Library of Congress, Burr Conspiracy Collection; catalogue 482): the NOTES and profile cite none and a grep of the local DECODE harvest (research/catalogue_harvest/decode) of 23 Nov 2026 for 'John Graham' and 'Burr Conspiracy' finds none; DECODE itself was not searched again. Attempted and open, not read. Owed if a record appears: the corrected metadata (the code is not Weber's WE023, not the Pinckney legation cipher and not Armstrong's code; 12 groups unread and 6 conjectured in the [22 Nov] extract) and the sibling note (Graham's 2 Jan 1806 letter, NARA T260 roll 8, naId 221215877, frames 0006-0012, is in Weber's WE023 and does not share the extract's code). HOLD: targets/graham1806/beling/transcription_2jan1806.txt is Andrew Beling's (ajbeling, pull request #899); it is not sent to DECODE before he agrees."

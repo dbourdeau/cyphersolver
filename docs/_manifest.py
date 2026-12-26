@@ -621,6 +621,11 @@ PAGES = [
          blurb='A letter of the duke of Ferrara to his secretary in clear Italian, with runs of Greek- and Latin-shaped signs under small raised vowel digits. Brice Dudout recovered the key from the signs alone, tested it once on held-out lines (0.605 of letters in Italian words against 0.155 for the best of 200 shuffled keys) and read 357 of 402 cipher words (88.8%). A countess claims arrears of rents; the duke refuses those that fell due during her husband&rsquo;s rebellion.',
          quote='&ldquo;a causa della sua ribellione non s&rsquo;ha da haver nulla&rdquo;',
          rights='Biblioteca Estense Universitaria, Modena (CC BY-NC-SA, via the Estense Digital Library)'),
+    dict(slug='pickering1800', footer_date='December 2026', label='Pickering to Ellsworth 1800', year='January 1800', y=1800.02, place='Philadelphia &rarr; France', st='partial', stt='key from outside &middot; partial',
+         title='Timothy Pickering to Oliver Ellsworth, January 1800',
+         blurb='The House passed its answer to the President&rsquo;s speech without opposition. In code, the Secretary of State tells an envoy to France what lay behind it. The contents were known from his own copy; the coded original is now read with a rebuilt key, 50 of 56 words. Contributed by Joshua Farrow.',
+         quote='It was not what either side of the house wished for',
+         rights='National Archives and Records Administration, RG 59, microfilm M34 roll 9, frame 0053; transcription, key and reading by Joshua Farrow (issue #4095, CC BY 4.0)'),
     dict(slug='percy1559', label='Percy to Cecil 1559', year='1559', y=1559.55, place='Norham &rarr; Cecil', st='stuck', stt='too short, no key',
          title='Sir Henry Percy to Cecil, Norham 1559',
          blurb='Four short passages in pigpen-like box symbols, known only from an eighteenth-century tracing (BL Add MS 4136 f. 172, DECODE R9256); not solved. The 63 signs were tried ciphertext-only and with name cribs from the calendars. Cecil&rsquo;s contemporary decipherment is on the original at TNA, which is not online.',
@@ -1637,7 +1642,7 @@ PAGES = [
          rights='The National Archives, Kew, via DECODE R924'),
     dict(slug='sp106r929', label='Paris to &ldquo;Sir&rdquo;, 26 Jan 1646', year='1646', y=1646.07, place='Paris &rarr; &ldquo;Sir&rdquo;', st='solved', stt='known key',
          title='Henrietta Maria&rsquo;s household to &ldquo;Sir&rdquo;, Paris, 26 January 1646',
-         blurb='A one-page cipher letter from the queen&rsquo;s circle at Paris (TNA SP 106/10 f. 247, DECODE R929) on the King&rsquo;s desperate affairs and the Prince&rsquo;s marriage, in the key of the King&rsquo;s own letters to the Queen. George Lasry&rsquo;s reconstructed key (SP106-5), applied here to the transcription, gives 293 of 348 groups a value, all equal to his decipherment.',
+         blurb='A one-page cipher letter from the queen&rsquo;s circle at Paris (TNA SP 106/10 f. 247, DECODE R929) on the King&rsquo;s desperate affairs and the Prince&rsquo;s marriage, in the key of the King&rsquo;s own letters to the Queen. George Lasry&rsquo;s reconstructed key (SP106-5), applied here to the transcription, gives 293 of 348 groups a value, all equal to his decipherment. It is in print (Adolph 2023, after Richards 1974) as Henry Jermyn to Nicholas.',
          quote='&ldquo;how bad so ever it be I hope it is not so desperate as not to be able to subsist&rdquo;',
          rights='The National Archives, Kew, via DECODE R929'),
     dict(slug='rupert', label='Rupert and Digby-coach ciphers 1645&ndash;46', year='1645&ndash;46', y=1645.8, place='Worcester &rarr; Prince Rupert; intercepts to the King', st='partial', stt='read in part',
@@ -2514,6 +2519,11 @@ PAGES = [
          blurb='Two Milanese envoys wrote to Sforza in one cipher (key DECODE R1857) during the conclave of 1447: Barbavara from Rome on the death of Eugenius IV, King Alfonso&rsquo;s 94,000 ducats and the election of Nicholas V, Pusterla from Ferrara on money that never came. Every letter in BnF italien 1584 has a later clear copy or a decipherment of the time beside it. The copies are transcribed and translated here, and the code signs their copyist left blank are filled from the key: the Duca di Ferrara, the Venetians, &lsquo;qui&rsquo;.',
          quote='&ldquo;li preti sono homini da bastonate, non da pregare&rdquo;',
          rights='Images: Biblioth&egrave;que nationale de France (Gallica)'),
+    dict(slug='goske1674', footer_date='December 2026', label='Goske at the Cape 1674', year='June 1674', y=1674.42, place='Cape of Good Hope &rarr; the Dutch Republic', st='partial', stt='key recovered from the ciphertext alone &middot; partial',
+         title='Isbrand Goske at the Cape to the Heren XVII, June 1674',
+         blurb='How could a ship tell from the open sea that the Cape was safe? Look for the flagstaff on Lion&rsquo;s Head, says the governor, in a cipher that he kept from his own council. The key was recovered from the numbers alone: 46 of 58 cipher words. Contributed by Craig Vander Galien.',
+         quote='That so long as the flagstaff is seen set up on Lion’s Head, with or without a flag',
+         rights='Nationaal Archief, The Hague, 1.04.02 (VOC), inv. 4010 (public domain); transcription, key and reading by Craig Vander Galien (PR #4117)'),
     dict(slug='guarna1447', label='Guarna to Sforza, 21 May 1447', year='1447', y=1447.39, place='Milan &rarr; Francesco Sforza', st='partial', stt='key from adjacent plaintext &middot; partial',
          title='Nicol&ograve; Guarna to Francesco Sforza, Milan, 21 May 1447',
          blurb='Sforza&rsquo;s envoy at Milan reports an audience with Duke Filippo Maria Visconti: the state in danger, the plague, nine thousand ducats and no more money for a long while, and the Duke&rsquo;s fervent wish that Sforza come at once. Brice Dudout rebuilt the key from another Guarna letter and its late clear copy and read 616 of about 852 cipher words (72.3%, the unread stretches estimated); the key is partial by our protocol, there is no fresh held-out block, and the end of the letter was already in clear on f. 156.',
@@ -3085,6 +3095,11 @@ PAGES = [
          blurb='The cipher enclosure of a letter from the papal Secretariat to the nuncio in France about Henri III&rsquo;s visits to a nun (DECODE R72), with its contemporary decipherment below the figures. It uses the nomenclator of George Lasry&rsquo;s key for a later enclosure, R73, with different letter values, which were rebuilt with a solver and agree with that decipherment: 495 of 509 groups have a value.',
          quote='&ldquo;La voce et l&rsquo;opinione della pratica del Re Chr.mo con la monaca&rdquo;',
          rights='Archivio Apostolico Vaticano, via DECODE R72'),
+    dict(slug='dutour1603', footer_date='December 2026', label='Henri IV to du Tour 1603', year='April 1603', y=1603.28, place='Monglat &rarr; Edinburgh', st='partial', stt='key from adjacent plaintext &middot; partial',
+         title='Henri IV to the baron du Tour in Scotland, April 1603',
+         blurb='Eleven days after the death of Elizabeth I, the King of France asks his ambassador in cipher whether James still wants his son to marry the daughter of France, and to risk nothing. The next pages of the letter gave the key: 200 of 218 cipher words. Contributed by Joshua Farrow.',
+         quote='To find out whether he still desires it, as he showed you when you spoke to him of it',
+         rights='Biblioth&egrave;que nationale de France, fran&ccedil;ais 20651, via Gallica; transcription, key and reading by Joshua Farrow (issue #3974, CC BY 4.0)'),
     dict(slug='dandini1580r73', label='Como to Dandini, August 1580', year='1580', y=1580.6, place='Rome &rarr; Paris', st='partial', stt='read in part',
          title='The Cardinal of Como to Dandini, 8 August 1580',
          blurb='A second cipher enclosure to the nuncio in France (DECODE R73), on a princely marriage and again on Henri III and the nun. George Lasry recovered its key and decrypted it in 2020; 1,040 of its 1,082 groups have a value in his file. The record&rsquo;s attachments date it to Como&rsquo;s letter of 8 August 1580 and hold a contemporary clear copy of its second half, which agrees with Lasry&rsquo;s text.',
@@ -3973,6 +3988,11 @@ PAGES = [
          blurb='F&eacute;lix D&iacute;az has taken Veracruz &ldquo;without slightest war firing&rdquo;, and six months later bankers prepare a new loan. Two cables to the circle of Jos&eacute; Yves Limantour in Paris, deciphered through decodes of the time in the same folders: 67 of 67 code words. Contributed by Vincent Johansson.',
          quote='&ldquo;it is certain Veracruz entirely in the hands neveu without slightest war firing&rdquo;',
          rights='Text only: the CEHM-Carso images (CDLIV.2a.1910.27.145, 27.150, 18.104 and 18.107, visor.cehm.org.mx) are linked, not reproduced; transcriptions and list of code words by Vincent Johansson (OrjanLax345), MIT License (issue #3110)'),
+    dict(slug='eckertno9', footer_date='December 2026', label='War Department Book No. 9', year='1863&ndash;64', y=1863.75, place='Washington, Fort Monroe &rarr; Baltimore, New York and elsewhere', st='solved', stt='known key applied',
+         title='War Department telegrams in Cipher Book No. 9, 1863&ndash;64',
+         blurb='Orders to arrest, a school near Baltimore to be closed, a spy paid by the profit on tobacco: twenty-one Union telegrams that left nine words in ten in clear. Deciphered with the War Department&rsquo;s printed code book, 158 of 159 code words. Ten of them also survive in clear. Contributed by Joshua Farrow.',
+         quote='Such passage must be prevented in the future',
+         rights='Text only: the ledger pages (Huntington Library, San Marino, Thomas T. Eckert Papers, mssEC 04, 16 and 17) are linked, not reproduced; ledger text by the volunteers of Decoding the Civil War; readings by Joshua Farrow with Claude (issues #4096, #4103 and #4104, CC BY 4.0)'),
     dict(slug='evora1913', footer_date='December 2026', label='Civil governors to the Interior Minister 1913', year='24 February to 5 April 1913', y=1913.2, place='&Eacute;vora, Beja, Santar&eacute;m &rarr; Lisbon', st='partial', stt='external key matched, partial',
          title='Twelve code telegrams to the Portuguese Minister of the Interior, 1913',
          blurb='Twelve telegrams from the civil governors of &Eacute;vora, Beja and Santar&eacute;m to Rodrigo Jos&eacute; Rodrigues, on syndicalist propaganda, arrests and a rural congress. The code is a printed Portuguese book of 1890 with one rule for the pages, found by joaocpst-code. 226 of 230 groups; ten telegrams are complete. The transcription was not compared with the forms.',
@@ -5099,7 +5119,7 @@ PAGES = [
          rights='Letter: Nationaal Archief, The Hague, 2.01.27.02 inv. 209; key by Brice Dudout'),
     dict(slug='bourdeaux1799', label='Bourdeaux 1799-1800', year='1799&ndash;1800', y=1800.5, place='Berlin &rarr; The Hague', st='stuck', stt='key in part, decoded, not read',
          title='Bourdeaux to Van der Goes, Berlin 1799&ndash;1800',
-         blurb='Cipher letters of the Batavian charg&eacute; d&rsquo;affaires at Berlin, each with its clear copy bound beside it. Brice Dudout, with Claude agents and Fable, rebuilt a 509-code table from about 19 aligned pairs and tested it four times in advance: three tests failed and the fourth passed barely (0.857, one short letter). A table extended with seven more pairs passed one more test, again barely (0.875 on 40 words), and then missed the bar by one word on the end of N&deg; 27 (0.848). Run on the one letter with no clear copy, the 509-code key decodes a notice about lemon-juice writing and then only scraps: about 22% of the words are sure, so it is decoded, not read.',
+         blurb='Cipher letters of the Batavian charg&eacute; d&rsquo;affaires at Berlin, each with its clear copy bound beside it. Brice Dudout, with Claude agents and Fable, rebuilt a 509-code table from about 19 aligned pairs and tested it four times in advance: three tests failed and the fourth passed barely (0.857, one short letter). A table extended with seven more pairs passed one more test, again barely (0.875 on 40 words), and then missed the bar by one word on the end of N&deg; 27 (0.848). Run on the confidential letter of 1 July 1800, the 509-code key gives about 22% of the words. The full text is known from the code clerk&rsquo;s clear copy, which minimumnz found in another volume: the inner pages are written in lemon juice, and the numbers after the notice have no value.',
          quote='&hellip; twee binnenzyden zyn met citroen geschreven &hellip;',
          rights='Letters: Nationaal Archief, The Hague, 2.01.08 inv. 363 (no image shown); key and tests by Brice Dudout'),
     dict(slug='r1944', label='Bourdeaux 1801', year='1801', y=1801.1, place='Berlin &rarr; The Hague', st='found', stt='clear copy found',
@@ -7119,6 +7139,7 @@ IMAGES['ottobon'] = ('ottobon_lead.jpg', 'f. 35r: the ducal protocol in clear La
 IMAGES['hesse1672'] = ('hesse1672_lead.jpg', 'The two letter-cipher passages on f. 4r, with the second hand&rsquo;s glosses above them and in the margin', 'Hessisches Staatsarchiv Marburg, HStAM 4 f D&auml;nemark Nr. 125 f. 4r, via HCPortal record 494')
 IMAGES['hesse1824'] = ('hesse1824_lead.jpg', 'The heading &ldquo;Snell an A?ud&rdquo; and the six cipher lines; the digits 4, 1 and 3 are cipher signs', 'Hessisches Staatsarchiv Marburg, HStAM 9 a Nr. 259 f. 249, via HCPortal record 513')
 IMAGES['r2234'] = ('r2234_lead.jpg', 'The head of the letter: section capital D, the date in clear, then one line per alphabet', 'Koninklijk Huisarchief, The Hague, via DECODE R2234')
+IMAGES['pickering1800'] = ('pickering1800_f0053.jpg', 'The start of the letter, with numbers between words in clear', 'National Archives and Records Administration, RG 59, microfilm M34 roll 9, frame 0053')
 IMAGES['marburg1635'] = ('marburg1635_lead.jpg', 'The cipher lines with the contemporary gloss over the first four', 'Hessisches Staatsarchiv Marburg, via DECODE R4500')
 IMAGES['hesse1634'] = ('hesse1634_lead.jpg', 'The opening of Text I, image 0003: es ist eine Conjunction, with the clerk&rsquo;s letters under the figures and Conjunction under 246', 'Hessisches Staatsarchiv Marburg, Best. 4 d Nr. 1218, image 0003, via Arcinsys Hessen')
 IMAGES['mountflorence1801'] = ('mountflorence1801_lead.jpg', 'The letter of 18 March 1801: the coded paragraph, then clear news of prize cases and Malaga', 'National Archives (NARA), RG 59, Despatches from US Consuls in Paris, microfilm T1 roll 1, frame 0097, via the National Archives Catalog')
@@ -7158,6 +7179,7 @@ IMAGES['dole1636'] = None
 IMAGES['coloma1622'] = ('coloma1622_snip.jpg', 'F.1v, lines 1-7: the cipher body, numbers, underlined code words and ligatures', 'Biblioteca Nacional de Espa&ntilde;a, RES/227/122, f.1v ll. 1-7 (viewer image 6), via BNE Digital, CC BY 4.0')
 IMAGES['carlos1924'] = None
 IMAGES['guarna1447'] = ('guarna1447_cipher.jpg', 'F. 153r, top: the clear opening of the letter, then runs of cipher signs written between clear words', 'Biblioth&egrave;que nationale de France, italien 1584 f. 153r (detail), via Gallica (openapi.bnf.fr IIIF, view 146)')
+IMAGES['goske1674'] = ('goske1674_scan1046.jpg', 'The first six lines of the cipher: a capital letter, then numbers, for each word', 'Nationaal Archief, The Hague, 1.04.02 (VOC), inv. 4010, scan 1046, fol. 900r (public domain)')
 IMAGES['ariosto1559'] = ('ariosto1559_cipher.jpg', 'C. 39r, lines 4-7: clear Italian words and runs of signs with raised vowel digits', 'Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera E, Este (d&rsquo;), Ercole II d&rsquo;Este, cc. 39-41, c. 39r (detail), via the Estense Digital Library (IIIF), CC BY-NC-SA')
 IMAGES['isbrants1665'] = ('isbrants1665_24june.jpg', 'Isbrants to De Witt, 14/24 June 1665: the passage on the Chancellor', 'Nationaal Archief, The Hague, 3.01.17 (Johan de Witt), inv. 2029, scan 5 (CC0)')
 IMAGES['geleen1633'] = ('geleen1633_lead.jpg', 'Fol. 184r: two-digit cipher numbers run together between clear German words', 'Bayerische Staatsbibliothek, Clm 10406 no. 206, fol. 184r (view 653), via MDZ, Public Domain Mark 1.0')
@@ -7270,6 +7292,7 @@ IMAGES['dubellay1528'] = ('dubellay1528_lead.jpg', 'fr. 3077 p. 146: clear Frenc
 IMAGES['brulart1615'] = ('brulart1615_lead.jpg', 'R2785: clear French with cipher runs, and the decipherment written above them (&ldquo;Marini&rdquo;, &ldquo;retirer a Gennes&rdquo;, &ldquo;domestiques&rdquo;)', 'Biblioth&egrave;que nationale de France, fr. 18043 (f. 83&ndash;84), DECODE R2785 image 1')
 IMAGES['morosini1589'] = ('morosini1589_lead.jpg', 'Francia 22 image 499v (DECODE R53): the clear passage on the legate&rsquo;s leave and the first lines of figures in the second key', 'Archivio Apostolico Vaticano, Segreteria di Stato, Francia 22 image 499v, via DECODE R53')
 IMAGES['dandini1580r73'] = ('dandini1580r73_lead.jpg', 'f. 90r, the first lines: 9 200 28 50 46 16 92 144 266 822 &hellip; (non lauda M.S. che V.S. &hellip;), the section deciphered in clear on f. 91', 'Archivio Apostolico Vaticano, Segreteria di Stato, Francia 283C f. 90r, via DECODE R73')
+IMAGES['dutour1603'] = ('dutour1603_f81v.jpg', 'Lines 12 to 16 of f. 81v: cipher with a few words in clear, and some letters written over the signs in 1603', 'Biblioth&egrave;que nationale de France, fran&ccedil;ais 20651, f. 81v, via Gallica')
 IMAGES['langeac1529'] = ('langeac1529_f21r.jpg', 'BnF fr. 3083 f. 21r: the clear news from the Abruzzi, then the eleven cipher lines opening MONSEIGNEVR DE SAINCT POL', 'Biblioth&egrave;que nationale de France, fr. 3083 f. 21r, via Gallica btv1b90601328 view 36')
 IMAGES['gramont1530'] = ('gramont1530_f17r.jpg', 'BnF fr. 3071 f. 17r: the clear line ending with Francisque, then the cipher', 'Biblioth&egrave;que nationale de France, fr. 3071 f. 17r, via Gallica btv1b9060315f view 30')
 IMAGES['r4248'] = ('r4248_f85v_lines.jpg', 'F. 85: cipher runs with the clear links et partant and fumee et vent between them', 'Biblioth&egrave;que nationale de France, fr. 3053 f. 85, via DECODE R4248 (image 3)')
@@ -8111,6 +8134,7 @@ IMAGES['egli1605'] = ('egli1605_f33v.jpg', 'F. 33v, the last lines, with three w
 IMAGES['figaro1893rmay'] = None
 IMAGES['follett1928'] = None
 IMAGES['evora1913'] = None
+IMAGES['eckertno9'] = None
 IMAGES['coron1685'] = None
 IMAGES['lichtenthal77'] = None
 IMAGES['cgm734'] = None
