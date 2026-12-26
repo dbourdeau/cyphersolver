@@ -445,6 +445,38 @@
     "image_quality": "good",
     "notes": "Transcribed by the contributor (Andrew Beling, with AI agents, 22 Dec 2026). Read by one agent, then read whole by a second before it opened the first reading: one difference in 36 groups (251 or 257), settled as 251 on the enlarged image."
    }
+  },
+  {
+   "id": "smith_17990618",
+   "read": "read in part",
+   "shelfmark": "NARA RG 59, Despatches from US Ministers to Portugal, M43 roll 4 frames 0182-0184",
+   "date": "18 June 1799",
+   "year": 1799,
+   "country": "United States",
+   "route": "Lisbon -> Philadelphia",
+   "places": {
+    "from": "Lisbon",
+    "to": "Philadelphia"
+   },
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 83,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ct/smith_17990618.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA M43 roll 4 frames 0182-0184",
+    "image_quality": "good",
+    "notes": "Transcribed by the contributor (warrofua, with Anthropic Claude, issue #4038); the author reports two copies, 81 of 83 alike. Frames 0183 and 0184 compared in the review."
+   }
   }
  ],
  "system": {
@@ -769,6 +801,12 @@
    "kind": "verification",
    "what": "Review round 22 (PR #3046, AI agent review): share() recounted (1,750 of 1,823 words, 73 holes), 162 changed places reproduced, key v5 unchanged (sha256), SHA256SUMS.txt all OK; the four passages of 1808-09 followed group by group in the decryption files. The preliminary author's reviews of the six Lear texts replaced by the reviewer's grades. NARA images not opened; Founders Online did not answer.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Issue #4038 (warrofua): Smith, Lisbon, 18 June 1799, added; 40 of 48 cipher words whole, counted by script; two of three frames compared.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -782,7 +820,7 @@
   "class": "already solved",
   "key": "partial",
   "fraction_read_method": "measured",
-  "fraction_read_source": "The seven reading files (texts/*_reading.txt), counted with research/reading_audit/v10_relabel.py share(): 1,384 words read and 51 holes or doubtful words, 1,384 of 1,435. For the 28 Aug 1793 passage alone, reading_pinckney_17930828.tsv: 58 groups, 56 with a reading (39 attested in another letter of the code, 17 the editors' only), 2 open. Since 14 Nov 2026 also texts/lear_18071108_reading.txt and texts/lear_18071231_reading.txt: 169 words, 48 holes; nine files 1,553 of 1,652. Recounted 3 Dec 2026 with the same share() after the issue #1138 local values (local_values_1138.tsv): the two Lear files 20 of 24 and 161 of 194 (181 words, 37 holes); nine files 1,565 of 1,653 (0.947). Recounted 22 Dec 2026 with the same share() after the values of beling/round_2026-12-22_lear1808/: 31 Dec 1807 173 of 191 (0.906), Eaton 1801 245 of 250, the four passages of 1808-09 172 of 172; thirteen files 1,750 of 1,823 (0.960).",
+  "fraction_read_source": "The seven reading files (texts/*_reading.txt), counted with research/reading_audit/v10_relabel.py share(): 1,384 words read and 51 holes or doubtful words, 1,384 of 1,435. For the 28 Aug 1793 passage alone, reading_pinckney_17930828.tsv: 58 groups, 56 with a reading (39 attested in another letter of the code, 17 the editors' only), 2 open. Since 14 Nov 2026 also texts/lear_18071108_reading.txt and texts/lear_18071231_reading.txt: 169 words, 48 holes; nine files 1,553 of 1,652. Recounted 3 Dec 2026 with the same share() after the issue #1138 local values (local_values_1138.tsv): the two Lear files 20 of 24 and 161 of 194 (181 words, 37 holes); nine files 1,565 of 1,653 (0.947). Recounted 22 Dec 2026 with the same share() after the values of beling/round_2026-12-22_lear1808/: 31 Dec 1807 173 of 191 (0.906), Eaton 1801 245 of 250, the four passages of 1808-09 172 of 172; thirteen files 1,750 of 1,823 (0.960). 26 Dec 2026: Smith, 18 June 1799, added (40 of 48 words); fourteen texts 1,790 of 1,871 (0.957).",
   "fraction_read": 0.96,
   "codes_open": {
    "open": 2,
@@ -890,6 +928,13 @@
     "role": "key corrected",
     "note": "58 rows of values for Code No. 16, new or corrected (among them 1544 rs, 1155 co, 855 who, 640 iu), from Lear's four passages of 1808-09 and the target's own glosses; four coded passages added; 31 Dec 1807 from 0.830 to 0.906 (beling/round_2026-12-22_lear1808/)",
     "date": "2026-12-22"
+   },
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: Smith's despatch No. 22 found, transcribed and decoded; 82 values from a clerk's words in two other letters of Smith; corrections to five key values.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4038"
    }
   ],
   "gaps": [
@@ -927,6 +972,11 @@
     "item": "Lear 8 Nov 1807: groups 594, 511, 1356, 34",
     "blocker": "no-key-material",
     "detail": "no other occurrence of the four numbers in any text held here; the key sheet is unprinted"
+   },
+   {
+    "item": "smith_17990618: 8 words",
+    "blocker": "open-codes",
+    "detail": "91 has no value; 1326, 991, 783, 661 from the sense; 641, 373, 1350 with one figure off or blotted."
    }
   ],
   "notes": "The 28 Aug 1793 passage was read before by the Jefferson Papers editors, and the six later letters by the clerks of the time. Added by the project: 447 for the printed 497; the 1793 groups checked against Taylor's decodings (30 of 58 attested); a full transcription of Pinckney's 15 coded frames on M30 roll 2. Added by Andrew Beling, with AI agents (PR #399, beling/): Code No. 16 identified as Weber's '663' code and found in six further letters (Pinckney 1795, Eaton 1801-02, Lear 1813), transcribed with their contemporary decipherments; a key of 537 graded groups (v4, the key behind the texts; v5 of the follow-up, PR #413, has 549 and changes 1366, 631 and 598 and drops 640; 598 and 640 carry conflicting values across key.tsv, v4 and v5, NOTES integration check of 12 Nov 2026); tests with a key frozen beforehand (Pinckney 1795 0.886 pass, Eaton 1801 0.80 below the 0.85 bar, Eaton 22 Oct 1802 0.898 on a repeated passage; a fourth, declared on Pinckney's frame 0178 of 25 Nov 1793, failed at 0.724 against the 0.85 bar: the printed text used as truth lacks the last paragraph of the clerk's Explication, and the 0.948 against the full Explication is post hoc); nine regrades in the 28 Aug 1793 passage (H 30 to 39). Pinckney's frames on M30 roll 2 without a contemporary decoding (1,982 groups) are decoded with that key in beling/decodes/, 81% of groups covered: decoded, not read, and not listed in texts. Until 11 Nov 2026 this was part of the record legation1788, which keeps Short's Code No. 10 and Carmichael's Code No. 13, different codes. Added 14 Nov 2026 by Andrew Beling, with AI agents (beling/round_2026-11-14_lear1807/): Tobias Lear's coded passages to Madison of 8 Nov and 31 Dec 1807 (281 groups, two copies each on M23 rolls 9 and 10), printed by the Madison Papers' Early Access as bare numbers, read with key v5 unaltered (222 of 281 groups); read in part (0.79, 0.78; 0.83 and 0.83 since the issue #1138 local values of 3 Dec 2026); the postscript agrees with the pencil decipherment of the time. Added 22 Dec 2026 by Andrew Beling, with AI agents (beling/round_2026-12-22_lear1808/): Lear's coded passages of 9 March, 26 May and 12 August 1808 and 12 March 1809 (223 groups), three of them deciphered at the time and two printed in clear by the Madison Papers editors, so not new decipherments; values and corrections from them raise 31 Dec 1807 from 0.830 to 0.906.",
@@ -1152,6 +1202,27 @@
      "by": "PR review of #3046 (AI agent, for the maintainers); not a person",
      "date": "2026-12-22",
      "note": "Coherent English, followed group by group in the decryption file. The values beyond key v5 come from the decipherment of the time or the printed text. Image and print not opened in this review."
+    }
+   },
+   {
+    "doc": "smith_17990618",
+    "label": "William Loughton Smith to Timothy Pickering, Lisbon, No. 22, 18 June 1799, the coded passages (Code No. 16)",
+    "transcription": "ct/smith_17990618.txt",
+    "decryption": "texts/smith_17990618_decryption.txt",
+    "reading": "texts/smith_17990618_reading.txt",
+    "summary": "Smith reports that Portugal is about to treat with the Ottoman Porte, and how he answered when the Portuguese minister asked whether American policy ruled out alliances.",
+    "language": "en",
+    "read_share": 0.833,
+    "cipher_words": 48,
+    "holes": 8,
+    "state": "read in part",
+    "note": "Holes: one open number, four values from the sense only, three numbers with a figure off or blotted.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4038 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected English that joins the clear text of the letter. Two frames compared with the numbers."
     }
    }
   ],

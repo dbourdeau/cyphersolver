@@ -1,0 +1,397 @@
+# Key. switch, letter: numbers 1-150 without a mark. The last switch number moves the base letter on by its shift (25-letter alphabet, i = j; u and v are two letters).
+# word: entries of the period code book made for Van der Meer in 1723, Nationaal Archief 1.10.29 inv. 1219; only the numbers used in the four texts. basis = the scan where it was noted.
+# basis of letters: 1734 = from the resolution of 21 October 1734 and its clear copy (text B), frozen before text A was decoded; 1734 (second pass) = same source, from words that the first pass left out;
+# 1726 = settled in the letter of 1726 (text C) by its words and frozen before text D was decoded; 1725 = settled in the letter of 1725 (text D);
+# 1729 = settled first in the letter of 1729 (text A) by the sense, see NOTES.md; row of shifts = the switch number was not met in 1734, its shift is the one left in the unbroken row 0 to 24.
+# Marks: ^ caret, v small v, : two dots, - line, d and y two small signs, ~ small wave, all above the number; / stroke through the first figure, | the second, \ the third.
+number	kind	value	basis
+1	letter	n	1734
+2	letter	p	1734
+3	letter	r	1734
+4	letter	t	1734
+5	letter	w	1734
+6	letter	z	1734
+7	letter	a	1734
+8	letter	d	1734
+9	letter	h	1734
+10	letter	m	1726
+11	switch	shift 0	1734
+12	switch	shift 1	1734
+13	switch	shift 2	1734
+14	switch	shift 3	row of shifts
+15	switch	shift 4	1734
+16	letter	o	1734
+17	letter	q	1734
+18	letter	s	1734
+19	letter	x	1734
+20	letter	b	1729
+21	letter	g	1734
+22	letter	l	1734
+23	letter	v	1734
+24	letter	y	1734
+25	letter	f	1734
+26	letter	k	1734
+27	letter	u	1726
+28	letter	c	1726
+29	letter	e	1734
+30	letter	i	1734
+31	switch	shift 5	1734
+32	switch	shift 6	row of shifts
+33	switch	shift 7	1734
+34	switch	shift 8	row of shifts
+35	switch	shift 9	row of shifts
+36	letter	a	1734
+37	letter	c	1734
+38	letter	e	1734
+39	letter	g	1734 (second pass)
+40	letter	i	1734
+41	letter	m	1734 (second pass)
+42	letter	p	1734
+43	letter	s	1726
+44	letter	v	1734
+45	letter	z	1729
+46	letter	b	1734
+47	letter	d	1734
+48	letter	f	1734
+49	letter	l	1729
+50	letter	o	1734
+51	letter	t	1734
+52	letter	w	1734
+53	letter	h	1726
+54	letter	k	1725
+55	letter	n	1734
+56	letter	r	1726
+57	letter	u	1734
+58	letter	y	1726
+59	letter	q	1726
+60	letter	x	1734
+61	switch	shift 10	1734
+62	switch	shift 11	1734
+63	switch	shift 12	row of shifts
+64	switch	shift 13	row of shifts
+65	switch	shift 14	row of shifts
+66	switch	shift 15	1734
+67	letter	d	1725
+68	letter	f	1734 (second pass)
+69	letter	h	1726
+70	letter	k	1734
+71	letter	n	1734
+72	letter	q	1734
+73	letter	t	1734
+74	letter	x	1734
+75	letter	a	1734
+76	letter	e	1734
+77	letter	g	1734
+78	letter	i	1734
+79	letter	m	1734
+80	letter	p	1734
+81	letter	s	1734
+82	letter	w	1734
+83	letter	z	1726
+84	letter	b	1734
+85	letter	l	1734
+86	letter	r	1734
+87	letter	v	1734
+88	letter	y	1726
+89	letter	c	1726
+90	letter	o	1729
+91	letter	u	1734
+92	switch	shift 16	1734
+93	switch	shift 17	1734
+94	switch	shift 18	row of shifts
+95	switch	shift 19	row of shifts
+98	letter	g	1726
+99	letter	k	1729
+100	letter	m	1729
+102	letter	q	1729
+103	letter	s	1734
+104	letter	w	1725
+105	letter	z	1726
+107	letter	f	1729
+108	letter	i	1734 (second pass)
+109	letter	n	1734
+110	letter	r	1729
+111	letter	v	1734
+112	letter	y	1729
+113	letter	c	1726
+115	letter	l	1726
+116	letter	p	1734
+117	letter	t	1734
+118	letter	u	1734
+119	letter	x	1734
+120	letter	e	1726
+121	switch	shift 20	row of shifts
+122	switch	shift 21	1734
+123	switch	shift 22	row of shifts
+124	switch	shift 23	row of shifts
+125	switch	shift 24	row of shifts
+126	letter	s	1734
+127	letter	u	1726
+129	letter	y	1729
+130	letter	c	1729
+131	letter	f	1729
+132	letter	k	1726
+133	letter	n	1734
+135	letter	t	1726
+136	letter	v	1734
+137	letter	x	1726
+138	letter	z	1726
+140	letter	e	1734 (second pass)
+143	letter	r	1726
+144	letter	b	1729
+146	letter	l	1729
+150	letter	p	1729
+214	word	accommodement	inv. 1219
+224	word	accrochement	inv. 1219 scan 6
+280	word	geadverteert	inv. 1219 scan 6
+285	word	aen	inv. 1219
+287	word	aen	inv. 1219
+290	word	aen den	inv. 1219
+291	word	aen den	inv. 1219 scan 6
+295	word	aen het	inv. 1219
+299	word	aengeboden	inv. 1219
+575	word	agter	inv. 1219
+580	word	al	inv. 1219
+596	word	alhier	inv. 1219 scan 7
+627	word	Alliantie	inv. 1219 scan 8
+670	word	andere	inv. 1219
+676	word	anders	inv. 1219
+685	word	antwoorden	inv. 1219 scan 8
+734	word	articul	inv. 1219 scan 8
+735	word	articulen	inv. 1219 scan 8
+948	word	beleefdelijck	inv. 1219 scan 9
+969	word	believen	inv. 1219
+^4	word	ben	inv. 1219 scan 9
+^25	word	bequaem	inv. 1219
+^144	word	best	inv. 1219 scan 9
+^292	word	blijcken	inv. 1219
+^296	word	blijven	inv. 1219
+^394	word	brieven	inv. 1219 scan 10
+^482	word	gecanonneert	inv. 1219 scan 11
+^553	word	Christen	inv. 1219
+^554	word	Christenheyd	inv. 1219
+^662	word	concerneren	inv. 1219 scan 11
+^695	word	geconfirmeert	inv. 1219 scan 11
+^716	word	Coning	inv. 1219 scan 11
+^794	word	continueren	inv. 1219
+^814	word	contribuabel	inv. 1219
+^846	word	correspondentie	inv. 1219 scan 12
+^887	word	daer bij	inv. 1219
+^892	word	daer in	inv. 1219
+^900	word	daer toe	inv. 1219 scan 12
+^917	word	dat	inv. 1219 scan 12
+^918	word	dat	inv. 1219 scan 12
+^921	word	dat de	inv. 1219
+^926	word	de	inv. 1219 scan 12
+^927	word	de	inv. 1219 scan 12
+^928	word	de	inv. 1219
+^934	word	den	inv. 1219
+^957	word	declineren	inv. 1219 scan 12
+v71	word	deselve	inv. 1219
+v80	word	desselfs	inv. 1219
+v132	word	die	inv. 1219 scan 13
+v142	word	dieswegen	inv. 1219 scan 13
+v171	word	dirigeren	inv. 1219 scan 13
+v191	word	discours	inv. 1219
+v229	word	doch	inv. 1219
+v234	word	doen	inv. 1219
+v267	word	door dien	inv. 1219 scan 13
+v295	word	dreygen	inv. 1219
+v356	word	een	inv. 1219
+v357	word	een	inv. 1219
+v358	word	een	inv. 1219
+v360	word	eene	inv. 1219
+v361	word	eenig	inv. 1219 scan 14
+v362	word	eenige	inv. 1219 scan 14
+v411	word	effect	inv. 1219 scan 14
+v434	word	eijnde	inv. 1219
+v471	word	geëmporteert	inv. 1219 scan 14
+v476	word	en	inv. 1219 scan 14
+v477	word	en	inv. 1219 scan 14
+v478	word	en	inv. 1219 scan 14
+v479	word	en	inv. 1219
+v481	word	ende	inv. 1219 scan 14
+v482	word	ende	inv. 1219
+v484	word	ende	inv. 1219 scan 14
+v490	word	engagement	inv. 1219 scan 14
+v586	word	Excellentie	inv. 1219 scan 14
+v840	word	gebruijcken	inv. 1219 scan 15
+v842	word	gebruijck	inv. 1219
+v858	word	geen	inv. 1219 scan 15
+v859	word	geen	inv. 1219
+v929	word	genegen	inv. 1219
+v930	word	genegentheid	inv. 1219
+:2	word	geven	inv. 1219 scan 16
+:3	word	gegeven	inv. 1219 scan 16
+:74	word	goed	inv. 1219 scan 16
+:85	word	goedvinden	inv. 1219 scan 16
+:135	word	grond	inv. 1219 scan 16
+:178	word	haer	inv. 1219
+:179	word	haere	inv. 1219
+:180	word	haere	inv. 1219
+:182	word	haer Ho: Mo:	inv. 1219 scan 17
+:183	word	haer Ho:Mo:	inv. 1219
+:200	word	handelen	inv. 1219
+:245	word	hebben	inv. 1219
+:247	word	hebben	inv. 1219
+:261	word	heeft	inv. 1219 scan 17
+:271	word	Heer	inv. 1219
+:292	word	heijl	inv. 1219
+:305	word	helpen	inv. 1219
+:307	word	hem	inv. 1219
+:308	word	hem	inv. 1219
+:343	word	het	inv. 1219 scan 17
+:346	word	het	inv. 1219 scan 17
+:354	word	het selve	inv. 1219 scan 17
+:356	word	het welcke	inv. 1219 scan 17
+:400	word	hoe ver	inv. 1219
+:407	word	hof	inv. 1219
+:408	word	het hof	inv. 1219 scan 17
+:409	word	het hof van	inv. 1219
+:465	word	houwelijck	inv. 1219 scan 17
+:493	word	ick	inv. 1219 scan 18
+:552	word	in	inv. 1219 scan 18
+:555	word	in	inv. 1219
+:617	word	indien	inv. 1219
+:688	word	ingekomen	inv. 1219
+:733	word	insonderheijd	inv. 1219
+:883	word	konde	inv. 1219 scan 19
+:893	word	kunnen	inv. 1219 scan 19
+:894	word	kunnen	inv. 1219 scan 19
+:909	word	kennisse	inv. 1219 scan 19
+:920	word	Keijser	inv. 1219 scan 19
+-5	word	gekomen	inv. 1219 scan 19
+-12	word	Koning	inv. 1219 scan 19
+-93	word	laest	inv. 1219 scan 20
+-94	word	laestleden	inv. 1219
+-120	word	laten	inv. 1219 scan 20
+-303	word	maken	inv. 1219
+-359	word	maniere	inv. 1219 scan 21
+-400	word	mede	inv. 1219
+-408	word	mediatie	inv. 1219
+-417	word	meer	inv. 1219
+-418	word	meerder	inv. 1219
+-441	word	men	inv. 1219 scan 21
+-443	word	menageren	inv. 1219 scan 21
+-459	word	gemerckt	inv. 1219 scan 21
+-478	word	met	inv. 1219
+-479	word	met	inv. 1219
+-481	word	met de	inv. 1219 scan 21
+-491	word	middel	inv. 1219 scan 21
+-557	word	misschien	inv. 1219
+-593	word	mogen	inv. 1219
+-598	word	mogelijck	inv. 1219 scan 21
+-686	word	nademael	inv. 1219
+-727	word	namaels	inv. 1219 scan 22
+-813	word	niet	inv. 1219 scan 22
+-815	word	niet	inv. 1219
+-824	word	nieuws	inv. 1219
+-942	word	ofte	inv. 1219
+-946	word	offensie	inv. 1219 scan 23
+-958	word	goede officien	inv. 1219
+-964	word	om	inv. 1219
+d23	word	omstandig	inv. 1219
+d343	word	onder de	inv. 1219
+d483	word	ontmoeten	inv. 1219
+d557	word	oock	inv. 1219 scan 25
+d563	word	oordeel	inv. 1219 scan 25
+d565	word	geoordeelt	inv. 1219 scan 25
+d567	word	oorlog	inv. 1219
+d588	word	op de	inv. 1219
+d592	word	op het	inv. 1219 scan 25
+d794	word	over een	inv. 1219
+d795	word	over een komen	inv. 1219 scan 26
+y233	word	Prins van	inv. 1219 scan 27
+y576	word	relatie	inv. 1219
+y670	word	resolutie	inv. 1219
+y811	word	saecken	inv. 1219 scan 29
+y812	word	sal	inv. 1219
+y813	word	sal	inv. 1219
+y925	word	geschreven	inv. 1219 scan 30
+y997	word	sentiment	inv. 1219
+/26	word	seventhien	inv. 1219
+/35	word	gesien	inv. 1219
+/158	word	soo	inv. 1219
+/179	word	soo veel	inv. 1219
+/230	word	sonder	inv. 1219 scan 31
+/231	word	sonder dat	inv. 1219 scan 31
+/254	word	soude	inv. 1219 scan 31
+/255	word	soude	inv. 1219 scan 31
+/256	word	soude sijn	inv. 1219
+/262	word	souden	inv. 1219
+/349	word	staet	inv. 1219
+/379	word	sterck	inv. 1219 scan 31
+/465	word	subject	inv. 1219 scan 32
+/496	word	successif	inv. 1219
+/497	word	successeur	inv. 1219 scan 32
+/552	word	supprimeren	inv. 1219 scan 32
+/579	word	swarigheid	inv. 1219
+/593	word	sijn	inv. 1219 scan 32
+/594	word	sijne	inv. 1219
+/604	word	sijn sal	inv. 1219
+/634	word	te	inv. 1219 scan 32
+/635	word	te	inv. 1219 scan 32
+/636	word	te	inv. 1219
+/637	word	te	inv. 1219
+/682	word	tegenwoordig	inv. 1219
+/731	word	toe	inv. 1219
+/834	word	tot	inv. 1219
+/850	word	Tractaet	inv. 1219 scan 33
+/931	word	tusschen	inv. 1219 scan 33
+/932	word	tusschen	inv. 1219
+/962	word	tijd	inv. 1219 scan 33
+/966	word	tijdinge	inv. 1219
+/996	word	van	inv. 1219
+/997	word	van	inv. 1219 scan 33
+/998	word	van	inv. 1219
+/999	word	van	inv. 1219 scan 33
+|12	word	van de	inv. 1219 scan 33
+|20	word	van het	inv. 1219 scan 33
+|64	word	veel	inv. 1219 scan 34
+|420	word	vermeerdert	inv. 1219 scan 35
+|607	word	versorgen	inv. 1219 scan 35
+|624	word	verstaen	inv. 1219 scan 36
+|859	word	voegen	inv. 1219
+|910	word	volgen	inv. 1219
+|917	word	voor	inv. 1219 scan 37
+|918	word	vooralsnogh	inv. 1219
+|957	word	voorheenen	inv. 1219 scan 37
+|962	word	voorkomen	inv. 1219
+|963	word	voorgekomen	inv. 1219
+|982	word	voorschreve	inv. 1219
+\13	word	van de	inv. 1219
+\14	word	van den	inv. 1219
+\15	word	van dese	inv. 1219
+\20	word	van het	inv. 1219
+\24	word	van hier	inv. 1219
+\177	word	vrij	inv. 1219 scan 37
+\203	word	uijt	inv. 1219
+\204	word	uijt	inv. 1219
+\388	word	U	inv. 1219 scan 38
+\404	word	U Wel Ed: Gestr:	inv. 1219 scan 38
+\420	word	waer	inv. 1219
+\427	word	waerom	inv. 1219 scan 38
+\484	word	wat	inv. 1219 scan 39
+\534	word	weenen	inv. 1219
+\588	word	wel	inv. 1219
+\609	word	welcke	inv. 1219
+\621	word	wenschen	inv. 1219
+\634	word	werden	inv. 1219 scan 39
+\661	word	wesen	inv. 1219 scan 39
+\797	word	Spagne	inv. 1219 scan 40
+\798	word	Spagne	inv. 1219
+\940	word	Vranckrijck	inv. 1219 scan 41
+~34	word	Groot Brittannien	inv. 1219
+~43	word	Sijne Maj.t van Groot Brittannien	inv. 1219
+~104	word	de Keijser	inv. 1219
+~105	word	de Keijser	inv. 1219
+~106	word	de Keijser	inv. 1219 scan 42
+~182	word	geoctroyeerde Compagnie in de Oostenrijxe Nederlanden	inv. 1219 scan 42
+~224	word	Pruijssen	inv. 1219 scan 42
+~225	word	de Coning van Pruijssen	inv. 1219 scan 42
+~308	word	haer Ho:Mo:	inv. 1219
+~309	word	haer Ho:Mo:	inv. 1219
+~438	word	de Ottomannische Porta	inv. 1219
+~441	word	Constantinopolen	inv. 1219
+~463	word	Augustus	inv. 1219
+~470	word	twee	inv. 1219

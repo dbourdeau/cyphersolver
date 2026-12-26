@@ -1,130 +1,181 @@
-# The States General to Marcellus de Swart, St Petersburg, 24 May 1748 and 6 July 1750: two resolutions in one numbered code
+# Marcellus de Swart at St Petersburg, 1747 to 1750: four letters and two resolutions in one numbered code
 
-Status: decoded, not read. **Both letters were already known in clear.** The States General's own secret registers, in the same archive,
-hold the full text of each. The clear text of 1748 is the source of the table given here; it was not broken from the cipher.
+Status: read. **All six were already deciphered at the time**: a clear copy of each was kept in The Hague. The code book itself survives as well, and
+the readings here are made from it.
 
-**Result.** The Dutch envoy in Russia was sent extracts from the secret resolutions, partly in numbers and partly in clear:
+**Result.** Marcellus de Swart was the Dutch envoy in Russia. He and the government in The Hague wrote to each other in this code:
 
-- **24 May 1748** (925 cipher groups). De Swart is to give the Empress Elizabeth copies of the preliminary articles of peace
-  and of the armistice, after speaking with Lord Hyndford, and to ask her to press the court of Vienna to accede. The letter
-  explains why the Republic signed: it feared for the Barrier towns, and had little hope of relieving Maastricht.
-- **6 July 1750** (234 cipher groups). De Swart is to plead, with the ministers of Vienna and Great Britain, for the release of the Duke
-  of Courland, whom Russia held.
+| document | in cipher | words read | what it says |
+|---|---|---|---|
+| De Swart, 26 December 1747 | 553 groups | 378 of 381 (0.992) | He presses the Chancellor to let the Russian auxiliary corps march at once. The Chancellor wants the Dutch ratification and the march money first |
+| States General, 24 May 1748 | 925 | 454 of 474 (0.958) | He is to give the Empress Elizabeth the preliminary articles of peace and ask her to press Vienna to accede |
+| De Swart, 4 June 1748 | 340 | 213 of 219 (0.973) | The peace is unwelcome in St Petersburg because it guarantees Prussia's possessions. Russia will not join in that guarantee and blames Britain |
+| De Swart, 1 October 1748 | 543 | 362 of 370 (0.978) | Who pays for moving the sick of the Russian corps, and for straw for its horses. The convention, he says, promises chopped straw as fodder and nothing more |
+| De Swart, 21 February 1750 | 746 | 522 of 529 (0.987) | Vienna and Dresden support Russia's proposal to Sweden, but Dresden avoids the guarantee of the Swedish succession. Both are annoyed that Denmark was told first |
+| States General, 6 July 1750 | 234 | 155 of 157 (0.987) | He is to plead for the release of the Duke of Courland, whom Russia held |
+| **all six** | **3341** | **2084 of 2130 (0.978)** | |
 
-The two letters use the same code. The table made from the 1748 letter was applied unchanged to the 1750 letter:
+Six of these words have one wrong figure, corrected by the README's rule for one-digit slips. Without them it is 2078 words (0.976), and every letter still passes 0.95.
 
-| 1750 letter, table of 1748 | groups |
+## How the cipher works
+
+A number stands for a word, a phrase, a letter or a syllable. The clerk looked words up in an alphabetical book and spelled the rest.
+
+- **Four series of words.** Numbers up to 999, with no mark, a bar above (written `-` here), a circumflex (`^`) or a small ring (`o`). The mark makes another number: 243 is not 243-.
+  The words run from *accord* (201) through the series to the letter Z; names, months, numerals and titles follow in the ring series.
+- **1 to 200 without a mark are letters and small syllables, in four tables.** A sign tells which table is in use: 125 (A), 154 (B), 25 (C) and 54 (D).
+- A small clear letter after a number is an ending: 852s *jaar-s*.
+
+Worked line, 21 February 1750, line 5 of scan 2 right (table B is in use for the numbers up to 200):
+
+    392^    660  144-   7 33 32 55 133   403-        502-       621  144-   405^ 822            275  574^
+    seggen  de   haere  r-o-o-m-s        Keyserlyke  Majesteit  dat  haere  sentiment + en (1)  al   te
+
+    ... seggende Haere Rooms Keyserlyke Majesteit, dat haere sentimenten al te [suiver syn]
+    (1) 822 is "employeren" in the book; 825 to 828 are all "en". A clerk's slip.
+
+## The code book
+
+**Nationaal Archief, The Hague, 1.10.29 (Fagel papers), inv. 1267**, catalogued as "Cijffers, ongebruikt" (ciphers, unused). The volume holds several ciphers.
+This one is:
+
+| what | scans |
 |---|---|
-| in cipher | 235: 234 and one switch sign |
-| with a value in the table | 141 |
-| **value agrees with the clear copy** | **140** |
-| value does not agree | 1 (41 *en*, where the text needs *u*: a clerk's slip, below) |
-| not in the table | 93 |
+| words 201 to 938o | 2 to 15 |
+| letter table C (headed 25) | 20 right |
+| letter table A | 21 right |
+| letter table B (headed 154) | 22 right |
+| letter table D (headed 54) | 38 right |
+
+`key_book.tsv` is our copy: 4489 numbers, with the word written out, the spelling of the book and the scan.
+
+- **It is the book of these letters.** A table had first been rebuilt from the letters and their clear copies (`key.tsv`), before the book was found. 1196 numbers stand in both, and
+  1119 have the same word by a strict comparison. The other 77 are nearly all another form or spelling (*gefourneert*, *gefurneert*) or a clerk's slip. Books with the
+  words shuffled inside each series agree at 43 at most (100 trials). `python targets/deswart1748/count.py --test` lists all of them.
+- **Not legible in the book:** 209 to 212, 215 to 222, 225, 997^ to 999^, 1o, 5o, 13o to 15o, 21o, 22o; letters A 20, 24 and 55, C 10, D 1 and 51. The paper is worn, faded or torn there. For these a value from
+  another letter is used where there is one, never a value from the letter being counted.
+- 135o has no word in our copy of the book.
+- **Date.** The marbled cover on scan 37, next to letter table D, has the label "Cijffer voor de Heer De Dieu, Extraordinaris Envoyé na het hof van Syne Keyserlyke Majesteit van Geheel
+  Rusland. 1729." The book names Slingelandt as Pensionary (585o) and Fenelon as French ambassador (628o), which suits that time. So this is probably the cipher made in 1729 for Daniel de Dieu's
+  mission to Russia, used again from 1747. That the cover belongs to these sheets is an inference.
+
+## What was happening
+
+- The Dutch Republic and Britain stood against France in the War of the Austrian Succession. By a convention for the supply of troops a Russian corps of 37,000 men reached the Rhineland in February 1748
+  ([Treaty of Aix-la-Chapelle](https://en.wikipedia.org/wiki/Treaty_of_Aix-la-Chapelle_%281748%29), which names only Britain; the letter of 26 December 1747 shows that the Republic had to ratify too). That letter is about the start of the march.
+- France, Britain and the Republic signed preliminary articles on 30 April 1748. They guaranteed Silesia to Prussia (same page). De Swart was told to present them in Russia, and his letter of 4 June 1748 reports how they were taken.
+- The Chancellor is [Alexey Bestuzhev-Ryumin](https://en.wikipedia.org/wiki/Alexey_Bestuzhev-Ryumin), grand chancellor since 1744.
+- The letter of February 1750 is about a Russian proposal for a convention with Sweden. *Panin* is [Nikita Panin](https://en.wikipedia.org/wiki/Nikita_Ivanovich_Panin), Russian minister at Stockholm from 1748. *Bernes* is the envoy of Vienna at St Petersburg, as the letter itself shows.
+- De Swart asked for a new cipher on 9 December 1747, because "Goldbach" was deciphering letters in St Petersburg (Nationaal Archief 1.10.29 inv. 3960, scans 22 right and 23 left; that letter is in his older code and is not part of this folder). The oldest letter in this
+  code that we know is dated 17 days later. That the complaint led to the change is a guess, and a letter of 20 April 1748 still has the older code.
 
 ## The count
 
-No value is counted on the letter it was learned from. The 1750 letter is counted with the table of 1748 (`key_1748.tsv`), and the 1748 letter
-with the values that the 1750 letter gives (`key_1750.tsv`).
+`count.py` counts a word as read when every group has a value and the values joined give the word. The values come from the code book, and for the few numbers that the book no longer shows from the *other* letters.
+A phrase with one number (*haer hoog mogende*) is one word. A word that the numbers do not give stands in brackets in the reading, from the clear copy, and counts as a hole.
 
-| | 1748, 474 words | 1750, 157 words |
-|---|---|---|
-| **words that the other letter's table gives** | **119 (0.251)** | **77 (0.490)** |
-| groups with a value in it | 233 of 925 | 141 of 234 |
-| words with 500 shuffled tables, best (mean) | 30 (7.67) | 11 (2.58) |
+| | words | from the book | with 500 shuffled books, best | without the book: other letters only |
+|---|---|---|---|---|
+| 26 Dec 1747 | 381 | 378 | 10 | 258 (0.677) |
+| 24 May 1748 | 474 | 454 | 10 | 284 (0.599) |
+| 4 June 1748 | 219 | 213 | 5 | 161 (0.735) |
+| 1 Oct 1748 | 370 | 362 | 9 | 249 (0.673) |
+| 21 Feb 1750 | 529 | 522 | 12 | 397 (0.750) |
+| 6 July 1750 | 157 | 155 | 8 | 110 (0.701) |
 
-- So neither letter can be read from the code alone. In `1748_reading.md` and `1750_reading.md` the words that the other letter does not give
-  stand in brackets, from the clear copy.
-- A group that stands for a phrase (*haar hoog mogende*) counts as one word.
-- With the values that each letter supplies for itself the whole text comes out. That is no test and is not counted.
+The last column shows what could be read without the book, with no value counted on the letter it comes from. It is lower than the bar in every letter, so the book decides the result.
 
-## The test on the 1750 letter, and its limits
+The words of the readings are in the spelling of the code book, not of the clear copies.
 
-- The table was made from the 1748 letter and its clear copy only. By the file times it was hashed at 22:04 on 24 December 2026, the decoded 1750
-  letter at 22:06:50, and the clear copy of 1750 (inv. 4707) was downloaded after that, at 22:06:54.
-- **The freeze is a local record.** It has no outside time stamp and is not in the freeze registry. The scans of the 1750 letter had been
-  downloaded before the table was hashed; that they had not been opened rests on the working notes.
-- Ten of the 235 groups (the seven for *envoye aan het hof van haare majesteit de keyzerin* and the three before *Majesteit* in *Rus-Keyzerlyke Majesteit*)
-  had been looked at earlier in machine-read text. Without them the result is 131 right, 1 wrong, 92 not in the table.
-- A second AI reader read all 234 groups against the clear text one by one, with the same result.
-- Shuffled inside each series and letter table, the values of 1748 gave at most 21 right in 200 trials.
+## The first table, tested before the book was found
 
-## The code
+The first version of this folder had a table made from the resolutions of May 1748 and July 1750 alone (`key_1748.tsv`, `key_1750.tsv`, kept unchanged). It was frozen and applied to the four letters before
+their clear copies were set beside them. The pass mark was written first: at least 0.90 of the groups with a value right, and at least five times the best of 500 shuffled tables. All four passed.
 
-- Numbers 1 to 999 in four series: no mark, a bar above (written `-` here), a circumflex (`^`) and a small ring (`o`). The mark makes a different group: 243 is
-  not 243-.
-- The words run alphabetically through the series: *aan* to *geen* without a mark, *geensints* to *plaatsen* with the bar, *profiteren* to
-  *voorsz* with the circumflex, *voortaan* to *zeemogentheden* with the ring. Names, months, numerals and titles stand together
-  high in the ring series (from about 553).
-- **1 to 200 without a mark are letters and small syllables, with three tables.** 125, 154 and 25 are the signs for the first, second and
-  third table (A, B and C in the key files). The 1748 letter uses all three in turn; the 1750 letter uses only the third.
-- A small clear letter after a number is an ending: 852s *jaar-s*, 446e *zodanig-e*.
-- The numerals take two numbers a step: 885o 4, 893o 8, 896o 9th, 910o 16th, 911o 17, 912o 17th, 921o 40, 933o hundred.
+| letter | groups | right | different | best of 500 shuffled tables |
+|---|---|---|---|---|
+| 26 Dec 1747 | 553 | 242 | 1 | 29 |
+| 4 June 1748 | 340 | 90 | 1 | 10 |
+| 1 Oct 1748 | 543 | 266 | 4 | 32 |
+| 21 Feb 1750 | 746 | 410 | 11 | 50 |
 
-`key_1748.tsv` is the frozen table (sha256 94b86503b0a88c24d54f17106326f00545a96196fa4d093c24e290948d247bd3), 550 numbers and the three switch signs. It is left as it
-was, so it still has the slips listed next. `key_1750.tsv` has 185 rows from the 1750 letter and its clear copy: 102 agree with the
-1748 table, 82 are new, one is a slip. **The new values come from the 1750 clear copy and are never counted for the 1750 letter.**
+The freeze is a local record without an outside time stamp. The first page of the clear copy of 1750 had been in view when the scans were opened, and three of its groups were known; those are left out.
 
-### Clerk's slips and doubtful values
+## Clerks' slips
 
-All of these numbers are plain on the images. What the clerk meant is inferred from the order of the tables.
+**One figure wrong, corrected and counted** (`slips.tsv`; the other groups of each word come from the book):
 
-- **Table B, 17** stands once for *en* and once where *f* is wanted. Its neighbours 16 and 18 are *en*, and *f* is 130 and 131. In
-  *vereffenen* the clerk wrote 130, 17, 1, 18; most likely the "17, 1" is a miswritten 131. Then 17 is *en*, and the value *e* for 1 falls away.
-- **Table C, 9** is *t* three times, like 8, and once stands for *a* in *accessie* (9, 2, 479). *A* is 12, 13 and 94; most likely the
-  4 of 94 was left off.
-- **915o** is *20* in the heading of 1748 ("den 4 en 20 Mey", the four-and-twentieth). By the step of the numerals 915o is 19 and 20 is 917o, so this is most likely
-  a slip. The date is not in doubt: the clear register is dated 24 May, and that was a Friday (*Veneris*).
-- **Table C, 41** is *en*. In *prudentie* (1750) it stands for *u*, which is 141 and 142; the last or first figure was probably left off.
-- **Marks left off in 1748:** 243, 322, 392, 438, 575 and 739 stand once each without their mark. The rows are marked and not used.
-  852 *jaar* is out of order without a mark and probably lacks its ring (854o is *maand*, 859o *April*).
-- **Table A, 23** is *c* twice and *e* once (*barriere*).
+| word | letter | written | meant | on the image |
+|---|---|---|---|---|
+| *consul* | Dec 1747 | C 100 *m* | 160 *n* | looks like 100; the middle figure could be a 6 |
+| *situatie* | May 1748 | A 135 *c* | 130 *e* | plain |
+| *atentie* | May 1748 | B 177 *m* | 117 *a* | plain |
+| *preliminairen* | June 1748 | D 10 *b* | 11 *e* | plain |
+| *sentimenten* | Feb 1750 | 822 *employeren* | 825 to 828 *en* | plain |
+| *prudentie* | July 1750 | C 41 *en* | 31 *u* | plain |
+
+**Not corrected, left open.** What was meant is inferred from the order of the book.
+
+- A mark missing or wrong: 723 for *of*, 243, 322, 392, 438 and 739 in May 1748, 43^ for *by de*, 324o for *zal*, 322- for *zaken*, 535^ for *Saxen* (535o), 411^ for *komen* (411-).
+- A wrong ending or number: 485^ *souden syn* for *soude syn* (October 1748, July 1750), 588- *mogen werden* for *mooge werden*, 871^ *vervolgen* for *vervolg*, and *bewus* for *bewust*, with the *t* missing.
+- *My* written with the number of *myn* or *myne* (558-, 559-), in four letters.
+- Another word of the book: 690 for *van* and *maar*, 693 for *van de*, 652 for *de*, 393- *konnen* for *kennen*, 583- *moeten hebben* for *moet*, 923- for *paarden* (932-), 227 *aen myn* for *aan my*, 915o *negentien* for 20.
+- Letters inside a word: *barriere*, *consistentie*, *accessie*, *vereffenen*, *volmaakte*, *geaffecteert*, *erkennen*, and *uitmarch*, where the *m* is missing.
+- In June 1748 a stray *n* before *gebleeken*, `[?]` in the reading.
+- 770o is *de Coninginne van Groot Brittannien* in the book; the May 1748 letter uses it for *Groot Brittannien*.
+
+## Where the letters differ from the clear copies
+
+The clerks in The Hague often changed a word. The readings keep what the cipher has. Examples: *Groot Brittannien* where the clear copies have *Engeland* (December 1747, June 1748); *senden* for *stellen*, *komen* for *gaan*;
+*secreetste missive* for *secrete*; *den twee en twintigste dito* for *20 dito* (February 1750).
+
+**The date of the letter of 1750.** Its clear copy is headed 1745. That is a mistake: the signed letter in cipher and the end of the same clear copy have 21 February 1750, and Panin was not in Stockholm before 1748.
 
 ## Source
 
-Nationaal Archief, The Hague, archive 1.01.02 (States General), open scans on the archive's site.
+Nationaal Archief, The Hague; open scans on the archive's site. No images are included here.
 
-| letter | cipher copy | clear copy |
+| document | cipher | clear copy of the time |
 |---|---|---|
-| 24 May 1748 | inv. 4393, scans 208 right to 210 left | inv. 4703, scans 374 left to 376 left |
-| 6 July 1750 | inv. 4415, scans 44 right and 45 left | inv. 4707, scans 219 left (foot) to 220 left |
+| 26 December 1747 | 1.10.29 inv. 3960, scans 25 right, 26 left, 28 right | same, 26 right to 27 right |
+| 24 May 1748 | 1.01.02 inv. 4393, scans 208 right to 210 left | 1.01.02 inv. 4703, scans 374 left to 376 left |
+| 4 June 1748 | 1.10.29 inv. 4010, scans 14 right, 15 left | same, 15 right, 16 left |
+| 1 October 1748 | 1.10.29 inv. 4010, scans 22 right (clear), 23 left, 27 right | same, 23 right, 24 left, 26 right |
+| 21 February 1750 | 1.10.29 inv. 3893, scans 2 right to 3 right | same, 1 right, 2 left, 4 right |
+| 6 July 1750 | 1.01.02 inv. 4415, scans 44 right, 45 left | 1.01.02 inv. 4707, scans 219 left (foot) to 220 left |
 
-**The addressee.** Both letters call him only *de Swart*. He is Marcellus de Swart, resident in Russia from 1733 and extraordinary envoy and minister
-plenipotentiary from 1747 to 1760, according to the archive's
-[inventory of the legation in Russia](https://www.nationaalarchief.nl/onderzoeken/archief/1.02.13) (1.02.13, section II). He is not the Johan Isaac de Swart
-of `../deswart1782`, who was resident from 1773 to 1794.
+Marcellus de Swart was resident in Russia from 1733 and extraordinary envoy from 1747 to 1760, according to the archive's
+[inventory of the legation in Russia](https://www.nationaalarchief.nl/onderzoeken/archief/1.02.13) (1.02.13, section II). He is not the Johan Isaac de Swart of `../deswart1782`.
 
 ## Who read it before
 
-- The clerks of the States General wrote both texts in clear in the secret registers (inv. 4703 and 4707). These copies are transcribed in
-  `1748_clear_copy.txt` and `1750_clear_copy.txt`. They fixed the word division and the meaning of every group.
-- No printed edition was found in two short web searches. The printed resolutions and the literature on the peace of Aix-la-Chapelle and on
-  Courland were not searched systematically.
+- **The clerks of the time.** The office of the griffier (secretary) of the States General deciphered De Swart's four letters; each has its "Ontcijfferde Missive" (deciphered letter) beside it. The two resolutions stand in clear
+  in the secret registers. All six clear copies are transcribed in the `*_clear_copy.txt` files.
+- No printed edition was found in two short web searches. The literature was not searched systematically.
 
 ## What was checked
 
-- The 1163 groups of both letters, with every mark, were transcribed twice from the images by AI readers, the second without opening the first
-  transcription: no difference in any number or mark. Four corrected or smudged groups that the first reader had marked doubtful were settled.
-- The second reader compared the clear copies with the images. One word of the 1750 copy was corrected (*voorleeden*); it does not touch the count.
-- `python targets/deswart1748/decode.py --check` reproduces the decryptions, and `count.py --check` confirms that the readings bracket
-  exactly the words that the count leaves open. `python docs/_replay.py deswart1748`: 196 words exact, none unmarked; it sets aside the 435 open words,
-  so its percentage is not the share read.
-- No person has checked the transcription or the reading.
+- Every group of cipher was transcribed twice from the images by AI readers, the second without sight of the first. They differed only at three marks. Those were settled by shape on the image; two of them were changed back after
+  the clear copies had been opened, and are listed below.
+- A second agent, who had not made the copy of the code book, read 200 of its words (chosen at random) and the four letter tables from the images before opening our copy: all 200 words and all 776 letters that both could read agree. It then
+  recounted the six documents with its own program and got the same figures. It asked for five words to be opened that had been counted with a wrong ending; they are open now.
+- `python targets/deswart1748/decode.py --check`, `count.py --check` and `python docs/_replay.py deswart1748 --check` all pass.
+- No person has checked the transcription or the readings.
 
 ## Remaining gaps
 
-- 435 words (355 of 1748, 80 of 1750) with a number whose value is known only from the letter itself - blocker: needs-physical-access; the clear copy gives the word but cannot confirm the value. De Swart's own papers have three volumes of ciphers of 1750-1751 (Nationaal Archief 1.02.13 inv. 66), not scanned. Whether this code is among them is not known; if it is, it settles every value
-- The copies that De Swart received, perhaps with his own decipherment, in the annexes to his journals of 1748 and 1750 (1.02.13 inv. 23 and 25) - blocker: needs-physical-access; not scanned
-- What the clerk meant at 17 (table B), 9 and 41 (table C), 915o and 23 (table A) - blocker: too-short; each stands on one or two places, and the same volumes would settle it
-- The single dots over 998 and 781 in the 1750 letter - blocker: too-short; each occurs once, and both values fit the clear copy without a mark
+- 43 words with a slip that the one-digit rule does not cover, or with a wrong whole-word number (listed above) - blocker: open-codes; the numbers are plain on the images and the book is legible there, so the clerk's intention can only be taken from the clear copy
+- 3 words with a number that is worn or torn away in the book: 217 (*aangaande*, October 1748), 222 (*aan hem*, February 1750), D 1 (*brengen*, June 1748) - blocker: illegible; a second copy of the book would settle them. De Swart's own copy may be among the ciphers in 1.02.13 inv. 66 (three volumes, 1750 to 1751) or De Dieu's in inv. 84 (1744); neither is scanned
+- 26 other numbers of the book that are not legible - blocker: illegible; no word of these letters is left open by them
 
 ## Escalation
 
-- [x] siblings: the table of each letter was tried on the other. `../deswart1782` has a different code (below)
-- [x] clear-pages: the clear copies of both letters found and transcribed
-- [x] known-keys: the 1765 code book for Russia (DECODE R1038, in `../deswart1782`) compared: not this code
+- [x] siblings: the table of each letter was tried on the others; `../deswart1782` has a different code
+- [x] clear-pages: the clear copies of all six found and transcribed
+- [x] known-keys: the volumes of code books in 1.10.29 (inv. 1207 to 1267) searched; the book is inv. 1267
 - [x] print: two web searches only; no edition found
-- [x] key-rebuild: `key_1748.tsv` and `key_1750.tsv`
-- [x] retry: every line of cipher transcribed a second time
+- [x] key-rebuild: `key.tsv` from the letters, then `key_book.tsv` from the book
+- [x] retry: every line of cipher transcribed a second time; every open word looked at again on the image
 
 ## Transcription doubts
 
@@ -133,9 +184,14 @@ of `../deswart1782`, who was resident from 1773 to 1794.
 - 770o (4393-0209L line 25) - read: 770o; checked: image, decode, transcription (last figure corrected; *Groot Brittannien*)
 - 19 (4393-0208R line 2) - read: 19; checked: image, decode, transcription (the 9 written over a 3; *e* in *Veneris*)
 - 101 (4393-0209R line 10) - read: 101; checked: image, decode, transcription (small damage on the last two figures; *s* in *Rus*)
-- 781 (4415-0044R line 8) - read: 781; checked: image, decode, transcription (the 1 written over a 2, with a dot; *eenen* in *Weenen*)
+- 781 (4415-0044R line 8) - read: 781; checked: image, decode, transcription (the 1 written over a 2, with a dot; *Weenen*)
+- 100 (3960-0026L line 14) - read: 100; checked: image, decode, transcription (the middle figure could be a 6; *n* in *consul*)
+- 605^ (4010-0014R line 5) - read: 605^; checked: image, decode, transcription (the 0 is open; second choice 615^)
+- 680 (4010-0015L, second line from the bottom) - read: 680; checked: image, decode, transcription (a short dash above is the tail of the 9 in the line above)
+- 208 (4010-0027R lines 5 and 10) - read: 208; checked: image, decode, transcription (blotted middle figure in line 5; in line 10 the arch is the loop of the 8, not a mark)
+- 16 (4010-0027R line 16) - read: 16; checked: image, decode, transcription (a pale stroke crosses the 6; first taken as 16^, changed back when the clear copy was read; *r* in *stroo*)
+- 571 (3893-0003L line 22) - read: 571; checked: image, decode, transcription (a very pale line above, most likely an erased bar; first taken as 571-, changed back when the clear copy was read; *contrarie*)
 
 ## Related
 
-- `../deswart1782`: Johan Isaac de Swart's despatches from St Petersburg of 1782 and 1787, read there with the 1765 code book of the legation. The system is of the same
-  kind (numbers up to 999 changed by a mark), but the book is another: 206 numbers have a value in both, and none has the same value.
+- `../deswart1782`: Johan Isaac de Swart's despatches from St Petersburg of 1782 and 1787, read there with the 1765 code book of the legation. The system is of the same kind, but the book is another.

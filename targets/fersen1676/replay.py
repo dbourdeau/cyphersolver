@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = False
 SOURCES = {'key': 'key.tsv', 'transcription': 'transcription_<doc>.txt', 'reading': 'reading_<doc>.txt'}
 POLYPHONY = {}
-DOCS = ('0710', '0711', '0711dup', '0713', '0717', '0719')
+DOCS = ('0710', '0711', '0711dup', '0713', '0717', '0719', '1676ps')
 
 
 def _key():

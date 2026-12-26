@@ -12,6 +12,9 @@ DIVIDED = False
 POLYPHONY = {}
 SOURCES = {'key': 'key.tsv', 'transcription': 'A20.txt, S06.txt',
            'reading': 'A20_reading.md, S06_reading.md'}
+# Signs with no letter that stand after a finished word (issue #3994). They are left
+# out at the end of a slot, and only there; key.tsv gives them no value.
+ENDS = {'26', '71', '72', '73', '74'}
 CIPHER = re.compile(r'⟦([^⟧]+)⟧')
 # Editorial slot sizes, one list per run in print order. Adjacent unvalued
 # signs stay with a hole. Their grouping does not assign them null values.
@@ -90,7 +93,10 @@ def mechanical():
     table = key()
     for doc in WIDTHS:
         for label, nums, _ in slots(doc):
-            yield label, [[(n, table.get(n)) for n in nums]]
+            units = [(n, table.get(n)) for n in nums]
+            if len(nums) > 2 and nums[-1] in ENDS:
+                units[-1] = (nums[-1], '')
+            yield label, [units]
 
 
 def reading():
@@ -141,7 +147,7 @@ def check(write=False):
     for label, (units,) in mechanical():
         w = masked[label]
         if not w.startswith('#'):
-            assert ''.join(ch or '?' for _, ch in units) == w, label
+            assert ''.join('?' if ch is None else ch for _, ch in units) == w, label
     for doc in WIDTHS:
         words = [w for label, w in masked.items() if label.startswith(doc)]
         strict = [w for w in words if not w.startswith('#')]

@@ -27,6 +27,16 @@ The table is made from the same words that it reads. So the count shows that it 
 
 Statistical test (`docs/_validate.py`, 24 Dec 2026): underdetermined. 59 read pairs over 42 types, 1.4 to a type. The reading scores -1.986 a letter, random keys at best -2.060, keys fitted to shuffled text at best -1.805. With so few repeats the test can neither confirm nor refute the table.
 
+## Second copy (issue #4088, 25 Dec 2026)
+
+The 42 numbers of 12 November 1714 were compared with the printed edition (vol. 16, pp. 299-300), the 40 on p. 299 copied before this folder was opened: 42 of 42 agree. The three doubtful numbers of this letter (68.6, 49.19, 70.9) are printed as we have them, so a wrong figure would be in the edition or in the letter.
+
+On the sister table (scan 0068) the row numbers leave out every number that names a column: 1-19, 31-39, 51-60, 72-76, 78-86, 88-96, 98-105. All rows of `key.tsv` fit this (counted again by the maintainers' AI agent). So the two tables very probably had the same layout. No cell of the sister table has our value for a small word, so it cannot test them.
+
+The seven codes that Heinsius solved (p. 418) were compared too and fill the five cells marked "Heinsius". The author also counted how far the order of the names fixes 20.4 and 20.86. Between the nearest names that Heinsius solved, twelve entries of the sister table are possible for each. The choice of the King or Queen of England, and of the States General, rests on the sense.
+
+Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. The letters of 31 July and 10 December 1714 and of 16 December 1715 were not in this check.
+
 ## Transcription doubts
 
 - 12 November, 68.6 in *opsien* - read: as printed; checked: image (the print, copied twice by the contributor's AI model), decode; 68.60 is e.
@@ -43,7 +53,7 @@ Nobody, as far as found. The editor says that the codes are not solved. No Buys 
 ## Remaining gaps
 
 - 25.74, 22.73 and 29.91 are open, and five words need a corrected number (blocker: needs-physical-access; inv. 1837 and 1894).
-- Three figure codes of 10 May and 19 August 1715 are another cipher (blocker: no-key-material).
+- The figure codes of 10 May and 19 August 1715 are another cipher and have their own target, [`buys1715`](../buys1715/NOTES.md): the code book was found, and 10 May is read in part, 19 August decoded, not read (blocker: needs-physical-access; inv. 1894).
 
 ## Escalation
 
@@ -54,7 +64,7 @@ Nobody, as far as found. The editor says that the codes are not solved. No Buys 
 - [x] key-rebuild: this is how the table was made.
 - [x] retry: the three open codes compared with the sister table by the contributor; only guesses, not used.
 
-Maintainer review, 24 Dec 2026: the site of the printed edition did not answer, so the numbers were not compared with the print by us.
+Maintainer review, 24 Dec 2026: the site of the printed edition did not answer, so the numbers were not compared with the print by us. Team CIARA compared those of 12 November 1714 on 25 December (issue #4088); the other three letters are still not compared.
 
 ## Provenance and licence
 

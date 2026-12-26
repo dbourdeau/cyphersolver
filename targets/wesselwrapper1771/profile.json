@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "target": "wesselwrapper1771",
+ "title": "Address in cipher on a wrapper to Teodor Wessel, 1771 (Łódź, Teki Wessla, 39/592/0/1.4/162, scan 4)",
+ "documents": [
+  {
+   "id": "wrapper",
+   "read": "read",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/162, scan 4",
+   "date": "1771",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "route": "unknown -> Teodor Wessel, Grand Treasurer of the Crown",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 32,
+    "distinct": 13,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://photos.szukajwarchiwach.gov.pl/07d1cf7ea1c62ec0289a5fba5237cab2fe71a2e854eb881e826b54b4b0357f63_max",
+    "image_quality": "good",
+    "notes": "Compared with the scan by the maintainers' review (a model)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter for one letter, partly reciprocal; word spaces and points kept.",
+  "symbol_kind": "letters",
+  "word_division": "kept",
+  "distinct_symbols": 13,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Mentioned without a reading in the notes of piasecki1771.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Vincent Johansson directed the work. No person has checked the signs or the reading.",
+  "tools": [
+   "Python replay script"
+  ],
+  "models": [
+   "Google Gemini (via Google Antigravity), run by Vincent Johansson"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Letter key found from the address and its usual form.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: key applied to all 32 letters; the leaf looked at on the scan.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No other text was used; the usual form of an address guided the reading.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8 of 8 words from the key.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "Not run: 32 letters."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "note": "The Wessel papers were found in the archive surveys of December 2026."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Transcription, key and reading, with Google Gemini; MIT.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4074"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "wrapper",
+    "label": "The address",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pl",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 8,
+    "holes": 0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "An address to the Grand Treasurer of the Crown, the office of Teodor Wessel.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4074 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "A complete address formula in Polish with the office of the known addressee."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository."
+ }
+}

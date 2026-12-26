@@ -30,6 +30,14 @@ The second reading was made with the first key at hand, so it is not blind. Eye 
 
 Digits were set down as they look on the page, also where they do not fit.
 
+## Second copy (issue #4072, 25 Dec 2026)
+
+The first 120 digits of f. 10r were copied again before this folder was opened. 106 of them line up with the 110 digits that `transcription.txt` has there. The new copy has 11 digits more, all 1 or 2, in runs of joined strokes, and four other signs differ. The author takes all these as slips of the new copy: our digits give, word for word, the first sentence of the register (Chig.A.II.47, f. 211r), *Il dubbio che V.S. ha mostrato*. So the copy shows how hard the runs of 1 and 2 are to count, and the register, not the copy, supports our digits.
+
+Two notes on the page by the same author, not looked at by us: the 3 in `7975 36` (10r.02) is written over another digit, and this hand sometimes closes a 2 so that it looks like the letter *a*.
+
+Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. A test on f. 39r (13 February 1649, a letter not used for the key) was planned and not done, because the ink is faded. The rest of f. 10r and the other letters were not copied again.
+
 ## Transcription doubts
 
 - `2r.01` "vantaggi", digits 26 before 31 - read: `26`; could be `36`; checked: image, decode, independent transcription

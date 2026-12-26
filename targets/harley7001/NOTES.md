@@ -69,6 +69,21 @@ eye over him". This matches the clear text that follows it.
 - [x] key-margin (5 Oct 2026, push to 95%): the 650 margin entry on R9115 f.1 read at full resolution: '650. w[r]it' with h above (writ/with/wait?), not 'way', and none of these fits the context, so 650 stays M; no side notes for the other 12 open values on either key page. Still 201/215 = 93.5%; 95% needs 4 more of the 14 single-occurrence blanks, blocked on key material (TNA SP 16 Reade letters, physical access)
 - [x] retry: all groups re-run with the corrected glyph readings (φ, Δ, ɔ, δ); 191 of 215 read from key values, 11 more from rebuilt values (re-measured 30 Sept 2026: 193 and 8, see Corrections)
 
+## Issue #4044 (warrofua, with Anthropic Claude, 25 Dec 2026)
+
+Outside support for some of the conjectures. None of them becomes a value of the key: class and count stay (14 conjectured groups). The sources named here were
+read by the contributor; the review did not open them, and no image was opened.
+
+- 673 Lord Keeper (John Finch): probable. On 13 Feb 1640/1 the Lords ordered a proclamation to summon him (Lords' Journal iv, pp. 161-162), eight weeks before this letter.
+- 455: "oncle" instead of "patron". Reade means Windebank, whom he calls "my uncle" in other letters (CSP Domestic 1640-41, vol. 477 no. 55: "I pray God keep us from a
+  proclamation"). The number stands between 451 out and 456 our. The man is safe, the word is probable.
+- 160: "The only [way] I [conceive]": the sign before it is the symbol for i, so "is conceived" needs an added letter and "I conceive" does not.
+- 90: "answer" is more likely than "account". 539 should: probable.
+- 487: with 71 (y) for 72 (u) before it, "b[y] ...ing", a verb in p; "pressing" is only one possibility.
+- 182: the key has "cause". "Course" would suit the sentence; the key sheet should be looked at again.
+- 660, 650 and 718 stay open.
+- Way on: SP 16/481 no. 63 (Reade, 25 June/5 July 1641) has a sentence in cipher whose substance is in SP 16/482 no. 7, according to the Calendar.
+
 ## Corrections
 
 - 30 Sept 2026, checked against the key images (git-ignored; main checkout `harley7001/img/`):

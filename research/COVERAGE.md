@@ -571,3 +571,37 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
   the 413 consul and agent cards gave none (`mexico5`). Nationaal Archief 2.01.08 inv. 301, 315, 326 and 358 were viewed at every fourth scan.
 - **Left, listed in the lane READMEs:** 20 Penn volumes (`penn4`); about 17 Fagel numbers and most of 2.01.08 (`nordic2`; inv. 269, 271 and 272 were paged in full and 249, 250 in part by Team CIARA, 24 Dec 2026, issue #3636; still open: 245-247, 268, 302-305, 314, 316, 327-331, 344, 356, 363A, 395, 417, 221-225, 306-308, 330-332 and 88-91); DCXXI boxes 11-17 (`mexico5`).
 - **Not done:** US newspapers (Library of Congress refusals); the Italian state archives (closed to scripts).
+
+## BnF Greek manuscripts, 25 Dec 2026 (`sweep_2026-12-25_bnf_greek`)
+
+Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément grec 223 and 636), each with its own target; one row left open (Grec 2558 f. 42r, 22 signs).
+
+- **Swept:** Ruelle's 1913 list and Omont's index; the text of 4,428 online notices (Grec, Supplément grec, Coislin); the first five and last six images of 258 digitised volumes on medicine, magic, astrology, alchemy or divination.
+- **Not swept:** the end leaves of the other 3,300 or so digitised volumes (about 36,000 images), and the insides of all volumes beyond the leaves named in a notice or a printed list. Two of the five texts were in no catalogue, so this is
+  the best vein left. Also about 800 volumes without images, the 563 shelfmarks missing from the online notices (Omont's index only), and Greek papyri.
+- **Route:** `openapi.bnf.fr` IIIF and BnF Archives et manuscrits by curl; no bot check met.
+
+## BnF early Latin manuscripts, 5th to 9th century (25 Dec 2026, `sweep_2026-12-25_bnf_latin_early`)
+
+- **Swept:** cipher terms in Archives et manuscrits; Bischoff 1954 read in full for BnF items; first and last leaves of 12 early books. 3 rows: Latin 7503 f. 92v (numeral row, read in part by Bischoff, fuller reading proposed), Bischoff no. 59 (unread, wrong shelfmark "NAL 1489", not located), Latin 12048 f. 264r (probable reading only). Latin 2772, 2824, 974 and NAL 1443 are read.
+- **Still unswept:** paging of the other pre-900 Latin books (lists: CLA V, Bischoff *Katalog* III), Greek books before 900, papyri. Coptic: see the next section.
+
+## BnF Coptic manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_coptic`)
+
+- **Swept:** cipher terms in Archives et manuscrits (0 hits); Copte 102, 132 (1), 151, 155, 156, 161 (6), 161 (9), 162, 163, 164 and 166 viewed whole at contact-sheet size; the colophons of 129 (12) f. 42, 131 (7) f. 35v and 132 (1) enlarged. **No cipher, 0 candidates.** Weak negative: the usual Coptic cipher uses ordinary Coptic letters and can pass for plain text at that size. The magic words of PGM IV (Suppl. grec 574) and the other PGM were tested against that cipher: nothing above chance (`magic_words_test.py`).
+- **Still unswept:** Copte 165 (II) and 174.82 (unpublished magical papyri, not digitised), Copte 133 and 161 (1) (mostly unviewed), 129, 130 and 131 beyond the leaves above, the bound books; Doresse, Wisse 1979 and Delattre 2023 (lists of Coptic cryptograms, not accessible online).
+
+## BnF Hebrew manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_hebrew`)
+
+- **Swept at catalogue level:** Hébreu and Samaritain, through Zotenberg 1866 (full text, two scans) and 60-odd terms in Archives et manuscrits. **0 candidates.** The only running cipher named is Hébreu 881, 882 and 1294 (c. 1600), already `targets/hebreu881-882`; the "alphabet crypté" of Hébreu 603 ff. 124-126 is seven angel seals (images seen).
+- **Still unswept:** paging (openapi.bnf.fr gave HTTP 429 after about 25 images): Hébreu 633, 632, 326, 763, 394, 851, 1165, 1456 first, then colophons and flyleaves of the dated volumes; Hebrew-language terms.
+
+## BnF Arabe, Persan and Turc: catalogue terms (30 Nov 2026, re-run 25 Dec 2026, `sweep_2026-11-30_bnf_oriental`)
+
+- **Swept at catalogue level:** 17 transliterated and French cipher terms in Archives et manuscrits. The first run lost hits grouped under one heading; the re-run with the fixed `bnf_am.py` reads every hit and adds 13 Oriental rows. **0 candidates**, one more alphabet lead (Arabe 2595 ff. 136v-148v).
+- **Still unswept:** paging of Arabe 2680 ff. 16-47 and Arabe 2716 ff. 151v-167 (letter science, like Arabe 2698, whose index entry does not name its cipher page); the shelfmarks in 17 Vajda index rows that the adapter drops by rule.
+
+## BnF Latin manuscripts, 10th to 13th century (25 Dec 2026, `sweep_2026-12-25_bnf_latin_pilot`)
+
+- **Sampled:** 50 digitised books, first and last leaves (481 page images), and the head and foot margins of NAL 239 and Latin 2987 throughout. **No new cipher.** 2 rows, both from the BnF catalogue: Latin 2335 f. 106r (vowel cipher, read here) and Latin 2819 f. 84v (30 red letters, unread).
+- **Still unswept:** the other books of the period, and the inner pages of these. Paging them is not recommended on this result; the catalogue's own cryptography entries are the better route.

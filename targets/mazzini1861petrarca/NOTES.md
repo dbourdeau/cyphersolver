@@ -1,16 +1,17 @@
-# Twenty-eight Mazzini cipher letters, 1861-1866, key Petrarca, Triumphus Mortis I 166-172 (not in the catalogue)
+# Thirty-one Mazzini cipher letters, 1859-1870, key Petrarca, Triumphus Mortis I 166-172 (not in the catalogue)
 
-Status: in progress (read in part). 117 of 155 cipher words read with nothing changed (75%); 35 more with marked
-letters or a marked word, counted as holes; 3 not read. Six letters are under 60% and marked "decoded, not read": VMDCCXLI, VMDCCXLV, VMDCCCCXCVI,
-VMMCXLVI, VMDCCLXXIV, VMMMCCXIII. On 25 Dec 2026 warrofua added two letters (issue #3625), the marked words (issue #3626) and six more letters of
-1862-1866 (issues #3733 and #3736); VMMMCCXIII was recorded first by bdudout (22 Dec 2026). None of the letters is in
+Status: in progress (read in part). 121 of 161 cipher words read with nothing changed (75%); 37 more with marked
+letters or a marked word, counted as holes; 3 not read. Seven letters are under 60% and marked "decoded, not read": VMDCCXLI, VMDCCXLV, VMDCCCCXCVI,
+VMMCXLVI, VMDCCLXXIV, VMMMCCXIII, VDLXIX. On 25 Dec 2026 warrofua added two letters (issue #3625), the marked words (issue #3626) and six more letters of
+1862-1866 (issues #3733 and #3736); VMMMCCXIII was recorded first by bdudout (22 Dec 2026). On 26 Dec 2026 three letters outside
+those years were added (warrofua, issues #3947 and #3948): VDLXIX of 1859 and two of April 1870. None of the letters is in
 the catalogue. The key is in print (Sinagra, below); the edition prints the verse groups without a decipherment
 (except autograph glosses for four groups of VMMDXCIII, counted here as read from that printed decipherment).
 
 ## What it is
 
-Twenty-eight letters of Mazzini, 1861-1866, printed in Scritti editi ed inediti, Edizione Nazionale vols. LXXI-LXXIX and LXXXII, with
-cipher groups in one verse key: nineteen to Maurizio Quadrio (Milan, then Lugano), six to Sara Nathan (Florence, Lugano),
+Thirty-one letters of Mazzini, 1859-1870, printed in Scritti editi ed inediti, Edizione Nazionale vols. LXV, LXXI-LXXIX, LXXXII and LXXXIX, with
+cipher groups in one verse key: nineteen to Maurizio Quadrio (Milan, then Lugano), eight to Sara Nathan (Florence, Lugano), one to Rosolino Pilo (Genoa),
 one each to Giuseppe Guerzoni (Milan) and Giovanni Grilenzoni (Lugano), one more to Quadrio's circle. The same letters
 also use plain numbers for names (e.g. 192 [Milano], 140 [Commissione], 222 [in]) whose meanings the editors print in
 brackets; that number code is a separate system and is not part of this entry.
@@ -72,6 +73,9 @@ transcription.txt names the line IV of each letter.
 | VMMMCLIII | A | 9/12 |
 | VMMMCCXIII | A | 1/2 |
 | VMMMCCXVII | A | 1/1 |
+| VDLXIX | A | 2/4 |
+| VMMMMCXXXI | A | 1/1 |
+| VMMMMCXXXVII | A | 1/1 |
 
 The count takes only words the key gives as printed. The words marked on 25 Dec 2026 (NOTES, Transcription doubts) are holes in this table.
 
@@ -81,7 +85,7 @@ Gemini agent applied them to the verse-cipher letters of vols. LXXI-LXXIX (17 De
 the page images and decoded with its own decoder. An earlier draft of this entry said the key was found by testing
 verse passages; that was wrong, and is corrected here.
 
-control.py: 117 of 117 checkable words with the real key; 2000 shuffles of the letters inside each key line give at most 3
+control.py: 121 of 121 checkable words with the real key; 2000 shuffles of the letters inside each key line give at most 3
 (mean 0.14).
 
 ## The I/1 and II/11 confusion (issue #3626, 25 Dec 2026)
@@ -118,6 +122,14 @@ All numbers were compared with the page images in the review, with no difference
 - VMMMCCXIII (1 August [1866], to Sara Nathan) was transcribed twice from the page image, the second time blind, and decoded by Anthropic Claude Opus 5.6, directed by Brice Dudout (bdudout), on
   22 Dec 2026, and left out of the counts then because two groups were too few to test. VMMMCLIII shows the key in use that summer, so it is counted now. One of its two words is marked: decoded, not read.
 - The edition notes (vol. LXXIV p. 115 n. 1) that the number 193 stands in the cipher list used with Quadrio beside "I.3.4.IV.6.II.16.3.", a person it could not identify. This is the open group vmdccxlv.g02.
+
+## Letters of 1859 and 1870 (issues #3947 and #3948, 26 Dec 2026)
+
+- VDLXIX (23 December 1859, to Rosolino Pilo, vol. LXV pp. 357-359). The edition explains 16 groups in brackets and leaves four bare; warrofua reports that the first printing (1911) marks these
+  four with "[?]". Only the four are counted here. Two come out exactly: bedfordro + W in clear (between "8" and "Holborn": the address of William Shaen) and gen. (Genoa).
+  Mess[ina] needs 11 where the national edition has II; warrofua reports 11 in the printing of 1911. Viag[gio] needs a changed number. Both stay holes. The letter uses line IV of scheme a.
+- VMMMMCXXXI (8 April 1870, in English) and VMMMMCXXXVII (13 April 1870), both to Sara Nathan, vol. LXXXIX pp. 78 and 88: one place name each, nervi and sturla, exact. They show the key in use nine years after
+  the first letters to Quadrio. Neither uses line IV.
 
 ## Transcription doubts
 
@@ -178,6 +190,11 @@ VMDCCCCXXII g05, VMDCCXXIV g07). The review of issue #3626 corrected VMMDLXXIII 
 - vmmmccxiii.g02 `II.1.2.14.3.7.8.` - read: chie[s]a; checked: image, decode, transcription; key gives chieza; 7 as 4 (warrofua, issue #3736). Counted as a hole.
 - none other in the seven letters of issues #3733 and #3736.
 
+Letters added on 26 Dec 2026:
+
+- vdlxix.g01 `IV.II.7.3.16.` - read: [mess]; checked: image, decode, transcription; key gives zeu; the national edition prints II; warrofua reports 11 in the first printing of 1911 (not seen in the review), which gives mess, Mess[ina] (warrofua, issue #3948). Counted as a hole.
+- vdlxix.g04 `I.20.45.2.IV.22., etc.` - read: v[i]ag.; checked: image, decode, transcription; key gives v#ag; no line has 45 letters; 5 gives i (viag[gio]) (warrofua, issue #3948). Counted as a hole.
+
 ## Remaining gaps
 
 Each hole, with the key's output (under the line IV its letter uses), and its blocker. The first retry (both line IVs, every
@@ -218,10 +235,12 @@ did (issue #3626), and 22 of the 25 remaining holes of the first nineteen letter
 - vmmmcliii.g09 `VI.23.6.7.` (key gives gel; proposed ge[r].) - blocker: needs-physical-access: 7 as 2; the autograph would show whether the print or Mazzini slipped
 - vmmmcliii.g10 `VI.2.12.18.16.9.` (key gives roich; proposed ro[c]ch.) - blocker: needs-physical-access: 18 as 8; the autograph would show whether the print or Mazzini slipped
 - vmmmccxiii.g02 `II.1.2.14.3.7.8.` (key gives chieza; proposed chie[s]a) - blocker: needs-physical-access: 7 as 4; the autograph would show whether the print or Mazzini slipped
+- vdlxix.g01 `IV.II.7.3.16.` (key gives zeu; proposed [mess]) - blocker: needs-physical-access: the national edition prints II; warrofua reports 11 in the first printing of 1911 (not seen in the review), which gives mess, Mess[ina]
+- vdlxix.g04 `I.20.45.2.IV.22., etc.` (key gives v#ag; proposed v[i]ag.) - blocker: needs-physical-access: no line has 45 letters; 5 gives i (viag[gio])
 
 ## Escalation
 
-- [x] siblings: the same key reads Mazzini's letters to Rosolino Pilo of Dec 1859 - Mar 1860 (vols. LXV, LXVII), whose meanings T. Palamenghi-Crispi printed in brackets; found after this reading, they confirm the key and are not part of this entry. A letter of 1863 on vol. LXXVI pp. 210-211 uses lines up to X and is another key: Inferno XX, the key of mazzini1864brusco (issue #3051).
+- [x] siblings: the same key reads Mazzini's letters to Rosolino Pilo of Dec 1859 - Mar 1860 (vols. LXV, LXVII), whose meanings T. Palamenghi-Crispi printed in brackets; found after this reading, they confirm the key and are not part of this entry, except four groups of VDLXIX that he left open. A letter of 1863 on vol. LXXVI pp. 210-211 uses lines up to X and is another key: Inferno XX, the key of mazzini1864brusco (issue #3051).
 - [x] clear-pages: the clear text around each group fits the decoded words (place names on the Alpine front, Milan contacts, the Lakes).
 - [x] print: the key is printed by Sinagra; no decipherment of these nineteen letters was found in print. The Edizione Nazionale's notes give none except the four autograph glosses in VMMDXCIII (PRIOR_ART.md).
 - [x] known-keys: both of Sinagra's Petrarch line IVs are applied (key A, key T); Dante (Inferno I, XX; Purgatorio XXIV), Byron, Foscolo, Manzoni, Berchet do not read these groups.
@@ -232,7 +251,7 @@ did (issue #3626), and 22 of the 25 remaining holes of the first nineteen letter
 ## Checks
 
 - `python3 replay.py --write`; `python3 docs/_replay.py mazzini1861petrarca --check`.
-- `python3 control.py`: 117/117 checkable words; 2000 line-wise shuffles max 3.
+- `python3 control.py`: 121/121 checkable words; 2000 line-wise shuffles max 3.
 - `docs/_check_profile.py`, `docs/_check_terms.py`, `docs/_check_reading.py`: results in the PR.
 
 ## Who
@@ -251,3 +270,5 @@ issue #3600). All groups were compared with the page images in the review.
 
 Six letters of 1862-1866 and the marked word in VMMMCCXIII (25 December 2026): warrofua, with Anthropic Claude (issues #3733 and #3736; CC BY 4.0, statement in issues #3719 and
 #3726). VMMMCCXIII: first transcription and decoding directed by bdudout (22 December 2026).
+
+Three letters of 1859 and 1870 (26 December 2026): warrofua, with Anthropic Claude (issues #3947 and #3948; CC BY 4.0). No person has checked them.

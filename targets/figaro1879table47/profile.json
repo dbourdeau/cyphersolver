@@ -345,6 +345,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 384 tokens, 37 types, fr-modern order 4: reading -2.219 per letter; random keys -7.071 (z 7.0); key annealed onto shuffled ciphertext best -3.403 (mean -3.455, z 17.6); annealer on the real text -2.837. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Added catalogue 5923 (1886-05-08, 2 F.) under comparisons/5923/ (outside the reading claim; decoded, not read, 2 of 10 words exact: me, par; group 6 read as v04l = trah). Prior work by Reinhard (CATALOGUE.md line 377, November 2026) and Daniel Navarro Leiva (6 December 2026) credited; first_break remains false.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -421,6 +427,12 @@
     "role": "key or decipherment used",
     "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md",
     "note": "Published the transcription, key and reading used here."
+   },
+   {
+    "who": "agp1p7",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Comparison transcription and Table 47 check of catalogue 5923 (comparisons/5923/, decoded, not read), with AI assistance (Gemini)."
    }
   ],
   "texts": [

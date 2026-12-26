@@ -24,7 +24,7 @@ private communication by letters.
 I presume you will hear of a late proclamation, touching
 the importation of French wines. We expect to understand
 how you do resent it, which will not be much valued; for if
-⟦wee doe our […]⟧, in ⟦[…] […] […]⟧, say ⟦your turne⟧, will be ⟦[…]⟧, to be ⟦swalowed⟧,
+⟦wee doe our busenes⟧, in ⟦[…] [?the] souldiery⟧, say ⟦your turne⟧, will be ⟦next⟧, to be ⟦swalowed⟧,
 which is to be seasonably thought upon. In the mean time,
 all courses are to be put in practice, that make for the present power, so far as engagements to be taken from all
 persons in trust and office for their conformity, which as it is
@@ -35,7 +35,7 @@ assistance of foot and horse, upon apprehension of some fears
 from malignants, but yet do press for a proceeding against
 all such as have acted against the Covenant, which makes
 the meaning to be very mystical to such as understand the
-different inclinations, which agree only in this that, ⟦[…] […] […] […]⟧,
+different inclinations, which agree only in this that, ⟦[?the] [?papists] [?and] chaualier⟧,
 are the sole ⟦persons⟧, to be confounded. Here we
 talk of Rupert being at liberty by the advantage of these
 boisterous winds; and some losses are complained of. The
@@ -54,4 +54,4 @@ September 6th, 1649.
 
 ## Reading notes
 
-Double brackets enclose cipher. Everything outside them in the letter is Bell’s clear print. Each […] counts as one estimated word. The extent of 133, 236, 232 and the run 238, 73, 37 is unknown. The last run counts as one hole. Group 236 occurs twice.
+Double brackets enclose cipher. Everything outside them in the letter is Bell’s clear print. Each […] counts as one estimated word. The extent of 133, 236, 232 and the run 238, 73, 37 is unknown. The last run counts as one hole. Group 236 occurs twice. Since 26 Dec 2026 (issue #3994) 26, 71, 72 and 74 are taken as marks after a finished word. A word in the form [?word] is a proposal and counts as a hole: the (236) and and (232) by the sense, papists (the numbers give papistg). 133 may be Ireland, by the sense only.

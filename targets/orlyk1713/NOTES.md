@@ -39,15 +39,24 @@ Status: written up (the text is the contemporary decipherment's; the key was reb
 - Values the 1713-1714 key lacks or has differently are in `key_1723_gloss.tsv`. Replay: `replay.py` (0 unmarked
   differences over 141 words). Statistical test: pass (`validation.tsv`). Holdout figures above are not affected.
 
+## Second copy of image 0140 (issue #4079, 25 Dec 2026)
+
+The first 40 of the 43 groups of image 0140, the page that the frozen key had never met, were copied again before this folder was opened, and then the gloss was read. 38 of 40 agree. At the second *ni* of "Domini" the new copy has 241 for our 221; the author takes 221 as right. At "Extra-or-dinarii" it has 283 for our 233 (see Transcription doubts).
+
+With the frozen key of 13 December alone, the new copy gives the words of the gloss: *legati extra..dinarii*, *domi(ni) sancti saphoreni*, *calamitate(s)*. The exceptions are 447 and 461, already noted here, and 233, which the frozen key does not have.
+
+Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. Images 0141 to 0143 were not copied again.
+
 ## Transcription doubts
 
 - 42 (0141R run 5, "matre-") - read: 42; checked: image, decode, transcription; the figure is a 2; the key has g where the gloss reads m, a clerk's slip
 - 166 and 170 (0143 run 1) - read: 166, 170; checked: image, decode, transcription; clear on the image; the gloss needs ta and tu (266, 270 in the table)
 - 208 (0142R run 4, "famil-") - read: 208; checked: image, decode, transcription; clear on the image; 208 is le where the gloss needs li (209)
+- 233 (0140, "Extra-or-dinarii") - read: 233; checked: image, transcription; the middle figure lies under the line drawn through the run, and a second AI reader has 283 (issue #4079). The value *or* in `key_1723_gloss.tsv` rests on this one place, so the gloss cannot decide.
 - 461 (0140, after "Saphorin") - read: 461; checked: image, decode; clear on the image; the gloss has nothing for it
 - 160 130 and the figure below the line (end of 0142 left page) - read: 160 130, with 208 written below as a catchword or carry-over; checked: image, decode, transcription; the next page repeats 160 130 208 ("facile")
 
-No person has compared the cipher figures with the Riksarkivet images. Image 0140 has had one AI reader.
+No person has compared the cipher figures with the Riksarkivet images. Image 0140 has had one AI reader, and a second for its first 40 groups (issue #4079).
 
 ## Remaining gaps
 

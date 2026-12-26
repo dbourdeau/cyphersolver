@@ -1,54 +1,96 @@
 # Jean Bazin cipher key (Cracow, 15 September 1573; BnF Cinq cents de Colbert 338, pp. 189-198)
-# G01..G50 match frozen verification/key_v1.tsv identically; G51 separates plain closed circle o (= f) from horned sigma G34 (= p).
-# code	value	shape	category
-G01		/	null
-G02		//	null
-G03	a	+	letter
-G04	a	w	letter
-G05	a	s	letter
-G06	b	4	letter
-G07	c	h	letter
-G08	d	q	letter
-G09	d	delta	letter
-G10	d	p	letter
-G11	e	long-s	letter
-G12	e	r	letter
-G13	e	alpha	letter
-G14	e	pi	letter
-G15	f	tau-dot	letter
-G16	g	at-spiral	letter
-G17	g	2	letter
-G18	g	8	letter
-G19	g	double-bar	letter
-G20	h	loop-descender	letter
-G21	h	i-dot	letter
-G22	i	xi	letter
-G23	i	N	letter
-G24	l	n	letter
-G25	l	double-dagger	letter
-G26	l	figure-eight	letter
-G27	m	y	letter
-G28	m	p-bar	letter
-G29	n	g	letter
-G30	n	F	letter
-G31	o	7	letter
-G32	o	m	letter
-G33	o	f-hook	letter
-G34	p	sigma-cap	letter
-G35	p	b	letter
-G36	p	B-six	letter
-G37	q	c	letter
-G38	q	eta	letter
-G39	r	hash	letter
-G40	r	d	letter
-G41	s	k	letter
-G42	s	lambda-backslash	letter
-G43	s	tilde	letter
-G44	t	phi	letter
-G45	u	tau-plain	letter
-G46	u	ezh-3	letter
-G47	u	a-loop	letter
-G48	u	x-cross	letter
-G49	x	square	letter
-G50	y	theta	letter
-G51	f	plain-o	letter
+# G01..G51: key and codes by tttzqw (with Gemini 4 Carbon); G01, G03..G50 match frozen verification/key_v1.tsv; G51 separates plain closed circle o (= f) from horned sigma G34 (= p).
+# Changed 25 Dec 2026 (KubaFracek, with Claude): G02 // is c, not a null. New codes G52 on: shapes of pp. 191-194 that stood under a code of another shape or value.
+# On pp. 191-194 every code is one shape. On pp. 189-190 and 195-198 G01..G51 are the older labels, some of which cover two shapes (NOTES.md); G16 there mostly stands at a printed ss.
+# Two letters in the value column = one sign for both. Older key: main_files_before_2026-12-25/.
+# Last column, what the value rests on for pp. 191-194. ciphertext = found on pp. 191-192 from the older key and a French letter model, fixed before the print was opened;
+#   tested = the shape was also met in the held-out test on pp. 193-194; print 1867 = FITTED with the printed text open, no test speaks for it.
+# code	value	shape	category	basis on pp. 191-194
+G01		/	null	ciphertext, tested
+G02	c	//	letter	print 1867 (was null; the c was seen in the decode, settled with the print open)
+G03	a	+	letter	ciphertext, tested
+G04	a	w	letter	ciphertext, tested
+G05	a	s	letter	not used there; older key
+G06	b	4	letter	ciphertext, tested
+G07	c	h	letter	ciphertext, tested
+G08	d	q	letter	ciphertext, tested
+G09	d	delta	letter	ciphertext, tested
+G10	d	p	letter	not used there; older key
+G11	e	long-s	letter	ciphertext, tested
+G12	e	r	letter	ciphertext, tested
+G13	e	alpha	letter	ciphertext, tested
+G14	e	pi	letter	ciphertext, tested
+G15	f	tau-dot	letter	not used there; older key
+G16	g	at-spiral	letter	not used there; older key
+G17	g	2	letter	ciphertext, tested
+G18	g	8	letter	not used there; older key
+G19	g	double-bar	letter	not used there; older key
+G20	h	loop-descender	letter	not used there; older key
+G21	h	i-dot	letter	not used there; older key
+G22	i	xi	letter	ciphertext, tested
+G23	i	N	letter	ciphertext, tested
+G24	l	n	letter	ciphertext, tested
+G25	l	double-dagger	letter	not used there; older key
+G26	l	figure-eight	letter	not used there; older key
+G27	m	y	letter	not used there; older key
+G28	m	p-bar	letter	ciphertext, tested
+G29	n	g	letter	ciphertext, tested
+G30	n	F	letter	ciphertext, tested
+G31	o	7	letter	ciphertext, tested
+G32	o	m	letter	ciphertext, tested
+G33	o	f-hook	letter	ciphertext, tested
+G34	p	sigma-cap	letter	ciphertext, tested
+G35	p	b	letter	ciphertext, tested
+G36	p	B-six	letter	not used there; older key
+G37	q	c	letter	ciphertext, tested
+G38	q	eta	letter	not used there; older key
+G39	r	hash	letter	ciphertext, tested
+G40	r	d	letter	ciphertext, tested
+G41	s	k	letter	ciphertext, tested
+G42	s	lambda-backslash	letter	ciphertext, tested
+G43	s	tilde	letter	not used there; older key
+G44	t	phi	letter	ciphertext, tested
+G45	u	tau-plain	letter	ciphertext, tested
+G46	u	ezh-3	letter	ciphertext, tested
+G47	u	a-loop	letter	ciphertext, tested
+G48	u	x-cross	letter	ciphertext, tested
+G49	x	square	letter	older key; print 1867 (the new ciphertext run gave n)
+G50	y	theta	letter	not used there; older key
+G51	f	plain-o	letter	ciphertext, tested
+G52	a	g	letter	ciphertext, tested
+G53	a	vv	letter	ciphertext, tested
+G54	a	8	letter	ciphertext, tested (g at the 2 places tested: 8 and 8b not always distinct)
+G55	a	cb	letter	print 1867
+G56	b	oo	letter	ciphertext, tested
+G57	cc	xh	letter	ciphertext, tested
+G58	e	oe	letter	ciphertext, tested
+G59	ee	2L	letter	print 1867
+G60	f	T	letter	ciphertext, tested
+G61	ff	RE	letter	ciphertext, tested
+G62	g	8b	letter	ciphertext, tested
+G63	h	Q	letter	ciphertext, tested
+G64	h	rn	letter	ciphertext, tested
+G65	i	I	letter	ciphertext, tested
+G66	i	s8	letter	ciphertext, tested
+G67	l	++	letter	ciphertext, tested
+G68	ll	dd	letter	ciphertext, tested
+G69	m	y	letter	ciphertext, tested
+G70	m	mm	letter	ciphertext
+G71	mm	BB	letter	ciphertext, tested
+G72	nn	A	letter	ciphertext
+G73	o	L	letter	ciphertext, tested
+G74	p	b	letter	ciphertext, tested
+G75	pp	mh	letter	ciphertext, tested
+G76	q	nc	letter	ciphertext, tested
+G77	rr	6f	letter	ciphertext, tested
+G78	s	lam	letter	print 1867 (s or z, undecided)
+G79	s	wb	letter	print 1867 (s or z, undecided)
+G80	s	kl	letter	print 1867
+G81	ss	@	letter	ciphertext, tested
+G82	tt	bD	letter	print 1867
+G83	u	ax	letter	ciphertext, tested
+G84	u	te	letter	ciphertext
+G85	uu	dn	letter	print 1867
+G86	x	ee	letter	ciphertext, tested
+G87	y	z	letter	ciphertext, tested
+G88	y	th	letter	ciphertext, tested

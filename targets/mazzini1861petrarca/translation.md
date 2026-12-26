@@ -114,4 +114,16 @@ I think that instead of M. old **Bellinz[ona]** would suit the case better. The 
 
 If you can have the enclosed delivered, though it is late and probably useless today, do it **tomorrow**. I hear of the wedding on the 12th.
 
+## vdlxix: to Rosolino Pilo, a Genova, [Zurigo], 23 dicembre 1859
+
+Copies must be sent straight to [Messina], and to Sicily in general. [..] William Shaen, 8 **Bedford Ro**w, Holborn, is a good address too. [..] It is too late now to change and come to **Gen[oa]**. But do not doubt: I shall make a short stop. [..] If the friends you name were convinced of this, they would help with money for the [journey].
+
+## vmmmmcxxxi: to Sara Nathan, 8 April [1870]
+
+You know by this time, dear, that the friend is at **Nervi**. (The letter is in English.)
+
+## vmmmmcxxxvii: to Sara Nathan, 13 aprile [1870]
+
+to the friend who, as you know, is now at **Sturla**.
+
 Words marked as changed in reading.md (NOTES.md, Transcription doubts) are translated here as proposed by warrofua (issue #3626); they are proposals, not output of the key.

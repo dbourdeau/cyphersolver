@@ -46,12 +46,12 @@ KIND_NOTES = {
 
 # Folders the rules below cannot place from their name.
 OVERRIDE = {
-    'harness': 'tooling', 'sweep_2026-12-18_qalamos': CROSS, 'sweep_2026-12-24_penn_ljs455': US,
+    'harness': 'tooling', 'sweep_2026-12-18_qalamos': CROSS, 'sweep_2026-12-24_penn_ljs455': US, 'sweep_2026-12-25_bnf_greek': FR,
     'archive_sweep_2026-10': 'tooling',
     'catalogue_review_20261020': 'vetting', 'sweep_2026-11-22_catalogue_review_pr910': CROSS, 'frame_check_2026-10': 'vetting', 'latam_vetting': 'vetting',
     'verify_2026-10': 'vetting',
     'dudout_2026-10-29': 'contributed', 'dudout_sarmiento_ms2093': 'contributed', 'dudout_dorffler1773': 'contributed',
-    'laurens_bourdieu_1782': 'contributed', 'wujing1044': 'contributed', 'issue_leads_2026-12-01': 'contributed', 'issue_leads_2026-12-03': 'contributed', 'issue_leads_2026-12-03_lead2253_split': 'contributed', 'carlotti1917_ddi': 'contributed', 'digby1645_rothwell_key': 'contributed',
+    'laurens_bourdieu_1782': 'contributed', 'wujing1044': 'contributed', 'issue_leads_2026-12-01': 'contributed', 'dudout_leads_2026-12-25_issue3966': 'contributed', 'issue_leads_2026-12-03': 'contributed', 'issue_leads_2026-12-03_lead2253_split': 'contributed', 'carlotti1917_ddi': 'contributed', 'digby1645_rothwell_key': 'contributed',
     'catalogue_harvest': 'survey', 'cryptoole': 'survey', 'oldest': 'survey', 'top50': 'survey', 'schmeh_ebl': 'survey', 'mtc3': 'survey',
     'siena2308': 'survey',
     'figaro_1887_1888_polyphone': 'contributed',

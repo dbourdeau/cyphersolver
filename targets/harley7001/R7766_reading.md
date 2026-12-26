@@ -9,14 +9,17 @@ Holes: `reading.txt`'s {conjectures} are written `[?word]` (a word the key does 
 alphabetical slot and context); `[90]` an unread group; letters supplied inside a word in [ ]; (ir) and the gloss
 "(i.e. safe)" are `reading.txt`'s.
 
+Changed 26 Dec 2026 after issue #4044 (warrofua): [?oncle] for [?patron], "I [?conceive]" for "i[s] [?conceived]", "b[?y] [487]ing" for "bu[t] [?pressing]",
+[?answer] for [90]. All four stay conjectures.
+
 ## Reading
 
-*It is to be seriously considered what is to be done* in case a proclamation shall goe out against my [?patron] as
+*It is to be seriously considered what is to be done* in case a proclamation shall goe out against my [?oncle] as
 against the last [?Lord Keeper]. For as to the one side, I am of opinion they have not enough against him to
 confiscate his fortune, and they would be [?willing] to take the advantage of his refusall to return upon the(ir)
 summons. So on the other side, I do not find how his person can be strong (i.e. safe) if he shall return. The only
-[?way] i[s] [?conceived] to be that [?His Majesty] will please to preuent that cause if they purpose to take it,
-bu[t] [?pressing] that [?Mr Forster] [?should] give in his [90]; but God knows why that will suit.
+[?way] I [?conceive] to be that [?His Majesty] will please to preuent that cause if they purpose to take it,
+b[?y] [487]ing that [?Mr Forster] [?should] give in his [?answer]; but God knows why that will suit.
 
 *Sir William St Ravy (as I hear) parts this day for England, but I do but hear it from others, for he comes not at
 us.* I am [?informed] he has done [?Mr Forster] no good [?offices] here, and that he will not do him the best in

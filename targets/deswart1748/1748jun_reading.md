@@ -1,0 +1,13 @@
+# Marcellus de Swart to the griffier of the States General, St Petersburg, 4 June 1748 (NL-HaNA 1.10.29 inv. 4010, scans 14 right and 15 left)
+# ⟦ ⟧ = written in numbers, the rest in clear. Inside ⟦ ⟧ the words stand as the code book gives them (key_book.tsv, decode.py), in its spelling;
+# abbreviations of the book are written out. [word] = the numbers do not give this word (a clerk's slip, or a value not known); it is taken from the
+# clear copy of the time (1748jun_clear_copy.txt) and is a hole in the count. {+n} = one figure
+# is a slip and is corrected (slips.tsv). [?] = a letter too many. Capitals, punctuation and paragraphs are ours.
+
+⟦Dat de tydinge van het teykenen van de preliminaire vredes articulen alhier niet seer aengenaam kan syn, principalyk wegens de daer by gestipuleerte garantie der possessien van den Coningh van Pruyssen, sal aen U Weledele gestrenge [?] gebleeken syn [by de] note, door dit Ministerie aan den Ambassadeur van Groot Brittannien en [my] op den twee en twintigste Mey ter hand gestelt, en s dags daer na door een expresse aen onse respective hoven gesonden. Ick geloove oock niet, dat Haere Rus Keyserlyke Majesteit ooyt daer toe te [brengen] sal syn, die possessien mede te garanderen, gelyk de Cancelier ons verseekert heeft. Voor het overige attribueert men dit geheele werk der pr{+e}liminairen enkel en alleen aen het hof van Groot Brittannien, dat men segt daer door weder een nieuwe blyk gegeven te hebben, hoe dat voortaan geen de minst staet op desselfs verbindenissen en verseekeringen gemaekt moet werden; immers is my genoeg te [kennen] gegeven, dat dit hof sig beswaerlyk ooyt in eenige sake met dat van Engeland [zal] in laten, en dat men geen het minst credit voor het selve meer over heeft.
+
+De presenten door Haer hoog mogende voor de Ministers van dit hof geschickt, hebbe ick heden agt dagen aen deselve overgegeven⟧ Op Sodanige Wijse als ik de Eere gehad hebbe bij mijne Gehoorsaemste Voorige van den 21n May aen UWelEdele Gestrenge te berigten.
+
+De Heeren Ambassadeurs van den Keizer en Groot-Brittannien hebben voorgisteren ieder een Courrier van Haar Hoff ontfangen met Depeches nopende het teekenen der Præliminaire Vreedens Articulen tot Aken, ⟦van welckers eygentlyken inhoud sy my noch niets gecommuniceert hebben, hebbende my gisteren avond gesegt, dat die noch selfs niet doorlesen hadden, alsoo wy eerst gisteren morgen van het land te rug gekomen waeren, daer wy voorgisteren met de Cancelier wegens desselfs geboorte dag gegaen waeren.⟧
+
+Voor 't Overige heb ik de Eere UWelEdele Gestrenge te bevelen in de Genadige bescherminge des ...

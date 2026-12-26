@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "mazzini1861petrarca",
- "title": "Twenty-eight Mazzini cipher letters, 1861-1866 (not catalogued): Petrarca's Triumph of Death as key; Venetia and the Alpine passes, bombs and 'four' of something, the Lakes, Galicia, Serbia, Hungary and a rising 'this side of the Po'; Valtellina, Sondrio and the Tyrol in 1866",
+ "title": "Thirty-one Mazzini cipher letters, 1859-1870 (not catalogued): Petrarca's Triumph of Death as key; Venetia and the Alpine passes, bombs and 'four' of something, the Lakes, Galicia, Serbia, Hungary and a rising 'this side of the Po'; Valtellina, Sondrio and the Tyrol in 1866",
  "documents": [
   {
    "id": "vmccccvi",
@@ -786,6 +786,92 @@
     "source": "https://archive.org/details/scrittieditiedin82mazz",
     "notes": "warrofua, with Anthropic Claude, from the page images (issue #3736); compared number by number with the page image in the review: no difference."
    }
+  },
+  {
+   "id": "vdlxix",
+   "read": "not read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXV (Epistolario), letter VDLXIX, pp. 357-359 (Internet Archive scrittieditiedin65mazz); first printed by T. Palamenghi-Crispi, G. Mazzini, Epistolario inedito (1911), pp. 253-255",
+   "date": "[Zurich], 23 December 1859",
+   "year": 1859,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Rosolino Pilo, a Genova",
+   "language": "Italian",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The edition explains 16 other groups of this letter in brackets; the four here are left open",
+    "partial": true
+   },
+   "length": {
+    "tokens": 19,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin65mazz",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3948); compared number by number with the page image in the review: no difference."
+   }
+  },
+  {
+   "id": "vmmmmcxxxi",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXIX (Epistolario), letter VMMMMCXXXI, p. 78 (Internet Archive scrittieditiedin89mazz)",
+   "date": "8 April 1870",
+   "year": 1870,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Sara Nathan",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 5,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin89mazz",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3947); compared number by number with the page image in the review: no difference."
+   }
+  },
+  {
+   "id": "vmmmmcxxxvii",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXIX (Epistolario), letter VMMMMCXXXVII, p. 88 (Internet Archive scrittieditiedin89mazz)",
+   "date": "13 April 1870",
+   "year": 1870,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Sara Nathan",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 6,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin89mazz",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3947); compared number by number with the page image in the review: no difference."
+   }
   }
  ],
  "system": {
@@ -830,7 +916,7 @@
    "Anthropic Claude Opus 5.5 (all groups checked on the page images with three corrections, key edition found, readings, checks, this folder)"
   ],
   "first_date": "2026-12-17",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -932,6 +1018,24 @@
    ],
    "what": "control.py over all twenty-eight letters: 117/117 checkable words; 2,000 line-wise shuffles mean 0.14, max 3.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Anthropic Claude: the known key on two letters of April 1870 and on four groups of a letter of 1859 (issues #3947, #3948). 4 of the 6 words come out as printed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py over all thirty-one letters: 121/121 checkable words; 2,000 line-wise shuffles mean 0.14, max 3.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -939,15 +1043,15 @@
    "date": "2026-12-25",
    "model": "none",
    "file": "decryption.txt",
-   "tokens": 745,
+   "tokens": 775,
    "verdict": "not applicable",
    "notes": "Short Italian words; control.py is the test"
   },
   "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "The key is printed by Sinagra as Mazzini's Petrarch scheme for the Nathan and Pilo correspondence; this entry applies it to twenty-eight letters of 1861-1866 not deciphered in print. For all twenty-eight letters the key (both line IVs, schemes a and b) was taken from Sinagra's print, not rebuilt from these texts; this holds also for the twenty-two letters to Quadrio, Guerzoni and Grilenzoni, outside the correspondence he names, so the method is 'read with known key' throughout.",
-  "key_evidence": "Triumphus Mortis I 166-172 gives 117 whole words across twenty-eight letters that fit their clear text: venet., Friuli, Tir., valichi, valli; Milan, Brus[co], Rocchi, Bassini, Mosto, Vares[e], Bres[cia], Bagol[ino], Loc[arno], Vestone, Vobarno; bomb., quattro, incorporati, istituita; Galiz., Serb., Ung., Roma, 'al di qua del Po'; movendomi. Sinagra's line V reads VMMCLXXVI g12 as FIOR. Scheme a's line IV adds Cador[e], Riva, due, Bagolino, Gav[...], Re[g]gio and Bacaglioni in five letters. The letters of 1862-1866 added on 25 Dec 2026 read Serbia, armaiolo, Coira, convegno, Valt[ellina], Sond[rio], Tir[olo] with the same lines.",
+  "method_basis": "The key is printed by Sinagra as Mazzini's Petrarch scheme for the Nathan and Pilo correspondence; this entry applies it to thirty-one letters of 1859-1870 not deciphered in print. For all thirty-one letters the key (both line IVs, schemes a and b) was taken from Sinagra's print, not rebuilt from these texts; this holds also for the twenty-two letters to Quadrio, Guerzoni and Grilenzoni, outside the correspondence he names, so the method is 'read with known key' throughout.",
+  "key_evidence": "Triumphus Mortis I 166-172 gives 121 whole words across thirty-one letters that fit their clear text: venet., Friuli, Tir., valichi, valli; Milan, Brus[co], Rocchi, Bassini, Mosto, Vares[e], Bres[cia], Bagol[ino], Loc[arno], Vestone, Vobarno; bomb., quattro, incorporati, istituita; Galiz., Serb., Ung., Roma, 'al di qua del Po'; movendomi. Sinagra's line V reads VMMCLXXVI g12 as FIOR. Scheme a's line IV adds Cador[e], Riva, due, Bagolino, Gav[...], Re[g]gio and Bacaglioni in five letters. The letters of 1862-1866 added on 25 Dec 2026 read Serbia, armaiolo, Coira, convegno, Valt[ellina], Sond[rio], Tir[olo] with the same lines. Added on 26 Dec 2026: Bedford Ro[w], Gen[oa], Nervi, Sturla.",
   "verification": [
    "key confirms",
    "matched control"
@@ -1002,6 +1106,20 @@
     "date": "2026-12-22",
     "note": "VMMMCCXIII found in this key, transcribed twice and decoded, with Anthropic Claude.",
     "source": "NOTES.md, section on VMMMCCXIII as recorded on 22 Dec 2026"
+   },
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: VMMMMCXXXI and VMMMMCXXXVII (Nervi, Sturla) found, transcribed, decoded and translated (issue #3947; CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3947"
+   },
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: four groups of VDLXIX that the editions leave open, two exact and two proposed (issue #3948; CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3948"
    }
   ],
   "contribution": [
@@ -1009,13 +1127,13 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.755,
+  "fraction_read": 0.752,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "117 of 155 cipher words read with nothing changed (4 of them, in VMMDXCIII, also glossed from the autograph by the editors); 35 with marked letters or a marked word, counted as holes; 3 not read. Mazzini's own ', etc.' abbreviations count as read.",
+  "fraction_read_source": "121 of 161 cipher words read with nothing changed (4 of them, in VMMDXCIII, also glossed from the autograph by the editors); 37 with marked letters or a marked word, counted as holes; 3 not read. Mazzini's own ', etc.' abbreviations count as read.",
   "gaps": [
    {
-    "item": "38 words not given by the key as printed (35 with a marked reading, 3 without), each listed with its own blocker in NOTES.md, Remaining gaps",
+    "item": "40 words not given by the key as printed (37 with a marked reading, 3 without), each listed with its own blocker in NOTES.md, Remaining gaps",
     "blocker": "needs-physical-access",
     "detail": "Most need a Roman I for the number 1 or a Roman II for 11, or the reverse; the autographs in the Museo Centrale del Risorgimento, Rome, would show misprints or Mazzini's slips."
    },
@@ -1603,6 +1721,65 @@
      "reader_kind": "model",
      "date": "2026-12-25",
      "note": "doman: completes \"oggi, fatelo ...\" (not today, tomorrow)."
+    }
+   },
+   {
+    "doc": "vdlxix",
+    "label": "VDLXIX to Rosolino Pilo, a Genova, [Zurigo], 23 dicembre 1859",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "cipher_words": 4,
+    "holes": 2,
+    "read_share": 0.5,
+    "summary": "Four groups that the editions leave open: an address in Bedford Row, London, and Genoa; Messina and journey are proposals.",
+    "note": "Only the four groups that the editions leave open; the other 16 are explained in the edition and are not counted. 2 holes in 4 cipher words."
+   },
+   {
+    "doc": "vmmmmcxxxi",
+    "label": "VMMMMCXXXI to Sara Nathan, 8 April [1870]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 1,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "The friend, Giuseppe Castiglioni by the edition's note, is at Nervi.",
+    "note": "0 holes in 1 cipher word.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3947 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The edition names the friend as Giuseppe Castiglioni and prints a letter to him at Nervi two days earlier."
+    }
+   },
+   {
+    "doc": "vmmmmcxxxvii",
+    "label": "VMMMMCXXXVII to Sara Nathan, 13 aprile [1870]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 1,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "The friend is now at Sturla.",
+    "note": "0 holes in 1 cipher word.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3947 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Sturla is on the coast east of Genoa, near Nervi; the word is exact."
     }
    }
   ]

@@ -4,6 +4,8 @@ Route (research/sweep_2026-11-15_arabic/part_C.md, retested 30 Nov 2026): a cook
     POST /resultatRechercheSimple.html  TEXTE_LIBRE_INPUT=<term>&DOC_NUMERISE_INPUT_RADIO=all_docs
 and pages with GET /resultatRechercheSimple.html?nbResultParPage=100&pageEnCours=<n> in the same cookie session.
 Each hit gives the fonds breadcrumb (h2), the shelfmark + title, a Gallica flag and the notice `./ark:/12148/cc...`.
+Neighbouring hits of one volume or finding aid share a single h2, and a page holds 100 h2 blocks, not 100 hits, so every link in a
+block is read (until 25 Dec 2026 only the first was: "écriture inconnue" gave 136 of 172).
 Hits outside the Oriental fonds are dropped in code without fetching the notice; for the rest the notice is fetched
 and the text around the matched term becomes the description (notices are long, the term may be anywhere).
 """
@@ -21,6 +23,7 @@ BASE = 'https://archivesetmanuscrits.bnf.fr/'
 DIGITIZED_RELIABLE = False   # the Gallica flag marks digitised notices, but not every digitised volume carries it
 ORIENTAL = re.compile(r'>\s*(Arabe|Persan|Turc|Suppl[ée]ment (persan|turc)|Smith-Lesou[ëe]f)\b', re.I)
 HIT = re.compile(r'<h2>(?P<crumb>.*?)</h2>(?P<body>.*?)(?=<h2>|<div class="paginationBam basPaginationBam"|\Z)', re.S)
+LINK = re.compile(r'href="\./(ark:/12148/[^"]+)"[^>]*>(.*?)</a>', re.S)
 
 
 def _clean(s):
@@ -75,36 +78,55 @@ def _context(text, term, width=260):
     return ' … '.join(out)
 
 
+def parse_page(html):
+    """Every hit on a results page, in order: (ark, label, breadcrumb, 1 if it carries the Gallica flag)."""
+    if 'class="listeTypeItem"' not in html:
+        return []
+    out = []
+    for h in HIT.finditer(html.split('class="listeTypeItem"', 1)[1]):
+        crumb, body, prev = _clean(h.group('crumb')), h.group('body'), 0
+        for a in LINK.finditer(body):
+            label = _clean(a.group(2))
+            if label:
+                # the Gallica button stands before the link of its own hit
+                out.append((a.group(1), label, crumb, 1 if 'pictoGallica' in body[prev:a.start()] else 0))
+                prev = a.end()
+    return out
+
+
 def harvest(terms, fetcher=None, max_per_term=500):
     f = fetcher or Fetcher(SOURCE, delay=2.5)
     s = Session(f)
     for term in terms:
-        page, seen = 1, 0
+        page, seen, total = 1, set(), None
         while True:
             html = s.search(term, page)
-            m = re.search(r'(\d[\d\s]*)\s*r[ée]sultats?', html)
-            total = int(m.group(1).replace(' ', '')) if m else 0
-            hits = list(HIT.finditer(html.split('class="listeTypeItem"', 1)[-1]))
-            for h in hits:
-                a = re.search(r'href="\./(ark:/12148/[^"]+)"[^>]*>(.*?)</a>', h.group('body'), re.S)
-                if not a:
+            if page == 1:
+                m = re.search(r'(\d[\d\s]*)\s*r[ée]sultats?', html)
+                total = int(re.sub(r'\s', '', m.group(1))) if m else None
+            new = 0
+            for ark, label, crumb, digitized in parse_page(html):
+                if ark in seen:
                     continue
-                ark, label = a.group(1), _clean(a.group(2))
-                crumb = _clean(h.group('crumb'))
+                seen.add(ark)
+                new += 1
                 row = {'source': SOURCE, 'id': ark, 'url': BASE + ark, 'title': label, 'desc': f'fonds: {crumb}',
                        'path': label.split(' . ')[0].strip(), 'institution': 'BnF, Département des Manuscrits',
                        'year_from': None, 'year_to': None, 'date': None,
-                       'digitized': 1 if 'pictoGallica' in h.group('body') else 0, 'level': 'notice', 'term': term}
+                       'digitized': digitized, 'level': 'notice', 'term': term}
                 if not ORIENTAL.search('>' + crumb.split('>')[1] if '>' in crumb else '>' + crumb):
                     row['rule_drop'] = f'outside the Oriental fonds ({crumb[:60]})'
                 elif 'Index Vajda' in crumb:
                     row['rule_drop'] = 'a page of the Vajda index (lists many manuscripts; their own notices are separate hits)'
                 yield row
-                seen += 1
-            if not hits or seen >= min(total, max_per_term) or page * 100 >= total:
+            # a page holds 100 h2 blocks, so the hit count does not say which page is last: the pager does
+            if not new or len(seen) >= max_per_term or f'pageEnCours={page + 1}"' not in html:
                 break
             page += 1
-        log(f'{SOURCE}: {term!r} total {total}, read {seen}')
+        log(f'{SOURCE}: {term!r} total {total}, read {len(seen)} on {page} page(s)')
+        if total != len(seen):
+            why = f'stopped at max_per_term {max_per_term}' if len(seen) >= max_per_term else 'rows lost, check parse_page()'
+            log(f'{SOURCE}: WARNING {term!r}: read {len(seen)} but the site shows {total} ({why})')
 
 
 def enrich(row, fetcher):

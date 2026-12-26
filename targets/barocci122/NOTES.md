@@ -34,6 +34,12 @@ On 24 Dec 2026, a truly blind two-pass internal visual check (4/4 high-confidenc
 
 The [commemoration of St Cornelius](https://www.oca.org/saints/troparia/2026/09/13/102594-hieromartyr-cornelius-the-centurion) fits 13 September every year. With the September year start, [AM 6800, indiction 5?] gives [1291?] and reading Ε as the units digit gives [AM 6805, 1296?]. Both give a Julian Thursday on 13 September. The first is the only Thursday with indiction 5 in 1250–1550, but this interval is arbitrary and the combination recurs in 1576. Neither proposal explains the faint last group. The possible age [14?] rests on faded strokes.
 
+## Second copy (issue #4068, 25 Dec 2026)
+
+The last line and the end of the line above were copied again as shapes, without sound values, before this folder was opened. The shapes correspond to the transcription sign for sign, with these limits: the last α of line 4 was cut off in the copyist's crop and seen only afterwards, one γ got the label of a τ by a slip, and ε had two labels. Sign 4.06 got a label of its own, apart from the other α, so the bracket on ἑσπέρ[α] stays. The calendar statements were computed again and hold. The sound values were not derived anew.
+
+Copy and check: Brice Dudout, with Claude agents. No person has checked the signs.
+
 ## Transcription doubts
 
 - L1 after Σεπτεβρίῳ (1.15–16 and raised group) — read: ·/ ν-like fork and a small barred group, unresolved. Checked: image, decode, transcription. The fork might be a final stroke or ν. The marks have no certain attachment.

@@ -8,9 +8,9 @@ import os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = False
-SOURCES = {'key': 'key.tsv', 'transcription': 'transcription_5665.txt, transcription_5666.txt, transcription_5704.txt',
-           'reading': 'reading_5665.txt, reading_5666.txt, reading_5704.txt'}
-DOCS = ('5665', '5666', '5704')
+SOURCES = {'key': 'key.tsv', 'transcription': 'transcription_5665.txt, transcription_5666.txt, transcription_5704.txt, transcription_16770822.txt',
+           'reading': 'reading_5665.txt, reading_5666.txt, reading_5704.txt, reading_16770822.txt'}
+DOCS = ('5665', '5666', '5704', '16770822')
 
 
 def _key():
@@ -55,6 +55,7 @@ def reading():
         txt = open(os.path.join(HERE, f'reading_{d}.txt'), encoding='utf8').read()
         txt = '\n'.join(l for l in txt.splitlines() if not l.startswith('#') and not l.startswith('<!--'))
         txt = re.sub(r'⟨[^⟩]*⟩', ' ', txt)
+        txt = txt.replace('[underd]', ' ')        # 16770822: the sign E, not a number, glossed underd(ånig)
         txt = re.sub(r'\[\?([^\]]*)\]', lambda m: '[' + m.group(1) + ']', txt)
         res[d] = txt
     return res

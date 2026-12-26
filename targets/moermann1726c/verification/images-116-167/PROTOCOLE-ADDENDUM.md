@@ -1,0 +1,6 @@
+# Addendum (Wien 159, vues 116-134), après les planches réduites et trois bandes (116 gauche, 116 droite, 133 gauche), avant toute copie et tout score
+Constat : une seule pièce, la même minute du 24 avril 1726. Feuillets numérotés 32 (116 droite), 33 (118 D), 34 (120 D), 35 (122 D), 36 (124 D), 37 (126 D), 38 (128 D), 39 (130 D), 40 (132 D), 41 (134 D). Chaque feuillet est un double de quatre pages ; 116 gauche est la dernière page du feuillet 31. Aucune vue n'est une autre pièce, aucune n'est blanche.
+Raccords : 115 droite finit par « wie es auch obge- » et 116 gauche commence par « dachter massen gahr leicht » : un mot, obgedachter. 114 droite « dero stipula- » / 115 gauche « -tionen » est revu sur l'image à la lecture. La minute ne finit pas en 134 droite, qui s'arrête en bas de page au milieu d'une phrase (« darauf der- / selbe wegen dess ersten »).
+Nombres : pages 116 à 118 surtout, puis 121 à 124 par endroits. Les pages 119, 120 et 125 à 134 paraissent être tout en clair : même copie, mais elles n'apportent rien aux mesures.
+Aucune glose vue au-dessus des nombres sur les planches ; les copistes diront s'il y en a.
+Retenu : tout, 116 G à 134 D ; pièce R (pieces.tsv). Quatre lots : L1 116G-118D, L2 119G-124D, L3 125G-129D, L4 130G-134D.

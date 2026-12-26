@@ -34,6 +34,18 @@ From the two ciphertexts alone, by the contributor's account. A free substitutio
 - The content fits the dates by the contributor's account (stations on the line near Peking burned on 28 May 1900). Not checked here.
 - No Japanese speaker has checked the reading or the translation.
 
+## Clear copy of the telegram of 4 June
+
+Found on 26 Dec 2026 by Brice Dudout's Claude agents, after the reading was published. JACAR [B08090179500](https://www.jacar.archives.go.jp/das/meta/B08090179500), Diplomatic Archives of the Ministry of Foreign Affairs of Japan, volume 5-1315, frame 0012. Oyama, Chief of the General Staff, sends the foreign minister Aoki, on 5 June 1900, a telegram "from the military attaché at the legation in China to the Chief of the General Staff", sent from Peking on 4 June at 6 p.m., received on 5 June at 9.45 a.m. It does not name Shiba.
+
+> 不時ノ出来事漸ク多シ将来京津間ノ交通ヲ保ツ為メ外國ノ兵力ヲ要スル場合ナキヲ保セズ
+
+- **It is Andrew Sabo's text, word for word, characters included** (國 is the old form of 国). The twelve words chosen from it beforehand are all there, in order.
+- Read in kana, the copy gives the 60 kana of the decryption, 60 of 60. The best of 200 shuffles of the same kana reaches 23 of 60, and the telegram of 29 May compared in the same way 29 of 122. Prediction, criteria and program were hashed before the copy was opened (hashes kept locally).
+- It confirms 34 of the 48 cells used, which carry 92 of the 122 kana of 29 May. The other 14 cells, 67 among them, occur only on 29 May and are not tested by it.
+- The copy was transcribed once, by eye, by an AI agent, and the kana of its characters are ours. No Japanese speaker has checked them.
+- No clear copy of 29 May was found in the 41 frames of B08090179500.
+
 ## Transcription doubts
 
 - none: the figures come from the transcripts of the WWI Cipher Repository by way of the issue. Neither the contributor nor this project saw the images, so no figure was marked as doubtful and none was checked. The pair 67 on image 584 is the one to look at first
@@ -42,7 +54,7 @@ From the two ciphertexts alone, by the contributor's account. A free substitutio
 
 - 67 (t1, in ゴ-67-イヘイ) - ユ by the rule; the sense wants 護衛兵 (guards), then spelt with ヱイ. The table has no ヱ, so 67 may stand for ヱ in the real table, or the clerk slipped. It occurs once
 - トヲチ (t1) - taken as 当地, "this place"; the three values are sure from other words, the word is the least certain of the reading
-- フヂ and ヲヲシ (t2) - taken as 不時 and 多シ; the kana are sure, the characters are the contributor's choice
+- フヂ and ヲヲシ (t2) - taken as 不時 and 多シ by the contributor; the clear copy has these characters
 
 ## Remaining gaps
 
@@ -52,15 +64,15 @@ From the two ciphertexts alone, by the contributor's account. A free substitutio
 ## Escalation
 
 - [x] siblings - the two telegrams share the table and confirm each other; whether the volume holds more was not looked for
-- [x] clear-pages - none on the two pages of the repository
+- [x] clear-pages - none on the two pages of the repository; a clear copy of 4 June is in JACAR (see above)
 - [x] known-keys - the Japanese Army kana tables of 1901-1904 (issues #58, #371, #374) are later and different tables, by the contributor's account
-- [x] print - no reading found on the web (contributor, 24 Dec 2026). JACAR and the General Staff history of 1900 were not searched; the contributor is looking for a clear copy in JACAR
+- [x] print - no reading found on the web (contributor, 24 Dec 2026). In JACAR, B08090179500 has the clear copy of 4 June and none of 29 May (26 Dec 2026); the rest of JACAR and the General Staff history of 1900 were not searched for 29 May
 - [x] key-rebuild - the table is complete and regular
 - [x] retry - every pair has a value
 
 ## Prior art
 
-Not found on 24 Dec 2026 in this repository (catalogue, leads, results) or on the web for the shelfmark, the sender and the plain text (contributor). Nothing under Shiba in our copy of the HCPortal register (review). Not checked: JACAR, printed Japanese sources, Reddit. It is not claimed that the content was unknown.
+Not found on 24 Dec 2026 in this repository (catalogue, leads, results) or on the web for the shelfmark, the sender and the plain text (contributor). Nothing under Shiba in our copy of the HCPortal register (review). Not checked: JACAR (a clear copy of 4 June was found there on 26 Dec 2026, after the reading), printed Japanese sources, Reddit. It is not claimed that the content was unknown.
 
 ## Files
 

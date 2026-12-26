@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "target": "moermann1720b",
+ "title": "Bavarian drafts from Vienna, March 1720 and June 1725 (BayHStA Gesandtschaft Wien 138, 151, 152): the key of mirandola1723 tested on syllables of the time and completed; three letters on the Emperor's succession read in part",
+ "documents": [
+  {
+   "id": "wien138-2mar1720",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 138, images 030 right-032 left",
+   "date": "2 Mar 1720",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Max Emanuel, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 264,
+    "distinct": 101,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien138-2mar1720.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien138-6mar1720",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 138, images 032 right-035 left",
+   "date": "6 Mar 1720",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Max Emanuel, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 239,
+    "distinct": 100,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien138-6mar1720.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien138-9mar1720",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 138, images 035 right-037 left",
+   "date": "9 Mar 1720",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Max Emanuel, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 206,
+    "distinct": 104,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien138-9mar1720.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien151-1725",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 151, images 078-092",
+   "date": "6 Jun 1725",
+   "year": 1725,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 94,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien151-1725.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two blind copies of the lines with numbers and their neighbours only; most of the draft is in clear."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "A syllabary in alphabetical order: numbers of two to four figures for letters (several series), syllables, word parts, then common words and names; the code of mirandola1723.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 158,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 272,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": 7
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "mirandola1723 (used), moermann1720 and moermann1723 (same code)",
+  "notes": "entries counts key.tsv: 156 values of mirandola1723, 89 from syllables of 1720 and 1725, 27 from context. A lying knot in the numbers is an 8. distinct_symbols counts the three letters of March 1720."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Syllables above the numbers on other pages of Wien 138 and in Wien 152; none seen on the three letters of March 1720 or the draft of 1725.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout chose the volumes and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/tools/lire.py",
+   "verification/tools/mesures.py",
+   "verification/tools/mesure137.py",
+   "verification/tools/decoder.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Twelve copies by blind agents, two of every page, of the pages used, at full size: 1,318 numbers agree of 1,327 and 1,324 on pages with syllables, 720 of 732 and 724 on the three letters, 108 of 108 and 109 in Wien 151, 447 of 447 in Wien 152.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Published key of mirandola1723, unchanged, against the syllables written above the numbers in Wien 138: 888 of 909 (0.976), best of 200 shuffled keys 0.059; bar 0.80. Controls: moermann1698 0 of 135, Madrid 1698 0 of 204.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Key rebuilt from the syllables alone, on images 010 and 047 kept out: 237 of 242 (0.979), best of 200 shuffled keys 0.083; bar 0.80.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Score of the published key across neighbouring numbers without syllables: Wien 138, 390 pairs, -2.468 against -3.117 for the best of 5,000 shuffled keys; Wien 151, 30 pairs, -2.559 against -2.672, and -2.577 with values of equal length (thin margin).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Completed key, frozen, against the syllables of 1725 in Wien 152: 368 of 388 (0.948), best of 200 shuffled keys 0.067; bar 0.80. Of the 28 values given from context only 853 ohne occurs there, confirmed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Three letters of March 1720 decoded: 652 of 709 numbers from the published key or a syllable of the time, 57 from 27 values given from the context. Persons 1082, 1083, 386 and court 1065 of 1725 stay open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, two web searches: archive finding aids only. DECODE, Cryptiana and printed works not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "The code is syllabic with word numbers and the reading was tested on syllables written above the numbers at the time: 888 of 909 with the key taken unchanged from mirandola1723 (best shuffled key 0.059), and 368 of 388 on another volume with the completed key."}, 
+  "class": "read in part",
+  "fraction_read": 0.819,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 282/344; probable, supplied and open words are holes. Excludes the draft of June 1725 (Wien 151), decoded, not read: 94 numbers, 23 of them open.",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "156 of 272 values from the published key of mirandola1723, itself taken from a decipherment of the time; 89 from syllables written above the numbers in Wien 138 and 152; 27 from context.",
+  "first_break": false,
+  "key_evidence": "Syllables written above the numbers in 1720: the published key agrees in 888 of 909 places (best shuffled key 0.059); a key rebuilt from the syllables agrees in 237 of 242 places on two images kept out (best 0.083). The completed key agrees in 368 of 388 places with the syllables of 1725 in Wien 152 (best 0.067). The 27 values from context have no such evidence.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "codes_open": {
+   "open": 7,
+   "total": 279,
+   "tokens_open": 25
+  },
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "volumes found and brought in; copies, key, tests and reading by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1720",
+    "note": "syllables above the numbers in Wien 138 and, in 1725, in Wien 152"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "27 values given from the context (Hungarn, Landstände, Beichtvatter ...)",
+    "blocker": "workable",
+    "detail": "more pages of Wien 138 with syllables may confirm them"
+   },
+   {
+    "item": "persons 1082, 1083, 386, court 1065, and 827",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "rest of Wien 138 (images 038-044, 049-057, 069-102, 106-285)",
+    "blocker": "workable",
+    "detail": "not transcribed; the key applies"
+   },
+   {
+    "item": "dispatches as received in Munich",
+    "blocker": "needs-physical-access",
+    "detail": "not online; may carry a decipherment"
+   },
+   {
+    "item": "printed studies not seen (Rosenlehner 1906, Braubach, Hüttl)",
+    "blocker": "workable",
+    "detail": "Rosenlehner used originals received in Munich and may give parts of these texts"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wien138-2mar1720",
+    "label": "Mörmann to Max Emanuel, 2 March 1720",
+    "transcription": "transcription/wien138-2mar1720.txt",
+    "decryption": "decryption/wien138-2mar1720.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien138-2mar1720.md",
+    "reading_review": {"grade": "A", "by": "PR review of #3960 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected chancery German: the confessor on a prince from Portugal or Lorraine for the eldest princess and on the succession. Numbers and values agree with the committed key."},
+    "translation": "reading/wien138-2mar1720_en.md",
+    "summary": "From the Emperor's {confessor}: a prince from Portugal might be brought to Vienna, educated there and married to the eldest princess, more likely one of Lorraine; the {lands} to accept the succession. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 116,
+    "holes": 17,
+    "read_share": 0.853,
+    "note": "Every word that needs a value given from the context counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien138-6mar1720",
+    "label": "Mörmann to Max Emanuel, 6 March 1720",
+    "transcription": "transcription/wien138-6mar1720.txt",
+    "decryption": "decryption/wien138-6mar1720.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien138-6mar1720.md",
+    "reading_review": {"grade": "A", "by": "PR review of #3960 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: the Hungarian Estates will not declare the Archduchess hereditary princess. Confessor, Hungary and Estates rest on context, but fit each of their many places. First page (image 032 right) compared with the scan: all numbers agree."},
+    "translation": "reading/wien138-6mar1720_en.md",
+    "summary": "The {Hungarian} {Estates} declined to declare the Archduchess hereditary princess; the governess does not confirm a pregnancy; many of them seem {well} disposed to the Elector. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 118,
+    "holes": 28,
+    "read_share": 0.762,
+    "note": "Every word that needs a value given from the context counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien138-9mar1720",
+    "label": "Mörmann to Max Emanuel, 9 March 1720",
+    "transcription": "transcription/wien138-9mar1720.txt",
+    "decryption": "decryption/wien138-9mar1720.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien138-9mar1720.md",
+    "reading_review": {"grade": "A", "by": "PR review of #3960 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: the Estates to receive the renunciations; a prince of Lorraine nearer to the crown than one of Portugal."},
+    "translation": "reading/wien138-9mar1720_en.md",
+    "summary": "{Renunciations} to be put to the assembled {Estates}, then to {Hungary}; a prince of Lorraine against one of Portugal; what this means for Austria, {Hungary} and Bavaria. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 110,
+    "holes": 17,
+    "read_share": 0.845,
+    "note": "Every word that needs a value given from the context counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien151-1725",
+    "label": "Mörmann, Vienna, 6 June 1725: sentences with cipher",
+    "transcription": "transcription/wien151-1725.txt",
+    "decryption": "decryption/wien151-1725.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "note": "The sentences that hold cipher are in reading/wien151-sentences.md, German and English; 23 of 94 numbers are open."
+   },
+   {
+    "doc": "wien138-other",
+    "label": "Wien 138, pages partly without syllables (images 017, 103, 105)",
+    "transcription": "transcription/wien138-other.txt",
+    "decryption": "decryption/wien138-other.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "note": "Scattered numbers in clear text."
+   },
+   {
+    "doc": "wien151-ps",
+    "label": "Wien 151, postscripts (images 111-112)",
+    "transcription": "transcription/wien151-ps.txt",
+    "decryption": "decryption/wien151-ps.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "note": "Scattered numbers in clear text."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

@@ -1,6 +1,6 @@
 # `felicista1922` — Bajío Felicista Network 9×9 Homophonic Grid (Feb–Mar 1922, CEHM-Carso DCXXI.4: `#10770`, `#10771`, `#10772`)
 
-Status: **read in part**. Of 122 cipher words, 104 are counted as read. The count excludes every emendation, the surname beside Guízar, the obscured ending and the doubtful conjunction in the address.
+Status: **read in part**. Of 122 cipher words, 105 are counted as read. The count excludes every emendation, the surname beside Guízar, the obscured ending and the doubtful conjunction in the address.
 
 ## Summary
 
@@ -12,18 +12,25 @@ The split and key were saved locally before the recorded decode. This was an int
 
 The fit used the word separators, clear context and recurring groups of #10771. The first 11 groups of #10770 have a partial gloss. The recorded 320 groups in #10771 exclude an obscured suffix of about four groups. The 603-group test therefore measures the transcribed groups only. Agreement with proposed corrections cannot measure exact letter accuracy.
 
-Count one word for *ase[gure]*. The counts exclude 5 of 19 words in #10770, 9 of 67 in #10771 and 4 of 36 in #10772. The two unaltered spellings *conprometido* and *exijen* are retained.
+Count one word for *ase[gure]*. The counts exclude 4 of 19 words in #10770, 9 of 67 in #10771 and 4 of 36 in #10772. The two unaltered spellings *conprometido* and *exijen* are retained.
 
 ## Interlinear traces on #10771 (write-up check, 15 Dec 2026)
 
 Both pages of #10771 carry faint pencil writing between the number lines, erased or inked over. This corrects the statement that only #10770 has a gloss. On page 1, under the first cipher block, are dark blots, one per group for part of the second line, and under the start of the third line four marks that resemble m, i, e, n (the key gives 32-78-91-31 = m, i, e, n). On page 2, small marks stand above groups 41, 15, 28 and 31: those over 41 and 31 resemble e and n, which the key gives; those over 15 and 28 do not read as y and q. These are readings of an enlarged public viewer image by one AI model that already knew the proposed text, so they are not counted as a check of the key. They were not transcribed and played no part in the recorded recovery. A better photograph (higher resolution or raking light) might recover more.
+
+## Second copy (issue #4065, 25 Dec 2026)
+
+A second copy, made before this folder was opened, agrees in all 178 groups of #10772 and in 46 of the 47 groups of the first two passages of #10770. The one difference is a correction: the 20th group of `10770_R2` is 47, not 49. The second figure has this writer's open 7, as in 47 of the first passage. An AI agent of the maintainers looked at the scan and agrees. The key then gives *cuarenta* with no repair, and the count goes from 104 to 105 of 122 words. #10771 was not copied again.
+
+Copy and check: Brice Dudout, with Claude agents. No person has compared the groups with the scans.
 
 ## Transcription doubts
 
 - `10771_R3a` right end (`p2_L1`, under CEHM watermark) — read: `ase[gure]` (4 groups obscured by watermark); checked: image, decode; watermark obscures the last 4 pairs of line 1 on page 2, so the reading `gure` is kept bracketed as a hole.
 - `10771_R3b` pos 14–16 (`67-77-34` under watermark in `Jalisco`) — read: `67-77-34` (`jal`); checked: image, decode; faint strokes remain legible under the translucent watermark and decode cleanly to `jalisco`.
 - `10772_R1` — read: 36, 52, 84, 88. Checked: image, decode. The four edits fit the row or column pattern. The cause of each discrepancy is uncertain.
-- `10770_R2` pos 20 (`49` in `cuarent{c/a}`) & `10770_R5` pos 1 (`99` in `{c/a}partado`) — read: `49`, `99`; checked: image, decode; the readings require a change of column 9 to 7.
+- `10770_R2` pos 20 (*cuarenta*) — read: 47; checked: image, decode; first copied as 49, corrected after a second copy (issue #4065).
+- `10770_R5` pos 1 (`99` in `{c/a}partado`) — read: `99`; checked: image, decode, second copy; the reading requires a change of 99 to 97.
 
 - `10770_R6` pos 10 — read: 55 or 56. Checked: image, decode, transcription. The local copy reads 55 (y). A second reader saw 56 (x) between the surnames.
 

@@ -123,40 +123,60 @@
    "kind": "verification",
    "what": "Reading audit, per-document pass (George Lasry's sentence test): Lasry's plaintext of R924 is on DECODE only (git-ignored copy in no checkout); nothing could be read. Relabelled decoded, not read; class already solved kept (Lasry's decipherment); fraction_read 0.9195 -> 0.",
    "result": "partial",
-   "technique": ["language-model scoring", "statistical test"]
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
   },
   {
    "date": "2026-10-23",
    "kind": "access",
    "what": "Re-read b35: DECODE R924 fetched with the project cookie (2 images, Pettersson's transcription, Lasry's key, plaintext and interlinear, now in decode/, git-ignored); neighbours R922, R923, R925, R926 and R788 opened: cipher only, no decipherment or clear copy.",
    "result": "worked",
-   "technique": ["other"]
+   "technique": [
+    "other"
+   ]
   },
   {
    "date": "2026-10-23",
    "kind": "literature search",
    "what": "Found that Eric Sams deciphered this letter and the Queen's of the same key in 1976 for Ian Roy (Archivaria 21, 1985-86, pp. 89-90: a number cipher in Cowley's hand, two letters to Charles I, Jermyn in English and Henrietta Maria in French, January 1646, PRO); his solution is not printed. Jermyn to Nicholas, 26 Jan 1646 (SP 106/10 no. 15) refers to 'the kinge his letters' on the Portugal embassy and marriage: this letter. Writer: Henry Jermyn.",
    "result": "partial",
-   "technique": ["contextual inference"]
+   "technique": [
+    "contextual inference"
+   ]
   },
   {
    "date": "2026-10-23",
    "kind": "reading",
    "what": "Decoded afresh with Lasry's key; low unvalued figures read as nulls; date 'Ian. 26' and '5 or 6 thousand' read as numerals in clear; codes 168 hope, 116 can, 334 what, 227 new adopted by sense at every occurrence (flagged); R924_reading.md and R924_en.md written, aligned word by word with the decode (three modernised spellings restored). Score 0.545 plain, 0.649 explicit holes; marked read, grade B.",
    "result": "worked",
-   "technique": ["key matching", "contextual inference", "language-model scoring", "manual reconstruction"]
+   "technique": [
+    "key matching",
+    "contextual inference",
+    "language-model scoring",
+    "manual reconstruction"
+   ]
   },
   {
    "date": "2026-10-23",
    "kind": "control",
    "what": "Verify sweep (reading audit v2): R924 reading re-scored with the 16 words that rest on the four sense-valued codes (168 hope, 116 can, 334 what, 227 new) as holes (research/reading_audit/v2_score.py): 0.649 -> 0.597 (46/77) explicit holes, 0.545 -> 0.494 plain; the same 0.597 without 227, which Lasry's plaintext carries. Under the bar; demoted to decoded, not read, fraction_read 0. Class already solved kept (Lasry's decipherment on DECODE).",
    "result": "failed",
-   "technique": ["language-model scoring"]
+   "technique": [
+    "language-model scoring"
+   ]
   },
   {
    "date": "2026-10-24",
    "kind": "reading",
    "what": "George Lasry gave permission on 24 Oct 2026 to use his DECODE decryptions with attribution: his plaintext file D3090 saved verbatim with an attribution header as lasry/R924_decryption.txt; credit added to R924_reading.md and R924_en.md; read_share re-measured on the reading (v10_relabel.measure); state read in part.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Issue #4011 (Joshua Farrow, warrofua): word values for 50 of the 58 open numbers, from the contexts of R924 and Add MS 72438 f. 104. Decode compared with R924_signs.txt on all 87 lines; 894 of 953 words (93.8%), values seen once not counted.",
    "result": "partial"
   }
  ],
@@ -167,19 +187,29 @@
    "catalogue correction"
   ],
   "class": "already solved",
-  "fraction_read": 0.0,
+  "fraction_read": 0.938,
   "fraction_read_method": "measured",
-  "fraction_read_source": "23 Oct 2026, re-read b35: the one document, R924 (2012 groups), reads (R924_reading.md); 2012/2012 = 1.0 by document. 85 code tokens inside it stay open. 23 Oct 2026, verify sweep v2: R924 back to decoded, not read (0.597 with its four sense-valued codes counted as holes); 0 of 1 documents read.",
+  "fraction_read_source": "26 Dec 2026 (issue #4011): 894 of 953 words (93.8%) of R924_reading.md; every bracketed word is a hole.",
   "key": "partial",
   "codes_open": {
-   "open": 69,
-   "tokens_open": 162
+   "open": 8,
+   "tokens_open": 8
   },
   "gaps": [
    {
-    "item": "three-digit word-list numbers with no value (58 distinct, 85 tokens: 324, 428, 321, 532, 208, 797 ...)",
+    "item": "eight word numbers with no value (138, 145, 199, 231, 232, 286, 415, 628), one place each, and 324 at the end of line 54",
     "blocker": "no-key-material",
-    "detail": "Lasry's key lacks them; Eric Sams's 1976 solution is unprinted (Bodleian / Ian Roy papers). Four valued here by sense (R924_reread_log.md). Verify sweep 23 Oct 2026: the four sense-valued codes (168 hope 7x, 116 can 5x, 334 what 2x, 227 new 2x; Lasry has hold, brought, -, new) counted as holes put the reading at 0.597, so the letter is decoded, not read."
+    "detail": "not in Lasry's key; no other English letter in this key but Add MS 72438 f. 104"
+   },
+   {
+    "item": "values seen in one place, probable values and guesses (R924_key_additions.tsv, 'placed')",
+    "blocker": "no-key-material",
+    "detail": "they fit the sense but have no second place to confirm them"
+   },
+   {
+    "item": "slips of the figures (nine words)",
+    "blocker": "needs-physical-access",
+    "detail": "the images need a DECODE login and were not opened for the check of 26 Dec 2026"
    },
    {
     "item": "Eric Sams's decipherment of this letter (1976)",
@@ -191,7 +221,7 @@
   "verification": [
    "key confirms"
   ],
-  "notes": "Lasry's key and decipherment on DECODE (2020) are the basis of the reading. DECODE's start date (26 June 1646) does not fit the letter's own 'Paris Jan'; queued as a correction. 22 Oct 2026, reading audit: no text of the letter was in the repository; decoded, not read. 23 Oct 2026, re-read b35: Lasry's files fetched, the letter decoded afresh and read (R924_reading.md, grade B, four code values by sense). Eric Sams deciphered this letter in 1976 (Archivaria 21, 1985-86, pp. 89-90: Jermyn to Charles I, January 1646), unprinted; writer Henry Jermyn. Class kept: Lasry's decipherment exists on DECODE (2020).",
+  "notes": "Lasry's key and decipherment on DECODE (2020) are the basis of the reading. DECODE's start date (26 June 1646) does not fit the letter's own 'Paris Jan'; queued as a correction. 22 Oct 2026, reading audit: no text of the letter was in the repository; decoded, not read. 23 Oct 2026, re-read b35: Lasry's files fetched, the letter decoded afresh and read (R924_reading.md, grade B, four code values by sense). Eric Sams deciphered this letter in 1976 (Archivaria 21, 1985-86, pp. 89-90: Jermyn to Charles I, January 1646), unprinted; writer Henry Jermyn. Class kept: Lasry's decipherment exists on DECODE (2020). 26 Dec 2026 (issue #4011): 50 of the 58 open word numbers have values; 894 of 953 words (93.8%). Class kept: Lasry deciphered the letter first.",
   "credits": [
    {
     "who": "lasry",
@@ -205,27 +235,42 @@
     "role": "transcription",
     "note": "DECODE ciphertext transcription of ff. 235-236",
     "date": "2019"
+   },
+   {
+    "who": "warrofua",
+    "role": "key or decipherment used",
+    "note": "values for the word numbers left open in Lasry's key, and the fuller reading (issue #4011)",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4011"
    }
   ],
   "texts": [
    {
     "doc": "R924",
-    "label": "R924, Paris, January 1646",
-    "transcription": ["R924_signs.txt", "https://de-crypt.org/decrypt-web/RecordsView/924"],
-    "decryption": ["https://de-crypt.org/decrypt-web/RecordsView/924", "R924_reading.md", "lasry/R924_decryption.txt"],
-    "summary": "A writer at Paris to Charles I against Sir H. Compton's journey and the treaty for Prince Charles's marriage with Portugal, on Montreuil's mission, the frost that stopped the river traffic, and levies of five or six thousand men to send over.",
+    "label": "R924, Henry Jermyn to Charles I, Paris, 26 January 1646",
+    "transcription": [
+     "R924_signs.txt",
+     "https://de-crypt.org/decrypt-web/RecordsView/924"
+    ],
+    "decryption": [
+     "https://de-crypt.org/decrypt-web/RecordsView/924",
+     "R924_reading.md",
+     "lasry/R924_decryption.txt"
+    ],
+    "summary": "Henry Jermyn, at Paris, tells Charles I why Sir H. Compton should not go to Portugal to treat of the Prince's marriage: the match in hand with another prince, probably Orange, and its fleet must come first. He reports on Montreuil's mission and on levies of five or six thousand men, and asks the King to hear nothing against the commander who is to lead them.",
     "language": "en",
     "state": "read in part",
     "reading": "R924_reading.md",
     "translation": "R924_en.md",
-    "note": "24 Oct 2026: George Lasry gave permission on 24 Oct 2026 to use his DECODE decryptions with attribution; his plaintext is saved verbatim (lasry/R924_decryption.txt) and credited on the reading and English. read_share measured on R924_reading.md (v10): coherent but under the 95% bar, so read in part; 85 code tokens (58 distinct) his key lacks are the holes; four sense-valued codes count as holes.",
+    "note": "26 Dec 2026: 894 of 953 words (93.8%), under the 95% bar, so read in part. Key and first decipherment by George Lasry (used with his permission, 24 Oct 2026); word values added in issue #4011. Bracketed words are holes.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-10-24",
-     "note": "Reading built from the figures with Lasry's key and checked against his decryption on DECODE R924 (D3090, now saved verbatim as lasry/R924_decryption.txt with his permission, 24 Oct 2026); coherent sentences; 85 code tokens (58 distinct) his key lacks are the holes; four sense-valued codes count as holes."
+     "by": "PR review of #4011 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Signs and decode compared line by line with the committed transcription: all 87 lines agree. The letter makes sentences throughout; 894 of 953 words (93.8%). Values seen in one place only are holes. The images were not opened."
     },
-    "read_share": 0.894
+    "read_share": 0.938
    }
   ]
  }
