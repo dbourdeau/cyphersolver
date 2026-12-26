@@ -47,7 +47,7 @@ Bernardo Montalvo searched for the starting letters of the four rows on each tel
 - All 456,976 keys of this kind were tried on t5 alone. The best is L, T, R, L. With nothing changed it reads the other five.
 - Score of the six with the key: -2.262. Best of 2000 keys with random starting letters: -5.048. Best of 2000 shuffled keys: -7.147.
 Details in [verification/MEASURE.txt](verification/MEASURE.txt).
-- To repeat it: `python verification/key_test.py quijote.txt` (Python with numpy, a few seconds).
+- To repeat it: `python verification/key_test.py quijote.txt` (Python with numpy, a few seconds). The maintainers' AI reviewer ran it again on 26 December 2026, with the same figures.
 
 ## Transcription doubts
 - t1: 52 19 98 54 18 16 07 51 (eleventh run, groups 5 to 12) - read: as given, under the printed word TELEGRAMA; 54 could be 34, 18 could be 13 or 48; checked: image, blind second reading, decode; they give the end of *les* and *descarr* of *descarriló*
@@ -77,12 +77,12 @@ Details in [verification/MEASURE.txt](verification/MEASURE.txt).
 - [x] siblings - version 4 of the Zenodo record has ten more telegrams in this key in XI/481.5/34, 78 and 297; they have more slips in the cipher and stay as leads. One of them, 297 pp. 123-125, was read by the maintainers' sweep of 23 December
 - [x] clear-pages - PDF pp. 200-302 of volume 34 part 1, and about eight pages on each side of the sheets of volume 78, were looked through for a clear copy; none found. PDF p. 12 of volume 78, of the same day as t4, is another message
 - [x] known-keys - no key in the repository has these four starting letters
-- [ ] print - printed works were not searched for these telegrams (see Prior work)
+- [ ] print - t3 found in *El Pueblo*, 17 December 1917; the other telegrams were not found in what could be searched (see Prior work)
 - [x] key-rebuild - the table is regular and complete
 - [n/a] retry - the open places are slips of the sender or figures typed over
 
 ## Prior work
-Searched on 24 Dec 2026 in this repository: the shelfmarks in targets/ and research/. The maintainers' sweep of 23 December looked at PDF pp. 1-35 and 106-140 of volume 34 part 1, which do not include these sheets. Nothing found on these six telegrams. Not checked: DECODE and Cryptiana live, HCPortal, Isidro Fabela's Documentos históricos de la Revolución Mexicana, works on Diéguez and on the rebellion of Luis Gutiérrez and Francisco Coss, R. Narváez's articles and book on Mexican keys. No claim of a first reading.
+Searched on 24 Dec 2026 in this repository: the shelfmarks in targets/ and research/. The maintainers' sweep of 23 December looked at PDF pp. 1-35 and 106-140 of volume 34 part 1, which do not include these sheets. Nothing found on these six telegrams. **t3 was printed at the time:** *El Pueblo*, Mexico City, 17 December 1917, no. 1131, p. 1, almost word for word ([page](https://hndm.iib.unam.mx/consulta/publicacion/pdf/558a32f67d1ed64f168dbcd8.pdf)). It was found on 25 Dec 2026, after the telegram had been read, and it agrees with the cipher passages; it has *tengo esperanza* where the numbers give *tengo la esperanza*. Not checked: DECODE and Cryptiana live, HCPortal, Isidro Fabela's Documentos históricos de la Revolución Mexicana, works on Diéguez and on the rebellion of Luis Gutiérrez and Francisco Coss, R. Narváez's articles and book on Mexican keys. No claim of a first reading.
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and readings, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25595075, CC BY 4.0.

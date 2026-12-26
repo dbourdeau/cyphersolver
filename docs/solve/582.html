@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 582 · class C · priority 2.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 582 · class C · priority 5.9 · in progress</p>
   <h1>Bavarian envoy Mörmann in Vienna, reports partly in a large numeric code (drafts 1733 and German reports 1731-35); the finding aid's cipher table is not among the scans</h1>
   <p class="sub">Bavarian-Austrian relations before the Austrian Succession.</p>
   <dl class="facts">
@@ -60,12 +60,13 @@
     <dt>Correspondents</dt><dd>Baron von Mörmann, Bavarian envoy in Vienna → Count Törring (Bavarian minister), for Elector Karl Albrecht</dd>
     <dt>Place</dt><dd>Vienna</dd>
     <dt>Language</dt><dd>French and German</dd>
-    <dt>Held at</dt><dd>BayHStA, Gesandtschaft Wien 201 and 215 · Wien 215 image 122: report of Vienna 9 Dec 1733 and postscript, French text with numeric groups of 1-4 digits; image 102 slip on a miscopied run; image 120 end of a letter of 2 Dec 1733</dd>
+    <dt>Held at</dt><dd>BayHStA, Gesandtschaft Wien 201 and 215 (same code in 226, 227, 245, 246 and 253) · Wien 215 image 122: report of Vienna 9 Dec 1733 and postscript, French text with numeric groups of 1-4 digits; image 102 slip on a miscopied run; image 120 end of a letter of 2 Dec 1733</dd>
     <dt>Images</dt><dd><a href="https://www.archivportal-d.de/item/RGYSAX6E75J5EMP3F54X4YHGTJAZPTQA" rel="noopener">Gesandtschaft Wien 201</a> · <a href="https://www.archivportal-d.de/item/53KILM6RPXXEBXYGYCYROHUVPUJCKWLM" rel="noopener">Gesandtschaft Wien 215</a></dd>
   </dl>
 </section>
 
 <main>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/moermann1733/NOTES.md" rel="noopener">targets/moermann1733</a> is working on this cipher (status: in progress; read in part. 847 of 1,637 cipher words are sure (0.517); with the probable ones 1,316 (0.803).). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/582.html</p>
@@ -74,6 +75,10 @@
 This page: https://cyphersolver.com/solve/582.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
+
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/moermann1733/NOTES.md  (status: in progress; read in part. 847 of 1,637 cipher words are sure (0.517); with the probable ones 1,316 (0.803).)
 
 BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+582&amp;catalogue=582
   (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
@@ -84,26 +89,28 @@ THE CIPHER
   Correspondents: Baron von Mörmann, Bavarian envoy in Vienna → Count Törring (Bavarian minister), for Elector Karl Albrecht
   Place:          Vienna
   Language:       French and German (expected)
-  Held at:        BayHStA, Gesandtschaft Wien 201 and 215; Wien 215 image 122: report of Vienna 9 Dec 1733 and postscript, French text with numeric groups of 1-4 digits; image 102 slip on a miscopied run; image 120 end of a letter of 2 Dec 1733
+  Held at:        BayHStA, Gesandtschaft Wien 201 and 215 (same code in 226, 227, 245, 246 and 253); Wien 215 image 122: report of Vienna 9 Dec 1733 and postscript, French text with numeric groups of 1-4 digits; image 102 slip on a miscopied run; image 120 end of a letter of 2 Dec 1733
   Images/records:
     - Gesandtschaft Wien 201: https://www.archivportal-d.de/item/RGYSAX6E75J5EMP3F54X4YHGTJAZPTQA
     - Gesandtschaft Wien 215: https://www.archivportal-d.de/item/53KILM6RPXXEBXYGYCYROHUVPUJCKWLM
 
 WHAT IS KNOWN
-  Status: Checked image by image by Michael Brackx (issue #123, 27 Oct 2026; image 102 of Wien 215 confirmed here): no cipher table and no decipherment in either digitised file. The finding aid's 'Chiffrentabelle' was either not filmed or is a wrong description. Code of about 4,300 values, keyless; the clear context around each group could fix frequent groups but not give a full reading. Update 3 Dec 2026 (Brice Dudout, issue #1215 note 8; contributor's report, his files are not in the repository, not checked here): he built a one-part code key for the French cipher passages (BayHStA Gesandtschaft Wien 215, 226, 227; about 160 entries, 45 sure, 49 probable, the rest restored or hypothetical), its core an independent reading by Fable (Anthropic API, 11 Nov, not reviewed by a person). One held-out test on Wien 227 views 085R-095 (211 groups, no period glosses there) ranked the frozen key 1 of 201 against shuffled keys (z 4.82): it shows the system is right, it is not a reading. Read in part, about 25% of the cipher words in those letters by sense. 1061 = lettre (probable) after la/une, checked at every place on the images and in the clerk's own rewrite at Wien 226/31. He still wants the finding aid's cipher table or more interlinear glosses (Wien 227/096-146, Wien 239).
-  Outcome so far: not yet attempted by the project
+  Status: Checked image by image by Michael Brackx (issue #123, 27 Oct 2026; image 102 of Wien 215 confirmed here): no cipher table and no decipherment in either digitised file. The finding aid's 'Chiffrentabelle' was either not filmed or is a wrong description. Code of about 4,300 values, no key known then; the clear context around each group could fix frequent groups but not give a full reading. Update 3 Dec 2026 (Brice Dudout, issue #1215 note 8; contributor's report; superseded by the update of 26 Dec): he built a one-part code key for the French cipher passages (BayHStA Gesandtschaft Wien 215, 226, 227; about 160 entries, 45 sure, 49 probable, the rest restored or hypothetical), its core an independent reading by Fable (Anthropic API, 11 Nov, not reviewed by a person). One held-out test on Wien 227 views 085R-095 (211 groups, no period glosses there) ranked the frozen key 1 of 201 against shuffled keys (z 4.82): it shows the system is right, it is not a reading. Read in part, about 25% of the cipher words in those letters by sense. 1061 = lettre (probable) after la/une, checked at every place on the images and in the clerk's own rewrite at Wien 226/31. He still wants the finding aid's cipher table or more interlinear glosses (Wien 227/096-146, Wien 239). Update 26 Dec 2026: the key is in the repository (`targets/moermann1735`, `targets/moermann1733`; Brice Dudout, PRs #4189 and #4194). Wien 215 images 067-068 and 154-160 are read in part (211 of 469 cipher words sure); Wien 226, 227, 245, 246 and 253 in part too. Not read: the letters of 2 and 9 Dec 1733 (Wien 215 images 120 and 122) and the German reports of Wien 201.
+  Outcome so far: In progress here, in targets/moermann1733/.
   Prior-art check: open (checked 26 Oct 2026: known.py, quick web search).
-  Check first: Ask BayHStA whether the Chiffrentabelle of Gesandtschaft Wien 215 exists unfilmed, or look for the Mörmann/Törring key among the Bavarian cipher keys (Kasten schwarz / Ministerium des Äußern). Look for decoded copies on the Munich receiving side (Törring's files).
+  Check first: Apply the key of targets/moermann1735 to Wien 215 images 120 and 122 and to the German reports of Wien 201. Ask for nothing new before that; the finding aid’s cipher table was not among the scans.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/moermann1733/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/moermann1735/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/moermann1733/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/moermann1733/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +150,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/moermann1733/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+582&amp;target=catalogue+582
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -161,19 +168,19 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Checked image by image by Michael Brackx (issue #123, 27 Oct 2026; image 102 of Wien 215 confirmed here): no cipher table and no decipherment in either digitised file. The finding aid's 'Chiffrentabelle' was either not filmed or is a wrong description. Code of about 4,300 values, keyless; the clear context around each group could fix frequent groups but not give a full reading. Update 3 Dec 2026 (Brice Dudout, issue #1215 note 8; contributor's report, his files are not in the repository, not checked here): he built a one-part code key for the French cipher passages (BayHStA Gesandtschaft Wien 215, 226, 227; about 160 entries, 45 sure, 49 probable, the rest restored or hypothetical), its core an independent reading by Fable (Anthropic API, 11 Nov, not reviewed by a person). One held-out test on Wien 227 views 085R-095 (211 groups, no period glosses there) ranked the frozen key 1 of 201 against shuffled keys (z 4.82): it shows the system is right, it is not a reading. Read in part, about 25% of the cipher words in those letters by sense. 1061 = lettre (probable) after la/une, checked at every place on the images and in the clerk's own rewrite at Wien 226/31. He still wants the finding aid's cipher table or more interlinear glosses (Wien 227/096-146, Wien 239).</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open (checked 26 Oct 2026: known.py, quick web search)..</p>
-<p><b>Check first.</b> Ask BayHStA whether the Chiffrentabelle of Gesandtschaft Wien 215 exists unfilmed, or look for the Mörmann/Törring key among the Bavarian cipher keys (Kasten schwarz / Ministerium des Äußern). Look for decoded copies on the Munich receiving side (Törring's files).</p>
-
+<p><b>Status and prior art.</b> Checked image by image by Michael Brackx (issue #123, 27 Oct 2026; image 102 of Wien 215 confirmed here): no cipher table and no decipherment in either digitised file. The finding aid's 'Chiffrentabelle' was either not filmed or is a wrong description. Code of about 4,300 values, no key known then; the clear context around each group could fix frequent groups but not give a full reading. Update 3 Dec 2026 (Brice Dudout, issue #1215 note 8; contributor's report; superseded by the update of 26 Dec): he built a one-part code key for the French cipher passages (BayHStA Gesandtschaft Wien 215, 226, 227; about 160 entries, 45 sure, 49 probable, the rest restored or hypothetical), its core an independent reading by Fable (Anthropic API, 11 Nov, not reviewed by a person). One held-out test on Wien 227 views 085R-095 (211 groups, no period glosses there) ranked the frozen key 1 of 201 against shuffled keys (z 4.82): it shows the system is right, it is not a reading. Read in part, about 25% of the cipher words in those letters by sense. 1061 = lettre (probable) after la/une, checked at every place on the images and in the clerk's own rewrite at Wien 226/31. He still wants the finding aid's cipher table or more interlinear glosses (Wien 227/096-146, Wien 239). Update 26 Dec 2026: the key is in the repository (`targets/moermann1735`, `targets/moermann1733`; Brice Dudout, PRs #4189 and #4194). Wien 215 images 067-068 and 154-160 are read in part (211 of 469 cipher words sure); Wien 226, 227, 245, 246 and 253 in part too. Not read: the letters of 2 and 9 Dec 1733 (Wien 215 images 120 and 122) and the German reports of Wien 201.</p>
+<p><b>Outcome so far.</b> In progress here, in targets/moermann1733/. Prior-art check: open (checked 26 Oct 2026: known.py, quick web search)..</p>
+<p><b>Check first.</b> Apply the key of targets/moermann1735 to Wien 215 images 120 and 122 and to the German reports of Wien 201. Ask for nothing new before that; the finding aid’s cipher table was not among the scans.</p>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/moermann1733/NOTES.md" rel="noopener">targets/moermann1733/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/moermann1733" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/moermann1735/NOTES.md" rel="noopener">targets/moermann1735/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/moermann1735" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
 <dl class="facts">
   <dt>Importance</dt><dd><span class="dots " title="3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span> 3 of 5</dd>
-  <dt>Solvability</dt><dd><span class="dots " title="1 of 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span> 1 of 5</dd>
-  <dt>Difficulty</dt><dd><span class="dots diff" title="5 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> 5 of 5</dd>
+  <dt>Solvability</dt><dd><span class="dots " title="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span> 4 of 5</dd>
+  <dt>Difficulty</dt><dd><span class="dots diff" title="3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span> 3 of 5</dd>
   <dt>Class C</dt><dd>no key and no deciphered sibling is known, so expect a ciphertext-only attack</dd>
-  <dt>Note</dt><dd>Rescored 27 Oct 2026 after Michael Brackx's image-by-image check (issue #123).</dd>
+  <dt>Note</dt><dd>Rescored 26 Dec 2026: a partial key is held (targets/moermann1735, targets/moermann1733), so the letters left can be tried with it. Before: 1 and 5 (27 Oct 2026, no key known).</dd>
 </dl>
 
 <h2>Send a result</h2>
@@ -187,7 +194,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=d5db5bd2"></script>
+<script src="catalogue-data.js?v=5ca182af"></script>
 <script src="site.js?v=8a770904"></script>
 </body>
 </html>

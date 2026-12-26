@@ -286,7 +286,7 @@ R2034 stays at 34 of 67 groups at this stage.
 
 To run it again: put the scripts and `clairs/` of `pairs_2026-12-23/` beside `pairs_2026-12-24/transcriptions/` in one folder inside this target, then `test_code.py n21 n27 n35 avr04 sep04 n39`, `geler.py`, `test_n39.py`, `geler_e2.py`, `cible.py`.
 
-Not done: W. Buys's dispatch of April 1803 (clear text in French) was not read; inv. 318 was not searched in full for other cipher pages; no edition was searched for these six dispatches, and nothing is claimed about their being known.
+Not done: W. Buys's dispatch of April 1803 (clear text in French) was not read; inv. 318 was looked through at small size on 26 Dec 2026 by minimumnz (issue #4122) and by Team CIARA (issue #4090, 706 scans): besides Buys's No 10 only a half-sheet on scan 0432 right turned up, 24 groups and the close of a letter by Van Hogendorp, with no decipherment seen; a line or two of cipher inside a clear letter can have been missed; no further place was found for `859~`, `877-`, `585^`, `51` or `897"`; no edition was searched for these six dispatches, and nothing is claimed about their being known.
 
 Prior art checked 23 Dec 2026: DECODE's public list (search "Hogendorp") shows R2034 and R1942 as non-decrypted; no open pull request touches this folder; `na_hits.jsonl` has no line for 2.01.08 inv. 318 or 1.02.13 inv. 208 (line 4108 is 1.02.13 inv. 226).
 
@@ -314,7 +314,7 @@ So the order narrows a word but does not prove it: about one in four falls outsi
 | code | column, row | neighbours in the column | proposal |
 |---|---|---|---|
 | `897"` | 11, 50 | *mogelyk* (40), *naúw* (51) | `[?naar]` |
-| `51` | 0, 51 | *zeide* (50), *zelve* (52) | `[?zelden]` |
+| `51` | 0, 51 | *zeide* (50), *zelve* (52) | `[?zelden]` (rests on a bare 51; with a wave, `51~`, it would be *van*) |
 | `859~` | 11, 12 | *geval* (10), *geweest* (14); column 12, row 12 is *gevonden* | `[?gevonden]` |
 | `585^` | 7, 46 | *Raad* (37), *reeds* (47); column 6, row 47 is *reedenen* | `[?reden]` |
 | `877-` | 11, 30 | *verspreidt* (28), *voeden* (45); column 10, row 30 is *vertrouw* | `[?vertrouwen]` |

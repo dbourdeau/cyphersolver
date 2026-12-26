@@ -7,9 +7,9 @@
 ```text
 U_L01: نت
 U_L02: صيفترزيقم
-U_L03: وهوانتاخذ?كو
+U_L03: وهوانتاخذ?كس
 U_L04: زوتدرمونشا
-U_L05: ادردرهموسليما
+U_L05: دردرهموسليما
 U_L06: نيدرهموقمر
 U_L07: درهموحدعبد
 U_L08: درهموتلقم
@@ -21,10 +21,10 @@ L_ING2: حصلبان
 
 ## Full-Page Reading (`cipher_markup: "⟦⟧"`, `cipher_words: 25`, `holes: 5`, `read_share: 0.8000`)
 
-### Upper Cipher Block (`U_L01` to `U_L10`, `97/98` tokens decoded)
+### Upper Cipher Block (`U_L01` to `U_L10`, `96/97` tokens decoded)
 - `U_L01`: ⟦[?نت]⟧ *(two-letter header note above `U_L02`)*
 - `U_L02`: ⟦صيفت [?رزيقم]⟧
-- `U_L03`: ⟦وهو ان تاخذ [?] [?كوزوت]⟧ *(interlinear `6..^ = خ` confirmed on 10x plate; pos 10 smudged `?`; `[?كوزوت]` wraps onto `U_L04`)*
+- `U_L03`: ⟦وهو ان تاخذ [?] [?كسزوت]⟧ *(the small `6..^ = خ` has one certain dot, the word fixes it; pos 10 smudged `?`; `[?كسزوت]` wraps onto `U_L04`, whose first sign may be a dot and not a 7: then the text is `كس`, `ست درم`, "six dirhams")*
 - `U_L04`: ⟦درم ونشادر⟧ *(`درم` = vernacular `درهم`; `ونشادر` wraps onto `U_L05`)*
 - `U_L05`: ⟦درهم وسليماني⟧ *(`وسليماني` wraps onto `U_L06`)*
 - `U_L06`: ⟦درهم وقمر⟧

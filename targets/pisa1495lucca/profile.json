@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "pisa1495lucca",
+ "title": "A letter from Lucca to the lords of Pisa, 28 August 1495: the countersigns of the citadel of Pisa and the fortresses of Livorno handed over (key B3)",
+ "documents": [
+  {
+   "id": "lucca-1495-08-28",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, letters to the Anziani, f. 257 (DECODE R1924, photograph 10)",
+   "date": "28 August 1495",
+   "year": 1495,
+   "country": "Italy",
+   "route": "Lucca -> Pisa",
+   "places": {
+    "from": "Lucca",
+    "to": "Pisa"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "the recipient's clerk, 1495",
+    "partial": true
+   },
+   "length": {
+    "tokens": 92,
+    "distinct": 23,
+    "unit": "symbols",
+    "measured": true,
+    "file": "words.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R1924 photograph 10, 4368 x 2912 pixels",
+    "image_quality": "fair",
+    "notes": "One AI agent; another, which had not made it, compared 40 random units with the image: 39 agree, 1 doubtful."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Signs for letters, digit pairs written close as single signs (the clerk writes one letter over each pair), homophones for c, n and l, signs for ll, rr and tt, and one code sign (glossed 'Com°'). Same sign family as key B1 of 1496, different values.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1,
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "interlinear decipherment by the recipient's clerk, 1495, on the same sheets",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling directed the work; AI agents transcribed the images, rebuilt the keys from the clerk's glosses, counted and translated; other AI agents that had not built them checked the transcription on the image and reran the counts. No person has checked the signs against the images.",
+  "tools": [
+   "pisagloss.py",
+   "count.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: cipher and glosses transcribed sign by sign.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "what": "Andrew Beling, with AI agents: key B3 rebuilt from the 92 glossed units; ʒ = g is not glossed and comes from the word fit.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: 12 of 16 cipher words read by the clerk's gloss or the key; the three words with ʒ and the code sign are holes.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "Read from the clerk's interlinear decipherment of 1495 where it is legible, and from key B3 (rebuilt from his glosses on this letter) where his letters are faint; decisions in judgements.tsv. Not an independent solution.",
+  "key_evidence": "Each value of key.tsv is the clerk's gloss letter over the sign, except ʒ = g (word fit; not counted).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.75,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 12 of 16 cipher words read (words.tsv). Under 40 cipher words, but 4 holes, so the short-text floor (2 holes) does not apply.",
+  "codes_open": {
+   "open": 1,
+   "total": 1,
+   "tokens_open": 1
+  },
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "deciphered the letter on arrival; his decipherment is written over the cipher"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, key B3 rebuilt from the glosses, English"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The code sign Θ— glossed \"Com°\" (L03)",
+    "blocker": "no-key-material",
+    "detail": "one occurrence, and the clerk's abbreviation has no settled expansion."
+   },
+   {
+    "item": "contrasegni, guardia, vegliare (sign ʒ)",
+    "blocker": "too-short",
+    "detail": "ʒ occurs only in these three words and is never glossed, so its value rests on context."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "lucca-1495-08-28",
+     "reading_review": {"grade": "B", "by": "PR review of #4099 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "One connected warning; 12 of 16 cipher words come whole from the key made from the clerk's gloss, the other four are marked holes. Not compared with the image in this review. No person has checked the signs."},
+    "label": "Lucca to the lords of Pisa, 28 August 1495",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "contemporary": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.75,
+    "cipher_words": 16,
+    "holes": 4,
+    "floor_used": false,
+    "cipher_markup": "«»",
+    "summary": "The writer warns the Anziani that the countersigns of the citadel and fortress of Pisa and of the towers and fortresses of Livorno have been handed over, and that Pisa must keep strict guard."
+   }
+  ],
+  "notes": "No images are included. Sibling folders from the same record: leoli1495 (the f. 243 key), pisa1495 (keys A and B1)."
+ }
+}

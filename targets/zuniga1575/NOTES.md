@@ -45,12 +45,18 @@ No reading found by the contributor. The letter is not in Pacini, *Fonti spagnol
 
 ## Open avenues
 
-The other seven cipher letters in the volume have not been tried with this key.
+The other cipher letters of the volume are in other keys (contributor, issues #4171 and #4196):
+
+- f. 612 (Gandía, 1575): key of Zúñiga's own letter of 9 October 1575, `targets/gandia1575`.
+- f. 324 (Juan de Zúñiga, 1573), and ff. 497, 504, 566 (Guzmán de Silva, 1573): `targets/zuniga1573`. The last three have their decipherment in the margin.
+- ff. 145 (Alba, 1571) and 259 (Guzmán de Silva, 1572) carry decipherments of the time; about six lines of f. 259r have none. By the look of the signs they are not in this key; not tested.
+
+Another letter by Zúñiga in this key, of September or October 1575, could confirm the words taken from the sense.
 
 ## Escalation
 
 - [x] siblings: the letter of 3 October, with its text of the time, gave the key
-- siblings still open: the seven other cipher letters of the catalogue entry, not tried with this key
+- [x] siblings in the volume: the seven other cipher letters of the catalogue entry looked at by the contributor; none seems to use this key (Open avenues)
 - [x] clear-pages: f. 601 used
 - [x] known-keys: not needed
 - [x] print: not in Pacini; other editions not checked

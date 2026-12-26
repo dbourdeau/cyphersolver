@@ -112,6 +112,43 @@
     "image_quality": "good",
     "notes": "Third blind copy of the second pass by Claude Opus agents, with changes made after the test and listed in verification/passe2/corrections.tsv. No person has checked it. The opening formulas are not in it."
    }
+  },
+  {
+   "id": "1704-08-31",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Second West India Company, NL-HaNA 1.05.01.02 inv. 484, scan 260 left (one paragraph of the letter on scans 258-266)",
+   "date": "31 Aug 1704",
+   "year": 1704,
+   "country": "Netherlands",
+   "route": "Willem de la Palma (director-general, Elmina) -> Presiding Chamber of Amsterdam of the West India Company",
+   "places": {
+    "from": "Elmina",
+    "to": "Amsterdam"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "source": "Words written under the cipher at the time; the same paragraph in clear in the sister letter of the same date, inv. 917 scan 226 left.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 268,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "addition_2026-12-26/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 5,000 pixels wide for a double page",
+    "image_quality": "good",
+    "notes": "Two copies by AI agents, the second without the key or the first copy: the same 268 signs. No person has checked them."
+   }
   }
  ],
  "system": {
@@ -244,6 +281,15 @@
    "kind": "transcription",
    "what": "After the second test, with the clear text known: the third blind copy corrected for transcription.txt. 27 signs taken from one of the two other blind copies, 6 more places set by the main agent from the image, short title spelt one way, five numbers in clear put in brackets. The measured score (0.8466) is that of the copy before these changes.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key unchanged on a paragraph of De la Palma's letter of 31 August 1704 (addition_2026-12-26): 57 of 58 cipher words come out as the words written under them at the time; in the last one the clerk wrote the sign for t instead of a sign for e.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -325,6 +371,21 @@
     },
     "summary": "Sent with the English agent Hickes: the Valck and the Son have arrived, their goods are sold, and the Carolus Secundus is awaited.",
     "note": "The text is the decipherment of the time (here from the Zeeland clear copy), not a reading of ours. decryption.txt is the output of key.tsv on transcription.txt, which is not the blind copy as it was tested: after the test 6 signs of this letter were replaced by the sign of one of the two other blind copies where the clear text supports it, 1 place set from the image, and the short title spelt one way (all three letters: 27 signs and 6 places, listed in verification/passe2/corrections.tsv; also five numbers in clear put in brackets)."
+   },
+   {
+    "doc": "1704-08-31",
+    "reading_review": {"grade": "A", "by": "PR review of #4223 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "One connected paragraph in Dutch, with a sound English translation. The text is the one written under the cipher at the time. The key of the folder, unchanged, gives 57 of 58 words. All eight cipher lines were looked at on the scan (inv. 484 scan 260): no difference found, and the slip tn for en is in the letter. No person has checked the signs."},
+    "transcription": "addition_2026-12-26/transcription.txt",
+    "decryption": "addition_2026-12-26/decryption.txt",
+    "contemporary": "addition_2026-12-26/gloss.txt",
+    "reading": "addition_2026-12-26/reading_nl.md",
+    "translation": "addition_2026-12-26/translation_en.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_words": 58,
+    "holes": 1,
+    "summary": "The coast was held with 105 men in eleven forts, in wartime, without provisions or ammunition; only God's guidance kept the French from taking it.",
+    "note": "The text is the one written under the cipher at the time, not a reading of ours. The published key gives 57 of the 58 cipher words without it; the last has one wrong sign (tn for en)."
    }
   ],
   "key_file": "key.tsv",
@@ -338,7 +399,7 @@
    {
     "who": "contemporary",
     "role": "prior solution",
-    "date": "1703",
+    "date": "1703-1704",
     "note": "Decipherment between the lines.",
     "published": false
    },
@@ -354,6 +415,12 @@
     "role": "transcription",
     "date": "2026-12-25",
     "note": "Brice Dudout, with Claude Opus agents: transcription, and key rebuilt from the decipherment."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: the paragraph of 31 August 1704 (addition_2026-12-26), read with Brice Dudout's key."
    }
   ],
   "notes": "No first reading is claimed. The held-out test missed its criterion in both passes (0.808, then 0.8466, for 0.85)."

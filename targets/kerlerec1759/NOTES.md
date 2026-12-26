@@ -1,21 +1,21 @@
 # Kerlérec to the Marine minister, 1759: three cipher despatches without a period decipherment (nos. 206, 207, 215)
 
-Status: read in part, open avenues (537 of 578 cipher words, 92.9%, recount of 20 Dec 2026; written up, docs/kerlerec1759.html, page re-read owed after PR #2906). The count of 20 December replaces the earlier integration and preliminary figures.
+Status: read in part, open avenues (538 of 578 cipher words, 93.1%, 26 Dec 2026 with one sign settled by context; image alone 537 of 578, 92.9%, recount of 20 Dec 2026; written up, docs/kerlerec1759.html, page re-read owed after PR #2906). The count of 20 December replaces the earlier integration and preliminary figures.
 The [ledger](readings/word_spans.tsv) gives the key output. French prose and translation supply context.
 
 ## Three dispatches, counted from the transcriptions on 20 December
 
 Andrew Beling with AI agents (GPT-6) prepared and checked this revision. The independent check
 traced each of the 41 open words from the ledger to the raw decryption and both languages.
-No. 207 alone clears 95% numerically. The three dispatches remain grouped as a partial
+No. 207 alone cleared 95% numerically; since 26 Dec 2026 no. 215 does too (177 of 186, see "26 Dec 2026: a doubtful sign settled by context"). The three dispatches remain grouped as a partial
 reading. The earlier grades and counts below refer to the earlier files.
 
 | No. | Cipher words | Read | Fold | No key | Other doubts |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 206 | 290 | 263 | 17 | 2 | 8 |
 | 207 | 102 | 98 | 2 | 0 | 2 |
-| 215 | 186 | 176 | 7 | 0 | 3 |
-| Total | 578 | 537 | 26 | 2 | 13 |
+| 215 | 186 | 177 | 7 | 0 | 2 |
+| Total | 578 | 538 | 26 | 2 | 12 |
 
 Run python3 -I scripts/verify_spans.py --list here. It consumes all 1,100 source positions in order,
 including folded edges. It checks the lower numbers against the filed group lists, rebuilds each
@@ -490,7 +490,7 @@ after 411 remain holes. The checked French and English files retain the doubts. 
 From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contributor's AI agents (forward, and from the last line upward with other crops), every disagreement looked at again on the image; a second agent, not shown the readings, confirmed 42 of 42 sampled groups. The earlier review had no access to the ANOM images. The later personal spot check is identified below.
 
 - 647 / 642 (215 f. 111r l. 12 g. 12, lower number) - read: 647; checked: image, decode, transcription (pass 2); the one disagreement of 1,068 groups, pass 1 misread.
-- **325?** (no. 206, f. 82r line 2, group 11, between 214 and 345). Both transcriptions
+- **325?** (no. 206, f. 82r line 2, group 11, between 214 and 345) - read: 325?; checked: image, decode, transcription; left as a hole. Both transcriptions
   and Andrew Beling's inspection of the sample favor 325. The 3 is clear, the 2 heavier.
   Compare the rising diagonal and the projection to the left of the bowl on the four clearer
   325s at f. 81r lines 7, 9 and 12 and f. 81v line 6. Compare also 445 and 345 on the same
@@ -500,16 +500,29 @@ From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contrib
   the order of the strokes nor the reason for the extra ink can be established from this image.
   The key gives *si* for 325. It remains a hole. A different exposure or a second copy is needed.
 - 289 (215 f. 111r l. 17 g. 1, under a blot) - read: 289; checked: image, decode, transcription (both passes).
-- 268 or 258 (215 f. 111r l. 11 g. 3, pen stroke across the first digit) - read: 268 as written, 258 (u, *traiteurs*) in the reading, marked as a slip restoration and counted as a hole; checked: image, decode, transcription.
+- 268 or 258 (215 f. 111r l. 11 g. 3, pen stroke across the first digit) - read: 258 (u, *traiteurs*), settled 26 Dec 2026 under the context rule: two blind readers who had not seen the decode allowed 258 (both preferred it) or 268, and 3 for the first figure; of 258 *u*, 268 *enfin*, 358 *general* and 368 *lors* only 258 gives a word; counted read. Image-only count: a hole. checked: image (two blind readers, 26 Dec 2026), decode, transcription.
 - 666 and 636 (207 f. 97r l. 4 g. 2 and l. 12 g. 2, retouched digits) - read: as written; checked: image, decode, transcription; both need 636 (voi), restored in the reading and counted as holes.
 - 229, 408, 344 (207 f. 97r l. 12 g. 8 and g. 10, l. 13 g. 6, digits gone over in darker ink) - read: as written; checked: image, decode, transcription; the readings fit the sense.
 - "3oo" (206 f. 81v l. 8, line end, cramped) - read: 300, the numeral (settled 18 Dec 2026 from the clerks' practice with numerals; readings/DOUBTS.md); checked: image (full size, view 0163), decode, transcription; counted read.
 - *libre* (206 f. 82r l. 7 g. 1, code 225) - read: libre; value now attested by the clerks twice (*librement*); the sense of *aucune marchandise sauvage et libre* is unclear; checked: image of the clerks' pairs (no. 72 f. 105v l. 3), decode; counted read since 18 Dec 2026.
-- f. 105v l. 16 g. 1 of no. 72 (key-building page) - read: 509 (pass B 309?); settled on the image (flat-topped 5); *me*.
-- no. 228 f. 51v l. 4 g. 4 and f. 52r l. 1 g. 1-2 (key-building pages) - read: 547 (last digit blotted) and 559 59 (crossed by the gloss); settled on the image.
-- no. 150 f. 277r l. 20 g. 6 (key-building page) - 368 is written where the clerk's gloss needs *parti* (568): a writer's slip, checked on the image; not counted against 368 *lors*.
+- f. 105v l. 16 g. 1 of no. 72 (key-building page) - read: 509 (pass B 309?); checked: image, decode, transcription (both passes); settled on the image (flat-topped 5); *me*.
+- no. 228 f. 51v l. 4 g. 4 and f. 52r l. 1 g. 1-2 (key-building pages) - read: 547 (last digit blotted) and 559 59 (crossed by the gloss); checked: image, decode, transcription (both passes); settled on the image.
+- no. 150 f. 277r l. 20 g. 6 (key-building page) - read: 368; checked: image, decode, transcription; 368 is written where the clerk's gloss needs *parti* (568): a writer's slip, checked on the image; not counted against 368 *lors*.
 - partial digits at the gutter (206 f. 81v l. 1 264, l. 11 "25", l. 13 "20", l. 15 "326"; 207 f. 97v l. 1 "54...") - read: only 264 (whole) used; the others not used, their words restored by sense and bracketed as holes; checked: image, decode, transcription.
 - clerk's encoding slips (308 for *ha*, 178 over 647, 180 over 130, 185 185, 334, 505, 57; `readings/DOUBTS.md`) - read: kept as written in the transcriptions, restored in the readings and counted as holes; checked: image, decode, transcription (both passes agree on what is written).
+
+## 26 Dec 2026: a doubtful sign settled by context
+
+Andrew Beling's counting rule of 26 Dec 2026: a doubtful sign counts as read when the image limits it to a few shapes,
+written down before decoding by a reader who had not seen the decode, the key is independent of the passage, and only one
+of those shapes makes sense. No. 215, f. 111r l. 11 g. 3 (the pen stroke across the group): two fresh blind readers, given
+enlarged tiles mixed with controls and no key, decode or wanted word, read 258 (one with no alternative, its tile marked doubtful for the blotted bowl; the other with 6
+and, for the first figure, 3 as alternatives); their answers were hashed before scoring, and both read the five controls
+with 5s and 6s right. The key here comes from the clerks' glosses on other despatches and from Pusch 2008, not from no. 215.
+Of the shapes they allowed, 258 gives *u* (*trai-te-u-r-s*, *traiteurs*), 268 *enfin*, 358 *general*, 368 *lors*: only 258
+makes a word. The word now counts: **no. 215, 177 of 186 (95.2%); image alone, 176 of 186.** The three despatches: 538 of
+578 (0.931). Files: `transcriptions/no215_reconciled.txt` (268/258), `no215_groups.txt`, `readings/word_spans.tsv`,
+`readings/key_output_215.txt` (remade by `scripts/verify_spans.py --write`; the group is written 258 in the reconciled transcription, with the doubt in the line above it), the reading. Work by AI agents for Andrew Beling.
 
 ## Remaining gaps
 
@@ -518,10 +531,10 @@ From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contrib
   matched to its own film edition before ordering.
 - 107 and 209 occur in no. 206 - blocker: no-key-material; neither occurs securely in the thirty glossed dispatches
   searched or in Pusch’s table. Another glossed use or duplicate could settle them.
-- Thirteen review flags - blocker: needs-physical-access; a better image could settle the blotted 325 and the stroke
-  through 268. To resolve the other slips or omissions we need a second witness. No. 206 has estrenan, conposec,
+- Twelve review flags (thirteen before the stroke through 268 was settled by context, 26 Dec 2026) - blocker: needs-physical-access;
+  a better image could settle the blotted 325. To resolve the other slips or omissions we need a second witness. No. 206 has estrenan, conposec,
   aidemajoseul, double et, facon, ut, si under the blot and recefns. No. 207 has diredtement and adoutet. No. 215 has
-  om, traiteenfinrs and tosoulement. These are literal forms. Plausible normalizations remain outside the count.
+  om and tosoulement. These are literal forms. Plausible normalizations remain outside the count.
 
 ## Escalation
 

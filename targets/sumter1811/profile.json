@@ -110,6 +110,15 @@
    ],
    "what": "Copy of the eleven unread numbers of 5 June 1811 by another AI model (Gemini Neon), reported by warrofua in issue #4089: same numbers, but 939 for 339 at the end. The two notes on the frame were looked at again in the review; the lower one is signed \"D Bt\".",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude: 667, 736 and 1117 found under written words in Henry Hill's letter of 17 October 1810 (T432 roll 1), 244.366 from its duplicate; 143 to 148 of 164 words. Frames 0265, 0266 and 0287 looked at in the review.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -124,7 +133,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "The code was matched with other letters in which a clerk or secretary wrote the words over the numbers (Sumter 1810-13, Poinsett 1811, Humphreys 1793-94).",
+  "method_basis": "The code was matched with other letters in which a clerk or secretary wrote the words over the numbers (Sumter 1810-13, Poinsett 1811, Humphreys 1793-94, Hill 1810).",
   "key_evidence": "Connected English that joins the clear text of the letter.",
   "verification": [
    "key confirms",
@@ -147,6 +156,13 @@
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4089"
    },
    {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "warrofua, with Anthropic Claude: five more values of Code No. 14 (667, 736, 1117, 244, 366) from a letter of Henry Hill of 17 October 1810 and its duplicate (issue #4040, comment of 26 December).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4040"
+   },
+   {
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1793-1813",
@@ -159,13 +175,13 @@
    "key extended or corrected"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.872,
+  "fraction_read": 0.902,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "143 of 164 cipher words whole with the values of grade clerk in key.tsv (decode.py); values from the sense, open numbers and the cut number are holes.",
+  "fraction_read_source": "148 of 164 cipher words whole with the values of the grades clerk and duplicate in key.tsv (decode.py); 146 (0.890) with the clerk's words only. Values from the sense, open numbers and the cut number are holes.",
   "gaps": [
    {
-    "item": "21 words with a value from the sense only, an open number, or a cut number (list in NOTES.md)",
+    "item": "16 words with a value from the sense only, an open number, or a cut number (list in NOTES.md)",
     "blocker": "open-codes",
     "detail": "No clerk's word found for these numbers yet."
    }
@@ -178,8 +194,8 @@
     "language": "en",
     "state": "read in part",
     "cipher_words": 164,
-    "holes": 21,
-    "read_share": 0.872,
+    "holes": 16,
+    "read_share": 0.902,
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",

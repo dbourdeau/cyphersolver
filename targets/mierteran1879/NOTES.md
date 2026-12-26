@@ -1,13 +1,13 @@
 # mierteran1879: Luis Mier y Terán to the Ministry of War, Veracruz, February-April 1879 (catalogue 11486)
 
-Status: in progress (class read in part; under the 80% floor of the open-avenues tier). Maintainer decision of 24 Dec
+Status: in progress (class read in part; at 80.1%, page not decided). Maintainer decision of 24 Dec
 2026 (below): a word is sure only if it is sure on the frozen `transcription.txt` or on an independent transcription;
 words whose figures an AI agent changed or admitted on the scan after the decode was known are holes. Strict count of
-the v2 readings: 155 of 196 cipher words sure (0.791; 151 before the second copy of 26 Dec 2026, below); 27 Feb 1.40 p.m. 27/34, 27 Feb 2.10 p.m. 21/23 (read by the
-short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 83/112, 16 Apr 24/27. Before the decision: 159 of 197
+the v2 readings: 157 of 196 cipher words sure (0.801; 155 before a person read six words on the scan on 26 Dec 2026, 151 before the second copy, both below); 27 Feb 1.40 p.m. 27/34, 27 Feb 2.10 p.m. 21/23 (read by the
+short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 85/112, 16 Apr 24/27. That is one word over the 80% floor of the open-avenues tier; whether to write it up is the maintainer's decision. Before the decision: 159 of 197
 (0.807); before the escalation pass: 149 of 198 (0.753). The pre-registered held-out test on the telegram of 16 April
 **failed its absolute bar** (0.806 < 0.85) while clearing the margin over shuffled keys; key K2 of 24 Dec 2026 is not
-covered by it. Scan re-readings are by AI agents, not blind; no person has compared the transcription with the scan.
+covered by it. Scan re-readings are by AI agents, not blind; a person (warrofua, issue #4024) has read six words of T3 on the scan, and nobody has compared the rest.
 The page, its ledger entries and its catalogue removal were withdrawn on 24 Dec 2026; no write-up until the floor is met.
 
 ## The documents
@@ -83,9 +83,9 @@ half clear and half cipher counting as cipher:
 |---|---|---|---|---|---|
 | T1 | 27 | 7 | 34 | 0.794 | read in part |
 | T2 | 21 | 2 | 23 | 0.913 | read (short-text floor: under 40 words, 2 holes) |
-| T3 | 83 | 29 | 112 | 0.741 | read in part |
+| T3 | 85 | 27 | 112 | 0.759 | read in part |
 | T4 | 24 | 3 | 27 | 0.889 | read in part |
-| all | 155 (79.1%) | 41 | 196 | | read in part (in progress; under the 80% floor) |
+| all | 157 (80.1%) | 39 | 196 | | read in part (in progress; one word over the 80% floor) |
 
 Counted under the maintainer decision of 24 Dec 2026 (below). Before it (escalation pass of 24 Dec 2026): T3 87 of 113,
 all 159 of 197 (0.807).
@@ -158,7 +158,24 @@ What it would change in the count, with `key_K2.tsv` (decoded again in the revie
 | with it, doubtful figures settled by another copy (pueden, Jacinto, capitán) | 164 (83.7%) |
 
 **Decision of the maintainer (Daniel Bourdeau, 26 Dec 2026): the blind AI copy counts as an independent transcription, and the cautious count holds, 155 of 196
-(79.1%).** *Jefe*, *Juan* (after the first capitán), *Atanasio* and *Ruvalcaba* in T3 become sure: T3 83 of 112. Still under the 80% floor: in progress, no page.
+(79.1%).** *Jefe*, *Juan* (after the first capitán), *Atanasio* and *Ruvalcaba* in T3 become sure: T3 83 of 112. Under the 80% floor at that point.
+
+**A person's reading of the six words left out (warrofua, issue #4024, 26 Dec 2026, 06:55 UTC; CC BY 4.0).** Joshua Farrow read the six places on enlarged
+pictures of p. 28 and 29, without the figures of any copy in front of them. Farrow directed the work on the second copy and had posted the six words the day
+before, so this is a person's reading but not an outsider's. After a first answer that lacked pairs in *siete* and *diez*, those two pictures were shown again,
+larger; the doubtful 66 of *siete* was already in the first answer.
+
+| word | the person's figures | with `key_K2.tsv` | counted |
+|---|---|---|---|
+| siete | 52 66 61 48 71 | siete | sure (the second copy has the same) |
+| Suárez | 52 53 62 34 61 47 (47 struck) | suarez | sure (the second copy has the same) |
+| Agüero | 69 67 53 71 31 37 | dgueno | hole |
+| diez | 85 86 81 17 | fiez | hole |
+| Gutiérrez | 67 13 68 66 61 34 24 81 57 | gubierrez | hole |
+| ayudante | 62 15 63 69 62 21 58 71 | aycdante | hole |
+
+The count goes from 155 to 157 of 196 (80.1%), T3 to 85 of 112. For *Gutiérrez* (68) and *ayudante* (63) the person agrees with the two older copies against the
+second copy: slips on the form, or a 5 and a 6 that cannot be told apart.
 
 Names from print, not checked in the review: Cuesta is Colonel Miguel Cuesta, military commander at Veracruz; a second lieutenant Jacinto Robleda of the 23rd Battalion is
 named in a telegram of the War Minister of 11 June 1879 (Carlos Tello Díaz, "Mátalos en caliente", Letras Libres, October 2018, pp. 50-51).
@@ -215,8 +232,8 @@ Checked on the scan by an AI agent in the review; no count above is changed by t
 
 ## Remaining gaps
 
-- 20 Mar 1879 (hand B): 33 holes in 112 cipher words, mostly single slips on the form in names and common words - blocker: workable; a person reading the scan blind at Flores, García, Ruvalcaba, and a second hand-B telegram in this key; slips on the form stay holes under a rebuilt key
-- 20 Mar 1879: eight words that rest on an AI agent's re-read of the scan (Juan, ayudante, Antonio, Suárez, Agüero, capitán before Juan Manuel, Jefe, Jacinto) - blocker: workable; a person's blind check of those figures against the scan
+- 20 Mar 1879 (hand B): 27 holes in 112 cipher words, mostly single slips on the form in names and common words - blocker: workable; a person reading the scan blind at Flores, García, Ruvalcaba, and a second hand-B telegram in this key; slips on the form stay holes under a rebuilt key
+- 20 Mar 1879: five words that rest on an AI agent's re-read of the scan (ayudante, Antonio, Agüero, capitán before Juan Manuel, Jacinto; ayudante and Agüero were read by a person on 26 Dec 2026 and stay holes) - blocker: workable; a person's blind check of those figures against the scan
 - 20 Mar 1879: marcelolacanna's transcription of T3 (issue #3198) never collated with the frozen one - blocker: workable; collate the places where they differ (listed under the maintainer decisions below)
 - Unread runs uastrn (a surname), 12 77, the 19 before Lorenzo, anlolos (T3), 25 in batallones (T4) - blocker: workable; the language-model retry settles none; another Mier y Terán telegram of Feb-Apr 1879 in this key would test 25 and 77, none in exp. 9925 or 9924
 - 27 Feb 1879, 1.40 p.m.: de aquel (the lone 7 and 77), esto (34/37), pueden (38/30 overwritten) - blocker: workable; a higher-resolution image from AHSEDENA or a person at the scan

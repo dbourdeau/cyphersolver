@@ -1,26 +1,6 @@
-# Eleven telegrams in Book No. 9 for which no clear copy was found
+# Eight telegrams in Book No. 9 for which no clear copy was found
 
-Sentences made from the look-up of `decode.py`. Punctuation is added; [ ] marks a word that the book does not give. T, C, O, A, G, N and R are the numbers of the issues.
-
-## T1. Stanton to Colonel Fish, Baltimore, 6 June 1863 (mssEC 16, p. 205, item 8275)
-
-Colonel Fish: I have just seen a telegram to you from Colonel Schley respecting deserters from his command and a trunk to his address. I would suggest care in sending the deserters, that some of the parties may not pass under that guise. The trunk should also be looked after. If Schley is at Winchester the effort may be made to pass in that direction. Secretary of War.
-
-## T2. J. B. Fry to General Schenck, Baltimore, 25 September 1863 (mssEC 16, p. 302-303, item 8372)
-
-For [General Schenck]: I am directed by the Secretary of War to call your attention to a letter of which the following is a copy, to wit: "Baltimore, Sept. twenty-fourth, eighteen sixty-three. Genl. G. C. Thomas, Washington, D.C. Dear Sir, Your favor of the twenty-first instant reached me last evening. I should be most happy to receive your son, but think it only proper to inform you that in the unhappy differences which now distract the country all my pupils this year, without exception, advocate the Southern side. In view of this I fear your son would not find it pleasant here. Yours very respectfully, signed Fred. Gibson." The school is the Chestnut Hill Seminary, three miles from Baltimore, Rev. Frederick Gibson, principal. The Secretary of War directs me to say that he desires you to have a list of the pupils and other persons connected with this Seminary taken and then close the establishment, and unless you find something to exonerate the writer of the letter from the disloyalty which that document indicates, let him be dealt with as a disloyal person. Jas. B. Fry, Provost Marshal General.
-
-## T3. J. A. Hardie to General Kelley, Clarksburg, 27 September 1863 (mssEC 16, p. 305, item 8375)
-
-3.30 p.m., for Kelley: The Secretary of War directs that you send Colonel McReynolds, commanding at Martinsburg, in close arrest to Washington to report to the Adjutant General. By order of the Secretary of War, Jas. A. Hardie, Assistant Adjutant General.
-
-## T4. Halleck to Generals Kelley and Sullivan, 16 November 1863 (mssEC 17, p. 292, item 9600)
-
-Washington, Nov. 16, 3 p.m., for Generals Kelley and Sullivan: It is reported a Mrs. Brady and daughter came through our lines and Martinsburg from Lexington, Virginia, and will attempt to return today. They should be arrested. Complaints are received of great neglect of duty along our lines on the Potomac in permitting rebel spies and smugglers to pass to and fro. Such passage must be prevented in the future. Halleck.
-
-## T5. Halleck to General Sullivan, Harpers Ferry, 18 November 1863 (mssEC 17, p. 293, item 9601)
-
-Washington, Nov. 18, 11 a.m., for General Sullivan: You will report by whose authority Mrs. Brady and daughter crossed our lines to come north, what passes, if any, they have to go back. You will institute a strict examination and report what they are carrying with them south. The Secretary of War will then decide what disposition is to be made of the case. Halleck.
+Sentences made from the look-up of `decode.py`. Punctuation is added; [ ] marks a word that the book does not give. T, C, O, A, G, N and R are the numbers of the issues; W1-W8 were added from issues #4227 and #4249.
 
 ## T6. Butler to General Hays, New York, 28 January 1864 (mssEC 04, p. 269, item 4418)
 
@@ -45,3 +25,13 @@ Mowry: For obvious reasons the Department required that the correspondence shall
 ## N3. John Horner to Sheldon, operators, 12 April 1863 (mssEC 04, p. 74, item 4223)
 
 If you have any news from either Suffolk or Charleston that would not be considered contraband, send me short message [in] cipher for my own satisfaction. Don't, if contrary to orders. John Horner.
+
+## W1. Mansfield to General Dix, 8 September 1862 (mssEC 17, p. 40, item 9348)
+
+For General Dix: The rebels are represented to have crossed the upper Potomac with twenty-seven batteries and corresponding infantry, etc. My court has adjourned for several days. I wrote to you in pencil and by Captain Dyer. Signed Mansfield, Brigadier General.
+
+The word for Major General follows; it may be an idle word.
+
+## W7. C. A. Dana to Dr. D. L. Magruder, Louisville, 23 January 1864 (mssEC 16, p. 389, item 8455)
+
+Washington, 11 a.m., the twenty-third. To Doctor D. L. Magruder, Medical Purveyor: The ice contract will be given to J. W. Parish and Company, but in strict accordance with your advertisement and their proposals. A new contract will be drawn by the Solicitor of the War Department and sent to you, closing the doors which the extraordinary articles of agreement that you have signed leave open for possible fraud. By order of the Secretary of War, signed C. A. Dana, Assistant Secretary of War.

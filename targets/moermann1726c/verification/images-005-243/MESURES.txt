@@ -1,0 +1,71 @@
+pages ['W159_005D', 'W159_005Dm', 'W159_006G', 'W159_006Gm', 'W159_008D', 'W159_009G', 'W159_243D']
+nombres 269 et 272, communs 257, gloses concordantes 223
+== mesure 1 : 206 sur 217 = 0.949 ; meilleur de 200 temoins 0.087 ; REUSSITE
+   ecarts [(('1121', 'u', 'uon', '006G'), 2), (('11', 'eb', 'b', '005D'), 1), (('425', 'befelch', 'churfurst/electeur/elector', '005D'), 1), (('471', 'da', 'das', '006G'), 1), (('328', 'u', 'uc', '006G'), 1), (('355', 'uber', 'aber/mais', '006G'), 1), (('861', 'osterreich', 'oesterreich', '006G'), 1), (('205', 'zu', 'ru', '243D'), 1), (('158', 'lu', 'la', '243D'), 1), (('58', 's', 'ss', '243D'), 1)]
+== mesure 2, par piece
+   005-006 : 153 sur 161 ; nombres distincts 73
+   008-009 : 33 sur 33 ; nombres distincts 27
+   243 : 20 sur 23 ; nombres distincts 19
+== mesure 3, classes C et D glosees ici
+   21 C ['k'] {'k 006G ok': 1}
+   153 C ['ke'] {'ke 006G ok': 1}
+   237 D ['za'] {'za 005D ok': 1}
+   1122 D ['unter'] {'und 005D NON': 1}
+   total 3 sur 4
+
+## nombres absents de la cle
+   320 {'om 243D': 1}
+   711 {'kanst 005D': 1}
+
+## glose discordante ou absente
+   28   005D | cle ['d'] A
+   1082 Sintzendorff? Sinzendorf? 005D | cle ['sinzendorff'] B
+   632 freundt? ? 005D | cle ['heurat', 'mariage'] A
+   280 eu? tu? 005D | cle ['er'] A
+   4   005D | cle None None
+   9   005D | cle None None
+   1166 ? ? 005D | cle ['wie'] D
+   670 ? ? 006G | cle ['ikm', 'smi'] C
+   1060 ? ? 006G | cle ['sachsen', 'saxe'] A
+   766 ? ? 006G | cle ['lorraine', 'lothringen'] A
+   1061 Spanien? ? 006G | cle ['espagne', 'spanien'] B
+   282 et? st? 006G | cle ['et'] A
+   632 freundt? ? 006G | cle ['heurat', 'mariage'] A
+   626 hauss? haus 006G | cle ['hauss'] A
+   472 dem  006G | cle ['dem'] A
+   15 e  006G | cle ['e'] A
+   661   006G | cle ['ische'] B
+   51   006G | cle ['n'] A
+   213 ihr? the? 006G | cle ['sche'] B
+   1130 woll? voll? 006G | cle None None
+   1120 ver aber? 006G | cle ['uer'] A
+   626 hauss? haus 006G | cle ['hauss'] A
+   472 dem  006G | cle ['dem'] A
+   15 e  006G | cle ['e'] A
+   15 e? r? 006G | cle ['e'] A
+   212 ihr the? 006G | cle ['scha'] A
+   203 ro zo 009G | cle ['ro'] A
+   163 lu? la? 009G | cle ['lu'] A
+   425 ? ? 243D | cle ['churfurst', 'electeur', 'elector'] A
+   250 ri? zi? 243D | cle ['zi'] D
+   561 frankh? graff? 243D | cle ['france', 'frankreich'] B
+   15 r? e? 243D | cle ['e'] A
+   438 con an? 243D | cle ['con'] A
+   281 es er 243D | cle ['es'] A
+
+## nombres discordants
+   W159_005D (['18'], 'h') (['108'], 'h')
+   W159_005D (['18'], 'h') (['108'], 'h')
+   W159_005D (['18'], 'h') (['108'], 'h')
+   W159_005D (['281'], 're?') (['201'], 're')
+   W159_005Dm None (['9'], '')
+   W159_005Dm None (['237'], '')
+   W159_006G (['18'], 'h') (['108'], 'h')
+   W159_006G (['18'], 'h') (['108'], 'h')
+   W159_006G (['18'], 'h') (['108'], 'h')
+   W159_006G (['18'], 'h') (['108'], 'h')
+   W159_006G (['1136'], 'wier?') (['1186', '1196'], 'wider?')
+   W159_006G (['18'], 'h') (['108'], 'h')
+   W159_006G (['18'], 'h') (['108'], 'h')
+   W159_006G (['1820'], 'religion') (['1020', '1070', '1120', '1170'], 'religion')
+   W159_006Gm None (['20'], '')

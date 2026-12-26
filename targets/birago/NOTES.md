@@ -30,7 +30,9 @@ fvs274 found the second letter in fr. 3252, which had not been searched here. Bo
 
 - `decode.py` sets each reading against the figures: every figure and sign is used, and every letter of the reading has its figure, except in the places marked as holes. Two words follow the manuscript's spelling (*allogia*, *hano*), where the issue has *alloggia*, *hanno*.
 - November uses the transcription made here in September, before any key was known, less one figure 1 in line 3 (the dotted group is 25). So the key works on figures that were copied without it.
-- January: lines 1, 2, 4, 8 and 10 compared with the scan, the same figures and dots. The other six lines were not compared, except the end of line 3 (see Transcription doubts).
+- January: lines 1, 2, 4, 8 and 10 compared with the scan, the same figures and dots.
+- 26 December 2026, ploneux-lab with Claude (issue #4157): all eleven lines of January read again from the scan by an AI agent that did not have our transcription, the key or the reading. 556 of 560 signs are the same. The four others change no word: two letter signs taken for the figures they look like (line 1 b, line 11 g), a stroke before a 2 in line 7, and the place of the dots on [54] in line 9.
+- The same contributor found the letter key again from the figures alone, with a solver of their own that did not know the key: the 4 best of 48 starts give all 20 letters and 7 = no value; with the new January copy, 19 of 20 (b is missed). The doubled letters, the dotted words, the code groups and the November scan were not part of this check. The runs were not repeated here.
 - Control, written for the review: with the project's Italian model of 1490-1620 (4 letters) the key scores -1.99 per letter in November and -1.93 in January. The best of 100 scrambled keys scores -3.17 and -3.21.
 - The contributor's scripts were not run.
 
@@ -43,6 +45,8 @@ None found: Tomokiyo lists the November paragraph as unsolved (Cryptiana; blog p
 - [25] (13 November, line 3) - read: dotted 2 and 5; the transcription of September had a 1 between them; checked: image (contributor), decode
 - inf<i>nite (8 January, line 10) - read: one 3 is missing in the manuscript; checked: image, decode
 - <si i> (8 January, line 3) - read: "non so si i per dissegno"; the figures are clear (1 5 3 3, the second 3 inked over), the sense is not; checked: image (25 December 2026, this place only), decode
+- mera (8 January, line 8, in clear) - read: mera; ploneux-lab's agent read meza, and the third letter does look like a z on the scan; checked: image (26 December 2026, this place only); open
+- [54] (8 January, line 9) - read: dotted 5 and 4; both dots stand over the 5; checked: image (26 December 2026, this place only); no value either way
 - figures with a dot (1, 5, 8) in January - read: dots that belong only to the figure 1 are not recorded; checked: image (contributor), decode (the figures have the same value with and without a dot)
 
 ## Remaining gaps
@@ -63,7 +67,7 @@ None found: Tomokiyo lists the November paragraph as unsolved (Cryptiana; blog p
 
 ## Credit
 
-fvs274 with Claude (Anthropic): solution of both letters, the finding and transcription of the second, translation; CC BY 4.0, scripts MIT. November transcription: Satoshi Tomokiyo and this project. The Italian model of the search used George Lasry's reading of the letter of 5 April 1571 ([birago1571](../birago1571/NOTES.md)).
+fvs274 with Claude (Anthropic): solution of both letters, the finding and transcription of the second, translation; CC BY 4.0, scripts MIT. November transcription: Satoshi Tomokiyo and this project. ploneux-lab with Claude: check of the key and of the January figures (issue #4157). The Italian model of the search used George Lasry's reading of the letter of 5 April 1571 ([birago1571](../birago1571/NOTES.md)).
 
 # The attempt of September 2026
 

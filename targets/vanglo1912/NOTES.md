@@ -19,6 +19,9 @@ The review by the maintainers' AI agent opened the scans of 104, 107, 145 and 15
 ## The code
 Dictionary words of several languages stand for words, phrases, dates and names. Names of persons, firms and places often begin with Z: ZWEILAUT is Ed. Noetzlin, ZIRIGANA Speyer Brothers, ZWAARD the Banco Nacional, ZOEKENDE New York. To save on the charge, two short words are joined into one of up to ten letters (PICAZATO = *picaza* + *to*); `forms.tsv` lists these. It is not the Speyer code of `limantour1905`.
 
+## Four more telegrams, June to September 1913 (catalogue 11445-11448, issue #4082)
+tox5tox5 found notes of the time on three more telegrams in the same code and matched them (59 entries). With them and the 1912 values, the four telegrams of the catalogue have a value for 20 of 66 code words: decoded, not read. Data in [scherer1913/](scherer1913/README.md). They are not documents of this profile.
+
 ## Date of no. 145
 The CEHM catalogue has 8 October 1912. The telegram begins JUEVES (Thursday). OrjanLax345 reads the Paris stamp on its envelope as 18 October 1912, 8:35, so it was sent on Thursday 17 October. The content agrees: Félix Díaz rose on 16 October. For no. 104, VIERNES (Friday) and the decode headed "Abril 18/913" give 18 April 1913; our catalogue had 19 April.
 

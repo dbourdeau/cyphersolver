@@ -1,0 +1,220 @@
+region	line	status	T1	T2
+R01	1	SAME	aI Ib aI [{T}|I] . II aI [{T}|I] : Z1 aI :I	aI Ib aI {T} . II aI {T} : Z2 aI :I
+R01	2	DIFF	aI Ibb : {g} aI :I :I aI aaI III	aI Ibb . {g} aI :I :I aI aaI III
+R01	3	DIFF	aI [II|{u}] Ib / Z3 aI {y} / Z1 III {l} / Ibb aI :I {o} aI Z1	aI [{u}|II] Ib / Z2 aI {y} Z2 III {l} / Ibb aI :I {D} aI Z2
+R01	4	DIFF	aI :I {g} {u} {c} : aI Z1	aI :I {g} {u} {e} : aI Z2
+R01	5	DIFF	aI / aaI : Z1 : III Ib	aI aaI : Z2 : I [{u}|II] Ib
+R01	6	DIFF	aI {c} . :I Ibb III / {c} aI [{u}|II] :I aI / {d} . Ib {T} . {a}	aI {c} . :I Ibb III / {C} aI [{u}|II] : aI / {d} . X {T} .
+R01	7	SAME	aI {c} . :I {v} III / II III Ib Z4 III Ib	aI {c} . :I {V} III / II III Ib Z5 III Ib
+R01	8	DIFF	aI {c} :I : II : Ib aI :I	aI {e} :I : II : Ib aI :I
+R01	9	DIFF	aI {c} :I .I II : Ib aI :I Z1 / . Z5 aI {u} Z1 {T} . :I III {a}	aI [{c}|{T}] :I .I II : Ib aI :I Z2 / . Ib aI {u} : {T} . {j} [{u}|II] I
+R01	10	DIFF	[aI|X] :I . {q} {u} : {b} I . / aI {g} :I aaI :I : aI	X :I . {q} {u} : {b} {l} . / aI {g} :I aaI :I : aI
+R01	11	DIFF	aI {F} I {n} {c} :I : Ib III	aI {F} III {c} :I : Ib III
+R01	12	DIFF	aI Ibb III Z4 . III Z1 : Z1	aI {F} III Z5 . III Z2 : Z2
+R02	1	DIFF	{l} {u} aI Ib aaI III / Z1 . / {v} aI / {c} III Ib Z4 :I aI	[{C}|{l}] {u} aI Ib aaI III / Z2 . / {V} aI {C} III Ib {T} :I aI
+R02	2	DIFF	[I.|I] aI / aI {q} . Ib aI / Z1 . / {F} III Ib . / . Ib / :I : . Z1	I. aI aI {g} . Ib aI / Z2 . / {F} III Ib . . Ib :I : . Z2
+R02	3	ALT	{g} III / {l} [X|aI] / {F} :I III {F} : aI	{g} III / {l} aI / {F} :I III {F} : aI
+R02	4	ALT	Ibb . {c} aI {B} aI	Ibb . [{e}|{c}] aI {B} aI
+R02	5	SAME	Ibb : . Ib {q} II : Z1 {T} III	Ibb : . Ib {q} II : Z2 {T} III
+R03	1	ALT	{C} I aI Z1 : {c} : III	{C} [{l}|I] aI Z2 : [{e}|{c}] : III
+R03	2	DIFF	{C} :I aI {F} {u} IIII [Z1|:I] III	[{C}|{r}] :I aI {F} {u} {l} III Z2 III
+R03	3	DIFF	{C} I aI II aaI : {c} aI :I	{C} {l} aI II aaI : {c} aI :I
+R03	4	ALT	{C} aI aaI II {c} III	{C} aI aaI [{u}|II] {c} III
+R03	5	SAME	{C} aI aaI . Ib {T} .	{C} aI aaI . Ib {T} .
+R03	6	SAME	{C} aI IIII III {F} III	{C} aI IIII III {F} III
+R03	7	SAME	{C} aI IIII III Ib . Z1	{C} aI IIII III Ib . Z2
+R03	8	DIFF	{C} aI :I aaI aI :I / I aI Ib Z6	{C} aI :I aaI aI :I / {l} aI Z13
+R03	9	SAME	{C} III Z1 aI {c} III	{C} III Z2 aI {c} III
+R03	10	DIFF	{C} III [Ib|I] Ib . :I : :I / {C} III {T} . .I aI :I	{C} III [Ib|X] [Ib|X] . :I : :I / {C} III {T} . {j} aI :I
+R03	11	DIFF	{C} III II {F} aI :I aI :I	[{C}|{l}] III II {F} aI :I
+R03	12	DIFF	{C} III Ib {g} :I II . Ib {c} : aI	{C} II Ib {g} :I II . Ib {e} : aI
+R04	1	DIFF	aaI III / II Ibb III	aaI III II Ibb III
+R04	2	ALT	aaI III [I|{l}] III	aaI III {l} III
+R04	3	SAME	aaI [:|I.] {c} . :I Ib : :I	aaI : {c} . :I Ib : :I
+R04	4	SAME	aaI : Z1 {T} [:|I.] Ib {g} [{u}|II] : :I	aaI : Z2 {T} [:|I.] Ib {g} [{u}|II] : :I
+R04	5	ALT	aaI . Z1 {F} . {c} {T} : {v} III	aaI . Z2 {F} . [{e}|{c}] {T} : {V} III
+R04	6	ALT	aaI . Z1 {c} . Ib {T} :I aI [I|{l}] : Z1 aI {c} : III Ib	aaI . Z2 {c} . Ib {T} :I aI {l} : Z2 aI {c} : III Ib
+R04	7	SAME	aaI . II aI {g} III {g} III	aaI . II aI {g} III {g} III
+R04	8	SAME	aaI . II aI Ib aaI aI Ibb {l} .	aaI . II aI Ib aaI aI Ibb {l} .
+R04	9	DIFF	aaI . Z1 aI [Z4|{Z}] III Ib	aaI . Z2 aI {z} III Ib
+R04	10	SAME	aaI . Ib II . Z1 {T} III	aaI . Ib II . Z2 {T} III
+R04	11	SAME	aaI . aI . Z1 Ib aI Ibb {l} .	aaI . [aI|Z5] . Z2 Ib aI Ibb {l} .
+R04	12	SAME	aaI . {T} :I aI {c} {T} III :I	aaI . {T} :I [aI|X] {c} {T} III :I
+R05	1	DIFF	. Z1 [Z4|{T}] II {l} Z4 : [{e}|{c}] : Z6	. Z2 Z5 [{u}|II] {l} Z5 : {e} : aI
+R05	2	ALT	. {x} . {c} :I aI :I	. Z12 . [{e}|{c}] :I aI :I
+R05	3	DIFF	. Z1 {T} : {g} II aI {T} : Z1 aI :I	. Z2 {T} : {g} II aI X : Z2 aI :I
+R05	4	DIFF	. {F} : IIII {g} III	. {F} : {l} III {g} III
+R05	5	SAME	. {x} {F} I : {c} : Z4 aI II . Ib {T} .	. Z12 {F} I : {c} : Z5 aI II . Ib {T} .
+R05	6	DIFF	. Z1 {c} aI :I {F} aI	. Z2 {C} aI :I {F} aI
+R05	7	DIFF	. II II {l} III / . Ib [{T}|I] . :I Ib . {c} . :I	. II [{u}|II] {l} III / . Ib [{T}|I] . :I Ib . {e} . :I
+R05	8	DIFF	. II II {l} aI :I / . Ib {v} . :I aaI . {c} . :I	. II [{u}|II] {l} aI :I / . Ib {V} . :I aaI . {e} . :I
+R05	9	DIFF	. Z1 Z8 aI aaI : Z1 [Z4|{T}] aI / . Ib Z8 II :I Ibb : aI :I	. Z2 [{T}|I] aI aaI : Z2 {T} aI / . aI [{T}|{r}] II :I Ibb : aI :I
+R05	10	SAME	. Ib {T} . :I . Z1 aI / . Ib {v} : Z1 {c} aI :I	. Ib {T} . :I . Z2 aI / . Ib {V} : Z2 {c} aI :I
+R05	11	SAME	. {F} {v} [:|I.] I . {c} . I.	. {F} {V} : I . {c} . [I.|:I]
+R05	12	DIFF	. Ib {c} III II : aI :I	. Ib {e} IIII II : aI :I
+R05	13	DIFF	. Ib {c} III II : aI [Z1|:] [{T}|Z4] : {c} III	. Ib {e} III II : aI : [aI|{T}] : {c} III
+R06	1	DIFF	aI {u} Z1 Z8 . :I III	aI {u} Z2 {T} . :I III
+R06	2	SAME	aI {g} :I aI :I : aI	aI {g} :I aI :I : aI
+R06	3	DIFF	aI {u} :I : Ib . :I III	aI {u} :I : Z3 . :I III
+R06	4	ALT	aI {l} {q} [{u}|II] : II [.|:] aI	aI {l} {q} II : II : aI
+R06	5	DIFF	aI Ib Ib : Ibb III {l} III {g} : aI	aI Ib Z3 : Ibb III {l} III {g} : aI
+R06	6	DIFF	aI {c} {c} : III II aI {T} : {c} III	aI {c} {e} : III II aI {T} : {e} III
+R06	7	DIFF	aI {c} : aI {g} III	aI {e} : aI {g} III
+R06	8	SAME	aI {g} [X|aI] :I . Ib III	aI {g} X :I . Ib III
+R06	9	DIFF	aI III {e} : Ib aI :I	aI [I|none] II {e} : Ib aI :I
+R06	10	DIFF	[X|aI] {c} {c} . Z1 : Ibb I .	X {c} {c} . Z2 : Ibb {l} .
+R06	11	DIFF	aI {c} {c} . {c} : III Ib	aI {c} {c} . {e} : III Ib
+R06	12	DIFF	aI II aaI aI {c} : aI	aI II aaI aI {c} : aI .
+R06	13	DIFF	aI {Z} aI :I	aI {z} aI :I
+R06	14	SAME	aI {F} III Z1 : {T} III	aI {F} III Z2 : {T} III
+R06	15	DIFF	aI .I {q} {u} . II II III {q} : aI	aI :I {q} {u} . II {N} I II {g} : aI
+R06	16	DIFF	aI :I [:I|X] II II aI {c} III	aI :I :I [{u}|II] II aI {e} III
+R07	1	DIFF	{v} . Ib aI I : aaI aI aaI	{V} . Ib aI {l} : aaI aI aaI
+R07	2	DIFF	{v} . Ib aI [{T}|I] : {c} III	{V} . Ib aI I : {e} II
+R07	3	SAME	{v} . {g} aI	{V} . {g} aI
+R07	4	SAME	{v} aI [X|Ib] / {l} . {y} . Z1 / aaI III Ib aaI . / :I . {y} . Z1	{V} aI X / {l} . {y} . Z2 / aaI III Ib aaI . / :I . {y} . Z2
+R08	1	DIFF	{C} III Ib {g} :I {u} aI III . Ib {T} .	{C} II Ib {g} :I {u} aI II . Ib {T} .
+R08	2	SAME	{C} III Ib {g} :I {u} . Ib {T} .	{C} III Ib {g} :I {u} . Ib {T} .
+R08	3	DIFF	{C} aI Ibb {e} : III Z1 III	{C} aI {F} {e} : III Z2 III
+R08	4	DIFF	{C} III aI I : {c} : III Ib	{C} III aI {l} : {e} : III Ib
+R08	5	DIFF	{C} . :I {c} . Ib aI :I	[{C}|{r}] . :I {e} . Ib aI :I
+R09	1	DIFF	{T} :I aI Ib Z1 Ib II {g} aI	{T} :I aI Ib Z2 Z3 II {g} aI
+R09	2	DIFF	{T} aI {C} : {T} aI II . Ib {T} .	{T} aI {c} : {T} aI II . Ib {T} .
+R09	3	DIFF	{T} . [I.|Z4] :I IIII Z1 III Z9	{T} . [:I|I.] :I III Z2 aI
+R09	4	DIFF	{T} :I aI : II II {T} aI :I	{T} :I aI Z2 II II {T} aI :I
+R09	5	DIFF	{T} : [{T}|Z4] aI Ib : {c} II I	Z5 : Z5 aI Ib : [{e}|{c}] [{u}|II] I
+R09	6	DIFF	{T} . III {c} .I aI {c} : aI	{T} . III {c} I aI {c} : aI
+R09	7	SAME	{T} :I aI Ib Z1 : {c} : III [Ib|I]	{T} :I aI Ib Z2 : {c} : III Ib
+R10	1	DIFF	aaI . Z1 aaI . II :I aI :I	aaI . Z2 aaI . II aI :I
+R10	2	SAME	aaI . Z1 aaI . Ib	aaI . Z2 aaI . Ib
+R10	3	SAME	aaI . Z1 [:|Z1] Ib . Ib {c} : aI	aaI . Z2 : Ib . Ib {c} : aI
+R11	1	DIFF	. {x} {T} . II Ibb III :I aI Ib . III	. Z12 {T} . II {F} III :I aI Ib . III
+R11	2	DIFF	. Ib {T} [Z1|:I] aaI : II II III	. Ib {T} :I aaI : IIII III
+R11	3	SAME	. {l} . {g} : aI	. {l} . {g} : aI
+R11	4	DIFF	. Z1 {T} :I II [I|{l}] aI :I	. Z2 {T} :I II {j} aI :I
+R11	5	DIFF	. {c} . Z11 {T} : Z1 : Z1 II III / Z16 aaI [{e}|{c}] I aaI aI :I	. {c} . {p} {T} : Z2 : Z2 II III / aaI [{t}|{c}] I aaI aI :I
+R11	6	DIFF	. {c} . Ibb {T} : {c} III	. {c} . {F} Z5 : {c} III
+R11	7	SAME	. {T} Ib III {l} III {g} : aI	. {T} Ib III {l} III {g} : aI
+R11	8	DIFF	. Ibb : [{T}|Z4] aI Ibb : III	. Ibb : {r} aI Ibb : III
+R11	9	DIFF	. Z1 [{T}|?] . {v} aI aaI III	. Z2 ? {V} aI aaI III
+R11	10	DIFF	. {x} aI {c} {c} : III Ib	. Z12 aI {e} {e} : III Ib
+R11	11	DIFF	. [Z1|:] [I|{T}] : {q} II aI	. Z2 {T} : {g} II aI
+R12	1	ALT	II . [I|{l}] III Z1 aI	II . {l} III Z2 aI
+R12	2	SAME	II . Z1 {u} :I aI	II . Z2 {u} :I aI
+R12	3	SAME	[{u}|II] aI {l} / aI {g} . Ib III	[{u}|II] [aI|X] {l} / aI {g} . Ib III
+R12	4	DIFF	II III {r} II / Ibb :I III Ibb : III	{u} III {r} {u} {F} :I III {F} : III
+R12	5	SAME	II aI {l} aI / II aI Z1 aI / Ibb III II III	II aI {l} aI / II aI Z2 aI / Ibb III II III
+R12	6	ALT	II aI {l} {q} {u} : Z1 {T} aI :I	II aI {l} {q} [II|{u}] : Z2 {T} aI :I
+R12	7	DIFF	II : {T} III {l} III {g} : aI	II : Z5 III {l} [III|{u}_I] {g} : aI / Z11
+R12	8	DIFF	II : {T} III {l} III {g} : {c} {u} {a} / II : {T} III {l} {H}	II : {T} III {l} III {g} : {c} III / {N} : {T} III {l} {T} aI
+R12	9	DIFF	II III :I aaI aI {Z}	II III :I aaI aI {z}
+R12	10	SAME	II aI {l} {q} II : Z1 {T} aI :I	II aI {l} {q} [II|{u}] : Z2 {T} aI :I
+R12	11	SAME	II aI [I|{l}] :I III {T} aI :I	II aI [I|{l}] :I III {T} aI :I
+R13	1	ALT	Ib II Ib {c} aI / Ibb II . Ib aI	[{F}|Ib] II Ib {c} aI / Ibb II . Ib aI
+R13	2	DIFF	{g} {u} . :I :I aI / Ib : / II aI	{g} II . :I :I aI / Ib : / II aI
+R13	3	DIFF	I aI / Ibb aI {Z}	I aI / {F} aI {z}
+R13	4	SAME	Ib III II aI aaI aI	Ib III II aI aaI aI
+R13	5	DIFF	Ib III {v} . {l} / {adj}	I Ib III {V} . {l} / {adf}
+R14	1	SAME	III {b} Z1 . Z1 : III Ib	III {b} Z2 . Z2 : III Ib
+R14	2	SAME	III :I aI {T} .	III :I aI {T} .
+R14	3	DIFF	III II Ib : II III aaI [X|aI]	III II Ib : II III aaI Z10
+R14	4	SAME	III Ibb :I . {F} {c} : III Ib	III Ibb :I . {F} {c} : III Ib
+R14	5	DIFF	III Ibb .I . {c} : III Ib	III Ibb {j} . {e} : III Ib
+R14	6	DIFF	III Ibb .I . {T} aI :I / III {F} III Ib . :I	III Ibb {j} . {T} aI :I / III {F} I {N} Ib . :I
+R14	7	DIFF	III Ibb .I . {T} : {v} III	III Ibb {j} . Z5 : {V} III
+R14	8	DIFF	III Z1 {T} . I . Z1 : Ibb [I|{l}] . II Ib {T} .	III Z2 {T} . I . Z2 : Ibb {l} . II . Ib {T} .
+R14	9	SAME	III Ibb Z1 {T} : Ib aI :I Z1 .	III Ibb Z2 {T} : Ib aI :I Z2 .
+R14	10	DIFF	III Ibb Z1 {T} :I {u} {c} {c} : III Ib : Z1 {T} aI	III Ibb Z2 {T} :I {u} {c} {c} : III Ib : Z2 Z5 aI
+R15	1	SAME	{F} [:I|.I] : Z1 {T} : Ib aI Z1	{F} :I : Z2 {T} : Ib aI Z2
+R15	2	DIFF	{F} I . {T} III :I aI	{F} {l} . {T} III :I [aI|X]
+R15	3	SAME	{F} I . aI aaI . Z1	{F} I . aI aaI . Z2
+R15	4	DIFF	{F} :I . {C} III {Z}	{F} :I . {C} I II {z}
+R15	5	DIFF	{F} . :I : Ib :I aI {c} . aI :I	{F} . :I : Z3 :I aI {c} . aI :I
+R15	6	SAME	{F} :I . Ib aaI aI :I	{F} :I . Ib aaI aI :I
+R15	7	DIFF	{F} :I III Ibb aI Ibb : [I|{l}] : Z1 : II III	{F} :I III Ibb aI Ibb : {l} : Z2 : II .I II
+R15	8	DIFF	{F} aI {q} aI Ib III Z1 / {g} . Ib {T} : [I|{l}] . Z1	{F} aI {g} aI Ib III Z2 / {g} . Ib Z5 : {l} . Z2
+R15	9	DIFF	{F} :I . {c} III Ib : {Z} aI :I	{F} :I . [{e}|{c}] III Ib : {z} aI :I
+R15	10	ALT	{F} :I : II III :I aaI : aI [I|{l}]	{F} :I : II III :I aaI : aI {l}
+R15	11	SAME	{F} : :I aI	{F} : :I aI
+R16	1	SAME	{Oan} / {tu}	{Oan} / {tu}
+R16	2	SAME	{tri} / {for}	{tri} / {for}
+R16	3	DIFF	{faif} / {Sex}	{faip} / {Seq}
+R16	4	SAME	{Seven} / {eit}	{Seven} / {eit}
+R16	5	DIFF	{Leven} / {tuel}	{Seven} / {tuel}
+R16	6	SAME	{tritin} / {fortin}	{tritin} / {fortin}
+R17	1	DIFF	:I . aI {e} [:|I.] III	:I . Z7 aI {e} : III
+R17	2	DIFF	.I . Ib aI {d} : III	:I . Ib . aI {d} : III
+R17	3	DIFF	.I . Ib . {g} aI aaI aI	:I . Ib . {g} aI aaI aI
+R17	4	DIFF	:I . Z1 {c} .I : {F} {T} III	:I . Z2 {e} :I : {F} {T} III
+R17	5	SAME	:I . {F} {u} aaI : aI :I	:I . {F} {u} aaI : aI :I
+R17	6	DIFF	.I . [I|{l}] . {g} aI :I	:I . {l} . {g} aI :I
+R17	7	ALT	:I . {v} . [I.|:I] aaI . {e} . :I	:I . {V} . :I aaI . {e} . :I
+R17	8	DIFF	:I aI II Ibb [I|{l}] III Ib	:I aI II {F} {l} III Ib
+R17	9	DIFF	:I aI II Ibb [I|{l}] III Ib aI	:I aI II {F} {l} III Ib aI
+R17	10	DIFF	:I aI II Ibb III [I|{l}] [I|{l}] III	:I aI II {F} III {l} {l} III
+R17	11	ALT	:I . aaI {u} {c} {T} : Ibb [I|{l}] .	:I . aaI {u} {c} {T} : Ibb {l} .
+R18	1	DIFF	Z1 II Z1 Ibb : {c} aI {c} : aI	Z2 II Z2 {F} : {c} aI {c} : aI
+R18	2	SAME	Z1 I {l} / : Ib {v} : . :I Ib III	Z2 I {l} / : Ib {V} : . :I Ib III
+R18	3	DIFF	Z1 III {l} / II aI aaI :I {u} {g} aI	Z2 III {l} / II aI aaI :I II {g} aI
+R18	4	DIFF	Z1 {u} Ibb :I . {F} {e} : III Ibb	Z2 {u} Ibb :I . {F} {e} : III Ib
+R18	5	DIFF	Z1 {u} {g} . Z1 [{T}|Z4] : III Ib	Z2 II {g} . Z2 I : III Ib
+R18	6	DIFF	Z1 {u} {g} . :I : :I	Z2 II {g} . :I : :I
+R18	7	DIFF	Z1 II Ib . :I :I . III / {l} . {T} :I III	Z2 II Z3 . :I :I . III / {e} . Z5 :I I {u}
+R19	1	SAME	II II Ib III {T} . : Z1 II III	II II Ib III {T} . : Z2 II III
+R19	2	SAME	II III Ib III {T} III Ib : aI	II III Ib III {T} III Ib : aI
+R19	3	DIFF	II aI Z1 / {c} II :I aI / {d} : . [{T}|I] aI	II aI Z2 / {C} II :I aI / {d} : . {T} aI
+R19	4	DIFF	II {u} {g} : {g} aI {T} III	[I|aI] I III {g} : {g} aI {T} {u} I
+R19	5	DIFF	II II I [Z12|Ib] I. {g} {a} {n} {g} aI	II Z5 II {j} I. {g} {a} {n} {g} aI
+R19	6	DIFF	II [{u}|II] I Z12 I. {c} III Ib	II III {j} I. {c} III Ib
+R20	1	DIFF	{F} {u} [I|{l}] {e} :I I {u}	{F} II {l} {e} :I III
+R20	2	DIFF	{F} II aI : {T} . : Z1 II III	{F} III {l} : {T} . : Z2 II III
+R20	3	DIFF	{F} III [I|{l}] : [{T}|aI] III .	{F} III {l} : IIII .
+R20	4	ALT	{F} . [I|{l}] III Ib	{F} . {l} III Ib
+R20	5	DIFF	{F} aI [I|.I] : Ib aI / Ibb aI :I Ib : :	{F} [aI|._I] {T} : Ib aI / [{E}|Ibb] aI :I Ib : Z2
+R20	6	DIFF	{F} {u} {g} : [I|{l}] aI {T} III	{F} II {g} : {l} aI {T} III
+R21	1	SAME	:I . Ibb :I . Ib aaI aI :I	:I . Ibb :I . Ib aaI aI :I
+R21	2	SAME	:I X Ibb Z1 III aaI : aI	:I X Ibb Z2 III aaI : aI
+R21	3	DIFF	:I aI Ibb III : III / {d} [{n}|{u}] :I [II|{u}] : . Ib	:I aI {F} III Z2 III / {d} II :I II : . Ib
+R21	4	SAME	:I : Z1 : Ibb I .	:I : Z2 : [Ibb|{b}] I .
+R22	1	DIFF	X aI {t} aI {e} : aI	{F} aI [I|Ib] aI {e} : aI
+R22	2	DIFF	X {u} :I {T} : {g} aI :I	{F} II Z2 {T} : {g} aI :I
+R22	3	DIFF	{F} II [I|{l}] :I {T} {u} : {T} III	{F} III :I {T} II : {T} III
+R22	4	DIFF	{F} III :I {T} {u} Ib Z10 / Z13 {c} . : {T} {u} Ib aI	{F} III .I {T} [{u}|II] Ib aI / {A} {C} . : {T} {u} Ib aI
+R22	5	DIFF	X II :I Ib II :I . {c} . Ib {c} : aI	{F} III Z2 Z9 II :I . [{e}|{c}] . Ib {C} : aI
+R22	6	DIFF	{F} I II / :I : {e} II [I|{l}] [{T}|Z4] II :I aI	{F} IIII :I : {e} II {l} {T} II :I aI
+R23	1	SAME	Z3 : Ib {e} aI {F} : .	Z7 : Ib {e} aI {F} : .
+R23	2	DIFF	Z3 II :I aI II III aI	Z7 II :I aI II I {u} aI
+R23	3	DIFF	Z3 : Ibb . :I Ib III [I|{l}] . / aI {r} aI III / aaI : Z1 II {y} Z15	Z7 : {F} . :I Ibb III {l} . / aI {T} aI III / aaI : Z2 [I|Ib] [I|Ib] {y} Z8
+R23	4	DIFF	Z3 : Ibb . :I Ib III [I|{l}] : {Z} aI :I / : aaI .	Z7 : Ibb . :I Ibb III {l} : {z} aI :I / : aaI .
+R23	5	DIFF	Z3 III II III {g} . X . III	Z7 III II III {q} . [X|Ib] . III
+R23	6	ALT	Z3 aI . :I III {g} . Ib . III	Z7 [._I|aI] . :I III {g} . Ib . III
+R23	7	SAME	Z3 aI aaI aI :I	Z7 aI aaI aI :I
+R23	8	SAME	Z3 aI aaI III	Z7 aI aaI III
+R24	1	DIFF	: II Z11 [I|{l}] : : : Z4 III	: II Z6 {l} : Z2 : Z5 III
+R24	2	SAME	: Ib {T} :I . {F} : aaI III	: Ib {T} :I . {F} : aaI III
+R24	3	ALT	: Ib [X|aaI] II {c} : :I	: Ib aaI II {c} : :I
+R24	4	DIFF	: Ib X . :I : :I	: Ib Z3 . :I : :I
+R24	5	DIFF	: Ib aaI : {v} : :I III	: Ib aaI : {V} : Z2 III
+R24	6	DIFF	: Ib {a} : :I {C} :I . Z4 III	: Ib {a} : Z2 {c} :I . {T} III
+R24	7	DIFF	: Ib : III {c} : aI Ibb [I|{l}] .	: Ib Z2 III {c} : aI Ibb Z5 .
+R24	8	DIFF	: Ib Z1 {F} : :I aI {c} : III Ib . Z1 / : Ib Z1 :I : Ib Z4 III	: Ib Z2 {F} : :I aI {c} : III Ib . Z2 / : Ib Z2 Z5 : Ib Z5 III
+R24	9	DIFF	Z1 aaI : I I I :I : Ib {C} :I aI {e} : aI	{D} : I .I I Z2
+R24	10	DIFF	: X {e} III Ib {c} {u} : III	: aaI : III Z2 : Ib {c} :I aI {e} : aI
+R24	11	DIFF	: [XX|X] {C} II :I : aI	: Ib {e} III Ib {C} II Z2 III
+R24	12	DIFF	: X {c} II :I : II Z1 III	: [Ibb|XX] {c} II :I : aI
+R24	13	MISSING		: Ib [{e}|{c}] II :I : II [{c}|I] Z2 III
+R25	1	DIFF	{g} :I . aaI III :I II / {T} : . :I [:I|X] aI / aI :I {c} : II aI	{g} :I . aaI III Z2 III / {T} : . .I :I [aI|X] / aI :I {e} : II aI
+R25	2	DIFF	{g} {o} {T} aI aI / {g} II II aI / I aI / aI Z11 {o} {c} aI	{g} {o} {T} aI / aI / {g} III {T} aI / I aI / aI Z6 Z4 [{o}|{c}] aI
+R25	3	DIFF	{g} . III [I|{l}] II II {g} : aI	{g} . III {l} III {g} : aI
+R25	4	DIFF	{g} . Ib aaI aaI :I [I|{l}] I .	{g} [{o}|.] Ib aaI aI :I II .
+R26	1	SAME	{L} II {e} II Ibb :I aI {c} : III Ib	{L} II [{e}|{c}] II Ibb :I aI {c} : III Ib
+R26	2	SAME	{L} aI :I . Z1	{L} aI :I . Z2
+R27	1	DIFF	: Ib X . :I : :I / {C} II I Z1 . {C} II . Ib {c} : aI	: Ib Z1 . :I : :I / {C} III Z2 . {e} II . Ib {e} : aI
+R27	2	ALT	: Ib aaI II {c} : :I	: Ib aaI II [{e}|{c}] : :I
+R27	3	DIFF	: Ib Ib aI II Z1 {T} III	: Ib Z3 aI II Z2 {T} III
+R27	4	SAME	: aaI : III {T} aI	: aaI : III {T} aI
+R27	5	DIFF	: aaI : III {T} : Z1 II II III	: aaI : III {T} : Z2 II III
+R27	6	SAME	: aaI : III {T} . {Z}	: aaI : III {T} . {Z}
+R27	7	SAME	: Ib {g} . Ib : {T} III	: Ib {g} . Ib : {T} III
+RX	1	DIFF	[{D}|{B}] : II :I Z1	? / II .
+RX	2	MISSING		?

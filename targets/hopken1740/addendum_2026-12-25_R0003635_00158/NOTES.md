@@ -20,7 +20,7 @@ Evaluated cross-boundary Swedish 4-gram log-probability using the repository's s
 - **158L_01 `1840` (`sk[inn]waror`)**: `key_1742.tsv` maps `1840` to `ia`, giving `skiauwaror`, whereas context (*buying furs*) suggests *skinnwaror*; kept diplomatically as `1840` and marked `sk[inn]waror`.
 - **158L_02 `1251 1067 1023` (`de ryskae`)**: The scribe wrote `1067` (`ryska`) followed by `1023` (`e`) twice on this line.
 - **158L_08, 158L_09, 158R_01 `1287 1655`**: `key_1742.tsv` lists `1287=storviziren` and `1655=en`, yielding mechanical `storvizirenen` (the scribe appended the definite-article suffix `1655` to the nomenclator `1287`).
-- **158R_02 `1525` (`ho[no]m`)**: `key_1742.tsv` maps `1525=u`, yielding `houom` for *honom*; marked `ho[no]m`.
+- **158R_02 `1525` (`ho[no]m`)**: `key_1742.tsv` maps `1525=u`, yielding `houom` for *honom*; marked `ho[no]m`. **Probably 1585:** a second copy from the full-size scan (Team CIARA, Claude Opus 5.5, issue #4136, 26 Dec 2026) has 1585, marked sure, and the key gives 1585 = no (12 of 12), so *honom* without a hole. 2 and 8 are easily confused in this hand. The maintainers could not open the scan (server 503), so the transcription and the count of 82 of 90 stay until a third look; with 1585 it is 83 of 90.
 
 ## Remaining gaps
 

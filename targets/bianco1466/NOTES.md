@@ -1,6 +1,24 @@
 # bianco1466: Giovanni Bianco to the Duke of Milan, Lyon, 6 June 1466 (BnF italien 1591, f. 348r-v; catalogue 1321), decoded with the key "cum Johanne Blanco" in Cremona, ms. Albertoni 97
 
-Status: in progress. **Decoded, not read** (class "not read"; method: read with known key). Ilardi, *Dispatches* III, which covers this date, has not been seen; a printed text of the letter is therefore not excluded.
+Status: read. 252 of 254 cipher words (99.2%), with the key Andrew Beling matched to the letter (method: read with known key). The text was already known at the time: it is written out on f. 322r of the same volume.
+Key state: recovered.
+
+## 26 December 2026: read in full (issue #4046, Davide Caniatti)
+
+Davide Caniatti (AndreottiVIII), with Claude Opus 5.6, read the signs again from the scan before opening the files here, told apart signs that differ by a small dot, loop or cut, and applied the key of Albertoni 97, f. 150v, as described in this folder.
+Then the text was found in clear on f. 322r, which corrected three doubtful words (*monsignor de Charloys* twice, for "re Ferdinando", and *siché*).
+
+[Signs](caniatti_f348/transcription.txt) · [first, blind pass](caniatti_f348/transcription_blind.txt) · [19 changes](caniatti_f348/corrections.tsv) · [key](caniatti_f348/key.tsv) · [script](caniatti_f348/decode.py) · [key output](caniatti_f348/decryption.txt) · [Italian](caniatti_f348/reading.md) · [English](caniatti_f348/translation.md) · [f. 322r](caniatti_f348/f322r_transcription.txt)
+
+**What it says.** When the Duke of Milan was freed from his detention at Novalesa, the Duke and Duchess of Savoy meant to seize and ruin Antonio da Romagnano, whose family had helped him; they put it off so as not to give themselves away.
+The King of France would like three marriages at one stroke: his daughter to Charolais, Charolais's daughter to the Prince of Piedmont, and Bona of Savoy to the Duke of Milan. The one difficulty is that his daughter is not over six years old.
+
+**What was checked.** The key gives the contributor's text from the 701 signs, line by line, and the letters of the reading are those of the key. The review looked at f. 322r on the scan: it is the text of the two passages. The contributor finds that 250 of 273 words agree
+with it; the rest are spellings and three small touches by the writer of the leaf. The signs of f. 348 were not compared one by one. No person has checked the reading, or the age of the hand on f. 322r. That the reading came before the leaf is the contributor's own statement.
+
+**Corrected here.** The earlier summary gave the first marriage to "King Ferdinand" and the last voice to "the Duke of Venice": the signs mean Charolais and the King of France.
+
+The sections below are the record of the work before this reading; the frozen test of 12 December and key version 4 are unchanged.
 
 **Result first.**
 - **Registered test.** The frozen test passed, narrowly: Italian word coverage **0.214**, against a maximum of 0.117 for 1,000
@@ -78,7 +96,21 @@ Davide Caniatti (AndreottiVIII) found that the two cipher passages are written o
 
 So the text was known when the letter arrived, and the leaf can be used to correct the key. The decode in this folder was made without it and is unchanged.
 
+## Transcription doubts
+
+By the contributor (issue #4046); the review did not compare the signs one by one. All 19 changes after the blind pass are in `caniatti_f348/corrections.tsv`.
+
+- *miser* (f. 348r, cipher line A03) - read: r", first r~; checked: image, decode, f. 322r (which has only ".d."); open
+- *voluneri* (f. 348v, B02) - read: as the signs stand; checked: image, decode, f. 322r (*volenteri*); a slip in the cipher
+- *siché* (f. 348r, A09) - read: p_', first p_; checked: image, decode, f. 322r (*Siche*); settled by the clear text
+
 ## Remaining gaps
+
+- *miser* (f. 348r, line 4): the sign can be om or og - blocker: illegible
+- *voluneri*, for *volunteri*: a slip in the cipher; f. 322r has *volenteri* - blocker: illegible
+- a printed text is not excluded: Ilardi, *Dispatches* III (11 March - 29 June 1466) and Mandrot IV not seen - blocker: needs-physical-access
+
+## Remaining gaps before 26 December 2026 (record)
 - 26 signs the settled key does not contain (`c~` 5, `c',` 5, `r 4`/`r` 3, `p__` 3, `e_` 2, `e,` 2, and single others) - blocker: workable (a better image of the key page)
 - about 45 hole words whose signs decode to letters that do not make the word (homophone cells misread at the key's resolution) - blocker: workable
 - ten recurring key values corrected from context after the test (step 6); not counted - blocker: workable (check on a better image of f. 150v)
@@ -86,6 +118,15 @@ So the text was known when the letter arrived, and the leaf can be used to corre
 - printed decipherment not excluded: Ilardi, *Dispatches* III (11 March - 29 June 1466) and Mandrot IV not seen - blocker: needs-physical-access
 
 ## Escalation
+
+- [x] siblings: no other cipher letter of his found on ff. 316-365 (small images)
+- [x] clear-pages: f. 322r has the text in clear
+- [x] known-keys: Albertoni 97, f. 150v
+- [x] print: Mandrot I-III and Gingins searched by the contributor; Ilardi III and Mandrot IV not seen
+- [x] key-rebuild: 103 signs, all with a value or an end mark
+- [x] retry: signs read again with finer distinctions (issue #4046)
+
+## Escalation before 26 December 2026 (record)
 - [x] siblings: Bianco's other keys in the same register (f. 91 "Zifra ... Jo. Blanchi cum Rege Ferdinando", earlier) not tried; no other cipher letter of his found
 - [x] clear-pages: the clear text of f. 348r-v read and used only as context
 - [x] known-keys: the 1465 key for Bianco in Albertoni 97 applied (this target)
@@ -145,7 +186,7 @@ confirmation (review of PR #2992, 21 Dec 2026). Strict share, with corrected wor
 `reading_f348_v4.txt` word count: 116 plain (frozen key, 47.0%) + 87 `~` (`v3`/`v4` recurring corrections or visual re-read) + 44 `?`
 (unresolved holes / single-occurrence signs / one-off emendations) = 247 cipher words (**203/247 = 82.2%** with `v3+v4` corrections).
 
-## Transcription doubts
+## Earlier doubts (record, before 26 December 2026)
 - `V06_1`: transcribed `e_` in `transcription_f348.txt`; full-res crop `btv1b100373919` view 359 clearly shows both overbar and underbar (`e^_` = `et`).
 - `R05_1`: `x^,` in `adf<x^,>o` shows `x^` (`oc`) with a dot/smudge, consistent with `ad foco et fiama`.
 - `R12_2`: `x~?` in `arogagnano` matches `x"` (`om`) in `R02_2`'s `romagnano`.

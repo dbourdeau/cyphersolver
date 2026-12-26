@@ -22,6 +22,20 @@ The contributor reports a tract of 14 May 1646 with Fairfax's summons and the Go
 
 The older note in `targets/rupert` that this letter uses key 129 of Digby's cabinet is wrong: there 562 is Davenant and 572 Mylord, here they are Oxford and Parliament.
 
+## A third letter, and the order of the key (issue #4005, comment of 26 Dec 2026)
+
+Joshua Farrow points to the King's own letter to Nicholas of 2 June 1646, sold at Sotheby's in 2018 (sale L18404, lot 302) with a picture. It has cipher, with Nicholas's words above;
+the figures were later overwritten. Bray prints its text without figures (Evelyn IV, 1857, p. 177). On the picture the contributor sees 209 *I*, 341 *send*, 562 *Oxford*, 407 *will*, 360 *to* and others, with the key in view.
+**Not counted**: the figures are doubtful and a person should look at the picture first. The review did not open it. 407 *will* stays "placed".
+
+The best place for a proof is British Library, Add MS 78264, ff. 1-100, the King's letters to Nicholas of 1645-1648, "partly cipher, deciphered" in the catalogue. The letter of 16 May 1646
+should be there; its printed text has nine words that are only placed here (*get, now, shall, so, who, will, one, governor, care*). No pictures online were found.
+
+The key is in order: words 104-431 by first letter, names 447-639, letters 7-91 in runs. All 68 words seen once are in the right place. The contributor chose them with the order in view, so it is support
+and not a second place, and the count does not change. With the order, the contributor reckons the letter of 13 May at 83 to 88%: still read in part.
+The weakest values, by the sense alone, are 142 *did*, 298 *pay*, 338 *some*, 378 *think*, 404 *way*, 618 *treaty*.
+The contributor also put the key on the number texts of 27 royalist folders of the project: only f. 10 gives English.
+
 ## The letter of 16 August 1646
 
 After Oxford had surrendered (June 1646) the King tells his Secretary of State why he does not write to two lords. The edition solves the beginning and prints the reason, 33 numbers, bare.
@@ -75,8 +89,8 @@ For: every placed value stands where its first letter asks for it. The seals and
 - [ ] scan: compare the transcription of f. 10 with the page (DECODE R8624, login).
 - [x] print: the edition; S. Tomokiyo, Cryptiana (Charles I) as reported by warrofua.
 - [x] key-rebuild: from the glosses.
-- [ ] retry: other letters of 1646 in this cipher would prove or disprove the placed words.
-- [ ] physical: the autograph not seen.
+- [ ] retry: the letter of 2 June 1646 (Sotheby's 2018, picture online, figures overwritten) needs a person's eye; others in this cipher would prove or disprove the placed words.
+- [ ] physical: the autograph not seen; the King's letters to Nicholas are British Library, Add MS 78264, ff. 1-100 (not online).
 
 ## Who
 

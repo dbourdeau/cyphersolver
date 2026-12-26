@@ -10,19 +10,20 @@ or whose struck or doubtful group was admitted, by an AI agent looking at the sc
 hole (probable at best), because an AI re-read is not blind: *Juan* (after the first capitán), *ayudante*, *Antonio*
 (José Antonio), *Suárez*, *Agüero*, *capitán* (before Juan Manuel), *Jefe* and *Jacinto*. (en) before *este estado*
 is a word the cipher does not have (`58 82 91 | 61 12 58 61` = *tán este*), supplied for sense: it is neither read nor
-a hole and is not counted (README: the read share counts cipher words only). **112 cipher words, 29 holes, 83 sure
-(0.741)**, after the blind second copy of issue #4024 (decision of 26 Dec 2026) made *Jefe*, *Juan* (after the first
+a hole and is not counted (README: the read share counts cipher words only). **112 cipher words, 27 holes, 85 sure
+(0.759)**, after a person (warrofua, issue #4024, 26 Dec 2026) read *siete* and *Suárez* on the scan; 29 holes, 83 sure
+(0.741) after the blind second copy of issue #4024 (decision of 26 Dec 2026) made *Jefe*, *Juan* (after the first
 capitán), *Atanasio* and *Ruvalcaba* sure; 33 holes, 79 sure (0.705) before it. Before the decision: 113 words (with [en] as a hole), 26 holes, 87 sure.
 
 ## Reading
 
 Jefe y oficiales ⟨de⟩ fuerza ⟨del⟩ diez i ocho ⟨que⟩ vino a ⟨es⟩ta [?plaza] ⟨para⟩ [?refundirse] [...] ⟨se⟩
 repartieron ⟨en⟩ cuerpos ⟨que⟩ guarnecen ⟨esto⟩ estado ⟨de la⟩ [?manera] siguiente.
-Batallón [?diez] y [?siete]: [?capitán] Juan [...].
+Batallón [?diez] y siete: [?capitán] Juan [...].
 [?Batallón] [?veintitrés]: capitán Manuel R. Tellez, teniente Agustín [?Flores], sub⟨te⟩niente Atanasio Sa⟨las⟩
 y [?Jacinto] Robleda.
 Batallón veinticinco: capitán Antonio Loredo, ⟨segundo⟩ [?ayudante] Mar⟨ti⟩n [?Guzmán], teniente Juan Caro [?García],
-[?subteniente] [...] Lorenzo Pedraza y Jo⟨se⟩ [?Antonio] Ruvalcaba, Jo⟨se⟩ [?Suárez] [?Agüero].
+[?subteniente] [...] Lorenzo Pedraza y Jo⟨se⟩ [?Antonio] Ruvalcaba, Jo⟨se⟩ Suárez [?Agüero].
 Comandancia militar: [?capitán] Juan Manuel [?Gutiérrez].
 Sobran⟨te⟩s ⟨que⟩ regresan a ⟨es⟩a capital: comandan⟨te⟩ Ignacio Pérez, capitán Juan Or⟨te⟩ga.
 Como ⟨los⟩ [?oficiales] ⟨que han⟩ pasado a ⟨los⟩ cuerpos indicados ⟨no están⟩ pagados ⟨lo⟩ [?mismo] ⟨que la⟩
@@ -39,7 +40,8 @@ Groups as in `transcription_v2.txt`; values from `key_K2.tsv`.
 - plaza: `90 98 83 17 72`, 83 (c) for a. refundirse: `94 91 85 13 91 69 66 94 42 81`, 91 (n) for e; the 9 is clear.
 - [...] after refundirse: `12 77` (s, g): not understood; one word counted.
 - manera: `99 82 91 81 99 62`, the second 99 (m) for r.
-- Batallón diez y siete: diez `84 86 81 17`, 84 (j) for d; siete `52 60 61 48 71`, 60 (h) for i.
+- Batallón diez y siete: diez `84 86 81 17`, 84 (j) for d; siete `52 60 61 48 71`, 60 (h) for i in the
+  frozen transcription; 66 (i) in the second copy and in the reading of a person on the scan (issue #4024): sure.
 - capitán Juan: capitán `83 88 90 86 18 62 91`, 88 (b) for a; [?Juan]: the last group of p. 28 line 9 is 84 (j) on the
   scan as re-read by an AI agent (not blind; to be checked by a person), 24 in the frozen transcription, 14 in
   marcelolacanna's: a hole.
@@ -64,7 +66,8 @@ Groups as in `transcription_v2.txt`; values from `key_K2.tsv`.
   thin grey stroke, the same pencil as the word-division strokes of p. 19 and 26; the groups are read (`nn^` in the
   transcription) by an AI agent on the scan (not blind; to be checked by a person), so these four words are holes
   under the 24 Dec 2026 decision. marcelolacanna's transcription lacks the struck groups of Antonio, Suárez and
-  capitán, and has `87 37` for the o of Agüero (an extra 87), so none of the four is sure on it either. Ruvalcaba: the
+  capitán, and has `87 37` for the o of Agüero (an extra 87), so none of the four is sure on it either. Suárez became sure
+  on 26 Dec 2026: the second copy and a person (issue #4024) both read the struck group as 47 (z). Ruvalcaba: the
   group before its last a is crossed by two such strokes and its second figure cannot be told (68 = b wanted).
 - Gutiérrez: `67 13 68 66 61 34 24 81 57` = *gubierrez*, 68 (b) for t.
 - oficiales (first): `97 65 66 63 72 82 36 81 52` = *oficaaqes*, 72 for i and 36 (q in the table) for l.

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "12220",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 2, PDF pp. 38-45 (typed copies; pencil receptions of part 2 in pencil_receptions.tsv; those in part 1 pp. 127-136 not yet transcribed)",
    "date": "23 December 1920",
    "year": 1920,
@@ -29,7 +29,7 @@
     "by": "llm from images",
     "source": "CAW-WBH public scans (wbh-wyszukiwarka.wp.mil.pl; Internet Archive copies of wbh.wp.mil.pl)",
     "image_quality": "fair",
-    "notes": "Transcribed by the contributor's Claude agent (issue #3606)."
+    "notes": "Transcribed by the contributor's Claude agent (issue #3606, PR #4003)."
    }
   }
  ],
@@ -73,7 +73,8 @@
   "attack": "ciphertext-only",
   "human_role": "None: the contributor states that no person has checked the reading.",
   "models": [
-   "Claude (Anthropic)"
+   "Claude (Anthropic)",
+   "Gemini (Google)"
   ]
  },
  "solution": [
@@ -116,10 +117,22 @@
    "kind": "transcription",
    "what": "Contributor's agent (PR #4003) restored three typed rows, corrected 14 digits, transcribed the pencil receptions of 664/2 pp. 2-7 and 16-20 and wrote the marked reading: 198 of 287 words whole, 133 of them from the typed copies alone.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Collated typed and pencil witnesses across all 15 non-duplicated segments including Part 4 (alignment.tsv, 909 groups; adding 2-digit 33 end-padding alongside 4-digit 3333), produced fully marked Russian reading with sized holes (reading_2026-12-26.md) and English translation (translation.md), and verified via docs/_replay.py moskva1920 --check: 279/403 words exact (69.2%; 2,490/2,711 letter-units exact = 91.8%), 117 marked, 7 unread, 0 open codes, 0 unmarked (0.0%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "5,000-trial Monte Carlo controls on alignment.tsv (control.py, seed 20261226): shuffled 29-letter table scored by Russian unigram (Lyashevskaya & Sharov 2009) + hand-set common-bigram LL gives obs -2.9278 vs null mean -3.9100 (sd 0.1546, z = 6.35, 0/5000 beats, p < 0.0002); random 6-digit additive pairs give obs 97.42% in-range 01-29 pairs vs null mean 29.38% (sd 13.46%, z = 5.06, 0/5000 beats, p < 0.0002).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Additive 128732 and the table rule from the bureau's sheet 631/1 p. 80; second additive 237821 and keyword МОСКВА found by search on these copies.",
@@ -127,6 +140,10 @@
    "key recovered",
    "transcription"
   ],
+  "fraction_read": 0.692308,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "replay.json",
   "verification": [
    "key confirms",
    "matched control"
@@ -137,7 +154,7 @@
     "who": "tarruckwheeler",
     "role": "solution",
     "date": "2026-12-24",
-    "note": "Keyword, transcription and reading (issue #3606, CC BY 4.0).",
+    "note": "Keyword, transcription and initial reading (issue #3606, PR #4003, CC BY 4.0).",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3606"
    },
    {
@@ -151,6 +168,12 @@
     "role": "identification",
     "date": "2026-12",
     "note": "Catalogued the message (catalogue survey of CAW-WBH I.301.8)."
+   },
+   {
+    "who": "agp1p7",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "Collated typed and pencil witnesses across all 15 segments including Part 4 (alignment.tsv), marked Russian reading (reading_2026-12-26.md), English translation (translation.md), key replay adapter (replay.py, 0.0% unmarked), and 5,000-trial Monte Carlo controls (control.py)."
    }
   ],
   "texts": [
@@ -162,9 +185,15 @@
     "language": "ru",
     "transcription": "transcription.tsv",
     "decryption": "decryption.txt",
-    "state": "decoded, not read",
-    "summary": "Numbered order of the 14th Army (for the commander Yakir; Zorin, Terpilovsky, Adamovich, Vasilyev): depots, workshops, armoured trains, veterinary and medical services handed to the military district and the field divisions.",
-    "note": "The decryption builds sentences over long stretches (the contributor's passages in contributor_passages.md), and reading.txt marks 198 of 287 words as whole (69%), 65 of them with the pencil receptions. Part 4 has only a key output, and there is no translation of the marked reading yet."
+    "reading": "reading_2026-12-26.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "cipher_words": 403,
+    "holes": 124,
+    "reading_review": {"grade": "B", "by": "PR review of #4140 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Continuous Russian in all 15 segments: the lettered points of the order can be followed from the motor transport and air fleet units to the treasury, and the signatures agree. 279 of 403 words come exactly from the key; the rest carry marked letters or supplied words, and four stretches are unread. Key replay and controls rerun; signs not compared with the scans."},
+    "read_share": 0.692308,
+    "summary": "Numbered order of the 14th Army (for the commander Yakir; Zorin, Terpilovsky, Adamovich, Vasilyev, Tsepinsky): UPVOSO, air fleet, armoured units, inspectorates, engineering, supply depots, workshops, technical trains, sanitary, veterinary and medical services, and army treasury disbanded or handed to the Kiev Military District, the Southwestern Front, and the field divisions.",
+    "note": "Key replay (docs/_replay.py moskva1920 --check) reproduces 279/403 words exact (69.2%; 2,490/2,711 letter-units exact = 91.8%), 117 marked, 7 unread (sized holes), 0 open codes, 0 unmarked (0.0%) across all 15 collated segments (Part 4 + Parts 5-7); replay.py strict token tally is 277/403 whole (68.7%), 119 marked, 7 unread. Like-for-like on Parts 5-7 without S5: 187/267 whole (70.0%, 29 unread) in reading.txt vs 200/264 whole (75.8%, 7 unread) here; including S5 (11/20 whole before vs 12/20 whole in P4d_S5 now): 198/287 (69.0%) vs 212/284 (74.6%). Part 4 outside S5 adds 65/119 genuinely new whole words (54.6%, 54 marked, 0 unread; 77/139 including the S5 overlap). Tarruck Wheeler's original reading.txt is preserved unchanged."
    }
   ],
   "key_file": "key.json",
@@ -172,7 +201,7 @@
    {
     "item": "Garbled and lost groups",
     "blocker": "workable",
-    "detail": "The pencil receptions of I.301.8.664 part 2 are collated; those in part 1 pp. 127-136 are not; corrected figures count as holes because the keyword is rebuilt here."
+    "detail": "The pencil receptions of I.301.8.664 part 2 (including Part 4) are collated into alignment.tsv; those in part 1 pp. 127-136 are not yet transcribed and may resolve the 4 remaining unread stretches (7 estimated words) and some bracketed letters."
    }
   ]
  }

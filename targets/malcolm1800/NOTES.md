@@ -15,7 +15,7 @@ British Library, India Office Records, IOR/L/PS/9/76/134, on the Qatar Digital L
 `key.tsv`: 55 figures. The family is that of `../morier1808` and `../malcolm1810` (Brice Dudout). Two rules from this letter shorten the table of 1810:
 
 - The digits 1 and 2 are blinds. Struck out, they leave the real figure: 510 is 50, 1327 is 37. So 13, 14, 15, 18, 19, 41, 52 and 81 in the table of 1810 are 3, 4, 5, 8, 9, 4, 5 and 8 with a blind digit.
-- A stroke over a figure doubles its letter. This rests on this letter alone; in the letter of 1810 a test of dots as doubling marks failed.
+- A stroke over a figure doubles its letter. In the letter of 1810 a dot does the same: 107 of its 108 dots double a letter that the word needs (issue #4218, `../malcolm1810`).
 
 ## Tests (contributor)
 

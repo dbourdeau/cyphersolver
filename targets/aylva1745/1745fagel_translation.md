@@ -1,0 +1,14 @@
+# Draft of the griffier Fagel, probably to Tjeerd van Aylva, undated (autumn 1745): English translation
+# Of the whole text, in cipher and in clear. Words that the numbers do not give (in brackets in 1745fagel_reading.md) are translated from the clear copy of the time.
+
+Sir,
+
+Of your seven letters, which I received together by the last post, I have made no other use than to communicate them to the secret committee. The members have undertaken to keep the secret that you recommended, although I am surprised that you write that only a few people are said to know of it, while Mr van Burmania has reported virtually the same plan, and Mr von Reischach has talked to me here on the same footing. Meanwhile I can tell you with much pleasure that this information, no less than the former, has given great satisfaction to all the members, who are very content with your reports, which is as agreeable to me as if it concerned myself. The contents of your two letters in cipher give good hope of the success of the negotiations in Germany, but do not seem to agree very well with the difficulties that the Circles are making about granting winter quarters to the Austrian troops. For if they are truly in earnest, it seems to me that the difficulties they make about it, wanting to distinguish between Imperial and Austrian troops, and not wanting to house the latter, are at present hardly in season.
+
+The situation of the court of Cologne seems to me too to be by far not so favourable as it used to be. The sudden recall of Mr von Hammerstein, which he has not yet produced, it is true, but which he has again been ordered to make use of shortly, with some other lesser chicanes of that court, show that they are not so firm there as might be wished, and as would be very necessary for the common cause as well as for the Republic. How things now really stand at the other courts will be best known to you.
+
+It may be that the little attention that Great Britain can give to affairs outside, because of the rebellion within, and the slackening of that court in its zeal for the Empress, because she still remains difficult about being reconciled with the King of Prussia, make some princes in Germany doubt whether they can count firmly on the assistance of the Maritime Powers. I hope however that both may soon change for the better.
+
+I am sorry to see again from your private letter the difficulties that you meet with in your commission in relation to a certain gentleman. I wish with all my heart that I could give you some advice or help in it, but I know nothing better than to advise you to have a little more patience. In the present circumstances it would not be at all good if you came to think of your recall. More than anything else that might give wrong ideas of the interest that is taken in the negotiations in Germany.
+
+I have the honour to recommend myself further to your much esteemed friendship, and remain with much respect.

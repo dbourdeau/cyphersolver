@@ -36,8 +36,30 @@ Doubtful letters were re-read on the scans by Brice Dudout in blind panels befor
 
 Jason Yao (`yao`, GitHub y22t19053) listed rows of this target in issue #2186 (14 Dec 2026), re-read on the JACAR scans, with the old and new letters of each; the list for this target is `proposed_rereads_issue2186.tsv`. 19 rows: 10 letter changes are applied and kept `douteux` (0592 #15; 0603 #10; 0616 #17, #22, #28, #30, #31; 0629b #14, #24, #25); 9 rows change only the status. If a second reader confirms them all the count would be 164 of 168 (97.6%) and every telegram of the target would stand at 95% or more (0592 and 0603 included, 0616 at 44/45, 0629b at 36/37), so the target would then read. Four of its six telegrams were under the floor before (reviewer count). The issue also names Wang Tong (王統, alias 津田良夫) behind the signature 統, with sources; those are not recorded here (the citations were not opened). The sure count does not move (145 of 168). Nothing counts as sure here: a second reader has to check the scans, and the issue gives a JACAR coordinate for each row, not a crop for each.
 
+
+## Second reading by two blind model readers (26 Dec 2026)
+
+Two readers (Claude Opus and Claude Sonnet, separate agents) copied every telegram of the table from the JACAR pages, without the key, the table, any earlier transcription or each other. The criterion was written and hashed before (SHA-256 15e2ae3e7a4a00dfb93e1aab54da40e494639d75fbaa40e4d421e2fbd7e073fb): a doubtful code becomes sure only if both give our four letters and the reading takes the code's own character; a sure code both read otherwise becomes doubtful; a reader needs 90 % on the sure codes. Controls: 136 and 139 of 145.
+
+Up (14 codes): 0590 #23, 0592 #5,15, 0616 #11,12,20,21,22,29,41,42, 0629b #11,24,25. Down (2): 0592 #2, 0616 #43.
+
+**Count after review (26 Dec 2026): 155 of 168 codes sure (92.3 %).** Two readers can confirm the letters, not the sense. Two of the 14 codes give a character that builds no sense where it stands and stay holes: 噶 (0590 #23) and 于 (0616 #11). The other twelve do build sense: 今後賜電 (0592), 畫 ... 報上連載 ... 甚 ... 有聞 (0616), 第二逆 ... 閩粤，但 (0629b). `reading.md` showed characters from before the letter changes of issue #2186 at 0616 #17, #28, #30, #31 and 0629b #14 (札, 耕, 堊, 冀, 璆); it now shows those of the current letters (泄, 行, 念, 兄, 江), still marked doubtful. The punctuation and the translations of 0592, 0616 and 0629b were revised to follow.
+
+One departure from the criterion as written: in 0592 #15 (醽 to 賜), 0616 #22 (普 to 載), 0629b #24 (粳 to 粤), 0629b #25 (佛 to 但), `reading.md` still showed the character from before the letters changed with the proposed re-reads, so the literal test ("the character in reading.md") failed although nothing is emended. Those codes are counted and the reading now shows the current code's character (strictly by the letter, the total would be 151).
+
+Codes where the reading emends the code's character stay holes even where both readers confirm the letters. These are model readers of the same family as the first transcribers, not a person.
+
+| telegram | codes | sure | share | state |
+|---|---|---|---|---|
+| 0590 | 25 | 24 | 0.960 | read |
+| 0592 | 29 | 28 | 0.966 | read |
+| 0603 | 25 | 24 | 0.960 | read |
+| 0616 | 45 | 38 | 0.844 | read in part |
+| 0629a | 7 | 7 | 1.000 | read |
+| 0629b | 37 | 34 | 0.919 | read in part |
+
 ## Remaining gaps
-- Issue #2186: nineteen proposed upgrades (10 letter changes applied as douteux, 9 status-only) held until a second reader has checked the scans; if confirmed, the target passes (164 of 168) - blocker: workable
+- Issue #2186: after the second reading of 26 December, the rows not confirmed by both readers (mostly g against q) stay douteux - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
 

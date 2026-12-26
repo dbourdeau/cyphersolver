@@ -1,0 +1,67 @@
+# Key of 26 Dec 2026. Built on WAINUT's frozen key (key_final.txt) and Harumi-Matsuba's key (matsuba/data/key.tsv).
+# Rule: delete every digit 1 and 2 from a number; if nothing or only 0 is left, the number is a null; else look up what is left.
+# 13, 23, 31, 32 -> 3 = c. 401, 402, 140 -> 40 = e. 10, 11, 12, 20, 21, 22, 100, 1100, 2200 -> null.
+# i and j are one letter, u and v are one letter. from: W = same as WAINUT, M = same as Harumi-Matsuba, new = neither.
+core	letter	from
+3	c	W M
+4	m	W M
+5	h	M
+7	q	M
+8	e	M
+9	a	W M
+30	d	W M
+33	m	W M
+34	k	W M
+35	f	W M
+36	o	W M
+37	a	W M
+38	q	W M
+39	s	W M
+40	e	W M
+43	r	W M
+44	t	W M
+45	w	W M
+46	y	W M
+47	o	W M
+48	b	W M
+49	x	W M
+50	t	W M
+53	v	W M
+54	a	W M
+55	p	W M
+56	y	M
+57	d	W M
+58	m	M
+59	f	M
+60	h	W M
+63	p	W M
+64	g	W M
+65	c	W M
+66	s	W M
+67	b	new
+68	l	W M
+69	o	W M
+70	n	W M
+73	y	W M
+74	e	W M
+75	i	W M
+76	l	W M
+77	t	W M
+78	p	W M
+79	r	W M
+80	c	M
+83	n	W M
+84	u	W M
+85	r	W M
+86	f	W M
+87	i	W M
+88	z	W M
+89	u	W M
+90	n	W M
+93	l	M
+94	q	M
+95	g	W M
+96	d	W M
+97	s	W M
+98	i	W M
+99	b	M

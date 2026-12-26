@@ -1,7 +1,20 @@
 # Beverning and Vande Perre to Boreel, Westminster, 22 Aug/1 Sept 1653 (Thurloe State Papers i.435) — cryptiana unsolved item #9 (a)
 
-Attempted, not solved: 136 groups (letters 6-33 and eight 3-digit code groups); every period key fails, and a matched
-control shows the solver would have read a letter cipher of this layout.
+**Status: already solved, by Paolo Rosson (October 2026).** Correction sent by Joshua Farrow (issue #4243, 26 Dec 2026, CC BY 4.0). Until then this folder said "not solved". The first attempt (15-22 Sept 2026) is kept below as the record.
+
+## The solution (Paolo Rosson)
+
+[Repository](https://github.com/pangoleen/cipher-readings), folder dutch-1653, 4 October 2026; announced by Satoshi Tomokiyo, Cryptiana forum, 11 October 2026 ("Dutch Ciphers with Table Switching"; not opened in our review). Rosson matched the letter with its Dutch minute, printed in the *Verbael* of the embassy (1725), pp. 97-99, no. 6.
+
+- The numbers 10 to 33 form a ring: 32, 30 ... 12, 10, 11, 13 ... 33. The alphabet of 24 letters is laid on it in order. There are five tables; each starts one step further.
+- A number from 110 to 533 names the table with its first figure and gives a letter with the other two. So seven of the eight "code groups" below are not words. They change the table. That is why every solver with one alphabet failed.
+- 117, 128 and 168 are words of another list: 128 Denmark (gloss on p. 316), 168 general Cromwell (printed over the line on p. 454), 117 the fleet of the States General (from the minute only).
+
+Files: `key_rosson.tsv`, `decode_rosson.py`, `decryption_rosson.txt`, `reading_rosson.md`, and `c_boreel_1653-09-13.txt`, one line of 12 numbers in the same cipher (Thurloe I, p. 454), also solved by Rosson.
+
+Checked in our review (26 Dec 2026, AI agent): the script gives the text from the numbers already in this folder. 127 of the 135 letter numbers on p. 435 fit the minute; five words are touched by wrong or missing figures in the print. The minute was read in Rosson's transcription, not in the book.
+
+## First attempt, September 2026 (superseded)
 
 Split on 14 Oct 2026 under the one-key rule (George Lasry, 14 Oct 2026). Until then this entry held four undeciphered
 pieces printed in Birch's *Thurloe State Papers* (1742), grouped because they share the printed source; each is in its
@@ -39,7 +52,7 @@ Full text on British History Online. Ciphertext `a_beverning_1653.txt` (the othe
 Bodleian **Rawlinson A** (Thurloe papers), volumes v (1653) and xxxviii/xli (1656) per Birch's marginal
 references; not digitised. Birch's transcriptions are the only online witness.
 
-## Verdict: STUCK
+## Verdict of September 2026: stuck (superseded)
 Too short for cryptanalysis, no key online. Sibling-letter route: (a) — any other 1653 Beverning/Nieupoort
 despatch to Boreel with a decipherment in the Dutch Nationaal Archief (Staten-Generaal, liassen Engeland) —
 not online in transcription. (b)-(d): the Bruges court's agents' ciphers of 1656 (Hyde/Nicholas with White,

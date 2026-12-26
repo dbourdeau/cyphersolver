@@ -43,7 +43,9 @@ async function medal(el){
 
 export async function people(){
   const data=await collection(), profile=here.startsWith('people/')
-  const place=profile?$('.prank')||$('.pid'):$('.hero')
+  const web0=$('#web')                                // a person's page carries this place when it has room for the web
+  if(profile&&!web0)return
+  const place=profile?null:$('.hero')
   if(place){
     const emblem=make('div','x-medal',engraving('ledger'))
     emblem.setAttribute('aria-hidden','true')
@@ -59,8 +61,8 @@ export async function people(){
   const initial=select.value
   const web=constellation(data,group,select)
   if(profile){
-    if(!Object.values(data.pages).some(p=>p.by?.includes(initial)))return
-    $('#work')?.after(group)
+    if(webOf(data,initial).total<3)return             // one or two collaborators are not a constellation
+    web0.replaceWith(group)
   }else $('#who')?.before(group)
   web.start()
 }

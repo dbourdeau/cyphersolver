@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "target": "talleyrand1807",
+ "title": "Talleyrand to the ambassador at Constantinople, No 42, Tilsit, 9 July 1807 (CADN 166PO/B/42): partial key rebuilt from the decipherment of the time",
+ "documents": [
+  {
+   "id": "166po-b-42-v22-32",
+   "read": "read",
+   "shelfmark": "Centre des Archives diplomatiques de Nantes, 166PO/B/42, views 22-32 (figures) and 33-36 (decipherment)",
+   "date": "9 July 1807",
+   "year": 1807,
+   "country": "France",
+   "route": "Tilsit -> Constantinople",
+   "places": {
+    "from": "Tilsit",
+    "to": "Constantinople"
+   },
+   "language": "French",
+   "pages": 11,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment made at the time at the embassy, on the leaves that follow the letter"
+   },
+   "length": {
+    "tokens": 1169,
+    "distinct": 448,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Archives diplomatiques online viewer, screen captures, not reproduced",
+    "image_quality": "good",
+    "notes": "Two copies by AI readers, the second blind to the first: 3 of 1169 groups differed, settled on an enlargement. No person has checked it. The measured count leaves out two catchwords."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic",
+   "homophonic"
+  ],
+  "summary": "Numerical code of words, syllables, letters and a few phrases, numbers seen from 5 to 3577, no alphabetical order seen, several numbers for common words, some groups used as stops",
+  "symbol_kind": "digits",
+  "distinct_symbols": 448,
+  "digit_groups": {
+   "width": "1-4",
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "titles",
+    "places"
+   ],
+   "unread_groups": 14
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment of the time in the same volume, views 33-36. Driault (La politique orientale de Napoleon, 1904) cites a letter of this date and prints very similar instructions of Napoleon; no key found in print.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "human_role": "Brice Dudout set the rules (figures copied twice, plan hashed before the alignment, held-out part, shuffled controls, no claim of priority) and gave the document to the agents; Claude agents copied, wrote the program, tested and wrote. No person has checked the figures on the image.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Figures and decipherment each copied twice from the archive's viewer, the second copy blind: 3 of 1169 groups differ; about five small spelling differences in the clear text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Repository and its tables (173 values, at most 2 agree with any table), Tomokiyo's pages on French ciphers, Driault 1904: no key found. DECODE not searched.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Plan hashed first. The frozen program align.c failed (numerical underflow) and was corrected as align2.c. On views 22-30, 3 of 24 runs reach one solution (592-620 of 759 repeated uses agree); the median run, named in the plan, has 55, against at most 76 in 200 shuffled orders.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Best run corrected by hand on views 22-30 only, then frozen: 388 values, 173 confirmed by two uses or more.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Held-out views 31-32, one measure: 200 of 220 letters agree (0.909) with the confirmed values, best of 2,000 shuffled keys 0.358. With single-use values 0.819, best control 0.248.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Key tried on Bernadotte to Ruffin, 1798: z = -0.35 against 2,000 shuffled keys; not the same cipher.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Every value comes from the decipherment of the time on the following leaves; the cut between groups is ours.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.985,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "1151 of 1169 groups have a value or are stops. The text itself is the decipherment of the time.",
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "tokens": 1169,
+   "notes": "docs/_validate.py not run: the key is drawn from a known clear text. Held-out test instead: 0.909 of the letters against 0.358 for the best of 2,000 shuffled keys."
+  },
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the decipherer at the embassy who wrote the clear text; every value is drawn from it",
+    "date": "1807"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "letter found in the online archive, transcription and partial key; Claude agents run by Brice Dudout",
+    "date": "2026-12-26"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "14 numbers without a value (18 groups)",
+    "blocker": "open-codes",
+    "detail": "the clear text leaves no letters for them or gives two different strings"
+   },
+   {
+    "item": "225 probable values",
+    "blocker": "open-codes",
+    "detail": "one agreeing use at most, or a limit with a neighbour that is our choice; another deciphered dispatch in the same code would settle them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "166po-b-42-v22-32",
+    "label": "Talleyrand to the ambassador at Constantinople, No 42, 9 July 1807",
+    "reading_review": {"grade": "A", "by": "PR review of #4197 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "A complete French dispatch in good order. The wording is that of the embassy's decipherment of 1807, not a solution of ours, and its points agree with Napoleon's printed order to Talleyrand of the same day. Two groups (61, 1252) leave a word open. Decoder and counts were run again; the images were not seen."},
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read",
+    "summary": "Talleyrand announces the peace of Tilsit to Sebastiani: the Porte is to accept the articles that concern it, the cession of the Seven Islands and Cattaro stays secret, and Napoleon's system towards the Porte might change.",
+    "note": "The text is the decipherment of the time (decipherment_1807.txt), completed in a few places from the figures."
+   }
+  ],
+  "key_file": "key.tsv",
+  "provenance": "contributed"
+ }
+}

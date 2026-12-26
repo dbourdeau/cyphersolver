@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "target": "trinityr1456",
+ "title": "Secret alphabet in an alchemical book, Trinity College Cambridge R.14.56, 16th century (f. 3v and ff. 86r-87v)",
+ "documents": [
+  {
+   "id": "r1456",
+   "read": "read in part",
+   "shelfmark": "Cambridge, Trinity College, MS R.14.56 (James 925), f. 3v and ff. 86r-87v",
+   "date": "16th century",
+   "year": 1580,
+   "country": "England",
+   "route": "reader's notes in a book",
+   "language": "Latin",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 664,
+    "distinct": 20,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.14.56",
+    "image_quality": "good",
+    "notes": "664 signs in 100 words by the contributor's count; the copy of the signs has not been sent. The year is a guess within the 16th century."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One invented sign for each Latin letter (20 letters found; u and v share a sign), used for single words and phrases among notes in clear.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Peter Forshaw, reported by Anke Timmermann, Verse and Transmutation (2013), p. 166 n. 71; no key or words found in print",
+   "found": "during attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Joshua Farrow directed Claude and submitted the work. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Title of f. 3v read from the recipe under it (13 letters), then the notes on ff. 86r-87v (7 more letters).",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "Contributor: 45 of 58 longer words in a Latin list, best of 20,000 shuffled keys 5. Not run at review.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: f. 3v and seven phrases of f. 86v compared with the images; 93 of 100 words whole.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The five words of the title were read from the recipe under them; the key from them reads the notes. Peter Forshaw had deciphered the script before (Timmermann 2013), without a printed key as far as known; that work was not used.",
+  "contribution": [
+   "key recovered"
+  ],
+  "first_break": "unpublished prior",
+  "fraction_read": 0.93,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "contributor_reading.md: 93 of 100 cipher words have every letter given by the signs. The signs themselves are not in the folder.",
+  "key_evidence": "Thirteen letters fixed on f. 3v read other words on ff. 86r-87v; the words for camphor and sticky water stand in clear on ff. 4r and 5r.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "Not run: the copy of the signs is not in the folder."
+  },
+  "gaps": [
+   {
+    "item": "word-by-word copy of the signs",
+    "blocker": "workable",
+    "detail": "the contributor has one"
+   },
+   {
+    "item": "7 words with a lost or wrong sign",
+    "blocker": "illegible",
+    "detail": "listed in NOTES.md"
+   },
+   {
+    "item": "other leaves; Timmermann 2006 and 2015",
+    "blocker": "workable",
+    "detail": "not searched, not read"
+   }
+  ],
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "key, words and the title on f. 3v, with Anthropic Claude (CC BY 4.0)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4233"
+   },
+   {
+    "who": "forshaw",
+    "role": "prior solution",
+    "note": "deciphered the script earlier, as Anke Timmermann reports (Verse and Transmutation, 2013, p. 166 n. 71)",
+    "date": "by 2013"
+   },
+   {
+    "who": "timmermann",
+    "role": "pointer",
+    "note": "described the notes in cipher, Verse and Transmutation (2013), pp. 166-170",
+    "date": "2013"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "r1456",
+    "label": "Title on f. 3v and notes on ff. 86r-87v",
+    "transcription_missing": "the contributor's copy of the signs has been asked for (issue #4233)",
+    "decryption": "contributor_reading.md",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.93,
+    "cipher_words": 100,
+    "holes": 7,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "A title on camphor and the sticky water of mercury, and a reader's notes that try out what the poem means by earth: lead, antimony, vitriol, sublimed mercury.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4233 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Short Latin phrases that fit their clear context. F. 3v and part of f. 86v compared with the images. Many notes are single words. 7 of 100 words have a lost or wrong sign."
+    }
+   }
+  ],
+  "notes": "In progress until the copy of the signs is in the folder."
+ }
+}

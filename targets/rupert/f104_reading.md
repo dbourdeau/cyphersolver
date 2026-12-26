@@ -12,7 +12,7 @@ Endorsed: "The direction endorst" The King to the Prince of Wales (347 313 364).
 
 ## Reading
 
-[?Newcastell], [?Candlemas] day.
+[?Newcastell], [?Candelmas] day.
 
 Charles, it is a great [?contentment] to me that you have so true a sence of my condition, as I [?find] by the Queen's
 letters, and are so [?firm] in my [?principles]; wherefor, referring you to the Queen to [?thank] you in my [?name] ([?who]
@@ -28,7 +28,7 @@ God's [?blessing] [?light] upon you. [96] The King.
 ## Notes
 
 * Count: 121 of 147 words (82.3%), the opening line and signature included, the endorsement not.
-* Opening line: 227 *new* and 81 *c* stand elsewhere in the two letters; 312 *tell*, 131 *l* and 56 *m* only here. The sense
+* Opening line: 227 *new* and 81 *c* stand elsewhere in the two letters; 312 *tell*, 131 *el* and 56 *m* only here. The sense
   is hard to replace: the King was at Newcastle from May 1646 to 3 February 1647, so this Candlemas is 2 February 1646/7.
 * 192 is *let* before "the Queen be iudge"; in "And [192] you shall be made believe" the sense wants *lest*. Not counted at
   either place.

@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>German police double-box radiograms of 27 February 1942 — ciphertext-only break</title><!-- title: German police double-box radiograms of 27 February 1942 #fbfbe0 -->
-<meta name="description" content="Six Ordnungspolizei radio messages of 1942 in the Doppelkastenschl&uuml;ssel, published by Frode Weierud and posted by Klaus Schmeh in August 2020 as a challenge. No key was recovered." data-full="Six Ordnungspolizei radio messages of 1942 in the Doppelkastenschl&uuml;ssel, published by Frode Weierud and posted by Klaus Schmeh in August 2020 as a challenge. No key was recovered. The four messages of 27 February 1942 (seven parts) share one key (970 letters); every ciphertext-only attack tried fails, as it does on synthetic text of the same size with a known key, and the reasons were measured. A known-plaintext solver recovers the boxes from about 80 pairs, but Bletchley's decrypt of the 16 June message about Borki could not be aligned with its ciphertext.">
+<meta name="description" content="Five German Order Police radio messages of 1942 in the Doppelkastenschl&uuml;ssel, two 5&times;5 squares with every letter pair enciphered twice, published by Frode Weierud from NARA RG 457." data-full="Five German Order Police radio messages of 1942 in the Doppelkastenschl&uuml;ssel, two 5&times;5 squares with every letter pair enciphered twice, published by Frode Weierud from NARA RG 457. On 13 December 2026 Amund S. Erichsen recovered the key by a ciphertext-only attack, with guessed phrases as fallible evidence: one pair of squares deciphers all eight surviving parts, 552 of 554 letter pairs. The messages concern the Sonderkommando Dirlewanger, escorts for worker transports to Nikolajew, proofs of maps or cards, and a car.">
 <link rel="stylesheet" href="style.css?v=8a770904">
 <meta name="date" content="2026-09-18">
-<meta name="last-modified" content="2026-11-07">
+<meta name="last-modified" content="2026-12-26">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -18,10 +18,10 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/orpo1942.html">
 <meta property="og:title" content="German police double-box radiograms of 27 February 1942 — ciphertext-only break">
-<meta property="og:description" content="Six Ordnungspolizei radio messages of 1942 in the Doppelkastenschl&uuml;ssel, published by Frode Weierud and posted by Klaus Schmeh in August 2020 as a challenge. No key was recovered.">
+<meta property="og:description" content="Five German Order Police radio messages of 1942 in the Doppelkastenschl&uuml;ssel, two 5&times;5 squares with every letter pair enciphered twice, published by Frode Weierud from NARA RG 457.">
 <meta property="og:image" content="https://cyphersolver.com/orpo1942_d34.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"German police double-box radiograms of 27 February 1942","description":"Six Ordnungspolizei radio messages of 1942 in the Doppelkastenschlüssel, published by Frode Weierud and posted by Klaus Schmeh in August 2020 as a challenge. No key was recovered.","url":"https://cyphersolver.com/orpo1942.html","mainEntityOfPage":"https://cyphersolver.com/orpo1942.html","inLanguage":"en","image":["https://cyphersolver.com/orpo1942_d34.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Amund S. Erichsen"},{"@type":"Person","name":"Frode Weierud"}],"datePublished":"2026-09-18T12:01:42Z","dateModified":"2026-11-07"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"German police double-box radiograms of 27 February 1942","description":"Five German Order Police radio messages of 1942 in the Doppelkastenschlüssel, two 5×5 squares with every letter pair enciphered twice, published by Frode Weierud from NARA RG 457.","url":"https://cyphersolver.com/orpo1942.html","mainEntityOfPage":"https://cyphersolver.com/orpo1942.html","inLanguage":"en","image":["https://cyphersolver.com/orpo1942_d34.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Amund S. Erichsen"},{"@type":"Person","name":"Frode Weierud"}],"datePublished":"2026-09-18T12:01:42Z","dateModified":"2026-12-26"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Police radiograms, Feb 1942","item":"https://cyphersolver.com/orpo1942.html"}]}</script>
 <!-- social:end -->
 </head>
@@ -56,130 +56,138 @@
   </div>
 </div>
 <section class="hero op op-side"><!-- op --><div class="op-lead"><!-- /op -->
-  <div class="cipherstrip" translate="no">PXSXH IHVGD OLIXA DYZZT<br>RFBLQ XPLPN MSLSB ZZSFP<br>&hellip; Rovno to Berlin, 27 February 1942</div>
-  <p class="kicker">Mogilev, Rovno, Proskurov &rarr; Berlin &middot; Doppelkastenschl&uuml;ssel, two boxes, two passes &middot; 27 February 1942</p>
+  <div class="cipherstrip" translate="no">PXSXH IHVGD OLIXA DYZZT<br>RFBLQ XPLPN MSLSB ZZSFP<br>&hellip; Berlin to station SRS9, 27 February 1942</div>
+  <p class="kicker">Berlin, Brest, Rovno &rarr; Mogilev, Proskurov, Kiev &middot; Doppelkastenschl&uuml;ssel, two squares, two passes &middot; 27 February 1942</p>
   <h1>German police double-box radiograms of 27 February 1942</h1><!-- op --><blockquote class="op-quote mid" dir="auto" translate="no"><p>&ldquo;Pkw Tatra erst 6.3. fertig zur Übernahme. Fahre mit Hptm. Mundhenke 7.3. von Brünn über Lublin.&rdquo;</p><p class="op-en" lang="en" dir="ltr" title="Translated for this opening">Tatra car not ready to be taken over until 6 March. Travelling with Captain Mundhenke on 7 March from Brünn via Lublin.</p></blockquote><!-- /op -->
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
-  <p class="sub">Six radio messages of the Ordnungspolizei on the Eastern Front, intercepted at Beaumanor, kept in NSA&rsquo;s Historic Cryptographic Collection at NARA, and published by Frode Weierud (CryptoCellar, 5 August 2020); Klaus Schmeh posted them as a challenge on 30 August 2020. This page is the four messages of 27 February 1942 (D33, D34, E72 and D67, seven parts) in one daily key; the 16 June message (A115) is in another key and has its own page; the sixth, C43, is dated 28 February 1943 in Weierud&rsquo;s paper and is not counted here (its date is unverified).</p>
-  <p class="sub">No key was recovered. The four messages of 27 February 1942 (seven parts) are in one key, 970 letters. No ciphertext-only attack tried here recovers it, and none recovers the key of synthetic text of the same size either. A known-plaintext solver does, from about 80 pairs; the one known decrypt, of the June message in another key, could not be aligned with its ciphertext either.</p>
-  <!-- op --><p class="op-verdict v-full"><b>Deciphered in full.</b> <a href="glossary.html#ct">The key was recovered from the ciphertext alone</a>.</p></div><figure class="op-fig"><img class="op-side-img" src="orpo1942_d34.jpg" width="1042" height="608" decoding="async" srcset="thumbs/orpo1942_d34-480.webp 480w, orpo1942_d34.jpg 1042w" sizes="(max-width: 1000px) 100vw, 620px" alt="Beaumanor copy of D34, Mogilev, 27 February 1942: the preamble, the discriminator DNOSX and the first cipher groups" fetchpriority="high"><figcaption><span class="credit">Image: NARA, RG 457, HCC, Box 1386, GPD 665 item 3, via Weierud (CryptoCellar, 2020).</span></figcaption></figure><div class="op-record"><!-- /op --><p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-18">18 September 2026</time> &middot; updated <time datetime="2026-11-07">7 November 2026</time></p>
+  <p class="sub">Five radio messages of the German Order Police, in a cipher that puts every pair of letters twice through the same two squares. Amund S. Erichsen recovered the squares from the ciphertext in December 2026, and all eight surviving parts decipher.</p>
+  <!-- op --><p class="op-verdict v-full"><b>Deciphered in full.</b> <a href="glossary.html#ct">The key was recovered from the ciphertext alone</a>.</p></div><figure class="op-fig"><img class="op-side-img" src="orpo1942_d34.jpg" width="1042" height="608" decoding="async" srcset="thumbs/orpo1942_d34-480.webp 480w, orpo1942_d34.jpg 1042w" sizes="(max-width: 1000px) 100vw, 620px" alt="Beaumanor copy of D34, Mogilev, 27 February 1942: the preamble, the discriminator DNOSX and the first cipher groups" fetchpriority="high"><figcaption><span class="credit">Image: NARA, RG 457, HCC, Box 1386, GPD 665 item 3, via Weierud (CryptoCellar, 2020).</span></figcaption></figure><div class="op-record"><!-- /op --><p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-18">18 September 2026</time> &middot; updated <time datetime="2026-12-26">26 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: complete &middot; <a href="atlas.html#slug=orpo1942">On the map</a></p><!-- /outcome -->
 <p class="credits">Contributed by <a href="contributors.html#uppla">Amund S. Erichsen</a> (solution) and <a href="contributors.html#weierud">Frode Weierud</a> (transcription) &middot; Also credited &middot; <a href="contributors.html#lasry">George Lasry</a> (pointer to a source) &middot; <a href="contributors.html#yao">Jason Yao</a> (pointer to a source)</p><!-- /credits -->
 <figure class="mapsnip"><a href="atlas.html#slug=orpo1942" aria-label="Where these letters travelled: open them on the Atlas"><svg viewBox="0 0 720 277" role="img" aria-label="Map of the routes of this write-up&rsquo;s letters"><rect class="ms-sea" width="720" height="277"/><path class="ms-land" fill-rule="evenodd" d="M342.4,-27.7L342.2,-25.2L344.3,-23.0L342.0,-21.9L340.6,-18.6L336.8,-16.3L334.4,-11.4L331.2,-9.7L333.6,-14.1L330.5,-19.4L331.2,-21.3L331.0,-27.4L331.3,-27.7ZM235.1,21.6L234.6,25.2L230.8,27.1L229.1,30.5L232.0,32.7L232.4,35.4L226.9,38.2L226.2,48.7L222.9,49.8L220.8,45.7L219.5,38.2L213.1,37.9L211.0,34.3L211.4,30.5L210.2,26.9L208.3,25.8L207.8,23.5L213.6,22.7L216.0,19.1L216.4,17.4L218.9,16.9L220.0,18.3L220.0,23.3L222.2,24.1L224.3,18.6L223.1,16.6L229.1,12.5L235.3,14.1L235.8,15.0L234.4,18.0L235.1,21.6ZM201.9,26.6L205.0,34.6L204.3,39.9L201.7,42.1L198.5,42.1L190.7,39.0L188.5,33.5L188.5,29.1L195.9,26.6L199.7,28.0L201.9,26.6ZM-17.2,-27.7L-13.0,-27.7L-11.9,-24.9L-16.0,-19.1L-17.2,-15.9L-17.2,19.6L-9.6,27.7L-5.7,42.6L-2.4,51.8L7.2,57.3L17.4,67.8L15.2,70.6L20.8,82.0L14.1,78.4L7.4,78.9L13.8,79.8L21.0,85.8L23.4,89.4L24.8,94.4L19.6,101.4L23.6,104.1L25.3,103.6L28.4,99.7L37.0,100.0L42.5,101.9L47.3,105.8L48.4,107.7L48.9,113.5L46.1,123.2L43.0,126.8L39.9,127.4L40.8,131.0L39.2,132.1L35.3,131.8L31.7,134.0L34.3,135.1L34.8,136.2L34.1,138.5L26.0,141.2L27.9,140.7L30.6,143.4L34.1,144.3L43.2,144.3L42.9,149.3L36.8,152.9L35.3,156.2L32.0,156.2L22.2,160.9L15.3,159.2L5.2,160.9L-5.7,157.0L-4.1,159.2L-8.8,161.7L-16.2,162.0L-15.0,164.5L-16.3,165.3L-17.2,165.1ZM737.2,-27.7L737.2,304.6L666.1,304.6L666.1,304.6L670.1,298.2L671.6,292.7L673.0,291.3L674.0,292.2L674.2,294.4L675.9,290.2L681.3,290.2L674.2,281.9L671.3,281.4L668.9,275.0L672.3,275.5L676.8,273.3L681.4,274.4L680.4,270.3L694.7,263.9L695.0,262.0L693.5,257.5L690.4,257.5L688.8,260.0L684.4,261.1L682.3,260.9L685.9,257.8L682.8,258.4L675.9,262.8L664.9,263.1L661.5,267.2L656.5,268.3L652.0,273.0L648.0,271.7L643.2,274.4L635.5,275.5L628.1,282.2L624.6,288.0L621.5,289.7L626.0,285.0L626.2,282.5L625.2,280.5L622.2,285.2L618.6,287.4L618.8,293.0L621.5,301.0L623.7,304.6L583.6,304.6L589.2,299.6L591.6,299.1L598.3,294.1L596.9,289.9L594.2,291.0L590.2,287.7L577.8,290.5L570.1,285.5L566.6,285.0L565.8,283.8L569.4,282.7L569.7,280.8L564.6,279.7L562.0,277.2L575.8,279.4L579.5,275.5L575.8,276.9L570.4,275.0L568.5,271.1L568.5,265.6L565.4,259.2L568.0,267.0L567.3,274.7L561.5,274.4L562.0,271.1L559.2,275.3L548.9,277.5L546.5,285.2L538.9,296.3L532.0,300.2L528.8,300.5L528.3,303.8L528.9,304.6L254.2,304.6L256.0,303.0L253.4,299.1L250.6,300.7L246.1,299.1L243.0,302.7L238.8,304.6L2.2,304.6L-1.9,300.7L-2.1,299.1L1.0,299.9L-0.2,294.9L-1.0,284.1L-5.2,283.0L-12.0,278.3L-17.2,268.6L-16.0,263.9L-17.2,262.6L-17.2,257.9L-11.2,258.9L-15.1,256.4L-17.2,256.7L-17.2,219.3L-17.0,219.3L-15.7,221.3L-14.1,217.9L-12.6,219.9L-5.0,219.3L-6.7,217.9L-8.1,215.2L-8.4,204.1L-12.4,196.1L-13.4,193.3L-13.3,190.8L-2.9,190.8L-2.4,196.1L-0.9,198.8L16.0,201.3L26.0,197.2L26.3,196.6L21.0,195.5L20.7,194.1L22.0,190.2L29.4,185.8L40.1,181.9L43.0,179.4L46.1,175.0L45.4,173.9L46.0,161.4L47.5,157.6L49.2,156.2L60.9,152.3L77.8,143.4L85.5,144.3L91.4,143.4L87.8,142.1L84.5,142.9L80.6,141.8L78.1,139.3L83.1,137.6L90.0,141.5L92.4,141.2L87.8,137.6L90.7,137.4L86.8,131.8L88.1,128.5L95.9,118.0L100.9,100.5L102.9,101.4L105.9,100.0L111.0,96.1L113.9,91.4L123.1,87.5L136.2,86.7L138.7,89.7L142.7,91.1L140.1,88.3L141.1,83.4L142.9,80.6L150.1,79.5L156.6,79.8L159.4,83.9L158.4,85.8L159.9,87.0L162.1,82.0L164.9,84.7L164.9,88.1L165.6,77.3L167.1,74.5L172.0,75.6L177.3,75.0L183.8,82.2L187.1,83.6L184.5,82.2L179.0,75.0L173.3,73.1L172.0,71.2L172.1,64.0L169.9,62.6L167.7,63.1L167.7,60.1L172.8,58.2L173.0,56.2L168.2,49.3L167.8,43.8L166.3,39.9L168.0,39.0L167.7,34.3L167.1,31.8L158.7,26.9L159.9,16.3L158.5,11.9L159.2,-1.1L165.9,0.3L168.0,1.9L169.2,-1.7L171.8,-4.4L174.9,-6.1L177.1,-3.6L178.0,-12.2L175.6,-13.0L173.5,-12.5L169.7,-4.2L164.6,-2.5L161.1,-5.0L161.5,-7.8L167.1,-15.0L181.1,-16.6L190.0,-27.7L198.7,-27.7L198.6,-27.4L200.2,-24.4L199.8,-18.6L195.9,-11.9L195.7,-1.4L199.3,1.4L205.5,1.4L206.9,3.6L205.7,7.5L204.0,9.1L200.2,10.2L198.3,8.0L197.3,8.9L196.4,10.0L194.0,19.4L189.3,20.2L191.2,22.4L183.8,29.9L185.2,36.0L181.6,42.4L185.6,43.5L186.2,44.3L185.7,45.4L186.6,48.7L189.0,49.6L191.2,52.6L191.4,55.1L188.7,58.2L193.3,57.6L194.5,59.8L197.1,59.0L203.5,62.3L208.3,60.6L209.1,63.4L208.3,66.2L204.8,69.0L205.7,70.9L215.0,72.6L221.9,67.3L227.2,66.5L235.3,58.2L243.0,59.8L245.1,63.4L250.3,67.3L255.1,67.0L256.6,70.6L257.5,75.3L258.9,76.7L269.7,81.1L269.4,76.2L258.5,74.5L258.4,71.2L256.8,69.5L256.8,67.6L264.0,73.1L266.3,73.4L281.9,67.3L297.4,63.1L303.8,55.9L309.5,54.6L315.9,51.0L330.0,47.9L334.1,47.9L341.7,52.3L342.4,53.7L336.2,50.4L340.1,59.3L343.0,60.9L352.9,60.4L355.4,59.3L360.6,53.7L362.0,50.4L362.5,45.7L369.9,44.9L374.7,40.7L380.6,32.4L382.3,26.3L380.7,33.8L373.2,44.0L378.3,46.0L383.5,45.4L384.4,30.7L381.3,21.0L380.6,8.6L380.7,-1.9L381.4,-6.9L386.2,-12.5L388.1,-20.8L392.8,-27.7L392.8,-27.7L409.5,-27.7L417.1,-20.8L419.6,-14.4L425.8,-11.1L430.7,-12.2L438.4,-18.8L438.1,-27.7L305.0,-27.7L305.4,-25.8L302.4,-19.1L303.3,-13.8L300.2,-3.9L296.7,1.9L294.2,9.7L291.2,12.2L287.8,10.5L273.2,11.4L272.1,12.2L272.6,15.0L269.4,14.4L263.4,20.5L263.2,23.3L265.6,28.8L262.8,32.4L256.5,31.6L248.0,33.8L240.6,32.1L241.5,30.2L242.0,22.7L233.4,7.8L237.5,9.4L239.1,8.6L236.7,3.6L240.1,3.3L241.1,1.4L240.5,-1.4L237.7,-2.5L235.1,-6.9L232.5,-9.4L227.9,-18.3L226.2,-24.4L224.6,-23.8L223.9,-27.7ZM-16.0,203.3L-15.8,204.6L-16.5,204.9L-17.2,204.9L-17.2,202.9L-16.0,203.3ZM563.4,285.2L572.1,288.6L562.0,285.5L561.1,282.5L563.4,285.2ZM303.3,7.8L301.6,9.1L301.0,7.2L301.2,0.0L305.0,-8.6L306.7,-9.1L311.4,-20.8L313.4,-20.8L312.2,-19.7L312.4,-17.7L307.6,-6.4L303.3,7.8ZM278.5,42.9L271.4,40.7L272.1,36.8L273.0,35.2L279.2,39.6L278.5,42.9ZM254.7,60.6L254.7,63.4L250.8,61.8L248.9,64.2L245.3,60.9L245.6,56.2L246.7,53.4L249.8,51.8L251.0,54.0L253.9,55.7L252.5,58.4L254.7,60.6ZM234.8,44.3L231.5,44.6L228.4,46.5L227.4,46.0L230.0,41.8L234.8,44.3ZM212.6,44.9L220.8,48.7L221.4,52.3L216.0,53.7L208.8,49.8L209.1,45.1L212.6,44.9ZM191.9,46.5L187.4,46.0L186.9,41.8L190.9,43.8L191.9,46.5ZM203.5,50.4L202.8,50.4L201.6,47.6L207.2,39.0L203.5,50.4ZM201.4,21.9L200.0,21.9L200.4,16.1L202.2,19.1L201.4,21.9ZM212.9,59.5L210.3,59.5L208.3,58.2L209.6,56.5L212.1,57.3L212.9,59.5ZM211.0,-20.8L208.3,-18.3L205.9,-19.1L207.1,-20.5L211.0,-20.8ZM162.5,47.6L161.5,49.8L161.6,46.0L163.3,41.8L164.2,42.1L163.0,46.2L167.3,46.5L162.5,47.6ZM-1.5,295.5L-2.2,297.7L-4.8,293.5L-5.2,291.3L-1.5,295.5ZM0.5,162.8L-2.8,165.6L-8.1,163.4L-3.8,160.6L0.5,162.8ZM102.9,96.9L101.2,98.9L99.8,97.8L102.9,93.9L102.9,96.9ZM86.8,133.8L88.8,136.2L86.8,136.8L82.5,134.6L86.8,133.8Z"/><path class="ms-rt" style="stroke-width:1.6" d="M470.6,164.8Q373.1,83.3 249.4,112.2"/><circle class="ms-dot" cx="470.6" cy="164.8" r="3.5"/><text class="ms-lbl" x="477.6" y="158.8" text-anchor="start">Rovno</text><circle class="ms-dot" cx="249.4" cy="112.2" r="3.5"/><text class="ms-lbl" x="256.4" y="106.2" text-anchor="start">Berlin</text></svg></a><figcaption>1 letter on the map &middot; <a href="atlas.html#slug=orpo1942">open on the Atlas</a> &middot; Land: Natural Earth</figcaption></figure><!-- /mapsnip -->
 <!-- op --></div><!-- /op --></section>
 
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#messages">The messages</a><a href="#a115">A115, a different key</a><a href="#onekey">One key for 27 February</a><a href="#system">The system</a><a href="#tried">What was tried</a><a href="#secondpass">Why the second pass defeats local search</a><a href="#finish">What would finish it</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#messages">The messages</a><a href="#onekey">One key for all eight parts</a><a href="#system">The system</a><a href="#recovery">How the key was recovered</a><a href="#says">What the messages say</a><a href="#doubts">Corrections and doubts</a><a href="#tried">The attempt that failed</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance" data-term-ok>
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete</span></p>
 <dl>
-<dt>The document</dt><dd>Six German Order Police radiograms of 1942 in the Army&rsquo;s double-box system (two 5&times;5 boxes, each letter pair enciphered twice), published by Weierud. One of 16 June 1942 from Mogilev has a Bletchley decrypt; four of 27 February 1942 (seven parts, 970 letters, one daily key) have none; the sixth, C43, is dated 28 February 1943 and is not counted.</dd>
-<dt>Where</dt><dd>Weierud&rsquo;s paper <em>German Police Doppelkastenschl&uuml;ssel Messages</em>, from NARA RG 457, Historic Cryptographic Collection, Boxes 1386 and 202.</dd>
-<dt>The cipher</dt><dd>Double-box (Doppelkasten) letter-pair cipher; single encipherment is excluded.</dd>
-<dt>How it was tried</dt><dd>Annealing, staged scoring, tempering, relaxation and EM all fail, also on a synthetic 970-letter text with a known key. The true key sits in a basin eight to ten swaps wide. A known-plaintext solver recovers the boxes from about 80 pairs.</dd>
-<dt>Why it resists</dt><dd>The second pass leaves the search nothing to climb outside the narrow basin. Bletchley&rsquo;s text of the June message does not align with its ciphertext under any spelling, layout or length tried.</dd>
-<dt>What it says</dt><dd>The June decrypt reports sixteen men of Police Battalion 51 killed on the Bobruisk&ndash;Mogilev road and the village of Borki razed and its inhabitants &ldquo;liquidated&rdquo;.</dd>
-<dt>Still open</dt><dd>No key recovered. It needs about 80 known pairs for one key: Bletchley&rsquo;s decrypts of the 27 February traffic (TNA HW 16/17, not online) or the exact German wording of the June message.</dd>
+<dt>The document</dt><dd>Five German Order Police radio messages in eight surviving parts, 1,108 letter positions. Four are dated 27 February 1942. The fifth, C43, is printed with the date 28 February 1943 and is in the same key.</dd>
+<dt>Where</dt><dd>NARA, RG 457, Historic Cryptographic Collection, Boxes 1386 and 202, sheets stamped G.P.D. 665, items 1&ndash;5; published by Frode Weierud (CryptoCellar, 5 August 2020).</dd>
+<dt>The cipher</dt><dd>Doppelkastenschl&uuml;ssel (double box): two 5&times;5 squares, text written in double lines of 17, each vertical pair of letters enciphered twice through the same squares.</dd>
+<dt>How the key was found</dt><dd>A search over the ways two frequent digraph translations can sit in the two squares, with guessed German phrases in four of the parts as evidence that was allowed to be wrong. The four parts that were given no guess came out in German too.</dd>
+<dt>What it says</dt><dd>Sonderkommando Dirlewanger is on the march and comes under the Higher SS and Police Leader Centre; local policemen are to escort worker transports to Nikolajew only from district to district; proofs of maps or cards are ready; a Tatra car will not be ready until 6 March.</dd>
+<dt>Still open</dt><dd>Two damaged letter pairs in E72; the sender and addressee of C43, its printed date and its lost second part; and two short abbreviations.</dd>
+<dt>Credit</dt><dd>Key, readings and translations by Amund S. Erichsen, with OpenAI Codex and Anthropic Claude. Transcription of the intercepts by Frode Weierud.</dd>
 </dl>
 </div>
 
 <h2 id="messages"><span class="num">01</span> The messages</h2>
 
-<p>Weierud&rsquo;s paper, <em>German Police Doppelkastenschl&uuml;ssel Messages</em>, transcribes six messages and reproduces the teleprinter copies and W/T Red Forms from NARA, RG 457, Historic Cryptographic Collection, Box 1386 (NR. 4417, &ldquo;German WWII Police and SS Traffic&rdquo;) and Box 202 (NR. 976, &ldquo;Study of German Police Traffic&rdquo;). Each is labelled here by its Beaumanor serial (BMR A115, D33 and so on). The first five-letter group of each part is the discriminator, which names the key and is not part of the text; the letter counts below are without it.</p>
+<p>Weierud&rsquo;s paper, <em>German Police Doppelkastenschl&uuml;ssel Messages</em>, transcribes six intercepted messages. Klaus Schmeh posted them on 30 August 2020 and listed them again in 2021 among the open ciphers of the Second World War. Five of the six are on this page. The sixth, A115 of 16 June 1942, is in another daily key and has <a href="orpo1942jun.html">its own page</a>; the two were separated on 14 October 2026 under George Lasry&rsquo;s rule of one key to an entry.</p>
 
 <figure data-credit="NARA, RG 457, HCC, Box 1386, GPD 665 item 3, as reproduced by F. Weierud, CryptoCellar (2020), p. 11"><img src="orpo1942_d34.jpg" width="1042" height="608" decoding="async" srcset="thumbs/orpo1942_d34-480.webp 480w, orpo1942_d34.jpg 1042w" sizes="(max-width: 1000px) 100vw, 940px" alt="Teleprinter copy BMR D34/27/2/42, POLICE, SQF V DSO NR 11 1030 2TLE 1TL 165 SQF, then the discriminator DNOSX and the first cipher groups HYUPD DDLSO RFKZM" loading="lazy">
-<figcaption>The Beaumanor copy of D34, 27 February 1942, part 1: from SQF (Mogilev) to DSO, Nr 11, two parts, 165 letters in the first; then the discriminator <span class="c">DNOSX</span> (read OSX) and the text. G.P.D. 665, item 3. <span class="credit">Image: NARA, RG 457, HCC, Box 1386, GPD 665 item 3, as reproduced by F. Weierud, CryptoCellar (2020), p. 11.</span></figcaption></figure>
+<figcaption>The intercept copy of D34, part 1: from DSO (Kommandostab RFSS) to SQF (Mogilev), Nr 11, in two parts, 165 letters in the first. Then come the discriminator <span class="c">DNOSX</span> (OSX) and the text. <span class="credit">Image: NARA, RG 457, HCC, Box 1386, GPD 665 item 3, as reproduced by F. Weierud, CryptoCellar (2020), p. 11.</span></figcaption></figure>
 
 <table>
-<tr><th>serial</th><th>date</th><th>route</th><th class="n">letters</th><th>discriminator</th></tr>
-<tr><td>A115 (<a href="orpo1942jun.html">own page</a>)</td><td>16 June 1942</td><td>SQF Mogilev (HSSPF Russland Mitte) &rarr; ALQ via DQH Berlin</td><td class="n">223</td><td><span class="c">ARTTN</span></td></tr>
-<tr><td>D33</td><td>27 Feb 1942</td><td>SRS1 Rovno &rarr; DQH Berlin</td><td class="n">74</td><td><span class="c">KFWOJ</span></td></tr>
-<tr><td>D34</td><td>27 Feb 1942</td><td>SQF Mogilev &rarr; DSO, Kommandostab RFSS</td><td class="n">160 + 86</td><td><span class="c">DNOSX</span> / <span class="c">DRANR</span></td></tr>
-<tr><td>E72</td><td>27 Feb 1942</td><td>SRS3 Proskurov &rarr; SRS1, SRS2 Brest</td><td class="n">178 + 144</td><td><span class="c">SBWYY</span> / <span class="c">LENRA</span></td></tr>
-<tr><td>D67</td><td>27 Feb 1942</td><td>SRS3 Proskurov &rarr; SRS1, SRS2</td><td class="n">170 + 158</td><td><span class="c">OWQWJ</span> / <span class="c">WNSXO</span></td></tr>
-<tr><td>C43</td><td>dated 28 Feb 1943</td><td>SRS Kiev &rarr; SRS1</td><td class="n">138</td><td><span class="c">SRXOS</span></td></tr>
+<tr><th>message</th><th>printed date</th><th>route</th><th class="n">letters</th><th>discriminator</th></tr>
+<tr><td>D33</td><td>27 Feb 1942</td><td>Berlin &rarr; SRS9, via DQH and SRS1</td><td class="n">74</td><td><span class="c">KFWOJ</span> (WOJ)</td></tr>
+<tr><td>D34</td><td>27 Feb 1942</td><td>DSO, Kommandostab RFSS &rarr; SQF Mogilev</td><td class="n">160 + 86</td><td><span class="c">DNOSX</span> (OSX) / <span class="c">DRANR</span> (ANR)</td></tr>
+<tr><td>E72</td><td>27 Feb 1942</td><td>SRS2 Brest &rarr; SRS3 Proskurov, via SRS1</td><td class="n">178 + 144</td><td><span class="c">SBWYY</span> (WYY) / <span class="c">LENRA</span> (ANR)</td></tr>
+<tr><td>D67</td><td>27 Feb 1942</td><td>SRS2 Brest &rarr; SRS3 Proskurov, via SRS1</td><td class="n">170 + 158</td><td><span class="c">OWQWJ</span> (WOJ) / <span class="c">WNSXO</span> (OSX)</td></tr>
+<tr><td>C43</td><td>28 Feb 1943 [?]</td><td>SRS1 Rovno &rarr; SRS Kiev</td><td class="n">138</td><td><span class="c">SRXOS</span> (OSX)</td></tr>
 </table>
 
-<p>The second part of C43 was lost to interference (&ldquo;2TL SWAMPED QRM&rdquo;). Two groups of E72 part 2 are partly illegible. Weierud warns that O and Q are hard to tell apart on the copies. In D67 the second group of line 2 is taken as <span class="c">ZAVGO</span>, following the operator&rsquo;s own check line (&ldquo;CTN 2/6 ZAVGO&rdquo;). The transcriptions used are in <code translate="no">msgs.txt</code>.</p>
+<p>The letter counts leave out the first group of each part, the discriminator, which names the key. The E72 count includes two letters that are illegible on the sheet. The routes were corrected on 13 December 2026 from Note G in the scans: the station before <span class="c">NR</span> sent the message, and the station after the letter count received it. An earlier version of this page had several of them reversed. Jason Yao pointed out the same correction independently (issue #2177).</p>
 
-<h2 id="a115"><span class="num">02</span> A115, a different key</h2>
+<h2 id="onekey"><span class="num">02</span> One key for all eight parts</h2>
 
-<p>A115, Nr. 14 from Mogilev of 16 June 1942, carries the discriminator <span class="c">ARTTN</span> and is in another daily key. Bletchley decrypted it at the time: it is the Higher SS and Police Leader Russia Centre&rsquo;s report of the destruction of Borki, and the reason Schmeh&rsquo;s 2021 list marks the group &ldquo;partially solved&rdquo;. It is a different cipher with its own page, <a href="orpo1942jun.html">the police radiogram of 16 June 1942</a>, which gives the decrypt, the odd letter count and the failed key-free alignment of the decrypt to the ciphertext. That failure matters here only because the June text was the one plaintext that might have supplied the pairs a known-plaintext attack needs; even aligned, it would give the June boxes, not the February ones, and would help with 27 February only if police boxes turned out to be built from keywords.</p>
+<p>A discriminator is the last three letters of the group, in any order, and four of them were issued with each daily key. Allowing for O and Q, which are hard to tell apart on the copies, the seven parts dated 27 February use exactly four: WOJ, OSX, ANR and WYY. That made them one key of 970 letters. C43 carries OSX as well, and the recovered squares decipher it, so its 138 letters belong to the same key whatever its printed date means.</p>
 
-<h2 id="onekey"><span class="num">03</span> One key for 27 February</h2>
+<h2 id="system"><span class="num">03</span> The system</h2>
 
-<p>Weierud reads the discriminator as the last three letters of the group, in any order, and cites the Bletchley note that four discriminators were issued with each daily key. Taken that way, with the O/Q confusion allowed for in one group, the seven parts of 27 February use exactly four:</p>
+<p>Two German manuals describe the cipher, an Army High Command (OKH) draft of 2 December 1940 and an Armed Forces High Command (OKW) issue of December 1941. There are two 5&times;5 squares, with I and J sharing a cell. The plaintext is written in double lines of 17 letters, and each letter is paired with the one below it; a short remainder is split into two equal halves. Every pair is enciphered twice through the same two squares. When both letters of a pair stand in the same row, the cipher letter is the one a step to the right. CH is written Q, &szlig; is written SZ, X separates words, and the number two is spelled ZWO.</p>
 
-<table>
-<tr><th>discriminator</th><th>parts</th></tr>
-<tr><td><span class="c">WOJ</span></td><td>D33 (<span class="c">KFWOJ</span>); D67 part 1 (<span class="c">OWQWJ</span>, read <span class="c">OWOWJ</span>)</td></tr>
-<tr><td><span class="c">OSX</span></td><td>D34 part 1 (<span class="c">DNOSX</span>); D67 part 2 (<span class="c">WNSXO</span>)</td></tr>
-<tr><td><span class="c">ANR</span></td><td>D34 part 2 (<span class="c">DRANR</span>); E72 part 2 (<span class="c">LENRA</span>)</td></tr>
-<tr><td><span class="c">WYY</span></td><td>E72 part 1 (<span class="c">SBWYY</span>)</td></tr>
-</table>
+<p>The recovered squares confirm all of this for the police traffic: double lines of 17, two passes, one step to the right. Neither square shows the alphabetical order that a keyword would leave.</p>
 
-<p>Two parts of one message carry different discriminators, and the Mogilev and Proskurov traffic shares them. The four are therefore four names for one key, and all seven parts, 970 letters, can be attacked together. C43&rsquo;s <span class="c">XOS</span> is also <span class="c">OSX</span>, which suggests either that it is misdated by a year or that a key ran for more than one day; Weierud already noticed the shared indicator. C43 was kept out of the pooled text.</p>
+<pre translate="no">     A             B
+ E N W I D     G D P O Q
+ U M Y T H     R W A K B
+ V P L S R     U E S V I
+ B Q Z G O     M C L F N
+ K C A X F     H Z X Y T</pre>
 
-<h2 id="system"><span class="num">04</span> The system</h2>
+<h2 id="recovery"><span class="num">04</span> How the key was recovered</h2>
 
-<p>Two manuals survive and both were consulted here: the OKH draft <em>Schl&uuml;sselanleitung zum Doppelkastenschl&uuml;ssel</em> of 2 December 1940 and the OKW issue of December 1941. They agree. There are two 5&times;5 boxes. The plaintext is written in double lines of <b>17</b> letters, and the pairs are the letters that stand one under the other; a remainder too short for a double line is split in half. Each pair is enciphered <b>twice</b> with the same boxes. When the two letters of a pair fall in the same row, each cipher letter is taken from the right. The spelling rules are CH &rarr; Q, &szlig; &rarr; SZ, and the hyphen written STRIQ. The reference implementation, <code translate="no">dk.py</code>, enciphers both manuals&rsquo; worked examples letter for letter (the 1941 manual prints <span class="c">tylhu</span> on p. 5 for the <span class="c">tvlhu</span> it has correctly on p. 6).</p>
+<p>The break is Amund S. Erichsen&rsquo;s, made with OpenAI Codex and Anthropic Claude and dated 13 December 2026. No plaintext of these messages was available. His account is in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/orpo1942/METHOD.md">METHOD.md</a>; the steps are these.</p>
 
-<p>The Army&rsquo;s &ldquo;NI&rdquo; field cipher, as NSA&rsquo;s <em>Cryptologic Quarterly</em> describes it, is the same scheme with <b>21</b>-letter lines and the <b>left</b> neighbour for same-row pairs; its worked examples (EU &rarr; VR &rarr; QZ, en &rarr; FL &rarr; NC, ea &rarr; HK &rarr; TT) also reproduce exactly. Which variant the police used is not documented, so every attack here was run under both. That February 1942 is the double-box period at all rests on Hanyok: the police changed from double transposition to double Playfair in autumn 1941 (the notes say November 1941), and Bletchley found the new system easier to decrypt.</p>
+<ol>
+<li><b>Two digraphs.</b> The cipher pairs <span class="c">MS</span> and <span class="c">OR</span> are frequent, 15 and 13 times. Language statistics put <span class="c">MS</span> &rarr; ER and <span class="c">OR</span> &rarr; EE first for their types.</li>
+<li><b>Guessed phrases, treated as fallible.</b> Five guesses at the German in D34 part 1, E72 part 1 and both parts of D67 gave 83 letter suggestions. One guess for D34, <i lang="de" translate="no">versorgungsm&auml;&szlig;ig unterstellt</i>, came from language statistics and the letter pattern of its short last block. The other, <i lang="de" translate="no">mit &Uuml;berschreiten der Grenze</i>, came from a published account of Knoblauch&rsquo;s order of 25 February 1942 transferring the Sonderkommando Dirlewanger. Against the final decryption 64 suggestions agree and 19 disagree. A search that had required every one of them to hold would have excluded the true key.</li>
+<li><b>Fewer cases.</b> Permuting the rows of both squares together, or rotating the columns of either one, changes nothing in the cipher. With those symmetries removed, the two digraphs can sit in the squares in 464,211 ways.</li>
+<li><b>Completing each case.</b> For the placements in turn, a numerical relaxation of the two passes was fitted to a German language model and the phrase evidence, then rounded to two concrete squares and scored on all eight parts.</li>
+</ol>
 
-<h3>The cross-row identity</h3>
+<p>The true squares came from the placement at rank 6,202 in the search order. They scored +320.68; the next best candidate of the run scored &minus;148.60.</p>
 
-<p>The double pass is what matters. After the first pass the first letter of a pair has been taken from box B, but the second pass looks it up in box A. So each letter is used by its position in both boxes. Write each letter as four coordinates: its row and column in A and its row and column in B. Deciphering a cipher pair (c1, c2) in the cross-row case gives the intermediate pair</p>
-
-<pre translate="no">v1 = A[ B-row of c1 ][ A-col of c2 ]      v2 = B[ A-row of c2 ][ B-col of c1 ]</pre>
-
-<p>and the plaintext pair</p>
-
-<pre translate="no">p1 = A[ B-row of v1 ][ A-col of v2 ]      p2 = B[ A-row of v2 ][ B-col of v1 ]</pre>
-
-<p>Every step mixes an A-coordinate with a B-coordinate. Between the two passes sits the map from each letter&rsquo;s cell in box A to its cell in box B, a random permutation of the 25 cells. Section 06 shows that this permutation stops the attacks; the size of the key does not.</p>
-
-<h2 id="tried"><span class="num">05</span> What was tried</h2>
-
-<p>A failed search proves nothing without a control, so each attack on the double encipherment was first run on synthetic text: 970 letters of German text enciphered twice with random boxes by <code translate="no">mksyn.py</code> and <code translate="no">dk.py</code>, in parts of the same lengths as the real ones. Scores are quadgram log-probabilities per letter from 25-letter German tables (<code translate="no">build_lm.py</code>); German text scores about &minus;3.9 and random letters about &minus;6.</p>
-
-<table>
-<tr><th>hypothesis or method</th><th>result</th><th>verdict</th></tr>
-<tr><td>Single encipherment, all seven parts pooled, line length 1&ndash;30, pairs in written and reversed order</td><td>best &minus;5.91 per letter against about &minus;3.9 for German</td><td><span class="st stuck">excluded</span></td></tr>
-<tr><td>Single encipherment per part and per discriminator group, line lengths 1, 17 and 21, both pair orders</td><td>&minus;5.0 to &minus;5.6, the level at which short texts overfit noise</td><td><span class="st stuck">excluded</span></td></tr>
-<tr><td>Double encipherment, simulated annealing on quadgrams (<code translate="no">dksolve2.cs</code>)</td><td>on the synthetic 970-letter text it never leaves noise (&minus;6.0); started four swaps from the true key, it does not climb back</td><td><span class="st stuck">fails on its control</span></td></tr>
-<tr><td>Staged unigram &rarr; bigram &rarr; quadgram scoring; steepest-ascent iterated local search; parallel tempering; relabelling moves; a row/column product score; Sinkhorn relaxation on GPU (<code translate="no">relax.py</code>); hard EM with the plaintext as a variable (<code translate="no">emsolve.cs</code>)</td><td>all fail on the synthetic text. Random starts stall at unigram score &minus;1.39 to &minus;1.42, where the true key scores &minus;1.221</td><td><span class="st stuck">fails on its control</span></td></tr>
-<tr><td>The same, with the true A-cell &rarr; B-cell permutation given and only the letter labelling searched</td><td>still stalls at &minus;1.42</td><td><span class="st stuck">fails on its control</span></td></tr>
-<tr><td>SAT solving (z3) with 20 to 37 known pairs</td><td>no answer within 15 minutes for any case</td><td><span class="st stuck">inconclusive</span></td></tr>
-<tr><td>Known plaintext, meet-in-the-middle score (<code translate="no">kpsolve.cs</code>): encipher the plaintext pair once, decipher the cipher pair once, and score row-by-row and column-by-column agreement of the two intermediates</td><td>from random starts, recovers the boxes from 111 synthetic pairs in about a minute (111 of 111 consistent); 80 pairs nearly (68 of 80); fails at 60 or fewer, or with 10% of the pairs wrong</td><td><span class="st solved">works on its control</span></td></tr>
-<tr><td>Key-free alignment of Bletchley&rsquo;s A115 text to its ciphertext (<code translate="no">align115c.py</code>, <code translate="no">align115h.py</code>): repeated cipher pairs must match repeated plaintext pairs; exact backtracking over spellings, X separators, numbers written out, address and signature placement, Borki / Mohilew / Bobruiisk variants, 222 or 224 letters, line lengths 1&ndash;24</td><td>no consistent alignment. The same search recovers a synthetic spelling in 35 seconds</td><td><span class="st stuck">no alignment</span></td></tr>
-</table>
-
-<p>The single-encipherment results exclude that hypothesis: the pooled text is 970 letters, far more than a single-pass double box needs, and the best key found is nowhere near German. The double-encipherment results exclude nothing about the plaintext, because the same methods fail on text where the answer is known. They measure the attacks only.</p>
-
-<p>The alignment result is informative. A115&rsquo;s repeated cipher pairs are real (section 02), and the aligner, given a synthetic text spelled in one of the ways it tries, finds it. On A115 no combination of spellings, separators, numbers, layout and length makes every repeated cipher pair fall on a repeated plaintext pair. Either the words enciphered differ from Bletchley&rsquo;s rendering, through abbreviation, order or extra matter such as a longer address, or the police layout differs from both manuals.</p>
-
-<h2 id="secondpass"><span class="num">06</span> Why the second pass defeats local search</h2>
-
-<p>This matches the public record. Hill-climbing solvers by Lasry, Norbert and others break single-pass double-box texts (the figure of 100 to 150 letters is not sourced in the notes, which say &lsquo;source for that figure not kept here&rsquo;), and the Army&rsquo;s Truppenschl&uuml;ssel, a simplified one-pass relative, has been broken ciphertext-only from surviving messages. No published attack breaks a double pass through the same boxes. The synthetic runs here show where the difficulty lies.</p>
+<h3>The checks</h3>
 
 <ul>
-<li><b>The true key is the optimum, but a narrow one.</b> Under the unigram score the true key is the best key (&minus;1.221). Its basin is only about eight to ten swaps wide. Under the quadgram score it is narrower still: annealing started four swaps from the true key does not climb back.</li>
-<li><b>Outside the basin there is nothing to climb.</b> Random starts stall at &minus;1.39 to &minus;1.42. The local optima they reach share no row or column structure with the true boxes: measured as the precision of their row and column groupings against the key, they score about one in six, which is chance.</li>
-<li><b>Size is not the problem.</b> Giving the solver the true permutation of cells between box A and box B, which leaves only the labelling of the letters to find, does not help: it still stalls at &minus;1.42. The difficulty is the conjugation through a random cell permutation (section 04). The likely mechanism: a key that is partly right gives intermediate letters that are wrong, and the second pass sends those to unrelated cells, so partial correctness earns no score.</li>
+<li>All 552 complete pairs re-encipher exactly to the intercepted letters. This checks the arithmetic of the key and would hold for any correct inversion; the evidence for the key is the German it gives.</li>
+<li>D33, D34 part 2, E72 part 2 and C43 supplied no phrase guesses. They decipher to coherent German, with <span class="c">VOMIXBERLIN</span>, <span class="c">KNOBLAUCH</span> and <span class="c">HPTMXMUNDHENKE</span> in the raw output.</li>
+<li>With the squares fixed, a separate four-letter language score peaks at a line width of 17 on every part. On the whole text it gives +614.36, against &minus;646.67 for the best of 1,024 shuffled controls.</li>
+<li>When the contribution was merged (20 December 2026), an AI review agent applied the key with this project&rsquo;s own <code translate="no">dk.py</code>, written in September from the manuals. All eight parts came out in German.</li>
 </ul>
 
-<p>Known plaintext changes this, because it removes the second pass from the scoring. <code translate="no">kpsolve.cs</code> enciphers each known plaintext pair once forward, deciphers its cipher pair once backward, and asks the two intermediates to agree row by row and column by column. Each half is a single pass, which gives the local search a gradient; on the synthetic controls about 80 pairs are enough.</p>
+<h2 id="says"><span class="num">05</span> What the messages say</h2>
 
-<h2 id="finish"><span class="num">07</span> What would finish it</h2>
+<p>The German readings restore spacing, punctuation and umlauts. The unedited output and the full translations are under .</p>
 
-<p><span class="st stuck">not solved</span> &nbsp;Closed; the ciphertext-only attacks failed. Two routes would reopen it.</p>
+<ul>
+<li><b>D33, Berlin.</b> To SS-Hauptscharf&uuml;hrer Streit, Landau: proof prints of the <i lang="de" translate="no">Karten</i> (maps, or cards) and a photocopy are ready. The rank and Landau rest on one corrected letter pair. Signed VoMi Berlin, the Volksdeutsche Mittelstelle.</li>
+<li><b>D34, Kommandostab RFSS to Mogilev.</b> The Sonderkommando Dirlewanger was set on the march on 25 February 1942. On crossing the border it comes under the Higher SS and Police Leader Centre for tactics and supply. Knoblauch, chief of staff, asks for reports on its use in the daily situation report.</li>
+<li><b>E72, Brest to Proskurov.</b> To be passed by telephone to the district commissar at Kamenez-Podolsk. It is intended that two local policemen (<i lang="de" translate="no">Schutzm&auml;nner</i>) go with the worker transports as far as Nikolajew. Transports are to be handed on from one district commissar to the next, each escort going only to the next district, and the general commissar at Brest told in good time.</li>
+<li><b>D67, Brest to Proskurov.</b> To the district commissar at Bar: escort of the transports by his own policemen is allowed only from district to district and up to the border of the general district. He is to contact the general commissar at Shitomir and the neighbouring district commissars at once about taking over the transports.</li>
+<li><b>C43, Rovno to Kiev.</b> A Tatra car will be ready to be taken over only on 6 March. The sender travels with Captain Mundhenke on 7 March from Br&uuml;nn via Lublin.</li>
+</ul>
+
+<h2 id="doubts"><span class="num">06</span> Corrections and doubts</h2>
+
+<p>The raw decryption has garbled letters. Whether they arose in sending, interception or copying cannot be told. The German reading keeps 517 of the 552 complete pairs as they decipher and proposes a change in 35. In 32 of these one cipher letter would have to differ, in two both letters, and in one, D67 group 33, the scan itself records the alternative <span class="c">ALXPM</span> for <span class="c">ALAPM</span>, which completes <i lang="de" translate="no">Verbindung</i>. Every proposed change is listed in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/orpo1942/edits.csv">edits.csv</a>, and the raw output is left as it came.</p>
+
+<p>The ciphertext used here differs from Weierud&rsquo;s typed transcription at five places:</p>
+
+<ul>
+<li>D34 part 2, letter offset 79: the scan has <span class="c">AFSUW</span> where the typescript has M.</li>
+<li>D67 part 1: <span class="c">ZAVGO</span> for <span class="c">ZAVGQ</span>, from the operator&rsquo;s own check line.</li>
+<li>D67 part 2, offset 101: H, the contributor&rsquo;s reading of the scan, for a typed M. It has not been checked again.</li>
+<li>C43, offset 79: <span class="c">TEILZ</span>, as cipher text, for the typed <span class="c">TEIL2</span>.</li>
+<li>C43, offsets 21&ndash;22: <span class="c">QMRKV</span> for the typed <span class="c">QRMKV</span>. No reason for this change is recorded and it has not been checked against the scan. It affects only two strings that are not understood in any case, the sender and the addressee.</li>
+</ul>
+
+<p>What stays open:</p>
+
+<ul>
+<li><b>Two pairs of E72 part 2</b>, where one letter of each is illegible. The context suggests <i lang="de" translate="no">Gebietskomm.</i>, <i lang="de" translate="no">weiterzuleiten</i> and <i lang="de" translate="no">Begleitung</i>, and those words agree with the two letters that survive. They are marked as supplied.</li>
+<li><b>Two abbreviations:</b> the T in the address of D34, and <span class="c">IIE</span> before <i lang="de" translate="no">zwo</i> in E72, taken as <i lang="de" translate="no">je</i> (each) with a question mark.</li>
+<li><b>C43:</b> the opening <span class="c">ZUGWMSBERGORRW</span>, probably a station or unit, and the addressee after <i lang="de" translate="no">meldet</i>, doubtfully <i lang="de" translate="no">HSSuPF</i> with an unexplained <span class="c">FRLHV</span>, are not identified, and the second part of the message is lost. Its printed date, 28/2/43, does not fit a key of 27 February 1942. The key settles the link with the other four messages and leaves the date as a question for the archive.</li>
+</ul>
+
+<p>Bletchley&rsquo;s own decrypts of this traffic would be in TNA HW 16/33, which covers G.P.D. 584&ndash;746 of January to April 1942. The National Archives catalogue marks G.P.D. 665 &ldquo;Missing at transfer&rdquo;.</p>
+
+<h2 id="tried"><span class="num">07</span> The attempt that failed</h2>
+
+<p>This project tried the seven parts dated 27 February in September 2026 and did not recover the key. Each attack on the double pass was also run on a synthetic text of 970 letters with a known key.</p>
 
 <table>
-<tr><th>what</th><th>why it would work</th></tr>
-<tr><td>About 80 plaintext&ndash;ciphertext pairs for one key</td><td><code translate="no">kpsolve.exe</code> then recovers the boxes, and the key reads all seven parts of 27 February. The source would be Bletchley&rsquo;s own decrypts of that day&rsquo;s traffic, which should be in TNA HW 16/17 (verbatim German police decrypts; HW 16/18 is May&ndash;June 1942), not online; or a long stereotyped preamble or address common to the messages. For A115 the pairs need the exact German wording that was enciphered.</td></tr>
-<tr><td>A115 aligned</td><td>It would also settle the police layout, lines of 17 or 21 and the left or right neighbour, and show whether police boxes were random or built from a keyword. Keyword-built boxes would open a keyword search on 27 February.</td></tr>
-<tr><td>A new ciphertext-only idea for a second pass through the same boxes</td><td>Nothing tried here provides one, and nothing published does.</td></tr>
+<tr><th>method</th><th>result</th></tr>
+<tr><td>Single encipherment, line lengths 1&ndash;30, both pair orders</td><td>excluded: best &minus;5.91 a letter, where German scores about &minus;3.9</td></tr>
+<tr><td>Double encipherment by simulated annealing, staged scoring, parallel tempering, Sinkhorn relaxation and expectation maximisation</td><td>failed on the synthetic text too. The true key was the best key by letter frequency, but a search had to start within about eight to ten swaps of it</td></tr>
+<tr><td>Constraint solving (z3) with 20&ndash;37 known pairs</td><td>no answer in 15 minutes a case</td></tr>
+<tr><td>Known plaintext (<code translate="no">kpsolve.cs</code>)</td><td>recovered the squares from 111 synthetic pairs in about a minute and nearly did from 80; no plaintext of the day was available</td></tr>
 </table>
+
+<p>That attempt expected the key to come from known plaintext. Erichsen&rsquo;s search differed in starting from two digraph translations, removing the symmetries, and accepting phrase guesses that could be wrong.</p>
 
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>
@@ -427,24 +435,25 @@ Escort. To District Commissar Bar. Escort of the worker transports to Nikolajew 
 <h2 id="sources"><span class="num">08</span> Sources</h2>
 
 <ul>
-<li>Frode Weierud, <em>German Police Doppelkastenschl&uuml;ssel Messages</em>, Crypto Cellar Research, 5 August 2020, from NARA, RG 457, HCC, Box 1386 (NR. 4417) and Box 202 (NR. 976), with the teleprinter copies, the Red Forms of stations 51 and 43, and the Bletchley note on the preamble.</li>
-<li>Klaus Schmeh, &ldquo;Can you solve these double-box messages from WW2?&rdquo;, Cipherbrain, 30 August 2020.</li>
-<li>OKH, <em>Schl&uuml;sselanleitung zum Doppelkastenschl&uuml;ssel</em> (draft, 2 December 1940), and OKW, <em>Vorl&auml;ufige Schl&uuml;sselanleitung zum Doppelkastenschl&uuml;ssel</em> (December 1941), both as scanned on <a href="https://cryptocellar.org/" rel="noopener">cryptocellar.org</a>.</li>
-<li>Robert J. Hanyok, <em>Eavesdropping on Hell: Historical Guide to Western Communications Intelligence and the Holocaust, 1939&ndash;1945</em> (NSA Center for Cryptologic History, 2005): the A115 intercept, Red Form and decrypt, and the police change to double Playfair in autumn 1941.</li>
-<li>&ldquo;WWII German Army Field Cipher&rdquo;, NSA <em>Cryptologic Quarterly</em>, via the Wayback Machine: the Army NI variant and its worked examples.</li>
-<li><em>Modern Cryptanalysis of the Truppenschl&uuml;ssel</em> (22 October 2021): the Army&rsquo;s simplified one-pass relative, and the two manuals&rsquo; provenance.</li>
+<li>Frode Weierud, <em>German Police Doppelkastenschl&uuml;ssel Messages</em>, <a href="https://cryptocellar.org/" rel="noopener">CryptoCellar</a>, 5 August 2020 (<code translate="no">german-police-doka-messages.pdf</code>), from NARA, RG 457, HCC, Boxes 1386 and 202; the intercept sheets on pp. 10&ndash;13.</li>
+<li>Klaus Schmeh, post of 30 August 2020 presenting the messages, and his 2021 list of open ciphers of the Second World War.</li>
+<li>Amund S. Erichsen, key, method, readings and translations, 13 December 2026: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/orpo1942/METHOD.md">METHOD.md</a> and <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/orpo1942/READINGS.md">READINGS.md</a> (pull request #2893).</li>
+<li>OKH, draft manual for the Doppelkastenschl&uuml;ssel (2 December 1940), and OKW, <em>Schl&uuml;sselanleitung f&uuml;r den Doppelkastenschl&uuml;ssel</em> (December 1941).</li>
+<li>Robert J. Hanyok, <em>Eavesdropping on Hell</em> (NSA, 2005): the police change from double transposition to double Playfair in November 1941.</li>
+<li>A <a href="https://www.fv-zentrale-stelle.de/files/opensauce/PDFs/Vortrag_Oskar_Dirlewanger.pdf#page=11" rel="noopener">lecture on Oskar Dirlewanger</a>, p. 11, note 71: the order of 25 February 1942, used as a source of likely phrases.</li>
+<li>Jason Yao, issue #2177: the route correction.</li>
 </ul>
-<p class="muted">Everything is in <code translate="no">targets/orpo1942/</code> in the project repository: <code translate="no">msgs.txt</code> (the ciphertexts, discriminators removed), <code translate="no">dk.py</code> (reference implementation, verified on both manuals), <code translate="no">build_lm.py</code> (25-letter German n-gram tables), <code translate="no">mksyn.py</code> (synthetic test sets), <code translate="no">dksolve2.cs</code> (annealing, iterated local search and tempering with staged scoring), <code translate="no">kpsolve.cs</code> (the known-plaintext solver), <code translate="no">emsolve.cs</code> and <code translate="no">relax.py</code> (failed attacks, kept for the record), the A115 aligners (now in <code translate="no">targets/orpo1942jun/</code>), the source PDFs, and <code translate="no">NOTES.md</code>, which holds the full record of the attempt.</p>
+<p class="muted">Everything is in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/orpo1942"><code translate="no">targets/orpo1942/</code></a>: the ciphertext, the key, <code translate="no">decode.py</code> (which checks the 552 pairs), <code translate="no">compare_readings.py</code>, and <code translate="no">NOTES.md</code> with the full record of the earlier attempt.</p>
 
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Amund S. Erichsen and Frode Weierud, “German police double-box radiograms of 27 February 1942”, Cyphersolver, posted 18 September 2026, updated 7 November 2026, repository commit bba4609519, https://cyphersolver.com/orpo1942.html.</p>
-<p class="citebtns"><button type="button" data-copy="Amund S. Erichsen and Frode Weierud, “German police double-box radiograms of 27 February 1942”, Cyphersolver, posted 18 September 2026, updated 7 November 2026, repository commit bba4609519, https://cyphersolver.com/orpo1942.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-orpo1942,
+<p class="citetext">Amund S. Erichsen and Frode Weierud, “German police double-box radiograms of 27 February 1942”, Cyphersolver, posted 18 September 2026, updated 26 December 2026, repository commit f52ef2df18, https://cyphersolver.com/orpo1942.html.</p>
+<p class="citebtns"><button type="button" data-copy="Amund S. Erichsen and Frode Weierud, “German police double-box radiograms of 27 February 1942”, Cyphersolver, posted 18 September 2026, updated 26 December 2026, repository commit f52ef2df18, https://cyphersolver.com/orpo1942.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-orpo1942,
   author = {Amund S. Erichsen and Frode Weierud},
   title = {German police double-box radiograms of 27 February 1942},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 18 September 2026, updated 7 November 2026, repository commit bba4609519},
+  note = {posted 18 September 2026, updated 26 December 2026, repository commit f52ef2df18},
   url = {https://cyphersolver.com/orpo1942.html}
 }">Copy BibTeX</button></p>
 </details>

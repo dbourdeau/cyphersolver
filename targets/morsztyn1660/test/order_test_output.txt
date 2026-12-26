@@ -1,0 +1,7 @@
+1. Plain numbers: 24 distinct numbers carry a one-letter gloss; 23 of them fit the alphabet a ą b c d e ę f g h i k l m n o p q r s t u w x y z repeated every 26 from 22.
+   Control: the same 24 glossed letters shuffled over the same numbers, 100,000 times (seed 20261225): best 10, mean 3.29; shuffles reaching 23: 0.
+   Period 26 from the glosses alone (same letter glossed 26 or 52 apart): e 27/53, i 32/58, m 35/87, s 41/67, y 46/72, n 62/88; disagreeing pairs: 1.
+   Letters fixed by a gloss on some number of their residue: a c e ę g h i k l m n o r s t u y
+   Letters resting on order alone: ą b d f p q w x z
+2. Syllables with two dots: 13 glossed (bo 6, bu 7, co 23, di 32, li 54, lu 56, ma 57, mi 59, mu 61, ni 70, nu 72, pa 79, prze 90); longest run in alphabetical order 13 of 13. Control, 100,000 shuffles: best 10, shuffles reaching 13: 0.
+2. Syllables with bar: 7 glossed (si 8, ti 20, to 22, tu 23, wa 36, wie 38, za 48); longest run in alphabetical order 7 of 7. Control, 100,000 shuffles: best 7, shuffles reaching 7: 18.
