@@ -1,8 +1,10 @@
 {
  "keys": [
   {"id": "k-ors1964", "label": "Örs's key to the two Topkapı scrolls: 27 signs, one for each letter", "kind": "scholar's key", "by": "Hayrullah Örs", "year": null, "found": 1964, "note": "Belleten 28/109 (1964), plate 3; found by counting the signs of the Turkish and the Persian scroll. Numbered copy in targets/ors1964/key.tsv."},
+  {"id": "k-coislin126", "label": "Key to the invented signs in BnF Coislin 126, f. 86r", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "20 signs, some of them turned or disguised Greek letters. targets/coislin126/key.tsv."},
+  {"id": "k-supplgrec223", "label": "Key to the invented signs in BnF Supplément grec 223, f. I and f. 64v", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "25 signs, spelled by sound, vowels stacked on consonants. targets/supplgrec223/key.tsv."},
   {"id": "k-grec1038", "label": "Key to the invented signs in BnF Grec 1038, f. 152v", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "23 signs, one for each sound of spoken Greek; many are Greek letters turned over, mirrored or taken apart. targets/grec1038/key.tsv."},
-  {"id": "k-grec2228", "label": "Last of the five cipher alphabets in BnF Grec 2228, f. 12v (item 68)", "kind": "contemporary key", "by": null, "year": null, "note": "24 signs in alphabet order, among numbered recipes; 14th-century book."},
+  {"id": "k-grec2228", "label": "Five cipher alphabets in BnF Grec 2228, f. 12v (items 64 to 68)", "kind": "contemporary key", "by": null, "year": null, "note": "Five lists of 24 signs in alphabet order, among numbered recipes; leaves of the later 15th century. targets/grec2228/key.tsv."},
   {"id": "k-roncho1546-glosses", "label": "Five-letter exchange of de Roncho's Vellus aureum, from the glosses in SLUB Mscr.Dresd.App.1599", "kind": "archive key", "by": "An unnamed glossator of the volume (spelled out in red on f. 144v)", "year": null, "note": "a/p, e/q, i/r, o/s, u/t exchanged both ways, the other letters unchanged; the author calls the method 'regula Ziruph hebraica'. targets/roncho1546/key.tsv."},
   {"id": "k-schlesien1530", "label": "Reciprocal letter key of the report to Duke Ulrich, HStAM 3 Nr. 3054 ff. 45r-46r (key.tsv)", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": 1530, "note": "22 letters, reciprocal pairs a/g, b/f, c/e, h/o, i/n, k/m, r/t; q=u/v, x=p, 7=s, 8=l, 9=d; ten person signs without value. targets/schlesien1530/key.tsv."},
   {"id": "k-hacienda1928", "label": "Treasury five-alphabet cipher, Mexico City and New York, 1928-1930: indicator E + five alphabet letters", "kind": "rebuilt here", "by": "cyphersolver (Claude Opus 5.5 agents)", "year": 1928, "note": "Nine mixed alphabets (C, O, P, I, R, S, H, A and an unnamed X), 189 cells; C, O, P, I, R from the clear copy of 18534, X and A from the clear text 8841, S and H from 8912 alone. targets/hacienda1928/key.tsv."},
@@ -10324,6 +10326,10 @@
  ],
  "links": [
   {"key": "k-ors1964", "target": "ors1964", "how": "read unchanged", "note": "the key printed with the scroll; the sign for gh also has to stand for dh once"},
+  {"key": "k-greek-numeral-complement", "target": "supplgrec636", "how": "read unchanged", "note": "All 33 cipher letters."},
+  {"key": "k-grec2228", "target": "grec2228", "how": "adapted", "note": "Written just above the text; one value corrected from the text, two unlisted signs added."},
+  {"key": "k-coislin126", "target": "coislin126", "how": "rebuilt from", "note": "From the clear copy of the prayer beside the signs; 69 of 73 signs."},
+  {"key": "k-supplgrec223", "target": "supplgrec223", "how": "rebuilt from", "note": "From small Greek letters above part of the third line; confirmed by the clear copy on f. 64v."},
   {"key": "k-grec1038", "target": "grec1038", "how": "rebuilt from", "note": "From the plain-letter lines of the note, one word of which is half in cipher; 390 of 393 signs."},
   {"key": "k-roncho1546-glosses", "target": "roncho1546", "how": "read unchanged", "note": "The glosses decipher ff. 144v, 151r and 154r; the same key, unchanged, reads the unglossed f. 154v. 37 of 38 cipher words."},
   {"key": "k-schlesien1530", "target": "schlesien1530", "how": "rebuilt from", "note": "rebuilt by the hessen lane of 24 Dec 2026, which had seen the struck interlinear decipherment of f. 45r; checked on ff. 45v-46r"},
@@ -17480,6 +17486,8 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-coislin126"},
+  {"source": "s-cyphersolver", "key": "k-supplgrec223"},
   {"source": "s-cyphersolver", "key": "k-grec1038"},
   {"source": "s-cyphersolver", "key": "k-schlesien1530"},
   {"source": "s-cyphersolver", "key": "k-eck1532mar"},
@@ -20923,7 +20931,8 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
-  {"key": "k-grec2228", "target": "grec1038", "note": "a different key; only the signs for τ and υ agree"},
+  {"key": "k-greek-numeral-complement", "target": "supplgrec223", "note": "not this cipher; the signs are invented"},
+  {"key": "k-grec2228", "target": "grec1038", "note": "a different key; in the last alphabet only the signs for τ and υ agree"},
   {"key": "k-calles1927", "target": "hacienda1928", "note": "Same kind of indicator, but the 1927 alphabets share no cell value with these (hunt of 24 Dec 2026)."},
   {"key": "k-duhart1926", "target": "mendez1926", "note": "Its letter pairs do not fit these letters."},
   {"key": "k-duhart1921", "target": "mendez1926", "note": "Its letter pairs do not fit these letters."},

@@ -3980,6 +3980,22 @@
    ],
    "rows": [
     {
+     "target": "**Prayer to the Virgin in invented signs, Greek**, note in the margin of a copy of the Sayings of the Fathers, Bibliothèque nationale de France, Coislin 126, f. 86r (not a catalogue entry; not in the project's DECODE harvest)",
+     "date": "undated (book of the 10th or 11th century)",
+     "landed": "25 Dec 2026",
+     "extent": "partial (69 of 73 signs, 94.5%; the other four are at damaged line ends)",
+     "result": "**Key recovered based on adjacent plaintext**: simple substitution, 20 invented signs. The same prayer stands beside it in clear and in the usual numeral cipher; Devreesse (1945) listed the signs as \"a few lines that look like cryptograms\". A blind second transcription agrees in 68 of 69 signs and corrected the last one. Too short for a statistical test.",
+     "where": "[`targets/coislin126/`](targets/coislin126/) · [write-up](https://cyphersolver.com/coislin126.html)"
+    },
+    {
+     "target": "**Two riddles and a letter address in invented signs, Greek**, notes on the end leaves of a volume of divination, animal poems and prayers, Bibliothèque nationale de France, Supplément grec 223, first front leaf and f. 64v (not a catalogue entry; not in the project's DECODE harvest)",
+     "date": "undated (volume catalogued 16th century)",
+     "landed": "25 Dec 2026",
+     "extent": "complete (197 signs; about eight at a dark edge and in a smudge read from the sense)",
+     "result": "**Key recovered based on adjacent plaintext**: simple substitution, 25 signs, spelled by sound, vowels stacked on consonants. Small Greek letters above part of line 3 gave the first values; the key then turned the first two lines on f. 64v into the words of a clear line above them. The first riddle, headed \"about the dead\", is a beast with five heads and four breaths: a dead man and four bearers. The second begins \"out of a white rock a man has come\", perhaps a cock from an egg. A blind second transcription agrees in 193 of 197 signs. No person who knows medieval Greek has checked it; the main riddle collections were not opened.",
+     "where": "[`targets/supplgrec223/`](targets/supplgrec223/) · [write-up](https://cyphersolver.com/supplgrec223.html)"
+    },
+    {
      "target": "**Three charms in invented signs, Greek**, note added to a book of Synesius and other texts, Bibliothèque nationale de France, Grec 1038, f. 152v (not a catalogue entry; not on DECODE)",
      "date": "undated (book catalogued 14th century)",
      "landed": "25 Dec 2026",
@@ -6395,6 +6411,14 @@
    ],
    "rows": [
     {
+     "target": "**A love charm and a remedy with words in cipher, Greek**, notes in a volume of Galen, Bibliothèque nationale de France, Supplément grec 636, ff. 133r and 137r (not a catalogue entry; not in the project's DECODE harvest)",
+     "date": "undated (volume catalogued 16th century; 17th in Zellmann-Rohrer 2016)",
+     "landed": "25 Dec 2026",
+     "extent": "complete (33 of 33 cipher letters)",
+     "result": "**Read after matching with key from external sources**: the usual Byzantine numeral cipher, letters as numbers reversed within units, tens and hundreds. F. 133r: \"for the love of a widow\". F. 137r: \"give him the fox's brain to eat, or the raven's\". Only the telling words are enciphered. The heading of the remedy, in cut-down words, is not expanded.",
+     "where": "[`targets/supplgrec636/`](targets/supplgrec636/) · [write-up](https://cyphersolver.com/supplgrec636.html)"
+    },
+    {
      "target": "**Philipp Christian von Normann (Paris) → Duke Frederick of Württemberg**, report No 74 with annex, and the Duke to Batz in Berlin, No 5, Hauptstaatsarchiv Stuttgart, A 16 a Bü 707 and Bü 404 (not in the catalogue; contributed by Brice Dudout, PRs #3749 and #3922)",
      "date": "June 1801; 31 July 1802",
      "landed": "25 Dec 2026",
@@ -7656,6 +7680,14 @@
      "extent": "partial (115 of 156 words sure; all 587 signs that can be named)",
      "result": "**Read with known key**: Örs broke the cipher and printed the key in 1964 (one sign for one letter, 27 signs) but left the Persian text unprinted. Praise and prayer for a sultan, who is not named in what is left. A couplet in it is in print, by the 12th-century poet Mujir al-Din Baylaqani, and 43 of 43 signs from its fifth word on match; a blind second copy of the signs agrees in 552 of 570 places. Open: the letters lost at the edge, the date, the sultan's title. No reader of Persian has checked the reading.",
      "where": "[`targets/ors1964/`](targets/ors1964/) · [write-up](https://cyphersolver.com/ors1964.html)"
+    },
+    {
+     "target": "**Twenty-three remedies and love charms in cipher, Greek**, end of a numbered recipe collection, Bibliothèque nationale de France, Grec 2228, ff. 12v-13v (not a catalogue entry; not in the project's DECODE harvest)",
+     "date": "second half of the 15th century (Pinakes); catalogued 14th",
+     "landed": "25 Dec 2026",
+     "extent": "complete (3,493 signs; one word and one phrase deciphered but not understood)",
+     "result": "**Read with known key**: five secret alphabets, items 64 to 68 of the same collection on f. 12v, just above the text. Homophonic; the first alphabet carries most of it. Two agents' transcriptions agree on 97.3% of the letters, and 3,481 of 3,493 signs have the value the key gives, compared by sound. One value of the list corrected from the text, two unlisted signs added. Omont noted the cipher and Ruelle (1913) described it without a reading. Recipes on conception and contraception, love charms, binding a tongue, winning a case. No person who knows medieval Greek has checked it.",
+     "where": "[`targets/grec2228/`](targets/grec2228/) · [write-up](https://cyphersolver.com/grec2228.html)"
     },
     {
      "target": "**Aaron Vail (Madrid) → the Secretary of State**, five coded despatches (nos. 17, 21, 33, 34, 43), NARA RG 59, M31 roll 33 (not in the catalogue; contributed by Andrew Beling, PR #3764)",
