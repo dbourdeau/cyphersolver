@@ -1,0 +1,142 @@
+# Johan Fegraeus (Strömfelt) to Ludwig Camerarius, Helsingör 11 & 21 July 1632
+# Source: BSB Munich, Clm 10406 (Collectio Camerariana vol. 56), scans 284 (n. 74) and 289 (n. 77).
+# Shared 1632-1633 Swedish chancery cipher system (cf. targets/oxenstierna1633, targets/delagardie1632, targets/grubbe1632):
+#   - Exact 4x6 boustrophedon homophonic letter matrix (12..83, 3 homophones per letter, z=12-14 .. t=81-83)
+#   - Null block 84..99 (86, 87, 96 attested here)
+#   - 16 function/title signs (rr, aa, ll, mm, nn, n, dg, t, Q, O, OO, W, M, C, p, H)
+#   - 43 German-alphabetical 3-to-4-digit nomenclator codes (159..3906; 5315 scribal slip for 1315)
+code	kind	value	grade	source	witness
+12	letter	z	inferred	4x6 boustrophedon matrix + oxenstierna1633	oxenstierna1633 Lebzelters; unused in fegraeus1632
+13	letter	z	inferred	4x6 boustrophedon matrix	col 6 up (z=12-14); unused in fegraeus1632
+14	letter	z	inferred	4x6 boustrophedon matrix	col 6 up (z=12-14); appears raw on p284 L06 (14 55)
+15	letter	s	glossed	p284/p289 gloss + oxenstierna1633	p284 L13 des; p284 L22 swine[g]; p289 L10 sig; p289 L16 instinctu; p289 L17 progresser; p289 L40 segeren (bare)
+16	letter	s	glossed	p284/p289 gloss + oxenstierna1633	p284 L05 allesam; p289 L09 sig; p289 L15 suasu; p289 L16 sistera (bare); p289 L24 skickat (bare); p289 L37 sine
+17	letter	s	glossed	p284/p289 gloss + grubbe1632	p284 L13 slutit; p289 L09 slagit; p289 L14 sadant (bare); p289 L15 suasu; p289 L21 stift; p289 L34 fast (bare); p289 L37 sonner
+18	letter	m	inferred	4x6 boustrophedon matrix + grubbe1632	col 6 up (m=18-20); p284 L12 raw 18 54 16
+19	letter	m	glossed	p284 gloss + oxenstierna1633	p284 L05 allesam
+20	letter	m	glossed	p289 gloss + oxenstierna1633	p289 L42 meckta
+21	letter	f	bare_verified	p289 bare + oxenstierna1633	p289 L21 forena (bare); p289 L34 forhopningh (bare)
+22	letter	f	glossed	p289 gloss + oxenstierna1633	p289 L21 stift; p289 L34 fast (bare); p289 L36 for
+23	letter	f	bare_verified	p289 bare + grubbe1632	p289 L24 blef (bare)
+24	letter	e	glossed	p284/p289 gloss + oxenstierna1633	p284 L13 de[lib]ererat; p284 L22 swine[g] (bare); p289 L16 sistera (bare); p289 L21 forena (bare); p289 L24 blef (bare); p289 L37 sine; p289 L40 segeren (bare); p289 L42 meckta
+25	letter	e	glossed	p284/p289 gloss + oxenstierna1633	p284 L05 allesam; p284 L13 de[lib]ererat, des; p284 L21 ruden; p289 L14 tager (bare); p289 L17 progresser; p289 L25 enhusen; p289 L35 wesendes; p289 L40 segeren (bare)
+26	letter	e	glossed	p284/p289 gloss + oxenstierna1633	p284 L06 erbodig (bare); p284 L12 de[lib]ererat; p284 L21 under; p289 L23 gunter; p289 L34 en (bare); p289 L37 sonner; p289 L38 handen; p289 L40 segeren (bare)
+27	letter	l	glossed	p284/p289 gloss + oxenstierna1633	p284 L05 allesam; p289 L09 slagit; p289 L12 wil; p289 L24 blef (bare)
+28	letter	l	glossed	p284 gloss + oxenstierna1633	p284 L05 allesam
+29	letter	l	glossed	p284 gloss + oxenstierna1633	p284 L06 li[f]; p284 L12 de[lib]ererat; p284 L13 slutit
+30	letter	r	inferred	4x6 boustrophedon matrix + oxenstierna1633	col 5 down (r=30-32); oxenstierna1633 glossed Georg
+31	letter	r	glossed	p284/p289 gloss + oxenstierna1633	p284 L13 de[lib]ererat; p284 L21 under; p289 L14 tager (bare); p289 L16 sistera (bare); p289 L17 progresser; p289 L21 forena (bare); p289 L23 gunter; p289 L34 ratt (bare); p289 L37 for; p289 L40 segeren (bare)
+32	letter	r	glossed	p284/p289 gloss + oxenstierna1633	p284 L06 erbodig (bare); p284 L13 de[lib]ererat; p284 L21 ruden; p289 L15 orad; p289 L17 progresser; p289 L25 kricks (bare); p289 L34 forhopningh (bare); p289 L37 sonner
+33	letter	y	inferred	4x6 boustrophedon matrix + grubbe1632	col 5 down (y=33-35); grubbe1632 fyra
+34	letter	y	inferred	4x6 boustrophedon matrix	col 5 down (y=33-35); unused in fegraeus1632
+35	letter	y	inferred	4x6 boustrophedon matrix	col 5 down (y=33-35); unused in fegraeus1632
+36	letter	x	inferred	4x6 boustrophedon matrix	col 4 up (x=36-38); unused in fegraeus1632
+37	letter	x	inferred	4x6 boustrophedon matrix + grubbe1632	col 4 up (x=36-38); grubbe1632 sexton
+38	letter	x	inferred	4x6 boustrophedon matrix	col 4 up (x=36-38); unused in fegraeus1632
+39	letter	q	inferred	4x6 boustrophedon matrix	col 4 up (q=39-41); unused in fegraeus1632
+40	letter	q	inferred	4x6 boustrophedon matrix	col 4 up (q=39-41); unused in fegraeus1632
+41	letter	q	inferred	4x6 boustrophedon matrix	col 4 up (q=39-41); unused in fegraeus1632
+42	letter	k	bare_verified	p289 bare + 4x6 matrix	p289 L24 skickat (bare)
+43	letter	k	bare_verified	p289 bare + oxenstierna1633	p289 L25 kricks (bare); oxenstierna1633 Kniphusen
+44	letter	k	glossed	p289 gloss + delagardie1632	p289 L24 skickat (bare); p289 L42 meckta
+45	letter	d	glossed	p284/p289 gloss + oxenstierna1633	p284 L12 de[lib]ererat; p284 L13 des; p289 L15 orad; p289 L24 diit (bare); p289 L39 gudh (bare)
+46	letter	d	glossed	p284/p289 gloss + oxenstierna1633	p284 L21 under, ruden; p289 L18 disse
+47	letter	d	glossed	p284/p289 gloss + oxenstierna1633	p284 L06 erbodig (bare); p289 L15 sadant (bare); p289 L35 wesendes; p289 L38 handen
+48	letter	c	glossed	p289 gloss + 4x6 matrix	p289 L16 instinctu
+49	letter	c	bare_verified	p289 bare + oxenstierna1633	p289 L25 kricks (bare); oxenstierna1633 balance
+50	letter	c	glossed	p289 gloss + oxenstierna1633	p289 L24 skickat (bare); p289 L42 meckta
+51	letter	i	glossed	p284/p289 gloss + oxenstierna1633	p284 L13 slutit; p289 L10 sig; p289 L25 kricks (bare)
+52	letter	i	glossed	p289 gloss + oxenstierna1633	p289 L09 sig; p289 L16 instinctu; p289 L18 disse; p289 L21 stift; p289 L24 diit (bare)
+53	letter	i	glossed	p284/p289 gloss + oxenstierna1633	p284 L06 erbodig (bare), li[f]; p284 L22 swine[g] (bare); p289 L09 slagit; p289 L12 wil; p289 L14 sig (bare); p289 L16 instinctu, sistera (bare); p289 L24 diit, skickat (bare); p289 L34 forhopningh (bare); p289 L37 sine; p289 L40 iu (bare)
+54	letter	p	bare_verified	p289 bare + grubbe1632	p289 L34 forhopningh (bare); p284 L12 raw 18 54 16
+55	letter	p	inferred	4x6 boustrophedon matrix + grubbe1632	col 3 down (p=54-56); p284 L06 raw 14 55
+56	letter	p	glossed	p289 gloss + oxenstierna1633	p289 L17 progresser
+57	letter	w	bare_verified	p284 bare + oxenstierna1633	p284 L06 waga (bare)
+58	letter	w	glossed	p289 gloss + 4x6 matrix	p289 L35 wesendes
+59	letter	w	glossed	p284/p289 gloss + 4x6 matrix	p284 L22 swine[g] (bare); p289 L12 wil
+60	letter	u	glossed	p284 gloss + 4x6 matrix	p284 L13 slutit; p284 L21 ruden
+61	letter	u	glossed	p289 gloss + 4x6 matrix	p289 L15 suasu; p289 L16 instinctu
+62	letter	u	glossed	p284/p289 gloss + 4x6 matrix	p284 L21 under; p289 L15 suasu; p289 L23 gunter; p289 L25 enhusen; p289 L39 gudh (bare); p289 L40 iu (bare)
+63	letter	o	glossed	p289 gloss + 4x6 matrix	p289 L21 forena (bare); p289 L34 forhopningh (bare); p289 L37 for
+64	letter	o	glossed	p284/p289 gloss + 4x6 matrix	p284 L06 erbodig (bare); p289 L37 sonner
+65	letter	o	glossed	p289 gloss + 4x6 matrix	p289 L15 orad; p289 L17 progresser; p289 L34 forhopningh (bare)
+66	letter	h	glossed	p284/p289 gloss + delagardie1632	p284 L05 han; p289 L34 forhopningh (bare); p289 L37 handen
+67	letter	h	glossed	p289 gloss + 4x6 matrix	p289 L25 enhusen; p289 L35 forhopningh (bare)
+68	letter	h	bare_verified	p289 bare + 4x6 matrix	p289 L39 gudh (bare)
+69	letter	b	bare_verified	p289 bare + 4x6 matrix	p289 L24 blef (bare)
+70	letter	b	bare_verified	p284 bare + 4x6 matrix	p284 L06 erbodig (bare)
+71	letter	b	inferred	4x6 boustrophedon matrix	col 2 up (b=69-71); unused in fegraeus1632
+72	letter	a	glossed	p284/p289 gloss + oxenstierna1633	p284 L06 waga (bare); p284 L13 tat; p289 L09 slagit; p289 L14 tager (bare); p289 L15 orad; p289 L16 sistera (bare); p289 L22 stifta; p289 L24 skickat (bare); p289 L34 fast (bare)
+73	letter	a	glossed	p284/p289 gloss + delagardie1632	p284 L05 han, allesam; p284 L06 waga (bare); p289 L15 sadant (bare), suasu; p289 L21 forena (bare); p289 L34 ratt (bare); p289 L37 handen; p289 L43 meckta
+74	letter	a	glossed	p284/p289 gloss + 4x6 matrix	p284 L05 allesam; p284 L13 de[lib]ererat; p289 L15 sadant (bare)
+75	letter	g	bare_verified	p284/p289 bare + 4x6 matrix	p284 L06 erbodig (bare); p289 L14 tager (bare); p289 L40 segeren (bare)
+76	letter	g	glossed	p289 gloss + 4x6 matrix	p289 L09 sig; p289 L10 sig; p289 L14 sig (bare)
+77	letter	g	glossed	p284/p289 gloss + delagardie1632	p284 L06 waga (bare); p289 L09 slagit; p289 L17 progresser; p289 L23 gunter; p289 L35 forhopningh (bare); p289 L39 gudh (bare)
+78	letter	n	glossed	p284/p289 gloss + 4x6 matrix	p284 L21 under; p289 L34 forhopningh (bare); p289 L37 sonner; p289 L38 handen
+79	letter	n	glossed	p284/p289 gloss + 4x6 matrix	p284 L21 ruden; p289 L15 sadant (bare); p289 L16 instinctu; p289 L21 forena (bare); p289 L23 gunter; p289 L25 enhusen; p289 L34 forhopningh (bare); p289 L35 wesendes; p289 L37 sine; p289 L38 handen
+80	letter	n	glossed	p284/p289 gloss + oxenstierna1633	p284 L05 han; p284 L22 swine[g] (bare); p289 L16 instinctu; p289 L25 enhusen; p289 L34 en (bare); p289 L37 sonner; p289 L40 segeren (bare)
+81	letter	t	glossed	p284/p289 gloss + oxenstierna1633	p284 L13 slutit, tat; p289 L14 tager (bare); p289 L21 stift; p289 L23 gunter; p289 L43 meckta
+82	letter	t	glossed	p284/p289 gloss + oxenstierna1633	p284 L13 de[lib]ererat, tat; p289 L16 instinctu; p289 L21 stift; p289 L34 ratt (bare)
+83	letter	t	glossed	p284/p289 gloss + delagardie1632	p284 L13 slutit; p289 L09 slagit; p289 L15 sadant (bare); p289 L16 instinctu, sistera (bare); p289 L24 diit, skickat (bare); p289 L34 ratt, fast (bare)
+86	null	NULL	glossed	oxenstierna1633 + delagardie1632	p284 L12 (84-99 null block)
+87	null	NULL	glossed	oxenstierna1633 + p289 L17	p289 L17 after progresser before 971 behindern (84-99 null block)
+96	null	NULL	glossed	oxenstierna1633 + p289 L25	p289 L25 between 1825 Hertzog and kricks (84-99 null block)
+rr	function	und	glossed	p284/p289 gloss + oxenstierna1633	Sw. och / Ger. und / Lat. et (11x across p284 & p289)
+aa	function	mit	glossed	p284/p289 gloss + oxenstierna1633	Sw. medh / Ger. mit (p284 L11; p289 L19, L20, L39)
+ll	function	nicht	glossed	p289 gloss + delagardie1632	Sw. intet / Ger. nicht (p289 L12, L22, L33, L39, L40)
+mm	function	sie/die	glossed	p284/p289 gloss + oxenstierna1633	Sw. de / Ger. sie, die (p284 L05, L22; p289 L22, L39, L40 x2)
+nn	function	daß/von	glossed	p289 L14 gloss	p289 L14 919 nn glossed daß die; p289 L10 nn 3168; p284 L22
+n	function	an	glossed	p289 L19 gloss	p289 L19 3735 n komen glossed Wallenstein an; p284 L04 1727 n 3168
+dg	function	zu	glossed	delagardie1632 + grubbe1632	Sw. till / Ger. zu (p289 L14 after ll; p289 L26 after 1995 905)
+t	function	in	glossed	p284 L11 gloss + oxenstierna1633	Sw. i / Ger. in (p284 L11 t 998 = in dieser)
+Q	function	die/des	glossed	p284/p289 gloss	p284 L11 die Reichsräth, L21 des Zolls; p289 L13 die wohl affectionirt, L43 die gemeine underthanen
+O	function	Chursaxen	glossed	p289 gloss	p289 L09 Chur Saxen, L21 Saxen, L28 den Saxen
+OO	function	Regis Daniae	glossed	p289 L16 gloss	p289 L16 instinctu OO glossed Regis Daniae
+W	function	man	glossed	p289 L11-L12 gloss	p289 L11 W M = man allhier; L12 W 59.53.27 = Man wolle
+M	function	allhier	glossed	p289 L11 gloss	p289 L11 W M = man allhier
+C	function	er	glossed	p289 L22 gloss + oxenstierna1633	Sw. han / Ger. er (p289 L20, L22 soll C 969 ll = er daß nicht)
+p	function	er	glossed	p289 L19 gloss	p289 L19 aa p 2106 218 = Er mit demselben allzeit; L21 O rr p
+H	function	sein	glossed	p289 L13 gloss	tall looped sign after 184 glossed sein (die wohl affectionirt sein)
+159	nomenclator	accomodirt	glossed	p289 L10 gloss	p289 L10 rr 159 sig 2066
+183	nomenclator	affection	glossed	p284 L07 gloss	p284 L07 1726 183 = grosse affection
+184	nomenclator	affectionirt	glossed	p289 L13, L43 gloss	p289 L13 wohl affectionirt; L43 meckta affectionirt
+199	nomenclator	alle	glossed	oxenstierna1633 R4338 gloss	p289 L23 bare 199 (Sw. alla / Ger. alle, attested in oxenstierna1633)
+218	nomenclator	allzeit	glossed	p289 L19 gloss	p289 L19 aa p 2106 218 = Er mit demselben allzeit
+579	nomenclator	Bisthum	glossed	p289 L36 gloss	p289 L36 die Bisthum (right after 572 Biskopen in oxenstierna1633)
+589	nomenclator	Blut	glossed	p284 L07 gloss	p284 L07 rr 589 = und Blut
+683	nomenclator	correspondenz	glossed	p289 L20 gloss	p289 L20 1745 1420 rr 683 = gute freundschafft & correspondenz
+795	nomenclator	Conditiones	glossed	p289 L14, L26 gloss	p289 L14 Conditiones; L26 Conditio
+905	nomenclator	dazu	glossed	p289 L26 gloss	p289 L26 1995 905 = instrument dazu
+918	nomenclator	Teutschen	glossed	p289 L35 gloss	p289 L35 919 918 = dieselbe Teutschen (Deutschen)
+919	nomenclator	dieselbe	glossed	p289 L14, L35 gloss	p289 L14 919 nn = daß die; L35 919 918 = dieselbe Teutschen
+969	nomenclator	daß	glossed	p289 L22 gloss	p289 L22 soll C 969 ll = er daß nicht
+971	nomenclator	behindern	glossed	p289 L17 gloss	p289 L17 progresser 87 971 = progress behindern (D-range, e.g. detinere/disturbare)
+998	nomenclator	dieser/dem	glossed	p284 L11, p289 L39 gloss	p284 L11 t 998 = in dieser; p289 L39 aa 998 2126 = mit dem Krieg
+1418	nomenclator	Freund	glossed	p284 L04 gloss	p284 L04 1745 1418 = guter Freund
+1420	nomenclator	freundschafft	glossed	p284/p289 gloss + delagardie1632	p284 L07; p289 L20, L22 (bare); delagardie1632 wänskap
+1432	nomenclator	Correspondirt	glossed	p289 L20 gloss	p289 L20 glossed Correspondirt
+1523	nomenclator	wohl	glossed	p289 L13 gloss	p289 L13 Q 1523 184 = die wohl affectionirt (F/G-range, e.g. gut/geneigt)
+1561	nomenclator	gemeine	glossed	p289 L43 gloss	p289 L43 Q 1561 3636 = die gemeine underthanen
+1726	nomenclator	grosse	glossed	p284 L07 gloss	p284 L07 1726 183 = grosse affection
+1727	nomenclator	Großfürst	glossed	p284 L04 gloss	p284 L04 1727 = Großfürst (Tsar of Muscovy)
+1745	nomenclator	gute	glossed	p284/p289 gloss + oxenstierna1633	p284 L04 guter, L07 gute; p289 L20 gute; oxenstierna1633 gott
+1753	nomenclator	haben	glossed	p289 L39 gloss	p289 L39 1753 mm aa 998 2126 ll = haben sie mit dem Krieg nicht
+1796	nomenclator	heimlich	glossed	p289 L18 gloss + alphabetical H-range	p289 L18 5315 1796 glossed Feindlich; H-range between 1753 haben & 1825 Hertzog
+1825	nomenclator	Hertzog	glossed	p289 L25 gloss + oxenstierna1633	p289 L25 1825 = Hertzog; oxenstierna1633 Hertig
+1917	nomenclator	Holstein	glossed	p289 L25 gloss + oxenstierna1633	p289 L25 right edge 191[7] glossed Holstein; oxenstierna1633 1917 = Holsten
+1995	nomenclator	instrument	glossed	p289 L26 gloss	p289 L26 ein bequäm 1995 = instrument
+2066	nomenclator	Keiser	glossed	p289 L10 gloss	p289 L10 bare 2066 (glossed mitt dem Keiser on preceding phrase)
+2066_half	nomenclator	dem/der Keiser	glossed	p289 L20, L37 gloss	written 2066 1/2: L20 und mit dem Keiser; L37 Wann der Keiser
+2102	nomenclator	König	glossed	p284 L11, p289 L33 gloss	King of Denmark (Christian IV): p284 L11 mit dem König; p289 L33 der König nicht
+2106	nomenclator	König in Dänemark	glossed	p289 L19 gloss + delagardie1632	p289 L19 glossed demselben (referring to King of Denmark); delagardie1632 2106 = Konungen i Danmark
+2126	nomenclator	Krieg	glossed	p289 L39 gloss	p289 L39 aa 998 2126 ll = mit dem Krieg nicht
+2395	nomenclator	minirte	glossed	p289 L19 gloss	p289 L18-19 Contra-2395 = Contraminirte
+2591_half	nomenclator	oder	glossed	p289 L21 gloss + oxenstierna1633	written 2591 1/2 (right before 2595 ohne/uthan in oxenstierna1633)
+2780	nomenclator	Könich	glossed	p289 L22 gloss	p289 L22 zwischen 3168 2780 glossed ihr Mt. Könich (P-range after 2749 port de Mer: likely Polen/Poln. König)
+2935	nomenclator	Reichsräth	glossed	p284 L11 gloss	p284 L11 Q 2935 = die Reichsräth
+3168	nomenclator	Ihrer K. Mt.	glossed	p284/p289 gloss	King Gustav II Adolf of Sweden (10x across p284 & p289)
+3449	nomenclator	über	glossed	p289 L37 gloss	p289 L37-38 3449 + handen = überhand
+3636	nomenclator	underthanen	glossed	p289 L43 gloss	p289 L43 Q 1561 3636 = die gemeine underthanen
+3735	nomenclator	Wallenstein	glossed	p289 L19, L26 gloss	p289 L19 Wallenstein an; L26 Conditio & Wallenstein
+3906	nomenclator	Zolls	glossed	p284 L21 gloss	p284 L21 Q 3906 = des Zolls
+5315	nomenclator	Feindlich	glossed	p289 L18 gloss	written 5315 (probable scribal slip for 1315 in F-range before 1418 Freund)
