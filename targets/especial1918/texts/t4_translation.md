@@ -1,0 +1,3 @@
+# September 1918 (probably the 8th), XI/481.5/184, PDF pp. 62 and 63
+
+I have the honor to pass on to you a message that the Headquarters of Operations of the South sends to this Headquarters through the Chief of Staff's office: "No. V.167. By order of the General in Chief and by express decision of the President of the Republic, please remain, and order all the chiefs in command of forces belonging to the division under your command to remain, at the head of your forces, without leaving them for a moment until the [20th] of this month." This order has not yet been communicated to the brigade commanders. Respectfully.
