@@ -1148,3 +1148,11 @@ repository.
 (crossbow archer, about 1469-75, Salzburg by its calendar only); a table of nine regions against five clues, in which no region
 is shown to fit both the human archer and the notched castle; the Twins, Crab and Pisces checks (no clue passed); castle counts for
 the Low Countries (0 of 10) and England (0 of 8); and the published quire figures of Busonero 2022.
+
+**Origin map, third update (25 Dec 2026).** The tour now has 23 steps. Corrected: the archer's contrast with Italy (1 of 29) came
+mostly from star treatises. Like for like, in eggyk's table, he is fully human in 27 of 38 German-side works and 1 of 77 French ones;
+in seven newly found north Italian works outside star treatises he is human in 2, so Italy is undecided. The clothed Twins are in 7 of 49
+German, 0 of 83 French, 0 of 20 Italian and 1 of 7 English works. The month-name writer's mark moved to Metz (French spellings of Picardy,
+Hainaut and Metz). Added: Penn LJS 473 (probably Venice, 1464-65, archer on foot with an ordinary bow); the combined ranking, which is
+not stable; the ink comparison (f. 17r line not separable from the main text's ink, f. 71r month name different, the rest undecided); and
+the search for a second book in the script (433 books, 102,718 pages, none found by 25 Dec). Place still not established.
