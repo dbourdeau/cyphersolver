@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Louis XIV to Prince James Sobieski, Versailles, 27 February 1698: a letter in box signs</title>
+<meta name="description" content="A letter that lay unread in Dresden: Louis XIV assures the son of the late King of Poland of his affection. 66 of 69 cipher words come from the key.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">□• ┘‡ └= ⊔• ┌+ ⊏⊖ ┐7 ⊐: ┘* ┐c ┌: ⊓ ┌⊙ ┌: ⊓: ⊓+ ⊓• ⊔–<br>laffection que iay pour vous sur ce</div>
+  <p class="kicker">Versailles &rarr; Prince James of Poland &middot; box signs for letters and syllables &middot; 27 February 1698 &middot; key from the clear words of the letter</p>
+  <h1>Louis XIV to Prince James Sobieski, Versailles, 27 February 1698</h1>
+  <p class="sub">It lay among other people&rsquo;s papers in Dresden, half in clear French and half in little boxes. With the boxes deciphered, it is a gracious letter from Louis XIV to a Polish prince.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; complete (66 of 69 cipher words, 95.7%)</span></p>
+<dl>
+  <dt>The letter</dt><dd>A copy in cipher of a letter signed <i>Louis</i>, addressed &ldquo;A mon cousin le prince Jacques de Pologne&rdquo;. The prince is taken to be James (Jakub Ludwik) Sobieski, son of King John III.</dd>
+  <dt>Where</dt><dd>S&auml;chsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat, Loc. 08572/11, Teil 2, an unnumbered sheet after fol. 1071 (<a href="https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=fe662e72-6774-4d7c-bb36-be0f5694cae4#digitalisat" rel="noopener">scans</a>, frames 1198 to 1200).</dd>
+  <dt>The cipher</dt><dd>Nine frames, like the cells of a noughts-and-crosses grid, with marks in them. 161 signs, 82 of them different; 80 have a value.</dd>
+  <dt>How it was deciphered</dt><dd>From the clear French sentences round the cipher, the date and the signature.</dd>
+  <dt>What it says</dt><dd>The King is persuaded of the prince&rsquo;s good feelings &ldquo;in the past conjuncture&rdquo;, expects proofs of them, and promises his affection.</dd>
+  <dt>Still open</dt><dd>The name of a count, <i>S[..]</i>. One missing letter, and one sign with two values.</dd>
+  <dt>Credit</dt><dd>Andrew Sabo, with Claude: key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/4191" rel="noopener">issue #4191</a>, CC BY 4.0). Jakub Fr&#261;ckiewicz, with Claude: transcription (<a href="https://github.com/dbourdeau/cyphersolver/pull/3114" rel="noopener">PR #3114</a>).</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What the letter says</h2>
+<figure class="creveal" data-src="reveal/beichlingen1698.json"></figure>
+<p>The words in italics are in cipher on the sheet. The others are in clear.</p>
+<blockquote><p><i>My cousin</i>, I have received <i>by the Count of S[..]</i> the letter that you wrote to me on the 22nd of last month, and what he told me on your behalf was fully in keeping with the assurances you give me in that letter of your feelings in what concerns me. <i>I am persuaded</i> that you would have wished, as you write to me, to be able to make them known to me <i>in the past conjuncture</i>; and as I believe that you truly desire <i>to</i> give <i>me marks of them on the occasions for it that will arise from now on, you must not</i> doubt either that <i>I shall make known</i> with pleasure <i>the affection I have for you. Upon which I pray God to have you, my cousin, in his holy and worthy keeping. Written at Versailles, the</i> 27th of <i>February</i> 1698.</p><p><i>Louis</i></p></blockquote>
+<p>That the writer is Louis XIV follows from the name, Versailles, &ldquo;mon cousin&rdquo; and the closing formula. The sheet is a cipher copy, so the handwriting proves nothing.</p>
+<p>Andrew Sabo takes the &ldquo;past conjuncture&rdquo; to be the Polish election of 1697. The letter does not say so. Why <i>Louis</i> stands twice, and how the sheet came into the papers in Dresden, is not known.</p>
+
+<h2 id="key"><span class="num">02</span> The key: nine boxes</h2>
+<p>The nine frames hold the alphabet in order. The mark in a frame then picks one letter, syllable or short word that begins with a letter of that cell.</p>
+<table>
+<tbody>
+<tr><td>&#9496; A B</td><td>&#8852; C D</td><td>&#9492; E F</td></tr>
+<tr><td>&#8848; G H I J</td><td>&#9633; L M</td><td>&#8847; N O</td></tr>
+<tr><td>&#9488; P Q</td><td>&#8851; R S</td><td>&#9484; T U V (X Y Z)</td></tr>
+</tbody>
+</table>
+<p>So &#8851; with two dots is <i>s</i>, with a cross <i>su</i>, and with two strokes <i>ron</i>.</p>
+<p>In the days before, seven runs of a solver had given nothing. They looked for one letter behind each sign, and most signs stand for syllables. The way in was the clear text: &ldquo;J&rsquo;ay receu&rdquo; asks for <i>par le</i>, the month between 27 and 1698 is <i>fe-v-ri-er</i>, and the last word is <i>lo-u-i-s</i>.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The names of the frames were written down before anybody could decipher the letter. All 80 values fall in the right cell. With the values shuffled 10,000 times, 22 do at best.</li>
+<li>66 of 69 cipher words come letter by letter from the key.</li>
+<li>47 signs occur only once. Each rests on its word and on the cell of its frame.</li>
+<li>Two AI passes copied the signs and agree on all 161 frames and on 146 of the 161 marks; the other 15 were compared with the scans, and six were corrected. An AI reviewer compared six lines or parts of lines again with the scans and found no difference. No person has checked the signs or the reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is still open</h2>
+<ul>
+<li>The Count of <i>S[..]</i>: his two signs occur nowhere else. If the French foreign ministry kept the draft (Correspondance politique, Pologne, 1698), it would give the name. That was not checked.</li>
+<li><i>vou</i> for <i>vous</i>: the last sign is not on the sheet.</li>
+<li>One sign gives <i>ce</i> in &ldquo;sur ce&rdquo; and <i>co</i> in <i>cousin</i>. It has two values, or the writer slipped.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>S&auml;chsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat (Geheimes Archiv), Loc. 08572/11, Teil 2, packet <i>Chiffern</i>. The scans are linked, not reproduced.</li>
+<li>Andrew Sabo, with Claude, <a href="https://github.com/dbourdeau/cyphersolver/issues/4191" rel="noopener">issue #4191</a>, CC BY 4.0; Jakub Fr&#261;ckiewicz, <a href="https://github.com/dbourdeau/cyphersolver/pull/3114" rel="noopener">PR #3114</a>.</li>
+<li>Web searches in French, German and Polish found no printed text of the letter (contributor).</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/beichlingen1698">targets/beichlingen1698</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

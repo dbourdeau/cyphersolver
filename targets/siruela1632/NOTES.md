@@ -31,6 +31,7 @@ Carlos Ortega (coforfe), with Claude Code, set aside the last 24 lines of f. 68v
 - The reading has the letters of the key output and nothing else outside the brackets.
 - On the 24 lines set aside, the repository's Spanish model gives -2.40 per letter; the best of 500 shuffled tables gives -4.91.
 - Two names in later letters of the volume ([signs](names_transcription.txt)): *Juan sturani* (f. 72r; the note of the time in the margin has "[...]n esturani") and *torquato* with a struck-out surname (f. 67r). The margin notes are the contributor's report.
+- `docs/_validate.py` on all lines ([pairs](validation.tsv)): -2.10 per letter, verdict pass. The solver, started from random tables, reached the same score to two decimals; on shuffled signs its best was -3.33.
 - The signs were not compared with the scan. No person has checked the signs or the reading.
 
 ## Prior work

@@ -34,12 +34,12 @@ The review of 26 December 2026 (an AI agent) ran the key: 44 of the 48 words of 
 
 ## Transcription doubts
 
-- 4 February, "send [a] ring": the article has "iafp e vsfk" (*send a ring*). In the contributor's crops line 1 ends "iafp", line 2 begins "vsfk", and no "e" is seen; an "e" lost at the line end is not ruled out. It changes no other word.
-- *thousand*: g is read where the key needs q (Htgziefp: the key gives thkusand).
-- *your* before *birthday*: f is read where the key needs v.
-- 12 February, *of*: read "qu", the key needs "qn"; n and u can hardly be told apart in the scan.
-- 16 February, *sell*: read "ieww", the key needs "iaww". SAIL ("iesw") is also one letter away and is not excluded until a sharper copy is seen.
-- 16 February: the capital of *Going* and *Good* looks more like R than K. It is taken as K, the only letter that gives words, and is counted as read.
+- *a* in "send a ring" (4 February) - read: [a], not in the cipher; checked: image (contributor), decode, transcription (article); the article has "iafp e vsfk" (*send a ring*). In the contributor's crops line 1 ends "iafp", line 2 begins "vsfk", and no "e" is seen; an "e" lost at the line end is not ruled out. It changes no other word.
+- fourth letter of *thousand* (4 February) - read: g; checked: image (contributor), decode; g is read where the key needs q (Htgziefp: the key gives thkusand).
+- last letter of *your* before *birthday* (4 February) - read: f; checked: image (contributor), decode; f is read where the key needs v.
+- *of* (12 February) - read: "qu"; checked: image (contributor), decode; the key needs "qn"; n and u can hardly be told apart in the scan.
+- *sell* (16 February) - read: "ieww"; checked: image (contributor), decode; the key needs "iaww". SAIL ("iesw") is also one letter away and is not excluded until a sharper copy is seen.
+- the capital of *Going* and *Good* (16 February) - read: K; checked: image (contributor), decode; it looks more like R than K. It is taken as K, the only letter that gives words, and is counted as read.
 
 ## Remaining gaps
 

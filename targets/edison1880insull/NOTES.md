@@ -30,7 +30,7 @@ None found: the Edison Papers describe it only as a "coded cable"; web search of
 
 ## Transcription doubts
 
-- *in* for *is* (last line) - read: in; checked: image (contributor), context.
+- *in* for *is* (last line) - read: in; checked: image (contributor), decode; a word in clear, and the sentence around it needs *is*.
 
 ## Remaining gaps
 

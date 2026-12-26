@@ -95,9 +95,13 @@ No configuration is significant. The highest, German `MARKS_MERGED` (p = 0.077),
 
 ## Transcription doubts
 
+- `TR_F` (L01) and `TR_eqtick` (L07) - read: *par*, *per*; checked: image, decode, transcription (blind second reading); two signs, not one mark turned
+- `U_dash` (L16, F01) - read: *ce*, *co*; checked: image, decode, transcription; the same plain bar both times
+- the other flagged marks (list below) - read: as in key.tsv; checked: image (two AI readings), decode; each gives its word, `SQ_topBar` and `TL_iii` have no value
+
 The second transcription (Claude, run by Jakub Frąckiewicz, 23 Dec 2026) compared every line again with the archive images after the review of PR #3114. Changes: `BAR` in `L13` removed (the dash of the large closing square showing through); `V04` added; frame 1200 read turned counter-clockwise; frames corrected in `L02`, `L06`, `L09`, `L11`, `L12`, `L14`, `L15` and `V02`.
 
-**Blind second reading (23 Dec 2026).** A separate Claude run was given only frames 1198–1200 and the list of marks, not this transcription. It read the same 161 glyphs in the same order, with the same frame in all 161 and the same mark name in 146. The 15 differences were compared with the scans: six were errors here and are corrected (`TL_bigdot` in `L07`, `BL_bigdot` in `L10`, `L17` and `V01`, `BR_bigdot` in `V02`, `TL_cdot` in `L15`); the other nine are different names for the same shape or marks already flagged as doubtful. An oval `bigdot` and a drop or caret `dot` are both clearly drawn, but whether they mean different things is unknown. Both readings are by AI and may share errors.
+Blind second reading (23 Dec 2026): a separate Claude run was given only frames 1198–1200 and the list of marks, not this transcription. It read the same 161 glyphs in the same order, with the same frame in all 161 and the same mark name in 146. The 15 differences were compared with the scans: six were errors here and are corrected (`TL_bigdot` in `L07`, `BL_bigdot` in `L10`, `L17` and `V01`, `BR_bigdot` in `V02`, `TL_cdot` in `L15`); the other nine are different names for the same shape or marks already flagged as doubtful. An oval `bigdot` and a drop or caret `dot` are both clearly drawn, but whether they mean different things is unknown. Both readings are by AI and may share errors.
 
 1. **Marks flagged `?`** occur once or are crowded: `L01` `TR_F` and `L07` `TR_eqtick` may be one mark turned; `L02` `U_mars`, `SQ_topBar`; `L09` `TL_rail` and `L15` `BR_rail` have the same ladder in different frames; `L10` and `L14` `TR_crossL`; `L11` `U_hook`, and `SQ_3` at the paper edge; `L12` `TR_hatch`, `TL_cross`; `V02` `TL_curl`; `F01` `BR_dd` (two slanted drops) and `PI_angle`.
 2. **`L11` `U_c`** has a dot under the frame, a diacritic or a blot.

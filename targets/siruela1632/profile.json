@@ -121,9 +121,10 @@
    ],
    "what": "Maintainers' review: the key gives the contributor's output on all 52 lines; repository model es-golden-age-nospace: -2.40 per letter on the 24 lines, best of 500 shuffled tables -4.91.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1151 tokens, 28 types, es-golden-age-nospace order 4: reading -2.102 per letter; random keys -5.83 (z 6.6); key annealed onto shuffled ciphertext best -3.325 (mean -3.36, z 34.1); annealer on the real text -2.1. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-26", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 1151, "types": 28, "tokens_per_type": 41.11, "score": -2.102, "nulls": {"random keys": {"n": 200, "mean": -5.83, "sd": 0.566, "max": -4.279, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.36, "sd": 0.037, "max": -3.325, "z": 34.1, "p": 0.1429}}, "power": -2.1, "verdict": "pass", "notes": "claimed per-occurrence score -2.102; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.1"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -137,10 +138,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "253 of 280 cipher words; words with letters hidden in the fold or missing are holes.",
-  "verification": [
-   "matched control",
-   "historical consistency"
-  ],
+  "verification": ["matched control", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
@@ -194,7 +192,7 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository. Contributor's repository: https://github.com/coforfe/carta-laxenburg-1632",
+  "notes": "One image: docs/siruela1632_f69r.jpg (one line of f. 69r), the contributor's crop, CC BY 4.0. Contributor's repository: https://github.com/coforfe/carta-laxenburg-1632",
   "key_evidence": "The table made from 28 lines was tried once on the 24 lines set aside: 99.4% of the signs had a value and the text is Spanish. It also gives the names Juan Sturani on f. 72r and Torquato on f. 67r, where a note of the time in the margin has '[...]n esturani' and a consul of that city."
  }
 }

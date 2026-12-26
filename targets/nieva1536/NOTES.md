@@ -30,6 +30,7 @@ Carlos Ortega (coforfe), with Claude Code, set lines 12-16 aside, made the table
 - The review applied the key to all 16 lines: 773 signs, 21 shapes, the same output as the contributor's.
 - The reading has the letters of the key output and nothing else outside the brackets.
 - On lines 12-16 the repository's Spanish model gives -2.41 per letter; the best of 500 shuffled tables gives -4.44.
+- `docs/_validate.py` on all lines ([pairs](validation.tsv)): -2.16 per letter, verdict pass. The solver, started from random tables, reached the same score to two decimals; on shuffled signs its best was -3.74.
 - The signs were not compared with the scan. No person has checked the signs or the reading.
 
 ## Prior work

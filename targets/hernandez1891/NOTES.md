@@ -33,8 +33,8 @@ None found. The key of [reyes1890](../reyes1890/NOTES.md) had been tried on this
 
 ## Transcription doubts
 
-- 85 (u): a stroke of the line above runs into the 5; one of the contributor's copies had 83. The review reads 85. The name in clear settles the word.
-- 27 (l) is faint; the review reads 27, as the contributor does.
+- 85 (u) - read: 85; checked: image, decode; a stroke of the line above runs into the 5, and one of the contributor's copies had 83. The review reads 85. The name in clear settles the word.
+- 27 (l) - read: 27; checked: image, decode; it is faint; the review reads 27, as the contributor does.
 
 ## Remaining gaps
 

@@ -121,9 +121,10 @@
    ],
    "what": "Maintainers' review: the key gives the contributor's output on all 16 lines; repository model es-golden-age-nospace: -2.41 per letter on lines 12-16, best of 500 shuffled tables -4.44.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 755 tokens, 22 types, es-golden-age-nospace order 4: reading -2.157 per letter; random keys -6.199 (z 6.6); key annealed onto shuffled ciphertext best -3.739 (mean -3.809, z 24.8); annealer on the real text -2.157. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-26", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 755, "types": 22, "tokens_per_type": 34.32, "score": -2.157, "nulls": {"random keys": {"n": 200, "mean": -6.199, "sd": 0.616, "max": -4.728, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.809, "sd": 0.067, "max": -3.739, "z": 24.8, "p": 0.1429}}, "power": -2.157, "verdict": "pass", "notes": "claimed per-occurrence score -2.157; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.157"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -138,10 +139,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "181 of 194 cipher words; words with a letter missing on the paper or a slip put right are holes.",
-  "verification": [
-   "matched control",
-   "historical consistency"
-  ],
+  "verification": ["matched control", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
@@ -190,7 +188,7 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository. Contributor's repository: https://github.com/coforfe/carta-nieva-1536",
+  "notes": "One image: docs/nieva1536_f36r.jpg (the first line of f. 36r), the contributor's crop, CC BY 4.0. Contributor's repository: https://github.com/coforfe/carta-nieva-1536",
   "key_evidence": "The table made from lines 1-11 was tried once on lines 12-16, set aside before: every sign had a value and the text is Spanish. The persons and events (Alba, Cobos, Granvelle, the French attack on Savoy) fit early 1536."
  }
 }

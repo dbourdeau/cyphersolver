@@ -39,9 +39,9 @@ Key 24 of volume 1 of P. D. Gabbrielli's keys, "an. 1486, Capponius Petrus" (Yal
 
 ## Transcription doubts
 
-- `9` / `q` - read: i or fa by the sense; checked: decode; one shape on the sheet
-- `xd` / `x` - read: d or ca by the sense; checked: decode; one shape on the sheet
-- `[?plain_5]`, `[?invT]`, `[?9_or_3_crease]`, `[?10_bare]` (doc. 10) - read: nothing; checked: decode; the contributor could not name them
+- `9` / `q` - read: i or fa by the sense; checked: image seen by the contributor only (ASF server did not answer us), decode; one shape on the sheet
+- `xd` / `x` - read: d or ca by the sense; checked: image seen by the contributor only (ASF server did not answer us), decode; one shape on the sheet
+- `[?plain_5]`, `[?invT]`, `[?9_or_3_crease]`, `[?10_bare]` (doc. 10) - read: nothing; checked: image seen by the contributor only (ASF server did not answer us), decode; the contributor could not name them
 
 ## Remaining gaps
 

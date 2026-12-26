@@ -37,6 +37,10 @@ The review of 26 December 2026 (an AI agent) compared all 32 signs with the page
 
 The edition of 1841 has no reading. The contributor found none in Katharine Metcalf Roof, *Colonel William Smith and Lady* (1929), p. 176, in volume 8 of the *Adams Family Correspondence* or on the web. The review found nothing in this project or in the HCPortal register.
 
+## Transcription doubts
+
+- none: clear print; all 32 signs compared with the page of 1841 (the scan text has "urn" where the page has "um")
+
 ## Remaining gaps
 
 None in the text.

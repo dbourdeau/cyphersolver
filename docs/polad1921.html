@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A telegram to &ldquo;Polad&rdquo;, Dublin, December 1921: intercepted by the I.R.A.</title>
+<meta name="description" content="&ldquo;Most damning evidence found on both.&rdquo; A cipher telegram from Limerick to Dublin, copied by I.R.A. intelligence in December 1921. 16 of 23 words are exact.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">MNORE IOGBS OTOUT ESOED OTHOE EMNDY<br>most damning evidence found on both</div>
+  <p class="kicker">Limerick &rarr; Dublin &middot; columnar transposition &middot; December 1921 &middot; key from the cipher alone, partial</p>
+  <h1>A telegram to &ldquo;Polad&rdquo;, Dublin, December 1921</h1>
+  <p class="sub">Somebody in Limerick reports &ldquo;most damning evidence&rdquo; to Dublin. The I.R.A. had a copy of the telegram, but no solution is in the file.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (16 of 23 cipher words)</span></p>
+<dl>
+  <dt>The telegram</dt><dd>&ldquo;To Polad O Dublin&rdquo;, signed &ldquo;Forker Limerick&rdquo;: 21 groups, 105 letters. It has no date of its own; the I.R.A. report that quotes it is of 6 December 1921.</dd>
+  <dt>Where</dt><dd>Military Archives, Dublin, Collins Papers, IE/MA/CP/5/2/1 (xciv), <a href="https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_01.pdf#page=94" rel="noopener">p. 94 of the PDF</a>, para. 6(b).</dd>
+  <dt>The cipher</dt><dd>The letters keep their values and only change places: a single columnar transposition with 16 columns.</dd>
+  <dt>How it was deciphered</dt><dd>A computer search over 2 to 30 columns gave readable English at 16 only. The keyword came out afterwards: IRISH PARLIAMENTS.</dd>
+  <dt>Still open</dt><dd>Six words have one wrong letter each in the typed copy. The last two letters, YE, are not explained. Only the telegram itself could settle them, and none is known.</dd>
+  <dt>Credit</dt><dd>Andrew Sabo, with Claude: transcription, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/issues/4302" rel="noopener">issue #4302</a>, CC BY 4.0). No earlier reading was found.</dd>
+</dl>
+</div>
+
+<h2 id="telegram"><span class="num">01</span> What the telegram says</h2>
+<blockquote><p>Most damning e[v]idence found on b[o]th, and sent yo[u] yeste[r]day. Har[r]ison&rsquo;s papers to be sent today. Hehir pro[v]ed Brigade I.O. [YE]</p></blockquote>
+<p>Square brackets mark the six letters that are wrong in the copy. In the cipher the full stops are written AAA, as in service telegrams. I.O. is taken as intelligence officer.</p>
+<p>Who &ldquo;both&rdquo;, Harrison and Hehir were, and which brigade is meant, is not known. &ldquo;Polad&rdquo; and &ldquo;Forker&rdquo; are not identified either. Andrew Sabo guesses that Polad was the office of the Police Adviser.</p>
+<p>The copy stands in a report of the 2nd Southern Division, I.R.A., stamped 9 December 1921. The same paragraph has a police message in <a href="aerial1921.html">another cipher</a>.</p>
+
+<h2 id="key"><span class="num">02</span> The key: IRISH PARLIAMENTS</h2>
+<p>Write the message in rows of 16 letters under the keyword. Then copy out the columns in the alphabetical order of the keyword&rsquo;s letters; equal letters go from left to right.</p>
+<pre translate="no">I  R  I  S  H  P  A  R  L  I  A  M  E  N  T  S
+5  12 6  14 4  11 1  13 8  7  2  9  3  10 16 15
+
+M  O  S  T  D  A  M  N  I  N  G  E  U  I  D  E
+N  C  E  F  O  U  N  D  O  N  B  D  T  H  A  N
+D  S  E  N  T  Y  O  N  Y  E  S  T  E  P  D  A
+Y  A  A  A  H  A  R  Q  I  S  O  N  S  P  A  P
+E  R  S  T  O  B  E  S  E  N  T  T  O  D  A  Y
+A  A  A  H  E  H  I  R  P  R  O  Y  E  D  B  R
+I  G  A  D  E  I  O  Y  E</pre>
+<p>The first column taken is the one under A: M, N, O, R, E, I, O. These are the first seven letters of the telegram.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The search knew nothing of the keyword. Among phrases of one to three words with 16 letters, only IRISH PARLIAMENTS has the order it found (contributor; we did not repeat these two searches).</li>
+<li>Seven words were looked for in the output: all seven are there. In 20,000 random orders of the columns there are at most two.</li>
+<li>The score of the search alone does not prove the reading: 20 shuffles of the message did as well or better, because six letters are wrong.</li>
+<li>An AI reviewer compared all 105 letters with the page: no difference. 99 of them are right. No person has checked the reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is still open</h2>
+<p>16 of 23 words come from the key alone. Six more (<i>evidence, both, you, yesterday, Harrisons, proved</i>) have one wrong letter in the typed copy, and the sense shows what it should be. YE at the end may be filling to make 21 full groups; that is a guess.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Military Archives (&Oacute;glaigh na h&Eacute;ireann), Dublin, Collins Papers, IE/MA/CP/5/2/1 (xciv): Headquarters, 2nd Southern Division, I.R.A., Intelligence, No. L 50. The page is linked, not reproduced.</li>
+<li>Andrew Sabo, with Claude, <a href="https://github.com/dbourdeau/cyphersolver/issues/4302" rel="noopener">issue #4302</a>, CC BY 4.0.</li>
+<li>Not checked: Mahon and Gillogly, <i>Decoding the IRA</i>; the witness statements of the Bureau of Military History.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/polad1921">targets/polad1921</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

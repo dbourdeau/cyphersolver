@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Count of Siruela to Cardinal Borja, June 1632: a cipher letter on the post to Constantinople</title>
+<meta name="description" content="A Frenchman is setting up a post from Ancona to Constantinople. In cipher the Count of Siruela tells Cardinal Borja how one of its dispatches could be seized. 253 of 280 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">a d y l r y g q + d&#x27; + 7 y + a c l<br>el otro dia llago a est</div>
+  <p class="kicker">Laxenburg &rarr; Rome &middot; one sign for a letter &middot; 4 June 1632 &middot; key from the text itself</p>
+  <h1>The Count of Siruela to Cardinal Borja, June 1632</h1>
+  <p class="sub">A Frenchman has come from Constantinople in 36 days and is hiring boats and couriers. Siruela sees a chance to take one of his dispatches, and asks the cardinal what to do.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only &middot; partial (253 of 280 cipher words, 90.4%)</span></p>
+<dl>
+  <dt>The letter</dt><dd>The Count of Siruela to Cardinal Gaspar de Borja in Rome. The beginning and the end are in clear; 52 lines are in cipher.</dd>
+  <dt>Where</dt><dd>Biblioteca Nacional de Espa&ntilde;a, Madrid, Mss/2364, ff. 68r&ndash;69r (<a href="https://bnedigital.bne.es/bd/es/viewer?id=4997f916-b1c7-4ba6-b28b-c87d7215a884&amp;page=79" rel="noopener">scan</a>, images 79 and 80).</dd>
+  <dt>The cipher</dt><dd>Each letter has one sign. A high mark changes four of them. 1,165 signs of 22 shapes.</dd>
+  <dt>How it was deciphered</dt><dd>From short words that come back often. The table was made on 28 lines and tried once on the other 24.</dd>
+  <dt>Still open</dt><dd>27 words. In about 22 of them, letters are hidden in the fold of the book. See <a href="#open-avenues">Open avenues</a>.</dd>
+  <dt>Credit</dt><dd>Carlos Ortega (coforfe), with Claude Code: transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/4251" rel="noopener">issue #4251</a>, CC BY 4.0). No earlier reading was found.</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What the letter says</h2>
+<figure data-credit="Biblioteca Nacional de Espa&ntilde;a, Mss/2364, f. 69r, CC BY 4.0; crop and red values by Carlos Ortega (coforfe), CC BY 4.0"><img src="siruela1632_f69r.jpg" width="1820" height="206" alt="One line of cipher signs with the value of each sign in red below it" loading="lazy"><figcaption>F. 69r, the last line of the cipher: &ldquo;el frances quanto pudiere&rdquo;, the Frenchman all he can. The red values were added by the contributor.</figcaption></figure>
+<figure class="creveal" data-src="reveal/siruela1632.json"></figure>
+<p>Siruela begins in clear. News has reached him that may matter to the King, and he does not want to miss the post. Then the cipher starts. A Ragusan in Ancona has written to his brother in Vienna, whom Siruela trusts:</p>
+<blockquote>
+<p>&ldquo;The other day there arrived in this port a Frenchman called Monsieur Seches, with a tartane in which he has come from Constantinople in 36 days. He is in quarantine in the lazaretto. From there he sent for me and another Ragusan gentleman, to tell us that he wants to send a boat to Ragusa soon with dispatches for the republic. Besides this, he wishes to keep two more here, paying them so much a year, to carry letters to Ragusa every 15 days; and to have 12 couriers found for him in Ragusa, to take those letters on to Constantinople. [&hellip;] he has sent from here many letters from his king to the Pope and to his ambassador in Rome.&rdquo;</p>
+<p>[&hellip;] if through this person I can keep informed of how and when these dispatches leave, it will not be difficult, by sea or by land, to seize one.</p>
+</blockquote>
+<p>Until the cardinal answers, Siruela will only tell his man to keep the talk going and to get out of the Frenchman all he can. The end, in clear, asks the cardinal to tell the Count of Monterrey if he thinks fit.</p>
+<p>The printed inventory places the letter in &ldquo;Luxemburgo&rdquo;. The paper has &ldquo;Laxemburg&rdquo;, which the contributor takes as Laxenburg near Vienna: the letter speaks of the field with the emperor, and the next one is dated Vienna, 23 July. The day was retouched; it looks like 4 but could be 9.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<table>
+<thead><tr><th>Sign</th><th>q</th><th>l</th><th>n</th><th>r</th></tr></thead>
+<tbody><tr><td>Without the mark</td><td>q</td><td>l</td><td>n</td><td>r</td></tr><tr><td>With a high mark</td><td>que</td><td>ll</td><td>&ntilde;</td><td>rr</td></tr></tbody>
+</table>
+<p>Words are nearly always kept apart. There are no code words and no signs without meaning. The values <i>x</i>, <i>z</i> and <i>rr</i> come from the sense.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The contributor set the last 24 lines of f. 68v aside, made the table from the rest and tried it once. Three signs had no value. One of three predictions failed: 67% of the words were recognised, and 75% was expected.</li>
+<li>Our review scored those 24 lines with a model of Spanish: &minus;2.40 per letter. The best of 500 shuffled tables reached &minus;4.91.</li>
+<li>Our solver started from random tables, on all the lines, and reached the same score as this key, &minus;2.10. On shuffled signs its best was &minus;3.33.</li>
+<li>The same key gives two names in other letters of the volume: <i>Juan sturani</i> (f. 72r) and <i>torquato</i> (f. 67r). By the contributor&rsquo;s report, a margin note of the time beside the first ends in &ldquo;esturani&rdquo;.</li>
+<li>An AI reviewer applied the key to all 52 lines and got the contributor&rsquo;s text. The signs were not compared with the scan again. No person has checked the signs or the reading.</li>
+</ul>
+<p>The brother in Vienna may be Matteo Sturani, a Ragusan recruited in 1624 for the Habsburg secret correspondence. That is the contributor&rsquo;s guess, not a finding.</p>
+
+<h2 id="open-avenues">Open avenues</h2>
+<p>Read in part: 253 of 280 cipher words.</p>
+<ul>
+<li>A photograph with the book opened wider would show the letters in the fold of f. 68v, in about 22 words.</li>
+<li>Five more words lack a letter or are missing: <i>llebe[n]</i>, <i>tu[r]quesca</i>, <i>emb[a]xador</i>, <i>[las]</i>, <i>combendr[a]</i>. The cardinal&rsquo;s copy in clear, if there is one, would give them all.</li>
+</ul>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Biblioteca Nacional de Espa&ntilde;a, Mss/2364, <i>Sucesos de los a&ntilde;os 1632 y 1633</i>, ff. 67r&ndash;72r.</li>
+<li>Carlos Ortega (coforfe), <a href="https://github.com/coforfe/carta-laxenburg-1632" rel="noopener">carta-laxenburg-1632</a>, December 2026.</li>
+<li>J. Szabados, <i>The Hungarian Historical Review</i> 12/2 (2023), on the Sturani brothers; cited by the contributor.</li>
+<li>Archives and printed editions were not searched for a copy in clear.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/siruela1632">targets/siruela1632</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

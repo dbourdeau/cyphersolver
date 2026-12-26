@@ -11,6 +11,6 @@ Sure = only the letters g and o, proved on p. 18, and the sign b for nought. Pro
 | 95 | d^s H^d | 3s 4d | probable | bond with a supersedeas |
 | 145 | s^d | 9d | probable | precept |
 | 158 | H^s | 4s | probable | two warrants |
-| many | o^s | 2s | sure | the usual mark beside a bond, also beside precepts |
-| many | g^s | 1s | sure | the usual mark beside a precept, also beside bonds |
+| many | o^s | 2s | sure | the commonest mark, beside bonds and precepts alike |
+| many | g^s | 1s | sure | beside bonds and precepts alike |
 | many | g^s L^d | 1s 6d | probable | precepts and bonds |

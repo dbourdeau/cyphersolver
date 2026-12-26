@@ -1,6 +1,6 @@
 # Ferdinand II to Garcilaso de la Vega, 31 August 1498: the passages in Garcilaso's cipher (catalogue no. 349)
 
-Status: in progress. The ten lines are read in part: 64 of 111 words (57.7%) stand on sure signs. The letter key was found by Andrew Sabo in December 2026 (issue #4217). The word signs are mostly proposals, and the head line is not read.
+Status: in progress. The ten lines are read in part: 63 of 111 words (56.8%) stand on sure signs. The letter key was found by Andrew Sabo in December 2026 (issue #4217). The word signs are mostly proposals, and the head line is not read.
 Key state: partial (letters recovered; two word signs sure, the others proposed or open).
 
 ## The target
@@ -35,7 +35,7 @@ Andrew Sabo (lessoteric), with Claude agents, issue #4217; texts CC BY 4.0, code
 - Our transcription of 26 October was made before anybody had a reading. Aligned with the new one, with one letter for each of our signs, 202 of 219 letter signs agree, and it gives "nuestro muy santo", "a lorenço suarez y a don iu", "y al racional y a clauer" by itself (review of 26 December).
 - The posted files have the stated SHA-256, and the script gives the stated counts (276 signs, 76 different, 225 letter signs). The review did not run the blind solver again.
 
-**The count.** 64 of 111 words stand on letter signs and the two sure word signs. The review comment said "about 68"; that count also took in *a^r* = que and *h^n* = nos, which are good but not sure.
+**The count.** 63 of 111 words stand on letter signs and the two sure word signs. The review comment said "about 68"; that count also took in *a^r* = que and *h^n* = nos, which are good but not sure. Corrected from 64 at the write-up (26 December): in line 7 the signs have one *y*, used in *ahy*, so the *y* before *mandamos* is supplied.
 
 **Weak places.** "ec[e]p[t]ado" rests on a sign used once. The signs *arar* and *erer* (read -emos, -remos) may be delimiters instead (Jason Yao, issue #2177); then the verbs in brackets fall.
 
@@ -121,16 +121,16 @@ Conclusion in October: the passages cannot be read ciphertext-only at this lengt
 
 ## Remaining gaps
 
-- Word signs of the ten lines, and words in holes (47 of 111 words) - blocker: workable; compare with RAH Salazar A-11 ff. 121r-122v, sign by sign, on the images
+- Word signs of the ten lines, and words in holes (48 of 111 words) - blocker: workable; compare with RAH Salazar A-11 ff. 121r-122v, sign by sign, on the images
 - Head line (H0, H0b; about 35 signs) - blocker: workable; the letter key has not been tried on it on the image
 
 ## Escalation
 
 - [x] siblings: DECODE R10172–R10179 (Sástago 193) are Escrivà letters; no other letter in this system on DECODE
-- [x] clear pages: the letter's clear endorsement and date only; the body is the Escrivà copy, already printed
+- [x] clear-pages: the letter's clear endorsement and date only; the body is the Escrivà copy, already printed
 - [x] known-keys: all of BRAH 9/15 (R9815–R9832, R9486), Escrivà 1 and 2, the Cifra general, RAH 9/7–9/8 records; none fits
 - [x] print: Parisi 2004, Galende 1994, Villanueva Morte 2025, Tomokiyo; McPheeters 1989 not seen
-- [x] key rebuild: ciphertext-only homophonic annealing with an in-domain model; failed (control below the bar)
+- [x] key-rebuild: October, ciphertext-only homophonic annealing with an in-domain model; failed (control below the bar); December, letter key by Andrew Sabo, 43 shapes
 - [ ] print/archive (next): AGS Patronato Real on PARES may hold Garcilaso's own Rome despatches of 1494-99 with their decipherments; the PARES search returned HTTP 429 (rate limit) on 26 Oct 2026, both scripted and in the browser, so it is untried. Search `catalogo/find?texto=Garcilaso de la Vega&anio1=1494&anio2=1500` first
 - [x] print (later, 26 Oct): BNE holds five Garcilaso letters (datos.bne.es XX1338429: to the Monarchs 8 Nov [1496], to Cisneros, to Ferdinand 25 Aug 1500, to Almazán [1493]), none described as ciphered. Usoz printed his clear letter to the Monarchs of April 1498 (San Sebastián 1842, IA `cartalosreyesdf00spaigoog`): Cesare Borgia's Neapolitan marriage, the Calahorra bishop's trial, the infanta María and the duke of Calabria. Topics only, no crib that aligns with the postscript signs
 - [ ] retry: the word signs against RAH Salazar A-11 ff. 121r-122v (Vázquez-Prada Baillet 2026), and the head line with the letter key

@@ -43,6 +43,10 @@ The review of 26 December 2026 (an AI agent):
 
 The other pages were not compared. No person has checked the marks.
 
+## Transcription doubts
+
+- none in the print: 20 marks on four pages compared with the scan, no difference; the other pages were not compared, and the true shape of the signs in the manuscript is not known
+
 ## Remaining gaps
 
 - D, E, H, L, P, U and S (80 marks) - blocker: no-key-material (a second line with a sum in letters and in figures would settle them; the edition has none)

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three secret love notices in The Standard, February 1870: a cipher Babbage copied</title>
+<meta name="description" content="Two lovers use a cipher in the personal column of a London paper to talk about a ring. Charles Babbage copied one notice. 44 of 49 cipher words come from the key.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">E. Tql gsfp qu cqz pevwsfk hq iafp e vsfk. Tqkwep.<br>How kind of you darling to send a ring.</div>
+  <p class="kicker">London &middot; simple substitution &middot; 4, 12 and 16 February 1870 &middot; key from the text itself</p>
+  <h1>Three secret love notices in The Standard, February 1870</h1>
+  <p class="sub">Around Valentine&rsquo;s day 1870, two people discuss a ring in the personal column of a London newspaper. Charles Babbage, the computer pioneer, copied one of their notices.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete (44 of 49 cipher words by the key alone)</span></p>
+<dl>
+  <dt>The notices</dt><dd>Three small advertisements headed &ldquo;E.&rdquo;; two of them end &ldquo;V.&rdquo;. Who the two people were is not known.</dd>
+  <dt>Where</dt><dd><i>The Standard</i>, London, p. 1, col. 2: 4, 12 and 16 February 1870. Babbage&rsquo;s copy of the second is British Library, Add MS 37205 f. 227.</dd>
+  <dt>The cipher</dt><dd>One letter for another. The alphabet works both ways: if <i>a</i> is written <i>e</i>, then <i>e</i> is written <i>a</i>.</dd>
+  <dt>How it was deciphered</dt><dd>From the 30 letters of the notice of 12 February as printed. The same key then opened the two others.</dd>
+  <dt>Still open</dt><dd>The signature <i>Tqkwep</i>. Four words have one letter that does not fit.</dd>
+  <dt>Credit</dt><dd>Andrew Sabo, with Claude: key, texts and the two other notices (<a href="https://github.com/dbourdeau/cyphersolver/issues/4203" rel="noopener">issue #4203</a>, CC BY 4.0). Satoshi Tomokiyo published Babbage&rsquo;s copy when no solution was known, and later gave Sabo&rsquo;s solution with the complete alphabet.</dd>
+</dl>
+</div>
+
+<h2 id="notices"><span class="num">01</span> What the notices say</h2>
+<figure class="creveal" data-src="reveal/standard1870.json"></figure>
+<p><b>Friday 4 February.</b></p>
+<blockquote><p>E. Thousand thanks for your dear letter. Shall send [a] ring on Valentine day unless you write to say you prefer it on your birthday. V.</p></blockquote>
+<p><b>Saturday 12 February.</b></p>
+<blockquote><p>E. How kind of you darling to send a ring. [Tqkwep]</p></blockquote>
+<p><b>Wednesday 16 February.</b></p>
+<blockquote><p>E. Am not going to sell. Trust my good reason for having sent ring. Best love, darling. V.</p></blockquote>
+<p>The initials are left as printed. If they were in cipher too, E. would be A. and V. would be R. Nothing shows which is meant.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<table>
+<tbody>
+<tr><th>Plain</th><td translate="no">a b c d e f g h i j k l m n o p q r s t u v w x y z</td></tr>
+<tr><th>Cipher</th><td translate="no">e j y p a n k t s b g w x f q d o v i h z r l m c u</td></tr>
+</tbody>
+</table>
+<p>21 of the 26 letters occur in the messages. The other five (<i>c, j, q, x, z</i>) follow from the pairs, and they are in Tomokiyo&rsquo;s alphabet.</p>
+<p>Babbage&rsquo;s copy had held the solution back. Against the print it has three slips in the message, and the signature is missing. Searches on it gave nonsense in five languages. The notice in the newspaper itself then came out as a simple substitution.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>A key made from one short notice makes sense of two more, and all 21 letters of the key that occur fit an alphabet of pairs.</li>
+<li>By the key alone: 21 of 23 words on 4 February, 8 of 10 on 12 February with the signature, and 15 of 16 on 16 February.</li>
+<li>An AI reviewer ran the key again and compared the texts with Tomokiyo&rsquo;s article. The newspaper pages are behind a library login, and we did not see them. No person has checked the letters for us.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is still open</h2>
+<ul>
+<li>The signature: the key gives <i>hoglad</i>. &ldquo;So glad&rdquo; would need another first letter.</li>
+<li><i>Thousand</i>, <i>your</i>, <i>of</i> and <i>sell</i> each have one letter that does not fit: printer&rsquo;s slips or letters that look alike in small type. <i>Sail</i> instead of <i>sell</i> cannot be ruled out.</li>
+<li>4 February, &ldquo;send [a] ring&rdquo;: Tomokiyo&rsquo;s article has the <i>a</i>; the contributor does not see it at the end of the line.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li><i>The Standard</i> (London), 4, 12 and 16 February 1870, p. 1, col. 2, seen by the contributor in Gale&rsquo;s British Library Newspapers. The pages are not reproduced here.</li>
+<li>Satoshi Tomokiyo, <a href="https://cryptiana.web.fc2.com/code/babbage2.htm" rel="noopener">article on Babbage&rsquo;s clippings</a>, item 11 (the paper is called the Evening Standard there).</li>
+<li>Andrew Sabo, with Claude, <a href="https://github.com/dbourdeau/cyphersolver/issues/4203" rel="noopener">issue #4203</a>, CC BY 4.0.</li>
+<li>Not checked: J. Palmer, <i>The Agony Column Codes &amp; Ciphers</i> (2005).</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/standard1870">targets/standard1870</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

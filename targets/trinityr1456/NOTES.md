@@ -45,11 +45,11 @@ Counted by `python decode.py --check`: 93.0%. Four more rows of signs.tsv are no
 
 ## Transcription doubts
 
-- f. 3v, aqua - read: aq[u]a; checked: image; the u has no bow and so is an n
-- f. 3v, pirle - read: p[e]rle; checked: image; the sign is i
-- f. 86r, one sign after NON AD - read: open; checked: contributor only
-- f. 86r foot, snblimatus - read: s[u]blimatus; checked: image; the first u has no bow
-- f. 87v, subta and Mo - read: sublimata, Mercurio; checked: contributor only; short forms
+- f. 3v, aqua - read: aq[u]a; checked: image, decode; the u has no bow and so is an n
+- f. 3v, pirle - read: p[e]rle; checked: image, decode; the sign is i
+- f. 86r, one sign after NON AD - read: open; checked: image (contributor), decode; it occurs once and has no value
+- f. 86r foot, snblimatus - read: s[u]blimatus; checked: image, decode; the first u has no bow
+- f. 87v, subta and Mo - read: sublimata, Mercurio; checked: image (contributor), decode; short forms, not in the count
 
 ## Remaining gaps
 

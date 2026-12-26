@@ -79,8 +79,8 @@ artefact of the audit.
 
 ## Transcription doubts
 
-- `[unk:A]` (196, L14a) - read: nothing; checked: decode; one sign
-- `RR`, `O`, `F` - read: rr, Signori, null; checked: decode; from the sense only
+- `[unk:A]` (196, L14a) - read: nothing; checked: image seen by the contributor only (ASF server did not answer us), decode; one sign
+- `RR`, `O`, `F` - read: rr, Signori, null; checked: image seen by the contributor only (ASF server did not answer us), decode; from the sense only
 
 ## Remaining gaps
 

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The &ldquo;Clave Especial&rdquo; of General Pablo Gonz&aacute;lez, 1917&ndash;1918</title>
+<meta name="description" content="Four Mexican army telegrams of 1917 and 1918 in one number key. A commander asks in secret which officers were at Toluca on the day of an execution. 94 of 100 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">52 69 26 87 28 53 &middot; 59 26 38 74 27 42 78<br>m a r t e s &middot; p r &oacute; x i m o<br>17 = 87 = t</div>
+  <p class="kicker">Tacubaya, Mexico City &rarr; Cuernavaca, Amecameca, El Oro, Chalco &middot; number key &middot; 1917&ndash;1918 &middot; ciphertext-only break</p>
+  <h1>The &ldquo;Clave Especial&rdquo; of General Pablo Gonz&aacute;lez, 1917&ndash;1918</h1>
+  <p class="sub">Four army telegrams in one key: a general&rsquo;s journey, railway cars, a secret inquiry about an execution, and an order to stay at one&rsquo;s post.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete, 94 of 100 cipher words</span></p>
+<dl>
+  <dt>The telegrams</dt><dd>Four telegrams of General Pablo Gonz&aacute;lez&rsquo;s command, February 1917 to September 1918, partly in cipher: 515 numbers.</dd>
+  <dt>Where</dt><dd>Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, Mexico, Operaciones Militares, XI/481.5/100, 164 and 184.</dd>
+  <dt>The cipher</dt><dd>Two figures for a letter, and some numbers for whole words. The sheets call it <i lang="es">clave especial</i>, special key.</dd>
+  <dt>How it was deciphered</dt><dd>By a computer search over the telegrams that name this key, with no clear text.</dd>
+  <dt>Still open</dt><dd>Six words. Five are clear from the sense or from another copy; one is a number, 20, probably a date.</dd>
+  <dt>Credit</dt><dd><a href="contributors.html#montalvo">Bernardo Montalvo</a>, with Claude: found the telegrams; transcription, key and readings (<a href="https://github.com/dbourdeau/cyphersolver/pull/4305" rel="noopener">PR #4305</a>, <a href="https://github.com/dbourdeau/cyphersolver/issues/3298" rel="noopener">issue #3298</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="texts4"><span class="num">01</span> The four telegrams</h2>
+<h3>Gonz&aacute;lez to General Espinosa, 4 February 1917</h3>
+<figure class="creveal" data-src="reveal/especial1918.json"></figure>
+<blockquote><p>Next Tuesday, first thing in the morning, I shall leave for Tres Mar&iacute;as, in order to speed up the matter of the moving of the forces, which has been so long delayed. Take the necessary precautions so that the line may be clear and I can make the journey without mishap.</p></blockquote>
+<h3>Cos&iacute;o Robelo to General Salvador Gonz&aacute;lez, 16 January 1918</h3>
+<blockquote><p>Please make inquiries as to which chiefs and officers of that column were at Toluca on the day of the court-martial and execution of those implicated in the plot, what commission they had, and with whose leave they were there. As soon as these inquiries are made, please send them to me in the most confidential manner.</p></blockquote>
+<h3>Cos&iacute;o Robelo to General Tejada, 18 January 1918</h3>
+<p>The reasons for a move have ended, so Tejada may give the railway cars back. But from now on, whenever railway stock reaches him, he must be ready to move at once, even without notice.</p>
+<h3>Ram&iacute;rez to General Novoa, September 1918</h3>
+<p>By order of the General in Chief and of the President of the Republic, Novoa and all his chiefs must stay with their forces, &ldquo;without leaving them for a moment until the [20th] of this month&rdquo;. The sheet is dated 8 September, probably; the year is a pencil note in another hand.</p>
+<p>We did not look up the persons, or the plot at Toluca.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<table>
+<thead><tr><th>Tens</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead>
+<tbody translate="no">
+<tr><th>1 and 8</th><td>a</td><td>rr</td><td>i</td><td>&ntilde;</td><td>j</td><td></td><td>t</td><td>z</td><td>v</td></tr>
+<tr><th>2 and 6</th><td>t</td><td>b</td><td>y</td><td>g</td><td>h</td><td>r</td><td>i</td><td>e</td><td>a</td></tr>
+<tr><th>3 and 7</th><td>e</td><td>n</td><td>l</td><td>x</td><td>c</td><td>q</td><td>s</td><td>o</td><td>r</td></tr>
+<tr><th>4 and 5</th><td>u</td><td>m</td><td>s</td><td>f</td><td>d</td><td>o</td><td>l</td><td></td><td>p</td></tr>
+</tbody>
+</table>
+<p>So 17 and 87 are both <i>t</i>. Numbers up to 08, the nineties and three-figure numbers are words: 90 is <i>para</i>, for.</p>
+<p>The search looked for a table in blocks of tens, so that pattern is part of its design and does not prove the key. Afterwards eight letters that broke the pattern were corrected, and the word numbers were taken from the sense.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li><b>The same message in another key.</b> On 4 February 1917 Gonz&aacute;lez sent the text of the first telegram to General Carre&oacute;n too, in a different key that was recovered from other telegrams. 71 of 75 letters agree. The words <i>fuerzas</i> (120) and <i>v&iacute;a</i> (141) come only from there, so they count as open.</li>
+<li><b>Mixed keys.</b> By the contributor&rsquo;s test the key scores &minus;2.293, and the best of 2,000 mixed keys &minus;5.785. We did not repeat this.</li>
+<li><b>The count.</b> 14 of 16, 17 of 19, 44 of 45 and 19 of 20 words, together 94 of 100. The first two telegrams are short, with two open words each, and pass by our rule for texts under 40 words.</li>
+<li><b>The scans.</b> The contributor compared every number of the telegram of 16 January 1918 with the scan. AI models copied the others, twice. We could not open the scans. No person has checked the readings.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li>120 and 141 in the first telegram, and 20 in the last, which may be a plain figure.</li>
+<li><i>ferrocarrilero</i> and <i>pronto</i>, with a letter wrong or missing, and <i>movilizaci&oacute;n</i>, whose last number, 93, occurs only once.</li>
+<li>Printed books and newspapers were searched only in part, and nothing was found. The WWI Cipher Repository was not searched. We do not claim a first reading.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>AHSEDENA, via Mem&oacute;rica M&eacute;xico: <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_100_2.pdf#page=76" rel="noopener">XI/481.5/100, part 2, p. 76</a>; <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_164.pdf#page=80" rel="noopener">164, pp. 80&ndash;81</a>; <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_184.pdf#page=7" rel="noopener">184, pp. 7&ndash;8</a> and <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_184.pdf#page=62" rel="noopener">62&ndash;63</a> (PDF pages). The scans are linked, not shown.</li>
+<li>Bernardo Montalvo, Zenodo, <a href="https://doi.org/10.5281/zenodo.25595075" rel="noopener">10.5281/zenodo.25595075</a>, CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/especial1918">targets/especial1918</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
