@@ -94,11 +94,11 @@ On the eleven pages of 1796-98 counted in `../profile.json`, 1,087 of 1,214 grou
 
 `../key.tsv` is unchanged: it is the table tested on N° 228, and whether this one should replace it is for the maintainers.
 
-## Next step
+## Three more letters, and a second version of the table
 
-Team CIARA lists three more letters of Van Hogendorp in inv. 250 with their decipherments: N° 10 (18 February 1809), N° 17 (4 March) and N° 19 (11 March), about 2,330 groups. They are not transcribed. They would test this table on new pages.
+N° 10, 17 and 19 of 1809 (inv. 250), located by Team CIARA, were transcribed after this table was hashed. It gives a sure value to 1,792 of their 2,299 groups (0.779, against 0.508 with v5), and the values it adds to v5 are in place in 594 of 649 occurrences. With these letters, `merged_key_v2.tsv` has 1,968 sure values and 48 open codes. **Use that one**; `merged_key.tsv` is kept as tested. See `inv250/NOTES.md`.
 
 ## Files
 
-`merged_key.tsv` (the table), `union.tsv` (before the letters were aligned together), `decisions.tsv` (each disagreement, with its scores and places), `disagreements.tsv`, `PROTOCOL.md`, `AMENDMENT.md`, `FREEZE-1..4.txt`, `sources.py`, `same_code.py`, `merge.py`, `result_*.txt`, `first-run/`.
+`merged_key_v2.tsv` (the table to use), `merged_key.tsv` (the table tested), `union.tsv` (before the letters were aligned together), `decisions.tsv` (each disagreement, with its scores and places), `disagreements.tsv`, `PROTOCOL.md`, `AMENDMENT.md`, `FREEZE-1..4.txt`, `sources.py`, `same_code.py`, `merge.py`, `result_*.txt`, `first-run/`, `inv250/`.
 To run again (needs numpy, about 40 minutes on eight cores): `python3 same_code.py ../../spaen1807/v549-1806/n46`, then `python3 merge.py pairing`, `decide`, `extend`, `test`, `leaveout`. `decide` and `extend` do not overwrite their files.

@@ -106,6 +106,8 @@ The French dispatches of Van Spaen of 1806-1807 (`../spaen1807/`, Andrew Beling)
 `merged/merged_key.tsv` joins all the published tables, those of Andrew Beling and of Team CIARA included: 1,728 sure values, each with its sources, and 56 codes left open where the sources differ.
 On four letters kept out of it, the groups with a sure value rise from 0.362 (v5) to 0.701, and 364 of 407 occurrences of the added values are in place. The letters stay decoded, not read. `key.tsv` is unchanged. See `merged/NOTES.md`.
 
+Three more letters of Van Hogendorp (inv. 250, N° 10, 17 and 19 of 1809, located by Team CIARA) were then transcribed with their clear copies. The table, frozen before, gives a sure value to 1,792 of their 2,299 groups (0.779, against 0.508 with v5), and 594 of 649 occurrences of the added values are in place. With these letters, `merged/merged_key_v2.tsv` has 1,968 sure values. The three letters are decoded, not read. See `merged/inv250/NOTES.md`.
+
 ## Maintainer review (8 Dec 2026, round 24)
 
 - The 19 RFC 3161 tokens were re-read (status granted, times as stated; chain not verified); test 4 was replayed with the frozen script and files and gives the stamped figures (coverage 0.4128, runs 22/24, control q99 0.3462); the counts of `key.tsv` and the eleven-page share (626 of 1 213 groups) were re-measured with `decode_key.py`. inv. 241 is not in the local DECODE list (`research/nationaal_archief/decode_dutch.json`).
