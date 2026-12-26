@@ -101,7 +101,7 @@
   },
   {
    "id": "0616",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR B03050088600 (Gaimushō 1.6.1.4-2-1-2, 特定人ノ発受郵便物取調), frame/label 0616",
    "date": "21 April 1916",
    "year": 1916,
@@ -165,7 +165,7 @@
   },
   {
    "id": "0629b",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR B03050088600 (Gaimushō 1.6.1.4-2-1-2, 特定人ノ発受郵便物取調), frame/label 0629b",
    "date": "22 April 1916",
    "year": 1916,
@@ -271,6 +271,15 @@
    ],
    "what": "Blind second reading of all the telegrams of the table from the JACAR pages by two model readers (criterion fixed and hashed before). Letters of 14 doubtful codes confirmed, 2 sure codes doubtful. Review: two of the 14 give no sense and stay holes; sure codes 145 -> 155 of 168.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Letter sheet 230 v3, one person (Brice Dudout, who had seen an earlier version; not independent on these cells), 9 of 10 controls right, a q control missed. Letter sheet 231 v3, a different person who had not seen the reading (not named), 8 of 8 controls right. Examples and frames chosen by an AI agent that knew the expected letters. Both confirm the transcribed q in 8 doubtful codes (0592 #2; 0603 #10; 0616 #17, #28, #30, #31, #43; 0629b #12): sure codes 155 -> 163 of 168. Both read q in 0629b #14: kept doubtful, transcription gudi -> qudi. Class read in part -> read (0629b by the floor for short texts, 2 holes).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -279,12 +288,12 @@
    "verdict": "not applicable",
    "notes": "Chinese plaintext through the telegraph code: the letter n-gram test cannot run on Chinese characters; the readings were checked by sense"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "fraction_read": 0.923,
+  "fraction_read": 0.970,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure codes only: 155 of 168 (26 Dec 2026). A doubtful code counts as sure when two blind model readers both give the transcribed letters and the code's own character builds sense in the reading; a sure code both read otherwise became doubtful. Floor for short texts applied per telegram. Still read in part: 0616 (38/45), 0629b (34/37).",
+  "fraction_read_source": "Sure codes only: 163 of 168 in decryption.txt (27 Dec 2026). 155 on 26 Dec 2026 after two blind model readers; 8 more whose doubtful letter two persons, each on a letter sheet with known-answer controls, read as transcribed, the reading taking the code's own character. Floor for short texts used for 0629b (35 of 37).",
   "first_break": true,
   "verification": [
    "historical consistency"
@@ -301,13 +310,9 @@
   ],
   "gaps": [
    {
-    "item": "doubtful or unread codes",
+    "item": "five scattered codes: 0590 #23, 0616 #11, #25, 0629b #6, #14",
     "blocker": "illegible",
-    "detail": "copying and transmission errors on the Japanese copies"
-   },
-   {
-    "item": "codes the two second readers did not confirm, many of them a g/q or other close letter pair",
-    "blocker": "workable"
+    "detail": "copying and transmission errors on the Japanese copies; 0629b #6 is a or o (遻 or 逼), not settled on the copy"
    }
   ],
   "texts": [
@@ -346,8 +351,8 @@
      "date": "2026-10-27",
      "note": "6 telegrams; 0590, 0603, 0629a read, 0592 partly, but 0616 (13 of 45 doubtful: {于}{畫}...{耕}{甚}{堊}{冀}) and 0629b are fragments between commas that only partly build sentences; translation has matching gaps."
     },
-    "read_share": 0.966,
-    "note": "26 Dec 2026, second reading: 28 of 29 codes sure (96.6%)."
+    "read_share": 1.0,
+    "note": "27 Dec 2026, letter sheets: 29 of 29 codes sure (100.0%)."
    },
    {
     "doc": "0603",
@@ -365,8 +370,8 @@
      "date": "2026-10-27",
      "note": "6 telegrams; 0590, 0603, 0629a read, 0592 partly, but 0616 (13 of 45 doubtful: {于}{畫}...{耕}{甚}{堊}{冀}) and 0629b are fragments between commas that only partly build sentences; translation has matching gaps."
     },
-    "read_share": 0.96,
-    "note": "26 Dec 2026, second reading: 24 of 25 codes sure (96.0%)."
+    "read_share": 1.0,
+    "note": "27 Dec 2026, letter sheets: 25 of 25 codes sure (100.0%)."
    },
    {
     "doc": "0616",
@@ -376,11 +381,11 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "summary": "Telegram 0616 of 21 April 1916 (Tokyo (中山) → Yamanaka, Banzaikwan, Shanghai (21 words)); its text is in the shared files with the other telegrams of the table.",
     "reading_review": {"grade": "B", "by": "PR review of #4179 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "With the new letters the telegram builds sentences: a plan leaked and printed in the papers, a question on the situation in Shanghai. Seven of 45 codes are holes."},
-    "read_share": 0.844,
-    "note": "26 Dec 2026, second reading: 38 of 45 codes sure (84.4%)."
+    "read_share": 0.956,
+    "note": "27 Dec 2026, letter sheets: 43 of 45 codes sure (95.6%)."
    },
    {
     "doc": "0629a",
@@ -409,11 +414,14 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "zh",
-    "state": "read in part",
+    "state": "read",
     "summary": "Telegram 0629b of 22 April 1916 (Shanghai (082) → Nakayama Harajuku (29 words) [Sixteenth]); its text is in the shared files with the other telegrams of the table.",
     "reading_review": {"grade": "B", "by": "PR review of #4179 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Builds sentences on the two squadrons, the Yangzi first and then Fujian and Guangdong, and who leads at Shanghai. Three of 37 codes are holes."},
-    "read_share": 0.919,
-    "note": "26 Dec 2026, second reading: 34 of 37 codes sure (91.9%)."
+    "read_share": 0.946,
+    "note": "27 Dec 2026, letter sheets: 35 of 37 codes sure (94.6%). Floor for short texts: 37 codes, 2 holes.",
+    "floor_used": true,
+    "cipher_words": 37,
+    "holes": 2
    }
   ],
   "key_file": "key.tsv"
