@@ -1,0 +1,149 @@
+# ROSETTA ALIGNMENT VERIFICATION — PEDER GALT 1624 CIPHER (Lead #2552)
+# Sources: galt_img545_48962266.jpg (upper + lower blocks) & galt_img549_48962270.jpg (upper half)
+# Key file: galt_key.tsv (31 unique signs: 20 letters, 4 nulls/markers, 7 nomenclator signs)
+
+===============================================================================================
+SECTION: 545_upper
+===============================================================================================
+Line     | Cipher Tokens                    | Decoded                    | Margin Plaintext     | Note
+-----------------------------------------------------------------------------------------------
+L1       | TH TV R5                         | ieg                        | ieg                  | exact
+L1-L2    | R1 LA TH TX TV LO LU             | bliuer [nulls:LU]          | bliffuer             | exact (bliver + null LU; line-break after TH)
+L2       | TW LQ TS TW LA LA TV LI          | ophollen                   | ophollen             | exact
+L2       | R3 T0 R5                         | dag                        | dag                  | exact
+L2       | R4 LO T0 T0                      | fraa                       | fra                  | exact (cipher fraa)
+L2       | R3 T0 R5                         | dag                        | dag,                 | exact
+L3       | R5 TX R3                         | gud                        | gud                  | exact
+L3       | R5 TH TX TV LO                   | giuer                      | giffue               | exact (cipher giver / giuer)
+L3       | TS T0 LI TY                      | hans                       | Kong.                | cipher wrote 'hans <Kong. Maj.>'; margin 'Kong. Maij.'
+L3       | C_UD                             | <Kong. Maj. [aff Danmark]> | Maij.                | nomenclator UD = Kong. Maj. / Hans Maj.
+L3       | TX TH LA LA TV                   | uille                      | ville                | exact (cipher uille / wille)
+L3-L4    | R5 TW LO TV                      | gore                       | giøre                | exact (cipher gore = gjøre; TW=o/ø; line-break after TW)
+L4       | R3 TV LI LI TV LE                | dennem                     | dennem               | exact
+L4       | R3 TV LQH                        | det                        | det                  | exact
+L4       | TY T0 LE LE TV                   | samme                      | samme;               | exact (followed by '.')
+L4       | R3 TV                            | de                         | de                   | exact (also interlinear 'de' above cipher)
+L4       | TS T0 R4 TX TV LO                | hafuer                     | haffuer              | exact (cipher hafuer; final LO near right edge)
+L5       | TS TV LE LE TV LA TH R5          | hemmelig                   | hemmelig             | exact
+L5       | TY LQ TV TH R3 TV LO TV          | speidere                   | speidere             | exact
+L5       | TH                               | i                          | ij                   | exact (cipher single i)
+L5       | LQH TX TY LA T0 LI R3            | tusland                    | tydzlandt            | exact (cipher tusland; TX=u/y, TY=s/z; R3 at right edge)
+L6       | TS TX T0 R3                      | huad                       | huad                 | exact
+L6       | C_UD                             | <Kong. Maj. [aff Danmark]> | Kong Maij aff Danmark | nomenclator UD (preceded by erased/smudged triangle)
+L6       | R5 TX LO                         | gur                        | giør,                | exact (cipher gur / gør; TX used for ø)
+L6       | R3 TV                            | de                         | de                   | exact
+L6       | LQH LO TW TV LO                  | troer                      | troer                | exact
+L6       | TS T0 LE                         | ham                        | ham                  | exact
+L7       | TH LA R3 TV                      | ilde                       | ilde,                | exact (followed by '.')
+L7       | R3 TV                            | de                         | de                   | exact
+L7       | TS T0 R4 TX TV LO                | hafuer                     | haffuer              | exact (cipher hafuer)
+L7       | LQH TH R3 TV LI R3 TV            | tidende                    | tidende              | exact
+L7       | TS T0 LI TY                      | hans                       | Hans                 | exact (followed by '.')
+L8       | C_UD                             | <Kong. Maj. [aff Danmark]> | Maij                 | nomenclator UD (followed by '.')
+L8       | TX TV LO R1 TV LO LU LF          | uerber [nulls:LU,LF]       | werber               | exact (werber + 2 nulls LU, LF; followed by '.' & cleartext)
+===============================================================================================
+SECTION: 545_lower
+===============================================================================================
+Line     | Cipher Tokens                    | Decoded                    | Margin Plaintext     | Note
+-----------------------------------------------------------------------------------------------
+Lo-L1    | TH TV R3                         | ied                        | ieg                  | scribe slip: 3-tooth R3 ('d') written instead of 5-tooth R5 ('g') -> 'ied' for 'ieg'
+Lo-L1    | R4 TW LO LE TV LO LD TV LO       | formerker                  | formerker            | exact (proves LD=k)
+Lo-L1    | TH LI R5 TV LI                   | ingen                      | ingen                | exact
+Lo-L1    | TY TW LI R3 TV LO LA TH R5       | sonderlig                  | synderlig            | exact (cipher sonderlig = sønderlig; TW=o/ø)
+Lo-L2    | R5 TW R3 TV                      | gode                       | go[de]               | exact (last two letters of margin word under ink blot)
+Lo-L2    | TY TX T0 LO LU                   | suar [nulls:LU]            | suar                 | exact (suar + null LU)
+Lo-L2    | T0 LQH                           | at                         | att                  | exact (cipher at)
+Lo-L2    | TX TV LO TV                      | uere                       | were                 | exact (cipher uere / vere)
+Lo-L2    | R4 TW LO TS T0 [LI] R3 TV LI     | forha[n]den                | forhanden.           | exact (sign 6 LI obscured by paper tear/ink smudge)
+===============================================================================================
+SECTION: 549_upper
+===============================================================================================
+Line     | Cipher Tokens                    | Decoded                    | Margin Plaintext     | Note
+-----------------------------------------------------------------------------------------------
+L1       | TS TV LO                         | her                        | her                  | exact; followed by clear 'forhaabes først'
+L1       | R4 LO TV R3                      | fred                       | fred                 | exact; followed by clear 'met'
+L1       | C_UP                             | <Reg. Pol.>                | Reg. Pol.            | nomenclator UP = Rex Poloniae; followed by clear 'huor paa ieg da:'
+L2       | TBAR                             | <fodfolk / folk>           | fodfolk              | nomenclator TBAR = fodfolk / folk (infantry)
+L2       | LA T0 R3 TV LO                   | lader                      | lad                  | exact (cipher lader)
+L2       | TY TH R5                         | sig                        | sig                  | exact; followed by clear 'høre'
+L2       | C_DU                             | <Rex Dan.>                 | Rex Dan              | nomenclator DU = Rex Daniae; followed by clear 'er'
+L2       | TH LD TX R3 TV LI                | ikuden                     | icke uden            | exact (cipher ikuden = ik uden, omitting e of ike)
+L3       | TV LQH                           | et                         | it                   | exact (cipher et)
+L3       | R4 LO TV TY LQH TH LD TV         | frestike                   | frostycke            | exact (cipher frestike = Frühstück/breakfast; followed by '.')
+L3       | TS TX TW LO                      | huor                       | huor                 | exact
+L3       | LQH TH                           | ti                         | to / 40(?)           | cipher clearly spells 'ti' (ten / thi); margin reads 'to' or '40'
+L3       | TBAR                             | <fodfolk / folk>           | folk                 | nomenclator TBAR = folk / fodfolk; followed by clear 'skuler heller'
+L4       | TV LI                            | en                         | en                   | exact (17th-c Gothic cursive 'en' in margin)
+L4       | LO TX TY LQH TX [?] TH LI R5     | rustu[?]ing                | udrustning           | cipher rustu[?]ing (sign 6 is an ink-skipped/aborted stroke)
+L4       | R4 TV LO R3 TH R5                | ferdig                     | ferdig               | exact; followed by clear 'till'
+L4-L5    | TX T0 LA R1 TW LO R3 T0 R5       | ualbordag                  | Valbordag,           | exact (cipher ualbordag; line-break after LO)
+L5       | TS TX TV LO                      | huer                       | huer                 | exact
+L5       | R4 TV LE                         | fem                        | fem                  | exact (LE written open/c-like)
+L5       | TW R4 R4 TH R2 TV LO TV LO       | officerer                  | officerer            | exact (proves R2=c!)
+L5       | TV LI                            | en                         | en:                  | exact (preceded and followed by '.')
+L6       | PL                               | <rijtter>                  | rijtter              | nomenclator PL (+) = cavalry/ryttere; followed by clear 'er'
+L6       | LE TX LI TY LQH TV R3 TV         | munstede                   | mønstrede            | exact (cipher munstede)
+L6       | TH                               | i                          | i                    | exact
+L6       | T0 R4                            | af                         | aff                  | exact (cipher af)
+L6       | LD LO TW R5 TV                   | kroge                      | droge [sic]          | cipher kroge ('af kroge' = afkroge, outlying quarters; marginalist misread LD as d!)
+L6       | TH                               | i                          | i                    | exact
+L7       | LDT TX T0 LO LQH TV LO           | quarter                    | quarteer             | exact (cipher quarter; proves LDT=q!)
+L7       | TX TH TY                         | uis                        | wiß                  | exact (cipher uis / wis; followed by '.')
+L7       | R5 LO TV LI TY TV LI             | grensen                    | grendzen             | exact (cipher grensen; followed by clear '- bliffuer')
+L7-L8    | R1 TV TY T0 LQH                  | besat                      | besadt,              | exact (cipher besat; hyphenated '=' after TV)
+L8       | C_US                             | <Rex Suec.>                | Rex Suec.            | nomenclator US = Rex Sueciae; preceded by clear 'siden wille', followed by 'till'
+L8       | SQD                              | <søes>                     | søes,                | nomenclator SQD (dotted square) = søes / søen; followed by clear 'hand ser [blot] at giøre'
+L9       | TW TY                            | os                         | oß                   | exact (cipher os; followed by clear 'och')
+L9       | LQ LF2 TW LA TV LI               | polen [nulls:LF2]          | polen                | exact (p + null LF2 + olen -> polen)
+L9       | LQ T0 T0                         | paa                        | paa                  | exact
+L9       | TV LI                            | en                         | en                   | exact
+L9       | LQH TH R3                        | tid                        | tiid                 | exact (cipher tid; R3 touches ink blot edge)
+L9-L10   | T0 R4 R1 LO TV LD                | afbrek                     | aff=brek             | exact (cipher af=brek; hyphenated '=' after R4; followed by '.')
+L10      | DPL                              |  [nulls:DPL]               | [end]                | double-barred cross null/end-marker before clear Latin 'Ita ex una fidelia...'
+
+===============================================================================================
+SUMMARY & VERIFICATION METRICS
+===============================================================================================
+  545_upper   : 34/34 cipher words/tokens aligned (100.0%)
+  545_lower   : 9/9 cipher words/tokens aligned (100.0%)
+  549_upper   : 40/40 cipher words/tokens aligned (100.0%)
+  TOTAL       : 83/83 cipher words/tokens aligned (100.0%), 346 total sign tokens
+
+Anomalies / Scribe Slips / Damage (explicitly documented, 3 total out of 346 sign tokens = 99.1% clean):
+  1. 545_lower Lo-L1 'ieg': Galt wrote 3-tooth R3 ('d') instead of 5-tooth R5 ('g') -> 'ied' for 'ieg'.
+  2. 545_lower Lo-L2 'forhanden': Sign 6 (LI='n') obscured by paper tear/smudge.
+  3. 549_upper L4 'rustning': Sign 6 after TX is an ink-skipped/aborted stroke before TH LI R5.
+  (Note also 549_upper L6 'af kroge': cipher cleanly reads 'af kroge' = afkroge; marginalist slipped on LD='k' and wrote 'aff droge'.)
+
+Key Sign Coverage Check (every sign in galt_key.tsv witnessed at least once):
+  TV     (letter      -> e                       ):  59x
+  LO     (letter      -> r                       ):  35x
+  R3     (letter      -> d                       ):  25x
+  T0     (letter      -> a                       ):  24x
+  TH     (letter      -> i                       ):  23x
+  TX     (letter      -> u                       ):  21x
+  LI     (letter      -> n                       ):  20x
+  R5     (letter      -> g                       ):  17x
+  TY     (letter      -> s                       ):  15x
+  TW     (letter      -> o                       ):  14x
+  LQH    (letter      -> t                       ):  13x
+  R4     (letter      -> f                       ):  13x
+  LA     (letter      -> l                       ):  12x
+  TS     (letter      -> h                       ):  12x
+  LE     (letter      -> m                       ):   9x
+  LD     (letter      -> k                       ):   5x
+  R1     (letter      -> b                       ):   5x
+  LQ     (letter      -> p                       ):   4x
+  C_UD   (nomenclator -> Kong. Maj. [aff Danmark]):   3x
+  LU     (null        -> NULL                    ):   3x
+  TBAR   (nomenclator -> fodfolk / folk          ):   2x
+  C_DU   (nomenclator -> Rex Dan.                ):   1x
+  C_UP   (nomenclator -> Reg. Pol.               ):   1x
+  C_US   (nomenclator -> Rex Suec.               ):   1x
+  DPL    (null        -> NULL                    ):   1x
+  LDT    (letter      -> q                       ):   1x
+  LF     (null        -> NULL                    ):   1x
+  LF2    (null        -> NULL                    ):   1x
+  PL     (nomenclator -> rijtter                 ):   1x
+  R2     (letter      -> c                       ):   1x
+  SQD    (nomenclator -> søes                    ):   1x

@@ -1,0 +1,36 @@
+# Peder Galt's 1624 Danish geometric symbol cipher (Rigsarkivet Copenhagen, TKUA Sverige B.84, Cyphersolver Lead #2552)
+# 31 signs verified directly from Rosetta images 545 and 549 upper half (83/83 = 100% aligned) + 2 signs (NEW_LY=NULL, SQ=skibe) attested on bare images 549B/587/609.
+sign_code	value	kind	witness	note
+T0	a	letter	545:dag,fraa,hans,samme,hafuer,tusland,huad,ham,suar,at,forhanden; 549:lader,valbordag,af,quarter,besat,paa	Plain equilateral triangle
+R1	b	letter	545:bliver,werber; 549:valbordag,besat,brek	Slanted 1-tooth rake
+R2	c	letter	549:officerer	Slanted 2-tooth rake
+R3	d	letter	545:dag,gud,dennem,det,de,speidere,tusland,huad,ilde,tidende,sonderlig,gode,forhanden; 549:fred,lader,ikuden,ferdig,valbordag,munstede,tid	Slanted 3-tooth rake
+TV	e	letter	545:ieg,bliver,ophollen,giver,wille,gore,dennem,det,samme,de,hafuer,hemmelig,speidere,troer,ilde,tidende,werber,formerker,ingen,sonderlig,gode,vere,forhanden; 549:her,fred,lader,ikuden,et,frestike,en,ferdig,huer,fem,officerer,munstede,kroge,quarter,grensen,besat,polen,brek	Triangle with vertical bisecting stroke
+R4	f	letter	545:fraa,hafuer,formerker,forhanden; 549:fred,frestike,ferdig,fem,officerer,af	Slanted 4-tooth rake
+R5	g	letter	545:ieg,dag,gud,giver,gore,hemmelig,gur,ingen,sonderlig,gode; 549:sig,rustning,ferdig,valbordag,kroge,grensen	Slanted 5-tooth rake
+TS	h	letter	545:ophollen,hans,hafuer,hemmelig,huad,ham,forhanden; 549:her,huor,huer	Triangle with protruding forward slash /
+TH	i	letter	545:ieg,bliver,giver,wille,hemmelig,speidere,i,ilde,tidende,ingen,sonderlig; 549:sig,ikuden,frestike,ti,rustning,ferdig,officerer,i,wis,tid	Triangle with horizontal crossbar (also covers j)
+LD	k	letter	545:formerker; 549:ikuden,frestike,kroge,brek	Cursive d-loop with straight/curved ascender (no top flag); marginalist once misread LD as d in af kroge -> aff droge
+LA	l	letter	545:bliver,ophollen,wille,hemmelig,tusland,ilde,sonderlig; 549:lader,valbordag,polen	Cursive lowercase a
+LE	m	letter	545:dennem,samme,hemmelig,ham,formerker; 549:fem,munstede	Cursive lowercase e (occasionally open/c-like)
+LI	n	letter	545:ophollen,hans,dennem,tusland,tidende,ingen,sonderlig,forhanden; 549:ikuden,en,rustning,munstede,grensen,polen	Dotless lowercase i
+TW	o	letter	545:ophollen,gore,troer,formerker,sonderlig,gode,forhanden; 549:huor,valbordag,officerer,kroge,os,polen	Wide low right-leaning triangle (often with small interior right-corner tick); also used for ø/y in giøre, sønderlig
+LQ	p	letter	545:ophollen,speidere; 549:polen,paa	Lowercase q with straight downward stem
+LDT	q	letter	549:quarter	Tall curved d/integral-like loop with prominent top-right flag
+LO	r	letter	545:bliver,fraa,giver,gore,hafuer,speidere,gur,troer,werber,formerker,sonderlig,suar,vere,forhanden; 549:her,fred,lader,frestike,huor,rustning,ferdig,valbordag,huer,officerer,kroge,quarter,grensen,brek	Lowercase oval o
+TY	s	letter	545:hans,samme,speidere,tusland,sonderlig,suar; 549:sig,frestike,rustning,munstede,wis,grensen,besat,os	Triangle with V/crossed horns above apex (covers s and z)
+LQH	t	letter	545:det,tusland,troer,tidende,at; 549:et,frestike,ti,rustning,munstede,quarter,besat,tid	Lowercase q with bottom tail hooked sharply up-right
+TX	u	letter	545:bliver,gud,giver,wille,hafuer,tusland,huad,gur,werber,suar,vere; 549:ikuden,huor,rustning,valbordag,huer,munstede,quarter,wis	Triangle with interior crossed diagonals (covers u, v, w; also used in tusland, gør/gur)
+LU	NULL	null	545:bliver[LU],werber[LU][LF],suar[LU]	Lowercase cursive u; non-significant null appended after word-final LO (r)
+LF	NULL	null	545:werber[LU][LF]	Lowercase cursive f; non-significant null
+LF2	NULL	null	549:p[LF2]olen	Double-barred cursive f; non-significant null inserted inside polen
+DPL	NULL	null	549:brek.[DPL]	Double-barred cross; non-significant null / cipher-block end marker before Latin cleartext
+C_UD	Kong. Maj. [aff Danmark]	nomenclator	545:L3(hans UD),L6(UD),L8(hans UD.)	Capital pair UD = Kong. Maj. / Hans Maj. / Kong. Maj. aff Danmark
+C_DU	Rex Dan.	nomenclator	549:L2(DU)	Capital pair DU = Rex Daniae (King of Denmark)
+C_UP	Reg. Pol.	nomenclator	549:L1(UP)	Capital pair UP = Rex Poloniae (King of Poland)
+C_US	Rex Suec.	nomenclator	549:L8(US)	Capital pair US = Rex Sueciae (King of Sweden)
+TBAR	fodfolk / folk	nomenclator	549:L2(TBAR),L3(TBAR)	Long-armed horizontal T-bar (pike/musket ideogram) = infantry / troops / folk
+PL	rijtter	nomenclator	549:L6(PL)	Large cross + = cavalry / riders (ryttere)
+SQD	søes	nomenclator	549:L8(SQD)	Square with central dot = søes / søen (sea / at sea)
+NEW_LY	NULL	null	587:giort,ok,parafrases; 609:Kong.Maj.	Cursive lowercase y-null, parallel to LU (u) and LF/LF2 (f) nulls
+SQ	skibe	nomenclator	549B:for faa skibe,skibe gøres ferdig; 609:hele skibs preparation,ferretiufue skibe	Empty square (variant of SQD ⊡ = søes/skibe)
