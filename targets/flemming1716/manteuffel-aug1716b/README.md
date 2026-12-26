@@ -135,4 +135,5 @@ OPEN: the two groups the first copy decides (107, 87) are not in the settled fil
 frozen key v1 output stays in `decryption/`), removing only brackets that key v3 explains (`unbracket_v3.py`).
 `python3 count_strict.py` now checks against `decryption_v3/` (its word figures are whitespace tokens). By the
 repository's measure (`../scripts/totals.py`): 03-0321 165 of 181, 03-0356 123 of 151, 03-0363 51 of 56, 03-0368 35 of 43
-read from the image alone; 12 more words count under the counting rule of 26 Dec 2026 (`../counting_rule.tsv`).
+read from the image alone; 12 more words have a doubtful sign of which one shape makes sense and are given as a second
+figure (`../context_words.tsv`; `../NOTES.md`, Doubtful signs and Transcription doubts).
