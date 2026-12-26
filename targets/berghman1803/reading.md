@@ -38,7 +38,7 @@ Cipher words 17; read 16 (94.1%). Text and translation: reading/C09.md
 
 ## S1803: 98C 17, Governor P. Berranger to B. Berghman, Paramaribo, 23 December 1803 (wholly in cipher, key AMEN)
 
-Cipher words 109; read 45 (41.3%). Text and translation: reading/S1803.md
+Cipher words 109; read 79 (72.5%) with the writer's key slips marked. Text and translation: reading/S1803.md
 
 ## B03: 98A 4-5, B. Berghman to J. C. van der Kemp, New York, 21 December 1803, No 3, Duplicaat
 
