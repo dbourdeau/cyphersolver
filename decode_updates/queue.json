@@ -6605,7 +6605,7 @@
   "percy1559": {
    "writeup": "https://cyphersolver.com/percy1559.html",
    "key": {
-    "decode": "none found (R9257 on the same page is Sturmius's 1562 key, a different system)"
+    "file": "targets/percy1559/key.tsv"
    },
    "cite": "Stevenson, CSP Foreign Eliz. I (1863) no. 1051; Bain, CSP Scotland I (1898) no. 501; Laing, Works of John Knox VI (1864) pp. 33-35",
    "fields": {
@@ -6614,10 +6614,13 @@
    "records": {
     "R9256": {
      "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "The image is a Forbes Papers tracing of the four cipher passages only (63 signs, box script with dot/underline marks), not the letter. Attempted 2026-09-21, not read: no single substitution fits and no key survives in Add MS 4136. The letter was deciphered by Cecil at the time (Bain, CSP Scotland I 501: 'a few words in cipher, deciphered by Cecill'); the decipherment is on the original, TNA SP 52/1. The lower half of the page is Sturmius's 1562 key (R9257).",
-     "sent": false,
-     "reading_not_needed": true
+     "proposed": "Partially decrypted",
+     "note": "Percy to Cecil, Norham, 23 July 1559. The image is a Forbes Papers tracing of the four cipher passages only (63 signs), not the letter. Key and reading by Andrew Sabo (cyphersolver issue #4214, 26 Dec 2026): nine box shapes in one order give the alphabet three times (no mark a-i, underlined k-s, dotted t-z); Y, X, P, 6 are nulls; the house is a name sign (Knox, from the calendar). The passages say: from Knox by word of mouth; of Whitelaw; the Lord Prior (twice). 7 of 12 words by the key alone, five have a slip on the tracing. Cecil's decipherment is on the original, TNA SP 52/1 (Bain, CSP Scotland I 501). The lower half of the page is Sturmius's 1562 key (R9257).",
+     "reading": "targets/percy1559/reading.md",
+     "transcription": [
+      "targets/percy1559/transcription.txt"
+     ],
+     "sent": false
     }
    }
   },
@@ -14320,7 +14323,7 @@
   "papai1710": {
    "writeup": "https://cyphersolver.com/papai1710.html",
    "key": {
-    "none": "graphic-sign alphabet; Pápai's numeric keys R580/R581/R452 do not cover it and no sign alphabet is known"
+    "file": "targets/rakoczi1704b/trak100_table.tsv"
    },
    "fields": {
     "plaintext_lang": "Hungarian"
@@ -14334,7 +14337,7 @@
       "receiver": "Ferenc Rákóczi II",
       "origin_city": "Landor Fejérvár (Belgrade)"
      },
-     "note": "Pápai to Rákóczi, Belgrade, 6 Mar 1710, signed. Clear Hungarian except six short passages in a graphic-sign alphabet (~330 signs), not the numeric envoy key R580 that reads Pápai's other letters. Tentative transcription attached; a control-validated substitution solver finds no Hungarian on it; better images needed. Not read.",
+     "note": "Pápai to Rákóczi, Belgrade, 6 Mar 1710, signed. Clear Hungarian except six short passages in a graphic-sign alphabet (371 signs in our tentative transcription), not the numeric envoy key R580 that reads Pápai's other letters. The signs are those of Thaly's printed table T.Rak.100 (Archivum Rákóczianum I/4, 1875); match by Andrew Sabo (cyphersolver issue #4216, 26 Dec 2026). Decoded in part, not read; a new transcription with the table is needed.",
      "reading": null,
      "reading_not_needed": true,
      "transcription": [
