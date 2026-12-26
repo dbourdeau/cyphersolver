@@ -4,7 +4,7 @@ Status: finished (key recovered, cipher read, checked by a second reader; write-
 
 Paris, BnF, Grec 1038 (Gallica `btv1b107226380`), view 162, left page. The book holds Synesius and other texts and is catalogued as
 14th century. The note was added in a rougher hand below the end of Pseudo-Phocylides. That hand has not been dated,
-so 14th century is only the earliest possible date for the cipher. Omont lists "80 et 152 v° Fragmenta cryptographica".
+so the book gives only the earliest possible date for the cipher (see Dating). Omont lists "80 et 152 v° Fragmenta cryptographica".
 Found in the sweep `research/sweep_2026-12-25_bnf_greek/`.
 
 ## Result
@@ -61,6 +61,16 @@ found was not recorded.
 
 The model is Greek demotic prose of 1885-1910 respelled by sound, not Byzantine Greek. Transcription and reading were made by the same
 model in one session: the tests support the key, not each doubtful word.
+
+## Dating (added 25 Dec 2026)
+
+- **The book.** D. Bianconi, "Sulla tradizione manoscritta delle epistole di Sinesio in età paleologa", *Estudios bizantinos* 3 (2015) 45-73, pp. 67-68: the watermark with the name of the Fabriano papermaker
+  Andruzo (identified by J. Irigoin, 1966) puts it between the end of the first and the second decade of the 14th century, about 1308-1320, and the main hand agrees. His n. 40 reports that Follet and Mondrain (2006) prefer
+  the second third of the century. The main scribe signed on f. 122r, "perhaps he too named Demetrios"; a slightly later restorer wrote ff. 128-129 and the upper margins of ff. 130-146.
+- **Owners** (Pinakes, diktyon 50631): Janus Lascaris (1445-1534), Cardinal Niccolò Ridolfi, Piero Strozzi, Catherine de' Medici.
+- **The note.** Firm: it was added to this book, so it is not older than about 1308. Inference only: it was more likely added before the book reached Lascaris than after, so the 15th century is a better guess than the 16th; when he got
+  it was not checked. The Italian loan βέρσο and the 15th-century parallel in Bologna point the same way. Nothing links the note to the main scribe, and no source found discusses its hand.
+- Not opened: Muratore 2001, Amato 2014, Follet and Mondrain 2006 (all known through Bianconi or Pinakes). W. Fritz (1905) only repeats Omont's entry for the two leaves (reported by a parallel session, not opened here).
 
 ## Second readers (25 Dec 2026)
 

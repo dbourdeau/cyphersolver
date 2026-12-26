@@ -46,7 +46,7 @@ KIND_NOTES = {
 
 # Folders the rules below cannot place from their name.
 OVERRIDE = {
-    'harness': 'tooling', 'sweep_2026-12-18_qalamos': CROSS, 'sweep_2026-12-24_penn_ljs455': US,
+    'harness': 'tooling', 'sweep_2026-12-18_qalamos': CROSS, 'sweep_2026-12-24_penn_ljs455': US, 'sweep_2026-12-25_bnf_greek': FR,
     'archive_sweep_2026-10': 'tooling',
     'catalogue_review_20261020': 'vetting', 'sweep_2026-11-22_catalogue_review_pr910': CROSS, 'frame_check_2026-10': 'vetting', 'latam_vetting': 'vetting',
     'verify_2026-10': 'vetting',
