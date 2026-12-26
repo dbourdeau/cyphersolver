@@ -8,9 +8,9 @@ I used the numbered 44-sign tables in the Kagoshima research as a control agains
 
 | JACAR | Assessment |
 |---|---|
-| [C09081642500](https://www.jacar.archives.go.jp/das/image/C09081642500) | Osaka, 1877. The first page has 十八 in the margin. Table 18 yields a connected opening including Sanjō, Kido and Ōkubo. Excluded as readable with the documented table. |
-| [C09082601100](https://www.jacar.archives.go.jp/das/image/C09082601100) | March–April 1877 file. Table 5 gives a coherent opening after the heading. The catalogue transcription also contains ordinary kana prose. |
-| [C09082601200](https://www.jacar.archives.go.jp/das/image/C09082601200) | The number 9 sheet has two adjacent sizes of writing in parallel columns. The catalogue text merges them. Hold for separation of the lines. |
+| [C09081642500](https://www.jacar.archives.go.jp/das/image/C09081642500) | Osaka, 1877. The first page has 十八 in the margin. Table 18 yields a connected opening including Sanjō, Kido and Ōkubo. Excluded as readable with the documented table. Read in part in `targets/armykana1877` (26 Dec 2026). |
+| [C09082601100](https://www.jacar.archives.go.jp/das/image/C09082601100) | March–April 1877 file. Table 5 gives a coherent opening after the heading. The catalogue transcription also contains ordinary kana prose. Read in part in `targets/armykana1877` (26 Dec 2026). |
+| [C09082601200](https://www.jacar.archives.go.jp/das/image/C09082601200) | The number 9 sheet has two adjacent sizes of writing in parallel columns. The catalogue text merges them. Hold for separation of the lines. Read in part in `targets/armykana1877` (26 Dec 2026). |
 | [C04028022400](https://www.jacar.archives.go.jp/das/image/C04028022400) | 1878. Clear kana and a dated closing. The heading alone cannot establish an unread passage. |
 | [C08052897400](https://www.jacar.archives.go.jp/das/image/C08052897400) | 1883 file. Dense adjacent writing and a separate closing page. Hold for column comparison. |
 

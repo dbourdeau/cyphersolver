@@ -15,7 +15,7 @@ Gemini, issues #3974, #4131, #4132, #4133, #4134, CC BY 4.0. No person has check
 ## The four letters added on 26 December 2026 (#4131-#4134)
 
 - **5 October 1602.** Du Tour was coldly received in Scotland. He is to be patient, trust few people, and find out what James is negotiating in Spain.
-- **13 March 1603.** Beaumont has asked Elizabeth about a league with James; she took no pleasure in it. The Pope wants all Catholic princes to join against
+- **13 March 1603.** Beaumont has asked Elizabeth about a league with James; she took no pleasure in it. The Pope wants all Christian princes ("tous les princes crestiens") to join against
   James in the English succession, and Henri says he has resisted this. Du Tour is to watch the quarrel between James and his wife, and to be careful with the bishop of Vaison.
 - **4 April 1603, the King.** Elizabeth is ill. Du Tour is to offer James help in the succession, and to go with him if he leaves for England.
 - **4 April 1603, Villeroy.** The same with more colour: "Nous avons icy la puce en l'oreille". The Pope's plan against James was refused by the King.
