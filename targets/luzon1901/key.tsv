@@ -1,0 +1,68 @@
+# luzon1901 key: sign code (as in transcription.txt) -> letter. One sign, one letter, except two signs with two values
+#   (II = m or u; {F} = p or f), declared in replay.py as POLYPHONY and shown in the column other_value.
+# Recovered from the ciphertext alone (work/decode/openfast.py, run 1: annealing on letter trigrams of the word list, no
+#   values given); rare signs were then valued by a hill-climb on dictionary hits (solve.py climb, run 2), with the plain
+#   stroke given l. The US clerk's partial key on frame 1051 (a-o, with j, k blank) was used only as a check: it agrees on
+#   10 of its 12 legible letters (a c d e g h l m n o) and differs on b and f; the l counts only if his L-shaped sign is our
+#   tall stroke and not the rare sign {L}.
+# "NOT FIXED": the climb gave the same score in all six restarts with different values for this sign; the value is the
+#   first restart's and should not be trusted. No value: the sign is too rare to value; entries with it stay unread.
+# occurrences = settled readings in transcription.txt; undecided = places where it is one of the alternatives in [a|b].
+# A run of four plain strokes (IIII, 5 places, all in unread entries) is split by the decoder into I/II/III in every way.
+sign	letter	other_value	occurrences	undecided	shape	basis
+aI	a		236	5	stroke with a bar on its left	cipher alone (run 1); clerk a
+.	e		207	2	dot	cipher alone (run 1); clerk e
+:	i		199	1	two dots	cipher alone (run 1); clerk i
+III	o		189	1	three plain strokes	cipher alone (run 1); clerk o
+:I	r		168	2	stroke with a dot above and below	cipher alone (run 1)
+Ib	n		127	2	stroke with a bar on its right at mid-height	cipher alone (run 1); clerk n
+Ib~	n		0	0	the same with an overline (ñ)	PLAN.md Addendum 2, before the second count
+{c}	c		119	1	c-shape, small or large (one sign, ADJ_classes rule 1 and 10)	cipher alone (run 1); clerk c
+II	m	u	107	6	two plain strokes standing apart	cipher alone (run 1) (m); clerk m; second value u from readings (guerra, buena, distinguir)
+D3	s		105	1	three dots	cipher alone (run 1)
+{T}	t		91	3	stroke with a cap (two-sided or 7-shaped; one sign, ADJ_classes rule 4)	cipher alone (run 1)
+{F}	p	f	63	1	two high bars on the right, stem descending	cipher alone (run 1) (p); clerk F = f; second value f from readings (fustigar, floricultura, fortuito)
+aaI	d		64	0	stroke with two bars on its left	cipher alone (run 1); clerk d
+{l}	l		52	6	tall or bowed stroke	cipher alone (run 1)
+{g}	g		48	1	g-shape with a looped descender	cipher alone (run 1); clerk g
+I	l		24	11	single plain stroke	run 2 (clerk l given to the plain stroke); run 1 gave j
+Ibb	b		28	3	stroke with two low bars on its right	cipher alone (run 1); the clerk draws b as a b-shape: disagrees
+{u}	u		24	4	two strokes joined at the foot	cipher alone (run 1)
+V	v		16	0	v-shape	cipher alone (run 1)
+D4	h		10	0	four dots	cipher alone (run 1); clerk h
+Ibd	f		9	0	long stem descending below the line, one bar on its right	cipher alone (run 1)
+{z}	z		8	0	z-shape, small or large	cipher alone (run 1)
+CROSS	x		4	0	cross	cipher alone (run 1)
+{q}	q		6	1	q-shape with a straight descender	cipher alone (run 1)
+{r}	y		8	0	stroke whose top turns right into a flag	cipher alone (run 1). Reads no entry; with t, four entries would read (estadista, austero, epitafio, prístinas), but the shape judge rules it a separate sign (CL_classes2.md): open
+X	a		4	4	stroke crossed by a bar on both sides	run 2 climb, the same in 6 of 6 restarts
+.I	i		6	1	dot over a stroke that ends at the line	run 2 climb, 6 of 6 restarts
+{j}	j		5	1	dot over a stem descending below the line	run 2 climb, 6 of 6 restarts
+{a}	d		4	0	small raised a-shape	run 2 climb, 6 of 6 restarts
+{b}	b		2	1	b-shape	run 2 climb, 6 of 6 restarts
+I.	c		4	1	stroke over a dot	run 2 climb: NOT FIXED (c in 1 of 6 restarts, all scoring the same); carries the read word "ca" (R02.2)
+PDESC	q		2	0	plain long descender (T1/T2 shared code)	run 2 climb: NOT FIXED (2 of 6 restarts); reads no entry
+{o}	i		2	1	tall narrow closed loop	run 2 climb: NOT FIXED (2 of 6 restarts); carries the read group "barias" (R01.3)
+{y}	p		4	0	y-shape	run 2 climb: NOT FIXED (1 of 6 restarts). Context gives y (hay R01.3, leyes and reyes R07.4); the frozen value p is kept, and the reading marks le[y]es as an emendation
+{d}	z		4	0	d-shape	run 2 climb: NOT FIXED (1 of 6 restarts). Context gives d (dieta R19.3, duermen R21.3); kept as frozen, nothing counted rests on it
+{L}			2	0	stem with a horizontal foot to the right and a top serif (CL_classes2.md: not the tall stroke)	no value in the frozen key. The clerk writes l with an L-shaped sign; with l, R26.1 and R26.2 read lucubración and lares (not counted)
+{N}			0	2	N-like sign (undecided with II)	no value
+{n}			1	1	n-like sign	no value
+{B}			1	0	B-like sign	no value
+{D}			1	0	D-like sign	no value
+{A}			1	0	A-like sign	no value
+{H}			1	0	H-like sign	no value
+{E}			0	1	E-like sign	no value
+{p}			1	0	p-like sign	no value
+J			2	0	stem with a bar at its foot to the left	no value
+LD			1	1	long plain descender, no dot	no value
+XD			1	0	long descending stem crossed by a short bar	no value (f would give inferir, R27.1)
+DDASH			1	0	dot over a short dash	no value
+I~			2	0	plain stroke with an overline	no value (R10.1 reads desdeñar if it is a tilde over n)
+{c}~			1	0	c with an overline	no value
+T1Z5			1	0	see work/blind/frozen/T1_signs.md	no value
+T1Z9			1	0	see T1_signs.md	no value
+T2Z4			1	0	see T2_signs.md	no value
+T2Z11			1	0	see T2_signs.md	no value
+Z2			1	0	T2 code left raw in one line (T2_signs.md: three dots)	no value
+{adj}			1	0	the plain abbreviation "adj" written inside an entry	plain, not cipher
