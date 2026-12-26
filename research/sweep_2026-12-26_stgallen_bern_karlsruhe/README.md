@@ -52,6 +52,32 @@ QUAE NON INTELLEGIT*. The black arms, from the centre outward: *mulierem erantem
 *viam navis in mari*; small letters *in eccl(esia)*, *in Xpo*. That is Proverbs 30, 18-19, the things Solomon does not understand. The last
 letters of the arm *in mari* (NON?) are uncertain. Two web searches found no printed solution; the literature on figure poems was not searched. No folder made: it is not a cipher.
 
+## Paris, BnF, Latin 12048 (Gellone Sacramentary), f. 264r
+
+Row of the BnF early Latin sweep (25 Dec 2026). Seen at native resolution on 26 Dec 2026 (Gallica view 529, `openapi.bnf.fr`, no block).
+
+**ANNI is not part of the cipher.** The painted title above it ends *PER CIRCULU*: P with the bar for *per*, then square C with a small i in it, R,
+square C with a small u in it, L, U. The red *ANNI* completes it: *In nomine sanctae trinitatis incipit martyrologium per circulum anni*. The
+objection in that row, that Bischoff's reading leaves *ANNI* out, falls away.
+
+**The signs** are D and omega under one bar, then six: gamma, turned N, I with long serifs, sigma, chevron, S-like sign with a double bar on
+top; then three dots. Bischoff: probably *D(e)o gratas* for *gratias*.
+
+| Sign | Bischoff | Vienna / Karlsruhe alphabet |
+|---|---|---|
+| omega | o | o, same shape: agrees |
+| gamma | g | not there; Greek g |
+| turned N | r | the r there is close (short v and a long right stroke), not the same: weak support |
+| I with serifs | a | closest is i, which has one more bar on top: does not support a |
+| sigma | t | the sigma-like signs there are s, once t; other form: no evidence |
+| chevron | a | l: disagrees. The Paris form, thin left and thick right stroke, looks like an A without its bar |
+| S with bars | s | not there; Bischoff compares the Samaritan samech |
+
+So the alphabet does not give another reading and does not prove Bischoff's. One sign agrees, one is close, one disagrees. It is at most a related mixture, not
+the same alphabet. *Deo gratias* stays the probable reading: it suits a red line under a title, and D and omega under a bar are plain. Proposal: the
+bar on the last sign marks the abbreviation *grat(ia)s* or the like, so that no slip *gratas* is needed. That cannot be proved from eight signs.
+The edition (Dumas and Deshusses, CCSL 159, 1981) was not opened; it may print the line.
+
 ## Other flagged pages seen
 
 | Page | Flag | Verdict |
@@ -99,7 +125,7 @@ letters of the arm *in mari* (NON?) are uncertain. Two web searches found no pri
 - `known.py`: 340 appears only as a comparison piece for Clm 6411; no hit for Aug. perg. 176, Cod. Sang. 28, 552, 731, 899. DECODE: no record under St. Gallen, Bern or Karlsruhe names.
 - Derolez, *Runica manuscripta*: only as cited by e-codices.
 
-Pages opened: 36 (21 St. Gallen, 7 Bern, 8 Karlsruhe) and 11 of Vienna 2223, five of them only to find the leaf numbers. Limit 60.
+Pages opened: 36 (21 St. Gallen, 7 Bern, 8 Karlsruhe) 11 of Vienna 2223, five of them only to find the leaf numbers, and 1 of Paris lat. 12048. Limit 60.
 
 ## Routes
 
@@ -112,7 +138,7 @@ Scripts: `fetch.py`, `ecimg.py` (e-codices pages), `blbimg.py` (BLB pages), `blb
 ## Left
 
 1. Bischoff in *Libri Sancti Kyliani* (1952) 52 f.: does he print the Karlsruhe text? Must be answered before the reading is called new.
-2. The Vienna alphabet was tried on Clm 6411, f. 1r the same day: no reading (`research/clm6411/NOTES.md`). Proposal: try it on Paris
-   lat. 12048, f. 264r.
+2. The Vienna alphabet was tried the same day on the two other pages that Bischoff places near it: Clm 6411, f. 1r, no reading
+   (`research/clm6411/NOTES.md`), and Paris lat. 12048, f. 264r (next section).
 3. Bischoff's reprint with additions (*Mittelalterliche Studien* III, 1981) and Nievergelt's book on scratched runes were not opened.
 4. The hand of the strip in Aug. perg. 176 needs a date from a palaeographer.

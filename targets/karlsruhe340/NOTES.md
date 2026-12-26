@@ -77,5 +77,6 @@ None in the two red lines. Bischoff 1952 not seen (print only, not found online)
 ## Escalation
 
 - siblings: Vienna 2223, five places, used. Clm 6411, f. 1r, placed near this alphabet by Bischoff, was tried on 26 Dec 2026 and does not
-  read with it (`research/clm6411/NOTES.md`). Paris lat. 12048 (Gellone), f. 264r: not tried.
+  read with it (`research/clm6411/NOTES.md`). Paris lat. 12048 (Gellone), f. 264r, was compared the
+  same day: only omega agrees for certain, so it is not the same alphabet (sweep README).
 - next: open *Libri Sancti Kyliani* 52 f.
