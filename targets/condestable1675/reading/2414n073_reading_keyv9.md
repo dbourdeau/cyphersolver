@@ -1,6 +1,6 @@
 # 2414n073: the Constable of Castile to the Duke of Villahermosa, 13 Feb 1675, Mss/2414 no. 73 (vol. 7 images 220 R-221 R), read with key v9
 
-26 Dec 2026, last: three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone. No other word changed.
+26 Dec 2026, last: three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone. 68 = *ol* gives *oluida-* on 221L l20. *de* on 220R l11 has a blank written over its group, which cancels it (the text is "mil reales"), so it is a hole.
 
 Strict count of 22 Dec 2026 (after the independent check): `scripts/judge.py` now aligns each letter as one stream, so every group of a judged line belongs to a word: a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. The departure marks were set again by the judge (2 lines); the words of the reading are unchanged.
 
@@ -28,7 +28,7 @@ once per half.
 
 **220R l10** -«lla»[emend: uy = por in key v9; lla by sense] letras de ochocientos [?: re r a]
 
-**220R l11** [?: le s] de mil reales de a ocho
+**220R l11** [?: le s] [?: de, cancelled by the sign above it] mil reales de a ocho
 
 **220R l12** y como V.E. sabra meior y a mi
 
@@ -90,7 +90,7 @@ once per half.
 
 **221L l19** puedan unirse con V.E. para cu-
 
-**221L l20** -«alsera»[emend: 65 = al y = s 21 = e 9 = r in key v8; alsera by sense] accidente no «oluida-»[emend: no group of this line gives it in key v8; oluida by sense]
+**221L l20** -«alsera»[emend: 65 = al y = s 21 = e 9 = r in key v8; alsera by sense] accidente no oluida-
 
 **221L l21** -ndo a Bruxelas pues deue V.E. estar
 

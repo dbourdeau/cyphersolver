@@ -2,7 +2,7 @@
 
 26 Dec 2026, last: **265 of 273 words (0.971) from the image alone; 269 (0.985) with the sentence as well.** Read with key v9c (`verification/KEY_V9C.md`). *la suya* (94R l10) and
 *solo* (95L l1) are corrected on the image; *Conde*, *tenido*, *negocios* and *planta* stay marked, because the ink leaves a second shape open in one sign of each (`verification/LOOK_2414n034.md`).
-*tamuien* is now written as the cipher has it. The lines below that name key v8 or v9 describe earlier states.
+*tamuien* and *olgareme* (holgareme) are written as the cipher has them. The lines below that name key v8 or v9 describe earlier states.
 
 26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
 
@@ -22,7 +22,7 @@ once per half.
 
 ## Text
 
-**94R l5** al tienpo que llego la carta de el «Conde»[emend: no group of this line gives it in key v8; Conde by sense]
+**94R l5** al tienpo que llego la carta de el «Conde»[emend: tres = conde, but the ink also allows a b (tres or bel); Conde by sense]
 
 **94R l6** de Monterey en que daua cuenta de
 
@@ -68,7 +68,7 @@ once per half.
 
 **95L l7** muy uien me parecen las amistade-
 
-**95L l8** -s que V.E. ha aiustado holgareme te-
+**95L l8** -s que V.E. ha aiustado olgareme te-
 
 **95L l9** -«nga»[emend: 45 = ga in key v8; nga by sense] buena mano V.E. en hacer amigos
 
@@ -92,7 +92,7 @@ once per half.
 
 **95L l19** -os sin tener cosa particular
 
-**95L l20** «que»[emend: f = que f = que in key v9; que by sense] añadir en quanto a «negocios»[emend: no group of this line gives it in key v8; negocios by sense]
+**95L l20** «que»[emend: f = que f = que in key v9; que by sense] añadir en quanto a «negocios»[emend: el = ne, then 48 = go or 18 = b, 42 = ci, ot = os; negocios by sense]
 
 **95L l21** el señor don Juan pasa a Meci-
 

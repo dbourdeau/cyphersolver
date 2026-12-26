@@ -270,7 +270,7 @@ once per half.
 
 **277L l7** proponerlas
 
-**277L l8** a todas estas racones creo la[?: a group lost]
+**277L l8** [?: a, cancelled by the sign above it] todas estas racones creo la[?: a group lost]
 
 **277L l9** tendra V.E. mui presentes [?: po ro, a group lost]
 

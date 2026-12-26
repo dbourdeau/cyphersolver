@@ -1,6 +1,6 @@
 # 2414n089: the Constable of Castile to the Duke of Villahermosa, 8 May 1675, Mss/2414 no. 89 (vol. 7 images 274 R-275 R), read with key v9
 
-26 Dec 2026, last: 68 = *hol* (key v9c, `verification/KEY_V9C.md`) gives *holge* on 274R l18, and three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone.
+26 Dec 2026, last: 68 = *ol* (key v9c, `verification/KEY_V9C.md`) gives *olge* (holgé) on 274R l18; *si* on 275L l17 has a blank written over its group, which cancels it, so it is a hole, and three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone.
 
 26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
 
@@ -48,7 +48,7 @@ once per half.
 
 **274R l17** -or es que es tarde para la enmienda
 
-**274R l18** desde aca yo me holge de
+**274R l18** desde aca yo me olge de
 
 **274R l19** uer la carta de V.E. de el correo pasa-
 
@@ -90,7 +90,7 @@ once per half.
 
 **275L l16** queda se trauaxando en poner
 
-**275L l17** corientes las letras y si[?: a group lost]
+**275L l17** corientes las letras y [?: si, cancelled by the sign above it; then a group lost]
 
 **275L l18** sin esperanca de «conseguirlo»[emend: no group of this line gives it in key v9; conseguirlo by sense]
 
