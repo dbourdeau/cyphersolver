@@ -71,10 +71,13 @@ with the money and letters; Krumel to come; the lord's envoy will be there; Hein
 - blotted sign before "=" (letter 2 l. 1) - read: [?rent[m]eister]; checked: image, decode, transcription; pass A {del:?}; probable.
 - end of the address on fol. 120v (in clear) - read: Russeb[ruch]; checked: image, decode (not cipher), transcription; cramped, -ruch or -ruck; fol. 112v writes Russebruch; provisional.
 
+## Blind sign check (26 Dec 2026)
+See blind_sign_check.md: 599 of 633 words sure (letter 1 516/545, letter 2 83/88), still read in part. The status paragraph above gives the figures of 1 December.
+
 ## Remaining gaps
 - Letter 1 r18, first word "3rude" - blocker: too-short; its first sign occurs only here, so the key cannot fix its value ("brude" or "frunde" both fit); retried with the frozen key on 1 Dec 2026.
 - Letter 1 r18 "sen" and r35 "gedin"; letter 2 l. 9 "dame" - blocker: needs-physical-access; the frozen key decodes them, but the letters give no known word ("sin"/"den"? "gedinge"? a name or "dan me"?); the strokes need checking on the original, or by a palaeographer on the photographs, which are private and not in this repository.
-- The 69 words moved from sure to probable on the strict count (37 on the d/b choice alone, 32 where the passes disagree or one stroke was corrected; strict_count.md) - blocker: not-attempted; each reads by sense and none is a hole. A blind shape plate from the private photographs (L against I for d/b, and the single strokes), as on boissiran1726, ercole1544 and villeneuve1737maurepas, is the open route and could settle many of them (re-blocked from needs-physical-access at the integration of PR #777; decision by Daniel Bourdeau, 2 Dec 2026).
+- 19 words still probable after the blind sign check of 26 December (blind_sign_check.md); 50 of the 69 moved words are sure again - blocker: not-attempted for a palaeographer reading of the rest.
 
 ## Escalation
 - [x] siblings: fol. 1-74 and 109-121 of the file photographed and opened; fol. 112v (clear address to Russebruch and Hucking) and fol. 115 (Wilhelm van Flodorp) used.

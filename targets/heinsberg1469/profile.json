@@ -209,6 +209,15 @@
    "kind": "verification",
    "what": "Claims review of docs/heinsberg1469.html by a separate reader; fixes applied: fraction_read_unit words (extent shown as cipher words); lexical coverage defined by letters (PREREG section 5); the 12 spot-checked places stated; '69 words moved from sure to probable' wording on page and ledgers; the unmet precondition noted in the glance; controls 0.073 (MEASURE.txt 0.0726) in the letter-2 review note; hero strip limited to letter 1.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind shape test of the disputed signs by two model readers, then whole-word test where the number of signs was disputed (blind_sign_check.md): 50 of the 69 moved words back to sure, 549 -> 599 of 633.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -252,10 +261,10 @@
    "key recovered",
    "sender or date identified"
   ],
-  "fraction_read": 0.867,
+  "fraction_read": 0.946,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "strict_count.md: sure words only, a word being sure when both blind passes give it with the frozen key; (473 + 76) / (545 + 88) = 0.867. Lenient count 618/633 = 0.976.",
+  "fraction_read_source": "strict_count.md and blind_sign_check.md: sure words are those both blind passes give with the frozen key (549 of 633), plus 50 words whose disputed signs two further blind model readers identified as the key requires (26 Dec 2026): 599 of 633. Lenient count 618/633 = 0.976.",
   "verification": [
    "matched control",
    "independent verification",
@@ -299,9 +308,9 @@
     "detail": "Decoded by the frozen key but no known word; the strokes need checking on the original or by a palaeographer on the private photographs."
    },
    {
-    "item": "69 words moved from sure to probable on the strict count (37 on the d/b choice alone)",
+    "item": "19 words still probable after the strict count and the blind sign check",
     "blocker": "not-attempted",
-    "detail": "Each reads by sense and none is a hole. Not an outside blocker (decision by Daniel Bourdeau, 2 Dec 2026, integration of PR #777): the contributor holds the photographs, and the d/b question is one of telling two strokes apart (L against I); a blind shape plate from the private photographs, as on boissiran1726, ercole1544 and villeneuve1737maurepas, is the open route and can settle many of them (strict_count.md)."
+    "detail": "Six have a letter with no sign on the page; the others show another sign than the reading needs, or did not pass both readers (blind_sign_check.md)."
    }
   ],
   "texts": [
@@ -321,7 +330,7 @@
     "language": "de",
     "state": "read in part",
     "summary": "To his officer: Krumel's loan. Ask him to wait a month or six weeks, or else take his money and return the letters of debt with a sealed receipt; his letters stipulate Electors' gulden struck before their date, so offer four gulden per hundred as surcharge in other coin; find out what bond the new lenders want, whether Godart von Flodrop will lend for the redemption, and ask the Vogt of Roermond not to press for his money now.",
-    "note": "545 words, strict count: 473 sure (86.8 %), 67 probable, 2 restored, 3 unresolved (lenient count 533 sure, 97.8 %; strict_count.md).",
+    "note": "545 words, strict count: 473 sure (86.8 %), 67 probable, 2 restored, 3 unresolved (lenient count 533 sure, 97.8 %; strict_count.md). 26 Dec 2026, blind sign check (blind_sign_check.md): 516 of 545 sure (94.7 %).",
     "reading_review": {
      "grade": "A",
      "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
@@ -330,7 +339,7 @@
      "independent": true,
      "note": "Restated 2 Dec 2026 at the integration of PR #777 (replaces the reviewer's block of 18 Nov 2026, whose figures 535/546 predate the strict recount). reading_120.md read again as sentences against translation_120.md: coherent 15th-century German over the letter (Krumel's loan, deferment of a month or six weeks, Electors' gulden, four per hundred, Godart von Flodrop, the Vogt of Roermond); holes are scattered single words, none clustered. Grade A kept: the change is in the count, not in the coherence. Strict count (strict_count.md: a word stays sure only if both blind passes give it under heldout/KEY_frozen.tsv): 473 of 545 words sure (0.868), 67 probable, 2 restored, 3 unresolved; lenient count for comparison 533/545 (0.978). Read in part. The 60 words moved to probable were not recounted one by one here. A decoder written by the reviewer from heldout/KEY_frozen.tsv reproduced decryption_120_passA/B.txt on 18 Nov. Apart from 12 places spot-checked on the photographs by the reviewer (NOTES, Transcription doubts), the transcription has not been checked against them, and no person has checked it. A model's reading."
     },
-    "read_share": 0.868
+    "read_share": 0.947
    },
    {
     "doc": "fol121_letter2",
@@ -348,7 +357,7 @@
     "language": "de",
     "state": "read in part",
     "summary": "To his officer: come to Aachen on Friday evening or Saturday morning with Hucking the rent-master, the money and the needed letters; tell Krumel to come too; the lord's envoy will be there; keep Heinsberg safe meanwhile.",
-    "note": "88 words, strict count: 76 sure (86.4 %), 11 probable, 0 restored, 1 unresolved (lenient count 85 sure, 96.6 %; strict_count.md).",
+    "note": "88 words, strict count: 76 sure (86.4 %), 11 probable, 0 restored, 1 unresolved (lenient count 85 sure, 96.6 %; strict_count.md). 26 Dec 2026, blind sign check (blind_sign_check.md): 83 of 88 sure (94.3 %).",
     "reading_review": {
      "grade": "A",
      "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
@@ -357,7 +366,7 @@
      "independent": true,
      "note": "Restated 2 Dec 2026 at the integration of PR #777 (replaces the reviewer's block of 18 Nov 2026, whose figures 85/88 predate the strict recount). reading_121.md read again as sentences against translation_121.md: one connected instruction (Aachen on Friday evening or Saturday morning with Hucking, the money and the letters; Krumel to come; keep Heinsberg safe). Grade A kept. Strict count (strict_count.md): 76 of 88 words sure (0.864), 11 probable, 1 unresolved; lenient count for comparison 85/88 (0.966). Read in part. The reviewer's own decoder reproduced decryption_121_passA/B.txt and the held-out measure (0.580 / 0.548, controls at most 0.073) on 18 Nov. Apart from 12 places spot-checked on the photographs by the reviewer (NOTES, Transcription doubts), the transcription has not been checked against them, and no person has checked it. A model's reading."
     },
-    "read_share": 0.864
+    "read_share": 0.943
    }
   ]
  }
