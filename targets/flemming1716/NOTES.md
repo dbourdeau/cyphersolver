@@ -15,7 +15,7 @@ under a rule written first, 6 Dec 2026; the test figures were not re-scored). Ov
 `scripts/count.py` with the repository's measure (`research/reading_audit/v10_relabel.py`); the same measure on the
 readings as they stood before gives 555 of 769 (0.722), the difference from 0.782 being the word counts of the older
 measure. Every supplied or corrected letter, guessed word, unvalued code and doubtful group is still a hole. Key v2
-came after every held-out test of 5 Dec 2026; **on 26 Dec 2026 it passed its own frozen held-out test** on a letter transcribed after the freeze (copy of a letter of "170", Wusterhausen, 10 Sept 1716): word cover 0.715 against a bar of 0.65, best of 200 shuffled keys 0.121 (section below). With that letter (152 of 198 words) every counted reading gives 1,216 of 1,458 (0.834). Further cipher items in both volumes await transcription:
+came after every held-out test of 5 Dec 2026; **on 26 Dec 2026 it passed its own frozen held-out test** on a letter transcribed after the freeze (copy of a letter of "170", Wusterhausen, 10 Sept 1716): word cover 0.715 against a bar of 0.65, best of 200 shuffled keys 0.121 (section below). With that letter (171 of 198 words under the counting rule of 26 Dec 2026; 152 from the image alone) every counted reading gives 1,235 of 1,458 (0.847; 1,216, 0.834, from the image alone; the rule is not yet applied to the older readings). Further cipher items in both volumes await transcription:
 the archive's image server reset every connection from this session's network (19 Dec 2026), so no image could be
 checked or transcribed this round. No printed reading of these letters was found.
 
@@ -184,9 +184,11 @@ hash, checks the round-1 manifest, and reruns all seven tests: every figure abov
   0.70-0.84 (calibration on training data only, `verification/holdout_v2/calibrate.py`; the key file for the tool is made by `mk_holdout_key.py`), so the letter reads as well as the training letters.
 - **Reading** (`reading/04-0109.md`, made after the measurement): 152 of 198 cipher words by the repository's measure
   (0.768). Holes: 8 codes with no value (170, 199, 424, 479, 480, 481, 497, 498), 22 words at doubtful groups, and slips.
-  A context test (after the count, not counted) settles 22 of the doubtful words where exactly one reading the image
-  allows gives the wanted letter; with them, and the two one-stroke places t[o]ur (61/67) and [l]uy (112/117), it would be
-  176 of 198 (0.889).
+  **Under the counting rule of 26 Dec 2026** (a doubtful group counts when the reading that gives the word is in both
+  blind readers' shapes, written before decoding, and no other shape fits; key v2 frozen beforehand) 19 more words count:
+  **171 of 198 (0.864)**; from the image alone 152 of 198 (0.768). The table is in `reading/04-0109.md`. Three further
+  words fit only a shape that one reader gave, and t[o]ur and [l]uy are one-stroke readings with no frozen shortlist: they
+  stay holes.
 - **What it says.** The writer hunts with Frederick William I at Königs Wusterhausen and presses him about the raids of the
   Polish confederates on Prussian land. The king has ordered the Dörffling dragoons to double their posts, will not
   "write to that rabble", has had Lölhöffel write to Gniazdowski, and threatens reprisals; he wants the feeding of horses and
