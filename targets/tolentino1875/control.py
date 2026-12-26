@@ -1,8 +1,11 @@
-"""Could the first key be an accident? Needs numpy; under a minute.
-1. A search over all substitutions, on Spanish four-letter groups, on the real letters and on 40 shuffled copies.
+"""Could the first key be an accident? Needs numpy; about a minute.
+1. A search over all substitutions, on Spanish four-letter groups, on the real letters and on 40 shuffled copies, with
+   the same effort (12 starts) on each.
 2. Parallel text: the words that the telegram of 21 September (other key, or in clear) gives for that of 6 September,
-   as the other key gives them, unmended, and three words that Tolentino's printed clear telegram of 13 September shares with that of 14 September,
-   set letter against letter. How many letters can one key satisfy, and how many when the letters are shuffled?"""
+   as the other key gives them, unmended; then the clear words of 21 September alone, which owe nothing to either key;
+   and three words that Tolentino's printed clear telegram of 13 September shares with that of 14 September.
+   Set letter against letter: how many letters can one key satisfy, and how many when the letters are shuffled?
+3. Known keys: this key applied to the letter groups of Tolentino's telegram of 3 June 1879 (catalogue 11503)."""
 import gzip, json, pathlib, random
 from collections import Counter
 import numpy as np
@@ -78,12 +81,15 @@ def parallel(name, table):
 
 
 K = decode.key(); F = ''.join(c for d in ('_0914', '_0906') for c in decode.units(decode.body(d)) if c.isalpha()); q = quads(F)
-s, k = climb(q, 1, 12); known = sum(c in K for c in F)
+STARTS = 12
+s, k = climb(q, 1, STARTS); known = sum(c in K for c in F)
 print(f'{len(F)} letters. Best of the free search {s:.3f}; it gives the value of key.tsv for {sum(chr(97 + k[ord(c) - 97]) == K.get(c) for c in F)} of {known}')
 N = []
 for z in range(40):
-    l = list(F); random.Random(100 + z).shuffle(l); N.append(climb(quads(l), z, 4)[0])
-print(f'40 shuffled copies: best {max(N):.3f}, mean {np.mean(N):.3f}, sd {np.std(N):.3f}')
-TESTS = {'6 September against 21 September': 'mlotl=carta glrk=sale ulperl=manana mbobekr=coronel gbrfmfdl=solicita gkelolmfbe=separacton lmmkhka=accedia lokdkemfde=pretencion a=a lgl=esa fegdlemfe=instancia',
+    l = list(F); random.Random(100 + z).shuffle(l); N.append(climb(quads(l), z, STARTS)[0])
+print(f'40 shuffled copies ({STARTS} starts each, as on the real letters): best {max(N):.3f}, mean {np.mean(N):.3f}, sd {np.std(N):.3f}')
+TESTS = {'6 September against 21 September': 'mlotl=carta glrk=sale ulperl=manana mbobekr=corvnel gbrfmfdl=solicita gkelolmfbe=separacton lmmkhka=accedia lokdkemfde=pretencion a=a lgl=esa fegdlemfe=instancia',
+         '6 September against the clear words of 21 September only': 'gbrfmfdl=solicita lmmkhka=accedia lokdkemfde=pretencion fegdlemfe=instancia',
          '14 September against the printed telegram of 13 September': 'okgdbg=restos akogtuike=persiguen dolesinctclh=tranquilidad'}
 for name, t in TESTS.items(): parallel(name, [p for w in t.split() for p in zip(*w.split('='))])
+print('Catalogue 11503 (3 June 1879), letter groups joksgs pljlxge gsgav under this key:', ' '.join(''.join(K.get(c, '?') for c in w) for w in 'joksgs pljlxge gsgav'.split()))

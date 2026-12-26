@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "6 September 1875",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AHSEDENA, exp. XI/481.4/10844, PDF p. 31",
    "date": "1875-09-06",
    "year": 1875,
@@ -35,12 +35,12 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10844.pdf",
     "image_quality": "good",
-    "notes": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement."
+    "notes": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement. Not letters: a small cross above two o's (lines 3 and 4) and a capital M in the left margin of line 4."
    }
   },
   {
    "id": "14 September 1875",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "AHSEDENA, exp. XI/481.4/10844, PDF pp. 28-29",
    "date": "1875-09-14",
    "year": 1875,
@@ -108,14 +108,18 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Andrew Beling set the task and the rules. AI agents found the telegrams, copied them, found and tested the key and wrote the folder. No person has checked the images or the reading.",
+  "human_role": "Andrew Beling set the task and the rules. AI agents (models in conditions.models) found the telegrams, copied them, found and tested the keys and wrote the folders; another AI agent reviewed them. No person has checked the images or the reading.",
   "tools": [
    "targets/tolentino1875/decode.py",
    "targets/tolentino1875/control.py",
-   "docs/_replay.py"
+   "docs/_replay.py",
+   "targets/tolentino1875/errors.py",
+   "targets/tolentino1875/place.py"
   ],
   "models": [
-   "AI agents (model not named)"
+   "Claude Opus 5.6 (Anthropic), 26 Dec 2026: first copy of the three telegrams from the images, key search, tests, reading, translation and folder",
+   "Claude Opus 5.6 (Anthropic), 26 Dec 2026: blind second copy from the images, made before it saw the first copy, the keys or the readings",
+   "Claude Opus 5.5 (Anthropic), 26 Dec 2026: a cold review of the folders, and the fixes that followed it (re-examination of doubtful letters on enlargements, controls rerun)"
   ],
   "first_date": "2026-12-26",
   "last_date": "2026-12-26"
@@ -144,7 +148,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "40 shuffled copies, same free search: best -5.31 against -4.79 on the real letters (control.py).",
+   "what": "40 shuffled copies, the same free search with the same effort (12 starts each): best -5.25 (mean -5.47, sd 0.09) against -4.79 on the real letters (control.py).",
    "result": "worked"
   },
   {
@@ -153,13 +157,13 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Eleven words of 6 September against the repeat of 21 September: one key fits 57 of 70 letters, 26 at most when shuffled. Three words of 14 September against the printed clear telegram of 13 September: 25 of 27, 17 at most (control.py).",
+   "what": "Eleven words of 6 September against the repeat of 21 September, as its key gives them, unmended: one key fits 56 of 70 letters, 26 at most when shuffled. The four clear words of 21 September alone, which owe nothing to either key: 29 of 34, 17 at most. Three words of 14 September against the printed clear telegram of 13 September (a different message on the same fight): 25 of 27, 17 at most (control.py).",
    "result": "worked"
   },
   {
    "date": "2026-12-26",
    "kind": "literature search",
-   "what": "Newspapers of 1875-1876 searched for the fight at Santiago: a clear telegram and an official letter of 13 September on the same fight were found; they explain three cover words.",
+   "what": "Newspapers of 1875-1876 searched for the fight at Santiago: Tolentino's clear telegram of 13 September to the governor of Jalisco and his official letter no. 87 report the same fight in other words (a parallel, not the clear text of the cipher telegram); they suggest meanings for three cover words, which stay inferences.",
    "result": "worked"
   },
   {
@@ -171,6 +175,24 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 220 tokens, 18 types, es-modern order 4: reading -2.992 per letter; random keys -7.182 (z 5.4); key annealed onto shuffled ciphertext best -3.922 (mean -4.081, z 7.6); annealer on the real text -2.948. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The wrong letters of the mended words: 26 pairs (letter wanted, letter written) tested against American and International Morse (errors.py). American: p = 0.055 against random letters, 0.17 with the written letters shuffled among the pairs; International: nothing. No rule found; no mended word counted. Slips in reading a handwritten draft not tested (no sample of the sender's hand).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Known keys: this key applied to the letter groups of Tolentino's telegram of 3 June 1879 (catalogue 11503) gives ?reqsq ?a?axsn sqsp?: not this key (control.py).",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -204,13 +226,13 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.992; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.948"
   },
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "first_break": true,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "A solver on the ciphertext alone, then the sense. The parallel texts were used afterwards, as a test and to explain the cover words.",
+  "method_basis": "A solver on the ciphertext alone, then the sense. The parallel texts were used afterwards, as tests, and to suggest meanings for cover words. The sentences of the 6 September reading come from its repeat of 21 September (tolentino1875b), not from this key.",
   "key_file": "key.tsv",
-  "key_evidence": "The free search on shuffled letters stays far below the real text, and two parallel texts fit one single key (control.py). Four of the 18 values rest on mended words only and are marked in key.tsv.",
+  "key_evidence": "Independent of the reading: the free search on shuffled letters stays far below the real text (control.py); the four clear words of the repeat of 21 September fit one single key (29 of 34 letters, 17 at most when shuffled); three words of the printed clear telegram of 13 September fit it (25 of 27, 17 at most); docs/_validate.py passes. The second key's output fits it too (56 of 70), but that key is itself tested against this one, so the two support each other and are not independent. Four of the 18 values rest on mended words only and are marked in key.tsv.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -218,10 +240,11 @@
   "fraction_read": 0.3333,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 11 of 33 cipher words with every letter from the key (4 of 14 and 7 of 19); a mended or open word is a hole.",
+  "fraction_read_source": "decode.py --check: 11 of 33 cipher words with every letter from the key (4 of 14 and 7 of 19); a mended or open word is a hole. 7 of 33 without the words that hold a letter of doubtful shape.",
   "verification": [
    "key confirms",
-   "historical consistency"
+   "historical consistency",
+   "statistical test"
   ],
   "provenance": "contributed",
   "credits": [
@@ -253,7 +276,7 @@
    {
     "doc": "6 September 1875",
     "label": "6 September 1875: Colonel Yparra asks to leave the 23rd",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "es",
     "transcription": "transcription_0906.txt",
     "decryption": "decryption_0906.txt",
@@ -268,7 +291,7 @@
    {
     "doc": "14 September 1875",
     "label": "14 September 1875: the attack on Santiago",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "es",
     "transcription": "transcription_0914.txt",
     "decryption": "decryption_0914.txt",

@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10844.pdf",
     "image_quality": "good",
-    "notes": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement. ll is counted as one letter."
+    "notes": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement. ll is counted as one letter. In reglcsa the 4th letter is an l written over another letter."
    }
   }
  ],
@@ -73,14 +73,16 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Andrew Beling set the task and the rules. AI agents found the telegrams, copied them, found and tested the key and wrote the folder. No person has checked the images or the reading.",
+  "human_role": "Andrew Beling set the task and the rules. AI agents (models in conditions.models) found the telegrams, copied them, found and tested the keys and wrote the folders; another AI agent reviewed them. No person has checked the images or the reading.",
   "tools": [
    "targets/tolentino1875b/decode.py",
    "targets/tolentino1875b/control.py",
    "docs/_replay.py"
   ],
   "models": [
-   "AI agents (model not named)"
+   "Claude Opus 5.6 (Anthropic), 26 Dec 2026: first copy of the three telegrams from the images, key search, tests, reading, translation and folder",
+   "Claude Opus 5.6 (Anthropic), 26 Dec 2026: blind second copy from the images, made before it saw the first copy, the keys or the readings",
+   "Claude Opus 5.5 (Anthropic), 26 Dec 2026: a cold review of the folders, and the fixes that followed it (re-examination of doubtful letters on enlargements, controls rerun)"
   ],
   "first_date": "2026-12-26",
   "last_date": "2026-12-26"
@@ -109,7 +111,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "60 shuffled copies, same free search with word ends: best -1.22 against -0.98 on the real letters (control.py).",
+   "what": "60 shuffled copies, the same free search with word ends and the same effort (30 starts each): best -1.21 (mean -1.35, sd 0.07) against -1.07 on the real letters (control.py). With 8 starts the search no longer found the key on the corrected transcription; the true key scores -1.08.",
    "result": "worked"
   },
   {
@@ -118,7 +120,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Eight words against the telegram of 6 September, in another key: one key fits 33 of 40 letters, 20 at most when shuffled (control.py).",
+   "what": "Eight words against the telegram of 6 September, in another key, unmended: one key fits 32 of 40 letters, 20 at most when shuffled (control.py). Not independent of the first key, which is tested against this text.",
    "result": "worked"
   },
   {
@@ -134,8 +136,17 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 63 tokens, 15 types, es-modern order 4: reading -2.313 per letter; Verdict: too short.",
+   "what": "Statistical validation (docs/_validate.py): 63 tokens, 15 types, es-modern order 4: reading -2.637 per letter; Verdict: too short.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Known keys: this key applied to the letter groups of Tolentino's telegram of 3 June 1879 (catalogue 11503) gives ?a?ere pv?viro rerl?: not this key (control.py).",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -146,10 +157,10 @@
    "tokens": 63,
    "types": 15,
    "tokens_per_type": 4.2,
-   "score": -2.313,
+   "score": -2.637,
    "nulls": {},
    "verdict": "too short",
-   "notes": "claimed per-occurrence score -2.313; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+   "notes": "claimed per-occurrence score -2.637; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
   },
   "class": "read in part",
   "key": "partial",
@@ -157,15 +168,15 @@
   "method": "key recovered from ciphertext-only",
   "method_basis": "A solver on the ciphertext alone, then the sense. The telegram of 6 September in the other key was used afterwards, as a test.",
   "key_file": "key.tsv",
-  "key_evidence": "The free search on shuffled letters stays below the real text, and the parallel text of 6 September fits one single key (control.py). Two of the 15 values rest on a mended word only and are marked in key.tsv.",
+  "key_evidence": "The free search on shuffled letters stays below the real text (best -1.21 against -1.07), and the words of 6 September, as the first key gives them, fit one single key (32 of 40; control.py). The two keys support each other; the first key also rests on evidence of its own (the clear words of this telegram, the print, docs/_validate.py). This text is too short for docs/_validate.py. Two of the 15 values rest on mended words only and are marked in key.tsv.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.7692,
+  "fraction_read": 0.6923,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 10 of 13 cipher words with every letter from the key; a mended word is a hole.",
+  "fraction_read_source": "decode.py --check: 9 of 13 cipher words with every letter from the key; a mended word is a hole. No word read holds a letter of doubtful shape, so the count from the image alone is also 9 of 13.",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -181,9 +192,9 @@
   ],
   "gaps": [
    {
-    "item": "Three words with one wrong letter each",
+    "item": "Four words with one wrong letter each",
     "blocker": "needs-physical-access",
-    "detail": "Parra, separación, veintitrés; the wrong letters stand on the only known copy."
+    "detail": "coronel (an l written over another letter), Parra, separación, veintitrés; the wrong letters stand on the only known copy."
    }
   ],
   "texts": [
@@ -198,9 +209,9 @@
     "translation": "translation.md",
     "summary": "Colonel Yparra asks to be separated from the 23rd; if the Government refuses, it had better summon the colonel to Mexico City.",
     "cipher_words": 13,
-    "holes": 3,
-    "read_share": 0.769231,
-    "note": "9 of 13 without the one word that holds a letter of doubtful shape."
+    "holes": 4,
+    "read_share": 0.692308,
+    "note": "No word read holds a letter of doubtful shape: 9 of 13 from the image alone too."
    }
   ]
  }

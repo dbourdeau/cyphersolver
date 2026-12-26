@@ -1,8 +1,9 @@
-"""Could the second key be an accident? Needs numpy; under a minute.
+"""Could the second key be an accident? Needs numpy; about a minute.
 1. A search over all substitutions on the 13 cipher words, on Spanish letter groups with the word ends known, on the
-   real letters and on 60 shuffled copies. ll is one sign.
+   real letters and on 60 shuffled copies, with the same effort (30 starts) on each. ll is one sign.
 2. Parallel text: the words that the telegram of 6 September gives in its own key, unmended, set letter against letter. How many
-   letters can one key satisfy, and how many when the letters are shuffled?"""
+   letters can one key satisfy, and how many when the letters are shuffled?
+3. Known keys: this key applied to the letter groups of Tolentino's telegram of 3 June 1879 (catalogue 11503)."""
 import gzip, json, pathlib, random
 from collections import Counter
 import numpy as np
@@ -83,13 +84,15 @@ def parallel(name, table):
 
 
 K = {('w' if c == 'll' else c): ('l' if p == 'll' else p) for c, p in decode.key().items()}; F = [c for w in W for c in w]; q = quads(W)
-s, k = climb(q, 1, 8)
+STARTS = 30
+s, k = climb(q, 1, STARTS)
 print(f'{len(F)} signs. Best of the free search {s:.3f}; it gives the value of key.tsv for {sum(chr(97 + k[ord(c) - 97]) == K[c] for c in F)}:', ' '.join(''.join(chr(97 + k[ord(c) - 97]) for c in w) for w in W))
 N = []
 for z in range(60):
     l = F[:]; random.Random(100 + z).shuffle(l); c = []; p = 0
     for w in W: c.append(l[p:p + len(w)]); p += len(w)
-    N.append(climb(quads(c), z, 4)[0])
-print(f'60 shuffled copies: best {max(N):.3f}, mean {np.mean(N):.3f}, sd {np.std(N):.3f}')
-P = {'rogto': 'carfa', 'ioas': 'sale', 'bococo': 'ma?nla', 'regecsa': 'coronel', 'goggo': 'parra', 'ispogortec': 'senaracion', 'o': 'p', 'sio': 'asa'}
+    N.append(climb(quads(c), z, STARTS)[0])
+print(f'60 shuffled copies ({STARTS} starts each, as on the real letters): best {max(N):.3f}, mean {np.mean(N):.3f}, sd {np.std(N):.3f}')
+P = {'rogto': 'carfa', 'ioas': 'sale', 'bococo': 'ma?nla', 'reglcsa': 'coronel', 'goggo': 'parra', 'ispogortec': 'senaracion', 'o': 'p', 'sio': 'asa'}
 parallel('21 September against 6 September', [p for c, x in P.items() for p in zip(c, x) if p[1] != '?'])
+print('Catalogue 11503 (3 June 1879), letter groups joksgs pljlxge gsgav under this key:', ' '.join(''.join(decode.key().get(c, '?') for c in w) for w in 'joksgs pljlxge gsgav'.split()))
