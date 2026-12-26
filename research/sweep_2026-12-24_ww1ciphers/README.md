@@ -65,3 +65,23 @@ citations, links and status are kept here: no transcripts, scans, keys or editor
 - The Peking message pages were not opened one by one; no volume of that shelfmark was in the repository before 24 Dec 2026.
 - `held` by frame and date alone was not confirmed group by group.
 - The 742 entries that are still on the list were not rechecked.
+
+## Intake into the catalogue, 26 Dec 2026
+
+George Lasry asked for his open messages to be taken in (relayed by Daniel Bourdeau, 26 Dec 2026). His list was read again that day (1,900
+messages) and `intake.py` added **458 entries, one per message** (`intake.json`: catalogue id and page address). As before, they hold
+citation, series, link and status only.
+
+| Messages | Number | What was done |
+|---|---:|---|
+| Class `new`, still on his list | 454 | added |
+| Left his list with 19% read (PAAA RZ 201/18497, image 270) | 1 | added as "read in part, less than half" |
+| Listed after 25 Dec, no trace in the repository | 3 | added |
+| Class `new`, read or text found since 25 Dec | 32 | not added |
+| Listed after 25 Dec, Polish telegrams CAW-WBH I.301.8 | 98 | not added: all 82 of I.301.8.640 are on pages the catalogue already cites; the other 16 were not settled |
+| Listed after 25 Dec, others already traced in the repository or not settled | 16 | not added |
+| Class `check` | 35 | still to be compared by eye |
+
+Of the 62 grouped leads, 56 are closed as duplicates of the new entries and 5 as read or partly read; 12313 stays with `targets/tsingtau1914giles`.
+Scores are carried over by rule from the grouped leads. No message was viewed, and DECODE, cryptiana and the printed editions
+were still not searched. For 1900 those editions do hold clear texts: George Lasry found several of the 32 there.
