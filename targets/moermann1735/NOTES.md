@@ -40,7 +40,7 @@ One part, alphabetical in blocks: 16 to 49 and 50 to 84 single letters and nulls
 
 **The strokes under a figure (seen on image 253 and used here).** Strokes under the first figure drop as many letters from the start of the word: 1473 is *autrefois*, with five strokes *fois*; 4080 is *ils ont*, with three strokes *ont*. The lines of `key.tsv` give the value with its usual strokes. Strokes under the last figure drop letters from the end: 1624 with five strokes is *dernier* if the entry is *dernièrement* (our inference). A two-figure number underlined as a whole is a null.
 
-**Alphabetical runs met in the letters:** 330 *conf*, 332 *cong*, 339 *consi*, 340 *conso*, 343 *conte*; 1624 *dernier*, 1626 *dessus*, 1628 *devant*, 1631 *dimanche*; 1713 *fils*, 1719 *Flandre*, 1720 *fort*, 1723 *France*; 4168 *je suis*, 4170 *il est*, 4173 *ils sont*, 4188 *il a été*, 4206 *il sera*, 4212 *soit*; 4264 *deux*, 4265 *trois*, 4271 *neuf* (the letter it names is dated the 9th).
+**Alphabetical runs met in the letters:** 330 *conf*, 332 *cong*, 339 *consi*, 340 *conso*, 343 *conte*; 1624 *dernier*, 1626 *dessus*, 1628 *devant*, 1631 *dimanche*; 1713 *fils*, 1719 *Flandre*, 1720 *fort*, 1723 *France*; 4168 *je suis*, 4170 *il est*, 4173 *ils sont*, 4188 *il a été*, 4206 *il sera*, 4212 *soit*; 1343 *un*, 1344 *uni*, 1346 *voi*, 1349 *vou* (u and v are one letter); 4264 *deux*, 4265 *trois*, 4271 *neuf* (the letter it names is dated the 9th).
 
 **A second code** stands between the writer's own brackets `/:* ... :/`; it gives German words (791 *Minister*, 822 *niemand* on image 253). It is not read here.
 
@@ -80,11 +80,23 @@ For Wien 246 the class of each word is computed from its numbers (`verification/
 
 ## Key (`key.tsv`)
 
-402 lines. A (105): written above the number at the time, or its null. B (35): from Wien 215, 226, 227, probable before this work. C (218): from the sense and the alphabetical order; those of the first commit were tested as a set by test 3, those of the letters by test 5. D (44): weak.
+402 lines. A (105): written above the number at the time, or its null. B (33): from Wien 215, 226, 227, probable before this work. C (221): from the sense and the alphabetical order; those of the first commit were tested as a set by test 3, those of the letters by test 5; 303, 1140 and 1340 by no test. D (43): weak.
 
-- **Ten ghosts taken out.** The first hand writes 8 as a lying 8. The older copies of Wien 215, 226 and 227 took it for 00 or 01, and the key had 700, 1005, 1201, 3002, 3012, 7500, 10005, 10015, 10100 and 41000 beside the true 78, 1085, 1281, 382, 758, 1018 and 4188. Seen again on Wien 226 image 007 for 701, 1005, 1201, 3012 and 41000; inferred for the others, whose values are the same. The older copies in `verification/older-copies` keep their figures, as hashed: they should be copied again.
+- **Ten ghosts taken out.** The first hand writes 8 as a lying 8. The older copies of Wien 215, 226 and 227 took it for 00 or 01, and the key had 700, 1005, 1201, 3002, 3012, 7500, 10005, 10015, 10100 and 41000 beside the true 78, 1085, 1281, 382, 758, 1018 and 4188. Seen again on Wien 226 image 007 for 701, 1005, 1201, 3012 and 41000; inferred for the others, whose values are the same. The older copies in `verification/older-copies` keep their figures, as hashed; new ones are in `targets/moermann1733`.
 - **701** was *t* (grade A) for the same reason; in the letters it is *inf* (*inf-or-mé*, twice).
 - **Values changed:** 1028 *prét* (was *pré*), 1995 *pays* (with one stroke *pay-x*), 1198 *ses* (with one stroke *se*), 930 *our* (with one stroke *ou*), 4206 *il sera*.
+- **Seen again after the new copies of Wien 215, 226 and 227** (`targets/moermann1733`, 26 December 2026), each on the image and against the alphabetical order. Of these numbers only 1346 and 303 stand in the letters read here; no word changes class.
+
+  | Number | Before | Now | On the image |
+  |---|---|---|---|
+  | 303 | *chez* (B) | *che* (C) | Wien 227, 010: "Lorsque ie fus hier 303. 84. b. 34"; the 8 of 84 lies on its side. Wien 246, 043: 303 with one stroke, 84, b.34, *{trouvé} {chez}* the same person. *che-z*, as 302.84 |
+  | 629, now 623 | *gag* (A) | 623 *gag* (A); 629 taken out | Wien 215, 158: *gag* stands above 623, the last figure is a 3 |
+  | 1140 | *ri* (D) | *roi* (C) | Wien 227, 010: 55.1140.42, *l'en-d-roi-t*; 011: 71.1140.370.531, *p-ro-cur-er*, where *roi* has a letter too many; *ri* is 1129, and 1138 is *rod*, 1141 *rom* |
+  | 1340 | *voi* (A) | *visi* (C) | Wien 226, 024: 414.1340.1267.77, *des visi-te-s*; the last figure is blotted, 0 fits the order |
+  | 1346 | *voy* (B) | *voi* (A) | Wien 215, 158: *voi* stands above 1346, *r* above 76; the last figure is a 6 |
+
+  4206 and 701 were seen again too and stay: 4206 with two strokes, *s'il ne sera pas trop tard* (046); 701 with a dotted 1, no lying 8, *informé* (042, 059, and Wien 226 image 031).
+- **Not settled here:** 600 *m'* (B), 1001 *re(s)*, 1680 *exprès* and 2004 *avis* (D) are not met in any of the new copies. 600 and 1001 look like 68 and 1081 misread; the four lines are kept until each place is seen again.
 - **883, 884:** *No-c-ke-r* is written with 883 three times and 884 once; on 047 the second number is 12 where 54 is expected.
 - **Second reader, first commit only** (`verification/second-reader/`): an agent with K7 only, without our reading, proposed values for the open numbers. It agrees on most of them. *dessus*, *rien* (1129 *ri*) and *lu* (781) are its proposals.
 - **1626** was *défens* in the earlier key; the word above it on Wien 226 image 007 reads *dessus*.
@@ -101,7 +113,7 @@ For Wien 246 the class of each word is computed from its numbers (`verification/
 ## What remains
 
 - The images not seen of Wien 245, 246 (all but 042 to 048 and 053 to 060) and 253. On small images cipher shows in Wien 245 from 089 to 157, Wien 246 on 005, 029, 041, 165, 193, 197, and Wien 253 on 017 to 029, 069 to 101, 121 to 149.
-- Wien 215, 226, 227 copied again with the lying 8 in mind, then read with the extended key.
+- Wien 215, 226, 227 were copied again with the lying 8 in mind in `targets/moermann1733`; its further values are not taken over here.
 - A second reader without our reading for the letters of Wien 246: not done.
 - Wien 235 and 254 (1734 to 1736) also have drafts without words above the numbers; their code was not checked.
 

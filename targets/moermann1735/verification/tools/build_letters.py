@@ -32,6 +32,15 @@ key["701"][3] = SRC + "inf-or-mé (042, 059); the t written above on Wien 226 im
 key["4188"] = ["4188", "il a été", "A", "written above the number, Wien 226 image 007 (once misread as 41000)"]
 key["60"][3] = "underlined and without a word four times, Wien 245 image 253; the m on Wien 226 image 007 stands above 68, once misread as 60"
 
+# five numbers seen again on the images of Wien 215, 226, 227, after the copies of targets/moermann1733
+del key["629"]
+SEEN = "seen again on the image: "
+key["303"] = ["303", "che", "C", SEEN + "che-z b.34, Wien 246 image 043 (one stroke) and Wien 227 image 010 (no stroke), where 84 z had been missed (before: chez, B)"]
+key["623"] = ["623", "gag", "A", "written above the number, Wien 215 image 158 (once misread as 629)"]
+key["1140"] = ["1140", "roi", "C", SEEN + "Wien 227 image 010, l'en-d-roi-t, and order, rod 1138 < roi < rom 1141; on 011 it stands for ro in p-ro-cur-er (before: ri, D)"]
+key["1340"] = ["1340", "visi", "C", SEEN + "Wien 226 image 024, des visi-te-s, last figure blotted, and order, before un 1343; the voi above the number belongs to 1346 (before: voi, A)"]
+key["1346"] = ["1346", "voi", "A", "written above the number, Wien 215 image 158 (once misread as 1340); voy in en-voy-er (before: voy, B)"]
+
 
 def look(g, k):
     g = g.replace('.', '')
