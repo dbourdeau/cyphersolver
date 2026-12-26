@@ -1,0 +1,275 @@
+{
+ "schema_version": 1,
+ "target": "moermann1719",
+ "title": "Three Bavarian pieces, 1719-1720 (BayHStA Gesandtschaft Wien 136): the key of moermann1725 fits; two short cipher passages read",
+ "documents": [
+  {
+   "id": "wien136-14nov1719",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 136, image 010",
+   "date": "14 Nov 1719",
+   "year": 1719,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Max Emanuel, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 5,
+    "distinct": 5,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien136-14nov1719.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien136-19jun1720",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 136, image 030",
+   "date": "19 Jun 1720",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Bavarian envoys, Vienna -> Elector Max Emanuel, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 11,
+    "distinct": 10,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien136-19jun1720.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "The code of mirandola1723, moermann1720b and moermann1725: a syllabary in alphabetical order, numbers for letters, syllables, common words and names.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 302,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "moermann1725 (used), moermann1720b, mirandola1723, moermann1720 and moermann1723 (same code)",
+  "notes": "entries counts key.tsv: 300 values of moermann1725, 2 new. distinct_symbols counts the two drafts."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Words written above the numbers in the rescript of 12 June 1720 (image 028), which the draft of 19 June answers.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/tools/lire.py",
+   "verification/tools/mesurer.py",
+   "verification/tools/gloses.py",
+   "verification/tools/batir136.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two copies by blind agents at full size: the 32 cipher numbers agree; dates in clear were copied too.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Key of moermann1725, frozen, on the three images: score -2.242 on 26 pairs of neighbours, best of 200 shuffled keys -2.776, of 5,000 -2.521. Few pairs; 13 of them stand in the rescript with words above.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "The same key against the words above the numbers in the rescript: 12 of 15 as both copyists read them, best of 200 shuffled keys 2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Two drafts, 6 cipher words: 4 sure, 1 probable, 1 corrected.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues; the web searches made for moermann1725 and its follow-up gave archive finding aids only. DECODE, Cryptiana and printed works not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "fraction_read": 0.666,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 4/6; probable, supplied and open words are holes.",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "300 of 302 values from moermann1725 and its sources; 1 new from a word written above the number; 1 from the context.",
+  "first_break": false,
+  "key_evidence": "The frozen key agrees with 12 of 15 words and syllables written above the numbers in the rescript of 12 June 1720 (best shuffled key 2) and scores -2.242 on 26 pairs of numbers (best of 200 shuffled keys -2.776). The value of 523 from context has no such evidence.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "codes_open": {
+   "open": 0,
+   "total": 302,
+   "tokens_open": 0
+  },
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "volume found and brought in; copies, tests and reading by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1720",
+    "note": "words above the numbers in the rescript of 12 June 1720"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "523 Engelland",
+    "blocker": "workable",
+    "detail": "a letter with words above the numbers may confirm it"
+   },
+   {
+    "item": "rest of Wien 136, and the beginning of the draft of 14 November 1719",
+    "blocker": "workable",
+    "detail": "only images 010, 028 and 030 were fetched"
+   },
+   {
+    "item": "DECODE, Cryptiana, printed works",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wien136-14nov1719",
+    "label": "Mörmann, end of a draft, 14 November 1719",
+    "transcription": "transcription/wien136-14nov1719.txt",
+    "decryption": "decryption/wien136-14nov1719.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien136-14nov1719.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3971 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Almost all in clear; the three cipher words fit the sentence, England from context."},
+    "translation": "reading/wien136-14nov1719_en.md",
+    "summary": "A Mecklenburg envoy on Bremen and Verden; the affair concerns {England} and Hanover, so Mörmann answers in general terms. The word in braces rests on context.",
+    "cipher_markup": "**",
+    "cipher_words": 3,
+    "holes": 1,
+    "read_share": 0.666,
+    "note": "Every word that needs a value given from the context or is supplied counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien136-19jun1720",
+    "label": "Draft to Max Emanuel, 19 June 1720",
+    "transcription": "transcription/wien136-19jun1720.txt",
+    "decryption": "decryption/wien136-19jun1720.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien136-19jun1720.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3971 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Almost all in clear; the three cipher words repeat the rescript of 12 June 1720, where they are written in clear."},
+    "translation": "reading/wien136-19jun1720_en.md",
+    "summary": "Nothing more was said about the offered alliance; answers the rescript of 12 June 1720, which carries the same words in clear.",
+    "cipher_markup": "**",
+    "cipher_words": 3,
+    "holes": 1,
+    "read_share": 0.666,
+    "note": "Every word that needs a value given from the context or is supplied counts as a hole. reading_review is left to the reviewer."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
