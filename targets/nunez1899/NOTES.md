@@ -194,6 +194,12 @@ Found by tox5tox5 (CC BY 4.0), in `camacho1902_09/`: records 1a.1883.13.3146, 2a
 the translations of the time. They give 1481 code words. The code is now seen from 1893 to 1910. They are not documents of this profile and do not
 change the figures for 9926.
 
+## Word list from telegrams of 1896 to 1910, with scans (issue #4128)
+
+By Charlie Dalton, with Claude Opus 5.6 (CC BY 4.0), in `camacho1896_1910/`: 4028 entries, 4005 code words, from 330 records, each with the scan of
+the code word and the scan of the plain text. 2033 entries are not in the tables above; 33 have another value there. The words deduced without a
+translation were left out. No person has checked it. It does not change the figures for 9926 or for the telegrams of 1894 to 1899.
+
 ## Remaining gaps
 
 - ampida (L06) - blocker: no-key-material; the contemporary translator left it blank; context and Limantour's answer
