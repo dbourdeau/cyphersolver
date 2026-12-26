@@ -1,4 +1,4 @@
-# Karlsruhe No 4 (2.01.08/272, 23 Jan 1808): groups lined up by hand with the ministry's French decipherment (130r-131l). 24 Dec 2026.
+# Karlsruhe No 4 (2.01.08/272, 23 Jan 1808): groups lined up by hand with the ministry's French decipherment (130r-131l). 24 Dec 2026. Four groups corrected on 26 Dec 2026: see the last line.
 # Columns: first group index (0-based, as in no4-numbers.txt read in order), numbers of the word, word, conf.
 # conf: s = the same number(s) carry the same value in 2+ places of this letter; l = one clean placement between sure neighbours; g = guess (place or split uncertain); X = not text.
 # Anchors: Monsieur Talleyrand = 473 1321 594 68 (4 times); Manheim 267 1436 (2); vingt neuf 1211 966 (2); quitter 801 1122 + pays 913 (2); son auguste Epouse 1179 73 (1407-) 119 995 (2); Louis 597 583 (2).
@@ -19,7 +19,7 @@
 21	1088 349 1133	résultat ultérieur	g
 24	105	de	s
 25	589	la	s
-26	510?	mission	l
+26	540	mission	l
 27	915 171 594-	particulière	g
 30	381	de	s
 31	473	Monsieur	s
@@ -160,7 +160,7 @@
 183	894	ne	s
 184	1064	pouv	s
 185	1044	oir	s
-186	268? 93 774 563-	accompagner	g
+186	268? 95 774 563-	accompagner	g
 190	1179	son	s
 191	73-	au(guste)	s
 192	119	E	s
@@ -208,7 +208,7 @@
 240	966	neuf	s
 241	105	de	s
 242	157	ce	s
-243	511	mois	l
+243	541	mois	l
 244	786	pour	s
 245	1025	sa	l
 246	381	dé	s
@@ -273,8 +273,9 @@
 320	444	inté	l
 321	545-	rêts	g
 322	381	de	s
-323	621 470 607?	famille	g
-326	367	et ceux	g
+323	621 470	famille	l
+325	407	et	l
+326	367	ceux	l
 327	393	du	s
 328	426	Gouvernement	l
 329	473	Monsieur	s
@@ -331,3 +332,4 @@
 384	254	dre	l
 385	336	[end mark?]	g
 386	709 100 179 570 680 750 200 640 560 650 400 110 59 690	[padding: mostly multiples of ten]	X
+# CORRECTED 2026-12-26 with the four groups corrected in no4-numbers.txt (see its last line): row 26 510? -> 540 (mission); row 186 268? 93 774 563- -> 268? 95 774 563- (accompagner: ac com pa + 563); row 243 511 -> 541 (mois). 'famille et ceux' was two g rows, 323 '621 470 607? famille' and 326 '367 et ceux' (607 is 'mett' in the key); with 407 = et it is now 323 '621 470 famille' (621 fa + 470 Mille), 325 '407 et' and 326 '367 ceux', each one clean placement between 381 de and 393 du, so marked l.
