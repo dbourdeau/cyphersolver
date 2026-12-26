@@ -572,6 +572,15 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 - **Left, listed in the lane READMEs:** 20 Penn volumes (`penn4`); about 17 Fagel numbers and most of 2.01.08 (`nordic2`; inv. 269, 271 and 272 were paged in full and 249, 250 in part by Team CIARA, 24 Dec 2026, issue #3636; still open: 245-247, 268, 302-305, 314, 316, 327-331, 344, 356, 363A, 395, 417, 221-225, 306-308, 330-332 and 88-91); DCXXI boxes 11-17 (`mexico5`).
 - **Not done:** US newspapers (Library of Congress refusals); the Italian state archives (closed to scripts).
 
+## BnF Greek manuscripts, 25 Dec 2026 (`sweep_2026-12-25_bnf_greek`)
+
+Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément grec 223 and 636), each with its own target; one row left open (Grec 2558 f. 42r, 22 signs).
+
+- **Swept:** Ruelle's 1913 list and Omont's index; the text of 4,428 online notices (Grec, Supplément grec, Coislin); the first five and last six images of 258 digitised volumes on medicine, magic, astrology, alchemy or divination.
+- **Not swept:** the end leaves of the other 3,300 or so digitised volumes (about 36,000 images), and the insides of all volumes beyond the leaves named in a notice or a printed list. Two of the five texts were in no catalogue, so this is
+  the best vein left. Also about 800 volumes without images, the 563 shelfmarks missing from the online notices (Omont's index only), and Greek papyri.
+- **Route:** `openapi.bnf.fr` IIIF and BnF Archives et manuscrits by curl; no bot check met.
+
 ## BnF early Latin manuscripts, 5th to 9th century (25 Dec 2026, `sweep_2026-12-25_bnf_latin_early`)
 
 - **Swept:** cipher terms in Archives et manuscrits; Bischoff 1954 read in full for BnF items; first and last leaves of 12 early books. 3 rows: Latin 7503 f. 92v (numeral row, read in part by Bischoff, fuller reading proposed), Bischoff no. 59 (unread, wrong shelfmark "NAL 1489", not located), Latin 12048 f. 264r (probable reading only). Latin 2772, 2824, 974 and NAL 1443 are read.
