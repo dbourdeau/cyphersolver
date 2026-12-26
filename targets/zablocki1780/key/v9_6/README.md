@@ -1,8 +1,14 @@
-# Key v9.6 (released 24 Dec 2026)
+# Key v9.6 (released 24 Dec 2026): a record only, use key v8
+
+> **Correction, 26 December 2026.** Please use key v8 (`../v8/`). Against clear copies, v9.6 matches fewer groups than v8 in all 47
+> despatches tested, of 1789 to 1793, ten of them of 1792 (sure and probable values, the rule's line). Two values are wrong here and in v9.4 and v9.6r: **3018 is *-s***, not *-et*, and
+> **485 is *-ni***, not *-ne*. The error is ours. It came to light through the clear copies of 1789 and the comparison rule published by
+> Brice Dudout (`targets/zablocki1789/verification/clear423/`). Table and script: `../../verification/v9_6_clear/`.
+> The files below are left as frozen, so that their hashes hold.
 
 AI-checked; no person has checked this by hand.
 
-Key v9.6 refines key v8 (`../v8/`) for the later Berlin code. It was built on 19 and 20 Dec 2026, after the v7/v8
+Key v9.6 revises key v8 (`../v8/`) for the later Berlin code. It was built on 19 and 20 Dec 2026, after the v7/v8
 pre-registration, so it sits outside that protocol and has no held-out test under it. Its own tests are in the Zenodo
 note 10.5281/zenodo.25448421 (v1.0 withheld the key and gave its hashes; v1.1 releases it).
 
@@ -49,4 +55,4 @@ counted by script). The key was not run on any of them for this release.
 ## Licence and credit
 
 Text and tables CC BY 4.0, Malcolm McBratney; scripts MIT. Source: AGAD Warszawa, Zbiór Popielów (zespół 12).
-Anyone may build on this key, with credit.
+Anyone may reuse these files, with credit; for new work please use v8.

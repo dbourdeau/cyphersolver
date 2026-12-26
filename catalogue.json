@@ -60852,64 +60852,6 @@
    "repository": "lilly"
   },
   {
-   "id": 2079,
-   "counted": true,
-   "year": 1754,
-   "date": "11 Nov 1754",
-   "title": "Goshen resident → Benjamin Farar of Southington: letter \"written in code\"",
-   "correspondents": "unknown of Goshen → Benjamin Farar",
-   "place": "Goshen, Connecticut",
-   "language": "English",
-   "region": "Americas",
-   "period": "1701-1800",
-   "shelfmark": "Connecticut Historical Society, Letter to Benjamin Farar",
-   "folio_note": "1 letter",
-   "cls": "C",
-   "status": "Catalogue: \"A letter, written in code ... signed only the first and last letters of his first and last names\".",
-   "why": "A colonial Connecticut private cipher letter.",
-   "importance": 1,
-   "solvability": 4,
-   "difficulty": 2,
-   "score_note": "Scored from the archive description during the Nov 2026 US blocked-sources sweep (research/sweep_2026-11_us_blocked/); not viewed",
-   "verify": "Ask CHS for a scan.",
-   "links": [
-    {
-     "label": "ArchiveGrid record",
-     "href": "https://researchworks.oclc.org/archivegrid/collection/data/778803090"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "ArchiveGrid sweep",
-   "prior_art": "open as far as checked (3 Nov 2026: known.py on names and shelfmark; archive description says nothing of a decipherment; no edition compared)",
-   "needs_archive_scan": "yes",
-   "access_note": "Reading-room item; no scan found online",
-   "decode_ids": [],
-   "ark": "",
-   "access": "archive",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-03",
-    "by": "claude US blocked-sources sweep (research/sweep_2026-11_us_blocked/)",
-    "seen": {
-     "kind": "not online",
-     "where": "ArchiveGrid record https://researchworks.oclc.org/archivegrid/collection/data/778803090 (read 3 Nov 2026); no scan linked",
-     "extent": "1 letter, wholly in code",
-     "cipher": "Catalogue: \"A letter, written in code, addressed to Mr. Benjamin Farar of Southington, from a Goshen resident who signed only the first and last letters of his first and last names\". No decipherment mentioned."
-    },
-    "prior_art": {
-     "decode": "Not on DECODE: known.py \"Farar\" found no record.",
-     "tomokiyo": "All 320 text pages of cryptiana.web.fc2.com/code mirrored and grepped 3 Nov 2026 for Farar, Southington, Goshen: no hit on this item.",
-     "lasry": "GL.htm (repo copy and live mirror) grepped 3 Nov 2026 for Farar, Southington, Goshen: no hit. No Lasry or HistoCrypt item found by web search.",
-     "edition": "No edition known: web search of 3 Nov 2026 found no print of the letter.",
-     "literature": "The same search found Culper and Benjamin Church material on other Connecticut and Massachusetts codes, nothing on Farar."
-    },
-    "key_check": "No key known or held; private and undated in system, none to try without the image.",
-    "duplicates": "known.py \"Farar\": no hit.",
-    "verdict": "open"
-   },
-   "repository": "chs"
-  },
-  {
    "id": 2080,
    "counted": true,
    "year": 1707,
@@ -266943,7 +266885,7 @@
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, original radiogram 3810, Toruń file 3025",
    "folio_note": "PDF pp. 76–77. Separate Moscow dispatch begins on p. 76 and closes on p. 77 with the check group 50363, 28 November 1920, original number 3810 and signature Karachan, before the clear transmission service notes.",
    "cls": "B",
-   "status": "Original archival intercept visually verified. No exact reading located in the sources checked.",
+   "status": "Read in part with the column order of kopp1920no627, 18 of 46 words as received, by minimumnz (issue #4049, 26 Dec 2026); target karakhan1920no3810.",
    "why": "An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages.",
    "importance": 3,
    "solvability": 2,
@@ -267000,7 +266942,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: deciphered in part (targets/karakhan1920no3810)"
   },
   {
    "id": 6674,
@@ -398509,7 +398452,7 @@
    "solvability": 2,
    "difficulty": 3,
    "score_note": "The archive locates the material precisely. The length, key and presence of annotations require inspection.",
-   "verify": "Request both sides of GD24/5/83. Check for attached readings. Compare the clear hand and cipher with related letters and check the separate key material at GD24/1/946.",
+   "verify": "Request both sides of GD24/5/83. Check for attached readings. Compare the clear hand and cipher with related letters and check the separate key material at GD24/1/946. Look also at GD24/1/856 f. 72, which the archive's entry describes with the same date and name, from Avignon, partly in cipher (issue #4107, Joshua Farrow; the entry was not opened by the maintainers); it is probably addressed to Admiral Thomas Gordon. Key to try first: the number cipher of the Jacobite letters to Gordon, 1725-1727 (Fraser, Red Book of Grandtully II, 1868, p. 477).",
    "source": "National Records of Scotland, October 2026 catalogue extract",
    "links": [
     {
@@ -398541,7 +398484,7 @@
      "edition": "No matching published letter found in searches for Abercairny, Neper, Napier and the date. The inventory gives no gloss.",
      "literature": "No matching reading of GD24/5/83 found in web searches or the HistoCrypt and Cryptologia metadata checked."
     },
-    "key_check": "No matching key identified for GD24/5/83. The inventory does not describe the system. No test performed. The same fonds lists Jacobite keys at GD24/1/946, with no established link to the 1727 letter.",
+    "key_check": "No matching key identified for GD24/5/83. The inventory does not describe the system. No test performed. Likely key, not tested (issue #4107): the alphabet of the letters to Admiral Gordon, 1725-1727: A 37 105, B 8, C 69 128, D 4 97, E 25 48, G 7, H 20, I/J 44 90, K 6, L 35 119, M 16 93, N 38 80, O 10 75, P 5, R 33 72, S 3 28, T 41 99, U 13 88, W 40. The same fonds lists Jacobite keys at GD24/1/946, with no established link to the 1727 letter.",
     "duplicates": "No matching reference. Normalized Neper hits join unrelated adjacent words or names, including Anne Percy. The Napier search does not establish a writer.",
     "searches": [
      {
@@ -408127,8 +408070,8 @@
    },
    "repository": "unidentified",
    "scored": "vetted",
-   "known": "Vincent Johansson (issue #2814, 19 Dec 2026, with Gemini) identifies the nomenclator: Prior's letter to Jersey of 15/25 July 1699, printed in L. G. Wickham Legg, Matthew Prior (1921), App. B No. 31, p. 303, uses the same codes, with Legg's expansions: 540 went, 637 this, 865 week, 1035 the King, 1454 England; with 9 = a (HMC Bath III p. 274 footnote) that decodes 6 of the 21 groups of the Brocard run (6 of 19 distinct). Checked by the round-18 review on the archive.org text of Legg: the five codes print as he says, and the overlap is far from chance (hypergeometric p about 2e-05 for 5 of 19 distinct groups among No. 31's 30 numbers). Decoded in part, not read. His other points (corrections to two HMC p. 370 glosses, 1127 = France and 833 = our from Legg No. 31; a homophone 44 = g; Brocard = 'Tr...' (Trant) per HMC p. 360 and Legg p. 78; a separate Manchester table of 1700) are not yet checked against the calendar. warrofua (issue #3975, 25 Dec 2026, with Claude) shows that the glossed words of this code run in alphabetical columns of 110 numbers, and proposes 13 more words by that order: there is a design, the King to be e[...]d by one man who went to England last week for this design. A proposal, not proved.",
-   "open": "The other 13 codes of the run. More Prior letters in this cipher are needed; places to look (his list): the SP 78 and SP 104 France letter books of 1698-99, Longleat Prior Papers XI-XII, the Jersey papers. Check HMC Bath III p. 370 before recording his gloss corrections. A second letter in this code, or the received letter (The National Archives, SP 78/153-154), to test the 13 proposed words; 525 and 1123.",
+   "known": "Vincent Johansson (issue #2814, 19 Dec 2026, with Gemini) identifies the nomenclator: Prior's letter to Jersey of 15/25 July 1699, printed in L. G. Wickham Legg, Matthew Prior (1921), App. B No. 31, p. 303, uses the same codes, with Legg's expansions: 540 went, 637 this, 865 week, 1035 the King, 1454 England; with 9 = a (HMC Bath III p. 274 footnote) that decodes 6 of the 21 groups of the Brocard run (6 of 19 distinct). Checked by the round-18 review on the archive.org text of Legg: the five codes print as he says, and the overlap is far from chance (hypergeometric p about 2e-05 for 5 of 19 distinct groups among No. 31's 30 numbers). Decoded in part, not read. His other points (corrections to two HMC p. 370 glosses, 1127 = France and 833 = our from Legg No. 31; a homophone 44 = g; Brocard = 'Tr...' (Trant) per HMC p. 360 and Legg p. 78; a separate Manchester table of 1700) are not yet checked against the calendar. warrofua (issue #3975, 25 Dec 2026, with Claude) shows that the glossed words of this code run in alphabetical columns of 110 numbers, and proposes 13 more words by that order: there is a design, the King to be e[...]d by one man who went to England last week for this design. A proposal, not proved. On 26 Dec 2026 warrofua reports that no other printed passage in this code has any of the new words, withdraws 'execute' for 1123, and tests the letter rule on the other printed numbers of the code (it fits most, among them p. 325: 1055 Paris, 583 get or gain, 588 him); this supports the rule and proves none of the words.",
+   "open": "The other 13 codes of the run. More Prior letters in this cipher are needed; places to look (his list): the SP 78 and SP 104 France letter books of 1698-99, Longleat Prior Papers XI-XII, the Jersey papers. Check HMC Bath III p. 370 before recording his gloss corrections. A second letter in this code, or the received letter, to test the proposed words; 525 and 1123. Look in the Vernon papers, British Library Add MS 40772 (Aug-Dec 1698, Prior on ff. 1-359 passim) and Add MS 40773 (Dec 1698-May 1699); SP 78/153-154 are of later years (warrofua, issue #3975).",
    "outcome": "attempted, open: nomenclator identified (Legg 1921 No. 31; Johansson, issue #2814), 6 of 21 groups decoded",
    "as_of": "2026-12-20"
   },
@@ -528992,10 +528935,10 @@
    "importance": 3,
    "solvability": 2,
    "difficulty": 4,
-   "status": "Not solved on HCPortal. An earlier attempt in JOPPA5/hcsolve ended without plaintext.",
+   "status": "Not solved on HCPortal. An earlier attempt in JOPPA5/hcsolve ended without plaintext. 26 Dec 2026 (minimumnz, issue #4112): 80229 is the resent 80213 of 2 August 1944, and its text is probably the second half of the typed draft filed with 80212 (HCPortal 386), from \"zajatci v listoch rodinam\" on. The letter counts fit: 13 of its 285 letters are not covered by the 282 letters of that half; pieces of other telegrams of the office leave 43 or more. No key found; the exact wording sent is not known.",
    "why": "Sent three weeks before the Slovak National Uprising. The cover note says it repeats the text of an earlier telegram, 80213, so a second encipherment of the same words may exist.",
    "score_note": "Header 9285, eight lines opening AVOMU XLXAH.",
-   "verify": "Find 80213/1944 in box 42. If it survives, the two sheets are the same text in two keys.",
+   "verify": "Use the second half of the draft on HCPortal 386 as a crib for the double transposition; the sent text differs from it by a few letters. The published keys of 80263, 80264, 80267 and 80268 were tried by the contributor and do not read it. The original 80213 or another readable telegram of 2 August 1944 would help most.",
    "source": "HCPortal cryptogram list, filter Not solved, read in the browser 21 Dec 2026",
    "links": [
     {
@@ -563207,7 +563150,7 @@
   },
   {
    "id": 12247,
-   "counted": true,
+   "counted": false,
    "year": 1807,
    "date": "15 October 1807",
    "title": "Bylandt (Munich) → the Dutch foreign minister, coded despatch No 5",
@@ -563219,13 +563162,13 @@
    "shelfmark": "Nationaal Archief, 2.01.08, inv. 271, scans 26-27",
    "folio_note": "scans 26 right - 27 left: 19 lines, 201 groups of three-digit numbers (none above 999), 76 of them with a small stroke over the group; registry 'N 9 bis Exh 23 Oct 1807'",
    "cls": "A",
-   "status": "Bare, but a decipherment existed: a margin note reads 'De Ontcyffering is by de Kanselary(?) overgenomen' (the decipherment was taken over by the Chancery), and a second note '... by de Cancellary overgenomen'. Eight letters of the same code book in this volume carry the ministry's decipherment (all in French). Not on DECODE. Tried by Team CIARA (Claude Code): the two French siblings (P.S. of 29 Oct 1807, No 9 of 6 Mar 1808) give values for 32 of its 201 groups (15.9%); stopped, under our 45% line. A stroke over a number makes it a different code word (59 = votre, 59' = Munich). 25 Dec 2026 (Brice Dudout, PR #3869): code rebuilt in part from the eight deciphered letters; 75 of 130 words sure (57.6%), targets/hogendorp1808.",
+   "status": "Bare, but a decipherment existed: a margin note reads 'De Ontcyffering is by de Kanselary(?) overgenomen' (the decipherment was taken over by the Chancery), and a second note '... by de Cancellary overgenomen'. Eight letters of the same code book in this volume carry the ministry's decipherment (all in French). Not on DECODE. Tried by Team CIARA (Claude Code): the two French siblings (P.S. of 29 Oct 1807, No 9 of 6 Mar 1808) give values for 32 of its 201 groups (15.9%); stopped, under our 45% line. A stroke over a number makes it a different code word (59 = votre, 59' = Munich). 25 Dec 2026 (Brice Dudout, PR #3869): code rebuilt in part from the eight deciphered letters; 75 of 130 words sure (57.6%), targets/hogendorp1808. 26 Dec 2026 (minimumnz, issue #4111): a clear copy of the whole letter by the code clerk is in inv. 204A, scan 0254 right; the exchange is of orders of knighthood.",
    "why": "A Dutch envoy's report from the Bavarian court in October 1807, in a code with eight deciphered siblings; the decipherment of the time went to the Chancery and may survive there.",
    "importance": 3,
    "solvability": 2,
    "difficulty": 4,
    "score_note": "Scored after typing all its numbers at full zoom and testing it against two deciphered siblings (Team CIARA sweep of NA 2.01.08, 24 Dec 2026)",
-   "verify": "Look for the Chancery's copy of the decipherment; or line up all eight deciphered siblings (about 2,000 groups) and the code's shuffled alphabetical blocks before reading.",
+   "verify": "Nothing to look for: the clear copy is found (inv. 204A, scan 0254 right). Its new values still have to be put into the key of targets/hogendorp1808.",
    "links": [
     {
      "label": "inv. 271 scan 26",
@@ -563271,7 +563214,7 @@
    },
    "repository": "nanl",
    "scored": "vetted",
-   "outcome": "attempted, open: decoded, not read (targets/hogendorp1808)"
+   "outcome": "read elsewhere: clear copy by the code clerk of the time, Nationaal Archief 2.01.08 inv. 204A, scan 0254 (found by minimumnz, issue #4111; targets/hogendorp1808)"
   },
   {
    "id": 12248,
@@ -563346,7 +563289,7 @@
    "outcome": "attempted, open: decoded, not read (targets/hogendorp1808)"
   },
   {
-   "id": 12331,
+   "id": 12332,
    "counted": true,
    "region": "Central Europe",
    "score_note": "Scored after the Einsiedeln sweep, 26 Dec 2026 (research/sweep_2026-12-26_einsiedeln/)",

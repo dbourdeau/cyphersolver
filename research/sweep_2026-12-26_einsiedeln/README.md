@@ -1,8 +1,8 @@
 # Einsiedeln sweep (26 Dec 2026)
 
 Goal: unsolved ciphertext in Einsiedeln (Stiftsbibliothek and Klosterarchiv), oldest sources first. Claude session, model
-claude-opus-5-6. Two rows in `candidates.json`, one key lead in `key_leads.json`; merged as leads 12331 (Cod. 186) and 12332 (Cod. 298). Vetted
-the same day (`vetting_2026-12-26_einsiedeln`): 12331 is a catalogue entry, 12332 stays a lead. A second and a third pass the same day (below) found no further row.
+claude-opus-5-6. Two rows in `candidates.json`, one key lead in `key_leads.json`; merged as leads 12332 (Cod. 186) and 12333 (Cod. 298). Vetted
+the same day (`vetting_2026-12-26_einsiedeln`): 12332 is a catalogue entry, 12333 stays a lead. A second and a third pass the same day (below) found no further row.
 
 ## Rows, best first
 1. **Cod. 186 (1129), p. 313**, 10th/11th-c. addition in a Jerome codex. Meier 1899, p. 147: "varia addita sunt partim scriptura
@@ -58,7 +58,7 @@ recipes, music, added notes) and age. **No new cipher.** Limit: a word or two in
 
 | Codex | What was seen |
 |---|---|
-| 298, pp. 1-146 | Apart from lead 12332 (p. 1): Greek note signs of the music treatise (p. 131, p. 146), pen trials pp. 3 and 143, number ratios p. 57 |
+| 298, pp. 1-146 | Apart from lead 12333 (p. 1): Greek note signs of the music treatise (p. 131, p. 146), pen trials pp. 3 and 143, number ratios p. 57 |
 | 321, pp. 1-198 | The letter grids are moon and Easter tables. p. 73: a jotted "sol uenus mercurius luna" with two or three unread words, too short to be a lead. p. 131: Bede on finger numbers and letters |
 | 319, pp. 1-300 | p. 63: the GEBIHARDVS grid (above). Its ten letters are all different, so it could serve as a letter-for-number key (G=1, E=2, B=3 ...) or be an unfinished table: not decided, no text using it found (`key_leads.json`). pp. 166-171: Hraban on letters as numbers |
 | 29, pp. 1-239 | pp. 136-140: circles with strange words, catalogued only as "Circuli astrologici". The text beside them ("a Deo regi Salomoni mistica sacramenta ... ad restitutionem memorie") reads as **Ars notoria** figures and prayers: magic names, not a cipher. Identified here from the wording; two web searches found no notice of it, Véronèse's edition was not checked. pp. 110, 113, 119, 124: ornamental drawings |

@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://casacomum.org/visualizador?cota=10428.198",
     "image_quality": "unknown",
-    "notes": "Copy from issue #3741; the image was not seen by the maintainers."
+    "notes": "Copy from issue #3741, line by line since 26 Dec 2026; the image was not seen by the maintainers."
    }
   }
  ],
@@ -110,7 +110,7 @@
     "key matching",
     "key-structure hypothesis"
    ],
-   "what": "The contributor found the reply of Bafatá of 6 September 1934 in the same archive (10428.200, no. 616, \"Ref 396\"), with the meanings of sixteen groups written above them in pencil at the time (Indigena, Queixar, Razão, Mesmo, Propriedade, Expulsar ...). Set beside the book of 1890, they give the rule.",
+   "what": "The contributor found the reply of Bafatá of 6 September 1934 in the same archive (10428.200, no. 616, \"Ref 396\"), with the meanings written above all 23 groups at the time (Indigena, Queixar, Razão, Mesmo, Propriedade, Expulsar ...). Set beside the book of 1890, they give the rule.",
    "result": "worked"
   },
   {
@@ -126,6 +126,15 @@
     "key matching"
    ],
    "what": "Maintainers' review: the rule in a separate script gives the stated page and line for every group; 1 of the 18 different entries were already in this repository from other telegrams, and all agree; the others stand in alphabetical order between known entries. The images and these pages of the book were not opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The contributor posted the reply 10428.200 in full, with the meanings of the time over all 23 groups. Review by script: the rule gives the stated page and line for 19 of 23; four groups are slips of the sender. Kept as key evidence, not counted.",
    "result": "worked"
   }
  ],
@@ -157,8 +166,8 @@
   "gaps": [
    {
     "item": "10428-198: 80718",
-    "blocker": "illegible",
-    "detail": "no such page as sent; 80712 is Francisco; one figure"
+    "blocker": "open-codes",
+    "detail": "no such page as sent; 80712 is Francisco; the figures are clear on the scan (contributor), so a slip of the sender"
    }
   ],
   "credits": [
@@ -201,7 +210,7 @@
      "by": "PR review of #3741 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-25",
-     "note": "A clear Portuguese report. The syllable groups spell Balantas, Bambadinca, bolanha, Indjal and Nha Bijon. Francisco needs one figure corrected. The clear words come from the reading in the issue; nothing was compared with the image."
+     "note": "A clear Portuguese report. The syllable groups spell Balantas, Bambadinca, bolanha, Indjal and Nha Bijon. Francisco needs one figure corrected. The copy was not compared with the image in the review."
     }
    }
   ],

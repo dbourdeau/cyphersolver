@@ -198,7 +198,8 @@
    ],
    "what": "Key replay (replay.py with docs/_replay.py): WE025 applied to the transcription with Crawford's marks, against crawford1814_reading.md, words counted over the words of the reading that the groups carry. First run: 224 of 241 the key's output, 5 differing without a mark (conspiracy, result, means, regency, speci[fied]), and 'and' (64R07) and 'of' (65R03) supplied where no group stands. These and 'family' were then bracketed in the reading ([conspiracy], re[s]ult, mean[s], regen[c]y, spec[ified], famil[y], [and], [of]); no word changed. Final run: 225 of 241 the key's output (93.4%), 14 marked, 2 i/y ([say], famil[y]), 0 unmarked: reproduces. Counted for the read bar with every word that is not the key's output a hole, plus Rom[e] and [conspiracy] (taken by the replay for the key's output) and the five words supplied with no group ([be brought by], [and], [of]): 223 of 246 words, 0.907, under the 95% bar: read in part.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["key matching"], "what": "Crawford's coded letter of 16 December 1814 (frames 0129R-0131L, 239 numbers), which has a decipherment of the time, copied and compared by warrofua with Claude (issue #4113): 1215 = a and 1556 = e are written correctly there; none of 1512, 1276, 1474, 361, 812 occurs, so the nine supplied groups stay as they are. Filed in letter_16dec1814/, not counted.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -284,7 +285,8 @@
     "role": "pointer",
     "note": "Crawford to Madison, 1 Nov 1814 (PJM Pres. Ser. 8): the Decatur affair and Crawford's wish to keep from court, used for context",
     "source": "https://founders.archives.gov/documents/Madison/03-08-02-0298"
-   }
+   },
+    {"who": "warrofua", "role": "verification", "note": "with Anthropic Claude: the letter of 16 Dec 1814, with its decipherment of the time, copied and compared (issue #4113, CC BY 4.0)", "date": "2026-12-26", "source": "https://github.com/dbourdeau/cyphersolver/issues/4113"}
   ],
   "gaps": [
    {

@@ -20,7 +20,7 @@ This folder is the place for further letters in Code No. 14 (one key, one entry)
 
 ## The end of Poinsett's note to Sumter, 5 June 1811 (issue #4089)
 
-M121 roll 2, [frame 0219](https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M121/M121-02/M121-02-0219.jpg), left page: the copy of Poinsett's letter from Buenos Aires that Sumter sent to Washington. A clerk of the time wrote the words over the numbers as far as "the aid was promised to Elio, but counter-ordered in consequence of the Representations". Eleven numbers follow. Sumter "cannot make out" them, and the clerk notes "some mistake in the remaining figures". With the values of `key.tsv` (all of grade clerk):
+M121 roll 2, [frame 0219](https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M121/M121-02/M121-02-0219.jpg), left page: the copy of Poinsett's letter from Buenos Aires that Sumter sent to Washington. A clerk of the time wrote the words over the numbers as far as "the aid was promised to Elio, but counter-ordered in consequence of the Representations". Eleven numbers follow. A note under the text says "Sumter cannot make out the latter part of the cyphering - perhaps it belongs to another cypher - used by mistake". A second note at the foot of the page, for the sign after "Representations", says "There is some mistake in the remaining figures, as nothing can be made or understood, from the combination which they form" and is signed "D Bt" (both notes looked at on the frame, 26 Dec 2026). warrofua takes the signature for Daniel Brent, a clerk of the State Department from 1801 to 1833; this is an inference from the initials. With the values of `key.tsv` (all of grade clerk):
 
 | 1399 | 1398 | 949 | 856.1298.1383.1540 | 1112 | 12[6]5 | 1236 | 339 |
 |---|---|---|---|---|---|---|---|
@@ -29,7 +29,7 @@ M121 roll 2, [frame 0219](https://catalog.archives.gov/medialz/dc-metro/rg-059/6
 So the sentence goes on: "of [their] agent Saratea, some [...]". Manuel de Sarratea was the envoy of Buenos Aires in Rio de Janeiro. *Their* is a guess: 1098, one figure away from 1398.
 
 - State: 4 of 8 cipher words whole. This is a fragment of a letter that is otherwise in clear or deciphered at the time, so it is **not counted** in the share above.
-- Transcription doubts: 1398, the third figure of 12[6]5 (5 or 0 possible), and the first figure of 339 (9 possible). 856 stands at the page edge. Checked: image (by the maintainers' AI agent, 26 Dec 2026) and decode.
+- Transcription doubts: 1398, the third figure of 12[6]5 (5 or 0 possible), and the first figure of 339 (9 possible). 856 stands at the page edge. Checked: image (by the maintainers' AI agent, 26 Dec 2026) and decode. A copy by another AI model (Gemini Neon, reported by warrofua) agrees with all the other figures; it reads the last number as 939 and leaves 85[6/0] and 12[5/6]5 open.
 - By the issue, not checked in the review: Sumter's No. 15 to Monroe, 26 November 1811 (frames 0224-0225), says in clear that "Saratea" had been in Rio as "an agent from the junta".
 - Open: the last three numbers and 1398. Poinsett's own draft, if it is in his papers in Philadelphia, would settle them. G. Gallardo's book on Poinsett (Buenos Aires, 1984) uses this letter by the issue and was not seen.
 - Found and read by warrofua with Anthropic Claude (issue #4089, CC BY 4.0 by the same statement). It corrects the author's own remark in issue #4040 that these numbers make no sense. No person has checked it.

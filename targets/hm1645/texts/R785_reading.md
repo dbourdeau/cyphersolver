@@ -2,9 +2,10 @@
 
 # R785, ff. 213-215: from St Germain, 1 Sept [1645]
 
-Header: the figures begin with a separate line, "The Queen is perfectly recovered". Image 1 (f. 213) and its left
-margin, then image 2, are one letter signed "A Cowley"; image 3 (f. 215) is a second letter in the same key and
-hand, beginning in mid-sentence and signed "much entirely yours" (its first leaf is not on the record).
+Header: the figures begin with a separate line, "The Queen is perfectly recovered". Images follow each other
+here. In print (Adolph 2023, pp. 33-34, found 26 Dec 2026) the text of image 3 (f. 215) goes on directly from "resolved to
+return D Wyat to": it is the same letter. The lines from "his opinion" to "A Cowley" on image 2 close another letter, of
+15 Sept. The reading keeps the order of the images.
 
 ## Reading
 
@@ -34,7 +35,7 @@ are too hong and not materialll you should know. The Queen hath resolved to retu
 {concern}ing this {business}. Hee intends to give your {lord}{ship} a larger acount by the next. I remain for
 [?ever] your {lord}{ship} much obedient servant, A Cowley.
 
-[Image 3, f. 215:] ... him to deal with him. I am of opinihn this money layd out upon {foot} well armed, and {foot}
+[Image 3, f. 215, which continues "to return D Wyat to":] him to deal with him. I am of opinihn this money layd out upon {foot} well armed, and {foot}
 raysed [541] they will fall out to be men that had served before, will not only be of greater use in {England} but be
 transported with fewer difficulties; but of this wee should advise. I observe it to you that you fail not to return
 me your opinion of it as soon as [535], xhether horsemen or {foot} will be much usefull now in {England}. I look upon

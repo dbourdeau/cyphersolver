@@ -22,7 +22,23 @@ Spelled words: a reversed alphabet without j, v and w, from 41 a down to 20 y; 4
 
 ## Persons
 
-The author first gave 4 as the Earl of Marchmont and withdrew it: the letter spells only SIR PAT HUME, and the King's Solicitor had the same name. The editor's notes to letters of 1700 disagree with those of 1696 (13, 27, 32); the notes of 1696 are followed here. Hamilton is "probably Annandale" in the notes, but on the same page Hamilton and 13 are two men, so the name is left open.
+The author first gave 4 as the Earl of Marchmont and withdrew it: the letter spells only SIR PAT HUME, and the King's Solicitor had the same name. The editor's notes to letters of 1700 disagree with those of 1696 (13, 27, 32); the notes of 1696 are followed here. Hamilton is "probably Annandale" in the notes (p. 283), but on the same page Hamilton and 13 are two men.
+
+The author posted every place of eight open numbers and names (issue #3929, 25 Dec 2026), with a rule seen in the notes: the Advocate often names one man twice in a passage, once by number and once by cover name (13 and Thomson, 21 and Erskine). The values rest on the sense, so the numbers and names stay holes in the count. The quotations were not compared with the page images again.
+
+| number or name | value | grade by the author |
+|---|---|---|
+| 10 (= Lie, Lee) | Duke of Queensberry; the note on p. 621 has Ormiston, who is another man in the letter of 20 July 1700 | probable (strong) |
+| Campbell (= 29) | the President of the Session, or his place | probable (strong) |
+| Hamilton (= 55) | Earl of Argyle, against the note on p. 283 | probable |
+| Stewart | Lord Whitelaw | probable |
+| 51, perhaps also Foster | Sir Hugh Dalrymple | probable |
+| 52 = Hastie | one man, possibly the Earl of Arran | open |
+| 35 | possibly the Earl of Melville | open |
+| 31 | Portland or Robert Pringle | open |
+| 94 | the peers | guess |
+
+4 stays open between the two men called Sir Patrick Hume.
 
 ## Checks
 
@@ -124,8 +140,8 @@ The author first gave 4 as the Earl of Marchmont and withdrew it: the letter spe
 - [x] clear-pages: used.
 - [x] known-keys: the editor's notes; Seafield's and Ormiston's lists are different.
 - [x] print: the edition of 1774; Riley 1979 not seen.
-- [ ] key-rebuild: the open numbers, with all letters of the Advocate in the book.
-- [ ] retry: after that.
+- [x] key-rebuild: eight open numbers and names compared in all letters of the Advocate in the book (table by the author, 25 Dec 2026); proposals only.
+- [ ] retry: the other names (Watson, Blackwood, Neill, Scot, Mill, Ellei, Moasman, Dewar, Lawson, Man) and 5, 19, 26, 37, 41, 44, 77 in the same way.
 - [ ] physical: the manuscripts are not located.
 
 ## Who

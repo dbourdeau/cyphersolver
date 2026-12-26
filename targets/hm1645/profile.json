@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "hm1645",
- "title": "Henrietta Maria's household (St Germain) to Charles I, September 1645, in Lasry's 'TNA SP 106' key: TNA SP 106/10 ff. 213-215, 230-232, 233-234 (DECODE R785, R790, R923)",
+ "title": "Henry Jermyn (St Germain, Henrietta Maria's household) to Lord Digby, September 1645, in Lasry's 'TNA SP 106' key: TNA SP 106/10 ff. 213-215, 230-232, 233-234 (DECODE R785, R790, R923)",
  "documents": [
   {
    "id": "R785",
@@ -10,7 +10,7 @@
    "date": "1 Sept 1645",
    "year": 1645,
    "country": "England",
-   "route": "Henrietta Maria's household, St Germain -> Charles I",
+   "route": "Henry Jermyn, St Germain -> Lord Digby (so headed in print, Adolph 2023)",
    "language": "English",
    "pages": 3,
    "cleartext_in_document": "none",
@@ -42,7 +42,7 @@
    "date": "22 Sept 1645",
    "year": 1645,
    "country": "England",
-   "route": "Henrietta Maria's household, St Germain -> Charles I",
+   "route": "Henry Jermyn, St Germain -> Lord Digby (so headed in print, Adolph 2023)",
    "language": "English",
    "pages": 2,
    "cleartext_in_document": "none",
@@ -74,7 +74,7 @@
    "date": "29 Sept 1645",
    "year": 1645,
    "country": "England",
-   "route": "Henrietta Maria's household, St Germain -> Charles I",
+   "route": "Henry Jermyn, St Germain -> Lord Digby (so headed in print, Adolph 2023)",
    "language": "English",
    "pages": 2,
    "cleartext_in_document": "none",
@@ -134,8 +134,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "online",
-   "where": "DECODE record files of R785, R790, R923 (George Lasry, 23 Oct 2020: reconstructed key, interlinear plaintext, dating notes)",
+   "exists": "in print",
+   "where": "Anthony Adolph (ed.), The Collected Letters of Henry Jermyn, Earl of St Alban (PDF, 2023), pp. 33-36, https://anthonyadolph.co.uk/wp-content/uploads/2023/07/The-Collected-Letters-of-Jermyn.pdf, whose source notes give Sheila Richards's decipherments (Secret Writing in the Public Records, 1974). Also online: DECODE record files of R785, R790, R923 (George Lasry, 23 Oct 2020: reconstructed key, interlinear plaintext, dating notes), which is what was used. The print was found on 26 Dec 2026, after the reading; it was not used for the readings.",
    "found": "before attempt",
    "used": true
   },
@@ -185,29 +185,30 @@
   {"date": "2026-10-22", "kind": "reading", "technique": ["language-model scoring"], "what": "Readings written (texts/R785/R790/R923_reading.md, _en.md), aligned letter by letter with the decode (0.978, 0.980, 0.959 carried; b14_align.py); clean-sentence share on the bodies 0.841, 0.792, 0.84 (0.73, 0.54, 0.56 with the figures' own spellings, which the lexicon does not know). All three set read.", "result": "worked"},
   {"date": "2026-10-22", "kind": "reading", "technique": ["language-model scoring"], "what": "Coordinator's correction: the three readings rewritten in the figures' own spelling (one-figure slips as written), the modern-spelling text kept only as the _en.md files. Re-aligned with the decode: 0.992, 0.995, 0.984 of each reading carried; clean-sentence share on the bodies 0.645, 0.542, 0.52 (modern spelling 0.841, 0.792, 0.84): the drop is the modern word list's artefact on period spellings; all three kept read.", "result": "worked"},
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 3 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
-  {"date": "2026-11-14", "kind": "verification", "what": "Full-texts pass: outcome.key_file was not set although the contribution includes 'key extended or corrected'. Listed texts/hm1645_codes.tsv, the project's own key work of 22 Oct 2026 (the two corrected values 292 = by and 435 = next, and the nomenclator values proposed from the codebook's alphabetical bands). George Lasry's base key 'TNA SP 106' is a DECODE record file (DOC_R785_D3059) and is not copied into the repository.", "result": "worked"}
+  {"date": "2026-11-14", "kind": "verification", "what": "Full-texts pass: outcome.key_file was not set although the contribution includes 'key extended or corrected'. Listed texts/hm1645_codes.tsv, the project's own key work of 22 Oct 2026 (the two corrected values 292 = by and 435 = next, and the nomenclator values proposed from the codebook's alphabetical bands). George Lasry's base key 'TNA SP 106' is a DECODE record file (DOC_R785_D3059) and is not copied into the repository.", "result": "worked"},
+  {"date": "2026-12-26", "kind": "literature search", "what": "Joshua Farrow (issue #4011) found the three letters in print: Anthony Adolph (ed.), The Collected Letters of Henry Jermyn, Earl of St Alban (PDF, 2023), pp. 33-36, https://anthonyadolph.co.uk/wp-content/uploads/2023/07/The-Collected-Letters-of-Jermyn.pdf, whose source notes give Sheila Richards's decipherments (Secret Writing in the Public Records, 1974). The PDF was opened and pp. 33-36 compared with texts/: the same three letters, headed Jermyn to Lord Digby. 120 is Lord Digby, not a signature; f. 215 continues f. 214; the lines signed A Cowley close another letter (15 Sept, no. 8); 24 of the 28 open three-figure numbers have a word in the print (texts/hm1645_print_values.tsv). Richards 1974 not seen.", "result": "worked"}
  ],
  "outcome": {
   "method": "read from existing decipherment",
-  "method_basis": "The three letters were taken from George Lasry's plaintext on the DECODE records (23 Oct 2020); his TNA SP 106 key, applied here to the transcriptions only as a check, reproduces it.",
+  "method_basis": "The three letters were taken from George Lasry's plaintext on the DECODE records (23 Oct 2020); his TNA SP 106 key, applied here to the transcriptions only as a check, reproduces it. The letters were also in print (Adolph 2023, pp. 33-36, after Richards 1974; found 26 Dec 2026, not used).",
   "contribution": [
    "catalogue correction",
    "key extended or corrected"
   ],
   "class": "already solved",
-  "fraction_read": 1.0,
+  "fraction_read": 0.946,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Reading audit, 22 Oct 2026: none of the three letters' text is in the repository (Lasry's files were git-ignored and are no longer in any checkout), so no tokens are in a document that reads here. The earlier 0.9099 (apply_key.py: 3,069 of 3,373 groups with a value in Lasry's key, 14 Oct 2026) is withdrawn as a reading figure. 22 Oct 2026, re-read (b14): R785 (1,882 tokens), R790 (769), R923 (722) now read from the key decode (texts/*_reading.md), so 3,373 of 3,373 cipher tokens (docs/_check_profile.py --measure on the cipher lines of Lasry's interlinear file) are in documents that read = 1.0.",
+  "fraction_read_source": "26 Dec 2026: the word shares of the three letters (read_share 0.955, 0.930, 0.938) weighted by their groups (1,882, 769, 722 of 3,373) = 0.946; the 1.0 before it counted whole documents. Reading audit, 22 Oct 2026: none of the three letters' text is in the repository (Lasry's files were git-ignored and are no longer in any checkout), so no tokens are in a document that reads here. The earlier 0.9099 (apply_key.py: 3,069 of 3,373 groups with a value in Lasry's key, 14 Oct 2026) is withdrawn as a reading figure. 22 Oct 2026, re-read (b14): R785 (1,882 tokens), R790 (769), R923 (722) now read from the key decode (texts/*_reading.md), so 3,373 of 3,373 cipher tokens (docs/_check_profile.py --measure on the cipher lines of Lasry's interlinear file) are in documents that read = 1.0.",
   "key": "partial",
   "codes_open": {
-   "open": 30,
-   "tokens_open": 40
+   "open": 6,
+   "tokens_open": 10
   },
   "gaps": [
    {
-    "item": "three-figure nomenclator groups still open after the 22 Oct 2026 re-read (28: 120, 148, 208, 212, 228, 234, 237, 257, 300, 334, 344, 348, 350, 353, 424, 469, 486, 488, 489, 500, 507, 522, 525, 529, 535, 541, 543, 545) and the two-figure 85 (a place, R923) and 60",
+    "item": "three-figure nomenclator groups still open after the 22 Oct 2026 re-read and not settled by the printed text (4: 350, 535, 541, 545), the two-figure 85 (a place, R923) and 60 (z?)",
     "blocker": "no-key-material",
-    "detail": "Names or words seen once or twice in the six letters of the key, with no context that fixes them (541's four contexts need different words). 31 others were fixed from the codebook's alphabetical bands and context (texts/hm1645_codes.tsv)."
+    "detail": "541's four contexts need different words, in the print too; the print could not read 85. 24 others have a word in the print (texts/hm1645_print_values.tsv; not used in the readings), and 31 were fixed from the codebook's alphabetical bands and context (texts/hm1645_codes.tsv)."
    },
    {
     "item": "one- and two-digit figures with no value in the key (78, 77, 16, 49, 59, 39, 30, 79 and three rarer ones: 11 distinct, 205 tokens)",
@@ -219,7 +220,7 @@
   "verification": [
    "key confirms"
   ],
-  "notes": "Nothing about the text is new: Lasry's decipherment on DECODE is the reading. The writers sign with numbers (120 in R785 and R923). Siblings in the same key, per Lasry's files: R752, R754, R788 (ff. 218, 220-221). 22 Oct 2026, reading audit: no text of the three letters is in the repository; all three decoded, not read. Class kept: Lasry's decipherment exists on DECODE (2020). 22 Oct 2026, re-read (b14): the three letters read from the key decode with Lasry's key, two key corrections (292 = by, 435 = next) and 31 nomenclator values proposed from the codebook's alphabetical bands (texts/hm1645_codes.tsv); R785 is signed A. Cowley; R923's 'Lorrain support' is 'forrain [succour]'.",
+  "notes": "Nothing about the text is new: Lasry's decipherment on DECODE is the reading. The three letters are in print (Adolph 2023, pp. 33-36, after Richards 1974): Jermyn to Lord Digby; 120 is Lord Digby. Siblings in the same key, per Lasry's files: R752, R754, R788 (ff. 218, 220-221). 22 Oct 2026, reading audit: no text of the three letters is in the repository; all three decoded, not read. Class kept: Lasry's decipherment exists on DECODE (2020). 22 Oct 2026, re-read (b14): the three letters read from the key decode with Lasry's key, two key corrections (292 = by, 435 = next) and 31 nomenclator values proposed from the codebook's alphabetical bands (texts/hm1645_codes.tsv); The lines signed A. Cowley on R785 close another letter in the print; R923's 'Lorrain support' is 'forrain [succour]'.",
   "credits": [
    {
     "who": "lasry",
@@ -233,6 +234,13 @@
     "role": "transcription",
     "note": "DECODE ciphertext transcriptions of ff. 213-215, 230-232, 233-234",
     "date": "2019"
+   },
+   {
+    "who": "warrofua",
+    "role": "pointer",
+    "note": "found the printed text (Adolph 2023, after Richards 1974) and the names it gives (issue #4011), with Claude",
+    "date": "2026-12-26",
+    "source": "issue #4011"
    }
   ],
   "texts": [
@@ -241,7 +249,7 @@
     "label": "R785, St Germain, 1 Sept 1645 (ff. 213-215)",
     "transcription": "https://de-crypt.org/decrypt-web/RecordsView/785",
     "decryption": "https://de-crypt.org/decrypt-web/RecordsView/785",
-    "summary": "A letter from Henrietta Maria's household at St Germain to Charles I, 1 September 1645, signed '120', reporting that the Queen is perfectly recovered; in English, in the 'TNA SP 106' cipher whose key and plaintext George Lasry reconstructed (DECODE, 2020).",
+    "summary": "Henry Jermyn at St Germain to Lord Digby, 1 September 1645, reporting that the Queen is perfectly recovered; in English, in the 'TNA SP 106' cipher whose key and plaintext George Lasry reconstructed (DECODE, 2020).",
     "language": "en",
     "state": "read",
     "reading": "texts/R785_reading.md",
@@ -250,7 +258,7 @@
      "grade": "B",
      "by": "Claude Opus 5.5",
      "date": "2026-10-22",
-     "note": "Read 22 Oct 2026 (b14) from the key decode of the DECODE transcription with Lasry's TNA SP 106 key (his plaintext D3061 compared line by line), two key corrections (292 = by, 435 = next) and nomenclator values proposed from the codebook's alphabetical bands (texts/hm1645_codes.tsv). The reading keeps the figures' own spelling (lettre, answear, termes, takeing; one-figure slips as written, listed in texts/hm1645_corrections.tsv); the _en.md file is the same text in modern spelling, holes kept. Aligned letter by letter with the decode (b14_align.py): 0.992 of the reading carried (0.978 for the earlier modern-spelling draft). _check_reading.py on the body 0.645 (40/62); the misses are mostly the period spellings, which the modern word list does not hold (the same text in modern spelling scored 0.841): an artefact of the word list, not holes in the sense, so kept read. Signed A. Cowley; image 3 (f. 215) is a second letter in the same key. Open: 15 code groups (22 tokens), mostly names."
+     "note": "Read 22 Oct 2026 (b14) from the key decode of the DECODE transcription with Lasry's TNA SP 106 key (his plaintext D3061 compared line by line), two key corrections (292 = by, 435 = next) and nomenclator values proposed from the codebook's alphabetical bands (texts/hm1645_codes.tsv). The reading keeps the figures' own spelling (lettre, answear, termes, takeing; one-figure slips as written, listed in texts/hm1645_corrections.tsv); the _en.md file is the same text in modern spelling, holes kept. Aligned letter by letter with the decode (b14_align.py): 0.992 of the reading carried (0.978 for the earlier modern-spelling draft). _check_reading.py on the body 0.645 (40/62); the misses are mostly the period spellings, which the modern word list does not hold (the same text in modern spelling scored 0.841): an artefact of the word list, not holes in the sense, so kept read. The lines signed A. Cowley close another letter; image 3 (f. 215) continues f. 214 (found 26 Dec 2026 from the print). Open: 15 code groups (22 tokens), mostly names."
     },
     "read_share": 0.955
    },
@@ -259,7 +267,7 @@
     "label": "R790, St Germain, 22 Sept 1645 (ff. 230-232)",
     "transcription": "https://de-crypt.org/decrypt-web/RecordsView/790",
     "decryption": "https://de-crypt.org/decrypt-web/RecordsView/790",
-    "summary": "A letter from Henrietta Maria's household at St Germain to Charles I, 22 September 1645, on the penal laws and Sir Kenelm Digby at Rome; in English, in Lasry's 'TNA SP 106' key.",
+    "summary": "Henry Jermyn at St Germain to Lord Digby, 22 September 1645, on the penal laws and Sir Kenelm Digby at Rome; in English, in Lasry's 'TNA SP 106' key.",
     "language": "en",
     "state": "read in part",
     "reading": "texts/R790_reading.md",
@@ -278,7 +286,7 @@
     "label": "R923, St Germains, 29 Sept 1645 (ff. 233-234)",
     "transcription": "https://de-crypt.org/decrypt-web/RecordsView/923",
     "decryption": "https://de-crypt.org/decrypt-web/RecordsView/923",
-    "summary": "A letter from Henrietta Maria's household at St Germains to Charles I, 29 September 1645, signed '120', on the Duke of Lorraine's 'little remote hopes'; in English, in Lasry's 'TNA SP 106' key.",
+    "summary": "Henry Jermyn at St Germains to Lord Digby, 29 September 1645, on the Duke of Lorraine's 'little remote hopes'; in English, in Lasry's 'TNA SP 106' key.",
     "language": "en",
     "state": "read in part",
     "reading": "texts/R923_reading.md",

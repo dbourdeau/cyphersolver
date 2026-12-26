@@ -1,7 +1,8 @@
 # LECTURE 0224R — « Confidentieel », Berlyn, 1ᵉʳ juillet 1800 (NA 2.01.08 inv. 363, scan 0224 droite) — lecture PARTIELLE
 
 > **Lecture Fable (API), indépendante, non relue par une personne.** Clé validée par PREREG-R4 (L0198 : score 0,857, écart +0,462 sur les témoins, 42 mots ; **VALIDÉ de justesse**, cf. RESULTAT-PREREG-R4.md) puis appliquée mécaniquement.
-> Lettre sans copie au net : rien ne la contrôle. Les images du scan restent privées.
+> **26 déc. 2026 : la copie au net existe** (inv. 204A, scans 0237-0238, trouvée par minimumnz, issue #4110) : `clairs/L0224-clair.txt`. Elle confirme la première partie et le remplissage. La lecture ci-dessous est celle du 4 décembre, faite sans elle.
+> Lettre sans copie au net dans le volume. Les images du scan restent privées.
 
 ## 1. Méthode
 - Table appliquée : **TABLE-fusion-v3-fable.tsv** (sha256 1daded0d…, 509 codes : v3 gelée + clé Fable HIGH), sans retouche, par `mesure_v3.assemble`. Chiffre : transcriptions/L0224-chiffre.txt (78 groupes lus ; la proposition de Fable en comptait 81 — écart non élucidé).

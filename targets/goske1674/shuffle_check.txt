@@ -1,0 +1,7 @@
+# Output of: python verify_counts.py --shuffles
+Shuffle check (10,000 trials, VOC 4010 >=2x len>=3, 58 words with G19=L): real=28/58
+  Shuffled capitals: mean=2.257, max=9, ge=0/10000 (p=0.000100)
+  Shuffled numbers : mean=0.456, max=4, ge=0/10000 (p=0.000100)
+Shuffle check (10,000 trials, VOC 4010 >=2x len>=3, 57 words excluding G19): real=28/57
+  Shuffled capitals: mean=2.221, max=9, ge=0/10000 (p=0.000100)
+  Shuffled numbers : mean=0.458, max=4, ge=0/10000 (p=0.000100)

@@ -27,7 +27,11 @@ No key and no decipherment was at hand. The contributor recognised the book from
 - 14 of the 33 different entries are already in this repository from other telegrams (*Vamos, Junto, Preciso, Governo, Inglez, Operar, Ponto, Vista, Analyse, Lisboa, Auctoridade, Portuguez, Ministro, Abastecer*). All agree. The others stand in the right alphabetical place between entries known here.
 - Google Books refused our requests on 25 December 2026, so these pages of the book were not opened here.
 - The image was not seen by the maintainers: the archive does not admit AI agents.
-- The people are the contributor's identification and were not checked: the client is John Peter Hornung of the Sena Sugar Estates, "Thomaz" is Tomás de Paiva Raposo, "Fernando" is Fernando de Castro.
+- The people are the contributor's identification (sources posted on 25 and 26 December 2026):
+  - The client in London is John Peter Hornung of the Sena Sugar Estates. The letter does not name him. It fits that he married Laura de Paiva Raposo and that his sugar companies on the Zambezi were joined as Sena Sugar Estates in 1920 (Wikipedia, "Pitt Hornung", looked at in the review). The contributor also names Vail and White 1980 and Lapperre 2022; not seen.
+  - "Thomaz", the client's brother-in-law, is a Paiva Raposo: Costa's letter of 5 November 1921 (07218.143), in clear, speaks of the London client, the sugar supply and "P. Raposo" (read by the contributor on the scan; not seen here). The full name Tomás de Paiva Raposo is put together from the two letters; we found no outside source for it.
+  - "Fernando" is Fernando de Castro, husband of Maria Emília. The Portuguese Wikipedia article on their daughter Maria Alzira Lemos names the parents as Fernando Bessa de Almeida e Castro and Maria Emília de Barros de Abreu da Costa (looked at in the review).
+- The decree of 8 September 1920 that the letter names is probably Decreto n.º 6:911 (Diário do Govêrno, I série, no. 176, p. 2005; looked at in the review): sugar growers in Mozambique must send 18,300 tons in a year to Portugal and declare to the Comissariado dos Abastecimentos. The part of the page seen does not give the price of 60 centavos.
 
 ## Transcription doubts
 
@@ -41,7 +45,7 @@ No key and no decipherment was at hand. The contributor recognised the book from
 
 ## Escalation
 
-- [x] siblings: other letters of 1921 in the same fund (07218) may use this cipher; the archive did not answer the contributor.
+- [x] siblings: the fund has eleven letters of 1921 (07218.133 to .143). By the contributor, only the archive's description of 07218.135 mentions cipher, and the scans of .138, .139 and .143 are all in clear. The scans of the other seven were not looked at.
 - [x] clear-pages: most of the letter is in clear.
 - [x] known-keys: the code book, already used in evora1913, hintze1903, sabugosa1910, palma1916, rocha1916, interior1911, guine1917, fazenda1917 and suzana1935 with other rules.
 - [x] print: the code book is in print; no edition of the text was found by the contributor.

@@ -238,6 +238,16 @@
    ],
    "what": "Review: signs compared with the page images and decoded again by script.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Table of all places of the numbers for persons by warrofua (issue #3887): 20 is the Privy Council, not the Treasury; 9 is Argyle; 8 is Annandale. Review: the lists of 21 November 1699, 2 August and 9 August 1700 in the register of the Scottish Privy Council agree. The numbers stay holes; no count changes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -288,7 +298,7 @@
    {
     "item": "Numbers for persons: 8, 9, 20, 25, 48, 52, 55, 56, 58, 68, 69, 72, 73, 77, 84, 85, 91, 95, 97, 101",
     "blocker": "open-codes",
-    "detail": "No note in the edition, or notes that disagree."
+    "detail": "No key value: the edition has no note, or notes that disagree. The author proposes persons for 8, 9, 20, 48, 55, 56, 69, 72, 73, 77 and 97 (table in NOTES.md); 25, 52, 58, 68, 84, 85, 91, 95 and 101 are open."
    },
    {
     "item": "Words with wrong letters",

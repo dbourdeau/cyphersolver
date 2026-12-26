@@ -21,13 +21,32 @@ A simple substitution of 24 signs (letters and figures), printed by the editor a
 | ormiston17sep1698: The same, 17 September 1698 | 290/326 | 89.0% | read in part |
 | ormiston21nov1699: The same, Edinburgh, 21 November 1699 | 124/153 | 81.0% | read in part |
 
-## Persons, corrections by the author
+## Persons (list by the author, 26 Dec 2026; not used in the count)
 
-The edition calls 9 Queensberry, but in the letter of 10 August 1700 9 and 29 are two men and Queensberry fits 29; so 9 is left open. 67 is not a person: it spells "sr" (Sir). 20 is probably the Treasury board. Probable, not used here: 69 Tweeddale, 14 Belhaven, 73 Tullibardine.
+warrofua posted a table of every place of these numbers in all of Ormiston's letters (issue #3887, 25 Dec 2026). It corrects two values: 20 is the Privy Council, not the Treasury, and 9, left open before, is the Earl of Argyle. The values rest on the sense and on dated sources, not on a printed key, so the numbers stay holes in the count.
 
-"73 did write 20 76" in the letter of 1 January 1698 probably has 20 for "to".
+| number | value | grade by the author |
+|---|---|---|
+| 8 | Earl of Annandale | strong |
+| 9 | Earl of Argyle (the notes on pp. 609-610 have Queensberry) | strong |
+| 20 | Privy Council | strong |
+| 14, 69, 73 | Lord Belhaven, Marquis of Tweeddale (the title; the first Marquis died in 1697), Earl of Tullibardine | probable (strong) |
+| 29 | Duke of Queensberry | the editor's note on p. 525 |
+| 56 | the Whigs | "56 alias Whigs" in the letter of 6 January 1698 |
+| 24, 48, 55, 77, 97 | the English Commons or parliament, Earl of Lauderdale, Earl of Portland, Lord Whitelaw, Earl of Sunderland | probable |
+| 41, 46, 72 | Secretary Johnston, Earl of Melville, Earl of Leven | possible |
+| 25, 52, 58, 66, 68, 84, 85, 91, 95, 101 | - | open |
 
-Ten more letters of 1699-1700 have cipher in them, with the sense in the editor's notes (pp. 476-478, 499-514, 525-526, 552-553, 592-593, 608-610). The author reports places where the notes and the cipher do not agree. These letters were not checked in the review.
+Checked in the review in the register of the Scottish Privy Council (spcr.ac.uk):
+
+- 9 and 8: the letter of 10 August 1700 says that a protection was refused to Kippoch when "9 was not present", and that it was moved again. Argyle is not in the list of 2 August 1700; he is in the list of 9 August, the day with the entry "Protection To Coll McDonald of Keppoch". Annandale is in the list of 2 August and not in that of 9 August. The entry of 2 August on the protection, quoted by the author, was not seen in the part of the page read.
+- 20 and 8: on 21 November 1699 Ormiston writes that "8 this night when 78 acquainted 20 and asked their approbation". The register of that day has "Approbation of My Lord Thesaurer deput Committing Graham of Boquhaple"; Annandale is in the list, Argyle is not.
+
+67 is not a person: it spells "sr" (Sir). "73 did write 20 76" in the letter of 1 January 1698 probably has 20 for "to" (82). On pp. 504 and 553 the print has "is" for 10 (Hamilton), by the author.
+
+## The later letters, 1699-1700 (not in this folder yet)
+
+Ten more letters of 1699-1700 have cipher in them, with the sense in the editor's notes (pp. 476-478, 499-514, 525-526, 552-553, 592-593, 608-610), and two more have a little (20 July and 24 September 1700, pp. 577 and 658). The author has posted the cipher text of all of them in issue #3887. It was not compared with the page images. Next step: take them in as documents of their own, with their own count.
 
 ## Checks
 
@@ -159,7 +178,8 @@ Ten more letters of 1699-1700 have cipher in them, with the sense in the editor'
 - [x] known-keys: the alphabet of p. 477.
 - [x] print: the edition of 1774; Story (1874) not read.
 - [x] key-rebuild: complete for the letters.
-- [ ] retry: the persons, with all letters of 1699-1700.
+- [x] retry: the persons, with all letters of 1699-1700 (table by the author, 25 Dec 2026); ten numbers stay open.
+- [ ] siblings, again: the twelve later letters, posted in issue #3887, to be compared with the page images and added.
 - [ ] physical: the manuscripts are not located.
 
 ## Who

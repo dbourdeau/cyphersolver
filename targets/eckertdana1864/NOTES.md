@@ -209,6 +209,13 @@ the key and are not counted among the twenty, since they stand in another ledger
 **Which book it was.** Plum (*The Military Telegraph*, 1882, vol. 1, pp. 48-50) says that Cipher No. 12 was in general use from 1862 until August 1864, and p. 52 that Asia or
 Adam meant General Halleck in No. 12 and President Lincoln in No. 9. Here Asia is Grant and Halleck is Coburg and Cognac, so this is not No. 12 as Plum describes it. Its number is not known.
 
+### One more telegram in the same book: Stanton to Dana, 17 October 1863 (issue #4103, 26 Dec 2026)
+
+mssEC 16 p. 332 (item 8402), found by Joshua Farrow, with Claude. Ledger: "Meet me at the Galt House Globe mon day morning the nine teenth Inst but say no thing of my being there
+Clarence Florence". Stanton's draft (National Archives, RG 107, M473 roll 83, frame 771) has "Meet me at the Galt House Louisville Monday morning the 19th inst but say nothing of my being there. Edwin M Stanton".
+So Clarence = Secretary of War again, and **Globe = Louisville** is new for this book. Florence stands for the hour; the hour pencilled on the draft looks like 10.30 a.m. The maintainers' AI agent saw
+the draft. The telegram is not counted among the twenty. Stanton was on his way to give Grant the new command. His telegram to Meigs of the day before, in Book No. 9, is in `../eckertno9`.
+
 ## Remaining gaps
 
 - John (D01, D03) and Judah (D02), 3 of the 22 code words of D01-D03, Washington by their place in the heading only - blocker: no-key-material; the code book of November 1863 has not been found, so its values cannot be checked against the book itself
