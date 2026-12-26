@@ -107,7 +107,7 @@ Not verified by any parallel. `...` marks what is skipped.
 - Month notes, the words between sign and body part: `workable`, no parallel text found yet.
 - Character list, moons 5, 13 and 21 and `lpi` in moon 28: `workable`, other copies of the collective lunar may have the words.
 - Dreams, 14 tokens (moons 2-5, 7-9, 20-21, 23-24): `workable`, the same.
-- Formulas A and B, most words: `workable`, need a parallel in a Carolingian letter collection.
+- Formulas A and B, most words: `workable`, need a parallel; not in Zeumer or the other 35 texts searched.
 - Charter at the foot of f. 117r: `illegible` on the normal and ultraviolet images.
 
 ## Escalation
@@ -120,19 +120,27 @@ Not verified by any parallel. `...` marks what is skipped.
 
 - Substitution and next-letter methods: not applicable, letters are missing and not changed.
 - Web searches for *almificus atque summus*, for the month text and for the character list: no source found (26 Dec 2026).
-- **Formulas A and B in printed collections: no source found.** `skeleton_search.py` was run on 33 texts, 9.8 million words of
+- **Formulas A and B in printed collections: no source found.** `skeleton_search.py` was run on 36 texts, 10.3 million words of
   archive.org OCR and openMGH files:
+  - **Zeumer, *Formulae Merowingici et Karolini aevi*** (MGH, Legum sectio V, 1886; 412,631 words), the standard edition. It is on archive.org as
+    `sim_monumenta-germaniae-historica_1886`, a title that does not name it. Also Rockinger, *Drei Formelsammlungen* (1857), and Rozière,
+    *Formules inédites* from Munich and Copenhagen (1859);
   - Rozière, *Recueil général des formules*, part 2 (letters and church formulas), and his *Formules inédites* from St. Gallen; the *Formelbuch* of
     Salomo III of Constance;
   - MGH *Epistolae* II (Gregory), IV (Alcuin and others), V, VII and VIII; Lupus of Ferrières (Paris edition);
   - Migne PL 88, 89, 96, 98, 99, 106, 112, 119, 121, 124, 126 and 129; openMGH Fortunatus, Symmachus, Avitus, Ennodius, Sidonius, Cassiodorus,
     Dracontius and Eugenius, Aldhelm, and three volumes of Merovingian lives.
-  - Best scores: A 38, B 39. The same letters in shuffled order reach 41 and 37. B's best is a letter of recommendation in Salomo's book that
-    shares only *redolentium ... flagrantissimorum aromatum*: chance.
+  - Best scores, A: 33 in Zeumer (shuffled order reaches 34), 38 in any text (shuffled 41).
+  - Best scores, B: 40 in Zeumer's text and 44 in his notes (shuffled 33). Both fall on one letter of recommendation, *Collectio Sangallensis*
+    24, at *redolentium more flagrantissimorum aromatum*; the notes print the phrase twice. Without the tokens `rdolntm`, `flgrns` and
+    `armtm` the passage drops to 15 and 14, below shuffled order. It shares three scent words with the leaf and nothing else: not the source.
+    It does show the three words together, so `armtm` (l. 17, proposed *armatam*) may be a form of *aroma*. Not decided.
+  - A word search for *almificus* near *summus* or *religio*, and for *apices* near *decoratus*, *vernans* or *redolens*, gave no parallel.
   - The search does find what is there: it scores 220 on the dream lunar, and finds 10 of 10 test passages of 100 words even with 60% of the
     tokens misread. The test drops letters as the lunar does; formula B may drop more.
-- Charter: 86 rough tokens against Rozière part 2, Salomo's book, *Leechdoms* III and Chardonnens: 44, shuffled 43. Nothing.
-- Months against *Leechdoms* III and Chardonnens: 58, shuffled 55. Nothing.
+- Charter: 86 rough tokens against Rozière part 2, Salomo's book, *Leechdoms* III and Chardonnens: 44, shuffled 43. Against Zeumer: 37, shuffled 39.
+  Against 5,207 charters, 1.3 million words, of the Hamburg project *Formulae - Litterae - Chartae* (GitHub, `formulae-open`): 35, shuffled 44. Nothing.
+- Months against *Leechdoms* III and Chardonnens: 58, shuffled 55. Against Zeumer: 49, shuffled 48, on his modern commentary. Nothing.
 - A word-by-word expansion of all of A and B by a language model was not attempted: without a parallel it could not be checked.
 
 ## Next
@@ -140,8 +148,9 @@ Not verified by any parallel. `...` marks what is skipped.
 1. Wilmart, *Codices Reginenses Latini* II 190, and Bethmann, *Archiv* 12, 274: may print more. Not opened.
 2. Bischoff, *Mittelalterliche Studien* III (1981) 120-148, for additions to no. 7. Not opened.
 3. Svenberg 1936 and 1963 and Weisser 1982 for a copy of the collective lunar closer to the leaf.
-4. For the formulas: Zeumer's *Formulae* (MGH), Rozière part 1 and *Epistolae* III and VI were not available as text and are the first to try,
-   with `python skeleton_search.py A <text>` and `B`.
+4. For the formulas: MGH *Epistolae* III and VI and Rozière part 1 are not searched (not found as text). Formula letters edited since 1886 are the
+   other place to look. Run `python skeleton_search.py A <text>` and `B`. The MGH site (dmgh.de) shuts out AI crawlers by name in its robots.txt: do not
+   fetch its texts by script.
 5. Ff. 116r-v and 118r-v on DigiVatLib have special images: check for more of the same hand.
 
 ## Images
