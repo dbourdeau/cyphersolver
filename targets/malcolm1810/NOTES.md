@@ -1,8 +1,20 @@
 # malcolm1810: Malcolm to the Secret Committee, near Tabreez, 15 July 1810 (BL IOR/L/PS/9/67/88)
 
-Status: in progress (read in part: 554 of 848 cipher words sure, 65.3%; 730, 86.1%, with the probable words; gaps still workable). The key of Morier 1808 (`targets/morier1808`) applies to this letter, with 17 extra figures and 2 changed values. The count is the one made after the figures were re-read on the images (with the probable words 705 of 851, 82.8 %, as first published). Two pre-registered held-out tests: test 1 met its bar (fragile), test 2 did not (reader A under it). Reading review: grade B, by an AI agent for the maintainers (22 Dec 2026).
+Status: read (26 Dec 2026). 836 of 855 cipher words (97.8%) come from the key letter for letter; the other 19 carry a slip of the copyist. Method: read after matching with key from external sources. First reading, transcriptions and base key: Brice Dudout (PR #3020). Rule of the blind digits: Jacob Houtrouw (#3659, `../malcolm1800`). Reading to the end, dots, corrected key and clear copy: Joshua Farrow with Claude (#4218, CC BY 4.0). No person has checked the reading.
 
-Class: "read in part". Method: read after matching with key from external sources (the Morier key was found to fit and applied). Key: partial.
+## The reading of 26 December 2026
+
+Files: `transcription_farrow.txt` (figures and dots), `key.tsv`, `decode.py`, `decryption.txt`, `reading.md`. They replace key K2 and the first reading as the current state. `key_K2.tsv`, `decryption_A.txt`, `decryption_B.txt`, `disagreements_AB.tsv`, `word_changes.tsv` and `verification/` are the record of 21-22 Dec 2026.
+
+**Key.** The digits 1 and 2 are blinds, also inside a number (2189 = 89, 15 = 5). A number with nothing left, or 0, is empty. A dot above a figure doubles its letter. 7 = q (not t). 8674 = Persia, 4087 = English. The values 10, 41, 52, 71 and 27 of K2 are gone: 10 is empty; on the image the contributor reads 46 and 40 for 41, 50 for 52, 70 for 71 and 87 for 27.
+
+**Where the key comes from.** Three letters of the same bundle have the clerk's words above the struck-out figures: IOR/L/PS/9/67/75 (6 May 1810), 67/77 (10 May 1810) and 67/91 (23 March 1810). In 775 words copied from them the table gives 700 letter for letter (90.3%), and 749 (96.6%) if a double letter written once is allowed; K2 gives 495 (63.9%). The best of 200 shuffled keys gives 1.4%. These counts are the contributor's; the copies of the three letters were not sent.
+
+**Clear copy.** IOR/L/PS/9/68/57 is the same letter to Sir Harford Jones, all in clear. The contributor finds 804 of the 855 words in the same place; the other 51 are the 19 slips, spellings and small differences between the two letters.
+
+**The dots.** 108 dots; 107 double a letter that the word needs. The test of 22 Dec 2026 below failed its bar. The clerk's words in 67/77 (18 of 19 dots stand on a letter that is double) and the clear copy now settle the point.
+
+**Checked at review (AI agent for the maintainers).** `decode.py` gives the contributor's text line by line: 855 words, 3,842 figures, 108 dots. The figures agree with the two blind copies of Brice Dudout's agents in 98.4% (A, with its first alternatives) and 98.4% (B). The reading joins the clear words on every page. Not checked: the images, 68/57 and the three sister letters, because the library's site stops scripts.
 
 ## Document
 
@@ -16,7 +28,7 @@ Class: "read in part". Method: read after matching with key from external source
 - BL notice: not deciphered. Neighbouring 67/75 (6 May 1810) and 67/91 (23 Mar 1810) carry the same remark; not worked here.
 - Not searched: Cryptiana, DECODE, Kaye's Life and Correspondence of Malcolm (1856), the Malcolm papers in the British Library (Mss Eur). A reading elsewhere cannot be excluded.
 
-## The system
+## The system as first described (22 Dec 2026, replaced above)
 
 Same as `targets/morier1808`: letters as figures 2-99, several figures per letter, u/v and i/j merged, a point ends a word, a comma joins figures inside a word, clear words in between, code words 8674 = Persia and 4087 (probably "English" or "British", not established; "commanded by 4087 Officer", "the 4087 government"). The copyist cuts and joins words, writes single letters for doubles (suport, sucesion, arangement).
 
@@ -24,7 +36,7 @@ Key K2 (`key_K2.tsv`), over the 78 figures that occur: 59 identical to Morier's 
 
 K2 is not the key that was measured. K1 (Morier key + figures estimated on the learning pages only) was measured; it differs from K2 on 13 (m in K1, c in K2), 71 (null in K1, g in K2), 94 (d in K1, q in K2) and lacks 6 = k and 38 = q (K1 keeps Morier's values there). K2 was refitted on every page after both tests.
 
-## Dots above figures: an unconfirmed hypothesis (22 Dec 2026)
+## Dots above figures: the tests of 22 Dec 2026 (settled since, see above)
 
 The copyist puts an ink dot above some figures. The transcriptions do not record them (reader B notes that they exist). Hypothesis: a dot doubles the letter of its figure, so 77,43,47•,55,97 would be troops and not trops. **It failed its second test, and the reading does not use it.**
 
@@ -55,9 +67,9 @@ What they show: the Morier key, extended, deciphers pages that were not used to 
 - Declared deviations: before test 1, the opening lines of image 0010 were displayed once and read mentally with the Morier key (declared in its PREREG section 0; it fixed no value). Before test 2, the score of image 0007 with the Morier key alone (0.657 / 0.709, published by test 1's agent) had been seen; an initial `phase0_check.py` run used the old library (kept as `p0007/sorties/INCIDENT_phase0_check_ancienne_mlib.out`). Image 0010 was part of the learning in test 2 although measured in test 1. The PREREG, RESULTAT and logs are in French, as written; the numbers are the ones above.
 - English text used for the language model and word lists: Project Gutenberg #52189 (Malcolm, Sketches of Persia, 1827), #51819 (Morier, A Journey through Persia, Armenia, and Asia Minor, 1812 edition) and the "Reading" sections of Morier 1808; for the clean word list also #1342, #158, #521, #5998, #1404 and #15679. `verification/lm_corpus.txt` is the derived text (1.5 million letters), shared by both tests.
 
-## Reading
+## First reading (22 Dec 2026, replaced)
 
-`reading.md`: the letter as sentences with marks (sure, probable, restored, unresolved), built from the consensus of readers A and B on images 0002-0011, with figures and separators corrected on the images. `word_changes.tsv` lists each changed word with its figures before and after; no change rests on a dot.
+The first `reading.md` (in the git history): the letter as sentences with marks (sure, probable, restored, unresolved), built from the consensus of readers A and B on images 0002-0011, with figures and separators corrected on the images. `word_changes.tsv` lists each changed word with its figures before and after; no change rests on a dot.
 
 | count | sure | probable | restored | unresolved | total | read as sense |
 |---|---|---|---|---|---|---|
@@ -85,27 +97,25 @@ The decryption files are the unedited output of key K2 on each reader's transcri
 
 ## Remaining gaps
 
-- 64 unresolved words, 54 restored and 176 probable (blocker: workable): mostly short spellings (wil, al, sucesion), copyist's slips confirmed on the image (kilg, wsrk) and a few ambiguous figures.
-- The meaning of the dots above figures.
-- 4087 (twice): probably "English"/"British"; the sense is unconfirmed.
-- Weak figures listed above (1-8 occurrences); 15 = h or w.
-- K2 has no held-out measure of its own.
-- No person has checked the whole reading against the images (blocker: workable). The reading review is an AI agent's, who did not see the images.
-- Two items that may hold a clear copy or a parallel were not opened: IOR/L/PS/9/67/2 (copies of Malcolm's letters to Minto and to the Secret Committee, 1810-11, 94 pages on the QDL) and IOR/L/PS/9/68/57 (Malcolm to Jones, 15 July 1810) (blocker: workable).
+- 19 words with a slip of the copyist (list in `reading.md`) - blocker: needs-physical-access; the figures themselves are wrong, and the clear copy gives the words
+- 38 = q rests on this letter alone (acquired, equally) - blocker: too-short
+
+## Open avenues
+
+- IOR/L/PS/9/67/74, /89, /90 and /92 are in the same figures with the clerk's words between the lines; not copied.
+- IOR/L/PS/9/67/2 (copies of Malcolm's letters, 1810-11): not opened.
 
 ## Escalation
 
-- [x] Sibling key of Morier 1808 applied.
-- [x] Two blind independent transcriptions.
-- [x] Two pre-registered held-out tests (one met, one not).
-- [x] Clean word list (test 2).
-- [x] A second look at the 20 lines and the separators on the images (by an agent who knew the key).
-- [x] A blind reading of the dots above figures (bar not met).
-- [ ] A fresh held-out measure of K2 on a page of 67/75 or 67/91 (same bundle, also noted as not deciphered).
-- [x] A reader other than the authors for the reading: grade B, AI agent, 22 Dec 2026 (sentences only, images not seen).
-- [ ] A clear copy or parallel in IOR/L/PS/9/67/2 and 9/68/57.
-- 25 Dec 2026: the digits 1 and 2 are blinds in the letter of 1800 (`../malcolm1800`); 13, 14, 15, 18, 19, 41, 52 and 81 would then be 3, 4, 5, 8, 9, 4, 5 and 8.
+- [x] siblings: key of Morier 1808; blind digits of Malcolm 1800; clerk's words in 67/75, 67/77 and 67/91
+- [x] clear-pages: clear copy IOR/L/PS/9/68/57 (contributor)
+- [x] known-keys: Morier 1808
+- [x] print: no printed text found (contributor: web search and Kaye 1856)
+- [x] key-rebuild: table corrected from the clerk's words
+- [x] retry: whole letter copied again, with the dots
 
 ## Credit
 
 Key of Morier 1808: `targets/morier1808` (Brice Dudout's folder, PR #705 and write-up #815; catalogue 2649 from Daniel Bourdeau's lead). Found on the Qatar Digital Library by Brice Dudout. Transcriptions, key extension, tests and reading by Brice Dudout and Claude agents. Photographs: British Library / Qatar Digital Library, OGL.
+
+Reading to the end, corrected key, dots and clear copy: Joshua Farrow (warrofua) with Claude, issue #4218, 26 Dec 2026, CC BY 4.0. Rule of the blind digits: Jacob Houtrouw, issue #3659.
