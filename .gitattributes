@@ -1,3 +1,6 @@
+# frozen test files have recorded SHA-256 sums: check them out byte for byte, so Windows does not turn LF into CRLF
+# (the site build stops on such a mismatch in delastelle1893); later rules for one folder still win
+**/frozen/** -text
 
 # bosch1622: the hashed gloss table has rows ending in a tab
 targets/bosch1622/H-bosch/releve-gloses.tsv whitespace=-blank-at-eol
