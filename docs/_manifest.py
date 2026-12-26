@@ -5484,7 +5484,7 @@ PAGES = [
          rights='Manuscript image: Koninklijk Huisarchief, The Hague, via DECODE R2238'),
     dict(slug='burr1804', label='Burr to Alston 1804', year='1804', y=1804.55, place='New York &rarr; Joseph Alston', st='solved', stt='key from the ciphertext',
          title='Aaron Burr to Joseph Alston, July 1804',
-         blurb='A week after the duel with Hamilton, Burr wrote to his son-in-law with ten lines in a cipher of figures and stroke signs (Gilder Lehrman GLC01523), catalogued as undecoded. It is a simple substitution, its key recovered here from the cipher alone, and all 132 signs read. Burr asks what Alston would advise if the coroner&rsquo;s jury finds murder: to stand trial, to go to Europe, or what?',
+         blurb='A week after the duel with Hamilton, Burr wrote to his son-in-law with seven lines in a cipher of figures and stroke signs (Gilder Lehrman GLC01523), catalogued as undecoded. It is a simple substitution, its key recovered here from the cipher alone, and all 132 signs read. Burr asks what Alston would advise if the coroner&rsquo;s jury finds murder: to stand trial, to go to Europe, or what?',
          quote='&ldquo;If the inquest of murder be found, what would you advise &ndash; To stand &ndash; to go to Europe or what?&rdquo;',
          rights='Manuscript image: Gilder Lehrman Institute of American History, GLC01523, via the Hamilton Education Program'),
     dict(slug='uchtritz1805', footer_date='December 2026', label='&Uuml;chtritz diary 1805', year='1805', y=1805.41, place='Diary (Amade-&Uuml;chtritz family archive)', st='solved', stt='key recovered from the ciphertext',

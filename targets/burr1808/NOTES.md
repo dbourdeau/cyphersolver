@@ -124,6 +124,15 @@ replay now finds every difference marked. `reading_numbers.txt` is `decrypt.py`'
 prints the two torn words from decrypt.py's NOTES table. The check is independent of that table, but not of the
 transcription, whose `[om]` and `[key -1]` marks were placed with the key in hand.
 
+## Second copy of section A (issue #4206, 26 December 2026)
+
+Andrew Sabo, with Claude, copied the first section (img1.A, 335 numbers) from the scan before opening `transcription.txt`. The key
+and the comments of `decrypt.py`, which give the reading of the groups 15,16 and 18,5, had been seen before. Compared here by
+script: 332 of 335 numbers agree. The other three are the small figures above the line (4 over 8, 6 over 7, 5 over 21), first
+taken as corrections: they give *wffzirs* and *ahat*, the numbers on the line give *affairs* and *what*. So the small figures are
+not part of the cipher, as `transcription.txt` has it. The two numbers marked doubtful, 14? (line 1) and 18? (line 7), were read
+the same. Sections B and C and the second sheet were not copied. No person has looked at the image.
+
 ## Remaining gaps
 
 - img2.02 group {2?,11?,1,23} (four numbers) - blocker: illegible; the middle number is rubbed on a fold in the only image (Hamilton Education Program PNG); the Google Arts & Culture zoom or the original may show it
