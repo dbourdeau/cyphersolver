@@ -506,6 +506,14 @@
    "reason": "deliberate later edit: the corpus for the ar-jahiz model was added to the shared registry for PERF 844 (30c278684d6, #2003); the recorded hash matches the file at df35e0bb8ba (2026-12-08)"
   },
   {
+   "manifest": "targets/castillo1527/verification/MANIFEST_v1.sha256",
+   "file": "lang/lm.py",
+   "sha256": "c563c7f0a006c1305203bcd93ee481af62675d765a8bd111f5ca4d7cbc66abb4",
+   "kind": "edited-after",
+   "matches_commit": "6f3e24abb31",
+   "reason": "deliberate later edit: a Greek spelling-by-sound scheme (norm_greek) was added for BnF Grec 1038 (189674f143e), 20 lines added and none changed; the recorded hash matches the file at 6f3e24abb31 (2026-11-24)"
+  },
+  {
    "manifest": "targets/macdonald1891_tupper/SHA256SUMS",
    "file": "targets/macdonald1891_tupper/profile.json",
    "sha256": "2650c58e55ca1850266c0dab8a6c87263b27ca85abdab4b48fe8375eb6c780f5",
