@@ -581,3 +581,8 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 
 - **Swept:** cipher terms in Archives et manuscrits (0 hits); Copte 102, 132 (1), 151, 155, 156, 161 (6), 161 (9), 162, 163, 164 and 166 viewed whole at contact-sheet size; the colophons of 129 (12) f. 42, 131 (7) f. 35v and 132 (1) enlarged. **No cipher, 0 candidates.** Weak negative: the usual Coptic cipher uses ordinary Coptic letters and can pass for plain text at that size. The magic words of PGM IV (Suppl. grec 574) and the other PGM were tested against that cipher: nothing above chance (`magic_words_test.py`).
 - **Still unswept:** Copte 165 (II) and 174.82 (unpublished magical papyri, not digitised), Copte 133 and 161 (1) (mostly unviewed), 129, 130 and 131 beyond the leaves above, the bound books; Doresse, Wisse 1979 and Delattre 2023 (lists of Coptic cryptograms, not accessible online).
+
+## BnF Latin manuscripts, 10th to 13th century (25 Dec 2026, `sweep_2026-12-25_bnf_latin_pilot`)
+
+- **Sampled:** 50 digitised books, first and last leaves (481 page images), and the head and foot margins of NAL 239 and Latin 2987 throughout. **No new cipher.** 2 rows, both from the BnF catalogue: Latin 2335 f. 106r (vowel cipher, read here) and Latin 2819 f. 84v (30 red letters, unread).
+- **Still unswept:** the other books of the period, and the inner pages of these. Paging them is not recommended on this result; the catalogue's own cryptography entries are the better route.
