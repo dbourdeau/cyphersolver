@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "target": "tsingtau1914giles",
+  "title": "Shanghai to Tsingtau, October 1914: a secret address in Giles dictionary numbers (lead 12313)",
+  "documents": [
+    {
+      "id": "12313",
+      "read": "read in part",
+      "date": "October 1914",
+      "year": 1914,
+      "shelfmark": "NARA RG 242, T1022, roll 723, image 919",
+      "country": "Germany",
+      "route": "Shanghai -> Tsingtau",
+      "places": {
+        "from": "Shanghai",
+        "to": "Tsingtau"
+      },
+      "language": "Chinese",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The message is in clear German; only the 17 numbers are in code."
+      },
+      "length": {
+        "tokens": 17,
+        "distinct": 16,
+        "unit": "code groups",
+        "measured": true,
+        "file": "numbers.tsv"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "https://catalog.archives.gov/id/336476100?objectPage=919",
+        "image_quality": "fair",
+        "notes": "George Lasry's transcription (The WWI Cipher Repository) used first and not copied; the 17 numbers in numbers.tsv were read again on the NARA image. Two digits are overtyped."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Each number is the number of a character in H. A. Giles, A Chinese-English Dictionary (1912). No additive.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 16,
+    "key_order": "alphabetical",
+    "word_division": "partial",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked targets/, catalogue.json, the leads and issues and PRs on 26 December 2026; George Lasry's page lists the message as not decoded and names the dictionary."
+    },
+    "inputs": [
+      "transcription",
+      "images",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Brice Dudout directed the work; Claude agents looked up the numbers, checked the frame and ran a blind second reading.",
+    "models": [
+      "Claude"
+    ],
+    "tools": [
+      "none beyond the page images"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-26",
+    "last_date": "2026-12-26"
+  },
+  "solution": [
+    {
+      "date": "2026-12-26",
+      "kind": "prediction",
+      "what": "Hashed before any dictionary page was opened: numbers 4 and 5 give Wangtai, named in clear in the message. Sound confirmed (wang, t'ai or tai).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Looked up the numbers in the 1912 edition; 16 of 17 have an entry as transcribed.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "Checked the numbers on the NARA image: two overtyped digits (10583 or 10563, 10942 or 10941); 63681 is clear.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "63681 taken as 6368 with one digit too many: small temple of Kuan-ti.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Blind second reading of the digits and characters by a separate model: same characters, same two digits left open.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "George Lasry had already named the dictionary; the numbers were looked up in its 1912 edition.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.82,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "numbers.tsv: 14 of 17 numbers sure, 2 probable, 1 restored.",
+    "gaps": [
+      {
+        "item": "3 of 17 numbers",
+        "blocker": "illegible",
+        "detail": "Two overtyped digits and one number with a digit too many."
+      }
+    ],
+    "verification": [
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-26",
+      "model": "none",
+      "file": "decryption.txt",
+      "tokens": 17,
+      "types": 16,
+      "verdict": "not applicable",
+      "notes": "17 dictionary numbers; no Chinese language model was at hand. Evidence: a hashed prediction and the sense."
+    },
+    "key_file": "numbers.tsv",
+    "texts": [
+      {
+        "doc": "12313",
+        "label": "Address and meeting place in Giles numbers",
+        "state": "read in part",
+        "transcription": "numbers.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Chinese",
+        "read_share": 0.82,
+        "cipher_words": 17,
+        "reading_review": {"grade": "B", "by": "PR review of #4121 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Short address phrases, not full sentences: a name, Wangtai, a market, a Protestant church, a small temple. 14 of 17 characters rest on clear numbers. The three others are marked: two overtyped digits chosen for the sense, one number shortened by a digit. Entries 10,583, 10,941 and 10,942 checked on the 1912 page images; the NARA frame was not opened in this review."},
+        "holes": 3,
+        "summary": "Kung Chiao-san, Wangtai, west end, Mi market; Protestant church; small temple of Guandi. 14 of 17 numbers sure."
+      }
+    ],
+    "credits": [
+      {
+        "who": "lasry",
+        "role": "transcription",
+        "note": "Found and transcribed the message and named the dictionary (The WWI Cipher Repository)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Lead 12313."
+      },
+      {
+        "who": "dudout",
+        "role": "solution",
+        "date": "2026-12-26",
+        "note": "Brice Dudout, with Claude agents."
+      }
+    ]
+  }
+}
