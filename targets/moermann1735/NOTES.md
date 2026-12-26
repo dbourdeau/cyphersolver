@@ -1,6 +1,8 @@
-# Vienna, 1735 and early 1736 (BayHStA, Gesandtschaft Wien 245, 246, 253): the large French code of the Bavarian envoy Mörmann, key confirmed on words of the time and extended, eight drafts and one fragment read in part
+# Vienna, 1735 and early 1736 (BayHStA, Gesandtschaft Wien 245, 246, 253): the large French code of the Bavarian envoy Mörmann, key confirmed on words of the time in two volumes and extended, fifteen drafts read in part
 
-Status: in progress; read in part. No page yet. 1,708 cipher words without words above the numbers: 975 sure, 538 probable, 47 weak or supplied, 148 open. Four drafts of 9 and 12 November 1735 (Wien 246, images 042 to 060) and four of 11, 18 and 21 January 1736 (Wien 253, images 069 to 073 and 078 to 088) were seen from start to end and are read in part; the opening of Wien 245 without words above is a fragment. Another 156 cipher words of Wien 253 stand on pages with the words of the time and are counted apart.
+Status: in progress; read in part. No page yet. 2,340 cipher words without words above the numbers: 1,662 sure, 438 probable, 75 weak or supplied, 165 open. Seven drafts of May to August 1735 (Wien 245, images 101 to 157), four of November 1735 (Wien 246, images 042 to 060) and four of January 1736 (Wien 253, images 069 to 073 and 078 to 088) were seen from start to end and are read in part. A sixteenth draft, of 29 October 1735 (Wien 245, images 252 to 257), and the letter it answers have the words of the time above the numbers; so have five pages of Wien 253, whose 146 cipher words are counted apart.
+
+Two lots of work were made side by side on the same parent, one on Wien 245 and one on Wien 253, each with its own additions to the key. They are joined here, and every reading was computed again with the joined key. **The values that a reading takes from the other lot were not tested on it.**
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
@@ -10,8 +12,15 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, Gesandtschaft Wien. Drafts of
 
 | Volume | Image | Date | Words above the numbers? |
 |---|---|---|---|
-| Wien 245, https://www.gda.bayern.de/mets/9c94c2ce-0ee4-49ec-a337-2acf186d353f | 253 | 1735 (volume) | **yes**, the whole opening |
-| Wien 245 | 105 | 1735 (volume) | no |
+| Wien 245, https://www.gda.bayern.de/mets/9c94c2ce-0ee4-49ec-a337-2acf186d353f | 101 right to 112, with 105 | Vienna, 4 May 1735, whole letter, six sheets, with a postscript | on 110 and part of 111 |
+| Wien 245 | 141, 142 | Vienna, 4 July 1735, whole letter, mostly in clear | no |
+| Wien 245 | 143 right, 144 left | Vienna, 10 July 1735, whole letter | no |
+| Wien 245 | 149 right, 150 left | Vienna, 13 July 1735, whole letter | no |
+| Wien 245 | 153 right, 154 left | Vienna, 5 August 1735, whole letter | no |
+| Wien 245 | 155 right to 157 left | Vienna, 7 August 1735, whole letter | no |
+| Wien 245 | 157 right | Vienna, 10 August 1735, whole short letter | no |
+| Wien 245 | 250, 251 | Count Törring to the envoy, 13 October 1735 (date from the answer), as received, **another code** | **yes** |
+| Wien 245 | 252 right to 257, with 253 | Vienna, 29 October 1735, whole letter, the answer | **yes**, throughout |
 | Wien 246, https://www.gda.bayern.de/mets/e935c4a7-3391-47ca-8ad8-6d2492d610c3 | 042 right to 048 left | Vienna, 9 November 1735, whole letter, three sheets | no |
 | Wien 246 | 048 right | Vienna, 9 November 1735, whole short letter with a postscript | no |
 | Wien 246 | 053 right, 054 left | Vienna, 12 November 1735, whole short letter with a postscript | no |
@@ -21,24 +30,28 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, Gesandtschaft Wien. Drafts of
 | Wien 253 | 084 right to 086 right | Vienna, 21 January 1736, postscript, whole | no |
 | Wien 253 | 087 right to 088 right | Vienna, 21 January 1736, second postscript, whole | no |
 
-Two hands write the drafts of Wien 246: the first (042 right, 043 left, 053, 054, and small corrections on 044) writes 8 lying on its side, the second an ordinary 8. The two openings of Wien 245 carry no date of their own. Image 074 of Wien 253 is a second photograph of 073. Images 049 to 052 of Wien 246 were not seen.
+Two hands write the drafts of Wien 246: the first (042 right, 043 left, 053, 054, and small corrections on 044) writes 8 lying on its side, the second an ordinary 8. Image 074 of Wien 253 is a second photograph of 073. Images 049 to 052 of Wien 246 were not seen.
 
 The same code is used in Wien 215, 226 and 227 (1733 and 1734), the documents of catalogue entry 582 and their neighbours. That entry stays open: its letters are not read here.
 
 ## What they say
 
-An envoy's report of talks, not established facts. {Words in braces} are probable.
+An envoy's report of talks, not established facts. {Words in braces} are probable. Full text: `reading/letters-wien245.md`, `reading/wien245-october.md`, `reading/letters-wien246.md`, `reading/letters-wien253.md`, each with an English version.
 
-- **9 November 1735.** {Another} {courier} from France; [last] {Sunday} a {conference} at the Emperor's. The informant (O.115) says the Emperor has {resolved} to make {peace} at {any} {price} and that the {regiments} are told not to {fill} {vacant} {posts}. J.47 offers the Emperor the \*562 of the \*908 on {condition} that he {gives} [satisfaction] to e.25 and the Elector for {his} {claims} on the {lands} of u.78; the Elector {claims} {nothing} {before} the {death} of the Emperor. The {resolution} of the Emperor concerns b.16 and J.158, and, if there are {no} {sons}, b.17 and the {brother} of J.158 (the verb is in the second code).
-- **12 November 1735.** He is {very} {uneasy} about his letter of the {ninth} and asks whether it was [unsealed]: the {post} {officer} {turned} it over {three} {times}. The {peace} is {in fact} made. O.115 thinks the Elector would have done {well} to have [accepted] {Flanders}. France {uses} {its} {allies} [as long] {as} she {needs} them.
-- **11 January 1736** (Wien 253). The lady b.42 reproaches the Elector: {if} one {considers} his {steps} {during} the {two} {campaigns}, when he did not give {his} {contingent} to the {end}, the Emperor has every {reason} to {disarm} him and have him declared, and has not done it. Mörmann answers that b.21 is the {cause} of the delay, and (words of the time) that the Elector "will always do for His Imperial Majesty what is possible".
-- **18 January 1736** (Wien 253). Why the {secret} {papers} come only at [intervals]: a man called *connu* takes them home, Hartmann has them {copied}, and they reach Mörmann {late}. In Vienna they do {not} feel {assured} with the \*562 of France, and lean to {uniting} with e.23. In the words of the time: Törring asks that they trust in God's Providence; Mörmann will answer "according to God, my oath and my conscience"; people in Vienna do not believe that God will do anything for them "because of the mistress"; Count Starnberg said that the life at the court "has made us lack everything". He sends a fragment of "the instruction in question"; the informant will give the whole "negotiation of Schmerling" and "the instruction of Count Philipp Kinsky".
+- **4 May 1735.** The marriage (\*Heyrath) of the Duke of Lorraine is again on the {carpet}. The ministers believe that the Elector wants to {force} "the marriage in question" by {harsh} letters and the {refusal} of his {contingent}; the envoy holds this marriage for the means of {reaching} "{our} {aim}". How is {Sulzbach} {inclined}? "We have very few troops towards Tyrol"; lines are being made at Rosenheim. The mistrust will not end without the marriage in question; the Emperor will do all he can to give the elder and the younger Archduchess to Lorraine; if this fails, to whom will they be given? (the words of images 110 and 111 are those of the time).
+- **4 to 13 July 1735.** He will do what he can to {turn aside} the {march}. If the matter goes to open force, "very, very bad". A very full [statement] about the \*passage 678.786 was given to the court.
+- **5 to 10 August 1735.** The Emperor's [resolution] about e.110. He {fears} to {irritate} Count Starnberg again. The Princess of Brunswick (b.41) is mortified that people in Vienna will not believe that Törring {draws} no pension from France.
+- **13 and 29 October 1735** (words of the time). Törring: Prince Eugene and the Elector parted content, yet he will be much mistaken if the Prince does not go on with as much bitterness against the Elector; the Elector is extremely impatient to learn what report the Prince made of him. The envoy: the discontent of Vienna about the camp and the garrison at Neuburg; General Diesbach; Count Harrach stopped at Linz; Prince Eugene praised the Elector and his troops; "the negotiation of peace here".
+- **9 November 1735.** Another {courier} from France; [last] {Sunday} a {conference} at the Emperor's. The informant, Count Biesasque, says the Emperor has resolved to make {peace} at whatever {price} and that the {regiments} are told not to {fill} {vacant} {posts}. J.47 offers the Emperor the \*562 of the \*908 on {condition} that he gives [satisfaction] to e.25 and the Elector for his {claims} on the lands of u.78; the Elector {claims} nothing {before} the {death} of the Emperor without a male {child}. {The intention} of J.47, England and the United Provinces is {to settle} all by the [coming] {peace}. The {resolution} of the Emperor concerns the elder Archduchess and the Duke of Lorraine, and, if there are {no} {sons}, the younger Archduchess and the brother of the Duke (the verb is in the second code).
+- **12 November 1735.** He is very {uneasy} about his letter of the {ninth} and asks whether it was [unsealed]: the post officer {turned} it over {three} {times}. The {peace} is {in fact} made. Count Biesasque thinks the Elector would have done well to have {accepted} {Flanders}. France uses its {allies} as [long] as she {needs} them. The Elector is said to be well informed by e.41, who {will have} it from {Madame} {Verrua}.
+- **11 January 1736** (Wien 253). The lady b.42 reproaches the Elector: {if} one {considers} his {steps} {during} the {two} {campaigns}, when he did not give {his} {contingent} to the {end}, the Emperor has every {reason} to {disarm} him and have him declared, and has not done it. Mörmann answers that the court of Vienna is the {cause} of the delay, and (words of the time) that the Elector "will always do for His Imperial Majesty what is possible".
+- **18 January 1736** (Wien 253). Why the {secret} {papers} come only at [intervals]: a man called *connu* takes them home, Hartmann has them {copied}, and they reach Mörmann {late}. In Vienna they do not feel {assured} with the \*562 of France, and lean to {uniting} with e.23. The \*marriage of the elder Archduchess is settled with the Duke of Lorraine, and Mörmann has written that it is {necessary} {to think} of the younger one. In the words of the time: Törring asks that they trust in God's Providence; Mörmann will answer "according to God, my oath and my conscience"; people in Vienna do not believe that God will do anything for them "because of the mistress"; Count Starnberg said that the life at the court "has made us lack everything". He sends a fragment of "the instruction in question"; the informant will give the whole "negotiation of Schmerling" and "the instruction of Count Philipp Kinsky".
 - **21 January 1736, first postscript** (Wien 253). On what is said in Vienna of the life led at u.138, with a Latin maxim: {he} who {deserts} God {is} {likewise} {deserted} by Him. They have {learned} with {great} {surprise} that France has {granted} the Emperor the \*562 {against} e.26. Could the "{stone} of {scandal}" not be {taken away} for once? He {thought} it his [duty] in conscience to {inform} Törring.
 - **21 January 1736, second postscript** (Wien 253). {Two} {orders} of the Elector about Count [Bassewiz]; {illness} has kept Mörmann from seeing him. Hartmann has {found} a {man} for the house of a count whose name is open. Should he give b.40 or the {new} \*791 (the sentence leaves it open) a {dinner}?
-- **Wien 245, image 105.** On a {project} communicated to e.91, and a memory more than thirty years old: that two [houses, second code] ought to {unite}.
+- **Image 105, part of the letter of 4 May.** On a {project} of the marriage in question communicated to e.91, and a memory more than thirty years old: that two [houses, second code] ought to {unite}.
 - **Wien 245, image 253** (words of the time). The ministers told him that if the Emperor had lost a battle, the Elector would have "opened his scene"; he answered that the Elector wishes harm to nobody.
 
-**Our analysis, not checked in printed works.** u.138 is a place; the sense of January 1736 would suit Munich. The "mistress" is written above a number of the second code; no name is given. The peace of the drafts of November 1735 would be the preliminaries of Vienna of 3 October 1735 between the Emperor and France. The \*562 of the \*908 would suit the guarantee of the Pragmatic Sanction, and the passage on b.16, b.17, J.158 and his brother would suit the marriages of the two archduchesses with the brothers of Lorraine. Neither is counted as read. *Nocker* may be the Munich banking family Nockher.
+**Our analysis, not checked in printed works.** u.138 is a place; the sense of January 1736 would suit Munich. The "mistress" is written above a number of the second code; no name is given. The peace of the drafts of November 1735 would be the preliminaries of Vienna of 3 October 1735 between the Emperor and France. The \*562 of the \*908 would suit the guarantee of the Pragmatic Sanction; this is not counted as read. The marriage of the elder Archduchess with the Duke of Lorraine is now in the text itself, by words of the time for b.16, b.17, J.158 and \*678. *Nocker* may be the Munich banking family Nockher. *Madame Verrua* and Count *Biesasque* are not identified by us.
 
 ## The code
 
@@ -48,7 +61,13 @@ One part, alphabetical in blocks: 16 to 49 and 50 to 84 single letters and nulls
 
 **Alphabetical runs met in the letters:** 330 *conf*, 332 *cong*, 339 *consi*, 340 *conso*, 343 *conte*; 1624 *dernier*, 1626 *dessus*, 1628 *devant*, 1631 *dimanche*; 1713 *fils*, 1719 *Flandre*, 1720 *fort*, 1723 *France*; 4168 *je suis*, 4170 *il est*, 4173 *ils sont*, 4188 *il a été*, 4206 *il sera*, 4212 *soit*; 1343 *un*, 1344 *uni*, 1346 *voi*, 1349 *vou* (u and v are one letter); 4264 *deux*, 4265 *trois*, 4271 *neuf* (the letter it names is dated the 9th).
 
-**A second code** stands between the writer's own brackets `/:* ... :/`; it gives German words (791 *Minister*, 822 *niemand* on image 253). On Wien 253 the words above such numbers are 714 *instruction* (083 and 084), 770 *maitresse* (083) and 814 *negotiation* (084). It is not read here; its numbers are not in `key.tsv`.
+**A second code** stands between the writer's own brackets `/:* ... :/`; it gives German words (791 *Minister*, 822 *niemand* on image 253). It is not read here; its numbers are not in `key.tsv`.
+
+**Persons named by words of the time on Wien 245** (images 110, 111, 252 to 257): b.13 *S. M. J.* (the Emperor), b.16 *l'Archiduchesse car: l'ainée* (the *car:* is not explained), b.17 *l'Archiduchesse cadete*, b.21 *la cour de Vienne*, b.29 *le Prince Eugène*, b.33 *le comte de Starnberg*, b.56 *le comte Harrach*, J.30 *les Provinces unies*, J.85 *l'Angleterre*, J.157 *Lorraine*, J.158 *le Duc de Lorraine*. 372 is *connu*, a person called so. The man written O.115.224.20.1171.1061, *comte Biesasque*, in the letters of Wien 246 would be the *général* 224.70.1171.1061, *bi-o-sas-que*, of image 256 (not identified by us). On Wien 253: O.115 *comte*, b.46 *c. Philippi*, b.50 *le comte Philippe Kinsky*.
+
+**Second code, words above the numbers in this volume:** 301 *bericht*, 678 *heÿraths*, 713 *inclination*, 791 *Minister*, 813 *negoti[eren]*, 814 *negotiation*, 822 *niemand*, 886 *referat*, 926 *schön*, 943 *sein*, a.12 *trouppen*, ff.48 *Lintz*, ff.79 *Ingolstatt*, ff.84 *Neuburg*, l.87 *[graf] Albert*. On Wien 253: 714 *instruction*, 770 *maitresse*, 814 *negotiation*. A passage made of one of these numbers alone counts as read in all the letters; longer ones stay open.
+
+**The code of Törring's letter** (`key-torring.tsv`, 131 numbers with the word above each) is another one: letters c, d, f, g, h, b, e, O stand before many numbers. The letters received from Munich on images 101 left, 147, 148, 151 to 153 left have the same look; they were not read.
 
 ## Tests
 
@@ -66,8 +85,17 @@ Protocols, keys, copies and programs were hashed locally before each run (`verif
 | 7. The same key on the pages of the four letters of Wien 253 without such words | -2.050 per letter, 979 of 1,183 numbers with a value | best of 2,000 shuffled -2.365; z 7.64 | passed |
 | 8. The values taken from the words of Wien 253, on its other pages and on the letters of Wien 246 (77 places, 24 values) | -1.9037; without them -1.9381 | only these values shuffled: rank 3 of 2,001; z 2.89 | **not passed** (z of 3 asked) |
 | 9. 73 of the values added from the sense in the letters of Wien 253, on the copies of Wien 215, 226, 227 | 13 places only, 8 values | rank 5 of 2,001; z 3.03 | not decisive (20 places asked) |
+| 10. **The key of the second commit, unchanged, against the words above the numbers on Wien 245 images 252, 254 to 257** (409 places, 346 with a value) | **327 of 346 exact** (0.945); values not from image 253: 221 of 235; grade C alone 97 of 105 | best of 5,000 shuffled keys 0.130; 0.145; 0.200 | passed |
+| 11. The same key on the letters of May to August without words above (21 images, 1,082 numbers, 913 with a value) | -1.835 per letter | best of 2,000 shuffled -2.092; z 10.42 | passed |
+| 12. The same key against the words above the numbers on images 110 and 111 (116 places, 95 with a value) | 87 of 95 exact (0.916) | best of 5,000 shuffled 0.116 | passed |
 
 Tests 6 to 9: protocols `verification/PROTOCOL-9.md` and `PROTOCOL-10.md`, hashes `FREEZE-9.txt` to `FREEZE-14.txt`, local only. The seven differences of test 6 are small: *Hart* for *Hartmann*, *est* for *il est*, *don* for *donn*, *se* for *ser*, *autrefois* for *autre* where strokes shorten the word (1473), and two spellings of the abbreviation e.32. Its line for grade D (2 of 2) means nothing. The key of `targets/moermann1733`, made apart from the words of these pages, gives 189 of 202 (`verification/check-key-1733.txt`). Test 7 image by image: rank 1 of 201 on twelve images, rank 5 on 069 and 12 on 082 left. **The values added from the sense in January 1736 therefore rest on sense and alphabetical order only**; the good result of grade C in test 6 concerns the values of the second commit. The program of test 7 is `test4.py`; its texts are the pages without words of `verification/frozen-253`.
+
+Tests 10 to 12, made at the same time in the other lot (their files, numbered 6 to 8 there, are in `verification/w245/`): protocol `PROTOCOL-9.md` and its note, hashed before any of these images was opened; hashes `FREEZE-9.txt` to `FREEZE-15.txt`, local only. The program of test 10 stopped twice on lines of the key it could not parse, before any score was printed (`TEST-6.txt`, `TEST-6b.txt`); the third version gave the result. Every conflict is listed in `TEST-6c.txt` and `TEST-8.txt`; most come from the strokes under the last figure (*autre* for *autrefois*) or from a letter more in the word above (*donn* for *don*). The words above belong to the same volume and writer as image 253, so test 10 confirms the key; it is not a decipherment of ours. Test 11 by image: rank 1 of 201 on 18 of 21 images; 141 (one value) and 150 (rank 39) are too short, 110 without its glossed words has rank 2.
+
+**Values added from the sense of the letters of Wien 245** were not tested as a set: only 10 places of them stand on Wien 246, under the 20 set in the protocol. Set beside the key of `moermann1733` (commit 8746f187d6f, other volumes, same earlier key), opened only after they were hashed, 14 of the 18 common numbers have the same value, two are compatible (*marc*/*mar*, *terr*/*tér*) and two disagree (1351, 1790); these two are graded D.
+
+**The joined key was not tested.** All tests above used the key of the first or of the second commit, or one lot of additions. After the fact, without a protocol: among the numbers new in both lots, 9 values found from the sense on Wien 253 have a word of the time above them on Wien 245, and 5 the other way round; all 14 agree (158 *arrê* / *arre* being a matter of accent). Of 15 found from the sense on both sides, 14 are the same (`verification/MERGE-KEY.txt`). The two lots were made by agents of the same model on neighbouring letters.
 
 Tests 4 and 5: protocol `verification/PROTOCOL-4.md`, hashes `FREEZE-5.txt` to `FREEZE-8.txt`, local only. Test 5 is weak evidence: few places, and the older copies have figures wrongly copied (see Key). In the list it used, 4188 was *il étoit*; the image of Wien 226 then gave *il a été*, and the key follows the image. Test 4 taken image by image: rank 1 of 201 on twelve images, rank 3 on the shortest text (054, 15 numbers).
 
@@ -81,30 +109,53 @@ On Wien 253 (fifteen images, 1,507 signs) the second copy, by an agent without t
 
 | Opening | Cipher words | Sure | Probable | Weak or supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
-| Wien 245, 105 | 44 | 18 | 16 | 1 | 9 | 0.409 | 0.772 |
-| Wien 246, letter of 9 November | 382 | 201 | 127 | 11 | 43 | 0.526 | 0.858 |
-| Wien 246, short letter of 9 November | 38 | 23 | 12 | 1 | 2 | 0.605 | 0.921 |
-| Wien 246, short letter of 12 November | 36 | 24 | 10 | 0 | 2 | 0.666 | 0.944 |
-| Wien 246, postscript of 12 November | 369 | 204 | 121 | 13 | 31 | 0.552 | 0.880 |
-| Wien 253, 11 January 1736 | 204 | 135 | 53 | 6 | 10 | 0.661 | 0.921 |
-| Wien 253, 18 January 1736 | 333 | 185 | 107 | 9 | 32 | 0.555 | 0.876 |
-| Wien 253, 21 January 1736, first | 180 | 108 | 62 | 3 | 7 | 0.600 | 0.944 |
-| Wien 253, 21 January 1736, second | 122 | 77 | 30 | 3 | 12 | 0.631 | 0.877 |
-| All | 1,708 | 975 | 538 | 47 | 148 | 0.570 | 0.885 |
+| Wien 245, letter of 4 May, without image 105 | 382 | 280 | 57 | 18 | 27 | 0.732 | 0.882 |
+| Wien 245, 105 (same letter) | 47 | 29 | 9 | 1 | 8 | 0.617 | 0.808 |
+| Wien 245, 4 July | 12 | 6 | 4 | 0 | 2 | 0.500 | 0.833 |
+| Wien 245, 10 July | 76 | 57 | 10 | 3 | 6 | 0.750 | 0.881 |
+| Wien 245, 13 July | 48 | 36 | 4 | 1 | 7 | 0.750 | 0.833 |
+| Wien 245, 5 August | 43 | 32 | 4 | 2 | 5 | 0.744 | 0.837 |
+| Wien 245, 7 August | 106 | 69 | 19 | 5 | 13 | 0.650 | 0.830 |
+| Wien 245, 10 August | 16 | 14 | 0 | 0 | 2 | 0.875 | 0.875 |
+| Wien 246, letter of 9 November | 373 | 265 | 72 | 12 | 24 | 0.710 | 0.903 |
+| Wien 246, short letter of 9 November | 37 | 30 | 4 | 1 | 2 | 0.810 | 0.918 |
+| Wien 246, short letter of 12 November | 33 | 24 | 7 | 1 | 1 | 0.727 | 0.939 |
+| Wien 246, postscript of 12 November | 352 | 255 | 71 | 9 | 17 | 0.724 | 0.926 |
+| Wien 253, 11 January 1736 | 190 | 139 | 38 | 6 | 7 | 0.731 | 0.931 |
+| Wien 253, 18 January 1736 | 329 | 213 | 78 | 10 | 28 | 0.647 | 0.884 |
+| Wien 253, 21 January 1736, first | 180 | 129 | 42 | 3 | 6 | 0.716 | 0.950 |
+| Wien 253, 21 January 1736, second | 116 | 84 | 19 | 3 | 10 | 0.724 | 0.887 |
+| All | 2,340 | 1,662 | 438 | 75 | 165 | 0.710 | 0.897 |
 
-The pages of Wien 253 with words of the time are not in this table: 156 words, 145 sure, 5 probable, 1 weak, 5 open. The counts of Wien 245 and 246 are those of the second commit: the readings of these pages were not computed again with the new key, which raises 42 values to grade A and fills open places there (see Key).
+All rows use the joined key (`verification/COUNTS-JOINED.txt`). One aligned group of numbers is one word: e.32, *notre Serme maitre*, counts once. The commit on Wien 246 and the lot on Wien 253 counted it as three, so their totals (825 and 839) are larger. With one rule for all, the same letters stood before the joining at 1,425 sure of 2,338 (0.609): Wien 245 with its own key 509 of 730, Wien 246 with the key of the second commit 425 of 793, Wien 253 with its own key 491 of 815.
 
-For Wien 246 and 253 the class of each word is computed from its numbers (`verification/alignment-wien246.tsv`, `alignment-wien253.tsv`); a passage in the second code counts as one open word.
+"Sure" means that every number has grade A or B. It is a grade of the evidence, not a test of the word. Shares are cut, not rounded. Not in the table: the words with a word of the time above them (82 on images 110 and 111), the letters that have them throughout, and the five pages of Wien 253: 146 words, 140 sure, 4 probable, 1 weak, 1 open.
 
-"Sure" means that every number has grade A or B. Shares are cut, not rounded. The opening of Wien 245 with words of the time is not counted.
+The class of each word is computed from its numbers (`verification/alignment-wien245.tsv`, `alignment-wien246.tsv`, `alignment-wien253.tsv`). A passage in the second code counts as one open word, unless it is one number whose German word stands above it elsewhere in these volumes; then it counts as sure. 953, *part* above it at the time, stands for *par* several times without its stroke, and 4212, *il soit*, once for *soit*.
 
 ## Key (`key.tsv`)
 
-556 lines. A (189): written above the number at the time, or its null. B (24): from Wien 215, 226, 227, probable before this work. C (304): from the sense and the alphabetical order; tested as sets by tests 3, 5 and 6, but those added from Wien 253 only by test 9, which is not decisive. D (39): weak.
+691 lines. A (322): written above the number at the time, or its null. B (24): from Wien 215, 226, 227, probable before this work, or from the rule of the strokes. C (299): from the sense and the alphabetical order; tested as sets by tests 3, 5 and 6, but not those added from Wien 245, and those from Wien 253 only by test 9, which is not decisive. D (46): weak.
+
+- **Joining the two keys** (`verification/tools/merge_key.py`, inputs `key-c24f0cad17f.tsv`, `key-w253.tsv`, `key-w245.tsv`). 440 numbers stand in both, 116 only in the lot of Wien 253, 132 only in that of Wien 245; three lines come from the joining. 17 numbers had different values:
+
+  | Number | Lot of Wien 253 | Lot of Wien 245 | Joined | Why |
+  |---|---|---|---|---|
+  | 785 | *luy* (D) | *lut* (C) | both, D | same clear figures on Wien 246 image 047 (*ce que luy*) and Wien 245 images 153 and 155 (*réso-lut-ion*); not settled |
+  | 1790 | *honneur* (C) | *honnê* (D) | both, D | same clear figures, no strokes, on Wien 253 images 078 and 084 and Wien 245 image 156 (*honnê-t homme*); not settled |
+  | 953 | *par* (A) | *part* (A) | *part*, with one stroke *par* | seen again: 953 on Wien 245 image 253 has a stroke that our copy had missed |
+  | b.33 | *le comte Starnberg* (A) | *le comte de Staremberg* (A) | *le comte de Starnberg* | both words seen again; no *e* after the *r* |
+  | 302, 1285, 4212 | *che*, *ti*, *soit* (C) | *cher*, *tir*, *il soit* (A) | the longer form | words of the time; the strokes give the shorter form |
+  | 96, 1385, 1794, 4161, 4170 | *acco*, *à présent*, *Hartmann*, *ayant*, *il est* | *acc*, *vu*, *Hart*, *avoir*, *est* | as in Wien 253 | the lot of Wien 245 had kept the old value; *ayant* also fits its image 102 |
+  | 158, 683, 841, 3096, b.13 | *arrê*, *je*, *moy*, *tems*, *S.M.I.* | *arre*, *ie*, *moi*, *temps*, *S.M.J.* | one spelling | same word |
+
+- **New by the joining:** 1671 *enfant* (C), in *la mort de l'Empereur, sans enfant mâle* (Wien 246, 044), between *encore* 1669 and *ensemble* 1676; 532 with one stroke *es* (C), plural in *actes* and *vacantes*; 96 with one stroke *acc* (C). 1351, *vrai* (D) in the lot of Wien 245, fits 1351 with two strokes, *ur*, on Wien 253, u and v being one letter; the key of `moermann1733` has *our*, so it stays D.
+- **From Wien 245 into the other letters:** the archduchesses, the Duke of Lorraine, England, the United Provinces and the court of Vienna; 224, 1171 *Biesasque*; 3032 *sans*. **From Wien 253 and 246 into Wien 245:** *Hartmann* for *Hart*, *ayant*, *Madame* (156).
 
 - **Added from Wien 253:** 154 new lines; 42 values raised to grade A by the words above the numbers. Values changed: 96 *acco* (was *acc*), 451 *donn*, 1331 *ver*, 1385 *à présent* (was *vu*, D), 1794 *Hartmann*, 4161 *ayant* (was *avoir*), 4170 *il est*. Four lines of `additions-11.tsv` came after test 9.
-- **What this gives in Wien 246, not yet put into its reading:** 372 *connu* (042), 1381 *à cause* (055), 1385 *à présent* (046, 057, 059), 1399 *à propos* (057), 1678 *entre* (058, *entre autre*), 1965 *noblesse* (056), 343.69.1277 *contenter* (059), 1890.1331.1149 *Madame Verru-* (059), O.115 *comte* before the man written 224.20.1171.1061, b.13 *S.M.I.* (045, 047, 057). There *vu* for 1385 falls.
-- **Slips of the writer on Wien 253:** 1743 for 1473 *fois* (070), 1045 *pu* for 1085 *re* (070, 081: he corrects this one himself on 083), 561 for 501 *en* (083), 55 for 56 (071, 081).
+- **Added from Wien 245.** 89 new lines and 80 raised or corrected ones come from words of the time (images 110, 111, 252, 254 to 257); 83 lines come from the sense of the letters of May to August or from the rule of the strokes (`verification/w245/additions-9.tsv`). The words above changed *che* to *cher* (302), *don* to *donn* (451), *moy* to *moi* (841), *par* to *part* (953), *ti* to *tir* (1285), *ve* to *ver* (1331), *soit* to *il soit* (4212): with one stroke each gives the shorter form.
+- **Word above against word above:** 1626 has *dessus* on Wien 226 and *dessous* on Wien 245 image 110; the sense on image 110 wants *là-dessus*. b.41 on image 255 is hard to read, *la Princesse de* and a name; the key keeps *Brunswick*.
+- **Slips of the writer on Wien 253:** 1743 for 1473 *fois* (070), 1045 *pu* for 1085 *re* (070, 081: he corrects this one himself on 083), 561 for 501 *en* (083), 55 for 56 (071, 081); 953 with its stroke under the first figure instead of the last, *parole* (085).
 - **282** has *cat* above it; the sentence wants a word such as *de*; not explained. 1010 has *pon* above it, before clear text; a cancelled start.
 - **Ten ghosts taken out.** The first hand writes 8 as a lying 8. The older copies of Wien 215, 226 and 227 took it for 00 or 01, and the key had 700, 1005, 1201, 3002, 3012, 7500, 10005, 10015, 10100 and 41000 beside the true 78, 1085, 1281, 382, 758, 1018 and 4188. Seen again on Wien 226 image 007 for 701, 1005, 1201, 3012 and 41000; inferred for the others, whose values are the same. The older copies in `verification/older-copies` keep their figures, as hashed; new ones are in `targets/moermann1733`.
 - **701** was *t* (grade A) for the same reason; in the letters it is *inf* (*inf-or-mé*, twice).
@@ -137,10 +188,11 @@ For Wien 246 and 253 the class of each word is computed from its numbers (`verif
 ## What remains
 
 - Wien 253, seen on small images only: 075, 076 (short letters of 18 January, mostly clear); 089 to 095 (letters of 21, 25 and 28 January, 1 and 4 February); 096 to 100 (postscript of 4 February; 099 has cancelled words above numbers); 101 and 121 to 128 (letters and postscript of 11 February); 128 right to 131 (German, clear); 131 to 136 (German letters from Munich, February 1736, another code, with words above the numbers on 131, 132, 133 and 135); 136 to 149 (short French letters of 18, 22 and 25 February with little cipher, a German postscript on Count Bassewitz, Dutch resolutions on 144 to 148). Also 017 to 029 (words above on 025).
-- The images not seen of Wien 245 and 246 (all but 042 to 048 and 053 to 060). On small images cipher shows in Wien 245 from 089 to 157, and in Wien 246 on 005, 029, 041, 165, 193, 197.
-- The readings of Wien 245 image 105 and Wien 246 with the new key.
+- Wien 245: images 101 to 157 and 250 to 257 were looked at. Not read: the letters received from Munich in the other code (101 left, 147, 148, 151 to 153 left), 146 (German, second code), 113 to 140 (German, no numbers seen). 001 to 100, 158 to 249 and the rest were not seen at reading size; small images show cipher from 089 to 100.
+- The images not seen of Wien 246 (all but 042 to 048 and 053 to 060). On small images cipher shows on 005, 029, 041, 165, 193, 197.
+- A test of the joined key on pages that gave it no value: not done.
 - Wien 215, 226, 227 were copied again with the lying 8 in mind in `targets/moermann1733`; its further values are not taken over here.
-- A second reader without our reading for the letters of Wien 246 and 253: not done.
+- A second reader without our reading for the letters of Wien 245, 246 and 253: not done.
 - Wien 235 and 254 (1734 to 1736) also have drafts without words above the numbers; their code was not checked.
 
 ## Transcription doubts
@@ -151,16 +203,21 @@ For Wien 246 and 253 the class of each word is computed from its numbers (`verif
 - 290 (Wien 246, 056 left) - read: supplied, *décachetée*; checked: image, decode; a blot over the 0, no value fits.
 - J.85 (Wien 246, 044 right) - read: J at the end of a line, 85 at the start of the next; checked: image.
 - 1664 (Wien 245, 105 right, line 7) - read: *elle*; checked: image, decode; blotted.
-
 - 1792, 1793 (Wien 253, 069 and 079) - read: open; checked: image, decode.
 - b.46 (Wien 253, 083 left) - read: *c. Philippi*; checked: image; the letter before *C:* is not clear.
 - 212 (Wien 253, 084 left) - read: *Bas*, for *Bassewiz*; checked: image, decode; *Bar* is possible by the shape alone.
+- Date of the letter of 4 May (Wien 245, 112 left) - read: *4. Mai 1735*; checked: image; the month looks like *Mois* or *Mars*; the letter answers one "of the 29th of last month", and February 1735 had 28 days.
+- 1630 to 1030 (Wien 245, 109 left) - read: 1630, *Dieu*; checked: image, decode; frozen as 1030 before the tests, where it had no value; the long loop of the second figure is that of a 6.
+- 119 (Wien 245, 155) and 140 (153) - read: slips for 1119 and O.140; checked: image, decode.
+- 678 (Wien 245, 110 right), word above - read: *heÿraths*; checked: image; the copies had two other spellings.
+- 953 (Wien 245, 253 left) - read: *par*, one stroke under the last figure; checked: image; both copies had no stroke, so the hashed ones keep 953.
+- 953 (Wien 246, 048 right; Wien 253, 078 right and 080 right) - read: *par*, though without a stroke; checked: image.
 
 ## Remaining gaps
 
-- Persons and powers with a letter before the number (e.23, e.25, e.26, e.36, e.41, e.43, e.91, e.93, b.21, b.42, b.16, b.17, b.31, b.34, b.40, u.78, u.80, u.91, u.138, u.148, O.49, O.106, O.112, O.126, J.30, J.47, J.85, J.110, J.158) and the men written 224.20.1171.1061 and 321.128.449.930 - blocker: workable; other pages with words above the numbers may name them.
-- The second code between `/:*` and `:/` - blocker: workable; words above such numbers stand in Wien 219, 220 and 234.
-- Numbers without a sure value: 281, 357, 397, 523, 628 with 278, 738, 774, 796, 999, 1108, 1173 with 1142, 1424, 1671, 1701, 1792, 1793, 1871, 1938, 3032, 3091, 4143, 4300 and a few more - blocker: workable; no sense found that fits the order.
+- Persons and powers with a letter before the number (e.23, e.25, e.26, e.36, e.41, e.43, e.45, e.57, e.90 to e.93, e.110, e.111, b.31, b.34, b.40, b.42, u.78, u.80, u.91, u.105, u.138, u.148, O.49, O.106, O.111, O.112, O.114, O.126, O.160, J.47, J.110) and the man written 321.128.449.930 - blocker: workable; other pages with words above the numbers may name them.
+- The second code between `/:*` and `:/` - blocker: workable; words above such numbers stand in Wien 219, 220 and 234, and seventeen in Wien 245 and 253.
+- Numbers without a sure value: 281, 282, 352, 357, 397, 404, 506, 523, 567 with 1084, 628 with 278, 738, 774, 796, 819 with 827, 987 with 926 and 881, 999, 1108, 1142, 1150, 1173, 1424, 1556, 1701, 1792, 1793, 1871, 1938, 3091, 4143, 4300 and a few more; two values each for 785 and 1790 - blocker: workable; no sense found that fits the order.
 - The other images of the three volumes - blocker: workable; not seen.
 - Letters as received in Munich - blocker: needs-physical-access; not seen, may carry a decipherment.
 
@@ -170,5 +227,5 @@ For Wien 246 and 253 the class of each word is computed from its numbers (`verif
 - [ ] clear-pages: not finished, one image in four seen.
 - [x] known-keys: the keys of the 1698 to 1726 folders have other number ranges.
 - [ ] print: not searched for these letters.
-- [x] key-rebuild: 1 page of words of the time of Wien 245 and 5 of Wien 253 added, 77 values from the sense tested on other volumes.
-- [x] retry: done on the whole letters of Wien 246, 127 new lines of key, and on four letters of Wien 253, 154 new lines; Wien 246 not read again with these.
+- [x] key-rebuild: 8 pages of words of the time of Wien 245 and 5 of Wien 253 added, 77 values from the sense tested on other volumes, two keys joined.
+- [x] retry: all letters of Wien 245, 246 and 253 computed again with the joined key.
