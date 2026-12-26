@@ -1,5 +1,7 @@
 # hill1893: James J. Hill's coded cables of 8 January to 9 February 1893
 
+More Hill telegrams in the same code: [hill1894](../hill1894/NOTES.md) (+200) and [hill1893b](../hill1893b/NOTES.md) (+400).
+
 ## The documents
 
 Six office copies in the James J. Hill Papers, Minnesota Historical Society (MNHS), finding aid 00698, selected
