@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "eleonora1517",
+ "title": "Leonora Gonzaga, duchess of Urbino, to Francesco Maria della Rovere, Mantua, 13 August 1517: five cipher passages on the Catholic King's terms for the Urbino accord, key recovered from the cipher alone (Vat. lat. 8213 f. 112v)",
+ "documents": [
+  {
+   "id": "vatlat8213-112",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Apostolica Vaticana, Vat. lat. 8213, f. 112r-v (DigiVatLib canvases 239-240)",
+   "date": "13 August 1517",
+   "year": 1517,
+   "country": "Italy",
+   "route": "Leonora Gonzaga, duchess of Urbino (Mantua) -> Francesco Maria I della Rovere (inferred from the subscription and the address 'Al mio Magior Amico')",
+   "places": {
+    "from": "Mantua",
+    "to": "unknown (the addressee's whereabouts in August 1517 are not stated)"
+   },
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf, between the lines or on ff. 111v-113r; none found in print or online. A. Mercati (1943) edits other cipher letters of the same household (1521-22) in a different sign set."
+   },
+   "length": {
+    "tokens": 157,
+    "distinct": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DigiVatLib full-size image of f. 112v; two blind readers, settled on the image",
+    "image_quality": "good",
+    "notes": "Two blind AI readings frozen before comparison; o with and without a joining stroke and large and small x split on the image; one sign in the gutter half hidden. No person has checked the signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Simple substitution of Italian letters by Greek-like and Latin-like letters (delta, epsilon, gamma, lambda, phi, a crossed 4, q, minim groups), word spaces kept; two signs for o.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "sibling_key": "Not the cipher of the 1521-22 letters of the same household edited by A. Mercati (1943), judging by his plate (other signs)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: catalogue, targets, pull requests and issues; web searches including Zenodo; Mercati 1943 (other letters). Not checked: Luzio and Renier, Mantova e Urbino (1893); Archivio Gonzaga, Mantua.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and its rules. AI agents found the page, transcribed it blind twice, recovered the key, checked it independently and wrote. No person has checked the transcription or the reading.",
+  "tools": [
+   "verification/solver/solve.py",
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Two blind AI readings of f. 112v (197 and 204 signs), frozen by hash before comparison; differences settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Planted messages of 140-150 letters (3 in-corpus, 4 of period Italian from the letter's own clear text) recovered at 99-100% of letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Five shuffles of the 152 cipher signs, word lengths kept: -2.23 to -2.37 per sign, no Italian.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "The solver on the settled copy: -1.62 per sign; 16 of 18 sign values found without help; the reading followed from the words it gave.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Independent AI check on the image: transcription splits and counts reproduced; L01 word 1 shown to be cipher; q = c throughout (ct spellings), which reads Re Catolic[o] in L07.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Context test on the doubtful places, image column frozen first: frate, ha and Catolic[o] settled by context only; tano left as a hole.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No clear text, key sheet or decipherment was used; the key came from annealing on the cipher signs and was completed from the words it gave.",
+  "key_evidence": "One value per sign reads all five runs into Italian that joins the clear text around each run; planted and shuffled controls; independent check on the image.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.879,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "29 of 33 cipher words by the key; frate and ha (once-only signs) and Catolic[o] (end in the binding) are settled by context only and not counted; tano has a letter missing on the page.",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: page found by screening Vat. lat. 8212-8213"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, key and reading"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "tano (L08)",
+    "blocker": "illegible",
+    "detail": "Writer's slip: no sign is missing on the page and no source can add it; a clear copy, if one survives at Mantua, could confirm 'tanto'."
+   },
+   {
+    "item": "Catolic[o] (L07), and the once-only signs in frate and ha (L01)",
+    "blocker": "needs-physical-access",
+    "detail": "The end of the word lies in the binding; the two once-only signs have no value from elsewhere."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "vatlat8213-112",
+    "label": "Leonora Gonzaga to Francesco Maria della Rovere, 1517-08-13",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md"
+   }
+  ]
+ }
+}
