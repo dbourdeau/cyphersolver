@@ -526,6 +526,7 @@ targets/fuentes1605/v5/transcriptions/* -text
 targets/funck_perman1711/verification/* -text
 targets/garciaguerra1871/verification/11477/* -text
 targets/garciaguerra1871/verification/scripts/* -text
+targets/genova1418/* -text
 targets/gerlach1252/* -text
 targets/gerlach1252/dudout/p188-207/plate-0312/* -text
 targets/gerlach1252/dudout/p188-207/plate-0312/scripts/* -text
@@ -1392,3 +1393,6 @@ targets/torring1720/verification/** -text -whitespace
 
 # torring1722: protocol, hashes, blind copies and programs kept as hashed
 targets/torring1722/verification/** -text -whitespace
+
+# genova1418: hashed protocol, copies, programs and results stay as hashed
+targets/genova1418/** -text -whitespace
