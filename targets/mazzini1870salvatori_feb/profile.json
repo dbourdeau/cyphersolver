@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1870salvatori_feb",
+ "title": "Giuseppe Mazzini to Aristide Salvatori, 25 February 1870 (catalogue 11036): key, a page of Macchi's almanac for 1870",
+ "documents": [
+  {
+   "id": "11036",
+   "read": "read in part",
+   "shelfmark": "Mazzini, Scritti, Edizione Nazionale LXXXIX, letter VMMMMXCVIII, pp. 21-22; autograph in the Ginori-Conti collection, Florence (edition note)",
+   "date": "[Genoa], 25 February 1870",
+   "year": 1870,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini -> Aristide Salvatori",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 115,
+    "distinct": 66,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin89mazz",
+    "image_quality": "good",
+    "notes": "From the printed page. The review compared every number with the images of pp. 21-22: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "A Roman numeral names a printed line of an agreed page, each Arabic number a letter of that line; the line holds until the next numeral. Words may be cut short with 'etc.'. Numbers standing alone (37, 38, 8, 15) belong to a second code.",
+  "symbol_kind": "digits",
+  "word_division": "kept",
+  "distinct_symbols": 66,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The edition prints the numbers without a decipherment. No reading found by the contributor; the literature on Salvatori was not searched in full.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Davide Caniatti directed the work. No person has checked the numbers or the reading.",
+  "tools": [
+   "Python scripts"
+  ],
+  "models": [
+   "Claude Opus 5.6 and Claude Fable 5.2, run by Davide Caniatti"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "21 groups and four code numbers read from the images of pp. 21-22.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "123,459 Italian verses tried as the key: nothing above chance, while two known Mazzini keys were found again.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Words proposed from the clear sentences, one letter for each line and position: 55 positions, no contradiction, 17 of 21 groups. The key text began 'Un deputato' and had 'maggioranza conservatrice'.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key text found: Macchi, Almanacco istorico d'Italia, 1870, p. 5. 52 of the 55 positions agree; best of 1.69 million other starting points 17 (contributor's record). New words: moto (every letter), locale, segue; fermo becomes ferma.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Maintainers' review: the key text compared with the page image, all 111 numbers with the images of pp. 21-22, and the key applied: 109 of 111 numbers give the letter of the reading. Of the 55 positions 52 agree; best of 5,000 keys with the letters of each line shuffled: 14.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "55 positions of the key were rebuilt from the numbers and the clear sentences around them; the printed page was found afterwards and confirmed 52 of them.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.76,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "19 of 25 cipher groups (21 spelled words and four code numbers). By numbers, 109 of 111 give the letter of the reading.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "The key is a printed page of 1869; the test is the match of the rebuilt table with it."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "caniatti",
+    "role": "solution",
+    "note": "Transcription, key table, key text found, reading and translation, with Claude; texts CC BY 4.0, scripts MIT.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4165"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the numbers 37, 38, 8 and 15",
+    "blocker": "no-key-material",
+    "detail": "a second code of persons and places; no list is known"
+   },
+   {
+    "item": "segue[...] and seg[...]",
+    "blocker": "no-key-material",
+    "detail": "cut short by Mazzini with 'etc.'; every number gives its letter, but the words cannot be named"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11036",
+    "label": "Letter of 25 February 1870",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.76,
+    "cipher_words": 25,
+    "holes": 6,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Mazzini asks whether a proposed rising is serious, whether local success is sure, how much time it needs, and whether it can wait for the second half of March. If the answers are good he will propose it to Parma and Reggio. The reply is to go to Giacomo Damele, poste restante, Genoa.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4165 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Whole Italian sentences; each cipher word fits the clear text around it, and the address agrees with the one Mazzini gives in clear on 13 February 1870 (contributor)."
+    }
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "KEY_TEXT.md"
+  ],
+  "key_evidence": "The key is a printed page published on 28 October 1869. It gives 52 of the 55 letters that had been worked out before it was found, and it fills the unread group with the word locale.",
+  "notes": "No image in the repository."
+ }
+}
