@@ -23,7 +23,7 @@ Rule: the last two figures are the line. The first two number the tables backwar
 ## What was checked
 
 - The rule gives the table and line of all 110 rows (`python decode.py --check`).
-- This repository already had 970 lines of the same book, copied in another review (`research/belgium1900_sittler_reading/book_places.tsv`). 24 of the 110 codes stand on lines listed there, and all agree: *ce matin*, *mon*, *maintenant*, *demain*, *absurde*, *accorder*, *italien*, *que*, *pour* and others. The other words stand in the right alphabetical place.
+- This repository already had 969 lines of the same book, copied in another review (`research/belgium1900_sittler_reading/book_places.tsv`). 24 of the 110 codes stand on lines listed there, and all agree: *ce matin*, *mon*, *maintenant*, *demain*, *absurde*, *accorder*, *italien*, *que*, *pour* and others. The other words stand in the right alphabetical place.
 - "Midnight tomorrow, Tuesday": 14 October 1912 was a Monday.
 - The code books of the Khedive's office (HIL/150, 152, 154, 155) do not fit (issue #2748 and the sweep of November 2026).
 - The transcription was not compared with the scans again in this review.
