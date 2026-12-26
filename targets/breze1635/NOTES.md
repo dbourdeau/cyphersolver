@@ -60,6 +60,13 @@ Found by the contributor. They are in `reproduce_5.py` and are not counted here.
   does not prove the hand or the date.
 - Satoshi Tomokiyo, Cryptiana, Dec 2022: provisional transcription.
 
+## Transcription doubts
+
+- 1635, the word before *flaih* (line 7) - read: struck out, perhaps *flate*, left out; checked: image, decode; it gives no word either way
+- 1635, *flaih*, *poignart*, *hillot*, *racke* - read: as written; checked: image, decode; *racke* could be *racle* (veut) by the sense, so it stays open
+- 1635, the last figure of the date - read: 5; checked: image, decode; could be 9 (Christie's reads 1639)
+- 1636, *hagart*, *manlans*, *broderont*, *solines*, *suroest*, *baratrerez*, *hillot* - read: as here; checked: image (contributor, one small picture), decode; other possible letters are listed in `transcription_1636.txt`
+
 ## Remaining gaps
 
 - 14 unread code words (*flaih, hillot* in both letters; *baratre, poignart, tigre, inquiet, holta, racke, pellera, poudreray, bulte, solines*) - blocker: workable; more letters in the jargon exist

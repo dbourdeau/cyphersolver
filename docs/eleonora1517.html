@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eleonora Gonzaga to Francesco Maria della Rovere, August 1517 &mdash; cipher letter on Urbino</title>
+<meta name="description" content="In the War of Urbino the duchess warns her husband in cipher: do not put yourself in the hands of the young Catholic King, for his minister is your greatest enemy. Key recovered from the cipher alone; 29 of 33 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">L 4 &middot; e 4 o d S M 4 &middot; z d L &middot; G d<br>la maiest&agrave; del re</div>
+  <p class="kicker">Mantua &rarr; Francesco Maria della Rovere &middot; one sign per letter &middot; 13 August 1517 &middot; key from the cipher alone, partial</p>
+  <h1>Eleonora Gonzaga to Francesco Maria della Rovere, 13 August 1517</h1>
+  <p class="sub">The Duke of Urbino is about to make peace with the Pope. His wife tells him in cipher whom not to trust: a king who is a boy, and the man behind him.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only &middot; partial, 29 of 33 words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Eleonora (Leonora) Gonzaga, Duchess of Urbino, at Mantua, to her husband Francesco Maria della Rovere, 13 August 1517. A secretary wrote it. The names rest on the signature and the address, &ldquo;To my greatest friend&rdquo;.</dd>
+  <dt>Where</dt><dd>Biblioteca Apostolica Vaticana, <a href="https://digi.vatlib.it/view/MSS_Vat.lat.8213" rel="noopener">Vat. lat. 8213</a>, f. 112r&ndash;v, among the papers of Baldassarre Castiglione.</dd>
+  <dt>The cipher</dt><dd>One sign for each letter, with spaces between words. There are 157 signs of 19 kinds.</dd>
+  <dt>How it was deciphered</dt><dd>By computer from the signs alone, then checked against the clear text around them.</dd>
+  <dt>What it says</dt><dd>The King wants the duke to be content with Pesaro and Senigallia. To trust the Catholic King, a boy, is to trust &ldquo;Monsignor de Ceura&rdquo;, his greatest enemy.</dd>
+  <dt>Still open</dt><dd>Four words: two with a sign that occurs only once, one cut off in the binding, one misspelled.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents: found the letter, transcription, key and decipherment (<a href="https://github.com/dbourdeau/cyphersolver/pull/4150" rel="noopener">PR #4150</a>). No earlier reading was found.</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What the letter says</h2>
+<p>The first page is in clear. It deals with the peace that was being made between the duke and Pope Leo X. On the back, five short passages are in cipher.</p>
+<figure class="creveal" data-src="reveal/eleonora1517.json"></figure>
+<p>In English, with the cipher in bold:</p>
+<blockquote><p>The [friar] writes to us that <b>His Majesty the King [has] said</b> that in this accord Your Excellency <b>should content himself with Pesaro and Senigallia alone</b> and leave the rest to the Pope; from which Your Excellency can understand two things: one, that he knows nothing of this accord; the other, what mind and love he bears towards you. Moreover, <b>to put</b> yourself <b>in the hands of the Catholic King, he being a boy, is as much as putting yourself in the hands of Monsignor de Ceura</b>, who is the greatest <b>enemy</b> you have; so may you consider your affairs well.</p></blockquote>
+<p>&ldquo;Monsignor de Ceura&rdquo; is very probably Guillaume de Cro&yuml;, lord of Chi&egrave;vres, chief minister of the young Charles of Spain. This is an inference and was not checked in another source. Which king wants the duke to be content with two towns is not said.</p>
+<p>The war ended with a treaty in September 1517.</p>
+
+<h2 id="key"><span class="num">02</span> How the key was found</h2>
+<ul>
+<li>A program tried keys and kept those that gave letter sequences and words like Italian. It worked on 152 signs and found 16 of the 18 values then in use. The rest came from the words themselves.</li>
+<li>The same program recovered seven test messages of 140 to 150 letters at 99 to 100%. On five shuffled copies of the letter it gave nonsense.</li>
+<li>The writer spells <i>ct</i> where we expect <i>tt</i>: <i>dicto</i>, <i>remectersi</i>. The program first misread that sign.</li>
+<li>The language model behind the program is not in the repository, so nobody else can repeat this run yet.</li>
+</ul>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>Each cipher passage joins the clear words before and after it. The names Pesaro and Senigallia come whole from the key.</li>
+<li>For the review we ran a second letter test. The real key scores &minus;2.15 per letter, the best key for shuffled signs &minus;2.84. Our program, started from a random key, reached the same &minus;2.15. The text is too short for a formal pass.</li>
+<li>Two AI agents transcribed the page without seeing each other&rsquo;s work. They differ in one word at the start, one sign in the binding, one join and some word spaces. A third checked the result on the image.</li>
+<li>The four open words are <i>frate</i> and <i>ha</i>, <i>Catolic[o]</i>, and <i>tano</i> for <i>tanto</i>. The sense suggests all four, but they are not counted.</li>
+<li>Our review did not compare the signs with the image, and no person has checked them.</li>
+</ul>
+<p>The letter was found with a page-finding program, which scored all 986 images of Vat. lat. 8212 and 8213. This is the only cipher page found in the two volumes. It was not found in Luzio and Renier&rsquo;s book on Mantua and Urbino (1893). The Gonzaga archive at Mantua was not checked; a clear copy may be there. Later letters of the family, printed in 1943, use other signs.</p>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Biblioteca Apostolica Vaticana, <a href="https://digi.vatlib.it/view/MSS_Vat.lat.8213" rel="noopener">Vat. lat. 8213</a>, f. 112r&ndash;v, images 239 and 240. The library&rsquo;s images are linked, not shown.</li>
+<li>A. Luzio and R. Renier, <i>Mantova e Urbino</i> (1893), searched by machine in the review.</li>
+<li>A. Mercati, &ldquo;Lettere di Elisabetta e di Leonora Gonzaga a Francesco Maria della Rovere&rdquo;, <i>Atti e Memorie della R. Accademia Virgiliana</i>, n.s. 26 (1943).</li>
+<li>Andrew Beling, transcription, key and reading, <a href="https://github.com/dbourdeau/cyphersolver/pull/4150" rel="noopener">PR #4150</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/eleonora1517">targets/eleonora1517</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

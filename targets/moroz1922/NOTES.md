@@ -39,8 +39,8 @@ The groups of nos. 300 and 227 are the same as in the catalogue's own transcript
 
 - 270733 (no. 283, group 6) - read: 270733; checked: image (contributor), decode; part 3 p. 77 has it, part 2 p. 22 has 270723.
 - 011241 and 054001 (no. 283, groups 9 and 15) - read: 011241, 054001; checked: image (contributor), decode; p. 22 has 012241 and 051001.
-- 461341 (no. 300, group 19) - read: 461341; checked: image (contributor); part 3 p. 75 has 361341, which gives the right letter и. The reading marks it as corrected.
-- 04415, 24041, 41809 (twice), 01849 (no. 227) - read: five figures; checked: image (contributor), catalogue transcription; one figure is lost in each.
+- 461341 (no. 300, group 19) - read: 461341; checked: image (contributor), decode; part 3 p. 75 has 361341, which gives the right letter и. The reading marks it as corrected.
+- 04415, 24041, 41809 (twice), 01849 (no. 227) - read: five figures; checked: image (contributor), decode, catalogue transcription; one figure is lost in each.
 
 ## Prior art
 

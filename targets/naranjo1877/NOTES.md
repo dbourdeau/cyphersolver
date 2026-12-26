@@ -47,7 +47,7 @@ It belongs in a folder of its own with the telegram of exp. 11826 p. 277.
 
 ## Transcription doubts
 
-- `7 4 1` (11685-85, line 7) - read: 4 and 1 as two numbers; with 41 the word is *asituarse*, one 7 too many: a slip either way
+- `7. / 7 4.1.` (11685-85, line 7) - read: 4 and 1 as two numbers, because the form has a dot between them; checked: image (again for the write-up, 26 December 2026), decode. Read as 41 (s) the line gives *saldra a situarse* with nothing over. The word stays a hole, because the dot is a slip of the form.
 
 ## Remaining gaps
 

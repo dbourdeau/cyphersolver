@@ -139,9 +139,10 @@
    ],
    "what": "Context test on the doubtful places, image column frozen first: frate, ha and Catolic[o] settled by context only; tano left as a hole.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 155 tokens, 17 types, it-cinquecento order 4: reading -2.147 per letter; random keys -4.65 (z 4.8); key annealed onto shuffled ciphertext best -2.839 (mean -2.948, z 8.4); annealer on the real text -2.147. Verdict: underdetermined.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-26", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 155, "types": 17, "tokens_per_type": 9.12, "score": -2.147, "nulls": {"random keys": {"n": 200, "mean": -4.65, "sd": 0.52, "max": -3.337, "z": 4.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.948, "sd": 0.096, "max": -2.839, "z": 8.4, "p": 0.1429}}, "power": -2.147, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.147; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.147"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -152,9 +153,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "historical consistency"
-  ],
+  "verification": ["historical consistency"],
   "provenance": "contributed",
   "fraction_read": 0.879,
   "fraction_read_method": "measured",
@@ -199,7 +198,8 @@
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
-    "translation": "translation.md"
+    "translation": "translation.md",
+     "summary": "Eleonora Gonzaga reports to her husband that the King has said he should be content with Pesaro and Senigallia in the peace with Leo X and leave the rest to the Pope. She warns him not to put himself in the hands of the Catholic King, who is a boy, because that means Monsignor de Ceura (very probably Chièvres), his greatest enemy."
    }
   ]
  }

@@ -66,13 +66,13 @@ Both letters are from "Duc de Radziwiłł Pal. de Vil. grand gén. de Lit.": Pri
 - **Count.** `count.py` checks `A_words.tsv` and `B_words.tsv` against the transcriptions and key and prints both figures. `replay.py` is the adapter for `docs/_replay.py`; the result is "reproduces (every difference marked)".
 
 ## Transcription doubts
-- **Text A:** none left open. Its doubtful places (`dlfc·l`, `sih`, `cldpefl cnmlof`, `loclmhmeem`, `kmbel`) were settled on the full-size scan at 2.5 times before decoding. The period decipherment confirms every word.
-- **Text B:**
-  - **The 99 groups the first reader could not settle** were transcribed again, blind, by the second reader, from the enlarged scans (no overlay). It wrote every shape the image allows before decoding; that record is frozen and hashed.
-  - **45 groups are settled by the blind reader's frozen shapes plus the decoded text:** exactly one frozen shape gives a fitting word under the independent key. They are marked `shortlist` in `B_words.tsv`, with the rule check in each note, and listed in `B_two_way.tsv`. The kinds of doubt: c/e, h/k, d/s/o, q/g/z, the capitals I/J/P/T/F, and minim counts (ii/u, ni/m).
-  - **8 two-way groups fail the rule:** items 2, 48 and 88, and five where no frozen shape gives a fitting word (16, 21, 32, 38, 44).
-  - **Unreadable: 2 groups**, items 24 and 89.
-  - The rule check is not part of this folder. Its result is in `B_words.tsv` and `B_two_way.tsv`.
+- Text A, places `dlfc·l`, `sih`, `cldpefl cnmlof`, `loclmhmeem`, `kmbel` (leaf 14) - read: as in `A_words.tsv`; checked: image, decode, transcription; settled on the full-size scan at 2.5 times before decoding; the period decipherment confirms every word.
+- 99 groups of text B that the first reader could not settle (leaves 17-19) - read: as in `B_words.tsv`; checked: image, decode, transcription; transcribed again, blind, by the second reader from the enlarged scans (no overlay), every shape the image allows written down before decoding (frozen and hashed; that list is not in this folder). 44 settled with every sign clear.
+- 45 of those groups (text B) - read: marked `shortlist` in `B_words.tsv`, listed in `B_two_way.tsv`; checked: image, decode, transcription; exactly one frozen shape gives a fitting word under the independent key. The kinds of doubt: c/e, h/k, d/s/o, q/g/z, the capitals I/J/P/T/F, and minim counts (ii/u, ni/m).
+- 8 two-way groups that fail the rule (text B, items 2, 48, 88, 16, 21, 32, 38, 44) - read: open, not counted; checked: image, decode, transcription; for the last five no frozen shape gives a fitting word.
+- 2 unreadable groups (text B, items 24 and 89) - read: open, not counted; checked: image, decode, transcription; blotted.
+
+The rule check is not part of this folder. Its result is in `B_words.tsv` and `B_two_way.tsv`.
 
 ## Context test (separate from the count)
 After the counts were fixed, every doubtful place in B was tried with each reading the image allows, in the sentence, and against the same words in A and in the published branicki1757 letters. Two of the gaps match spellings used there: letter 1399 spells *fermeté* `tlcilfl` and *assembler* `hddliqelc`.
@@ -86,12 +86,13 @@ After the counts were fixed, every doubtful place in B was tried with each readi
 - All are counted as not read.
 
 ## Remaining gaps
-- Codes 390 and 393, probably one title. Blocker: open codes. Context: "Monsieur le [390] de Lithuanie", a minister who might challenge Radziwiłł to a duel and who is barred by the constitutions from seeking the Tribunal's marshalcy. In the order of the table it falls after Grand Maréchal (385-386). What would settle it: a letter in this code with the title in clear; the 1758 Tribunal quarrel in Konopczyński (1909) or Matuszewicz's memoirs; T. Szwaciński on Chreptowicz's candidacy for the Lithuanian Tribunal's marshalcy in 1758 (Kwartalnik Historyczny 118, 2011), not seen.
-- Code 208, a place where Protasowicz is Radziwiłł's agent, between Br- (195) and Castellan (215) in the order. Blocker: open codes. What would settle it: as above.
-- Item 36, "et que ___ des avis" (`dhm`; the sense wants j'ai, `mhm`). Blocker: illegible; a stroke from the line above crosses the first sign. What would settle it: a look at the original at AGAD.
-- Item 74, "ne m'y ___ contre mon gré" (`eofchmcl`; neither entraîne nor contraigne fits). Blocker: illegible, as written. What would settle it: a second text in this hand.
-- Item 89, "et d'___ à la fonction de maréchal" (signs 4-6 blotted). Blocker: illegible. What would settle it: a look at the original at AGAD.
-- 18 holes settled by context only: items 2, 16, 21, 24, 32, 38, 42, 44, 48, 75, 81 and 88, *très*, *défendent*, *attirer*, and codes 382, 384 and 334. Blockers: illegible as written, the writer's own slips, and codes with no value. What would settle them: a person reading the original, or the codes found in clear elsewhere.
+- Codes 390 and 393, probably one title - blocker: open-codes; "Monsieur le [390] de Lithuanie", a minister who might challenge Radziwiłł to a duel and who is barred by the constitutions from seeking the Tribunal's marshalcy; in the order of the table after Grand Maréchal (385-386). What would settle it: a letter in this code with the title in clear; the 1758 Tribunal quarrel in Konopczyński (1909) or Matuszewicz's memoirs; T. Szwaciński on Chreptowicz's candidacy for the Lithuanian Tribunal's marshalcy in 1758 (Kwartalnik Historyczny 118, 2011), not seen.
+- Code 208, a place where Protasowicz is Radziwiłł's agent - blocker: open-codes; between Br- (195) and Castellan (215) in the order. What would settle it: as above.
+- Item 36, "et que ___ des avis" (`dhm`; the sense wants j'ai, `mhm`) - blocker: illegible; a stroke from the line above crosses the first sign; a look at the original at AGAD.
+- Item 74, "ne m'y ___ contre mon gré" (`eofchmcl`; neither entraîne nor contraigne fits) - blocker: illegible; as written; a second text in this hand.
+- Item 89, "et d'___ à la fonction de maréchal" (signs 4-6 blotted) - blocker: illegible; a look at the original at AGAD.
+- 15 holes settled by context only (items 2, 16, 21, 24, 32, 38, 42, 44, 48, 75, 81 and 88, *très*, *défendent*, *attirer*) - blocker: illegible; as written, or the writer's own slips; a person reading the original.
+- Codes 382, 384 and 334, read from their block only - blocker: open-codes; the codes found in clear elsewhere.
 
 ## Escalation
 - [x] siblings: the other units of letters to Beck (1.15-1.17, 1.19), units to Father Betański (1.24-1.30) and Radziwiłł's own letters to Branicki (18.16, 200 of 216 scans) paged for more in this cipher; none found (clear letters). The four branicki1757 letters and agad131 used for spellings and code values.

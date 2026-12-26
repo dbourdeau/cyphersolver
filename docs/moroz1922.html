@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two boats at Sevastopol: Moroz&rsquo;s radio messages, 1922</title>
+<meta name="description" content="Three Soviet radio messages of January and February 1922, caught by Polish stations. An intelligence post at Sevastopol offers two motor sailing vessels for crossings to foreign Black Sea ports. Key recovered from the ciphertext alone; 25 of 26 words in one message, 35 of 53 words in all.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">33 17 45 03 63 12 14 06 39 16 01 17 15 41 16 27 07 33 13 95 09 36<br>есть в моем распоряжении</div>
+  <p class="kicker">Sevastopol &rarr; Kharkiv &middot; pairs of figures &middot; January&ndash;February 1922 &middot; ciphertext-only break, one message whole but for one letter</p>
+  <h1>Two boats at Sevastopol: Moroz&rsquo;s radio messages, 1922</h1>
+  <p class="sub">&ldquo;If there are people to be taken across, and errands, let me know.&rdquo; Polish radio stations wrote it down; no decipherment is known on their copies.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only &middot; partial, 35 of 53 words</span></p>
+<dl>
+  <dt>The messages</dt><dd>Two from Moroz at Sevastopol to the intelligence directorate at Kharkiv, nos. 283 and 300, 12 and 15 February 1922; and no. 227 to Moroz, 18 January 1922.</dd>
+  <dt>Where</dt><dd>Central Military Archive, Warsaw, I.301.8.665, parts 2 and 3, Polish intercepts. Catalogue 12174 and 12175 are nos. 300 and 227.</dd>
+  <dt>The cipher</dt><dd>Two figures for one letter. The alphabet runs in order, twice; all other pairs mean nothing.</dd>
+  <dt>How it was deciphered</dt><dd>From the figures alone: with the letters in alphabetical order, no. 283 becomes plain Russian.</dd>
+  <dt>What they say</dt><dd>Moroz has two motor sailing vessels and offers to carry people. Three days later somebody is sent to Constantinople.</dd>
+  <dt>Still open</dt><dd>The name in no. 300, and most of no. 227, which is decoded, not read.</dd>
+  <dt>Credit</dt><dd>Vincent Johansson, with Google Gemini: transcription, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/issues/4181" rel="noopener">issue #4181</a>, MIT licence).</dd>
+</dl>
+</div>
+
+<h2 id="telegrams"><span class="num">01</span> What the messages say</h2>
+<h3>No. 283, 12 February 1922 (25 of 26 words)</h3>
+<figure class="creveal" data-src="reveal/moroz1922.json"></figure>
+<blockquote lang="ru" translate="no"><p>Есть в моём распоряжении два моторно-парусных судна, могущих заходить во все закордонные порты &#10216;gromowoj&#10217; Черн. моря. Если есть люди к переправе и поручения, сообщите. За[д]ержу отход.</p></blockquote>
+<blockquote><p>I have at my disposal two motor sailing vessels that can enter all foreign ports &#10216;gromowoj&#10217; of the Black Sea. If there are people to be taken across, and errands, let me know. I shall [d]elay the departure.</p></blockquote>
+<p>The word <i>gromowoj</i> stands in clear in the message. It could mean &ldquo;of thunder&rdquo;, or be a name or an operator&rsquo;s slip.</p>
+
+<h3>No. 300, 15 February 1922 (3 of 10 words)</h3>
+<blockquote><p>On this day [Comrade V. Zevrov?] was [sent across] [through] Sinop to [Constantinople].</p></blockquote>
+<p>The sense is clear, but the cipher clerk at Sevastopol made many slips. All or most of the six copies have the same ones, so the slips are not the listeners&rsquo;. The name is doubtful.</p>
+
+<h3>No. 227, 18 January 1922 (7 of 17 words)</h3>
+<p>This one comes from Guskov, commissar of the communications service, and is for Moroz, then at Novorossiysk. Only the end can be followed: &ldquo;Let me know how to [deal] with our unit&rdquo;. The one copy lost figures on the way, so the message is decoded, not read.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The message is sent in groups of six figures. Each group is three pairs. The pairs 01 to 27 are 27 letters of the Russian alphabet in their usual order, and 28 to 54 are the same letters again:</p>
+<table>
+<thead><tr><th>Pairs</th><th>Letters</th></tr></thead>
+<tbody>
+<tr><td>01&ndash;09, 28&ndash;36</td><td translate="no">а б в г д е ж з и</td></tr>
+<tr><td>10&ndash;18, 37&ndash;45</td><td translate="no">к л м н о п р с т</td></tr>
+<tr><td>19&ndash;27, 46&ndash;54</td><td translate="no">у ф х ч ш щ ы ю я</td></tr>
+</tbody>
+</table>
+<p>So <i>е</i> is 06 or 33. Pairs such as 00, 63, 79 and 92 mean nothing and can stand inside a word. The soft sign and five other letters are not written.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>In our review 5,000 random orders of the 27 letters were tried on each message. None gives text as good as the alphabetical order.</li>
+<li><b>Nobody on our side has compared the figures of no. 283 with the scans.</b> The archive&rsquo;s copies could not be opened on 26 December 2026. The figures are those of the contributor&rsquo;s AI model, taken from three sheets.</li>
+<li>For nos. 300 and 227 our catalogue has its own AI copy of 22 December 2026, made before the key was known. It has the same figures.</li>
+<li>The count takes a word only if every letter comes from the key: 25 of 26, 3 of 10 and 7 of 17, together 35 of 53 words.</li>
+<li>No person has checked the reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>The name in no. 300.</b> The letters are <i>тщв зевров</i>. They could be &ldquo;comrade V. Zevrov&rdquo;, or &ldquo;stop&rdquo; and a name. No second message has it.</li>
+<li><b>No. 227.</b> Five groups lost a figure, and only one copy is known.</li>
+<li>Printed documents on Soviet intelligence were not searched.</li>
+</ul>
+<p>Another set of messages in the same archive file, by <a href="karmen1922.html">Karmen</a>, also uses pairs, but its alphabet is mixed.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Central Military Archive (CAW-WBH), Warsaw, Division II, I.301.8.665. No. 283: part 2, pages <a href="https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=21" rel="noopener">21</a> and <a href="https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=22" rel="noopener">22</a>, part 3, page <a href="https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=77" rel="noopener">77</a>. No. 300: part 3, <a href="https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=74" rel="noopener">pages 74 to 76</a>, part 2, <a href="https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=23" rel="noopener">pages 23 to 25</a>. No. 227: part 3, <a href="https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=78" rel="noopener">page 78</a>. The scans are linked, not shown.</li>
+<li>Vincent Johansson, transcription, key and reading, <a href="https://github.com/dbourdeau/cyphersolver/issues/4181" rel="noopener">issue #4181</a>, MIT licence.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/moroz1922">targets/moroz1922</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
