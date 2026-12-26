@@ -1,6 +1,13 @@
 # corona1873: General Ramón Corona, Guadalajara, to the Minister of War, two telegrams of July 1873 in the "clave Santacilia"
 
-Status: read (Andrew Beling, with AI agents, 26 Dec 2026), under the repository's floor for short texts. **5 July: 3 of 5 cipher words straight from the key, 2 holes. 19 July: 3 of 3.** Together 6 of 8 (75%) by the strict count; the floor allows a text of fewer than 40 cipher words to be "read" with at most 2 holes. The two holes, *Ceballos* and *sierra*, are slips in the numbers. Corona's own clear draft of 5 July and the clear telegram of Ceballos that he forwarded on 19 July survive in his file at Guadalajara (11731). They were found after the reading was made, and they give all 8 cipher words as read here. The key was not broken by us: it is rebuilt from nine sheets (eight telegrams) in the same cipher whose clear text survives from the time. What is new is the reading of the two telegrams as they reached the ministry. No person has checked the images.
+Status: already solved. Both telegrams were read at the time, and their clear texts survive in Corona's own file at Guadalajara (11731): his clear draft of 5 July and the clear telegram of Ceballos that he forwarded on 19 July. This folder adds no new text. What it adds (Andrew Beling, with AI agents, 26 Dec 2026):
+
+- **the key.** The letter table of the cipher the file calls "clave Santacilia", rebuilt by script from eight telegrams (nine sheets) whose clear text survives from the time. The cipher is not otherwise in the repository; [corona1871](../corona1871/NOTES.md) is a different table.
+- **its tests.** Each key telegram read with a key made from the others: 735 of 773 letters agree. And a test reading of the two telegrams of 5 and 19 July, made with the key before the clear texts were found. That order rests on the contributor's record; it was not frozen, so it is not a held-out test.
+- **the transcriptions** of the two telegrams (twice, the second time blind) and of the key sheets.
+- **the match** of the two sheets received in Mexico City to Corona's draft and his cipher copy, which shows that the two slips in the numbers were made at Guadalajara.
+
+The test reading: **5 July, 3 of 5 cipher words straight from the key, 2 holes; 19 July, 3 of 3** (6 of 8, 75%, by the strict count). The two holes, *Ceballos* and *sierra*, are slips in the numbers. Every cipher word agrees with the clear texts of the time; the clear wording around them differs in places (below). The texts are marked "read" within the folder, 5 July under the repository's floor for short texts. No person has checked the images.
 
 [Reading, 5 July](reading_0705.md) · [English](translation_0705.md) · [Reading, 19 July](reading_0719.md) · [English](translation_0719.md) · [key](key.tsv) · [the key telegrams, word by word](key_telegrams.tsv) · [word by word](words.tsv)
 
@@ -12,7 +19,7 @@ The words that were in cipher are *general Ceballos*, *sobre la sierra* and *Loz
 
 ## The documents
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, on Memórica México. Memórica serves these files as open PDFs, with no account and no order. Its record for the files (seen for 10908 and 11730) gives the licence "Uso educativo no comercial", and the site's terms and conditions (last updated 30 May 2024) say that each resource carries the licence its contributor set, that the source must be cited, and that browsing the site implies accepting the terms. Nothing was signed, registered or clicked to agree. The scans are linked here, not copied.
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, on Memórica México. Memórica serves these files as open PDFs, with no account and no order. Its record for the files (seen for 10908 and 11730) gives the licence "Uso educativo no comercial", and the site's terms and conditions (last updated 30 May 2024) say that each resource carries the licence its contributor set, that the source must be cited, that the resources may not be used for commercial purposes unless stated otherwise, nor for political and electoral purposes, and that browsing the site implies accepting the terms. Nothing was signed, registered or clicked to agree. The scans are linked here, not copied.
 
 | telegram | page | numbers | cipher words | straight from the key |
 |---|---|---|---|---|
@@ -70,7 +77,7 @@ We claim no reading of these; they are here because they are the key.
 
 **188 = Lozada** rests on one telegram. In the telegram of 19-20 July (11730 p. 60) the number is written "18-8" after *ha sido ejecutado*; Corona's draft (11731 p. 102) and his clear version of 22 July (11730 p. 63) both have "ha sido ejecutado Lozada". The same telegram splits 278 (*seis*) as "2-78". It is independent of the telegram of 19 July, but it is a single witness. Without it the count is 5 of 8.
 
-The minister's telegram of 22 July (11731 p. 117, received at Guadalajara at 1:05 in the afternoon) is a further text in this cipher with a decipherment of the time beneath it. It was found during the changes after the review and has not been transcribed or used here.
+The minister's telegram of 22 July (11731 p. 117, received at Guadalajara at 1:05 in the afternoon) is a further text in this cipher with a decipherment of the time beneath it. It was found during the changes after the review and has not been transcribed or used here. A checker of ours decoded its numbers by eye with key.tsv and got the office's "Traducción", apart from copying slips; that was done after the decipherment had been seen, so p. 117 is not a test of the key.
 
 ## Could it be an accident?
 
@@ -81,7 +88,7 @@ The minister's telegram of 22 July (11731 p. 117, received at Guadalajara at 1:0
 
 `docs/_validate.py` calls the text too short to test, which is right.
 
-**The clear texts found afterwards.** The reading was made from the key before file 11731 was opened. Corona's clear draft of 5 July (11731 p. 14) has every word of it, cipher words included, and Ceballos's telegram (11731 p. 97) has *Lozada da órdenes* and the rest of the passage of 19 July. On 5 July the minister also wired Ceballos at Tepic in clear about the federal force operating in the sierra with the auxiliaries, for there must be at least two columns, "como indiqué hace tiempo" ([11730 p. 28](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11730.pdf#page=28)).
+**The clear texts found afterwards.** The test reading was made from the key before file 11731 was opened; that order rests on the contributor's record (the reading was committed locally before the file was downloaded, and neither was public), so it is not a held-out test. Every cipher word agrees with the clear texts. Corona's clear draft of 5 July (11731 p. 14) has *general Ceballos* and *sobre la sierra*, and Ceballos's telegram (11731 p. 97) has *Lozada da órdenes*. The clear wording differs in places: the sheet received in Mexico City on 19 July has "de observacion, él, la Yesca y Altamirano en Hochotetal" where Ceballos's telegram as received at Guadalajara has "de observacion en la Yesca y Altamirano en Pochotitan"; and Corona's cipher copy of 5 July (11731 p. 12) ends "Por correo pormenores" where his draft and the sheet received have "esplicaciones". On 5 July the minister also wired Ceballos at Tepic in clear about the federal force operating in the sierra with the auxiliaries, for there must be at least two columns, "como indiqué hace tiempo" ([11730 p. 28](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11730.pdf#page=28)).
 
 ## The two words that depart from the key
 
@@ -133,4 +140,4 @@ Both stand in the two words already counted as holes, so the count from certain 
 
 ## Credit
 
-Andrew Beling, with AI agents. Viktor Kvant (Precatio) first worked on Corona's cipher telegrams in this archive, in [corona1871](../corona1871/NOTES.md), with a different table.
+Andrew Beling, with AI agents: the key, its tests, the transcriptions and the match to Corona's file ("new cipher" and "transcription"; not "with solution", since both telegrams were read at the time). The clear texts are Corona's office's and Ceballos's, of 1873, and the key rests on the decipherments and clear copies made at the ministry and at Guadalajara in 1872-73. Viktor Kvant (Precatio) first worked on Corona's cipher telegrams in this archive, in [corona1871](../corona1871/NOTES.md), with a different table.

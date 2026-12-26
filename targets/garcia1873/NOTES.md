@@ -18,7 +18,7 @@ We have not merged this telegram into that folder. The repository's rule is one 
 
 ## The document
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, on Memórica México. Memórica serves these files as open PDFs, with no account and no order. Its record for the files (seen for 10908 and 11730) gives the licence "Uso educativo no comercial", and the site's terms and conditions (last updated 30 May 2024) say that each resource carries the licence its contributor set, that the source must be cited, and that browsing the site implies accepting the terms. Nothing was signed, registered or clicked to agree. The scans are linked here, not copied. Not in the catalogue.
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, on Memórica México. Memórica serves these files as open PDFs, with no account and no order. Its record for the files (seen for 10908 and 11730) gives the licence "Uso educativo no comercial", and the site's terms and conditions (last updated 30 May 2024) say that each resource carries the licence its contributor set, that the source must be cited, that the resources may not be used for commercial purposes unless stated otherwise, nor for political and electoral purposes, and that browsing the site implies accepting the terms. Nothing was signed, registered or clicked to agree. The scans are linked here, not copied. Not in the catalogue.
 
 | version | page | numbers | cipher words | straight from the key |
 |---|---|---|---|---|
@@ -87,7 +87,7 @@ Both stand in the word already counted as a hole, so the count from certain sign
 
 ## Remaining gaps
 
-- **10 at the end of *fuerza*** - blocker: needs-physical-access; it is plain on the sheet received in Mexico City. The governor's draft at Zacatecas, if it survives, would show whether he wrote 18.
+- **10 at the end of *fuerza*** - blocker: needs-physical-access; it is plain on the sheet received in Mexico City. A draft or copy kept at Zacatecas might show whether the governor wrote 18. Searched: every page of AHSEDENA 10908, 10844 and 11019. Not searched: we consulted no catalogue of the Archivo Histórico del Estado de Zacatecas and looked for no Zacatecas collection on Memórica, so we do not know whether the governor's outgoing telegrams of 1873 survive. Even such a draft would leave the word a hole in the strict count, as at Guadalajara for corona1873; it would show only where the slip was made.
 
 ## Escalation
 
@@ -100,4 +100,4 @@ Both stand in the word already counted as a hole, so the count from certain sign
 
 ## Credit
 
-Andrew Beling, with AI agents. García's key was first found by Brice Dudout (dudout) in [garciaguerra1871](../garciaguerra1871/NOTES.md); 91 = z is taken from there.
+Andrew Beling, with AI agents. García's key was first found by Brice Dudout (dudout) in [garciaguerra1871](../garciaguerra1871/NOTES.md); 91 = z is taken from there. The key rests on the Ministry of War's clear copy of García's telegram of 24 January 1871 (10844 p. 57).

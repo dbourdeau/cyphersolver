@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "corona1873",
- "title": "General Ramón Corona, Guadalajara, to the Minister of War, 5 and 19 July 1873: two telegrams in the clave Santacilia",
+ "title": "General Ramón Corona, Guadalajara, to the Minister of War, 5 and 19 July 1873: the key of the clave Santacilia, rebuilt from telegrams deciphered at the time, and two telegrams whose clear texts survive",
  "documents": [
   {
    "id": "11730 p. 14",
@@ -107,7 +107,7 @@
    "exists": "in archive",
    "found": "after reading",
    "used": false,
-   "where": "No decipherment of these two telegrams was made at the ministry that survives. The sender's clear texts survive in Corona's own file (AHSEDENA 11731 pp. 14 and 97), opened only after the reading was made (26 Dec 2026). Nothing in this repository, in the works on Lozada that could be opened, or in web searches. Aldana Rendón 1983, Meyer and the newspapers of July 1873 were not seen. DECODE was not searched."
+   "where": "Both telegrams were read in 1873: the minister answered both (AHSEDENA 11731 pp. 15 and 105), though no decipherment is written on the sheets received. The sender's clear texts survive in Corona's own file (11731 pp. 14 and 97), opened only after the reading was made (26 Dec 2026); that order rests on the contributor's record. Nothing in this repository, in the works on Lozada that could be opened, or in web searches. Aldana Rendón 1983, Meyer and the newspapers of July 1873 were not seen. DECODE was not searched."
   },
   "inputs": [
    "images",
@@ -157,21 +157,21 @@
   {
    "date": "2026-12-26",
    "kind": "verification",
-   "what": "After the reading, Corona's file of July 1873 (AHSEDENA 11731, 167 pages) was searched: his clear draft of 5 July (p. 14) and Ceballos's clear telegram behind 19 July (p. 97) give every cipher word as read; his cipher copy of 5 July (p. 12) has the same two slips as the sheet received.",
+   "what": "After the reading, Corona's file of July 1873 (AHSEDENA 11731, 167 pages) was searched: his clear draft of 5 July (p. 14) and Ceballos's clear telegram behind 19 July (p. 97) give every cipher word as read; his cipher copy of 5 July (p. 12) has the same two slips as the sheet received. Not a held-out test: the order, reading first and clear texts second, rests on the contributor's record.",
    "result": "worked"
   },
   {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 37 tokens, 25 types, es-modern order 4: reading -2.346 per letter; Verdict: too short.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-26", "model": "es-modern", "file": "validation.tsv", "tokens": 37, "types": 25, "tokens_per_type": 1.48, "score": -2.346, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.346; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
-  "class": "read",
+  "class": "already solved",
   "key": "partial",
-  "first_break": true,
+  "first_break": "unpublished prior",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key rebuilt from nine sheets in the same cipher whose clear text survives from the time in AHSEDENA files 10903, 10904, 10905, 11725, 11730 and 11731 (see key_telegrams.tsv for where each clear text comes from).",
   "key_file": [
    "key.tsv"
   ],
-  "key_evidence": "All 24 letter values used come from other telegrams with a clear text of the time, each from at least three occurrences; 188 = Lozada from one. The sender's clear draft of 5 July (11731 p. 14) and the clear telegram forwarded on 19 July (11731 p. 97), found after the reading, agree with it word for word.",
+  "key_evidence": "All 24 letter values used come from other telegrams with a clear text of the time, each from at least three occurrences; 188 = Lozada from one. The sender's clear draft of 5 July (11731 p. 14) and the clear telegram forwarded on 19 July (11731 p. 97), found after the reading, give every cipher word as the key reads it; the clear wording differs in places (see NOTES).",
   "contribution": [
    "transcription",
    "key recovered"
@@ -185,11 +185,32 @@
   "credits": [
    {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-26",
-    "note": "Andrew Beling, with AI agents: transcription, key from the telegrams with a clear text of the time, tests, reading, translation and history."
+    "note": "Andrew Beling, with AI agents: the two telegrams found in AHSEDENA 11730, not in the catalogue; the letter table of the clave Santacilia rebuilt by script from eight telegrams whose clear text survives from the time, its cross-check and the test reading. Not 'with solution': both texts were read at the time and their clear texts survive."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1873",
+    "note": "Corona's clear draft of 5 July (AHSEDENA 11731 p. 14) and Ceballos's clear telegram behind 19 July (11731 p. 97); the minister's answers (11731 pp. 15 and 105) show the ministry read both. Found after the reading.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1872-1873",
+    "note": "Decipherments, clear copies and drafts of the Ministry of War and of Corona's office for the eight key telegrams (AHSEDENA 10903, 10904, 10905, 11725, 11730 and 11731 p. 102; see key_telegrams.tsv).",
+    "published": false
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: the two telegrams and the nine key sheets, the two telegrams copied twice, the second time blind."
    }
   ],
+  "notes": "No first reading is claimed. The folder adds the key, its tests, the transcriptions and the match of the sheets received in Mexico City to Corona's draft and cipher copy, which shows the two slips were made at Guadalajara.",
   "texts": [
    {
     "doc": "11730 p. 14",
@@ -220,8 +241,7 @@
     "cipher_words": 3,
     "holes": 0,
     "read_share": 1.0,
-    "floor_used": true,
-    "note": "No holes. floor_used is set because the target as a whole (6 of 8) is under 95%. 188 = Lozada is known from one other telegram. The words stand in clear in Ceballos's telegram as received at Guadalajara (11731 p. 97)."
+    "note": "No holes. 188 = Lozada is known from one other telegram. The words stand in clear in Ceballos's telegram as received at Guadalajara (11731 p. 97)."
    }
   ]
  }

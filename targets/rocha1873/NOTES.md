@@ -10,7 +10,7 @@ The same message in the governor's own cipher is in **[garcia1873](../garcia1873
 
 ## The document
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, on Memórica México. Memórica serves these files as open PDFs, with no account and no order. Its record for the files (seen for 10908 and 11730) gives the licence "Uso educativo no comercial", and the site's terms and conditions (last updated 30 May 2024) say that each resource carries the licence its contributor set, that the source must be cited, and that browsing the site implies accepting the terms. Nothing was signed, registered or clicked to agree. The scans are linked here, not copied. Not in the catalogue.
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, on Memórica México. Memórica serves these files as open PDFs, with no account and no order. Its record for the files (seen for 10908 and 11730) gives the licence "Uso educativo no comercial", and the site's terms and conditions (last updated 30 May 2024) say that each resource carries the licence its contributor set, that the source must be cited, that the resources may not be used for commercial purposes unless stated otherwise, nor for political and electoral purposes, and that browsing the site implies accepting the terms. Nothing was signed, registered or clicked to agree. The scans are linked here, not copied. Not in the catalogue.
 
 | version | page | numbers | cipher words | straight from the key |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ The copy received at Veracruz was copied by one AI agent. Benítez's draft on p.
 
 ## Credit
 
-Andrew Beling, with AI agents.
+Andrew Beling, with AI agents. The key rests on the Ministry of War's clear copy of Rocha's telegram of 28 March 1874 (11019 p. 5).
