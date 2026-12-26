@@ -72,4 +72,4 @@ Two copies by the same model agree in 748 of 749 figures. "Contributor" = the co
 
 ## Open avenues
 
-A second copy of the packet; IOR/L/PS/9/67/43, Malcolm to the Secret Committee, 10 August 1800, which the library lists with news of the same campaign in Khorasan (not opened); the printed papers of Malcolm and Jones; IOR/L/PS/9/67/75 and 67/91 with the same key.
+A second copy of the packet; IOR/L/PS/9/67/43, Malcolm to the Secret Committee, 10 August 1800, which the library lists with news of the same campaign in Khorasan (opened in part by Joshua Farrow, issue #4258: the figures are blotted out; 67/41 of 16 June 1800 has single words in the same figures, 16 of 19 agree with the table of `../malcolm1810`); the printed papers of Malcolm and Jones; IOR/L/PS/9/67/75 and 67/91 with the same key.
