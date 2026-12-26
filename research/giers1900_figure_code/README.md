@@ -1,0 +1,56 @@
+# Russian Legation, Peking 1900: figure code 1, tests with three texts (26 December 2026)
+
+**Not read. No codegroup value is proposed.** Lead: "Russian Legation Peking, May-June 1900, figure code" (PAAA RZ 201/18497). A record of what was tried, so that it is not repeated.
+
+## Credit
+
+George Lasry, [The WWI Cipher Repository](https://www.ww1ciphers.com/code/russian-legation-1900): the transcriptions, the cut into units of three figures, the finding that one code with homophones served for the whole period, and the identification of two telegrams with texts printed in *Krasny Arkhiv* 14 (1926). His transcriptions are linked, not copied.
+
+| Page | Units | Text used |
+|---|---|---|
+| [image 686](https://www.ww1ciphers.com/message/paaa-rz201-18497-img686), 7 June | 193 | *Krasny Arkhiv* 14, no. 6, p. 12 (his identification) |
+| [image 705](https://www.ww1ciphers.com/message/paaa-rz201-18497-img705), 9 June | 48 | *Krasny Arkhiv* 14, no. 9, p. 14 (his identification) |
+| [image 663](https://www.ww1ciphers.com/message/paaa-rz201-18497-img663), 4 June | 120 | the joint telegram of the ministers, as read in the letter cipher (`targets/giers1900`): a guess, which he calls possible, not proven |
+
+## Method
+
+Each unit covers one to eleven signs of the text, in order, with nothing skipped. The score rewards a unit that covers the same letters everywhere it occurs (`align.c`). Controls: the units of a telegram in shuffled order, with the same search effort.
+
+## Results
+
+| Test | Result |
+|---|---|
+| 686 and 705 with their printed texts | passed: -2366.5 against -2387.0 for the best of 200 shuffles, p = 0.005 |
+| 663 with the joint telegram | **failed**: p = 0.18 against 200 shuffles, 0.049 against 60 other Russian texts (threshold 0.005) |
+| the same without its opening words | **failed**: p = 0.15 |
+| key from 686 alone, tried on 705 | **failed**: 5 of 16 shared units agree; best of 200 shuffled keys 7; p = 0.20 |
+
+- The first line supports George Lasry's identification of the two texts by a separate route: the order of the units.
+- It does not give a key. Over 40 searches only 12 of 193 units get the same letters at least half the time. On simulated codes of the same size the program finds 22 to 39% of the values.
+- **A warning:** single alignments look convincing (*ение*, *что*, *не*), because the method prefers word limits. They change from one search to the next.
+- For 663 the length fits (3.0 letters a unit, as in the other two), and nothing else does. In simulations the test found the right text in 18 to 20 cases of 20, with up to 10% of the words replaced. The telegram to St Petersburg may still carry the request in other words.
+
+## What would help
+
+A third exact text in this code. *Krasny Arkhiv* mentions a telegram of Giers of 23 May (5 June) without printing it; the Russian foreign ministry archive was not consulted.
+
+## The Russo-Chinese Bank's commercial code
+
+George Lasry's [page](https://www.ww1ciphers.com/code/russo-chinese-bank-1900) says the code book is not identified, and is neither ABC nor Western Union. We looked for 15 of its code words in uncorrected Internet Archive text of other books. None reaches our threshold of 8:
+
+| Book | Words found |
+|---|---|
+| `telegramcodecon00unkngoog` | 4 |
+| Moreing & Neal 1891, `newgeneralmining00morerich` | 2 |
+| Anglo-American 1891, `angloamericante00yorkgoog` | 1 |
+| Telegraphic Code, Calcutta 1896, `dli.ministry.06642` | 0 |
+| for comparison: Western Union 1901; ABC, 5th edition | 2; 1 |
+
+## Limits
+
+- Protocols and thresholds were fixed before each test and hashed locally, not published. A trial with 8 shuffles was run before the tools were frozen; those 8 are among the 200.
+- The images were not seen. The work was done by an AI agent; no person has checked it.
+
+## Rerun
+
+`cc -O3 -o align align.c -lm`, then `python joint.py ./align units.txt`, where `units.txt` has two lines, `686 <figures>` and `705 <figures>`, copied from the pages above. In 686 leave out the block repeated on sheet 3 (George Lasry's note 1) and the small note numbers. Expected: 193 and 48 units, score -2366.478.
