@@ -1,6 +1,6 @@
 # SA with fixed multi-letter units; free units -> single letters
 import sys,random,math,collections,json
-sys.path.insert(0,'/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/courtin-1657/tools')
+sys.path.insert(0,'$WORK/courtin-1657/tools')
 from common import *
 segs=load_segments(sys.argv[1]); fixed=json.load(open(sys.argv[2])); seed=int(sys.argv[3]); iters=int(sys.argv[4]); W=float(sys.argv[5])
 Q,F=quad_model()

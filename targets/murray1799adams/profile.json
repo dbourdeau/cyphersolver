@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "murray1799adams",
+ "title": "William Vans Murray to President John Adams, The Hague, 21 August 1799 (not in the catalogue): a plan for the House of Orange",
+ "documents": [
+  {
+   "id": "murray21aug1799",
+   "read": "read in part",
+   "shelfmark": "Library of Congress, William Vans Murray Papers",
+   "date": "21 August 1799",
+   "year": 1799,
+   "country": "Netherlands",
+   "route": "William Vans Murray to John Adams",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 681,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://founders.archives.gov/documents/Adams/99-02-02-3901",
+    "notes": "Numbers of the Founders Online early-access text, taken over by warrofua with Anthropic Claude (issue #3781). The review compared all 681 with that text: same order. The manuscript was not seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "One-part style list of about 1,600 numbers for words, syllables and letters, in shuffled blocks.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "distinct_symbols": 271
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Searched by the author: Founders Online and Ford 1912; no reading of this letter found."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "sibling key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: numbers matched with the clerk values, block rule for more values, and the reading (issue #3781).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: the 681 numbers compared with the Founders text and decoded again by script; five film frames with words by the clerk viewed.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 681,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The code was matched with other coded despatches of Murray, where a clerk of the State Department wrote the words above the numbers (National Archives, M42 rolls 4 and 5).",
+  "key_evidence": "Connected English that joins the clear text; the same plan is in his despatch No. 94 of 13 September 1799.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: numbers matched with the clerk values, block rule for more values, and the reading (issue #3781).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3781"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1799",
+    "note": "Clerk of the State Department: words above the numbers in other despatches of Murray.",
+    "source": "National Archives, M42 rolls 4 and 5"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.841,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "376 of 447 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "14 numbers without a value: 31, 44, 83, 206, 477, 597, 648, 802, 1066, 1156, 1164, 1382, 1419, 1483",
+    "blocker": "open-codes",
+    "detail": "No clerk value found, or one that does not fit."
+   },
+   {
+    "item": "Words with a value from the context",
+    "blocker": "workable",
+    "detail": "The author says that the films give most of them; the list by number is asked for in the issue."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "murray21aug1799",
+    "label": "William Vans Murray, The Hague, to President John Adams, 21 August 1799, private",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 447,
+    "holes": 71,
+    "read_share": 0.841,
+    "summary": "Murray proposes to a Dutch politician a plan for an hereditary executive in the House of Orange, and reports it to the President.",
+    "note": "71 holes in 447 cipher words: open numbers and values from the context only.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3781 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Long connected sentences; the partner of the conversation and some links are not certain."
+    }
+   }
+  ]
+ }
+}

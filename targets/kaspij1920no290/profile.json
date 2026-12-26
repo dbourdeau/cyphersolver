@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "target": "kaspij1920no290",
+  "title": "Shmelev and Commissar Kislyakov (Astrakhan) to Baku Chief of Communications, 28 November 1920: Kaspij Radiogram (Równe Log 290 / Dispatch 1388) on sending vessel Baryatinsky to Baku for winter lay-up (CAW-WBH I.301.8.665/4 pp. 45-46, catalogue 9551)",
+  "documents": [
+    {
+      "id": "cat9551",
+      "read": "not read",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 4, PDF pp. 45-46 (companion copy: part 1 pp. 124-125)",
+      "date": "1920-11-28",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Astrakhan -> Baku",
+      "places": {
+        "from": "Astrakhan",
+        "to": "Baku"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "partial": true,
+        "source": "Partial, fragmentary contemporary Russian pencil decipherment on an interference-damaged companion reception in CAW-WBH I.301.8.665/1 pp. 124-125 (transcribed and compared word for word in NOTES.md; most of the body and signatures were unglossed; no period-confirmed fragment is counted as read by the key alone)."
+      },
+      "length": {
+        "tokens": 73,
+        "distinct": 71,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=45",
+        "image_quality": "good",
+        "notes": "Transcribed from 2.0x high-resolution archival PDF renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 4, PDF pp. 45-46 (companion copy: part 1 pp. 124-125)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) over 73 transmitted numeric groups (180 digit pairs).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Applies the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ) for 30 pairs total."
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 73 numeric groups and clear radio headers from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 4, PDF pp. 45-46 (companion copy: part 1 pp. 124-125).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Aligned 180 digit pairs and deciphered with the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ; 30 pairs total), reproducing 11/24 exact words (45.83%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls: key-table permutation (z = 8.47, 0/5000 exceedances) and digit-stream shuffle (z = 5.26, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "found": "before attempt",
+      "where": "Contemporary Russian pencil decipherment with interference gaps on CAW I.301.8.665/1 pp. 124-125.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key",
+      "key from archive"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 73 code groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 4, PDF pp. 45-46 (companion copy: part 1 pp. 124-125), aligned digit-pair stream with kaspij key table, verified historical context, and ran two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Applied the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ; 30 pairs total) to 73 groups (180 pairs), reproducing 11 of 24 cipher words literally (45.83%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (11/24 exact words = 45.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 8.47 / 5.26, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.458333,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against the 30-pair key.tsv (published 25-pair KASPIJ table plus 5 values added here): 11 of 24 cipher words exact (45.83%), 13 marked, 0 unread, 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat9551",
+        "label": "Shmelev and Commissar Kislyakov (Astrakhan) to Baku Chief of Communications, 28 November 1920: Kaspij Radiogram (Równe Log 290 / Dispatch 1388) on sending vessel Baryatinsky to Baku for winter lay-up (CAW-WBH I.301.8.665/4 pp. 45-46, catalogue 9551)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "decoded, not read",
+        "read_share": 0.458333,
+        "cipher_words": 24,
+        "holes": 13,
+        "summary": "Baku, to the Chief of Communications, copy to the Baryatinsky. [Astrakhan, 28 November.] I am sending the [vessel] Baryatinsky to Baku for winter lay-up. Rupvod [Regional Water Transport Directorate] has issued an order for dispatching the Baryatinsky to Baku. Chief of Communications [1st Section] Shmelev, Commissar Kislyakov."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "13 bracketed words containing 8 unassigned pairs (09, 32, 41, 54, 61, 75, 80, 90) and ciphered date/section figure groups",
+        "blocker": "no-key-material",
+        "detail": "Pairs and figure codes are not assigned in the 30-pair table (published 25-pair KASPIJ table plus 5 values added here)."
+      },
+      {
+        "item": "Parity shift at group 17 and wireless reception slips on CAW-WBH I.301.8.665/4 pp. 45-46",
+        "blocker": "illegible",
+        "detail": "Reception slips and parity shift on the original Polish intercept sheet."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12",
+        "note": "Base repository key table and family specification in targets/kaspij1920/key.tsv"
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "note": "Contemporary Polish Cipher Bureau key material and archival intercepts in CAW-WBH Division II NDWP"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 4, PDF pp. 45-46 (companion copy: part 1 pp. 124-125)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9551"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 73 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 4, PDF pp. 45-46 (companion copy: part 1 pp. 124-125), aligned pair stream and applied kaspij key table, established full Russian reading and English translation, and verified via replay.py and two 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

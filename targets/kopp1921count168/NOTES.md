@@ -1,6 +1,6 @@
 # kopp1921count168: Viktor Kopp and Zarkh to Georgy Chicherin and Leonid Krasin, Berlin to Moscow, 2 August 1921: SWET Radiogram Nr 733 on German minesweeping off the Murman coast and stalled barter currency transfers (CAW-WBH I.301.8.660/2 pp. 72-73, catalogue 9183)
 
-Status: read in part (strict cipher-word share `64 / 83 = 77.11%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `28`-column SWET Order `032` permutation `[1, 13, 26, 6, 16, 17, 14, 0, 7, 15, 18, 5, 8, 11, 19, 22, 4, 24, 2, 3, 12, 21, 23, 9, 25, 10, 20, 27]`; `329 / 357 = 92.2%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `65 / 83 = 78.31%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `28`-column SWET Order `032` permutation `[1, 13, 26, 6, 16, 17, 14, 0, 7, 15, 18, 5, 8, 11, 19, 22, 4, 24, 2, 3, 12, 21, 23, 9, 25, 10, 20, 27]`; `330 / 357 = 92.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Berlin-to-Moscow SWET Radiogram Nr 733 (word count 168; the next wire on p. 73 i
 
 ### Deciphered Text (`reading.md`)
 
-> Ваш [шиф]р номер два ноль четыре два. Г[е]рманские судна на Мурманском побережьи были за[н]яты выла[в]ливанием мин [с]о[г]ласно об[я]зательству [наложе]н[но]му ими Антан[то]и. Несо[б]людение ими наших правил об[ьясн]яется те[м] зпт что они их не знают о чем вам телеграфировали и писали подробно. А[б]зац. Наркомвнешторг [К]расину. Касается то[в]арооб[ме]на. Все наши настоичивы[е] телеграммы и запросы ввиду указаннои необходимости быст[р]ого исполнения безре[з]ультатны вал[ю]ты все еще нет к заказам не приступ[ле]но. Такое невозможное положение принуждает настоичиво [п]росить ваших срочных распоряжении. Первого августа. Номер два [о]дин пять тире а. Зарх.
+> Ваш [шиф]р номер два ноль четыре два. Г[е]рманские судна на Мурманском побережьи были за[н]яты выла[в]ливанием мин [с]о[г]ласно об[я]зательству [наложе]н[но]му ими Антан[то]и. Несо[б]людение ими наших правил об[ьясн]яется те[м] зпт что они их не знают о чем вам телеграфировали и писали подробно. А[б]зац. Наркомвнешторг [К]расину. Касается то[в]арооб[ме]на. Все наши настоичивы[е] телеграммы и запросы ввиду указаннои необходимости быст[р]ого исполнения безре[з]ультатны валюты все еще нет к заказам не приступ[ле]но. Такое невозможное положение принуждает настоичиво [п]росить ваших срочных распоряжении. Первого августа. Номер два [о]дин пять тире а. Зарх.
 
 ### English Translation (`translation.md`)
 
@@ -29,11 +29,12 @@ Berlin-to-Moscow SWET Radiogram Nr 733 (word count 168; the next wire on p. 73 i
 
 ## Transcription doubts
 
+- Scan-verification pass (25 Dec 2026, 220 DPI crop of p. 72): `61805` has a handwritten `6` with an ink blot near the top of the loop (`61865`), resolving `вал[ю]ты` → `валюты` (65/83 exact words = 78.3%, 330/357 exact pairs = 92.4%) — read: blotted `6` confirmed on scan; checked: image, decode.
 - Block 1 has `23` body groups (`1` dropped group before raw index `2`), raw index `30` (`3848`) lacks `1` leading digit (`?3848`), and raw index `108` (`618255`) carries a single inserted digit (`61255`); late indicator (`728`, `032`) matches `728` payload digits (`364` pairs, terminal zero fill `2` from `38000`) under 28-column Order `032` — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 
-- 19 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 72-73 with no parallel NARA M316 or Moscow outgoing copy staged
+- 18 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 72-73 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

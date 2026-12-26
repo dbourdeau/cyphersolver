@@ -1,0 +1,53 @@
+# Army kana substitution tables of 1877 (隠語表 第一号-第二十二号, JACAR C09084568800, 参謀部), Table 3 used in C06060726600 (1894-06-06).
+# Source (read-only reference): targets/kagoshima1879/dudout/key.tsv (from JACAR C09084568800; system described by Satoshi Tomokiyo, Cryptiana, meijiarmy.htm).
+# Plain alphabet (iroha, 44 signs, omitting ヰ オ ヱ ン): イロハニホヘトチリヌルヲワカヨタレソツネナラムウノクヤマケフコエテアサキユメミシヒモセス
+# Cipher sequence (= Table 4, shift 0): ヘホニハロイスセモヒシミメユキサアテエコフケマヤクノウムラナネツソレタヨカワヲルヌリチト
+# Shift formula: Table n = shift (8 - 2n) mod 44. For Table 3 (ダイサンゴウ): shift = +2 mod 44.
+# Table 3 is strictly involutory: enc3(enc3(x)) == x for all 44 signs.
+# Voicing marks (゛) are carried over unchanged (including リ゛ <-> ジ, i.e. リ + ゛ <-> シ + ゛).
+# ン is written ム in plaintext (and therefore enciphered as ク).
+plain	table3	table4
+イ	ニ	ヘ
+ロ	ハ	ホ
+ハ	ロ	ニ
+ニ	イ	ハ
+ホ	ス	ロ
+ヘ	セ	イ
+ト	モ	ス
+チ	ヒ	セ
+リ	シ	モ
+ヌ	ミ	ヒ
+ル	メ	シ
+ヲ	ユ	ミ
+ワ	キ	メ
+カ	サ	ユ
+ヨ	ア	キ
+タ	テ	サ
+レ	エ	ア
+ソ	コ	テ
+ツ	フ	エ
+ネ	ケ	コ
+ナ	マ	フ
+ラ	ヤ	ケ
+ム	ク	マ
+ウ	ノ	ヤ
+ノ	ウ	ク
+ク	ム	ノ
+ヤ	ラ	ウ
+マ	ナ	ム
+ケ	ネ	ラ
+フ	ツ	ナ
+コ	ソ	ネ
+エ	レ	ツ
+テ	タ	ソ
+ア	ヨ	レ
+サ	カ	タ
+キ	ワ	ヨ
+ユ	ヲ	カ
+メ	ル	ワ
+ミ	ヌ	ヲ
+シ	リ	ル
+ヒ	チ	ヌ
+モ	ト	リ
+セ	ヘ	チ
+ス	ホ	ト

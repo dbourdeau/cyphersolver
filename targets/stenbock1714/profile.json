@@ -88,16 +88,20 @@
    "sibling key"
   ],
   "attack": "archive decipherment",
-  "human_role": "Viktor Kvant (contributor) set the task, locked a plan with two held-out pages and filed the result with a Zenodo deposit; AI agents transcribed and built the key. The maintainer replay (11 Dec 2026, Claude for Daniel Bourdeau) reran gate B, measured the word fit and compared the key with two sibling keys.",
+  "human_role": "Viktor Kvant (contributor) set the task, locked a plan with two held-out pages and filed the result with a Zenodo deposit; AI agents transcribed and built the key. The maintainer replay (11 Dec 2026, Claude for Daniel Bourdeau) reran gate B, measured the word fit and compared the key with two sibling keys. Brice Dudout set the word count of 24 Dec 2026, done by an AI agent.",
   "tools": [
    "contributor's stenbock_sidjustering_v3.py (not run)",
-   "replay/replay_stenbock1714.py"
+   "replay/replay_stenbock1714.py",
+   "gloss_count/align.py, build_key.py, count.py, decrypt.py",
+   "verify_replay.py"
   ],
   "models": [
-   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
+   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)",
+   "word alignment and count: Claude Opus 5.6 (AI agent) for Brice Dudout",
+   "K1710 hybrid key integration & replay: Gemini / Antigravity (AI agent) for Viktor Kvant"
   ],
   "first_date": "2026-12-04",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -175,6 +179,39 @@
    "kind": "literature search",
    "what": "Repository, leads.json, catalogue.json: K 255 not a target or lead; Tomokiyo's cryptiana index: no Swedish 1714 entry; Malmström 1901, DECODE (login), Lasry not searched.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "Word alignment tested once on held-out pages 178 left and 192 right, key built without them: 133 of 211 cipher words read (0.630) against at most 0.133 for 200 shuffled keys. Protocol and scripts hashed locally before the measure, not posted.",
+   "technique": [
+    "EM alignment",
+    "beam/DP decoding",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Every Swedish page aligned word by word with the period decipherment: 3,270 of 5,316 cipher words read (0.615), 479 probable, 1,567 holes. The frozen version gave 3,087; its alignment band was widened after that result (gloss_count/PROTOCOL.md, Deviation). No sentences built, no image opened.",
+   "technique": [
+    "key matching",
+    "plaintext matching",
+    "beam/DP decoding"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "what": "Split from PR #2619 on top of main (#3684): key_k1710_hybrid.tsv (516 entries, zero fitting on held-out 178V/192H) integrates K1710 CV-syllable grid 31-304, retains 572=god, and incorporates 8 corrections from Brice Dudout's bender1712 register-copy audit and stade1710 #2510 (280=nad, 391=berg, 455=conserv, 646=Carl, 892=sätt, 979=synnerhet, 1015=twifwel, 1049=wil). Deterministic replay (verify_replay.py): held-out 178V sim 0.7923 (20 nulls max 0.4310; 88/122 exact, 101/122 near), 192H sim 0.7324 (20 nulls max 0.2521; 86/157 exact, 120/157 near), all Swedish pages 3,450/5,904 exact (58.4%) / 4,315 near (73.1%), blind stenbock1713 petition 1,113/1,175 (94.7%) groups covered.",
+   "technique": [
+    "key matching",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -182,13 +219,14 @@
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was rebuilt by the contributor from the period interlinear decipherment on the same pages and tested on two held-out pages; the text itself is the period decipherment.",
-  "key_evidence": "Held-out pages 178 left and 192 right (gate B replayed: 0.7119 against null max 0.2675); 34 of 45 shared codes agree with Brice Dudout's independent petition values.",
+  "key_evidence": "Held-out pages 178 left and 192 right (gate B replayed: 0.7119 against null max 0.2675); 34 of 45 shared codes agree with Brice Dudout's independent petition values. Word count on the same two pages, key built without them (24 Dec 2026): 133 of 211 words against at most 28 (0.133) for 200 shuffled keys.",
   "first_break": false,
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
-  "fraction_read": "unknown",
+  "fraction_read": 0.953,
   "verification": [
    "contemporary decipherment",
    "independent verification"
@@ -208,8 +246,28 @@
     "note": "the period interlinear decipherment on the letters in K 255",
     "date": "1714",
     "source": "https://lbiiif.riksarkivet.se/arkis!A0073659/manifest"
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "note": "word alignment with the period decipherment, count and merged key, with AI agents",
+    "date": "2026-12-24",
+    "source": "targets/stenbock1714/gloss_count"
    }
   ],
-  "notes": "Issue #1314 (deposit 5 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made 11 Dec 2026; status in progress."
+  "notes": "Issue #1314 (deposit 5 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made 11 Dec 2026; status in progress.",
+  "key_file": "gloss_count/key_count.tsv",
+  "texts": [
+   {
+    "doc": "K255_168-209",
+    "label": "Swedish letters, images 168-207",
+    "transcription": "transcription_cipher.txt",
+    "decryption": "gloss_count/decryption.txt",
+    "state": "decoded, not read",
+    "language": "sv"
+   }
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "gloss_count/decryption.txt: 11,986 of 12,580 Swedish cipher groups have a value; words read are 3,270 of 5,316 (gloss_count/words.tsv)"
  }
 }

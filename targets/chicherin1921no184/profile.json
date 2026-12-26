@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1921no184",
+  "title": "Georgy Chicherin to Yuri Lutovinov for Fedorovsky, Moscow to Berlin, 9 May 1921: SWET Radiogram Nr 184 (Narkomtrud Nr 606) ordering liquidation of the technical-immigration commission and temporary suspension of immigration (CAW-WBH I.301.8.660/4 p. 99, catalogue 9103)",
+  "documents": [
+    {
+      "id": "caw-660-4-p99",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 99",
+      "date": "1921-05-09",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF p. 99 in I_301_8_660_4.pdf."
+      },
+      "length": {
+        "tokens": 80,
+        "distinct": 80,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 99, preserving all 80 groups verbatim including opener 28046 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit Russian letter and syllable substitution table (96 alphabetic/digraph values plus 90='.' and 84='\"', frozen SHA-256 7d0a1868... from targets/swet1921/key.tsv) superenciphered by 22-column SWET Order 091 permutation [4, 10, 14, 2, 11, 1, 18, 16, 3, 0, 7, 9, 17, 8, 13, 15, 21, 5, 6, 12, 20, 19] over 356 payload digits (178 pairs), framed with opener 28046, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 4 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged (zero cells modified) together with 22-column SWET Order 091 permutation [4, 10, 14, 2, 11, 1, 18, 16, 3, 0, 7, 9, 17, 8, 13, 15, 21, 5, 6, 12, 20, 19]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 80 groups from I_301_8_660_4.pdf p. 99, aligned 25-group counters and dual SWET decimal indicators, applied 22-column SWET Order 091 permutation [4, 10, 14, 2, 11, 1, 18, 16, 3, 0, 7, 9, 17, 8, 13, 15, 21, 5, 6, 12, 20, 19] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 80 handwritten 5-digit groups and clear Polish/German radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 99.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 091 (width 22) and 356 payload digits (178 pairs, terminal zero fill = 4).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 356 payload digits via 22-column SWET Order 091 permutation [4, 10, 14, 2, 11, 1, 18, 16, 3, 0, 7, 9, 17, 8, 13, 15, 21, 5, 6, 12, 20, 19] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 31/39 exact Russian words (79.49%) and 167/178 exact scored pairs (93.8%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls on a strictly disjoint Russian Cyrillic corpus: 96-cell table permutation (z = 6.94, 0/5000 exceedances), 22-column transposition permutation (z = 8.54, 0/5000 exceedances), and 356-digit stream permutation (z = 8.55, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf p. 99): Seven visually confirmed handwriting corrections applied after 220 DPI inspection of p. 99: grp[8] 57106 -> 51106 (unbarred 1; restores срока, removing the erroneous reading Брока / Brock), grp[10] 53624 -> 55624 (double 5; restores приостановить), grp[12] 94388 -> 94308 (clear 0; restores Для), grp[14] 25729 -> 25129 (unbarred 1; restores получения), grp[17] 55706 -> 55106 (unbarred 1; restores двадц[а]ть), grp[23] 72211 -> 42211 (open 4; restores решено), and grp[44] 80990 -> 00990 (double 0; restores временно). Exact cipher-word share rises from 31/39 (79.5%) to 36/39 (92.3%, 174/178 units = 97.8%); remaining 3 marked words are ink-confirmed slips on p. 99 (blocker set to illegible).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 22-column SWET Order 091 permutation [4, 10, 14, 2, 11, 1, 18, 16, 3, 0, 7, 9, 17, 8, 13, 15, 21, 5, 6, 12, 20, 19]; 36 of 39 cipher words are exact (92.31%, 174/178 scored pairs exact = 97.8%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (36/39 exact words = 92.3%, 174/178 exact pairs = 97.8%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET Russian 2-digit substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868...), SWET framing/indicator specification, and SWET Order 091 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 99"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9103"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 80 groups from I_301_8_660_4.pdf p. 99, aligned SWET counters and dual indicators, applied 22-column SWET Order 091 permutation [4, 10, 14, 2, 11, 1, 18, 16, 3, 0, 7, 9, 17, 8, 13, 15, 21, 5, 6, 12, 20, 19] with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page; some groups were corrected on 24-25 December 2026 after the maintainers compared the transcription with the one on that page."
+      }
+    ],
+    "fraction_read": 0.9231,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 36 of 39 cipher words exact (92.31%), 3 marked, 0 unread, 0 unmarked (174/178 scored pairs exact = 97.8%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-4-p99",
+        "label": "Georgy Chicherin to Yuri Lutovinov for Fedorovsky, Moscow to Berlin, 9 May 1921: SWET Radiogram Nr 184 (Narkomtrud Nr 606) ordering liquidation of the technical-immigration commission and temporary suspension of immigration (CAW-WBH I.301.8.660/4 p. 99, catalogue 9103)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3097 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Connected text on the end of the immigration commission. 36 of 39 words exact, the rest repaired in brackets."
+        },
+        "read_share": 0.923077,
+        "cipher_words": 39,
+        "holes": 3,
+        "summary": "Moscow-to-Berlin SWET dispatch Nr 184 of 9 May 1921 relaying Narkomtrud instruction Nr 606 to Fedorovsky ordering the liquidation of the Berlin worker-immigration commission, temporary suspension of immigration into Soviet Russia, withholding of liquidation funds pending a written budget, and rejection of Eckardt's terms."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "3 bracketed/unread word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf p. 99 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ]
+  }
+}

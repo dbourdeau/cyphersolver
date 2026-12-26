@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages. An unread cipher of 1920-11-10, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 6896","item":"https://cyphersolver.com/solve/6896.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=24d6371d">
+<link rel="stylesheet" href="style.css?v=f354ef3b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6896 · class B · priority 3.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6896 · class B · priority 3.5 · attempted, open</p>
   <h1>Soviet cipher radiogram no. 462, Berlin to Moscow, 10 November 1920</h1>
   <p class="sub">An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages.</p>
   <dl class="facts">
@@ -92,19 +92,20 @@ THE CIPHER
     - NSA historical account of early Soviet cipher systems: https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-quarterly/Before_Bourbon.pdf#page=4
 
 WHAT IS KNOWN
-  Status: Original archival intercept visually verified. No exact reading located in the sources checked.
-  Outcome so far: not yet attempted by the project
+  Status: Original archival intercept visually verified. No exact reading located in the sources checked. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3833): decoded with SALAMBO key 79; only 335 of the 593 letters were received (targets/salambo1920no462).
+  Outcome so far: attempted, open: decoded, not read (targets/salambo1920no462)
   Check first: Locate original serial 462 under Nauen relay W120, WBH f. 861 lower half, with SALAMBO preamble and 79593, XHOL… AEECN TMEOV SAAAA IFZUS. The second message on the page is marked wtórnie and ends with a Lilie signature as typed.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/salambo1920no462/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/salambo1920no462/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/salambo1920no462/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/salambo1920no462/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+6896&amp;target=catalogue+6896
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,10 +163,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Original archival intercept visually verified. No exact reading located in the sources checked.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Status and prior art.</b> Original archival intercept visually verified. No exact reading located in the sources checked. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3833): decoded with SALAMBO key 79; only 335 of the 593 letters were received (targets/salambo1920no462).</p>
+<p><b>Outcome so far.</b> attempted, open: decoded, not read (targets/salambo1920no462)</p>
 <p><b>Check first.</b> Locate original serial 462 under Nauen relay W120, WBH f. 861 lower half, with SALAMBO preamble and 79593, XHOL… AEECN TMEOV SAAAA IFZUS. The second message on the page is marked wtórnie and ends with a Lilie signature as typed.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/salambo1920no462/NOTES.md" rel="noopener">targets/salambo1920no462/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/salambo1920no462" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=5a898d87"></script>
-<script src="site.js?v=24d6371d"></script>
+<script src="catalogue-data.js?v=c607a1dd"></script>
+<script src="site.js?v=f354ef3b"></script>
 </body>
 </html>

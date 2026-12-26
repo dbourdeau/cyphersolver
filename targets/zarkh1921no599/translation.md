@@ -1,0 +1,3 @@
+# Translation: Zarkh (via Viktor Kopp) to Andrey Lezhava and Boris Stomoniakov, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 599 on illicit sales of Soviet santonin in Reval, Riga, and Stockholm depressing export prices (CAW-WBH I.301.8.660/2 pp. 38-39, catalogue 9001)
+
+For Lezhava, copy to Stomoniakov. According to reliable information in our possession, our santonin is being sold regularly in Reval [Tallinn] and Riga. In Stockholm they are also regularly receiving santonin from Reval. This depresses prices and precludes the possibility of regular, profitable sale of the commodity abroad. We suspect systematic pilfering from our warehouses and ask that urgent measures be taken. 2 July, No. 183/a. Zarkh.

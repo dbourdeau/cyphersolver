@@ -301,6 +301,12 @@
    "kind": "control",
    "what": "Project: 117 = relacion in D.118 rests only on the clear text of D.117, the same letter; the word is counted a hole: D.118 16/21. Target total 590 of 658 cipher words (89.7%).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Re-inspection of PARES frames and sibling contemporary decipherments (documented in numeral_pairs.tsv and pair_checks.tsv) resolves 29 holes across the six letters (D.113 encaminar, socorrais; D.99 han hecho, necesario, 1500/500/1500, grueso, quien, escribo, podais hazer; D.107 con, ello, cuidado, servicio; D.143 importante, apruebo, 9, dificultad; D.145 si, prontitud, lo, prudencia, assegura, mucho, voluntad, escrivo, al Conde, socorra), withdraws socoxer and mesmas in D.145, aligns 117 = [?relacion] as a hole in D.118, and excludes four single-bar qBoundary separators (D.118 3.02:2,4 and 3.05:3; D.145 41.06:14 and 42.02:15). Sign s (D.107 o, fio) and three open D.145 items remain holes. All six letters reproduced via decode_1634.py / replay.check_new: 620 of 657 sure (94.4%).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -312,10 +318,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.897,
+  "fraction_read": 0.944,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "words.tsv of the six letters, recounted here (9 Dec 2026): 658 cipher words, 590 sure (D.113 89/94, D.99 119/134, D.107 99/110, D.118 16/21 with 117 = relacion counted a hole, D.143 108/117, D.145 159/182); 590/658 = 0.897.",
+  "fraction_read_source": "words.tsv of the six letters, checked by vandergalien/code/decode_1634.py (updated 24 Dec 2026): 657 cipher words, 620 sure (D.113 91/94, D.99 130/136, D.107 103/110 with s in o/fio held open, D.118 16/19 with 117 = relacion held as a hole and opening/closing qBoundary marks excluded as separators, D.143 112/117 with 37' held as hole [?Alemania], D.145 168/181 after scan fixes, sibling decipherments, withdrawals of socoxer and mesmas, and two qBoundary separators); 620/657 = 0.944.",
   "first_break": true,
   "verification": [
    "contemporary decipherment",
@@ -374,35 +380,31 @@
   ],
   "gaps": [
    {
-    "item": "D.113: codes 49' (priesa), han~ (os), 135+ (socorrais), 88 (particular)",
+    "item": "D.113: 3 holes (49' priesa, han~ os, 88 particular)",
     "blocker": "open-codes"
    },
    {
-    "item": "D.113: DEL+ (encaminar): the only pair contradicts itself",
+    "item": "D.99: 4 open codes (initial a, 44~ leva x2, referidos)",
     "blocker": "open-codes"
    },
    {
-    "item": "D.99: 12 unvalued codes and marked numbers (36~, 44~, tec, tun, 0, tic, cel+, L, 1500^up, 500^loop, 1500^down) and referidos",
-    "blocker": "open-codes"
-   },
-   {
-    "item": "D.99: ink blot (45.08) and stain (45.09) on two words",
+    "item": "D.99: ink blot (45.08 el) and stain (45.09 huviere) on two words",
     "blocker": "illegible"
    },
    {
-    "item": "D.107: 11 words (0, s, hol, 52~, um, 88, ir s, 137, 17', 52 ten, Ploop)",
+    "item": "D.107: 7 holes (ordenare x2, s o, hol [...], 88 particular, ir s fio, 17' avisadme; sign s lacks external decipherment)",
     "blocker": "open-codes"
    },
    {
-    "item": "D.118: 5 words (L, ?L/Punder twice, vuestras cartas, 117 relacion valued only from the same letter's clear copy)",
+    "item": "D.118: 3 holes (18 6 tt = vuestras, Vplain X = cartas, 117 = relacion from own duplicate D.117); opening/closing qBoundary marks excluded as separators",
     "blocker": "open-codes"
    },
    {
-    "item": "D.143: 9 words (rat, 1603, Sbox7, Darc tun, Lloop, g^loop, bro, 37', 38~)",
+    "item": "D.143: 5 holes (rat [...], Sbox7 comunicando, Lloop haberse, 37' [?Alemania], 38~ [...])",
     "blocker": "open-codes"
    },
    {
-    "item": "D.145: 23 words (gal, 192, 53, 38~, ux, teX, 193, 135+, bri, 0, 4_, hal, q and others)",
+    "item": "D.145: 13 holes (Genova, Valtelina, otros, socoxer, necesidad, derechura, socorrer, [...], con, lo, mesmas, hal, encargo)",
     "blocker": "open-codes"
    }
   ],
@@ -415,16 +417,17 @@
     "reading": "vandergalien/4401/reading_es.md",
     "translation": "vandergalien/4401/translation_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Cardinal Albornoz has reported that the State of Milan was left short of men by the troops the Cardinal-Infante Ferdinand took with him; Philip orders Santa Cruz to speed the passage of the levies and to succour the state, and to acknowledge receipt.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (maintainer review)",
+     "by": "PR review of #3562 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-09",
-     "note": "One coherent paragraph; the five holes sit inside sentences whose frame is sure."
+     "independent": true,
+     "date": "2026-12-24",
+     "note": "91 of 94 cipher words (96.8%), recounted from words.tsv. encaminar and socorrais rest on values from sibling decipherments. One coherent paragraph; three holes. The images were not compared again in this review."
     },
-    "read_share": 0.947
+    "read_share": 0.968
    },
    {
     "doc": "santa-cruz-c51-d99",
@@ -434,16 +437,17 @@
     "reading": "vandergalien/4399/reading_es.md",
     "translation": "vandergalien/4399/translation_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Of the Spanish levies meant for Naples only 500, not 1,500, are to be detached, so as to fill the State of Milan with Spaniards; once Milan holds more than six thousand, men may go on to Naples up to the 1,500. Santa Cruz is to communicate it to the Cardinal-Infante or the governor of Milan.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (maintainer review)",
+     "by": "PR review of #3562 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-09",
-     "note": "Two coherent paragraphs; the marked numbers 1,500/500 are holes but the six thousand is spelled; holes scattered."
+     "independent": true,
+     "date": "2026-12-24",
+     "note": "130 of 136 cipher words (95.6%), recounted from words.tsv. Two coherent paragraphs; six holes. The share depends on counting the marked figures 1500, 500 and 1500 as read: they are written as figures, and the marks are explained from sibling letters (numeral_pairs.tsv). The images were not compared again in this review."
     },
-    "read_share": 0.888
+    "read_share": 0.956
    },
    {
     "doc": "santa-cruz-c51-d107",
@@ -460,9 +464,9 @@
      "by": "Claude Opus 5.5 (maintainer review)",
      "reader_kind": "model",
      "date": "2026-12-09",
-     "note": "Coherent; one verb ([...] a Flandes) and ten scattered words open."
+     "note": "Coherent; one verb ([...] a Flandes) and six scattered words open (103 of 110; count updated 24 Dec 2026)."
     },
-    "read_share": 0.9
+    "read_share": 0.936
    },
    {
     "doc": "santa-cruz-c51-d118",
@@ -479,9 +483,9 @@
      "by": "Claude Opus 5.5 (maintainer review)",
      "reader_kind": "model",
      "date": "2026-12-09",
-     "note": "The 21-word cipher passage reads into the clear frame; five holes, two of them at its edges."
+     "note": "The 19-word cipher passage reads into the clear frame; three holes (16 of 19; count updated 24 Dec 2026, when the marks at its edges were taken as separators)."
     },
-    "read_share": 0.762
+    "read_share": 0.842
    },
    {
     "doc": "santa-cruz-c51-d143",
@@ -491,16 +495,17 @@
     "reading": "vandergalien/4402/reading_es.md",
     "translation": "vandergalien/4402/translation_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Answer to Santa Cruz's letter of 6 November 1634 on sending men from Spain and Mallorca: the King approves his care to relieve what matters most with the fleet and his dealings with Cardinal Albornoz, and insists on keeping the infantry agreed for the State of Milan.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (maintainer review)",
+     "by": "PR review of #3562 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-09",
-     "note": "Coherent; the destination, the marked numeral and the last clause have holes."
+     "independent": true,
+     "date": "2026-12-24",
+     "note": "112 of 117 cipher words (95.7%), recounted from words.tsv. Coherent; five holes, one of them the probable [Alemania]. The share depends on counting the marked figure 9 as read (numeral_pairs.tsv). The images were not compared again in this review."
     },
-    "read_share": 0.923
+    "read_share": 0.957
    },
    {
     "doc": "santa-cruz-c51-d145",
@@ -517,9 +522,9 @@
      "by": "Claude Opus 5.5 (maintainer review)",
      "reader_kind": "model",
      "date": "2026-12-09",
-     "note": "Coherent letter; 23 holes, scattered, none leaving a sentence without its frame."
+     "note": "Coherent letter; 13 holes, scattered, none leaving a sentence without its frame (168 of 181; count updated 24 Dec 2026)."
     },
-    "read_share": 0.874
+    "read_share": 0.928
    }
   ],
   "key_file": [

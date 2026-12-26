@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Distinct from the four-digit 558 in catalogue 9025. The preceding page repeats the earlier 552. An unread cipher of 23 June 1921, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 9155","item":"https://cyphersolver.com/solve/9155.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=24d6371d">
+<link rel="stylesheet" href="style.css?v=f354ef3b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9155 · class C · priority 3.1 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9155 · class C · priority 3.1 · attempted, open</p>
   <h1>Soviet diplomatic cipher radiogram 559, Lutovinov to Chicherin, 23 June 1921</h1>
   <p class="sub">Distinct from the four-digit 558 in catalogue 9025. The preceding page repeats the earlier 552.</p>
   <dl class="facts">
@@ -92,19 +92,20 @@ THE CIPHER
     - Soviet–German Relations II, docs. 195–197: https://djvu.online/file/pnoXnV8OgRe8D
 
 WHAT IS KNOWN
-  Status: Berlin relay of 24 June, count 174. First line includes 44394 94280. Second row 64120 96535 49902. Last line includes 69636 93600 before Lutowinoff. No legible system name in the heading. No reading for Berlin wire 559 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.
-  Outcome so far: not yet attempted by the project
+  Status: Berlin relay of 24 June, count 174. First line includes 44394 94280. Second row 64120 96535 49902. Last line includes 69636 93600 before Lutowinoff. No legible system name in the heading. No reading for Berlin wire 559 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3146): decoded in part, not read, 31 of 88 cipher words, 35.2% stand exactly as received (targets/stomoniakov1921no559).
+  Outcome so far: attempted, open: decoded in part, not read (targets/stomoniakov1921no559)
   Check first: Consult I.301.8.660, part 2, PDF 102–103, Funkspruch 559. Check for attached readings. Compare other reception copies against the numeric anchors and allow for missing digits.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/stomoniakov1921no559/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/stomoniakov1921no559/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/stomoniakov1921no559/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/stomoniakov1921no559/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+9155&amp;target=catalogue+9155
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,10 +163,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Berlin relay of 24 June, count 174. First line includes 44394 94280. Second row 64120 96535 49902. Last line includes 69636 93600 before Lutowinoff. No legible system name in the heading. No reading for Berlin wire 559 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Status and prior art.</b> Berlin relay of 24 June, count 174. First line includes 44394 94280. Second row 64120 96535 49902. Last line includes 69636 93600 before Lutowinoff. No legible system name in the heading. No reading for Berlin wire 559 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3146): decoded in part, not read, 31 of 88 cipher words, 35.2% stand exactly as received (targets/stomoniakov1921no559).</p>
+<p><b>Outcome so far.</b> attempted, open: decoded in part, not read (targets/stomoniakov1921no559)</p>
 <p><b>Check first.</b> Consult I.301.8.660, part 2, PDF 102–103, Funkspruch 559. Check for attached readings. Compare other reception copies against the numeric anchors and allow for missing digits.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/stomoniakov1921no559/NOTES.md" rel="noopener">targets/stomoniakov1921no559/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921no559" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=5a898d87"></script>
-<script src="site.js?v=24d6371d"></script>
+<script src="catalogue-data.js?v=c607a1dd"></script>
+<script src="site.js?v=f354ef3b"></script>
 </body>
 </html>

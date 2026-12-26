@@ -21,11 +21,11 @@ Sacra Regia Christianissima Maiestas Celcissimum Principem Transylvaniae, illius
 
 ## Image `00037` left (`P37L_L01`–`P37L_L30`) — Post-war preservation & security guarantee
 
-...s polliceturque se[x→se] **{omnium praedictorum}** libertates, commoda omniumque ditionum et bo[n]orum ab ipsis quibusvis iustis titulis bellique iure pos[s]essorum **{aut}** possidendorum **{(: in quantum}** iustitia, bonum public[u]m et tunc temporis futurus confoederatorum **{adeoque et}** Principis **{et cum}** ipso supranominatorum status requiret **{:)}** conservationem certo curaturam.
+...s polliceturque se[x→se] **{omnium praedictorum}** libertates, commoda omniumque ditionum et bonorum ab ipsis quibusvis iustis titulis bellique iure pos[s]essorum **{aut}** possidendorum **{(: in quantum}** iustitia, bonum public[u]m et tunc temporis futurus confoederatorum **{adeoque et}** Principis **{et cum}** ipso supranominatorum status requiret **{:)}** conservationem certo curaturam.
 
 **{ac securam in Orbe Christiano stabilire,}** ne ea semel **{(:}** quam Deus concedat **{:)}** obtenta a domo **[Austria]**ca eiusque in hoc bello confoederatis **{et}** adhaerentibus iniuste et contra eiusdem conditiones rup[t]o **{cum Principe Transylvaniae}** foedere violari contingat, Rex pollicetur **{se et praestiturum}** et apud confoederatos effecturum **{ut}** aequis conditionibus conveniat de futura post pacem universalem securitate, in qua Princeps, coniunx, foederis participes, successores, liberi, status **[Hungaria]**e ac Transylvaniae...
 
-*(Notes: `sex` → `se` with stray `x` or scribal slip; `bolorum` → `bonorum`; `publictm` → `publicum`; `rupso` → `rupto`.)*
+*(Notes: `sex` → `se` with stray `x` or scribal slip; `publictm` → `publicum`; `rupso` → `rupto`.)*
 
 ## Image `00037` right (`P37R_L01`–`P37R_L28`) — Universal peace, neighbouring realms & annual campaigns
 
@@ -33,6 +33,6 @@ Sacra Regia Christianissima Maiestas Celcissimum Principem Transylvaniae, illius
 
 Re[x] se pacem, quam Princeps Transylvaniae eiusque antecessores cum vicinis regnis **{ac}** nationibus coluerunt et colunt, **{item}** libertates Principum **{ac}** ordinum **[Hungaria]**e et Trans[y]lvaniae **{non solum}** hoc bel[l]o durante **{sed etiam}** post pacem universalem sua auctoritate amicisque officiis **{et}** si necessitas requirat per literas **{et}** per legatos stabilire ac conservare conaturum promittit.
 
-**{continuaturos,}** singulisque annis singulas ex[p]editiones **{cum}** valido apparatu suscepturos daturosque operam ut nostrae copiae **{tum}** **[Hungaria]**m tum haereditarias Caesaris, ut **[Austria]**m i[n?]...
+**{continuaturos,}** singulisque annis singulas ex[p]editiones **{cum}** valido apparatu suscepturos daturosque operam ut nostrae copiae **{tum}** **[Hungaria]**m tum haereditarias Caesaris, ut **[Austria]**m ii[sque]... (goes on in `reading_036_038_041_treaty.md`)
 
 *(Notes: `pacps` → `pacis`; `reb` → `Rex` (`107` vs `109`); `exqeditiones` → `expeditiones` (`72=q` vs `77=p`).)*

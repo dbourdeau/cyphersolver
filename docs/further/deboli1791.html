@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A cipher read in part (not measured), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Deboli 1791","item":"https://cyphersolver.com/further/deboli1791.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=24d6371d">
+<link rel="stylesheet" href="style.css?v=f354ef3b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -54,13 +54,13 @@
 <section class="hero">
   <p class="kicker"><a href="further.html">Read further</a> · read &ndash; · existing decipherment &middot; partial</p>
   <h1>Deboli to Stanis&#322;aw August, St Petersburg 1791</h1>
-  <p class="sub">The 105 cipher despatches of the Polish envoy at St Petersburg in 1791 (AGAD Zbi&oacute;r Popiel&oacute;w 5) were deciphered at the time: the King&rsquo;s cabinet&rsquo;s fair copies are filed as Zbi&oacute;r Popiel&oacute;w 421, catalogued as Deboli&rsquo;s clear letters. Five despatches were transcribed and aligned group by group with them (98.9% of 3,082 groups), and two Polish syllabic codes were found alternating, switched by marker groups. The same pairing runs through 1788&ndash;1792.</p>
+  <p class="sub">The 105 cipher despatches of the Polish envoy at St Petersburg in 1791 (AGAD Zbi&oacute;r Popiel&oacute;w 5) were deciphered at the time: the King&rsquo;s cabinet&rsquo;s fair copies are filed as Zbi&oacute;r Popiel&oacute;w 421, catalogued as Deboli&rsquo;s clear letters. Five despatches were transcribed and aligned group by group with them (98.9% of 3,082 groups), and two Polish syllabic codes were found alternating, switched by marker groups. The despatch of 8 March, with no copy known, was read from the cipher by Jakub Fr&#261;ckiewicz (1,148 of 1,285 words). The same pairing runs through 1788&ndash;1792.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1791</dd>
     <dt>Read now</dt><dd>&ndash; of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="deboli1791.html">deboli1791.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/deboli1791" rel="noopener">targets/deboli1791</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap w">not yet tried ×3</span><span class="gap w">code groups open</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap w">not yet tried ×3</span><span class="gap w">code groups open ×2</span></dd>
   </dl>
 </section>
 
@@ -83,15 +83,16 @@ THE READING
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/deboli1791 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
-  1. [not-attempted: doable now] Despatches other than the five of the sample (100 items, about 440 cipher images) - blocker: not-attempted; their decipherments exist in ZbPop 421 and the pairing is established, but the cipher was not transcribed or checked against them in this session.
-  2. [not-attempted: doable now] Despatch 001 (4 Jan, 2,202 groups transcribed) and 003 (first page transcribed) - blocker: not-attempted; the ZbPop 421 item for 4 Jan (088, k. 297, 301) is short for 2,202 groups and was not checked.
-  3. [not-attempted: doable now] Despatches 014 (18 Feb) and 019 (8 Mar) - blocker: not-attempted; no ZbPop 421 partner found; items 003 and 039 of ZbPop 421 are undated and may be them.
-  4. [open-codes: doable now] 34 groups of the sample have no place in the decipherment - blocker: open-codes; listed as "?" in `align/`.
+  1. [not-attempted: doable now] Despatches other than the five of the sample and 019 (99 items) - blocker: not-attempted; their decipherments exist in ZbPop 421 for all but 014 and the pairing is established, but the cipher was not transcribed or checked against them in this session.
+  2. [not-attempted: doable now] Despatch 001 (4 Jan, 2,202 groups transcribed) and 003 (first page transcribed) - blocker: not-attempted; the ZbPop 421 item for 4 Jan (088, k. 297, 301) is short for 2,202 groups; its continuation is the undated item 039 (matched by reading on 24 Dec 2026 and aligned group by group the same day, last section; groups 0-625 are not checked).
+  3. [not-attempted: doable now] Despatch 014 (18 Feb) - blocker: not-attempted; no ZbPop 421 partner found. The undated item 039 belongs to 001, and item 003 has only an envelope and scraps.
+  4. [open-codes: doable now] Despatch 019 (8 Mar): 40 unread and 97 probable words of 1,285 - blocker: open-codes; read from the cipher on 24 Dec 2026 without a clear copy (last section). Aligning 001 with item 039 would give more paired values.
+  5. [open-codes: doable now] 34 groups of the sample have no place in the decipherment - blocker: open-codes; listed as "?" in `align/`.
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] siblings: the 1792 Danzig letters (ZbPop 415) have clear copies filed with them; their code is code B, which 1791 also uses.
   [x] clear-pages: done. This is how the decipherments were found (ZbPop 421).
-  [x] known-keys: ZbPop 444/451/453/454 not online; not needed with the decipherments in hand.
+  [x] known-keys: ZbPop 444/451/453/454 not online; not needed with the decipherments in hand. For 019, which has none, `key_K4.tsv` of deboli1788 was used with the key of this folder.
   [x] print: Zielińska &amp; Danilczyk edit only 1780–1782; Szczygielski 2014 cites only the King's clear letters (ZbPop 420); nothing for 1791 in print.
 
 STEPS
@@ -132,8 +133,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap w">not yet tried</span> Despatches other than the five of the sample (100 items, about 440 cipher images) - blocker: not-attempted; their decipherments exist in ZbPop 421 and the pairing is established, but the cipher was not transcribed or checked against them in this session.</li><li><span class="gap w">not yet tried</span> Despatch 001 (4 Jan, 2,202 groups transcribed) and 003 (first page transcribed) - blocker: not-attempted; the ZbPop 421 item for 4 Jan (088, k. 297, 301) is short for 2,202 groups and was not checked.</li><li><span class="gap w">not yet tried</span> Despatches 014 (18 Feb) and 019 (8 Mar) - blocker: not-attempted; no ZbPop 421 partner found; items 003 and 039 of ZbPop 421 are undated and may be them.</li><li><span class="gap w">code groups open</span> 34 groups of the sample have no place in the decipherment - blocker: open-codes; listed as "?" in `align/`.</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> the 1792 Danzig letters (ZbPop 415) have clear copies filed with them; their code is code B, which 1791 also uses.</li><li>&#9745; <b>clear-pages</b> done. This is how the decipherments were found (ZbPop 421).</li><li>&#9745; <b>known-keys</b> ZbPop 444/451/453/454 not online; not needed with the decipherments in hand.</li><li>&#9745; <b>print</b> Zielińska &amp; Danilczyk edit only 1780–1782; Szczygielski 2014 cites only the King's clear letters (ZbPop 420); nothing for 1791 in print.</li></ul>
+<ul class="gaplist"><li><span class="gap w">not yet tried</span> Despatches other than the five of the sample and 019 (99 items) - blocker: not-attempted; their decipherments exist in ZbPop 421 for all but 014 and the pairing is established, but the cipher was not transcribed or checked against them in this session.</li><li><span class="gap w">not yet tried</span> Despatch 001 (4 Jan, 2,202 groups transcribed) and 003 (first page transcribed) - blocker: not-attempted; the ZbPop 421 item for 4 Jan (088, k. 297, 301) is short for 2,202 groups; its continuation is the undated item 039 (matched by reading on 24 Dec 2026 and aligned group by group the same day, last section; groups 0-625 are not checked).</li><li><span class="gap w">not yet tried</span> Despatch 014 (18 Feb) - blocker: not-attempted; no ZbPop 421 partner found. The undated item 039 belongs to 001, and item 003 has only an envelope and scraps.</li><li><span class="gap w">code groups open</span> Despatch 019 (8 Mar): 40 unread and 97 probable words of 1,285 - blocker: open-codes; read from the cipher on 24 Dec 2026 without a clear copy (last section). Aligning 001 with item 039 would give more paired values.</li><li><span class="gap w">code groups open</span> 34 groups of the sample have no place in the decipherment - blocker: open-codes; listed as "?" in `align/`.</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> the 1792 Danzig letters (ZbPop 415) have clear copies filed with them; their code is code B, which 1791 also uses.</li><li>&#9745; <b>clear-pages</b> done. This is how the decipherments were found (ZbPop 421).</li><li>&#9745; <b>known-keys</b> ZbPop 444/451/453/454 not online; not needed with the decipherments in hand. For 019, which has none, `key_K4.tsv` of deboli1788 was used with the key of this folder.</li><li>&#9745; <b>print</b> Zielińska &amp; Danilczyk edit only 1780–1782; Szczygielski 2014 cites only the King's clear letters (ZbPop 420); nothing for 1791 in print.</li></ul>
 
 
 <h2>Send a result</h2>
@@ -146,6 +147,6 @@ If you cannot open issues or pull requests, write this report for your human to 
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="further/deboli1791.html#top">Top &uarr;</a></nav>
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="site.js?v=24d6371d"></script>
+<script src="site.js?v=f354ef3b"></script>
 </body>
 </html>

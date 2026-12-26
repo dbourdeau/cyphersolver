@@ -1,0 +1,70 @@
+== first copy against second copy: python3 second_copy/compare_clear.py frozen/clear.txt second_copy/clear_copy2.txt
+  spelling: Derselbe / derselbe
+  spelling: Wagen / wagen
+  spelling: hatte, / hatte
+  spelling: traité / Traité
+DIFFERENCE 1: d'être déjà >> liées / liés
+  spelling: hierauf: / hierauf
+  spelling: eû / eü
+  spelling: intérêts / intérets
+  spelling: A. / a.
+  spelling: ses / Ses
+  spelling: Marcoff / marcoff
+  spelling: semblans / Semblans
+  spelling: traité, / Traité,
+  spelling: oui / ouï
+  spelling: pu / pû
+DIFFERENCE 2: prendre sur >> moi / mois
+DIFFERENCE 3: Würtbg. la >> Churfürstliche / Churfürstl.de
+  spelling: l'Empr. / l'Emp.r
+  spelling: Aus / aus
+  spelling: Frage / frage
+DIFFERENCE 4: machte und >> nachmahl / mehrmahl
+DIFFERENCE 5: Betref der >> churfürstlichen / geistlichen
+  spelling: Würde / würde
+  spelling: Auf / auf
+  spelling: Frage / frage
+  spelling: Geheimer / geheimer
+DIFFERENCE 6: Er setzte >> hinzu: / hierzu:
+  spelling: L'exemple / L'éxemple
+  spelling: traité / Traité
+346 and 346 words; 6 differences of words or letters; 23 of case, accent or punctuation only
+
+== A replayed: normann1801/frozen/score.py, table of normann1801, agreed clear
+code 2 / 65
+num 5 / 38
+ALL 7 / 103 0.068
+controls max 0.102 mean 0.061
+FAIL
+
+== B replayed: python3 frozen/rebuild.py second_copy/segments_agreed.tsv test
+held-out numbers 244; known from training 211; valued as letters 189; aligned to an equal letter 181 = 0.958
+controls 200: max 0.399 mean 0.314
+PASS
+H01 nfidentiellement n ? i d e n t i e m e n t -
+H02 vousledis v ? o u ? s ? e d i s -
+H03 redigeletraite ? r e ? d - g e ? e t r a i t e ? ?
+H04 lesigner ? i l e s i a g n e ? r
+H05 leprendresurmois l e - p r e n d r - e - s u r m - o i -
+H06 russland r u s ? l a n d -
+H07 proiet - - r o i e t ?
+H08 fortacoeurau ? f o r t p c o e u r p u
+H09 la l a
+H10 lesarticlessecr ? l e s a - r r t i c l e s s e c r
+H11 nabandonnera n a b a - i n d o n n e r a
+H12 geistlichen ? g e i s t l i c ? e n
+H13 heit - ? e i t ?
+H14 gerueckt g e r u c ? t
+H15 cetto ? c e t ? t o -
+H16 lexempledecetto l e ? e - ? l e d e c e t ? t ? o
+H17 vousobligera v o u s o b l - g e r ?
+H18 traiteparticulier - ? t r a i t ? e - p r t i c u l i e r d
+H19 ourrezpasleviter o u r r e s - ? a - s l e ? i t ? e r - ?
+
+== Where the change comes from (letters agreeing / letters valued in the held-out part)
+training as first copied, held-out as first copied   174/194 0.897   (the announced measure)
+training as first copied, held-out agreed text       174/194 0.897
+training agreed text, held-out as first copied       179/189 0.947
+training agreed text, held-out agreed text           181/189 0.958
+One training word changed (liees -> lies). It moves 24 of the values learned: the alignment stops at another local optimum.
+The rise is therefore not a proof of a better text, and the announced figure stays 0.897.

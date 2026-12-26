@@ -1,6 +1,6 @@
 # litvinov1921no421: Maxim Litvinov (relaying Solomon Lozovsky) to Yuri Lutovinov, Reval to Berlin, 7 August 1921: Bilingual Latin SWET Radiogram Nr 421 on transit for Profintern delegates Sidney Hillman and Donn and 25,000 marks for Comrade Veekri (CAW-WBH I.301.8.660/3 pp. 33, 35, catalogue 9041)
 
-Status: read in part (strict cipher-word share `36 / 59 = 61.02%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 21-column SWET Order `065`; `254 / 280 = 90.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `37 / 57 = 64.91%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 21-column SWET Order `065`; `258 / 280 = 92.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -14,28 +14,29 @@ Relayed via Maxim Litvinov's Reval–Berlin channel (7 August 1921, Radiogram Nr
 
 ### Deciphered Text (`reading.md`)
 
-> Ot Lo[z]ovskogo. Bitte Genossen Hillmann Dele[g]ierten des Ausschusses des Schneid[erv]er[ban]des [f]reie Durchre[i]se New Iork Ru[sslan]d u[nd] [zur]u[eck] zu verscha[ffe]n. [A]bza[tz]. Bitte Genossen Donn Delegierten des [Bau]arbeiterver[ba]ndes und des Arbeiterrates in Silon frei[e] Durchreise hin u[nd] in Russ[la]nd zu verschaffen. Abza[tz]. Dli[a] Lutovinov[a] ot Lozovskogo. Po russki. [Pr]osim vi[da]tj v nasch stschet dv[a]d[ts]at pia[t] tisiasch marok tov. Veekri [p]o predstavlenii [n]adlejhaschego [u]dostovereniia
+> Ot Lo[z]ovskogo. Bitte Genossen Hillmann Dele[g]ierten des Ausschusses des Schneid[erv]er[ban]des [f]reie Durchre[i]se New Iork Russ[la]nd zu verschaf[fe]n. [A]bza[tz]. Bitte Genossen Donn Delegierten des [Bau]arbeiterver[ba]ndes und des Arbeiterrates in Silon frei[e] Durchreise hin u[nd] in Russ[la]nd zu verschaffen. Abza[tz]. Dli[a] Lutovinov[a] ot Lozovskogo. Po russki. [Pr]osim vi[da]tj v nasch stschet dv[a]d[ts]at pia[t] tisiasch marok tov. Veekri [p]o predstavlenii [n]adlejhaschego [u]dostovereniia
 
 ### English Translation (`translation.md`)
 
-> From Lozovsky. Please arrange free transit New York–Russia and back for Comrade Hillman, delegate of the Committee of the Clothing Workers' Union. Paragraph. Please arrange free transit to and in Russia for Comrade Donn, delegate of the Building Workers' Union and of the Workers' Council in Ceylon [or Sydney]. Paragraph. For Lutovinov from Lozovsky. In Russian: We ask you to pay on our account twenty-five thousand marks to Comrade Veekri upon presentation of proper credentials.
+> From Lozovsky. Please arrange free transit New York–Russia for Comrade Hillman, delegate of the Committee of the Clothing Workers' Union. Paragraph. Please arrange free transit to and in Russia for Comrade Donn, delegate of the Building Workers' Union and of the Workers' Council in Ceylon [or Sydney]. Paragraph. For Lutovinov from Lozovsky. In Russian: We ask you to pay on our account twenty-five thousand marks to Comrade Veekri upon presentation of proper credentials.
 
 ## 2. Cryptographic Parameters and Quantitative Controls
 
 - **Cipher system:** Soviet NKID `SWET` 2-digit substitution (`targets/swet1921_latin/key.tsv`, SHA-256 `f7c5266d59e693e6...`, zero cells modified) superenciphered by `21`-column SWET Order `065` permutation `[6, 0, 10, 15, 18, 17, 19, 5, 9, 2, 7, 12, 16, 4, 14, 20, 3, 8, 13, 1, 11]`.
 - **5,000-trial statistical controls (`control.py`):**
-  1. Table permutation / redeal control (5,000 trials): `z = 5.64`, `0 / 5000` exceedances.
-  2. `21`-column transposition permutation control (5,000 trials): `z = 3.84`, `0 / 5000` exceedances.
-  3. `574`-digit payload stream permutation control (5,000 trials): `z = 3.92`, `0 / 5000` exceedances.
+  1. Table permutation / redeal control (5,000 trials): `z = 5.90`, `0 / 5000` exceedances.
+  2. `21`-column transposition permutation control (5,000 trials): `z = 4.10`, `0 / 5000` exceedances.
+  3. `574`-digit payload stream permutation control (5,000 trials): `z = 4.22`, `0 / 5000` exceedances.
 
 ## Transcription doubts
 
+- Scan-verification pass (25 Dec 2026, 220 DPI crop of p. 35): corrected `18244→18692` (`244` is struck out by hand with `692` written clearly above), resolving `russeund` (`Russ[la]nd`, removing spurious `u[nd] [zur]u[eck]`) and `verschaf[fe]n` (37/57 exact words = 64.9%, 258/280 exact pairs = 92.1%) — read: verified against 220 DPI scan; checked: image, decode.
 - All four 25-group blocks (`25, 51, 77, 103`) are intact (`574` payload digits = `287` pairs under 21-column Order `065`, `fill=1`); raw groups 88 (`172259`, 6 digits with stuttered `22`) and 110 (`001391`, 6 digits with stuttered `00`) are preserved verbatim in `transcription.txt` and normalized via `replace_raw_groups` in `key.json` — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 - Open codes `28` (occurring three times in `Schneider[verband]es` / `[Bau]arbeiterver[ba]ndes`, pointing to `ba`) and `35` (occurring twice in `Abza[tz]`, pointing to `tz`) are left unmodified as `?` in frozen `targets/swet1921_latin/key.tsv` and marked in brackets in `reading.md` — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 
-- 23 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 33,35 with no parallel NARA M316 or Moscow outgoing copy staged
+- 20 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 33,35 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

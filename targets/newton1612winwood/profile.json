@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "newton1612winwood",
+ "title": "Thomas Newton to Sir Ralph Winwood, winter 1611-12 (not in the catalogue): the contest for the office of Secretary of State",
+ "documents": [
+  {
+   "id": "newton1612",
+   "read": "read in part",
+   "shelfmark": "Winwood papers, then at Montagu House, vol. 11; HMC, Buccleuch (Montagu House) I (1899), pp. 104-105",
+   "date": "winter 1611-12",
+   "year": 1612,
+   "country": "England",
+   "route": "Thomas Newton to Sir Ralph Winwood",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 94,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/reportonmanuscri01grea_1/page/104/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3818); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Letters written with figures, Latin and Greek letters; numbers for persons.",
+  "symbol_kind": "symbols",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "distinct_symbols": 31
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found; see PRIOR_ART.md for what was searched."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: alphabet found and all nine groups read (issue #3818).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the page images and decoded again by script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 94,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The alphabet was found from the patterns of the groups and the English words; no key was known.",
+  "key_evidence": "Overbury, Northampton, Lake, Cornwallis and the Queen come out of one alphabet and fit the court of 1611-12.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: alphabet found and all nine groups read (issue #3818).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3818"
+   }
+  ],
+  "contribution": [
+   "key recovered"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.69,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "20 of 29 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "Numbers 35, 39, 44, 57, 58, 60",
+    "blocker": "no-key-material",
+    "detail": "Persons. Newton's own list on p. 105 gives other numbers only."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "newton1612",
+    "label": "Thomas Newton to Sir Ralph Winwood, winter 1611-12",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 29,
+    "holes": 9,
+    "read_share": 0.69,
+    "summary": "While the Secretary, probably Salisbury, is ill, Northampton backs Lake and Cornwallis; the Queen is pressed for another.",
+    "note": "9 holes in 29 cipher words: eight uses of numbers for persons, and one sign in Queen.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3818 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Five names and seven phrases from one alphabet; good sense with the clear text."
+    }
+   }
+  ]
+ }
+}

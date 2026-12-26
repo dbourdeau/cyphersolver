@@ -1,0 +1,3 @@
+# English Summary — SALAMBO radiogram 05395, 6 December 1920 (Cat. 12121)
+
+**Decoded, not read** (2-page intercept decoded under frozen SALAMBO Family 05 key, `05395`). Viktor Kopp opens in Russian (*"I repeat ... my radio number five hundred ... of 12 November STOP Kopp"*), then relays a German-language message addressed to or concerning the Russian Communist Youth League (*Russischer Kommunistischer Jugendverband*): *"Friends ... session takes place / does not take place ... congress session unchanged resolution ... your immediate journey to Berlin is absolutely necessary STOP"*. Because the Soviet SALAMBO telegraph alphabet omits `c, h, j, y` and the intercept contains ~10–15% reception/clerk garbles, bracketed restorations are provisional.

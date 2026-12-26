@@ -1,0 +1,49 @@
+{
+  "system": "monoalphabetic simple substitution",
+  "length": 74,
+  "distinct_symbols": 18,
+  "cipher_to_plain": {
+    "a": "d",
+    "c": "i",
+    "d": "o",
+    "e": "r",
+    "f": "f",
+    "g": "s",
+    "i": "e",
+    "k": "a",
+    "l": "u",
+    "m": "t",
+    "o": "b",
+    "p": "z",
+    "q": "h",
+    "r": "l",
+    "t": "q",
+    "w": "g",
+    "y": "c",
+    "z": "n"
+  },
+  "plain_to_cipher": {
+    "a": "k",
+    "b": "o",
+    "c": "y",
+    "d": "a",
+    "e": "i",
+    "f": "f",
+    "g": "w",
+    "h": "q",
+    "i": "c",
+    "l": "r",
+    "n": "z",
+    "o": "d",
+    "q": "t",
+    "r": "e",
+    "s": "g",
+    "t": "m",
+    "u": "l",
+    "z": "p"
+  },
+  "pages": [
+    "page056.txt"
+  ],
+  "notes": "Bijective 18-letter monoalphabetic substitution recovered from ciphertext-only; 8 unused plaintext letters (j, k, m, p, v, w, x, y) do not occur in this 74-letter message."
+}

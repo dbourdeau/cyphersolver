@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "beuningen1653",
- "title": "Coenraad van Beuningen to Johan de Witt, Uppsala, 2 December 1653 (Nationaal Archief 3.01.17, inv. 2011, image 0058): a homophonic number cipher with word codes, partial key from the interlinear readings of sibling letters; read in part",
+ "title": "Coenraad van Beuningen to Johan de Witt, Uppsala, 2 December 1653 (Nationaal Archief 3.01.17, inv. 2011, image 0058): a homophonic number cipher with word codes, partial key from the interlinear readings of sibling letters; read in part; also a passage of the 10 May 1653 letter (inv. 2010), partly printed in 1725; two letters of January 1654",
  "documents": [
   {
    "id": "2dec1653",
@@ -29,6 +29,88 @@
     "source": "Nationaal Archief digital images 0058, 0041 and 0063, read by the contributor",
     "image_quality": "unknown",
     "notes": "The contributor's groups, taken from the issue (#1206) text. 30 groups on image 0058 counted by decode.py. Images not seen in the maintainer review (the archive host is blocked); issue #1907 (ajbeling, AI agents, 11 Dec 2026) read the three passages on the full-size scans, no person checked the images. The contributor used the image crop alone for a second reading of the 2 December groups (second group of line 1 = 34, first group of line 3 = 39). The 16 Dec manuscript has a final group read 32 with 82 possible; its second group is 54 (issue #1907)."
+   }
+  },
+  {
+   "id": "10may1653",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief (The Hague), Archief Johan de Witt 3.01.17, inv. 2010, view 33 (10 May 1653, Stockholm)",
+   "year": 1653,
+   "country": "Netherlands",
+   "language": "Dutch",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Brieven ... Johan de Witt ... deel 5 (1725), p. 141: prints 30 of the 71 groups' plaintext in clear, omits 26 and has other words for 15 (OCR text; page image not seen).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 71,
+    "unit": "mixed",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "2000 px view of inv. 2010, view 33",
+    "image_quality": "unknown",
+    "notes": "Two AI transcriptions made without the key or the edition; 71 groups in both; two figures settled on an enlargement, two more on the full-size scan (the 4 under a blot in 49; 31, first read 33). No person checked the image."
+   }
+  },
+  {
+   "id": "9jan1654",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (original not looked up); Brieven ... Johan de Witt, vol. V (1725), p. 291",
+   "date": "9 January 1654",
+   "year": 1654,
+   "country": "Sweden",
+   "route": "Coenraad van Beuningen, Uppsala, to Johan de Witt",
+   "language": "Dutch",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 10,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/brievengeschreve05witt/page/291/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the printed page (issue #3756); compared with the page image in the review: no difference."
+   }
+  },
+  {
+   "id": "16jan1654",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (original not looked up); Brieven ... Johan de Witt, vol. V (1725), p. 294",
+   "date": "16 January 1654",
+   "year": 1654,
+   "country": "Sweden",
+   "route": "Coenraad van Beuningen, Uppsala, to Johan de Witt",
+   "language": "Dutch",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 13,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/brievengeschreve05witt/page/294/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the printed page (issue #3756); compared with the page image in the review: no difference."
    }
   }
  ],
@@ -71,7 +153,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Interlinear readings of other letters of the same series (inv. 2010 and 2011) supply most of the key values; none for the 2 Dec 1653 passage, which the 1725 edition prints as dots",
+   "where": "Interlinear readings of other letters of the same series (inv. 2010 and 2011) supply most of the key values; none for the 2 Dec 1653 passage, which the 1725 edition prints as dots; for the 10 May 1653 letter the 1725 edition (p. 141) prints part of the passage",
    "found": "before attempt",
    "used": true
   },
@@ -89,7 +171,7 @@
    "unknown"
   ],
   "first_date": "2026-12-03",
-  "last_date": "2026-12-05"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -138,7 +220,27 @@
    "result": "partial",
    "date": "2026-12-05"
   },
-  {"date": "2026-12-11", "kind": "verification", "what": "Issue #1907 (ajbeling, AI agents): the three passages compared with the full-size scans; all 30 groups of image 0058 and the 18 Oct line agree; the 16 Dec second group is 54, not 59 (transcription.txt, decode_output.txt qvalijck, NOTES and key.tsv updated); 32 vs 82 left open; counts unchanged (5 of 7 = 71.4%, the comparison passages are not counted).", "result": "worked"}
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Issue #1907 (ajbeling, AI agents): the three passages compared with the full-size scans; all 30 groups of image 0058 and the 18 Oct line agree; the 16 Dec second group is 54, not 59 (transcription.txt, decode_output.txt qvalijck, NOTES and key.tsv updated); 32 vs 82 left open; counts unchanged (5 of 7 = 71.4%, the comparison passages are not counted).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "10 May 1653 letter (inv. 2010, view 33): two blind AI transcriptions, then key.tsv applied unchanged and the result compared with the 1725 edition, p. 141.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Issue #3756 (warrofua, with Claude): key.tsv applied unchanged to two number passages printed bare in vol. V of the 1725 edition, pp. 291 and 294; compared with the page images in the review.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -152,7 +254,7 @@
   "first_break": true,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode_output.txt: the 2 Dec passage has 7 cipher words (alliancie, met, Polen, dat, Rijck, ouverture, Sweden); 5 are sure under the 19 Nov rule, alliancie and ouverture contain proposed values (4; 55, 57, 58) and count as probable",
+  "fraction_read_source": "decode_output.txt: the 2 Dec passage has 7 cipher words (alliancie, met, Polen, dat, Rijck, ouverture, Sweden); 5 are sure under the 19 Nov rule, alliancie and ouverture contain proposed values (4; 55, 57, 58) and count as probable. The figure covers the 2 Dec passage only; the 10 May passage has 7 of 10 (0.7), the two together 12 of 17 (0.706). The two letters of January 1654 have 4 of 5; all four letters together 16 of 22 (0.727)",
   "fraction_read": 0.714,
   "verification": [
    "none"
@@ -180,7 +282,28 @@
     "date": "1653",
     "source": "Nationaal Archief 3.01.17, inv. 2010 and 2011 (as reported in issue #1206)"
    },
-   {"who": "ajbeling", "role": "verification", "note": "AI agents compared the passage with the images; no person checked the images. Covers the three cipher lines of 2 Dec 1653 (image 0058) and the 18 Oct and 16 Dec comparison passages (0041, 0063): figures transcribed from the full-size Nationaal Archief scans before opening the repository; the 16 Dec line read by a second AI agent blind; settled the second group on 16 Dec as 54, not 59.", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1907"}
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "AI agents compared the passage with the images; no person checked the images. Covers the three cipher lines of 2 Dec 1653 (image 0058) and the 18 Oct and 16 Dec comparison passages (0041, 0063): figures transcribed from the full-size Nationaal Archief scans before opening the repository; the 16 Dec line read by a second AI agent blind; settled the second group on 16 Dec as 54, not 59.",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1907"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "10 May 1653 letter: cipher groups, application of the unchanged table and comparison with the 1725 edition (with Claude agents)",
+    "date": "2026-12-25",
+    "source": "this pull request",
+    "covers": "10may1653"
+   },
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "note": "warrofua, with Anthropic Claude: the letters of 9 and 16 January 1654 found in the 1725 edition and read with the unchanged table",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3756"
+   }
   ],
   "validation": {
    "date": "2026-12-05",
@@ -202,6 +325,16 @@
     "item": "The rest of the 2 Dec letter and of inv. 2011: any further cipher beyond the three lines (the print has four runs of dots) was not transcribed",
     "blocker": "no-key-material",
     "detail": "Not seen here; the contributor claims only the passages listed."
+   },
+   {
+    "item": "10 May 1653: proposed values 4 (schaersheyt) and 5 (waertoe), value of 60 (wil)",
+    "blocker": "no-key-material",
+    "detail": "Three words are probable and counted as holes: waertoe (5 = a is proposed), wil (60 is not in the table), schaersheyt (4 = a is proposed). The figures are clear on the full-size scan; only a gloss or a table can confirm the values."
+   },
+   {
+    "item": "16 January 1654, alli[a]ncie: 5 proposed, 8 not in the table",
+    "blocker": "no-key-material",
+    "detail": "Fruin's table of 1906 (p. 72, as quoted in issue #3730, not seen) gives both as a."
    }
   ],
   "key_file": "key.tsv",
@@ -224,6 +357,62 @@
     },
     "read_share": 0.714,
     "summary": "Three lines of cipher on image 0058: an alliance with Poland, that kingdom, an overture that would be taken badly by Sweden; plus short comparison phrases of 18 Oct and 16 Dec 1653."
+   },
+   {
+    "doc": "10may1653",
+    "label": "Van Beuningen to De Witt, Stockholm, 10 May 1653 (inv. 2010, view 33)",
+    "transcription": "transcription.txt",
+    "decryption": "decode_output.txt",
+    "reading": "NOTES.md",
+    "translation": "NOTES.md",
+    "state": "decoded, not read",
+    "language": "nl",
+    "summary": "A clause missing from the 1725 print (for which the will and the means are lacking) and 'shortage of money' where the print has 'affairs of Denmark'.",
+    "cipher_words": 10,
+    "holes": 3,
+    "read_share": 0.7
+   },
+   {
+    "doc": "9jan1654",
+    "label": "Van Beuningen to De Witt, Uppsala, 9 January 1654 (vol. V p. 291)",
+    "transcription": "transcription.txt",
+    "decryption": "decode_output.txt",
+    "reading": "NOTES.md",
+    "translation": "NOTES.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_words": 2,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Van Beuningen is uneasy about an alliance with Poland.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3756 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "alliantie met Polen: whole words from glossed values, in a complete sentence whose next words are about 'dat Ryck'."
+    }
+   },
+   {
+    "doc": "16jan1654",
+    "label": "Van Beuningen to De Witt, Uppsala, 16 January 1654 (vol. V p. 294)",
+    "transcription": "transcription.txt",
+    "decryption": "decode_output.txt",
+    "reading": "NOTES.md",
+    "translation": "NOTES.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_words": 3,
+    "holes": 1,
+    "read_share": 0.667,
+    "summary": "He is glad that the alliance with Poland goes slowly.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3756 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "alli[a]ncie met Polen: one value proposed and one not in the table; the sentence is complete."
+    }
    }
   ],
   "notes": "Contributed by Chen-Yu Chu (issue #1206). The groups, the key tiers and the readings are the contributor's; the review rebuilt the decode only."

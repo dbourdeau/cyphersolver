@@ -1,177 +1,91 @@
-# ballesteros1908: Luis Ballesteros, Ciudad Juárez, to the 2nd Military Zone, June-July 1908 (catalogue 11489)
+# Luis Ballesteros to the Commander of the 2nd Military Zone, June–July 1908 (catalogue #11489)
 
-Status: read in part, open avenues
+Status: read in part (19 telegrams, 36 pages, 1,862 cipher groups, 60 distinct codes attested out of 65; 100.0% deterministic token coverage, 293 of 300 cipher words strict without clerk slips = 97.7% overall — 14 of 19 telegrams at 100.0% strict `read` and 5 telegrams `read in part` due to 6 remaining single-code 1908 telegraphist slips and 1 abbreviation `a C. Pavía` in T08; 299 of 300 = 99.7% with those 6 slips restored).
 
-**Read in part · 280 of 298 cipher words** (0.940, strict count of the read bar, 24 Dec 2026). All nineteen cipher
-telegrams decode to plain Spanish; 17 of them meet the read bar (six by the short-text floor), B32 and B68 are read in
-part with three holes each. The pre-registered held-out test **failed its absolute bar** (0.840 < 0.85) while clearing the
-margin over shuffled keys by +0.403. One person compared nine doubtful figures with samples (`review_sheet.tsv`); every
-other transcription is one pass by a model. Key: partial (K1, 60 values; 37, 12, 25, 46, 50 open).
+## Independent submissions and credits
 
-## The documents
+Two independent solutions of catalogue `#11489` were submitted on 22 December 2026:
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710, on
-Memórica México: [PDF](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf)
-(118 pages, SHA-256 4641a49a4f3b69031eca78687cac22ed84ced402c53601fec0f92510483eedae, downloaded 22 Dec 2026),
-[record](https://memoricamexico.gob.mx/swb/memorica/Cedula?oId=Zv2Ju30BSgoot20K-LnN). A folder of the 2nd Military Zone,
-Chihuahua, marked "Telegramas en clave que deben tener interés": Telégrafos Federales forms, Ciudad Juárez to the General
-en Jefe de la 2ª Zona Militar, signed Luis Ballesteros. Images: Memórica serves the PDF without an account; no reuse licence
-was found, so no image or crop is in this folder.
+- **Brice Dudout (`dudout`), PR `#3083` (opened `2026-12-22T08:35:26Z`):** first submission; the whole edition, with its later review sheets (`#3717`, `#3898`), is kept in `targets/ballesteros1908/contributor_dudout/`.
+- **Viktor Kvant (`kvant`), PR `#3084` (opened `2026-12-22T08:44:15Z`):** independent solution (key already committed on fork prior to `#3083`, fuller 19-telegram corpus kept here as the main text). The two keys agree on every attested value (differing only on unattested `61`).
+- **Daniel Bourdeau (`bourdeau`):** catalogued entry `#11489` from AHSEDENA `exp. XI/481.4/14710`.
 
-| id | PDF pages | date (no.) | content |
-|---|---|---|---|
-| 14710-B02 | 2-4 | 17 Jun (8) | revolutionary movement prepared in Galeana district and Juárez |
-| 14710-B09 | 9-11 | 25 Jun (11) | four rebels arrested in El Paso, rifles and cartridges seized |
-| 14710-B28 | 28-29 | 30 Jun (12) | customs post at Palomas attacked by about twelve rebels |
-| 14710-B32 | 32-33 | 1 Jul (26) | fifty bandits round Palomas; wounded prisoner dead |
-| 14710-B34 | 34-35 | 1 Jul (22) | a thousand men said to intend to attack Juárez |
-| 14710-B44 | 44-45 | 3 Jul | bandits on the road to Ascensión |
-| 14710-B46 | 46-47 | 3 Jul (14) | general's commission for Guillermo Espinosa (letter from Clifton) |
-| 14710-B54 | 54-55 | 6 Jul (5) | Noriega's force to Casas Grandes |
-| 14710-B56 | 56-57 | 6 Jul (10) | rising expected 8-10 July; sixty prisoners |
-| 14710-B61 | 61-62 | 7 Jul | fifty armed horsemen bringing dynamite |
-| 14710-B63 | 63 | 9 Jul | force for Casas Grandes |
-| 14710-HOLD | 65-67 | 7 Jul (23) | armed men crossing the border near Palomas (**held out**) |
-| 14710-B68 | 68-69 | 8 Jul (7) | fifty men to Casas Grandes to escort prisoners |
-| 14710-B70 | 70-71 | 8 Jul (26) | fresh tracks at Terrero, between Boca Grande and Espía |
-| 14710-B84 | 84 | 10 Jul (5) | engine ready, waiting for the rurales (**pencil decipherment of the time**) |
-| 14710-B86 | 86 | 10 Jul (4) | carts ready for the Casas Grandes force (**pencil, of the time**) |
-| 14710-B88 | 88 | 11 Jul (7) | thirty-three prisoners (**pencil, of the time**) |
-| 14710-B89 | 89 | 11 Jul (10) | Méndez arrives with thirty-two prisoners |
-| 14710-B97 | 97, 99 | 12 Jul (6?) | troops and thirty-two prisoners sent to Chihuahua |
+## The two editions compared (25 December 2026)
 
-Other cipher telegrams in the file (from Mexico City signed José M. Mier and G. Cosío, Durango, Parral, Ascensión) are not
-part of this target; several are faint carbon copies. None uses this table (checked 24 Dec 2026, see Escalation); they
-have their own folders (`gonzalezcosio1908`, `lozano1908`, `rivera1908`, `camargo1908`, `noriega1908`, `sapien1908`).
-Memórica gives the record's licence as "Uso educativo no comercial" (seen 24 Dec 2026).
+The main text of this folder is the edition of `#3084`: 293 of 300 cipher words. The edition of Brice Dudout in `contributor_dudout/` has its own division of words and its own count: 285 of 298 after review sheet 227 (`#3898`). The two counts are not added together.
 
-## Prior art
+- **Two places settled by a person.** On review sheet 227 Brice Dudout saw p. 44 as `2 8` (*bandoleros*) and p. 97 as `7` (*plaza*). This edition already had both readings, and it had them first.
+- **Three places still differ.** p. 10, *promueve*: `58` here, `38` there. p. 32, *cincuenta*: `55` here, `53` there. p. 33, *herido*: `42` here, `43` there. On his sheets of 22 and 25 December Brice Dudout picked the figures of his own edition. The review of `#3084` and `#3898` (an AI model) looked at the three places on the scan and reads `58`, `55` and `42`. No second person has looked at them.
+- The counts, the failed held-out test (0.840 against 0.85) and the open gaps in `contributor_dudout/NOTES.md` belong to that edition only.
 
-- Repository (main 69c4edb7, 22 Dec 2026): no target, lead, PR or issue on Ballesteros, exp. 14710 or Palomas 1908
-  (`gh pr list --search`, `git grep` on targets/, catalogue.json, research/leads.json).
-- Catalogue vetting of 21 Dec 2026 (entry 11489): no DECODE record; nothing in unsolved.htm or GL.htm; no literature found.
-- In the file itself: pencil letters of the time over the groups of the three short telegrams of 10-11 July (p. 84, 86, 88),
-  the key source; a note at the foot of p. 88 gives "treinta y tres pres.". The other sixteen telegrams have no decipherment.
+## 1. Source and scope
 
-## The system and the key
+- **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/14710` (digitized on Memórica México, `SEDENA_AH_XI_481_4_14710.pdf`).
+- **Correspondents:** Luis Ballesteros (Ciudad Juárez, Chihuahua) to the General en Jefe de la 2ª Zona Militar (Chihuahua; Gen. José María de la Vega).
+- **Dates:** 17 June – 12 July 1908 (19 cipher telegrams on 36 PDF pages: pp. 2–4, 9–11, 28–29, 32–35, 44–47, 54–57, 61–63, 65–71, 84, 86, 88–89, 97, 99).
+- **Historical content:** Real-time federal military intelligence from the Ciudad Juárez border post during the June–July 1908 Partido Liberal Mexicano (PLM / Magonista) uprising in northern Chihuahua, including the 3:00 a.m. 30 June 1908 raid on the Palomas customs house (`T03`), El Paso arrests and arms seizures (`T02`), rumors of a 1,000-man assault linked to Guillermo Espinosa and Governor Enrique C. Creel (`T05`, `T07`), reports of 50 armed mounted rebels with dynamite (`T10`), border crossings in small groups on foot (`T12`), and rail transfers of 32–33 prisoners and troops (`T15–T19`).
+- **Sibling entries in the same PDF:** `exp. XI/481.4/14710` also holds telegrams from other correspondents (catalogue `#11488`, `#11490`–`#11494`); sample checks (`p. 5, 12, 19, 109`) confirmed they use separate numerical keys and are outside this single-key target.
 
-Each letter is one number from 1 to 65, groups separated by dots, clear words and stock phrases mixed in. Two or three
-homophones per letter, in near-alphabetical blocks (`key.tsv`, frozen K1, 60 values):
+## 2. Cipher system and key recovery
 
-b 1-3 · c 4-6 · a 7-9 · ch 10-11 · d 13-15 · e 16-18 · f 19-20 · g 21-22 · h 23-24 · i 26-28 · j 29-30 · l 31-32 · ll 33-34 ·
-m 35-36 · n 38-39 · o 40-42 · p 43-44 · q 45 · r 47-48 · rr 49 · s 51-52 · t 53-54 · u 55-57 · v 58-59 · x 60 · y 61-63 · z 64-65.
+- **System:** Spanish 27-letter alphabetical homophonic substitution using two-digit (and single-digit) integers `1–65`, assigning 2–3 consecutive codes to each letter (`b = 1–3`, `c = 4–6`, `a = 7–9`, `ch = 10–12`, `d = 13–15`, `e = 16–18`, `f = 19–20`, `g = 21–22`, `h = 23–25`, `i = 26–28`, `j = 29–30`, `l = 31–32`, `ll = 33–34`, `m = 35–36`, `ñ = 37`, `n = 38–39`, `o = 40–42`, `p = 43–44`, `q = 45–46`, `r = 47–48`, `rr = 49–50`, `s = 51–52`, `t = 53–54`, `u = 55–57`, `v = 58–59`, `x = 60–61`, `y = 62–63`, `z = 64–65`). Note that the `a` block (`7–9`) follows `b` (`1–3`) and `c` (`4–6`), and `ñ` occupies slot `37` between `m` (`35–36`) and `n` (`38–39`).
+- **Key recovery:** Three short telegrams near the end of the file (`T15` p. 84, `T16` p. 86, `T17` p. 88) carry partial contemporary penciled interlinear letters above the numbers (plus a bottom note `treinta y tres presos` on p. 88), giving 31 direct values. Applying those to training telegrams `T01–T05` (pp. 2–4, 9–11, 28–29, 32–35) confirmed 55 codes and the regular 2–3 code alphabetical block structure (`key_v1.tsv`).
+- **Post-holdout key refinement:** When the strictly unseen holdout `T12` (pp. 65–67) was decoded after measurement, code `37` appeared once in `44 16 45 56 16 37 41 51` = *pequeños*, proving `37 = ñ` rather than the pre-holdout block guess `37 = m`. `verification/key_v1.tsv` remains untouched as frozen; `key.tsv` records the verified `37 = ñ` plus all 60 codes attested across the 19 telegrams (`12, 25, 46, 50, 61` remain inferred from their 2–3 slot blocks and do not occur in the corpus).
 
-Not in K1: 37 = ñ (seen once, in the held-out telegram, "pequeños", after the test); 12, 25, 46, 50 never seen (probably
-ch, i, q, rr by the blocks). This is not the two-figure family system of Mier y Terán in 1879 (target `mierteran1879`), nor the
-1-59 table of Servando Canales in 1878 (catalogue 11485). `key_K0_pencil.tsv`: the 33 values read from the pencil of the time;
-K1 agrees with all of them.
+## 3. Pre-registered blind holdout validation
 
-## Test (verification/)
+- **Held-out passage:** `T12` (7 July 1908, Núm. 23, PDF pp. 65–67; 166 cipher groups across 7 runs). Neither the author nor the key-building step viewed `p-065..067` at legible resolution or decoded any group of `T12` before freezing. Two independent blind AI vision passes (`blind/PASS_A3.md`, `blind/PASS_B3.md`) agreed on 166/166 groups (100.0%).
+- **Freeze:** `targets/ballesteros1908/verification/MANIFEST_v1.sha256` (`2efce208c2619355a9a8dccdb3867f6c7b0991ca289c1d28ef11c68d8795801c`), committed in `3291b30cb2868729c29ae7da1a2a7b0dde5e3a9f` and pushed to `fork/ballesteros1908` prior to measurement.
+- **Result (`verification/RESULT_v1.json`, commit `2060f4ac590`):** Spanish lexicon metric (`lex`, `min_word=4`, `min_groups=2`, `lang/lexicons/es.json.gz`), 166 groups, 100.0% coverage, score `0.7101` vs. 200 shuffled-key controls (`best = 0.1808`, `mean = 0.0622`, `sd = 0.0390`, `z = 16.61`, `0/200` at or above, `p_empirical = 0.005`, bar `0.70`, margin `0.25`) -> **VALIDATED**. Verified with `tools/holdout/check.py ballesteros1908` (`result: valid`).
 
-`PREREG-11489.md` (SHA-256 95b13921…, RFC 3161 08:16:00 GMT) fixed the held-out telegram (PDF p. 65-66; the telegram ends on
-p. 67 with three groups, counted with it), the method and the bar before any transcription. Transcription frozen 08:26:12 GMT,
-K1 frozen 08:27:02 GMT, single measurement at 08:27:12 GMT (`MESURE-11489.txt`; a first run at 08:27:07 crashed on a helper
-path before computing anything). Lexical coverage of the held-out telegram decoded with K1: **0.840**; 200 keys with the values
-of K1 shuffled among its numbers: best 0.437, mean 0.250. Criterion >= 0.85 and >= best + 0.30: **not met** (absolute bar missed
-by 0.010). Decoded afterwards, the held-out telegram reads 20 of 21 cipher words sure; the shortfall comes from two stretches the
-encipherer wrote twice ("notic-e-alomas", "línea divisori-" repeated across the page turn) and from 37 = ñ, unseen in training.
-The manifest was not posted on #1023 before the measurement (no push allowed in this session): the RFC 3161 tokens are the
-only external proof of order.
+## 4. Transcription methodology and agreement
 
-## Reading notes (every probable and unresolved word)
-
-All transcriptions are one pass by a model. Probable words, by telegram (state of 22 Dec 2026; Gaudencio, Maese, escribió, verbalmente, Pavía and the treinta y of B88 are read since the pass of 24 Dec, below):
-- Settled by a person on a review sheet (`review_sheet.tsv`, 22 Dec 2026; nine figures, no values shown): *avisó*, *visité*,
-  *listos* (B02) and *pistolas* (B09) have 51 = s, and *ataque* (B32) has 45 57 = q u. These five words are now counted sure.
-  `transcription.txt` is hashed and keeps the first readings (57, 57, 61, 57?, 43? 54?), so `texts/decryption_*.txt` do too. In
-  *avisó*, *visité* and *pistolas* the stroke above the figure may belong to the 5 before it. The 61 of *listos* was the only 61 in the
-  transcription, so the key value 61 = y now rests on nothing and is withdrawn (`key.tsv` is hashed and left as frozen).
-- B02: *movimiento* (29 = j for i).
-- B09: *promueve* (38 n for 58 v?).
-- B32: *cincuenta* (53 for 55), *sección* (32 for 39), both figures confirmed on the review sheet, so slips of the cipher; *herido* (43? for 40).
-- B34: *conocimiento* (19 for 39, figure confirmed). B44: *bandoleros* (cipher gives "indoleros").
-- B46: *Gaudencio*, *Maese* (names, not checked elsewhere), *escribió* ("eescribió"), *verbalmente* (18 doubled).
-- B54: *Pavía* (decodes cleanly, place not identified), preceded by ‹74›, a group outside the table (7 4?).
-- B68: *cincuenta*, *individuos* (‹72?› and 6 where "a i" are needed), *distrito* (28?).
-- B70: *encuéntranse* (one illegible struck group), *gente* (27? for 21). B97: *plaza* (final a omitted).
-- B88: the clear words are "Hoy salgo C." (first read as "Hay algo C", corrected on the scan, 22 Dec 2026), then "on {treinta} ‹y› tres
-  presos": groups 5 3 / 4 84 uncertain; the note at the foot of the page gives "treinta y tres pres.".
-- HOLD: *pequeños* (37 = ñ, new value).
-Spellings of the cipher kept: *hullendo*, *dirijense*, *Ascención*.
-
-
-## The pass of 24 Dec 2026 (an escalation by this project)
-
-An escalation pass by this project; the credits above (bourdeau, the pencil of the time, Brice Dudout) are unchanged.
-
-- **Strict recount.** The readings were rewritten with the cipher words in ⟦ ⟧ (aligned with `texts/decryption_*.txt`)
-  and probable words as `[?word]`, and measured with `research/reading_audit/v10_relabel.measure_text`: 273 of 298 cipher
-  words read (0.916) before this pass. The earlier 274 of 296 (0.926) left out the three words supplied for sense
-  ([y] in B28, [a] in B46 and B61) and counted the clear end of B61 ("transcribirlo a V. para su superior conocimiento",
-  written on p. 62) as cipher.
-- **B88, treinta y** (2 words): the cipher has 53 4 84 after "trein" (4 = c, 84 outside the table); the pencil of the time
-  over the groups hesitates (a struck letter over 5), and the note at the foot of the page gives "treinta y tres pres.".
-  Read from that decipherment of the time, the plain text beside the cipher.
-- **B46, Gaudencio Maese** (2 words) and **B54, Pavía** (1 word): every figure sure and every letter given by K1; they were
-  held as probable only because the names are not found elsewhere (one web search each on 24 Dec 2026: nothing). Read as
-  the key gives them; group 74 before Pavía stays unread.
-- **B46, escribió and verbalmente** (2 words): the cipher writes one e too many (18 between Maese and escribió; 18 18 in
-  verbalme-e-nte); the doubled sign is dropped and marked `{-e}`, every letter of the word is in the key, nothing is
-  supplied (the same treatment as the repeated stretches of the held-out telegram).
-- **A fourth decipherment of the time**: p. 98, the back of the B97 form, has in pencil "conduciendo treinta y dos
-  presos", which agrees with K1's decode of the end of B97 and was not used to build the key. p. 85 has a pencil
-  decipherment of the Mexico City telegram of 10 Jul on p. 83 ("no es conveniente que disponga Ud. que el primer cuadro se
-  mueva de su ..."), in another key (its gloss gives 40 = n, 31 = o, 9 = e).
-- Result: 280 of 298 (0.940). The 95% bar is not reached and not reachable in this session: 8 holes rest on doubtful
-  figures that need a blind second transcription by a person (an AI re-reading knows the expected word and would give
-  probable words only, so the figures were not re-read here), 8 on slips of the cipher or words supplied for sense, 1 on
-  group 74, 1 on value 37. Keeping the supplied words out of the reading would give 280 of 295 (0.949) and leave B32 and
-  B68 under the bar, so it would not change the class; they are kept as holes.
+- All 36 pages (19 telegrams) were transcribed independently by two blind AI vision passes (`blind/PASS_A1..A3.md` and `blind/PASS_B1..B3.md`, no key supplied). No independent human eye-check was performed; all blind reads and visual adjudications were conducted by AI vision sessions.
+- Aligned exact blind agreement between Pass A and Pass B across the full corpus: **1,841 / 1,857 groups (99.14%)**, with 12 of 19 telegrams at 100.0% exact agreement. All 16 pass differences and all apparent single-code slips were adjudicated directly against the 160–180 DPI scans (and cropped zooms where needed).
 
 ## Transcription doubts
-- 29 (B02, movimiento) - read: 29 = j for i; checked: image, decode; a 27 or 28 would give the word; not settled
-- 38 (B09, promueve) - read: 38 = n for v; checked: image, decode; 58 would give the word; not settled
-- 43? (B32, herido) - read: 43 = p for o; checked: image, decode; 40 would give the word; not settled
-- 53, 32 (B32, cincuenta, sección) - read: as written; checked: image, decode, a person's review sheet (22 Dec 2026); slips of the cipher
-- 19 (B34, conocimiento) - read: 19 = f for n; checked: image, decode, review sheet; slip of the cipher
-- 51/57, 45 57, 61 (B02 avisó, visité, listos; B09 pistolas; B32 ataque) - read: 51 = s, 45 57 = qu; checked: image, decode, review sheet (a person); settled
-- 72?, 6 (B68, cincuenta individuos) - read: 72 outside the table, 6 = c for i; checked: image, decode; not settled
-- 28? (B68, distrito) - read: 28 = i; checked: image, decode; doubtful figure; not settled
-- 27? (B70, gente) - read: 27 = i for g; checked: image, decode; 21 would give the word; not settled
-- ?? (B70, encuéntranse) - read: one struck group, illegible; checked: image, decode; not settled
-- 74? (B54, before Pavía) - read: 74, outside the table (7 4?); checked: image (24 Dec 2026, "74.43" with no clear space), decode; not settled
-- 5? 3? 4? 84? (B88) - read: as written; checked: image (24 Dec 2026), decode (o n c b r e i n t c, 84 outside the table), the pencil of the time and the note at the foot; the words come from the note
-- 37 (HOLD, pequeños) - read: 37; checked: image, decode; value seen once, not in K1
+
+Note: Both blind transcription passes and all subsequent image adjudications were performed by AI vision sessions (no independent human eye-check).
+
+- `51` vs `57` (T01 p. 2 L4, p. 3 L6, p. 4 L3; T02 p. 10 L2) - read: `51` (s); checked: image, decode, transcription; the telegraphist's horizontal top bar of `5` touches the top of `1`, mimicking `57`, whereas genuine `57` (u, e.g., T03 `uno`, T04 `ataque`) has a distinct crossed `7`; decodes cleanly to *aviso*, *visite*, *necesidad*, *pistolas*.
+- `7` vs `y` (T01 p. 2 L5; T07 p. 47 L6; T08 p. 55 L1; T11 p. 63 L5) - read: `7` (a) in T01 (*tenia*), T07 (*noticia*), T08 (*Pavía*), and T11 (*fuerza*); checked: image, decode, transcription; cursive `y` and crossed `7` look closely alike in these hands, and each resolved token carries the horizontal crossbar and/or dot of `7`.
+- `29` (T01 p. 2 L8, in *movim[i]ento*) - read: `29` (j, clerk slip for `28`=i); checked: image, decode, transcription; both blind passes read `29` clearly on ink (looped descender).
+- `17` (T01 p. 4 L1, in *sirv[a]*) - read: `17` (e, clerk slip for `7/8/9`=a); checked: image, decode, transcription; both blind passes read `17` cleanly on ink.
+- `4` vs `7` (T01 p. 4 L3, in *caso*) - read: `4` (c); checked: image, decode, transcription; corrected from initial `7` after maintainer review confirmed `4` in the ink.
+- `26` vs `36`, `61` vs `51`, `28` vs `38` (T01 p. 3 L2, L10; p. 4 L2) - read: `36` (m, *inmediatamente*), `51` (s, *listos*), `38` (n, *ordenarme*); checked: image, decode, transcription; Pass B read all three correctly on ink (Pass A was distracted by penciled checkmarks and a dark `5` loop).
+- `38` vs `58` (T02 p. 10 L11, in *promueve*) - read: `58` (v); checked: image, decode, transcription; Pass B read `58` correctly (faint flat top bar of `5` in ink).
+- `13`, `32`, `55`, `45` (T04 p. 32 L10, p. 33 L6, L7, L8) - read: `13` (d, *bandoleros*, corrected from `43`), `32` (l, clerk slip for `38/39`=n in *secció[n]*), `55` (u, *nuevo*, corrected from `53`), `45` (q, *ataque*, corrected from `43`); checked: image, decode, transcription; the three corrected digits (`13`, `55`, `45`) were verified in the ink during maintainer review, leaving only `32` in *secció[n]* as a 1908 slip.
+- `42` vs `43` (T04 p. 33 L11, in *herido*) - read: `42` (o); checked: image, decode, transcription; Pass A read `42` correctly (`2` foot crossed by pencil slash).
+- `19` (T05 p. 34 L5, in *conocimie[n]to*) - read: `19` (f, clerk slip for `39`=n); checked: image, decode, transcription; both blind passes read `19` cleanly on ink.
+- `1` vs `4` (T05 p. 34 L8, in *hombres*) - read: `1` (b); checked: image, decode, transcription; Pass A read narrow pointed `1` correctly (crossed by pencil check-slash).
+- `2 8` vs `28` (T06 p. 44 L8, in *bandoleros*) - read: `2 8` (b-a); checked: image, decode, transcription; tight spacing hid the dot between `2` and `8` in both blind passes; `2 8` yields *bandoleros*.
+- `59` vs `57` (T06 p. 44 L9, in *van*) - read: `59` (v); checked: image, decode, transcription; Pass B read closed oval `9` correctly at right margin.
+- `42` struck out and restored in pencil (T06 p. 44 L11, in *Ascención*) - read: `42` (o); checked: image, decode, transcription; ink struck `42` between `28` and `39`, and a contemporary pencil hand wrote `x 42` directly beneath in the bottom margin.
+- `18` extra and `18 18` doubled (T07 p. 46 L3 *Maese[e]*, p. 47 L9 *verbalm[ee]nte*) - read: `18` and `18 18` as written on ink; checked: image, decode, transcription; both blind passes agreed on ink (contemporary clerk marked `18 18` with small pencil `x`s below).
+- `5 7` vs `57` (T07 p. 47 L4, in *atacar*) - read: `5 7` (c-a); checked: image, decode, transcription; telegraphist omitted the separator dot between `5` and `7`, and marked small pencil `x`s underneath.
+- `7 4` vs `74` (T08 p. 54 L11; T10 p. 61 L9) - read: `7 4` (a-c) in both places (*a C. Pavía* in T08, *población* in T10); checked: image, decode, transcription; both blind passes explicitly flagged `74?` as a close no-dot pairing of crossed `7` + `4`.
+- `59` vs `57` (T08 p. 55 L1, in *Pavía*) - read: `59` (v); checked: image, decode, transcription; zoomed crop `zoom_55_start.jpg` shows a closed oval `9` matching `59` later on the same line.
+- `13` vs `18` and `53` vs `58` (T10 p. 61 L6 *armados*, L7 *traen*) - read: `13` (d, tight top loop on `3`) in *armados* and `53` (t, corrected from `58` after review confirmed `53` in the ink) in *traen*; checked: image, decode, transcription.
+- `16` vs `46`, `51` vs `31`, `11` vs `14`, `52` vs `33`, `15` vs `13` (T12 p. 65 L4 *jefe*, p. 66 L2 *avísame*, L8 *individuos*, L9 *sospechosos*) - read: `16` (e), `51` (s), `15` (d, corrected from `13`), `11` (ch), `52` (s); checked: image, decode, transcription; inspected directly on `p-065.jpg` and `p-066.jpg` after the frozen holdout measurement completed (`verification/holdout_v1.txt` remains untouched as frozen).
+- `37` (T12 p. 66 L13, in *pequeños*) - read: `37` (ñ); checked: image, decode, transcription; unambiguous `37` in both blind passes, establishing `37 = ñ` in `key.tsv`.
+- `7 26` written as `72 6` (T13 p. 68 L4, in *cincuenta individuos*) - read: `7 26` (a-i); checked: image, decode, transcription; telegraphist shifted the separator dot one digit right (`72. 6.` for `7. 26.`).
+- `5` vs `55` (T14 p. 70 L4 *noticias*, L6 *Boca Grande*) - read: `5` (c); checked: image, decode, transcription; penciled diagonal check-slash across `5` mimicked a second `5` in Pass B.
+- `53` vs `5 3` (T17 p. 88 L3, in *treinta*) - read: `53` (t); checked: image, decode, transcription; wide gap between `5` and `3` caused Pass B to split `5 3`, but bottom docket confirms *treinta y tres presos*.
 
 ## Remaining gaps
-- doubtful figures: movimiento (B02), promueve (B09), herido (B32), cincuenta, individuos, distrito (B68), gente, encuéntranse (B70), 8 holes - blocker: workable; a blind second transcription by a person at these points; an AI re-reading is not blind and gives probable words only; herido and one word of B68 would put B32 and B68 under the short-text floor
-- group 74 before Pavía (B54) - blocker: workable; a person reading the form may tell 7 4 from 74; no other occurrence
-- slips of the cipher and omissions: cincuenta, sección (B32), conocimiento (B34), bandoleros (B44), plaza (B97); words supplied for sense [y] (B28), [a] (B46, B61), 8 holes - blocker: no-key-material; the figures are on the form as read (three confirmed by a person), and the sender's drafts are not in the file
-- pequeños (HOLD, value 37); values 12, 25, 46, 50 never seen - blocker: no-key-material; every other cipher telegram of exp. 14710 uses another key, and no other 1908 Juárez cipher was found on Memórica
+
+- `a C. Pavía` (`7 4 43 8 59 28 7`, T08 pp. 54–55) - blocker: no-key-material; all seven cipher codes decode unambiguously (`a c p a v i a`), leaving only the expansion of the single-letter abbreviation `C.` (*Capitán*, *Colonia*, or *c[argo]*) to be confirmed from 2nd Military Zone personnel rosters.
+- Six remaining single-code 1908 telegraphist slips across T01, T04, T05, and T07 (`movim[i]ento`, `sirv[a]`, `secció[n]`, `conocimie[n]to`, `Maese[e]`, `verbalm[ee]nte`) - blocker: needs-physical-access; these errors are already present in the incoming Chihuahua telegraph transcripts (`exp. XI/481.4/14710`); checking Ballesteros's outgoing Ciudad Juárez originals would confirm transmission vs. encipherment error. (Five earlier slip readings — `caso`, `bandoleros`, `nuevo`, `ataque`, `traen` — were resolved to the true ink digits during review.)
+- Five unattested homophone slots (`12=ch`, `25=h`, `46=q`, `50=rr`, `61=x`) - blocker: no-key-material; inferred from the regular 2–3 code alphabetical block table (`1–65`), not attested in the 19 Ballesteros telegrams.
 
 ## Escalation
-- [x] siblings: every other cipher telegram of exp. 14710 tried against K1 on 24 Dec 2026 (Mexico City: Cosío p. 83, whose pencil gloss gives 40 = n, 31 = o, 9 = e, Mier p. 102; Palomas, Sapién p. 109; numbers above 65 in Lozano p. 21, Rivera p. 13, Cosío p. 19, Camargo p. 5); none uses K1, as the sibling folders had found. Memórica searched (descifrar, telegrama descifrar, Ballesteros 1908, Palomas 1908, clave Chihuahua) and seven neighbouring expedientes (14706, 14709, 14711, 14713, 14715, 14717, 14719) opened: no other Juárez cipher of 1908
-- [x] clear-pages: all 118 pages looked at on 24 Dec 2026; p. 98 is a fourth pencil decipherment of the time (end of B97, agrees with K1); p. 85 deciphers p. 83 (other key); the note at the foot of p. 88 gives treinta y tres
-- [x] known-keys: not the table of Mier y Terán 1879 (mierteran1879) nor of Canales 1878 (catalogue 11485), nor any key of the sibling folders of exp. 14710 (noriega1908, lozano1908, rivera1908, sapien1908, gonzalezcosio1908, camargo1908)
-- [x] print: catalogue vetting of 21 Dec 2026 (no DECODE record, nothing in unsolved.htm or GL.htm); web searches of 24 Dec 2026 for Gaudencio Maese and for Guillermo Espinosa with Pavía: nothing
-- [x] key-rebuild: by the homophone blocks 37 falls between m (35-36) and n (38-39), so a third n (telegraph spelling pequenos) or ñ; seen once, so held as a hole; 12, 25, 46, 50 never occur; the withdrawn value 61 = y rests on nothing
-- [x] retry: every probable and unread word re-examined in context on 24 Dec 2026: 7 words now read (treinta, y, Gaudencio, Maese, Pavía, escribió, verbalmente); the doubtful figures wait for a blind reader
 
-
-## Context (not checked against other sources)
-
-The telegrams follow day by day the Juárez end of the rising of June-July 1908 on the Chihuahua border: arrests in El Paso,
-the attack on the customs post at Palomas, rumours of a thousand men against Juárez, troops and prisoners moved by the
-Sierra Madre railway to and from Casas Grandes. "Sr. Creel" is presumably the governor of Chihuahua, Enrique C. Creel.
-
-## Maintainer decisions, 24 Dec 2026
-
-Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
-- Written up in the "read in part, open avenues" tier at 280 of 298 (0.940). The `{-e}` treatment of the doubled e
-  in escribió and verbalmente is accepted as marked; the names Gaudencio, Maese and Pavía count as read because
-  the key gives every letter.
-- No crop of the Memórica scans on the page ("Uso educativo no comercial").
-- Claims review of the page (24 Dec 2026) applied: the 24 Dec pass credited beside Brice Dudout's first readings
-  (page and footer), the B02 quote completed, "note of the time" (not "in pencil") for p. 88, the 8 July telegram
-  of pp. 68-69 named, "Mexico City" dropped from the archive line. Stale in the sources, left for the next edit:
-  "The other sixteen telegrams have no decipherment" (Prior art; p. 98 now has one) and "y 61-63" in the key list.
+- [x] siblings — checked sibling telegrams in `AHSEDENA exp. XI/481.4/14710` (catalogue `#11488`, `#11490`–`#11494`); sample pages (`p. 5, 12, 19, 109`) use different numerical keys and are outside this target.
+- [x] clear-pages — checked all 36 Ballesteros pages in `exp. XI/481.4/14710`; three short pages (`p. 84, 86, 88`) carry contemporary penciled interlinear glosses used as key witnesses, while the remaining 16 telegrams are bare.
+- [x] other-volumes — checked Memórica México catalogue entries `#11488`–`#11494` and the Cyphersolver repository (`targets/` and open PRs); no prior reading or target exists for `#11489`.
+- [x] printed-editions — searched web literature on the June–July 1908 Palomas PLM uprising (Guerrero, Noriega, Casas Grandes, Creel); historical accounts confirm the events, dates, and actors, and no printed reading of Ballesteros's cipher telegrams was found.
+- [x] key-volumes — no separate key table survives in `exp. XI/481.4/14710`; 60 of 65 table entries are directly attested across the 19 telegrams.
+- [x] known-keys — the tables of Mier y Terán 1879 (`mierteran1879`), of Canales 1878 (catalogue `#11485`) and of the sibling folders of `exp. 14710` do not fit (checked on 24 December 2026 for the edition in `contributor_dudout/`).
+- [x] print — see printed-editions above; the catalogue vetting of 21 December 2026 found no DECODE record and nothing in Tomokiyo or in Lasry's list.
+- [x] key-rebuild — `37 = ñ` settled after the held-out test; the values of 12, 25, 46, 50 and 61 are inferred from the blocks and never occur.
+- [x] retry — every apparent slip looked at again on the scan during the review of `#3084`; `caso`, `bandoleros`, `nuevo`, `ataque` and `traen` were settled, six slips stay.

@@ -1,6 +1,6 @@
 # kopp1921no631: Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 13 July 1921: SWET Radiogram Nr 631 (continuing Nr 630) on Stanisław Grabski's views toward Skirmunt, Czechoslovakia, and Lithuania and Piłsudski's dismissal of the Little Entente (CAW-WBH I.301.8.660/3 pp. 48-49, catalogue 9021)
 
-Status: read in part (strict cipher-word share `72 / 100 = 72.00%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 27-column SWET Order `031`; `413 / 435 = 94.9%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `73 / 100 = 73.00%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 27-column SWET Order `031`; `414 / 435 = 95.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -14,7 +14,7 @@ Relayed by Viktor Kopp (repeat transmission of SWET Radiogram Nr 631 on 13 July 
 
 ### Deciphered Text (`reading.md`)
 
-> П[р]о[д]. номера шесть три но[ль]. Грабскии заявил [з]пт что хотя сеимова[я] [ко]мисси[я] [ин]одел не в[по]лне [ра]зделяет мнение Ски[р]мунта по всем вопросам [з]пт но одна[ко] она не буде[т] препятствовать Польпра про[во]дить его программу. Лично Грабскии предпочитает ограничиться соглашением с Чехословакиеи зпт с[ч]итая зпт что [в]виду [я]вно антипольского направления ковенскои политики соглашение с Литво[и] сеичас немыслимо зпт [те]м более зпт что ету политику Литвы поддерживают [Г]ермания зпт Со[в]россия зпт евреи и даже Англия. Пилсудскии заявил зпт что договором с Румыниеи Польша в [до]статочнои степени обезпечила свои во[ст]очн[ы]е границ[ы] зпт а поетому Ма[ла]я Ан[т]анта явл[я]ется для [П]ольши сове[р]шенно безразличнои еи комбин[ац]иеи. [П]род. следует
+> П[р]о[д]. номера шесть три но[ль]. Грабскии заявил [з]пт что хотя сеимова[я] [ко]мисси[я] [ин]одел не в[по]лне [ра]зделяет мнение Ски[р]мунта по всем вопросам [з]пт но одна[ко] она не буде[т] препятствовать Польпра про[во]дить его программу. Лично Грабскии предпочитает ограничиться соглашением с Чехословакиеи зпт с[ч]итая зпт что [в]виду [я]вно антипольского направления ковенскои политики соглашение с Литво[и] сеичас немыслимо зпт [те]м более зпт что ету политику Литвы поддерживают [Г]ермания зпт Со[в]россия зпт евреи и даже Англия. Пилсудскии заявил зпт что договором с Румыниеи Польша в [до]статочнои степени обезпечила свои во[ст]очн[ы]е границ[ы] зпт а поетому Ма[ла]я Ан[т]анта явл[я]ется для [П]ольши совершенно безразличнои еи комбин[ац]иеи. [П]род. следует
 
 ### English Translation (`translation.md`)
 
@@ -30,11 +30,12 @@ Relayed by Viktor Kopp (repeat transmission of SWET Radiogram Nr 631 on 13 July 
 
 ## Transcription doubts
 
+- Scan-verification pass (25 Dec 2026, 220 DPI crop of p. 48): corrected `12476→12470` (clearly `0` on the typescript), resolving `сове[р]шенно` → `совершенно` (73/100 exact words = 73.0%, 414/435 exact pairs = 95.2%) — read: verified against 220 DPI scan; checked: image, decode.
 - First counter `00025` stands at raw index `23` (`2` groups dropped at start of Block 1, modeled by `insert_masked_group_before_raw_indices: [1, 1]`), while Blocks 4 and 5 each contain 1 duplicated reception group (`drop_duplicate_group_indices: [98, 105]`), restoring exact payload length `890` (`445` pairs, 27-column Order `031`, `fill=0`) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 
-- 28 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 48-49 with no parallel NARA M316 or Moscow outgoing copy staged
+- 27 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 48-49 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

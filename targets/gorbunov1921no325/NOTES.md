@@ -1,6 +1,6 @@
 # gorbunov1921no325: Nikolai Gorbunov to Viktor Kopp and Stefan Brodowski, Moscow to Berlin, 10 July 1921: SWET Radiogram Nr 325 on recalling Prof. Petrovsky's dismissed Berlin staff and GBP 10,000 Narkomvneshtorg payment to Joseph Schultz (CAW-WBH I.301.8.660/2 pp. 139-140, catalogue 11258)
 
-Status: read in part (strict cipher-word share `50 / 71 = 70.42%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and newly recovered `28`-column SWET Order `012` permutation `[5, 23, 0, 15, 2, 4, 7, 8, 19, 21, 13, 9, 22, 6, 25, 3, 27, 12, 14, 26, 11, 1, 10, 17, 20, 18, 16, 24]` (broken from ciphertext alone); `292 / 321 = 91.0%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `50 / 71 = 70.42%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and newly recovered `28`-column SWET Order `012` permutation `[5, 23, 0, 15, 2, 4, 7, 8, 19, 21, 13, 9, 22, 6, 25, 3, 27, 12, 14, 26, 11, 1, 10, 17, 20, 18, 16, 24]` (broken from ciphertext alone); `292 / 321 = 91.0%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

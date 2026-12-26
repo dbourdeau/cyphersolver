@@ -903,3 +903,23 @@ New from this work: **1887 = if**. At the foot of image 00193 the writers cancel
 - 00157: 1662 in an[na]n, 1243 in repe[te]rade, 1209 in [we]ta - blocker: open-codes; values from context only.
 - 00193: 1307, 1530 in [Ul]fe[ld] and 1045 [Bonneval] (L02, L08) - blocker: open-codes; values from context only.
 - 00193: 1136 in [sy]sselsatt (L11) - blocker: open-codes; value from context only (also in V. Kvant's table, context only).
+
+## Added 25 December 2026: 4 more bare images (agp1p7)
+
+Transcribed, read and translated by agp1p7 with AI agents, with the key of this folder (images 45, 47 and 54 with a few more values from glossed pages; their key files stand in their addenda). Each PR came as a folder of its own; they are filed here because the code is the same. A word counts as read only if the key gives all of it and it is a word. The headline count of this folder does not include them.
+
+| Image | Date (as given) | Cipher words read | State | Folder | PR |
+|---|---|---|---|---|---|
+| R0003636_00045 | 1741-07-31 | 153 of 167 (91.6%) | read in part | `addendum_2026-12-25_R0003636_00045-00047/` | #3746 |
+| R0003636_00047 | 1741-07-31 | 58 of 63 (92.1%) | read in part | `addendum_2026-12-25_R0003636_00045-00047/` | #3746 |
+| R0003635_00158 | early 1741 | 82 of 90 (91.1%) | read in part | `addendum_2026-12-25_R0003635_00158/` | #3809 |
+| R0003628_00054 | 1740-02-09 | 94 of 101 (93.1%) | read in part | `addendum_2026-12-25_R0003628_00054/` | #3812 |
+
+The signs were not compared with the scans in the review: the Riksarkivet image server answered 503. The transcription doubts are in the NOTES of each addendum.
+
+### Remaining gaps on the images added on 25 December
+
+- R0003636_00045: 14 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003636_00045-00047/NOTES.md`.
+- R0003636_00047: 5 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003636_00045-00047/NOTES.md`.
+- R0003635_00158: 8 word(s) with an open code or not read as the key gives them - blocker: open-codes; The four words with an open code (com[..]nication, [..]s, al[..]sammans, [..]rån), sk[inn]waror, effend[i], ho[no]m, and befred (for befreda). Words split over two lines are counted once. See `addendum_2026-12-25_R0003635_00158/NOTES.md`.
+- R0003628_00054: 7 word(s) with an open code or not read as the key gives them - blocker: open-codes; Counted on the key alone; a clerk's decipherment of the same text stands on the duplicate copy, image 51. See `addendum_2026-12-25_R0003628_00054/NOTES.md`.

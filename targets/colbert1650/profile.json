@@ -217,9 +217,9 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "cvg/0809sept/words.tsv and cvg/12sept/words.tsv, strict column (strict_no53), reproduced here: 181 of 204 cipher words (99/113 and 82/91); the six September-only values counted as key under the two-word rule (NOTES); without them 86/113 and 60/91",
+  "fraction_read_source": "cvg/0809sept/words.tsv and cvg/12sept/words.tsv, strict column (strict_no53), reproduced here: 184 of 204 cipher words (102/113 and 82/91; updated after blind single-sign check resolving 97.06 entreprand, 97.18 l'advis and 100.07 banque); the six September-only values counted as key under the two-word rule (NOTES); without them 88/113 and 60/91",
   "fraction_read_unit": "words",
-  "fraction_read": 0.887,
+  "fraction_read": 0.902,
   "verification": [
    "key confirms",
    "independent verification"
@@ -259,7 +259,7 @@
     "detail": "The November glosses give 96 = ra, so re would be a correction; no September key material online."
    },
    {
-    "item": "53 = fi in deffioit, vl = u in l'advis, unhooked 11 in l'artillerie",
+    "item": "53 = fi in deffioit, unhooked 11 in l'artillerie",
     "blocker": "too-short",
     "detail": "Each value rests on one word; the unhooked 11 spells larttillerie with ti and lartillerie with i, and its November attestation is rejected in key_review.csv (language-model ranking, 11 Dec 2026, is not evidence)."
    },
@@ -269,7 +269,7 @@
     "detail": "The signs run into the gutter of the bound volume and are not on the scan."
    },
    {
-    "item": "tanque for [?banque], ce for se, hui[c]t (a clear 9), coup (a dotless c with no value)",
+    "item": "ce for se, hui[c]t (a clear 9), coup (a dotless c with no value)",
     "blocker": "no-key-material",
     "detail": "The signs are clear and spell another word or have no value on the table: the writer's slips, kept as holes; hui[c]t and coup checked on the Gallica images 10 Dec 2026."
    },
@@ -295,9 +295,9 @@
     "translation": "cvg/0809sept/translation_en.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.876,
+    "read_share": 0.9027,
     "cipher_words": 113,
-    "holes": 14,
+    "holes": 11,
     "summary": "A relation from the camp in the faubourg Saint-Seurin during the royal siege of Bordeaux in the Fronde: Mazarin has driven Marshal de La Meilleraye, Grand Master of the Artillery, into a horrible chagrin by encroaching on his office, ordering powder and cannon in his presence and, the marshal is told, sending Palluau and du Plessis-[?Bellière] to watch him; Mazarin haggles over the army's money and pays his gratifications in coin at a profit. Words in brackets are holes of the reading.",
     "reading_review": {
      "grade": "A",

@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "target": "palba1920",
+ "title": "Lwów reception 1637 of 23 December 1920, RAK and 1 RV, operational report of the 60th Division, keyword ПАЛЬБА from the header (CAW-WBH, catalogue 9604)",
+ "documents": [
+  {
+   "id": "9604",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 2, PDF pp. 60-61 (typed copy)",
+   "date": "22 December 1920 (report to 18 hours); received 23 December 1920, 09:17",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "RAK to 1 RV",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 121,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CAW-WBH public scans (wbh-wyszukiwarka.wp.mil.pl; Internet Archive copies of wbh.wp.mil.pl)",
+    "image_quality": "fair",
+    "notes": "Transcribed by the contributor's Claude agent (issue #3615)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Russian letters as pairs 01-29 from a keyword table (Polish bureau's rule: columns numbered alternately from the left downwards and from the right upwards), three pairs to a group, then two six-figure additives added in turn.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-24",
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading on the sheets and none found in the catalogue, issues or web searches (contributor) or in the repository and the HCPortal AI register (review, 24 Dec 2026)."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "key from archive"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "None: the contributor states that no person has checked the reading.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Contributor's agent copied 121 group positions from the scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Additives and the table rule taken from the Polish bureau's sheets.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "what": "Every keyword of a Russian word list (505,930) tried with the table rule, scored with a 4-gram model.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "Keyword control: every Russian word form of 4-12 letters in the repository's Russian texts (26,834 forms) tried as keyword with the same additives and table rule, scored with a 4-gram model built from the same texts. The claimed keyword ranks 1st (-11.106); mean -14.409, sd 0.233; runner-up павлу -12.191. Shuffled pairs: best keyword about -13.5.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Review re-implemented the table rule and the additives from the issue text and reproduced the contributor's decryption exactly; the rule also gives the bureau's Kursk table.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Keyword palxba written in clear in the header; additives 245013/310542 from the bureau's Kursk sheets; tested against a lexicon search, where ПАЛЬБА ranks first.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Keyword, transcription and reading (issue #3615, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3615"
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Additives and the keyword-table rule from the bureau's sheets (CAW-WBH I.301.8.631/1 p. 80; the Kursk sheets)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "date": "2026-12",
+    "note": "Catalogued the message (catalogue survey of CAW-WBH I.301.8)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "9604"
+    ],
+    "label": "catalogue 9604",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "state": "read in part",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 76,
+    "holes": 56,
+    "read_share": 0.263158,
+    "summary": "Operational report of the staff of the 60th Division to 18 hours on 22 December: positions of the 180th Brigade's regiments, no news from the 179th Brigade, signed Pomazkin.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #3615 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "The frame reads as Russian (штадива шесть ноль, расположение полков, бригада следующее, отсутствием связи, не поступало, остальном без изменении, помазкин), but the copy is badly garbled: 20 of 76 words come out letter for letter."
+    },
+    "note": "Counted on reading.md: a word with any bracketed letter, a lost group or a garbled stretch is a hole; тчк and тире count as words; clear words are left out."
+   }
+  ],
+  "key_file": "key.json",
+  "gaps": [
+   {
+    "item": "Garbled and lost groups",
+    "blocker": "workable",
+    "detail": "Other receptions of the same message in I.301.8.664/665 not yet collated; corrected figures count as holes because the keyword is rebuilt here."
+   }
+  ],
+  "fraction_read": 0.263158,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "20 of 76 cipher words in reading.md read as the figures stand (review count, 24 Dec 2026; garbled stretches in brackets count as one hole each; тчк counts as a word)."
+ }
+}

@@ -1,6 +1,6 @@
 # chicherin1921no335: Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 14 July 1921: Urgent SWET Radiogram Nr 335 (internal Nr 4295) on German consortium proposals for Petrograd plants, Motovilikha, Tsaritsyn, Putilov, and Obukhov works (CAW-WBH I.301.8.660/3 pp. 5-6, catalogue 9033)
 
-Status: in progress (24 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `43 / 64 = 67.19%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `098`; `301 / 328 = 91.8%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `48 / 63 = 76.19%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `098`; `307 / 328 = 93.6%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -14,7 +14,7 @@ Sent by Georgy Chicherin in Moscow (`Sehr dringend`, 14 July 1921, NKID Nr 4295,
 
 ### Deciphered Text (`reading.md`)
 
-> Прод. Четвертое. [То]чно опре[де]лить что именно хотят производить [в] Пе[т]рогра[де] поддерживать ли и р[а]звивать существующие производства [и]ли буд[у]т ставить. [П]ятое. [Вы]я[с]нить в какои [ф]орме [п]редполагается участ[и]е консорц[и]ума в [во]зобновлении [во]еннои промышленности [или] [в] форме дооборудования и усиле[ни]я Мотовилихи и оборудования Царицинского завода или в фо[р]ме содеиствия переносу существующего оборудования петроградских заводов Путиловского и Обуховского на вы[ш]еуказанные заводы с пополнением пос[л]едних не[д]остающ[и]м оборудованием. [П]род [сле]дует
+> Прод. Четвертое. Точно определить что именно хотят производить в Петрограде поддерживать ли и р[а]звивать существующие производства [и]ли буд[у]т ставить. [П]ятое. [Вы]я[с]нить в какои [ф]орме [п]редполагается участ[и]е консорц[и]ума в [во]зобновлении [во]еннои промышленности в форме дооборудования и усиле[ни]я Мотовилихи и оборудования Царицинского завода или в фо[р]ме содеиствия переносу существующего оборудования петроградских заводов Путиловского и Обуховского на вы[ш]еуказанные заводы с пополнением пос[л]едних не[д]остающ[и]м оборудованием. [П]род [сле]дует
 
 ### English Translation (`translation.md`)
 
@@ -30,12 +30,13 @@ Sent by Georgy Chicherin in Moscow (`Sehr dringend`, 14 July 1921, NKID Nr 4295,
 
 ## Transcription doubts
 
+- Scan-verification pass (25 Dec 2026, 220 DPI crops of pp. 5–6): corrected 6 handwritten `7`/`2` and `1`/`7` slips on p. 6 (`91701→91101`, `902220→902270` with `key.json` `replace_raw_groups["90"]="90270"`, `21271→71271`, `28775→78775`, `39279→39779`, `61287→61787`); pair `61` between `промышленности` and `в форме` is an unmapped code in frozen `key.tsv` (likely punctuation/divider) — read: verified against 220 DPI scan; checked: image, decode.
 - Recovers previously unknown 22-column SWET Order `098` (`[8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]`), confirmed by dual SWET indicators (`early = 8369805008`, `late = 5870821000`, length `658` = `329` pairs, `fill=2`) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
-- All five 25-group blocks (`25, 51, 77, 103, 129`) are intact; raw group 90 (`902220`, 6 digits with clerk-stuttered `2`) is preserved verbatim in `transcription.txt` and normalized via `replace_raw_groups` in `key.json` — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
+- All five 25-group blocks (`25, 51, 77, 103, 129`) are intact; raw group 90 (`902270`, 6 digits with clerk-stuttered `2`, normalized to `90270`) is preserved verbatim in `transcription.txt` and normalized via `replace_raw_groups` in `key.json` — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 
-- 21 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 5-6 with no parallel NARA M316 or Moscow outgoing copy staged
+- 15 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 5-6 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 
@@ -59,3 +60,7 @@ On p. 6 the writer's 7 has a bar and can be taken for a 2. Three groups look lik
 - `39279` looks like `39779` (*в*).
 
 The other groups with a 2 or a 7 have to be compared too.
+
+### Scan-check resolution (25 Dec 2026)
+
+All 142 groups on CAW-WBH I.301.8.660/3 pp. 5–6 were re-verified at 220 DPI on 25 Dec 2026, confirming all 3 maintainer-flagged `7`/`2` groups on p. 6 plus 3 additional `7`/`1`/`2` misreadings (`91701→91101`, `902220→902270` normalized in `key.json` as `90270`, `21271→71271`, `28775→78775`, `39279→39779`, `61287→61787`), raising exact words from 43/64 (67.2%) to 48/63 (76.2%; removing the spurious `[или]` formerly spanning unmapped pair `61` plus `42→47=в`) and exact scored pairs from 301/328 (91.8%) to 307/328 (93.6%) with 0.0% unmarked differences.

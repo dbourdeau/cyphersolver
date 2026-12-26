@@ -7,6 +7,8 @@ The [public copies](https://www.mnhs.org/copyright) are linked for research. The
 |---|---|---|
 | MNHS 5129 | [5129.pdf](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00698/pdf/5129.pdf) | a504eb03741ed4a9f4b493df59963df2033a050b941269eed14be4d6fa0aa926 |
 | MNHS 5134 | [5134.pdf](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00698/pdf/5134.pdf) | b485f641e1ab992696b4136076a0a7dd5933710eb5878ed698f96c0f25230de1 |
+| MNHS 5160 | [5160.pdf](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00698/pdf/5160.pdf) | e35af7f1943e53e509c39eea9a4c9cf3d0147559ba23dfdbedd55a33f901f846 |
+| MNHS 5221 | [5221.pdf](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00698/pdf/5221.pdf) | 20b47024fc1a316f2d4da12e7fb345d97feb230bdb7e43ffde07182e2aead0de |
 | MNHS 5187 | [5187.pdf](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00698/pdf/5187.pdf) | d66f46aaf578aa81c1f8f937dbab7f2dd2b6d224ab7d387dcca21e1e846d0a7e |
 | MNHS 5264 | [5264.pdf](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00698/pdf/5264.pdf) | c0013ab8416cc254b2dbb146d368abfea6179e2695274d022fe0c59cece42e09 |
 | MNHS 5265 | [5265.pdf](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00698/pdf/5265.pdf) | 847f5d073f5ec668f2620bf21bd62e0262d6ac742a8ea5e929ec1ba601e60629 |

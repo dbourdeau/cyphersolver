@@ -33,7 +33,7 @@ assert KEY["83"] == "бе" and FROZEN["83"] == "?"
 KEY95 = {**KEY, "83": "?"}
 assert all(v == "?" or v == KEY[k] for k, v in FROZEN.items())
 assert not any(r["extended"] != "?" and r["extended"] == r["SWET_RU"] for r in table("key.tsv"))
-assert len(SCAN) == 23 and set(RESERVE) == {k for k, w in WIRES.items() if w["split"] == "reserve"}
+assert len(SCAN) == 25 and set(RESERVE) == {k for k, w in WIRES.items() if w["split"] == "reserve"}
 
 
 def fields(doc, witness=False, collated=True):
@@ -173,7 +173,7 @@ def decrypt(write=False):
             for i, ((a, _, _), (b, x, y)) in enumerate(zip(tape, second, strict=True), 1):
                 variants.append(f"{i}\t{a}\t{KEY.get(a, '?')}\t{b}\t{KEY.get(b, '?')}\t{x}\t{y}")
             same = sum(a == b and a.isdigit() for (a, _, _), (b, _, _) in zip(tape, second))
-            assert same == {"ARAP177": 140, "N224d": 145}[k]
+            assert same == {"ARAP177": 141, "N224d": 149}[k]
             project(prefix+"collation.tsv", "\n".join(variants)+"\n", write)
             project(prefix+"witness-literal.txt", literal(second)+"\n", write)
         print(k, len(tape), "pairs,", len(changed), "scan readings,", literal(tape).count("?"), "open")

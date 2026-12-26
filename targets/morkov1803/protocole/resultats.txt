@@ -1,0 +1,23 @@
+rows 75 groups 621 tail 81 Tat 224
+T1 whole row pairs 165 obs 0.0381 mean 0.0359 max 0.0479 p 0.2444
+T1 whole row+-1 pairs 165 obs 0.1118 mean 0.1077 max 0.1336 p 0.2619
+T1 last3 row pairs 564 obs 0.0361 mean 0.0360 max 0.0423 p 0.4508
+T1 last3 row+-1 pairs 564 obs 0.1097 mean 0.1076 max 0.1212 p 0.2804
+T1 last2 row pairs 2634 obs 0.0364 mean 0.0360 max 0.0397 p 0.3268
+T1 last2 row+-1 pairs 2634 obs 0.1072 mean 0.1077 max 0.1146 p 0.5967
+T1 first3 row pairs 433 obs 0.0363 mean 0.0360 max 0.0430 p 0.4338
+T1 first3 row+-1 pairs 433 obs 0.1042 mean 0.1076 max 0.1257 p 0.7826
+T1 first2 row pairs 2629 obs 0.0352 mean 0.0360 max 0.0393 p 0.8206
+T1 first2 row+-1 pairs 2629 obs 0.1075 mean 0.1077 max 0.1139 p 0.5337
+artificial units 703 types 293 target pairs 165
+POWER nulls 0 p<.05: 1.000 p<.01: 1.000 mean pairs 165.1
+POWER nulls 0.5 p<.05: 1.000 p<.01: 1.000 mean pairs 166.8
+T2 held rows 29 with key 22 obs 0.0039 mean -0.0060 max 0.0205 shuffles>=obs 23/200
+T2 artificial: pass share 1.00
+T3 Morkov body obs 77 mean 75.37 max 105 p 0.4383
+T3 Tatishchev (exploratory) obs 29 mean 26.33 max 47 p 0.3158
+T3 tail (exploratory) obs 9 mean 8.71 max 16 p 0.5297
+T4 Morkov body distinct 495 doubles 0.271 (0.271) zeros 0.072 (0.100) first figure [('1', 44), ('2', 79), ('3', 38), ('4', 77), ('5', 83), ('6', 45), ('7', 47), ('8', 25), ('9', 57)]
+T4 tail distinct 80 doubles 0.388 (0.271) zeros 0.042 (0.100) first figure [('1', 10), ('2', 7), ('3', 8), ('4', 10), ('5', 11), ('6', 9), ('7', 4), ('8', 7), ('9', 14)]
+T4 Tatishchev distinct 202 doubles 0.272 (0.271) zeros 0.120 (0.100) first figure [('1', 39), ('2', 36), ('3', 23), ('4', 25), ('5', 18), ('6', 12), ('7', 15), ('8', 23), ('9', 11)]
+exploratory step groups body ['2345'] tail ['8765', '1357', '2468', '3579', '9876', '6543'] expected share 0.0023333333333333335

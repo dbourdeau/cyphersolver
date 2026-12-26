@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "target": "brodowski1921no569",
+  "title": "Stefan Brodowski (and Boris Stomonyakov) to Andrei Lezhava and Vyacheslav Molotov, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 569 on Reval trade shipments and inability to leave Berlin upon Lutovinov's departure (CAW-WBH I.301.8.660/3 pp. 88-89, catalogue 9059)",
+  "documents": [
+    {
+      "id": "caw-660-3-p88-89-cat9059",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 88-89",
+      "date": "1921-06-24",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 88-89 in I_301_8_660_3.pdf."
+      },
+      "length": {
+        "tokens": 110,
+        "distinct": 110,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=88",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 88-89, preserving all 110 groups verbatim including opener 6428 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 28-column SWET Order 048 permutation [2, 4, 12, 27, 3, 18, 7, 9, 22, 24, 11, 26, 1, 16, 21, 10, 19, 25, 17, 20, 6, 0, 8, 15, 23, 13, 14, 5] over 504 payload digits (252 pairs), framed with opener 6428, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 1 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 28-column SWET Order 048 permutation [2, 4, 12, 27, 3, 18, 7, 9, 22, 24, 11, 26, 1, 16, 21, 10, 19, 25, 17, 20, 6, 0, 8, 15, 23, 13, 14, 5]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 110 groups from I_301_8_660_3.pdf pp. 88-89, aligned 25-group counters and dual SWET decimal indicators, applied 28-column SWET Order 048 permutation [2, 4, 12, 27, 3, 18, 7, 9, 22, 24, 11, 26, 1, 16, 21, 10, 19, 25, 17, 20, 6, 0, 8, 15, 23, 13, 14, 5] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 110 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 88-89.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 048 (width 28) and 504 payload digits (252 pairs, terminal zero fill = 1).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 504 payload digits via 28-column SWET Order 048 permutation [2, 4, 12, 27, 3, 18, 7, 9, 22, 24, 11, 26, 1, 16, 21, 10, 19, 25, 17, 20, 6, 0, 8, 15, 23, 13, 14, 5] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 47/63 exact words (74.60%) and 232/251 exact scored pairs (92.4%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation/redeal (z = 7.11, 0/5000 exceedances), 28-column transposition permutation (z = 10.03, 0/5000 exceedances), and 504-digit stream permutation (z = 10.03, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_3.pdf pp. 88-89): Five visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Kowalski's pencil sheet: grp[18] 44887 -> 44888 (closed lower loop 8; restores телеграфировали), grp[56] 34834 -> 34854 (flat top-bar 5; restores телеграфировали), grp[65] 01530 -> 01550 (matching double 5; restores мне выехать), grp[82] 16580 -> 16570 (barred 7; Кр[оли]ка remains marked), and grp[106] 43483 -> 43485 (flat top-bar 5; restores адресата). All remaining 13 marked words were checked at 220 DPI and confirmed as ink/pencil reception slips on this single-witness sheet (blocker set to illegible).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 28-column SWET Order 048 permutation [2, 4, 12, 27, 3, 18, 7, 9, 22, 24, 11, 26, 1, 16, 21, 10, 19, 25, 17, 20, 6, 0, 8, 15, 23, 13, 14, 5]; 50 of 63 cipher words are exact (79.37%, 236/251 scored pairs exact = 94.0%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (50/63 exact words = 79.4%, 236/251 exact pairs = 94.0%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification plus SWET Order 048 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 88-89"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9059"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 110 groups from I_301_8_660_3.pdf pp. 88-89, aligned SWET counters and dual indicators, applied 28-column SWET Order 048 permutation [2, 4, 12, 27, 3, 18, 7, 9, 22, 24, 11, 26, 1, 16, 21, 10, 19, 25, 17, 20, 6, 0, 8, 15, 23, 13, 14, 5] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page; some groups were corrected on 24-25 December 2026 after the maintainers compared the transcription with the one on that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "13 bracketed word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 88-89 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.7937,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 50 of 63 cipher words exact (79.37%), 13 marked, 0 unread, 0 unmarked (236/251 scored pairs exact = 94.0%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p88-89-cat9059",
+        "label": "Stefan Brodowski (and Boris Stomonyakov) to Andrei Lezhava and Vyacheslav Molotov, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 569 on Reval trade shipments and inability to leave Berlin upon Lutovinov's departure (CAW-WBH I.301.8.660/3 pp. 88-89, catalogue 9059)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3143 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Connected text on Krolik's journey to Reval. 50 of 63 words exact, the rest repaired in brackets."
+        },
+        "read_share": 0.793651,
+        "cipher_words": 63,
+        "holes": 13,
+        "summary": "Two-part Berlin-to-Moscow SWET radiogram Nr 569 of 24 June 1921: (1) Trade Representative Boris Stomonyakov (internal Nr 168-a) reports to Foreign Trade Commissar Andrei Lezhava on sending Comrade Krolik to Tallinn (Reval) to verify cargo arrivals and forward contract/invoice copies; and (2) Mission Secretary Stefan Brodowski replies to RCP(b) Central Committee Secretary Vyacheslav Molotov (No. 3328) that the addressee's name was garbled and that he cannot leave Berlin because Yuri Lutovinov is departing."
+      }
+    ]
+  }
+}

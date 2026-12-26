@@ -1,5 +1,5 @@
 """Adapter for docs/_replay.py: key.tsv applied to the transcription files, against the reading files.
-In the readings of 4° Ms. chem. 31 the cipher words are in capitals (three letters or more); only those are compared.
+In the readings of 4° Ms. chem. 31 and 96 the cipher words are in capitals (three letters or more); only those are compared.
 Of the cover, the line with the label. The writer has two u signs for the w of wurtz (f. 45v); the reading sets w, as its header says.
 """
 import re

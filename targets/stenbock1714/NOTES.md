@@ -1,8 +1,8 @@
 # Magnus Stenbock (prisoner in Copenhagen) to Princess Ulrika Eleonora, 1714: a Swedish chancery nomenclator with period interlinear decipherment (Riksarkivet K 255, A0073659)
 
 Status: in progress (key rebuilt from the period interlinear decipherment by the contributor and replayed here; the key
-is the code of Stenbock's petition to Charles XII of [1 May] 1714 in `targets/stenbock1713`; no word count yet, because
-the period decipherment is not aligned with the groups)
+is the code of Stenbock's petition to Charles XII of [1 May] 1714 in `targets/stenbock1713`; aligned word by word with the
+period decipherment on 24 Dec 2026: 3,270 of 5,316 cipher words, 61.5%, so decoded, not read)
 
 Stockholm, Riksarkivet, Kungliga arkiv, *Skrivelser till Ulrika Eleonora d.y. i kvart*, SE/RA/710003/02/007/d/2/K 255
 (IIIF `https://lbiiif.riksarkivet.se/arkis!A0073659/manifest`, 313 images), images 168-209: letters of Field Marshal
@@ -60,6 +60,48 @@ folder was made on 11 Dec 2026 from an own replay of his files.
   (rows 1-7) agree with corpus D; the signature "Magnus Sten[bock]" and "17. aprilis 1714" stand at the foot of the left
   page; the decipherment over the groups is in a separate small hand.
 
+## Word count against the period decipherment (24 Dec 2026, `gloss_count/`)
+
+The text is already known: a period hand deciphered it between the lines in 1714. This count asks how much of it the
+key and Kvant's transcription give today. Rule, held-out test and one deviation: `gloss_count/PROTOCOL.md`.
+
+- **Method.** Each group takes a stretch of the period text, in order. A word is read when its groups, each with a value
+  supported by a sibling key or by words on two other pages of K 255, spell the period word (A), or spell another known word
+  (K). One letter off, or a value without support, is probable and counts as a hole. Clear words are left out.
+- **Held-out test, once.** Pages 178 left and 192 right, key built without them: 133 of 211 words (63.0%), against at most
+  13.3% for 200 shuffled keys (mean 6.2%). The hashes are local, not posted before the measure.
+- **Swedish letters, 12,580 groups, 5,316 period words:** 2,877 A + 393 K = **3,270 read (61.5%)**, 479 probable (9.0%),
+  1,567 holes (29.5%). 568 groups fall outside any period word; at 2.3 groups a word that is about 245 more words, and the
+  share would be near 59% (estimate). Page sides run from 33% (172 left) to 81% (193 left).
+- **Deviation.** The frozen version gave 3,087 (58.1%); its alignment had run out of its band on five page sides. Only the
+  band was widened, after that result was seen. Frozen files: `gloss_count/frozen/`, hashes in `FREEZE.sha256`.
+- **Groups with a value:** 11,986 of 12,580 (95.3%). The key is nearly complete; the holes come mostly from elsewhere.
+- **The transcription of the period hand is the weak side.** The README also counts a word that the plain text beside the
+  cipher gives. Taking every period word without a `?` would add 1,514 words and give 90.0%. That figure is not
+  claimed: words without a `?` are wrong in places. The clearest case is 39.63 or 73.97, *ey* ("not"): in 24 of 28 places the
+  transcription has *nu* ("now"), 17 of them without a `?`, which turns the sense round.
+- **Earlier figure.** The 5,904 words of the 11 Dec replay include the clear words and leave out image 168 (its rows carry no
+  side letter), so the two totals do not compare.
+- **Not done.** No image was opened (the Riksarkivet viewer is closed to AI agents). No sentences were built and nothing was
+  translated. The French enclosures (178 right - 180, 207 right - 209) are not counted.
+
+Files: `words.tsv` (every word, its groups, the key's text, the grade), `key_count.tsv` (value, source, pages),
+`decryption.txt` (unedited output of the key).
+
+## K1710 syllable-grid hybrid key (`key_k1710_hybrid.tsv`) and held-out replay (17–25 Dec 2026)
+
+Split out from PR #2619 on top of main (`#3684`, `gloss_count/` preserved unchanged).
+
+- **Syllable-block integration (`key_k1710_hybrid.tsv`, 516 entries, zero fitting on held-out `178V` or `192H`):** Replaces the EM single-letter truncations in `31-304` (e.g. `101 b -> bi`, `121 g -> gi`, `142 l -> lu`, `150 n -> ni`, `168-172 s -> sa/se/si/so/su`, `175 t -> ti`, `274 h -> lig`) with `targets/stade1710/key.tsv` (`K1710`), preserves attested Stenbock/Bender letters where K1710 carries `?51/?56/?58`, keeps `572 = god` (confirmed by period glosses and table order), and corrects 11 EM-truncated word stems from K1710 (`337 allt`, `531 fall`, `590 Hannover`, `591 Hans`, `596 Herr`, `597 Hertzog`, `655 Kriegs`, `718 mindre`, `950 stand`, `997 till`, `1026 ut`).
+- **25 Dec 2026 audit from Brice Dudout's register-copy comparison (`bender1712` 217–220) and `stade1710` (#2510):** Updated 8 values in `key_k1710_hybrid.tsv` (already holding `217 = ande` and `968 = stund`): `280 vad -> nad`, `391 brug -> berg`, `455 conservan -> conserv`, `646 ord -> Carl`, `892 sä -> sätt`, `979 synnerst -> synnerhet`, `1015 befal -> twifwel`, `1049 wilkor -> wil`. Kept `135 = ki`, `136 = ko` (exact K1710 CV-grid `133..137 = ka..ku`) and `589 = hand` (confirmed by K1710 and 12 K 255 attestations including `175V handen`, `178V hand`).
+- **Held-out gate lift (`verify_replay.py`, deterministic):**
+  - **Gate A (`178V`, held out):** `141/146` groups in key; similarity `0.7923` (up from `0.7722` EM / `0.7839` pre-audit; 20 shuffled-key nulls max `0.4310`); `88/122 (72.1%)` exact word matches and `101/122 (82.8%)` near matches (up from `82` exact / `97` near; 28 gloss words carry transcriber `?`).
+  - **Gate B (`192H`, held out):** `365/376` groups in key; similarity `0.7324` (up from `0.7119` EM / `0.7298` pre-audit; 20 shuffled-key nulls max `0.2521`); `86/157 (54.8%)` exact word matches and `120/157 (76.4%)` near matches (up from `83` exact / `109` near; 16 gloss words carry transcriber `?`).
+  - **Word-level audit table (`count_heldout_178V_192H.tsv`):** All 279 words of held-out `178V` and `192H` reproduced byte-for-byte by `verify_replay.py`.
+  - **What these word counts can show (maintainer note, PR #3923, 25 Dec 2026).** The exact and near counts include the words written in clear, which match under any key. On `178V` 100 shuffled keys still give 63 of 122 exact on average (highest 67; near, highest 76); on `192H` 9 of 157 (highest 21; near, highest 36). The key adds the difference, so 72.1% and 54.8% are not shares read by the key. The two pages have also been scored several times while the key was being improved, so they are no longer a fresh blind test. The stricter figure for this target stays the one in `gloss_count/` (133 of 211, 63.0%).
+- **Full Swedish corpus word fit (training included):** `3,450 / 5,904` (`58.4%`, +128 exact words over old EM) exact and `4,315 / 5,904` (`73.1%`, +190 near words over old EM) near; `837` (`14.2%`) gloss words carry transcriber `?`.
+- **Blind coverage on Stenbock's 1 May 1714 petition (`targets/stenbock1713/dudout/petition_groups.tsv`):** `1,113 / 1,175 (94.7%)` cipher groups covered completely blind, including `+438` groups previously marked non-`'S'` in `petition_groups.tsv`.
+
 ## Prior art
 
 - The letters carry their own period decipherment (interlinear): the text was deciphered in 1714. Who deciphered (the
@@ -72,11 +114,11 @@ folder was made on 11 Dec 2026 from an own replay of his files.
 
 ## Remaining gaps
 
-- the strict word count: the period decipherment in corpus D is laid over the groups by position, not word by word, so
-  no reading file can be counted yet - blocker: workable; align the decipherment with the groups page by page (as for the
-  petition), mark the 837 doubtful decipherment words against the image, and count
-- the syllable block 99-182 of the key: single letters from EM where the siblings have a consonant-vowel grid - blocker:
-  workable; test the K1710 grid on the held-out pages
+- the 2,046 words not read (479 probable, 1,567 holes) - blocker: workable; read the key's text of `gloss_count/words.tsv` as
+  sentences, then check the period hand on the images, first the words where key and period text differ without a `?`
+- the images: a person has to open them in the Riksarkivet viewer - blocker: workable
+- the French enclosures: not counted - blocker: workable
+- the syllable block 99-182: addressed by both `gloss_count/key_count.tsv` (#3684) and `key_k1710_hybrid.tsv` (split from PR #2619); remaining gaps in the 2,046 unread words stem primarily from the period-hand transcription rather than the syllable block - blocker: workable
 - the petition of [1 May] 1714 (in `targets/stenbock1713`) is in this key: whether it moves here, and whether this key
   raises its 60.4% of sure groups, is for its contributor - blocker: workable
 - his held-out scores rest on his plan's date; not frozen in the repository - blocker: workable
@@ -87,10 +129,10 @@ folder was made on 11 Dec 2026 from an own replay of his files.
 - [x] siblings: the petition in `targets/stenbock1713` found to be in this code; the Bender 1712 letters (`targets/bender1712`)
   and K1710 found to share its word codes.
 - [x] clear-pages: the period interlinear decipherment is on the pages; the French enclosures were his cross-check.
-- [x] known-keys: compared with Dudout's petition values and K1710 (above); not yet applied.
+- [x] known-keys: compared with Dudout's petition values and K1710 (above); applied on 24 Dec 2026 (K1710, Bender 1712, petition v3).
 - [ ] print: not searched.
-- [ ] key-rebuild: not done here.
-- [ ] retry: after the alignment.
+- [x] key-rebuild: 24 Dec 2026, sibling keys first, then values voted by the word alignment (`gloss_count/build_key.py`).
+- [ ] retry: read the key's text as sentences and check the period hand on the images.
 
 ## Transcription doubts
 
@@ -105,3 +147,7 @@ Viktor Kvant (Precatio), with AI agents: transcription of the groups and of the 
 adjudication), the key, the held-out gates and the audit of the final-line blocks. The replay, the word fit and the
 comparison with Brice Dudout's petition values and with K1710 were made here (Claude, AI agent, for the maintainer,
 11 Dec 2026). Brice Dudout's petition reading (`targets/stenbock1713/dudout`) was used for the comparison only.
+
+Word alignment and count of 24 Dec 2026: Brice Dudout, with Claude agents, on Kvant's transcription. The key joins Kvant's
+values with K1710 (`targets/stade1710`), Bender 1712 (`targets/bender1712`, Kvant / Precatio) and the petition reading v3
+(`targets/stenbock1713`, Precatio on Dudout's v2). Kvant put the K1710 grid on this target first, in PR #2619 (17 Dec 2026).

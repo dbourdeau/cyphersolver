@@ -105,9 +105,9 @@ for w in words:
     assert ''.join(key[c] for c in codes) == w['word'].replace("'", ''), w['word']
     assert (w['basis'] == 'outside') == all(grade[c] == 'A' for c in codes), w['word']
 split = {s: sum(w['split'] == s for w in words) for s in ('recto', 'cross', 'verso')}
-assert len(words) == 67 and split == {'recto': 44, 'cross': 1, 'verso': 22}
+assert len(words) == 76 and split == {'recto': 51, 'cross': 1, 'verso': 24}
 outside = [w for w in words if w['basis'] == 'outside']
-assert len(outside) == 41 and sum(w['split'] == 'verso' for w in outside) == 14
+assert len(outside) == 46 and sum(w['split'] == 'verso' for w in outside) == 14
 
 # Cautious verso counts: words on hard-to-read figures (v03:54, v05:12 and the regrouping it governs, v05:29),
 # then also the editorial et (37), then grade A values only on secure figures.
@@ -117,7 +117,7 @@ editorial = {'37', '38', '58', '97'}
 c1 = [w for w in verso if w['start'] not in image]
 c2 = [w for w in c1 if not set(w['codes'].split()) & editorial]
 c3 = [w for w in c1 if w['basis'] == 'outside']
-assert (len(verso), len(c1), len(c2), len(c3)) == (22, 18, 17, 11)
+assert (len(verso), len(c1), len(c2), len(c3)) == (24, 20, 19, 11)
 
 # 4. Controls.
 ctl = json.loads((root / 'control_results.json').read_text(encoding='utf-8'))
@@ -136,10 +136,10 @@ if (repo / 'research' / 'reading_audit' / 'v10_relabel.py').exists():
     import v10_relabel as v10
     text = (root / 'reading_it.md').read_text(encoding='utf-8')
     m = v10.measure_text(text, v10.declaration(text, {'cipher_markup': '**'}))
-    assert (m['words'], m['holes']) == (88, 36)
-    measured = f" Whole text: 88 of 124 cipher words read (0.71), 36 holes."
+    assert (m['words'], m['holes']) == (97, 31)
+    measured = f" Whole text: 97 of 128 cipher words read (0.758), 31 holes."
 
 print('October samples: one single-figure set {0,1,2}, one 16-letter table; sample 4 fits no set. '
-      'Decryption replays from key.tsv. Strict words 67 (recto 44, across 1, verso 22; 41 on the October table alone). '
-      'Cautious verso counts 22, 18, 17, 11. Fixed-key shuffles 0/999 for both tables; refits beat 19/19 shuffled refits.'
+      'Decryption replays from key.tsv. Strict words 76 (recto 51, across 1, verso 24; 46 on the October table alone). '
+      'Cautious verso counts 24, 20, 19, 11. Fixed-key shuffles 0/999 for both tables; refits beat 19/19 shuffled refits.'
       + measured)

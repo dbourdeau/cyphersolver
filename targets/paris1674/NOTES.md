@@ -1,6 +1,6 @@
 # Letters from Paris to Fagel's circle, 1674-1675 (Nationaal Archief 3.01.18 inv. 417)
 
-Status: in progress (23 December 2026: 155 of 208 cipher words are certain, under 80%, and the gaps can still be worked on).
+Status: read in part, open avenues (25 December 2026: 178 of 207 cipher words are read, 86.0%, up from 155 of 208 on 23 December; one slip is at 79.5%).
 
 Nationaal Archief, The Hague, archive of the Grand Pensionary Gaspar Fagel, NL-HaNA 3.01.18, inv. 417. A correspondent in Paris writes in French mixed with Dutch and hides words in numbers. The writer's name was not found. Some letters open "Madame", others "Monsieur"; two leaves are addressed to Fagel.
 
@@ -11,9 +11,9 @@ Nationaal Archief, The Hague, archive of the Grand Pensionary Gaspar Fagel, NL-H
 - **Already known in clear:** scan 0006 (slip), scan 0007 (letter, about 4 May 1674) and four cipher lines on scan 0004 left. The clear text of the time is on scans 0004 right, 0005 and 0006. No solution is claimed for them.
 - **Also known in clear at the time:** the slip on scan 0076. Its clear text, in another hand, is on a loose leaf on scan 0067. We found it after reading the slip. It is no longer counted as a new reading.
 - **The key** is taken from the slip and its clear text. We did not find it published.
-- **Read with that key, no clear text seen:** scans 0014, 0016-0017, 0029-0030, 0052-0053, 0074-0075. **Most of the volume was seen at small size only**, and 0076 shows that a clear text may exist. Of 208 cipher words, 155 are certain (75%), 52 probable, 1 not read.
+- **Read with that key, no clear text seen:** scans 0014, 0016-0017, 0029-0030, 0052-0053, 0074-0075. **Most of the volume was seen at small size only**, and 0076 shows that a clear text may exist. Of 207 cipher words, 178 are read (86.0%) since issue #3859; the first count was 155 of 208.
 - **The key passed one test and failed a second** (scan 0019, 83.3% for a threshold of 90%). See "Tests".
-- **0014 and 0016-0017 are "decoded, not read":** fewer than 60% of their cipher words are certain.
+- **0014 and 0016-0017 are read since issue #3859** (short-text floor); before, fewer than 60% of their words were certain.
 
 ## The cipher
 
@@ -21,13 +21,13 @@ Homophonic, one number per letter, 101 to 199; words divided by strokes or by th
 
 | a | b | c | d | e | f | g | h | i/j | k | l | m |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 101-105, 126, 127 | 128-131 | 132-135 | 136-139 | 106-110, 140-142 | 142-144 | 145-148 | 149-151 | 111-115, 152, 153, 154? | 155 | 156-160 | 161-164 |
+| 101-105, 126, 127 | 128-131 | 132-134, 135? | 136-139 | 106-110, 140-142 | 142-144 | 145-148 | 149-151 | 111-115, 152, 153 | 155 | 156-160 | 161-164 |
 
 | n | o | p | q | r | s | t | u/v | w | x | y | z |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 165-170 | 116-120, 171, 172 | 173-175 | 176, 177 | 178-181 | 182-185 | 186-189 | 121-125, 190, 191, 193 | 192 | 194, 195 | 196-198 | 199 |
+| 165-170 | 116-120, 171, 172 | 173-175 | 176, 177 | 178-181 | 182-185 | 186-189 | 121-125, 190, 191, 193 | 192, 193 | 194, 195 | 196-198 | 199 |
 
-The vowels come first in fives (a, e, i, o, u), then the whole alphabet in order. Codes: 201 the King, 203 the Prince [of Condé], 212 Louvois, 221 finances, 223 cavalry, 224 infantry, 282 Tournai, 308 Fagel (a gloss of the time, scans 0016 and 0017). `key.tsv` gives the ground for each value. 130 = b was added after test 2, from one word on scan 0019. **154 = i is in doubt** (see "Values from context"). 142 stands for e in 0007 and for f in "fond" (scan 0004 left); we cannot say whether this is a slip.
+The vowels come first in fives (a, e, i, o, u), then the whole alphabet in order. Codes: 201 the King, 203 the Prince [of Condé], 212 Louvois, 221 finances, 223 cavalry, 224 infantry, 282 Tournai, 308 Fagel (a gloss of the time, scans 0016 and 0017). `key.tsv` gives the ground for each value. 130 = b was added after test 2, from one word on scan 0019. **154 is open** and 135 is c or d (see "The open 8"). 142 stands for e in 0007 and for f in "fond" (scan 0004 left); we cannot say whether this is a slip.
 
 **4 and 9.** The writer's 4 looks like a q. Both blind copyists of the slip wrote 9 everywhere but noted two shapes, a straight tail and a curved one. We read the straight tail as 4. That step was taken with the clear text in view, so it is not blind.
 
@@ -84,7 +84,33 @@ Scans 0067-0068 had been set aside as a possible clear text. A rule was hashed b
 
 By the strict rule (`verification/REGLE-CORRECTIF.md`, written with all results known, and able only to remove words) no word with 154 or 168 is certain. Five words were lost, all through 168: *gravinne, schriven, venir, Verdun, duisent*. If an open number is not allowed to contradict a value, the count stays at 160 of 208.
 
-## Count
+## The open 8 (24 December 2026, issue #3859)
+
+Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6, compared the doubtful figures on the full-size scans.
+
+- **The writer has two kinds of 8.** One is closed; the other is an open S whose upper end runs to the right, and three of the four copyists took it for a 5. *Prisink* on scan 0052 (175 181 111 185 115 169 155) shows it beside real 5s, which have a flag to the right.
+- **The measurement.** 1,873 sure figures were cut out of scans 0052, 0053, 0074 and 0075, among them 96 fives and 140 eights. A classifier trained on them, each figure scored by a model that had not seen its line, takes none of the 5s for an 8 and one 8 for a 5. On the pieces with a clear text of the time it had not seen: scan 0007, 1 error in 47 fives and 1 in 69 eights; scan 0076, 0 in 28 and 3 in 30. Eight figures were dropped there after the run, for reasons given in the issue.
+- **Where a clear text decides:** in *ose* on scan 0076 the number read 154 measures as an 8, so 184 = s, as the leaf of the time has it. 154 now stands in *convoi* only, and its value is open.
+- **168 = n** is no longer in doubt: *conn* on scan 0076 ends with a colon and is an abbreviation (perhaps *connétable*, Wrangel's office in Sweden), and 165 to 170 are all n.
+- **Two figures that are not a 5 or an 8:** 133 in *avec* and 115 in *attaquoit*.
+
+This gives 23 more words. Five of them rest on one figure that is not clear-cut: *peine, avec, altesse, affaires* (scan 0052) and *attaquoit*; without them it is 173 of 207. The lone 140 in the margin of scan 0074 is the end of *forte*, so there is one word less in all.
+
+The numbers are in `numbers_later_letters.txt`; `decode_later.py` decodes them with `key.tsv` and counts. **Checked in the review:** the script gives the contributor's letters for all 207 words and the count of 178; ten of the places were looked at on the scans, and the open 8 is plausible in each. The classifier was not run again. The contributor knew the wanted words when measuring. No person has checked the figures.
+
+| scans | cipher words | read | |
+|---|---|---|---|
+| 0014 | 11 | 10 | read, short-text floor |
+| 0016-0017 | 2 | 2 | read, short-text floor |
+| 0029-0030 | 27 | 25 (93%) | read, short-text floor |
+| 0052-0053 | 78 | 62 (79.5%) | read in part |
+| 0074-0075 | 89 | 79 (88.8%) | read in part |
+
+**The 29 holes.** Twenty are slips of the writer: *pai[s], mor[r]t, ic[y], h[y]ve[r], depleis[i]r, fra[n]sman, aff[a]ires* (scan 0052 L27), *onde[r]nemen, l'[i]ssue, pa[r]ler, hollan[d]er, [v]erdagt* (scan 0053), *parle[n]t, [a]ssurez, honde[rt]* (scan 0075 L08), *iame[t]z, tionuil[l]e, tre[ve]s, [t]oul, vo[u]s*. Seven have a figure that is lost or cannot be settled: *S* after *altesse*, *mo[u]sson, fursten[b]erg, roc[r]ois, boui[l]lon, conv[o]i, h[o]mmes*. Two have a number found in no other word: *[c]ent* (135) and *e[x]pedient* (194).
+
+The sections below are the state of 23 December 2026, before this work.
+
+## Count (23 December 2026)
 
 Rule in `verification/REGLE-COMPTE.md`, written after decoding and before counting. A word is **certain** only if both blind copies give the same numbers, none marked doubtful, every value is known from 0006-0007 or stands in three words or more, and the letters give the word with no change.
 
@@ -156,21 +182,30 @@ Photographs: Nationaal Archief. No image is copied here.
 
 ## Remaining gaps
 
-- 52 probable words and 1 not read, 0076 left out - blocker: workable; a person could compare the 28 open numbers with the images (36 with 0076).
-- **Clear texts of 0014, 0016-0017, 0029-0030, 0052-0053 and 0074-0075: none found.** Scans 0008-0445 were looked through once at small size. Blocker: workable; a closer look, or another volume, could still give one.
+- 20 words with a slip of the writer, 2 with a number found in no other word - blocker: no-key-material; the key itself or a clear copy would be needed.
+- 7 words with a figure that is lost, blotted or written over - blocker: illegible.
+- **Clear texts of 0014, 0016-0017, 0029-0030, 0052-0053 and 0074-0075: none found.** Scans 0008-0445 were looked through once at small size, and all 445 again at 1,000 pixels for rows of numbers (issue #3859), with inv. 418, scans 1-165 of inv. 416, and inv. 57 and 209: no more cipher by this writer. Blocker: workable; another volume could still give a clear text.
 - The table has not passed a test since it was extended. Blocker: workable; a clear text of another piece would allow one.
-- The rest of the volume, seen at small size only - blocker: workable.
 - The writer's name - not identified after a partial search of the literature; Levillain 2012 leaves him anonymous. Blocker: workable; compare the hands and look for a signature or receipts in the unopened scans.
+
+## Transcription doubts
+
+- the open 8, copied as 5 by three of four readers (scans 0014, 0052, 0053, 0074, 0075) - read: 8; checked: image, decode, transcription (figures measured on the full-size scans, issue #3859; ten places looked at in the review)
+- 154 in *convoi* (scan 0052) - read: open; checked: image, decode, transcription (on scan 0076 the number read 154 measures as 184)
+- *peine, avec, altesse, affaires* (scan 0052) and *attaquoit* (scan 0074), one figure each - read: as in the reading; checked: image, decode, transcription (not clear-cut; without them 173 of 207)
+- the 7 words with a lost or blotted figure named under "The 29 holes" - read: open; checked: image, decode, transcription
 
 ## Escalation
 
 - [x] siblings: the cipher pieces on the views opened at full size are copied; whether the look at small size showed others is not recorded
 - [x] clear-pages: scans 0008-0445 looked through once at small size; clear texts found for 0006, 0007, 0004 left and 0076 only
 - [x] known-keys: every key file of the repository compared, none agrees
-- [ ] print: Malettke 1976 not seen; other studies of the Dutch agents not searched
-- [ ] key-rebuild: 154 and 168 are in doubt, and the extended table has not passed a test
-- [ ] retry: 28 open numbers to be compared with the images by a person
+- [x] print: Levillain 2012 read; a web search of 25 December 2026 for the letters, the shelfmark and a cipher found only the pages of this project; Malettke 1976 not seen
+- [x] key-rebuild: 168 = n and 184 = s settled, 154 open (issue #3859); the extended table has not passed a test
+- [x] retry: the open numbers measured on the scans (issue #3859); no person has looked at them
 
 ## Files
+
+`numbers_later_letters.txt`, `decode_later.py` and `decryption_later_letters.txt` hold the present state of scans 0014 to 0075 (issue #3859). `key.tsv` was changed by hand on 25 December 2026 (135, 147, 154, 168, 193, 199): `build.py` below writes its earlier state, and `decryption.tsv` and `decryption.txt` show the earlier count for those scans.
 
 `verification/` keeps the French working names, because the files are hashed. `python3 etape2.py`, `compter3.py`, `compter4.py`, `compter-0007.py`, then `python3 build.py`, rebuild `key.tsv`, `transcription.txt`, `decryption.txt` and `decryption.tsv`; `mesure.py cle-gelee-0006.tsv paires-0007.tsv` repeats the test; `compter.py` repeats the first count, `compter3.py` the second, `compter4.py` and `compter-0007.py` the present ones. `tests-2312/` has the rules, copies, scripts and results of test 2 and of the comparison with scan 0067; file names that begin with `apres` are work done after the measurement. `clair-0067.txt` is the clear text of 0076, `comparaison-0076.tsv` the word-by-word comparison. `lecture-suite-AVANT.tsv` is the reading before the third copy.

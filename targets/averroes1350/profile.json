@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "target": "averroes1350",
+ "title": "Recipes for marvels in dotted numerals after Averroes, De theriaca, Vatican Library, Pal. lat. 1110, f. 70v",
+ "documents": [
+  {
+   "id": "f70v",
+   "read": "read in part",
+   "shelfmark": "Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 1110, f. 70v, column b",
+   "year": 1350,
+   "date": "not dated; the manuscript is of the 14th century",
+   "country": "unknown",
+   "language": "Latin",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 733,
+    "distinct": 20,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Heidelberg scan, and the Vatican scan for lines 37 and 42-56; read by the contributor's model with the key known",
+    "image_quality": "fair",
+    "notes": "143 cipher words; 13 more on lines 37-56 cannot be made out."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The alphabet in rows of nine: numerals 1 to 9 are a to i, with one dot k to s, with two dots t to z. Some words are partly in clear.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "L. Schuba, Die medizinischen Handschriften der Codices Palatini Latini (1981), p. 57, names the cipher (Arabic numerals with dots) and gives no key or reading, as the contributor reports. Not seen: MacKinney and Hill 1964, on the drawings of the volume.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3619). No person has compared the signs with the images.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude (version not stated): key, reading and translation, for the contributor",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "Nine numerals, bare or with one or two dots, taken as the Latin alphabet in rows of nine.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Maintainers: key replayed on every row, 673 signs, no mismatch. Lines 12 to 36 sampled on the Vatican scan: signs and dots agree. Cipher words on lines 37 and 42-57 are still unread; lines 50-53 look workable on that scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "By Tarruck Wheeler with Claude: lines 37 and 42 to 56 read on the Vatican scan; 16 more words, 13 left unread, five doubtful dots looked at again. The review compared the new words with the scan.",
+   "result": "partial"
+  },
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 730 tokens, 20 types, la-letters order 4: reading -2.122 per letter; random keys -6.797 (z 7.6); key annealed onto shuffled ciphertext best -3.955 (mean -4.065, z 23.7); annealer on the real text -2.122. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-25", "model": "la-letters", "file": "validation.tsv", "tokens": 730, "types": 20, "tokens_per_type": 36.5, "score": -2.122, "nulls": {"random keys": {"n": 200, "mean": -6.797, "sd": 0.619, "max": -5.092, "z": 7.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.065, "sd": 0.082, "max": -3.955, "z": 23.7, "p": 0.1429}}, "power": -2.122, "verdict": "pass", "notes": "claimed per-occurrence score -2.122; polyphony 0.0; 217 unread tokens left out; annealer on the real text from random keys reached -2.122"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A regular key, guessed from the number of signs.",
+  "key_evidence": "143 words come out as Latin with one regular key; letters in clear inside many words agree with it.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "first_break": true,
+  "fraction_read": 0.885,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "138 of 156 cipher words whole from the key; 13 cannot be made out, 5 are incomplete or slips.",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Key, transcription, reading and translation, with Claude (issue #3619)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3619"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "13 cipher words on lines 37 to 56, and the end of lamp...",
+    "blocker": "illegible",
+    "detail": "faint on the only scan online, tried twice"
+   },
+   {
+    "item": "rubificands, corrumpatu, cope",
+    "blocker": "no-key-material",
+    "detail": "letters left out or wrong in the only copy"
+   },
+   {
+    "item": "ab, line 51",
+    "blocker": "too-short",
+    "detail": "two signs, may be the number 12"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f70v",
+    "label": "The recipes, lines 1 to 56",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.885,
+    "cipher_words": 156,
+    "holes": 18,
+    "summary": "Red flowers from white ones, bees brought back to life, vinegar from wine, a lamp that burns under water.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3619 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The cipher words make sound Latin sentences with the clear words up to line 41. After that the text is broken: 13 words are too faint and much of the clear script is not read."
+    },
+    "cipher_markup": "CAPS"
+   }
+  ]
+ }
+}

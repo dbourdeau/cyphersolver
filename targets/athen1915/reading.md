@@ -135,4 +135,4 @@ This file pairs the **unedited deterministic decode** of each of the five NARA R
 
 - **Codebook reference:** George Lasry, *The WWI Cipher Repository*, https://ww1ciphers.com/chapter/satzbuch-mackensen and https://ww1ciphers.com/chapter/satzbuch-mackensen-letter-groups.
 - **AI assistance credit:** Google Gemini (via Google Antigravity).
-- **License:** MIT License — Copyright (c) 2026. Free to use, modify, and distribute with attribution.
+- **License:** MIT License — Copyright (c) 2026 (applies to original scripts, transcriptions, and commentary; Mackensen Satzbuch codebook values remain George Lasry's reconstruction on `ww1ciphers.com`).

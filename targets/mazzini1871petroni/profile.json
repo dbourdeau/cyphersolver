@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1871petroni",
+ "title": "Giuseppe Mazzini to Giuseppe Petroni, Florence, 6 January 1871 (not catalogued): Manzoni's Il cinque maggio as key; a contact in Rome",
+ "documents": [
+  {
+   "id": "petroni1871",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. XC, letter VMMMMCCCCXIV, p. 229 (autograph: Fratini family, Terni)",
+   "date": "[London], 6 January 1871",
+   "year": 1871,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini (London) to Giuseppe Petroni, Florence",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 50,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin90mazz",
+    "notes": "Transcribed from the page images by warrofua with Claude (issue #3602); compared with the page images (n246) in the review: no difference."
+   },
+   "places": {
+    "from": "London",
+    "to": "Florence"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a text, each Arabic number a letter of that line (letters only, counted from 1); the line holds until the next numeral. Key: Manzoni, Il cinque maggio, lines 1-14.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "distinct_symbols": 43
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The edition prints the numbers without a reading (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, found the poem by trying verse (issue #3602, 24 Dec 2026). A search of a large verse collection had failed because the poem was not in it. A later scan of verse from it.wikisource also ranked this poem first (reported by warrofua).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Review: 50 numbers compared with the page images, no difference; decoded again with a separate script.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "6 of 6 checkable words with the real key; 2,000 shuffles of the letters inside each key line give at most 1.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-24",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 50,
+   "verdict": "not applicable",
+   "notes": "Short text; control.py is the test"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "No source names a key for this letter. warrofua found that a printed poem, Manzoni's Il cinque maggio, reads it; control.py tests the match.",
+  "key_evidence": "Il cinque maggio gives six whole words that fit the clear text (dottore, Pastorelli, farmacia, Salfagiani, Angelo, Custode). A Dr Pastorelli chaired the Circolo Popolare Centrale of Rome on 7 August 1871 (vol. XCI p. 152, editors' note; page image not seen, archive text only).",
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "warrofua, with Claude: key, transcription, reading and translation (issue #3602; CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3602"
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.857,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "6 of 7 cipher words read with nothing supplied; 1 with a marked letter. Mazzini's own abbreviations count as read.",
+  "gaps": [
+   {
+    "item": "g07 (cioque, read ci[n]que)",
+    "blocker": "needs-physical-access",
+    "detail": "V.16 is printed, V.17 gives n. The autograph (Fratini family, Terni) would show whose slip it is."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "petroni1871",
+    "label": "VMMMMCCCCXIV to Giuseppe Petroni, Florence, [London], 6 January 1871",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 7,
+    "holes": 1,
+    "read_share": 0.857,
+    "summary": "Mazzini tells Petroni, who is about to go to Rome, whom to contact there: Dr Pastorelli, at the Salfagiani pharmacy in Via dell'Angelo Custode, one of 'the five'.",
+    "note": "1 marked letter(s) in 7 cipher words. Read under the short-text floor.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3602 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "A name and an address in a clear sentence: Dr Pastorelli, Salfagiani pharmacy, Via Angelo Custode, he is one of the five. One marked letter in 7 words."
+    },
+    "floor_used": true
+   }
+  ]
+ }
+}

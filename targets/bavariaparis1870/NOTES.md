@@ -1,6 +1,6 @@
 # Bavarian legation in Paris, July 1870: two-figure code with a sliding table (BayHStA, Gesandtschaft Paris 1534)
 
-Status: **read** (27 of 28 words sure; short-text floor). Two telegrams without a clear text in the volume, images 298
+Status: **read** (77 of 80 words sure in six short texts; short-text floor). Two telegrams without a clear text in the volume, images 298
 and 306, are decoded with a key rebuilt from drafts of the same volume that carry their clear text.
 
 Four drafts of the Bavarian legation in **Rome**, July 1870, which carry their clear text, follow the same table with one shift per
@@ -186,10 +186,29 @@ So we do not say that these texts are unpublished. References and corrections ar
 
 - 298, group 36 - read: 69; checked: image, decode, transcription (second reader); the sense wants 97, taken as a slip and counted as a hole
 
+## Four more texts in the same table (Jacob Houtrouw, 25 Dec 2026; issues #3751 and #3815)
+
+Jacob Houtrouw (TheLightningCount), with Claude, CC BY 4.0. Files in `houtrouw/`; `python houtrouw/replay.py` undoes the transposition and decodes all four. `key.tsv` is unchanged; new cells are in `houtrouw/key_added.tsv`.
+
+| Id | Shelfmark | Date | Chiffrant | Words sure |
+|---|---|---|---|---|
+| S1 | Gesandtschaft Päpstlicher Stuhl 502, image 33 | Munich, 23 Feb 1915 | 19, fifth from the end | 27 of 27 (26 with `key.tsv` alone) |
+| S2 | the same, image 46 | Munich, 6 Dec 1915 | 99 | 1 of 1 (0 with `key.tsv` alone) |
+| WA | Gesandtschaft Wien 1712, image 55 | Vienna, Feb 1870 | 33, first | 12 of 14 |
+| WB | the same, image 56 | Vienna, 16 or 18 Feb 1870 | 37, first | 10 of 10 |
+
+- **The null is the "Chiffrant".** The letters in Stuhl 502 give the word: one cell of the disk is empty, and its number, written at an agreed place, shows how far the disk was turned. This confirms the rule of the shift above.
+- **1915:** a columnar transposition with a place name as key word lies over the disk (instruction of 20 January 1915, images 27-32). A number in front names the key word: 18 Burglengenfeld, 04 Schongau. From 1 January 1916 the key word is always Hindenburg.
+- S1 has a decipherment of 1915 on image 34, and the answer of the legation names the word of S2. The contributor had read both before the last cells were fixed. The table of 1870, unchanged, gives 105 of the 106 numbers of S1 that carry a value.
+- WA and WB have no clear text. WB is far above 4,000 shuffled tables. WA alone is too short to prove itself (18 of 240 shuffled tables with a free position do as well).
+- The order signed "Pistel" (image 306) is most likely by Prestele, who signs letters on the disk in March to May 1870 (Stuhl 502, images 12-17); a copy of the Paris telegram has "Pestele".
+- Disk still in use on 7 October 1916 for the traffic between the Cabinet and the legation (Stuhl 502, image 50).
+
 ## Remaining gaps
 
 - "geben" in 298: blocker `workable` (the Munich draft of the telegram would settle it).
-- Nine cells without a value and eight with one use: blocker `workable` (more drafts of 1870-71).
+- Cells 41, 42 and 64 have no value; 22, 49 and 86 are probable (`houtrouw/key_added.tsv`): blocker `no-key-material`; none is needed for the six texts.
+- WA: "Bray" (two numbers too many) and "räthe": blocker `too-short`.
 - An independent reader for 298 and 306, and a blind second reader for the four Rome sheets.
 - The other drafts of Gesandtschaft Päpstlicher Stuhl 816 have not been tried.
 

@@ -1,0 +1,100 @@
+{
+  "target": "capilupi1546",
+  "system": "System X (images 03r = f. 107 / 80b and 09r = f. 112 / 80h)",
+  "catalogue_id": 1555,
+  "description": "18-letter monographic digit substitution (1- and 2-digit codes, no homophones) + 3-token regular syllabary/high-frequency word table (X Y 4-) + 3-token nomenclator codes (70/71/75 4- and X Y 5-) + ubiquitous nulls (2, 3, and isolated terminal 6) + standalone conjunction ligature 8 9 = et.",
+  "nulls": {
+    "anywhere": ["2", "3", "2-", "3-", "2x", "3x"],
+    "terminal_isolated": ["6"],
+    "struck_out_suffix": "z",
+    "crossed_suffix": "x"
+  },
+  "single_letters": {
+    "0": "s",
+    "1": "e",
+    "7": "a",
+    "8": "i",
+    "9": "o",
+    "05": "t",
+    "06": "r",
+    "40": "u",
+    "41": "n",
+    "45": "c",
+    "46": "d",
+    "49": "f",
+    "55": "p",
+    "58": "h",
+    "64": "l",
+    "65": "m",
+    "77": "g",
+    "78": "b"
+  },
+  "prefix_collisions": [
+    "7 (a) vs 77 (g) and 78 (b): requires Viterbi/DP segmentation (e.g. 7 7 8 = a+b in a Bernardino, habia; 7 7 7 = a+g in compagno; 7 8 = a+i in ha impedito)",
+    "0 (s) vs 05 (t) and 06 (r): requires Viterbi/DP segmentation (e.g. 0 5 8 = s+h vs 05+8 = t+i)"
+  ],
+  "ligatures": {
+    "89": {
+      "value": "et",
+      "note": "Standalone conjunction et (03r.05, 03r.06, 03r.20, 09r.13); collides with 8+9 = io."
+    }
+  },
+  "xy4_confirmed": {
+    "00": "che",
+    "10": "do",
+    "11": "che",
+    "14": "non",
+    "17": "da",
+    "18": "de",
+    "19": "di",
+    "40": "so",
+    "41": "ta",
+    "44": "te",
+    "45": "ti",
+    "46": "to",
+    "48": "se",
+    "49": "si",
+    "58": "quel",
+    "64": "gli",
+    "85": "per"
+  },
+  "xy4_single_occurrence_proposed": {
+    "51": "la",
+    "69": "er",
+    "91": "co"
+  },
+  "xy4_open": {
+    "15": "[154-]",
+    "61": "[614-]",
+    "70": "[704-]",
+    "71": "[714-]",
+    "75": "[754-]",
+    "87": "[874-]"
+  },
+  "xy5_open": {
+    "15": "[155-]",
+    "18": "[185-]",
+    "19": "[195-]"
+  },
+  "syllabary_regularity": {
+    "d_row": {"17": "da", "18": "de", "19": "di", "10": "do"},
+    "t_row": {"41": "ta", "44": "te", "45": "ti", "46": "to"},
+    "s_row": {"48": "se", "49": "si", "40": "so"},
+    "note": "Digits 2 and 3 are skipped (they are nulls), giving consecutive 8-symbol progression across vowels a, e, i, o."
+  },
+  "gloss_matches": [
+    {"code": "0", "value": "s", "places": ["03r.03 0^s"]},
+    {"code": "1", "value": "e", "places": ["03r.01 1^e", "09r.10 1^e"]},
+    {"code": "7", "value": "a", "places": ["03r.01 7^a", "03r.16 7^a"]},
+    {"code": "8", "value": "i", "places": ["03r.01 8^i", "03r.03 8^i (x3)", "03r.13 8^i", "09r.05 8^i", "09r.08 8^i", "09r.10 8^i"]},
+    {"code": "9", "value": "o", "places": ["03r.03 9^o"]},
+    {"code": "06", "value": "r", "places": ["03r.01 0^r 6", "09r.02 0^r 6", "09r.10 0^r 3x 3x 6"]},
+    {"code": "40", "value": "u", "places": ["03r.03 4^u 0", "09r.02 4^u? 0"]},
+    {"code": "41", "value": "n", "places": ["03r.01 4^n 1", "03r.16 4^n 3x 1", "09r.05 4^n 1"]},
+    {"code": "45", "value": "c", "places": ["09r.08 4^c 5", "09r.10 4^c 5"]},
+    {"code": "49", "value": "f", "places": ["09r.10 4^f 3x 9"]},
+    {"code": "58", "value": "h", "places": ["03r.03 5 8?^h"]},
+    {"code": "65", "value": "m", "places": ["03r.16 6 5^m"]},
+    {"code": "78", "value": "b", "places": ["03r.13 7 8^b"]}
+  ]
+}

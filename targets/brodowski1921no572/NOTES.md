@@ -1,6 +1,6 @@
 # brodowski1921no572: Stefan Brodowski to Georgy Chicherin, Berlin to Moscow, 27 June 1921: SWET Radiogram Nr 572 for Lozovsky on Profintern delegates and Monotype paper rolls (CAW-WBH I.301.8.660/2 p. 80, catalogue 9189)
 
-Status: read (short-text floor: 2 holes in 31 words; strict cipher-word share `29 / 31 = 93.55%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `17`-column SWET Order `067` permutation `[16, 0, 6, 14, 2, 7, 15, 1, 8, 5, 9, 11, 12, 4, 10, 13, 3]`; `140 / 145 = 96.6%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read (short-text floor: 1 hole in 31 words; strict cipher-word share `30 / 31 = 96.77%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `17`-column SWET Order `067` permutation `[16, 0, 6, 14, 2, 7, 15, 1, 8, 5, 9, 11, 12, 4, 10, 13, 3]`; `141 / 145 = 97.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Berlin-to-Moscow SWET Radiogram Nr 572 of 27 June 1921 from Stefan Bratman-Brodo
 
 ### Deciphered Text (`reading.md`)
 
-> Межсовпроф Лозовскому делегаты Франц Миттельштедт Фирмбах и Ротт получили по десять катушек монотипнои бумаги. Номера пакетов четыре до одинадцат[и]. [А]бзац ваша два девять четыре от два пять июня не расшифровывается повторите
+> Межсовпроф Лозовскому делегаты Франц Миттельштедт Фирмбах и Ротт получили по десять катушек монотипнои бумаги. Номера пакетов четыре до одинадцат[и]. Абзац ваша два девять четыре от два пять июня не расшифровывается повторите
 
 ### English Translation (`translation.md`)
 
@@ -29,11 +29,12 @@ Berlin-to-Moscow SWET Radiogram Nr 572 of 27 June 1921 from Stefan Bratman-Brodo
 
 ## Transcription doubts
 
+- Scan-verification pass (25 Dec 2026, 220 DPI crop of p. 80): `44130` shows `1` overtyped on `4` (`14130`), resolving `[А]бзац` → `Абзац`; only `одинадцат[и]` remains bracketed (absorbing the four unrendered letters `цизе`, `21 01 15 40`, between `одинадцати.` and `Абзац`), giving 30/31 unbracketed words (96.8%; `docs/_replay.py` scores 31/31 words, 141/145 = 97.2% exact pairs, 4 marked units) — read: overtyped `1`/`4` confirmed on scan; checked: image, decode.
 - Both early (`067`, `290`) and late (`290`, `067`) decimal indicators match 17-column Order `067` and `290` payload digits (`145` pairs, terminal zero fill `0`) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 
-- 2 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 80 with no parallel NARA M316 or Moscow outgoing copy staged
+- 1 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 80 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

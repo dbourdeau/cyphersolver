@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Long run of fraction cipher in short parallel entries, with repeated headings that serve as cribs. An unread cipher of undated, c. 1907 (from dated papers in the folder), with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 11846","item":"https://cyphersolver.com/solve/11846.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=24d6371d">
+<link rel="stylesheet" href="style.css?v=f354ef3b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -66,6 +66,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>Being worked on.</strong> Jacob Houtrouw announced work on this cipher on 2026-12-24; the notice stands until 2027-01-07. It is there to avoid double work and holds nothing back: a verified result from anyone is still merged and credited.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/11846.html</p>
@@ -90,19 +91,22 @@ THE CIPHER
     - IISG inventory ARCH01038: https://search.iisg.amsterdam/Record/ARCH01038
 
 WHAT IS KNOWN
-  Status: No decipherment on the leaves or found in the rest of the folder.
+  Known so far (checked 21 Oct 2026): Page 1 (image 6) deciphered in part by Jacob Houtrouw, issue #3745, targets/psrarmylist1907: a book cipher (line and letter), 26 of 29 words, army addresses in Tiflis, Baku and Kutais. The key page is in the Znanie miscellany, book XIII (1906), Gorky, Мои интервью (issue #3871 and review).
+  Still open: Images 7-20. Jacob Houtrouw is working on them (issue #3576).
+  History and prior art: No decipherment on the leaves or found in the rest of the folder.
   Outcome so far: not yet attempted by the project
   Check first: Transcribe; test whether both numbers index a text (line and letter) and compare with the clear address lists on images 119-127 and 143-179.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/psrarmylist1907/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/psrarmylist1907/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/psrarmylist1907/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +146,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/psrarmylist1907/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11846&amp;target=catalogue+11846
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,12 +162,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Entries wholly in fractions (1/14, 30/1 ...) under headings such as "Кз. пе (1)", "О. пе (1)", "Вн.", "К. пе (1)", with a few plain numbers (129, 130, 261, 280) and "(?)". Inventory title of the folder: "'Javki' (addresses of secret meeting places), ciphers, keys, addresses of persons. N.d." (https://hdl.handle.net/10622/ARCH01038.743; checked 2026-12-21 by Claude Opus 5.6 swarm, lane movements) <a href="https://hdl.handle.net/10622/ARCH01038.743" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> Page 1 (image 6) deciphered in part by Jacob Houtrouw, issue #3745, targets/psrarmylist1907: a book cipher (line and letter), 26 of 29 words, army addresses in Tiflis, Baku and Kutais. The key page is in the Znanie miscellany, book XIII (1906), Gorky, Мои интервью (issue #3871 and review).</p><p class="ko"><i class="o">open</i> Images 7-20. Jacob Houtrouw is working on them (issue #3576).</p>
 
-
-<p><b>Status and prior art.</b> No decipherment on the leaves or found in the rest of the folder.</p>
+<p><b>History and prior art.</b> No decipherment on the leaves or found in the rest of the folder.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Transcribe; test whether both numbers index a text (line and letter) and compare with the clear address lists on images 119-127 and 143-179.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/psrarmylist1907/NOTES.md" rel="noopener">targets/psrarmylist1907/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/psrarmylist1907" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +190,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=5a898d87"></script>
-<script src="site.js?v=24d6371d"></script>
+<script src="catalogue-data.js?v=c607a1dd"></script>
+<script src="site.js?v=f354ef3b"></script>
 </body>
 </html>

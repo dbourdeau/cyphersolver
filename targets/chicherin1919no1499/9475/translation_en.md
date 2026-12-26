@@ -9,13 +9,13 @@ To Maxim Litvinov in Copenhagen. No signature survives. Brackets mark repairs, a
 
 ## Cipher body
 
-We transmit [the essentials] of the operational summary for [14] and [15] December [colon].
+We transmit [the essentials] of the operational summary for 14 and [15] December [colon].
 
-Northern [Front]. Narva district. An artillery [exchange]. In the Igumen [direction] we abandoned the town of [?Pogost]. In the [?Bobruisk] district we abandoned the [?Ol’sa] [line]. We occupy the town of [?Klichev], [?thirty] [?versts] [?north of] [?Bobruisk]. Stop.
+Northern [Front]. Narva district. An artillery exchange. In the Igumen [direction] we abandoned the town of Pogost. In the [?Bobruisk] district we abandoned the Ol’sa [line]. We occupy the town of [?Klichev], [?thirty] versts north of [?Bobruisk]. Stop.
 
-Southern Front. In the [?Zhlobin] district we abandoned the town of [?Parichi]. In the [Kiev] district there was an [?artillery] [?engagement] at the crossings near Kiev. In the Zolotonosha direction we advanced to a point [twenty] [?versts] south of Piriatin.
+Southern Front. In the [?Zhlobin] district we abandoned the town of Parichi. In the [Kiev] district there was an artillery engagement at the crossings near Kiev. In the Zolotonosha direction we advanced to a point [twenty] [?versts] south of Piriatin.
 
-In the Poltava and [Kharkov] [districts], when we took the towns we captured much booty, locomotives and [railway cars]. In the Kupiansk direction we advanced to a point [twenty] versts [north of] Kupiansk. Northwest of [?Biriuch], [our] units captured the headquarters of Mamontov’s cavalry corps and of [?Shkuro’s] combined group in a surprise raid. [?Star…]
+In the [Poltava and Kharkov] [districts], when we took the towns we captured much booty, locomotives and [railway cars]. In the Kupiansk direction we advanced to a point [twenty] versts [north of] Kupiansk. Northwest of Biriuch, [our] units captured the headquarters of Mamontov’s cavalry corps and of [?Shkuro’s] combined group in a surprise raid. [?Star…]
 
 ## Clear boundary
 

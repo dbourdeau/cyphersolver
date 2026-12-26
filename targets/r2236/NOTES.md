@@ -43,6 +43,11 @@ Catalogue item 218 (narrowed to R2236 when R2239 was read, outcome "attempted, o
 - [n/a] retry: nothing read
 
 ## Lead
+- KHA A35-199, "Minuten van brieven om in cijfer te zetten van Prins Willem aan zijn moeder Prinses Wilhelmina van
+  Pruisen" (1795, 1797-1798, 1800-1801, one cover, no scans online). Mark Prizmic (issue #3685) reports that the catalogue
+  note names a key on the cover (the alphabet and many names of persons and places) and drafts from 23 January to 30 December
+  1797, one of them (17 October) both in cipher and in clear. Copie No 2 is dated 20 March 1797. It has to be seen at the
+  archive. That the key is the one of Copie No 1 or No 2 is only a possibility.
 - Karl de Leeuw, "Johann Friedrich Euler (1741-1800): Mathematician and Cryptologist at the Court of the Dutch
   Stadholder William V", *Cryptologia* 25 (2001), 256-274, cited on the DECODE records for the cipher; paywalled, not
   seen. It may describe the Dutch lists.

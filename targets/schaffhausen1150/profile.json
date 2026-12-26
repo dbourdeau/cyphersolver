@@ -1,0 +1,118 @@
+{
+ "schema_version": 1,
+ "target": "schaffhausen1150",
+ "title": "A wheel of Hebrew letters: the Jewish calendar for nine years, Schaffhausen, Min. 48, front pastedown",
+ "documents": [
+  {
+   "id": "pastedown",
+   "read": "not applicable",
+   "shelfmark": "Schaffhausen, Stadtbibliothek, Ministerialbibliothek, Min. 48, front pastedown (e-codices)",
+   "year": 1150,
+   "date": "12th century",
+   "country": "Holy Roman Empire",
+   "language": "Hebrew letters as numbers",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 102,
+    "distinct": 7,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "e-codices image of the front pastedown",
+    "image_quality": "fair",
+    "notes": "102 letters, 18 of them rubbed and supplied from the calendar."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "not a cipher"
+  ],
+  "summary": "Not a cipher: the first seven Hebrew letters as numbers for the days of the week, one letter for each month.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 7,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The library catalogue (Gamper, Knoch-Mund and Stähli 1994, pp. 141-142) says \"Einträge in Geheimschrift\" and gives no reading. Not seen: Bruckner, Scriptoria VI (1952); Butz 1994; Isserles on Hebrew fragments in Switzerland.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "none",
+  "human_role": "Jacob Houtrouw directed the work and sent it (issue #3663). No person has compared the signs with the images.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), Dec 2026: transcription, key, reading, translation, for the contributor",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "The signs are seven Hebrew letters; in rows of 12 or 13 they go up by 1 or 2, as the weekday of a new month does.",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Maintainers: own calendar program (check_calendar.py). The rays fit nine years from autumn 1122, 1149 or 1247 and no other start between 1000 and 1299. Rays 1 to 5 and 7 were looked at on the e-codices image and agree by eye.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "not applicable",
+  "method": "not applicable",
+  "method_basis": "Hebrew letters used as numbers; a calendar table.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher",
+    "date": "2026-12-24",
+    "note": "Recognised the script and the calendar; transcription and tests, with Claude Opus 5.6 (issue #3663)"
+   }
+  ]
+ }
+}

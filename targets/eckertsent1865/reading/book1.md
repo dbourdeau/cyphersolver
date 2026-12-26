@@ -21,3 +21,19 @@ For Major General W. H. Emory, commanding Department West Virginia. By direction
 ## T20. Eckert to General L. C. Baker, Baltimore, 20 Oct 1865, 1865-10-20 (mssEC 18 p. 395)
 
 Your telegraph is received. The Secretary of War wishes you to keep a very close watch on the man referred to. Thomas T. Eckert, Acting Assistant Secretary of War.
+
+## T24. C. A. Dana to General Rosecrans, St. Louis, 1864-11-05 (mssEC 18 p. 223)
+
+3.30 p.m., 5. For Maj. Gen. W. S. Rosecrans. The Secretary of War directs the arrest at 10 a.m. on Monday morning next of the following named rebel agents and the seizure of their papers. Wm. Kendall and Captain Lewis Kennerly, St. Louis; John or Wm. Ritchie, Saint Joseph, Missouri; James Hunter, New Madrid, Missouri; Colonel Wm. Harper, Cape Girardeau. C. A. Dana.
+
+## T25. C. A. Dana to General Burbridge, Louisville, 1864-11-05 (mssEC 18 p. 223)
+
+3.30 p.m., 5. [For] Maj. Gen. Burbridge. The Secretary of War directs the arrest at 10 a.m. on Monday morning next of the following named rebel agent and the seizure of his papers. Captain M. J. Garrett, Louisville. Signed, C. A. Dana, Asst. Secy. of War.
+
+## T26. C. A. Dana to General J. F. Miller, Nashville, 1864-11-05 (mssEC 18 p. 223)
+
+3.30 p.m., 5. For Brigadier General J. F. Miller, Nashville. The Secretary of War directs the arrest at 10 a.m. on Monday morning next of the following named rebel agent and the seizure of his papers. Colonel Thos. T. Tunstall, Nashville. Signed, C. A. Dana.
+
+## T27. C. A. Dana to "Submit", Baltimore, 1864-11-05 (mssEC 18 p. 224)
+
+4 p.m., 5. For [Submit, open]. The Secretary of War directs the arrest at 10 a.m. on Monday morning next of the following named rebel agent and the seizure of his papers. Colonel Wm. Hamilton, Baltimore. Signed, C. A. Dana.

@@ -36,9 +36,24 @@ CUTS = {
 }
 
 
+
+# Checked dot mark on 193r (9^ = su on L11, already in CHECKS below) plus the two key_B
+# polyphone choices for 17 = da (a|da in key_B.txt) on L14 (Giordano) and L18 (da).
+# L20 (10^ on efetuassi) stays unmarked: blind inspection placed the dot on the preceding 6.
+CUTS_193R = {
+    (11, 74): '9^',
+    (14, 28): '17=da',
+    (18, 27): '17=da',
+}
+
 def read_codes(codes, marked=MARKED):
     result = []
     for sign in codes.split():
+        if '=' in sign:
+            code, value = sign.split('=', 1)
+            assert value in B[code].split('|'), (code, value)
+            result.append((code, value))
+            continue
         code = sign.rstrip('^')
         if sign.endswith('^'):
             value = marked[code]
@@ -116,6 +131,53 @@ def validate_pairs(rows, path):
 
 def mechanical():
     return [(label, [[unit] for unit in units]) for label,units in revised()]
+
+def revised_folio(folio, cuts):
+    data = sources()
+    rows, old, offsets = [], [], {}
+    stream = ''
+    for label, units in replay.decipher():
+        if label.startswith(folio + ':'):
+            offsets[int(label[-2:])] = len(stream)
+            stream += data[label]
+            old.extend(units)
+    positions = {0: 0}
+    pos = 0
+    for i, (code, _) in enumerate(old, 1):
+        pos += len(code)
+        positions[pos] = i
+    assert ''.join(c for c, _ in old) == stream
+    assert 'lo' in B['96'].split('|')
+    new = [(c, 'lo' if c == '96' else v) for c, v in old]
+    upper = len(stream)
+    for (line, start), codes in sorted(cuts.items(), reverse=True):
+        a = offsets[line] + start - 1
+        repl = read_codes(codes)
+        digits = ''.join(c for c, _ in repl)
+        b = a + len(digits)
+        assert b <= upper and digits == stream[a:b], (folio, line, start, digits)
+        new[positions[a]:positions[b]] = repl
+        upper = a
+    assert ''.join(c for c, _ in new) == stream
+    i = pos = 0
+    for line in offsets:
+        end = offsets.get(line + 1, len(stream))
+        units = []
+        while pos < end:
+            units.append(new[i])
+            pos += len(new[i][0])
+            i += 1
+        rows.append((f'{folio}:L{line:02}', units))
+    return rows
+
+
+def revised_193r():
+    return revised_folio('193r', CUTS_193R)
+
+
+def mechanical_193r():
+    return [(label, [[unit] for unit in units]) for label, units in revised_193r()]
+
 
 
 # Seed readings, separate from the checks. The 4^ seed is a restoration in
@@ -285,6 +347,12 @@ if __name__ == '__main__':
     if args.write:
         path.write_text(out, encoding='utf-8')
     assert path.read_text(encoding='utf-8') == out
+    rows_r = revised_193r()
+    out_r = ''.join(f'{label} {text_of(units)}\n' for label, units in rows_r)
+    path_r = D / 'marked_193r.txt'
+    if args.write:
+        path_r.write_text(out_r, encoding='utf-8')
+    assert path_r.read_text(encoding='utf-8') == out_r
     flat = [u for _,row in rows for u in row]
     print(len(rows),'rows,',len(flat),'units,',sum(v is None for c,v in flat),'unvalued,',
           sum(len(c) for c,v in flat if v is not None),'of',sum(len(c) for c,v in flat),'figures assigned')

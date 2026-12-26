@@ -114,13 +114,20 @@
    "kind": "literature search",
    "what": "DECODE, Cryptiana, HCPortal register and leads.json: no key or reading of this leaf.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": ["key matching"],
+   "what": "Issue #3824 (Jacob Houtrouw): blind copy, 68 of 68 signs; the sign PP is ll (margin qu'elle; f. 24 voleries), and all 17 signs match f. 24, Matignon's Cipher-1. Review: margin and the word voleries seen.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "partial",
   "key_file": "key.tsv",
-  "key_evidence": "The key is taken from the pair itself: 20 of 21 words agree with the margin. No text outside the pair has been tried.",
+  "key_evidence": "The key is taken from the pair itself: 19 of 20 words agree with the margin. By issue #3824 all 17 signs have the same value on f. 24 of the same volume (Matignon's Cipher-1); one of them, ll, was seen there in the review.",
   "method": "read from existing decipherment",
   "method_basis": "The margin note gives the text; the key was read off it.",
   "contribution": [
@@ -160,7 +167,8 @@
     "who": "bourdeau",
     "role": "pointer",
     "note": "Lead 11374, from the project's sweep of 20 December 2026."
-   }
+   },
+   {"who": "houtrouw", "role": "verification", "date": "2026-12-25", "note": "blind copy; one sign corrected (ll), the cipher identified on f. 24 of the same volume (issue #3824, with Claude Opus 5.6)", "source": "https://github.com/dbourdeau/cyphersolver/issues/3824"}
   ],
   "texts": [
    {
@@ -171,11 +179,11 @@
     "decryption": "decryption.txt",
     "contemporary": "margin.txt",
     "translation": "translation.md",
-    "cipher_words": 21,
+    "cipher_words": 20,
     "holes": 1,
-    "read_share": 0.952,
-    "reading_review": {"grade": "A", "by": "PR review of #3154 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "One French sentence, given by the decipherment of the time in the margin; the image (fr. 15567, view 106) agrees with the transcription of the three cipher lines and with the margin text. 20 of 21 words agree sign by sign; crons for croy is the one hole."},
-    "summary": "Camus doubts that this is their intention and fears it is worse than people think."
+    "read_share": 0.95,
+    "reading_review": {"grade": "A", "by": "PR review of #3154 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "One French sentence, given by the decipherment of the time in the margin; the image (fr. 15567, view 106) agrees with the transcription of the three cipher lines and with the margin text. 19 of 20 words agree sign by sign; crons for croy is the one hole. Corrected on 25 December 2026: qu'elle, not que ce (issue #3824)."},
+    "summary": "Camus believes that this is not their intention and fears that it is worse than one thinks."
    }
   ]
  }

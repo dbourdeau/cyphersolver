@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "beverningk1653",
+ "title": "Hieronymus van Beverningk to Johan de Witt, London, 30 June 1653 (not in the catalogue): two number passages left bare in the Thurloe State Papers",
+ "documents": [
+  {
+   "id": "bev30jun1653",
+   "read": "read in part",
+   "shelfmark": "Bodleian Library, MS Rawl. A 4 (as presumed in issue #3730, not checked); printed: Birch, Thurloe State Papers I (1742), pp. 308-309",
+   "date": "30 June 1653 N.S.",
+   "year": 1653,
+   "country": "United Kingdom",
+   "route": "Hieronymus van Beverningk to Johan de Witt",
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Birch prints 'new representatives' over the first passage only",
+    "partial": true
+   },
+   "length": {
+    "tokens": 86,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/collectionofstat01thur/page/n338/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3730); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Numbers 1-66 for letters in alphabetical order, two to eight numbers for one letter; higher numbers for names (330, not in this letter).",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 33
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "found": "during attempt",
+   "used": true,
+   "where": "The key only: R. Fruin, Brieven van Johan de Witt I (1906), p. 72 (reported in issue #3730, not seen). No decipherment of the long passage was found."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, worked the table out from Birch's gloss and compared it with the table printed by Fruin; the long passage then reads as Dutch (issue #3730).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: all numbers compared with the page images and decoded again; the table compared with targets/beuningen1653/key.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: 11 of 11 spelled words of three letters or more with the real key; 2,000 shuffled keys give none.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 86,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The table was printed by Fruin in 1906 (reported) and partly follows from Birch's own gloss of 1742.",
+  "key_evidence": "16 of 19 words come out whole and make one Dutch clause that continues the sentence; the other three have one number wrong by one digit.",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: the long passage read, key source pointed out (issue #3730).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3730"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1653",
+    "note": "The decipherment 'new representatives' over the first passage, printed by Birch.",
+    "source": "Thurloe State Papers I, p. 308"
+   }
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.842,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "16 of 19 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "Three words with one wrong number each: n[u], st[a]et, c[o]rten",
+    "blocker": "needs-physical-access",
+    "detail": "The manuscript would show whether the print or the copyist slipped."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "bev30jun1653",
+    "label": "Beverningk to De Witt, London, 30 June 1653 (Thurloe I pp. 308-309)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_words": 19,
+    "holes": 3,
+    "read_share": 0.842,
+    "summary": "The peace negotiation with England 'now stands at a crisis, to burst out shortly one way or the other'.",
+    "note": "3 holes in 19 cipher words: n[u], st[a]et and c[o]rten, one wrong number each.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3730 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A whole Dutch clause that goes on from Birch's sentence. 'nu' rests on a corrected number; 'eenen' stands twice in the cipher."
+    }
+   }
+  ]
+ }
+}

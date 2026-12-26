@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "target": "reyes1884",
+ "title": "Bernardo Reyes to President Manuel González, 6 July 1884: the candidate for governor of Zacatecas in cipher",
+ "documents": [
+  {
+   "id": "dli-1-84-1",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo DLI, DLI.1.84.1",
+   "date": "6 July 1884",
+   "year": 1884,
+   "country": "Mexico",
+   "route": "[Zacatecas] -> Mexico City",
+   "places": {
+    "from": "Zacatecas",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The archive's card says \"Sin traducción\"."
+   },
+   "length": {
+    "tokens": 20,
+    "distinct": 18,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/1/84/1/DLI.1.84.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "15 numbers and 5 code words. Compared with the scan in the review: the same."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator"
+  ],
+  "summary": "Numbers for syllables and letters in alphabetical order, and common words that stand for other words with the same first letter.",
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "sibling_key": "The syllable list of diaz1886 less 149 and of reyes1885 less 99."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor; \"Sin traducción\" on the archive's card.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext"
+  ],
+  "attack": "sibling key",
+  "human_role": "Jacob Houtrouw directed the work. No person has compared the numbers with the scan.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), run by Jacob Houtrouw"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "By the contributor: twenty syllables and four code words from three translated letters of 1884 in the same file.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "By the contributor: every one of the twenty is the number of the 1886 table less 149; that table gives the other syllables of the name.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: scan compared, 15 of 15 numbers the same; 28 of 28 values that the 1886 table has agree at +149; 151 = lla, which it lacks, is 250 in the 1885 table (Villarreal).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "values from translated letters and an existing table, not fitted"
+  },
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Values from three translated letters in the same file, completed from the 1886 and 1885 tables of the same list.",
+  "key_evidence": "All twenty syllables of 1884 are the 1886 numbers less 149. González's clear answer of 21 July 1884 (DLI.1.90.1) speaks of the governor's confidential talk with Reyes; it gives no name.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.714,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "5 of 7 words in cipher; read by the rule for texts under 40 words (two holes)",
+  "gaps": [
+   {
+    "item": "161 in Antonio",
+    "blocker": "illegible",
+    "detail": "clear on the page, but it is mu; 171 is o. A slip of the writer."
+   },
+   {
+    "item": "eliocopo",
+    "blocker": "no-key-material",
+    "detail": "elección from the sentence; no translated letter with this code word is known"
+   }
+  ],
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "note": "Issue #3648: transcription, values, reading and translation, made with Claude; CC BY 4.0.",
+    "date": "2026-12-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3648"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "The 1886 table (diaz1886).",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "agp1p7",
+    "role": "key or decipherment used",
+    "note": "The 1885 table (reyes1885), which gives lla.",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 10741: record and description.",
+    "date": "2026-12-13"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "dli-1-84-1",
+    "label": "Reyes to González, 6 July 1884",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.714,
+    "floor_used": true,
+    "cipher_words": 7,
+    "holes": 2,
+    "summary": "The President had told the governor of Zacatecas that unless Antonio Sánchez Castellanos was chosen as candidate, he would authorise a friend of Aréchiga.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3648 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Whole clear sentences, mostly in plain Spanish; the numbers were compared with the scan. The name Sánchez Castellanos rests on the key; the o of Antonio and the word elecciones are supplied."
+    }
+   }
+  ],
+  "notes": "The scan is linked, not copied; it belongs to CEHM-Carso."
+ }
+}

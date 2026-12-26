@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "target": "stomoniakov1921no559",
+  "title": "Boris Stomoniakov (via Berlin Mission) to Andrey Lezhava and Stanislav Mogilevsky, Berlin to Moscow, 23 June 1921: SWET Radiogram Nr 559 on founding the Russo-German Transport Company with HAPAG (Hamburg-America Line) for a bilateral freight monopoly (CAW-WBH I.301.8.660/2 pp. 102-103, catalogue 9155)",
+  "documents": [
+    {
+      "id": "caw-660-2-p102-103-cat9155",
+      "read": "not read",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 102-103",
+      "date": "1921-06-23",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 102-103 in I_301_8_660_2.pdf."
+      },
+      "length": {
+        "tokens": 149,
+        "distinct": 149,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=102",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 102-103, preserving all 149 groups verbatim including opener 42068 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4] over 768 payload digits (384 pairs), framed with opener 42068, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 2 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 149 groups from I_301_8_660_2.pdf pp. 102-103, aligned 25-group counters and dual SWET decimal indicators, applied 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 149 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 102-103.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 045 (width 26) and 768 payload digits (384 pairs, terminal zero fill = 2).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 768 payload digits via 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 31/88 exact words (35.23%) and 261/319 exact scored pairs (81.8%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation (z = 4.92, 0/5000 exceedances), 26-column transposition permutation (z = 7.15, 0/5000 exceedances), and 768-digit stream permutation (z = 7.45, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_2.pdf pp. 102-103): Two visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Magdziarz's hand: grp[40] 57281 -> 51281 (unbarred 1; restores курь[еро]м) and grp[138] 45729 -> 45129 (unbarred 1; restores один). grp[19] (p. 102 line 3 group 6) was visually verified at 220 DPI as 50034 (4th digit is clearly 3, matching 70348 on the same line, and required to decode германское; 50044 is a separate group at grp[44], line 7 group 2). Because 17 groups were dropped on the wire (14 before grp[5] and 3 before grp[34]), strict exact cipher-word share rises to 32/88 (36.4%), remaining under 45% (decoded, not read; blocker set to illegible).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4]; 32 of 88 cipher words are exact (36.36%, 263/319 scored pairs exact = 82.4%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (32/88 exact words = 36.4%, 263/319 exact pairs = 82.4%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification plus SWET Order 045 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 102-103"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9155"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 149 groups from I_301_8_660_2.pdf pp. 102-103, aligned SWET counters and dual indicators, applied 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page; some groups were corrected on 24-25 December 2026 after the maintainers compared the transcription with the one on that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "56 bracketed word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 102-103 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.3636,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 32 of 88 cipher words exact (36.36%), 56 marked, 0 unread, 0 unmarked (263/319 scored pairs exact = 82.4%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-2-p102-103-cat9155",
+        "label": "Boris Stomoniakov (via Berlin Mission) to Andrey Lezhava and Stanislav Mogilevsky, Berlin to Moscow, 23 June 1921: SWET Radiogram Nr 559 on founding the Russo-German Transport Company with HAPAG (Hamburg-America Line) for a bilateral freight monopoly (CAW-WBH I.301.8.660/2 pp. 102-103, catalogue 9155)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "decoded, not read",
+        "read_share": 0.363636,
+        "cipher_words": 88,
+        "holes": 56,
+        "summary": "Three-part Berlin-to-Moscow SWET Radiogram Nr 559 of 23 June 1921 (26-column Order `045` signaled by indicator `046`, `768` payload digits): (1) Trade Representative Boris Stomoniakov (No. 163/a) reports to Andrey Lezhava the founding of the joint Russo-German Transport Company (Derutra) with HAPAG (Hamburg-America Line) holding a bilateral freight monopoly between Soviet Russia and Germany with a decisive Soviet management vote; (2) notifies the NKID Cipher Department of six numbered dispatches sent by courier; and (3) confirms passing dispatch Nr 558 to Cheka foreign-intelligence representative Stanislav Mogilevsky."
+      }
+    ]
+  }
+}

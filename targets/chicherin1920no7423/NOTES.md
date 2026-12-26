@@ -1,8 +1,8 @@
 # Chicherin’s SALAMBO dispatch 7423
 
-Status: in progress
+Status: in progress. Read in part: 33 of 68 words (48.5%) stand whole in the key output; 35 are corrected.
 
-The Warsaw intercept preserves **471 written positions in 95 groups**, with eight ambiguous letters masked. A provisional 25-column order on a fitted 480-position layout yields an editorial reading in which Chicherin asks Kopp to convey instructions to Lapinsky about a probable trip to Danzig and about Polish support for military opponents. The profile records the text as `decoded, not read`. [Literal projection](decryption.txt) · [Frozen reading](evidence/frozen-reading.md)
+The Warsaw intercept preserves **471 written positions in 95 groups**, with eight ambiguous letters masked. A provisional 25-column order on a fitted 480-position layout yields an editorial reading in which Chicherin asks Kopp to convey instructions to Lapinsky about a probable trip to Danzig and about Polish support for military opponents. The profile records the text as `read in part` (33 of 68 words exact = 48.5%; 34 spans need repair, 1 unresolved). [Literal projection](decryption.txt) · [Frozen reading](evidence/frozen-reading.md)
 
 ## Witness and transcription doubts
 
@@ -20,7 +20,7 @@ The first language pass saw the projection alone. Its 79 frozen spans include 33
 
 - The exact missing-slot arrangement remains open. The five-position band and the short-group padding are model conventions. Both written short groups and the genuine ink masks remain in the transcription.
 - The predecessor, Lapinsky’s full name, the destination and several damaged words would benefit from a matching clear witness. Dispatch 7422 on the preceding sheets gives no secure textual join. Dispatch 7424 lacks a usable reading for comparison.
-- The order has been demonstrated against this dispatch and its shuffled refits. Reuse on independent cipher traffic remains to be tested.
+- The 35 corrected words have not been compared with the scan again - blocker: workable; part 6, PDF pp. 9–10.
 
 ## Escalation
 
@@ -37,3 +37,9 @@ The first language pass saw the projection alone. Its 79 frozen spans include 33
 Polish radio intercept staff made the surviving copy. Daniel Bourdeau’s catalogue identified the witness and its signed close. Andrew Beling directed the research and contributed the transcription, provisional order and editorial reading with AI agents. Craig Vander Galien and collaborators’ SALAMBO work and tttzqw with Gemini 4 Carbon’s Stomoniakov study supplied precedents for scoring, transliteration and analysis. The latter study contributed to the shared corpus recipe. [Catalogue 6888](https://cyphersolver.com/solve/6888.html) · [Kopp telegrams](https://cyphersolver.com/kopp1920.html) · [Stomoniakov](https://cyphersolver.com/stomoniakov1921.html)
 
 GPT-6.2 Sol (high) produced the manuscript transcription and projection-first reading in separate passes, compared neighboring wires and checked the reproducibility package. GPT-6.3 Astra (high) coordinated the research, ran the original column searches and checked the recorded refits.
+
+## Verification & 5,000-Trial Control Upgrade (2026-12-25)
+
+- **Official replay (`docs/_replay.py --check`)**: **`0` unmarked (`0.0%`)**, `result: reproduces`. The tool prints `33/64` words: it leaves out four words that begin with a masked letter. They are holes, so the count is **33 of 68 (48.5%)**.
+- **Non-circular 5,000-trial control (`control.py`)**: General Russian Latin-transliteration bigram control over 5,000 random 25-column permutations yields `obs = 0.54404` vs `null = 0.30283 ± 0.02163`, **`z = +11.15`**, **`0/5,000` ties** (`verdict: pass`).
+- **Cross-dispatch key transfer**: This 25-column SALAMBO Family 79 order also gives Russian on another telegram, `salambo1920no462` (catalogue 6896, PR #3833).

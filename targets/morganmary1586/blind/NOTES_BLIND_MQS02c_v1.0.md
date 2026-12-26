@@ -1,0 +1,6 @@
+# Blind reading notes v1.0 25Dec2026
+1. Method: full-size image viewed in 3 overlapping horizontal crops per row at 2x, plus 3.5x zooms on doubtful areas (x1150-1450 L2; x240-640, 640-1110, 1100-1500, 1480-1880, 1850-2250 L3; x560-1000 and 1800-2240 L5).
+2. Block choice: the page is continuous cipher with English interlinear glosses; no separate block is visible near y=1400. I took the cipher row whose band contains y=1400 (L1, starting "TW S5 DA Z3") as block line 1, and transcribed L2-L6 as the target. L1 is given for context and alignment only.
+3. Gloss influence: low. I did not read the glosses for content and did not use them to choose any sign. They did influence: (a) treating the '+' insertion marks and the overbars above H (L1, L3) and above DL GM (L3, L4) as non-cipher or gloss marks; (b) awareness that the glosses exist may have made me look harder at gaps. Estimate under 5% of tokens touched, none decided by gloss content.
+4. Doubtful tokens: dotted vs plain I not split; E8 vs g-shape not split; B vs flat DL possibly one sign; LB DL GM triple could be one compound sign; PX (L4 end) may be two signs (N7 + RH); TW I in L6 ('RC TW I GM') could be Z3; 'DS SL I' in L3 end could be triple slash + I.
+5. Token counts are measured in RESULT, not here.

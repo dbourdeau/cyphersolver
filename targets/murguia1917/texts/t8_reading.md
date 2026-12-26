@@ -1,0 +1,5 @@
+# 25 March 1917, XI/481.5/76, part 3, PDF p. 100
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling as sent.
+
+El Superintendente de Trenes Militares de esta División, en mensaje fechado ayer, me dice de Torreón lo que sigue: «⟦Hoy salió Gral. Amaro con sus fuerzas a Bermejillo con⟧ instrucciones de hacer ⟦únicamente exploraciones alrededor ese lugar⟧. Desea conocer ⟦sus nuevos planes sobre la campaña⟧ para tomar ⟦parte con sus fuerzas, si usted lo cree conveniente⟧.» No viendo el objeto de ⟦tales exploraciones a cinco leguas de Torreón⟧, me permito indicar a esa Superioridad que no creo ⟦de ninguna manera oportuna ni eficaz la cooperación de dichas fuerzas en la forma establecida⟧, pues en caso de que existiera una franca ⟦cooperación⟧ debería ser, como lo he solicitado, ⟦mediante un violento avance al⟧ {norte} ⟦para⟧ llegar a la ⟦zona donde verdaderamente son⟧ {necesarias} no solo las ⟦exploraciones, sino una activa campaña en combinación⟧ con mis ⟦fuerzas, que la han venido desarrollando sin descanso⟧. Salúdolo muy respetuosamente. El General J. de las O. M., F. Murguía.

@@ -1,0 +1,8 @@
+# States General to Marcellus de Swart, St Petersburg, 6 July 1750: English translation
+# Of the whole text, in cipher and in clear, as the clear copy of the time gives it. Not limited to the words that the code gives (see 1750_reading.md).
+
+Extract from the register of the resolutions of the High and Mighty Lords the States General of the United Netherlands. Monday, 6 July 1750.
+
+Received a missive from Mr de Swart, envoy at the court of Her Majesty the Empress of all Russia, written at St Petersburg on the 16th of last month and addressed to the Griffier Fagel, sending with it a copy of the petition which the Senators and Ministers of Poland together, with the Primate at their head, had presented to His Royal Polish Majesty and had supported with the strongest spoken representations in favour of the freedom of the Duke of Courland; this petition had been accompanied by an emphatic letter from the King of Poland to Her Imperial Majesty. The missive says that the Chancellor had already several times declared to him that he was surprised that he still had no resolution of Their High Mightinesses to intercede there for the Duke, in concert with the ministers of the courts of London and Vienna; and that they would be glad there if it came in as soon as possible, because the time until the Polish Diet would be short.
+
+Upon deliberation it has been resolved to write back to Mr de Swart that Their High Mightinesses wish and desire that the said Duke of Courland may be set at liberty by Her Russian Imperial Majesty; and that to reach that end he shall, in concert with the ministers of Her Imperial Majesty and of His Majesty of Great Britain, make such representations as he shall judge can be of use, the method being left to his prudence.

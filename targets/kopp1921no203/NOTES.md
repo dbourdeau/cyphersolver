@@ -1,6 +1,6 @@
 # kopp1921no203: Viktor Kopp (relaying Mikhalsky Nr 92 of 7 April) to Georgy Chicherin, Berlin to Moscow, 9 April 1921: SWET Radiogram Nr 203 on French Envoy Panafieu's intervention in the Polish cabinet crisis over Upper Silesia (CAW-WBH I.301.8.660/3 pp. 107-109, catalogue 6274)
 
-Status: in progress (24 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `42 / 77 = 54.55%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `096`; `291 / 336 = 86.6%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `49 / 77 = 63.64%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `096`; `305 / 336 = 90.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -14,7 +14,7 @@ Relayed by Viktor Kopp in Berlin (Radiogram Nr 203 of 9 April 1921; intelligence
 
 ### Deciphered Text (`reading.md`)
 
-> Нр девяност[о] [д]ва от Ми[ха]льско[го] из Б[ю]лл. М. [И]. Д. се[д]ьмого апр[е]ля. [П]равительст[ве]нныи [к]риз[и]с ослож[н]яетс[я] [в]мешательством ф[ра]нц[уз]с[к]ого посла Панафие добив[ше]гося и даже офици[а]льнаго опровержения в пресе слухов о кр[и]зисе. П[о]д угро[з]ою [не]по[д]держ[ки] Польши в [Си]ле[з]ском вопросе П[ана]фие требует оставлени[я] теперешняго кабинета в особе[н]ности [Са]пеги и Стечковскаго а та[к]же нероспускания Се[и]ма до конца года. [П]илсудски[и] ввиду етого не [п]риня[л] отст[а]вки Стечков[с]кого и требует от [него] остават[ь]ся на по[с]ту по к[ра]и[не]и мере до рати[ф]икации решения Силезскаго вопроса. П[р]од. [с]лед.
+> Нр девяност[о] два от Мих[а]льско[го] из Б[ю]лл. М. [И]. Д. се[д]ьмого апр[е]ля. [П]равительст[ве]нныи [к]риз[и]с ослож[н]яетс[я] [в]мешательством ф[ра]нцу[з]скаго посла Панафие добившагося и даже официальнаго опровержения в пресе слухов о кризисе. П[о]д угро[з]ою непо[д]держ[ки] Польши в [Си]ле[з]ском вопросе П[ана]фие требует оставлени[я] теперешняго кабинета в особе[н]ности Сапеги и Стечковскаго а та[к]же нероспускания Се[и]ма до конца года. [П]илсудскии ввиду етого не приня[л] отставки Стечков[с]кого и требует от [него] остават[ь]ся на по[с]ту по краинеи мере до рати[ф]икации решения Силезскаго вопроса. П[р]од. [с]лед.
 
 ### English Translation (`translation.md`)
 
@@ -30,12 +30,13 @@ Relayed by Viktor Kopp in Berlin (Radiogram Nr 203 of 9 April 1921; intelligence
 
 ## Transcription doubts
 
+- Scan-verification pass (25 Dec 2026, 220 DPI crops of pp. 107–109): corrected 14 handwritten `9`/`2`, joined `51`/`57`, `1`/`7`, and `5`/`3` slips (`72157→72151`, `57063→51063`, `20368→90368`, `20972→90972`, `20701→20101`, `12220→12290`, `55716→55116`, `28397→28597`, `85700→85100`, `57584→51584`, `20843→90843`, `19557→19551`, `57213→51213`, `90030→90050`); remaining discrepancies (e.g., `23072`, `45763`, `15719`, smudged `22932`) match the ink on the intercept sheet and remain bracketed — read: verified against 220 DPI scan; checked: image, decode.
 - Counter intervals (`00025` at 26, `00050` at 53, `00075` at 79, `00100` at 104, `00125` at 131) reveal single duplicated wireless groups in Blocks 1, 2, and 5 (`drop_duplicate_group_indices: [14, 49, 109]`) and 1 missing group in Block 4 (`insert_masked_group_before_raw_indices: [86]`), yielding exact dual-indicator payload length `682` (`341` pairs, `fill=3`) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 - Pre-reform genitive endings (`официальнаго`, `теперешняго`, `Стечковскаго`, `Силезскаго`) and single-`с` `в пресе` appear verbatim in the enciphered Russian stream and are preserved unemended — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 
-- 35 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 107-109 with no parallel NARA M316 or Moscow outgoing copy staged
+- 28 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 107-109 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 
@@ -57,3 +58,7 @@ The writer's 9 is often taken for 2, and a 1 joined to a 5 for 7:
 - p. 109: `19557` looks like `19551` (*кризисе*); `57213` looks like `51213` (*Сапеги*).
 
 The other groups with a 2, a 9, or a 7 after a 5 have to be compared too.
+
+### Scan-check resolution (25 Dec 2026)
+
+All 149 groups on CAW-WBH I.301.8.660/3 pp. 107–109 were re-verified at 220 DPI on 25 Dec 2026, confirming all 9 maintainer-flagged digits plus 5 additional `2`/`7`/`9`/`51`/`5` misreadings (p. 107: `72157→72151`; p. 108: `57063→51063`, `20368→90368`, `20972→90972`, `20701→20101`, `12220→12290`, `55716→55116`, `28397→28597`, `85700→85100`, `57584→51584`, `20843→90843`; p. 109: `19557→19551`, `57213→51213`, `90030→90050`), raising exact words from 42/77 (54.5%) to 49/77 (63.6%) and exact scored pairs from 291/336 (86.6%) to 305/336 (90.8%) with 0.0% unmarked differences.

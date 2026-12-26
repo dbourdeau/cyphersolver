@@ -1,12 +1,72 @@
 # Count of Siruela to Philip IV, Genoa, 19 May 1638 (catalogue 755, item EST,LEG,3594,156)
 
-Status: read in part (17 Dec 2026: 87 of 94, 92.6%, sure words only, on the corrections of sign check G; the committed files still
-give 89 of 94 until they are recoded. A contemporary plain copy of this letter, 3594,153, was reported on 16 Dec 2026: see the last section).
+Status: read (25 Dec 2026: 93 of 94 cipher words, 98.9%, sure words only; for the maintainer to confirm). 87 words are given by the key.
+Six are sure only by a contemporary plain copy of the same letter, 3594,153: **the text was already known in clear in the bundle**. One hole, code 197.
+Details in "Recount of 25 Dec 2026" below; sections dated earlier keep the figures of their date.
+Before: read in part (17 Dec 2026: 87 of 94 on the corrections of sign check G; 89 of 94 on the files as then committed).
 Before: read in part (18 Nov 2026, recounted over cipher words, sure words only: 89 of 94, 94.7%; 87 of 94, 92.6%, on the corrected files). Was read (Brice Dudout, 28 Oct 2026; 93 of 94 words read in their sense, 89 certain, 3 probable, 1 restored, 1 unresolved; Daniel Bourdeau's 95% rule).
 The sign sheet of 18 Dec 2026 (section "Human comparison of five signs") is not applied: its reader is the contributor, not independent.
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#genes-1638
+
+## Recount of 25 Dec 2026
+
+Asked for by the maintainer on PR #2742 (22 Dec 2026) as a separate change, with the #710 and sheet G recodes. Rule: cipher words only,
+sure words only; what makes a word sure is stated for each word in `validation/153_alignment.tsv`, column `sure_by`. Percentages are
+truncated, not rounded (87 of 94 is 0.9255, so 0.925 here; earlier entries wrote 0.926).
+
+| what makes the word sure | words | which |
+|---|---|---|
+| the key, and the plain copy 153 has the same word | 84 | see the table file |
+| the key only; the copy has another word | 3 | no. 2 el (copy: al), no. 40 provisiones (copy: provision), no. 64 muchas (copy: nueuas) |
+| the plain copy only | 6 | no. 3 marqués, 45 aquí, 65 instancias, 69 haciendo, 81 faltando, 87 quien |
+| nothing: hole | 1 | no. 29, code 197 |
+| **sure** | **93 of 94 (98.9%)** | |
+
+- **By the key alone: 87 of 94 (92.5%), under the bar.** The class rests on the copy, by answer 1 of 17 Dec 2026 (last sections): a word the
+  plain text beside it gives, and that the signs do not contradict, is read.
+- Method of the six words: read from an existing clear text, not deciphered. No key value is taken from 153; `key_K3f.tsv` is unchanged.
+- The three words where the copy differs stay sure because the key gives them. The maintainer decided this for no. 40 (answer 2);
+  nos. 2 and 64 were not known to him then, and we apply the same answer to them. If all three were holes: 90 of 94 (95.7%);
+  if only nos. 2 and 64: 91 of 94 (96.8%).
+- [haciendo] is the weakest of the six: code 205 has no value in K3f, so only the copy gives it here. K3k (`targets/philip1638`) has
+  205 = haciendo as well, not re-derived here.
+- 197 stays a hole: the copy has "Don Fran[cis]co[?] de M[e]lo[?]", abbreviated under blotted ink.
+- The extent becomes *read*: over 95%, one scattered code open, escalation done. `first_break` is left as it was; the maintainer said he
+  would look at it once 153 was filed (#2531).
+
+**Correction to the transcription of 153.** `validation/153_plain.txt` had "el Marques" (L2) and "las muchas Instancias" (L6). The saved image,
+enlarged, has "al Marques" and "las nueuas Instancias". The reader who was blind to the cipher had both right on 21 Dec 2026; we kept
+the other reading and did not mention the difference. So 153 confirms **90** of the 94 words, not 92, and it is a parallel text with three
+different words, not a word-for-word copy. The readers of 153 are three AI readings; no person has checked them against the image.
+
+**Recodes.** `transcription.txt`: L01 8 -> 8̶; L04 ot -> et; L04 16 added after ux; L06 it -> ut; L08 32 17 -> 32 12; L10 8 -> 8̂ (241 signs, before
+240). Of the 87 words given by the key, three depend on these recodes (me, fuese, municiones). The recodes come from a sheet read by the
+contributor; the copy has the same three words. `decryption.txt` is the key applied to the new transcription, sign by sign. `reading.md`:
+marks removed from the six words and from me; "con que tenía" is now "con quien tenía".
+
+**Sign sheet of 25 Dec 2026.** Read by a different person from Brice, who had not seen the reading (initials kept on file). The rule is the one
+hashed before the sheet of 18 Dec (SHA-256 49ffe7b0...0402d). It asks for four witnesses out of four; the printed sheet carried two, both answered
+correctly, so it is two witnesses short of its own rule. Whether that is enough is for the maintainer. Answers:
+
+| place | answer | bearing |
+|---|---|---|
+| L06, second 86 of `86 17 86 36` | hooked 86 | aquí |
+| L11, first 86 | hooked 86 | quien |
+| L04, e/o | et | me; agrees with the recode |
+| L08, 12/17 | 17 | against the recode |
+| L08, 32/37 | 37 | would spell "instansias": by the rule the word stays probable |
+
+Not counted, and no word of the recount rests on it. By the rule, without 153, it would give 89 of 94 (94.6%), under the bar. Five target signs, so
+no `sign_check` (eight needed). The answers of Brice Dudout to the same rule (18 Dec) stay "not applied: contributor, not independent".
+
+## Transcription doubts
+
+- 12 or 17 (L08, `32 12 m`) - read: 12; checked: image, decode, transcription; readers disagree: 12 on sheet G and in three AI looks (17 and 25 Dec), 17 on the sheets of 16, 18 and 25 Dec. 12 has no value in the key, so the word instancias rests on the copy 153 alone. Not settled.
+- 32 or 37 (L08, before it) - read: 32; checked: image, decode; 37 for the reader of 25 Dec and for an AI look of 18 Dec, 32 for the human reader of 18 Dec and an AI look of 25 Dec; 32 = ci fits the copy's "Instancias". Not settled.
+- 86 plain or hooked (L06, L11) - read: 86; checked: image, decode, transcription; hooked for the reader of 25 Dec and for the AI looks; Brice Dudout answered plain on 18 Nov, hooked on 16 and 18 Dec. Not settled. The key has no hooked 86 and none is added; aquí and quien rest on the copy 153.
+- et or ot (L04) - read: et; checked: image, decode, transcription; e on sheet G and on the sheets of 18 and 25 Dec; the copy has "me". Settled.
 
 ## Document
 
@@ -22,8 +82,8 @@ In the spring of 1638 the Spanish ambassador at Genoa had to lay in munitions on
 Entry 755 lists 20 cipher letters (1638-1651). For the 1638 letters of Velasco y la Cueva the bundle EST,LEG,3594 keeps
 contemporary plain copies next to most of them: 143/142, 146/145, 147/144, 158/157, 160/159, 169/168 (and, per our
 inventory, 149/148, 151/150, 165/164). These are existing decipherments and were used only to rebuild and test the key.
-**3594,156 has no plain copy** among items 3594,110-242 (PARES records surveyed one by one): it is the reading contributed here.
-Corrected 17 Dec 2026: Brice Dudout reports that 3594,153 (PARES 3586887) is a plain copy of 156 (issue #2531; last section).
+3594,156 was first said to have no plain copy among items 3594,110-242 (28 Oct 2026). That was wrong: 3594,153 (PARES 3586887) is a
+plain copy of it, found by Brice Dudout on 16 Dec 2026, after the reading (issue #2531; last sections).
 The letters of 1643-1651 (3598, 3600, 3602, 3637) are in other ciphers and were not attempted.
 
 ## System
@@ -60,11 +120,13 @@ was on lines whose plain copy had not been opened (later pages of 169 for K3c an
 
 ## Reading
 
-First published decipherment, to our knowledge (no plain-text copy found among items 3594,110–242). Rule applied: Daniel Bourdeau’s, 95% of the words read from the sense. Cipher part: 94 words (“V. M.” counted as two); certain 89 (94.7%), probable {x} 3 (3.2%: marqués, me, faltando), restored from the sense [x] 1 (1.1%), unresolved ‹…› 1 (1.1%); read from the sense: 93/94 = 98.9%.
+Count of 28 Oct 2026, superseded by the recount of 25 Dec 2026 above. First published decipherment, to our knowledge; a plain copy of the time, 3594,153, was found afterwards. Rule applied: Daniel Bourdeau’s, 95% of the words read from the sense. Cipher part: 94 words (“V. M.” counted as two); certain 89 (94.7%), probable {x} 3 (3.2%: marqués, me, faltando), restored from the sense [x] 1 (1.1%), unresolved ‹…› 1 (1.1%); read from the sense: 93/94 = 98.9%.
 
 Files: `transcription.txt`, `decryption.txt` (each line and its token values), `reading.md` (Spanish), `translation.md` (English).
 
 ## Notes
+
+Written 28 Oct 2026. The marks on marqués, me, faltando and haciendo were removed on 25 Dec 2026 (recount above).
 
 - The Marquis Pallavicino. The bundle keeps, as nos. 154 and 155, the copy of a letter from the “marqués Pablo Jerónimo Pallavicino” to Velasco dated 25 May 1638 (PARES): presumably the sequel. “Palavesín” is the Spanish form of the name, spelled syllable by syllable in the cipher (an 45 x 16 37 ß).
 - {marqués}. Code sign 250 stands for “marqués de Leganés” in Medina de las Torres’s letter of 20 April 1638 (3594,146, aligned with its plain copy 145). Here the sense (“se le ofrecían”, “mandarle”, “que cumpla”, all singular) points to one man, Pallavicino: we read “el marqués” and mark it as probable.
@@ -92,16 +154,17 @@ On A and B the reader remarked that the hooked 86 and the plain 86 are the same 
 
 Effect the answers would have had, sure words only (not applied). Before the sheet (corrections of sheet G): 87 of 94 = 92.6%; filed files: 89 of 94 = 94.7%. With the sheet: 90 of 94 = 95.7%. The counts stay at the filed level and {me} stays probable.
 
-Limits (analysis, not fact). One human reader, who is the contributor of the reading and who has seen the earlier sheets of these signs: not an independent reader. The sheet has fewer than 8 questions on this letter, so it is not a `sign_check` and none is added. The sheet's crops are not republished. The sheet-G corrections (et, ut, the sign missing at the end of L04) are not recoded in `transcription.txt`.
+Limits (analysis, not fact). One human reader, who is the contributor of the reading and who has seen the earlier sheets of these signs: not an independent reader. The sheet has fewer than 8 questions on this letter, so it is not a `sign_check` and none is added. The sheet's crops are not republished. The sheet-G corrections were recoded in `transcription.txt` on 25 Dec 2026.
 
 ## Remaining gaps
 
-- Code 197 (the person in whose absence Pallavicino was to pay) and code 205 (restored as "haciendo") occur only here (blocker: open-codes).
+- Code 197 (the person in whose absence Pallavicino was to pay) occurs only here; the copy 153 has a blotted abbreviated name (blocker: open-codes).
+- Closed 25 Dec 2026: code 205, haciendo by the copy 153.
 
 ## Escalation
 
 - [x] siblings: parallel decipherments in AGS Estado 3594 supplied and checked the key.
-- [x] clear-pages: 3594,153 reported as the plain copy of 156 (Brice Dudout, 16 Dec 2026, issue #2531); to be transcribed into validation/.
+- [x] clear-pages: 3594,153 reported as the plain copy of 156 (Brice Dudout, 16 Dec 2026, issue #2531); transcribed into validation/ on 21 Dec 2026, corrected on 25 Dec 2026.
 - [x] known-keys (17 Dec 2026): K3k of `targets/philip1638` (Philip IV to Siruela, 20 Nov 1638, same Genoa family, 219
   rows) lists 205 = haciendo with source C06, which its header gives as values learnt on the pairs 151/150 (not re-derived
   here), so [haciendo] has support outside the sense; 197 is not in K3k and stands unvalued in 3594,312 too (philip1638
@@ -149,7 +212,7 @@ private; its content for each question is in `sign_check/sheet-G-results.tsv`. N
 ß' is a sign of its own, f); 1 unresolved (the first sign of L01 is a barred 8, a sign with no value, probably a null). No
 value of `key_K3f.tsv` is contradicted, and nothing was added to the key.
 
-**Not yet done.** What the answers contradict is to be recoded or marked in the reading first. The four corrections and the
+**Not yet done (18 Nov 2026; done on 25 Dec 2026).** What the answers contradict is to be recoded or marked in the reading first. The four corrections and the
 new marks ({aquí}, {quien}, {instancias}, the barred 8) are applied in our local copy only; `transcription.txt`,
 `decryption.txt` and `reading.md` here are unchanged. The published reading "con que tenía" should read "con {quien} tenía".
 On the corrected local copy: 87 sure, 5 probable, 1 restored, 1 unresolved of 94 words (87/94 = 92.6 % sure; 92/94 read by
@@ -204,6 +267,8 @@ after reading). The key was recovered here from other pairs and is unaffected; w
 break is for the maintainer (`outcome.first_break`).
 
 ## Clear copy 3594,153
+
+Written 21 Dec 2026. Corrected 25 Dec 2026: 153 confirms 90 words, not 92, and three differ (recount above); the recount is now applied.
 
 AGS Estado leg. 3594 no. 153 (PARES 3586887) is a letter entirely in plain Spanish, signed (Count of Siruela, "Genova y Mayo 19 de 1638"), with the same text as the cipher 156: the same two plain passages and, between them, the 94 cipher words in the same order. It is a parallel plain text of the same dispatch, not a desk decipherment of 156 (nothing on the sheet ties it to one). It is transcribed in `validation/153_plain.txt` (Opus reading, not blind; second reading by Fable, blind to the cipher; uncertain readings listed in its header) and aligned word by word in `validation/153_alignment.tsv`.
 

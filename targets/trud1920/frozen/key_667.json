@@ -16,8 +16,8 @@
   ],
   "p045": [],
   "p094": [
-   6,
-   3
+   4,
+   1
   ]
  },
  "second_copy_pairs": {
@@ -30,39 +30,70 @@
   "6957": [
    39.2,
    5.4,
-   98.9,
-   -30.4
+   97.3,
+   -27.5
   ],
   "6965": [
    32.1,
    3.2,
-   25.0,
-   -35.1
+   16.9,
+   -27.6
   ],
   "p020": [
    89.1,
    2.3,
-   161.1,
-   -163.9
+   175.7,
+   -156.0
   ],
   "p045": [
    61.5,
    3.9,
-   125.6,
-   -73.0
+   128.6,
+   -67.4
   ],
   "p074": [
    58.5,
    3.6,
-   116.6,
-   -63.6
+   116.8,
+   -63.9
   ],
   "p094": [
    51.1,
    4.3,
-   95.3,
-   -87.8
+   109.8,
+   -78.5
   ]
  },
- "note": "Apply added to the final layer of key.json. Each shift is added to the received pair modulo 100. Gap widths count unread pair positions, including unpaired figures. Second-copy positions are one-based within the indicated segment of no. 98."
+ "note": "chart_631 is the 29-letter Polish Cipher Bureau base grid from CAW I.301.8.631/2 pp. 30 and 66 (confirmed +2 by Trud III on p. 15, and independently for 77=ж by targets/trud1920no39): it sets 53=х and 77=ж, keeps 83=ц and 87=ф, and leaves blank cells 23 and 27 as well as spurious gloss pairs unvalued. frozen/key.json remains untouched as the original p. 45 gloss record. Each shift is added to the received pair modulo 100. Gap widths count unread pair positions, including unpaired figures. Second-copy positions are one-based within the indicated segment of no. 98.",
+ "chart_631": {
+  "13": "е",
+  "17": "ы",
+  "21": "я",
+  "25": "о",
+  "29": "к",
+  "33": "д",
+  "37": "с",
+  "39": "ч",
+  "41": "ь",
+  "43": "у",
+  "45": "г",
+  "47": "и",
+  "49": "н",
+  "53": "х",
+  "55": "р",
+  "57": "в",
+  "59": "ш",
+  "63": "з",
+  "65": "щ",
+  "67": "м",
+  "69": "б",
+  "73": "ю",
+  "75": "т",
+  "77": "ж",
+  "79": "п",
+  "81": "а",
+  "83": "ц",
+  "85": "л",
+  "87": "ф"
+ }
 }

@@ -1,9 +1,10 @@
-# Catalogue 11035, 11038, 11041, 11042, 11050: five cipher letters of Giuseppe Mazzini to Alfonso Giarrizzo, 1870
+# Catalogue 11035, 11038, 11041, 11042, 11050 and four uncatalogued letters: nine cipher letters of Giuseppe Mazzini to Alfonso Giarrizzo and Antonino De Leo, 1870
 
-Status: read in part, open avenues. One cipher word = one printed group, everywhere in this folder. 59 of 66 cipher words give the reading exactly
-(7 holes); 285 of 299 cipher numbers give the reading's letter (docs/_replay.py). By letter: 11038 read (no hole); 11042 and
-11050 read by the short-text floor; 11041 read in part (5 holes in 27 words, all misprints or slips); 11035 decoded, not
-read (its two cipher words are names not yet identified). Mazzini's bare code numbers for people and places are a
+Status: read in part, open avenues. One cipher word = one printed group, everywhere in this folder. 73 of 80 cipher words give the reading exactly
+(7 holes); 340 of 352 cipher numbers give the reading's letter (docs/_replay.py). By letter: 11038 and 11050 read (no hole); 11042
+read by the short-text floor; 11041 read in part (5 holes in 27 words, all misprints or slips); 11035 decoded, not
+read (its two cipher words are names not yet identified). Four letters were added on 25 Dec 2026 (warrofua, issue #3935): three read, and
+VMMMMCCLXXIII read by the short-text floor. Mazzini's bare code numbers for people and places are a
 separate code with no key and are left out of the count (Remaining gaps).
 
 ## What it is
@@ -21,7 +22,15 @@ and Cosenza, a congress, and Mazzini's warning that the rising of a people must 
 | 11038 | [Genova], 26 aprile 1870 | 12 | 0 | read |
 | 11041 | [Genova], 21 maggio [1870] | 27 | 5 | read in part |
 | 11042 | [Genova], 2 giugno [1870] | 16 | 1 | read (floor) |
-| 11050 | [Genova, .... luglio 1870] | 9 | 1 | read (floor) |
+| 11050 | [Genova, .... luglio 1870] | 9 | 0 | read |
+| VMMMDCCCCLVI, to De Leo | 26 luglio [1870; the edition: 1869] | 3 | 0 | read |
+| VMMMMCCXL | [Genova, .... giugno 1870] | 3 | 0 | read |
+| VMMMMCCLX | [Genova], 26 luglio 1870 | 1 | 0 | read |
+| VMMMMCCLXXIII, to De Leo | [Genova], 2 agosto [1870] | 7 | 1 | read (floor) |
+
+The four letters of issue #3935 are bare rows of Malcolm McBratney's census (88:135, 89:290, 89:334, 89:352); none is in the catalogue. Two are to Antonino De Leo, also of Messina, so the key
+was shared by the Messina group, as Mazzini's letter of 1 July 1870 to the "Fratelli di Messina" says. VMMMDCCCCLVI is dated [1869] in the edition, but it speaks of the Franco-Prussian war and
+the Lanza ministry and belongs to July 1870. VMMMMCCLXXIII tells how the attempt in Milan of July 1870 failed.
 
 ## The system and the key
 
@@ -36,7 +45,7 @@ dell'Ermengarda." That is the chorus for Ermengarda in Manzoni's tragedy Adelchi
   (sarà) and 11041 g26 alati (the Reggio surname Alati), and I.15 = m gives "mia" (with "treccie" it would be e).
   Correction from the maintainer's review of this PR; our first version used "Sparse".
 - Line VI starts "Guardo", not Manzoni's "Sguardo": six groups need VI.1 = g, VI.6 = o, VI.12 = n (goccia, noi, giorn.,
-  congr., un, luog.). With "Sguardo" 50 of the 59 checkable words still read, but those nine do not (control.py). This is
+  congr., un, luog.). With "Sguardo" 51 of the 60 checkable words still read, but those nine do not (control.py). This is
   Mazzini's copy of the key (or his memory), fixed by the groups, not chosen by us.
 
 Two more letters in the same volume name this key: p. 170 (to Osvaldo Gnocchi Viani, 14 May 1870), where Mazzini, without
@@ -45,6 +54,8 @@ Fratelli di Messina, 1 July 1870): "della cifra fondata sul Coro d'Ermengarda".
 
 The "Dizionario" of the same letter is the number code: bare numbers such as 19., 20., 44. stand for places or people
 (11035 says so: "che chiameremo d'ora innanzi 70.").
+
+Lines VII-XV of the chorus (Manzoni's printed text) were added on 25 Dec 2026. Line XV is used twice, in two letters: vince[re] and conv[egno] (warrofua, issue #3935). No group uses lines VII-XIV.
 
 ## Transcription doubts
 
@@ -65,16 +76,30 @@ names. Each misprint is a hole in the count; none was changed to make the word.
 - 11042 g07 `II.1.V.1.V.2.6.12.` - read: #####; checked: image, decode, transcription (second reader); page image p. 212-213 (leaf = page + 13); key gives sgilo; not read.
 - 11042 g08 `IV.1.12.` - read: da; checked: image, decode, transcription (second reader); page image p. 212-213 (leaf = page + 13); printed 'IV.1.12.?' (question mark of the sentence).
 - 11042 g12 `I.2.3.4.9., etc.` - read: part.; checked: image, decode, transcription (second reader); page image p. 212-213 (leaf = page + 13); printed '19.I.2.3.4.9.'; 19 is a code number (also '19.7.' earlier in the letter).
-- 11050 g01 `III.18.19.8., etc.` - read: ###.; checked: image, decode, transcription (second reader); page image p. 326-327 (leaf = page + 13); key gives dap., an abbreviation not identified.
+- 11050 g01 `III.18.19.8., etc.` - read: dap.; checked: image, decode, transcription; page image p. 326 (leaf = page + 13); as printed. dap[prima], 'first of all' (warrofua, issue #3716): "Quanto a me, dapprima domando un congresso".
 - 11050 g04 `I.12.16.III.3.4., etc.` - read: cont.; checked: image, decode, transcription (second reader); page image p. 326-327 (leaf = page + 13); printed '19.I.12.16.III.3.4.'; 19 is a code number.
 Two readers: Claude's image transcription and the Gemini agent's (made separately) agree group for group in all five
   letters. No blind sheet: the text is clean print, not handwriting.
-- none other: every other group gives, with the key, a word that fits its sentence.
+- none other: every other group of the first five letters gives, with the key, a word that fits its sentence.
+
+Letters added from issue #3935:
+
+- vmmmmccxl.g01 `IV.10.4., etc.` - read: bo.; checked: image, decode, transcription; a name cut short; probably Bo[zzetti], whom the edition supplies for "B." in the letter of 26 July 1870 (warrofua). Not certain.
+- vmmmmccxl.g02 `III.11.2.3., etc.` - read: men.; checked: image, decode, transcription; the same letter has "a Men[otti]" in clear.
+- vmmmmccxl.g03 `3.15.14.18.` - read: nord; checked: image, decode, transcription; goes on with line III.
+- vmmmmcclx.g01 `XV.3.20.12.16.2., etc.` - read: vince.; checked: image, decode, transcription; line XV of the chorus, "Leva all'Eterno un candido".
+- vmmmmcclxxiii.g02 `I.18.16.7.` - read: bol; checked: image, decode, transcription; a place or a person; not settled.
+- vmmmmcclxxiii.g03 `IV.3.2.17., etc.` - read: mis.; checked: image, decode, transcription; the edition's note on the page names G. Missori among the signers of the Milan appeal.
+- vmmmmcclxxiii.g05 `I.15.18.1.5., etc.` - read: [miss].; checked: image, decode, transcription; p. 339, from the scanned text; key gives mbss; 19 for 18 gives miss[ori]. A hole until the page image is read.
+- vmmmmcclxxiii.g06 `I.5.3.4.8.18., etc.` - read: sareb.; checked: image, decode, transcription; p. 340, from the scanned text; not seen on the image.
+- vmmmmcclxxiii.g07 `19.15.8.20.IV.2.12.6., etc.` - read: imediat.; checked: image, decode, transcription; p. 340, from the scanned text; goes on with line I; not seen on the image.
 
 ## Remaining gaps
 
-- 11041 (five holes), 11042 g07 (sgilo), 11050 g01 (dap.) - blocker: needs-physical-access. Saffi's copies in the Museo del
+- 11041 (five holes), 11042 g07 (sgilo) - blocker: needs-physical-access. Saffi's copies in the Museo del
   Risorgimento, Rome, would show whether the slip is the copyist's or the printer's.
+- VMMMMCCLXXIII g05 (key gives mbss, read [miss].) - blocker: workable: read p. 339 of vol. LXXXIX on the page image; the number may be 19, not 18. g06 and g07 (p. 340) should be read there too.
+- VMMMMCCXL g01 (bo.) and VMMMMCCLXXIII g02 (bol): names cut short, not settled - blocker: open-codes.
 - 11035, two names (castelai, calf.) - blocker: workable. Lead (from the Gemini agent), footnote checked 17 Dec 2026 in the
   edition's text: letter VMMMMCXLI (to Niccolò Le Piane, a Napoli, [Genova] 16 Apr 1870, p. 95) has "Mi duole
   dell'orefice: (1)", and footnote (1) reads "Alessandro Castellani, romano (1824-1883), esule fino dal 1853. Dal 1867
@@ -105,6 +130,7 @@ Checklist (write-up, 17 Dec 2026):
 
 - 11035, two names (castelai, calf.): find a source tying Alessandro Castellani (footnote to VMMMMCXLI, p. 95, checked
   17 Dec 2026) to Giarrizzo, and look for a Calf[...] in the Messina network in the volume's index.
+- VMMMMCCLXXIII g05-g07: compare the scanned text with the page images of vol. LXXXIX pp. 339-340.
 - The bare code numbers: a list of Mazzini's 1870 Dizionario numbers, if one survives.
 
 Details:
@@ -114,23 +140,23 @@ Details:
   key and scored against Italian word lists (wordfreq). 11041 g16 (III. missing) and g17 (12 for 1.2; one change also gives
   arte, note, alte, but "agite" is the word the letter uses twice around it) are the changes stated above. g03 pre[s]en and
   g06 trabo[c]ca[n]do need a letter added, not a number changed (Mazzini's shortened spelling or the copyist's). g24 ocgir
-  gives no word with one change. 11042 g07 sgilo gives only stilo, which does not fit. 11050 g01 dap. gives dal, dai,
-  dar with one change; none is adopted.
+  gives no word with one change. 11042 g07 sgilo gives only stilo, which does not fit. 11050 g01 dap. is now read
+  dap[prima], as printed (25 Dec 2026).
 - Other keys: the holes were decoded with Byron, Foscolo and Berchet's Clarina as well: nothing.
 - Second witness: none; the edition prints Saffi's copies only. Next step: ask the Museo del Risorgimento for scans of
   Saffi's copies of 11041 and 11042.
 
 ## Counting
 
-One cipher word = one printed group (66). Where a group runs over two words (11041 "[nel] centr.", 11042 "a decisione")
-it counts once. 39 of the 66 groups carry ", etc."; 34 of the 59 that match are Mazzini's own abbreviations, counted as read when every number gives the letter
+One cipher word = one printed group (80; the figures in this paragraph are for the first five letters, 66). Where a group runs over two words (11041 "[nel] centr.", 11042 "a decisione")
+it counts once. 39 of the 66 groups carry ", etc."; 35 of the 60 that match are Mazzini's own abbreviations, counted as read when every number gives the letter
 he wrote; treating them as holes would give 25 of 66.
 
 ## Checks
 
-- `python3 replay.py --write`; `python3 docs/_replay.py mazzini1870giarrizzo --check`: words 66, exact 59: reproduces (every
+- `python3 replay.py --write`; `python3 docs/_replay.py mazzini1870giarrizzo --check`: words 80, exact 73: reproduces (every
   difference marked).
-- `python3 control.py`: 59/59 checkable words with the key; 2000 line-wise shuffles: mean 0.05, max 2.
+- `python3 control.py`: 73 of 73 checkable words with the real key; 2000 line-wise shuffles give mean 0.07, max 3.
 - `docs/_check_profile.py`: valid. `docs/_check_terms.py`: 0. `docs/_check_reading.py`: last line in the PR.
 
 ## Who
@@ -138,3 +164,7 @@ he wrote; treating them as holes would give 25 of 66.
 William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) found the key named in Mazzini's letters
 and made the first transcriptions. Anthropic Claude Opus 5.5 (lead) checked the key letter and every group on the page
 images and wrote this folder.
+
+Reading of 11050 g01 (25 December 2026): warrofua, with Claude (issue #3716; CC BY 4.0, statement in issue #3600).
+
+Four letters of 1870 (25 December 2026): warrofua, with Claude (issue #3935; CC BY 4.0). Groups g05-g07 of VMMMMCCLXXIII were found in the review.

@@ -1,6 +1,10 @@
 # Duplessis-Mornay to Walsingham, May 1583: "L'Estat du Roy de Navarre et de son party en France" (ff. 263r-264r) and the end of his "Discours" (f. 264v) (BL Harley MS 1582 ff. 263-264; DECODE R8505)
 
-Status: read in part, open avenues (20 Dec 2026, headline figure set 23 Dec 2026: ff. 264r-264v about 590 of 663 cipher words, 0.89; 630 of 663, 0.950, with about 40 words whose look-alike sign only the 1824 print settles; ff. 263r-263v not re-read)
+Status: read in part, open avenues (24 Dec 2026: ff. 264r-264v 632 of 663 cipher words, 0.953, after blind shape tests; ff. 263r-263v 129 of 159 cipher words; four sides 761 of 822, 0.926)
+
+**24 Dec 2026, ff. 263r-263v re-read (`reread_263/`).** The two inherited transcriptions were aligned with no. XLIX of the 1824 print, disputed places looked at on R8010, and 21 changed or doubtful signs put to a blind AI reader among 158 control signs (156 exact), with protocol, word list and scoring script hashed before (local hashes only; not a held-out test). **129 of 159 cipher words** (263r 67/77, 263v 62/82); key unchanged. Four sides together 761 of 822 (0.926): still read in part. The inherited transcriptions were wrong in places the clear image settles (e.g. 263r 1.12 opens 'devant'; 263v 4.3 'ou trois'). No second hostile review of the words counted on the base.
+
+**24 Dec 2026, blind shape tests (`blind_shapes/`).** Two blind shape tests on the R8010 images (blind_shapes/), each protocol, answer sheet and scoring script hashed before the reading (local hashes only, no outside timestamp; not a held-out test). A fresh AI reader, shown single signs and anonymous shape charts and no key, word or print, read 177/177 and 148/148 control signs; 74 of the 75 tested words that rested on a doubtful shape and 10 former holes came out as the key and the print require; a second test confirmed 44 of 45 further words and withdrew one. Result: 632 of 663 cipher words (0.953) on ff. 264r-264v; ff. 263r-263v not re-read.
 
 **20 Dec 2026, ff. 264r-264v re-read against the print and the images.** Dudout's transcription was decoded and
 aligned clause by clause with the 1824 print (`print_reread/align.py`, `print_xlix.txt`, `print_xlviii.txt`); every
@@ -9,7 +13,7 @@ place where decode and print part was looked at on DECODE R8010 P3/P4 at full re
 `print_reread/key_print.json`), changed after the held-out test and so not covered by it. The new line-by-line
 reading is `print_reread/reading_264.md`: **about 590 of 663 cipher words read (0.89)**; guided by the print 630 of 663 (0.950), 264r 252/259, 264v 378/404;
 before 533/666 (0.800). About 40 of the 630 rest on the reader's first-choice shape, which the print
-confirms, without a re-look at the image in this pass; since 23 Dec 2026 they are held as holes, and 590/663 is the figure used (review of PR #2838). ff. 263r-263v
+confirms, without a re-look at the image in this pass; from 23 Dec 2026 they were held as holes, and 590/663 was the figure used (review of PR #2838). **Superseded on 24 Dec 2026** by the blind shape tests above: 632 of 663 (0.953), 264r 254/259, 264v 378/404. ff. 263r-263v
 were not re-read, so the class stays read in part. Access: the archive.org download host answered 403 to the
 proxy; the stream view of the same item served the text. No source needed Claude in Chrome.
 
@@ -238,10 +242,10 @@ braces (his 96 probable words; a few braced words also carry a restored letter),
 
 ## Remaining gaps
 
-- ff. 263r-263v cipher clauses (169 cipher words, not counted) - blocker: workable; not re-read against the print: a word alignment of the b28 decode gives 28 of 83 (263r) and 30 of 86 (263v) words differing from the print before image work; the same pass as 264r-264v would let them be counted
-- about 40 words of ff. 264r-264v read on the first-choice shape, not re-examined on the image (mostly 264v 3.38-3.46), held as holes in the count of about 590/663 (0.89) - blocker: workable; check them in close crops; with them the count is 630/663 (0.950)
-- unresolved and probable words of f. 264v (‹exices›, ‹pernumieuq›, ‹Beluevre›, ‹roa›, ‹parta›, ‹eu›, ‹deefie›, ‹aparende›, ‹tau›, ‹suoset›, ‹baones›, ‹simcomoder›, ‹ces›; {desseings}, {armee}, {quand}, {france}, {despende}, {les}) - blocker: workable; most sit in clauses the print omits or rewords (3.1-3.5, 3.24, 3.39-3.47); signs seen, the decode gives no word
-- the x-sign and the writer's slips (perple[x], au[x], ceu[x], eu[x], l'e[x]ecuteur; conseil[s], establi[s], desquel[s], [d]emeure, esloigne[r], [n]e, [d]issuada, [c]este, s[e]ul) - blocker: illegible; slips of the writer and signs lost in the gutter, seen on the image; the x look-alikes cannot be told from Pi or the ne bar at the image's resolution
+- 30 words of ff. 263r-263v not counted (`reread_263/reading_263.tsv`) - blocker: workable; signs with no chart in the blind test (Gh of seneschaussee, the q of Navarre and qu'ils), a dot chart below the bar (fors, fonde), written doubts not tested, and places where the signs seen do not give the printed word (Pezenas, Adge, Leucate, couvertement, principaulte, Orange)
+- sauoir 3.48, tenoit 3.11, laissee and traitee 3.39, estats 3.11, armee 3.27, emploie[e] and ai[l]leurs 3.46: holes since 24 Dec 2026 - blocker: workable; the lone-bar sign may be s (conseils, desquels, estats, laisses, traites in the print): a key change suggested by the print, not applied
+- unresolved words of f. 264v (‹exices›, ‹pernumieuq›, ‹Beluevre›, ‹roa›, ‹parta›, ‹eu›, ‹deefie›, ‹aparende›, ‹tau›, ‹suoset›, ‹baones›, ‹simcomoder›, ‹ces›) - blocker: workable; most sit in clauses the print omits or rewords (3.1-3.5, 3.24, 3.39-3.47); signs seen, the decode gives no word
+- the x-sign and the writer's slips (perple[x], au[x], ceu[x], l'e[x]ecuteur; conseil[s], desquel[s], [d]emeure, esloigne[r], [d]issuada, s[e]ul) - blocker: illegible; slips of the writer and signs lost in the gutter, seen on the image; the x look-alikes cannot be told from Pi or the ne bar at the image's resolution
 - doubtful names and words in the clear text of all four sides, marked [?…] - blocker: illegible; fine secretary hand at the photograph's resolution
 - code 6 ("[6] doit remedier", 3.24, one token) - blocker: no-key-material; probable the Queen, but the clause is not in the print and nothing else fixes it. The other codes are fixed by the print (81, 21, 51, 72, 99, 36, 57), and 26 and 721 are not codes (see "The nomenclator numbers")
 
