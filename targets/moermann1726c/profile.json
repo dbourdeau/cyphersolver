@@ -262,7 +262,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 399,
+   "entries": 402,
    "kinds": [
     "syllables",
     "common words",
@@ -276,12 +276,12 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "sibling_key": "torring1726 and moermann1726 (used)",
-  "notes": "entries counts key.tsv: 384 values of the sibling folders, 15 new. A lying knot in the numbers is an 8. Single capital letters among the numbers (A, J, M, N, V, U) seem to mean nothing and are left out of the reading."
+  "notes": "entries counts key.tsv: 384 values of the sibling folders, 15 new from the context, 3 from glosses on images 005, 006 and 243 (not in this draft). A lying knot in the numbers is an 8. Single capital letters among the numbers (A, J, M, N, V, U) seem to mean nothing and are left out of the reading."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No words above the numbers and no decipherment on images 055-174. The dispatch received in Munich was not seen. In print, Rosenlehner (1906) used originals received in Munich for the talks of 1725-26; whether these texts are quoted was not checked.",
+   "where": "No words above the numbers and no decipherment on images 055-174; the rest of the volume has them only on other letters (images 005, 006, 008, 009, 243). The dispatch received in Munich was not seen. In print, Rosenlehner (1906) used originals received in Munich for the talks of 1725-26; whether these texts are quoted was not checked.",
    "used": false
   },
   "inputs": [
@@ -301,14 +301,15 @@
    "verification/images-116-167/tools/mesures159d_ext.py",
    "verification/images-116-167/tools/batir159d.py",
    "verification/images-116-167/tools/batir159d_ext.py",
-   "verification/images-168-174/tools/batir159e.py"
+   "verification/images-168-174/tools/batir159e.py",
+   "verification/images-005-243/outils/mesurer159g.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 4,
+  "sessions": 5,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -420,19 +421,29 @@
    "kind": "literature search",
    "what": "Repository, pull requests, issues, one web search: no earlier reading found. A book, Der Staatsmann, whose notes cite reports of Mörmann of 1726, was not consulted, nor DECODE and Cryptiana.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "The rest of the volume looked at for words written above the numbers; found on three other letters (images 005-006, 008-009, 243). The key, frozen before these images were opened, agrees with 206 of 217 glosses read alike by two blind copies (best of 200 shuffled keys 0.087). 237 za confirmed: five probable words become sure. No gloss for 403, 405, 1013 or 1065.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.915,
+  "fraction_read": 0.917,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 2211/2414; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 2216/2414; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "384 of 399 values from torring1726 and moermann1726; 15 new from the context.",
+  "method_basis": "384 of 402 values from torring1726 and moermann1726; 15 new from the context; 3 from glosses elsewhere in the volume, not used in this draft.",
   "first_break": false,
-  "key_evidence": "The frozen key, without its guessed values, scores -2.598 on 1619 pairs of numbers without decipherment (best of 200 shuffled keys -3.457), -2.494 on 1130 pairs of images 091-114 (-3.317), -2.462 on 129 pairs of images 116-134 (-3.183) and -2.275 on 101 pairs of images 135-167 (-3.216). The 15 values from context have no such evidence.",
+  "key_evidence": "On three other letters of the same volume the frozen key agrees with 206 of 217 words and syllables written above the numbers at the time (best of 200 shuffled keys 0.087). On the draft itself the frozen key, without its guessed values, scores -2.598 on 1619 pairs of numbers without decipherment (best of 200 shuffled keys -3.457), -2.494 on 1130 pairs of images 091-114 (-3.317), -2.462 on 129 pairs of images 116-134 (-3.183) and -2.275 on 101 pairs of images 135-167 (-3.216). The 15 values from context have no such evidence.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -458,7 +469,7 @@
    {
     "item": "values given from the context (Rhein, Brandenburg, Braunschweig, Leopold, Trouppen, französisch ...)",
     "blocker": "workable",
-    "detail": "letters with words above the numbers may confirm them"
+    "detail": "letters with words above the numbers may confirm them; those of Wien 159 do not have these numbers"
    },
    {
     "item": "9, 90, 1065, 1175",
@@ -467,7 +478,7 @@
    {
     "item": "the piece that begins on image 174 right",
     "blocker": "workable",
-    "detail": "a title page on the points of Cologne and Bavaria for joining the peace made at Vienna; what follows it, after image 174, was not seen"
+    "detail": "a title page on the points of Cologne and Bavaria for joining the peace made at Vienna; the next page is in clear; the piece was not copied"
    },
    {
     "item": "dispatch as received in Munich",
@@ -494,8 +505,8 @@
     "summary": "Ten Bavarian articles for joining the alliance of Hanover, argued point by point with Saint-Saphorin and the {French} ambassador: the peace treaties, religion, no war against the Emperor, two millions and subsidies, a retreat to France, another land, Bavaria's Spanish claims. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 1184,
-    "holes": 104,
-    "read_share": 0.912,
+    "holes": 101,
+    "read_share": 0.914,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {
@@ -511,8 +522,8 @@
     "summary": "The courts of the Empire, the breaking off of the negotiation, Lorraine and the Austrian succession, who might be Emperor after Charles VI, a neutral Bavaria, a decision of the {Diet} against war in {Germany}. Reported talk; words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 948,
-    "holes": 84,
-    "read_share": 0.911,
+    "holes": 82,
+    "read_share": 0.913,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {

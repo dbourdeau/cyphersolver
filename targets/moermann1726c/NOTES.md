@@ -1,6 +1,6 @@
 # Vienna, 24 April 1726 (BayHStA, Gesandtschaft Wien 159): a long Bavarian draft on the alliance of Hanover, read in part with the key of `torring1726` and `moermann1726`
 
-Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). A third postscript, of 26 April (images 168-174), has only 17 pairs, too few to test. Sheets 2 to 55 and the three postscripts give 2,414 cipher words: 2,211 sure (0.915), 150 probable, 43 supplied, 10 open.
+Status: in progress; read in part. The volume has now been searched for pages with words written above the numbers (26 December 2026): five images have them, and the frozen key agrees with **206 of 217** of those words and syllables (0.949; best of 200 shuffled keys 0.087). The other volumes of this code have only been sampled. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). A third postscript, of 26 April (images 168-174), has only 17 pairs, too few to test. Sheets 2 to 55 and the three postscripts give 2,414 cipher words: 2,216 sure (0.917), 145 probable, 43 supplied, 10 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder follows `moermann1726b` (PR #4009, images 019-054 of the same volume), which holds sheet 1 of this draft. The key comes from `torring1726` (PR #3991) and `moermann1726` (PR #3996), and through them from `moermann1725b` (#3970), `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -28,9 +28,9 @@ Image 115 right ends "wie es auch obge-" and image 116 left goes on "dachter": *
 
 **The third postscript** begins on image 168 right, with the note "26 Aprils 1726" at its foot, and closes on image 174 left: "Wienn den 26 april 726". Two earlier endings, both dated 26 April 1726, are struck out (images 171 right and 172 left): it was carried on twice.
 
-**Image 174 right is another piece**, in clear: a title page, "Puncta des Chur Cöllnisch: und Chur bayrisch [?] zu dem Spannisch: zu Wien geschlossnen friden", with nothing else on it. What follows it was not seen.
+**Image 174 right is another piece**, in clear: a title page, "Puncta des Chur Cöllnisch: und Chur bayrisch [?] zu dem Spannisch: zu Wien geschlossnen friden", with nothing else on it. The next page (images 175 and 176, the same page twice) is in clear German; it was looked at, not copied.
 
-**Is there a clear text of the time?** None on images 055-174: no words above the numbers, no decipherment. The dispatch received in Munich is filed elsewhere and may carry one.
+**Is there a clear text of the time?** None for this draft: no words above the numbers on images 055-174, no decipherment elsewhere in the volume. The dispatch received in Munich is filed elsewhere and may carry one.
 
 ## What the draft says
 
@@ -131,6 +131,27 @@ With a French model the same pages score lower: -3.095 (images 116-134) and -3.1
 
 **The copies.** On images 116-134 they agree on every number that is counted. On images 135-167 the coordinator settled ten lines with cipher numbers, in the text or struck, on the image and with the key known (`settled-places-ext.tsv`). One of them matters: on image 141 right both copyists saw two pairs of strokes around 51; they are a sign of insertion, and copy B took them for 11. Three numbers rest partly on the sense: 1030 and 252 in the blotted margin of image 140 right, and 30 on image 167 right.
 
+### Images 005-243: the words written above the numbers
+
+The rest of the volume (images 001-054 and 175-244) was looked at on 26 December 2026 for words written above the numbers. Three letters received in Vienna have them:
+
+| Images | Letter | Glossed places counted | Key agrees |
+|---|---|---|---|
+| 005 right, 006 left | Elector Max Emanuel to Mörmann, Munich, 2 January 1726, German | 161 | 153 |
+| 008, 009 left | Count Törring to Mörmann, Munich, 15 February 1726, French | 33 | 33 |
+| 243 right | a letter from Munich, 19 July 1726, German; the signature was not read | 23 | 20 |
+| together | | **217** | **206** (0.949) |
+
+This is a check from outside the text. The key of 399 numbers had not used these pages. Protocol, key, accepted spellings and programs were hashed before the coordinator opened the images (`verification/images-005-243/GEL-0.txt`), the choice of pages before the copies, the copies before the score. The protocol's author knew from the search report which pages have such words and that 1060 and 1061 are among them. Two blind copies; a place counts when both have the same number and the same gloss. Values of grades C and D are left out. Best of 200 shuffled keys: 0.087. Required: 60 places, 0.80, and 0.30 above the controls.
+
+The 11 misses are listed in `verification/images-005-243/PLACES.md`. Most are short forms or spellings; one or two are not settled. No place shows that a value of the key is wrong.
+
+**What it changes.** 237 *za* has a gloss read alike by both copies: grade D to B. Five words of the report rested on it alone (*hazard*, *bezaige*, *zaigen*, *bezahlet*, *ausgezaiget*) and are now sure: 2,216 instead of 2,211. 21 *k* and 153 *ke* go from C to B, which changes no count. New: 711 *kan* and 1130 *voll* (B), 320 *om* (C). None of the three occurs in this draft.
+
+**What it does not settle.** The glosses on 415 (*Befelch*), 1166 (*wie*), 1122 (*unter*) and 250 (*zi*) suit the key by the sense, but were not read safely without it; they stay in grade D. The 15 values given from the context on these pages (403, 405, 1013 and the others) do not occur there. Nor does 1065 have a gloss anywhere: it stands once more without one in the margin of image 237 (draft of 11 May 1726).
+
+**Limits of the search.** It was done by eye, by an AI agent. Images 005, 006, 008, 009, 011, 019-054, 237 and 243 were seen at 2000 pixels, the others outside 055-174 at 900; the glosses of image 243 can be seen at that size, but a faint one could be missed. The numbers without glosses on images 175-242 were not copied. Images 055-174 were not searched again; the two blind copies at 2000 pixels show no words above the numbers there.
+
 ### Images 168-174
 
 A fourth protocol, with the same key of 399 numbers, was hashed before any of these images was opened (`verification/images-168-174/GEL-0.txt`), the choice of pages before the copies (`GEL-0b.txt`), the copies before the score (`GEL-1.txt`).
@@ -143,7 +164,7 @@ None of the 15 values given from the context appears, nor 1065.
 
 ## Key (`key.tsv`)
 
-399 numbers: 384 frozen, 15 new. **All 15 come from the context (grade D).** The first 11, from images 055-090:
+402 numbers: 384 frozen, 15 new from the context (grade D), and 3 from the glosses of images 005-243, which do not occur in this draft. **None of the 15 is confirmed by a gloss.** The first 11, from images 055-090:
 
 - 505 *gegen*: the drafter struck out *ge-ge-n* and wrote 505 above it.
 - 1023 *Rhein*: three places, "am [1023] in Niderland", "gegen dem [1023] funffzig tausent Mann"; next to 1022 *Regensburg*.
@@ -155,7 +176,7 @@ Four more, from images 091-114, untested: 1013 *Reichstag* (three places, "bei d
 
 **1065 is left open** (six places): a prince or state with an envoy in Vienna and "a strong support behind it, namely France". Savoy or Sardinia would suit, but only outside history points there.
 
-**357 seems to be *ander* rather than *anderer***: "die [357]-e negotiation", "von [357]-en", "mit ein [357]". The published value is left in the key.
+**357 seems to be *ander* rather than *anderer***: "die [357]-e negotiation", "von [357]-en", "mit ein [357]". On image 006 left the gloss is twice "ander". The published value is left in the key.
 
 **330 *ud*** was a guess of `torring1726`, from a French sentence and its place in the order of the code. Here it stands twice after *i*, in *iud* (Jud): once before *Wertheimer*, once alone. That supports it. It stays in grade D.
 
@@ -171,14 +192,14 @@ In `reading/`, words in bold are in cipher. Every probable, supplied or open wor
 
 | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
-| images 055-090 | 1184 | 1080 | 78 | 22 | 4 | 0.912 | 0.978 |
-| images 091-114 | 948 | 864 | 60 | 18 | 6 | 0.911 | 0.974 |
+| images 055-090 | 1184 | 1083 | 75 | 22 | 4 | 0.914 | 0.978 |
+| images 091-114 | 948 | 866 | 58 | 18 | 6 | 0.913 | 0.974 |
 | image 115 | 55 | 51 | 3 | 1 | 0 | 0.927 | 0.981 |
 | images 116-134 | 115 | 111 | 3 | 1 | 0 | 0.965 | 0.991 |
 | images 135-166 left | 58 | 54 | 3 | 1 | 0 | 0.931 | 0.982 |
 | postscript, 25 April | 31 | 31 | 0 | 0 | 0 | 1.000 | 1.000 |
 | postscript, 26 April | 23 | 20 | 3 | 0 | 0 | 0.869 | 1.000 |
-| together | 2414 | 2211 | 150 | 43 | 10 | 0.915 | 0.978 |
+| together | 2414 | 2216 | 145 | 43 | 10 | 0.917 | 0.978 |
 
 The postscript of 25 April is a piece of its own and is marked *read*. The report as a whole stays *read in part*, though images 116-134 alone pass 0.95.
 
@@ -202,16 +223,16 @@ Taken from the lists of settled places under `verification/`; the key was known 
 
 ## Remaining gaps
 
-- values given from the context (Rhein, Brandenburg, Braunschweig, Leopold, Trouppen, französisch ...) - blocker: workable; letters with words above the numbers may confirm them.
+- values given from the context (Rhein, Brandenburg, Braunschweig, Leopold, Trouppen, französisch ...) - blocker: workable; letters with words above the numbers may confirm them; those of Wien 159 do not have these numbers.
 - 9, 90, 1065, 1175 - blocker: open-codes.
-- the piece that begins on image 174 right - blocker: workable; a title page on the points of Cologne and Bavaria for joining the peace made at Vienna; what follows it, after image 174, was not seen.
+- the piece that begins on image 174 right - blocker: workable; a title page on the points of Cologne and Bavaria for joining the peace made at Vienna; the next page is in clear; the piece was not copied.
 - dispatch as received in Munich - blocker: needs-physical-access; not online; may carry a decipherment.
 - Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [ ] clear-pages: not finished, the volume was seen only in part. none on the images used; the pages with words above the numbers in Wien 156 (`torring1726`) were used. The dispatches received in Munich are not online.
+- [x] clear-pages: 26 Dec 2026. All 244 images of Wien 159 looked at (limits under Test, "Images 005-243"); words above the numbers on images 005, 006, 008, 009 and 243, copied and compared with the key: 206 of 217. None on the draft itself. Those of Wien 156 (`torring1726`) were used before. Wien 147, 149, 153, 154, 158, 160 and 161 have only been sampled. The dispatches received in Munich are not online.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
 - [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Rosenlehner, *Kurfürst Karl Philipp von der Pfalz und die jülichsche Frage 1725–1729* (1906, archive.org, poor OCR), uses the originals received in Munich: it cites a report of Mörmann of 31 October 1725 as partly in cipher and tells of the talks with Saint-Saphorin and Richelieu. So part of the contents of 1725-26 has been known to historians since 1906. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: values added from words above the numbers and from the context; the latter count as holes.
@@ -219,4 +240,4 @@ Taken from the lists of settled places under `verification/`; the key was known 
 
 ## What remains
 
-What follows the title page on image 174 right; words above the numbers somewhere for 1065, 1013, 403 and 405.
+The piece that follows the title page on image 174 right; words above the numbers for 1065, 1013, 403 and 405, which must come from another volume.
