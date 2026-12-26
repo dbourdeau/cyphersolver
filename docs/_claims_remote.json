@@ -77,6 +77,20 @@
     "login": "nithinnagarajan",
     "name": "Nithin N."
    },
+   "body": "### Catalogue number\n\n11843\n\n### Or a page on the site\n\n_No response_\n\n### Who is working on it\n\nNithin Nagarajan\n\n### Agent and model\n\nClaude Code, Claude Opus 5.5. Claude does the transcription, the analysis and the checks; no person has checked them.\n\n### Plan\n\n1. Prior art: Nuntiaturberichte II,1 (the editor's note and the letter of 2 April 1560 quoted there), Tomokiyo, DECODE, and the literature on the papal ciphers of the 1560s.\n2. Transcribe the five printed lines (about 165 figures and signs) from the edition on archive.org, and record what the print cannot show.\n3. Look for key material first: other Hosius letters of 1560-1561 in cipher with their decipherments, and the papal secretariat's keys of those years.\n4. Then a ciphertext-only attack: homophonic and nomenclator models scored with the repository's Latin and Italian language models. With so few signs, a result will be reported only with a control against random keys.\n\nI will report what does not work as well.\n\n### How long\n\nAbout a week\n",
+   "createdAt": "2026-12-26T22:11:23Z",
+   "number": 4327,
+   "title": "Working on: catalogue 11843",
+   "updatedAt": "2026-12-26T22:11:23Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/issues/4327"
+  },
+  {
+   "author": {
+    "id": "U_kgDOC_-7nw",
+    "is_bot": false,
+    "login": "nithinnagarajan",
+    "name": "Nithin N."
+   },
    "body": "### Catalogue number\n\n11646\n\n### Or a page on the site\n\n_No response_\n\n### Who is working on it\n\nNithin Nagarajan\n\n### Agent and model\n\nClaude Code, Claude Opus 5.5. Claude does the transcription, the analysis and the checks; no person has checked the images yet.\n\n### Plan\n\nBuilding on targets/seggerde1540 (PR #3057), without rewriting it:\n\n1. Look at the date line of the July letter on the image, for the question in #3057 (pencil date 15 July against \"Montag nach Margarethe\", 19 July 1540).\n2. A second, blind transcription of the 19 cipher passages from the Arcinsys images, compared with the frozen one by script; reread R11 (*bürger*), R19 (*bost*) and the sign read as p at full size.\n3. The rest of Stephan Schmidt's letter of 4 April 1540 (passages 9-24) against the archival reading on f. 3, and the cipher lines in Schmidt to Stopler, May 1540 (near images 35-38).\n4. Search the print again (Bruns, the Hessian editions, Samtarchiv III 114, 62) for a text of these letters.\n\nI will report the result, including what does not work.\n\n### How long\n\nA day or two\n",
    "createdAt": "2026-12-26T19:20:46Z",
    "number": 4300,
@@ -142,6 +156,48 @@
   }
  ],
  "prs": [
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-26T22:26:08Z",
+   "isDraft": false,
+   "number": 4330,
+   "title": "harley1582r8505: holes re-read, 793 of 822 cipher words (0.965), two sign values added",
+   "updatedAt": "2026-12-26T22:26:09Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4330"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjE4NTEyMTM=",
+    "is_bot": false,
+    "login": "dbourdeau",
+    "name": "Dan Bourdeau"
+   },
+   "createdAt": "2026-12-26T22:20:32Z",
+   "isDraft": false,
+   "number": 4329,
+   "title": "Early medieval sweeps, first wave: 11 leads and Reg. lat. 314 (in progress)",
+   "updatedAt": "2026-12-26T22:20:33Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4329"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-26T22:17:08Z",
+   "isDraft": false,
+   "number": 4328,
+   "title": "dormer1694: second look at the images, one missed passage, strict recount (576 cipher words, 91.3%, still read in part)",
+   "updatedAt": "2026-12-26T22:20:07Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4328"
+  },
   {
    "author": {
     "id": "MDQ6VXNlcjM2ODc1MzQ=",
@@ -432,8 +488,8 @@
    "createdAt": "2026-12-26T19:36:53Z",
    "isDraft": false,
    "number": 4301,
-   "title": "condestable1675: two letters read, 28 Feb 1675 (265 of 273) and 1672 (114 of 118); key v9c",
-   "updatedAt": "2026-12-26T20:33:57Z",
+   "title": "condestable1675: seven letters over 95%, 2 Jan 1675 read from its two copies (750 of 774); 5,229 of 5,583 in all; key v9d",
+   "updatedAt": "2026-12-26T22:18:21Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/4301"
   },
   {
@@ -825,7 +881,7 @@
    "isDraft": false,
    "number": 4172,
    "title": "grassebouille1779: write-up (partial, 1,156 of 1,223 words) and fol. 191 split into grasse1779",
-   "updatedAt": "2026-12-26T20:38:07Z",
+   "updatedAt": "2026-12-26T22:23:07Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/4172"
   },
   {
@@ -881,7 +937,7 @@
    "isDraft": false,
    "number": 3647,
    "title": "Site: write-up for the Musayyar, a court code credited to Saladin's secretary (BnF Arabe 2676)",
-   "updatedAt": "2026-12-26T21:55:05Z",
+   "updatedAt": "2026-12-26T22:09:48Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/3647"
   },
   {
