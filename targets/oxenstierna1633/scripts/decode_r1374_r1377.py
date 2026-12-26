@@ -72,7 +72,6 @@ def load_merged_key() -> dict[str, tuple[str, str, str]]:
         if len(p) >= 4:
             code, kind, val, grade = p[0].strip(), p[1].strip(), p[2].strip(), p[3].strip()
             kv[code] = (kind, val, grade)
-    kv["ff"] = ("function", "emellan", "inferred_alpha_context")
     return kv
 
 
