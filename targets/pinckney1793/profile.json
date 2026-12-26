@@ -477,6 +477,40 @@
     "image_quality": "good",
     "notes": "Transcribed by the contributor (warrofua, with Anthropic Claude, issue #4038); the author reports two copies, 81 of 83 alike. Frames 0183 and 0184 compared in the review."
    }
+  },
+  {
+   "id": "eaton_18000902",
+   "read": "read",
+   "shelfmark": "NARA RG 59, Despatches from US Consuls in Tunis, T303 roll 1 frames 0316-0317",
+   "date": "2 September 1800",
+   "year": 1800,
+   "country": "United States",
+   "route": "Tunis -> Washington",
+   "places": {
+    "from": "Tunis",
+    "to": "Washington"
+   },
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The first word (Danes) in Prentiss 1813, p. 185; the other two places in none found",
+    "partial": true
+   },
+   "length": {
+    "tokens": 17,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ct/eaton_18000902.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA T303 roll 1 frames 0316-0317",
+    "image_quality": "good",
+    "notes": "By warrofua with Anthropic Claude (issue #4141); all 17 numbers compared with the film in the review."
+   }
   }
  ],
  "system": {
@@ -813,6 +847,15 @@
    "kind": "verification",
    "what": "Issues #4235 and #4038 (warrofua): 79 values entered as local_values_1800.tsv; the passage of 28 Aug 1793, Lear 31 Dec 1807 and Smith 1799 decoded and counted again; 1846 corrected to 1546+. Review: 35 of 40 words by the key alone counted again; six frames looked at, the numbers marked seen in the file agree.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Eaton, Tunis, 2 September 1800 (T303 roll 1 frames 0316-0317, issue #4141): 17 numbers, 9 words, read with key v5, 558 = ci and 940 = e from the local values. The numbers compared with the film in the review: no difference.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -941,6 +984,13 @@
     "date": "2026-12-25",
     "note": "warrofua, with Anthropic Claude: Smith's despatch No. 22 found, transcribed and decoded; 82 values from a clerk's words in two other letters of Smith; corrections to five key values.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4038"
+   },
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "warrofua, with Anthropic Claude: Eaton's letter of 2 September 1800 found, transcribed and decoded.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4141"
    },
    {
     "who": "warrofua",
@@ -1231,6 +1281,27 @@
      "reader_kind": "model",
      "date": "2026-12-26",
      "note": "Connected English that joins the clear text of the letter. Two frames compared with the numbers."
+    }
+   },
+   {
+    "doc": "eaton_18000902",
+    "label": "William Eaton to John Marshall, Tunis, 2 September 1800, the coded words (Code No. 16)",
+    "transcription": "ct/eaton_18000902.txt",
+    "decryption": "texts/eaton_18000902_decryption.txt",
+    "reading": "texts/eaton_18000902_reading.txt",
+    "summary": "Eaton suspects that all commercial Europe encourages the piracies of the Barbary states against so dangerous a commercial rival as the United States.",
+    "language": "en",
+    "read_share": 1.0,
+    "cipher_words": 9,
+    "holes": 0,
+    "state": "read",
+    "note": "9 cipher words, no hole.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4141 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Two sentences that join the clear text. All 17 numbers compared with the film."
     }
    }
   ],

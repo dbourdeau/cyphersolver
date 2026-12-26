@@ -37,6 +37,7 @@ the) and lists as not located.
 | Lear to Madison, Algiers, 12 Aug 1808 (`lear_18080812`) | M23 roll 10 frame 0126 | 34 | the clear text on Founders Online |
 | Lear to the Secretary of State, Algiers, 12 Mar 1809 (`lear_18090312`) | M23 roll 10 frame 0165 | 36 | pencil over the numbers |
 | Smith to Pickering, Lisbon, 18 June 1799 (`smith_17990618`) | NARA M43 roll 4 frames 0182-0184 | 83 | none on the page; read with key v5 and a clerk's words in two other letters of Smith |
+| Eaton to Marshall, Tunis, 2 Sep 1800 (`eaton_18000902`) | T303 roll 1 frames 0316-0317 | 17 | none on the page; read with key v5 and two local values; "Danes" in print 1813 |
 
 ## How the cipher works
 
@@ -586,6 +587,20 @@ of the file and not applied to the key files. The key is Andrew Beling's; these 
 - By the contributor, not repeated here: over 29 texts and frames, 4,970 numbers, 4,390 had a value before and 4,459 have one now. Words closed in Pinckney's letters of 5 July and 15 August 1793, and frame 0305 (23 February 1795) with one number open.
 - Seen on the film in the review: M466 frames 0362 (partly, the page is blotted), 0363 (left) and 0459; T303 frame 0350; T217 frame 0130; M30 roll 2 frame 0140. The numbers marked "seen" in the file agree. The other places, Newkirk and Founders Online were not opened.
 - Not settled: 1326 (*met*, sense only), 991, 783, 946, 89, 258.
+
+## William Eaton, Tunis, 2 September 1800 (warrofua, issue #4141, 26 Dec 2026)
+
+Found, transcribed and decoded by warrofua with Anthropic Claude (CC BY 4.0). Eaton, consul at Tunis, tells Marshall that the Danes have bought a truce of four
+months, and suspects that "all commercial Europe" encourages the corsairs "against so dangerous a commercial rival as the United States".
+
+Files: `ct/eaton_18000902.txt`, `texts/eaton_18000902_decryption.txt`, `texts/eaton_18000902_reading.txt`. NARA T303 roll 1 ([catalog 211976506](https://catalog.archives.gov/id/211976506)), frame 0316 line 6, frame 0317 left lines 8-11.
+
+Count: 17 numbers, 9 cipher words (*United States* counted as one), no hole: read (the floor for short texts is not needed). Values: key v5; 558 = ci from Smith's clerk; 940 = e from the round
+of 22 Dec 2026 (key v5 lacks both).
+
+- In print: Prentiss, *Life of the Late Gen. William Eaton* (1813), p. 185, prints an extract with "Danes" in clear and leaves out the passage with the other two places (by the issue; not opened here).
+- Checked in the review: all 17 numbers on both frames agree. The `?` after 71 is the question mark of the sentence.
+- Not checked by the author: *The Papers of John Marshall*, *American State Papers*, Eaton's papers at the Huntington. No person has checked it.
 
 ## Transcription doubts
 
