@@ -9,7 +9,8 @@ Categories are the ledger's own sections, one per outcome method (docs/_methods.
   deciph             an existing complete decipherment transcribed and checked
   notsolved, na      attempted without result; not a cipher or not reachable
   active             ### In progress
-Every number on the page is derived here, nothing is typed in. The Extent column (complete / partial) is counted too.
+Every number on the page is derived here, nothing is typed in. The unit is the ledger entry; _counts.py holds the units
+and says how much of each entry was read.
 Overrides: rows whose target text matches OVERRIDE are moved (none at present).
 """
 import json, re, pathlib, html, datetime, hashlib
@@ -36,16 +37,21 @@ COLOR = {  # CSS variables from style.css
 }
 
 def parse_year(s):
+    """The year a Date cell puts an entry at on the timeline, or None. A number that is not the document's year is passed
+    over: a shelfmark ("Arabe 2702: 16th century"), the year a thing was found, a year of publication in brackets."""
     s = s.strip()
     if re.search(r'\bBC(E)?\b', s):
         return None                                       # Linear A, Indus: off the 1400-2000 timeline
+    s = re.sub(r'\bfound (in )?\d{4}\b', '', s)
+    if re.search(r'\d{2}th c', s):                         # a century is given: a shelfmark or a citation is not the date
+        s = re.sub(r'\b[A-Z][\w.-]* \d{4}\b(?=:|\))|\b\d{3,4} A?H\b', '', s)
+    century = re.search(r'(\d{2})th c', s)
     m = re.search(r'(\d{4})', s)
-    if m:
+    if m and int(m.group(1)) <= YEAR_NOW and not (century and century.start() < m.start() and ':' in s[:century.start()]):
         y = int(m.group(1))
         return y + 5 if re.search(r'\d{4}s', s) else y     # "c.1950s" -> 1955
-    m = re.search(r'(\d{2})th c', s)
-    if m:
-        return (int(m.group(1)) - 1) * 100 + 50           # "17th c." -> 1650
+    if century:
+        return (int(century.group(1)) - 1) * 100 + 50     # "17th c." -> 1650
     return None
 
 import _credits as CR
@@ -74,9 +80,9 @@ def strip_md(s):
     return html.unescape(s).strip()
 
 def load():
-    import _results as R
+    import _counts as CN
     items = []
-    rows = R.rows()
+    rows = CN.entries()
     for cat, head in SECTIONS:
         for r in rows:
             if r['key'] != cat:
@@ -91,9 +97,8 @@ def load():
             note = strip_md(cells[-2]) if len(cells) >= 4 else ''
             head2 = cols[-2] if len(cols) >= 4 else ''
             when = strip_md(cells[2]) if len(cells) >= 5 else ''
-            ext = strip_md(cells[cols.index('Extent')]) if 'Extent' in cols and len(cells) == len(cols) else ''
             folders = r['folders']
-            items.append(dict(ext=ext, name=name, folders=folders, outside=outside(folders), date=date.strip(), year=parse_year(date) or next((y for k, y in YEAR_BRACKET.items() if name.startswith(k)), None), cat=c, note=note,
+            items.append(dict(key=r['key'], read=r['read'], name=name, folders=folders, outside=outside(folders), date=date.strip(), year=parse_year(date) or next((y for k, y in YEAR_BRACKET.items() if name.startswith(k)), None), cat=c, note=note,
                               notehead=head2, when=when, whenhead=cols[2] if len(cols) >= 5 else '',
                               href=m.group(1) if m else ''))
     return items
@@ -266,6 +271,7 @@ def build(items):
     n = {c: sum(1 for it in items if it['cat'] == c) for c, _ in SECTIONS}
     total = len(items)
     attacked = total - n['na'] - n['active']
+    unread = sum(it['read'] == 'none' for it in items)
     span = [it['year'] for it in items if it['year'] and not it['name'].startswith(OFF_TIMELINE)]
     order = ['ct', 'extpt', 'adjpt', 'extkey', 'known', 'deciph', 'notsolved', 'active', 'na']     # three families, then the rest
     pc = lambda k, d: f'{100 * k / d:.0f}%' if d else '0%'     # share, whole percent
@@ -289,8 +295,8 @@ def build(items):
     lines.append(century_mini(items))
     lines.append(f'<div class="sb-bar" role="img" aria-label="Outcomes of {total} entries by method">{bar}</div>')
     lines.append(f'<details class="sb-methods" open><summary>All {sum(1 for c in order if n[c])} categories</summary><div class="sb-legend">{legend}</div></details>')
-    lines.append(f'<p class="sb-lede">{total} entries<span class="lg-only">, one per row of the results tables</span>, each classed by <a href="glossary.html">how its text was obtained</a>. <span class="lg-only">{n["na"]} turned out not to be ciphers or could not be reached and {n["active"]} are in progress, which leaves {attacked} attempted; every percentage here is of those {attacked}.</span><span class="sm-only">Percentages are of the {attacked} attempted.</span></p>')
-    lines.append(f'<p class="sb-foot">Counted from the results tables in the <a href="https://github.com/dbourdeau/cyphersolver#results">repository README</a> by <code>_build_stats.py</code>; regenerated {datetime.date.today():%d %B %Y}. Each row is one result.</p>')
+    lines.append(f'<p class="sb-lede">{total} entries<span class="lg-only">, one per row of the results tables</span>, each classed by <a href="glossary.html">how its text was obtained</a>. <span class="lg-only">{n["na"]} turned out not to be ciphers or could not be reached and {n["active"]} are in progress, which leaves {attacked} attempted; every percentage here is of those {attacked}. In {unread} of them the key was recovered or matched but the text does not read.</span><span class="sm-only">Percentages are of the {attacked} attempted.</span></p>')
+    lines.append(f'<p class="sb-foot">Counted from the <a href="https://github.com/dbourdeau/cyphersolver/blob/main/RESULTS.md">results tables</a> by <code>_build_stats.py</code>; regenerated {datetime.date.today():%d %B %Y}. Each row is one result.</p>')
     lines.append('</section>')
     lines.append('<!-- stats:end -->')
     return '\n'.join(lines), n, hero
