@@ -41,10 +41,23 @@ and there is no held-out test.
 
 - The pair confirms where the clerk of 1878 cut the text: the cipher has *cuñado o concuño* (71 199 30 77 200 69 192 71 199 200), his
   decipherment only *cuñado*. He left a blank for 6631, and pencil lines mark the numbers that gave him trouble (83, 5599, 6631, 7901).
-- **Hypotheses, not in the key:** 8310, 8312, 8314, 8315 should be 10, 12, 14, 15, if the 8300s run from 8301 = 1 (8330 = 30, 8331 = 40 ...
-  8337 = 100 fits); then *8314 75 8398* on 9 April would be "14 de [abril]", Palm Sunday of 1878, the day named in the telegram of
-  11 April. 5444 (plural) on 10 April is probably *rurales*: it stands after *un oficial de*, and the ministry's reply (p. 6)
+- **Hypothesis of 22 Dec 2026, withdrawn on 26 Dec 2026 (issue #4237):** 8310, 8312, 8314, 8315 as 10, 12, 14, 15. The list of numerals runs 1 to 20 and then 30, 40 ... 100, so 8310 = 1, 8312 = 3,
+  8314 = 5, 8315 = 6; Mier y Terán's numbering (8316 = 2, 8322 = 8, 8334 = 20, five higher than here) has clear copies. 5444 (plural) on 10 April is probably *rurales*: it stands after *un oficial de*, and the ministry's reply (p. 6)
   asks who "el oficial de rurales" is.
+
+## The telegram of 10 April with the common word list (issue #4237, 26 Dec 2026)
+
+Joshua Farrow (warrofua), with Anthropic Claude, CC BY 4.0. This code is one numbering of a word list that seven correspondents used; the whole table is in
+[ogazon1877](../ogazon1877/NOTES.md) (`key.tsv`, column `P_Patino`). With it 41 of the 62 words of 10 April are sure (66%), 15 are probable by their place in the list and the sense, one has a changed figure,
+5 are open. Still decoded, not read. The counts were recounted in the review from the posted text. [?x] = probable; [n] = open.
+
+*En [?la] [?madrugada] de ayer fue [?asaltada] la [?hacienda] de [7500] de Queréndaro por gavilla de seis [?malhechores]. Perseguidos, se [?aprehendieron] tres, y comunica prefecto de [7501] que al [3040] a uno de los
+[?bandidos] y tomar [?declaración] [?reveló] [?próximo] [?levantamiento] en [7010]. Parece tiene parte General Franco y un oficial de rurales que era en [5187]. [?Suspendida] [?ejecución] [?hasta] [?nuevas] [?declaraciones].*
+
+In English: Before [?dawn] yesterday the [?hacienda] of [7500] at Queréndaro was [?attacked] by a band of six [?criminals]. They were pursued, three were [?caught], and the prefect of [7501] reports that on [3040] one of the
+[?bandits] and taking a [?statement], this [?revealed] a rising [?near] in [7010]. General Franco seems to have a part in it, and an officer of the rural police who was in [5187]. [?Execution] [?suspended] [?until] [?new] [?statements].
+
+`73` in line 1 stands for *la* (173): a changed figure. `5 5 95` is 5595, *ser*. 5444 is *rurales*: the minister's reply asks who "el oficial de rurales" is.
 
 ## Other codes of the same file
 
@@ -68,10 +81,10 @@ and GL.htm. **Not searched:** live DECODE, HCPortal, Cryptiana's thematic pages.
 
 ## Remaining gaps
 
-- 42 of 71 numbers of 10 April and 16 of 24 of 9 April - blocker: open-codes; Words that do not occur in the telegram of 11 April. Deciphered Patiño telegrams of September 1878 (exp. 11958, named in the catalogue entry) should give more; not used here.
+- 10 April: 21 of 62 words (15 probable, 5 open, 1 changed figure); 9 April: 16 of 24 numbers in `key.tsv` - blocker: workable; try the table of `ogazon1877` on 9 April, and take more words from telegrams with clear copies
 - 7901, 6631, 5599, 83 in the telegram of 11 April - blocker: workable; Underlined in pencil in 1878; slips of the sender or numbers the clerk could not read.
 
 ## Credit
 
 The clerk of 1878 (decipherment on p. 2); Daniel Bourdeau's vetting pass (catalogue entry, which points to the pair); dudout (Brice
-Dudout, with Claude agents): transcription; the code values are a proposal, not validated.
+Dudout, with Claude agents): transcription; the code values are a proposal, not validated. Joshua Farrow (warrofua, issue #4237): the text of 10 April with the common word list.

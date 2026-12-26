@@ -1,0 +1,598 @@
+# Chinese legations' secret code B, 1901. Key by Andrew Sabo with Claude agents (issue #3885, 26 Dec 2026), CC BY 4.0.
+# Group numbers are read from George Lasry's transcriptions: https://www.ww1ciphers.com/code/chinese-secret-code-b
+# source: context = from the sense and the order of the code before the printed text was found; context+print = the print agrees; print = shown by the print.
+# George Lasry published 56 values first. 55 of them stand here under print, because the print shows them too; the other, 7034, is corrected.
+code	value	source	note
+0001	一	print	
+0002	七	print	print, img020@70; block neighbour 0005 上 (offset -1, this -1). Fits block rule: yes.
+0003	丁	context+print	
+0004	下	print	print, img171@295, img010@32, img010@60; block neighbour 0005 上 (offset -1, this -3). Fits block rule: yes.
+0005	上	context+print	r3 25 Dec: 020 以上三項倍徵之數; 一 block (A 上 = 一+5); order doubtful: B has 上 before 三 0007 (site), A has 三 before 上
+0007	三	print	
+0008	不	context+print	
+0014	且	context+print	
+0016	並	context+print	r3 25 Dec: 並望卽日電復, 並請轉, 財力並不願, 並懇分為十年攤還; 一 block between 且 0014 and 之 0024 (A 並 = 不+9)
+0023	乃	context+print	r3 25 Dec: 020 以上辦法乃鄙人私意; 035 一節乃內外公共議; 丿 block before 之 0024 (A 乃 = 之-3)
+0024	之	print	
+0043	中	print	
+0054	主	context+print	
+0062	九	print	
+0063	也	print	CORRECTION (KEY.tsv has 乞). Print: 方有益也 010@119, 難定也 052@22. Fits block rule: yes.
+0064	乞	print	CORRECTION (KEY.tsv has 也). Print: 息債乞公設法 117@318; 162@27 乞速示, print 祈速示. Fits block rule: yes.
+0068	亂	print	print, img171@94; block neighbour 0064 也 (offset 16, this 16). Fits block rule: yes.
+0072	了	print	print, img171@391; block neighbour 0074 事 (offset 17, this 17). Fits block rule: yes.
+0074	事	context+print	
+0091	人	context+print	
+0099	仍	context+print	
+0109	代	context+print	r3 25 Dec: 171 俄廷代商展限; 162 各國代我; 人 block, A 代 = 以-2, B 以 0111 -2 exact
+0111	以	context+print	
+0112	令	context+print	r3 25 Dec: 020 並不願令公司藉此牟利; 007 令中國不致十分為難; 人 block, 以 0111 +1
+0114	仰	context+print	r3 25 Dec: 171 無以仰副各大國; 人 block, 以 0111 +3 as in the telegraph code
+0126	伍	context+print	r3 25 Dec: 171 請轉美伍、德呂兩星使 (Wu T'ing-fang, Washington); 人 block (人+4)
+0134	但	context+print	r3 25 Dec: 035 以還清為度，但鄙意; 人 block between 以 0111 and 何 0150
+0145	似	print	print, img164@19; block neighbour 0178 來 (offset 7, this 7). Fits block rule: yes.
+0150	何	context+print	
+0158	作	context+print	
+0159	佩	context+print	
+0164	佳	print	
+0178	來	context+print	
+0179	使	context+print	
+0182	供	print	print, img035@268; block neighbour 0217 俱 (offset 2, this 2). Fits block rule: yes.
+0189	便	context+print	
+0190	係	print	print, img020@208; block neighbour 0189 便 (offset 0, this 0). Fits block rule: yes.
+0192	俄	print	
+0201	保	context+print	
+0202	俟	context	r3 25 Dec: 035 俟各國減□□數後; 人 block, A 俟 = 保+1, B 保 0201 +1 exact; doubtful: 020 以為擔0202 would want 保; REVIEW 25 Dec 16:15 (after blind check 483): KEPT. 2 uses: 035 財力止能如此，俟各國減□□數後 fits; 020 以為擔0202明 wants 保 0201, and 020 itself writes 擔保 as 2852 0201 twice (@223, @411), so 020@206 is taken as a probable one-figure slip (0201 to 0202, clerk or transcription; image not checked). Position: A 俟 = 保+1, telegraph code 保 0202 俟 0203, B 0201/0202 exact. The decode still prints 俟 there; read it as 保?
+0205	修	context+print	
+0211	倍	print	
+0217	俱	context+print	r3 25 Dec: 035 百事俱廢; 人 block before 俯 0224
+0224	俯	context	r3 25 Dec: 117 商同各大國俯將賠款酌减; 人 block between 倍 0211 and 借 0237 (all 人+8)
+0237	借	context+print	
+0243	假	print	print, img020@372, img052@23; block neighbour 0134 但 (offset -7, this -7). Fits block rule: yes.
+0246	偏	print	print, img171@215; block neighbour 0249 停 (offset -6, this -6). Fits block rule: yes.
+0249	停	print	print, img171@159; block neighbour 0246 偏 (offset -6, this -6). Fits block rule: yes.
+0269	催	context+print	r3 25 Dec: 160 催訂甚□; 162 東約俄催速訂; 人 block (A 催 = 儒-36, B 儒 0305 -36 exact)
+0274	債	context+print	r3 25 Dec: 117 免□銀行息債也; 035 還債; 人 block, directly before 傷 0275 as in the telegraph code (債 傷)
+0275	傷	context+print	r3 25 Dec: 171 總以無傷主權為度; 人 block between 借 0237 and 儒 0305
+0302	儉	print	Print: end of img117 reads 宣徑儒儉 (juan 2, pp. 78-80). Needs the new cut 1272 175[9] 0305 0302 0, with one figure supplied. A lead only in KEY_ADDITIONS.tsv. Fits block rule: by the person block (PRINT_CHECK.md).
+0305	儒	print	
+0309	償	context+print	
+0323	元	print	
+0324	允	context+print	r3 25 Dec: 各國當可允從, 德國允否, 所能允從; 儿 block after 元 0323 (A 允 = 先-6)
+0327	兆	print	
+0330	先	context+print	
+0334	免	context+print	
+0351	又	context+print	r3 25 Dec: 035 為數又鉅; 又 block, before 及 0353 (又 叉 及 in the telegraph code)
+0353	及	context+print	r3 25 Dec: 020 與政府及南洋商酌; 又 block (B position between 免 0334 and 出 0385)
+0357	受	context+print	r3 25 Dec: 035 各國商務亦難受益矣; 又 block after 及 0353
+0385	出	context+print	r3 25 Dec: 117 美義日出使大臣; 010 借款多出利息; 凵 block between 儿 and 勹 as in radical order
+0396	匪	print	print, img171@92. Fits block rule: no.
+0403	北	context+print	r3 25 Dec: 171 至北京公約大綱早已畫押; 匕 block (B position between 出 0385 and 勿 0414)
+0414	勿	context+print	
+0434	分	print	
+0435	切	context+print	r3 25 Dec: 020 切懇减數; 刀 block, 分 0434 +1 as in the telegraph code
+0444	利	context+print	
+0447	別	context+print	r3 25 Dec: 171 免致□□不□別生枝節; 117 分別另寫(?); 刀 block (A 別 = 分+13, B 分 0434 +13 exact)
+0450	初	context+print	r3 25 Dec: 171 初五日 = 2nd month 5th = 24 Mar 1901, received 25 Mar; 刀 block; order doubtful (after 利 0444 and 別 0447; telegraph code has 初 before them)
+0460	到	context+print	r3 25 Dec: 035 方能辦到; 刀 block just before 刻 0461
+0461	刻	context+print	
+0464	則	context+print	r3 25 Dec: 如此則中國不致, 則以; 刀 block (A 則 = 分+29; B 分 0434 +30); REVIEW 25 Dec 16:15: KEPT. 6 uses, all good (則各國之賜, 九百兆之數則銀行所得, 還清則以上三項, 變法則事事開通, 變法則應辦之事, 如此則中國). Order: B 刻 0461 before 則 0464 against telegraph code 則 463 刻 466; by strokes (刻 刂+6, 則 刂+7) B's order is the natural one.
+0466	前	context+print	
+0478	副	context+print	r3 25 Dec: 171 以副各國期望, 無以仰副各大國; 刀 block after 前 0466
+0489	劉	context+print	r3 25 Dec: 171 signature 劉坤一 (Liu K'un-i); 刀 block (A 劉 = 前+22, B 前 0466 +23)
+0518	厚	print	print, img117@231. Fits block rule: no.
+0531	入	context+print	r3 25 Dec: 020 此數項入款均加倍徵; 入 block, directly before 內 0532 as in A (入311 內312)
+0532	內	context+print	
+0533	全	context+print	
+0534	兩	context+print	
+0548	卽	context+print	
+0564	再	print	print, img035@64. Fits block rule: no.
+0572	去	print	print, img171@196; only the next radical block has the same offset. Fits block rule: no.
+0581	力	context+print	
+0582	加	print	
+0590	助	context+print	r3 25 Dec: 035 德外部旣願遷就助華; 力 block after 加 0582
+0603	勒	context+print	
+0604	動	print	print, img035@343; block neighbour 0603 勒 (offset 84, this 84). Fits block rule: yes.
+0607	勘	context+print	
+0608	務	context+print	
+0609	勝	context+print	
+0613	勢	context+print	r3 25 Dec: 035 國用無出，勢必零星□□; 力 block (A 勢 = 務+5, B 務 0608 +5 exact)
+0621	勸	context+print	r3 25 Dec: 020 擬懇德勸各國先□賠款酌减; 171 □勸不可遽行畫押; 力 block (A 勸 = 務+13, B 務 0608 +13 exact)
+0632	六	print	
+0634	公	context+print	r3 25 Dec: 020 公平明白易行; 171 北京公約, 現將公約; 117 公設法商籌 (公 = you, the minister); 八 block; order break: after 六 0632 (A and the telegraph code have 公 before 六)
+0635	共	context+print	
+0636	兵	context+print	r3 25 Dec: 此次兵事 (117); 八 block: 共 0635 then 兵 (A 兵 = 共+1)
+0637	其	context+print	r3 25 Dec: 035 其期可展為若干年; 050 干預其利; 八 block (A 其 = 兵+1, B 兵 0636 +1 exact)
+0639	具	context+print	r3 25 Dec: 020 具見德廷篤念兩國舊交; 八 block after 其 0637
+0651	十	print	
+0652	千	context+print	
+0662	南	context+print	r3 25 Dec: 171 東南各省; 十 block, A 南 = 十+11, B 十 0651 +11 exact
+0672	冬	print	
+0685	准	context+print	r3 25 Dec: 171 奏請朝廷不宜允准畫押; 068 已准; 冫 block (冬 0672 +13 as in the telegraph code)
+0686	减	context+print	
+0691	二	print	
+0693	五	print	
+0696	云	context+print	r3 25 Dec: 020 承示德外部云：聞償款難籌; 020 第六款云：中國須籌定; 二 block, but B order has it after 五 0693 (telegraph code has 云 before 五): order doubtful, context strong
+0700	亞	context+print	
+0714	交	context+print	
+0715	亦	context+print	
+0718	享	context+print	
+0719	京	context+print	
+0746	字	print	print, img010@59. Fits block rule: no.
+0775	弛	print	print, img035@370; block neighbour 0787 張 (offset -941, this -941). Fits block rule: yes.
+0787	張	context+print	r3 25 Dec: 171 signature 張之洞 (Chang Chih-tung); signature only; 弓 block, position not checked
+0788	強	context+print	r3 25 Dec: 035 變法自強; 弓 block, directly after 張 0787 as in the telegraph code (also supports 張)
+0801	口	print	print, img164@15; block neighbour 0825 同 (offset 144, this 145). Fits block rule: yes.
+0802	可	context+print	
+0808	另	context+print	r3 25 Dec: 117 另籌妥法攤償, 分別另寫; 035 擬另籌丁捐; 口 block; order doubtful (A and the telegraph code have 另 before 可 0802)
+0810	句	print	print, img010@31; block neighbour 0808 另 (offset 149, this 152). Fits block rule: yes.
+0814	司	context+print	r3 25 Dec: 020 令公司藉此牟利; 口 block (A 司 1688, offset -874)
+0820	各	print	
+0825	同	context+print	
+0829	向	context+print	
+0830	君	context	r3 25 Dec: 117 各國君主; 口 block (A 君 1700, B offset -870 as for 向 0829 = A 1699)
+0835	否	context+print	
+0853	呂	context+print	r3 25 Dec: 171 德呂 (Lü Hai-huan, Berlin); 口 block (A 呂 1723, B offset -870 as for 各 同 向 否)
+0863	咎	print	print, img171@105; block neighbour 0864 和 (offset 129, this 127). Fits block rule: yes.
+0864	和	context+print	r3 25 Dec: 171 方□和約定後, 永□和平; 口 block (A 和 1737, B offset -871 gives 0866)
+0895	哿	print	
+0903	問	print	
+0904	商	print	
+0909	售	print	print, img020@69; block neighbour 0895 哿 (offset 119, this 123). Fits block rule: yes.
+0918	善	print	print, img171@100; block neighbour 0903 問 (offset 108, this 108). Fits block rule: yes.
+0923	喘	context+print	
+0972	器	context+print	
+0993	囑	print	print, img162@18; block neighbour 0972 器 (offset 80, this 65). Fits block rule: yes.
+1005	如	context+print	
+1006	好	print	
+1011	妥	context+print	
+1021	妨	print	print, img171@242; block neighbour 1006 好 (offset -164, this -165). Fits block rule: yes.
+1030	始	context+print	
+1033	姑	print	print, img050@63; block neighbour 1030 始 (offset -163, this -163). Fits block rule: yes. At 035@463 it is a slip for 1603 在.
+1125	宙	print	print, img117@0. Fits block rule: no.
+1154	布	context+print	
+1156	希	context+print	
+1167	帝	print	
+1171	帥	context+print	
+1180	常	context+print	r3 25 Dec: 020 常稅; 035 □稅; 巾 block after 帥 1171
+1206	將	context+print	
+1209	專	context+print	
+1210	尊	print	print, img162@21; block neighbour 1209 專 (offset -204, this -205). Fits block rule: yes.
+1222	式	print	print, img117@282. Fits block rule: no.
+1257	安	context+print	
+1262	定	context+print	
+1269	宜	context+print	r3 25 Dec: 171 不宜允准畫押; 宀 block, just before 宥 1271
+1271	宥	print	
+1272	宣	print	
+1279	害	context+print	r3 25 Dec: 171 實多妨害, 陳利害; 宀 block (A 害 = 宣+8, B 宣 1272 +7)
+1282	家	context+print	r3 25 Dec: 各國國家 (x3), 我國家; 宀 block (A 家 = 密-9; B 密 1291 -9 exact)
+1291	密	print	
+1301	察	context+print	
+1306	實	context+print	
+1309	寫	context+print	r3 25 Dec: 052 條約內寫明先以丁捐作抵; 宀 block, 寫 directly before 寬 1310 as in the telegraph code
+1310	寬	context+print	
+1333	庚	print	
+1334	府	context+print	
+1338	度	context+print	r3 25 Dec: 171 總以無傷主權為度; 广 block, after 府 1334 (广+6 after 广+5)
+1340	庫	context+print	r3 25 Dec: 035 府庫全空; 广 block after 度 1338
+1350	廉	print	print, img050@28; block neighbour 1334 府 (offset -316, this -320). Fits block rule: yes.
+1372	廢	context+print	r3 25 Dec: 035 百事俱廢; 广 block after 庫 1340
+1382	巧	print	
+1391	干	context+print	
+1392	平	context+print	r3 25 Dec: 117 永保亞東太平之局; 020 公平明白易行; 干 block, directly after 干 1391 (A 平 = 干+1)
+1393	年	print	
+1401	大	print	
+1403	太	context+print	
+1408	失	context+print	
+1416	奉	print	print, img171@284; block neighbour 1408 失 (offset 272, this 272). Fits block rule: yes.
+1420	奏	context+print	
+1437	奮	print	print, img171@123; block neighbour 1420 奏 (offset 274, this 273). Fits block rule: yes.
+1476	峴	context+print	
+1552	少	context+print	
+1555	尚	context+print	
+1573	四	print	
+1575	因	context+print	r3 25 Dec: 171 適因俄約不妥, 東方大局□因此; 囗 block, 四 1573 +2 (四 回 因 in the telegraph code)
+1578	困	context+print	r3 25 Dec: 035 民生必□困窮; 020 中國民困; 囗 block after 因 1575
+1587	國	print	
+1592	圖	context+print	
+1601	土	context+print	r3 25 Dec: 020 洋藥、土藥; 土 block, before 在 1603 (A 土 = 在-1)
+1603	在	context+print	
+1609	地	context+print	
+1618	均	context+print	
+1621	坤	print	
+1656	執	print	print, img020@249; block neighbour 1609 地 (offset 643, this 643). Fits block rule: yes.
+1659	基	print	print, img171@115; block neighbour 1661 堂 (offset 645, this 644). Fits block rule: yes.
+1661	堂	context+print	r3 25 Dec: 171 本大臣本部堂; 土 block after 坤 1621
+1680	報	context+print	r3 25 Dec: 117 以期圖報各大國之惠於後; 土 block after 堂 1661
+1747	往	print	print, img171@107; block neighbour 1755 律 (offset -19, this -19). Fits block rule: yes.
+1751	待	context+print	
+1755	律	context+print	r3 25 Dec: 035 一律倍徵作抵; 彳 block, before 後 1756 (A 律 = 後-1, 7 of 7 彳 values at +120)
+1756	後	print	
+1759	徑	print	
+1761	得	print	
+1765	從	print	
+1771	復	print	
+1777	徵	print	
+1778	德	print	
+1792	延	print	print, img171@389; block neighbour 1793 廷 (offset 99, this 99). Fits block rule: yes.
+1793	廷	context+print	
+1802	已	context+print	
+1812	外	print	
+1814	多	context+print	
+1815	夜	context+print	r3 25 Dec: 010 昨夜發徑電; 夕 block after 多 1814
+1821	尤	context+print	
+1822	尤	print	print, img171@211, img171@366; block neighbour 1825 就 (offset 393, this 393). Fits block rule: yes.
+1825	就	context+print	
+1856	局	context+print	
+1868	展	context+print	r3 25 Dec: 171 俄廷代商展限 (extension of the time limit); 035 其期可展為若干年; 尸 block, 局 1856 +12
+1882	廿	print	print, img010@57. Fits block rule: no.
+1895	幾	context+print	
+1901	支	print	print, img035@335; only the next radical block has the same offset. Fits block rule: no.
+1912	收	context+print	r3 25 Dec: 052 恐收數多少難定; 020 均加倍徵收; 攴 block, before 改 1915 (攴+2 before 攴+3)
+1915	改	context+print	
+1917	政	context+print	
+1921	故	context+print	r3 25 Dec: 035 故各國亦深望中國變法; 攴 block between 政 1917 and 效 1922
+1922	效	context+print	r3 25 Dec: 160 效電已分轉 (效 = 19th in the 去聲 rhyme series: 1st month 19th = 9 Mar 1901, two days before 160 of 11 Mar); 020 整頓□效; 攴 block (A 效 = 改+7, B 改 1915 +7 exact). Date code: plausible, not proven
+1932	敝	context+print	
+1934	敬	print	
+1938	整	context+print	
+1939	敷	context+print	r3 25 Dec: 020 必可敷還款之用; 攴 block, directly before 數 1940
+1940	數	context+print	
+1952	次	context+print	
+1954	欲	context+print	
+1962	款	context+print	
+1984	氣	print	print, img164@16. Fits block rule: no.
+1991	毋	print	print, img117@287, img117@289; block neighbour 1993 每 (offset -1027, this -1028). Fits block rule: yes.
+1993	每	context+print	
+2001	方	context+print	
+2002	於	context+print	
+2004	旁	context+print	
+2021	止	context	
+2022	正	print	print, img117@149 (not printed), img020@150; block neighbour 2021 止 (offset -951, this -951). Fits block rule: yes.
+2023	此	context+print	
+2030	歸	context+print	r3 25 Dec: 035 分年歸還; 止 block after 此 2023
+2031	火	context+print	
+2033	灼	context+print	
+2070	無	context+print	
+2072	然	context+print	r3 25 Dec: 035 然變法則應辦之事甚多, 必然大□; 火 block after 無 2070
+2073	焦	context+print	
+2090	照	context+print	
+2151	牛	print	print, img020@250; block neighbour 2154 牟 (offset -1510, this -1511). Fits block rule: yes.
+2154	牟	context+print	r3 25 Dec: 020 令公司藉此牟利; 牛 block, 物 2156 -2 as in the telegraph code
+2156	物	context+print	r3 25 Dec: 117 各處財物; 牛 block (B position between 照 2090 and 本 2202); one context
+2163	牽	context+print	r3 25 Dec: 171 萬勿為俄國所牽掣; 牛 block, 物 2156 +7
+2165	牽	print	print, img171@225, img035@342; block neighbour 2151 牛 (offset -1511, this -1512). Fits block rule: yes. At 007@100 it is a slip for 2156 物.
+2202	本	context+print	
+2205	未	context+print	r3 25 Dec: 171 限尚未□復; 160 各使未可必; 010 未盡; 068 分還細數未□定; 木 block; order break: after 本 2202 (telegraph code has 未 before 本)
+2223	李	context	r3 25 Dec: 160 俄使向李相云 (Li Hung-chang); 木 block (A 李 = 未+16, B 未 2205 +18)
+2231	東	context+print	
+2259	枝	context+print	r3 25 Dec: 171 別生枝節; 木 block after 本 2202
+2283	查	context+print	r3 25 Dec: 020 查□綱第六款云; 171 □查; 木 block (A 查 = 東+51, B 東 2231 +52)
+2308	格	context+print	
+2323	核	context+print	r3 25 Dec: 068 惟分還細數未核定; 木 block after 格 2308; one context; REVIEW 25 Dec 16:15: KEPT, order doubt stands. 1 use: 068 惟分還細數未核定 strong. A has 核 2609 before 格 2612 (telegraph code 2702/2706); B has 格 2308 (020 當格外遷就) 15 before 核 2323. Same stroke group (木+6).
+2338	條	context+print	
+2339	梗	print	print, img050@31; block neighbour 2308 格 (offset -398, this -400). Fits block rule: yes.
+2467	樞	print	print, img117@252; block neighbour 2490 機 (offset -404, this -406). Fits block rule: yes.
+2490	機	context+print	
+2527	權	context+print	
+2546	成	context+print	
+2548	我	context+print	
+2550	或	context+print	r3 25 Dec: 171 東方大局或因此; 戈 block, 我 2548 +2
+2573	殷	print	print, img171@199; block neighbour 2578 毀 (offset -436, this -436); the two values of this block support each other, no older value. Fits block rule: yes.
+2578	毀	print	print, img117@64; block neighbour 2573 殷 (offset -436, this -436); the two values of this block support each other, no older value. Fits block rule: yes.
+2585	所	context+print	
+2612	折	context+print	r3 25 Dec: 035 釐金、漕折、鹽課、常稅等項; 052 常稅漕折內款; 手 block before 承 2631; REVIEW 25 Dec 16:15: KEPT, order doubt stands. 3 uses: 035 釐金漕折鹽課常稅, 052 常稅漕折內款湊足 (漕折 = grain-tribute commutation, fixed term), 020 中國借□止能□□折，須向銀行借六百兆 (a discount: 450/600 = 七五折) all fit. B 折 2612 stands 19 before 承 2631; A and telegraph code have 折 after 承 (A 1985/1972). Same stroke group (扌+4).
+2631	承	context+print	
+2642	抵	context+print	
+2645	押	context+print	
+2646	抽	print	print, img035@433; block neighbour 2645 押 (offset 514, this 514). Fits block rule: yes.
+2647	拖	print	print, img171@388; block neighbour 2691 捐 (offset 495, this 496). Fits block rule: yes.
+2667	括	context+print	
+2673	持	context+print	r3 25 Dec: 171 中俄相持不下之約; 手 block after 押 2645 (手+6 after 手+5)
+2674	拳	print	print, img171@91; block neighbour 2585 所 (offset 509, this 510). Fits block rule: yes.
+2678	指	print	print, img020@209; block neighbour 2667 括 (offset 506, this 506). Fits block rule: yes.
+2689	振	print	print, img171@112; block neighbour 2678 指 (offset 506, this 507). Fits block rule: yes.
+2691	捐	context+print	
+2733	接	context+print	r3 25 Dec: 171 限尚未接復, 望仍卽接續會議; 010 下接軍火一條; 手 block just before 搜 2734 (A has 手+8 characters here)
+2734	搜	context+print	
+2735	掣	context+print	r3 25 Dec: doubtful (order: telegraph code has 掣 before 搜): 171 所牽掣; 手 block just after 搜 2734 (A has 手+8 here, as for 接 2733); REVIEW 25 Dec 16:15: KEPT, order doubt stands. 2 uses: 171 萬勿為俄國所牽掣 (with 牽 2163) strong, 171 □□掣不□ fits. Telegraph code 掣 2233 接 2234 搜 2282; B 接 2733 搜 2734 掣 2735: 掣/接 a neighbour swap, 搜 out of its stroke group (搜 rests on 搜括無遺).
+2738	探	print	print, img020@465, img035@403, img160@42 (not printed); block neighbour 2781 損 (offset 506, this 506). Fits block rule: yes.
+2746	掘	print	print, img020@284; block neighbour 2631 承 (offset 521, this 518). Fits block rule: yes.
+2781	損	context+print	
+2822	撤	context+print	r3 25 Dec: 068 聯軍早撤; 手 block before 擔 2852
+2852	擔	context+print	r3 25 Dec: 020 何用擔保; 手 block, before 擬 2859 as in the telegraph code (擔 then 擬)
+2855	據	context+print	r3 25 Dec: 171 為據; 手 block between 擔 2852 and 擬 2859 (手+13)
+2859	擬	context+print	r3 25 Dec: 035 前藥電所擬辦法, 鄙人私意擬另籌丁捐, 020 擬懇德; 手 block, 攤 2882 -23 as in the telegraph code
+2882	攤	print	
+2903	旣	print	print, img171@106, img171@244, img035@11, img035@449. Fits block rule: no.
+2911	心	context+print	
+2912	必	context+print	
+2922	念	context+print	
+2947	思	context+print	r3 25 Dec: 171 竊思東三省; 心 block between 念 2922 and 急 2954
+2954	急	context+print	doubtful: the usual 心 offset from code A (+780) puts 急 at 2947, not 2954
+2963	恐	context+print	r3 25 Dec: 162 勸阻□，恐不□; 052 不願丁捐作抵，□恐收數多少難定; 心 block (A 恐 3744; the usual 心 offset +780 gives 2964)
+2986	息	context+print	
+2989	悉	context+print	
+3020	情	context+print	r3 25 Dec: 020 非情理之平; 心 block between 悉 2989 and 惟 3033 (A 情 = 急+66, B 急 2954 +66); REVIEW 25 Dec 16:15: KEPT. 3 uses: 020 殊非情理之平 (fixed phrase, with 理 4454) strong; 020 牟利，□情□義，四□共聞 reads as a parallel X情X義 before 四[海?]共聞, plausible, the two unread units unknown; 117 last unit (宣 1750 3050 3020, after the signature) unexplained, possibly a date word or padding. Position: telegraph code 情 1906 / 惟 1919 = 13 apart, B 3020 / 3033 = 13 apart.
+3033	惟	context+print	
+3034	惠	context+print	
+3039	想	context+print	r3 25 Dec: 050 昨巧電想達; 心 block after 惟 3033
+3052	意	context+print	
+3065	愜	print	print, img010@12; block neighbour 3067 感 (offset 1118, this 1117). Fits block rule: yes.
+3067	感	context+print	
+3092	慮	print	print, img171@212; block neighbour 3052 意 (offset 1110, this 1110). Fits block rule: yes.
+3118	憑	print	print, img171@343; block neighbour 3138 懇 (offset 1121, this 1122). Fits block rule: yes.
+3135	應	context+print	r3 25 Dec: 020 惟洋貨加稅，自應免釐; 035 變法則應辦之事; 心 block (A 應 = 感+69, B 感 3067 +68)
+3138	懇	context+print	
+3162	茲	print	print, img010@13, img035@63. Fits block rule: no.
+3201	日	context+print	r3 25 Dec: 171 全文日本已鈔得, 望卽日電復, 卽日將; 117 分電英德俄法美義日; 旨-2 in 日 block (A 日 = 旨-2)
+3203	旨	context+print	旨, one context; supported by order 日 3201, 旨 3203, 早 3204
+3204	早	context+print	r3 25 Dec: 171 早日定局; 068; 日 block, A 早 = 旨+1, B 旨 3203 +1 exact (日 3201, 旨 3203, 早 3204 in order)
+3209	旺	print	print, img035@187; block neighbour 3204 早 (offset 721, this 720). Fits block rule: yes.
+3217	明	context+print	r3 25 Dec: 言明不禁專造軍火 (010), 條約內寫明先以丁捐作抵 (052); 日 block (A 明 = 旨+15; B 旨 3203 +14)
+3220	易	context+print	
+3221	星	context+print	r3 25 Dec: 171 請轉美德□□兩星使 (星使 = envoys); 020 零星; 日 block, 易 3220 +1
+3223	昨	context+print	r3 25 Dec: 010 昨夜發徑電; 050 昨巧電; 日 block after 易 3220
+3241	時	context+print	
+3302	有	context+print	
+3310	望	context+print	
+3311	朝	context+print	
+3312	期	context+print	
+3321	文	context+print	
+3342	永	context+print	
+3346	求	context+print	r3 25 Dec: 171 □求各政府; 水 block, 永 3342 +4 as in the telegraph code
+3355	江	print	print, img066@2; block neighbour 3400 治 (offset 288, this 287). Fits block rule: yes.
+3363	決	context+print	r3 25 Dec: 035 鄙意決不願; 水 block after 求 3346
+3400	治	context+print	
+3417	法	context+print	
+3434	洋	context+print	r3 25 Dec: 020 洋稅, 洋藥; 水 block (A 洋 = 永+93, B 永 3342 +92)
+3438	洞	print	
+3460	洲	context	r3 25 Dec: 160 滿洲事; 水 block, 洞 3438 +22 (both 水+6)
+3479	消	print	print, img068@44; block neighbour 3537 減 (offset 284, this 285). Fits block rule: yes.
+3487	海	print	print, img020@153; block neighbour 3536 添 (offset 296, this 298). Fits block rule: yes.
+3522	深	context+print	
+3532	清	print	
+3536	添	print	print, img010@33; block neighbour 3532 清 (offset 295, this 296). Fits block rule: yes.
+3537	減	context+print	
+3580	湊	context+print	r3 25 Dec: 052 內款湊足; 水 block, before 源 3583 (水+9, +10); REVIEW 25 Dec 16:15: KEPT, spacing doubt stands. 1 use: 052 漕折內款湊足 strong. B 湊 3580 is 3 before 源 3583, telegraph code 21 (3272/3293); 湊 is 水+9, 源 水+10, so the gap is a stroke-group boundary.
+3583	源	context+print	
+3625	滿	context	r3 25 Dec: 160 滿洲事; 水 block, 漁 3627 -2
+3627	漁	context+print	
+3632	漏	print	print, img117@288; block neighbour 3522 深 (offset 288, this 287). Fits block rule: yes.
+3638	漕	context+print	r3 25 Dec: 020 地丁漕糧; 水 block, 漁 3627 +11; REVIEW 25 Dec 16:15: KEPT, spacing doubt stands. 3 uses, all good: 020 地丁漕糧, 035 釐金漕折, 052 常稅漕折. B 漕 3638 is 11 after 漁 3627, telegraph code 36 (3342/3378); same stroke group (水+11).
+3699	激	context+print	
+3785	為	context+print	
+3793	民	context+print	
+3811	殊	context+print	r3 25 Dec: 020 殊非情理之平; 歹 block (B position near 民 3793)
+3832	料	context+print	
+3848	新	print	print, img035@273; block neighbour 3850 斷 (offset 1399, this 1398); the two values of this block support each other; next radical 料 agrees. Fits block rule: yes.
+3850	斷	print	print, img171@304, img171@341, img050@29; block neighbour 3848 新 (offset 1398, this 1399); the two values of this block support each other; next radical 料 agrees. Fits block rule: yes.
+3851	曰	context+print	
+3854	更	print	print, img035@225; block neighbour 3856 書 (offset 1277, this 1277). Fits block rule: yes.
+3855	曷	print	CORRECTION (KEY.tsv has 更). Print: 曷勝感佩 020@44; 更 is 3854. Fits block rule: yes.
+3856	書	context+print	
+3860	最	context+print	r3 25 Dec: 020 最為簡□; 曰 block between 書 3856 and 會 3863 (曾 also possible: doubtful)
+3863	會	context+print	
+3923	獲	print	print, img171@228. Fits block rule: no.
+3941	生	context+print	
+3953	由	context+print	r3 25 Dec: 117 兵費一項由國家分年攤還; 160 能否由全權商各使; 田 block before 略 3974 (A 由 = 略-23, here -21)
+3969	留	print	print, img171@108; block neighbour 3974 略 (offset 4, this 3). Fits block rule: yes.
+3974	略	context+print	
+3980	畫	context+print	
+3982	當	context+print	
+3991	疊	context	
+4002	甚	context+print	r3 25 Dec: 035 感甚, 應辦之事甚多; 050 深□之甚; 甘 block (B position between 田 and 白)
+4011	白	context+print	r3 25 Dec: 020 公平明白易行; 白 block, directly before 百 4012 as in the telegraph code
+4012	百	print	
+4015	皇	print	
+4114	發	context+print	r3 25 Dec: 171 我國家發祥之地; 010 □□發徑電; 癶 block (B position before 目 4121)
+4121	目	context+print	
+4130	相	context+print	
+4131	盼	context+print	
+4133	省	context+print	r3 25 Dec: 171 東三省 (Manchuria), 東南各省總督(?); 目 block, 盼+2 as in the telegraph code
+4155	眾	print	print, img050@21; block neighbour 4121 目 (offset -37, this -36). Fits block rule: yes.
+4164	睦	context+print	
+4201	示	context+print	
+4210	祈	context+print	
+4224	祥	context+print	r3 25 Dec: 171 發祥之地; 示 block between 示 4201 and 禁 4234
+4226	票	print	print, img020@66; block neighbour 4224 祥 (offset -158, this -158). Fits block rule: yes.
+4234	禁	context+print	
+4239	福	context+print	r3 25 Dec: 171 實東方之福; 示 block after 禁 4234
+4260	禱	context+print	
+4274	私	context+print	
+4281	秉	print	print, img171@301; block neighbour 4330 穆 (offset -146, this -145). Fits block rule: yes.
+4301	稅	print	
+4305	稍	context+print	
+4317	稱	print	print, img117@277; block neighbour 4260 禱 (offset -151, this -151). Fits block rule: yes.
+4330	穆	context+print	
+4352	矣	context+print	r3 25 Dec: 035 亦難受益矣; 矢 block, directly before 知 4353 as in the telegraph code
+4353	知	context+print	
+4364	盈	print	print, img035@324; block neighbour 4371 盛 (offset 230, this 230). Fits block rule: yes.
+4366	益	context+print	
+4371	盛	context+print	
+4375	盡	context+print	
+4376	盤	context+print	
+4401	立	context+print	
+4406	竟	context+print	
+4412	竭	context+print	
+4421	玉	context+print	
+4449	球	context+print	
+4452	現	context+print	
+4454	理	context+print	r3 25 Dec: 020 非情理之平; 玉 block, 現 4452 +2 (telegraph code 現 then 理 within two); REVIEW 25 Dec 16:15: KEPT. 3 uses: 020 殊非情理之平 strong; 171 中國辦理 good; 020 各□所能允從理□□法以為擔保 weak but fits the Joint Note's 理財 wording (art. 6). Position: B minus telegraph code 645 for 現 4452, 641 for 球 4449, 644 for 理.
+4531	環	context+print	
+4561	用	context+print	r3 25 Dec: 020 何用擔保, 還款之用; 035 開辦各事之用; 用 block (B position between 玉 and 穴)
+4603	究	context+print	
+4605	空	context+print	r3 25 Dec: 035 府庫全空, 現款全空; 穴 block, 究 4603 +2
+4619	窒	context+print	
+4627	窮	context+print	
+4638	竊	context+print	r3 25 Dec: 171 竊思東三省為我國家發祥之地; 穴 block after 窮 4627
+4698	確	print	print, img020@408; block neighbour 4724 礙 (offset 380, this 383). Fits block rule: yes.
+4724	礙	context+print	
+4741	至	context+print	
+4742	致	context+print	
+4751	行	context+print	
+4771	耳	print	print, img020@251; block neighbour 4784 聯 (offset -330, this -330). Fits block rule: yes.
+4782	聞	context+print	
+4784	聯	context+print	r3 25 Dec: 068 深盼聯軍早撤; 耳 block, 聞 4782 +2
+4786	聲	context+print	r3 25 Dec: 035 並聲明德外部旣問我實在辦法; 耳 block, 聯 4784 +2 (A 聲 = 聯+2 exact)
+4844	英	context+print	r3 25 Dec: 117 分電英德俄法美義日; 020 電商英美日; code-A offset from 華 4931 (A 華-87); so 4931 is 華, not 英
+4846	苦	print	print, img020@304; block neighbour 4966 落 (offset -541, this -542). Fits block rule: yes.
+4847	若	context+print	
+4931	華	context+print	華 (not 英: 英 is now 4844, 87 below 華 as in code A); contexts 035 各國在華商務, 050 華民, 171 □華文
+4966	落	context+print	
+4979	萬	context+print	
+4993	蒸	print	print, img035@5; block neighbour 5006 蓋 (offset -550, this -551). Fits block rule: yes.
+5006	蓋	context+print	r3 25 Dec: 035 蓋現款作抵; 010 蓋須言明; 艸 block between 萬 4979 and 藉 5089
+5062	蕭	print	print, img035@367; block neighbour 4993 蒸 (offset -551, this -556). Fits block rule: yes.
+5089	藉	context+print	r3 25 Dec: 117 藉得稍蘇喘息; 020 藉此牟利; 050 藉此; 艸 block, 藥 5093 -4
+5093	藥	context+print	r3 25 Dec: 020 洋藥、土藥 (opium duties doubled); 020 signature 洞，藥 = 10th day in the 入聲 rhyme series (屋沃覺質物月曷黠屑藥): 10th of 3rd month = 28 Apr, received 29 Apr; 035 前藥電所擬辦法 refers back to it; 艸 block, 蘇 5107 -14
+5107	蘇	context+print	
+5137	處	context+print	r3 25 Dec: 117 各處財物□失過多; 虍 block, before 號 5141; REVIEW 25 Dec 16:15: KEPT. 3 uses: 117 此次兵事各處財物□失過多 strong; 162 □商□處外部辦法也 and 035 且處不便 weak (no clear sense, not against). Position: telegraph code 處 5710 / 號 5714 = 4 apart, B 5137 / 5141 = 4 apart, A 5846 / 5851.
+5141	號	context	r3 25 Dec: 160 signature 宣，號 (號 = 20th in the 去聲 series: 10 Mar, received 11 Mar); 虍 block after 處 5137 (虍+5, +7)
+5163	美	context+print	r3 25 Dec: 117 分電英德俄法美義日, 171 請轉美德; 羊 block, 美 then 義 9 apart (A: 美5493)
+5172	義	context+print	r3 25 Dec: 117 美義日 (Italy) after 美 5163; 羊 block; REVIEW 25 Dec 16:15: KEPT. 2 uses: 117 分電英德俄法美義日 (Italy) strong; 020 □情□義，四□共聞 plausible parallel (see 3020). Position: B minus telegraph code 144 for 美 5163, 142 for 義.
+5184	者	context+print	r3 25 Dec: 035 除應免捐者不計外; 052 不願丁捐作抵者; 050 從中漁利者; 老 block between 羊 (義 5172) and 自 5191, in radical order
+5191	自	context+print	
+5421	第	context+print	
+5429	等	context+print	
+5432	策	context+print	r3 25 Dec: 020 至籌款之策; 竹 block, 等 5429 +3 (both 竹+6)
+5459	箇	context+print	r3 25 Dec: 164 箇電已分轉 (箇 = 21st in the 去聲 series: 1st month 21st = 11 Mar, three days before 164 of 14 Mar); 竹 block between 等 5429 and 節 5469. Date code: plausible, not proven
+5469	節	context+print	r3 25 Dec: 171 別生枝節; 035 丁捐一節; 竹 block between 等 5429 and 篤 5476
+5476	篤	context+print	
+5504	簡	context+print	r3 25 Dec: 020 最為簡□，公平明白易行; 竹 block between 篤 5476 and 籌 5517
+5517	籌	context+print	
+5543	要	print	print, img117@32. Fits block rule: no.
+5610	約	context+print	
+5631	細	context+print	
+5636	索	context+print	
+5642	絀	print	print, img035@326; block neighbour 5718 緩 (offset 835, this 836). Fits block rule: yes.
+5645	終	context+print	
+5688	綱	context+print	r3 25 Dec: 171 北京公約大綱; 020 大綱第六款云; 糸 block after 終 5645
+5718	緩	print	print, img050@64; block neighbour 5755 總 (offset 835, this 835). Fits block rule: yes.
+5755	總	context+print	
+5789	續	context+print	r3 25 Dec: 171 望仍卽接續會議; 糸 block after 總 5755
+5838	補	print	print, img020@296. Fits block rule: no.
+5906	肯	context+print	
+5927	能	context+print	
+5962	腹	context+print	
+6034	糧	context+print	r3 25 Dec: 020 地丁漕糧 (idiom); 米 block, position not checked
+6063	羅	print	print, img020@283. Fits block rule: no. At 020@200 the print has 財 (left open).
+6087	與	context+print	r3 25 Dec: 171 與京約同時畫押; 020 銀行所得與各國國家相等; 以便與政府商; 117 修睦，與各大國永享; 臼 block, three before 舊 6090 as in the telegraph code (與 興 舉 舊)
+6088	興	context+print	r3 25 Dec: 171 政事大加興革; 035 不能興辦; 臼 block, 與 6087 +1 (與 興 舉 舊 as in the telegraph code)
+6090	舊	context+print	r3 25 Dec: 020 兩國舊交; 釐金□□舊有此數項入款; 117 悉照舊; 臼 block, 與 6087 +3 as in the telegraph code
+6101	臣	context+print	r3 25 Dec: 117 出使大臣轉遞; 171 本大臣本部堂, 在國臣民; 臣 block (placed near 臼 in B)
+6154	酌	context+print	r3 25 Dec: 117 將賠款酌减數目; 020 先□賠款酌减; 南洋商酌; 010 酌改譯; 酉 block (B position between 臣 6101 and 言 6201)
+6156	配	print	print, img171@5; block neighbour 6154 酌 (offset -637, this -636). Fits block rule: yes.
+6201	言	context+print	
+6202	訂	context	r3 25 Dec: 160 催訂; 162 俄催速訂; 言 block, 言 6201 +1 (訂 is 言+2, first after 言 in the telegraph code)
+6203	計	context+print	r3 25 Dec: 035 除應免捐者不計外; 言 block, after 訂 6202 as in the telegraph code
+6224	設	context+print	
+6237	評	print	print, img171@303; block neighbour 6267 認 (offset 141, this 140). Fits block rule: yes.
+6248	詢	context+print	
+6257	詰	print	print, img164@10, img160@36 (not printed); block neighbour 6248 詢 (offset 144, this 144). Fits block rule: yes.
+6267	認	context+print	r3 25 Dec: 035 每年認還二□萬兩; 言 block between 詢 6248 and 諒 6291; one context
+6271	語	context+print	r3 25 Dec: 010 □語意未盡; 020 顧全中國等語; 言 block between 詢 6248 and 諒 6291
+6286	誤	print	print, img117@290; block neighbour 6296 諄 (offset 146, this 149). Fits block rule: yes.
+6287	課	context+print	r3 25 Dec: 020/035 鹽課; 言 block, before 諒 6291
+6291	諒	context+print	
+6294	請	context+print	
+6296	諄	print	print, img171@253; block neighbour 6321 諸 (offset 146, this 146). Fits block rule: yes.
+6300	誼	context+print	
+6301	論	context+print	r3 25 Dec: 020 無論洋貨土貨; 言 block after 誼 6300
+6314	諫	print	print, img050@0; block neighbour 6325 謀 (offset 145, this 145). Fits block rule: yes.
+6321	諸	context+print	r3 25 Dec: 171 將諸政事大加興革; 035 諸事不能興辦; 言 block (A 諸 = 論+20, B 論 6301 +20 exact)
+6325	謀	print	print, img171@125; block neighbour 6327 謂 (offset 145, this 145). Fits block rule: yes.
+6327	謂	context+print	
+6349	謹	context+print	
+6371	譯	context+print	
+6373	議	context+print	
+6378	變	context+print	
+6382	讓	print	print, img020@255; block neighbour 6271 語 (offset 138, this 137). Fits block rule: yes.
+6401	見	context+print	r3 25 Dec: 020 具見德廷; 整頓見效; 見 block (B position after 變 6378)
+6416	覽	print	print, img010@7; block neighbour 6401 見 (offset 386, this 385). Fits block rule: yes.
+6423	農	print	print, img020@301. Fits block rule: no.
+6444	迅	print	print, img117@254; block neighbour 6481 通 (offset -158, this -154). Fits block rule: yes.
+6464	送	context+print	
+6473	逕	print	print, img162@19, img010@38; block neighbour 6482 造 (offset -162, this -162). Fits block rule: yes.
+6481	通	context+print	
+6482	造	context+print	
+6483	速	context+print	
+6493	逼	context	r3 25 Dec: 171 不以俄國勒逼之條款為據; 辵 block before 過 6506 (both 辵+9)
+6506	過	context+print	
+6511	達	context+print	r3 25 Dec: 171 外□電達俄廷; 010 徑電□達; 050 巧電達丁捐作抵; 辵 block (A 達 = 過+5, B 過 6506 +5 exact)
+6512	道	context+print	
+6517	遠	context+print	r3 25 Dec: 035 中外永遠相安; 辵 block, directly before 遞 6518
+6518	遞	context+print	
+6523	適	print	print, img171@146; block neighbour 6517 遠 (offset -161, this -161). Fits block rule: yes.
+6527	遷	context+print	
+6529	遲	print	print, img162@12, img020@290, img068@38; block neighbour 6518 遞 (offset -159, this -159). Fits block rule: yes.
+6532	遺	context+print	
+6538	遽	context+print	
+6539	還	print	
+6572	重	context+print	r3 25 Dec: 020 中國民困債重，德所深知; 里 block, 量 6574 -2 (A 重 = 量-2 exact)
+6574	量	context+print	
+6575	釐	print	
+6599	豐	print	print, img171@429. Fits block rule: no.
+6606	辦	context+print	
+6611	足	context+print	r3 25 Dec: 052 如有不足，卽在釐金常稅漕折內款湊足; 足 block (B position after 辦 6606)
+6721	邦	context+print	
+6733	邸	print	print, img162@16; block neighbour 6721 邦 (offset 0, this 1). Fits block rule: yes.
+6751	部	print	
+6765	鄂	context+print	r3 25 Dec: 035 惟鄂省前藥電, 乃鄂省私意 (Hubei, Chang's province); 邑 block before 鄙 6773 (邑+9, +11)
+6773	鄙	context+print	
+6805	財	context+print	
+6809	貨	context+print	r3 25 Dec: 020 洋貨、土貨; 035 以洋貨、土貨一律倍徵作抵; 貝 block, 財 6805 +4 as in the telegraph code
+6811	貴	context+print	
+6820	費	context+print	r3 25 Dec: 117 意在兵費一項; 貝 block between 貴 6811 and 賠 6843 (A 費 = 貴+4; B spacing stretched here); REVIEW 25 Dec 16:15: KEPT. 2 uses: 117 此國書意在兵費一項 strong; 068 免□日帥費德法 unclear (neighbours 6529, 3201 日?, 1171 帥 may be the problem). Position: B minus telegraph code is 500 to 506 for 財 貨 貴 賜 賠 in this block, 費 6820 - 6316 = 504.
+6842	賜	context+print	r3 25 Dec: 171 則各國之賜，實東方之福; 貝 block, just before 賠 6843
+6843	賠	context+print	
+6855	購	context+print	
+6864	贅	context+print	
+6923	軍	context+print	
+6948	輕	context+print	
+6970	轉	print	
+6981	非	context+print	非, one context
+6991	靖	print	print, img035@234. Fits block rule: no.
+7001	金	context+print	
+7012	鈔	context+print	
+7030	鉅	context+print	
+7034	銀	context+print	read from context (現銀 contexts)
+7076	錢	context+print	
+7160	鑒	context+print	
+7209	防	context+print	r3 25 Dec: 035 且防從中漁利之人; 阜 block before 阻 7215 (阜+4, +5)
+7215	阻	context+print	r3 25 Dec: 162 各國代我勸阻; 阜 block, 限 7220 -5 as in the telegraph code
+7220	限	context+print	
+7222	除	context+print	r3 25 Dec: 020 除已徑電商穆使; 阜 block between 限 7220 and 院 7224
+7224	院	context+print	
+7236	陳	context+print	r3 25 Dec: 171 承各大國□陳利害; 阜 block after 院 7224 (阜+8 after 阜+7)
+7261	隨	print	print, img068@49; block neighbour 7222 除 (offset 112, this 110). Fits block rule: yes.
+7280	集	context+print	
+7288	雖	context+print	
+7297	難	context+print	
+7306	開	context+print	
+7345	關	context+print	
+7370	零	context+print	r3 25 Dec: 020 鄙人私意零星□□; 雨 block, directly before 電 7371 (telegraph code 零 two before 電, via 雷)
+7371	電	print	
+7372	需	context+print	r3 25 Dec: 020 共需九百兆; 雨 block, 電 7371 +1
+7441	首	context+print	
+7451	革	context+print	r3 25 Dec: 171 政事大加興革; 革 block (B position between 首 7441 and 飭 7500)
+7500	飭	context+print	
+7507	養	context+print	r3 25 Dec: 052 養電悉 (養 = 22nd: 3rd month 22nd = 10 May, before Chang's 感 of the 27th); 食 block after 飭 7500. Date code: plausible
+7516	餘	context+print	
+7551	香	context+print	r3 25 Dec: 052 香帥電 (Chang Chih-tung); 香 block just before 馬 7741 (radical 186 before 187)
+7561	風	print	print, img020@259. Fits block rule: no.
+7581	音	print	print, img171@89; only the next radical block has the same offset. Fits block rule: no.
+7592	頃	context+print	r3 25 Dec: 035 頃南洋轉來□電悉; 頁 block, before 須 7594 and 項 7597 as in the telegraph code
+7594	須	context+print	r3 25 Dec: 造成亦須一兩年 (007, 010), 必須變法, 必須鉅款, 每年須還本利, 須向銀行借; 頁 block, A 須 = 願-31 (B 願 7628 -34)
+7597	項	context+print	r3 25 Dec: 035 稅等項作抵; 020 以上三項倍徵, 此數項入款; 117 兵費一項由國家; 頁 block; order break: 項 after 須 7594 (A and telegraph code have 項 before 須)
+7602	預	context+print	r3 25 Dec: 050 藉此干預; 頁 block after 項 7597
+7604	頓	context+print	
+7624	額	print	print, img035@334; block neighbour 7628 願 (offset 279, this 279). Fits block rule: yes.
+7628	願	context+print	
+7634	顧	context+print	
+7696	鬆	print	print, img164@18. Fits block rule: no.
+7730	高	print	print, img020@148. Fits block rule: no.
+7741	馬	print	
+7755	駐	context+print	
+7821	魚	print	print, img171@430. Fits block rule: no.
+7896	鹽	context+print	r3 25 Dec: 020 關稅、釐金、鹽課; 035 釐金、漕□、鹽課; 鹵 block, after 馬 7741 (radical 197 after 187)
