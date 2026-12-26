@@ -1,0 +1,276 @@
+{
+ "schema_version": 1,
+ "target": "beuningen1668",
+ "title": "Coenraad van Beuningen to the burgomasters of Amsterdam, 9 March and 6 April 1668 (not in the catalogue): two letters in a shifting number alphabet",
+ "documents": [
+  {
+   "id": "beuningen9mar1668",
+   "read": "read in part",
+   "shelfmark": "Stadsarchief Amsterdam, 5027 (burgomasters' papers), inv. 83, views 491-495; numbers on view 493, right page",
+   "date": "9 March 1668 (archive or filing hand at the head)",
+   "year": 1668,
+   "country": "France",
+   "route": "Coenraad van Beuningen to the burgomasters of Amsterdam",
+   "language": "Dutch",
+   "pages": 9,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true,
+    "source": "Notes in the margin of view 493, beside the numbers"
+   },
+   "length": {
+    "tokens": 127,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Screen views of the archive's viewer",
+    "notes": "Two readings by AI agents from low-resolution screen views; numbers where they differ or are blurred carry a question mark. No person has checked them."
+   }
+  },
+  {
+   "id": "beuningen6apr1668",
+   "read": "read in part",
+   "shelfmark": "Stadsarchief Amsterdam, 5027 (burgomasters' papers), inv. 83, views 542-550; numbers on view 546, right page",
+   "date": "6 April 1668 (filing hand at the head)",
+   "year": 1668,
+   "country": "France",
+   "route": "Coenraad van Beuningen to the burgomasters of Amsterdam",
+   "language": "Dutch",
+   "pages": 9,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true,
+    "source": "A note in the margin of view 546, in another hand, gives the hidden words in plain Dutch."
+   },
+   "length": {
+    "tokens": 138,
+    "unit": "symbols",
+    "file": "transcription0406.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Screen views of the archive's viewer, enlarged",
+    "image_quality": "fair",
+    "notes": "Two blind copies by AI agents from the same larger screen views; all 138 numbers are the same. Two earlier copies from small views agreed on 92 of 135. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "code"
+  ],
+  "summary": "24 letters in alphabetical order, three numbers each, 28 to 99, running round. The first number of a passage (1-24) names the letter that starts at 28. Numbers of three or four figures stand for words.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "distinct_symbols": 54
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Marginal notes on the same page give most of the text. Wagenaar, Vaderlandsche historie, vol. XIII, p. 333 prints another letter of 1668 in this cipher with its words. No statement of the rule was found. The margin of view 546 does the same for the letter of 6 April 1668."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work and supplied the screen views.",
+  "tools": [
+   "Python (decode.py, measure.py)"
+  ],
+  "models": [
+   "Anthropic Claude Opus 5.6",
+   "Anthropic Claude Sonnet (blind reading of the numbers)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "key-structure hypothesis"
+   ],
+   "what": "Passages 1 and 2 set against the marginal notes, with the glossed words in Wagenaar p. 333: three numbers per letter in alphabetical order, start named by the first number.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "prediction",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Passages 3 (setting 7) and 4 (setting 10) decoded with the rule, no value added.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Blind reading of passages 3-4: letter bigrams -3.227 per pair; best of 200 shuffled alphabets -3.406; best of the 23 other settings -3.654.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Letter of 6 April 1668, planned test on the numbers common to two blind copies, every number 1-24 taken as a new setting: -4.351; 111 of 200 shuffled alphabets and 10 of 23 other settings do as well or better.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Letter of 6 April 1668, made after the failed test: setting 24 kept from line 2 to the end: -3.286; best of 200 shuffled alphabets -3.323; best other setting -3.791. A lead, not a test.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Letter of 6 April 1668, new copies from larger views, new plan: every number 1-24 sets the alphabet: -2.595 on 98 letter pairs; best of 1000 shuffled alphabets -2.970; best of 23 other settings -3.732. A repeat on the same page, not new text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "The lead of the first run, setting 24 kept to the end, declared in the new plan: above all controls as a whole (-2.927), but passage 3 scores -2.584 at its own setting 23 and -4.109 at 24.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Decoded words against the note in the margin: 14 of 19 margin words found; at most 3 with any of 1000 shuffled alphabets.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The rule was found from the marginal notes beside passages 1 and 2, and from the glossed words in Wagenaar.",
+  "key_evidence": "Seven settings follow one rule: 13, 11, 7 and 10 on 9 March, 22, 24 and 23 on 6 April, and 24 in Wagenaar. None of 200 shuffled alphabets reaches it on passages 3-4 of 9 March, none of 1000 on 6 April.",
+  "verification": [
+   "contemporary decipherment",
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "Rule of the cipher, transcription and reading, prepared with Claude agents."
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.661,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "43 of 65 cipher words in two letters, from the numbers alone (66.1%). 9 March: 20 of 29. 6 April: 23 of 36; 12 word codes whose word comes only from the note in the margin are holes, and one code is not settled. With the margin: 55 of 65.",
+  "gaps": [
+   {
+    "item": "Eight words with doubtful numbers",
+    "blocker": "illegible",
+    "detail": "A sharper image of view 493 would settle them."
+   },
+   {
+    "item": "Code number 1197",
+    "blocker": "open-codes",
+    "detail": "The margin may read vrede at this place; not sure."
+   },
+   {
+    "item": "First 914 in the letter of 6 April 1668",
+    "blocker": "open-codes",
+    "detail": "The margin has \"Heer\" there, and the second 914 is \"heer\"; not counted under the plan."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "beuningen9mar1668",
+    "label": "Coenraad van Beuningen to the burgomasters of Amsterdam, 9 March 1668",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "reading_review": {"grade": "B", "by": "PR review of #4006 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Short Dutch passages set in clear text; the sense is clear with the notes in the margin, nine of 29 words are open. The measurement was run again; the images were not seen."},
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_words": 29,
+    "holes": 9,
+    "read_share": 0.689,
+    "summary": "How to learn France's real intention in the peace talks, and Louis XIV's promise that his offer would stand until the middle of May.",
+    "note": "9 holes in 29 cipher words: 8 words with a doubtful number, one code number."
+   },
+   {
+    "doc": "beuningen6apr1668",
+    "label": "Coenraad van Beuningen to the burgomasters of Amsterdam, 6 April 1668",
+    "transcription": "transcription0406.txt",
+    "decryption": "decryption0406.txt",
+    "reading": "reading0406_nl.md",
+    "reading_review": {"grade": "B", "by": "PR review of #4006 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch, but 13 of the 36 words are word codes, 12 of them known only from the note in the margin. The measurement was run again; the images were not seen."},
+    "translation": "translation0406_en.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_words": 36,
+    "holes": 13,
+    "read_share": 0.638,
+    "summary": "Trevor is ready to meet Louis XIV's wishes if the States give Van Beuningen the same instruction; the Emperor's resident thinks Spain should settle.",
+    "note": "23 of 36 words are spelled by the numbers. 13 word codes are holes: 12 have their word only from the note in the margin, one (the first 914) is not settled."
+   }
+  ]
+ }
+}
