@@ -1,0 +1,480 @@
+# One row per cipher group that stands for a word (punctuation numbers 830-850 and nulls left out). key_gives = output of key.tsv on the transcribed signs; word = reading; read = yes when the key gives the word by itself from the signs written.
+# image: clear = every sign settled on the scan; shortlist = the blind second reader froze two or more shapes before decoding and only the one written gives a fitting word under the independent key (counts, rule of 26 Dec 2026); two-way = shortlist that fails the rule (not counted); unreadable. The count is read = yes AND image in (clear, shortlist); the image-only figure is read = yes AND image = clear.
+n	line	groups	key_gives	word	read	image	note
+1	p1.02	dno	son	son	yes	clear	
+2	p1.02	330	Excellence	Excellence	yes	clear	
+3	p1.02	380	Grand Général	Grand Général	yes	clear	
+4	p1.02	sl	de	de	yes	clear	
+5	p1.02	eh	la	la	yes	clear	
+6	p1.02	rnpcnool	couronne	couronne	yes	shortlist	item 1; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+7	p1.02	lo	en	en	yes	clear	
+8	p1.03	ramfttcl	chitffre	chi[f]fre	no	two-way	item 2; frozen ramfttcl (a long-s stroke after m, three tall strokes) gives chitffre; rule check: hole
+9	p1.03	snof	dont	dont	yes	clear	
+10	p1.03	pnpd	uous	uous	yes	shortlist	item 3; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+11	p1.03	modlcld	inseres	inseres	yes	clear	
+12	p1.03	eh	la	la	yes	clear	
+13	p1.03	relt	clef	clef	yes	clear	
+14	p1.03	h	a	a	yes	clear	
+15	p1.03	ino	mon	mon	yes	clear	item 4; 
+16	p1.04	dlrclfhmcl	secretaire	secretaire	yes	shortlist	item 5; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+17	p1.04	dpc	sur	sur	yes	clear	
+18	p1.04	eh	la	la	yes	clear	
+19	p1.04	rcmdl	crise	crise	yes	clear	item 6; 
+20	p1.04	ucldlofl	presente	presente	yes	clear	item 7; 
+21	p1.04	sld	des	des	yes	clear	
+22	p1.04	htth=mcld	affaires	affaires	yes	clear	
+23	p1.05	slumolpdld	depineuses	depineuses	yes	clear	
+24	p1.05	sl	de	de	yes	clear	
+25	p1.05	eh	la	la	yes	shortlist	item 8; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+26	p1.05	490	Lithuanie	Lithuanie	yes	clear	
+27	p1.06	ml	ie	ie	yes	clear	
+28	p1.06	pnpd	uous	uous	yes	shortlist	item 9; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+29	p1.06	ucml	prie	prie	yes	clear	
+30	p1.06	inodmlpc	monsieur	monsieur	yes	clear	item 10; 
+31	p1.06	sl	de	de	yes	clear	
+32	p1.06	thmcl	faire	faire	yes	shortlist	item 11; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+33	p1.06	rnoo=nmfcl	connoitre	connoitre	yes	clear	
+34	p1.07	ihclrnoonmddhorl	mareconnoissance	mareconnoissance	yes	shortlist	item 12; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+35	p1.07	h	a	a	yes	clear	
+36	p1.07	pnfcl	uotre	uotre	yes	shortlist	item 13; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+37	p1.07	ihmfcl	maitre	maitre	yes	clear	item 14; 
+38	p1.07	dpc	sur	sur	yes	clear	
+39	p1.08	rl	ce	ce	yes	shortlist	item 15; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+40	p1.08	dpmlf	suiet	suiet	yes	clear	
+41	p1.08	lo	en	en	yes	clear	
+42	p1.08	ehddlpchof	lasseurant	lasseurant	yes	clear	
+43	p1.08	sl	de	de	yes	clear	
+44	p1.08	eh	la	la	yes	clear	
+45	p1.08	clrmucdrmfl	reciprscite	récipr[o]cité	no	two-way	item 16; context: réciprocité
+46	p1.08	sl	de	de	yes	clear	
+47	p1.08	ino	mon	mon	yes	clear	
+48	p1.09	hffhralilof	attachement	attachement	yes	clear	
+49	p1.09	mopmnehqel	inuiolable	inuiolable	yes	shortlist	item 17; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+50	p1.09	snof	dont	dont	yes	clear	
+51	p1.09	ml	ie	ie	yes	clear	
+52	p1.09	ol	ne	ne	yes	clear	
+53	p1.09	ihobplchm	manquerai	manquerai	yes	shortlist	item 18; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+54	p1.10	mhihmd	iamais	iamais	yes	clear	
+55	p1.10	sl	de	de	yes	clear	
+56	p1.10	epwsnoolc	luydonner	luydonner	yes	shortlist	item 19; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+57	p1.10	sld	des	des	yes	clear	
+58	p1.10	uclppld	preuues	preuues	yes	clear	
+59	p1.10	clleld	reeles	reeles	yes	clear	
+60	p1.10	lo	en	en	yes	clear	
+61	p1.10	fnpf	tout	tout	yes	clear	
+62	p1.11	rhd	cas	cas	yes	clear	
+63	p1.11	pnpd	uous	uous	yes	shortlist	item 20; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+64	p1.11	fcld	tres	[fe]rés	no	two-way	item 21; context: ferés; counted read by the checked count of 26 Dec, set to not read when the reading was written as French (the key output is not French in its sentence)
+65	p1.11	sl	de	de	yes	clear	
+66	p1.11	ilil	meme	meme	yes	clear	
+67	p1.11	dlofmc	sentir	sentir	yes	clear	
+68	p1.12	h	a	a	yes	clear	
+69	p1.12	rl	ce	ce	yes	clear	
+70	p1.12	dlmzolpc	seigneur	seigneur	yes	shortlist	item 22; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+71	p1.12	inodmlpc	monsieur	monsieur	yes	clear	item 23; 
+72	p1.12	bpl	que	que	yes	clear	
+73	p1.12	ih	ma	ma	yes	clear	
+74	p1.12	tlcdfl	ferste	[fermeté]	no	unreadable	item 24; context: fermeté
+75	p1.13	ldf	est	est	yes	clear	
+76	p1.13	fnpmnpcd	touiours	touiours	yes	clear	
+77	p1.13	moheflchqel	inalterable	inalterable	yes	shortlist	item 25; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+78	p1.13	bphof	quant	quant	yes	clear	
+79	p1.13	hp	au	au	yes	clear	
+80	p1.13	ihmofmlo	maintien	maintien	yes	clear	
+81	p1.13	sl	de	de	yes	clear	
+82	p1.14	eh	la	la	yes	clear	
+83	p1.14	fchobpmeemfl	tranquillite	tranquillite	yes	shortlist	item 26; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+84	p1.14	upqembpl	publique	publique	yes	shortlist	item 27; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+85	p1.14	h	a	a	yes	clear	
+86	p1.14	enqdlcphfmno	lobseruation	lobseruation	yes	clear	item 28; 
+87	p1.15	sld	des	des	yes	clear	
+88	p1.15	enmk	loix	loix	yes	clear	
+89	p1.15	lf	et	et	yes	clear	
+90	p1.15	hp	au	au	yes	clear	
+91	p1.15	dnmo	soin	soin	yes	clear	item 29; 
+92	p1.15	sl	de	de	yes	clear	
+93	p1.15	thmcl	faire	faire	yes	clear	
+94	p1.15	cldulrflc	respecter	respecter	yes	clear	
+95	p1.15	ehpfnc	lautor	lautor	yes	clear	
+96	p1.16	mfl	ite	ite	yes	clear	
+97	p1.16	sl	de	de	yes	clear	
+98	p1.16	eh	la	la	yes	clear	
+99	p1.16	rahczl	charge	charge	yes	clear	item 30; 
+100	p1.16	ml	ie	ie	yes	clear	
+101	p1.16	ohfflod	nattens	nattens	yes	clear	
+102	p1.16	hprpo	aucun	aucun	yes	clear	item 31; 
+103	p1.16	hm	ai	[aide]	no	two-way	item 32; context: aide
+104	p1.16	sp	du	du	yes	clear	
+105	p1.17	rnfl	cote	cote	yes	clear	
+106	p1.17	sp	du	du	yes	clear	
+107	p1.17	620	Prince	Prince	yes	clear	
+108	p1.17	inotclcl	monfrere	monfrere	yes	clear	
+109	p1.17	shod	dans	dans	yes	shortlist	item 33; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+110	p1.17	rld	ces	ces	yes	clear	item 34; 
+111	p1.17	rmcrnodfhorld	circonstances	circonstances	yes	clear	
+112	p1.18	pp	uu	uu	yes	clear	
+113	p1.18	bpme	quil	quil	yes	clear	item 35; 
+114	p1.18	ldf	est	est	yes	clear	
+115	p1.18	hqdlof	absent	absent	yes	clear	
+116	p1.18	lf	et	et	yes	clear	
+117	p1.18	bpl	que	que	yes	clear	
+118	p1.18	dhm	sai	[..]	no	two-way	item 36; open after the context test
+119	p1.18	sld	des	des	yes	clear	
+120	p1.18	hpmd	auis	auis	yes	clear	item 37; 
+121	p1.19	dpcd	surs	surs	yes	clear	
+122	p1.19	bpm	qui	qui	yes	clear	
+123	p1.19	inflof	motent	motent	yes	clear	
+124	p1.19	fhpofl	taunte	t[ou]te	no	two-way	item 38; context: toute
+125	p1.19	ldulchorl	esperance	esperance	yes	clear	
+126	p1.19	sl	de	de	yes	clear	
+127	p1.19	el	le	le	yes	clear	
+128	p1.19	pnmc	uoir	uoir	yes	clear	
+129	p1.20	lf	et	et	yes	clear	
+130	p1.20	shpnmc	dauoir	dauoir	yes	clear	
+131	p1.20	eh	la	la	yes	shortlist	item 39; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+132	p1.20	inmoscl	moindre	moindre	yes	shortlist	item 40; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+133	p1.20	rniipomrhfmno	communication	communication	yes	clear	item 41; 
+134	p1.20	hplr	auec	auec	yes	clear	
+135	p1.21	epw	luy	luy	yes	clear	
+136	p1.21	unpc	pour	pour	yes	clear	
+137	p1.21	el	le	le	yes	clear	
+138	p1.21	flid	tems	tems	yes	clear	
+139	p1.21	sl	de	de	yes	clear	
+140	p1.21	eh	la	la	yes	clear	
+141	p1.21	elhddniufmno	leassomption	[r]éassomption	no	clear	item 42; context: réassomption; counted read by the checked count of 26 Dec, set to not read when the reading was written as French (the key output is not French in its sentence)
+142	p1.21	sp	du	du	yes	clear	
+143	p1.21	740	Tribunal	Tribunal	yes	clear	
+144	p1.22	h	a	a	yes	clear	
+145	p1.22	pmeoh	uilna	uilna	yes	shortlist	item 43; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+146	p1.22	np	ou	ou	yes	clear	
+147	p1.22	mhm	iai	iai	yes	clear	
+148	p1.22	slmh	deia	deia	yes	clear	
+149	p1.22	thmf	fait	fait	yes	clear	
+150	p1.22	eld	les	les	yes	clear	
+151	p1.22	smdundmfm=nod	dispositions	dispositions	yes	clear	
+152	p1.23	olrlddhmcld	necessaires	necessaires	yes	clear	
+153	p1.23	unpc	pour	pour	yes	clear	
+154	p1.23	w	y	y	yes	clear	
+155	p1.23	hddlikelc	assemxler	assem[b]ler	no	clear	item 44; context: assembler
+156	p1.23	po	un	un	yes	clear	
+157	p1.23	rncud	corps	corps	yes	clear	item 45; 
+158	p1.24	sl	de	de	yes	clear	
+159	p1.24	fcnpuuld	trouppes	trouppes	yes	shortlist	item 46; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+160	p1.24	hddld	asses	asses	yes	clear	
+161	p1.24	oniqclpk	nombreux	nombreux	yes	shortlist	item 47; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+162	p1.24	unpc	pour	pour	yes	clear	
+163	p1.24	elkmzlorl	lexigence	lexigence	yes	clear	
+164	p1.24	sp	du	du	yes	clear	
+165	p1.25	rhd	cas	cas	yes	clear	
+166	p1.25	rnodmdfhof	consistant	consistant	yes	clear	
+167	p1.25	lo	en	en	yes	clear	
+168	p1.25	bplebpld	quelques	quelques	yes	clear	
+169	p1.25	rlofhmold	centaines	centaines	yes	clear	
+170	p1.25	sl	de	de	yes	clear	
+171	p1.26	schznod	dragons	dragons	yes	clear	
+172	p1.26	bplebpld	quelques	quelques	yes	clear	
+173	p1.26	riuhzomld	cmpagnies	c[o]mpagnies	no	two-way	item 48; frozen r[n]iuhzomld, no visible n after R; cmpagnies as visible; rule check: hole
+174	p1.26	smothoflcml	dinfanterie	dinfanterie	yes	clear	
+175	p2.01	lf	et	et	yes	clear	
+176	p2.01	po	un	un	yes	clear	
+177	p2.01	slfhralilof	detachement	detachement	yes	clear	
+178	p2.01	sl	de	de	yes	clear	
+179	p2.01	rhpheelcml	cauallerie	cauallerie	yes	clear	
+180	p2.01	elzlcl	legere	legere	yes	clear	
+181	p2.01	dhod	sans	sans	yes	clear	
+182	p2.02	jhipdlc	mamuser	mamuser	yes	shortlist	item 49; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+183	p2.02	h	a	a	yes	clear	
+184	p2.02	w	y	y	yes	clear	
+185	p2.02	hffmlc	attier	atti[r]er	no	clear	writer left out r; context: attirer
+186	p2.02	sld	des	des	yes	clear	
+187	p2.02	rniuhzomld	compagnies	compagnies	yes	clear	
+188	p2.02	unenonmdld	polonoises	polonoises	yes	clear	
+189	p2.03	bpm	qui	qui	yes	clear	
+190	p2.03	ol	ne	ne	yes	clear	
+191	p2.03	dlcpmcnmlof	seruiroient	seruiroient	yes	clear	item 50; 
+192	p2.03	dleno	selon	selon	yes	shortlist	item 51; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+193	p2.03	fnpfl	toute	toute	yes	clear	
+194	p2.03	huuhclorl	apparence	apparence	yes	clear	
+195	p2.04	bph	qua	qua	yes	clear	
+196	p2.04	w	y	y	yes	clear	
+197	p2.04	hpziloflc	augmenter	augmenter	yes	clear	item 52; 
+198	p2.04	el	le	le	yes	clear	
+199	p2.04	fcnpqel	trouble	trouble	yes	clear	
+200	p2.04	lf	et	et	yes	clear	item 53; 
+201	p2.04	el	le	le	yes	clear	
+202	p2.04	sldncscl	desordre	desordre	yes	clear	item 54; 
+203	p2.05	bpl	que	que	yes	clear	
+204	p2.05	ml	ie	ie	yes	clear	
+205	p2.05	plpk	ueux	ueux	yes	shortlist	item 55; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+206	p2.05	fhralc	tacher	tacher	yes	clear	
+207	p2.05	slpmflc	deuiter	deuiter	yes	clear	item 56; 
+208	p2.05	hpfhof	autant	autant	yes	clear	item 57; 
+209	p2.05	bpme	quil	quil	yes	clear	
+210	p2.06	dlch	sera	sera	yes	clear	
+211	p2.06	lo	en	en	yes	clear	
+212	p2.06	ino	mon	mon	yes	clear	
+213	p2.06	unppnmc	pouuoir	pouuoir	yes	clear	
+214	p2.06	uclfloshof	pretendant	pretendant	yes	clear	item 58; 
+215	p2.06	tnoslc	fonder	fonder	yes	clear	item 59; 
+216	p2.07	el	le	le	yes	clear	
+217	p2.07	740	Tribunal	Tribunal	yes	clear	
+218	p2.07	uepfnf	plutot	plutot	yes	clear	item 60; 
+219	p2.07	uhc	par	par	yes	clear	
+220	p2.07	ehpfncmfl	lautorite	lautorite	yes	clear	item 61; 
+221	p2.07	sl	de	de	yes	clear	
+222	p2.07	575	Palatin	Palatin	yes	clear	
+223	p2.07	sl	de	de	yes	clear	
+224	p2.07	pmeoh	uilna	uilna	yes	shortlist	item 62; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+225	p2.08	bplo	quen	quen	yes	shortlist	item 63; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+226	p2.08	w	y	y	yes	clear	
+227	p2.08	uncfhof	portant	portant	yes	clear	item 64; 
+228	p2.08	elttcnm	leffroi	leffroi	yes	clear	
+229	p2.08	uhc	par	par	yes	clear	
+230	p2.08	eh	la	la	yes	clear	
+231	p2.08	tncrl	force	force	yes	clear	
+232	p2.08	sld	des	des	yes	clear	
+233	p2.09	hcild	armes	armes	yes	shortlist	item 65; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+234	p2.09	rniil	comme	comme	yes	clear	item 66; 
+235	p2.09	382		[..]	no	clear	not in the key; context: Grand Général
+236	p2.09	hmodm	ainsi	ainsi	yes	clear	
+237	p2.09	pnpd	uous	uous	yes	clear	
+238	p2.09	dlofld	sentes	sentes	yes	clear	
+239	p2.10	qmlo	bien	bien	yes	clear	
+240	p2.10	bpl	que	que	yes	clear	
+241	p2.10	ml	ie	ie	yes	clear	
+242	p2.10	il	me	me	yes	clear	
+243	p2.10	snool	donne	donne	yes	clear	
+244	p2.10	qmlo	bien	bien	yes	clear	
+245	p2.10	sl	de	de	yes	clear	
+246	p2.10	zhcsl	garde	garde	yes	shortlist	item 67; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+247	p2.10	sl	de	de	yes	clear	
+248	p2.10	slplomc	deuenir	deuenir	yes	shortlist	item 68; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+249	p2.11	ehzzclddlpc	laggresseur	laggresseur	yes	clear	
+250	p2.11	lo	en	en	yes	clear	
+251	p2.11	rlffl	cette	cette	yes	clear	
+252	p2.11	clornofcl	rencontre	rencontre	yes	clear	
+253	p2.11	lf	et	et	yes	clear	
+254	p2.11	bpl	que	que	yes	clear	
+255	p2.11	ml	ie	ie	yes	clear	
+256	p2.11	il	me	me	yes	clear	
+257	p2.12	dlcpmchm	seruirai	seruirai	yes	clear	item 69; 
+258	p2.12	sl	de	de	yes	clear	
+259	p2.12	fnpfl	toute	toute	yes	shortlist	item 70; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+260	p2.12	eh	la	la	yes	clear	
+261	p2.12	rmcrnodulrfmno	circonspection	circonspection	yes	clear	
+262	p2.13	mihzmohqel	imaginable	imaginable	yes	clear	
+263	p2.13	unpc	pour	pour	yes	clear	
+264	p2.13	lenmzolc	eloigner	eloigner	yes	clear	
+265	p2.13	fnpfl	toute	toute	yes	clear	
+266	p2.13	lkfclimfl	extremite	extremite	yes	shortlist	item 71; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+267	p2.14	ancimd	hormis	hormis	yes	shortlist	item 72; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+268	p2.14	bpl	que	que	yes	clear	
+269	p2.14	el	le	le	yes	clear	
+270	p2.14	glel	zele	zele	yes	shortlist	item 73; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+271	p2.14	sp	du	du	yes	clear	
+272	p2.14	ihmofmlo	maintien	maintien	yes	clear	
+273	p2.14	sld	des	des	yes	clear	
+274	p2.15	enmk	loix	loix	yes	clear	
+275	p2.15	ol	ne	ne	yes	clear	
+276	p2.15	iw	my	my	yes	clear	
+277	p2.15	eofchmcl	lntraire	[..]	no	clear	item 74; open after the context test
+278	p2.15	rnofcl	contre	contre	yes	clear	
+279	p2.15	ino	mon	mon	yes	clear	
+280	p2.15	zcl	gre	gre	yes	clear	
+281	p2.16	ml	ie	ie	yes	clear	
+282	p2.16	ol	ne	ne	yes	clear	
+283	p2.16	upmd	puis	puis	yes	clear	
+284	p2.16	mhihmd	iamais	iamais	yes	clear	
+285	p2.16	imihzmolc	mimaginer	mimaginer	yes	clear	
+286	p2.16	bpl	que	que	yes	clear	
+287	p2.17	nodmpc	onsiur	[Monsieur]	no	clear	item 75; context: Monsieur
+288	p2.17	el	le	le	yes	clear	
+289	p2.17	390		[..]	no	clear	open code
+290	p2.17	sl	de	de	yes	clear	
+291	p2.17	493	Lithuanie	Lithuanie	yes	clear	
+292	p2.17	uncfl	porte	porte	yes	clear	item 76; 
+293	p2.17	emiucpslorl	limprudence	limprudence	yes	shortlist	item 77; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+294	p2.18	mpdbph	iusqua	iusqua	yes	clear	
+295	p2.18	ndlc	oser	oser	yes	clear	
+296	p2.18	il	me	me	yes	clear	
+297	p2.18	ucnpnbplc	prouoquer	prouoquer	yes	clear	
+298	p2.18	lo	en	en	yes	clear	
+299	p2.18	sple	duel	duel	yes	clear	
+300	p2.18	me	il	il	yes	clear	
+301	p2.18	h	a	a	yes	clear	
+302	p2.19	fcnu	trop	trop	yes	clear	item 78; 
+303	p2.19	sl	de	de	yes	clear	
+304	p2.19	qno	bon	bon	yes	clear	
+305	p2.19	dlod	sens	sens	yes	clear	
+306	p2.19	lf	et	et	yes	clear	
+307	p2.19	sl	de	de	yes	clear	
+308	p2.19	cltelkmno	reflexion	reflexion	yes	clear	item 79; 
+309	p2.20	unpc	pour	pour	yes	clear	
+310	p2.20	dl	se	se	yes	clear	
+311	p2.20	ehmddlc	laisser	laisser	yes	clear	
+312	p2.20	heelc	aller	aller	yes	clear	
+313	p2.20	h	a	a	yes	clear	
+314	p2.20	pol	une	une	yes	shortlist	item 80; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+315	p2.20	uhclmeel	pareille	pareille	yes	clear	
+316	p2.20	lrhcfhsl	ecartade	écartade	no	clear	item 81; context: écartade
+317	p2.21	ihmd	mais	mais	yes	clear	
+318	p2.21	dm	si	si	yes	clear	
+319	p2.21	rnofcl	contre	contre	yes	clear	
+320	p2.21	fnpfl	toute	toute	yes	clear	
+321	p2.21	hfflofl	attente	attente	yes	clear	item 82; 
+322	p2.21	me	il	il	yes	clear	
+323	p2.21	lo	en	en	yes	clear	
+324	p2.21	plonmf	uenoit	uenoit	yes	clear	item 83; 
+325	p2.22	eh	la	la	yes	clear	
+326	p2.22	ml	ie	ie	yes	clear	
+327	p2.22	dpmpcnmd	suiurois	suiurois	yes	shortlist	item 84 with the group before: written run on (second reader); first sign of item 84 p or d, p gives suivrois; the first transcription split it as dpmd + pcnenmd; rule check: counts (one frozen shape gives a fitting word; key independent)
+328	p2.22	lo	en	en	yes	clear	
+329	p2.22	rl	ce	ce	yes	clear	
+330	p2.22	rhd	cas	cas	yes	clear	
+331	p2.22	eld	les	les	yes	clear	
+332	p2.22	hpmd	auis	auis	yes	clear	
+333	p2.23	sl	de	de	yes	clear	
+334	p2.23	dno	son	son	yes	clear	
+335	p2.23	333	Excellence	Excellence	yes	clear	
+336	p2.23	384		[..]	no	clear	not in the key; context: Grand Général
+337	p2.23	lf	et	et	yes	clear	
+338	p2.23	epw	luy	luy	yes	clear	
+339	p2.23	tlcnmd	ferois	ferois	yes	clear	
+340	p2.23	moflof=lc	intenter	intenter	yes	shortlist	item 85; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+341	p2.24	dno	son	son	yes	clear	
+342	p2.24	ucnrld	proces	proces	yes	clear	
+343	p2.24	lo	en	en	yes	clear	
+344	p2.24	el	le	le	yes	clear	
+345	p2.24	thmdhof	faisant	faisant	yes	clear	
+346	p2.24	rmflc	citer	citer	yes	clear	
+347	p2.24	uhcslphof	pardeuant	pardeuant	yes	clear	
+348	p2.25	ild	mes	mes	yes	clear	
+349	p2.25	mpzlilod	iugemens	iugemens	yes	clear	
+350	p2.25	sl	de	de	yes	clear	
+351	p2.25	381	Grand Général	Grand Général	yes	clear	
+352	p2.25	dhod	sans	sans	yes	clear	
+353	p2.25	lfcl	etre	etre	yes	clear	
+354	p2.25	nqemzl	oblige	oblige	yes	clear	item 86; 
+355	p3.01	sl	de	de	yes	clear	
+356	p3.01	dncfmc	sortir	sortir	yes	clear	
+357	p3.01	unpc	pour	pour	yes	clear	
+358	p3.01	rleh	cela	cela	yes	clear	
+359	p3.01	lf	et	et	yes	clear	
+360	p3.01	shrrluflc	daccepter	daccepter	yes	clear	
+361	p3.01	dnosltm	sondefi	sondefi	yes	clear	
+362	p3.02	ml	ie	ie	yes	clear	
+363	p3.02	pnpd	uous	uous	yes	clear	
+364	p3.02	mnmod	ioins	ioins	yes	clear	
+365	p3.02	mrw	icy	icy	yes	clear	
+366	p3.03	upmdbpl	puisque	puisque	yes	clear	
+367	p3.03	onpd	nous	nous	yes	clear	
+368	p3.03	dniild	sommes	sommes	yes	clear	
+369	p3.03	dpc	sur	sur	yes	clear	
+370	p3.03	el	le	le	yes	clear	
+371	p3.03	rahumfcl	chapitre	chapitre	yes	clear	
+372	p3.03	sl	de	de	yes	clear	
+373	p3.03	inodmlpc	monsieur	monsieur	yes	clear	
+374	p3.04	393		[..]	no	clear	open code
+375	p3.04	elkfchmf	lextrait	lextrait	yes	clear	
+376	p3.04	sl	de	de	yes	clear	
+377	p3.04	bphfcl	quatre	quatre	yes	clear	
+378	p3.04	rnodfmfpfmnod	constitutions	constitutions	yes	clear	
+379	p3.05	bpm	qui	qui	yes	clear	
+380	p3.05	sltlostof	defendfnt	défend[e]nt	no	clear	the image has t (two crossed t), the key gives defendfnt; context: défendent; found when the reading was written as French
+381	p3.05	eld	les	les	yes	clear	
+382	p3.05	lkuclddlilof	expressement	expressement	yes	shortlist	item 87; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+383	p3.05	hpk	aux	aux	yes	shortlist	item 88; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+384	p3.05	imomdfcld	ministres	ministres	yes	clear	
+385	p3.06	sl	de	de	yes	clear	
+386	p3.06	rnornpcmc	concourir	concourir	yes	clear	
+387	p3.06	lf	et	et	yes	clear	
+388	p3.06	shdccxdclc	dasrrksrer	[..]	no	unreadable	item 89; open after the context test
+389	p3.06	h	a	a	yes	clear	
+390	p3.06	eh	la	la	yes	clear	
+391	p3.06	tnorfmno	fonction	fonction	yes	clear	
+392	p3.07	sl	de	de	yes	clear	
+393	p3.07	ihclrahe	marechal	marechal	yes	shortlist	item 90; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+394	p3.07	np	ou	ou	yes	clear	
+395	p3.07	el	le	le	yes	clear	
+396	p3.07	slupfl	depute	depute	yes	clear	
+397	p3.07	sld	des	des	yes	clear	
+398	p3.07	fcmqpohpk	tribunaux	tribunaux	yes	clear	item 91; 
+399	p3.08	ml	ie	ie	yes	clear	
+400	p3.08	pnpd	uous	uous	yes	clear	
+401	p3.08	lopnwl	enuoye	enuoye	yes	clear	
+402	p3.08	uhc	par	par	yes	clear	
+403	p3.08	eh	la	la	yes	clear	
+404	p3.08	ucldlofl	presente	presente	yes	clear	
+405	p3.09	pol	une	une	yes	clear	
+406	p3.09	rnuml	copie	copie	yes	clear	
+407	p3.09	rmmnmofl	ciiointe	ciiointe	yes	clear	
+408	p3.09	sl	de	de	yes	clear	
+409	p3.09	eh	la	la	yes	clear	
+410	p3.09	slcomlcl	derniere	derniere	yes	clear	
+411	p3.09	elffcl	lettre	lettre	yes	clear	
+412	p3.09	sl	de	de	yes	clear	
+413	p3.09	inodm	monsi	monsi	yes	clear	
+414	p3.10	ucnfhddnymrg	protassowicz	protassowicz	yes	clear	item 92; 
+415	p3.10	hzlof	agent	agent	yes	clear	
+416	p3.10	sl	de	de	yes	clear	
+417	p3.10	eh	la	la	yes	clear	
+418	p3.10	rahorleelcml	chancellerie	chancellerie	yes	clear	
+419	p3.10	sl	de	de	yes	clear	
+420	p3.11	ehcill	larmee	larmee	yes	shortlist	item 93; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+421	p3.11	sl	de	de	yes	clear	
+422	p3.11	491	Lithuanie	Lithuanie	yes	clear	
+423	p3.11	ino	mon	mon	yes	clear	
+424	p3.11	hzlof	agent	agent	yes	clear	
+425	p3.11	h	a	a	yes	clear	
+426	p3.11	208		[..]	no	clear	open code
+427	p3.11	bpl	que	que	yes	clear	
+428	p3.11	pnpd	uous	uous	yes	clear	
+429	p3.12	il	me	me	yes	clear	
+430	p3.12	tlcld	feres	feres	yes	clear	item 94; 
+431	p3.12	el	le	le	yes	clear	
+432	p3.12	uehmdmc	plaisir	plaisir	yes	clear	
+433	p3.12	sl	de	de	yes	clear	
+434	p3.12	rniipombplc	communiquer	communiquer	yes	clear	item 95; 
+435	p3.12	h	a	a	yes	clear	
+436	p3.12	dno	son	son	yes	clear	
+437	p3.13	334		[..]	no	clear	not in the key; context: Excellence
+438	p3.13	unpc	pour	pour	yes	clear	
+439	p3.13	bpleel	quelle	quelle	yes	clear	
+440	p3.13	upmddl	puisse	puisse	yes	clear	
+441	p3.13	lfcl	etre	etre	yes	clear	
+442	p3.13	hp	au	au	yes	clear	
+443	p3.14	thmf	fait	fait	yes	clear	
+444	p3.14	sld	des	des	yes	clear	
+445	p3.14	dlofmilod	sentimens	sentimens	yes	clear	
+446	p3.14	sl	de	de	yes	clear	
+447	p3.14	eh	la	la	yes	clear	
+448	p3.14	rnpc	cour	cour	yes	clear	item 96; 
+449	p3.14	shod	dans	dans	yes	clear	
+450	p3.14	eh	la	la	yes	clear	
+451	p3.15	rnomnorfpcl	conioncture	conioncture	yes	shortlist	item 97; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+452	p3.15	ucldlofl	presente	presente	yes	clear	
+453	p3.15	bpl	que	que	yes	clear	
+454	p3.15	ml	ie	ie	yes	clear	
+455	p3.15	ucml	prie	prie	yes	clear	
+456	p3.15	sl	de	de	yes	clear	
+457	p3.16	zhcslc	garder	garder	yes	clear	
+458	p3.16	dpq	sub	sub	yes	clear	
+459	p3.16	cndh	rosa	rosa	yes	clear	
+460	p3.16	lf	et	et	yes	clear	
+461	p3.16	sl	de	de	yes	clear	
+462	p3.16	ol	ne	ne	yes	clear	
+463	p3.16	uhd	pas	pas	yes	clear	
+464	p3.16	lfhelc	etaler	etaler	yes	clear	
+465	p3.17	slphof	deuant	deuant	yes	clear	
+466	p3.17	bpm	qui	qui	yes	clear	
+467	p3.17	bpl	que	que	yes	clear	
+468	p3.17	rl	ce	ce	yes	shortlist	item 98; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+469	p3.17	dnmf	soit	soit	yes	clear	
+470	p3.17	lo	en	en	yes	clear	
+471	p3.17	eh	la	la	yes	clear	
+472	p3.17	thmdhof	faisant	faisant	yes	clear	
+473	p3.17	qcpelc	bruler	bruler	yes	clear	
+474	p3.18	miilsmhflilof	immediatement	immediatement	yes	shortlist	item 99; ; rule check: counts (one frozen shape gives a fitting word; key independent)
+475	p3.18	hucld	apres	apres	yes	clear	
+476	p3.18	eh	la	la	yes	clear	
+477	p3.18	elrfpcl	lecture	lecture	yes	clear	
