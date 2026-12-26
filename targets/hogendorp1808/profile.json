@@ -46,9 +46,9 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "A margin note says the Chancery took over the decipherment; not found."
+    "source": "A margin note says the Chancery took over the decipherment. A clear copy by the code clerk is in 2.01.08 inv. 204A, scan 0254 right, found on 26 Dec 2026 (issue #4111), after the key and the reading were made."
    },
    "length": {
     "tokens": 201,
@@ -212,6 +212,15 @@
    ],
    "what": "Word by word against the article summed up: 179 words attested, five proposals corrected, among them \"autorisés\" to \"abolis\". A neighbouring text, so counted apart.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "minimumnz found a clear copy of No 5 in inv. 204A (issue #4111). Test in the review: 84 of the 100 groups with a value of grade A, B or N09 stand in the copy in order; 500 shuffles give 34 at most.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -259,6 +268,13 @@
     "role": "key or decipherment used",
     "date": "1807-1809",
     "note": "The ministry's decipherments of eight letters, NA 2.01.08 inv. 271."
+   },
+   {
+    "who": "minimumnz",
+    "role": "identification",
+    "date": "2026-12-26",
+    "note": "found the code clerk's clear copy of No 5 (inv. 204A, scan 0254), set it against the 201 groups and proposed 26 key values; with Claude",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4111"
    }
   ],
   "gaps": [
@@ -270,7 +286,7 @@
    {
     "item": "No 5: 34 open and 21 probable words",
     "blocker": "workable",
-    "detail": "More deciphered letters in this code, or the Chancery's decipherment."
+    "detail": "The clear copy in inv. 204A gives these words (issue #4111); its values are not yet in key.tsv."
    }
   ],
   "texts": [
@@ -300,7 +316,7 @@
     "cipher_words": 130,
     "holes": 55,
     "read_share": 0.576,
-    "summary": "The envoy was spoken to about an exchange and told of favourable dispositions; no instructions yet. Large gaps."
+    "summary": "The envoy was spoken to about an exchange and told of favourable dispositions; no instructions yet. Large gaps in the reading from the key; a clear copy in inv. 204A shows that the exchange is of orders of knighthood."
    }
   ]
  }

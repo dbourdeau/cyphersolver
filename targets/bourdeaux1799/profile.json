@@ -20,9 +20,9 @@
    },
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "No clear copy of this letter in the volume (scans 0223 and 0225 opened; the rest seen as thumbnails, 0100-0232). Scan 0225 is a separate letter in French in invisible ink (lemon), which mentions Lombard and Haugwitz; a link to 0224R is a hypothesis only.",
+    "source": "Clear copy by the code clerk in 2.01.08 inv. 204A, scans 0237R-0238L, found on 26 Dec 2026 (issue #4110), after the key and the reading were made. No clear copy of this letter in the volume (scans 0223 and 0225 opened; the rest seen as thumbnails, 0100-0232). Scan 0225 is a separate letter in French in invisible ink (lemon), which mentions Lombard and Haugwitz; the clear copy gives the two texts together, so it belongs to 0224R (contributor's comparison).",
     "partial": false
    },
    "length": {
@@ -280,6 +280,15 @@
    "kind": "verification",
    "what": "The passage set aside on 7 Dec (inv. 256, 0325R-0327L) is the end of N° 27, 8 March 1800, already known in clear: the period clear copy is on 0323R-0325L. Table HIGH unchanged, transcription of 7 Dec unchanged. Main part, scan 0326: 0.848 (67/79), best of 200 controls 0.368: below the 0.85 bar by one word, failed. Whole passage (secondary): 0.885 (108/122), controls 0.325. The clear copy had been seen before the rule was written. dudout/berlin-table/verification_2026-12-23/.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "minimumnz found the clear copy of 0224R in inv. 204A (issue #4110). Test in the review: the 12 values of two letters or more in groups 1-36 all stand in the copy in order; shuffled values reach 10 at most in 5,000 tries. In the padding 3 of 9, as by chance.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -333,12 +342,19 @@
     "role": "transcription",
     "note": "Identity tests of the Berlin table on inv. 252 (1796), 253 (1797) and 254 (1798): cipher and clear-copy transcriptions, pre-registrations and measurements, by Claude agents run by Brice Dudout. Not checked by a person. Scans: Nationaal Archief, 2.01.08 inv. 252-254, not reproduced.",
     "date": "2026-12-07"
+   },
+   {
+    "who": "minimumnz",
+    "role": "identification",
+    "date": "2026-12-26",
+    "note": "found the code clerk's clear copy of 0224R (inv. 204A, scans 0237-0238), copied it and set it against the groups; with Claude",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4110"
    }
   ],
   "gaps": [
    {
-    "item": "0224R: about 78 % of the words are not read; the second part (42 groups) builds no sentence",
-    "blocker": "too-short"
+    "item": "0224R: the key gives about 22 % of the words; the clear copy in inv. 204A gives them all, and groups 37-81 are padding",
+    "blocker": "open-codes"
    },
    {
     "item": "The key is validated on one short letter only; a second held-out letter is needed",
@@ -348,7 +364,7 @@
   "texts": [
    {
     "doc": "na-20108-363-0224R",
-    "label": "0224R, Berlin, 1 July 1800, Bourdeaux to Van der Goes (no clear copy)",
+    "label": "0224R, Berlin, 1 July 1800, Bourdeaux to Van der Goes (clear copy in inv. 204A)",
     "transcription": "transcriptions/L0224-chiffre.txt",
     "decryption": "reading-0224R.md",
     "reading": "reading-0224R.md",
@@ -358,7 +374,7 @@
     "language": "nl",
     "state": "decoded, not read",
     "read_share": 0.22,
-    "summary": "A short letter marked Confidentieel. The first 36 groups read as a notice that the two inner faces are written with lemon juice and that the reader should hold them to the heat; the rest is said to be without value. The second part builds no sentence. This fits the neighbouring scan 0225 (a letter in French in lemon ink) but that link is a hypothesis.",
+    "summary": "A short letter marked Confidentieel. The first 36 groups read as a notice that the two inner faces are written with lemon juice and that the reader should hold them to the heat; the rest is said to be without value. The second part builds no sentence. A clear copy found in inv. 204A on 26 Dec 2026 (issue #4110) confirms both, and gives the French lemon-juice text of scan 0225.",
     "note": "15 sure words of about 67 (0.22): partial reading, not a claim of reading.",
     "reading_review": {
      "grade": "B",

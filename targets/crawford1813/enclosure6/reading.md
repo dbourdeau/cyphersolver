@@ -1,0 +1,22 @@
+# Reading: Crawford's Enclosure No. 6, the "Secret Note" in cipher, sent 15 August 1813
+
+The two headings are in clear. Everything below them is in cipher. Punctuation follows the code (1261 comma, 1264 full stop and others); capitals and some commas are ours. Seven words are not given whole by the code sheet: merchandise and merchandises (846 is "disc" on the sheet, "dise" here), destruction (24 is "stru..."), mutual (written mut-va-al), and suffered, mentioned, established (no mark for the ending seen).
+
+**New Cypher**
+**No. 6.**
+
+**Secret Note**
+
+The Ministers of France and the United States who have this day signed the convention for satisfying the claims of the United States and their citizens on the Government of France have, in the name and behalf of their respective Governments, agreed on the mode of executing the said convention as expressed in the following articles, which for the present shall be kept secret and never to be made patent except by the mutual consent of the contracting parties.
+
+**Article First**
+
+On the signing of these presents the Government of France delivers to the undersigned Minister Plenipotentiary of the United States eighty licences for bringing into France from any country or place in Europe or America certain colonial goods and other American produce specified in said licences, each licence being for one cargo of not less than three hundred nor more than four hundred tons of merchandise, each ton to consist of a thousand kilograms, which licences are put at the disposition of said Minister of the United States to be executed by persons of his choice and to use such ships as he or they may think proper, carrying any flag except the English. The names of the ships, of the captains commanding them, and of the persons designated to execute the licences are left in blank to be filled up as said Minister may direct. His Majesty the Emperor and King agrees that eight months from this day shall be allowed for the free execution of these licences and no hindrance or impediment shall be interposed or permitted to the execution thereof. And during this term of eight months no other licences shall be granted by him or his Government to any other person whatever for similar merchandises. The cargoes arriving in France by virtue of these licences shall be admitted to an immediate entry and the goods shall be entitled to a deduction of twenty per cent on the duties imposed on such goods by the imperial tariff existing at the time of their arrival; and vessels bringing such cargoes after discharging the same shall be entitled to an immediate clearance to depart either in ballast or with a cargo of French manufactures or produce for any other country whatever.
+
+**Article Second**
+
+In consideration of receiving these licences with liberty to cause the same to be freely executed, the undersigned Plenipotentiary of the United States in the name and behalf of his Government agrees as follows:
+
+First — To cause to be exported from France in her own produce or manufactures or those of Italy, at the choice of the exporters, within two years from the signing of these presents, the value of the merchandise so imported under said licences, such value to be computed on the invoice of the imported goods, which shall be made at the bona fide cost in the foreign country where they are purchased:
+
+Second — That the President of the United States shall name a commission of three persons to set at Washington to hear and examine all the cases of the individuals who have suffered under the captures, condemnations, and destruction mentioned in the second article of said convention, and to make payment thereof according to the original and bona fide cost and value of their ships and cargoes at the time and place of lading, without allowing any charges or additions whatever; and all such payments shall be so made by the United States in full on the principle of first cost; provided the whole amount found payable by the commissioners does not exceed the total sum of six millions of dollars. But if, contrary to the present estimation, the whole amount should exceed that sum, then a proportion or *pro rata* shall be established by the commissioners and the individual payments shall be applied accordingly. And in no case shall the United States be obliged to pay more than the sum of six millions of dollars for the above object, nor shall any further claims therefore be made upon either Government.

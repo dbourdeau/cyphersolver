@@ -42,6 +42,19 @@ closes with padding. Two features come from the alignment:
 | T | value fixed by the treaty text, after the measurement; not measured |
 | D | proposed, or cut again after the measurement; a few correct an A or B value |
 
+## No 5 has a clear copy (26 Dec 2026, issue #4111)
+
+minimumnz found the code clerk's clear copy of No 5 in 2.01.08 inv. 204A, scan 0254 right (`clear_copy_N05.txt`). What was to be exchanged is
+**orders of knighthood**: the King and Queen of Bavaria noticed the Royal Order of Holland; the envoy thinks an exchange would please the court; the Order of Saint Hubert,
+which has only grand cordons, is the one they exchange, with that of the Lion of Bavaria.
+
+- The clerk wrote three of the letter's own groups under his text (210; 937 322 556), so the copy belongs to this letter.
+- Test in the review: the values of grade A, B and N09 with two letters or more cover 100 of the 201 groups; 84 of them stand in the copy in the right order.
+  500 shuffles give 28 on average and 34 at most. These values were made without this copy.
+- `alignment_N05.tsv` sets all 201 groups against the copy. It was made by hand after the copy was seen, so it is not a test.
+- `key_from_clear_copy_N05.tsv` has 20 new values and 6 changed ones. **They are not in `key.tsv`**, and the counts above do not change. 966' and 969' are not settled.
+- `reading_N05.md` stays as it was read from the key alone. Its "drift" was right; its open places are filled by the copy.
+
 ## The siblings (all inv. 271, all in French)
 
 PS07 = Van Bylandt, P.S. of 29 Oct 1807; N09 = No 9, 6 Mar 1808; N64, N67, N70, N71, N73, N75 = the letters of 1809 with those numbers. The decipherments of 1809 are
@@ -98,5 +111,5 @@ transcription, from two blind copies.
 
 - No 38: 32 open words and 106 probable ones, mostly link words and the writer's own phrases, which the treaty text cannot settle. More
   deciphered letters in this code would.
-- No 5: 34 open words. A margin note says the Chancery took over the decipherment; it was not looked for.
+- No 5: 34 words are open by the key alone. The clear copy gives them all (issue #4111). Left to do: put its values into `key.tsv` and count again.
 - Alphabetical order inside the blocks was used only as a guide; a full block table is not done.

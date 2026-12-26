@@ -211,6 +211,11 @@ Sweeping inventories `317` and `318` located **eight St Petersburg ciphered disp
 
 Other Batavian legation files mentioned in the `34313` archival note were also inspected in `NA 2.01.08` and ruled out as different codebooks: Paris (`inv. 214`, Schimmelpenninck: per-digit marked code `34312`), Madrid (`inv. 328`, Meyners: five-series code lacking `^` and `"`), and Constantinople (`inv. 347`, Dedem 1803: first described here as a seven-series code with double overbars; the pre-registered PREREG-347b test of PR #1575 (Brice Dudout, 9 Dec 2026, pass 0.886) shows it is the five-series marked nomenclator of `dedem1799` (DECODE R1895), extended; see `targets/dedem1799/NOTES.md` section 5). Either way it is not item `34313`.
 
+**One more dispatch with its plain text, not aligned (minimumnz, issue #4122, 26 Dec 2026).** `NL-HaNA_2.01.08_318`, scans `0313` right and `0314`: Willem Buys,
+No. 10, St Petersburg, 1 April 1803, about `176` groups, in French, with the plain text beside it. The review opened scan `0313`: number, date and marked groups are as
+described; scan `0314` was not opened. Also `inv. 124`, scan `0067` left: the minister's own letter to Hogendorp of 30 July 1803, in clear, which mentions Toulon's enclosed letter (contributor's
+note, not checked).
+
 ### 2. Refutation of Berlin `R1944–R1946` and Sillem's `R1942` paraphrase conjecture
 
 Four blind alignment passes across the seven St Petersburg training dispatches (`3,340` groups; `stpetersburg_alignments.tsv`, containing zero rows from `R2034` or the September 1802 holdout) yielded `121 / 128` (`94.5%`) stem agreement across multi-dispatch `HIGH` codes; excluding the `7` discordant codes leaves **`457` conflict-free `HIGH` lexical entries** (`100%` internal stem agreement). Comparing those `457` St Petersburg lexical entries against Etienne Bourdeaux's 1801 Berlin alignments (`R1944_alignment.tsv`, `R1946_alignment.tsv`, in their native `=` overbar notation) shows **`13` disagreements out of `14` shared marked codes (`92.9%` mismatch; only `912^ = geen` coincides)**:
