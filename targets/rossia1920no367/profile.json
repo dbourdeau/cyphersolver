@@ -34,7 +34,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=10",
-        "notes": "Original wbh_x1 transcription preserved verbatim in transcription.txt (frozen cleaning to 910 cells in verification/ct367.txt). Scan-collated on 26 December 2026 against 300 DPI crops of PDF p. 10 into collated_transcription.txt (26 groups corrected, logged in collation.tsv): 182 groups, 2 of 6 letters and 9 of 4 letters genuinely defective on the manuscript sheet."
+        "notes": "Original wbh_x1 transcription preserved verbatim in transcription.txt (frozen cleaning to 910 cells in verification/ct367.txt). Scan-collated on 26 December 2026 by an AI model (Gemini) against 300/400 DPI crops of PDF p. 10 with the decryption and reading in view (not a blind collation; no human check yet) into collated_transcription.txt (26 groups corrected, logged in collation.tsv): 182 groups, 2 of 6 letters and 9 of 4 letters genuinely defective on the manuscript sheet."
       }
     }
   ],
@@ -73,7 +73,7 @@
       "images"
     ],
     "attack": "ciphertext-only",
-    "human_role": "Brice Dudout chose the target and set the rules for the initial ciphertext-only break. Feng-Yi (Hamilton) Wang directed the scan collation pass against PDF p. 10.",
+    "human_role": "Brice Dudout chose the target and set the rules for the initial ciphertext-only break. Feng-Yi (Hamilton) Wang directed the AI-assisted scan collation pass against PDF p. 10. No person has checked the transcription against the scan or the reading against the Russian.",
     "tools": [
       "verification/src/tr.c (simulated annealing, 4-grams)",
       "verification/src/prep.py",
@@ -83,7 +83,8 @@
       "replay.py"
     ],
     "models": [
-      "claude-opus-5-6"
+      "claude-opus-5-6",
+      "Gemini"
     ],
     "sessions": 2,
     "first_date": "2026-12-24",
@@ -152,13 +153,13 @@
     {
       "date": "2026-12-26",
       "kind": "transcription",
-      "what": "Scan collation of all 182 groups against 300 DPI crops of CAW-WBH I.301.8.653 part 3, PDF p. 10 (collation.tsv, collated_transcription.txt): 26 groups corrected (4 formerly 6-letter groups confirmed as 5-letter ponmo, idnga, posuf, emxht; g14 confirmed as 4-letter ioou.; 21 letter slips fixed by breve-over-u and closed-loop e vs open c checks).",
+      "what": "Scan collation of all 182 groups by an AI model (Gemini) against 300/400 DPI crops of CAW-WBH I.301.8.653 part 3, PDF p. 10, performed with the decryption and reading in view (not a blind collation; no human check yet) into collation.tsv and collated_transcription.txt: 26 groups corrected (4 formerly 6-letter groups confirmed as 5-letter ponmo, idnga, posuf, emxht; g14 confirmed as 4-letter ioou.; 21 letter slips fixed by breve-over-u and closed-loop e vs open c checks).",
       "result": "worked"
     },
     {
       "date": "2026-12-26",
       "kind": "reading",
-      "what": "Scan-collated reading (collated_reading.tsv, collated_reading.md, collated_translation.md) under the fixed 26-column key: 148 words, 72 sure (48.6%, or 80/148 = 54.1% after aligning the 11 remaining scan-defective groups), 51 probable, 25 restored, 0 unresolved (all 10 formerly unresolved words resolved into grammatical Russian).",
+      "what": "Scan-collated reading (collated_reading.tsv, collated_reading.md, collated_translation.md) under the fixed 26-column key: 148 words, 72 sure (48.6%, or 80/148 = 54.1% after aligning the 11 remaining scan-defective groups), 51 probable, 25 restored, 0 unresolved (all 10 formerly unresolved words are now given a probable or restored reading).",
       "result": "partial",
       "technique": [
         "contextual inference"
@@ -198,7 +199,7 @@
         "who": "agp1p7",
         "role": "transcription",
         "date": "2026-12-26",
-        "note": "scan collation of all 182 groups against CAW-WBH I.301.8.653 part 3 PDF p. 10 (26 groups corrected in collation.tsv), resolution of all 10 formerly unresolved words, and replay integration"
+        "note": "AI-assisted (Gemini) scan collation of all 182 groups against CAW-WBH I.301.8.653 part 3 PDF p. 10 with the decryption and reading in view (not blind; 26 groups corrected in collation.tsv), probable/restored readings for all 10 formerly unresolved words, and replay integration"
       },
       {
         "who": "bourdeau",
@@ -254,13 +255,6 @@
         "read_share": 0.486486,
         "cipher_words": 148,
         "holes": 76,
-        "reading_review": {
-          "grade": "B",
-          "by": "PR review of #3586 (AI agent, for the maintainers); not a person",
-          "reader_kind": "model",
-          "date": "2026-12-24",
-          "note": "The order gives running Russian over all 35 rows, and most sentences can be followed: the recognition of Kopp, the use of cipher, the Frankfurter Zeitung correspondent, the missions and the hungry guests. 57 of 147 words are sure; the rest lean on corrected or restored letters, and several clauses do not build. check.py rerun, result ok."
-        },
         "summary": "Recognition of Kopp as plenipotentiary for prisoner-of-war affairs; Müller asked for confirmation of the telegram, so Chicherin confined himself to confirming receipt and asks whether an agreement between Müller and Kopp requires an answer in that exact form; Kopp to be declared plenipotentiary for all matters, with the right to use cipher; agreement to exchange correspondents with the Frankfurter Zeitung on condition of the use of radio; Litvinov's proposal to unify the philanthropic missions accepted (inform them); those bringing medicines and milk cannot be refused, but many visitors cannot be looked after and the guests in Moscow go hungry even with a few guests. To be continued."
       }
     ]

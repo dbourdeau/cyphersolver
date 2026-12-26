@@ -4,14 +4,17 @@ Status: in progress (read in part: 72 of 148 words sure = 48.6% on the raw scan-
 
 **Column order recovered from the ciphertext alone and tested once by Brice Dudout (24 December 2026), under a protocol
 hashed before any computation on this dispatch. Scan collation against CAW-WBH I.301.8.653 part 3, PDF p. 10 (26 December
-2026) corrected 26 groups, raised sure words from 57/147 (38.8%) to 72/148 (48.6%; 80/148 = 54.1% with the 11 remaining
-scan-defective groups aligned), and resolved all 10 formerly unresolved words (0 remaining).** No earlier reading was
-found in this repository, its issues and pull requests. The Soviet and British papers named under Escalation were not
-searched.
+2026, performed by an AI model with the decryption and reading in view — not a blind collation) corrected 26 groups,
+raised sure words from 57/147 (38.8%) to 72/148 (48.6%; 80/148 = 54.1% with the 11 remaining scan-defective groups
+aligned), and all 10 formerly unresolved words are now given a probable or restored reading (0 remaining).** No earlier
+reading was found in this repository, its issues and pull requests. The Soviet and British papers named under Escalation
+were not searched.
 
 Original solution contributed by Brice Dudout, with Claude agents; scan collation and updated reading/replay by
-Feng-Yi (Hamilton) Wang (`agp1p7`). All original files of Dudout's pre-registered test and `check.py` are preserved
-verbatim. The order is new; the method and conventions follow the `rossia1920` family.
+Feng-Yi (Hamilton) Wang (`agp1p7`), with Gemini. **No person has checked the transcription against the scan or the
+reading against the Russian** (the scan collation was performed by an AI model on 300/400 DPI crops with the decryption
+and reading in view, with no human check yet). All original files of Dudout's pre-registered test and `check.py` are
+preserved verbatim. The order is new; the method and conventions follow the `rossia1920` family.
 
 [Collated reading](collated_reading.md) · [Original reading](reading.md) · [Collated word table](collated_reading.tsv) · [Collation log](collation.tsv) · [Collated English](collated_translation.md) · [Original English](translation.md) ·
 [Collated decryption](collated_decryption.txt) · [Collated aligned decryption](collated_aligned_decryption.txt) ·
@@ -37,8 +40,9 @@ verbatim. The order is new; the method and conventions follow the `rossia1920` f
   stays as a joker. Result `verification/ct367.txt`, 910 letters, SHA-256
   `863e14c090db748e537a5db89aa9f392c00535596ad9fda5a9ea98e3396265d3`.
 - **Scan-collated (`collated_transcription.txt`, logged in `collation.tsv`)**: on 26 December 2026 all 182 groups were
-  collated against high-resolution (300 DPI) crops of PDF p. 10. The Polish operator placed a breve (`ŭ`) over every `u`
-  and wrote closed-loop `e` against open `c`, which settled 26 groups:
+  collated by an AI model (Gemini) against high-resolution (300/400 DPI) crops of PDF p. 10, **with the decryption and
+  reading in view** (not a blind collation; no person has checked the transcription against the scan yet). The Polish
+  operator placed a breve (`ŭ`) over every `u` and wrote closed-loop `e` against open `c`, which settled 26 groups:
   - 4 of the 6 formerly 6-letter groups are actually 5-letter groups on the scan: `ponmo` (g2), `idnga` (g90, `n`
     crossed out on the sheet), `posuf` (g123, ink blot over a struck letter), and `emxht` (g163, split across a line
     break as `em-` / `xht`).
@@ -123,9 +127,10 @@ in print.
 ## Credits
 
 - Brice Dudout (Claude agents): protocol, test, column order, controls, initial reading and translation.
-- Feng-Yi (Hamilton) Wang (`agp1p7`): scan collation against CAW-WBH I.301.8.653 part 3 PDF p. 10, resolution of all
-  10 formerly unresolved words, replay integration; earlier reading of ROSSIA indicators as key number and cell count
-  (#3351) and ciphertext-only columnar breaks of the family (#3351, #3334).
+- Feng-Yi (Hamilton) Wang (`agp1p7`, Gemini): scan collation against CAW-WBH I.301.8.653 part 3 PDF p. 10 (with
+  decryption and reading in view, not blind), probable/restored readings for all 10 formerly unresolved words, replay
+  integration; earlier reading of ROSSIA indicators as key number and cell count (#3351) and ciphertext-only columnar
+  breaks of the family (#3351, #3334).
 - The wbh_x1 lane (Claude Opus 5.6 swarm, project): initial transcription and vetting of catalogue entry 12227.
 - Daniel Bourdeau: the CAW-WBH series and the catalogue.
 - Craig Vander Galien (CraigVG): targets/rossia1920, whose published orders of 6608 and 9497 served as positive

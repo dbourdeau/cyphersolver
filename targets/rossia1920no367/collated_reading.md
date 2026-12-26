@@ -8,7 +8,7 @@ Count after scan collation against CAW-WBH I.301.8.653 part 3, PDF p. 10 (148 wo
 - Before scan collation (Brice Dudout, 24 December 2026, on the uncollated `wbh_x1` transcription): 57 of 147 sure (38.8%), 49 probable, 31 restored, 10 unresolved (6.8%); 106 of 147 (72.1%) read as sense.
 - State: **read in part.**
 
-The Polish radio operator marked every `u` with a breve (`ŭ`) to distinguish it from `n`, and wrote looped `e` versus open `c`; checking the scan fixed 26 groups (including 4 of the 14 formerly defective groups: `ponmo`, `idnga` with `n` crossed out, `posuf` with an ink blot, and `emxht` split across a line break, plus `ioou.` which has only 4 letters on the scan). Remaining slips (`u/n`, `n/m`, `v/o`, `v/u`, `d/b`, `a/o`) are genuinely present in the single-reception manuscript copy.
+The scan collation was performed by an AI model (Gemini) on 300/400 DPI crops of PDF p. 10 with the decryption and reading in view (not a blind collation); no person has checked the transcription against the scan or the reading against the Russian. The Polish radio operator marked every `u` with a breve (`ŭ`) to distinguish it from `n`, and wrote looped `e` versus open `c`; checking the scan fixed 26 groups (including 4 of the 14 formerly defective groups: `ponmo`, `idnga` with `n` crossed out, `posuf` with an ink blot, and `emxht` split across a line break, plus `ioou.` which has only 4 letters on the scan). Remaining slips (`u/n`, `n/m`, `v/o`, `v/u`, `d/b`, `a/o`) are genuinely present in the single-reception manuscript copy.
 
 ## Latin, as read
 
@@ -40,7 +40,9 @@ Prodoljenie {sleduet}.
 [Сухаревке] {слишком} дорого; {пришлось} бы [тратить] сотни {тысяч} в день, даже {при} [немногих] {гостях}.
 Продолжение {следует}.
 
-## Formerly unresolved passages (all 10 words resolved)
+## Formerly unresolved passages (all 10 words now given a probable or restored reading)
+
+Aside from `nash` and `no` (which are sure after scan collation), all formerly unresolved words below are graded probable (`P`) or restored (`R`) in `collated_reading.tsv`:
 
 - `‹stot›` -> **{stop}** (*стоп*, 1 slip `t` for `p`): telegram full stop after *polucenia telegrammy*.
 - `‹ria nas hohwattmecnm›` -> **{trebuetsia} nash {otvet} [imenno]** (*требуется наш ответ именно*): scan collation of `emxht` (line-break hyphen), `rymev`, `lwene`, and `ponmo` restored `nash` verbatim and turned `hohwattmecnm` into `hotvattmeeno` (`otvet imenno`), with `trebuet` + `ria` (`r` for `s`) = *trebuetsia*.
