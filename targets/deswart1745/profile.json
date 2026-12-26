@@ -442,7 +442,7 @@
   "fraction_read": 0.754,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 2219 of 2942 cipher words, each letter counted only with the values found in the other letters. With the values of the letter's own clear copy added it is 2885 (0.981), which is no test.",
+  "fraction_read_source": "count.py: 2219 of 2942 cipher words, each letter counted only with the values found in the other letters. With the values of the letter's own clear copy added it is 2884 (0.980; count.py --own), which is no test.",
   "codes_open": {
    "open": 570,
    "total": 1195,
@@ -450,8 +450,7 @@
   },
   "verification": [
    "contemporary decipherment",
-   "matched control",
-   "independent verification"
+   "matched control"
   ],
   "provenance": "contributed",
   "key_evidence": "Three letters held out from the key: 98.5 to 99.6 in 100 of the covered groups agree with their clear copies. 414 of 448 word values known from one letter only stand at their place in the alphabet (117 when dealt out at random). count.py --order.",
@@ -476,7 +475,7 @@
    },
    {
     "who": "ajbeling",
-    "role": "key or decipherment used",
+    "role": "solution",
     "date": "2026-12-25",
     "note": "Andrew Beling, with AI agents: the key rebuilt from the clear copies (key.tsv)"
    }

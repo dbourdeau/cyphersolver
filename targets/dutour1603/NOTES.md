@@ -67,11 +67,11 @@ All other places where the two transcriptions differ give the same value (`diffe
 
 - 46, after *audit* (*royaume* would fit) - blocker: no-key-material
 - single letter at line 17, sign 1, and the blots in lines 14 and 15 - blocker: illegible
-- 13 words where the clerk's sign gives another letter than the word needs, or none - blocker: workable (a second copy of the letter, if one is in fr. 15972-15976)
+- 14 words where the clerk's sign gives another letter than the word needs, or none - blocker: workable (a second copy of the letter, if one is in fr. 15972-15976)
 
 ## Open avenues
 
-- A second copy of this letter, for the thirteen words with a wrong or missing sign and for 46.
+- A second copy of this letter, for the fourteen words with a wrong or missing sign and for 46.
 - The other letters of the King and Villeroy in this volume, mostly without words over the cipher (views 34, 72-73, 82-84, 87-89).
 
 ## Escalation

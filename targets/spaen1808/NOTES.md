@@ -59,6 +59,8 @@ which gives for every value what it rests on (Team CIARA, for #3666, 25 Dec 2026
   lines of numbers were compared with the scan when `siblings/` came in (PR #4097, 26 Dec 2026): 145 numbers, all agree.
   Its decipherment was not compared.
 - 621 is "le (le-quel)" in `key.tsv` and "laiss" (from the sense only) in `siblings/key-provenance.tsv`; open.
+- 79 of the 2,000 groups in the thirteen letters (70 numbers) have no value in any key file of this folder, 14 of the 181 in O04 among them
+  (Brice Dudout, review of PR #4097, 26 Dec 2026). So "no words missing" in `siblings/README.md` for O04 cannot be repeated from the files.
 
 ## Transcription doubts
 

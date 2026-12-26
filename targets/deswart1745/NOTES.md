@@ -17,7 +17,7 @@ Status: decoded, not read. **All nine were already deciphered at the time**, and
 | De Swart, 30 April 1748 | 239 | 114 of 138 (0.826) | A pretended negotiation for thirty thousand more Russians, to weigh on the peace conference at Aix-la-Chapelle |
 | **all nine** | **4876** | **2219 of 2942 (0.754)** | |
 
-If the values of a letter's own clear copy are counted too, it is 2885 of 2942 words (0.981). That is no test of anything, because the values were taken from those words.
+If the values of a letter's own clear copy are counted too, it is 2884 of 2942 words (0.980). That is no test of anything, because the values were taken from those words.
 
 ## The letter about Goldbach
 

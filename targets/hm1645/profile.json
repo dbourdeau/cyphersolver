@@ -196,9 +196,9 @@
    "key extended or corrected"
   ],
   "class": "already solved",
-  "fraction_read": 1.0,
+  "fraction_read": 0.946,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Reading audit, 22 Oct 2026: none of the three letters' text is in the repository (Lasry's files were git-ignored and are no longer in any checkout), so no tokens are in a document that reads here. The earlier 0.9099 (apply_key.py: 3,069 of 3,373 groups with a value in Lasry's key, 14 Oct 2026) is withdrawn as a reading figure. 22 Oct 2026, re-read (b14): R785 (1,882 tokens), R790 (769), R923 (722) now read from the key decode (texts/*_reading.md), so 3,373 of 3,373 cipher tokens (docs/_check_profile.py --measure on the cipher lines of Lasry's interlinear file) are in documents that read = 1.0.",
+  "fraction_read_source": "26 Dec 2026: the word shares of the three letters (read_share 0.955, 0.930, 0.938) weighted by their groups (1,882, 769, 722 of 3,373) = 0.946; the 1.0 before it counted whole documents. Reading audit, 22 Oct 2026: none of the three letters' text is in the repository (Lasry's files were git-ignored and are no longer in any checkout), so no tokens are in a document that reads here. The earlier 0.9099 (apply_key.py: 3,069 of 3,373 groups with a value in Lasry's key, 14 Oct 2026) is withdrawn as a reading figure. 22 Oct 2026, re-read (b14): R785 (1,882 tokens), R790 (769), R923 (722) now read from the key decode (texts/*_reading.md), so 3,373 of 3,373 cipher tokens (docs/_check_profile.py --measure on the cipher lines of Lasry's interlinear file) are in documents that read = 1.0.",
   "key": "partial",
   "codes_open": {
    "open": 6,
@@ -258,7 +258,7 @@
      "grade": "B",
      "by": "Claude Opus 5.5",
      "date": "2026-10-22",
-     "note": "Read 22 Oct 2026 (b14) from the key decode of the DECODE transcription with Lasry's TNA SP 106 key (his plaintext D3061 compared line by line), two key corrections (292 = by, 435 = next) and nomenclator values proposed from the codebook's alphabetical bands (texts/hm1645_codes.tsv). The reading keeps the figures' own spelling (lettre, answear, termes, takeing; one-figure slips as written, listed in texts/hm1645_corrections.tsv); the _en.md file is the same text in modern spelling, holes kept. Aligned letter by letter with the decode (b14_align.py): 0.992 of the reading carried (0.978 for the earlier modern-spelling draft). _check_reading.py on the body 0.645 (40/62); the misses are mostly the period spellings, which the modern word list does not hold (the same text in modern spelling scored 0.841): an artefact of the word list, not holes in the sense, so kept read. Signed A. Cowley; image 3 (f. 215) is a second letter in the same key. Open: 15 code groups (22 tokens), mostly names."
+     "note": "Read 22 Oct 2026 (b14) from the key decode of the DECODE transcription with Lasry's TNA SP 106 key (his plaintext D3061 compared line by line), two key corrections (292 = by, 435 = next) and nomenclator values proposed from the codebook's alphabetical bands (texts/hm1645_codes.tsv). The reading keeps the figures' own spelling (lettre, answear, termes, takeing; one-figure slips as written, listed in texts/hm1645_corrections.tsv); the _en.md file is the same text in modern spelling, holes kept. Aligned letter by letter with the decode (b14_align.py): 0.992 of the reading carried (0.978 for the earlier modern-spelling draft). _check_reading.py on the body 0.645 (40/62); the misses are mostly the period spellings, which the modern word list does not hold (the same text in modern spelling scored 0.841): an artefact of the word list, not holes in the sense, so kept read. The lines signed A. Cowley close another letter; image 3 (f. 215) continues f. 214 (found 26 Dec 2026 from the print). Open: 15 code groups (22 tokens), mostly names."
     },
     "read_share": 0.955
    },
