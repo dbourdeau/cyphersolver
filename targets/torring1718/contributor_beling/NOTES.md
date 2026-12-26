@@ -20,6 +20,8 @@ One word = the numbers written for one word. A person's number counts as a word.
 
 **Independent recount.** A second agent counted all six texts with a script of its own, wrote down which words it held to be unread before it saw our list, and compared afterwards. It took two words back that we had counted (371.692 on 29 January, 68.47 on 19 January); its other classes agree after it had corrected its own list in six places. It also checked the readings of 25 January and of the leaf against transcription and key, and nine lines on images 031 and 032; its corrections are in.
 
+**Proposed texts of the four older minutes** (26 December 2026, asked for in the review of #3983): [readings_proposed](readings_proposed/CHANGES.md) has Brice Dudout's French and English with the words the table adds, a list of every change, and `check_texts.py`, which compares the texts with the numbers and with `count.py`. They are for Brice Dudout to accept, change or refuse; `../reading/` is as it was.
+
 ## How the cipher works
 
 A one-part French code: numbers rise with the alphabet, each for a letter, a syllable or a word; persons stand from 722 on. In the minute of 25 January, 264.214.326.278 is *fl* + *em* + *in* + *g*, Count Fleming; 264, 278 and 326 have glosses of 1718, and 214 is *em* because the table in The Hague has *em* at 241 = 214 + 27.
