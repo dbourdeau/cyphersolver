@@ -13,7 +13,7 @@ FOUR = ["kransprop", "hyarbita", "placeaba", "diemiten"]
 
 
 def fits(word, row):
-    return row["gap_from"] <= word.lower() <= row["gap_to"]
+    return any(row["gap_from"] <= w <= row["gap_to"] for w in word.lower().split())
 
 
 with open(HERE / "key_values.tsv", encoding="utf-8", newline="") as f:
