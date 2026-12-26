@@ -1,0 +1,124 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+P4a	664/2 p.2/1.1 664/2 p.2/1.2 664/2 p.2/1.3 664/2 p.2/2.1	apakafao	[baaabbaraqbabragaf]apakafao	marked
+P4a	664/2 p.2/7.2 664/2 p.2/7.3 664/2 p.2/8.1 664/2 p.2/8.2 664/2 p.2/8.3 664/2 p.2/9.1 664/2 p.2/9.2 664/2 p.2/9.3 664/2 p.2/10.1 664/2 p.2/10.2	akbbaraqabbnahacaabc	akbbaraq[an]bnah[aq]acaabc[bn]	marked
+P4a	664/2 p.2/11.2 664/2 p.2/11.3 664/2 p.2/12.1a 664/2 p.2/12.1b 664/2 p.2/12.2 664/2 p.2/12.3 664/2 p.2/13.1 664/2 p.2/13.2 664/2 p.2/13.3	bdbb{664/2 p.2/12.1a}{664/2 p.2/12.1b}anafapakaf	bdbb[ak]anafapakaf	marked
+P4a	664/2 p.2/14.1 664/2 p.2/14.2 664/2 p.2/14.3 664/2 p.2/15.1 664/2 p.2/15.2 664/2 p.2/15.3 664/2 p.2/16.1	apakacbeahakak	[ae]akac[ak]ahakak	marked
+P4a	664/2 p.2/16.2 664/2 p.2/16.3 664/2 p.2/17.1 664/2 p.2/17.2 664/2 p.2/17.3 664/2 p.2/18.1a 664/2 p.2/18.1b 664/2 p.2/18.2	ahaaarbrbc{664/2 p.2/18.1a}{664/2 p.2/18.1b}br	ahaaarbrbc[aa]br	marked
+P4a	664/2 p.2/20.3 664/2 p.2/21.1 664/2 p.2/21.2 664/2 p.2/21.3 664/2 p.2/22.1 664/2 p.2/22.2	bdarbeaabbaq	bdar[acaq]bbaq	marked
+P4a	664/2 p.2/23.1 664/2 p.2/23.2 664/2 p.2/23.3 664/2 p.2/24.1 664/2 p.2/24.2 664/2 p.2/24.3 664/2 p.2/25.1 664/2 p.2/25.2 664/2 p.2/25.3 664/2 p.2/26.1 664/2 p.2/26.2 664/2 p.2/26.3	bdarbaaaacabafapakbraoak	bdarbaaaac[an]afapakbraoak	marked
+P4a	664/2 p.2/29.2 664/2 p.2/29.3 664/2 p.2/30.1 664/2 p.2/30.2 664/2 p.2/30.3 664/2 p.2/31.1 664/2 p.2/31.2 664/2 p.2/31.3	bbamanaaaeahaoak	bbamanaaae[aa]aoak	marked
+P4a	664/2 p.2/34.3 664/2 p.2/35.1 664/2 p.2/35.2a 664/2 p.2/35.2b 664/2 p.2/35.3 664/2 p.2/36.1 664/2 p.2/36.2 664/2 p.2/36.3	aaag{664/2 p.2/35.2a}{664/2 p.2/35.2b}aqaabaao	aa[acbc]aqaabaao[aa]	marked
+P4a	664/2 p.2/37.1 664/2 p.2/37.2	ahah	ah[aa]	marked
+P4a	664/2 p.2/37.3 664/2 p.2/38.1a 664/2 p.2/38.1b 664/2 p.2/38.2 664/2 p.2/38.3 664/2 p.2/39.1 664/2 p.2/39.2 664/2 p.2/39.3 664/2 p.2/40.1 664/2 p.2/40.2 664/2 p.2/40.3 664/2 p.2/41.1	ak{664/2 p.2/38.1a}{664/2 p.2/38.1b}amanbqbhafapakafad	ak[bb]amanbqbhafapakaf[ao]	marked
+P4a	664/2 p.2/41.2 664/2 p.2/41.3a 664/2 p.2/41.3b 664/2 p.2/42.1 664/2 p.2/42.2 664/2 p.2/42.3 664/2 p.2/43.1 664/2 p.2/43.2 664/2 p.2/43.3 664/2 p.2/44.1 664/2 p.2/44.2 664/2 p.2/44.3 664/2 p.2/45.1 664/2 p.2/45.2 664/2 p.2/45.3 664/2 p.2/46.1 664/2 p.2/46.2 664/2 p.2/46.3	ar{664/2 p.2/41.3a}{664/2 p.2/41.3b}amaranaqaabcaabgakaqapapaaadaq	[bpambbaranaqaabcaabgakaqapapaaadaq]	marked
+P4a	664/2 p.2/51.2 664/2 p.2/51.3 664/2 p.2/52.1 664/2 p.2/52.2 664/2 p.2/52.3 664/2 p.2/53.1	bdaraaaqbbaq	bdar[ac]aqbbaq	marked
+P4a	664/2 p.2/61.1 664/2 p.2/61.2 664/2 p.2/61.3 664/2 p.2/62.1 664/2 p.2/62.2 664/2 p.2/62.3 664/2 p.2/63.1 664/2 p.2/63.2 664/2 p.2/63.3 664/2 p.2/64.1 664/2 p.2/64.2 664/2 p.2/64.3 664/2 p.2/65.1	baaabbbeaqbaadbdbaaqacaaah	baaabbbeaqba[aoak]baaqacaa[bcbn]	marked
+P4a	664/2 p.2/70.1 664/2 p.2/70.2 664/2 p.2/70.3 664/2 p.2/71.1 664/2 p.2/71.2 664/2 p.2/71.3 664/2 p.2/72.1a 664/2 p.2/72.1b 664/2 p.2/72.2a 664/2 p.2/72.2b 664/2 p.2/72.3a 664/2 p.2/72.3b	akaobdbdafbb{664/2 p.2/72.1a}{664/2 p.2/72.1b}{664/2 p.2/72.2a}{664/2 p.2/72.2b}{664/2 p.2/72.3a}{664/2 p.2/72.3b}	akaobd[bl]afbb[bcacaq]	marked
+P4b	664/2 p.2/96.1 664/2 p.2/96.2 664/2 p.2/96.3 664/2 p.2/97.1 664/2 p.2/97.2 664/2 p.2/97.3 664/2 p.2/98.1 664/2 p.2/98.2 664/2 p.2/98.3 664/2 p.2/99.1 664/2 p.2/99.2	acanahaebdbfbeanaqbcaa	ac[aq]ahaebdbfbeanaqbcaa	marked
+P4b	664/2 p.2/101.2 664/2 p.2/101.3 664/2 p.2/102.1 664/2 p.2/102.2 664/2 p.2/102.3 664/2 p.2/103.1 664/2 p.2/103.2 664/2 p.2/103.3 664/2 p.2/104.1 664/2 p.2/104.2 664/2 p.2/104.3 664/2 p.2/105.1 664/2 p.2/105.2	baaabbaraqbabragarapakafao	baaabbaraqbabrag[af]apakafao	marked
+P4b	664/2 p.2/105.3 664/2 p.2/106.1 664/2 p.2/106.2 664/2 p.2/106.3 664/2 p.2/107.1 664/2 p.2/107.2 664/2 p.2/107.3 664/2 p.2/108.1 664/2 p.2/108.2 664/2 p.2/108.3 664/2 p.2/109.1a 664/2 p.2/109.1b 664/2 p.2/109.2a 664/2 p.2/109.2b 664/2 p.2/109.3a 664/2 p.2/109.3b 664/2 p.2/110.1	apaabhacaqahaebdbfbe{664/2 p.2/109.1a}{664/2 p.2/109.1b}{664/2 p.2/109.2a}{664/2 p.2/109.2b}{664/2 p.2/109.3a}{664/2 p.2/109.3b}aa	apaabhacaqahaebdbfbe[anaqbc]aa	marked
+P4b	664/2 p.2/110.2 664/2 p.2/110.3 664/2 p.2/111.1a 664/2 p.2/111.1b 664/2 p.2/111.2a 664/2 p.2/111.2b 664/2 p.2/111.3a 664/2 p.2/111.3b 664/2 p.2/112.1 664/2 p.2/112.2 664/2 p.2/112.3 664/2 p.2/113.1 664/2 p.2/113.2 664/2 p.2/113.3 664/2 p.3/1.1 664/2 p.3/1.2 664/2 p.3/1.3	baaa{664/2 p.2/111.1a}{664/2 p.2/111.1b}{664/2 p.2/111.2a}{664/2 p.2/111.2b}{664/2 p.2/111.3a}{664/2 p.2/111.3b}baaoakbaaqacaabcbn	baaa[bbbeaq]baaoakbaaqacaabcbn	marked
+P4b	664/2 p.3/4.1 664/2 p.3/4.2 664/2 p.3/4.3 664/2 p.3/5.1a 664/2 p.3/5.1b 664/2 p.3/5.2a 664/2 p.3/5.2b 664/2 p.3/5.3a 664/2 p.3/5.3b	bbaqbb{664/2 p.3/5.1a}{664/2 p.3/5.1b}{664/2 p.3/5.2a}{664/2 p.3/5.2b}{664/2 p.3/5.3a}{664/2 p.3/5.3b}	bbaqbb[bcaaac]	marked
+P4b	664/2 p.3/6.2 664/2 p.3/6.3 664/2 p.3/7.1 664/2 p.3/7.2 664/2 p.3/7.3 664/2 p.3/8.1 664/2 p.3/8.2 664/2 p.3/8.3 664/2 p.3/9.1	akaobdblafbbbcaaaq	akaobdblafbbbc[ac]aq	marked
+P4b	664/2 p.3/18.1 664/2 p.3/18.2 664/2 p.3/18.3 664/2 p.3/19.3 664/2 p.3/20.1 664/2 p.3/20.2 664/2 p.3/20.3	bqaeahaaaabaaa	[bqadahaaaraa]	marked
+P4c	664/2 p.3/21.1 664/2 p.3/21.2 664/2 p.3/21.3 664/2 p.3/22.1 664/2 p.3/22.2 664/2 p.3/22.3 664/2 p.3/23.1 664/2 p.3/23.2 664/2 p.3/23.3	aaacbdaqbhaabbbcak	aaac[ak]aqbhaabbbcak	marked
+P4c	664/2 p.3/25.3 664/2 p.3/26.3b 664/2 p.3/27.1 664/2 p.3/27.2 664/2 p.3/27.3 664/2 p.3/28.1 664/2 p.3/28.2	ah{664/2 p.3/26.3b}aqafahaeaa	[araq]afahaeaa	marked
+P4c	664/2 p.3/28.3 664/2 p.3/29.1a 664/2 p.3/29.1b 664/2 p.3/29.2a 664/2 p.3/29.2b 664/2 p.3/29.3a 664/2 p.3/29.3b 664/2 p.3/30.1 664/2 p.3/30.2 664/2 p.3/30.3 664/2 p.3/31.1 664/2 p.3/31.2 664/2 p.3/31.3	ar{664/2 p.3/29.1a}{664/2 p.3/29.1b}{664/2 p.3/29.2a}{664/2 p.3/29.2b}{664/2 p.3/29.3a}{664/2 p.3/29.3b}aeaabqbcbbbr	ar[afbaaf]aeaabqbcbbbr	marked
+P4c	664/2 p.3/32.2 664/2 p.3/32.3 664/2 p.3/33.1 664/2 p.3/33.2 664/2 p.3/33.3 664/2 p.3/34.1	araqanapbbao	araqanap[aq]ao	marked
+P4c	664/2 p.3/34.2 664/2 p.3/34.3 664/2 p.3/35.1 664/2 p.3/35.2 664/2 p.3/35.3 664/2 p.3/36.1 664/2 p.3/36.2	bbaqbbahaaacaf	bbaqbb[bc]aaacaf	marked
+P4c	664/2 p.3/44.3 664/2 p.3/45.1 664/2 p.3/45.2 664/2 p.3/45.3 664/2 p.3/46.1	bqaeahaaar	bq[ad]ahaaar	marked
+P4c	664/2 p.3/48.3	ao	[ad]	marked
+P4c	664/2 p.3/50.3 664/2 p.3/51.1 664/2 p.3/51.2 664/2 p.3/51.3a 664/2 p.3/51.3b 664/2 p.3/52.1 664/2 p.3/52.2 664/2 p.3/52.3 664/2 p.3/53.1a 664/2 p.3/53.1b 664/2 p.3/53.2 664/2 p.3/53.3	bdarbh{664/2 p.3/51.3a}{664/2 p.3/51.3b}acanaf{664/2 p.3/53.1a}{664/2 p.3/53.1b}akaf	bdar[baaa]acanaf[ap]akaf	marked
+P4c	664/2 p.3/54.1 664/2 p.3/54.2 664/2 p.3/54.3 664/2 p.3/55.1 664/2 p.3/55.2 664/2 p.3/55.3 664/2 p.3/56.1 664/2 p.3/56.2 664/2 p.3/56.3 664/2 p.3/57.1	abbaakapafbhaabbbcak	abba[aq]apafbhaabbbcak	marked
+P4c	664/2 p.3/63.2a 664/2 p.3/63.2b 664/2 p.3/63.3 664/2 p.3/64.1 664/2 p.3/64.2 664/2 p.3/64.3 664/2 p.3/65.1 664/2 p.3/65.2 664/2 p.3/65.3 664/2 p.3/66.1 664/2 p.3/66.2 664/2 p.3/66.3 664/2 p.3/67.1 664/2 p.3/67.2 664/2 p.3/67.3	{664/2 p.3/63.2a}{664/2 p.3/63.2b}aabhabbaaaapafbhaabbbcafak	[ap]aabhabba[aq]apafbhaabbbcafak	marked
+P4c	664/2 p.3/68.1 664/2 p.3/68.2 664/2 p.3/68.3 664/2 p.3/69.1 664/2 p.3/69.2 664/2 p.3/69.3 664/2 p.3/70.1a 664/2 p.3/70.1b 664/2 p.3/70.2a 664/2 p.3/70.2b 664/2 p.3/70.3 664/2 p.3/71.1 664/2 p.3/71.2 664/2 p.3/71.3 664/2 p.3/72.1 664/2 p.3/72.2	baaabbbeaqba{664/2 p.3/70.1a}{664/2 p.3/70.1b}{664/2 p.3/70.2a}{664/2 p.3/70.2b}baaqaaaabcbn	baaabbbeaqba[aoak]baaq[ac]aabcbn	marked
+P4c	664/2 p.3/86.3 664/2 p.3/87.1 664/2 p.3/87.2 664/2 p.3/87.3 664/2 p.3/88.1 664/2 p.3/88.2 664/2 p.3/88.3 664/2 p.3/89.1 664/2 p.3/89.2	araqaranapafapakbr	araqar[aq]anapafapakbr	marked
+P4c	664/2 p.3/91.2 664/2 p.3/91.3 664/2 p.3/92.1 664/2 p.3/92.2 664/2 p.3/92.3 664/2 p.3/93.1 664/2 p.3/93.2 664/2 p.3/93.3 664/2 p.3/94.1	bbaqbbbcaqbrblbdbm	bbaqbbbcaqbrblbd[bq]	marked
+P4c	664/2 p.3/95.2 664/2 p.3/95.3 664/2 p.3/96.1 664/2 p.3/96.2 664/2 p.3/96.3 664/2 p.3/97.1 664/2 p.3/97.2 664/2 p.3/97.3 664/2 p.3/98.1 664/2 p.3/98.2	bdarbaaaaaanafapakak	bdarbaaa[ac]anafapakak	marked
+P4c	664/2 p.3/98.3 664/2 p.3/99.1 664/2 p.3/99.2 664/2 p.3/99.3 664/2 p.3/100.1 664/2 p.3/100.2a 664/2 p.3/100.2b 664/2 p.3/100.3 664/2 p.3/101.1 664/2 p.3/101.2 664/2 p.3/101.3 664/2 p.4/1.1	abbaaqapar{664/2 p.3/100.2a}{664/2 p.3/100.2b}aabbbcafak	abbaaqap[afbh]aabbbcafak	marked
+P4d_S5	S5/13.2 S5/13.3 S5/14.1 S5/14.2 S5/14.3 S5/15.1 S5/15.2 S5/15.3 S5/16.1 S5/16.2 S5/16.3 S5/17.1	agaabbaraqbcbragafapbnaf	[ba]aabbaraq[ba]bragafap[ak]af	marked
+P4d_S5	S5/17.2 S5/17.3 S5/18.1 S5/18.2 S5/18.3 S5/19.1 S5/19.2 S5/19.3a S5/19.3b S5/20.1 S5/20.2 S5/20.3 S5/21.1 S5/21.2	apaabhabbaaqar{S5/19.3a}{S5/19.3b}bhaabbbcak	apaabhabbaaq[apaf]bhaabbbcak	marked
+P4d_S5	S5/23.3 S5/24.1 S5/24.2a S5/24.2b S5/24.3 S5/25.1 S5/25.2 S5/25.3	acaa{S5/24.2a}{S5/24.2b}brbcaqbr	[ah]aa[ar]brbc[aa]br	marked
+P4d_S5	S5/28.1a S5/28.1b S5/28.2 S5/28.3 S5/29.1 S5/29.2 S5/29.3 S5/30.1 S5/30.2 S5/30.3	{S5/28.1a}{S5/28.1b}apbbarafambgakak	[ak]apbbarafambgakak	marked
+P4d_S5	S5/33.1 S5/33.2 S5/33.3 S5/34.1 S5/34.2 S5/34.3 S5/35.1 S5/35.2 S5/35.3	amaaaaaaanafbaakak	amaa[ac]aaanafbaakak	marked
+P4d_S5	664/2 p.4/39.1 664/2 p.4/39.2 664/2 p.4/39.3 664/2 p.4/40.1 664/2 p.4/40.2 664/2 p.4/40.3 S5/38.1 S5/38.2 S5/38.3	aaacbcafanafbcakak	[aababcakananafbaakak]	marked
+P4d_S5	664/2 p.4/48.1 664/2 p.4/48.2 664/2 p.4/48.3 S5/46.1 S5/46.2 S5/46.3 S5/47.1 S5/47.2 S5/47.3 S5/48.1 S5/48.2 S5/48.3 S5/49.1 S5/49.2 S5/49.3	bbaqaqbcacafbcbbbcacbdbqblaabf	bbaqaqbcacafbcbbbcacbdbqbl[ak]bf	marked
+P4d_S5	S5/50.1 S5/50.2 S5/50.3 S5/51.1 S5/51.2 S5/51.3 S5/52.1 S5/52.2 S5/52.3 664/2 p.4/56.1 664/2 p.4/56.2	akapbbarafambcaqbraqac	akapbbarafambcaq[ba]aqac	marked
+P4d_S5	664/2 p.4/56.3 664/2 p.4/57.1a 664/2 p.4/57.1b 664/2 p.4/57.2 664/2 p.4/57.3 664/2 p.4/58.1 664/2 p.4/58.2 664/2 p.4/58.3 664/2 p.4/59.1 664/2 p.4/59.2 664/2 p.4/59.3 664/2 p.4/60.1 664/2 p.4/60.2 664/2 p.4/60.3 664/2 p.4/61.1	ba{664/2 p.4/57.1a}{664/2 p.4/57.1b}bbbmaqbcaoabbaaqacaabcbm	[baaabbbe]aq[baaoak]baaqacaabc[bn]	marked
+P4d_S5	664/2 p.4/70.1 664/2 p.4/70.2 664/2 p.4/70.3 664/2 p.4/71.1 664/2 p.4/71.2 664/2 p.4/71.3 664/2 p.4/72.1a 664/2 p.4/72.1b 664/2 p.4/72.2a 664/2 p.4/72.2b 664/2 p.4/72.3a 664/2 p.4/72.3b 664/2 p.4/73.1 664/2 p.4/73.2 664/2 p.4/73.3 664/2 p.4/74.1 664/2 p.4/74.2 664/2 p.4/74.3	bcaabbbeaqan{664/2 p.4/72.1a}{664/2 p.4/72.1b}{664/2 p.4/72.2a}{664/2 p.4/72.2b}{664/2 p.4/72.3a}{664/2 p.4/72.3b}aqacaaapakak	[ba]aabbbeaq[baaoakba]aqacaaapakak	marked
+P4d_S5	664/2 p.4/75.1 664/2 p.4/75.2 664/2 p.4/75.3 664/2 p.4/76.1 664/2 p.4/76.2 664/2 p.4/76.3 664/2 p.4/77.1a 664/2 p.4/77.1b 664/2 p.4/77.2a 664/2 p.4/77.2b	araqbbbcbdar{664/2 p.4/77.1a}{664/2 p.4/77.1b}{664/2 p.4/77.2a}{664/2 p.4/77.2b}	araqbbbcbdar[akbcbn]	marked
+P4d_S5	664/2 p.4/77.3a 664/2 p.4/77.3b	{664/2 p.4/77.3a}{664/2 p.4/77.3b}	[ac]	marked
+P4d_S5	664/2 p.4/78.1 664/2 p.4/78.2 664/2 p.4/78.3 664/2 p.4/79.1 664/2 p.4/79.2 664/2 p.4/79.3	baafahafagaa	baafahaf[baac]	marked
+P4d_S5	664/2 p.4/89.2 664/2 p.4/89.3 664/2 p.5/1.1 664/2 p.5/1.2 664/2 p.5/1.3a 664/2 p.5/1.3b 664/2 p.5/2.1 664/2 p.5/2.2 664/2 p.5/2.3 664/2 p.5/3.1	amaaacaa{664/2 p.5/1.3a}{664/2 p.5/1.3b}afbaakak	amaaacaa[an]afbaakak	marked
+P4d_S5	664/2 p.5/5.3 664/2 p.5/6.1 664/2 p.5/6.2 664/2 p.5/6.3 664/2 p.5/7.1 664/2 p.5/7.2	amaqbcbaaqak	amaqbc[aq]baaqak	marked
+P4d_S5	664/2 p.5/10.3 664/2 p.5/11.1 664/2 p.5/11.2 664/2 p.5/11.3 664/2 p.5/12.1 664/2 p.5/12.2 664/2 p.5/12.3 664/2 p.5/13.1	araqbbbcbnarakbc	araqbbbc[bd]arakbc[bn]	marked
+P4d_S5	664/2 p.5/17.3 664/2 p.5/18.1 664/2 p.5/18.2 664/2 p.5/18.3a 664/2 p.5/18.3b 664/2 p.5/19.1 664/2 p.5/19.2	amaqao{664/2 p.5/18.3a}{664/2 p.5/18.3b}aqba	[amaqaoamaqbaar]	marked
+P4d_S5	664/2 p.5/19.3 664/2 p.5/20.1 664/2 p.5/20.2 664/2 p.5/20.3 664/2 p.5/21.1 664/2 p.5/21.2 664/2 p.5/21.3	aragbaacaaadaq	[arafbaacaaadaq]	marked
+P4d_S5	664/2 p.5/22.1 664/2 p.5/22.2 664/2 p.5/22.3 664/2 p.5/23.1 664/2 p.5/23.2 664/2 p.5/23.3 664/2 p.5/24.1 664/2 p.5/24.2 664/2 p.5/24.3 664/2 p.5/25.1 664/2 p.5/25.2 664/2 p.5/25.3 664/2 p.5/26.1 664/2 p.5/26.2	amaaaaaaanafbaakakbbamaaadaq	amaa[ac]aaanafbaakakbbamaaadaq	marked
+P4e	664/2 p.5/27.1 664/2 p.5/27.2 664/2 p.5/27.3 664/2 p.5/28.1 664/2 p.5/28.2 664/2 p.5/28.3 664/2 p.5/29.1 664/2 p.5/29.2 664/2 p.5/29.3 664/2 p.5/30.1 664/2 p.5/30.2 664/2 p.5/30.3 664/2 p.5/31.1	aqabbbanbdagakacabbqblakak	aqabbbanbdagakac[aa]bqblakak	marked
+P4e	664/2 p.5/31.2 664/2 p.5/31.3 664/2 p.5/32.1 664/2 p.5/32.2 664/2 p.5/32.3 664/2 p.5/33.1	bbaqbbbcabac	bbaqbbbc[aa]ac	marked
+P4e	664/2 p.5/33.2 664/2 p.5/33.3 664/2 p.5/34.1 664/2 p.5/34.2 664/2 p.5/34.3 664/2 p.5/35.1 664/2 p.5/35.2 664/2 p.5/35.3	aqbbbcaaanapbmbf	[aqbbbcaaanbnapbmbf]	marked
+P4e	664/2 p.5/36.1 664/2 p.5/36.2 664/2 p.5/36.3 664/2 p.5/37.1 664/2 p.5/37.2 664/2 p.5/37.3 664/2 p.5/38.1 664/2 p.5/38.2 664/2 p.5/38.3	akafbbarafambgakbe	ak[ap]bbarafambgak[ak]	marked
+S1	S1/9.1 S1/9.2	apab	ap[aa]	marked
+S1	S1/9.3 S1/10.1 S1/10.2 S1/10.3 664/2 p.18/13.1 664/2 p.18/13.2 664/2 p.18/13.3 S1/12.1	bdbbakanagapakaf	bdbbakan[af]apakaf	marked
+S1	S1/12.2 S1/12.3 S1/13.1 S1/13.2 S1/13.3 S1/14.1 S1/14.2	aeakagbeahakak	aeak[acak]ahakak	marked
+S1	S1/15.1 S1/15.2 S1/15.3 S1/16.1 S1/16.2	bbacaqabaa	bb[am]aqabaa	marked
+S1	S1/25.3 S1/26.1a S1/26.1b	ap{S1/26.1a}{S1/26.1b}	ap[aa]	marked
+S1	S1/43.1a	{S1/43.1a}	#	no-value
+S1	S1/43.1b	{S1/43.1b}	#	no-value
+S1	664/2 p.18/49.2 664/2 p.18/49.3 S1/46.1 S1/46.2 S1/46.3	bbamaqaban	bbamaqab[aa]	marked
+S1	S1/56.3 S1/57.1 S1/57.2 S1/57.3 S1/58.1	bhakbbanba	bhakbban[af]	marked
+S2	S2/13.1 S2/13.2 S2/13.3 S2/14.1 S2/14.2 S2/14.3 S2/15.1 S2/15.2 S2/15.3 S2/16.1	bdbhbaafbaaeafapakbr	bdbhbaaf[ag]aeafapakbr	marked
+S2	S2/23.1 S2/23.2 S2/23.3 S2/24.1	bbafaqaq	bbaf[ad]aq	marked
+S2	S2/64.3 S2/65.1 S2/65.2	aeacah	aeac[aa]	marked
+S2	S2/65.3a S2/65.3b S2/66.1 S2/66.2 S2/66.3 S2/67.1	{S2/65.3a}{S2/65.3b}afbbbcbn	[bk]afbbbcbn	marked
+S2	664/2 p.19/42.3 S2/70.1 S2/70.2	abafak	abaf[ah]	marked
+S2	S2/83.3 S2/85.1 S2/85.2 S2/85.3 S2/86.1 S2/86.2 S2/86.3 S2/87.1 S2/87.2 S2/87.3	beakapaaapacaqacaqaf	[beakapaaapbbaqacaqaf]	marked
+S2	S2/95.1a S2/95.1b S2/95.2 S2/95.3 664/2 p.19/66.1 664/2 p.19/66.2 664/2 p.19/66.3 664/2 p.19/67.1a 664/2 p.19/67.1b 664/2 p.19/67.2a 664/2 p.19/67.2b 664/2 p.19/67.3a 664/2 p.19/67.3b 664/2 p.19/68.1 664/2 p.19/68.2	{S2/95.1a}{S2/95.1b}aqacaqanbn{664/2 p.19/67.1a}{664/2 p.19/67.1b}{664/2 p.19/67.2a}{664/2 p.19/67.2b}{664/2 p.19/67.3a}{664/2 p.19/67.3b}akaf	[ae]aqacaqanbn[bbbcac]akaf	marked
+S2	664/2 p.19/68.3a 664/2 p.19/68.3b S2/97.1 S2/97.2 S2/97.3 S2/98.1 S2/98.2 S2/98.3	{664/2 p.19/68.3a}{664/2 p.19/68.3b}beacakahakak	[aeak]acakahakak	marked
+S2	S2/101.3 664/2 p.19/74.1 664/2 p.19/74.2 664/2 p.19/74.3 S2/103.1 S2/103.2	aqambnbdadaa	aqam[ba]bdadaa	marked
+S2	S2/109.2 S2/109.3 664/2 p.19/82.1 664/2 p.19/82.2 664/2 p.19/82.3 664/2 p.19/83.1 664/2 p.19/83.2 664/2 p.19/83.3	aeafacbrbcbbaqbc	aeafacbrbc[bn]bbaqbc	marked
+S2	664/2 p.19/84.1 664/2 p.19/84.2 664/2 p.19/84.3 664/2 p.19/85.1 664/2 p.19/85.2 664/2 p.19/85.3 664/2 p.19/86.1a 664/2 p.19/86.1b 664/2 p.19/86.2a 664/2 p.19/86.2b	aeacaaaebgaa{664/2 p.19/86.1a}{664/2 p.19/86.1b}{664/2 p.19/86.2a}{664/2 p.19/86.2b}	aeacaaaebgaa[bcbn]	marked
+S2	664/2 p.19/86.3a 664/2 p.19/86.3b 664/2 p.19/87.1 664/2 p.19/87.2 664/2 p.19/87.3 664/2 p.19/88.1 664/2 p.19/88.2 664/2 p.19/88.3	{664/2 p.19/86.3a}{664/2 p.19/86.3b}afbaacaqadaq	[ar]afbaacaqadaq	marked
+S3	S3/9.3 S3/10.1 S3/10.2 S3/10.3 S3/11.1	aabaaoakab	aabaaoak[ak]	marked
+S3	S3/19.1 S3/19.2 S3/19.3 S3/20.1 S3/20.2 S3/20.3 S3/21.1 S3/21.2 S3/21.3 S3/23.1 S3/23.2 S3/23.3 S3/24.1 S3/24.2	baaabbbeaqbaaoaobaaqacaabcbn	baaabbbeaqbaao[ak]baaqacaabcbn	marked
+S3	664/2 p.20/19.2 664/2 p.20/19.3 664/2 p.20/20.1	afafao	[ap]afao	marked
+S4	S4/8.1 S4/8.2 S4/8.3 S4/9.1 S4/9.2	aabaaoakah	aabaaoak[ak]	marked
+S4	S4/9.3a S4/9.3b S4/10.1 S4/10.2 S4/10.3 S4/11.1 S4/11.2 S4/11.3 S4/12.1 S4/12.2 S4/12.3 S4/13.1 S4/13.2 S4/13.3	{S4/9.3a}{S4/9.3b}aabbaraqbabragafapakafao	[ba]aabbaraqbabragafapakafao	marked
+S4	S4/22.1 S4/22.2 S4/22.3 S4/23.1 S4/23.2 S4/23.3 S4/24.1 S4/24.2 S4/24.3 S4/25.1	araqaraqanapagapakaf	araqaraqanap[af]apakaf	marked
+S4	664/2 p.20/64.1 664/2 p.20/64.2 664/2 p.20/64.3 S4/29.1 S4/29.2 S4/29.3 S4/30.1a S4/30.1b S4/30.2a S4/30.2b S4/30.3a S4/30.3b S4/31.1 S4/31.2 S4/31.3	agacaaamaqar{S4/30.1a}{S4/30.1b}{S4/30.2a}{S4/30.2b}{S4/30.3a}{S4/30.3b}bcaqac	[bp]acaaamaqar[bdapam]bcaqac	marked
+S7	S7/7.2 S7/7.3 S7/8.1 S7/8.2 S7/8.3 S7/10.1 S7/10.2 S7/10.3 S7/11.1 S7/11.2 S7/12.1 S7/12.2 S7/12.3	baaabbaraqbabragafapafafao	baaabbaraqbabragafap[ak]afao	marked
+S7	664/2 p.17/12.1 664/2 p.17/12.2 664/2 p.17/12.3 664/2 p.17/13.1 664/2 p.17/13.2 664/2 p.17/13.3a 664/2 p.17/13.3b 664/2 p.17/14.1 664/2 p.17/14.2 664/2 p.17/14.3 S7/17.1 S7/17.2	bfaabhacar{664/2 p.17/13.3a}{664/2 p.17/13.3b}bhaabbbcak	[ap]aabhac[afbc]bhaabbbcak	marked
+S7	S7/33.3 S7/34.1 S7/34.2 S7/34.3 664/2 p.17/33.1 664/2 p.17/33.2 664/2 p.17/33.3 664/2 p.17/34.1a 664/2 p.17/34.1b 664/2 p.17/34.2a 664/2 p.17/34.2b	araqbbbcbdarak{664/2 p.17/34.1a}{664/2 p.17/34.1b}{664/2 p.17/34.2a}{664/2 p.17/34.2b}	araqbbbcbdarak[bcbn]	marked
+S7	664/2 p.17/34.3a 664/2 p.17/34.3b	{664/2 p.17/34.3a}{664/2 p.17/34.3b}	[ac]	marked
+S7	S7/88.2 S7/88.3 S7/89.1 S7/89.2 S7/89.3 664/2 p.17/78.1 664/2 p.17/78.2 664/2 p.17/78.3 664/2 p.17/79.1	aabaaoafbbamaqaobd	aabaaoaf[ak]bbamaqaobd	marked
+S7	S7/111.1 S7/111.2 S7/111.3 S7/112.1	bbafaeaq	bbaf[ad]aq	marked
+S7	664/2 p.16/39.1 664/2 p.16/39.2 664/2 p.16/39.3 664/2 p.16/40.1 664/2 p.16/40.2 664/2 p.16/40.3 664/2 p.16/41.1	aeafacaaabbabr	aeaf[am]aaabbabr	marked
+S7	S7/145.1 S7/145.2 S7/145.3 S7/146.1 S7/146.2 S7/146.3 S7/147.1 S7/147.2 S7/147.3 S7/148.1	bdarbabhacanafapakaf	bdarba[aa]acanafapakaf	marked
+S7	S7/148.2 S7/148.3 S7/149.1 S7/149.2 S7/149.3 S7/150.1 S7/150.2 S7/150.3	adanahacapaqadaq	adan[aa]acapaqadaq	marked
+S7	S7/151.3b	{S7/151.3b}	#	no-value
+S7	S7/153.3 S7/154.1 S7/154.2 S7/154.3 S7/155.1 S7/155.2 S7/155.3 S7/156.1	acaaahapaabhafbr	[am]aaahapaabhafbr	marked
+S7	S7/167.1 S7/167.2 S7/167.3 S7/168.1 S7/168.2 S7/168.3 S7/169.1 S7/169.2 S7/169.3 S7/170.1 S7/170.2 S7/170.3 S7/171.1 S7/171.2 S7/171.3 S7/172.1 S7/172.2	aeakaaamaaahapaabhafakbbbcacaaaoak	aeak[ac]amaaahapaabhafakbbbcacaaaoak	marked
+S8	S8/2.3 S8/3.1 S8/3.2 S8/3.3	bbamabaa	bbam[aq]abaa	marked
+S8	S8/10.3 S8/11.1 S8/11.2 S8/11.3 S8/12.1 S8/12.2 S8/12.3 S8/13.1 S8/13.2 S8/13.3 S8/14.1 S8/14.2 S8/14.3 S8/15.1	aqbbacaqabaqahaeaabqblakbbbr	[aqbbacaqabaqagaeaabqblakakbbbr]	marked
+S8	S8/24.1 S8/24.2 S8/24.3 S8/25.1 S8/25.2 S8/25.3 S8/26.1 S8/26.2 S8/28.1 S8/28.2	bdbrbaafagaeafapakak	[bdbhbaafagaeafapakak]	marked
+S8	S8/29.3	ba	#	unread
+S13	S13/1.1 S13/1.2 S13/1.3 S13/2.1 S13/2.2 S13/2.3 S13/3.1	bbbcaaacaabbao	#	unread
+S13	S13/10.2 S13/10.3 S13/11.1a S13/11.1b S13/11.2 S13/11.3	bcaa{S13/11.1a}{S13/11.1b}agaf	bcaa[am]agaf	marked
+S13	S13/13.2 S13/13.3 S13/14.1 S13/14.2 S13/14.3 S13/15.1 S13/15.2 S13/15.3 S13/16.1	akapacaaapbcaababn	akapac[af]apbcaababn	marked
+S13	S13/16.2 S13/16.3 S13/17.1 S13/17.2 S13/17.3 S13/18.1	aeaqanagagbh	aeaqanag[afap]	marked
+S13	S13/18.2a S13/18.2b S13/18.3 S13/19.1a S13/19.1b S13/19.2a S13/19.2b	{S13/18.2a}{S13/18.2b}bm{S13/19.1a}{S13/19.1b}{S13/19.2a}{S13/19.2b}	[ab]bm[bcbn]	marked
+S13	S13/19.3a S13/19.3b S13/20.1 S13/20.2 S13/20.3 S13/21.1 S13/21.2 S13/21.3	{S13/19.3a}{S13/19.3b}abbaaablafap	[aq]abbaaablafap	marked
+S13	S13/22.1 S13/22.2	bfaa	[ap]aa	marked
+S13	S13/26.2 S13/26.3 S13/27.1 S13/27.2 S13/27.3a S13/27.3b S13/28.1 S13/28.2 S13/28.3	bdbbaoan{S13/27.3a}{S13/27.3b}apakaf	bdbb[ak]an[af]apakaf	marked
+S13	S13/29.1 S13/29.2 S13/29.3 S13/30.1 S13/30.2 S13/30.3 S13/31.1	araqanafacbmak	araqanafacbm[bf]	marked
+S14	S14/2.2 S14/2.3 S14/3.1 S14/3.2 S14/3.3	bbamaqabbr	bbamaqab[aa]	marked
+S14	664/2 p.6/33.2 664/2 p.6/33.3 664/2 p.6/34.1	bcbcak	bc[ba]ak	marked
+S14	664/2 p.6/42.2 664/2 p.6/42.3 S9/9.1 S9/9.2 S9/9.3	bbbaaqamab	bbbaaqam[ak]	marked
+S14	S14/17.1 S14/17.2 S14/17.3 664/2 p.6/45.1 664/2 p.6/45.2 664/2 p.6/45.3 664/2 p.6/46.1	aeaqapafaqbcak	aeaqapaf[bb]bcak	marked
+S10	S10/4.3 S10/5.1 S10/5.2 S10/5.3 S10/6.1 S10/6.2	arbaakamaaak	arbaakamaa[ah]	marked
+S15	S15/6.1 S15/6.2 S15/6.3 S15/7.1 S15/7.2	bhafbcbmaf	bhafbcbm[ba]af	marked
+S15	S15/28.1 S15/28.2 S15/28.3 S15/29.1 S15/29.2 S15/29.3 S15/30.1 S15/30.2	aaaeaaaoaqacabbh	aaaeaaaoaqac[ak]bh	marked
+S15	S15/34.2 S15/34.3 S15/35.1 S15/35.2 S15/35.3 S15/36.1 S15/36.2 S15/36.3	acaabbakanbnafaa	acaabbakan[bn]af[ac]	marked
+S15	S15/37.1 S15/37.2 S15/37.3 S15/38.1 S15/38.2 S15/38.3 664/2 p.7/6.1a 664/2 p.7/6.1b	acaqafapamaq{664/2 p.7/6.1a}{664/2 p.7/6.1b}	acaqafapamaq[ao]	marked
