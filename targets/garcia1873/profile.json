@@ -1,0 +1,242 @@
+{
+ "schema_version": 1,
+ "target": "garcia1873",
+ "title": "G. García, Governor of Zacatecas, to the Minister of War, 2 January 1873, in his own cipher and in Rocha's",
+ "documents": [
+  {
+   "id": "10908 p. 3",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.4/10908, PDF p. 3",
+   "date": "1873-01-02",
+   "year": 1873,
+   "country": "Mexico",
+   "route": "G. García, Governor of Zacatecas -> Minister of War, Mexico City",
+   "places": {
+    "from": "Zacatecas",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the file; the ministry's version in another cipher stands below it."
+   },
+   "length": {
+    "tokens": 29,
+    "distinct": 17,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10908.pdf#page=3",
+    "image_quality": "good",
+    "notes": "Copied by an AI agent, then by another that had neither key nor first copy; compared with the image by a third. All numbers agree."
+   }
+  },
+  {
+   "id": "10908 p. 4",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.4/10908, PDF p. 4",
+   "date": "1873-01-03",
+   "year": 1873,
+   "country": "Mexico",
+   "route": "Benítez, Ministry of War, Mexico City -> Ignacio Mejía, Minister of War, Veracruz",
+   "places": {
+    "from": "Mexico City",
+    "to": "Veracruz"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the file; the same text in García's cipher is on p. 3."
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10908.pdf#page=4",
+    "image_quality": "good",
+    "notes": "The draft on p. 3 was copied twice, the second time without key or first copy; the copy received at Veracruz was compared with it on the image. All numbers agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two ciphers. García's: one number for a letter, a second for a few, no order found. Rocha's: one number below 30 for each letter, roughly in reverse alphabetical order, and larger numbers for whole words.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "during attempt",
+   "used": true,
+   "where": "García's key is that of targets/garciaguerra1871, found there from the ciphertext and marked proposed, not validated; 91 = z is taken from it. The telegram of 1873 itself: the ministry read it in 1873 but no clear text is in the file, and nothing was found in this repository or in web searches on 26 Dec 2026. DECODE was not searched."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the rules. AI agents found the telegrams, copied them, rebuilt the key and wrote the folder. No person has checked the images or the reading.",
+  "tools": [
+   "targets/garcia1873/derive_key.py",
+   "targets/garcia1873/decode.py",
+   "targets/garcia1873/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Copied by an AI agent, then by another that had neither key nor first copy; compared with the image by a third. All numbers agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "García's key from his telegram of 24 January 1871 with the ministry's clear copy (10844 pp. 57-58); Rocha's from his telegram of 28 March 1874 with the ministry's clear copy (11019 pp. 3-5).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "García's key compared with targets/garciaguerra1871: 15 of 16 shared numbers agree; 16 is f, not a.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "5,000 random keys for each version: none as good as the real one.",
+   "result": "worked"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 28 tokens, 16 types, es-modern order 4: reading -1.798 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-26", "model": "es-modern", "file": "validation.tsv", "tokens": 28, "types": 16, "tokens_per_type": 1.75, "score": -1.798, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.798; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read in part",
+  "key": "partial",
+  "first_break": true,
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Both keys rebuilt from other telegrams with the ministry's own clear copy (AHSEDENA 10844 pp. 57-58 and 11019 pp. 3-5).",
+  "key_file": "key_garcia.tsv",
+  "key_evidence": "The two versions, decoded with two unrelated keys from other telegrams, give the same four words. The minister's answer of 5 January 1873 speaks of the governor's force and of federal help (10908 p. 5).",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.8,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 4 of 5 cipher words in each version with every letter from the key; the fifth is a hole in both.",
+  "verification": ["key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, both keys from telegrams read at the time, tests, reading, translation and history."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-22",
+    "note": "García's key, first found in targets/garciaguerra1871; 91 = z is taken from it."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "10 at the end of García's version",
+    "blocker": "needs-physical-access",
+    "detail": "Plain on the sheet received; the governor's draft would show whether he wrote 18."
+   },
+   {
+    "item": "121 in the ministry's version",
+    "blocker": "no-key-material",
+    "detail": "A whole-word number met only here; the word list of Rocha's cipher would fix it."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10908 p. 3",
+    "label": "2 January 1873: García to the Minister of War, his own cipher",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_garcia.txt",
+    "reading": "reading_garcia.md",
+    "translation": "translation_garcia.md",
+    "summary": "The Governor of Zacatecas reports a conspiracy and asks for troops.",
+    "cipher_words": 5,
+    "holes": 1,
+    "read_share": 0.8
+   },
+   {
+    "doc": "10908 p. 4",
+    "label": "The same text as sent on to the minister at Veracruz, Rocha's cipher",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_rocha.txt",
+    "reading": "reading_rocha.md",
+    "translation": "translation_rocha.md",
+    "summary": "The ministry's chief clerk sends the governor's message on to the minister at Veracruz in another cipher.",
+    "cipher_words": 5,
+    "holes": 1,
+    "read_share": 0.8
+   }
+  ]
+ }
+}

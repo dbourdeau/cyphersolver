@@ -1,0 +1,229 @@
+{
+ "schema_version": 1,
+ "target": "corona1873",
+ "title": "General Ramón Corona, Guadalajara, to the Minister of War, 5 and 19 July 1873: two telegrams in the clave Santacilia",
+ "documents": [
+  {
+   "id": "11730 p. 14",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.4/11730, PDF p. 14",
+   "date": "1873-07-05",
+   "year": 1873,
+   "country": "Mexico",
+   "route": "Gen. Ramón Corona, Guadalajara -> Minister of War, Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet or in the file."
+   },
+   "length": {
+    "tokens": 27,
+    "distinct": 19,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11730.pdf#page=14",
+    "image_quality": "good",
+    "notes": "Copied by an AI agent, then by another that had neither key nor first copy; compared with the image by a third. All numbers agree."
+   }
+  },
+  {
+   "id": "11730 p. 52",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.4/11730, PDF p. 52",
+   "date": "1873-07-19",
+   "year": 1873,
+   "country": "Mexico",
+   "route": "Gen. Ramón Corona, Guadalajara -> Minister of War, Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet or in the file."
+   },
+   "length": {
+    "tokens": 10,
+    "distinct": 10,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11730.pdf#page=52",
+    "image_quality": "good",
+    "notes": "Copied by an AI agent, then by another that had neither key nor first copy; compared with the image by a third. All numbers agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 1-55 for letters, two or three for most; consonants run backwards through the alphabet in blocks. Larger numbers stand for whole words (188 Lozada, 239 Tepic, 278 seis).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The minister's office had the key in 1873, but no decipherment of these two telegrams is in the files. Nothing in this repository on 26 Dec 2026, in the works on Lozada that could be opened, or in web searches. Aldana Rendón 1983, Meyer and the newspapers of July 1873 were not seen. DECODE was not searched."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the rules. AI agents found the telegrams, copied them, rebuilt the key and wrote the folder. No person has checked the images or the reading.",
+  "tools": [
+   "targets/corona1873/derive_key.py",
+   "targets/corona1873/decode.py",
+   "targets/corona1873/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Copied by an AI agent, then by another that had neither key nor first copy; compared with the image by a third. All numbers agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key built from nine telegrams in the same cipher that were read at the time (derive_key.py). The two telegrams read here are not used.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Each key telegram read with a key from the others: 735 of 773 letters agree. 5,000 random keys: none as good on 5 July; three on 19 July, which is too short to prove anything alone.",
+   "result": "worked"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 37 tokens, 25 types, es-modern order 4: reading -2.346 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-26", "model": "es-modern", "file": "validation.tsv", "tokens": 37, "types": 25, "tokens_per_type": 1.48, "score": -2.346, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.346; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read in part",
+  "key": "partial",
+  "first_break": true,
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Key rebuilt from nine telegrams in the same cipher whose clear text survives from the time in AHSEDENA files 10903, 10904, 10905, 11725 and 11730.",
+  "key_file": "key.tsv",
+  "key_evidence": "All 24 letter values used come from other telegrams with a clear text of the time, each from at least three occurrences; 188 = Lozada from one. On 5 July 1873 the minister wired Ceballos in clear about the same two columns of federal troops with auxiliaries (11730 p. 28).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.75,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 6 of 8 cipher words with every letter from the key; a mended word is a hole.",
+  "verification": ["key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, key from the telegrams read at the time, tests, reading, translation and history."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Ceballos (5 July)",
+    "blocker": "needs-physical-access",
+    "detail": "One l missing on the sheet received; Corona's own draft would settle it."
+   },
+   {
+    "item": "sierra (5 July)",
+    "blocker": "needs-physical-access",
+    "detail": "Two numbers wrong on the same sheet; the same draft would settle it."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11730 p. 14",
+    "label": "5 July 1873: Corona to the Minister of War",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_0705.txt",
+    "reading": "reading_0705.md",
+    "translation": "translation_0705.md",
+    "summary": "Corona asks the minister to press General Ceballos to keep two expeditions of federal troops moving on the sierra.",
+    "cipher_words": 5,
+    "holes": 2,
+    "read_share": 0.6,
+    "note": "7 of 8 for the two telegrams together if Cebalos, with one l, is accepted as a spelling."
+   },
+   {
+    "doc": "11730 p. 52",
+    "label": "19 July 1873: Corona to the Minister of War",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_0719.txt",
+    "reading": "reading_0719.md",
+    "translation": "translation_0719.md",
+    "summary": "Ceballos reports that Lozada, a prisoner, is ordering all the chiefs of the sierra to submit to the Government.",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "188 = Lozada is known from one other telegram."
+   }
+  ]
+ }
+}
