@@ -136,6 +136,17 @@ taking a present from the Emir of Saida and replaced in the summer (Haga, duplic
 - Heeringa's printed extracts of 1634-1636 were read; the Kronijk edition covers 1631-1633 only; the 1635 resolutions of the States General (inv. 3194) record these letters as received "houdende advertentie", with no decipherment.
 - Not done: the papers of the Swedish ambassador Camerarius, who was given Haga's letter of 1 June 1635 and its enclosure, might hold a clear copy or the translation of the Pasha of Buda's letter.
 
+## Transcription doubts
+
+Every word read with a doubtful sign, not read, or corrected has its own row in `doubts.tsv`. The groups, from `signs.md`:
+
+- ϯ / φ (3 Apr 1635, "correspondentie", "geremonstreert") - read: ϯ (o); checked: image, decode, transcription; both blind copies had φ, the sign on the image has a bar and a long stem.
+- ℨ / & (3 Apr 1635, "geaduiseert"; 10 Dec 1633) - read: & (a); checked: image, decode, transcription; both blind copies had ℨ (i), and only a gives a word.
+- ʒ / ℨ (7 May 1635) - read: ʒ (l); checked: image, decode, transcription; one copyist wrote ℨ for every ʒ, and the sense needs l each time.
+- H / Ⱡ (7 Mar 1635, "waepenen", "was", "bewaeren", "in Hungarie") - read: w and n; checked: image, decode, transcription; the same slanted sign stands for both, so n for Ⱡ stays unconfirmed.
+- θ, o, σ (7 Mar 1635 "geslooten", "of"; 9 Feb 1635 "of") - read: o and f; checked: image, decode, transcription; only the sense separates them.
+- 8 / θ ("door", 7 May 1635) - read: θ (o); checked: image, decode, transcription; both copies had 8, the sign is a closed oval with an inner stroke.
+
 ## Files
 
 | file | what |

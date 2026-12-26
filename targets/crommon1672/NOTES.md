@@ -54,13 +54,17 @@ The reading keeps the spelling of the key; word division is ours (the cipher has
 The clear words at the edges of the passages differ slightly between them and are not counted.
 
 ## Remaining gaps
-- [o]f (P2) and r[e]nfort (P6), slips in the cipher - blocker: nothing outside can change what was written; the clear copy shows what was meant.
+- [o]f (P2) and r[e]nfort (P6), slips in the cipher - blocker: no-key-material; nothing outside can change what was written; the clear copy shows what was meant.
 - Letters to the Prince of Orange (`addition_2026-12-26/`): 7 words with a missing, doubtful or lost figure - blocker: illegible; the clear words show what was meant.
 - The same: 30 of 46 codes stand on one place - blocker: no-key-material; other letters of this correspondence with clear words would confirm them.
 
 ## Escalation
 - [x] siblings: the 64 register pages that name Crommon (58 in inv. 11670, 6 in 11671), in the archive's machine-read text (21 Dec 2026): no other passage in cipher; searches for each code number find them nowhere else.
+- [x] clear-pages: the register's clear copy of the Maastricht letter (scans 0549-0550) was found; in the letters to the Prince the clear words of the time stand beside the numbers.
+- [x] known-keys: the letter rule and the 20 word codes of the letter of 13 October 1672 were applied to the three letters of the Prince. The Maastricht word list is another one (*van* 573 there, 750 here).
 - [x] print: none found.
+- [x] key-rebuild: six code words from the clear copy, 20 and 46 more from the clear words beside the numbers; the word list to the Prince is alphabetical from about 390 up, and the new codes fit it.
+- [x] retry: every word of the three letters that the rule and the earlier codes do not give was compared with the clear words: 88 have a new code, 7 a missing or doubtful figure (`addition_2026-12-26/NOTES.md`).
 - [x] check: `docs/_validate.py` (22 Dec 2026, letters of the key only, 114 types for 225 tokens): underdetermined. The key beats every random key (z 8.4), but a free key fitted to shuffled text scores higher, so on this short text the letter model alone does not decide; the evidence is the register's clear copy.
 - [x] check: the clear copy's lines that cover the passages were read on the archive's full image (scan 0549 right).
 

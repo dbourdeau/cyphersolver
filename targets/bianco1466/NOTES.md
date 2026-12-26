@@ -96,6 +96,14 @@ Davide Caniatti (AndreottiVIII) found that the two cipher passages are written o
 
 So the text was known when the letter arrived, and the leaf can be used to correct the key. The decode in this folder was made without it and is unchanged.
 
+## Transcription doubts
+
+By the contributor (issue #4046); the review did not compare the signs one by one. All 19 changes after the blind pass are in `caniatti_f348/corrections.tsv`.
+
+- *miser* (f. 348r, cipher line A03) - read: r", first r~; checked: image, decode, f. 322r (which has only ".d."); open
+- *voluneri* (f. 348v, B02) - read: as the signs stand; checked: image, decode, f. 322r (*volenteri*); a slip in the cipher
+- *siché* (f. 348r, A09) - read: p_', first p_; checked: image, decode, f. 322r (*Siche*); settled by the clear text
+
 ## Remaining gaps
 
 - *miser* (f. 348r, line 4): the sign can be om or og - blocker: illegible
@@ -178,7 +186,7 @@ confirmation (review of PR #2992, 21 Dec 2026). Strict share, with corrected wor
 `reading_f348_v4.txt` word count: 116 plain (frozen key, 47.0%) + 87 `~` (`v3`/`v4` recurring corrections or visual re-read) + 44 `?`
 (unresolved holes / single-occurrence signs / one-off emendations) = 247 cipher words (**203/247 = 82.2%** with `v3+v4` corrections).
 
-## Transcription doubts
+## Earlier doubts (record, before 26 December 2026)
 - `V06_1`: transcribed `e_` in `transcription_f348.txt`; full-res crop `btv1b100373919` view 359 clearly shows both overbar and underbar (`e^_` = `et`).
 - `R05_1`: `x^,` in `adf<x^,>o` shows `x^` (`oc`) with a dot/smudge, consistent with `ad foco et fiama`.
 - `R12_2`: `x~?` in `arogagnano` matches `x"` (`om`) in `R02_2`'s `romagnano`.

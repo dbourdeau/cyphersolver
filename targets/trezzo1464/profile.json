@@ -281,9 +281,10 @@
    ],
    "what": "Maintainers' review: the key applied to the 401 signs gives the contributor's lines; reading compared letter by letter with the key output.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 401 tokens, 93 types, it-cinquecento order 4: reading -1.96 per letter; random keys -3.147 (z 11.2); key annealed onto shuffled ciphertext best -2.339 (mean -2.349, z 43.4); annealer on the real text -2.236. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-26", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 401, "types": 93, "tokens_per_type": 4.31, "score": -1.96, "nulls": {"random keys": {"n": 200, "mean": -3.147, "sd": 0.106, "max": -2.849, "z": 11.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.349, "sd": 0.009, "max": -2.339, "z": 43.4, "p": 0.1429}}, "power": -2.236, "verdict": "pass", "notes": "claimed per-occurrence score -1.96; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.236"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -292,10 +293,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "key confirms",
-   "historical consistency"
-  ],
+  "verification": ["key confirms", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "sign_check": [
    {
@@ -371,6 +369,20 @@
      "note": "Two long Italian sentences that hold from beginning to end, with the people and events of September 1464. The 14 marked words do not break them."
     },
     "note": "14 of 150 words are marked and not counted."
+   },
+   {
+    "doc": "bnf-ital1590-ff283-284",
+    "label": "ff. 283r-284r, 16 July 1464, the letter that gave the key, with its translation of the time (ff. 281r-282r)",
+    "transcription": [
+     "c283.txt",
+     "c284.txt"
+    ],
+    "contemporary": "t281_full.txt",
+    "decryption": "t281_full.txt",
+    "language": "it",
+    "state": "not prose",
+    "note": "Key source, not a reading of this target: one pass of the signs, and the translation written at the time. The letter has not been read sign by sign with the new key.",
+    "summary": "The cipher letter of 16 July 1464 and the translation of it made at the time, used to find the values of the signs."
    }
   ],
   "key_file": "caniatti_f392/key.tsv",

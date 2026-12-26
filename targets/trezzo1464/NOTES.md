@@ -91,6 +91,18 @@ The labels in the transcriptions describe shapes; one label can cover more than 
   sentence holds. State: **decoded, not read**. Method: key recovered based on adjacent plaintext (the sibling letter of
   16 July 1464 and its contemporary translation in the same volume). No reading is claimed; no strict count is made.
 
+## Transcription doubts
+
+By the contributor (issue #4041); the review looked at the leaf, not at each sign. All 19 changes after the blind pass are in `caniatti_f392/corrections.tsv`.
+
+- *Re* (line 2) - read: fo; checked: image, decode; the sign is certain, the sense wants *Papa* (`f-`), open
+- *Papa* (line 5) - read: f-, first fo-; checked: image, decode; the o is covered in ink, the same sign as in line 7
+- *contentarsene* (line 9) - read: p2, first p7; checked: image, decode; the tail is unclear, t by the sense
+- *poriano* (line 12) - read: d-^m, first d-; checked: image, decode; a faded zigzag under a blot, by the sense
+- *mai* (line 12) - read: o^m o-. (mii); checked: image, decode; perhaps a dot too many, open
+- *vui* (line 13) - read: viui; checked: image, decode; open
+- *medesma* (line 13) - read: o-. (i) at the edge; checked: image, decode; open
+
 ## Remaining gaps
 
 - *Papa* (twice), *che* (twice), *qui* and the l of *quali*: signs that stand only in this letter - blocker: workable (the key sheet of 1460, Albertoni 97 f. 101v, DECODE R9981, on a better image; other letters by Trezzo)
@@ -229,7 +241,7 @@ and `key_full_v1.json` (16 July 1464 sibling). No language model, no regesto inp
   table coverage (377/398 tokens mapped) reflects lumped `kv1` shapes (`p`, `q`, `o~`, `o-`, `pz`), not 95% prose read;
   `outcome.class` **stays `"not read"`**.
 
-## Transcription doubts (21 Dec 2026)
+## Earlier doubts (record, 21 Dec 2026)
 - `392.02 #15-16`: `q-^a? pz?` (unclear strokes in `c[a]s[t]el[lo] s[an]ct[an]g[el]o`).
 - `392.05 #6 fo`, `#11 ff?`: scribal strikeouts / overstrikes retained for positional fidelity.
 - `392.07 #18 f`: absent from `283r-284r` (`de questo <f>o habia`).

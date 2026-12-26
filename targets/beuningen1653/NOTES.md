@@ -230,8 +230,8 @@ Source of the checks: the contributor only (issue #1206); no image was seen in t
 - `285` (`1654-03-20` w05, `2012:0025L`) - read: `285` (`Ambassadeur`); checked: image, decode, transcription; confirmed `285:` (`sure`) by internal blind reader (`VC07`) and independently glossed across Van Beuningen (`2010:0011R`) and Boreel (`1832:0030L`).
 - `190` (`1653-07-22` w14, `2:0284L`) - read: `190` (`de Coninck van Spagnien`); checked: image, decode, transcription; single direct contemporary gloss on Keyser `1530:0019R` (flagged openly as single-gloss nomenclator).
 - `17,33,[crossed-out],56,16` (`1653-01-25` w02, Nanningh Keyser, `1531:0019R` L6–7) - read: `17, 33, 56, 16` (`elue`); checked: image, decode, transcription; `1531:0019R` has a struck-out smudge at the end of line 6 between `33,` and `56,16;`, and the parallel States General witness `1.01.02 inv. 8464:0200R` L17 writes `13,19; 17,33,56,16;` cleanly with zero smudge, confirmed by internal blind check (Gemini 4 Carbon).
-- Keyser letters of 1652-1653 (15 words) - read: as in `keyser_1652_1653/transcription.txt`; checked: image, decode, second copy or original; evidence: listed one by one in `keyser_1652_1653/doubts.tsv`
-- 131 (12 December 1652, `8464:0162R` L8) - read: 131; checked: image, second copy; evidence: inv. 8465 scan 197 has a clear 131; the third figure has a foot and no cross-bar
+- Keyser letters of 1652-1653 (15 words) - read: as in `keyser_1652_1653/transcription.txt`; checked: image, decode, transcription (second copy or original); evidence: listed one by one in `keyser_1652_1653/doubts.tsv`
+- 131 (12 December 1652, `8464:0162R` L8) - read: 131; checked: image, decode, transcription (second copy); evidence: inv. 8465 scan 197 has a clear 131; the third figure has a foot and no cross-bar
 
 ## Files
 
