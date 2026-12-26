@@ -1,168 +1,181 @@
-Status: in progress (alphabet recovered from the headwords; leaf 4 read in part, leaves 5–6 transcribed sign by sign, leaves 7–36 not read; stopped 5 Dec 2026 at the user's request, no outside blocker for leaves 11–36)
+Status: read. 6,355 of 6,454 words (98.5%), leaves 4 to 37; key recovered from the Hebrew headwords beside the glosses (26 Dec 2026). Awaiting verification by Brice Dudout.
 
-# NLI Ms. Heb. 8° 2550=28: a Hebrew–English Bible lexicon in a private alphabet (Ribeauvillé, 19th century)
+# NLI Ms. Heb. 8° 2550=28: a Hebrew–English Bible lexicon with its English written in a private alphabet
 
-National Library of Israel, Jerusalem, Ms. Heb. 8° 2550=28 (system number 002580535). Catalogued as "כתב סתרים למלים
-עבריות" ("secret writing for Hebrew words"), 19th century, Ribeauvillé (Rappoltsweiler, Alsace); author Yosef ben
-Yehuda Lehmann; 37 leaves, 41 images. Found on 4 Dec 2026 as the top hit of the term כתב סתרים in a search of the
-NLI Ktiv catalogue. That search was run in the session that produced this folder and is not yet in `research/`; the
-manuscript is not in `research/leads.json` or `catalogue.json`.
+National Library of Israel, Jerusalem, Ms. Heb. 8° 2550=28 (system number 990025805350205171; 002580535 in the older
+form). Catalogued as "כתב סתרים למלים עבריות" ("secret writing for Hebrew words"), 19th century, 37 leaves; the record
+names Yosef ben Yehuda Lehmann as author and Ribeauvillé (Rappoltsweiler, Alsace) as place. Found on 4 Dec 2026 as the
+top hit of the term כתב סתרים in a search of the NLI Ktiv catalogue. It is not in `research/leads.json` or
+`catalogue.json`.
 
 ## What it is
 
-- **Leaves 4–37** are an alphabetical lexicon of biblical Hebrew with **English** glosses in the wording of the King
-  James Bible. The glosses are written left to right in a private alphabet of simple strokes, one sign per English
-  letter, with a few joined forms (`key.md`). A large square letter with a small second letter opens each section
-  (א with ב for words in אב-); a column in the right margin gives the remaining letters of each headword, one per
-  ruled line; the gloss stands on the same line; dots separate senses.
-- **Leaf 37** is an addenda page with a few extra headwords under each letter, several of them rare (גבעל, זלזל, חרול,
-  הבהב, יאת, כתת, גלם, אלמגים).
-- **Leaves 1–3** are not enciphered. They are the list of headwords in compressed form (`index_leaves1-3.md`).
+- **Leaves 4 to 36** are an alphabetical lexicon of biblical Hebrew, 68 pages of about 35 ruled lines: 2,344 headwords.
+  A large square letter with a small second letter opens a section, a column in the right margin gives the rest of each
+  headword, and the gloss stands on the same line. The glosses are **English**, written left to right in a private
+  alphabet of simple strokes, one sign for one letter, words separated (`key.md`).
+- **Leaf 37 recto** holds 23 further entries, אזק to לצר.
+- **Leaves 1 to 3** are not in cipher. They are the list of the headwords in compressed form (`index_transcription.txt`,
+  expanded in `index.tsv`: 2,251 headwords, 41 of them marked doubtful).
+- **The text is a shortened copy of William Robertson's Hebrew lexicon** (see "The printed model").
 
-So the catalogue's "secret writing" is a private alphabet for English, used to gloss a Hebrew word list. Nothing in
-the volume is a message. Who used English in Ribeauvillé, and why the glosses were hidden, is not known from the
-manuscript pages seen.
+The catalogue's "secret writing" is therefore a plain substitution alphabet for English. Nothing in the volume is a
+message. Who wrote it, and why the glosses were hidden, is not known: the author's name and the place are the library's
+and were not found on the pages seen here.
 
-## Prior work (contamination question)
+One leaf between 27 and 28 has no number (called 27bis here), so the volume has one leaf more than its numbering. Some
+openings were photographed twice (FL79716135/136, 139/140, 143/144), and FL79716147 shows two openings in one frame.
 
-- The NLI record cites one publication, the library's 1960 acquisitions list (p. 25, no. 129). It was not opened.
-- `python research/archive_sweep_2026-10/known.py "Heb. 8° 2550" "Lehmann" "Ribeauvill"` (4 Dec 2026): no hit for the
-  manuscript in the catalogue, the leads or the targets (the Lehmann hits are Heidelberg charters).
-- `unsolved.htm` (the snapshot of Tomokiyo's list) has no Lehmann or Ribeauvillé entry.
-- DECODE (`research/sweep_2026-11-11_german/decode_search.py`, 5 Dec 2026): "Ribeauvill", "Rappoltsweiler", "Hebrew
-  English": 0 records; "Lehmann": 5 records, all postcards of a Fritz Lehmann in Silesia, unrelated. The keyword search
-  is shallow, so this is weak evidence.
-- **Not searched:** Cryptiana beyond the `unsolved.htm` snapshot, Lasry's papers, HistoCrypt, and the literature on
-  Alsatian Jewish manuscripts. No reading of the script is known to us; that is a statement about what was searched, not a
-  claim that none exists.
+## Files
+
+| File | What it holds |
+|---|---|
+| `lexicon.tsv` | every line: page, image, line, headword, letters as the signs give them (`signs`), modern reading, confidence, words shared with Robertson's entry, note |
+| `signs.txt` | the `signs` column alone: the unedited text |
+| `reading.md` | the reading, page by page |
+| `key.tsv`, `key.md` | the alphabet |
+| `index_transcription.txt`, `index.tsv` | leaves 1 to 3 |
+| `validation.tsv` | the four blind pages, shape by shape, with the letter the page reader has there |
+| `verification/` | the frozen key, the blind shape transcriptions, the held-out test |
+| `tools/` | the check scripts, for reference; they expect outside files named in their headers |
+| `first_pass/` | the files of 4–5 Dec 2026, superseded and wrong in places |
 
 ## Access
 
-- NLI IIIF, no login: `https://iiif.nli.org.il/IIIFv21/<FL>/pct:x,y,w,h/800,/0/default.jpg`. The `pct` values must be
-  integers (decimals return HTTP 500). The native width of an opening is 6464 px.
-- Page ids: FL79716122 (page 1), FL79716123 (pages 2–3), FL79716124 (page 4), FL79716125 (leaf 4, where the lexicon
-  starts), FL79716126–FL79716130 (leaves 5–9), FL79716160 (leaf 36), FL79716161 (leaf 37).
-- All reading was done from crops shown in a browser. No image was downloaded and none is in this folder.
-- The NLI search page shows a Cloudflare Turnstile check on some networks and rate-limits bursts with HTTP 429. The
-  IIIF image server did neither.
+- NLI IIIF, no login: `https://iiif.nli.org.il/IIIFv21/<FL>/pct:x,y,w,h/<width>,/0/default.jpg`, `pct` in whole numbers.
+  Full-size images are about 6,464 pixels wide and quite legible. Leaf 4 is FL79716125, leaf 37 FL79716161.
+- **Image terms.** The library's IIIF manifest and `info.json` point this item to its terms page "nli-copying-prohibited".
+  That page was behind a bot check on 26 Dec 2026 and its text was not read. No image of the manuscript is in this
+  repository or on the site; the page links the library's images.
 
 ## Method
 
-1. The glossary was first taken for a shorthand, then for German or French in a secret alphabet. Both were wrong.
-2. Leaf 37 gives rare headwords whose King James rendering is nearly unique: חרול "nettle", זלזל "sprig", יאת "to
-   appertain", אלמגים "almug tree", הבהב "offering". Writing those English words under the signs gave consistent
-   values, and the same values then read the first entries of leaf 4: אב "father", אבד "perished. destroyed", אבה
-   "willing. desired", אבן "stone".
-3. The remaining letters came from further entries of leaf 4 (bulrush, bason, tabernacle, bottle, firebrand, because
-   for b; mourned, man for m; verily for v and y).
-4. The index on leaves 1–3 was understood only after that: the letters after ב and ג in its first paragraph are the
-   letters of the margin column of leaf 4, in the same order.
+1. (4 Dec 2026) The Hebrew headwords stand in clear beside the glosses. Rare headwords have nearly unique King James
+   renderings; writing those English words under the signs gave one consistent letter for each sign. The key therefore
+   comes from plain text in the same volume.
+2. (5 Dec) The alphabet was extended on leaves 4 to 7.
+3. (26 Dec) Twenty-five sign shapes and their letters were written down and fixed (`verification/key_v1.tsv`). Four page
+   sides were drawn at random from the 60 sides of images 129 to 160 and transcribed as shapes only, by two agents that
+   were given no letter values, no language and no headwords. The test was frozen and pushed before it was measured.
+4. (26 Dec) All 69 pages were read from enlarged line images by eight agents (Claude), each given the alphabet and a list
+   of King James renderings by Strong's number. That list was cut off after מ by a download error, so the readers of נ to
+   ת worked without it; they still knew the King James Bible and, for the order of entries, Pike.
+5. (26 Dec) Robertson's lexicon was found **after** the reading was finished. It was then used to recheck the doubtful
+   words. Ten marks of doubt were removed where the signs already spelled the word Robertson has; where the signs do not
+   spell it, the word stays marked and counts as a hole. The `note` column quotes Robertson in each case.
 
-The key therefore comes from plaintext that stands beside the cipher in the same volume: the Hebrew headwords.
+## Checks
 
-## Steps
+| Check | Result | Control |
+|---|---|---|
+| Held-out test v1: frozen key on four pages transcribed blind, share of letters in King James words | 0.6741 | best of 200 shuffled keys 0.0350 (`verification/RESULT_v1.json`, VALIDATED; `python tools/holdout/check.py nliheb2550`) |
+| The same four pages: words of four or more letters straight from the frozen key, found in Robertson's entry for that line | 197 of 312, 63% | 0.4% on average, 1.9% at best, for 20 shifted entries |
+| The same four pages: frozen key against the letters of the page readers | 96.7% of letters, 357 of 432 words identical | |
+| Glosses against the King James renderings of their own headword | 73.5% of 2,250 lines share a word | best of 200 shuffles 2.4% |
+| Glosses against Robertson's entries aligned in order | 3,907 of 4,760 words, 82.1% | 0.8% against the seventh entry on |
+| Headwords of the lexicon found in the index of leaves 1 to 3, read separately | 2,176 of 2,341 lines, 93.0% | |
+| `docs/_validate.py` on the four blind pages | pass | |
 
-1. 4 Dec 2026. NLI record read; page ids taken from the viewer's thumbnail list; pages 1–5, the leaf-14 opening and
-   the last two openings viewed. Structure described: 22 square-letter paragraphs on leaves 1–3, a glossary in a
-   looped cursive on leaves 4–37.
-2. 4 Dec 2026. Leaves 1–3 transcribed in part (7 lines, 212 letters; then 22 lines, 670 symbols; then lines 1–10 of
-   leaf 1, 313 letters). The transcriptions read ד as ר and ם as ס in many places.
-3. 4 Dec 2026. Tests on the square-letter text, all failed or at control level: every affine shift with and without
-   Atbash; Atbash, Albam, Atbah; Ayak Bakar; a progressive shift reset per word, line or paragraph; one-to-one
-   substitution into Hebrew, German and French, forwards and reversed, by simulated annealing on four-letter
-   statistics, each against a shuffled-ciphertext control. Index of coincidence 0.057, flat for periods 1–8.
-   Conclusion at the time: a code or nomenclator. That conclusion was wrong (step 9).
-4. 4 Dec 2026. Leaf 37 taken as a crib list: the cursive entry beside each square headword does not match it in
-   length, so the cursive is not the headword letter for letter. Read as a shorthand; wrong (step 7).
-5. 4 Dec 2026. Leaf 37 cursive transcribed into stroke codes (noisy: similar strokes merged). Annealing on it against
-   German, French and Hebrew: nothing.
-6. 4 Dec 2026. Proper-name cribs (Chemosh, Damascus, Belial beside כמש, דמשק, בליעל): no consistent values.
-7. 4 Dec 2026. **The gloss language is English.** The rare headwords of leaf 37 with their King James words gave a
-   consistent alphabet (Method, 2).
-8. 4 Dec 2026. Leaf 4 read with it; headword order אב, אֵב, אביב, אבד, אבה … shows an ordinary alphabetical lexicon.
-   An English four-letter model was built from the Sefaria English Bible text and the annealer was checked on
-   synthetic English (recovered in full). An English one-to-one test on the old leaf 1 transcription stayed near
-   control (−13.7 against −14.4 shuffled, English −9.7), as it must for a list.
-9. 4 Dec 2026. **Leaves 1–3 are the index**, not a cipher (`index_leaves1-3.md`).
-10. 4 Dec 2026. Final pass over the left page of leaf 4 at 12% × 8% crops: `reading_leaf4.md`, 35 lines. b confirmed
-    in six words. a and i still not separated.
+The alignment used in the second row was made from the page readers' text, so that row tests the key, not the
+alignment. The page readers, the shape transcribers and the author of the key are all the same model, Claude. **No
+person has yet compared the reading with the manuscript.**
 
-## The printed model: Samuel Pike, *A Compendious Hebrew Lexicon*
+One flaw in the blind sheet: one specimen labelled the same small hook in two ways (HK, and as part of a joined figure),
+and one labelled an h as LC where the ink is a t with a hook. The transcribers' files were not changed for it.
 
-Found on 5 Dec 2026 by searching the Internet Archive for Hebrew–English lexicons of 1750–1860 and grepping their OCR
-for the leaf 4 glosses (`fatted`, `storehouses`, `potter`, `stools`, `long winged`, `edge of a sword`).
+## The printed model: William Robertson's lexicon
 
-- Samuel Pike, *A Compendious Hebrew Lexicon, Adapted to the English Language* (preface dated 1766; the copy used is
-  the Cambridge, Mass., 1811 printing, archive.org `acompendiousheb00pikegoog`). It is arranged by root, and its alef
-  section runs in the same order as leaf 4 with the same senses: father; green ears of corn; to desire, consent,
-  willing; to perish, destroy; the point or terror of a sword; melons; mount up; to mourn, mourning, but, yet, verily;
-  a stone, a stool (Exod 1:16, Jer 18:3); fatted, stalled, a stall, a storehouse (Jer 50:26); to wrestle, dust; strong,
-  a wing; a nut; a drop; a lake, a caldron, a rush; a cup, bason; the wing or band of an army; to gather; a letter; a
-  piece of coin (1 Sam 2:36); a charger or bason (Ezra 1:9); a firebrand; concerning; ruddy, red, man; a base or
-  socket, a lord; magnificent; a dram; ah, alas; to love; a tent, to pitch a tent, aloes; or; to desire, long, lust;
-  wo, alas.
-- The glosses on leaf 4 are shorter than Pike's and often use the King James word instead (Pike "a piece of coin",
-  leaf 4 "piece of silver"; Pike "a rush or reed", leaf 4 "bulrush"). So Pike is the model or a close relative of the
-  model, not a text copied word for word. Whether a later abridgement of Pike exists that matches word for word was not
-  searched.
-- Also checked and not the model: Frey, *Hebrew and English Dictionary* (1839; lists every inflected form, not roots),
-  Parkhurst (1813; long discursive entries), Gibbs's Gesenius (1827). Their OCR has the same KJV words in other orders.
-- Use: Pike gives the expected entry and senses for every line of the lexicon, which turns the reading of leaves 5–36
-  into checking signs against a known text. Readings supported only by Pike and not by the signs are marked as such.
+Found on 26 Dec 2026 from the old spelling of the glosses. William Robertson (d. 1686?) printed a compendious Hebrew
+lexicon in English in London; the catalogues give 1655 for *The Second Gate, or the Inner Door to the Holy Tongue*, and
+the preface of the reprint gives 1654. The copy used here is the reprint: *Robertson's Compendious Hebrew Dictionary*,
+corrected by Nahum Joseph, Bath 1814 (archive.org `robertsonscompen00roberich`), read in its OCR text. **The first edition
+was not seen**, so it is not known which edition the writer used.
 
-## Result
+- Entries run in the same order with the same senses, often the odd ones: גלב "a barber, or a chirurgeon" (manuscript
+  "a barber a surgeon"); גלה "exile ... looking-glasses" ("exile a looking glass"); גזז "mown grass"; הרר "mountaineer, or
+  highlander" ("highlander"); דוכיפת "a lapwing, or woodcock"; אשר "a wall, a myrrh tree"; יבל "a ram; also the year of
+  jubilee"; אבן "stools for women's travail, and potter's wheels" ("a potters wheel stools").
+- Measured on word order: the longest run of gloss words that appear in the same order is about 1,800 in Robertson 1814,
+  908 in Pike 1811 and 693 in the dictionary at the end of Udall's *Key of the Holy Tongue* (1593); shuffled glosses give
+  about 200. The three texts are OCR of uneven quality, so the ranking matters more than the figures.
+- 312 of the 2,344 lines found no match in the automatic alignment. Many are very short glosses or places where the
+  OCR is broken; they were not checked one by one.
+- The writer shortens, and sometimes differs: at אביב Robertson has "our month of March", the manuscript "august".
 
-- `key.md`: 22 letters with values (18 sure or probable from several words; k and y from one word each; a and i share
-  a sign in the crops used), 4 joined forms, 4 letters not seen (j, q, x, z).
-- `reading_leaf4.md`: the left page of leaf 4, 35 lines. Counted from the file: 62 words read, 13 doubtful (`[?word]`),
-  35 unread, of 110. That is 56% read, or 68% with the doubtful words. The unread count includes two estimates
-  (lines 24 and 34).
-- `reading_leaf37.md`: 9 entries of about 30 confirmed. Not a reading of the page.
-- `index_leaves1-3.md`: the system of the index, with the first groups of paragraphs א and ב expanded.
+**This replaces the finding of 5 Dec 2026** that Samuel Pike's *Compendious Hebrew Lexicon* (1766) was the model. Pike has
+many of the same roots in the same order, as any root lexicon does, but fits half as well.
 
-No sign-by-sign transcription exists: the pages were read from the screen, word by word. A decoder cannot be run on
-this folder, and the readings are a model's readings from images, not the output of a key.
+**Spelling and date.** The glosses use older spelling throughout: iudge, ioy, vertue, staffe, musick, panick, rubie,
+dromedarie, murtherer. The alphabet has no separate j and does not separate u from v. This could come from the printed
+model or from the writer. The library dates the manuscript to the 19th century; nothing here tests that date, and the
+question is open.
+
+## Corrections to the first session (4–5 Dec 2026)
+
+- Three of the five words on leaf 37 that opened the alphabet were misread: זלזל is glossed "a branch", not "sprig"; the
+  entry taken for חרול "nettle" is חדל "to desist"; יאת is "to acquiesce", not "to appertain". "The almug tree" (not "a")
+  and "offering" stand. The alphabet itself held, because leaves 4 to 7 fixed it independently.
+- The **point is the article "a"**, not a divider between senses. Of 1,602 points followed by a word, about ten stand
+  before a vowel, while "an" is written out 152 times before a vowel or h; "the . trunk of . tree", "set in . row"; and it
+  serves inside words (". gate" agate, ". bundence" abundance). It is read as "a" 1,605 times and left as a point 15 times,
+  where the article makes no sense.
+- a and i **are** separate signs: a short dash and a longer one.
+- Leaves 7 to 10 are legible in the full-size images; "illegible" came from small crops.
+- j, q, x and z: q is a tall S, z a small 2-shape, x is written with the ch sign, j with the i sign.
+
+## Prior work (contamination question)
+
+- No earlier reading was found, which describes the search and does not prove there is none. Searched: the NLI record; the
+  repository's catalogue, leads and targets; the `unsolved.htm` snapshot of Tomokiyo's list; DECODE by keyword ("Ribeauvill",
+  "Rappoltsweiler", "Hebrew English": no record); the web, for the alphabet as a published shorthand and for a Lehmann of
+  Ribeauvillé.
+- The NLI record cites the library's 1960 acquisitions list (p. 25, no. 129). It was **not opened**.
 
 ## Transcription doubts
 
-- a / i (every occurrence) - read: by the word; checked: image; both are a short dash at 9% × 3% crops, no difference
-  in length or height found.
-- u / v / w (every occurrence) - read: by the word; checked: image; reversed-c forms of three sizes, sizes overlap.
-- s / t (every occurrence) - read: by the word; checked: image; short strokes that differ in slant only.
-- k (leaf 4 line 18) - read: "lake"; checked: image; one word, value not confirmed elsewhere.
-- y (leaf 4 line 10) - read: "verily"; checked: image; one word; "yea", "earnestly" on the same page are doubtful.
-- line 6 of leaf 4 - read: "the edg of a sword"; checked: image; the King James Bible has "the point of the sword"
-  (Ezek 21:15), so "edg" may be a misreading.
-- line 7 of leaf 4 - read: "[?portion]"; checked: image; no headword in אב- is known to us with that sense.
-- line 22 of leaf 4 - read: "bason"; checked: image; the King James Bible has "chargers" for אגרטל (Ezra 1:9).
+- a / i (every occurrence) - read: by the length of the dash; checked: image, decode, transcription; on the blind pages the shape agrees with the word in 278 of 292 places
+- u / v / w (every occurrence) - read: by the word; checked: image, decode; u and v share one sign, w has its own in most places
+- שיד, 34r 11, "cove" - read: [?cover]; checked: image, decode; the signs give c-o-v-e
+- כהה, 17v 12, "sod" - read: [?sad]; checked: image, decode; Robertson has "sad, or sadness"
+- יבל, 15v 34, "an arm" - read: a [?ram]; checked: image, decode; Robertson has "a ram; also the year of jubilee"
+- צלח, 28v 29, "curse" - read: [?cruse]; checked: image, decode; Robertson has "a cruse, or a little plate"
+- קפא, 30v 7, "curled" - read: [?curdled]; checked: image, decode; Robertson has "he curdled"
+- עלע, 26v 1, "lacked" - read: [?licked]; checked: image, decode; Robertson has "he licked, or he sucked up"
+- תמה, 36r 28, "wounded" - read: [?wondered]; checked: image, decode; Robertson has "wonder or amazement"
+- קנ?, 29v 22, "castle" - read: [?cattle]; checked: image, decode; the headword is not placed either
+- צהר, 28v 5, "chimest" - read: [?chemist]; checked: image, decode; no support in Robertson
+- רנב, 32r 19, "starr" - read: [?star]; checked: image, decode; no link with the headword found
+- חרס, 14v 21, "otion" - read: [...]; checked: image, decode; letters clear, no word found
+- the other words marked [?...] or [...] - read: as marked; checked: image; each has its reason in the `note` column of `lexicon.tsv`
+- 39 words with a letter wrong or left out by the writer - read: corrected in [ ]; checked: image, decode; the letters as written stay in the `signs` column
 
 ## Remaining gaps
 
-- leaves 5–6 (FL79716126, FL79716127) - blocker: open-codes; transcribed sign by sign in `tr/` (137 rows: 23 sure, 75 likely, 39 doubtful), not yet decoded into a continuous reading or counted in words
-- leaves 7–10 (FL79716128–131) - blocker: illegible; two first-pass transcriptions came back with every row doubtful (taped patch, show-through of the next leaf, fast cursive); a redo was stopped, a second attempt needs a better image or a closer look by hand
-- leaves 11–36 (FL79716132–161) - blocker: not-attempted; crops partly downloaded, no transcription
-- leaf 4, left page, 35 unread and 13 doubtful words of 110 - blocker: open-codes; signs are clear, the a/i, u/v/w and s/t groups leave several words open
-- leaf 37, about 21 of 30 entries - blocker: open-codes; looked at, not read
-- index, paragraphs ג to ת and the closing "תח" - blocker: not-attempted
-- letters j, q, x, z - blocker: open-codes; not met in the words read
+Holes by the strict count: 99 of 6,454 words (7 unread, 53 probable, 39 corrected slips). The points for the article are
+not counted as words.
+
+- 7 unread words (14v 21, 15v 20, 19r 27, 19v 3, 24r 30, 24r 34, 25r 2) - blocker: illegible; blots, wet-ink offset, half-erased or unfinished words, one with clear letters and no sense
+- 53 probable words, marked [?...] - blocker: open-codes; the letters are smudged, abbreviated or do not quite spell the word the sense wants
+- 2 glosses rubbed out by the writer (נשל and נתע, 23v 19 and 31) - blocker: illegible; only traces are left
 
 ## Escalation
 
-- [n/a] siblings: one volume, no sibling records known; the NLI record names no companion manuscript
-- [n/a] clear-pages: the Hebrew headwords are the clear text and were used; no page of English in ordinary script was seen on the pages opened
-- [n/a] known-keys: a private alphabet, no key of the same hand known
-- [x] print: Pike's Compendious Hebrew Lexicon (1766; 1811 printing) found as the model, same roots in the same order with close senses (see above); the 1960 acquisitions list (p. 25, no. 129) still not opened
-- [~] key-rebuild: sign-level transcription of leaf 4 and leaves 5–6 done 5 Dec (`tr/`, 172 rows); a/i still one dash only, u/v/w and s/t told apart by size and by sense, not settled; new values in `tr/` footers (Q6 = the, Q7 = an/n, Q10 = th, Q16 = w, Q15 = q) not yet merged into key.md
-- [ ] retry: merge the `tr/` values into key.md, decode and measure leaves 5–6, re-read leaf 37, then leaves 7–36
+- [x] siblings: one volume, no companion named in the NLI record; none found
+- [x] clear-pages: the headwords and the index on leaves 1 to 3 are the clear text; both transcribed in full
+- [x] known-keys: web search for the alphabet as a published shorthand, nothing found; no key of the same hand known
+- [x] print: Robertson's lexicon found as the model and every line aligned with it; the library's 1960 acquisitions list not opened
+- [x] key-rebuild: q, z, x and the joined forms added from the full reading; a and i separated
+- [x] retry: every doubtful line compared again with Robertson's entry on 26 Dec 2026; ten doubts settled
 
-## What would finish it
+## Open questions, outside the reading
 
-1. A sign-level transcription of one page (leaf 4, left) from the full-size image, so that the alphabet can be tested
-   by a decoder and the a/i and u/v/w questions settled by measurement.
-2. The source lexicon. A Hebrew–English Bible lexicon of the early 19th century with glosses "perished. destroyed",
-   "willing. desired", "long winged. wing", "fatted. stall. storehouses" in this order would give every line.
-3. Then leaves 5–36, about 70 pages at 35 lines.
+- Which edition of Robertson the writer had; the 1655 edition should be compared.
+- The date and the writer. The library's grounds for "19th century" and for Lehmann are not on the pages seen.
+- The library's 1960 acquisitions list, p. 25, no. 129.
 
-## Sign-level transcription (5 Dec 2026)
+## Steps
 
-Three openings were transcribed sign by sign, one row per ruled line (`tr/FL79716125.tsv` leaf 4, `FL79716126.tsv` leaf 5, `FL79716127.tsv` leaf 6; the right page of leaf 4 is blank). Columns: page, line, headword, signs, decode, Pike, confidence, note; the footers list new signs and evidence on a/i, u/v/w and s/t. Openings FL79716128–131 were tried with parallel agents and came back as skeletons with every row doubtful (taped patch, show-through, cursive); those files are not kept. The work stopped there at the user's request; leaves 7–36 are open.
+The dated steps are in `profile.json`. In short: 4 Dec, the square-letter leaves were first taken for a cipher and
+tested as one (all negative, as they should be for a word list), the glosses for a shorthand, then for German or
+French; the English cribs opened them the same day. 5 Dec, Pike found, leaves 4 to 6 transcribed, work paused. 26 Dec,
+frozen test, full reading, Robertson.
