@@ -71,7 +71,7 @@ These are accusations and rumours of the time. They prove nothing against the pe
 ## Left out of the count
 
 - **X1**, mssEC 04 p. 92 (item 4241), Peck to Admiral Lee, 15 April 1863: 50 words, no code word, still in route order. Printed in Naval Official Records I/8, p. 728 (as reported). The contributor's rule was run again and uses all 50 words. Join each word of lines 1-5 with the word five lines below; take the 25 pairs by column 5 1 3 2 4, 4 2 3 1 5, 5 1 3 2 4, 4 2 3 1 5, 5 1 3 2 4, with upper line 4 2 3 3 2, 4 1 5 5 1, 5 1 4 2 3, 5 5 1 4 2, 3 3 2 4 1; read them by turns downwards and upwards.
-- **P1**, mssEC 17 p. 133 (item 9441), F. F. Low to Governor Stanford, 20 March 1863: not in Book No. 9 but in a "California" code of which no copy is known. By the contributor's comparison with three printed telegrams of Lincoln (items 8321, 8336, 8423): Nugget = California, Camden = San Francisco, Ida = Washington, Queen = A. Lincoln; Monarchs = batteries is likely. Clifton and Georgiana stay open. Not checked against the prints by the maintainers.
+- **P1**, mssEC 17 p. 133 (item 9441), F. F. Low to Governor Stanford, 20 March 1863: not in Book No. 9 but in a "California" code of which no copy is known. By the contributor's comparison with three printed telegrams of Lincoln (items 8321, 8336, 8423): Nugget = California, Camden = San Francisco, Ida = Washington, Queen = A. Lincoln; Monarchs = batteries is likely. Clifton and Georgiana stay open. Now in its own folder with eleven more telegrams: `../eckertcalifornia` (issue #4253).
 - **G1**, Stanton to Dana, 17 October 1863: another book; it is in `eckertdana1864`, NOTES.
 
 ## Transcription doubts
