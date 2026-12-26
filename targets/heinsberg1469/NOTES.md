@@ -1,7 +1,10 @@
 # heinsberg1469: two cipher letters of the lordship of Heinsberg, 1469 (catalogue 1618, archive request ar-776)
 
 Status: **read in part**. Key recovered and tested; both letters read as sentences, but on the strict count (sure words
-only) letter 1 is 86.8 % and letter 2 86.4 % read, under the 95 % read bar (strict_count.md).
+only) letter 1 is 86.8 % read (473 of 545 words) and letter 2 86.4 % (76 of 88), together 86.7 % (549 of 633), under the
+95 % read bar (strict_count.md). After the blind sign check of 26 Dec 2026 by model readers the count is 94.7 % (516 of 545)
+and 94.3 % (83 of 88), together 94.6 % (599 of 633), also under the bar (blind_sign_check.md). The read share stays at
+0.867 until a person has answered the sheet blind.
 
 **Source.** Landesarchiv NRW, Abteilung Rheinland (Duisburg), AA 0582 Herrschaft Heinsberg, Akten, B 2, fol. 120r-v
 (letter 1) and fol. 121r-v (letter 2). The archivist's summary on fol. 109r ("Heinsberg 1469") ends with "Zwei
@@ -72,12 +75,12 @@ with the money and letters; Krumel to come; the lord's envoy will be there; Hein
 - end of the address on fol. 120v (in clear) - read: Russeb[ruch]; checked: image, decode (not cipher), transcription; cramped, -ruch or -ruck; fol. 112v writes Russebruch; provisional.
 
 ## Blind sign check (26 Dec 2026)
-See blind_sign_check.md: 599 of 633 words sure (letter 1 516/545, letter 2 83/88), still read in part. The status paragraph above gives the figures of 1 December.
+Two model readers named the disputed signs of the 69 moved words from single crops, without text or key; two more listed the signs of eight whole words. 50 words pass (43 in letter 1, 7 in letter 2) and 19 do not. Count before: 549 of 633 sure; after the model check: 599 of 633 (letter 1 516/545, letter 2 83/88). `fraction_read` stays 0.867: no person has answered the sheet. Result in blind_sign_check.md; criteria, answer key, answers and a script for the recount in blind_sign_check/.
 
 ## Remaining gaps
 - Letter 1 r18, first word "3rude" - blocker: too-short; its first sign occurs only here, so the key cannot fix its value ("brude" or "frunde" both fit); retried with the frozen key on 1 Dec 2026.
 - Letter 1 r18 "sen" and r35 "gedin"; letter 2 l. 9 "dame" - blocker: needs-physical-access; the frozen key decodes them, but the letters give no known word ("sin"/"den"? "gedinge"? a name or "dan me"?); the strokes need checking on the original, or by a palaeographer on the photographs, which are private and not in this repository.
-- 19 words still probable after the blind sign check of 26 December (blind_sign_check.md); 50 of the 69 moved words are sure again - blocker: not-attempted for a palaeographer reading of the rest.
+- The 69 words moved from sure to probable on the strict count (37 on the d/b choice alone, 32 where the passes disagree or one stroke was corrected; strict_count.md) - blocker: not-attempted by a person; each reads by sense and none is a hole. Model readers did the blind shape test on 26 Dec 2026: 50 words pass, 19 do not (blind_sign_check.md). What is open is a person who answers the same crops blind, and for the 19 a palaeographer (blocker set at the integration of PR #777; decision by Daniel Bourdeau, 2 Dec 2026).
 
 ## Escalation
 - [x] siblings: fol. 1-74 and 109-121 of the file photographed and opened; fol. 112v (clear address to Russebruch and Hucking) and fol. 115 (Wilhelm van Flodorp) used.

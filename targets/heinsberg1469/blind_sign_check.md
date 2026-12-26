@@ -1,22 +1,24 @@
 # Blind sign check of the words moved to probable (26 Dec 2026)
 
-The strict count of 1 December moved 69 words from sure to probable (strict_count.md), mostly on the choice between L (d) and I (b). This is the blind shape test named as the open route in NOTES. The photographs are private and no image is in this repository.
+The strict count of 1 December moved 69 words from sure to probable (strict_count.md), mostly on the choice between L (d) and I (b). This is the blind shape test named as the open route in NOTES. The photographs are private and no image is in this repository. The criteria, the answer key with the controls, the readers' answers, the location check and a script that counts them again are in blind_sign_check/.
 
-**Test 1, single signs** (criterion written and hashed before, SHA-256 900afc1cca7f1cdc9091ef74c9461efe4056c6ce2c6fa9c080556c603b1e7d3b). Two model readers (Claude Opus, Claude Sonnet) got one example image per sign class and 130 crops of one sign each, in random order, without text, word images or key: the disputed positions and 56 controls where both passes agree. Both had 56/56 controls, 32/32 on L and I. A moved word passed only if both chose, at every disputed position, the sign the frozen key turns into the letter of the reading: 53 words passed. A separate model agent, neither builder nor reader, checked the location of the 74 target crops on the photographs and found all of them at the right place.
+**Status of the result.** All readers here are models. By the rule of the README the read share moves only when a person answers blind, and no person has answered this sheet. So the read share stays at the strict count, 549 of 633 (`fraction_read` 0.867), and the figures below are given beside it as the count after the model check.
 
-**Test 2, whole words** (added after the results of test 1 and written before this test; it can only remove words). A single-sign crop does not show how many signs a word has. The eight passed words where one blind pass read a different number of signs were shown whole to two new readers, who listed the signs: words W25, W47 and X09 did not match exactly (one reader did not recognise a sign in W25; both saw one more sign than the reading in W47 and X09). They stay probable.
+**Test 1, single signs** (criterion written before the test by our own record, not published before it; blind_sign_check/criterion_1_single_signs.md, SHA-256 900afc1cca7f1cdc9091ef74c9461efe4056c6ce2c6fa9c080556c603b1e7d3b). Two model readers (Claude Opus, Claude Sonnet) got one example image per sign class and 130 crops of one sign each, in random order, without text, word images or key: the disputed positions and 56 controls where both passes agree. Both had 56/56 controls, 32/32 on L and I. A moved word passed only if both chose, at every disputed position, the sign the frozen key turns into the letter of the reading: 53 words passed. A separate model agent, neither builder nor reader, checked the location of the 74 target crops on the photographs and found all of them at the right place.
 
-**Result: 50 words move back to sure** (43 in letter 1, 7 in letter 2).
+**Test 2, whole words** (added after the results of test 1 and written before this test; it can only remove words; blind_sign_check/criterion_2_whole_words.md, SHA-256 6e5af07f49dd224b132d562c9b5769503237ba2b407041fe6a52606efdfcc0a2). A single-sign crop does not show how many signs a word has. The eight passed words where one blind pass read a different number of signs were shown whole to two new readers, who listed the signs: words W25, W47 and X09 did not match exactly (one reader did not recognise a sign in W25; both saw one more sign than the reading in W47 and X09). They stay probable.
 
-| letter | words | sure before | sure now | share |
-|---|---|---|---|---|
-| 1 | 545 | 473 | 516 | 94.7 % |
-| 2 | 88 | 76 | 83 | 94.3 % |
-| both | 633 | 549 | 599 | 94.6 % |
+**Result: 50 of the 69 words pass the model check** (43 in letter 1, 7 in letter 2). The other 19 do not: six have a letter with no sign on the page, ten show another sign than the reading needs in test 1, three were removed by test 2.
 
-Both letters stay under 95 %: `read in part`. These are model readers, not a palaeographer.
+| letter | words | sure, strict count (read share) | after the model check |
+|---|---|---|---|
+| 1 | 545 | 473 (86.8 %) | 516 (94.7 %) |
+| 2 | 88 | 76 (86.4 %) | 83 (94.3 %) |
+| both | 633 | 549 (86.7 %) | 599 (94.6 %) |
 
-## Words moved back to sure
+On either count both letters are under 95 %: `read in part`.
+
+## Words that pass the model check
 
 | id (strict_count.md order: W letter 1, X letter 2) | word | line |
 |---|---|---|
