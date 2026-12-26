@@ -107,7 +107,7 @@ Other letters to or from Marselis and De Larrey of 1749 and 1750 in the same cod
 ## Files
 
 - `transcription.txt`, `clear_copy.txt`: the numbers, and the clear text of the time.
-- `key.tsv`; `key_frozen_before_test.tsv` (the first table); `decode.py` and its output `decryption.txt`.
+- `key.tsv`; `key_frozen_before_test.tsv` (the first table); `decode.py` and its outputs `decryption.txt` (running text) and `decryption_numbers.txt` (number=value). The reading check scores this Dutch low (clean share 0.318): 18th-century forms such as koele, gebrande, representatien are not in the `nl` word list.
 - `reading.md`, `translation.md`; `words.tsv` and `count.py` (`--heldout` for the words of the test); `replay.py`.
 - `verification/`: the protocol, the hashes, the output of the one run, and `score.py`, which repeats it from the files of this folder. In the hash lists `key_train.tsv` is
   `key_frozen_before_test.tsv`, byte for byte. The other names are working files that are not included: `transcription2.txt` (the numbers of `transcription.txt`, without the colon after the line label), `clear1.txt` and
