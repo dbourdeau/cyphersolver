@@ -96,6 +96,14 @@ The full-text search depends on machine-read text and misses phrases that are br
 - the first letter of "those" (sheet 6, line 4) - blocker: illegible; written over another letter. The clear text gives the word
 - the beginning of the clear text, if the War Department kept one - blocker: needs-physical-access; it is not among images 327-339 of the roll. Eckert's papers or the telegraph office's books may have it
 
+## Second copy (issue #4066, 25 Dec 2026)
+
+The first 40 signs of sheet 1 and the first 40 words of image 327 were copied again before this folder was opened. All 40 numbers and 37 of 40 letters agree. The author of the check, after a second look, takes the three other letters as slips of the new copy. These signs are outside the part from which the key was made; as transcribed here they give *your dispatch received yesterday the*. The new copy taken as it stands gives 3 of the 5 words. All 40 clear words agree.
+
+The author also notes marks on lines 1 to 7 of sheet 1 that `transcription.txt` leaves out: dashes before *The carrier* and before *hence*, full stops after *the delay* and after *on his way*. They stand where our reading has a stop or a comma. We have not looked at them.
+
+Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. Sheets 2 to 6, the rest of sheet 1 and the answer of 19 October were not copied again.
+
 ## Transcription doubts
 
 All 38 places where the first two transcriptions differ are in `work/readers.tsv`, with what the image shows. They were settled by shape before the settled text was decoded, and not changed afterwards. The ones that matter:

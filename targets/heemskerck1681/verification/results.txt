@@ -1,0 +1,34 @@
+# measure.py on transcription.txt, copy_A.txt, copy_B.txt ('?' groups and [lost] marks count as without a value)
+== transcription.txt
+cipher groups 545 distinct 192 with a value in the frozen key 482 0.884
+  115 137 / 146 0.938
+  124 160 / 171 0.935
+  125 28 / 33 0.848
+  127 91 / 104 0.875
+  128 66 / 91 0.725
+letter trigrams, per letter: frozen key -2.584; 200 shuffled keys mean -5.701 best -4.723; shuffled >= frozen: 0
+== copy_A.txt
+cipher groups 552 distinct 203 with a value in the frozen key 471 0.853
+  115 130 / 147 0.884
+  124 158 / 172 0.918
+  125 27 / 35 0.771
+  127 90 / 104 0.865
+  128 66 / 94 0.702
+letter trigrams, per letter: frozen key -2.584; 200 shuffled keys mean -5.705 best -4.687; shuffled >= frozen: 0
+== copy_B.txt
+cipher groups 557 distinct 200 with a value in the frozen key 474 0.85
+  127 91 / 104 0.875
+  128 63 / 96 0.656
+  124 158 / 172 0.918
+  125 28 / 35 0.8
+  115 134 / 150 0.893
+letter trigrams, per letter: frozen key -2.526; 200 shuffled keys mean -5.698 best -4.701; shuffled >= frozen: 0
+== blind copies
+identical 532 A 546 B 542 rate 0.9743589743589743
+== words.py
+1681-06-27 groups 146 cipher words 67 sure 57 probable 5 open 5 sure share 85.0%
+1681-07-24 groups 204 cipher words 99 sure 82 probable 2 open 15 sure share 82.8%
+1681-08-07 groups 195 cipher words 97 sure 60 probable 4 open 33 sure share 61.8%
+== collate_fagel.py
+spelled words: identical numbers 101 of 101 in the same order
+code words of the Fagel copy found in the Amsterdam copy 27 of 28 ; missing: ['c969']

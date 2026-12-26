@@ -10,18 +10,19 @@ or whose struck or doubtful group was admitted, by an AI agent looking at the sc
 hole (probable at best), because an AI re-read is not blind: *Juan* (after the first capitán), *ayudante*, *Antonio*
 (José Antonio), *Suárez*, *Agüero*, *capitán* (before Juan Manuel), *Jefe* and *Jacinto*. (en) before *este estado*
 is a word the cipher does not have (`58 82 91 | 61 12 58 61` = *tán este*), supplied for sense: it is neither read nor
-a hole and is not counted (README: the read share counts cipher words only). **112 cipher words, 33 holes, 79 sure
-(0.705).** Before the decision: 113 words (with [en] as a hole), 26 holes, 87 sure.
+a hole and is not counted (README: the read share counts cipher words only). **112 cipher words, 29 holes, 83 sure
+(0.741)**, after the blind second copy of issue #4024 (decision of 26 Dec 2026) made *Jefe*, *Juan* (after the first
+capitán), *Atanasio* and *Ruvalcaba* sure; 33 holes, 79 sure (0.705) before it. Before the decision: 113 words (with [en] as a hole), 26 holes, 87 sure.
 
 ## Reading
 
-[?Jefe] y oficiales ⟨de⟩ fuerza ⟨del⟩ diez i ocho ⟨que⟩ vino a ⟨es⟩ta [?plaza] ⟨para⟩ [?refundirse] [...] ⟨se⟩
+Jefe y oficiales ⟨de⟩ fuerza ⟨del⟩ diez i ocho ⟨que⟩ vino a ⟨es⟩ta [?plaza] ⟨para⟩ [?refundirse] [...] ⟨se⟩
 repartieron ⟨en⟩ cuerpos ⟨que⟩ guarnecen ⟨esto⟩ estado ⟨de la⟩ [?manera] siguiente.
-Batallón [?diez] y [?siete]: [?capitán] [?Juan] [...].
-[?Batallón] [?veintitrés]: capitán Manuel R. Tellez, teniente Agustín [?Flores], sub⟨te⟩niente [?Atanasio] Sa⟨las⟩
+Batallón [?diez] y [?siete]: [?capitán] Juan [...].
+[?Batallón] [?veintitrés]: capitán Manuel R. Tellez, teniente Agustín [?Flores], sub⟨te⟩niente Atanasio Sa⟨las⟩
 y [?Jacinto] Robleda.
 Batallón veinticinco: capitán Antonio Loredo, ⟨segundo⟩ [?ayudante] Mar⟨ti⟩n [?Guzmán], teniente Juan Caro [?García],
-[?subteniente] [...] Lorenzo Pedraza y Jo⟨se⟩ [?Antonio] [?Ruvalcaba], Jo⟨se⟩ [?Suárez] [?Agüero].
+[?subteniente] [...] Lorenzo Pedraza y Jo⟨se⟩ [?Antonio] Ruvalcaba, Jo⟨se⟩ [?Suárez] [?Agüero].
 Comandancia militar: [?capitán] Juan Manuel [?Gutiérrez].
 Sobran⟨te⟩s ⟨que⟩ regresan a ⟨es⟩a capital: comandan⟨te⟩ Ignacio Pérez, capitán Juan Or⟨te⟩ga.
 Como ⟨los⟩ [?oficiales] ⟨que han⟩ pasado a ⟨los⟩ cuerpos indicados ⟨no están⟩ pagados ⟨lo⟩ [?mismo] ⟨que la⟩

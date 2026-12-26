@@ -923,3 +923,29 @@ The signs were not compared with the scans in the review: the Riksarkivet image 
 - R0003636_00047: 5 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003636_00045-00047/NOTES.md`.
 - R0003635_00158: 8 word(s) with an open code or not read as the key gives them - blocker: open-codes; The four words with an open code (com[..]nication, [..]s, al[..]sammans, [..]rån), sk[inn]waror, effend[i], ho[no]m, and befred (for befreda). Words split over two lines are counted once. See `addendum_2026-12-25_R0003635_00158/NOTES.md`.
 - R0003628_00054: 7 word(s) with an open code or not read as the key gives them - blocker: open-codes; Counted on the key alone; a clerk's decipherment of the same text stands on the duplicate copy, image 51. See `addendum_2026-12-25_R0003628_00054/NOTES.md`.
+
+## Added pages of vol. I/9/26, R0003635 (catalogue 2247, F.-Y. Wang / agp1p7, 25 Dec 2026)
+
+Eight further bare spreads of 1741 (no contemporary gloss on the spreads or adjacent leaves), read with `key_1742.tsv` of this folder unchanged (built by D. Bourdeau and lccompany). Filed in two addendum sub-folders without copies of the key or standalone profiles: `addendum_2026-12-25_R0003635_00110-00159/` (4 spreads, 936 groups, 900 mapped, control z = +7.173, 0/5,000 ties) and `addendum_2026-12-25_R0003635_00192-00200/` (4 spreads, 1,500 groups, 1,448 mapped, control z = +7.695, 0/5,000 ties).
+
+Each image has a continuous Swedish reading joined across line ends (`reading.md`) and a strictly aligned English translation (`translation.md`). A word counts as read only when `key_1742.tsv` gives all of it and it is a real Swedish word; every word containing an open code, bracketed letter, or non-Swedish form counts as a hole.
+
+| image | date | groups (mapped) | words read | state | addendum folder |
+|---|---|---|---|---|---|
+| 00110 | 14/25 Feb 1741 | 172 (168) | 48 of 62 (77.4%) | read in part | `addendum_2026-12-25_R0003635_00110-00159/` |
+| 00111 | 14/25 Feb 1741 | 458 (440) | 139 of 170 (81.8%) | read in part | `addendum_2026-12-25_R0003635_00110-00159/` |
+| 00112 | 14/25 Feb 1741 | 252 (238) | 73 of 99 (73.7%) | read in part | `addendum_2026-12-25_R0003635_00110-00159/` |
+| 00159 | 21 Feb / 4 Mar 1741 | 54 (54) | 17 of 19 (89.5%) | read in part | `addendum_2026-12-25_R0003635_00110-00159/` |
+| 00192 | early Mar 1741 | 457 (433) | 134 of 177 (75.7%) | read in part | `addendum_2026-12-25_R0003635_00192-00200/` |
+| 00198 | 3/14 Mar 1741 | 88 (87) | 29 of 35 (82.9%) | read in part | `addendum_2026-12-25_R0003635_00192-00200/` |
+| 00199 | 3/14 Mar 1741 | 384 (372) | 130 of 152 (85.5%) | read in part | `addendum_2026-12-25_R0003635_00192-00200/` |
+| 00200 | 3/14 Mar 1741 | 571 (556) | 193 of 221 (87.3%) | read in part | `addendum_2026-12-25_R0003635_00192-00200/` |
+
+Both addenda reproduce with `0.0%` unmarked via `python3 docs/_replay.py hopken1740/addendum_2026-12-25_R0003635_00110-00159 --check` and `python3 docs/_replay.py hopken1740/addendum_2026-12-25_R0003635_00192-00200 --check`. `outcome.fraction_read` of this target is left unchanged. Full transcription notes and open-code lists are in each addendum's `NOTES.md`.
+
+The signs were not compared with the scans in the review of #3910: the Riksarkivet image server answered 503.
+
+### Remaining gaps on these eight images
+
+- R0003635_00110, 00111, 00112, 00159: 14, 31, 26 and 2 words with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003635_00110-00159/NOTES.md`.
+- R0003635_00192, 00198, 00199, 00200: 43, 6, 22 and 28 words with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003635_00192-00200/NOTES.md`.

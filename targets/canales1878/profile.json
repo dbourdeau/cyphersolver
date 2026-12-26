@@ -247,7 +247,7 @@
    "exists": "in archive",
    "found": "before attempt",
    "used": true,
-   "where": "The ministry's decipherments of 1878 in the same file: of the telegram of 30 Apr 1878 (PDF p. 7 for p. 5-6), which gave the key; of two of the six targets, 14 June (p. 27 for p. 29) and 21 June (p. 45 for p. 46), which we first overlooked and the maintainer pointed out on 23 Dec 2026; and of 7 June (p. 33 for p. 34) and 5 July (p. 48 for p. 49). None of the other four targets; the ministry asked on 22 Jul 1878 for the telegram of 13 July to be resent because it was not understood (p. 41). Repository (main 69c4edb7, 22 Dec 2026): no target, lead, PR or issue on Canales, exp. 9921 (gh search prs/issues; git grep on targets/, research/leads.json, unsolved.htm). Catalogue vetting (21 Dec 2026, entry 11485): no decipherment filed, no DECODE record."
+   "where": "The ministry's decipherments of 1878 in the same file: of the telegram of 30 Apr 1878 (PDF p. 7 for p. 5-6), which gave the key; of two of the six targets, 14 June (p. 27 for p. 29) and 21 June (p. 45 for p. 46), which we first overlooked and the maintainer pointed out on 23 Dec 2026; and of 7 June (p. 33 for p. 34) and 5 July (p. 48 for p. 49). None of the other four targets; the ministry asked on 22 Jul 1878 for the telegram of 13 July to be resent because it was not understood (p. 41). Repository (main 69c4edb7, 22 Dec 2026): no target, lead, PR or issue on Canales, exp. 9921 (gh search prs/issues; git grep on targets/, research/leads.json, unsolved.htm). Catalogue vetting (21 Dec 2026, entry 11485): no decipherment filed, no DECODE record. In print, found on 25 Dec 2026 (issue #4057): FRUS 1878, document 388, inclosure 2, has the telegram S14 shortened and the first sentence of A in English translation."
   },
   "inputs": [
    "images",
@@ -400,6 +400,15 @@
    ],
    "what": "Strict recount by the read bar: 187 of 215 cipher words (A 31/39, S14 27/32, S29 38/39 with the decipherment of p. 27, S42 21/24, S46 26/26 with that of p. 45, H 44/55). Unchanged. Status set to read in part, open avenues (87.0% overall, no counted telegram under 60%, key evidence from four pairs not used to build the key); write-up drafted.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "warrofua, with Claude (issue #4057): two more telegrams in this key with the ministry's decipherment (exp. 9920, 15 July and 2 August 1878; pairs_9920.txt), 37 of 48 cipher words given by key.tsv unchanged; S14 and the first sentence of A found in English in FRUS 1878, document 388, which settles 'convinacion es' in S14 and supports 'a la'. Count unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -445,6 +454,13 @@
     "role": "solution",
     "note": "Transcription, key, pre-registered test and readings made with a Claude agent (Opus 5.5).",
     "date": "2026-12-22"
+   },
+   {
+    "who": "warrofua",
+    "role": "verification",
+    "note": "With Anthropic Claude: two more telegrams in this key with their decipherments, the print of 1878 for two of the six, and a better word division in S14 (issue #4057).",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4057"
    }
   ],
   "gaps": [

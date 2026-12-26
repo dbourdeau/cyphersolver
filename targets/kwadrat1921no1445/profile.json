@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "target": "kwadrat1921no1445",
+ "title": "Second Army relay 1445, RAK and 6 NG, 19 November 1921: Kwadrat, decoded with the table of kwadrat1921 (CAW-WBH, catalogue 6982)",
+ "documents": [
+  {
+   "id": "6982",
+   "read": "not read",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 3, PDF p. 109, ink folio 386",
+   "date": "19 November 1921",
+   "year": 1921,
+   "country": "Soviet Russia",
+   "route": "RAK and 6 NG; relayed by the Polish Second Army",
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 36,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=109",
+    "image_quality": "good",
+    "notes": "Copied by Claude for Tarruck Wheeler (issue #3973). The beginning of the wire is missing. Not compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Kwadrat: in each six-figure group the outside figures are subtracted from the two inner pairs without borrowing; the two resulting pairs give Russian letters or figures.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "sibling_key": "targets/kwadrat1921/key.tsv, unchanged"
+ },
+ "conditions": {
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Repository, issues and pull requests searched by the contributor, 25 Dec 2026."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "None: the contributor states that no person has checked it.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Contributor's agent copied 36 groups from the scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "what": "The table of kwadrat1921 applied unchanged: 61 of 72 pairs have a value; a few words can be recognised, no running text.",
+   "result": "partial",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "Review: the 63 values dealt anew 5,000 times, 2 score as well (z 3.8); the six figures in all 720 orders, the bureau's order scores best and covers 61 pairs against a mean of 46.6.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The published table of targets/kwadrat1921, not tied to this wire before, was applied unchanged.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Transcription and match of the key, with Claude (issue #3973, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3973"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-13",
+    "note": "Table of targets/kwadrat1921."
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1921",
+    "note": "Rule and glosses from which the table was built."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 6982."
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "6982"
+    ],
+    "label": "Second Army relay 1445, 19 November 1921",
+    "language": "ru",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "state": "decoded, not read",
+    "summary": "A fragment of Russian military traffic; only a few words can be recognised, such as those for leaves, village and November.",
+    "note": "61 of 72 pairs have a value; the output does not make sentences."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Eleven pairs with no value (80, 11, 05, 07, 62, 70, 75, 92, 95) and the words around them",
+    "blocker": "workable",
+    "detail": "The bureau's glosses on I.301.8.664/3 p. 140 are not yet in the gloss file of kwadrat1921."
+   },
+   {
+    "item": "The beginning of the wire",
+    "blocker": "needs-physical-access",
+    "detail": "The operator notes that it is missing."
+   }
+  ],
+  "notes": "No image in the repository. The scan is linked."
+ }
+}

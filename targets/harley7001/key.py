@@ -13,4 +13,4 @@ K.update({'G':'g','142':'best'})
 # 30 Sept 2026: 562 keeps the key's 'strong' (above); a rebuilt 'secure' had overwritten it. 660 is blank on the key
 # among the y-words (652 you, 662 you, 664 your, 666 yet), so 'willing' is a conjecture (C below), not a rebuilt value.
 # conjectures from context and code position (alphabetical slot), not in the reconstruction:
-C={'650':'way','160':'conceived','319':'His Majesty','444':'offices','452':'over','718':'[Mr Forster]','539':'should','359':'informed','660':'willing'}
+C={'650':'way','160':'conceive','455':'oncle','673':'Lord Keeper','90':'answer','319':'His Majesty','444':'offices','452':'over','718':'[Mr Forster]','539':'should','359':'informed','660':'willing'}

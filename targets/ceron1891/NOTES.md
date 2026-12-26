@@ -21,6 +21,12 @@ The 13 numbers of this letter were compared with the scan: no difference. The co
 
 None found. The catalogue entry had the same transcription and no reading.
 
+## Second copy (issue #4067, 25 Dec 2026)
+
+A second copy agrees in the 13 numbers and in the code word 1831. It is not fully blind: the copyist had seen the title of issue #3725, which gives the reading. On page 1 of the other telegram the check finds 51, 56, 23, 73 and 33. 63, 64 and 52 follow from the row pattern. 58 (m) was not found on that page and 55 (ñ) comes from the sense, so both rest on the word *campaña*.
+
+Copy and check: Brice Dudout, with Claude agents. Pages 2 and 3 of the other telegram were not read. No person has compared the numbers with the scan.
+
 ## Transcription doubts
 
 - none: the numbers are clear on the scan and the same in two transcriptions (catalogue 11451 and issue #3725); checked: image, decode.

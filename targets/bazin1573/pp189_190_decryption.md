@@ -1,7 +1,7 @@
 # Mechanical Decryption: Jean Bazin to Catherine de' Medici (`pp. 189–190`, 15 September 1573)
 
 Unedited symbol-by-symbol mechanical substitution of the transcription against `key_bazin1573.tsv`.
-Null slashes (`G01`, `G02`) appear as `·`, clear-script cover/null words stand in `<...>`,
+Null slashes (`G01`) appear as `·`, clear-script cover/null words stand in `<...>`,
 blotted/unreadable signs stand as `?`, and clear French spans stand in `⟨...⟩`.
 
 - `p189.01` ⟨15. Sept. 1573 .⟩
@@ -19,19 +19,19 @@ blotted/unreadable signs stand as `?`, and clear French spans stand in `⟨...�
 - `p189.13` ⟨empescher que les Esprits remuants n'entreprennent rien. Jespere Madame⟩
 - `p189.14` ⟨que par la lre que J'escripts au Roy de Polone, vre mate verra l'estat de deca entierement⟩
 - `p189.15` ⟨repnte, et ny puis adjouster aucune chose, sinon que Jay recongneu Ici que si⟩ l e m a r i a
-- `p189.16` g e d e l e · i n f a n t e · n e s e p a r f a y t · o g u e · l e s s · i g n e u r s d d c e · a y o n t · p e u d e u o l · u n
+- `p189.16` g e d e l e · i n f a n t e · n e s e p a r f a y t c o g u e · l e s s · i g n e u r s d d c e · a y o n t · p e u d e u o l · u n
 - `p189.17` t e ⟨Ils desireroient grandement que celuy⟩ d e l a f l l e · d u d u c d e · s a x e · s e p a r f a s t ⟨,⟩
 - `p189.18` e t n u e n a p o i n t · q u y l e u r c d n t p l u s a g r e ⟨, dont Jay pense debvoir tenir⟩
 - `p189.19` ⟨vre mate advertie Madame pour l'avoir veu quelquefois disposee en ce⟩
-- `p189.20` ⟨mesme propos. Et s'il ne⟩ s e f t r i e n d e c · l a e n f r a n c e · p o u r l e · r · e g a r d · d e l a
+- `p189.20` ⟨mesme propos. Et s'il ne⟩ s e f t r i e n d e c c l a e n f r a n c e · p o u r l e · r · e g a r d · d e l a
 - `p189.21` n u i t <quintus> <subsistet> <melius> a y a n t · r e c o n g n e u l a u o l o n t e d u <fortitudo>
 - `p189.22` <donec> <tutum> <sit> <perfectum> i l s s e r o n t · e n m a i n · s o u u e r a y n e · p o u r d i s p o s e r ·
-- `p189.23` d e l a d i · t e <Quod> <nihil> <melius> ? e t d e s o n b i e n a u p r o f f i t d u r o y ⟨, et⟩
+- `p189.23` d e l a d i c t e <Quod> <nihil> <melius> ? e t d e s o n b i e n a u p r o f f i t d u r o y ⟨, et⟩
 - `p189.24` ⟨supplie treshumblement vre mate Madame de ramentevoir par voz⟩
 - `p189.25` ⟨despesches le Roy de Polone qu'il⟩ s o b l i g e · l e m o i n s q u y l p o u r r a · e t t i e n n
 - `p189.26` e e n l o n g u e u r · l e n t r e t e n e m e n t · d e s a m b a s s a d e u r s d e <Nouus> <sit> · p o u r r e m e t t r e l e
 - `p189.27` t o u t a u x e s t a t s <Quintus> a u q u e l s i l · t r o u u e r a p r o m p t s a l u y c o m p l a i
-- `p189.28` r e ⟨. Jay adverty⟩ <donec> <sit> <fortitudo> · o g u e <cur> <totum> <sit> <perfectum> a r o m p u
+- `p189.28` r e ⟨. Jay adverty⟩ <donec> <sit> <fortitudo> c o g u e <cur> <totum> <sit> <perfectum> a r o m p u
 - `p189.29` l e s p o s t e s d e u i e n n e · a c r a c o u i e ⟨Je croy Madame que s'il plaisoit a⟩
 - `p189.30` ⟨voz mates luy en escripre⟩ · i l s r e m y s e s ⟨qui seroit un grand moyen pour⟩
 - `p189.31` a d u a n c e r l e s d e p e s c h e s ⟨. Il me semble aussi Madame avoir observe⟩

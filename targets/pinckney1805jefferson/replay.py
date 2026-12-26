@@ -16,7 +16,9 @@ def read(name):
 
 def key(placed=False):
     rows = csv.DictReader(read("key.tsv").splitlines(), delimiter="\t")
-    return {r["cipher"]: r["plain"] for r in rows if placed or not r["note"].startswith("placed")}
+    table = {r["cipher"]: r["plain"] for r in rows if placed or not r["note"].startswith("placed")}
+    table["+s"] = "s"  # the triangle after a number marks the plural
+    return table
 
 def groups():
     out = []
@@ -29,7 +31,7 @@ def groups():
 LABELS = list(dict.fromkeys(l for l, _, _ in groups()))
 
 def signs(k, g):
-    return re.findall(r"\d+", g)
+    return re.findall(r"\d+|\+s", g)
 
 def mechanical():
     table = key()

@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "rudenschold1792 H1: key_v1 (309 codes rebuilt strictly from contemporary glossed/draft training letters T1-T4) on held-out bare 4-page cipher letter N:o 97 (21 Dec 1792, Kansallisarkisto 1430075620 pp. 347-349, 2-pass blind transcription)",
+ "measured_at": "2026-12-25T15:51:20Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "ecdf944ff01e00936ce28a672d6de4ae20a51da712902e5d7d94e9e61b796d0d",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "342bca0fc320722b740835fa0f3a9c78a80ae6d6cce4a7e19aa98ef8a3a5302f",
+  "key_v1.tsv": "e4a1520c5a3b4dae97dfb0da70331647ff076a071717749784aa627fad138694",
+  "holdout_v1.txt": "96424994a8576ca3e89a190a0607c2bd7f096fca0449b0119cd40406d4b7adc4",
+  "lexicon_fr_v1.txt": "9c4d0fee29fadfad59f567236a818f08b32108f3d7af0ee30ccc87847d65316c",
+  "../transcription/holdout_passA.txt": "1b4fc5c1448f8d1d2506adb6c36a7dfd1a636aa4707cbbe4a71487e233390bab",
+  "../transcription/holdout_passB.txt": "64da9e271ef8aeb059097eb9bb3c5d9f1dbd95490b6a4b617d708970fd4f494b",
+  "../transcription/holdout_consensus.txt": "7c2782304a272f7a3c7b1b7456d35d9f9fe75e6d06eb7ad8b8c2d18e7a06d6bc"
+ },
+ "git": {
+  "manifest_commit": "4afacff0fecb4f8985e3ba6bc4dbdd9e76854258",
+  "manifest_commit_on_remote": [
+   "fork/rudenschold1792"
+  ],
+  "issue_comment": "https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-8070353919",
+  "rfc3161": null,
+  "head_at_measure": "4afacff0fecb4f8985e3ba6bc4dbdd9e76854258"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 928,
+ "coverage": 0.9127,
+ "score": 0.4011,
+ "controls": {
+  "n": 200,
+  "seed": 17921221,
+  "best": 0.0969,
+  "p95": 0.0791,
+  "mean": 0.0541,
+  "sd": 0.0145,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 23.86,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.25,
+  "bar": 0.45
+ },
+ "verdict": "NOT VALIDATED"
+}

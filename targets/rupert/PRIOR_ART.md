@@ -35,7 +35,7 @@ The existing partial contemporary gloss on f. 107 concerns another document.
   Searches included 8841, 18981, 312r, 72438, R8655, Rupert, Digby, Evesham, Easam, Lewis Dives and the decoded phrases.
   Catalogue 8841 remains open. No matching Charles entry was located. The October key trials in this folder
   and the Nalson sweep used the table on different letters. The Lasry SP106-5 reading in
-  [rupert1645](../rupert1645/NOTES.md) is a different system. The Rupert sweep reports no corresponding
+  [rupert1645](../rupert1645/NOTES.md) is in this same key (MS. Carte 194; corrected 26 Dec 2026, issue #4025). The Rupert sweep reports no corresponding
   DECODE letter or Lasry key match for 8841.
 - GitHub public search across open and closed issues and pull requests, including comments,
   `repo:dbourdeau/cyphersolver updated:>=2026-11-30`, with 8841, Rupert, Digby, 18981, 72438, R8655,

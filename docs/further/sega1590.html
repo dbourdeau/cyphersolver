@@ -10,10 +10,10 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/further/sega1590.html">
 <meta property="og:title" content="Filippo Sega to Rome, Paris, 26 November 1590 and 16 January 1591 — read it further">
-<meta property="og:description" content="A cipher read in part (91.9%), with its open gaps and instructions for an AI agent to take it further.">
+<meta property="og:description" content="A cipher read in part (96.3%), with its open gaps and instructions for an AI agent to take it further.">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="A cipher read in part (91.9%), with its open gaps and instructions for an AI agent to take it further.">
+<meta name="description" content="A cipher read in part (96.3%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Filippo Sega, Paris 1590–91","item":"https://cyphersolver.com/further/sega1590.html"}]}</script>
 <link rel="stylesheet" href="style.css?v=135e542b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -52,15 +52,15 @@
 </div>
 
 <section class="hero">
-  <p class="kicker"><a href="further.html">Read further</a> · read 91.9% · known key applied &middot; partial</p>
+  <p class="kicker"><a href="further.html">Read further</a> · read 96.3% · known key applied &middot; partial</p>
   <h1>Filippo Sega to Rome, Paris, 26 November 1590 and 16 January 1591</h1>
-  <p class="sub">Two letters of the nuncio Filippo Sega, Bishop of Piacenza, from Paris in the months after the siege was lifted (AAV, Segreteria di Stato, Francia 32 ff. 17r-v and 71r-v). Brice Dudout applied Meister&rsquo;s key no. 65, which George Lasry had identified for Sega&rsquo;s letter of 9 January 1591, unchanged, tested it on a letter whose contemporary decipherment survives, and read 134 of the 136 cipher words.</p>
+  <p class="sub">Two letters of the nuncio Filippo Sega, Bishop of Piacenza, from Paris in the months after the siege was lifted (AAV, Segreteria di Stato, Francia 32 ff. 17r-v and 71r-v). Brice Dudout applied Meister&rsquo;s key no. 65, which George Lasry had identified for Sega&rsquo;s letter of 9 January 1591, unchanged, tested it on a letter whose contemporary decipherment survives, and read 131 of the 136 cipher words.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1590&ndash;1591</dd>
-    <dt>Read now</dt><dd>91.9% of the cipher tokens give sense</dd>
+    <dt>Read now</dt><dd>96.3% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="sega1590.html">sega1590.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sega1590" rel="noopener">targets/sega1590</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap">no gaps listed</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap">hard to read on the scan ×3</span><span class="gap">no key known ×2</span></dd>
   </dl>
 </section>
 
@@ -79,11 +79,22 @@ THE READING
   Write-up:   https://cyphersolver.com/sega1590.html (read it first: how the text was read, the key, the reading)
   Date:       1590–1591
   Outcome:    known key applied · partial
-  Read now:   91.9% of the deciphered cipher tokens give sense (pieces below may be untouched)
+  Read now:   96.3% of the deciphered cipher tokens give sense (pieces below may be untouched)
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/sega1590 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
-  None listed: read the notes and the write-up for what is open.
+  1. [illegible: needs a new source] {qulche} (26 Nov 1590, L02) - blocker: illegible; the writer left out the a, the digits are certain
+  2. [no-key-material: needs a new source] (26 Nov 1590, L13-L14) - blocker: no-key-material; digits certain, sense not established, so the closing clause is only translated word for word
+  3. [illegible: needs a new source] (26 Nov 1590, f. 17v) - blocker: illegible; 22, then a sign taken as a dotted 9 (null); f. 17v was not part of the re-reading of 24 Dec or of the sheet
+  4. [no-key-material: needs a new source] {questa} (16 Jan 1591, B4) - blocker: no-key-material; Meister prints the triangle as "questi", the text wants "questa"
+  5. [illegible: needs a new source] {così} (16 Jan 1591, B4) - blocker: illegible; one digit too many before the null 9, copied by both blind readers too
+
+ALREADY TRIED (from NOTES.md, "## Escalation")
+  [x] siblings: Sega's other letters in Francia 32 with key 65 (21 December 1590, 9 January 1591 and the duplicate of early January 1591, `sega1591b`) were worked on; the letter of 2 July 1591 is in another system
+  [x] clear-pages: the letter of 21 December 1590 has its contemporary decipherment, used for the test. A note on f. 71r shows that the letter of 16 January was deciphered too; that sheet is not among the DECODE images
+  [x] known-keys: Meister's key no. 65, applied unchanged
+  [x] print: no edition of Sega's despatches of 1590-1591 found
+  [x] retry: blind copies on 24 December and review sheet 229 on 25 December 2026
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -123,8 +134,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li>None listed in the notes.</li></ul>
-
+<ul class="gaplist"><li><span class="gap">hard to read on the scan</span> {qulche} (26 Nov 1590, L02) - blocker: illegible; the writer left out the a, the digits are certain</li><li><span class="gap">no key known</span> (26 Nov 1590, L13-L14) - blocker: no-key-material; digits certain, sense not established, so the closing clause is only translated word for word</li><li><span class="gap">hard to read on the scan</span> (26 Nov 1590, f. 17v) - blocker: illegible; 22, then a sign taken as a dotted 9 (null); f. 17v was not part of the re-reading of 24 Dec or of the sheet</li><li><span class="gap">no key known</span> {questa} (16 Jan 1591, B4) - blocker: no-key-material; Meister prints the triangle as "questi", the text wants "questa"</li><li><span class="gap">hard to read on the scan</span> {così} (16 Jan 1591, B4) - blocker: illegible; one digit too many before the null 9, copied by both blind readers too</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> Sega's other letters in Francia 32 with key 65 (21 December 1590, 9 January 1591 and the duplicate of early January 1591, `sega1591b`) were worked on; the letter of 2 July 1591 is in another system</li><li>&#9745; <b>clear-pages</b> the letter of 21 December 1590 has its contemporary decipherment, used for the test. A note on f. 71r shows that the letter of 16 January was deciphered too; that sheet is not among the DECODE images</li><li>&#9745; <b>known-keys</b> Meister's key no. 65, applied unchanged</li><li>&#9745; <b>print</b> no edition of Sega's despatches of 1590-1591 found</li><li>&#9745; <b>retry</b> blind copies on 24 December and review sheet 229 on 25 December 2026</li></ul>
 
 
 <h2>Send a result</h2>

@@ -140,6 +140,7 @@
   }
  ],
  "outcome": {
+  "provenance": "contributed",
   "method": "read with known key",
   "method_basis": "The key in Cremona, ms. Albertoni 97, f. 150v (DECODE R10067), headed for Giovanni Bianco and dated 31 Aug 1465, was applied as transcribed from the DECODE image; the letter carries no decipherment.",
   "contribution": [
@@ -193,6 +194,13 @@
     "who": "kubafracek",
     "role": "key corrected",
     "note": "ff. 131-135 negative check, full-resolution Gallica f. 348r-v visual checks, verification/v4/key_v4.tsv (lex_cov 0.2772 -> 0.3198, _check_reading 0.607 -> 0.724), reading_f348_v4.txt, f348_en_v4.md and WORKLOG.md with Gemini Helium High (orchestrated by Gemini Neon), 21 Dec 2026"
+   },
+   {
+    "who": "caniatti",
+    "role": "pointer",
+    "date": "2026-12-25",
+    "note": "Found the cipher passages written out in clear on f. 322r of the same volume.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4046"
    }
   ],
   "texts": [

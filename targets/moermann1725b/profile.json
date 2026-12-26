@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "target": "moermann1725b",
+ "title": "Bavarian drafts from Vienna, June-November 1725 (BayHStA Gesandtschaft Wien 154): the key of moermann1725 tested and extended; after the peace with Spain, read in part",
+ "documents": [
+  {
+   "id": "wien154-16jun1725",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 154, images 023-025",
+   "date": "16 Jun 1725",
+   "year": 1725,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Max Emanuel, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 220,
+    "distinct": 102,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien154-16jun1725.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien154-1aug1725",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 154, images 034 right-046 left",
+   "date": "1 Aug 1725",
+   "year": 1725,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Max Emanuel, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 479,
+    "distinct": 139,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien154-1aug1725.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien154-aug1725-malknecht",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 154, images 059 right-062",
+   "date": "after 28 Aug 1725",
+   "year": 1725,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Baron Malknecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 383,
+    "distinct": 124,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien154-aug1725-malknecht.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien154-3nov1725",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 154, images 149 right-155 left",
+   "date": "3 Nov 1725",
+   "year": 1725,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Max Emanuel, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 308,
+    "distinct": 102,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien154-3nov1725.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "The code of mirandola1723, moermann1720b and moermann1725: a syllabary in alphabetical order, numbers of one to four figures for letters, syllables, word parts, common words and names. The same numbers serve for German and for French.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 230,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 336,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": 16
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "moermann1725 (used), moermann1720b, mirandola1723, moermann1720 and moermann1723 (same code)",
+  "notes": "entries counts key.tsv: 300 values of moermann1725, 36 new. A lying knot in the numbers is an 8. distinct_symbols counts the four drafts."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Words written above the numbers in two other letters of the same volume (images 048-050 and 129-131); none seen on the four drafts. For the update after the tests: words written above the numbers in Wien 156 (torring1726). In print, Rosenlehner (1906) used originals received in Munich for the talks of 1725-26; whether these texts are quoted was not checked.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/tools/lire.py",
+   "verification/tools/mesurer.py",
+   "verification/tools/mesure3.py",
+   "verification/tools/batir.py",
+   "verification/tools/relire156.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Eight copies by blind agents, two of every page, at full size: 1405 numbers agree of 1413 and 1414 on the drafts (dates and sheet numbers included), 1086 of 1086 and 1090 on the letters with words above the numbers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Key of moermann1725, frozen, on German pages without decipherment (images 149 right, 150, 153-155): score -2.711 on 123 pairs of neighbours, best of 200 shuffled keys -3.023.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "The same key on the French draft (images 059 right, 060) with a French language model: score -2.692 on 74 pairs, best of 200 shuffled keys -3.184. With a German model it fails (-3.083 against -2.944): the plain text is French, in the same code.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "The same key against the words written above the numbers: 554 of 580 in a German rescript of October 1725 (best shuffled key 0.093), 400 of 403 in a French letter of 7 August 1725 (0.042); bar 0.80.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Four whole drafts, first reading: 835 cipher words, 704 sure, 100 probable, 6 supplied, 25 open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "After the tests: values guessed from the context found written above the numbers in Wien 156 (torring1726): 180, 188, 413, 456, 523, 672, 673, 880, 1152. 785 {ministerio} from a blurred word, kept as probable. Now 763 sure, 42 probable, 6 supplied, 24 open. Frozen key and scores unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, two web searches: archive finding aids only. DECODE, Cryptiana and printed works not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "fraction_read": 0.913,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 763/835; probable, supplied and open words are holes.",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "300 of 336 values from moermann1725 and its sources; 22 new from words written above the numbers here; 6 guessed from the context, then found written above the numbers in Wien 156 (torring1726); 8 still from the context, two of them (485, 785) with a blurred word above in Wien 156.",
+  "first_break": false,
+  "key_evidence": "The frozen key agrees with 554 of 580 and 400 of 403 words and syllables written above the numbers (best shuffled keys 0.093 and 0.042). It scores -2.711 on 123 pairs of numbers without decipherment in German (best of 200 shuffled keys -3.023) and -2.692 on 74 pairs in French (-3.184). The values from context have no such evidence.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "codes_open": {
+   "open": 16,
+   "total": 352,
+   "tokens_open": 24
+  },
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "volume found and brought in; copies, tests and reading by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1725-1726",
+    "note": "words above the numbers in the letters of August and October 1725 and in the letters of Wien 156"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "values still given from the context (Befelch, Churfürst, durchleichtig, französisch, General, gnedigst, freind ...)",
+    "blocker": "workable",
+    "detail": "letters with words above the numbers may confirm them"
+   },
+   {
+    "item": "785 and 857: a blurred word and two readings that conflict",
+    "blocker": "workable",
+    "detail": "larger images of Wien 156 and other letters with words above the numbers may settle them"
+   },
+   {
+    "item": "381, 386, 405, 462, 563, 608, 653, 678, 680, 772, 787, 827, 828, 1065, and 4 and 9",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "rest of Wien 154 (images 001-022, 026-033, 155 right-156, 157-193)",
+    "blocker": "workable",
+    "detail": "not transcribed; the key should apply"
+   },
+   {
+    "item": "dispatches as received in Munich",
+    "blocker": "needs-physical-access",
+    "detail": "not online; may carry a decipherment"
+   },
+   {
+    "item": "printed studies not seen (Rosenlehner 1906, Braubach, Hüttl)",
+    "blocker": "workable",
+    "detail": "Rosenlehner used originals received in Munich and may give parts of these texts"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wien154-16jun1725",
+    "label": "Mörmann to Max Emanuel, postscript, 16 June 1725",
+    "transcription": "transcription/wien154-16jun1725.txt",
+    "decryption": "decryption/wien154-16jun1725.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien154-16jun1725.md",
+    "reading_review": {"grade": "A", "by": "PR review of #3970 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: Saint-Saphorin on the succession, the renunciation and Don Carlos; one word open (462)."},
+    "translation": "reading/wien154-16jun1725_en.md",
+    "summary": "The English minister Saint-Saphorin on the succession of the Emperor, on the renunciation of the archduchesses and on whether the Electoral Prince would accept Don Carlos as King of the Roman Empire. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 130,
+    "holes": 8,
+    "read_share": 0.938,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien154-1aug1725",
+    "label": "Mörmann to Max Emanuel, postscript, 1 August 1725",
+    "transcription": "transcription/wien154-1aug1725.txt",
+    "decryption": "decryption/wien154-1aug1725.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien154-1aug1725.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3970 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Long connected report on the peace with Spain; 17 open words leave gaps in several sentences."},
+    "translation": "reading/wien154-1aug1725_en.md",
+    "summary": "The English minister on the peace with Spain: Don Carlos and the eldest archduchess, the Spanish ambassador and Sinzendorff, secret articles, two million thalers, Gibraltar and Mahon. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 332,
+    "holes": 28,
+    "read_share": 0.915,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien154-aug1725-malknecht",
+    "label": "Mörmann to Baron Malknecht, in French, after 28 August 1725",
+    "transcription": "transcription/wien154-aug1725-malknecht.txt",
+    "decryption": "decryption/wien154-aug1725-malknecht.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/wien154-aug1725-malknecht.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3970 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected French with German code words standing in it; six open words, 9 and 4 not explained."},
+    "translation": "reading/wien154-aug1725-malknecht_en.md",
+    "summary": "What if the Emperor dies: whether Austria is a fief for women, a dismembering of the Austrian lands, the four votes of Bavaria and the Palatinate for a King of the Romans, Prussia as the pivot of the Empire. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 207,
+    "holes": 24,
+    "read_share": 0.884,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien154-3nov1725",
+    "label": "Mörmann to Max Emanuel, 3 November 1725",
+    "transcription": "transcription/wien154-3nov1725.txt",
+    "decryption": "decryption/wien154-3nov1725.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien154-3nov1725.md",
+    "reading_review": {"grade": "A", "by": "PR review of #3970 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: the envoy of the Palatinate and the accession to the peace; no open word."},
+    "translation": "reading/wien154-3nov1725_en.md",
+    "summary": "Has the Elector Palatine agreed to join the peace with Spain? Talks with his envoy in Vienna, letters of Baron Kageneck and of the Emperor to Saxony. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 166,
+    "holes": 12,
+    "read_share": 0.927,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

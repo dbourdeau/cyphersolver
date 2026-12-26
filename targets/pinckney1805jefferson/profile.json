@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "pinckney4jun1805",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Library of Congress, Jefferson Papers; Papers of Thomas Jefferson, vol. 46, pp. 520-523 (pages as cited in issue #3776)",
    "date": "4 June 1805",
    "year": 1805,
@@ -35,8 +35,8 @@
   },
   {
    "id": "erving29oct1807",
-   "read": "not read",
-   "shelfmark": "National Archives, RG 59, Diplomatic Despatches, Spain (as printed by Founders Online)",
+   "read": "read",
+   "shelfmark": "National Archives, RG 59, Despatches from US Ministers to Spain, microfilm M31 roll 12 (catalog 188605361), frames 0389 right and 0390 left",
    "date": "29 October 1807",
    "year": 1807,
    "country": "Spain",
@@ -56,9 +56,9 @@
     "measured": true
    },
    "transcription": {
-    "by": "published",
-    "source": "https://founders.archives.gov/documents/Madison/99-01-02-2274",
-    "notes": "Printed numbers from Founders Online (early access), taken over by warrofua (issue #3776); compared in the review with a Wayback Machine copy: no difference."
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/188605361",
+    "notes": "Numbers of Founders Online (Madison/99-01-02-2274), corrected at two places from the film by warrofua (issue #4053): 268 for 265, 1685 for 1635. All 30 numbers read again on the film in the review: no difference."
    }
   }
  ],
@@ -126,6 +126,24 @@
    ],
    "what": "Review: numbers compared with copies of the edition, values looked up again.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, read Erving's letter on the film, corrected two numbers of the print, and took nine values from pages of M31 rolls 7, 8 and 12 where words of the time stand over the numbers (issue #4053).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review of issue #4053: the 30 numbers and the nine values looked at on eight frames of the film; all as stated.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -137,11 +155,11 @@
    "verdict": "not applicable",
    "notes": "Short text; see NOTES.md, Checks"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "The key table was rebuilt earlier in this project's targets from Erving's letters of 1807.",
-  "key_evidence": "to, take, Florida, and, the, formerly, Lisbon come from known values and fit the clear text.",
+  "key_evidence": "Nine values come from words written over the numbers at the time on other pages of the same films, not used for this reading before: fe, ci, ng, person, ne, c, fri, river, bra. The Duke of Frias stands in clear in the next sentence.",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -152,7 +170,7 @@
     "who": "warrofua",
     "role": "new cipher with solution",
     "date": "2026-12-25",
-    "note": "warrofua, with Anthropic Claude: both letters found and decoded, four values placed (issue #3776).",
+    "note": "warrofua, with Anthropic Claude: both letters found and decoded (issue #3776); the film read, two numbers of the print corrected and nine values added (issue #4053).",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3776"
    },
    {
@@ -174,20 +192,15 @@
    "key extended or corrected"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.593,
+  "fraction_read": 0.88,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "16 of 27 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "fraction_read_source": "22 of 25 cipher words given whole by the attested values of key.tsv; words with a placed sign are holes.",
   "gaps": [
    {
-    "item": "141, 1507, 290 and 807: placed values",
+    "item": "290, 457 and 807: placed values",
     "blocker": "open-codes",
-    "detail": "Other letters in this code would decide."
-   },
-   {
-    "item": "Open numbers 831, 265, 869, 457, 891, 1107",
-    "blocker": "open-codes",
-    "detail": "Not in the key table."
+    "detail": "No page with words over these numbers was found."
    }
   ],
   "texts": [
@@ -199,19 +212,20 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 8,
-    "holes": 3,
-    "read_share": 0.625,
-    "summary": "Pinckney and Monroe advise Jefferson to take Florida and the land to the Rio Bravo at once.",
-    "note": "3 holes in 8 cipher words: 141, 1507 and 290 are placed.",
+    "holes": 1,
+    "read_share": 0.875,
+    "summary": "Pinckney and Monroe advise Jefferson to take Florida and the River Bravo at once.",
+    "note": "Read under the floor for short texts: 1 hole in 8 cipher words, 290 is placed.",
     "reading_review": {
-     "grade": "B",
-     "by": "PR review of #3776 (AI agent, for the maintainers); not a person",
+     "grade": "A",
+     "by": "PR review of #4053 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-25",
-     "note": "A whole sentence that agrees with the advice of 25 May 1805 as the editors' note gives it; river, bra- and -media- are placed."
-    }
+     "date": "2026-12-26",
+     "note": "A whole sentence that agrees with the advice of 25 May 1805 as the editors give it; only -media- is placed."
+    },
+    "floor_used": true
    },
    {
     "doc": "erving29oct1807",
@@ -221,12 +235,20 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "en",
-    "state": "decoded, not read",
-    "cipher_words": 19,
-    "holes": 8,
-    "read_share": 0.579,
-    "summary": "Augereau, formerly at Lisbon, is to have a command; Erving's source is close to the Duke of Frias.",
-    "note": "8 holes in 19 cipher words: five open words, three with a sign that does not fit or is placed."
+    "state": "read",
+    "cipher_words": 17,
+    "holes": 2,
+    "read_share": 0.882,
+    "summary": "Augereau, formerly fencing master at Lisbon, is meant for the command in Portugal; Erving's news comes from persons close to the Duke of Frias.",
+    "note": "Read under the floor for short texts: 2 holes in 17 cipher words, 457 and 807 are placed.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4053 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Both clauses fit the clear text on either side; the Duke of Frias stands in clear in the next sentence. \"master\" rests on the sense."
+    }
    }
   ]
  }

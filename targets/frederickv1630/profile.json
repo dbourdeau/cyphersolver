@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "frederickv1630",
+ "title": "Frederick V of the Palatinate to Johann Joachim von Rusdorf, The Hague, 18/28 October 1630 (Heidelberg, Urk. Lehmann 593)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read",
+   "shelfmark": "Heidelberg University Library, Urk. Lehmann 593",
+   "date": "18/28 October 1630",
+   "year": 1630,
+   "country": "Dutch Republic",
+   "route": "Frederick V of the Palatinate -> Johann Joachim von Rusdorf, his envoy at Regensburg",
+   "places": {
+    "from": "The Hague",
+    "to": "Regensburg"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 34,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://doi.org/10.11588/diglit.9570",
+    "image_quality": "good",
+    "notes": "One reader (a model). The first two runs agree with our own transcription of 2 November 2026."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 22-100 for letters in a regular table repeated three times, low and high numbers as nulls, four-figure numbers for words.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found in this repository or by the contributor.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Vincent Johansson directed the work. No person has checked the signs or the reading.",
+  "tools": [
+   "Python replay script"
+  ],
+  "models": [
+   "Google Gemini (via Google Antigravity), run by Vincent Johansson"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key taken from deciphered letters of 1627-1630 in Munich (BSB Clm 10375 and Clm 10373).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "4931 and 4879 taken as van and der from the name Veecken.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: 25 glossed words (183 numbers) and the three runs repeated; Henricus, Ecken[berg] and Capucinus seen on the scan of Clm 10375, image 522.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key comes from other letters of the same chancery, deciphered at the time between the lines.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.714,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "5 of 7 cipher words from the key; van and der are conjectures. Short text: the floor of two holes applies.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "Not run: 34 numbers."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 858."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Key, verso, reading, with Google Gemini; MIT.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3944"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "4931 and 4879 (van der)",
+    "blocker": "no-key-material",
+    "detail": "no gloss in the two Munich volumes"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "The three cipher runs",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.714,
+    "cipher_words": 7,
+    "holes": 2,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "Frederick V thanks the Capuchin Alexander d'Ales for his offers and a small portrait, and refuses to have his children brought up in another religion.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3944 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The cipher hides names in a French letter that is otherwise in clear. The names fit the sentences; van der is a conjecture."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository."
+ }
+}

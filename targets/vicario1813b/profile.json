@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "target": "vicario1813b",
+ "title": "Verses and a letter in the second sign alphabet of the Leona Vicario papers, read in part",
+ "documents": [
+  {
+   "id": "verses",
+   "read": "read in part",
+   "shelfmark": "Facsimile in Genaro García, Leona Vicario, heroína insurgente (Mexico, 1910), p. 110; original not located",
+   "date": "undated",
+   "year": 1813,
+   "country": "Mexico",
+   "route": "unknown",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 101,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "texts/verses_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.tese.edu.mx/documentos2004/13446_WBJWJBV.pdf",
+    "image_quality": "poor",
+    "notes": "Two AI readers, both kept; the counts here are of the first. Printed facsimile, coarse. The year is that of the trial. Line 9 has no sign record."
+   }
+  },
+  {
+   "id": "letter",
+   "read": "not read",
+   "shelfmark": "Facsimile in Genaro García, Leona Vicario, heroína insurgente (Mexico, 1910), p. 110; original not located",
+   "date": "undated",
+   "year": 1813,
+   "country": "Mexico",
+   "route": "unknown",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 84,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "texts/letter_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.tese.edu.mx/documentos2004/13446_WBJWJBV.pdf",
+    "image_quality": "poor",
+    "notes": "Two AI readers, both kept; the counts here are of the first. Printed facsimile, coarse. The year is that of the trial."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for each letter, in the order of the unlettered second alphabet on p. 110; f and q share a sign, two signs for n.",
+  "symbol_kind": "symbols",
+  "word_division": "none",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "García 1910 prints no reading. Not searched: DECODE.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Sabo directed the work. No person has checked the signs.",
+  "tools": [],
+  "models": [
+   "Claude agents, run by Andrew Sabo"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "By Andrew Sabo with Claude agents: the letters a to z laid on the unlettered second alphabet at the top right of p. 110; read by two AI readers, the second blind to the first (with hermano as a crib).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: the script gives the stated counts; words counted strictly on the first copy, 16 of 23 in the verses and 11 of 19 in the letter.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Letters laid on the order of an unlettered row of signs on the plate; no plaintext or outside key.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.643,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "27 of 42 words as the signs give them: verses 16 of 23, letter 11 of 19. The unread ninth line of the verses is not in the count.",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "too short",
+   "notes": "No statistical control was run."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "new cipher with solution",
+    "note": "Issue #3917: transcriptions, key, readings and script, made with Claude; text CC BY 4.0, script MIT.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3917"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "verses: que, cumbres (twice), caces, porque, en, las; line 9",
+    "blocker": "needs-physical-access",
+    "detail": "signs that do not fit, blots and one line without a sign record, on a coarse printed plate; the originals are not located"
+   },
+   {
+    "item": "letter: estimado, celebrare, te, alles, novedad, Dios, el, de",
+    "blocker": "needs-physical-access",
+    "detail": "signs that do not fit on the same plate"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "verses",
+    "label": "Verses on a hunter, García 1910, p. 110",
+    "transcription": "texts/verses_transcription.txt",
+    "decryption": "texts/verses_decryption.txt",
+    "reading": "texts/verses_reading.md",
+    "translation": "texts/verses_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.696,
+    "cipher_words": 23,
+    "holes": 7,
+    "floor_used": false,
+    "summary": "Hunter, do not {hunt} on the peaks, hunt on the slopes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3917 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The first six lines make a coherent Spanish verse. Lines 7 and 8 rest on signs that do not fit, and line 9 is not read. The signs were not all copied again."
+    }
+   },
+   {
+    "doc": "letter",
+    "label": "Letter to a brother, García 1910, p. 110",
+    "transcription": "texts/letter_transcription.txt",
+    "decryption": "texts/letter_decryption.txt",
+    "reading": "texts/letter_reading.md",
+    "translation": "texts/letter_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.579,
+    "cipher_words": 19,
+    "holes": 8,
+    "floor_used": false,
+    "summary": "A woman greets a brother, says she is well and wishes to see him."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scan is linked."
+ }
+}
