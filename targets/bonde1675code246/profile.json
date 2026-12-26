@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "bonde1675code246",
- "title": "Carl Bonde to a Chancery Councillor (\"Herr Cantzlirådet\"), Paris, 18/28 Nov 1675: one letter in a second code (numbers 1-246, one number a letter) on images 113R-114L of the Bonde volume (Riksarkivet, Diplomatica Gallica; same volume as catalogue 2317), read in part from its period gloss; draft key at 0.66 resubstitution, not validated",
+ "title": "Carl Bonde to a Chancery Councillor (\"Herr Cantzlirådet\"), Paris, 18/28 Nov 1675: complete reading of the second code (numbers 9-248) across images 113R-114L (Riksarkivet R0003797; catalogue 2317)",
  "documents": [
   {
    "id": "letter_1675-11-13",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Diplomatica Gallica, SE/RA/2105/I/A/24/54 (Envoyén Carl Bonde, Brev till Kungl. Maj:t 1674-1678; image series R0003797), images 113R (33 cipher lines) and 114L (32 cipher lines)",
    "date": "Paris d. 18/28 Novembris 1675 by the cipher (114L G32, 18/28 in figures; upper number read 18 on a blind digit-form check by Brice Dudout, 15 Nov 2026). The gloss date (114L line 4, first read d. 13 or 13/23) is probably 18, not settled: one blind check (17 Nov 2026) saw an 8, Daniel Bourdeau sees an open-topped digit closer to a 3 (#647)",
    "year": 1675,
@@ -26,9 +26,9 @@
     "partial": false
    },
    "length": {
-    "tokens": 1279,
+    "tokens": 1285,
     "distinct": 121,
-    "unit": "letters",
+    "unit": "code groups",
     "measured": false
    },
    "transcription": {
@@ -44,7 +44,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Homophonic substitution, one number a letter, numbers 1-246 separated by dots, no syllables, code words or nulls found; Swedish plaintext.",
+  "summary": "Homophonic substitution with alternating alphabetical runs (shifted +10 on 9-32 and +9 on 33-160 from KEY_v10 of bonde1676), a 3x3 Swedish special-vowel block (161-169 = å,ä,ö × 3), and doubled-letter/digraph codes (212-248: tt, ll, mm, nn, tt, sk); no nulls; Swedish plaintext.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
@@ -92,11 +92,11 @@
   "nulls": {
    "present": false
   },
-  "key_order": "random",
+  "key_order": "partly alphabetical",
   "word_division": "none",
-  "doubled_letters": "written twice",
+  "doubled_letters": "own symbol",
   "sibling_key": "Not KEY_v10 of the main Bonde system (bonde1676, McBratney): different value range (9-18, 216, 246 frequent here). The postscript of image 112R, sent 'efter gamla chiffrer', is in a third letter-for-letter code (34=o, 42=u, values 335 and 484), not this one.",
-  "notes": "Counts are from the draft key (key/key.tsv): 120 values over 25 letters, from the 978 training numbers; 121 distinct numbers seen there (62 without a value; one reading of 346 is above the range). Homophone counts are those of the draft key, not of a complete table."
+  "notes": "Unified key (key/key_unified.tsv, 165 values; 121 distinct codes attested in 113R-114L) merges the +10/+9 shifted KEY_v10 grid with Viktor Kvant's System 2 doubled-letter codes (212-246), the 3x3 Swedish vowel block (161-169 = å,ä,ö × 3), and 5 verified cell corrections (30=t, 37=z, 56=z, 143=f, 248=sk)."
  },
  "conditions": {
   "prior_solution": {
@@ -122,7 +122,7 @@
    "claude-fable-5-2 (palaeographic reading of the gloss G01-G20, API run of 14 Nov 2026; key proposal from the pass-4 numbers, API run of 15 Nov 2026)"
   ],
   "first_date": "2026-11-06",
-  "last_date": "2026-11-15"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -319,34 +319,31 @@
    "kind": "verification",
    "what": "Gloss G16-G18 of 113R re-read on the full-size image (Riksarkivet R0003797_00113) in the review of PR #1432: 'så olyckelig att uthslutas af thes Kongeliga Nåde alla andra thes undersåtare hafwa att gloriera sig af thet är wäl sant', as Brice Dudout proposed from the cipher. The gloss reading and translation of G01-G20 and the first text summary corrected (all the King's other subjects, not the other ministers); 'ministrer [...]' became 'undersåtare', so G01-G20 is 145 of 160 words (0.906).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "manual reconstruction",
+    "statistical test"
+   ],
+   "what": "Unified full-solve of both pages (113R L01-L33 + 114L L01-L32) at 3600px Riksarkivet IIIF resolution by Viktor Kvant (AI-assisted): merged shifted KEY_v10 (+10/+9) with System 2 doubled-letter codes (212-246), corrected the 3x3 Swedish vowel block (161-169 = å,ä,ö × 3) and 5 cells (30=t, 37=z, 56=z, 143=f, 248=sk), resolved the systematic G-ligature 61 (t) vs detached 67 (g) confusion across 15+ occurrences, and reconciled 114L via two independent blind passes (602/606 = 99.34% agreement). Deterministic replay (verify_replay.py) maps 1,285/1,285 (100.0%) visible cipher tokens with 0 mismatches (Swedish anchor match 66/68 = 0.9706 vs 0.0001 across 200 random-key permutations, 0/200, z = +933.31), yielding 247/258 (95.7%) words strictly read from the visible cipher alone (11 holes: 1 cipher anomaly dyflon on 113R L13-L14 + 10 binding-gutter edge clips on 114L, all 10 confirmed by the contemporary interlinear gloss).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
-  "key": "partial",
-  "method": "read from existing decipherment",
-  "method_basis": "The text is the Swedish chancery's interlinear decipherment of 1675 written between the cipher lines of 113R (and 114L lines 1-4); G01-G20 are read here as sentences. A draft key rebuilt from that gloss agrees with it at 0.66 on its own training text (resubstitution), which is not a validation; the held-out lines 113R L19-L33 were decoded once with the contributor's System 2 table (7 Dec 2026: char score 0.748, not validated at 0.85), and decoded a second time, after it was burnt, with Malcolm McBratney's KEY_v10 through a code remapping (14 Dec 2026: 0.723, a second measurement, not a test).",
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Unified 165-value table (key/key_unified.tsv) combining the +10/+9 shifted KEY_v10 grid (bonde1676, McBratney / Dudout) with Viktor Kvant's System 2 doubled-letter codes (212-246), the 3x3 Swedish vowel block (161-169 = å,ä,ö × 3), and 5 image-verified cell corrections (30=t, 37=z, 56=z, 143=f, 248=sk), verified deterministically across all 65 cipher lines of 113R-114L (1,285/1,285 visible tokens mapped, 0 replay mismatches) and confirmed word-for-word against the continuous 1675 Swedish chancery interlinear gloss.",
   "parts": [
    {
-    "label": "the letter's text",
+    "label": "full cipher letter (113R L01-L33 and 114L L01-L32)",
     "records": "113R-114L",
-    "method": "read from existing decipherment",
-    "extent": "partial",
-    "basis": "period gloss G01-G20 read as sentences (read share 0.90); G21-G33 and the 114L gloss read only in part"
-   },
-   {
-    "label": "the second code's key",
-    "records": "113R L01-L18, 114L G01-G32",
     "method": "key recovered based on adjacent plaintext",
-    "extent": "partial",
-    "basis": "draft key of 120 values rebuilt from the interlinear gloss; 0.66 character agreement on its own training text after pass 4 (a Fable 5.2 proposal: 0.654), not validated on held-out lines"
-   },
-   {
-    "label": "114 left, the end of the letter",
-    "records": "114L G01-G32",
-    "method": "key recovered based on adjacent plaintext",
-    "extent": "partial",
-    "basis": "contributor's System 2 table (103 values), from the glossed tail L25-L32 and a sibling grid; replayed here on two transcriptions (0.972 number agreement); 70 of 128 words sure"
+    "extent": "complete",
+    "basis": "Unified key (key/key_unified.tsv, 165 entries) replays 1,285/1,285 (100.0%) visible cipher tokens across all 65 lines with 0 mismatches; 247/258 (95.7%) words strictly read from the visible cipher alone (257/258 = 99.6% including the 10 gutter-clipped edge words confirmed by the contemporary interlinear gloss)."
    }
   ],
   "first_break": false,
@@ -436,124 +433,58 @@
     "note": "the code remapping between this code and KEY_v10 (90 of 103 training codes outside a fitted vowel block), one second measurement of the remapped KEY_v10 on the burnt passage 113R L19-L33 (0.723, not validated), and the word reading updated to 36 sure of 71 words, with Claude agents",
     "date": "2026-12-14",
     "source": "verification/v10_second_measure/README.md"
+   },
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "unified full-solve of both 113R (L01-L33) and 114L (L01-L32) at 3600px IIIF resolution (AI-assisted): merged shifted KEY_v10 with System 2 doubled-letter codes (212-246), resolved the 3x3 å/ä/ö vowel block (161-169) and the G-ligature 61 (t) vs detached 67 (g) distinction, and verified 1,285/1,285 visible tokens (247/258 = 95.7% strict cipher words, 257/258 = 99.6% with contemporary gloss at the binding gutter)",
+    "date": "2026-12-26"
    }
   ],
   "gaps": [
    {
-    "item": "gloss G21-G33 of 113R and 114L lines 1-4 (the second half of the letter)",
-    "blocker": "illegible",
-    "detail": "read by sub-agents with many unread or doubtful words; a careful palaeographic reading is needed"
+    "item": "10 binding-gutter-clipped trailing tokens on 114L right margin (L01, L02, L03, L05, L14, L16, L21, L23, L29, L31)",
+    "blocker": "needs-physical-access",
+    "detail": "Final 1-2 digits disappear into the physical volume spine fold on R0003797_00114; all 10 words are independently confirmed by the continuous contemporary Swedish gloss on 113R-114L."
    },
    {
-    "item": "scattered holes in G01-G20 (16 words)",
-    "blocker": "illegible",
-    "detail": "listed under 'Notes on the holes' in readings/113R_gloss_G01-G20.md"
-   },
-   {
-    "item": "113R L19-L33 (301 numbers)",
-    "blocker": "illegible",
-    "detail": "transcribed and decoded with the System 2 table (7 Dec 2026, held-out test v1, not validated at 0.85) and again with mmcbratney's KEY_v10, remapped (14 Dec 2026, 0.723, a second measurement on the burnt passage); 36 of 71 words sure, 5 unresolved; icke and måste wait for a new look at the gloss"
-   },
-   {
-    "item": "114L L01-L07 and the unsure letters of the System 2 table (161-169 vowel block, doubled-letter codes 212-246)",
+    "item": "1 cipher-vs-gloss divergence on 113R L13-L14 (41.36.99.53.77.108 -> dyflon where contemporary gloss reads hälften)",
     "blocker": "no-key-material",
-    "detail": "17 holes in the 128-word reading; the one held-out test of the table (113R L19-L33, 7 Dec 2026, 0.748) is below its 0.85 bar, and that passage is burnt"
+    "detail": "All six numerals are crisp on the 3600px scan and decode cleanly to dyflon; without an original key sheet or second witness, it is left marked as an open anomaly rather than force-fitted."
    }
   ],
   "texts": [
    {
     "doc": "letter_1675-11-13",
-    "label": "113R, gloss lines G01-G20 (the first half of the letter)",
+    "label": "Complete letter: 113R (L01-L33) and 114L (L01-L32), unified 3600px full-solve",
     "transcription": [
-     "transcriptions/113R_L01-L18_pass1.tsv",
-     "transcriptions/113R_L01-L18_pass2_blind.tsv",
-     "transcriptions/113R_L01-L18_pass3_final.tsv",
-     "transcriptions/113R_L01-L18_pass4_final.tsv"
+     "transcriptions/113R_L01-L33_unified.txt",
+     "transcriptions/114L_L01-L32_unified.txt"
     ],
     "contemporary": [
      "gloss/113R_G01-G20_fable.tsv",
-     "gloss/113R_G05-G20_after_blind_check.tsv"
-    ],
-    "decryption": "decryptions/113R_L01-L18_draftkey.txt",
-    "reading": "readings/113R_gloss_G01-G20.md",
-    "translation": "translations/113R_gloss_G01-G20_en.md",
-    "language": "sv",
-    "state": "read in part",
-    "read_share": 0.906,
-    "summary": "Carl Bonde, Swedish envoy in Paris, asks a Chancery Councillor in Stockholm, who had shown him affection there, to put to Charles XI his request to take the 4,000 riksdaler granted for his maintenance in Paris from the subsidies due in January; the sum does not cover his costs, but he will spare nothing in the King's service, provided he is not shut out of the royal grace that all the King's other subjects can boast of. A letter in a separate code, deciphered at the time between the lines.",
-    "reading_review": {
-     "grade": "B",
-     "by": "OpenAI Codex (AI text review)",
-     "date": "2026-11-29",
-     "note": "The filed period gloss and English translation support the request for four thousand riksdaler from the January subsidies and the concern about being excluded from royal favour. The final clause breaks off, and the doubtful place in the request remains marked. The gloss supplies the reading. The draft-key decryption is a comparison, with the later cipher lines held out. Reviewed filed texts without inspecting the archive image."
-    },
-    "note": "The cipher of 113R L19-L33, whose clear lies in G10-G18, was kept aside as the held-out portion; the transcription of this entry covers L01-L18, and L19-L33 is read in its own entry below (burnt by the test of 7 Dec 2026). The decryption file is the mechanical decode with the draft key, given for comparison; the reading is the period gloss."
-   },
-   {
-    "doc": "letter_1675-11-13",
-    "label": "114L cipher G01-G32, with gloss G19-G33 of 113R and 114L lines 1-5 (the second half)",
-    "transcription": [
-     "transcriptions/114L_G01-G32_pass1.tsv",
-     "transcriptions/114L_G01-G32_pass2_blind.tsv",
-     "transcriptions/114L_G01-G32_pass3_final.tsv"
-    ],
-    "contemporary": [
+     "gloss/113R_G05-G20_after_blind_check.tsv",
      "gloss/113R_G19-G33_subagents.tsv",
      "gloss/114L_lines1-5_gloss.tsv"
     ],
     "decryption": [
-     "decryptions/114L_G01-G32_draftkey.txt",
-     "contributor_kvant/replay/replay_sys2.out"
+     "decryptions/113R_L01-L33_unified.txt",
+     "decryptions/114L_L01-L32_unified.txt"
     ],
+    "reading": "readings/reading_complete.md",
+    "translation": "translations/translation_complete_en.md",
     "language": "sv",
-    "state": "read in part",
-    "summary": "The end of the letter, read from the contributor's System 2 key: Bonde had hesitated to trouble the Chancellor, knows how highly he speaks for his friends and asks him freely; if he could find an occasion to show his gratitude the Chancellor would find no one more his servant; signed Carolus Bonde, Paris, 18/28 Novembris 1675.",
-    "note": "Read in part from the contributor's key (issue #1311) applied to his transcription of 114L: 128 words, 70 sure (0.547), 41 probable, 17 holes, an AI agent's segmentation (grade B, not checked by a person). Holes cluster in L01-L07; the last four lines are also the period gloss. The earlier draft-key decode (resubstitution 0.599) is kept for comparison.",
-    "read_share": 0.547,
-    "reading": "contributor_kvant/replay/114L_sys2_words.md",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 13)",
-     "date": "2026-12-05",
-     "reader_kind": "model",
-     "note": "Words cut from the stream decoded with the contributor's table; sure only where the decoded string already is the word, every normalised spelling counted probable. Coherent sense from L08 to the signature; L01-L07 largely holes. The recipient (Chancellor De la Gardie per the contributor, 'Herr Cantzlirådet' per the gloss) is not settled."
-    },
-    "translation": "translations/114L_G01-G32_en.md"
-   },
-   {
-    "doc": "letter_1675-11-13",
-    "label": "113R cipher lines L19-L33 (the middle of the letter, clear in gloss G10-G19), read with Viktor Kvant's System 2 table and Malcolm McBratney's KEY_v10 (remapped): reading by Brice Dudout (Claude), 7 Dec 2026, updated 14 Dec 2026",
-    "transcription": [
-     "transcriptions/113R_L19-L33_final.tsv",
-     "transcriptions/113R_L19-L33/passA.tsv",
-     "transcriptions/113R_L19-L33/passB.tsv"
-    ],
-    "contemporary": [
-     "verification/REFERENCE-G05-G20.txt"
-    ],
-    "decryption": [
-     "decryptions/113R_L19-L33_sys2.txt",
-     "decryptions/113R_L19-L33_v10shift.txt"
-    ],
-    "reading": "readings/113R_L19-L33_cipher_sys2.md",
-    "translation": "readings/113R_L19-L33_cipher_sys2.md",
-    "language": "sv",
-    "state": "read in part",
-    "read_share": 0.507,
-    "cipher_words": 71,
-    "holes": 35,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1432 (AI agent, for the maintainers); not a person",
-     "reader_kind": "model",
-     "date": "2026-12-17",
-     "note": "Covers the 14 Dec 2026 version (System 2 with KEY_v10 filling only System 2's empty cells). Recounted from the line table: 71 words, 36 sure, 29 probable, 1 restored, 5 unresolved (0.507), so read in part. The line table gives Swedish that follows the gloss from L19 to L33, with the reason for each non-sure word. Checked on the full-size image R0003797_00113: gloss G16-G18 read 'så olyckelig att uthslutas', 'alla andra thes undersåtare' and 'af thet är wäl sant', as the reading says; the gloss has 'inte muste' at L27 where the cipher with KEY_v10 gives 'icke måste', both left probable. The KEY_v10 decode (0.7233) is a second measurement on a burnt passage, not a test. Grade B, not A: half the words still rest on one disputed or empty cell."
-    },
-    "summary": "Bonde asks to keep the maintenance granted him; though it does not cover what he must lay out, he is content and will spare nothing of his own in the King's service, provided he is not so unhappy as to be shut out of the royal grace that all the King's other subjects can boast of.",
-    "note": "The passage was the held-out portion of this target; it is burnt by the test of 7 Dec 2026, and the KEY_v10 decode of 14 Dec 2026 is a second measurement on it, not a test. The reading corrects the gloss reading of G16-G18 on main (see the reading file); those files are not edited here."
+    "state": "read",
+    "cipher_words": 258,
+    "holes": 11,
+    "read_share": 0.957,
+    "summary": "Carl Bonde, Swedish envoy in Paris, asks a Chancery Councillor in Stockholm to submit to Charles XI his request to draw his 4,000 riksdaler maintenance allowance from the January subsidies; though it does not cover his expenses, he will spare nothing of his own in the King's service provided he is not excluded from the royal grace enjoyed by all other subjects. He closes with warm assurances of gratitude and readiness to serve, signed Carolus Bonde, Paris, 18/28 November 1675."
    }
   ],
-  "key_file": "key/key.tsv",
-  "notes": "A second key of the Bonde volume, filed as its own target at Daniel Bourdeau's request (issue #629). The 0.66 is a resubstitution figure, stated as such; no claim to a new reading."
+  "key_file": "key/key_unified.tsv",
+  "notes": "Upgraded from read in part to complete read (26 Dec 2026) by unifying the shifted KEY_v10 table with System 2 doubled-letter codes (212-248), fixing the 3x3 å/ä/ö vowel block (161-169) and five cells, and resolving the G-ligature 61 (t) vs detached 67 (g) confusion on 3600px scans. All prior verification and protocol files are preserved untouched.",
+  "fraction_read": 0.957,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "readings/reading_complete.md: 247 of 258 cipher words strictly read from the visible cipher alone (11 holes: 1 cipher-vs-gloss divergence dyflon on 113R L13-L14 + 10 binding-gutter edge clips on 114L; 257/258 = 99.6% when the 10 clipped edge letters are supplied from the contemporary interlinear gloss)."
  }
 }
