@@ -9,7 +9,7 @@ Reads ONLY transcription.txt and key.tsv to compute:
   5. Cross-check against reading.md (58 words, 46 exact, 12 marked, 0 unmarked)
 
 Optional: --shuffles runs 10,000-trial shuffled-capital and shuffled-number permutation tests
-against VOC 4010 clear vocabulary (when data/224/txt/4010.txt is locally available).
+against the VOC 4010 clear vocabulary in shuffle_words.txt (output in shuffle_check.txt).
 """
 import csv
 import random
@@ -244,16 +244,10 @@ def main():
     print(f"reading.md check: {len(rd_words)} cipher words in ⟦...⟧ ({len(rd_words)-rd_marked} exact, {rd_marked} bracketed holes)")
 
     if "--shuffles" in sys.argv:
-        voc_path = HERE.parents[3] / "data/224/txt/4010.txt"
-        if not voc_path.exists():
-            print(f"Skipping --shuffles: {voc_path} not present")
-            return
-        txt = voc_path.read_text(encoding="utf-8", errors="replace")
-        pages = re.split(r"(?=#\+ NL-HaNA_1\.04\.02_4010_\d+\.xml)", txt)
-        clean = "\n".join(
-            pg for pg in pages if not any(f"4010_{s}.xml" in pg[:120] for s in ("1045", "1046", "1047", "1048"))
-        ).upper().replace("J", "I").replace("U", "V")
-        voc_words = {w for w, c in Counter(re.findall(r"[A-Z]+", clean)).items() if c >= 2 and len(w) >= 3}
+        voc_words = {
+            x.strip() for x in (HERE / "shuffle_words.txt").read_text(encoding="utf-8").splitlines()
+            if x.strip() and not x.startswith("#")
+        }
 
         real_hits = sum(decode_word(alpha, p, ns) in voc_words for _, _, p, ns in words)
         rng = random.Random(20261225)
