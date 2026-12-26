@@ -15,7 +15,16 @@ The four misses are not wrong values. *Gouvernement* was missing from the machin
 
 **1b. The hidden part of a draft (added later the same day).** On scan 110 a telegraph form covers part of the draft of 10 February 1901; scan 111 shows the whole leaf. It adds six groups we had not seen: *discussions* 6122, *sur* 0484, *combien* 5036, *réclame* 9278, *navires* 4355, *colonel* 5025. We wrote them down and hashed them, then looked them up with the key unchanged: 6 of 6 fall on the word. In *réclame* the first letter is written over; we had noted that doubt before the look-up. They are not added to the 29 of 33 above. The clerk's strokes after every fifth figure agree with our reading of all 18 groups of this draft.
 
-**Collation.** The drafts were read again on images 2,400 pixels wide (scan 38 excepted). No figure changed. One word did: *indienne* for our earlier "Indes/indienne". The figures of tests 1 and 2 are as measured before this.
+**1c. Three more drafts and a telegram received (added later).** Scans 19, 21 and 39, and scan 43, which came from The Hague in fives. We wrote the pairs, the rule and the controls down and hashed them before the look-up; some of the lines had been in view when we checked other pages. The key is unchanged. Only groups not in the earlier drafts are counted.
+
+| | Entry = word written | Best of 200 shufflings |
+|---|---|---|
+| Drafts sent, scans 19, 21, 39 | 45 of 48 | 5 |
+| Telegram received, scan 43 | 15 of 17 | 4 |
+
+The three misses in the drafts are on the right line of the book: *selon toute probabilité* and *z* were missing from its machine-read text, which also had the wrong line for 8923, *Grandes puissances de l'Europe*. In the telegram received, *pourraient* is printed *Pouvoir (conditionnel)*, which our rule did not catch, and 0325 is a real disagreement: *Sous* in the book, *spéciale* written by the legation.
+
+**Collation.** The drafts were read again on images 2,400 pixels wide. No figure changed. One word did: *indienne* for our earlier "Indes/indienne". The figures of tests 1 and 2 are as measured before this.
 
 **2. The telegram.** The final key was frozen before George Lasry's page was opened, then applied unchanged. Score: mean log10 frequency of the words of each entry in the *Livre jaune* on China, 1899-1900. Controls: 100 readings with the pages shuffled and 100 with the lines shuffled.
 
@@ -28,4 +37,4 @@ None of the 200 controls reaches the reading in either run. The second line was 
 
 **3. Agreement with print.** Pichon to Delcassé, 9 June 1900 (*Livre jaune*, No. 52), compared after the reading: the British minister, the idea of an audience, the "question of the empire of China", the powers charging themselves with restoring order, the "extreme gravity of the situation", in the same order.
 
-**Limits.** The same AI agent read the drafts twice, on images 900 and then 2,400 pixels wide (scan 38 only at 900). No person has collated them. That the units form sentences was judged by the reader, not blind. The book's entries come from the machine-read text of the scan; the doubtful ones were checked on the page images.
+**Limits.** The same AI agent read the drafts twice, on images 900 and then 2,400 pixels wide (scans 19, 21, 39 and 43 once, at 2,400). No person has collated them. That the units form sentences was judged by the reader, not blind. The book's entries come from the machine-read text of the scan; the doubtful ones were checked on the page images.

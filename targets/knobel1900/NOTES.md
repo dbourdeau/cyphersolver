@@ -16,9 +16,13 @@ The book is F.-J. Sittler, *Dictionnaire abréviatif chiffré*, 4th edition, 187
 | 48-66 | 31-49 |
 | 67-100 | 81-99, then 00-14 |
 
-So the count starts at 15, and pages 17-47 change places with 48-66. All 100 are in [key.tsv](key.tsv): 65 are seen in the drafts or the telegram, and 35 are filled in from the pattern. Among those 35 are pages 48, 65, 66 and 67, next to the cuts, so the exact place of the cuts is inferred.
+So the count starts at 15, and pages 17-47 change places with 48-66. All 100 are in [key.tsv](key.tsv): 77 are seen in the papers or the telegram, and 23 are filled in from the pattern. Among those 23 are pages 48, 66 and 67, next to the cuts, so the exact place of the cuts is inferred.
 
-**Where it comes from.** The legation's own drafts of 1900-1901 (Nationaal Archief 2.05.90) have the French words with the groups written under them: 79 pairs, 73 different groups, in [drafts.tsv](drafts.tsv). In every one the printed entry is the word of the draft or a form of it, except 3744, *Li Hung Chang*: that is a blank line at the end of L, and Sittler left such lines for names to be written in. The clerks drew a stroke after every fifth figure, which is why the telegram is in fives.
+**Where it comes from.** The legation's own papers of November 1900 to March 1901 (Nationaal Archief 2.05.90) have the French words with the groups: seven drafts of telegrams sent, and one telegram received. That gives 166 pairs, 138 different groups, in [drafts.tsv](drafts.tsv). The printed entry is the word written there, a form of it or the phrase it belongs to, with two exceptions. 3744, *Li Hung Chang*, is a blank line at the end of L, and Sittler left such lines for names to be written in. 0325 in the telegram received is *Sous* in the book, where the legation wrote *spéciale* (see below). The clerks drew a stroke after every fifth figure, which is why the telegram is in fives.
+
+**The Hague wrote in the same code.** The telegram received of 24 December 1900 (scan 43) came in fives; pencil strokes cut it into fours, and the legation wrote the words below. De Beaufort lets Knobel sign the joint note, with a reservation: *Je vous autorise à signer [0325] réserve que gouvernement hollandais se réserve liberté de ne pas participer aux mesures de force qui pourraient résulter de un refus de Chine.* The book gives *sous réserve*, "subject to"; the legation read *spéciale réserve*, and *Spécial* is line 45 of the same page. Either 0325 is right and the legation misread it, or 0345 was meant. A telegram in clear English of the same day (scan 44) gives the leave to sign without the reservation.
+
+**The groups of June 1900.** Of the 53 different units of the telegram of 9 June, 16 also stand in these papers with their word, and all 16 agree with the reading.
 
 ## Reading
 [Reading](reading.md), in French; [translation](translation.md); [output of the key](decryption.txt). The key was applied as it stood, with no change for this telegram.
@@ -30,6 +34,7 @@ We found no printed text of this telegram. Its first part is nearly word for wor
 
 ## Transcription doubts
 - none in the telegram: George Lasry's figures were used as they stand, and every unit falls on an entry that fits
+- 7257 9 (telegram received, 24 December 1900) - read: 72579; checked: image, decode; the form has four figures and the fifth is added in pencil, and with it the next units are *qui* and *pourraient*, as written
 - 9278 (draft of 10 February 1901, *réclame*) - read: *réclame*, the first letter written over; checked: image, decode; the book has *Réclamer* there
 - 4125 (draft of 22 March 1901, *ministre*) - read: 4125; checked: image, decode; the same unit opens the telegram
 
@@ -37,7 +42,7 @@ We found no printed text of this telegram. Its first part is nearly word for wor
 - none in the text. The infinitive *Mettre en sûreté* leaves open whether the archives had been moved or were being moved - blocker: workable; Knobel's letters in 2.05.90 may tell.
 
 ## Open avenues
-1. Read the other drafts of 2.05.90, inventory 11: we have seen one scan in twelve.
+1. Read the other drafts of 2.05.90, inventory 11: we have used nine scans of it; most of the volume is not read.
 2. Look for other Dutch telegrams of 1900-1901 left in figures, for instance in the Foreign Ministry's archive at The Hague.
 
 ## Escalation
