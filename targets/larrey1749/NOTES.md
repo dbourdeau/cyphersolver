@@ -59,7 +59,7 @@ Lines 28.01 to 28.20 (276 numbers) were set against the clear copy and gave a fi
   values from the first lines, and that can be checked in `words.tsv`. The hashes are a local record without an outside time stamp.
 - **What the test corrected.** The first table split *wynen* as *wyn-e-n*. The held-out lines have 156 as *n* (in *point*) and 6 and 117 as *en*, so it is *wy-n-en*.
   Ten numbers were changed for this, and 304^ from *soo* to *so* (A* in `key.tsv`). 22 as *n* also fits *representatien*, where the first table had *representatiee*.
-- An earlier attempt on images 1100 pixels wide, before this page of the register was at hand, tried keys of this repository (`deswart1748`, `goslinga1730`, `keppel1728`, `deswart1745`): none gave sense.
+- An earlier attempt on images 1100 pixels wide, before this page of the register was at hand, tried three keys of this repository (deswart1748, goslinga1730, keppel1728) and that of an unmerged folder, deswart1745, judged by eye: none gave sense.
 
 ## The count
 
