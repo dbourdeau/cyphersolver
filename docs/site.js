@@ -432,16 +432,18 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
   const qm=/[?&]q=([^&#]+)/.exec(location.search);
   if(qm && !document.getElementById('q')){ input.value=decodeURIComponent(qm[1].replace(/\+/g,' ')); open(); }
 })();
-// ledger timeline: drop-in entrance, year cursor, rich tooltip (hover, focus, tap to pin), legend filters
+// ledger timeline: nearest-dot tooltip (hover, focus, tap to pin), arrow keys, and the method key as a filter
 // A phone shows the century summary first and can open the scrollable timeline.
 (function(){
   const wrap=document.querySelector('.tlwrap[data-src]'); if(!wrap) return;
+  const box=wrap.querySelector('.tlbox'), key=document.querySelector('.sb-key'), mini=document.querySelector('.tl-mini');
   const wide=matchMedia('(min-width:761px)');
   const toggle=document.querySelector('.tl-expand');
+  let chart=null, on=[];
   const boot=()=>{ if((!wide.matches && !wrap.classList.contains('full-timeline')) || wrap.dataset.on) return; wrap.dataset.on='1';
     fetch(wrap.dataset.src).then(r=>r.ok?r.text():Promise.reject()).then(t=>{
-      wrap.insertAdjacentHTML('afterbegin',t); wrap.style.aspectRatio=''; init(wrap.querySelector('svg.tl')); })
-    .catch(()=>{ wrap.hidden=true; const m=document.querySelector('.tl-mini'); if(m) m.style.display='flex'; }); };
+      box.innerHTML=t; box.style.aspectRatio=''; chart=init(box.querySelector('svg.tl')); if(on.length) chart(on); })
+    .catch(()=>{ wrap.hidden=true; if(mini) mini.style.display='flex'; }); };
   boot(); wide.addEventListener('change',boot);
   if(toggle) toggle.addEventListener('click',()=>{
     const open=wrap.classList.toggle('full-timeline');
@@ -449,80 +451,135 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
     toggle.textContent=open?'Hide clickable timeline':'Show clickable timeline';
     if(open) boot();
   });
+
+  // the key: a method toggles itself, a family heading all of its methods; nothing chosen shows everything
+  if(key){
+    const alls=document.querySelectorAll('.sb-all'), lgs=[...key.querySelectorAll('.lg')], heads=[...key.querySelectorAll('.kh')], cats=h=>h.dataset.cats.split(' ');
+    const set=next=>{
+      on=next.length===lgs.length?[]:next;
+      lgs.forEach(b=>b.setAttribute('aria-pressed',String(on.includes(b.dataset.cat))));
+      heads.forEach(h=>h.setAttribute('aria-pressed',String(cats(h).every(c=>on.includes(c)))));
+      key.classList.toggle('filtering',on.length>0); alls.forEach(b=>{ b.hidden=!on.length; });
+      if(mini) mini.querySelectorAll('a').forEach(a=>{
+        let n=0; a.querySelectorAll('.col i').forEach(i=>{ const keep=!on.length||on.includes(i.dataset.cat); i.hidden=!keep; if(keep) n+=+i.dataset.n; });
+        a.querySelector('.n').textContent=n; a.querySelector('.col').style.setProperty('--h',100*n/mini.dataset.top);
+      });
+      if(chart) chart(on);
+    };
+    key.addEventListener('click',e=>{
+      const b=e.target.closest('button'); if(!b) return;
+      const mine=b.dataset.cat?[b.dataset.cat]:cats(b), off=b.getAttribute('aria-pressed')==='true';
+      set(off? on.filter(c=>!mine.includes(c)) : [...new Set([...on,...mine])]);
+    });
+    alls.forEach(b=>b.addEventListener('click',()=>{ set([]); key.querySelector('button').focus({preventScroll:true}); }));
+    document.addEventListener('keydown',e=>{ if(e.key==='Escape' && on.length && key.contains(document.activeElement)) set([]); });
+  }
+
   function init(svg){
-  const tip=wrap.querySelector('.tltip'), cur=svg.querySelector('.cursor'), curYr=cur&&cur.querySelector('.cur-yr');
-  const pts=[...svg.querySelectorAll('.pt')];
+  const tip=wrap.querySelector('.tltip'), cur=svg.querySelector('.cursor'), curYr=cur.querySelector('.cur-yr');
+  // every dot with its place; a bin's places are its stack from the axis outward, and a filter refills them in order
+  const bins=[...svg.querySelectorAll('.bin')].map(g=>{
+    const dots=[...g.children].map(p=>{ const c=p.firstElementChild; return {p, x:+c.getAttribute('cx'), y:+c.getAttribute('cy')}; });
+    return {g, name:g.dataset.bin, lane:g.classList[1].slice(2), dots, slots:dots.map(d=>[d.x,d.y]), shown:dots};
+  });
+  const of=new Map(); bins.forEach(b=>b.dots.forEach(d=>{ d.b=b; of.set(d.p,d); }));
+  const laneName={key:'with key recovered',ext:'with an existing key or decipherment',no:'not solved or other'};
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(!reduce && 'IntersectionObserver' in window){
     svg.classList.add('pre');
-    const io=new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)){ svg.classList.remove('pre'); svg.classList.add('armed'); io.disconnect(); } },{threshold:.3});
+    const io=new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)){ svg.classList.remove('pre'); svg.classList.add('armed'); io.disconnect(); } },{threshold:.2});
     io.observe(svg);
   }
-  const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const clip=(s,n)=>s.length>n? s.slice(0,s.lastIndexOf(' ',n)).replace(/[;,.:]$/,'')+'…' : s;
-  let pinned=null, hot=null, TL=[];
-  let asked=false;
+  const READ={complete:'complete',partial:'partial',none:'text not read'};
+  let pinned=null, hot=null, TL=null, asked=false, touch=false;
   const load=()=>{ if(asked) return; asked=true; fetch('timeline.json').then(r=>r.json()).then(t=>{ TL=t; if(hot) show(hot); }).catch(()=>{}); };
-  svg.addEventListener('pointerover',load,{once:true}); svg.addEventListener('focusin',load,{once:true}); svg.addEventListener('touchstart',load,{once:true,passive:true});
-  function show(p){
-    const d=Object.assign({},p.dataset,TL[p.dataset.i]||{label:'',name:'',date:''}), col=getComputedStyle(p.querySelector('.core')).fill;
-    tip.style.setProperty('--c',col);
-    const link=p.tagName.toLowerCase()==='a';
-    tip.innerHTML=`<div class="tt-in"><span class="tt-yr">${esc(String(d.year))}</span>`+
-      `<span class="tt-pill"><i></i>${esc(d.label)}</span>`+
-      `<div class="tt-name">${esc(clip(d.name,110))}</div><div class="tt-date">${esc(d.date)}${d.when?` · ${esc(d.whenhead.toLowerCase())} ${esc(d.when)}`:''}</div>`+
-      (d.note?`<p class="tt-note"><b>${esc(d.notehead)}</b>${esc(clip(d.note,190))}</p>`:'')+
-      `<div class="tt-go"><span>${link?'Read the write-up →':'Notes only, no page yet'}</span><span>${link&&matchMedia('(hover:none)').matches?'tap again':''}</span></div>`+
-      `<span class="tt-arrow"></span></div>`;
+  ['pointerover','focusin','touchstart'].forEach(n=>svg.addEventListener(n,load,{once:true,passive:true}));
+  const binText=b=>`${b.name==='ljs51'?'LJS 51':b.name==='early'?'Before 1400':b.name}: ${b.shown.length} ${laneName[b.lane]}`;
+  function show(d){
+    load();
+    const p=d.p, t=TL&&TL[p.dataset.i];
+    if(hot && hot!==d) hot.p.classList.remove('hot'); hot=d; p.classList.add('hot'); svg.classList.toggle('link',p.hasAttribute('href'));
+    const at=d.at||[d.x,d.y];
+    cur.setAttribute('transform',`translate(${at[0]},0)`); cur.classList.add('on');
+    curYr.textContent=d.b.name==='ljs51'?'1330–61':t?t.year:d.b.name==='early'?'':d.b.name;
+    if(!t) return;
+    p.setAttribute('aria-label',`${t.name} (${t.date}): ${t.label}${READ[t.read]?', '+READ[t.read]:''}`);
+    tip.style.setProperty('--c',getComputedStyle(p.firstElementChild).fill);
+    const link=p.hasAttribute('href');
+    tip.innerHTML=`<div class="tt-in"><span class="tt-pill"><i></i>${esc(t.label)}${READ[t.read]?` · ${READ[t.read]}`:''}</span>`+
+      `<div class="tt-name">${esc(clip(t.name,110))}</div><div class="tt-date">${esc(t.date)}${t.when?` · ${esc(t.whenhead.toLowerCase())} ${esc(t.when)}`:''}</div>`+
+      (t.note?`<p class="tt-note"><b>${esc(t.notehead)}</b>${esc(clip(t.note,190))}</p>`:'')+
+      `<div class="tt-go"><span>${link?(touch?'Tap again for the write-up →':'Read the write-up →'):'Notes only, no page yet'}</span><span>${esc(binText(d.b))}</span></div></div>`;
     tip.hidden=false;
-    if(hot) hot.classList.remove('hot'); hot=p; p.classList.add('hot'); svg.classList.add('dim');
-    // place above the dot, clamped inside the wrapper; flip below if no room
-    const wr=wrap.getBoundingClientRect(), pr=p.querySelector('.core').getBoundingClientRect();
-    const cx=pr.left+pr.width/2-wr.left, tw=tip.offsetWidth, th=tip.offsetHeight;
-    let x=Math.max(4,Math.min(wr.width-tw-4,cx-tw/2)), y=pr.top-wr.top-th-14, below=false;
-    const sb=wrap.closest('.scoreboard'), lim=Math.max(8,sb?sb.getBoundingClientRect().top+4:8);   // the panel clips what leaves it
-    if(pr.top-th-14<lim){ y=pr.bottom-wr.top+14; below=true; }
+    // above the dot, or below it for the lane that hangs down, inside the wrapper; the other way when there is no room
+    const wr=wrap.getBoundingClientRect(), pr=p.firstElementChild.getBoundingClientRect(), nav=document.querySelector('.nav');
+    const cx=pr.left+pr.width/2-wr.left, tw=tip.offsetWidth, th=tip.offsetHeight, lim=(nav?nav.getBoundingClientRect().bottom:0)+6;
+    const x=Math.max(4,Math.min(wr.width-tw-4,cx-tw/2)), down=pr.bottom+th+20<innerHeight, below=pr.top-th-14<lim||(d.b.lane==='ext'&&down);
     tip.classList.toggle('below',below);
-    tip.style.setProperty('--tx',x+'px'); tip.style.setProperty('--ty',y+'px');
-    tip.style.setProperty('--ax',(cx-x)+'px'); tip.style.setProperty('--ox',(cx-x)+'px');
-    requestAnimationFrame(()=>tip.classList.add('show'));
-    if(cur){ const c=p.querySelector('.core'); cur.setAttribute('transform',`translate(${c.getAttribute('cx')},0)`); curYr.textContent=d.swarm?'LJS 51':d.year; cur.classList.add('on'); }
+    tip.style.setProperty('--tx',x+'px'); tip.style.setProperty('--ty',(below?pr.bottom-wr.top+14:pr.top-wr.top-th-14)+'px');
+    tip.style.setProperty('--ox',(cx-x)+'px');
+    requestAnimationFrame(()=>{ if(hot===d) tip.classList.add('show'); });
   }
   function hide(){
     if(pinned) return;
-    tip.classList.remove('show'); if(hot) hot.classList.remove('hot'); hot=null; svg.classList.remove('dim'); if(cur) cur.classList.remove('on');
+    tip.classList.remove('show'); if(hot) hot.p.classList.remove('hot'); hot=null; cur.classList.remove('on'); svg.classList.remove('link');
   }
-  pts.forEach(p=>{
-    p.addEventListener('pointerenter',e=>{ if(e.pointerType!=='touch' && !pinned) show(p); });
-    p.addEventListener('pointerleave',e=>{ if(e.pointerType!=='touch') hide(); });
-    p.addEventListener('focus',()=>{ if(!pinned) show(p); });
-    p.addEventListener('blur',hide);
-    p.addEventListener('click',e=>{
-      // touch: first tap pins the card, second tap on the same dot follows the link
-      if(matchMedia('(hover:none)').matches && pinned!==p){ e.preventDefault(); pinned=null; show(p); pinned=p; tip.classList.add('pinned'); }
-    });
+  // the dot closest to the pointer, within reach, so nobody has to land on a six-pixel mark
+  function nearest(e){
+    const m=svg.getScreenCTM(); if(!m) return null;
+    const x=(e.clientX-m.e)/m.a, y=(e.clientY-m.f)/m.d, reach=Math.max(13,(touch?22:12)/m.a);
+    let best=null, bd=reach*reach;
+    for(const b of bins){ const s=b.slots[0]; if(Math.abs(s[0]-x)>130) continue;
+      for(const d of b.shown){ const at=d.at||[d.x,d.y], q=(at[0]-x)**2+(at[1]-y)**2; if(q<bd){ bd=q; best=d; } } }
+    return best;
+  }
+  svg.addEventListener('pointerdown',e=>{ touch=e.pointerType==='touch'; });
+  svg.addEventListener('pointermove',e=>{ if(e.pointerType==='touch'||pinned) return; touch=false; const d=nearest(e); if(d){ if(d!==hot) show(d); } else hide(); });
+  svg.addEventListener('pointerleave',e=>{ if(e.pointerType!=='touch') hide(); });
+  svg.addEventListener('click',e=>{
+    if(e.detail===0 || e.target.closest('a.cap')) return;                         // Enter on a focused dot: the link itself
+    const d=nearest(e);
+    if(touch && pinned!==d){ e.preventDefault(); pinned=null; if(d){ show(d); pinned=d; } else hide(); return; }
+    if(!d || e.target.closest('a.pt')===d.p) return; // on the dot: the browser follows the link
+    e.preventDefault();
+    const h=d.p.getAttribute('href'); if(!h) return;
+    if(e.ctrlKey||e.metaKey||e.shiftKey) window.open(h,'_blank','noopener'); else location.href=h;
   });
-  document.addEventListener('click',e=>{ if(pinned && !pinned.contains(e.target) && !tip.contains(e.target)){ pinned=null; tip.classList.remove('pinned'); hide(); } });
+  document.addEventListener('click',e=>{ if(pinned && !svg.contains(e.target) && !tip.contains(e.target)){ pinned=null; hide(); } });
   document.addEventListener('keydown',e=>{ if(e.key==='Escape' && hot){ pinned=null; hide(); } });
   window.addEventListener('resize',()=>{ pinned=null; hide(); });
-  // legend chips isolate one or more outcomes
-  const legend=document.querySelector('.sb-legend');
-  if(legend) legend.addEventListener('click',e=>{
-    const b=e.target.closest('.lg'); if(!b) return;
-    b.setAttribute('aria-pressed', b.getAttribute('aria-pressed')==='true' ? 'false' : 'true');
-    const on=[...legend.querySelectorAll('.lg[aria-pressed=true]')].map(x=>x.dataset.cat);
-    legend.classList.toggle('filtering',on.length>0);
-    pts.forEach(p=>p.classList.toggle('off', on.length>0 && !on.includes(p.dataset.cat)));
-    // the kept dots fall to the axis: re-stack them in the lowest free lanes (same greedy rule as _build_stats.py)
-    const lanes=[];
-    pts.map(p=>{ const c=p.querySelector('.core'); return {p, x:+c.getAttribute('cx'), y:+c.getAttribute('cy'), base:+c.getAttribute('cy')+parseFloat(p.style.getPropertyValue('--dy'))}; })
-      .sort((a,b)=>a.x-b.x).forEach(d=>{
-        d.p.style.setProperty('--wave',(d.x/1000*260|0)+'ms');
-        if(!on.length || d.p.dataset.swarm || d.p.classList.contains('off')){ d.p.style.removeProperty('--fall'); return; }
-        let li=lanes.findIndex(last=>d.x-last>=11); if(li<0){ li=lanes.length; lanes.push(0); } lanes[li]=d.x;
-        d.p.style.setProperty('--fall',(d.base-9-li*13-d.y)+'px');
-      });
+  box.addEventListener('scroll',()=>{ pinned=null; hide(); },{passive:true});
+
+  // keyboard: the chart is one tab stop; left and right change decade, up and down walk the stack, across lanes at its ends
+  let stop=null;
+  const setStop=d=>{ if(stop) stop.p.setAttribute('tabindex','-1'); stop=d; if(d) d.p.setAttribute('tabindex','0'); };
+  const first=()=>{ const b=bins.find(b=>b.shown.length); setStop(b?b.shown[0]:null); };
+  first();
+  svg.addEventListener('focusin',e=>{ const d=of.get(e.target.closest('.pt')); if(d && !pinned){ setStop(d); if(e.target.matches(':focus-visible')) show(d); } });
+  svg.addEventListener('focusout',hide);
+  svg.addEventListener('keydown',e=>{
+    const d=of.get(document.activeElement); if(!d) return;
+    const step={ArrowLeft:-1,ArrowRight:1}[e.key], i=d.b.shown.indexOf(d); let go=null;
+    if(step){ const lane=bins.filter(b=>b.lane===d.b.lane && b.shown.length), b=lane[lane.indexOf(d.b)+step]; if(b) go=b.shown[Math.min(i,b.shown.length-1)]; }
+    else if(e.key==='ArrowUp'||e.key==='ArrowDown'){
+      const out=(e.key==='ArrowUp')!==(d.b.lane==='ext'); go=d.b.shown[i+(out?1:-1)];
+      if(!go){ const same=['key','ext','no'].map(l=>bins.find(b=>b.lane===l&&b.name===d.b.name&&b.shown.length)).filter(Boolean), b=same[same.indexOf(d.b)+(e.key==='ArrowUp'?-1:1)];
+        if(b) go=b.shown[(b.lane==='ext')===(e.key==='ArrowDown')?0:b.shown.length-1]; } }
+    else return;
+    e.preventDefault(); if(go) go.p.focus();
   });
+
+  // filter: the kept dots close up toward the axis, the rest fade
+  return on=>{
+    pinned=null; hide();
+    bins.forEach(b=>{
+      b.shown=b.dots.filter(d=>{ const keep=!on.length||on.includes(d.p.classList[1].slice(2)); d.p.classList.toggle('off',!keep); return keep; });
+      b.shown.forEach((d,i)=>{ const s=b.slots[i]; d.at=s; d.p.style.transform=s[0]===d.x&&s[1]===d.y?'':`translate(${(s[0]-d.x).toFixed(1)}px,${(s[1]-d.y).toFixed(1)}px)`; });
+    });
+    svg.classList.toggle('filtered',on.length>0); first();
+  };
   }
 })();
 

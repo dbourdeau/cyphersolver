@@ -194,7 +194,5 @@ def render(items, profiles, open_ciphers):
 <p><strong>Ciphertext-only solves.</strong> We usually count one solve per case. When a case mixes methods, we count it only after a review, and only if the key itself came from the ciphertext. A fresh solve of a previously deciphered message counts if it starts from the ciphertext alone.</p>
 <p>The three totals overlap. For example, the eight Sarzana letters count as eight partial readings, one complete key and one partial ciphertext-only solve.</p>
 <p><a href="progress.json">Download the counts and source IDs (JSON)</a> · <a href="https://github.com/dbourdeau/cyphersolver/blob/main/PROGRESS.md">Counting rules</a></p>
-</details></div>
-<h3>Results by method</h3>
-<p class="sb-lede">The charts count entries in the results ledger, not solves or messages. One entry can cover several messages.</p>'''
+</details></div>'''
     return hero, details

@@ -103,164 +103,177 @@ def load():
                               href=m.group(1) if m else ''))
     return items
 
+# The three lanes of the chart and the three columns of its key: (key, methods in stacking order from the axis, name)
+FAMILIES = [('key', ('ct', 'extpt', 'adjpt'), 'Key recovered'),
+            ('ext', ('extkey', 'known', 'deciph'), 'Existing key or decipherment used'),
+            ('no', ('notsolved', 'active', 'na'), 'Not solved, open or not a cipher')]
+ORDER = [c for _, cats, _ in FAMILIES for c in cats]
+LANE = {c: k for k, cats, _ in FAMILIES for c in cats}
+SCALE0 = 1400                     # decades are drawn to scale from here; the few earlier entries share one panel
+
+def on_timeline(items):
+    return [it for it in items if it['year'] and not it['name'].startswith(OFF_TIMELINE)]
+
+def loosely_dated(it):
+    """The year was read off a century or a decade ("16th century", "c.1950s"), so the entry sits at its middle."""
+    return str(it['year']) not in it['date'] and not any(it['name'].startswith(k) for k in YEAR_BRACKET)
+
 def timeline_svg(items):
-    dated = [it for it in items if it['year'] and not it['name'].startswith(OFF_TIMELINE)]
+    """One dot per entry on an even time axis. Every decade is a stack two dots wide: keys recovered rise from the axis,
+    entries that used an existing key or decipherment hang below it, the rest stand in a strip of their own underneath.
+    Within a stack the methods run in ORDER from the axis outward, so each forms one block of its colour."""
+    dated = on_timeline(items)
     companions = {'ljs51-tree-script.html': '63v.trees', 'ljs51f48r.html': '48r.8',
                   'qaysarani1350.html': '106v.6'}
     def folio_order(item):
         folio = companions.get(item['href'], item['href'].removeprefix('ljs51-cipher-'))
         number, side, entry = re.match(r'(\d+)([rv])[.-](\d+|trees)', folio).groups()
         return int(number), side, int(entry) if entry.isdigit() else float('inf')
-    corpus = sorted((it for it in dated if it['href'].startswith('ljs51-cipher-')
-                     or it['href'] in companions), key=folio_order)
-    regular = [it for it in dated if it not in corpus]
-    x0, x1 = min(1480, min(it['year'] for it in dated) // 50 * 50 - 10), 2000
-    c0 = (x0 // 100 + 1) * 100          # first century line on the axis
-    W, top, r = 800, 34, 4.6      # 800 units across the text column: the dots draw larger and the mounds stand taller than at 1000
-    # Piecewise-linear axis: each half-century gets width in proportion to 1 + count**0.85, so the crowded
-    # sixteenth century is spread out and the empty fifteenth and nineteenth are compressed. Every 50-year line is
-    # drawn, so the uneven spacing stays visible.
-    edges = list(range(x0 // 50 * 50, x1 + 1, 50))
-    # a floor of 8 per half-century keeps the sparse early centuries wide enough to show their few dots apart from the
-    # edge (the c. 1350 qaysarani1350 dot was pressed against the left end with the 13th-c. swords, 16 Nov 2026)
-    wts = [max(8, 1 + sum(1 for it in regular if a <= it['year'] < a + 50) ** .85) for a in edges[:-1]]
-    if corpus:
-        # The range belongs to the collection. Horizontal offsets within it
-        # show folio order and do not assign dates to individual ciphers.
-        cuts = sorted(set(edges + [1330, 1361]))
-        densities = [(wts[bisect_right(edges,a)-1] / 50) * (b-a)
-                     for a,b in zip(cuts, cuts[1:])]
-        ordinary = sum(w for a,w in zip(cuts,densities) if not 1330 <= a < 1361)
-        wts = [(b-a)*192/31 if 1330 <= a < 1361 else w*(W-60-192)/ordinary
-               for a,b,w in zip(cuts,cuts[1:],densities)]
-        edges = cuts
-    acc = [0.0]
-    for w in wts: acc.append(acc[-1] + w)
-    def X(y):
-        y = min(max(y, edges[0]), edges[-1]); k = min(bisect_right(edges,y)-1, len(wts)-1)
-        f = (acc[k] + (y - edges[k]) / (edges[k+1]-edges[k]) * wts[k]) / acc[-1]
-        return 30 + f * (W - 60)
-    # beeswarm: each dot drops to the lowest height where it clears every dot already placed (2-D distance), so
-    # neighbouring stacks interlock instead of each 11-px window building its own column
-    gap, placed = 2 * r + 1.2, []
-    # a dot may also slide sideways (up to 3 gaps) when that keeps it lower, so a pile of same-year rows spreads
-    # into a mound rather than a spike; sideways costs 1.5x height, so dots stay near their year
-    def lowest(x):
-        near = [(px, h0) for _, px, h0 in placed if abs(px - x) < gap]
-        for cand in sorted({0.0} | {h0 + ((gap ** 2 - (px - x) ** 2) ** .5) for px, h0 in near}):
-            if all((px - x) ** 2 + (h0 - cand) ** 2 >= gap ** 2 - 1e-6 for px, h0 in near):
-                return cand
-    band_left, band_right = X(1330), X(1361)
-    for it in sorted(regular, key=lambda d: d['year']):
-        x0_ = X(it['year'])
-        best = min(((lowest(x0_ + d) + 1.5 * abs(d), x0_ + d) for d in (k * gap / 4 for k in range(-12, 13))
-                    if 30 <= x0_ + d <= W - 30
-                    and (not corpus or not band_left-r < x0_+d < band_right+r)),
-                   default=None)
-        if best is None:
-            x = band_left-r if it['year'] < 1345 else band_right+r
-            placed.append((it, x, lowest(x)))
-            continue
-        x = best[1]; h = lowest(x)
-        placed.append((it, x, h))
-    swarm_height = 0
-    if corpus:
-        # An uneven mound, not a lattice (29 Nov 2026): column heights follow a lumpy bump, and each dot gets a small
-        # offset from a hash of its page, so the layout is the same on every build. Folio order still runs left to right.
-        import math, zlib
-        columns, pitch, n_all = 24, 7.5, len(corpus)
-        jit = lambda it, salt: (zlib.crc32((it['href'] + salt).encode()) % 1000) / 1000 - .5     # -0.5 .. 0.5, fixed per page
-        bump = [math.sin(math.pi * (c + .5) / columns) ** 1.4 * (1 + .7 * jit({'href': 'col%d' % c}, 'h')) for c in range(columns)]
-        counts = [max(1, round(n_all * b / sum(bump))) for b in bump]
-        counts[bump.index(max(bump))] += n_all - sum(counts)          # rounding goes to the tallest column
-        n = 0
-        for col, k in enumerate(counts):
-            for row in range(k):
-                it = corpus[n]; n += 1
-                x = band_left + 7 + pitch * (col + .5) + 2.6 * jit(it, 'x') + (pitch * .25 if row % 2 else -pitch * .25)
-                x = min(max(x, band_left + 4), band_right - 4)
-                h = row * pitch * .8 + 1.6 * jit(it, 'y') + 1.2
-                placed.append((it, x, max(h, 0)))
-        swarm_height = max(h for it_, x_, h in placed[-n_all:])
-    hmax = max(h for _, _, h in placed)
-    base = top + hmax + 2 * r + 12
-    H = round(base + 30)
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" class="tl" viewBox="0 0 {W} {H}" role="group" aria-label="Timeline of linked ciphers, coloured by outcome" preserveAspectRatio="xMidYMid meet">']
-    out.append('<defs><filter id="tlglow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3.2"/></filter>'
-               '<linearGradient id="tlfade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity="0"/>'
-               '<stop offset="1" stop-color="currentColor" stop-opacity=".07"/></linearGradient></defs>')
-    for k, c in enumerate(range(c0 - 100, 2000, 100)):   # alternating century bands with a faint era label
-        a, b = max(30, X(c)), X(c + 100)
-        if k % 2 == 0:
-            out.append(f'<rect class="band" x="{a:.1f}" y="{top-18}" width="{b-a:.1f}" height="{base-top+18}" fill="url(#tlfade)"/>')
-        if b - a >= 56 and not (corpus and c == 1300):       # the manuscript range has its own label
-            out.append(f'<text class="era" x="{(a+b)/2:.1f}" y="{top-6}" text-anchor="middle">{c//100+1}th c.</text>')
-    for c in range(c0 - 50, 2001, 50):
+    is_ljs = lambda it: it['href'].startswith('ljs51-cipher-') or it['href'] in companions
+    W, PITCH, R, COLS = 1200, 7.2, 3.1, 2
+    LJS_COLS, EARLY_COLS = 13, 3
+    x_early, x_ljs = 18, 18 + EARLY_COLS * PITCH + 13       # left edges of the two stacks in the early panel
+    panel_r = x_ljs + LJS_COLS * PITCH + 10
+    x0, x1 = panel_r + 34, W - 34                           # the scaled axis, SCALE0 to 2000
+    dw = (x1 - x0) / ((2000 - SCALE0) / 10)
+    X = lambda y: x0 + (y - SCALE0) / 10 * dw
+    # bins: label -> (left edge of the stack, columns); an entry's bin is LJS 51, "before 1400" or its decade
+    bins = {'early': (x_early, EARLY_COLS), 'ljs51': (x_ljs, LJS_COLS)}
+    for d in range(SCALE0, 2000, 10):
+        bins[f'{d}s'] = (X(d) + (dw - COLS * PITCH) / 2, COLS)
+    def bin_of(it):
+        return 'ljs51' if is_ljs(it) else 'early' if it['year'] < SCALE0 else f"{it['year'] // 10 * 10}s"
+    stacks = {}
+    for it in dated:
+        stacks.setdefault((LANE[it['cat']], bin_of(it)), []).append(it)
+    for (_, b), its in stacks.items():
+        its.sort(key=lambda it: (ORDER.index(it['cat']), folio_order(it) if b == 'ljs51' else (it['year'],), it['name']))
+    rows = lambda lane: max((-(-len(v) // bins[b][1]) for (l, b), v in stacks.items() if l == lane), default=0)
+    BAND = 34                                               # the axis band between the two lanes, with the years in it
+    top = 30
+    base_up = top + rows('key') * PITCH + 4                 # baseline of the upper lane
+    base_down = base_up + BAND
+    base_no = base_down + rows('ext') * PITCH + 46 + rows('no') * PITCH
+    H = round(base_no + 28)
+    e = lambda v: html.escape(str(v), quote=True)
+    n_lane = {k: sum(1 for it in dated if LANE[it['cat']] == k) for k, _, _ in FAMILIES}
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" class="tl" viewBox="0 0 {W} {H}" role="group" preserveAspectRatio="xMidYMid meet" '
+           f'aria-label="{len(dated)} entries by decade: {n_lane["key"]} with the key recovered above the axis, {n_lane["ext"]} that used an existing key or decipherment below it, '
+           f'{n_lane["no"]} others in a strip underneath. Arrow keys move between entries, Enter opens one.">']
+    # the panel for everything before the scaled axis starts
+    out.append(f'<rect class="early" x="6" y="{top - 22}" width="{panel_r - 6:.1f}" height="{H - top + 14}" rx="8"/>')
+    out.append(f'<text class="cap" x="16" y="{top - 3}">Before {SCALE0}</text>')
+    # count lines: each row of a decade is two entries
+    for lane, base, sign in (('key', base_up, -1), ('ext', base_down, 1)):
+        most = max(len(v) for (l, b), v in stacks.items() if l == lane and b not in ('early', 'ljs51'))
+        for k in range(20, most + 1, 20):
+            y = base + sign * (k / COLS * PITCH + .5)
+            out.append(f'<line class="grid" x1="{x0:.1f}" y1="{y:.1f}" x2="{x1:.1f}" y2="{y:.1f}"/><text class="tick" x="{x1 + 6:.1f}" y="{y + 4:.1f}">{k}</text>')
+    for c in range(SCALE0, 2001, 100):                      # centuries: a hairline through the lanes, the year in the band
         x = X(c)
-        if x < 30: continue
-        out.append(f'<line x1="{x:.1f}" y1="{top-2}" x2="{x:.1f}" y2="{base}" class="grid{" major" if c % 100 == 0 else ""}"/>')
-    if corpus:
-        band_top = base - 16 - swarm_height
-        out.append(f'<g pointer-events="none"><title>LJS 51. Folio order within a shared date range.</title>'
-                   f'<rect x="{band_left:.1f}" y="{band_top:.1f}" width="{band_right-band_left:.1f}" height="{base-band_top:.1f}" rx="5" fill="currentColor" opacity=".055"/>'
-                   f'<text class="era" x="{(band_left+band_right)/2:.1f}" y="{band_top-6:.1f}" text-anchor="middle">LJS 51 · c. 1330–1361</text></g>')
-    out.append(f'<line x1="30" y1="{base}" x2="{W-30}" y2="{base}" class="axis"/>')
-    for c in range(c0, 2001, 100):
-        x = X(c)
-        out.append(f'<line x1="{x:.1f}" y1="{base-4}" x2="{x:.1f}" y2="{base+4}" class="axis"/>')
-        if c == 2000 or X(c + 100) - x >= 34:              # a year that would run into the next one goes unlabelled
-            out.append(f'<text x="{x:.1f}" y="{base+18}" class="tick" text-anchor="middle">{c}</text>')
-    out.append(f'<g class="cursor" aria-hidden="true"><line class="cur-line" x1="0" x2="0" y1="{top-2}" y2="{base}"/>'
-               f'<rect class="cur-box" x="-19" y="{base+5}" width="38" height="17" rx="4"/><text class="cur-yr" x="0" y="{base+17.5}" text-anchor="middle"></text></g>')
-    tip_data = []   # tooltip text, loaded by site.js from timeline.json so the page does not carry it per dot
-    for n, (it, x, h) in enumerate(placed):
-        y = round(base - 9 - h, 1)
-        e = lambda v: html.escape(v, quote=True)
-        title = e(f"{it['name']} ({it['date']}): {LABEL[it['cat']]}")
-        cluster = it in corpus
-        radius = 3.35 if cluster else r
-        year = '1330–1361' if cluster else it["year"]
-        attrs = f' data-i="{n}" data-year="{year}" data-cat="{it["cat"]}"'
-        if cluster:
-            attrs += ' data-swarm="ljs51"'
-        tip_data.append({'name': it['name'][:130], 'date': it['date'], 'note': it['note'][:230], 'notehead': it['notehead'], 'when': it['when'], 'whenhead': it['whenhead'], 'label': LABEL[it['cat']]})
-        dot = (f'<circle class="halo" cx="{x:.1f}" cy="{y}" r="{radius+2.5}" fill="{COLOR[it["cat"]]}" pointer-events="none" filter="url(#tlglow)"/>'
-               f'<circle class="core" cx="{x:.1f}" cy="{y}" r="{radius}" fill="{COLOR[it["cat"]]}"/>')
-        style = f' style="--i:{n};--dy:{base - y}px"'
-        if it['href']:
-            href = 'ljs51-tree-script.html#letter-sign-cipher' if it['href'] == 'ljs51-cipher-63v-1.html' else it['href']
-            out.append(f'<a class="pt {it["cat"]}" href="{href}" aria-label="{title}"{attrs}{style}>{dot}</a>')
+        out.append(f'<line class="cent" x1="{x:.1f}" y1="{top - 6}" x2="{x:.1f}" y2="{base_up + 5:.1f}"/><line class="cent" x1="{x:.1f}" y1="{base_down - 5:.1f}" x2="{x:.1f}" y2="{base_no}"/>')
+        out.append(f'<text class="yr" x="{x:.1f}" y="{base_up + BAND / 2 + 5:.1f}" text-anchor="middle">{c}</text>')
+    for base in (base_up, base_down, base_no):
+        out.append(f'<line class="axis" x1="{x0:.1f}" y1="{base:.1f}" x2="{x1:.1f}" y2="{base:.1f}"/><line class="axis" x1="14" y1="{base:.1f}" x2="{panel_r - 8:.1f}" y2="{base:.1f}"/>')
+    # lane names, in the empty early decades of each lane
+    n_all = {k: sum(1 for it in items if LANE[it['cat']] == k) for k, _, _ in FAMILIES}
+    name = {k: v for k, _, v in FAMILIES}
+    lx = x0 + 12
+    out.append(f'<text class="lane" x="{lx:.1f}" y="{top + 16}">{name["key"]}</text>')
+    ext_y = base_down + rows('ext') * PITCH - 6
+    out.append(f'<text class="lane" x="{lx:.1f}" y="{ext_y:.1f}">{name["ext"]}</text>')
+    out.append(f'<text class="lane" x="{lx:.1f}" y="{base_no - rows("no") * PITCH - 6:.1f}">{name["no"]}</text>')
+    out.append(f'<a class="cap" href="ljs51corpus.html"><text x="{x_ljs:.1f}" y="{base_up + 14.5:.1f}">LJS 51<tspan class="more"> casebook</tspan></text><text x="{x_ljs:.1f}" y="{base_up + 28.5:.1f}">c. 1330–1361</text></a>')
+    # the tallest decades of each lane carry their count
+    for lane, base, sign in (('key', base_up, -1), ('ext', base_down, 1)):
+        dec = {b: len(v) for (l, b), v in stacks.items() if l == lane and b not in ('early', 'ljs51')}
+        if not dec: continue
+        most = max(dec.values())
+        peaks = [b for b in dec if dec[b] == most]
+        depth = -(-most // COLS) * PITCH
+        if lane == 'key':                                    # in words, in the empty space left of the first of them
+            its = [it for b in peaks for it in stacks[lane, b]]
+            lead = max(FAMILIES[0][1], key=lambda c: sum(it['cat'] == c for it in its))
+            x, y = bins[peaks[0]][0] - 9, base - depth + 10
+            out.append(f'<text class="peak" x="{x:.1f}" y="{y:.1f}" text-anchor="end">{" and ".join(peaks)}: {most}{" each" if len(peaks) > 1 else ""}</text>'
+                       f'<text class="peak sub" x="{x:.1f}" y="{y + 17:.1f}" text-anchor="end">{sum(it["cat"] == lead for it in its)} of the {len(its)}: {LABEL[lead]}</text>')
         else:
-            out.append(f'<g class="pt {it["cat"]}" tabindex="0" aria-label="{title}"{attrs}{style}>{dot}</g>')
-    (pathlib.Path(__file__).parent / 'timeline.json').write_text(json.dumps(tip_data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+            out.append(f'<text class="peak" x="{bins[peaks[0]][0] + COLS * PITCH / 2:.1f}" y="{base + depth + 15:.1f}" text-anchor="middle">{most}</text>')
+    out.append(f'<g class="cursor" aria-hidden="true"><line class="cur-line" y1="{top - 6}" y2="{base_no}"/>'
+               f'<rect class="cur-box" x="-24" y="{base_up + 7:.1f}" width="48" height="20" rx="4"/><text class="cur-yr" x="0" y="{base_up + BAND / 2 + 5:.1f}" text-anchor="middle"></text></g>')
+    tip_data = []   # tooltip text, loaded by site.js from timeline.json so the drawing does not carry it per dot
+    seq = {b: i for i, b in enumerate(bins)}
+    for lane, base, sign in (('key', base_up, -1), ('ext', base_down, 1), ('no', base_no, -1)):
+        for b in sorted((b for l, b in stacks if l == lane), key=seq.get):
+            left, cols = bins[b]
+            dots = []
+            for i, it in enumerate(stacks[lane, b]):
+                x, y = left + (i % cols + .5) * PITCH, base + sign * ((i // cols + .5) * PITCH + .5)
+                n = len(tip_data)
+                dot = f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{R}"/>'
+                href = 'ljs51-tree-script.html#letter-sign-cipher' if it['href'] == 'ljs51-cipher-63v-1.html' else it['href']
+                dots.append(f'<a class="pt m-{it["cat"]}" href="{e(href)}" tabindex="-1" data-i="{n}">{dot}</a>' if href
+                            else f'<g class="pt m-{it["cat"]}" role="img" tabindex="-1" data-i="{n}">{dot}</g>')
+                tip_data.append({'name': it['name'][:130], 'date': it['date'], 'note': it['note'][:230], 'notehead': it['notehead'], 'when': it['when'], 'whenhead': it['whenhead'],
+                                 'label': LABEL[it['cat']], 'year': '1330–1361' if b == 'ljs51' else it['year'], 'read': it['read'] or ''})
+            out.append(f'<g class="bin f-{lane}" data-bin="{b}" style="--i:{seq[b]}">{"".join(dots)}</g>')
+    (HERE / 'timeline.json').write_text(json.dumps(tip_data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     out.append('</svg>')
     # The drawing is most of the page's weight and too small to use on a phone, so it lives in timeline.svg:
     # site.js fetches it into the wrapper on a screen wide enough to show it, and a phone gets century_mini() instead.
     svg = '\n'.join(out)
-    (pathlib.Path(__file__).parent / 'timeline.svg').write_text(svg, encoding='utf-8', newline='\n')
+    (HERE / 'timeline.svg').write_text(svg, encoding='utf-8', newline='\n')
     stamp = hashlib.sha1(svg.encode('utf-8')).hexdigest()[:8]
     return ('<button type="button" class="tl-expand jsonly" aria-expanded="false" aria-controls="linked-timeline">Show clickable timeline</button>'
-            f'<div id="linked-timeline" class="tlwrap" data-src="timeline.svg?v={stamp}" style="aspect-ratio:{W}/{H}"><div class="tltip" role="tooltip" hidden></div></div>\n'
+            f'<div id="linked-timeline" class="tlwrap" data-src="timeline.svg?v={stamp}"><div class="tlbox" style="aspect-ratio:{W}/{H}"></div><div class="tltip" role="tooltip" hidden></div></div>\n'
             '<noscript><style>.tlwrap{display:none}.tl-mini{display:flex}</style></noscript>')
 
-FAMILIES = [(('ct', 'extpt', 'adjpt'), 'var(--green)', 'keys recovered'), (('extkey', 'known', 'deciph'), 'var(--violet)', 'with an existing key or decipherment'),
-            (('notsolved',), 'var(--red)', 'not solved'), (('active', 'na'), 'var(--muted)', 'in progress or not a cipher')]
+CENTURIES = [('early', 'before 1400', '&lt;1400')] + [(f'{c}00s', f'{c}00s', f'{c}00s') for c in range(14, 20)]
+century_key = lambda y: 'early' if y < 1400 else f'{y // 100}00s'
+
+def method_key(items, attempted):
+    """The chart's key, which is also its filter: one column per family, one bar per method, all bars on one scale."""
+    n = {c: sum(1 for it in items if it['cat'] == c) for c in ORDER}
+    top = max(n.values())
+    pc = lambda k: f'{100 * k / attempted:.0f}%' if attempted else '0%'
+    out = ['<div class="sb-key" role="group" aria-label="Entries by method; choose methods to filter the chart">']
+    for fam, cats, name in FAMILIES:
+        cats = [c for c in cats if n[c]]
+        if not cats: continue
+        total = sum(n[c] for c in cats)
+        share = f' <small>{pc(total)}</small>' if fam != 'no' else ''
+        out.append(f'<div class="kf f-{fam}"><button type="button" class="kh" data-cats="{" ".join(cats)}" aria-pressed="false"><b>{total}</b>{share}<span>{name}</span></button>')
+        for c in cats:
+            small = '' if c in ('active', 'na') else pc(n[c])
+            out.append(f'<button type="button" class="lg m-{c}" data-cat="{c}" aria-pressed="false"><span class="nm">{LABEL[c]}</span><span class="n">{n[c]}</span><small>{small}</small>'
+                       f'<i aria-hidden="true"><i style="width:{100 * n[c] / top:.1f}%"></i></i></button>')
+        out.append('</div>')
+    out.append('</div>')
+    return '\n'.join(out)
+
+def method_table(items):
+    """The same counts as a table, century by method, for anyone the drawing does not serve."""
+    drawn = {id(it) for it in on_timeline(items)}
+    cols = [c for c in ORDER if any(it['cat'] == c for it in items)]
+    groups = [(f'<a href="writeups.html#century={k}&amp;src=page">{name}</a>', [it for it in items if id(it) in drawn and century_key(it['year']) == k]) for k, name, _ in CENTURIES]
+    groups.append(('no date, or off the axis', [it for it in items if id(it) not in drawn]))
+    row = lambda head, its, tag='th': (f'<tr><th scope="row">{head}</th>' + ''.join(f'<td>{sum(1 for it in its if it["cat"] == c) or "–"}</td>' for c in cols) + f'<td><b>{len(its)}</b></td></tr>')
+    return ('<details class="sb-table"><summary>The numbers as a table</summary><div class="sb-scroll" tabindex="0" role="region" aria-label="Entries by century and method"><table>'
+            '<thead><tr><th scope="col">Century</th>' + ''.join(f'<th scope="col">{LABEL[c]}</th>' for c in cols) + '<th scope="col">all</th></tr></thead><tbody>'
+            + ''.join(row(h, its) for h, its in groups if its) + '</tbody><tfoot>' + row('all entries', items) + '</tfoot></table></div></details>')
 
 def century_mini(items):
-    """The phone's stand-in for the timeline: one column per century, stacked by outcome family, each a link to
-    that century's write-ups (the keys are the Century filter's on writeups.html)."""
-    dated = [it for it in items if it['year'] and not it['name'].startswith(OFF_TIMELINE)]
-    key = lambda y: 'early' if y < 1400 else f'{y // 100}00s'
-    cols = [('early', 'before 1400', '&lt;1400')] + [(f'{c}00s', f'{c}00s', f'{c}00s') for c in range(14, 20)]
-    by = {k: [it for it in dated if key(it['year']) == k] for k, _, _ in cols}
+    """The phone's stand-in for the timeline: one column per century, stacked by method, each a link to
+    that century's write-ups (the keys are the Century filter's on writeups.html). The key above filters it too."""
+    by = {k: [it for it in on_timeline(items) if century_key(it['year']) == k] for k, _, _ in CENTURIES}
     top = max(len(v) for v in by.values())
-    out = ['<div class="tl-mini" role="group" aria-label="Entries by century and outcome">']
-    for k, name, label in cols:
+    out = [f'<div class="tl-mini" role="group" aria-label="Entries by century and method" data-top="{top}">']
+    for k, name, label in CENTURIES:
         its = by[k]
         if not its: continue
-        fam = [(sum(1 for it in its if it['cat'] in cats), colour, what) for cats, colour, what in FAMILIES]
-        segs = ''.join(f'<i style="flex:{n};background:{colour}"></i>' for n, colour, _ in fam if n)
-        said = ', '.join(f'{n} {what}' for n, _, what in fam if n)
+        count = {c: sum(1 for it in its if it['cat'] == c) for c in ORDER}
+        segs = ''.join(f'<i data-cat="{c}" data-n="{n}" style="flex:{n};background:{COLOR[c]}"></i>' for c, n in count.items() if n)
+        said = ', '.join(f'{sum(count[c] for c in cats)} {what[0].lower() + what[1:]}' for _, cats, what in FAMILIES)
         out.append(f'<a href="writeups.html#century={k}&amp;src=page" aria-label="{name}: {len(its)} entries; {said}">'
                    f'<span class="tmb"><span class="n">{len(its)}</span><span class="col" style="--h:{100 * len(its) / top:.1f}">{segs}</span></span>'
                    f'<span class="c">{label}</span></a>')
@@ -272,15 +285,9 @@ def build(items):
     total = len(items)
     attacked = total - n['na'] - n['active']
     unread = sum(it['read'] == 'none' for it in items)
-    span = [it['year'] for it in items if it['year'] and not it['name'].startswith(OFF_TIMELINE)]
-    order = ['ct', 'extpt', 'adjpt', 'extkey', 'known', 'deciph', 'notsolved', 'active', 'na']     # three families, then the rest
-    pc = lambda k, d: f'{100 * k / d:.0f}%' if d else '0%'     # share, whole percent
-    share = lambda c: '' if c in ('active', 'na') else f' ({pc(n[c], attacked)})'      # every percentage is of the attempted entries
-    bar = ''.join(
-        f'<span class="seg {c}" style="flex:{n[c]};background:{COLOR[c]}" title="{n[c]} {LABEL[c]}{share(c)}"></span>'
-        for c in order if n[c])
-    legend = ''.join(
-        f'<button type="button" class="lg" data-cat="{c}" aria-pressed="false"><i style="background:{COLOR[c]}"></i>{n[c]} {LABEL[c]}' + ('' if c in ('active', 'na') else f' <small>{pc(n[c], attacked)}</small>') + '</button>' for c in order if n[c])
+    drawn = on_timeline(items)
+    span = [it['year'] for it in drawn]
+    loose = sum(map(loosely_dated, drawn))
     lines = []
     lines.append('<!-- stats:start -->')
     lines.append('<section class="scoreboard" id="scoreboard" aria-labelledby="sb-h">')
@@ -289,14 +296,20 @@ def build(items):
     import _catalogue_page as C
     hero, details = _progress.render(items, _PROFILES, sum(map(C.is_open, C.DATA["entries"])))
     lines.append(details)
-    lines.append(f'<p class="sb-note lg-only">Every entry by date, {min(span)}&ndash;{max(span)}. Hover or tap a dot for the story; click a category under the bar to isolate it.</p>')
-    lines.append(f'<p class="sb-note sm-only">Entries by century, {min(span)}&ndash;{max(span)}. Tap a century for its write-ups.</p>')
+    lines.append('<h3 id="by-method">Results by method</h3>')
+    lines.append(f'<p class="sb-lede">Of {attacked:,} entries attempted, {sum(n[c] for c in FAMILIES[0][1]):,} had their key recovered, {sum(n[c] for c in FAMILIES[1][1]):,} used an existing key or decipherment and {n["notsolved"]:,} are not solved. '
+                 'The methods are defined in the <a href="glossary.html">glossary</a>. Choose any to filter the chart.</p>')
+    lines.append('<div class="sb-chart">')      # a phone puts the drawing above the key
+    lines.append(method_key(items, attacked))
+    lines.append(f'<p class="sb-note lg-only">One dot is one entry, {min(span)}&ndash;{max(span)}, stacked by decade. Point at a dot for its story and click to read it. <button type="button" class="sb-all" hidden>Show all methods</button></p>')
+    lines.append(f'<p class="sb-note sm-only">Entries by century, {min(span)}&ndash;{max(span)}. Tap a century for its write-ups. <button type="button" class="sb-all" hidden>Show all methods</button></p>')
     lines.append(timeline_svg(items))
     lines.append(century_mini(items))
-    lines.append(f'<div class="sb-bar" role="img" aria-label="Outcomes of {total} entries by method">{bar}</div>')
-    lines.append(f'<details class="sb-methods" open><summary>All {sum(1 for c in order if n[c])} categories</summary><div class="sb-legend">{legend}</div></details>')
-    lines.append(f'<p class="sb-lede">{total} entries<span class="lg-only">, one per row of the results tables</span>, each classed by <a href="glossary.html">how its text was obtained</a>. <span class="lg-only">{n["na"]} turned out not to be ciphers or could not be reached and {n["active"]} are in progress, which leaves {attacked} attempted; every percentage here is of those {attacked}. In {unread} of them the key was recovered or matched but the text does not read.</span><span class="sm-only">Percentages are of the {attacked} attempted.</span></p>')
-    lines.append(f'<p class="sb-foot">Counted from the <a href="https://github.com/dbourdeau/cyphersolver/blob/main/RESULTS.md">results tables</a> by <code>_build_stats.py</code>; regenerated {datetime.date.today():%d %B %Y}. Each row is one result.</p>')
+    lines.append('</div>')
+    lines.append(method_table(items))
+    lines.append(f'<p class="sb-lede sb-count">The chart counts the {total:,} entries of the results ledger, not solves or messages: one entry can cover several messages. {n["na"]} turned out not to be ciphers or could not be reached and {n["active"]} are in progress; percentages are of the other {attacked:,}. In {unread} entries the key was recovered or matched but the text does not read. '
+                 f'{total - len(drawn)} entries have no date or fall outside the axis and are not drawn, and {loose} dated only to a century or decade sit near its middle.</p>')
+    lines.append(f'<p class="sb-foot">Counted from the <a href="https://github.com/dbourdeau/cyphersolver/blob/main/RESULTS.md">results tables</a> by <code>_build_stats.py</code>; regenerated {datetime.date.today():%d %B %Y}.</p>')
     lines.append('</section>')
     lines.append('<!-- stats:end -->')
     return '\n'.join(lines), n, hero

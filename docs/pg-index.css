@@ -459,10 +459,9 @@ body:has(.ms-bg) ul.findings li[data-mirror] > a:last-child {white-space:nowrap}
 /* The research ledger */
 main .scoreboard {border:0;border-radius:0;background:none;box-shadow:none;padding:0;overflow:visible}
 main .scoreboard::before {content:none}
-.scoreboard .tlwrap {border:var(--fine);background:var(--wash);border-radius:var(--r-sm);padding:1rem}
+.scoreboard .tlwrap {border:var(--fine);background:var(--wash);border-radius:var(--r-sm);padding:.7rem}
 main .scoreboard .sb-note,main .ws-intro,main .lb-intro {font:1rem/1.65 var(--ui);color:var(--ink2);margin:0 0 1.5rem;max-width:76ch}
-.scoreboard .sb-bar {margin-top:1.4rem}
-.scoreboard .sb-legend {gap:.65rem 1.45rem}
+main .scoreboard .sb-note {font-size:var(--fs-ui);letter-spacing:0;max-width:none;margin:0 0 .7rem}
 .scoreboard .sb-grid {margin-top:2.1rem;gap:1.8rem}
 main .scoreboard .sb-big {padding:1.25rem .2rem .75rem;border-top-width:2px}
 main .scoreboard .sb-big b {font:400 clamp(2.5rem,4.5vw,4.5rem)/1 var(--display);letter-spacing:-.05em}
@@ -710,7 +709,7 @@ footer .in nav {display:flex;flex-wrap:wrap;gap:.65rem 1.25rem}
   html.js main .folds:not(.open) .fold-hint {font-size:.75rem}
   .scoreboard .sb-grid {gap:.8rem}
   main .scoreboard .sb-big span {font-size:.9rem}
-  main .scoreboard .sb-note,main .ws-intro,main .lb-intro {font-size:.92rem}
+  main .ws-intro,main .lb-intro {font-size:.92rem}
   body:has(.ms-bg) .hb-way {padding:1rem 2.5rem 1rem 1rem;display:flex;flex-direction:row;align-items:center;gap:.85rem}
   body:has(.ms-bg) .hb-way::before {width:42px;height:42px;margin:0}
   body:has(.ms-bg) .hb-way::after {right:1rem;top:50%;transform:translateY(-50%);font-size:1.2rem}
