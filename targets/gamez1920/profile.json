@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "target": "gamez1920",
+  "title": "E. Gámez (Nogales) to General Plutarco Elías Calles (Agua Prieta), April 1920 (FAPECFT CFCC_0020_2821): two cipher passages in a 19-letter monoalphabetic substitution, read in full",
+  "documents": [
+    {
+      "id": "fapecft-cfcc-0020-2821",
+      "read": "read",
+      "shelfmark": "FAPECFT, Fondo Plutarco Elías Calles, CFCC_0020_2821 (El Colegio de México record g732df04d, PDF 44558h98g), pp. 2-6 (cipher pp. 5-6)",
+      "date": "1920-04",
+      "year": 1920,
+      "country": "Mexico",
+      "route": "Nogales, Sonora -> Agua Prieta, Sonora",
+      "language": "Spanish",
+      "pages": 5,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": ["none"],
+        "source": "Handwritten pencil draft/copy with two cipher passages; no contemporary decryption in the file."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "El Colegio de México / FAPECFT scan (300-600 DPI crops)",
+        "image_quality": "fair"
+      },
+      "length": {
+        "tokens": 88,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      }
+    }
+  ],
+  "system": {
+    "types": ["monoalphabetic"],
+    "summary": "Random 19-letter monoalphabetic substitution over Spanish (j represents both n and ñ), with word spaces kept.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 19,
+    "homophones": {"used": false},
+    "nomenclator": {"present": false},
+    "nulls": {"present": false},
+    "diacritics": {"used": false},
+    "key_order": "random",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {"exists": "no"},
+    "inputs": ["images", "cleartext context"],
+    "attack": "ciphertext-only",
+    "human_role": "review and submission",
+    "models": ["Gemini"]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribed both cipher passages from 300-600 DPI crops of FAPECFT CFCC_0020_2821 pp. 5-6 (88 cipher letters across 21 spaced cipher-word groups, plus the crossed-out false start eph before epu in Passage 1).",
+      "result": "worked"
+    },
+    {
+      "kind": "solver",
+      "technique": ["crib testing"],
+      "what": "Recovered the 19-letter monoalphabetic substitution from Spanish word patterns in Passage 1 (jefe del dep. de inteligencia de este lugar) and tested held-out on Passage 2 (14 symbols from Passage 1 decode 44/53 = 83.0% of Passage 2 directly, forcing the remaining 4 letters v=o, i=m, g=q, d=b).",
+      "result": "worked"
+    },
+    {
+      "kind": "control",
+      "what": "5,000-trial random monoalphabetic permutation control (control.py: z = +6.35, real -534.33 vs null mean -847.27, SD 49.28, 0/5,000 exceedances) and docs/_replay.py --check (21/21 words exact, 88/88 letters exact, 0.0% unmarked).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Ciphertext-only recovery on two spaced monoalphabetic passages (88 letters); Passage 1's 14 symbols cover 44/53 letters (83.0%) of Passage 2 as a held-out cross-passage check.",
+    "fraction_read": 1.0,
+    "first_break": true,
+    "verification": ["statistical test", "matched control", "historical consistency"],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "fapecft-cfcc-0020-2821",
+        "state": "read",
+        "read_share": 1.0,
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Spanish"
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-26",
+        "note": "Discovery in FAPECFT/Colmex open archive, transcription from scans, ciphertext-only key recovery, reading, English translation, replay, and 5,000-trial control."
+      }
+    ],
+    "validation": {
+      "date": "2026-12-26",
+      "verdict": "pass"
+    }
+  }
+}
