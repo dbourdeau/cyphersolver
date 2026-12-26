@@ -24,7 +24,7 @@ Read from the scans independently, then compared on 26 December 2026 with `key.t
 - 1962 have the same value, wording and word order aside.
 - 33 differ, most only in form (*vaya* and *ir*, *muchos* and *muchas*). The ones that change a meaning have a note. On *mallo* (lo, not ella), *da* (causa, not la), *ovalas* (nuestras), *catholics* (esto es), *feasting* (1886, not 1888), *sacudieron* (quedaron) and *sostuvo* (renunció) the scans support the value given here.
 
-Six words open in `copiadores1893/words.tsv` have a value here: *crossing* (E. Cassel), *ropilla* (publicación), *verdugos* (términos), *cadet* (á que), *embreadura* (definitivamente) and *relajo* (premio). They were not put into the readings of 10820, 10823, 10824 and 10825. Eleven of the words marked D in `ministro1894_99/words.tsv` are here too, and another form of the other two (*excaven*, *hablan*).
+Six words open in `copiadores1893/words.tsv` have a value here: *crossing* (E. Cassel), *ropilla* (publicación), *verdugos* (términos), *cadet* (á que), *embreadura* (definitivamente) and *relajo* (premio). They were not put into the readings of 10820, 10823, 10824 and 10825. Eleven of the 13 words of 11425 to 11439 that had no checked source are here too, and another form of the other two (*excaven*, *hablan*). The review opened both scans of all 13, and they are now in the readings.
 
 ## What was left out
 - 61 entries known only from the tables of other contributors.
