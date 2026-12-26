@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "target": "swet1921no557",
+  "title": "Soviet SWET cipher radiogram no. 557, Lutovinov (Berlin) to Chicherin (Moscow), 22 June 1921 (Catalogue 11193)",
+  "documents": [
+    {
+      "id": "11193",
+      "read": "read",
+      "date": "1921-06-22",
+      "year": 1921,
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF pp. 26 & 28 (ff. 25 & 27, Berlin 258, Funkspruch 557)",
+      "country": "Soviet Russia",
+      "route": "Yuri Lutovinov (Berlin, relaying Mikhalsky) -> Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear German/Polish routing preamble and Lutowinow signature survive; cipher body previously unread."
+      },
+      "length": {
+        "tokens": 182,
+        "distinct": 76,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "human and llm from images",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=26",
+        "image_quality": "good",
+        "notes": "Two handwritten Polish reception sheets collated verbatim (witness_a_p26.txt and witness_b_p28.txt; see collation.tsv): opener 02684 + 77 body groups + 3 counters (00025, 00050, 00075); 364 payload digits = 182 dinomes."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "syllabic",
+      "transposition"
+    ],
+    "summary": "SWET 1921 Soviet 2-digit Russian dinome substitution (frozen targets/swet1921/key.tsv) followed by newly recovered width-23 columnar transposition Order 057, signalled by ANCHAR-family decimal indicators (early 50557/09954, late 33314/28867 -> Order 057, length 364).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 100,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked Catalogue #11193, targets/swet1921, targets/anchar1921, all 67+ known 1921 orders, GitHub issues/PRs, DVP SSSR Vol. IV, DECODE, and Cryptiana on 26 December 2026 (PRIOR_ART.md)."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "ciphertext-only transposition recovery with frozen dinome table",
+    "human_role": "João Costa (joaocpst-code) directed target selection, witness verification, and validation; Antigravity (Gemini Neon) transcribed and collated both WBH scans (pp. 26 & 28), recovered novel 23-column Order 057 via two-stage PMI + DVP 4-gram SA, identified the ANCHAR decimal indicator table on a SWET-RU body, and ran all fixed-order and search-matched SA refit controls.",
+    "models": [
+      "Antigravity (Gemini Neon)"
+    ],
+    "tools": [
+      "targets/swet1921no557/replay.py",
+      "targets/swet1921no557/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-26",
+    "last_date": "2026-12-26"
+  },
+  "solution": [
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "Transcribed and collated both independent Polish reception witnesses (CAW-WBH I.301.8.660 part 1, PDF pp. 26 & 28), recovering 10 payload groups + counter 00050 omitted by Witness A and resolving 8 witness discrepancies.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "cryptanalysis",
+      "technique": [
+        "simulated annealing",
+        "n-gram scoring",
+        "indicator analysis"
+      ],
+      "what": "Swept widths W=14..32 with frozen SWET-RU and ANCHAR dinome tables using zero-centered PMI + external DVP SSSR 4-gram contextual gain; recovered novel 23-column transposition Order 057 [13,19,21,10,14,20,5,2,15,6,11,1,3,12,0,4,7,17,16,9,22,18,8] and identified that its dual indicators (50557/09954, 33314/28867) use the ANCHAR decimal table (5/5 attested pair matches) to encode Order 057 and length 364.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "shuffled refit"
+      ],
+      "what": "Ran 5,000 random width-23 permutations (SWET-TB z=+21.47, pure DVP 4-gram z=+12.24, 0/5000), 20 full search-matched SA refits on shuffled streams (obs +1.3353 vs max -0.5566, margin +1.8920, 0/20), and blind uncollated Witness-B-only check (z=+19.99, 0/5000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Novel width-23 columnar transposition Order 057 recovered ciphertext-only against unchanged frozen SWET-RU dinome table (targets/swet1921/key.tsv); dual indicators independently match ANCHAR decimal table (Order 057, length 364).",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "reading",
+      "translation"
+    ],
+    "fraction_read": 0.972973,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Exact word-by-word comparison of deterministic decryption.txt against reading.md: 36 of 37 cipher words (97.30%) come out verbatim without editorial intervention; 181 of 182 dinomes (99.45%) match Russian plaintext (1 residual 1921 digit slip in Witness-B-only group g46: 66929 digit 3 = 9 for 5 -> инфорпции).",
+    "gaps": [
+      {
+        "item": "1 of 37 words (инфорпции for информации)",
+        "blocker": "copy_slip",
+        "detail": "Body group 46 (66929, present only in Witness B p. 28) has digit 3 written as 9 rather than 5, giving 93=п instead of 53=ма."
+      }
+    ],
+    "verification": [
+      "statistical test",
+      "shuffled refit",
+      "round-trip replay"
+    ],
+    "validation": {
+      "date": "2026-12-26",
+      "model": "Frozen external targets/swet1921 PMI+contacts+DVP SSSR 4-gram (SWET-TB) and pure external DVP SSSR 4-gram alone (control.py)",
+      "file": "decryption.txt",
+      "tokens": 182,
+      "types": 76,
+      "tokens_per_type": 2.395,
+      "score": 1.3353,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": -1.8983,
+          "sd": 0.1506,
+          "z": 21.47,
+          "p": 0.0
+        },
+        "shuffled_refit": {
+          "n": 20,
+          "mean": -0.6861,
+          "sd": 0.0403,
+          "max": -0.5566,
+          "margin": 1.892,
+          "ge": 0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000 random width-23 permutations: SWET-TB z=+21.47 (0/5000), pure DVP 4-gram z=+12.24 (0/5000). 20 search-matched SA refits on shuffled streams: SWET-TB margin +1.8920 (0/20), pure DVP margin +0.9876 (0/20). Raw Witness B alone: SWET-TB +1.1131 (z=+19.99, 0/5000)."
+    },
+    "texts": [
+      {
+        "doc": "11193",
+        "label": "Lutovinov (relaying Mikhalsky) to Chicherin, SWET radiogram no. 557 (22 June 1921)",
+        "state": "read",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "read_share": 0.972973,
+        "cipher_words": 37,
+        "holes": 1,
+        "summary": "36/37 literal words (97.30%, full read); 181/182 dinomes exact (99.45%). Novel width-23 Order 057 recovered ciphertext-only (SWET-TB z=+21.47, 0/5000; 20 SA refits 0/20, margin +1.8920); hybrid ANCHAR decimal indicators on a SWET-RU body."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET-RU dinome table (targets/swet1921/key.tsv), contacts, and DVP 4-gram model used unchanged; ANCHAR decimal table comparison against targets/anchar1921."
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry 11193."
+      },
+      {
+        "who": "joaocpst-code",
+        "role": "solution",
+        "date": "2026-12-26",
+        "note": "João Costa (joaocpst-code) with AI assistance (Antigravity (Gemini Neon)); two-witness collation, ciphertext-only recovery of novel 23-column Order 057, discovery of ANCHAR decimal indicator table on SWET-RU body, and zero-leakage controls."
+      }
+    ]
+  },
+  "zenodo_doi": "https://doi.org/10.5281/zenodo.25670140",
+  "zenodo_url": "https://zenodo.org/records/25670140"
+}
