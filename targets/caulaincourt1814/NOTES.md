@@ -1,6 +1,6 @@
 # Caulaincourt to Napoleon, Congress of Châtillon, 1814: the undeciphered letter of 25 February (AN AF/IV/1676 no. 131) and its keyed siblings
 
-Status: attempted, open; key extended 13 Dec 2026 (contributed, `key_v2/`: 164 of 229 codes active, 73.9% of the firm groups of no. 131), no. 131 still decoded, not read. Before: relabelled 7 Dec 2026 from "in progress": not being worked (partial key rebuilt from two contemporary decipherments in the same key; no. 131 not yet read; more siblings need the archive). Verified and corrected at integration on 12 Nov 2026: see "Integration check" below, which replaces several figures first given in this file.
+Status: attempted, open; key extended 13 Dec 2026 (`key_v2/`) and 26 Dec 2026 (`key_v3/`: 177 of 229 codes active, 361 of 440 firm groups of no. 131, 82.0%), both contributed; no. 131 still decoded, not read. Before: relabelled 7 Dec 2026 from "in progress": not being worked (partial key rebuilt from two contemporary decipherments in the same key; no. 131 not yet read; more siblings need the archive). Verified and corrected at integration on 12 Nov 2026: see "Integration check" below, which replaces several figures first given in this file.
 
 Catalogue no. 534, archive request ar-240. Contributed by Jean-Loko (archive visit of 7 Nov 2026, photographs),
 with Claude Code (Claude Opus 5.5 and Sonnet 5.5) for the transcriptions and the key alignment.
@@ -235,6 +235,24 @@ Points to know:
   photographs of a microfilm screen and is unchecked against an image.
 - Frozen before any test on a new sibling: `verification/MANIFEST_v1.sha256`, hash posted on issue #1023 (https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7683204825).
 
+## Key v3 (26 Dec 2026, contributed)
+
+MIN-AN CHU (issue #4161, report https://doi.org/10.5281/zenodo.25605807, CC BY 4.0) re-checked the contested codes of
+v2 line by line against nos. 130 and 171. The integration (Claude) looked up every place in no. 170 and no. 130 again
+and took 14 of the 15 changes. `key_v3/changes_v3.tsv` gives each with its places; `key_v3/apply_v3.py` applies them to
+the frozen v2 (left as it is) and writes `key_v3.tsv` and `n131_decode_v3.txt`: 177 of 229 codes, 361 of 440 firm groups
+(82.0%; v2 had 325).
+
+- 424 is *armée*, not *anglaise*: on n170 f972r L06 the pencil gloss "Angl." stands under the next group, 155.
+- 400 porte, 140 ou, 1089 de, 740 l, 476 an, 348 se, 815 on/ont, 900 ment, 829 in, 302 le, 1009 au and 438 son leave the
+  contested tier. The old counts were low because the automatic alignment had slipped, not because the key disagrees.
+- 1083 is *ma* (T3): n170 f972v L05 "il m'a répété" has 1043 or 1083, and 1043 is *autre* in two other places.
+- Not taken: 28 = *u*. It needs 970 = *lc* in "calculer" (n170 f969v L07), but 970 is *vers* in re-vers (L06),
+  boule-vers-emens (L08), en-vers moi (L11) and An-vers (f972v L02). So the line has a misread group, and 28 may be *u*
+  or *cu*. It stays DISPUTED, to be checked on the photographs.
+- The contributor also doubts 621 (*iat*) and 415 (*on/ont*). Both keep their v2 value until a photograph is checked.
+- Longer pieces now build ("ce matin", "on se porte", "l'armée autrichienne"), but no whole sentence does.
+
 ## FranceArchives inventory of plaquette 4/III, read 13 Dec 2026
 
 The page (https://francearchives.gouv.fr/facomponent/e569b2a3fc98fb7877fd81b7baa734e5dffb3e3b) opens in a browser
@@ -248,7 +266,7 @@ decipherment named. No images are offered online.
 
 ## Remaining gaps
 
-- No. 131, the whole cipher (465 groups) - blocker: needs-physical-access; key v2 gives 73.9% of the firm groups an active value but builds no sentence; 47 codes occur only in no. 131; more decipherments in the same key are in the same carton (see Escalation; no. 132 and 128-129 first)
+- No. 131, the whole cipher (465 groups) - blocker: needs-physical-access; key v3 gives 82.0% of the firm groups an active value but builds no sentence; 47 codes occur only in no. 131; more decipherments in the same key are in the same carton (see Escalation; no. 132 and 128-129 first)
 - The photographs: every transcription here (nos. 130, 131, 170, 171) is unverified - blocker: needs-physical-access; no image exists outside the contributor's phone (48 photographs of the microfilm reader screen, not committed; the AN record has no public images). To do: ask the contributor for the photographs, or for reader exports at the next visit, so that at least a sample of groups can be checked (not yet asked)
 - The no. 131 consensus does not rebuild from the committed files - blocker: needs-physical-access; the cipher-only extracts it was made from are with the contributor, not in the pull request; the 465 groups were confirmed by an independent count
 - No. 172 (6 Mar 1814) - blocker: needs-physical-access; not photographed, starts at f. 977; Fain no. 29 is a candidate for its plaintext
