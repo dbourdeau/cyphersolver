@@ -6,7 +6,7 @@ sys.path.insert(0, HERE)
 import decode
 DIVIDED = False
 POLYPHONY = {}
-SOURCES = {'key': 'key_garcia.tsv, key_rocha.tsv', 'transcription': 'transcription.txt', 'reading': 'reading_garcia.md, reading_rocha.md'}
+SOURCES = {'key': 'key_garcia.tsv', 'transcription': 'transcription.txt', 'reading': 'reading_garcia.md'}
 
 
 def mechanical():

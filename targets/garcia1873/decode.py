@@ -7,7 +7,7 @@ A number without a value is shown as "?". In a reading a word with [ ] departs f
 { } = in clear on the page, not counted."""
 import csv, pathlib, re, sys, unicodedata
 H = pathlib.Path(__file__).resolve().parent
-DOCS = {'10908 p. 3': ('key_garcia.tsv', 'garcia'), '10908 p. 4': ('key_rocha.tsv', 'rocha')}  # document: (key file, ending of its text files)
+DOCS = {'10908 p. 3': ('key_garcia.tsv', 'garcia')}  # document: (key file, ending of its text files)
 
 
 def text(name): return (H / name).read_text(encoding='utf-8')

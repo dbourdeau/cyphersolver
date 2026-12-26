@@ -8,8 +8,7 @@ half of its votes, if at least two of them agree; otherwise "?". A number that s
 import collections, pathlib, sys, unicodedata
 import decode
 H = pathlib.Path(__file__).resolve().parent
-FILES = {'key_telegram_garcia.tsv': ('key_garcia.tsv', ('91\tz\t1\t\ttargets/garciaguerra1871, Zacatecas in the telegram of 6 June 1871',)),
-         'key_telegram_rocha.tsv': ('key_rocha.tsv', ())}  # table of key telegrams: key file
+FILES = {'key_telegram_garcia.tsv': ('key_garcia.tsv', ('91\tz\t1\t\ttargets/garciaguerra1871 (ciphertext-only key of Brice Dudout), Zacatecas in the telegram of 6 June 1871; not from a clear text of the time',))}  # table of key telegrams: key file
 
 
 def letters(s): return ''.join(c for c in unicodedata.normalize('NFD', s.lower().replace('ñ', '1')) if c.isalpha() or c == '1').replace('1', 'ñ')
