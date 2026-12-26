@@ -1,0 +1,260 @@
+{
+ "schema_version": 1,
+ "target": "moctezuma1844",
+ "title": "Ship Moctezuma of New Bedford, whaling journal 1844-1847 (and a second voyage 1847-1848): the keeper's private passages in his digit code",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Providence Public Library, Nicholson Whaling Collection, journal of the ship Moctezuma of New Bedford (William E. Tower, master), archive.org journalofmoctezu1844moct, leaves 0013-0142",
+   "date": "1844-07 to 1847-04",
+   "year": 1844,
+   "country": "United States",
+   "route": "at sea (whaleship Moctezuma of New Bedford: Atlantic, Indian Ocean, North Pacific, New Zealand, Cape Horn)",
+   "language": "English",
+   "pages": 130,
+   "cleartext_in_document": "none",
+   "places": {
+    "from": "at sea",
+    "to": "not sent (private journal)"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the volume; the keeper's key is on a yellow slip at leaf 0008."
+   },
+   "length": {
+    "tokens": 17411,
+    "distinct": 57,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/journalofmoctezu1844moct (jp2 masters of leaves 0008-0157, read at full resolution in bands; Anthropic Claude, 24-25 Dec 2026)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "280 coded passages in the daily journal of the voyage (Jul 1844 - Apr 1847): homesickness, dreams, faith, quarrels aboard. One reader; not blind. His 6 (l) is often written like 8; c and 0, g and 9 are close; each doubt is listed in NOTES.md."
+   },
+   "read": "read"
+  },
+  {
+   "id": "b",
+   "shelfmark": "Providence Public Library, Nicholson Whaling Collection, journal of the ship Moctezuma of New Bedford (William E. Tower, master), archive.org journalofmoctezu1844moct, leaves 0143-0157",
+   "date": "1847-10 to 1848-01",
+   "year": 1847,
+   "country": "United States",
+   "route": "at sea (second voyage, ship not named in the volume)",
+   "language": "English",
+   "pages": 15,
+   "cleartext_in_document": "none",
+   "places": {
+    "from": "at sea",
+    "to": "not sent (private journal)"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the volume; the keeper's key is on a yellow slip at leaf 0008."
+   },
+   "length": {
+    "tokens": 846,
+    "distinct": 38,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/journalofmoctezu1844moct (jp2 masters of leaves 0008-0157, read at full resolution in bands; Anthropic Claude, 24-25 Dec 2026)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "18 short coded passages from a second voyage in the same hand, Oct 1847 - Jan 1848: his new wife, her miniature, home. One reader; not blind. His 6 (l) is often written like 8; c and 0, g and 9 are close; each doubt is listed in NOTES.md."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Nine letters written as digits (a e i o u l m n r = 1-9); all other letters written as themselves; word division kept.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 57,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "kept",
+  "key_order": "partly alphabetical",
+  "notes": "The key is on a yellow slip pasted at leaf 0008: the five vowels in order, then l m n r. Numbers written as numbers inside a coded run (dates, prices, counts) are plain and marked = in the transcription."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found on 25 Dec 2026: the library's record notes the key slip and lists events from the plain journal, but gives no reading of the coded passages; nothing in this repository, DECODE or on the web.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "William L. L. Williams V directed the work.",
+  "tools": [
+   "replay.py",
+   "mk_validation.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "claude-opus-5.5"
+  ],
+  "sessions": 3,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Found by the whaling-logbooks sweep (research/sweep_2026-12-24_whaling_logbooks, issue #3727, PR #3732): the library's record mentions a 'translation key to the personal code used in log'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "The keeper's key slip at leaf 0008 (a e i o u l m n r = 1-9). Checked on the first passages: 6482s472 = lonesome, h472 = home, 74th29 = mother.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Every leaf 0013-0157 screened; each coded passage copied sign by sign from the jp2 masters at full resolution (298 passages). A first draft rebuilt from the readings was thrown away and replaced by this copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Key applied word by word (replay.py): 4,394 cipher words, 4,218 exactly as the key gives them, 152 with a marked emendation, 22 left unread (marked [..]), none unmarked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "docs/_validate.py: 18,257 units, en-modern: reading -2.181; random keys -7.428 (z 8.7); shuffled refit best -4.274 (z 75.9); annealer from random start -2.176. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 18257,
+   "types": 57,
+   "tokens_per_type": 320.3,
+   "score": -2.181,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.428,
+     "sd": 0.6,
+     "max": -5.959,
+     "z": 8.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.309,
+     "sd": 0.028,
+     "max": -4.274,
+     "z": 75.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.176,
+   "verdict": "pass",
+   "notes": "key output, corrections not used; plain letters carry themselves; plain numbers left out"
+  },
+  "method": "read with known key",
+  "class": "read",
+  "key": "not applicable",
+  "method_basis": "The keeper's key is on a slip in the same volume; it was applied as it stands.",
+  "contribution": [
+   "transcription"
+  ],
+  "key_evidence": "The key on the slip reads every passage as English; quotations in code match their sources (Psalm 107:29, Proverbs 30:2, Milton); dates and names in code agree with the plain journal; _validate.py pass.",
+  "fraction_read": 0.959,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "research/reading_audit/v10_relabel.py on reading.md: 4,193 cipher words read, 180 holes (every bracketed emendation and unread group counted), read share 0.959. docs/_replay.py: 4,394 cipher words, 4,218 exact, 152 with a marked emendation, 22 left unread, none unmarked.",
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "new cipher with solution",
+    "note": "found the coded journal in the Nicholson Whaling Collection (whaling-logbooks sweep); transcription and reading, with Anthropic Claude",
+    "date": "2026-12-25"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [],
+  "texts": [
+   {
+    "doc": [
+     "a",
+     "b"
+    ],
+    "label": "All 298 coded passages, in leaf order (m<leaf><letter>); voyage 1 leaves 0013-0142, voyage 2 leaves 0143-0157",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "**",
+    "cipher_words": 4193,
+    "holes": 180,
+    "read_share": 0.959,
+    "summary": "The private side of a young officer's whaling voyage round the world, 1844-47, hidden from his shipmates: homesickness and lonely mast-heads, dreams of home and of death, his 24th birthday spent repenting a 'misspent life', quarrels with the officers, a growing religious conversion and the mockery it drew; then, on a second voyage, his new wife and her miniature.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Anthropic Claude Opus 5.5, the contributor's model; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected English throughout; emendations are slips of the pen (letters dropped or doubled, n for l, 5 for 8) forced by the sense; the keeper's own spellings are kept; unread groups are left as holes, not guessed."
+    }
+   }
+  ],
+  "human_check": {
+   "date": "2026-12-25",
+   "by": "williamsv",
+   "passage": "four coded words or names, at full width with neighbouring lines: m0153b (S191h I H4w618d, S191h I T5ck29), m0015b (g918d74th29), m0026d (c499s2), m0122b (92v261t348)",
+   "result": "confirmed",
+   "note": "William L. L. Williams V looked at each word on the page image (red arrow, key shown) and confirmed Sarah J. Howland and Sarah J. Tucker, grandmother (not grandfather) and revelation (not religion). He could not tell for c499s2 (corpse), which stays listed as a doubt. Not a blind reading: Claude chose the words, pointed to them and gave its reading beforehand."
+  }
+ }
+}
