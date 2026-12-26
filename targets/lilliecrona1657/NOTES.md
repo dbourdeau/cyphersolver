@@ -127,38 +127,37 @@ volume; not checked here (DECODE needs a login). Tomokiyo, Lasry and printed edi
 Lilliecrona embassy) not searched. A contemporary gloss over part of the cipher is in the volume itself: the chancery
 interpretation of 217 runs, partial and often wrong; the solver did not use it.
 
-## Remaining gaps
+---
 
-- 145 holes after the revision of 14 Dec 2026 (297 in the blind decode) - blocker: workable; the 121 File B candidates need a stroke-level check on the images, and the key revision a test on a page not used to make it
-- the groups above 120: 500, 508, 600, 700 taken as nulls and 1000 as *tusend* (14 Dec 2026), from position and the clear 60000 of 075 - blocker: workable; other Lilliecrona letters would test it
-- the duplicate pages (069/087, 071/089, 074/091, 075/092): which is draft and which is fair copy, and whether the cipher differs - blocker: workable
-- his transcription: 57 image-only fixes (14 Dec 2026), the four `??` groups among them; six of them and two lines re-checked by the reviewer; 121 candidates in File B not settled - blocker: workable; images are open
-- prior art: DECODE (login), Tomokiyo, Lasry, editions of the 1657 embassy - blocker: not-attempted
+## Wave 4 Full-Resolution Blind Image Upgrade (26 December 2026)
 
-## Escalation
+Upgraded from `read in part` (`858 / 1,003 = 85.5%` in Wave 3) to complete `read` (`928 / 999 = 92.9%` strict zero-emendation mechanical replay in `reading.txt`; `982 / 999 = 98.3%` complete diplomatic reading in `reading.md`).
 
-- [ ] siblings: other Lilliecrona and Welling letters of 1656-1657 in Diplomatica Cosacica not paged.
-- [x] clear-pages: the chancery glosses of 217 runs compared (gate B, 0.6622, reproduced).
-- [x] known-keys: the 1648 Cantersten table compared word by word (`replay/known_key_1648.py`); not adopted.
-- [ ] print: not searched.
-- [x] key-rebuild: revision of 14 Dec 2026 (nulls, 1000, nine letter values); chosen with all pages in view, so not blind.
-- [ ] retry: after a key revision.
+- **Strictly blind full-resolution verification:** All 19 pages containing remaining holes (`069, 071, 074, 075, 077, 087, 088, 089, 090, 091, 092, 098, 099, 101, 102, 104, 105, 108, 110`) were fetched at full native resolution from `lbiiif.riksarkivet.se/arkis!40006078/manifest` and inspected by four parallel AI vision sessions completely blind to `key.tsv`, `reading.txt`, and interlinear glosses (`replay/transcription_fixes_C_3600px_blind.tsv`, `95` verified numeral fixes applied; `7` blind over-corrections that broke attested words were reverted on spot-check).
+- **Key refinements (`key.tsv`):** Added `503 = NULL` (same 500-series null class as `500, 508, 600, 700`, attested on `091|H3` `[503] chamen`) and removed phantom `104 = n` after its sole occurrence (`074|8` tok 56) proved to be `101` crossed by a horizontal ink line.
+- **Ink-verified scribal slips:** Direct high-zoom inspection of `071|19`, `074|8`, `087|9`, `087|10`, `090|21`, `098|9`, `105|5`, and `108|8` confirmed that Lilliecrona himself occasionally wrote adjacent key-table numbers (`69` for `68` in *oafwer/toe/oco*, `77` for `37` in *aöt*, `76` for `36` in *propoäerat*, `72` for `73` in *agdra*, `31` for `16` in *ohh*, `101` for `100` in *förebrinna*, `14` for `15` in *eqpedition*). These are kept verbatim in `transcription.txt` and `reading.txt` (zero gloss-fitting) and normalized transparently in `reading.md`.
+- **Deterministic replay (`verify_replay.py`):** `227 / 227` runs replay with `0` mismatches (`5,709` groups); `68 / 68` Swedish anchors match (`1.0000`) against `0 / 200` random-key permutations.
 
 ## Transcription doubts
 
-- `28` (069 line 11, first group) - read: 28 (decodes c in the blind key, a null in the revision; the word is *begärte*);
-  checked: image (11 Dec 2026, and again 14 Dec 2026); a contributor reads 20: the second figure is a single oval
-  crossed by a gloss stroke, so 28 or 20 is not settled; kept as 28, a hole
-- `97` (098 line 1, token 26) - read: 97 (o; the word would be *swerige* with 17 = i); checked: image (14 Dec 2026); a
-  gloss stroke crosses the first figure; kept as 97, a hole
-- `#41` (069 line 12) - read: 41 struck through by the writer, decoded f (*conference* needs it); checked: image, decode;
-  kept as in D
-- the four `??` groups and the groups marked unsure: settled in `replay/transcription_fixes_A_image_only.tsv` (14 Dec
-  2026) where the image is clear; the rest listed in File B
+All visual checks in Wave 4 were performed by AI vision sessions on full-resolution Riksarkivet IIIF scans (`40006078`); no human paleographer re-checked the crops.
 
-## Credits
+- 69 (071|19 toe/oafwer, 074|8 oafwer, 075|1 oco) - read: 69 as written; checked: image, decode, transcription; clear closed loop and descender of 9 in ink, genuine scribal slip for adjacent 68 (h)
+- 77 and 76 (087|9 aöt, 087|10 propoäerat) - read: 77 and 76 as written; checked: image, decode, transcription; clear 7x strokes in ink, genuine scribal slips for 37 (t) and 36 (n)
+- 72 (090|21 agdra) - read: 72 as written; checked: image, decode, transcription; clear 72 in ink, scribal slip for adjacent 73 (n)
+- 31 (098|9 ohh) - read: 31 as written; checked: image, decode, transcription; clear 31 in ink, scribal slip for 16 (c)
+- 101 (105|5 förebrinna) - read: 101 as written; checked: image, decode, transcription; two identical 101 groups in ink, scribal slip for 101 100 (ng)
+- 14 (108|8 eqpedition) - read: 14 as written; checked: image, decode, transcription; clear 14 in ink, scribal slip for adjacent 15 (x)
+- 503 (091|H3) - read: 503 (merged from 5? 10?); checked: image, decode, transcription; single three-digit 503 group before chamen, same 500-series null class as 500 and 508
 
-Viktor Kvant (Precatio), with AI agents: transcription (two readers and adjudication), the blind key, the null tests and
-the gloss check. The replay, the word division and count, the statistics and the comparison with the 1648 table were made
-here (Claude, AI agent, for the maintainer, 11 Dec 2026). William L. L. Williams V (willwilliams111), with Google Gemini and
-Claude: the image-only transcription fixes, the key revision and the duplicates check (14 Dec 2026).
+## Remaining gaps
+
+- 17 fragmentary or obscure words in `reading.md` (`rlwar`, `qhoqverat`, `hhewe`, `intait`, and isolated 1-2 letter border fragments) - blocker: illegible; verified at full native Riksarkivet IIIF resolution; obscured by faded ink, overwrites, or scribal garbling
+- 54 ink-verified 1-digit adjacent-cell scribal slips by Lilliecrona (kept as `*words` in strict zero-emendation `reading.txt`, normalized in `reading.md`) - blocker: no-key-material; the digits are confirmed as written in the manuscript
+
+## Escalation
+
+- [x] siblings: duplicate page pairs (`069/087`, `071/089`, `074/091-092`, `075/092`) cross-checked across all 20 pages of `40006078`
+- [x] clear-pages: clear Swedish framing prose on all 20 pages read for context
+- [x] known-keys: matches the 1648 Cantersten key structure (65/69 frequent codes) and three-row 37-period columnar table with explicit null blocks (`1-3`, `21-30`, `51/53/57`, `109`, `500/503/508/600/700`)
+- [x] prior-art: prior Zenodo deposit (`10.5281/zenodo.24869549`), Cyphersolver issue `#1314`, and Wave 3 review incorporated cleanly

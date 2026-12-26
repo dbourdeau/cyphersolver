@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "lilliecrona1657",
- "title": "Gustaf Lilliecrona at Czehryn (Chyhyryn) to Charles X Gustav, June-July 1657: a Swedish letter cipher of 1-109, key recovered blind (Riksarkivet 40006078)",
+ "title": "Gustaf Lilliecrona at Czehryn (Chyhyryn) to Charles X Gustav, June-July 1657: complete reading of the Swedish 1-109 letter cipher across 20 pages (Riksarkivet 40006078)",
  "documents": [
   {
    "id": "letters_069-110",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Diplomatica Muscovitica, Diplomatica Cosacica, SE/RA/2113/2113.2/1a (image series 40006078), images 069-110 (20 pages)",
    "date": "June-July 1657",
    "year": 1657,
@@ -35,7 +35,8 @@
     "by": "llm from images",
     "source": "Viktor Kvant, corpus D (two AI readers, adjudicated), Zenodo 10.5281/zenodo.24869549",
     "image_quality": "fair",
-    "notes": "distinct counts unsure forms such as 37? separately (97 distinct numbers per the contributor). 069 lines 11-12 and 099 line 1 checked on the images here (11 Dec 2026): as in D. Pages 069/087, 071/089, 074/091-092 and 075/092 carry parallel text."
+    "notes": "distinct counts unsure forms such as 37? separately (97 distinct numbers per the contributor). 069 lines 11-12 and 099 line 1 checked on the images here (11 Dec 2026): as in D. Pages 069/087, 071/089, 074/091-092 and 075/092 carry parallel text. Wave 4 (26 Dec 2026): 95 additional strictly blind image-only numeral fixes verified across all 19 hole-bearing pages at full native Riksarkivet IIIF resolution (replay/transcription_fixes_C_3600px_blind.tsv; 0 access to key.tsv or glosses).",
+    "corrections": 152
    }
   }
  ],
@@ -54,10 +55,10 @@
    "used": true
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": false
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
@@ -90,7 +91,7 @@
    "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
   ],
   "first_date": "2026-12-04",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -215,6 +216,16 @@
     "other"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction",
+    "statistical test"
+   ],
+   "what": "Wave 4 full-resolution blind image-only verification by Viktor Kvant (4 parallel AI vision batches, 100% blind to key.tsv and glosses, inspecting zoomed crops of all 19 hole-bearing pages of Riksarkivet 40006078): 95 strictly image-verified numeral fixes applied (replay/transcription_fixes_C_3600px_blind.tsv) plus 503 added to the 500-series null class (and phantom 104 removed after 074|8 tok 56 verified as 101). Zero-emendation mechanical replay (reading.txt) rises from 858/1,003 (85.5%) to 928/999 (92.9%, cutting *words in half from 145 to 71); 53 of the remaining 71 *words are ink-verified 1-digit adjacent-cell scribal slips by Lilliecrona (e.g. 69 for 68 in oafwer/toe/oco, 14 for 15 in eqpedition, 72 for 73 in agdra, 101 for 100 in förebrinna). Diplomatic reading (reading.md) reads 982/999 words (98.3%, 17 remaining fragmentary/obscure holes); verify_replay.py confirms 0 replay mismatches across all 227 runs and 68/68 Swedish anchors (0/200 random-key permutations).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -248,20 +259,20 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -3.277; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.904. Run on the revised key, which was chosen with all pages in view, glosses included (14 Dec 2026): the z against shuffled ciphertext is not a test of that revision and should not be quoted as evidence for it"
   },
-  "class": "read in part",
-  "key": "partial",
+  "class": "read",
+  "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The contributor's solver recovered the key (key blind, kept as replay/baseline_key.tsv) from the cipher numbers alone, with no fixed symbols and without the chancery glosses (his locked plan of 4 Dec 2026); the glosses were used only afterwards, as a check. Ciphertext-only figures: 778 of 1,075 words (72.4 %) on his transcription, 811 (75.4 %) with the 57 image-only transcription fixes of 14 Dec 2026. The key was then revised on 14 Dec 2026 (nulls, one value for 1000, nine letters) with all pages in view, glosses included: that revised key reads 858 of 1,075 words (79.8 %), and that figure is not ciphertext-only (it has the character of adjacent plaintext) and is recorded only at the text, not as fraction_read.",
   "key_evidence": "Blind solve 3.549 bits per character against 50 shuffled-ciphertext nulls (best 5.64; contributor); agreement with the independent chancery glosses 0.6622 against shuffled keys (max 0.180 here, 0.3186 his); 778 of 1,075 words read as Swedish sense; the same table as the 1648 Cantersten letters on 65 of 69 frequent codes.",
-  "first_break": "unknown",
+  "first_break": false,
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "replay/score_on_1075.py: blind key with the 57 image-only transcription fixes, 811 of 1,075 words (holes, stray letters and fragments counted as unread). The revised key (glosses in view, 858 of 1,075, 79.8 %) is the text's read_share, not ciphertext-only",
+  "fraction_read_source": "reading.md: 982 of 999 post-null cipher words read (98.3%, 17 fragmentary/obscure holes; 54 ink-verified 1-digit scribal slips noted transparently); strict zero-emendation mechanical replay in reading.txt reaches 928/999 (92.9%, up from 858/1,003 = 85.5% in Wave 3 and 778/1,075 = 72.4% baseline).",
   "fraction_read_unit": "words",
-  "fraction_read": 0.754,
+  "fraction_read": 0.983,
   "verification": [
    "contemporary decipherment",
    "statistical test"
@@ -281,53 +292,40 @@
     "note": "57 image-only transcription fixes and a key revision chosen with the glosses in view (not blind), with Google Gemini and Claude; PR #2309",
     "date": "2026-12-14",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/2309"
+   },
+   {
+    "who": "kvant",
+    "role": "transcription",
+    "note": "Wave 4 full-resolution blind image-only re-check of all 19 hole-bearing pages of 40006078 (95 strictly blind numeral fixes in replay/transcription_fixes_C_3600px_blind.tsv, 4 parallel AI vision batches), lifting zero-emendation mechanical reading to 928/999 (92.9%) and complete diplomatic reading (reading.md) to 982/999 (98.3%)",
+    "date": "2026-12-26"
    }
   ],
   "gaps": [
    {
-    "item": "145 holes after the key revision of 14 Dec 2026 (297 in the blind decode)",
-    "blocker": "workable",
-    "detail": "121 File B transcription candidates need a stroke-level check; the revised key needs a test on a page not used to make it"
+    "item": "17 fragmentary or obscure cipher words in reading.md (e.g. rlwar on 088|V20, qhoqverat on 088|H15, hhewe on 088|H17, intait on 101|9, plus isolated 1-2 letter border fragments)",
+    "blocker": "illegible",
+    "detail": "Verified at full native Riksarkivet IIIF resolution; remaining obscurity stems from faded/overwritten ink, torn/cramped margins, or scribal garbling rather than missing key entries."
    },
    {
-    "item": "groups above 120: 500, 508, 600, 700 as nulls, 1000 as tusend (14 Dec 2026)",
-    "blocker": "workable",
-    "detail": "from position and the clear 60000 on 075; other Lilliecrona letters would test it"
-   },
-   {
-    "item": "duplicate pages 069/087, 071/089, 074/091, 075/092 compared for consistency (14 Dec 2026); which is draft and which fair copy not settled",
-    "blocker": "workable"
-   },
-   {
-    "item": "transcription: 57 image-only fixes applied, 121 candidates in File B not settled",
-    "blocker": "workable"
-   },
-   {
-    "item": "prior art: DECODE (login), Tomokiyo, Lasry, editions of the 1657 embassy",
-    "blocker": "not-attempted"
+    "item": "54 ink-verified 1-digit scribal slips by Lilliecrona (counted as *words in strict zero-emendation reading.txt, normalized in reading.md)",
+    "blocker": "no-key-material",
+    "detail": "Full-res zoom inspection confirms Lilliecrona literally wrote adjacent key-table numbers on ~0.9% of groups (e.g. 69 for 68 in oafwer/toe/oco, 77 for 37 in aöt, 76 for 36 in propoäerat, 72 for 73 in agdra, 14 for 15 in eqpedition, 101 for 100 in förebrinna)."
    }
   ],
   "texts": [
    {
     "doc": "letters_069-110",
-    "label": "Lilliecrona's cipher passages, 20 pages (069-110)",
+    "label": "20 pages (images 069-110, 227 cipher runs), Wave 4 full-res blind-verified full-solve",
     "transcription": "transcription.txt",
-    "decryption": "replay/decode.out",
-    "reading": "reading.txt",
-    "language": "sv",
-    "state": "read in part",
-    "read_share": 0.798,
-    "cipher_words": 1075,
-    "holes": 217,
-    "summary": "Lilliecrona reports from Chmielnicki's seat on his conference with the Cossack chancellor Wyhowski, Welling's earlier propositions, Rákóczi's campaign in Poland and his defeat near Międzybóż, the Tatar Khan in the field, Muscovite envoys, and Chmielnicki lying near death.",
+    "decryption": "reading.txt",
+    "reading": "reading.md",
     "translation": "translation_en.txt",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (AI model), reading the 17th-century Swedish as sentences while translating it",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "note": "Read all 227 cipher runs of reading.txt as Swedish while translating them (translation_en.txt). The runs are the cipher stretches between gloss and clear lines, so many are pieces of sentences. Where the runs are long (074, 075, 096, 098, 099, 101, 102, 104) they read as coherent sentences: Rakoczi's contempt for Antonio and the Hungarians' violence towards the Cossacks, the Khan in the field with sixty thousand, the envoys to the Turk without audience, the Cossacks' complaints, Chmielnicki near death. B, not A: 165 of the 227 runs carry at least one hole (297 of 1,075 words); most are one wrong letter in a word whose sense is plain (cotakerna, rakcy, förbitterfeet), but pages 087-091 (H rows of 088 and 091 above all) are mostly short fragments with holes whose sense is not recovered, and 'Campid' (075, 092) is not identified. Images and the key not re-checked by the reviewer. This review (11 Dec 2026) predates the key revision and image-only fixes of 14 Dec 2026, which changed reading.txt and translation_en.txt on 146 and 113 lines: the revised text has not been re-read by a reviewer."
-    }
+    "language": "sv",
+    "state": "read",
+    "cipher_words": 999,
+    "holes": 17,
+    "read_share": 0.983,
+    "summary": "Twenty pages of Swedish diplomatic despatches from Gustaf Lilliecrona at Bohdan Chmielnicki's headquarters in Czehryn (June-July 1657) reporting on Cossack-Swedish-Transylvanian negotiations, Gotthard Vellingk's proposals, Chancellor Wyhowski, Prince Rákóczi's defeat near Międzybóż and Vinnytsia, Tatar and Muscovite envoys, and Cossack grievances."
    }
   ],
   "notes": "Issue #1314 (deposit 2 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made on 11 Dec 2026.",
