@@ -53,7 +53,7 @@ first id + position - 1, with the first ids listed in `make_candidates.py` `FIRS
 | LXXIV 96 | 25? Apr 1494 | Piero Alamanni, Milan | A | bare: about 25 lines | 81733-36 |
 | LXXIV 112, 113, 115 | 16-30 Oct 1494 | Giovan Battista Ridolfi, Milan | A | bare; 11 glossed siblings | 81807-12, 81819 |
 | LXXV 50 v | 26 Apr 1494 | Vespucci and Capponi, en route to France | B | bare 4-line postscript | 81955-56 |
-| LXXV 106 | 1493 | unsigned slip (French embassy?) | B | bare: figure code; 110 possibly its clear text, not matched | 82151-52, 82161 |
+| LXXV 106 | 1493 | unsigned slip (French embassy?) | B | not bare: the four clear lines below the cipher are its decipherment (Vincent Johansson, issue #4246); [cipher and key](LXXV_106.md); 110 is another text | 82151-52, 82161 |
 | LXXV 15 | June 1494 | Cosimo Sassetti | C | bare 2 lines; glossed 14, 17 | 81858 |
 | LXXII 77 | 4 Oct 1494 | Bernardo Dovizi da Bibbiena, camp in Romagna -> Piero de' Medici | B | bare names in signs; glossed key LXXII 81 | 79280-89 |
 | LXXIII 3 | 29 Jan 1494 | Zanobi di Bastiano, Empoli, to Piero de’ Medici | C | dot-separated text; [archive inventory and manuscript check](EMPOLI_2387.md) | 80240-41 |

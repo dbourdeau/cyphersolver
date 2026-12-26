@@ -276,7 +276,8 @@
   "first_break": true,
   "verification": [
    "matched control",
-   "historical consistency"
+   "historical consistency",
+    "independent verification"
   ],
   "provenance": "contributed",
   "fraction_read": 0.937,
@@ -332,6 +333,13 @@
     "role": "key or decipherment used",
     "date": "2026-10-10",
     "note": "His reading of the letter of 5 April 1571 was part of the Italian sample of the search."
+   },
+   {
+    "who": "ploneux",
+    "role": "verification",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4157",
+    "note": "Letter key found again from the figures alone; the 8 January letter read again from the scan by an AI agent without our transcription (556 of 560 signs the same)."
    }
   ],
   "texts": [

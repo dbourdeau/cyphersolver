@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "bianco1466",
- "title": "Giovanni Bianco to the Duke of Milan, Lyon, 6 June 1466 (BnF italien 1591, f. 348r-v; catalogue 1321), decoded with the key 'cum Johanne Blanco' of 31 Aug 1465 in Cremona, ms. Albertoni 97, f. 150v (DECODE R2853, R10067)",
+ "title": "Giovanni Bianco to the Duke of Milan, Lyon, 6 June 1466 (BnF italien 1591, f. 348r-v; catalogue 1321), read with the key 'cum Johanne Blanco' of 31 Aug 1465 in Cremona, ms. Albertoni 97, f. 150v (DECODE R2853, R10067)",
  "documents": [
   {
    "id": "it1591-f348",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "BnF italien 1591, f. 348r-v (Gallica btv1b100373919, views 358-359)",
    "date": "6 June 1466",
    "year": 1466,
@@ -16,22 +16,23 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "No decipherment on the leaf; decoded here with the key in Cremona, ms. Albertoni 97, f. 150v (DECODE R2853/R10067).",
-    "partial": true
+    "source": "f. 322r of the same volume, no date, no signature: the two cipher passages written out in clear. Found after the reading, by the contributor's statement (issue #4046).",
+    "partial": false
    },
    "length": {
-    "tokens": 958,
+    "tokens": 701,
+    "distinct": 103,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription_f348.txt"
+    "file": "caniatti_f348/transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Gallica/openapi.bnf.fr full-resolution tiles of views 358-359 (letter); DECODE R2853 PDF page 159 and R10067 (key, small images, about 880 px a page)",
     "image_quality": "good",
-    "notes": "Letter read by two blind AI helpers one after the other (90.9% of aligned tokens agreed after notation equivalences); 69 difference blocks settled by shape on crops by the building agent before decoding. Key read twice (builder and a blind helper); the key image is low resolution and its small marks are at the limit."
+    "notes": "Davide Caniatti with Claude Opus 5.6 (issue #4046): one blind pass, then 19 changes, listed. The earlier transcription (transcription_f348.txt): Letter read by two blind AI helpers one after the other (90.9% of aligned tokens agreed after notation equivalences); 69 difference blocks settled by shape on crops by the building agent before decoding. Key read twice (builder and a blind helper); the key image is low resolution and its small marks are at the limit."
    }
   }
  ],
@@ -62,10 +63,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Mazzatinti 1887 'in cifre'; catalogue 1321 found no decipherment. Not seen: Ilardi (ed.), Dispatches ... of Milanese Ambassadors in France III (11 March - 29 June 1466; 1981), which covers this date, and Mandrot IV (1465-1466; 1923).",
-   "found": "before attempt",
-   "used": false
+   "exists": "in archive",
+   "where": "f. 322r of BnF italien 1591 has the two passages in clear; it corrected three doubtful words. Mazzatinti 1887 'in cifre'; catalogue 1321 found no decipherment. Not seen: Ilardi (ed.), Dispatches ... of Milanese Ambassadors in France III (11 March - 29 June 1466; 1981), which covers this date, and Mandrot IV (1465-1466; 1923).",
+   "found": "after reading",
+   "used": true
   },
   "inputs": [
    "images",
@@ -80,11 +81,12 @@
   "models": [
    "claude-opus-5.5",
    "three blind AI helpers (two letter readers, one key reader)",
-   "Gemini Helium High (orchestrated by Gemini Neon)"
+   "Gemini Helium High (orchestrated by Gemini Neon)",
+   "Claude Opus 5.6 and Claude Fable 5.2, run by Davide Caniatti (25 Dec 2026)"
   ],
   "sessions": 2,
   "first_date": "2026-12-12",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -137,40 +139,68 @@
    "kind": "verification",
    "what": "Review round 21 (PR #2992, AI agent review): decode_v4.py reruns to the committed files; coverage 0.2141, 0.2772 and 0.3198 and holes 26, 23 and 13 reproduced with the frozen measure.py; the heading 'non-overfitting' replaced and one-place values marked provisional. Class not changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Davide Caniatti with Claude Opus 5.6: all signs read again before the files here were opened, signs under one label told apart; 19 changes afterwards.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "The key of Albertoni 97 applied to the new signs; ten values corrected; then f. 322r found, which corrected three doubtful words (issue #4046). 252 of 254 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: the key applied to the 701 signs gives the contributor's text; f. 322r looked at on the scan.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "provenance": "contributed",
   "method": "read with known key",
-  "method_basis": "The key in Cremona, ms. Albertoni 97, f. 150v (DECODE R10067), headed for Giovanni Bianco and dated 31 Aug 1465, was applied as transcribed from the DECODE image; the letter carries no decipherment.",
+  "method_basis": "The key in Cremona, ms. Albertoni 97, f. 150v (DECODE R10067), headed for Giovanni Bianco and dated 31 Aug 1465, matched to the letter by Andrew Beling. Three values and one sign were corrected from the text in clear on f. 322r.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key extended or corrected"
   ],
-  "class": "not read",
-  "fraction_read": 0.488,
+  "class": "read",
+  "fraction_read": 0.992,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_f348.txt (baseline): 240 cipher words, 117 strict frozen key (0.488), 169 with v3 corrections (0.704). reading_f348_v4.txt (21 Dec 2026): 247 cipher words, 116 strict frozen key (0.470), 203 with v3+v4 corrections (0.822), 44 holes (0.178).",
-  "key": "partial",
+  "fraction_read_source": "252 of 254 cipher words of caniatti_f348/reading.md, a word written with one sign counted as one. Before 26 Dec 2026: reading_f348.txt (baseline): 240 cipher words, 117 strict frozen key (0.488), 169 with v3 corrections (0.704). reading_f348_v4.txt (21 Dec 2026): 247 cipher words, 116 strict frozen key (0.470), 203 with v3+v4 corrections (0.822), 44 holes (0.178).",
+  "key": "recovered",
   "verification": [
+   "contemporary decipherment",
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Frozen test passed (0.214 vs shuffled max 0.117, pass mark 0.20). v4 update (21 Dec 2026) raises fixed frozen lex_italian.txt coverage to 0.3198, measured on the letter its values were fitted to (not an independent test) (13 unparsed holes, 0 fuzzy matches) and unspaced _check_reading.py clean_share to 0.724 (hole_rate 0.068). Still classified 'not read' honestly because strict frozen-key share is under 80% and v3/v4 corrections await a higher-resolution image of Cremona ms. Albertoni 97 f. 150v.",
+  "notes": "Read in full (issue #4046). A text in clear of the two passages, probably of the time, is on f. 322r. Earlier work: Frozen test passed (0.214 vs shuffled max 0.117, pass mark 0.20). v4 update (21 Dec 2026) raises fixed frozen lex_italian.txt coverage to 0.3198, measured on the letter its values were fitted to (not an independent test) (13 unparsed holes, 0 fuzzy matches) and unspaced _check_reading.py clean_share to 0.724 (hole_rate 0.068). Still classified 'not read' honestly because strict frozen-key share is under 80% and v3/v4 corrections await a higher-resolution image of Cremona ms. Albertoni 97 f. 150v.",
   "gaps": [
    {
-    "item": "13 unparsed sign occurrences remaining in key_v4 (c', 5, e, 2, {div} 2, x^, 1, m~/ 1, n, 1, a^' 1)",
-    "blocker": "workable"
+    "item": "miser: the sign can be om or og",
+    "blocker": "illegible",
+    "detail": "f. 322r has only .d."
    },
    {
-    "item": "opaque passage in R05_1-2 (ogiisvaboga iaagtrodiso) and remaining hole words awaiting higher-res key image",
-    "blocker": "workable"
+    "item": "voluneri for volunteri",
+    "blocker": "illegible",
+    "detail": "A slip in the cipher; f. 322r has volenteri."
    },
    {
-    "item": "v3 and v4 post-test key corrections (plus nomenclator o/ on f. 348v) need verification on a higher-resolution image of Cremona ms. Albertoni 97 f. 150v",
-    "blocker": "needs-physical-access"
-   },
-   {
-    "item": "printed decipherment not excluded: Ilardi, Dispatches III (11 March - 29 June 1466; 1981) and Mandrot IV (1923) not seen",
+    "item": "a printed text is not excluded: Ilardi, Dispatches III (1981) and Mandrot IV (1923) not seen",
     "blocker": "needs-physical-access"
    }
   ],
@@ -197,30 +227,44 @@
    },
    {
     "who": "caniatti",
-    "role": "pointer",
+    "role": "solution",
     "date": "2026-12-25",
-    "note": "Found the cipher passages written out in clear on f. 322r of the same volume.",
+    "note": "Signs read again, key corrected, both passages read and translated, with Claude Opus 5.6; found the text in clear on f. 322r. CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4046"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "The cipher passages written out in clear on f. 322r of the same volume; the hand looks of the time, no expert has judged it."
    }
   ],
   "texts": [
    {
     "doc": "it1591-f348",
-    "label": "Giovanni Bianco, Lyon, 6 June 1466, cipher passages of BnF italien 1591 f. 348r-v",
-    "transcription": "transcription_f348.txt",
-    "decryption": [
-     "decryption_f348_frozen.txt",
-     "decryption_f348_v3.txt",
-     "decryption_f348_v4.txt"
-    ],
-    "summary": "Decode, read only in parts: Galeazzo Maria's detention by the Savoyards (probably at Novalesa, March 1466), Ser Antonio da Romagnano, the fear of further trouble at a parliament, and three marriages: a daughter to King Ferdinand, Madonna Bona to the Duke of Milan, and one touching the Prince of Piedmont. Identities and the place are inferred.",
+    "label": "Giovanni Bianco, Lyon, 6 June 1466, the two cipher passages of f. 348r-v",
+    "transcription": "caniatti_f348/transcription.txt",
+    "decryption": "caniatti_f348/decryption.txt",
+    "reading": "caniatti_f348/reading.md",
+    "translation": "caniatti_f348/translation.md",
     "language": "it",
-    "state": "decoded, not read",
-    "cipher_words": 240,
-    "holes": 123,
-    "reading": "reading_f348.txt",
-    "translation": "f348_en.md"
+    "state": "read",
+    "read_share": 0.992,
+    "cipher_words": 254,
+    "holes": 2,
+    "floor_used": false,
+    "summary": "The Duke and Duchess of Savoy meant to ruin Antonio da Romagnano after the Duke of Milan was freed at Novalesa, but put it off. The King of France wants three marriages at once: his daughter to Charolais, Charolais's daughter to the Prince of Piedmont, and Bona of Savoy to the Duke of Milan.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4046 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Italian of the time from the first line to the last, and it agrees with the text in clear on f. 322r."
+    },
+    "note": "2 of 254 words are marked: miser and voluneri."
    }
-  ]
+  ],
+  "fraction_read_unit": "words",
+  "key_file": "caniatti_f348/key.tsv",
+  "key_evidence": "The chancery's own key sheet for this writer, and the text in clear on f. 322r, with which 250 of 273 words agree (contributor's count)."
  }
 }

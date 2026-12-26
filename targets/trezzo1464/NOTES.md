@@ -1,6 +1,25 @@
 # trezzo1464: Antonio da Trezzo's cipher slip of 8 Sept 1464 (BnF italien 1590, f. 392; catalogue 1320)
 
-Status: in progress
+Status: read in part, open avenues. 136 of 150 cipher words of f. 392 (90.7%).
+Key state: recovered; four values rest on this letter alone.
+
+## 26 December 2026: f. 392 in sentences (issue #4041, Davide Caniatti)
+
+Davide Caniatti (AndreottiVIII), with Claude Opus 5.6, read the signs again from the scan before opening the key, told apart shapes that had one label here, and took the values from two leaves of the same writer
+in the same volume: f. 283r with its translation of the time (ff. 281r-282r), and f. 285, where the values stand above the signs. All 13 lines now make Italian sentences.
+
+[Signs](caniatti_f392/transcription.txt) · [first, blind pass](caniatti_f392/transcription_blind.txt) · [19 changes](caniatti_f392/corrections.tsv) · [key](caniatti_f392/key.tsv) · [script](caniatti_f392/decode.py) · [key output](caniatti_f392/decryption.txt) · [Italian](caniatti_f392/reading.md) · [English](caniatti_f392/translation.md)
+
+**What it says.** The King has ordered the Duke of Amalfi in the open to give back Castel Sant'Angelo, but has told him apart to put it off politely until the mind of the new pope (Paul II) is known. He wants to
+hear if Sforza is pleased with the election. He fears not: the pope is a Venetian, and the Venetians are in secret little friends of Sforza.
+
+**What was checked.** The key gives the contributor's 13 lines from the 401 signs, sign by sign. The letters of the reading are those of the key, but for *mai*, *vui*, *medesma* (marked). The review also marks *quali* and *molto*, because
+one sign in each has no other evidence; the contributor agrees. So 14 words are not counted. The review looked at the leaf but did not compare the signs one by one, and did not check the evidence on ff. 283 and 285.
+Two of the 19 changes made after the blind pass lean on the sense (*contentarsene*, *poriano*); both words are marked. No person has checked the signs or the reading.
+
+The reading agrees with the summary by Emilia Di Maio (below), which the contributor knew. The likeness test (-1.61 for this reading, best of 2,000 random trials -2.58) is the contributor's and was not repeated.
+
+The sections below are the record of the work before this reading.
 
 Catalogue **1320**. BnF, italien 1590 (Archivio Sforzesco), f. 392: an enclosed slip from Antonio da Trezzo, Milanese
 ambassador with King Ferrante, to Francesco Sforza (or Cicco Simonetta): clear "Signore.", 13 lines of sign cipher, clear
@@ -74,6 +93,18 @@ The labels in the transcriptions describe shapes; one label can cover more than 
 
 ## Remaining gaps
 
+- *Papa* (twice), *che* (twice), *qui* and the l of *quali*: signs that stand only in this letter - blocker: workable (the key sheet of 1460, Albertoni 97 f. 101v, DECODE R9981, on a better image; other letters by Trezzo)
+- *Re* in line 2, where the sense wants *Papa* - blocker: no-key-material (perhaps a slip of the scribe)
+- *cie, contentarsene, poriano, mai, vui, medesma, molto*: slips or unclear signs - blocker: workable (compare with the original or a better image)
+
+## Open avenues
+
+- The cipher letter of 16 July 1464 (ff. 283r-284r) could be read again with the new sign table and compared with its translation: a full test of the key.
+- The key sheet of 1460 has not been compared with the new table.
+- *Dispacci sforzeschi da Napoli* VI, when it is printed.
+
+## Remaining gaps before 26 December 2026 (record)
+
 - f. 392 reads in fragments only - blocker: none outside; workable. The transcription labels lump shapes that the key
   distinguishes (`p`, `q`, `pz`, `o~`), so the key is noisy. Next pass: re-transcribe 283r-284r and 392 with a sign
   inventory drawn from the alignment (where one label aligns with two values, look at the shapes), re-run, re-decode.
@@ -86,6 +117,15 @@ The labels in the transcriptions describe shapes; one label can cover more than 
 - One reader, one pass for every transcription; nothing checked by a palaeographer or a second reader.
 
 ## Escalation
+
+- [x] siblings: f. 283r with its translation and f. 285 with its glosses give the values (issue #4041)
+- [x] clear-pages: ff. 281r-282r used
+- [x] known-keys: the key rebuilt here and the sheet of 1460 were the start; the sheet itself was not seen again
+- [x] print: Di Maio's summary; no printed text of 1464
+- [x] key-rebuild: 93 signs, all with a value
+- [x] retry: signs read again with finer distinctions (issue #4041)
+
+## Escalation before 26 December 2026 (record)
 
 - [x] siblings: ff. 283r-284r with its contemporary translation 281r-282r used to rebuild the key; f. 285's gloss seen, too loose to use
 - [x] clear-pages: f. 393 (the covering clear letter) is not a translation of the slip (catalogue vetting); f. 286 is a clear letter of 17 July
