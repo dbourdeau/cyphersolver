@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "arabe44",
+ "title": "Paris, BnF Arabe 44, f. 182r: a scribe's prayer in invented letters after an Arabic Psalter, 1635 or 1636",
+ "documents": [
+  {
+   "id": "f182r",
+   "read": "read",
+   "shelfmark": "Paris, Bibliotheque nationale de France, Arabe 44, f. 182r (Gallica btv1b11000425g, view 186, left page)",
+   "date": "1635 or 1636 (colophon on the facing page: Wednesday, 3 al-nasi 1352 of the Martyrs; BnF: 1635)",
+   "year": 1635,
+   "country": "Egypt",
+   "language": "Arabic",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 72,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF via openapi.bnf.fr (btv1b11000425g, from microfilm), full size",
+    "image_quality": "good",
+    "notes": "14 words, 72 signs in 22 shapes, counted by build.py; copied a second time by an AI agent that did not know the reading (blind_copy.md)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for each letter, mostly invented; one sign serves for both d and dh. The signs for z and gh look like the ordinary letters.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "separator symbol",
+  "notes": "Two signs carry a dot. Two dots, one above the other, part the words."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Nothing found in the BnF notice, Ascari's note in the volume or web searches; Troupeau's catalogue of 1972 not seen."
+  },
+  "attack": "crib",
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "human_role": "Asked for a sweep of the BnF Arabic manuscripts for ciphertext and for this write-up; did not work on the signs. No person who reads Arabic has checked the reading.",
+  "tools": [
+   "build.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Page found by the page-by-page sweep of the BnF Arabic manuscripts (screening program, then every flagged crop looked at).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Five lines copied by shape from the full-size image while reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "what": "The opening formula 'remember, O Lord, your servant' set against the first three words; the pair that opens six words taken as the article.",
+   "result": "worked",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "The values read on through the rest of the prayer; the last signs came from the words.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "The signs copied again by a separate AI agent, by shape only, without key or reading: the same 72 signs in order but for two stacked pairs; one shape split in two (j and kh).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "BnF Arabe 210, f. 10 (finished March 1634) has nearly the same prayer in clear, signed Armiya son of Sayyid al-Ahl: nine of the 14 words the same, the name included.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "BnF notice, Ascari's note in the volume and web searches: no mention of a cipher.",
+   "result": "worked"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 72 tokens, 22 types, ar-mamluk order 4: reading -2.639 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-26", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 72, "types": 22, "tokens_per_type": 3.27, "score": -2.639, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.287; polyphony 0.028; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key or gloss in the volume and no plaintext known; the key was rebuilt from the signs with a guessed colophon formula, 'remember, O Lord, your servant'. The clear prayer in Arabe 210 was found after the reading and used only as a check.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.929,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words.tsv, counted by build.py: 13 of 14 cipher words given by the key; in the other two signs are swapped (1 hole; short-text floor used)",
+  "key_evidence": "Nearly the same prayer stands in clear in BnF Arabe 210, f. 10, signed with the same name; nine of the 14 cipher words are there in the same form. Found after the reading.",
+  "verification": ["historical consistency"],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "f182r",
+    "label": "BnF Arabe 44, f. 182r: the scribe's prayer",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "ar",
+    "cipher_words": 14,
+    "holes": 1,
+    "floor_used": true,
+    "read_share": 0.929,
+    "reading_review": {"grade": "A", "by": "Claims review of the page by a separate AI agent; not a person", "reader_kind": "model", "independent": true, "date": "2026-12-26", "note": "One coherent, grammatical scribal prayer; the key applied again from the image gives the same letters, with one slip explained. Most of its wording recurs in clear in Arabe 210. No person who reads Arabic has checked it."},
+    "summary": "The scribe Armiya asks God to remember him, the poor man drowned in the sea of sins. It follows the colophon of an Arabic Psalter made in Egypt in 1635 or 1636."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "One word, 'drowned' (line 2)",
+    "blocker": "no-key-material",
+    "detail": "A slip of the writer: two signs stand in each other's place. Corrected and marked; the word stands in clear in the same prayer in Arabe 210."
+   }
+  ]
+ }
+}
