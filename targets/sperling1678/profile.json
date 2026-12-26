@@ -517,7 +517,7 @@
    "key confirms"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.933,
+  "fraction_read": 0.942,
   "credits": [
    {
     "who": "kvant",
@@ -553,6 +553,13 @@
     "date": "2026-12-25",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1568",
     "note": "transcription and reading of six letters of July and August 1678 with the key unchanged and the chancery's decipherments; with AI agents"
+   },
+   {
+    "who": "teamciara",
+    "role": "key corrected",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4268",
+    "note": "27 = st and 121 = p, from Bonde's table and the chancery's words; also typed 302 numbers of four letters blind, all confirming the text here; with AI agents"
    }
   ],
   "gaps": [
@@ -574,7 +581,7 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_5519.txt, reading_5517.txt, reading_5518.txt, cipher words outside ⟨⟩: 5519 10 of 10, 5517 15 of 15, 5518 41 of 44; the codes [?189], [?207] and cons[erv]era are holes; the figure 2000, written as a plain number among the cipher groups with no key value, is not counted. 66 of 69 in all. Six more letters (8, 10 and 17 July, 12, 14 and 21 August 1678; 25 Dec 2026): 138 of 139 with the chancery's words, 128 by the key alone, which is the count used here; 194 of 208 in all.",
+  "fraction_read_source": "reading_5519.txt, reading_5517.txt, reading_5518.txt, cipher words outside ⟨⟩: 5519 10 of 10, 5517 15 of 15, 5518 41 of 44; the codes [?189], [?207] and cons[erv]era are holes; the figure 2000, written as a plain number among the cipher groups with no key value, is not counted. 66 of 69 in all. Six more letters (8, 10 and 17 July, 12, 14 and 21 August 1678; 25 Dec 2026): 138 of 139 with the chancery's words, 130 by the key alone (27 = st and 121 = p, issue #4268), which is the count used here; 196 of 208 in all.",
   "codes_open": {
    "open": 2,
    "total": 2,
@@ -657,9 +664,9 @@
     "translation": "translation_16780708.txt",
     "language": "sv",
     "state": "read in part",
-    "read_share": 0.9,
+    "read_share": 0.925,
     "cipher_words": 40,
-    "holes": 4, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 36 of 40 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
+    "holes": 3, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 36 of 40 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
     "floor_used": false,
     "summary": "The enemy means to hinder the haymaking and take cattle; he takes every horse in the country to mount his foot, and will march for Kristianstad as soon as his party is back. Sperling asks for iron and lead.",
     "clear_markup": "⟨⟩"
@@ -673,9 +680,9 @@
     "translation": "translation_16780710.txt",
     "language": "sv",
     "state": "read in part",
-    "read_share": 0.829,
+    "read_share": 0.854,
     "cipher_words": 41,
-    "holes": 7, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 34 of 41 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
+    "holes": 6, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 34 of 41 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
     "floor_used": false,
     "summary": "Sperling forbids the country people to carry their hay and corn to Landskrona as the Danes demand; Malmö has food for six months but ready money for hardly three.",
     "clear_markup": "⟨⟩"
