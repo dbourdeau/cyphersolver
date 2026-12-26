@@ -1,6 +1,6 @@
 # pisa1495lucca: letter from Lucca to the lords of Pisa, 28 August 1495, key B3
 
-Status: read in part · 12 of 16 cipher words (75.0%), with the decipherment the recipient's clerk wrote over the cipher.
+Status: no write-up (record in results.json only: deciphered at the time) · read in part · 12 of 16 cipher words (75.0%), with the decipherment the recipient's clerk wrote over the cipher.
 A text of fewer than 40 cipher words is "read" with at most 2 holes (README Conventions); this one has 4, so the floor
 does not apply. Counted by `count.py`.
 

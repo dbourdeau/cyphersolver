@@ -490,7 +490,7 @@ after 411 remain holes. The checked French and English files retain the doubts. 
 From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contributor's AI agents (forward, and from the last line upward with other crops), every disagreement looked at again on the image; a second agent, not shown the readings, confirmed 42 of 42 sampled groups. The earlier review had no access to the ANOM images. The later personal spot check is identified below.
 
 - 647 / 642 (215 f. 111r l. 12 g. 12, lower number) - read: 647; checked: image, decode, transcription (pass 2); the one disagreement of 1,068 groups, pass 1 misread.
-- **325?** (no. 206, f. 82r line 2, group 11, between 214 and 345). Both transcriptions
+- **325?** (no. 206, f. 82r line 2, group 11, between 214 and 345) - read: 325?; checked: image, decode, transcription; left as a hole. Both transcriptions
   and Andrew Beling's inspection of the sample favor 325. The 3 is clear, the 2 heavier.
   Compare the rising diagonal and the projection to the left of the bowl on the four clearer
   325s at f. 81r lines 7, 9 and 12 and f. 81v line 6. Compare also 445 and 345 on the same
@@ -505,9 +505,9 @@ From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contrib
 - 229, 408, 344 (207 f. 97r l. 12 g. 8 and g. 10, l. 13 g. 6, digits gone over in darker ink) - read: as written; checked: image, decode, transcription; the readings fit the sense.
 - "3oo" (206 f. 81v l. 8, line end, cramped) - read: 300, the numeral (settled 18 Dec 2026 from the clerks' practice with numerals; readings/DOUBTS.md); checked: image (full size, view 0163), decode, transcription; counted read.
 - *libre* (206 f. 82r l. 7 g. 1, code 225) - read: libre; value now attested by the clerks twice (*librement*); the sense of *aucune marchandise sauvage et libre* is unclear; checked: image of the clerks' pairs (no. 72 f. 105v l. 3), decode; counted read since 18 Dec 2026.
-- f. 105v l. 16 g. 1 of no. 72 (key-building page) - read: 509 (pass B 309?); settled on the image (flat-topped 5); *me*.
-- no. 228 f. 51v l. 4 g. 4 and f. 52r l. 1 g. 1-2 (key-building pages) - read: 547 (last digit blotted) and 559 59 (crossed by the gloss); settled on the image.
-- no. 150 f. 277r l. 20 g. 6 (key-building page) - 368 is written where the clerk's gloss needs *parti* (568): a writer's slip, checked on the image; not counted against 368 *lors*.
+- f. 105v l. 16 g. 1 of no. 72 (key-building page) - read: 509 (pass B 309?); checked: image, decode, transcription (both passes); settled on the image (flat-topped 5); *me*.
+- no. 228 f. 51v l. 4 g. 4 and f. 52r l. 1 g. 1-2 (key-building pages) - read: 547 (last digit blotted) and 559 59 (crossed by the gloss); checked: image, decode, transcription (both passes); settled on the image.
+- no. 150 f. 277r l. 20 g. 6 (key-building page) - read: 368; checked: image, decode, transcription; 368 is written where the clerk's gloss needs *parti* (568): a writer's slip, checked on the image; not counted against 368 *lors*.
 - partial digits at the gutter (206 f. 81v l. 1 264, l. 11 "25", l. 13 "20", l. 15 "326"; 207 f. 97v l. 1 "54...") - read: only 264 (whole) used; the others not used, their words restored by sense and bracketed as holes; checked: image, decode, transcription.
 - clerk's encoding slips (308 for *ha*, 178 over 647, 180 over 130, 185 185, 334, 505, 57; `readings/DOUBTS.md`) - read: kept as written in the transcriptions, restored in the readings and counted as holes; checked: image, decode, transcription (both passes agree on what is written).
 
@@ -531,8 +531,8 @@ makes a word. The word now counts: **no. 215, 177 of 186 (95.2%); image alone, 1
   matched to its own film edition before ordering.
 - 107 and 209 occur in no. 206 - blocker: no-key-material; neither occurs securely in the thirty glossed dispatches
   searched or in Pusch’s table. Another glossed use or duplicate could settle them.
-- Twelve review flags (thirteen before the stroke through 268 was settled by context, 26 Dec 2026) - blocker:
-  needs-physical-access; a better image could settle the blotted 325. To resolve the other slips or omissions we need a second witness. No. 206 has estrenan, conposec,
+- Twelve review flags (thirteen before the stroke through 268 was settled by context, 26 Dec 2026) - blocker: needs-physical-access;
+  a better image could settle the blotted 325. To resolve the other slips or omissions we need a second witness. No. 206 has estrenan, conposec,
   aidemajoseul, double et, facon, ut, si under the blot and recefns. No. 207 has diredtement and adoutet. No. 215 has
   om and tosoulement. These are literal forms. Plausible normalizations remain outside the count.
 

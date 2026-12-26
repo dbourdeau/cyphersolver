@@ -235,12 +235,12 @@ individual digit.
   pass B `8/3`); matches `435 = é` in `tranquillité`, `limité`, `chicané`, `gré`, giving `autorité`.
 - v835.01 and v835.02 extra 7 in pass A - read: pass B (no extra 7); checked: image, decode, transcription (B checked three times).
 - 486 (21 June 1791, after "1789") - read: 486; checked: image (Claude, Nithin Nagarajan), decode; gives no sense there, still open.
-- 482/484 (21 June 1791, first group after "nous porter", overwritten) - read: 482?; checked: image (Nithin Nagarajan unsure, perhaps
-  changed to 484, Claude sees a 2), decode; the margin gloss has "à aider"; still open.
+- 482/484 (21 June 1791, first group after "nous porter", overwritten) - read: 482?; checked: image, decode, transcription; on the image
+  Nithin Nagarajan is unsure (perhaps changed to 484), Claude sees a 2; the margin gloss has "à aider"; still open.
 
 ## Remaining gaps
-- v834R.04 code `392` ("Le Successeur de [392]"): 1 of 215 code groups (0.5%) and 1 of 85 cipher words (1.2%) has no value
-  in the recovered key - blocker: open-codes; Schinkel (1852) translates the phrase directly as "Håkanson",
+- v834R.04 code `392` ("Le Successeur de [392]") - blocker: open-codes; 1 of 215 code groups (0.5%) and 1 of 85 cipher words (1.2%) has no value
+  in the recovered key; Schinkel (1852) translates the phrase directly as "Håkanson",
   indicating a sobriquet for Anders af Håkansson's predecessor or office, but no independent glossed occurrence of `392` has
   yet been located in F 508, F 493, or Kansallisarkisto.
 

@@ -1,6 +1,6 @@
 # pisa1495: letters of the Pisan envoys in Rome to the Anziani of Pisa, 1495-96, in their key A (and key B1)
 
-Status: read in part · two glossed letters, 251 of 315 cipher words (79.7%) counted as read, only where the key gives
+Status: in progress (no page yet: under 80%, and the clear text of the Rome letter can still be worked) · read in part · two glossed letters, 251 of 315 cipher words (79.7%) counted as read, only where the key gives
 the whole word: Borgondio Leoli's letter of August 1495 (f. 250), 25 of 33 (75.8%), and the letter of 1 March 1496
 (ff. 230r-231v), 226 of 282 (80.1%). With the decipherment the recipient's clerk wrote over the cipher, 279 of 315 (88.6%);
 that is a second figure, not the count. Two letters are **decoded, not read**: the Rome letter of 22(?) November 1495

@@ -68,8 +68,7 @@ All nine frames were transcribed directly from native-resolution TIFF crops and 
 
 ## Remaining gaps
 
-- **60 groups on 55 lines** (41 in Part 1, 19 in Part 2) have a published value that rests only on telegrams of this same roll. They are not counted as read; another telegram with the same group would settle each one.
-
+- **60 groups on 55 lines** (41 in Part 1, 19 in Part 2) have a published value that rests only on telegrams of this same roll. They are not counted as read - blocker: open-codes; another telegram with the same group would settle each one.
 - `56284` (`b844-62`, before `15308` drop last three letters in `athen1915-05`) - blocker: open-codes; not in the published chapter table (the other 37 Part 1 lines, 41 occurrences, are in `ww1ciphers.com/chapter/satzbuch-mackensen` since December 2026, all from Roll 854 telegrams only and not independent checks)
 - two groups with exchanged figures, `88513` and `21438` - blocker: open-codes; read as `88531` and `21348`
 - part 2: 4 groups on 4 lines without a published value (`68336` and `56068` in `athen1915-06`; `11448` and `03817` in `athen1915-11`) - blocker: open-codes; list in `NOTES_part2.md` (19 other Part 2 lines, 20 occurrences including `54078 = Lörrach` twice, plus `62714 = Bauer` four times, are in the published table since December 2026: only `26960 = Zukunft` is attested on that site from another telegram, Galatz `paaa-rz201-20085-img246-sb-mackensen`; the other 18 newly published values and `62714` rest on Roll 854 only and are not independent checks)

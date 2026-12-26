@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borgundio Leoli from Rome, August 1495 &mdash; cipher letter on Pisa&rsquo;s danger</title>
+<meta name="description" content="Pisa has shaken off Florence, and its envoy in Rome hears that the Florentines are paying to get it back. His letter of 16 August 1495 survives in a copy, half in cipher. Key recovered from the cipher alone; 129 of 195 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">9 8 V t V I 8 &middot; 6 8 9 &middot; M S 4 O 8<br>le cose del reame</div>
+  <p class="kicker">Rome &rarr; a Pisan colleague &middot; homophonic cipher with code signs &middot; 16 August 1495 &middot; key from the cipher alone, partial</p>
+  <h1>Borgundio Leoli from Rome, 16 August 1495</h1>
+  <p class="sub">Pisa is free of Florence, but for how long? Its envoy in Rome has heard that the Florentines are paying to have the city back, and he has a safe harbour ready.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only &middot; partial, 129 of 195 words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Borgundio Leoli, Pisan envoy in Rome, to a colleague, 16 August 1495. This is a copy, made in the chancery at Pisa in case the letter itself was lost. About half of it is in clear.</dd>
+  <dt>Where</dt><dd>Archivio di Stato di Pisa, Comune di Pisa, letters to the Anziani, f. 243; <a href="https://de-crypt.org/decrypt-web/RecordsView/1924" rel="noopener">DECODE R1924</a>, photograph 8.</dd>
+  <dt>The cipher</dt><dd>43 signs for 19 letters, points between the words, and single signs for persons or powers.</dd>
+  <dt>How it was deciphered</dt><dd>By computer from the signs of this page alone, then by hand from the words. There is no decipherment of the time.</dd>
+  <dt>What it says</dt><dd>The French are losing Naples, and the League stands before Novara. The Florentines are paying a large sum about Pisa.</dd>
+  <dt>Still open</dt><dd>66 words. 43 are code signs that nothing explains; the rest are doubtful, damaged or miswritten.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents: transcription, key, decipherment and English (<a href="https://github.com/dbourdeau/cyphersolver/pull/4099" rel="noopener">PR #4099</a>). No earlier reading is known, but an article of 1940 has not been checked.</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What the letter says</h2>
+<p>Pisa had thrown off the rule of Florence in November 1494, when Charles VIII of France marched through on his way to Naples. By the summer of 1495 the king was back in the north, and Florence was asking him for the city.</p>
+<figure class="creveal" data-src="reveal/leoli1495.json"></figure>
+<p>From the English. Words written in cipher are in bold, square brackets hold words that only the sense gives, and [code] is a sign that is not read.</p>
+<blockquote>
+<p>&hellip; For this reason <b>I have</b> [dispatched] <b>a courier to our people</b>, who should <b>have been there yesterday evening</b>, by <b>a safe road</b>. &hellip; I have [in hand] a <b>harbour sheltered from the wind</b>, as long as <b>we are in need</b>. &hellip; And keep it <b>to yourself</b>.</p>
+<p>Other news here there is none: <b>the affairs of the Kingdom</b> are [tightening] <b>against the French</b>; <b>Signor Fabrizio</b> is said today to have <b>come to terms</b>. &hellip; It is heard that <b>the League</b> has laid <b>waste to Novara</b>, and is <b>very large</b>.</p>
+<p>These Florentines have had various news these days: that they have [opened] <b>an agreement with</b> [code OL]: [code] <b>they pay a hundred and</b> [fifty] <b>thousand</b> &hellip; <b>Pisa</b> &hellip; And what <b>grieves</b> me most is that <b>Saint-Denis</b> says so himself to whoever will listen.</p>
+<p><b>We must keep</b> [?] <b>our eyes open</b> and do [every] <b>thing</b> before we <b>succumb</b>.</p>
+</blockquote>
+<p>Saint-Denis is almost certainly the king&rsquo;s ambassador in Rome, Cardinal Jean de Bilh&egrave;res-Lagraulas. Fabrizio is probably Fabrizio Colonna. OL may be the King of France or his side; that is a guess from the date and the events.</p>
+<p>The fear was sound. In the Treaty of Turin, in the same month, Charles promised to give Pisa back to Florence.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<table>
+<thead><tr><th>Letter</th><th>Signs</th></tr></thead>
+<tbody>
+<tr><td>a</td><td>4; a triangle pointing down</td></tr>
+<tr><td>e</td><td>8; S</td></tr>
+<tr><td>n</td><td>4 or 9 with a small circle after it; 33</td></tr>
+<tr><td>r</td><td>M; H; 3</td></tr>
+<tr><td>s</td><td>VI; a 3 with a tail; an asterisk; an R with a cross; c</td></tr>
+<tr><td>t</td><td>a circle with a dot; a triangle with a crossed tail</td></tr>
+</tbody>
+</table>
+<p>The letters i, o, u, l, b, c, d, p, g and f have two or three signs each, and h, m and q have one. Leoli writes <i>esere</i> and <i>letere</i>, with single letters for double.</p>
+<p>A program tried keys against an Italian letter model with no word given to it. It returned phrases such as <i>cavalli leggieri</i>, light horse, and <i>Novara</i> at once. The other values came by hand from the words around them.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The key was fixed before any other letter of the record was read. Two shuffled copies of the page gave nonsense.</li>
+<li>In a letter test the reading scores &minus;2.08 per letter, the best key for shuffled signs &minus;2.84, and the best of 200 random keys &minus;3.73.</li>
+<li>A second AI agent transcribed 40 word groups without seeing the first copy, and 38 agreed. A check of all the circles then corrected seven places.</li>
+<li>Our review did not compare the signs with the image, and no person has checked them.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> The 66 open words</h2>
+<ul>
+<li><b>43 code signs</b> of twelve kinds. One, an S with a hook, probably means <i>and</i>. OL stands, also unread, in another letter of Leoli.</li>
+<li><b>23 words in letters.</b> Some hold one of two signs without a value. Some are unclear on the photograph. In others the writer or the copyist put a wrong sign.</li>
+</ul>
+<p>The Pisan key book, another letter in this key, or the original would be needed to go on.</p>
+
+<h2 id="siblings"><span class="num">05</span> The other letters of the record</h2>
+<p>The same DECODE record holds letters in three more keys, most of them deciphered at Pisa when they arrived: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/pisa1495">letters of the envoys in Rome, 1495&ndash;1496</a>, and <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/pisa1495lucca">one from Lucca</a>, which warns that the countersigns of Pisa&rsquo;s citadel have been handed over. None of those keys opens this page. The seven cipher lines of a letter of January 1495 (f. 80) were first read by Mark Vladimir Prizmic (<a href="https://zenodo.org/records/25643750" rel="noopener">Zenodo, 26 December 2026</a>).</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Archivio di Stato di Pisa, Comune di Pisa, letters to the Anziani, f. 243; <a href="https://de-crypt.org/decrypt-web/RecordsView/1924" rel="noopener">DECODE R1924</a> (login needed). The archive&rsquo;s permission is needed to show the photograph, so it is not shown.</li>
+<li>Francesco Guicciardini, <i>Storia d&rsquo;Italia</i>, books I and II, on Pisa and the Treaty of Turin.</li>
+<li>Not checked: an article of 1940 by Lupo Gentile in the <i>Bollettino Storico Pisano</i>, said to deal with these letters. It was not found online.</li>
+<li>Andrew Beling, transcription, key and reading, <a href="https://github.com/dbourdeau/cyphersolver/pull/4099" rel="noopener">PR #4099</a>, CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/leoli1495">targets/leoli1495</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

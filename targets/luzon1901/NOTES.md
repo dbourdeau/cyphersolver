@@ -1,6 +1,11 @@
 # Spanish word list in a private stroke alphabet, Philippine Insurgent Records, folder 33 item 9 (captured in Northern Luzon, February 1901)
 
-Status: read in part (Andrew Beling, with AI agents, 26 Dec 2026). **148 of 211 entries (70.1%)** come out of the key as
+Status: in progress (read in part; Andrew Beling, with AI agents, 26 Dec 2026). No page yet: the share is under 80% and
+four points can still be worked from this folder, so not every gap is blocked from outside (write-up check, 26 Dec 2026):
+(1) R11.11 *estigma* and R03.10 *conferir*, where the last two blind readers agree and only the merge code skipped them
+(Method 8); (2) `{y}` as y (*hay, leyes, reyes*) and `{d}` as d (*dieta, duermen*), better than the values the climb left
+unfixed; (3) `{r}` as a second t, which would give *estadista, austero, epitafio, prístinas*; (4) a rule for the writer's own
+spellings on which the readers agree (*estigmatisar, descentralisación*). **148 of 211 entries (70.1%)** come out of the key as
 exact Spanish dictionary headwords (strict count, first word of each entry, frozen before counting and checked twice by an
 agent that did not build it). Without five entries that are only one or two letters (a, ca, go, do, la) it is 143 of 211
 (67.8%). Over every word group on the page, `docs/_replay.py` measures **177 of 270 cipher words (65.6%)** read with the
