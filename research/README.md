@@ -895,7 +895,7 @@ Work on a list or a collection that is not one target.
 | [`schmeh_ebl/`](schmeh_ebl/) | Klaus Schmeh's Encrypted Book List: the unsolved books (2026-12-15) |
 | [`siena2308/`](siena2308/) | Siena, Concistoro 2308: the cipher file of the Sienese government (collection index) |
 | [`top50/`](top50/) | Klaus Schmeh's "Top 50 unsolved encrypted messages", cross-referenced and re-checked |
-| [`ww1ciphers_full_cases/`](ww1ciphers_full_cases/) | ww1ciphers.com full cases: 50 undeciphered WWI messages copied with George Lasry's permission |
+| [`ww1ciphers_full_cases/`](ww1ciphers_full_cases/) | ww1ciphers.com full cases: undeciphered WWI messages copied with George Lasry's permission |
 
 ## Analyses across targets
 

@@ -1,0 +1,57 @@
+# Tell George Lasry (a mention of his GitHub account) when a World War I solution is sent and when it is accepted, so that
+# he can update ww1ciphers.com and credit the solver (his request of December 2026). tools/ww1_notify.py says what counts.
+# It polls every hour: pull_request_target runs have ended in startup_failure here since 3 Dec 2026 (rebuild-site.yml), and a
+# plain pull_request run from a fork may not comment. It checks out main only and never runs a contributor's files.
+name: WWI notices
+
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: Look at what changed in the last N hours
+        default: '24'
+      dry_run:
+        description: Print the notices, post nothing
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write                 # comments and labels, on issues and pull requests
+  pull-requests: write
+
+concurrency:
+  group: ww1-notify
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: github.repository == 'dbourdeau/cyphersolver'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/ww1_notify.py
+            /catalogue.json
+            /contributors.json
+            /targets/*191[4-8]/profile.json
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Post the notices
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONUTF8: '1'
+          HOURS: ${{ inputs.hours || '24' }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python tools/ww1_notify.py --hours "$HOURS" $DRY

@@ -1161,7 +1161,7 @@ def frame_html(e):
     return f'<h2>Where the cipher is</h2>\n<p class="frame {st}"><b>{lab}.</b> {esc(txt)}{link}</p>\n'
 
 
-# Full cases from George Lasry's WWI Cipher Repository (his written permission of 13 Dec 2026, up to 50 messages):
+# Full cases from George Lasry's WWI Cipher Repository (his written permission of 13 Dec 2026; limit of 50 lifted, Dec 2026):
 # transcript and metadata only. Keys, codebook analysis, reconstructions and decryptions stay on his site and are linked.
 # research/ww1ciphers_full_cases/CASES.md lists them; results go to him (ww1.ciphers@gmail.com).
 WW1_CASES = {}
@@ -1176,7 +1176,7 @@ WW1_CODE = {   # one or two sentences of background per cipher, in our words, wi
     'double-transposition': ('&Uuml;bchi double transposition', 'A German Army transposition cipher of the first months of the war: the plaintext letters are written into rows under a keyword and read out by columns, twice. Messages sent on one day share the key, so messages of the same length from one day can be worked together.'),
     'alachi-transposition': ('ALACHI', 'A German transposition cipher of 1918, used for telegrams between Berlin and the German delegation in the Caucasus.'),
     'abc': ('ABC', 'The German Army field cipher that followed &Uuml;bchi: a substitution followed by a columnar transposition.'),
-    'bulgarian': ('Bulgarian five-figure code', 'A code of the Bulgarian legation in Berlin. The German Foreign Office forwarded its telegrams and filed copies, so a run of telegrams in one code survives, and code groups recur from one telegram to the next.'),
+    'bulgarian': ('Bulgarian five-figure code', 'A code of the Bulgarian legation in Berlin, used in 1918 also by the Bulgarian minister in Kiev. The German Foreign Office forwarded its telegrams and filed copies, so a run of telegrams in one code survives, and code groups recur from one telegram to the next.'),
     'georgian': ('Georgian five-figure code', 'Telegrams of the Georgian representative in Berlin, Akaki Chkhenkeli, written in Georgian clear text in Latin letters, with five-figure code groups for some words.'),
     'turkish-diplomatic': ('Ottoman diplomatic code', 'A five-figure Ottoman code, handed by the Ottoman embassy in Berlin to the German Foreign Office to be forwarded.'),
     '27082': ('Code 27082', 'A German Foreign Office code, named after its indicator group 27082.'),
@@ -1210,7 +1210,7 @@ def ww1_case_html(e):
   {f'<h3>Notes on the transcription</h3><ul>{notes}</ul>' if notes else ''}
   <h3>The cipher</h3>
   <p><strong>{name}.</strong> {about}{code}</p>
-  <div class="callout"><p><strong>Source and credit.</strong> Transcription and metadata by George Lasry, <a href="https://www.ww1ciphers.com/">The WWI Cipher Repository</a>, copied here with his permission (13 December 2026). The scans are not reproduced: see the archive. Not copied here, and to be read on <a href="{esc(c["url"])}" rel="noopener">his page for this message</a>: {left}the keys, codebook analysis and decryptions of this cipher. A result reported here is passed on to him, and he updates his own site.</p></div>
+  <div class="callout"><p><strong>Source and credit.</strong> Transcription and metadata by George Lasry, <a href="https://www.ww1ciphers.com/">The WWI Cipher Repository</a>, copied here with his permission ({fmt_day(c["copied"])}). The scans are not reproduced: see the archive. Not copied here, and to be read on <a href="{esc(c["url"])}" rel="noopener">his page for this message</a>: {left}the keys, codebook analysis and decryptions of this cipher. A result reported here is passed on to him, and he updates his own site.</p></div>
 '''
 
 
@@ -1233,9 +1233,23 @@ def solve_page(e, shell):
         reports_query = urlencode({'q': f'is:issue in:title "catalogue {e["id"]}"'})
         listing = e['ww1']['listing']
         checked = fmt_day(e['ww1']['checked'])
-        description = f'{e["why"]}. An unsolved message listed by George Lasry’s WWI Cipher Repository.'
+        still = is_open(e)
+        if still and e['status'].startswith('Read in part'):
+            description = f'{e["why"]}. A message read in part, listed by George Lasry’s WWI Cipher Repository.'
+            standing = f'<p>{esc(e["status"])}</p>'
+        elif still and 'not solvable' in e['status']:
+            description = f'{e["why"]}. Too little of this message was taken down to solve it.'
+            standing = f'<p>{esc(e["status"])}</p>'
+        elif still:
+            description = f'{e["why"]}. An unsolved message listed by George Lasry’s WWI Cipher Repository.'
+            standing = (f'<p>George Lasry’s <a href="https://www.ww1ciphers.com/messages/{listing}">{listing.capitalize()} list</a> '
+                        f'showed this message as unsolved when checked on {checked}.</p>')
+        else:       # his page has a reading now (or is gone): say so, with the solver he credits
+            description = f'{e["why"]}. No longer open: {e["outcome"]}.'
+            standing = (f'<p><b>No longer open.</b> {esc(e["status"])} See <a href="{esc(e["links"][0]["href"])}" rel="noopener">'
+                        'its page on the WWI Cipher Repository</a>.</p>')
         scores = ''
-        if priority(e) >= 0:
+        if still and priority(e) >= 0:
             scores = f'''<h2>Priority score</h2>
   <dl class="facts">
     <dt>Priority with default weights</dt><dd>{priority(e):.1f} of 10</dd>
@@ -1251,13 +1265,13 @@ def solve_page(e, shell):
   {facts}
 </section>
 <main>
-  <p>George Lasry’s <a href="https://www.ww1ciphers.com/messages/{listing}">{listing.capitalize()} list</a> showed this message as unsolved when checked on {checked}.</p>
+  {standing}
   <div class="btns">
     <a href="{REPO}/issues?{reports_query}">View reports and discussion</a>
-    <a class="primary" href="{report}">Report a result</a>
+    <a class="primary" href="{report}">Report a {'result' if still else 'correction'}</a>
   </div>
   {ww1_case_html(e) or '<p>See the source case for the transcript, cipher background and archive links where available.</p>'}
-  <p>Include your preferred credit when submitting a result.</p>
+  {'<p>Include your preferred credit when submitting a result.</p>' if still else ''}
   {scores}
 </main>
 '''
@@ -1340,7 +1354,7 @@ def solve_document(e, shell, body, description):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. {e["id"]}: {title} — help solve it</title>
+<title>No. {e["id"]}: {title}{" — help solve it" if is_open(e) and "not solvable" not in e["status"] else ""}</title>
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">

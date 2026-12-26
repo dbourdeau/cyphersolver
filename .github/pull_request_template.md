@@ -37,6 +37,12 @@ A mechanical decryption is not a reading (George Lasry, 22 Oct 2026). For each d
       "date": "YYYY-MM-DD", "note": "..."}` (A coherent with scattered holes, B coherent but raw). A document with
       holes in most sentences gets `"state": "decoded, not read"` instead.
 
+## World War I messages (1914-1918) only
+
+<!-- George Lasry keeps the WWI Cipher Repository and is told automatically when a World War I result is sent and when it is
+     merged. Give the page of each message there, https://www.ww1ciphers.com/message/..., or "not listed". Delete this
+     section otherwise. -->
+
 ## How to credit you
 
 <!-- Full name, initials or a handle, and a link if you like. -->
