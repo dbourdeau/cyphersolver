@@ -23,7 +23,7 @@ curved π of `Pi`). About forty more (some 19 on 264r and 21 on 264v) were not
 re-examined in that pass. **24 Dec 2026:** words resting on a doubtful or changed shape were put to two blind shape
 tests (`../blind_shapes/`); the marks below carry the result: **632 of 663 cipher words** (264r 254/259, 264v 378/404).
 **26 Dec 2026** (`../holes_2612/`): the lone bar is s and the two uprights on one foot are x; eleven former holes read, "n'y" (3.27)
-opened: **642 of 663** (264r 255/259, 264v 387/404). "ceus", "eus" and "trauaus" below end in the x sign.
+opened: 642 of 663. A second reader then confirmed "bagues" (`../second_reader_2612/`): **643 of 663** (264r 255/259, 264v 388/404). "ceus", "eus" and "trauaus" below end in the x sign.
 Beyond the tests, emploie[e] and ai[l]leurs (3.46) are marked as holes because one letter is not in the signs.
 
 Marks: plain = read; `[x]` a letter the signs as written do not give (a slip of the writer, a sign lost in the
@@ -98,7 +98,7 @@ numbers are left out, as in Dudout's count.
     3.41 qualite qu'eus | s'ose[n]t plus atendre a son amitie qu'ils ont tant recherchee en uain et ne
     3.42 sauent s'il lui font plaisir de luy ofrir leur seruice
     3.43 ele n'a pas despende un denier pour eux encor
-    3.44 que | moiennant certaines {bagues}
+    3.44 que | moiennant certaines bagues
     3.46 qui peut estre eussent bien este aussi utilement emploie[e] ai[l]leurs si est ce qu'ele a
     3.48 a {sauoir} les moiens qu'ele peut tenir et pour se renforcer daliances
     3.49 et pour diuertir les eforts de ses ennemis sans beaucoup s'i[n]commoder

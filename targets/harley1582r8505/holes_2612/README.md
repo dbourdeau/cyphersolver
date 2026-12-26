@@ -3,6 +3,9 @@
 Result: **761 -> 793 of 822 cipher words (0.965)**: 263r 73/77, 263v 78/82, 264r 255/259, 264v 387/404. 29 holes are left, 14 of them
 still workable, so the class stays read in part.
 
+Later the same day a second reader confirmed five of those 14 words (`../second_reader_2612/`): **798 of 822 (0.971)**. `words.tsv` and
+`check_output.txt` carry the new count; everything else here is as it was.
+
 | step | file |
 |---|---|
 | rule, hashed first (`PREREG.sha256`) | `PREREG.md` |

@@ -1,6 +1,11 @@
 # Duplessis-Mornay to Walsingham, May 1583: "L'Estat du Roy de Navarre et de son party en France" (ff. 263r-264r) and the end of his "Discours" (f. 264v) (BL Harley MS 1582 ff. 263-264; DECODE R8505)
 
-Status: read in part, open avenues (26 Dec 2026: 793 of 822 cipher words, 0.965: ff. 263r-263v 151 of 159, ff. 264r-264v 642 of 663; print-guided, signs checked by the same AI agent that re-read them, no person)
+Status: read in part, open avenues (26 Dec 2026: 798 of 822 cipher words, 0.971: ff. 263r-263v 155 of 159, ff. 264r-264v 643 of 663; print-guided, signs checked by AI agents, no person)
+
+**26 Dec 2026, second reading of 14 words (`second_reader_2612/`).** A second AI reader framed again all signs of the 14 words left as
+holes for one failed or untested sign, and named them mixed with 159 controls (153 exact), without knowing which sign was expected. Five
+words have every sign confirmed (quils 1.1, plusieurs 4.8, Navarre, principaute, bagues): **793 -> 798 of 822 (0.971)**. Nine stay holes and
+stay workable. The reader knew the words, not the expected signs; rule and answers hashed locally before scoring.
 
 **26 Dec 2026, the holes re-read (`holes_2612/`).** All 61 holes were looked at again on R8010. Most came from the inherited
 transcription, not from the key: missing or mislabelled signs (Rosne et, Agde, Leucathe, bas, haut, sont, couuertement, plusieurs ...).
@@ -253,7 +258,7 @@ braces (his 96 probable words; a few braced words also carry a restored letter),
 
 ## Remaining gaps
 
-- 14 words whose signs seem to give the word but where one sign failed the shuffled reading or was not put to it: quils 1.1, canes 1.11, barbets 1.12, plusieurs 4.8, Navarre 4.9, principaute 4.11, esloigner 2.17, desquels 2.24, Belieure 3.10, defie 3.26, armee 3.27, n'y 3.27, bagues 3.44, sauoir 3.48 - blocker: workable; a second reader on the images would settle most
+- 9 words whose signs seem to give the word but where one sign or more was not confirmed by either reader: canes 1.11, barbets 1.12, esloigner 2.17, desquels 2.24, Belieure 3.10, defie 3.26, armee 3.27, n'y 3.27, sauoir 3.48 - blocker: workable; canes and sauoir need their sign labels corrected and tested again, desquels its signs on 2.23 framed, defie and armee better controls (`second_reader_2612/README.md`)
 - 13 words where the manuscript itself does not give the printed letters: quil 1.3b (puil), Pezenas 4.5 (pesena), perplex 2.7, demeure 2.15, aux 3.11, dissuada 3.12, ceux 3.23, seul 3.29, au 3.30, s'osent 3.41, emploiee and ailleurs 3.46, s'incommoder 3.49 - blocker: illegible; slips or spellings of the writer, seen on the image
 - exercices 3.1 (one unknown sign) and pernicieux 3.5 (one effaced sign) - blocker: illegible; one sign each
 - doubtful names and words in the clear text of all four sides, marked [?...] - blocker: illegible; fine secretary hand at the photograph's resolution
