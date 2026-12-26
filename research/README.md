@@ -1846,3 +1846,5 @@ Add a rule or an `OVERRIDE` entry in `_index.py` for these.
 | [`sweep_2026-12-24_hua215_portroyal/`](sweep_2026-12-24_hua215_portroyal/) | 1 | Het Utrechts Archief sweep (2026-12-24): HUA 215 (Port-Royal) inv. 3051 |
 | [`sweep_2026-12-24_whaling_logbooks/`](sweep_2026-12-24_whaling_logbooks/) | 4 | Whaling logbooks on archive.org sweep (24 Dec 2026) |
 | [`sweep_2026-12-24_ww1ciphers/`](sweep_2026-12-24_ww1ciphers/) | 62 | WWI Cipher Repository rescan, 24-25 December 2026 |
+| [`sweep_2026-12-25_bnf_coptic/`](sweep_2026-12-25_bnf_coptic/) | 0 | BnF Coptic manuscripts sweep (25 Dec 2026) |
+| [`sweep_2026-12-25_bnf_latin_early/`](sweep_2026-12-25_bnf_latin_early/) | 3 | BnF early Latin manuscripts sweep (25 Dec 2026) |
