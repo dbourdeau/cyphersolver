@@ -1,0 +1,52 @@
+{
+ "12333": {
+  "date": "2026-12-26",
+  "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+  "seen": {
+   "kind": "not online",
+   "where": "Meier, Catalogus codicum manu scriptorum (1899), p. 147, read on the page image: https://archive.org/details/cataloguscodicum00eins/page/n174",
+   "extent": "Additions on p. 313 of the 316-page codex; Meier prints the first three words (13 letters) and gives no count of the rest",
+   "cipher": "Meier: \"P. 313 varia addita sunt partim scriptura secreta, quæ difficilia sunt lectu: «Kn dkf Mfrcxrkk . . .» (= In die Mercurii) etc.\" Each vowel is written as the next letter. The leaf itself has not been seen, so whether a gloss stands on it is not known."
+  },
+  "prior_art": {
+   "decode": "Not on DECODE: 0 records for Einsiedeln, Einsidlensis, Stiftsbibliothek and Mfrcxrkk (26 Dec 2026; the keyword search is shallow).",
+   "tomokiyo": "Cryptiana: Einsiedeln not named on the articles index (crypto.htm); its vowel-indicator pages concern 16th-century papal and Spanish ciphers.",
+   "lasry": "Einsiedeln not named on GL.htm, the list of Lasry's keys; web search with his name found nothing on this codex.",
+   "edition": "Meier 1899 is the catalogue that covers it and reads three words only. Morel 1867 has only index mentions of the codex. Bischoff 1954, read in full, has no Einsiedeln item.",
+   "literature": "Beccaria 1956, searched inside on archive.org (preview, pages omitted): no hit names cod. 186, Mercurii 0 hits. The CEMLM handlist of early medical manuscripts lists other Einsiedeln codices, not 186. Not reached: Bruckner, Scriptoria V."
+  },
+  "key_check": "The system is known (vowel replaced by the next letter: b f k p x for a e i o u) and gives Meier's three words. It could not be tried on the rest, which has no transcription.",
+  "key_held": "The same vowel system is held here, for example targets/latin2335/key.tsv; checked only against the three words Meier prints.",
+  "duplicates": "known.py on Einsiedeln, Einsidlensis, Cod. 186 (1129): only this lead. The other Einsiedeln cipher here is Cod. 27 f. 49 (targets/einsiedeln27), a different codex.",
+  "searches": [
+   {
+    "query": "DECODE keyword search: Einsiedeln; Einsidlensis; Stiftsbibliothek; Mfrcxrkk",
+    "result": "0 records for each"
+   },
+   {
+    "query": "Beccaria 1956 inside search: Einsiedeln; Mercurii",
+    "result": "12 hits for Einsiedeln (codd. 304, 313, 363), none for cod. 186; 0 for Mercurii"
+   },
+   {
+    "query": "CEMLM corpus page, every entry naming Einsiedeln",
+    "result": "codd. 29, 174, 263, 319, 321; no entry for 186"
+   },
+   {
+    "query": "web: Einsiedeln codex 186 Hieronymus Epistolae, Geheimschrift, In die Mercurii, Bruckner, Hoffmann",
+    "result": "nothing on this codex; only the project's own Cod. 27 issue"
+   },
+   {
+    "query": "vHMML record 65126 (microfilm project no. 48425)",
+    "result": "catalogue record with no note of cipher or decipherment; images on site or by order"
+   }
+  ],
+  "verdict": "open",
+  "lead_updates": {
+   "prior_art": "Meier 1899 (three words); Morel 1867, Bischoff 1954, Beccaria 1956 (inside search), CEMLM handlist and DECODE: nothing further (26 Dec 2026). Not reached: Bruckner, Scriptoria V",
+   "verify": "Order an image of p. 313 (HMML microfilm 48425 or the Stiftsbibliothek) and check first whether a later hand has written the reading on the leaf"
+  }
+ },
+ "12332": {
+  "unvetted": "Not shown to be a cipher: the line (seen on the e-codices scan) is in ordinary letters, 47% of them vowels, and may be a pen trial. Read Bischoff, Elementarunterricht und Probationes Pennae (Mittelalterliche Studien I, 1966, pp. 74-87), which cites this codex on pp. 79, 82, 85 and 87; volume I was not found online."
+ }
+}
