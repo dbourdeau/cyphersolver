@@ -83,3 +83,21 @@ seure1559 - frozen-key control test & post-test refinement (21 Dec 2026, KubaFra
 5. Deterministic replay: decode.py produces decryption.txt from the two unmodified TSVs and key.tsv
    (294 lines, 4,531 tokens, 11 unassigned '?' = 0.24%: 1 C_phi_petit on f041.04 + 10 held-out N_* on f053-f055;
    LF SHA-256 66483aa169878dc44fc3ad6ba82d2c2835e6104f5e00f7c3b00d4093ff8d2bf0).
+
+---
+
+seure1559 - key learned from the clear text of images 41-46 (26 Dec 2026, Brice Dudout)
+
+1. One measurement under PROTOCOL_clear_v1.md (files fixed by MANIFEST_clear_v1.sha256; check: shasum -a 256 -c).
+   Run: python measure_clear.py -> measure_clear_v1.json. Accuracy = 1 - edit distance / letters of the clear text.
+   Key learned on images 41 and 47-52, applied to images 53-55 (1,394 signs, 15 without a value, 1,748 clear letters):
+     REAL = 0.7511 | permuted values (200) mean 0.1772, max 0.2185 | shuffled words (200) mean 0.2454, max 0.2574
+     same measure: key.tsv 0.6968 | key_frozen_v1.tsv 0.6745 | seure1558 values alone 0.3335
+   Criteria (>= 0.60; >= best control + 0.30; >= key_frozen_v1.tsv + 0.02): all met.
+   Limit: images 53-55 were held out from the fit only. They had been decoded on 21-22 Dec 2026, and the clear text had
+   been read before the protocol was written.
+2. Second transcription, made with the clear text known: consistency figures, not a test.
+     key from images 47-52 on images 53-55: 0.8598 (19 signs without a value)
+     all pages, in sample: 3,933 of 4,233 signs on their value; accuracy 0.9015
+     words of the clear text held by the cipher: 1,197; given in full 951 (0.794); in another spelling 66 (0.850 together);
+     one letter off 64; not given 116; skipped by the copyist 16.
