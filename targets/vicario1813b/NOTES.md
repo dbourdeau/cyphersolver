@@ -1,6 +1,6 @@
 # Verses and a letter in the second alphabet of the Leona Vicario papers
 
-Status: read in part (26 December 2026). The verses: 16 of 24 words (66.7%) stand as the signs give them, and a ninth line is not read. The letter: 11 of 19 words (57.9%), decoded, not read. Together 27 of 43 (62.8%).
+Status: read in part (26 December 2026). The verses: 16 of 23 words (69.6%) stand as the signs give them, and a ninth line is not read. The letter: 11 of 19 words (57.9%), decoded, not read. Together 27 of 42 (64.3%).
 Key state: recovered. The order of the signs is on the plate; the letters were supplied.
 
 Facsimile in Genaro García, *Leona Vicario, heroína insurgente* (Mexico, 1910), p. 110; [modern reissue](https://www.tese.edu.mx/documentos2004/13446_WBJWJBV.pdf), PDF page 117. The leaf of p. 109 has another alphabet: [`vicario1813`](../vicario1813/NOTES.md). Not in the catalogue. The two pieces have no date; the folder is named after the trial of 1813. The archive of the originals is not named there. No image is copied here.
