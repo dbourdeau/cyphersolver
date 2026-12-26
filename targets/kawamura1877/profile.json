@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "kawamura1877",
+ "title": "Kawamura at Kagoshima to Sanjo and Iwakura, March 1877: arrests, new officials and a call for more troops, in a kana-and-figure code",
+ "documents": [
+  {
+   "id": "jacar-c09082622500",
+   "read": "read in part",
+   "shelfmark": "JACAR C09082622500 (NIDS, Ministry of Defense), 陸軍省-西南戦役軍団本営-M10-33-276, frames 0301-0306",
+   "date": "March 1877 (undated; volume of 3 March to 1 April 1877)",
+   "year": 1877,
+   "country": "Japan",
+   "route": "Kawamura (Kagoshima) -> Sanjo (Kyoto) and Iwakura (Tokyo), two versions of one message",
+   "places": {
+    "from": "Kagoshima",
+    "to": "Kyoto and Tokyo"
+   },
+   "language": "Japanese",
+   "pages": 6,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "small kana of the time beside the groups on frame 0306 and the last column of 0305; many words in plain kana in the version to Iwakura"
+   },
+   "length": {
+    "tokens": 437,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "JACAR PDF, 3310 x 4680 px bitonal page images; the Sanjo version copied by two models, the second blind",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "code"
+  ],
+  "summary": "Kana label + figure 1-9: labels タレソツネナラムウノ spell syllables in アイウエオ order (76 cells, レ5 to ノ8), labels イ-ヨ stand for whole words; mixed with plain kana",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 85,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "during attempt",
+   "used": true,
+   "where": "Contemporary small kana on frame 0306 and the end of 0305. No reading of the whole found in this repository or by one web search. Nagata 1989, the Iwakura, Sanjo and Kawamura papers, the National Diet Library and DECODE were not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "first_date": "2026-10-28",
+  "last_date": "2026-12-26",
+  "human_role": "Brice Dudout chose the target and set the rules; Claude agents copied the signs, rebuilt the grid, ran the test and wrote the reading. No human has checked the signs or the Japanese.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic): first copy, grid, test, reading",
+   "Claude (Anthropic), separate agent: blind copy of the Sanjo version and of the test sheet",
+   "Claude (Anthropic), separate agent: second reading of the raw kana"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-10-28",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Navy code book of March 1876 applied to the groups, in both orders: no sense.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Six frames copied from the images; the Sanjo version copied again blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "technique": [
+    "key-structure hypothesis",
+    "plaintext matching"
+   ],
+   "what": "The small kana on frame 0306 and the clear words of the Iwakura version give the running order of the syllable grid and five code words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Registered score on C09081891200, one run on hashed files: rank 7 of 90 rotations, p = 0.0134. The bar was rank 1 and 0.01.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Registered secondary check: the grid agrees with the contemporary clear copy of C09081891200 on 13 of 13 groups, 6 of its 9 cells not seen before. Controls run afterwards reach 4 (rotations) and 7 (permutations).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "25 of 32 enciphered words sure. A second model read the raw output without seeing this reading.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "fail",
+   "notes": "The registered language score missed its bar on 13 groups. The registered secondary check, agreement with the clear copy, gives 13 of 13. Both are in verification/."
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "key_evidence": "Small kana on frame 0306, clear words in the parallel version, and 13 of 13 groups of C09081891200 against its clear copy.",
+  "method_basis": "Grid order inferred from the small kana beside the groups, then checked on another telegram that has a clear copy.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.781,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Sure enciphered words, from reading.md: Sanjo version 19/24, Iwakura version 6/8, together 25/32. Plain kana not counted.",
+  "verification": [
+   "independent clear copy",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "listed the telegram (issue #3966, lead 12325)",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3966"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "transcription, grid and partial reading, with Claude agents",
+    "date": "2026-12-26"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "jacar-c09082622500",
+    "label": "Kawamura to Sanjo and Iwakura, March 1877: arrests at Kagoshima, more troops needed",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ja",
+    "state": "read in part",
+    "cipher_words": 32,
+    "holes": 7,
+    "read_share": 0.781,
+    "summary": "Officials of the prefecture have been arrested and new ones take office; the rebels are not back yet but seem to be returning, and more troops are needed."
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "code words ロ5, ヨ3 and 七九",
+    "blocker": "no-key-material",
+    "detail": "the word pages of the code have not been found"
+   },
+   {
+    "item": "当地 and 大害",
+    "blocker": "workable",
+    "detail": "one figure off, and two possible words; a clear or printed copy would decide"
+   }
+  ]
+ }
+}
