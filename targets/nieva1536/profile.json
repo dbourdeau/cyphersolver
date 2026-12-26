@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "target": "nieva1536",
+ "title": "Cipher paper of the Count of Nieva, Italy, early 1536 (BNE Mss/1757, f. 36)",
+ "documents": [
+  {
+   "id": "paper",
+   "read": "read in part",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/1757, f. 36r-v",
+   "date": "undated; about February or March 1536 by its content",
+   "year": 1536,
+   "country": "Italy",
+   "route": "Count of Nieva -> unknown (probably the Constable of Castile)",
+   "places": {
+    "from": "Italy, probably Naples (from the content)",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 773,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=87962e33-0e02-45ca-8c39-3eded2e35e73&page=40",
+    "image_quality": "good",
+    "notes": "One reader (a model), who knew the key when copying lines 12-16."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for each letter, 21 signs, words nearly always kept apart. Most of the alphabet is shifted in blocks: m-s are written a-g, d-g are written r-u, a-c are q, p, o. One sign is q before u and s elsewhere.",
+  "symbol_kind": "letters and symbols",
+  "word_division": "kept",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor; archives and printed editions not checked. Whoever received the paper had the key. The clear draft on f. 40 is of another letter (contributor).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Carlos Ortega (coforfe) directed the work. No person has checked the signs or the reading.",
+  "tools": [
+   "Python scripts"
+  ],
+  "models": [
+   "Claude (Claude Code), run by Carlos Ortega"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "16 lines of cipher and the clear lines of ff. 36r-36v transcribed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis",
+    "manual reconstruction"
+   ],
+   "what": "Table made from lines 1-11, through short repeated words; lines 12-16 set aside.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Table tried once on lines 12-16 (208 signs): no sign without a value; score as Spanish -1.01, best of 1,000 shuffled tables -1.56. A third prediction failed: 55% of letters in known words, 60% expected (contributor's record).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "language-model scoring"
+   ],
+   "what": "Maintainers' review: the key gives the contributor's output on all 16 lines; repository model es-golden-age-nospace: -2.41 per letter on lines 12-16, best of 500 shuffled tables -4.44.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solved from lines 1-11 through short repeated words, then tried on lines 12-16.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.933,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "181 of 194 cipher words; words with a letter missing on the paper or a slip put right are holes.",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11978.",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "note": "Transcription, key, reading and translation, with Claude Code; CC BY 4.0.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4272"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "13 words with a slip or a missing letter (muoha, llamr, genral, dor, certficado, cfrecido, tomse, mqui, trenueua, m, ginba, gerr, sennria)",
+    "blocker": "workable",
+    "detail": "each to be looked at on the image: slip of the writer or misreading of the sign"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "paper",
+    "label": "The cipher of f. 36r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.933,
+    "cipher_words": 194,
+    "holes": 13,
+    "floor_used": false,
+    "summary": "The return to Spain is in doubt and a journey to Germany is feared. The Duke of Alba wants to stay in Rome as vicar of the Empire and is said to have offered Cobos and Granvelle a hundred thousand ducats. A courier has just come with news that the King of France has taken a place from the Duke of Savoy, so war is at hand.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4272 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish sentences throughout, with the court and the events of early 1536. The holes are single letters."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. Contributor's repository: https://github.com/coforfe/carta-nieva-1536",
+  "key_evidence": "The table made from lines 1-11 was tried once on lines 12-16, set aside before: every sign had a value and the text is Spanish. The persons and events (Alba, Cobos, Granvelle, the French attack on Savoy) fit early 1536."
+ }
+}
