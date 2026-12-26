@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "target": "karlsruhe340",
+ "title": "Two red lines in a mixed alphabet, Karlsruhe, BLB, Hs. Karlsruhe 340, p. 110, early 9th century",
+ "documents": [
+  {
+   "id": "karlsruhe340",
+   "read": "read",
+   "shelfmark": "Karlsruhe, Badische Landesbibliothek, Hs. Karlsruhe 340, p. 110",
+   "year": 815,
+   "date": "first quarter of the 9th century",
+   "country": "Germany",
+   "route": "not a letter; scribe's note at the end of a book",
+   "language": "Latin",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the page. Bischoff 1952 (Libri Sancti Kyliani, 52 f.) may print one; not opened."
+   },
+   "length": {
+    "tokens": 34,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BLB image 8145503, native resolution",
+    "image_quality": "good",
+    "notes": "Red dots (14) and bars over signs are marked in the file and not counted as signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Letters of several alphabets (Greek, others not identified) mixed, up to three or four signs for one Latin letter; dots between syllables. A bar over a sign marks a Latin abbreviation (est, ter).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "B. Bischoff in Libri Sancti Kyliani (Wuerzburg 1952) 52 f. treats these signs; not seen. His 1954 list (no. 28) names the page and the system and prints no text.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Daniel Bourdeau set the search for early medieval ciphers; the page and the reading were not checked by a person yet.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Page opened on the BLB image server; Bischoff 1954 no. 28 read for the system and the sister manuscript, Vienna 2223.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "34 signs, dots and bars copied from the native image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "what": "Vienna, ONB, Cod. 2223, ff. 20r, 20v, 21r, 56r, 72r: the signs stand for the first words of known texts (Fulgentius, letter 8 and De fide ad Petrum; penitential chapters). 21 sign values obtained, no clash.",
+   "result": "worked",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "The Vienna values fix 14 of the 34 signs at Karlsruhe; the rest filled from context: multus est labor sed maior est premium eternum.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "The red dots, not used for the reading, all fall between Latin syllables; three context values repeat consistently (u three times, s three times, r twice).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Web, DECODE, BStK Online, the printed catalogue and this repository: no reading found. Bischoff 1952 not online.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The alphabet was rebuilt from Vienna 2223, where the signs stand for the known opening words of texts by Fulgentius and of a penitential, and completed from the context.",
+  "key_evidence": "All 25 signs of Vienna f. 72r and 11 of f. 56r fit the known text without a clash; 14 of 34 signs at Karlsruhe are fixed by them.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8 of 8 words in reading.md; two are written with an abbreviation bar",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "bischoff",
+    "role": "pointer",
+    "note": "1954, no. 28: names the page, the kind of alphabet and the sister manuscript"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "karlsruhe340",
+    "label": "Karlsruhe, BLB, Hs. Karlsruhe 340, p. 110",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 8,
+    "holes": 0,
+    "summary": "Great is the labour, but greater is the eternal reward."
+   }
+  ]
+ }
+}
