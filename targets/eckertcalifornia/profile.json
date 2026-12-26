@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "eckertcalifornia",
+ "title": "The \"California\" telegraph code of the War Department: twelve telegrams to San Francisco, 1862-64 (Eckert Papers)",
+ "documents": [
+  {
+   "id": "california",
+   "read": "read in part",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers, digital items 4998, 8214, 8321, 8336, 8423-8425, 8907, 9089-9090, 9441, 9450, 9692, 9862",
+   "date": "1862-02-18 to 1864-10-09",
+   "year": 1863,
+   "country": "United States",
+   "route": "War Department, Washington -> San Francisco",
+   "places": {
+    "from": "Washington",
+    "to": "San Francisco"
+   },
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "partial": true,
+    "source": "Drafts on National Archives film M473 (K2, K5, K11, K13); prints of K6, K7, K8 and K13"
+   },
+   "length": {
+    "tokens": 56,
+    "distinct": 25,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Decoding the Civil War volunteers (Huntington Library), read again on the images by the contributor's AI model",
+    "image_quality": "good",
+    "notes": "Tokens are the code words. The review compared items 8423 and 9692 with the image."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Code words for names, places, hours and a few common words; the rest of each telegram is in clear and in reading order.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "names",
+    "places",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "kept",
+  "notes": "Idle words stand at the end of some telegrams."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "K6, K7, K8 and K13 are printed in clear (Official Records I/50/2; Complete Works of Lincoln 9); drafts of K2, K5 and K11 on film M473. No print found for K1, K9 and K12.",
+   "found": "after reading",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Joshua Farrow directed Claude. No person has checked it.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Three telegrams of Lincoln set beside their prints: Camden, Nugget, Ida, Queen, Negus.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Drafts of Chase, Halleck and Dana on film M473: Quadroon, Kettle, Hero, Humming, Homer, Ingress, Mogul, Mentor and two hours.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "K9, K10 and K12, with no clear text, read with these words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Maintainers' review: ledger text, two page images, four drafts and the scan text of the prints compared; 47 of 56 code words proved.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The meanings come from drafts and prints of the same telegrams.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.839,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "47 of 56 code words have a proved meaning (python decode.py --check)",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "A code; the meanings were compared with clear texts."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "note": "Telegrams, clear texts, key and readings, with Claude; CC BY 4.0.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4253"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the hours Georgiana, Fanny and Florence",
+    "blocker": "no-key-material",
+    "detail": "the code book is not known"
+   },
+   {
+    "item": "Monarchs, Clifton, Quiver, Bertha, Eugenia and Emily: likely, not proved",
+    "blocker": "no-key-material",
+    "detail": "no draft of K3 or K12 was found; the three hours rest on ledger headings"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "california",
+    "label": "Twelve telegrams to San Francisco, 1862-64",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 56,
+    "holes": 9,
+    "summary": "Orders on gold, arms and arrests, three telegrams of Lincoln (one on the Oregon member of Congress), and a plot to seize a steamer.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4253 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Plain, connected messages. Four drafts and four prints compared and in agreement."
+    }
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "Sixteen words are fixed by drafts, prints or a repeated hour.",
+  "notes": "No image in the repository."
+ }
+}

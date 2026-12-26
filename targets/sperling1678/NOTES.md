@@ -162,7 +162,7 @@ Viktor Kvant (Precatio), with AI agents (Google Gemini, his own Python scripts):
 Bonde's table, the decode, readings and translations. Malcolm McBratney's Bonde key (`bonde1676`) is the independent check of
 the shift.
 
-## 25 Dec 2026: six more letters, 8 July to 21 August 1678 (R0003391), key unchanged
+## 25 Dec 2026: six more letters, 8 July to 21 August 1678 (R0003391)
 
 Images saved by hand from the Riksarkivet site by Andrew Beling; none is filed here. Work by AI agents (Claude Opus) for Andrew
 Beling (ajbeling). Two transcriptions were made without sight of each other or of any decode; differences were settled by the shape
@@ -172,17 +172,17 @@ the numbers.
 
 | letter | leaves read | groups | cipher words | key alone | + chancery's words | other copy |
 |---|---|---|---|---|---|---|
-| 8 July 1678 | R0003391 00009R-00010L, "Doublet" | 174 | 40 | 36 | 40 | 00011R-00012L, no words above; the same numbers, with the same two slips |
-| 10 July 1678 | R0003391 00010R-00011L | 217 | 41 | 34 | 40 | 00012R-00013L (doublet), no words above; same numbers but one, 85 for 86 in the word att |
+| 8 July 1678 | R0003391 00009R-00010L, "Doublet" | 174 | 40 | 37 | 40 | 00011R-00012L, no words above; the same numbers, with the same two slips |
+| 10 July 1678 | R0003391 00010R-00011L | 217 | 41 | 35 | 40 | 00012R-00013L (doublet), no words above; same numbers but one, 85 for 86 in the word att |
 | 17 July 1678 | R0003391 00019L | 72 | 16 | 16 | 16 | 00019R-00020L (doublet), no words above; same numbers |
 | 12 August 1678 | R0003391 00031R-00032L, no words above | 118 | 23 | 23 | 23 | 00030R-00031L, with the chancery's words above; five slips there are right here |
-| 14 August 1678 | R0003391 00032R-00033L, cipher on 00032R | 54 | 10 | 10 | 10 | none seen |
-| 21 August 1678 | R0003391 00042R-00043L, cipher on 00043L | 58 | 9 | 9 | 9 | none seen |
+| 14 August 1678 | R0003391 00032R-00033L, cipher on 00032R | 54 | 10 | 10 | 10 | none seen; the chancery's words above |
+| 21 August 1678 | R0003391 00042R-00043L, cipher on 00043L | 58 | 9 | 9 | 9 | none seen; the chancery's words above |
 
 - **Who read them before:** the chancery, in 1678. Viktor Kvant's agents transcribed the glossed 00019L of 17 July
   (`contributor_kvant/r29_2026-12-09/`), used here to check the key but not filed as a letter. For the others we know of no
   transcription.
-- **8 July:** both copies have the same two slips, 8 (*f*) for 6 (*h*) in *hindra* and 13 (*p*) for an *o* in *boskap*. On 00009R the
+- **8 July:** both copies have the same two slips, 8 (*f*) for 6 (*h*) in *hindra* and 44 (*p*) for an *o* in *boskap*. On 00009R the
   chancery wrote the passage out in the left margin: "at hindra oss i wårt höslagh och lura på wår boskap". So both words are read.
 - **10 July and its correction:** the chancery could not read 156 130 122 107 71 164 146 189 177 and noted "NB är orätt satt i Chiffror".
   On 17 July Sperling answers in clear (00019R): "i stellet för 122 skulle wara 126 och för 71. 61", and in one place 6 is not
@@ -192,7 +192,23 @@ the numbers.
 - **12 August:** the copy 00030R has 18 for 28, 57 for 51 and 157 for 151; 00031L leaves out an 85 and has 155 for the last 105. The
   bare copy is right in each place. The chancery's words confirm *Sven Erlandsson*.
 - **14 August:** the cipher is on the first page only, and is read in full. The end (00033L) is in clear and is not copied here.
-- **The doublet of 10 July** (00012R-00013L) has the slips of *utgå*, *och* and *knapt* too, so they were in Sperling's draft. In *att* it has the
+- **The doublet of 10 July** (00012R-00013L) has the slips of *utgå* and *och* too, so they were in Sperling's draft. In *att* it has the
   right 85 where 00011L has 86.
 - **An address leaf** (00042L) shows under the paper edge a scrap of another cipher letter in this key: 21 61 11(7?) / 116 136 131, with
   "ingen" written between the lines. Not enough to place it.
+
+## 26 Dec 2026: two key values corrected (issue #4268)
+
+JeetuSK0808 (Team CIARA, with AI agents) typed the 302 numbers of 17 July and 12, 14 and 21 August blind and confirmed all our numbers there. Comparing the key
+with the chancery's words and with Bonde's table, they found two wrong values. We looked at each place on the images and agree:
+
+| code | was | now | places | why |
+|---|---|---|---|---|
+| 27 | t | **st** | 8 July, 00010L L08 (175 139 150 **27** 15 14 154 58 34 37); 5517, 00013R L03 (90 18 156 **27** 158 67 10 87) | the chancery wrote *Christianstadh*; Bonde's 40 is st; 5517 now gives *alestädes*, "everywhere", for *aletädes* |
+| 121 | c | **p** | 10 July, 00011L L08 (135 46 34 **121** 140) | the chancery wrote *knapt*; Bonde's 132 is p |
+
+- The figures are plain at all three places. Neither number stands anywhere else in the nine texts.
+- By the key alone 8 July is now 37 of 40 words and 10 July 35 of 41; the six letters 130 of 139; all nine texts 196 of 208 (0.942). No state changes.
+- Both values rest on words that the chancery wrote over these letters, so they are glossed values, not a test of the key.
+- In `contributor_kvant/` and `replay/` Viktor Kvant's own files keep his values.
+- Also corrected after the issue: the slip in *boskap* is the number 44, not 13, and the chancery's words stand over the letters of 14 and 21 August too.

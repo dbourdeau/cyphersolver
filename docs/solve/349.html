@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 349 · class B · priority 3.5 · attempted, open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 349 · class B · priority 3.5 · in progress</p>
   <h1>Ferdinand II to Garcilaso de la Vega, ambassador in Rome: the ten-line postscript in a second cipher</h1>
   <p class="sub">Ferdinand's instructions to his Rome ambassador in summer 1498, under Alexander VI and on the eve of the French invasion of Italy.</p>
   <dl class="facts">
@@ -66,6 +66,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/garcilaso1498/NOTES.md" rel="noopener">targets/garcilaso1498</a> is working on this cipher (status: in progress. The ten lines are read in part: 63 of 111 words (56.8%) stand on sure signs. The letter key was found by Andrew Sabo in December 2026 (issue #4217). The word signs are mostly proposals, and the head line is not read.). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/349.html</p>
@@ -74,6 +75,10 @@
 This page: https://cyphersolver.com/solve/349.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
+
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/garcilaso1498/NOTES.md  (status: in progress. The ten lines are read in part: 63 of 111 words (56.8%) stand on sure signs. The letter key was found by Andrew Sabo in December 2026 (issue #4217). The word signs are mostly proposals, and the head line is not read.)
 
 BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+349&amp;catalogue=349
   (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
@@ -93,15 +98,13 @@ THE CIPHER
 
 WHAT IS KNOWN
   Known so far (checked 21 Oct 2026): The letter is printed deciphered by Parisi (2004, doc. 83), except its last ten lines (Tomokiyo, cryptiana unsolved.htm).
-  Still open: The ten-line postscript in a second cipher (DECODE R10180 pp. 6-7): not transcribed or deciphered here; candidate keys (Galende's Garcilaso cipher, the Catholic Monarchs' general cipher) not yet tested.
-  History and prior art: Cryptoole IT1498-1 (open). Cryptiana unsolved.htm: the letter was deciphered by Parisi (2004), 'but the last ten lines are in a different cipher and is left undeciphered'; Galende Díaz (1994) mentions a cipher of Garcilaso de la Vega preserved in the archives. DECODE R10180 (Mikael Hammarlind's note): Parisi doc. 83, two hands and two cryptographic systems, the inserted Escrivà/Naples section in Parisi's published corpus. DECODE marks it Non-decrypted. Attempted here 26 Oct 2026 (targets/garcilaso1498): both passages transcribed; all BRAH 9/15 keys (on DECODE as R9815-R9832), the Escrivà ciphers and the Cifra general excluded; ciphertext-only fails at 315 signs. Key likely in RAH Salazar A-11 ff. 109-111 / 121-125 (Garcilaso's deciphered 1496 letters).
-  Outcome so far: attempted, open
+  Still open: 48 of the 111 words of the ten lines, most of them word signs with a proposed value or none, and the head line (about 35 signs). Letter key: targets/garcilaso1498/sabo/KEY.tsv.
+  History and prior art: Cryptoole IT1498-1 (open). Cryptiana unsolved.htm: the letter was deciphered by Parisi (2004), 'but the last ten lines are in a different cipher and is left undeciphered'; Galende Díaz (1994) mentions a cipher of Garcilaso de la Vega preserved in the archives. DECODE R10180 (Mikael Hammarlind's note): Parisi doc. 83, two hands and two cryptographic systems, the inserted Escrivà/Naples section in Parisi's published corpus. DECODE marks it Non-decrypted. Attempted here 26 Oct 2026 (targets/garcilaso1498): both passages transcribed; all BRAH 9/15 keys (on DECODE as R9815-R9832), the Escrivà ciphers and the Cifra general excluded; ciphertext-only fails at 315 signs. Letter key found by Andrew Sabo, 26 Dec 2026 (issue #4217): ten lines read in part, 63 of 111 words; the word signs and the head line are open. RAH Salazar A-11 ff. 121r-122v is probably in the same cipher (Vázquez-Prada Baillet, Zenodo 25657018).
+  Outcome so far: In progress here, in targets/garcilaso1498/ (earlier: attempted, open: read in part (targets/garcilaso1498)).
   Prior-art check: open (checked 26 Oct 2026: no reading in Parisi 2004, Tomokiyo, Cryptoole, DECODE)
-  Check first: Download R10180 pp. 6–7 with a DECODE login and transcribe the ten lines. Get Parisi 2004 (RACO viewFile/101764/170134; the site is Cloudflare-protected, so fetch it in a browser) for his note on the second cipher. Test Galende's Garcilaso cipher and the Catholic Monarchs' general cipher (targets/esp318, targets/estrada1503) before any ciphertext-only attack.
+  Check first: Compare the word signs with RAH Salazar A-11 ff. 121r-122v; try the head line with the letter key.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/garcilaso1498/NOTES.md
-  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/esp318/NOTES.md
-  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/estrada1503/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -166,12 +169,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> pages 1-4 of 7 (cipher on all; second cipher on p.4): Pages 1-4 are full pages of dense symbol cipher (about 25 lines on p.1); p.4 ends with a block of ~8 lines in a visibly different sign set (letters/Greek-like forms) above the date 'xxxi agosto' and signature. No decipherment written on the pages. (checked 2026-10-30 by an LLM on the page) <a href="https://de-crypt.org/decrypt-web/RecordsView/10180 page 1" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
-<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> The letter is printed deciphered by Parisi (2004, doc. 83), except its last ten lines (Tomokiyo, cryptiana unsolved.htm).</p><p class="ko"><i class="o">open</i> The ten-line postscript in a second cipher (DECODE R10180 pp. 6-7): not transcribed or deciphered here; candidate keys (Galende's Garcilaso cipher, the Catholic Monarchs' general cipher) not yet tested.</p>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> The letter is printed deciphered by Parisi (2004, doc. 83), except its last ten lines (Tomokiyo, cryptiana unsolved.htm).</p><p class="ko"><i class="o">open</i> 48 of the 111 words of the ten lines, most of them word signs with a proposed value or none, and the head line (about 35 signs). Letter key: targets/garcilaso1498/sabo/KEY.tsv.</p>
 
-<p><b>History and prior art.</b> Cryptoole IT1498-1 (open). Cryptiana unsolved.htm: the letter was deciphered by Parisi (2004), 'but the last ten lines are in a different cipher and is left undeciphered'; Galende Díaz (1994) mentions a cipher of Garcilaso de la Vega preserved in the archives. DECODE R10180 (Mikael Hammarlind's note): Parisi doc. 83, two hands and two cryptographic systems, the inserted Escrivà/Naples section in Parisi's published corpus. DECODE marks it Non-decrypted. Attempted here 26 Oct 2026 (targets/garcilaso1498): both passages transcribed; all BRAH 9/15 keys (on DECODE as R9815-R9832), the Escrivà ciphers and the Cifra general excluded; ciphertext-only fails at 315 signs. Key likely in RAH Salazar A-11 ff. 109-111 / 121-125 (Garcilaso's deciphered 1496 letters).</p>
-<p><b>Outcome so far.</b> attempted, open Prior-art check: open (checked 26 Oct 2026: no reading in Parisi 2004, Tomokiyo, Cryptoole, DECODE).</p>
-<p><b>Check first.</b> Download R10180 pp. 6–7 with a DECODE login and transcribe the ten lines. Get Parisi 2004 (RACO viewFile/101764/170134; the site is Cloudflare-protected, so fetch it in a browser) for his note on the second cipher. Test Galende's Garcilaso cipher and the Catholic Monarchs' general cipher (targets/esp318, targets/estrada1503) before any ciphertext-only attack.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/garcilaso1498/NOTES.md" rel="noopener">targets/garcilaso1498/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/garcilaso1498" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/esp318/NOTES.md" rel="noopener">targets/esp318/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/esp318" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/estrada1503/NOTES.md" rel="noopener">targets/estrada1503/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/estrada1503" rel="noopener">the folder</a>)</li></ul>
+<p><b>History and prior art.</b> Cryptoole IT1498-1 (open). Cryptiana unsolved.htm: the letter was deciphered by Parisi (2004), 'but the last ten lines are in a different cipher and is left undeciphered'; Galende Díaz (1994) mentions a cipher of Garcilaso de la Vega preserved in the archives. DECODE R10180 (Mikael Hammarlind's note): Parisi doc. 83, two hands and two cryptographic systems, the inserted Escrivà/Naples section in Parisi's published corpus. DECODE marks it Non-decrypted. Attempted here 26 Oct 2026 (targets/garcilaso1498): both passages transcribed; all BRAH 9/15 keys (on DECODE as R9815-R9832), the Escrivà ciphers and the Cifra general excluded; ciphertext-only fails at 315 signs. Letter key found by Andrew Sabo, 26 Dec 2026 (issue #4217): ten lines read in part, 63 of 111 words; the word signs and the head line are open. RAH Salazar A-11 ff. 121r-122v is probably in the same cipher (Vázquez-Prada Baillet, Zenodo 25657018).</p>
+<p><b>Outcome so far.</b> In progress here, in targets/garcilaso1498/ (earlier: attempted, open: read in part (targets/garcilaso1498)). Prior-art check: open (checked 26 Oct 2026: no reading in Parisi 2004, Tomokiyo, Cryptoole, DECODE).</p>
+<p><b>Check first.</b> Compare the word signs with RAH Salazar A-11 ff. 121r-122v; try the head line with the letter key.</p>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/garcilaso1498/NOTES.md" rel="noopener">targets/garcilaso1498/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/garcilaso1498" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -194,7 +197,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=32820b61"></script>
+<script src="catalogue-data.js?v=4f46420a"></script>
 <script src="site.js?v=8a770904"></script>
 </body>
 </html>

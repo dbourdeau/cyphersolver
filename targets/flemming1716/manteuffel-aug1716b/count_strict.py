@@ -1,4 +1,4 @@
-"""count_strict.py [doc ...]: check reading/<doc>.md against decryption/<doc>.txt and count cipher words and holes.
+"""count_strict.py [doc ...]: check reading/<doc>.md against decryption_v3/<doc>.txt (key v3; decryption/ keeps the frozen key v1 output) and count cipher words and holes.
 
 Same rules as targets/flemming1716/scripts/check_reading.py and count.py: inside the cipher marks, unmarked letters must
 equal the unedited decryption letters (accents, case, apostrophes dropped; j=i, v=u); key code names (Ilgen,
@@ -9,10 +9,13 @@ import re, sys, unicodedata
 from pathlib import Path
 H = Path(__file__).resolve().parent
 CODES = {'les-confédérés': 'les confédérés', 'confédérés': 'les confédérés', 'Pologne': 'Pologne', 'Ilgen': 'Ilgen',
-         'le-Roi-de-Prusse': 'le Roi de Prusse', 'la-Reine': 'la Reine'}
+         'le-Roi-de-Prusse': 'le Roi de Prusse', 'la-Reine': 'la Reine',
+         # key v2 and v3 codes with a contemporary clear witness
+         'le-Czar': 'le Czar', 'Russiens': 'Russiens', 'le-Roi-mon-maître': 'le Roi mon maître', 'la-cour-de-Prusse': 'la cour de Prusse',
+         'Kniphausen': 'Kniphausen', 'V.E.': 'V.E.', 'V.E': 'V.E.', 'Courlande': 'Courlande', 'les-confédérés,': 'les confédérés'}
 def norm(s):
     s = ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if unicodedata.category(c) != 'Mn')
-    return re.sub(r'[^a-z]', '', s).replace('j', 'i').replace('v', 'u')
+    return re.sub(r'[^a-z]', '', s).replace('j', 'i').replace('v', 'u').replace('w', 'u')
 def pattern(cipher):
     out = []
     for tok in re.findall(r'\[[^\]]*\]|[^\s\[\]]+', cipher):
@@ -27,13 +30,13 @@ def dnorm(text):
     for p in parts:
         if p.startswith('['):
             n = p[1:-1]; o.append('<%s>' % n if n in CODES.values() else p)
-        else: o.append(p.replace('v', 'u'))
+        else: o.append(p.replace('v', 'u').replace('w', 'u'))
     return ''.join(o)
 tot_w = tot_h = 0; ok = True
 DOCS = sys.argv[1:] or ['03-0321', '03-0356', '03-0363', '03-0368', '03-0377']
 for u in DOCS:
     dec = {}
-    for l in (H / 'decryption' / f'{u}.txt').read_text(encoding='utf-8').splitlines():
+    for l in (H / 'decryption_v3' / f'{u}.txt').read_text(encoding='utf-8').splitlines():
         rn, _, t = l.split(' | ', 2); dec[rn] = dec.get(rn, '') + t.strip()
     body = (H / 'reading' / f'{u}.md').read_text(encoding='utf-8').split('## Reading', 1)[1]
     W = Hh = 0

@@ -209,6 +209,15 @@
    "kind": "verification",
    "what": "Claims review of docs/heinsberg1469.html by a separate reader; fixes applied: fraction_read_unit words (extent shown as cipher words); lexical coverage defined by letters (PREREG section 5); the 12 spot-checked places stated; '69 words moved from sure to probable' wording on page and ledgers; the unmet precondition noted in the glance; controls 0.073 (MEASURE.txt 0.0726) in the letter-2 review note; hero strip limited to letter 1.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind shape test of the disputed signs by two model readers, then a whole-word test by two more where the number of signs was disputed (blind_sign_check.md; criteria, answer key and answers in blind_sign_check/): 50 of the 69 moved words pass. Sure words before: 549 of 633; after the model check: 599 of 633. fraction_read stays 0.867, because no person has answered the sheet.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -255,7 +264,7 @@
   "fraction_read": 0.867,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "strict_count.md: sure words only, a word being sure when both blind passes give it with the frozen key; (473 + 76) / (545 + 88) = 0.867. Lenient count 618/633 = 0.976.",
+  "fraction_read_source": "strict_count.md: sure words only, a word being sure when both blind passes give it with the frozen key; (473 + 76) / (545 + 88) = 0.867. Lenient count 618/633 = 0.976. Beside it, after the blind sign check of 26 Dec 2026 by model readers: 599/633 = 0.946 (blind_sign_check.md); not used as the read share because no person has answered the sheet.",
   "verification": [
    "matched control",
    "independent verification",
@@ -301,7 +310,7 @@
    {
     "item": "69 words moved from sure to probable on the strict count (37 on the d/b choice alone)",
     "blocker": "not-attempted",
-    "detail": "Each reads by sense and none is a hole. Not an outside blocker (decision by Daniel Bourdeau, 2 Dec 2026, integration of PR #777): the contributor holds the photographs, and the d/b question is one of telling two strokes apart (L against I); a blind shape plate from the private photographs, as on boissiran1726, ercole1544 and villeneuve1737maurepas, is the open route and can settle many of them (strict_count.md)."
+    "detail": "Each reads by sense and none is a hole. Model readers did the blind shape test on 26 Dec 2026: 50 words pass; 19 do not (six have a letter with no sign on the page, ten show another sign than the reading needs, three were removed by the whole-word test). Open: a person who answers the same crops blind, and a palaeographer for the 19 (blind_sign_check.md, blind_sign_check/)."
    }
   ],
   "texts": [
@@ -321,7 +330,7 @@
     "language": "de",
     "state": "read in part",
     "summary": "To his officer: Krumel's loan. Ask him to wait a month or six weeks, or else take his money and return the letters of debt with a sealed receipt; his letters stipulate Electors' gulden struck before their date, so offer four gulden per hundred as surcharge in other coin; find out what bond the new lenders want, whether Godart von Flodrop will lend for the redemption, and ask the Vogt of Roermond not to press for his money now.",
-    "note": "545 words, strict count: 473 sure (86.8 %), 67 probable, 2 restored, 3 unresolved (lenient count 533 sure, 97.8 %; strict_count.md).",
+    "note": "545 words, strict count: 473 sure (86.8 %), 67 probable, 2 restored, 3 unresolved (lenient count 533 sure, 97.8 %; strict_count.md). After the blind sign check of 26 Dec 2026 by model readers: 516 of 545 (94.7 %); the read share is unchanged (blind_sign_check.md).",
     "reading_review": {
      "grade": "A",
      "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
@@ -348,7 +357,7 @@
     "language": "de",
     "state": "read in part",
     "summary": "To his officer: come to Aachen on Friday evening or Saturday morning with Hucking the rent-master, the money and the needed letters; tell Krumel to come too; the lord's envoy will be there; keep Heinsberg safe meanwhile.",
-    "note": "88 words, strict count: 76 sure (86.4 %), 11 probable, 0 restored, 1 unresolved (lenient count 85 sure, 96.6 %; strict_count.md).",
+    "note": "88 words, strict count: 76 sure (86.4 %), 11 probable, 0 restored, 1 unresolved (lenient count 85 sure, 96.6 %; strict_count.md). After the blind sign check of 26 Dec 2026 by model readers: 83 of 88 (94.3 %); the read share is unchanged (blind_sign_check.md).",
     "reading_review": {
      "grade": "A",
      "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",

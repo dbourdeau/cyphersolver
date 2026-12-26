@@ -12,3 +12,8 @@
   2. Downgraded No. 5 to `decoded, not read` (`outcome.class: "not read"`, `fraction_read: 0`), relabeling `0.6152` (`0.615`) as DP dictionary letter coverage on raw `decryption.txt`, not share of words read.
   3. Set `first_break: false`.
   4. Restored Brice Dudout's exact 9 Dec 2026 `profile.json` text (`title`, `method`, `method_basis`, `parts`, `human_role`, `models`, `credits`) verbatim and added the 21 Dec update cleanly beside it.
+- `2026-12-26` (Brice Dudout, `dudout`): Took up issue #3388 (`aaymeloglu`): the clear text of images 41-46 is that of No. 5. Transcribed it (`clear_no4_f041-f046.tsv`).
+  1. Protocol frozen, then one measurement: key learned on images 41, 47-52, applied to 53-55: accuracy `0.7511`, best of 400 controls `0.2574`, `key_frozen_v1.tsv` `0.6745`. Pass. The protocol first gave 3,109 training signs and 28 repeated ones; the right figures are 3,112 and 25. Corrected and frozen again before the measurement; the key did not change.
+  2. Second transcription of images 47-55 with the clear text known (not independent).
+  3. Failed attempt: the fit on the second transcription without start values collapsed (`0.2157` on 53-55, `0.2379` on all pages). With `start_values2.tsv`: `0.8598` on 53-55.
+  4. `key_from_clear.tsv`, `decryption2.txt`, `reading_no5.md`, `translation_no5_en.md`. 951 of 1,197 words given in full by the signs (`0.794`). No. 5 moved to read in part.

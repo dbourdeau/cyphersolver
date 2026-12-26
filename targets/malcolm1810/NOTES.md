@@ -16,6 +16,32 @@ Files: `transcription_farrow.txt` (figures and dots), `key.tsv`, `decode.py`, `d
 
 **Checked at review (AI agent for the maintainers).** `decode.py` gives the contributor's text line by line: 855 words, 3,842 figures, 108 dots. The figures agree with the two blind copies of Brice Dudout's agents in 98.4% (A, with its first alternatives) and 98.4% (B). The reading joins the clear words on every page. Not checked: the images, 68/57 and the three sister letters, because the library's site stops scripts.
 
+## Sister letters (issue #4258, 26 December 2026)
+
+Joshua Farrow, with Claude, tested the table on five more letters of the bundle IOR/L/PS/9/67.
+
+**67/74, 22 May 1810, images 1 to 3.** Ninety-one words in figures have no clerk's words over them. Files: `transcription_67-74.txt`, `decryption_67-74.txt`, `reading_67-74.md`. The table gives 84 of the 91 (92%) letter for letter. Six have one wrong figure, one has a smudged figure; the sense gives the word. Malcolm reports how his man Jukes was received at Teheran, and that a Persian minister complained of the temper and conduct of Sir Harford Jones. The passage is not counted in the figures of this folder, which are those of 67/88. A folder of its own can follow when the copy of the whole letter is here.
+
+**Letters with the clerk's words (contributor's counts; the copies were not sent).**
+
+| letter | words compared | equal | a double written once | short form | other |
+|---|---|---|---|---|---|
+| 67/74, images 3 to 11 | 352 | 331 | 1 | 1 | 19 |
+| 67/89, 2 July 1810 | 153 | 125 | 11 | 6 | 11 |
+| 67/90, 27 June 1810 | 749 | 661 | 56 | 3 | 29 |
+| 67/92, 19 February 1810 | 394 | 346 | 35 | 7 | 6 |
+| all | 1,648 | 1,463 | 103 | 17 | 65 |
+
+That is 88.8% equal, and 96.1% with single doubles and short forms. The best of 200 shuffled tables gives 2.9%.
+
+- No value of the table changes. 38 = q now also stands under the clerk's word "consequence" (67/90, image 5).
+- New code words from 67/89: 3480 = Company, 4965 = India (once), 4990 = Indian.
+- In 67/90 all 21 dotted figures stand on a letter that is double in the word.
+- 67/41 (16 June 1800) has single words in the same figures: 16 of 19 agree with the table. This supports `../malcolm1800`.
+- 67/71 is probably the clear copy of 67/92; not compared.
+
+**Checked at review (AI agent for the maintainers).** `decode.py` gives the contributor's text of 67/74 line by line (43 lines, 602 figures). The sums of the table above are right. Not checked: the images and the copies of 67/74 (from image 3), 67/89, 67/90, 67/92 and 67/41.
+
 ## Document
 
 - British Library, India Office Records, Political and Secret, IOR/L/PS/9/67/88: Colonel John Malcolm, Royal Camp near Tabreez, 15 July 1810, to the Secret Committee (private letter on the definitive treaty with Persia); 6 folios, 12 images on the Qatar Digital Library. Notice: <https://searcharchives.bl.uk/catalog/041-003356385> ("Part of the letter is written in code and has not been deciphered"). The notice gives two dates (14 February and 15 July 1810); the letter itself is dated 15th July 1810 (image 0012).
@@ -107,16 +133,15 @@ Both readers transcribed without decoding, and their files are unchanged; the la
 ## Remaining gaps
 
 - 19 words with a slip of the copyist (list in `reading.md`) - blocker: needs-physical-access; the figures themselves are wrong, and the clear copy gives the words
-- 38 = q rests on this letter alone (acquired, equally) - blocker: too-short
 
 ## Open avenues
 
-- IOR/L/PS/9/67/74, /89, /90 and /92 are in the same figures with the clerk's words between the lines; not copied.
+- IOR/L/PS/9/67/74 (from image 3), /89, /90 and /92: copied by the contributor, with the clerk's words; the copies are not in this folder yet. In the passage of 67/74 without the clerk's words seven of 91 words rest on the sense; no clear copy is known.
 - IOR/L/PS/9/67/2 (copies of Malcolm's letters, 1810-11): not opened.
 
 ## Escalation
 
-- [x] siblings: key of Morier 1808; blind digits of Malcolm 1800; clerk's words in 67/75, 67/77 and 67/91
+- [x] siblings: key of Morier 1808; blind digits of Malcolm 1800; clerk's words in 67/75, 67/77 and 67/91, and in 67/74, 67/89, 67/90 and 67/92 (#4258)
 - [x] clear-pages: clear copy IOR/L/PS/9/68/57 (contributor)
 - [x] known-keys: Morier 1808
 - [x] print: no printed text found (contributor: web search and Kaye 1856)
@@ -128,3 +153,5 @@ Both readers transcribed without decoding, and their files are unchanged; the la
 Key of Morier 1808: `targets/morier1808` (Brice Dudout's folder, PR #705 and write-up #815; catalogue 2649 from Daniel Bourdeau's lead). Found on the Qatar Digital Library by Brice Dudout. Transcriptions, key extension, tests and reading by Brice Dudout and Claude agents. Photographs: British Library / Qatar Digital Library, OGL.
 
 Reading to the end, corrected key, dots and clear copy: Joshua Farrow (warrofua) with Claude, issue #4218, 26 Dec 2026, CC BY 4.0. Rule of the blind digits: Jacob Houtrouw, issue #3659.
+
+Passage of 67/74, three code words and the tests on the sister letters: Joshua Farrow with Claude, issue #4258, 26 Dec 2026, CC BY 4.0.

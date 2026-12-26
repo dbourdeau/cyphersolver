@@ -1,0 +1,26 @@
+{
+ "signs": 1394,
+ "signs_without_value": 15,
+ "clear_letters": 1748,
+ "decoded_letters": 1646,
+ "accuracy": 0.7511,
+ "controls_permuted_values": {
+  "n": 200,
+  "mean": 0.1772,
+  "max": 0.2185
+ },
+ "controls_shuffled_words": {
+  "n": 200,
+  "mean": 0.2454,
+  "max": 0.2574
+ },
+ "same_measure_other_keys": {
+  "key_frozen_v1.tsv": 0.6745,
+  "key.tsv": 0.6968,
+  "seure1558 values alone": 0.3335
+ },
+ "criterion_1_accuracy_at_least_0.60": true,
+ "criterion_2_best_control_plus_0.30": true,
+ "criterion_3_above_key_frozen_v1_by_0.02": true,
+ "pass": true
+}

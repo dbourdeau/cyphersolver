@@ -51,3 +51,11 @@ None.
 ## Provenance and licence
 
 Jacob Houtrouw (writes as Jake Tschakka) with Claude Opus 5.5 and 5.6, issue #3428. Licence: Jacob Houtrouw's transcription, reading and translation are under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), stated in issue #3428. This does not cover the library's images; none are in this folder. The clear text in the readings has the maintainers' changes named above. No person has compared the transcription with the images.
+
+## Independent verification (26 December 2026)
+
+Jakub Frąckiewicz with Gemini (Antigravity) made a second transcription from the full-resolution ORKA IIIF scans of Universitätsbibliothek Kassel `4° Ms. chem. 84`, f. 34v (image 74, `00000074.tif/full/1800,/0/default.jpg`) and f. 35v (image 76, `00000076.tif/full/1800,/0/default.jpg`), by their account before opening the files of this folder. The second transcription was not posted, so the figures are as reported. An AI model made it, not a person. The maintainers did not open the scans again.
+
+- **Cipher numbers:** **155 / 155 exact agreement** (21 / 21 on f. 34v; 134 / 134 on f. 35v). All dot-omitted runs (`45`, `25`, `511`, `758.519`), the `20` on f. 35v line 2 crossed by the descender of `p` in `pflegett`, the interlinear `2` above the inkblot at the end of f. 35v line 3, the plain Arabic numeral `15` (`15 bletter`) on f. 35v line 11, and the struck-out passage between `12.14.13.` and `.4.` on f. 35v line 11 match the images.
+- **Key and decryption:** Independently re-run via `python decode.py --check`; reproduces `decryption_f34v.txt` (21 signs, 4 cipher words) and `decryption_f35v.txt` (134 signs, 27 cipher words) with 0 discrepancies (31 / 31 cipher words read).
+- **Clear-text note:** On f. 35v line 1, the clear word transcribed in `reading_f35v.md` as `gerundt` (and translated as "usually") reads on the scan more closely as `gerndt` / `gerende` (Early New High German *gern(d)t*, "readily / usually"), consistent with the translation. The existing reading files were left unchanged.

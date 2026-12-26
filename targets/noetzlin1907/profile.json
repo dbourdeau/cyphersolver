@@ -276,6 +276,13 @@
    ],
    "what": "key_1908.tsv, unchanged, measured once against the period clears of 1904 (396 of 473 code words, 0.837, bar 0.85 not met) and once against the 1907 decode lists (174 of 183, 0.951, bar met); best of 2,000 shuffled keys 0.082. Rules hashed locally before each measure (telegrams_1904/).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": ["plaintext matching"],
+   "what": "tox5tox5 (issue #4267): files 1907.18.3-6 are four cables of December 1907, each matched with its typed decode list of the time; 1,270 of 1,338 words on the forms equal, the rest nearly all spellings. Alignment repeated by script in the review and four of 32 images compared. Data in telegrams_1907_dec/. Not counted in this profile.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -327,13 +334,20 @@
     "role": "key or decipherment used",
     "note": "Clears and typed lists of 1904 (CDLIV.2a.1904.13) and 1907 (CDLIV.2a.1907.18.2), made at the time",
     "source": "https://visor.cehm.org.mx/"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "note": "four cables of December 1907 (1907.18.3-6) and their match with the lists, with Claude; CC BY 4.0",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4267",
+    "date": "2026-12-26"
    }
   ],
   "gaps": [
    {
     "item": "101 of 335 code words of 1907 absent from the 1908 lists",
     "blocker": "open-codes",
-    "detail": "the 1907 decode lists (telegrams_1904/) give most of them; 32 of the 335 words still have no period value, 29 of them in telegram 204; files 1907.18.3-6 not read"
+    "detail": "the 1907 decode lists (telegrams_1904/) give most of them; 32 of the 335 words still have no period value, 29 of them in telegram 204"
    },
    {
     "item": "six cables of 1904 without a period clear; images 35-49 of 1907.18.2 copied once only",

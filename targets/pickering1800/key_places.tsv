@@ -1,6 +1,6 @@
 # Places behind the values of key.tsv: by Joshua Farrow (warrofua) with Claude, issue #4095 (comment of 26 Dec 2026), CC BY 4.0. number = the numbering of 1816-1823.
 # "21 105L" = M34 roll 21, frame 0105, left page. Films: 9, 20-25 = M34 rolls 9, 20-25 (France); E = M31 roll 15 (Erving, Madrid, 1816); J = M30 roll 17 (J. Q. Adams, London, 1816);
-# P = M35 roll 6 (Pinkney, 1816). A semicolon parts the films; 92L2 and the like as the contributor wrote them. A small letter = not a word over the number on that page:
+# P = M35 roll 6 (Pinkney, 1816). A semicolon parts the films; 92L2 = twice on that page. A small letter = not a word over the number on that page:
 # b = from the Department's letterbook (M28 roll 5), s = from a slip of deciphered words, p = from print. On M34 roll 9 the numbers 1-600 are written in the numbering of 1800.
 number	places
 2	21 101Rs 189L 198L 199R 200L 201L 243L
@@ -27,7 +27,7 @@ number	places
 37	9 91R 92R 78Rb; 20 33R; 21 196R
 39	20 51R
 42	9 91R 93R 94L 94R 129R 78Rb; P 125L; E 119L 126R; 20 33R 34L 41R 42L; 21 31R 104R 105L 140R 195R 196L 199L 200L 201L 243L; 22 59R 146L 26L 53R 187R
-45	9 93R
+45	9 93R2
 46	E 120L 129L; 21 100Rs
 47	9 93R 94R 95L 106R; E 126R; 20 33R; 22 68R
 52	20 33L; 21 200R; 23 107L
@@ -414,7 +414,7 @@ number	places
 873	20 34R; 21 135L 189L 200L 200R
 874	9 107L; E 128R; 20 34L; 21 198L
 875	9 107L; 20 28L 34L
-877	20 33R
+877	20 33R2
 879	9 78R 91R 92L 92R 93L 93R 94L 94R; E 125L; 20 33L 33R 41R 32R; 21 196L 196R 197R 198L 199R 200L 243L; 22 59R
 880	E 124L; 20 37R
 881	9 91R 94R; E 118R; 20 37L 100R; 21 31R 199R 243L; 22 52R 53R 187R; 23 107L 184L
@@ -459,7 +459,7 @@ number	places
 956	9 127R
 957	9 92L 93R; E 128R; 20 47L; 22 68R
 958	E 118R
-959	9 107L
+959	9 107L 78Rb
 960	9 92L 94R 59Rb 78Rb 120Lp; P 125L; E 120R 121R; 20 27R 33R 34L 51R 52L; 21 196R 200R; 22 12L 52R; 23 184L; 25 48R 49R
 962	20 33R
 967	9 91R 93L
@@ -629,7 +629,7 @@ number	places
 1255	9 92L2 96L
 1259	9 78R 107L 59Rb; E 123R 128L; 20 34L; 21 105L 197R 198L 200L; 22 59R; 25 49R
 1261	9 107L
-1262	21 243L
+1262	21 243L2
 1263	9 91R; 20 27R; 21 200L 201L; 23 89Rp
 1264	E 118R
 1265	9 91R 93L 93R 78Rb; E 119R; 20 33R 34L; 21 189L 196L 196R 199R 243L; 22 13R
@@ -809,7 +809,7 @@ number	places
 1554	21 198L
 1555	9 91R; 21 197R
 1556	9 91R 93R; 21 196R 199R
-1558	20 27R
+1558	20 27R2
 1559	9 127R; 20 33R
 1560	9 93L; E 120L
 1561	9 59Rb; E 124L; 21 199L; 22 7L 7R
@@ -862,4 +862,4 @@ number	places
 1635	21 195R 197L 199L 201L 208R 209R; 23 183R
 1641	21 200R
 1643	E 119L 120L 125L; 20 51R; 21 31R 196L 209R 243L; 23 89Rp
-1645	21 200L
+1645	21 200L2

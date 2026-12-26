@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "target": "standard1870",
+ "title": "Three personal notices in one cipher, The Standard (London), 4, 12 and 16 February 1870",
+ "documents": [
+  {
+   "id": "4feb",
+   "read": "read",
+   "shelfmark": "The Standard (London), p. 1, col. 2",
+   "date": "4 February 1870",
+   "year": 1870,
+   "country": "United Kingdom",
+   "route": "personal notice",
+   "places": {
+    "from": "London",
+    "to": "unknown"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 102,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gale, British Library Newspapers (library login)",
+    "image_quality": "fair",
+    "notes": "Read by the contributor's AI system; not compared with the page by the review."
+   }
+  },
+  {
+   "id": "12feb",
+   "read": "read",
+   "shelfmark": "The Standard (London), p. 1, col. 2; copy by Charles Babbage, British Library, Add MS 37205 f. 227",
+   "date": "12 February 1870",
+   "year": 1870,
+   "country": "United Kingdom",
+   "route": "personal notice",
+   "places": {
+    "from": "London",
+    "to": "unknown"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 36,
+    "distinct": 17,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gale, British Library Newspapers (library login)",
+    "image_quality": "fair",
+    "notes": "Read by the contributor's AI system; not compared with the page by the review."
+   }
+  },
+  {
+   "id": "16feb",
+   "read": "read",
+   "shelfmark": "The Standard (London), p. 1, col. 2",
+   "date": "16 February 1870",
+   "year": 1870,
+   "country": "United Kingdom",
+   "route": "personal notice",
+   "places": {
+    "from": "London",
+    "to": "unknown"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 65,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gale, British Library Newspapers (library login)",
+    "image_quality": "fair",
+    "notes": "Read by the contributor's AI system; not compared with the page by the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal simple substitution, thirteen swaps, words and punctuation kept.",
+  "symbol_kind": "letters",
+  "word_division": "kept",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "S. Tomokiyo's article on Babbage's clippings listed the notice of 12 February as unsolved (11 Oct 2025); since 24 Dec 2026 it gives Sabo's solution. No other reading found; J. Palmer, The Agony Column Codes & Ciphers (2005), was not checked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Sabo directed the work. No person has re-counted the letters.",
+  "tools": [
+   "Python scripts"
+  ],
+  "models": [
+   "Claude (Anthropic), run by Andrew Sabo"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Word-pattern searches on Babbage's copy in English, French, German, Italian and Spanish, also affine and Beaufort: only nonsense.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "The notice of 12 February read in the newspaper itself: Babbage's copy has three slips and lacks the signature.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "manual reconstruction"
+   ],
+   "what": "The printed text reads as a simple substitution: How kind of you darling to send a ring.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key applied unchanged to two more notices of the same column: it has a value for 99 of 102 and 60 of 65 letters, and both read. Four more letters (m, v, b, p) follow from their words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: key run again, 44 of 48 words and 193 of 197 letters; texts and alphabet compared with Tomokiyo's article of 24 December 2026 (one difference, the 'e' in the notice of 4 February). Newspaper pages not seen.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Pattern of the 30 letters of 12 February as printed; the same key then reads the two other notices.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.898,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "44 of 49 cipher words by the key alone, the signature of 12 February counted (python decode.py --check). Each text is under 40 words and has at most 2 holes: the floor for short texts.",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "No solver score. The test is the key from one notice, which reads two others, and the alphabet, which is reciprocal."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "new cipher with solution",
+    "note": "Notices of 4 and 16 February found; texts, key and reading, with Claude; CC BY 4.0.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4203"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "pointer",
+    "note": "Published Babbage's copy of the notice of 12 February as unsolved.",
+    "date": "2025-10-11",
+    "source": "https://cryptiana.web.fc2.com/code/babbage2.htm"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "verification",
+    "note": "Article of 24 December 2026: gives the solution and the complete reciprocal alphabet.",
+    "date": "2026-12-24",
+    "source": "https://cryptiana.web.fc2.com/code/babbage2.htm"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "signature Tqkwep, 12 February",
+    "blocker": "too-short",
+    "detail": "the key gives HOGLAD"
+   },
+   {
+    "item": "one letter each in thousand, your, of, sell",
+    "blocker": "illegible",
+    "detail": "look-alike letters or printer's slips; not to be told apart on the scan"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "4feb",
+    "label": "4 February 1870",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.913,
+    "cipher_words": 23,
+    "holes": 2,
+    "floor_used": true,
+    "summary": "Thanks for a letter; a ring will come on Valentine's day, or on the birthday.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4203 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Whole English sentences. Two words have one letter that the key does not give."
+    }
+   },
+   {
+    "doc": "12feb",
+    "label": "12 February 1870",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.8,
+    "cipher_words": 10,
+    "holes": 2,
+    "floor_used": true,
+    "summary": "How kind of you darling to send a ring.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4203 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "One whole English sentence; the signature is open."
+    }
+   },
+   {
+    "doc": "16feb",
+    "label": "16 February 1870",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.938,
+    "cipher_words": 16,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "Not going to sell; a good reason for having sent the ring; best love.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4203 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Whole English sentences in the short style of a paid notice."
+    }
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "The key found on 30 letters reads two further notices, and all 21 attested letters fit a reciprocal alphabet.",
+  "notes": "No image in the repository."
+ }
+}

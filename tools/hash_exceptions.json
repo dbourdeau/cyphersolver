@@ -34,6 +34,14 @@
    "reason": "reading_review blocks added by the maintainers after PR #4019 was hashed; the contributed version is in the PR head"
   },
   {
+   "manifest": "targets/eleonora1517/verification/transcription/FREEZE_blind.sha256",
+   "file": "targets/eleonora1517/verification/transcription/key_v4.tsv",
+   "sha256": "0ba8d793440ad745250fd6a0c0c626d74763a85e6162005ec4da7240e0d27c6e",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "superseded hash: the working key was edited and hashed again in the same manifest, and that second hash matches; the state of the first hash was not kept (NOTES.md)"
+  },
+  {
    "manifest": "targets/seavell1923/letters_1924-1926/SHA256SUMS",
    "file": "targets/seavell1923/letters_1924-1926/profile.json",
    "sha256": "85a0be7761d0d9934cf9504734c342d487d12bc03ca0aaba5b156b5065d56739",

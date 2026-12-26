@@ -14,14 +14,15 @@ included; the region boxes in `blind/regions.tsv` and `blind/crop.py` rebuild th
   `frozen/T5_transcription.tsv`, `frozen/CL_classes2.md`: second image pass and shape judgement; `frozen/merged2.tsv`: the
   counted transcription (`decode/merge5.py`), which is `../transcription.txt` without the ten non-entry rows;
   `frozen/image_allowed.tsv`: every reading any blind reader allowed for each unread entry, frozen before the context test.
-- Hashes: `frozen/ADJ.sha256` and `frozen/T3.sha256` are written relative to `work/`; `frozen/T1.sha256`, `T2.sha256` and
-  `P2.sha256` relative to `work/blind/` (their first line is the UTC time of the freeze); `frozen/merged.sha256` and
-  `merged2.sha256` relative to `work/decode/`; `frozen/image_allowed.tsv.sha256` relative to `work/blind/frozen/`. All
-  verified in this layout on 26 Dec 2026.
+- Hashes: every `*.sha256` file names its files relative to its own folder, so `tools/frozen_attributes.py --verify` checks
+  them. As first written, most named them relative to another folder (`work/`, `work/blind/` or `work/decode/`) and the tool
+  passed over them; the paths were changed on 26 Dec 2026 after Brice Dudout's review. No hash was changed. A date line in
+  `ADJ`, `T1` and `T2` is the UTC time of the freeze.
 
 ## decode/: the plan, the solve and the counts
 - `PLAN.md` with `PLAN.sha256` (three hashes: the plan, then the plan with each addendum, each written before the step it
-  governs).
+  governs). The last is the committed file. The first two are the same file cut before the blank line above Addendum 1 and
+  above Addendum 2; they are listed in `tools/hash_exceptions.json`.
 - `PLANTS.md`, `plant*`: the planted lists and what the solvers recovered (the first, naive climb failed and was replaced).
 - `openfast.py`: the cipher-alone solver (run 1: `run1.log`, `run1_cipheralone.json`, from `nofix.json`, a key with
   every sign open). `solve.py`: decoder, climb (run 2: `run2.log`, `run2_start.json`, `run2_key.json`), shuffle control
