@@ -45,8 +45,31 @@ Brice Dudout answered a blind shape sheet on 16 Dec 2026 (issue #2532): 23 doubt
 
 - 0095a #10 (嶞, read 無), #16 (巴, read 如), 0091a #6 (穎, read 當): the sheet confirms the letters as transcribed, so the codes give characters the reading emends: they stay holes (the contributor counted 0095a 20/20 and 0091a 19/20). 0091a #12 (o where the files read a): not confirmed. Count unchanged: 233 of 266.
 
+
+## Second reading by two blind model readers (26 Dec 2026)
+
+Two readers (Claude Opus and Claude Sonnet, separate agents) copied every telegram of the table from the JACAR pages, without the key, the table, any earlier transcription or each other. The criterion was written and hashed before (SHA-256 15e2ae3e7a4a00dfb93e1aab54da40e494639d75fbaa40e4d421e2fbd7e073fb): a doubtful code becomes sure only if both give our four letters and the reading takes the code's own character; a sure code both read otherwise becomes doubtful; a reader needs 90 % on the sure codes. Controls: 218 and 220 of 233. The first set of pages given to the readers lacked the second sheet of 0115b (PDF p. 57); it was added and copied by the same two readers before any count was kept.
+
+Up (14 codes): 0115b #25,26,33,36,39,47, 0131b #20, 0144a #8, 0145 #19,41,42, 0152b #2, 0160a #4,30. Down (3): 0131b #9, 0145 #9,47. Result: 244 of 266 codes sure (91.7 %).
+
+One departure from the criterion as written: in 0145 #41 (炧 to 烈), 0145 #42 (棲 to 武), `reading.md` still showed the character from before the letters changed with the proposed re-reads, so the literal test ("the character in reading.md") failed although nothing is emended. Those codes are counted and the reading now shows the current code's character (strictly by the letter, the total would be 242). `translation.md` is not revised.
+
+Codes where the reading emends the code's character stay holes even where both readers confirm the letters. These are model readers of the same family as the first transcribers, not a person.
+
+| telegram | codes | sure | share | state |
+|---|---|---|---|---|
+| 0091a | 20 | 18 | 0.900 | read |
+| 0095a | 20 | 18 | 0.900 | read |
+| 0115b | 55 | 47 | 0.855 | read in part |
+| 0130b | 24 | 24 | 1.000 | read |
+| 0131b | 20 | 19 | 0.950 | read |
+| 0144a | 15 | 13 | 0.867 | read |
+| 0145 | 47 | 44 | 0.936 | read in part |
+| 0152b | 25 | 24 | 0.960 | read |
+| 0160a | 40 | 37 | 0.925 | read in part |
+
 ## Remaining gaps
-- Seven proposed upgrades (issue #2185: 4 code changes, 3 status-only) held as douteux until a second reader has checked the scans - blocker: workable
+- Issue #2185: after the second reading of 26 December, 0115b #26, #33, #36 and 0145 #41, #42 count as sure; 0144a #4 and 0160a #36 were not confirmed by both readers and stay douteux - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
 
