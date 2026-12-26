@@ -18,11 +18,11 @@
 
 ## w0066
 
-**which subdued my souls affection cupids dart did so prevail'd that i was brought to his subjection etc etc**
+**beauty hath once mine eyes assailed which subdued my souls affection cupid's dart did so prevail'd that i was brought to his subjection etc etc**
 
 ## w0103
 
-**and prejudice etc etc [displeased]**
+**mark the e[..] and prejudice etc etc displayed**
 
 ## w0128a
 
@@ -30,16 +30,16 @@
 
 ## w0128b
 
-**representing that i had been of no [material] service on board the ship etc etc together with various other expressions that no gentleman would have mentioned to an[y] man but however mark ye remember in days to come etc etc etc etc etc**
+**representing that i had been of no materialy service on board the ship etc etc together with various other expressions that no gentleman would have mentioned to an[y] man but however mark and remember in days to come etc etc etc etc etc**
 
 ## w0164
 
-**a few remarks which i conceive to be necessary in remembrance of a scene of discord which took place or came to hearing about the [beginning] of this day the language in qustion arose probably by forming a hasty judgment or judging of things by their external appearance only etc etc but i believe it arose from preexisting prejudices which has continually been formed against me and giving [credit] to the assertions or mis representation of others [without] inquireing into their motives and reasons etc and further observed that i had rather not have no whale to the ship unless i caught them myself etc etc etc etc etc etc**
+**a few remarks which i conceive to be necesary in remembrance of a scene of discord which took place or came to hearing about the [beginning] of this day the language in qustion arose probably by forming a hasty judgment or judging of things by their external appearance only etc etc but i believe it arose from preexisting prejudices which has continually been formed against me and giving [credit] to the assertions or mis representations of others [without] inquireing into their motives and reasons etc and further observed that i had rather not have no whale to the ship unless i caught them myself etc etc etc etc etc etc**
 
 ## w0191
 
-**a scene of discord came abot on this day which was truly rascaly or i was treated as beast in a very rascaly manner by reminton a boat steerer a wretch yes of no prin[c]iple etc the circumstance ill endeare[d] to remember in days to come etc**
+**a scene of discord came abot on this day which was truly rascaly or i was treated as beast in a very rascaly manner by reminton a boat steerer a wretch yes of no principle etc the circumstance ill endeaver to remember in days to come etc**
 
 ## w0226
 
-**after a long calm tis [amongst] a [..] that a blow is a approching or coming sooner or later as a number days past has been noted for tranquility and consequently the gathering storm [bursted] this day in all its magnitude but no fear stif upper [..] for right is right and wrong is wrongs wholy i wish with me etc etc etc etc etc**
+**envy discord after a long calm tis [amongst] a true sighn that a blow is a approching or coming sooner or later as a number days past has been noted for tranquility and consequently the gathering storm busted this day in all its magesty but no fear stif upper lip for right is right and wrong is wrongs wholy i wish with me etc etc etc etc etc mark and bare in remembrance the scenes of difficultys and trubles which as ails me now as wel upon the past**
