@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "target": "wilcox1834",
+ "title": "Oliver Wilcox, whaleship Canton of New Bedford, 1834-1838: coded love verse and shipboard grudges in his digit code",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "New Bedford Whaling Museum, Kendall Collection, KWM-43, logbook of the ship Canton of New Bedford (Abraham Gardner, master) kept by Oliver Wilcox, archive.org KWM-43, leaves 0001, 0022, 0029, 0065, 0066, 0103, 0128, 0164, 0191, 0226",
+   "date": "1834-10 to 1838-05",
+   "year": 1834,
+   "country": "United States",
+   "route": "at sea (whaleship Canton of New Bedford: Cape Horn, Pacific whaling grounds, Hawaii, Brazil coast)",
+   "language": "English",
+   "pages": 10,
+   "cleartext_in_document": "none",
+   "places": {
+    "from": "at sea",
+    "to": "not sent (private logbook)"
+   },
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "Only the two-line verse inside the front cover (leaf 0001) is also written out in plain letters, under the code, by the keeper. No key in the volume."
+   },
+   "length": {
+    "tokens": 1776,
+    "distinct": 43,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/KWM-43 (jp2 masters, every leaf 0000-0247 screened on contact sheets; coded passages read at full resolution; Anthropic Claude, 25-26 Dec 2026)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Ten coded passages inside the plain log: love verse (1834-35) and private notes on quarrels aboard (1836-38). One reader; not blind. His 9 and g are alike, and 1 and l; doubts are listed in NOTES.md. A second, blind pass (26 Dec 2026: each line re-read from the scan with the reading out of view, then compared) changed 10 signs or words, listed in NOTES.md. A third copy (26 Dec 2026, after review: all leaves screened again at feet, heads and margins; every passage copied afresh without the earlier copy or the reading; copies compared by script) added four lines and changed 15 words; the decisions are in diff_pass3.tsv."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Ten letters written as digits (1=a 2=e 3=i 4=o 5=u 6=y 7=t 8=n 9=s 0=r); every other letter written as itself; word division kept. The same key as Samuel T. Sanford's journal of the Phoenix (sanford1822).",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "kept",
+  "key_order": "partly alphabetical",
+  "notes": "No key in the volume. The values come from the coded words and are confirmed by the verse inside the front cover, which the keeper also wrote out in plain letters. & and &c are written as in plain."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found on 26 Dec 2026: the museum's archive.org record says only 'Includes drawings and coded verse'; no transcription or study found on the web; not in this repository.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "sibling key",
+  "human_role": "William L. L. Williams V directed the work.",
+  "tools": [
+   "replay.py",
+   "mk_validation.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "claude-opus-5.5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "Found in our own sweep of the New Bedford Whaling Museum logbooks on archive.org: the KWM-43 description mentions 'coded verse'. Every leaf screened on contact sheets; code found on ten leaves.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "The coded lines inside the front cover looked like the code of Sanford's Phoenix journal (sanford1822). His key (1 a, 2 e, 3 i, 4 o, 5 u, 6 y, 7 t, 8 n, 9 s, 0 r) was applied and read them; the plain copy written below them by the keeper agrees sign for sign.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Blind second pass: every coded line re-read from the scan with the reading out of view and compared with the first copy; 10 changes (among them 91v2 save, 10492 arose twice, 85mb20 number, 705l6 truly).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Third copy, after the maintainers' review: every leaf screened again at page foot, running head and margin (found the 0066 opening line, the 0226 running head and foot block, the first line of 0103); every coded passage copied afresh from the images without the earlier copy or the reading open (same working session); the two copies compared by script (diff_pass3.tsv) and each difference decided on the scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "docs/_validate.py: 1732 units, en-modern: reading -2.037; random keys -7.668 (z 8.0); shuffled refit best -4.125 (z 48.5); annealer -2.630. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 1732,
+   "types": 40,
+   "tokens_per_type": 43.3,
+   "score": -2.037,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.668,
+     "sd": 0.704,
+     "max": -5.543,
+     "z": 8.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.185,
+     "sd": 0.044,
+     "max": -4.125,
+     "z": 48.5,
+     "p": 0.1429
+    }
+   },
+   "power": -2.63,
+   "verdict": "pass",
+   "notes": "key output, corrections not used; plain letters carry themselves; & and &c and apostrophes left out"
+  },
+  "method": "read after matching with key from external sources",
+  "class": "read",
+  "key": "recovered",
+  "method_basis": "The key of Samuel T. Sanford's Phoenix journal (sanford1822, same digit code) was tried on these passages and read them at once; the keeper's own plain copy of the front-cover verse confirms it sign for sign.",
+  "contribution": [
+   "transcription"
+  ],
+  "key_evidence": "One fixed value per digit reads all ten passages as English; the keeper's own plain copy of the front-cover verse agrees sign for sign; the same key reads Sanford's Phoenix journal; _validate.py pass.",
+  "fraction_read": 0.979,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Over the 389 cipher words that hold a code digit, 8 are marked or unread: 0.979. research/reading_audit/v10_relabel.py on reading.md: 426 words, 8 holes, 0.982. docs/_replay.py: 429 cipher words, 421 exact, 6 marked, 2 unread, none unmarked.",
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "new cipher with solution",
+    "note": "found the coded passages in KWM-43 (New Bedford Whaling Museum logbooks sweep); transcription and reading, with Anthropic Claude",
+    "date": "2026-12-26"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "w0022: 4wl6; w0103: 2?1v6",
+    "blocker": "illegible",
+    "detail": "the signs as transcribed give no English word; in 2?1v6 the second sign is unclear; no better image exists"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "a"
+    ],
+    "label": "The coded passages (w0001 front cover verse ... w0226 April 1838, with its running head and foot)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "**",
+    "cipher_words": 426,
+    "holes": 8,
+    "read_share": 0.982,
+    "summary": "Oliver Wilcox's private pages in the Canton's log. Outbound (1834-35) he coded love verse: 'Peace to thy heart though another's it be', a poem signed Love, and 'Cease then my fond heart'. From 1836 he coded grudges: words 'of a malignant nature' saying he had been 'of no material service on board', a 'scene of discord' blamed on 'pre-existing prejudices... formed against me', and a boatsteerer (Reminton) who treated him 'in a very rascally manner', each 'to remember in days to come'. The last, near home in April 1838, says the storm long brewing 'busted this day in all its magesty: but no fear, stiff upper lip, for right is right and wrong is wrongs', and asks himself to 'mark and bare in remembrance the scenes of difficultys and trubles which as ails me now'.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Anthropic Claude Opus 5.5, the contributor's model; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected English; six emendations (dropped or slipped signs), his spellings kept; two words unread."
+    }
+   }
+  ],
+  "human_check": {
+   "date": "2026-12-26",
+   "by": "williamsv",
+   "passage": "five signs or words on leaves 0065, 0128 and 0191: the second sign of C3192, the last sign of 189, m1l3g8187 817502, the name 02m38748, and the word for truly (7051l6)",
+   "result": "corrected",
+   "note": "William L. L. Williams V looked at each on the page image (red arrow, key shown). He read 3 in C3192 (so a slip, emended c[e]ase) and 9 in 189 (a slip, emended an[y]); he confirmed malignant nature and the name as 02m38748 (Reminton); he saw no second l in the word for truly (first read 7051l6); the later blind pass reads 705l6. Not a blind reading: Claude chose the signs and gave its reading beforehand."
+  }
+ }
+}
