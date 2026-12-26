@@ -1,0 +1,252 @@
+section	group	value	basis
+switch	19	shift 4	observed (training)
+switch	21	shift 6	observed (training)
+switch	49	shift 7	observed (training)
+switch	50	shift 8	observed (training)
+switch	51	shift 9	observed (training)
+switch	70	shift 10	observed (training)
+switch	72	shift 12	observed (training)
+switch	73	shift 13	observed (training)
+switch	100	shift 16	observed (training)
+switch	101	shift 17	observed (training)
+switch	102	shift 18	observed (training)
+switch	117	shift 21	observed (training)
+switch	143	shift 23	observed (training)
+switch	168	shift 3	observed (training)
+letter	1	y	observed x7
+letter	2	y	observed x5
+letter	3	y	observed x4
+letter	4	b	observed x7
+letter	5	b	observed x3
+letter	6	b	observed x5
+letter	7	e	observed x8
+letter	8	e	observed x2
+letter	9	e	observed x7
+letter	10	f	observed x9
+letter	11	f	observed x5
+letter	12	f	observed x3
+letter	13	i	observed x6
+letter	14	i	observed x1
+letter	15	i	observed x2
+letter	16	m	observed x6
+letter	17	m	observed x2
+letter	18	m	observed x5
+letter	22	p	observed x2
+letter	23	p	inferred from block 22/24
+letter	24	p	observed x2
+letter	25	s	observed x4
+letter	26	s	observed x1
+letter	27	s	inferred from block 25/26
+letter	28	u	observed x3
+letter	29	u	observed x4
+letter	30	u	observed x4
+letter	31	w	observed x3
+letter	32	w	observed x3
+letter	33	w	observed x3
+letter	34	z	observed x1
+letter	35	z	observed x1
+letter	36	z	inferred from block 34/35
+letter	37	d	observed x4
+letter	38	d	observed x2
+letter	39	d	observed x3
+letter	40	g	observed x5
+letter	41	g	observed x2
+letter	42	g	observed x3
+letter	43	k	observed x5
+letter	44	k	observed x2
+letter	45	k	observed x6
+letter	46	n	observed x4
+letter	47	n	observed x2
+letter	48	n	observed x3
+letter	52	q	observed x5
+letter	53	q	observed x3
+letter	54	q	observed x3
+letter	55	t	observed x5
+letter	56	t	observed x2
+letter	57	t	observed x3
+letter	58	x	observed x7
+letter	59	x	observed x2
+letter	60	x	observed x4
+letter	61	a	observed x10
+letter	62	a	observed x1
+letter	63	a	observed x3
+letter	64	c	observed x3
+letter	65	c	inferred from block 64/66
+letter	66	c	observed x2
+letter	67	h	observed x1
+letter	68	h	observed x2
+letter	69	h	observed x3
+letter	76	l	observed x3
+letter	77	l	observed x3
+letter	78	l	observed x5
+letter	79	o	observed x3
+letter	80	o	observed x6
+letter	81	o	observed x4
+letter	82	r	observed x3
+letter	83	r	inferred from block 82/84
+letter	84	r	observed x4
+letter	85	w	observed x5 (also ax1)
+letter	86	w	observed x1
+letter	87	w	observed x2
+letter	88	z	observed x3
+letter	89	z	inferred from block 88/90
+letter	90	z	observed x1
+letter	91	c	observed x5
+letter	92	c	observed x1
+letter	93	c	observed x2
+letter	94	f	observed x3
+letter	95	f	observed x1
+letter	96	f	observed x4
+letter	97	i	observed x1
+letter	98	i	observed x2
+letter	99	i	observed x3
+letter	104	m	observed x4
+letter	105	l	observed x1
+letter	107	p	observed x7
+letter	108	p	inferred from block 107/109
+letter	109	p	observed x3
+letter	113	u	observed x5
+letter	114	u	observed x1
+letter	115	u	observed x2
+letter	119	x	observed x5
+letter	120	x	observed x4
+letter	121	x	observed x1
+letter	122	a	observed x7
+letter	123	a	observed x2
+letter	124	a	inferred from block 122/123
+letter	125	d	observed x3
+letter	126	d	inferred from block 125
+letter	127	d	inferred from block 125
+letter	128	g	observed x3
+letter	129	g	observed x1
+letter	130	g	observed x2
+letter	131	k	observed x3
+letter	132	k	observed x3
+letter	133	k	observed x3
+letter	134	n	observed x7
+letter	135	n	observed x5
+letter	136	n	observed x4
+letter	137	q	observed x4
+letter	138	q	observed x1
+letter	139	q	inferred from block 137/138
+letter	140	t	observed x2
+letter	141	t	observed x2
+letter	142	t	observed x1
+letter	146	y	observed x3
+letter	147	y	observed x3
+letter	148	y	observed x2
+letter	149	b	observed x4
+letter	150	b	observed x3
+letter	151	b	observed x3
+letter	152	e	observed x5
+letter	153	e	observed x2
+letter	154	e	observed x4
+letter	155	h	observed x7
+letter	156	h	observed x3
+letter	157	h	observed x2
+letter	158	l	observed x5
+letter	159	l	inferred from block 158/160
+letter	160	l	observed x2
+letter	161	o	observed x6
+letter	162	o	observed x2
+letter	163	o	inferred from block 161/162
+letter	164	r	observed x1
+letter	165	r	observed x1
+letter	166	r	observed x2
+letter	170	z	inferred from block 172
+letter	171	z	inferred from block 172
+letter	172	z	observed x1
+word	420	dat	bounded (A255 "dat het seer"; A1 follows "dat" of the heading) [A1,A255]
+word	421	de	bounded in B ("De Prins"); in A2 the decipherment has no "de" [B1,A2]
+word	942	van	bounded [A11,B3]
+word	380	buiten	bounded [A12,A190]
+word	710	mede	bounded [A22]
+word	378	brengen	bounded [A23]
+word	419	dat	bounded [A24,A201]
+word	422	de	bounded [A25]
+word	948	van den	bounded [A36,B141]
+word	571	heer	bounded [A37]
+word	317^	Ceurfurst van de Paltz	bounded [A38,A173]
+word	482	eenigen	bounded [A46,A206]
+word	939	tyd	bounded [A47,B20]
+word	866	seer	bounded [A48,A257]
+word	658	is geweest	bounded pair of clear words; one group (656 is "is") [A59]
+word	892	soodanig	bounded [A60]
+word	418	dat	bounded [A61,A188,B166]
+word	435	deselve	bounded [A62]
+word	434	deselve	bounded [B167]
+word	518	geen	bounded [A63]
+word	679	lang	bounded [A64]
+word	496	ende	bounded (B: "en") [A78,A271,B109]
+word	901	soude	bounded [A96,A174]
+word	669	konnen	bounded [A97]
+word	667	komen	bounded [A98,A175,A244,A328,B49]
+word	914	te	bounded ("t'" in A99) [A99,A329,B50]
+word	916	te	bounded [A176,A245,B238]
+word	255^	Syne Majesteit van Pruissen	bounded [A123,A288]
+word	808	op	bounded [A140]
+word	334^	de Gulichse en Bergse successie	bounded (whole phrase in one group) [A141]
+word	943	van de	bounded (B198 "van") [A172,B198]
+word	493	en	bounded [A187]
+word	765	niet	bounded [A189]
+word	656	is	bounded [A200]
+word	465	door	bounded [A202]
+word	606	hoogst-	bounded pair with 526 ("hoogstgemelte") [A203]
+word	526	-gemelte	bounded pair with 606 [A204]
+word	258^	Syne Majesteit	bounded [A205]
+word	762	genomen	bounded [A215]
+word	874	syn	bounded [A216,B51]
+word	794	om	bounded [A217]
+word	793	om	bounded [B52]
+word	639	in	bounded [A218]
+word	582	het	bounded [A219,A290]
+word	915	te	bounded [A231]
+word	14^	werden	bounded [A232,A277,B132]
+word	318^	Syne Ceurvorstelyke Doorluchtigheid	bounded [A242]
+word	745	mogte	bounded [A243,A327]
+word	585	het	bounded [A256]
+word	905	soude (syn)	bounded; "syn" has no group of its own [A268]
+word	971	voor den	bounded [A269]
+word	520^	Staat	bounded [A270]
+word	549	hare	bounded [A272]
+word	305	geallieerde	bounded [A273]
+word	645	indien	bounded [A274,B195]
+word	651	geinformeert	bounded [A275]
+word	666	konden	bounded [A276]
+word	947	van de	bounded [A278,B92]
+word	945	van	bounded [A287]
+word	807	omtrent	bounded [A289]
+word	519	geene	bounded ("hetgeene" = 582 519) [A291]
+word	858	sal	bounded [A292]
+word	27^	willen	bounded [A293]
+word	459	doen	bounded [A294]
+word	821	prins	bounded [B2]
+word	970	voor	bounded [B12]
+word	160^	Weenen	bounded [B22]
+word	881	synde	bounded [B30]
+word	201	aen	bounded [B31]
+word	265^	het Hof van den Coning van Pruyssen	bounded [B32]
+word	12^	werd	bounded [B33]
+word	285	aldaer	bounded [B46]
+word	921	ten	bounded [B84]
+word	450	die	bounded [B105]
+word	451	die	bounded [B110]
+word	637	in	bounded [B106]
+word	346^	het huys van Wolffenbuttel	bounded [B107]
+word	875	syn	bounded [B108]
+word	954	van wegen	bounded [B118]
+word	120^	het Keyserlyke Hof	bounded [B119]
+word	927	tot	bounded [B133]
+word	730	met	bounded [B168]
+word	397	(den) Coning	bounded; "den" has no group [B169]
+word	538	(van) Groot	bounded; "van" has no group [B170]
+word	478	een	bounded [B182]
+word	934	tractaet	bounded [B183]
+word	566	heeft	bounded (4266 may read 568) [B184]
+word	989	U Hooghwelgeboren	bounded [B196]
+word	589	hier	bounded [B197]
+word	661	kan	bounded [B205]
+word	623	ick	bounded [B223]
+word	411	daer van	bounded [B224]
+word	742	mogen	bounded [B239]
+word	15^	werden	bounded [B240]

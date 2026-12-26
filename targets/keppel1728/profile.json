@@ -1,0 +1,314 @@
+{
+ "schema_version": 1,
+ "target": "keppel1728",
+ "title": "States General to Baron van Keppel, Berlin, 9 September and 8 October 1728: two secret letters on the Jülich and Berg succession and the Prince of Bevern, in one numbered code with switch numbers",
+ "documents": [
+  {
+   "id": "keppel-A",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 8727, scans 172-173 (register copy inv. 4265, scans 154-155)",
+   "date": "9 Sep 1728",
+   "year": 1728,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Berlin",
+   "places": {
+    "from": "The Hague",
+    "to": "Berlin"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time written in Berlin beside the received copy, inv. 8727 scans 173-174; the draft, inv. 4265 scans 137-138; the secret register, inv. 4663 scans 122-123 (A_clear_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 529,
+    "distinct": 243,
+    "unit": "code groups",
+    "measured": true,
+    "file": "A_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 3600 pixels wide",
+    "image_quality": "good",
+    "notes": "Read figure by figure on both copies of each letter. A second AI reader transcribed letter A again without seeing the first transcription; all differences were settled on the image. Switch numbers are counted in the tokens."
+   }
+  },
+  {
+   "id": "keppel-B",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 8727, scans 188-189 (file copy inv. 4266, scan 13)",
+   "date": "8 Oct 1728",
+   "year": 1728,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Berlin",
+   "places": {
+    "from": "The Hague",
+    "to": "Berlin"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Minute in the left column of the file copy, inv. 4266 scan 13; decipherment of the time beside the received copy, inv. 8727 scan 189 (B_clear_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 240,
+    "distinct": 148,
+    "unit": "code groups",
+    "measured": true,
+    "file": "B_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 3600 pixels wide",
+    "image_quality": "good",
+    "notes": "Read figure by figure on both copies of each letter. A second AI reader transcribed letter A again without seeing the first transcription; all differences were settled on the image. Switch numbers are counted in the tokens."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator",
+   "homophonic",
+   "polyalphabetic"
+  ],
+  "summary": "Dutch code: plain numbers 201-999 and carets 1-100 for words in alphabetical order, carets from 101 for names and titles (code book of 1730 for the envoy in Berlin, Nationaal Archief 1.10.29 inv. 1226-1227), and numbers 1-168 for letters: 48 runs of three numbers, two runs for each of 24 letters, and 24 switch numbers in the gaps, each of which moves the following letters along the alphabet by its own shift.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 277,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "common words",
+    "names",
+    "titles",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "The word list is the one goslinga1730 uses (all 16 shared numbers agree apart from 942 and spelling); the letter tables differ."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Both letters were deciphered at the time in Berlin (Nationaal Archief 1.01.02 inv. 8727, beside the received copies) and stand in clear in the States General's own drafts and secret register (inv. 4265 scans 137-138, 4266 scan 13; inv. 4663 scans 122-123). No printed edition was found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the search of the States General's archive; AI agents found the letters and their clear texts, read the images, rebuilt the table, tested it and checked the test. No person has checked the numbers against the images.",
+  "tools": [
+   "decode.py",
+   "count.py",
+   "derive_letters.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 5,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: the 769 groups of both letters transcribed from inv. 8727 and checked figure by figure on the second copies (inv. 4265, 4266).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: letter B and the first 337 groups of letter A set against their clear texts: word list, caret list, letter table and the shift of each switch number (one table with shifts fits 429 of 430 training letters; a fixed table without switches reads at chance).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the table, hashed locally, applied unchanged to groups 338-529 of letter A before their clear text was opened: 150 right, 6 wrong (5 of them spelling), 36 without a value against the Berlin decipherment; 200 shuffled tables gave at most 18. Before the freeze a decode of that passage by an earlier training-only table had been displayed; that table alone scores 113 right, 5 wrong. No outside time stamp.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: a second agent transcribed letter A again from the images without the first transcription (508 of 528 groups agreed; every difference settled on the image for the first), checked the hashes and recounted the test from the frozen files: same figures.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "what": "Andrew Beling, with AI agents: word values compared with goslinga1730: 10 of the 11 numbers in both tables have the same word; shifting the numbers by 15-60 gives no agreement. The letter part does not carry over.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the word list identified in the code book of 1730 for Keppel's successor in Berlin (Nationaal Archief 1.10.29 inv. 1226-1227), copied blind from the scans: 116 of the 118 word values compared, got before from the clear texts of 1728, are the same word there (not 492 and 19^); moved by 3 to 60 places the book gives at most 16 of 100 and 2 of 18.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: a second agent counted the words from the transcription, the key and the scans without the package's own count: 186 of 192 and 71 of 71, the same figures and the same six words not read; every word value checked on the code books' scans.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Words: from a period code book kept in the same archive. Letters: the table was rebuilt from the decipherments and clear copies of the time and completed by its own regular build. Both letters are known in full from those clear texts.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.977,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 257 of 263 cipher words given by key.tsv (186 of 192 in A, 71 of 71 in B); clerk's slips count as not read. With letters taken only from the other letter's clear text and the rule, without further choices: 164 and 70. The whole text is known from the decipherments of the time.",
+  "codes_open": {
+   "open": 1,
+   "total": 277,
+   "tokens_open": 1
+  },
+  "verification": [
+   "contemporary decipherment",
+   "matched control",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "Word list found in the period code book (116 of 118 values the same). Held-out test of the first table, frozen before the clear text of A's last 192 groups was opened: 150 right, 6 wrong, 36 without a value (best of 200 shuffled tables 18); freeze local only.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Keppel's secretary in Berlin (decipherments beside both received copies, inv. 8727); the clerks of the Griffie (minute and secret register, inv. 4266 and 4663)",
+    "date": "1728"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-24",
+    "note": "Andrew Beling, with AI agents: both letters and their clear texts located"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-24",
+    "note": "Andrew Beling, with AI agents: cipher and clear texts transcribed"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: the letter table rebuilt from the clear texts, the word list found in the code book of 1730"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "four words of letter A with a wrong or missing figure in both cipher copies: in (43), overlyden (105), ingevalle (85), van (492)",
+    "blocker": "too-short",
+    "detail": "Slips of the enciphering clerk: the figures are clear on both copies, so no better image helps, and the clear texts of the time give the words meant."
+   },
+   {
+    "item": "number 172, one place (for d of dat)",
+    "blocker": "too-short",
+    "detail": "Outside the letter table 1-168; seen once. Another letter in this code would settle it; none was found in the machine-read pages of the archive."
+   },
+   {
+    "item": "19^ in 'bewegingen werden gemaeckt': the code book of 1730 has werken",
+    "blocker": "no-key-material",
+    "detail": "A slip for 14^ or 15^, or a difference in Keppel's own copy of the list, which has not been found."
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "key_A.tsv",
+   "key_B.tsv",
+   "key_frozen_before_test.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "keppel-A",
+    "reading_review": {"grade": "A", "by": "PR review of #3953 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Dutch sentences: connected, 186 of 192 cipher words from the key; six marked. Eight lines compared with inv. 8727 scan 172."},
+    "label": "States General to Baron van Keppel, 9 September 1728",
+    "transcription": "A_transcription.txt",
+    "decryption": "A_decryption.txt",
+    "reading": "A_reading.md",
+    "contemporary": "A_clear_copy.txt",
+    "translation": "A_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.969,
+    "cipher_words": 192,
+    "holes": 6,
+    "cipher_markup": "⟦⟧",
+    "summary": "Keppel is to find out quietly what Prussia means to do about its claim to Jülich and Berg when the ailing Elector Palatine dies, and whether troops are moving towards the Lower Rhine.",
+    "note": "Already deciphered at the time (inv. 8727) and in clear in the draft and the register (inv. 4265, 4663). Six words where the key gives something else, mostly slips of the clerk, are corrected in [ ] and count as not read."
+   },
+   {
+    "doc": "keppel-B",
+    "reading_review": {"grade": "A", "by": "PR review of #3953 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Dutch sentences: connected, 71 of 71 cipher words from the key."},
+    "label": "Griffier François Fagel to Baron van Keppel, 8 October 1728",
+    "transcription": "B_transcription.txt",
+    "decryption": "B_decryption.txt",
+    "reading": "B_reading.md",
+    "contemporary": "B_clear_copy.txt",
+    "translation": "B_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 71,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Keppel is to report what the Prince of Bevern, come from Vienna to Berlin, is negotiating about the disputes in the house of Wolfenbüttel.",
+    "note": "Already deciphered at the time (inv. 8727) and in clear in the minute (inv. 4266). Every word is given by the key."
+   }
+  ],
+  "notes": "No images are included; the scans are open on the site of the Nationaal Archief."
+ }
+}
