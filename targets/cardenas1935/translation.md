@@ -1,6 +1,6 @@
 # cardenas1935: English
 
-Words in *italics* were in clear on the telegram; the rest was in cipher. [ ] marks a word with a slip on the telegram as received, mended from the period copy. The telegraphic style (no articles, no "to") is kept.
+Words in *italics* were in clear on the telegram; the rest was in cipher. [ ] marks a word with a slip on the cipher copy in the file, mended from the period copy. The telegraphic style (no articles, no "to") is kept.
 
 ## n227
 No. 227, Cárdenas to Calles, 17 April 1935 (catalogue 4430)

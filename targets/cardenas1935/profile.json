@@ -41,7 +41,7 @@
   {
    "id": "c0418",
    "read": "read",
-   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0970 (handle 20.500.11986/COLMEX/10044101), PDF p. 4 (received copy)",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0970 (handle 20.500.11986/COLMEX/10044101), PDF p. 4 (typed copy headed Playa El Tambor, 'Pase #2', probably from the sending end)",
    "date": "18 April 1935",
    "year": 1935,
    "country": "Mexico",
@@ -146,7 +146,7 @@
   {
    "id": "c0424",
    "read": "read",
-   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0970 (handle 20.500.11986/COLMEX/10044101), PDF p. 13",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0970 (handle 20.500.11986/COLMEX/10044101), PDF p. 13 (typed copy headed Playa El Tambor, 'pase #2', probably from the sending end)",
    "date": "24 April 1935",
    "year": 1935,
    "country": "Mexico",
@@ -181,7 +181,7 @@
   {
    "id": "c0427",
    "read": "read",
-   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0970 (handle 20.500.11986/COLMEX/10044101), PDF p. 35 (army radiogram)",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0970 (handle 20.500.11986/COLMEX/10044101), PDF p. 35 (typed copy on a radiogram form, 'Pase Num 2', probably from the sending end)",
    "date": "27 April 1935",
    "year": 1935,
    "country": "Mexico",
@@ -251,7 +251,7 @@
   {
    "id": "c0429",
    "read": "read",
-   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0970 (handle 20.500.11986/COLMEX/10044101), PDF p. 39 (army radiogram; opens in clear)",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0970 (handle 20.500.11986/COLMEX/10044101), PDF p. 39 (typed copy on a radiogram form, 'Pase # 2', probably from the sending end; opens in clear)",
    "date": "29 April 1935",
    "year": 1935,
    "country": "Mexico",
@@ -343,7 +343,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Key recovered letter by letter from no. 227 (PDF p. 1) against its pencil decipherment of the time (p. 3): 23 of the 24 plain letters used; f = T from Calles's reply of 18 April against his draft (p. 5).",
+   "what": "Key recovered letter by letter from no. 227 (PDF p. 1) against its pencil decipherment of the time (p. 3): 21 of the 24 plain letters used (a b c d e g h i l m n o p r s t u v x y z); cipher A and D occur there only in two slips. j = A (APWXU = juzgo), q = D (DPK = que, four times) and f = T from Calles's reply of 18 April against his draft (p. 5).",
    "result": "worked"
   },
   {
@@ -367,16 +367,23 @@
    "what": "Each telegram's key output compared with its own period decipherment or draft (pp. 3, 5, 7, 11, 12, 36, 38): every word agrees apart from the nine slips; the differences of wording (Banco omitted in p. 3; a sentence of the draft p. 5 not in the cipher; regreso for regresar in p. 38) are listed in NOTES.md.",
    "result": "worked"
   },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Independent check by an AI agent that built none of it: blind copy of no. 227 (all 39 groups), the telegram of 27 April and three lines of that of 23 April before seeing the transcription (one disagreement, the first letter of RUG, already doubtful); decode.py, docs/_replay.py, docs/_check_profile.py and docs/_check_reading.py re-run; the nine mended words and every period copy checked on the full-resolution images. Its corrections (key source of j, q, f; nature of Calles's copies; pencil 'Entervistar'; faint sign on p. 4; page ranges) made.",
+   "result": "worked"
+  },
   {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 998 tokens, 24 types, es-modern order 4: reading -2.266 per letter; random keys -7.896 (z 7.9); key annealed onto shuffled ciphertext best -4.606 (mean -4.682, z 42.0); annealer on the real text -2.266. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 998, "types": 24, "tokens_per_type": 41.58, "score": -2.266, "nulls": {"random keys": {"n": 200, "mean": -7.896, "sd": 0.713, "max": -5.892, "z": 7.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.682, "sd": 0.058, "max": -4.606, "z": 42.0, "p": 0.1429}}, "power": -2.266, "verdict": "pass", "notes": "claimed per-occurrence score -2.176; polyphony 0.006; 1 unread tokens left out; annealer on the real text from random keys reached -2.266"}, 
+ "outcome": {
+  "validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 998, "types": 24, "tokens_per_type": 41.58, "score": -2.266, "nulls": {"random keys": {"n": 200, "mean": -7.896, "sd": 0.713, "max": -5.892, "z": 7.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.682, "sd": 0.058, "max": -4.606, "z": 42.0, "p": 0.1429}}, "power": -2.266, "verdict": "pass", "notes": "claimed per-occurrence score -2.176; polyphony 0.006; 1 unread tokens left out; annealer on the real text from random keys reached -2.266"},
   "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "read from existing decipherment",
-  "method_basis": "All eight telegrams were read at the time: each has a decipherment or plain copy of the time in the same file. The key was recovered from the pencil decipherment of no. 227 (catalogue 4430, PDF p. 3) and then applied unchanged to the other seven, whose key output was compared with their own period copies. No ciphertext-only work was needed or done; the period copies give the nine words that have a slip on the telegrams.",
+  "method_basis": "All eight telegrams were read at the time: each has a decipherment or plain copy of the time in the same file. The key was recovered from the pencil decipherment of no. 227 (catalogue 4430, PDF p. 3; 21 letters) and Calles's typed draft of his reply of 18 April (p. 5; j, q, f), and then applied unchanged to the others, whose key output was compared with their own period copies. No ciphertext-only work was needed or done; the period copies give the nine words that have a slip on the telegrams.",
   "key_file": "key.tsv",
-  "key_evidence": "23 of the 24 plain letters used are fixed by no. 227 against its pencil decipherment, each with one cipher letter; the key then reads the other seven telegrams into their period copies with no other change than nine one-letter slips. docs/_validate.py: pass (999 letters).",
+  "key_evidence": "21 of the 24 plain letters used are fixed by no. 227 against its pencil decipherment, and j, q and f by Calles's reply of 18 April against his draft (p. 5), each with one cipher letter; the key then reads the other six telegrams into their period copies with no other change than one-letter slips (nine in all). docs/_validate.py: pass (999 letters).",
   "contribution": [
    "transcription",
    "key recovered"
@@ -385,7 +392,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "docs/_replay.py: 179 of 188 cipher words exact from the key, 9 marked (each given by the period copy of the same telegram), 0 unread; 992 of 999 letters exact. From the image alone, without por and gusto (two signs of doubtful shape in c0427), 177 of 188 (94.1%). Counting the period copies, every cipher word is read.",
-  "verification": ["contemporary decipherment", "independent clear copy", "key confirms", "statistical test"],
+  "verification": ["contemporary decipherment", "independent clear copy", "key confirms", "statistical test", "independent verification"],
   "provenance": "contributed",
   "credits": [
    {
@@ -398,7 +405,7 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1935",
-    "note": "Pencil decipherments of the time of nos. 227, 14 and 7 (PDF pp. 3, 11, 38), the typed clear copy of no. 190 (p. 7) and Calles's drafts of his replies (pp. 5, 12, 36, 38); the key is taken from p. 3.",
+    "note": "Pencil decipherments of the time of nos. 227, 14 and 7 (PDF pp. 3, 11, 38), the typed clear copy of no. 190 (p. 7) and Calles's drafts of his replies (pp. 5, 12, 36, 38); the key is taken from p. 3 (21 letters) and Calles's draft p. 5 (j, q, f).",
     "published": false
    }
   ],
@@ -406,12 +413,12 @@
    {
     "item": "Two signs of doubtful shape in c0427 (R of RUG, B of XPBZU) and a faint sign between BCEU and MF in c0418",
     "blocker": "needs-physical-access",
-    "detail": "The scan limits them to a few shapes; the paper might settle them. The words (por, gusto, sido la) are given by Calles's drafts."
+    "detail": "The scan, re-examined at full resolution (about 5,760 px) by the independent checker, limits them to a few shapes but does not settle them; the paper might. The words (por, gusto, sido la) are given by Calles's drafts. An L in the faint sign would decode as y (sido y la)."
    },
    {
     "item": "Whose slips the single-copy slips are (c0418, n190, c0424, n7)",
     "blocker": "needs-physical-access",
-    "detail": "The sending copies at the Palacio Nacional and El Tambor would show whether the encipherer or the operator made them. Not needed for the reading."
+    "detail": "For n190 and n7 the sending copies at the Palacio Nacional would show whether the encipherer or the operator made them; for Calles's telegrams (CSTPSDFEUB, RGPESZK) the copy in the file may itself be the sending copy, and the encipherer's worksheet or the telegraph form would settle it. Not needed for the reading."
    },
    {
     "item": "The sentence of Calles's draft of 18 April that is not in the cipher",

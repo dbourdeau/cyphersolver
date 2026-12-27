@@ -1,6 +1,6 @@
 # cardenas1935: reading
 
-Eight telegrams of April 1935 between President Lázaro Cárdenas and General Plutarco Elías Calles, in the order of the file. Braces { } hold words typed in clear on the telegram; everything else is in cipher. [ ] marks a word with a wrong or missing letter on the telegram as received, mended; the period copy named in NOTES.md gives each of them. The spelling follows the cipher, not the period copies (where they differ, NOTES.md says so). Accents are added; the cipher has none, and writes ñ as n.
+Eight telegrams of April 1935 between President Lázaro Cárdenas and General Plutarco Elías Calles, in the order of the file. Braces { } hold words typed in clear on the telegram; everything else is in cipher. [ ] marks a word with a wrong or missing letter on the cipher copy in the file, mended; the period copy named in NOTES.md gives each of them. The spelling follows the cipher, not the period copies (where they differ, NOTES.md says so). Accents are added; the cipher has none, and writes ñ as n.
 
 ## n227
 ### No. 227, Cárdenas, Palacio Nacional, to Calles, El Tambor, 17 April 1935, 22.55 (catalogue 4430). PDF p. 1; pencil decipherment of the time, p. 3.
