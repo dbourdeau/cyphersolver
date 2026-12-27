@@ -91,19 +91,20 @@ THE CIPHER
     - Study of relevant Mexican diplomatic ciphers: https://www.academia.edu/7798712/Caleidoscopio_Revolucionario_Miradas_y_estudios_en_torno_a_la_Revolucion_Mexicana
 
 WHAT IS KNOWN
-  Status: Explicitly labelled enciphered in the scholarly exhibition inventory. No later reading identified.
-  Outcome so far: read elsewhere: Colmex, MX CM_CFCE_0020_0970, PDF pp. 1-3
+  Status: Deciphered at the time; the pencil decipherment is on PDF p. 3 of the file.
+  Outcome so far: read elsewhere: Colmex, MX CM_CFCE_0020_0970, PDF pp. 1-3; transcription and key in targets/cardenas1935 (Andrew Beling, PR #4434)
   Check first: Identify the sheet in the Museo del Telégrafo loan register using exhibition number, lender and date, and ask the lending archive for the matching original, annotations or parallel plaintext.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/cardenas1935/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/cardenas1935/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/cardenas1935/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/cardenas1935/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+4430&amp;target=catalogue+4430
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -161,11 +162,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <div class="callout"><p><strong>First step: obtain the document.</strong> The ciphertext is not online. Ask the archive to digitise it, or photograph it in the reading room, and send the images in.</p></div>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Explicitly labelled enciphered in the scholarly exhibition inventory. No later reading identified.</p>
-<p><b>Outcome so far.</b> read elsewhere: Colmex, MX CM_CFCE_0020_0970, PDF pp. 1-3</p>
+<p><span class="ko"><i class="k">written up</i> <a href="cardenas1935.html" title="President Lázaro Cárdenas (Mexico City) ↔ General Plutarco Elías Calles (Playa El Tambor, Sinaloa), eight cipher telegrams, El Colegio de México, Archivo Plutarco Elías Calles, MX CM_CFCE_0020_0970, PDF pp. 1–13 and 35–39">cardenas1935</a></span></p>
+<p><b>Status and prior art.</b> Deciphered at the time; the pencil decipherment is on PDF p. 3 of the file.</p>
+<p><b>Outcome so far.</b> read elsewhere: Colmex, MX CM_CFCE_0020_0970, PDF pp. 1-3; transcription and key in targets/cardenas1935 (Andrew Beling, PR #4434)</p>
 <p><b>Check first.</b> Identify the sheet in the Museo del Telégrafo loan register using exhibition number, lender and date, and ask the lending archive for the matching original, annotations or parallel plaintext.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/cardenas1935/NOTES.md" rel="noopener">targets/cardenas1935/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1935" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=457a6070"></script>
+<script src="catalogue-data.js?v=d5e5c5c2"></script>
 <script src="site.js?v=2f0622f2"></script>
 </body>
 </html>

@@ -1,0 +1,12 @@
+# Novel SWET-RU Transposition Order 092 (width w = 21, odd width)
+# First blind cryptanalytic recovery from Catalogue #11244 (SWET Radiogram 715, 29 July 1921)
+# Payload length: 232 digits (11 rows of 21 + 1 extra digit in column 0; column 0 has length 12, columns 1..20 have length 11)
+#
+# Readout order (0-based: ciphertext block k -> grid column c):
+092	5 19 6 8 11 17 7 12 10 16 9 0 4 1 15 13 14 18 2 3 20
+#
+# Readout order (1-based: ciphertext block k -> grid column c+1):
+# 6 20 7 9 12 18 8 13 11 17 10 1 5 2 16 14 15 19 3 4 21
+#
+# Inverse (0-based: grid column c -> ciphertext block k):
+# 11 13 18 19 12 0 2 6 3 10 8 4 7 15 16 14 9 5 17 1 20

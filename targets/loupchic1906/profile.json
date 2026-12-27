@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "target": "loupchic1906",
+ "title": "Loupchic to Ka, two notices in Le Supplément (Paris), 1 and 10 February 1906 (catalogue 10582, 10583)",
+ "documents": [
+  {
+   "id": "1906-02-01",
+   "shelfmark": "BnF JOD-54, Le Supplément (Paris), no. 2575, 1 February 1906, p. 4, Petite correspondance, bpt6k7526033d, catalogue 10582",
+   "date": "1906-02-01",
+   "year": 1906,
+   "country": "France",
+   "places": {
+    "from": "Paris",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 51,
+    "distinct": 25,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7526033d",
+    "image_quality": "good",
+    "notes": "Copied from zoomed screenshots by the contributor's agent; every number compared with the Gallica page image in the review of PR #4429: no difference. No person has checked it."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "1906-02-10",
+   "shelfmark": "BnF JOD-54, Le Supplément (Paris), no. 2577, 10 February 1906, p. 4, Petite correspondance, bpt6k75260372, catalogue 10583",
+   "date": "1906-02-10",
+   "year": 1906,
+   "country": "France",
+   "places": {
+    "from": "Paris",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k75260372",
+    "image_quality": "good",
+    "notes": "Copied from zoomed screenshots by the contributor's agent; every number compared with the Gallica page image in the review of PR #4429: no difference. No person has checked it."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Each number is the position of a letter in LOUIS FOREST RUE DE LA BIENFAISANCE (30 letters), as the first notice explains. Letters missing from the key are replaced (b for p, n for m, f for v, s for x) or left out (h); one m is printed in clear.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "commas"
+  },
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 4
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "None found by the contributor or in a web search of 27 December 2026. No full search of the literature."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "chikchikchak found the notices on the page, supplied screenshots and directed the agent.",
+  "tools": [
+   "search/search.c",
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (issue #4307)",
+   "Claude Opus 5.5 (PR #4429)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Both notices copied from zoomed screenshots of the Gallica pages; the OCR had dropped one \"3, 8\".",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "A first search over names without a word test, on the uncorrected OCR text: no readable result.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "The rule printed in the first notice (first name, surname, street, numbered) tried on 632,488,911 combinations of real names; group 7 had to give a seven-letter French word. LOUIS FOREST RUE DE LA BIENFAISANCE scores -146.9, the best key on another street -188.2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The same search with the key numbers shuffled: best -180.1, -182.7, -183.2. On three made-up notices the true key came first.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The clear notice of 30 January 1906, \"Ka. Pars pour Londres jusqu'à dimanche\", found after the solution, agrees with group 1, de Londre[s].",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Review of PR #4429: all 91 numbers and the clear notice compared with the page images; no number differs; OCR reniette is remette in the print.",
+   "result": "worked"
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 92 tokens, 28 types, fr-modern order 4: reading -2.772 per letter; random keys -4.76 (z 4.9); key annealed onto shuffled ciphertext best -2.405 (mean -2.519, z -4.1); annealer on the real text -2.388. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-27", "model": "fr-modern", "file": "validation.tsv", "tokens": 92, "types": 28, "tokens_per_type": 3.29, "score": -2.772, "nulls": {"random keys": {"n": 200, "mean": -4.76, "sd": 0.409, "max": -3.842, "z": 4.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.519, "sd": 0.062, "max": -2.405, "z": -4.1, "p": 1.0}}, "power": -2.388, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.772; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.388"}, 
+  "class": "read in part",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The first notice states how the key is made. The name and street were found by an exhaustive search over real names, scored on the decoded letters and the clear words around them.",
+  "key": "recovered",
+  "key_file": "key.txt",
+  "key_evidence": "The clear notice of 30 January 1906 from the same writer announces a trip to London; the key gave \"revenu voyage, de Londre\" before that notice was known. The next best street is 41 powers of ten behind, and three shuffled controls end 33 or more behind.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "verification": ["matched control", "historical consistency"],
+  "fraction_read": 0.5,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md, words in ** ** only: 11 of 22 exactly as the key gives them; words with a replaced or supplied letter and the proposals count as holes.",
+  "credits": [
+   {
+    "who": "chikchikchak",
+    "role": "solution",
+    "note": "key, transcription, reading and the clear notice of 30 January 1906, with Anthropic Claude (issue #4307, PR #4429)",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "newspaper search that listed the two notices (catalogue 10582 and 10583)",
+    "date": "2026-12-13"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Group 5, faifeir",
+    "blocker": "too-short",
+    "detail": "va y voir is a proposal; it needs o where the key gives e."
+   },
+   {
+    "item": "Group 6, enrifourur",
+    "blocker": "too-short",
+    "detail": "Henri fits the writer's habit of leaving out h; the surname is open."
+   },
+   {
+    "item": "Group 2, relfe",
+    "blocker": "too-short",
+    "detail": "relève is meant; one letter is missing in the print."
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "1906-02-01"
+    ],
+    "label": "Loupchic to Ka, 1 February 1906",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.5,
+    "cipher_words": 12,
+    "holes": 6,
+    "cipher_markup": "**",
+    "summary": "Loupchic is back from London and will pass along Ka's street on Saturday at two; a raised curtain will mean that Ka is going out.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4429 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Connected French with the clear words. 6 of 12 cipher words are exact; the other 6 are plain in sense but have a letter replaced or missing (basserai, sanedi, deus, eures, relfe, Londre)."
+    }
+   },
+   {
+    "doc": [
+     "1906-02-10"
+    ],
+    "label": "Loupchic to Ka, 10 February 1906",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.5,
+    "cipher_words": 10,
+    "holes": 5,
+    "cipher_markup": "**",
+    "summary": "Loupchic asks Ka to write no more, perhaps names a go-between, and ends with love.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4429 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Short telegraphic French. N'écris, te lire, docteur and t'aime are exact; groups 5 and 6 are not read."
+    }
+   }
+  ]
+ }
+}

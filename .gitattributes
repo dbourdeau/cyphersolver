@@ -316,6 +316,10 @@ targets/charles1878/verification/gel7/* -text
 targets/charles1878/verification/gel8/* -text
 targets/charles1878/verification/mesure/* -text
 targets/charles1878/verification/transcriptions/* -text
+targets/charles1922/* -text
+targets/charles1922/scripts/* -text
+targets/charles1922/texts/* -text
+targets/charles1922/verification/* -text
 targets/chauni1567/dudout/* -text
 targets/chauni1567/dudout/planche-0212/* -text
 targets/chauni1567/dudout/tools/* -text
@@ -922,6 +926,9 @@ targets/mina1922/espinosa_letters_1924-1925/* -text
 targets/mina1922/espinosa_letters_1924-1925/scripts/* -text
 targets/mina1922/espinosa_letters_1924-1925/texts/* -text
 targets/mina1922/espinosa_letters_1924-1925/verification/* -text
+targets/mina1922/junta_minutes_1921/* -text
+targets/mina1922/junta_minutes_1921/scripts/* -text
+targets/mina1922/junta_minutes_1921/texts/* -text
 targets/moderados1856/gel/* -text
 targets/moderados1856/verification/* -text
 targets/moderados1856/verification/tools/* -text
@@ -1146,6 +1153,13 @@ targets/seavell1923/texts/* -text
 targets/seavell1923/verification/* -text
 targets/seavell1923/verification/round1/* -text
 targets/servin1923/* -text
+targets/servin1923/diaz_letters_1921_1922/* -text
+targets/servin1923/diaz_letters_1921_1922/scripts/* -text
+targets/servin1923/diaz_letters_1921_1922/texts/* -text
+targets/servin1923/diaz_letters_1921_1922/verification/* -text
+targets/servin1923/letters_1922/* -text
+targets/servin1923/letters_1922/scripts/* -text
+targets/servin1923/letters_1922/texts/* -text
 targets/servin1923/letters_1924-1927/* -text
 targets/servin1923/letters_1924-1927/texts/* -text
 targets/servin1923/letters_1924-1927/verification/* -text
@@ -1464,3 +1478,7 @@ targets/genova1418/** -text -whitespace
 targets/moermann1735/verification/** -text -whitespace
 # moermann1733: hashed protocols, copies, keys and programs stay byte for byte
 targets/moermann1733/** -text -whitespace
+# charles1922, junta_minutes_1921 and letters_1922: hashed protocol, copies and keys stay byte for byte
+targets/charles1922/** -text -whitespace
+targets/mina1922/junta_minutes_1921/** -text -whitespace
+targets/servin1923/letters_1922/** -text -whitespace

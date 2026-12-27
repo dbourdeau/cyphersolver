@@ -1,15 +1,20 @@
-"""Adapter for docs/_replay.py: reyes1890 (CEHM-Carso DLI-1 #10749, #10745, #10751, #10752)."""
+"""Adapter for docs/_replay.py: reyes1890 (CEHM-Carso DLI-1 #10749, #10745, #10751, #10752 and DLI-1.7.3788)."""
 import os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = False
-DOCS = ("10749", "10745", "10751", "10752")
+DOCS = ("10749", "10745", "10751", "10752", "3788")   # 3788 is DLI-1.7.3788, not a catalogue number
 SOURCES = {
     "key": "key.tsv",
     "transcription": ", ".join(f"transcription_{d}.txt" for d in DOCS),
     "reading": ", ".join(f"reading_{d}.md" for d in DOCS),
 }
 POLYPHONY = {}
+
+
+def _id(d):
+    return "dli-1-7-3788" if d == "3788" else f"cat_{d}"
+
 
 def _key():
     k = {}
@@ -30,7 +35,7 @@ def mechanical():
                 continue
             grps = ln.rstrip("\n").split("\t")[2].split("-")
             words.append([(g, k.get(g)) for g in grps])
-        out.append((f"cat_{d}", words))
+        out.append((_id(d), words))
     return out
 
 def reading():
@@ -45,5 +50,5 @@ def reading():
             t = ln.split(":", 1)[1].strip()
             t = re.sub(r"\{[^}/]*/([^}]*)\}", r"[\1]", t)
             parts.append(t)
-        out[f"cat_{d}"] = " ".join(parts)
+        out[_id(d)] = " ".join(parts)
     return out

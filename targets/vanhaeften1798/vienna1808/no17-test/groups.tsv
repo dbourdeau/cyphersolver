@@ -1,0 +1,458 @@
+# One row per group of No 17, decoded with key-stage2.tsv; written by score.py. in_chain: part of the longest
+# in-order chain for the set "all", values of any length. fits: fits between the anchors of the other two sources
+# (score.py, measure 2). v4_value and v4_fits: for codes where our value replaced v4's. there: the decipherment
+# around the value where the chain placed it (normalised text).
+n	line	group	value	source	v4_status	our_class	in_chain	fits	v4_value	v4_fits	there
+1	L01	218:	tia	v4	probable		0	0			
+2	L01	130:									
+3	L01	37+	meel	v4	sure		0	0			
+4	L01	120+									
+5	L01	982:									
+6	L01	48+									
+7	L01	138+									
+8	L01	419v									
+9	L01	442o	t	v4	sure		0	0			
+10	L01	590o	en	v4	sure		0	1			
+11	L01	169o	e	v4	probable		0	1			
+12	L01	32o	mijne	v4	sure		1	1			[mine]brieuena
+13	L01	168:	brief	v4	sure		0	0			
+14	L01	21:	en	v4	sure		1	1			inebrieu[en]aanuweex
+15	L01	106:	aan-	ours	probable	X	1	1	aanden	0	ebrieuen[aan]uweexcel
+16	L01	998:									
+17	L02	529o	nu	ours		X	0	1			
+18	L02	952+	mer	v4	sure		0	0			
+19	L02	586o									
+20	L02	466:									
+21	L02	757v									
+22	L02	108#	en	both	sure	X	1	1			weexcell[en]tienoenh
+23	L02	704v									
+24	L02	536+	heb	v4	sure		1	1			ntienoen[heb]iklaatst
+25	L02	566+									
+26	L02	990+									
+27	L02	935+									
+28	L02	471o									
+29	L02	356o									
+30	L02	491o	ou	v4	sure		1	1			nderhetc[ou]uertuand
+31	L02	120o	naar	v4	probable		0	0			
+32	L03	981+	van	v4	sure		1	1			tcouuert[uan]denminis
+33	L03	907+	de	v4	sure		1	1			uuertuan[de]nministe
+34	L03	184o	minister	v4	sure		1	1			rtuanden[minister]bangeman
+35	L03	75:	ba	v4	probable		1	1			minister[ba]ngemanhu
+36	L03	255:	sc	v4	probable		0	0			
+37	L03	633:	ge	v4	sure		1	1			isterban[ge]manhuige
+38	L03	941+	man	v4	sure		1	1			terbange[man]huigenso
+39	L03	632+	hu	v4	sure		1	1			bangeman[hu]igensoue
+40	L03	757+	m	v4	sure		0	1			
+41	L03	203+	nopens	v4	probable		0	0			
+42	L03	417o	over	v4	sure		1	1			nhuigens[ouer]cassella
+43	L03	490:									
+44	L03	861:									
+45	L03	628:									
+46	L03	218o	laaten	v4	sure		1	1			ercassel[laaten]afgaanme
+47	L04	379+	af	v4	sure		1	1			ellaaten[af]gaanmenm
+48	L04	480+	gaan	both	sure	S	1	1			laatenaf[gaan]menmerkt
+49	L04	601+	en	v4	sure		1	1			nafgaanm[en]merktkla
+50	L04	406+	do	v4	probable		0	0			
+51	L04	185+									
+52	L04	540o									
+53	L04	105o	merk	v4	sure		1	1			fgaanmen[merk]tklaarda
+54	L04	442o	t	v4	sure		1	1			nmenmerk[t]klaardat
+55	L04	903+	k	v4	sure		1	1			menmerkt[k]laardatd
+56	L04	989+									
+57	L04	63:	ar	v4	sure		1	1			merktkla[ar]datdeure
+58	L04	530:	dat de	v4	sure	X	1	1			rktklaar[datde]uredelie
+59	L04	116#									
+60	L04	807v	e	v4	sure		1	1			rdatdeur[e]delieuen
+61	L04	207+	gevoel	v4	sure		1	1			lieuende[geuoel]ensbetui
+62	L05	920+	en	v4	sure		1	1			degeuoel[en]sbetuigi
+63	L05	284o	s	v4	probable		1	1			geuoelen[s]betuigin
+64	L05	730v	be	v4	sure		1	1			euoelens[be]tuiginge
+65	L05	748v									
+66	L05	952v	ig	v4	sure		1	1			lensbetu[ig]ingenenb
+67	L05	580v	g	v4	sure		0	1			
+68	L05	800+	ing	both	sure	X-	1	0			nsbetuig[ing]enenbewi
+69	L05	831+	en	both	sure	X-	1	0			etuiging[en]enbewize
+70	L05	825+	en	v4	sure		1	1			uigingen[en]bewizenu
+71	L05	730v	be	v4	sure		1	1			gingenen[be]wizenuan
+72	L05	850v	wijz	v4	sure		1	1			ngenenbe[wiz]enuanden
+73	L05	884v	en	v4	sure		1	1			nenbewiz[en]uandenke
+74	L05	425v	van	v4	sure		1	1			nbewizen[uan]denkeize
+75	L05	872v	keizer	v4	sure		1	1			enuanden[keizer]napoleon
+76	L05	953v	na	v4	sure		1	1			enkeizer[na]poleonni
+77	L06	679o	po	v4	probable		1	1			keizerna[po]leonniet
+78	L06	972o									
+79	L06	745o									
+80	L06	369o	niet	both	sure	S	1	1			napoleon[niet]tegensta
+81	L06	181v	tegen	v4	sure		1	1			leonniet[tegen]staanded
+82	L06	162v	staan	v4	sure		1	1			iettegen[staan]dedekrig
+83	L06	907+	de	v4	sure		1	1			genstaan[de]dekrigst
+84	L06	977+	de	v4	probable		1	1			nstaande[de]krigstoe
+85	L06	748+	ry	v4	probable		1	1			aandedek[ri]gstoerus
+86	L06	602+	s	v4	sure		1	1			dedekrig[s]toerusti
+87	L06	508v	toe	both	sure	X	1	1			edekrigs[toe]rustinge
+88	L06	285v	rust	v4	sure		1	1			krigstoe[rust]ingenuan
+89	L06	800+	ing	both	sure	X-	1	1			stoerust[ing]enuanweg
+90	L06	831+	en	both	sure	X-	1	1			erusting[en]uanweged
+91	L06	425v	van	v4	sure		1	1			ustingen[uan]wegedith
+92	L07	139#	weg	v4	probable		1	1			ingenuan[weg]edithofh
+93	L07	801v									
+94	L07	240#	dit	v4	sure	X	1	1			nuanwege[dit]hofhiern
+95	L07	696+	hier	v4	sure		1	1			gedithof[hier]nietuerw
+96	L07	445o	niet	both	sure	X	1	1			thofhier[niet]uerwagtw
+97	L07	760v	ver	v4	sure		1	1			hierniet[uer]wagtware
+98	L07	134#									
+99	L07	835v	waren	v4	sure		1	1			tuerwagt[waren]maardatm
+100	L07	88o	maar	v4	sure		1	1			agtwaren[maar]datmenge
+101	L07	758:	dat men	v4	sure		1	1			arenmaar[datmen]gedagten
+102	L07	338+	ge	v4	probable		1	1			ardatmen[ge]dagtenge
+103	L07	348:	agt	v4	sure		1	1			atmenged[agt]engehoop
+104	L07	21:	en	v4	sure		1	1			engedagt[en]gehoopth
+105	L07	375+	ge	v4	sure		1	1			gedagten[ge]hoopthad
+106	L07	853+									
+107	L08	683+	t	v4	sure		1	1			engehoop[t]haddirec
+108	L08	370+	had	v4	sure		1	1			ngehoopt[had]directdo
+109	L08	793:	direct	v4	probable		1	1			hoopthad[direct]doordien
+110	L08	100+	door	ours	probable	X	1	1	door het	0	addirect[door]dienmona
+111	L08	789:	dien	v4	sure		1	1			rectdoor[dien]monarcha
+112	L08	40o	mond	v4	sure		0	0			
+113	L08	63:	ar	v4	sure		1	1			rdienmon[ar]chaangeu
+114	L08	170:									
+115	L08	178:									
+116	L08	182:									
+117	L08	280+	geval	v4	sure		1	1			narchaan[geual]lentezul
+118	L08	920+	en	v4	sure		1	1			angeuall[en]tezullen
+119	L08	511o	te	v4	sure		1	1			geuallen[te]zullenwo
+120	L08	443o	z	v4	sure		1	1			uallente[z]ullenwor
+121	L08	215o	u	v4	sure		1	1			allentez[u]llenword
+122	L08	132o	l	v4	sure		1	1			llentezu[l]lenworde
+123	L09	584o	n	v4	sure		1	1			ntezulle[n]wordenen
+124	L09	923v	worden	both	sure	X	1	0			tezullen[worden]enalzoom
+125	L09	102#	en	v4	sure		1	1			enworden[en]alzoomur
+126	L09	447+	al	v4	sure		1	1			wordenen[al]zoomurie
+127	L09	754+	zo	both	sure	X	1	1			rdenenal[zo]omuriend
+128	L09	230+	om	v4	sure		1	1			enenalzo[om]urienden
+129	L09	967v									
+130	L09	108#	en	both	sure	X	1	0			lzoomuri[en]denengea
+131	L09	102#	en	v4	sure		1	1			omuriend[en]engealli
+132	L09	52:									
+133	L09	255:	sc	v4	probable		0	0			
+134	L09	250:									
+135	L09	331:	te	v4	sure	S	1	1			lieerden[te]winnenen
+136	L09	70#	win	v4	sure		1	1			eerdente[win]nenented
+137	L09	959v									
+138	L10	884v	en	v4	sure		1	1			entewinn[en]entedoen
+139	L10	36#	te	v4	sure		1	1			winnenen[te]doengelo
+140	L10	97+	doen	v4	probable		1	1			nnenente[doen]gelouend
+141	L10	419+	gelooven	v4	sure		0	0			
+142	L10	758:	dat men	v4	sure		1	1			ngelouen[datmen]nietuand
+143	L10	445o	niet	both	sure	X	1	1			endatmen[niet]uandezek
+144	L10	754v									
+145	L10	587+									
+146	L10	159+	den	v4	sure		1	1			dezekant[den]oorlogwe
+147	L10	484o	oorlog	v4	sure		1	1			ekantden[oorlog]weerheef
+148	L10	838v	junij	v4	probable		0	0			
+149	L10	802v	heeft	v4	sure		1	1			rlogweer[heeft]begonnen
+150	L10	280o	be	v4	sure		1	1			eerheeft[be]gonnende
+151	L10	61o	g	v4	probable		1	1			rheeftbe[g]onnendez
+152	L10	544o	on	v4	probable		1	1			heeftbeg[on]nendezeo
+153	L11	441o	perne	v4	sure		0	0			
+154	L11	365o	n	v4	sure		1	1			eftbegon[n]endezeon
+155	L11	547:	deze	v4	sure		1	1			begonnen[deze]ongemeen
+156	L11	236+									
+157	L11	273+									
+158	L11	365+	groot	v4	sure		1	1			ongemeen[groot]emoderat
+159	L11	524+	e	v4	sure		1	1			eengroot[e]moderati
+160	L11	187o									
+161	L11	746o	vanden	v4	probable		1	1			oderatie[uanden]fransche
+162	L11	451#									
+163	L11	178#	en	v4	sure		1	1			nfransch[en]keizerem
+164	L11	813+	keizer	v4	sure		1	1			ranschen[keizer]embarras
+165	L11	125+									
+166	L11	370v									
+167	L11	661o	er	v4	sure		1	1			barrasse[er]tdushier
+168	L12	196v	t	v4	sure		1	1			rrasseer[t]dushierz
+169	L12	107+	dus	v4	sure		1	1			rasseert[dus]hierzeer
+170	L12	696+	hier	v4	sure		1	1			seertdus[hier]zeerwant
+171	L12	154#	zeer	both	sure	X	1	1			tdushier[zeer]wantdaar
+172	L12	60#									
+173	L12	752:	daar	v4	sure		1	1			zeerwant[daar]wordtste
+174	L12	997v									
+175	L12	166v	sterk	v4	sure		1	1			aarwordt[sterk]geureesd
+176	L12	889o	ge	v4	sure		1	1			rdtsterk[ge]ureesdda
+177	L12	42#	vreese	v4	probable		0	0			
+178	L12	881v	d	v4	sure		1	1			kgeurees[d]datbegaa
+179	L12	26#	dat	both	sure	X	1	1			geureesd[dat]begaatoo
+180	L12	730v	be	v4	sure		1	1			reesddat[be]gaatoost
+181	L12	405+									
+182	L12	218:	tia	v4	probable		0	0			
+183	L12	515#	oostenrijk	both	sure	X-	1	1			atbegaat[oostenrik]deeerste
+184	L13	251#	de	v4	sure		1	1			ostenrik[de]eersteui
+185	L13	118+	eerst	v4	sure		1	1			tenrikde[eerst]euiandel
+186	L13	852:	e	v4	sure		1	1			kdeeerst[e]uiandeli
+187	L13	552v	vijandelijk	v4	sure		1	1			deeerste[uiandelik]hedenrus
+188	L13	537+									
+189	L13	447#									
+190	L13	161#	zich	both	sure	X	0	0			
+191	L13	204:	alsdan	v4	sure		1	1			slandzig[alsdan]gewisuoo
+192	L13	650v	ge	v4	sure		1	1			igalsdan[ge]wisuoorf
+193	L13	845v									
+194	L13	640v	voor	both	sure	X	1	1			dangewis[uoor]frankrik
+195	L13	374#	frankrijk	v4	sure		1	1			ewisuoor[frankrik]zaluerkl
+196	L13	3#	zal	ours		S	1	1			frankrik[zal]uerklare
+197	L13	540v	verklaar	v4	sure		0	0			
+198	L13	108#	en	both	sure	X	1	0			luerklar[en]enhetgee
+199	L13	102#	en	v4	sure		1	1			erklaren[en]hetgeeno
+200	L14	770+	het	v4	probable		1	1			klarenen[het]geenooki
+201	L14	413+	geen	v4	sure		1	1			renenhet[geen]ookinder
+202	L14	558o	ook	both	sure	X	1	1			nhetgeen[ook]inderdaa
+203	L14	798+									
+204	L14	759+	te	both	sure	X	1	1			nderdaad[te]uoorzien
+205	L14	797v	voorzien	v4	sure		1	1			erdaadte[uoorzien]isnadema
+206	L14	423v	is	v4	sure		1	1			uoorzien[is]nademaal
+207	L14	121o	naade	v4	probable	S	0	0			
+208	L14	87o									
+209	L14	321o	ongeacht	v4	sure		1	1			nademaal[ongeacht]hierzeer
+210	L14	696+	hier	v4	sure		1	1			ongeacht[hier]zeeropde
+211	L14	929v	zeer	v4	sure		1	1			achthier[zeer]opdeurie
+212	L14	636o	op	v4	sure		1	1			hierzeer[op]deuriend
+213	L14	43#									
+214	L15	807v	e	v4	sure		1	1			rzeeropd[e]uriendel
+215	L15	325o									
+216	L15	389v	st	v4	sure		1	1			eontuang[st]uandenam
+217	L15	746o	vanden	v4	probable		1	1			ntuangst[uanden]ambassad
+218	L15	57:	ambr	ours		X	0	0			
+219	L15	921o	de prins	v4	probable		0	0			
+220	L15	664o	van	v4	sure		1	1			eurprins[uan]schwartz
+221	L15	58v									
+222	L15	46v	yn	v4	probable		0	1			
+223	L15	895o									
+224	L15	979v	waa	v4	probable		0	0			
+225	L15	658v	neer	v4	probable		0	0			
+226	L15	158#	zen	v4	probable		1	1			nschwart[zen]bergtest
+227	L15	234:	be	v4	probable		1	1			hwartzen[be]rgtestpe
+228	L15	172:	gu	v4	probable		0	0			
+229	L16	331:	te	v4	sure	S	1	1			tzenberg[te]stpeters
+230	L16	367#	stpetersburg	v4	sure		1	1			enbergte[stpetersburg]gepraald
+231	L16	889o	ge	v4	sure		1	1			tersburg[ge]praaldwo
+232	L16	821o	p	v4	sure		1	1			rsburgge[p]raaldwor
+233	L16	208o	de	v4	probable		0	1			
+234	L16	204o									
+235	L16	507o	d	v4	sure		1	1			ggepraal[d]wordtmen
+236	L16	148#									
+237	L16	178o	men	v4	sure		1	1			aldwordt[men]positief
+238	L16	757o									
+239	L16	584+	t	v4	sure		1	1			tmenposi[t]iefweetd
+240	L16	781+									
+241	L16	234+									
+242	L16	988v	weet	both	sure	S	1	1			positief[weet]datdeint
+243	L16	530:	dat de	v4	sure	X	1	1			tiefweet[datde]intimite
+244	L17	804+									
+245	L17	720+	im	v4	sure		1	1			datdeint[im]iteittus
+246	L17	734+									
+247	L17	597v	tusschen	v4	sure		1	1			timiteit[tusschen]dietweeh
+248	L17	573v	die	both	sure	X	1	1			tusschen[die]tweehoue
+249	L17	749v	twee	v4	sure		1	1			schendie[twee]houenste
+250	L17	847+	ho	v4	sure		1	1			ndietwee[ho]uensteed
+251	L17	311+	ven	v4	probable		1	1			ietweeho[uen]steedsde
+252	L17	391v									
+253	L17	32#	de	v4	sure		1	1			ensteeds[de]zelfdeis
+254	L17	857v	zelfde	v4	sure		1	1			steedsde[zelfde]ismenuer
+255	L17	423v	is	v4	sure		1	1			dezelfde[is]menuerne
+256	L17	803v	men	both	sure	X	1	1			zelfdeis[men]uerneemt
+257	L17	618v									
+258	L17	954v	d	v4	sure		0	0			
+259	L18	654v	alsden	v4	probable		0	0			
+260	L18	80#	zeker	both	sure	X	1	0			neemtals[zeker]datdezek
+261	L18	26#	dat	both	sure	X	1	0			alszeker[dat]dezekeiz
+262	L18	547:	deze	v4	sure		1	1			zekerdat[deze]keizerdo
+263	L18	813+	keizer	v4	sure		1	1			rdatdeze[keizer]doorzinr
+264	L18	803:	door zijn	v4	sure		1	1			zekeizer[doorzin]raadgeue
+265	L18	12v									
+266	L18	341+	geef	v4	probable		0	0			
+267	L18	154+	er	v4	sure		1	1			nraadgeu[er]suoordee
+268	L18	602+	s	v4	sure		1	1			aadgeuer[s]uoordeen
+269	L18	384+	voor	v4	sure		1	1			adgeuers[uoor]deengels
+270	L18	251#	de	v4	sure		1	1			uersuoor[de]engelsch
+271	L18	360#									
+272	L18	409#									
+273	L18	653o	partij	v4	sure		1	1			ngelsche[parti]totdiema
+274	L19	586v	tot	both	sure	X	1	1			cheparti[tot]diemaatr
+275	L19	573v	die	both	sure	X	1	1			partitot[die]maatrege
+276	L19	10o	maa	v4	sure		1	1			titotdie[maa]tregelen
+277	L19	218:	tia	v4	probable		0	0			
+278	L19	947o	regel	v4	sure		1	1			tdiemaat[regel]engebrag
+279	L19	351v	en	both	sure	X-	1	1			aatregel[en]gebragti
+280	L19	190+	geb	v4	probable		1	1			tregelen[geb]ragtisde
+281	L19	348:	agt	v4	sure		1	1			elengebr[agt]isdewelk
+282	L19	622:	dewelke	v4	sure		1	1			ebragtis[dewelke]hierthan
+283	L19	696+	hier	v4	sure		1	1			sdewelke[hier]thanspla
+284	L19	178v									
+285	L19	50v	s	v4	probable		1	1			hierthan[s]plaatshe
+286	L19	980o	plaats	both	sure	S	1	1			ierthans[plaats]hebbende
+287	L19	686+	hebben	v4	sure		1	1			nsplaats[hebben]dezerdag
+288	L19	623:	dezer	v4	sure		1	1			tshebben[dezer]dagengez
+289	L20	680:									
+290	L20	650v	ge	v4	sure		1	1			ndezerda[ge]ngezegdz
+291	L20	6#	zegt	v4	sure		0	0			
+292	L20	941v	zoude	both	sure	X	1	1			engezegd[zoude]hebbenik
+293	L20	762+	hebben	v4	sure		1	1			egdzoude[hebben]ikbennur
+294	L20	233:									
+295	L20	529o	nu	ours		X	1	1			benikben[nu]reedsteu
+296	L20	21v	reeds	ours		X	1	1			nikbennu[reeds]teuergek
+297	L20	202v	te	v4	sure		1	1			nnureeds[te]uergekom
+298	L20	760v	ver	v4	sure		1	1			ureedste[uer]gekomeno
+299	L20	375+	ge	v4	sure		1	1			edsteuer[ge]komenomw
+300	L20	818+	komen	v4	probable		1	1			steuerge[komen]omweerte
+301	L20	230+	om	v4	sure		1	1			rgekomen[om]weerteru
+302	L20	838v	junij	v4	probable		0	0			
+303	L20	272v	te	v4	sure		1	1			enomweer[te]rugtekun
+304	L21	57v	rug	v4	probable		1	1			omweerte[rug]tekunnen
+305	L21	202v	te	v4	sure		1	1			eerterug[te]kunnenga
+306	L21	745+	kunnen	v4	sure		1	1			rterugte[kunnen]gaanookw
+307	L21	480+	gaan	both	sure	S	1	1			tekunnen[gaan]ookwilme
+308	L21	558o	ook	both	sure	X	1	1			nnengaan[ook]wilmenda
+309	L21	844v	wil	both	sure	S	1	1			ngaanook[wil]mendatdi
+310	L21	803v	men	both	sure	X	1	1			anookwil[men]datdieuo
+311	L21	956v	dat	v4	sure		1	1			okwilmen[dat]dieuorst
+312	L21	573v	die	both	sure	X	1	1			ilmendat[die]uorstlaa
+313	L21	646v	vorst	v4	sure		1	1			endatdie[uorst]laatstel
+314	L21	217o									
+315	L21	286o	bij	v4	sure		1	1			atstelik[bi]gelegenh
+316	L21	197+	gelegenheid	v4	sure		1	1			stelikbi[gelegenheid]uandedoo
+317	L21	231+	van de	v4	sure		1	1			egenheid[uande]dooduanz
+318	L21	749+	hand	v4	probable	S	0	0			
+319	L22	833+									
+320	L22	156+	io	v4	probable		1	1			oduanzin[io]ngstezoo
+321	L22	679+	d	v4	sure		0	1			
+322	L22	755v	den	v4	probable		0	0			
+323	L22	807+									
+324	L22	524+	e	v4	sure		1	1			iniongst[e]zoontiez
+325	L22	87#	zo	v4	sure		1	1			niongste[zo]ontiezig
+326	L22	430v									
+327	L22	265v	an	v4	probable		0	1			
+328	L22	161#	zich	both	sure	X	0	0			
+329	L22	863:	dier	v4	sure		1	1			tiezigin[dier]uoegenzo
+330	L22	711v	voegen	v4	sure		1	1			igindier[uoegen]zoudeuit
+331	L22	941v	zoude	both	sure	X	1	1			eruoegen[zoude]uitgelat
+332	L22	121#	uit	v4	sure		1	1			genzoude[uit]gelatenh
+333	L22	650v	ge	v4	sure		1	1			zoudeuit[ge]latenheb
+334	L23	218o	laaten	v4	sure		0	0			
+335	L23	686+	hebben	v4	sure		1	1			tgelaten[hebben]alsofhet
+336	L23	53:	als	v4	sure		1	1			enhebben[als]ofhetuoo
+337	L23	477:	of	v4	sure		1	1			ebbenals[of]hetuoorh
+338	L23	859:	het	both	sure	S	1	1			benalsof[het]uoorhemg
+339	L23	716v	voor	both	sure	X	1	1			alsofhet[uoor]hemgeluk
+340	L23	808v	hem	v4	sure		1	1			fhetuoor[hem]gelukkig
+341	L23	131o	ge	v4	sure		1	1			tuoorhem[ge]lukkiger
+342	L23	930+	v	v4	probable		1	1			orhemgel[u]kkigerzo
+343	L23	903+	k	v4	sure		1	1			rhemgelu[k]kigerzou
+344	L23	744o	k	v4	probable		1	1			hemgeluk[k]igerzoud
+345	L23	276v									
+346	L23	351+	er	v4	sure		1	1			gelukkig[er]zoudewez
+347	L23	941v	zoude	both	sure	X	1	1			lukkiger[zoude]wezenind
+348	L23	68#	en	v4	probable		1	1			zoudewez[en]indeplaa
+349	L24	647+	inde	v4	sure		1	1			udewezen[inde]plaatsua
+350	L24	980o	plaats	both	sure	S	1	1			ezeninde[plaats]uandatki
+351	L24	664o	van	v4	sure		1	1			deplaats[uan]datkindg
+352	L24	268v	t	v4	probable		1	1			atsuanda[t]kindgest
+353	L24	744o	k	v4	probable		1	1			tsuandat[k]indgesto
+354	L24	668o	in	v4	sure		1	1			suandatk[in]dgestoru
+355	L24	116v	d	v4	probable		1	1			andatkin[d]gestorue
+356	L24	889o	ge	v4	sure		1	1			ndatkind[ge]storuent
+357	L24	242v									
+358	L24	202v	te	v4	sure		1	1			estoruen[te]zinalzou
+359	L24	349v	zijn	v4	sure		1	1			toruente[zin]alzoudem
+360	L24	893o	alwaar	v4	probable		0	0			
+361	L24	941v	zoude	both	sure	X	1	1			ntezinal[zoude]menhiert
+362	L24	803v	men	both	sure	X	1	1			nalzoude[men]hierthan
+363	L25	621v	verslag	v4	sure		0	0			
+364	L25	178v									
+365	L25	50v	s	v4	probable		1	1			hierthan[s]misschie
+366	L25	111o	misschien	v4	probable		1	1			ierthans[misschien]weerlieu
+367	L25	838v	junij	v4	probable		0	0			
+368	L25	924+	liever	v4	sure		1	1			hienweer[lieuer]denwegde
+369	L25	983+	den	v4	sure		1	1			erlieuer[den]wegderur
+370	L25	139#	weg	v4	probable		1	1			ieuerden[weg]derurede
+371	L25	497v	der	v4	sure		1	1			erdenweg[der]uredenso
+372	L25	890v	vreede	v4	sure		0	0			
+373	L25	878v	n	v4	sure		1	1			derurede[n]sonderha
+374	L25	804v	s	v4	sure		1	1			erureden[s]onderhan
+375	L25	470o	onder	v4	sure		1	1			ruredens[onder]handelin
+376	L25	371+									
+377	L25	800+	ing	both	sure	X-	1	1			erhandel[ing]enwillen
+378	L26	831+	en	both	sure	X-	1	1			andeling[en]willenin
+379	L26	994v	willen	v4	sure		1	1			delingen[willen]inslaanz
+380	L26	109#	in	both	sure	X	1	1			enwillen[in]slaanzop
+381	L26	290o	s	v4	sure		1	1			willenin[s]laanzopr
+382	L26	66o	la	v4	sure		1	1			illenins[la]anzopret
+383	L26	285:	ran	v4	sure		0	0			
+384	L26	273v	zou	v4	sure		0	0			
+385	L26	843o	epreten	v4	sure		0	0			
+386	L26	152o	lie	v4	probable		1	1			tenderen[lie]dentewet
+387	L26	983+	den	v4	sure		1	1			derenlie[den]tewetend
+388	L26	517o	te	v4	sure		1	1			enlieden[te]wetendat
+389	L26	64#	weeten	v4	sure		0	0			
+390	L26	830+	dat	v4	sure		1	1			nteweten[dat]hetuitho
+391	L26	606+	het	v4	sure		1	1			wetendat[het]uithoofd
+392	L26	458+	suit	v4	sure		0	0			
+393	L27	700+									
+394	L27	524+	e	v4	sure		1	1			uithoofd[e]uangebre
+395	L27	163+	van	both	sure	X	1	1			ithoofde[uan]gebrekaa
+396	L27	190+	geb	v4	probable		1	1			oofdeuan[geb]rekaanma
+397	L27	524+	e	v4	sure		1	1			euangebr[e]kaanmaga
+398	L27	229+	k	v4	sure		1	1			uangebre[k]aanmagaz
+399	L27	373+	aan	v4	sure		1	1			angebrek[aan]magazine
+400	L27	165o									
+401	L27	590o	en	v4	sure		1	1			nmagazin[en]enuooral
+402	L27	584o	n	v4	sure		1	1			gazinene[n]uooralaa
+403	L27	489v	vooral	v4	sure		1	1			azinenen[uooral]aanhooin
+404	L27	648v	aan	v4	sure		1	1			enuooral[aan]hooinboh
+405	L27	847+	ho	v4	sure		1	1			ooralaan[ho]oinbohem
+406	L27	156+	io	v4	probable		0	0			
+407	L27	609+									
+408	L28	155+	in	v4	sure		1	1			alaanhoo[in]bohemeno
+409	L28	434#									
+410	L28	544o	on	v4	probable		1	1			nbohemen[on]mogeliki
+411	L28	961+	moge	v4	sure		1	1			ohemenon[moge]likisdat
+412	L28	161o	lijk	v4	sure		1	1			enonmoge[lik]isdatder
+413	L28	591o	is	both	sure	X	1	1			nmogelik[is]datderee
+414	L28	530:	dat de	v4	sure	X	1	1			ogelikis[datde]reedsald
+415	L28	21v	reeds	ours		X	1	1			kisdatde[reeds]aldaarbi
+416	L28	350:	al	v4	sure		1	1			tdereeds[al]daarbiee
+417	L28	752:	daar	v4	sure		1	1			ereedsal[daar]bieenzin
+418	L28	783:	bij	v4	sure		1	1			dsaldaar[bi]eenzinde
+419	L28	933:	eene	v4	probable		0	0			
+420	L28	355v									
+421	L28	365+	groot	v4	sure		1	1			eenzinde[groot]earmeeer
+422	L28	524+	e	v4	sure		1	1			ndegroot[e]armeeerz
+423	L28	365:									
+424	L29	27:	er	v4	sure		1	1			otearmee[er]zignogla
+425	L29	161#	zich	both	sure	X	0	0			
+426	L29	448o	nog	both	sure	X	1	1			meeerzig[nog]langerda
+427	L29	916+	lang	v4	sure		1	1			erzignog[lang]erdanuie
+428	L29	902+	er	both	sure	S	1	1			gnoglang[er]danuierw
+429	L29	850#									
+430	L29	627v	vier	ours	probable	X	1	1	e	1	angerdan[uier]wekenoph
+431	L29	837v	we	v4	sure	X	1	1			rdanuier[we]kenophou
+432	L29	740+	ken	v4	sure		1	1			anuierwe[ken]ophoudtz
+433	L29	304+	op	v4	sure		1	1			ierweken[op]houdtzod
+434	L29	631+	tahoudt	v4	probable		0	0			
+435	L29	937v									
+436	L29	107#	de	v4	sure		1	1			udtzodat[de]grooteza
+437	L29	365+	groot	v4	sure		1	1			tzodatde[groot]ezaakzig
+438	L29	524+	e	v4	sure		1	1			tdegroot[e]zaakzigo
+439	L30	77#	zaak	v4	sure		1	1			degroote[zaak]zigontwi
+440	L30	161#	zich	both	sure	X	0	0			
+441	L30	480o									
+442	L30	164:									
+443	L30	672+									
+444	L30	684+	zal	v4	sure		1	1			nnenkort[zal]moetende
+445	L30	188o	moet	both	sure	X	1	1			nkortzal[moet]endecide
+446	L30	584o	n	v4	sure		1	0			zalmoete[n]decidere
+447	L30	609:									
+448	L30	53+									
+449	L30	931:	z	v4	sure		0	0			
+450	L30	781:									
+451	L30	367o									
+452	L30	208o	de	v4	probable		1	0			almoeten[de]cideren
+453	L30	351v	en	both	sure	X-	1	1			ndecider[en]
