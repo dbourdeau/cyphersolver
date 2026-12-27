@@ -576171,7 +576171,7 @@
    "folio_note": "Two notices, 89 digits. 24 July: 811634951 : 0181633 821452390384 : 531847019-8090 : 16381370964734?4 035454197480370. 30 July: Je 824811 ai écr. t. les j. et 64805273811. One digit near the end of the first notice is damaged.",
    "solvability": 3,
    "difficulty": 3,
-   "status": "Didier Müller's index lists both without a reading. The later DIA notices, 14 August 1879 to 30 September 1880, are read there with a different table of digits, commas and letters.",
+   "status": "Didier Müller's index lists both without a reading. The later DIA notices, 14 August 1879 to 30 September 1880, are read there with a different table of digits, commas and letters. Attempted 27 Dec 2026 (Brice Dudout with Claude agents, issue #4400), no reading: a fixed two-digit code does not fit the runs (5 of 8 have an odd number of digits), and a search with several letters to one digit gave nothing; controls of the same length were not recovered either (best 69% of letters), so that search excludes nothing.",
    "why": "The same writer changed to a cipher that is read two weeks later, and the 30 July notice sets the digits in a clear French sentence.",
    "score_note": "Clear words around two of the groups and the later solved notices from the same writer give a way in.",
    "verify": "Read the damaged digit in the 24 July notice from the Gallica page.",
@@ -576207,7 +576207,7 @@
      "edition": "Müller's index lists both without a reading. It reads 15 later DIA notices.",
      "literature": "Reinhard's list of readings, as held here, gives none for these notices. The 2024 paper by Dunin, Müller and Schmeh could not be downloaded, so it was not checked."
     },
-    "key_check": "Müller's table for the DIA notices from 14 August 1879 was tried: 824811 gives otcoee, which is not French. One letter per digit, forwards and backwards, gives no reading. Two-digit and mixed-length codes were not tested.",
+    "key_check": "Müller's table for the DIA notices from 14 August 1879 was tried: 824811 gives otcoee, which is not French. One letter per digit, forwards and backwards, gives no reading. 27 Dec 2026 (issue #4400): a fixed two-digit code would need a misprint in the 11-digit run after \"et\". The August table without its commas (several letters to one digit) was searched by annealing: -234.3 for the notices, -208.9 to -231.3 for 20 true controls, -231.4 to -251.0 for 20 shuffles. Codes that mix one and two digits were not tested.",
     "duplicates": "No entry for these two notices in the catalogue or the leads. The DIA notices from August 1879 are read and use another table, so they are not grouped here."
    },
    "region": "France",
