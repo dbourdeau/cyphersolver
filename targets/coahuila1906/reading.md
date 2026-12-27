@@ -10,6 +10,9 @@ often translated **pieces of code words** that he recognised as Spanish words (`
 `<They hide>` = *Ocult-* in Ocult-an). The Spanish *le* stays in clear (Bent-le-y, firmar-le). A word is counted below when
 at least one of its letters is in code; the translator's English is not counted.
 
+**Re-check of 27 Dec 2026** (`recheck/`): four words of T99 (your, needed, proceeding, you) go from probable to sure and one
+word of T35 (*a* before Román) from sure to probable. Counts and marks below are the new ones.
+
 Conventions (Daniel's): plain = **certain** (every coded letter by the frozen K1 and its pairing rule, word reads as it
 stands); {x} = **probable** (needs a value read after the freeze - y 11/91, h 15/81, q 93 -, a letter taken from the other
 copy, a letter missing or doubled by the copyist, or a word completed by the translator's English pieces); [x] = **restored**
@@ -20,36 +23,37 @@ translator's English or the Spanish clear, given for the sense.
 
 | telegram | certain | probable | restored | unresolved | words |
 |---|---|---|---|---|---|
-| T35 (25 Jun, Guajardo) | 9 | 10 | 0 | 1 | 20 |
+| T35 (25 Jun, Guajardo) | 8 | 11 | 0 | 1 | 20 |
 | T36 (25 Jun, Cárdenas) | 11 | 0 | 0 | 0 | 11 |
 | T53 (30 Jun, Guajardo) | 4 | 4 | 0 | 0 | 8 |
 | T67 = T82 (2 and 11 Jul, Guajardo; counted once) | 6 | 15 | 0 | 1 | 22 |
-| T99 (17 Jul, Conine, English) | 3 | 5 | 1 | 0 | 9 |
+| T99 (17 Jul, Conine, English) | 7 | 1 | 1 | 0 | 9 |
 | T104 (19 Jul, Guajardo) | 9 | 0 | 0 | 0 | 9 |
 | T124 (27 Jul, Guajardo) | 1 | 0 | 2 | 0 | 3 |
-| **total, Guajardo/Cárdenas system** | **43** | **34** | **3** | **2** | **82** |
+| **total, Guajardo/Cárdenas system** | **46** | **31** | **3** | **2** | **82** |
 | T54 (30 Jun, Judge Valdés Llano) | - | - | - | 14 groups | another key, not read |
 
-Read by sense without the restored words: 77/82 = **93.9%** of the coded words of the Guajardo/Cárdenas system; T54 (14
-groups in another system, word count unknown) is unread. By code groups, as counted in round C01: 411 groups (T82 left out
-as a second copy), 395 read = **96.1%**; without T54, 395/397 = **99.5%**. Unread groups: T54 (14), 86, 28. The word
-figure is under the 95% bar: **read in part**.
+**Read: 46/82 = 56.1%**, sure words only (README, 19 Nov 2026: a probable word is a hole). With the probable words, 77/82 =
+93.9% has a reading by sense; that was the figure given here until 27 Dec 2026. T54 (14 groups in another system, word count
+unknown) is unread. By code groups, as counted in round C01: 411 groups (T82 left out
+as a second copy), 395 given a reading, probables included = 96.1%; without T54, 395/397 = 99.5%. Unread groups: T54 (14),
+86, 28. The word figure is under the 95% bar: **read in part**.
 
 2 Dec 2026 (issue #1146, decision by Daniel Bourdeau): the T35 run "aomang" (to) "any" is read *a Román Galán y* (Ludlow),
 as proposed by Willy Nilsson with OpenAI Codex and in the form suggested in the review (33 kept as *a*, the *r* of Román
-supplied); the counts above include it. Before: 42 certain, 31 probable, 3 restored, 4 unresolved of 80 words (73/80 =
+supplied); the counts above include it. Before that: 42 certain, 31 probable, 3 restored, 4 unresolved of 80 words (73/80 =
 91.3%); 386/411 groups (93.9%), 386/397 without T54 (97.2%).
 
 ## T35 - Múzquiz, 25 Jun 1906, Guajardo (Jefe Político) → Governor Cárdenas
 
 > {Bentley} {y} ‹a86› (is) {todos} (accused criminally for) un indio (of having obligated him by night and pounding him
 > between three to) firmarle {documento} (unknown. Accusation supported by) {comisionado} americano. (Bought suit) {Bentley}
-> (work) a {Román} {Galán} {y} (Ludlow for removing all the) {campamento} indio (to withdraw from all investigation.) Si
+> (work) {a} {Román} {Galán} {y} (Ludlow for removing all the) {campamento} indio (to withdraw from all investigation.) Si
 > (Commissioners) americanos (negotiate permanence) indios (to round out investigation, I ask you to advise me if I shall
 > assist them.)
 
-- certain (9): un, indio, firmarle (*le* in clear), americano, a (33, the Spanish personal preposition before Román), indio, si, americanos, indios
-- probable (10): Bentley ×2 (bent-le-11: y = 11 read after the freeze), y (11), todos (code "todo", the plural by sense),
+- certain (8): un, indio, firmarle (*le* in clear), americano, indio, si, americanos, indios
+- probable (11): a (33, the Spanish personal preposition; its limits depend on Román, itself probable), Bentley ×2 (bent-le-11: y = 11 read after the freeze), y (the first line has one group 11, already used by Bentley, so this *y* has no group of its own), todos (code "todo", the plural by sense),
   documento (copy "do-o-cu-m" + `<in>` + "to": doubled o, *en* from the translator; the 70 may be an erasure on the frame (ajbeling's AI check, issue #1921), in which case the run is "do-cu-m" and no doubled o is needed), comisionado ("comi" + `<if>` + "onado"),
   campamento ("campam" + `<in>` + "to"), Román ("oman" 30 84 73 98, the *r* missing in both copies and supplied; 84 m is grade C),
   Galán ("g" 72 + `<to>` + "an" 33 18: *al* rendered "to" by the translator), y (11, read after the freeze)
@@ -100,11 +104,12 @@ too few to rebuild it.
 
 ## T99 - Múzquiz (to Monterrey), 17 Jul 1906, R. C. Conine → Guajardo (English plaintext)
 
-> {Your} council (and) [advice] {needed} before {proceeding} {farther}. (When will) {you} come?
+> Your council (and) [advice] needed before proceeding {farther}. (When will) you come?
 
-- certain (3): council, before, come
-- probable (5): your (11 = y), needed (n + clear "ee" + "ded"), proceeding (clear "pro" + c + clear "ee" + "ding"), farther
-  (clear "far" + t-h-er, h = 15), you (11)
+- certain (7): council, before, come; needed (98 ee 10 40 10) and proceeding (pro 34 ee 10 43 98 32), frozen key plus clear
+  letters that stand in the telegram as sent, since it was written in English; your and you (11 = y, a value fixed by the other
+  words that contain it, `recheck/`)
+- probable (1): farther (clear "far" + t-h-er, h = 15, a value the other words do not fix firmly enough)
 - restored (1): advice (73 90 36 43 39 98 = "advil n": the last two groups contradict "ce"; 98 = n begins "needed")
 
 ## T104 - Múzquiz, 19 Jul 1906, Guajardo → Cárdenas (learning text)
