@@ -34,6 +34,7 @@ Two later pieces in simple vowel ciphers were read during the sweep (below); nei
   puts the next letter for each vowel:
   `qv::ts:.:rg:.:nt t:rr. v.rn.li / t:mp::re fl::res trbdfrf tpt(?) / vpbks xpkstxs dkgnftxr / honprfs`
   = "Quot surgunt terra vernali tempore flores, tradere tot vobis Christus dignetur honores". No hit in `known.py`; DECODE has no such record under "Reims".
+  Written up on 27 Dec 2026 (`targets/reims1269/`): the same couplet stands in ordinary Latin in lines 3 and 4 of the same column; *vernali* has one dot where e needs two, and only one dot is seen in *tempore*.
 - **Semur-en-Auxois 1, f. 78r, 15th c.** Owner's motto above "Cussigny", two shields and a date line of 145(3?). The motto is `Q[.]pk q[.]k tbrdf`, next letter for vowel:
   "Quoi q(u)oi tarde" or "Quoi qu'il tarde"; the letters marked [.] are uncertain, `tbrdf` = "tarde" is not. One line, so no candidate. Not in `known.py` or DECODE;
   one web search found nothing.

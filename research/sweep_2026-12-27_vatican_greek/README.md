@@ -82,7 +82,8 @@ faster than the host asks. `leaves.py` now waits 10 s; keep it so (about 100 s a
 
 ## Left to do
 
-- Vat. gr. 1871: Canart 1970, and the pages not seen (at 10 s a page about 40 minutes).
+- Vat. gr. 1871: Canart 1970, and the pages not seen (at 10 s a page about 40 minutes). Decision of 27 Dec 2026: no target until Canart 1970, the printed description of this book, is opened; it is not on archive.org.
+  At 77% of the letters the text is also under the read bar. One stretch (head of f. 167r) was read again from the image and agrees.
 - Pal. gr. 312: Delatte (Catoptromancie 1932; Anecdota Atheniensia I) and CCAG V for a parallel to the recipe.
 - Shelf order from Ott. gr. 13 on, then Pal. gr., Barb. gr., Urb. gr., Vat. gr. Other early books by the OPAC dates: Barb. gr. 158, 182, 276, 285, 310, 318,
   320, 331, 336, 372, 430, 446, 461, 471, 547, 555, 87; Ott. gr. 174, 212, 250, 251, 297, 326, 339, 373, 63, 85, 86;

@@ -29,6 +29,8 @@ hand added *finit am(en)* and three words in secret letters. Words 2-3 were read
 known here only through the description in *Anglo-Saxon Manuscripts in Microfiche Facsimile* 24.1, no. 142). Word 1,
 *verum*, is proposed here. The coordinator checked the signs independently on the full-size page and agrees.
 
+Decision of 27 Dec 2026: no target and no write-up. Bischoff read two of the three words in print, and only *verum* is added here.
+
 | | Word 1 | Word 2 | Word 3 |
 |---|---|---|---|
 | As printed (Steinmeyer 1898) | yofþyom | eam feci | þiaflieep |
