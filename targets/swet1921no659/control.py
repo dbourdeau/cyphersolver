@@ -77,7 +77,6 @@ def find_repo_dir() -> Path:
     cands = [
         here.parent.parent,
         here.parent,
-        Path(r"C:\Users\drajo\.gemini\antigravity\scratch\cyphersolver_repo"),
     ]
     if len(sys.argv) > 1:
         arg = Path(sys.argv[1]).resolve()
