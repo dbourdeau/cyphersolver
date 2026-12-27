@@ -5,7 +5,7 @@ for j,c in enumerate(cv):
     r=c['images'][0]['resource'] if 'images' in c else c['items'][0]['items'][0]['body']; s=r['service']; s=s[0] if isinstance(s,list) else s
     u=(s.get('@id') or s.get('id')).rstrip('/')+'/full/'+(sys.argv[3] if len(sys.argv)>3 else '1500,')+'/0/default.jpg'; f=f'img3/{n}/{j:04d}.jpg'
     if os.path.exists(f): continue
-    q=subprocess.run(['curl','-s','-L','-m','60','-A','Mozilla/5.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True).stdout
+    q=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True).stdout
     if q in('403','429'): print('BLOCKED',u); os.remove(f); sys.exit()
     if q!='200': print('fail',q,u); os.path.exists(f) and os.remove(f)
     time.sleep(2)

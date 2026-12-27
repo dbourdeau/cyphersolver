@@ -3,7 +3,7 @@ Q=[q for q in json.load(open('q.json',encoding='utf8')) if q[0]<=11]
 def curl(u,o,mn=3000):
     if os.path.exists(o) and os.path.getsize(o)>mn: return True
     for t in range(4):
-        r=subprocess.run(['curl','-s','-m','60','-A','Mozilla/5.0','-w','%{http_code}','-o',o,u],capture_output=True,text=True).stdout
+        r=subprocess.run(['curl','-s','-m','60','-A','ClaudeBot/1.0','-w','%{http_code}','-o',o,u],capture_output=True,text=True).stdout
         if r=='200': time.sleep(4); return True
         if os.path.exists(o): os.remove(o)
         print(r,u,flush=True)

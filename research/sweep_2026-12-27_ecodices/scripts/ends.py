@@ -4,7 +4,7 @@ R=json.load(open(sys.argv[1],encoding='utf-8')); cols=sys.argv[2].split(','); W=
 def get(u,f,mn):
     if os.path.exists(f) and os.path.getsize(f)>mn: return True
     for a in range(2):
-        r=subprocess.run(['curl','-s','-L','-m','50','-A','Mozilla/5.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True); time.sleep(1.6)
+        r=subprocess.run(['curl','-s','-L','-m','50','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True); time.sleep(1.6)
         if r.stdout in('403','429'): sys.exit('BLOCKED '+r.stdout+' '+u)
         if os.path.exists(f) and os.path.getsize(f)>mn: return True
         time.sleep(4)

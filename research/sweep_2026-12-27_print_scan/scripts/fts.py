@@ -13,7 +13,7 @@ def page(term,p,rows):
     if not os.path.exists(f):
         u='https://archive.org/services/search/beta/page_production/?service_backend=fts&hits_per_page=%d&page=%d&user_query=%s'%(rows,p,urllib.parse.quote('"%s"'%term))
         for t in range(40):
-            r=subprocess.run(['curl','-s','-m','60','-A','Mozilla/5.0','-w','\n%{http_code}',u],capture_output=True).stdout.decode('utf8','replace'); b,c=r.rsplit('\n',1); time.sleep(3)
+            r=subprocess.run(['curl','-s','-m','60','-A','ClaudeBot/1.0','-w','\n%{http_code}',u],capture_output=True).stdout.decode('utf8','replace'); b,c=r.rsplit('\n',1); time.sleep(3)
             if c in('403','429'): sys.exit('BLOCKED '+c)
             try: ok=json.loads(b)['response']['header']['succeeded']
             except Exception: ok=False

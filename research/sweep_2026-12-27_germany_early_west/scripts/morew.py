@@ -25,7 +25,7 @@ def get(c,f,w):
     u=(s.get('@id') or s.get('id')).rstrip('/')+f'/full/{w},/0/default.jpg'
     while os.path.exists('pause_'+key): time.sleep(1)  # single crops take the lane while this file exists
     time.sleep(max(0,DELAY-(time.time()-last))); last=time.time()
-    q=subprocess.run(['curl','-s','-L','-m','60','-A','Mozilla/5.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True).stdout
+    q=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True).stdout
     if q in('403','429'): print('BLOCKED',u,flush=True); sys.exit()
     if q!='200': print('fail',q,u,flush=True)
 for w in whole:

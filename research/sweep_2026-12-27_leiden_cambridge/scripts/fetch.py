@@ -6,7 +6,7 @@ for line in open(sys.argv[1],encoding='utf8'):
     if os.path.exists(p) and os.path.getsize(p): continue
     os.makedirs(os.path.dirname(p) or '.',exist_ok=True)
     t0=time.time()
-    r=subprocess.run(['curl','-s','-L','-m','30','-A','Mozilla/5.0','-o',p,'-w','%{http_code} %{size_download}',url],capture_output=True,text=True).stdout
+    r=subprocess.run(['curl','-s','-L','-m','30','-A','ClaudeBot/1.0','-o',p,'-w','%{http_code} %{size_download}',url],capture_output=True,text=True).stdout
     print(p,r,flush=True)
     if r[:3] in('403','429'):
         if os.path.exists(p): os.remove(p)

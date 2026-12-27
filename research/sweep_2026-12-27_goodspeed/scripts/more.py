@@ -7,7 +7,7 @@ for j in w:
     r=cv[j]['images'][0]['resource'] if 'images' in cv[j] else cv[j]['items'][0]['items'][0]['body']; s=r.get('service'); s=s[0] if isinstance(s,list) else s
     f=f'img/{doc}/{j:04d}_x.jpg'
     if os.path.exists(f): continue
-    time.sleep(2); c=subprocess.run(['curl','-s','-L','-m','60','-A','Mozilla/5.0','-o',f,'-w','%{http_code}',(s.get('@id') or s.get('id'))+'/full/700,/0/default.jpg'],capture_output=True,text=True).stdout
+    time.sleep(2); c=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',(s.get('@id') or s.get('id'))+'/full/700,/0/default.jpg'],capture_output=True,text=True).stdout
     print(j,c)
     if c in('403','429'): print('STOP'); break
     if c!='200': os.remove(f)

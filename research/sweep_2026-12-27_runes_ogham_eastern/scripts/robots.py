@@ -9,7 +9,7 @@ for i, h in enumerate(sys.argv[1:]):
     if i: time.sleep(2)
     print('==', h)
     try:
-        r = urllib.request.urlopen(urllib.request.Request(f'https://{h}/robots.txt', headers={'User-Agent': 'Mozilla/5.0'}), timeout=30)
+        r = urllib.request.urlopen(urllib.request.Request(f'https://{h}/robots.txt', headers={'User-Agent': 'ClaudeBot/1.0'}), timeout=30)
         t = r.read(200000).decode('utf-8', 'replace')
     except urllib.error.HTTPError as e:
         print('  HTTP', e.code); continue

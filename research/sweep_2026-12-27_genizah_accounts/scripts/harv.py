@@ -8,7 +8,7 @@ def get(u,f=None):
         d=1.4-(time.time()-last.get(h,0)); 
         if d>0: time.sleep(d)
         last[h]=time.time()
-        r=subprocess.run(['curl','-s','-L','-m','60','-A','Mozilla/5.0','-w','%{http_code}','-o',f or '-',u],capture_output=True); c=r.stdout[-3:].decode(errors='replace')
+        r=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-w','%{http_code}','-o',f or '-',u],capture_output=True); c=r.stdout[-3:].decode(errors='replace')
         if c in('403','429'): blocked.add(h); print('BLOCKED',h,c,u,flush=True); return 403,b''
         if c=='200' and (not f or os.path.getsize(f)>1500): return 200,r.stdout[:-3]
         if c=='404': break

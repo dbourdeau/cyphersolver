@@ -16,4 +16,4 @@ r=c['images'][0]['resource'] if 'images' in c else c['items'][0]['items'][0]['bo
 s=r.get('service'); s=s[0] if isinstance(s,list) else s
 b=(s.get('@id') or s.get('id')).rstrip('/')
 u=f'{b}/{reg}/{w},/0/default.jpg'; print(hid,lab(c),r.get('width'),r.get('height'),u)
-print(subprocess.run(['curl','-s','-L','-m','90','-A','Mozilla/5.0','-o',out,'-w','%{http_code} %{size_download}',u],capture_output=True,text=True).stdout)
+print(subprocess.run(['curl','-s','-L','-m','90','-A','ClaudeBot/1.0','-o',out,'-w','%{http_code} %{size_download}',u],capture_output=True,text=True).stdout)

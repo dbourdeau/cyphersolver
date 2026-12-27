@@ -12,7 +12,7 @@ def get(u,f,mn):
         w=2-(time.time()-last.get(h,0)); 
         if w>0: time.sleep(w)
         last[h]=time.time()
-        r=subprocess.run(['curl','-s','-L','-m','60','-A','Mozilla/5.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True)
+        r=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True)
         if r.stdout in('403','429'): blocked.add(h); print('BLOCKED',h,r.stdout,u,flush=True); return False
         if r.stdout=='200' and os.path.exists(f) and os.path.getsize(f)>mn: return True
         time.sleep(4)

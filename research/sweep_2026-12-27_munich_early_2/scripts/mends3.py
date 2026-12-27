@@ -4,7 +4,7 @@ done=set(l.split('\t')[0] for l in open('done.txt',encoding='utf-8')) if os.path
 def g(u,f,mn):
     if os.path.exists(f) and os.path.getsize(f)>mn: return True
     for a in(0,1):
-        time.sleep(2.0); c=subprocess.run(['curl','-s','-L','-m','50','-A','Mozilla/5.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True).stdout
+        time.sleep(2.0); c=subprocess.run(['curl','-s','-L','-m','50','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True).stdout
         if c in('403','429'): print('BLOCKED',c,u,flush=True); sys.exit()
         if c=='200' and os.path.getsize(f)>mn: return True
     return False

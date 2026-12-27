@@ -9,7 +9,7 @@ for i,o in O.items():
         f=f'img3/{n}/{j:04d}.jpg'
         if os.path.exists(f): continue
         s=c['images'][0]['resource']['service']; s=s[0] if isinstance(s,list) else s
-        q=subprocess.run(['curl','-s','-L','-m','60','-A','Mozilla/5.0','-o',f,'-w','%{http_code}',s['@id'].rstrip('/')+'/full/700,/0/default.jpg'],capture_output=True,text=True).stdout
+        q=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',s['@id'].rstrip('/')+'/full/700,/0/default.jpg'],capture_output=True,text=True).stdout
         if q in('403','429'): print('BLOCKED'); sys.exit()
         if q!='200': print('fail',q,n,j)
         time.sleep(2)

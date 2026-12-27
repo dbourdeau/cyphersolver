@@ -14,7 +14,7 @@ for q in qs:
     b=None
     for k in range(7):
         try:
-            d=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=90))
+            d=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"ClaudeBot/1.0"}),timeout=90))
             b=d["response"]["body"]["hits"]; break
         except Exception as e: err=e; time.sleep(6)
     if not b: print('##',q,'ERR',err); continue

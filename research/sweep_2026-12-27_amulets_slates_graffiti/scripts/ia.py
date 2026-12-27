@@ -3,7 +3,7 @@ import sys, json, re, os, time, urllib.request, urllib.parse
 sys.stdout.reconfigure(encoding='utf-8')
 D="C:/Users/dbour/AppData/Local/Temp/claude/s/525473020022/scratchpad/w4_amulets/ia"; os.makedirs(D,exist_ok=True)
 i=sys.argv[1]; f=os.path.join(D,re.sub(r'\W+','_',i)[:90]+'.txt')
-def g(u): time.sleep(2); return urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=100).read()
+def g(u): time.sleep(2); return urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"ClaudeBot/1.0"}),timeout=100).read()
 if not os.path.exists(f):
     m=json.loads(g('https://archive.org/metadata/'+urllib.parse.quote(i)))
     t=[x['name'] for x in m.get('files',[]) if x['name'].endswith('_djvu.txt')]

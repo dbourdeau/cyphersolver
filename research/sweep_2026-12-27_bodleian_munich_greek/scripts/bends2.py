@@ -6,7 +6,7 @@ def get(u,f,mn):
     if os.path.exists(f) and os.path.getsize(f)>mn: return True
     for a in range(2):
         while os.path.exists('pause'): time.sleep(1)
-        open('busy','w').close(); t=time.time(); r=subprocess.run(['curl','-s','-L','-m','50','-A','Mozilla/5.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True)
+        open('busy','w').close(); t=time.time(); r=subprocess.run(['curl','-s','-L','-m','50','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True)
         os.remove('busy')
         if r.stdout in('403','429'): sys.exit('BLOCKED '+r.stdout+' '+u)
         time.sleep(max(.5,2.1-(time.time()-t)))

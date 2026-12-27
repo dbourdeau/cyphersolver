@@ -16,7 +16,7 @@ for x in D:
     u='https://archive.org/download/%s/%s_djvu.txt'%(i,urllib.parse.quote(i))
     r=b''
     for t in range(3):
-        try: r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0 (research script)'}),timeout=90).read(); break
+        try: r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ClaudeBot/1.0'}),timeout=90).read(); break
         except urllib.error.HTTPError as e:
             if e.code in(403,429): print('STOP',e.code); sys.exit()
             if e.code in(401,404): break

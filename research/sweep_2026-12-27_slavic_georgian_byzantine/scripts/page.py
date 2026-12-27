@@ -5,7 +5,7 @@ for p in sys.argv[2:]:
     q=urllib.parse.quote(f'{name}_jp2.zip/{name}_jp2/{name}_{int(p):04d}.jp2')
     u=f'https://archive.org/download/old_rus/{q}?ext=jpg'
     try:
-        r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=100).read()
+        r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ClaudeBot/1.0'}),timeout=100).read()
         open(f'{v}_{p}.jpg','wb').write(r); print(p,len(r),r[:4])
     except Exception as e: print(p,e)
     time.sleep(2)

@@ -4,7 +4,7 @@ S={}
 for q in ['cipher','ciphers','cypher','cryptic','cryptogram','cryptography','cryptographic','"secret writing"','"secret script"','"secret alphabet"','"invented alphabet"','undeciphered','encoded','"unidentified script"','"unknown script"','"secret characters"','code writing']:
   for p in range(1,4):
     u="https://searcharchives.bl.uk/?"+urllib.parse.urlencode({'q':q,'per_page':100,'date_range[from]':-500,'date_range[to]':1500,'page':p})
-    t=subprocess.run(['curl','-s','-m','90','-A','Mozilla/5.0',u],capture_output=True).stdout.decode('utf8','replace')
+    t=subprocess.run(['curl','-s','-m','90','-A','ClaudeBot/1.0',u],capture_output=True).stdout.decode('utf8','replace')
     B=re.findall(r'<article data-document-id="([^"]+)"(.*?)</article>',t,re.S)
     m=re.search(r'of <strong>([\d,]+)',t); n=0
     for i,b in B:

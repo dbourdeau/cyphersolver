@@ -6,7 +6,7 @@ for c in cols:
     p=1; seen=set()
     while p<2:
         u=f'https://www.e-codices.unifr.ch/en/list/{c}/Shelfmark/10000/0'
-        s=subprocess.run(['curl','-s','-L','-m','100','-A','Mozilla/5.0','-w','\n%{http_code}',u],capture_output=True).stdout.decode('utf-8','replace')
+        s=subprocess.run(['curl','-s','-L','-m','100','-A','ClaudeBot/1.0','-w','\n%{http_code}',u],capture_output=True).stdout.decode('utf-8','replace')
         code=s[-3:]
         if code!='200': print(c,p,code); 
         if code in('403','429'): sys.exit('blocked')

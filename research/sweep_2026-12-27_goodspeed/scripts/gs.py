@@ -2,7 +2,7 @@ import re,json,subprocess,time,os,sys,html
 sys.stdout.reconfigure(encoding='utf-8')
 def g(u,f):
     if os.path.exists(f) and os.path.getsize(f)>800: return True
-    time.sleep(1.5); c=subprocess.run(['curl','-s','-L','-m','60','-A','Mozilla/5.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True).stdout
+    time.sleep(1.5); c=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True).stdout
     if c in('403','429'): print('STOP',u,c); sys.exit()
     return c=='200' and os.path.getsize(f)>800
 v=open('v.html',encoding='utf-8').read(); A=dict(re.findall(r"['\"](\d{4})['\"]\s*:\s*['\"](?:ark:)?/?([^'\"]+)['\"]",v)); print(len(A),list(A.items())[:2])

@@ -4,7 +4,7 @@ T=['Geheimschrift','bfk','Geheimzeichen','Geheimalphabet','Kryptogramm','kryptog
 H={}
 for q in T:
     u='https://www.e-codices.unifr.ch/en/search/all?sQueryString='+urllib.parse.quote(q)+'&x=1'
-    s=subprocess.run(['curl','-s','-L','-m','60','-A','Mozilla/5.0',u],capture_output=True).stdout.decode('utf-8','replace'); time.sleep(1.6)
+    s=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0',u],capture_output=True).stdout.decode('utf-8','replace'); time.sleep(1.6)
     s=re.sub(r'<script.*?</script>','',s,flags=re.S)
     parts=s.split('browse-result')[1:] or s.split('search-result')[1:]
     n=0
