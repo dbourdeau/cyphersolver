@@ -7,7 +7,7 @@
 
 Status: no write-up (one of the Soviet SWET radiograms of 1921; see `targets/swet1921`). **Read:** **78 of 81 words stand whole verbatim (`96.30%`)** on the scan-verified NARA M316-042-0955 transcription (`76/81 = 93.83%` on the blind `reserve.json` string with three `?` masks left unresolved).
 
-**Result:** First cryptanalytic recovery of **novel 30-column SWET transposition Order `037`** (`w = 30`), verified ciphertext-only against frozen external `targets/swet1921/` assets (`0/5,000` random keys, `z = +27.95`; `0/5,000` shuffled CTs, `z = +28.35`; `0/20` search-matched SA refits, `z = +47.83`, margin `+1.8914`).
+**Result:** First cryptanalytic recovery of **30-column SWET transposition Order `037`** (`w = 30`), verified ciphertext-only against frozen external `targets/swet1921/` assets (`0/5,000` random keys, `z = +27.95`; `0/5,000` shuffled CTs, `z = +28.35`; `0/20` search-matched SA refits, `z = +47.83`, margin `+1.8914`).
 
 [Transcription](transcription.txt) · [Recovered Order 037](order_037.txt) · [Unedited Decryption](decryption.txt) · [Russian Reading](reading.md) · [English Translation](translation.md) · [Replay Script](replay.py) · [Control Script](control.py) · [Control Results](control_results.json) · [SHA-256 Manifest](SHA256SUMS.txt)
 
@@ -82,3 +82,6 @@ Direct high-resolution visual inspection of the primary NARA microfilm scan `M31
 python replay.py /path/to/cyphersolver/targets/swet1921
 ```
 Verifies all four indicators (`a = b = 037`, `c = e = 714`), payload length (`714`), byte-for-byte `decryption.txt` match, and external DVP+contact score (`+1.104089`), exiting with status `0`.
+
+## Prior-Art Update (Order 037)
+- Reviewer `bdudout` confirmed that the identical 30-column Order `037` permutation is already on `main` in `targets/kopp1921no712` (catalogue 11246) and `targets/kopp1921no637` (catalogue 9023) by Sergio Madrigal Bermúdez (`smadrigalb`, 25 Dec 2026). Although our solver independently re-derived all 30 columns from `reserve.json N422` (absent from `pool.tsv`), `profile.json` is updated to `first_break: false`, `method: "read with known key"`, crediting `smadrigalb` and those folders.

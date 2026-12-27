@@ -44,7 +44,7 @@
    "syllabic",
    "transposition"
   ],
-  "summary": "SWET cipher of 1921: frozen two-figure Russian table (targets/swet1921/key.tsv, unchanged), followed by novel 30-column columnar transposition Order 037 (a = b = 037, c = e = 714).",
+  "summary": "SWET cipher of 1921: frozen two-figure Russian table (targets/swet1921/key.tsv, unchanged), followed by existing 30-column columnar transposition Order 037 (already on main in targets/kopp1921no712 and targets/kopp1921no637; a = b = 037, c = e = 714).",
   "symbol_kind": "digits",
   "distinct_symbols": 100,
   "key_order": "not applicable",
@@ -67,7 +67,7 @@
    "exists": "no",
    "found": "not found",
    "used": false,
-   "where": "Held-out unsolved reserve wire N422 in targets/swet1921/reserve.json (predict.tsv: code=037, known=no); Order 037 absent from all 58 known SWET permutations and all open GitHub PRs/issues (checked 27 Dec 2026)."
+   "where": "Held-out unread reserve wire N422 in targets/swet1921/reserve.json (predict.tsv: code=037, known=no). The same 30-column Order 037 permutation was already on main in targets/kopp1921no712 (catalogue 11246, smadrigalb, 25 Dec 2026) and targets/kopp1921no637 (catalogue 9023), though absent from pool.tsv."
   },
   "inputs": [
    "images",
@@ -117,13 +117,13 @@
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "first_break": true,
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Novel 30-column transposition Order 037 recovered ciphertext-only from NARA M316-042-0955 (reserve N422) with the frozen Russian letter table of targets/swet1921 unchanged.",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Read NARA M316-042-0955 (reserve N422) using the frozen Russian SWET letter table (targets/swet1921/key.tsv) and 30-column transposition Order 037 already published on main in targets/kopp1921no712 and targets/kopp1921no637 (Sergio Madrigal Bermúdez, smadrigalb, 25 Dec 2026); independently re-derived from reserve.json N422 before review identified the exact match on main.",
   "key_file": "order_037.txt",
   "contribution": [
    "transcription",
-   "key recovered"
+   "sender or date identified"
   ],
   "provenance": "contributed",
   "fraction_read": 0.962963,
@@ -175,6 +175,12 @@
     "note": "Frozen SWET-RU letter table, indicator decimal table, contacts, DVP 4-gram model, and reserve.json N422 record in targets/swet1921 used unchanged."
    },
    {
+    "who": "smadrigalb",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "note": "First recovery and publication of 30-column SWET Order 037 on main in targets/kopp1921no712 (#11246) and targets/kopp1921no637 (#9023)."
+   },
+   {
     "who": "bourdeau",
     "role": "pointer",
     "note": "Catalogue entry 669."
@@ -183,7 +189,7 @@
     "who": "joaocpst-code",
     "role": "solution",
     "date": "2026-12-27",
-    "note": "Ciphertext-only recovery of novel 30-column Order 037, NARA scan verification of three overstrikes, reading, translation, and zero-leakage controls, with Antigravity (Gemini Neon)."
+    "note": "Scan-verified transcription of NARA M316-042-0955 (resolving three overstrikes), independent re-derivation and application of Order 037 (crediting smadrigalb targets/kopp1921no712 & kopp1921no637), reading, translation, and zero-leakage controls, with Antigravity (Gemini Neon)."
    }
   ],
   "texts": [
