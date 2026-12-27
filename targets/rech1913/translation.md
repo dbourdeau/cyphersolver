@@ -16,7 +16,7 @@ My dear Hermann. I have received your card and thank you heartily for it. I shal
 
 ## Card 08, 19 September 1915
 
-My dear {Hermann}! I have received your dear letter, many thanks for it. Be content with the card {this time}; a letter will {follow}. Dear Hermann, I will also send you a picture this week. Dear Hermann, I too would be very glad if we had pictures taken together some time. For today, heartfelt greetings and kisses from your dear Luise.
+My dear {Hermann}! I have received your dear letter, many thanks for it. Be content with the card this time; a letter will follow. Dear Hermann, I will also send you a picture this week. Dear Hermann, I too would be very glad if we had pictures taken together some time. For today, heartfelt greetings and kisses from your dear Luise.
 
 ## Card 02, 3 February 1916
 
@@ -24,4 +24,4 @@ My dear Hermann! Heartfelt thanks for your dear card. I will write back to you s
 
 ## Card 06, 1915
 
-My dear {Hermann}! {As} I am just writing, I will {write} to you too, my dearest. This morning I surely thought I would {get} a letter from you, but until now {nothing} yet. Today *Miss* {Litz} {was} here; I would gladly have sent you a greeting with her, but she {was} too {grand} for me. She did {not} {know} whether she should give me an {answer}. *I think that [...] you [...] with the most heartfelt* {greetings} and kisses I am your [...]
+My dear {Hermann}! As I am just writing, I will {write} to you too, my dearest. This morning I surely thought I would get a letter from you, but until now {nothing} yet. Today *Miss* Litz was here; I would gladly have sent you a greeting with her, but she was too grand for me. She did {not} {know} whether she should give me an {answer}. *I think that [...] you [...] with the most heartfelt* {greetings} and kisses I am your [...]
