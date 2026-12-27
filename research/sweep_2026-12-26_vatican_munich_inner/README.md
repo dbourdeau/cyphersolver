@@ -4,7 +4,8 @@ Goal: ciphertext from before 1100 that nobody has read, on the **inner** leaves.
 these two libraries. Claude session, model claude-opus-5-6.
 
 **Result: ten books paged from cover to cover (2,188 images). No cipher in an unknown system.** One row in `candidates.json`: the glosses of Clm 6411 written with dots
-for vowels. Their key is in print; their readings were not found in print, and eight were read here on ff. 18r and 57v. Seven places carry cipher or a cipher
+for vowels. Their key is in print and so are the German ones (Steinmeyer/Sievers, 1882). The Latin ones were not found in print: 69 read here and 29 more proposed
+([`clm6411_glosses.md`](clm6411_glosses.md)). Four works that may have them were not opened. Seven places carry cipher or a cipher
 lesson, and the system of each is known. One line of about 26 odd letters (Vat. lat. 6018, f. 71v) is not fully read; it looks like a heading
 in decorated ordinary letters, and that is a proposal.
 
@@ -38,7 +39,7 @@ Other books here, Clm 18628 with its many small glosses above all, may hold some
 | Page | What it is | Result |
 |---|---|---|
 | Clm 6411 f. 56v (image 116) | Two lines in capitals, `FYQMKDKU EKDUB KTKDPSK`, under Isidore, *Etymologiae* I | Each letter is moved one place on (e = F, x = Y, i = K): "Explicit dicta Isidori". One letter is wrong: D stands where E is needed for the d of Isidori. **Printed:** Glauche p. 219, with the system and the reference to Bischoff's example 13; a modern pencil note on the page reads it too. The same book explains such a cipher on f. 38r (Isidore's chapter on letter signs). Beside the lines is "museus" with dots for vowels and its own reading. This did not help with f. 1r, which uses a sign alphabet |
-| Clm 6411 ff. 1v-20v, 57r-67v | Glosses with dots for vowels | Key printed by Glauche; readings see below. The only candidate |
+| Clm 6411 ff. 1v-20v, 57r-59r | Glosses with dots for vowels | Key printed by Glauche; German ones printed in 1882; Latin ones see below. The only candidate |
 | Reg. lat. 421 f. 26r | A lesson with three systems, each with its key and an example | Known as a cipher page (Bischoff nos. 141a, 147). Read here with the keys on the page, see below |
 | Clm 14377 f. 105r | `BRKSTPTKLKS` in an explicit | Vowel cipher for "Aristotilis", known (Munich sweep of this day); seen here at 1,800 px, the second K is added above the line |
 | Clm 14738 f. 88v (image 178) | A line and a shorter one, upside down among pen trials | Read by Bischoff no. 40: "Tempora concedat xps. felicia regni", "bona mulier" (reading taken from the Munich sweep of this day) |
@@ -48,22 +49,15 @@ Other books here, Clm 18628 with its many small glosses above all, may hold some
 ### Clm 6411, the dotted glosses
 
 Glauche (pp. 218, 222) says that glosses on Eutyches (ff. 1v-20v) and Priscian (ff. 57r-67v) sometimes replace the vowels with dots: a = 1, i = 2,
-e = 3, u = 4, o = 5. He gives no readings. They were looked for closely on five whole pages (ff. 2r, 3v, 18r, 57v and 58v) and on parts of ff. 1v, 57r and 59r. Eight were
-found, on f. 18r (image 37) and f. 57v (image 118), and read here with his key at 1,500 to 2,000 px:
+e = 3, u = 4, o = 5. He gives no readings. All pages of ff. 1v-20v and 56v-67v were then gone through: **98 Latin glosses read (69 clear, 29 proposed), 33 places
+seen but not read**. The full table, with what is written and how sure each reading is, is in [`clm6411_glosses.md`](clm6411_glosses.md).
 
-| Beside | Reading |
-|---|---|
-| 18r, *incesse* | "moue" |
-| 18r, *causor* | "defingit causa[m]" (proposal: the second letter could also be i) |
-| 18r, *grassor* | "spolio" |
-| 57v, Euripides | "natus fuit quando bellum fuit in eurip[o]". A gloss in plain letters above the line says the same thing of the Euripus |
-| 57v, Thucydides | "natus fuit quando bellum ... it int[er?] scia...". The end is not settled |
-| 57v, Mithridates | "rex persar[um]", followed by "parthorum rex" in plain letters |
-| 57v, *tuber*, first sense | "quod nos nominamus h o u a r", Old High German for a hump (*houar*) |
-| 57v, *tuber*, second sense | "genus cibi quod nos dicimus s u am", Old High German for a mushroom (*swam*) |
+They are ordinary school glosses: *meo* "pergo", *dimico* "pugno", *vador* "vas", *abies* in Virgil "navis", and on f. 14v a running grammatical note, "id est in *do* desinentia".
 
-The German words are the kind Steinmeyer and Sievers print (vol. 4, 527-529). That work, Brunhölzl 2001 and Bischoff 1931 were not opened, so nothing here is claimed
-as new. No target folder was made for the same reason.
+**Correction to the first version of this file.** It said that no readings were found in print and gave the two German ones on f. 57v (*tuber*: *houar*, *swam*) as read here. Steinmeyer and Sievers
+printed them in 1882 (II 367), with eight more German ones from ff. 2v-59r. It also gave Euripides as born "in Euripo"; the dots spell "in Europa".
+
+The Latin glosses are not claimed as new: Brunhölzl 2001, Bischoff 1931, Nievergelt 2019 and *Glossenstudien* 2020 were not opened. No target folder was made for that reason.
 
 ### Reg. lat. 421, f. 26r
 
@@ -131,7 +125,7 @@ Pellegrin's catalogue, Everett 2006 on f. 97, Chekin 1999 on the Easter tables. 
 * **Reg. lat. 1308 f. 62v** (digitised, 142 images): a collection of alphabets, the third being the one of Bischoff no. 40 (*Mittelalterliche Studien* 3, 130 f.). Not paged.
 * **Vat. lat. 266 f. Ir**: four alphabets, one of them called cryptographic. Known to an earlier sweep.
 * Found with scan numbers but not chosen: Clm 14456 (bsb00046449), 14836 (bsb00060096), 14763 (bsb00007209), 14726 (bsb00103995).
-* **Clm 6411 ff. 1v-20v and 57r-67v**, every gloss at 2,000 px or more, after a check of the three works named above.
+* **Clm 6411**: the four unopened works, for printed readings of the Latin glosses; then the 33 unread places, by someone who can see the leaf or better images.
 * Small glosses between the lines in Clm 18628 and Vat. lat. 6018, letter by letter, for vowel ciphers.
 
 What this says about inner leaves: ten books chosen for the best odds gave seven places with cipher, none in an unknown system. Bischoff, Glauche or the
