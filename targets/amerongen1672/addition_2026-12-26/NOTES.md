@@ -1,6 +1,6 @@
 # The same letter rule in three more letters of Amerongen to the Prince of Orange, 1672-1673
 
-Addition of 26 December 2026 by ajbeling, with AI agents. **This is a confirmed transcription and 46 added word codes, not a new solution.** The clear words of the time stand above or below the numbers in all three letters. The letter rule is that of this folder, unchanged; 20 word codes were already known from Brice Dudout's addition of 23 December.
+Addition of 26 December 2026 by ajbeling, with AI agents. **This is a confirmed transcription and 46 added word codes, not a new solution.** The clear words of the time stand above or below the numbers in all three letters. The letter rule is that of `../../crommon1672`, unchanged; 20 word codes were already known from Brice Dudout's addition of 23 December.
 
 Nationaal Archief, The Hague, 1.01.02 (States General), inv. 8564. Brice Dudout had named scans 191, 670-671 and 687 as untried cipher.
 

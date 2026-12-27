@@ -55,7 +55,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 2095,
+    "tokens": 2097,
     "distinct": 31,
     "unit": "mixed",
     "measured": true,
@@ -65,7 +65,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief 1.04.02 inv. 4537, scans 251-254 (1400 px color IIIF)",
     "image_quality": "good",
-    "notes": "2,095 non-deleted cipher tokens across 159 lines. Internal blind review of scan 252 matched 571/577 tokens (5 pinched 18. vs 10. disputes + 1 overwritten 24.). Clear draft scan 248 and copybook scan 136 were opened during archival triage before transcription. On 25 December 2026 Craig Vander Galien checked 3 target signs here blind by eye (read l. on w19, could not decide 8. on w396, read 10 on w177 and on clear 18. control V13; agreed on clear 10. control w113): all 5 disputed 18./10. words on scan 252 stay marked and uncounted under the cautious count (407/419 = 97.14%). Craig has not reviewed the full reading."
+    "notes": "2,097 non-deleted cipher tokens across 159 lines. Internal blind review of scan 252 matched 571/577 tokens (5 pinched 18. vs 10. disputes + 1 overwritten 24.). Clear draft scan 248 and copybook scan 136 were opened during archival triage before transcription. On 25 December 2026 Craig Vander Galien checked 3 target signs here blind by eye (read l. on w19, could not decide 8. on w396, read 10 on w177 and on clear 18. control V13; agreed on clear 10. control w113): all 5 disputed 18./10. words on scan 252 stay marked and uncounted under the cautious count (407/419 = 97.14%). Craig has not reviewed the full reading."
    }
   },
   {
@@ -276,6 +276,13 @@
   "verification": ["independent clear copy", "key confirms", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "teamciara",
+    "role": "verification",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4399",
+    "note": "Typed inv. 4537 scan 253 (523 numbers) and the 1749 letter table before opening our files: the 26 letters and the ship sign agree; two numbers missing in our copy of scan 253 line 6 found (gevalle, not geval). Made by Claude Code; no person took part."
+   },
    {
     "who": "contemporary",
     "role": "prior solution",

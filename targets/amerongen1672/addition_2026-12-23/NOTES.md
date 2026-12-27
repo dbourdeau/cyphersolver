@@ -1,6 +1,6 @@
 # The same letter rule in a letter of Amerongen, 13 October 1672
 
-Addition of 23 December 2026 by Brice Dudout, with Claude Opus agents. **Andrew Beling's rule for `crommon1672`, unchanged, reads the letters of another passage; 20 word codes are new.**
+Addition of 23 December 2026 by Brice Dudout, with Claude Opus agents. **Andrew Beling's rule for `../../crommon1672`, unchanged, reads the letters of another passage; 20 word codes are new.**
 
 - Cipher: Nationaal Archief, NL-HaNA 1.01.02 inv. 8564, scan 0226 right. It belongs to a letter from Amerongen, envoy with the Elector of Brandenburg, to the Prince of Orange, Frankfurt, 3/13 October 1672 (heading on scan 0224 right).
 - **Already known in clear:** Amerongen's draft of the passage is on scan 0225 left, with the words to be put in cipher underlined. No solution is claimed.
