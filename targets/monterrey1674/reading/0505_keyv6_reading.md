@@ -19,4 +19,4 @@ part of the lines on the images. No person has checked it.
 ## Suggestions that are not counted
 Made by the checking agent, or by the sense; none of these words is in the count.
 
-- This page was read from the image by one agent only.
+- The page was read from the image by the agent that made key v6, so not blind. The checking agent later transcribed it again before seeing these groups: all 32 words hold.

@@ -1,4 +1,8 @@
 page	line	merged	used	why	kind
-152L	11	63	69	both new readers left the group open between 63 and 69; with 69 the line reads "consulta tan desnudo", with 63 it has no sense	chosen by the sentence between two shapes both readers allowed
+152L	11	63	63|69	both new readers wrote both signs (N1 "63|69?", N2 "69?|63"); the rule takes 63, as in the old file. Left open here, so the word is a hole. With 69 the line reads "consulta tan desnudo", with 63 it has no sense: scripts/cut_groups.py	left open
 236L	4	41|~4|48 48	48	one blotted, struck group and then one 48 (image looked at again); "gozado"	image
 152R	8	+ #fbar	#endsign	one closing flourish at the end of the cipher, not a vowel sign and a bar	image
+151R	15	47 25 so	47 26 so	both readers wrote both signs (N1 "26|25?", N2 "25?|26"; old file 26); rule 2 keeps 26, the merge script had settled this against the rule. 26 = e makes no word here, so the word is a hole; with 25 the line reads "podiamos"	rule
+152L	13	17 51 23	17 51 25|23	both readers wrote both signs (N1 "25|23?", N2 "23?|25"; old file none); rule 3 leaves it open, the merge script had settled this against the rule. With 23 the line reads "el corre u-na"	rule
+235R	15	3 in 48	3 in|on 48	both readers wrote both signs (N1 "in|on", N2 "on?|in"; old file on); rule 2 leaves it open, the merge script had settled this against the rule. With in the line reads "vencido"	rule
+260L	6	46 63 33	46 63|65 33	both readers wrote both signs (N1 "63|65?", N2 "65?|63"; old file 65); rule 2 leaves it open, the merge script had settled this against the rule. With 63 the line reads "de lo que"	rule

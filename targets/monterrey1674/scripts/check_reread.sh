@@ -11,5 +11,5 @@ echo "5. decryptions"; mkdir "$W/d"; python3 -I scripts/decode_keyv6.py "$W/d/";
 echo "6. tests on translated pages"; python3 -I scripts/test_signs.py
 
 echo "7. count, image alone"; python3 -I scripts/count_keyv6.py
-echo "8. second figure, groups cut by the binding"; python3 -I scripts/cut_groups.py | grep -E "total|\+"
+echo "8. second figure, four groups cut by the binding and one doubtful sign settled by the sentence"; python3 -I scripts/cut_groups.py | grep -E "total|\+"
 rm -rf "$W"

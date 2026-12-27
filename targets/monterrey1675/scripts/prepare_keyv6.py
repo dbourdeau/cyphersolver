@@ -1,6 +1,8 @@
 """monterrey1675, 26 Dec 2026: makes the group files that key v6 is counted on, <letter>_prepared.tsv, from merged.tsv.
 What it does, in this order:
-1. applies corrections.tsv (four places looked at again on the image; each with its reason);
+1. applies corrections.tsv (each place with its reason: two were looked at again on the image; at five both readers wrote both
+   signs. 152L l.11 is left open; at the four rows marked "rule" merge_reread.py had picked a sign against the rule. All five words are holes;
+   scripts/cut_groups.py has them in the second figure);
 2. leaves out struck groups (~x), unless a reader left the place open (a|b);
 3. replaces the repeat sign N by the group before it (the places are listed in repeat_signs.tsv). It is left as N after a
    sign that is not a group and at 260L l.16, where the end of the line is lost;

@@ -11,9 +11,10 @@ VOWEL = {'+', 'sg_lambda', 'sg_lam', 'sg_T', 'T', '#wave', '#dcross'}
 def score(k, G):
     s = ''.join(k.get(t, '') for t in G)
     return sum(b.size for b in difflib.SequenceMatcher(None, s, REF, autojunk=False).get_matching_blocks()) / max(len(s), len(REF))
-for name in ('key_v5', 'key_v6'):
-    k = load(f'verification/{name}.tsv'); G = list(T)
-    if name == 'key_v6':
+for name in ('key_v5', 'key_v6 without 189', 'key_v6'):   # 189 was taken from this letter, so only the line without it says anything
+    k = load(f'verification/{name.split()[0]}.tsv'); G = list(T)
+    if 'without' in name: del k['189']
+    if name != 'key_v5':
         G = [G[i - 1] if t == 'N' and i else t for i, t in enumerate(G)]
         G = [t + "'" if t + "'" in k and i + 1 < len(G) and G[i + 1] in VOWEL else t for i, t in enumerate(G)]
     real = score(k, G); codes = sorted({t for t in G if t in k}); rnd = random.Random(16751024); best = 0

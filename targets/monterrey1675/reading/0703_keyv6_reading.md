@@ -24,7 +24,7 @@ part of the lines on the images. No person has checked it.
 **235R l12** -des consequencias que a todas luces en-
 **235R l13** -cierra una [?: llaga] que de tan dificil cura-
 **235R l14** -cion que no veo a nadie pensar en el re-
-**235R l15** -medio y ya yo estoy vencido en la fuerca de mis
+**235R l15** -medio y ya yo estoy «vencido»[in|on: left open; in = ci by the sentence] en la fuerca de mis
 **235R l16** representaciones por lo poco que se ati-
 **235R l17** -enden y la facilidad con que se consu-
 **235R l18** -elan en la mas leue esperanza que les pro-
@@ -33,7 +33,7 @@ part of the lines on the images. No person has checked it.
 **235R l21** persuadir a que consideren como ellos so-
 **235R l22** -n y como los tenemos quando no les cum-
 **235R l23** -plimos los «subsidios»[so|10] y cada uno de por
-**235R l24** si cuydara primero de guardar su «ca-»[supplied]
+**235R l24** si cuydara primero de guardar su ca-
 **235R l25** [?: -sa] o a lo menos de no dexarla muy desa-
 **235R l26** -brigada antes que de mirar por la nuestra
 **236L l1** tan desacreditada de todas maneras que
@@ -58,9 +58,9 @@ part of the lines on the images. No person has checked it.
 **236L l20** {el Castigo de n.ros pecados Uniuersales. Todo est}
 **236L l21** {selo refiero à V.E. paraque} no haga ca-
 **236L l22** -pital grande de los socorros de aqui
-**236L l23** que es «menester»[supplied] ingeniarse con lo de «aca»[supplied]
+**236L l23** que es «menester»[supplied] ingeniarse con lo de «por»[gutter]
 **236L l24** alla y consolarse V.E. mucho con que «tie-»[supplied]
-**236L l25** «-ne»[supplied] uastantes descargos en su «ius-»[8 supplied]
+**236L l25** -ne uastantes descargos en su «ius-»[8 supplied]
 **236L l26** -stificacion {y que yo los fortifico todos l}
 **236L l27** {dias por ser solo en lo que quedo seruir à}
 **236L l28** {V.Ecc.a}
@@ -69,7 +69,8 @@ part of the lines on the images. No person has checked it.
 ## Suggestions that are not counted
 Made by the checking agent, or by the sense; none of these words is in the count.
 
+- 235R l15: both readers wavered between `in` and `on`. Only `in` makes a word, "vencido". It counts in the second figure, not in the main one.
 - 235R l25: "casa" is meant ("each will look first to his own house"); the page has ca at the end of l.24 and `an` = ca again, a slip of the clerk.
 - 235R l19: "de la fuerças": the page has 33 (que) before "fuerças".
 - 236L l3: code 121 perhaps "libertad" or "campaña"; nothing proves either.
-- 236L l23: "lo de por alla": the cut group begins with 9 (90 = po).
+- 236L l23: "lo de por alla", "what there is over there": the cut group begins with 9, and 90 = por. It is not counted, not in the second figure either.

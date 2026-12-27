@@ -41,7 +41,7 @@ part of the lines on the images. No person has checked it.
 **260L l3** -rdan y en que ha de tropezar V.E. mas «ue-»[gutter]
 **260L l4** -ces hacia lo interior y sustan-
 **260L l5** -cial de nuestros intereses pero «no»[gutter]
-**260L l6** V.E. puede hacer otra cosa de lo que «hace»[gutter]
+**260L l6** V.E. puede hacer otra cosa de «lo»[63|65: left open; 63 = lo by the sentence] que «hace»[gutter]
 **260L l7** ni dexar yo para mi mayor pesar de «lasti-»[gutter]
 **260L l8** -mar a V.E. mirandole tan dentro de «los»[gutter]
 **260L l9** escollos y tan imposiuilitada «de»[gutter]
@@ -62,7 +62,7 @@ part of the lines on the images. No person has checked it.
 **260L l24** estos senores de abrir camino para
 **260L l25** yo no frequente tanto a Madrid y si esto suce-
 **260L l26** -diere antes de «partir»[supplied] el correo lo «par-»[gutter]
-**260L l27** «-ticipare»[gutter] a V.E. [?: 392] {de V.E. hasta mor}
+**260L l27** -ticipare a V.E. [?: 392] {de V.E. hasta mor}
 **260L l28** {Conde de Mey}
 
 ## Suggestions that are not counted
@@ -71,6 +71,7 @@ Made by the checking agent, or by the sense; none of these words is in the count
 - 259R l14: "la humana [prouidencia]" is meant; the page has ma where mu or hu is wanted.
 - 259R l23: code 189 is "uoluntad": "the laws of another's will". It stands in the translated letter of 23 Oct 1675 in "las uoluntades de todos" (189 + es). Added to key v6 after the check.
 - 259R l24: "cada": the first figure of the last group is written over; 45 (da) is possible.
+- 260L l6: both readers wavered between 63 and 65. Only 63 makes a word, "lo". It counts in the second figure, not in the main one.
 - 260L l12: "rehusar" would be given if `mu` is hu; see the evidence table.
 - 260L l14: "sacrifica[mo]s": the syllable is lost in the binding.
 - 260L l24: "abrir camino para [que] yo no frequente": the clerk may have left out "que".

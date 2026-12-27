@@ -11,5 +11,5 @@ echo "5. decryptions"; mkdir "$W/d"; python3 -I scripts/decode_keyv6.py "$W/d/";
 echo "6. tests on translated pages"; python3 -I scripts/test_vowel_signs.py
 echo '6b. key v6 on the translated letter of 23 Oct 1675 (seen before, not a held-out test)'; python3 -I scripts/score_1023.py
 echo "7. count, image alone"; python3 -I scripts/count_keyv6.py
-echo "8. second figure, groups cut by the binding"; python3 -I scripts/cut_groups.py | grep -E "total|\+"
+echo "8. second figure, ten groups cut by the binding and five doubtful signs settled by the sentence"; python3 -I scripts/cut_groups.py | grep -E "total|\+"
 rm -rf "$W"

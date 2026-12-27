@@ -19,10 +19,10 @@ part of the lines on the images. No person has checked it.
 **340R l19** una uigorosa defensa el exercito inperial se
 **340R l20** hallara el primer dia de mayo de esta parte
 **341L l1** de el «Rin»[~e] mandado «por»[po 6] el general Souches
-**341L l2** [?: 158] se yra a descansar a Uiena «Gra-»[gutter]
+**341L l2** [?: 158] se yra a descansar a Uiena Gra-
 **341L l3** «-na»[gutter] «manana»[ra ma na #ff] en esta uilla a concertar las «ope-»[gutter]
 **341L l4** -raciones de esta «campana»[123] y el principe de Orange «ten-»[gutter]
-**341L l5** -dra en breue a Malinas y sus tropas «y»[gutter]
+**341L l5** -dra en breue a Malinas y sus «tropas»[t ro pa, the last group cut] «y»[gutter]
 **341L l6** «en»[gutter] llegando todos los dias y son de «bu-»[gutter]
 **341L l7** -ena calidad a la uista el regimiento que «fue»[gutter] [?: de ...]
 **341L l8** [?: che la r d] ha marchado esta manana a Mons «don-»[gutter]

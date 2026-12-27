@@ -1,12 +1,12 @@
 """monterrey1674, 26 Dec 2026: the bare letters judged word by word against key v6 with scripts/judge.py (unchanged).
 Groups: transcription/reread_2026-12-26/<letter>_prepared.tsv; readings: reading/<letter>_keyv6_reading.md.
 This is the count from the image alone. The last line says how many counted words use a value that no translated letter shows
-(marked "sense" in verification/key_v6_evidence.tsv). Words cut by the binding: scripts/cut_groups.py.
+("sense" in the column basis of verification/key_v6_evidence.tsv). Words cut by the binding: scripts/cut_groups.py.
 Usage (from the target folder): python3 -I scripts/count_keyv6.py [--sense lists those words]"""
 import os, re, subprocess, sys
 DOCS = [('9 May 1674 (ff. 156-157)', '0509'), ('29 Jun 1674 (f. 188)', '0629'), ('April 1674 (f. 337r-v)', '04xx'),
         ('September 1674 (f. 247)', '09xx_f247'), ('29 Apr 1674, end (image 343 R)', 'undated_343R'), ('May 1674 (f. 332r)', '0505')]
-SENSE = {l.split('\t')[0] for l in open('verification/key_v6_evidence.tsv', encoding='utf-8') if l.split('\t')[3:4] == ['sense']}
+SENSE = {l.split('\t')[0] for l in open('verification/key_v6_evidence.tsv', encoding='utf-8') if 'sense' in ''.join(l.split('\t')[3:4])}
 def count():
     env = dict(os.environ, KEEP_TILDE='1'); res = []; sense = []
     for label, d in DOCS:

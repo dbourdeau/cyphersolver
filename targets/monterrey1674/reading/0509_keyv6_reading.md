@@ -29,7 +29,7 @@ part of the lines on the images. No person has checked it.
 **161L l16** -nir mas cubierto
 **161L l22** el [?: mir] de Bellefond segun los «ul-»[gutter]
 **161L l23** -timos auisos que tengo de Gueldres «pa-»[gutter]
-**161L l24** -sando a Mastrique con que «aquella»[gutter] «pro-»[gutter]
+**161L l24** -sando a «Mastrique»[~13, no value; a doubtful name] con que aquella «pro-»[gutter]
 **161L l25** -uincia queda libre por aora
 **161R l1** anoche «tuue»[~u] cartas de Aluelda de ueinteysiete del
 **161R l2** pasado en que me dice que Uuaudemont se
@@ -42,7 +42,7 @@ part of the lines on the images. No person has checked it.
 **161R l9** Paris se saue que no enpezarian a abrir
 **161R l10** la trinchera [?: ~111] hasta los quatro de este co-
 **161R l11** -n que espero que el duque de Lorena tendra tien-
-**161R l12** -po de entrar en la prouincia «quando»[~46] «lo»[~39] haga
+**161R l12** -po de entrar en la prouincia «quando»[~46] lo haga
 **161R l13** como puede
 
 ## Suggestions that are not counted
@@ -50,5 +50,7 @@ Made by the checking agent, or by the sense; none of these words is in the count
 
 - 160R l16: code ~80 perhaps "necessidad": "as the [need] asks it" (also in the September letter, 251R l20).
 - 160R l14: ~70 y is "gouernadores". In the letter of 23 Sept. 1674 (copy 2, 267L l7), which has a clear of the time, ~70 + y stands for "gouernadores". Added to key v6 after the check.
+- 160R l4: "Needra" is n-e-e-d-ra by the groups and is not identified. "Piedra" (stone), the older reading, is possible if the clerk wrote ne for pi.
 - 161L l22: `mir` perhaps "mariscal": Bellefond was a marshal of France.
+- 161L l24: "Mastrique" is doubtful. Both readers wavered between 13 (ri) and ~13, which has no value, and the number looks barred on the image. It is in neither figure.
 - 161R l8: "Dixon" (Dijon): code 74 stands where x is wanted, as in "fixo" and "axustar" in the letter of 29 April.

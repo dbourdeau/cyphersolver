@@ -522,7 +522,7 @@
         "by": "llm from images",
         "source": "BNE Digital, Mss/2408, viewer images 334–336",
         "image_quality": "good",
-        "notes": "Two independent AI readers. Their preferred sign identities agree in 67 of 69 positions. See transcription/settling/0505_decisions.md. Read again on 26 Dec 2026 from the image by one blind AI reader and joined by a written rule (transcription/reread_2026-12-26/)."
+        "notes": "Two independent AI readers. Their preferred sign identities agree in 67 of 69 positions. See transcription/settling/0505_decisions.md. Read again on 26 Dec 2026 from the image by the AI agent that made key v6 (not blind; not joined with the other readings), then transcribed by a second AI agent before it saw those groups: 68 of 69 groups agree, the other has the same value."
       },
       "plaintext": {
         "location": [
@@ -814,7 +814,7 @@
     {
       "date": "2026-12-26",
       "kind": "transcription",
-      "what": "The pages of the six bare letters read again from the image by blind AI readers who had neither key nor text, mixed with translated control pages, and joined with the earlier transcription by a rule written and hashed first (verification/RULE_reread.md; scripts/merge_reread.py). The May page was read by one agent only.",
+      "what": "The pages of the six bare letters read again from the image by blind AI readers who had neither key nor text, mixed with translated control pages, and joined with the earlier transcription by a rule written and hashed first (verification/RULE_reread.md; scripts/merge_reread.py). The May page was not in this round: the agent that made key v6 read it.",
       "result": "worked"
     },
     {
@@ -857,7 +857,7 @@
     {
       "date": "2026-12-26",
       "kind": "solver",
-      "what": "Translated letters aligned again with their clears, one group allowed up to ten letters, suspect codes left out of the starting values (key_build/v6/). 13 values changed, 21 entries new, 5 old sign names removed against key v5: key v6 (verification/key_v6_evidence.tsv).",
+      "what": "Translated letters aligned again with their clears, one group allowed up to ten letters, suspect codes left out of the starting values (key_build/v6/). 14 values changed (~70 added later), 21 entries new, 5 old sign names removed against key v5: key v6 (verification/key_v6_evidence.tsv).",
       "technique": [
         "EM alignment",
         "plaintext matching"
@@ -867,7 +867,7 @@
     {
       "date": "2026-12-26",
       "kind": "reading",
-      "what": "The six letters judged word by word with key v6, from the image alone: 753 of 822 (0.916), was 607 of 784. New English of all six. ~7 is used as a repeat sign like ~8 at two places; this is not proven.",
+      "what": "The six letters judged word by word with key v6, from the image alone: 751 of 822 (0.914), was 607 of 784. New English of all six. ~7 is used as a repeat sign like ~8 at two places; this is not proven.",
       "technique": [
         "key matching"
       ],
@@ -878,6 +878,12 @@
       "kind": "verification",
       "what": "An AI agent that had not made the reading counted it with its own counter and looked at six lines on the image. It found a g with two bars taken for the sign with one, and asked for the bars of 42 and 36 to be looked at again; both corrections are in the count.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "A second AI agent, which had built none of it, checked the finished folder against the scripts, the Spanish and some images. It transcribed the May page (335R) again before seeing our groups: 68 of 69 agree, the other has the same value, and all 32 words hold. It found that dias (April, 341L l6) also rests on the sense, so five counted words do, not four; that some points called new were in the earlier English; and that some supplied words were not marked. All are corrected. Where the two blind readers differed but had one sign in common, the script that joined the readings had first settled two words against the hashed rule; this was found before posting, and both are now holes.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -923,8 +929,8 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Letters read by the key alone: the six bare letters judged word by word against key v6 by scripts/judge.py (unchanged), from the image alone: 753 strict words of 822 (0.916): 9 May 238/252, 29 Jun 43/46, April f. 337 125/146, September f. 247 278/304, 29 Apr (image 343 R) 37/42, May f. 332r 32/32 (python3 -I scripts/count_keyv6.py). Four of the 752 words are plain numbers marked with a caret, known only from the sense. A second figure, not used here: at four more places the binding left one figure of a cut group and only one value fits; with them 757 of 822 (0.921). Every group of a judged line belongs to a word; a word broken across a line end is judged with the groups on both sides. Shown separately and not in the share: 1,015 of 1,045 words read from clears of the time (16 Sep, 23 Sep copy 2, 1 Sep memorandum). Earlier: 607 of 784 with key v5 (22 Dec 2026).",
-    "fraction_read": 0.916,
+    "fraction_read_source": "Letters read by the key alone: the six bare letters judged word by word against key v6 by scripts/judge.py (unchanged), from the image alone: 751 strict words of 822 (0.914): 9 May 237/252, 29 Jun 43/46, April f. 337 125/146, September f. 247 277/304, 29 Apr (image 343 R) 37/42, May f. 332r 32/32 (python3 -I scripts/count_keyv6.py). Five of the 751 words rest on a value known only from the sense: four plain numbers marked with a caret, and dias (April, 341L l6). A second figure, not used here: at four more places the binding left one figure of a cut group and only one value fits, and one word has a sign on which the readers differed and only one shape makes sense; with these five 756 of 822 (0.920). Every group of a judged line belongs to a word; a word broken across a line end is judged with the groups on both sides. Shown separately and not in the share: 1,015 of 1,045 words read from clears of the time (16 Sep, 23 Sep copy 2, 1 Sep memorandum). Earlier: 607 of 784 with key v5 (22 Dec 2026).",
+    "fraction_read": 0.914,
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
@@ -953,7 +959,7 @@
       {
         "who": "ajbeling",
         "role": "solution",
-        "note": "Andrew Beling, with AI agents: the six bare letters transcribed again by blind readers; look-alike signs told apart and tested; key v6 built; the letters judged word by word (753 of 822) and translated again",
+        "note": "Andrew Beling, with AI agents: the six bare letters transcribed again by blind readers; look-alike signs told apart and tested; key v6 built; the letters judged word by word (751 of 822) and translated again",
         "date": "2026-12-26"
       },
       {
@@ -989,9 +995,14 @@
         "detail": "none has a settled value in the letters with a clear or translation of the time. The Inventario (VII, searched 20 Dec 2026) lists no clear for these letters. A key sheet or another letter of this system with its clear would settle them."
       },
       {
-        "item": "17 words whose groups are legible but do not spell the word the sentence wants (9 May 5, 29 Jun 3, April 3, September f. 247 5, 29 Apr 1)",
+        "item": "16 words whose groups are legible but do not spell the word the sentence wants (9 May 4, 29 Jun 3, April 3, September f. 247 5, 29 Apr 1)",
         "blocker": "no-key-material",
-        "detail": "slips of the clerk, codes seen once, or bars that did not come out in the image; the sender's draft or a decipherment of the time would settle them, and none is known. One of them, gouernadores (9 May), is given by the clear of 23 Sep, found after the count was closed."
+        "detail": "slips of the clerk, codes seen once, or bars that did not come out in the image; the sender's draft or a decipherment of the time would settle them, and none is known."
+      },
+      {
+        "item": "two words with one sign on which the readers differed between two shapes: Mastrique (9 May, 161L l24, 13 or ~13) and pi- (September f. 247, 252L l2, ~n or ~72)",
+        "blocker": "needs-physical-access",
+        "detail": "a sharper image or the volume would settle them; pi- is in the second figure only, Mastrique in neither"
       },
       {
         "item": "30 words of the three clear-read letters are holes (16 Sep 2, 23 Sep 9, 1 Sep memorandum 19): words lost in the binding of the clears (f. 175r, f. 166v line ends, f. 281 materia, noticias) and words on which the two readers of a clear differ",
@@ -1077,11 +1088,11 @@
         "translation": "translation/0509.md",
         "language": "es",
         "state": "read in part",
-        "read_share": 0.944,
-        "summary": "The Prince of Condé has reached Tournai with many men and camps towards \"the bridge of Needra\" (not identified), threatening every side. So Monterrey has sent a Dutch regiment to Ghent and the cavalry to this town, and asks Villahermosa to come and command it, by Antwerp, so as to be better covered. The Viscount of Cibourg, the Marquis of Conflans and the governors are to help one another. Bellefonds is passing to Maastricht. Aluelda writes that Vaudémont has the defence of Besançon and Bourgomayne that of Dole, and that he himself holds the open country. The trench would not be opened before the fourth, so the Duke of Lorraine should have time to enter the province.",
-        "note": "read_share = strict words 238 / 252 (14 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
+        "read_share": 0.94,
+        "summary": "The Prince of Condé has reached Tournai with many men and camps towards \"the bridge of Needra\" (not identified; piedra, stone, is possible), threatening every side. So Monterrey has sent a Dutch regiment to Ghent and the cavalry to this town, and asks Villahermosa to come and command it, by Antwerp, so as to be better covered. The Viscount of Cibourg, the Marquis of Conflans and the governors are to help one another. Bellefonds is passing to «Maastricht» (the name is doubtful). Aluelda writes that Vaudémont has the defence of Besançon and Bourgomayne that of Dole, and that he himself holds the open country. The trench would not be opened before the fourth, so the Duke of Lorraine should have time to enter the province.",
+        "note": "read_share = strict words 237 / 252 (15 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
         "cipher_words": 252,
-        "holes": 14,
+        "holes": 15,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
@@ -1148,7 +1159,7 @@
         "language": "es",
         "state": "read in part",
         "read_share": 0.856,
-        "summary": "Last night Monterrey sent four ways to the duke, urging him on, and to the prince, with news that the King has made him general of the cavalry; Aluelda is maestre de campo general and \"Bourgomayne\" general de batalla. The imperial army will be on this side of the Rhine on 1 May under General Souches. Grana comes tomorrow to settle the operations of the campaign. The Prince of Orange will come soon to Mechelen, and Dutch troops of good quality arrive every day. Regiments go to Mons, Valenciennes and Cambrai.",
+        "summary": "Last night Monterrey sent four ways to the duke, urging him on, and to the prince, with news that the King has made him general of the cavalry; Aluelda is maestre de campo general and \"Bourgomayne\" general de batalla. The imperial army will be on this side of the Rhine on 1 May under General Souches. Grana comes tomorrow to settle the operations of the campaign. The Prince of Orange will come soon to Mechelen, and his «troops», of good quality, arrive every day. Regiments go to Mons, to Cambrai and probably to Valenciennes («» = supplied).",
         "note": "read_share = strict words 125 / 146 (21 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
         "cipher_words": 146,
         "holes": 21,
@@ -1169,11 +1180,11 @@
         "translation": "translation/09xx_f247.md",
         "language": "es",
         "state": "read in part",
-        "read_share": 0.914,
-        "summary": "Monterrey forwards two letters from the Duke of Arschot. The Prince of Condé was at Tournai, and his quick movement makes Monterrey fear for a stronghold of Flanders, above all Ypres. The Prince of Orange has not detached the five thousand men he spoke of for a flying camp, and the help is reduced to six squadrons of cavalry. Villahermosa is to press the Prince to keep his first resolution and to hurry the men to Ghent, where Monterrey will pass if the reports on Condé ask it. The second letter is about soldiers left wounded in a town; the Prince should say what he wants done with them.",
-        "note": "read_share = strict words 278 / 304 (26 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
+        "read_share": 0.911,
+        "summary": "Monterrey forwards two letters from the Duke of Arschot. The Prince of Condé was at Tournai, and his quick movement makes Monterrey fear for a stronghold of Flanders, above all Ypres. The Prince of Orange has not detached the five thousand men he spoke of for a flying camp, and the «provision» is reduced to «six» squadrons of cavalry («» = supplied). Villahermosa is to press the Prince to keep his first resolution and to hurry the men to Ghent, where Monterrey will pass if the reports on Condé «ask» it. The second letter is about soldiers left wounded in a town; the Prince should say what he wants done with them.",
+        "note": "read_share = strict words 277 / 304 (27 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
         "cipher_words": 304,
-        "holes": 26,
+        "holes": 27,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
@@ -1222,7 +1233,7 @@
         "language": "es",
         "state": "read in part",
         "read_share": 0.881,
-        "summary": "The Marquis of Grana arrived last night, sent by the Emperor to settle the operations of this campaign. Monterrey has sent a courier to \"Salinas\" to ask the Prince of Orange to tell him the fixed day of his coming. The text runs on to a folio not held here.",
+        "summary": "The Marquis of Grana arrived last night, sent by the Emperor to settle the operations of this campaign. Monterrey has sent a courier to \"Salinas\" to ask the Prince of Orange to tell him the fixed day of his coming. The text runs on to image 344 L, whose two cipher lines were read by one reader and are not counted.",
         "note": "read_share = strict words 37 / 42 (5 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
         "cipher_words": 42,
         "holes": 5,
@@ -1356,7 +1367,7 @@
         "cipher_words": 32,
         "holes": 0,
         "summary": "The imperial army should move up to the side of Trier, and the Spanish army together with the Dutch one should do what is fitting according to the movements of the enemy.",
-        "note": "read_share = strict words 32 / 32 (0 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md); this page was read again by one AI agent only. No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
+        "note": "read_share = strict words 32 / 32 (0 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the reading of the AI agent that made key v6 (transcription/reread_2026-12-26/README.md); a second AI agent transcribed the page again before seeing it, and all 32 words hold. No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
@@ -1375,6 +1386,6 @@
       "verification/key_v5.tsv",
       "verification/key_v6.tsv"
     ],
-    "notes": "Six held-out tests passed: H1 0.775, H2 0.791, H3 0.904, H4 0.8189, H5 0.8464, H6 0.8622 (bar 0.70, set in advance). The key v5 count was rerun on 22 Dec 2026 by an AI agent that did not build it; it reproduced 598/797 and found third calls that match a reading but were not applied (the calls file and the merged files write 'no group' and joined groups differently). Corrected the same day: nine more calls applied (76 of 88) and the strict count (every group of a judged line belongs to a word): 616 of 797; after two older faults found by the independent rerun were corrected (unread stretches holding square brackets read as words; K0509-07 applied at the wrong dispute), 607 of 784. Most of the rise is words broken across a line end, which the earlier judge could only count as holes because these readings write such a word whole on one line (reading/strict_count_changes_2026-12-22.tsv). No person has checked the transcriptions, keys, readings or translations. Images: BNE Digital, licence CC BY 4.0 as given on the record; no image is in this folder. On 26 Dec 2026 the six letters were transcribed again and judged with key v6: 752 of 822. An AI agent that had not made the reading counted it with a counter of its own; its corrections are in the figure. After the count was closed, ~70 was found to be gouernador in the clear of 23 Sep (key v6 has only goue); it would give one more word and is not counted."
+    "notes": "Six held-out tests passed: H1 0.775, H2 0.791, H3 0.904, H4 0.8189, H5 0.8464, H6 0.8622 (bar 0.70, set in advance). The key v5 count was rerun on 22 Dec 2026 by an AI agent that did not build it; it reproduced 598/797 and found third calls that match a reading but were not applied (the calls file and the merged files write 'no group' and joined groups differently). Corrected the same day: nine more calls applied (76 of 88) and the strict count (every group of a judged line belongs to a word): 616 of 797; after two older faults found by the independent rerun were corrected (unread stretches holding square brackets read as words; K0509-07 applied at the wrong dispute), 607 of 784. Most of the rise is words broken across a line end, which the earlier judge could only count as holes because these readings write such a word whole on one line (reading/strict_count_changes_2026-12-22.tsv). No person has checked the transcriptions, keys, readings or translations. Images: BNE Digital, licence CC BY 4.0 as given on the record; no image is in this folder. On 26 Dec 2026 the six letters were transcribed again and judged with key v6: 751 of 822. An AI agent that had not made the reading counted it with a counter of its own; its corrections are in the figure. ~70 = gouernador was added to key v6 after that check, from the clear of 23 Sep; it gives one of the 751 words."
   }
 }

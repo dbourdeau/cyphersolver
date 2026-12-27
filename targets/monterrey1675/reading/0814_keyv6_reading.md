@@ -24,7 +24,7 @@ part of the lines on the images. No person has checked it.
 **151R l12** inquietud de Bretana tomasse el cue-
 **151R l13** -rpo que por aca nos quieren persua-
 **151R l14** -dir las [?: 150] mas uecinas era un
-**151R l15** principio en que podiamos fundar muy
+**151R l15** principio en que «podiamos»[25|26: the rule keeps 26; 25 = a by the sentence] fundar muy
 **151R l16** crecidas consequencias pero boluien-
 **151R l17** -do la cara a los pocos «medios»[supplied] con que V.E.
 **151R l18** se halla no tengo consuelo pues
@@ -37,31 +37,31 @@ part of the lines on the images. No person has checked it.
 **151R l25** -ar con el desseo de que sean de algun u-
 **152L l1** -til en el seruicio de V.E. para no desesperar
 **152L l2** «del»[gutter] remedio aunque conozco lo poco que «cuydan»[gutter]
-**152L l3** «estos»[supplied] «senores»[supplied] de que le aya {Aora han}
+**152L l3** estos «senores»[supplied] de que le aya {Aora han}
 **152L l4** {nombrado por Plenipotenciarios de los Tra-}
 **152L l5** {tados de Paz al Marq.s de Manzera, Don}
 **152L l6** {Pedro Ronquillo, y Consejero Cristyn,} y
 **152L l7** «el»[gutter] primero ua poniendo en el «tablero»[gutter]
 **152L l8** tales «ideas»[supplied] las que no se que iuycio
 **152L l9** hacer dellas ni que motiuo han tenido para «dexar»[gutter]
-**152L l10** fuera a don Manuel de Lira que fue en «el»[gutter]
-**152L l11** consulta tan desnudo de botos que so-
+**152L l10** fuera a don Manuel de Lira que fue en «la»[gutter]
+**152L l11** consulta tan «desnudo»[63|69: both readers left the sign open; 69 = nu by the sentence] de botos que so-
 **152L l12** -lo el almirante le puso en buen lugar «y a»[gutter]
-**152L l13** la iunta le faltaron todos el corre u-
+**152L l13** la iunta le faltaron todos el corre «u-»[25|23: left open; 23 = u by the sentence]
 **152L l14** -na muy mala constelacion como les
 **152L l15** sucedera a todos los que «siruieren»[supplied]
 **152L l16** bien [?: flourish]
-**152L l17** y no dudo que en el paraxe en que «se»[gutter]
+**152L l17** y no dudo que en el paraxe en que «V.E.»[gutter]
 **152L l18** se halla mirara con carino a [?: at]
 **152L l19** aunque no tenga todo lo que necessita para «con-»[gutter]
-**152L l20** «-cluyr»[gutter] aquel sitio pues desseando a-
-**152L l21** «-traer»[supplied] a un comuate a los «enemigos»[supplied] no «pue-»[gutter]
+**152L l20** -cluyr aquel sitio pues desseando a-
+**152L l21** «-traer»[supplied] a un comuate a los «enemigos»[supplied] no pue-
 **152L l22** «-de»[gutter] «hauer»[cax/cox] medio mas eficaz para ello y sobre [?: s]
 **152L l23** no permite mi buena ley y amistad de-
-**152L l24** -xar de acordar a V.E. quanto «conuie-»[supplied]
+**152L l24** -xar de acordar a V.E. quanto conuie-
 **152L l25** «-ne»[supplied] persistir en formar dos «cuerpos»[gutter]
 **152L l26** pues sin esto se auentura mucho qualquiere «o-»[gutter]
-**152L l27** «-peracion»[gutter] grande que se emprenda ni «re-»[gutter]
+**152L l27** -peracion grande que se emprenda ni «re-»[gutter]
 **152R l1** poco puedo dudar que con la esperien-
 **152R l2** -cia del ano passado se dexe de uen-
 **152R l3** -cer el principe de Orange si camina con la buen-
@@ -89,10 +89,13 @@ part of the lines on the images. No person has checked it.
 ## Suggestions that are not counted
 Made by the checking agent, or by the sense; none of these words is in the count.
 
+- 151R l11-16, with punctuation: "y cierto que, si la inquietud de Bretaña tomasse el cuerpo que por aca nos quieren persuadir las [150]s mas uecinas, era un principio en que podiamos fundar muy crecidas consequencias". The plural "las [150]s mas uecinas" is the subject of "quieren"; "era un principio" goes with the unrest.
 - 151R l14: code 150 perhaps "noticias": the code list is roughly alphabetical here (148 ningun, 151 nunca).
 - 152L l10: "en la consulta": the cut group begins with 6 (60 = la).
+- 152L l11: "desnudo": both readers left the third group open between 63 (lo) and 69 (nu). Only 69 makes a word. It counts in the second figure, not in the main one.
+- 151R l15, 152L l13: both readers wavered between two signs, 25 and 26, 25 and 23. Only "podiamos" and "u-na" make words. They count in the second figure, not in the main one.
 - 152L l12: "y en la iunta": the cut group may begin with t (te = en).
 - 152L l17: "V.E. se halla": the cut group begins with 1 (194 = V.E.).
 - 152L l18: "a At[h]", the town: a and t are given, the end is cut.
-- 152L l27: "ni tan-poco" is possible: the page shows 5 and one more group.
-- 152L l24, l25: "conuie-ne": the first half is given by the key.
+- 152L l27: "ni tan-poco puedo dudar" is possible: the page shows 5 and one more group after "ni".
+- 152L l24, l25: "conuie-ne": the second half is cut in the binding.
