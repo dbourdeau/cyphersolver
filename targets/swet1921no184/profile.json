@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no184",
+ "title": "SWET radiogram no. 184, Lev Karakhan (Moscow) to Yuri Lutovinov (Berlin), 8 May 1921 (catalogue 12683)",
+ "documents": [
+  {
+   "id": "12683",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Heading and closing date/serial/signature in clear; no decipherment on the sheet."
+   },
+   "read": "read in part",
+   "date": "1921-05-08",
+   "year": 1921,
+   "shelfmark": "NARA, RG 59, M316, roll 42, frame 0611",
+   "route": "Lev Karakhan (Moscow) -> Yuri Lutovinov (Berlin)",
+   "places": {
+    "from": "Moscow",
+    "to": "Berlin"
+   },
+   "pages": 1,
+   "length": {
+    "tokens": 180,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/message/nara-rg59-m316-r42-0611-4-unidentified",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Verbatim transcription from WWI Cipher Repository (ww1ciphers.com), visually verified digit-for-digit against NARA M316 roll 42 frame 0611; trailing webpage footnote superscript '1' on 106971 stripped."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: two-figure Russian table (targets/swet1921/key.tsv, unchanged), then an existing 23-column transposition (order 059 from targets/swet1921/pool.tsv).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Listed as undeciphered by the WWI Cipher Repository (catalogue 12683). Both the Russian letter table (key.tsv) and column order 059 (pool.tsv, M42-0869_02) were already in targets/swet1921/."
+  },
+  "inputs": [
+   "transcription",
+   "sibling key",
+   "images"
+  ],
+  "attack": "sibling key",
+  "human_role": "Selected target, directed NARA M316-042-0611 microfilm check, and reviewed reading, controls, and package (João Costa, joaocpst-code).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "what": "Decoded early (15009 06160 -> 059, 180) and late (19099 23330 -> 059, 180, reversed order-then-length) indicators and applied existing Order 059 (targets/swet1921/pool.tsv, w=23) and targets/swet1921/key.tsv directly.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Visually verified all 42 five-digit groups against NARA M316 roll 42 frame 0611 (catalog.archives.gov), confirming that the 3 damaged words stem from typed digits 35742 and 03855 on the intercept sheet.",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Zero-leakage external controls against targets/swet1921/dvp.u32.gz: 0/5,000 random w=23 orders (z=+8.59), 0/5,000 shuffled CTs (z=+8.71), and 0/20 SA refits (z=+3.13) reach the observed score (-0.039092).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Applied the already-known Russian SWET letter table (targets/swet1921/key.tsv) and existing column order 059 (targets/swet1921/pool.tsv, w=23, M42-0869_02, Craig Vander Galien) directly to catalogue 12683.",
+  "key_file": "key.json",
+  "contribution": [
+   "sender or date identified"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.85,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 17 of 20 Russian cipher words stand whole verbatim (90/90 pairs mapped, 0 unmapped); 3 words have source-sheet digit slips (реихенбахсе, лихтерфеияде, одрн).",
+  "gaps": [
+   {
+    "item": "3 of 20 words with a single wrong or extraneous cipher pair (Рейхенбах, Лихтерфельде, один)",
+    "blocker": "illegible",
+    "detail": "Confirmed typed as 35742 and 03855 on NARA M316 roll 42 frame 0611; resolving original digits would require a second intercept copy."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "Russian SWET letter table, decimal table, DVP language model, and column order 059 in targets/swet1921/pool.tsv, used unchanged"
+   },
+   {
+    "who": "lasry",
+    "role": "transcription",
+    "note": "transcription of NARA M316 roll 42 frame 0611 in the WWI Cipher Repository (ww1ciphers.com), verified against the film and used unchanged"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue entry 12683"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "application of known key 059, film verification on M316-042-0611, reading, translation, and external controls, with Antigravity (Gemini Neon)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "12683",
+    "label": "Moscow to Berlin, radiogram 184 (8 May 1921)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.txt",
+    "language": "ru",
+    "cipher_words": 20,
+    "holes": 3,
+    "read_share": 0.85,
+    "summary": "Comintern payment order from Mikhail Kobetsky (Moscow) to 'Thomas' (Jakob Reich, Berlin), via Karakhan and Lutovinov, instructing him to pay 4,000 marks to Frau Reichenbach at Berlin-Lichterfelde West, Karlstrasse 1 (serial Nr. 151).",
+    "reading_review": {
+     "grade": "A",
+     "by": "João Costa (joaocpst-code) assisted by Antigravity (Gemini Neon)",
+     "reader_kind": "person assisted by model",
+     "independent": false,
+     "date": "2026-12-27",
+     "note": "Complete, coherent Comintern payment instruction; 17 of 20 Russian cipher words stand whole verbatim, 3 contain single-digit source-sheet slips verified on M316-042-0611."
+    }
+   }
+  ]
+ }
+}
