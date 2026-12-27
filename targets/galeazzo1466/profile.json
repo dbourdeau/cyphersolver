@@ -1,0 +1,299 @@
+{
+ "schema_version": 1,
+ "target": "galeazzo1466",
+ "title": "Two cipher pieces of Galeazzo Maria Sforza in France, winter of 1465-66 (ASMi, Potenze sovrane, scat. 1458, nos. 149 and 186; no. 149 is part of catalogue 4415)",
+ "documents": [
+  {
+   "id": "no149",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Galeazzo Maria Sforza, scatola 1458, no. 149r",
+   "date": "16 January 1466, Beaurepaire",
+   "year": 1466,
+   "country": "France",
+   "route": "Galeazzo Maria Sforza, Beaurepaire -> Bianca Maria Visconti, his mother",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf."
+   },
+   "length": {
+    "tokens": 273,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Portale Archivi Nazionali, unit 20556078, view 11",
+    "image_quality": "good",
+    "notes": "One AI reader (Claude Opus 5.6); first transcription hashed before any key trial; no blind second reader."
+   }
+  },
+  {
+   "id": "no186",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Galeazzo Maria Sforza, scatola 1458, no. 186r",
+   "date": "undated on the leaf; winter of 1465-66, from its place in the box",
+   "year": 1466,
+   "country": "France",
+   "route": "Giovanni Pietro Panigarola's news, sent on by Count Galeazzo -> recipient not read",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "Decipherment of the time in lighter ink at the foot of the same leaf."
+   },
+   "length": {
+    "tokens": 72,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Portale Archivi Nazionali, unit 20556078, view 91",
+    "image_quality": "good",
+    "notes": "One AI reader (Claude Opus 5.6); first transcription hashed before any key trial; no blind second reader."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two different homophonic alphabets, no word division. No. 149: 35 shapes, 33 with a value, one of them a double letter (ss); two signs seen once each have no value and may be word signs. No. 186: 32 shapes, 30 with a value.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 35,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "sibling_key": "none known; eight Milanese keys of the repository compared, no match",
+  "notes": "distinct_symbols is that of no. 149."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "No. 186 only: decipherment of the time on the leaf. No. 149: none found. Mandrot-Samaran IV and Manfredini 2018 not consulted.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout set the targets and the rules; the agent transcribed, solved and wrote up. No person has checked the signs.",
+  "tools": [
+   "verification/solve.c",
+   "verification/align186.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Nos. 149r (273 signs, 35 shapes) and 186r (72 signs) transcribed from the portal images and hashed with a protocol before any key trial.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "No. 186: the decipherment of the time on the leaf aligned sign by sign; 52 of 55 places of repeated signs keep one value; best of 1,000 rotated or shuffled alignments 26.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "No. 149, first version of the solver (four-letter model only): collapsed to strings of one letter.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "No. 149 with a letter-frequency penalty and no triple letters: all 8 seeds reach the same solution at -561.42 (36 of 64 restarts), running Italian.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Ten controls with the signs of no. 149 in shuffled order, same effort: -723.58 to -779.75.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Four signs seen once set from the words (f, b, ss, q); word division; three transcription changes listed in NOTES.md; signs ff and ut left without a value.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Eight Milanese keys of the repository compared by eye with the recovered values, after the solution: none agrees as a whole. The shuffled-key stage of the protocol was not run.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Ilardi III starts on 11 March 1466; Ghinzoni 1890 searched in full text, no sentence of the letter. Mandrot-Samaran IV and Manfredini 2018 not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No. 149, the longer piece, from its ciphertext alone. No. 186 from the decipherment of the time on the same leaf (see parts).",
+  "parts": [
+   {
+    "label": "no. 149",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial"
+   },
+   {
+    "label": "no. 186",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial"
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.96,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Bold words of reading_149.md (58 of 60) and reading_186.md (14 of 15): 72 of 75. The signs ff and ut, and the two closing signs of no. 186 taken as one word, are counted as unread.",
+  "key": "partial",
+  "key_evidence": "No. 149: same solution from 8 seeds, far above ten shuffled controls. No. 186: note of the time on the leaf.",
+  "verification": [
+   "matched control",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "project",
+  "notes": "One AI reader, no blind second transcription. docs/_validate.py not run (numpy absent). No claim that the texts are unpublished.",
+  "gaps": [
+   {
+    "item": "signs ff (line 3) and ut (line 5) of no. 149, one place each",
+    "blocker": "open-codes",
+    "detail": "the sentence does not fix them; nos. 116-117 and 128 of the same box may use the same key"
+   },
+   {
+    "item": "two closing signs of no. 186",
+    "blocker": "open-codes",
+    "detail": "the note of the time has nothing for them; perhaps nulls"
+   },
+   {
+    "item": "Mandrot-Samaran IV and Manfredini 2018 not consulted; nos. 116-117 and 128 not looked at",
+    "blocker": "workable",
+    "detail": "a library copy; other digital units of the same portal"
+   },
+   {
+    "item": "no blind second transcription",
+    "blocker": "workable"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "transcription, keys, readings and English, with Claude agents"
+   }
+  ],
+  "key_file": "key_149.tsv",
+  "texts": [
+   {
+    "doc": "no149",
+    "label": "No. 149: Galeazzo Maria to his mother, 16 January 1466",
+    "transcription": [
+     "transcription_149.txt"
+    ],
+    "decryption": [
+     "decryption_149.txt"
+    ],
+    "reading": [
+     "reading_149.md"
+    ],
+    "translation": [
+     "translation_en.md"
+    ],
+    "language": "it",
+    "state": "read",
+    "summary": "He asks his mother that those who are to be sent to France come without a superior and without a head, and that when one is given to them it be neither of the two she had named in her cipher note.",
+    "cipher_words": 60,
+    "holes": 2,
+    "read_share": 0.967,
+    "cipher_markup": "**"
+   },
+   {
+    "doc": "no186",
+    "label": "No. 186: news of Panigarola",
+    "transcription": [
+     "transcription_186.txt"
+    ],
+    "decryption": [
+     "decryption_186.txt"
+    ],
+    "reading": [
+     "reading_186.md"
+    ],
+    "translation": [
+     "translation_en.md"
+    ],
+    "language": "it",
+    "state": "read in part",
+    "summary": "One phrase in cipher: fear of blame from the 'Venetian swine', who lie heavy on his stomach, and from other Italian nations. Deciphered at the time on the same leaf.",
+    "cipher_words": 15,
+    "holes": 1,
+    "read_share": 0.933,
+    "cipher_markup": "**"
+   }
+  ]
+ }
+}
