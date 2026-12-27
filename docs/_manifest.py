@@ -3352,7 +3352,7 @@ PAGES = [
          rights='Archivio Apostolico Vaticano, via DECODE R72'),
     dict(slug='dutour1603', footer_date='December 2026', label='Henri IV to du Tour 1602&ndash;03', year='October 1602 to April 1603', y=1603.28, place='France &rarr; Scotland', st='partial', stt='key from adjacent plaintext &middot; partial',
          title='Henri IV and Villeroy to the baron du Tour in Scotland, 1602&ndash;1603',
-         blurb='Eleven days after the death of Elizabeth I, the King of France asks his ambassador in cipher whether James still wants his son to marry the daughter of France, and to risk nothing. The next pages of the last letter gave the key; it reads five letters in part, 3,137 of 3,484 cipher words. Contributed by Joshua Farrow.',
+         blurb='Eleven days after the death of Elizabeth I, the King of France asks his ambassador in cipher whether James still wants his son to marry the daughter of France, and to risk nothing. The next pages of the last letter gave the key; it reads five letters in part, 3,151 of 3,482 cipher words. Contributed by Joshua Farrow.',
          quote='To find out whether he still desires it, as he showed you when you spoke to him of it',
          rights='Biblioth&egrave;que nationale de France, fran&ccedil;ais 20651, via Gallica; transcriptions, keys and readings by Joshua Farrow (issues #3974 and #4131-#4134, CC BY 4.0)'),
     dict(slug='dandini1580r73', label='Como to Dandini, August 1580', year='1580', y=1580.6, place='Rome &rarr; Paris', st='partial', stt='read in part',

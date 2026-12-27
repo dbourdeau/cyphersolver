@@ -37,6 +37,18 @@ The author posted every place of eight open numbers and names (issue #3929, 25 D
 | 35 | possibly the Earl of Melville | open |
 | 31 | Portland or Robert Pringle | open |
 | 94 | the peers | guess |
+| Watson | the Treasury (its commissioners) | probable (strong) |
+| Mill | the Scots army | probable |
+| Blackwood | a younger brother in a dispute, helped by Tullibardine (21) | open |
+| Scot | one place only, beside 26, also one place only | open |
+
+The last four rows are from issue #3929, 27 Dec 2026 (warrofua, with Gemini and, for the registers, Codex), again with every place in the Advocate's letters:
+
+- **Watson**, pp. 262, 323, 325, 575 and 576. Annandale (13), a lord of the Treasury, is "a friend of Mr Watson's" in the matter of Sir Thomas Kennedy, whose cause was with the King about his tack-duty (p. 311). In 1700 "if 55 could leave Watson, there is room" fits Argyle, who sat on the Treasury commission.
+- **Mill**, two places in one letter, pp. 323-324: "Mr Mill is not in good case". Argyle wrote on 10 July 1697 that "the army is in a mean condition" (p. 317).
+- **Blackwood**, pp. 325 and 363. The contributor went through the 66 entries of the Privy Council for July 1697 (spcr.ac.uk, A1697/7/1-35 and D1697/7/1-31) and found no dispute of two brothers. Johnston against Johnston in the Court of Session, 29 July 1697 (Fountainhall, vol. I, p. 790; Morison, p. 6781), is a parallel only. The letter does not say that the case was before the Council.
+
+These values rest on the sense too: no count changes, and nothing enters the key.
 
 4 stays open between the two men called Sir Patrick Hume.
 
@@ -141,7 +153,8 @@ The author posted every place of eight open numbers and names (issue #3929, 25 D
 - [x] known-keys: the editor's notes; Seafield's and Ormiston's lists are different.
 - [x] print: the edition of 1774; Riley 1979 not seen.
 - [x] key-rebuild: eight open numbers and names compared in all letters of the Advocate in the book (table by the author, 25 Dec 2026); proposals only.
-- [ ] retry: the other names (Watson, Blackwood, Neill, Scot, Mill, Ellei, Moasman, Dewar, Lawson, Man) and 5, 19, 26, 37, 41, 44, 77 in the same way.
+- [x] retry: Watson, Mill, Blackwood and Scot, all places compared (issue #3929, 27 Dec 2026): two probable, two open.
+- [ ] retry: the other names (Neill, Ellei, Moasman, Dewar, Lawson, Man) and 5, 19, 26, 37, 41, 44, 77 in the same way.
 - [ ] physical: the manuscripts are not located.
 
 ## Who
