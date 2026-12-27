@@ -1,0 +1,15 @@
+Checks made by the contributor for this folder, 27 Dec 2026. The readings were known before the check.
+Model: Spanish letter sequences of order 4 from Don Quijote (Project Gutenberg #2000), no spaces, k and w folded (log score per letter). Each run in cipher is scored by itself. A key is the starting letters of the four rows.
+
+1. t1 alone (51 groups), all 456,976 keys: V, O, E, S is the best, -3.003; next V, O, E, W, -3.777.
+2. t2 alone (84 groups), all 456,976 keys: V, O, E, S is the best, -1.889; next V, O, E, W, -3.199.
+3. Both together: V, O, E, S, -2.287; next V, O, E, W, -3.406.
+4. Best of 2000 keys with random starting letters: t1 -6.180, t2 -5.085, both -5.690.
+5. Best of 2000 keys with the 100 values shuffled: t1 -6.417, t2 -6.502, both -6.998.
+6. Second reading. On 27 Dec 2026 an AI model copied the 135 groups again from the scans and saved the copy before opening the transcriptions. None differs. See Limits in NOTES.md for how blind it was.
+
+Figures 1 to 5 come from key_test.py in this folder:
+  python key_test.py quijote.txt
+The text of Don Quijote is Project Gutenberg #2000; the same file is in the Zenodo record. The random keys use a fixed seed.
+
+Earlier check of t2, 23 Dec 2026 (then ahsedena1914/73-p047, with the tabla.js and lm.js scripts of the Zenodo record): an exhaustive search on its first 42 groups alone gives V, O, E, S, -2.159, and the other 42 groups score -1.632 with that key.
