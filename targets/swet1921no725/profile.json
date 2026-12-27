@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no725",
+ "title": "SWET radiogram no. 725, Stefan Brodowski (Berlin, relaying Ionov) to Georgy Chicherin (Moscow, for Lev Kamenev), 2 August 1921 (catalogues 12697 and 9187)",
+ "documents": [
+  {
+   "id": "12697",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Heading and BRODOWSKI signature in clear; no decipherment on the sheet."
+   },
+   "read": "read",
+   "date": "1921-08-02",
+   "year": 1921,
+   "shelfmark": "NARA, RG 59, Central Decimal File 861.00, M316, roll 44, frame 0498 (lower message, Funkspruch Nr. 725)",
+   "route": "Stefan Brodowski (Berlin, relaying Ionov) -> Georgy Chicherin (Moscow, for Lev Kamenev)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 1,
+   "length": {
+    "tokens": 80,
+    "distinct": 80,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.ww1ciphers.com/message/nara-rg59-m316-r44-0498-2-unidentified",
+    "corrections": 2,
+    "image_quality": "good",
+    "notes": "All 80 printed five-figure groups (opener 42688, counters 00025/00050/00075, and 76 body groups) verified digit-for-digit on 4x zoomed crops of NARA M316-044-0498.jpg, correcting two WWI Cipher Repository web-transcript slips (16662 -> printed I6862, confirmed by CAW-WBH #9187; 400001 -> printed 40000.-)."
+   }
+  },
+  {
+   "id": "9187",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Sibling Polish handwritten reception of Funkspruch Nr. 725 (2 August 1921, relay 25); stripping garbled counter 00250 and copying repeat 35595 03417 yields 76 aligned body groups that independently decode under Order 028 (+0.6334, z=+16.70)."
+   },
+   "read": "read",
+   "date": "1921-08-02",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 2, PDF pp. 77-78 (ff. 216-217, relay 25)",
+   "route": "Stefan Brodowski (Berlin, relaying Ionov) -> Georgy Chicherin (Moscow, for Lev Kamenev)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 2,
+   "length": {
+    "tokens": 82,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/swet_open/transcripts/9187.txt",
+    "image_quality": "fair",
+    "notes": "Cross-checked group-by-group against NARA M316-044-0498; confirms 16862 (line 4, group 4) and 61247, and shares the original Berlin encoding of наченают (63=че)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: frozen two-figure Russian table (targets/swet1921/key.tsv, unchanged), followed by 29-column columnar transposition Order 028 (tail ..., 2, 5; a = b = 028, c = e = 356).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogue #12697 is listed as Not deciphered on ww1ciphers.com and never appeared on David Oranchak's 21 Dec 2026 blog page; sibling witness #9187 is explicitly listed as 'not read' on Oranchak's page. Order 028 is absent from pool.tsv, catalogue.tsv, orders.tsv, and all targets/swet* directories (Oranchak's 21 Dec 2026 page published Order 028 [..., 2, 5] on companion #9173 without a PR; targets/brodowski1921no582 of 26 Dec 2026 used the swapped-tail variant [..., 5, 2] on nos. 582 and 586)."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "João Costa (joaocpst-code) directed target selection, NARA scan verification, historical identification, and validation; Antigravity (Gemini Neon) verified all 80 printed groups on zoomed crops of M316-044-0498.jpg, recovered the 29-column Order 028 (..., 2, 5) ciphertext-only, aligned sibling witness #9187, and ran zero-leakage controls.",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Visually verified all 80 printed five-figure groups on 4x zoomed crops of NARA M316-044-0498.jpg, correcting two WWI Cipher Repository web-transcript errors (16662 -> printed 16862; 400001 -> printed 40000.-) and cross-checking all 76 body groups against Polish sibling witness #9187.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Indicators give Order 028 and exact length 356 (12x29+8); odd-width 29-column SA against frozen targets/swet1921 DVP+contacts recovered Order 028 (..., 2, 5) ciphertext-only (+1.037729, 0/178 unmapped signs), outperforming the swapped-tail [..., 5, 2] variant of brodowski1921no582 (+0.405965) by +0.6318.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Zero-leakage external controls on #12697: 5,000 random 29-col orders (0/5000, z=+19.04), 5,000 shuffled CTs (0/5000, z=+19.22), 20 search-matched SA refits of 48x25,000 steps (0/20, z=+48.27, max -0.4872 vs obs +1.0377), plus blind cross-checks on #9173 (+0.8813, z=+28.40) and cleaned sibling #9187 (+0.6334, z=+16.70).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Full 29-column transposition Order 028 (..., 2, 5) recovered ciphertext-only with frozen targets/swet1921/key.tsv unchanged, yielding the first decipherment of Catalogue #12697 and sibling #9187 (Order 028 is absent from pool.tsv and targets/swet*; prior blog publication by Oranchak covered #9173 only, and brodowski1921no582 used the swapped-tail [..., 5, 2] variant).",
+  "key_file": "order_028.txt",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.977778,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Exact word-by-word comparison of unedited decryption.txt (NARA M316-044-0498) against reading.md: 44 of 45 words (97.78%) stand whole verbatim with 0/178 unmapped signs (елементы counted exact because key.tsv lacks э; sole non-verbatim word is наченают for начинают, encoded identically via 63=че in both #12697 and #9187).",
+  "gaps": [
+   {
+    "item": "1 of 45 words (наченают for начинают)",
+    "blocker": "illegible",
+    "detail": "Original 1921 sender spelling/encoding using single-sign syllable 63=че (key.tsv has no чи), confirmed identically in both NARA #12697 and CAW-WBH #9187; zero transmission corruptions on M316-044-0498."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "statistical test",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "model": "Frozen external targets/swet1921 PMI+contacts+DVP SSSR 4-gram (control.py)",
+   "file": "decryption.txt",
+   "tokens": 178,
+   "types": 63,
+   "tokens_per_type": 2.825,
+   "score": 1.037729,
+   "nulls": {
+    "random_key": {
+     "n": 5000,
+     "mean": -1.8528,
+     "sd": 0.1518,
+     "z": 19.04,
+     "p": 0.0
+    },
+    "shuffled_refit": {
+     "n": 20,
+     "mean": -0.5658,
+     "sd": 0.0332,
+     "max": -0.4872
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random 29-col keys: z=+19.04 (0/5000); 5,000 shuffled CTs under Order 028: z=+19.22 (0/5000); 20 search-matched SA refits (48x25,000 steps): z=+48.27 (0/20, margin +1.6035). Blind cross-checks: #9173 (+0.8813, z=+28.40) and cleaned sibling #9187 (+0.6334, z=+16.70)."
+  },
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "Frozen SWET-RU letter table, indicator decimal table, contacts, and DVP 4-gram model of targets/swet1921 used unchanged."
+   },
+   {
+    "who": "lasry",
+    "role": "pointer",
+    "note": "WWI Cipher Repository listing for nara-rg59-m316-r44-0498-2-unidentified."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entries 12697 and 9187."
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "NARA M316-044-0498 scan verification, ciphertext-only recovery of 29-column Order 028 (..., 2, 5), sibling witness #9187 alignment, reading, translation, and zero-leakage controls, with Antigravity (Gemini Neon)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "12697",
+    "label": "Brodowski (relaying Ionov) to Chicherin (for Kamenev), SWET radiogram 725 (2 August 1921)",
+    "state": "read",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "Russian",
+    "cipher_words": 45,
+    "holes": 1,
+    "read_share": 0.977778,
+    "summary": "Ionov in Berlin urges Lev Kamenev (Chairman of VK Pomgol) to reply to Nos. 716 and 721, warning that monarchist ('Black') and White émigré elements are latching onto famine relief for lack of contact with Moscow's committee, and requesting the swift arrival of committee delegates, especially Maxim Gorky.",
+    "reading_review": {
+     "grade": "A",
+     "by": "João Costa (joaocpst-code) with Antigravity (Gemini Neon)",
+     "reader_kind": "person assisted by model",
+     "independent": false,
+     "date": "2026-12-27",
+     "note": "Coherent 45-word Russian radiogram with 0/178 unmapped signs and 44/45 words exact verbatim; the single non-verbatim word (наченают) is shared by both independent witnesses."
+    }
+   }
+  ]
+ }
+}
