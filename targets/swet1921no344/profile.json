@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "target": "swet1921no344",
+  "title": "Soviet SWET cipher radiogram no. 344, Pyotr Voykov (Moscow) to Berlin Polpredstvo, 15 July 1921 (Catalogue 6252)",
+  "documents": [
+    {
+      "id": "6252",
+      "read": "read in part",
+      "date": "1921-07-15",
+      "year": 1921,
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 3, folio 326, PDF p. 47 (Moscow no. 252, Polpred no. 344)",
+      "country": "Soviet Russia",
+      "route": "Pyotr Voykov (Moscow) -> Soviet Plenipotentiary Representation (Berlin)",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear German/French routing preamble survives; cipher body previously unread (listed as not read in David Oranchak's 107-wire SWET survey)."
+      },
+      "length": {
+        "tokens": 314,
+        "distinct": 73,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=47",
+        "image_quality": "good",
+        "notes": "Typed Polish intercept slip preserved verbatim in transcription.txt: opener 26084 + 120 body groups + 4 exact 25-group counters (00025..00100), physically scissored directly below 12019 (590 of 628 payload digits survive; 3 six-digit printed groups 300094/632023/973409 and 5?174 preserved verbatim and normalized transparently in replay.py)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "syllabic",
+      "transposition"
+    ],
+    "summary": "SWET 1921 Soviet 2-digit Russian dinome substitution (unchanged frozen targets/swet1921/key.tsv) followed by newly recovered novel width-20 columnar transposition Order 066, signalled by early SWET decimal indicators 37146 (066) and 51348 (128, hundreds digit off by 5 for true length 628).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 100,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked Catalogue #6252, all 85 known 1921 column orders across targets/swet1921, swet1921_latin, anchar1921, live GitHub PRs/issues, and David Oranchak's 107-wire SWET survey (explicitly listed as not read) on 27 December 2026 (PRIOR_ART.md)."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "João Costa (joaocpst-code) directed target selection, forensic verification, and package validation; Antigravity (Gemini Neon) extracted p. 47 from CAW-WBH I.301.8.660/3, identified the 38-digit bottom scissor truncation, recovered novel width-20 Order 066 via masked FULL_TB simulated annealing, verified 31/31 cut-column half-digit consistency and exact 18,215,000 gold-rouble arithmetic, and ran all zero-leakage controls.",
+    "models": [
+      "Antigravity (Gemini Neon)"
+    ],
+    "tools": [
+      "replay.py",
+      "control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-27",
+    "last_date": "2026-12-27"
+  },
+  "solution": [
+    {
+      "date": "2026-12-27",
+      "kind": "transcription",
+      "what": "Transcribed typed Polish intercept CAW-WBH I.301.8.660/3 p. 47 verbatim (120 body groups + 4 counters) and audited 2x zoomed crops of 300094, 5.174, 632023, 973409, 90426, and the physically scissored bottom edge below 12019.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "key-structure hypothesis"
+      ],
+      "what": "Recognized physical bottom truncation (590 of 628 payload digits surviving) and recovered novel width-20 transposition Order 066 [5,12,17,0,7,14,16,1,8,11,4,3,6,18,19,15,13,9,2,10] ciphertext-only via masked SWET-TB Numba SA against unchanged frozen targets/swet1921/key.tsv; confirmed 31/31 surviving units digits on cut col 10 and exact 9,065,000 + 7,400,000 + 1,750,000 = 18,215,000 gold-rouble sum.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran zero-leakage masked controls on frozen external targets/swet1921 assets: 5,000 random width-20 orders (SWET-TB z=+17.49, DVP4 z=+9.88, 0/5000), 5,000 shuffled CTs (SWET-TB z=+17.98, DVP4 z=+9.57, 0/5000), 20 search-matched SA refits 48x25k (SWET-TB margin +1.1083, DVP4 margin +0.6364, 0/20), and naive first-5 truncation blind check (SWET-TB z=+16.02, 0/5000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": true,
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Novel width-20 columnar transposition Order 066 recovered ciphertext-only against unchanged frozen SWET-RU dinome table (targets/swet1921/key.tsv) after identifying 38 physically scissored tail digits at the bottom of p. 47.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.342857,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Strict verbatim whole-word count: 24 of 70 cipher words (34.29%) stand wholly intact with zero cut digits and zero operator slips; 24 additional words (34.29%) are error-free except for the physically cut column 10 / column 2 tail (31/31 surviving units digits match exact Russian dinomes) or 5.174 dot; 590/628 (93.95%) raw payload digits survive above the scissor cut, giving 275/314 (87.58%) intact dinome pairs with 0 unmapped pairs (255/275 = 92.73% exact plaintext dinomes).",
+    "gaps": [
+      {
+        "item": "38 physically scissored payload digits at bottom of p. 47 (all 31 digits of col 10 + final 7 digits of col 2)",
+        "blocker": "needs-physical-access",
+        "detail": "The Polish slip is cut directly below group 12019, placing one partial [?d] pair on every row (all 31 surviving second digits on col 10 match the exact Russian SWET-RU dinome)."
+      },
+      {
+        "item": "20 isolated 1921 single-digit reception/copy slips and two дть abbreviations across 590 visible digits",
+        "blocker": "illegible",
+        "detail": "Single-witness intercept slip; preserved verbatim in transcription.txt and decryption.txt."
+      }
+    ],
+    "verification": [
+      "matched control",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-27",
+      "model": "Frozen external targets/swet1921 PMI+contacts+DVP SSSR 4-gram (SWET-TB) and pure external DVP SSSR 4-gram alone, masked for cut positions (control.py)",
+      "file": "decryption.txt",
+      "tokens": 275,
+      "types": 73,
+      "tokens_per_type": 3.767,
+      "score": 0.4256,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": -1.6111,
+          "sd": 0.1165,
+          "z": 17.49,
+          "p": 0.0
+        },
+        "shuffled_refit": {
+          "n": 20,
+          "mean": -0.7711,
+          "sd": 0.0325,
+          "max": -0.6827
+        }
+      },
+      "verdict": "pass",
+      "notes": "Ctrl 1a (5,000 random W=20 orders): SWET-TB z=+17.49, DVP4 z=+9.88 (0/5000). Ctrl 1b (5,000 shuffled CTs): SWET-TB z=+17.98, DVP4 z=+9.57 (0/5000). Ctrl 2 (20 SA refits 48x25k): SWET-TB margin +1.1083, DVP4 margin +0.6364 (0/20). Blind naive first-5 truncation of the three 6-digit groups: SWET-TB z=+16.02 (0/5000)."
+    },
+    "texts": [
+      {
+        "doc": "6252",
+        "label": "Pyotr Voykov (Moscow) to Berlin Polpredstvo, SWET radiogram no. 344 (15 July 1921)",
+        "state": "read in part",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "read_share": 0.342857,
+        "cipher_words": 70,
+        "holes": 46,
+        "summary": "24/70 strict verbatim whole words (34.29%), 24 additional words affected only by the physical bottom scissor cut (31/31 surviving units digits on cut col 10 match exact Russian dinomes), 590/628 raw payload digits surviving (93.95%), 275/314 intact dinomes (0 unmapped). Novel width-20 Order 066 recovered ciphertext-only (SWET-TB z=+17.49, 0/5000; 20 SA refits 0/20, margin +1.1083); exact 9,065,000 + 7,400,000 + 1,750,000 = 18,215,000 gold-rouble sum."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET-RU dinome table (targets/swet1921/key.tsv), contacts, and DVP 4-gram model used unchanged."
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry 6252."
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Central Military Archives (CAW-WBH, Warsaw), NDWP Division II, I.301.8.660 part 3, folio 326, PDF p. 47."
+      },
+      {
+        "who": "joaocpst-code",
+        "role": "solution",
+        "date": "2026-12-27",
+        "note": "João Costa (joaocpst-code) with AI assistance (Antigravity (Gemini Neon)); verbatim transcription and 2x zoom audit, physical truncation identification, ciphertext-only recovery of novel width-20 Order 066, and zero-leakage controls."
+      }
+    ],
+    "provenance": "contributed"
+  }
+}
