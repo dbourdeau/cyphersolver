@@ -1,13 +1,18 @@
 # end leaves of books on bdl.servizirl.it, by the public reader's own page list. args: item ids. stops at the first 403/429
 import urllib.request,urllib.error,json,sys,os,time
-H={'User-Agent':'Mozilla/5.0 (compatible; research-script)'}
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from lane import lane
+H={'User-Agent':'ClaudeBot/1.0'}
 def get(u):
+    time.sleep(.8)  # lets a waiting zoom go first
+    with lane('bdl',3): return get1(u)
+def get1(u):
     for a in range(2):
-        try: b=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=90).read(); time.sleep(3); return b
+        try: b=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=90).read(); return b
         except urllib.error.HTTPError as e:
             print('HTTP',e.code,u,flush=True)
             if e.code in (403,429): sys.exit()
-            time.sleep(3); return b''
+            return b''
         except Exception as e: print('ERR',str(e)[:80],flush=True); time.sleep(45)
     return b''
 for i in sys.argv[1:]:

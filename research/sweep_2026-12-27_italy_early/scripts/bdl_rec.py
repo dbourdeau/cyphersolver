@@ -8,7 +8,7 @@ for l in L:
     if l[0] in done: continue
     for a in range(2):
         try:
-            t=urllib.request.urlopen(urllib.request.Request('https://www.bdl.servizirl.it/vufind/Record/'+l[0],headers={'User-Agent':'Mozilla/5.0 (compatible; research-script)'}),timeout=60).read().decode('utf8','replace'); break
+            t=urllib.request.urlopen(urllib.request.Request('https://www.bdl.servizirl.it/vufind/Record/'+l[0],headers={'User-Agent':'ClaudeBot/1.0'}),timeout=60).read().decode('utf8','replace'); break
         except urllib.error.HTTPError as e:
             print(e.code,l[0],flush=True); t=''
             if e.code in (403,429): sys.exit()

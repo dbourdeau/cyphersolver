@@ -9,12 +9,12 @@ for h in re.findall(r'href="(/inserisciCons[^"]+)"',s):
     print('##',w,re.sub(r'\s+',' ',t),q.keys() if len(sys.argv)>1 else '',flush=True)
     if os.path.exists(f+'.txt'): continue
     try:
-        r=urllib.request.urlopen(urllib.request.Request('https://www.bv.ipzs.it'+urllib.parse.quote(h,safe='/?&=%'),headers={'User-Agent':'Mozilla/5.0 (compatible; research-script)'}),timeout=600)
+        r=urllib.request.urlopen(urllib.request.Request('https://www.bv.ipzs.it'+urllib.parse.quote(h,safe='/?&=%'),headers={'User-Agent':'ClaudeBot/1.0'}),timeout=600)
         b=r.read(); print(r.url[:120],len(b),b[:5],flush=True)
         if b[:4]!=b'%PDF':
             m=re.search(rb'[\w/.:-]+\.pdf',b); print(m and m[0])
             if not m: continue
-            time.sleep(3); b=urllib.request.urlopen(urllib.request.Request(urllib.parse.urljoin('https://www.bv.ipzs.it/',m[0].decode()),headers={'User-Agent':'Mozilla/5.0 (compatible; research-script)'}),timeout=600).read()
+            time.sleep(3); b=urllib.request.urlopen(urllib.request.Request(urllib.parse.urljoin('https://www.bv.ipzs.it/',m[0].decode()),headers={'User-Agent':'ClaudeBot/1.0'}),timeout=600).read()
         open(f+'.pdf','wb').write(b); subprocess.run(['pdftotext','-layout',f+'.pdf',f+'.txt'])
     except Exception as e: print(e)
     time.sleep(4)

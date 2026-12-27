@@ -18,7 +18,7 @@ for q in sys.argv[2:]:
             if (y and min(y)>LIM) or (not y and ('contiene carteggi' in s)): continue
             f='man/%s.json'%c
             if not os.path.exists(f):
-                try: open(f,'wb').write(urllib.request.urlopen(urllib.request.Request('https://manus.iccu.sbn.it/o/manus-api/title-cnmd?cnmd='+c,headers={'User-Agent':'Mozilla/5.0 (compatible; research-script)'}),timeout=60).read())
+                try: open(f,'wb').write(urllib.request.urlopen(urllib.request.Request('https://manus.iccu.sbn.it/o/manus-api/title-cnmd?cnmd='+c,headers={'User-Agent':'ClaudeBot/1.0'}),timeout=60).read())
                 except Exception as e: print(e,c); continue
                 time.sleep(2)
             d=html.unescape(re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',open(f,encoding='utf8',errors='replace').read())))

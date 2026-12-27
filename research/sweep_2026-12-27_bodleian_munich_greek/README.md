@@ -175,3 +175,35 @@ Munich Cod.graec. 118: the last images repeat ff. 10-13, so its true last leaf w
 Requests: one every 2 seconds per host, no 403 or 429 on either image host. One page request to the library's catalogue site medieval.bodleian.ox.ac.uk was answered 403 (05:18); the site was left alone after that and the open TEI file of the catalogue was read instead. Between about 02:30 and 03:15 a few single page fetches from Munich ran beside the numbering script, so for moments two requests overlapped, against the brief; `scripts/one.py` (a lock shared by all Munich scripts) ended that.
 
 Status: the lane ended at about 06:15 on 27 Dec 2026 when its agent stopped answering; the notes above were already written. `books_seen.tsv` lists what was seen.
+
+## Second viewer, 27 Dec 2026
+
+Same method and rules as above, Oxford books only, going on from the last row of the first viewer in `books_seen.tsv`. Request agent "ClaudeBot/1.0", one request every 2 s or slower. In that table a "+" after a leaf means it was fetched singly, not by the job.
+
+### Looked at closely and set aside (second viewer)
+
+| Shelfmark | What it is |
+|---|---|
+| Barocci 138 f. 172v, top | two lines that spell nothing: "+ ο ψυ χο φι υ τα σι ρο πα ο ξυ νο μη λι / κυ θι ζη δε γα βα ταβροσ". It is the **Greek alphabet said backwards in syllables** (ω ψ χ φ υ τ σ ρ π ο ξ ν μ λ κ ι θ ζ (η) δ (ε) γ β α, a vowel added to each consonant; the last word, "ταβροσ", is not explained, perhaps ταῦρος). A school rhyme, not cipher (writing the alphabet backwards is a known Greek school exercise, by the search summary of papers citing Cribiore 1996; those papers were not opened, and one web search did not find this rhyme in print). Division into syllables is mine. Below it two plain alphabets, "καλο κρασι το πινω ..." (good wine I drink) and the scribe's verse "ὥσπερ ξένοι χαίρουσιν ἰδεῖν πατρίδα ...", spelled by ear. The library's description (from Coxe) says nothing of these notes |
+| Barocci 138 ff. 172r, 173a v | the same verse again, syllable trials (τειλα τειλα), rows of small rings, a knot, a monocondyle; under them plain Greek upside down |
+| Auct. T. inf. 2. 7 f. 1r | three lines of Old Slavonic, "А се книгы грьцькыꙗ еже ...": a list of Greek books (gospels, apostle, triodion ...). Known: Cleminson, *Union Catalogue of Cyrillic Manuscripts* no. 146 |
+| Barocci 190 f. iv r-v | badly worn leaf with large pen trials in Greek, some upside down; what can be read is ordinary letters and names. Read only in small part |
+| Barocci 190 f. 300v | an imitation of a chancery signature in tall ligatured letters; a modern pencil note on f. 301r reads it "ὑπόμνημα ... Λακεδαιμονίας Κωνσταντῖνος διάκονος ἄξιος". Upside down on the same page, twice, a cross with a few large letters round it, faint: taken as the usual letters round a cross (tetragram), not read |
+| Barocci 143 f. iv r | three lines in a notary's shorthand Greek: Sundays and the sermons for them ("... περὶ ὑπερηφανίας καὶ φιλαργυρίας"). Abbreviation, not cipher |
+| Barocci 192 f. iv v; f. 324v | plain account spelled by ear, pairs (ζευγάρια) and prices from 25 November; the "ὥσπερ ξένοι" verse in a notary's hand |
+| Barocci 86 ff. 1r, 173v | canon-law notes in Greek and Latin, a table of canons with numbers, monocondyles; upside-down lines on f. 1r on ordination ("χειροτονεῖ..."). Ordinary abbreviation |
+| Cromwell 19 p. 1; Barocci 123 f. 108v; Barocci 222 f. 1r | monocondyles and a later note under the text |
+| Auct. D. inf. 2. 12 p. 643 | red colophon in tall letters under a knot: a closing formula in strong abbreviation, "τῷ Θ(ε)ῷ" and "χάρις" (tentative). On p. 645 a plain prayer for the dead with names |
+| Barocci 201 f. 1r, top | "βιβλίον ὁ Ἰώβ", large round betas |
+| Auct. D. inf. 2. 14 f. 203 | leaf of an older hand bound upside down; ordinary Greek |
+| Barocci 121 f. 1r, top | a cross and about seven faint signs ("ωδδ. ι . ε ξ", the last like a tall xi), above a page of hymns with music: probably a heading or shelf note with a number. **Doubtful, not read**, and too short to test as cipher |
+| Barocci 121 f. 226r, foot | one line of about five words in a western cursive hand ("... per me ..."), partly rubbed: pen trial or note, not read. Inner strip of f. 1: remains of an abbreviated Greek note cut by the binding |
+| Cromwell 11 p. 416, foot | under the colophon of 1225 (Michael Papadopoulos, plain abbreviated Greek) and a monocondyle: a line of single letters, "+ ο τ τ β α τ τ τ ξ (ζ or ξ) ϲ κ ε ε ε ε α . γ β ..." and a second, badly faded, ". κ . χ χ χ . μ . . γ σ τ . ε . . β β ...". Letters in repeated sets (ε four times, τ and χ several times) look like the tetragrams written round a cross (ΕΕΕΕ, ΤΤΤΤ, ΧΧΧΧ are all in the Vienna academy's list of Byzantine tetragrams), or letter trials. **Doubtful, not read**; copied from one 2000 px image, faded letters unsure. The library's description is silent; `known.py` no hit; one web search nothing. Not opened: Coxe cols. 433-4, Hutter I no. 48, Rhoby's article on tetragrams. No row in candidates.json, because initials are not a cipher |
+| Barocci 23 f. 59v | a proverb in clear, "σοφ(ὸν) ... βούλευμ(α) ὑπὲρ χεῖρας πολλ(άς)" (endings tentative), two drawn heads, a division (369 by 3 = 123); sideways, two rows of 14 and 16 single numerals or letters, with a few abbreviated words between. Looks like reckoning or a table of lots. **Doubtful, not read**; the library's description says only "various pentrials by later owners" |
+| Barocci 21 f. 292v | seven lines in crude letters that look like nonsense but are the communion prayer spelled by ear: "λαβε μη φηλημα ση δοσο καθαπερ ηυδα ... οταν ελθη εν τη βασηληα σου" (φίλημά σοι δώσω καθάπερ ὁ Ἰούδας ...). F. 293v: a doxology and worn pen trials, some upside down |
+| Barocci 126 f. 215r | plain Greek in a showy ligatured hand, with an ornamental ring of dots and leaves. Seen at 470 px only: f. iii r (text in the shape of a cross, one cursive line at the foot) and f. 216v (prayer, monocondyle, a two-line note at the foot). Those two foot notes are **not read** |
+| Barocci 141 f. 253v | alphabet written out three times and pen trials ("μακάριος", "βασίλειος") |
+| Seen at 470 px only, not enlarged | Barocci 17 ff. iv, 121v, 122v (letters in the vernacular spelled by ear, a divination text with numbered answers; a small cross with numerals round it on f. iv v); Barocci 220 ff. iv v, 48v (drafts of letters, stained verses); Barocci 129 f. 149v (short faded note); Barocci 99 f. 132 (drawn head, scribbles) |
+
+Totals for the second viewer: 44 books, 391 images (rows in books_seen.tsv), stopped at 07:05. No unread cipher found, candidates.json not changed.
+Left: Barocci 25, 12, 131 and 11 were fetched but not viewed by 07:04, and the job was still running (136 of 355 Greek books done). Books the job marked "partial" were skipped. Barocci 190 f. 300r was not viewed at size. Leaves between the outer flyleaves and the last written pages were not always fetched.

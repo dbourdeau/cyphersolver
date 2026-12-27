@@ -1,7 +1,7 @@
 # Italian libraries, 6th-11th century, sweep (2026-12-27)
 
 Search for unread ciphertext in books of the 6th to 11th centuries in Italian libraries outside the Vatican.
-Status: finished, 27 December 2026. **No unread cipher of the 6th-11th centuries was found.** One unread note of later date, in an 11th-century book
+Status: finished, 27 December 2026 (second run until 06:50). **No unread cipher of the 6th-11th centuries was found.** One unread note of later date, in an 11th-century book
 and cut to first letters, is in `candidates.json`.
 Books and leaves looked at: `books_seen.tsv` (mostly first leaves, last leaves and flyleaves, not whole books).
 
@@ -12,12 +12,17 @@ almost every word cut to its first letter: "qdam a f m . s . f . est pro s . n .
 quam ob rem condempnatur". It reads as a short story, a legal case or a preacher's outline: extreme abbreviation, not a substitution
 cipher. Inguanez does not mention it. Matching the first letters with about 17.7 million words (the Latin Library; Patrologia Latina
 73, 74, 77, 145, 149; Gratian in two editions; `scripts/initials.py`) gave only chance results. Exempla collections were not tried.
+The whole book was then looked at: there is no second note of this kind, and the margins hold ordinary corrections. On the back of the
+same leaf (p. 122) are trials of letter openings ("In Christo patri suo domino R. ...") and one worn line, about 35 letters, written
+upside down, which could not be read because the ink is gone.
 
 ## Doubtful
 
 | Shelfmark | Place in the book | Signs | Why it is not a row |
 |---|---|---|---|
 | Rome, BNC, Vitt. Em. 1452 (the Nonantola Bede of about 800-830), f. 168v | one line under the last text; a second, similar row is almost rubbed away | about 17: M A O P + E O M N S I(n) D S P K R, single capitals between points, with a cross over one more letter | The library's own record (Manus, CNMD 68990) calls the additions on this page "probationes calami", pen trials. "Omnibus in domino salutem perpetuam karissimis" would fit OMNS IN D S P KR, but that is a guess; the start is unexplained. A first-letter match with 16.6 million words of Latin (`scripts/initials_line.py`) gave only chance results (9 of 15). Too short to prove any reading. |
+| Monte Cassino, Cod. 321 (first half of the 11th c.), p. 384 | among later pen trials on the last page | about 12: A . x . R . e . f . B . B . (a word, perhaps "num") . x . R . R . x | Manus (CNMD 313561) calls the notes on pp. 383-384 "note e probationes calami". Single capitals and small letters between points, too few to test. |
+| Monte Cassino, Cod. 181 (Bede, 11th c.), p. 1 | two cross-shaped monograms beside the title, by a later hand | 8 or 9 letters each | Monograms, not cipher. The right one gives EPISCOPVS. The left one (P, S, P, O, C, R, V or K, M or X) should be the name and is not resolved here; Manus (CNMD 313655) mentions the two without reading them. |
 | Ivrea, Capitolare 24 (LXX), 9th/10th c. | after the poem on St Brigid | not known | Mazzatinti IV (1894): "segue una dissertazione in cifre". "In cifre" can mean cipher or numerals. No images online; nothing found in print, in DECODE or in our own lists. Needs one photograph. |
 | Rome, Vallicelliana F 26/2, c. 86v, 12th/13th c. | after the colophon "Gloria sit Christo Iacobum qui duxit ad finem" | 9: b s p f r k s h p | Later than this sweep and already listed by two earlier sweeps. Manus says "forse in crittografia". Vowel as next consonant, previous letter and next letter give no word. |
 
@@ -45,6 +50,8 @@ cipher. Inguanez does not mention it. Matching the first letters with about 17.7
 - Rome, BNC Vitt. Em. 1348, last page: pen trials, drawings, and responsory openings under Nonantolan neumes.
 - Monte Cassino 1 p. 448: Danish and English pilgrim names in clear; 11 p. 276, 21 f. IIr, 25 p. 204, 38 p. 298: pen trials and proverbs;
   22 last page: a sermon outline with words cut short; 442: pen trials in the margin.
+- Monte Cassino 78 p. 1: a counting riddle in verse ("Ad sextum decimum numerum ..."); 134: Hrabanus's picture poem, and archangels' names in
+  imitated Greek letters; 294: verses against wine; 317 last page: a conjuration in clear; 175, 76, 77, 298, 305: prayers, verses and pen trials.
 - Lucca, Capitolare 490, f. 235r: a number oracle on married couples.
 - Aquino charter of 1042: a clumsy signature. Cesena S.I.3: erased words, 14th c.
 - Manus records that say "indecifrabile" (Angelica 123, Vercelli CLXI) mean faded writing.
@@ -63,7 +70,11 @@ Greek-letter writing (first 12 result pages of each).
 - Images seen: digitale.bnc.roma.sbn.it, librideipatriarchi.it, omnes.dbseret.com (Monte Cassino), www.archiviodiocesano.mo.it (600 px),
   www.bdl.servizirl.it (Brescia, Mantua; many single images give error 500, and it sometimes closes the connection),
   archive.org (Schiaparelli's plates of Lucca 490, all looked at).
-- No host answered 403 or 429.
+- User agent: until 06:17 on 27 December the scripts sent "Mozilla/5.0 (compatible; research-script)". From 06:17 they send "ClaudeBot/1.0".
+  omnes.dbseret.com, www.bdl.servizirl.it and manus.iccu.sbn.it were tested under that name and answer 200. The other hosts in this list
+  were not asked again, so it is not known whether they accept it: test that first.
+- No image or catalogue host answered 403 or 429 to a page request. air.unimi.it, iris.unito.it and cris.unibo.it answered 403 when asked for
+  robots.txt and were left out.
 - Rule slips: a few times one enlargement was fetched beside a running page job on the same host (Rome, Monte Cassino, Lombardy), so two
   requests ran at once; and the first zooms at the Rome library waited 1 s, not 2 s, between requests. Both were corrected.
 - Left out because the site forbids it: data.mgh.de, phaidra.cab.unipd.it and nav.biblhertz.it (robots.txt); www.ambrosiana.it,
@@ -72,18 +83,21 @@ Greek-letter writing (first 12 result pages of each).
 - Behind a browser check: digitallibrary.unicatt.it, ambrosiana.comperio.it.
 - No answer or server error: nbm.regione.veneto.it, manoscritti.badiadicava.it, www.capitolareivrea.it, www.capitolaredivercelli.it,
   augusta.comune.perugia.it, dl.bncf.firenze.sbn.it, digital.casanatense.it, bibliotecadigitale.unipv.eu, digital.fondazionemarciana.it,
-  www.bibliotecalaudense.it, dl.bnnonline.it.
+  www.bibliotecalaudense.it, dl.bnnonline.it, www.rmoa.unina.it; elmss.nuigalway.ie (down for maintenance).
 - No early books offered: www.bibliotecacapitolare.it (Verona), tesorodelduomovc.it (Vercelli), historica.unibo.it, digitale.bnnonline.it.
 
 ## What is left
 
 - Ivrea, Capitolare 24: one photograph would settle the "dissertazione in cifre".
 - Bobbio books in Milan and Turin, Verona, Vercelli, Ivrea, Novara, Monza: no images could be used, catalogue text only.
-- Monte Cassino: about 50 books done, from Cod. 76 on the other early ones follow with `scripts/cassino_get.py` (about 4 minutes a book).
+- Monte Cassino: 62 books done. Next in the order of `scripts/cassino_get.py`: Cod. 95, 267, 272, 191, 84, 91, 133, 170, 178, 180 and on
+  (about 2 to 4 minutes a book).
+- Bergamo, Angelo Mai (Lombardy site): the patristic and grammar miscellanies, items 4032, 4035, 4150 and 4182, and the 11th-century
+  gradual, item 3903, were not reached. Items 2606, 2626 and 2628 turned out later than this sweep.
 - Brescia Queriniana (Gospel leaves of the Purpureus, first leaves of G.III.3) and the rest of the Mantua and Lombardy list in
   `scripts/bdl_get.py`.
 - BNC Rome: Vitt. Em. 1325, only the flyleaves were reached.
-- Interiors of all books: only the first and last leaves were looked at.
+- Interiors: except for Monte Cassino 23, seen whole, only the first and last leaves were looked at.
 
 ## Ciphers met outside the period
 
@@ -94,3 +108,6 @@ These come from catalogue text, were not looked at, and are passed on for other 
   letter in cipher from Mariani to Francesco Marascelli Mariani (item LXXXIV, cc. 186r-187v).
 - Rome, BNC, San Lorenzo in Lucina, a 17th-century theological treatise by Francesco Antonio Saluzzi: "frase crittografica" after the
   text on c. 62v (catalogue: MOD-VP-20-01-001; the entry before S.Lor.Lucina 154).
+- Verona, Biblioteca Civica 2197 (15th c., first quarter), f. 5r: "Explicit liber Prosperi per me ppqnpz a m de vila c de g(...)o". The
+  catalogue (a Ca' Foscari thesis, unitesi.unive.it) calls it "crittografata" and gives no reading. Six letters.
+- Verona, Biblioteca Civica 2846 (1472), f. 129v: colophon partly in cipher, read by the same kind of catalogue.

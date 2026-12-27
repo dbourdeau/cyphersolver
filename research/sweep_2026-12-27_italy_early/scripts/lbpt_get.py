@@ -4,7 +4,7 @@ def get(k,p):
     f='lbpt/%s/%03d.jpg'%(k,p); os.makedirs('lbpt/'+k,exist_ok=True)
     if os.path.exists(f): return
     u='https://www.librideipatriarchi.it/Archivi/LBPT/Files/pdfs/%s/%03d.jpg'%(k,p)
-    try: b=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0 (compatible; research-script)'}),timeout=60).read(); open(f,'wb').write(b)
+    try: b=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ClaudeBot/1.0'}),timeout=60).read(); open(f,'wb').write(b)
     except urllib.error.HTTPError as e:
         print(e.code,u,flush=True)
         if e.code in (403,429): sys.exit()

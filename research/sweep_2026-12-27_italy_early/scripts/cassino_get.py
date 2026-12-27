@@ -1,16 +1,20 @@
 # Monte Cassino codices on OMNES: old guard leaves, first 2 and last 5 pages, 1/8 size (about 460 px). Priority books first.
 import urllib.request,urllib.error,time,os,sys,json,re
-H={'User-Agent':'Mozilla/5.0 (compatible; research-script)'}
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from lane import lane
+H={'User-Agent':'ClaudeBot/1.0'}
 def get(u):
+    time.sleep(.8)  # lets a waiting zoom go first
+    with lane('cas'): return get1(u)
+def get1(u):
     try: return urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=60).read()
     except urllib.error.HTTPError as e:
         print(e.code,u,flush=True)
         if e.code in (403,429): sys.exit()
     except Exception as e: print(e,u,flush=True)
-    finally: time.sleep(2)
 R=[l.rstrip('\n').split('\t') for l in open('omnes.tsv',encoding='utf8') if '_ams_' in l]
 SZ='12.5'
-P=[3,230,218,90,299,402,384,97,225,189,204,4,19,5,226,269,271,332,318,439,187,439,384,753,167,23,303,326,374,442,179]
+P=[175,322,294,234,134,298,324,446,76,77,78,305,317,321,181,400,79,82,95,267,272,191,84,91,133,170,178,180,358,371,352,434,462,349,521,531,534,535,583,759,760,98,99,286,339,437,453,75,83,154,211,536,559,127,196,565]
 def pr(r):
     n=int(r[0][-4:]); return (0,P.index(n)) if n in P else (1 if re.search('Benev|Carol|visig|roman',r[4]) else 2 if 'transiz' in r[4] else 9, n)
 R.sort(key=pr); log=open('cassino_books.tsv','a',encoding='utf8')

@@ -7,7 +7,7 @@ for l in open('omnes.tsv',encoding='utf8'):
     if os.path.exists(f): continue
     for z in ('01',):
         u='https://omnes.dbseret.com/montecassino/iiif/2/%s_%s/pct:0,50,100,50/600,/0/default.jpg'%(i,z)
-        try: open(f,'wb').write(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0 (compatible; research-script)'}),timeout=60).read())
+        try: open(f,'wb').write(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ClaudeBot/1.0'}),timeout=60).read())
         except urllib.error.HTTPError as e:
             print(e.code,u,flush=True)
             if e.code in (403,429): sys.exit()

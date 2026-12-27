@@ -5,6 +5,8 @@ The script looks for words that make no sense as printed and turn into a known w
 
 - **Texts:** plain-text layers from archive.org. First pass: 543 volumes, 687 MB (the Catalogue général of French public libraries, Mazzatinti, Coxe, James,
   Bandini, Halm, charter editions, inscriptions, church bells and others), most of them fetched earlier by the other sweeps of 27 December.
+  Second pass, 27 December, 05:50: about 830 volumes (text of about 900 fetched, 1.1 GB; Vatican, Riccardiana, Laurentian, Amplonian, Vienna, Milan, Escorial, Arabic
+  and Slavonic catalogues, the Notices et extraits, Steinmeyer and Sievers and others). 256 further filtered hits, all noise of the machine text or notes the editors read.
 - **Systems tried on every word:** vowel written as the next consonant (b f k p x) or the one before (z d h n t), whole alphabet shifted by 1 to 3 either way, word written backwards.
   A hit needs the result to be a word found in many of the volumes (`scripts/scan.py`, `scripts/f2.py`).
 - **Second search:** phrases by which scholars say they could not read something, in Latin, French, Italian, German and English (`scan.py`, `scripts/rem2.py`).

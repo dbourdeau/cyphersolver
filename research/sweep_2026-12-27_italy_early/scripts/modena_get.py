@@ -12,7 +12,7 @@ for k in sys.argv[2:]:
     for x in S:
         o='mod/%s/%s'%(k,x)
         if os.path.exists(o): continue
-        try: b=urllib.request.urlopen(urllib.request.Request('https://www.archiviodiocesano.mo.it/images/ACMo_Codici/%s/%s'%(k,urllib.parse.quote(x)),headers={'User-Agent':'Mozilla/5.0 (compatible; research-script)'}),timeout=60).read(); open(o,'wb').write(b)
+        try: b=urllib.request.urlopen(urllib.request.Request('https://www.archiviodiocesano.mo.it/images/ACMo_Codici/%s/%s'%(k,urllib.parse.quote(x)),headers={'User-Agent':'ClaudeBot/1.0'}),timeout=60).read(); open(o,'wb').write(b)
         except urllib.error.HTTPError as e:
             print(e.code,o,flush=True)
             if e.code in (403,429): sys.exit()

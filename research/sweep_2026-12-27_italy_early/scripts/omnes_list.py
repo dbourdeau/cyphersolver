@@ -3,7 +3,7 @@ B='https://omnes.dbseret.com/montecassino/'
 out=open('omnes.tsv','w',encoding='utf8')
 for p in range(1,14):
     d=urllib.parse.urlencode({'fsearch':'','fmetadata':'','fcreator':'','fcollectiononly':'1','fidentifier':'','fsubject':'','ftype':'','fcontributor':'','ftitle':'','fpublisher':'','fdescription':'','frelation':'','rpp':'25','fadvsearch':'','fpage':str(p),'faction':'pagemove'}).encode()
-    b=urllib.request.urlopen(urllib.request.Request(B,data=d,headers={'User-Agent':'Mozilla/5.0 (compatible; research-script)'}),timeout=60).read()
+    b=urllib.request.urlopen(urllib.request.Request(B,data=d,headers={'User-Agent':'ClaudeBot/1.0'}),timeout=60).read()
     t=b.decode('utf8','replace')
     for s in t.split('<div class="title">')[1:]:
         s=s[:s.find('<div class="title">')] if '<div class="title">' in s else s
