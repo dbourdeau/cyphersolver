@@ -1,6 +1,6 @@
 # Philip II to Juana of Austria, Brussels, 30 July 1556: the cipher G panel deciphered with Luo's table and Lobo Cabrera's quotation
 
-Status: read in part, written up 20 Dec 2026 (docs/philip1556.html): strict measured count 90 of 96 cipher words (0.938), six scattered holes, each blocked from outside (no key material, illegible, the facsimile's edge; AGS Estado leg. 513 is not digitised). The 92/96 of the image check counted hazia and fronteras as read; the write-up recount makes both holes (see « Maintainer decisions, 20 Dec 2026 »).
+Status: read: 92 of 96 cipher words (0.958), recount of 27 Dec 2026 with Luo's single letters (p. 111; see the end of this file). Written up 20 Dec 2026 (docs/philip1556.html) at 90 of 96 (0.938). The 92/96 of the image check counted hazia and fronteras as read; the write-up recount makes both holes (see « Maintainer decisions, 20 Dec 2026 »).
 
 Contributor's summary: read in part (Brice Dudout, 9 Dec 2026). About 93 cipher words: 76 certain (0.82), 8 probable, 9 unresolved. About 47 of the certain words are controlled by Lobo Cabrera's printed quotation. Key G is identified but NOT validated: one pre-registered measurement failed (0.747), and a second was not run (holdout too short). No reading_review is proposed.
 
@@ -118,9 +118,8 @@ enlarged (5 to 12 times, contrast stretched, no overlay); they are not committed
 
 ## Remaining gaps
 
-- c03 run ρ ż 7̇ (s co qui) between «y de lo» and «deste mes» - blocker: illegible; the signs are checked on Luo's facsimile (150 dpi, about 22 px per line) and give no sense; AGS Estado leg. 513 is not digitised. Extent unknown, counted one word.
-- Mossiur (c04), fourth sign ꝛ. - blocker: no-key-material; not in Luo's table and found once; the word is clear from context (Lobo Cabrera paraphrases «Monsieur Vendôme»), the sign is not.
-- c05 lone ẋ before quantidad, and the last sign of quantidad - blocker: no-key-material; the last sign of quantidad is not in Luo's table (probably d); the lone va gives no sense; both checked on the facsimile.
+- c03 «2 7» between «de los» and «deste mes» - blocker: no-key-material; two signs with no dot, probably the plain figures 27, which the key does not give.
+- c05 lone ẋ before quantidad - blocker: no-key-material; the lone va gives no sense; checked on the facsimile.
 - hazia (c06), the D with a dot below (Ḍ) - blocker: no-key-material; Luo's table draws ze and zi both with a dot above, the panel's hazer has that D, hazia a D with the dot below; found once; zi comes only from Lobo Cabrera's text.
 - fronteras (c10), the s - blocker: illegible; the facsimile cuts the line after «ra»; Lobo prints «fronteras»; the original (AGS Estado leg. 513) is not digitised.
 - Docs. 20-23 beyond the panel, and whether they hold a contemporary decipherment - blocker: needs-physical-access; AGS Estado leg. 513 has no PARES description or images as far as found (contributor); not a gap in the reading of the panel.
@@ -180,3 +179,22 @@ Write-up session (swarm, branch swarm/philip1556). Luo's PDF was fetched again a
   a reveal of the whole panel from `alignment.tsv` and `key_G.tsv`, portraits of Philip II (reused) and Juana of
   Austria (Commons, Sofonisba Anguissola), a key-web node for Luo's cipher G (`k-luo-g1556`, "adapted"). The claims
   review is owed (coordinator).
+
+## Recount of 27 Dec 2026: Luo's page 111
+
+The revision of 20 Dec used Luo's syllable table (p. 112) and says that her table lacks the single letters. She prints them
+on the page before, p. 111, under the same heading « Cifrario G ». Compared with the facsimile of p. 113, enlarged:
+
+| place | sign | Luo | before | now |
+|---|---|---|---|---|
+| c04 | e with a stroke to the left, dot to the right (ꝛ.) | i (p. 111, third form) | no value | Mossiur read |
+| c05 | m with a dot and a crossed tail (mẏ) | d (p. 111; the same in Tomokiyo) | no value | quantidad read |
+| c03 | a with a tail, one dot | o (p. 111); the null of p. 112 has two dots | null | oy, with the y that follows |
+| c03 | z and 7, no dot on either | co and qui need a dot above | co, qui | probably the figures 27: a hole |
+
+c03 now runs «que he recibido oy, de los ‹27› deste mes, que yrá con esta». The count is 92 of 96 whether the first sign of
+c03 is o or the null (oy or y, one word either way). hazia, frontera[s], the lone ẋ and 27 are holes; with 27 it would be 93.
+
+Limits: the comparison was not blind; it was made by an AI agent on a 150 dpi facsimile. Luo does not say which letter each
+form comes from, so her i may rest on this very word; the d is found independently by Tomokiyo in Figueroa's letters. No
+held-out test covers this key.

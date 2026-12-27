@@ -14,9 +14,9 @@ added; a word broken across lines is counted once, on the line where it starts. 
 |---|---|
 | c01 | [null] [null] por [null] |
 | c02 | el capitulo de una carta de mi embaxador en Francia que he recibido |
-| c03 | [null] y de lo ‹s co qui› deste mes que yra con esta vera Vuestra Al- |
-| c04 | -teza el aviso que el havia tenido de que {Mossiur} de Van- |
-| c05 | -doma levanta ‹ẋ› {quantidad} de gente para* intentar* de |
+| c03 | oy de los ‹27› deste mes que yra con esta vera Vuestra Al- |
+| c04 | -teza el aviso que el havia tenido de que Mossiur de Van- |
+| c05 | -doma levanta ‹ẋ› quantidad de gente para* intentar* de |
 | c06 | hazer* algun* salto* {hazia}* Navarra* y* aunque* |
 | c07 | el* no* se* afirma* en* ella* todavia* me* ha* parescido* |
 | c08 | escrivirlo* a* Vuestra* Alteza* para* que* luego* mande* |
@@ -27,11 +27,12 @@ added; a word broken across lines is counted once, on the line where it starts. 
 
 Notes on single words:
 
-- Mossiur (c04): mo, ss (Luo's double-s sign), then a sign written ꝛ. with no value in Luo's table, then u, r. The word is
-  clear from the context (Lobo Cabrera paraphrases the passage as «Monsieur Vendôme»), but the sign is a hole.
-- quantidad (c05): qua n ti da, then a sign unlike mh (ha) with no value (probably d). A hole.
+- Mossiur (c04): mo, ss (Luo's double-s sign), then ꝛ., u, r. Luo prints ꝛ. for i among her single letters (p. 111).
+- quantidad (c05): qua n ti da, then the m with a dot and a crossed tail, which Luo prints for d (p. 111), as does Tomokiyo.
+- oy (c03): the first sign has one dot, Luo's o (p. 111); her null of the same shape has two. o + ç (y) = oy, «today».
 - ‹ẋ› (c05): a lone va sign between «levanta» and «quantidad»; no sense found. One hole.
-- ‹s co qui› (c03): ρ (s), ż (co), 7 with a dot above (Luo's qui); no sense found; extent unknown (counted one word).
+- ‹27› (c03): 2 and 7 with no dot, where the key's co and qui need one. Probably the plain figures of a date: a letter of the
+  27th received on the 30th. The key does not give figures, so this is a hole. ρ before them is s: «los».
 - de (c05, after «intentar»): the key gives de (4̣); Lobo Cabrera's quotation reads «para intentar hazer» without it.
 - escrivirlo (c08): the cipher has e s c ri vi r lo; Lobo prints «scrivirlo».
 - hazia (c06): its D has a dot below (Ḍ); the D of hazer has the dot above. Luo's table draws both ze and zi with a dot
@@ -42,16 +43,16 @@ Notes on single words:
 
 Running text:
 
-> Por el capítulo de una carta de mi embaxador en Francia que he recibido y de lo ‹…› deste mes, que yrá con esta, verá Vuestra Alteza el aviso que él havía tenido de que {Mossiur} de Vandoma levanta ‹…› {quantidad} de gente para intentar de hazer algún salto {hazia} Navarra, y aunque él no se afirma en ella, todavía me ha parescido escrivirlo a Vuestra Alteza para que luego mande avisar al duque de Alburquerque que esté con el recato que conviene y provea a las {frontera[s]}, de manera que no pueda suceder algún inconveniente.
+> Por el capítulo de una carta de mi embaxador en Francia que he recibido oy, de los ‹27› deste mes, que yrá con esta, verá Vuestra Alteza el aviso que él havía tenido de que Mossiur de Vandoma levanta ‹…› quantidad de gente para intentar de hazer algún salto {hazia} Navarra, y aunque él no se afirma en ella, todavía me ha parescido escrivirlo a Vuestra Alteza para que luego mande avisar al duque de Alburquerque que esté con el recato que conviene y provea a las {frontera[s]}, de manera que no pueda suceder algún inconveniente.
 
-Translation: "By the chapter of a letter from my ambassador in France which I have received, and of the ‹…› of this month, which will go with this one, Your Highness will see the warning he had that {Monsieur} de Vendôme is raising ‹…› {quantity} of men in order to attempt some raid {towards} Navarre. Although he does not affirm it, it has still seemed right to me to write it to Your Highness, so that you may at once order the Duke of Alburquerque [viceroy of Navarre] to be warned to keep the proper watch and to provide for the {frontiers}, so that no harm may come of it."
+Translation: "By the chapter of a letter from my ambassador in France which I have received today, of the ‹27th› of this month, which will go with this one, Your Highness will see the warning he had that Monsieur de Vendôme is raising ‹…› a quantity of men in order to attempt some raid {towards} Navarre. Although he does not affirm it, it has still seemed right to me to write it to Your Highness, so that you may at once order the Duke of Alburquerque [viceroy of Navarre] to be warned to keep the proper watch and to provide for the {frontiers}, so that no harm may come of it."
 
 ## Count
 
-- **90 of 96 cipher words read (0.938)**, 6 holes (`count.txt`): ‹s co qui›, Mossiur, ‹ẋ›, quantidad, hazia, frontera[s].
-  Outside Lobo Cabrera's passage 48 of 52 (0.923); inside it 42 of 44.
+- **92 of 96 cipher words read (0.958)**, 4 holes (`count.txt`): ‹27›, ‹ẋ›, hazia, frontera[s]. Recount of 27 Dec 2026.
+  Outside Lobo Cabrera's passage 50 of 52 (0.962); inside it 42 of 44.
 - Inside the passage a word is read from Lobo's text only when every sign has a key value and no letter is supplied;
   the key alone spells all 42 (escrivirlo is the cipher's spelling of Lobo's scrivirlo).
 - Earlier figures: the contributor's 76 of 93 (0.82, estimated), the review's about 80 of 95, the first strict recount
   of 20 Dec, 73 of 95 (0.768, on the first transcription), and the image check of the same day, 92 of 96 (0.958), which
-  counted hazia and fronteras as read; the write-up recount of the same day makes both holes.
+  counted hazia and fronteras as read; the write-up recount of the same day, 90 of 96, makes both holes, and they still are.
