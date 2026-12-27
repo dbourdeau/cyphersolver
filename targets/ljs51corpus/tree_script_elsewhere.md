@@ -17,6 +17,12 @@ Counts are written right/left (right-hand branches, then left-hand branches) unl
 - **Princeton, Garrett 432L image 427** (dated 1831): Hakim Mu'min, Tuhfat al-mu'minin, chapter 20. Left = abjad group counted from 0, right = place in the group (ا 1 right, ه 1/1, ي 3 right 2 left).
   Ten trees = مشيمه انسان (human placenta; margin numbers 43145 15615; several trees miscopied, order marks over two swapped trees), then انسان twice: the first has four trees for five letters (sin missing), the second has five signs, its alifs drawn like the digit 2 and its sin miscounted. The other copy, not the counts, settles these words.
   Other ingredients on the page and on images 420-421 are in abjad digits without zeros. The Osler Library copy, McGill, 1179 H (1765; PDF 978-1-77096-146-3, images 512 and 520, counted from 0) has the same words in clear.
+- **BnF Arabe 6683 view 195** (btv1b525228785; found 27 Dec 2026): the same chapter of the Tuhfat al-mu'minin, on Persian pages added after the colophon of 1025 H (1616; view 189). View 190 line 1 names the book (از دستورات تحفة المؤمنین); view 193 opens its chapter 20
+  (باب بیستم ... خواص غریبه و اسرار مکتومه). The book was dedicated to Shah Sulayman, 1666-94 (NLM, MS P 21), so these pages are later than the colophon. Views 190-196 were looked at whole; view 195 is the only one with trees.
+  Trees, line 2, after بدماغ "with the brain of": right to left, **left/right**: 1/1, 4/4, 1/5, 0/1, 4/4 = ا ن س [ا] ن انسان "human" by the LJS 51 rule (right = abjad word from 1, left = place in it); the second alif lacks its left stroke. 4 of 5 fit exactly; two counts agree: the first made knowing the likely word, the second (a review agent, 27 Dec 2026) made before seeing the first.
+  McGill has the same clause in clear: که آن تخم بدماغ انسان آلوده باشند. Garrett 432L uses the other rule here (left = group from 0, right = place).
+  Numbers (right to left): 43145 15615 مشيمه انسان; 7914 21315 عظام باليه; 34345 15615 جمجمه انسان; 8412 4245 حمار مرده (dead donkey, as in McGill); 131+gh الاغ; 7914 5625 638814 عظام نخره سلحفات; 2645 رخمه; 28 455 342 464 كف دهن شتر مست. View 193: 6562 1664 سنور اسود (dotted). As in Garrett in its corrected figures, except that Garrett writes 5625 twice where this copy has 7914 5625 (عظام نخره, as in McGill), and that its skull group looks like 32325, against 34345 here.
+  The tree detector scored this page 1.29 (real alphabets 9-13): it looks for rows of trees. Found by viewing all 185 spots scored -2.5 or more in the 14 volumes.
 - **Ahmad Naraqi (d. 1829), al-Khaza'in**, print pp. 264-265, read as machine-made text, pictures not seen: *qalam-i sarwak*; right branches = abjad words up to the one wanted, left = the letter in it; examples Muhammad, 'Ali and a third word (printed الغ).
   The editor's worked example gives mim as three right (abjad, hawwaz, hutti) and three left.
 
@@ -41,7 +47,7 @@ Counts are written right/left (right-hand branches, then left-hand branches) unl
 | Leiden Or. 14.482 | 1896; not seen | - | catalogue mention |
 
 Also a catalogue mention only: Berlin, Sachau 163 ff. 58r-71v (1824, Syriac/Garshuni volume).
-Scope: a picture detector run on 398,072 stored page images of the BnF's Arabic manuscripts by 25 Dec 2026. It looks for rows of trees and missed at least one known page; Arabe 2675 and 6683 were found on its finished second pass and added last, so a miss is possible. No other library was searched this way.
+Scope: a picture detector run on 721,194 stored page images of the BnF's Arabic manuscripts by 27 Dec 2026 (398,072 by 25 Dec), still running. It looks for rows of trees and missed at least one known page; Arabe 2675 and 6683 were found on its finished second pass and added last, so a miss is possible. No other library was searched this way.
 
 ## Two corrections to earlier notes
 - Arabe 2340: the line at the foot of f. 194v, "this script is the origin of the language of the Rum, and with it the Christians recite the Gospel", runs on to f. 195r and introduces the next alphabet there. It is **not** about the trees.
@@ -81,3 +87,9 @@ Model reading of the page image (3,000 px); no specialist has checked it. Verdic
 - Groups: the rune row at the head of the page, 24 names, three eights. Example *corvi*, left/right: c 1/6, o 3/(8), r 1/5, u 1/2, i 2/3.
   The o tree has seven right branches joined to the stem and one loose stroke; the *iisruna* row for the same word has a clear eight, and *odil* is eighth in the third group.
 - Nothing on the page mentions Arabic script. An earlier date does not show direction.
+
+## Check that every tree passage in the 14 BnF volumes has a picture (27 Dec 2026)
+- All 185 detector spots scored -2.5 or more in the 14 volumes viewed: one new passage, Arabe 6683 v. 195. Arabe 2714 v. 99 is the opening of v. 98 photographed again.
+- Arabe 2675, 2682, 2714, 2726, 2727 and 6134: every opening also viewed on contact sheets by two model agents: nothing more. A tiny pair of trees in a dense margin could still be missed, above all in 2682 and 2714.
+- Arabe 2703 was read whole for `targets/arabe2703/`. Arabe 2340, 2676, 2686, 3048, 4609, 6683 and 6805 rest on the detector spots and the earlier readings.
+- Two pictures recut because they clipped trees or letters: Arabe 2340 (feet of the last four trees), Arabe 2714 v. 96 (left edge).
