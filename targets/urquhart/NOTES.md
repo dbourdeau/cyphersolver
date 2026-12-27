@@ -5,7 +5,7 @@ reproduced" about the distich below. Those tests ran on the 1653 EEBO-TCP text. 
 of the Proquiritations, and on that text the published rule gives 61 of 64 letters with no hand correction (§6a): "O God uphold King
 Charls the second and / Make him the supreme ruler of this land." Rerun for issue #3604 (David Scheers, who reports the same
 result from the 1834 pages): 61 of 64; 10,000 shuffles of the paragraphs give at most 17 (mean 5.6). Two of the three misses are
-hyphenated compounds (church-man, parol-breaking); line 2 position 17 is open. Still not seen: a 1653 copy with these
+hyphenated compounds (church-man, parol-breaking); line 2 position 17 needs *hinc inde* counted as one word (§6a, 27 Dec 2026). Still not seen: a 1653 copy with these
 Proquiritations (NLS H.32.a.39 has the distich leaf).
 
 **23 Oct 2026, re-read (REREAD_BRIEF batch b36, Claude Opus 5.5): distich still decoded, not read.** No text of it exists: no decipherment on the 1653 leaf or in the 1834 Works, and the August claim does not reproduce. One more construction tried: the k-th number as the n-th *letter* of the k-th Proquiritation (with and without signatures, offsets 0/1, line 2 forwards or reversed): best −6.99/char against shuffled controls up to −6.22, no English (`research/reading_audit/b36_distich.py`). Blocker unchanged: no-key-material.
@@ -217,7 +217,9 @@ infeasible places" measure the rule on the 1653 TCP version, not on the 1834 ver
 The blind agent also found that only 19 of the 32 TCP Proquiritations have a close counterpart in 1834, and only 4
 hold the same number. On the 1834 text the rule reads; on the TCP text it must fail whatever its truth.
 
-**Checked again on 27 December 2026** (32 lines of the 1834 text posted by David Scheers in issue #3604). A plain word count on these lines gives 63 of 64; the one miss is line 1 position 19, which needs *church-man* counted as two words. Line 2 position 17, not explained before, comes right: the OCR has *hinc hide* where the lines have *hinc-inde*, one word. So all three misses are questions of how a compound is counted (*church-man* and *parol breaking* two words, *hinc-inde* one), and with that the rule gives 64 of 64. The printed page was not opened for this. The lines are the 1834 text, not the 1653 copy.
+**Checked again on 27 December 2026** (32 lines of the 1834 text posted by David Scheers in issue #3604). A plain word count on these lines gives 63 of 64; the one miss is line 1 position 19, which needs *church-man* counted as two words. Line 2 position 17, not explained before, comes right: the OCR has *hinc hide* where the lines have *hinc-inde*, one word. So all three misses are questions of how a compound is counted (*church-man* and *parol breaking* two words, *hinc-inde* one), and with that the rule gives 64 of 64. The lines are the 1834 text, not the 1653 copy.
+
+**Printed page opened, 27 December 2026** (scan of the 1834 *Works* at the National Library of Scotland, `https://deriv.nls.uk/dcn23/8249/82499131.23.pdf`, linked by David Scheers in issue #3604). P. 414 has *hinc inde* in italics, two words, no hyphen (no. 17); *parol-breaking* with the hyphen at the end of a line (no. 15); *church-man* with a hyphen (no. 19). So the hyphen in *hinc-inde* is not in the print: line 2 position 17 comes right only if the Latin expression counts as one word. Vals AI said this in the note to its solution of 31 August 2026. David Scheers states that his text is the 1834 edition. Its title page says "Reprinted from the original editions", and its introduction (pp. xix-xx) gives *Logopandecteision* as a quarto of 1653 that ends with the proquiritations. It names no copy as its source, and the 1653 text on EEBO-TCP is different, so the edition does not settle which 1653 copies have these paragraphs.
 
 **Still open.** The bibliographical question:
 which 1653 state carries the 1834 Proquiritations. What would settle it: the Proquiritation pages and the distich

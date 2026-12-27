@@ -91,7 +91,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "The State Department clerk's words over the lines (Nos. 25 and 29) and in the margin (No. 26), 1840, on the despatches themselves (T33 roll 9; period_decipherment.txt).",
+    "source": "The State Department clerk's words over the lines, 1840, on the despatch itself (T33 roll 9; period_decipherment.txt). W. R. Manning, Diplomatic Correspondence of the United States: Inter-American Affairs 1831-1860, vol. V (1935), doc. 1981, p. 570, prints the coded passage decoded; found on 27 Dec 2026, after this reading.",
     "partial": false
    },
    "length": {
@@ -145,8 +145,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "in archive",
-   "where": "The State Department clerk's words over the lines (Nos. 25 and 29) and in the margin (No. 26), 1840, on the despatches themselves (T33 roll 9; period_decipherment.txt).",
+   "exists": "in print",
+   "where": "In print: W. R. Manning, Diplomatic Correspondence of the United States: Inter-American Affairs 1831-1860, vol. V, Chile and Colombia (Washington, 1935), doc. 1981, p. 570 (HathiTrust uc1.b3612688, full view), prints an extract of No. 29 with the coded passage decoded between '[In code.]' and '[End of code.]'; Nos. 25 and 26 are not printed. It was found on 27 Dec 2026, after this reading, and was not used for it. In archive: the State Department clerk's words over the lines (Nos. 25 and 29) and in the margin (No. 26), 1840, on the despatches themselves (T33 roll 9; period_decipherment.txt), which Manning's text follows; they were seen while the groups were transcribed.",
    "found": "before attempt",
    "used": true
   },
@@ -163,9 +163,9 @@
   "models": [
    "AI agents (model not named)"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-24",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -195,6 +195,12 @@
   {
    "date": "2026-12-24",
    "what": "Andrew Beling: web searches; Manning vol. V not seen.",
+   "kind": "literature search",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "what": "Andrew Beling: Manning vol. V (1935) read on HathiTrust. It prints No. 29's coded passage decoded, with 'in favor' where this reading has the hole [favor], and agrees with the rest of the reading except where it follows the clerk's 'Chargé d'Affaires' (the code has charge des affairs). Nos. 25 and 26 are not printed. No count changes.",
    "kind": "literature search",
    "result": "worked"
   }
@@ -230,6 +236,14 @@
     "note": "the State Department clerk who wrote the words on the despatches in 1840 (T33 roll 9), name unknown"
    },
    {
+    "who": "wrmanning",
+    "role": "prior solution",
+    "covers": "No. 29",
+    "date": "1935",
+    "source": "W. R. Manning, Diplomatic Correspondence of the United States: Inter-American Affairs 1831-1860, vol. V (1935), doc. 1981, p. 570; https://babel.hathitrust.org/cgi/pt?id=uc1.b3612688&seq=618",
+    "note": "printed the coded passage decoded; found on 27 Dec 2026 on HathiTrust, after this reading, and agrees with its fill (in favor)"
+   },
+   {
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-12-25",
@@ -256,7 +270,7 @@
    {
     "item": "1318 (No. 29 line 3)",
     "blocker": "illegible",
-    "detail": "The sheet gives before; the sense wants favor (318), which the clerk has. The first stroke is thin and may not be a figure; the volume at the National Archives would show it."
+    "detail": "The sheet gives before; the sense wants favor (318), which the clerk has and Manning vol. V (1935) p. 570 prints. The first stroke is thin and may not be a figure; the volume at the National Archives would show it."
    }
   ],
   "key_file": "../morris1813/beling/key/codebook_M97_13_transcription.csv",

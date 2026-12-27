@@ -99,7 +99,8 @@
    ],
    "what": "Review of issue #3916: copy of tox5tox5 compared with the scan (arthonie, not arthome), all 13 code words looked up again; Arthonie = MADE and Abnutatote = ALL complete the sentence.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["key matching"], "what": "Second copy of the coded cable from the CEHM scan by Claude agents for Brice Dudout, made before key.tsv was opened (issue #4466): 10 of 13 code words are the same. Armericz, arthonic and barricassi differ from Armeriez, arthonie and bazzicassi, which are the entries of the code book. Ten words were found again with their phrase in the OCR text of Lieber 1896; attributor, adaly and abmitatote were not checked.", "result": "worked"}
  ],
  "outcome": {
   "class": "read",
@@ -129,6 +130,14 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Lieber's Standard Telegraphic Code, 1896 (archive.org liebersstandard00liebgoog)"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-27",
+    "covers": "the 13 code words",
+    "note": "The coded cable copied from the scan before the key was opened, with Claude agents: 10 of 13 code words agree; the code book supports our spelling of the other three. Ten phrases found again in the OCR text of Lieber 1896; no person looked at the image (issue #4466)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4466"
    }
   ],
   "gaps": [],

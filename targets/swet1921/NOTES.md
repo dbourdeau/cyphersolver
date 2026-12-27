@@ -148,6 +148,8 @@ Six more were added after that count, 87 in all: [no. 171](../swet1921no171/NOTE
 
 Three more on 27 December 2026, 90 in all, by João Costa: [no. 715](../swet1921no715/NOTES.md) (25/27, new order 092, PR #4401), [no. 433](../swet1921no433/NOTES.md) (94/103, order 045 of `pool.tsv`, PR #4412) and [no. 448](../swet1921no448/NOTES.md) (86/95, order 003r of `../swet1921_latin/orders.tsv`, PR #4415). Of the 90, 6 are deciphered in full (no. 715 by the floor for short texts), 76 in part and 8 are decoded, not read; 4,251 of 5,515 cipher words, without no. 130.
 
+Five more on 27 December 2026, 95 in all. By João Costa: [no. 183](../swet1921no183/NOTES.md) (64/71, order 014, new in full, PR #4486), [no. 614](../swet1921no614/NOTES.md) (44/65, order 014, PR #4487), [no. 184](../swet1921no184/NOTES.md) of 8 May (17/20, order 059, PR #4484) and [no. 291](../swet1921latin_apr26/NOTES.md) in German (72/84, order 059, PR #4485). By Neil: [no. 459](../swet1921no459/NOTES.md) (86/93, order 011, issue #4444). Of the 95, 6 are deciphered in full, 81 in part and 8 are decoded, not read; 4,534 of 5,848 cipher words, without no. 130.
+
 ## How to read the files
 
 Each message has a transcription, literal output, pair ledger, word division, Russian reading and English translation. See the [table](key.tsv) and the [orders, fill lengths and scan links](wires.json). Body group 1 follows the opening group. The periodic service counters are outside the groups. The five-digit fields are rewrapped. A question mark masks an uncertain digit, a short field is masked in full and a dash in the clipped 627 copy stands for a missing field.

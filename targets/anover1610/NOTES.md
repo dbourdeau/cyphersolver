@@ -147,6 +147,11 @@ BNE Mss/8695 vol. 1 has two letters of Philip III to Fuentes in this cipher, f. 
 
 These counts start from the review's totals. At the review of #3289 the counted corrections were put into the readings, the translations and `profile.json`.
 
+## Two letters about Carlos Roca, April 1610 (Carlos Ortega, 27 Dec 2026)
+
+BNE Mss/775, ff. 294r-v and 298r-v, are in this cipher: issue #4479. They have their own folder and profile, [roca1610](roca1610/NOTES.md), and are not in the counts of this folder.
+`key.tsv` without any change gives 0.743 of the letters of the clear copy of the second letter, against at most 0.358 for 200 shuffled keys. The clear copy confirms that the rows 17 (d), 36 (x or j) and 230 (Su Magestad) of `key.tsv` are wrong, as noted in `contributor_dudout_bne8695/corrections.tsv`, and gives values for 85 (agora), 255 (vuestra), `del` (conde) and others (`roca1610/key_additions.tsv`). `key.tsv` is not changed.
+
 ## Credits
 
 Brice Dudout (23 Dec 2026, with Claude Opus 5.6) transcribed the two letters to Fuentes and matched them with their clear leaves.

@@ -474,7 +474,8 @@
    "kind": "reading",
    "what": "Counted: 42 of 50 exact; 8 slips of the writer (USRL for Borah, OHSRTRCXZ for Shortridge, ZMWMRLMO, ELCTSRMWL with I for Y, LAMLGLW, ILAAAMO with one A struck in pencil, RSXRCZBG, LAEGLW).",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["key matching"], "what": "Second copy of the cipher words of DCXXI.11.1093.1 and DCXXI.11.1100.2 from the CEHM scans by Claude agents for Brice Dudout, made before key.tsv was opened (issue #4465): 5 of 5 words agree (MWASWXRMO twice, ILWTB three times), en Londres and Cantú.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "Letter-pair key checked by the pencil glosses under the cipher words; 362 cipher letters, most of them in names"}, 
   "class": "read in part",
@@ -501,6 +502,14 @@
     "role": "key or decipherment used",
     "note": "The pencil glosses under the cipher words.",
     "date": "1925"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-27",
+    "covers": "letters 1093.1 and 1100.2",
+    "note": "The five cipher words of letters 1093.1 and 1100.2 copied from the scans before the key was opened, with Claude agents: 5 of 5 agree; no person looked at the images (issue #4465)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4465"
    }
   ],
   "gaps": [

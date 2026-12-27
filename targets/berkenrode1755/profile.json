@@ -1,0 +1,339 @@
+{
+ "schema_version": 1,
+ "target": "berkenrode1755",
+ "title": "Lestevenon van Berkenrode, Dutch ambassador in Paris: two letters in his code, to Grand Pensionary Steyn, 19 October 1755, and from Compiègne, 8 August 1756",
+ "documents": [
+  {
+   "id": "berkenrode-1756aug08",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel papers), inv. 4266, scans 15 right and 16 left",
+   "date": "8 Aug 1756",
+   "year": 1756,
+   "country": "Dutch Republic",
+   "route": "Compiègne -> The Hague",
+   "places": {
+    "from": "Compiègne",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Clear copy of the time in the States General's register of secret letters, 1.01.02 inv. 11787, scan 135 right to 136 left (1756aug_clear_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 325,
+    "distinct": 263,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1756aug_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief open scans, full size",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions of every line, the second blind; differences settled on the image before decoding. Doubtful shapes listed in NOTES.md (Transcription doubts)."
+   }
+  },
+  {
+   "id": "berkenrode-1755oct19",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel papers), inv. 4241, scans 5 right and 6 left",
+   "date": "19 Oct 1755",
+   "year": 1755,
+   "country": "Dutch Republic",
+   "route": "Paris or Fontainebleau -> The Hague",
+   "places": {
+    "from": "unknown",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found (NOTES.md, Who read them before).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 409,
+    "distinct": 298,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1755oct_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief open scans, full size",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions of every line, the second blind; differences settled on the image before decoding. Doubtful shapes listed in NOTES.md (Transcription doubts)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "One-part Dutch code of 3-figure numbers in nine series of about 1,000 told apart by marks (none, one, two and three strokes, bar, tilde, caret, caron, two dots), plus groups with the first figure struck through for names and affixes; unmarked 1-240 spell letters and syllables in a table that changes from letter to letter.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 454,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles",
+    "word parts"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "Each group is a word, phrase, name or affix; a dash after a group marks an inflected form. The code book is lost; Fagel code book 1.10.29 inv. 1246 (Berkenrode and Doublet, c. 1751) is another code."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "8 Aug 1756: the clerk's clear copy in the States General's register of secret letters, Nationaal Archief 1.01.02 inv. 11787, scans 135-136. 19 Oct 1755: none found. The two key-source letters (13 Nov 1755, 12 Feb 1756) have clear copies beside them in 1.10.29 inv. 4241 and 4266.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the search of the Dutch archives; AI agents found the letters and the clear copies, transcribed them, rebuilt the key and ran the tests. No person has checked the transcriptions or counts against the images.",
+  "tools": [
+   "decode.py",
+   "replay.py (docs/_replay.py)",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "sessions": 3,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Andrew Beling, with AI agents: the letters found while leafing through the envoys' folders of the Fagel papers (1.10.29) on the archive's site.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: the four letters in the code (325, 409, 143 and 523 groups) transcribed twice, the second blind; differences settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "what": "Andrew Beling, with AI agents: Fagel code book inv. 1246 (Berkenrode and Doublet, c. 1751) tested by a written coverage rule on 13 Nov 1755: at most 73 of 143 groups could have an entry. Books 1240-1262 compared by layout on sample pages.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: 13 Nov 1755 and 12 Feb 1756 set against their clear copies; 284 values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: the key from the two key-source letters, hashed locally, applied to 8 Aug 1756 before an agent that had not built it transcribed the clerk's copy in 1.01.02 inv. 11787 and compared: 75 of 87 testable groups agree on the part not seen while the rules were written (86.2%; best of 1,000 shuffled keys 40.2%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: 96 more values from 8 Aug 1756 and its clerk's copy; none found wrong by the checking agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: the key of 380 values, frozen and hashed, applied to 19 Oct 1755: 162 of 409 groups have a value; no clear copy, so decoded, not read. A neighbour-pair check (48 of 63 pairs against a best control of 73.0%) is undecided by its own rule (under 100 pairs).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: States General registers and resolutions of 1755, DECODE (our index), printed editions and De Leeuw (2000) searched for 19 Oct 1755: no clear copy or reading.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: Cryptiana (unsolved list and article on Dutch ciphers), DECODE for the embassy in Paris, and the Nationaal Archief inventory pages of Berkenrode's copy-books (1.02.14 inv. 42, 79, 89) and Steyn's papers (3.01.24 inv. 15): nothing on the letter; none of these volumes is digitised.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "what": "Andrew Beling, with AI agents: Berkenrode's Fagel folders for 1754 (inv. 4216) and 1757 (inv. 4295) seen in full: no letter in the code. Undated Fagel code books inv. 1263-1266 compared by layout under a written step: none is this code.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: docs/_validate.py on 8 Aug 1756 with the full key (nl-modern): underdetermined, as expected of a code with 1.29 tokens per type.",
+   "result": "partial"
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 225 tokens, 175 types, nl-modern order 4: reading -2.229 per letter; random keys -2.256 (z 1.1); key annealed onto shuffled ciphertext best -1.906 (mean -1.928, z -17.8); annealer on the real text -1.922. Verdict: underdetermined.", "result": "partial"},
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test"], "what": "Order of the alphabet (order_check.py), suggested in Brice Dudout's review of the pull request, which first gave the 3-figure figures: within each mark, the longest run of values in alphabetical order when sorted by number. Bar 40 of 42 (shuffled values, 1,000 times: mean 10.7, max 16), tilde 26 of 27 (mean 7.9, max 12); 3-figure numbers only 35 of 36 and 25 of 26 (means 9.8 and 7.7). Other word series 23/27 to 55/61, all far above their shuffles; the caron 37 of 56, because it ends with the number words; names and affixes (two dots, struck figure) not in order.", "result": "worked"},
+  {"date": "2026-12-27", "kind": "verification", "what": "The written rules, hash lists, script, keys, decodes and results of the key tests of 25 and 27 Dec 2026 copied unchanged into frozen/ (asked for in the same review, so that the 75 of 87 figure can be checked); every recorded hash still matches, and code/a2_test.py rerun there gives 75 of 87 (controls max 40.2%) and 37 of 41 again.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-27", "model": "nl-modern", "file": "validation.tsv", "tokens": 225, "types": 175, "tokens_per_type": 1.29, "score": -2.229, "nulls": {"random keys": {"n": 200, "mean": -2.256, "sd": 0.026, "max": -2.2, "z": 1.1, "p": 0.1542}, "shuffled refit": {"n": 6, "mean": -1.928, "sd": 0.017, "max": -1.906, "z": -17.8, "p": 1.0}}, "power": -1.922, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.229; polyphony 0.0; 100 unread tokens left out; annealer on the real text from random keys reached -1.922"}, 
+  "class": "read in part",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "8 Aug 1756 is read through the clear copy that the States General's clerk made in 1756; the key rebuilt from two other letters with clear copies passed a written held-out test on it. 19 Oct 1755 has no clear copy; it is decoded with the values of the other three letters only.",
+  "parts": [
+   {
+    "label": "8 Aug 1756",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "clerk's copy, 1.01.02 inv. 11787; key test 75 of 87 groups"
+   },
+   {
+    "label": "19 Oct 1755",
+    "method": "key recovered based on plaintext from external sources",
+    "extent": "partial",
+    "basis": "values from the clear copies of 13 Nov 1755, 12 Feb 1756 and 8 Aug 1756: 162 of 409 groups"
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.663,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decode.py: 8 Aug 1756, 325 of 325 groups (read through the clerk's copy; the key alone gives 85 of its 272 words); 19 Oct 1755, 162 of 409 groups with a value from the other letters (161 from the image alone). 487 of 734 groups.",
+  "codes_open": {
+   "open": 191,
+   "total": 295,
+   "tokens_open": 247
+  },
+  "verification": ["contemporary decipherment"],
+  "provenance": "contributed",
+  "key_evidence": "Held-out test of 25 Dec 2026 (local record): the key from 13 Nov 1755 and 12 Feb 1756 gives 75 of 87 testable groups of 8 Aug 1756 as in the clerk's copy (best of 1,000 shuffled keys 40.2%). The word values stand in alphabetical order within their series.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the clerk of the States General: 8 Aug 1756 entered in clear in the register of secret letters, and the clear copies of 13 Nov 1755 and 12 Feb 1756",
+    "date": "1755-1756"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Andrew Beling, with AI agents: the letters and the clear copy of 8 Aug 1756 located"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Andrew Beling, with AI agents: the four letters and three clear copies transcribed"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "Andrew Beling, with AI agents: the key rebuilt from the clear copies (key.tsv) and 19 Oct 1755 decoded"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "19 Oct 1755: 247 of 409 groups without a value",
+    "blocker": "needs-physical-access",
+    "detail": "Berkenrode's copy-book of 1755 (Nationaal Archief 1.02.14 inv. 42, index inv. 79), his letters to and from Steyn (1.02.14 inv. 89) and Steyn's papers (3.01.24 inv. 15 and 2) would hold the letter in clear or its answer; none is digitised (inventory pages, 27 Dec 2026)."
+   },
+   {
+    "item": "19 Oct 1755: the letter section (94 groups)",
+    "blocker": "no-key-material",
+    "detail": "Its table changes from letter to letter; only a clear copy can give it."
+   },
+   {
+    "item": "8 Aug 1756: s11? (16L line 13)",
+    "blocker": "illegible",
+    "detail": "Second figure s11, s13 or s15; the clerk's copy gives the word."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "berkenrode-1756aug08",
+    "label": "Berkenrode, Compiègne, 8 August 1756",
+    "transcription": "1756aug_transcription.txt",
+    "decryption": "1756aug_decryption.txt",
+    "reading": "1756aug_reading.md",
+    "translation": "1756aug_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 272,
+    "holes": 0,
+    "summary": "The Dunkirk sluice and its funding; Hawke before Port Mahon with nineteen ships of the line, fear for Corsica, and Genoa to take French troops there; the Russian nobleman Buktin and his commission; L'Hôpital named ambassador to Russia; Bernis to be minister of state.",
+    "note": "Deciphered at the time: the clerk's clear copy, 1.01.02 inv. 11787, scans 135-136 (1756aug_clear_copy.txt). The reading prints in plain the 85 words that the other letters' values give and in [ ] the clerk's words for the rest.",
+    "contemporary": "1756aug_clear_copy.txt",
+    "reading_review": {"grade": "B", "by": "PR review of #4457 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "Connected Dutch throughout, because the clerk's copy of 1756 gives every word. Words given by the key stand in the key's stem form (informeren for geinformeert), so the clerk's clear copy reads better than reading.md. The English follows the clerk's copy."}
+   },
+   {
+    "doc": "berkenrode-1755oct19",
+    "label": "Berkenrode to Grand Pensionary Steyn, 19 October 1755",
+    "transcription": "1755oct_transcription.txt",
+    "decryption": "1755oct_decryption.txt",
+    "reading": "1755oct_reading.md",
+    "translation": "1755oct_translation.md",
+    "language": "nl",
+    "state": "decoded, not read",
+    "read_share": 0.396,
+    "summary": "Not established. The values give an answer to something, someone who was to leave, the post of a marquis, a commission, the King, and 'I am informed that'.",
+    "note": "No clear copy found. The share is groups with a value from the other letters (162 of 409; 161 from the image alone); the number of words is unknown."
+   }
+  ],
+  "notes": "One folder for the one code. The key-source letters (13 Nov 1755, 12 Feb 1756) are included as source_* files, not as documents. AI checks are described in NOTES.md (What was checked); no outside person has checked the work. codes_open counts 19 Oct 1755 only: distinct groups with no value from the other letters, of its 295 distinct groups."
+ }
+}

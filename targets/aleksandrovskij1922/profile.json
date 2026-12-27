@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "aleksandrovskij1922",
+ "title": "Fort Aleksandrovskij to Orenburg, radio no. 303 of 1 March 1922, on special units: pair table recovered in part (CAW-WBH I.301.8.664 part 4)",
+ "documents": [
+  {
+   "id": "radio303",
+   "read": "not read",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 4, PDF pp. 123-124, folios 542-543",
+   "date": "1 March 1922",
+   "year": 1922,
+   "country": "Soviet Russia",
+   "route": "Fort Aleksandrovskij to Orenburg; radio no. 303",
+   "language": "Russian",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 537,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703144208id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_4.pdf#page=123",
+    "image_quality": "good",
+    "notes": "Copied by Claude for Tarruck Wheeler; compared with the scan by an AI agent in the review, two groups changed. The length is the number of pairs of figures in the 179 whole groups; 25 damaged groups are left out."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Each pair of figures is one Russian letter; common letters have several pairs. Pair 00 stands for a letter such as ы, ь, ю or я, or as a filler.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27",
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "where": "The Polish bureau pencilled letters over the first row (1922)."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "crib",
+  "human_role": "None: the contributor states that no person has checked it.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "The contributor’s agent copied the two sheets twice; the review compared them with the scan and changed two groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "what": "Twelve pair values taken from the bureau’s pencil over the first row.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "crib",
+   "what": "31 more values added word by word, 16 of them from one word each.",
+   "result": "partial",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Pairs with the same letter are neighbours in the ten by ten square 15 times; with the letters dealt anew 1.7 on average, at most 8 in 20,000 trials. Not blind: the pattern was used for some values.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Twelve letters pencilled by the Polish bureau over the first row, extended to 43 values.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "Transcription, key and reading, with Claude (issue #4481, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4481"
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1922",
+    "note": "Twelve letters pencilled over the first row."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Hunt of 23 December 2026 (research/hunt_2026-12-23/wbh_x2)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "radio303"
+    ],
+    "label": "Fort Aleksandrovskij to Orenburg, 1 March 1922",
+    "language": "ru",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "state": "decoded, not read",
+    "cipher_words": 122,
+    "holes": 93,
+    "summary": "An order on special units (ChON) of the Kirghiz Republic, with difficulties of equipment; only the opening and some phrases can be read.",
+    "note": "29 of 122 words by the strict count (words.tsv); word counts in broken stretches are estimates."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "38 pairs with no value and the words around them",
+    "blocker": "workable",
+    "detail": "Most occur once or twice, 67 eight times."
+   },
+   {
+    "item": "Rows 123.12 to 123.16 and 124.06 to 124.07",
+    "blocker": "workable",
+    "detail": "Many rare pairs, perhaps figures."
+   },
+   {
+    "item": "25 damaged groups and two gaps of the operator",
+    "blocker": "needs-physical-access",
+    "detail": "The telegram of 3 February 1922, no. 364, or another copy is needed."
+   }
+  ],
+  "notes": "No image in the repository. The scan is linked."
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "catalogue_id": 6455,
+  "target": "swet1921no183",
+  "system": "SWET-RU (Soviet 1921 diplomatic two-digit Russian substitution + columnar transposition)",
+  "order_code": "014",
+  "novel_order": true,
+  "order_source": "Genuinely novel 29-column SWET Order 014 (absent from targets/swet1921/pool.tsv and targets/swet1921_latin/orders.tsv), recovered ciphertext-only on #6455 and independently confirmed 100% blind on #9176 (swet1921no614).",
+  "width": 29,
+  "payload_digits": 668,
+  "shape": "29 columns x 23..24 rows = 668 digits (1 column of length 24, 28 columns of length 23)",
+  "operator_repeat_note": "Both witnesses (660/4 p. 65 and 660/1 pp. 66-67) carry an 18-group + 00050/0050 operator repeat (31521..50706 sent twice); keeping the second pass restores exact 25-group counter spacing and exact raw length 670 ending in 29300 (2 fill zeros -> 668 digits).",
+  "indicators": {
+    "opener": "80462",
+    "early_typed_660_4": "6143414588 (a=314 slip for 014, c=668)",
+    "early_handwritten_660_1": "6543414588 (a=014, c=668; L01 g3 = 00510 verified on scan)",
+    "late": "3072815774 (e=668, b=014)"
+  },
+  "readout_order_0based_block_to_col": [
+    10, 22, 14, 1, 7, 18, 26, 2, 19, 27, 21, 0, 16, 8, 13, 17, 28, 5, 24, 9, 11, 12, 20, 3, 23, 4, 6, 25, 15
+  ],
+  "external_substitution_table": "targets/swet1921/key.tsv (strictly external frozen table, zero edits)",
+  "blind_confirmation": {
+    "catalogue_id": 9176,
+    "target": "swet1921no614",
+    "source": "CAW-WBH I.301.8.660/2 pp. 120-121 (scan-direct)",
+    "score_dvp": 0.921417,
+    "random_key_5000_z": 24.4
+  }
+}

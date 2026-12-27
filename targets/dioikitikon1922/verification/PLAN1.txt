@@ -1,0 +1,38 @@
+PLAN - catalogue 11880 (E17-166, 20 Jan 1922 Julian), key "Dioikitikon 1922"
+Written 27 Dec 2026, before key/entries.tsv, anchors_build.tsv, codebook_glosses_build.tsv of targets/dioikitikon1925 were looked at for any scored word.
+
+QUESTION. Is the 1922 key the same dictionary with the same printed rows (last two figures) as the 1925 key, with other page labels?
+
+MATERIAL. 20 groups as agreed in issue #3479 (OrjanLax345, dbourdeau): 2097 0804 5049 6785 08005 8168 1334 3372 9431 5819 3372 3448 5781 3379 2364 4915 2132 0801 68635 79368(or 72368).
+Clear draft E17-164 as copied in #3479 (not seen by us): antikatastisite amesos diefthynonta grafeiou Soufliou Nik. Konton on thesate diathesimon.
+
+ALREADY SEEN, NOT SCORED (they gave the idea): ou = 9872 in 1925 (KEY.md, Ma-le-vy-zi-ou); form signs 7204 (aorist subjunctive 2nd plural), 7300 (present participle active), forms.tsv in full; the first 17 lines of entries.tsv (entries in ep-, ex-). The draft and the groups were seen together, so the alignment is by judgement, fixed here before the rows are compared.
+
+FROZEN ALIGNMENT (group: accepted 1925 entries)
+2097 ANTIKATHISTO (word)
+0804 form, seen
+5049 AMESOS / AMESOS-page entry (amesos, amesos)
+6785 DIEFTHYNO, DIEFTHYNSIS, DIEFTHYNTIS (same entry or any entry holding one of them)
+0800+5 form, seen
+8168 GRAFEION / GRAFO entry holding grafeion
+1334 syllable S (sigma alone)
+3372 ou, seen
+9431 syllable F (phi alone)
+5819 syllable LI
+3372 ou, seen
+3448 syllable NI, or NIKOLAOS
+5781 syllable K or KO
+3379 syllable ON
+2364 syllable TO, TON or T
+4915 OS / OSTIS / OPOIOS (relative) or syllable N
+2132 THETO
+0801 form (imperative 2nd plural), not in forms.tsv, not scored
+6863+5 DIATHESIMOS, or the entry DIATHETO, DIATHESIS
+7936+8 not assigned, not scored
+
+SCORE. Scorable = a frozen word that has an entry (or a syllable) in key/entries.tsv of the 1925 key as on main 479f60b6. Hit = one accepted entry has the same last two figures.
+Where a word has several accepted values, the chance is raised accordingly in the control because the same sets are shuffled.
+CONTROL. 100,000 shuffles of the groups among the scorable words (seed 1922), and 100,000 draws of random rows 00-99 for each group.
+PASS. At least 5 scorable words, at least 4 hits, hits at least 60 percent, and at most 1 in 10,000 of the random-row draws reaching the observed number. The shuffle figure is reported with its own floor (with n words it cannot go under about 1/n!).
+SECONDARY, reported apart: words with an entry only in the 1937 printing (first 35 pages); step distance in the printed row order; order of the labels.
+IF PASSED: labels fixed are applied to 11879 (E19-84, same key name); only words whose label is tied by a hit and whose row has an entry in the 1925 key are called sure. If not passed: nothing is claimed about the key.
