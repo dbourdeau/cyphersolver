@@ -426,12 +426,13 @@
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Per the contributor's page the key was found by simulated annealing over substitutions scored by an English quadgram model, from the cipher words alone, with an enciphered English control; the page names no crib or outside plaintext.",
+    "fraction_read": 0.672,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "dudout/fraction_read/count.py over the 22 telegrams of texts/readings_dudout.md and telegram 00304 (sheets 2-3), English words in cipher, strict: 359/534. A word is a hole when it carries a mark or, where an unedited decode is committed, when the decode does not give all its letters; eleven telegrams of 1915 have no committed transcription and rest on the marks alone. By marks alone 378/534 = 0.707. Rule: dudout/fraction_read/RULE.md (written before the count, not blind); output: count_out.txt.",
     "contribution": [
       "none"
     ],
-    "fraction_read": "unknown",
-    "fraction_read_method": "estimated",
-    "fraction_read_source": "No per-letter reading file in the contributor's public repository. Unread: one group (group 8) of 9 Mar 1915, whose middle (groups 7-14) is graded by Brice Dudout (PR #1180: 34 of 47 sure, 72.3%; 46/47 read as sense, his count), one word of 25 Feb 1915, one group of 7 Jul 1915; the 9 Mar telegram has 24 cipher groups (header \"Words 30/26\"; checked on the image 3 Dec 2026).",
     "codes_open": {
       "open": 0,
       "total": 0,
