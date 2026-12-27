@@ -30,7 +30,7 @@ writing in Greek, Latin, Italian and French; every hit that mattered was then re
 
 | Item | Date | Print | Seen |
 |---|---|---|---|
-| Sinai gr. 97, f. 108v | 1517 | "Cryptographica in fine non intellego" (1886, p. 21) | no |
+| Sinai gr. 97, f. 108v | 1517 | "Cryptographica in fine non intellego" (1886, p. 21) | yes; not a message, see below. Row removed |
 | Athos, Iviron 496, no. 17 | 1518 | 29 letters, "= ?" (Lambros II, p. 157) | printed page |
 | Athos, Panteleimon 793, f. 156v | 1770 | hard to make out (Lambros II, p. 435) | no |
 | Sinai gr. 739, front | 14th c. or later | "litteris ignotis fortasse cryptographicis" (p. 161) | no |
@@ -41,3 +41,18 @@ writing in Greek, Latin, Italian and French; every hit that mattered was then re
 - Papadopoulos-Kerameus on Jerusalem and Sakkelion on Patmos were not found as text. Gardthausen (2nd ed., II, p. 306) cites secret alphabets in Jerusalem
   II p. 309 (codd. 203, 750) and III p. 84: not opened.
 - Hosts: archive.org (no refusal); tecabml.contentdm.oclc.org answers 403 to scripts, one book opened by hand in Chrome.
+
+## Sinai gr. 97, f. 108v: seen, not a ciphertext
+
+Seen 27 Dec 2026 in the Library of Congress microfilm (`https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:0027107783A-ms:0114/full/1700,/0/default.jpg`;
+the item page itself was down). The page holds:
+
+- a scribe's note in ordinary abbreviated Greek: "Glory to you, our God, who gives us beginning and end, amen. Brothers all, forgive me, for I am unlearned ...
+  The present (book) was finished in the month of May ... in the year of Christ 1517", then the indiction, the cycle of the sun and the cycle of the moon,
+  14 (ιδ), which is right for 1517 (year of the world 7025);
+- a signature drawn in one flourished stroke, not read;
+- under a line, six letters: φ φ ν ν, one like ζ and one like koppa.
+
+The six letters are probably what Gardthausen could not understand. In the ordinary numeral cipher φ, ν and ε are the only letters that stand for themselves,
+so φφ νν may be a jotting of that rule. This is a guess, and the last pair does not fit it as I read it. Six letters are too few for a message that could be proved.
+The first lines are copied again lower on the page as a pen trial. Read by a model from the photograph.
