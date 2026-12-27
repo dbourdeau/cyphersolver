@@ -1,0 +1,66 @@
+# Seven more clear texts for the Hong book (27 December 2026)
+
+**8567, 8568 and 8569 are printed in clear** in 清代軍機處電報檔匯編, vol. 30. Their text was therefore known before, and 8569 is not a new
+reading. As far as we searched (`NOTES.md`, `profile.json` and the issues of this target), the folder does not cite that volume.
+
+## Where
+| telegram | clear text | place |
+|---|---|---|
+| 8567 | 祥今日銷假回和請代奏餘續陳祥佳 (15) | vol. 30, no. 838, p. 410, 四月初十日 |
+| 8568 | 駐使事已遵陽電接洽又駐使預會應有敕諭如頒發儘會畢前寄到不遲祥陌 (31) | no. 847, p. 413, 四月十二日 |
+| 8569 | 和會需員可否由大部向法部商調員外施紹常飭令遵陸速來參贊會務至盼祥軫 (33) | no. 848, p. 413, 四月十二日 |
+
+Vol. 30 is Commons file SSID-13737664, PDF pages 482 and 485; SHA-256 3287710659e03c5c26581f5f9208857726de7960c78e974dbbd2f5eda50fb1b8.
+The lengths are those of the three telegrams, code for character.
+
+Four other telegrams have a form and a clear text: V8-009 and V8-015 (Sa Yintu, 1908), V4-021 (Li Shengduo, 1908), with clerks' clear
+copies in 晚清國際會議檔案 vol. 8, parts 04 and 05; V6-033 (Huang Gao, 1908), printed in 清代軍機處電報檔匯編 vol. 32, no. 89.
+Pages are in `forms.txt` and `clears.txt`.
+
+## Test of key.tsv
+The seven texts were not used for `key.tsv` (fourteen pairs). Its grade C values meet them at 153 places and agree at **151**. The other two:
+- 8568 code 1: form 6845 (誥), print 駐. 駐 is 7845, code 11 of the same form. A blind second reader also sees a 6: a slip on the form.
+- V6-033 code 13: form 0664 (准), print 交. A Telegraph Bureau note of the same day changes the group 64484 to 74484, which gives 0674.
+Of the grade P values, 9 of 10 agree; 2774 is 敕 in the print of 8568, not 欲.
+滙 and 匯 are counted as one character. Places left out for a doubtful figure or an odd code are listed with the reason in `pairs.py`.
+
+## New values
+`values.tsv`: 138 codes that `key.tsv` does not have at grade C. **100 of them rest on one place only.** Some already stand in other
+tables of the repository. Nothing in `key.tsv` was changed here.
+
+## Second reading of doubtful figures
+Brice Dudout read 21 boxed figures blind (16 doubtful, 5 clear controls; `plate.tsv`): controls 5 of 5, five figures changed, ten kept, one
+not readable. The choice of doubtful figures came from the sense of the text; the reader was not told it.
+- 8571 group 5: 34730 is **34935**, so codes 6 and 7 are 會 and 約 (和會約本).
+- 8571 group 36: 42421 is **43421**, so code 45 is 時 (同時).
+- 8567 group 9: 76360 is **76365**, so code 12 is 續, as printed.
+- 8573 group 10: 67165 is **67265**; no value follows, as the figure before it is not read.
+The transcriptions in the folder were not changed.
+
+## Count (grade C only; codes, without the marker 3163)
+| telegram | codes | key.tsv | with the new values | with the five figures too |
+|---|---|---|---|---|
+| 8567 | 15 | 11 | 14 | 15 |
+| 8568 | 31 | 20 | 28 | 28 |
+| 8569 | 33 | 31 | 33 | 33 |
+| 8570 | 163 | 113 | 125 | 125 |
+| 8571 | 80 | 45 | 52 | 55 |
+| 8573 | 26 | 16 | 17 | 17 |
+| 8574 | 21 | 17 | 18 | 18 |
+
+8567-8569 rise because their own clear texts are among the pairs; that is no test. In 8568 one of the 28 is the wrong 誥.
+8570, 8571 and 8573 stay decoded, not read; 8574 stays read in part. `decodes.txt` has the text of all seven.
+
+## Conflicts with qing1909t331
+- 2731: grade C 止 there; two clear texts have 比 (V8-015 code 34 比館, V4-021 code 6 比京).
+- 4424: 略 there; V8-009 code 24 has 畢, which is 4423 elsewhere. Left out as a possible slip.
+
+## Limits
+- One reader copied the forms; there was no second reading of those figures.
+- `forms.txt` was hashed before the clear texts were aligned (`forms.sha256`). Small contact sheets of the clear pages of V8-009, V8-015
+  and V4-021 had been seen before, so those three copies are not strictly blind.
+- Nine other forms in `forms.txt` have no clear text yet. No clear text was found for 8570, 8571, 8573 and 8574.
+- No person who reads Chinese has checked this.
+
+Run: `python3 pairs.py` (writes `values.tsv`, `counts.tsv`, `decodes.txt`). The page images are facsimiles on Wikimedia Commons; none is in the folder.
+Work by Claude agents (Anthropic) for Brice Dudout; the figures of `plate.tsv` were read by Brice Dudout.
