@@ -1,0 +1,10 @@
+# SWET Transposition Order 004 (w = 30, even width)
+# Recovered ciphertext-only jointly on Catalogue #9073 (SWET-RU Nr. 273, 20 April 1921) and
+# Catalogue #11245 (SWET-RU Nr. 716, 29 July 1921, D=4 -- the exact Famine Relief dispatch to Kamenev
+# referenced by our swet1921no725 / #12697!).
+# Absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, and targets/swet1921_latin/orders.tsv.
+# Indicators on #11245: a = b = 004, c = e = 650 (21 x 30 + 20 = 650 digits = 325 dinomes)
+# 0-based column readout order (block k -> column c):
+11 14 16 25 29 8 19 26 17 0 23 12 3 13 28 7 10 5 24 4 6 21 20 15 9 22 1 18 27 2
+# 1-based column readout order:
+12 15 17 26 30 9 20 27 18 1 24 13 4 14 29 8 11 6 25 5 7 22 21 16 10 23 2 19 28 3
