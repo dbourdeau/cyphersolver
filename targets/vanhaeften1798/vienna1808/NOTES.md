@@ -15,7 +15,8 @@ two volumes has a decipherment of the time filed with it, so the texts are not n
 solved**, method **read from existing decipherment**. What this folder adds: the cipher and the decipherment of four
 letters (inv. 249 Nos 13, 55 and 62; inv. 250 No 27), a partial key of 122 values rebuilt from the first three, the
 place in the letters each value comes from, and a hold-out test of that key on No 27, which was typed after the key
-was fixed. English translations of the four decipherments are included.
+was fixed. English translations of the four decipherments are included. Added on 26 Dec: a comparison, not blind,
+of a key merged from table v4 and ours with a sixth letter, inv. 250 No 17 (`no17-test/`, section "No 17" below).
 
 A fifth letter, inv. 249 No 48, is here as its cipher only. Our submission described its decipherment of the time as
 a French extract. That was wrong: it is a full Dutch decipherment. We corrected it ourselves (see "No 48" below).
@@ -78,6 +79,158 @@ direct 258 of 876 words (29%), letter for letter 204 (23%). By letter: No 13 56 
 No 55 69 (54%) and 60 (47%) of 128; No 62 133 (27%) and 95 (20%) of 487. `tools/probe.py` also prints each held-out
 letter's shares with the full key, which are in-sample too: No 62 27.5% direct and 19.9% letter for letter, No 13 22.2%
 and 19.2%, No 55 53.9% and 46.9%.
+
+## No 17: the merged key against a sixth letter (a comparison, not blind)
+
+**This is not a blind test.** It was designed as one (`no17-test/PROTOCOL.md`), and the design was broken while the
+cipher was being typed: a strip loaded to find a page edge took in the first letters of about a dozen lines of the
+clerk's decipherment (below). We cannot show that nothing passed from it into our typing, so the run is reported as a
+comparison that is not blind. The protocol is left as it was written and the folder keeps its name, so the record
+holds both the plan and what happened.
+
+**The question.** Does a key merged from table v4 (B. Dudout's, `../key.tsv`) and our 122 values read inv. 250 No 17 (Weenen, 4 March 1809), a
+letter that neither key was built from? And do the values that are ours alone fit where they stand in it?
+
+**What was seen, and when** (26 Dec 2026, Eastern time). Commit times are from our repository. The two times on the
+fork are from GitHub's activity log, the only outside record. The rest is from the session's own log.
+
+| Time | Step |
+|---|---|
+| 14:27 | `47aa65b1a`: the design, the key (`key-stage2.tsv`, built by `make_key.py`) and the scorer (`score.py`), committed before any scan of No 17 was opened. On the fork at 14:45. |
+| 14:48 | First crop of No 17: 62R, the cipher's first page. Its 13 lines were in a draft file by 14:52:21. |
+| 14:52:45 | The strip (below). |
+| 14:53-15:02 | 63L, the cipher's second page (17 lines), typed. |
+| 15:04 | `cd1f8b98b`: the cipher as typed, 453 groups, with the deviation written in its header. |
+| 15:05 | `19a3a5377`: the cipher decoded with the key (`no17-decoded.txt`, by `decode.py`, which uses `score.py`'s own functions). On the fork at 22:46. |
+| 22:50-23:17 | The decipherment typed by a fresh subagent (below). |
+| 23:18 | `62bc8aa8d`: the decipherment, committed as it was delivered. |
+| 23:19 | `f62252897`: `score.py` run once, unchanged, without error; `result.json` and `groups.tsv` as it wrote them. |
+
+**The strip.** After 62R was typed, one strip of scan 63 across the gutter (x 2380-2780, y 400-3700 of the 5160 by
+4160 scan) was loaded to find where the left-hand page ends. It was served at 120 pixels wide, 0.30 of full size, and
+seen in a screenshot taken at half scale: about one-seventh of full size. Its right part, x 2580-2780, is the inner
+edge of 63R, the page where the clerk's decipherment begins, and it showed the first letters of about a dozen lines
+of the decipherment. As recorded at the time, some looked like the starts of words, none could be read with
+confidence, and nothing from it was typed or used. 63L (lines 14-30, 254 of the 453 groups) was typed after it. The
+deviation was written into the header of `no17-cipher.txt` before the cipher was decoded, and the outcome of the
+decoding was held back until it had been decided how to report the run. The strip was not opened again, not even to
+judge how much of it could be read, because that would have been a second look at the decipherment. We cannot rule out
+that it carried information into the typing of 63L. Our account of it is the only one, and we are the party with an
+interest in the result.
+
+**The decipherment's typist.** A fresh subagent (Claude Opus 5.5, the same model in a separate context), told where
+the decipherment starts and how to type it (heading and closing as `#` lines, spelling as written), and nothing else.
+It was not given the cipher, the key or the decoding, and was told not to open anything in the target's folder. It
+typed 35 lines: 11 on 63R, 18 on 64L and 6 on 64R, 1,523 letters after `score.py`'s normalisation, with two
+doubtful words in the text.
+
+**What we knew of No 17 before.** Our survey of inv. 249-250 (24-25 Dec) gave its place (cipher on 62R and 63L,
+decipherment from 63R on), its heading, the language of its decipherment and a machine count of its groups. No group
+of its cipher and no word of its decipherment was typed or recorded. That nothing in the repository held its cipher or
+decipherment was checked by file name only. Machine counts ran about 10 percent low on the left-hand pages of the
+survey. On No 17 the count ran high: 465 (202 on 62R, 263 on 63L) against 453 typed (199 and 254). It may have
+counted words of the clear heading, closing and signature, which stand on these pages; that was not checked.
+
+**The key.** `key-stage2.tsv`, 1,397 codes: 1,293 `v4` (table v4's value, which we did not find), 64 `both` (the two
+keys agree) and 40 `ours` (not in v4, or preferred to v4's value where `vanhaeften-differences.tsv` found that ours
+fits). One `both` needs naming, **887~ eene**. Our tilde has no mark in v4, so `make_key.py`'s tilde rule enters it as
+ours. But v4 gives eene for 887 under two dots (its 887°), so the rule for the same value under another mark then makes
+it `both`, in case our tilde is a misread two dots. It is the only value that rule changed. No 17 has no group 887
+under any mark, so it plays no part here.
+
+**The result, as `score.py` gives it** (`no17-test/result.json`; 1,000 shuffles, seed 1809). 359 of the 453 groups
+have a value in the key (9 ours, 55 both, 295 v4); 94 have none.
+
+The chain is the letters of decoded values found in the decipherment in order. The control is the same count with the
+values shuffled among the groups that have one.
+
+| Values | Groups with a value | Their letters | Letters in order (groups) | Shuffles: mean, max | Shuffles at or above |
+|---|---|---|---|---|---|
+| the whole key | 359 | 1,175 | 955 (301) | 261.2, 295 | 0 of 1,000 |
+| table v4 as published, none of ours | 353 | 1,157 | 930 (295) | 259.6, 288 | 0 |
+| v4 alone (in the merged key) | 295 | 952 | 756 (245) | 231.6, 266 | 0 |
+| both | 55 | 191 | 175 (51) | 84.6, 112 | 0 |
+| ours alone | 9 | 32 | 28 (8) | 19.4, 28 | 8 |
+
+With values of three letters or more only, the whole key has 719 of 912 letters in order (shuffle maximum 195), table
+v4 as published 695 of 897 (maximum 187) and ours alone 24 of 28 (maximum 24; 20 shuffles at or above).
+
+A group fits between anchors if its value occurs in the decipherment between the anchors on either side of it. The
+anchors are the chain of the other two sources. The control shuffles that source's values among its groups.
+
+| Source | Groups | Anchors | Fit | Shuffles: mean, max | Shuffles at or above |
+|---|---|---|---|---|---|
+| ours | 9 | 294 | 8 | 2.3, 7 | 0 of 1,000 |
+| both | 55 | 252 | 44 | 5.3, 12 | 0 |
+| v4 | 295 | 58 | 249 | 93.8, 116 | 0 |
+
+At the 3 places where our value replaced v4's, ours fits at all 3 and v4's at 1. Ours alone fits at 2, v4's alone at
+none.
+
+**What it says, by the protocol's own bar.** The key reads No 17. The whole key's chain is above every shuffle: 955
+letters in order, against at most 295. That is chiefly table v4's doing, since v4 as published, with none of our
+values, gets 930. Our values pass the bar the protocol sets for them, by one fit: their groups fit between anchors at
+8 of 9 places, and no shuffle did better than 7. One of those eight fits is a coincidence of letters, found after the
+scoring (529o at L02.1, below). The shuffles count such coincidences too, but without it our values would not have
+cleared the bar. On the chain measure alone, nine values are too few to tell much: 8 shuffles reached their 28 letters.
+The nine groups carry seven values, so this checks seven values in one letter, not the 40 as a set.
+
+**Our values in No 17, each with its verdict.**
+
+| Place | Group | Our value | v4's value | In the chain | Fits | The decipherment there |
+|---|---|---|---|---|---|---|
+| L01.15 | 106: | aan- | aanden (probable) | yes | yes; v4's does not | "Myne brieven aan Uwe Excellentie" |
+| L02.1 | 529o | nu | none | no | yes, by a coincidence of letters | "aan Uwe Excellentie N.o 13, 14": no nu |
+| L08.4 | 100+ | door | door het (probable) | yes | yes; v4's does not | "direct door dien Monarch" |
+| L13.13 | 3# | zal | none | yes | yes | "Frankryk zal verklaren" |
+| L15.5 | 57: | ambr | none | no | no | "den Ambassadeur, Prins van Schwartzen-berg" |
+| L20.7 | 529o | nu | none | yes | yes | "Ik ben nu reeds te ver" |
+| L20.8 | 21v | reeds | none | yes | yes | the same words |
+| L28.8 | 21v | reeds | none | yes | yes | "dat de reeds aldaar" |
+| L29.7 | 627v | vier | e (probable) | yes | yes; v4's too | "langer dan vier weken" |
+
+**Found after the scoring.** None of this changes the result above, and the files are left as they were scored.
+
+- **838v is weer, not junij.** At all three of its places (L10.11, L20.14, L25.5) it stands, between two values of
+  the chain, exactly where the decipherment has "weer": "den Oorlog weer heeft begonnen", "om weer te rug te kunnen
+  gaan", "misschien weer liever". Table v4 gives junij (probable). The code does not occur in our five letters.
+- **529o at L02.1 fits by a coincidence.** Between its anchors the decipherment reads "aan Uwe Excell...", and with the
+  letters run together, aan Uwe contains nu across the word break. Nu is not a word of that place. At L20.7 the same
+  value stands on the word itself.
+- **57: is right in meaning.** It stands where the decipherment has "Ambassadeur", written in full here. Our value is
+  the abbreviation "Ambr" that No 13's clerk wrote at all three of its places there ("Oostenrijkschen Ambr te Parijs"). The scorer
+  compares letters, so it counts as a miss, as the rule says it should.
+- **Spelling.** Of the 58 groups whose value is not in the chain, 13 differ from the decipherment's word at their place
+  only in spelling or in the form of the word. 161# zich stands four times where this clerk writes zig: `make_key.py`
+  took v4's spelling where the two keys give the same word, and ours was zig. The others are gelooven, weeten, laaten,
+  vreede, naade, vreese, verklaar, zegt and brief, for geloven, weten, (uitge)laten, vredens, nademaal, gevreesd,
+  verklaren, gezegd and brieven.
+- **The head of the cipher.** The first 11 groups (L01.1-11) stand before "Myne brieven", where the decipherment's text
+  begins. The clerk rendered nothing for them, as at the edges of the other letters ("Remaining gaps").
+- **218:** (v4 tia, probable) fits at none of its places. At L19.4 it stands where the decipherment has the single
+  letter t (maa-t-regelen, between maa and regel). At L12.15 it shares the gap "gaat" (begaat Oostenryk) with 405+,
+  which has no value. A value t would fit both, but one letter is weak evidence.
+- **The doubtful group.** L29.3, typed 448o with its third digit doubtful (8, or 0), decodes as nog (both), which
+  stands in "zig nog langer". This favours 8. It was not looked at again on the scan.
+- **The date.** The decipherment's heading was typed "den 8. Maart". On the scan it is "den 4. Maart", with the same
+  form of the figure 4 as the cipher page's "den 4d: Maart". The session doing the test looked at both headings again
+  after the scoring. The heading is a `#` line and does not enter the scoring. The correction is the last line of
+  `no17-decipher.txt`.
+- The other 33 groups outside the chain were not examined one by one.
+
+**What this can and cannot show.**
+
+- It is not blind (above). The typing of 63L may have been touched by the strip.
+- Most of the merged key is table v4's, so the whole key's result is chiefly v4's.
+- Our values occur at nine places, carrying seven values, in one letter.
+- Both transcriptions are single readings by the same model, the decipherment in a separate context, and no person
+  checked either. The decipherment's typist misread the date in the heading (above). Its text was not checked line by
+  line.
+- The order of the steps rests on our commits and our session's log, with two push times on GitHub as the outside
+  record. No person watched.
+- **A blind run is still possible.** An agent that has not seen the strip could type the cipher again from the scans,
+  and the same key and scorer could be run on that, with the order stamped from outside before the run. Two typings
+  would also show how often our readings of the groups differ.
 
 ## The letters
 
@@ -194,6 +347,11 @@ key with the slip, so it is not a test.
   value to 77 of No 13's 359 groups (21%), 84 of No 55's 195 (43%), 184 of No 62's 739 (25%), 35 of No 27's 228
   (15%) and 19 of No 48's 155 (12%). It is the key's output, not a reading: the text of each letter is the
   decipherment.
+- `no17-test/`: the No 17 comparison, not blind (section "No 17"; its `README.md` says so first): the design
+  (`PROTOCOL.md`), the key (`key-stage2.tsv`, written by `make_key.py`), the scorer (`score.py`), No 17's cipher and
+  the clerk's decipherment as typed (`no17-cipher.txt`, `no17-decipher.txt`), the decoding (`no17-decoded.txt`, by
+  `decode.py` there) and the scorer's output (`result.json`, `groups.tsv`). `python score.py` there repeats the
+  scoring and rewrites the two output files.
 - `tools/align.py`: the aligner. `tools/seed-stage1.tsv`: the seed of the last stage-one round. `tools/realign.py`:
   re-runs the aligner with that seed. `tools/places.py`: writes `key-places.tsv` and checks it against the key.
   `tools/probe.py`: the hold-out and leave-one-out runs. `decode.py`: writes `decryption.txt`.
@@ -339,15 +497,16 @@ What this means:
 ## Other letters in this code
 
 Eight coded letters from Vienna, 1808-1809, are known in this code, all in inv. 249-250: the five above (No 48 as its
-cipher only) and these three, not transcribed. Van Haeften's own letters, the rest of this entry, are not counted here.
+cipher only) and these three. No 17 has since been typed for the comparison above (`no17-test/`); Nos 10 and 19 are
+not transcribed. Van Haeften's own letters, the rest of this entry, are not counted here.
 
 | Letter | Scans | Groups | Decipherment of the time |
 |---|---|---|---|
 | 250 No 10, 18 Feb 1809 | 48R-52L | 1,031 (machine count) | Dutch |
-| 250 No 17, 4 Mar 1809 | 62R-63L | 465 (machine count) | Dutch, 63R on |
+| 250 No 17, 4 Mar 1809 | 62R-63L | 453 typed (machine count 465) | Dutch, 63R-64R, typed |
 | 250 No 19, 11 Mar 1809 | 77R-81L | 834 (machine count) | Dutch |
 
-Machine counts run about 10 percent low on left-hand pages. Every coded letter found has a decipherment of the time.
+Machine counts run about 10 percent low on left-hand pages (No 17's ran high: 465 against 453 typed). Every coded letter found has a decipherment of the time.
 No letter in this code without a decipherment has been found in inv. 249-250.
 
 The French page at 249/271R-272L, dated 26 Nov 1808, is probably a translation or an extract of No 62 (not read). Our
@@ -402,9 +561,14 @@ a place: 120 values. No other mark was looked at again.
 
 ## Remaining gaps
 
-- Inv. 250 Nos 10, 17 and 19 (about 2,330 groups by machine count), each with a Dutch decipherment - blocker: workable.
+- Inv. 250 Nos 10 and 19 (about 1,865 groups by machine count), each with a Dutch decipherment - blocker: workable.
   Not transcribed or aligned. By the hold-out, each would share about 15 percent of its groups with the key and add
-  values of its own.
+  values of its own. No 17 is typed (`no17-test/`) and compared with a merged key, not aligned word by word; its 94
+  groups with no value in that key are open.
+- The No 17 comparison is not blind (section "No 17") - blocker: workable. A second typing of its cipher by an agent
+  that has not seen the strip, scored with the same key and scorer, would make it blind.
+- Table v4's 838v junij and 218: tia (both probable) fit none of their places in No 17, where 838v stands at weer
+  three times (section "No 17") - blocker: workable. Found after the scoring; not checked on another letter.
 - Inv. 249 No 48's decipherment (the Dutch slip on 192R, 84 words) - blocker: workable. Typed since 26 Dec in
   `no48-decipher.txt`, from the review of the pull request, not by us. Our cipher (155 groups, typed) is lined up with
   the slip only at the eight words in the table in "No 48" (nine groups with key values); the other ten groups with
@@ -413,7 +577,8 @@ a place: 120 values. No other mark was looked at again.
 - The 46 class-S values rest on one place each, and the 9 class-X- values clash at least once - blocker: workable.
   More letters would test them.
 - The 31 values where our key and v4 differ (`vanhaeften-differences.tsv`) - blocker: workable. Three are open (115#,
-  676:, 749+). `key-stage1.tsv` is not corrected, and no key merging ours with v4 has been made.
+  676:, 749+). `key-stage1.tsv` is not corrected. A key merging ours with v4 was made for the No 17
+  comparison only (`no17-test/key-stage2.tsv`).
 - Transcriptions - blocker: workable. Single AI readings, no second reading, no check by a person. Three misread marks
   and one misread digit were found on 26 Dec, where the comparison with v4 pointed or the maintainers had looked
   again; the other groups have not been looked at again.
@@ -421,7 +586,8 @@ a place: 120 values. No other mark was looked at again.
 ## Escalation
 
 - [x] siblings: inv. 248-250 surveyed; eight coded letters in this code; four transcribed with their decipherments,
-  No 48's cipher typed (its decipherment not typed), Nos 10, 17 and 19 not
+  No 48's cipher typed (its decipherment not typed), No 17 typed with its decipherment for the comparison (not
+  blind), Nos 10 and 19 not
 - [x] clear-pages: every coded letter found has a decipherment of the time. No 48's is a full Dutch decipherment; we
   first misread it as a French extract only, and corrected that on 26 Dec
 - [x] known-keys: Croiset's 1803 St Petersburg key (item 34313) and the codebook R1035 compared: neither is this key.
@@ -429,7 +595,8 @@ a place: 120 values. No other mark was looked at again.
   entry aside without comparing keys. Its 31 values that differ from ours are gone through (26 Dec)
 - [ ] print: HistoCrypt and Cryptologia searched; no edition of the dispatches searched
 - [x] key-rebuild: 122 values from Nos 13, 55 and 62; hold-out on No 27 (12.4 percent letter for letter)
-- [ ] retry: the rest of inv. 250 not aligned (the hold-out fell in the "report, then decide" band)
+- [ ] retry: the rest of inv. 250 not aligned (the hold-out fell in the "report, then decide" band); a merged key (v4
+  with ours) compared with No 17 instead, not blind: it reads it, chiefly by v4's values
 
 ## Images and conditions of use
 
@@ -442,5 +609,6 @@ anyone. No image is in this folder.
 Credit: Team CIARA. The transcriptions, alignments, key, tests, translations, scripts, the comparison of the 31 values
 and these notes were made by Claude Code (Claude Opus 5.5) for Team CIARA on 24-26 Dec 2026, and no person has checked
 them. That the code is the Van Haeften code was found by B. Dudout (PR #4013, with the counts quoted above), and
-the two places on No 55 were first read again by the maintainers. Licence: CC BY 4.0.
+the two places on No 55 were first read again by the maintainers. The decipherment of No 17 was typed by a separate
+Claude Code subagent, and the merged key of the No 17 comparison is mostly B. Dudout's table v4. Licence: CC BY 4.0.
 The letters and their decipherments are documents of 1808-1809 in the Nationaal Archief, The Hague.

@@ -1111,6 +1111,24 @@
       "kind": "transcription",
       "what": "Team CIARA (Claude Code; not checked by a person): six groups of the Vienna letters looked at again on the scans, where that comparison pointed or the maintainers had looked again: N° 13 L07.9 is 22o (typed 22+); N° 55 L09.4 is 88o (typed 88:) and L08.14 is 83+ (typed 93+); N° 62 L04.14-15 are 640v 392v (typed 640: 392:); N° 13 L06.12 is 22+ as typed. The files are left as typed, with the corrections at the end of each cipher file.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "Team CIARA (Claude Code; not checked by a person): inv. 250 N° 17 (Weenen, 4 Mar 1809), a letter in this code that neither key was built from, typed for a comparison with a merged key (vienna1808/no17-test). The cipher from crops of 62R and 63L: 453 groups, one doubtful digit (L29.3). While it was typed, a strip loaded to find the page edge took in the first letters of about a dozen lines of the clerk's decipherment (63R) at about one-seventh of full size, before 63L was typed. This was recorded before the decoding, and the comparison is reported as not blind. The decipherment (63R-64R, 35 lines) was typed by a fresh subagent that was not given the cipher, the key or the decoding; it misread the date in the heading (8 for 4), which is corrected in the file's last line.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Team CIARA (Claude Code; not checked by a person): the merged key (table v4 with our values, 1,397 codes, committed and pushed to the fork before any scan of N° 17 was opened) applied to N° 17 and scored once by a scorer fixed with it (no17-test/score.py, 1,000 shuffles). 359 of 453 groups have a value. The longest in-order chain of decoded values in the decipherment holds 955 of their 1,175 letters, against a shuffle mean of 261 and a maximum of 295; table v4 alone, with none of our values, holds 930 (maximum 288). Our nine groups (seven values) fit between anchors at 8 places against a shuffle maximum of 7, so they pass the bar set beforehand by one fit; one of the eight is a coincidence of letters across a word break (found after the scoring). Not blind (previous step).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "Team CIARA (Claude Code; not checked by a person), after the scoring of N° 17: 838v stands at weer at all three of its places, where table v4 gives junij (probable); 218: (v4 tia, probable) fits none of its places; our 57: (Ambr) stands where the clerk wrote Ambassadeur in full; 13 groups outside the chain differ from the clerk's word only in spelling or form (161# zich for his zig, four times); the clerk rendered nothing for the first 11 groups. None of this changes the scored result.",
+      "result": "partial"
     }
   ],
   "outcome": {
