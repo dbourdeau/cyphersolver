@@ -1,8 +1,124 @@
 {
  "schema_version": 1,
  "target": "leipzig1878",
- "title": "Felix, Annchen and Mox: three enciphered private notices in the Leipziger Tageblatt, 15, 22 and 23 March 1878",
+ "title": "Felix, Annchen and Mox: seven enciphered private notices in the Leipziger Tageblatt, 5 February to 23 March 1878",
  "documents": [
+  {
+   "id": "1878-02-05",
+   "read": "read",
+   "shelfmark": "Leipziger Tageblatt und Anzeiger, 5 February 1878, p. 632 (image 12), lower part, third column",
+   "year": 1878,
+   "date": "5 February 1878",
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 102,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1878-02-05.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "SLUB Dresden, https://digital.slub-dresden.de/id453042023-18780205 (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Three AI transcriptions, two of them blind (no key, no sense, not shown each other's copy): every letter the same."
+   }
+  },
+  {
+   "id": "1878-02-10",
+   "read": "read",
+   "shelfmark": "Leipziger Tageblatt und Anzeiger, 10 February 1878, p. 726 (image 18), first column",
+   "year": 1878,
+   "date": "10 February 1878",
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 121,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1878-02-10.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "SLUB Dresden, https://digital.slub-dresden.de/id453042023-18780210 (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Three AI transcriptions, two of them blind (no key, no sense, not shown each other's copy): every letter the same."
+   }
+  },
+  {
+   "id": "1878-02-17",
+   "read": "read",
+   "shelfmark": "Leipziger Tageblatt und Anzeiger, 17 February 1878, p. 854 (image 20), right-hand column",
+   "year": 1878,
+   "date": "17 February 1878",
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 76,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1878-02-17.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "SLUB Dresden, https://digital.slub-dresden.de/id453042023-18780217 (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Three AI transcriptions, two of them blind (no key, no sense, not shown each other's copy): every letter the same."
+   }
+  },
+  {
+   "id": "1878-02-22",
+   "read": "read",
+   "shelfmark": "Leipziger Tageblatt und Anzeiger, 22 February 1878, p. 942 (image 12), narrow middle column",
+   "year": 1878,
+   "date": "22 February 1878",
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 134,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1878-02-22.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "SLUB Dresden, https://digital.slub-dresden.de/id453042023-18780222 (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Three AI transcriptions, two of them blind (no key, no sense, not shown each other's copy): every letter the same."
+   }
+  },
   {
    "id": "1878-03-15",
    "read": "read in part",
@@ -113,12 +229,12 @@
   "key_order": "alphabetical",
   "word_division": "kept",
   "doubled_letters": "written twice",
-  "notes": "23 of the 25 cipher letters occur; r and z (plain q and y) do not. Umlauts are written ae or e, oe, ue; sz stands for ß."
+  "notes": "23 of the 25 cipher letters occur; r and z (plain q and y) do not. Umlauts are written ae or e, oe, ue; sz (Mox) or ss (Felix, February) stands for ß. A capital J is printed four times for capital I and has no value in the key."
  },
  "conditions": {
   "prior_solution": {
    "exists": "unpublished",
-   "where": "Read in 1878: the notice of 23 March, signed Mox, answers in the same cipher and says others can decipher the writing; the editor's note of 24 March 1878 (p. 1524) says the key had probably been found already. No printed decipherment of the time and no modern publication found (web searches, 26 Dec 2026, not exhaustive).",
+   "where": "The March notices were read in 1878: the notice of 23 March, signed Mox, answers in the same cipher and says others can decipher the writing; the editor's note of 24 March 1878 (p. 1524) says the key had probably been found already. No printed decipherment of the time and no modern publication found (web searches, 26 Dec 2026, not exhaustive).",
    "found": "during attempt",
    "used": false
   },
@@ -126,19 +242,21 @@
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Andrew Beling set the task and the rules (blind second transcriptions, counts). AI agents searched the paper, transcribed, solved, checked and wrote. No person has compared the letters with the scans.",
+  "human_role": "Andrew Beling set the task and the rules (blind second transcriptions, counts). AI agents searched the paper, transcribed, solved, checked and wrote. No person has compared the letters with the scans. He saved the four February scans by hand.",
   "tools": [
+   "Deutsche Digitale Bibliothek newspaper search (machine text of January and February 1878)",
    "Apple Vision text recognition (to find the notices)",
    "decode.py",
    "docs/_replay.py",
    "docs/_validate.py"
   ],
   "models": [
-   "Claude Opus 5.6 (third transcription, checks, this folder)",
-   "AI agents, model not recorded (first and second transcription and solution)"
+   "Claude Opus 5.6 (third transcription of March, checks, this folder; the February notices: search, first transcription, decryption)",
+   "Claude Sonnet (two blind transcriptions of the February notices)",
+   "AI agents, model not recorded (first and second transcription and solution of March)"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -172,57 +290,37 @@
   {
    "date": "2026-12-26",
    "kind": "literature search",
-   "what": "More notices searched for in the 27 issues of 1 to 27 March 1878: the private-notice pages by eye, all 518 pages by a text reader and a test for simple ciphers. No fourth notice on the pages looked at. Earlier and later issues were not looked at.",
+   "what": "More notices searched for in the 27 issues of 1 to 27 March 1878: the private-notice pages by eye, all 518 pages by a text reader and a test for simple ciphers. No fourth notice on the pages looked at. Earlier and later issues were not looked at on that date.",
    "result": "failed"
   },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 840 tokens, 23 types, de-modern order 4: reading -2.455 per letter; random keys -7.628 (z 10.1); key annealed onto shuffled ciphertext best -5.005 (mean -5.129, z 40.4); annealer on the real text -2.423. Verdict: pass.", "result": "worked"},
   {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "More notices searched for in the machine text of all 1,067 pages of January and February 1878: a test for un-German letter patterns (77 pages of share prices left out), then a search of all the pages for common words in this cipher. Four notices found: 5, 10, 17 and 22 February.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "The four February notices transcribed three times from the library's scans, twice blind: 77 words, every letter the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
    "kind": "verification",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Statistical validation (docs/_validate.py): 410 tokens, 23 types, de-modern order 4: reading -2.623 per letter; random keys -7.618 (z 10.8); key annealed onto shuffled ciphertext best -4.898 (mean -5.031, z 20.3); annealer on the real text -3.232. Verdict: pass.",
+   "what": "The unchanged key applied to the February notices: 74 of 77 words as printed; three words have a slip. Oecisop gives Iaberin, seven letters, which fits the cut forms of the surname on 15 and 22 March.",
    "result": "worked"
   }
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-12-26",
-   "model": "de-modern",
-   "file": "validation.tsv",
-   "tokens": 410,
-   "types": 23,
-   "tokens_per_type": 17.83,
-   "score": -2.623,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -7.618,
-     "sd": 0.465,
-     "max": -6.216,
-     "z": 10.8,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -5.031,
-     "sd": 0.119,
-     "max": -4.898,
-     "z": 20.3,
-     "p": 0.1429
-    }
-   },
-   "power": -3.232,
-   "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.623; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.232"
-  },
+  "validation": {"date": "2026-12-27", "model": "de-modern", "file": "validation.tsv", "tokens": 840, "types": 23, "tokens_per_type": 36.52, "score": -2.455, "nulls": {"random keys": {"n": 200, "mean": -7.628, "sd": 0.512, "max": -5.975, "z": 10.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -5.129, "sd": 0.066, "max": -5.005, "z": 40.4, "p": 0.1429}}, "power": -2.423, "verdict": "pass", "notes": "claimed per-occurrence score -2.455; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.423"},
   "class": "read in part",
   "key": "recovered",
   "first_break": "unpublished prior",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The rule was found from the letters of the notices of 22 and 23 March, with no key and no clear text, by two AI agents separately. The notice of 15 March was found afterwards and the unchanged key reads it.",
-  "key_evidence": "One rule for the whole alphabet with no free choices. The notice of 15 March was found after the rule was fixed and reads with it (23 of 26 words as printed).",
+  "method_basis": "The rule was found from the letters of the notices of 22 and 23 March, with no key and no clear text, by two AI agents separately. The notices of 15 March and of February were found afterwards and the unchanged key reads them.",
+  "key_evidence": "One rule for the whole alphabet with no free choices. Five notices were found after the rule was fixed and read with it: 15 March (23 of 26 words as printed) and four of February (74 of 77).",
   "key_file": [
    "key.tsv"
   ],
@@ -230,21 +328,18 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.8571,
+  "fraction_read": 0.9091,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 66 of 77 cipher words are given by the key as printed; the other 11 are legible and read after a marked correction of the print, and are counted as holes. Names cut short with stars or dots are not counted.",
-  "verification": [
-   "key confirms",
-   "statistical test"
-  ],
+  "fraction_read_source": "decode.py --check: 140 of 154 cipher words are given by the key as printed; the other 14 are legible and read after a marked correction of the print, and are counted as holes. Names cut short with stars or dots are not counted.",
+  "verification": ["key confirms", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
     "who": "ajbeling",
     "role": "new cipher with solution",
     "date": "2026-12-26",
-    "note": "Andrew Beling, with AI agents: finding, transcription, key, reading, translation, notes"
+    "note": "Andrew Beling, with AI agents: finding, transcription, key, reading, translation, notes; four February notices added 2026-12-27"
    },
    {
     "who": "contemporary",
@@ -255,6 +350,11 @@
    }
   ],
   "gaps": [
+   {
+    "item": "Jmvisp (10 February 1878), EJPPDKJP and Hoi (17 February 1878) (3 words)",
+    "blocker": "needs-physical-access",
+    "detail": "read only after a correction of the print (Eltern, Aennchen, Wie); the scan shows each letter clearly; only the copy handed in at the newspaper could show what was written, and none is known"
+   },
    {
     "item": "Covoi, femov, tdxesbip (3 words, 15 March 1878)",
     "blocker": "needs-physical-access",
@@ -267,6 +367,70 @@
    }
   ],
   "texts": [
+   {
+    "doc": "1878-02-05",
+    "label": "Felix to Annchen, 5 February 1878",
+    "transcription": "transcription_1878-02-05.txt",
+    "decryption": "decryption_1878-02-05.txt",
+    "reading": "reading_1878-02-05.md",
+    "translation": "translation_1878-02-05.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 20,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Felix greets Annchen Iaberin (probably Jaber), his sweet bride, asks how Sunday agreed with her and sends a thousand greetings and kisses.",
+    "note": "The surname is printed in full: Oecisop, by the key Iaberin (Jaber with the feminine ending is an inference). It is counted as a word."
+   },
+   {
+    "doc": "1878-02-10",
+    "label": "Felix to Annchen, 10 February 1878",
+    "transcription": "transcription_1878-02-10.txt",
+    "decryption": "decryption_1878-02-10.txt",
+    "reading": "reading_1878-02-10.md",
+    "translation": "translation_1878-02-10.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.9545,
+    "cipher_words": 22,
+    "holes": 1,
+    "floor_used": false,
+    "summary": "Felix asks whether her parents have found and read the letter, how Saturday agreed with her, and for a letter on Monday.",
+    "note": "22 of 22 words read when one slip of the print (J for I) is corrected."
+   },
+   {
+    "doc": "1878-02-17",
+    "label": "Felix to Annchen, 17 February 1878",
+    "transcription": "transcription_1878-02-17.txt",
+    "decryption": "decryption_1878-02-17.txt",
+    "reading": "reading_1878-02-17.md",
+    "translation": "translation_1878-02-17.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.8462,
+    "cipher_words": 13,
+    "holes": 2,
+    "floor_used": true,
+    "summary": "Felix asks how Thursday agreed with her and urgently begs for an answer by letter.",
+    "note": "13 of 13 words read when two slips of the print are corrected; two holes in 13 words, read by the short-text floor."
+   },
+   {
+    "doc": "1878-02-22",
+    "label": "Felix to Annchen, 22 February 1878",
+    "transcription": "transcription_1878-02-22.txt",
+    "decryption": "decryption_1878-02-22.txt",
+    "reading": "reading_1878-02-22.md",
+    "translation": "translation_1878-02-22.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 22,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Felix asks after his brother-in-law and hopes to see her on Sunday afternoon at the Petersbruecke, at Polich, at a quarter to three.",
+    "note": "The time 2 3/4 is in clear and is not counted."
+   },
    {
     "doc": "1878-03-15",
     "reading_review": {"grade": "A", "by": "PR review of #4310 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in German: connected sentences. 23 of 26 words as the key gives them; three slips of the print are marked. Scan not compared. No person has checked it."},
