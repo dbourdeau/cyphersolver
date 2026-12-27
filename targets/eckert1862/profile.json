@@ -596,6 +596,15 @@
    ],
    "what": "Issues #4227, #4229 and #4249 (Joshua Farrow with Claude): War Department drafts on film M473 prove fourteen words of Cipher No. 10, six of them new; eight of the twelve holes of 22 December are closed; three more telegrams; eight telegrams on the making of Book No. 9.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "PR #4478 (Brice Dudout with Claude): code words of ledger mssEC 23 aligned with 76 telegrams in print. First measurement 144 of 202 places (71.3%), below the mark; second 156 of 161. A 29-word field cipher of June 1863 rebuilt: 43 of 45 places right on pages kept back. Of 24 entries with no printed text found, 17 read and 5 read in part (code words only).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -753,6 +762,12 @@
     "role": "key corrected",
     "date": "2026-12-26",
     "note": "Joshua Farrow with Claude: words of Cipher No. 10 from the drafts on M473, three telegrams, and the wires on Book No. 9 (issues #4227, #4229, #4249)"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-27",
+    "note": "Brice Dudout with Claude: field cipher of June 1863 (29 words) rebuilt from printed telegrams of mssEC 23, and 24 entries with no printed text found (PR #4478)."
    }
   ],
   "texts": [
