@@ -1,6 +1,6 @@
 # Cornelis Haga (Constantinople) to the States General, 1623–1628: catalogue 4521–4524, 4543–4546, key R2118
 
-Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,544 of 2,573 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,183 certain tokens out of 3,222. Both now have complete line-by-line transcriptions.
+Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,545 of 2,573 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,184 certain tokens out of 3,222. Both now have complete line-by-line transcriptions.
 
 Leads and first keyed samples: Daniel Bourdeau, `research/sweep_2026-12-06_500_europe_haga*` (KEY_COMPARISON.md).
 Images: Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6897, 6898, 6899, public IIIF scans (not reproduced
@@ -26,7 +26,7 @@ here).
 Words are counted (recount of 11 Dec 2026) as the whitespace tokens of the non-comment lines of each reading file that hold a
 letter, digit, ? or ‹; a token is a hole when it is inside or touches {probable}, [restored] or ‹unresolved› (a span may run
 over several tokens) or is a doubtful code (n?); a word split at a line end counts twice (inflates totals slightly, not
-the share). Catalogued units: 2,544 of 2,573 sure (0.989; 2,542 before the scan check of 26 Dec 2026); the 29 holes are 11 probable (10 words, one doubtful code),
+the share). Catalogued units: 2,545 of 2,573 sure (0.989; 2,542 before the scan check of 26 Dec 2026, 2,544 before the third look of 27 Dec); the 28 holes are 10 probable (all words),
 4 restored and 14 unresolved. Read bar: ≥ 95 % certain
 words over ≥ 300 characters.
 
@@ -98,7 +98,7 @@ a safe conduct through Buda, can now be identified from the contemporary Austria
 ## Open
 
 - 4545, parts of lines 1–10 lost to the tear, with four endings preserved on a narrow strip; the Swedish newsletter listed under this date fits an identifiable passage of the clear cover. The July packet repeats the June cover. A second witness to the torn cipher remains unidentified.
-- 11 tokens remain {probable} across the catalogued units (10 words and one doubtful code; 13 before the scan check of 26 Dec 2026); no ‹unresolved› word outside 4545 except the isolated l-shaped sign in 4543.
+- 10 tokens remain {probable} across the catalogued units, all words (13 before the scan check of 26 Dec 2026; the doubtful code of A33 was settled as (2) from the duplicate on 27 Dec); no ‹unresolved› word outside 4545 except the isolated l-shaped sign in 4543.
 - Printed parallels: Heeringa's edition and Van Oordt's study checked by Daniel Bourdeau (none for these blocks); Loketkas 12578.14 has no
   public scans.
 
@@ -214,7 +214,7 @@ Work by Nithin Nagarajan with Claude (Claude Code, Claude Opus 5.5; claim issue 
 ## Remaining gaps
 
 - 4545, parts of lines 1–10 lost to a tear - blocker: illegible; physical loss of the upper-right corner. Four endings survive on the far side. No duplicate found in the checked scan ranges. Line 18 has a separate fold and line 20 has an unexplained mark.
-- 11 tokens marked {probable} across the catalogued units (10 words and one doubtful code): five not settled by the public scans (*thyen*, first sign under an ink blot; *Cahi-*, last sign blotted at the gutter; *sub-*, fold; *in*, n in a rubbed patch; the overwritten (2) of A33, whose duplicate gives (2)) - blocker: needs-physical-access; the scans were checked by two blind readers on 26 Dec 2026 (below) and do not show these signs; only the original or a better image can. The other six are copyists' forms confirmed on the scans (*groetilic*, *secundes*, *seicentesimo*, *trant-*, *welken* divided *wel ken*, *nien* for *niet*); they are in the manuscript, stay holes and need no blocker.
+- 10 tokens marked {probable} across the catalogued units, all words: four not settled by the public scans (*thyen*, first sign under an ink blot; *Cahi-*, last sign at the leaf edge; *sub-*, under a folded flap; *in*, n in a rubbed patch) - blocker: needs-physical-access; the scans, the second exposure and the reverses were checked by three blind readers on 26-27 Dec 2026 (below and `looks_2026-12-26.md`) and do not show these signs; only the original or a better image can. The other six are copyists' forms confirmed on the scans (*groetilic*, *secundes*, *seicentesimo*, *trant-*, *welken* divided *wel ken*, *nien* for *niet*); they are in the manuscript, stay holes and need no blocker.
 
 ## Escalation
 
@@ -363,3 +363,7 @@ The emperor’s deputy received by Murad IV on 16 November was **István Balogh*
 ## Bethlen’s letter before the August 1623 campaign
 
 The Latin cipher copy in inventory 6897, scans 0480–0483, records Bethlen’s request that Haga secure the return of Yusuf Agha and approach the Venetian ambassador. Bethlen writes from Alba Iulia on 10 August and says he plans to take the field on the 14th. Haga gave the same departure date in his message to the Venetian ambassador. The 199-line reading accompanies the archival survey as a separate document. [Latin transcription and historical witnesses](../../research/sweep_2026-12-06_500_europe_haga_siblings/BETHLEN_1623.md)
+
+## 27 Dec 2026: the further scans asked for on #4314 (Nithin Nagarajan with Claude)
+
+The five scans named on #4314 (inv. 6897 0475, inv. 6898 0274, inv. 6899 0029, 0113, 0119) were fetched one at a time and read by a third blind reader, shape only, answers frozen before sense (`looks_2026-12-26.md`, third round). The duplicate line B33 is on the **left** page of 0475 and gives a clean code (2), the same form as the 2 of (62) on that page; the extra stroke in 0473 belongs to that copy. A33 now reads (2). The other four places stay {probable}. For *Cahi-* the reverse (0029) shows two merged signs ending at the leaf edge, best read t ɥ (n o) 0.55 or t 7 (n e) 0.30; this does not confirm the second round's m, so *caimecam* is not settled by the scans. **Count.** 4543 435 -> 436 of 440; catalogued units 2,544 -> 2,545 of 2,573 (0.989); all blocks 3,183 -> 3,184 of 3,222. `recount.py` reproduces both.
