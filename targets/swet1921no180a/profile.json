@@ -1,0 +1,221 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no180a",
+ "title": "SWET radiogram relay no. 180, Yuri Lutovinov (Berlin) to Georgy Chicherin (Moscow, for Maxim Litvinov), 16 June 1921 (catalogue 6672)",
+ "documents": [
+  {
+   "id": "6672",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Polish relay heading, Lutovinov signature, and Polish reception signature in clear; no decipherment on the sheets."
+   },
+   "read": "read in part",
+   "date": "1921-06-16",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660 part 5, PDF pp. 67-68 (WBH ff. 626-627, Polish relay 180)",
+   "route": "Yuri Lutovinov (Berlin) -> Georgy Chicherin (Moscow, for Maxim Litvinov)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 2,
+   "length": {
+    "tokens": 644,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/swet_open/transcripts/6672.txt",
+    "corrections": 0,
+    "image_quality": "no images",
+    "notes": "Uses David Oranchak's published verbatim transcript of CAW-WBH I.301.8.660/5 pp. 67-68 unchanged (zero edits; archive part 5 not on local disk). Preserves garbled counter L18 g1 90160 (dropped at exact 00100 slot during replay) and four-digit closing group 0455."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: frozen two-figure Russian table (targets/swet1921/key.tsv, unchanged), followed by unpublished 29-column transposition Order 020 (a = b = 020, c = e = 644; absent from pool.tsv, catalogue.tsv, and orders.tsv).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "sibling_key": "targets/swet1921/key.tsv (frozen Russian SWET table, unchanged); unpublished 29-column Order 020 is absent from pool.tsv, catalogue.tsv, and orders.tsv and confirmed blind on scan-verified companion targets/swet1921no400 (#9214) and #9069."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": false,
+   "where": "David Oranchak's Dec 21, 2026 blog page (doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/) listed #6672 (alongside #9214 and #9069) with an English summary noting 'new 020 (9069)' and hosted raw transcript 6672.txt, without publishing the 29-column permutation, Russian reading, controls, or a Cyphersolver PR. Order 020 was independently recovered ciphertext-only here."
+  },
+  "inputs": [
+   "transcription",
+   "sibling key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Selected target, directed verbatim-transcript packaging with honest prior-art disclosure, cross-referencing with scan-verified companion swet1921no400 (#9214), and package review (João Costa, joaocpst-code).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Verified indicator agreement (a=b=020, c=e=644) and exact 25-group counter alignment (including garbled counter 90160 at the 00100 position and four-digit closing group 0455) on David Oranchak's unmodified published 6672.txt (zero edits).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Applied our independently ciphertext-only recovered 29-column SWET Order 020 (shared with scan-verified targets/swet1921no400) against frozen targets/swet1921/key.tsv and dvp.u32.gz, achieving 0/406 improving 2-opt swaps (+0.922617, 321/322 pairs mapped).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Zero-leakage external controls on unmodified verbatim #6672 against targets/swet1921/dvp.u32.gz: 0/5,000 random w=29 orders (z=+24.55), 0/5,000 shuffled CTs (z=+24.76), and 0/20 SA refits 48x25,000 steps (z=+44.68) reach observed score +0.922617.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Cross-checked Order 020 blind on scan-verified companion #9214 (targets/swet1921no400, 956 digits: +1.022608, 0/406 2-opt, z=+31.00/+31.13) and companion #9069 (Nr. 265, 998 digits: +0.947342, 0/406 2-opt, z=+31.07/+31.32).",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Applied our independently ciphertext-only recovered and newly published 29-column SWET Order 020 (absent from pool.tsv and orders.tsv, shared with scan-verified targets/swet1921no400) with frozen targets/swet1921/key.tsv unchanged to unmodified verbatim 6672.txt.",
+  "key_file": "key.json",
+  "contribution": [
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.844,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 65/77 Russian cipher words stand whole verbatim (84.42%, 12 holes) counting за границу as two words (64/76=84.21% as one word); 321/322 pairs mapped (1 unmapped 00 cell).",
+  "gaps": [
+   {
+    "item": "12 of 77 words on unmodified verbatim transcript 6672.txt",
+    "blocker": "workable",
+    "detail": "Single-digit/pair copyist or radio slips on the sole handwritten witness; direct inspection of CAW-WBH I.301.8.660/5 pp. 67-68 once retrieved, or a second reception copy, could resolve them."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "oranchak",
+    "role": "transcription",
+    "date": "2026-12-21",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/swet_open/transcripts/6672.txt",
+    "note": "published verbatim transcription of CAW-WBH I.301.8.660/5 pp. 67-68, used unchanged"
+   },
+   {
+    "who": "oranchak",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/",
+    "note": "Dec 21, 2026 blog page listed #6672 (alongside #9214 and #9069) with an English summary noting 'new 020 (9069)', without publishing the 29-column permutation, Russian reading, controls, or a Cyphersolver PR"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "Russian SWET letter table, decimal table, contacts, and DVP language model in targets/swet1921, used unchanged"
+   },
+   {
+    "who": "caw-wbh",
+    "role": "pointer",
+    "note": "Polish Cipher Bureau archival sheets I.301.8.660/5 pp. 67-68"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue entry 6672"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "independent ciphertext-only recovery and publication of 29-column Order 020, Russian reading, English translation, zero-leakage controls, and blind cross-checks on #9214 (swet1921no400) and #9069, with Antigravity (Gemini Neon)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6672",
+    "label": "Berlin to Moscow, Polish Relay No. 180 (16 June 1921)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.txt",
+    "language": "ru",
+    "cipher_words": 77,
+    "holes": 12,
+    "read_share": 0.844,
+    "clear_markup": "⟨⟩",
+    "note": "Unmodified verbatim oranchak 6672.txt (CAW-WBH I.301.8.660/5 pp. 67-68): 65/77 whole words verbatim (84.42%, 12 holes; 64/76=84.21% counting заграницу as one word); 321/322 pairs mapped.",
+    "summary": "Lutovinov reports to Litvinov that Iordansky resists leaving Helsingfors and asks Moscow to second Krichevsky as editor of Novy Mir in Berlin; in a second paragraph referencing Moscow No. 255 and Berlin No. 479, he asks Moscow to verify Dr. Kern (aliases Janus, Klein), who claims Rakovsky sent him abroad on a secret mission and is returning without proof.",
+    "reading_review": {
+     "grade": "A",
+     "by": "João Costa (joaocpst-code) assisted by Antigravity (Gemini Neon)",
+     "reader_kind": "person assisted by model",
+     "independent": false,
+     "date": "2026-12-27",
+     "note": "Coherent diplomatic correspondence throughout; 65/77 (84.42%) whole words verbatim on unmodified published transcript, 321/322 pairs mapped, Order 020 confirmed blind on scan-verified #9214 (swet1921no400) and #9069."
+    }
+   }
+  ]
+ }
+}
