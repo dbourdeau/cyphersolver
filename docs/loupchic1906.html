@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loupchic to Ka, Paris, February 1906: a newspaper cipher made of a name and a street</title>
+<meta name="description" content="Two personal notices in a Paris paper of February 1906 tell the reader how to make the key: number the letters of my name and street. 11 of 22 cipher words come exactly from it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">15, 9, 17, 2, 22, 15, 8, 21<br>d e L o n d r e<br>LOUIS FOREST RUE DE LA BIENFAISANCE</div>
+  <p class="kicker">Paris &middot; two personal notices in a newspaper &middot; numbers for the letters of a name and address &middot; 1 and 10 February 1906 &middot; key from the ciphertext, partial</p>
+  <h1>Loupchic to Ka, Paris, February 1906: &ldquo;Raise the curtain&rdquo;</h1>
+  <p class="sub">&ldquo;Write my first name, surname and street name, and number the letters.&rdquo; A Paris newspaper printed the rule, and a search through real names found the one that fits.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial, 11 of 22 cipher words</span></p>
+<dl>
+  <dt>The notices</dt><dd>&ldquo;Loupchic&rdquo; to &ldquo;Ka&rdquo;, in the personal column of <i>Le Suppl&eacute;ment</i>, Paris, 1 and 10 February 1906. The second is not signed.</dd>
+  <dt>Where</dt><dd>Biblioth&egrave;que nationale de France, on Gallica: <a href="https://gallica.bnf.fr/ark:/12148/bpt6k7526033d" rel="noopener">no. 2575</a> and <a href="https://gallica.bnf.fr/ark:/12148/bpt6k75260372" rel="noopener">no. 2577</a>, p. 4. Catalogue 10582 and 10583.</dd>
+  <dt>The cipher</dt><dd>Each number is the place of a letter in the writer&rsquo;s name and address. Letters that the address lacks are replaced or left out.</dd>
+  <dt>How it was deciphered</dt><dd>By a computer search over 632 million combinations of real first names, surnames and streets.</dd>
+  <dt>What it says</dt><dd>He is back from London and will pass along Ka&rsquo;s street on Saturday at two. If Ka is going out soon, the curtain should be raised.</dd>
+  <dt>Still open</dt><dd>Two groups of the second notice, perhaps five words. Six other words are clear but have a wrong or missing letter.</dd>
+  <dt>Credit</dt><dd>chikchikchak, with Claude: key, transcription, reading and the clear notice (<a href="https://github.com/dbourdeau/cyphersolver/issues/4307" rel="noopener">issue #4307</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/4429" rel="noopener">PR #4429</a>).</dd>
+</dl>
+</div>
+
+<h2 id="notices"><span class="num">01</span> The two notices</h2>
+<figure data-credit="Le Suppl&eacute;ment, no. 2575, 1 February 1906, p. 4, gallica.bnf.fr / BnF"><img src="loupchic1906_feb1.jpg" width="1100" height="346" alt="A printed notice in eight lines: Ka. Ecris mon pr&eacute;nom, nom, nom de rue, then French words and runs of numbers, signed Loupchic" loading="lazy"><figcaption>1 February 1906. The rule for the key stands in the first two lines. The contrast has been raised.</figcaption></figure>
+<figure data-credit="Le Suppl&eacute;ment, no. 2577, 10 February 1906, p. 4, gallica.bnf.fr / BnF"><img src="loupchic1906_feb10.jpg" width="1100" height="207" alt="A printed notice in five lines: Ka. Merci, then runs of numbers between French words" loading="lazy"><figcaption>10 February 1906. The contrast has been raised.</figcaption></figure>
+<figure class="creveal" data-src="reveal/loupchic1906.json"></figure>
+<p>In French, with the cipher words in italics. A letter in brackets is not what the key gives, and [?] marks a guess:</p>
+<blockquote lang="fr" translate="no"><p>Ka. Ecris mon pr&eacute;nom, nom, nom de rue, et num&eacute;rote les lettres. Tu pourras lire. Suis revenu voyage, <i>de Londre[s]</i>. Esp&eacute;rais au retour, suivant lettre. Temps si, si long ! <i>[P]asserai ta rue sa[m]edi deu[x] [h]eures. Rel[&egrave;ve] rideau si tu</i> pense sortir bient&ocirc;t. Loupchic.</p>
+<p>Ka. Merci. <i>N&rsquo;&eacute;cris</i> plus. Vrai bonheur <i>te lire</i>. Si cas n&eacute;cessaire <i>[?va y voir]</i> mad. <i>[?Henri Four&hellip;]</i>, un dimanche. Ton <i>docteur</i>, &acirc;ne ! Trop joli r&ecirc;ve pour appar. <i>T&rsquo;aime</i>.</p></blockquote>
+<blockquote><p>Ka. Write my first name, surname and street name, and number the letters. You will be able to read. Back from my trip, <i>from London</i>. Was hoping, on my return, as per letter. Time so, so long! <i>Will pass along your street Saturday two o&rsquo;clock. Raise the curtain if you</i> expect to go out soon. Loupchic.</p>
+<p>Ka. Thank you. <i>Write</i> no more. True happiness <i>to read you</i>. If need be, <i>[?go and see]</i> Mme <i>[?Henri Four&hellip;]</i>, one Sunday. Your <i>doctor</i>, donkey! Too lovely a dream for appar. [the flat?]. <i>Love you</i>.</p></blockquote>
+<p>Who Ka was is not known.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<table>
+<thead><tr><th>Numbers</th><th>Letters</th></tr></thead>
+<tbody><tr><th>1&ndash;5</th><td translate="no">L O U I S</td></tr><tr><th>6&ndash;11</th><td translate="no">F O R E S T</td></tr><tr><th>12&ndash;14</th><td translate="no">R U E</td></tr><tr><th>15&ndash;16</th><td translate="no">D E</td></tr><tr><th>17&ndash;18</th><td translate="no">L A</td></tr><tr><th>19&ndash;30</th><td translate="no">B I E N F A I S A N C E</td></tr></tbody>
+</table>
+<p>The key has 30 letters, and 30 is the highest number in the notices. A letter that comes more than once has several numbers: <i>e</i> can be 9, 14, 16, 21 or 30.</p>
+<p>The address has no <i>p, m, v, x</i> or <i>h</i>. So the writer puts <i>b</i> for <i>p</i>, <i>n</i> for <i>m</i>, <i>f</i> for <i>v</i> and <i>s</i> for <i>x</i>, and drops the <i>h</i>. <i>Passerai</i> becomes <i>basserai</i>, and <i>samedi</i> becomes <i>sanedi</i>. In <i>t&rsquo;aime</i> the <i>m</i> is simply printed as a letter.</p>
+<p>Number 6, the <i>F</i> of Forest, never occurs. It is taken from the name.</p>
+
+<h2 id="found"><span class="num">03</span> How the key was found</h2>
+<p>The notice of 1 February gives the rule but not the name. chikchikchak, with Claude, tried every combination of 183 first names, 5,000 surnames and 6,965 street spellings that has 30 to 34 letters: 632,488,911 keys. A key passed only if the seven numbers after <i>Ton</i> gave a French word of seven letters; here it is <i>docteur</i>. The keys that passed were ranked by how French the whole text looked.</p>
+<ul>
+<li>Louis Forest, rue de la Bienfaisance, came first with a score of &minus;146.9. The best key with another street had &minus;188.2.</li>
+<li>With the key numbers shuffled, the same search never did better than &minus;180.1 in three runs.</li>
+<li>In three made-up notices of the same kind, the search put the true key first each time.</li>
+</ul>
+<p>We ran the key again, not the search.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><b>A third notice, in clear.</b> On 30 January 1906 the <a href="https://gallica.bnf.fr/ark:/12148/bpt6k75260320" rel="noopener">same column</a> printed: &ldquo;Ka. Pars pour Londres jusqu&rsquo;&agrave; dimanche. Que le beau temps te remette. Loupchic.&rdquo; Loupchic was leaving for London until Sunday. chikchikchak found this after the key had already given <i>de Londre</i>.</li>
+<li><b>The count is strict.</b> 11 of 22 cipher words come exactly from the key: 6 of 12 in the first notice and 5 of 10 in the second. Six more are clear in sense but have a letter changed or missing. The last five are the two groups that are not read, and that number is itself a guess.</li>
+<li><b>Our own statistical test does not decide.</b> The text is too short for it: a key fitted freely to shuffled numbers scores better than the true one. The evidence is the printed rule, the search and the notice in clear.</li>
+<li><b>Signs.</b> For this site an AI model compared all 91 numbers and the clear words with the pages on Gallica and found no difference. No person has checked the reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is still open</h2>
+<ul>
+<li>Group 5 gives <i>faifeir</i>. <i>Va y voir</i>, &ldquo;go and see&rdquo;, is a proposal; it needs an <i>o</i> where the key gives <i>e</i>.</li>
+<li>Group 6 gives <i>enrifourur</i>. <i>Henri</i> without its <i>h</i> fits the writer&rsquo;s habit. The surname is open. The numbers 3, 8 stand there twice, perhaps by a slip of the printer.</li>
+<li><i>Relfe</i> lacks a letter of <i>rel&egrave;ve</i>. The paper prints it so.</li>
+<li>A journalist named Louis Forest wrote for <i>Le Matin</i> (born Louis Nathan, 1872&ndash;1933). Nothing found places him in the rue de la Bienfaisance, so we do not know if he is the writer.</li>
+<li>Only two short notices use the key. The machine text of 104 issues, November 1905 to June 1906, has no other to Ka or from Loupchic except the one in clear. No earlier solution was found.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li><i>Le Suppl&eacute;ment</i>, Paris, p. 4, &ldquo;Petite correspondance&rdquo;: <a href="https://gallica.bnf.fr/ark:/12148/bpt6k75260320" rel="noopener">30 January 1906</a>, <a href="https://gallica.bnf.fr/ark:/12148/bpt6k7526033d" rel="noopener">1 February 1906</a>, <a href="https://gallica.bnf.fr/ark:/12148/bpt6k75260372" rel="noopener">10 February 1906</a>. gallica.bnf.fr / BnF.</li>
+<li>chikchikchak, with Claude, <a href="https://github.com/dbourdeau/cyphersolver/issues/4307" rel="noopener">issue #4307</a> and <a href="https://github.com/dbourdeau/cyphersolver/pull/4429" rel="noopener">PR #4429</a>; text CC BY 4.0, code MIT. The search and its controls are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/loupchic1906/search">the repository</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/loupchic1906">targets/loupchic1906</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

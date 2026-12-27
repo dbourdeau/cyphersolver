@@ -174,9 +174,10 @@
    ],
    "what": "Review of PR #4429: all 91 numbers and the clear notice compared with the page images; no number differs; OCR reniette is remette in the print.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 92 tokens, 28 types, fr-modern order 4: reading -2.772 per letter; random keys -4.76 (z 4.9); key annealed onto shuffled ciphertext best -2.405 (mean -2.519, z -4.1); annealer on the real text -2.388. Verdict: underdetermined.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-27", "model": "fr-modern", "file": "validation.tsv", "tokens": 92, "types": 28, "tokens_per_type": 3.29, "score": -2.772, "nulls": {"random keys": {"n": 200, "mean": -4.76, "sd": 0.409, "max": -3.842, "z": 4.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.519, "sd": 0.062, "max": -2.405, "z": -4.1, "p": 1.0}}, "power": -2.388, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.772; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.388"}, 
   "class": "read in part",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The first notice states how the key is made. The name and street were found by an exhaustive search over real names, scored on the decoded letters and the clear words around them.",
@@ -188,10 +189,7 @@
    "key recovered"
   ],
   "provenance": "contributed",
-  "verification": [
-   "matched control",
-   "historical consistency"
-  ],
+  "verification": ["matched control", "historical consistency"],
   "fraction_read": 0.5,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",

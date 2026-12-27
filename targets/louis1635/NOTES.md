@@ -106,8 +106,8 @@ entry stays an **external pointer** to his decipherment, with a note saying so; 
 
 Lasry sent his report on this item as a PDF (`lasry/report/42_francais-3758-louis-xiii-30-juin-1635.pdf`), extracted with
 `research/reading_audit/lasry_pdf_extract.py` into `lasry/report/` (summary, key image, excerpt and translation, the
-full Readable text by folio). The page now shows it at the top. Measured: whole text 0.908 (v10_relabel.measure),
-deciphered passages 0.582. His status: 10/10 pages transcribed; 6/6 cipher pages deciphered in part. Outcome: read in part. He translates the excerpt only
+full Readable text by folio). The page showed it at the top; since 27 December 2026 the whole letter from `sabo/` has its own section on the page too. Measured: whole text 0.908 (v10_relabel.measure),
+deciphered passages 0.582. His status: 10/10 pages transcribed; 6/6 cipher pages deciphered in part. Outcome then: read in part. He translates the excerpt only
 (`lasry/report/translation_excerpt.md`).
 
 ## Remaining gaps

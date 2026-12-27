@@ -71,6 +71,11 @@ In the review (27 December 2026) an AI agent compared all 91 numbers and the cle
 after "11, 9" in group (7), so it is probably a comma that did not print fully and not a division of words. In group (6)
 the first "3, 8," ends a line and the second begins the next one.
 
+## Transcription doubts
+
+- the stop after "12, 9" (group 2, line end) - read: a comma that did not print fully; checked: image, decode; no word ends there
+- the second "3, 8" (group 6) - read: as printed; checked: image, decode; perhaps the compositor's repetition
+
 ## How the key was found
 
 From the ciphertext, with the rule and the clear words printed in the notices: an exhaustive search over real names
@@ -78,6 +83,10 @@ From the ciphertext, with the rule and the clear words printed in the notices: a
 decodes to a seven-letter French word, ranked with a French 5-gram model. The key scores -146.9; the best key on any
 other street -188.2; the same search with the key numbers shuffled -180.1 at best (three runs). On three made-up
 notices the search put the true key first. Details, commands and outputs: `search/README.md`.
+
+`docs/_validate.py` (27 December 2026, `validation.tsv`, model fr-modern): **underdetermined**. The key scores -2.772 per
+letter, random keys -4.760 on average, but a key fitted freely to shuffled numbers reaches -2.405. So the letters alone
+are too few for this test; the evidence is the stated rule, the search over real names and the clear notice.
 
 ## Remaining gaps
 
