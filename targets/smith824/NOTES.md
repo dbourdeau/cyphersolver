@@ -31,6 +31,10 @@ Three letters open it: *fw* is "th" and *fwla* is "they". The pairs then follow.
 
 57 of the 63 cipher words come out of the table with no change (`decode.py`, `docs/_replay.py`). `docs/_validate.py` (en-1640s): pass. The other six are slips, marked [ ] in reading.md.
 
+## Who and what made it
+
+Google Gemini named Wollaston as the source, without a transcription or a key. Anthropic Claude (claude-opus-5-6), working for William L. L. Williams V, then made the transcription, the key and the reading, knowing that source. On 27 December 2026 Claude compared all six lines with the Folger image a second time, sign by sign, with the transcription known; nothing changed. That was a check, not a second independent copy.
+
 ## Six slips
 
 - buyo (pran) - read: pray; checked: image, decode; the last letter is a round o, where a was needed
