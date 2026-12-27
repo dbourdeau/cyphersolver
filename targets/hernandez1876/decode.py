@@ -17,16 +17,14 @@ HERE = Path(__file__).parent
 # [ ] in reading.md; NOTES.md says, for each, what the image shows and whether a period copy gives the word.
 MENDED = {
     's1031': [('vichnte', 'vicente')],
-    's1025': [('zauatecas', 'zacatecas'), ('ma', 'mi'), ('siduacion', 'situacion')],
-    's0930': [('derrotfpdo', 'derrotado'), ('mutfo', 'muerto'), ('derrofpdo', 'derrotado'),
-              ('cpdenp', 'cadena'), ('spntfp', 'santa'), ('clprp', 'clara'), ('tutfpo', 'tuvo'), ('lugpr', 'lugar'),
-              ('pccion', 'accion')],
-    's0927': [('atbado', 'atacado'), ('tulahalli', 'tulaalli'), ('sxpedicionar', 'expedicionar'), ('enuie', 'envie'),
-              ('fueroa', 'fuerza')],
+    's1025': [('dechil', 'debil'), ('zauatecas', 'zacatecas'), ('tamchien', 'tambien'), ('ma', 'mi'), ('siduacion', 'situacion')],
+    's0930': [('derrotfpdo', 'derrotado'), ('mutfo', 'muerto'), ('derrofpdo', 'derrotado'), ('cpdenp', 'cadena'), ('spntfp', 'santa'), ('clprp', 'clara'), ('tutfpo', 'tuvo'), ('lugpr', 'lugar'), ('pccion', 'accion')],
+    's0927': [('atchado', 'atacado'), ('tulahalli', 'tulaalli'), ('sochre', 'sobre'), ('sxpedicionar', 'expedicionar'), ('enuie', 'envie'), ('fueroa', 'fuerza')],
     's0919': [('ñ', 'de')],
+    's0918': [('linutas', 'lasminutas'), ('e', 'de'), ('cdrriyo', 'carrillo'), ('facilidar', 'facilitar'), ('chihudhuamecdura', 'chihuahua'), ('confucionjfxampudia', 'confucionampudia'), ('mancdfieste', 'manifieste')],
     's0907': [('cincieenta', 'cincuenta'), ('presoca', 'presos')],
     's0905': [('expedienten', 'expedientes'), ('portugan', 'portugal')],
-    's0831': [('prejidente', 'presidente'), ('legisatura', 'legislatura')],
+    's0831': [('escrichi', 'escribi'), ('prejidente', 'presidente'), ('legisatura', 'legislatura')],
 }
 
 
@@ -80,7 +78,7 @@ def reading_words():
         if m:
             lab = m.group(1); out[lab] = []
         elif lab and l.strip() and l[0] not in '>(#':
-            out[lab] += [w for w in re.sub(r'\{[^}]*\}', ' ', l).split() if fold(w)]
+            out[lab] += [w for w in re.sub(r'\{[^}]*\}', ' ', l).split() if fold(w) or '\u2026' in w]
     return out
 
 

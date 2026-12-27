@@ -1,8 +1,8 @@
-# hernandez1876: eight telegrams of Governor Pascual M. Hernández, San Luis Potosí, August-October 1876
+# hernandez1876: nine telegrams of Governor Pascual M. Hernández, San Luis Potosí, August-October 1876
 
-Status: **read**. 143 cipher words in eight telegrams: **128 read (89.5%)**, 15 holes. Of the 128, 11 are given by the clear copies of the time of s0930 and s0919 where the form has a fault; 117 come from the key, 21 of them on a sign whose shape the image leaves open (u/v, g/q, j/f, b/t), settled by the key and the sentence under the project's context rule. **From the image alone: 107 of 143 (74.8%).** Every telegram but s0927 (23 of 28) is past the floor for its length.
+Status: **read in part**. 161 cipher words in nine telegrams: **132 read (82.0%)**, 27 holes and 2 words we cannot read. Of the 132, 11 are given by the clear copies of the time of s0930 and s0919 where the form has a fault; 121 come from the key, 16 of them on a sign whose shape the hand leaves open (g/q, j/f, or one doubtful sign), settled by the key and the sentence under the project's context rule. **From the image alone: 116 of 161 (72.0%).** Five telegrams are past the floor for their length (s1031, s0930, s0919, s0907, s0905); s1025, s0927, s0918 and s0831 are read in part.
 
-The key was taken from s0930 and its clear copy; one pair (ch/v) was added from s0919 and its clear copy; the six telegrams without a clear copy were read with it unchanged. A seventh telegram in the same key, of 18 September 1876 (exp. 11640 p. 161), is seen and dated but not transcribed (Remaining gaps).
+The key was taken from s0930 and its clear copy; one pair (ch/v) was added from s0919 and its clear copy; the seven telegrams without a clear copy were read with it unchanged. These are all the telegrams in this key that the hunt of 23 Dec 2026 lists, with s0905 besides.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [key output](decryption.txt) · [reading](reading.md) · [English](translation.md) · [decode.py](decode.py) · [sources](sources.tsv) · Ortega's telegrams of the same weeks, in another key: [ortega1876](../ortega1876/NOTES.md)
 
@@ -13,24 +13,26 @@ AHSEDENA, Fondo Operaciones Militares, on Memórica México (links in [sources.t
 | Label | Telegram | Page | Cipher words | Read | From the key | Given by the clear copy | Holes | Image alone |
 |---|---|---|---|---|---|---|---|---|
 | s1031 | Hernández, Potosí, 31 Oct 1876, received 1 Nov | [11522 p. 216](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11522.pdf#page=216) | 6 | 5 | 5 | - | 1 | 4 |
-| s1025 | Hernández, Potosí, 25 Oct 1876 | [11522 pp. 195-196](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11522.pdf#page=195) | 43 | 40 | 40 | - | 3 | 32 |
+| s1025 | Hernández, Potosí, 25 Oct 1876 | [11522 pp. 195-196](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11522.pdf#page=195) | 43 | 38 | 38 | - | 5 | 32 |
 | s0930 | Hernández, Potosí, 30 Sept 1876, received 1 Oct | [11287 p. 81](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11287.pdf#page=81); clear copy [p. 82](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11287.pdf#page=82) | 19 | 19 | 10 | 9 | 0 | 19 |
-| s0927 | Hernández, Potosí, 27 Sept 1876 | [11522 p. 184](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11522.pdf#page=184) | 28 | 23 | 23 | - | 5 | 21 |
+| s0927 | Hernández, Potosí, 27 Sept 1876 | [11522 p. 184](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11522.pdf#page=184) | 28 | 21 | 21 | - | 7 | 21 |
 | s0919 | Gov. Hernández, Potosí, 19 Sept 1876 | [11641 p. 145](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11641.pdf#page=145); clear copy [p. 146](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11641.pdf#page=146) | 13 | 13 | 11 | 2 | 0 | 13 |
+| s0918 | Hernández, Potosí, 18 Sept 1876, received the 20th | [11640 p. 161](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11640.pdf#page=161) | 18 | 9 | 9 | - | 9 (2 unread) | 9 |
 | s0907 | Hernández, Potosí, 7 Sept 1876, received the 12th | [11287 p. 174](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11287.pdf#page=174) | 8 | 6 | 6 | - | 2 | 6 |
 | s0905 | Gov. Hernández, Potosí, 5 Sept 1876 | [10843 p. 10](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10843.pdf#page=10) | 9 | 7 | 7 | - | 2 | 5 |
-| s0831 | Hernández, Potosí, 31 Aug 1876 | [11522 p. 118](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11522.pdf#page=118) | 17 | 15 | 15 | - | 2 | 7 |
-| **all** | | | **143** | **128** | **117** | **11** | **15** | **107** |
+| s0831 | Hernández, Potosí, 31 Aug 1876 | [11522 p. 118](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11522.pdf#page=118) | 17 | 14 | 14 | - | 3 | 7 |
+| **all** | | | **161** | **132** | **121** | **11** | **29** | **116** |
 
-Only the words in cipher are counted (README, Conventions). A lone *y* between cipher words in s0930 and s0927 is treated as written in clear (not counted). Short texts under the floor (under 40 words, at most 2 holes): s1031, s0907, s0905, s0831. s0927 has 5 holes in 28 words and is read in part; it is kept in the folder because it is the same correspondence and key.
+Only the words in cipher are counted (README, Conventions). A lone *y* between cipher words in s0930 and s0927 is treated as written in clear (not counted). Short texts within the floor (under 40 words, at most 2 holes): s1031, s0907, s0905. s0831 (3 holes in 17), s0927 (7 in 28), s0918 (9 in 18) and s1025 (5 in 43) are read in part; they are kept in the folder because they are the same correspondence and key.
 
-How the pages were seen: exp. 11287 and 10843 were downloaded by script on 26-27 Dec (one request at a time, at least 8 s apart). Memórica has refused our scripts since 27 Dec, so exp. 11522 and 11641 were seen in Memórica's own PDF viewer in Chrome, one tab, three PDF loads in all, and read from the screen at 250% zoom. No file of them was saved; the copies were made from the screen.
+How the pages were seen: exp. 11287 and 10843 were downloaded by script on 26-27 Dec (one request at a time, at least 8 s apart). Memórica has refused our scripts since 27 Dec, so exp. 11522, 11640 and 11641 were first read in Memórica's own PDF viewer in Chrome (one tab, three PDF loads) and then saved by hand by Andrew Beling; every transcription was checked against those files rendered at 2,200 px (checksums in sources.tsv). The check changed one thing: the sign we had read on screen as a cursive u, written for plain b, is a clear v in all five places (below).
 
 ## What they say
 
 - **s0831:** he wrote to the president about the inconvenience of calling the legislature to an extraordinary session for the count of the votes and asked whether the ordinary session could be awaited; no answer, so he chose to wait. Is there harm in calling it today? The declaration could not be made before the sixth.
 - **s0905:** files of a senator come by Friday's coach, sent through Portugal.
 - **s0907:** more than fifty prisoners in the penitentiary cannot be kept safely; with General Condey he insists they be sent to Mexico. Threats against Catorce; a large enemy force at Zacatecas; asks that Ornelas's column take position at Matehuala with Ordóñez.
+- **s0918:** the minutes of communications that Ampudia brought are obscure; Carrillo will not understand that he must provide troops and may think he has a commission in Chihuahua; new communications should be sent by the next mail. Escobedo: the orders are being sent to Ampudia.
 - **s0919:** a Comandante González pronounced at Teocaltiche on the 7th with 200 men, levied a loan of ten thousand pesos and left for Rioverde.
 - **s0927:** Canales has not attacked Tula; operations are being mounted against Victoria; leaving Potosí alone would be unwise; asks that the State's force not be sent on an expedition, and that troops be sent for the Huasteca.
 - **s0930:** Ordóñez defeated and killed (Cabrera); Cadena defeated at Santa Clara (Plomo, from Cruces), confirmed by the Jefe Político of Salinas.
@@ -55,9 +57,9 @@ Reciprocal alphabets of this kind were in use in the same files in 1876: [bandal
 
 The clear copy of s0930 (p. 82) gives the plain text of every cipher passage but two short ones. Setting the cipher of s0930 against it gives fourteen pairs; four are seen both ways inside s0930 (d/e, c/t, g/l, s/ñ), which shows the alphabet is reciprocal.
 
-**ch and v (added 27 Dec 2026).** Written rule: a pair is added only when a telegram with a clear copy of the time shows it, and it is then used unchanged. s0919 and its clear copy (11641 pp. 145-146) show *Rioverde* written `f ll x c h d f e d` (v = c h) and *Teocaltiche* written `c d x t h g c ll v d` (ch = v): the pair both ways. s0930's *tuvo*, written `c b c r p x`, fits it: the clerk of s0930 writes t as c r (four times) and the h of the key as p (ten times), so `c r p` is his way of writing c h. With the pair, the key gives *envíen* (s0907), *Victoria* and *dividiendo* (s0927), *prevé* and *violenta* (s1025), *convocación* (s0831) and *Vicente* (s1031, otherwise faulty). No other value was added. y (*Condey*, s1025) is written as itself, like p and z.
+**ch and v (added 27 Dec 2026).** Written rule: a pair is added only when a telegram with a clear copy of the time shows it, and it is then used unchanged. s0919 and its clear copy (11641 pp. 145-146) show *Rioverde* written `f ll x c h d f e d` (v = c h) and *Teocaltiche* written `c d x t h g c ll v d` (ch = v): the pair both ways. s0930's *tuvo*, written `c b c r p x`, fits it: the clerk of s0930 writes t as c r (four times) and the h of the key as p (ten times), so `c r p` is his way of writing c h. With the pair, the key gives *envíen* (s0907), *Victoria* and *dividiendo* (s0927), *prevé* and *violenta* (s1025), *convocación* (s0831) and *ver* (s0918), *Vicente* (s1031, otherwise faulty); and v = ch in *Chihuahua* (s0918, otherwise faulty). No other value was added. y (*Condey*, s1025) is written as itself, like p and z.
 
-Then the key was applied to the telegrams without a clear copy. `docs/_validate.py` (es-modern) on all eight: 664 read signs, 618 letters; reading -2.425 against random keys -7.718 (z 6.8) and shuffled refits -4.256; the annealer on the real cipher text reaches -2.374, below the reading: **pass**. Pairs file: [validation.tsv](validation.tsv) (signs of holes left unread).
+Then the key was applied to the seven telegrams without a clear copy. `docs/_validate.py` (es-modern) on all nine: 729 read signs, 680 letters; reading -2.638 against random keys -7.690 (z 7.3) and shuffled refits -4.339; the annealer on the real cipher text reaches -2.583, below the reading: **pass**. Pairs file: [validation.tsv](validation.tsv) (signs of holes left unread).
 
 ## Faults on the forms
 
@@ -88,17 +90,28 @@ The same telegram has *a* as h five times (*á* twice, before Cruces and before 
 
 Both are holes: there is no clear copy, and a wrong sign is not a doubtful shape. Between *que* and *mando* the form has one more sign, t, that no word needs (marked superfluous in the transcription; with t = c it would give *quec mando*).
 
-### The six telegrams added on 27 Dec 2026
+### The seven telegrams added on 27 Dec 2026
 
 Holes (no clear copy; a wrong, missing or extra sign that is not a doubtful shape):
 
 | Telegram | Word | Signs | Key output | What the image shows |
 |---|---|---|---|---|
+| s0831 | escribí | d ñ t f ll v ll | escrichi | v where u (b) is needed (see below) |
+| s0927 | sobre (twice) | ñ x v f d | sochre | v where u (b) is needed |
+| s1025 | débil | e d v ll g | dechil | v where u (b) is needed |
+| s1025 | también | c h q v ll d j | tamchien | v where u (b) is needed |
+| s0918 | las minutas de | g ll j b c h ñ d | linutas e | h ñ q (as m) missing between l and i, and e before d |
+| s0918 | Carrillo | t e f f ll y x | cdrriyo | e where h (a) is needed; y where i (plain ll) is needed |
+| s0918 | facilitar | r h t ll g ll e h f | facilidar | e (d) where c (t) is needed; e and c are clearly different in this hand |
+| s0918 | Chihuahua | v ll a b e a b h | chihudhua | e where h (a) is needed |
+| s0918 | […] (after *con dicha*) | q d t e b f h | mecdura | a word we cannot read |
+| s0918 | […] (after *confución*) | n r o | jfx | a word we cannot read |
+| s0918 | manifieste | q h j t e r ll d ñ c d | mancdfieste | t e where ll (i) is needed |
 | s0907 | cincuenta | t ll j t ll d d j c h | cincieenta | ll where b (u) is needed, and a d too many (the second d has a tail; it may be d e joined) |
 | s0907 | presos | p f d ñ x t h | presoca | the last sign is t joined to h (a crossed h), where ñ is needed |
 | s0831 | presidente | p f d n ll e d j c d | prejidente | n without a tilde where ñ is needed |
 | s0831 | legislatura | g d l ll ñ h c b f h | legisatura | one sign missing (g for l) |
-| s0927 | atacado | h c u h e x | atbado | the third sign is a u/v shape; atacado needs h t; the word is a guess from the sense |
+| s0927 | atacado | h c v h e x | atchado | v where atacado needs h t; the word is a guess from the sense |
 | s0927 | allí | a h i ll | halli | an a before h i ll (allí, with the plain ll written i) |
 | s0927 | expedicionar | ñ o p d e ll t ll x j h f | sxpedicionar | ñ where d (e) is needed |
 | s0927 | envíe | d j b ll d | enuie | b (u) where ch (v) is needed |
@@ -107,20 +120,22 @@ Holes (no clear copy; a wrong, missing or extra sign that is not a doubtful shap
 | s1025 | mi situación | q h ñ ll e b h t ll x j | ma siduacion | h for ll (i) and e for c (t) |
 | s1031 | Vicente | ch ll t a j c d | vichnte | a where d (e) is needed; a and d are clearly different in this hand |
 
+**b written v.** In five words (escribí; sobre twice; débil; también) the clerks wrote a clear v where the key needs u for plain b; no cipher u occurs anywhere in these telegrams, and the one v with a clear copy (Teocaltiche, s0919) stands for ch. In the American Morse of the time u is two dots and a dash and v three dots and a dash, so a v for u is a likely error of the line. We count the five words as holes, since the key gives *ch* for v; if the maintainers accept v for b as a fault of the line, as for p for h in s0930, they would add five words. In s0918, *confución* is what the key gives (c for s, a spelling of the time) and is counted as read.
+
 In s0927, *ni esta ia cuidado* (`j ll d ñ c h ll h t b ll e h e x`) is exactly what the key gives, but the sense of *ia* (perhaps *ya*) is not settled; the four words are counted as read and the translation says so. In s0927 one x before *sobre* carries no letter (marked superfluous); in s0919 one h before *tomó* likewise, and *de diez* is written `s e ll d z`, one sign short, given by the clear copy.
 
 ## Transcription doubts
 
-### The six telegrams added on 27 Dec 2026
+### The seven telegrams added on 27 Dec 2026
 
-None was copied blind: the agent that decoded them copied them, s0907 from the PDF at 2,200 px with 2-3x crops, the others from Memórica's viewer at 250% on screen (about 1,500 pixels across the page). The shapes that the hands leave open, and the words that rest on them (each counted as read under the context rule and left out of the image-only count):
+None was copied blind. s0907 was copied from the PDF at 2,200 px with 2-3x crops; s1031, s1025, s0927, s0919 and s0831 were first copied from Memórica's viewer on screen and then checked against the saved PDFs at 2,200 px; s0918 was copied from the saved PDF, with every shape the image allows for each doubtful sign written down before decoding by script. The shapes that the hands leave open, and the words that rest on them (counted as read under the context rule and left out of the image-only count):
 
-- **u or v** (the cursive u of these clerks has a loop like v): s0831 *escribí*; s0927 *sobre* twice; s1025 *débil*, *también*. u gives b; v has no value.
-- **g or q** (one hand writes both with the same tail): s0831 *computación*; s1025 *enteramente*, *débil*, *los*, *familias*, *violenta*, *lo*, *ocultar*; s1031 *general*.
-- **j or f** (one shape in the hand of s0831, the only clerk who writes them alike): s0831 *reunir*, *ordinario*, *contestó*, *convocación*, *computación*, *declaración*.
-- s0831 *declaración*, sign 7 (h or f) and *el*, sign 1 (d with a cross stroke, or t).
+- **g or q** (the clerk of s1025 and s1031 writes both letters with both shapes: *alarma*, *merece* and *también* have q for m, *familias* and *los* q for l, *enteramente* g for m): s1025 *enteramente*, *los*, *familias*, *violenta*, *lo*, *ocultar*; s1031 *general*.
+- **j or f** (one shape in the hand of s0831): s0831 *reunir*, *ordinario*, *contestó*, *convocación*, *computación*, *declaración*.
+- s0831 *declaración*, sign 7 (h or z) and *el*, sign 1 (d with a cross stroke, or t).
+- s0918, written down before decoding: the x of this hand looks like z (x in *comunicaciones*, *confución*; z in *fuerza*: different strokes); sign 2 of *Carrillo* e or c (neither gives a); sign 5 of *Chihuahua* e or c (neither gives h); *comunicaciones* sign 3 q (straight tail) rather than g. None of these changes a count.
 
-The image-only count leaves these 21 words out (s0831 8, s1025 8, s0927 2, s1031 1, s0905 2; the j/f words of s0831 are counted once each). Words given by a clear copy are not affected.
+The image-only count leaves 16 words out (s0831 7, s1025 6, s1031 1, s0905 2). Words given by a clear copy are not affected.
 
 ### s0905 and s0930
 
@@ -139,25 +154,24 @@ s0930 was copied by one agent at 1.6 to 2.8 times the 2,200-pixel rendering, aft
 
 ```
 python targets/hernandez1876/decode.py --check     # decryption.txt is the key output; every difference as declared
-python docs/_replay.py hernandez1876 --check       # 143 words: 120 exact, 23 marked (adjacent bracketed words merged), 0 unmarked
+python docs/_replay.py hernandez1876 --check       # 161 words: 124 exact, 35 marked (adjacent bracketed words merged), 2 unread, 0 unmarked
 python docs/_validate.py hernandez1876             # pass (above)
 ```
 
 ## Who read them first
 
-s0930 and s0919: the clerks of the Ministry of War, 1876 (clear copies, 11287 p. 82 and 11641 p. 146); the three words the copy of s0930 leaves out were read by us. The other six: us (Andrew Beling, with AI agents), 26-27 Dec 2026; no earlier reading found. This repository's hunt of 23 Dec 2026 lists s0930 with its clear copy and, matched by eye, p. 174 of the same file and the telegrams of exp. 11522 pp. 118, 184, 195, 216, 11640 p. 161 and 11641 p. 145 ("Governor Pascual M. Hernández, San Luis Potosí, letter cipher, August-October 1876": `research/hunt_2026-12-23/mexico/held.json`); it did not write out the key or a reading, and it does not mention the clear copy of 11641 p. 146. Nothing else on these telegrams was found in this repository (gh search code and pull requests, 27 Dec 2026; the catalogue has no entry).
+s0930 and s0919: the clerks of the Ministry of War, 1876 (clear copies, 11287 p. 82 and 11641 p. 146); the three words the copy of s0930 leaves out were read by us. The other seven: us (Andrew Beling, with AI agents), 26-27 Dec 2026; no earlier reading found. This repository's hunt of 23 Dec 2026 lists s0930 with its clear copy and, matched by eye, p. 174 of the same file and the telegrams of exp. 11522 pp. 118, 184, 195, 216, 11640 p. 161 and 11641 p. 145 (all now in this folder) ("Governor Pascual M. Hernández, San Luis Potosí, letter cipher, August-October 1876": `research/hunt_2026-12-23/mexico/held.json`); it did not write out the key or a reading, and it does not mention the clear copy of 11641 p. 146. Nothing else on these telegrams was found in this repository (gh search code and pull requests, 27 Dec 2026; the catalogue has no entry).
 
 ## Remaining gaps
 
-- **The 15 holes** (tables above): wrong, missing or extra signs on the received forms. The governor's copies as sent (his copybook, Archivo Histórico del Estado de San Luis Potosí) or decipherments in other files of the Ministry would settle them. Blocker: needs-physical-access.
-- **s0918** (Hernández, Potosí, 18 Sept 1876, received the 20th; [11640 p. 161](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11640.pdf#page=161)), a long telegram in the same key in a dotted hand. Its opening reads *ver ... minutas de comunicaciones que trajo Ampudia* and Escobedo's reply names Ampudia, but the hand writes c like e and g like q, and the screen view was not enough to copy it sign by sign. Blocker: workable, with the page at full resolution (Memórica refuses scripts; the PDF can be saved by hand).
+- **The 27 holes and 2 unread words** (tables above): wrong, missing or extra signs on the received forms, among them the five words where b is written v. The governor's copies as sent (his copybook, Archivo Histórico del Estado de San Luis Potosí) or decipherments in other files of the Ministry would settle them. Blocker: needs-physical-access.
 - *ia* in s0927 (above): its sense is not settled.
-- Who Cabrera, Ordóñez, Plomo, Herrera and González were is not established; not a gap in the reading.
+- Who Cabrera, Ordóñez, Plomo, Herrera, González and Carrillo were is not established; not a gap in the reading.
 
 ## Escalation
 
-Clear pages: s0930 (p. 82) and s0919 (p. 146) used; Escobedo's replies checked (not copies). Siblings: all telegrams in the key that the hunt of 23 Dec lists are here except s0918. Known keys: bandala1876 and ortega1876 are other pairs. Print: none known. Still to do: s0918 from a full-resolution page.
+Clear pages: s0930 (p. 82) and s0919 (p. 146) used; Escobedo's replies checked (not copies). Siblings: all telegrams in the key that the hunt of 23 Dec lists are here. Known keys: bandala1876 and ortega1876 are other pairs. Print: none known.
 
 ## Credits
 
-s0930 and s0919 read at the time by the clerks of the Ministry of War. Found, transcribed, key written out and extended, the other six read, by Andrew Beling, with AI agents (Claude Opus 5.5 agents of 26-27 Dec 2026). The hunt of 23 Dec 2026 in this repository listed the telegrams first. No person has checked the images or the reading.
+s0930 and s0919 read at the time by the clerks of the Ministry of War. Found, transcribed, key written out and extended, the other seven read, by Andrew Beling, with AI agents (Claude Opus 5.5 agents of 26-27 Dec 2026). The hunt of 23 Dec 2026 in this repository listed the telegrams first. No person has checked the images or the reading.
