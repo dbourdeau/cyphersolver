@@ -16,7 +16,12 @@ HERE = Path(__file__).parent
 # Every difference the reading makes from the key's output: (key output, reading), per telegram. Each is marked
 # [ ] in reading.md; NOTES.md says, for each, what the image shows and whether a period copy gives the word.
 MENDED = {
+    's1021b': [('bdobre', 'sobre'), ('sobrezhmsmasparras', 'sobreparras')],
+    's1021': [('am', 'han'), ('palacixs', 'palacios')],
+    's1021x': [('am', 'han'), ('gqral', 'general')],
+    's1020': [('?n', 'un')],
     's0907': [('sueden', 'pueden'), ('corsgu?rse', 'conseguirse'), ('aurque', 'aunque'), ('muedo', 'puedo')],
+    's0830': [('st', 'sin'), ('trescienhos', 'trescientos'), ('helellañica', 'telegrafica'), ('imhenrunpida', 'interrumpida'), ('xacer', 'hacer'), ('cuarnicion', 'guarnicion'), ('puea', 'pues'), ('nvhengc', 'notengo'), ('engc', 'tengo'), ('prespe', 'preste')],
 }
 
 
@@ -70,7 +75,7 @@ def reading_words():
         if m:
             lab = m.group(1); out[lab] = []
         elif lab and l.strip() and l[0] not in '>(#':
-            out[lab] += [w for w in re.sub(r'\{[^}]*\}', ' ', l).split() if fold(w)]
+            out[lab] += [w for w in re.sub(r'\{[^}]*\}', ' ', l).split() if fold(w) or '\u2026' in w]
     return out
 
 

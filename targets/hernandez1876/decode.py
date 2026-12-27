@@ -16,10 +16,17 @@ HERE = Path(__file__).parent
 # Every difference the reading makes from the key's output: (key output, reading), per telegram. Each is marked
 # [ ] in reading.md; NOTES.md says, for each, what the image shows and whether a period copy gives the word.
 MENDED = {
+    's1031': [('vichnte', 'vicente')],
+    's1025': [('zauatecas', 'zacatecas'), ('ma', 'mi'), ('siduacion', 'situacion')],
     's0930': [('derrotfpdo', 'derrotado'), ('mutfo', 'muerto'), ('derrofpdo', 'derrotado'),
               ('cpdenp', 'cadena'), ('spntfp', 'santa'), ('clprp', 'clara'), ('tutfpo', 'tuvo'), ('lugpr', 'lugar'),
               ('pccion', 'accion')],
+    's0927': [('atbado', 'atacado'), ('tulahalli', 'tulaalli'), ('sxpedicionar', 'expedicionar'), ('enuie', 'envie'),
+              ('fueroa', 'fuerza')],
+    's0919': [('ñ', 'de')],
+    's0907': [('cincieenta', 'cincuenta'), ('presoca', 'presos')],
     's0905': [('expedienten', 'expedientes'), ('portugan', 'portugal')],
+    's0831': [('prejidente', 'presidente'), ('legisatura', 'legislatura')],
 }
 
 
