@@ -1,6 +1,6 @@
 # Heemskerck and Chièze to the King of Spain, Madrid, 15 February 1676
 
-A French memoir by the two Dutch envoys, Coenraad van Heemskerck and Sébastien de Chièze, sent in copy to Grand Pensionary Gaspar Fagel. Its last paragraph is in cipher: 370 numbers, 25 lines, with no decipherment on the page (Nationaal Archief, NL-HaNA 3.01.18 inv. 387, scan 0032).
+A French memoir by the two Dutch envoys, Coenraad van Heemskerck and Sébastien de Chièze, sent in copy to Grand Pensionary Gaspar Fagel. The King of Spain addressed is Charles II (Carlos II, king 1665–1700). Its last paragraph is in cipher: 370 numbers, 25 lines, with no decipherment on the page (Nationaal Archief, NL-HaNA 3.01.18 inv. 387, scan 0032).
 
 It says that the Dutch cannot pay the subsidies of the allies. If the King cannot pay them either, both should make a tolerable peace without letting their weakness show.
 
@@ -39,7 +39,7 @@ All 76 cipher words come straight from the frozen key, with no correction. A sec
 
 - This repository, its issues and pull requests: nothing on this letter. The inventory line of inv. 387 ("some letters partly in cipher") is a raw hit in the project's harvest of 11 November 2026 (`research/sweep_2026-11-11_dutch_oai/na_hits.jsonl`, line 4071); it never became a lead. Issues #3243 and #3244 (inv. 365 and 367) are other letters in other systems.
 - DECODE, public search: no record for Heemskerck, Heemskerk or Chieze.
-- F. J. L. Krämer, *De Nederlandsch-Spaansche diplomatie vóór den vrede van Nijmegen* (1892), used Heemskerck's report and lists the memoir by its date (p. 254). In the machine-read text we found neither the passage nor this key.
+- F. J. L. Krämer, *De Nederlandsch-Spaansche diplomatie vóór den vrede van Nijmegen* (1892), used Heemskerck's report and lists the memoir by its date (p. 254). In the machine-read text we found neither the passage nor this key. For the fourth piece it is different: on pp. 279-280 Krämer retells in Dutch what the extract of 5 May 1677 says (Don Juan, the Spanish Netherlands given up against Roussillon, Messina returned, Pinerolo and the valleys near it) and cites Chièze's letter to the Grand Pensionary "in cijfer, dd. 5 Mei". So the content of that extract has been in print since 1892 (seen in the machine-read text, 27 Dec 2026).
 - Not consulted: Japikse's edition of the correspondence of William III, Spanish archives.
 
 ## Transcription doubts
