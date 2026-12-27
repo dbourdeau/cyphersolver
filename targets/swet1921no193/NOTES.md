@@ -86,3 +86,6 @@ Every group was checked directly on zoomed native crops of `CAW-WBH I.301.8.660/
 - [x] siblings: cross-verified Order `071` on two previously unread NARA M316 wires — `targets/swet1921/reserve.json N419` (`M316-044-0824`, brand-new full German reading, `z = +7.69`) and Catalogue `#12696` (`M316-043-1198`, Russian cross-verification, `z = +5.21`).
 - [x] key-rebuild: supplies an independent 3rd witness for `62 = fi` (`Finanzbericht`) and confirms `35 = c` (`Kobecki`) and `28 = ba` (`Kabaktschieff`).
 - [x] film/scan check: every group directly verified on native extracted JPEG scans of `CAW-WBH I.301.8.660/1 pp. 60–61` (and NARA `M316-044-0824.jpg` / `M316-043-1198.jpg`).
+
+## Reviewer Note on Companion N419 (`#9039`)
+- Reviewer `bdudout` noted that `reserve.json N419` has a Polish archival second copy in catalogue **`#9039`** (`CAW I.301.8.660/3`, PDF p. 33) with the same dispatch number and opening groups (`09969 76260`), dated **7 August 1921** (whereas the NARA M316-044-0824 receipt sheet is dated 16 August 1921); `#9039` may fill the six missing groups of `N419`.

@@ -39,7 +39,6 @@ def find_repo_dir():
     here = os.path.dirname(os.path.abspath(__file__))
     cands = [
         os.path.join(here, "..", ".."),
-        r"C:\Users\drajo\.gemini\antigravity\scratch\cyphersolver_repo",
     ]
     if len(sys.argv) > 1:
         cands.insert(0, sys.argv[1])
