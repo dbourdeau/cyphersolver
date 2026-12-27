@@ -109,8 +109,8 @@
   ],
   "attack": "known plaintext",
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22",
-  "human_role": "Brice Dudout set the target and the rules; the AI agent transcribed, rebuilt the table, tested it and read the bare runs. A second agent of the same model reread the bare runs blind. No human check yet.",
+  "last_date": "2026-12-27",
+  "human_role": "Brice Dudout set the target and the rules; the AI agent transcribed, rebuilt the table, tested it and read the bare runs. A second agent of the same model reread the bare runs blind. A human reader looked at one accent of f. 23v (27 Dec 2026); no other human check.",
   "models": [
    "Claude Opus 5.6 (Anthropic), agent run by Brice Dudout"
   ]
@@ -161,6 +161,18 @@
    "kind": "verification",
    "what": "Further test of the table on ff. 34v-35r, 50r-52r and 63r-v, which carry no old decipherment (Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz, KubaFracek; not a human check). 2139 signs transcribed and hashed, then read: 92.7% of the signs have a value in the unchanged table; 736 of 946 cipher words read without any guessed value, 124 more with values guessed from context in two or more places, 44 probable, 42 unread. All four letters proved to be in print (Chéruel, Lettres de Mazarin V, nos. XXVIII, XXXVII, XXXVIII, CLXXIV; Mémoires sur Fouquet I, p. 208-210), opened after the reading was hashed, except about forty single lines seen in a keyword search (two of them from the letter of ff. 50r-52r; see NOTES.md): of 971 words read, as the comparison divides them, 937 agree and the rest are differences of wording or division. No new letter text. Table -2.316 against best of 1000 permuted tables -2.519 (log-probability per letter).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "The four doubtful words of f. 23v against a criterion hashed beforehand (Brice Dudout, with Claude agents): the day 5 counted, on KubaFracek's evidence from f. 29r and Chéruel V; 'me' not met, a blind AI reader (17 of 17 controls) giving 'circumflex, not sure' for the accent on 35; 'sur' and 's'emporter' stay gaps. 49 of 52.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "After that measurement, a human reader looked at the accent on 35 before 'co-mmande' among three controls (3 of 3 right): grave, so me. This departs from the criterion fixed beforehand. 50 of 52.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -173,9 +185,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.923,
+  "fraction_read": 0.962,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Words of the runs left bare on f. 23, sure words only: 48 of 52; 3 probable (emporter, me, the day 5) and 1 supplied (sur). Address leaf not counted.",
+  "fraction_read_source": "Words of the runs left bare on f. 23, two counts (NOTES.md, last section). 50 of 52 with a human reader's look at the accent of 'me', made after the measurement. By the criterion fixed beforehand: 49 of 52 (0.942), the day 5 counted on KubaFracek's evidence and 'me' not. Holes: emporter (probable) and sur (supplied). Address leaf not counted.",
   "first_break": false,
   "verification": [
    "matched control",
@@ -197,11 +209,19 @@
    {
     "who": "kubafracek",
     "role": "verification",
-    "note": "sign-by-sign transcription compared with the target's, second test of the table on ff. 27v-28r, one further bare run read; test on ff. 34v-35r, 50r-52r, 63r-v against Chéruel's print; AI-assisted, no human check of the signs",
+    "note": "sign-by-sign transcription compared with the target's, second test of the table on ff. 27v-28r, one further bare run read; test on ff. 34v-35r, 50r-52r, 63r-v against Chéruel's print; evidence that the day 5 is a plain figure (f. 29r); AI-assisted, no human check of the signs",
     "date": "2026-12-23"
    }
   ],
   "gaps": [
+   {
+    "item": "f. 23v, sur: last figure of 12[.] hidden in the binding",
+    "blocker": "illegible"
+   },
+   {
+    "item": "f. 23v, s'emporter: 40 grave (pe) where the word needs po, a slip of the writer",
+    "blocker": "workable"
+   },
    {
     "item": "address leaf, about 13 groups in another system",
     "blocker": "no-key-material"
@@ -218,9 +238,9 @@
     "language": "fr",
     "state": "read in part",
     "summary": "On his way back into France with troops, Mazarin waits two days at Epernay for his cannon. Most of the troops have marched so as to be at Méry-sur-Seine in two days, where he means to cross. He asks the abbé Fouquet for five or six trusted men for his guards.",
-    "read_share": 0.923,
+    "read_share": 0.962,
     "cipher_words": 52,
-    "holes": 4,
+    "holes": 2,
     "reading_review": {"grade": "A", "by": "PR review of #3141 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Whole sentences in good French; the words read from the bare runs fit the clear text on both sides. f. 23v was opened (Gallica, canvas 41) and its bare runs agree with the transcription."}
    },
    {
